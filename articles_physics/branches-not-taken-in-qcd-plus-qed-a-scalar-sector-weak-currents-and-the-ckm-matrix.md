@@ -32,7 +32,7 @@ which are gauge invariant because the fermions are vector-like and the mass term
 
 **What weak currents would add.** The Standard Model gauges $\mathrm{SU}(2)_L$ with three weak gauge fields $W^{i}_\mu$ and hypercharge $\mathrm{U}(1)_Y$, leading after symmetry breaking to the massive $W^\pm,Z$ bosons and the massless photon. The weak charged current
 $$
-J^{\pm\mu}\supset\bar u_L\gamma^\mu d_L,\quad \bar c_L\gamma^\mu s_L,\quad \bar t_L\gamma^\mu b_L,\quad \bar\nu_L\gamma^\mu e_L,\dots
+J^{\pm\mu}\supset\bar u_L\mathbf{g}_\mu d_L,\quad \bar c_L\mathbf{g}_\mu s_L,\quad \bar t_L\mathbf{g}_\mu b_L,\quad \bar\nu_L\mathbf{g}_\mu e_L,\dots
 $$
 couples only left-handed fermions; the neutral current couples to both but with chiral structure. The fermion representations become chiral: left-handed doublets and right-handed singlets under $\mathrm{SU}(2)_L$.
 
@@ -44,11 +44,11 @@ couples only left-handed fermions; the neutral current couples to both but with 
 
 **What the CKM matrix is.** In the Standard Model the weak charged current couples the $u$-type and $d$-type mass eigenstates through the unitary CKM matrix $V_{ud},V_{us},\dots$:
 $$
-J^{+\mu}\supset\bar u_{Li}\gamma^\mu (V_{\mathrm{CKM}})_{ij}d_{Lj}.
+J^{+\mu}\supset\bar u_{Li}\mathbf{g}_\mu (V_{\mathrm{CKM}})_{ij}d_{Lj}.
 $$
 The CKM matrix has four physical parameters (three angles and one CP-violating phase) after absorbing five phases into the quark fields; it is the source of the observed CP violation in weak decays.
 
-**Why it is not in QCD+QED.** The retained gauge interactions are diagonal in flavour: the photon vertex is $eQ_f\gamma^\mu\delta_{ff'}$, and the gluon vertex is $g_sT^a\gamma^\mu\delta_{ff'}$. In the absence of a weak charged current there is no off-diagonal coupling between up-type and down-type quarks. A unitary rotation of the six quark fields by $U(3)_u\times U(3)_d$ leaves the kinetic terms, the diagonal gauge couplings and the six Dirac mass terms invariant (with the mass terms made diagonal by the rotation); therefore any unitary matrix inserted between up-type and down-type fields can be rotated away. There are no physical mixing angles and no CP-violating phase; the only CP-odd parameter in the category is $\theta_{\mathrm{QCD}}$.
+**Why it is not in QCD+QED.** The retained gauge interactions are diagonal in flavour: the photon vertex is $eQ_f\mathbf{g}_\mu\delta_{ff'}$, and the gluon vertex is $g_sT^a\mathbf{g}_\mu\delta_{ff'}$. In the absence of a weak charged current there is no off-diagonal coupling between up-type and down-type quarks. A unitary rotation of the six quark fields by $U(3)_u\times U(3)_d$ leaves the kinetic terms, the diagonal gauge couplings and the six Dirac mass terms invariant (with the mass terms made diagonal by the rotation); therefore any unitary matrix inserted between up-type and down-type fields can be rotated away. There are no physical mixing angles and no CP-violating phase; the only CP-odd parameter in the category is $\theta_{\mathrm{QCD}}$.
 
 **Structural consequences of not taking it.** No flavour-changing transitions at tree level; no CP violation from quark mixing; no unitarity triangle; no $B$/$K$/$D$ oscillation from weak mixing (all absent); the six quark masses are the only flavour parameters (besides the diagonal couplings); flavour rotations are a global symmetry of the category (up to the axial anomaly). The axial anomaly involves flavour-singlet currents and the charge sum, not the CKM matrix.
 

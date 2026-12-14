@@ -13,7 +13,7 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 
 $$
 \boxed{\;
-\text{absent from the Electroweak Model: }\ G^a_{\mu\nu},\ g_s,\ \bar q\gamma^\mu T^a q\,G^a_\mu,\ \theta_{\mathrm{QCD}},\ \Lambda_{\mathrm{QCD}},\ \beta_{g_s};
+\text{absent from the Electroweak Model: }\ G^a_{\mu\nu},\ g_s,\ \sum_\mu\varepsilon_\mu\bar q\mathbf{g}_\mu T^a q\,G^a_\mu,\ \theta_{\mathrm{QCD}},\ \Lambda_{\mathrm{QCD}},\ \beta_{g_s};
 \;}
 $$
 
@@ -46,7 +46,7 @@ The central relation of the article is
 
 $$
 \boxed{\;
-\text{absent from the Electroweak Model: }\ G^a_{\mu\nu},\ g_s,\ \bar q\gamma^\mu T^a q\,G^a_\mu,\ \theta_{\mathrm{QCD}},\ \Lambda_{\mathrm{QCD}},\ \beta_{g_s};
+\text{absent from the Electroweak Model: }\ G^a_{\mu\nu},\ g_s,\ \sum_\mu\varepsilon_\mu\bar q\mathbf{g}_\mu T^a q\,G^a_\mu,\ \theta_{\mathrm{QCD}},\ \Lambda_{\mathrm{QCD}},\ \beta_{g_s};
 \;}
 $$
 

@@ -36,9 +36,9 @@ $$
 \partial_\mu J_5^\mu
 =\frac{g_s^2N_f}{16\pi^2}G^a_{\mu\nu}\tilde G^{a\mu\nu}
 +\frac{e^2}{16\pi^2}\sum_fN_cQ_f^2\,F_{\mu\nu}\tilde F^{\mu\nu}
-+2im_q\bar q\gamma_5q+\cdots.
++2im_q\bar q\mathsf{V}_{\mathrm{vol}}q+\cdots.
 $$
-It comes from the one-loop triangle diagram. A chiral rotation $q\to e^{i\alpha\gamma_5}q$ shifts $\theta_{\mathrm{QCD}}$ through the non-invariant fermion measure, and the invariant physical combination is
+It comes from the one-loop triangle diagram. A chiral rotation $q\to e^{i\alpha\mathsf{V}_{\mathrm{vol}}}q$ shifts $\theta_{\mathrm{QCD}}$ through the non-invariant fermion measure, and the invariant physical combination is
 $$
 \bar\theta=\theta_{\mathrm{QCD}}+\arg\det M_q
 =\theta_{\mathrm{QCD}}\quad(\text{real positive masses}).

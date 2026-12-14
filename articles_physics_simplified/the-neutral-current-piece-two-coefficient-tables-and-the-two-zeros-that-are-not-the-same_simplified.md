@@ -6,7 +6,7 @@
 **Claim.** The list has one neutral-current row for all twelve species,
 
 $$
-\mathcal{L}_{\mathrm{NC}}=-\frac{g}{\cos\theta_W}\sum_f\bar f\mathbf{g}_\mu\Bigl(T_3^f\frac{1-\mathsf{V}_{\mathrm{vol}}}{2}-Q_f\sin^2\theta_W\Bigr)f\,Z_\mu,
+\mathcal{L}_{\mathrm{NC}}=-\frac{g}{\cos\theta_W}\sum_\mu\varepsilon_\mu\sum_f\bar f\mathbf{g}_\mu\Bigl(T_3^f\frac{1-\mathsf{V}_{\mathrm{vol}}}{2}-Q_f\sin^2\theta_W\Bigr)f\,Z_\mu,
 $$
 
 with two coefficient tables inside it — one for the vector coupling and one for the axial — and its two zeros are not the same kind of zero: the neutrino's is definitional, since $Q=0$ makes its vector coupling equal its axial coupling, and the right-handed one is content, since the right-handed neutrino is absent and the right-handed axial current has no field to be built from.
@@ -39,7 +39,7 @@ $$
 T_3\frac{1-\mathsf{V}_{\mathrm{vol}}}{2}-Q\sin^2\theta_W=\frac12\Bigl[\bigl(T_3-2Q\sin^2\theta_W\bigr)-T_3\mathsf{V}_{\mathrm{vol}}\Bigr],
 $$
 
-so with the convention $\mathcal{L}\supset-\frac{g}{2\cos\theta_W}\bar f\mathbf{g}_\mu(c_V-c_A\mathsf{V}_{\mathrm{vol}})fZ_\mu$ the two numbers are $c_V=T_3-2Q\sin^2\theta_W$ and $c_A=T_3$.
+so with the convention $\mathcal{L}\supset-\frac{g}{2\cos\theta_W}\sum_\mu\varepsilon_\mu\bar f\mathbf{g}_\mu(c_V-c_A\mathsf{V}_{\mathrm{vol}})fZ_\mu$ the two numbers are $c_V=T_3-2Q\sin^2\theta_W$ and $c_A=T_3$.
 
 | Species | $T_3$ | $Q$ | $c_V$ | $c_A$ |
 |---|---|---|---|---|

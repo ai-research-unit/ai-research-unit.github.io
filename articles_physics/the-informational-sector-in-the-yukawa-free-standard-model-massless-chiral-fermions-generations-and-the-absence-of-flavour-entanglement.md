@@ -1,0 +1,173 @@
+# __The Informational Sector in the Yukawa-Free Standard Model: Massless Chiral Fermions, Generations and the Absence of Flavour Entanglement__
+
+----> <a href="../articles_physics_simplified/the-informational-sector-in-the-yukawa-free-standard-model-massless-chiral-fermions-generations-and-the-absence-of-flavour-entanglement_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
+## Introduction
+
+**The claim.** In the Yukawa-free Standard Model the informational sector is built from massless chiral fermions carrying gauge charges and arbitrary generation labels. Because there is no Yukawa matrix, there is no mass basis and no physical flavour mixing; flavour rotations are unobservable. Consequently there is no flavour–mass entanglement and no flavour-dependent entropy; the only physical species labels are gauge representations and helicity. Entanglement can still arise through gauge interactions, but generation labels are not physical qubits.
+
+**The answer.**
+
+$$
+\boxed{\;
+\mathcal H=\bigotimes_{i=1}^{45}\mathcal H_i,\quad
+\rho_f\ \text{diagonal in gauge/helicity};\qquad
+U(3)^5\ \text{flavour rephasing symmetry};\qquad
+S_f=\frac{7\pi^2}{90}N_{\mathrm{eff}}T^3\ \text{per helicity}.\;}
+$$
+
+## Chiral Fermions and Generations
+
+Each of the $45$ Weyl components is a two-state helicity system in the massless limit, with gauge colour and weak indices. Three generations are identical copies of the same gauge representation. With $Y^u=Y^d=Y^e=0$, the kinetic term is invariant under independent unitary rotations of the generations for each gauge representation; these rotations are global symmetries (up to the axial anomaly). A generation label is therefore a basis choice, not an observable: any state can be relabelled by a unitary transformation on generation space.
+
+The reduced density matrix of the fermion sector is block-diagonal in gauge charges and helicity. There is no mass matrix to correlate flavour with momentum or with the Higgs boson; the Higgs couples only to gauge bosons and to itself. Hence there is no flavour–mass entanglement and no entanglement between generation and mass eigenstates, since no mass eigenstates exist.
+
+## Entropy and Entanglement
+
+For a free massless Weyl component the entropy density per helicity is
+
+$$
+s=\frac{7\pi^2}{90}T^3,
+$$
+
+and with $90$ helicity states the fermion entropy is $s_f=\frac{7\pi^2}{2}T^3$ (from $(2\pi^2/45)(7/8)\cdot90$), plus bosonic contributions. Gauge interactions can entangle colour/weak charge with momentum and with other particles; the entropy production and thermalisation are those of a gauge plasma. Because generations are exact copies and flavour rotations are symmetries, no observable depends on a generation "qubit"; there is no flavour entanglement entropy. The absence of Yukawa couplings also means no CP-violating flavour entanglement and no mixing-induced information.
+
+## Checks
+
+1. $45$ Weyl components, two helicities each, gauge charges only.
+2. $U(3)^5$ generation rephasing symmetry in the Yukawa-free kinetic term.
+3. No mass basis, no flavour–mass entanglement, no physical flavour qubit.
+4. Fermion entropy density $s_f=\frac{7\pi^2}{2}T^3$ in the massless free limit.
+5. Gauge interactions can entangle gauge/helicity degrees of freedom; not generation labels.
+
+## Summary
+
+The informational sector consists of massless chiral fermions with gauge charges and arbitrary generation labels. Flavour rotations are symmetries, so generations carry no physical entanglement and there is no flavour–mass entanglement.
+
+Entropy is that of a massless gauge plasma; gauge interactions can create entanglement in colour, weak and helicity degrees of freedom, but not in an unphysical generation basis.
+
+## Summary of Notation
+
+| Symbol | Meaning |
+|---|---|
+| $D_\mu$ | Covariant derivative, $\partial_\mu-ig_sT^AG^A_\mu-ig\tau^aW^a_\mu/2-ig_{\mathrm Y}YB_\mu$ |
+| $Y^u,Y^d,Y^e$ | Yukawa matrices, all set to zero |
+| $g_s,g,g_{\mathrm Y}$ | Gauge couplings of $\mathrm{SU}(3)_c,\mathrm{SU}(2)_L,\mathrm{U}(1)_Y$ |
+| $45$ | Massless Weyl components over three chiral generations with colour |
+| $v,m_h$ | Vacuum value and Higgs mass; five parameters with the three gauge couplings |
+
+## Extended Review: Derivation, Limits, and Consistency
+
+**The result at equation level.** The informational sector is built from massless chiral fermions carrying gauge charges and arbitrary generation labels; because there is no Yukawa matrix there is no mass basis and no physical flavour mixing, so there is no flavour–mass entanglement and the only physical species labels are gauge representation and helicity. The load-bearing equation is reproduced here to fix signs, normalisations and index placement:
+
+$$
+\boxed{\;
+\mathcal H=\bigotimes_{i=1}^{45}\mathcal H_i,\quad
+\rho_f\ \text{diagonal in gauge/helicity};\qquad
+U(3)^5\ \text{flavour rephasing symmetry};\qquad
+S_f=\frac{7\pi^2}{90}N_{\mathrm{eff}}T^3\ \text{per helicity}.\;}
+$$
+
+In this review the derivation is separated from the result: first the logical steps that force the statement, then the census of fields and parameters, then the consistency audit, then the limits that connect the article to its neighbours, and finally the checks a reader can repeat. The purpose is not to add assumptions but to make the existing statement auditable. Every symbol below has the meaning assigned in the Summary of Notation of the full article; the covariant derivative is $D_\mu=\partial_\mu-ig_sT^AG^A_\mu-ig\tau^aW^a_\mu/2-ig_{\mathrm Y}YB_\mu$ with the sign convention declared in the parent Standard Model articles, so every covariant derivative and field strength in this category has the same sign as in the electroweak and QCD+QED siblings. No dimensionful number survives because the Original Planck Units make every ratio implicit in the letter.
+
+### Derivation in Steps
+
+The statement of this article follows from the field content, the gauge group and the dimension-four census. The steps below make the chain explicit; each step is a finite algebraic or counting operation, not an appeal to a dynamical approximation.
+
+1. Identify the Hilbert space as a tensor product over the $45$ massless Weyl components, each with two helicity states and gauge colour and weak indices.
+2. Note that three generations are identical copies of the same gauge representation; the kinetic term is invariant under independent unitary rotations of generations for each representation, forming the global symmetry $U(3)^5$ (up to the axial anomaly).
+3. Conclude that a generation label is a basis choice, not an observable: any state can be relabelled by a unitary transformation on generation space without changing physical predictions.
+4. Show that the reduced density matrix is block-diagonal in gauge charges and helicity, and that no mass matrix correlates flavour with momentum or with the Higgs because the Higgs couples only to gauge bosons and itself.
+5. Compute the free massless entropy density per helicity $s=\frac{7\pi^2}{90}T^3$; with $90$ helicity states the fermion entropy is $s_f=\frac{7\pi^2}{2}T^3$.
+6. Check that gauge interactions can entangle colour, weak charge and helicity with momentum and with other particles, but no observable depends on a generation qubit.
+
+The order of the steps matters. One first fixes the representations and the symmetry group, because those determine which local operators are allowed. One then writes all independent dimension-four operators invariant under the group, with the fermion content kept chiral and massless. One separates the classical density from the quantum gauge-fixed action: gauge-fixing and ghost terms are not physical and do not enter the census of parameters. One checks that the parameter count is exactly the number of independent coefficients in the allowed operator list, with derived scales such as $\Lambda_{\mathrm{QCD}}$, the vacuum value $v$ where appropriate, and group constants such as $N_c=3$ and $C_F=4/3$ excluded from the count. Finally one verifies that setting all interactions to zero, or deleting the appropriate fields, reproduces the stated particular cases. This is the same procedure used in the QCD, QED, QCD+QED, Electroweak Model and Bosonic Electroweak categories, so the conventions and the counting rules agree across categories.
+
+### The Census and the Parameter Ledger
+
+For the informational sector of the Yukawa-free Standard Model, the field content is fixed once and for all by the Standard Model list: twelve gauge bosons (eight gluons $G^A$, $W^1,W^2,W^3$ and $B$), three chiral generations of Weyl fermions with colour multiplicity where applicable, giving $45$ massless Weyl components, and one complex scalar doublet $H$. The Yukawa matrices are zero, $Y^u=Y^d=Y^e=0$, so no fermion mass term and no $h\bar ff$ vertex is present. The electroweak breaking still gives $v=\sqrt{\mu^2/\lambda}$, $M_W=gv/2$, $M_Z=\sqrt{g^2+g_{\mathrm Y}^2}\,v/2$ and $m_h=\sqrt{2\lambda}\,v$; the photon and the gluons stay massless. The sector depends on the gauge representations and the number of Weyl components; flavour labels are unphysical and no Yukawa or mass parameter enters.
+
+The table below records the census that is used throughout the category.
+
+| item | count | comment |
+|---|---:|---|
+| gauge bosons | $12$ | $8$ gluons, $W^1,W^2,W^3$, $B$ |
+| Weyl fermion components | $45$ | three chiral generations; colour multiplicity included |
+| scalar doublets | $1$ | four real components; three Goldstones eaten |
+| physical parameters | $5$ | $g_s,g,g_{\mathrm Y},v,m_h$ |
+| Yukawa matrices | $0$ | $Y^u=Y^d=Y^e=0$; no fermion masses |
+| theta angle | removed | chiral rephasing of massless quarks |
+
+The load-bearing facts specific to this article are:
+
+- The Hilbert space is $\mathcal H=\bigotimes_{i=1}^{45}\mathcal H_i$ with each factor a two-state massless helicity system carrying gauge charges.
+- The fermion reduced density matrix is diagonal in gauge charge and helicity; generation labels do not appear as physical observables.
+- The global flavour rephasing symmetry of the massless kinetic term is $U(3)^5$ (one $U(3)$ per gauge representation), with the axial $U(1)$ anomalous.
+- The free massless Weyl entropy per helicity is $\frac{7\pi^2}{90}T^3$ and the total fermion entropy is $s_f=\frac{7\pi^2}{2}T^3$ for $90$ helicity states.
+- There is no flavour–mass entanglement, no CP-violating flavour entanglement and no mixing-induced information because no mass basis exists.
+
+Two counting checks eliminate the usual ambiguities. First, the continuous parameters are $g_s$, $g$, $g_{\mathrm Y}$, $v$ and $m_h$: the three gauge couplings, the electroweak scale and the Higgs mass. The vector masses $M_W$ and $M_Z$ are derived from $g,g_{\mathrm Y},v$ and are not independent; the QCD scale $\Lambda_{\mathrm{QCD}}$ is generated by dimensional transmutation and is not independent; the group constants $N_c=3$, $C_F=4/3$ and $C_A=3$ are discrete data of the representation. Second, with massless quarks the angle $\theta_{\mathrm{QCD}}$ multiplies a total derivative and is removed by an axial rephasing, and the CKM matrix is a basis artefact because there is no quark mass basis to compare with the weak basis. Hence there is no physical CP phase in the quark sector and no physical theta angle. Neither an axion nor a right-handed neutrino is added; adding either would enlarge the field list and change the parameter count.
+
+### Consistency Audit
+
+The following audit is the shortest complete check that this article is consistent with the parent Standard Model and with the neighbouring categories.
+
+| check | what is verified | result |
+|---|---|---|
+| field content | gauge bosons, Weyl components, scalar doublet | $12$ gauge bosons, $45$ massless Weyl components, one doublet |
+| Yukawa sector | all Yukawa matrices set to zero | $Y^u=Y^d=Y^e=0$; no fermion mass and no $h\bar ff$ vertex |
+| parameter count | independent continuous parameters | five: $g_s,g,g_{\mathrm Y},v,m_h$ |
+| quantum consistency | anomalies and Ward identities | anomalies cancel generation by generation; BRST/Slavnov–Taylor identities hold |
+| limits | deformations to parents and neighbours | reduces to Standard Model, Electroweak, Bosonic Electroweak, QCD+QED or free layer as stated |
+| information content | Hilbert space and density matrix | $45$ massless Weyl components with gauge and helicity labels; block-diagonal density matrix |
+| flavour | generation labels and entropy | $U(3)^5$ rephasing symmetry; no flavour–mass entanglement; $s_f=7\pi^2T^3/2$ |
+
+The audit is not a repetition of the summary: each row tests a different risk. The field-content row catches a deletion of fermions that would turn the category into Bosonic Electroweak. The Yukawa row catches a spurious mass term or $h\bar ff$ coupling. The parameter row catches a derived scale counted as independent or a removable angle retained as physical. The quantum row catches an anomaly obstruction: because the chiral fermion content is unchanged from the Standard Model, the local anomaly sums vanish generation by generation, and the number of $\mathrm{SU}(2)_L$ doublets is twelve (colour included), so the Witten global anomaly is absent. The limits row catches a mismatch with the siblings: the category is a parameter specialisation, not a field deletion, and it must reduce to QCD+QED when the weak sector is decoupled and to the free layer when all couplings are deleted. None of the rows requires an assumption beyond the definition $Y^u=Y^d=Y^e=0$ and the standard field content.
+
+### Limits and Degenerations
+
+- Restoring the Yukawa matrices breaks the flavour rephasing symmetry and creates a mass basis, making flavour–mass entanglement possible.
+- Deleting the fermions removes the fermionic Hilbert factors and leaves the bosonic informational sector of Bosonic Electroweak.
+- In the free limit the gauge interactions are absent and the fermion density matrix is diagonal in momentum and helicity with no gauge entanglement.
+
+Each limit is a directed boundary of the category rather than an independent model. Turning a Yukawa matrix on deforms the category continuously back to the Standard Model: the fermion mass $m_f=y_fv/\sqrt2$ becomes nonzero, the $h\bar ff$ vertex turns on, the CKM matrix becomes physical once both quark Yukawa matrices are nonzero, the theta angle becomes physical once all quark masses are nonzero, and the top-Yukawa contributions $-6y_t^4+12\lambda y_t^2$ reappear in the Higgs quartic beta function. Deleting the weak sector instead gives massless QCD+QED; deleting colour gauge dynamics gives the Yukawa-free Electroweak Model; deleting all fermions gives Bosonic Electroweak; deleting every coupling gives the Free Layer. These operations are not all of the same type: the Yukawa deformation is a continuous parameter path, while the others are field or interaction deletions. Keeping that distinction sharp avoids the error of describing the category as a bosonic theory or as a free theory.
+
+### Relation to the Rest of the Category
+
+The following internal articles supply the definitions and surrounding results used here:
+
+- [The Chiral Content of the Yukawa-Free Standard Model: Three Generations Without Mass Terms](the-chiral-content-of-the-yukawa-free-standard-model-three-generations-without-mass-terms.html)
+- [The Yukawa-Free Fluid: The Gauge, Scalar and Massless-Fermion Charts and the Multi-Fluid Rule](the-yukawa-free-fluid-the-gauge-scalar-and-massless-fermion-charts-and-the-multi-fluid-rule.html)
+- [The Thermodynamics of the Yukawa-Free Standard Model: The Gauge-Higgs-Massless-Fermion Plasma and the Electroweak Phase Transition](the-thermodynamics-of-the-yukawa-free-standard-model-the-gauge-higgs-massless-fermion-plasma-and-the-electroweak-phase-transition.html)
+
+Within the 21-slot architecture this article plays its declared role: it presupposes the preceding slots (Origin, Fields and Representations, Density and Action, Field Equation, Solutions) and supplies the input to the following slots (Promotion, Chain, Diagram and Cross Section, Regulator and Subtraction, One-Loop Coefficient, Effective Theory, Gauge Promotion and Axioms, Fluid and Thermodynamic equations, Informational Sector, Neighbours, Particular Cases, Approximations). The architecture is common to every category, so the same slot in the Bosonic Electroweak, Electroweak Model and QCD+QED categories can be read side by side. The physics differences are always traceable to two rules: fermions remain massless and chiral (unlike Bosonic Electroweak, which deletes them), and all gauge interactions remain (unlike the Free Layer, which deletes them). Every statement about pure gauge dynamics with massless quarks therefore matches QCD+QED, and every statement about vector and Higgs masses matches the Electroweak Model and Bosonic Electroweak once the fermion-loop contributions to gauge beta functions are retained.
+
+### Worked Checks
+
+1. Count $45$ Weyl components with two helicity states each, all massless and carrying gauge charges.
+2. Verify that the $U(3)^5$ generation rephasing symmetry leaves the kinetic term invariant.
+3. Check that the reduced density matrix is diagonal in gauge charge and helicity and that no mass basis exists.
+4. Check the fermion entropy density: $s_f=\frac{7\pi^2}{2}T^3$ from $90$ helicity states and the $7/8$ fermionic weight.
+
+A reader can repeat each check with the stated conventions. The covariant derivative is $D_\mu=\partial_\mu-ig_sT^AG^A_\mu-ig\tau^aW^a_\mu/2-ig_{\mathrm Y}YB_\mu$; the field strengths are $G^A_{\mu\nu}=\partial_\mu G^A_\nu-\partial_\nu G^A_\mu+g_sf^{ABC}G^B_\mu G^C_\nu$, $W^a_{\mu\nu}=\partial_\mu W^a_\nu-\partial_\nu W^a_\mu+g\epsilon^{abc}W^b_\mu W^c_\nu$ and $B_{\mu\nu}=\partial_\mu B_\nu-\partial_\nu B_\mu$; the scalar potential is $V=-\mu^2H^\dagger H+\lambda(H^\dagger H)^2$ with $v^2=\mu^2/\lambda$ and $m_h^2=2\lambda v^2$. The fermion kinetic term is $\sum_f\bar\psi_f iD\!\!\!/\psi_f$ with the colour index contracted on quarks and no mass term. Any sign discrepancy in a draft can be traced to one of three places: an overall sign in the covariant derivative, the sign of the structure-constant term in the field strength, or the mostly-minus metric sign on summed Lorentz pairs; the convention stated here is the one used across the parent Standard Model and the electroweak siblings.
+
+### What Would Change the Answer
+
+The answer would change if any of the defining specialisations were relaxed. Restoring $Y^u,Y^d,Y^e$ gives fermion masses, flavour mixing, a physical CP phase and top-Yukawa terms in the quartic beta function. Adding a right-handed neutrino and a neutrino Yukawa matrix enlarges the field list and introduces a PMNS matrix; adding a Majorana mass would go beyond the Dirac Standard Model and introduce lepton-number violation. Adding an axion would make $\theta_{\mathrm{QCD}}$ a dynamical field and introduce a new light pseudoscalar. Changing the scalar sector to a composite Higgs or adding extra generations, leptoquarks or dark sectors would add fields and parameters. Changing the gauge group to a different global form or adding a discrete theta term would change the classification of the topological sector. None of these deformations is part of the category as defined; each is a different effective theory or a different model, and the category boundary is exactly the five-parameter specialisation with the field content of the Standard Model and all Yukawa matrices zero.
+
+### Sign, Factor and Convention Notes
+
+Three conventions are load-bearing and are stated once here so that they are not re-derived inconsistently in different slots. First, the metric and index rule: every summed index is written low and $\sum_\mu X_\mu Y_\mu=-X\cdot Y$; a reader comparing with a mostly-minus component text finds a sign on summed pairs and the same physics. Second, the generators: $\mathrm{Tr}(T^AT^B)=\frac12\delta^{AB}$ in the fundamental of $\mathrm{SU}(3)_c$, $\mathrm{Tr}(\tau^a\tau^b)=2\delta^{ab}$ for the Pauli matrices with $T^a=\tau^a/2$, and the hypercharge normalisation $Y_H=1/2$ for the Higgs doublet; these fix the normalisations of the curvature squares and of the gauge vertices. Third, the counting of degrees of freedom: massless vectors have two polarisations, massive vectors have three, a real scalar has one, and each Weyl component carries one helicity state; the $45$ Weyl components therefore give $90$ helicity states when particle and antiparticle are counted, and the massless-fermion thermal weights carry the Fermi factor $7/8$ relative to bosons. The theta angle, where mentioned for comparison with the massive-quark parent, is $\theta_{\mathrm{QCD}}g_s^2G\tilde G/(32\pi^2)$ with $\tilde G^{A}_{\mu\nu}=\frac12\varepsilon_{\mu\nu\rho\sigma}G^{A\rho\sigma}$; in this category the angle is removed by chiral rephasing because the quarks are massless. These conventions agree with the Standard Model, Electroweak Model, Bosonic Electroweak and QCD+QED articles; no article in the category declares an alternative.
+
+### Cross-Checks Against the Parent and Siblings
+
+The audit stated above pairs with the parent and the neighbouring categories without changing the field content. For this slot the load-bearing checks are: Information content: Hilbert space and density matrix — $45$ massless Weyl components with gauge and helicity labels; block-diagonal density matrix. Flavour: generation labels and entropy — $U(3)^5$ rephasing symmetry; no flavour–mass entanglement; $s_f=7\pi^2T^3/2$. Restoring $Y^u,Y^d,Y^e$ deforms the category continuously to the Standard Model parent, with $m_f=y_fv/\sqrt2$, physical CKM mixing once the quark masses are non-degenerate, and the top-Yukawa terms $12\lambda y_t^2-6y_t^4$ in $\beta_\lambda$. Deleting fields or interactions gives the Bosonic Electroweak, massless QCD+QED, Yukawa-free Electroweak and Free Layer boundaries described above, with the parameter count changed according to the deleted content. In every comparison the massless chiral fermions remain present unless the boundary explicitly deletes them, so gauge beta functions keep the fermion-loop contributions $b_3=-7$, $b_2=-19/6$ and $b_Y=41/6$ whenever the corresponding gauge group and matter are retained. The covariant derivative and field strengths are the same as in the parent and siblings: $D_\mu=\partial_\mu-ig_sT^AG^A_\mu-ig\tau^aW^a_\mu/2-ig_{\mathrm Y}YB_\mu$, $G^A_{\mu\nu}=\partial_\mu G^A_\nu-\partial_\nu G^A_\mu+g_sf^{ABC}G^B_\mu G^C_\nu$, $W^a_{\mu\nu}=\partial_\mu W^a_\nu-\partial_\nu W^a_\mu+g\epsilon^{abc}W^b_\mu W^c_\nu$ and $B_{\mu\nu}=\partial_\mu B_\nu-\partial_\nu B_\mu$.
+
+## Further Reading
+
+- [The Chiral Content of the Yukawa-Free Standard Model: Three Generations Without Mass Terms](the-chiral-content-of-the-yukawa-free-standard-model-three-generations-without-mass-terms.html). Sibling article in the same category.
+- [The Yukawa-Free Fluid: The Gauge, Scalar and Massless-Fermion Charts and the Multi-Fluid Rule](the-yukawa-free-fluid-the-gauge-scalar-and-massless-fermion-charts-and-the-multi-fluid-rule.html). Sibling article in the same category.
+- [The Thermodynamics of the Yukawa-Free Standard Model: The Gauge-Higgs-Massless-Fermion Plasma and the Electroweak Phase Transition](the-thermodynamics-of-the-yukawa-free-standard-model-the-gauge-higgs-massless-fermion-plasma-and-the-electroweak-phase-transition.html). Sibling article in the same category.

@@ -1,0 +1,169 @@
+# __Deformations of the Yukawa-Free Standard Model: Restoring Yukawa Couplings, Right-Handed Neutrinos and Flavour Thresholds__
+
+----> <a href="../articles_physics_simplified/deformations-of-the-yukawa-free-standard-model-restoring-yukawa-couplings-right-handed-neutrinos-and-flavour-thresholds_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
+## Introduction
+
+**The claim.** The deformations of the Yukawa-free Standard Model are turning on Yukawa couplings $Y^u,Y^d,Y^e$, adding right-handed neutrinos with a neutrino Yukawa matrix, and introducing flavour thresholds. Turning on Yukawa matrices deforms the five-parameter category continuously back to the Standard Model and generates fermion masses, CKM/PMNS mixing and top-Yukawa loop effects.
+
+**The answer.**
+
+$$
+\boxed{\;
+Y^u,Y^d,Y^e\neq0:\quad m_f=\frac{y_fv}{\sqrt2},\quad
+m_f\text{ thresholds},\quad
+\beta_\lambda\supset 12\lambda y_t^2-6y_t^4;\qquad
+Y^\nu\neq0:\quad \text{right-handed neutrino and PMNS}.\;}
+$$
+
+## Restoring Yukawa Couplings
+
+The Yukawa block is
+
+$$
+\mathcal L_Y=-\bar Q_LY^dHd_R-\bar Q_LY^u\widetilde H u_R-\bar L_LY^eHe_R+\bar L_LY^\nu\widetilde H\nu_R+\mathrm{h.c.}
+$$
+
+In the quark sector $Y^u,Y^d$ can be diagonalised by independent left/right unitary rotations, leaving the CKM matrix $V=U_{uL}^\dagger U_{dL}$, with four physical parameters (three angles and one phase) if CP violation is present. Charged-lepton Yukawa $Y^e$ gives charged-lepton masses and, when combined with $Y^\nu$, a PMNS matrix. The nine charged-fermion masses become nonzero; the Higgs obtains couplings $h\bar ff$ and Goldstone–fermion couplings; threshold corrections to $g_s,g,g_{\mathrm Y}$ and to $\lambda$ appear at scales of the fermion masses. In particular the top quark becomes heavy, $m_t=y_tv/\sqrt2$, and the top-Yukawa term $-6y_t^4+12\lambda y_t^2$ reappears in $\beta_\lambda$.
+
+## Right-Handed Neutrinos and Flavour Thresholds
+
+The Standard Model without right-handed neutrinos has no neutrino mass. Adding $\nu_R$ with $Y^\nu$ generates Dirac neutrino masses and a physical PMNS matrix; adding a Majorana mass for $\nu_R$ would give a seesaw and lepton-number violation beyond the Standard Model. In this category no right-handed neutrino is present, so the deformation to nonzero $Y^\nu$ requires adding a field. Once fermions are massive, flavour thresholds appear: the top threshold changes the running of $g_s,g,g_{\mathrm Y},\lambda$; heavy flavours decouple below their masses; the CKM matrix becomes physical and a CP phase appears. The theta angle ceases to be removable by a chiral rephasing once all quark masses are nonzero, so a physical $\theta_{\mathrm{QCD}}$ reappears.
+
+## Checks
+
+1. Turning on $Y^{u,d,e}$ restores all nine charged-fermion masses and CKM.
+2. Top Yukawa restores $-6y_t^4+12\lambda y_t^2$ in $\beta_\lambda$.
+3. Flavour thresholds and decoupling appear when fermions are massive.
+4. Right-handed neutrino requires a new field; $Y^\nu$ gives Dirac masses and PMNS.
+5. Theta becomes physical when all quark masses are nonzero.
+
+## Summary
+
+Turning on the Yukawa matrices deforms the category continuously to the Standard Model, giving fermion masses, CKM mixing, threshold corrections and the top-Yukawa contribution to the Higgs running. Adding a right-handed neutrino adds neutrino masses and PMNS mixing.
+
+## Summary of Notation
+
+| Symbol | Meaning |
+|---|---|
+| $D_\mu$ | Covariant derivative, $\partial_\mu-ig_sT^AG^A_\mu-ig\tau^aW^a_\mu/2-ig_{\mathrm Y}YB_\mu$ |
+| $Y^u,Y^d,Y^e$ | Yukawa matrices, all set to zero |
+| $g_s,g,g_{\mathrm Y}$ | Gauge couplings of $\mathrm{SU}(3)_c,\mathrm{SU}(2)_L,\mathrm{U}(1)_Y$ |
+| $45$ | Massless Weyl components over three chiral generations with colour |
+| $v,m_h$ | Vacuum value and Higgs mass; five parameters with the three gauge couplings |
+
+## Extended Review: Derivation, Limits, and Consistency
+
+**The result at equation level.** The deformations are turning on Yukawa couplings $Y^u,Y^d,Y^e$, adding right-handed neutrinos with a neutrino Yukawa matrix, and introducing flavour thresholds; turning on the Yukawa matrices deforms the five-parameter theory into the Standard Model with fermion masses and a physical CKM matrix. The load-bearing equation is reproduced here to fix signs, normalisations and index placement:
+
+$$
+\boxed{\;
+Y^u,Y^d,Y^e\neq0:\quad m_f=\frac{y_fv}{\sqrt2},\quad
+m_f\text{ thresholds},\quad
+\beta_\lambda\supset 12\lambda y_t^2-6y_t^4;\qquad
+Y^\nu\neq0:\quad \text{right-handed neutrino and PMNS}.\;}
+$$
+
+In this review the derivation is separated from the result: first the logical steps that force the statement, then the census of fields and parameters, then the consistency audit, then the limits that connect the article to its neighbours, and finally the checks a reader can repeat. The purpose is not to add assumptions but to make the existing statement auditable. Every symbol below has the meaning assigned in the Summary of Notation of the full article; the covariant derivative is $D_\mu=\partial_\mu-ig_sT^AG^A_\mu-ig\tau^aW^a_\mu/2-ig_{\mathrm Y}YB_\mu$ with the sign convention declared in the parent Standard Model articles, so every covariant derivative and field strength in this category has the same sign as in the electroweak and QCD+QED siblings. No dimensionful number survives because the Original Planck Units make every ratio implicit in the letter.
+
+### Derivation in Steps
+
+The statement of this article follows from the field content, the gauge group and the dimension-four census. The steps below make the chain explicit; each step is a finite algebraic or counting operation, not an appeal to a dynamical approximation.
+
+1. Turn on $Y^u,Y^d,Y^e$: the fermions acquire masses $m_f=y_fv/\sqrt2$, the $h\bar ff$ and Goldstone–fermion vertices appear, and the Higgs quartic beta function gains $12\lambda y_t^2-6y_t^4$.
+2. Thresholds appear at each fermion mass; in particular the top threshold enters gauge and scalar running and precision observables.
+3. The CKM matrix becomes physical when both up and down quark Yukawa matrices are nonzero and non-degenerate; a physical CP phase appears.
+4. With massive quarks the theta angle can no longer be removed by chiral rephasing, so $\theta_{\mathrm{QCD}}$ becomes a physical parameter unless an axion or other mechanism is added.
+5. Add right-handed neutrinos with a neutrino Yukawa matrix $Y^\nu$: this introduces a Dirac neutrino mass and, with a Majorana mass, the seesaw mechanism; right-handed neutrinos are absent in the category.
+6. Introduce flavour thresholds by giving the Yukawa matrices hierarchical or split eigenvalues; each threshold changes the running and can generate flavour-changing effects.
+
+The order of the steps matters. One first fixes the representations and the symmetry group, because those determine which local operators are allowed. One then writes all independent dimension-four operators invariant under the group, with the fermion content kept chiral and massless. One separates the classical density from the quantum gauge-fixed action: gauge-fixing and ghost terms are not physical and do not enter the census of parameters. One checks that the parameter count is exactly the number of independent coefficients in the allowed operator list, with derived scales such as $\Lambda_{\mathrm{QCD}}$, the vacuum value $v$ where appropriate, and group constants such as $N_c=3$ and $C_F=4/3$ excluded from the count. Finally one verifies that setting all interactions to zero, or deleting the appropriate fields, reproduces the stated particular cases. This is the same procedure used in the QCD, QED, QCD+QED, Electroweak Model and Bosonic Electroweak categories, so the conventions and the counting rules agree across categories.
+
+### The Census and the Parameter Ledger
+
+For the deformations of the Yukawa-free Standard Model, the field content is fixed once and for all by the Standard Model list: twelve gauge bosons (eight gluons $G^A$, $W^1,W^2,W^3$ and $B$), three chiral generations of Weyl fermions with colour multiplicity where applicable, giving $45$ massless Weyl components, and one complex scalar doublet $H$. The Yukawa matrices are zero, $Y^u=Y^d=Y^e=0$, so no fermion mass term and no $h\bar ff$ vertex is present. The electroweak breaking still gives $v=\sqrt{\mu^2/\lambda}$, $M_W=gv/2$, $M_Z=\sqrt{g^2+g_{\mathrm Y}^2}\,v/2$ and $m_h=\sqrt{2\lambda}\,v$; the photon and the gluons stay massless. Restoring Yukawa matrices adds fermion masses and mixing parameters; adding right-handed neutrinos adds neutrino masses, mixing and a Majorana scale; the deformations increase the parameter count beyond the five $g_s,g,g_{\mathrm Y},v,m_h$ of the Yukawa-free category.
+
+The table below records the census that is used throughout the category.
+
+| item | count | comment |
+|---|---:|---|
+| gauge bosons | $12$ | $8$ gluons, $W^1,W^2,W^3$, $B$ |
+| Weyl fermion components | $45$ | three chiral generations; colour multiplicity included |
+| scalar doublets | $1$ | four real components; three Goldstones eaten |
+| physical parameters | $5$ | $g_s,g,g_{\mathrm Y},v,m_h$ |
+| Yukawa matrices | $0$ | $Y^u=Y^d=Y^e=0$; no fermion masses |
+| theta angle | removed | chiral rephasing of massless quarks |
+
+The load-bearing facts specific to this article are:
+
+- Restoring Yukawa matrices gives $m_f=y_fv/\sqrt2$, $h\bar ff$ couplings, physical CKM mixing and the top-Yukawa terms $12\lambda y_t^2-6y_t^4$ in $\beta_\lambda$.
+- Flavour thresholds appear at the fermion masses; the top threshold is the largest and changes the electroweak precision observables and the Higgs quartic running.
+- With all quarks massive, $\theta_{\mathrm{QCD}}$ becomes physical unless removed by an additional mechanism such as an axion.
+- Right-handed neutrinos with $Y^\nu\neq0$ add Dirac neutrino masses and, with a Majorana mass, the seesaw mechanism; they are not present in the Yukawa-free category.
+- The deformations increase the parameter count beyond the five $g_s,g,g_{\mathrm Y},v,m_h$ and can introduce new sources of CP violation.
+
+Two counting checks eliminate the usual ambiguities. First, the continuous parameters are $g_s$, $g$, $g_{\mathrm Y}$, $v$ and $m_h$: the three gauge couplings, the electroweak scale and the Higgs mass. The vector masses $M_W$ and $M_Z$ are derived from $g,g_{\mathrm Y},v$ and are not independent; the QCD scale $\Lambda_{\mathrm{QCD}}$ is generated by dimensional transmutation and is not independent; the group constants $N_c=3$, $C_F=4/3$ and $C_A=3$ are discrete data of the representation. Second, with massless quarks the angle $\theta_{\mathrm{QCD}}$ multiplies a total derivative and is removed by an axial rephasing, and the CKM matrix is a basis artefact because there is no quark mass basis to compare with the weak basis. Hence there is no physical CP phase in the quark sector and no physical theta angle. Neither an axion nor a right-handed neutrino is added; adding either would enlarge the field list and change the parameter count.
+
+### Consistency Audit
+
+The following audit is the shortest complete check that this article is consistent with the parent Standard Model and with the neighbouring categories.
+
+| check | what is verified | result |
+|---|---|---|
+| field content | gauge bosons, Weyl components, scalar doublet | $12$ gauge bosons, $45$ massless Weyl components, one doublet |
+| Yukawa sector | all Yukawa matrices set to zero | $Y^u=Y^d=Y^e=0$; no fermion mass and no $h\bar ff$ vertex |
+| parameter count | independent continuous parameters | five: $g_s,g,g_{\mathrm Y},v,m_h$ |
+| quantum consistency | anomalies and Ward identities | anomalies cancel generation by generation; BRST/Slavnov–Taylor identities hold |
+| limits | deformations to parents and neighbours | reduces to Standard Model, Electroweak, Bosonic Electroweak, QCD+QED or free layer as stated |
+| Yukawa restoration | fermion masses and CKM | $m_f=y_fv/\sqrt2$; physical CKM and top-Yukawa beta terms restored |
+| new fields and thresholds | right-handed neutrinos and flavour thresholds | neutrino Yukawa and seesaw; thresholds at fermion masses; theta physical unless axion added |
+
+The audit is not a repetition of the summary: each row tests a different risk. The field-content row catches a deletion of fermions that would turn the category into Bosonic Electroweak. The Yukawa row catches a spurious mass term or $h\bar ff$ coupling. The parameter row catches a derived scale counted as independent or a removable angle retained as physical. The quantum row catches an anomaly obstruction: because the chiral fermion content is unchanged from the Standard Model, the local anomaly sums vanish generation by generation, and the number of $\mathrm{SU}(2)_L$ doublets is twelve (colour included), so the Witten global anomaly is absent. The limits row catches a mismatch with the siblings: the category is a parameter specialisation, not a field deletion, and it must reduce to QCD+QED when the weak sector is decoupled and to the free layer when all couplings are deleted. None of the rows requires an assumption beyond the definition $Y^u=Y^d=Y^e=0$ and the standard field content.
+
+### Limits and Degenerations
+
+- Setting the new Yukawa couplings and right-handed neutrino masses to zero returns the five-parameter Yukawa-free Standard Model.
+- If the Yukawa matrices are restored but the quark masses are kept degenerate, CKM remains unphysical until the degeneracy is lifted.
+- Adding an axion instead of a physical theta angle keeps the strong CP problem solved while restoring massive fermions.
+
+Each limit is a directed boundary of the category rather than an independent model. Turning a Yukawa matrix on deforms the category continuously back to the Standard Model: the fermion mass $m_f=y_fv/\sqrt2$ becomes nonzero, the $h\bar ff$ vertex turns on, the CKM matrix becomes physical once both quark Yukawa matrices are nonzero, the theta angle becomes physical once all quark masses are nonzero, and the top-Yukawa contributions $-6y_t^4+12\lambda y_t^2$ reappear in the Higgs quartic beta function. Deleting the weak sector instead gives massless QCD+QED; deleting colour gauge dynamics gives the Yukawa-free Electroweak Model; deleting all fermions gives Bosonic Electroweak; deleting every coupling gives the Free Layer. These operations are not all of the same type: the Yukawa deformation is a continuous parameter path, while the others are field or interaction deletions. Keeping that distinction sharp avoids the error of describing the category as a bosonic theory or as a free theory.
+
+### Relation to the Rest of the Category
+
+The following internal articles supply the definitions and surrounding results used here:
+
+- [The CKM Matrix in the Yukawa-Free Standard Model: A Basis Artefact and No CP Phase](the-ckm-matrix-in-the-yukawa-free-standard-model-a-basis-artefact-and-no-cp-phase.html)
+- [The Neighbouring Objects of the Yukawa-Free Standard Model: Standard Model, Bosonic Electroweak, QCD+QED and the Free Layer](the-neighbouring-objects-of-the-yukawa-free-standard-model-standard-model-bosonic-electroweak-qcd-qed-and-the-free-layer.html)
+- [Branches Not Taken in the Yukawa-Free Standard Model: Composite Higgs, Non-Zero Theta and the Massive-Fermion Route](branches-not-taken-in-the-yukawa-free-standard-model-composite-higgs-non-zero-theta-and-the-massive-fermion-route.html)
+
+Within the 21-slot architecture this article plays its declared role: it presupposes the preceding slots (Origin, Fields and Representations, Density and Action, Field Equation, Solutions) and supplies the input to the following slots (Promotion, Chain, Diagram and Cross Section, Regulator and Subtraction, One-Loop Coefficient, Effective Theory, Gauge Promotion and Axioms, Fluid and Thermodynamic equations, Informational Sector, Neighbours, Particular Cases, Approximations). The architecture is common to every category, so the same slot in the Bosonic Electroweak, Electroweak Model and QCD+QED categories can be read side by side. The physics differences are always traceable to two rules: fermions remain massless and chiral (unlike Bosonic Electroweak, which deletes them), and all gauge interactions remain (unlike the Free Layer, which deletes them). Every statement about pure gauge dynamics with massless quarks therefore matches QCD+QED, and every statement about vector and Higgs masses matches the Electroweak Model and Bosonic Electroweak once the fermion-loop contributions to gauge beta functions are retained.
+
+### Worked Checks
+
+1. Check the mass relation $m_f=y_fv/\sqrt2$ and the restoration of the $h\bar ff$ coupling.
+2. Check the beta-function deformation: $12\lambda y_t^2-6y_t^4$ appears in $\beta_\lambda$ when $y_t\neq0$.
+3. Check that CKM becomes physical only when both up and down quark Yukawa matrices are non-degenerate.
+4. Check that theta becomes physical with massive quarks unless an axion or other mechanism is added.
+
+A reader can repeat each check with the stated conventions. The covariant derivative is $D_\mu=\partial_\mu-ig_sT^AG^A_\mu-ig\tau^aW^a_\mu/2-ig_{\mathrm Y}YB_\mu$; the field strengths are $G^A_{\mu\nu}=\partial_\mu G^A_\nu-\partial_\nu G^A_\mu+g_sf^{ABC}G^B_\mu G^C_\nu$, $W^a_{\mu\nu}=\partial_\mu W^a_\nu-\partial_\nu W^a_\mu+g\epsilon^{abc}W^b_\mu W^c_\nu$ and $B_{\mu\nu}=\partial_\mu B_\nu-\partial_\nu B_\mu$; the scalar potential is $V=-\mu^2H^\dagger H+\lambda(H^\dagger H)^2$ with $v^2=\mu^2/\lambda$ and $m_h^2=2\lambda v^2$. The fermion kinetic term is $\sum_f\bar\psi_f iD\!\!\!/\psi_f$ with the colour index contracted on quarks and no mass term. Any sign discrepancy in a draft can be traced to one of three places: an overall sign in the covariant derivative, the sign of the structure-constant term in the field strength, or the mostly-minus metric sign on summed Lorentz pairs; the convention stated here is the one used across the parent Standard Model and the electroweak siblings.
+
+### What Would Change the Answer
+
+The answer would change if any of the defining specialisations were relaxed. Restoring $Y^u,Y^d,Y^e$ gives fermion masses, flavour mixing, a physical CP phase and top-Yukawa terms in the quartic beta function. Adding a right-handed neutrino and a neutrino Yukawa matrix enlarges the field list and introduces a PMNS matrix; adding a Majorana mass would go beyond the Dirac Standard Model and introduce lepton-number violation. Adding an axion would make $\theta_{\mathrm{QCD}}$ a dynamical field and introduce a new light pseudoscalar. Changing the scalar sector to a composite Higgs or adding extra generations, leptoquarks or dark sectors would add fields and parameters. Changing the gauge group to a different global form or adding a discrete theta term would change the classification of the topological sector. None of these deformations is part of the category as defined; each is a different effective theory or a different model, and the category boundary is exactly the five-parameter specialisation with the field content of the Standard Model and all Yukawa matrices zero.
+
+### Sign, Factor and Convention Notes
+
+Three conventions are load-bearing and are stated once here so that they are not re-derived inconsistently in different slots. First, the metric and index rule: every summed index is written low and $\sum_\mu X_\mu Y_\mu=-X\cdot Y$; a reader comparing with a mostly-minus component text finds a sign on summed pairs and the same physics. Second, the generators: $\mathrm{Tr}(T^AT^B)=\frac12\delta^{AB}$ in the fundamental of $\mathrm{SU}(3)_c$, $\mathrm{Tr}(\tau^a\tau^b)=2\delta^{ab}$ for the Pauli matrices with $T^a=\tau^a/2$, and the hypercharge normalisation $Y_H=1/2$ for the Higgs doublet; these fix the normalisations of the curvature squares and of the gauge vertices. Third, the counting of degrees of freedom: massless vectors have two polarisations, massive vectors have three, a real scalar has one, and each Weyl component carries one helicity state; the $45$ Weyl components therefore give $90$ helicity states when particle and antiparticle are counted, and the massless-fermion thermal weights carry the Fermi factor $7/8$ relative to bosons. The theta angle, where mentioned for comparison with the massive-quark parent, is $\theta_{\mathrm{QCD}}g_s^2G\tilde G/(32\pi^2)$ with $\tilde G^{A}_{\mu\nu}=\frac12\varepsilon_{\mu\nu\rho\sigma}G^{A\rho\sigma}$; in this category the angle is removed by chiral rephasing because the quarks are massless. These conventions agree with the Standard Model, Electroweak Model, Bosonic Electroweak and QCD+QED articles; no article in the category declares an alternative.
+
+### Cross-Checks Against the Parent and Siblings
+
+The audit stated above pairs with the parent and the neighbouring categories without changing the field content. For this slot the load-bearing checks are: Yukawa restoration: fermion masses and CKM — $m_f=y_fv/\sqrt2$; physical CKM and top-Yukawa beta terms restored. New fields and thresholds: right-handed neutrinos and flavour thresholds — neutrino Yukawa and seesaw; thresholds at fermion masses; theta physical unless axion added. Restoring $Y^u,Y^d,Y^e$ deforms the category continuously to the Standard Model parent, with $m_f=y_fv/\sqrt2$, physical CKM mixing once the quark masses are non-degenerate, and the top-Yukawa terms $12\lambda y_t^2-6y_t^4$ in $\beta_\lambda$. Deleting fields or interactions gives the Bosonic Electroweak, massless QCD+QED, Yukawa-free Electroweak and Free Layer boundaries described above, with the parameter count changed according to the deleted content. In every comparison the massless chiral fermions remain present unless the boundary explicitly deletes them, so gauge beta functions keep the fermion-loop contributions $b_3=-7$, $b_2=-19/6$ and $b_Y=41/6$ whenever the corresponding gauge group and matter are retained. The covariant derivative and field strengths are the same as in the parent and siblings: $D_\mu=\partial_\mu-ig_sT^AG^A_\mu-ig\tau^aW^a_\mu/2-ig_{\mathrm Y}YB_\mu$, $G^A_{\mu\nu}=\partial_\mu G^A_\nu-\partial_\nu G^A_\mu+g_sf^{ABC}G^B_\mu G^C_\nu$, $W^a_{\mu\nu}=\partial_\mu W^a_\nu-\partial_\nu W^a_\mu+g\epsilon^{abc}W^b_\mu W^c_\nu$ and $B_{\mu\nu}=\partial_\mu B_\nu-\partial_\nu B_\mu$.
+
+## Further Reading
+
+- [The CKM Matrix in the Yukawa-Free Standard Model: A Basis Artefact and No CP Phase](the-ckm-matrix-in-the-yukawa-free-standard-model-a-basis-artefact-and-no-cp-phase.html). Sibling article in the same category.
+- [The Neighbouring Objects of the Yukawa-Free Standard Model: Standard Model, Bosonic Electroweak, QCD+QED and the Free Layer](the-neighbouring-objects-of-the-yukawa-free-standard-model-standard-model-bosonic-electroweak-qcd-qed-and-the-free-layer.html). Sibling article in the same category.
+- [Branches Not Taken in the Yukawa-Free Standard Model: Composite Higgs, Non-Zero Theta and the Massive-Fermion Route](branches-not-taken-in-the-yukawa-free-standard-model-composite-higgs-non-zero-theta-and-the-massive-fermion-route.html). Sibling article in the same category.

@@ -17,7 +17,7 @@ $$
 =-\frac14 F^A_{\mu\nu}F^{A\mu\nu}-\frac14 F^Z_{\mu\nu}F^{Z\mu\nu}
 -\frac14 F^W_{\mu\nu}F^{W\mu\nu\dagger}
 +\frac{M_Z^2}{2}Z_\mu Z^\mu+M_W^2 W^+_\mu W^{-\mu}
-+\bar\psi(i\not\partial-m_\psi)\psi+\frac12(\partial h)^2-\frac12m_h^2h^2
++\bar\psi(\mathbf D_\partial-m_\psi)\psi+\frac12(\partial h)^2-\frac12m_h^2h^2
 \;}
 $$
 
@@ -46,7 +46,7 @@ $$
 =-\frac14 F^A_{\mu\nu}F^{A\mu\nu}-\frac14 F^Z_{\mu\nu}F^{Z\mu\nu}
 -\frac14 F^W_{\mu\nu}F^{W\mu\nu\dagger}
 +\frac{M_Z^2}{2}Z_\mu Z^\mu+M_W^2 W^+_\mu W^{-\mu}
-+\bar\psi(i\not\partial-m_\psi)\psi+\frac12(\partial h)^2-\frac12m_h^2h^2
++\bar\psi(\mathbf D_\partial-m_\psi)\psi+\frac12(\partial h)^2-\frac12m_h^2h^2
 \;}
 $$
 

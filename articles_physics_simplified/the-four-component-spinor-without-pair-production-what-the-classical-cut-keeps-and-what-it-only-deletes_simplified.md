@@ -9,7 +9,7 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 
 $$
 \boxed{\;
-\bigl(i\mathbf{g}_\mu\partial_\mu+e\mathbf{g}_\mu A_\mu-m\bigr)\psi=0\ \text{with}\ \psi\in\mathbb{C}^{4},
+\bigl(\mathbf D_\partial+e\sum_\mu\varepsilon_\mu\mathbf{g}_\mu A_\mu-m\bigr)\psi=0\ \text{with}\ \psi\in\mathbb{C}^{4},
 \qquad
 \sigma_{\mathrm{pair}}\propto\alpha^{2}\ \text{deleted},
 \qquad
@@ -45,7 +45,7 @@ Restricting to positive energy makes the energy bounded and the theory consisten
 ### 5. What survives, term by term
 
 $$
-\bigl(i\mathbf{g}_\mu\partial_\mu+e\mathbf{g}_\mu A_\mu-m\bigr)\psi=0
+\bigl(\mathbf D_\partial+e\sum_\mu\varepsilon_\mu\mathbf{g}_\mu A_\mu-m\bigr)\psi=0
 \quad\Longrightarrow\quad
 \bigl(D^{2}+\tfrac{e}{2}S_{\mu\nu}F_{\mu\nu}+m^{2}\bigr)\psi=0 .
 $$

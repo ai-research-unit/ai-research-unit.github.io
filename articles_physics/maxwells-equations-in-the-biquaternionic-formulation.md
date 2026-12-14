@@ -843,8 +843,8 @@ This is the natural generalization of the $i r'_t$ structure. The electromagneti
 9. **The energy density.** $\tilde F\tilde F^{*}=(i\vec E-c\vec B)(-i\vec E-c\vec B)=\vec E^2+c^2\mu^2\vec H^2$, the cross terms cancelling, and $\tfrac{\epsilon}{2}$ of it is $\tfrac12(\epsilon\vec E^2+\mu\vec H^2)$ because $\epsilon c^2\mu^2=\mu$.
 10. **The flux form.** The same product is $\tfrac{2W}{\epsilon}e_t+\tfrac{2i}{c}\vec S$: scalar part $2W/\epsilon$, vector part $2i\vec S/c$.
 11. **The boost.** $\cosh\theta_{\mathrm{rap}}=1/\sqrt{1-v_b^{2}}$, and $\langle\tilde U\rangle_{\natural}=\cosh^2\frac{\theta_{\mathrm{rap}}}{2}-\sinh^2\frac{\theta_{\mathrm{rap}}}{2}=1$, so $\tilde U^{\natural}=\tilde U^{-1}$.
-12. **The generator squares.** $(iL_aR_b)^2=-L_{a^2}R_{b^2}$ gives $\gamma_0^2=-L_{e_t}R_{\vec e_x^2}=+I_4$ and $\gamma_1^2=-L_{\vec e_x^2}R_{\vec e_y^2}=-I_4$.
-13. **The four-generator product.** $\vec e_x\vec e_y\vec e_z e_t=-e_t$ on the left, $\vec e_y\vec e_y\vec e_y\vec e_x=\vec e_z$ on the right and $i^4=1$ make $\gamma_0\gamma_1\gamma_2\gamma_3=-L_{e_t}R_{\vec e_z}=-i\gamma_5$.
+12. **The generator squares.** $(iL_aR_b)^2=-L_{a^2}R_{b^2}$ gives $\mathbf{g}_t^2=-L_{e_t}R_{\vec e_x^2}=+I_4$ and $\mathbf{g}_x^2=-L_{\vec e_x^2}R_{\vec e_y^2}=-I_4$.
+13. **The four-generator product.** $\vec e_x\vec e_y\vec e_z e_t=-e_t$ on the left, $\vec e_y\vec e_y\vec e_y\vec e_x=\vec e_z$ on the right and $i^4=1$ make $\mathbf{g}_t\mathbf{g}_x\mathbf{g}_y\mathbf{g}_z=-L_{e_t}R_{\vec e_z}=-i\mathsf{V}_{\mathrm{vol}}$.
 14. **The right freedom.** $\tilde\nabla_\Phi(\tilde F\tilde q_0)=(\tilde\nabla_\Phi\tilde F)\tilde q_0=0$: the unit constants are three parameters, the general constant four.
 
 ## Situation in Case of a Particular Spatial Direction

@@ -8,7 +8,7 @@
 ## The Load-Bearing Ideas
 
 1. **Gauge equations:** $\partial_\mu W^{a\mu\nu}+g\epsilon^{abc}W^b_\mu W^{c\mu\nu}=gJ^{a\nu}$ and $\partial_\mu B^{\mu\nu}=g_{\mathrm Y}J_Y^\nu$. The $W$ equation is non-abelian; the $B$ equation is abelian.
-2. **Dirac equations:** $(i\gamma^\mu D_\mu-m_f)\psi_f=0$ for each of the twelve species; quarks appear in three identical copies and there is no colour interaction.
+2. **Dirac equations:** $(\mathbf D-m_f)\psi_f=0$ for each of the twelve species; quarks appear in three identical copies and there is no colour interaction.
 3. **Scalar equation:** $D_\mu D^\mu H+2\mu^2H-4\lambda(H^\dagger H)H=0$; expansion gives $m_h^2=2\lambda v^2$ and three Goldstone modes.
 4. **Coupling:** the gauge fields enter $D_\mu$, and the fermion and scalar currents source the gauge equations; gauge invariance conserves the currents.
 5. **Absences:** no colour field equation, colour current, colour ghost or strong topological term exists.

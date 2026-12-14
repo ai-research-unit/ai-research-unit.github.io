@@ -43,7 +43,7 @@ with $G^a_{\mu\nu}=\partial_\mu G^a_\nu-\partial_\nu G^a_\mu+g_sf^{abc}G^b_\mu G
 $$
 \mathcal L_{\mathrm{QED}}
 =-\frac14F_{\mu\nu}F^{\mu\nu}
-+\sum_{i}\bar\psi_i\left(i\gamma^\mu\partial_\mu-eQ_i\gamma^\mu A_\mu-m_i\right)\psi_i.
++\sum_{i}\bar\psi_i\left(\mathbf D_\partial-eQ_i\sum_\mu\varepsilon_\mu\mathbf{g}_\mu A_\mu-m_i\right)\psi_i.
 $$
 There is 1 gauge field, 9 charged species (with their antiparticles), and 10 parameters: $e$ and the nine masses. No theta term: the abelian group has no instantons and $F\tilde F$ does not define a physical angle; the only CP-odd angle in the parent is $\theta_{\mathrm{QCD}}$ and it is absent here.
 
@@ -65,7 +65,7 @@ $$
 \mathcal L_{\mathrm{free}}
 =-\frac14\sum_{a=1}^8(\partial_\mu G^a_\nu-\partial_\nu G^a_\mu)(\partial^\mu G^{a\nu}-\partial^\nu G^{a\mu})
 -\frac14F_{\mu\nu}F^{\mu\nu}
-+\sum_{i=1}^9\bar\psi_i(i\gamma^\mu\partial_\mu-m_i)\psi_i.
++\sum_{i=1}^9\bar\psi_i(\mathbf D_\partial-m_i)\psi_i.
 $$
 The nine gauge fields are massless and non-interacting; the fermions are massive and non-interacting. The charges and colour representations are labels only (they multiply the zero couplings); there is no anomaly because the anomaly coefficients multiply $g_s^2$ and $e^2$ and vanish at zero coupling; there is no theta term because its coefficient contains $g_s^2$ (and anyway the topological charge requires the gauge connection; at zero coupling no instantons). The only parameters are the nine fermion masses.
 

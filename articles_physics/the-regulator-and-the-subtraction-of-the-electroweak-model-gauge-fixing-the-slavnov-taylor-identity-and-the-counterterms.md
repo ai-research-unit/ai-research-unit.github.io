@@ -15,7 +15,7 @@ $$
 \boxed{\;
 \mathcal L_{\mathrm{ct}}
 =-\tfrac14\delta Z_W W^a_{\mu\nu}W^{a\mu\nu}-\tfrac14\delta Z_B B_{\mu\nu}B^{\mu\nu}
-+\sum_q3\,\delta Z_q\bar q i\not D q+\sum_\ell\delta Z_\ell\bar\ell i\not D\ell
++\sum_q3\,\delta Z_q\bar q\mathbf D q+\sum_\ell\delta Z_\ell\bar\ell\mathbf D\ell
 +\delta Z_H|D H|^2-\delta\mu^2H^\dagger H+\delta\lambda(H^\dagger H)^2+\delta\mathcal L_{\mathrm{Yuk}} ;
 \;}
 $$
@@ -44,7 +44,7 @@ The gauge anomaly cancellation conditions of [the anomaly article](the-gauge-ide
 
 ## Counterterms and Regularization
 
-A gauge-invariant regularization such as dimensional regularization with anticommuting $\gamma_5$ in the 't Hooft–Veltman scheme (or a Pauli–Villars regulator respecting the symmetries) preserves the Slavnov–Taylor identity and the anomaly structure. The one-loop divergences are local dimension-four polynomials in the fields and are absorbed by the counterterm Lagrangian above. The independent counterterms map to:
+A gauge-invariant regularization such as dimensional regularization with anticommuting $\mathsf{V}_{\mathrm{vol}}$ in the 't Hooft–Veltman scheme (or a Pauli–Villars regulator respecting the symmetries) preserves the Slavnov–Taylor identity and the anomaly structure. The one-loop divergences are local dimension-four polynomials in the fields and are absorbed by the counterterm Lagrangian above. The independent counterterms map to:
 
 | counterterm | physical parameter(s) | number |
 |---|---|---|
@@ -67,7 +67,7 @@ $$
 \boxed{\;
 \mathcal L_{\mathrm{ct}}
 =-\tfrac14\delta Z_W W^a_{\mu\nu}W^{a\mu\nu}-\tfrac14\delta Z_B B_{\mu\nu}B^{\mu\nu}
-+\sum_q3\,\delta Z_q\bar q i\not D q+\sum_\ell\delta Z_\ell\bar\ell i\not D\ell
++\sum_q3\,\delta Z_q\bar q\mathbf D q+\sum_\ell\delta Z_\ell\bar\ell\mathbf D\ell
 +\delta Z_H|D H|^2-\delta\mu^2H^\dagger H+\delta\lambda(H^\dagger H)^2+\delta\mathcal L_{\mathrm{Yuk}} ;
 \;}
 $$

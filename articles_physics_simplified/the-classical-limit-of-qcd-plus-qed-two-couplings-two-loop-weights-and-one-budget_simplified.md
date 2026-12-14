@@ -15,9 +15,9 @@ D_\nu G^{a\nu\mu}=g_sJ^{a\mu},\qquad
 $$
 with
 $$
-J^{a\mu}=\sum_f\bar q_f\gamma^\mu T^aq_f,
+J^{a\mu}=\sum_f\bar q_f\mathbf{g}_\mu T^aq_f,
 \qquad
-J_{\mathrm{em}}^\mu=\sum_fQ_f\bar q_f\gamma^\mu q_f+\sum_\alpha Q_\alpha\bar\ell_\alpha\gamma^\mu\ell_\alpha,
+J_{\mathrm{em}}^\mu=\sum_fQ_f\bar q_f\mathbf{g}_\mu q_f+\sum_\alpha Q_\alpha\bar\ell_\alpha\mathbf{g}_\mu\ell_\alpha,
 $$
 and the Dirac equations with $D_\mu=\partial_\mu-ig_sT^aG^a_\mu-ieQ_fA_\mu$ for quarks and with $eQ_\alpha A_\mu$ only for leptons. The two gauge fields couple only through the quark current; there is no direct photon–gluon coupling. The theta term is a total derivative and does not affect the classical equations.
 

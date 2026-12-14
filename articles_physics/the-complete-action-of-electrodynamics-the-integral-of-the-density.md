@@ -228,7 +228,7 @@ $D_{\imath}=\partial_{\imath}+\kappa A_{\imath}$ to $\partial_{\imath}-\kappa A_
 the current and leaves Maxwell's equation
 unchanged.
 
-**The sign check.** With the density $-\tfrac14F^{2}$ and the source term $-\kappa\bar{\tilde{Ξ}}\mathbf{g}_\mu A_\mu\tilde{Ξ}$, the variation
+**The sign check.** With the density $-\tfrac14F^{2}$ and the source term $-\kappa\bar{\tilde{Ξ}}\sum_\mu\varepsilon_\mu\mathbf{g}_\mu A_\mu\tilde{Ξ}$, the variation
 gives $\partial F=+J$, which is the inhomogeneous Maxwell equation in the corpus's weight convention. A reader who
 gets $\partial F=-J$ has used the opposite sign in the covariant derivative and must flip the vertex with it.
 

@@ -9,7 +9,7 @@ $$
 \mathcal L_{\mathrm{QCD+QED}}
 =-\frac14 G^a_{\mu\nu}G^{a\mu\nu}
 -\frac14 F_{\mu\nu}F^{\mu\nu}
-+\sum_\psi\bar\psi(i\gamma^\mu D_\mu-m_\psi)\psi
++\sum_\psi\bar\psi(\mathbf D-m_\psi)\psi
 +\frac{\theta_{\mathrm{QCD}}g_s^2}{32\pi^2}G^a_{\mu\nu}\tilde G^{a\mu\nu},
 $$
 with

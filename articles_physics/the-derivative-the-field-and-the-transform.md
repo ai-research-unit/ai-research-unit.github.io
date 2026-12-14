@@ -135,13 +135,7 @@ a minus on the time term and a plus on the three space terms.
 
 There is no root inside the algebra. A first-order operator $D$ with $D^{2}=\Box_\Phi I$ cannot be built from the four units alone. The algebra is four-dimensional over $\mathbb{C}$, and the attempt fails at the fourth generator: three of them exist inside $\mathbb{B}$, namely $i\vec e_x$, $i\vec e_y$, $i\vec e_z$, which square to $e_t$ and anticommute in pairs, and the fourth has no left multiplication to supply it. The obstruction is the dimension of the minimal module: the Clifford relation $\{iL_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}},iL_{e_{\jmath}}R_{\vec e_{\mathrm{spt}(\jmath)}}\}=2\delta_{\imath\jmath}$ needs a carrier of complex dimension four, while a minimal left ideal of $\mathbb{B}$ has complex dimension two.
 
-**What does work.** The root exists in the operator algebra of the regular module, $\operatorname{End}(\mathbb{B})\cong M_4(\mathbb{C})$. The two minimal left ideals $S_{\pm}=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}$ are exchanged by an element $u$ with $u^{2}=e_t$, the grading $G=R_{\tilde\Pi_{\mathrm{id},+}}-R_{\tilde\Pi_{\mathrm{id},-}}$ anticommutes with $R_u$, and the two-sided generators
-
-$$
-\gamma_{t}=R_u,\qquad \gamma_{k}=L_{i\vec e_k}G
-$$
-
-satisfy the Clifford relation. The resulting operator $\mathsf D$ is two-sided, satisfies $\mathsf D^{2}=\Box_\Phi I$, and its determinant is $\Box_\Phi^{2}$, which is the square of the determinant of the matrix image of the gradient.
+**What does work.** The root exists in the operator algebra of the regular module, $\operatorname{End}(\mathbb{B})\cong M_4(\mathbb{C})$. The two minimal left ideals $S_{\pm}=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}$ are exchanged by an element $u$ with $u^{2}=e_t$, the grading $G=R_{\tilde\Pi_{\mathrm{id},+}}-R_{\tilde\Pi_{\mathrm{id},-}}$ anticommutes with $R_u$, and the two-sided generators $R_u$ and $L_{i\vec e_k}G$ satisfy the Clifford relation. The resulting operator $\mathsf D$ is two-sided, satisfies $\mathsf D^{2}=\Box_\Phi I$, and its determinant is $\Box_\Phi^{2}$, which is the square of the determinant of the matrix image of the gradient.
 
 The shift, and the mass. A parameter is introduced by adding the pseudoscalar,
 

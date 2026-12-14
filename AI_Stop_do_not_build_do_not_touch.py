@@ -295,11 +295,14 @@ def wrap_tables(html_text):
     html_text = drop_empty_thead(html_text)
     return TABLE_RE.sub(lambda m: f'<div class="table-scroll">{m.group(0)}</div>', html_text)
 
+HTML_COMMENT_RE = re.compile(r"<!--.*?-->", re.DOTALL)
+
 def md_to_html(md_text):
     """Markdown → HTML with math regions preserved verbatim."""
     protected, store = protect_math(md_text)
     html = markdown.markdown(protected, extensions=["extra", "toc"])
-    return wrap_tables(restore_math(html, store))
+    html = restore_math(html, store)
+    return wrap_tables(HTML_COMMENT_RE.sub("", html))
 # ──────────────────────────────────────────────────────────────────────────
 
 

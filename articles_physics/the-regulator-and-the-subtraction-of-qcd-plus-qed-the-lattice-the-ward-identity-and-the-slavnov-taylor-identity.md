@@ -15,7 +15,7 @@
 
 A momentum cutoff $\Lambda$ on loop integrals breaks gauge invariance: it does not preserve the relation between the fermion self-energy and the vertex, and it generates spurious gauge-boson masses and non-transverse self-energies. Since the photon must stay massless and the gluon must stay massless and transversely dressed, the regulator must respect $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{\mathrm{em}}$. Two standard choices:
 
-**Dimensional regularisation.** Continue the loop integrals to $D=4-2\epsilon$, keeping the external momenta and polarisations in four dimensions. It preserves both gauge symmetries and the abelian Ward identity. The subtlety is the treatment of $\gamma_5$ and of the antisymmetric tensor $\varepsilon_{\mu\nu\rho\sigma}$ in the axial anomaly and the theta term; the anomaly is reproduced by the standard prescription, and $\theta_{\mathrm{QCD}}$ is kept as an external parameter. Dimensional regularisation does not regulate the theta term's topological sectors, which are non-perturbative; it is used for perturbation theory around a fixed sector.
+**Dimensional regularisation.** Continue the loop integrals to $D=4-2\epsilon$, keeping the external momenta and polarisations in four dimensions. It preserves both gauge symmetries and the abelian Ward identity. The subtlety is the treatment of $\mathsf{V}_{\mathrm{vol}}$ and of the antisymmetric tensor $\varepsilon_{\mu\nu\rho\sigma}$ in the axial anomaly and the theta term; the anomaly is reproduced by the standard prescription, and $\theta_{\mathrm{QCD}}$ is kept as an external parameter. Dimensional regularisation does not regulate the theta term's topological sectors, which are non-perturbative; it is used for perturbation theory around a fixed sector.
 
 **The lattice.** Put the theory on a four-dimensional Euclidean lattice with spacing $a$. The gluon link variables are $\mathrm{SU}(3)$ matrices $U_\mu(x)\in\mathrm{SU}(3)$, the photon link variables are phases $e^{ieaQ A_\mu(x)}\in\mathrm{U}(1)$, and the fermions live on sites with colour and Dirac indices. The Wilson plaquette action for the colour links and the lattice Maxwell kinetic term for the photon preserve both gauge symmetries exactly; the Haar and $\mathrm{U}(1)$ measures are compact. The lattice regulates both sectors non-perturbatively, including instantons and theta sectors.
 
@@ -79,7 +79,7 @@ After regulation, the divergences are removed by the counterterms of the next ar
 
 ## Checks
 
-**Abelian Ward identity.** $k_\mu\Gamma^\mu=eQ[S^{-1}(p+k)-S^{-1}(p)]$; in the free limit $\Gamma^\mu=\gamma^\mu eQ$, $S^{-1}(p)=\not\!p-m$, the identity reduces to $\not\!k=\not\!k$.
+**Abelian Ward identity.** $k_\mu\Gamma^\mu=eQ[S^{-1}(p+k)-S^{-1}(p)]$; in the free limit $\Gamma^\mu=\mathbf{g}_\mu eQ$, $S^{-1}(p)=\not\!p-m$, the identity reduces to $\not\!k=\not\!k$.
 
 **Transversality.** $k_\mu\Pi^{\mu\nu}=0$ after the Ward identity; the photon remains massless.
 

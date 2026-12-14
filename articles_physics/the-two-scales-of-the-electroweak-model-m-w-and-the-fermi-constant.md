@@ -28,7 +28,7 @@ The Fermi constant is defined from the muon decay amplitude in the local limit; 
 
 $$
 \mathcal M_{\mu\to e\nu\bar\nu}=-\frac{G_F}{\sqrt2}
-[\bar\nu_\mu\gamma^\alpha(1-\gamma_5)\mu][\bar e\gamma_\alpha(1-\gamma_5)\nu_e],
+[\bar\nu_\mu\mathbf{g}_\alpha(1-\mathsf{V}_{\mathrm{vol}})\mu][\bar e\mathbf{g}_\alpha(1-\mathsf{V}_{\mathrm{vol}})\nu_e],
 \qquad
 \frac{G_F}{\sqrt2}=\frac{g^2}{8M_W^2}=\frac{1}{2v^2}.
 $$

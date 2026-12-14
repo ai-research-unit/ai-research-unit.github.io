@@ -14,7 +14,7 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 $$
 \boxed{\;
 \mathcal L_{\mathrm{Yuk}}
-=\sum_{\psi}\bar\psi\,i\gamma^\mu\partial_\mu\psi
+=\sum_{\psi}\bar\psi\,\mathbf D_\partial\psi
 +\partial_\mu H^\dagger\partial^\mu H+\mu^2H^\dagger H-\lambda(H^\dagger H)^2
 -\bar Q_L\tilde H Y^u u_R-\bar Q_L H Y^d d_R-\bar L_L H Y^e e_R+\text{h.c.}
 \;}

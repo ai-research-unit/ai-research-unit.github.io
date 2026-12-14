@@ -23,7 +23,7 @@ The coupling comes from two places: the $W$ field is the combination $W_\pm=(W_1
 
 Both rows annihilate left-handed fields and create right-handed ones, which is the statement that the current is $\bar{\tilde\Xi}_L\mathbf{g}_\mu\tilde\Xi_L$ and its conjugate $\bar{\tilde\Xi}_R\mathbf{g}_\mu\tilde\Xi_R$ — a vector current would be the sum of the two, and the weak current is one of them.
 
-The conjugate is inside the piece: the $+\mathrm{h.c.}$ doubles the field content and not the piece count, since writing the two terms separately would give four rows, and the census counts a term with its conjugate as one — the two rows here are the twenty-seventh and twenty-eighth of the forty-seven, and $\bar{\tilde\Xi}\mathbf{g}_\mu\tilde\Xi W_\mu$ has dimension four.
+The conjugate is inside the piece: the $+\mathrm{h.c.}$ doubles the field content and not the piece count, since writing the two terms separately would give four rows, and the census counts a term with its conjugate as one — the two rows here are the twenty-seventh and twenty-eighth of the forty-seven, and $\sum_\mu\varepsilon_\mu\bar{\tilde\Xi}\mathbf{g}_\mu\tilde\Xi W_\mu$ has dimension four.
 
 ### 2. Why the mixing matrix appears in one piece only
 

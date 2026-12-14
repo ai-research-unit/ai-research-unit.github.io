@@ -25,8 +25,8 @@ A term is admissible iff it is a Lorentz scalar, gauge invariant under $\mathrm{
 |---|---|---:|
 | Gluon kinetic | $-\tfrac14 G^a_{\mu\nu}G^{a\mu\nu}$ | 4 |
 | Photon kinetic | $-\tfrac14 F_{\mu\nu}F^{\mu\nu}$ | 4 |
-| Quark Dirac | $\sum_f\bar q_f(i\gamma^\mu D_\mu-m_f)q_f$ | 4 |
-| Lepton Dirac | $\sum_\alpha\bar\ell_\alpha(i\gamma^\mu D_\mu-m_\alpha)\ell_\alpha$ | 4 |
+| Quark Dirac | $\sum_f\bar q_f(\mathbf D-m_f)q_f$ | 4 |
+| Lepton Dirac | $\sum_\alpha\bar\ell_\alpha(\mathbf D-m_\alpha)\ell_\alpha$ | 4 |
 | Theta | $\dfrac{\theta_{\mathrm{QCD}}g_s^2}{32\pi^2}G^a_{\mu\nu}\tilde G^{a\mu\nu}$ | 4 |
 
 with

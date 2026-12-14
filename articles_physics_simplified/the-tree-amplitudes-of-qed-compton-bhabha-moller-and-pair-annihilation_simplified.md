@@ -43,7 +43,7 @@ At $\sqrt{s}=3.27\times10^{-20}$ the momentum is $p\approx1.63\times10^{-20}$ an
 
 ### 3. The worked example $e^{+}e^{-}\to\mu^{+}\mu^{-}$
 
-One $s$-channel photon gives $i\mathcal M=iϙ^{2}\,\bar v(p_2)\mathbf{g}_\mu u(p_1)\,\frac{1}{s}\,\bar u(p_3)\mathbf{g}_\mu v(p_4)$, and its spin-summed, averaged square is
+One $s$-channel photon gives $i\mathcal M=iϙ^{2}\,\sum_\mu\varepsilon_\mu\bar v(p_2)\mathbf{g}_\mu u(p_1)\,\frac{1}{s}\,\bar u(p_3)\mathbf{g}_\mu v(p_4)$, and its spin-summed, averaged square is
 $$
 \overline{|\mathcal M|^{2}}=2ϙ^{4}\frac{t^{2}+u^{2}}{s^{2}}
 =ϙ^{4}\bigl(1+\cos^{2}\theta\bigr)

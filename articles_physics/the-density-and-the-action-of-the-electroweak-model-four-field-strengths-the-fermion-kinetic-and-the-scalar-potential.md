@@ -15,7 +15,7 @@ $$
 \boxed{\;
 \mathcal L_{\mathrm{EW}}
 =-\tfrac14 W^a_{\mu\nu}W^{a\mu\nu}-\tfrac14 B_{\mu\nu}B^{\mu\nu}
-+\sum_q3\,\bar q i\gamma^\mu D_\mu q+\sum_\ell\bar\ell i\gamma^\mu D_\mu\ell
++\sum_q3\,\bar q \mathbf D q+\sum_\ell\bar\ell \mathbf D\ell
 +(D_\mu H)^\dagger(D^\mu H)
 +\mu^2H^\dagger H-\lambda(H^\dagger H)^2
 +\mathcal L_{\mathrm{Yuk}} .
@@ -29,7 +29,7 @@ The Yukawa block is $-\sum_{u,d,e}(Y^u_{ij}\bar Q_{Li}\tilde H u_{Rj}+Y^d_{ij}\b
 | block | expression | fields | parameters |
 |---|---|---|---|
 | gauge | $-\tfrac14 W^a_{\mu\nu}W^{a\mu\nu}-\tfrac14 B_{\mu\nu}B^{\mu\nu}$ | four connections | $g,g_{\mathrm Y}$ |
-| matter | $\sum_q3\,\bar q i\gamma^\mu D_\mu q+\sum_\ell\bar\ell i\gamma^\mu D_\mu\ell$ | twelve species | shared $g,g_{\mathrm Y}$; masses from Yukawa |
+| matter | $\sum_q3\,\bar q \mathbf D q+\sum_\ell\bar\ell \mathbf D\ell$ | twelve species | shared $g,g_{\mathrm Y}$; masses from Yukawa |
 | scalar | $(D_\mu H)^\dagger(D^\mu H)+\mu^2H^\dagger H-\lambda(H^\dagger H)^2$ | one doublet | $\mu^2,\lambda$ (or $v,m_h$) |
 | Yukawa | three $3\times3$ matrices with $\tilde H$ and $H$ | quarks, charged leptons | nine masses, four CKM |
 
@@ -50,7 +50,7 @@ The action is $S_{\mathrm{EW}}=\int\mathrm d^4x\,\mathcal L_{\mathrm{EW}}$. Unde
 $$
 \mathcal L_{\mathrm{EW}}^{\mathrm{broken}}
 =\mathcal L_{\mathrm{gauge}}
-+\sum_f n_f\bar\psi_f(i\gamma^\mu D_\mu-m_f)\psi_f
++\sum_f n_f\bar\psi_f(\mathbf D-m_f)\psi_f
 +\tfrac12(\partial h)^2-\tfrac12m_h^2h^2
 +\frac{2m_W^2}{v}hW^+W^-+\frac{m_Z^2}{v}hZZ+\cdots ,
 $$
@@ -68,7 +68,7 @@ $$
 \boxed{\;
 \mathcal L_{\mathrm{EW}}
 =-\tfrac14 W^a_{\mu\nu}W^{a\mu\nu}-\tfrac14 B_{\mu\nu}B^{\mu\nu}
-+\sum_q3\,\bar q i\gamma^\mu D_\mu q+\sum_\ell\bar\ell i\gamma^\mu D_\mu\ell
++\sum_q3\,\bar q \mathbf D q+\sum_\ell\bar\ell \mathbf D\ell
 +(D_\mu H)^\dagger(D^\mu H)
 +\mu^2H^\dagger H-\lambda(H^\dagger H)^2
 +\mathcal L_{\mathrm{Yuk}} .

@@ -138,7 +138,7 @@ $$
 
 the two **scalar blocks** $A_1, A_2$ of dimension $1$ and the two **vector blocks** $B_1, B_2$ of dimension $3$. They are the pieces into which the eight real coordinates of $\mathbb{B}$ group: the two scalar blocks carry the two real coordinates of the scalar coefficient $Q_t$, and the two vector blocks the six real coordinates of the vector part.
 
-Under the identification $\mathbb{B}\cong\mathrm{Cl}_{3,0}$, $\gamma_k\mapsto i\vec e_k$, the four blocks are the four Clifford grades:
+Under the identification $\mathbb{B}\cong\mathrm{Cl}_{3,0}$ sending the Clifford generators to $i\vec e_k$, the four blocks are the four Clifford grades:
 
 | block | $A_1$ | $B_2$ | $B_1$ | $A_2$ |
 |---|---|---|---|---|

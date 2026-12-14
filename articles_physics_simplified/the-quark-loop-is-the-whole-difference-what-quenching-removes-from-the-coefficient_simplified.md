@@ -50,7 +50,7 @@ The corner deletes an order, the case deletes a row of the loop content. Their e
 The glue sector: the string tension, the pure-gauge spectrum, the topological susceptibility's order of magnitude. It is wrong on sea-quark effects, and the error is the coefficient's error. The split is clean and stated in exactly these terms.
 
 ### 9. What the determinant's logarithm is
-The fermion determinant contributes $\mathrm{tr}\ln(i\mathbf{g}_\mu D_\mu-m)$, and its one-loop piece in a background field
+The fermion determinant contributes $\mathrm{tr}\ln(\mathbf D-m)$, and its one-loop piece in a background field
 is the quark loop — the closed fermion line that quenching sets to one. It contributes $-\tfrac23$ per flavour to $b_0$,
 a third of the gauge sector's $11$.
 

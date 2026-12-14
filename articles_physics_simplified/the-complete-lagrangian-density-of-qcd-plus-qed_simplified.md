@@ -9,8 +9,8 @@ $$
 \mathcal L_{\mathrm{QCD+QED}}
 =-\frac14 G^a_{\mu\nu}G^{a\mu\nu}
 -\frac14 F_{\mu\nu}F^{\mu\nu}
-+\sum_{f}\bar q_f(i\gamma^\mu D_\mu-m_f)q_f
-+\sum_{\alpha}\bar\ell_\alpha(i\gamma^\mu D_\mu-m_\alpha)\ell_\alpha
++\sum_{f}\bar q_f(\mathbf D-m_f)q_f
++\sum_{\alpha}\bar\ell_\alpha(\mathbf D-m_\alpha)\ell_\alpha
 +\frac{\theta_{\mathrm{QCD}}g_s^2}{32\pi^2}G^a_{\mu\nu}\tilde G^{a\mu\nu}.
 $$
 
@@ -35,8 +35,8 @@ The charges are $Q_{u,c,t}=+\tfrac23$, $Q_{d,s,b}=-\tfrac13$, $Q_{e,\mu,\tau}=-1
 |---|---|---|
 | colour curvature | $-\tfrac14G^a_{\mu\nu}G^{a\mu\nu}$ | gluon propagator, three- and four-gluon vertices |
 | photon curvature | $-\tfrac14F_{\mu\nu}F^{\mu\nu}$ | photon propagator, no self-coupling |
-| quark Dirac | $\sum_f\bar q_f(i\gamma^\mu D_\mu-m_f)q_f$ | quark kinetic, quark–gluon and quark–photon vertices, six masses |
-| lepton Dirac | $\sum_\alpha\bar\ell_\alpha(i\gamma^\mu D_\mu-m_\alpha)\ell_\alpha$ | lepton kinetic, lepton–photon vertex, three masses |
+| quark Dirac | $\sum_f\bar q_f(\mathbf D-m_f)q_f$ | quark kinetic, quark–gluon and quark–photon vertices, six masses |
+| lepton Dirac | $\sum_\alpha\bar\ell_\alpha(\mathbf D-m_\alpha)\ell_\alpha$ | lepton kinetic, lepton–photon vertex, three masses |
 | theta | $\theta_{\mathrm{QCD}}g_s^2/(32\pi^2)G^a\tilde G^a$ | total derivative, topological angle |
 
 There are no photon self-vertices, no mixed photon–gluon self-vertices, no scalar and no four-fermion terms at dimension four.
@@ -65,7 +65,7 @@ The full article expands the boxed density block by block, states every normalis
 
 ### 7. Key checks and limits
 
-**Derivation snapshot.** The boxed expression is checked by expanding each block in components and comparing with the separate articles. The colour curvature square gives the gluon kinetic term and the two self-vertices; the photon curvature square gives the photon kinetic term and no self-vertex; the quark Dirac operator $i\gamma^\mu D_\mu-m_f$ with $D_\mu=\partial_\mu-ig_sT^aG^a_\mu-ieQ_fA_\mu$ gives the free quark kinetic term, the quark–gluon vertex and the quark–photon vertex; the charged-lepton operator with $D_\mu=\partial_\mu-ieQ_\alpha A_\mu$ gives the lepton kinetic term and the lepton–photon vertex.
+**Derivation snapshot.** The boxed expression is checked by expanding each block in components and comparing with the separate articles. The colour curvature square gives the gluon kinetic term and the two self-vertices; the photon curvature square gives the photon kinetic term and no self-vertex; the quark Dirac operator $\mathbf D-m_f$ with $D_\mu=\partial_\mu-ig_sT^aG^a_\mu-ieQ_fA_\mu$ gives the free quark kinetic term, the quark–gluon vertex and the quark–photon vertex; the charged-lepton operator with $D_\mu=\partial_\mu-ieQ_\alpha A_\mu$ gives the lepton kinetic term and the lepton–photon vertex.
 
 **Counting check.** Count the blocks: two curvature squares, one quark Dirac term, one lepton Dirac term, one theta term. Count the parameters: two couplings, nine masses, one angle.
 

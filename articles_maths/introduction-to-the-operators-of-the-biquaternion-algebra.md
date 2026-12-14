@@ -357,7 +357,7 @@ The zero entries are the insertions whose operator does not preserve $V$ — the
 
 ## Which Involution Is "the Sign" Is Itself a Choice
 
-**Remark (the corpus fixes the sign by a formula).** The biquaternion corpus calls $\natural$ the sign and uses it throughout, but the map that plays the role of the sign is a choice among the involutions of the algebra. The identification $\mathbb{B}\cong\mathrm{Cl}_{3,0}$, $\gamma_k\mapsto i\vec e_k$, has the grades $\text{grade }0=\mathbb{R}e_t$, $\text{grade }1=\mathrm{span}_{\mathbb{R}}\{i\vec e_x,i\vec e_y,i\vec e_z\}$, $\text{grade }2=\mathrm{span}_{\mathbb{R}}\{\vec e_x,\vec e_y,\vec e_z\}$, $\text{grade }3=\mathbb{R}ie_t$, and in that reading
+**Remark (the corpus fixes the sign by a formula).** The biquaternion corpus calls $\natural$ the sign and uses it throughout, but the map that plays the role of the sign is a choice among the involutions of the algebra. The identification $\mathbb{B}\cong\mathrm{Cl}_{3,0}$ sending the Clifford generators to $i\vec e_k$ has the grades $\text{grade }0=\mathbb{R}e_t$, $\text{grade }1=\mathrm{span}_{\mathbb{R}}\{i\vec e_x,i\vec e_y,i\vec e_z\}$, $\text{grade }2=\mathrm{span}_{\mathbb{R}}\{\vec e_x,\vec e_y,\vec e_z\}$, $\text{grade }3=\mathbb{R}ie_t$, and in that reading
 
 | map on $\mathbb{B}$ | Clifford partner | signs on grades $0,1,2,3$ | coefficient sign vector on $e_t,\vec e_x,\vec e_y,\vec e_z$ |
 |---|---|---|---|

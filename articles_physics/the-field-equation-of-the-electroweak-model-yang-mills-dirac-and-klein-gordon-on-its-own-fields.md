@@ -15,7 +15,7 @@ $$
 \boxed{\;
 (D_\mu W^{\mu\nu})^a=g\,J^{a\nu},\qquad
 \partial_\mu B^{\mu\nu}=g_{\mathrm Y}J_Y^\nu,\qquad
-(i\gamma^\mu D_\mu-m_f)\psi_f=0,\qquad
+(\mathbf D-m_f)\psi_f=0,\qquad
 (D_\mu D^\mu H)+2\mu^2H-4\lambda(H^\dagger H)H=0 .
 \;}
 $$
@@ -29,14 +29,14 @@ For the $\mathrm{SU}(2)_L$ connection,
 $$
 \partial_\mu W^{a\mu\nu}+g\epsilon^{abc}W^b_\mu W^{c\mu\nu}=g J^{a\nu},
 \qquad
-J^{a\nu}=\sum_q3\,\bar q\gamma^\nu\frac{\tau^a}{2}q+\sum_\ell\bar\ell\gamma^\nu\frac{\tau^a}{2}\ell+\frac{i}{2}\left(H^\dagger\tau^a D^\nu H-(D^\nu H)^\dagger\tau^aH\right)+\text{Goldstone terms}.
+J^{a\nu}=\sum_q3\,\bar q\mathbf{g}_\nu\frac{\tau^a}{2}q+\sum_\ell\bar\ell\mathbf{g}_\nu\frac{\tau^a}{2}\ell+\frac{i}{2}\left(H^\dagger\tau^a D^\nu H-(D^\nu H)^\dagger\tau^aH\right)+\text{Goldstone terms}.
 $$
 
 For the hypercharge connection,
 
 $$
 \partial_\mu B^{\mu\nu}=g_{\mathrm Y}J_Y^\nu,\qquad
-J_Y^\nu=\sum_q3\,Y_q\bar q\gamma^\nu q+\sum_\ell Y_\ell\bar\ell\gamma^\nu\ell+\text{scalar hypercharge current}.
+J_Y^\nu=\sum_q3\,Y_q\bar q\mathbf{g}_\nu q+\sum_\ell Y_\ell\bar\ell\mathbf{g}_\nu\ell+\text{scalar hypercharge current}.
 $$
 
 The left-hand sides are the covariant divergences of the curvatures. The right-hand sides contain the matter and scalar currents, which are conserved by the equations of motion and by gauge invariance. The non-abelian terms in the $W$ equation are the source of the nonlinear gauge self-interactions. The $B$ equation is abelian and has no self-interaction term. There is no colour current or colour equation: the colour factor three appears in the quark sums but acts on no generator.
@@ -46,7 +46,7 @@ The left-hand sides are the covariant divergences of the curvatures. The right-h
 For each fermion species $f$ (quarks carrying three copies),
 
 $$
-\left(i\gamma^\mu D_\mu-m_f\right)\psi_f=0,
+\left(\mathbf D-m_f\right)\psi_f=0,
 \qquad
 D_\mu=\partial_\mu-ig\frac{\tau^a}{2}W^a_\mu-ig_{\mathrm Y}YB_\mu .
 $$
@@ -80,7 +80,7 @@ $$
 \boxed{\;
 (D_\mu W^{\mu\nu})^a=g\,J^{a\nu},\qquad
 \partial_\mu B^{\mu\nu}=g_{\mathrm Y}J_Y^\nu,\qquad
-(i\gamma^\mu D_\mu-m_f)\psi_f=0,\qquad
+(\mathbf D-m_f)\psi_f=0,\qquad
 (D_\mu D^\mu H)+2\mu^2H-4\lambda(H^\dagger H)H=0 .
 \;}
 $$

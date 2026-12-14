@@ -15,8 +15,8 @@ $$
 \boxed{\;
 \boldsymbol\omega_T=\frac{\gamma^2}{\gamma+1}\frac{\mathbf a\times\mathbf v}{c^2},
 \qquad
-\mathcal L_{Z\psi\psi}\supset -\frac{g}{2\cos\theta_W}Z_\mu
-\big(g_V\bar\psi\gamma^\mu\psi+g_A\bar\psi\gamma^\mu\gamma_5\psi\big);
+\mathcal L_{Z\psi\psi}\supset -\frac{g}{2\cos\theta_W}\sum_\mu\varepsilon_\mu Z_\mu
+\big(g_V\bar\psi\mathbf{g}_\mu\psi+g_A\bar\psi\mathbf{g}_\mu\mathsf{V}_{\mathrm{vol}}\psi\big);
 \;}
 $$
 
@@ -26,7 +26,7 @@ the Thomas half multiplies the electromagnetic spin–orbit coupling; the neutra
 
 A composite particle's total spin is the sum of constituent spins and orbital angular momentum; under a Lorentz boost the spin transforms with the Wigner rotation, and the Thomas precession of the composite spin is the same kinematic effect as for an elementary Dirac particle. The internal structure modifies the gyromagnetic ratio $g$ (and hence the anomalous part $a=(g-2)/2$) and introduces higher multipoles (charge radius, electric polarizability), but the coefficient of the Thomas term in the spin–orbit Hamiltonian remains $1/2$ in the non-relativistic limit. The electromagnetic coupling of a composite is described by form factors; for a neutral composite with charged constituents the net charge vanishes but the magnetic moment and polarizabilities can be nonzero.
 
-The neutral current couples to the composite through its $Z$ charge and axial coupling, which are the sums of the constituent couplings weighted by the composite wave function. For a spin-1/2 composite the low-energy interaction is the same $Z\bar\psi\gamma^\mu(g_V-g_A\gamma_5)\psi$ form with effective $g_V,g_A$. This coupling is short-ranged (massive $Z$) and axial; it violates parity but does not generate a Thomas precession term from a static electric field. The neutral current can contribute to spin precession in a dense medium or through $Z$ exchange with surrounding particles, but that is a dynamical parity-violating interaction, not the kinematic Thomas half.
+The neutral current couples to the composite through its $Z$ charge and axial coupling, which are the sums of the constituent couplings weighted by the composite wave function. For a spin-1/2 composite the low-energy interaction is the same $Z\bar\psi\mathbf{g}_\mu(g_V-g_A\mathsf{V}_{\mathrm{vol}})\psi$ form with effective $g_V,g_A$. This coupling is short-ranged (massive $Z$) and axial; it violates parity but does not generate a Thomas precession term from a static electric field. The neutral current can contribute to spin precession in a dense medium or through $Z$ exchange with surrounding particles, but that is a dynamical parity-violating interaction, not the kinematic Thomas half.
 
 In the Electroweak Model there is no colour gauge field, so there are no colour-confined composites and no colour binding. The quarks are not confined by any gauge interaction in this category; they are twelve species with colour multiplicity three as a degeneracy. A composite object, if introduced as an effective excitation, must be built from the electroweak fields and electromagnetic binding; its colour multiplicity would be an external degeneracy, not a colour singlet requirement. The Thomas and neutral-current statements are therefore properties of the composite's electric and neutral-current form factors, with no colour contribution.
 
@@ -41,8 +41,8 @@ $$
 \boxed{\;
 \boldsymbol\omega_T=\frac{\gamma^2}{\gamma+1}\frac{\mathbf a\times\mathbf v}{c^2},
 \qquad
-\mathcal L_{Z\psi\psi}\supset -\frac{g}{2\cos\theta_W}Z_\mu
-\big(g_V\bar\psi\gamma^\mu\psi+g_A\bar\psi\gamma^\mu\gamma_5\psi\big);
+\mathcal L_{Z\psi\psi}\supset -\frac{g}{2\cos\theta_W}\sum_\mu\varepsilon_\mu Z_\mu
+\big(g_V\bar\psi\mathbf{g}_\mu\psi+g_A\bar\psi\mathbf{g}_\mu\mathsf{V}_{\mathrm{vol}}\psi\big);
 \;}
 $$
 
@@ -52,7 +52,7 @@ The conventions are those fixed at the head of the category: the gauge group is 
 
 **Step 2.** A composite particle's total spin is the sum of constituent spins and orbital angular momentum; under a Lorentz boost the spin transforms with the Wigner rotation, and the Thomas precession of the composite spin is the same kinematic effect as for an elementary Dirac particle.
 
-**Step 3.** The neutral current couples to the composite through its $Z$ charge and axial coupling, which are the sums of the constituent couplings weighted by the composite wave function. For a spin-1/2 composite the low-energy interaction is the same $Z\bar\psi\gamma^\mu(g_V-g_A\gamma_5)\psi$ form with effective $g_V,g_A$.
+**Step 3.** The neutral current couples to the composite through its $Z$ charge and axial coupling, which are the sums of the constituent couplings weighted by the composite wave function. For a spin-1/2 composite the low-energy interaction is the same $Z\bar\psi\mathbf{g}_\mu(g_V-g_A\mathsf{V}_{\mathrm{vol}})\psi$ form with effective $g_V,g_A$.
 
 **Step 4.** In the Electroweak Model there is no colour gauge field, so there are no colour-confined composites and no colour binding. The quarks are not confined by any gauge interaction in this category; they are twelve species with colour multiplicity three as a degeneracy.
 

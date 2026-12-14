@@ -21,9 +21,9 @@ with $u,\bar u,v,\bar v$ on the fermion legs and $\epsilon_\mu(k)$ on the photon
 
 The density is split into a quadratic and an interaction part,
 $$
-\mathcal L_{\mathrm{free}}=-\tfrac14F_{\mu\nu}F_{\mu\nu}+\bar\psi\bigl(i\mathbf{g}_\mu\partial_\mu-m\bigr)\psi ,
+\mathcal L_{\mathrm{free}}=-\tfrac14F_{\mu\nu}F_{\mu\nu}+\bar\psi\bigl(\mathbf D_\partial-m\bigr)\psi ,
 \qquad
-\mathcal L_{\mathrm{int}}=-ϙ\,\bar\psi\mathbf{g}_\mu A_\mu Q\psi ,
+\mathcal L_{\mathrm{int}}=-ϙ\,\bar\psi\sum_\mu\varepsilon_\mu\mathbf{g}_\mu A_\mu Q\psi ,
 $$
 and the split is not a choice: any term quadratic in the fields belongs to the propagator and any term with three or more belongs to a vertex. The abelian sector has exactly one term of the second kind, so the rules are short. The photon line is the inverse of the quadratic Maxwell operator, with $\xi$ the gauge parameter and physical amplitudes $\xi$-independent when the external photons are transverse and the current conserved, and the fermion line is the inverse of the free Dirac operator, $S(p)=\frac{i}{\mathbf{g}_\mu p_\mu-m+i\epsilon}$. The vertex is $-iϙ\mathbf{g}_\mu Q$, with $Q$ the charge matrix and the same $ϙ$ that sits in the derivative; in the units the density slot prints it is $-i\,2\piϙ\mathbf{g}_\mu Q$, the same rule with the angle's $2\pi$ explicit. The factor follows from the exponent $i\,2\pi S$: first order brings $i\,2\pi\mathcal L_{\mathrm{int}}$, whose $i$ and minus sign give the $-i$, and three functional derivatives leave the coefficient. Nothing else in the density is cubic, and the coupling sits in the derivative once, so the vertex is one number times one matrix rather than one per leg. The external legs are the on-shell solutions of the free equations — $u$, $\bar u$, $v$, $\bar v$, $\epsilon_\mu$ — so the $S$-matrix is their amputated product; every closed fermion loop and every exchange of two fermion lines carries $-1$, the anticommutator's sign, and the second matters for Møller and Bhabha.
 
@@ -48,13 +48,13 @@ $$
 +iϙ QA_\mu\bigl(\Xi^{\natural}\partial_\mu\Xi-\partial_\mu\Xi^{\natural}\,\Xi\bigr)
 +ϙ^{2}Q^{2}A_\mu A_\mu\,\Xi^{\natural}\Xi ,
 $$
-so the connection appears once and twice, and each appearance is a rule. The linear term gives the scalar-photon vertex $-iϙ(p+p')_\mu Q$, with $p$ and $p'$ the incoming and outgoing momenta and $Q=\pm1$ for the charged singlet; the $(p+p')$ is the derivative acting on the two external legs, the scalar's counterpart of the fermion's $\mathbf{g}_\mu$. The quadratic term gives the seagull $2iϙ^{2}\delta_{\mu\nu}Q^{2}$, the $2$ being the two ways the two photons attach and the $\delta_{\mu\nu}$ the metric contracting the two connections. The photon has no seagull because the Maxwell term is quadratic in derivatives of $A_\mu$ and has no $A^{2}$ piece; the fermion has none because its kinetic term is linear in $\mathbf{g}_\mu D_\mu$, so the connection appears once.
+so the connection appears once and twice, and each appearance is a rule. The linear term gives the scalar-photon vertex $-iϙ(p+p')_\mu Q$, with $p$ and $p'$ the incoming and outgoing momenta and $Q=\pm1$ for the charged singlet; the $(p+p')$ is the derivative acting on the two external legs, the scalar's counterpart of the fermion's $\mathbf{g}_\mu$. The quadratic term gives the seagull $2iϙ^{2}\delta_{\mu\nu}Q^{2}$, the $2$ being the two ways the two photons attach and the $\delta_{\mu\nu}$ the metric contracting the two connections. The photon has no seagull because the Maxwell term is quadratic in derivatives of $A_\mu$ and has no $A^{2}$ piece; the fermion has none because its kinetic term is linear in $\mathbf D$, so the connection appears once.
 
 ### 4. The worked amplitude $e^{+}e^{-}\to\mu^{+}\mu^{-}$
 
 One $s$-channel photon gives, in one line,
 $$
-i\mathcal M=iϙ^{2}\;\bar v(p_2)\mathbf{g}_\mu u(p_1)\;\frac{1}{s}\;\bar u(p_3)\mathbf{g}_\mu v(p_4),
+i\mathcal M=iϙ^{2}\;\sum_\mu\varepsilon_\mu\bar v(p_2)\mathbf{g}_\mu u(p_1)\;\frac{1}{s}\;\bar u(p_3)\mathbf{g}_\mu v(p_4),
 $$
 with $s=(p_1+p_2)^{2}$: a coupling squared, a spinor string and a propagator. Two traces replace the four spin sums and give $\sum_{\mathrm{spins}}\lvert\mathcal M\rvert^{2}=8ϙ^{4}(t^{2}+u^{2})/s^{2}$ with $t=(p_1-p_3)^{2}$ and $u=(p_1-p_4)^{2}$; dividing by the four initial spin states,
 $$

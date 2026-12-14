@@ -17,7 +17,7 @@ $$
 \partial_\mu J_Y^\mu=0,\qquad
 \partial_\mu J_{\mathrm{em}}^\mu=0;
 \qquad
-J^\mu_{f}=n_f\,\bar\psi_f\gamma^\mu\psi_f,\quad n_f=3\ (\text{quarks}),\ 1\ (\text{leptons}).
+J^\mu_{f}=n_f\,\bar\psi_f\mathbf{g}_\mu\psi_f,\quad n_f=3\ (\text{quarks}),\ 1\ (\text{leptons}).
 \;}
 $$
 
@@ -26,9 +26,9 @@ $$
 The gauge carriers are the four connections. In the broken basis they are the charged $W^\pm$, the neutral $Z$, and the photon $A$. The corresponding currents are
 
 $$
-J^\mu_{\mathrm{em}}=\sum_f n_fQ_f\bar f\gamma^\mu f,\qquad
-J^\mu_Z=\sum_f n_f\bar f\gamma^\mu(T_3P_L-Q_f s_W^2)f,\qquad
-J^{\mu+}_W=\frac{1}{\sqrt2}\sum_f n_f\,\bar f'\gamma^\mu(V P_L)f .
+J^\mu_{\mathrm{em}}=\sum_f n_fQ_f\bar f\mathbf{g}_\mu f,\qquad
+J^\mu_Z=\sum_f n_f\bar f\mathbf{g}_\mu(T_3P_L-Q_f s_W^2)f,\qquad
+J^{\mu+}_W=\frac{1}{\sqrt2}\sum_f n_f\,\bar f'\mathbf{g}_\mu(V P_L)f .
 $$
 
 The fluid equations are the covariant conservation laws obtained by taking the divergence of the Yang–Mills equations. In the unbroken basis the $\mathrm{SU}(2)_L$ current obeys $\partial_\mu J^{a\mu}+g\epsilon^{abc}W^b_\mu J^{c\mu}=0$ and the hypercharge current is conserved, $\partial_\mu J_Y^\mu=0$. The two combine to the electromagnetic current conservation of the broken phase. The sources are the fluid densities and velocities; a fluid element moves along the guidance velocity $v^\mu=J^\mu/\rho$ discussed in [the trajectory article](the-force-on-a-trajectory-in-the-electroweak-model-the-charged-and-neutral-currents.html).
@@ -66,7 +66,7 @@ $$
 \partial_\mu J_Y^\mu=0,\qquad
 \partial_\mu J_{\mathrm{em}}^\mu=0;
 \qquad
-J^\mu_{f}=n_f\,\bar\psi_f\gamma^\mu\psi_f,\quad n_f=3\ (\text{quarks}),\ 1\ (\text{leptons}).
+J^\mu_{f}=n_f\,\bar\psi_f\mathbf{g}_\mu\psi_f,\quad n_f=3\ (\text{quarks}),\ 1\ (\text{leptons}).
 \;}
 $$
 

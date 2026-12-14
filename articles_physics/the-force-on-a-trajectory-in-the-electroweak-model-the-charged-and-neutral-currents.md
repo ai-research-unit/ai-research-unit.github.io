@@ -23,7 +23,7 @@ where the ellipsis denotes contact and recoil terms from the finite $W,Z$ masses
 
 ## The Guidance Current and the Trajectory Equation
 
-Write the matter current as $j^\mu=\sum_f n_f\bar\psi_f\gamma^\mu\psi_f$ and the density as $\rho=j^0$. The guidance equation equates the trajectory four-velocity to the normalized current,
+Write the matter current as $j^\mu=\sum_f n_f\bar\psi_f\mathbf{g}_\mu\psi_f$ and the density as $\rho=j^0$. The guidance equation equates the trajectory four-velocity to the normalized current,
 
 $$
 \frac{dx^\mu}{d\tau}=\frac{j^\mu}{\sqrt{j_\nu j^\nu}} ,
@@ -37,8 +37,8 @@ The electromagnetic force acts on all charged fields with strength $eQ$, indepen
 
 | interaction | current | force strength | chirality | colour |
 |---|---|---|---|---|
-| electromagnetic | $J^\mu_{\mathrm{em}}=\sum_f n_f Q_f\bar f\gamma^\mu f$ | $eQ$ | vector | multiplicity $3$ on quarks; no force |
-| neutral weak | $J^\mu_Z=\sum_f n_f\bar f\gamma^\mu(T_3P_L-Qs_W^2)f$ | $g/\cos\theta_W$ (local: $G_F$) | $V,A$; $g_A=T_3$ | multiplicity $3$; no force |
+| electromagnetic | $J^\mu_{\mathrm{em}}=\sum_f n_f Q_f\bar f\mathbf{g}_\mu f$ | $eQ$ | vector | multiplicity $3$ on quarks; no force |
+| neutral weak | $J^\mu_Z=\sum_f n_f\bar f\mathbf{g}_\mu(T_3P_L-Qs_W^2)f$ | $g/\cos\theta_W$ (local: $G_F$) | $V,A$; $g_A=T_3$ | multiplicity $3$; no force |
 | charged weak | $J^{\mu\pm}_W$ with $V_{\mathrm{CKM}}$ | $g/\sqrt2$ (local: $G_F$) | left-handed only | multiplicity $3$; no force |
 | colour | none | $0$ | — | no colour field |
 
@@ -69,7 +69,7 @@ The conventions are those fixed at the head of the category: the gauge group is 
 
 **Step 1.** where the ellipsis denotes contact and recoil terms from the finite $W,Z$ masses; in the local limit the neutral-current force is suppressed by $1/M_Z^2$. No colour term appears.
 
-**Step 2.** Write the matter current as $j^\mu=\sum_f n_f\bar\psi_f\gamma^\mu\psi_f$ and the density as $\rho=j^0$. The guidance equation equates the trajectory four-velocity to the normalized current,
+**Step 2.** Write the matter current as $j^\mu=\sum_f n_f\bar\psi_f\mathbf{g}_\mu\psi_f$ and the density as $\rho=j^0$. The guidance equation equates the trajectory four-velocity to the normalized current,
 
 **Step 3.** which in the non-relativistic limit gives the velocity field $v^i=j^i/j^0$. Differentiating along the trajectory gives the acceleration, which for a Dirac field in an external electromagnetic field is the Lorentz force $m\ddot x^i=q(E^i+\epsilon^{ijk}v_jB_k)$.
 

@@ -19,7 +19,7 @@ the short list is the category's content.
 $$
 \boxed{\;
 \mathcal L^{(4)}=-\tfrac14 F_{\mu\nu}F_{\mu\nu}
-+\sum_{f\in\mathrm{ch}}-\sum_{\mu}\bar{\tilde{Ξ}}_f\,\vec e_{\mu}\,(D_{\mu}\tilde{Ξ}_f)\,\vec e_{\mathrm{spt}(\mu)}
++\sum_{f\in\mathrm{ch}}-\sum_{\mu}\varepsilon_{\mu}\bar{\tilde{Ξ}}_f\,\vec e_{\mu}\,(D_{\mu}\tilde{Ξ}_f)\,\vec e_{\mathrm{spt}(\mu)}
 -\sum_{f\in\mathrm{ch}}m_f\bar{\tilde{Ξ}}_f\tilde{Ξ}_f
 +\bigl[(D_\mu\Xi)^{\natural}(D_\mu\Xi)-m_0^{2}\Xi^{\natural}\Xi
 -\tfrac{\varpi_{\mathrm{cpl}}}{4}\bigl(\mathrm{Sc}(\Xi^{\natural}\Xi)\bigr)^{2}\bigr]
@@ -78,13 +78,13 @@ Six structures, counted once each.
 so it carries no parameter: the residue of the field rescaling is the charge, and the charge is counted at the vertex.
 The $-$ sign in front is the choice that makes the energy positive.
 
-**The fermion kinetic term.** $-\sum_{\mu}\bar{\tilde{Ξ}}_f\,\vec e_{\mu}\,(D_{\mu}\tilde{Ξ}_f)\,\vec e_{\mathrm{spt}(\mu)}$ is one structure per species, and the derivative
+**The fermion kinetic term.** $-\sum_{\mu}\varepsilon_{\mu}\bar{\tilde{Ξ}}_f\,\vec e_{\mu}\,(D_{\mu}\tilde{Ξ}_f)\,\vec e_{\mathrm{spt}(\mu)}$ is one structure per species, and the derivative
 contains the charge. Its coefficient is fixed by the normalisation of $\tilde{Ξ}_f$. Expanding the derivative separates
 the free kinetic term from the vertex,
 $$
--\sum_{\mu}\bar{\tilde{Ξ}}_f\,\vec e_{\mu}\,(D_{\mu}\tilde{Ξ}_f)\,\vec e_{\mathrm{spt}(\mu)}
-=-\sum_{\mu}\bar{\tilde{Ξ}}_f\,\vec e_{\mu}\,(\partial_{\mu}\tilde{Ξ}_f)\,\vec e_{\mathrm{spt}(\mu)}
--2\pi ϙi\bar{\tilde{Ξ}}_f\,\vec e_{\mu}\,A_\mu Q_f\tilde{Ξ}_f\,\vec e_{\mathrm{spt}(\mu)} ,
+-\sum_{\mu}\varepsilon_{\mu}\bar{\tilde{Ξ}}_f\,\vec e_{\mu}\,(D_{\mu}\tilde{Ξ}_f)\,\vec e_{\mathrm{spt}(\mu)}
+=-\sum_{\mu}\varepsilon_{\mu}\bar{\tilde{Ξ}}_f\,\vec e_{\mu}\,(\partial_{\mu}\tilde{Ξ}_f)\,\vec e_{\mathrm{spt}(\mu)}
+-2\pi ϙi\sum_{\mu}\varepsilon_{\mu}\bar{\tilde{Ξ}}_f\,\vec e_{\mu}\,A_\mu Q_f\tilde{Ξ}_f\,\vec e_{\mathrm{spt}(\mu)} ,
 $$
 and the second term is the whole interaction of the category. The equality of the charge in the derivative and the
 charge in the vertex is not an assumption: it is what one derivative with one coefficient means, and
@@ -216,9 +216,9 @@ second expansion is the seagull and the seagull is where a naive count goes wron
 **The first expansion.** With $D_{\imath}=\partial_{\imath}+2\pi iϙA_{\imath}$ and the charge matrix inserted,
 
 $$
--\sum_{\imath}\bar{\tilde{Ξ}}_f\,\vec e_{\imath}\,(D_{\imath}\tilde{Ξ}_f)\,\vec e_{\mathrm{spt}(\imath)}
-=-\sum_{\imath}\bar{\tilde{Ξ}}_f\,\vec e_{\imath}\,(\partial_{\imath}\tilde{Ξ}_f)\,\vec e_{\mathrm{spt}(\imath)}
--2\piϙi\bar{\tilde{Ξ}}_f\,\vec e_{\imath}\,A_{\imath} Q_f\tilde{Ξ}_f\,\vec e_{\mathrm{spt}(\imath)} ,
+-\sum_{\imath}\varepsilon_{\imath}\bar{\tilde{Ξ}}_f\,\vec e_{\imath}\,(D_{\imath}\tilde{Ξ}_f)\,\vec e_{\mathrm{spt}(\imath)}
+=-\sum_{\imath}\varepsilon_{\imath}\bar{\tilde{Ξ}}_f\,\vec e_{\imath}\,(\partial_{\imath}\tilde{Ξ}_f)\,\vec e_{\mathrm{spt}(\imath)}
+-2\piϙi\sum_{\imath}\varepsilon_{\imath}\bar{\tilde{Ξ}}_f\,\vec e_{\imath}\,A_{\imath} Q_f\tilde{Ξ}_f\,\vec e_{\mathrm{spt}(\imath)} ,
 $$
 
 so the vertex's coefficient is $2\piϙQ_f$, and its sign is fixed by the sign inside the derivative. The
@@ -243,7 +243,7 @@ vertex's: there is no independent parameter. A reader who counts it as a separat
 has counted the Taylor series' second term as a new function.
 
 **Why the fermion has no seagull.** The fermion's vertex carries no momentum factor, so the second-order term is
-$\bar{\tilde{Ξ}}\mathbf{g}_\mu A_\mu\mathbf{g}_\nu A_\nu\tilde{Ξ}$, which is dimension six and is not part of the dimension-four list. The asymmetry
+$\sum_\mu\varepsilon_\mu\bar{\tilde{Ξ}}\mathbf{g}_\mu A_\mu\sum_\nu\varepsilon_\nu\mathbf{g}_\nu A_\nu\tilde{Ξ}$, which is dimension six and is not part of the dimension-four list. The asymmetry
 between the two matter carriers is the same asymmetry that gave the scalar three slots and the fermion two.
 
 ## The Composites

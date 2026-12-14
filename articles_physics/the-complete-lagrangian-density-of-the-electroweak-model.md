@@ -15,7 +15,7 @@ $$
 \boxed{\;
 \begin{aligned}
 \mathcal L_{\mathrm{EW}}={}&-\tfrac14\sum_{a=1}^3W^a_{\mu\nu}W^{a\mu\nu}-\tfrac14 B_{\mu\nu}B^{\mu\nu}
-+\sum_{q}3\,\bar q\,i\gamma^\mu D_\mu q+\sum_{\ell}\bar\ell\,i\gamma^\mu D_\mu\ell\\
++\sum_{q}3\,\bar q\,\mathbf D q+\sum_{\ell}\bar\ell\,\mathbf D\ell\\
 &+(D_\mu H)^\dagger(D^\mu H)+\mu^2H^\dagger H-\lambda(H^\dagger H)^2\\
 &-\sum_{i,j=1}^3\left[Y^u_{ij}\bar Q_{Li}\tilde H u_{Rj}+Y^d_{ij}\bar Q_{Li}H d_{Rj}+Y^e_{ij}\bar L_{Li}H e_{Rj}+\mathrm{h.c.}\right].
 \end{aligned}
@@ -36,7 +36,7 @@ $$
 | piece | expression | content |
 |---|---|---|
 | gauge kinetic | $-\tfrac14W^a_{\mu\nu}W^{a\mu\nu}-\tfrac14B_{\mu\nu}B^{\mu\nu}$ | four connections; $g,g_{\mathrm Y}$ |
-| fermion kinetic | $\sum_q3\,\bar q i\gamma^\mu D_\mu q+\sum_\ell\bar\ell i\gamma^\mu D_\mu\ell$ | twelve species; colour multiplicity three on quarks |
+| fermion kinetic | $\sum_q3\,\bar q \mathbf D q+\sum_\ell\bar\ell \mathbf D\ell$ | twelve species; colour multiplicity three on quarks |
 | scalar kinetic | $(D_\mu H)^\dagger(D^\mu H)$ | one doublet; vector and Higgs couplings |
 | scalar potential | $\mu^2H^\dagger H-\lambda(H^\dagger H)^2$ | two scalar parameters mapping to $v,m_h$ |
 | Yukawa | three matrices with $H$ and $\tilde H$ | nine masses, four CKM parameters |
@@ -51,7 +51,7 @@ In unitary gauge, $H=(0,(v+h)/\sqrt2)^T$, and the density becomes
 $$
 \begin{aligned}
 \mathcal L_{\mathrm{EW}}^{\mathrm{broken}}={}&-\tfrac14W^a_{\mu\nu}W^{a\mu\nu}-\tfrac14B_{\mu\nu}B^{\mu\nu}
-+\sum_f n_f\bar\psi_f(i\gamma^\mu D_\mu-m_f)\psi_f\\
++\sum_f n_f\bar\psi_f(\mathbf D-m_f)\psi_f\\
 &+\tfrac12\partial_\mu h\partial^\mu h-\tfrac12m_h^2h^2
 +\frac{2m_W^2}{v}hW^+_\mu W^{-\mu}+\frac{m_Z^2}{v}hZ_\mu Z^\mu
 -\sum_f n_f\frac{m_f}{v}h\bar f f+\mathcal L_{h^3,h^4,hhVV},
@@ -84,7 +84,7 @@ $$
 \boxed{\;
 \begin{aligned}
 \mathcal L_{\mathrm{EW}}={}&-\tfrac14\sum_{a=1}^3W^a_{\mu\nu}W^{a\mu\nu}-\tfrac14 B_{\mu\nu}B^{\mu\nu}
-+\sum_{q}3\,\bar q\,i\gamma^\mu D_\mu q+\sum_{\ell}\bar\ell\,i\gamma^\mu D_\mu\ell\\
++\sum_{q}3\,\bar q\,\mathbf D q+\sum_{\ell}\bar\ell\,\mathbf D\ell\\
 &+(D_\mu H)^\dagger(D^\mu H)+\mu^2H^\dagger H-\lambda(H^\dagger H)^2\\
 &-\sum_{i,j=1}^3\left[Y^u_{ij}\bar Q_{Li}\tilde H u_{Rj}+Y^d_{ij}\bar Q_{Li}H d_{Rj}+Y^e_{ij}\bar L_{Li}H e_{Rj}+\mathrm{h.c.}\right].
 \end{aligned}

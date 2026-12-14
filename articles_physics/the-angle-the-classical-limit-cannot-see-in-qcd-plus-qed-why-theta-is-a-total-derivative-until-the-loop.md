@@ -72,11 +72,11 @@ $$
 \partial_\mu J_5^\mu
 =\frac{g_s^2N_f}{16\pi^2}G^a_{\mu\nu}\tilde G^{a\mu\nu}
 +\frac{e^2}{16\pi^2}\sum_fN_cQ_f^2\,F_{\mu\nu}\tilde F^{\mu\nu}
-+2im_q\bar q\gamma_5q+\cdots,
++2im_q\bar q\mathsf{V}_{\mathrm{vol}}q+\cdots,
 $$
 the Adler–Bell–Jackiw anomaly, arising from the triangle diagram with two gauge fields and an axial current (one-loop). The colour term and the electromagnetic term both appear; the colour coefficient is proportional to $N_f$ (the number of massless quarks in the anomaly) and the electromagnetic coefficient to $\sum_fN_cQ_f^2$ (which in QCD+QED is $5$ for quarks; leptons contribute to the electromagnetic anomaly if their axial current is considered, with $\sum_\alpha Q_\alpha^2=3$; the total electromagnetic anomaly coefficient involves all charged species, while the colour anomaly involves only quarks).
 
-**Chiral rotation and the theta shift.** A chiral rotation of a quark field, $q\to e^{i\alpha\gamma_5}q$, shifts the theta term at the quantum level through the anomaly: the axial rotation of the massless quark field changes the fermion measure by
+**Chiral rotation and the theta shift.** A chiral rotation of a quark field, $q\to e^{i\alpha\mathsf{V}_{\mathrm{vol}}}q$, shifts the theta term at the quantum level through the anomaly: the axial rotation of the massless quark field changes the fermion measure by
 $$
 \mathcal Dq\,\mathcal D\bar q\to
 \mathcal Dq\,\mathcal D\bar q\,

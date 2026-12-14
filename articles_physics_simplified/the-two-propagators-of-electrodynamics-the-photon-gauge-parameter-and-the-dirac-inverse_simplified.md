@@ -16,7 +16,7 @@ The photon's inverse exists for every $\xi$ because the operator is transverse, 
 
 ### 1. Two inverses of two quadratic forms
 
-The free density is quadratic, $\mathcal L_0=-\tfrac14F_{\mu\nu}F_{\mu\nu}+\bar\psi(i\mathbf{g}_\mu\partial_\mu-m)\psi$, and each quadratic form has an inverse in momentum space, defined by $D_{\mu\rho}(k)D^{-1}_{\rho\nu}(k)=\delta_{\mu\nu}$ for the photon and $S(p)S^{-1}(p)=\mathbf 1$ for the fermion. The photon's operator is
+The free density is quadratic, $\mathcal L_0=-\tfrac14F_{\mu\nu}F_{\mu\nu}+\bar\psi(\mathbf D_\partial-m)\psi$, and each quadratic form has an inverse in momentum space, defined by $D_{\mu\rho}(k)D^{-1}_{\rho\nu}(k)=\delta_{\mu\nu}$ for the photon and $S(p)S^{-1}(p)=\mathbf 1$ for the fermion. The photon's operator is
 $$
 \bigl(D^{-1}\bigr)_{\mu\nu}(k)=k^{2}\delta_{\mu\nu}-k_\mu k_\nu ,
 $$

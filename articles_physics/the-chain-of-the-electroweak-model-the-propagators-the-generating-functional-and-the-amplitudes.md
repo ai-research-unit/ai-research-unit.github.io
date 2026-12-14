@@ -19,7 +19,7 @@ $$
 \;}
 $$
 
-in unitary gauge; in $R_\xi$ gauges the longitudinal numerator is replaced by $-i(g_{\mu\nu}-(1-\xi)q_\mu q_\nu/(q^2-\xi M^2))/(q^2-M^2+i\epsilon)$. The fermion propagator is $S_f(q)=i(\not q+m_f)/(q^2-m_f^2+i\epsilon)$; the ghost propagator is $i/(q^2-\xi M^2+i\epsilon)$ for the adjoint $\mathrm{SU}(2)_L$ ghosts.
+in unitary gauge; in $R_\xi$ gauges the longitudinal numerator is replaced by $-i(g_{\mu\nu}-(1-\xi)q_\mu q_\nu/(q^2-\xi M^2))/(q^2-M^2+i\epsilon)$. The fermion propagator is $S_f(q)=i\bigl(i\sum_\mu q_\mu L_{e_\mu}R_{\vec e_{\mathrm{spt}(\mu)}}+m_f\bigr)/(q^2-m_f^2+i\epsilon)$; the ghost propagator is $i/(q^2-\xi M^2+i\epsilon)$ for the adjoint $\mathrm{SU}(2)_L$ ghosts.
 
 ## The Generating Functional
 
@@ -42,7 +42,7 @@ The generating functional of connected Green's functions is $W=-i\ln Z$, and the
 | photon $A_\mu$ | $-ig_{\mu\nu}/(q^2+i\epsilon)$ | $0$ | none |
 | $Z_\mu$ | $-i(g_{\mu\nu}-q_\mu q_\nu/M_Z^2)/(q^2-M_Z^2+i\epsilon)$ | $M_Z$ | none |
 | $W^\pm_\mu$ | $-i(g_{\mu\nu}-q_\mu q_\nu/M_W^2)/(q^2-M_W^2+i\epsilon)$ | $M_W$ | none |
-| fermion $\psi_f$ | $i(\not q+m_f)/(q^2-m_f^2+i\epsilon)$ | $m_f$ | $3$ for quark flavour sums, $1$ for leptons |
+| fermion $\psi_f$ | $i\bigl(i\sum_\mu q_\mu L_{e_\mu}R_{\vec e_{\mathrm{spt}(\mu)}}+m_f\bigr)/(q^2-m_f^2+i\epsilon)$ | $m_f$ | $3$ for quark flavour sums, $1$ for leptons |
 | Higgs $h$ | $i/(q^2-m_h^2+i\epsilon)$ | $m_h$ | none |
 | $\mathrm{SU}(2)_L$ ghost $c^a$ | $i/(q^2-\xi_WM_W^2+i\epsilon)$ | $\sqrt{\xi_W}M_W$ | none |
 
@@ -69,7 +69,7 @@ $$
 
 The conventions are those fixed at the head of the category: the gauge group is $\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$ with four connections $W^1,W^2,W^3,B$; the fermion list is twelve species with colour entering only as multiplicity three on every quark line; the scalar is one complex doublet $H$ with $Y_H=1/2$; and the truncation is dimension four. No colour connection is present, so no colour generator can be contracted and no colour vertex exists. Every equation below is dimensionless in the Original Planck Units, and every quark sum carries the explicit factor three.
 
-**Step 1.** in unitary gauge; in $R_\xi$ gauges the longitudinal numerator is replaced by $-i(g_{\mu\nu}-(1-\xi)q_\mu q_\nu/(q^2-\xi M^2))/(q^2-M^2+i\epsilon)$. The fermion propagator is $S_f(q)=i(\not q+m_f)/(q^2-m_f^2+i\epsilon)$; the ghost propagator is $i/(q^2-\xi M^2+i\epsilon)$ for the adjoint $\mathrm{SU}(2)_L$ ghosts.
+**Step 1.** in unitary gauge; in $R_\xi$ gauges the longitudinal numerator is replaced by $-i(g_{\mu\nu}-(1-\xi)q_\mu q_\nu/(q^2-\xi M^2))/(q^2-M^2+i\epsilon)$. The fermion propagator is $S_f(q)=i\bigl(i\sum_\mu q_\mu L_{e_\mu}R_{\vec e_{\mathrm{spt}(\mu)}}+m_f\bigr)/(q^2-m_f^2+i\epsilon)$; the ghost propagator is $i/(q^2-\xi M^2+i\epsilon)$ for the adjoint $\mathrm{SU}(2)_L$ ghosts.
 
 **Step 2.** with a factor three for the three degenerate colour copies in the quark measure (or equivalently three identical quark fields with no colour interaction). The gauge-fixing and ghost terms remove the overcounting of gauge orbits.
 

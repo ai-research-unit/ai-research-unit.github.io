@@ -41,7 +41,7 @@ The four gauge connections are counted as fields; the three $W^a$ are the compon
 |---|---|---|
 | $-\tfrac14W^a_{\mu\nu}W^{a\mu\nu}$ | $4$ | $g$ in $W^a_{\mu\nu}$ |
 | $-\tfrac14B_{\mu\nu}B^{\mu\nu}$ | $4$ | $g_{\mathrm Y}$ in $B_{\mu\nu}$ |
-| $\sum_q3\,\bar q i\gamma^\mu D_\mu q+\sum_\ell\bar\ell i\gamma^\mu D_\mu\ell$ | $4$ | shared $g,g_{\mathrm Y}$ |
+| $\sum_q3\,\bar q \mathbf D q+\sum_\ell\bar\ell \mathbf D\ell$ | $4$ | shared $g,g_{\mathrm Y}$ |
 | $(D_\mu H)^\dagger(D^\mu H)$ | $4$ | shared $g,g_{\mathrm Y}$ |
 | $-\mu^2H^\dagger H$ | $2$ | $\mu^2$ (or $v$) |
 | $+\lambda(H^\dagger H)^2$ | $4$ | $\lambda$ (or $m_h$) |

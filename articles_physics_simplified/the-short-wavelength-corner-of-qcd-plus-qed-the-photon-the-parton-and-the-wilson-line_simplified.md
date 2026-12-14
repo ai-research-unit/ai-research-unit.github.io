@@ -9,7 +9,7 @@
 
 ### 1. The photon as probe
 $$
-J^\mu_{\mathrm{em}}=\sum_fQ_f\bar q_f\gamma^\mu q_f+\sum_\alpha Q_\alpha\bar\ell_\alpha\gamma^\mu\ell_\alpha,
+J^\mu_{\mathrm{em}}=\sum_fQ_f\bar q_f\mathbf{g}_\mu q_f+\sum_\alpha Q_\alpha\bar\ell_\alpha\mathbf{g}_\mu\ell_\alpha,
 \qquad
 \mathcal L_{\mathrm{int}}=-eA_\mu J^\mu_{\mathrm{em}}.
 $$
@@ -37,7 +37,7 @@ $$
 The quark PDF is the matrix element of this bilinear with a light-like Wilson line:
 $$
 f_{q/H}(x,\mu)=\int\frac{d\xi^-}{4\pi}e^{-ixP^+\xi^-}
-\langle H(P)|\bar q(\xi^-)n\!\!\!/\mathcal W(\xi^-,0)q(0)|H(P)\rangle.
+\langle H(P)|\bar q(\xi^-)\Bigl(i\sum_\mu n_\mu L_{e_\mu}R_{\vec e_{\mathrm{spt}(\mu)}}\Bigr)\mathcal W(\xi^-,0)q(0)|H(P)\rangle.
 $$
 Gluon PDFs use an adjoint Wilson line; the cusp anomalous dimension has colour and electric contributions (the latter suppressed by $\alpha$). For operators of nonzero electric charge the electromagnetic phase is required.
 
@@ -59,7 +59,7 @@ The full article writes the electromagnetic current, derives the need for the Wi
 
 ### 7. Key checks and limits
 
-**Derivation snapshot.** The photon interacts through the electromagnetic current $J^\mu=\sum_\psi eQ_\psi\bar\psi\gamma^\mu\psi$, so the deep-inelastic structure functions are matrix elements of products of this current. Because quarks carry colour, a gauge-invariant operator cannot be a bare bilinear $\bar q(x)\gamma^\mu q(0)$; it requires a Wilson line $\mathcal W(x,0)=\mathcal P\exp[ig_s\int_0^xT^aG^a_\mu dz^\mu]$ connecting the two points, which makes the operator invariant under both colour and electromagnetic gauge transformations.
+**Derivation snapshot.** The photon interacts through the electromagnetic current $J^\mu=\sum_\psi eQ_\psi\bar\psi\mathbf{g}_\mu\psi$, so the deep-inelastic structure functions are matrix elements of products of this current. Because quarks carry colour, a gauge-invariant operator cannot be a bare bilinear $\bar q(x)\mathbf{g}_\mu q(0)$; it requires a Wilson line $\mathcal W(x,0)=\mathcal P\exp[ig_s\int_0^xT^aG^a_\mu dz^\mu]$ connecting the two points, which makes the operator invariant under both colour and electromagnetic gauge transformations.
 
 **Counting check.** At short distance the hard coefficients are small because $\alpha_s\to0$; the parton densities are gauge-invariant because they include a colour Wilson line. The photon couples through $eQ_\psi$ and there is no weak boson exchange.
 

@@ -15,9 +15,9 @@
 
 **Process.** $q_f(p_1)+q_{f'}(p_2)\to q_f(p_3)+q_{f'}(p_4)$ with colours $i,j\to i',j'$. The $t$-channel exchange is a gluon plus a photon; there is no $s$-channel because the incoming particles are different or identical quarks and the exchanged bosons are neutral under charge. With $t=(p_1-p_3)^2$,
 $$
-\mathcal M = \mathcal M_q\,\gamma_\mu\otimes\gamma^\mu,
+\mathcal M = \mathcal M_q\,\sum_\mu\varepsilon_\mu\mathbf{g}_\mu\otimes\mathbf{g}_\mu,
 $$
-where the spinor factor is $\bar u(p_3)\gamma_\mu u(p_1)\,\bar u(p_4)\gamma^\mu u(p_2)$ and the coefficient is
+where the spinor factor is $\sum_\mu\varepsilon_\mu\bar u(p_3)\mathbf{g}_\mu u(p_1)\,\bar u(p_4)\mathbf{g}_\mu u(p_2)$ and the coefficient is
 $$
 \mathcal M_q
 =(-i g_s)^2\frac{T^a_{i'i}T^a_{j'j}}{t}

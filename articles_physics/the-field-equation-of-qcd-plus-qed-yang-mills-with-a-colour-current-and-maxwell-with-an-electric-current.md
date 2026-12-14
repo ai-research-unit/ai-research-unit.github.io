@@ -11,7 +11,7 @@
 $$
 D_\mu G^{a\mu\nu}=g_s J^{a\nu},\qquad
 \partial_\mu F^{\mu\nu}=e J^\nu_{\mathrm{em}},\qquad
-(i\gamma^\mu D_\mu-m_\psi)\psi=0.
+(\mathbf D-m_\psi)\psi=0.
 $$
 
 **Where this sits.** This is the variation of [The Complete Lagrangian Density of QCD+QED](the-complete-lagrangian-density-of-qcd-plus-qed.html). It is the combined version of [The Field Equation of QCD](../articles_physics/the-field-equation-of-qcd-the-yang-mills-equation-with-a-colour-current.html) and the Maxwell equation of [The Field Equation of the Free Layer](../articles_physics/the-field-equation-of-the-free-layer-proca-maxwell-dirac-and-klein-gordon.html). The currents are the sources; their conservation follows from the equations and the Bianchi identities.
@@ -20,14 +20,14 @@ $$
 
 **Colour current.** From the six quark flavours,
 $$
-J^{a\nu}=\sum_{f=u,d,s,c,b,t}\bar q_f\gamma^\nu T^a q_f,
+J^{a\nu}=\sum_{f=u,d,s,c,b,t}\bar q_f\mathbf{g}_\nu T^a q_f,
 $$
 with $T^a$ in the fundamental and the colour index contracted. It is an octet current: it carries one adjoint colour index.
 
 **Electric current.** From all nine charged species,
 $$
-J^\nu_{\mathrm{em}}=\sum_{f=u,d,s,c,b,t}Q_f\,\bar q_f\gamma^\nu q_f
-+\sum_{\alpha=e,\mu,\tau}Q_\alpha\,\bar\ell_\alpha\gamma^\nu\ell_\alpha,
+J^\nu_{\mathrm{em}}=\sum_{f=u,d,s,c,b,t}Q_f\,\bar q_f\mathbf{g}_\nu q_f
++\sum_{\alpha=e,\mu,\tau}Q_\alpha\,\bar\ell_\alpha\mathbf{g}_\nu\ell_\alpha,
 $$
 with the quark colour index traced ($\mathbf 1_3$). It is a colour singlet.
 
@@ -57,7 +57,7 @@ There is no photon self-interaction term and no commutator term. The electric ch
 
 **Fermion equations.** For each quark and lepton,
 $$
-(i\gamma^\mu D_\mu-m_\psi)\psi=0,
+(\mathbf D-m_\psi)\psi=0,
 $$
 with $D_\mu$ containing $g_sT^aG^a_\mu$ for quarks and $eQ_\psi A_\mu$ for all charged fermions. The quark equation carries the colour triplet index; the lepton equation is a colour singlet. There is no neutrino equation and no scalar equation.
 
@@ -81,7 +81,7 @@ $$
 $$
 because $\partial_\nu\partial_\mu F^{\mu\nu}=0$. The electric current is conserved by a plain divergence.
 
-**Consistency with the fermion equations.** The vector current conservation also follows from the Dirac equations: $\partial_\nu(\bar\psi\gamma^\nu\psi)=0$ for a massive Dirac field, and $D_\nu(\bar q\gamma^\nu T^a q)=0$ for the colour current up to the covariant derivative. There is no vector anomaly; the axial anomaly is a separate divergence of $j_5^\mu$ and is treated in [The Gauge Identity, the Anomaly and the Axioms of QCD+QED](the-gauge-identity-the-anomaly-and-the-axioms-of-qcd-plus-qed.html).
+**Consistency with the fermion equations.** The vector current conservation also follows from the Dirac equations: $\sum_\nu\varepsilon_\nu\partial_\nu(\bar\psi\mathbf{g}_\nu\psi)=0$ for a massive Dirac field, and $\sum_\nu\varepsilon_\nu D_\nu(\bar q\mathbf{g}_\nu T^a q)=0$ for the colour current up to the covariant derivative. There is no vector anomaly; the axial anomaly is a separate divergence of $j_5^\mu$ and is treated in [The Gauge Identity, the Anomaly and the Axioms of QCD+QED](the-gauge-identity-the-anomaly-and-the-axioms-of-qcd-plus-qed.html).
 
 ## The Two Limits
 
@@ -109,7 +109,7 @@ Varying the QCD+QED action yields the Yang–Mills equation $D_\mu G^{a\mu\nu}=g
 
 Varying the QCD+QED action gives the Yang–Mills equation with a colour current for the gluon, Maxwell's equation with an electric current for the photon, and the covariant Dirac equation for each charged species. The Bianchi identities and current conservation follow from gauge invariance.
 
-The classical analysis begins by varying the density with respect to the independent connection fields and the fermion fields. Varying with respect to the gluon potential produces the Yang–Mills equation with a colour current; varying with respect to the photon potential produces Maxwell's equation with an electric current. The colour current is $g_s\bar q\gamma^\mu T^a q$, while the electric current contains both quark and lepton contributions, $e\sum_f Q_f\bar q_f\gamma^\mu q_f+e\sum_\alpha Q_\alpha\bar\ell_\alpha\gamma^\mu\ell_\alpha$. The fermion equation is the covariant Dirac equation with both connections. Because the colour group is non-abelian, the gluon equation is nonlinear; because the abelian group is not, Maxwell's equation is linear in the photon field apart from its sources.
+The classical analysis begins by varying the density with respect to the independent connection fields and the fermion fields. Varying with respect to the gluon potential produces the Yang–Mills equation with a colour current; varying with respect to the photon potential produces Maxwell's equation with an electric current. The colour current is $g_s\bar q\mathbf{g}_\mu T^a q$, while the electric current contains both quark and lepton contributions, $e\sum_f Q_f\bar q_f\mathbf{g}_\mu q_f+e\sum_\alpha Q_\alpha\bar\ell_\alpha\mathbf{g}_\mu\ell_\alpha$. The fermion equation is the covariant Dirac equation with both connections. Because the colour group is non-abelian, the gluon equation is nonlinear; because the abelian group is not, Maxwell's equation is linear in the photon field apart from its sources.
 
 The Bianchi identity $D_\mu\tilde G^{a\mu\nu}=0$ is an identity of the curvature, not an equation of motion. The electric Bianchi identity $\partial_\mu\tilde F^{\mu\nu}=0$ similarly follows from the definition of $F_{\mu\nu}$. Taking the divergence of the Yang–Mills equation mixes the colour current with the commutator of the potential and the field strength, so its conservation law is covariant rather than ordinary; taking the divergence of Maxwell's equation gives ordinary conservation of the total electric current because the photon has no self-coupling. The two conservation equations are independent and reflect the two gauge factors.
 
@@ -121,7 +121,7 @@ The classical equations are best read in pairs: the colour equation is nonlinear
 
 A subtlety in the classical analysis is the difference between the colour current and the electric current. The colour current carries an adjoint index and is covariantly conserved; its conservation law contains a term with the gluon potential because the colour group is non-abelian. The electric current is a colour singlet and is ordinarily conserved because the photon has no self-interaction. When quarks are present, the same quark field contributes to both currents, so the two conservation laws are not independent at the level of the fermion equations: they are two faces of the same covariant Dirac equation. This coupling is the classical origin of mixed loop contributions such as quark loops with both gluon and photon external legs.
 
-For the gluon the variation yields $D_\mu G^{a\mu\nu}=g_s\sum_f\bar q_f\gamma^\nu T^a q_f$, where the covariant divergence contains the commutator term with the potential and the colour current is a quark bilinear only (the lepton carries no colour). For the photon the variation yields $\partial_\mu F^{\mu\nu}=e\sum_f Q_f\bar q_f\gamma^\nu q_f+e\sum_\alpha Q_\alpha\bar\ell_\alpha\gamma^\nu\ell_\alpha$; because the abelian structure constants vanish there is no photon self-interaction in the derivative. The fermion variation gives $(i\gamma^\mu D_\mu-m_f)q_f=0$ and $(i\gamma^\mu D_\mu-m_\alpha)\ell_\alpha=0$, with the appropriate colour and charge connections. The covariant divergence of the Yang–Mills equation is zero by the Bianchi identity and the antisymmetry of $G^{a\mu\nu}$; the ordinary divergence of Maxwell's equation is zero by the antisymmetry of $F^{\mu\nu}$. The colour current is covariantly conserved, with the non-abelian term supplying the required gauge transformation of the current; the electric current is ordinarily conserved. Taking the divergence of the fermion equation gives a relation for the axial current with a mass term and the gauge-field anomaly terms. The stress tensor from the metric variation is conserved when the fermion equations are used. The theta term is a total derivative and drops out of the local equations for variations vanishing at infinity, but it affects the boundary conditions and the topological charge.
+For the gluon the variation yields $D_\mu G^{a\mu\nu}=g_s\sum_f\bar q_f\mathbf{g}_\nu T^a q_f$, where the covariant divergence contains the commutator term with the potential and the colour current is a quark bilinear only (the lepton carries no colour). For the photon the variation yields $\partial_\mu F^{\mu\nu}=e\sum_f Q_f\bar q_f\mathbf{g}_\nu q_f+e\sum_\alpha Q_\alpha\bar\ell_\alpha\mathbf{g}_\nu\ell_\alpha$; because the abelian structure constants vanish there is no photon self-interaction in the derivative. The fermion variation gives $(\mathbf D-m_f)q_f=0$ and $(\mathbf D-m_\alpha)\ell_\alpha=0$, with the appropriate colour and charge connections. The covariant divergence of the Yang–Mills equation is zero by the Bianchi identity and the antisymmetry of $G^{a\mu\nu}$; the ordinary divergence of Maxwell's equation is zero by the antisymmetry of $F^{\mu\nu}$. The colour current is covariantly conserved, with the non-abelian term supplying the required gauge transformation of the current; the electric current is ordinarily conserved. Taking the divergence of the fermion equation gives a relation for the axial current with a mass term and the gauge-field anomaly terms. The stress tensor from the metric variation is conserved when the fermion equations are used. The theta term is a total derivative and drops out of the local equations for variations vanishing at infinity, but it affects the boundary conditions and the topological charge.
 
 ### Consistency Audit
 

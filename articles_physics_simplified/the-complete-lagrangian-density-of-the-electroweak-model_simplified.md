@@ -8,7 +8,7 @@
 ## The Load-Bearing Ideas
 
 1. **Gauge kinetic:** $-\tfrac14W^a_{\mu\nu}W^{a\mu\nu}-\tfrac14B_{\mu\nu}B^{\mu\nu}$ for the four connections $W^1,W^2,W^3,B$.
-2. **Fermion kinetic:** $\sum_q3\,\bar q i\gamma^\mu D_\mu q+\sum_\ell\bar\ell i\gamma^\mu D_\mu\ell$; colour is a multiplicity three, not a gauge generator.
+2. **Fermion kinetic:** $\sum_q3\,\bar q \mathbf D q+\sum_\ell\bar\ell \mathbf D\ell$; colour is a multiplicity three, not a gauge generator.
 3. **Scalar:** $(D_\mu H)^\dagger(D^\mu H)+\mu^2H^\dagger H-\lambda(H^\dagger H)^2$ for one doublet with $Y=1/2$.
 4. **Yukawa:** three $3\times3$ matrices with $H$ and $\tilde H=i\tau^2H^*$, giving nine masses and four CKM parameters.
 5. **Broken phase:** $v^2=\mu^2/\lambda$, $M_W=gv/2$, $M_Z=M_W/\cos\theta_W$, $M_A=0$, $m_h^2=2\lambda v^2$, $m_f=y_fv/\sqrt2$; no colour or strong $\theta$ term anywhere.

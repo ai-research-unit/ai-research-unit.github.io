@@ -14,8 +14,8 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 $$
 \boxed{\;
 \mathcal L_{\mathrm{Fermi}}
-=-\frac{4G_F}{\sqrt2}\big(\bar\nu_\mu\gamma^\mu P_L\mu\big)\big(\bar e\gamma_\mu P_L\nu_e\big)
--\frac{4G_F}{\sqrt2}\sum_{q}\big(\bar\nu_\mu\gamma^\mu P_L\mu\big)\big(\bar q\gamma_\mu(g_V^q-g_A^q\gamma_5)q\big)+\cdots,
+=-\frac{4G_F}{\sqrt2}\sum_\mu\varepsilon_\mu\big(\bar\nu_\mu\mathbf{g}_\mu P_L\mu\big)\big(\bar e\mathbf{g}_\mu P_L\nu_e\big)
+-\frac{4G_F}{\sqrt2}\sum_{q}\sum_\mu\varepsilon_\mu\big(\bar\nu_\mu\mathbf{g}_\mu P_L\mu\big)\big(\bar q\mathbf{g}_\mu(g_V^q-g_A^q\mathsf{V}_{\mathrm{vol}})q\big)+\cdots,
 \quad
 \frac{G_F}{\sqrt2}=\frac{g^2}{8M_W^2};
 \;}
@@ -34,11 +34,11 @@ $$
 generates local operators of increasing dimension. Dimension six gives four-fermion contact terms; dimension eight gives two-derivative four-fermion operators; the expansion parameter is $q^2/M_W^2$ or $\partial^2/M_W^2$. The leading operators are the charged-current and neutral-current products
 
 $$
-\mathcal O_{CC}^{(6)}\sim(\bar e\gamma^\mu P_L\nu_e)(\bar\nu_\mu\gamma_\mu P_L\mu),\qquad
-\mathcal O_{NC}^{(6)}\sim(\bar f\gamma^\mu(g_V-g_A\gamma_5)f)(\bar f'\gamma_\mu(g_V'-g_A'\gamma_5)f').
+\mathcal O_{CC}^{(6)}\sim\sum_\mu\varepsilon_\mu(\bar e\mathbf{g}_\mu P_L\nu_e)(\bar\nu_\mu\mathbf{g}_\mu P_L\mu),\qquad
+\mathcal O_{NC}^{(6)}\sim\sum_\mu\varepsilon_\mu(\bar f\mathbf{g}_\mu(g_V-g_A\mathsf{V}_{\mathrm{vol}})f)(\bar f'\mathbf{g}_\mu(g_V'-g_A'\mathsf{V}_{\mathrm{vol}})f').
 $$
 
-The coefficients are fixed by matching at $M_W$: the full tree amplitudes expanded to zeroth order in $q^2/M_W^2$ equal the effective amplitudes. For muon decay this gives $C_{CC}=4G_F/\sqrt2=g^2/(2M_W^2)$. The normalization is chosen so that $\mathcal L\supset -4G_F/\sqrt2(\bar e\gamma^\mu P_L\nu_e)(\bar\nu_\mu\gamma_\mu P_L\mu)$; the matching condition fixes $G_F/\sqrt2=g^2/(8M_W^2)=1/(2v^2)$. The neutral-current coefficient is fixed by $g^2/(M_Z^2\cos^2\theta_W)$ and equals the same $G_F$ normalization by the tree-level relation $M_Z=M_W/\cos\theta_W$.
+The coefficients are fixed by matching at $M_W$: the full tree amplitudes expanded to zeroth order in $q^2/M_W^2$ equal the effective amplitudes. For muon decay this gives $C_{CC}=4G_F/\sqrt2=g^2/(2M_W^2)$. The normalization is chosen so that $\mathcal L\supset -4G_F/\sqrt2\sum_\mu\varepsilon_\mu(\bar e\mathbf{g}_\mu P_L\nu_e)(\bar\nu_\mu\mathbf{g}_\mu P_L\mu)$; the matching condition fixes $G_F/\sqrt2=g^2/(8M_W^2)=1/(2v^2)$. The neutral-current coefficient is fixed by $g^2/(M_Z^2\cos^2\theta_W)$ and equals the same $G_F$ normalization by the tree-level relation $M_Z=M_W/\cos\theta_W$.
 
 ## Matching and Content
 
@@ -56,8 +56,8 @@ The central relation of the article is
 $$
 \boxed{\;
 \mathcal L_{\mathrm{Fermi}}
-=-\frac{4G_F}{\sqrt2}\big(\bar\nu_\mu\gamma^\mu P_L\mu\big)\big(\bar e\gamma_\mu P_L\nu_e\big)
--\frac{4G_F}{\sqrt2}\sum_{q}\big(\bar\nu_\mu\gamma^\mu P_L\mu\big)\big(\bar q\gamma_\mu(g_V^q-g_A^q\gamma_5)q\big)+\cdots,
+=-\frac{4G_F}{\sqrt2}\sum_\mu\varepsilon_\mu\big(\bar\nu_\mu\mathbf{g}_\mu P_L\mu\big)\big(\bar e\mathbf{g}_\mu P_L\nu_e\big)
+-\frac{4G_F}{\sqrt2}\sum_{q}\sum_\mu\varepsilon_\mu\big(\bar\nu_\mu\mathbf{g}_\mu P_L\mu\big)\big(\bar q\mathbf{g}_\mu(g_V^q-g_A^q\mathsf{V}_{\mathrm{vol}})q\big)+\cdots,
 \quad
 \frac{G_F}{\sqrt2}=\frac{g^2}{8M_W^2};
 \;}

@@ -39,7 +39,7 @@ The ghost count is fifteen; the Fock-space grading is the parent's; at $\Xi=0$ t
 
 ### The propagator, in one line
 
-$S_{F}(p)=(-p\!\!\!/+y\Xi_{0})/(p^{2}+\mathbb M^{2})$ with $\mathbb M=y\Xi_{0}$; diagonal in flavour it is a sum of four free propagators, one at $3|y|v$ and three at $|y|v$. The residues are positive because $\mathbb M$ is Hermitian, and $t$ appears nowhere.
+$S_{F}(p)=(-i\sum_\mu p_\mu L_{e_\mu}R_{\vec e_{\mathrm{spt}(\mu)}}+y\Xi_{0})/(p^{2}+\mathbb M^{2})$ with $\mathbb M=y\Xi_{0}$; diagonal in flavour it is a sum of four free propagators, one at $3|y|v$ and three at $|y|v$. The residues are positive because $\mathbb M$ is Hermitian, and $t$ appears nowhere.
 
 ## At a Glance
 

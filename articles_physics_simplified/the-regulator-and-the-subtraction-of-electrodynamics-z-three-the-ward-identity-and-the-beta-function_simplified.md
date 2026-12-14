@@ -55,7 +55,7 @@ Minimal subtraction adds
 $$
 \mathcal L_{\mathrm{ct}}
 =-\tfrac14\delta Z_3\,F_{\mu\nu}F_{\mu\nu}
-+\delta Z_2\,\bar\psi i\mathbf{g}_\mu\partial_\mu\psi
++\delta Z_2\,\bar\psi \mathbf D_\partial\psi
 -\delta m\,\bar\psi\psi ,
 $$
 with $\delta Z_3=-ϙ^{2}/(12\pi^{2}\bar\epsilon)$, $\delta Z_2=\delta Z_1$ and $\delta m$ proportional to $m$ at one loop. The counterterm is local, dimension four, and of the same shape as the terms the fields slot admitted, so the subtraction never introduces a structure the list does not contain — the renormalisability of the category in one sentence. The shape is forced: the divergent part of every Green's function is a polynomial in the external momenta of the same degree as the term that produced it — the photon self-energy's is $k^{2}\delta_{\mu\nu}-k_\mu k_\nu$, the $F^{2}$ vertex; the fermion self-energy's is $\mathbf{g}_\mu p_\mu-m$; the vertex's is $\mathbf{g}_\mu$ — and there is no fourth shape, because the abelian list has no fourth structure. The subtraction is the list read backwards.

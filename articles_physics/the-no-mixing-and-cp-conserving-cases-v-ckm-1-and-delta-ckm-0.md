@@ -14,7 +14,7 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 $$
 \boxed{\;
 V_{\mathrm{CKM}}=\mathbf 1:\quad
-\mathcal L_{CC}=\frac{g}{\sqrt2}W^+_\mu\sum_i3\,\bar u_{Li}\gamma^\mu d_{Li}+\mathrm{h.c.},
+\mathcal L_{CC}=\frac{g}{\sqrt2}\sum_\mu\varepsilon_\mu W^+_\mu\sum_i3\,\bar u_{Li}\mathbf{g}_\mu d_{Li}+\mathrm{h.c.},
 \qquad N_{\mathrm{param}}=17-4=13;
 \;}
 $$
@@ -50,7 +50,7 @@ The central relation of the article is
 $$
 \boxed{\;
 V_{\mathrm{CKM}}=\mathbf 1:\quad
-\mathcal L_{CC}=\frac{g}{\sqrt2}W^+_\mu\sum_i3\,\bar u_{Li}\gamma^\mu d_{Li}+\mathrm{h.c.},
+\mathcal L_{CC}=\frac{g}{\sqrt2}\sum_\mu\varepsilon_\mu W^+_\mu\sum_i3\,\bar u_{Li}\mathbf{g}_\mu d_{Li}+\mathrm{h.c.},
 \qquad N_{\mathrm{param}}=17-4=13;
 \;}
 $$

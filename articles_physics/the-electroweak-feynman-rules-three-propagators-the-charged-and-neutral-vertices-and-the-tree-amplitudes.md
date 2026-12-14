@@ -17,7 +17,7 @@ $$
 \frac{-i(g_{\mu\nu}-q_\mu q_\nu/M_Z^2)}{q^2-M_Z^2},\quad
 \frac{-i(g_{\mu\nu}-q_\mu q_\nu/M_W^2)}{q^2-M_W^2};
 \qquad
-\text{vertices: } eQ,\ \frac{g}{\cos\theta_W}(g_V-g_A\gamma_5),\ \frac{g}{\sqrt2}V_{ij}P_L .
+\text{vertices: } eQ,\ \frac{g}{\cos\theta_W}(g_V-g_A\mathsf{V}_{\mathrm{vol}}),\ \frac{g}{\sqrt2}V_{ij}P_L .
 \;}
 $$
 
@@ -35,9 +35,9 @@ The vertex factors for a fermion $f$ are:
 
 | vertex | factor | chirality | colour factor |
 |---|---|---|---|
-| $\bar f f A$ | $ieQ_f\gamma^\mu$ | vector | $1$ in vertex; sum over $3$ quark copies |
-| $\bar f f Z$ | $i\frac{g}{\cos\theta_W}\gamma^\mu(g_V^f-g_A^f\gamma_5)$, $g_V=T_3-2Q s_W^2$, $g_A=T_3$ | vector + axial | $1$; sum over $3$ |
-| $\bar u_i d_j W^+$ | $i\frac{g}{\sqrt2}V_{ij}\gamma^\mu P_L$ | left-handed | $1$; sum over $3$ |
+| $\bar f f A$ | $ieQ_f\mathbf{g}_\mu$ | vector | $1$ in vertex; sum over $3$ quark copies |
+| $\bar f f Z$ | $i\frac{g}{\cos\theta_W}\mathbf{g}_\mu(g_V^f-g_A^f\mathsf{V}_{\mathrm{vol}})$, $g_V=T_3-2Q s_W^2$, $g_A=T_3$ | vector + axial | $1$; sum over $3$ |
+| $\bar u_i d_j W^+$ | $i\frac{g}{\sqrt2}V_{ij}\mathbf{g}_\mu P_L$ | left-handed | $1$; sum over $3$ |
 | $\bar f f h$ | $-i\frac{m_f}{v}$ | scalar | $1$; sum over $3$ quarks |
 | $W^+_\mu W^-_\nu h$ | $i\frac{2m_W^2}{v}g_{\mu\nu}$ | — | no colour |
 | $Z_\mu Z_\nu h$ | $i\frac{m_Z^2}{v}g_{\mu\nu}\times2$ in the convention of $m_Z^2/v$ | — | no colour |
@@ -63,7 +63,7 @@ $$
 \frac{-i(g_{\mu\nu}-q_\mu q_\nu/M_Z^2)}{q^2-M_Z^2},\quad
 \frac{-i(g_{\mu\nu}-q_\mu q_\nu/M_W^2)}{q^2-M_W^2};
 \qquad
-\text{vertices: } eQ,\ \frac{g}{\cos\theta_W}(g_V-g_A\gamma_5),\ \frac{g}{\sqrt2}V_{ij}P_L .
+\text{vertices: } eQ,\ \frac{g}{\cos\theta_W}(g_V-g_A\mathsf{V}_{\mathrm{vol}}),\ \frac{g}{\sqrt2}V_{ij}P_L .
 \;}
 $$
 

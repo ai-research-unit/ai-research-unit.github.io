@@ -27,7 +27,7 @@ At low momentum transfer the $W$-exchange amplitude reduces to the Fermi contact
 
 $$
 \mathcal L_{\mathrm{Fermi}}
-=-\frac{4G_F}{\sqrt2}(\bar\nu_\mu\gamma^\mu P_L\mu)(\bar e\gamma_\mu P_L\nu_e)+\cdots,
+=-\frac{4G_F}{\sqrt2}\sum_\mu\varepsilon_\mu(\bar\nu_\mu\mathbf{g}_\mu P_L\mu)(\bar e\mathbf{g}_\mu P_L\nu_e)+\cdots,
 \qquad
 G_F=\frac{\sqrt2\,g^2}{8M_W^2}=\frac{1}{\sqrt2\,v^2}.
 $$

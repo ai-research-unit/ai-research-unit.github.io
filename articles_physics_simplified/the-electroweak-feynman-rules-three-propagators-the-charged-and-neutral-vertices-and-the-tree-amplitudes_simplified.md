@@ -8,7 +8,7 @@
 ## The Load-Bearing Ideas
 
 1. **Vector propagators:** $-ig_{\mu\nu}/(q^2+i\epsilon)$ for the photon; $-i(g_{\mu\nu}-q_\mu q_\nu/M^2)/(q^2-M^2+i\epsilon)$ for $Z$ and $W$.
-2. **Fermion vertices:** photon $ieQ\gamma^\mu$; $Z$ with $g_V=T_3-2Q s_W^2$, $g_A=T_3$; $W$ with $g/\sqrt2$ and $V_{\mathrm{CKM}}$ left-handed; Higgs $-im_f/v$.
+2. **Fermion vertices:** photon $ieQ\mathbf{g}_\mu$; $Z$ with $g_V=T_3-2Q s_W^2$, $g_A=T_3$; $W$ with $g/\sqrt2$ and $V_{\mathrm{CKM}}$ left-handed; Higgs $-im_f/v$.
 3. **Bosonic vertices:** $hWW$ and $hZZ$ proportional to $m_W^2/v$ and $m_Z^2/v$; triple gauge $WW\gamma,WWZ$ and quartic gauge vertices required by the non-abelian curvature.
 4. **Colour multiplicity:** each quark line has three identical copies summed in amplitudes; there is no colour vertex, colour propagator or colour ghost.
 5. **Tree amplitudes:** muon decay, neutrino scattering and $W/Z$ production follow from these rules, reduce to $G_F$ at low energy, and are gauge-parameter independent.

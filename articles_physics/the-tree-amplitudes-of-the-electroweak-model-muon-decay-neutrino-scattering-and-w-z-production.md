@@ -13,7 +13,7 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 
 $$
 \boxed{\;
-\mathcal M(\mu^-\to e^-\bar\nu_e\nu_\mu)=\frac{g^2}{2M_W^2}(\bar e\gamma^\mu P_L\mu)(\bar\nu_\mu\gamma_\mu P_L\nu_e)\ \xrightarrow{q^2\ll M_W^2}\ 4\frac{G_F}{\sqrt2}(\bar e\gamma^\mu P_L\mu)(\bar\nu_\mu\gamma_\mu P_L\nu_e);
+\mathcal M(\mu^-\to e^-\bar\nu_e\nu_\mu)=\frac{g^2}{2M_W^2}\sum_\mu\varepsilon_\mu(\bar e\mathbf{g}_\mu P_L\mu)(\bar\nu_\mu\mathbf{g}_\mu P_L\nu_e)\ \xrightarrow{q^2\ll M_W^2}\ 4\frac{G_F}{\sqrt2}\sum_\mu\varepsilon_\mu(\bar e\mathbf{g}_\mu P_L\mu)(\bar\nu_\mu\mathbf{g}_\mu P_L\nu_e);
 \;}
 $$
 
@@ -24,7 +24,7 @@ with $G_F/\sqrt2=g^2/(8M_W^2)$; the $Z$ and $W$ exchange amplitudes for neutrino
 The muon decay amplitude is the $t$-channel $W$ exchange
 
 $$
-\mathcal M=-\frac{g^2}{2}\big(\bar\nu_\mu\gamma^\mu P_L\mu\big)\frac{1}{q^2-M_W^2}\big(\bar e\gamma_\mu P_L\nu_e\big),
+\mathcal M=-\frac{g^2}{2}\sum_\mu\varepsilon_\mu\big(\bar\nu_\mu\mathbf{g}_\mu P_L\mu\big)\frac{1}{q^2-M_W^2}\big(\bar e\mathbf{g}_\mu P_L\nu_e\big),
 $$
 
 with $q=p_\mu-p_{\nu_\mu}$. For $q^2\ll M_W^2$ the propagator becomes $-1/M_W^2$ and the amplitude is the Fermi contact term with $4G_F/\sqrt2$. Squaring and integrating over three-body phase space gives
@@ -40,7 +40,7 @@ where $f\approx1$ for $m_e\ll m_\mu$. The process is purely leptonic; no quark o
 For $\nu_\mu e\to\nu_\mu e$ the tree amplitude is $Z$ exchange in the $t$ channel:
 
 $$
-\mathcal M_Z=\frac{g^2}{\cos^2\theta_W}\big(\bar\nu_\mu\gamma^\mu\tfrac12P_L\nu_\mu\big)\frac{1}{q^2-M_Z^2}\big(\bar e\gamma_\mu(g_V^e-g_A^e\gamma_5)e\big),
+\mathcal M_Z=\frac{g^2}{\cos^2\theta_W}\sum_\mu\varepsilon_\mu\big(\bar\nu_\mu\mathbf{g}_\mu\tfrac12P_L\nu_\mu\big)\frac{1}{q^2-M_Z^2}\big(\bar e\mathbf{g}_\mu(g_V^e-g_A^e\mathsf{V}_{\mathrm{vol}})e\big),
 $$
 
 with $g_V^e=-\tfrac12+2s_W^2$ and $g_A^e=-\tfrac12$. In the local limit $q^2\ll M_Z^2$ this becomes $4G_F/\sqrt2$ times the current product. For $\nu_e e$ there is an additional $t$-channel $W$ exchange; for $\bar\nu$ the sign of the axial coupling flips.
@@ -53,7 +53,7 @@ In $f\bar f\to W^+\to f'\bar f''$ the $s$-channel $W$ amplitude is
 
 $$
 \mathcal M(q\bar q\to W^+\to\ell^+\nu)
-=\frac{g^2}{2}V_{qq'}\big(\bar v_q\gamma^\mu P_L u_{q'}\big)\frac{1}{s-M_W^2}\big(\bar u_\ell\gamma_\mu P_L v_\nu\big)
+=\frac{g^2}{2}V_{qq'}\sum_\mu\varepsilon_\mu\big(\bar v_q\mathbf{g}_\mu P_L u_{q'}\big)\frac{1}{s-M_W^2}\big(\bar u_\ell\mathbf{g}_\mu P_L v_\nu\big)
 $$
 
 with the propagator's numerator $-i(g_{\mu\nu}-q_\mu q_\nu/M_W^2)$; the longitudinal term vanishes when contracted with the conserved massless fermion currents. The quark colour sum multiplies the cross section by three. In $f\bar f\to Z\to f'\bar f'$ the $Z$ amplitude uses $g_V,g_A$ for both currents and the same colour factor for quarks.
@@ -67,7 +67,7 @@ The central relation of the article is
 
 $$
 \boxed{\;
-\mathcal M(\mu^-\to e^-\bar\nu_e\nu_\mu)=\frac{g^2}{2M_W^2}(\bar e\gamma^\mu P_L\mu)(\bar\nu_\mu\gamma_\mu P_L\nu_e)\ \xrightarrow{q^2\ll M_W^2}\ 4\frac{G_F}{\sqrt2}(\bar e\gamma^\mu P_L\mu)(\bar\nu_\mu\gamma_\mu P_L\nu_e);
+\mathcal M(\mu^-\to e^-\bar\nu_e\nu_\mu)=\frac{g^2}{2M_W^2}\sum_\mu\varepsilon_\mu(\bar e\mathbf{g}_\mu P_L\mu)(\bar\nu_\mu\mathbf{g}_\mu P_L\nu_e)\ \xrightarrow{q^2\ll M_W^2}\ 4\frac{G_F}{\sqrt2}\sum_\mu\varepsilon_\mu(\bar e\mathbf{g}_\mu P_L\mu)(\bar\nu_\mu\mathbf{g}_\mu P_L\nu_e);
 \;}
 $$
 

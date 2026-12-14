@@ -128,7 +128,7 @@ The mass matrix splits as $\Xi$ does, one term on the traceless block and one on
 
 In a constant background the matrix can be diagonalised, and its eigenvalues are the masses. Each eigenvector of $\mathbb M(\bar\Xi)$ propagates with its eigenvalue; $\Xi_{0}$ acts on the quartet index, so its four eigenvalues supply four masses, and $y_{\alpha\beta}$, $y'_{\alpha\beta}$ weight which flavour pairs sit at which of them. At $\bar\Xi=0$ all four vanish and all sixteen fields are massless — the phase's tree spectrum, and the reason the corner article's fermions are free.
 
-Squaring the equation is legitimate only where the background is constant. With $\Xi$ varying, $\mathbb M(\Xi)$ does not commute with $\mathbf{D}$, so $\bigl(\mathbf{D}+\mathbb M\bigr)^{2}$ produces $D\!\!\!/\,\mathbb M$ terms that are not a mass. That is the same condition under which the eigenvalues above are masses, and it is why the corpus never quotes a position-dependent fermion mass.
+Squaring the equation is legitimate only where the background is constant. With $\Xi$ varying, $\mathbb M(\Xi)$ does not commute with $\mathbf{D}$, so $\bigl(\mathbf{D}+\mathbb M\bigr)^{2}$ produces $-i\mathbf D\,\mathbb M$ terms that are not a mass. That is the same condition under which the eigenvalues above are masses, and it is why the corpus never quotes a position-dependent fermion mass.
 
 The covariant derivative in the equation is where the coupling reaches the fermions, and it is the same $g_{4}$ as in the other two equations. So the three equations carry one parameter between them, and the tree-level theory's whole coupling content is that one number in three places.
 

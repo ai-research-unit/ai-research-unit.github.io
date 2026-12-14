@@ -52,7 +52,7 @@ In unitary gauge the scalar doublet is $H=(0,(v+h)/\sqrt2)^T$, and the density i
 $$
 \mathcal L_{\mathrm{EW}}^{\mathrm{broken}}
 =-\tfrac14 W^a_{\mu\nu}W^{a\mu\nu}-\tfrac14B_{\mu\nu}B^{\mu\nu}
-+\sum_f n_f\bar\psi_f(i\gamma^\mu D_\mu-m_f)\psi_f
++\sum_f n_f\bar\psi_f(\mathbf D-m_f)\psi_f
 +\tfrac12\partial_\mu h\partial^\mu h-\tfrac12m_h^2h^2
 -\frac{m_f}{v}h\bar\psi_f\psi_f
 +\frac{2m_W^2}{v}hW^+_\mu W^{-\mu}+\frac{m_Z^2}{v}hZ_\mu Z^\mu

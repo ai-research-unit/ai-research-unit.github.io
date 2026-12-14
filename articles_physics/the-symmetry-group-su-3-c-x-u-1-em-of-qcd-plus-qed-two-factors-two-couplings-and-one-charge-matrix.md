@@ -86,7 +86,7 @@ $$
 
 **Vector-like check.** On each Dirac field, $Q_L=Q_R$. Therefore the electromagnetic current is purely vector,
 $$
-J^\mu_{\mathrm{em}}=\sum_\psi Q_\psi\bar\psi\gamma^\mu\psi,
+J^\mu_{\mathrm{em}}=\sum_\psi Q_\psi\bar\psi\mathbf{g}_\mu\psi,
 $$
 with no axial part.
 
@@ -99,7 +99,7 @@ The first counts colour singlets as one; the second includes $N_c=3$ for the six
 
 **The axial anomaly.** The singlet axial current
 $$
-j_5^\mu=\sum_{\text{species}}\bar\psi\gamma^\mu\gamma_5\psi
+j_5^\mu=\sum_{\text{species}}\bar\psi\mathbf{g}_\mu\mathsf{V}_{\mathrm{vol}}\psi
 $$
 is not conserved:
 $$

@@ -15,7 +15,7 @@
 
 **Electromagnetic current.** The photon couples to the electric current
 $$
-J^\mu_{\mathrm{em}}=\sum_fQ_f\,\bar q_f\gamma^\mu q_f+\sum_\alpha Q_\alpha\,\bar\ell_\alpha\gamma^\mu\ell_\alpha,
+J^\mu_{\mathrm{em}}=\sum_fQ_f\,\bar q_f\mathbf{g}_\mu q_f+\sum_\alpha Q_\alpha\,\bar\ell_\alpha\mathbf{g}_\mu\ell_\alpha,
 \qquad \mathcal L_{\mathrm{int}}=-eA_\mu J^\mu_{\mathrm{em}}.
 $$
 At momentum transfer $Q\gg\Lambda_{\mathrm{QCD}}$, the photon wavelength $1/Q$ resolves individual quarks and leptons; the coupling $\alpha(Q)$ is small and runs slowly upward. Deep inelastic scattering of a charged lepton off a hadron proceeds by one-photon exchange (there is no $Z$-exchange in this category); the structure functions are the quark and gluon distributions.
@@ -60,7 +60,7 @@ The colour piece is the standard straight Wilson line in the fundamental represe
 $$
 f_{q/H}(x,\mu)
 =\int\frac{\mathrm d\xi^-}{4\pi}e^{-ixP^+\xi^-}
-\langle H(P)|\bar q(\xi^-)n\!\!\!/\,
+\langle H(P)|\bar q(\xi^-)\Bigl(i\sum_\mu n_\mu L_{e_\mu}R_{\vec e_{\mathrm{spt}(\mu)}}\Bigr)\,
 \mathcal W(\xi^-,0)\,q(0)|H(P)\rangle,
 $$
 with $\mathcal W$ the colour (and, when the quark field carries electric charge, the electromagnetic) Wilson line; the renormalisation scale is $\mu$, and the $\overline{\mathrm{MS}}$ matching subtracts the collinear divergences. The gluon PDF is the analogous matrix element of $G^a_{\mu\nu}$ with a Wilson line in the adjoint representation; The photon can also be treated as a resolved parton with its own distribution in an electron or hadron, governed by QED splitting functions; in the hadron the photon distribution is induced by the quarks' electric charges at order $\alpha$ and is small. The Wilson line makes each definition gauge invariant and removes the dependence on the gauge choice for the light-like direction.
@@ -111,7 +111,7 @@ The effective-theory logic is the same in every corner: match, run, and expand. 
 
 The corners also illustrate the difference between a parameter and a computed coefficient. The Wilson coefficients of the effective theory are not new parameters of QCD+QED; they are functions of $g_s$, $e$, the nine masses, and $\theta_{\mathrm{QCD}}$, computed by matching. A corner article that lists a coefficient such as the Euler–Heisenberg coefficient, the colour-Coulomb potential, or a hyperfine splitting is therefore reporting a derived number. If the coefficient depends on a non-perturbative matrix element such as a condensate or a decay constant, the article labels it as an input from the confined sector rather than as a perturbative prediction. This labelling is the main safeguard against overstating what the corner has computed.
 
-The photon interacts through the electromagnetic current $J^\mu=\sum_\psi eQ_\psi\bar\psi\gamma^\mu\psi$, so the deep-inelastic structure functions are matrix elements of products of this current. Because quarks carry colour, a gauge-invariant operator cannot be a bare bilinear $\bar q(x)\gamma^\mu q(0)$; it requires a Wilson line $\mathcal W(x,0)=\mathcal P\exp[ig_s\int_0^xT^aG^a_\mu dz^\mu]$ connecting the two points, which makes the operator invariant under both colour and electromagnetic gauge transformations. In a physical gauge the Wilson line becomes a simple transverse gauge link. The hard coefficient functions are expanded in $\alpha_s(Q)$ and $\alpha(Q)$; because $\alpha_s$ decreases at high $Q$, the partonic calculation is reliable, while the parton distribution functions are non-perturbative matrix elements matched at a low scale and evolved with DGLAP. The photon can also split into a quark–antiquark pair at order $e^2$, giving photon-initiated contributions suppressed by $\alpha$. There is no $Z$ or $W$ exchange and no weak charge; the only neutral vector probe is the photon. The Wilson line carries only colour, because the photon is a colour singlet and the bilinear already carries the electric charge through $Q_\psi$.
+The photon interacts through the electromagnetic current $J^\mu=\sum_\psi eQ_\psi\bar\psi\mathbf{g}_\mu\psi$, so the deep-inelastic structure functions are matrix elements of products of this current. Because quarks carry colour, a gauge-invariant operator cannot be a bare bilinear $\bar q(x)\mathbf{g}_\mu q(0)$; it requires a Wilson line $\mathcal W(x,0)=\mathcal P\exp[ig_s\int_0^xT^aG^a_\mu dz^\mu]$ connecting the two points, which makes the operator invariant under both colour and electromagnetic gauge transformations. In a physical gauge the Wilson line becomes a simple transverse gauge link. The hard coefficient functions are expanded in $\alpha_s(Q)$ and $\alpha(Q)$; because $\alpha_s$ decreases at high $Q$, the partonic calculation is reliable, while the parton distribution functions are non-perturbative matrix elements matched at a low scale and evolved with DGLAP. The photon can also split into a quark–antiquark pair at order $e^2$, giving photon-initiated contributions suppressed by $\alpha$. There is no $Z$ or $W$ exchange and no weak charge; the only neutral vector probe is the photon. The Wilson line carries only colour, because the photon is a colour singlet and the bilinear already carries the electric charge through $Q_\psi$.
 
 ### Consistency Audit
 

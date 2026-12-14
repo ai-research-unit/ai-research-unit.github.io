@@ -22,9 +22,9 @@ $$
 \frac{\delta S}{\delta\Phi}=0.
 $$
 The equations are:
-- the Yang–Mills equation $D_\nu G^{a\nu\mu}=g_s J^{a\mu}$ with the colour current $J^{a\mu}=\sum_f\bar q_f\gamma^\mu T^a q_f$;
-- Maxwell's equation $\partial_\nu F^{\nu\mu}=e J^\mu_{\mathrm{em}}$ with the electric current $J^\mu_{\mathrm{em}}=\sum_fQ_f\bar q_f\gamma^\mu q_f+\sum_\alpha Q_\alpha\bar\ell_\alpha\gamma^\mu\ell_\alpha$;
-- the Dirac equations $(i\gamma^\mu D_\mu-m_f)q_f=0$ and $(i\gamma^\mu\partial_\mu-eQ_\alpha\gamma^\mu A_\mu-m_\alpha)\ell_\alpha=0$, where $D_\mu=\partial_\mu-ig_sT^aG^a_\mu-ieQ_fA_\mu$ for quarks.
+- the Yang–Mills equation $D_\nu G^{a\nu\mu}=g_s J^{a\mu}$ with the colour current $J^{a\mu}=\sum_f\bar q_f\mathbf{g}_\mu T^a q_f$;
+- Maxwell's equation $\partial_\nu F^{\nu\mu}=e J^\mu_{\mathrm{em}}$ with the electric current $J^\mu_{\mathrm{em}}=\sum_fQ_f\bar q_f\mathbf{g}_\mu q_f+\sum_\alpha Q_\alpha\bar\ell_\alpha\mathbf{g}_\mu\ell_\alpha$;
+- the Dirac equations $(\mathbf D-m_f)q_f=0$ and $(\mathbf D_\partial-eQ_\alpha\sum_\mu\varepsilon_\mu\mathbf{g}_\mu A_\mu-m_\alpha)\ell_\alpha=0$, where $D_\mu=\partial_\mu-ig_sT^aG^a_\mu-ieQ_fA_\mu$ for quarks.
 
 The two gauge fields couple to the same quarks, with $g_sT^a$ and $eQ_f$ respectively; the photon couples to the leptons with $eQ_\alpha$; the gluon does not couple to leptons. The classical equations are coupled through the quark current only — there is no direct photon–gluon coupling.
 
@@ -104,7 +104,7 @@ The classical limit of QCD+QED is the tree-level saddle-point system: Yang–Mil
 
 The classical limit takes $\hbar\to0$ at fixed couplings and masses: the path integral is dominated by saddle points and the equations of motion are the Yang–Mills, Maxwell, and Dirac equations. In the loop expansion one $\hbar$ counts the loops, while the two couplings weight vertices; there is one loop budget, not two.
 
-The classical analysis begins by varying the density with respect to the independent connection fields and the fermion fields. Varying with respect to the gluon potential produces the Yang–Mills equation with a colour current; varying with respect to the photon potential produces Maxwell's equation with an electric current. The colour current is $g_s\bar q\gamma^\mu T^a q$, while the electric current contains both quark and lepton contributions, $e\sum_f Q_f\bar q_f\gamma^\mu q_f+e\sum_\alpha Q_\alpha\bar\ell_\alpha\gamma^\mu\ell_\alpha$. The fermion equation is the covariant Dirac equation with both connections. Because the colour group is non-abelian, the gluon equation is nonlinear; because the abelian group is not, Maxwell's equation is linear in the photon field apart from its sources.
+The classical analysis begins by varying the density with respect to the independent connection fields and the fermion fields. Varying with respect to the gluon potential produces the Yang–Mills equation with a colour current; varying with respect to the photon potential produces Maxwell's equation with an electric current. The colour current is $g_s\bar q\mathbf{g}_\mu T^a q$, while the electric current contains both quark and lepton contributions, $e\sum_f Q_f\bar q_f\mathbf{g}_\mu q_f+e\sum_\alpha Q_\alpha\bar\ell_\alpha\mathbf{g}_\mu\ell_\alpha$. The fermion equation is the covariant Dirac equation with both connections. Because the colour group is non-abelian, the gluon equation is nonlinear; because the abelian group is not, Maxwell's equation is linear in the photon field apart from its sources.
 
 The Bianchi identity $D_\mu\tilde G^{a\mu\nu}=0$ is an identity of the curvature, not an equation of motion. The electric Bianchi identity $\partial_\mu\tilde F^{\mu\nu}=0$ similarly follows from the definition of $F_{\mu\nu}$. Taking the divergence of the Yang–Mills equation mixes the colour current with the commutator of the potential and the field strength, so its conservation law is covariant rather than ordinary; taking the divergence of Maxwell's equation gives ordinary conservation of the total electric current because the photon has no self-coupling. The two conservation equations are independent and reflect the two gauge factors.
 

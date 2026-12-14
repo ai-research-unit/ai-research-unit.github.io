@@ -46,7 +46,7 @@ $$
 The proper-time representation writes the determinant's trace logarithm as
 
 $$
-\ln\det(i\mathbf{g}_\mu D_\mu-m)
+\ln\det(\mathbf D-m)
 =-\int_0^\infty\frac{\mathrm ds}{s}\,e^{-sm^{2}}\,
 \operatorname{tr}e^{s\,\frac{i}{2}S_{\mu\nu}F_{\mu\nu}},
 $$

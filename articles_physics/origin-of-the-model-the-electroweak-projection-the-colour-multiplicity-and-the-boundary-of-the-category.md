@@ -47,8 +47,8 @@ Colour is not a gauge symmetry here, so there is no colour field strength, no co
 
 $$
 \mathcal L_{\mathrm{kin}}^{\mathrm{ferm}}
-=\sum_{q}3\,\bar q\,i\gamma^\mu D_\mu q
-+\sum_{\ell}\bar\ell\,i\gamma^\mu D_\mu\ell ,
+=\sum_{q}3\,\bar q\,\mathbf D q
++\sum_{\ell}\bar\ell\,\mathbf D\ell ,
 \qquad
 D_\mu=\partial_\mu-ig\sum_{a=1}^3\frac{\tau^a}{2}W^a_\mu-ig_{\mathrm Y}Y B_\mu .
 $$

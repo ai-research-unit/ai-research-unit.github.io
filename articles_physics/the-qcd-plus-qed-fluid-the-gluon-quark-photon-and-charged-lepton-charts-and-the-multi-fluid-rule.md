@@ -36,15 +36,15 @@ with the fermion pieces from the Dirac Lagrangians with their gauge-covariant de
 **Electric current.** The total electric current is
 $$
 J_{\mathrm{em}}^\mu
-=\sum_f Q_f\,\bar q_f\gamma^\mu q_f
-+\sum_\alpha Q_\alpha\,\bar\ell_\alpha\gamma^\mu\ell_\alpha,
+=\sum_f Q_f\,\bar q_f\mathbf{g}_\mu q_f
++\sum_\alpha Q_\alpha\,\bar\ell_\alpha\mathbf{g}_\mu\ell_\alpha,
 \qquad \partial_\mu J_{\mathrm{em}}^\mu=0.
 $$
 The gluon and photon carry no electric charge themselves; the photon chart's field equation has the total fermion electric current as source, and the photon stress-energy carries the field energy of that current's field. The electric current is conserved globally, so the total electric charge is a superselection quantum.
 
 **Colour current.** The colour current of the quarks is
 $$
-J^{a\mu}=\sum_f\bar q_f\gamma^\mu T^a q_f,
+J^{a\mu}=\sum_f\bar q_f\mathbf{g}_\mu T^a q_f,
 $$
 and the gluon field equation has $J^{a\mu}$ (plus gauge-field self-interaction terms) as source:
 $$

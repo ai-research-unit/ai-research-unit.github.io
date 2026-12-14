@@ -89,7 +89,7 @@ $$
 $$
 The factor $4\sqrt{\cdots}$ is the flux; $\overline{|\mathcal M|^2}$ is the spin- and colour-averaged squared amplitude summed over final colours and spins. The phase-space integral is Lorentz invariant.
 
-**Example: $e^+e^-\to\mu^+\mu^-$.** Only the photon $s$-channel diagram contributes, with $\mathcal M=i e^2Q_eQ_\mu\,\bar v\gamma^\mu u\,\bar u\gamma_\mu v/s$. Its spin-averaged square in the massless limit is
+**Example: $e^+e^-\to\mu^+\mu^-$.** Only the photon $s$-channel diagram contributes, with $\mathcal M=i e^2Q_eQ_\mu\,\sum_\mu\varepsilon_\mu\bar v\mathbf{g}_\mu u\,\bar u\mathbf{g}_\mu v/s$. Its spin-averaged square in the massless limit is
 $$
 \overline{|\mathcal M|^2}=2e^4\frac{t^2+u^2}{s^2}=e^4(1+\cos^2\theta),
 $$

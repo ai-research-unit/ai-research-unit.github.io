@@ -676,7 +676,7 @@ The three passes need a table, and one table serves all three. Each row gives th
 | $\gamma_{\imath}[\mathbb{B}_{\Phi}]$ | $iL_{\vec e_k}R_{\vec e_y}$ | $iL_{\mathrm{axf},\vec e_k}R_{\mathrm{axf},\vec e_y}$ | $\tilde{Ξ}\mapsto i\vec e_{\imath}\tilde{Ξ}\vec e_y$ |
 | $\gamma_5[\mathbb{B}_{\Phi}]$ | $-iR_{\vec e_z}$ | $-iR_{\mathrm{axf},\vec e_z}$ | $\tilde{Ξ}\mapsto-i\tilde{Ξ}\vec e_z$ |
 | the mass term | $mL_{e_t}R_{e_t}$ | $m\mathrm I_4$ | $\tilde{Ξ}\mapsto m\tilde{Ξ}$ |
-| the Peirce projector $\tfrac12(\mathrm I-\gamma_5[\mathbb{B}_{\Phi}])$ | $\tfrac12\bigl(L_{e_t}R_{e_t}+iR_{\vec e_z}\bigr)$ | $\tfrac12\bigl(\mathrm I_4-iR_{\mathrm{axf},\vec e_z}\bigr)$ | $\tilde{Ξ}\mapsto\tfrac12\bigl(\tilde{Ξ}-i\tilde{Ξ}\vec e_z\bigr)$ |
+| the Peirce projector $\tfrac12(\mathrm I-\gamma_5[\mathbb{B}_{\Phi}])$ | $\tfrac12\bigl(L_{e_t}R_{e_t}+iR_{\vec e_z}\bigr)$ | $\tfrac12\bigl(\mathrm I_4+iR_{\mathrm{axf},\vec e_z}\bigr)$ | $\tilde{Ξ}\mapsto\tfrac12\bigl(\tilde{Ξ}+i\tilde{Ξ}\vec e_z\bigr)$ |
 | the Dirac adjoint | a pairing, not an action | — | needs the frame that declares the pairing |
 
 The last row is the one that has no action, and that is the honest answer: the adjoint is not an operator on the element but a pairing of two elements.

@@ -12,7 +12,7 @@ $$
 \mathcal L_{\mathrm{QCD+QED}}
 =-\frac14\sum_{a,\mu\nu}G^a_{\mu\nu}G^{a\mu\nu}
 -\frac14\sum_{\mu\nu}F_{\mu\nu}F^{\mu\nu}
-+\sum_{\psi}\bar\psi\left(i\gamma^\mu D_\mu-m_\psi\right)\psi
++\sum_{\psi}\bar\psi\left(\mathbf D-m_\psi\right)\psi
 +\frac{\theta_{\mathrm{QCD}}g_s^2}{32\pi^2}\sum_{a,\mu\nu}G^a_{\mu\nu}\tilde G^{a\mu\nu},
 $$
 with the sum over $\psi\in\{q_u,q_d,q_s,q_c,q_b,q_t,e,\mu,\tau\}$ and the colour triplet contracted on the quarks.
@@ -59,10 +59,10 @@ It produces only the quadratic inverse propagator; there is no photon self-coupl
 
 **3. Fermion Dirac block.** For each species,
 $$
-\mathcal L_{q_f}=\bar q_f\left(i\gamma^\mu D_\mu-m_f\right)q_f,\qquad
-\mathcal L_{\ell_\alpha}=\bar\ell_\alpha\left(i\gamma^\mu D_\mu-m_\alpha\right)\ell_\alpha,
+\mathcal L_{q_f}=\bar q_f\left(\mathbf D-m_f\right)q_f,\qquad
+\mathcal L_{\ell_\alpha}=\bar\ell_\alpha\left(\mathbf D-m_\alpha\right)\ell_\alpha,
 $$
-with colour indices contracted on the quarks and $T^a$ in the fundamental. Expanding $D_\mu$ gives the free Dirac kinetic term, the quark–gluon vertex ($-g_s\bar q\gamma^\mu T^a q\,G^a_\mu$) and the fermion–photon vertex ($-eQ_\psi\bar\psi\gamma^\mu\psi A_\mu$). Minimal coupling fixes both interactions; there is no independent four-fermion or magnetic-moment term at dimension four.
+with colour indices contracted on the quarks and $T^a$ in the fundamental. Expanding $D_\mu$ gives the free Dirac kinetic term, the quark–gluon vertex ($-g_s\sum_\mu\varepsilon_\mu\bar q\mathbf{g}_\mu T^a q\,G^a_\mu$) and the fermion–photon vertex ($-eQ_\psi\sum_\mu\varepsilon_\mu\bar\psi\mathbf{g}_\mu\psi A_\mu$). Minimal coupling fixes both interactions; there is no independent four-fermion or magnetic-moment term at dimension four.
 
 **4. Mass terms.** The masses appear as $-\sum_\psi m_\psi\bar\psi\psi$. They are allowed because every retained fermion is vector-like under $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{\mathrm{em}}$; the left- and right-handed components pair in the same representation. The six quark masses and three charged-lepton masses are the nine mass parameters.
 

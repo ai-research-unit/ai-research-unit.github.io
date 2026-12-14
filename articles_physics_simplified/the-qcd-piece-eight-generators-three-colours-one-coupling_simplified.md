@@ -6,7 +6,7 @@
 **Claim.** The strong interaction contributes one row to the forty-seven — a single monomial with one coupling, one colour structure and a sum over six flavours and three colours folded inside it:
 
 $$
-\mathcal{L}_{\mathrm{QCD}}=-g_s\sum_f\bar q_f\mathbf{g}_\mu T_aq_f\,G_{a,\mu}\;\longrightarrow\;\text{one row, one constant }g_s,
+\mathcal{L}_{\mathrm{QCD}}=-g_s\sum_f\sum_\mu\varepsilon_\mu\bar q_f\mathbf{g}_\mu T_aq_f\,G_{a,\mu}\;\longrightarrow\;\text{one row, one constant }g_s,
 $$
 
 with the eight generators entering through the matrix $T_a$, the three colours through the trace that multiplies it, and the coupling the same for every quark — nothing in the row depends on which flavour carries the colour.
@@ -20,7 +20,7 @@ One row and not eighteen because a reader who multiplies six flavours by three c
 ### 1. The piece, with the sums explicit
 
 $$
-\mathcal{L}_{\mathrm{QCD}}=-g_s\sum_{f=u,d,s,c,b,t}\;\sum_{\alpha,\beta=1}^{3}\bar q_{f\alpha}\mathbf{g}_\mu(T_a)_{\alpha\beta}\,q_{f\beta}\,G_{a,\mu},
+\mathcal{L}_{\mathrm{QCD}}=-g_s\sum_{f=u,d,s,c,b,t}\;\sum_{\alpha,\beta=1}^{3}\sum_\mu\varepsilon_\mu\bar q_{f\alpha}\mathbf{g}_\mu(T_a)_{\alpha\beta}\,q_{f\beta}\,G_{a,\mu},
 $$
 
 with $a$ summed from $1$ to $8$, $\alpha,\beta$ the colour indices, $f$ the flavour index and $G_{a,\mu}$ the gluon field.

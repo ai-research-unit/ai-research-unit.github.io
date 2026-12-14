@@ -45,15 +45,15 @@ $$
 \delta\mathcal L=
 -\frac14\delta Z_G\,G^a_{\mu\nu}G^{a\mu\nu}
 -\frac14\delta Z_A\,F_{\mu\nu}F^{\mu\nu}
-+\sum_f\bar q_f\,i\gamma^\mu\delta Z_{q_f}\,D_\mu q_f+\cdots
++\sum_f\sum_\mu\varepsilon_\mu\bar q_f\,i\mathbf{g}_\mu\delta Z_{q_f}\,D_\mu q_f+\cdots
 $$
 Equivalently, in terms of the standard renormalisation constants,
 $$
 \delta\mathcal L=
 -\frac14(Z_G-1)G^a_{\mu\nu}G^{a\mu\nu}
 -\frac14(Z_A-1)F_{\mu\nu}F^{\mu\nu}
-+\sum_f\bar q_f\left[i\gamma^\mu\big(\delta Z_{2,f}+\delta Z_{1,g}T^a+\delta Z_{1,e}Q_f\big)D_\mu-\delta m_f\right]q_f
-+\sum_\alpha\bar\ell_\alpha\left[i\gamma^\mu(\delta Z_{2,\alpha}+\delta Z_{1,e}Q_\alpha)D_\mu-\delta m_\alpha\right]\ell_\alpha
++\sum_f\bar q_f\left[\big(\delta Z_{2,f}+\delta Z_{1,g}T^a+\delta Z_{1,e}Q_f\big)\mathbf D-\delta m_f\right]q_f
++\sum_\alpha\bar\ell_\alpha\left[(\delta Z_{2,\alpha}+\delta Z_{1,e}Q_\alpha)\mathbf D-\delta m_\alpha\right]\ell_\alpha
 +\text{ghost and gauge-vertex counterterms}.
 $$
 The precise linear combinations of $Z_G,Z_A,Z_{g_s},Z_e,Z_{q_f},Z_{2,\alpha}$ are fixed by the renormalisation conditions; the key point is that the independent types are those of the table below.

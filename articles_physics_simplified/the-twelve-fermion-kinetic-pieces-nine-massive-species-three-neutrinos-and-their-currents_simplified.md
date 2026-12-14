@@ -6,7 +6,7 @@
 **Claim.** The list has twelve fermion kinetic pieces, one per species — six quarks summed over colour, three charged leptons, three neutrinos — and twelve and not nine because nine species have a mass and three do not, but all twelve propagate:
 
 $$
-\mathcal{L}_{\mathrm{ferm}}=\sum_{f=1}^{12}i\,\bar{\tilde\Xi}_f\mathbf{g}_\mu\partial_\mu\tilde\Xi_f,\qquad \tilde\Xi_f\in\{u,t,d,s,b,e,\mu,\tau,\nu_e,\nu_\mu,\nu_\tau\},
+\mathcal{L}_{\mathrm{ferm}}=\sum_{f=1}^{12}\bar{\tilde\Xi}_f\mathbf D_\partial\tilde\Xi_f,\qquad \tilde\Xi_f\in\{u,t,d,s,b,e,\mu,\tau,\nu_e,\nu_\mu,\nu_\tau\},
 $$
 
 $$
@@ -23,10 +23,10 @@ A list that gives a field a coupling to a current and no free term is not a Lagr
 
 | Species | Colour | Value | Piece |
 |---|---|---|---|
-| $u,t$ | $\mathbf3$ | $L$, $R$ | $i\bar q\mathbf{g}_\mu\partial_\mu q$, summed over colour and flavour |
+| $u,t$ | $\mathbf3$ | $L$, $R$ | $\bar q\mathbf D_\partial q$, summed over colour and flavour |
 | $d,s,b$ | $\mathbf3$ | $L$, $R$ | the same, with the down-type flavour sum |
-| $e,\mu,\tau$ | $\mathbf1$ | $L$, $R$ | $i\bar\ell\mathbf{g}_\mu\partial_\mu\ell$ |
-| $\nu_e,\nu_\mu,\nu_\tau$ | $\mathbf1$ | $L$ only | $i\bar\nu_L\mathbf{g}_\mu\partial_\mu\nu_L$ |
+| $e,\mu,\tau$ | $\mathbf1$ | $L$, $R$ | $\bar\ell\mathbf D_\partial\ell$ |
+| $\nu_e,\nu_\mu,\nu_\tau$ | $\mathbf1$ | $L$ only | $\bar\nu_L\mathbf D_\partial\nu_L$ |
 
 The coefficient is one for all twelve — the one place in the list where twelve rows share a coefficient, and that coefficient is fixed by the canonical anticommutator rather than measured. That is why the twelve can be written as one sum and still counted as twelve rows: the census counts canonical terms.
 
@@ -37,10 +37,10 @@ The colour sum is inside one piece: a quark kinetic term summed over three colou
 The nine are Dirac, the three are Weyl:
 
 $$
-i\bar{\tilde\Xi}_f\mathbf{g}_\mu\partial_\mu\tilde\Xi_f\qquad\text{and}\qquad i\bar\nu_L\mathbf{g}_\mu\partial_\mu\nu_L=\tfrac12\,i\,\bar\nu\mathbf{g}_\mu(1-\mathsf{V}_{\mathrm{vol}})\partial_\mu\nu,
+\bar{\tilde\Xi}_f\mathbf D_\partial\tilde\Xi_f\qquad\text{and}\qquad \bar\nu_L\mathbf D_\partial\nu_L=\tfrac12\,\bar\nu\mathbf D_\partial(1-\mathsf{V}_{\mathrm{vol}})\nu,
 $$
 
-with $\mathbf{g}_\mu$ the Dirac matrices, $\mathsf{V}_{\mathrm{vol}}$ the chirality operator matrix and the products summed with the metric weight $\varepsilon=(1,-1,-1,-1)$.
+with $\mathbf{g}_\mu$ the frame basis operators, $\mathsf{V}_{\mathrm{vol}}$ the chirality operator and the products summed with the metric weight $\varepsilon=(1,-1,-1,-1)$.
 
 A Dirac field has two chiral components and a mass term couples them; a neutrino in this content has one, because there is no right-handed neutrino to couple to — the kinetic term survives the loss of the second component, the mass term does not. The difference is not a defect: the kinetic term of a Weyl field is a perfectly good dimension-four invariant of the residual group, since $\nu_L$ has $Q=0$ and no colour, and it is the *mass* term that the content forbids.
 

@@ -11,18 +11,18 @@
 $$
 D_\mu G^{a\mu\nu}=g_s J^{a\nu},\qquad
 \partial_\mu F^{\mu\nu}=e J^\nu_{\mathrm{em}},\qquad
-(i\gamma^\mu D_\mu-m_\psi)\psi=0.
+(\mathbf D-m_\psi)\psi=0.
 $$
 $D_\mu$ is the covariant derivative with both $g_sT^aG^a_\mu$ (quarks) and $eQ_\psi A_\mu$ (all charged fermions). There is no scalar equation.
 
 ### 2. The two currents
 The colour current is
 $$
-J^{a\nu}=\sum_{f=u,d,s,c,b,t}\bar q_f\gamma^\nu T^a q_f,
+J^{a\nu}=\sum_{f=u,d,s,c,b,t}\bar q_f\mathbf{g}_\nu T^a q_f,
 $$
 an octet current. The electric current is
 $$
-J^\nu_{\mathrm{em}}=\sum_f Q_f\bar q_f\gamma^\nu q_f+\sum_\alpha Q_\alpha\bar\ell_\alpha\gamma^\nu\ell_\alpha,
+J^\nu_{\mathrm{em}}=\sum_f Q_f\bar q_f\mathbf{g}_\nu q_f+\sum_\alpha Q_\alpha\bar\ell_\alpha\mathbf{g}_\nu\ell_\alpha,
 $$
 a colour singlet with $Q_{u,c,t}=+\tfrac23$, $Q_{d,s,b}=-\tfrac13$, $Q_{e,\mu,\tau}=-1$. No weak, axial-gauge or scalar current appears.
 
@@ -63,7 +63,7 @@ The full article writes the two field equations, the Dirac equations, the Bianch
 
 ### 7. Key checks and limits
 
-**Derivation snapshot.** For the gluon the variation yields $D_\mu G^{a\mu\nu}=g_s\sum_f\bar q_f\gamma^\nu T^a q_f$, where the covariant divergence contains the commutator term with the potential and the colour current is a quark bilinear only (the lepton carries no colour). For the photon the variation yields $\partial_\mu F^{\mu\nu}=e\sum_f Q_f\bar q_f\gamma^\nu q_f+e\sum_\alpha Q_\alpha\bar\ell_\alpha\gamma^\nu\ell_\alpha$; because the abelian structure constants vanish there is no photon self-interaction in the derivative.
+**Derivation snapshot.** For the gluon the variation yields $D_\mu G^{a\mu\nu}=g_s\sum_f\bar q_f\mathbf{g}_\nu T^a q_f$, where the covariant divergence contains the commutator term with the potential and the colour current is a quark bilinear only (the lepton carries no colour). For the photon the variation yields $\partial_\mu F^{\mu\nu}=e\sum_f Q_f\bar q_f\mathbf{g}_\nu q_f+e\sum_\alpha Q_\alpha\bar\ell_\alpha\mathbf{g}_\nu\ell_\alpha$; because the abelian structure constants vanish there is no photon self-interaction in the derivative.
 
 **Counting check.** The gluon equation has a colour current from quarks only; the photon equation has a total electric current from quarks and charged leptons. There is no lepton colour current and no gluon electric current.
 
@@ -76,7 +76,7 @@ The full article writes the two field equations, the Dirac equations, the Bianch
 Varying the QCD+QED density yields a Yang–Mills equation with the quark colour current, a Maxwell equation with the electric current of six quarks and three charged leptons, and Dirac equations for all nine species. The colour equation has the gluon self-interaction term; the Maxwell equation has none. The colour current is covariantly conserved and the electric current ordinarily conserved. The Bianchi identities hold identically. There is no gauge-boson mass term, no photon self-coupling, no scalar and no weak current.
 
 ## The One-Sentence Version
-The equations are $D_\mu G^{a\mu\nu}=g_sJ^{a\nu}$, $\partial_\mu F^{\mu\nu}=eJ^\nu_{\mathrm{em}}$ and $(i\gamma^\mu D_\mu-m_\psi)\psi=0$, with the quark colour current and the electric current of nine charged species.
+The equations are $D_\mu G^{a\mu\nu}=g_sJ^{a\nu}$, $\partial_\mu F^{\mu\nu}=eJ^\nu_{\mathrm{em}}$ and $(\mathbf D-m_\psi)\psi=0$, with the quark colour current and the electric current of nine charged species.
 
 ## What This Simplification Omits
 The explicit derivation by varying the action, the detailed index conventions, the discussion of the metric sign rule and the separate abelian/classical limits are compressed. The full article also spells out the Bianchi identities and the current-conservation consistency with the Dirac equations.

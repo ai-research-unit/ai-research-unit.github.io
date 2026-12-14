@@ -43,7 +43,7 @@ W^a_{\mu\nu}=\partial_\mu W^a_\nu-\partial_\nu W^a_\mu+g\epsilon^{abc}W^b_\mu W^
 B_{\mu\nu}=\partial_\mu B_\nu-\partial_\nu B_\mu ,
 $$
 
-and the common covariant derivative is $D_\mu=\partial_\mu-ig\tau^a W^a_\mu/2-ig_{\mathrm Y}YB_\mu$. A quark kinetic sum carries the explicit factor three: $\sum_q 3\,\bar q i\gamma^\mu D_\mu q$, while the lepton sum has no factor.
+and the common covariant derivative is $D_\mu=\partial_\mu-ig\tau^a W^a_\mu/2-ig_{\mathrm Y}YB_\mu$. A quark kinetic sum carries the explicit factor three: $\sum_q 3\,\bar q \mathbf D q$, while the lepton sum has no factor.
 
 ## The Admissible List
 
@@ -53,7 +53,7 @@ Local terms of dimension at most four, invariant under $\mathrm{SU}(2)_L\times\m
 |---|---|---|---|
 | gauge kinetic | $-\tfrac14 W^a_{\mu\nu}W^{a\mu\nu}$ | $4$ | $g$ |
 | gauge kinetic | $-\tfrac14 B_{\mu\nu}B^{\mu\nu}$ | $4$ | $g_{\mathrm Y}$ |
-| fermion kinetic | $\sum_q3\,\bar q i\gamma^\mu D_\mu q+\sum_\ell\bar\ell i\gamma^\mu D_\mu\ell$ | $4$ | shared $g,g_{\mathrm Y}$ |
+| fermion kinetic | $\sum_q3\,\bar q \mathbf D q+\sum_\ell\bar\ell \mathbf D\ell$ | $4$ | shared $g,g_{\mathrm Y}$ |
 | scalar kinetic | $(D_\mu H)^\dagger(D^\mu H)$ | $4$ | shared $g,g_{\mathrm Y}$ |
 | scalar mass | $-\mu^2H^\dagger H$ | $2$ | $\mu^2$ or $v$ |
 | scalar quartic | $+\lambda(H^\dagger H)^2$ | $4$ | $\lambda$ or $m_h$ |
@@ -86,7 +86,7 @@ The conventions are those fixed at the head of the category: the gauge group is 
 
 **Step 2.** Each row repeats for three generations, so there are $15$ Weyl fields per generation with colour counted and $45$ across three generations. The twelve species are six quark flavours and six lepton flavours; the colour column is a multiplicity, not a gauge index. The gauge kinetic terms use
 
-**Step 3.** and the common covariant derivative is $D_\mu=\partial_\mu-ig\tau^a W^a_\mu/2-ig_{\mathrm Y}YB_\mu$. A quark kinetic sum carries the explicit factor three: $\sum_q 3\,\bar q i\gamma^\mu D_\mu q$, while the lepton sum has no factor.
+**Step 3.** and the common covariant derivative is $D_\mu=\partial_\mu-ig\tau^a W^a_\mu/2-ig_{\mathrm Y}YB_\mu$. A quark kinetic sum carries the explicit factor three: $\sum_q 3\,\bar q \mathbf D q$, while the lepton sum has no factor.
 
 **Step 4.** Local terms of dimension at most four, invariant under $\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$, and containing no colour generator are exhausted by:
 

@@ -24,10 +24,10 @@ T^{\mu\nu}=T^{\mu\nu}_{\text{gluon}}+T^{\mu\nu}_{\text{quark}}+T^{\mu\nu}_{\text
 $$
 The electric current is
 $$
-J_{\mathrm{em}}^\mu=\sum_fQ_f\bar q_f\gamma^\mu q_f+\sum_\alpha Q_\alpha\bar\ell_\alpha\gamma^\mu\ell_\alpha,
+J_{\mathrm{em}}^\mu=\sum_fQ_f\bar q_f\mathbf{g}_\mu q_f+\sum_\alpha Q_\alpha\bar\ell_\alpha\mathbf{g}_\mu\ell_\alpha,
 \qquad \partial_\mu J_{\mathrm{em}}^\mu=0,
 $$
-with $Q_g=Q_\gamma=0$. The colour current $J^{a\mu}=\sum_f\bar q_f\gamma^\mu T^a q_f$ satisfies $D_\mu J^{a\mu}=0$ together with the gluon field; it is not a globally conserved total because gluons carry colour and only colour-singlet asymptotic states exist. Quark number and total lepton number are conserved non-gauged currents.
+with $Q_g=Q_\gamma=0$. The colour current $J^{a\mu}=\sum_f\bar q_f\mathbf{g}_\mu T^a q_f$ satisfies $D_\mu J^{a\mu}=0$ together with the gluon field; it is not a globally conserved total because gluons carry colour and only colour-singlet asymptotic states exist. Quark number and total lepton number are conserved non-gauged currents.
 
 ### 3. The multi-fluid rule
 1. Add the stress-energy tensors: each chart exchanges energy-momentum through $g_s$ and $e$, and only the sum is conserved.

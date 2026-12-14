@@ -8,7 +8,7 @@
 ## The Load-Bearing Ideas
 
 ### 1. Gauge-invariant regulators
-- **Dimensional regularisation** ($D=4-2\epsilon$): preserves both gauge symmetries and the abelian Ward identity; used for perturbation theory; the axial anomaly and $\gamma_5$ need the standard prescription, and instanton sectors are not regulated by it.
+- **Dimensional regularisation** ($D=4-2\epsilon$): preserves both gauge symmetries and the abelian Ward identity; used for perturbation theory; the axial anomaly and $\mathsf{V}_{\mathrm{vol}}$ need the standard prescription, and instanton sectors are not regulated by it.
 - **The lattice**: compact $\mathrm{SU}(3)$ links $U_\mu(x)$ and $\mathrm{U}(1)$ phases preserve both gauge symmetries exactly at finite spacing and regulate instantons/theta non-perturbatively. Wilson fermions remove doublers at the cost of explicit chiral-symmetry breaking; staggered/domain-wall/overlap forms restore chiral symmetry. Because the fermions are vector-like, the Nielsen–Ninomiya obstruction is milder; there is no scalar or weak link variable.
 
 ### 2. Abelian Ward–Takahashi identity
