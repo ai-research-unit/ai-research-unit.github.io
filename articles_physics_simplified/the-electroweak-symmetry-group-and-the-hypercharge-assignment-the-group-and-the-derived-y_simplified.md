@@ -10,7 +10,7 @@
 1. **Four generators:** three weak-isospin generators and one hypercharge generator. The couplings are $g$ and $g_{\mathrm Y}$.
 2. **Representations:** left-handed quark and lepton doublets, right-handed singlets, and the Higgs doublet with $Y=1/2$; quarks carry colour multiplicity three.
 3. **Anomaly cancellation:** the $\mathrm{SU}(2)_L^2\mathrm{U}(1)_Y$, gravitational and $\mathrm{U}(1)_Y^3$ conditions vanish with the listed charges and colour factor three. Removing quarks leaves nonzero anomalies.
-4. **Mixing:** $\tan\theta_W=g_{\mathrm Y}/g$, $A=\sin\theta_W W^3+\cos\theta_W B$, $Z=\cos\theta_W W^3-\sin\theta_W B$, and $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$.
+4. **Mixing:** $\tan\theta_W=g_{\mathrm Y}/g$, $A=\sin\theta_W W_{3}+\cos\theta_W B$, $Z=\cos\theta_W W_{3}-\sin\theta_W B$, and $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$.
 5. **Imported input:** the chiral content and hypercharge values come from the Standard Model content, not from the biquaternion algebra.
 
 ## Preserved Numbers and Qualifications
@@ -22,7 +22,7 @@ The following relations are the exact ones preserved from the full article; they
 
 | relation | content |
 |---|---|
-| gauge content | four connections $W^1,W^2,W^3,B$; twelve species; one doublet |
+| gauge content | four connections $W_{1},W_{2},W_{3},B$; twelve species; one doublet |
 | colour | multiplicity $3$ on quark sums only; no colour connection |
 | parameter count | $17=4+9+4$ in the broken basis |
 | Four generators: three $\mathrm{SU}(2)_L$ plus one $\mathrm{U}(1)_Y$. | preserved relation |

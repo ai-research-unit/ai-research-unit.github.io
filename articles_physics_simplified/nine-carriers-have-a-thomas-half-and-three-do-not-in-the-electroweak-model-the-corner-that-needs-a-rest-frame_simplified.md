@@ -22,7 +22,7 @@ The following relations are the exact ones preserved from the full article; they
 
 | relation | content |
 |---|---|
-| gauge content | four connections $W^1,W^2,W^3,B$; twelve species; one doublet |
+| gauge content | four connections $W_{1},W_{2},W_{3},B$; twelve species; one doublet |
 | colour | multiplicity $3$ on quark sums only; no colour connection |
 | parameter count | $17=4+9+4$ in the broken basis |
 | The twelve fermion species are three generations of up-type quarks ($u,c,t$), down-type quarks ($d,s,b$), charged leptons ($e,\mu,\tau$) and neutrinos ($\nu_e,\nu_\mu,\nu_\tau$). The quarks are electrically charged ($Q=2/3$ or $-1/3$) and the charged leptons have $Q=-1$; the neutrinos are neutral ($Q=0$). | preserved relation |

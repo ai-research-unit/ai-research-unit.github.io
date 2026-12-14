@@ -20,7 +20,7 @@ structure the phase carries is the constant polarisation it transports.
 $$
 \boxed{\;W_{\mathrm{free}}(x)=e^{ip\cdot x}\in\mathrm{U}(1)
 \qquad\text{against}\qquad
-W_{\mathrm{QCD}}=\mathcal P\exp\left(ig_s\oint A_\mu\mathrm dx^{\mu}\right)\in\mathrm{SU}(3).\;}
+W_{\mathrm{QCD}}=\mathcal P\exp\left(ig_s\oint A_\mu\mathrm dx_{\mu}\right)\in\mathrm{SU}(3).\;}
 $$
 
 **The four parts.** (1) The corner is $\varepsilon_{\mathrm{ad}}\to0$; the coordinate is the wavelength over the apparatus's
@@ -93,7 +93,7 @@ The eikonal phase sits next to three other phases, and the comparison fixes its 
 **The Wilson line.** In QCD
 
 $$
-W=\mathcal P\exp\left(ig_s\int A_\mu\mathrm dx^{\mu}\right)
+W=\mathcal P\exp\left(ig_s\int A_\mu\mathrm dx_{\mu}\right)
 $$
 
 is an $\mathrm{SU}(3)$ matrix. Its trace gives a colour-singlet amplitude; its path ordering is the statement that

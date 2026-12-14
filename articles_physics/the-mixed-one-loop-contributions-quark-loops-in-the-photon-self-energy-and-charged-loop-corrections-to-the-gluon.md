@@ -5,7 +5,7 @@
 
 ## Introduction
 
-**The claim.** The two gauge sectors meet in loops through the charged quarks. At one loop the quark loop contributes to the photon self-energy with its colour factor $N_c=3$ and charge squared $Q_f^2$, and to the gluon self-energy with the colour factor $T_R=\tfrac12$ independent of charge. The mixed two-point function between a gluon and a photon vanishes identically because $\mathrm{Tr}(T^a)=0$. Corrections that depend on both couplings in a single diagram — a photon exchanged inside a quark loop or a gluon exchanged inside a photon vertex — are genuine mixed one-loop contributions to vertices; they carry $e^2g_s^2$ or higher and are the first place where the two couplings multiply.
+**The claim.** The two gauge sectors meet in loops through the charged quarks. At one loop the quark loop contributes to the photon self-energy with its colour factor $N_c=3$ and charge squared $Q_f^2$, and to the gluon self-energy with the colour factor $T_R=\tfrac12$ independent of charge. The mixed two-point function between a gluon and a photon vanishes identically because $\mathrm{Tr}(T_{a})=0$. Corrections that depend on both couplings in a single diagram — a photon exchanged inside a quark loop or a gluon exchanged inside a photon vertex — are genuine mixed one-loop contributions to vertices; they carry $e^2g_s^2$ or higher and are the first place where the two couplings multiply.
 
 **The one-line statement.** The quark loop is simultaneously coloured and charged: it screens the photon with weight $N_cQ_f^2$ and antiscreens the gluon with weight $T_R$; no gluon–photon mixing occurs because the single-generator colour trace vanishes.
 
@@ -15,7 +15,7 @@
 
 **One quark flavour.** For a Dirac quark of flavour $f$, colour $N_c=3$, mass $m_f$ and charge $Q_f$, the one-loop vacuum polarisation is
 $$
-\Pi^{\mu\nu}_f(q)=i\big(q^\mu q^\nu-q^2g^{\mu\nu}\big)\Pi_f(q^2),
+\Pi_{\mu\nu,f}(q)=i\big(q_{\mu} q_{\nu}-q^2(g^{-1})_{\mu\nu}\big)\Pi_f(q^2),
 $$
 with the renormalised scalar function containing
 $$
@@ -42,7 +42,7 @@ so the total is $5+3=8$, the number entering $b_{\mathrm{em}}=\tfrac43\cdot8=\tf
 
 **One-loop quark loop in the gluon self-energy.** For each quark flavour the diagram with two external gluons and a closed quark loop gives
 $$
-\Pi^{ab,\mu\nu}(k)=i\delta^{ab}\big(k^\mu k^\nu-k^2g^{\mu\nu}\big)\Pi_q(k^2),
+\Pi_{ab,\mu\nu}(k)=i\delta_{ab}\big(k_{\mu} k_{\nu}-k^2(g^{-1})_{\mu\nu}\big)\Pi_q(k^2),
 $$
 with the colour factor $T_R=\tfrac12$ and the number of flavours $N_f=6$. The coefficient in the gluon beta function is the screening term
 $$
@@ -50,11 +50,11 @@ $$
 $$
 The quark loop diagram itself is independent of the electric charge $Q_f$: the strong coupling does not see $Q_f$. It is a "charged-loop" only because the fermion running in it happens to be a quark, which is electrically charged. No lepton loop contributes to the gluon self-energy because leptons are colour singlets.
 
-**Why there is no gluon–photon mixing.** The mixed two-point diagram has one external gluon, one external photon and a closed quark loop with vertices $T^a$ and $Q_f\mathbf 1$. Its colour trace is
+**Why there is no gluon–photon mixing.** The mixed two-point diagram has one external gluon, one external photon and a closed quark loop with vertices $T_{a}$ and $Q_f\mathbf 1$. Its colour trace is
 $$
-\mathrm{Tr}(T^a)=0,
+\mathrm{Tr}(T_{a})=0,
 $$
-so the amplitude vanishes for every loop order, not only at one loop. There is no kinetic mixing term $F_{\mu\nu}G^{a\mu\nu}$ and no mass mixing; the two massless gauge bosons remain unmixed in the two-point sector.
+so the amplitude vanishes for every loop order, not only at one loop. There is no kinetic mixing term $F_{\mu\nu}G_{a,\mu\nu}$ and no mass mixing; the two massless gauge bosons remain unmixed in the two-point sector.
 
 **Genuine mixed loop corrections to vertices.** The first diagrams containing both couplings in one loop are:
 - a gluon exchanged inside the quark triangle or box attached to external photons: e.g. the two-loop correction to the photon self-energy with an internal gluon, proportional to $e^2g_s^2C_FN_c\sum_f Q_f^2$ and to colour factors; 
@@ -62,13 +62,13 @@ so the amplitude vanishes for every loop order, not only at one loop. There is n
 - a photon attached to the quark line in a one-loop correction to the quark–gluon vertex (mixed vertex correction), proportional to $g_s^3 e^2$ with colour factor $C_F$ and charge $Q_f^2$;
 - a gluon attached to the quark line in the one-loop correction to the quark–photon vertex, proportional to $e^3 g_s^2$.
 
-At one loop in the strict sense, the only diagrams with both couplings are those where a single closed quark loop carries one gluon and one photon external leg; those vanish in the two-point function by $\mathrm{Tr}(T^a)=0$, and with more external legs (e.g. two gluons and one photon via quark loop) they are proportional to $g_s^2 e Q_f$ and contribute to the effective $gg\gamma$ vertex. For example, the quark loop with two gluon legs and one photon leg has colour factor $\mathrm{Tr}(T^aT^b)=\tfrac12\delta^{ab}$ and charge sum $\sum_f Q_f=1$, and is finite; it is a mixed one-loop contribution to the three-point sector.
+At one loop in the strict sense, the only diagrams with both couplings are those where a single closed quark loop carries one gluon and one photon external leg; those vanish in the two-point function by $\mathrm{Tr}(T_{a})=0$, and with more external legs (e.g. two gluons and one photon via quark loop) they are proportional to $g_s^2 e Q_f$ and contribute to the effective $gg\gamma$ vertex. For example, the quark loop with two gluon legs and one photon leg has colour factor $\mathrm{Tr}(T_{a}T_{b})=\tfrac12\delta_{ab}$ and charge sum $\sum_f Q_f=1$, and is finite; it is a mixed one-loop contribution to the three-point sector.
 
 **Charge sum in the mixed three-point function.** For two external gluons and one photon attached to a closed quark loop, the colour-charge factor is
 $$
-\mathrm{Tr}(T^aT^b)\sum_f Q_f=\frac12\delta^{ab}\cdot 1=\frac12\delta^{ab},
+\mathrm{Tr}(T_{a}T_{b})\sum_f Q_f=\frac12\delta_{ab}\cdot 1=\frac12\delta_{ab},
 $$
-where $\sum_f Q_f=3\cdot\tfrac23+3\cdot(-\tfrac13)=2-1=1$. With the $\tfrac12$ from the colour trace and this charge sum, the colour-charge weight is $\tfrac12\delta^{ab}$. The lepton loop cannot attach to gluons. This finite amplitude is the perturbative piece matched to the $gg\gamma$ vertex of the effective theory; it has no ultraviolet divergence because the tensor structure is not a dimension-four local counterterm.
+where $\sum_f Q_f=3\cdot\tfrac23+3\cdot(-\tfrac13)=2-1=1$. With the $\tfrac12$ from the colour trace and this charge sum, the colour-charge weight is $\tfrac12\delta_{ab}$. The lepton loop cannot attach to gluons. This finite amplitude is the perturbative piece matched to the $gg\gamma$ vertex of the effective theory; it has no ultraviolet divergence because the tensor structure is not a dimension-four local counterterm.
 
 **Mixed corrections to running.** The two-loop mixed corrections shift the relation between the two couplings and the high-scale matching, but they do not change the one-loop signs: $b_0=7$, $b_{\mathrm{em}}=32/3$. They are part of the matching at the decoupling scale treated in [The Effective Theory of QCD+QED](the-effective-theory-of-qcd-plus-qed-chiral-perturbation-theory-euler-heisenberg-and-the-matching-at-the-decoupling-scale.html).
 
@@ -79,18 +79,18 @@ where $\sum_f Q_f=3\cdot\tfrac23+3\cdot(-\tfrac13)=2-1=1$. With the $\tfrac12$ f
 | photon self-energy, quark loop | $e^2$ | $N_c=3$ | $Q_f^2$ | yes ($Z_A$) |
 | photon self-energy, lepton loop | $e^2$ | $1$ | $Q_\alpha^2$ | yes ($Z_A$) |
 | gluon self-energy, quark loop | $g_s^2$ | $T_R=\tfrac12$ | none | yes ($Z_G$) |
-| gluon–photon two-point | $eg_s$ | $\mathrm{Tr}(T^a)=0$ | $Q_f$ | vanishes |
+| gluon–photon two-point | $eg_s$ | $\mathrm{Tr}(T_{a})=0$ | $Q_f$ | vanishes |
 | quark–photon vertex, gluon exchange | $e g_s^2$ | $C_F=\tfrac43$ | $Q_f$ | mixed counterterm tied by Ward |
 | quark–gluon vertex, photon exchange | $g_s e^2$ | $C_F$ | $Q_f^2$ | mixed counterterm tied by Slavnov–Taylor |
-| $gg\gamma$ three-point, quark loop | $g_s^2 e$ | $\mathrm{Tr}(T^aT^b)=\tfrac12\delta^{ab}$ | $\sum_fQ_f=1$ | finite |
+| $gg\gamma$ three-point, quark loop | $g_s^2 e$ | $\mathrm{Tr}(T_{a}T_{b})=\tfrac12\delta_{ab}$ | $\sum_fQ_f=1$ | finite |
 
 **Note on the one-loop mixed vertex counterterms.** The Ward identity ties the photon vertex correction to the fermion field renormalisation even when a gluon runs inside the loop; the Slavnov–Taylor identity ties the gluon vertex correction to the ghost and quark renormalisations even when a photon runs inside. The mixed divergences are therefore not new independent parameters: they are combinations of $Z_{q_f}$, $Z_G$, $Z_A$, $Z_{g_s}$, $Z_e$.
 
 ## Checks
 
-**Colour trace checks.** $\mathrm{Tr}(T^a)=0$ kills gluon–photon two-point mixing; $\mathrm{Tr}(T^aT^b)=\tfrac12\delta^{ab}$ gives the quark-loop gluon self-energy colour factor; $N_c=3$ gives the quark-loop photon self-energy factor.
+**Colour trace checks.** $\mathrm{Tr}(T_{a})=0$ kills gluon–photon two-point mixing; $\mathrm{Tr}(T_{a}T_{b})=\tfrac12\delta_{ab}$ gives the quark-loop gluon self-energy colour factor; $N_c=3$ gives the quark-loop photon self-energy factor.
 
-**Charge sums.** $\sum_f Q_f^2=\tfrac53$; with colour $3$ this gives $5$; the three charged leptons give $3$; total $8$. The uncoloured quark charge sum is $\sum_f Q_f=1$. The cubic charge sum is $\sum_\psi N_cQ_\psi^3$: quarks $3[3(8/27)+3(-1/27)]=3(7/9)=7/3$, leptons $3(-1)^3=-3$, total $7/3-3=-2/3$. For the $gg\gamma$ loop there is one quark loop and no colour averaging; $\mathrm{Tr}(T^aT^b)=\tfrac12$ times $\sum_f Q_f=1$ gives the factor $\tfrac12$.
+**Charge sums.** $\sum_f Q_f^2=\tfrac53$; with colour $3$ this gives $5$; the three charged leptons give $3$; total $8$. The uncoloured quark charge sum is $\sum_f Q_f=1$. The cubic charge sum is $\sum_\psi N_cQ_\psi^3$: quarks $3[3(8/27)+3(-1/27)]=3(7/9)=7/3$, leptons $3(-1)^3=-3$, total $7/3-3=-2/3$. For the $gg\gamma$ loop there is one quark loop and no colour averaging; $\mathrm{Tr}(T_{a}T_{b})=\tfrac12$ times $\sum_f Q_f=1$ gives the factor $\tfrac12$.
 
 **Finite $gg\gamma$ vertex.** The loop is finite because there is no dimension-four gauge-invariant local counterterm with three gauge fields: $GGA$ has dimension $5$ before derivatives ($6$ with a derivative) and $GGF$ has dimension $6$, so no local mixing term is available at dimension four. The one-loop $gg\gamma$ vertex is therefore finite and is fixed by the anomaly-like loop structure.
 
@@ -98,7 +98,7 @@ where $\sum_f Q_f=3\cdot\tfrac23+3\cdot(-\tfrac13)=2-1=1$. With the $\tfrac12$ f
 
 ## Summary
 
-The mixed one-loop content is the charged quark loop: it screens the photon with weight $N_cQ_f^2$ (colour-summed total $5$ from quarks, $3$ from leptons, total $8$) and contributes to the gluon self-energy with weight $T_R=\tfrac12$ per flavour independent of charge (six flavours give $-4$ in $b_0$). The gluon–photon two-point function vanishes at all orders because $\mathrm{Tr}(T^a)=0$. Mixed loop corrections to vertices, such as a gluon exchanged in the quark–photon vertex or a photon in the quark–gluon vertex, are tied to the field and coupling renormalisations by the Ward and Slavnov–Taylor identities; the quark-loop $gg\gamma$ three-point function is finite.
+The mixed one-loop content is the charged quark loop: it screens the photon with weight $N_cQ_f^2$ (colour-summed total $5$ from quarks, $3$ from leptons, total $8$) and contributes to the gluon self-energy with weight $T_R=\tfrac12$ per flavour independent of charge (six flavours give $-4$ in $b_0$). The gluon–photon two-point function vanishes at all orders because $\mathrm{Tr}(T_{a})=0$. Mixed loop corrections to vertices, such as a gluon exchanged in the quark–photon vertex or a photon in the quark–gluon vertex, are tied to the field and coupling renormalisations by the Ward and Slavnov–Taylor identities; the quark-loop $gg\gamma$ three-point function is finite.
 
 ## Extended Review: Derivation, Limits, and Consistency
 
@@ -106,9 +106,9 @@ The mixed one-loop article collects the diagrams where the same fermion loop com
 
 The quantum construction starts from the generating functional with sources for the gauge fields and the fermion bilinears. The quadratic gauge kernel is not invertible along gauge orbits, so a gauge-fixing term and a Faddeev–Popov determinant are introduced. For the gluon the ghost is an adjoint scalar with a colour-dependent operator; for the photon the ghost decouples in the abelian gauge-fixing sector, or the photon propagator is written with a gauge parameter and the Ward identity removes the parameter from physical amplitudes. The quark loop couples to both gauge fields, so its colour trace and electric charge factor multiply in every closed fermion loop. The lepton loop couples only to the photon and carries no colour factor.
 
-The propagator and vertex list follows from expanding the density around the quadratic terms. There is a gluon propagator, a photon propagator, and a Dirac propagator for each of the nine species. The vertices are the quark–gluon vertex with $g_sT^a$, the quark–photon vertex with $eQ_f$, the lepton–photon vertex with $eQ_\alpha$, the three-gluon vertex with $g_s f^{abc}$, and the four-gluon vertex with $g_s^2$. There is no three-photon or four-photon vertex, no photon–gluon–gluon vertex, and no lepton–gluon vertex. Ghosts couple to the gluon through the non-abelian gauge-fixing operator, but not to the photon. Every vertex factor is fixed by gauge invariance once the generator and curvature normalisations are chosen.
+The propagator and vertex list follows from expanding the density around the quadratic terms. There is a gluon propagator, a photon propagator, and a Dirac propagator for each of the nine species. The vertices are the quark–gluon vertex with $g_sT_{a}$, the quark–photon vertex with $eQ_f$, the lepton–photon vertex with $eQ_\alpha$, the three-gluon vertex with $g_s f_{abc}$, and the four-gluon vertex with $g_s^2$. There is no three-photon or four-photon vertex, no photon–gluon–gluon vertex, and no lepton–gluon vertex. Ghosts couple to the gluon through the non-abelian gauge-fixing operator, but not to the photon. Every vertex factor is fixed by gauge invariance once the generator and curvature normalisations are chosen.
 
-Loop integrals inherit this factorisation. A closed quark loop attached to gluons carries a colour trace such as $\mathrm{Tr}(T^aT^b)=\tfrac12\delta^{ab}$ and a charge factor from its photon attachments; a closed lepton loop carries no colour trace. The gluon self-energy receives gluon, ghost, and quark contributions, while the photon self-energy receives quark and charged-lepton contributions. The mixed two-point function vanishes at every loop order because $\mathrm{Tr}(T^a)=0$; the first mixed amplitudes have external legs such as $gg\gamma$ and are finite at one loop because no dimension-four local counterterm with three gauge fields exists. The counterterm list is correspondingly small: two gauge couplings, nine fermion masses, field and mass renormalisations, and the theta angle.
+Loop integrals inherit this factorisation. A closed quark loop attached to gluons carries a colour trace such as $\mathrm{Tr}(T_{a}T_{b})=\tfrac12\delta_{ab}$ and a charge factor from its photon attachments; a closed lepton loop carries no colour trace. The gluon self-energy receives gluon, ghost, and quark contributions, while the photon self-energy receives quark and charged-lepton contributions. The mixed two-point function vanishes at every loop order because $\mathrm{Tr}(T_{a})=0$; the first mixed amplitudes have external legs such as $gg\gamma$ and are finite at one loop because no dimension-four local counterterm with three gauge fields exists. The counterterm list is correspondingly small: two gauge couplings, nine fermion masses, field and mass renormalisations, and the theta angle.
 
 The renormalisation program is most transparent in a mass-independent subtraction scheme. Divergences are local polynomials in external momenta and masses, so they are absorbed into the twelve parameters and the field normalisations. The Ward identity for the abelian current keeps the electric charge unrenormalised in the on-shell sense, while the non-abelian Slavnov–Taylor identity relates the gluon and ghost self-energies and the quark–gluon vertex. At one loop the beta coefficients are $b_0=7$ with all six quark flavours active and $b_{\mathrm{em}}=32/3$ with all nine charged species active; at thresholds the active content changes and the coefficients step. The signs are opposite in physics: asymptotic freedom in the colour sector, screening in the electromagnetic sector. No scalar, weak-boson, or neutrino loop contributes because those fields are not present.
 
@@ -116,7 +116,7 @@ The loop expansion is organised by the number of closed loops and by the power o
 
 Renormalisability follows from power counting and gauge invariance. The propagators fall as $1/p^2$ (or $1/p$ for fermions), the vertices are dimension four or less, and the gauge-fixing terms are quadratic; the superficial degree of divergence is bounded as in Yang–Mills and QED. The only allowed counterterms are the twelve parameters, the field normalisations, and the gauge-fixing/ghost terms. The theta term is not renormalised multiplicatively in perturbation theory because it is a total derivative; it can be shifted by a chiral rotation only when the corresponding anomaly is included. The article's quantum checks verify this finite list and do not introduce a new counterterm for the mixed sector.
 
-The photon self-energy has a fermion bubble with two photon vertices; the loop factor is $(-1)$ from Fermi statistics, $N_c Q_f^2$ for quarks, and $Q_\alpha^2$ for charged leptons. Summing over colour for a quark gives $N_c=3$, which is why the quark contribution to $b_{\mathrm{em}}$ is three times what it would be without colour. The gluon self-energy has a quark bubble with two gluon vertices; the colour factor is $\mathrm{Tr}(T^aT^b)=\tfrac12\delta^{ab}$ and the charge does not enter, so all six quark flavours contribute equally. A mixed two-point function with one gluon and one photon external leg vanishes because $\mathrm{Tr}(T^a)=0$: the quark loop has one colour matrix and one identity matrix, and the trace is zero. The first mixed amplitudes have three external gauge legs, such as $g g\gamma$ or $g\gamma\gamma$, and are finite at one loop because no dimension-four local counterterm with three gauge fields exists. Mixed fermion-loop corrections to the four-point amplitudes combine a colour trace and a charge product; their ultraviolet divergences cancel after the coupling and wave-function counterterms. The article therefore explains why the two beta functions are independent despite the shared quark loops, and why there is no kinetic mixing between the gluon and the photon.
+The photon self-energy has a fermion bubble with two photon vertices; the loop factor is $(-1)$ from Fermi statistics, $N_c Q_f^2$ for quarks, and $Q_\alpha^2$ for charged leptons. Summing over colour for a quark gives $N_c=3$, which is why the quark contribution to $b_{\mathrm{em}}$ is three times what it would be without colour. The gluon self-energy has a quark bubble with two gluon vertices; the colour factor is $\mathrm{Tr}(T_{a}T_{b})=\tfrac12\delta_{ab}$ and the charge does not enter, so all six quark flavours contribute equally. A mixed two-point function with one gluon and one photon external leg vanishes because $\mathrm{Tr}(T_{a})=0$: the quark loop has one colour matrix and one identity matrix, and the trace is zero. The first mixed amplitudes have three external gauge legs, such as $g g\gamma$ or $g\gamma\gamma$, and are finite at one loop because no dimension-four local counterterm with three gauge fields exists. Mixed fermion-loop corrections to the four-point amplitudes combine a colour trace and a charge product; their ultraviolet divergences cancel after the coupling and wave-function counterterms. The article therefore explains why the two beta functions are independent despite the shared quark loops, and why there is no kinetic mixing between the gluon and the photon.
 
 ### Consistency Audit
 
@@ -137,7 +137,7 @@ The third check is the anomaly. Vector gauge anomalies cancel pairwise because e
 
 ### Worked Checks and Exercises
 
-1. **Counting check.** A quark loop in the photon self-energy carries $N_cQ_f^2=3Q_f^2$ and a lepton loop carries $Q_\alpha^2$. A quark loop in the gluon self-energy carries $\tfrac12\delta^{ab}$ and no charge factor. Reproduce the count from the terms displayed in the article and explain why the derived scale $\Lambda_{\mathrm{QCD}}$, the group constant $N_c=3$, and the normalisation constants are not parameters.
+1. **Counting check.** A quark loop in the photon self-energy carries $N_cQ_f^2=3Q_f^2$ and a lepton loop carries $Q_\alpha^2$. A quark loop in the gluon self-energy carries $\tfrac12\delta_{ab}$ and no charge factor. Reproduce the count from the terms displayed in the article and explain why the derived scale $\Lambda_{\mathrm{QCD}}$, the group constant $N_c=3$, and the normalisation constants are not parameters.
 2. **Limit check.** Set $Q_f=0$: the quark loop disappears from the photon self-energy but remains in the gluon self-energy. Set $g_s=0$: the quark colour trace reduces to a multiplicity factor in the photon loop and the gluon self-energy disappears. Identify which terms disappear and which discrete labels remain, then compare with the corresponding QCD, QED, or free-layer article.
 3. **Boundary and review check.** Verify that no retained equation contains a scalar, weak boson, neutrino, Yukawa, or flavour-mixing entry. If a sentence mentions such an object, it must be stating only what is deleted or comparing with the Standard Model parent.
 

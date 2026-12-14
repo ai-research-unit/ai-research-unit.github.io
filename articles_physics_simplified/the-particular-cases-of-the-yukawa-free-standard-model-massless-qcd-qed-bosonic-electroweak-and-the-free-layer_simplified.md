@@ -25,7 +25,7 @@ $$
 \begin{array}{l|ccc}
 \text{case} & \text{Massless QCD+QED} & \text{Bosonic Electroweak} & \text{Free Layer}\\
 \hline
-\text{gauge bosons} & 9\ (8g+\gamma) & 4\ (W^1,W^2,W^3,B) & 12\ \text{free}\\
+\text{gauge bosons} & 9\ (8g+\gamma) & 4\ (W_{1},W_{2},W_{3},B) & 12\ \text{free}\\
 \text{fermions} & \text{6 massless }q,\ 3\ e & 0 & 45\ \text{Weyl massless}\\
 \text{scalar} & 0 & 1\ \text{doublet} & 1\ \text{real scalar}\\
 \text{parameters} & 2\ (g_s,e) & 4\ (g,g_{\mathrm Y},v,m_h) & \text{masses only}\\

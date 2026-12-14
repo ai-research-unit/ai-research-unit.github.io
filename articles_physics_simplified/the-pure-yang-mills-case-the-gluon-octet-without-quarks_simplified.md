@@ -10,10 +10,10 @@
 ### 1. Lagrangian and parameters
 $$
 \mathcal L_{\mathrm{YM}}
-=-\frac14G^a_{\mu\nu}G^{a\mu\nu}
-+\frac{\theta_{\mathrm{QCD}}g_s^2}{32\pi^2}G^a_{\mu\nu}\tilde G^{a\mu\nu},
+=-\frac14G_{a,\mu\nu}G_{a,\mu\nu}
++\frac{\theta_{\mathrm{QCD}}g_s^2}{32\pi^2}G_{a,\mu\nu}\tilde G_{a,\mu\nu},
 \qquad
-G^a_{\mu\nu}=\partial_\mu G^a_\nu-\partial_\nu G^a_\mu+g_sf^{abc}G^b_\mu G^c_\nu.
+G_{a,\mu\nu}=\partial_\mu G_{a,\nu}-\partial_\nu G_{a,\mu}+g_sf_{abc}G_{b,\mu} G_{c,\nu}.
 $$
 Eight gauge fields in the adjoint; two parameters $g_s$ and $\theta_{\mathrm{QCD}}$; no photon, no quarks, no leptons, no mass parameters (the only scale is generated dynamically).
 
@@ -48,7 +48,7 @@ The full article writes the pure-gauge Lagrangian, computes $b_0=11$, explains c
 
 ### 7. Key checks and limits
 
-**Derivation snapshot.** The Lagrangian is $\mathcal L_{\mathrm{YM}}=-\tfrac14G^a_{\mu\nu}G^{a\mu\nu}+\theta_{\mathrm{QCD}}g_s^2G\tilde G/(32\pi^2)$, with no Dirac term and no electric coupling. The beta function has only the gauge and ghost loops, giving $b_0=\tfrac{11}{3}C_A=11$, the most negative one-loop beta function in the category and the strongest asymptotic freedom.
+**Derivation snapshot.** The Lagrangian is $\mathcal L_{\mathrm{YM}}=-\tfrac14G_{a,\mu\nu}G_{a,\mu\nu}+\theta_{\mathrm{QCD}}g_s^2G\tilde G/(32\pi^2)$, with no Dirac term and no electric coupling. The beta function has only the gauge and ghost loops, giving $b_0=\tfrac{11}{3}C_A=11$, the most negative one-loop beta function in the category and the strongest asymptotic freedom.
 
 **Counting check.** Pure Yang–Mills has 8 gauge fields, 0 fermion species, 2 parameters, $b_0=11$, and confinement with glueballs. Its anomaly inventory is empty because there is no fermionic axial current.
 

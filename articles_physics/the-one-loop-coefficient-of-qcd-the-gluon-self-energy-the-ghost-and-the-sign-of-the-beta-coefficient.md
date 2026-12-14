@@ -111,7 +111,7 @@ not tell you at which scale perturbation theory fails, only that it must. A read
 produce a mass gap will be disappointed by every order of it.
 
 **The three readings of one number.** The residue of the counterterm; the slope of $1/\alpha_s$; and the coefficient
-in the trace anomaly $\langle\Theta^{\imath}_{\imath}\rangle=(\beta_{g_s}/2g_s)\langle\sum GG\rangle$. The third is the one
+in the trace anomaly $\langle\Theta_{\imath,\imath}\rangle=(\beta_{g_s}/2g_s)\langle\sum GG\rangle$. The third is the one
 that makes the proton's mass a strong-interaction number rather than a sum of quark masses, and it is the reason the
 same $b_0$ appears in
 [Hadron Structure from QCD](hadron-structure-from-qcd-the-bound-state-problem.html).
@@ -121,7 +121,7 @@ same $b_0$ appears in
 **The decomposition.** Lorentz and colour invariance fix the vacuum polarisation's form:
 
 $$
-\Pi^{ab}_{\imath\jmath}(k)=i\delta^{ab}\bigl(k^2\eta_{\imath\jmath}-k_{\imath} k_{\jmath}\bigr)\Pi(k^2)+i\delta^{ab}
+\Pi_{ab,\imath\jmath}(k)=i\delta_{ab}\bigl(k^2\eta_{\imath\jmath}-k_{\imath} k_{\jmath}\bigr)\Pi(k^2)+i\delta_{ab}
 k_{\imath} k_{\jmath}\,\Pi_L(k^2).
 $$
 
@@ -286,7 +286,7 @@ $b_0$, and the two computations use different objects. The agreement is the arti
 
 | Symbol | Meaning |
 |---|---|
-| $\Pi^{ab}_{\imath\jmath}$ | vacuum polarisation |
+| $\Pi_{ab,\imath\jmath}$ | vacuum polarisation |
 | $\Pi(k^2)$ | transverse scalar form factor |
 | $b_0$, $b_1$ | one- and two-loop coefficients |
 | $C_A$, $C_F$, $T_R$ | Casimirs and trace normalisation |

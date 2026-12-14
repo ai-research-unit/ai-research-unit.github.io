@@ -41,7 +41,7 @@ $$
 \frac{g_{ZWW}}{g_{\gamma WW}}=\frac{g\cos\theta_W}{e}=\frac{\cos\theta_W}{\sin\theta_W}=\cot\theta_W.
 $$
 
-There is no three-$W$ vertex because of charge conservation: three $W$ fields carry charges $\pm1$ and cannot sum to zero unless one is neutral, and the neutral member of the triplet is $W^3$, whose couplings are the $\gamma$ and $Z$ rules above — the absence is the $\mathrm{U}(1)_{\mathrm{em}}$ selection rule and not an artefact of normalisation.
+There is no three-$W$ vertex because of charge conservation: three $W$ fields carry charges $\pm1$ and cannot sum to zero unless one is neutral, and the neutral member of the triplet is $W_{3}$, whose couplings are the $\gamma$ and $Z$ rules above — the absence is the $\mathrm{U}(1)_{\mathrm{em}}$ selection rule and not an artefact of normalisation.
 
 ### 3. The electroweak quartics: four structures, one tensor bracket, four coefficients
 
@@ -58,7 +58,7 @@ with $c_{4V}$ one entry of the table and the indices $\mu\nu$ on one $W$ pair, $
 | $W_+W_-ZZ$ | $g^2\cos^2\theta_W$ | $e^2\cot^2\theta_W$ |
 | $W_+W_-AZ$ | $eg\cos\theta_W$ | $e^2\cot\theta_W$ |
 
-The four coefficients are one product: each is the product of the two couplings the corresponding pair of legs carries — the charged pair carries $g$ twice, through its two $W^3$ couplings, and the neutral pair carries whichever of $e$ and $g\cos\theta_W$ its two legs have, the $AZ$ entry carrying one of each. The ratio test is one line: $c_{WWAA}c_{WWZZ}=c_{WWZ}^2$, because the middle entry is a geometric mean — an identity checking that the four come from one square and not from four independent parameters.
+The four coefficients are one product: each is the product of the two couplings the corresponding pair of legs carries — the charged pair carries $g$ twice, through its two $W_{3}$ couplings, and the neutral pair carries whichever of $e$ and $g\cos\theta_W$ its two legs have, the $AZ$ entry carrying one of each. The ratio test is one line: $c_{WWAA}c_{WWZZ}=c_{WWZ}^2$, because the middle entry is a geometric mean — an identity checking that the four come from one square and not from four independent parameters.
 
 ### 4. Four families and eight monomials
 
@@ -92,4 +92,4 @@ Eight gauge self-interaction vertices sit inside four kinetic pieces as products
 
 - The summary, notation table, further reading, the checks section, and the cross-references to the QCD, $W$–$Z$ and $\mathrm{U}(2)$-ceiling articles.
 
-Kept: the claim with both containment relations; the eight-versus-six explanation; the standing; both gluon vertices with their full tensor structures and the $\kappa$, $\kappa^2$ argument; both triple electroweak rules; the $\cot\theta_W$ ratio; the no-three-$W$ charge argument with $W^3$; the quartic tensor bracket; the full four-row coefficient table; the product-of-couplings explanation; the geometric-mean ratio test; the four-family grouping with $47+6=53$; the constraints-versus-channels remark; the three-numbers argument and the Ward-identity reason; the $\kappa\neq1$ measurable deviation and cross-section consequence; the framework-adds-nothing statement; the colocation argument; the pieces/structures/vertices counts; and the overcount-by-five warning.
+Kept: the claim with both containment relations; the eight-versus-six explanation; the standing; both gluon vertices with their full tensor structures and the $\kappa$, $\kappa^2$ argument; both triple electroweak rules; the $\cot\theta_W$ ratio; the no-three-$W$ charge argument with $W_{3}$; the quartic tensor bracket; the full four-row coefficient table; the product-of-couplings explanation; the geometric-mean ratio test; the four-family grouping with $47+6=53$; the constraints-versus-channels remark; the three-numbers argument and the Ward-identity reason; the $\kappa\neq1$ measurable deviation and cross-section consequence; the framework-adds-nothing statement; the colocation argument; the pieces/structures/vertices counts; and the overcount-by-five warning.

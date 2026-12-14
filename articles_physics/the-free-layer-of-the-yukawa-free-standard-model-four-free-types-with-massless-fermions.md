@@ -14,9 +14,9 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 $$
 \boxed{\;
 \mathcal L_{\mathrm{free}}
-=-\frac14\sum_{A=1}^8G^A_{\mu\nu}G^{A\mu\nu}-\frac14F^2_{\mu\nu}
--\frac12W^+_{\mu\nu}W^{-\mu\nu}-\frac14Z_{\mu\nu}Z^{\mu\nu}
-+\frac12M_W^2W^+_\mu W^{-\mu}+\frac12M_Z^2Z_\mu Z^\mu
+=-\frac14\sum_{A=1}^8G_{A,\mu\nu}G_{A,\mu\nu}-\frac14F^2_{\mu\nu}
+-\frac12W^+_{\mu\nu}W_{-,\mu\nu}-\frac14Z_{\mu\nu}Z_{\mu\nu}
++\frac12M_W^2W^+_\mu W_{-,\mu}+\frac12M_Z^2Z_\mu Z_{\mu}
 +\sum_{f=1}^{45}\bar\psi_f \mathbf D_\partial\psi_f
 +\frac12(\partial h)^2-\frac12m_h^2h^2.\;}
 $$
@@ -63,9 +63,9 @@ The free theory is solvable and has only bosonic mass parameters; no gauge, scal
 $$
 \boxed{\;
 \mathcal L_{\mathrm{free}}
-=-\frac14\sum_{A=1}^8G^A_{\mu\nu}G^{A\mu\nu}-\frac14F^2_{\mu\nu}
--\frac12W^+_{\mu\nu}W^{-\mu\nu}-\frac14Z_{\mu\nu}Z^{\mu\nu}
-+\frac12M_W^2W^+_\mu W^{-\mu}+\frac12M_Z^2Z_\mu Z^\mu
+=-\frac14\sum_{A=1}^8G_{A,\mu\nu}G_{A,\mu\nu}-\frac14F^2_{\mu\nu}
+-\frac12W^+_{\mu\nu}W_{-,\mu\nu}-\frac14Z_{\mu\nu}Z_{\mu\nu}
++\frac12M_W^2W^+_\mu W_{-,\mu}+\frac12M_Z^2Z_\mu Z_{\mu}
 +\sum_{f=1}^{45}\bar\psi_f \mathbf D_\partial\psi_f
 +\frac12(\partial h)^2-\frac12m_h^2h^2.\;}
 $$

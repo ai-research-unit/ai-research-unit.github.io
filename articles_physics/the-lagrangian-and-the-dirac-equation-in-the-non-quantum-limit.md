@@ -150,7 +150,7 @@ The action above is the free field's. Minimal coupling changes it by one substit
 $$
 \mathrm{d}\theta_{\mathrm{pha}}\ \longmapsto\ \mathrm{d}\theta_{\mathrm{pha}}-2\pi\,ϙ\tilde A_\Phi ,
 \qquad
-\tilde A_\Phi=\tilde A_{\imath}\,\mathrm{d}R^{\imath},
+\tilde A_\Phi=\tilde A_{\imath}\,\mathrm{d}R_{\imath},
 $$
 
 with $ϙ$ the coupling in the operator's sign — the kinetic momentum is $\vec\pi+ϙ\vec A$ — the opposite letter to *Relativistic Mechanics from the Dirac Wave*'s $\vec p-ϙ\vec A$. The rotor's term is untouched, because the rotor's bracket is a real vector part and the connection is central; the potential $U$ is untouched, because the mass function knows nothing of the connection. **One shift, one place, and the rest of the display stands.**

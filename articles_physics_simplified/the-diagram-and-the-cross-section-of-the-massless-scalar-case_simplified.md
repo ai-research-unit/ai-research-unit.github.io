@@ -12,7 +12,7 @@ $2\to2$ cross section whose one-loop logarithm is the transmutation exponent.
 ### 1. The propagators
 
 $$
-\bigl\langle s_{a}(k)s_{b}(-k)\bigr\rangle=\frac{i\delta^{ab}}{k^{2}+i\epsilon},\qquad a,b=1,\dots,16 .
+\bigl\langle s_{a}(k)s_{b}(-k)\bigr\rangle=\frac{i\delta_{ab}}{k^{2}+i\epsilon},\qquad a,b=1,\dots,16 .
 $$
 
 One pole at $k^{2}=0$, sixteen-fold degenerate. No scalar threshold at a nonzero invariant mass. The tree mixed

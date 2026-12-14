@@ -164,21 +164,21 @@ scalar structures, no mixed. The list is the seven minus $F\tilde F$.
 **Integration by parts, and the one that matters.** The abelian Chern–Simons current is
 
 $$
-K^{\imath}=4\,\epsilon^{\imath\jmath\rho\sigma}A_{\jmath}\,\partial_\rho A_\sigma,
+K_{\imath}=4\,\epsilon_{\imath\jmath\rho\sigma}A_{\jmath}\,\partial_\rho A_\sigma,
 \qquad
-F\tilde F=\partial_{\imath} K^{\imath},
+F\tilde F=\partial_{\imath} K_{\imath},
 $$
 
 which follows in two lines: writing $F=2\partial A$ and using the antisymmetry of $\epsilon$,
 
 $$
-\epsilon^{\imath\jmath\rho\sigma}F_{\imath\jmath}F_{\rho\sigma}
-=4\,\epsilon^{\imath\jmath\rho\sigma}\partial_{\imath} A_{\jmath}\,\partial_\rho A_\sigma
-=4\,\partial_{\imath}\bigl(\epsilon^{\imath\jmath\rho\sigma}A_{\jmath}\partial_\rho A_\sigma\bigr),
+\epsilon_{\imath\jmath\rho\sigma}F_{\imath\jmath}F_{\rho\sigma}
+=4\,\epsilon_{\imath\jmath\rho\sigma}\partial_{\imath} A_{\jmath}\,\partial_\rho A_\sigma
+=4\,\partial_{\imath}\bigl(\epsilon_{\imath\jmath\rho\sigma}A_{\jmath}\partial_\rho A_\sigma\bigr),
 $$
 
 the second equality because the term with the derivatives on $A_{\jmath}$ carries $\partial_{\imath}\partial_\rho$, which
-is symmetric, against $\epsilon^{\imath\jmath\rho\sigma}$, which is antisymmetric, and therefore vanishes. A total
+is symmetric, against $\epsilon_{\imath\jmath\rho\sigma}$, which is antisymmetric, and therefore vanishes. A total
 derivative contributes nothing to the variation with the fields fixed on the boundary, so its coefficient is
 unobservable in perturbation theory and is a boundary datum — the $\theta$ angle, and the projection omits it.
 
@@ -259,7 +259,7 @@ choice statable — one can say exactly what is being dropped.
 ## Checks
 
 1. The structures. Seven; six are the list, $F\tilde F$ the total derivative.
-2. The total derivative. $F\tilde F=\partial_{\imath} K^{\imath}$ with $K^{\imath}=4\epsilon^{\imath\jmath\rho\sigma}A_{\jmath}\partial_\rho A_\sigma$.
+2. The total derivative. $F\tilde F=\partial_{\imath} K_{\imath}$ with $K_{\imath}=4\epsilon_{\imath\jmath\rho\sigma}A_{\jmath}\partial_\rho A_\sigma$.
 3. The gauge-forbidden. $A^{2}$ (mass), $A^{4}$ (shift), the cubic scalar.
 4. The dimension-five. $\bar{\tilde{Ξ}}\sigma F\tilde{Ξ}$; $(\Xi^{\natural}\Xi)$ times a derivative.
 5. The dimension-six. The four-fermion operators.
@@ -286,7 +286,7 @@ has no monopole and its field strength is exact.
 | symbol | meaning |
 |---|---|
 | $F\tilde F$ | $\epsilon_{\imath\jmath\rho\sigma}F_{\imath\jmath}F_{\rho\sigma}$, the total derivative |
-| $K^{\imath}$ | the abelian Chern–Simons current, $4\epsilon^{\imath\jmath\rho\sigma}A_{\jmath}\partial_\rho A_\sigma$ |
+| $K_{\imath}$ | the abelian Chern–Simons current, $4\epsilon_{\imath\jmath\rho\sigma}A_{\jmath}\partial_\rho A_\sigma$ |
 | $D_{\imath}$ | the covariant derivative |
 | $\Xi$ | the optional charged scalar |
 | $\theta$ | the coefficient of $F\tilde F$ |

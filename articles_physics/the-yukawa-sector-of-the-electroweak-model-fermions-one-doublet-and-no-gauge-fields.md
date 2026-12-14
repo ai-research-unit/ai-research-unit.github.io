@@ -7,7 +7,7 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 
 ## Introduction
 
-**The claim.** The Yukawa sector of the Electroweak Model is the particular case that deletes the four gauge connections $W^1,W^2,W^3,B$ and retains the twelve fermion species, the one complex scalar doublet and the three Yukawa matrices. With ordinary derivatives in place of covariant derivatives, the scalar can still take a vacuum value $v$ through its potential, so the nine fermion masses and the Higgs–fermion couplings survive. The charged-current definition of the CKM matrix disappears with the gauge fields: the mixing angles and the CP phase are removable by flavour-basis rotations, and no CP-violating phase remains in the dimension-four Yukawa sector. The Standard Model keeps its complete Lagrangian; this is only a particular case of the Electroweak Model.
+**The claim.** The Yukawa sector of the Electroweak Model is the particular case that deletes the four gauge connections $W_{1},W_{2},W_{3},B$ and retains the twelve fermion species, the one complex scalar doublet and the three Yukawa matrices. With ordinary derivatives in place of covariant derivatives, the scalar can still take a vacuum value $v$ through its potential, so the nine fermion masses and the Higgs–fermion couplings survive. The charged-current definition of the CKM matrix disappears with the gauge fields: the mixing angles and the CP phase are removable by flavour-basis rotations, and no CP-violating phase remains in the dimension-four Yukawa sector. The Standard Model keeps its complete Lagrangian; this is only a particular case of the Electroweak Model.
 
 **The answer.**
 
@@ -15,7 +15,7 @@ $$
 \boxed{\;
 \mathcal L_{\mathrm{Yuk}}
 =\sum_{\psi}\bar\psi\,\mathbf D_\partial\psi
-+\partial_\mu H^\dagger\partial^\mu H+\mu^2H^\dagger H-\lambda(H^\dagger H)^2
++\partial_\mu H^\dagger\partial_{\mu} H+\mu^2H^\dagger H-\lambda(H^\dagger H)^2
 -\bar Q_L\tilde H Y^u u_R-\bar Q_L H Y^d d_R-\bar L_L H Y^e e_R+\text{h.c.}
 \;}
 $$
@@ -28,7 +28,7 @@ The Electroweak Model has four gauge connections, twelve fermion species with co
 
 | Item | Electroweak Model | Yukawa sector |
 |---|---:|---:|
-| Gauge connections | $W^1,W^2,W^3,B$ (four) | none |
+| Gauge connections | $W_{1},W_{2},W_{3},B$ (four) | none |
 | Fermion species | twelve, colour multiplicity three on quarks | twelve, colour multiplicity three on quarks |
 | Scalar doublet | one complex doublet | one complex doublet |
 | Gauge couplings | $g$, $g_{\mathrm Y}$ | absent |
@@ -112,7 +112,7 @@ The Yukawa Sector of the Electroweak Model: Fermions, One Doublet and No Gauge F
 ## Checks
 
 1. Kept fields: twelve fermion species with colour multiplicity three on quarks, one complex scalar doublet, three Yukawa matrices; all with ordinary derivatives.
-2. Deleted fields: four electroweak gauge connections $W^1,W^2,W^3,B$, their field strengths and all gauge vertices; no colour connection and no gluon.
+2. Deleted fields: four electroweak gauge connections $W_{1},W_{2},W_{3},B$, their field strengths and all gauge vertices; no colour connection and no gluon.
 3. Scalar: global $\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$ breaking gives $v$, one physical scalar $h$ and three massless Goldstones; no $W$ or $Z$ mass.
 4. Parameters: $v$, $m_h$ and nine fermion masses, total $11$; no $g$, no $g_{\mathrm Y}$, no $\theta_W$, no CKM angles and no CP phase.
 5. Flavour: the nine masses remain; the CKM matrix is removable because the charged current is absent; the three neutrinos remain massless.

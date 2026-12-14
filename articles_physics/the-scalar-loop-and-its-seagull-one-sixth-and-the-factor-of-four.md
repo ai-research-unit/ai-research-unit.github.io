@@ -5,7 +5,7 @@
 
 ## Introduction
 
-**The claim.** One complex scalar in a representation $R$ contributes $-\frac13T_R$ to the coefficient, and one real scalar $-\frac16T_R$. The integrals give $\frac13$ and not something else because the numerator $(2k+q)^{\mu}(2k+q)^{\nu}$ produces a $\frac1d\ell^{2}g^{\mu\nu}$ with coefficient $4$ — no Dirac trace, no $g^{\mu\nu}k^{2}$ subtraction — and the projection's $(d-1)$ cancels against the same $(d-1)$ as in the fermion loop. The scalar therefore screens a quarter as much as a Dirac fermion at equal index, and the factor $\frac14$ is the whole of the difference between the two loops.
+**The claim.** One complex scalar in a representation $R$ contributes $-\frac13T_R$ to the coefficient, and one real scalar $-\frac16T_R$. The integrals give $\frac13$ and not something else because the numerator $(2k+q)_{\mu}(2k+q)_{\nu}$ produces a $\frac1d\ell^{2}(g^{-1})_{\mu\nu}$ with coefficient $4$ — no Dirac trace, no $(g^{-1})_{\mu\nu}k^{2}$ subtraction — and the projection's $(d-1)$ cancels against the same $(d-1)$ as in the fermion loop. The scalar therefore screens a quarter as much as a Dirac fermion at equal index, and the factor $\frac14$ is the whole of the difference between the two loops.
 
 **Why the article exists.** $\frac16$ is the smallest of the three coefficients and the one most often got wrong, because the scalar's two diagrams — the loop and the seagull — look like one diagram and a correction. They are not: the seagull is required by gauge invariance, it vanishes as a scaleless integral in dimensional regularisation, and it is what makes the loop's longitudinal piece cancel in a cutoff. A reader who computes only the loop in a cutoff obtains a gauge-dependent answer and concludes that the coefficient depends on the gauge. [The matter article](the-fermion-and-scalar-loops-weyl-dirac-majorana-and-the-count-of-states.html) states $\frac16$ and the three failure signatures; this article produces it.
 
@@ -13,13 +13,13 @@
 
 ## The Two Diagrams
 
-**The rules.** For a complex scalar with $D_{\mu}=\partial_{\mu}-igA_{\mu}^{a}t^{a}$: the three-point vertex is $ig(2k+q)^{\mu}t^{a}$, the four-point (seagull) vertex is $2ig^{2}g^{\mu\nu}t^{a}t^{b}$, the propagator is $i/k^{2}$, and a closed scalar loop carries no minus sign. The index trace is $\operatorname{tr}(t^{a}t^{b})=T_R\delta^{ab}$.
+**The rules.** For a complex scalar with $D_{\mu}=\partial_{\mu}-igA_{\mu,a}t_{a}$: the three-point vertex is $ig(2k+q)_{\mu}t_{a}$, the four-point (seagull) vertex is $2ig^{2}(g^{-1})_{\mu\nu}t_{a}t_{b}$, the propagator is $i/k^{2}$, and a closed scalar loop carries no minus sign. The index trace is $\operatorname{tr}(t_{a}t_{b})=T_R\delta_{ab}$.
 
 **The amplitude, both diagrams.**
 
 $$
-i\Pi^{\mu\nu}_{ab}(q)=\underbrace{\int\frac{d^{d}k}{(2\pi)^{d}}\frac{\left[ig(2k+q)^{\mu}t^{a}\right]\left[ig(2k+q)^{\nu}t^{b}\right]}{k^{2}(k+q)^{2}}}_{\text{loop}}
-+\underbrace{\int\frac{d^{d}k}{(2\pi)^{d}}\frac{2ig^{2}g^{\mu\nu}\,T_R\delta^{ab}}{k^{2}}}_{\text{seagull}} .
+i\Pi_{\mu\nu,ab}(q)=\underbrace{\int\frac{d^{d}k}{(2\pi)^{d}}\frac{\left[ig(2k+q)_{\mu}t_{a}\right]\left[ig(2k+q)_{\nu}t_{b}\right]}{k^{2}(k+q)^{2}}}_{\text{loop}}
++\underbrace{\int\frac{d^{d}k}{(2\pi)^{d}}\frac{2ig^{2}(g^{-1})_{\mu\nu}\,T_R\delta_{ab}}{k^{2}}}_{\text{seagull}} .
 $$
 
 The loop's two vertices give $(ig)^{2}=-g^{2}$ and there is no loop minus to cancel it, so the loop enters with $-g^{2}T_R$ — the same prefactor as the fermion's, which is the reason the two coefficients differ only by the numerator.
@@ -28,25 +28,25 @@ The loop's two vertices give $(ig)^{2}=-g^{2}$ and there is no loop minus to can
 
 ## The Numerator
 
-**Expanding.** With $\ell=k+xq$, so that $(2k+q)^{\mu}=\left(2\ell+(1-2x)q\right)^{\mu}$,
+**Expanding.** With $\ell=k+xq$, so that $(2k+q)_{\mu}=\left(2\ell+(1-2x)q\right)_{\mu}$,
 
 $$
-(2k+q)^{\mu}(2k+q)^{\nu}\;\longrightarrow\;\frac{4}{d}\ell^{2}g^{\mu\nu}+(1-2x)^{2}q^{\mu}q^{\nu},
+(2k+q)_{\mu}(2k+q)_{\nu}\;\longrightarrow\;\frac{4}{d}\ell^{2}(g^{-1})_{\mu\nu}+(1-2x)^{2}q_{\mu}q_{\nu},
 $$
 
-where the cross terms vanish under the symmetric $\ell$-integral and the $q^{\mu}q^{\nu}$ coefficient is $(1-2x)^{2}$ — which vanishes at $x=\frac12$ and is the signature of the two-momentum vertex. Projecting with $P_{\mu\nu}$, the $q^{\mu}q^{\nu}$ term contributes nothing ($P_{\mu\nu}q^{\mu}q^{\nu}=0$) and the $\ell^{2}$ term contributes
+where the cross terms vanish under the symmetric $\ell$-integral and the $q_{\mu}q_{\nu}$ coefficient is $(1-2x)^{2}$ — which vanishes at $x=\frac12$ and is the signature of the two-momentum vertex. Projecting with $P_{\mu\nu}$, the $q_{\mu}q_{\nu}$ term contributes nothing ($P_{\mu\nu}q_{\mu}q_{\nu}=0$) and the $\ell^{2}$ term contributes
 
 $$
-P_{\mu\nu}\left[\frac{4}{d}\ell^{2}g^{\mu\nu}\right]=\frac{4}{d}\ell^{2}q^{2}(d-1)\;\longrightarrow\;-8x(1-x)q^{4}\,\frac{d-1}{d},
+P_{\mu\nu}\left[\frac{4}{d}\ell^{2}(g^{-1})_{\mu\nu}\right]=\frac{4}{d}\ell^{2}q^{2}(d-1)\;\longrightarrow\;-8x(1-x)q^{4}\,\frac{d-1}{d},
 $$
 
 the last step using $\ell^{2}\to-2\Delta=-2x(1-x)q^{2}$ at the pole.
 
-**Compare the fermion, term by term.** The fermion's numerator had the extra $-\ell^{2}g^{\mu\nu}$ from $-g^{\mu\nu}(k^{2}+k\cdot q)$ and the extra $+x(1-x)q^{2}g^{\mu\nu}$ from the same subtraction, and those two conspired to give the bracket $\frac{3d-4}{d}$. Here there is no subtraction: the bracket is $1$, the coefficient is $\frac{4}{d}$ rather than $\frac{2(3d-4)}{d}$, and at $d=4$ the ratio is $\frac{1}{3}$ to $\frac{4}{3}$.
+**Compare the fermion, term by term.** The fermion's numerator had the extra $-\ell^{2}(g^{-1})_{\mu\nu}$ from $-(g^{-1})_{\mu\nu}(k^{2}+k\cdot q)$ and the extra $+x(1-x)q^{2}(g^{-1})_{\mu\nu}$ from the same subtraction, and those two conspired to give the bracket $\frac{3d-4}{d}$. Here there is no subtraction: the bracket is $1$, the coefficient is $\frac{4}{d}$ rather than $\frac{2(3d-4)}{d}$, and at $d=4$ the ratio is $\frac{1}{3}$ to $\frac{4}{3}$.
 
 ## The Result
 
-**Dividing by the projection.** $P_{\mu\nu}i\Pi^{\mu\nu}=i\Pi(d-1)q^{4}$ again, so
+**Dividing by the projection.** $P_{\mu\nu}i\Pi_{\mu\nu}=i\Pi(d-1)q^{4}$ again, so
 
 $$
 \Pi(q^{2})\Big|_{\text{pole}}=-\frac{1}{(d-1)q^{4}}\cdot g^{2}T_R\int_{0}^{1}dx\left(-8x(1-x)q^{4}\frac{d-1}{d}\right)\frac{i}{16\pi^{2}}\frac{1}{\bar\epsilon}
@@ -77,7 +77,7 @@ $$
 
 ## Summary
 
-The scalar loop's transverse pole is $+\frac13T_R$ per complex scalar times $g^{2}/16\pi^{2}\bar\epsilon$ — a sixth per real component — and every ingredient is the fermion's except one: there is no Dirac trace and no $g^{\mu\nu}k^{2}$ subtraction, so the numerator's $\ell^{2}$ coefficient is $+4$ rather than $\frac{2-d}{d}$-weighted, and the bracket is $1$ rather than $\frac{3d-4}{d}$. The projection's $(d-1)$ cancels as before.
+The scalar loop's transverse pole is $+\frac13T_R$ per complex scalar times $g^{2}/16\pi^{2}\bar\epsilon$ — a sixth per real component — and every ingredient is the fermion's except one: there is no Dirac trace and no $(g^{-1})_{\mu\nu}k^{2}$ subtraction, so the numerator's $\ell^{2}$ coefficient is $+4$ rather than $\frac{2-d}{d}$-weighted, and the bracket is $1$ rather than $\frac{3d-4}{d}$. The projection's $(d-1)$ cancels as before.
 
 The seagull is the article's other content. It vanishes in dimensional regularisation, it is required by gauge invariance in every scheme, and it is the reason the two-diagram computation is the one to trust rather than the one-diagram approximation that a cutoff makes tempting.
 
@@ -86,8 +86,8 @@ The seagull is the article's other content. It vanishes in dimensional regularis
 | symbol | meaning |
 | --- | --- |
 | $T_Sn_s$ | $\sum_{\text{real scalars }i}T(R_i)$, the summed index over real components |
-| $(2k+q)^{\mu}$ | the scalar-gauge three-point vertex, $ig(2k+q)^{\mu}t^{a}$ |
-| $2ig^{2}g^{\mu\nu}t^{a}t^{b}$ | the seagull vertex |
+| $(2k+q)_{\mu}$ | the scalar-gauge three-point vertex, $ig(2k+q)_{\mu}t_{a}$ |
+| $2ig^{2}(g^{-1})_{\mu\nu}t_{a}t_{b}$ | the seagull vertex |
 | $\frac13$, $\frac16$ | the per-complex and per-real coefficients |
 
 ## Further Reading

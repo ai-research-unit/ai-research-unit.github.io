@@ -13,16 +13,16 @@ $(-\Box+\mu_{\Xi})\delta\Xi=0$ on sixteen components.
 ### 1. The connection equation does not move
 
 $$
-D_{\mu}F^{\mu\nu}=J^{\nu},\qquad J^{\nu}=J^{\nu}_{\text{fermion}}+ig_{4}[\Xi,D^{\nu}\Xi].
+D_{\mu}F_{\mu\nu}=J_{\nu},\qquad J_{\nu}=J_{\text{fermion},\nu}+ig_{4}[\Xi,D_{\nu}\Xi].
 $$
 
-No scalar mass enters $J^{\nu}$: the current comes from the kinetic row. A mass for the connection would need a
+No scalar mass enters $J_{\nu}$: the current comes from the kinetic row. A mass for the connection would need a
 vacuum expectation value, and the phase has none.
 
 ### 2. The scalar equation, and the one absent term
 
 $$
--D_{\mu}D^{\mu}\Xi+\frac{\partial V}{\partial\Xi^{\dagger}}+\bigl(\text{Yukawa bilinear}\bigr)=0,
+-D_{\mu}D_{\mu}\Xi+\frac{\partial V}{\partial\Xi^{\dagger}}+\bigl(\text{Yukawa bilinear}\bigr)=0,
 \qquad
 \frac{\partial V}{\partial\Xi^{\dagger}}=\mu_{\Xi}\Xi+\bigl(\text{quartic gradient}\bigr).
 $$
@@ -40,7 +40,7 @@ $\operatorname{tr}\Xi=0$ would be a different model with fifteen fields.
 ### 4. The fermion equation and the Gauss law
 
 $$
-i\mathbf{g}^{\mu}D_{\mu}\xi-\bigl(y\,\Xi_{0}+y'(\operatorname{tr}\Xi)\bigr)\xi=0
+i\mathbf{g}_{\mu}D_{\mu}\xi-\bigl(y\,\Xi_{0}+y'(\operatorname{tr}\Xi)\bigr)\xi=0
 $$
 
 keeps both Yukawa structures, so the fermion equation is the parent's; at $\Xi=0$ the mass term vanishes. The

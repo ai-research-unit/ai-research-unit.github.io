@@ -22,7 +22,7 @@ $$
 
 Five statements about it are used in the corpus, and each one is a different way of saying what the number is.
 
-**The trace is the sum of the eigenvalues.** In a triangular basis the diagonal carries the eigenvalues, so $\operatorname{tr}X=\sum_k\lambda_k$, counted with multiplicity, and $\operatorname{tr}(X^m)=\sum_k\lambda_k^m$.
+**The trace is the sum of the eigenvalues.** In a triangular basis the diagonal carries the eigenvalues, so $\operatorname{tr}X=\sum_k\lambda_k$, counted with multiplicity, and $\operatorname{tr}(X_{m})=\sum_k\lambda_k^m$.
 
 **The trace is the first elementary symmetric function.** It is the coefficient of $\lambda^{n-1}$ in the characteristic polynomial, with a sign, and together with the determinant it generates the conjugation-invariant polynomials at $n=2$. The article *The Elementary Symmetric Functions: $\operatorname{tr}$ and $\det$ in Dimension Two* proves that the invariant ring is the free polynomial ring $\mathbb{C}[\operatorname{tr},\det]$.
 
@@ -238,7 +238,7 @@ The four differ only in where the conjugation sits: in neither slot, in the firs
 
 **The kernel is a subspace.** The traceless part of $M_n$ is $\mathfrak{sl}_n$, of dimension $n^2-1$. For $\mathbb{B}$ it is $\{Q_t=0\}$, of complex dimension $3$ and real dimension $6$. So *traceless* removes one complex number and leaves six real ones.
 
-**The physics uses the word in this sense.** A **traceless** stress tensor has $T_{\imath}{}^{\imath}=0$, which is the classical statement of conformal invariance. A **symmetric traceless** quadrupole has $\mathcal{Q}_{ii}=0$, which removes the $l=0$ part and leaves the five components of $D^{(2)}$. A **transverse traceless** gravitational wave has both conditions, and those are the two polarisations. The **traceless generators** span $\mathfrak{sl}(2,\mathbb{C})$, the six-dimensional Lie algebra of the Lorentz group.
+**The physics uses the word in this sense.** A **traceless** stress tensor has $T_{\imath,\imath}=0$, which is the classical statement of conformal invariance. A **symmetric traceless** quadrupole has $\mathcal{Q}_{ii}=0$, which removes the $l=0$ part and leaves the five components of $D^{(2)}$. A **transverse traceless** gravitational wave has both conditions, and those are the two polarisations. The **traceless generators** span $\mathfrak{sl}(2,\mathbb{C})$, the six-dimensional Lie algebra of the Lorentz group.
 
 **The traceless part can carry everything interesting.** In linearized gravity the most obvious single-biquaternion packaging of $h_{{\imath}{\jmath}}$ collapses to $h\,e_t$, the trace. It is blind to the traceless part, which is nine of the ten components and carries the two gravitational-wave polarisations. The computation is *Linearized Gravity in Biquaternionic Form*.
 
@@ -310,22 +310,22 @@ and the **trace form** of the extension is $\mathfrak{Q}(x,y)=\operatorname{Tr}_
 
 ### The Tensor Contraction
 
-**The trace of a tensor is a matrix trace after raising an index.** For a rank-two tensor $T_{{\imath}{\jmath}}$ the contraction is $T_{\imath}{}^{\imath}=g^{{\imath}{\jmath}}T_{{\imath}{\jmath}}$. Define the endomorphism $T^{\imath}{}_{\jmath}=g^{{\imath}\rho}T_{\rho{\jmath}}$; then
+**The trace of a tensor is a matrix trace after raising an index.** For a rank-two tensor $T_{{\imath}{\jmath}}$ the contraction is $T_{\imath,\imath}=(g^{-1})_{\imath\jmath}T_{{\imath}{\jmath}}$. Define the endomorphism $T_{\imath,\jmath}=(g^{-1})_{\imath\rho}T_{\rho{\jmath}}$; then
 
 $$
-T_{\imath}{}^{\imath}=\operatorname{tr}(T^{\imath}{}_{\jmath}).
+T_{\imath,\imath}=\operatorname{tr}(T_{\imath,\jmath}).
 $$
 
-So the *trace of a tensor* is the matrix trace of the associated endomorphism, and the carrier is the tangent space at a point. This is the reading behind $T_{\imath}{}^{\imath}=0$ for a conformal theory, behind the trace-reversed perturbation $\bar h_{{\imath}{\jmath}}=h_{{\imath}{\jmath}}-\tfrac12h\,g_{{\imath}{\jmath}}$ of linearized gravity, and behind the traceless quadrupole.
+So the *trace of a tensor* is the matrix trace of the associated endomorphism, and the carrier is the tangent space at a point. This is the reading behind $T_{\imath,\imath}=0$ for a conformal theory, behind the trace-reversed perturbation $\bar h_{{\imath}{\jmath}}=h_{{\imath}{\jmath}}-\tfrac12h\,g_{{\imath}{\jmath}}$ of linearized gravity, and behind the traceless quadrupole.
 
 **The rule.** A tensor trace needs a metric to raise the index. A matrix trace does not. The two agree only after the metric has been used, and the metric is a chosen datum.
 
 ### The Symmetry Trace
 
-**The trace on a representative factor is representation-dependent.** For a Lie algebra element $X=X^aT^a$ in a representation $R$,
+**The trace on a representative factor is representation-dependent.** For a Lie algebra element $X=X_{a}T_{a}$ in a representation $R$,
 
 $$
-\operatorname{Tr}_R(T^aT^b)=T(R)\delta^{ab},
+\operatorname{Tr}_R(T_{a}T_{b})=T(R)\delta_{ab},
 $$
 
 with $T(R)$ the Dynkin index, equal to $\tfrac12$ for the fundamental of $\mathrm{SU}(2)$. The trace in the adjoint is the Killing form, up to normalization. So the value of $\operatorname{Tr}(F\wedge F)$ depends on the representation and on the normalization, and the topological charge is normalized by the index.
@@ -388,7 +388,7 @@ The corpus is consistent when the following nine rules are kept. Each rule is a 
 4. **The trace is not a norm.** $\operatorname{Tr}(\tilde Q)$ is complex; $\operatorname{tr}(X^2)$ is indefinite; only the Hermitian algebraic norm is positive, and only its square root is a topological norm.
 5. **The trace form is not the trace.** $\operatorname{tr}(XY)$ is bilinear, $\operatorname{tr}X$ is linear. The first can be indefinite and can have null vectors.
 6. **Traceless is not zero.** It is the kernel of a named trace, of codimension one.
-7. **A tensor trace needs a metric.** $T_{\imath}{}^{\imath}$ is the matrix trace of $T^{\imath}{}_{\jmath}$, and the index was raised with $g$.
+7. **A tensor trace needs a metric.** $T_{\imath,\imath}$ is the matrix trace of $T_{\imath,\jmath}$, and the index was raised with $g$.
 8. **In infinite dimension, the trace needs the trace class.** The identity of $B(\mathcal{H})$ is not trace class, and the sum over a basis must converge.
 9. **The factor cancels in a ratio and stays in a normalisation.** The Born weight is a ratio; the unit-weight condition is not.
 
@@ -420,7 +420,7 @@ Three results turn on the carrier. The conformal anomaly counts the dimension of
 | $\operatorname{Tr}\rho$ | the representation $V$ | $\chi_V(g)$ | $\dim V$ |
 | $\operatorname{Trd}$ | a splitting representation | $\operatorname{tr}(a\otimes1)$ | $n$ |
 | $\operatorname{Tr}_2$ | a tensor factor | partial trace | $\dim\mathcal{H}_2$ |
-| $T_{\imath}{}^{\imath}$ | the endomorphism $T^{\imath}{}_{\jmath}$ | $\operatorname{tr}(T^{\imath}{}_{\jmath})$ | $1$ |
+| $T_{\imath,\imath}$ | the endomorphism $T_{\imath,\jmath}$ | $\operatorname{tr}(T_{\imath,\jmath})$ | $1$ |
 | $2\,\mathrm{Sc}$ | one element of $\mathbb{B}$ | $2Q_t$ | $2$ |
 | $4\,\mathrm{Sc}$ | two factors $x\otimes y$ | $4x_ty_t$ | $4$ |
 | $2^n\,\mathrm{Sc}$ | the tensor power $\mathbb{B}^{\otimes n}$ | $2^n$ times the scalar part | $2^n$ |

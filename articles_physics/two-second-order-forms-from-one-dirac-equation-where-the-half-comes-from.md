@@ -22,7 +22,7 @@ $$
 \boxed{\;
 [D_\mu,D_\nu]=-ieF_{\mu\nu},
 \qquad
-\mathbf{D}^{2}=D^{2}+\frac{e}{2}S^{\mu\nu}F_{\mu\nu},
+\mathbf{D}^{2}=D^{2}+\frac{e}{2}S_{\mu\nu}F_{\mu\nu},
 \qquad
 \frac{g-1}{2}=\frac12
 \;}
@@ -52,9 +52,9 @@ $$
 **The identity.** The square of the slashed covariant derivative is
 
 $$
-\mathbf{D}^{2}=D^{2}+\frac{e}{2}S^{\mu\nu}F_{\mu\nu},
+\mathbf{D}^{2}=D^{2}+\frac{e}{2}S_{\mu\nu}F_{\mu\nu},
 \qquad
-S^{\mu\nu}=\tfrac{i}{2}\bigl[iL_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}},\,iL_{e_{\nu}}R_{\vec e_{\mathrm{spt}(\nu)}}\bigr].
+S_{\mu\nu}=\tfrac{i}{2}\bigl[iL_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}},\,iL_{e_{\nu}}R_{\vec e_{\mathrm{spt}(\nu)}}\bigr].
 $$
 
 The second term is the spin coupling, and its coefficient is $\tfrac12$ relative to the orbital coupling in $D^{2}$.
@@ -63,14 +63,14 @@ The second term is the spin coupling, and its coefficient is $\tfrac12$ relative
 $[D_\mu,D_\nu]=-ieF_{\mu\nu}$, which is the statement that the covariant derivatives do not commute. The spin term is
 the commutator, and the commutator is the field strength. There is no other source for it.
 
-**The half.** The $\tfrac12$ in front of $S^{\mu\nu}F_{\mu\nu}$ is not put in by hand. It comes from the
+**The half.** The $\tfrac12$ in front of $S_{\mu\nu}F_{\mu\nu}$ is not put in by hand. It comes from the
 antisymmetrisation of $iL_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}\,iL_{e_{\nu}}R_{\vec e_{\mathrm{spt}(\nu)}}$, which is the only Lorentz-invariant way to pair the indices. The
 coefficient of the spin coupling is therefore fixed once the Dirac equation is fixed.
 
 **Why the square is not the same equation twice.** The product
 $(\mathbf{D}+m)(\mathbf{D}-m)$ vanishes if either factor does, and the two factors are the particle and antiparticle
 branches. In a free theory the two branches have the same dispersion relation, $p^{2}=m^{2}$, and the square is
-degenerate. The field strength lifts the degeneracy: the commutator term adds $+eS^{\mu\nu}F_{\mu\nu}/2$ to one
+degenerate. The field strength lifts the degeneracy: the commutator term adds $+eS_{\mu\nu}F_{\mu\nu}/2$ to one
 branch and the same term with the opposite sign to the other, because the charge enters the covariant derivative with
 opposite sign. The two forms in the next section are that statement written in two-component language.
 
@@ -227,7 +227,7 @@ thing this article adds is that ratio and that exclusion.
 |---|---|
 | $D_\mu$ | the covariant derivative, $\partial_\mu+ieA_\mu$ |
 | $F_{\mu\nu}$ | the field strength |
-| $S^{\mu\nu}$ | the spin basis operator, $\tfrac{i}{2}\bigl[iL_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}},iL_{e_{\nu}}R_{\vec e_{\mathrm{spt}(\nu)}}\bigr]$ |
+| $S_{\mu\nu}$ | the spin basis operator, $\tfrac{i}{2}\bigl[iL_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}},iL_{e_{\nu}}R_{\vec e_{\mathrm{spt}(\nu)}}\bigr]$ |
 | $g$ | the gyromagnetic ratio, $2$ at the tree level |
 | $1.473\times10^{-33}$ | the hydrogen $2P$ fine-structure splitting |
 

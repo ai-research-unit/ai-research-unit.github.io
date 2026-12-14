@@ -38,7 +38,7 @@ so the equation of state is a function of the labels alone — and a fluid whose
 ### 2. The gradient stress the tower adds
 
 $$
-\frac{1}{\Lambda^2}\operatorname{tr}\bigl(D_{\imath}D_{\jmath}\Xi\bigr)^{\dagger}\bigl(D^{\imath}D^{\jmath}\Xi\bigr)\quad\longrightarrow\quad \sigma_{\imath\jmath}=\frac{\kappa}{\Lambda^2}\Bigl(\partial_{\imath}\partial_{\jmath}\rho-\delta_{\imath\jmath}\,\partial^2\rho\Bigr),
+\frac{1}{\Lambda^2}\operatorname{tr}\bigl(D_{\imath}D_{\jmath}\Xi\bigr)^{\dagger}\bigl(D_{\imath}D_{\jmath}\Xi\bigr)\quad\longrightarrow\quad \sigma_{\imath\jmath}=\frac{\kappa}{\Lambda^2}\Bigl(\partial_{\imath}\partial_{\jmath}\rho-\delta_{\imath\jmath}\,\partial^2\rho\Bigr),
 $$
 
 which is the Korteweg form: a traceless-in-the-fluid-frame stress built from two gradients of the density, with a coefficient of dimension minus two — the stress a liquid carries at an interface, where the density varies rapidly, and the reason a liquid has a surface tension at all.

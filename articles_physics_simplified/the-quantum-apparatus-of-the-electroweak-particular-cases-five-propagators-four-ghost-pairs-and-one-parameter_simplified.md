@@ -5,7 +5,7 @@
 
 **Claim.** Every worked electroweak article in this category uses one borrowed apparatus — five propagator types, four ghost pairs, and the single $R_\xi$ parameter $\zeta$ — with the Goldstone equivalence theorem as the physical statement, and the inventory is a count of the parent article's construction, not a second construction.
 
-**Symbols:** $\Pi\equiv-\sum_{\imath} p_{\imath} p_{\imath}$ the positive momentum invariant ($M^2$ on shell); $P_{\imath\jmath}=\delta_{\imath\jmath}+p_{\imath} p_{\jmath}/\Pi$ the transverse projector and $L_{\imath\jmath}=-p_{\imath} p_{\jmath}/\Pi$ the longitudinal one; $\zeta$ the gauge parameter; $\xi_a$ ($a=1,2$) and $\xi_0$ the charged and neutral Goldstones; $c_\pm,c^Z,c^A$ the ghost pairs; $M_W,M_Z,M_H$ the masses. Scope: the theory below $M_{\mathrm{VR}}$ in the basis $(W_1,W_2,W_3,B)$ rotated to $(W^\pm,Z,A)$, with the doublet's three Goldstones and the Higgs. The fermion propagators belong to the matter sector and are not part of this gauge-and-scalar count.
+**Symbols:** $\Pi\equiv-\sum_{\imath} p_{\imath} p_{\imath}$ the positive momentum invariant ($M^2$ on shell); $P_{\imath\jmath}=\delta_{\imath\jmath}+p_{\imath} p_{\jmath}/\Pi$ the transverse projector and $L_{\imath\jmath}=-p_{\imath} p_{\jmath}/\Pi$ the longitudinal one; $\zeta$ the gauge parameter; $\xi_a$ ($a=1,2$) and $\xi_0$ the charged and neutral Goldstones; $c_\pm,c^Z,c_{A}$ the ghost pairs; $M_W,M_Z,M_H$ the masses. Scope: the theory below $M_{\mathrm{VR}}$ in the basis $(W_1,W_2,W_3,B)$ rotated to $(W^\pm,Z,A)$, with the doublet's three Goldstones and the Higgs. The fermion propagators belong to the matter sector and are not part of this gauge-and-scalar count.
 
 ## The Load-Bearing Ideas
 
@@ -31,9 +31,9 @@ The photon is the $M=0$ case of the same formula: its longitudinal term is $\zet
 
 ### 2. Four functionals, four ghost pairs, and the one electroweak addition
 
-The ghost sector is the Faddeev–Popov determinant of four functionals: $G_a=\partial\!\cdot\!W_a-\zeta M_W\xi_a$ for $a=1,2$, $G^Z=\partial\!\cdot\!Z-\zeta M_Z\xi_0$, and $G^A=\partial\!\cdot\!A$ — four functionals, hence four parameters if weighted independently, or one if a common $\zeta$ is used.
+The ghost sector is the Faddeev–Popov determinant of four functionals: $G_a=\partial\!\cdot\!W_a-\zeta M_W\xi_a$ for $a=1,2$, $G^Z=\partial\!\cdot\!Z-\zeta M_Z\xi_0$, and $G_{A}=\partial\!\cdot\!A$ — four functionals, hence four parameters if weighted independently, or one if a common $\zeta$ is used.
 
-The $-\zeta M\xi$ insertion is the one addition the electroweak theory makes to the Yang–Mills functional. The ghosts are four pairs, $c_\pm$ with multiplicity two, $c^Z$ with multiplicity one, $c^A$ with multiplicity one, and their masses follow the Goldstones: $\zeta M_W^2$ for the charged pair, $\zeta M_Z^2$ for the neutral, and $0$ for the photon's ghost — that zero being the statement that $\mathrm{U}(1)_{\mathrm{em}}$ is unbroken.
+The $-\zeta M\xi$ insertion is the one addition the electroweak theory makes to the Yang–Mills functional. The ghosts are four pairs, $c_\pm$ with multiplicity two, $c^Z$ with multiplicity one, $c_{A}$ with multiplicity one, and their masses follow the Goldstones: $\zeta M_W^2$ for the charged pair, $\zeta M_Z^2$ for the neutral, and $0$ for the photon's ghost — that zero being the statement that $\mathrm{U}(1)_{\mathrm{em}}$ is unbroken.
 
 The relative minus of a closed ghost loop is the measure's, not the propagator's; ghost number is $+1$ for $c$ and $-1$ for $\bar{c}$, and the ghost fields live in the Grassmann envelope $\mathbb{B}\otimes\Lambda$, not in $\mathbb{B}$ itself.
 

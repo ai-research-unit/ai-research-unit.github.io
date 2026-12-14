@@ -183,7 +183,7 @@ with $2\pi\nu_{\Phi}=\sqrt{4\pi^{2}\nu_{\Phi}^2}$ chosen so that $\operatorname{
 
 ### The radiation condition
 
-The condition that selects the outgoing solution is the source's Proposition 7.3, attributed to Kravchenko–Castillo. If $f\in H^1_{\mathrm{loc}}(G^{c})$ lies in $\ker(D_3+2\pi\nu_{\Phi})(G^{c})$ and satisfies the radiation condition
+The condition that selects the outgoing solution is the source's Proposition 7.3, attributed to Kravchenko–Castillo. If $f\in H^1_{\mathrm{loc}}(G_{c})$ lies in $\ker(D_3+2\pi\nu_{\Phi})(G_{c})$ and satisfies the radiation condition
 
 $$
 \Bigl(2\pi\nu_{\Phi}-\frac{r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z}{\lvert r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z\rvert^{2}}+i2\pi\nu_{\Phi}\vec u_x\Bigr)f(\vec r) = o(r^{-1}) \qquad (r\to\infty),

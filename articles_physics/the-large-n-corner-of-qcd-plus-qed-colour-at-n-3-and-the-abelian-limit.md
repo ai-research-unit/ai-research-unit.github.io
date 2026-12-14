@@ -13,7 +13,7 @@
 
 ## The $\mathrm{SU}(N)$ Generalisation
 
-**Gauge group.** Replace $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{\mathrm{em}}$ by $\mathrm{SU}(N)_c\times\mathrm{U}(1)_{\mathrm{em}}$. The gluon field $G^a_\mu$ now has $N^2-1$ components in the adjoint; the quarks are in the fundamental $N$; the leptons are colour singlets. The gauge coupling $g_s$ and the electric coupling $e$ are independent. The field strengths and vertices have the same form with structure constants $f^{abc}$ of $\mathrm{SU}(N)$ and generators $T^a$ normalised to $\operatorname{tr}(T^aT^b)=\tfrac12\delta^{ab}$.
+**Gauge group.** Replace $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{\mathrm{em}}$ by $\mathrm{SU}(N)_c\times\mathrm{U}(1)_{\mathrm{em}}$. The gluon field $G_{a,\mu}$ now has $N^2-1$ components in the adjoint; the quarks are in the fundamental $N$; the leptons are colour singlets. The gauge coupling $g_s$ and the electric coupling $e$ are independent. The field strengths and vertices have the same form with structure constants $f_{abc}$ of $\mathrm{SU}(N)$ and generators $T_{a}$ normalised to $\operatorname{tr}(T_{a}T_{b})=\tfrac12\delta_{ab}$.
 
 **Colour factors.** The Casimirs are
 $$
@@ -57,13 +57,13 @@ The leading large-$N$ term is $-\tfrac{11}{3}\lambda^2/(8\pi^2)$; the planar lim
 
 ## The Abelian Limit $N=1$
 
-**What happens.** Formally set $N=1$: $\mathrm{SU}(1)$ is the trivial group, $N^2-1=0$ gluons, $C_A=0$, $C_F=0$, $f^{abc}=0$. The non-abelian gluon field and all its self-interactions disappear; the quarks are colour singlets (the fundamental of $\mathrm{SU}(1)$ is one-dimensional); the gauge group is $\mathrm{U}(1)_{\mathrm{em}}$ alone. This is the QED case of [The Quantum Electrodynamics Case](the-quantum-electrodynamics-case-the-photon-quarks-and-charged-leptons-without-gluons.html) with one photon and nine charged species, no gluon, no theta term, and
+**What happens.** Formally set $N=1$: $\mathrm{SU}(1)$ is the trivial group, $N^2-1=0$ gluons, $C_A=0$, $C_F=0$, $f_{abc}=0$. The non-abelian gluon field and all its self-interactions disappear; the quarks are colour singlets (the fundamental of $\mathrm{SU}(1)$ is one-dimensional); the gauge group is $\mathrm{U}(1)_{\mathrm{em}}$ alone. This is the QED case of [The Quantum Electrodynamics Case](the-quantum-electrodynamics-case-the-photon-quarks-and-charged-leptons-without-gluons.html) with one photon and nine charged species, no gluon, no theta term, and
 $$
 b_{\mathrm{em}}(1)=\frac43\left(\frac53+3\right)=\frac{56}{9},\qquad b_0\text{ absent}.
 $$
 The colour–Coulomb potential vanishes (no colour force), confinement is absent, and the quarks are free fractional-charge particles in the abelian theory.
 
-**The Abelian limit of the gluon sector.** Taking $N\to1$ is formal: the non-abelian couplings $g_sf^{abc}$ vanish, so the gluon self-interaction and the quark–gluon vertex disappear together; the gluon fields decouple. The colour multiplicity $N$ in the photon loops goes to $1$, which is why $b_{\mathrm{em}}$ changes from $\tfrac{32}{3}$ to $\tfrac{56}{9}$. There is no continuous path from $N=3$ to $N=1$ within integer $N$; the comparison is a formal extrapolation of the $N$-dependent formulas, useful for bookkeeping the colour factors.
+**The Abelian limit of the gluon sector.** Taking $N\to1$ is formal: the non-abelian couplings $g_sf_{abc}$ vanish, so the gluon self-interaction and the quark–gluon vertex disappear together; the gluon fields decouple. The colour multiplicity $N$ in the photon loops goes to $1$, which is why $b_{\mathrm{em}}$ changes from $\tfrac{32}{3}$ to $\tfrac{56}{9}$. There is no continuous path from $N=3$ to $N=1$ within integer $N$; the comparison is a formal extrapolation of the $N$-dependent formulas, useful for bookkeeping the colour factors.
 
 ## The $N$ Table
 

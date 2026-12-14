@@ -14,12 +14,12 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 $$
 \boxed{\;
 \mathcal L_{\mathrm{free}}
-=-\frac14F_{\mu\nu}F^{\mu\nu}
--\frac12W^+_{\mu\nu}W^{-\mu\nu}
--\frac14Z_{\mu\nu}Z^{\mu\nu}
-+M_W^2W^+_\mu W^{-\mu}
-+\frac12M_Z^2Z_\mu Z^\mu
-+\frac12\partial_\mu h\,\partial^\mu h-\frac12m_h^2h^2 .\;}
+=-\frac14F_{\mu\nu}F_{\mu\nu}
+-\frac12W^+_{\mu\nu}W_{-,\mu\nu}
+-\frac14Z_{\mu\nu}Z_{\mu\nu}
++M_W^2W^+_\mu W_{-,\mu}
++\frac12M_Z^2Z_\mu Z_{\mu}
++\frac12\partial_\mu h\,\partial_{\mu} h-\frac12m_h^2h^2 .\;}
 $$
 
 There are no gauge couplings, no gauge vertices, no scalar potential and no ghosts. The two vector masses $M_W,M_Z$ are independent because the symmetry relations are vertices that have been deleted.
@@ -28,17 +28,17 @@ There are no gauge couplings, no gauge vertices, no scalar potential and no ghos
 
 | Field | Type | Mass | Equation |
 |---|---|---|---|
-| $A_\mu$ | Maxwell | $0$ | $\partial_\mu F^{\mu\nu}=0$ |
-| $W^\pm_\mu$ | Proca | $M_W$ | $\partial_\mu W^{\pm\mu\nu}+M_W^2W^{\pm\nu}=0$ |
-| $Z_\mu$ | Proca | $M_Z$ | $\partial_\mu Z^{\mu\nu}+M_Z^2Z^\nu=0$ |
+| $A_\mu$ | Maxwell | $0$ | $\partial_\mu F_{\mu\nu}=0$ |
+| $W^\pm_\mu$ | Proca | $M_W$ | $\partial_\mu W_{\pm,\mu\nu}+M_W^2W_{\pm,\nu}=0$ |
+| $Z_\mu$ | Proca | $M_Z$ | $\partial_\mu Z_{\mu\nu}+M_Z^2Z_{\nu}=0$ |
 | $h$ | Klein–Gordon | $m_h$ | $(\Box+m_h^2)h=0$ |
 
-The photon has two transverse polarisations and a residual free gauge redundancy $A_\mu\to A_\mu+\partial_\mu\chi$ with no ghost needed for the free field. Each Proca field has three polarisations, with the constraint $\partial_\mu W^\mu=0$ (and likewise for $Z$) following from the divergence of the Proca equation; the longitudinal mode propagates with the numerator $q_\mu q_\nu/M^2$ but in the free theory there is no interaction to grow an amplitude. The scalar has one real degree of freedom.
+The photon has two transverse polarisations and a residual free gauge redundancy $A_\mu\to A_\mu+\partial_\mu\chi$ with no ghost needed for the free field. Each Proca field has three polarisations, with the constraint $\partial_\mu W_{\mu}=0$ (and likewise for $Z$) following from the divergence of the Proca equation; the longitudinal mode propagates with the numerator $q_\mu q_\nu/M^2$ but in the free theory there is no interaction to grow an amplitude. The scalar has one real degree of freedom.
 
 The free propagators are
 
 $$
-D^{AA}_{\mu\nu}(q)=\frac{-i}{q^2+i\varepsilon}\left(g_{\mu\nu}-\frac{q_\mu q_\nu}{q^2}\right),
+D_{AA,\mu\nu}(q)=\frac{-i}{q^2+i\varepsilon}\left(g_{\mu\nu}-\frac{q_\mu q_\nu}{q^2}\right),
 \qquad
 D^{WW}_{\mu\nu}(q)=\frac{-i}{q^2-M_W^2+i\varepsilon}\left(g_{\mu\nu}-\frac{q_\mu q_\nu}{M_W^2}\right),
 $$
@@ -68,31 +68,31 @@ The free layer is the quadratic part of the bosonic electroweak density after al
 
 $$
 \mathcal L_{\mathrm{free}}
-=-\frac14F_{\mu\nu}F^{\mu\nu}
--\frac12W^+_{\mu\nu}W^{-\mu\nu}
--\frac14Z_{\mu\nu}Z^{\mu\nu}
-+M_W^2W^+_\mu W^{-\mu}
-+\frac12M_Z^2Z_\mu Z^\mu
-+\frac12\partial_\mu h\,\partial^\mu h-\frac12m_h^2h^2.
+=-\frac14F_{\mu\nu}F_{\mu\nu}
+-\frac12W^+_{\mu\nu}W_{-,\mu\nu}
+-\frac14Z_{\mu\nu}Z_{\mu\nu}
++M_W^2W^+_\mu W_{-,\mu}
++\frac12M_Z^2Z_\mu Z_{\mu}
++\frac12\partial_\mu h\,\partial_{\mu} h-\frac12m_h^2h^2.
 $$
 
 The equations of motion are:
 
 | Field | Equation | Constraint |
 |---|---|---|
-| $A_\mu$ | $\partial_\mu F^{\mu\nu}=0$ | gauge redundancy $A_\mu\to A_\mu+\partial_\mu\chi$ |
-| $W^\pm_\mu$ | $\partial_\mu W^{\pm\mu\nu}+M_W^2W^{\pm\nu}=0$ | $\partial_\mu W^{\pm\mu}=0$ |
-| $Z_\mu$ | $\partial_\mu Z^{\mu\nu}+M_Z^2Z^\nu=0$ | $\partial_\mu Z^\mu=0$ |
+| $A_\mu$ | $\partial_\mu F_{\mu\nu}=0$ | gauge redundancy $A_\mu\to A_\mu+\partial_\mu\chi$ |
+| $W^\pm_\mu$ | $\partial_\mu W_{\pm,\mu\nu}+M_W^2W_{\pm,\nu}=0$ | $\partial_\mu W_{\pm,\mu}=0$ |
+| $Z_\mu$ | $\partial_\mu Z_{\mu\nu}+M_Z^2Z_{\nu}=0$ | $\partial_\mu Z_{\mu}=0$ |
 | $h$ | $(\Box+m_h^2)h=0$ | none |
 
-The Proca constraint follows by taking the divergence of the Proca equation: $\partial_\nu\partial_\mu W^{\mu\nu}=0$ identically because $W^{\mu\nu}$ is antisymmetric, so $M_W^2\partial_\nu W^\nu=0$. The constraint removes the would-be scalar mode and leaves three polarisations. The photon has the Maxwell gauge redundancy; in the free theory one may fix the gauge without ghosts, because the abelian ghost decouples. The scalar is a single real Klein–Gordon field with one degree of freedom.
+The Proca constraint follows by taking the divergence of the Proca equation: $\partial_\nu\partial_\mu W_{\mu\nu}=0$ identically because $W_{\mu\nu}$ is antisymmetric, so $M_W^2\partial_\nu W_{\nu}=0$. The constraint removes the would-be scalar mode and leaves three polarisations. The photon has the Maxwell gauge redundancy; in the free theory one may fix the gauge without ghosts, because the abelian ghost decouples. The scalar is a single real Klein–Gordon field with one degree of freedom.
 
 ## The Propagators and the Physical Spectrum
 
 In momentum space the free propagators are
 
 $$
-D^{AA}_{\mu\nu}(q)=-\frac{i}{q^2+i\varepsilon}
+D_{AA,\mu\nu}(q)=-\frac{i}{q^2+i\varepsilon}
 \left(g_{\mu\nu}-\frac{q_\mu q_\nu}{q^2}\right),
 \qquad
 D^{WW}_{\mu\nu}(q)=-\frac{i}{q^2-M_W^2+i\varepsilon}
@@ -130,7 +130,7 @@ First, the four vector fields consist of a massless photon and massive $W^\pm$ a
 
 ## Canonical Quantisation and Counting
 
-The free layer can be quantised mode by mode. The photon field has the standard mode expansion with two transverse creation operators per momentum and a residual gauge redundancy that is removed by a gauge choice; the Proca field has three independent creation operators per momentum, with the constraint $\partial_\mu W^\mu=0$ eliminating the fourth component, and the real scalar has one creation operator per momentum. The Hamiltonian is a sum of free harmonic oscillators with frequencies $\omega_A(|\mathbf p|)=|\mathbf p|$, $\omega_W(|\mathbf p|)=\sqrt{\mathbf p^2+M_W^2}$, $\omega_Z(|\mathbf p|)=\sqrt{\mathbf p^2+M_Z^2}$ and $\omega_h(|\mathbf p|)=\sqrt{\mathbf p^2+m_h^2}$. The total number of physical polarisations is therefore $2+3+3+3+1=12$, matching the broken-phase count of the interacting bosonic electroweak model, and there are no ghosts or negative-norm states in the physical Hilbert space. The free theory has no interactions, so its S-matrix is the identity on the free Fock space; the only nonzero amplitudes are free propagation and the free two-point functions. The masses $M_W,M_Z,m_h$ are independent parameters because the relations $M_W=gv/2$ and $M_Z=\sqrt{g^2+g_{\mathrm Y}^2}v/2$ involve the gauge couplings and the vacuum expectation value, which are absent in the free layer. The photon mass is protected to be zero by the residual abelian gauge redundancy. There are no Goldstones, no ghosts in the physical spectrum, no spin-half fields and no colour fields; the layer is the direct sum of Maxwell, Proca and Klein–Gordon theories and is the zero-coupling boundary used throughout the approximation articles.
+The free layer can be quantised mode by mode. The photon field has the standard mode expansion with two transverse creation operators per momentum and a residual gauge redundancy that is removed by a gauge choice; the Proca field has three independent creation operators per momentum, with the constraint $\partial_\mu W_{\mu}=0$ eliminating the fourth component, and the real scalar has one creation operator per momentum. The Hamiltonian is a sum of free harmonic oscillators with frequencies $\omega_A(|\mathbf p|)=|\mathbf p|$, $\omega_W(|\mathbf p|)=\sqrt{\mathbf p^2+M_W^2}$, $\omega_Z(|\mathbf p|)=\sqrt{\mathbf p^2+M_Z^2}$ and $\omega_h(|\mathbf p|)=\sqrt{\mathbf p^2+m_h^2}$. The total number of physical polarisations is therefore $2+3+3+3+1=12$, matching the broken-phase count of the interacting bosonic electroweak model, and there are no ghosts or negative-norm states in the physical Hilbert space. The free theory has no interactions, so its S-matrix is the identity on the free Fock space; the only nonzero amplitudes are free propagation and the free two-point functions. The masses $M_W,M_Z,m_h$ are independent parameters because the relations $M_W=gv/2$ and $M_Z=\sqrt{g^2+g_{\mathrm Y}^2}v/2$ involve the gauge couplings and the vacuum expectation value, which are absent in the free layer. The photon mass is protected to be zero by the residual abelian gauge redundancy. There are no Goldstones, no ghosts in the physical spectrum, no spin-half fields and no colour fields; the layer is the direct sum of Maxwell, Proca and Klein–Gordon theories and is the zero-coupling boundary used throughout the approximation articles.
 
 ## Standing
 

@@ -22,13 +22,13 @@ Every amplitude splits as
 $$
 \mathcal M=\mathcal M^{\mathrm{Lor/spin}}\times\mathcal C_{\mathrm{colour}}\times\mathcal Q_{\mathrm{charge}}.
 $$
-Colour rules: $\mathrm{Tr}(T^a)=0$, $\mathrm{Tr}(T^aT^b)=\tfrac12\delta^{ab}$, $f^{acd}f^{bcd}=3\delta^{ab}$, and an external quark line carries $(T^{a_1}T^{a_2}\cdots)_{ij}$. Charge rules: $Q_f=+\tfrac23,-\tfrac13$ for quarks and $Q_\alpha=-1$ for leptons, with colour factor $N_c$ for a closed quark loop and $1$ for a lepton loop. The key sums are
+Colour rules: $\mathrm{Tr}(T_{a})=0$, $\mathrm{Tr}(T_{a}T_{b})=\tfrac12\delta_{ab}$, $f_{acd}f_{bcd}=3\delta_{ab}$, and an external quark line carries $(T^{a_1}T^{a_2}\cdots)_{ij}$. Charge rules: $Q_f=+\tfrac23,-\tfrac13$ for quarks and $Q_\alpha=-1$ for leptons, with colour factor $N_c$ for a closed quark loop and $1$ for a lepton loop. The key sums are
 $$
 \sum_\psi N_cQ_\psi^2=3\left(3\cdot\frac49+3\cdot\frac19\right)+3=8,
 \qquad
-\frac1{N_c}\sum_{a,ij}T^a_{ij}(T^a_{ij})^*=C_F=\frac43.
+\frac1{N_c}\sum_{a,ij}T_{a,ij}(T_{a,ij})^*=C_F=\frac43.
 $$
-A quark loop with one photon and one gluon has $\mathrm{Tr}(T^a)\sum_fQ_f=0$.
+A quark loop with one photon and one gluon has $\mathrm{Tr}(T_{a})\sum_fQ_f=0$.
 
 ### 4. The cross-section formula
 $$
@@ -42,7 +42,7 @@ $\overline{|\mathcal M|^2}$ averages initial colour and spin and sums over final
 ### 5. Examples
 - $e^+e^-\to\mu^+\mu^-$: $\overline{|\mathcal M|^2}=e^4(1+\cos^2\theta)$, $d\sigma/d\Omega=(2\pi\alpha_u)^{2}(1+\cos^2\theta)/(4s)$, $\sigma=16\pi^3\alpha_u^2/(3s)$.
 - $e^+e^-\to q\bar q$: same photon diagram times $N_cQ_f^2=3Q_f^2$, giving the $R$-ratio.
-- $q\bar q\to g\gamma$: amplitude $\propto g_s eQ_fT^a_{ij}$, colour-averaged square carries $C_F=\tfrac43$ and $Q_f^2$.
+- $q\bar q\to g\gamma$: amplitude $\propto g_s eQ_fT_{a,ij}$, colour-averaged square carries $C_F=\tfrac43$ and $Q_f^2$.
 
 No weak, scalar, neutrino or CKM element enters the chain.
 
@@ -51,7 +51,7 @@ No weak, scalar, neutrino or CKM element enters the chain.
 - The generating functional with sources produces Green functions; amputation and on-shell projection produce the S-matrix.
 - Closed quark loops carry colour traces and electric charge products; closed lepton loops carry only charge products.
 - External colour averaging divides by $N_c$ or $N_c^2-1$, and final colour sums multiply by the representation dimension.
-- Colour algebra uses $T^aT^a=C_F$, $f^{acd}f^{bcd}=C_A$, and the Jacobi identity; $C_F=4/3$, $C_A=3$.
+- Colour algebra uses $T_{a}T_{a}=C_F$, $f_{acd}f_{bcd}=C_A$, and the Jacobi identity; $C_F=4/3$, $C_A=3$.
 - The cross section follows from the spin- and colour-summed squared amplitude and relativistic phase space, reducing to QCD or QED in the appropriate limit.
 
 ### Why this article is longer than a bare definition
@@ -71,7 +71,7 @@ The full article follows the chain from path integral to connected functions to 
 **Place in the category.** The chain starts from The Promotion and produces The Feynman Rules and The Tree Amplitudes. The regulator and identities are in The Regulator and Subtraction. The parent limits are obtained by setting the other coupling to zero, and the boundary statements above identify which fields and parameters are deleted.
 
 ## Five-Sentence Summary
-The generating functional of QCD+QED has sources for the nine gauge fields, nine charged fermion species and colour ghosts only. LSZ reduction converts its correlators into amplitudes with transverse gauge bosons and on-shell fermions, with ghosts confined to loops. Colour traces from $T^a$ and $f^{abc}$ and electric factors from $Q_\psi$ and $e$ factorise out of every amplitude. The cross-section is the flux factor times the initial-averaged, final-summed squared amplitude times phase space. The key numbers are $\sum_\psi N_cQ_\psi^2=8$ and $C_F=\tfrac43$, with no weak or scalar contribution.
+The generating functional of QCD+QED has sources for the nine gauge fields, nine charged fermion species and colour ghosts only. LSZ reduction converts its correlators into amplitudes with transverse gauge bosons and on-shell fermions, with ghosts confined to loops. Colour traces from $T_{a}$ and $f_{abc}$ and electric factors from $Q_\psi$ and $e$ factorise out of every amplitude. The cross-section is the flux factor times the initial-averaged, final-summed squared amplitude times phase space. The key numbers are $\sum_\psi N_cQ_\psi^2=8$ and $C_F=\tfrac43$, with no weak or scalar contribution.
 
 ## The One-Sentence Version
 The action's generating functional yields amplitudes whose colour and charge traces factorise, and the cross-section is their averaged square integrated over phase space.

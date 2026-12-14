@@ -30,13 +30,13 @@ $$
 
 - The vector masses satisfy $M_W=gv/2$ and $M_Z=\sqrt{g^2+g_{\mathrm Y}^2}v/2$, so $\rho=M_W^2/(M_Z^2\cos^2\theta_W)=1$ at tree level.
 - The Higgs mass is $m_h=\sqrt{2\lambda}v$, with cubic and quartic self-couplings fixed by $v$ and $m_h$.
-- The photon combination is $A=c_WB+s_WW^3$ with $\tan\theta_W=g_{\mathrm Y}/g$ and electric charge $Q=T_3+Y$.
+- The photon combination is $A=c_WB+s_WW_{3}$ with $\tan\theta_W=g_{\mathrm Y}/g$ and electric charge $Q=T_3+Y$.
 - The Goldstone bosons are gauge-dependent and eaten; in $R_\xi$ gauge they have masses $\xi M_W$ and $\xi M_Z$ and cancel in physical amplitudes.
 - Fermions remain massless chiral fields with $45$ Weyl components; no $h\bar ff$ and no Goldstone–fermion coupling exists.
 
 ## Key Checks and Limits
 
-**Derivation snapshot.** Write the Higgs doublet in unitary gauge as $H=(0,(v+h)/\sqrt2)^T$ with $v=\sqrt{\mu^2/\lambda}$ and expand the scalar kinetic term around the vacuum. The three would-be Goldstones become the longitudinal polarisations of $W^\pm$ and $Z$; the radial fluctuation is the Higgs $h$ with $m_h^2=2\lambda v^2$. Diagonalise the neutral mass matrix: the massless photon is $A=c_WB+s_WW^3$, the massive $Z=-s_WB+c_WW^3$ has $M_Z=\sqrt{g^2+g_{\mathrm Y}^2}v/2$, and the charged $W^\pm$ have $M_W=gv/2$. The eight gluons remain massless because colour is unbroken; the photon remains massless because $\mathrm{U}(1)_{\mathrm{em}}$ is unbroken. All fermions remain massless because no Yukawa coupling connects the vacuum value to a fermion bilinear. Count degrees of freedom: nine massless vectors give $18$, three massive vectors give $9$, the Higgs gives $1$, and $45$ Weyl components give $90$; total $118$.
+**Derivation snapshot.** Write the Higgs doublet in unitary gauge as $H=(0,(v+h)/\sqrt2)^T$ with $v=\sqrt{\mu^2/\lambda}$ and expand the scalar kinetic term around the vacuum. The three would-be Goldstones become the longitudinal polarisations of $W^\pm$ and $Z$; the radial fluctuation is the Higgs $h$ with $m_h^2=2\lambda v^2$. Diagonalise the neutral mass matrix: the massless photon is $A=c_WB+s_WW_{3}$, the massive $Z=-s_WB+c_WW_{3}$ has $M_Z=\sqrt{g^2+g_{\mathrm Y}^2}v/2$, and the charged $W^\pm$ have $M_W=gv/2$. The eight gluons remain massless because colour is unbroken; the photon remains massless because $\mathrm{U}(1)_{\mathrm{em}}$ is unbroken. All fermions remain massless because no Yukawa coupling connects the vacuum value to a fermion bilinear. Count degrees of freedom: nine massless vectors give $18$, three massive vectors give $9$, the Higgs gives $1$, and $45$ Weyl components give $90$; total $118$.
 
 **Counting check.** The broken-phase parameters are $g_s,g,g_{\mathrm Y},v,m_h$; $M_W=gv/2$, $M_Z=\sqrt{g^2+g_{\mathrm Y}^2}v/2$ and $m_h=\sqrt{2\lambda}v$ are derived, while $m_f=0$. The fields are twelve gauge bosons, $45$ massless Weyl components and one complex scalar doublet; all Yukawa matrices vanish.
 

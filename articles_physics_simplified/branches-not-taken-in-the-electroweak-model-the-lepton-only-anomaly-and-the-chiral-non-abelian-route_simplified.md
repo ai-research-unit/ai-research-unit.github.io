@@ -22,7 +22,7 @@ The following relations are the exact ones preserved from the full article; they
 
 | relation | content |
 |---|---|
-| gauge content | four connections $W^1,W^2,W^3,B$; twelve species; one doublet |
+| gauge content | four connections $W_{1},W_{2},W_{3},B$; twelve species; one doublet |
 | colour | multiplicity $3$ on quark sums only; no colour connection |
 | parameter count | $17=4+9+4$ in the broken basis |
 | The lepton-only model cannot be made gauge-consistent by adjusting $Y_L$: the electron charge fixes $Y_e=-1$ and the doublet hypercharge fixes $Y_L=-1/2$, which cannot simultaneously satisfy the anomaly equations with only leptons. | preserved relation |

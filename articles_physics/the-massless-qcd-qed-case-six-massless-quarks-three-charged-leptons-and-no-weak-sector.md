@@ -14,7 +14,7 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 $$
 \boxed{\;
 \mathcal L_{\mathrm{QCD+QED}}^{(m_f=0)}
-=-\frac14G^A_{\mu\nu}G^{A\mu\nu}-\frac14F_{\mu\nu}F^{\mu\nu}
+=-\frac14G_{A,\mu\nu}G_{A,\mu\nu}-\frac14F_{\mu\nu}F_{\mu\nu}
 +\sum_{q=1}^6\bar q\,\mathbf D\,q+\sum_{\ell=e,\mu,\tau}\bar\ell\,\mathbf D\ell,
 \quad g_s,e,\quad \theta_{\mathrm{QCD}}=0.\;}
 $$
@@ -45,7 +45,7 @@ The theta angle is unphysical and removable; QCD confines and chiral symmetry br
 
 | Symbol | Meaning |
 |---|---|
-| $D_\mu$ | Covariant derivative, $\partial_\mu-ig_sT^AG^A_\mu-ieQA_\mu$ |
+| $D_\mu$ | Covariant derivative, $\partial_\mu-ig_sT_{A}G_{A,\mu}-ieQA_\mu$ |
 | $Y^u,Y^d,Y^e$ | Yukawa matrices, all set to zero |
 | $g_s,e$ | Strong and electromagnetic couplings; no weak couplings |
 | $42$ | Massless Weyl components: six quark flavours with colour plus three charged leptons |
@@ -58,12 +58,12 @@ The theta angle is unphysical and removable; QCD confines and chiral symmetry br
 $$
 \boxed{\;
 \mathcal L_{\mathrm{QCD+QED}}^{(m_f=0)}
-=-\frac14G^A_{\mu\nu}G^{A\mu\nu}-\frac14F_{\mu\nu}F^{\mu\nu}
+=-\frac14G_{A,\mu\nu}G_{A,\mu\nu}-\frac14F_{\mu\nu}F_{\mu\nu}
 +\sum_{q=1}^6\bar q\,\mathbf D\,q+\sum_{\ell=e,\mu,\tau}\bar\ell\,\mathbf D\ell,
 \quad g_s,e,\quad \theta_{\mathrm{QCD}}=0.\;}
 $$
 
-In this review the derivation is separated from the result: first the logical steps that force the statement, then the census of fields and parameters, then the consistency audit, then the limits that connect the article to its neighbours, and finally the checks a reader can repeat. The purpose is not to add assumptions but to make the existing statement auditable. Every symbol below has the meaning assigned in the Summary of Notation of the full article; the covariant derivative is $D_\mu=\partial_\mu-ig_sT^AG^A_\mu-ieQA_\mu$ with no weak connections, and the sign convention is the one declared in the parent Standard Model articles, so every covariant derivative and field strength in this limit has the same sign as in the QCD+QED sibling. No dimensionful number survives because the Original Planck Units make every ratio implicit in the letter.
+In this review the derivation is separated from the result: first the logical steps that force the statement, then the census of fields and parameters, then the consistency audit, then the limits that connect the article to its neighbours, and finally the checks a reader can repeat. The purpose is not to add assumptions but to make the existing statement auditable. Every symbol below has the meaning assigned in the Summary of Notation of the full article; the covariant derivative is $D_\mu=\partial_\mu-ig_sT_{A}G_{A,\mu}-ieQA_\mu$ with no weak connections, and the sign convention is the one declared in the parent Standard Model articles, so every covariant derivative and field strength in this limit has the same sign as in the QCD+QED sibling. No dimensionful number survives because the Original Planck Units make every ratio implicit in the letter.
 
 ### Derivation in Steps
 
@@ -80,13 +80,13 @@ The order of the steps matters. One first fixes the representations and the symm
 
 ### The Census and the Parameter Ledger
 
-For the massless QCD+QED case, the field content is the colour and electromagnetic sector with the weak bosons, Higgs and weak interactions deleted: nine gauge bosons (eight gluons $G^A$ and the photon $A$), six massless quark flavours in colour triplets and three massless charged leptons, with no scalar doublet. The Yukawa matrices vanish and all fermions are massless, so no fermion mass term and no $h\bar ff$ vertex can appear. There is no electroweak symmetry breaking and no Higgs; the photon and gluons are massless, and the two parameters are $g_s$ and $e$. The theta angle is removed by chiral rephasing and no weak mixing angle appears.
+For the massless QCD+QED case, the field content is the colour and electromagnetic sector with the weak bosons, Higgs and weak interactions deleted: nine gauge bosons (eight gluons $G_{A}$ and the photon $A$), six massless quark flavours in colour triplets and three massless charged leptons, with no scalar doublet. The Yukawa matrices vanish and all fermions are massless, so no fermion mass term and no $h\bar ff$ vertex can appear. There is no electroweak symmetry breaking and no Higgs; the photon and gluons are massless, and the two parameters are $g_s$ and $e$. The theta angle is removed by chiral rephasing and no weak mixing angle appears.
 
 The table below records the census of this sectoral limit.
 
 | item | count | comment |
 |---|---:|---|
-| gauge bosons | $9$ | $8$ gluons and one photon; no $W^1,W^2,W^3,B$ |
+| gauge bosons | $9$ | $8$ gluons and one photon; no $W_{1},W_{2},W_{3},B$ |
 | massless fermions | $42$ Weyl | six quark flavours with colour ($36$) and three charged leptons ($6$) |
 | scalar doublets | $0$ | Higgs and weak sector deleted |
 | physical parameters | $2$ | $g_s,e$ |
@@ -145,7 +145,7 @@ Within the 21-slot architecture this article plays its declared role: it presupp
 3. Check the Goldstone count $35$ from $\mathrm{SU}(6)_L\times\mathrm{SU}(6)_R\to\mathrm{SU}(6)_V$.
 4. Check $b_3=-7$ for six massless flavours and the absence of any weak or Higgs parameter.
 
-A reader can repeat each check with the stated conventions. The covariant derivative is $D_\mu=\partial_\mu-ig_sT^AG^A_\mu-ieQA_\mu$; the field strengths are $G^A_{\mu\nu}=\partial_\mu G^A_\nu-\partial_\nu G^A_\mu+g_sf^{ABC}G^B_\mu G^C_\nu$ and $F_{\mu\nu}=\partial_\mu A_\nu-\partial_\nu A_\mu$. There is no scalar doublet, no Higgs potential and no weak field strength; the fermion kinetic term is $\sum_f\bar\psi_f iD\!\!\!/\psi_f$ with colour on quarks and electric charge $Q$ on all charged fermions, and no mass term. Any sign discrepancy in a draft can be traced to an overall sign in the covariant derivative, the sign of the structure-constant term in the gluon field strength, or the mostly-minus metric sign on summed Lorentz pairs; the convention stated here is the one used across the parent Standard Model and the QCD+QED siblings.
+A reader can repeat each check with the stated conventions. The covariant derivative is $D_\mu=\partial_\mu-ig_sT_{A}G_{A,\mu}-ieQA_\mu$; the field strengths are $G_{A,\mu\nu}=\partial_\mu G_{A,\nu}-\partial_\nu G_{A,\mu}+g_sf_{ABC}G_{B,\mu} G_{C,\nu}$ and $F_{\mu\nu}=\partial_\mu A_\nu-\partial_\nu A_\mu$. There is no scalar doublet, no Higgs potential and no weak field strength; the fermion kinetic term is $\sum_f\bar\psi_f iD\!\!\!/\psi_f$ with colour on quarks and electric charge $Q$ on all charged fermions, and no mass term. Any sign discrepancy in a draft can be traced to an overall sign in the covariant derivative, the sign of the structure-constant term in the gluon field strength, or the mostly-minus metric sign on summed Lorentz pairs; the convention stated here is the one used across the parent Standard Model and the QCD+QED siblings.
 
 ### What Would Change the Answer
 
@@ -153,11 +153,11 @@ The answer would change if the weak sector or the masslessness of the fermions w
 
 ### Sign, Factor and Convention Notes
 
-Three conventions are load-bearing and are stated once here so that they are not re-derived inconsistently in different slots. First, the metric and index rule: every summed index is written low and $\sum_\mu X_\mu Y_\mu=-X\cdot Y$; a reader comparing with a mostly-minus component text finds a sign on summed pairs and the same physics. Second, the generators: $\mathrm{Tr}(T^AT^B)=\frac12\delta^{AB}$ in the fundamental of $\mathrm{SU}(3)_c$ and $Q$ is the $\mathrm{U}(1)_{\mathrm{em}}$ charge; there is no $\mathrm{SU}(2)_L$ generator or hypercharge normalisation in this weak-sector-free limit. Third, the counting of degrees of freedom: the nine massless gauge bosons have two polarisations each, the six quark flavours with colour and the three charged leptons give $42$ massless Weyl components and $84$ helicity states, and the massless-fermion thermal weights carry the Fermi factor $7/8$. The theta angle is $\theta_{\mathrm{QCD}}g_s^2G\tilde G/(32\pi^2)$ with $\tilde G^A_{\mu\nu}=\frac12\varepsilon_{\mu\nu\rho\sigma}G^{A\rho\sigma}$ and is removed by chiral rephasing of the massless quarks. These conventions agree with the parent Standard Model and the QCD+QED sibling; no article in the category declares an alternative.
+Three conventions are load-bearing and are stated once here so that they are not re-derived inconsistently in different slots. First, the metric and index rule: every summed index is written low and $\sum_\mu X_\mu Y_\mu=-X\cdot Y$; a reader comparing with a mostly-minus component text finds a sign on summed pairs and the same physics. Second, the generators: $\mathrm{Tr}(T_{A}T_{B})=\frac12\delta_{AB}$ in the fundamental of $\mathrm{SU}(3)_c$ and $Q$ is the $\mathrm{U}(1)_{\mathrm{em}}$ charge; there is no $\mathrm{SU}(2)_L$ generator or hypercharge normalisation in this weak-sector-free limit. Third, the counting of degrees of freedom: the nine massless gauge bosons have two polarisations each, the six quark flavours with colour and the three charged leptons give $42$ massless Weyl components and $84$ helicity states, and the massless-fermion thermal weights carry the Fermi factor $7/8$. The theta angle is $\theta_{\mathrm{QCD}}g_s^2G\tilde G/(32\pi^2)$ with $\tilde G_{A,\mu\nu}=\frac12\varepsilon_{\mu\nu\rho\sigma}G_{A,\rho\sigma}$ and is removed by chiral rephasing of the massless quarks. These conventions agree with the parent Standard Model and the QCD+QED sibling; no article in the category declares an alternative.
 
 ### Cross-Checks Against the Parent and Siblings
 
-The audit stated above pairs with the parent and the neighbouring categories without changing the field content. For this slot the load-bearing checks are: Field content: massless QCD+QED sector — eight gluons, photon, six massless quarks, three charged leptons. Parameters and theta: couplings and chiral symmetry — two couplings $g_s,e$; theta removed; $35$ massless Goldstones; $b_3=-7$. Restoring the weak bosons, the Higgs doublet and the weak interactions returns the full Yukawa-free Standard Model; restoring the Yukawa matrices there deforms it to the Standard Model parent with $m_f=y_fv/\sqrt2$, physical CKM mixing and the top-Yukawa terms $12\lambda y_t^2-6y_t^4$ in $\beta_\lambda$. This QCD+QED case is itself the weak-sector deletion; setting $g_s\to0$ leaves massless QED with the same charged matter, and deleting every interaction gives the Free Layer. In every comparison the massless chiral fermions remain present unless the boundary explicitly deletes them, so the QCD beta function keeps the fermion-loop contribution $b_3=-7$ and the QED running keeps the charged-fermion loops whenever the corresponding gauge group and matter are retained; the weak coefficients $b_2$ and $b_Y$ do not apply because the weak sector is deleted. The covariant derivative and field strengths are $D_\mu=\partial_\mu-ig_sT^AG^A_\mu-ieQA_\mu$, $G^A_{\mu\nu}=\partial_\mu G^A_\nu-\partial_\nu G^A_\mu+g_sf^{ABC}G^B_\mu G^C_\nu$ and $F_{\mu\nu}=\partial_\mu A_\nu-\partial_\nu A_\mu$.
+The audit stated above pairs with the parent and the neighbouring categories without changing the field content. For this slot the load-bearing checks are: Field content: massless QCD+QED sector — eight gluons, photon, six massless quarks, three charged leptons. Parameters and theta: couplings and chiral symmetry — two couplings $g_s,e$; theta removed; $35$ massless Goldstones; $b_3=-7$. Restoring the weak bosons, the Higgs doublet and the weak interactions returns the full Yukawa-free Standard Model; restoring the Yukawa matrices there deforms it to the Standard Model parent with $m_f=y_fv/\sqrt2$, physical CKM mixing and the top-Yukawa terms $12\lambda y_t^2-6y_t^4$ in $\beta_\lambda$. This QCD+QED case is itself the weak-sector deletion; setting $g_s\to0$ leaves massless QED with the same charged matter, and deleting every interaction gives the Free Layer. In every comparison the massless chiral fermions remain present unless the boundary explicitly deletes them, so the QCD beta function keeps the fermion-loop contribution $b_3=-7$ and the QED running keeps the charged-fermion loops whenever the corresponding gauge group and matter are retained; the weak coefficients $b_2$ and $b_Y$ do not apply because the weak sector is deleted. The covariant derivative and field strengths are $D_\mu=\partial_\mu-ig_sT_{A}G_{A,\mu}-ieQA_\mu$, $G_{A,\mu\nu}=\partial_\mu G_{A,\nu}-\partial_\nu G_{A,\mu}+g_sf_{ABC}G_{B,\mu} G_{C,\nu}$ and $F_{\mu\nu}=\partial_\mu A_\nu-\partial_\nu A_\mu$.
 
 ## Further Reading
 

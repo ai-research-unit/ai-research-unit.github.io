@@ -25,9 +25,9 @@ The sphaleron is a saddle point of the energy functional, not a solution with co
 In the standard spherically symmetric ansatz (with $\tau$ the Pauli matrices), the gauge fields and doublet can be written in dimensionless functions $\xi(r)$, $f(r)$ and $h(r)$:
 
 $$
-W^a_i=\frac{1-\cos\xi}{gr^2}\epsilon_{aij}x_j,
+W_{a,i}=\frac{1-\cos\xi}{gr^2}\epsilon_{aij}x_j,
 \qquad
-W^a_0=0,
+W_{a,0}=0,
 \qquad
 H=\frac{v}{\sqrt2}\,h(r)\,i\tau_a\frac{x_a}{r}\begin{pmatrix}0\\1\end{pmatrix},
 $$
@@ -54,7 +54,7 @@ in the corpus's original Planck units. The energy scales as $v/g$: it is set by 
 **What it does not do.** It does not change any fermion number, because the model has no spin-half fields, no baryon-number current and no lepton-number current. The anomaly equation
 
 $$
-\partial_\mu j^\mu_{\mathrm{B}}\propto N_f\,g^2\operatorname{Tr}(F\widetilde F)
+\partial_\mu j_{\mathrm{B},\mu}\propto N_f\,g^2\operatorname{Tr}(F\widetilde F)
 $$
 
 belongs to the parent with chiral fermions and its right side multiplies a current that does not exist here. Setting $N_f=0$ is the statement of this category: the topological change is present, the fermionic consequence is absent.
@@ -82,9 +82,9 @@ The Higgs field is essential to the existence of the finite-energy saddle in the
 The standard spherical ansatz can be written with dimensionless radial functions and $\tau_a$ the Pauli matrices as
 
 $$
-W^a_i=\frac{1-\cos\xi(r)}{g r^2}\epsilon_{aij}x_j,
+W_{a,i}=\frac{1-\cos\xi(r)}{g r^2}\epsilon_{aij}x_j,
 \qquad
-W^a_0=0,
+W_{a,0}=0,
 $$
 
 $$
@@ -129,8 +129,8 @@ The sphaleron is not the only saddle. There are excited sphaleron configurations
 The $\mathrm{SU}(2)_L$ Chern–Simons number of a gauge-field configuration is
 
 $$
-N_{\mathrm{CS}}=\frac{g^2}{32\pi^2}\int d^3x\,\epsilon^{ijk}
-\left(W^a_i\partial_j W^a_k+\frac{g}{3}\epsilon^{abc}W^a_iW^b_jW^c_k\right).
+N_{\mathrm{CS}}=\frac{g^2}{32\pi^2}\int d^3x\,\epsilon_{ijk}
+\left(W_{a,i}\partial_j W_{a,k}+\frac{g}{3}\epsilon_{abc}W_{a,i}W_{b,j}W_{c,k}\right).
 $$
 
 It is not gauge invariant under large gauge transformations; a large gauge transformation with winding number one changes $N_{\mathrm{CS}}$ by one unit. The vacua in a given topological sector have integer $N_{\mathrm{CS}}$; the sphaleron sits halfway between adjacent sectors and has $N_{\mathrm{CS}}=1/2$ in a suitable convention. A path from one vacuum to the next passes through the sphaleron and changes $N_{\mathrm{CS}}$ by one.
@@ -138,12 +138,12 @@ It is not gauge invariant under large gauge transformations; a large gauge trans
 The change of Chern–Simons number is related to the space-time integral of the topological density,
 
 $$
-\Delta N_{\mathrm{CS}}=\frac{g^2}{32\pi^2}\int d^4x\,F^a_{\mu\nu}\widetilde F^{a\mu\nu},
+\Delta N_{\mathrm{CS}}=\frac{g^2}{32\pi^2}\int d^4x\,F_{a,\mu\nu}\widetilde F_{a,\mu\nu},
 $$
 
-with $\widetilde F^{a\mu\nu}=\tfrac12\epsilon^{\mu\nu\rho\sigma}F^a_{\rho\sigma}$. This relation is purely bosonic: it involves only the gauge curvature and its dual. In the parent Standard Model with chiral fermions, the anomaly equation ties this topological charge to the change of fermion number, with a factor proportional to the number of chiral species. In the bosonic electroweak model there is no spin-half field, so there is no fermion-number current and no anomaly equation of that kind. The integral $\int F\widetilde F$ is still defined, and the sphaleron still changes $N_{\mathrm{CS}}$, but it changes no fermionic observable because no fermionic observable exists.
+with $\widetilde F_{a,\mu\nu}=\tfrac12\epsilon_{\mu\nu\rho\sigma}F_{a,\rho\sigma}$. This relation is purely bosonic: it involves only the gauge curvature and its dual. In the parent Standard Model with chiral fermions, the anomaly equation ties this topological charge to the change of fermion number, with a factor proportional to the number of chiral species. In the bosonic electroweak model there is no spin-half field, so there is no fermion-number current and no anomaly equation of that kind. The integral $\int F\widetilde F$ is still defined, and the sphaleron still changes $N_{\mathrm{CS}}$, but it changes no fermionic observable because no fermionic observable exists.
 
-It is important to state the absence correctly. In the parent theory one says that the sphaleron violates baryon number because the chiral anomaly converts a change of $N_{\mathrm{CS}}$ into a change of baryon number. In this category the field content has no baryon-number current $j_B^\mu$, no lepton-number current, no chiral spin-half fields and no colour singlet baryon operator. The correct statement is therefore not that baryon number is conserved by a cancellation, but that baryon number is not a quantum number of the model. The sphaleron is a topological transition of the bosonic gauge field and a barrier in the bosonic free energy; the question of baryon-number violation does not arise.
+It is important to state the absence correctly. In the parent theory one says that the sphaleron violates baryon number because the chiral anomaly converts a change of $N_{\mathrm{CS}}$ into a change of baryon number. In this category the field content has no baryon-number current $j_{B,\mu}$, no lepton-number current, no chiral spin-half fields and no colour singlet baryon operator. The correct statement is therefore not that baryon number is conserved by a cancellation, but that baryon number is not a quantum number of the model. The sphaleron is a topological transition of the bosonic gauge field and a barrier in the bosonic free energy; the question of baryon-number violation does not arise.
 
 ## Thermal Transition Rate and Stability
 

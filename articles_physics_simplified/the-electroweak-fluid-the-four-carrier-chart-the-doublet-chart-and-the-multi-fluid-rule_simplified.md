@@ -8,7 +8,7 @@
 ## The Load-Bearing Ideas
 
 1. **Four-carrier chart:** the four gauge connections in the broken basis are $W^\pm,Z,A$, with conserved electromagnetic, neutral and charged currents.
-2. **Conservation:** $\partial_\mu J^{a\mu}+g\epsilon^{abc}W^b_\mu J^{c\mu}=0$ and $\partial_\mu J_Y^\mu=0$; the broken combination gives $\partial_\mu J_{\mathrm{em}}^\mu=0$.
+2. **Conservation:** $\partial_\mu J_{a,\mu}+g\epsilon_{abc}W_{b,\mu} J_{c,\mu}=0$ and $\partial_\mu J_{Y,\mu}=0$; the broken combination gives $\partial_\mu J_{\mathrm{em},\mu}=0$.
 3. **Doublet chart:** $H$ has four real components (modulus $\rho$ and three angular Goldstone directions); the potential minimum is $|H|^2=v^2/2$, and three directions are eaten in the broken phase.
 4. **Multi-fluid rule:** one fluid per fermion species; six quark flavours carry colour multiplicity three, six lepton flavours carry one; all couple only to the shared electroweak carriers.
 5. **No colour fluid:** no colour charge, colour velocity, colour pressure or colour current exists.
@@ -22,11 +22,11 @@ The following relations are the exact ones preserved from the full article; they
 
 | relation | content |
 |---|---|
-| gauge content | four connections $W^1,W^2,W^3,B$; twelve species; one doublet |
+| gauge content | four connections $W_{1},W_{2},W_{3},B$; twelve species; one doublet |
 | colour | multiplicity $3$ on quark sums only; no colour connection |
 | parameter count | $17=4+9+4$ in the broken basis |
 | The gauge carriers are the four connections. In the broken basis they are the charged $W^\pm$, the neutral $Z$, and the photon $A$. The corresponding currents are | preserved relation |
-| The fluid equations are the covariant conservation laws obtained by taking the divergence of the Yang–Mills equations. In the unbroken basis the $\mathrm{SU}(2)_L$ current obeys $\partial_\mu J^{a\mu}+g\epsilon^{abc}W^b_\mu J^{c\mu}=0$ and the hypercharge current is conserved, $\partial_\mu J_Y^\mu=0$. | preserved relation |
+| The fluid equations are the covariant conservation laws obtained by taking the divergence of the Yang–Mills equations. In the unbroken basis the $\mathrm{SU}(2)_L$ current obeys $\partial_\mu J_{a,\mu}+g\epsilon_{abc}W_{b,\mu} J_{c,\mu}=0$ and the hypercharge current is conserved, $\partial_\mu J_{Y,\mu}=0$. | preserved relation |
 | The four carriers are not independent ideal fluids: they share the same matter sources and interact through the non-abelian $W$ self-interactions. In the broken phase the photon fluid couples to $Q$, the $Z$ fluid to $T_3-Q s_W^2$, and the charged carriers to left-handed flavour-changing currents. | preserved relation |
 
 The qualifications are the same as in the full article: colour is not gauged, the dimension-four cut excludes higher-dimensional operators, the Standard Model parent is not edited, and the numerical values of the parameters are inputs rather than predictions.

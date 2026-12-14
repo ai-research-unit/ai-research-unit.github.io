@@ -22,7 +22,7 @@ The following relations are the exact ones preserved from the full article; they
 
 | relation | content |
 |---|---|
-| gauge content | four connections $W^1,W^2,W^3,B$; twelve species; one doublet |
+| gauge content | four connections $W_{1},W_{2},W_{3},B$; twelve species; one doublet |
 | colour | multiplicity $3$ on quark sums only; no colour connection |
 | parameter count | $17=4+9+4$ in the broken basis |
 | with one-loop $16\pi^2\beta_g=-\frac{19}{6}g^3$, $16\pi^2\beta_{g_{\mathrm Y}}=+\frac{41}{6}g_{\mathrm Y}^3$, and thresholds at $m_t$, $m_h$ and $M_W,M_Z$; no colour threshold. | preserved relation |

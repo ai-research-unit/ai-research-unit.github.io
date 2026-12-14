@@ -36,7 +36,7 @@ None of these objects is present in the bosonic electroweak model. The parameter
 The Yukawa couplings are dimension-four operators of the form
 
 $$
--\mathcal L_Y=Y^u_{ij}\bar Q^i\tilde H u^j+Y^d_{ij}\bar Q^iHd^j+Y^e_{ij}\bar L^iHe^j+\text{h.c.}
+-\mathcal L_Y=Y^u_{ij}\bar Q_{i}\tilde H u_{j}+Y^d_{ij}\bar Q_{i}Hd_{j}+Y^e_{ij}\bar L_{i}He_{j}+\text{h.c.}
 $$
 
 They are not gauge-invariant without the spinor fields, and they are not present in the bosonic Lagrangian. Their absence means:

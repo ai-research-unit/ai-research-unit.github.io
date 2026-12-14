@@ -45,7 +45,7 @@ The density is a sum of dimension-four operators. That single fact decides the w
 the layer,
 
 $$
-\mathcal L_{\mathrm{free}}=-\tfrac14G^a_{\mu\nu}G^a_{\mu\nu}-\tfrac14F_{\mu\nu}F_{\mu\nu}
+\mathcal L_{\mathrm{free}}=-\tfrac14G_{a,\mu\nu}G_{a,\mu\nu}-\tfrac14F_{\mu\nu}F_{\mu\nu}
 -\tfrac12W^+_{\mu\nu}W^-_{\mu\nu}-\tfrac14Z_{\mu\nu}Z_{\mu\nu}
 +M_W^2W^+_\mu W^-_\mu+\tfrac12M_Z^2Z_\mu Z_\mu
 -\sum_f\sum_{\mu}\bar{\tilde{Ξ}}_f\,\vec e_{\mu}\,(\partial_{\mu}\tilde{Ξ}_f)\,\vec e_{\mathrm{spt}(\mu)} - \sum_f m_f\bar{\tilde{Ξ}}_f\tilde{Ξ}_f
@@ -180,7 +180,7 @@ changes is the dictionary between the two.
 **The four equations.** Varying the twenty-nine rows gives
 
 $$
-\partial_\mu G^a_{\mu\nu}=0,\qquad
+\partial_\mu G_{a,\mu\nu}=0,\qquad
 \partial_\mu F_{\mu\nu}=0,\qquad
 (-\sum_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}\partial_{\mu}-m_f)\tilde{Ξ}_f=0,\qquad
 (\Box+m_h^2)h=0,
@@ -190,7 +190,7 @@ with the Proca pair $\partial_\mu W^{\pm}_{\mu\nu}+M_W^{2}W^{\pm}_{\nu}=0$ besid
 constant: every coefficient is a mass, a derivative or a pure number.
 
 $$
-\partial_\mu G^a_{\mu\nu}=0,\qquad
+\partial_\mu G_{a,\mu\nu}=0,\qquad
 \partial_\mu F_{\mu\nu}=0,\qquad
 (-\sum_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}\partial_{\mu}-m_f)\tilde{Ξ}_f=0,\qquad
 (\Box+m_h^2)h=0,

@@ -35,7 +35,7 @@ energy-momentum tensor's rows; the third is $j_{a,\imath}=-f_{abc}\sum_{\jmath} 
 gluon's own colour current, which is nonzero because the gluon carries the adjoint.
 
 **The compressibility.** The gluon fluid has one, because the curvature square is not conformally invariant at the
-level of the trace: $\Theta^{\imath}_{\imath}=(\beta_{g_s}/2g_s)\sum GG$ is nonzero and the fluid is therefore not
+level of the trace: $\Theta_{\imath,\imath}=(\beta_{g_s}/2g_s)\sum GG$ is nonzero and the fluid is therefore not
 conformally invariant even when the classical density is traceless. This is the fluid's reading of the trace anomaly.
 
 **The Proca limit.** A mass term would add a constraint that fixes the density and removes one degree of freedom; the
@@ -56,12 +56,12 @@ and leaves the frame alone.
 the *connection*, not about the field. The connection parallel-transports the colour index — it rotates the element's
 charge in the adjoint — and it does that without touching the element's spacetime frame, which the spin connection
 transports. The *curvature* is a different matter: $G_{a,\imath\jmath}$ accelerates the element exactly as the Lorentz
-force does, by $\mathrm dp_{\imath}/\mathrm d\tau=g_sQ_aG_{a,\imath\jmath}u^{\jmath}$, so a coloured element's
+force does, by $\mathrm dp_{\imath}/\mathrm d\tau=g_sQ_aG_{a,\imath\jmath}u_{\jmath}$, so a coloured element's
 trajectory is bent. What has no electromagnetic counterpart is that the charge the force acts on is itself moving: it
 is a Lorentz force with a precessing charge, which is the Wong equation of the next section.
 
 **The consequence for the equations.** The quark chart's momentum equation carries the colour current as a source,
-$D_{\imath} T^{\imath\jmath}=g_s\sum_aG_{a,\jmath\imath}j_{a,\imath}$, and that current is itself not conserved but
+$D_{\imath} T_{\imath\jmath}=g_s\sum_aG_{a,\jmath\imath}j_{a,\imath}$, and that current is itself not conserved but
 covariantly conserved. So the colour field enters the spacetime equations twice: through the energy-momentum it carries
 and through the force it exerts on a coloured current. What it does *not* do is rotate the element's frame, and that is
 the exact sense in which the chart's spin is untorqued.
@@ -151,7 +151,7 @@ current: the gluon chart's energy-momentum is not conserved alone, and the excha
 **The colour current's conservation.** $\partial_{\imath} J_{a,\imath}+g_sf_{abc}G_{b,\imath}J_{c,\imath}=0$: covariantly
 conserved and not conserved, which is the fluid restatement of the field-equation article's statement.
 
-**The trace.** $T^{\imath}_{\imath}=-\tfrac14G^2$ at the classical level, which is nonzero for a general configuration and
+**The trace.** $T_{\imath,\imath}=-\tfrac14G^2$ at the classical level, which is nonzero for a general configuration and
 vanishes for a plane wave. The gluon chart is therefore not conformally invariant configuration by configuration, and
 its equation of state has a trace anomaly term.
 
@@ -254,7 +254,7 @@ Condensate: one matrix. The counts are the charts' definitions and they are the 
 **The conservation check.** $\partial_{\imath} T_{\imath\jmath}=g_sG_{\imath\jmath}j_{\imath}$ for the gluon, with the
 opposite sign in the quark's equation, so the total is conserved. The check is the pairwise cancellation.
 
-**The trace check.** $T^{\imath}_{\imath}=-\tfrac14G^2$ classically and $(\beta/2g_s)G^2$ at the quantum level. The
+**The trace check.** $T_{\imath,\imath}=-\tfrac14G^2$ classically and $(\beta/2g_s)G^2$ at the quantum level. The
 difference is the anomaly, and both expressions are used in the thermodynamic article.
 
 **The index check.** The gluon's colour current carries an adjoint index and a spacetime index; the quark's carries a

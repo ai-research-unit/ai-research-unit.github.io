@@ -20,7 +20,7 @@ it.
 
 $$
 \boxed{\;
-\partial_\mu j^{\mu}_{5}=2\alpha_uF_{\mu\nu}\tilde F_{\mu\nu}
+\partial_\mu j_{\mu,5}=2\alpha_uF_{\mu\nu}\tilde F_{\mu\nu}
 +2im_f\left(-i\bar{\tilde{Ξ}}\,\tilde{Ξ}\,\vec e_z\right),
 \qquad
 2\alpha_u=2\alpha_u=2.32\times10^{-3},
@@ -37,12 +37,12 @@ and why the answer is a structural one.
 We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 
 **Standing.** The charge is $e$, the mass $m_e=1.67\times10^{-23}$, and the axial current is
-$j^{\mu}_{5}=\bar{\tilde{Ξ}}\,\vec e_{\mu}\,\tilde{Ξ}\,\vec e_z\vec e_{\mathrm{spt}(\mu)}$. The anomaly's coefficient is $2\alpha_u=2\alpha_u$, and the
+$j_{\mu,5}=\bar{\tilde{Ξ}}\,\vec e_{\mu}\,\tilde{Ξ}\,\vec e_z\vec e_{\mathrm{spt}(\mu)}$. The anomaly's coefficient is $2\alpha_u=2\alpha_u$, and the
 anomalous moment is $a_e=F_2(0)=\alpha_u=1.1614\times10^{-3}$. The triangle's three vertices are one axial and two
 vector, or two axial and one vector; both forms carry the same closed fermion line. The normalisation is stated
 once: the coefficient $2\alpha_u$ is the one belonging to the invariant
-$F\tilde F=\tfrac14\varepsilon_{\mu\nu\rho\sigma}F^{\mu\nu}F^{\rho\sigma}$. With the text-book
-$\tfrac12$ normalisation of $\tilde F_{\mu\nu}=\tfrac12\varepsilon_{\mu\nu\rho\sigma}F^{\rho\sigma}$ the
+$F\tilde F=\tfrac14\varepsilon_{\mu\nu\rho\sigma}F_{\mu\nu}F_{\rho\sigma}$. With the text-book
+$\tfrac12$ normalisation of $\tilde F_{\mu\nu}=\tfrac12\varepsilon_{\mu\nu\rho\sigma}F_{\rho\sigma}$ the
 same single-fermion triangle reads $\frac{e^{2}}{8\pi^{2}}F\tilde F=\alpha_uF\tilde F$. The
 factor is the dual's, not the loop's, and it is the only factor that separates the two writings.
 
@@ -247,7 +247,7 @@ statement the article contributes to the ledger.
 
 | symbol | meaning |
 |---|---|
-| $j^{\mu}_{5}$ | the axial current |
+| $j_{\mu,5}$ | the axial current |
 | $F_{\mu\nu}\tilde F_{\mu\nu}$ | the pseudoscalar invariant |
 | $2\alpha_u$ | the anomaly's coefficient, $2\alpha_u$ |
 | $F_2(0)$ | the anomalous moment, $\alpha_u$ |

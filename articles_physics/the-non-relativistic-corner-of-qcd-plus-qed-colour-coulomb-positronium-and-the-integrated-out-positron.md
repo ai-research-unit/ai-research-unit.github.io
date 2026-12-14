@@ -22,7 +22,7 @@ In the colour octet channel the sign reverses and the coefficient is different:
 $$
 V_{q\bar q}^{\mathrm{octet}}(r)=+\frac{1}{2N_c}\frac{\alpha_s}{r}=+\frac{1}{6}\frac{\alpha_s}{r},
 $$
-so the octet channel is repulsive at short distance. For a quark–quark pair, the antisymmetric $\bar{\mathbf3}$ channel is attractive with coefficient $-\tfrac23\alpha_s/r$, and the symmetric $\mathbf6$ channel is repulsive with $+\tfrac13\alpha_s/r$. These coefficients follow from the colour algebra $T^aT^a=C_F=\tfrac43$ and the Casimirs of the representations; they are the non-abelian analogue of the electric Coulomb potential.
+so the octet channel is repulsive at short distance. For a quark–quark pair, the antisymmetric $\bar{\mathbf3}$ channel is attractive with coefficient $-\tfrac23\alpha_s/r$, and the symmetric $\mathbf6$ channel is repulsive with $+\tfrac13\alpha_s/r$. These coefficients follow from the colour algebra $T_{a}T_{a}=C_F=\tfrac43$ and the Casimirs of the representations; they are the non-abelian analogue of the electric Coulomb potential.
 
 **Confinement and the linear term.** At distances $r\gtrsim1/\Lambda_{\mathrm{QCD}}$ the colour–Coulomb potential is replaced by the confining linear potential
 $$

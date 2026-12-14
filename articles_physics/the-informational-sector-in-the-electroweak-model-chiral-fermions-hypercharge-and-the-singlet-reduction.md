@@ -23,7 +23,7 @@ the singlet reduction removes one gauge generator (the unbroken electric charge)
 
 ## Chiral Fermions and Hypercharge Qubits
 
-The twelve fermion species sit in five Weyl multiplets per generation: $Q_L=(3,2)_{1/6}$, $u_R^c=(\bar3,1)_{2/3}$, $d_R^c=(\bar3,1)_{-1/3}$, $L_L=(1,2)_{-1/2}$, $e_R^c=(1,1)_{-1}$. The colour multiplicity is three identical copies; it is not a gauge factor. Each Weyl field is a two-state spinor helicity system; the left doublet adds a two-state isospin factor; the hypercharge is a phase rotation whose singlet condition fixes the allowed charge.
+The twelve fermion species sit in five Weyl multiplets per generation: $Q_L=(3,2)_{1/6}$, $u_{R,c}=(\bar3,1)_{2/3}$, $d_{R,c}=(\bar3,1)_{-1/3}$, $L_L=(1,2)_{-1/2}$, $e_R^c=(1,1)_{-1}$. The colour multiplicity is three identical copies; it is not a gauge factor. Each Weyl field is a two-state spinor helicity system; the left doublet adds a two-state isospin factor; the hypercharge is a phase rotation whose singlet condition fixes the allowed charge.
 
 The gauge-invariant states are obtained by imposing the Gauss-law constraint on the total charge. For a state with $n$ species, the hypercharge constraint is $\sum_i Y_i n_i=0$ and the isospin constraint $\sum_i T^3_i n_i=0$ (with the appropriate signs for antiparticles and for the $L/R$ chirality). The number of gauge-invariant states is the coefficient of the singlet in the tensor product of the representations; for a single doublet, $\mathbf2\otimes\mathbf2=\mathbf1\oplus\mathbf3$ gives one singlet and three triplet states, and only the singlet survives the reduction. This is the "singlet reduction" of the title.
 
@@ -50,11 +50,11 @@ Q=T^3+Y,\qquad
 \;}
 $$
 
-The conventions are those fixed at the head of the category: the gauge group is $\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$ with four connections $W^1,W^2,W^3,B$; the fermion list is twelve species with colour entering only as multiplicity three on every quark line; the scalar is one complex doublet $H$ with $Y_H=1/2$; and the truncation is dimension four. No colour connection is present, so no colour generator can be contracted and no colour vertex exists. Every equation below is dimensionless in the Original Planck Units, and every quark sum carries the explicit factor three.
+The conventions are those fixed at the head of the category: the gauge group is $\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$ with four connections $W_{1},W_{2},W_{3},B$; the fermion list is twelve species with colour entering only as multiplicity three on every quark line; the scalar is one complex doublet $H$ with $Y_H=1/2$; and the truncation is dimension four. No colour connection is present, so no colour generator can be contracted and no colour vertex exists. Every equation below is dimensionless in the Original Planck Units, and every quark sum carries the explicit factor three.
 
 **Step 1.** the singlet reduction removes one gauge generator (the unbroken electric charge) and two broken generators (eaten Goldstones), leaving the $3$ massive directions as constraints on the physical states in the unbroken description.
 
-**Step 2.** The twelve fermion species sit in five Weyl multiplets per generation: $Q_L=(3,2)_{1/6}$, $u_R^c=(\bar3,1)_{2/3}$, $d_R^c=(\bar3,1)_{-1/3}$, $L_L=(1,2)_{-1/2}$, $e_R^c=(1,1)_{-1}$. The colour multiplicity is three identical copies; it is not a gauge factor.
+**Step 2.** The twelve fermion species sit in five Weyl multiplets per generation: $Q_L=(3,2)_{1/6}$, $u_{R,c}=(\bar3,1)_{2/3}$, $d_{R,c}=(\bar3,1)_{-1/3}$, $L_L=(1,2)_{-1/2}$, $e_R^c=(1,1)_{-1}$. The colour multiplicity is three identical copies; it is not a gauge factor.
 
 **Step 3.** The gauge-invariant states are obtained by imposing the Gauss-law constraint on the total charge. For a state with $n$ species, the hypercharge constraint is $\sum_i Y_i n_i=0$ and the isospin constraint $\sum_i T^3_i n_i=0$ (with the appropriate signs for antiparticles and for the $L/R$ chirality).
 
@@ -67,7 +67,7 @@ The ledger records what the article counts and how each item enters the action.
 
 | item | entry in the Electroweak Model | colour role | status |
 |---|---|---|---|
-| gauge connections | $W^1,W^2,W^3,B$ (four real vectors) | none | kept |
+| gauge connections | $W_{1},W_{2},W_{3},B$ (four real vectors) | none | kept |
 | fermion species | six quark flavours and six lepton flavours | multiplicity $3$ on quarks only | kept |
 | scalar doublet | $H=(H^+,H^0)^T$, $Y=1/2$ | none | kept |
 | parameters | $g,g_{\mathrm Y},v,m_h$, nine fermion masses, four CKM parameters | none | $17$ total |
@@ -77,7 +77,7 @@ Applied to this article, the ledger gives: Chiral Fermions, Hypercharge and the 
 
 The count of parameters is stable under the choice of basis. One may use $(g,g_{\mathrm Y},v,m_h)$ or the equivalent broken-phase set $(e,M_W,M_Z,m_h)$ together with the tree-level relations $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$, $M_W=gv/2$ and $M_Z=M_W/\cos\theta_W$. The nine fermion masses and the four CKM parameters are common to both bases. A reader who changes basis must not add a parameter: the bases are invertible at tree level.
 
-The signs in the ledger follow from the covariant derivative $D_\mu=\partial_\mu-ig\tau^aW^a_\mu/2-ig_{\mathrm Y}YB_\mu$. The $\mathrm{SU}(2)_L$ generator is $T^a=\tau^a/2$ and the charge is $Q=T_3+Y$. In the broken basis the photon couples to $eQ$, the $Z$ to $g(T_3-\sin^2\theta_WQ)/\cos\theta_W$, and the $W^\pm$ to $g/\sqrt2$ acting on left-handed doublets. The quark current carries the extra factor three in the sum over degenerate colour copies; it carries no colour matrix.
+The signs in the ledger follow from the covariant derivative $D_\mu=\partial_\mu-ig\tau_{a}W_{a,\mu}/2-ig_{\mathrm Y}YB_\mu$. The $\mathrm{SU}(2)_L$ generator is $T_{a}=\tau_{a}/2$ and the charge is $Q=T_3+Y$. In the broken basis the photon couples to $eQ$, the $Z$ to $g(T_3-\sin^2\theta_WQ)/\cos\theta_W$, and the $W^\pm$ to $g/\sqrt2$ acting on left-handed doublets. The quark current carries the extra factor three in the sum over degenerate colour copies; it carries no colour matrix.
 
 ## Limits and Special Cases
 The article's statement is stable under the standard limiting operations of the category, and each limit removes a definite piece.
@@ -110,7 +110,7 @@ The article does not derive the numerical values of the couplings or masses; it 
 ## Summary of Notation
 | symbol | meaning in this article |
 |---|---|
-| $W^a_\mu$ | $\mathrm{SU}(2)_L$ connection, $a=1,2,3$ |
+| $W_{a,\mu}$ | $\mathrm{SU}(2)_L$ connection, $a=1,2,3$ |
 | $B_\mu$ | $\mathrm{U}(1)_Y$ connection |
 | $g$, $g_{\mathrm Y}$ | $\mathrm{SU}(2)_L$ and $\mathrm{U}(1)_Y$ couplings |
 | $\theta_W$ | weak mixing angle, $\tan\theta_W=g_{\mathrm Y}/g$ |

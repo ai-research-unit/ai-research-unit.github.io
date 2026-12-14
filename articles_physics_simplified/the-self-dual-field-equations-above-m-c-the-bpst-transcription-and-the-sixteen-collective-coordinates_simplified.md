@@ -6,7 +6,7 @@
 **Claim.** Self-duality is a first-order equation whose solutions solve the second-order one by the Bianchi identity; the BPST configuration is transcribed into the fifteen connections through an $\mathrm{SU}(2)$ subgroup, where it is exact — but the transcription is not a derivation, because the biquaternion norm is of rank two and a topological charge needs a cubic invariant, so the charge is imported from the fundamental trace of $\mathrm{SU}(4)$.
 
 $$
-F_{a,\imath\jmath}=\pm\tilde{F}_{a,\imath\jmath}\ \Longrightarrow\ \sum_{\imath}\varepsilon_{\imath}D_{\imath}F_{a,\imath\jmath}=0,\qquad A^a_{\imath}=\frac{2\eta^a_{\imath\nu}x_{\nu}}{x^2+\rho^2},\qquad S_E=\frac{8\pi^2}{g_4^2},\qquad 16\ \text{moduli}
+F_{a,\imath\jmath}=\pm\tilde{F}_{a,\imath\jmath}\ \Longrightarrow\ \sum_{\imath}\varepsilon_{\imath}D_{\imath}F_{a,\imath\jmath}=0,\qquad A_{a,\imath}=\frac{2\eta_{a,\imath\nu}x_{\nu}}{x^2+\rho^2},\qquad S_E=\frac{8\pi^2}{g_4^2},\qquad 16\ \text{moduli}
 $$
 
 ## The Load-Bearing Ideas
@@ -24,7 +24,7 @@ So self-duality is a stronger equation and a smaller solution space, and its vir
 ### 2. The BPST solution, transcribed
 
 $$
-A^a_{\imath}=\frac{2\eta^a_{\imath\nu}x_{\nu}}{x^2+\rho^2},\qquad F^a_{\imath\jmath}=-\frac{4\eta^a_{\imath\jmath}\rho^2}{\bigl(x^2+\rho^2\bigr)^2},\qquad \int d^4x\,\tfrac14F^a_{\imath\jmath}F^a_{\imath\jmath}=\frac{8\pi^2}{g^2},
+A_{a,\imath}=\frac{2\eta_{a,\imath\nu}x_{\nu}}{x^2+\rho^2},\qquad F_{a,\imath\jmath}=-\frac{4\eta_{a,\imath\jmath}\rho^2}{\bigl(x^2+\rho^2\bigr)^2},\qquad \int d^4x\,\tfrac14F_{a,\imath\jmath}F_{a,\imath\jmath}=\frac{8\pi^2}{g^2},
 $$
 
 with $\eta$ 't Hooft's symbol, $x$ the Euclidean coordinate and $\rho$ the instanton size: the field is concentrated in a shell of thickness $\rho$ at the origin, and its action is independent of $\rho$ — that $\rho$-independence is the dilatation modulus and the reason the moduli space has a scale direction at all.

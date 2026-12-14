@@ -48,7 +48,7 @@ Integrability is the test this corner passes best. A fitted equation of state vi
 The first operator above dimension four is a two-gradient scalar, and its pressure is a divergence.
 
 $$
-\mathcal{L}_{5}=\frac{\kappa}{\Lambda^{2}}\bigl(\partial_{\imath}\rho\bigr)\bigl(\partial^{\imath}\rho\bigr)
+\mathcal{L}_{5}=\frac{\kappa}{\Lambda^{2}}\bigl(\partial_{\imath}\rho\bigr)\bigl(\partial_{\imath}\rho\bigr)
 \ \Longrightarrow\
 p_{5}=\frac{\kappa}{\Lambda^{2}}\Bigl(\bigl(\partial\rho\bigr)^{2}-2\rho\,\partial^{2}\rho\Bigr),
 $$

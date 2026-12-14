@@ -7,7 +7,7 @@
 
 ## The Load-Bearing Ideas
 
-1. **Generating functional:** $Z$ integrates over $W^a,B,H,\psi,\bar\psi$ with gauge-fixing, ghost terms and sources; the quark measure carries three identical copies and no colour gauge field.
+1. **Generating functional:** $Z$ integrates over $W_{a},B,H,\psi,\bar\psi$ with gauge-fixing, ghost terms and sources; the quark measure carries three identical copies and no colour gauge field.
 2. **Three vector propagators:** photon $-ig_{\mu\nu}/(q^2+i\epsilon)$; $Z$ and $W$ Proca propagators $-i(g_{\mu\nu}-q_\mu q_\nu/M^2)/(q^2-M^2+i\epsilon)$; $R_\xi$ replaces the longitudinal piece.
 3. **Matter propagators:** fermion $i\bigl(i\sum_\mu q_\mu L_{e_\mu}R_{\vec e_{\mathrm{spt}(\mu)}}+m_f\bigr)/(q^2-m_f^2+i\epsilon)$, Higgs $i/(q^2-m_h^2+i\epsilon)$, and $\mathrm{SU}(2)_L$ ghost $i/(q^2-\xi_WM_W^2+i\epsilon)$.
 4. **Colour multiplicity:** closed quark loops and quark sums carry factor $3$; there is no colour propagator or colour ghost.
@@ -22,7 +22,7 @@ The following relations are the exact ones preserved from the full article; they
 
 | relation | content |
 |---|---|
-| gauge content | four connections $W^1,W^2,W^3,B$; twelve species; one doublet |
+| gauge content | four connections $W_{1},W_{2},W_{3},B$; twelve species; one doublet |
 | colour | multiplicity $3$ on quark sums only; no colour connection |
 | parameter count | $17=4+9+4$ in the broken basis |
 | in unitary gauge; in $R_\xi$ gauges the longitudinal numerator is replaced by $-i(g_{\mu\nu}-(1-\xi)q_\mu q_\nu/(q^2-\xi M^2))/(q^2-M^2+i\epsilon)$. The fermion propagator is $S_f(q)=i\bigl(i\sum_\mu q_\mu L_{e_\mu}R_{\vec e_{\mathrm{spt}(\mu)}}+m_f\bigr)/(q^2-m_f^2+i\epsilon)$; the ghost propagator is $i/(q^2-\xi M^2+i\epsilon)$ for the adjoint $\mathrm{SU}(2)_L$ ghosts. | preserved relation |

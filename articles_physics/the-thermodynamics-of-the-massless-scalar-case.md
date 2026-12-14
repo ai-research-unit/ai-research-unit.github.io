@@ -124,7 +124,7 @@ a dependence on a background the thermodynamic state does not fix; the amplitude
 everywhere else in the category.
 
 **The trace identity, thermodynamically.** At tree level $\rho-3p=0$ for the whole bath: the fluid is conformal and
-its stress is traceless, which is the finite-temperature form of $T^{\mu}_{\ \mu}=0$. At one loop
+its stress is traceless, which is the finite-temperature form of $T_{\mu,\mu}=0$. At one loop
 $\rho-3p\neq0$, by an amount proportional to the beta functions; that is the anomaly's thermodynamic face, and it is
 the same number as the potential's scale dependence.
 

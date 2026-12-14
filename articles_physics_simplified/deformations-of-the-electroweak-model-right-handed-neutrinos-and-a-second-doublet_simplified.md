@@ -22,7 +22,7 @@ The following relations are the exact ones preserved from the full article; they
 
 | relation | content |
 |---|---|
-| gauge content | four connections $W^1,W^2,W^3,B$; twelve species; one doublet |
+| gauge content | four connections $W_{1},W_{2},W_{3},B$; twelve species; one doublet |
 | colour | multiplicity $3$ on quark sums only; no colour connection |
 | parameter count | $17=4+9+4$ in the broken basis |
 | and for the two-doublet deformation, the potential $$ V(H_1,H_2)=m_{11}^2H_1^\dagger H_1+m_{22}^2H_2^\dagger H_2 -\big(m_{12}^2H_1^\dagger H_2+\mathrm{h.c.}\big) +\frac{\lambda_1}{2}(H_1^\dagger H_1)^2+\frac{\lambda_2}{2}(H_2^\dagger H_2)^2+\lambda_3(H_1^\dagger H_1)(H_2^\dagger H_2)+\lambda_4|H_1^\dagger H_2|^2+\cdots . $$ | preserved relation |

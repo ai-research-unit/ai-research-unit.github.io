@@ -26,7 +26,7 @@ $$
 \quad
 \frac{\omega'}{\omega}=\frac{1}{1+(\omega/m_e)(1-\cos\theta)}.
 $$
-For a quark, the same formula applies with $m_f$ and $Q_f^2$, and the coloured final quark fragments into a jet. At one higher order $\gamma q\to\gamma q g$ carries an extra $g_s$; the colour analogue $gq\to gq$ has colour factors $(T^aT^b)_{ij}$ and $(T^bT^a)_{ij}$.
+For a quark, the same formula applies with $m_f$ and $Q_f^2$, and the coloured final quark fragments into a jet. At one higher order $\gamma q\to\gamma q g$ carries an extra $g_s$; the colour analogue $gq\to gq$ has colour factors $(T_{a}T_{b})_{ij}$ and $(T_{b}T_{a})_{ij}$.
 
 ### 3. Radiative corrections
 The one-loop electron anomalous magnetic moment is

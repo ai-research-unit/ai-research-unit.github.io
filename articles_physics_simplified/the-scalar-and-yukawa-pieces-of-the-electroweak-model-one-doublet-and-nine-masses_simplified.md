@@ -9,7 +9,7 @@
 
 1. **Doublet:** $H$ has $Y=1/2$, four real components; after breaking three are Goldstones and one is the physical Higgs $h$.
 2. **Potential:** $v^2=\mu^2/\lambda$, $m_h^2=2\lambda v^2$; the minimum supplies the tree-level vector masses and the scalar self-couplings.
-3. **Yukawa matrices:** $Y^u,Y^d,Y^e$ couple $Q_L$ and $L_L$ to the right-handed singlets via $H$ and $\tilde H=i\tau^2H^*$; quark terms carry colour multiplicity three.
+3. **Yukawa matrices:** $Y^u,Y^d,Y^e$ couple $Q_L$ and $L_L$ to the right-handed singlets via $H$ and $\tilde H=i\tau_{2}H^*$; quark terms carry colour multiplicity three.
 4. **Mass spectrum:** $m_f=y_fv/\sqrt2$ gives nine masses (six quarks, three charged leptons), three CKM angles and one CP phase; $h\bar ff$ coupling is $m_f/v$.
 5. **No neutrino mass:** no $\nu_R$ and no neutrino Yukawa; the three neutrinos stay massless. $hAA$ is absent at tree level.
 
@@ -22,7 +22,7 @@ The following relations are the exact ones preserved from the full article; they
 
 | relation | content |
 |---|---|
-| gauge content | four connections $W^1,W^2,W^3,B$; twelve species; one doublet |
+| gauge content | four connections $W_{1},W_{2},W_{3},B$; twelve species; one doublet |
 | colour | multiplicity $3$ on quark sums only; no colour connection |
 | parameter count | $17=4+9+4$ in the broken basis |
 | One complex doublet with $Y=1/2$; four real components, three Goldstones and one physical $h$. | preserved relation |

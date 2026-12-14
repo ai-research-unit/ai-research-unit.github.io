@@ -27,7 +27,7 @@ $$
 \qquad \mathrm{tr}\,U=\sum_{\imath=1}^{3}e^{i\theta_{\mathrm{pha},i}},\qquad \lvert\mathrm{tr}\,U\rvert\le3\;}
 $$
 
-**Standing.** $N_c=3$ imported; $A^-=A^a_-T^a$ in the fundamental; the path is the light-like line at fixed
+**Standing.** $N_c=3$ imported; $A^-=A_{-,a}T_{a}$ in the fundamental; the path is the light-like line at fixed
 $x_\perp$. The three phases $\theta_{\mathrm{pha},i}$ are the eigenvalues' phases.
 
 ## The Chain
@@ -42,7 +42,7 @@ required because the fields at different $x^+$ do not commute: $[A^-(x_1),A^-(x_
 states; the cross section is its modulus squared, traced over the colours. So the chain ends in a trace of a product.
 
 **Why the phase is a matrix.** A single scattering gives $1+ig_s\int A^-$: the identity plus a matrix. Two scatterings
-give a product of two such factors, and the product's antisymmetric part is the commutator, which is the $f^{ab}$ term.
+give a product of two such factors, and the product's antisymmetric part is the commutator, which is the $f_{ab}$ term.
 So the second order is where the non-abelian content enters the chain.
 
 **What the eikonal approximation gave up.** It gave up the parton's transverse motion during the passage, which is
@@ -61,7 +61,7 @@ term, and not negligible.
 
 **The exponentiated singlet solution.** For a colour singlet the product's trace reduces to a sum of phases and
 exponentiates; the article on colour transparency is where that is used. The octet does not, and the difference is the
-$f^{ab}$ term.
+$f_{ab}$ term.
 
 **The eigenvalues' picture.** $\mathrm{tr}\,U=\sum_ie^{i\theta_{\mathrm{pha},i}}$ with three phases. A measurement of the trace's
 modulus is a measurement of the phases' spread, and the spread is the colour rotation the target imposed.
@@ -139,7 +139,7 @@ is the corner's other end.
 4. **The phases' count.** Three eigenvalues for $N_c=3$; a general $\mathrm{SU}(3)$ element has eight parameters and the
    Wilson line explores all of them.
 5. **The generators' count.** Eight, from $N_c^2-1=8$.
-6. **The commutator's coefficient.** $f^{ab}$ with $f^{123}=1$: the structure constants are what make the second term
+6. **The commutator's coefficient.** $f_{ab}$ with $f_{123}=1$: the structure constants are what make the second term
    non-zero.
 
 ## Summary
@@ -158,7 +158,7 @@ invariance on its own. The line is covariant along a path, and the path is the e
 | Symbol | Meaning |
 |---|---|
 | $U(x_\perp)$ | the Wilson line at transverse position $x_\perp$ |
-| $A^-$ | the light-cone component of the field, $A^a_-T^a$ |
+| $A^-$ | the light-cone component of the field, $A_{-,a}T_{a}$ |
 | $\mathcal P$ | path ordering |
 | $\theta_{\mathrm{pha},i}$ | the three eigenvalue phases |
 | $N_c$ | $3$ |

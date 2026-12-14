@@ -28,7 +28,7 @@ $$
 g_{B-L}^2=\tfrac38\,g_4^2\quad\text{at }M_{\mathrm{VR}} ,
 $$
 
-which is a trace identity, $\operatorname{tr}(T^{15})^2=\tfrac12$, and not a dynamical statement. With that identity in place the system closes, and what comes out is a value for $g_R$.
+which is a trace identity, $\operatorname{tr}(T_{15})^2=\tfrac12$, and not a dynamical statement. With that identity in place the system closes, and what comes out is a value for $g_R$.
 
 **1.3 One output.** The output is $g_R$, and *The One Scale* shows that the output is a function of the scale rather than a number the theory fixes. A value that moves with a choice must not be quoted as though it were a prediction.
 
@@ -72,7 +72,7 @@ $$
 \sin^2\theta_W(M_{U})=\frac{e^2}{g_L^2}=\frac38 .
 $$
 
-2.4 The same sum from generators. Write $Y=q\,T^{15}+t\,T_{3R}$ and read the coefficients off the charges. The expansion gives the identical sum, and it must: the first route uses the normalisation of a generator, the second uses its expansion, and a framework in which they disagreed would have a wrong normalisation somewhere.
+2.4 The same sum from generators. Write $Y=q\,T_{15}+t\,T_{3R}$ and read the coefficients off the charges. The expansion gives the identical sum, and it must: the first route uses the normalisation of a generator, the second uses its expansion, and a framework in which they disagreed would have a wrong normalisation somewhere.
 
 $$
 \frac{1}{g_Y^2}=\frac{q^2}{g_4^2}+\frac{1}{g_R^2}
@@ -283,7 +283,7 @@ The Yukawa sector answers the same question by counting. The one-bidoublet condi
 | $M_{\mathrm{VR}}$ | the restructuring scale |
 | $M_{U}$ | the extra scale of the variant, above $M_{\mathrm{VR}}$ |
 | $c_2$, $c_4$ | the one-loop coefficients of the two factors, $\tfrac{19}{6}$ and $\tfrac{32}{3}$ |
-| $T^{15}$ | the fifteenth $\mathrm{SU}(4)$ Cartan, the $B-L$ generator |
+| $T_{15}$ | the fifteenth $\mathrm{SU}(4)$ Cartan, the $B-L$ generator |
 | $M_X$ | the leptoquark mass, $4g_4v_C$ |
 
 ## Further Reading

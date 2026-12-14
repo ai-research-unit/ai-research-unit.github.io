@@ -74,7 +74,7 @@ correlator by the same factor, which the measure absorbs.
 
 | object | the parent, $g_{4}\neq0$ | the case, $g_{4}=0$ |
 | --- | --- | --- |
-| connection operator | $\Box\delta^{ab}+g_{4}[A,\cdot]^{ab}$ | $\Box\,\delta^{ab}$ |
+| connection operator | $\Box\delta_{ab}+g_{4}[A,\cdot]^{ab}$ | $\Box\,\delta_{ab}$ |
 | ghost operator | $\bar c\,(\Box+g_{4}A)\,c$ | $\bar c\,\Box\,c$ |
 | the two determinants | functionals of the background | constants |
 | the gauge counterterm | $\propto\operatorname{tr}F^{2}$, with $b_{0}=34/3$ | empty |

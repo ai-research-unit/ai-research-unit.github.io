@@ -100,7 +100,7 @@ The signs are the physical content: a scalar quartic and an abelian connection c
 
 **A merger is not a fixed point.** Two zeros of a beta function can approach, touch and disappear as a parameter varies; the quartic coupling in $d=4-\epsilon$ is the standard case, where a second zero appears at two loops, the two move together as $\epsilon$ grows, and above a critical value there are none. At the touch the derivative vanishes, so the eigenvalue classification of item 5 gives zero instead of a sign and the leading behaviour is cubic. Such a point is a **quasi-fixed point**: a zero of higher order, whose infrared behaviour must be read from the next term.
 
-**The algebra is not noncommutative spacetime.** Noncommutative *spacetime* does destroy fixed points, because a dimensionful $\theta^{\mu\nu}$ sets a scale no rescaling removes. The biquaternion product is noncommutative in a different sense: its structure constants are dimensionless and it has no deformation parameter, so the obstruction does not apply. The objection is raised regularly against this corpus and the answer is that the two noncommutativities are different objects.
+**The algebra is not noncommutative spacetime.** Noncommutative *spacetime* does destroy fixed points, because a dimensionful $\theta_{\mu\nu}$ sets a scale no rescaling removes. The biquaternion product is noncommutative in a different sense: its structure constants are dimensionless and it has no deformation parameter, so the obstruction does not apply. The objection is raised regularly against this corpus and the answer is that the two noncommutativities are different objects.
 
 ### 7. Does the regulator respect the two sectors?
 

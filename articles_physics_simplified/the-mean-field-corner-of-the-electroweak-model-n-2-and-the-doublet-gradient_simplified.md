@@ -22,12 +22,12 @@ The following relations are the exact ones preserved from the full article; they
 
 | relation | content |
 |---|---|
-| gauge content | four connections $W^1,W^2,W^3,B$; twelve species; one doublet |
+| gauge content | four connections $W_{1},W_{2},W_{3},B$; twelve species; one doublet |
 | colour | multiplicity $3$ on quark sums only; no colour connection |
 | parameter count | $17=4+9+4$ in the broken basis |
 | the gradient expansion keeps the two-derivative term; higher-derivative terms are suppressed by the cutoff scale. | preserved relation |
 | The doublet $H=(H^+,H^0)$ has $N=2$ complex components, equivalently four real scalar fields. In the unbroken phase the global symmetry is $O(4)\simeq\mathrm{SU}(2)_L\times\mathrm{SU}(2)_R$ (with hypercharge embedded), and the mean-field order parameter is the vector of four real fields. | preserved relation |
-| The gradient term is fixed by gauge invariance and the wave-function renormalization: $Z\,|D_\mu H|^2$ with $D_\mu=\partial_\mu-ig\tau^aW^a_\mu/2-ig_{\mathrm Y}Y B_\mu$. | preserved relation |
+| The gradient term is fixed by gauge invariance and the wave-function renormalization: $Z\,|D_\mu H|^2$ with $D_\mu=\partial_\mu-ig\tau_{a}W_{a,\mu}/2-ig_{\mathrm Y}Y B_\mu$. | preserved relation |
 
 The qualifications are the same as in the full article: colour is not gauged, the dimension-four cut excludes higher-dimensional operators, the Standard Model parent is not edited, and the numerical values of the parameters are inputs rather than predictions.
 

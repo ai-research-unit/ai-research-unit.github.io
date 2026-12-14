@@ -6,7 +6,7 @@
 **Claim.** Corner 3, after $\varepsilon_{\mathrm{cls}}\to0$ and $v\to0$, describes a trajectory by a colour Lorentz force plus a charge precession. The spin's precession in the same limit carries a Thomas half, $\tfrac12$, from the accelerating frame; the colour's carries none, because a colour charge defines no rest frame. The twin is structural: same shape, different coefficient, and the $\tfrac12$ and the $C_A/C_F$ ratio cannot be swapped.
 
 $$
-\boxed{\;\frac{dp^\mu}{d\tau}=g_sT^aF^{a\mu\nu}u_\nu,\qquad \frac{dQ^a}{d\tau}=-g_sf^{abc}u^\mu A^b_\mu Q^c;
+\boxed{\;\frac{dp_{\mu}}{d\tau}=g_sT_{a}F_{a,\mu\nu}u_\nu,\qquad \frac{dQ_{a}}{d\tau}=-g_sf_{abc}u_{\mu} A_{b,\mu} Q_{c};
 \qquad \omega_{\text{colour}}=g_sB,\quad \omega_{\text{spin}}\sim\frac{g_sB}{2m}\;}
 $$
 We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
@@ -27,7 +27,7 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 Momentum moves the particle and the charge rotates; neither is optional, because a moving charge whose direction did not follow the field would violate the field's equation.
 
 ### 2. Why the charge must precess
-$\sum_aQ^aQ^a$ is conserved since $f^{abc}$ is antisymmetric, and the direction follows the field. The coupling is to a changing direction in colour space.
+$\sum_aQ_{a}Q_{a}$ is conserved since $f_{abc}$ is antisymmetric, and the direction follows the field. The coupling is to a changing direction in colour space.
 
 ### 3. Where the Thomas half comes from
 The spinning particle's rest frame accelerates, and the frame's rotation subtracts half the naive spin–orbit precession. It is kinematic and universal.
@@ -42,7 +42,7 @@ $\tfrac12$ belongs to the spin; $C_A/C_F$ belongs to the colour. Moving either t
 At $g_s=1.5$, $B=5.34\times10^{-40}$: $\omega_{\text{colour}}=2.45\times10^{-20}$, $\omega_{\text{spin}}=8.17\times10^{-21}$ at $m=4.90\times10^{-20}$. The ratio is $3$: mass slows the spin and not the colour.
 
 ### 7. The abelian limit is not smooth
-At $f^{abc}=0$ the colour precession vanishes while the Thomas half survives. The twin exists only non-abelianly.
+At $f_{abc}=0$ the colour precession vanishes while the Thomas half survives. The twin exists only non-abelianly.
 
 ### 8. The adjoint's scaling
 A gluon's charge precesses with adjoint generators, scaling the frequency by $C_A/C_F=\tfrac94$.

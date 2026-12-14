@@ -62,7 +62,7 @@ so the equation of state is a function of the labels alone and the sound speed i
 The tower's first scalar entry with two gradients of the density, in flow variables, is a stress.
 
 $$
-\frac{1}{\Lambda^{2}}\operatorname{tr}\bigl(D_{\imath}D_{\jmath}\Xi\bigr)^{\dagger}\bigl(D^{\imath}D^{\jmath}\Xi\bigr)
+\frac{1}{\Lambda^{2}}\operatorname{tr}\bigl(D_{\imath}D_{\jmath}\Xi\bigr)^{\dagger}\bigl(D_{\imath}D_{\jmath}\Xi\bigr)
 \quad\longrightarrow\quad
 \sigma_{\imath\jmath}=\frac{\kappa}{\Lambda^{2}}\Bigl(\partial_{\imath}\partial_{\jmath}\rho-\delta_{\imath\jmath}\,\partial^{2}\rho\Bigr),
 $$

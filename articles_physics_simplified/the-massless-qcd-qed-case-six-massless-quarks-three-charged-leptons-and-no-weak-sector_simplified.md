@@ -23,7 +23,7 @@ Quark electric charges are $2/3$ and $-1/3$; charged leptons carry $-1$. The the
 $$
 \boxed{\;
 \mathcal L_{\mathrm{QCD+QED}}^{(m_f=0)}
-=-\frac14G^A_{\mu\nu}G^{A\mu\nu}-\frac14F_{\mu\nu}F^{\mu\nu}
+=-\frac14G_{A,\mu\nu}G_{A,\mu\nu}-\frac14F_{\mu\nu}F_{\mu\nu}
 +\sum_{q=1}^6\bar q\,\mathbf D\,q+\sum_{\ell=e,\mu,\tau}\bar\ell\,\mathbf D\ell,
 \quad g_s,e,\quad \theta_{\mathrm{QCD}}=0.\;}
 $$

@@ -49,7 +49,7 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 
 ## What the One-Particle Category Does
 
-**The equations are wave equations.** The category writes the Klein–Gordon equation as $(\Box_\Phi-4\pi^{2}\nu_m^{2})\tilde\Xi=0$, the Dirac equation as the chiral pair $\tilde\nabla_\Phi\tilde\Xi_R=2\pi\nu_m\tilde\Xi_L$ and $(\tilde\nabla_\Phi)^{\natural}\tilde\Xi_L=2\pi\nu_m\tilde\Xi_R$, and the Proca equation as $\tilde\nabla_\Phi\tilde F=4\pi^{2}\nu_m^{2}\tilde A_\Phi$ with $\partial_{\imath} A^{\imath}=0$. Each is an equation for one element of the algebra. None is an operator-valued field.
+**The equations are wave equations.** The category writes the Klein–Gordon equation as $(\Box_\Phi-4\pi^{2}\nu_m^{2})\tilde\Xi=0$, the Dirac equation as the chiral pair $\tilde\nabla_\Phi\tilde\Xi_R=2\pi\nu_m\tilde\Xi_L$ and $(\tilde\nabla_\Phi)^{\natural}\tilde\Xi_L=2\pi\nu_m\tilde\Xi_R$, and the Proca equation as $\tilde\nabla_\Phi\tilde F=4\pi^{2}\nu_m^{2}\tilde A_\Phi$ with $\partial_{\imath} A_{\imath}=0$. Each is an equation for one element of the algebra. None is an operator-valued field.
 
 **The Klein–Gordon article states the defect itself.** It says the equation is second order in time, has two frequency branches, has a non-positive conserved density, and therefore admits no one-particle interpretation. It names the standard resolution: read $\tilde\Xi$ and $\tilde\Xi^*$ as field operators that annihilate and create the particle and the antiparticle. The biquaternion form does not change that resolution.
 

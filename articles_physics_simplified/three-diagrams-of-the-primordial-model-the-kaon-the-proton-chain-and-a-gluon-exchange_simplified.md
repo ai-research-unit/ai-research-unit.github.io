@@ -32,7 +32,7 @@ The external state: $K_L$ is the odd combination of $K^0=d\bar s$ and $\bar K^0=
 In the model's indices, where the diagram becomes a matrix statement: $d$ and $s$ are both spatial-line states with $B-L=+\tfrac13$ and $\mu$ and $e$ both lepton-line states with $B-L=-1$, so each quark leg needs an entry carrying $\Delta(B-L)=-\tfrac43$ into the lepton, and the only entries with that value are the six mixed planes. Two legs, two vertices, two entries, one index:
 
 $$
-d^a\ \xrightarrow{A_{ta}}\ e^-,\qquad s^a\ \xrightarrow{A_{ta}}\ \mu_-,\qquad \text{the same } a\in\{r,g,b\}\ \text{for both},
+d_{a}\ \xrightarrow{A_{ta}}\ e^-,\qquad s_{a}\ \xrightarrow{A_{ta}}\ \mu_-,\qquad \text{the same } a\in\{r,g,b\}\ \text{for both},
 $$
 
 and the same-index condition is the whole of the group factor.
@@ -56,7 +56,7 @@ $$
 Why three vertices and not one: each leptoquark vertex converts one quark into one lepton and carries away $B-L=\pm\tfrac43$, and a proton has three quarks, so the leading diagram has three vertices. The alternative — one vertex converting two quarks at once — needs a diquark coupling, and the fifteen's triplets carry $B-L=\pm\tfrac43$ while a $qq$ pair carries $+\tfrac23$, so no entry of the fifteen supplies it.
 
 $$
-u^a\to e^+,\qquad u^b\to e^+,\qquad d^c\to\nu,\qquad a\neq b\neq c,
+u_{a}\to e^+,\qquad u_{b}\to e^+,\qquad d_{c}\to\nu,\qquad a\neq b\neq c,
 $$
 
 and the indices must be distinct because the three quarks of a proton are in an antisymmetric triplet state; the three vertices therefore use three different mixed planes, contracted with the proton's $\epsilon_{abc}$ and the final state's — that contraction is where the power of $M_X$ comes from and where the group factor differs from the kaon's: three lines, three different addresses, one antisymmetric invariant.

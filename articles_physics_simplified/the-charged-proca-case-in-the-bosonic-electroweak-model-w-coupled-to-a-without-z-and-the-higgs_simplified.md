@@ -7,7 +7,7 @@
 
 ## The Load-Bearing Ideas
 
-1. **Density.** $\mathcal L_{\mathrm{Proca}}=-\frac14F^2-\frac12W^+_{\mu\nu}W^{-\mu\nu}+M_W^2W^+_\mu W^{-\mu}+ieA_\mu(W^+_\nu W^{-\nu\mu}-W^-_\nu W^{+\nu\mu})+\text{quartic}$.
+1. **Density.** $\mathcal L_{\mathrm{Proca}}=-\frac14F^2-\frac12W^+_{\mu\nu}W_{-,\mu\nu}+M_W^2W^+_\mu W_{-,\mu}+ieA_\mu(W^+_\nu W_{-,\nu\mu}-W^-_\nu W_{+,\nu\mu})+\text{quartic}$.
 2. **Deleted.** $Z$, scalar doublet, Higgs, Goldstones; no spin-half, no colour.
 3. **Parameters.** $e$ and $M_W$.
 4. **Proca obstruction.** Longitudinal propagator $q_\mu q_\nu/M_W^2$ grows with energy; no Goldstone/Higgs partner; unitarity fails above $M_W$.
@@ -17,7 +17,7 @@
 
 The photon remains massless and the electromagnetic current is conserved. The charged vector current is conserved only in the massless limit.
 
-The charged Proca case keeps $W^\pm$ and the photon $A$ with density $-\frac14F^2-\frac12|D W-D W|^2+M_W^2W^+W^-$, where $D_\mu W^\pm_\nu=\partial_\mu W^\pm_\nu\mp ieA_\mu W^\pm_\nu$ generates the $AWW$ triple and $AAWW$ quartic vertices; the parameters are $e$ and $M_W$. It deletes the $Z$, the scalar doublet, the Higgs and the Goldstones, leaves $\mathrm{U}(1)_{\mathrm{em}}$ as an exact gauge symmetry of the massless part, and has no spin-half or colour fields. The Proca mass term breaks local gauge invariance explicitly, so the Ward identity $q^\mu\mathcal M_\mu=0$ fails; the longitudinal polarization $\varepsilon_L^\mu\sim p^\mu/M_W$ makes the longitudinal $W^+W^-\to W^+W^-$ amplitude grow as $E^2/M_W^2$, and without a Goldstone/Higgs partner unitarity is violated around $M_W$. The theory is therefore an effective theory with cutoff $\Lambda\lesssim M_W$, not a complete renormalisable quantum field theory; it can be viewed as the large-Higgs-mass limit of the bosonic electroweak model below the cutoff. The physical states are the photon (two polarisations) and $W^\pm$ (three each), total $8$; the unitary-gauge Proca propagator is $-i(g_{\mu\nu}-p_\mu p_\nu/M_W^2)/(p^2-M_W^2+i\epsilon)$. The global electromagnetic charge is conserved, and the charged vector current is conserved ordinarily, but the longitudinal amplitude is unprotected.
+The charged Proca case keeps $W^\pm$ and the photon $A$ with density $-\frac14F^2-\frac12|D W-D W|^2+M_W^2W^+W^-$, where $D_\mu W^\pm_\nu=\partial_\mu W^\pm_\nu\mp ieA_\mu W^\pm_\nu$ generates the $AWW$ triple and $AAWW$ quartic vertices; the parameters are $e$ and $M_W$. It deletes the $Z$, the scalar doublet, the Higgs and the Goldstones, leaves $\mathrm{U}(1)_{\mathrm{em}}$ as an exact gauge symmetry of the massless part, and has no spin-half or colour fields. The Proca mass term breaks local gauge invariance explicitly, so the Ward identity $q_{\mu}\mathcal M_\mu=0$ fails; the longitudinal polarization $\varepsilon_{L,\mu}\sim p_{\mu}/M_W$ makes the longitudinal $W^+W^-\to W^+W^-$ amplitude grow as $E^2/M_W^2$, and without a Goldstone/Higgs partner unitarity is violated around $M_W$. The theory is therefore an effective theory with cutoff $\Lambda\lesssim M_W$, not a complete renormalisable quantum field theory; it can be viewed as the large-Higgs-mass limit of the bosonic electroweak model below the cutoff. The physical states are the photon (two polarisations) and $W^\pm$ (three each), total $8$; the unitary-gauge Proca propagator is $-i(g_{\mu\nu}-p_\mu p_\nu/M_W^2)/(p^2-M_W^2+i\epsilon)$. The global electromagnetic charge is conserved, and the charged vector current is conserved ordinarily, but the longitudinal amplitude is unprotected.
 
 ## Five-Sentence Summary
 

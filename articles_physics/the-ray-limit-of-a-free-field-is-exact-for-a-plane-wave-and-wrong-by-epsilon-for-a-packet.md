@@ -89,7 +89,7 @@ characteristics are straight.
 $K(k)=0$ is the eikonal equation, and the rays are the bicharacteristics of the symbol:
 
 $$
-\frac{\mathrm dx^{\mu}}{\mathrm d\tau}=2k^{\mu},
+\frac{\mathrm dx_{\mu}}{\mathrm d\tau}=2k_{\mu},
 \qquad
 \frac{\mathrm dk_{\mu}}{\mathrm d\tau}=-\partial_{\mu}K(k)=0 .
 $$

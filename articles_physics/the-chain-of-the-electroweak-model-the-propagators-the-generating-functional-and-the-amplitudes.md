@@ -28,7 +28,7 @@ The path integral is
 $$
 Z[J,\bar\eta,\eta]
 =\int\mathcal D W\,\mathcal D B\,\mathcal D H\,\mathcal D\psi\,\mathcal D\bar\psi\,
-\exp\left[i\int d^4x\left(\mathcal L_{\mathrm{EW}}+\mathcal L_{\mathrm{gf}}+\mathcal L_{\mathrm{gh}}+J_\mu^aW^{a\mu}+J^B_\mu B^\mu+\bar\eta\psi+\bar\psi\eta\right)\right],
+\exp\left[i\int d^4x\left(\mathcal L_{\mathrm{EW}}+\mathcal L_{\mathrm{gf}}+\mathcal L_{\mathrm{gh}}+J_{\mu,a}W_{a,\mu}+J_{B,\mu} B_{\mu}+\bar\eta\psi+\bar\psi\eta\right)\right],
 $$
 
 with a factor three for the three degenerate colour copies in the quark measure (or equivalently three identical quark fields with no colour interaction). The gauge-fixing and ghost terms remove the overcounting of gauge orbits. The Schwinger–Dyson equations follow from invariance of the measure and give the Ward and Slavnov–Taylor identities among Green's functions. Sources for the ghost fields and for the Nakanishi–Lautrup fields complete the BRST doublets; physical amplitudes are independent of the sources and of $\xi$.
@@ -44,7 +44,7 @@ The generating functional of connected Green's functions is $W=-i\ln Z$, and the
 | $W^\pm_\mu$ | $-i(g_{\mu\nu}-q_\mu q_\nu/M_W^2)/(q^2-M_W^2+i\epsilon)$ | $M_W$ | none |
 | fermion $\psi_f$ | $i\bigl(i\sum_\mu q_\mu L_{e_\mu}R_{\vec e_{\mathrm{spt}(\mu)}}+m_f\bigr)/(q^2-m_f^2+i\epsilon)$ | $m_f$ | $3$ for quark flavour sums, $1$ for leptons |
 | Higgs $h$ | $i/(q^2-m_h^2+i\epsilon)$ | $m_h$ | none |
-| $\mathrm{SU}(2)_L$ ghost $c^a$ | $i/(q^2-\xi_WM_W^2+i\epsilon)$ | $\sqrt{\xi_W}M_W$ | none |
+| $\mathrm{SU}(2)_L$ ghost $c_{a}$ | $i/(q^2-\xi_WM_W^2+i\epsilon)$ | $\sqrt{\xi_W}M_W$ | none |
 
 The three display propagators in the boxed answer are the photon, $Z$ and $W$; the scalar and fermion propagators are added for completeness. A closed quark loop is multiplied by three because of the degenerate copies; an external quark state is summed over three copies. There is no colour propagator, since no colour generator appears in the action.
 
@@ -67,7 +67,7 @@ $$
 \;}
 $$
 
-The conventions are those fixed at the head of the category: the gauge group is $\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$ with four connections $W^1,W^2,W^3,B$; the fermion list is twelve species with colour entering only as multiplicity three on every quark line; the scalar is one complex doublet $H$ with $Y_H=1/2$; and the truncation is dimension four. No colour connection is present, so no colour generator can be contracted and no colour vertex exists. Every equation below is dimensionless in the Original Planck Units, and every quark sum carries the explicit factor three.
+The conventions are those fixed at the head of the category: the gauge group is $\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$ with four connections $W_{1},W_{2},W_{3},B$; the fermion list is twelve species with colour entering only as multiplicity three on every quark line; the scalar is one complex doublet $H$ with $Y_H=1/2$; and the truncation is dimension four. No colour connection is present, so no colour generator can be contracted and no colour vertex exists. Every equation below is dimensionless in the Original Planck Units, and every quark sum carries the explicit factor three.
 
 **Step 1.** in unitary gauge; in $R_\xi$ gauges the longitudinal numerator is replaced by $-i(g_{\mu\nu}-(1-\xi)q_\mu q_\nu/(q^2-\xi M^2))/(q^2-M^2+i\epsilon)$. The fermion propagator is $S_f(q)=i\bigl(i\sum_\mu q_\mu L_{e_\mu}R_{\vec e_{\mathrm{spt}(\mu)}}+m_f\bigr)/(q^2-m_f^2+i\epsilon)$; the ghost propagator is $i/(q^2-\xi M^2+i\epsilon)$ for the adjoint $\mathrm{SU}(2)_L$ ghosts.
 
@@ -84,7 +84,7 @@ The ledger records what the article counts and how each item enters the action.
 
 | item | entry in the Electroweak Model | colour role | status |
 |---|---|---|---|
-| gauge connections | $W^1,W^2,W^3,B$ (four real vectors) | none | kept |
+| gauge connections | $W_{1},W_{2},W_{3},B$ (four real vectors) | none | kept |
 | fermion species | six quark flavours and six lepton flavours | multiplicity $3$ on quarks only | kept |
 | scalar doublet | $H=(H^+,H^0)^T$, $Y=1/2$ | none | kept |
 | parameters | $g,g_{\mathrm Y},v,m_h$, nine fermion masses, four CKM parameters | none | $17$ total |
@@ -94,7 +94,7 @@ Applied to this article, the ledger gives: The Propagators, the Generating Funct
 
 The count of parameters is stable under the choice of basis. One may use $(g,g_{\mathrm Y},v,m_h)$ or the equivalent broken-phase set $(e,M_W,M_Z,m_h)$ together with the tree-level relations $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$, $M_W=gv/2$ and $M_Z=M_W/\cos\theta_W$. The nine fermion masses and the four CKM parameters are common to both bases. A reader who changes basis must not add a parameter: the bases are invertible at tree level.
 
-The signs in the ledger follow from the covariant derivative $D_\mu=\partial_\mu-ig\tau^aW^a_\mu/2-ig_{\mathrm Y}YB_\mu$. The $\mathrm{SU}(2)_L$ generator is $T^a=\tau^a/2$ and the charge is $Q=T_3+Y$. In the broken basis the photon couples to $eQ$, the $Z$ to $g(T_3-\sin^2\theta_WQ)/\cos\theta_W$, and the $W^\pm$ to $g/\sqrt2$ acting on left-handed doublets. The quark current carries the extra factor three in the sum over degenerate colour copies; it carries no colour matrix.
+The signs in the ledger follow from the covariant derivative $D_\mu=\partial_\mu-ig\tau_{a}W_{a,\mu}/2-ig_{\mathrm Y}YB_\mu$. The $\mathrm{SU}(2)_L$ generator is $T_{a}=\tau_{a}/2$ and the charge is $Q=T_3+Y$. In the broken basis the photon couples to $eQ$, the $Z$ to $g(T_3-\sin^2\theta_WQ)/\cos\theta_W$, and the $W^\pm$ to $g/\sqrt2$ acting on left-handed doublets. The quark current carries the extra factor three in the sum over degenerate colour copies; it carries no colour matrix.
 
 ## Limits and Special Cases
 The article's statement is stable under the standard limiting operations of the category, and each limit removes a definite piece.
@@ -127,7 +127,7 @@ The article does not derive the numerical values of the couplings or masses; it 
 ## Summary of Notation
 | symbol | meaning in this article |
 |---|---|
-| $W^a_\mu$ | $\mathrm{SU}(2)_L$ connection, $a=1,2,3$ |
+| $W_{a,\mu}$ | $\mathrm{SU}(2)_L$ connection, $a=1,2,3$ |
 | $B_\mu$ | $\mathrm{U}(1)_Y$ connection |
 | $g$, $g_{\mathrm Y}$ | $\mathrm{SU}(2)_L$ and $\mathrm{U}(1)_Y$ couplings |
 | $\theta_W$ | weak mixing angle, $\tan\theta_W=g_{\mathrm Y}/g$ |

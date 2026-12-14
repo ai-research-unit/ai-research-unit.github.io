@@ -37,7 +37,7 @@ sA_{\mu}=D_{\mu}c,
 \qquad
 sc=\tfrac{i}{2}g_{4}\{c,c\},
 \qquad
-s\bar c=\frac{1}{\zeta}\partial^{\mu}A_{\mu},
+s\bar c=\frac{1}{\zeta}\partial_{\mu}A_{\mu},
 \qquad
 s\Xi=i[c,\Xi],
 $$
@@ -61,8 +61,8 @@ truncation — would have to re-derive them; this one does not.
 **The statement.** The triangle anomaly cancels because the fermion content is one quartet and its conjugate:
 
 $$
-\sum_{\text{Weyl}}A(R)=\operatorname{tr}\bigl(T^{a}\{T^{b},T^{c}\}\bigr)\Big|_{\mathbf4}
--\operatorname{tr}\bigl(T^{a}\{T^{b},T^{c}\}\bigr)\Big|_{\bar{\mathbf4}}=0 .
+\sum_{\text{Weyl}}A(R)=\operatorname{tr}\bigl(T_{a}\{T_{b},T_{c}\}\bigr)\Big|_{\mathbf4}
+-\operatorname{tr}\bigl(T_{a}\{T_{b},T_{c}\}\bigr)\Big|_{\bar{\mathbf4}}=0 .
 $$
 
 This is the parent's cancellation and the case inherits it character for character: the fermion content did not
@@ -80,13 +80,13 @@ coefficient, or a case that deleted a fermion. None of those is this case.
 **The classical trace.** For a four-dimensional theory with a potential, the stress tensor's trace is
 
 $$
-T^{\mu}_{\ \mu}=4V-\sum_{\imath}\xi_{i}\frac{\partial V}{\partial\xi_{i}}
+T_{\mu,\mu}=4V-\sum_{\imath}\xi_{i}\frac{\partial V}{\partial\xi_{i}}
 $$
 
 on a constant background. For the case's potential, on the traceless hyperplane $s=0$,
 
 $$
-T^{\mu}_{\ \mu}\Big|_{s=0}=4\Bigl(\lambda_{1}\operatorname{tr}\Xi_{0}^{4}+\lambda_{2}(\operatorname{tr}\Xi_{0}^{2})^{2}\Bigr)
+T_{\mu,\mu}\Big|_{s=0}=4\Bigl(\lambda_{1}\operatorname{tr}\Xi_{0}^{4}+\lambda_{2}(\operatorname{tr}\Xi_{0}^{2})^{2}\Bigr)
 -4\Bigl(\lambda_{1}\operatorname{tr}\Xi_{0}^{4}+\lambda_{2}(\operatorname{tr}\Xi_{0}^{2})^{2}\Bigr)=0 .
 $$
 
@@ -98,7 +98,7 @@ it vanishes with $s$.
 **The anomaly.** At one loop the trace is nonzero:
 
 $$
-T^{\mu}_{\ \mu}=\frac{\beta(g_{4})}{2g_{4}}\operatorname{tr}F_{\mu\nu}F^{\mu\nu}
+T_{\mu,\mu}=\frac{\beta(g_{4})}{2g_{4}}\operatorname{tr}F_{\mu\nu}F_{\mu\nu}
 +\sum_{\imath}\beta_{\lambda_{i}}\mathcal O_{\lambda_{i}}
 +\gamma_{\Xi}\,\operatorname{tr}\bigl(\Xi D^{2}\Xi\bigr)+\dots
 $$
@@ -134,7 +134,7 @@ The framework's axioms are unchanged and the case touches none of them:
 ## The Ward Identity in Components
 
 **The statement.** For an unbroken gauge theory the Slavnov–Taylor identity for the connection's two-point
-function reads $k_{\mu}\Pi^{\mu\nu}_{ab}(k)=0$, i.e. the self-energy is transverse in the adjoint, and the
+function reads $k_{\mu}\Pi_{\mu\nu,ab}(k)=0$, i.e. the self-energy is transverse in the adjoint, and the
 connection stays massless at every order. The case's gauge group is $\mathrm{SU}(4)$, unbroken at $\Xi=0$, and
 the identity is the parent's word for word: no coefficient in it carries $\mu_{\Xi}$, because $\mu_{\Xi}$ is a
 scalar mass and the identity is a consequence of the gauge symmetry alone.
@@ -146,7 +146,7 @@ Goldstone's coupling. That is the standard Higgs mechanism and it is the parent'
 contribution is that at $\Xi=0$ there is no background to split anything. The point is worth stating because it
 is the one place where "the case has no Higgs mechanism" can be read off an identity rather than a spectrum.
 
-**The check.** $\Pi^{\mu\nu}_{ab}(0)=0$ for an unbroken group, so the connection's mass is zero at every order
+**The check.** $\Pi_{\mu\nu,ab}(0)=0$ for an unbroken group, so the connection's mass is zero at every order
 in the loop expansion; the identity is not a tree-level accident. In the case this is exactly the statement that
 $\sum_{a}w_{a}=\text{const}$ in the coefficient article is the *sum* of the masses, not their vanishing: the
 individual $w_{a}$ are zero at $\Xi=0$ and the identity is satisfied trivially.
@@ -158,7 +158,7 @@ on the equations of motion; for a theory with dimensionful couplings it does not
 parameters are $\mu_{s}$ (a mass) and the five quartics (dimensionless). So the classical trace is
 
 $$
-T^{\mu}_{\ \mu}=\mu_{s}\,\partial_{\mu}\bigl(\text{the trace's current}\bigr)+\text{(improvement terms)},
+T_{\mu,\mu}=\mu_{s}\,\partial_{\mu}\bigl(\text{the trace's current}\bigr)+\text{(improvement terms)},
 $$
 
 and it does **not** vanish identically, because $\mu_{s}\neq0$. What vanishes is the *fifteen's* contribution:
@@ -188,7 +188,7 @@ that it does not.
 
 1. The BRST transformations and the identities contain no $\mu_{\Xi}$.
 2. The gauge anomaly cancels by the quartet–conjugate pair, as in the parent.
-3. $T^{\mu}_{\ \mu}=4V-\sum\xi\partial_{\xi}V$ vanishes on $s=0$ for the two-quartic potential.
+3. $T_{\mu,\mu}=4V-\sum\xi\partial_{\xi}V$ vanishes on $s=0$ for the two-quartic potential.
 4. Off the hyperplane the classical trace is $2\mu_{s}s^{2}$.
 5. The one-loop trace is the sum of the beta functions' terms and the anomalous dimension's.
 6. The case's classical trace vanishes identically, so the anomaly is the entire trace.
@@ -207,7 +207,7 @@ performs.
 | symbol | meaning |
 | --- | --- |
 | $s$ | the BRST operator |
-| $T^{\mu}_{\ \mu}$ | the stress tensor's trace |
+| $T_{\mu,\mu}$ | the stress tensor's trace |
 | $\beta_{g}$, $\beta_{\lambda_{i}}$, $\gamma_{\Xi}$ | the beta functions and the scalar's anomalous dimension |
 
 ## Further Reading

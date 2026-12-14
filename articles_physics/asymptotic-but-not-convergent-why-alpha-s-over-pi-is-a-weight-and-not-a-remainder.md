@@ -11,7 +11,7 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 $\alpha_s/\pi=3.75\times10^{-2}$. This one asks what kind of a number that price is, and the answer is that it is a
 weight and never a remainder.
 
-**The term it deletes.** The same residue, $-b_0g_s^3/(16\pi^2)$ in front of $\tfrac14G^a_{\mu\nu}G^a_{\mu\nu}$, and
+**The term it deletes.** The same residue, $-b_0g_s^3/(16\pi^2)$ in front of $\tfrac14G_{a,\mu\nu}G_{a,\mu\nu}$, and
 the tower of higher corrections behind it: the $\mathcal O(\alpha_s^n)$ pieces of the coefficient, which are what a
 truncation leaves out. The corner deletes all of them at once. The question is what the deletion costs, and the cost
 is not a bound.
@@ -188,7 +188,7 @@ corner 6 article is where that distinction is priced.
 
 ## Summary
 
-Corner 1 deletes the quantum residue of $\tfrac14G^aG^a$ and with it the whole tower behind it, and the tower
+Corner 1 deletes the quantum residue of $\tfrac14G_{a}G_{a}$ and with it the whole tower behind it, and the tower
 does not converge. The coefficients grow factorially at a rate $b_0$ fixes, so the truncation stops improving at order
 $1/\alpha_s=8.5$ with a smallest term $e^{-1/\alpha_s}=2\times10^{-4}$.
 

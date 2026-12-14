@@ -78,9 +78,9 @@ Weyl fields at two states each, sixteen.
 **The guidance equation.** The trajectory's momentum and its adjoint charge obey
 
 $$
-\frac{\mathrm d p_{\imath}}{\mathrm d s}=g_{4}\sum_{a}Q_{a}(s)F_{a,\imath\jmath}\dot r^{\jmath},
+\frac{\mathrm d p_{\imath}}{\mathrm d s}=g_{4}\sum_{a}Q_{a}(s)F_{a,\imath\jmath}\dot r_{\jmath},
 \qquad
-\frac{\mathrm d Q_{a}}{\mathrm d s}=-g_{4}\sum_{b,c}f_{abc}\dot r^{\jmath}A_{b,\jmath}Q_{c}.
+\frac{\mathrm d Q_{a}}{\mathrm d s}=-g_{4}\sum_{b,c}f_{abc}\dot r_{\jmath}A_{b,\jmath}Q_{c}.
 $$
 
 Both equations are statements about a prescribed classical connection. There is no action constant in either, and there is
@@ -113,7 +113,7 @@ add to it.
 
 | corpus article | the equation | what a loop would add |
 | --- | --- | --- |
-| *The Solutions* | $D_{\imath}F^{\imath\jmath}=0$ and $\mathbf{D}\xi=0$ | the running of $g_{4}$ inside $D_{\imath}$ |
+| *The Solutions* | $D_{\imath}F_{\imath\jmath}=0$ and $\mathbf{D}\xi=0$ | the running of $g_{4}$ inside $D_{\imath}$ |
 | *The Force* | the Wong pair for $p_{\imath}$ and $Q_{a}$ | the charge's renormalisation, a two-loop statement |
 | *The Fluid* | the sourced Gauss law and the vorticity transport | the current's anomalous divergence |
 | *The Diagram* | the three vertex types and their propagators | the loop corrections those vertices carry |
@@ -155,7 +155,7 @@ into the wrong column; the companion article states the difference between the c
 ## What a Quantum User Would Compute Instead
 
 **The list.** Restore the action constant and the case has four quantum objects: the running of $g_{4}$; the trace of the
-energy-momentum tensor, $T^{\imath}_{\ \imath}=(b_{0}/32\pi^{2})F^{2}$ at one loop; the axial anomaly, whose
+energy-momentum tensor, $T_{\imath,\imath}=(b_{0}/32\pi^{2})F^{2}$ at one loop; the axial anomaly, whose
 coefficient counts the eight Weyl fields; and the theta angle's unobservability, which the anomaly makes exact
 because the fermions are massless.
 

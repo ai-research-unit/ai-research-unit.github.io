@@ -14,8 +14,8 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 $$
 \boxed{\;
 \mathcal L_{\mathrm{ct}}
-=-\frac14\delta Z_W W^a_{\mu\nu}W^{a\mu\nu}
--\frac14\delta Z_B B_{\mu\nu}B^{\mu\nu}
+=-\frac14\delta Z_W W_{a,\mu\nu}W_{a,\mu\nu}
+-\frac14\delta Z_B B_{\mu\nu}B_{\mu\nu}
 +\delta Z_H|D_\mu H|^2
 -\delta\mu^2 H^\dagger H+\delta\lambda(H^\dagger H)^2\;}
 $$
@@ -28,10 +28,10 @@ The gauge-fixing and ghost terms are
 
 $$
 \mathcal L_{\mathrm{gf+gh}}
-=-\frac{1}{2\xi_W}(\partial^\mu W^a_\mu)^2
--\frac{1}{2\xi_B}(\partial^\mu B_\mu)^2
-+\bar c^a(-\partial^\mu D_\mu^{ac})c^c
-+\bar c^B(-\partial^2)c^B,
+=-\frac{1}{2\xi_W}(\partial_{\mu} W_{a,\mu})^2
+-\frac{1}{2\xi_B}(\partial_{\mu} B_\mu)^2
++\bar c_{a}(-\partial_{\mu} D_{\mu,ac})c_{c}
++\bar c_{B}(-\partial^2)c_{B},
 $$
 
 with three $\mathrm{SU}(2)_L$ ghosts and one decoupled abelian ghost. The BRST transformation is nilpotent and leaves the total action invariant. The Slavnov–Taylor identity
@@ -76,9 +76,9 @@ The bosonic electroweak model is renormalisable by power counting. The gauge con
 Gauge invariance and the BRST symmetry constrain the divergent operators further. The Slavnov–Taylor identity of the gauge-fixed action requires that the counterterms be invariant under the BRST transformation up to the renormalisation of the gauge-fixing and ghost sectors. The gauge-invariant dimension-four operators are precisely the five of the classical density:
 
 $$
-F^a_{\mu\nu}F^{a\mu\nu},\quad
-B_{\mu\nu}B^{\mu\nu},\quad
-(D_\mu H)^\dagger D^\mu H,\quad
+F_{a,\mu\nu}F_{a,\mu\nu},\quad
+B_{\mu\nu}B_{\mu\nu},\quad
+(D_\mu H)^\dagger D_{\mu} H,\quad
 H^\dagger H,\quad
 (H^\dagger H)^2 .
 $$
@@ -87,9 +87,9 @@ There is no gauge-invariant dimension-four operator with a colour index, a spin-
 
 $$
 \mathcal L_{\mathrm{ct}}
-=-\frac14\delta Z_W F^a_{\mu\nu}F^{a\mu\nu}
--\frac14\delta Z_B B_{\mu\nu}B^{\mu\nu}
-+\delta Z_H(D_\mu H)^\dagger D^\mu H
+=-\frac14\delta Z_W F_{a,\mu\nu}F_{a,\mu\nu}
+-\frac14\delta Z_B B_{\mu\nu}B_{\mu\nu}
++\delta Z_H(D_\mu H)^\dagger D_{\mu} H
 -\delta\mu^2 H^\dagger H+\delta\lambda(H^\dagger H)^2 .
 $$
 
@@ -101,10 +101,10 @@ The gauge-fixing and ghost terms in the symmetric basis are
 
 $$
 \mathcal L_{\mathrm{gf+gh}}
-=-\frac{1}{2\xi}\sum_a(\partial^\mu W^a_\mu)^2
--\frac{1}{2\xi}(\partial^\mu B_\mu)^2
-+\bar c^a\left(-\partial^\mu D_\mu^{ac}\right)c^c
-+\bar c^B(-\partial^2)c^B,
+=-\frac{1}{2\xi}\sum_a(\partial_{\mu} W_{a,\mu})^2
+-\frac{1}{2\xi}(\partial_{\mu} B_\mu)^2
++\bar c_{a}\left(-\partial_{\mu} D_{\mu,ac}\right)c_{c}
++\bar c_{B}(-\partial^2)c_{B},
 $$
 
 with the covariant derivative in the adjoint representation for the $\mathrm{SU}(2)_L$ ghosts. The BRST transformations are nilpotent and leave the total action invariant; the Slavnov–Taylor identity
@@ -125,7 +125,7 @@ The physical content of the counterterms is:
 
 | Counterterm combination | Physical parameter(s) | Number |
 |---|---|---:|
-| gauge kinetic and coupling renormalisation for $W^a$ and $B$ | $g$, $g_{\mathrm Y}$ (or $e$, $\theta_W$) | $2$ |
+| gauge kinetic and coupling renormalisation for $W_{a}$ and $B$ | $g$, $g_{\mathrm Y}$ (or $e$, $\theta_W$) | $2$ |
 | scalar kinetic, mass and quartic | $v$, $m_h$ | $2$ |
 | field wave-function renormalisation | absorbed into field normalisation | not physical |
 | gauge-fixing and ghost | $\xi$, ghost wave function | not physical |
@@ -150,7 +150,7 @@ The parent regulator is [The Regulator and the Subtraction of the Electroweak Mo
 
 ## Checks
 
-1. Gauge-fixing terms for $W^a$ and $B$; three $\mathrm{SU}(2)_L$ ghosts and one decoupled abelian ghost.
+1. Gauge-fixing terms for $W_{a}$ and $B$; three $\mathrm{SU}(2)_L$ ghosts and one decoupled abelian ghost.
 2. Slavnov–Taylor identity constrains counterterms to gauge-invariant dimension-four operators.
 3. Anomaly sums empty because there are no chiral spin-half fields.
 4. Counterterms renormalise $g,g_{\mathrm Y},v,m_h$: four physical combinations.
@@ -171,7 +171,7 @@ The anomaly sums are empty and there are no Yukawa, fermion-mass, colour, gluon 
 | $\delta Z_W,\delta Z_B,\delta Z_H$ | Field renormalisation constants |
 | $\delta\mu^2,\delta\lambda$ | Potential counterterms |
 | $\zeta$ | Gauge parameter |
-| $c^a,c^B$ | Ghosts |
+| $c_{a},c_{B}$ | Ghosts |
 
 ## Further Reading
 

@@ -45,7 +45,7 @@ Two statements must not be run together: the condensate's vorticity vanishes and
 ### 3. The material derivative, and why it belongs to the phase
 
 $$
-\frac{d}{ds}\equiv\partial_{\imath}S\,\partial^{\imath},\qquad \frac{d\vec v}{ds}=\bigl(\partial_{\imath}S\,\partial^{\imath}\bigr)\partial_{\jmath}S=\tfrac12\partial_{\jmath}\bigl((\partial S)^2\bigr),
+\frac{d}{ds}\equiv\partial_{\imath}S\,\partial_{\imath},\qquad \frac{d\vec v}{ds}=\bigl(\partial_{\imath}S\,\partial_{\imath}\bigr)\partial_{\jmath}S=\tfrac12\partial_{\jmath}\bigl((\partial S)^2\bigr),
 $$
 
 so the acceleration is the gradient of the eikonal function's square, which is the gradient of the effective mass, and the corner's Euler equation is

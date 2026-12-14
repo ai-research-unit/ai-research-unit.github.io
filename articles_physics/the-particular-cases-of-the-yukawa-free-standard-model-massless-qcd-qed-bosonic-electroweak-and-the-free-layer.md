@@ -16,7 +16,7 @@ $$
 \begin{array}{l|ccc}
 \text{case} & \text{Massless QCD+QED} & \text{Bosonic Electroweak} & \text{Free Layer}\\
 \hline
-\text{gauge bosons} & 9\ (8g+\gamma) & 4\ (W^1,W^2,W^3,B) & 12\ \text{free}\\
+\text{gauge bosons} & 9\ (8g+\gamma) & 4\ (W_{1},W_{2},W_{3},B) & 12\ \text{free}\\
 \text{fermions} & \text{6 massless }q,\ 3\ e & 0 & 45\ \text{Weyl massless}\\
 \text{scalar} & 0 & 1\ \text{doublet} & 1\ \text{real scalar}\\
 \text{parameters} & 2\ (g_s,e) & 4\ (g,g_{\mathrm Y},v,m_h) & \text{masses only}\\
@@ -52,7 +52,7 @@ The companion Yukawa-Free Electroweak Model keeps the massless fermions but dele
 
 | Symbol | Meaning |
 |---|---|
-| $D_\mu$ | Covariant derivative, $\partial_\mu-ig_sT^AG^A_\mu-ig\tau^aW^a_\mu/2-ig_{\mathrm Y}YB_\mu$ |
+| $D_\mu$ | Covariant derivative, $\partial_\mu-ig_sT_{A}G_{A,\mu}-ig\tau_{a}W_{a,\mu}/2-ig_{\mathrm Y}YB_\mu$ |
 | $Y^u,Y^d,Y^e$ | Yukawa matrices, all set to zero |
 | $g_s,g,g_{\mathrm Y}$ | Gauge couplings of $\mathrm{SU}(3)_c,\mathrm{SU}(2)_L,\mathrm{U}(1)_Y$ |
 | $45$ | Massless Weyl components over three chiral generations with colour |
@@ -67,7 +67,7 @@ $$
 \begin{array}{l|ccc}
 \text{case} & \text{Massless QCD+QED} & \text{Bosonic Electroweak} & \text{Free Layer}\\
 \hline
-\text{gauge bosons} & 9\ (8g+\gamma) & 4\ (W^1,W^2,W^3,B) & 12\ \text{free}\\
+\text{gauge bosons} & 9\ (8g+\gamma) & 4\ (W_{1},W_{2},W_{3},B) & 12\ \text{free}\\
 \text{fermions} & \text{6 massless }q,\ 3\ e & 0 & 45\ \text{Weyl massless}\\
 \text{scalar} & 0 & 1\ \text{doublet} & 1\ \text{real scalar}\\
 \text{parameters} & 2\ (g_s,e) & 4\ (g,g_{\mathrm Y},v,m_h) & \text{masses only}\\
@@ -75,7 +75,7 @@ $$
 \end{array}\;}
 $$
 
-In this review the derivation is separated from the result: first the logical steps that force the statement, then the census of fields and parameters, then the consistency audit, then the limits that connect the article to its neighbours, and finally the checks a reader can repeat. The purpose is not to add assumptions but to make the existing statement auditable. Every symbol below has the meaning assigned in the Summary of Notation of the full article; the covariant derivative is $D_\mu=\partial_\mu-ig_sT^AG^A_\mu-ig\tau^aW^a_\mu/2-ig_{\mathrm Y}YB_\mu$ with the sign convention declared in the parent Standard Model articles, so every covariant derivative and field strength in this category has the same sign as in the electroweak and QCD+QED siblings. No dimensionful number survives because the Original Planck Units make every ratio implicit in the letter.
+In this review the derivation is separated from the result: first the logical steps that force the statement, then the census of fields and parameters, then the consistency audit, then the limits that connect the article to its neighbours, and finally the checks a reader can repeat. The purpose is not to add assumptions but to make the existing statement auditable. Every symbol below has the meaning assigned in the Summary of Notation of the full article; the covariant derivative is $D_\mu=\partial_\mu-ig_sT_{A}G_{A,\mu}-ig\tau_{a}W_{a,\mu}/2-ig_{\mathrm Y}YB_\mu$ with the sign convention declared in the parent Standard Model articles, so every covariant derivative and field strength in this category has the same sign as in the electroweak and QCD+QED siblings. No dimensionful number survives because the Original Planck Units make every ratio implicit in the letter.
 
 ### Derivation in Steps
 
@@ -92,13 +92,13 @@ The order of the steps matters. One first fixes the representations and the symm
 
 ### The Census and the Parameter Ledger
 
-For the particular cases of the Yukawa-free Standard Model, the baseline is the full Standard Model list: twelve gauge bosons (eight gluons $G^A$, $W^1,W^2,W^3$ and $B$), three chiral generations of Weyl fermions with colour multiplicity where applicable, giving $45$ massless Weyl components, and one complex scalar doublet $H$. The Yukawa matrices are zero, $Y^u=Y^d=Y^e=0$, so no fermion mass term and no $h\bar ff$ vertex is present. The electroweak breaking still gives $v=\sqrt{\mu^2/\lambda}$, $M_W=gv/2$, $M_Z=\sqrt{g^2+g_{\mathrm Y}^2}\,v/2$ and $m_h=\sqrt{2\lambda}\,v$; the photon and the gluons stay massless. The three cases have different parameter sets: two gauge couplings for massless QCD+QED, four parameters for Bosonic Electroweak, and free bosonic masses for the Free Layer; the full category has five.
+For the particular cases of the Yukawa-free Standard Model, the baseline is the full Standard Model list: twelve gauge bosons (eight gluons $G_{A}$, $W_{1},W_{2},W_{3}$ and $B$), three chiral generations of Weyl fermions with colour multiplicity where applicable, giving $45$ massless Weyl components, and one complex scalar doublet $H$. The Yukawa matrices are zero, $Y^u=Y^d=Y^e=0$, so no fermion mass term and no $h\bar ff$ vertex is present. The electroweak breaking still gives $v=\sqrt{\mu^2/\lambda}$, $M_W=gv/2$, $M_Z=\sqrt{g^2+g_{\mathrm Y}^2}\,v/2$ and $m_h=\sqrt{2\lambda}\,v$; the photon and the gluons stay massless. The three cases have different parameter sets: two gauge couplings for massless QCD+QED, four parameters for Bosonic Electroweak, and free bosonic masses for the Free Layer; the full category has five.
 
 The table below records the baseline census of the full category, from which each particular case deletes fields or interactions.
 
 | item | count | comment |
 |---|---:|---|
-| gauge bosons | $12$ | $8$ gluons, $W^1,W^2,W^3$, $B$ |
+| gauge bosons | $12$ | $8$ gluons, $W_{1},W_{2},W_{3}$, $B$ |
 | Weyl fermion components | $45$ | three chiral generations; colour multiplicity included |
 | scalar doublets | $1$ | four real components; three Goldstones eaten |
 | physical parameters | $5$ | $g_s,g,g_{\mathrm Y},v,m_h$ |
@@ -156,7 +156,7 @@ Within the 21-slot architecture this article plays its declared role: it presupp
 3. Check that Bosonic Electroweak has no fermion fields and that its electroweak subsector has four parameters.
 4. Check that the Free Layer has no interactions and independent bosonic masses.
 
-A reader can repeat each check with the stated conventions. The covariant derivative is $D_\mu=\partial_\mu-ig_sT^AG^A_\mu-ig\tau^aW^a_\mu/2-ig_{\mathrm Y}YB_\mu$; the field strengths are $G^A_{\mu\nu}=\partial_\mu G^A_\nu-\partial_\nu G^A_\mu+g_sf^{ABC}G^B_\mu G^C_\nu$, $W^a_{\mu\nu}=\partial_\mu W^a_\nu-\partial_\nu W^a_\mu+g\epsilon^{abc}W^b_\mu W^c_\nu$ and $B_{\mu\nu}=\partial_\mu B_\nu-\partial_\nu B_\mu$; the scalar potential is $V=-\mu^2H^\dagger H+\lambda(H^\dagger H)^2$ with $v^2=\mu^2/\lambda$ and $m_h^2=2\lambda v^2$. The fermion kinetic term is $\sum_f\bar\psi_f iD\!\!\!/\psi_f$ with the colour index contracted on quarks and no mass term. Any sign discrepancy in a draft can be traced to one of three places: an overall sign in the covariant derivative, the sign of the structure-constant term in the field strength, or the mostly-minus metric sign on summed Lorentz pairs; the convention stated here is the one used across the parent Standard Model and the electroweak siblings.
+A reader can repeat each check with the stated conventions. The covariant derivative is $D_\mu=\partial_\mu-ig_sT_{A}G_{A,\mu}-ig\tau_{a}W_{a,\mu}/2-ig_{\mathrm Y}YB_\mu$; the field strengths are $G_{A,\mu\nu}=\partial_\mu G_{A,\nu}-\partial_\nu G_{A,\mu}+g_sf_{ABC}G_{B,\mu} G_{C,\nu}$, $W_{a,\mu\nu}=\partial_\mu W_{a,\nu}-\partial_\nu W_{a,\mu}+g\epsilon_{abc}W_{b,\mu} W_{c,\nu}$ and $B_{\mu\nu}=\partial_\mu B_\nu-\partial_\nu B_\mu$; the scalar potential is $V=-\mu^2H^\dagger H+\lambda(H^\dagger H)^2$ with $v^2=\mu^2/\lambda$ and $m_h^2=2\lambda v^2$. The fermion kinetic term is $\sum_f\bar\psi_f iD\!\!\!/\psi_f$ with the colour index contracted on quarks and no mass term. Any sign discrepancy in a draft can be traced to one of three places: an overall sign in the covariant derivative, the sign of the structure-constant term in the field strength, or the mostly-minus metric sign on summed Lorentz pairs; the convention stated here is the one used across the parent Standard Model and the electroweak siblings.
 
 ### What Would Change the Answer
 
@@ -164,11 +164,11 @@ The answer would change if any of the defining specialisations were relaxed. Res
 
 ### Sign, Factor and Convention Notes
 
-Three conventions are load-bearing and are stated once here so that they are not re-derived inconsistently in different slots. First, the metric and index rule: every summed index is written low and $\sum_\mu X_\mu Y_\mu=-X\cdot Y$; a reader comparing with a mostly-minus component text finds a sign on summed pairs and the same physics. Second, the generators: $\mathrm{Tr}(T^AT^B)=\frac12\delta^{AB}$ in the fundamental of $\mathrm{SU}(3)_c$, $\mathrm{Tr}(\tau^a\tau^b)=2\delta^{ab}$ for the Pauli matrices with $T^a=\tau^a/2$, and the hypercharge normalisation $Y_H=1/2$ for the Higgs doublet; these fix the normalisations of the curvature squares and of the gauge vertices. Third, the counting of degrees of freedom: massless vectors have two polarisations, massive vectors have three, a real scalar has one, and each Weyl component carries one helicity state; the $45$ Weyl components therefore give $90$ helicity states when particle and antiparticle are counted, and the massless-fermion thermal weights carry the Fermi factor $7/8$ relative to bosons. The theta angle, where mentioned for comparison with the massive-quark parent, is $\theta_{\mathrm{QCD}}g_s^2G\tilde G/(32\pi^2)$ with $\tilde G^{A}_{\mu\nu}=\frac12\varepsilon_{\mu\nu\rho\sigma}G^{A\rho\sigma}$; in this category the angle is removed by chiral rephasing because the quarks are massless. These conventions agree with the Standard Model, Electroweak Model, Bosonic Electroweak and QCD+QED articles; no article in the category declares an alternative.
+Three conventions are load-bearing and are stated once here so that they are not re-derived inconsistently in different slots. First, the metric and index rule: every summed index is written low and $\sum_\mu X_\mu Y_\mu=-X\cdot Y$; a reader comparing with a mostly-minus component text finds a sign on summed pairs and the same physics. Second, the generators: $\mathrm{Tr}(T_{A}T_{B})=\frac12\delta_{AB}$ in the fundamental of $\mathrm{SU}(3)_c$, $\mathrm{Tr}(\tau_{a}\tau_{b})=2\delta_{ab}$ for the Pauli matrices with $T_{a}=\tau_{a}/2$, and the hypercharge normalisation $Y_H=1/2$ for the Higgs doublet; these fix the normalisations of the curvature squares and of the gauge vertices. Third, the counting of degrees of freedom: massless vectors have two polarisations, massive vectors have three, a real scalar has one, and each Weyl component carries one helicity state; the $45$ Weyl components therefore give $90$ helicity states when particle and antiparticle are counted, and the massless-fermion thermal weights carry the Fermi factor $7/8$ relative to bosons. The theta angle, where mentioned for comparison with the massive-quark parent, is $\theta_{\mathrm{QCD}}g_s^2G\tilde G/(32\pi^2)$ with $\tilde G_{A,\mu\nu}=\frac12\varepsilon_{\mu\nu\rho\sigma}G_{A,\rho\sigma}$; in this category the angle is removed by chiral rephasing because the quarks are massless. These conventions agree with the Standard Model, Electroweak Model, Bosonic Electroweak and QCD+QED articles; no article in the category declares an alternative.
 
 ### Cross-Checks Against the Parent and Siblings
 
-The audit stated above pairs with the parent and the neighbouring categories without changing the field content. For this slot the load-bearing checks are: Three cases: field lists and parameter counts — Massless QCD+QED (2 couplings), Bosonic Electroweak (no fermions), Free Layer (no interactions). Restoring $Y^u,Y^d,Y^e$ deforms the category continuously to the Standard Model parent, with $m_f=y_fv/\sqrt2$, physical CKM mixing once the quark masses are non-degenerate, and the top-Yukawa terms $12\lambda y_t^2-6y_t^4$ in $\beta_\lambda$. Deleting fields or interactions gives the Bosonic Electroweak, massless QCD+QED, Yukawa-free Electroweak and Free Layer boundaries described above, with the parameter count changed according to the deleted content. In every comparison the massless chiral fermions remain present unless the boundary explicitly deletes them, so gauge beta functions keep the fermion-loop contributions $b_3=-7$, $b_2=-19/6$ and $b_Y=41/6$ whenever the corresponding gauge group and matter are retained. The covariant derivative and field strengths are the same as in the parent and siblings: $D_\mu=\partial_\mu-ig_sT^AG^A_\mu-ig\tau^aW^a_\mu/2-ig_{\mathrm Y}YB_\mu$, $G^A_{\mu\nu}=\partial_\mu G^A_\nu-\partial_\nu G^A_\mu+g_sf^{ABC}G^B_\mu G^C_\nu$, $W^a_{\mu\nu}=\partial_\mu W^a_\nu-\partial_\nu W^a_\mu+g\epsilon^{abc}W^b_\mu W^c_\nu$ and $B_{\mu\nu}=\partial_\mu B_\nu-\partial_\nu B_\mu$.
+The audit stated above pairs with the parent and the neighbouring categories without changing the field content. For this slot the load-bearing checks are: Three cases: field lists and parameter counts — Massless QCD+QED (2 couplings), Bosonic Electroweak (no fermions), Free Layer (no interactions). Restoring $Y^u,Y^d,Y^e$ deforms the category continuously to the Standard Model parent, with $m_f=y_fv/\sqrt2$, physical CKM mixing once the quark masses are non-degenerate, and the top-Yukawa terms $12\lambda y_t^2-6y_t^4$ in $\beta_\lambda$. Deleting fields or interactions gives the Bosonic Electroweak, massless QCD+QED, Yukawa-free Electroweak and Free Layer boundaries described above, with the parameter count changed according to the deleted content. In every comparison the massless chiral fermions remain present unless the boundary explicitly deletes them, so gauge beta functions keep the fermion-loop contributions $b_3=-7$, $b_2=-19/6$ and $b_Y=41/6$ whenever the corresponding gauge group and matter are retained. The covariant derivative and field strengths are the same as in the parent and siblings: $D_\mu=\partial_\mu-ig_sT_{A}G_{A,\mu}-ig\tau_{a}W_{a,\mu}/2-ig_{\mathrm Y}YB_\mu$, $G_{A,\mu\nu}=\partial_\mu G_{A,\nu}-\partial_\nu G_{A,\mu}+g_sf_{ABC}G_{B,\mu} G_{C,\nu}$, $W_{a,\mu\nu}=\partial_\mu W_{a,\nu}-\partial_\nu W_{a,\mu}+g\epsilon_{abc}W_{b,\mu} W_{c,\nu}$ and $B_{\mu\nu}=\partial_\mu B_\nu-\partial_\nu B_\mu$.
 
 ## Further Reading
 

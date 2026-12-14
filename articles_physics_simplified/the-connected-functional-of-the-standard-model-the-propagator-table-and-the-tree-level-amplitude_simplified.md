@@ -35,7 +35,7 @@ $$
 
 The second term is purely longitudinal, its pole is at $k^{2}=\zeta M^{2}$ — the Goldstone's pole — and its coefficient is $\zeta$, not one: it is the square of the Goldstone–gauge mixing vertex $\zeta M$ over the Goldstone's propagator, so the longitudinal piece and the Goldstone's exchange carry one $\zeta$ each and cancel between them. The three limits then read correctly: at $\zeta=1$ the two halves make the Feynman gauge, at $\zeta\to0$ the term vanishes with the Goldstone mass, and at $\zeta\to\infty$ it becomes $+ik_{\mu}k_{\nu}/(k^{2}M^{2})$, which is unitary gauge. A coefficient of one would give a spurious pole at $k^{2}=0$.
 
-The vertex identity reads $k^{\mu}\Gamma_{\mu\nu}=M_{W}\Gamma_{\xi\nu}-(\text{ghost term})$, with $M_{W}$, $M_{Z}$ and zero in the three cases; the zero is why the photon's identity is QED's.
+The vertex identity reads $k_{\mu}\Gamma_{\mu\nu}=M_{W}\Gamma_{\xi\nu}-(\text{ghost term})$, with $M_{W}$, $M_{Z}$ and zero in the three cases; the zero is why the photon's identity is QED's.
 
 The ghost term is not optional: dropping it gives a $\zeta$-dependent one-loop amplitude. **The mass in a Ward identity is the mass its Goldstone carries.**
 

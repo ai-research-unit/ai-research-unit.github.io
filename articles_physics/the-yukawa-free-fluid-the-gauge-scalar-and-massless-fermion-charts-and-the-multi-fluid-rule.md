@@ -13,31 +13,31 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 
 $$
 \boxed{\;
-T^{\mu\nu}_{\mathrm{tot}}=\sum_I T_I^{\mu\nu},\quad
-\nabla_\mu T_I^{\mu\nu}=Q_I^\nu,\quad
-\sum_IQ_I^\nu=0,\quad
+T_{\mathrm{tot},\mu\nu}=\sum_I T_{I,\mu\nu},\quad
+\nabla_\mu T_{I,\mu\nu}=Q_{I,\nu},\quad
+\sum_IQ_{I,\nu}=0,\quad
 p_f=\frac13\rho_f\ \text{for massless fermions}.\;}
 $$
 
 ## The Charts
 
-**Gauge chart.** The gauge fields carry stress $T^{\mu\nu}_V$ with equation of state $p_V=\tfrac13\rho_V$ in the high-temperature or free-wave limit; the gluon and electroweak components have their own colour/weak indices. Their conserved currents are the colour, electromagnetic and weak currents, with exchange between quarks and gauge fields.
+**Gauge chart.** The gauge fields carry stress $T_{\mu\nu,V}$ with equation of state $p_V=\tfrac13\rho_V$ in the high-temperature or free-wave limit; the gluon and electroweak components have their own colour/weak indices. Their conserved currents are the colour, electromagnetic and weak currents, with exchange between quarks and gauge fields.
 
-**Scalar chart.** The doublet has kinetic and potential stress. Around the broken vacuum the radial Higgs mode has $p_h$ determined by its potential, while the three Goldstone directions are absorbed into the longitudinal vector modes; in the symmetric phase the scalar is a radiation-like complex doublet with $p=\rho/3$ for the kinetic-dominated UV part. The scalar couples to vectors through $(D_\mu H)^\dagger(D^\mu H)$ and to itself through $\lambda$.
+**Scalar chart.** The doublet has kinetic and potential stress. Around the broken vacuum the radial Higgs mode has $p_h$ determined by its potential, while the three Goldstone directions are absorbed into the longitudinal vector modes; in the symmetric phase the scalar is a radiation-like complex doublet with $p=\rho/3$ for the kinetic-dominated UV part. The scalar couples to vectors through $(D_\mu H)^\dagger(D_{\mu} H)$ and to itself through $\lambda$.
 
-**Massless-fermion charts.** Each of the $45$ Weyl components has a stress tensor with $T^\mu_\mu=0$ on shell because $m_f=0$. In kinetic or thermal equilibrium each chiral species has $p=\rho/3$ and no rest-frame energy density. The quarks carry colour exchange with gluons and electric/weak charges; leptons carry electroweak charges. There is no Yukawa exchange, so no scalar–fermion energy exchange term exists. The flavour basis is arbitrary and no flavour-dependent equation of state appears.
+**Massless-fermion charts.** Each of the $45$ Weyl components has a stress tensor with $T_{\mu,\mu}=0$ on shell because $m_f=0$. In kinetic or thermal equilibrium each chiral species has $p=\rho/3$ and no rest-frame energy density. The quarks carry colour exchange with gluons and electric/weak charges; leptons carry electroweak charges. There is no Yukawa exchange, so no scalar–fermion energy exchange term exists. The flavour basis is arbitrary and no flavour-dependent equation of state appears.
 
 ## Multi-Fluid Rule
 
 The charts exchange energy–momentum through the gauge and scalar interactions:
 
 $$
-Q_V^\nu=-Q_H^\nu-Q_f^\nu,\qquad
-Q_f^\nu\ \text{from gauge currents only},\qquad
-Q_H^\nu\ \text{from gauge and scalar self-couplings}.
+Q_{V,\nu}=-Q_{H,\nu}-Q_{f,\nu},\qquad
+Q_{f,\nu}\ \text{from gauge currents only},\qquad
+Q_{H,\nu}\ \text{from gauge and scalar self-couplings}.
 $$
 
-The total $T^{\mu\nu}$ is conserved by the field equations. The decomposition is not unique; it is a chart choice, not a new symmetry. Because fermions are massless, a fermion chart cannot be put in a rest frame; its velocity is light-like or, in a thermal bath, defined by the bath frame. The absence of Yukawa couplings means the scalar chart and fermion charts exchange only through gauge bosons, not through a direct Higgs–fermion collision term.
+The total $T_{\mu\nu}$ is conserved by the field equations. The decomposition is not unique; it is a chart choice, not a new symmetry. Because fermions are massless, a fermion chart cannot be put in a rest frame; its velocity is light-like or, in a thermal bath, defined by the bath frame. The absence of Yukawa couplings means the scalar chart and fermion charts exchange only through gauge bosons, not through a direct Higgs–fermion collision term.
 
 ## Checks
 
@@ -55,7 +55,7 @@ The fluid description has gauge, scalar and massless-fermion charts. Each has it
 
 | Symbol | Meaning |
 |---|---|
-| $D_\mu$ | Covariant derivative, $\partial_\mu-ig_sT^AG^A_\mu-ig\tau^aW^a_\mu/2-ig_{\mathrm Y}YB_\mu$ |
+| $D_\mu$ | Covariant derivative, $\partial_\mu-ig_sT_{A}G_{A,\mu}-ig\tau_{a}W_{a,\mu}/2-ig_{\mathrm Y}YB_\mu$ |
 | $Y^u,Y^d,Y^e$ | Yukawa matrices, all set to zero |
 | $g_s,g,g_{\mathrm Y}$ | Gauge couplings of $\mathrm{SU}(3)_c,\mathrm{SU}(2)_L,\mathrm{U}(1)_Y$ |
 | $45$ | Massless Weyl components over three chiral generations with colour |
@@ -67,36 +67,36 @@ The fluid description has gauge, scalar and massless-fermion charts. Each has it
 
 $$
 \boxed{\;
-T^{\mu\nu}_{\mathrm{tot}}=\sum_I T_I^{\mu\nu},\quad
-\nabla_\mu T_I^{\mu\nu}=Q_I^\nu,\quad
-\sum_IQ_I^\nu=0,\quad
+T_{\mathrm{tot},\mu\nu}=\sum_I T_{I,\mu\nu},\quad
+\nabla_\mu T_{I,\mu\nu}=Q_{I,\nu},\quad
+\sum_IQ_{I,\nu}=0,\quad
 p_f=\frac13\rho_f\ \text{for massless fermions}.\;}
 $$
 
-In this review the derivation is separated from the result: first the logical steps that force the statement, then the census of fields and parameters, then the consistency audit, then the limits that connect the article to its neighbours, and finally the checks a reader can repeat. The purpose is not to add assumptions but to make the existing statement auditable. Every symbol below has the meaning assigned in the Summary of Notation of the full article; the covariant derivative is $D_\mu=\partial_\mu-ig_sT^AG^A_\mu-ig\tau^aW^a_\mu/2-ig_{\mathrm Y}YB_\mu$ with the sign convention declared in the parent Standard Model articles, so every covariant derivative and field strength in this category has the same sign as in the electroweak and QCD+QED siblings. No dimensionful number survives because the Original Planck Units make every ratio implicit in the letter.
+In this review the derivation is separated from the result: first the logical steps that force the statement, then the census of fields and parameters, then the consistency audit, then the limits that connect the article to its neighbours, and finally the checks a reader can repeat. The purpose is not to add assumptions but to make the existing statement auditable. Every symbol below has the meaning assigned in the Summary of Notation of the full article; the covariant derivative is $D_\mu=\partial_\mu-ig_sT_{A}G_{A,\mu}-ig\tau_{a}W_{a,\mu}/2-ig_{\mathrm Y}YB_\mu$ with the sign convention declared in the parent Standard Model articles, so every covariant derivative and field strength in this category has the same sign as in the electroweak and QCD+QED siblings. No dimensionful number survives because the Original Planck Units make every ratio implicit in the letter.
 
 ### Derivation in Steps
 
 The statement of this article follows from the field content, the gauge group and the dimension-four census. The steps below make the chain explicit; each step is a finite algebraic or counting operation, not an appeal to a dynamical approximation.
 
-1. Decompose the total stress-energy tensor into gauge, scalar and fermion pieces and write the conservation equations $\nabla_\mu T_I^{\mu\nu}=Q_I^\nu$ with total exchange sum $\sum_IQ_I^\nu=0$.
+1. Decompose the total stress-energy tensor into gauge, scalar and fermion pieces and write the conservation equations $\nabla_\mu T_{I,\mu\nu}=Q_{I,\nu}$ with total exchange sum $\sum_IQ_{I,\nu}=0$.
 2. Write the gauge-chart stress tensor from the field strengths and the gauge-invariant field equations; the gauge fields exchange energy-momentum with the fermion and scalar currents.
 3. Write the scalar chart from the Higgs kinetic term and potential; the scalar exchanges energy-momentum with the gauge fields through the covariant kinetic term and with fermions through no Yukawa coupling (zero exchange).
 4. Write the fermion charts for the $45$ massless Weyl components; each is a chiral fluid with equation of state $p_f=\rho_f/3$ and gauge charges, and the gauge exchange is the Lorentz force from the gauge fields.
-5. Check total conservation: $\sum_IQ_I^\nu=0$ follows from the Bianchi identities and the gauge field equations.
+5. Check total conservation: $\sum_IQ_{I,\nu}=0$ follows from the Bianchi identities and the gauge field equations.
 6. Check the massless limit: the fermion energy density scales as $T^4$ and the sound speed is $c_s^2=1/3$; no rest mass or Yukawa exchange appears.
 
 The order of the steps matters. One first fixes the representations and the symmetry group, because those determine which local operators are allowed. One then writes all independent dimension-four operators invariant under the group, with the fermion content kept chiral and massless. One separates the classical density from the quantum gauge-fixed action: gauge-fixing and ghost terms are not physical and do not enter the census of parameters. One checks that the parameter count is exactly the number of independent coefficients in the allowed operator list, with derived scales such as $\Lambda_{\mathrm{QCD}}$, the vacuum value $v$ where appropriate, and group constants such as $N_c=3$ and $C_F=4/3$ excluded from the count. Finally one verifies that setting all interactions to zero, or deleting the appropriate fields, reproduces the stated particular cases. This is the same procedure used in the QCD, QED, QCD+QED, Electroweak Model and Bosonic Electroweak categories, so the conventions and the counting rules agree across categories.
 
 ### The Census and the Parameter Ledger
 
-For the multi-fluid description of the Yukawa-free Standard Model, the field content is fixed once and for all by the Standard Model list: twelve gauge bosons (eight gluons $G^A$, $W^1,W^2,W^3$ and $B$), three chiral generations of Weyl fermions with colour multiplicity where applicable, giving $45$ massless Weyl components, and one complex scalar doublet $H$. The Yukawa matrices are zero, $Y^u=Y^d=Y^e=0$, so no fermion mass term and no $h\bar ff$ vertex is present. The electroweak breaking still gives $v=\sqrt{\mu^2/\lambda}$, $M_W=gv/2$, $M_Z=\sqrt{g^2+g_{\mathrm Y}^2}\,v/2$ and $m_h=\sqrt{2\lambda}\,v$; the photon and the gluons stay massless. The fluid equations depend on $g_s,g,g_{\mathrm Y},v,m_h$ and the equation of state $p_f=\rho_f/3$ for massless chiral fermions; no fermion mass or Yukawa force enters.
+For the multi-fluid description of the Yukawa-free Standard Model, the field content is fixed once and for all by the Standard Model list: twelve gauge bosons (eight gluons $G_{A}$, $W_{1},W_{2},W_{3}$ and $B$), three chiral generations of Weyl fermions with colour multiplicity where applicable, giving $45$ massless Weyl components, and one complex scalar doublet $H$. The Yukawa matrices are zero, $Y^u=Y^d=Y^e=0$, so no fermion mass term and no $h\bar ff$ vertex is present. The electroweak breaking still gives $v=\sqrt{\mu^2/\lambda}$, $M_W=gv/2$, $M_Z=\sqrt{g^2+g_{\mathrm Y}^2}\,v/2$ and $m_h=\sqrt{2\lambda}\,v$; the photon and the gluons stay massless. The fluid equations depend on $g_s,g,g_{\mathrm Y},v,m_h$ and the equation of state $p_f=\rho_f/3$ for massless chiral fermions; no fermion mass or Yukawa force enters.
 
 The table below records the census that is used throughout the category.
 
 | item | count | comment |
 |---|---:|---|
-| gauge bosons | $12$ | $8$ gluons, $W^1,W^2,W^3$, $B$ |
+| gauge bosons | $12$ | $8$ gluons, $W_{1},W_{2},W_{3}$, $B$ |
 | Weyl fermion components | $45$ | three chiral generations; colour multiplicity included |
 | scalar doublets | $1$ | four real components; three Goldstones eaten |
 | physical parameters | $5$ | $g_s,g,g_{\mathrm Y},v,m_h$ |
@@ -105,7 +105,7 @@ The table below records the census that is used throughout the category.
 
 The load-bearing facts specific to this article are:
 
-- The total stress-energy tensor decomposes as $T^{\mu\nu}_{\mathrm{tot}}=\sum_IT_I^{\mu\nu}$ with exchange terms $\nabla_\mu T_I^{\mu\nu}=Q_I^\nu$ and $\sum_IQ_I^\nu=0$.
+- The total stress-energy tensor decomposes as $T_{\mathrm{tot},\mu\nu}=\sum_IT_{I,\mu\nu}$ with exchange terms $\nabla_\mu T_{I,\mu\nu}=Q_{I,\nu}$ and $\sum_IQ_{I,\nu}=0$.
 - The massless fermion charts obey $p_f=\rho_f/3$; their stress tensor is traceless and their sound speed is $1/\sqrt3$.
 - The gauge chart exchanges energy-momentum with the fermion and scalar charts through the gauge currents and the covariant scalar kinetic term.
 - The scalar chart has an exchange source from the gauge field but no scalar–fermion exchange because the Yukawa coupling vanishes.
@@ -150,11 +150,11 @@ Within the 21-slot architecture this article plays its declared role: it presupp
 ### Worked Checks
 
 1. Verify the total conservation law from the Bianchi identity and the gauge field equations.
-2. Check the massless fermion equation of state $p_f=\rho_f/3$ and the tracelessness of $T_f^{\mu\nu}$.
+2. Check the massless fermion equation of state $p_f=\rho_f/3$ and the tracelessness of $T_{f,\mu\nu}$.
 3. Check that the projected weak equivalence principle holds: free-falling massless and massive test particles follow the same geometry, with gauge forces determined by charges.
 4. Check that no Yukawa exchange source exists between the scalar chart and the fermion charts.
 
-A reader can repeat each check with the stated conventions. The covariant derivative is $D_\mu=\partial_\mu-ig_sT^AG^A_\mu-ig\tau^aW^a_\mu/2-ig_{\mathrm Y}YB_\mu$; the field strengths are $G^A_{\mu\nu}=\partial_\mu G^A_\nu-\partial_\nu G^A_\mu+g_sf^{ABC}G^B_\mu G^C_\nu$, $W^a_{\mu\nu}=\partial_\mu W^a_\nu-\partial_\nu W^a_\mu+g\epsilon^{abc}W^b_\mu W^c_\nu$ and $B_{\mu\nu}=\partial_\mu B_\nu-\partial_\nu B_\mu$; the scalar potential is $V=-\mu^2H^\dagger H+\lambda(H^\dagger H)^2$ with $v^2=\mu^2/\lambda$ and $m_h^2=2\lambda v^2$. The fermion kinetic term is $\sum_f\bar\psi_f iD\!\!\!/\psi_f$ with the colour index contracted on quarks and no mass term. Any sign discrepancy in a draft can be traced to one of three places: an overall sign in the covariant derivative, the sign of the structure-constant term in the field strength, or the mostly-minus metric sign on summed Lorentz pairs; the convention stated here is the one used across the parent Standard Model and the electroweak siblings.
+A reader can repeat each check with the stated conventions. The covariant derivative is $D_\mu=\partial_\mu-ig_sT_{A}G_{A,\mu}-ig\tau_{a}W_{a,\mu}/2-ig_{\mathrm Y}YB_\mu$; the field strengths are $G_{A,\mu\nu}=\partial_\mu G_{A,\nu}-\partial_\nu G_{A,\mu}+g_sf_{ABC}G_{B,\mu} G_{C,\nu}$, $W_{a,\mu\nu}=\partial_\mu W_{a,\nu}-\partial_\nu W_{a,\mu}+g\epsilon_{abc}W_{b,\mu} W_{c,\nu}$ and $B_{\mu\nu}=\partial_\mu B_\nu-\partial_\nu B_\mu$; the scalar potential is $V=-\mu^2H^\dagger H+\lambda(H^\dagger H)^2$ with $v^2=\mu^2/\lambda$ and $m_h^2=2\lambda v^2$. The fermion kinetic term is $\sum_f\bar\psi_f iD\!\!\!/\psi_f$ with the colour index contracted on quarks and no mass term. Any sign discrepancy in a draft can be traced to one of three places: an overall sign in the covariant derivative, the sign of the structure-constant term in the field strength, or the mostly-minus metric sign on summed Lorentz pairs; the convention stated here is the one used across the parent Standard Model and the electroweak siblings.
 
 ### What Would Change the Answer
 
@@ -162,11 +162,11 @@ The answer would change if any of the defining specialisations were relaxed. Res
 
 ### Sign, Factor and Convention Notes
 
-Three conventions are load-bearing and are stated once here so that they are not re-derived inconsistently in different slots. First, the metric and index rule: every summed index is written low and $\sum_\mu X_\mu Y_\mu=-X\cdot Y$; a reader comparing with a mostly-minus component text finds a sign on summed pairs and the same physics. Second, the generators: $\mathrm{Tr}(T^AT^B)=\frac12\delta^{AB}$ in the fundamental of $\mathrm{SU}(3)_c$, $\mathrm{Tr}(\tau^a\tau^b)=2\delta^{ab}$ for the Pauli matrices with $T^a=\tau^a/2$, and the hypercharge normalisation $Y_H=1/2$ for the Higgs doublet; these fix the normalisations of the curvature squares and of the gauge vertices. Third, the counting of degrees of freedom: massless vectors have two polarisations, massive vectors have three, a real scalar has one, and each Weyl component carries one helicity state; the $45$ Weyl components therefore give $90$ helicity states when particle and antiparticle are counted, and the massless-fermion thermal weights carry the Fermi factor $7/8$ relative to bosons. The theta angle, where mentioned for comparison with the massive-quark parent, is $\theta_{\mathrm{QCD}}g_s^2G\tilde G/(32\pi^2)$ with $\tilde G^{A}_{\mu\nu}=\frac12\varepsilon_{\mu\nu\rho\sigma}G^{A\rho\sigma}$; in this category the angle is removed by chiral rephasing because the quarks are massless. These conventions agree with the Standard Model, Electroweak Model, Bosonic Electroweak and QCD+QED articles; no article in the category declares an alternative.
+Three conventions are load-bearing and are stated once here so that they are not re-derived inconsistently in different slots. First, the metric and index rule: every summed index is written low and $\sum_\mu X_\mu Y_\mu=-X\cdot Y$; a reader comparing with a mostly-minus component text finds a sign on summed pairs and the same physics. Second, the generators: $\mathrm{Tr}(T_{A}T_{B})=\frac12\delta_{AB}$ in the fundamental of $\mathrm{SU}(3)_c$, $\mathrm{Tr}(\tau_{a}\tau_{b})=2\delta_{ab}$ for the Pauli matrices with $T_{a}=\tau_{a}/2$, and the hypercharge normalisation $Y_H=1/2$ for the Higgs doublet; these fix the normalisations of the curvature squares and of the gauge vertices. Third, the counting of degrees of freedom: massless vectors have two polarisations, massive vectors have three, a real scalar has one, and each Weyl component carries one helicity state; the $45$ Weyl components therefore give $90$ helicity states when particle and antiparticle are counted, and the massless-fermion thermal weights carry the Fermi factor $7/8$ relative to bosons. The theta angle, where mentioned for comparison with the massive-quark parent, is $\theta_{\mathrm{QCD}}g_s^2G\tilde G/(32\pi^2)$ with $\tilde G_{A,\mu\nu}=\frac12\varepsilon_{\mu\nu\rho\sigma}G_{A,\rho\sigma}$; in this category the angle is removed by chiral rephasing because the quarks are massless. These conventions agree with the Standard Model, Electroweak Model, Bosonic Electroweak and QCD+QED articles; no article in the category declares an alternative.
 
 ### Cross-Checks Against the Parent and Siblings
 
-The audit stated above pairs with the parent and the neighbouring categories without changing the field content. For this slot the load-bearing checks are: Multi-fluid split: gauge, scalar and fermion charts — $T_{\mathrm{tot}}=\sum_IT_I$ with $\sum_IQ_I=0$; massless fermions $p_f=\rho_f/3$. Exchange terms: gauge and Yukawa sources — gauge exchange present; scalar–fermion exchange zero because Yukawa vanishes. Restoring $Y^u,Y^d,Y^e$ deforms the category continuously to the Standard Model parent, with $m_f=y_fv/\sqrt2$, physical CKM mixing once the quark masses are non-degenerate, and the top-Yukawa terms $12\lambda y_t^2-6y_t^4$ in $\beta_\lambda$. Deleting fields or interactions gives the Bosonic Electroweak, massless QCD+QED, Yukawa-free Electroweak and Free Layer boundaries described above, with the parameter count changed according to the deleted content. In every comparison the massless chiral fermions remain present unless the boundary explicitly deletes them, so gauge beta functions keep the fermion-loop contributions $b_3=-7$, $b_2=-19/6$ and $b_Y=41/6$ whenever the corresponding gauge group and matter are retained. The covariant derivative and field strengths are the same as in the parent and siblings: $D_\mu=\partial_\mu-ig_sT^AG^A_\mu-ig\tau^aW^a_\mu/2-ig_{\mathrm Y}YB_\mu$, $G^A_{\mu\nu}=\partial_\mu G^A_\nu-\partial_\nu G^A_\mu+g_sf^{ABC}G^B_\mu G^C_\nu$, $W^a_{\mu\nu}=\partial_\mu W^a_\nu-\partial_\nu W^a_\mu+g\epsilon^{abc}W^b_\mu W^c_\nu$ and $B_{\mu\nu}=\partial_\mu B_\nu-\partial_\nu B_\mu$.
+The audit stated above pairs with the parent and the neighbouring categories without changing the field content. For this slot the load-bearing checks are: Multi-fluid split: gauge, scalar and fermion charts — $T_{\mathrm{tot}}=\sum_IT_I$ with $\sum_IQ_I=0$; massless fermions $p_f=\rho_f/3$. Exchange terms: gauge and Yukawa sources — gauge exchange present; scalar–fermion exchange zero because Yukawa vanishes. Restoring $Y^u,Y^d,Y^e$ deforms the category continuously to the Standard Model parent, with $m_f=y_fv/\sqrt2$, physical CKM mixing once the quark masses are non-degenerate, and the top-Yukawa terms $12\lambda y_t^2-6y_t^4$ in $\beta_\lambda$. Deleting fields or interactions gives the Bosonic Electroweak, massless QCD+QED, Yukawa-free Electroweak and Free Layer boundaries described above, with the parameter count changed according to the deleted content. In every comparison the massless chiral fermions remain present unless the boundary explicitly deletes them, so gauge beta functions keep the fermion-loop contributions $b_3=-7$, $b_2=-19/6$ and $b_Y=41/6$ whenever the corresponding gauge group and matter are retained. The covariant derivative and field strengths are the same as in the parent and siblings: $D_\mu=\partial_\mu-ig_sT_{A}G_{A,\mu}-ig\tau_{a}W_{a,\mu}/2-ig_{\mathrm Y}YB_\mu$, $G_{A,\mu\nu}=\partial_\mu G_{A,\nu}-\partial_\nu G_{A,\mu}+g_sf_{ABC}G_{B,\mu} G_{C,\nu}$, $W_{a,\mu\nu}=\partial_\mu W_{a,\nu}-\partial_\nu W_{a,\mu}+g\epsilon_{abc}W_{b,\mu} W_{c,\nu}$ and $B_{\mu\nu}=\partial_\mu B_\nu-\partial_\nu B_\mu$.
 
 ## Further Reading
 

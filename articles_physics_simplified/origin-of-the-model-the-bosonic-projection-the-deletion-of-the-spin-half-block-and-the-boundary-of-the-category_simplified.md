@@ -7,8 +7,8 @@
 
 ## The Load-Bearing Ideas
 
-1. **Content.** Four gauge fields $W^1,W^2,W^3,B$ (or $A,Z,W_\pm$) and one complex scalar doublet $H$ of hypercharge $\tfrac12$, with four real components: three Goldstones and one Higgs $h$.
-2. **Density.** $\mathcal L_{\mathrm{BE}}=-\tfrac14F^a_{\mu\nu}F^{a\mu\nu}-\tfrac14B_{\mu\nu}B^{\mu\nu}+(D_\mu H)^\dagger(D^\mu H)+\mu^2H^\dagger H-\lambda(H^\dagger H)^2$.
+1. **Content.** Four gauge fields $W_{1},W_{2},W_{3},B$ (or $A,Z,W_\pm$) and one complex scalar doublet $H$ of hypercharge $\tfrac12$, with four real components: three Goldstones and one Higgs $h$.
+2. **Density.** $\mathcal L_{\mathrm{BE}}=-\tfrac14F_{a,\mu\nu}F_{a,\mu\nu}-\tfrac14B_{\mu\nu}B_{\mu\nu}+(D_\mu H)^\dagger(D_{\mu} H)+\mu^2H^\dagger H-\lambda(H^\dagger H)^2$.
 3. **Parameters.** Exactly four: $(g,g_{\mathrm Y},v,m_h)$, equivalently $(e,\theta_W,v,m_h)$.
 4. **Empty anomaly sums.** No chiral spin-half fields means no gauge-anomaly triangle sums; there is no fermion mass, no Yukawa coupling, no CKM or PMNS mixing and no neutrino.
 5. **Boundary.** No baryon or lepton number exists; a sphaleron changes Chern–Simons number and is not a baryon-number-violating process. CP violation from mixing is absent because the mixing block is deleted.

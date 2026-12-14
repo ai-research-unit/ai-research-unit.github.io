@@ -71,10 +71,10 @@ and the second term is the one everything in this article is about. It is purely
 
 **The same coefficient read at the three limits.** At $\zeta=1$ the bracket and the second term combine into $-i\eta_{\mu\nu}/(k^{2}-M^{2})$, the Feynman gauge, and at that value the two poles sit together with equal residue. At $\zeta\to0$ the second term vanishes identically, the propagator is purely transverse, and the Goldstone's mass $\zeta M^{2}$ vanishes with it — the term and the mode disappear together, which is the same statement. At $\zeta\to\infty$ the second term becomes $+i\,k_{\mu}k_{\nu}/(k^{2}M^{2})$ and the propagator is the unitary-gauge one that grows like $k^{2}/M^{2}$. A coefficient of one instead of $\zeta$ gives the wrong $\zeta\to\infty$ limit and a spurious pole at $k^{2}=0$, which is why the factor is written out here.
 
-**The Ward identity, contracted.** For an external conserved current $J^{\mu}$ with $k_{\mu}J^{\mu}=0$, the second term's contribution vanishes identically, because $k_{\mu}k^{\mu}k_{\nu}=k^{2}k_{\nu}$ against $J^{\nu}$ gives $k_{\nu}J^{\nu}$ times $k^{2}/k^{2}$. That is the trivial half. The nontrivial half is the *Green's function* identity, which for the $W$ reads
+**The Ward identity, contracted.** For an external conserved current $J_{\mu}$ with $k_{\mu}J_{\mu}=0$, the second term's contribution vanishes identically, because $k_{\mu}k_{\mu}k_{\nu}=k^{2}k_{\nu}$ against $J_{\nu}$ gives $k_{\nu}J_{\nu}$ times $k^{2}/k^{2}$. That is the trivial half. The nontrivial half is the *Green's function* identity, which for the $W$ reads
 
 $$
-k^{\mu}\,\Gamma_{\mu\nu}(k)=M_{W}\,\Gamma_{\xi\nu}(k)-\bigl(\text{ghost term}\bigr),
+k_{\mu}\,\Gamma_{\mu\nu}(k)=M_{W}\,\Gamma_{\xi\nu}(k)-\bigl(\text{ghost term}\bigr),
 $$
 
 with $\Gamma$ the one-particle-irreducible vertex and $\Gamma_{\xi\nu}$ the Goldstone–vector mixed vertex. The right side is what makes the left side's longitudinal part vanish on shell: the Goldstone's contribution cancels the mass term, and the ghost's cancels the remainder in the non-Abelian case. Three propagators, one identity, and the cancellation is among the three.
@@ -83,7 +83,7 @@ with $\Gamma$ the one-particle-irreducible vertex and $\Gamma_{\xi\nu}$ the Gold
 
 **The three masses, in the three identities.** $M_{W}$ in the charged one, $M_{Z}$ in the neutral one, zero in the photon's — and the zero is the reason the photon's identity is the ordinary Ward identity of QED and needs no Goldstone. The pattern is worth carrying: **the mass in the identity is the mass the fixing's Goldstone carries**, and a reader who sees a mass appear in a Ward identity should look for the Goldstone that cancels it.
 
-**The check the line offers.** Take the $W$'s propagator, contract with $k^{\mu}$, and compare with $M_{W}$ times the Goldstone propagator $i/(k^{2}-\zeta M^{2})$: the two agree at the pole and differ by a contact term off it, and the contact term is the $k_{\mu}k_{\nu}/k^{2}$ piece that a conserved current annihilates. Doing the check once at tree level is what makes the loop statement believable; doing it only at the pole is what makes the equivalence theorem look like a coincidence.
+**The check the line offers.** Take the $W$'s propagator, contract with $k_{\mu}$, and compare with $M_{W}$ times the Goldstone propagator $i/(k^{2}-\zeta M^{2})$: the two agree at the pole and differ by a contact term off it, and the contact term is the $k_{\mu}k_{\nu}/k^{2}$ piece that a conserved current annihilates. Doing the check once at tree level is what makes the loop statement believable; doing it only at the pole is what makes the equivalence theorem look like a coincidence.
 
 ## $W$ at Tree Level, and the Sourced Field Equations
 
@@ -130,9 +130,9 @@ with $\Gamma$ the one-particle-irreducible vertex and $\Gamma_{\xi\nu}$ the Gold
 $$
 \mathcal{M}=\mathcal{M}_{\gamma}+\mathcal{M}_{Z},
 \qquad
-\mathcal{M}_{\gamma}=\frac{e^{2}}{\Pi}\,j^{\mu}_{\mathrm{em}}j_{\mu,\mathrm{em}},
+\mathcal{M}_{\gamma}=\frac{e^{2}}{\Pi}\,j_{\mathrm{em},\mu}j_{\mu,\mathrm{em}},
 \qquad
-\mathcal{M}_{Z}=\frac{g^{2}/4}{\Pi-M_{Z}^{2}}\,\frac{1}{1-\tfrac{\zeta M_{Z}^{2}}{\Pi}}\,j^{\mu}_{Z}j_{\mu,Z},
+\mathcal{M}_{Z}=\frac{g^{2}/4}{\Pi-M_{Z}^{2}}\,\frac{1}{1-\tfrac{\zeta M_{Z}^{2}}{\Pi}}\,j_{\mu,Z}j_{\mu,Z},
 $$
 
 with the $\zeta$-dependent factor written on the $Z$'s longitudinal part. The photon's denominator has no $\zeta$ and no mass; the $Z$'s has both, and the second factor is the one that must not survive.

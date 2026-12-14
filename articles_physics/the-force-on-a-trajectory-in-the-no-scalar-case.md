@@ -12,15 +12,15 @@ version of this article</a>
 **The answer.**
 
 $$
-\boxed{\;\frac{\mathrm d p_{\imath}}{\mathrm d s}=g_{4}\sum_{a}Q_{a}(s)F_{a,\imath\jmath}\dot r^{\jmath},
+\boxed{\;\frac{\mathrm d p_{\imath}}{\mathrm d s}=g_{4}\sum_{a}Q_{a}(s)F_{a,\imath\jmath}\dot r_{\jmath},
 \qquad
-\frac{\mathrm d Q_{a}}{\mathrm d s}=-g_{4}\sum_{b,c}f_{abc}\dot r^{\jmath}A_{b,\jmath}Q_{c}.\;}
+\frac{\mathrm d Q_{a}}{\mathrm d s}=-g_{4}\sum_{b,c}f_{abc}\dot r_{\jmath}A_{b,\jmath}Q_{c}.\;}
 $$
 
 Two Wong terms: the Lorentz-like term that changes the momentum and the precession term that changes the charge.
 There is no third term, because there is no scalar force.
 
-**What a "force law" is here.** A trajectory is a curve $r^{\jmath}(s)$ with a charge vector $Q_{a}(s)$ in the
+**What a "force law" is here.** A trajectory is a curve $r_{\jmath}(s)$ with a charge vector $Q_{a}(s)$ in the
 adjoint, and the two equations say how the pair evolves in a prescribed connection. The first is the
 generalisation of the Lorentz force to a non-Abelian charge; the second says that the charge is parallel-
 transported along the curve, so that a charge that starts colour-aligned does not stay aligned.
@@ -40,7 +40,7 @@ to *The Fields and Admissible Terms* and the fluid reading to *From the Element 
 **The Lorentz term.**
 
 $$
-\frac{\mathrm d p_{\imath}}{\mathrm d s}=g_{4}\sum_{a}Q_{a}(s)F_{a,\imath\jmath}\dot r^{\jmath}.
+\frac{\mathrm d p_{\imath}}{\mathrm d s}=g_{4}\sum_{a}Q_{a}(s)F_{a,\imath\jmath}\dot r_{\jmath}.
 $$
 
 It has the same shape as the Abelian Lorentz force, with the charge promoted to a vector in the adjoint and the
@@ -60,7 +60,7 @@ is no potential.
 **The precession.**
 
 $$
-\frac{\mathrm d Q_{a}}{\mathrm d s}=-g_{4}\sum_{b,c}f_{abc}\dot r^{\jmath}A_{b,\jmath}Q_{c}.
+\frac{\mathrm d Q_{a}}{\mathrm d s}=-g_{4}\sum_{b,c}f_{abc}\dot r_{\jmath}A_{b,\jmath}Q_{c}.
 $$
 
 It is the parallel transport of the charge in the adjoint: $Q$ is a vector in the fifteen-dimensional space and
@@ -110,7 +110,7 @@ the force law, and the two objects belong to different articles.
 ## The Invariants of the Charge
 
 **The quadratic Casimir.** $\sum_{a}Q_{a}Q_{a}$ is conserved: differentiating and using the precession gives
-$2g_{4}\sum_{a,b,c}f_{abc}Q_{a}Q_{c}\dot r^{\jmath}A_{b,\jmath}=0$, because $f_{abc}$ is antisymmetric while
+$2g_{4}\sum_{a,b,c}f_{abc}Q_{a}Q_{c}\dot r_{\jmath}A_{b,\jmath}=0$, because $f_{abc}$ is antisymmetric while
 $Q_{a}Q_{c}$ is symmetric.
 
 **The cubic invariant.** For $\mathrm{SU}(4)$ the ring of invariant polynomials has a cubic generator,
@@ -132,8 +132,8 @@ charge vector. The case's non-abelian content is invisible in this background, w
 example for the precession and the right one for the Lorentz term.
 
 **A plane wave.** Take $A_{a,\imath}=\varepsilon_{a,\imath}f(k\!\cdot\!r)$ with $k^{2}=0$ and $k\!\cdot\! \varepsilon_{a}=0$.
-The transport's generator is $\dot r^{\jmath}A_{b,\jmath}$, and on a null trajectory parallel
-to $k$ the contraction $k^{\jmath}A_{b,\jmath}$ vanishes in the light-cone gauge. The charge is then constant
+The transport's generator is $\dot r_{\jmath}A_{b,\jmath}$, and on a null trajectory parallel
+to $k$ the contraction $k_{\jmath}A_{b,\jmath}$ vanishes in the light-cone gauge. The charge is then constant
 along the curve, and the trajectory is the classical null geodesic of the wave. The example is the case's
 cleanest exact solution of the pair, and it is the one the eikonal approximation uses.
 
@@ -191,7 +191,7 @@ Diagram and the Cross Section*'s.
 6. The trajectory's current is covariantly conserved, and the Wong equations are its characteristics.
 7. A null probe stays null: the force does no work on it, because $\dot r^{2}=0$.
 8. $\sum Q_{a}Q_{a}$ and $d_{abc}Q_{a}Q_{b}Q_{c}$ are conserved; the components $Q_{a}$ are not.
-9. In light-cone gauge a plane wave transports no charge: $k^{\jmath}A_{b,\jmath}=0$.
+9. In light-cone gauge a plane wave transports no charge: $k_{\jmath}A_{b,\jmath}=0$.
 7. The force law and the field equation are two readings of one identity.
 
 ## Summary
@@ -207,7 +207,7 @@ parent's two scalar terms are absent and not zeroed, and the case's force is the
 | symbol | meaning |
 | --- | --- |
 | $Q_{a}(s)$ | the trajectory's charge in the adjoint |
-| $F_{a,\imath\jmath}\dot r^{\jmath}$ | the colour field projected on the charge |
+| $F_{a,\imath\jmath}\dot r_{\jmath}$ | the colour field projected on the charge |
 | $f_{abc}$ | the structure constants, the precession's coefficients |
 | $j_{a,\jmath}$ | the trajectory's current |
 | $\sum_{\jmath}D_{\jmath}j_{a,\jmath}=0$ | the conservation the Wong equations express |

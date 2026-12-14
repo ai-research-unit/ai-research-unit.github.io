@@ -21,7 +21,7 @@ readings of the cut are kept apart because one is about occupancies and the othe
 second can be satisfied by an empty set.
 
 **The trace, in one line.** The classical dilatation current is conserved because every coefficient is a number; at
-one loop the regulator writes $T^{\imath}_{\ \imath}=b_{0}F^{2}/32\pi^{2}$ with $b_{0}=12$, and that is the only term
+one loop the regulator writes $T_{\imath,\imath}=b_{0}F^{2}/32\pi^{2}$ with $b_{0}=12$, and that is the only term
 in the trace, because there is no mass term to sit beside it.
 
 ## The Load-Bearing Ideas

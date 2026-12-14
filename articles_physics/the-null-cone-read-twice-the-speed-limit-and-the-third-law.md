@@ -62,13 +62,13 @@ One absolute quadric is a hyperboloid in four dimensions and its cone is asympto
 
 ## Velocity Space Is the Klein Ball
 
-The projection. Take the future sheet $\langle\tilde V_\Phi\rangle_\natural=-1$ and cut it with the hyperplane $V^{0}=1$. Each point of the sheet projects to one point of the ball $\lvert\vec v\rvert<1$ by $\vec v=\vec V/V^{0}$, and the inverse is
+The projection. Take the future sheet $\langle\tilde V_\Phi\rangle_\natural=-1$ and cut it with the hyperplane $V_{0}=1$. Each point of the sheet projects to one point of the ball $\lvert\vec v\rvert<1$ by $\vec v=\vec V/V_{0}$, and the inverse is
 
 $$
-V^{0}=\frac{1}{\sqrt{1-q^{2}}},\qquad \vec V=\frac{\vec v}{\sqrt{1-q^{2}}},\qquad q=\lvert\vec v\rvert .
+V_{0}=\frac{1}{\sqrt{1-q^{2}}},\qquad \vec V=\frac{\vec v}{\sqrt{1-q^{2}}},\qquad q=\lvert\vec v\rvert .
 $$
 
-That is the Klein chart, and the induced metric is the Beltrami–Klein metric. Computed directly from $(d\vec V)^{2}-(dV^{0})^{2}$,
+That is the Klein chart, and the induced metric is the Beltrami–Klein metric. Computed directly from $(d\vec V)^{2}-(dV_{0})^{2}$,
 
 $$
 ds^{2}=\frac{\lvert d\vec v\rvert^{2}}{1-q^{2}}+\frac{\left(\vec v\cdot d\vec v\right)^{2}}{\left(1-q^{2}\right)^{2}},

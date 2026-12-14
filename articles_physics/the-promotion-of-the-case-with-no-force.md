@@ -88,7 +88,7 @@ The promotion's output is four mode expansions, and the counts are the case's si
 
 **The count is the parent's.** Nothing here is different from the parent's mode content, and the reason is worth stating: quantisation does not touch the content. The case's contribution to the count is the *absence* of mixing, which is what makes the four rows independent rather than one coupled expansion.
 
-**The transverse condition is the only constraint that survives.** In the parent the Gauss law is $D_{\imath}F^{\imath\imath_{0}}=g_{4}J^{0}$, and the constraint relates the connection to a charge. At the value the right side is zero and the constraint is $\partial_{\imath}F^{\imath\imath_{0}}=0$ — the free transversality condition, which removes two polarisations per label and nothing else. So the constraint's *form* survives and its *content* empties, exactly as the Ward identities do.
+**The transverse condition is the only constraint that survives.** In the parent the Gauss law is $D_{\imath}F_{\imath,\imath_{0}}=g_{4}J_{0}$, and the constraint relates the connection to a charge. At the value the right side is zero and the constraint is $\partial_{\imath}F_{\imath,\imath_{0}}=0$ — the free transversality condition, which removes two polarisations per label and nothing else. So the constraint's *form* survives and its *content* empties, exactly as the Ward identities do.
 
 ## Ghost Number and Nilpotency
 
@@ -146,7 +146,7 @@ $$
 9. Quantisation adds no parameter and no physical field.
 10. No plasmon, Debye mass or screening length appears.
 11. The four mode expansions give $30+16+16$ states, and the fifteen ghosts are a measure rather than particles.
-12. The Gauss law survives in form and empties in content: $\partial_{\imath}F^{\imath\imath_{0}}=0$ removes two polarisations per label.
+12. The Gauss law survives in form and empties in content: $\partial_{\imath}F_{\imath,\imath_{0}}=0$ removes two polarisations per label.
 13. The abelian BRST charge is nilpotent by anticommutativity alone, with no Jacobi identity needed.
 14. The connection Gaussian is a field-independent determinant times the gauge volume, and $\zeta$ cancels inside it.
 

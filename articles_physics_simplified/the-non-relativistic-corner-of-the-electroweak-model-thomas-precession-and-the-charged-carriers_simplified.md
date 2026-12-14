@@ -22,7 +22,7 @@ The following relations are the exact ones preserved from the full article; they
 
 | relation | content |
 |---|---|
-| gauge content | four connections $W^1,W^2,W^3,B$; twelve species; one doublet |
+| gauge content | four connections $W_{1},W_{2},W_{3},B$; twelve species; one doublet |
 | colour | multiplicity $3$ on quark sums only; no colour connection |
 | parameter count | $17=4+9+4$ in the broken basis |
 | more precisely, the Thomas precession angular velocity is $\boldsymbol\omega_T=\frac{\gamma^2}{\gamma+1}\frac{\mathbf a\times\mathbf v}{c^2}\to\frac12\frac{\mathbf a\times\mathbf v}{c^2}$ for $v\ll c$. | preserved relation |

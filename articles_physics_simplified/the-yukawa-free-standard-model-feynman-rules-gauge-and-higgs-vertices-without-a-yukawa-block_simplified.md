@@ -9,7 +9,7 @@
 
 1. **Propagators.** Massless fermion and gauge propagators; massive $W,Z,h$; ghosts and Goldstones.
 2. **Gauge rules.** Cubic and quartic gluon and weak vertices; $W^+W^-A$ and $W^+W^-Z$; ghost–gauge.
-3. **Fermion rules.** $-ieQ_f\mathbf{g}_\mu$, $Z$ with $T_3P_L-\sin^2\theta_WQ$, left-handed $W$ with $\tau^\pm/\sqrt2$, gluon with $T^A$; no CKM factor.
+3. **Fermion rules.** $-ieQ_f\mathbf{g}_\mu$, $Z$ with $T_3P_L-\sin^2\theta_WQ$, left-handed $W$ with $\tau^\pm/\sqrt2$, gluon with $T_{A}$; no CKM factor.
 4. **Scalar rules.** $hVV\propto M_V^2/v$, $hhVV\propto M_V^2/v^2$, $h^3\propto m_h^2/v$, $h^4\propto m_h^2/v^2$.
 5. **Absent rules.** $h\bar f f$, Goldstone–fermion and charged-Higgs–fermion all zero.
 6. **Parameters.** Five fix all couplings and masses.

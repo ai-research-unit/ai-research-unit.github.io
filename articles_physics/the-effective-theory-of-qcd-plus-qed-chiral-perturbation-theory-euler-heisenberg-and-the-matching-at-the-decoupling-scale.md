@@ -22,7 +22,7 @@ in the light three-flavour space; because $Q$ is not proportional to the identit
 **The chiral Lagrangian.** The leading-order Lagrangian in the external photon field is
 $$
 \mathcal L_{\chi\mathrm{PT}}^{(2)}
-=\frac{f_\pi^2}{4}\mathrm{Tr}\!\left[D_\mu U\,D^\mu U^\dagger\right]
+=\frac{f_\pi^2}{4}\mathrm{Tr}\!\left[D_\mu U\,D_{\mu} U^\dagger\right]
 +\frac{f_\pi^2B_0}{2}\mathrm{Tr}\!\left[M_q^\dagger U+U^\dagger M_q\right]
 +\cdots,
 \qquad
@@ -32,7 +32,7 @@ where $U=\exp(2i\Phi/f_\pi)$ collects the pseudoscalar fields, $M_q=\mathrm{diag
 
 **Charged and neutral states.** With $Q=\mathrm{diag}(Q_u,Q_d,Q_s)$, the charged combinations $\pi^\pm,K^\pm$ couple to $A_\mu$; the neutral $\pi^0,K^0,\bar K^0,\eta$ do not at leading order but receive two-photon couplings through the Wess–Zumino–Witten term, fixed by the axial anomaly:
 $$
-\mathcal L_{\mathrm{WZW}}\supset\frac{N_c e^2}{48\pi^2 f_\pi}\pi^0\varepsilon^{\mu\nu\rho\sigma}F_{\mu\nu}F_{\rho\sigma},
+\mathcal L_{\mathrm{WZW}}\supset\frac{N_c e^2}{48\pi^2 f_\pi}\pi^0\varepsilon_{\mu\nu\rho\sigma}F_{\mu\nu}F_{\rho\sigma},
 $$
 which reproduces the $\pi^0\to\gamma\gamma$ amplitude with $N_c=3$. This is the same axial anomaly that gives the theta term its status.
 
@@ -50,8 +50,8 @@ with finite matching corrections at higher orders; at one loop the beta-function
 
 **Operators generated.** Integrating out a heavy quark at tree level generates no new dimension-four operator beyond the retained ones, because the heavy quark only appears in gauge-invariant kinetic and mass terms. At loop level it generates higher-dimension operators suppressed by $1/m_Q^2$: four-quark operators, chromomagnetic and electromagnetic dipole operators
 $$
-\mathcal L_{\mathrm{dipole}}\supset\frac{C_{f\gamma}}{m_Q}\,\bar f\sigma^{\mu\nu}F_{\mu\nu}f
-+\frac{C_{fg}}{m_Q}\,\bar f\sigma^{\mu\nu}G^a_{\mu\nu}T^af,
+\mathcal L_{\mathrm{dipole}}\supset\frac{C_{f\gamma}}{m_Q}\,\bar f\sigma_{\mu\nu}F_{\mu\nu}f
++\frac{C_{fg}}{m_Q}\,\bar f\sigma_{\mu\nu}G_{a,\mu\nu}T_{a}f,
 $$
 with coefficients proportional to $eQ_f$ and $g_s$ respectively. These are effective operators in the theory below $m_Q$; they are not present at dimension four in the full theory. There is no analogue of a heavy scalar or weak boson to integrate out, because those fields do not exist in the category.
 
@@ -65,7 +65,7 @@ $$
 =\frac{2(2\pi\alpha_u)^{2}}{45m_e^4}
 \left[\left(E^2-B^2\right)^2+7\left(\mathbf E\cdot\mathbf B\right)^2\right],
 $$
-with $E^2=\sum_iF_{0i}F^{0i}$, $B^2=\tfrac12\sum_{ij}F_{ij}F^{ij}$, and $\mathbf E\cdot\mathbf B=\tfrac14\varepsilon_{ijkl}F_{ij}F_{kl}$ in the appropriate normalisation. The coefficients follow from the one-loop electron box: one diagram with four photon legs, no photon self-vertex. This is the leading low-energy photon self-interaction; it is suppressed by $1/m_e^4$, which is why the dimension-four Maxwell theory has no photon self-coupling.
+with $E^2=\sum_iF_{0i}F_{0i}$, $B^2=\tfrac12\sum_{ij}F_{ij}F_{ij}$, and $\mathbf E\cdot\mathbf B=\tfrac14\varepsilon_{ijkl}F_{ij}F_{kl}$ in the appropriate normalisation. The coefficients follow from the one-loop electron box: one diagram with four photon legs, no photon self-vertex. This is the leading low-energy photon self-interaction; it is suppressed by $1/m_e^4$, which is why the dimension-four Maxwell theory has no photon self-coupling.
 
 **Physical effects.** The Euler–Heisenberg terms give vacuum birefringence in strong magnetic fields, light-by-light scattering, and the Delbrück scattering of photons in the Coulomb field of a nucleus. They also contribute to the anomalous magnetic moment of the muon through the electron vacuum polarisation at higher order. The coefficients are proportional to $(2\pi\alpha_u)^{2}$ and to the fourth power of the charge-to-mass ratio; heavier charged leptons ($\mu,\tau$) contribute with their own $1/m^4$ suppression, so the electron dominates.
 

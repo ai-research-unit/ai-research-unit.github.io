@@ -41,7 +41,7 @@ factor.
 
 ### 4. The fluid's variables are singlets
 
-$n$, $\mathbf u$ and $\varepsilon$ are all colour singlets. The colour-charge density $n^{a}$ is adjoint, and the fluid does not have it.
+$n$, $\mathbf u$ and $\varepsilon$ are all colour singlets. The colour-charge density $n_{a}$ is adjoint, and the fluid does not have it.
 
 ### 5. The questions the corner cannot answer
 

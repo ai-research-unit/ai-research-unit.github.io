@@ -11,7 +11,7 @@
 
 The second term of the transformation is the whole difference between a connection and a tensor, and it is why a coordinate cannot be a vector: expanding the transformed mass term, the conjugation part gives back $m^{2}\sum A_{\imath}A_{\imath}$ by cyclicity, the derivative part gives a positive-definite contribution, and the cross term, linear in $\partial\tilde g^{-1}$, is nonzero whenever $\tilde g$ varies. The failure is not a cancellation gone wrong but the absence of a partner: there is no second term in a mass term that could cancel the cross term.
 
-Infinitesimally, with $\tilde g=e^{\alpha^{a}\tau_{a}}$ and $\tau_{a}$ anti-Hermitian, $\delta A_{\imath}=[A_{\imath},\alpha]+\partial_{\imath}\alpha$, so
+Infinitesimally, with $\tilde g=e^{\alpha_{a}\tau_{a}}$ and $\tau_{a}$ anti-Hermitian, $\delta A_{\imath}=[A_{\imath},\alpha]+\partial_{\imath}\alpha$, so
 
 $$
 \delta\Bigl(m^{2}\sum_{\imath}A_{\imath}A_{\imath}\Bigr)=2m^{2}\sum_{\imath}A_{\imath}\bigl([A_{\imath},\alpha]+\partial_{\imath}\alpha\bigr),

@@ -10,7 +10,7 @@
 ### 1. Fifteen identities, decoupled
 
 $$
-k_{\imath}\,\Gamma^{\imath}_{a}(k;\dots)=0\quad\text{because}\quad J^{\imath}_{a}=0 .
+k_{\imath}\,\Gamma_{\imath,a}(k;\dots)=0\quad\text{because}\quad J_{\imath,a}=0 .
 $$
 
 The fifteen generators commute, so the identities do not mix — in the parent the family is coupled through $f_{abc}$, and here it splits into fifteen separate statements. Each constrains the current that would couple to $A_{a,\imath}$, which vanishes because every connection vertex is proportional to $g_{4}$.
@@ -48,8 +48,8 @@ De-gauging does not break the symmetry; it removes the charges, leaving a redund
 
 ### 5. The two-point function, and what the axial current keeps
 
-Put the identity on the vacuum polarisation: $k_{\imath}\Pi^{\imath\jmath}_{ab}=0$. The case's polarisation is not merely transverse, it is zero, so the identity holds vacuously and $Z_{3}=1$ exactly — no charge renormalisation, and the beta function's zero seen from the two-point function.
+Put the identity on the vacuum polarisation: $k_{\imath}\Pi_{\imath\jmath,ab}=0$. The case's polarisation is not merely transverse, it is zero, so the identity holds vacuously and $Z_{3}=1$ exactly — no charge renormalisation, and the beta function's zero seen from the two-point function.
 
-The *gauge* anomaly is absent twice over. The *matter* anomaly is not: the axial current $\sum_{i}\bar\xi_{i}\mathbf{g}^{\imath}\mathsf{V}_{\mathrm{vol}}\xi_{i}$ exists, and its divergence keeps the Yukawa's contribution while the connection's term vanishes. "The anomaly is absent" is a sentence about one triangle, and generalising it deletes physics the case still has.
+The *gauge* anomaly is absent twice over. The *matter* anomaly is not: the axial current $\sum_{i}\bar\xi_{i}\mathbf{g}_{\imath}\mathsf{V}_{\mathrm{vol}}\xi_{i}$ exists, and its divergence keeps the Yukawa's contribution while the connection's term vanishes. "The anomaly is absent" is a sentence about one triangle, and generalising it deletes physics the case still has.
 
 Read one axiom at a time: the group changes; the content does not; reflection positivity is the free theory's ordinary one, the biquaternion chart's positivity being read through the Hermitian GNS form; the mass gap is not the kind of thing a free massless sector has; clustering holds for the free connection by Riemann–Lebesgue, and the matter sector's is the parent's open question.

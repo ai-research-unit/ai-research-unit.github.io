@@ -51,7 +51,7 @@ $$
 \partial\!\cdot\!\bigl(A^{2}\partial S\bigr)=0
 $$
 
-conserves the amplitude-squared current, and that current is a number current: it counts what flows, not how it is distributed. The entropy current is $\sigma u^{\mu}$ with $\sigma$ a functional of the occupation, and no manipulation of $A$ and $S$ produces it. The two agree only in the degenerate limit, where both reduce to the same single mode.
+conserves the amplitude-squared current, and that current is a number current: it counts what flows, not how it is distributed. The entropy current is $\sigma u_{\mu}$ with $\sigma$ a functional of the occupation, and no manipulation of $A$ and $S$ produces it. The two agree only in the degenerate limit, where both reduce to the same single mode.
 
 This is why the corner is not a thermodynamics. The master section's first test, determinacy, asks whether the local data fix the state; here they do not, by one whole function.
 

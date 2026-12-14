@@ -5,7 +5,7 @@
 
 **Claim.** The inward radial congruence of the static null field has expansion $\Theta=-2/r$, zero shear, zero twist, and null-tetrad coefficient $\rho=1/r=-\Theta/2$. The shear vanishes because the Hessian of the radius is pure trace on the transverse plane; the twist because the ray is a gradient; the geodesy because the ray is null and a gradient. The flux is exactly divergence-free on the punctured domain, the flux through every sphere is the same, and that common flux is infinite: it diverges as $4\pi/\varepsilon^{2}$ at the string.
 
-**Symbols:** $k=\vec u_t-\vec u_r$ the ray; $\Theta=\nabla_{\imath}k^{\imath}$ the expansion; $\sigma$ the shear; $\omega$ the twist; $\rho$ the null-tetrad expansion coefficient; $\beta=r'_t+r$ the advanced null coordinate; $W$ and $\vec S$ the energy density and the Poynting vector; $\varepsilon$ the angular cutoff at the string.
+**Symbols:** $k=\vec u_t-\vec u_r$ the ray; $\Theta=\nabla_{\imath}k_{\imath}$ the expansion; $\sigma$ the shear; $\omega$ the twist; $\rho$ the null-tetrad expansion coefficient; $\beta=r'_t+r$ the advanced null coordinate; $W$ and $\vec S$ the energy density and the Poynting vector; $\varepsilon$ the angular cutoff at the string.
 
 ## The Load-Bearing Ideas
 
@@ -15,7 +15,7 @@ $d\beta=(1,1,0,0)$, so $k=-\nabla\beta$. A gradient is hypersurface-orthogonal, 
 
 ### 2. The geodesy is one line
 
-$k^{\jmath}\nabla_{\jmath}k_{\imath}=\tfrac12\nabla_{\imath}(k\cdot k)=0$ because the ray is null. So the ray is geodesic and affinely parametrised, and the spin coefficient $\varepsilon$ vanishes.
+$k_{\jmath}\nabla_{\jmath}k_{\imath}=\tfrac12\nabla_{\imath}(k\cdot k)=0$ because the ray is null. So the ray is geodesic and affinely parametrised, and the spin coefficient $\varepsilon$ vanishes.
 
 ### 3. The expansion is a trace, the shear is its absence
 

@@ -83,7 +83,7 @@ $[iD,\Xi_0]=0$, so this array is invisible to the first breaking — and the uni
 
 A generator that commutes with the vacuum value is unbroken by the step that imposes that value: because that step is the one that removes six of the fifteen, $B-L$ comes through it intact — and then the same restructuring's doublet vev lands on the lepton line, where $B-L=-1$, and breaks it; the corner is not removed by the six, and it is removed by the one.
 
-The eigenvalue is what survives, and it is worth separating from the charge — two statements, only the first true. The charge lattice does not move: $B-L$ takes the values $(-1,\tfrac13,\tfrac13,\tfrac13)$ on a quartet, and those four numbers are the same at every scale, because an eigenvalue belongs to the array and no mixing between $W^3_L$, $W^3_R$ and $B'$ touches a diagonal entry — the unit $\tfrac13$ is the same everywhere, and what runs is a coupling, not the charge it multiplies. The charge is nevertheless broken at $M_{\mathrm{VR}}$ by the vacuum that carries it: $[B-L,\Xi_0]=-\Xi_0\neq0$ on the lepton line, so by this block's criterion $B-L$ is not conserved below $M_{\mathrm{VR}}$, and what annihilates the vacuum is $Y=T_{3R}+\tfrac12(B-L)$ — "the chain never renormalises the corner" and "the chain never breaks the corner" are different sentences, and this article keeps the first without the second.
+The eigenvalue is what survives, and it is worth separating from the charge — two statements, only the first true. The charge lattice does not move: $B-L$ takes the values $(-1,\tfrac13,\tfrac13,\tfrac13)$ on a quartet, and those four numbers are the same at every scale, because an eigenvalue belongs to the array and no mixing between $W_{L,3}$, $W_{R,3}$ and $B'$ touches a diagonal entry — the unit $\tfrac13$ is the same everywhere, and what runs is a coupling, not the charge it multiplies. The charge is nevertheless broken at $M_{\mathrm{VR}}$ by the vacuum that carries it: $[B-L,\Xi_0]=-\Xi_0\neq0$ on the lepton line, so by this block's criterion $B-L$ is not conserved below $M_{\mathrm{VR}}$, and what annihilates the vacuum is $Y=T_{3R}+\tfrac12(B-L)$ — "the chain never renormalises the corner" and "the chain never breaks the corner" are different sentences, and this article keeps the first without the second.
 
 And the other two neutral directions are not so lucky in either sense: $T_{3R}$ is broken at $M_{\mathrm{VR}}$ and $T_{3L}$ at $M_W$ — of the three ingredients of the neutral sector the corner is the only one the six leptoquark generators leave alone, a statement about the spatial part of the vacuum and not about the doublet part.
 
@@ -113,16 +113,16 @@ At $\theta=\tfrac{\pi}{2}$ the lepton and the three lines carry the same phase, 
 The quoted norm $12$ fixes the normalisation of the direction and the rest is division:
 
 $$
-\operatorname{tr}\bigl((iD)^{\dagger}iD\bigr)=12,\qquad \operatorname{tr}\bigl((B-L)^{\dagger}(B-L)\bigr)=\tfrac19\cdot12=\tfrac43,\qquad \operatorname{tr}\bigl((T^{15})^{\dagger}T^{15}\bigr)=\tfrac{1}{24}\cdot12=\tfrac12,
+\operatorname{tr}\bigl((iD)^{\dagger}iD\bigr)=12,\qquad \operatorname{tr}\bigl((B-L)^{\dagger}(B-L)\bigr)=\tfrac19\cdot12=\tfrac43,\qquad \operatorname{tr}\bigl((T_{15})^{\dagger}T_{15}\bigr)=\tfrac{1}{24}\cdot12=\tfrac12,
 $$
 
-the conversion between the last two being one number, $B-L=\sqrt{\tfrac83}\,T^{15}$, because $\tfrac43$ divided by $\tfrac12$ is $\tfrac83$.
+the conversion between the last two being one number, $B-L=\sqrt{\tfrac83}\,T_{15}$, because $\tfrac43$ divided by $\tfrac12$ is $\tfrac83$.
 
 | name | array | norm | where it is used |
 | --- | --- | --- | --- |
 | $iD$ | $\operatorname{diag}(-3i,i,i,i)$ | $12$ | the array articles, and this one |
 | $B-L$ | $\operatorname{diag}(-1,\tfrac13,\tfrac13,\tfrac13)$ | $\tfrac43$ | the charge statements, and this one |
-| $T^{15}$ | $\operatorname{diag}(-3,1,1,1)/\sqrt{24}$ | $\tfrac12$ | the connection articles and the running |
+| $T_{15}$ | $\operatorname{diag}(-3,1,1,1)/\sqrt{24}$ | $\tfrac12$ | the connection articles and the running |
 
 ## What Is Explained and What Is Not
 

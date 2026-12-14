@@ -15,7 +15,7 @@ With the Gibbs relation $\mathrm{d}\varepsilon=T\,\mathrm{d}\sigma+\mu\,\mathrm{
 
 ### 2. The dissipation is computable, the entropy production is not
 
-The Rayleigh function $\digamma_{\mathrm{dis}}=2\mu_{\mathrm{vis}}S_{ij}S^{ij}+\zeta\theta^{2}$ is computed from the strain and the two coefficients, but $T\dot\sigma=\digamma_{\mathrm{dis}}$ cannot be evaluated because $T$ is a state variable the band does not carry. The consequence is a sign and not a value: heating is always positive, so $\dot\sigma\geq0$ follows from $\digamma_{\mathrm{dis}}\geq0$ for any positive $T$ — the second law is a statement the band can make, while the magnitude is a conversion it cannot. This is cleaner than saying the thermodynamics is missing: the mechanics of dissipation is complete and the thermal bookkeeping needs one number per state.
+The Rayleigh function $\digamma_{\mathrm{dis}}=2\mu_{\mathrm{vis}}S_{ij}S_{ij}+\zeta\theta^{2}$ is computed from the strain and the two coefficients, but $T\dot\sigma=\digamma_{\mathrm{dis}}$ cannot be evaluated because $T$ is a state variable the band does not carry. The consequence is a sign and not a value: heating is always positive, so $\dot\sigma\geq0$ follows from $\digamma_{\mathrm{dis}}\geq0$ for any positive $T$ — the second law is a statement the band can make, while the magnitude is a conversion it cannot. This is cleaner than saying the thermodynamics is missing: the mechanics of dissipation is complete and the thermal bookkeeping needs one number per state.
 
 ### 3. The three solutions, and the band's limit
 

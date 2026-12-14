@@ -7,9 +7,9 @@
 
 ## The Load-Bearing Ideas
 
-1. **Gauge block:** $-\tfrac14W^a_{\mu\nu}W^{a\mu\nu}-\tfrac14B_{\mu\nu}B^{\mu\nu}$, containing couplings $g$ and $g_{\mathrm Y}$; no colour field strength exists.
+1. **Gauge block:** $-\tfrac14W_{a,\mu\nu}W_{a,\mu\nu}-\tfrac14B_{\mu\nu}B_{\mu\nu}$, containing couplings $g$ and $g_{\mathrm Y}$; no colour field strength exists.
 2. **Matter block:** $\sum_q3\,\bar q \mathbf D q+\sum_\ell\bar\ell \mathbf D\ell$, with the same electroweak covariant derivative in each of the three quark copies.
-3. **Scalar block:** $(D_\mu H)^\dagger(D^\mu H)+\mu^2H^\dagger H-\lambda(H^\dagger H)^2$, with $v^2=\mu^2/\lambda$ and $m_h^2=2\lambda v^2$.
+3. **Scalar block:** $(D_\mu H)^\dagger(D_{\mu} H)+\mu^2H^\dagger H-\lambda(H^\dagger H)^2$, with $v^2=\mu^2/\lambda$ and $m_h^2=2\lambda v^2$.
 4. **Yukawa block:** three matrices producing nine fermion masses and four CKM parameters; neutrinos remain massless.
 5. **No QCD block:** there is no colour connection, colour vertex, colour field strength, or strong topological term; the fifth block of the Standard Model is empty here.
 
@@ -22,10 +22,10 @@ The following relations are the exact ones preserved from the full article; they
 
 | relation | content |
 |---|---|
-| gauge content | four connections $W^1,W^2,W^3,B$; twelve species; one doublet |
+| gauge content | four connections $W_{1},W_{2},W_{3},B$; twelve species; one doublet |
 | colour | multiplicity $3$ on quark sums only; no colour connection |
 | parameter count | $17=4+9+4$ in the broken basis |
-| Four gauge fields and their two field-strength blocks: $W^a$ and $B$. | preserved relation |
+| Four gauge fields and their two field-strength blocks: $W_{a}$ and $B$. | preserved relation |
 | Fermion kinetic sums carry factor $3$ on quarks and factor $1$ on leptons; no colour generator. | preserved relation |
 | Scalar kinetic and potential use the doublet $H$ with $Y=1/2$; two scalar parameters. | preserved relation |
 
@@ -38,7 +38,7 @@ For a check of the direction of the statements, read the full article's Calculat
 
 ## Five-Sentence Summary
 
-The density consists of four blocks: gauge kinetic, fermion kinetic, scalar kinetic and potential, and Yukawa. The gauge block contains four connections, $W^1,W^2,W^3,B$, with couplings $g,g_{\mathrm Y}$. Quark sums carry colour multiplicity three, but there is no colour connection or vertex. The scalar potential breaks the symmetry and supplies vector and fermion masses. The action carries seventeen parameters and no strong topological term.
+The density consists of four blocks: gauge kinetic, fermion kinetic, scalar kinetic and potential, and Yukawa. The gauge block contains four connections, $W_{1},W_{2},W_{3},B$, with couplings $g,g_{\mathrm Y}$. Quark sums carry colour multiplicity three, but there is no colour connection or vertex. The scalar potential breaks the symmetry and supplies vector and fermion masses. The action carries seventeen parameters and no strong topological term.
 
 ## One-Sentence Version
 

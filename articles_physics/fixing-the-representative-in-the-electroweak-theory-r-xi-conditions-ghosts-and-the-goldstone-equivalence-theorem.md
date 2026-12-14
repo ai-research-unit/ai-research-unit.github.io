@@ -255,13 +255,13 @@ $$
 D\le 4 .
 $$
 
-The unitary fixing condition does not have this property: at $\zeta\to\infty$ the vector propagator tends to $-\frac{L_{\imath\jmath}}{M^2}$, a constant, so an internal vector line contributes $\Pi^{0}$ instead of $\Pi^{-1}$, and the bound becomes $D\le 4+2I_V$ with $I_V$ the number of internal vector lines. The theory is not manifestly renormalisable in that representative, although its $S$-matrix is the same.
+The unitary fixing condition does not have this property: at $\zeta\to\infty$ the vector propagator tends to $-\frac{L_{\imath\jmath}}{M^2}$, a constant, so an internal vector line contributes $\Pi_{0}$ instead of $\Pi^{-1}$, and the bound becomes $D\le 4+2I_V$ with $I_V$ the number of internal vector lines. The theory is not manifestly renormalisable in that representative, although its $S$-matrix is the same.
 
 | Condition | Vector propagator at large $\Pi$ | Bound on $D$ | Manifest renormalisability |
 |---|---|---|---|
 | $R_\xi$, any finite $\zeta$ | $\Pi^{-1}$ | $4$ | yes |
 | Landau, $\zeta=0$ | $\Pi^{-1}$ | $4$ | yes |
-| unitary, $\zeta\to\infty$ | $\Pi^{0}$ | grows with $I_V$ | no |
+| unitary, $\zeta\to\infty$ | $\Pi_{0}$ | grows with $I_V$ | no |
 
 The two fixing conditions describe the same theory, so renormalisability is a property of the theory and not of the representative. What the $R_\xi$ family supplies is a *proof*: in it, every counterterm is local with dimension at most four, and the divergences can be absorbed into the parameters of the Lagrangian. This is the argument of 't Hooft and Veltman, and it is the reason the electroweak theory was accepted as renormalisable in 1971 rather than after the discovery of the $W$ and $Z$.
 

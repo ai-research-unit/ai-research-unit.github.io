@@ -20,7 +20,7 @@ so deleting one singlet cannot break a symmetry the other singlet preserved. No 
 ### 2. The Ward identities
 
 $$
-k_{\mu}\Gamma^{\mu}(p+k,p)=S_{F}^{-1}(p+k)-S_{F}^{-1}(p),
+k_{\mu}\Gamma_{\mu}(p+k,p)=S_{F}^{-1}(p+k)-S_{F}^{-1}(p),
 \qquad
 S_{F}^{-1}=y\Xi_{0}-\sum_\mu p_\mu L_{e_\mu}R_{\vec e_{\mathrm{spt}(\mu)}}.
 $$
@@ -29,12 +29,12 @@ The mass term cancels in the difference. For the scalar's identity, $[t_{a},\Xi_
 
 ### 3. The anomaly
 
-The cubic anomaly is $\operatorname{tr}(\{T^{a},T^{b}\}T^{c})$ over the fermion content, which is unchanged, so it cancels. A Yukawa vertex is not a gauge current, so deleting a Yukawa row cannot create or remove an anomaly.
+The cubic anomaly is $\operatorname{tr}(\{T_{a},T_{b}\}T_{c})$ over the fermion content, which is unchanged, so it cancels. A Yukawa vertex is not a gauge current, so deleting a Yukawa row cannot create or remove an anomaly.
 
 ### 4. The axial current
 
 $$
-\partial_{\mu}j^{\mu}_{5}=2i\,\bar\xi\,M\mathsf{V}_{\mathrm{vol}}\xi+\frac{g_{4}^{2}}{16\pi^{2}}\epsilon^{\mu\nu\kappa\lambda}\operatorname{tr}F_{\mu\nu}F_{\kappa\lambda},
+\partial_{\mu}j_{\mu,5}=2i\,\bar\xi\,M\mathsf{V}_{\mathrm{vol}}\xi+\frac{g_{4}^{2}}{16\pi^{2}}\epsilon_{\mu\nu\kappa\lambda}\operatorname{tr}F_{\mu\nu}F_{\kappa\lambda},
 \qquad
 M=y\Xi_{0}.
 $$

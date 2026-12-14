@@ -9,7 +9,7 @@ Approximations of Quantum Chromodynamics*.
 The subject is *Biquaternion Universe Standard Model Force-Free* and nothing else. The density is the display's with
 every vertex deleted:
 
-$$-\tfrac14G^a_{\mu\nu}G^a_{\mu\nu}-\tfrac14F_{\mu\nu}F_{\mu\nu}-\tfrac12W^+_{\mu\nu}W^-_{\mu\nu}
+$$-\tfrac14G_{a,\mu\nu}G_{a,\mu\nu}-\tfrac14F_{\mu\nu}F_{\mu\nu}-\tfrac12W^+_{\mu\nu}W^-_{\mu\nu}
 -\tfrac14Z_{\mu\nu}Z_{\mu\nu}+m_W^2W^+_\mu W^-_\mu+\tfrac12m_Z^2Z_\mu Z_\mu
 +\sum_{f=1}^{12}\bar\psi_f(i\mathbf{g}_{\mu}\partial_\mu-m_f)\psi_f
 +\tfrac12\partial_\mu h\,\partial_\mu h-\tfrac12m_h^2h^2$$

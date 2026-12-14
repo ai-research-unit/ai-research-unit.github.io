@@ -22,7 +22,7 @@ $$
 \frac{p}{\Lambda}\to0\ \text{then}\ \varepsilon_{\mathrm{cls}}\to0:\ \ \
 a_e=\alpha_u=1.1614\times10^{-3},
 \quad
-\partial_\mu j^{\mu}_{5}=2\alpha_uF\tilde F
+\partial_\mu j_{\mu,5}=2\alpha_uF\tilde F
 \qquad\text{the matched numbers},
 \;}
 $$
@@ -31,7 +31,7 @@ $$
 \varepsilon_{\mathrm{cls}}\to0\ \text{then}\ \frac{p}{\Lambda}\to0:\ \ \
 a_e=0,
 \quad
-\partial_\mu j^{\mu}_{5}=0
+\partial_\mu j_{\mu,5}=0
 \qquad\text{the classical answer, with nothing to return to},
 \;}
 $$
@@ -42,7 +42,7 @@ the order of the two cuts, and the anomaly that the order buys or manufactures.
 
 **Standing.** The cutoff is $\Lambda=m_e$, the derivative expansion's parameter is $p/m_e$, and the anomaly's
 coefficient is $2\alpha_u=2\alpha_u=2.32\times10^{-3}$ in the normalisation of the corner-2 article, where
-$F\tilde F=\tfrac14\varepsilon_{\mu\nu\rho\sigma}F^{\mu\nu}F^{\rho\sigma}$. The regulator's coefficient
+$F\tilde F=\tfrac14\varepsilon_{\mu\nu\rho\sigma}F_{\mu\nu}F_{\rho\sigma}$. The regulator's coefficient
 $c_{\mathrm{reg}}$ is zero for a symmetry-preserving regulator and non-zero for a hard cutoff.
 
 ## The Regulator and the Subtraction

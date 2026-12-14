@@ -10,8 +10,8 @@ corner's parameter is tied to the coupling; this one shows what the coupling mul
 effective density, and its colour content is one Casimir.
 
 **The term it exploits.** The quark bilinear's coupling to the time component of the gluon,
-$g_s\left(i\bar q\,\vec e_{0}\,T^a\,q\,\vec e_{\mathrm{spt}(0)}\right)A^a_0$, together with the $G^2$ term that gives the field its propagator. In the static limit
-these two produce $-\tfrac43\alpha_s/(2\pi\,r)$, and the coefficient comes entirely from $T^aT^a=C_F$.
+$g_s\left(i\bar q\,\vec e_{0}\,T_{a}\,q\,\vec e_{\mathrm{spt}(0)}\right)A_{a,0}$, together with the $G^2$ term that gives the field its propagator. In the static limit
+these two produce $-\tfrac43\alpha_s/(2\pi\,r)$, and the coefficient comes entirely from $T_{a}T_{a}=C_F$.
 
 We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 
@@ -30,18 +30,18 @@ $$
 \qquad \text{tower: } 4\ \text{operators at } \mathcal O(1/m^2),\ \text{size } v^2\;}
 $$
 
-**Standing.** $C_F=\tfrac43$ from $T^aT^a=C_F\mathbf 1$ in the triplet; $C_A=3$; the tower's operators are the
+**Standing.** $C_F=\tfrac43$ from $T_{a}T_{a}=C_F\mathbf 1$ in the triplet; $C_A=3$; the tower's operators are the
 magnetic moment, the Darwin term and the two four-fermion (annihilation) operators. Colour indices are imported.
 
 ## The Density and the Action from the Force
 
 **From the density to the potential, in three steps.** First, the fermion bilinear
-$-\sum_{\mu}\bar q\,\vec e_{\mu}\,(D_{\mu}q)\,\vec e_{\mathrm{spt}(\mu)}$ contains the interaction $g_s\left(i\bar q\,\vec e_{\mu}\,T^a\,q\,\vec e_{\mathrm{spt}(\mu)}\right)A^a_\mu$. Second, the $A_0$ component
+$-\sum_{\mu}\bar q\,\vec e_{\mu}\,(D_{\mu}q)\,\vec e_{\mathrm{spt}(\mu)}$ contains the interaction $g_s\left(i\bar q\,\vec e_{\mu}\,T_{a}\,q\,\vec e_{\mathrm{spt}(\mu)}\right)A_{a,\mu}$. Second, the $A_0$ component
 solves its own equation with the quark charge density as source. Third, the energy of the resulting field is the
 potential the second quark feels. Each step is a truncation and each is stated.
 
 **The colour factor, computed.** The exchange between a quark and an antiquark in a colour-singlet state contracts
-$\sum_aT^a_{ij}T^a_{kl}$, and the singlet projector gives $T^aT^a=C_F\mathbf 1$ with $C_F=\tfrac43$ for the triplet.
+$\sum_aT_{a,ij}T_{a,kl}$, and the singlet projector gives $T_{a}T_{a}=C_F\mathbf 1$ with $C_F=\tfrac43$ for the triplet.
 So the coefficient of $-1/r$ is $\tfrac43\alpha_s/(2\pi)$, and no other colour factor enters at this order.
 
 **Why the factor is not free.** $C_F$ is fixed by the representation, and the representation is imported from the
@@ -59,10 +59,10 @@ $v^2$ the Coulomb solution sets. Remove the Coulomb term and the tower has no sc
 ## The Field Equation
 
 **The static equation.** In the static limit the gluon's equation reduces to Gauss's law,
-$\partial_{\imath} G^{a\imath0}=g_s\left(i\bar q\,\vec e_{0}\,T^a\,q\,\vec e_{\mathrm{spt}(0)}\right)$, linearised in the field. Its solution for a point colour charge
-is $A^a_0=g_sT^a/(8\pi^2\,r)$, and the energy of the field is the potential.
+$\partial_{\imath} G_{a,\imath0}=g_s\left(i\bar q\,\vec e_{0}\,T_{a}\,q\,\vec e_{\mathrm{spt}(0)}\right)$, linearised in the field. Its solution for a point colour charge
+is $A_{a,0}=g_sT_{a}/(8\pi^2\,r)$, and the energy of the field is the potential.
 
-**The linearisation's status.** The full equation has the $f^{ab}$ term, and the linearisation drops it. The dropped
+**The linearisation's status.** The full equation has the $f_{ab}$ term, and the linearisation drops it. The dropped
 term is of order $\alpha_s$ relative to the kept one, so the Coulomb solution is exact at order $\alpha_s^0$ in the
 potential's normalization and wrong at order $\alpha_s$ in its shape. That is what the next article in this corner
 prices.
@@ -91,7 +91,7 @@ the tower has four coefficients and one Casimir. The count is the point: four nu
 and the corpus's operator article is where the counting is done.
 
 **What the truncation refuses.** It refuses to extend the tower to $1/m^3$ without new operators, because at that
-order the $d^{ab}$ invariant enters and the colour content is no longer one Casimir. The refusal is a statement about
+order the $d_{ab}$ invariant enters and the colour content is no longer one Casimir. The refusal is a statement about
 the algebra and not about the expansion.
 
 ## The Solutions
@@ -157,7 +157,7 @@ which the effective theory is at its best.
 
 ## Checks
 
-1. **The Casimir.** $T^aT^a=C_F\mathbf 1$ with $C_F=\tfrac43$ for the triplet, so the coefficient is $\tfrac43$.
+1. **The Casimir.** $T_{a}T_{a}=C_F\mathbf 1$ with $C_F=\tfrac43$ for the triplet, so the coefficient is $\tfrac43$.
 2. **The potential's coefficient.** $\tfrac43\times0.2672=0.3563$ at $6.5353\times10^{-20}$; with $r$ in Planck lengths the coefficient is
    $0.3563/(2\pi)=0.0567$.
 3. **The tower's relative size.** $v^2=0.25$ for charm and $0.1$ for bottom, so the tower is $25$ and $10$ per cent of
@@ -166,7 +166,7 @@ which the effective theory is at its best.
    at leading order.
 5. **The channels' difference.** $\tfrac43+\tfrac16=\tfrac32$, so the octet's potential is the singlet's plus
    $\tfrac32\alpha_s/(2\pi\,r)$.
-6. **The linearisation's error.** The dropped $f^{ab}$ term is $\mathcal O(\alpha_s)$ relative, which at
+6. **The linearisation's error.** The dropped $f_{ab}$ term is $\mathcal O(\alpha_s)$ relative, which at
    $\alpha_s=0.2672$ is $27$ per cent of the kept term.
 
 ## Summary

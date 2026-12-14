@@ -9,7 +9,7 @@
 
 1. **Potential and vacuum:** the minimum lies at $H^\dagger H=v^2/2$ with $v^2=\mu^2/\lambda$; the potential's two parameters map to $v$ and $m_h$.
 2. **Breaking pattern:** three generators of the four-generator electroweak group are broken; the unbroken combination is $Q=T_3+Y$, so the photon remains massless.
-3. **Vector masses:** $W^\pm$ and $Z$ acquire masses from $(D_\mu H)^\dagger(D^\mu H)$; the tree-level ratio gives $\rho=M_W^2/(M_Z^2\cos^2\theta_W)=1$.
+3. **Vector masses:** $W^\pm$ and $Z$ acquire masses from $(D_\mu H)^\dagger(D_{\mu} H)$; the tree-level ratio gives $\rho=M_W^2/(M_Z^2\cos^2\theta_W)=1$.
 4. **Scalar spectrum:** one radial Higgs with $m_h=\sqrt{2\lambda}v$; three Goldstones are eaten as longitudinal vector modes.
 5. **No colour breaking:** colour is not gauged here, so there is no colour Goldstone or colour mass; fermion masses come from Yukawa couplings on the same vacuum.
 
@@ -22,7 +22,7 @@ The following relations are the exact ones preserved from the full article; they
 
 | relation | content |
 |---|---|
-| gauge content | four connections $W^1,W^2,W^3,B$; twelve species; one doublet |
+| gauge content | four connections $W_{1},W_{2},W_{3},B$; twelve species; one doublet |
 | colour | multiplicity $3$ on quark sums only; no colour connection |
 | parameter count | $17=4+9+4$ in the broken basis |
 | The doublet is $H=(H^+,H^0)^T$ with $Y=1/2$. Its four real components are three Goldstone directions and one radial mode. The potential is bounded below for $\lambda>0$ and has a degenerate circle of minima when $\mu^2>0$: | preserved relation |

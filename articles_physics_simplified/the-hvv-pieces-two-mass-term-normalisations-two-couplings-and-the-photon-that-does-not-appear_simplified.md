@@ -6,7 +6,7 @@
 **Claim.** The list has two pieces in which the scalar multiplies a pair of vectors,
 
 $$
-\mathcal{L}_{hVV}=-\frac{g^2v}{2}\,h\,W_{+,\mu}W^{-\mu}-\frac{(g^2+g_{\mathrm Y}^2)v}{4}\,h\,Z_\mu Z_\mu,
+\mathcal{L}_{hVV}=-\frac{g^2v}{2}\,h\,W_{+,\mu}W_{-,\mu}-\frac{(g^2+g_{\mathrm Y}^2)v}{4}\,h\,Z_\mu Z_\mu,
 $$
 
 with coefficients $2M_W^2/v$ and $M_Z^2/v$, and no $hAA$ piece and no $h\gamma Z$ piece at tree level:
@@ -32,7 +32,7 @@ $$
 with the linear level of the square, writing $(v+h)^2=v^2+2vh+h^2$ and keeping the $2vh$ term,
 
 $$
--\frac{vh}{4}\Bigl[2g^2W_{+,\mu}W^{-\mu}+(g^2+g_{\mathrm Y}^2)Z_\mu Z_\mu\Bigr],
+-\frac{vh}{4}\Bigl[2g^2W_{+,\mu}W_{-,\mu}+(g^2+g_{\mathrm Y}^2)Z_\mu Z_\mu\Bigr],
 $$
 
 where $W_1^2+W_2^2=2W_+W_-$ and $(gW_3-g_{\mathrm Y}B)^2=(g^2+g_{\mathrm Y}^2)Z^2$ have been used.

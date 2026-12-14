@@ -81,13 +81,13 @@ The gauge redundancy is a redundancy of description, not an entanglement carrier
 
 ## What the Informational Sector Contains
 
-The informational content is the list of gauge-invariant bosonic observables: the curvature components $F^a_{\mu\nu},B_{\mu\nu}$, the modulus $\rho^2$, and the physical polarisations of $W^\pm,Z,\gamma,h$. The total count is $12$. The thermodynamic entropy of [The Bosonic Electroweak Thermodynamics](the-bosonic-electroweak-thermodynamics-the-gauge-higgs-plasma-and-the-electroweak-phase-transition.html) is the entropy of these twelve bosonic modes; there is no Fermi-Dirac term and no colour factor.
+The informational content is the list of gauge-invariant bosonic observables: the curvature components $F_{a,\mu\nu},B_{\mu\nu}$, the modulus $\rho^2$, and the physical polarisations of $W^\pm,Z,\gamma,h$. The total count is $12$. The thermodynamic entropy of [The Bosonic Electroweak Thermodynamics](the-bosonic-electroweak-thermodynamics-the-gauge-higgs-plasma-and-the-electroweak-phase-transition.html) is the entropy of these twelve bosonic modes; there is no Fermi-Dirac term and no colour factor.
 
 There is no multi-qubit algebra, no spinor tensor product, no colour singlet algebra and no fermionic entanglement. The gauge-singlet reduction is the only reduction, and its content is the elimination of the four gauge redundancies and the three Goldstone directions.
 
 ## The Hilbert Space and the Gauge Quotient
 
-The classical field content is four connections $W^a_\mu,B_\mu$ and one complex scalar doublet $H$. The Hilbert space before gauge fixing is the tensor product of the gauge-field Fock space and the scalar Fock space. The gauge symmetry is not a physical symmetry but a redundancy: two configurations related by a local $\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$ transformation are the same physical state. The physical Hilbert space is obtained by imposing the BRST condition
+The classical field content is four connections $W_{a,\mu},B_\mu$ and one complex scalar doublet $H$. The Hilbert space before gauge fixing is the tensor product of the gauge-field Fock space and the scalar Fock space. The gauge symmetry is not a physical symmetry but a redundancy: two configurations related by a local $\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$ transformation are the same physical state. The physical Hilbert space is obtained by imposing the BRST condition
 
 $$
 Q_{\mathrm{BRST}}|\psi\rangle=0,
@@ -137,7 +137,7 @@ $$
 
 with $\rho$ a positive operator on $\mathcal H_{\mathrm{phys}}$. Because the physical states are bosonic, the entropy is the bosonic entropy of the gauge and Higgs modes. At high temperature it reproduces the twelve bosonic degrees of freedom of [The Bosonic Electroweak Thermodynamics](the-bosonic-electroweak-thermodynamics-the-gauge-higgs-plasma-and-the-electroweak-phase-transition.html), with no Fermi–Dirac term and no $\ln 3$ colour entropy. The gauge-singlet constraint restricts the allowed density matrices to block-diagonal form in the conserved charge sectors; it does not create entanglement between gauge-equivalent descriptions.
 
-The only gauge-invariant observables that can carry information are the curvature components $F^a_{\mu\nu},B_{\mu\nu}$, the modulus $\rho^2$, and the physical polarisations of $W^\pm,Z,\gamma,h$. The physical count is $6+3+2+1=12$. There is no spinor tensor product, no colour singlet algebra and no multi-qubit algebra in the informational sector. The informational content is therefore the bosonic mode content of the twelve physical states; the gauge redundancy, the Goldstone directions and the ghosts are not part of it.
+The only gauge-invariant observables that can carry information are the curvature components $F_{a,\mu\nu},B_{\mu\nu}$, the modulus $\rho^2$, and the physical polarisations of $W^\pm,Z,\gamma,h$. The physical count is $6+3+2+1=12$. There is no spinor tensor product, no colour singlet algebra and no multi-qubit algebra in the informational sector. The informational content is therefore the bosonic mode content of the twelve physical states; the gauge redundancy, the Goldstone directions and the ghosts are not part of it.
 
 ## Gauge Fixing and the Physical Inner Product
 

@@ -23,7 +23,7 @@ One row and not twelve because the species share one coefficient and one operato
 
 ### 1. Where $1/\cos\theta_W$ comes from
 
-In the unbroken basis the neutral couplings are $gW^3_\mu T_3+g_{\mathrm Y}B_\mu Y$, with $Y=Q-T_3$ and $g_{\mathrm Y}=g\tan\theta_W$; substituting $W^3=\cos\theta_WZ+\sin\theta_WA$ and $B=-\sin\theta_WZ+\cos\theta_WA$ and collecting the $Z$ terms gives
+In the unbroken basis the neutral couplings are $gW_{3,\mu} T_3+g_{\mathrm Y}B_\mu Y$, with $Y=Q-T_3$ and $g_{\mathrm Y}=g\tan\theta_W$; substituting $W_{3}=\cos\theta_WZ+\sin\theta_WA$ and $B=-\sin\theta_WZ+\cos\theta_WA$ and collecting the $Z$ terms gives
 
 $$
 g\cos\theta_WT_3-\frac{g\sin^2\theta_W}{\cos\theta_W}(Q-T_3)=\frac{g}{\cos\theta_W}\Bigl[T_3(\cos^2\theta_W+\sin^2\theta_W)-Q\sin^2\theta_W\Bigr],

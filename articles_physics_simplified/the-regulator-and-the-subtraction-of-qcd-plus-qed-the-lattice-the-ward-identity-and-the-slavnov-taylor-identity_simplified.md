@@ -13,24 +13,24 @@
 
 ### 2. Abelian Ward–Takahashi identity
 $$
-k_\mu\Gamma^\mu_\psi(p+k,p)=eQ_\psi\left[S_\psi^{-1}(p+k)-S_\psi^{-1}(p)\right],\qquad k=p'-p.
+k_\mu\Gamma_{\psi,\mu}(p+k,p)=eQ_\psi\left[S_\psi^{-1}(p+k)-S_\psi^{-1}(p)\right],\qquad k=p'-p.
 $$
 It implies:
-- $k_\mu\Pi^{\mu\nu}(k)=0$: the photon self-energy is transverse, so no photon mass is generated;
+- $k_\mu\Pi_{\mu\nu}(k)=0$: the photon self-energy is transverse, so no photon mass is generated;
 - $Z_{1,\psi}^e=Z_{2,\psi}$: the vertex renormalisation is tied to the fermion field renormalisation, leaving one electric coupling $e$;
-- no mixed photon–gluon counterterm (together with $\mathrm{Tr}(T^a)=0$).
+- no mixed photon–gluon counterterm (together with $\mathrm{Tr}(T_{a})=0$).
 
 ### 3. Anomalous axial Ward identity
 $$
-\partial_\mu j_5^\mu=\frac{g_s^2N_f}{16\pi^2}G\tilde G+\alpha_u/2\sum_\psi N_cQ_\psi^2 F\tilde F.
+\partial_\mu j_{5,\mu}=\frac{g_s^2N_f}{16\pi^2}G\tilde G+\alpha_u/2\sum_\psi N_cQ_\psi^2 F\tilde F.
 $$
 The gauge currents are vector and conserved; this is the axial anomaly, not a gauge anomaly. It carries the same coefficient as the theta term.
 
 ### 4. Slavnov–Taylor identities
 For the quark–gluon vertex,
 $$
-k_\mu\Gamma^{a\mu}_{q\bar q g}(p+k,p)
-=g_sT^a\left[S^{-1}(p+k)-S^{-1}(p)\right]+\text{ghost dressing term}.
+k_\mu\Gamma_{q\bar q g,a,\mu}(p+k,p)
+=g_sT_{a}\left[S^{-1}(p+k)-S^{-1}(p)\right]+\text{ghost dressing term}.
 $$
 The ghost dressing term vanishes in Feynman gauge (or for the longitudinal part in Landau gauge). The ghost–gluon, three-gluon and four-gluon identities enforce the single colour coupling $g_s$ and gluon transversality. Both symmetries combine into a two-parameter BRST master equation; only the colour ghosts couple, the abelian ghost decouples.
 

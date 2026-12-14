@@ -123,7 +123,7 @@ What follows: the corner survives the spatial half of the restructuring, and the
 
 The eigenvalue is what survives, and it is worth separating from the charge. Two statements, and only the first is true.
 
-- The charge lattice does not move. $B-L$ takes the values $(-1,\tfrac13,\tfrac13,\tfrac13)$ on a quartet, and those four numbers are the same at every scale: an eigenvalue belongs to the array, and no mixing between $W^{3}_{L}$, $W^{3}_{R}$ and $B'$ touches a diagonal entry. The unit $\tfrac13$ is therefore the same everywhere. What runs is a coupling, not the charge it multiplies.
+- The charge lattice does not move. $B-L$ takes the values $(-1,\tfrac13,\tfrac13,\tfrac13)$ on a quartet, and those four numbers are the same at every scale: an eigenvalue belongs to the array, and no mixing between $W_{L,3}$, $W_{R,3}$ and $B'$ touches a diagonal entry. The unit $\tfrac13$ is therefore the same everywhere. What runs is a coupling, not the charge it multiplies.
 - The charge is nevertheless broken at $M_{\mathrm{VR}}$, by the stage doublet that carries it. The matrix vacuum has $[B-L,\Xi_0]=0$; the stage doublet has $[B-L,\Delta_R]=-\Delta_R\neq0$ on the lepton line, so by the criterion every article in this block uses, $B-L$ is not conserved below $M_{\mathrm{VR}}$; what annihilates the doublet vacuum is $Y=T_{3R}+\tfrac12(B-L)$. "The chain never renormalises the corner" and "the chain never breaks the corner" are different sentences, and this article keeps the first without the second ([The Quantum Numbers Below the Restructuring](the-quantum-numbers-below-the-restructuring-the-strong-group-b-l-weak-isospin-and-the-electric-charge.html) has the full ledger).
 
 And the other two neutral directions are not so lucky in either sense. $T_{3R}$ is broken at $M_{\mathrm{VR}}$ and $T_{3L}$ at $M_W$. Of the three ingredients of the neutral sector, the corner is the only one the six leptoquark generators leave alone — of the seven arrays that touch the $t$ line, $B'$ is the only one that leaves it in place — and that is a statement about the spatial part of the vacuum, not about the doublet part.
@@ -164,18 +164,18 @@ The quoted norm $12$ fixes the normalisation of the direction, and the rest is d
 $$
 \operatorname{tr}\bigl((iD)^{\dagger}iD\bigr)=12,\qquad
 \operatorname{tr}\bigl((B-L)^{\dagger}(B-L)\bigr)=\tfrac19\cdot 12=\tfrac43,\qquad
-\operatorname{tr}\bigl((T^{15})^{\dagger}T^{15}\bigr)=\tfrac{1}{24}\cdot 12=\tfrac12 .
+\operatorname{tr}\bigl((T_{15})^{\dagger}T_{15}\bigr)=\tfrac{1}{24}\cdot 12=\tfrac12 .
 $$
 
-The conversion between the last two is one number, $B-L=\sqrt{\tfrac{8}{3}}\,T^{15}$, because $\tfrac43$ divided by $\tfrac12$ is $\tfrac83$. A reader who meets $T^{15}$ in a connection article and $iD$ in the array articles is meeting one direction in two normalisations, and the ratio of the norms is the dictionary.
+The conversion between the last two is one number, $B-L=\sqrt{\tfrac{8}{3}}\,T_{15}$, because $\tfrac43$ divided by $\tfrac12$ is $\tfrac83$. A reader who meets $T_{15}$ in a connection article and $iD$ in the array articles is meeting one direction in two normalisations, and the ratio of the norms is the dictionary.
 
 | name | array | norm | where it is used |
 |---|---|---|---|
 | $iD$ | $\operatorname{diag}(-3i,i,i,i)$ | $12$ | the array articles, and this one |
 | $B-L$ | $\operatorname{diag}(-1,\tfrac13,\tfrac13,\tfrac13)$ | $\tfrac43$ | the charge statements, and this one |
-| $T^{15}$ | $\operatorname{diag}(-3,1,1,1)/\sqrt{24}$ | $\tfrac12$ | the running, and this article |
+| $T_{15}$ | $\operatorname{diag}(-3,1,1,1)/\sqrt{24}$ | $\tfrac12$ | the running, and this article |
 
-The connection articles' basis element is $t_{15}=-D/\sqrt{24}$, the negative of this table's $T^{15}$. An overall sign of a $\mathrm{U}(1)$ generator is a relabelling of the charge, and the sign that fixes the quark at $+\tfrac13$ and the lepton at $-1$ is the table's: $B-L=D/3=\sqrt{8/3}\,T^{15}$, and the connection basis carries $B-L=-\sqrt{8/3}\,t_{15}$. No mass and no ratio moves.
+The connection articles' basis element is $t_{15}=-D/\sqrt{24}$, the negative of this table's $T_{15}$. An overall sign of a $\mathrm{U}(1)$ generator is a relabelling of the charge, and the sign that fixes the quark at $+\tfrac13$ and the lepton at $-1$ is the table's: $B-L=D/3=\sqrt{8/3}\,T_{15}$, and the connection basis carries $B-L=-\sqrt{8/3}\,t_{15}$. No mass and no ratio moves.
 
 The displayed array in the corpus's own notation is $D$, not $iD$. The physics articles print $D=\operatorname{diag}(-3,1,1,1)$ and the generator is $iD$; the difference is the factor that makes the array anti-Hermitian, which the boson articles discuss and on which no charge statement depends. This article prints $D$ in its charge statements and $iD$ when it is speaking of the generator, and that is the whole of the convention.
 
@@ -221,7 +221,7 @@ Fifteen recomputations, all on the quoted array, at $\operatorname{tr}$ in the f
 | the proton and the electron | $\sum D$ and $\sum T_3$ over three quarks and one lepton | $0$ and $0$, separately |
 | the mixed anomaly row | $\tfrac12\cdot\tfrac16\operatorname{tr}_{\mathbf4}D$ | $0$ |
 | the norm chain | $12$ against $\tfrac{12}{9}$ against $\tfrac{12}{24}$ | $\tfrac43$, $\tfrac12$ |
-| the dictionary | $B-L$ against $\sqrt{\tfrac83}\,T^{15}$ | equal |
+| the dictionary | $B-L$ against $\sqrt{\tfrac83}\,T_{15}$ | equal |
 | the factorisation | $\exp(\theta iD)$ against $e^{i\theta}\operatorname{diag}(e^{-4i\theta},1,1,1)$ | equal |
 | the central values | $\exp(\tfrac{\pi}{2}iD)$ | $i\,\mathrm I_4$ |
 | the exactness | $[iD,Ξ_0]$, and the nine that commute with $D$ | $0$, and the eight gluons plus $B'$ |
@@ -244,7 +244,7 @@ The one input that is not in the quotations is the identification (A), which say
 | $\ell$, $q$ | the corner and the diagonal entry, $-3$ and $+1$ on $D$, $-1$ and $\tfrac13$ on $B-L$ |
 | $N$ | the size of the fundamental, one lepton line and $N-1$ spatial lines; $N=4$ here |
 | $B-L$ | $\tfrac13D$, with eigenvalues $(-1,\tfrac13,\tfrac13,\tfrac13)$ |
-| $T^{15}$ | $D/\sqrt{24}$, with $\operatorname{tr}((T^{15})^{\dagger}T^{15})=\tfrac12$ |
+| $T_{15}$ | $D/\sqrt{24}$, with $\operatorname{tr}((T_{15})^{\dagger}T_{15})=\tfrac12$ |
 | $B'$ | the boson of $iD$, the fourth entry of the neutral block |
 | $Y$ | $T_{3R}+\tfrac12(B-L)=T_{3R}+\tfrac16D$ |
 | $Q$ | $T_{3L}+T_{3R}+\tfrac16D$ |

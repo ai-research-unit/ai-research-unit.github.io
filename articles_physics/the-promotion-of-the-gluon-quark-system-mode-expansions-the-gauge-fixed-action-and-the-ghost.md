@@ -71,9 +71,9 @@ quadratic operator. That operator has a zero mode along every gauge orbit: two c
 transformation have the same curvature, so the integrand is constant along the orbit and the integral diverges. The
 divergence is not a physical infinity; it is an over-counting.
 
-**Faddeev–Popov, in three steps.** Insert $1=\Delta[A]\int\mathcal D\alpha\,\delta\big(f(A^\alpha)\big)$ into the
+**Faddeev–Popov, in three steps.** Insert $1=\Delta[A]\int\mathcal D\alpha\,\delta\big(f(A_{\alpha})\big)$ into the
 integral, where $f$ is the representative condition — $\sum_{\imath}\partial_{\imath} G_{a,\imath}=0$ for the Lorenz
-family — and $A^\alpha$ is the gauge transform of $A$. Change variables to $A^\alpha$, factor out the volume of the
+family — and $A_{\alpha}$ is the gauge transform of $A$. Change variables to $A_{\alpha}$, factor out the volume of the
 gauge group, and what remains is an integral over the slice with weight $\Delta[A]$. Then multiply by a Gaussian in
 $f$ with width $\zeta$, which is the fixing term, and write $\Delta$ as a fermionic integral, which is the ghost.
 

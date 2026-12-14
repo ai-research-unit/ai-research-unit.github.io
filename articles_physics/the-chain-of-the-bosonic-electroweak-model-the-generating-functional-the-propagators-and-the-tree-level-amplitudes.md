@@ -20,11 +20,11 @@ W=-i\ln Z,\qquad
 \Gamma=\text{Legendre transform of }W\;}
 $$
 
-The external sources are the vector sources $J_\mu^a,J_\mu^B$, the scalar source $J_H$ and the ghost sources; the physical $S$-matrix is read from $\Gamma$ after amputation and LSZ reduction.
+The external sources are the vector sources $J_{\mu,a},J_{B,\mu}$, the scalar source $J_H$ and the ghost sources; the physical $S$-matrix is read from $\Gamma$ after amputation and LSZ reduction.
 
 ## The Path Integral
 
-The measure contains the four connections $W^1,W^2,W^3,B$, the complex doublet $H$ and the ghost fields $c^a,\bar c^a$ of the gauge fixing. It does not contain spin-half fields and does not contain colour indices. The action is the density of [The Complete Lagrangian Density](the-complete-lagrangian-density-of-the-bosonic-electroweak-model.html) plus the gauge-fixing and ghost terms of [The Promotion of the Bosonic Electroweak System](the-promotion-of-the-bosonic-electroweak-system-the-gauge-fixed-action-the-ghosts-and-the-five-propagators.html).
+The measure contains the four connections $W_{1},W_{2},W_{3},B$, the complex doublet $H$ and the ghost fields $c_{a},\bar c_{a}$ of the gauge fixing. It does not contain spin-half fields and does not contain colour indices. The action is the density of [The Complete Lagrangian Density](the-complete-lagrangian-density-of-the-bosonic-electroweak-model.html) plus the gauge-fixing and ghost terms of [The Promotion of the Bosonic Electroweak System](the-promotion-of-the-bosonic-electroweak-system-the-gauge-fixed-action-the-ghosts-and-the-five-propagators.html).
 
 The generating functional of connected Green's functions is $W=-i\ln Z$; the effective action is the Legendre transform
 
@@ -84,7 +84,7 @@ Z[J]=\int\mathcal D W\,\mathcal D B\,\mathcal D H\,\mathcal D H^\dagger\,
 +i\int d^4x\,J\cdot\phi\right\}.
 $$
 
-The measure contains the four connections, the complex doublet and the four ghost pairs. It does not contain spin-half fields or colour indices. The sources are the vector sources $J_\mu^a,J_\mu^B$, the scalar source $J_H$ and its conjugate, and the ghost sources. The gauge-fixing and ghost action is the one of the promoted model; the classical action is the bosonic electroweak density of [The Complete Lagrangian Density](the-complete-lagrangian-density-of-the-bosonic-electroweak-model.html).
+The measure contains the four connections, the complex doublet and the four ghost pairs. It does not contain spin-half fields or colour indices. The sources are the vector sources $J_{\mu,a},J_{B,\mu}$, the scalar source $J_H$ and its conjugate, and the ghost sources. The gauge-fixing and ghost action is the one of the promoted model; the classical action is the bosonic electroweak density of [The Complete Lagrangian Density](the-complete-lagrangian-density-of-the-bosonic-electroweak-model.html).
 
 The generating functional of connected Green's functions is
 
@@ -120,7 +120,7 @@ In the broken basis the free fields are the massive vectors $W^\pm$ and $Z$, the
 | $A_\mu$ | $-i g_{\mu\nu}/(p^2+i\epsilon)$ | $0$ |
 | $h$ | $i/(p^2-m_h^2+i\epsilon)$ | $m_h$ |
 | $G^\pm,G^0$ | $i/(p^2-\xi M_{W,Z}^2+i\epsilon)$ | $\sqrt{\xi}M_{W,Z}$ |
-| $c^\pm,c^Z,c^A$ | $i/(p^2-\xi M_{W,Z}^2+i\epsilon)$ | $\sqrt{\xi}M_{W,Z}$ or $0$ |
+| $c^\pm,c^Z,c_{A}$ | $i/(p^2-\xi M_{W,Z}^2+i\epsilon)$ | $\sqrt{\xi}M_{W,Z}$ or $0$ |
 
 The table lists six field entries representing five propagator types: $W^\pm$ and $Z$ share the massive-vector type, the Goldstone and ghost share the scalar denominator structure with different statistics, and the photon and Higgs are the remaining two types. In unitary gauge the massive-vector numerator becomes $-i(g_{\mu\nu}-p_\mu p_\nu/M^2)$, the Goldstones and ghosts decouple, and the physical spectrum is transparent. No spin-half propagator appears and no colour factor multiplies any line.
 

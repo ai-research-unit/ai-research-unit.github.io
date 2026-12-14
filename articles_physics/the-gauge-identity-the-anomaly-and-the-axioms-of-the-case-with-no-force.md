@@ -24,7 +24,7 @@ $$
 **What a Ward identity is here.** A statement that a correlation function with a longitudinal connection insertion vanishes, up to the contact terms the fixing generates. For an abelian connection the identity is linear and exact:
 
 $$
-k_{\imath}\,\Gamma^{\imath}_{a}(k;\dots)=\text{(contact terms)} ,
+k_{\imath}\,\Gamma_{\imath,a}(k;\dots)=\text{(contact terms)} ,
 $$
 
 one for each $a=1,\dots,15$, with no summation over labels and no structure constants.
@@ -34,7 +34,7 @@ one for each $a=1,\dots,15$, with no summation over labels and no structure cons
 **What they constrain.** The current that would couple to $A_{a,\imath}$. That current is built from the fermion and scalar vertices carrying a connection, and every one of those is proportional to $g_{4}$. So each identity constrains a charge that is identically zero, and each holds trivially:
 
 $$
-k_{\imath}\Gamma^{\imath}_{a}=0\quad\text{because}\quad J^{\imath}_{a}=0 .
+k_{\imath}\Gamma_{\imath,a}=0\quad\text{because}\quad J_{\imath,a}=0 .
 $$
 
 **Why this is not a tautology worth skipping.** The identity's *form* is a statement about the measure: it says the longitudinal mode decouples, and that is what makes the thirty-mode count right. A theory in which the identity failed would have a longitudinal mode with a coupling; this one has the identity and no coupling, and both facts come from the same place.
@@ -94,13 +94,13 @@ with the fifteen ghosts free. Nilpotency is immediate: $s^{2}A_{a,\imath}=\parti
 **The identity.** For each label, transversality of the two-point function:
 
 $$
-k_{\imath}\,\Pi^{\imath\jmath}_{ab}(k)=0 .
+k_{\imath}\,\Pi_{\imath\jmath,ab}(k)=0 .
 $$
 
 **The case's polarisation is zero, not merely transverse.** The polarisation is a loop of charged fields with two connection legs. At the value there is no such loop, because a connection leg carries $g_{4}$, so
 
 $$
-\Pi^{\imath\jmath}_{ab}(k)=0\quad\text{for every }a,b .
+\Pi_{\imath\jmath,ab}(k)=0\quad\text{for every }a,b .
 $$
 
 **Why the identity is satisfied in the strongest possible way.** A transverse tensor is annihilated by $k_{\imath}$; the zero tensor is annihilated by everything. So the identity is not a constraint the case's polarisation happens to obey — it is vacuous in the technical sense, and the vacuity is a computation and not a guess.
@@ -111,12 +111,12 @@ $$
 
 ## The Axial Current and What Survives
 
-**The axial current exists.** The eight Weyl fields carry a global axial charge, and the current $j^{\imath}_{5}=\sum_{\imath}\left(\bar\xi_{i}\,\vec e_{\imath}\,\xi_{i}\,\vec e_z\vec e_{\mathrm{spt}(\imath)}\right)$ is a composite of matter fields alone.
+**The axial current exists.** The eight Weyl fields carry a global axial charge, and the current $j_{\imath,5}=\sum_{\imath}\left(\bar\xi_{i}\,\vec e_{\imath}\,\xi_{i}\,\vec e_z\vec e_{\mathrm{spt}(\imath)}\right)$ is a composite of matter fields alone.
 
 **Its divergence has a matter piece.** The classical divergence is proportional to the fermion mass terms, which come from the Yukawa coupling to $\Xi$, and at one loop the divergence acquires the matter sector's anomaly. The gauge contribution to that divergence is what vanishes:
 
 $$
-\partial_{\imath}j^{\imath}_{5}=\text{(the Yukawa's term)}+\text{(the connection's term)}\longrightarrow\text{(the Yukawa's term)}+0 .
+\partial_{\imath}j_{\imath,5}=\text{(the Yukawa's term)}+\text{(the connection's term)}\longrightarrow\text{(the Yukawa's term)}+0 .
 $$
 
 **What is absent and what is not.** The *gauge* anomaly is absent twice over, as the section above says. The *matter* anomaly is present: the axial divergence contains the scalar's contribution, and it is the parent's. So the case's anomaly statement splits cleanly, and the split is the same one the regulator article makes for the trace anomaly.
@@ -192,7 +192,7 @@ The fate of the parent's symmetry apparatus at the value is exact and small. The
 | $s$ | the nilpotent BRST operator |
 | $c_{a},\bar c_{a},B_{a}$ | ghosts and the multiplier |
 | $\theta_{4}$ | the vacuum angle, a removable total derivative |
-| $J^{\imath}_{a}$ | the current that would couple to $A_{a,\imath}$, zero here |
+| $J_{\imath,a}$ | the current that would couple to $A_{a,\imath}$, zero here |
 
 ## Further Reading
 

@@ -10,7 +10,7 @@
 ### 1. The colour instanton
 In Euclidean signature the BPST instanton solves the source-free Yang–Mills equation, is localised in four dimensions, and is self-dual or anti-self-dual. Its topological charge is
 $$
-\varkappa=\frac{g_s^2}{32\pi^2}\int d^4x\,G^a_{\mu\nu}\tilde G^{a\mu\nu}\in\mathbb Z,
+\varkappa=\frac{g_s^2}{32\pi^2}\int d^4x\,G_{a,\mu\nu}\tilde G_{a,\mu\nu}\in\mathbb Z,
 $$
 with $\varkappa=\pm1$ for one instanton/anti-instanton, and its action is
 $$

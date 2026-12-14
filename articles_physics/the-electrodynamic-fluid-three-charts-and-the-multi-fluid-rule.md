@@ -53,7 +53,7 @@ makes one identity trivial.
 | chart | the variables | what it is good for | what it makes trivial |
 |---|---|---|---|
 | Eulerian | $n$, $\vec v$, $p$ | the conservation laws and the shocks | continuity is a divergence |
-| Lagrangian | comoving labels $X^{i}$ | the trajectories and the vorticity | the acceleration is a material derivative |
+| Lagrangian | comoving labels $X_{i}$ | the trajectories and the vorticity | the acceleration is a material derivative |
 | polar | amplitude $\sqrt{n}$, phase $\varsigma$ | the gauge coupling and the quantum limit | minimal coupling is a shift |
 
 **Why three and not one.** The three are the same fluid read with different variables, and each makes one statement
@@ -70,7 +70,7 @@ $$
 so the amplitude is $\sqrt{n}$ and the density is a modulus, not a signed quantity. The Eulerian velocity is the polar
 phase's gradient shifted by the connection,
 $\vec v=(\nabla\varsigma-ϙ\vec A)/m$; and the Lagrangian labels are the integral curves of the velocity,
-$\mathrm dX^{i}/\mathrm dt=v^{i}$. The map is a change of variables and not a physical statement, and the article uses
+$\mathrm dX_{i}/\mathrm dt=v_{i}$. The map is a change of variables and not a physical statement, and the article uses
 whichever chart makes the identity visible.
 
 **Why the amplitude carries the density.** In the polar word $\tilde{Ξ}=\sqrt{n}\,U$ the modulus is $\sqrt{n}$ and the unit
@@ -78,8 +78,8 @@ element $U$ carries the phase. Squaring the modulus gives the number density; th
 $\tilde{Ξ}^{\natural}\tilde{Ξ}$ because $U^{\natural}U=1$. That is the algebraic reason the density is phase-blind and the reason
 the charge density can be written before any current is defined.
 
-**The labels and the flow.** A Lagrangian label is constant along a trajectory, $v_\mu\partial_\mu X^{i}=0$, and the
-map $X^{i}\mapsto x^{i}$ is invertible as long as the flow has no caustic. The invertibility is the chart's only
+**The labels and the flow.** A Lagrangian label is constant along a trajectory, $v_\mu\partial_\mu X_{i}=0$, and the
+map $X_{i}\mapsto x_{i}$ is invertible as long as the flow has no caustic. The invertibility is the chart's only
 regularity assumption, and it fails exactly where two streamlines meet — a shock in the Eulerian chart is a fold in the
 Lagrangian one. Nothing in the physics changes at the fold; the chart does.
 

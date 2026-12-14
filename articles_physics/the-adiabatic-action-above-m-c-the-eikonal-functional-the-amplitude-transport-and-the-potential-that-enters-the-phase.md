@@ -106,7 +106,7 @@ $$
 \qquad\Longleftrightarrow\qquad
 \partial\!\cdot\!j=0,
 \qquad
-j^{\imath}=A^{2}\partial^{\imath}S .
+j_{\imath}=A^{2}\partial_{\imath}S .
 $$
 
 The current of a complex scalar in the polar chart is exactly this object, so the transport equation is not a new equation: it is the conservation law that the phase's redefinition makes available. The corner therefore has one equation for the phase and one for the density, and the second is a conservation law rather than a dynamics — which is why the corner's amplitude is a density in the fluid reading.

@@ -119,25 +119,25 @@ confinement.
 **The gluon.**
 
 $$
-\Delta^{ab}_{\imath\jmath}(k)=\frac{-i\delta^{ab}}{k^2+i\epsilon}\left[\eta_{\imath\jmath}-(1-\zeta)\frac{k_{\imath} k_{\jmath}}{k^2+i\epsilon}\right],
+\Delta^{ab}_{\imath\jmath}(k)=\frac{-i\delta_{ab}}{k^2+i\epsilon}\left[\eta_{\imath\jmath}-(1-\zeta)\frac{k_{\imath} k_{\jmath}}{k^2+i\epsilon}\right],
 $$
 
-with $\zeta=1$ Feynman gauge and $\zeta=0$ Landau gauge. The colour factor is $\delta^{ab}$: the propagator does not mix
+with $\zeta=1$ Feynman gauge and $\zeta=0$ Landau gauge. The colour factor is $\delta_{ab}$: the propagator does not mix
 generators, which is the statement that the quadratic part has a colour-diagonal kernel.
 
 **The quark.**
 
 $$
-S^{ij}_f(k)=\frac{i\delta^{ij}}{i\sum_{\mu}k_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}-m_f+i\epsilon},
+S_{ij,f}(k)=\frac{i\delta_{ij}}{i\sum_{\mu}k_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}-m_f+i\epsilon},
 $$
 
-with the triplet index carried by $\delta^{ij}$ and the flavour by $m_f$. One propagator per flavour, and the six
+with the triplet index carried by $\delta_{ij}$ and the flavour by $m_f$. One propagator per flavour, and the six
 flavours differ only in the mass.
 
 **The ghost.**
 
 $$
-D^{ab}(k)=\frac{i\delta^{ab}}{k^2+i\epsilon},
+D_{ab}(k)=\frac{i\delta_{ab}}{k^2+i\epsilon},
 $$
 
 a scalar propagator with the colour factor of the adjoint. Its simplicity is the reason the ghost loop is easy to
@@ -307,8 +307,8 @@ coefficient agree, and the agreement is exact at one loop.
 | Symbol | Meaning |
 |---|---|
 | $\Delta^{ab}_{\imath\jmath}$ | gluon propagator |
-| $S^{ij}_f$ | quark propagator |
-| $D^{ab}$ | ghost propagator |
+| $S_{ij,f}$ | quark propagator |
+| $D_{ab}$ | ghost propagator |
 | $\zeta$ | gauge parameter |
 | $V^{abcd}$ | four-gluon vertex |
 | $f_{abc}$, $d_{abc}$ | structure constants and symmetric tensor |

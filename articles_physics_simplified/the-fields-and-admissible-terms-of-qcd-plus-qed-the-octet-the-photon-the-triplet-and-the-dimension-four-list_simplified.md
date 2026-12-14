@@ -10,7 +10,7 @@
 ### 1. The field content
 | Field | Spin | Representation | Count | Mass |
 |---|---:|---|---:|---:|
-| gluon octet $G^a_\mu$ | 1 | $(\mathbf 8,0)$ | 8 colours $\times 2$ polarisations | 0 |
+| gluon octet $G_{a,\mu}$ | 1 | $(\mathbf 8,0)$ | 8 colours $\times 2$ polarisations | 0 |
 | photon $A_\mu$ | 1 | $(\mathbf 1,0)$ | 2 polarisations | 0 |
 | quarks $q_f$ | $\tfrac12$ | $(\mathbf 3,Q_f)$ | 6 flavours $\times 3$ colours | $m_f$ |
 | charged leptons $\ell_\alpha$ | $\tfrac12$ | $(\mathbf 1,-1)$ | 3 species | $m_\alpha$ |
@@ -23,28 +23,28 @@ A term is admissible iff it is a Lorentz scalar, gauge invariant under $\mathrm{
 ### 3. The complete dimension-four list
 | Piece | Expression | Dimension |
 |---|---|---:|
-| Gluon kinetic | $-\tfrac14 G^a_{\mu\nu}G^{a\mu\nu}$ | 4 |
-| Photon kinetic | $-\tfrac14 F_{\mu\nu}F^{\mu\nu}$ | 4 |
+| Gluon kinetic | $-\tfrac14 G_{a,\mu\nu}G_{a,\mu\nu}$ | 4 |
+| Photon kinetic | $-\tfrac14 F_{\mu\nu}F_{\mu\nu}$ | 4 |
 | Quark Dirac | $\sum_f\bar q_f(\mathbf D-m_f)q_f$ | 4 |
 | Lepton Dirac | $\sum_\alpha\bar\ell_\alpha(\mathbf D-m_\alpha)\ell_\alpha$ | 4 |
-| Theta | $\dfrac{\theta_{\mathrm{QCD}}g_s^2}{32\pi^2}G^a_{\mu\nu}\tilde G^{a\mu\nu}$ | 4 |
+| Theta | $\dfrac{\theta_{\mathrm{QCD}}g_s^2}{32\pi^2}G_{a,\mu\nu}\tilde G_{a,\mu\nu}$ | 4 |
 
 with
 $$
-D_\mu=\partial_\mu-i g_s T^a G^a_\mu-i e Q A_\mu,
+D_\mu=\partial_\mu-i g_s T_{a} G_{a,\mu}-i e Q A_\mu,
 $$
-$T^a=\lambda^a/2$ the eight Gell-Mann generators, and $\mathrm{Tr}(T^aT^b)=\tfrac12\delta^{ab}$.
+$T_{a}=\lambda_{a}/2$ the eight Gell-Mann generators, and $\mathrm{Tr}(T_{a}T_{b})=\tfrac12\delta_{ab}$.
 
 ### 4. Each absence is a statement
-- **Gauge-boson masses** are forbidden: $G^a_\mu G^{a\mu}$ and $A_\mu A^\mu$ are not gauge invariant.
-- **Gluon self-couplings** are not separate rows; they sit inside the curvature square, because $G^a_{\mu\nu}=\partial_\mu G^a_\nu-\partial_\nu G^a_\mu+g_s f^{abc}G^b_\mu G^c_\nu$.
+- **Gauge-boson masses** are forbidden: $G_{a,\mu} G_{a,\mu}$ and $A_\mu A_{\mu}$ are not gauge invariant.
+- **Gluon self-couplings** are not separate rows; they sit inside the curvature square, because $G_{a,\mu\nu}=\partial_\mu G_{a,\nu}-\partial_\nu G_{a,\mu}+g_s f_{abc}G_{b,\mu} G_{c,\nu}$.
 - **Photon self-coupling** is absent: $F_{\mu\nu}=\partial_\mu A_\nu-\partial_\nu A_\mu$ has no commutator.
-- **Kinetic mixing** $F_{\mu\nu}G^{a\mu\nu}$ vanishes in colour (trace of one generator).
+- **Kinetic mixing** $F_{\mu\nu}G_{a,\mu\nu}$ vanishes in colour (trace of one generator).
 - **Four-fermion operators** have dimension six and belong to the tower.
 - **Theta**: only $\theta_{\mathrm{QCD}}$; $F\tilde F$ brings no independent angle.
 
 ### 5. Numerical data behind the list
-$\mathrm{Tr}(T^aT^b)=\tfrac12\delta^{ab}$, $C_A=3$, $C_F=\tfrac43$, $T_R=\tfrac12$. The electromagnetic charge sum is
+$\mathrm{Tr}(T_{a}T_{b})=\tfrac12\delta_{ab}$, $C_A=3$, $C_F=\tfrac43$, $T_R=\tfrac12$. The electromagnetic charge sum is
 $$
 \sum_{\text{fermions}}N_cQ_f^2=3\left(3\cdot\frac49+3\cdot\frac19\right)+3\cdot 1=8.
 $$
@@ -65,7 +65,7 @@ The full article runs the operator census step by step, explains the exclusion o
 
 ### 7. Key checks and limits
 
-**Derivation snapshot.** The census lists all gauge-invariant local operators without derivatives beyond those required by Lorentz invariance. For the gauge fields the only dimension-four Lorentz scalars are $G^a_{\mu\nu}G^{a\mu\nu}$ and $F_{\mu\nu}F^{\mu\nu}$; a mixed term $G^a_{\mu\nu}F^{\mu\nu}$ would be a colour octet and cannot be formed because the photon curvature is a colour singlet, so any contraction with $G^a$ leaves a free adjoint index.
+**Derivation snapshot.** The census lists all gauge-invariant local operators without derivatives beyond those required by Lorentz invariance. For the gauge fields the only dimension-four Lorentz scalars are $G_{a,\mu\nu}G_{a,\mu\nu}$ and $F_{\mu\nu}F_{\mu\nu}$; a mixed term $G_{a,\mu\nu}F_{\mu\nu}$ would be a colour octet and cannot be formed because the photon curvature is a colour singlet, so any contraction with $G_{a}$ leaves a free adjoint index.
 
 **Counting check.** The field table has eight gluons plus one photon, six quark species with three colours each, and three charged leptons; the independent parameters are $g_s,e$, the nine masses and $\theta_{\mathrm{QCD}}$.
 

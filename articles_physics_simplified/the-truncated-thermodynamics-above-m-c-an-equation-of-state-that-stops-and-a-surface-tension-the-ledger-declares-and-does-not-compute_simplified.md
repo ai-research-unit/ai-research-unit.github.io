@@ -32,7 +32,7 @@ with $\varepsilon$ the energy density, so the whole thermodynamic response of th
 ### 2. The capillary term the cut excludes
 
 $$
-\mathcal{L}_5=\frac{\kappa}{\Lambda^2}\bigl(\partial_{\imath}\rho\bigr)\bigl(\partial^{\imath}\rho\bigr)\ \Longrightarrow\ p_5=\frac{\kappa}{\Lambda^2}\Bigl(\bigl(\partial\rho\bigr)^2-2\rho\,\partial^2\rho\Bigr),
+\mathcal{L}_5=\frac{\kappa}{\Lambda^2}\bigl(\partial_{\imath}\rho\bigr)\bigl(\partial_{\imath}\rho\bigr)\ \Longrightarrow\ p_5=\frac{\kappa}{\Lambda^2}\Bigl(\bigl(\partial\rho\bigr)^2-2\rho\,\partial^2\rho\Bigr),
 $$
 
 and the second term is a total derivative in a homogeneous state, so the excluded operator changes the pressure at a boundary and not in the bulk — exactly the truncated fluid's Korteweg stress read as a thermodynamic statement. The surface tension is its integral across the interface,

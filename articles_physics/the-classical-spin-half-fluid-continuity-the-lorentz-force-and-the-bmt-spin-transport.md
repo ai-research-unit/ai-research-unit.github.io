@@ -86,9 +86,9 @@ The order-one part of the guidance equation is the Lorentz force.
 
 $$
 m\frac{\mathrm{D}V_{\imath}}{\mathrm{d}\tau}
-=q\,F_{\imath\jmath}V^{\jmath},
+=q\,F_{\imath\jmath}V_{\jmath},
 \qquad
-\frac{\mathrm{D}}{\mathrm{d}\tau}=V^{\jmath}\partial_{\jmath},
+\frac{\mathrm{D}}{\mathrm{d}\tau}=V_{\jmath}\partial_{\jmath},
 $$
 
 with the spin's contribution at this order absent. The free flow is geodesic; the charged flow is the Lorentz force. The quantum potential is order two and the non-quantum band drops it; that is the only difference between this Euler equation and the polar fluid's.
@@ -106,7 +106,7 @@ $$
 =\frac{q}{m}\left[\frac{g}{2}\sum_{\jmath}F_{\imath\jmath}S_{\jmath}
 -\left(\frac{g}{2}-1\right)V_{\imath}\,B\right],
 \qquad
-B=\sum_{k,\jmath}S_{k}F_{k\jmath}V^{\jmath}.
+B=\sum_{k,\jmath}S_{k}F_{k\jmath}V_{\jmath}.
 $$
 
 The two coefficients are fixed by two requirements: the orthogonality $\langle\tilde S,\tilde V\rangle=0$ must be preserved, and the rest-frame equation must be the gyromagnetic torque. The first gives $\alpha+\beta=1$ and the second gives $\alpha=g/2$, so the equation has no free coefficient beyond $g$.

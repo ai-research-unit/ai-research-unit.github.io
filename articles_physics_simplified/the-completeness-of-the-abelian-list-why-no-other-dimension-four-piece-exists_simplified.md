@@ -21,9 +21,9 @@ Connection only: $A^{2}$ is a mass, forbidden by gauge invariance (the shift mov
 
 ### 4. The redundancies
 
-Integration by parts: $F\tilde F=\partial_{\imath} K^{\imath}$, with
+Integration by parts: $F\tilde F=\partial_{\imath} K_{\imath}$, with
 $$
-K^{\imath}=4\,\epsilon^{\imath\jmath\rho\sigma}A_{\jmath}\,\partial_\rho A_\sigma,
+K_{\imath}=4\,\epsilon_{\imath\jmath\rho\sigma}A_{\jmath}\,\partial_\rho A_\sigma,
 $$
 the two-line proof using $F=2\partial A$ and the antisymmetry of $\epsilon$ to kill the $\partial\partial$ term. The identity is worth checking once by hand, because it is the only place in the enumeration where a total derivative hides a structure: the product rule splits the contraction into a term with both derivatives on $A$ and a term with one derivative on each, the first is symmetric in the pair of indices that $\epsilon$ carries and therefore vanishes, and the second is the divergence of the current. The current is not gauge invariant and does not need to be, since it is a potential for a gauge-invariant total derivative and only its boundary term survives. A total derivative vanishes in the variation with fields fixed on the boundary, so its coefficient is the unobservable $\theta$. The equations of motion, $D_{\imath} F_{\imath\jmath}=j_{\jmath}$ and $i\mathbf{g}_{\imath} D_{\imath}\psi=m\psi$, remove on-shell structures, so a complete list is a list of inequivalent rows. Off shell the two are different monomials; on shell they are the same number, and the action is only ever asked for its on-shell variation. The Bianchi identity removes derivative-of-$F$ structures, and Fierz reduces nothing at dimension four.
 

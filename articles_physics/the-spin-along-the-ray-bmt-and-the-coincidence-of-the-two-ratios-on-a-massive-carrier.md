@@ -45,7 +45,7 @@ direction is $\vec u_p$, and the spin's component along it is the helicity.
 The spin's transport is the BMT equation, and its content is a comparison of two rotations.
 
 **The BMT equation.** For a particle with charge $e$, mass $m$ and gyromagnetic ratio $g$ in a field
-$F^{\mu\nu}$, the spin's rest-frame precession is
+$F_{\mu\nu}$, the spin's rest-frame precession is
 
 $$
 \frac{\mathrm d\mathbf S}{\mathrm d\tau}=\frac{e}{m}\Bigl[\frac{g}{2}\mathbf S\times\mathbf B

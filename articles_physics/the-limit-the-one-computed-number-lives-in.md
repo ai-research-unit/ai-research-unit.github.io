@@ -211,11 +211,11 @@ The number $0.0570$ is the scalar Hessian's coefficient and nothing else's, and 
 
 **The mechanism.** The background $\Xi_{0}=(\rho/2)\mathbb{1}$ is proportional to the identity, and the identity
 commutes with every generator of $\mathrm{SU}(4)$. So the vector mass matrix, which is built from the commutators
-$[\Xi_{0},T^{a}]$, vanishes identically, and the gauge determinant is $\rho$-independent. The ghost determinant is
+$[\Xi_{0},T_{a}]$, vanishes identically, and the gauge determinant is $\rho$-independent. The ghost determinant is
 built from the same commutators and is also $\rho$-independent.
 
 **What a generic background would do.** Take a background in the Cartan direction, $\Xi_{0}\propto\operatorname{diag}(a,b,c,-a-b-c)$.
-Then $[\Xi_{0},T^{a}]\neq0$ for the charged generators, the vector mass matrix has $\rho$-dependent eigenvalues, and the
+Then $[\Xi_{0},T_{a}]\neq0$ for the charged generators, the vector mass matrix has $\rho$-dependent eigenvalues, and the
 gauge determinant contributes a term of the same $\rho^{4}\ln\rho^{2}$ form with a coefficient that depends on the
 direction. The number would no longer be $9\lambda_{1}^{2}/16\pi^{2}$; it would be that plus a gauge part.
 

@@ -13,7 +13,7 @@ version of this article</a>
 
 $$
 \boxed{\;46=30+16\ \text{states},\qquad g_{*}=30+\tfrac78\cdot16=44,\qquad
-p=\frac{\epsilon}{3},\qquad \text{tr}\,T^{\imath}_{\ \imath}=\frac{b_{0}}{32\pi^{2}}F^{2}\ \text{at one loop}.\;}
+p=\frac{\epsilon}{3},\qquad \text{tr}\,T_{\imath,\imath}=\frac{b_{0}}{32\pi^{2}}F^{2}\ \text{at one loop}.\;}
 $$
 
 The case's bath is fifteen gauge bosons and four Dirac fields: thirty gauge polarisations and sixteen fermion
@@ -149,7 +149,7 @@ arithmetic.
 the coupling is dimensionless.
 
 **The one-loop trace.** Nonzero:
-$\text{tr}\,T=\frac{b_{0}}{32\pi^{2}}F_{a,\imath\jmath}F_{a}^{\ \imath\jmath}$ with $b_{0}=12$: the anomaly's
+$\text{tr}\,T=\frac{b_{0}}{32\pi^{2}}F_{a,\imath\jmath}F_{a,\imath\jmath}$ with $b_{0}=12$: the anomaly's
 coefficient, the same number the running uses.
 
 **Why the two are the same number.** Because the trace anomaly and the running are two readings of one

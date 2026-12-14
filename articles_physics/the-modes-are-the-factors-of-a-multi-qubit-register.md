@@ -128,7 +128,7 @@ Each site contributes exactly one binary choice, so the image is a tensor produc
 
 **The finite case is exact.** Everything above holds for a finite mode set: $W$ of finite dimension, $\Lambda W$ of dimension $4^{N}$, the sector of dimension $2^{N}$, the count exact.
 
-**The continuum case is not, and the reason is a theorem.** For a continuum field the local algebras are of type $\mathrm{III}_{1}$, and a type $\mathrm{III}_{1}$ factor has no tensor-product decomposition into local factors: there is no canonical $\mathcal{A}(A)\otimes\mathcal{A}(A^{c})$. The split property gives an approximate factorisation for a region $A$ with a buffer region between $A$ and $A^{c}$, and it is approximate. So "a qubit at each point" has no continuum limit as stated.
+**The continuum case is not, and the reason is a theorem.** For a continuum field the local algebras are of type $\mathrm{III}_{1}$, and a type $\mathrm{III}_{1}$ factor has no tensor-product decomposition into local factors: there is no canonical $\mathcal{A}(A)\otimes\mathcal{A}(A_{c})$. The split property gives an approximate factorisation for a region $A$ with a buffer region between $A$ and $A_{c}$, and it is approximate. So "a qubit at each point" has no continuum limit as stated.
 
 **The honest sentence.** The register exists after a mode truncation — a lattice, a finite orbital set, a cutoff. Whether that truncation is physical or effective is a separate question and is not settled here; what is settled is that *some* truncation is required for the sentence "the register is $\bigotimes_i\mathbb{C}^{2}$" to have a referent. Every multi-qubit count in this article is exact at finite $N$ for that reason.
 

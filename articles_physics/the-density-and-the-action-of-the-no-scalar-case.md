@@ -141,7 +141,7 @@ $\sum F F$ positive: the action is a sum of squares and the density's sign is th
 kinetic term for each of the fifteen connections. A Lorentzian reading flips the overall sign and no ratio.
 
 **The metric.** All indices are low, and the metric is the unit one. That is why the row is written
-$\sum_{a,\imath,\jmath}F_{a,\imath\jmath}F_{a,\imath\jmath}$ and not $F_{a,\imath\jmath}F_{a}^{\ \imath\jmath}$:
+$\sum_{a,\imath,\jmath}F_{a,\imath\jmath}F_{a,\imath\jmath}$ and not $F_{a,\imath\jmath}F_{a,\imath\jmath}$:
 with the unit metric the two writings coincide and the first is the one that shows the sum of squares.
 
 **The $\varepsilon$ weight.** The fermion row carries $\sum_{\imath}\varepsilon_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}} D_{\imath}$,

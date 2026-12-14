@@ -3,12 +3,12 @@
 ----> <a href="../articles_physics/the-force-on-a-trajectory-in-the-electroweak-model-the-charged-and-neutral-currents.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** Along a trajectory $v^\mu=j^\mu/\rho$, a charged particle obeys the Lorentz force with $eQ$, a neutral particle feels the $Z$ current suppressed by $1/M_Z^2$, and no particle feels a colour force because there is no colour connection or colour current.
+**Claim.** Along a trajectory $v_{\mu}=j_{\mu}/\rho$, a charged particle obeys the Lorentz force with $eQ$, a neutral particle feels the $Z$ current suppressed by $1/M_Z^2$, and no particle feels a colour force because there is no colour connection or colour current.
 
 ## The Load-Bearing Ideas
 
-1. **Guidance equation:** the trajectory is tangent to the conserved current, $v^\mu=j^\mu/\rho$; differentiating gives the acceleration.
-2. **Electromagnetic force:** $qF^{\mu\nu}u_\nu$, purely vector, with coupling $eQ$.
+1. **Guidance equation:** the trajectory is tangent to the conserved current, $v_{\mu}=j_{\mu}/\rho$; differentiating gives the acceleration.
+2. **Electromagnetic force:** $qF_{\mu\nu}u_\nu$, purely vector, with coupling $eQ$.
 3. **Neutral-current force:** $Z$ exchange gives vector and axial terms; the axial term is spin-dependent and tiny, and in the local limit the whole force is suppressed by $G_F$.
 4. **Charged-current force:** left-handed only and flavour-mixing through the CKM matrix; suppressed by $1/M_W^2$ at low energy.
 5. **No colour force:** quark trajectories are three identical copies with colour multiplicity three, but no colour generator, colour current or colour exchange.
@@ -22,12 +22,12 @@ The following relations are the exact ones preserved from the full article; they
 
 | relation | content |
 |---|---|
-| gauge content | four connections $W^1,W^2,W^3,B$; twelve species; one doublet |
+| gauge content | four connections $W_{1},W_{2},W_{3},B$; twelve species; one doublet |
 | colour | multiplicity $3$ on quark sums only; no colour connection |
 | parameter count | $17=4+9+4$ in the broken basis |
 | where the ellipsis denotes contact and recoil terms from the finite $W,Z$ masses; in the local limit the neutral-current force is suppressed by $1/M_Z^2$. No colour term appears. | preserved relation |
-| Write the matter current as $j^\mu=\sum_f n_f\bar\psi_f\mathbf{g}_\mu\psi_f$ and the density as $\rho=j^0$. The guidance equation equates the trajectory four-velocity to the normalized current, | preserved relation |
-| which in the non-relativistic limit gives the velocity field $v^i=j^i/j^0$. Differentiating along the trajectory gives the acceleration, which for a Dirac field in an external electromagnetic field is the Lorentz force $m\ddot x^i=q(E^i+\epsilon^{ijk}v_jB_k)$. | preserved relation |
+| Write the matter current as $j_{\mu}=\sum_f n_f\bar\psi_f\mathbf{g}_\mu\psi_f$ and the density as $\rho=j_{0}$. The guidance equation equates the trajectory four-velocity to the normalized current, | preserved relation |
+| which in the non-relativistic limit gives the velocity field $v_{i}=j_{i}/j_{0}$. Differentiating along the trajectory gives the acceleration, which for a Dirac field in an external electromagnetic field is the Lorentz force $m\ddot x_{i}=q(E_{i}+\epsilon_{ijk}v_jB_k)$. | preserved relation |
 
 The qualifications are the same as in the full article: colour is not gauged, the dimension-four cut excludes higher-dimensional operators, the Standard Model parent is not edited, and the numerical values of the parameters are inputs rather than predictions.
 

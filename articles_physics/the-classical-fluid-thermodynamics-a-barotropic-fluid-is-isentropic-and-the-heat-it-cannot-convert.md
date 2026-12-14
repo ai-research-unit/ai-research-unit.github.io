@@ -48,7 +48,7 @@ The incompressible limit is the degenerate case. $\rho$ constant makes $\sigma$ 
 The Rayleigh function is computable and the entropy production is not.
 
 $$
-\digamma_{\mathrm{dis}}=2\mu_{\mathrm{vis}}S_{ij}S^{ij}+\zeta\,\theta^{2},\qquad T\dot\sigma=\digamma_{\mathrm{dis}} .
+\digamma_{\mathrm{dis}}=2\mu_{\mathrm{vis}}S_{ij}S_{ij}+\zeta\,\theta^{2},\qquad T\dot\sigma=\digamma_{\mathrm{dis}} .
 $$
 
 The left side is known and the right side's conversion factor is not. The band's [viscosity article](viscosity-and-the-rayleigh-dissipation-function.html) computes $\digamma_{\mathrm{dis}}$ from the strain and the two coefficients; what it cannot do is say how much entropy that is, because $T$ is a state variable the band does not carry.
@@ -72,7 +72,7 @@ Three, and the third is the conversion's absence.
 1. $p=p(\rho)$, $\varepsilon=\varepsilon(\rho)$ and $n=n(\rho)$ make every term in the Gibbs relation a multiple of $\mathrm{d}\rho$.
 2. $\sigma=\sigma(\rho)$ and continuity make $\sigma$ conserved along a streamline.
 3. An incompressible fluid has constant $\sigma$ and no equation of state.
-4. $T\dot\sigma=\digamma_{\mathrm{dis}}$ with $\digamma_{\mathrm{dis}}=2\mu S_{ij}S^{ij}+\zeta\theta^{2}$.
+4. $T\dot\sigma=\digamma_{\mathrm{dis}}$ with $\digamma_{\mathrm{dis}}=2\mu S_{ij}S_{ij}+\zeta\theta^{2}$.
 5. $\digamma_{\mathrm{dis}}\ge0$ gives $\dot\sigma\ge0$ for any $T>0$, so the second law is a sign statement.
 6. $c_{s}^{2}=\mathrm{d}p/\mathrm{d}\rho$ for a barotropic fluid.
 

@@ -23,7 +23,7 @@ it moves through.
 **The momentum's.** With $Q_a$ the colour charge and $G_{a,\imath\jmath}$ the field,
 
 $$
-\frac{\mathrm dp_{\imath}}{\mathrm d\tau}=g_s\,Q_a\,G_{a,\imath\jmath}u^{\jmath} ,
+\frac{\mathrm dp_{\imath}}{\mathrm d\tau}=g_s\,Q_a\,G_{a,\imath\jmath}u_{\jmath} ,
 $$
 
 which is the Lorentz force with the generator index summed against the charge instead of a fixed matrix element.
@@ -31,7 +31,7 @@ which is the Lorentz force with the generator index summed against the charge in
 **The charge's.**
 
 $$
-\frac{\mathrm dQ_a}{\mathrm d\tau}=-g_s\,f_{abc}\,u^{\imath} G_{b,\imath}\,Q_c .
+\frac{\mathrm dQ_a}{\mathrm d\tau}=-g_s\,f_{abc}\,u_{\imath} G_{b,\imath}\,Q_c .
 $$
 
 This is the Wong equation. The charge is not constant; it rotates in the adjoint under the field it traverses, and
@@ -75,7 +75,7 @@ business. And it does not treat the radiation a coloured particle emits, which i
 
 **The starting point.** The guidance equation of the framework assigns a velocity to a configuration, and for a
 particle carrying an internal vector the velocity's parallel transport must be the one the connection defines. The
-derivation is two steps: write the worldline's tangent as $u^{\imath}=\mathrm dx^{\imath}/\mathrm d\tau$, and require that
+derivation is two steps: write the worldline's tangent as $u_{\imath}=\mathrm dx_{\imath}/\mathrm d\tau$, and require that
 the internal vector's transport around the worldline be parallel with respect to the same connection that acts on the
 field.
 
@@ -83,7 +83,7 @@ field.
 its parallel transport gives
 
 $$
-\frac{\mathrm d p_{a,\imath}}{\mathrm d\tau}=g_s\,Q_a\,G_{a,\imath\jmath}u^{\jmath} ,
+\frac{\mathrm d p_{a,\imath}}{\mathrm d\tau}=g_s\,Q_a\,G_{a,\imath\jmath}u_{\jmath} ,
 $$
 
 with $p_{a,\imath}$ the momentum conjugate to the worldline's position and $Q_a$ the internal vector. The right side is
@@ -93,7 +93,7 @@ and the contraction over $a$ is what makes the force a colour-singlet object eve
 **The charge equation.** Requiring the internal vector's transport to be parallel,
 
 $$
-\frac{\mathrm d Q_a}{\mathrm d\tau}=-g_s\,f_{abc}\,u^{\imath} G_{b,\imath}Q_c ,
+\frac{\mathrm d Q_a}{\mathrm d\tau}=-g_s\,f_{abc}\,u_{\imath} G_{b,\imath}Q_c ,
 $$
 
 which is Wong's equation. The sign is fixed by the convention for the covariant derivative in the triplet, and the
@@ -119,7 +119,7 @@ is the statement that the total colour current is covariantly conserved.
 ## The Casimir, and Why the Charge Lives on a Sphere
 
 **The invariant.** $\sum_aQ_aQ_a$ is invariant along the trajectory: its derivative is
-$2Q_a\dot Q_a=-2g_sf_{abc}Q_aQ_cu^{\imath} G_{b,\imath}$, which vanishes because $f_{abc}$ is antisymmetric in $a,c$
+$2Q_a\dot Q_a=-2g_sf_{abc}Q_aQ_cu_{\imath} G_{b,\imath}$, which vanishes because $f_{abc}$ is antisymmetric in $a,c$
 while $Q_aQ_c$ is symmetric. So the charge's magnitude is a constant of motion and only its direction changes.
 
 **The geometry.** For $\mathrm{SU}(2)$ the space $\sum_aQ_aQ_a=\text{const}$ is a two-sphere and the precession is a
@@ -193,8 +193,8 @@ conserved magnitude, and no classical counterpart of the discrete spectrum.
 antisymmetric and $d_{abc}$ totally symmetric; the algebra is $[T_a,T_b]=if_{abc}T_c$ and the anticommutator is
 $\{T_a,T_b\}=\tfrac13\delta_{ab}+d_{abc}T_c$.
 
-**The precession, component by component.** With $Q_a$ real and $(\dot Q)_a=-g_sf_{abc}u^{\imath} G_{b,\imath}Q_c$, the
-matrix $M_{ac}=f_{abc}u^{\imath} G_{b,\imath}$ is antisymmetric in the adjoint's metric, so the flow preserves
+**The precession, component by component.** With $Q_a$ real and $(\dot Q)_a=-g_sf_{abc}u_{\imath} G_{b,\imath}Q_c$, the
+matrix $M_{ac}=f_{abc}u_{\imath} G_{b,\imath}$ is antisymmetric in the adjoint's metric, so the flow preserves
 $\sum_aQ_aQ_a$ and the precession is a rotation with angular velocity's magnitude $g_s|G|$.
 
 **Why the adjoint and not the triplet.** The charge vector is in the adjoint because the classical colour charge is the
@@ -215,8 +215,8 @@ equation and its solution is the field's.
 
 ## The Larmor Analogy, Stated Precisely
 
-**The correspondence.** For $\mathrm{SU}(2)$ the equation $\dot Q_a=-g_s\varepsilon_{abc}u^{\imath} G_{b,\imath}Q_c$ is
-$\dot{\vec Q}=g_s\vec Q\times\vec B_{\text{eff}}$ with $\vec B_{\text{eff}}=u^{\imath}\vec G_{\imath}$. The Larmor
+**The correspondence.** For $\mathrm{SU}(2)$ the equation $\dot Q_a=-g_s\varepsilon_{abc}u_{\imath} G_{b,\imath}Q_c$ is
+$\dot{\vec Q}=g_s\vec Q\times\vec B_{\text{eff}}$ with $\vec B_{\text{eff}}=u_{\imath}\vec G_{\imath}$. The Larmor
 precession's equation has the same form with the magnetic field replaced by the colour field's projection.
 
 **Where the analogy holds.** In the conservation of $|\vec Q|$, in the frequency $g_s|B_{\text{eff}}|$, and in the
@@ -268,7 +268,7 @@ confinement makes a coloured particle not a description at all.
 **The Casimir's conservation.** $\mathrm d(Q_aQ_a)/\mathrm d\tau=0$ follows from the antisymmetry of $f_{abc}$. The
 check is one line and it is the only exact statement of the section.
 
-**The abelian limit.** $f_{abc}=0$ gives $\dot Q_a=0$ and $\dot p_{\imath}=g_sQ_aG_{a,\imath\jmath}u^{\jmath}$, which is
+**The abelian limit.** $f_{abc}=0$ gives $\dot Q_a=0$ and $\dot p_{\imath}=g_sQ_aG_{a,\imath\jmath}u_{\jmath}$, which is
 the Lorentz force with a constant charge. Setting $Q_a\to q$ and $G\to A$ gives the electromagnetic equation.
 
 **The dimension check.** $[Q]=0$, $[G_{\imath\jmath}]=2$, $[u]=0$, so both sides of the momentum equation have
@@ -312,7 +312,7 @@ check is the identification's dimension.
 |---|---|
 | $Q_a$ | the classical colour charge vector |
 | $G_{a,\imath\jmath}$ | the field strength |
-| $u^{\imath}$ | the worldline's tangent |
+| $u_{\imath}$ | the worldline's tangent |
 | $\tau$ | proper time |
 | $f_{abc}$ | structure constants |
 | $C_2$, $C_F$, $C_A$ | Casimirs |
@@ -323,7 +323,7 @@ check is the identification's dimension.
 | $\lambda_a$ | Gell-Mann matrices |
 | $f_{abc}$, $d_{abc}$ | antisymmetric and symmetric tensors |
 | $C_2$ | quadratic Casimir |
-| $B_{\text{eff}}$ | $u^{\imath} G_{a,\imath}$ |
+| $B_{\text{eff}}$ | $u_{\imath} G_{a,\imath}$ |
 
 ## Summary
 

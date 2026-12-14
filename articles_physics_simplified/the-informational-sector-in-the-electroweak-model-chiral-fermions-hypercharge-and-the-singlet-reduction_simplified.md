@@ -7,7 +7,7 @@
 
 ## The Load-Bearing Ideas
 
-1. **Chiral content:** twelve fermion species in five Weyl multiplets per generation ($Q_L,u_R^c,d_R^c,L_L,e_R^c$), colour multiplicity three on quarks; gauge group $\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$.
+1. **Chiral content:** twelve fermion species in five Weyl multiplets per generation ($Q_L,u_{R,c},d_{R,c},L_L,e_R^c$), colour multiplicity three on quarks; gauge group $\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$.
 2. **Gauge constraints:** physical states are singlets under total $Q=T^3+Y$ and under the broken isospin generators; the singlet reduction keeps the invariant component of each tensor product.
 3. **Hypercharge condition:** $\sum_iY_i n_i=0$; $\mathbf2\otimes\mathbf2=\mathbf1\oplus\mathbf3$ leaves one singlet for a doublet pair.
 4. **Colour degeneracy:** three identical copies give $\rho=\rho_{\mathrm{colour}}\otimes\rho_{\mathrm{ew}}$ with no colour interaction; tracing colour adds $N_q\ln3$ entropy but no colour entanglement.
@@ -22,11 +22,11 @@ The following relations are the exact ones preserved from the full article; they
 
 | relation | content |
 |---|---|
-| gauge content | four connections $W^1,W^2,W^3,B$; twelve species; one doublet |
+| gauge content | four connections $W_{1},W_{2},W_{3},B$; twelve species; one doublet |
 | colour | multiplicity $3$ on quark sums only; no colour connection |
 | parameter count | $17=4+9+4$ in the broken basis |
 | the singlet reduction removes one gauge generator (the unbroken electric charge) and two broken generators (eaten Goldstones), leaving the $3$ massive directions as constraints on the physical states in the unbroken description. | preserved relation |
-| The twelve fermion species sit in five Weyl multiplets per generation: $Q_L=(3,2)_{1/6}$, $u_R^c=(\bar3,1)_{2/3}$, $d_R^c=(\bar3,1)_{-1/3}$, $L_L=(1,2)_{-1/2}$, $e_R^c=(1,1)_{-1}$. The colour multiplicity is three identical copies; it is not a gauge factor. | preserved relation |
+| The twelve fermion species sit in five Weyl multiplets per generation: $Q_L=(3,2)_{1/6}$, $u_{R,c}=(\bar3,1)_{2/3}$, $d_{R,c}=(\bar3,1)_{-1/3}$, $L_L=(1,2)_{-1/2}$, $e_R^c=(1,1)_{-1}$. The colour multiplicity is three identical copies; it is not a gauge factor. | preserved relation |
 | The gauge-invariant states are obtained by imposing the Gauss-law constraint on the total charge. For a state with $n$ species, the hypercharge constraint is $\sum_i Y_i n_i=0$ and the isospin constraint $\sum_i T^3_i n_i=0$ (with the appropriate signs for antiparticles and for the $L/R$ chirality). | preserved relation |
 
 The qualifications are the same as in the full article: colour is not gauged, the dimension-four cut excludes higher-dimensional operators, the Standard Model parent is not edited, and the numerical values of the parameters are inputs rather than predictions.

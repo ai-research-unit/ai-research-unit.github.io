@@ -116,7 +116,7 @@ The dictionary applies term by term. Because every term of $\mathcal L_{\mathrm{
 **The four contributions.**
 
 $$
-\Theta_{\mathrm{g},\imath\jmath}=F_{a,\imath n}F_{a,\jmath}{}^{n}-\tfrac14 g_{\imath\jmath}F_{a}^{2},
+\Theta_{\mathrm{g},\imath\jmath}=F_{a,\imath n}F_{a,\jmath,n}-\tfrac14 g_{\imath\jmath}F_{a}^{2},
 \qquad
 \Theta_{\mathrm{s},\imath\jmath}=\partial_{\imath}\Xi_{\mathrm{Hig}}^{\dagger}\partial_{\jmath}\Xi_{\mathrm{Hig}}+g_{\imath\jmath}\mathcal L_{\mathrm{Higgs}},
 $$

@@ -7,7 +7,7 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 
 ## Introduction
 
-**The claim.** In the mean-field corner the scalar doublet is treated as an $N=2$ complex multiplet whose expectation value is uniform and whose fluctuations are expanded in gradients. The mean-field approximation replaces the quantum scalar field by its expectation plus Gaussian fluctuations; the leading effective action is the local potential plus the gradient term $Z_\mu(D^\mu H)^\dagger(D_\mu H)$. For $N=2$ the doublet has four real components, and the three Goldstone directions and the radial mode are the fluctuation spectrum around the mean field. There is no colour mean field because colour is not gauged; colour multiplicity three acts only on the quark loops.
+**The claim.** In the mean-field corner the scalar doublet is treated as an $N=2$ complex multiplet whose expectation value is uniform and whose fluctuations are expanded in gradients. The mean-field approximation replaces the quantum scalar field by its expectation plus Gaussian fluctuations; the leading effective action is the local potential plus the gradient term $Z_\mu(D_{\mu} H)^\dagger(D_\mu H)$. For $N=2$ the doublet has four real components, and the three Goldstone directions and the radial mode are the fluctuation spectrum around the mean field. There is no colour mean field because colour is not gauged; colour multiplicity three acts only on the quark loops.
 
 **The answer.**
 
@@ -25,7 +25,7 @@ the gradient expansion keeps the two-derivative term; higher-derivative terms ar
 
 The doublet $H=(H^+,H^0)$ has $N=2$ complex components, equivalently four real scalar fields. In the unbroken phase the global symmetry is $O(4)\simeq\mathrm{SU}(2)_L\times\mathrm{SU}(2)_R$ (with hypercharge embedded), and the mean-field order parameter is the vector of four real fields. The mean-field approximation assumes a translation-invariant expectation $\langle H\rangle$ and treats the fluctuations $\delta H$ at Gaussian level. The effective potential $V_{\mathrm{eff}}(H^\dagger H)$ is the zero-gradient part of the effective action; its minimum determines the broken phase, and its curvature determines the radial Higgs mass and the Goldstone masses (zero in the absence of gauge fields, eaten by $W,Z$ after gauging).
 
-The gradient term is fixed by gauge invariance and the wave-function renormalization: $Z\,|D_\mu H|^2$ with $D_\mu=\partial_\mu-ig\tau^aW^a_\mu/2-ig_{\mathrm Y}Y B_\mu$. In the mean-field approximation $Z$ is taken at tree level or at one loop; the expansion in gradients is the derivative expansion with cutoff $\Lambda$, and the neglected terms are $O(\partial^4/\Lambda^4, \partial^2H^2/\Lambda^2)$. The doublet gradient controls the Goldstone kinetic terms and the gauge-boson mass terms; the ratio $M_W^2/m_h^2$ reflects the curvature of the potential and the gradient normalization.
+The gradient term is fixed by gauge invariance and the wave-function renormalization: $Z\,|D_\mu H|^2$ with $D_\mu=\partial_\mu-ig\tau_{a}W_{a,\mu}/2-ig_{\mathrm Y}Y B_\mu$. In the mean-field approximation $Z$ is taken at tree level or at one loop; the expansion in gradients is the derivative expansion with cutoff $\Lambda$, and the neglected terms are $O(\partial^4/\Lambda^4, \partial^2H^2/\Lambda^2)$. The doublet gradient controls the Goldstone kinetic terms and the gauge-boson mass terms; the ratio $M_W^2/m_h^2$ reflects the curvature of the potential and the gradient normalization.
 
 ## Fluctuations and Absence of Colour
 
@@ -48,13 +48,13 @@ H=\frac{1}{\sqrt2}\begin{pmatrix}0\\ v+h(x)\end{pmatrix}+G(x),\qquad
 \;}
 $$
 
-The conventions are those fixed at the head of the category: the gauge group is $\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$ with four connections $W^1,W^2,W^3,B$; the fermion list is twelve species with colour entering only as multiplicity three on every quark line; the scalar is one complex doublet $H$ with $Y_H=1/2$; and the truncation is dimension four. No colour connection is present, so no colour generator can be contracted and no colour vertex exists. Every equation below is dimensionless in the Original Planck Units, and every quark sum carries the explicit factor three.
+The conventions are those fixed at the head of the category: the gauge group is $\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$ with four connections $W_{1},W_{2},W_{3},B$; the fermion list is twelve species with colour entering only as multiplicity three on every quark line; the scalar is one complex doublet $H$ with $Y_H=1/2$; and the truncation is dimension four. No colour connection is present, so no colour generator can be contracted and no colour vertex exists. Every equation below is dimensionless in the Original Planck Units, and every quark sum carries the explicit factor three.
 
 **Step 1.** the gradient expansion keeps the two-derivative term; higher-derivative terms are suppressed by the cutoff scale.
 
 **Step 2.** The doublet $H=(H^+,H^0)$ has $N=2$ complex components, equivalently four real scalar fields. In the unbroken phase the global symmetry is $O(4)\simeq\mathrm{SU}(2)_L\times\mathrm{SU}(2)_R$ (with hypercharge embedded), and the mean-field order parameter is the vector of four real fields.
 
-**Step 3.** The gradient term is fixed by gauge invariance and the wave-function renormalization: $Z\,|D_\mu H|^2$ with $D_\mu=\partial_\mu-ig\tau^aW^a_\mu/2-ig_{\mathrm Y}Y B_\mu$.
+**Step 3.** The gradient term is fixed by gauge invariance and the wave-function renormalization: $Z\,|D_\mu H|^2$ with $D_\mu=\partial_\mu-ig\tau_{a}W_{a,\mu}/2-ig_{\mathrm Y}Y B_\mu$.
 
 **Step 4.** Expanding around the mean field, the radial fluctuation $h$ has mass $m_h^2=2\lambda v^2$ (or the physical renormalized mass) and the three angular fluctuations are the Goldstones, which become the longitudinal polarizations of $W^\pm,Z$ in the unitary gauge.
 
@@ -65,7 +65,7 @@ The ledger records what the article counts and how each item enters the action.
 
 | item | entry in the Electroweak Model | colour role | status |
 |---|---|---|---|
-| gauge connections | $W^1,W^2,W^3,B$ (four real vectors) | none | kept |
+| gauge connections | $W_{1},W_{2},W_{3},B$ (four real vectors) | none | kept |
 | fermion species | six quark flavours and six lepton flavours | multiplicity $3$ on quarks only | kept |
 | scalar doublet | $H=(H^+,H^0)^T$, $Y=1/2$ | none | kept |
 | parameters | $g,g_{\mathrm Y},v,m_h$, nine fermion masses, four CKM parameters | none | $17$ total |
@@ -75,7 +75,7 @@ Applied to this article, the ledger gives: $N=2$ and the Doublet Gradient is cou
 
 The count of parameters is stable under the choice of basis. One may use $(g,g_{\mathrm Y},v,m_h)$ or the equivalent broken-phase set $(e,M_W,M_Z,m_h)$ together with the tree-level relations $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$, $M_W=gv/2$ and $M_Z=M_W/\cos\theta_W$. The nine fermion masses and the four CKM parameters are common to both bases. A reader who changes basis must not add a parameter: the bases are invertible at tree level.
 
-The signs in the ledger follow from the covariant derivative $D_\mu=\partial_\mu-ig\tau^aW^a_\mu/2-ig_{\mathrm Y}YB_\mu$. The $\mathrm{SU}(2)_L$ generator is $T^a=\tau^a/2$ and the charge is $Q=T_3+Y$. In the broken basis the photon couples to $eQ$, the $Z$ to $g(T_3-\sin^2\theta_WQ)/\cos\theta_W$, and the $W^\pm$ to $g/\sqrt2$ acting on left-handed doublets. The quark current carries the extra factor three in the sum over degenerate colour copies; it carries no colour matrix.
+The signs in the ledger follow from the covariant derivative $D_\mu=\partial_\mu-ig\tau_{a}W_{a,\mu}/2-ig_{\mathrm Y}YB_\mu$. The $\mathrm{SU}(2)_L$ generator is $T_{a}=\tau_{a}/2$ and the charge is $Q=T_3+Y$. In the broken basis the photon couples to $eQ$, the $Z$ to $g(T_3-\sin^2\theta_WQ)/\cos\theta_W$, and the $W^\pm$ to $g/\sqrt2$ acting on left-handed doublets. The quark current carries the extra factor three in the sum over degenerate colour copies; it carries no colour matrix.
 
 ## Limits and Special Cases
 The article's statement is stable under the standard limiting operations of the category, and each limit removes a definite piece.
@@ -107,7 +107,7 @@ The article does not derive the numerical values of the couplings or masses; it 
 ## Summary of Notation
 | symbol | meaning in this article |
 |---|---|
-| $W^a_\mu$ | $\mathrm{SU}(2)_L$ connection, $a=1,2,3$ |
+| $W_{a,\mu}$ | $\mathrm{SU}(2)_L$ connection, $a=1,2,3$ |
 | $B_\mu$ | $\mathrm{U}(1)_Y$ connection |
 | $g$, $g_{\mathrm Y}$ | $\mathrm{SU}(2)_L$ and $\mathrm{U}(1)_Y$ couplings |
 | $\theta_W$ | weak mixing angle, $\tan\theta_W=g_{\mathrm Y}/g$ |

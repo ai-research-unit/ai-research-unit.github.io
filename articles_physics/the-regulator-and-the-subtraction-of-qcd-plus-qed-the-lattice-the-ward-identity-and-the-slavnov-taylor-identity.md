@@ -25,23 +25,23 @@ A momentum cutoff $\Lambda$ on loop integrals breaks gauge invariance: it does n
 
 ## The Abelian Ward Identity
 
-For a fermion species $\psi$ with charge $Q_\psi$, the electromagnetic vertex $\Gamma^\mu_\psi(p',p)$ and the full propagator $S_\psi(p)$ satisfy the Ward–Takahashi identity
+For a fermion species $\psi$ with charge $Q_\psi$, the electromagnetic vertex $\Gamma_{\psi,\mu}(p',p)$ and the full propagator $S_\psi(p)$ satisfy the Ward–Takahashi identity
 $$
-k_\mu\Gamma^\mu_\psi(p+k,p)
+k_\mu\Gamma_{\psi,\mu}(p+k,p)
 =eQ_\psi\left[S_\psi^{-1}(p+k)-S_\psi^{-1}(p)\right],
 \qquad k=p'-p.
 $$
 This identity follows from the $\mathrm{U}(1)_{\mathrm{em}}$ gauge invariance of the fermion–photon coupling and holds in any gauge-invariant regulator.
 
 **Consequences.**
-- The photon self-energy $\Pi^{\mu\nu}(k)$ is transverse: $k_\mu\Pi^{\mu\nu}(k)=0$. Hence no photon mass term is generated; a mass term would require a longitudinal pole.
+- The photon self-energy $\Pi_{\mu\nu}(k)$ is transverse: $k_\mu\Pi_{\mu\nu}(k)=0$. Hence no photon mass term is generated; a mass term would require a longitudinal pole.
 - The electric vertex renormalisation is tied to the fermion field renormalisation: $Z_{1,\psi}^{e}=Z_{2,\psi}$ (with the charge renormalisation carried by the photon field and coupling). There is one electric coupling $e$, not one independent coupling per species.
 - The electron anomalous magnetic moment is finite after the standard charge and mass renormalisation; the Ward identity fixes the vertex at zero momentum transfer.
-- The mixed quark–photon–gluon amplitude satisfies the abelian Ward identity for the photon leg; the colour trace $\mathrm{Tr}(T^a)=0$ and the transverse projection kill the would-be mixed two-gluon–photon counterterm.
+- The mixed quark–photon–gluon amplitude satisfies the abelian Ward identity for the photon leg; the colour trace $\mathrm{Tr}(T_{a})=0$ and the transverse projection kill the would-be mixed two-gluon–photon counterterm.
 
 **Anomalous axial Ward identity.** The axial current is not conserved:
 $$
-\partial_\mu j_5^\mu=\frac{g_s^2N_f}{16\pi^2}G\tilde G+\alpha_u/2\sum_\psi N_cQ_\psi^2 F\tilde F.
+\partial_\mu j_{5,\mu}=\frac{g_s^2N_f}{16\pi^2}G\tilde G+\alpha_u/2\sum_\psi N_cQ_\psi^2 F\tilde F.
 $$
 This is the anomalous Ward identity; it is not a gauge anomaly because the gauge currents are vector and conserved. It is the quantum statement behind the theta term and the $\pi^0\to\gamma\gamma$ amplitude in the effective theory.
 
@@ -49,21 +49,21 @@ This is the anomalous Ward identity; it is not a gauge anomaly because the gauge
 
 In the colour sector, gauge fixing and ghosts replace the simple Ward identity by the Slavnov–Taylor identity. For the quark–gluon vertex,
 $$
-k_\mu\Gamma^{a\mu}_{q\bar q g}(p+k,p)
-=g_sT^a\left[S^{-1}(p+k)-S^{-1}(p)\right]+\text{ghost dressing term},
+k_\mu\Gamma_{q\bar q g,a,\mu}(p+k,p)
+=g_sT_{a}\left[S^{-1}(p+k)-S^{-1}(p)\right]+\text{ghost dressing term},
 $$
 where the extra term involves the ghost–quark–antiquark kernel and vanishes in Feynman gauge (or Landau gauge for the longitudinal part). In general the vertex renormalisation is related to the ghost and quark field renormalisations and not simply to $Z_2$.
 
-**Ghost and gauge-field identities.** The ghost–gluon vertex satisfies its own Slavnov–Taylor identity, and the gluon self-energy satisfies $k_\mu\Pi^{ab,\mu\nu}(k)=0$ up to gauge-fixing terms. In covariant gauge the longitudinal part is fixed by the gauge parameter $\xi$ and not renormalised independently. The three-gluon and four-gluon vertices obey the corresponding identities, which enforce the equality of the renormalised colour coupling in all vertices.
+**Ghost and gauge-field identities.** The ghost–gluon vertex satisfies its own Slavnov–Taylor identity, and the gluon self-energy satisfies $k_\mu\Pi_{ab,\mu\nu}(k)=0$ up to gauge-fixing terms. In covariant gauge the longitudinal part is fixed by the gauge parameter $\xi$ and not renormalised independently. The three-gluon and four-gluon vertices obey the corresponding identities, which enforce the equality of the renormalised colour coupling in all vertices.
 
 **What the identities protect.** They protect:
 - the absence of a gluon mass and of a photon mass;
 - the absence of mixed photon–gluon counterterms;
 - the single renormalisation of $g_s$ and of $e$;
 - the equality of the renormalised couplings in all ghost, gluon and fermion vertices;
-- the vector-current conservation $\partial_\nu J^\nu_{\mathrm{em}}=0$ and $D_\nu J^{a\nu}=0$.
+- the vector-current conservation $\partial_\nu J_{\mathrm{em},\nu}=0$ and $D_\nu J_{a,\nu}=0$.
 
-**BRST form.** Both gauge symmetries can be combined into a BRST transformation with two independent anticommuting parameters (one for the colour factor, one for the abelian factor). The ghosts $c^a$ for $\mathrm{SU}(3)_c$ and the abelian ghost $c_{\mathrm{em}}$ decouple from physical observables. The Slavnov–Taylor identity is the BRST master equation.
+**BRST form.** Both gauge symmetries can be combined into a BRST transformation with two independent anticommuting parameters (one for the colour factor, one for the abelian factor). The ghosts $c_{a}$ for $\mathrm{SU}(3)_c$ and the abelian ghost $c_{\mathrm{em}}$ decouple from physical observables. The Slavnov–Taylor identity is the BRST master equation.
 
 ## Subtraction Scheme
 
@@ -72,24 +72,24 @@ After regulation, the divergences are removed by the counterterms of the next ar
 **Renormalisation conditions.** On shell or $\overline{\mathrm{MS}}$ conditions fix:
 - $g_s(\mu)$ and $e(\mu)$ at the scale $\mu$;
 - the nine masses $m_f(\mu),m_2\pi\alpha_u(\mu)$;
-- the fields $G^a,A,q_f,\ell_2\pi\alpha_u$ and ghosts;
+- the fields $G_{a},A,q_f,\ell_2\pi\alpha_u$ and ghosts;
 - $\theta_{\mathrm{QCD}}$ is not renormalised perturbatively: the perturbative counterterm for $G\tilde G$ vanishes because it is a total derivative and there is no other dimension-four CP-odd gauge-invariant operator in the colour sector to mix with. Its physical definition is in terms of the θ vacuum and the invariant $\bar\theta$, including the quark mass phase.
 
 **Landau gauge and the photon.** In Landau gauge ($\xi=\zeta=0$) the gluon and photon propagators are transverse; the Ward and Slavnov–Taylor identities simplify, and the photon self-energy is manifestly transverse. This is the standard gauge for the one-loop beta functions.
 
 ## Checks
 
-**Abelian Ward identity.** $k_\mu\Gamma^\mu=eQ[S^{-1}(p+k)-S^{-1}(p)]$; in the free limit $\Gamma^\mu=\mathbf{g}_\mu eQ$, $S^{-1}(p)=\not\!p-m$, the identity reduces to $\not\!k=\not\!k$.
+**Abelian Ward identity.** $k_\mu\Gamma_{\mu}=eQ[S^{-1}(p+k)-S^{-1}(p)]$; in the free limit $\Gamma_{\mu}=\mathbf{g}_\mu eQ$, $S^{-1}(p)=\not\!p-m$, the identity reduces to $\not\!k=\not\!k$.
 
-**Transversality.** $k_\mu\Pi^{\mu\nu}=0$ after the Ward identity; the photon remains massless.
+**Transversality.** $k_\mu\Pi_{\mu\nu}=0$ after the Ward identity; the photon remains massless.
 
-**Colour transversality.** $k_\mu\Pi^{ab,\mu\nu}=0$ modulo gauge-fixing; the gluon remains massless.
+**Colour transversality.** $k_\mu\Pi_{ab,\mu\nu}=0$ modulo gauge-fixing; the gluon remains massless.
 
-**Trace checks.** $\mathrm{Tr}(T^a)=0$; the mixed photon–gluon counterterm vanishes.
+**Trace checks.** $\mathrm{Tr}(T_{a})=0$; the mixed photon–gluon counterterm vanishes.
 
-**Anomaly check.** The coefficient of $G\tilde G$ in $\partial_\mu j_5^\mu$ matches the coefficient of the theta term: $N_fg_s^2/(16\pi^2)$ versus $\theta_{\mathrm{QCD}}g_s^2/(32\pi^2)$ with the generator normalisation.
+**Anomaly check.** The coefficient of $G\tilde G$ in $\partial_\mu j_{5,\mu}$ matches the coefficient of the theta term: $N_fg_s^2/(16\pi^2)$ versus $\theta_{\mathrm{QCD}}g_s^2/(32\pi^2)$ with the generator normalisation.
 
-**Lattice check.** The Wilson plaquette action has the correct continuum limit $-\tfrac14G^a_{\mu\nu}G^{a\mu\nu}$; the photon lattice action has the correct continuum limit $-\tfrac14F_{\mu\nu}F^{\mu\nu}$; both preserve their respective gauge symmetries exactly at finite $a$.
+**Lattice check.** The Wilson plaquette action has the correct continuum limit $-\tfrac14G_{a,\mu\nu}G_{a,\mu\nu}$; the photon lattice action has the correct continuum limit $-\tfrac14F_{\mu\nu}F_{\mu\nu}$; both preserve their respective gauge symmetries exactly at finite $a$.
 
 ## Summary
 
@@ -101,9 +101,9 @@ The article describes the regulator and subtraction scheme: a lattice or dimensi
 
 The quantum construction starts from the generating functional with sources for the gauge fields and the fermion bilinears. The quadratic gauge kernel is not invertible along gauge orbits, so a gauge-fixing term and a Faddeev–Popov determinant are introduced. For the gluon the ghost is an adjoint scalar with a colour-dependent operator; for the photon the ghost decouples in the abelian gauge-fixing sector, or the photon propagator is written with a gauge parameter and the Ward identity removes the parameter from physical amplitudes. The quark loop couples to both gauge fields, so its colour trace and electric charge factor multiply in every closed fermion loop. The lepton loop couples only to the photon and carries no colour factor.
 
-The propagator and vertex list follows from expanding the density around the quadratic terms. There is a gluon propagator, a photon propagator, and a Dirac propagator for each of the nine species. The vertices are the quark–gluon vertex with $g_sT^a$, the quark–photon vertex with $eQ_f$, the lepton–photon vertex with $eQ_2\pi\alpha_u$, the three-gluon vertex with $g_s f^{abc}$, and the four-gluon vertex with $g_s^2$. There is no three-photon or four-photon vertex, no photon–gluon–gluon vertex, and no lepton–gluon vertex. Ghosts couple to the gluon through the non-abelian gauge-fixing operator, but not to the photon. Every vertex factor is fixed by gauge invariance once the generator and curvature normalisations are chosen.
+The propagator and vertex list follows from expanding the density around the quadratic terms. There is a gluon propagator, a photon propagator, and a Dirac propagator for each of the nine species. The vertices are the quark–gluon vertex with $g_sT_{a}$, the quark–photon vertex with $eQ_f$, the lepton–photon vertex with $eQ_2\pi\alpha_u$, the three-gluon vertex with $g_s f_{abc}$, and the four-gluon vertex with $g_s^2$. There is no three-photon or four-photon vertex, no photon–gluon–gluon vertex, and no lepton–gluon vertex. Ghosts couple to the gluon through the non-abelian gauge-fixing operator, but not to the photon. Every vertex factor is fixed by gauge invariance once the generator and curvature normalisations are chosen.
 
-Loop integrals inherit this factorisation. A closed quark loop attached to gluons carries a colour trace such as $\mathrm{Tr}(T^aT^b)=\tfrac12\delta^{ab}$ and a charge factor from its photon attachments; a closed lepton loop carries no colour trace. The gluon self-energy receives gluon, ghost, and quark contributions, while the photon self-energy receives quark and charged-lepton contributions. The mixed two-point function vanishes at every loop order because $\mathrm{Tr}(T^a)=0$; the first mixed amplitudes have external legs such as $gg\gamma$ and are finite at one loop because no dimension-four local counterterm with three gauge fields exists. The counterterm list is correspondingly small: two gauge couplings, nine fermion masses, field and mass renormalisations, and the theta angle.
+Loop integrals inherit this factorisation. A closed quark loop attached to gluons carries a colour trace such as $\mathrm{Tr}(T_{a}T_{b})=\tfrac12\delta_{ab}$ and a charge factor from its photon attachments; a closed lepton loop carries no colour trace. The gluon self-energy receives gluon, ghost, and quark contributions, while the photon self-energy receives quark and charged-lepton contributions. The mixed two-point function vanishes at every loop order because $\mathrm{Tr}(T_{a})=0$; the first mixed amplitudes have external legs such as $gg\gamma$ and are finite at one loop because no dimension-four local counterterm with three gauge fields exists. The counterterm list is correspondingly small: two gauge couplings, nine fermion masses, field and mass renormalisations, and the theta angle.
 
 The renormalisation program is most transparent in a mass-independent subtraction scheme. Divergences are local polynomials in external momenta and masses, so they are absorbed into the twelve parameters and the field normalisations. The Ward identity for the abelian current keeps the electric charge unrenormalised in the on-shell sense, while the non-abelian Slavnov–Taylor identity relates the gluon and ghost self-energies and the quark–gluon vertex. At one loop the beta coefficients are $b_0=7$ with all six quark flavours active and $b_{\mathrm{em}}=32/3$ with all nine charged species active; at thresholds the active content changes and the coefficients step. The signs are opposite in physics: asymptotic freedom in the colour sector, screening in the electromagnetic sector. No scalar, weak-boson, or neutrino loop contributes because those fields are not present.
 
@@ -111,7 +111,7 @@ The loop expansion is organised by the number of closed loops and by the power o
 
 Renormalisability follows from power counting and gauge invariance. The propagators fall as $1/p^2$ (or $1/p$ for fermions), the vertices are dimension four or less, and the gauge-fixing terms are quadratic; the superficial degree of divergence is bounded as in Yang–Mills and QED. The only allowed counterterms are the twelve parameters, the field normalisations, and the gauge-fixing/ghost terms. The theta term is not renormalised multiplicatively in perturbation theory because it is a total derivative; it can be shifted by a chiral rotation only when the corresponding anomaly is included. The article's quantum checks verify this finite list and do not introduce a new counterterm for the mixed sector.
 
-A lattice regulator preserves gauge invariance and the compact topology of the colour group, at the cost of breaking Lorentz invariance explicitly; a dimensional regulator preserves Lorentz invariance and the Ward identities for the abelian sector, and the non-abelian Slavnov–Taylor identities require a consistent treatment of the Levi-Civita tensor and the gamma-five sector, though the vector current and the beta functions do not depend on that choice. In either scheme the divergences are local polynomials in momenta and masses. Subtractions are performed order by order in the loop expansion and in the couplings; minimal subtraction absorbs only the pole terms, while on-shell subtraction fixes the electric charge and the lepton masses at the physical point. The Ward identity $k_\mu\Gamma^\mu=0$ for the photon–fermion vertex guarantees that the electric charge is not renormalised in the on-shell scheme and that the photon self-energy's longitudinal part cancels. The Slavnov–Taylor identities relate the gluon self-energy, the ghost self-energy, the three-gluon vertex, and the quark–gluon vertex; they imply that $Z_g$ is fixed by the ghost–gluon vertex and that the colour coupling inherits the same renormalisation in every vertex. Mixed amplitudes with both gauge fields obey the product of the two identities. The regulator must therefore preserve enough symmetry to keep the algebraic identities, or the identities must be restored by finite counterterms before physical predictions are extracted.
+A lattice regulator preserves gauge invariance and the compact topology of the colour group, at the cost of breaking Lorentz invariance explicitly; a dimensional regulator preserves Lorentz invariance and the Ward identities for the abelian sector, and the non-abelian Slavnov–Taylor identities require a consistent treatment of the Levi-Civita tensor and the gamma-five sector, though the vector current and the beta functions do not depend on that choice. In either scheme the divergences are local polynomials in momenta and masses. Subtractions are performed order by order in the loop expansion and in the couplings; minimal subtraction absorbs only the pole terms, while on-shell subtraction fixes the electric charge and the lepton masses at the physical point. The Ward identity $k_\mu\Gamma_{\mu}=0$ for the photon–fermion vertex guarantees that the electric charge is not renormalised in the on-shell scheme and that the photon self-energy's longitudinal part cancels. The Slavnov–Taylor identities relate the gluon self-energy, the ghost self-energy, the three-gluon vertex, and the quark–gluon vertex; they imply that $Z_g$ is fixed by the ghost–gluon vertex and that the colour coupling inherits the same renormalisation in every vertex. Mixed amplitudes with both gauge fields obey the product of the two identities. The regulator must therefore preserve enough symmetry to keep the algebraic identities, or the identities must be restored by finite counterterms before physical predictions are extracted.
 
 ### Consistency Audit
 

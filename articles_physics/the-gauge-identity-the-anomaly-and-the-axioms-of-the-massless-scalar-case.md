@@ -46,7 +46,7 @@ sA_{\mu}=D_{\mu}c,
 \qquad
 sc=\tfrac{i}{2}g_{4}\{c,c\},
 \qquad
-s\bar c=\frac{1}{\zeta}\partial^{\mu}A_{\mu},
+s\bar c=\frac{1}{\zeta}\partial_{\mu}A_{\mu},
 \qquad
 s\Xi=i[c,\Xi]
 $$
@@ -80,8 +80,8 @@ change of propagator and not of the integration domain.
 **The statement.** The triangle anomaly cancels because the fermion content is one quartet and its conjugate:
 
 $$
-\sum_{\text{Weyl}}A(R)=\operatorname{tr}\bigl(T^{a}\{T^{b},T^{c}\}\bigr)\Big|_{\mathbf4}
--\operatorname{tr}\bigl(T^{a}\{T^{b},T^{c}\}\bigr)\Big|_{\bar{\mathbf4}}=0 .
+\sum_{\text{Weyl}}A(R)=\operatorname{tr}\bigl(T_{a}\{T_{b},T_{c}\}\bigr)\Big|_{\mathbf4}
+-\operatorname{tr}\bigl(T_{a}\{T_{b},T_{c}\}\bigr)\Big|_{\bar{\mathbf4}}=0 .
 $$
 
 This is the parent's cancellation inherited character for character: the fermion content did not move, and a scalar
@@ -105,7 +105,7 @@ decides whether the vacuum stays traceless, is not such a change: it is a scalar
 **The classical trace, computed once.** For a four-dimensional theory with a potential, on a constant background,
 
 $$
-T^{\mu}_{\ \mu}=4V-\sum_{\imath}\xi_{i}\frac{\partial V}{\partial\xi_{i}}.
+T_{\mu,\mu}=4V-\sum_{\imath}\xi_{i}\frac{\partial V}{\partial\xi_{i}}.
 $$
 
 For a potential homogeneous of degree four in the fields, Euler's theorem gives
@@ -115,7 +115,7 @@ every
 monomial of degree four, so
 
 $$
-T^{\mu}_{\ \mu}\Big|_{\text{classical}}=0
+T_{\mu,\mu}\Big|_{\text{classical}}=0
 \quad\text{for every }\Xi,
 $$
 
@@ -128,7 +128,7 @@ property of a surface.
 
 **What this buys.** The three statements that follow are exact, not approximate:
 
-- **No classical dilatation current's divergence.** The current $j^{\mu}_{D}=T^{\mu\nu}x_{\nu}$ is conserved
+- **No classical dilatation current's divergence.** The current $j_{\mu,D}=T_{\mu\nu}x_{\nu}$ is conserved
   classically, and its charge generates dilatations on the classical solution space.
 - **The amplitude is a modulus.** A classical solution's amplitude can be changed by a dilatation without changing
   the energy, which is the field-theoretic form of the flat direction.
@@ -139,7 +139,7 @@ property of a surface.
 **The anomaly.** At one loop the trace is nonzero:
 
 $$
-T^{\mu}_{\ \mu}=\frac{\beta(g_{4})}{2g_{4}}\operatorname{tr}F_{\mu\nu}F^{\mu\nu}
+T_{\mu,\mu}=\frac{\beta(g_{4})}{2g_{4}}\operatorname{tr}F_{\mu\nu}F_{\mu\nu}
 +\sum_{\imath=1}^{4}\beta_{\lambda_{i}}\,\mathcal O_{\lambda_{i}}
 +\gamma_{\Xi}\,\operatorname{tr}\bigl(\Xi D^{2}\Xi\bigr)+\dots
 $$
@@ -241,7 +241,7 @@ dilaton whose mass is the anomaly's.
 
 | symbol | meaning |
 | --- | --- |
-| $T^{\mu}_{\ \mu}$ | the stress tensor's trace |
+| $T_{\mu,\mu}$ | the stress tensor's trace |
 | $\beta_{g}$, $\beta_{\lambda_{i}}$, $\gamma_{\Xi}$ | the beta functions and the scalar's anomalous dimension |
 | $\xi$, $\mathsf U_{\mathrm{dir}}$ | the dilaton and the fifteen shape coordinates |
 

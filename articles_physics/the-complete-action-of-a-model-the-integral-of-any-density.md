@@ -37,7 +37,7 @@ $$
 
 and each of the four is a length, a count of Planck lengths. The temporal coordinate is the length $r'_{t}=t'$, the same number as the time, so the measure carries $L^{4}$ and the seconds are already inside it: $S=\int d^{4}r_{\Phi}\,\mathcal L$. The subscript $\Phi$ is the material sector's, because the measure multiplies the coordinates of $\tilde R_\Phi$ and nothing else.
 
-**The point.** The fields are read at the point $r$ — the four material coordinates that the measure integrates — so a density is $\mathcal L(r)$ and the integrand is a function of one point. The corpus writes no $x$ for this point: $x$ names one space coordinate, the fourth slot is $r'_{t}$, and it is never written $x^{0}$.
+**The point.** The fields are read at the point $r$ — the four material coordinates that the measure integrates — so a density is $\mathcal L(r)$ and the integrand is a function of one point. The corpus writes no $x$ for this point: $x$ names one space coordinate, the fourth slot is $r'_{t}$, and it is never written $x_{0}$.
 
 **The four index letters.** $\imath$ and $\jmath$ run over the four directions of the frame, as they do everywhere in the corpus. A derivative carries no subscript on its $\partial$: every partial derivative is a fraction that names its variable, $\frac{\partial\mathcal L}{\partial r_{\imath}}$ or $\frac{\partial}{\partial r_{\imath}}\bigl(\frac{\partial\mathcal L}{\partial(\partial\tilde\Xi/\partial r_{\imath})}\bigr)$, with the index standing on the coordinate and never on the operator. Where a sum over $\imath$ needs one letter for all four denominators, the temporal one is written $r_{t}$ for the length $r'_{t}$, because the index names the direction and renames no coordinate.
 
@@ -329,7 +329,7 @@ $$
 |---|---|
 | $\mathcal L$ | the Lagrangian density: one real scalar on the material frame, of dimension $ML^{-1}T^{-2}$, an energy per volume |
 | $S$, $S[\tilde\Xi]$ | the action: the integral of $\mathcal L$ over $\Omega$, of dimension $ML^{2}T^{-1}$; a functional of the configuration |
-| $r_{\Phi}=(r'_{t},r_{x},r_{y},r_{z})$ | the material four-position, four lengths; $r'_{t}=t'$ is the fourth, and the corpus writes no $x$ and no $x^{0}$ for it |
+| $r_{\Phi}=(r'_{t},r_{x},r_{y},r_{z})$ | the material four-position, four lengths; $r'_{t}=t'$ is the fourth, and the corpus writes no $x$ and no $x_{0}$ for it |
 | $\Omega$, $\partial\Omega$ | the region integrated over and its boundary; $n_{\imath}$ the outward normal, $d^{3}\sigma_{\imath}$ the surface element |
 | $d^{4}r_{\Phi}$ | the measure, of dimension $L^{4}$, written $dr'_{t}\,dr_{x}\,dr_{y}\,dr_{z}$ |
 | $h$ and its reduced form | the action quantum, $1$, and the reduced action quantum, $\frac{1}{2\pi}$; $2\pi S$ is a pure number |

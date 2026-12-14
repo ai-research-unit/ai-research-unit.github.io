@@ -179,7 +179,7 @@ definition of the variational problem and not an extra physical assumption: a fu
 no stationary points to speak of.
 
 **The total derivatives.** The $\theta$ term is a surface term at every order — it is the integral of a divergence,
-$F\tilde F=\partial_{\imath} K^{\imath}$, and its variation vanishes identically. That is why it does not enter the
+$F\tilde F=\partial_{\imath} K_{\imath}$, and its variation vanishes identically. That is why it does not enter the
 equation of motion and why its coefficient is unobservable in perturbation theory.
 
 **The boundary's physical reading.** The boundary term is the energy flow through the surface, and the condition that

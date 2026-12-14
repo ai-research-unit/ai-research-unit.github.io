@@ -67,7 +67,7 @@ contributes equally to both. The axial current has no such cancellation. This as
 axial case is the whole content of the statement that QCD is a consistent gauge theory while its axial symmetry is
 broken.
 
-**The trace anomaly.** $\Theta^{\imath}_{\imath}=(\beta_{g_s}/2g_s)\sum GG+\sum_fm_f(1+\gamma_{m_f})\bar q_fq_f$, the
+**The trace anomaly.** $\Theta_{\imath,\imath}=(\beta_{g_s}/2g_s)\sum GG+\sum_fm_f(1+\gamma_{m_f})\bar q_fq_f$, the
 quantum trace of the energy-momentum tensor. The same beta coefficient appears here as in the running, and it is what
 makes the proton's mass a strong-interaction number rather than a sum of quark masses.
 
@@ -105,16 +105,16 @@ rather than a measure. Both are honest boundaries, and neither is a defect of th
 
 ## The Ward Identity and Its Non-Abelian Replacement
 
-**The abelian identity.** In QED the Ward identity $k^{\imath}\Gamma_{\imath}(p,p-k)=S^{-1}(p)-S^{-1}(p-k)$ follows from
+**The abelian identity.** In QED the Ward identity $k_{\imath}\Gamma_{\imath}(p,p-k)=S^{-1}(p)-S^{-1}(p-k)$ follows from
 the gauge invariance of the effective action, and its consequence is the transversality of the vacuum polarisation and
 the equality $Z_1=Z_2$.
 
 **The non-abelian replacement.** In QCD the identity acquires a ghost term:
-$k^{\imath}\Gamma_{a,\imath}(p,p-k)=g_sT_a\bigl[S^{-1}(p)-S^{-1}(p-k)\bigr]+\text{ghost}$, because the gauge
+$k_{\imath}\Gamma_{a,\imath}(p,p-k)=g_sT_a\bigl[S^{-1}(p)-S^{-1}(p-k)\bigr]+\text{ghost}$, because the gauge
 transformation's parameter is a field. The extra term is not a correction; it is what restores the identity's
 consequence.
 
-**The identity for the three-gluon vertex.** $k^{\imath}\Gamma^{3g}_{\imath\jmath\rho}=g_sf_{abc}\bigl[\Pi_{\jmath\rho}(k_2)-\Pi_{\jmath\rho}(k_3)\bigr]$, with $\Pi$ the transverse part of the inverse
+**The identity for the three-gluon vertex.** $k_{\imath}\Gamma^{3g}_{\imath\jmath\rho}=g_sf_{abc}\bigl[\Pi_{\jmath\rho}(k_2)-\Pi_{\jmath\rho}(k_3)\bigr]$, with $\Pi$ the transverse part of the inverse
 propagator. The longitudinal part of the vertex is fixed by the propagator's transverse projection.
 
 **Why the ghost is the price.** The non-abelian gauge transformation is $G\mapsto\Omega G\Omega^{-1}+\Omega\partial \Omega^{-1}$,

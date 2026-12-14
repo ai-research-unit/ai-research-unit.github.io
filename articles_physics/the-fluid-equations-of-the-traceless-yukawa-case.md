@@ -101,12 +101,12 @@ $$
 and its trace is
 
 $$
-T^{\xi\mu}_{\ \ \mu}=-\,\bar\xi\,\mathbb M\,\xi ,
+T^{\xi}_{\mu,\mu}=-\,\bar\xi\,\mathbb M\,\xi ,
 $$
 
 up to the kinetic term's vanishing on shell. So the fermion's stress trace is the mass bilinear, and the case's mass bilinear is traceless in flavour but not zero.
 
-**What tracelessness does to the stress's trace.** Nothing directly: $T^{\xi\mu}_{\ \ \mu}$ is a spacetime trace of a flavour-traceless matrix, and the two traces are different. A reader who confuses them will expect the fermion's stress to be traceless on $D$, and it is not: $\operatorname{tr}_{\mathrm{flavour}}\mathbb M=0$ while $\bar\xi\mathbb M\xi$ is a number that need not vanish.
+**What tracelessness does to the stress's trace.** Nothing directly: $T^{\xi}_{\mu,\mu}$ is a spacetime trace of a flavour-traceless matrix, and the two traces are different. A reader who confuses them will expect the fermion's stress to be traceless on $D$, and it is not: $\operatorname{tr}_{\mathrm{flavour}}\mathbb M=0$ while $\bar\xi\mathbb M\xi$ is a number that need not vanish.
 
 **What does vanish.** The *trace-direction* contribution to the stress: since $\mathbb M$ does not depend on $t$, no $t$-derivative appears in $T^{\xi}_{\mu\nu}$, and the trace direction exerts no fermionic stress. That is the fluid's version of the force article's statement.
 

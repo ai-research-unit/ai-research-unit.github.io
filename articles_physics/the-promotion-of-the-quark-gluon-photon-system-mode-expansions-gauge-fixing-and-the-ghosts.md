@@ -18,16 +18,16 @@ The classical density is invariant under $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{\
 **Covariant gauges.** Add
 $$
 \mathcal L_{\mathrm{gf}}
-=-\frac1{2\xi}\sum_{a,\mu}\big(\partial^\mu G^a_\mu\big)^2
--\frac1{2\zeta}\sum_\mu\big(\partial^\mu A_\mu\big)^2.
+=-\frac1{2\xi}\sum_{a,\mu}\big(\partial_{\mu} G_{a,\mu}\big)^2
+-\frac1{2\zeta}\sum_\mu\big(\partial_{\mu} A_\mu\big)^2.
 $$
 The gluon propagator becomes
 $$
-\frac{-i}{k^2+i0}\left(g_{\mu\nu}-(1-\xi)\frac{k_\mu k_\nu}{k^2}\right)\delta^{ab},
+\frac{-i}{k^2+i0}\left(g_{\mu\nu}-(1-\xi)\frac{k_\mu k_\nu}{k^2}\right)\delta_{ab},
 $$
-and the photon propagator has the same form with $\delta^{ab}$ removed and $\zeta$ in place of $\xi$. The parameters $\xi,\zeta$ are gauge parameters, not physical inputs; physical amplitudes are independent of them.
+and the photon propagator has the same form with $\delta_{ab}$ removed and $\zeta$ in place of $\xi$. The parameters $\xi,\zeta$ are gauge parameters, not physical inputs; physical amplitudes are independent of them.
 
-**Coulomb gauge.** Choose $\nabla\cdot\mathbf G^a=0$ and $\nabla\cdot\mathbf A=0$. The colour ghost remains and the non-abelian Gauss law is solved with the instantaneous Coulomb term; the photon ghost decouples. This gauge makes the physical polarisations explicit.
+**Coulomb gauge.** Choose $\nabla\cdot\mathbf G_{a}=0$ and $\nabla\cdot\mathbf A=0$. The colour ghost remains and the non-abelian Gauss law is solved with the instantaneous Coulomb term; the photon ghost decouples. This gauge makes the physical polarisations explicit.
 
 **Other gauges.** Axial and light-cone gauges are used for specific amplitudes; the ghost structure depends on the gauge but the physical count does not.
 
@@ -36,13 +36,13 @@ and the photon propagator has the same form with $\delta^{ab}$ removed and $\zet
 For the colour factor, the Faddeev–Popov determinant is ghost-valued:
 $$
 \mathcal L_{\mathrm{gh}}
-=\sum_{a,b,\mu}\bar c^a\left(-\partial^2\delta^{ab}-g_s f^{abc}\partial_\mu G^{c\mu}\right)c^b,
+=\sum_{a,b,\mu}\bar c_{a}\left(-\partial^2\delta_{ab}-g_s f_{abc}\partial_\mu G_{c,\mu}\right)c_{b},
 $$
-with the sign of the structure-constant term fixed by the convention for the covariant derivative; equivalently $\mathcal L_{\mathrm{gh}}=\sum_a\bar c^a(-\partial^\mu D_\mu^{ab})c^b$ with $D_\mu^{ab}=\partial_\mu\delta^{ab}+g_s f^{acb}G^c_\mu$. The fields $c^a,\bar c^a$ are Grassmann-valued, carry one adjoint colour index each, and are unphysical. Their role is to cancel the two unphysical polarisations of the gluon.
+with the sign of the structure-constant term fixed by the convention for the covariant derivative; equivalently $\mathcal L_{\mathrm{gh}}=\sum_a\bar c_{a}(-\partial_{\mu} D_{\mu,ab})c_{b}$ with $D_{\mu,ab}=\partial_\mu\delta_{ab}+g_s f_{acb}G_{c,\mu}$. The fields $c_{a},\bar c_{a}$ are Grassmann-valued, carry one adjoint colour index each, and are unphysical. Their role is to cancel the two unphysical polarisations of the gluon.
 
-**Why no photon ghost.** The $\mathrm{U}(1)$ factor is abelian: $f^{abc}=0$, so the ghost Lagrangian has no gauge-field coupling and the ghost decouples as a free complex scalar determinant. It cancels a constant (the gauge-fixing determinant), and the photon has its two physical polarisations directly. There is no ghost–photon vertex and no two-photon–ghost vertex.
+**Why no photon ghost.** The $\mathrm{U}(1)$ factor is abelian: $f_{abc}=0$, so the ghost Lagrangian has no gauge-field coupling and the ghost decouples as a free complex scalar determinant. It cancels a constant (the gauge-fixing determinant), and the photon has its two physical polarisations directly. There is no ghost–photon vertex and no two-photon–ghost vertex.
 
-**Ghost–gluon vertex.** The term $-g_s f^{abc}(\partial_\mu\bar c^a)G^{c\mu}c^b$ gives one ghost–ghost–gluon vertex, proportional to $g_s f^{abc}$ with one momentum. It is required for gauge invariance of loops with gluons and is treated in the Feynman-rules article.
+**Ghost–gluon vertex.** The term $-g_s f_{abc}(\partial_\mu\bar c_{a})G_{c,\mu}c_{b}$ gives one ghost–ghost–gluon vertex, proportional to $g_s f_{abc}$ with one momentum. It is required for gauge invariance of loops with gluons and is treated in the Feynman-rules article.
 
 **Other ghosts.** There are no weak, scalar, or Faddeev–Popov ghosts in this category because those factors are absent. There is no scalar field to give the photon a Proca ghost.
 
@@ -50,7 +50,7 @@ with the sign of the structure-constant term fixed by the convention for the cov
 
 **Gluon.** In a box of volume $V$, with colour index $a$ and physical polarisation $\lambda=1,2$,
 $$
-G^a_\mu(x)=\sum_{\mathbf k,\lambda}\frac{1}{\sqrt{2\omega_kV}}\left(\epsilon^\lambda_\mu(\mathbf k)a^a_{\mathbf k,\lambda}e^{-ik\cdot x}+\epsilon^{*\lambda}_\mu(\mathbf k)a^{a\dagger}_{\mathbf k,\lambda}e^{ik\cdot x}\right),
+G_{a,\mu}(x)=\sum_{\mathbf k,\lambda}\frac{1}{\sqrt{2\omega_kV}}\left(\epsilon_{\lambda,\mu}(\mathbf k)a_{\mathbf k,a,\lambda}e^{-ik\cdot x}+\epsilon_{\lambda,\mu}^{*}(\mathbf k)a_{\mathbf k,a,\lambda}^{\dagger}e^{ik\cdot x}\right),
 \qquad \omega_k=|\mathbf k|.
 $$
 Eight colours times two polarisations give sixteen creation/annihilation pairs. The polarisation vectors are transverse in the chosen gauge.
@@ -72,14 +72,14 @@ The antiparticle modes are the negative-frequency part of the same Dirac field. 
 
 | Field | Components off shell | Ghost? | Physical states per momentum |
 |---|---:|---|---:|
-| gluoned $G^a_\mu$ | $8\times4=32$ | yes (cancels 16) | 16 |
+| gluoned $G_{a,\mu}$ | $8\times4=32$ | yes (cancels 16) | 16 |
 | photon $A_\mu$ | $4$ | no (decouples) | 2 |
 | quarks | $6\times3\times4=72$ | no | 72 |
 | charged leptons | $3\times4=12$ | no | 12 |
 | **Total bosonic** | | | **18** |
 | **Total fermionic** | | | **84** |
 
-**Gauss law and constraints.** The temporal components $G^a_0$ and $A_0$ are non-dynamical; they enforce the colour and electric Gauss-law constraints on physical states. In Coulomb gauge the longitudinal gluon and photon modes are eliminated and the constraints become explicit; in covariant gauge they are handled by the BRST cohomology with the ghost fields. In either case the physical count is the table above.
+**Gauss law and constraints.** The temporal components $G_{a,0}$ and $A_0$ are non-dynamical; they enforce the colour and electric Gauss-law constraints on physical states. In Coulomb gauge the longitudinal gluon and photon modes are eliminated and the constraints become explicit; in covariant gauge they are handled by the BRST cohomology with the ghost fields. In either case the physical count is the table above.
 
 **Ghost counting.** Each complex adjoint ghost field has $8$ components counted twice (ghost and antighost), giving $16$ unphysical Grassmann degrees; these cancel the $16$ unwanted gluon polarisations (two per colour), leaving the $16$ transverse gluons. The photon has no such cancellation because it has only two transverse polarisations to begin with.
 
@@ -115,9 +115,9 @@ The promotion turns the classical density into a quantum path integral. It adds 
 
 The quantum construction starts from the generating functional with sources for the gauge fields and the fermion bilinears. The quadratic gauge kernel is not invertible along gauge orbits, so a gauge-fixing term and a Faddeev–Popov determinant are introduced. For the gluon the ghost is an adjoint scalar with a colour-dependent operator; for the photon the ghost decouples in the abelian gauge-fixing sector, or the photon propagator is written with a gauge parameter and the Ward identity removes the parameter from physical amplitudes. The quark loop couples to both gauge fields, so its colour trace and electric charge factor multiply in every closed fermion loop. The lepton loop couples only to the photon and carries no colour factor.
 
-The propagator and vertex list follows from expanding the density around the quadratic terms. There is a gluon propagator, a photon propagator, and a Dirac propagator for each of the nine species. The vertices are the quark–gluon vertex with $g_sT^a$, the quark–photon vertex with $eQ_f$, the lepton–photon vertex with $eQ_\alpha$, the three-gluon vertex with $g_s f^{abc}$, and the four-gluon vertex with $g_s^2$. There is no three-photon or four-photon vertex, no photon–gluon–gluon vertex, and no lepton–gluon vertex. Ghosts couple to the gluon through the non-abelian gauge-fixing operator, but not to the photon. Every vertex factor is fixed by gauge invariance once the generator and curvature normalisations are chosen.
+The propagator and vertex list follows from expanding the density around the quadratic terms. There is a gluon propagator, a photon propagator, and a Dirac propagator for each of the nine species. The vertices are the quark–gluon vertex with $g_sT_{a}$, the quark–photon vertex with $eQ_f$, the lepton–photon vertex with $eQ_\alpha$, the three-gluon vertex with $g_s f_{abc}$, and the four-gluon vertex with $g_s^2$. There is no three-photon or four-photon vertex, no photon–gluon–gluon vertex, and no lepton–gluon vertex. Ghosts couple to the gluon through the non-abelian gauge-fixing operator, but not to the photon. Every vertex factor is fixed by gauge invariance once the generator and curvature normalisations are chosen.
 
-Loop integrals inherit this factorisation. A closed quark loop attached to gluons carries a colour trace such as $\mathrm{Tr}(T^aT^b)=\tfrac12\delta^{ab}$ and a charge factor from its photon attachments; a closed lepton loop carries no colour trace. The gluon self-energy receives gluon, ghost, and quark contributions, while the photon self-energy receives quark and charged-lepton contributions. The mixed two-point function vanishes at every loop order because $\mathrm{Tr}(T^a)=0$; the first mixed amplitudes have external legs such as $gg\gamma$ and are finite at one loop because no dimension-four local counterterm with three gauge fields exists. The counterterm list is correspondingly small: two gauge couplings, nine fermion masses, field and mass renormalisations, and the theta angle.
+Loop integrals inherit this factorisation. A closed quark loop attached to gluons carries a colour trace such as $\mathrm{Tr}(T_{a}T_{b})=\tfrac12\delta_{ab}$ and a charge factor from its photon attachments; a closed lepton loop carries no colour trace. The gluon self-energy receives gluon, ghost, and quark contributions, while the photon self-energy receives quark and charged-lepton contributions. The mixed two-point function vanishes at every loop order because $\mathrm{Tr}(T_{a})=0$; the first mixed amplitudes have external legs such as $gg\gamma$ and are finite at one loop because no dimension-four local counterterm with three gauge fields exists. The counterterm list is correspondingly small: two gauge couplings, nine fermion masses, field and mass renormalisations, and the theta angle.
 
 The renormalisation program is most transparent in a mass-independent subtraction scheme. Divergences are local polynomials in external momenta and masses, so they are absorbed into the twelve parameters and the field normalisations. The Ward identity for the abelian current keeps the electric charge unrenormalised in the on-shell sense, while the non-abelian Slavnov–Taylor identity relates the gluon and ghost self-energies and the quark–gluon vertex. At one loop the beta coefficients are $b_0=7$ with all six quark flavours active and $b_{\mathrm{em}}=32/3$ with all nine charged species active; at thresholds the active content changes and the coefficients step. The signs are opposite in physics: asymptotic freedom in the colour sector, screening in the electromagnetic sector. No scalar, weak-boson, or neutrino loop contributes because those fields are not present.
 
@@ -125,7 +125,7 @@ The loop expansion is organised by the number of closed loops and by the power o
 
 Renormalisability follows from power counting and gauge invariance. The propagators fall as $1/p^2$ (or $1/p$ for fermions), the vertices are dimension four or less, and the gauge-fixing terms are quadratic; the superficial degree of divergence is bounded as in Yang–Mills and QED. The only allowed counterterms are the twelve parameters, the field normalisations, and the gauge-fixing/ghost terms. The theta term is not renormalised multiplicatively in perturbation theory because it is a total derivative; it can be shifted by a chiral rotation only when the corresponding anomaly is included. The article's quantum checks verify this finite list and do not introduce a new counterterm for the mixed sector.
 
-The naive gauge-field measure is redundant along gauge orbits, so the path integral is written with a gauge-fixing condition $\partial_\mu G^{a\mu}-\omega^a=0$ and $\partial_\mu A^\mu-\omega=0$, averaged over Gaussian $\omega$ with parameters $\zeta$ and $\xi$. The Faddeev–Popov determinant for the colour factor is represented by an adjoint Grassmann scalar $c^a,\bar c^a$ with ghost action $\bar c^a(-\partial^2\delta^{ab}-g_s f^{abc}\partial^\mu G^{c}_\mu)c^b$; the abelian determinant is field-independent and can be absorbed into the normalisation, so no photon ghost couples. The quadratic kernels are then invertible and give the gluon propagator with gauge parameter $\zeta$, the photon propagator with $\xi$, and the Dirac propagators. The mode expansion writes each massless vector in terms of two transverse polarisations plus longitudinal and timelike modes that cancel against ghosts or are removed by the residual gauge condition; the physical Hilbert space has positive norm. The ghost couples to the gluon through the gauge-fixing operator with a momentum-dependent vertex, not through a local three-field vertex of the classical density. The mode expansion is the bridge to the Feynman rules: it identifies the external states, the propagators, and the ghost vertices, while leaving the physical S-matrix independent of $\zeta$ and $\xi$.
+The naive gauge-field measure is redundant along gauge orbits, so the path integral is written with a gauge-fixing condition $\partial_\mu G_{a,\mu}-\omega_{a}=0$ and $\partial_\mu A_{\mu}-\omega=0$, averaged over Gaussian $\omega$ with parameters $\zeta$ and $\xi$. The Faddeev–Popov determinant for the colour factor is represented by an adjoint Grassmann scalar $c_{a},\bar c_{a}$ with ghost action $\bar c_{a}(-\partial^2\delta_{ab}-g_s f_{abc}\partial_{\mu} G_{c,\mu})c_{b}$; the abelian determinant is field-independent and can be absorbed into the normalisation, so no photon ghost couples. The quadratic kernels are then invertible and give the gluon propagator with gauge parameter $\zeta$, the photon propagator with $\xi$, and the Dirac propagators. The mode expansion writes each massless vector in terms of two transverse polarisations plus longitudinal and timelike modes that cancel against ghosts or are removed by the residual gauge condition; the physical Hilbert space has positive norm. The ghost couples to the gluon through the gauge-fixing operator with a momentum-dependent vertex, not through a local three-field vertex of the classical density. The mode expansion is the bridge to the Feynman rules: it identifies the external states, the propagators, and the ghost vertices, while leaving the physical S-matrix independent of $\zeta$ and $\xi$.
 
 ### Consistency Audit
 

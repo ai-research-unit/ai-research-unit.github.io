@@ -10,7 +10,7 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 $$
 \boxed{\;W_{\mathrm{free}}=e^{ip\cdot x}\in\mathrm{U}(1)
 \qquad\text{against}\qquad
-W_{\mathrm{QCD}}=\mathcal P\exp\left(ig_s\oint A_\mu\mathrm dx^{\mu}\right)\in\mathrm{SU}(3).\;}
+W_{\mathrm{QCD}}=\mathcal P\exp\left(ig_s\oint A_\mu\mathrm dx_{\mu}\right)\in\mathrm{SU}(3).\;}
 $$
 
 ## The Load-Bearing Ideas

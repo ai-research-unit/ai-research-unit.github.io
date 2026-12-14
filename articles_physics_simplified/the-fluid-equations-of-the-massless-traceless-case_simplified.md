@@ -30,7 +30,7 @@ fifteen of them, unchanged. Continuity is an identity, because the four phases a
 ### 3. The densities lose their linear term
 
 $$
-\partial_{\imath}\partial^{\imath}\rho_{k}+\frac{\partial V}{\partial\rho_{k}}=0,
+\partial_{\imath}\partial_{\imath}\rho_{k}+\frac{\partial V}{\partial\rho_{k}}=0,
 \qquad
 \frac{\partial V}{\partial\rho_{k}}\ \text{is a quartic polynomial at }\mu_{\Xi}=0 .
 $$

@@ -9,7 +9,7 @@
 
 ### 1. Colour generators and Casimirs
 $$
-[T^a,T^b]=if^{abc}T^c,\qquad \operatorname{tr}(T^aT^b)=\frac12\delta^{ab},
+[T_{a},T_{b}]=if_{abc}T_{c},\qquad \operatorname{tr}(T_{a}T_{b})=\frac12\delta_{ab},
 $$
 $$
 C_F=\frac{N^2-1}{2N}=\frac43,\qquad C_A=N=3.
@@ -61,7 +61,7 @@ The full article derives the colour channel potentials from the Casimir formula,
 
 ### 7. Key checks and limits
 
-**Derivation snapshot.** The colour factor for a pair in representation $R$ is obtained from the quadratic Casimir: for $\mathrm{SU}(3)$, $T^aT^a=C_F=\tfrac43$ in the fundamental, $C_A=3$ in the adjoint, and the pair potential is proportional to $\tfrac12(C_R-C_1-C_2)$ for channel $R$. For $q\bar q$, $\mathbf3\otimes\bar{\mathbf3}=\mathbf1\oplus\mathbf8$, giving $V_{\mathbf1}=-C_F\alpha_s/r=-\tfrac43\alpha_s/r$ and $V_{\mathbf8}=+\tfrac{1}{2N_c}\alpha_s/r=+\tfrac16\alpha_s/r$.
+**Derivation snapshot.** The colour factor for a pair in representation $R$ is obtained from the quadratic Casimir: for $\mathrm{SU}(3)$, $T_{a}T_{a}=C_F=\tfrac43$ in the fundamental, $C_A=3$ in the adjoint, and the pair potential is proportional to $\tfrac12(C_R-C_1-C_2)$ for channel $R$. For $q\bar q$, $\mathbf3\otimes\bar{\mathbf3}=\mathbf1\oplus\mathbf8$, giving $V_{\mathbf1}=-C_F\alpha_s/r=-\tfrac43\alpha_s/r$ and $V_{\mathbf8}=+\tfrac{1}{2N_c}\alpha_s/r=+\tfrac16\alpha_s/r$.
 
 **Counting check.** The colour potentials at $N_c=3$ are $-\tfrac43\alpha_s/r$ (singlet $q\bar q$), $+\tfrac16\alpha_s/r$ (octet $q\bar q$), $-\tfrac23\alpha_s/r$ ($\bar3$ $qq$), and $+\tfrac13\alpha_s/r$ ($\mathbf6$ $qq$). The electromagnetic potential is $Q_1Q_2\alpha_u/r$.
 

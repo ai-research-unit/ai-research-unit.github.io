@@ -7,9 +7,9 @@
 
 **Load-bearing ideas.**
 
-1. **Charged vector.** $W^\pm=(W^1\mp iW^2)/\sqrt2$, $M_W=gv/2=2.62182\times10^{-18}$, charge $\pm1$.
-2. **Neutral vector.** $Z=\cos\theta_W W^3-\sin\theta_W B$, $M_Z=M_W/\cos\theta_W=2.99020\times10^{-18}$.
-3. **Photon.** $A=\sin\theta_W W^3+\cos\theta_W B$, $M_A=0$.
+1. **Charged vector.** $W^\pm=(W_{1}\mp iW_{2})/\sqrt2$, $M_W=gv/2=2.62182\times10^{-18}$, charge $\pm1$.
+2. **Neutral vector.** $Z=\cos\theta_W W_{3}-\sin\theta_W B$, $M_Z=M_W/\cos\theta_W=2.99020\times10^{-18}$.
+3. **Photon.** $A=\sin\theta_W W_{3}+\cos\theta_W B$, $M_A=0$.
 4. **Polarizations.** Three for each massive vector, two for the photon; the longitudinal modes are the eaten Goldstones.
 5. **Couplings and vertices.** Higgs couplings $2M_W^2/v$ and $2M_Z^2/v$; the six gauge self-vertices are fixed by the curvatures. No spin-half line appears.
 

@@ -26,7 +26,7 @@ Three names for densities are in use, carrying two distinct numbers:
 | density | value | what it is |
 |---|---|---|
 | marker density | $\rho_{\mathrm{num}}=\varrho^{2}$ | the scale squared; nothing conserves it on its own |
-| charge density | $\gamma\rho_{\mathrm{num}}$ | the temporal slot of the current, $J^{0}$; conserved by the transport equation |
+| charge density | $\gamma\rho_{\mathrm{num}}$ | the temporal slot of the current, $J_{0}$; conserved by the transport equation |
 | Hermitian norm | $\gamma\rho_{\mathrm{num}}$ | the form $\langle\tilde\Xi\rangle_{*}$; a scalar under the algebra's conjugations, equal to the charge density |
 
 The last two coincide as numbers on every element of the word ($\langle\tilde\Xi\rangle_{*}=\gamma\rho_{\mathrm{num}}$), so no computation distinguishes them; what differs is the object's type — a component of a four-vector against a form on the algebra. The choice that moves a number is the first: $\rho_{\mathrm{num}}$ against $\gamma\rho_{\mathrm{num}}$, the factor being the motion's time dilation. And it is forced by what one wants conserved, not by taste: for the scalar fluid the conserved density is $\gamma\rho_{\mathrm{num}}$ and not $\rho_{\mathrm{num}}$ — the transport equation is a continuity equation for the former and for nothing else, while the marker density obeys a different equation carrying the time dilation. So a fluid whose density is the marker density has no continuity equation; one whose density is the charge density has one. The same field supports two fluids that differ in what their density means — same velocities, same streamlines, different density that flows, and the difference is invisible in the word.

@@ -59,7 +59,7 @@ coefficient can be a fact about the world.
 
 ## The Trace Anomaly
 
-**The statement.** $\langle\Theta^{\imath}_{\imath}\rangle=(\beta_{g_s}/2g_s)\langle\sum GG\rangle+\sum_fm_f\langle\bar q_fq_f\rangle$.
+**The statement.** $\langle\Theta_{\imath,\imath}\rangle=(\beta_{g_s}/2g_s)\langle\sum GG\rangle+\sum_fm_f\langle\bar q_fq_f\rangle$.
 
 **What it means for the proton.** The second term is a few per cent of the mass; the first is the rest. So the proton's
 mass is, to a good approximation, the energy of its gluon field — a number produced by the same coefficient that
@@ -161,14 +161,14 @@ the category quotes it; the rest is higher order.
 $G\mapsto e^{\lambda}G$ and $q\mapsto e^{3\lambda/2}q$, and the classical action is invariant when the masses are zero.
 The associated current is the dilatation current, and its divergence is the trace of the energy-momentum tensor.
 
-**The classical trace.** $\Theta^{\imath}_{\imath}=\sum_fm_f\bar q_fq_f$ classically: the trace measures the mass
+**The classical trace.** $\Theta_{\imath,\imath}=\sum_fm_f\bar q_fq_f$ classically: the trace measures the mass
 terms and nothing else. In the massless limit the trace vanishes and the theory is conformally invariant.
 
 **The quantum trace.** The regularisation introduces a scale, so the trace acquires a term proportional to the beta
 function:
 
 $$
-\Theta^{\imath}_{\imath}=\frac{\beta_{g_s}}{2g_s}\sum_{a,\imath\jmath}G_{a,\imath\jmath}G_{a,\imath\jmath}
+\Theta_{\imath,\imath}=\frac{\beta_{g_s}}{2g_s}\sum_{a,\imath\jmath}G_{a,\imath\jmath}G_{a,\imath\jmath}
 +\sum_fm_f(1+\gamma_{m_f})\bar q_fq_f .
 $$
 
@@ -250,7 +250,7 @@ independent jobs.
 | $\alpha_s$ | the strong coupling |
 | $\Lambda$ | the transmuted scale |
 | $N_f$ | effective flavour number |
-| $\Theta^{\imath}_{\imath}$ | trace of the energy-momentum tensor |
+| $\Theta_{\imath,\imath}$ | trace of the energy-momentum tensor |
 | $\beta_{g_s}$ | the beta function |
 | $\gamma_{m_f}$ | mass anomalous dimension |
 | $\mu$ | renormalisation scale |

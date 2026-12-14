@@ -30,7 +30,7 @@ rules, and it does not compute a cross section.
 ## The Propagators
 
 $$
-\bigl\langle\Xi_{0}^{a}(k)\Xi_{0}^{b}(-k)\bigr\rangle=\frac{i\delta^{ab}}{k^{2}+i\epsilon},
+\bigl\langle\Xi_{0,a}(k)\Xi_{0,b}(-k)\bigr\rangle=\frac{i\delta_{ab}}{k^{2}+i\epsilon},
 \qquad
 \bigl\langle\tau(k)\tau(-k)\bigr\rangle=\frac{i}{k^{2}-4\mu_{s}+i\epsilon},
 $$

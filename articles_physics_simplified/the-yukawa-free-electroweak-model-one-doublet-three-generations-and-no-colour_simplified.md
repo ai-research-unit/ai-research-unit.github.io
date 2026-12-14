@@ -7,7 +7,7 @@
 
 ## The Load-Bearing Ideas
 
-1. **Gauge group.** $\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$; connections $W^1,W^2,W^3,B$; no gluon field.
+1. **Gauge group.** $\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$; connections $W_{1},W_{2},W_{3},B$; no gluon field.
 2. **Fermions.** Three massless chiral generations, $45$ Weyl components, colour multiplicity three as a degeneracy.
 3. **Scalar.** One complex doublet with $Y_H=1/2$; $v$ and $m_h$ from the potential.
 4. **Masses.** $M_W=gv/2$, $M_Z=\sqrt{g^2+g_{\mathrm Y}^2}v/2$; photon and fermions massless.
@@ -28,7 +28,7 @@ $$
 
 ## Additional Review Points
 
-- The gauge group is $\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$ with four gauge bosons $W^1,W^2,W^3,B$ and no gluons.
+- The gauge group is $\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$ with four gauge bosons $W_{1},W_{2},W_{3},B$ and no gluons.
 - The matter content is three chiral generations of massless quarks and leptons with colour multiplicity three retained on quarks, plus one scalar doublet; the Weyl component count is $45$, the colour copies being exact degeneracies.
 - All Yukawa matrices vanish, so all fermions are massless and there is no $h\bar ff$ or Goldstone–fermion coupling.
 - The broken spectrum has massive $W^\pm,Z$ and Higgs, a massless photon and $45$ massless Weyl components; the three Goldstones are eaten.
@@ -36,7 +36,7 @@ $$
 
 ## Key Checks and Limits
 
-**Derivation snapshot.** Start from the Yukawa-free Standard Model and set $g_s=0$ and delete the eight gluons and the colour index; the gauge group reduces to $\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$. Keep three chiral generations of massless quarks and leptons with the standard electroweak quantum numbers; colour multiplicity three is retained as an exact degeneracy on the quark fields while the colour gauge connection is absent. Keep one scalar doublet with $Y_H=1/2$ and the potential $V=-\mu^2H^\dagger H+\lambda(H^\dagger H)^2$. Write the covariant derivative $D_\mu=\partial_\mu-ig\tau^aW^a_\mu/2-ig_{\mathrm Y}YB_\mu$ and the density with the $W$ and $B$ curvature squares, massless fermion kinetic terms and scalar kinetic and potential terms. Break the symmetry to $\mathrm{U}(1)_{\mathrm{em}}$: $M_W=gv/2$, $M_Z=\sqrt{g^2+g_{\mathrm Y}^2}v/2$, $m_h=\sqrt{2\lambda}v$, photon massless and all fermions massless. Check anomaly cancellation per generation with colour multiplicity three in the quark sums and verify that the parameter count is four.
+**Derivation snapshot.** Start from the Yukawa-free Standard Model and set $g_s=0$ and delete the eight gluons and the colour index; the gauge group reduces to $\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$. Keep three chiral generations of massless quarks and leptons with the standard electroweak quantum numbers; colour multiplicity three is retained as an exact degeneracy on the quark fields while the colour gauge connection is absent. Keep one scalar doublet with $Y_H=1/2$ and the potential $V=-\mu^2H^\dagger H+\lambda(H^\dagger H)^2$. Write the covariant derivative $D_\mu=\partial_\mu-ig\tau_{a}W_{a,\mu}/2-ig_{\mathrm Y}YB_\mu$ and the density with the $W$ and $B$ curvature squares, massless fermion kinetic terms and scalar kinetic and potential terms. Break the symmetry to $\mathrm{U}(1)_{\mathrm{em}}$: $M_W=gv/2$, $M_Z=\sqrt{g^2+g_{\mathrm Y}^2}v/2$, $m_h=\sqrt{2\lambda}v$, photon massless and all fermions massless. Check anomaly cancellation per generation with colour multiplicity three in the quark sums and verify that the parameter count is four.
 
 **Counting check.** The model has four parameters $g,g_{\mathrm Y},v,m_h$; the gluon coupling $g_s$ and colour are absent, and all fermion masses and mixing parameters vanish. The companion has four gauge bosons (no gluons), $45$ massless Weyl components with colour multiplicity three retained as a degeneracy, and one complex scalar doublet; all Yukawa matrices vanish.
 

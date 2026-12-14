@@ -95,7 +95,7 @@ because $f_{abc}$ is antisymmetric in $a\leftrightarrow c$ while $q_{a}q_{c}$ is
 
 **The trajectory carries a matrix, not a number.** Its on-shell condition is $k^{2}+\mathbb M^{2}=0$ in the matrix sense, so it is four conditions, one per eigenvalue: $k^{2}+9y^{2}v^{2}=0$ for the heavy line and $k^{2}+y^{2}v^{2}=0$ for the light three on $D$.
 
-**The velocity is flavour-blind.** The normalization $v_{\mu}v^{\mu}=-1$ is a statement about the trajectory's parameter and not about its flavour, because $\mathbb M$ acts on the quartet index and $v_{\mu}$ on spacetime. So the four lines share a velocity and differ in their dispersion — which is why one trajectory can be said to carry four masses.
+**The velocity is flavour-blind.** The normalization $v_{\mu}v_{\mu}=-1$ is a statement about the trajectory's parameter and not about its flavour, because $\mathbb M$ acts on the quartet index and $v_{\mu}$ on spacetime. So the four lines share a velocity and differ in their dispersion — which is why one trajectory can be said to carry four masses.
 
 **What the tracelessness does *not* do to the shell.** It does not make a flavour-identity state massless. The vanishing of $\operatorname{tr}\mathbb M$ is a statement about the four *masses*; the sum of their *squares* is $\operatorname{tr}\mathbb M^{2}=12y^{2}v^{2}$ on $D$ and is not zero. A state prepared in the identity flavour direction is a superposition of four mass eigenstates, not an eigenstate of the shell, and it disperses at a rate set by $\operatorname{tr}\mathbb M^{2}$. The temptation to read $\operatorname{tr}\mathbb M=0$ as lightlike propagation is the same temptation the solutions article warns against, one derivative further on.
 

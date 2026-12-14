@@ -13,7 +13,7 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 
 $$
 \boxed{\;
-\text{absent from the Electroweak Model: }\ G^a_{\mu\nu},\ g_s,\ \sum_\mu\varepsilon_\mu\bar q\mathbf{g}_\mu T^a q\,G^a_\mu,\ \theta_{\mathrm{QCD}},\ \Lambda_{\mathrm{QCD}},\ \beta_{g_s};
+\text{absent from the Electroweak Model: }\ G_{a,\mu\nu},\ g_s,\ \sum_\mu\varepsilon_\mu\bar q\mathbf{g}_\mu T_{a} q\,G_{a,\mu},\ \theta_{\mathrm{QCD}},\ \Lambda_{\mathrm{QCD}},\ \beta_{g_s};
 \;}
 $$
 
@@ -21,7 +21,7 @@ the electroweak couplings $g,g_{\mathrm Y}$ are the only gauge couplings; the ru
 
 ## What the Missing Corner Deletes
 
-In the parent Standard Model the colour sector contains eight gluon fields with field strength $G^a_{\mu\nu}$, the coupling $g_s$, the covariant derivative coupling quarks to gluons with generator $T^a$, the gluon self-interactions and the theta term $\theta_{\mathrm{QCD}}G\tilde G$. The strong coupling runs with negative beta function, becomes large at low energies and confines quarks into hadrons; the colour degrees of freedom contribute $8\times2=16$ to the high-temperature relativistic degree count, and the QCD phase transition injects entropy. The Electroweak Model deletes all of these terms. It keeps the quarks as twelve fermion species, each coming in three identical colour copies; the copies are degenerate and non-interacting through any colour gauge field.
+In the parent Standard Model the colour sector contains eight gluon fields with field strength $G_{a,\mu\nu}$, the coupling $g_s$, the covariant derivative coupling quarks to gluons with generator $T_{a}$, the gluon self-interactions and the theta term $\theta_{\mathrm{QCD}}G\tilde G$. The strong coupling runs with negative beta function, becomes large at low energies and confines quarks into hadrons; the colour degrees of freedom contribute $8\times2=16$ to the high-temperature relativistic degree count, and the QCD phase transition injects entropy. The Electroweak Model deletes all of these terms. It keeps the quarks as twelve fermion species, each coming in three identical colour copies; the copies are degenerate and non-interacting through any colour gauge field.
 
 Consequences of the deletion:
 
@@ -46,15 +46,15 @@ The central relation of the article is
 
 $$
 \boxed{\;
-\text{absent from the Electroweak Model: }\ G^a_{\mu\nu},\ g_s,\ \sum_\mu\varepsilon_\mu\bar q\mathbf{g}_\mu T^a q\,G^a_\mu,\ \theta_{\mathrm{QCD}},\ \Lambda_{\mathrm{QCD}},\ \beta_{g_s};
+\text{absent from the Electroweak Model: }\ G_{a,\mu\nu},\ g_s,\ \sum_\mu\varepsilon_\mu\bar q\mathbf{g}_\mu T_{a} q\,G_{a,\mu},\ \theta_{\mathrm{QCD}},\ \Lambda_{\mathrm{QCD}},\ \beta_{g_s};
 \;}
 $$
 
-The conventions are those fixed at the head of the category: the gauge group is $\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$ with four connections $W^1,W^2,W^3,B$; the fermion list is twelve species with colour entering only as multiplicity three on every quark line; the scalar is one complex doublet $H$ with $Y_H=1/2$; and the truncation is dimension four. No colour connection is present, so no colour generator can be contracted and no colour vertex exists. Every equation below is dimensionless in the Original Planck Units, and every quark sum carries the explicit factor three.
+The conventions are those fixed at the head of the category: the gauge group is $\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$ with four connections $W_{1},W_{2},W_{3},B$; the fermion list is twelve species with colour entering only as multiplicity three on every quark line; the scalar is one complex doublet $H$ with $Y_H=1/2$; and the truncation is dimension four. No colour connection is present, so no colour generator can be contracted and no colour vertex exists. Every equation below is dimensionless in the Original Planck Units, and every quark sum carries the explicit factor three.
 
 **Step 1.** the electroweak couplings $g,g_{\mathrm Y}$ are the only gauge couplings; the running is given by $16\pi^2\dot g=-\frac{19}{6}g^3$ and $16\pi^2\dot g_{\mathrm Y}=+\frac{41}{6}g_{\mathrm Y}^3$, with colour multiplicity three in the fermion traces.
 
-**Step 2.** In the parent Standard Model the colour sector contains eight gluon fields with field strength $G^a_{\mu\nu}$, the coupling $g_s$, the covariant derivative coupling quarks to gluons with generator $T^a$, the gluon self-interactions and the theta term $\theta_{\mathrm{QCD}}G\tilde G$.
+**Step 2.** In the parent Standard Model the colour sector contains eight gluon fields with field strength $G_{a,\mu\nu}$, the coupling $g_s$, the covariant derivative coupling quarks to gluons with generator $T_{a}$, the gluon self-interactions and the theta term $\theta_{\mathrm{QCD}}G\tilde G$.
 
 **Step 3.** 1. no running of a colour coupling and no $\Lambda_{\mathrm{QCD}}$; 2. no colour confinement, asymptotic freedom or colour screening; 3. no gluon loops in the beta functions, anomalous dimensions or precision observables; 4. no colour Debye mass or colour plasma quasiparticles; 5. no $\theta_{\mathrm{QCD}}$ term and no colour CP-violating parameter; 6.
 
@@ -67,7 +67,7 @@ The ledger records what the article counts and how each item enters the action.
 
 | item | entry in the Electroweak Model | colour role | status |
 |---|---|---|---|
-| gauge connections | $W^1,W^2,W^3,B$ (four real vectors) | none | kept |
+| gauge connections | $W_{1},W_{2},W_{3},B$ (four real vectors) | none | kept |
 | fermion species | six quark flavours and six lepton flavours | multiplicity $3$ on quarks only | kept |
 | scalar doublet | $H=(H^+,H^0)^T$, $Y=1/2$ | none | kept |
 | parameters | $g,g_{\mathrm Y},v,m_h$, nine fermion masses, four CKM parameters | none | $17$ total |
@@ -77,7 +77,7 @@ Applied to this article, the ledger gives: Why the Electroweak Model Has No $\al
 
 The count of parameters is stable under the choice of basis. One may use $(g,g_{\mathrm Y},v,m_h)$ or the equivalent broken-phase set $(e,M_W,M_Z,m_h)$ together with the tree-level relations $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$, $M_W=gv/2$ and $M_Z=M_W/\cos\theta_W$. The nine fermion masses and the four CKM parameters are common to both bases. A reader who changes basis must not add a parameter: the bases are invertible at tree level.
 
-The signs in the ledger follow from the covariant derivative $D_\mu=\partial_\mu-ig\tau^aW^a_\mu/2-ig_{\mathrm Y}YB_\mu$. The $\mathrm{SU}(2)_L$ generator is $T^a=\tau^a/2$ and the charge is $Q=T_3+Y$. In the broken basis the photon couples to $eQ$, the $Z$ to $g(T_3-\sin^2\theta_WQ)/\cos\theta_W$, and the $W^\pm$ to $g/\sqrt2$ acting on left-handed doublets. The quark current carries the extra factor three in the sum over degenerate colour copies; it carries no colour matrix.
+The signs in the ledger follow from the covariant derivative $D_\mu=\partial_\mu-ig\tau_{a}W_{a,\mu}/2-ig_{\mathrm Y}YB_\mu$. The $\mathrm{SU}(2)_L$ generator is $T_{a}=\tau_{a}/2$ and the charge is $Q=T_3+Y$. In the broken basis the photon couples to $eQ$, the $Z$ to $g(T_3-\sin^2\theta_WQ)/\cos\theta_W$, and the $W^\pm$ to $g/\sqrt2$ acting on left-handed doublets. The quark current carries the extra factor three in the sum over degenerate colour copies; it carries no colour matrix.
 
 ## Limits and Special Cases
 The article's statement is stable under the standard limiting operations of the category, and each limit removes a definite piece.
@@ -111,7 +111,7 @@ The article does not derive the numerical values of the couplings or masses; it 
 ## Summary of Notation
 | symbol | meaning in this article |
 |---|---|
-| $W^a_\mu$ | $\mathrm{SU}(2)_L$ connection, $a=1,2,3$ |
+| $W_{a,\mu}$ | $\mathrm{SU}(2)_L$ connection, $a=1,2,3$ |
 | $B_\mu$ | $\mathrm{U}(1)_Y$ connection |
 | $g$, $g_{\mathrm Y}$ | $\mathrm{SU}(2)_L$ and $\mathrm{U}(1)_Y$ couplings |
 | $\theta_W$ | weak mixing angle, $\tan\theta_W=g_{\mathrm Y}/g$ |

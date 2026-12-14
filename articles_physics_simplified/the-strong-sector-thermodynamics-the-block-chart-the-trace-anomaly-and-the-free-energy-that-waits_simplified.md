@@ -3,9 +3,9 @@
 ----> <a href="../articles_physics/the-strong-sector-thermodynamics-the-block-chart-the-trace-anomaly-and-the-free-energy-that-waits.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** The strong sector has exactly one thermodynamic identity — the trace anomaly $T^{\mu}{}_{\mu}=\varepsilon-3p=\frac{\beta(g)}{2g}\langle F^{a}_{\mu\nu}F^{a\mu\nu}\rangle$ — and it is one equation in two unknowns; what is missing is the pressure, and it is missing because the free energy below $M_{\mathrm{VR}}$ (the scale below which the corpus's strong-sector description applies) is not computed, not because the chart is absent.
+**Claim.** The strong sector has exactly one thermodynamic identity — the trace anomaly $T_{\mu,\mu}=\varepsilon-3p=\frac{\beta(g)}{2g}\langle F_{a,\mu\nu}F_{a,\mu\nu}\rangle$ — and it is one equation in two unknowns; what is missing is the pressure, and it is missing because the free energy below $M_{\mathrm{VR}}$ (the scale below which the corpus's strong-sector description applies) is not computed, not because the chart is absent.
 
-**Symbols:** $\varepsilon$ the energy density, $p$ the pressure, $\beta(g)$ the beta function of the strong coupling $g$, $F^{a}_{\mu\nu}$ the field strength with colour index $a$ summed, and the angle brackets a vacuum-and-thermal expectation.
+**Symbols:** $\varepsilon$ the energy density, $p$ the pressure, $\beta(g)$ the beta function of the strong coupling $g$, $F_{a,\mu\nu}$ the field strength with colour index $a$ summed, and the angle brackets a vacuum-and-thermal expectation.
 
 The anomaly is available; the pressure needs a free energy, and the finite-temperature potential is what the corpus does not compute — so a thermodynamics is not forbidden by the phase but blocked by the free energy, not by the chart.
 
@@ -28,7 +28,7 @@ Three data, and each is named:
 | datum | what it is | why it is missing or present |
 |---|---|---|
 | $n_B$ | the baryon density, conjugate to a conserved charge | the block chart supplies three labels; the baryon combination is not fixed |
-| $u^{\mu}$ | the flow, the frame's derivative | supplied: the $\mathrm{U}(3)$ frame of the block |
+| $u_{\mu}$ | the flow, the frame's derivative | supplied: the $\mathrm{U}(3)$ frame of the block |
 | $p(n_B,T)$ | the equation of state | needs the free energy, which needs the zero-temperature subtraction |
 
 The third row is the one still missing: a pressure is a difference of partition functions at fixed volume, and below $M_{\mathrm{VR}}$ the vacuum's energy is not computed by the corpus either — the ledger refuses it above VR and nothing supplies it below. What the chart supplies is the condensate's three labels and its flow; what it does not supply is the free energy that would turn the labels into a pressure. The modulus is there; the potential is not.

@@ -38,7 +38,7 @@ resummation to the effective-theory article.
 ## The Propagators
 
 $$
-\bigl\langle s_{a}(k)s_{b}(-k)\bigr\rangle=\frac{i\delta^{ab}}{k^{2}+i\epsilon},
+\bigl\langle s_{a}(k)s_{b}(-k)\bigr\rangle=\frac{i\delta_{ab}}{k^{2}+i\epsilon},
 \qquad a,b=1,\dots,16,
 $$
 

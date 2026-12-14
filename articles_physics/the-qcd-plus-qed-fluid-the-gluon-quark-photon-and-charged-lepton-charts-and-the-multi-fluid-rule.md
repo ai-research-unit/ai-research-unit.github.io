@@ -15,7 +15,7 @@
 
 | Chart | Field content | Spin | Colour rep. | Electric charge | Conserved current(s) |
 |---|---|---|---|---|---|
-| Gluon | 8 gauge fields $G^a_\mu$ | 1 | adjoint $\mathbf8$ | 0 | colour current (with quarks) |
+| Gluon | 8 gauge fields $G_{a,\mu}$ | 1 | adjoint $\mathbf8$ | 0 | colour current (with quarks) |
 | Quark | 6 Dirac flavours $q_f$ + $\bar q_f$ | 1/2 | triplet $\mathbf3$ | $Q_f=+\tfrac23,-\tfrac13$ | colour, electric, quark number |
 | Photon | 1 gauge field $A_\mu$ | 1 | singlet $\mathbf1$ | 0 | electric current (with fermions) |
 | Charged lepton | 3 Dirac species $\ell_2\pi\alpha_u$ + $\bar\ell_2\pi\alpha_u$ | 1/2 | singlet $\mathbf1$ | $Q_\alpha=-1$ | electric current, lepton number |
@@ -26,31 +26,31 @@
 
 **Total stress-energy.** The total energy-momentum tensor is the sum of gauge and fermion pieces:
 $$
-T^{\mu\nu}
-=\sum_{a}\left[-G^{a\mu\rho}G^{a\nu}{}_{\rho}+\tfrac14g^{\mu\nu}G^a_{\rho\sigma}G^{a\rho\sigma}\right]
-+\left[-F^{\mu\rho}F^{\nu}{}_{\rho}+\tfrac14g^{\mu\nu}F_{\rho\sigma}F^{\rho\sigma}\right]
-+T^{\mu\nu}_{\mathrm{quark}}+T^{\mu\nu}_{\mathrm{lepton}},
+T_{\mu\nu}
+=\sum_{a}\left[-G_{a,\mu\rho}G_{a,\nu,\rho}+\tfrac14(g^{-1})_{\mu\nu}G_{a,\rho\sigma}G_{a,\rho\sigma}\right]
++\left[-F_{\mu\rho}F_{\nu,\rho}+\tfrac14(g^{-1})_{\mu\nu}F_{\rho\sigma}F_{\rho\sigma}\right]
++T_{\mathrm{quark},\mu\nu}+T_{\mathrm{lepton},\mu\nu},
 $$
-with the fermion pieces from the Dirac Lagrangians with their gauge-covariant derivatives. On shell, $\partial_\mu T^{\mu\nu}=0$: total energy and momentum are conserved. Individual charts exchange stress-energy through the couplings $g_s$ and $e$; only the sum is conserved.
+with the fermion pieces from the Dirac Lagrangians with their gauge-covariant derivatives. On shell, $\partial_\mu T_{\mu\nu}=0$: total energy and momentum are conserved. Individual charts exchange stress-energy through the couplings $g_s$ and $e$; only the sum is conserved.
 
 **Electric current.** The total electric current is
 $$
-J_{\mathrm{em}}^\mu
+J_{\mathrm{em},\mu}
 =\sum_f Q_f\,\bar q_f\mathbf{g}_\mu q_f
 +\sum_2\pi\alpha_u Q_\alpha\,\bar\ell_2\pi\alpha_u\mathbf{g}_\mu\ell_2\pi\alpha_u,
-\qquad \partial_\mu J_{\mathrm{em}}^\mu=0.
+\qquad \partial_\mu J_{\mathrm{em},\mu}=0.
 $$
 The gluon and photon carry no electric charge themselves; the photon chart's field equation has the total fermion electric current as source, and the photon stress-energy carries the field energy of that current's field. The electric current is conserved globally, so the total electric charge is a superselection quantum.
 
 **Colour current.** The colour current of the quarks is
 $$
-J^{a\mu}=\sum_f\bar q_f\mathbf{g}_\mu T^a q_f,
+J_{a,\mu}=\sum_f\bar q_f\mathbf{g}_\mu T_{a} q_f,
 $$
-and the gluon field equation has $J^{a\mu}$ (plus gauge-field self-interaction terms) as source:
+and the gluon field equation has $J_{a,\mu}$ (plus gauge-field self-interaction terms) as source:
 $$
-D_\nu G^{a\nu\mu}=g_s J^{a\mu}+\text{(gauge-fixing)}.
+D_\nu G_{a,\nu\mu}=g_s J_{a,\mu}+\text{(gauge-fixing)}.
 $$
-The covariant conservation $D_\mu J^{a\mu}=0$ holds when the gluon contribution is included; the colour current alone is not conserved in the ordinary sense because the gluon carries colour. On the fluid level, colour charge is not a globally conserved total (confinement means only colour-singlet states exist asymptotically), but the local covariant conservation equation holds.
+The covariant conservation $D_\mu J_{a,\mu}=0$ holds when the gluon contribution is included; the colour current alone is not conserved in the ordinary sense because the gluon carries colour. On the fluid level, colour charge is not a globally conserved total (confinement means only colour-singlet states exist asymptotically), but the local covariant conservation equation holds.
 
 **Quark number and lepton number.** Within the category the six quark flavours have conserved quark number (baryon number in the hadronic phase) and the three charged leptons have conserved total lepton number; these currents are not gauged and not coupled to a gauge boson, but they are conserved at the classical and quantum level in perturbation theory. They enter the thermodynamics as chemical potentials.
 
@@ -60,9 +60,9 @@ The covariant conservation $D_\mu J^{a\mu}=0$ holds when the gluon contribution 
 
 **Rule 2: add the currents.** The electric current is the sum of the quark and charged-lepton pieces; the photon couples to this sum with strength $e$. The colour current is the sum of the quark and gluon pieces; the gluon couples to the sum with strength $g_s$. No photon–gluon mixing term exists, so the two currents never source each other directly; they interact only through the shared charged quarks.
 
-**Rule 3: separate velocities, common conservation.** In the kinetic/multi-fluid description each chart has its own flow velocity or distribution function: $f_g(x,p)$ for gluons, $f_{q_f}(x,p)$ for quarks, $f_\gamma(x,p)$ for photons, $f_{\ell_2\pi\alpha_u}(x,p)$ for charged leptons. The moments give each chart's $T_i^{\mu\nu}$ and currents; collisions and gauge interactions transfer energy-momentum and charge between charts, with total $T^{\mu\nu}$ and total $J_{\mathrm{em}}^\mu$ conserved. The colour current's covariant conservation involves the gluon field, not a sum over independent conserved colour charges.
+**Rule 3: separate velocities, common conservation.** In the kinetic/multi-fluid description each chart has its own flow velocity or distribution function: $f_g(x,p)$ for gluons, $f_{q_f}(x,p)$ for quarks, $f_\gamma(x,p)$ for photons, $f_{\ell_2\pi\alpha_u}(x,p)$ for charged leptons. The moments give each chart's $T_{i,\mu\nu}$ and currents; collisions and gauge interactions transfer energy-momentum and charge between charts, with total $T_{\mu\nu}$ and total $J_{\mathrm{em},\mu}$ conserved. The colour current's covariant conservation involves the gluon field, not a sum over independent conserved colour charges.
 
-**Rule 4: charges fix the coupling matrix.** The electric coupling of chart $i$ is $eQ_i$ with $Q_g=Q_\gamma=0$, $Q_{q_f}=+\tfrac23$ or $-\tfrac13$, $Q_{\ell_2\pi\alpha_u}=-1$. The colour coupling is $g_sT^a$ for quarks and the adjoint coupling for gluons; photons and leptons have no colour coupling. These couplings are the same parameters $e$ and $g_s$ as in the Lagrangian; no new fluid parameter appears.
+**Rule 4: charges fix the coupling matrix.** The electric coupling of chart $i$ is $eQ_i$ with $Q_g=Q_\gamma=0$, $Q_{q_f}=+\tfrac23$ or $-\tfrac13$, $Q_{\ell_2\pi\alpha_u}=-1$. The colour coupling is $g_sT_{a}$ for quarks and the adjoint coupling for gluons; photons and leptons have no colour coupling. These couplings are the same parameters $e$ and $g_s$ as in the Lagrangian; no new fluid parameter appears.
 
 **Rule 5: no chart for deleted fields.** There is no scalar fluid (no scalar field), no weak fluid (no $W,Z$), no neutrino fluid (no neutrino). The four charts exhaust the field content.
 
@@ -70,30 +70,30 @@ The covariant conservation $D_\mu J^{a\mu}=0$ holds when the gluon contribution 
 
 For each species, the Boltzmann equation in the presence of the fields is
 $$
-p^\mu\partial_\mu f_i+C_i[f]=S_i[f_g,f_q,f_\gamma,f_\ell],
+p_{\mu}\partial_\mu f_i+C_i[f]=S_i[f_g,f_q,f_\gamma,f_\ell],
 $$
 where $C_i$ collects the collisions (including $2\to2$ scattering and annihilation) and $S_i$ collects the coherent field-force terms (the Lorentz force for charged species, the Wong colour force for quarks). The moments
 $$
-T_i^{\mu\nu}=\int\frac{\mathrm d^3p}{(2\pi)^3p^0}\,p^\mu p^\nu f_i,\qquad
-J_i^\mu=\int\frac{\mathrm d^3p}{(2\pi)^3p^0}\,p^\mu q_i f_i
+T_{i,\mu\nu}=\int\frac{\mathrm d^3p}{(2\pi)^3p_{0}}\,p_{\mu} p_{\nu} f_i,\qquad
+J_{i,\mu}=\int\frac{\mathrm d^3p}{(2\pi)^3p_{0}}\,p_{\mu} q_i f_i
 $$
 satisfy the multi-fluid conservation laws.
 
 **Perfect-fluid limit.** If each chart is in local equilibrium with common temperature and chemical potentials, the charts combine into a single perfect fluid with
 $$
-T^{\mu\nu}=(\varepsilon+p)u^\mu u^\nu-pg^{\mu\nu},
+T_{\mu\nu}=(\varepsilon+p)u_{\mu} u_{\nu}-pg_{\mu\nu},
 $$
-where $\varepsilon$ and $p$ are sums over charts, and the electric current is $J_{\mathrm{em}}^\mu=\sum_i q_i n_i u^\mu$ in the common rest frame. The equation of state is the subject of [The QCD+QED Thermodynamics](the-qcd-plus-qed-thermodynamics-the-quark-gluon-plasma-the-pair-plasma-and-the-equation-of-state.html).
+where $\varepsilon$ and $p$ are sums over charts, and the electric current is $J_{\mathrm{em},\mu}=\sum_i q_i n_i u_{\mu}$ in the common rest frame. The equation of state is the subject of [The QCD+QED Thermodynamics](the-qcd-plus-qed-thermodynamics-the-quark-gluon-plasma-the-pair-plasma-and-the-equation-of-state.html).
 
 **Colour fluid.** The gluon and quark colour currents obey the covariant conservation law and the Yang–Mills equation; in the fluid limit the colour field can be described by a colour conductivity or by the gluon distribution, with the non-abelian self-interaction supplying the triple and quartic couplings. Because colour is confined, the asymptotic colour current vanishes for colour-singlet states; locally in a plasma it fluctuates and is screened at the Debye scale.
 
 ## Checks
 
-**Total electric charge.** Conserved because $\partial_\mu J_{\mathrm{em}}^\mu=0$; the quark contribution carries fractional charges with colour multiplicity, the lepton contribution integer $-1$.
+**Total electric charge.** Conserved because $\partial_\mu J_{\mathrm{em},\mu}=0$; the quark contribution carries fractional charges with colour multiplicity, the lepton contribution integer $-1$.
 
 **Total energy-momentum.** Conserved because the Lagrangian is invariant under spacetime translations; the sum over all four charts is necessary, individual charts exchange stress-energy.
 
-**Colour conservation.** $D_\mu J^{a\mu}=0$ involves the gluon field; the colour current is not globally conserved as a total because gluons carry colour and only colour-singlet asymptotic states exist.
+**Colour conservation.** $D_\mu J_{a,\mu}=0$ involves the gluon field; the colour current is not globally conserved as a total because gluons carry colour and only colour-singlet asymptotic states exist.
 
 **Absence checks.** No scalar, weak or neutrino chart; no photon–gluon mixing term; no chart carries an electric charge other than the quark and charged-lepton charges.
 
@@ -109,7 +109,7 @@ The fluid description treats the gluon, quark, photon, and charged-lepton compon
 
 The applications follow from the same two gauge interactions acting on nine charged Dirac species. In the perturbative short-distance regime the quark and gluon vertices produce jet-like radiation and the running of $\alpha_s$, while the photon produces electromagnetic radiation, Compton scattering, and pair production. The separation of the two couplings is meaningful because the photon couples to electric charge and the gluon to colour: the colour factor multiplies every gluon attachment, the charge $Q_f$ multiplies every photon attachment to a quark, and the lepton carries only electric charge. A process with both kinds of external leg factorises into a colour part and a charge part at tree level, with mixed loop corrections suppressed by the product of the couplings.
 
-At the level of cross sections the calculation uses standard relativistic phase space and spin sums. The amplitude is expanded in the two couplings, squared, summed over final spins and colours, and averaged over initial spins and colours. Colour averaging brings factors of $1/N_c$ and $1/(N_c^2-1)$; colour traces use $\mathrm{Tr}(T^aT^b)=\tfrac12\delta^{ab}$ and the Casimirs $C_F=\tfrac43$ and $C_A=3$. Electric-charge factors appear as $Q_f$ at each photon vertex. The resulting cross sections reduce to QED results when the colour factor is set to one and to QCD results when photon attachments are deleted. The article records the normalisations so that factors of $2$, $3$, and $4/3$ are not lost between the two parents.
+At the level of cross sections the calculation uses standard relativistic phase space and spin sums. The amplitude is expanded in the two couplings, squared, summed over final spins and colours, and averaged over initial spins and colours. Colour averaging brings factors of $1/N_c$ and $1/(N_c^2-1)$; colour traces use $\mathrm{Tr}(T_{a}T_{b})=\tfrac12\delta_{ab}$ and the Casimirs $C_F=\tfrac43$ and $C_A=3$. Electric-charge factors appear as $Q_f$ at each photon vertex. The resulting cross sections reduce to QED results when the colour factor is set to one and to QCD results when photon attachments are deleted. The article records the normalisations so that factors of $2$, $3$, and $4/3$ are not lost between the two parents.
 
 Bound states and infrared physics require a different organisation. Coulomb exchange between a colour triplet and antitriplet is attractive in the colour-singlet channel with coefficient $C_F=4/3$ and repulsive in the octet channel; electromagnetic exchange adds a smaller charge-dependent term. At short distances the non-relativistic expansion applies with velocity power counting in which the colour-Coulomb potential is leading order. At long distances confinement removes coloured states from the spectrum and replaces the perturbative potential by a linear term generated non-perturbatively. The photon remains dynamical at all distances, so positronium and hydrogen-like electromagnetic bound states coexist with colour-singlet hadrons. The article keeps these binding mechanisms separate rather than adding potentials without stating the regime.
 

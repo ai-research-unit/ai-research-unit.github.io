@@ -10,8 +10,8 @@
 ### 1. The free Lagrangian
 $$
 \mathcal L_{\mathrm{free}}
-=-\frac14\sum_{a=1}^{8}(\partial_\mu G^a_\nu-\partial_\nu G^a_\mu)^2
--\frac14F_{\mu\nu}F^{\mu\nu}
+=-\frac14\sum_{a=1}^{8}(\partial_\mu G_{a,\nu}-\partial_\nu G_{a,\mu})^2
+-\frac14F_{\mu\nu}F_{\mu\nu}
 +\sum_{i=1}^{9}\bar\psi_i(\mathbf D_\partial-m_i)\psi_i.
 $$
 The gluons become abelian free vectors because the self-interaction is proportional to $g_s$; the photon is free Maxwell; the fermions are free massive Dirac fields. Charges and colour are inert labels.
@@ -28,7 +28,7 @@ The gluons become abelian free vectors because the self-interaction is proportio
 Massless vectors give $9\times2=18$ bosonic states; massive Dirac fermions give $9\times4=36$ fermionic states. Nine masses are the only parameters.
 
 ### 3. Mode expansion and canonical quantization
-Each gauge field has the standard free expansion over plane waves with $k^0=|\mathbf k|$ and polarisation vectors, and each fermion has the standard Dirac spinor expansion with $E=\sqrt{|\mathbf p|^2+m_i^2}$. The Fock vacuum is annihilated by all annihilation operators; canonical commutation/anticommutation relations follow. The free layer is the basis of the mode expansion and propagators.
+Each gauge field has the standard free expansion over plane waves with $k_{0}=|\mathbf k|$ and polarisation vectors, and each fermion has the standard Dirac spinor expansion with $E=\sqrt{|\mathbf p|^2+m_i^2}$. The Fock vacuum is annihilated by all annihilation operators; canonical commutation/anticommutation relations follow. The free layer is the basis of the mode expansion and propagators.
 
 ### 4. No interactions, anomalies or theta
 Every vertex is proportional to a positive power of $e$ or $g_s$, so at zero coupling there are no vertices, no running (beta functions zero), no confinement, no bound states from gauge forces, no Euler–Heisenberg term (order $e^4$). Anomaly coefficients carry $e^2$ or $g_s^2$ and vanish; the theta term carries $g_s^2$ and vanishes (no instantons). Parameters: $12-2-1=9$.
@@ -51,7 +51,7 @@ The full article writes the quadratic Lagrangian, explains the disappearance of 
 
 ### 7. Key checks and limits
 
-**Derivation snapshot.** The Lagrangian reduces to the quadratic part, $\mathcal L_{\mathrm{free}}=-\tfrac14(\partial_\mu A_\nu-\partial_\nu A_\mu)^2-\tfrac14(\partial_\mu G^a_\nu-\partial_\nu G^a_\mu)^2+\sum_\psi\bar\psi(\mathbf D_\partial-m_\psi)\psi$, with eight copies of the free Maxwell term for the gluon colour components. The gauge fields have no interactions, no ghosts beyond the free determinant, and no running; each massless vector has two physical transverse polarisations.
+**Derivation snapshot.** The Lagrangian reduces to the quadratic part, $\mathcal L_{\mathrm{free}}=-\tfrac14(\partial_\mu A_\nu-\partial_\nu A_\mu)^2-\tfrac14(\partial_\mu G_{a,\nu}-\partial_\nu G_{a,\mu})^2+\sum_\psi\bar\psi(\mathbf D_\partial-m_\psi)\psi$, with eight copies of the free Maxwell term for the gluon colour components. The gauge fields have no interactions, no ghosts beyond the free determinant, and no running; each massless vector has two physical transverse polarisations.
 
 **Counting check.** The free layer has one photon and eight gluon fields, all massless and non-interacting, plus nine massive Dirac species. Its only continuous parameters are nine masses; there is no coupling, theta, running, or confinement.
 

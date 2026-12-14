@@ -8,9 +8,9 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 **Claim.** The Bargmann–Michel–Telegdi equation is $dS/d\tau=0$ when the field strength vanishes. The spin is one constant vector along a straight world line, helicity is conserved exactly, and the precession the slot is named for has nothing to act on. The corner prints zero — not a small frequency, a zero one.
 
 $$
-\boxed{\;\frac{\mathrm dS^{\mu}}{\mathrm d\tau}
-=\frac{e}{m}\left[\frac g2 F^{\mu\nu}S_\nu+\left(\frac g2-1\right)u^{\mu}
-\left(S^{\nu\lambda}F_{\nu\lambda}\right)\right]=0
+\boxed{\;\frac{\mathrm dS_{\mu}}{\mathrm d\tau}
+=\frac{e}{m}\left[\frac g2 F_{\mu\nu}S_\nu+\left(\frac g2-1\right)u_{\mu}
+\left(S_{\nu\lambda}F_{\nu\lambda}\right)\right]=0
 \quad\text{when}\ F=0.\;}
 $$
 
@@ -19,16 +19,16 @@ $$
 ### 1. The trajectory is straight
 
 $$
-\frac{\mathrm dp^{\mu}}{\mathrm d\tau}=eF^{\mu\nu}u_\nu=0
+\frac{\mathrm dp_{\mu}}{\mathrm d\tau}=eF_{\mu\nu}u_\nu=0
 \quad\Longrightarrow\quad
-x^{\mu}(\tau)=x^{\mu}_{0}+u^{\mu}\tau .
+x_{\mu}(\tau)=x_{\mu,0}+u_{\mu}\tau .
 $$
 
 With no force the momentum and the velocity are constant, and the world line is a straight line in an inertial frame.
 
 ### 2. Both BMT structures carry the field
 
-One structure multiplies $F^{\mu\nu}S_\nu$, the other multiplies $u^{\mu}S^{\nu\lambda}F_{\nu\lambda}$. At $F=0$ both are zero, so the equation is homogeneous and its solution is a constant vector. The value of $g$ is irrelevant: a coupling times zero is zero for every $g$.
+One structure multiplies $F_{\mu\nu}S_\nu$, the other multiplies $u_{\mu}S_{\nu\lambda}F_{\nu\lambda}$. At $F=0$ both are zero, so the equation is homogeneous and its solution is a constant vector. The value of $g$ is irrelevant: a coupling times zero is zero for every $g$.
 
 ### 3. The constraint and the helicity survive
 
@@ -64,12 +64,12 @@ The slot is named for a force on a trajectory and for the spin's response. The l
 ### 7. A flat connection has a trivial holonomy
 
 $$
-\frac{\mathrm dS^{\mu}}{\mathrm d\tau}
-=\frac{e}{m}\left[\frac{g}{2}F^{\mu\nu}S_{\nu}
-+\left(\frac{g}{2}-1\right)u^{\mu}\left(S_{\alpha}F^{\alpha\beta}u_{\beta}\right)\right],
+\frac{\mathrm dS_{\mu}}{\mathrm d\tau}
+=\frac{e}{m}\left[\frac{g}{2}F_{\mu\nu}S_{\nu}
++\left(\frac{g}{2}-1\right)u_{\mu}\left(S_{\alpha}F_{\alpha\beta}u_{\beta}\right)\right],
 $$
 
-and every term on the right carries $F$. At $F=0$ the equation is $\mathrm dS^{\mu}/\mathrm d\tau=0$ exactly.
+and every term on the right carries $F$. At $F=0$ the equation is $\mathrm dS_{\mu}/\mathrm d\tau=0$ exactly.
 
 A transport law is the holonomy of a connection, and the layer's connection is flat, so every holonomy is the
 identity. Both terms vanish together: Larmor and Thomas are the same order in $F$, and the corner removes them as one

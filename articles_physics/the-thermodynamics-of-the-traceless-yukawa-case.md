@@ -99,7 +99,7 @@ and $\operatorname{tr}\mathbb M^{2}=12y^{2}v^{2}$ on $D$. The leading term is th
 **The classical identity.** For a theory with a scalar potential and mass terms,
 
 $$
-T^{\mu}_{\ \ \mu}=4V-\sum_{\xi}\xi\frac{\partial V}{\partial\xi}+\text{mass terms},
+T_{\mu,\mu}=4V-\sum_{\xi}\xi\frac{\partial V}{\partial\xi}+\text{mass terms},
 $$
 
 and for the case the sum runs over the scalar's components and the fermion's mass term. The fermion's contribution is $\bar\xi\mathbb M\xi$, which is the same bilinear the fluid article writes.
@@ -108,7 +108,7 @@ and for the case the sum runs over the scalar's components and the fermion's mas
 
 **What the identity does not say.** It does not say the trace vanishes. It says the trace is the departure from scale invariance, and the case's departure is the parent's minus the trace-Yukawa term. The identity is therefore a third place — after the mass matrix and the potential — where the deletion's effect is a single subtracted term.
 
-**The one-direction statement.** Evaluated on a background that moves only $t$, the classical identity's fermion term is zero and the identity reduces to the scalar's: $T^{\mu}_{\ \ \mu}=4V-t\,\partial_{t}V$, with $\partial_{t}V$ the quantity the chain article computes. So the trace direction's thermodynamics is the potential's, exactly as its force is.
+**The one-direction statement.** Evaluated on a background that moves only $t$, the classical identity's fermion term is zero and the identity reduces to the scalar's: $T_{\mu,\mu}=4V-t\,\partial_{t}V$, with $\partial_{t}V$ the quantity the chain article computes. So the trace direction's thermodynamics is the potential's, exactly as its force is.
 
 ## The Three Limits of the Bath
 
@@ -154,7 +154,7 @@ The case's thermodynamics is the parent's: the same bath, the same four label pr
 | symbol | meaning |
 | --- | --- |
 | $p_{k}$ | the four label pressures |
-| $T^{\mu}_{\ \nu}$ | the stress tensor |
+| $T_{\mu,\nu}$ | the stress tensor |
 | $M$ | $y\Xi_{0}$, the mass matrix in the fermionic stress |
 | degeneracy | the species count a direction carries in the bath |
 

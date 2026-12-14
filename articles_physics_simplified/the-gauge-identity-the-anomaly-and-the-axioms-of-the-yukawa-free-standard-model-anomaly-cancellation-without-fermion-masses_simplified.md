@@ -22,7 +22,7 @@ Colour multiplicity three is included in the quark anomaly sums. Hypercharge nor
 
 $$
 \boxed{\;
-\mathcal A^{abc}_{\mathrm{gauge}}=0\ \text{per generation},\quad
+\mathcal A_{\mathrm{gauge},abc}=0\ \text{per generation},\quad
 n_{\mathrm{doublets}}=12\equiv0\pmod 2,\quad
 s_{\mathrm{BRST}}\Gamma=0,\quad
 \theta_{\mathrm{QCD}}\ \text{removable}.\;}
@@ -30,7 +30,7 @@ $$
 
 ## Additional Review Points
 
-- Local gauge anomalies cancel generation by generation: $\mathcal A^{abc}_{\mathrm{gauge}}=0$ for every gauge factor combination.
+- Local gauge anomalies cancel generation by generation: $\mathcal A_{\mathrm{gauge},abc}=0$ for every gauge factor combination.
 - The Witten anomaly is absent because the number of electroweak doublets counting colour is $12\equiv0\pmod2$.
 - The BRST nilpotent symmetry fixes the Slavnov–Taylor identities $s_{\mathrm{BRST}}\Gamma=0$ and ensures gauge independence of physical amplitudes.
 - The theta angle is removable by a chiral rephasing of the massless quarks; no physical strong CP phase appears.

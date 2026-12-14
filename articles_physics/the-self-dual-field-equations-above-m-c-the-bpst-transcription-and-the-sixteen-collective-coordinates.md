@@ -10,7 +10,7 @@
 **The answer.**
 
 $$
-\boxed{\;F_{a,\imath\jmath}=\pm\tilde F_{a,\imath\jmath}\ \Longrightarrow\ \sum_{\imath}\varepsilon_{\imath}D_{\imath}F_{a,\imath\jmath}=0,\qquad A^{a}_{\imath}=\frac{2\eta^{a}_{\imath\nu}x_{\nu}}{x^{2}+\rho^{2}},\qquad S_{E}=\frac{8\pi^{2}}{g_{4}^{2}},\qquad 16\ \text{moduli}.\;}
+\boxed{\;F_{a,\imath\jmath}=\pm\tilde F_{a,\imath\jmath}\ \Longrightarrow\ \sum_{\imath}\varepsilon_{\imath}D_{\imath}F_{a,\imath\jmath}=0,\qquad A_{a,\imath}=\frac{2\eta_{a,\imath\nu}x_{\nu}}{x^{2}+\rho^{2}},\qquad S_{E}=\frac{8\pi^{2}}{g_{4}^{2}},\qquad 16\ \text{moduli}.\;}
 $$
 
 Self-duality is a first-order equation whose solutions solve the second-order one, and the implication is the Bianchi identity's. The BPST configuration is the solution, transcribed to the fifteen through an $\mathrm{SU}(2)$ subgroup. Sixteen moduli and sixteen zero modes — and no vertex with sixteen legs anywhere at dimension four, which is the sector's standing point: the configuration is not reachable perturbatively.
@@ -42,11 +42,11 @@ The count, stated so it is not confused with the perturbative one. A self-dual c
 The $\mathrm{SU}(2)$ instanton, in 't Hooft's notation, and its field strength.
 
 $$
-A^{a}_{\imath}=\frac{2\eta^{a}_{\imath\nu}x_{\nu}}{x^{2}+\rho^{2}},
+A_{a,\imath}=\frac{2\eta_{a,\imath\nu}x_{\nu}}{x^{2}+\rho^{2}},
 \qquad
-F^{a}_{\imath\jmath}=-\frac{4\eta^{a}_{\imath\jmath}\rho^{2}}{\bigl(x^{2}+\rho^{2}\bigr)^{2}},
+F_{a,\imath\jmath}=-\frac{4\eta_{a,\imath\jmath}\rho^{2}}{\bigl(x^{2}+\rho^{2}\bigr)^{2}},
 \qquad
-\int d^{4}x\,\tfrac14F^{a}_{\imath\jmath}F^{a}_{\imath\jmath}=\frac{8\pi^{2}}{g^{2}} .
+\int d^{4}x\,\tfrac14F_{a,\imath\jmath}F_{a,\imath\jmath}=\frac{8\pi^{2}}{g^{2}} .
 $$
 
 The size $\rho$ is a modulus and the profile is fixed by it: the field is concentrated in a shell of thickness $\rho$ at the origin, and its action is independent of $\rho$. The $\rho$-independence is the dilatation modulus and the reason the moduli space has a scale direction at all.
@@ -114,7 +114,7 @@ The consequence for the corpus's vocabulary is one sentence. The large-coupling 
 ## Checks
 
 1. $F=\pm\tilde F$ implies the Yang–Mills equation through the Bianchi identity, and the converse fails.
-2. $\eta^{a}_{\imath\jmath}$ is self-dual in the $\mathrm{SU}(2)$ indices, so $F^{a}_{\imath\jmath}\propto\eta^{a}_{\imath\jmath}$ is self-dual.
+2. $\eta_{a,\imath\jmath}$ is self-dual in the $\mathrm{SU}(2)$ indices, so $F_{a,\imath\jmath}\propto\eta_{a,\imath\jmath}$ is self-dual.
 3. $\int\tfrac14F^{2}=8\pi^{2}/g^{2}=2\pi/\alpha_{4}$, independent of $\rho$.
 4. The embedded configuration has $[A_{\imath},A_{\jmath}]$ closing in the three-generator subgroup, so the $\mathrm{SU}(4)$ equation reduces to the $\mathrm{SU}(2)$ one.
 5. The algebra's invariant form is of rank two, so no cubic invariant and no charge inside the algebra.
@@ -135,7 +135,7 @@ Sixteen zero modes make a sixteen-leg 't Hooft vertex, and it cannot weigh anyth
 | symbol | meaning |
 |---|---|
 | $\tilde F$ | the dual, $\tfrac12\varepsilon_{\imath\jmath\kappa\lambda}F_{\kappa\lambda}$ |
-| $\eta^{a}_{\imath\jmath}$ | the 't Hooft symbols, self-dual in the $\mathrm{SU}(2)$ indices |
+| $\eta_{a,\imath\jmath}$ | the 't Hooft symbols, self-dual in the $\mathrm{SU}(2)$ indices |
 | $\rho$ | the instanton's size, a modulus and the direction that runs |
 | $n_{0}=16$ | the zero-mode count, one per Weyl field |
 | $4N=16$ | the moduli: $4+1+11$ |

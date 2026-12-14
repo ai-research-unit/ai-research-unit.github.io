@@ -71,7 +71,7 @@ Why the $Z$ curvature has no commutator of its own and still produces self-inter
 
 ## The Four Pieces
 
-**Normalisation.** The charged piece carries $\tfrac12$ and the neutral ones $\tfrac14$, because $W_{+,\mu\nu}W^{-\mu\nu}$ counts the two real components of the complex field twice.
+**Normalisation.** The charged piece carries $\tfrac12$ and the neutral ones $\tfrac14$, because $W_{+,\mu\nu}W_{-,\mu\nu}$ counts the two real components of the complex field twice.
 
 | Piece | Field | Linearity | Self-interactions |
 |---|---|---|---|

@@ -7,7 +7,7 @@
 
 ## The Load-Bearing Ideas
 
-1. **Gauge fixing and ghosts:** $R_\xi$ terms for $W^a,B$ plus three $\mathrm{SU}(2)_L$ ghosts and one decoupled abelian ghost; BRST nilpotent.
+1. **Gauge fixing and ghosts:** $R_\xi$ terms for $W_{a},B$ plus three $\mathrm{SU}(2)_L$ ghosts and one decoupled abelian ghost; BRST nilpotent.
 2. **Slavnov–Taylor identity:** $\mathcal S(\Gamma)=0$ follows from BRST invariance and forces counterterms to be gauge-invariant dimension-four operators; physical amplitudes are $\xi$-independent.
 3. **Anomaly cancellation:** the three gauge anomaly sums vanish with colour factor three on quarks; without quarks the identity cannot hold at one loop.
 4. **Counterterms:** gauge kinetic and couplings ($2$), scalar mass and quartic ($2$), Yukawa matrices (nine masses plus four CKM parameters $=13$), totaling $17$ physical combinations.
@@ -22,10 +22,10 @@ The following relations are the exact ones preserved from the full article; they
 
 | relation | content |
 |---|---|
-| gauge content | four connections $W^1,W^2,W^3,B$; twelve species; one doublet |
+| gauge content | four connections $W_{1},W_{2},W_{3},B$; twelve species; one doublet |
 | colour | multiplicity $3$ on quark sums only; no colour connection |
 | parameter count | $17=4+9+4$ in the broken basis |
-| Gauge-fixing terms for $W^a$ and $B$; three $\mathrm{SU}(2)_L$ ghosts and one decoupled abelian ghost; no colour ghosts. | preserved relation |
+| Gauge-fixing terms for $W_{a}$ and $B$; three $\mathrm{SU}(2)_L$ ghosts and one decoupled abelian ghost; no colour ghosts. | preserved relation |
 | Counterterms renormalize $g,g_{\mathrm Y},v,m_h$, nine masses, four CKM parameters: $17$ physical combinations. | preserved relation |
 | Wave-function, $\xi$ and ghost renormalizations are unphysical and cancel in the S-matrix. | preserved relation |
 

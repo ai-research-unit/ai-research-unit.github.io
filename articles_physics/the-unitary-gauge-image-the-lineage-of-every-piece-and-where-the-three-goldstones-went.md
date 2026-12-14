@@ -120,7 +120,7 @@ So the ancestor is the vacuum and not a term. This is the precise content of the
 
 ## The Three Goldstones
 
-Where they are, in the general gauge. Expanding around a general direction, $H=(G_{+}/\sqrt2,\,(v+h+iG^0)/\sqrt2)$, the scalar kinetic term contains the three Goldstone fields and the mixing terms $M_W\partial_\mu G_{+}W^{-\mu}$ and $M_Z\partial_\mu G^0Z_\mu$. Those mixing terms are what the longitudinal polarisation is made of.
+Where they are, in the general gauge. Expanding around a general direction, $H=(G_{+}/\sqrt2,\,(v+h+iG^0)/\sqrt2)$, the scalar kinetic term contains the three Goldstone fields and the mixing terms $M_W\partial_\mu G_{+}W_{-,\mu}$ and $M_Z\partial_\mu G^0Z_\mu$. Those mixing terms are what the longitudinal polarisation is made of.
 
 Where they are, in unitary gauge. The choice $G_{\pm}=G^0=0$ removes them and the mixing terms with them. The three fields leave the content and their degrees of freedom appear as the third polarisation of $W_{+}$, $W_{-}$ and $Z$. Nothing else in the Lagrangian changes, because the gauge transformation that sets them to zero acts on the whole expression at once.
 
@@ -151,7 +151,7 @@ $$
 The couplings that are not masses. The two $hVV$ rows are fixed by the same expansion:
 
 $$
-\mathcal{L}\supset-\frac{2M_W^2}{v}\,h\,W_{+,\mu} W^{-\mu}-\frac{M_Z^2}{v}\,h\,Z_\mu Z_\mu ,
+\mathcal{L}\supset-\frac{2M_W^2}{v}\,h\,W_{+,\mu} W_{-,\mu}-\frac{M_Z^2}{v}\,h\,Z_\mu Z_\mu ,
 $$
 
 so the coefficient of $hW^+W_{-}$ is twice $M_W^2/v$ and the coefficient of $hZZ$ is $M_Z^2/v$. The factor of two is stated and not cancelled: it comes from the charged pair being two real fields against the $Z$'s one. Written with the conventional $\tfrac12$ in front of the $ZZ$ term the same physics reads $g_{hZZ}=2M_Z^2/v$, and in that notation $g_{hWW}/g_{hZZ}=\cos^2\theta_W$. [The $hVV$ Pieces](the-hvv-pieces-two-mass-term-normalisations-two-couplings-and-the-photon-that-does-not-appear.html) separates the convention from the physics.

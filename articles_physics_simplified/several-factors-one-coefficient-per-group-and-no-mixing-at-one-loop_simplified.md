@@ -13,7 +13,7 @@ One coupling $g_i$ and one $b_0^{(i)}$ per factor; matter in $(R_1,R_2,\dots)$ c
 
 ### 2. Why simple factors cannot mix
 
-The mixed two-point function $\Pi^{\mu\nu}_{ab'}$ with $a$ in one factor and $b'$ in another would need an invariant tensor $\delta_{ab'}$, and there is none: the factors rotate independently, and Schur's lemma gives a map only for equivalent representations. The correlator therefore *vanishes identically*, at every order — not because a diagram cancels. Hence a diagonal beta-function matrix *at one loop*; at two loops a vertex correction to $g_i$ can contain a $j$-boson loop, and the Standard Model's two-loop matrix is not diagonal.
+The mixed two-point function $\Pi_{\mu\nu,ab'}$ with $a$ in one factor and $b'$ in another would need an invariant tensor $\delta_{ab'}$, and there is none: the factors rotate independently, and Schur's lemma gives a map only for equivalent representations. The correlator therefore *vanishes identically*, at every order — not because a diagram cancels. Hence a diagonal beta-function matrix *at one loop*; at two loops a vertex correction to $g_i$ can contain a $j$-boson loop, and the Standard Model's two-loop matrix is not diagonal.
 
 Matter charged under both factors contributes twice, once to each diagonal entry — a complex $(\mathbf2,\mathbf3)$ scalar gives $-\frac16$ to each — and creates no off-diagonal entry.
 
@@ -41,7 +41,7 @@ three factors, three numbers, no fourth.
 
 ### 5. The Abelian exception
 
-Two $\mathrm{U}(1)$'s admit $\varepsilon F_{1,\mu\nu}F_2^{\mu\nu}$: dimension four, gauge invariant, generated at one loop with a coefficient $\propto g_1g_2\sum Q_1Q_2$. It renormalises the off-diagonal field strength, not a coefficient, so the theory gains a parameter and not a $b_0$. For a pair of distinct simple factors the analogous term is not invariant; for two isomorphic factors it is, but removable by a rotation of the gauge fields, so the exception proper is Abelian.
+Two $\mathrm{U}(1)$'s admit $\varepsilon F_{1,\mu\nu}F_{2,\mu\nu}$: dimension four, gauge invariant, generated at one loop with a coefficient $\propto g_1g_2\sum Q_1Q_2$. It renormalises the off-diagonal field strength, not a coefficient, so the theory gains a parameter and not a $b_0$. For a pair of distinct simple factors the analogous term is not invariant; for two isomorphic factors it is, but removable by a rotation of the gauge fields, so the exception proper is Abelian.
 
 ### 6. Where the corpus stands
 

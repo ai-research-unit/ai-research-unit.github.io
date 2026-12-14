@@ -33,7 +33,7 @@ $d=4-2\epsilon$, two integrals, poles in $\epsilon$. The $1/d$ from the loop mom
 $Z_3$ (gluon), $Z_2$ (quark), $Z_m$ (mass), $Z_{g_s}$ (coupling), and the vertex constants $Z_1$, $Z_1^{3g}$, $Z_1^{4g}$. The Slavnov–Taylor identities force the vertex constants to equal the wavefunction ones, so there is one coupling.
 
 ### 7. The identity, written
-$k^{\imath}\Gamma_{a,\imath}=g_sT_a[S^{-1}(p)-S^{-1}(p-k)]+$ ghost, and $k^{\imath}\Gamma^{3g}=g_sf_{abc}[\Pi(k_2)-\Pi(k_3)]$. The longitudinal parts are fixed by the inverse propagators; the ghost term is what restores what the non-abelian structure would break.
+$k_{\imath}\Gamma_{a,\imath}=g_sT_a[S^{-1}(p)-S^{-1}(p-k)]+$ ghost, and $k_{\imath}\Gamma^{3g}=g_sf_{abc}[\Pi(k_2)-\Pi(k_3)]$. The longitudinal parts are fixed by the inverse propagators; the ghost term is what restores what the non-abelian structure would break.
 
 ### 8. Scheme dependence
 $\overline{\mathrm{MS}}$, momentum subtraction, the $V$ scheme, the lattice's. The scheme changes the finite parts and the conversion constant; it does not change $b_0$, and $\Lambda$ must be quoted with its scheme and its flavour number.

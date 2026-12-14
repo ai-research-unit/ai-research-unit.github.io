@@ -116,7 +116,7 @@ adjoint. The article states the current here and does not differentiate it.
 
 ## The Energy-Momentum's Conservation
 
-**The tensor.** $\Theta_{\imath\jmath}=F_{a,\imath\kappa}F_{a,\jmath}^{\ \ \kappa}-\tfrac14g_{\imath\jmath} F_{a,\kappa\lambda}F_{a}^{\ \kappa\lambda}+\tfrac{i}{2}\bar\xi\,\vec e_{(\imath}\overleftrightarrow{D}_{\jmath)}\xi\,\vec e_{\mathrm{spt}(\jmath)}$, the gauge and fermion parts and no scalar part.
+**The tensor.** $\Theta_{\imath\jmath}=F_{a,\imath\kappa}F_{a,\jmath,\kappa}-\tfrac14g_{\imath\jmath} F_{a,\kappa\lambda}F_{a,\kappa\lambda}+\tfrac{i}{2}\bar\xi\,\vec e_{(\imath}\overleftrightarrow{D}_{\jmath)}\xi\,\vec e_{\mathrm{spt}(\jmath)}$, the gauge and fermion parts and no scalar part.
 
 **The divergence.** $\sum_{\jmath}\partial_{\jmath}\Theta_{\imath\jmath}=0$ on shell: the gauge part's
 divergence is the connection equation contracted with $F$, and the fermion part's is the Dirac equation

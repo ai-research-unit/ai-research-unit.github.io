@@ -10,10 +10,10 @@
 **The answer.**
 
 $$
-\boxed{\;T^{\mu\nu}_{\text{one unit}}=0\ \text{identically for a self-dual field};\qquad \varepsilon>0,\quad p=0,\quad w=0;\qquad p\neq-\varepsilon\ \text{because } \theta_{4}\ \text{rotates away}.\;}
+\boxed{\;T_{\text{one unit},\mu\nu}=0\ \text{identically for a self-dual field};\qquad \varepsilon>0,\quad p=0,\quad w=0;\qquad p\neq-\varepsilon\ \text{because } \theta_{4}\ \text{rotates away}.\;}
 $$
 
-Two statements and a warning. **A self-dual configuration's stress vanishes pointwise**, so its energy is not the integral of a $T^{00}$: it is the integral of a topological density times $1/g_{4}^{2}$, fixed by the unit count and independent of the box. **That independence is the pressure's vanishing**, $p=-\partial E/\partial V|_{N}=0$, while the energy density is $E/V$ — a dust, $w=0$, and not a cosmological constant.
+Two statements and a warning. **A self-dual configuration's stress vanishes pointwise**, so its energy is not the integral of a $T_{00}$: it is the integral of a topological density times $1/g_{4}^{2}$, fixed by the unit count and independent of the box. **That independence is the pressure's vanishing**, $p=-\partial E/\partial V|_{N}=0$, while the energy density is $E/V$ — a dust, $w=0$, and not a cosmological constant.
 
 **The article's thesis.** The difference between $w=0$ and $w=-1$ is the difference between a gas of extended objects and a vacuum energy, and the corpus can tell them apart because it knows what the energy is: $e^{-2\pi/\alpha_{4}}$ counts units and not the vacuum's zero-point sum, which the ledger refuses. A reader who assumes the latter will get the sign of the pressure wrong and the magnitude by $10^{31}$.
 
@@ -28,12 +28,12 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 Self-duality makes the stress vanish, and the energy is elsewhere.
 
 $$
-F=\pm\tilde F\ \Longrightarrow\ T^{\mu\nu}=2\operatorname{tr}\bigl(F^{\mu\alpha}F^{\nu}{}_{\alpha}-\tfrac14\eta^{\mu\nu}F^{2}\bigr)=0\ \text{pointwise},
+F=\pm\tilde F\ \Longrightarrow\ T_{\mu\nu}=2\operatorname{tr}\bigl(F_{\mu\alpha}F_{\nu,\alpha}-\tfrac14(\eta^{-1})_{\mu\nu}F^{2}\bigr)=0\ \text{pointwise},
 \qquad
 E=\frac{1}{g_{4}^{2}}\int\!\mathrm{d}^{3}x\,\operatorname{tr}\bigl(F\wedge\star F\bigr)
 $$
 
-**with $\vec B=\pm\vec E$.** The two statements are not in conflict, because the energy is the topological charge's and not the stress's. $T^{00}$ vanishes with the rest of the stress; what is positive is $E$, the integral of $\operatorname{tr}(F\wedge\star F)$, which is $8\pi^{2}/g_{4}^{2}=2\pi/\alpha_{4}$ per unit and does not depend on the box.
+**with $\vec B=\pm\vec E$.** The two statements are not in conflict, because the energy is the topological charge's and not the stress's. $T_{00}$ vanishes with the rest of the stress; what is positive is $E$, the integral of $\operatorname{tr}(F\wedge\star F)$, which is $8\pi^{2}/g_{4}^{2}=2\pi/\alpha_{4}$ per unit and does not depend on the box.
 
 So the pressure is zero and the energy is positive. A gas of such units at density $n$ has $\varepsilon=n\cdot 2\pi/\alpha_{4}$ and $p=0$: **a dust**.
 
@@ -44,7 +44,7 @@ The trace vanishes for the ordinary reason too, which is why the two articles ag
 A vacuum energy has a stress proportional to the metric; this does not.
 
 $$
-T^{\mu\nu}_{\text{vac}}=-\varepsilon_{\mathrm{vac}}\,\eta^{\mu\nu}\ (w=-1)\qquad\text{against}\qquad T^{\mu\nu}_{\text{unit}}=0\ (w=0).
+T_{\text{vac},\mu\nu}=-\varepsilon_{\mathrm{vac}}\,(\eta^{-1})_{\mu\nu}\ (w=-1)\qquad\text{against}\qquad T_{\text{unit},\mu\nu}=0\ (w=0).
 $$
 
 The two differ in the pressure's sign and in the pressure's existence. A $\theta$-vacuum would give the first, and this phase has no $\theta$ dependence at all: $\theta_{4}$ is a total derivative by the census and removable again by a chiral rotation of the sixteen massless Weyl fields. So the sector's energy cannot be the $\theta$-dependent vacuum energy, and its equation of state cannot be $-1$.
@@ -63,7 +63,7 @@ A hypothetical gas with a box-dependent measure. If the moduli measure depended 
 
 ## Checks
 
-1. $T^{\mu\nu}=0$ pointwise for $F=\pm\tilde F$, so $p=-\partial E/\partial V\vert_{N}=0$; the energy is the topological charge's and is not $\int T^{00}$.
+1. $T_{\mu\nu}=0$ pointwise for $F=\pm\tilde F$, so $p=-\partial E/\partial V\vert_{N}=0$; the energy is the topological charge's and is not $\int T_{00}$.
 2. $\varepsilon_{\text{unit}}=8\pi^{2}/g_{4}^{2}=2\pi/\alpha_{4}$.
 3. $w=p/\varepsilon=0$ against a vacuum's $w=-1$.
 4. $\theta_{4}$ is a total derivative and is removable by a chiral rotation, so no $\theta$-dependent energy exists.
@@ -80,7 +80,7 @@ A pressure would require the moduli measure's volume dependence, which requires 
 
 | symbol | meaning |
 |---|---|
-| $T^{\mu\nu}_{\text{unit}}$ | the stress of one (anti-)self-dual unit, identically zero |
+| $T_{\text{unit},\mu\nu}$ | the stress of one (anti-)self-dual unit, identically zero |
 | $2\pi/\alpha_{4}$ | the energy per unit, $8\pi^{2}/g_{4}^{2}$ |
 | $w=0$ | the equation-of-state parameter of a dust |
 | $n$ | the number density, exponentially small |

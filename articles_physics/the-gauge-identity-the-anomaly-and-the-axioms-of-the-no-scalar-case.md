@@ -89,7 +89,7 @@ the case's version of $\pi^{0}\to\gamma\gamma$, with fifteen Goldstones instead 
 **The Ward identity.** For the fermion–gauge vertex,
 
 $$
-q_{\imath}\Gamma^{\imath}_{a}(p+q,p)=g_{4}t_{a}\Bigl[S^{-1}(p+q)-S^{-1}(p)\Bigr],
+q_{\imath}\Gamma_{\imath,a}(p+q,p)=g_{4}t_{a}\Bigl[S^{-1}(p+q)-S^{-1}(p)\Bigr],
 $$
 
 with $S$ the massless fermion propagator. The right-hand side is the difference of two inverse propagators,
@@ -118,7 +118,7 @@ cited.
 
 **Why the singlet and the non-singlet differ.** The singlet axial current's divergence is
 $\propto\sum_{f}F\tilde F$ with the sum over Weyl fields; the non-singlet's carries
-$\operatorname{tr}(t_{a}\{t_{b},t_{c}\})$-type coefficients and is anomalous as well, because the $d^{ab}$
+$\operatorname{tr}(t_{a}\{t_{b},t_{c}\})$-type coefficients and is anomalous as well, because the $d_{ab}$
 tensor is nonzero for $\mathrm{SU}(4)$. What distinguishes the two is not a trace — every generator is traceless
 — but the tensor that multiplies the triangle.
 
@@ -214,7 +214,7 @@ chiral theory's.
 7. Single-valuedness is idle in the case, not violated.
 8. What would break: a chiral arrangement, not a smaller content.
 9. The axial coefficient counts eight Weyl fields; the rotation shifts $\theta_{4}$ by $8\alpha$.
-10. The non-singlet axial current is anomalous through $d^{ab}$, not through a trace: every generator is
+10. The non-singlet axial current is anomalous through $d_{ab}$, not through a trace: every generator is
     traceless.
 
 ## Summary

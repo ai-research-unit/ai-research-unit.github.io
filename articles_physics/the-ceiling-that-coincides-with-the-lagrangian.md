@@ -134,13 +134,13 @@ not a limit of a classical term; it is the absence of one.
 ## The Trace, Which Is Where the Breaking Lives
 
 **The dilatation current.** For a display whose rows are all marginal, Noether's construction gives a conserved
-dilatation current, $J^{\imath}=r_{\jmath}T^{\imath\jmath}$, whose conservation is the tracelessness of the
+dilatation current, $J_{\imath}=r_{\jmath}T_{\imath\jmath}$, whose conservation is the tracelessness of the
 energy-momentum tensor. That is a classical statement and it holds on shell for the two rows.
 
 **The one-loop trace.** The regulator breaks the invariance, and the anomaly writes the breaking as
 
 $$
-T^{\imath}_{\ \imath}=\frac{b_{0}}{32\pi^{2}}F_{a,\imath\jmath}F_{a,\imath\jmath},
+T_{\imath,\imath}=\frac{b_{0}}{32\pi^{2}}F_{a,\imath\jmath}F_{a,\imath\jmath},
 $$
 
 with $b_{0}=12$ in this case. There is no other term: no scalar mass term contributes, because there is no scalar,

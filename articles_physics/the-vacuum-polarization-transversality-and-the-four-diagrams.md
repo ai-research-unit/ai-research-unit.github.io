@@ -9,16 +9,16 @@
 
 **The standing.** Standard theory in the corpus's notation. The only framework content is the notation itself and the statement that this computation, being a dimensional-regularisation computation, is not an object of the algebra — [the counterterm article](the-beta-function-as-the-residue-of-a-counterterm-scheme-dependence-and-the-running-coupling.html)'s scheme paragraph applies here without change.
 
-**What is computed and what is quoted.** The transversality theorem is derived. The gauge-plus-ghost coefficient is computed in the Feynman gauge and quoted as one number, $-\frac53C_A$ in the normalisation $\Pi^{\mu\nu}=\frac{g^{2}}{16\pi^{2}}\delta_{ab}(q^{2}g^{\mu\nu}-q^{\mu}q^{\nu})\pi/\bar\epsilon$. The matter diagrams are [the next article](the-fermion-and-scalar-loops-weyl-dirac-majorana-and-the-count-of-states.html)'s, and the assembly is [the one after](assembling-the-coefficient-a-check-ladder-that-is-not-self-certifying.html)'s. What this article refuses to do is attribute a definite fraction of the $\frac{11}{3}$ to the three-gluon loop, a definite fraction to the seagull, and a definite fraction to the ghost: those attributions move under a change of gauge and under a change of intermediate bookkeeping, and only the sum is invariant.
+**What is computed and what is quoted.** The transversality theorem is derived. The gauge-plus-ghost coefficient is computed in the Feynman gauge and quoted as one number, $-\frac53C_A$ in the normalisation $\Pi_{\mu\nu}=\frac{g^{2}}{16\pi^{2}}\delta_{ab}(q^{2}(g^{-1})_{\mu\nu}-q_{\mu}q_{\nu})\pi/\bar\epsilon$. The matter diagrams are [the next article](the-fermion-and-scalar-loops-weyl-dirac-majorana-and-the-count-of-states.html)'s, and the assembly is [the one after](assembling-the-coefficient-a-check-ladder-that-is-not-self-certifying.html)'s. What this article refuses to do is attribute a definite fraction of the $\frac{11}{3}$ to the three-gluon loop, a definite fraction to the seagull, and a definite fraction to the ghost: those attributions move under a change of gauge and under a change of intermediate bookkeeping, and only the sum is invariant.
 
 ## The Object
 
-**The two-point function.** Write the gauge field's one-loop self-energy as $\Pi^{\mu\nu}_{ab}(q)$, the sum of the one-particle-irreducible diagrams with two external gauge legs, external momentum $q$, and colour indices $a,b$. The full propagator is the inverse of the tree-level operator plus this correction, so the correction's divergent part is what a field-strength counterterm must cancel.
+**The two-point function.** Write the gauge field's one-loop self-energy as $\Pi_{\mu\nu,ab}(q)$, the sum of the one-particle-irreducible diagrams with two external gauge legs, external momentum $q$, and colour indices $a,b$. The full propagator is the inverse of the tree-level operator plus this correction, so the correction's divergent part is what a field-strength counterterm must cancel.
 
-**The structures available.** Lorentz invariance and the conservation of the external current allow only two tensors built from $q$ and the metric, $q^{\mu}q^{\nu}$ and $q^{2}g^{\mu\nu}$; colour invariance allows only $\delta_{ab}$ for a simple group, since the only invariant two-index tensor is the Killing form. Hence
+**The structures available.** Lorentz invariance and the conservation of the external current allow only two tensors built from $q$ and the metric, $q_{\mu}q_{\nu}$ and $q^{2}(g^{-1})_{\mu\nu}$; colour invariance allows only $\delta_{ab}$ for a simple group, since the only invariant two-index tensor is the Killing form. Hence
 
 $$
-\Pi^{\mu\nu}_{ab}(q)=\delta_{ab}\left[\left(q^{2}g^{\mu\nu}-q^{\mu}q^{\nu}\right)\Pi(q^{2})+q^{\mu}q^{\nu}\,\Pi_{\mathrm{long}}(q^{2})\right],
+\Pi_{\mu\nu,ab}(q)=\delta_{ab}\left[\left(q^{2}(g^{-1})_{\mu\nu}-q_{\mu}q_{\nu}\right)\Pi(q^{2})+q_{\mu}q_{\nu}\,\Pi_{\mathrm{long}}(q^{2})\right],
 $$
 
 with two scalar functions, not eleven.
@@ -26,16 +26,16 @@ with two scalar functions, not eleven.
 **Gauge invariance fixes the second.** The Slavnov–Taylor identity — the Ward identity of the gauge symmetry, in the form that survives the gauge fixing — states
 
 $$
-q_{\mu}\Pi^{\mu\nu}_{ab}(q)=0 ,
+q_{\mu}\Pi_{\mu\nu,ab}(q)=0 ,
 $$
 
-and applying $q_\mu$ to the decomposition gives $q^{\nu}q^{2}\Pi_{\mathrm{long}}=0$, so $\Pi_{\mathrm{long}}=0$ for $q^{2}\neq0$. The whole one-loop self-energy is therefore one function of one variable:
+and applying $q_\mu$ to the decomposition gives $q_{\nu}q^{2}\Pi_{\mathrm{long}}=0$, so $\Pi_{\mathrm{long}}=0$ for $q^{2}\neq0$. The whole one-loop self-energy is therefore one function of one variable:
 
 $$
-\boxed{\;\Pi^{\mu\nu}_{ab}(q)=\delta_{ab}\left(q^{2}g^{\mu\nu}-q^{\mu}q^{\nu}\right)\Pi(q^{2})\;}
+\boxed{\;\Pi_{\mu\nu,ab}(q)=\delta_{ab}\left(q^{2}(g^{-1})_{\mu\nu}-q_{\mu}q_{\nu}\right)\Pi(q^{2})\;}
 $$
 
-**What transversality means physically.** A term proportional to $q^{\mu}q^{\nu}$ in the self-energy is, after the propagator is resummed, a shift of the gauge field's mass: the gauge field would acquire a mass term of the form $\frac12m^{2}A^{2}$ with $m^{2}\propto\Pi_{\mathrm{long}}(0)$. Transversality is the statement that the mass stays zero, and it is not automatic: it is a consequence of the symmetry, and a regulator that breaks the symmetry breaks it. That is the sharpest reason [the counterterm article](the-beta-function-as-the-residue-of-a-counterterm-scheme-dependence-and-the-running-coupling.html) uses dimensional regularisation, and the sharpest reason a cutoff computation of this diagram has to restore the identity by hand before it can quote a coefficient.
+**What transversality means physically.** A term proportional to $q_{\mu}q_{\nu}$ in the self-energy is, after the propagator is resummed, a shift of the gauge field's mass: the gauge field would acquire a mass term of the form $\frac12m^{2}A^{2}$ with $m^{2}\propto\Pi_{\mathrm{long}}(0)$. Transversality is the statement that the mass stays zero, and it is not automatic: it is a consequence of the symmetry, and a regulator that breaks the symmetry breaks it. That is the sharpest reason [the counterterm article](the-beta-function-as-the-residue-of-a-counterterm-scheme-dependence-and-the-running-coupling.html) uses dimensional regularisation, and the sharpest reason a cutoff computation of this diagram has to restore the identity by hand before it can quote a coefficient.
 
 **Why the divergence does not depend on the external momentum.** The pole is a property of the loop integral's ultraviolet region, where $k\gg q$; in that region the integrand is the same for every $q$, so the residue is $q$-independent and multiplies the transverse tensor. That is why one number, and not a function, is what a counterterm needs.
 
@@ -62,7 +62,7 @@ Three carry $C_A$ and one carries the matter index. That split is the origin of 
 
 - **complex**: a complex scalar's loop is the loop of two real scalars, so a complex adjoint scalar contributes $-\frac13C_A$ to the coefficient, twice the $-\frac16C_A$ of a real adjoint;
 - **anticommuting**: a closed loop of a fermionic field carries an extra minus relative to a bosonic one, the same minus that makes a fermion loop screen;
-- **one momentum**: the ghost-gluon vertex is $gf^{ab}k^{\mu}$ — *one* power of momentum, where a scalar's $ig(2k+q)^{\mu}$ carries the sum of the two momenta at the vertex — and the projected coefficient is therefore half a scalar's.
+- **one momentum**: the ghost-gluon vertex is $gf_{ab}k_{\mu}$ — *one* power of momentum, where a scalar's $ig(2k+q)_{\mu}$ carries the sum of the two momenta at the vertex — and the projected coefficient is therefore half a scalar's.
 
 The product of the three is $(+2)\times(-1)\times(\frac12)=-1$: the ghost contributes $+\frac16C_A$ where a *real* adjoint scalar contributes $-\frac16C_A$, and $+\frac16$ against a complex adjoint scalar's $-\frac13$. It therefore adds to the antiscreening instead of screening, at half a scalar's rate. In the coefficient this is the statement that the ghost enters with the gluon's sign and half a scalar's size: an attribution that gives the ghost $+\frac16C_A$ and the gauge side the remaining $\frac{21}{6}C_A$ — of which $\frac32$ is the three-gluon loop and $2$ the vertex and field strength — is the conventional one, and like every other split of the $\frac{11}{3}$ it is a bookkeeping choice rather than a measurement. The sign and the total are the physics; the split is not. A reader who drops the ghost's minus and keeps its size — "a scalar, so it screens, at half strength" — obtains $\frac{10}{3}C_A$ in place of $\frac{11}{3}C_A$, and pure Yang–Mills fails its own check at $\mathrm{SU}(3)$: $10$ in place of $11$. A reader who also forgets the half, treating the ghost as a full complex adjoint scalar, obtains $\frac{19}{6}C_A$ and $9.5$.
 
@@ -101,7 +101,7 @@ which is the gauge row of [the hub's table](the-one-loop-coefficient-one-formula
 ## Checks
 
 1. **The tensor count.** Two Lorentz structures, one colour structure, and transversality kills one Lorentz structure: one function.
-2. **The Ward identity.** $q_{\mu}(q^{2}g^{\mu\nu}-q^{\mu}q^{\nu})=q^{\nu}q^{2}-q^{2}q^{\nu}=0$: the transverse tensor is annihilated identically, so the surviving term is the one the identity permits.
+2. **The Ward identity.** $q_{\mu}(q^{2}(g^{-1})_{\mu\nu}-q_{\mu}q_{\nu})=q_{\nu}q^{2}-q^{2}q_{\nu}=0$: the transverse tensor is annihilated identically, so the surviving term is the one the identity permits.
 3. **The ghost's sign.** A complex anticommuting loop has one minus; it adds to antiscreening, and giving it a scalar's sign instead gives $3C_A$ — $9$ at $\mathrm{SU}(3)$ — in place of $\frac{11}{3}C_A$ — $11$: a check that fails loudly.
 4. **The gauge coefficient.** $\pi_{\text{gauge+ghost}}=-\frac53C_A$; $b_{0}=2C_A-\pi=\frac{11}{3}C_A$ at $C_A=3$ gives $11$.
 5. **The seagull.** Scaleless in dimensional regularisation, nonzero in a cutoff, required by the Ward identity in both: the three statements are consistent and the article states them separately.
@@ -117,7 +117,7 @@ The self-energy's $-\frac53C_A$ and the coefficient's $+\frac{11}{3}C_A$ differ 
 
 | symbol | meaning |
 | --- | --- |
-| $\Pi^{\mu\nu}_{ab}(q)$ | the one-loop gauge self-energy |
+| $\Pi_{\mu\nu,ab}(q)$ | the one-loop gauge self-energy |
 | $\Pi(q^{2})$ | its single transverse function |
 | $\pi$ | the coefficient of $1/\bar\epsilon$ in $\Pi$, in units of $\frac{g^{2}}{16\pi^{2}}$; $Z_3=1-\pi a$ |
 | $\pi_{3g},\pi_{\text{seagull}},\pi_{\text{ghost}}$ | the three gauge-sector pieces, scheme-dependent individually |

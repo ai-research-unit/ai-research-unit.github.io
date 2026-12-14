@@ -27,7 +27,7 @@ The vacuum is the zero matrix, and the classical stress is zero identically. The
 
 The sentence that is easy to lose. *The primordial vacuum carries no classical stress at all.* The companion article's ledger states it as the row classical vacuum stress: $0$ identically above VR, nonzero below; this article is the row read from above. The sharp difference between the two phases is not the trace anomaly against the potential. It is that the broken vacuum has a classical source and the primordial vacuum has none, so above VR the vacuum's source is purely quantum.
 
-**What this article establishes.** That the minimum of the potential is at $\Xi=0$ for $\mu_{\Xi}>0$, $\mu_{s}>0$ with a bounded quartic; that $V(0)=0$ in the model's normalisation; that the stress of the matrix scalar vanishes at that minimum component by component; that the classical trace vanishes with it; that the trace anomaly is a quantum term proportional to $F_{\imath\jmath}F^{\imath\jmath}$ and is therefore not a vacuum source; that the vacuum energy above VR is the zero-point sum at one loop, which [Minimal Coupling at One Loop](minimal-coupling-at-one-loop-the-primordial-model-on-a-frame-the-curvature-potential-and-the-vacuum-energy.html) computes; and that the Hermitian direction $D=\operatorname{diag}(-3,1,1,1)$ is one the order parameter could take while the generator $iD=\operatorname{diag}(-3i,i,i,i)$ sits in the algebra at $\operatorname{tr}D^{2}=12$, and that the vacuum at the origin selects neither.
+**What this article establishes.** That the minimum of the potential is at $\Xi=0$ for $\mu_{\Xi}>0$, $\mu_{s}>0$ with a bounded quartic; that $V(0)=0$ in the model's normalisation; that the stress of the matrix scalar vanishes at that minimum component by component; that the classical trace vanishes with it; that the trace anomaly is a quantum term proportional to $F_{\imath\jmath}F_{\imath\jmath}$ and is therefore not a vacuum source; that the vacuum energy above VR is the zero-point sum at one loop, which [Minimal Coupling at One Loop](minimal-coupling-at-one-loop-the-primordial-model-on-a-frame-the-curvature-potential-and-the-vacuum-energy.html) computes; and that the Hermitian direction $D=\operatorname{diag}(-3,1,1,1)$ is one the order parameter could take while the generator $iD=\operatorname{diag}(-3i,i,i,i)$ sits in the algebra at $\operatorname{tr}D^{2}=12$, and that the vacuum at the origin selects neither.
 
 What this article does not establish. It does not compute the one-loop vacuum energy, does not fix the cosmological constant, and does not derive the potential's coefficients. It states what the vacuum is and what it sources, and it separates the classical statement from the quantum one.
 
@@ -119,7 +119,7 @@ $$
 \Theta_{\imath\jmath}=\frac{2}{\sqrt{|g|}}\frac{\delta S_{\mathrm{matter}}}{\delta g_{\imath\jmath}},
 $$
 
-the Hilbert tensor of the Gram metric, as [Matter Into the Frame](matter-into-the-frame-the-variation-that-defines-the-source.html) establishes it and checks it on two independent frames. The closed form $G_{\imath\jmath}\mathcal L+2\partial\mathcal L/\partial G^{\imath\jmath}$ reproduces it once the signature's sign is carried correctly, and the corpus's authority is the frame derivative, not the closed form: the check is a finite difference against $\delta S/\delta E_{\imath a}$, exact to $1.1\times10^{-10}$.
+the Hilbert tensor of the Gram metric, as [Matter Into the Frame](matter-into-the-frame-the-variation-that-defines-the-source.html) establishes it and checks it on two independent frames. The closed form $G_{\imath\jmath}\mathcal L+2\partial\mathcal L/\partial G_{\imath\jmath}$ reproduces it once the signature's sign is carried correctly, and the corpus's authority is the frame derivative, not the closed form: the check is a finite difference against $\delta S/\delta E_{\imath a}$, exact to $1.1\times10^{-10}$.
 
 **One convention, stated once.** In the all-low reading of the sectoral articles — the reading in which $\rho$ and $p$ are the diagonal entries — the same tensor is
 
@@ -136,7 +136,7 @@ For the matrix scalar the derivative is a commutator and the trace is over the i
 $$
 \Theta_{\imath\jmath}=\operatorname{tr}\bigl(D_{\imath}\Xi\,D_{\jmath}\Xi\bigr)+g_{\imath\jmath}\mathcal L_{\Xi},
 \qquad
-\mathcal L_{\Xi}=-\operatorname{tr}\bigl(D_{\imath}\Xi\,D^{\imath}\Xi\bigr)-V(\Xi),
+\mathcal L_{\Xi}=-\operatorname{tr}\bigl(D_{\imath}\Xi\,D_{\imath}\Xi\bigr)-V(\Xi),
 $$
 
 **with $D_{\imath}\Xi=\partial_{\imath}\Xi-ig_{4}[A_{\imath},\Xi]$.** This display and the scalar display above it are in the same all-low convention, so the two may be added term by term without a sign adjustment. The first term is the gradient of the order parameter; the second is the Lagrangian's own contribution, and at the vacuum it is the potential's value with a minus. The sign question that the first term raises does not arise at the vacuum, because that term is zero there — which is why this article's conclusion is convention-free even though its display is not.
@@ -176,7 +176,7 @@ $$
 
 The fermion field written ψ in the literature is $\tilde\Xi_f$ here, and its bilinear is $\bar{\tilde\Xi}_f\tilde\Xi_f$.
 
-The fermion term's sign is the all-low reading of the same convention as $\Theta_{\imath\jmath}$, and it is the sign that makes a massive fermion contribute negatively to the vacuum energy, as a fermionic zero-point sum does. The term is absent above VR because the fermions are massless there, and absent at the vacuum because $\langle\bar{\tilde\Xi}\tilde\Xi\rangle=0$, so no conclusion here depends on the convention. At the vacuum the first two terms are absent as well. The gauge trace vanishes classically for every configuration, because $F_{\imath n}F_{\jmath}{}^{n}-\tfrac14g_{\imath\jmath}F^{2}$ is traceless in four dimensions. So the classical trace above VR is the scalar's alone, and at the vacuum the scalar's is zero.
+The fermion term's sign is the all-low reading of the same convention as $\Theta_{\imath\jmath}$, and it is the sign that makes a massive fermion contribute negatively to the vacuum energy, as a fermionic zero-point sum does. The term is absent above VR because the fermions are massless there, and absent at the vacuum because $\langle\bar{\tilde\Xi}\tilde\Xi\rangle=0$, so no conclusion here depends on the convention. At the vacuum the first two terms are absent as well. The gauge trace vanishes classically for every configuration, because $F_{\imath n}F_{\jmath,n}-\tfrac14g_{\imath\jmath}F^{2}$ is traceless in four dimensions. So the classical trace above VR is the scalar's alone, and at the vacuum the scalar's is zero.
 
 The quantum trace is a different object, and it is not a vacuum source. The trace anomaly is
 
@@ -185,7 +185,7 @@ $$
 \frac{\beta(g_{4})}{2g_{4}}\sum_{a,\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}G_{a,\imath\jmath}G_{a,\imath\jmath},
 $$
 
-proportional to $F_{\imath\jmath}F^{\imath\jmath}$ and therefore zero on a configuration with $F=0$. At the perturbative vacuum the field strength is zero, so the anomaly is zero there; a nonperturbative condensate with $\langle F^{2}\rangle\neq0$ would be a separate quantum contribution, and the corpus does not compute one. The anomaly is a quantum trace at nonzero field strength, not a classical vacuum stress. Its coefficient above VR is the same $b_{0}$ that makes the force asymptotically free:
+proportional to $F_{\imath\jmath}F_{\imath\jmath}$ and therefore zero on a configuration with $F=0$. At the perturbative vacuum the field strength is zero, so the anomaly is zero there; a nonperturbative condensate with $\langle F^{2}\rangle\neq0$ would be a separate quantum contribution, and the corpus does not compute one. The anomaly is a quantum trace at nonzero field strength, not a classical vacuum stress. Its coefficient above VR is the same $b_{0}$ that makes the force asymptotically free:
 
 $$
 b_{0}=\frac{34}{3},\qquad

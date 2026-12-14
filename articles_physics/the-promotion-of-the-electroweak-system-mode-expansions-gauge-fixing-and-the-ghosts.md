@@ -7,29 +7,29 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 
 ## Introduction
 
-**The claim.** Promoting the classical Electroweak Model to a quantum system requires mode expansions for four gauge connections, one scalar doublet and twelve fermion species, and a gauge-fixing procedure for the four electroweak generators. In the $R_\xi$ family the quadratic gauge-fixing terms are $-\frac{1}{2\xi_W}(\partial^\mu W^a_\mu)^2-\frac{1}{2\xi_B}(\partial^\mu B_\mu)^2$ before mixing; after rotation they fix the $W,Z,A$ propagators. Three $\mathrm{SU}(2)_L$ Faddeev–Popov ghosts $c^a$ are required; the abelian hypercharge ghost decouples. There are no colour ghosts and no colour modes because colour is not gauged.
+**The claim.** Promoting the classical Electroweak Model to a quantum system requires mode expansions for four gauge connections, one scalar doublet and twelve fermion species, and a gauge-fixing procedure for the four electroweak generators. In the $R_\xi$ family the quadratic gauge-fixing terms are $-\frac{1}{2\xi_W}(\partial_{\mu} W_{a,\mu})^2-\frac{1}{2\xi_B}(\partial_{\mu} B_\mu)^2$ before mixing; after rotation they fix the $W,Z,A$ propagators. Three $\mathrm{SU}(2)_L$ Faddeev–Popov ghosts $c_{a}$ are required; the abelian hypercharge ghost decouples. There are no colour ghosts and no colour modes because colour is not gauged.
 
 **The answer.**
 
 $$
 \boxed{\;
-\mathcal L_{\mathrm{gf}}=-\frac{1}{2\xi_W}\big(\partial^\mu W^a_\mu\big)^2-\frac{1}{2\xi_B}\big(\partial^\mu B_\mu\big)^2
+\mathcal L_{\mathrm{gf}}=-\frac{1}{2\xi_W}\big(\partial_{\mu} W_{a,\mu}\big)^2-\frac{1}{2\xi_B}\big(\partial_{\mu} B_\mu\big)^2
 \;\longrightarrow\;
--\frac{1}{2\xi_W}|\partial^\mu W^\pm_\mu|^2-\frac{1}{2\xi_Z}(\partial^\mu Z_\mu)^2-\frac{1}{2\xi_A}(\partial^\mu A_\mu)^2 ;
+-\frac{1}{2\xi_W}|\partial_{\mu} W^\pm_\mu|^2-\frac{1}{2\xi_Z}(\partial_{\mu} Z_\mu)^2-\frac{1}{2\xi_A}(\partial_{\mu} A_\mu)^2 ;
 \;}
 $$
 
-with three ghosts $c^a$ ($a=1,2,3$) of the $\mathrm{SU}(2)_L$ factor and no physical ghost states.
+with three ghosts $c_{a}$ ($a=1,2,3$) of the $\mathrm{SU}(2)_L$ factor and no physical ghost states.
 
 ## Mode Expansions
 
 The free fields are expanded in plane waves after symmetry breaking. For the massive vectors,
 
 $$
-W^\pm_\mu(x)=\int\frac{d^3p}{(2\pi)^3\sqrt{2E_p}}\sum_{\lambda=0}^3\big(a^\pm_{p,\lambda}\epsilon_\mu^\lambda(p)e^{-ip\cdot x}+a^{\pm\dagger}_{p,\lambda}\epsilon_\mu^{\lambda*}(p)e^{ip\cdot x}\big),
+W^\pm_\mu(x)=\int\frac{d^3p}{(2\pi)^3\sqrt{2E_p}}\sum_{\lambda=0}^3\big(a^\pm_{p,\lambda}\epsilon_{\mu,\lambda}(p)e^{-ip\cdot x}+a^{\pm\dagger}_{p,\lambda}\epsilon_{\mu,\lambda}^{*}(p)e^{ip\cdot x}\big),
 $$
 
-with $p^2=M_W^2$ and $\epsilon_\mu^\lambda p^\mu=0$; the three physical polarisations are the two transverse and one longitudinal. The longitudinal mode is the eaten Goldstone. The $Z$ expansion is the same with $M_Z$; the photon has $M_A=0$ and two transverse polarisations. The scalar expands as
+with $p^2=M_W^2$ and $\epsilon_{\mu,\lambda} p_{\mu}=0$; the three physical polarisations are the two transverse and one longitudinal. The longitudinal mode is the eaten Goldstone. The $Z$ expansion is the same with $M_Z$; the photon has $M_A=0$ and two transverse polarisations. The scalar expands as
 
 $$
 h(x)=\int\frac{d^3p}{(2\pi)^3\sqrt{2E_p}}\big(a_{p}e^{-ip\cdot x}+a_p^\dagger e^{ip\cdot x}\big),\qquad p^2=m_h^2,
@@ -39,11 +39,11 @@ and the three Goldstones $G^\pm,G^0$ appear in a covariant gauge with masses $\s
 
 ## Gauge Fixing and Ghosts
 
-The gauge-fixing terms break the local gauge invariance of the quadratic action. The Faddeev–Popov determinant is represented by Grassmann ghosts $c^a$ (adjoint of $\mathrm{SU}(2)_L$) and $\eta$ (hypercharge ghost). Because the hypercharge factor is abelian, its ghost has no gauge interaction and decouples in the perturbative S-matrix. The $\mathrm{SU}(2)_L$ ghosts couple to $W$ and to the scalar doublet through the BRST variation of the gauge-fixing condition.
+The gauge-fixing terms break the local gauge invariance of the quadratic action. The Faddeev–Popov determinant is represented by Grassmann ghosts $c_{a}$ (adjoint of $\mathrm{SU}(2)_L$) and $\eta$ (hypercharge ghost). Because the hypercharge factor is abelian, its ghost has no gauge interaction and decouples in the perturbative S-matrix. The $\mathrm{SU}(2)_L$ ghosts couple to $W$ and to the scalar doublet through the BRST variation of the gauge-fixing condition.
 
 | sector | fields | gauge-fixing parameter | ghost | physical states |
 |---|---|---|---|---|
-| $\mathrm{SU}(2)_L$ | $W^1,W^2,W^3$ | $\xi_W$ | $c^1,c^2,c^3$ | $3\times3=9$ (after eating Goldstones) |
+| $\mathrm{SU}(2)_L$ | $W_{1},W_{2},W_{3}$ | $\xi_W$ | $c^1,c^2,c^3$ | $3\times3=9$ (after eating Goldstones) |
 | $\mathrm{U}(1)_Y$ | $B$ | $\xi_B$ | one decoupled ghost | $2$ (photon) |
 | scalar | $H$ | $\xi$-dependent Goldstone masses | none of its own | $1$ (Higgs) |
 | fermions | $12$ species, colour mult. $3$ on quarks | — | — | spin states |
@@ -64,19 +64,19 @@ The central relation of the article is
 
 $$
 \boxed{\;
-\mathcal L_{\mathrm{gf}}=-\frac{1}{2\xi_W}\big(\partial^\mu W^a_\mu\big)^2-\frac{1}{2\xi_B}\big(\partial^\mu B_\mu\big)^2
+\mathcal L_{\mathrm{gf}}=-\frac{1}{2\xi_W}\big(\partial_{\mu} W_{a,\mu}\big)^2-\frac{1}{2\xi_B}\big(\partial_{\mu} B_\mu\big)^2
 \;\longrightarrow\;
--\frac{1}{2\xi_W}|\partial^\mu W^\pm_\mu|^2-\frac{1}{2\xi_Z}(\partial^\mu Z_\mu)^2-\frac{1}{2\xi_A}(\partial^\mu A_\mu)^2 ;
+-\frac{1}{2\xi_W}|\partial_{\mu} W^\pm_\mu|^2-\frac{1}{2\xi_Z}(\partial_{\mu} Z_\mu)^2-\frac{1}{2\xi_A}(\partial_{\mu} A_\mu)^2 ;
 \;}
 $$
 
-The conventions are those fixed at the head of the category: the gauge group is $\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$ with four connections $W^1,W^2,W^3,B$; the fermion list is twelve species with colour entering only as multiplicity three on every quark line; the scalar is one complex doublet $H$ with $Y_H=1/2$; and the truncation is dimension four. No colour connection is present, so no colour generator can be contracted and no colour vertex exists. Every equation below is dimensionless in the Original Planck Units, and every quark sum carries the explicit factor three.
+The conventions are those fixed at the head of the category: the gauge group is $\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$ with four connections $W_{1},W_{2},W_{3},B$; the fermion list is twelve species with colour entering only as multiplicity three on every quark line; the scalar is one complex doublet $H$ with $Y_H=1/2$; and the truncation is dimension four. No colour connection is present, so no colour generator can be contracted and no colour vertex exists. Every equation below is dimensionless in the Original Planck Units, and every quark sum carries the explicit factor three.
 
-**Step 1.** with three ghosts $c^a$ ($a=1,2,3$) of the $\mathrm{SU}(2)_L$ factor and no physical ghost states.
+**Step 1.** with three ghosts $c_{a}$ ($a=1,2,3$) of the $\mathrm{SU}(2)_L$ factor and no physical ghost states.
 
 **Step 2.** The free fields are expanded in plane waves after symmetry breaking. For the massive vectors,
 
-**Step 3.** with $p^2=M_W^2$ and $\epsilon_\mu^\lambda p^\mu=0$; the three physical polarisations are the two transverse and one longitudinal. The longitudinal mode is the eaten Goldstone. The $Z$ expansion is the same with $M_Z$; the photon has $M_A=0$ and two transverse polarisations. The scalar expands as
+**Step 3.** with $p^2=M_W^2$ and $\epsilon_{\mu,\lambda} p_{\mu}=0$; the three physical polarisations are the two transverse and one longitudinal. The longitudinal mode is the eaten Goldstone. The $Z$ expansion is the same with $M_Z$; the photon has $M_A=0$ and two transverse polarisations. The scalar expands as
 
 **Step 4.** and the three Goldstones $G^\pm,G^0$ appear in a covariant gauge with masses $\sqrt{\xi}M_{W,Z}$; they cancel against the longitudinal vector modes and ghosts. Fermions expand in spinor plane waves with $p^2=m_f^2$; quarks carry three identical copies, and neutrinos are massless Weyl modes in the minimal content.
 
@@ -87,7 +87,7 @@ The ledger records what the article counts and how each item enters the action.
 
 | item | entry in the Electroweak Model | colour role | status |
 |---|---|---|---|
-| gauge connections | $W^1,W^2,W^3,B$ (four real vectors) | none | kept |
+| gauge connections | $W_{1},W_{2},W_{3},B$ (four real vectors) | none | kept |
 | fermion species | six quark flavours and six lepton flavours | multiplicity $3$ on quarks only | kept |
 | scalar doublet | $H=(H^+,H^0)^T$, $Y=1/2$ | none | kept |
 | parameters | $g,g_{\mathrm Y},v,m_h$, nine fermion masses, four CKM parameters | none | $17$ total |
@@ -97,7 +97,7 @@ Applied to this article, the ledger gives: Mode Expansions, Gauge Fixing and the
 
 The count of parameters is stable under the choice of basis. One may use $(g,g_{\mathrm Y},v,m_h)$ or the equivalent broken-phase set $(e,M_W,M_Z,m_h)$ together with the tree-level relations $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$, $M_W=gv/2$ and $M_Z=M_W/\cos\theta_W$. The nine fermion masses and the four CKM parameters are common to both bases. A reader who changes basis must not add a parameter: the bases are invertible at tree level.
 
-The signs in the ledger follow from the covariant derivative $D_\mu=\partial_\mu-ig\tau^aW^a_\mu/2-ig_{\mathrm Y}YB_\mu$. The $\mathrm{SU}(2)_L$ generator is $T^a=\tau^a/2$ and the charge is $Q=T_3+Y$. In the broken basis the photon couples to $eQ$, the $Z$ to $g(T_3-\sin^2\theta_WQ)/\cos\theta_W$, and the $W^\pm$ to $g/\sqrt2$ acting on left-handed doublets. The quark current carries the extra factor three in the sum over degenerate colour copies; it carries no colour matrix.
+The signs in the ledger follow from the covariant derivative $D_\mu=\partial_\mu-ig\tau_{a}W_{a,\mu}/2-ig_{\mathrm Y}YB_\mu$. The $\mathrm{SU}(2)_L$ generator is $T_{a}=\tau_{a}/2$ and the charge is $Q=T_3+Y$. In the broken basis the photon couples to $eQ$, the $Z$ to $g(T_3-\sin^2\theta_WQ)/\cos\theta_W$, and the $W^\pm$ to $g/\sqrt2$ acting on left-handed doublets. The quark current carries the extra factor three in the sum over degenerate colour copies; it carries no colour matrix.
 
 ## Limits and Special Cases
 The article's statement is stable under the standard limiting operations of the category, and each limit removes a definite piece.
@@ -130,7 +130,7 @@ The article does not derive the numerical values of the couplings or masses; it 
 ## Summary of Notation
 | symbol | meaning in this article |
 |---|---|
-| $W^a_\mu$ | $\mathrm{SU}(2)_L$ connection, $a=1,2,3$ |
+| $W_{a,\mu}$ | $\mathrm{SU}(2)_L$ connection, $a=1,2,3$ |
 | $B_\mu$ | $\mathrm{U}(1)_Y$ connection |
 | $g$, $g_{\mathrm Y}$ | $\mathrm{SU}(2)_L$ and $\mathrm{U}(1)_Y$ couplings |
 | $\theta_W$ | weak mixing angle, $\tan\theta_W=g_{\mathrm Y}/g$ |

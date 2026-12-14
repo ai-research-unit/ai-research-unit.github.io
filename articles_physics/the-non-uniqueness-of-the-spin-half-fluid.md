@@ -57,7 +57,7 @@ Three names for densities are in use in the corpus, and they carry two distinct 
 | density | value | what it is |
 | --- | --- | --- |
 | marker density | $\rho_{\mathrm{num}}=\varrho^{2}$ | the scale squared; nothing conserves it on its own |
-| charge density | $\gamma\rho_{\mathrm{num}}$ | the temporal slot of the current, $J^{0}$; conserved by the transport equation |
+| charge density | $\gamma\rho_{\mathrm{num}}$ | the temporal slot of the current, $J_{0}$; conserved by the transport equation |
 | Hermitian norm | $\gamma\rho_{\mathrm{num}}$ | the form $\langle\tilde\Xi\rangle_{*}$; a scalar under the algebra's conjugations, and equal to the charge density |
 
 The two coincide as numbers, so a reader may take either; what differs is the object's type, a component of a four-vector against a form on the algebra. The choice that moves a number is the first: $\rho_{\mathrm{num}}$ against $\gamma\rho_{\mathrm{num}}$, and the factor between them is the motion's time dilation.

@@ -155,7 +155,7 @@ tree level, so the flux is the gauge and fermion parts and nothing else.
 traceless at tree level because the fermion is massless. Its tracelessness is
 the fluid's tree-level radiation equation of state read locally.
 
-**The conservation.** $\partial_{\imath}T^{\imath\jmath}=0$ holds on shell and is the fluid's energy continuity;
+**The conservation.** $\partial_{\imath}T_{\imath\jmath}=0$ holds on shell and is the fluid's energy continuity;
 at one loop the trace is the anomaly's, with $b_{0}=12$, and the conservation survives because the anomaly is a
 total derivative's coefficient and not a source.
 

@@ -7,36 +7,36 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 
 ## Introduction
 
-**The claim.** Varying the Electroweak Model action gives the coupled field equations: Yang–Mills equations for the four connections $W^a_\mu,B_\mu$, Dirac equations for the twelve fermion species with colour multiplicity three on quarks, and the Klein–Gordon equation for the scalar doublet. The currents on the right-hand sides are the electroweak currents of the matter fields. There are no colour equations because there is no colour connection.
+**The claim.** Varying the Electroweak Model action gives the coupled field equations: Yang–Mills equations for the four connections $W_{a,\mu},B_\mu$, Dirac equations for the twelve fermion species with colour multiplicity three on quarks, and the Klein–Gordon equation for the scalar doublet. The currents on the right-hand sides are the electroweak currents of the matter fields. There are no colour equations because there is no colour connection.
 
 **The answer.**
 
 $$
 \boxed{\;
-(D_\mu W^{\mu\nu})^a=g\,J^{a\nu},\qquad
-\partial_\mu B^{\mu\nu}=g_{\mathrm Y}J_Y^\nu,\qquad
+(D_\mu W_{\mu\nu})^a=g\,J_{a,\nu},\qquad
+\partial_\mu B_{\mu\nu}=g_{\mathrm Y}J_{Y,\nu},\qquad
 (\mathbf D-m_f)\psi_f=0,\qquad
-(D_\mu D^\mu H)+2\mu^2H-4\lambda(H^\dagger H)H=0 .
+(D_\mu D_{\mu} H)+2\mu^2H-4\lambda(H^\dagger H)H=0 .
 \;}
 $$
 
-Here $(D_\mu W^{\mu\nu})^a=\partial_\mu W^{a\mu\nu}+g\epsilon^{abc}W^b_\mu W^{c\mu\nu}$ is the gauge-covariant divergence, and $D_\mu$ on the scalar includes the electroweak connection.
+Here $(D_\mu W_{\mu\nu})^a=\partial_\mu W_{a,\mu\nu}+g\epsilon_{abc}W_{b,\mu} W_{c,\mu\nu}$ is the gauge-covariant divergence, and $D_\mu$ on the scalar includes the electroweak connection.
 
 ## Yang–Mills Equations
 
 For the $\mathrm{SU}(2)_L$ connection,
 
 $$
-\partial_\mu W^{a\mu\nu}+g\epsilon^{abc}W^b_\mu W^{c\mu\nu}=g J^{a\nu},
+\partial_\mu W_{a,\mu\nu}+g\epsilon_{abc}W_{b,\mu} W_{c,\mu\nu}=g J_{a,\nu},
 \qquad
-J^{a\nu}=\sum_q3\,\bar q\mathbf{g}_\nu\frac{\tau^a}{2}q+\sum_\ell\bar\ell\mathbf{g}_\nu\frac{\tau^a}{2}\ell+\frac{i}{2}\left(H^\dagger\tau^a D^\nu H-(D^\nu H)^\dagger\tau^aH\right)+\text{Goldstone terms}.
+J_{a,\nu}=\sum_q3\,\bar q\mathbf{g}_\nu\frac{\tau_{a}}{2}q+\sum_\ell\bar\ell\mathbf{g}_\nu\frac{\tau_{a}}{2}\ell+\frac{i}{2}\left(H^\dagger\tau_{a} D_{\nu} H-(D_{\nu} H)^\dagger\tau_{a}H\right)+\text{Goldstone terms}.
 $$
 
 For the hypercharge connection,
 
 $$
-\partial_\mu B^{\mu\nu}=g_{\mathrm Y}J_Y^\nu,\qquad
-J_Y^\nu=\sum_q3\,Y_q\bar q\mathbf{g}_\nu q+\sum_\ell Y_\ell\bar\ell\mathbf{g}_\nu\ell+\text{scalar hypercharge current}.
+\partial_\mu B_{\mu\nu}=g_{\mathrm Y}J_{Y,\nu},\qquad
+J_{Y,\nu}=\sum_q3\,Y_q\bar q\mathbf{g}_\nu q+\sum_\ell Y_\ell\bar\ell\mathbf{g}_\nu\ell+\text{scalar hypercharge current}.
 $$
 
 The left-hand sides are the covariant divergences of the curvatures. The right-hand sides contain the matter and scalar currents, which are conserved by the equations of motion and by gauge invariance. The non-abelian terms in the $W$ equation are the source of the nonlinear gauge self-interactions. The $B$ equation is abelian and has no self-interaction term. There is no colour current or colour equation: the colour factor three appears in the quark sums but acts on no generator.
@@ -48,7 +48,7 @@ For each fermion species $f$ (quarks carrying three copies),
 $$
 \left(\mathbf D-m_f\right)\psi_f=0,
 \qquad
-D_\mu=\partial_\mu-ig\frac{\tau^a}{2}W^a_\mu-ig_{\mathrm Y}YB_\mu .
+D_\mu=\partial_\mu-ig\frac{\tau_{a}}{2}W_{a,\mu}-ig_{\mathrm Y}YB_\mu .
 $$
 
 In the unbroken phase the fermion mass $m_f$ is zero, and the Dirac equation is chiral; the mass terms arise only after replacing $H$ by its vacuum expectation value through the Yukawa couplings. With the broken-phase fields, the Dirac equation contains the electromagnetic, charged-current and neutral-current couplings of [the current article](the-charged-current-and-neutral-current-pieces-of-the-electroweak-model.html). The equations for the quarks are identical in each of the three colour copies; there is no colour interaction and no colour charge.
@@ -56,18 +56,18 @@ In the unbroken phase the fermion mass $m_f$ is zero, and the Dirac equation is 
 The scalar doublet obeys
 
 $$
-D_\mu D^\mu H+2\mu^2H-4\lambda(H^\dagger H)H=0 ,
+D_\mu D_{\mu} H+2\mu^2H-4\lambda(H^\dagger H)H=0 ,
 \qquad
-D_\mu H=(\partial_\mu-ig\tau^aW^a_\mu/2-ig_{\mathrm Y}B_\mu/2)H .
+D_\mu H=(\partial_\mu-ig\tau_{a}W_{a,\mu}/2-ig_{\mathrm Y}B_\mu/2)H .
 $$
 
-Expanding around $H=(0,(v+h)/\sqrt2)^T$ gives the Klein–Gordon equation for $h$ with mass $m_h^2=2\lambda v^2$ and the Goldstone equations that are gauged away in unitary gauge. The three Goldstone directions satisfy $D_\mu D^\mu G=0$ at the minimum before gauge fixing; they become the longitudinal modes of the massive vectors.
+Expanding around $H=(0,(v+h)/\sqrt2)^T$ gives the Klein–Gordon equation for $h$ with mass $m_h^2=2\lambda v^2$ and the Goldstone equations that are gauged away in unitary gauge. The three Goldstone directions satisfy $D_\mu D_{\mu} G=0$ at the minimum before gauge fixing; they become the longitudinal modes of the massive vectors.
 
 ## Structure and Checks
 
 The system is a coupled set: the gauge fields source the fermion and scalar equations through $D_\mu$, and the fermion and scalar currents source the gauge equations. Gauge invariance relates the divergence of the currents to the equations of motion; in the quantum theory this becomes the Slavnov–Taylor identity. The equations are local and second order (first order for fermions), with no higher-derivative terms because the density is dimension four.
 
-The count is: four gauge-field equations (three $W^a$ and one $B$), twelve fermion species equations with colour multiplicity three on quarks, and one doublet equation (four real scalar components before gauge fixing). There is no colour field equation, no colour current and no strong topological term. The Standard Model's field-equation article keeps its colour equations; [the parent field-equation article](the-field-equations-of-the-standard-model-yang-mills-dirac-and-klein-gordon-on-its-own-fields.html) is the reference for the extra colour sector deleted here.
+The count is: four gauge-field equations (three $W_{a}$ and one $B$), twelve fermion species equations with colour multiplicity three on quarks, and one doublet equation (four real scalar components before gauge fixing). There is no colour field equation, no colour current and no strong topological term. The Standard Model's field-equation article keeps its colour equations; [the parent field-equation article](the-field-equations-of-the-standard-model-yang-mills-dirac-and-klein-gordon-on-its-own-fields.html) is the reference for the extra colour sector deleted here.
 
 Checks: the $W$ equation has the non-abelian term and the $B$ equation is abelian; fermion equations are chiral in the unbroken phase; scalar equation gives $m_h^2=2\lambda v^2$; every quark current carries factor three; the scalar hypercharge is $1/2$; no colour field appears.
 
@@ -78,22 +78,22 @@ The central relation of the article is
 
 $$
 \boxed{\;
-(D_\mu W^{\mu\nu})^a=g\,J^{a\nu},\qquad
-\partial_\mu B^{\mu\nu}=g_{\mathrm Y}J_Y^\nu,\qquad
+(D_\mu W_{\mu\nu})^a=g\,J_{a,\nu},\qquad
+\partial_\mu B_{\mu\nu}=g_{\mathrm Y}J_{Y,\nu},\qquad
 (\mathbf D-m_f)\psi_f=0,\qquad
-(D_\mu D^\mu H)+2\mu^2H-4\lambda(H^\dagger H)H=0 .
+(D_\mu D_{\mu} H)+2\mu^2H-4\lambda(H^\dagger H)H=0 .
 \;}
 $$
 
-The conventions are those fixed at the head of the category: the gauge group is $\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$ with four connections $W^1,W^2,W^3,B$; the fermion list is twelve species with colour entering only as multiplicity three on every quark line; the scalar is one complex doublet $H$ with $Y_H=1/2$; and the truncation is dimension four. No colour connection is present, so no colour generator can be contracted and no colour vertex exists. Every equation below is dimensionless in the Original Planck Units, and every quark sum carries the explicit factor three.
+The conventions are those fixed at the head of the category: the gauge group is $\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$ with four connections $W_{1},W_{2},W_{3},B$; the fermion list is twelve species with colour entering only as multiplicity three on every quark line; the scalar is one complex doublet $H$ with $Y_H=1/2$; and the truncation is dimension four. No colour connection is present, so no colour generator can be contracted and no colour vertex exists. Every equation below is dimensionless in the Original Planck Units, and every quark sum carries the explicit factor three.
 
-**Step 1.** Here $(D_\mu W^{\mu\nu})^a=\partial_\mu W^{a\mu\nu}+g\epsilon^{abc}W^b_\mu W^{c\mu\nu}$ is the gauge-covariant divergence, and $D_\mu$ on the scalar includes the electroweak connection.
+**Step 1.** Here $(D_\mu W_{\mu\nu})^a=\partial_\mu W_{a,\mu\nu}+g\epsilon_{abc}W_{b,\mu} W_{c,\mu\nu}$ is the gauge-covariant divergence, and $D_\mu$ on the scalar includes the electroweak connection.
 
 **Step 2.** The left-hand sides are the covariant divergences of the curvatures. The right-hand sides contain the matter and scalar currents, which are conserved by the equations of motion and by gauge invariance. The non-abelian terms in the $W$ equation are the source of the nonlinear gauge self-interactions.
 
 **Step 3.** In the unbroken phase the fermion mass $m_f$ is zero, and the Dirac equation is chiral; the mass terms arise only after replacing $H$ by its vacuum expectation value through the Yukawa couplings.
 
-**Step 4.** Expanding around $H=(0,(v+h)/\sqrt2)^T$ gives the Klein–Gordon equation for $h$ with mass $m_h^2=2\lambda v^2$ and the Goldstone equations that are gauged away in unitary gauge. The three Goldstone directions satisfy $D_\mu D^\mu G=0$ at the minimum before gauge fixing; they become the longitudinal modes of the massive vectors.
+**Step 4.** Expanding around $H=(0,(v+h)/\sqrt2)^T$ gives the Klein–Gordon equation for $h$ with mass $m_h^2=2\lambda v^2$ and the Goldstone equations that are gauged away in unitary gauge. The three Goldstone directions satisfy $D_\mu D_{\mu} G=0$ at the minimum before gauge fixing; they become the longitudinal modes of the massive vectors.
 
 **What the derivation fixes.** It fixes the coefficient structure, the signs and the counting of rows. It does not fix the numerical values of the seventeen parameters; those are inputs of the model, and the separate parameter articles record their measured values and scheme dependence. The derivation also does not introduce any colour-charged object: the deleted gluon fields, QCD vertex and $\theta_{\mathrm{QCD}}$ term are absent throughout, and the word colour in this article always means the multiplicity factor three.
 
@@ -102,7 +102,7 @@ The ledger records what the article counts and how each item enters the action.
 
 | item | entry in the Electroweak Model | colour role | status |
 |---|---|---|---|
-| gauge connections | $W^1,W^2,W^3,B$ (four real vectors) | none | kept |
+| gauge connections | $W_{1},W_{2},W_{3},B$ (four real vectors) | none | kept |
 | fermion species | six quark flavours and six lepton flavours | multiplicity $3$ on quarks only | kept |
 | scalar doublet | $H=(H^+,H^0)^T$, $Y=1/2$ | none | kept |
 | parameters | $g,g_{\mathrm Y},v,m_h$, nine fermion masses, four CKM parameters | none | $17$ total |
@@ -112,7 +112,7 @@ Applied to this article, the ledger gives: Yang–Mills, Dirac and Klein–Gordo
 
 The count of parameters is stable under the choice of basis. One may use $(g,g_{\mathrm Y},v,m_h)$ or the equivalent broken-phase set $(e,M_W,M_Z,m_h)$ together with the tree-level relations $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$, $M_W=gv/2$ and $M_Z=M_W/\cos\theta_W$. The nine fermion masses and the four CKM parameters are common to both bases. A reader who changes basis must not add a parameter: the bases are invertible at tree level.
 
-The signs in the ledger follow from the covariant derivative $D_\mu=\partial_\mu-ig\tau^aW^a_\mu/2-ig_{\mathrm Y}YB_\mu$. The $\mathrm{SU}(2)_L$ generator is $T^a=\tau^a/2$ and the charge is $Q=T_3+Y$. In the broken basis the photon couples to $eQ$, the $Z$ to $g(T_3-\sin^2\theta_WQ)/\cos\theta_W$, and the $W^\pm$ to $g/\sqrt2$ acting on left-handed doublets. The quark current carries the extra factor three in the sum over degenerate colour copies; it carries no colour matrix.
+The signs in the ledger follow from the covariant derivative $D_\mu=\partial_\mu-ig\tau_{a}W_{a,\mu}/2-ig_{\mathrm Y}YB_\mu$. The $\mathrm{SU}(2)_L$ generator is $T_{a}=\tau_{a}/2$ and the charge is $Q=T_3+Y$. In the broken basis the photon couples to $eQ$, the $Z$ to $g(T_3-\sin^2\theta_WQ)/\cos\theta_W$, and the $W^\pm$ to $g/\sqrt2$ acting on left-handed doublets. The quark current carries the extra factor three in the sum over degenerate colour copies; it carries no colour matrix.
 
 ## Limits and Special Cases
 The article's statement is stable under the standard limiting operations of the category, and each limit removes a definite piece.
@@ -144,7 +144,7 @@ The article does not derive the numerical values of the couplings or masses; it 
 ## Summary of Notation
 | symbol | meaning in this article |
 |---|---|
-| $W^a_\mu$ | $\mathrm{SU}(2)_L$ connection, $a=1,2,3$ |
+| $W_{a,\mu}$ | $\mathrm{SU}(2)_L$ connection, $a=1,2,3$ |
 | $B_\mu$ | $\mathrm{U}(1)_Y$ connection |
 | $g$, $g_{\mathrm Y}$ | $\mathrm{SU}(2)_L$ and $\mathrm{U}(1)_Y$ couplings |
 | $\theta_W$ | weak mixing angle, $\tan\theta_W=g_{\mathrm Y}/g$ |

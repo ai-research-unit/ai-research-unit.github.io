@@ -38,10 +38,10 @@ Write the fermions as $\xi$ in the $\mathbf4$ and $\bar\xi$ in the $\bar{\mathbf
 
 The dimensions check the table without any table of representations: $4\times4=16=10+6$ and $4\times4=16=15+1$. The antisymmetric part of two fours is six-dimensional, the symmetric part ten, and neither contains the singlet; only the mixed product does, and there the singlet is the trace.
 
-**Why the singlet is the trace, and what that fixes.** The invariant in $\mathbf4\otimes\bar{\mathbf4}$ is $\delta^{\alpha}{}_{\beta}$, so the mass term is
+**Why the singlet is the trace, and what that fixes.** The invariant in $\mathbf4\otimes\bar{\mathbf4}$ is $\delta_{\alpha,\beta}$, so the mass term is
 
 $$
-m\,\bar\xi_{\alpha}\xi^{\alpha}+\text{h.c.},
+m\,\bar\xi_{\alpha}\xi_{\alpha}+\text{h.c.},
 \qquad \alpha\in\{t,x,y,z\},
 $$
 
@@ -59,7 +59,7 @@ A phase rotation of $\xi$ against $\bar\xi$ removes the phase of $m$, so the phy
 The term is invariant, and its invariance is one line. Under a local transformation $\xi\mapsto U\xi$ and $\bar\xi\mapsto\bar\xi U^{\dagger}$ with $U\in\mathrm{SU}(4)$,
 
 $$
-\bar\xi_{\alpha}\xi^{\alpha}\mapsto\bar\xi_{\alpha}\bigl(U^{\dagger}U\bigr)^{\alpha}{}_{\beta}\xi^{\beta}=\bar\xi_{\alpha}\xi^{\alpha},
+\bar\xi_{\alpha}\xi_{\alpha}\mapsto\bar\xi_{\alpha}\bigl(U^{\dagger}U\bigr)_{\alpha,\beta}\xi_{\beta}=\bar\xi_{\alpha}\xi_{\alpha},
 $$
 
 because the contraction is the trace of $U^{\dagger}U=\mathbb1$. So the singlet is invariant under the group and under the local version of it, and the mass term raises no objection anywhere in the phase.
@@ -173,10 +173,10 @@ Both are massless above their scale and massive below it. The difference is not 
 
 1. The singlet. $4\times4=16=15+1$, so $\mathbf4\otimes\bar{\mathbf4}$ contains exactly one singlet.
 2. The absence of a Majorana mass. $4\times4=16=10+6$, so $\mathbf4\otimes\mathbf4$ has no singlet, and the conjugate product likewise.
-3. The invariance. $\bar\xi_{\alpha}\xi^{\alpha}$ maps to $\bar\xi U^{\dagger}U\xi=\bar\xi\xi$ under $\mathrm{SU}(4)$.
-4. The index. The singlet is $\delta^{\alpha}{}_{\beta}$, so the mass is proportional to the identity in the quartet index and carries no adjoint index.
+3. The invariance. $\bar\xi_{\alpha}\xi_{\alpha}$ maps to $\bar\xi U^{\dagger}U\xi=\bar\xi\xi$ under $\mathrm{SU}(4)$.
+4. The index. The singlet is $\delta_{\alpha,\beta}$, so the mass is proportional to the identity in the quartet index and carries no adjoint index.
 5. The parameter count. One complex $m$, one rephasing, one real modulus.
-6. The degeneracy. Four Dirac masses equal because the mass is proportional to $\delta^{\alpha}{}_{\beta}$.
+6. The degeneracy. Four Dirac masses equal because the mass is proportional to $\delta_{\alpha,\beta}$.
 7. The dimension. Two fermions of dimension $\tfrac32$ give three, so the mass is the only Lorentz-scalar bilinear of dimension three.
 8. The exclusion of the tensor. $\bar\xi S_{\imath\jmath}\xi$ carries two Lorentz indices and needs a field strength, so it is dimension five.
 9. The eigenvalues. With $\Xi=v\operatorname{diag}(-3,1,1,1)$ and a bare mass, the masses are $-3yv+m$ once and $yv+m$ three times.

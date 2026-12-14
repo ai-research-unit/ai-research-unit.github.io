@@ -232,7 +232,7 @@ The trajectory is not an assumption of the corner; it is its order-zero content.
 The imaginary part at order one is
 
 $$
-\partial_{\mu}\left(\chi^{2}\,\partial^{\mu}\theta\right)=0,
+\partial_{\mu}\left(\chi^{2}\,\partial_{\mu}\theta\right)=0,
 $$
 
 the conservation of the current carried by the density $\chi^{2}=A_{\mathrm{mhv}}^{2}$. Read as a continuity equation
@@ -344,7 +344,7 @@ Every amplitude in the theory carries two independent small numbers, and the two
 series along two different axes:
 
 $$
-\mathcal{A}=\sum_{\ell\ge0}\sum_{k\ge0}c_{\ell k}\left(2\alpha_u\right)^{\ell}\varepsilon_{\mathrm{ad}}^{k},
+\mathcal{A}=\sum_{\ell\ge0}\sum_{k\ge0}c_{\ell k}\left(2\alpha_u\right)_{\ell}\varepsilon_{\mathrm{ad}}^{k},
 $$
 
 with $\ell$ the loop order and $k$ the order in the adiabatic ratio. The axes are independent because their
@@ -400,7 +400,7 @@ $$
 $\alpha$ to all orders. The same statement in one line is a Wilson line,
 
 $$
-W=\exp\left(i\,g\oint A_{\mu}\,dx^{\mu}\right),
+W=\exp\left(i\,g\oint A_{\mu}\,dx_{\mu}\right),
 $$
 
 which is the eikonal of a straight path: all orders in $g$, zero orders in the transverse derivative.
@@ -648,7 +648,7 @@ A charge that passes a distant charge without being deflected accumulates the ph
 of zero-energy photons multiplies the amplitude by
 
 $$
-\exp\left(i\chi\right)=\exp\left(\frac{i\,e}{\varsigma}\int A_{\mu}\,dx^{\mu}\right),
+\exp\left(i\chi\right)=\exp\left(\frac{i\,e}{\varsigma}\int A_{\mu}\,dx_{\mu}\right),
 $$
 
 which is the exponentiation of the eikonal. Every order in $\alpha$ is present, and no transverse derivative is.

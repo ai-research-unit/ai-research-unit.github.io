@@ -74,20 +74,20 @@ interaction, not a mass.
 ## The Connection Equation
 
 $$
-D_{\mu}F^{\mu\nu}=g_{4}J^{\nu},
+D_{\mu}F_{\mu\nu}=g_{4}J_{\nu},
 \qquad
-J^{\nu}=J^{\nu}_{\text{fermion}}+J^{\nu}_{\text{scalar}},
+J_{\nu}=J_{\text{fermion},\nu}+J_{\text{scalar},\nu},
 $$
 
 with the fermion current $\bar\xi iL_{e_{\nu}}R_{\vec e_{\mathrm{spt}(\nu)}}t_{a}\xi$ and the scalar current
-$i[\Xi,D^{\nu}\Xi]$ in the adjoint. This is the parent's equation character for character. Two things are worth
+$i[\Xi,D_{\nu}\Xi]$ in the adjoint. This is the parent's equation character for character. Two things are worth
 saying and neither is a change:
 
 - **The scalar current vanishes at $\Xi=0$.** A background that is zero sources nothing, so the symmetric
   configuration is a solution with $A=0$ and no source.
 - **No mass term appears.** A mass for a connection needs a background with $\operatorname{tr}\Xi^{2}\neq0$ and
   a commutator, and above $M_{\mathrm{VR}}$ the background is zero. The fifteen connections are massless, and
-  the equation says so: it is $D_{\mu}F^{\mu\nu}=g_{4}J^{\nu}$ and not a Proca equation.
+  the equation says so: it is $D_{\mu}F_{\mu\nu}=g_{4}J_{\nu}$ and not a Proca equation.
 
 **The consequence for the gauge sector.** Nothing in the case's scalar deletion reaches the connection equation
 except through the scalar current, and the scalar current is the parent's. So the classical gauge dynamics —
@@ -269,7 +269,7 @@ of the category depends on.
 
 | symbol | meaning |
 | --- | --- |
-| $D^{2}$ | $D_{\mu}D^{\mu}$ in the representation of the field it acts on |
+| $D^{2}$ | $D_{\mu}D_{\mu}$ in the representation of the field it acts on |
 | $\delta\Xi_{0}$, $\delta\tau$ | the traceless and canonical-trace fluctuations about $\Xi=0$ |
 | $\mathbb M$ | the fermion mass matrix $y\Xi_{0}+y'(\operatorname{tr}\Xi)\mathbb 1$ |
 

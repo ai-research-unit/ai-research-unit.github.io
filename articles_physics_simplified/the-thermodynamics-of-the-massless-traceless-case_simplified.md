@@ -53,7 +53,7 @@ thermodynamics that set the vacuum energy to zero would discard the case's own s
 
 ### 6. The trace identity
 
-Classically $T^{\mu}_{\ \mu}=0$ on the traceless surface and $2\mu_{s}s^{2}$ off it; the anomaly is the entire
+Classically $T_{\mu,\mu}=0$ on the traceless surface and $2\mu_{s}s^{2}$ off it; the anomaly is the entire
 trace there.
 
 ### 6. The numbers

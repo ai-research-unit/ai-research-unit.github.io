@@ -11,9 +11,9 @@ The answer in one line.
 
 $$
 \boxed{\;
-Q=T_{3L}+T_{3R}+\sqrt{\tfrac23}\,T^{15},
+Q=T_{3L}+T_{3R}+\sqrt{\tfrac23}\,T_{15},
 \qquad
-d=\bigl(1,\,1,\,\sqrt{\tfrac23}\bigr)\ \text{in}\ \bigl(T_{3L},\,T_{3R},\,T^{15}\bigr),
+d=\bigl(1,\,1,\,\sqrt{\tfrac23}\bigr)\ \text{in}\ \bigl(T_{3L},\,T_{3R},\,T_{15}\bigr),
 \qquad
 \mathcal M^{2}d=0 .
 \;}
@@ -31,10 +31,10 @@ What the article does not claim. That the photon's dynamics changes. That photon
 
 Three neutral fields, two conditions, one direction. That counting is the whole argument, and everything else in the article is a computation of it.
 
-1.1 In the Standard Model the photon is a mixture of two fields, $W^3$ and $B$, and this is taught as a fact about electroweak unification. In this frame there are three neutral fields, because $\mathrm{SU}(2)_R$ contributes a third, and the photon is a mixture of all three. The three are
+1.1 In the Standard Model the photon is a mixture of two fields, $W_{3}$ and $B$, and this is taught as a fact about electroweak unification. In this frame there are three neutral fields, because $\mathrm{SU}(2)_R$ contributes a third, and the photon is a mixture of all three. The three are
 
 $$
-\bigl\{W^3_L,\ W^3_R,\ B\bigr\},\qquad B\equiv A^{15},
+\bigl\{W_{L,3},\ W_{R,3},\ B\bigr\},\qquad B\equiv A_{15},
 $$
 
 where $B$ is the $\mathrm{SU}(4)$ Cartan that survives the first breaking. The other two $\mathrm{SU}(4)$ Cartans are the gluon directions, and they never mix, because the strong group is never broken.
@@ -65,7 +65,7 @@ a_1=\bigl(0,\tfrac12,-\sqrt{\tfrac38}\bigr)v_C,
 a_2=\bigl(-\tfrac12,0,\sqrt{\tfrac38}\bigr)v ,
 $$
 
-where the entries are the eigenvalues of $(T_{3L},T_{3R},T^{15})$ on the field that takes the vev, with $T^{15}$ normalised by $\operatorname{tr}(T^{15})^2=\tfrac12$ and hence $B-L=\sqrt{8/3}\,T^{15}$. The null vector is the cross product,
+where the entries are the eigenvalues of $(T_{3L},T_{3R},T_{15})$ on the field that takes the vev, with $T_{15}$ normalised by $\operatorname{tr}(T_{15})^2=\tfrac12$ and hence $B-L=\sqrt{8/3}\,T_{15}$. The null vector is the cross product,
 
 $$
 a_1\times a_2\propto\bigl(\sqrt{\tfrac38},\,\sqrt{\tfrac38},\,\tfrac12\bigr),
@@ -82,7 +82,7 @@ The overall sign of each $a_i$ is free, because only the products $a_ia_i^{\math
 2.2 The direction is the charge vector, and that is why it is null. This is the route that explains the other two. Write the charge in the neutral-generator basis,
 
 $$
-Q=T_{3L}+T_{3R}+\tfrac12(B-L)=T_{3L}+T_{3R}+\sqrt{\tfrac23}\,T^{15},
+Q=T_{3L}+T_{3R}+\tfrac12(B-L)=T_{3L}+T_{3R}+\sqrt{\tfrac23}\,T_{15},
 $$
 
 and read the coefficients: they are $d=(1,1,\sqrt{2/3})$. Now evaluate $Q$ on each vacuum line, which is the scalar product $a_i\cdot d$ up to the factors $v_i$:
@@ -95,7 +95,7 @@ $$
 
 So $\mathcal M^2d=\sum_i v_i^2a_i(a_i\cdot d)=0$ identically, for every pair of vevs, at every ratio. The photon is massless, and the reason is not a cancellation among numbers. A null direction of the neutral mass matrix is a direction on which no vacuum carries charge, and $d$ is the vector whose dot product with a state's eigenvalues is that state's charge. The mixture is unbroken because it is the charge.
 
-2.3 From the two neutral lines that take vevs. Take the two states the frame declares neutral before it declares any charge: the right-handed neutrino of the $\bar{\mathbf4}$, and the lower component of the electroweak doublet $H$. In the basis $(T_{3L},T_{3R},T^{15})$ their eigenvalues are
+2.3 From the two neutral lines that take vevs. Take the two states the frame declares neutral before it declares any charge: the right-handed neutrino of the $\bar{\mathbf4}$, and the lower component of the electroweak doublet $H$. In the basis $(T_{3L},T_{3R},T_{15})$ their eigenvalues are
 
 $$
 \text{right-handed: }\bigl(0,\tfrac12,-\sqrt{\tfrac38}\bigr),
@@ -121,17 +121,17 @@ Two numbers and a normalisation. The triple is not three independent facts.
 
 3.1 The two leading ones. $Q$ carries $T_{3L}$ and $T_{3R}$ with unit coefficient, so the two $\mathrm{SU}(2)$ factors enter the charge on the same footing. That is the left–right symmetry showing in the photon, and it is the one dynamical statement in the triple.
 
-3.2 The $\sqrt{2/3}$ is a convention. It is $\tfrac12\cdot\sqrt{8/3}$: the $\tfrac12$ is the coefficient of $B-L$ in the charge, the same coefficient it has in $Y$, and the $\sqrt{8/3}$ converts $B-L$ into the fifteenth Cartan. Fix $\operatorname{tr}(T^{15})^2=\tfrac12$ and the number is forced. Change the normalisation of the $\mathrm{SU}(4)$ generators and it moves, while the physics does not.
+3.2 The $\sqrt{2/3}$ is a convention. It is $\tfrac12\cdot\sqrt{8/3}$: the $\tfrac12$ is the coefficient of $B-L$ in the charge, the same coefficient it has in $Y$, and the $\sqrt{8/3}$ converts $B-L$ into the fifteenth Cartan. Fix $\operatorname{tr}(T_{15})^2=\tfrac12$ and the number is forced. Change the normalisation of the $\mathrm{SU}(4)$ generators and it moves, while the physics does not.
 
 3.3 The third entry is not an independent prediction. Its value follows from the normalisation of one generator and from the factor $\tfrac12$ that hypercharge already carries. A reader who counts three numbers here thinks the photon's composition is less constrained than it is: two conditions on three unknowns leave one direction, and the direction's third entry is a bookkeeping choice, not a measurement.
 
-3.4 Why the same $\sqrt{3/8}$ keeps appearing. It is the eigenvalue of $T^{15}$ on a lepton line, $B-L=-1$ with $B-L=\sqrt{8/3}\,T^{15}$, so $T^{15}=-\sqrt{3/8}$. **The same number enters $|a_1|^2=\tfrac14+\tfrac38=\tfrac58$**, which is the coefficient of the heavy neutral's mass, and it enters the neutrality test of *The Direction, Derived Three Ways* by cancelling exactly. One normalisation, three appearances, and no coupling anywhere in the three.
+3.4 Why the same $\sqrt{3/8}$ keeps appearing. It is the eigenvalue of $T_{15}$ on a lepton line, $B-L=-1$ with $B-L=\sqrt{8/3}\,T_{15}$, so $T_{15}=-\sqrt{3/8}$. **The same number enters $|a_1|^2=\tfrac14+\tfrac38=\tfrac58$**, which is the coefficient of the heavy neutral's mass, and it enters the neutrality test of *The Direction, Derived Three Ways* by cancelling exactly. One normalisation, three appearances, and no coupling anywhere in the three.
 
 ## Direction and Coordinates: Where This Article Stops
 
 One distinction, stated once, and it decides what belongs here.
 
-4.1 The direction is in the space of generators. $d=(1,1,\sqrt{2/3})$ is a vector of coefficients on $(T_{3L},T_{3R},T^{15})$. It says which combination of symmetries survives. It is fixed by two neutrality conditions, it is dimensionless, and it can be stated without naming an energy or a coupling.
+4.1 The direction is in the space of generators. $d=(1,1,\sqrt{2/3})$ is a vector of coefficients on $(T_{3L},T_{3R},T_{15})$. It says which combination of symmetries survives. It is fixed by two neutrality conditions, it is dimensionless, and it can be stated without naming an energy or a coupling.
 
 4.2 The coordinates are in the space of connections. The physical photon field is a combination of the three connections, and its coefficients there are not the direction: they are the direction **weighted by the three couplings**, so that the combination is canonically normalised. That weighting is the whole coupling content of the mixture. It changes when the couplings change and it depends on which scales are chosen.
 
@@ -173,7 +173,7 @@ One article and one completed sentence, and nothing else.
 
 | what is added | length |
 |---|---|
-| the photon is a mixture of three neutral connections, and its direction in the neutral space is $(1,1,\sqrt{2/3})$ in $(T_{3L},T_{3R},T^{15})$ | one display |
+| the photon is a mixture of three neutral connections, and its direction in the neutral space is $(1,1,\sqrt{2/3})$ in $(T_{3L},T_{3R},T_{15})$ | one display |
 | the direction is the coefficient vector of $Q$, hence null on both vacua, hence forced | one paragraph |
 | the direction is algebra and the coefficients in the three fields are dynamics, which the coupling article owns | one sentence and a forward reference |
 
@@ -181,7 +181,7 @@ One article and one completed sentence, and nothing else.
 
 7.3 The one sentence whose meaning changes. Where a category article says *the photon is the connection of $\mathrm{U}(1)_{\mathrm{em}}$*, it can now also say *the $\mathrm{U}(1)_{\mathrm{em}}$ whose generator is $Q$, and whose connection is this mixture*. The sentence was not wrong before; it was incomplete, and this article completes it once rather than in every article.
 
-7.4 Why one article and not an edit everywhere. Because the mixture is a fact about the field's identity, and the identity is used once, at the field's definition. Everything after that is dynamics, and dynamics does not care which linear combination of heavy fields a light field is made of. The Standard Model's own textbooks state the $W^{3}$–$B$ mixture once and then never again, and the section's articles are written the same way.
+7.4 Why one article and not an edit everywhere. Because the mixture is a fact about the field's identity, and the identity is used once, at the field's definition. Everything after that is dynamics, and dynamics does not care which linear combination of heavy fields a light field is made of. The Standard Model's own textbooks state the $W_{3}$–$B$ mixture once and then never again, and the section's articles are written the same way.
 
 ## The Checks
 
@@ -190,7 +190,7 @@ One article and one completed sentence, and nothing else.
 | the null vector | $a_1\times a_2$ | $\propto(\sqrt{3/8},\sqrt{3/8},\tfrac12)$ |
 | the ratios | normalise the first entry to one | $(1,1,0.816497)$ |
 | $\sqrt{2/3}$ | numeric | $0.816497$ |
-| the direction against $Q$ | the coefficient vector of $Q$ in $(T_{3L},T_{3R},T^{15})$ | the same triple |
+| the direction against $Q$ | the coefficient vector of $Q$ in $(T_{3L},T_{3R},T_{15})$ | the same triple |
 | neutrality on the first vacuum | $a_1\cdot d=0+\tfrac12-\sqrt{3/8}\sqrt{2/3}$ | $0$ |
 | neutrality on the second vacuum | $a_2\cdot d=-\tfrac12+0+\sqrt{3/8}\sqrt{2/3}$ | $0$ |
 | the cancellation | $\sqrt{3/8}\cdot\sqrt{2/3}$ | exactly $\tfrac12$ |
@@ -222,7 +222,7 @@ Three neutral connections are not three scalars. All three are connections, and 
 ## Checks
 
 1. **The counting.** Three neutral fields with two independent vacuum conditions leave $3-2=1$ direction: the photon is the last stabiliser, not a chosen combination.
-2. **The charge vector.** $Q=T_{3L}+T_{3R}+\tfrac12(B-L)=T_{3L}+T_{3R}+\sqrt{\tfrac23}\,T^{15}$ has coefficient vector $d=(1,1,\sqrt{2/3})$ in $(T_{3L},T_{3R},T^{15})$.
+2. **The charge vector.** $Q=T_{3L}+T_{3R}+\tfrac12(B-L)=T_{3L}+T_{3R}+\sqrt{\tfrac23}\,T_{15}$ has coefficient vector $d=(1,1,\sqrt{2/3})$ in $(T_{3L},T_{3R},T_{15})$.
 3. **The cross product.** $a_1\times a_2\propto(\sqrt{\tfrac38},\sqrt{\tfrac38},\tfrac12)$, whose ratios with the first entry normalised to one are $(1,1,\tfrac12\sqrt{\tfrac83})=(1,1,\sqrt{\tfrac23})$.
 4. **The numeric value.** $\sqrt{2/3}=0.816497$.
 5. **Neutrality on the first vacuum.** $a_1\cdot d=0+\tfrac12-\sqrt{\tfrac38}\sqrt{\tfrac23}=\tfrac12-\tfrac12=0$.
@@ -232,16 +232,16 @@ Three neutral connections are not three scalars. All three are connections, and 
 9. **The first vacuum's norm.** $|a_1|^2=\tfrac14+\tfrac38=\tfrac58=0.625$.
 10. **The rank.** Two rank-one terms $v_i^2a_ia_i^{\mathsf T}$ in three dimensions give rank $2$, hence one null direction.
 11. **The two conditions.** $\tfrac12b-\sqrt{\tfrac38}c=0$ and $-\tfrac12a+\sqrt{\tfrac38}c=0$ give $a=b=2\sqrt{\tfrac38}c$, whose ratios are $(1,1,\sqrt{2/3})$.
-12. **The third entry.** $\sqrt{2/3}=\tfrac12\cdot\sqrt{8/3}$: the $\tfrac12$ is the coefficient of $B-L$ in $Q$, the $\sqrt{8/3}$ converts $B-L$ to $T^{15}$ under $\operatorname{tr}(T^{15})^2=\tfrac12$.
+12. **The third entry.** $\sqrt{2/3}=\tfrac12\cdot\sqrt{8/3}$: the $\tfrac12$ is the coefficient of $B-L$ in $Q$, the $\sqrt{8/3}$ converts $B-L$ to $T_{15}$ under $\operatorname{tr}(T_{15})^2=\tfrac12$.
 13. **The field strength.** Linear combination with constant coefficients gives $F_{\imath\jmath}=\partial_{\imath}A_{\jmath}-\partial_{\jmath}A_{\imath}$ with no extra term, so $F=\mathrm{d}A$ and the category's bivector construction applies verbatim.
 
 ## Summary
 
-**The statement.** The photon's direction in the neutral space is $d=(1,1,\sqrt{2/3})$ in $(T_{3L},T_{3R},T^{15})$, forced by two vacuum conditions in a three-dimensional neutral space.
+**The statement.** The photon's direction in the neutral space is $d=(1,1,\sqrt{2/3})$ in $(T_{3L},T_{3R},T_{15})$, forced by two vacuum conditions in a three-dimensional neutral space.
 
 **The mechanism.** The photon is the last stabiliser of the chain: three conditions, one direction. And the direction is $Q$'s own coefficient vector, so the photon is massless because both vacua are neutral.
 
-**The triple.** The two ones are the left–right symmetry; the $\sqrt{2/3}$ is $\tfrac12\sqrt{8/3}$, a Cartan normalisation fixed by $\operatorname{tr}(T^{15})^{2}=\tfrac12$.
+**The triple.** The two ones are the left–right symmetry; the $\sqrt{2/3}$ is $\tfrac12\sqrt{8/3}$, a Cartan normalisation fixed by $\operatorname{tr}(T_{15})^{2}=\tfrac12$.
 
 **The three routes.** The null vector of the neutral mass matrix, the coefficient vector of $Q$, and the cross product of the two neutral lepton lines. The first and the third test the same two vectors from the scalar and the fermion side; the second is why they agree.
 
@@ -257,11 +257,11 @@ Three neutral connections are not three scalars. All three are connections, and 
 
 | symbol | meaning |
 |---|---|
-| $d$ | the photon's direction in $(T_{3L},T_{3R},T^{15})$, equal to the coefficient vector of $Q$ |
-| $a_1,a_2$ | the two vacuum vectors: the eigenvalues of $(T_{3L},T_{3R},T^{15})$ on the two lines that take vevs |
-| $Q$ | $T_{3L}+T_{3R}+\tfrac12(B-L)=T_{3L}+T_{3R}+\sqrt{2/3}\,T^{15}$ |
-| $B'$ | the surviving $\mathrm{SU}(4)$ Cartan field, $A^{15}$, the $B-L$ direction |
-| $T^{15}$ | the fifteenth Cartan, $\operatorname{tr}(T^{15})^{2}=\tfrac12$, $B-L=\sqrt{8/3}\,T^{15}$ |
+| $d$ | the photon's direction in $(T_{3L},T_{3R},T_{15})$, equal to the coefficient vector of $Q$ |
+| $a_1,a_2$ | the two vacuum vectors: the eigenvalues of $(T_{3L},T_{3R},T_{15})$ on the two lines that take vevs |
+| $Q$ | $T_{3L}+T_{3R}+\tfrac12(B-L)=T_{3L}+T_{3R}+\sqrt{2/3}\,T_{15}$ |
+| $B'$ | the surviving $\mathrm{SU}(4)$ Cartan field, $A_{15}$, the $B-L$ direction |
+| $T_{15}$ | the fifteenth Cartan, $\operatorname{tr}(T_{15})^{2}=\tfrac12$, $B-L=\sqrt{8/3}\,T_{15}$ |
 | $\mathcal M^{2}$ | the $3\times3$ neutral mass matrix, a sum of two rank-one terms |
 | $\ell_1,\ell_2$ | the two vacuum lines, the lepton line of $Ξ$ and the doublet line of $H$ |
 | $v,v_C$ | the electroweak and strong-breaking vacuum expectation values |

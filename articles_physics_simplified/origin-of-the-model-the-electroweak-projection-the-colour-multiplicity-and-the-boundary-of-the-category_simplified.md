@@ -9,7 +9,7 @@
 
 1. **It is a particular case, not a replacement.** The parent Standard Model keeps its complete Lagrangian. Here one sets the eight colour connections to zero, removes every colour generator and vertex, and drops the strong topological term.
 2. **Colour survives only as multiplicity.** Quarks keep three degenerate copies. Every quark sum carries a factor three, including the anomaly sums, but there is no colour field strength, no gluon, and no colour exchange.
-3. **The electroweak content is intact.** The four connections are $W^1,W^2,W^3,B$, the scalar is one doublet $H$ with $Y=1/2$, and the fermions are six quark flavours and six lepton flavours in three generations.
+3. **The electroweak content is intact.** The four connections are $W_{1},W_{2},W_{3},B$, the scalar is one doublet $H$ with $Y=1/2$, and the fermions are six quark flavours and six lepton flavours in three generations.
 4. **The count is seventeen.** Four gauge/Higgs parameters $(g,g_{\mathrm Y},v,m_h)$, nine fermion masses, and four CKM parameters. The two absent relative to the Standard Model are the strong coupling and the strong angle.
 5. **The boundary is stated, not derived.** The biquaternion framework supplies the language; the electroweak group, hypercharge and chirality are imported from the Standard Model content.
 
@@ -22,10 +22,10 @@ The following relations are the exact ones preserved from the full article; they
 
 | relation | content |
 |---|---|
-| gauge content | four connections $W^1,W^2,W^3,B$; twelve species; one doublet |
+| gauge content | four connections $W_{1},W_{2},W_{3},B$; twelve species; one doublet |
 | colour | multiplicity $3$ on quark sums only; no colour connection |
 | parameter count | $17=4+9+4$ in the broken basis |
-| Four gauge fields: $W^1,W^2,W^3,B$; equivalently three massive vectors and one massless photon after breaking. | preserved relation |
+| Four gauge fields: $W_{1},W_{2},W_{3},B$; equivalently three massive vectors and one massless photon after breaking. | preserved relation |
 | **What this article is.** The opening article of *Biquaternion Universe Electroweak Model*. It states what the category is, what it deletes from the Standard Model, and where its boundary lies. | preserved relation |
 | The phrase *colour multiplicity* is the whole of the treatment of colour: every quark row is present three times, every quark sum carries a factor three, and no colour generator or colour connection appears. | preserved relation |
 

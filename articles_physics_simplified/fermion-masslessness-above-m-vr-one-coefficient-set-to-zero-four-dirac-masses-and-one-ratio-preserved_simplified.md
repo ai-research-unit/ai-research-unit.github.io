@@ -25,10 +25,10 @@ A mass contracts two fermions to a Lorentz scalar, so it needs a singlet in the 
 | $\bar{\mathbf4}\otimes\bar{\mathbf4}$ | $\bar{\mathbf{10}}\oplus\bar{\mathbf6}$ | no |
 | $\mathbf4\otimes\bar{\mathbf4}$ | $\mathbf{15}\oplus\mathbf1$ | **yes** |
 
-The dimensions check it without a table of representations: $4\times4=16=10+6$ and $16=15+1$. No Majorana mass is available, because a singlet would need a $\mathbf4$ paired with a $\mathbf4$; the only mass is the Dirac one, and its invariant is $\delta^{\alpha}{}_{\beta}$, so
+The dimensions check it without a table of representations: $4\times4=16=10+6$ and $16=15+1$. No Majorana mass is available, because a singlet would need a $\mathbf4$ paired with a $\mathbf4$; the only mass is the Dirac one, and its invariant is $\delta_{\alpha,\beta}$, so
 
 $$
-m\,\bar\xi_\alpha\xi^\alpha+\text{h.c.}
+m\,\bar\xi_\alpha\xi_{\alpha}+\text{h.c.}
 $$
 
 The sum over the quartet index is forced. A mass matrix carrying the adjoint index would contract $\bar\xi T_a\xi$, which is not a singlet, so the mass is proportional to the identity in the quartet index: **one number, the same on the four lines, and no component of the fifteen in it.**
@@ -42,7 +42,7 @@ A fermion has dimension $\tfrac32$, so two fermions with no derivative have dime
 Under $\xi\mapsto U\xi$ and $\bar\xi\mapsto\bar\xi U^{\dagger}$,
 
 $$
-\bar\xi_\alpha\xi^\alpha\mapsto\bar\xi_\alpha\bigl(U^{\dagger}U\bigr)^{\alpha}{}_{\beta}\xi^{\beta}=\bar\xi_\alpha\xi^\alpha ,
+\bar\xi_\alpha\xi_{\alpha}\mapsto\bar\xi_\alpha\bigl(U^{\dagger}U\bigr)_{\alpha,\beta}\xi_{\beta}=\bar\xi_\alpha\xi_{\alpha} ,
 $$
 
 so the term is invariant under the group and under its local version. A chiral theory would forbid it outright, the left-handed and right-handed fields sitting in inequivalent representations with no invariant contraction; here the content is four copies of $\mathbf4\oplus\bar{\mathbf4}$, vector-like, so each $\mathbf4$ has its $\bar{\mathbf4}$ beside it.
@@ -106,7 +106,7 @@ Both are massless above and massive below. The difference is the number of param
 
 ## Five-Sentence Summary
 
-1. The fermion mass term exists: $\mathbf4\otimes\bar{\mathbf4}=\mathbf{15}\oplus\mathbf1$ has one singlet, it is the trace $\delta^{\alpha}{}_{\beta}$, and the mass it builds is one number, the same on the four lines, with no adjoint component.
+1. The fermion mass term exists: $\mathbf4\otimes\bar{\mathbf4}=\mathbf{15}\oplus\mathbf1$ has one singlet, it is the trace $\delta_{\alpha,\beta}$, and the mass it builds is one number, the same on the four lines, with no adjoint component.
 2. Nothing in $\mathrm{SU}(4)$ forbids it, because the content is vector-like, so the masslessness of the four Dirac fields is a coefficient written as zero and not a theorem like the fifteen connections' zero.
 3. Three reasons support the zero, of different strengths: the observed spectrum sits nine orders below the phase's scale, the Yukawa is inert at $\langle\Xi\rangle=0$ so mass has a single downstream source, and the ratio $3:1:1:1$ is exact only at $m=0$, since a bare mass turns it into $|(3yv-m)/(yv+m)|$.
 4. The zero stays zero: $\bar\xi\xi$ is the only dimension-three bilinear, so the mass renormalises multiplicatively and $m=0$ is a fixed point, while the Yukawa cannot generate a mass without a tadpole and the even minimum supplies none — weaker than forbidden, stronger than unprotected.

@@ -13,32 +13,32 @@
 
 ## The Two Equations
 
-For a probe of mass $m$, position $x^\mu(\tau)$, velocity $u^\mu=dx^\mu/d\tau$, and colour charge $Q^a$ in the adjoint of $SU(3)_c$,
+For a probe of mass $m$, position $x_{\mu}(\tau)$, velocity $u_{\mu}=dx_{\mu}/d\tau$, and colour charge $Q_{a}$ in the adjoint of $SU(3)_c$,
 
 $$
-\boxed{\;m\frac{du_{\mu}}{d\tau}=g_{s}\sum_{a}\sum_{\nu}\varepsilon_{\nu}F_{a,\mu\nu}Q^{a}u_{\nu},
+\boxed{\;m\frac{du_{\mu}}{d\tau}=g_{s}\sum_{a}\sum_{\nu}\varepsilon_{\nu}F_{a,\mu\nu}Q_{a}u_{\nu},
 \qquad
-\frac{dQ^{a}}{d\tau}=-g_{s}\sum_{b,c}f^{abc}\sum_{\mu}\varepsilon_{\mu}u_{\mu}A_{b,\mu}Q^{c}.\;}
+\frac{dQ_{a}}{d\tau}=-g_{s}\sum_{b,c}f_{abc}\sum_{\mu}\varepsilon_{\mu}u_{\mu}A_{b,\mu}Q_{c}.\;}
 $$
 
 The convention is the one [The Primordial Force Law](the-primordial-force-law-and-the-two-wong-terms.html) fixes: $F_{\mu\nu a}=\partial_{\mu}A_{\nu a}-\partial_{\nu}A_{\mu a}+g_{s}f_{abc}A_{\mu b}A_{\nu c}$, and the covariant derivative is $\partial_{\mu}-ig_{s}A_{\mu}$. The relative sign of the two equations is convention-independent once $F$ and $D$ are fixed this way; the overall sign of the force is not.
 
-**The first equation is a force.** It is the colour analogue of the Lorentz force: curvature times charge times velocity. The charge is a vector in the adjoint, the curvature is adjoint-valued, and the contraction $\sum_a F_a Q^a$ is the colour field the probe sees. In the Abelian limit $f^{abc}=0$, the charge is a number and the equation is the ordinary Lorentz force.
+**The first equation is a force.** It is the colour analogue of the Lorentz force: curvature times charge times velocity. The charge is a vector in the adjoint, the curvature is adjoint-valued, and the contraction $\sum_a F_a Q_{a}$ is the colour field the probe sees. In the Abelian limit $f_{abc}=0$, the charge is a number and the equation is the ordinary Lorentz force.
 
 **The second equation is a precession.** It says the colour charge is parallel-transported along the trajectory. The charge does not change its Casimir; it changes its direction in the adjoint. That is the statement that colour is a frame-dependent label: a probe that moves through a gluon field carries its colour along the connection, and two probes at the same point with different histories have different colour orientations.
 
 ## What the Equations Say
 
-**The Casimir is conserved.** Contracting the precession equation with $Q^a$,
+**The Casimir is conserved.** Contracting the precession equation with $Q_{a}$,
 
 $$
-\frac{d}{d\tau}\bigl(Q^{a}Q^{a}\bigr)=2Q^{a}\frac{dQ^{a}}{d\tau}
-=-2g_{s}f^{abc}Q^{a}Q^{c}A_{b,\mu}u^{\mu}=0,
+\frac{d}{d\tau}\bigl(Q_{a}Q_{a}\bigr)=2Q_{a}\frac{dQ_{a}}{d\tau}
+=-2g_{s}f_{abc}Q_{a}Q_{c}A_{b,\mu}u_{\mu}=0,
 $$
 
-because $f^{abc}$ is antisymmetric in $a,c$. The colour charge rotates, but its length in the adjoint is fixed. For a quark in the fundamental, the conserved quantity is the quadratic Casimir $C_F=\tfrac43$; for a gluon in the adjoint, $C_A=3$. The precession is a rotation, not a change of representation.
+because $f_{abc}$ is antisymmetric in $a,c$. The colour charge rotates, but its length in the adjoint is fixed. For a quark in the fundamental, the conserved quantity is the quadratic Casimir $C_F=\tfrac43$; for a gluon in the adjoint, $C_A=3$. The precession is a rotation, not a change of representation.
 
-**The force is a contraction, not a commutator.** The probe's charge is a vector, so the force is the pairing $F_a Q^a$. This is the difference from the primordial fluid, where the charge is a matrix and the only canonical bilinear is the commutator. The Wong equation is the vector-charge limit; the matrix-valued charge's force is [The Primordial Force Law](the-primordial-force-law-and-the-two-wong-terms.html)'s commutator. The two are not the same equation, and the corpus keeps them apart.
+**The force is a contraction, not a commutator.** The probe's charge is a vector, so the force is the pairing $F_a Q_{a}$. This is the difference from the primordial fluid, where the charge is a matrix and the only canonical bilinear is the commutator. The Wong equation is the vector-charge limit; the matrix-valued charge's force is [The Primordial Force Law](the-primordial-force-law-and-the-two-wong-terms.html)'s commutator. The two are not the same equation, and the corpus keeps them apart.
 
 **The trajectory is a probe's.** The background $A_\mu$ is not evolved. The probe's current is not the source of the background; the backreaction is dropped. That is the definition of a test particle, and it is the reason the equations are solvable: the force is a prescribed field, and the precession is a prescribed connection.
 
@@ -47,7 +47,7 @@ because $f^{abc}$ is antisymmetric in $a,c$. The colour charge rotates, but its 
 The Wong equations are the classical limit of the quantum colour dynamics. In the quantum theory, the probe is a Wilson line,
 
 $$
-W_{\mathcal C}=\mathcal P\exp\!\left(ig_{s}\int_{\mathcal C}A_{\mu}^{a}T_{a}\,dx^{\mu}\right),
+W_{\mathcal C}=\mathcal P\exp\!\left(ig_{s}\int_{\mathcal C}A_{\mu,a}T_{a}\,dx_{\mu}\right),
 $$
 
 and the classical precession is the statement that the Wilson line's colour orientation is parallel-transported. The eikonal approximation makes the correspondence explicit: a fast probe's scattering amplitude is the Wilson line's expectation value, and the classical trajectory is the stationary phase.
@@ -72,26 +72,26 @@ The weak force's trajectory article is [The Weak Force in Biquaternionic Form](t
 
 ## The Checks
 
-- **The Casimir.** $Q^aQ^a$ is conserved by the antisymmetry of $f^{abc}$.
-- **The Abelian limit.** $f^{abc}=0$ gives the ordinary Lorentz force and a constant charge.
+- **The Casimir.** $Q_{a}Q_{a}$ is conserved by the antisymmetry of $f_{abc}$.
+- **The Abelian limit.** $f_{abc}=0$ gives the ordinary Lorentz force and a constant charge.
 - **The sign.** The convention is the corpus's; the relative sign of force and precession is fixed once $F$ and $D$ are.
 - **The classical limit.** The Wilson line's stationary phase reproduces the precession; the eikonal amplitude reproduces the force.
 - **The count.** Eight gluons, eight adjoint charges; the probe carries one colour vector, not eight independent numbers.
 
 ## Summary
 
-A coloured probe in a gluon background obeys Wong's equations: the force is $g_{s}F_{a,\mu\nu}Q^{a}u^{\nu}$, and the colour charge precesses by $-g_{s}f^{abc}A_{b,\mu}Q^{c}u^{\mu}$. The Casimir is conserved, the charge rotates in the adjoint, and the Abelian limit is the Lorentz force. The equations are a probe approximation: the background is prescribed, the backreaction is dropped, and confinement is outside. The framework supplies the $SU(3)_c$ connection as the kernel of the primordial $SU(4)$ connection and the guidance equation's commutator term; the Wong equation is the vector-charge limit of that term, and the derivation is the Primordial Force Law's. The weak force's trajectory is a contact interaction; the strong force's is a long-range colour precession.
+A coloured probe in a gluon background obeys Wong's equations: the force is $g_{s}F_{a,\mu\nu}Q_{a}u_{\nu}$, and the colour charge precesses by $-g_{s}f_{abc}A_{b,\mu}Q_{c}u_{\mu}$. The Casimir is conserved, the charge rotates in the adjoint, and the Abelian limit is the Lorentz force. The equations are a probe approximation: the background is prescribed, the backreaction is dropped, and confinement is outside. The framework supplies the $SU(3)_c$ connection as the kernel of the primordial $SU(4)$ connection and the guidance equation's commutator term; the Wong equation is the vector-charge limit of that term, and the derivation is the Primordial Force Law's. The weak force's trajectory is a contact interaction; the strong force's is a long-range colour precession.
 
 ## Summary of Notation
 
 | symbol | meaning |
 |---|---|
-| $A_{\mu}^{a}$ | the gluon connection, $a=1,\dots,8$ |
-| $F_{\mu\nu}^{a}$ | the gluon curvature |
-| $Q^{a}$ | the probe's colour charge in the adjoint |
-| $f^{abc}$ | the $SU(3)$ structure constants |
+| $A_{\mu,a}$ | the gluon connection, $a=1,\dots,8$ |
+| $F_{\mu\nu,a}$ | the gluon curvature |
+| $Q_{a}$ | the probe's colour charge in the adjoint |
+| $f_{abc}$ | the $SU(3)$ structure constants |
 | $g_{s}$ | the strong coupling |
-| $u^{\mu}$ | the probe's four-velocity |
+| $u_{\mu}$ | the probe's four-velocity |
 | $C_{F},C_{A}$ | the fundamental and adjoint Casimirs, $\tfrac43$ and $3$ |
 | $W_{\mathcal C}$ | the Wilson line along the trajectory |
 

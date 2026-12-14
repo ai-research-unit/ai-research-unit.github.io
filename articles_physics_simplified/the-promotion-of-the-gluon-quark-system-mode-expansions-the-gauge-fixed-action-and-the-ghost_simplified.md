@@ -11,7 +11,7 @@
 Canonically, by mode expansions: two transverse gluon polarisations per momentum, with the adjoint index riding along, and quark operators with anticommutation relations. Functionally, by a path integral over fields. The roads agree term by term; the functional one makes the ghost's origin visible.
 
 ### 2. The obstruction is an over-counting
-Two connections related by a gauge transformation have the same curvature, so the integrand is constant along the orbit and the integral diverges. Faddeev–Popov inserts $1=\Delta[A]\int\mathcal D\alpha\,\delta(f(A^\alpha))$, factors out the orbit, and leaves $\Delta=\det(\delta f/\delta\alpha)$ behind.
+Two connections related by a gauge transformation have the same curvature, so the integrand is constant along the orbit and the integral diverges. Faddeev–Popov inserts $1=\Delta[A]\int\mathcal D\alpha\,\delta(f(A_{\alpha}))$, factors out the orbit, and leaves $\Delta=\det(\delta f/\delta\alpha)$ behind.
 
 ### 3. The ghost, and why it exists only here
 In the abelian theory $\delta f/\delta\alpha$ is field-independent, so the determinant is a constant. Here it produces $D_{\imath} c$, which contains the connection, so the determinant depends on $A$ and must be written as a Grassmann integral: a scalar in the adjoint with the wrong statistics. It couples through $f_{abc}$ and is removed from the spectrum by the quartet mechanism.

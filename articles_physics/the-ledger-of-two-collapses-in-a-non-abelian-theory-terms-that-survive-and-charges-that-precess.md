@@ -29,7 +29,7 @@ survival, and it refuses a "classical non-relativistic" theory in which the colo
 $$
 \boxed{\;\mathcal L\;\xrightarrow[\varepsilon_{\mathrm{cls}}\to0]{}\;\mathcal L_{\text{cl}}\;\xrightarrow[v\to0]{}\;
 \tilde{Ξ}_{\mathrm{sp}}^\dagger\Big(iD_0+\tfrac{\vec D^{\,2}}{2m}\Big)\tilde{Ξ}_{\mathrm{sp}}-\tfrac14G^2+\frac{c_F}{2m}\tilde{Ξ}_{\mathrm{sp}}^\dagger\vec\sigma\cdot g_s\vec B\tilde{Ξ}_{\mathrm{sp}};
-\qquad \frac{dQ^a}{d\tau}=-g_sf^{ab}u^\mu A^b_\mu Q\;}
+\qquad \frac{dQ_{a}}{d\tau}=-g_sf_{ab}u_{\mu} A_{b,\mu} Q\;}
 $$
 
 **Standing.** $C_F=\tfrac43$; $\alpha_s(\mu=6.54\times10^{-20})=0.2672$; the two-collapse result is the corner's density, and
@@ -60,11 +60,11 @@ charge that is a number; this one has a charge that is a vector, and the vector 
 
 ## The Force on a Trajectory from the Guidance Equation
 
-**The colour charge's equation.** The charge obeys $dQ^a/d\tau=-g_sf^{ab}u^\mu A^b_\mu Q^c$, the Wong equation's
-second half. It is a precession: the charge's magnitude $\sum_aQ^aQ^a$ is conserved, and its direction rotates with
+**The colour charge's equation.** The charge obeys $dQ_{a}/d\tau=-g_sf_{ab}u_{\mu} A_{b,\mu} Q_{c}$, the Wong equation's
+second half. It is a precession: the charge's magnitude $\sum_aQ_{a}Q_{a}$ is conserved, and its direction rotates with
 angular velocity $g_sA$.
 
-**The singlet's exception.** A colour-singlet charge has $Q^a=0$ for every $a$, so it does not precess. Every
+**The singlet's exception.** A colour-singlet charge has $Q_{a}=0$ for every $a$, so it does not precess. Every
 observable state's charge is a singlet, so the precession is invisible in the spectrum and visible only in the
 intermediate states.
 
@@ -97,7 +97,7 @@ content.
 
 **What the two collapses leave.** The equation the ledger produces is a Schrödinger equation with a colour-Coulomb
 potential, a $c_F$ spin term and a precession equation for the colour charge. The potential's coefficient is
-$-C_F\alpha_s/r$, the spin term's is $c_F/(2m)$, and the precession's is $g_sf^{ab}u^\mu A^b_\mu$. None of the three
+$-C_F\alpha_s/r$, the spin term's is $c_F/(2m)$, and the precession's is $g_sf_{ab}u_{\mu} A_{b,\mu}$. None of the three
 is a loop correction: all three are tree, and all three survive both limits.
 
 **What the equation cannot say.** It cannot say what happens at large $r$, because the potential it keeps is the
@@ -143,11 +143,11 @@ the corner's failure at the light end.
 
 1. **The two collapses' non-commutation.** $\alpha_sv^2=0.2672\times0.25=0.0668$, so the order matters at seven per
    cent.
-2. **The charge's conservation.** $\sum_aQ^aQ^a$ is conserved by the precession equation, since $f^{ab}$ is
+2. **The charge's conservation.** $\sum_aQ_{a}Q_{a}$ is conserved by the precession equation, since $f_{ab}$ is
    antisymmetric.
 3. **The precession's frequency.** $\omega=g_sB=1.5\times0.5=2.45\times10^{-20}$ at the quoted values.
 4. **The ledger's count.** Four terms: one deleted, one constant, two dynamical.
-5. **The singlet's charge.** $Q^a=0$ for all $a$, so the precession is zero and the singlet's motion is Kepler's
+5. **The singlet's charge.** $Q_{a}=0$ for all $a$, so the precession is zero and the singlet's motion is Kepler's
    exactly at this order.
 6. **The potential's coefficient.** $C_F\alpha_s=\tfrac43\times0.2672=0.3563$.
 
@@ -170,7 +170,7 @@ charge is a fixed label. The last refusal is the whole non-abelian content of th
 | $\varepsilon_{\mathrm{cls}}$ | the first coordinate |
 | $v$ | the second coordinate |
 | $\theta$ | the vacuum angle, deleted by the first collapse |
-| $Q^a$ | the colour charge vector, eight components |
+| $Q_{a}$ | the colour charge vector, eight components |
 | $g_s$ | the coupling, $1.5$ at hadronic scales |
 | $C_F$ | $\tfrac43$ |
 

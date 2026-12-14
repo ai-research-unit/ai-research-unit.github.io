@@ -37,13 +37,13 @@ The weak doublets are the only fields carrying nonzero $T_3$. Right-handed field
 
 ## Colour Degeneracy and Sums
 
-For every quark species the Lagrangian contains three identical copies with respect to the electroweak group. There is no colour generator in the covariant derivative: $D_\mu=\partial_\mu-ig\tau^aW^a_\mu/2-ig_{\mathrm Y}B_\mu Y$. In momentum-space sums, a closed quark loop therefore contributes a factor three, and a quark scattering sum multiplies by three; lepton loops and external leptons carry multiplicity one. The anomaly sums use the same factor three, which is what makes the hypercharge assignment consistent; see [the hypercharge article](the-electroweak-symmetry-group-and-the-hypercharge-assignment-the-group-and-the-derived-y.html).
+For every quark species the Lagrangian contains three identical copies with respect to the electroweak group. There is no colour generator in the covariant derivative: $D_\mu=\partial_\mu-ig\tau_{a}W_{a,\mu}/2-ig_{\mathrm Y}B_\mu Y$. In momentum-space sums, a closed quark loop therefore contributes a factor three, and a quark scattering sum multiplies by three; lepton loops and external leptons carry multiplicity one. The anomaly sums use the same factor three, which is what makes the hypercharge assignment consistent; see [the hypercharge article](the-electroweak-symmetry-group-and-the-hypercharge-assignment-the-group-and-the-derived-y.html).
 
 The factor three is not a trace over a colour representation and there is no colour average: the three copies are degenerate and simply counted. This is why there is no colour vertex, no colour ghost, no colour field strength and no running strong coupling in this category. When the Standard Model's colour is projected away, the multiplicity remains as a bookkeeping factor.
 
 ## Chirality, Masses and the Biquaternion Framework
 
-A gauge-invariant bare mass $\bar\psi_L\psi_R$ would require $L$ and $R$ to have the same $\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$ representation. They do not. The only renormalisable mass terms are the Yukawa couplings to $H$ and $\tilde H= i\tau^2 H^*$, which after breaking give $m_f=y_fv/\sqrt2$. There are three Yukawa matrices for $(u,d,e)$; the neutrinos remain massless without a $\nu_R$ or a dimension-five operator. The nine charged-fermion masses and the four CKM parameters are the flavour data of the minimal model.
+A gauge-invariant bare mass $\bar\psi_L\psi_R$ would require $L$ and $R$ to have the same $\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$ representation. They do not. The only renormalisable mass terms are the Yukawa couplings to $H$ and $\tilde H= i\tau_{2} H^*$, which after breaking give $m_f=y_fv/\sqrt2$. There are three Yukawa matrices for $(u,d,e)$; the neutrinos remain massless without a $\nu_R$ or a dimension-five operator. The nine charged-fermion masses and the four CKM parameters are the flavour data of the minimal model.
 
 In the biquaternion framework the chiral splitting is a separate input, not a consequence of a one-sided algebra action; the corpus's discussion of chiral fermions states this boundary. The category transcribes the left/right reps from the Standard Model content and keeps the colour multiplicity as a degeneracy. The result is a consistent chiral gauge theory with fifteen Weyl fields per generation before colour and forty-five after colour is counted.
 
@@ -60,13 +60,13 @@ $$
 \;}
 $$
 
-The conventions are those fixed at the head of the category: the gauge group is $\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$ with four connections $W^1,W^2,W^3,B$; the fermion list is twelve species with colour entering only as multiplicity three on every quark line; the scalar is one complex doublet $H$ with $Y_H=1/2$; and the truncation is dimension four. No colour connection is present, so no colour generator can be contracted and no colour vertex exists. Every equation below is dimensionless in the Original Planck Units, and every quark sum carries the explicit factor three.
+The conventions are those fixed at the head of the category: the gauge group is $\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$ with four connections $W_{1},W_{2},W_{3},B$; the fermion list is twelve species with colour entering only as multiplicity three on every quark line; the scalar is one complex doublet $H$ with $Y_H=1/2$; and the truncation is dimension four. No colour connection is present, so no colour generator can be contracted and no colour vertex exists. Every equation below is dimensionless in the Original Planck Units, and every quark sum carries the explicit factor three.
 
 **Step 1.** The total per generation is $6+3+3+2+1=15$ Weyl fields. Three generations give $45$. The twelve species are counted as six quark flavours and six lepton flavours; the colour factor is a threefold degeneracy of each quark row, not an additional gauge index and not a generator. There is no $\nu_R$ in the minimal content.
 
 **Step 2.** The weak doublets are the only fields carrying nonzero $T_3$. Right-handed fields have $T_3=0$ and no $W^\pm$ coupling. In the broken phase the $W^\pm$ couple only to the left-handed charged currents, while the photon and $Z$ couple to both chiralities with different strengths.
 
-**Step 3.** For every quark species the Lagrangian contains three identical copies with respect to the electroweak group. There is no colour generator in the covariant derivative: $D_\mu=\partial_\mu-ig\tau^aW^a_\mu/2-ig_{\mathrm Y}B_\mu Y$.
+**Step 3.** For every quark species the Lagrangian contains three identical copies with respect to the electroweak group. There is no colour generator in the covariant derivative: $D_\mu=\partial_\mu-ig\tau_{a}W_{a,\mu}/2-ig_{\mathrm Y}B_\mu Y$.
 
 **Step 4.** The factor three is not a trace over a colour representation and there is no colour average: the three copies are degenerate and simply counted. This is why there is no colour vertex, no colour ghost, no colour field strength and no running strong coupling in this category.
 
@@ -77,7 +77,7 @@ The ledger records what the article counts and how each item enters the action.
 
 | item | entry in the Electroweak Model | colour role | status |
 |---|---|---|---|
-| gauge connections | $W^1,W^2,W^3,B$ (four real vectors) | none | kept |
+| gauge connections | $W_{1},W_{2},W_{3},B$ (four real vectors) | none | kept |
 | fermion species | six quark flavours and six lepton flavours | multiplicity $3$ on quarks only | kept |
 | scalar doublet | $H=(H^+,H^0)^T$, $Y=1/2$ | none | kept |
 | parameters | $g,g_{\mathrm Y},v,m_h$, nine fermion masses, four CKM parameters | none | $17$ total |
@@ -87,11 +87,11 @@ Applied to this article, the ledger gives: Left Doublets, Right Singlets and the
 
 The count of parameters is stable under the choice of basis. One may use $(g,g_{\mathrm Y},v,m_h)$ or the equivalent broken-phase set $(e,M_W,M_Z,m_h)$ together with the tree-level relations $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$, $M_W=gv/2$ and $M_Z=M_W/\cos\theta_W$. The nine fermion masses and the four CKM parameters are common to both bases. A reader who changes basis must not add a parameter: the bases are invertible at tree level.
 
-The signs in the ledger follow from the covariant derivative $D_\mu=\partial_\mu-ig\tau^aW^a_\mu/2-ig_{\mathrm Y}YB_\mu$. The $\mathrm{SU}(2)_L$ generator is $T^a=\tau^a/2$ and the charge is $Q=T_3+Y$. In the broken basis the photon couples to $eQ$, the $Z$ to $g(T_3-\sin^2\theta_WQ)/\cos\theta_W$, and the $W^\pm$ to $g/\sqrt2$ acting on left-handed doublets. The quark current carries the extra factor three in the sum over degenerate colour copies; it carries no colour matrix.
+The signs in the ledger follow from the covariant derivative $D_\mu=\partial_\mu-ig\tau_{a}W_{a,\mu}/2-ig_{\mathrm Y}YB_\mu$. The $\mathrm{SU}(2)_L$ generator is $T_{a}=\tau_{a}/2$ and the charge is $Q=T_3+Y$. In the broken basis the photon couples to $eQ$, the $Z$ to $g(T_3-\sin^2\theta_WQ)/\cos\theta_W$, and the $W^\pm$ to $g/\sqrt2$ acting on left-handed doublets. The quark current carries the extra factor three in the sum over degenerate colour copies; it carries no colour matrix.
 
 ## Limits and Special Cases
 The article's statement is stable under the standard limiting operations of the category, and each limit removes a definite piece.
-- There is no colour generator in the covariant derivative: $D_\mu=\partial_\mu-ig\tau^aW^a_\mu/2-ig_{\mathrm Y}B_\mu Y$.
+- There is no colour generator in the covariant derivative: $D_\mu=\partial_\mu-ig\tau_{a}W_{a,\mu}/2-ig_{\mathrm Y}B_\mu Y$.
 - The factor three is not a trace over a colour representation and there is no colour average: the three copies are degenerate and simply counted.
 - This is why there is no colour vertex, no colour ghost, no colour field strength and no running strong coupling in this category.
 - **Free-layer limit.** Turning the gauge couplings to zero leaves the four vector fields, the twelve species and the scalar as a free layer; the vertices disappear while the colour multiplicity three remains in the quark sums.
@@ -121,7 +121,7 @@ The article does not derive the numerical values of the couplings or masses; it 
 ## Summary of Notation
 | symbol | meaning in this article |
 |---|---|
-| $W^a_\mu$ | $\mathrm{SU}(2)_L$ connection, $a=1,2,3$ |
+| $W_{a,\mu}$ | $\mathrm{SU}(2)_L$ connection, $a=1,2,3$ |
 | $B_\mu$ | $\mathrm{U}(1)_Y$ connection |
 | $g$, $g_{\mathrm Y}$ | $\mathrm{SU}(2)_L$ and $\mathrm{U}(1)_Y$ couplings |
 | $\theta_W$ | weak mixing angle, $\tan\theta_W=g_{\mathrm Y}/g$ |

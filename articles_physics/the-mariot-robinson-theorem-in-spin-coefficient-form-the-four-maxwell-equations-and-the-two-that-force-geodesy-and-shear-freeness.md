@@ -25,7 +25,7 @@ three complex numbers, six real parameters, which is the count of a real field. 
 
 ## The Four Equations
 
-Resolving $dC=0$ and $d\star C=0$ in the frame, with $D=\vec l^{\,\imath}\partial_{\imath}$, $\Delta=\vec n^{\,\imath}\partial_{\imath}$, $\delta=\vec m^{\,\imath}\partial_{\imath}$, $\bar\delta=\bar{\vec m}^{\,\imath}\partial_{\imath}$ the four directional derivatives and $\kappa,\rho,\sigma,\tau,\alpha,\beta,\gamma,\varepsilon,\pi,\mu,\lambda,\nu$ the twelve spin coefficients, gives
+Resolving $dC=0$ and $d\star C=0$ in the frame, with $D=\vec l_{\imath}\partial_{\imath}$, $\Delta=\vec n_{\imath}\partial_{\imath}$, $\delta=\vec m_{\imath}\partial_{\imath}$, $\bar\delta=\bar{\vec m}_{\imath}\partial_{\imath}$ the four directional derivatives and $\kappa,\rho,\sigma,\tau,\alpha,\beta,\gamma,\varepsilon,\pi,\mu,\lambda,\nu$ the twelve spin coefficients, gives
 
 $$
 \begin{aligned}
@@ -54,7 +54,7 @@ $$
 \kappa=0,\qquad \sigma=0 .
 $$
 
-$\kappa=\vec m^{\,\imath}D\vec l_{\imath}$ is the projection of the acceleration of $\vec l$ on $\vec m$: its vanishing is the statement that the integral curves of $\vec l$ are geodesic. $\sigma=\vec m^{\imath}\vec m^{\jmath}\nabla_{\imath}\vec l_{\jmath}$ is the complex shear of the congruence: its vanishing is the statement that the congruence is shear-free. Together they are the Mariot–Robinson theorem.
+$\kappa=\vec m_{\imath}D\vec l_{\imath}$ is the projection of the acceleration of $\vec l$ on $\vec m$: its vanishing is the statement that the integral curves of $\vec l$ are geodesic. $\sigma=\vec m_{\imath}\vec m_{\jmath}\nabla_{\imath}\vec l_{\jmath}$ is the complex shear of the congruence: its vanishing is the statement that the congruence is shear-free. Together they are the Mariot–Robinson theorem.
 
 **What the other two equations do.** They transport $\digamma_{\mathrm{mxw},2}$ along $\vec l$ and along $\vec m$. The coefficients $\rho-2\varepsilon$ and $\tau-2\beta$ contain the expansion $\rho$, the acceleration $\varepsilon$ and the two connection coefficients $\tau$ and $\beta$. The expansion therefore enters the propagation of the amplitude and is not constrained by it: the theorem fixes $\kappa$ and $\sigma$ and leaves $\rho$ free. That is the precise sense in which the theorem constrains the congruence and not its expansion, and it is why the expansion is the quantity a separate article has to compute.
 

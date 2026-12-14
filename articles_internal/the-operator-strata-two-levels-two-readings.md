@@ -97,7 +97,7 @@ $$
 
 where $\vec\Pi_{\mathrm{nil}}=\vec A+i\vec B$ with $\vec A\cdot\vec B=0$ and $\lvert\vec A\rvert=\lvert\vec B\rvert=a$. **One real number $a$ replaces the two angles.** The corpus says the consequence in one line: "the four word parameters reduce to the single complex number $Q_{t}$, one angle and a frame."
 
-**What it costs.** The two rotations are no longer independent: the boost and the rotor turn together, so the element carries one angle's worth of freedom and no more. On the scalar line $a=0$, both angles are zero, and the word collapses to $\tilde Q=re^{i\alpha}e_{t}$.
+**What it costs.** The two rotations are no longer independent: the boost and the rotor turn together, so the element carries one angle's worth of freedom and no more. On the scalar line $a=0$, both angles are zero, and the word collapses to $\tilde Q=re_{i\alpha}e_{t}$.
 
 **Its dimension.** Six real. The coordinates are $Q_{t}$ (two real) and the complex null vector $\vec\Pi_{\mathrm{nil}}$ (four real: one complex equation in $\mathbb{C}^{3}$).
 
@@ -516,7 +516,7 @@ Recomputed on 96 elements at the operator level (24 in each stratum region), on 
 |---|---|
 | $\det L_{\tilde Q}=\langle\tilde Q\rangle_{\natural}^{2}$ | 96/96 |
 | §1.1 $\mathrm{rank}\,L=4$, two eigenspaces of dimension two, $(L-\lambda_{+})(L-\lambda_{-})$ nilpotent | 24/24, 24/24, 24/24 |
-| §1.1 the word $re^{i\alpha}\tilde U_{\mathrm b}\tilde u_{\mathrm r}$ recomputed from the coordinates reproduces $\tilde Q$ | 30/30 |
+| §1.1 the word $re_{i\alpha}\tilde U_{\mathrm b}\tilde u_{\mathrm r}$ recomputed from the coordinates reproduces $\tilde Q$ | 30/30 |
 | §1.2 $\mathrm{rank}\,L=4$, $\mathrm{rank}(L-Q_{t})=2$, $(L-Q_{t})^{2}=0$ | 24/24, 24/24, 24/24 |
 | §1.2 the lock $\cosh\frac{\theta_{\mathrm{bst}}}{2}\cos\frac{\theta}{2}=\varepsilon_{\mathrm{nrm}}$ and $\varepsilon_{\mathrm{nrm}}\tan\frac{\theta}{2}=\sinh\frac{\theta_{\mathrm{bst}}}{2}=a$ | 30/30, 30/30 |
 | §1.3 $\mathrm{rank}\,L=2$, $L^{2}=cL$, $L^{2}\neq0$ | 24/24, 24/24, 24/24 |

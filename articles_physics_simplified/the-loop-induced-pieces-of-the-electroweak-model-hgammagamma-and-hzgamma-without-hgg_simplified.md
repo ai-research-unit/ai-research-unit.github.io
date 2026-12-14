@@ -10,7 +10,7 @@
 1. **No tree-level hVV:** $h\gamma\gamma$ and $hZ\gamma$ arise at one loop with coefficients $2\pi\alpha_u c_\gamma/(8\pi v)$ and $2\pi\alpha_u c_{Z\gamma}/(4\pi v)$.
 2. **Contributing loops:** the $W^\pm$ loop dominates $h\gamma\gamma$; charged fermion loops (top, bottom, charm, tau) contribute with electric charge factors and $N_c=3$ for quarks.
 3. **hZγ:** same structure with one photon replaced by a $Z$; $W$ loop plus fermion loops with $Z$ vector/axial couplings.
-4. **No hgg:** no gluon field, no strong coupling, no $hG^aG^a$ operator, and no gluon loop; the top still contributes to $h\gamma\gamma$ via its electric charge and colour multiplicity three.
+4. **No hgg:** no gluon field, no strong coupling, no $hG_{a}G_{a}$ operator, and no gluon loop; the top still contributes to $h\gamma\gamma$ via its electric charge and colour multiplicity three.
 5. **Observables:** $h\to\gamma\gamma$ and $h\to Z\gamma$ present; $h\to gg$ and gluon-fusion Higgs production absent in this category; the Standard Model retains them.
 
 ## Preserved Numbers and Qualifications
@@ -22,7 +22,7 @@ The following relations are the exact ones preserved from the full article; they
 
 | relation | content |
 |---|---|
-| gauge content | four connections $W^1,W^2,W^3,B$; twelve species; one doublet |
+| gauge content | four connections $W_{1},W_{2},W_{3},B$; twelve species; one doublet |
 | colour | multiplicity $3$ on quark sums only; no colour connection |
 | parameter count | $17=4+9+4$ in the broken basis |
 | $c_\gamma$ gets the $W$ loop (dominant) plus charged fermion loops (top with colour factor three); $c_{Z\gamma}$ similarly gets $W$ and fermion loops. There is no $hgg$ coefficient because there is no gluon field. | preserved relation |

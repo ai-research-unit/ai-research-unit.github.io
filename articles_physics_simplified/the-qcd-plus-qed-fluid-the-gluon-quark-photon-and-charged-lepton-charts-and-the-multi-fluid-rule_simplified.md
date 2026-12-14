@@ -19,29 +19,29 @@ No scalar, weak ($W,Z$) or neutrino chart exists.
 
 ### 2. Total stress-energy and currents
 $$
-T^{\mu\nu}=T^{\mu\nu}_{\text{gluon}}+T^{\mu\nu}_{\text{quark}}+T^{\mu\nu}_{\text{photon}}+T^{\mu\nu}_{\text{lepton}},
-\qquad \partial_\mu T^{\mu\nu}=0.
+T_{\mu\nu}=T_{\text{gluon},\mu\nu}+T_{\text{quark},\mu\nu}+T_{\text{photon},\mu\nu}+T_{\text{lepton},\mu\nu},
+\qquad \partial_\mu T_{\mu\nu}=0.
 $$
 The electric current is
 $$
-J_{\mathrm{em}}^\mu=\sum_fQ_f\bar q_f\mathbf{g}_\mu q_f+\sum_\alpha Q_\alpha\bar\ell_\alpha\mathbf{g}_\mu\ell_\alpha,
-\qquad \partial_\mu J_{\mathrm{em}}^\mu=0,
+J_{\mathrm{em},\mu}=\sum_fQ_f\bar q_f\mathbf{g}_\mu q_f+\sum_\alpha Q_\alpha\bar\ell_\alpha\mathbf{g}_\mu\ell_\alpha,
+\qquad \partial_\mu J_{\mathrm{em},\mu}=0,
 $$
-with $Q_g=Q_\gamma=0$. The colour current $J^{a\mu}=\sum_f\bar q_f\mathbf{g}_\mu T^a q_f$ satisfies $D_\mu J^{a\mu}=0$ together with the gluon field; it is not a globally conserved total because gluons carry colour and only colour-singlet asymptotic states exist. Quark number and total lepton number are conserved non-gauged currents.
+with $Q_g=Q_\gamma=0$. The colour current $J_{a,\mu}=\sum_f\bar q_f\mathbf{g}_\mu T_{a} q_f$ satisfies $D_\mu J_{a,\mu}=0$ together with the gluon field; it is not a globally conserved total because gluons carry colour and only colour-singlet asymptotic states exist. Quark number and total lepton number are conserved non-gauged currents.
 
 ### 3. The multi-fluid rule
 1. Add the stress-energy tensors: each chart exchanges energy-momentum through $g_s$ and $e$, and only the sum is conserved.
 2. Add the currents: the photon couples with $e$ to the summed quark + lepton electric current; the gluon couples with $g_s$ to the quark colour current; there is no direct photon–gluon mixing.
 3. Give each chart its own distribution function and flow velocity; collisions redistribute energy-momentum and charge while totals are conserved.
-4. Couplings are fixed by the charges: $eQ_i$ and $g_sT^a$, with no new fluid parameter.
+4. Couplings are fixed by the charges: $eQ_i$ and $g_sT_{a}$, with no new fluid parameter.
 5. No chart for deleted fields.
 
 ### 4. Kinetic description and perfect-fluid limit
-For each species, $p^\mu\partial_\mu f_i+C_i[f]=S_i[f_g,f_q,f_\gamma,f_\ell]$, with moments giving $T_i^{\mu\nu}$ and $J_i^\mu$. In local equilibrium with common temperature and chemical potentials,
+For each species, $p_{\mu}\partial_\mu f_i+C_i[f]=S_i[f_g,f_q,f_\gamma,f_\ell]$, with moments giving $T_{i,\mu\nu}$ and $J_{i,\mu}$. In local equilibrium with common temperature and chemical potentials,
 $$
-T^{\mu\nu}=(\varepsilon+p)u^\mu u^\nu-pg^{\mu\nu},
+T_{\mu\nu}=(\varepsilon+p)u_{\mu} u_{\nu}-pg_{\mu\nu},
 $$
-with $\varepsilon,p$ summed over charts and $J_{\mathrm{em}}^\mu=\sum_i q_i n_i u^\mu$ in the common rest frame.
+with $\varepsilon,p$ summed over charts and $J_{\mathrm{em},\mu}=\sum_i q_i n_i u_{\mu}$ in the common rest frame.
 
 ### 5. Checks
 Total electric charge and total energy-momentum are conserved; colour is covariantly conserved locally; the coupling matrix $Q_g=Q_\gamma=0$, $Q_q\in\{+\tfrac23,-\tfrac13\}$, $Q_\ell=-1$ exhausts the electric couplings.

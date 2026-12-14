@@ -22,7 +22,7 @@ The fermion propagator has no mass insertion. The Yukawa vertex block is absent 
 
 $$
 \boxed{\;
-\Delta_G(k)=\frac{-i\delta^{AB}}{k^2+i\epsilon},\quad
+\Delta_G(k)=\frac{-i\delta_{AB}}{k^2+i\epsilon},\quad
 \Delta_f(k)=\frac{i\bigl(i\sum_\mu k_\mu L_{e_\mu}R_{\vec e_{\mathrm{spt}(\mu)}}\bigr)}{k^2+i\epsilon},\quad
 \Delta_h(k)=\frac{i}{k^2-m_h^2+i\epsilon},\quad
 \text{Yukawa vertex}=0.\;}
@@ -30,7 +30,7 @@ $$
 
 ## Additional Review Points
 
-- The gluon propagator is $\Delta_G(k)=\frac{-i\delta^{AB}}{k^2+i\epsilon}$ in Feynman gauge with the appropriate gauge-fixing term; the massive vector propagators are $(-i)(g_{\mu\nu}-(1-\xi)k_\mu k_\nu/(k^2-\xi M^2))/(k^2-M^2+i\epsilon)$.
+- The gluon propagator is $\Delta_G(k)=\frac{-i\delta_{AB}}{k^2+i\epsilon}$ in Feynman gauge with the appropriate gauge-fixing term; the massive vector propagators are $(-i)(g_{\mu\nu}-(1-\xi)k_\mu k_\nu/(k^2-\xi M^2))/(k^2-M^2+i\epsilon)$.
 - The fermion propagator is $\Delta_f(k)=\frac{i k\!\!\!/}{k^2+i\epsilon}$ with the $45$ massless Weyl components carrying colour and weak indices.
 - The Higgs propagator is $\Delta_h(k)=\frac{i}{k^2-m_h^2+i\epsilon}$; the Goldstone and ghost propagators are gauge dependent with masses $\xi M_W$ and $\xi M_Z$.
 - All gauge self-vertices and gauge–fermion vertices are present and equal to the Standard Model expressions with massless fermions.

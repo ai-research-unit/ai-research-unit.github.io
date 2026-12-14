@@ -138,7 +138,7 @@ One angle, three statuses, and a table is the only way to keep them from merging
 
 | Where | The status of $\theta_W$ | Why |
 |---|---|---|
-| the display | a free parameter, one of the nineteen | it rotates $(W^{3},B)$ into $(Z,A)$ and both masses are free |
+| the display | a free parameter, one of the nineteen | it rotates $(W_{3},B)$ into $(Z,A)$ and both masses are free |
 | the free layer | determined, not free: $\cos\theta_W=M_W/M_Z$ | both masses are held, so their ratio fixes it |
 | the electromagnetic sector | absent | there is no $Z$ left to rotate against, so the angle indexes nothing |
 

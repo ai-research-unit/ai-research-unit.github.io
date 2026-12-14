@@ -137,7 +137,7 @@ fermion currents:
 
 $$
 \frac14\sum_{\mathrm{spins}}|\mathcal M|^{2}
-=\frac{ϙ^{4}}{4s^{2}}\,L^{e}_{\mu\nu}L_{e}^{\mu\nu},
+=\frac{ϙ^{4}}{4s^{2}}\,L^{e}_{\mu\nu}L_{e,\mu\nu},
 \qquad
 L_{\mu\nu}=4\bigl[p_\mu q_\nu+p_\nu q_\mu-(p\cdot q)\delta_{\mu\nu}\bigr]
 $$
@@ -147,7 +147,7 @@ $32[(p_1\cdot p_3)(p_2\cdot p_4)+(p_1\cdot p_4)(p_2\cdot p_3)]$, and the invaria
 $-t/2$ and $-u/2$:
 
 $$
-L^{e}\cdot L^{\mu}=32\left[\frac{t^{2}}{4}+\frac{u^{2}}{4}\right]=8(t^{2}+u^{2}).
+L^{e}\cdot L_{\mu}=32\left[\frac{t^{2}}{4}+\frac{u^{2}}{4}\right]=8(t^{2}+u^{2}).
 $$
 
 The $1/4$ and the $8$ combine to the $2$ of the displayed square. Finally
@@ -325,7 +325,7 @@ $$
 The first two are the reason a massless amplitude is homogeneous in the momenta; the third is the reason the muon-pair
 square is a sum of two terms, $t^{2}$ and $u^{2}$, rather than four. The trace algebra is the $4$ and $7$ of the
 effective theory, read at the tree. The value trace vanishes for two vectors, which is why the parity-even
-processes of this article carry no $\epsilon^{\mu\nu\rho\sigma}$; the parity-odd ones appear when four vectors meet
+processes of this article carry no $\epsilon_{\mu\nu\rho\sigma}$; the parity-odd ones appear when four vectors meet
 the axial vertex.
 
 ## The Cross Section

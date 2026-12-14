@@ -10,7 +10,7 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 **The corner.** Corner 3, the composite. Its solutions begin with the static potential, and this article states exactly
 what "the solution" means at each order: exact at zeroth order in the coupling, wrong at first.
 
-**The term it exploits.** The static limit of the field equation, with the $f^{abc}$ term dropped and the coupling held
+**The term it exploits.** The static limit of the field equation, with the $f_{abc}$ term dropped and the coupling held
 fixed. That equation's solution is $-\tfrac43\alpha_s/r$, and the article's claim is that the solution is exact at
 order $\alpha_s^0$ and its first correction is of order $\alpha_s$ – the same size as the tower's first correction.
 
@@ -36,12 +36,12 @@ errors are $\alpha_s=0.2672$ and $v^2=0.25$. Colour indices are imported.
 ## The Solutions
 
 **What "exact at zeroth order" means.** At order $\alpha_s^0$ in the potential's normalization the static equation's
-solution is exact: the $f^{abc}$ term contributes nothing because the field is already of order $g_s$, and the loops
+solution is exact: the $f_{abc}$ term contributes nothing because the field is already of order $g_s$, and the loops
 contribute nothing because they are of order $\alpha_s$ relative. So the Coulomb shape is the zeroth-order solution
 and not an approximation to it.
 
 **What "wrong at first" means.** At first order in $\alpha_s$ two things change the shape: the running of the coupling,
-which turns $-C_F\alpha_s/r$ into a $1/r$ with a logarithm, and the $f^{abc}$ term's contribution, which is of the same
+which turns $-C_F\alpha_s/r$ into a $1/r$ with a logarithm, and the $f_{abc}$ term's contribution, which is of the same
 order. Together they give the bracket above, with coefficient $7$ at three flavours.
 
 **The correction's size.** $\alpha_s\times7/(4\pi)=0.2672\times0.557=0.149$: fifteen per cent per logarithm. Over the
@@ -58,7 +58,7 @@ must be carried, or neither can be trusted.
 ## The Field Equation
 
 **The equation and its truncation.** The static equation is Gauss's law with the colour charge density. Dropping
-$f^{abc}$ linearises it; keeping the coupling fixed removes the running. Both truncations are of order $\alpha_s$ in
+$f_{abc}$ linearises it; keeping the coupling fixed removes the running. Both truncations are of order $\alpha_s$ in
 their effect on the solution, which is why they are one correction and not two.
 
 **The solution's regime.** The Coulomb solution is valid where $\alpha_s\ln(1/(r\mu))$ is small and where $v^2$ is
@@ -134,7 +134,7 @@ the light end.
 
 ## Checks
 
-1. **The zeroth-order statement.** The $f^{abc}$ term is of order $g_s^3$ against the kept $g_s$, so it is
+1. **The zeroth-order statement.** The $f_{abc}$ term is of order $g_s^3$ against the kept $g_s$, so it is
    $\mathcal O(\alpha_s)$ relative.
 2. **The coefficient at three flavours.** $\tfrac{31}{9}\times3-\tfrac{10}{9}\times3=10.33-3.33=7.00$.
 3. **The per-logarithm correction.** $7\alpha_s/(4\pi)=7\times0.2672/12.566=0.1488$.
@@ -144,7 +144,7 @@ the light end.
 
 ## Summary
 
-The static chromo–Coulomb solution is exact at zeroth order in the coupling: the dropped $f^{abc}$ term and the loops
+The static chromo–Coulomb solution is exact at zeroth order in the coupling: the dropped $f_{abc}$ term and the loops
 are both of order $\alpha_s$ relative. At first order the solution acquires a logarithm with coefficient
 $7$ at three flavours, a fifteen per cent correction per logarithm and sixty-eight per cent across a decade of radius.
 

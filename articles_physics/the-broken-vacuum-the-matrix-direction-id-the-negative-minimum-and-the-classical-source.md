@@ -227,7 +227,7 @@ The matrix scalar's stress has the same vacuum form. For $\Xi$,
 $$
 \Theta_{\imath\jmath}=\operatorname{tr}\bigl(D_{\imath}\Xi\,D_{\jmath}\Xi\bigr)+g_{\imath\jmath}\mathcal L_{\Xi},
 \qquad
-\mathcal L_{\Xi}=-\operatorname{tr}\bigl(D_{\imath}\Xi\,D^{\imath}\Xi\bigr)-V(\Xi),
+\mathcal L_{\Xi}=-\operatorname{tr}\bigl(D_{\imath}\Xi\,D_{\imath}\Xi\bigr)-V(\Xi),
 $$
 
 and at the vacuum the gradient is zero and the Lagrangian is $-V_{\min}^{(\Xi)}$. So
@@ -286,7 +286,7 @@ The comparison is a table, and one row in it is the sharp one.
 
 The row in bold is the sharp statement, and the article's title is its two halves. Below VR the classical vacuum stress is nonzero; above VR it is zero identically. The broken vacuum carries a classical source and the primordial vacuum carries none. That is the difference the ledger had right.
 
-The prose that says the phases "have different gravitating objects" is weaker than the row, and it is easy to read wrongly. Read as *QCD anomaly against potential*, it compares a quantum trace with a classical potential. Both phases have an anomaly; both have a potential; and the anomaly is not a vacuum source in either, because it is proportional to $F_{\imath\jmath}F^{\imath\jmath}$ and $F=0$ at the perturbative vacuum. The anomaly coefficients differ, $0.56$ against $0.105$, but the difference is a difference of quantum traces in matter, not a difference of vacuum sources. The row says something else: the broken vacuum carries a classical stress and the primordial vacuum carries none.
+The prose that says the phases "have different gravitating objects" is weaker than the row, and it is easy to read wrongly. Read as *QCD anomaly against potential*, it compares a quantum trace with a classical potential. Both phases have an anomaly; both have a potential; and the anomaly is not a vacuum source in either, because it is proportional to $F_{\imath\jmath}F_{\imath\jmath}$ and $F=0$ at the perturbative vacuum. The anomaly coefficients differ, $0.56$ against $0.105$, but the difference is a difference of quantum traces in matter, not a difference of vacuum sources. The row says something else: the broken vacuum carries a classical stress and the primordial vacuum carries none.
 
 The row labelled "classical trace on shell" in the companion table is the one label that needs correcting. It puts the QCD anomaly in the below-VR column and calls the row classical. **The anomaly is quantum.** The classical trace below VR at the vacuum is $-4V_{\min}$; the anomaly is an additional quantum term, and on a configuration with $F=0$ it vanishes. The row that carries the phase distinction is the vacuum-stress row, not the trace-on-shell row. The correction is small in the table and large in the reading: it moves the sharp statement from the trace to the stress, where it belongs.
 

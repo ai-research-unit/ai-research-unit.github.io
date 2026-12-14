@@ -14,8 +14,8 @@ $\mu_{\Xi}\partial_{a}\operatorname{tr}\Xi^{2}$.
 
 $$
 \frac{dp_{\mu}}{d\tau}
-=g_{4}F^{a}_{\mu\nu}p^{\nu}Q_{a}
-+g_{4}f^{ab}p_{\mu}A^{b}_{\nu}p^{\nu}Q_{c}
+=g_{4}F_{a,\mu\nu}p_{\nu}Q_{a}
++g_{4}f_{ab}p_{\mu}A_{b,\nu}p_{\nu}Q_{c}
 -\partial_{\mu}V_{\mathrm{eff}}.
 $$
 

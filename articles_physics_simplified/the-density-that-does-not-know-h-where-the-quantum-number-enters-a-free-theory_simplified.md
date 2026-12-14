@@ -74,7 +74,7 @@ rows; the zero is not small but absent.
 ### 7. The equations are as silent as the density
 
 $$
-\partial_\mu G^a_{\mu\nu}=0,\quad \partial_\mu F_{\mu\nu}=0,\quad
+\partial_\mu G_{a,\mu\nu}=0,\quad \partial_\mu F_{\mu\nu}=0,\quad
 (\mathbf D_\partial-m_f)\psi_f=0,\quad (\Box+m_h^2)h=0 .
 $$
 

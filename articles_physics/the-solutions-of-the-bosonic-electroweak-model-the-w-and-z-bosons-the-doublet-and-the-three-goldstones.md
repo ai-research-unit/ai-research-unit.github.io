@@ -25,7 +25,7 @@ The vacuum is
 
 $$
 H_0=\begin{pmatrix}0\\ v/\sqrt2\end{pmatrix},\qquad
-W^a_\mu=B_\mu=0,\qquad
+W_{a,\mu}=B_\mu=0,\qquad
 h=0 .
 $$
 
@@ -49,7 +49,7 @@ Linearizing about the vacuum in the mass basis gives the free equations:
 
 | Field | Equation | Dispersion | Polarizations |
 |---|---|---|---:|
-| $A_\mu$ | $\partial_\mu F^{\mu\nu}=0$ | $E=|\mathbf p|$ | $2$ |
+| $A_\mu$ | $\partial_\mu F_{\mu\nu}=0$ | $E=|\mathbf p|$ | $2$ |
 | $Z_\mu$ | $(\Box+M_Z^2)Z_\mu=0$, $\partial\cdot Z=0$ | $E^2=\mathbf p^2+M_Z^2$ | $3$ |
 | $W^\pm_\mu$ | $(\Box+M_W^2)W^\pm_\mu=0$, $D\cdot W^\pm=0$ | $E^2=\mathbf p^2+M_W^2$ | $3$ each |
 | $h$ | $(\Box+m_h^2)h=0$ | $E^2=\mathbf p^2+m_h^2$ | $1$ |
@@ -87,36 +87,36 @@ The coupled Yang–Mills–Higgs equations with four connections and one doublet
 
 ## Plane Waves, Polarizations and the Free Spectrum
 
-Linearising the broken-phase equations about the vacuum gives the free theory of the bosonic electroweak model. The photon satisfies $\partial_\mu F^{\mu\nu}=0$ and has two transverse polarisations with dispersion $E=|\mathbf p|$. The massive neutral vector satisfies
+Linearising the broken-phase equations about the vacuum gives the free theory of the bosonic electroweak model. The photon satisfies $\partial_\mu F_{\mu\nu}=0$ and has two transverse polarisations with dispersion $E=|\mathbf p|$. The massive neutral vector satisfies
 
 $$
-(\Box+M_Z^2)Z_\mu=0,\qquad \partial_\mu Z^\mu=0,
+(\Box+M_Z^2)Z_\mu=0,\qquad \partial_\mu Z_{\mu}=0,
 $$
 
 and has three polarisations with $E^2=\mathbf p^2+M_Z^2$. The charged vectors satisfy
 
 $$
-(\Box+M_W^2)W^\pm_\mu=0,\qquad \partial_\mu W^{\pm\mu}=0,
+(\Box+M_W^2)W^\pm_\mu=0,\qquad \partial_\mu W_{\pm,\mu}=0,
 $$
 
 each with three polarisations and the same dispersion with $M_W$. The Higgs satisfies $(\Box+m_h^2)h=0$ with one polarisation and $E^2=\mathbf p^2+m_h^2$. The total number of physical polarisations is $2+3+3+3+1=12$, matching the symmetric-phase count.
 
-For a massive vector of momentum $p^\mu=(E,\mathbf p)$ and mass $M$, the three polarisation vectors can be chosen as two transverse vectors perpendicular to $\mathbf p$ and one longitudinal vector
+For a massive vector of momentum $p_{\mu}=(E,\mathbf p)$ and mass $M$, the three polarisation vectors can be chosen as two transverse vectors perpendicular to $\mathbf p$ and one longitudinal vector
 
 $$
-\epsilon_L^\mu(p)=\frac{1}{M}\left(|\mathbf p|,\ E\,\hat{\mathbf p}\right),
+\epsilon_{L,\mu}(p)=\frac{1}{M}\left(|\mathbf p|,\ E\,\hat{\mathbf p}\right),
 \qquad
-p_\mu\epsilon_L^\mu=0,
+p_\mu\epsilon_{L,\mu}=0,
 \qquad
 \epsilon_L\cdot\epsilon_L=-1 .
 $$
 
-In the high-energy limit $E\gg M$, $\epsilon_L^\mu(p)\simeq p^\mu/M+O(M/E)$, so amplitudes with external longitudinal vectors grow with energy unless the Goldstone and Higgs exchanges cancel the growth. The Goldstone fields $\xi_\pm,\xi_0$ are the would-be Nambu–Goldstone modes; in a general $R_\xi$ gauge their propagators carry gauge-dependent masses $\xi M_W^2$ and $\xi M_Z^2$, and they are not physical asymptotic states. The equivalence theorem makes this explicit: the amplitude for longitudinal $W$'s equals the amplitude for the corresponding Goldstone fields up to corrections of order $M_W/E$.
+In the high-energy limit $E\gg M$, $\epsilon_{L,\mu}(p)\simeq p_{\mu}/M+O(M/E)$, so amplitudes with external longitudinal vectors grow with energy unless the Goldstone and Higgs exchanges cancel the growth. The Goldstone fields $\xi_\pm,\xi_0$ are the would-be Nambu–Goldstone modes; in a general $R_\xi$ gauge their propagators carry gauge-dependent masses $\xi M_W^2$ and $\xi M_Z^2$, and they are not physical asymptotic states. The equivalence theorem makes this explicit: the amplitude for longitudinal $W$'s equals the amplitude for the corresponding Goldstone fields up to corrections of order $M_W/E$.
 
 The free propagators in the broken basis are
 
 $$
-D^{AA}_{\mu\nu}(q)=\frac{-i}{q^2+i\varepsilon}\left(g_{\mu\nu}-\frac{q_\mu q_\nu}{q^2}\right),
+D_{AA,\mu\nu}(q)=\frac{-i}{q^2+i\varepsilon}\left(g_{\mu\nu}-\frac{q_\mu q_\nu}{q^2}\right),
 $$
 
 $$
@@ -127,7 +127,7 @@ and similarly for $W^\pm$ with $M_W$; the Higgs propagator is $i/(q^2-m_h^2+i\va
 
 ## The Vacuum, the Homogeneous Modulus and the Scalar Potential
 
-The vacuum solution is constant: $W^a_\mu=B_\mu=0$, $A_\mu=Z_\mu=W^\pm_\mu=0$, $h=0$ and $H=(0,v/\sqrt2)^T$. It solves the scalar equation because $\mu^2=\lambda v^2$, and it solves the gauge equations because all curvatures and currents vanish. Its energy density is the constant $V_0=-\lambda v^4/4$; subtracting this cosmological term gives zero vacuum energy in flat space. The vacuum is not unique in field space: any gauge transformation of $H_0$ gives the same physical state, and the three Goldstone directions are gauge-equivalent to zero.
+The vacuum solution is constant: $W_{a,\mu}=B_\mu=0$, $A_\mu=Z_\mu=W^\pm_\mu=0$, $h=0$ and $H=(0,v/\sqrt2)^T$. It solves the scalar equation because $\mu^2=\lambda v^2$, and it solves the gauge equations because all curvatures and currents vanish. Its energy density is the constant $V_0=-\lambda v^4/4$; subtracting this cosmological term gives zero vacuum energy in flat space. The vacuum is not unique in field space: any gauge transformation of $H_0$ gives the same physical state, and the three Goldstone directions are gauge-equivalent to zero.
 
 For a spatially homogeneous real scalar $h(t)$ with vanishing vectors, the equation is
 

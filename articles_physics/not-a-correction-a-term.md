@@ -114,7 +114,7 @@ all."
 potential and the masses, of the form
 
 $$
-T^{\mu}_{\ \ \mu}=4V-\sum_{\xi}\xi\frac{\partial V}{\partial\xi}+\text{mass terms}.
+T_{\mu,\mu}=4V-\sum_{\xi}\xi\frac{\partial V}{\partial\xi}+\text{mass terms}.
 $$
 
 Its *form* holds term by term: whatever the mass matrix, the trace is the potential's departure from scale invariance plus
@@ -124,7 +124,7 @@ pressure entering the mass terms, and that function has lost a piece: the relati
 relates can.
 
 **Seen on the trace direction itself.** On the pure-trace background $\Xi=t\mathbb 1$ the case's fermion term vanishes and
-the identity reduces to the scalar's, $T^{\mu}_{\ \ \mu}=4V-t\,\partial_{t}V$. Run the same reduction on the parent and the
+the identity reduces to the scalar's, $T_{\mu,\mu}=4V-t\,\partial_{t}V$. Run the same reduction on the parent and the
 fermion term does not vanish, because its mass matrix carries $4y't\,\mathbb 1$: the same identity, on the same background,
 has a fermionic entry in one model and not the other.
 

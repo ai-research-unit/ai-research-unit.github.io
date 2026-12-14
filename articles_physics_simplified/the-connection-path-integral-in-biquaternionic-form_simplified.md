@@ -16,7 +16,7 @@ Z=\int\mathcal{D}\tilde A_{\Phi}\exp(i\theta_{\mathrm{act}}),\qquad
 S[\tilde A_{\Phi}]=\int d^{4}r\Bigl(-\tfrac14\sum_{\imath,\jmath}F_{\imath\jmath}F_{\imath\jmath}\Bigr)=-\tfrac12\int d^{4}r\,\mathrm{Re}\,\mathrm{Sc}\bigl(\tilde F\tilde F^{\natural}\bigr),
 $$
 
-with every exponent written $2\pi\,i\,S$ so that it is a pure number with $h=1$, the coupling $\kappa=2\pi\,Q$ sitting in the covariant derivative and no charge absorbed into the connection. The action depends on $\tilde A_{\Phi}$ only through $\tilde F$, invariant under $\tilde A_{\Phi}\mapsto\tilde A_{\Phi}^{\Gamma}=\tilde A_{\Phi}-\tilde\nabla_{\Phi}\Gamma$, and the measure is invariant too since the transformation is a unit-Jacobian shift: $\mathcal{D}\tilde A_{\Phi}^{\Gamma}=\mathcal{D}\tilde A_{\Phi}$. Hence the integrand is constant on each orbit and
+with every exponent written $2\pi\,i\,S$ so that it is a pure number with $h=1$, the coupling $\kappa=2\pi\,Q$ sitting in the covariant derivative and no charge absorbed into the connection. The action depends on $\tilde A_{\Phi}$ only through $\tilde F$, invariant under $\tilde A_{\Phi}\mapsto\tilde A_{\Phi,\Gamma}=\tilde A_{\Phi}-\tilde\nabla_{\Phi}\Gamma$, and the measure is invariant too since the transformation is a unit-Jacobian shift: $\mathcal{D}\tilde A_{\Phi,\Gamma}=\mathcal{D}\tilde A_{\Phi}$. Hence the integrand is constant on each orbit and
 
 $$
 Z=\mathrm{Vol}(\mathcal{G})\times\int_{\text{orbits}}\mathcal{D}\tilde A_{\Phi,\mathrm{rep}}\exp(i\theta_{\mathrm{act}}),
@@ -31,10 +31,10 @@ The measure is a product over the four material components, $\mathcal{D}\tilde A
 Insert unity as
 
 $$
-1=\mathcal{J}_{\mathrm{FP}}[\tilde A_{\Phi}]\int\mathcal{D}\Gamma\,\delta\bigl(G[\tilde A_{\Phi}^{\Gamma}]\bigr),
+1=\mathcal{J}_{\mathrm{FP}}[\tilde A_{\Phi}]\int\mathcal{D}\Gamma\,\delta\bigl(G[\tilde A_{\Phi,\Gamma}]\bigr),
 $$
 
-with $G[\tilde A_{\Phi}]=0$ the fixing condition and $\mathcal{J}_{\mathrm{FP}}$ the determinant so defined. Its crucial property is invariance, $\mathcal{J}_{\mathrm{FP}}[\tilde A_{\Phi}^{\Gamma}]=\mathcal{J}_{\mathrm{FP}}[\tilde A_{\Phi}]$, because two local transformations compose to a local transformation. Shifting $\tilde A_{\Phi}\to\tilde A_{\Phi}^{\Gamma^{-1}}$ at fixed $\Gamma$ and using the invariance of measure, determinant and action,
+with $G[\tilde A_{\Phi}]=0$ the fixing condition and $\mathcal{J}_{\mathrm{FP}}$ the determinant so defined. Its crucial property is invariance, $\mathcal{J}_{\mathrm{FP}}[\tilde A_{\Phi,\Gamma}]=\mathcal{J}_{\mathrm{FP}}[\tilde A_{\Phi}]$, because two local transformations compose to a local transformation. Shifting $\tilde A_{\Phi}\to\tilde A_{\Phi}^{\Gamma^{-1}}$ at fixed $\Gamma$ and using the invariance of measure, determinant and action,
 
 $$
 Z=\int\mathcal{D}\tilde A_{\Phi}\,\mathcal{J}_{\mathrm{FP}}[\tilde A_{\Phi}]\,\delta\bigl(G[\tilde A_{\Phi}]\bigr)\exp(i\theta_{\mathrm{act}}):
@@ -44,10 +44,10 @@ the infinite factor has been traded for a delta functional and a determinant, ne
 
 ### 3. The abelian determinant is a constant built from $\Box_{\Phi}$
 
-Take $G[\tilde A_{\Phi}]=\langle\tilde\nabla_{\Phi},\tilde A_{\Phi}\rangle_{\natural}-\omega$ with $\omega$ fixed. Under a local transformation $S\mapsto S-\Box_{\Phi}\Gamma$ (writing $S=\langle\tilde\nabla_{\Phi},\tilde A_{\Phi}\rangle_{\natural}$), so $G[\tilde A_{\Phi}^{\Gamma}]=0$ means $\Box_{\Phi}\Gamma=S-\omega$, and the Jacobian of $\Gamma\mapsto G[\tilde A_{\Phi}^{\Gamma}]$ is the operator $-\Box_{\Phi}$ acting on $\Gamma$:
+Take $G[\tilde A_{\Phi}]=\langle\tilde\nabla_{\Phi},\tilde A_{\Phi}\rangle_{\natural}-\omega$ with $\omega$ fixed. Under a local transformation $S\mapsto S-\Box_{\Phi}\Gamma$ (writing $S=\langle\tilde\nabla_{\Phi},\tilde A_{\Phi}\rangle_{\natural}$), so $G[\tilde A_{\Phi,\Gamma}]=0$ means $\Box_{\Phi}\Gamma=S-\omega$, and the Jacobian of $\Gamma\mapsto G[\tilde A_{\Phi,\Gamma}]$ is the operator $-\Box_{\Phi}$ acting on $\Gamma$:
 
 $$
-\mathcal{J}_{\mathrm{FP}}[\tilde A_{\Phi}]=\det\Bigl(\frac{\delta G[\tilde A_{\Phi}^{\Gamma}]}{\delta\Gamma}\Bigr)=\det(-\Box_{\Phi})
+\mathcal{J}_{\mathrm{FP}}[\tilde A_{\Phi}]=\det\Bigl(\frac{\delta G[\tilde A_{\Phi,\Gamma}]}{\delta\Gamma}\Bigr)=\det(-\Box_{\Phi})
 $$
 
 up to a sign convention. This is independent of $\tilde A_{\Phi}$ — a constant functional built from the central scalar d'Alembertian, absorbable into the normalisation — so for the abelian connection there are no ghosts in the path integral: the determinant is constant and only the delta functional survives. The biquaternion content is exactly the centrality of $\Box_{\Phi}$.
@@ -63,7 +63,7 @@ the BRST article's term; eliminating $B$ returns $-\tfrac{1}{2\zeta}(\langle\til
 For the non-abelian theory the determinant is not constant: with $G_{a}=\sum_{\imath}\partial A_{\imath a}/\partial R_{\imath}-\omega_{a}$,
 
 $$
-\frac{\delta G_{a}[\tilde A_{\Phi}^{\Gamma}]}{\delta\Gamma_{b}}=\sum_{\imath}\frac{\partial}{\partial R_{\imath}}(D_{\imath})_{ab},\qquad
+\frac{\delta G_{a}[\tilde A_{\Phi,\Gamma}]}{\delta\Gamma_{b}}=\sum_{\imath}\frac{\partial}{\partial R_{\imath}}(D_{\imath})_{ab},\qquad
 \mathcal{J}_{\mathrm{FP}}=\det\Bigl(\sum_{\imath}\frac{\partial}{\partial R_{\imath}}D_{\imath}\Bigr),
 $$
 

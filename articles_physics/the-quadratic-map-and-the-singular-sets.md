@@ -175,9 +175,9 @@ The cone is invariant for one parameter only. For $\tilde C=Ce_t\neq0$ a cone el
 
 ## The Filled Set and the State Space
 
-Definitions. The filled Julia set is the set of points with bounded orbit and the Julia set is its boundary, $\mathcal K_{\tilde C}=\{\tilde Q: (F_{\tilde C}^{n}(\tilde Q))\text{ bounded}\}$ and $J_{\tilde C}=\partial\mathcal K_{\tilde C}$. Both are completely invariant, and the proofs are those of *The Biquaternion Quadratic Map and Its Julia Sets*; the invariance uses no properness, and none holds.
+Definitions. The filled Julia set is the set of points with bounded orbit and the Julia set is its boundary, $\mathcal K_{\tilde C}=\{\tilde Q: (F_{\tilde C,n}(\tilde Q))\text{ bounded}\}$ and $J_{\tilde C}=\partial\mathcal K_{\tilde C}$. Both are completely invariant, and the proofs are those of *The Biquaternion Quadratic Map and Its Julia Sets*; the invariance uses no properness, and none holds.
 
-Theorem (the eigenvalue reduction). Let $\tilde C=Ce_t$ be central, let $q_n$ be the $n$-th iterate of $\omega\mapsto\omega^{2}+C$, and let $\mathsf{M}(\tilde Q)$ be diagonalisable with spectrum $\{\eta_1,\eta_2\}$. Then the spectrum of $\mathsf{M}(F_{\tilde C}^{n}(\tilde Q))$ is $\{q_n(\eta_1),q_n(\eta_2)\}$, and $\tilde Q\in\mathcal K_{\tilde C}$ exactly when both eigenvalues lie in the complex filled set $K_C$. Verified on one hundred diagonalisable elements at $C=-\tfrac{3}{10}+\tfrac{4}{10}i$ for five iterations, with no discrepancy.
+Theorem (the eigenvalue reduction). Let $\tilde C=Ce_t$ be central, let $q_n$ be the $n$-th iterate of $\omega\mapsto\omega^{2}+C$, and let $\mathsf{M}(\tilde Q)$ be diagonalisable with spectrum $\{\eta_1,\eta_2\}$. Then the spectrum of $\mathsf{M}(F_{\tilde C,n}(\tilde Q))$ is $\{q_n(\eta_1),q_n(\eta_2)\}$, and $\tilde Q\in\mathcal K_{\tilde C}$ exactly when both eigenvalues lie in the complex filled set $K_C$. Verified on one hundred diagonalisable elements at $C=-\tfrac{3}{10}+\tfrac{4}{10}i$ for five iterations, with no discrepancy.
 
 Theorem (the parameter zero). For $\tilde C=0$,
 
@@ -219,7 +219,7 @@ The quantity $\delta$ is the reciprocal condition number, and it vanishes exactl
 Definition and theorem (the Green's function). On the escaping set put
 
 $$
-G_{\tilde C}(\tilde Q)=\lim_{n\to\infty}2^{-n}\log^{+}\lVert F_{\tilde C}^{n}(\tilde Q)\rVert .
+G_{\tilde C}(\tilde Q)=\lim_{n\to\infty}2^{-n}\log^{+}\lVert F_{\tilde C,n}(\tilde Q)\rVert .
 $$
 
 Then $G_{\tilde C}\circ F_{\tilde C}=2G_{\tilde C}$, the function vanishes exactly on the filled set, and at a central parameter with a diagonalisable matrix it is the maximum of the two complex Green's functions,

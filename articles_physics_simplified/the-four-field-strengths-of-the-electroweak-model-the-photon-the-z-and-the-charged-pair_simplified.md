@@ -3,13 +3,13 @@
 ----> <a href="../articles_physics/the-four-field-strengths-of-the-electroweak-model-the-photon-the-z-and-the-charged-pair.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** The Electroweak Model has four gauge connections and four field strengths—$W^1,W^2,W^3$ and $B$—whose kinetic terms are canonical; after rotation they become the massive charged pair $W^\pm$, the massive neutral $Z$, and the massless photon $A$, with no colour field strength.
+**Claim.** The Electroweak Model has four gauge connections and four field strengths—$W_{1},W_{2},W_{3}$ and $B$—whose kinetic terms are canonical; after rotation they become the massive charged pair $W^\pm$, the massive neutral $Z$, and the massless photon $A$, with no colour field strength.
 
 ## The Load-Bearing Ideas
 
-1. **Field strengths:** $W^a_{\mu\nu}=\partial_\mu W^a_\nu-\partial_\nu W^a_\mu+g\epsilon^{abc}W^b_\mu W^c_\nu$ and $B_{\mu\nu}=\partial_\mu B_\nu-\partial_\nu B_\mu$. The non-abelian $W$ has self-interactions; $B$ is abelian.
-2. **Kinetic terms:** $-\tfrac14W^a_{\mu\nu}W^{a\mu\nu}-\tfrac14B_{\mu\nu}B^{\mu\nu}$, diagonal in the original basis.
-3. **Mass basis:** $A=\sin\theta_W W^3+\cos\theta_W B$, $Z=\cos\theta_W W^3-\sin\theta_W B$, $W^\pm=(W^1\mp iW^2)/\sqrt2$, with $\tan\theta_W=g_{\mathrm Y}/g$.
+1. **Field strengths:** $W_{a,\mu\nu}=\partial_\mu W_{a,\nu}-\partial_\nu W_{a,\mu}+g\epsilon_{abc}W_{b,\mu} W_{c,\nu}$ and $B_{\mu\nu}=\partial_\mu B_\nu-\partial_\nu B_\mu$. The non-abelian $W$ has self-interactions; $B$ is abelian.
+2. **Kinetic terms:** $-\tfrac14W_{a,\mu\nu}W_{a,\mu\nu}-\tfrac14B_{\mu\nu}B_{\mu\nu}$, diagonal in the original basis.
+3. **Mass basis:** $A=\sin\theta_W W_{3}+\cos\theta_W B$, $Z=\cos\theta_W W_{3}-\sin\theta_W B$, $W^\pm=(W_{1}\mp iW_{2})/\sqrt2$, with $\tan\theta_W=g_{\mathrm Y}/g$.
 4. **Masses:** $M_A=0$, $M_W=gv/2$, $M_Z=\sqrt{g^2+g_{\mathrm Y}^2}v/2=M_W/\cos\theta_W$.
 5. **Self-interactions:** expansion of the $W$ curvature gives $WW\gamma$, $WWZ$ and quartic $WW\gamma\gamma$, $WWZZ$, $WWWW$; no colour field or colour vertex exists.
 
@@ -22,10 +22,10 @@ The following relations are the exact ones preserved from the full article; they
 
 | relation | content |
 |---|---|
-| gauge content | four connections $W^1,W^2,W^3,B$; twelve species; one doublet |
+| gauge content | four connections $W_{1},W_{2},W_{3},B$; twelve species; one doublet |
 | colour | multiplicity $3$ on quark sums only; no colour connection |
 | parameter count | $17=4+9+4$ in the broken basis |
-| Four field strengths: three $W^a_{\mu\nu}$ and one $B_{\mu\nu}$; no colour field strength. | preserved relation |
+| Four field strengths: three $W_{a,\mu\nu}$ and one $B_{\mu\nu}$; no colour field strength. | preserved relation |
 | Kinetic terms diagonal and canonical; non-abelian $W$ self-interactions present, $B$ abelian. | preserved relation |
 | Rotation to $A,Z,W^\pm$ leaves the kinetic terms canonical and gives $M_A=0$, $M_W=gv/2$, $M_Z=M_W/\cos\theta_W$. | preserved relation |
 
@@ -42,7 +42,7 @@ The gauge sector starts with three $\mathrm{SU}(2)_L$ field strengths and one hy
 
 ## One-Sentence Version
 
-The Electroweak Model has four field strengths—$W^1,W^2,W^3$ and $B$—which rotate to the massless photon, massive $Z$, and massive $W^\pm$, with electroweak self-interactions and no colour field strength.
+The Electroweak Model has four field strengths—$W_{1},W_{2},W_{3}$ and $B$—which rotate to the massless photon, massive $Z$, and massive $W^\pm$, with electroweak self-interactions and no colour field strength.
 
 ## What This Simplification Omits
 

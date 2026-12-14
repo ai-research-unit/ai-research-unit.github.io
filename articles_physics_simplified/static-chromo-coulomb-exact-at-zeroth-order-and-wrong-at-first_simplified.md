@@ -3,7 +3,7 @@
 ----> <a href="../articles_physics/static-chromo-coulomb-exact-at-zeroth-order-and-wrong-at-first.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** Corner 3's static solution is exact at zeroth order in $\alpha_s$: the dropped $f^{abc}$ term and the loops are both of order $\alpha_s$ relative. At first order it acquires a logarithm with coefficient $\tfrac{31}{9}C_A-\tfrac{10}{9}N_f=7$ at three flavours, fifteen per cent per logarithm. And the first $\alpha_s$ correction, $0.27$, is the same size as the first $v^2$ correction, $0.25$, so the corner cannot order its two expansions.
+**Claim.** Corner 3's static solution is exact at zeroth order in $\alpha_s$: the dropped $f_{abc}$ term and the loops are both of order $\alpha_s$ relative. At first order it acquires a logarithm with coefficient $\tfrac{31}{9}C_A-\tfrac{10}{9}N_f=7$ at three flavours, fifteen per cent per logarithm. And the first $\alpha_s$ correction, $0.27$, is the same size as the first $v^2$ correction, $0.25$, so the corner cannot order its two expansions.
 
 $$
 \boxed{\;V(r)=-\frac{C_F\alpha_s}{r}\left[1+\frac{\alpha_s}{4\pi}\left(\tfrac{31}{9}C_A-\tfrac{10}{9}N_f\right)\ln\frac{1}{r^2\mu^2}\right],
@@ -16,17 +16,17 @@ $$
 |---|---|
 | corner | 3, the composite |
 | coordinates | $\varepsilon_{\mathrm{cls}}\to0$, then $v\to0$ |
-| term exploited | the static field equation with $f^{abc}$ dropped |
+| term exploited | the static field equation with $f_{abc}$ dropped |
 | number printed | coefficient $7$; $0.149$ per logarithm; errors $0.27$ vs $0.25$ |
 | refused | "the solution" as a name, an ordering of the expansions |
 
 ## The Load-Bearing Ideas
 
 ### 1. Exact at zeroth order
-At order $\alpha_s^0$ the Coulomb shape is the exact solution: $f^{abc}$ contributes nothing because the field is already of order $g_s$, and loops nothing because they are of relative order $\alpha_s$.
+At order $\alpha_s^0$ the Coulomb shape is the exact solution: $f_{abc}$ contributes nothing because the field is already of order $g_s$, and loops nothing because they are of relative order $\alpha_s$.
 
 ### 2. Wrong at first
-At order $\alpha_s$ the shape changes twice: the running turns $1/r$ into $1/r$ with a logarithm, and the $f^{abc}$ term contributes at the same order. One correction, two causes.
+At order $\alpha_s$ the shape changes twice: the running turns $1/r$ into $1/r$ with a logarithm, and the $f_{abc}$ term contributes at the same order. One correction, two causes.
 
 ### 3. The coefficient
 $\tfrac{31}{9}C_A-\tfrac{10}{9}N_f=10.33-3.33=7$ at three flavours: quark loops screen and reduce it.

@@ -7,9 +7,9 @@
 
 ## The Load-Bearing Ideas
 
-1. **Symmetric density.** $\mathcal L_{\mathrm{BE}}=-\tfrac14F^a_{\mu\nu}F^{a\mu\nu}-\tfrac14B_{\mu\nu}B^{\mu\nu}+(D_\mu H)^\dagger(D^\mu H)+\mu^2H^\dagger H-\lambda(H^\dagger H)^2$.
+1. **Symmetric density.** $\mathcal L_{\mathrm{BE}}=-\tfrac14F_{a,\mu\nu}F_{a,\mu\nu}-\tfrac14B_{\mu\nu}B_{\mu\nu}+(D_\mu H)^\dagger(D_{\mu} H)+\mu^2H^\dagger H-\lambda(H^\dagger H)^2$.
 2. **Broken density.** The same action becomes three curvature terms ($W^\pm$, $Z$, photon), the two vector masses and the Higgs kinetic, mass, Higgs–vector and self-interaction terms.
-3. **Curvatures.** $F^a_{\mu\nu}=\partial_\mu W^a_\nu-\partial_\nu W^a_\mu+g\epsilon^{abc}W^b_\mu W^c_\nu$, $B_{\mu\nu}=\partial_\mu B_\nu-\partial_\nu B_\mu$.
+3. **Curvatures.** $F_{a,\mu\nu}=\partial_\mu W_{a,\nu}-\partial_\nu W_{a,\mu}+g\epsilon_{abc}W_{b,\mu} W_{c,\nu}$, $B_{\mu\nu}=\partial_\mu B_\nu-\partial_\nu B_\mu$.
 4. **Mass relations.** $M_W=gv/2$, $M_Z=\sqrt{g^2+g_{\mathrm Y}^2}v/2$, $M_A=0$.
 5. **Action.** $S_{\mathrm{BE}}=\int d^4x\,\mathcal L_{\mathrm{BE}}$; its metric variation gives the stress–energy tensor, a sum of gauge and scalar parts.
 
@@ -17,7 +17,7 @@
 
 The symmetric form has two gauge invariants and the broken form three curvature terms; both are the same four connections. No colour, spin-half, Yukawa, theta or mixing term exists.
 
-The symmetric density is $\mathcal L_{\mathrm{BE}}=-\frac14F^a_{\mu\nu}F^{a\mu\nu}-\frac14B_{\mu\nu}B^{\mu\nu}+(D_\mu H)^\dagger D^\mu H+\mu^2H^\dagger H-\lambda(H^\dagger H)^2$, with $D_\mu=\partial_\mu+ig\tau_aW^a_\mu+ig_{\mathrm Y}\frac12B_\mu$. Each term is separately local-gauge invariant: the curvatures transform homogeneously, the scalar kinetic term transforms as $D_\mu H\to U D_\mu H$, and $H^\dagger H$ is a singlet. The potential is bounded below for $\lambda>0$ and has a nontrivial minimum for $\mu^2>0$; the sign of the mass term is such that $V=-\mu^2H^\dagger H+\lambda(H^\dagger H)^2$. After $H=(0,(v+h)/\sqrt2)^T$ and the neutral rotation, the gauge terms become three curvature terms, the scalar kinetic term gives the two vector masses and the Higgs–vector interactions, and the potential gives the scalar mass, cubic and quartic terms. The stress–energy tensor is the sum of the gauge and scalar parts with no spin-half contribution; its classical trace is proportional to the mass term and vanishes in the scale-invariant limit. A theta term is a total derivative and is excluded with the vacuum-angle block. No bare vector mass or gauge-invariant scalar cubic exists.
+The symmetric density is $\mathcal L_{\mathrm{BE}}=-\frac14F_{a,\mu\nu}F_{a,\mu\nu}-\frac14B_{\mu\nu}B_{\mu\nu}+(D_\mu H)^\dagger D_{\mu} H+\mu^2H^\dagger H-\lambda(H^\dagger H)^2$, with $D_\mu=\partial_\mu+ig\tau_aW_{a,\mu}+ig_{\mathrm Y}\frac12B_\mu$. Each term is separately local-gauge invariant: the curvatures transform homogeneously, the scalar kinetic term transforms as $D_\mu H\to U D_\mu H$, and $H^\dagger H$ is a singlet. The potential is bounded below for $\lambda>0$ and has a nontrivial minimum for $\mu^2>0$; the sign of the mass term is such that $V=-\mu^2H^\dagger H+\lambda(H^\dagger H)^2$. After $H=(0,(v+h)/\sqrt2)^T$ and the neutral rotation, the gauge terms become three curvature terms, the scalar kinetic term gives the two vector masses and the Higgs–vector interactions, and the potential gives the scalar mass, cubic and quartic terms. The stress–energy tensor is the sum of the gauge and scalar parts with no spin-half contribution; its classical trace is proportional to the mass term and vanishes in the scale-invariant limit. A theta term is a total derivative and is excluded with the vacuum-angle block. No bare vector mass or gauge-invariant scalar cubic exists.
 
 ## Five-Sentence Summary
 

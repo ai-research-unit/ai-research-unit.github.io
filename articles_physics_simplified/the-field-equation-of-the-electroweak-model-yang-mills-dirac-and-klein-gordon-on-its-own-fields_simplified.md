@@ -3,13 +3,13 @@
 ----> <a href="../articles_physics/the-field-equation-of-the-electroweak-model-yang-mills-dirac-and-klein-gordon-on-its-own-fields.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** The field equations are the Yang–Mills equations for $W^1,W^2,W^3$ and $B$, the Dirac equation for twelve fermion species with colour multiplicity three on quarks, and the Klein–Gordon doublet equation, with no colour equations.
+**Claim.** The field equations are the Yang–Mills equations for $W_{1},W_{2},W_{3}$ and $B$, the Dirac equation for twelve fermion species with colour multiplicity three on quarks, and the Klein–Gordon doublet equation, with no colour equations.
 
 ## The Load-Bearing Ideas
 
-1. **Gauge equations:** $\partial_\mu W^{a\mu\nu}+g\epsilon^{abc}W^b_\mu W^{c\mu\nu}=gJ^{a\nu}$ and $\partial_\mu B^{\mu\nu}=g_{\mathrm Y}J_Y^\nu$. The $W$ equation is non-abelian; the $B$ equation is abelian.
+1. **Gauge equations:** $\partial_\mu W_{a,\mu\nu}+g\epsilon_{abc}W_{b,\mu} W_{c,\mu\nu}=gJ_{a,\nu}$ and $\partial_\mu B_{\mu\nu}=g_{\mathrm Y}J_{Y,\nu}$. The $W$ equation is non-abelian; the $B$ equation is abelian.
 2. **Dirac equations:** $(\mathbf D-m_f)\psi_f=0$ for each of the twelve species; quarks appear in three identical copies and there is no colour interaction.
-3. **Scalar equation:** $D_\mu D^\mu H+2\mu^2H-4\lambda(H^\dagger H)H=0$; expansion gives $m_h^2=2\lambda v^2$ and three Goldstone modes.
+3. **Scalar equation:** $D_\mu D_{\mu} H+2\mu^2H-4\lambda(H^\dagger H)H=0$; expansion gives $m_h^2=2\lambda v^2$ and three Goldstone modes.
 4. **Coupling:** the gauge fields enter $D_\mu$, and the fermion and scalar currents source the gauge equations; gauge invariance conserves the currents.
 5. **Absences:** no colour field equation, colour current, colour ghost or strong topological term exists.
 
@@ -22,10 +22,10 @@ The following relations are the exact ones preserved from the full article; they
 
 | relation | content |
 |---|---|
-| gauge content | four connections $W^1,W^2,W^3,B$; twelve species; one doublet |
+| gauge content | four connections $W_{1},W_{2},W_{3},B$; twelve species; one doublet |
 | colour | multiplicity $3$ on quark sums only; no colour connection |
 | parameter count | $17=4+9+4$ in the broken basis |
-| Here $(D_\mu W^{\mu\nu})^a=\partial_\mu W^{a\mu\nu}+g\epsilon^{abc}W^b_\mu W^{c\mu\nu}$ is the gauge-covariant divergence, and $D_\mu$ on the scalar includes the electroweak connection. | preserved relation |
+| Here $(D_\mu W_{\mu\nu})^a=\partial_\mu W_{a,\mu\nu}+g\epsilon_{abc}W_{b,\mu} W_{c,\mu\nu}$ is the gauge-covariant divergence, and $D_\mu$ on the scalar includes the electroweak connection. | preserved relation |
 | The left-hand sides are the covariant divergences of the curvatures. The right-hand sides contain the matter and scalar currents, which are conserved by the equations of motion and by gauge invariance. The non-abelian terms in the $W$ equation are the source of the nonlinear gauge self-interactions. | preserved relation |
 | In the unbroken phase the fermion mass $m_f$ is zero, and the Dirac equation is chiral; the mass terms arise only after replacing $H$ by its vacuum expectation value through the Yukawa couplings. | preserved relation |
 

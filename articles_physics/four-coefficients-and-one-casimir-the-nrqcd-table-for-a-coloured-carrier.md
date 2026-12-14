@@ -18,7 +18,7 @@ same colour factor $C_F=\tfrac43$ at leading order. Each coefficient is $1$ plus
 
 **What it refuses.** It refuses a fifth coefficient at this order, because the algebra has no other invariant. It
 refuses to predict the four from one: one Casimir fixes their colour dependence and says nothing about their sizes. And
-it refuses to extend the table to order $1/m^3$ without admitting $d^{ab}$, which is where the colour content stops
+it refuses to extend the table to order $1/m^3$ without admitting $d_{ab}$, which is where the colour content stops
 being a single Casimir.
 
 **The answer.**
@@ -31,7 +31,7 @@ $$
 $$
 
 **Standing.** $\tilde{Ξ}_{\mathrm{sp}}$ is the two-component coloured spinor; $\vec B$ and $\vec E$ are the chromomagnetic and
-chromoelectric fields, $B^{\imath}=\tfrac12\epsilon^{\imath jk}G^{jk}$; every colour index is imported. The four
+chromoelectric fields, $B_{\imath}=\tfrac12\epsilon_{\imath jk}G_{jk}$; every colour index is imported. The four
 coefficients are $c_F$, $c_D$, $f_1$, $f_2$; at tree level $c_F=c_D=1$ and the $f$'s are zero.
 
 ## Fields, Representations and Admissible Terms
@@ -45,7 +45,7 @@ the non-relativistic limit requires them to be built from $\tilde{Ξ}_{\mathrm{s
 rotation properties. The list at dimension six (order $1/m^2$ relative to the kinetic term) is short and closed: two
 bilinears with a field strength and two with four spinors.
 
-**Why the octet bilinear is absent.** A colour-octet bilinear $\tilde{Ξ}_{\mathrm{sp}}^\dagger T^a\tilde{Ξ}_{\mathrm{sp}}$ is not gauge invariant, and the
+**Why the octet bilinear is absent.** A colour-octet bilinear $\tilde{Ξ}_{\mathrm{sp}}^\dagger T_{a}\tilde{Ξ}_{\mathrm{sp}}$ is not gauge invariant, and the
 corner has no operator that carries it. So the effective theory's fields are colour singlets, and the coloured
 carrier's colour appears only through the Casimir in the coefficients and through the potential that the matching
 supplies.
@@ -73,7 +73,7 @@ weight appears in the coefficients, which is the corner-1 price paid inside a co
 are not: the magnetic moment couples to spin, the Darwin term to the charge density at the origin, and the
 four-fermion terms to annihilation. Each measures a different thing, so each needs its own number.
 
-**The truncation's error.** Dropping the $1/m^3$ terms costs $v^3$, and the first of them carries $d^{ab}$, so the
+**The truncation's error.** Dropping the $1/m^3$ terms costs $v^3$, and the first of them carries $d_{ab}$, so the
 truncation's error is also the point at which the colour content changes character. The table is closed at $1/m^2$ and
 open above it.
 
@@ -158,7 +158,7 @@ The corner's field is a two-component coloured spinor, and its admissible terms 
 moment, the Darwin term and two annihilation operators. All four carry one Casimir, $C_F=\tfrac43$, and each
 coefficient is $1$ plus a loop correction of order $\alpha_s/\pi$.
 
-The table is closed at this order and open above it, where $d^{ab}$ enters and the colour content stops being one
+The table is closed at this order and open above it, where $d_{ab}$ enters and the colour content stops being one
 number. That closure is what makes a corner-2 calculation definable: four coefficients, one Casimir, and a truncation
 error of order $v^3$.
 

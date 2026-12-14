@@ -104,7 +104,7 @@ lattice or by the matching.
 $$
 \mathcal L_{\chi}=\frac{f^{2}}{4}\operatorname{tr}\Bigl(\partial_{\imath}U\,\partial_{\imath}U^{\dagger}\Bigr)
 +\text{higher orders},\qquad
-U=\exp\Bigl(\frac{2i}{f}\sum_{a=1}^{15}\pi^{a}t_{a}\Bigr),
+U=\exp\Bigl(\frac{2i}{f}\sum_{a=1}^{15}\pi_{a}t_{a}\Bigr),
 $$
 
 with $t_{a}$ the fifteen generators in the fundamental. The normalization is the standard one and the fifteen is
@@ -273,7 +273,7 @@ positive result is that everything below condensation is well defined and calcul
 | $\mathrm{SU}(4)_{L}\times\mathrm{SU}(4)_{R}$ | the chiral symmetry of four Dirac fields |
 | $15$ | the Goldstones, $\dim$ of the coset |
 | $f$ | the decay constant, a low-energy constant |
-| $U$ | the chiral field, $\exp(2i\pi^{a}t_{a}/f)$ |
+| $U$ | the chiral field, $\exp(2i\pi_{a}t_{a}/f)$ |
 | $m_{\pi}^{2}f^{2}=-2\bar m\langle\bar\xi\xi\rangle$ | the GMOR relation, $m_{\pi}=0$ here |
 
 ## Further Reading

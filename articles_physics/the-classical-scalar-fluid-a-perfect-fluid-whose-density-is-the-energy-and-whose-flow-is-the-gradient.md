@@ -67,7 +67,7 @@ The flow is potential and hypersurface-orthogonal, and the statement is uncondit
 The stress's conservation is the field equation, and it splits into two fluid equations.
 
 $$
-\partial_{\imath}T^{\imath\jmath}=0
+\partial_{\imath}T_{\imath\jmath}=0
 \quad\Longleftrightarrow\quad
 \bigl(\Box_\Phi-4\pi^{2}\nu_m^{2}\bigr)\xi=-g\rho_{\mathrm{src}}.
 $$
@@ -75,22 +75,22 @@ $$
 The split is along and orthogonal to the flow. Along the flow is the energy equation,
 
 $$
-u^{\imath}\partial_{\imath}\epsilon+(\epsilon+p)\partial_{\imath}u^{\imath}=0,
+u_{\imath}\partial_{\imath}\epsilon+(\epsilon+p)\partial_{\imath}u_{\imath}=0,
 $$
 
 and orthogonal to it is the Euler equation,
 
 $$
-(\epsilon+p)\,u^{\imath}\partial_{\imath}u_{\jmath}
-=-\Bigl(\partial_{\jmath}p+u_{\jmath}\,u^{\imath}\partial_{\imath}p\Bigr).
+(\epsilon+p)\,u_{\imath}\partial_{\imath}u_{\jmath}
+=-\Bigl(\partial_{\jmath}p+u_{\jmath}\,u_{\imath}\partial_{\imath}p\Bigr).
 $$
 
 The force is the pressure gradient projected orthogonal to the flow, and there is no other force. The potential enters through $p$ and $\epsilon$; a spatially varying $\xi$ gives a pressure gradient even when the kinetic term is uniform.
 
-The continuity equation is not a conservation of number. There is no current $n u^{\imath}$ that is conserved: its divergence is
+The continuity equation is not a conservation of number. There is no current $n u_{\imath}$ that is conserved: its divergence is
 
 $$
-\partial_{\imath}(n u^{\imath})=\Box_\Phi\xi=+4\pi^{2}\nu_m^{2}\xi-g\rho_{\mathrm{src}},
+\partial_{\imath}(n u_{\imath})=\Box_\Phi\xi=+4\pi^{2}\nu_m^{2}\xi-g\rho_{\mathrm{src}},
 $$
 
 which vanishes only for the massless free field. The fluid's "continuity" is the energy equation above, and the density it carries is the energy and not a marker count.

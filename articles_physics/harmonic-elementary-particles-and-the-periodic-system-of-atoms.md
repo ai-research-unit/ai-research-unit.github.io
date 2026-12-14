@@ -109,7 +109,7 @@ which is the whole basis of the later particle classification. Both were verifie
 The programme divides its generating potentials into two classes. Taking the potential to be a **scalar**, $\tilde{Ξ} = \tilde{Ξ}_{nm}$, gives what the paper calls a **pulsar**,
 
 $$
-\tilde J_{\Phi,\mathrm{eg},nm}^{\,0}(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z,\omega)
+\tilde J_{\Phi,\mathrm{eg},nm,0}(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z,\omega)
 = \left(\omega - \vec\nabla_\Phi\right)\circ\,\tilde{Ξ}_{nm}
 = \omega\,\tilde{Ξ}_{nm}(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z,\omega) - \mathrm{grad}\,\tilde{Ξ}_{nm}(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z,\omega),
 $$
@@ -117,7 +117,7 @@ $$
 because for a scalar potential the pure-vector gradient acts as the ordinary gradient. Taking the potential to be a **vector** directed along a coordinate axis, $\tilde{Ξ} = \tilde{Ξ}_{nm}\vec e_{\imath}$, gives a **spinor**,
 
 $$
-\tilde J_{\Phi,\mathrm{eg},nm}^{\,j}(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z,\omega)
+\tilde J_{\Phi,\mathrm{eg},nm,j}(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z,\omega)
 = \left(\omega - \vec\nabla_\Phi\right)\circ\left(\tilde{Ξ}_{nm}\vec e_{\imath}\right)
 = \mathrm{div}\!\left(\tilde{Ξ}_{nm}\vec e_{\imath}\right) + \omega\,\tilde{Ξ}_{nm}\vec e_{\imath} - \mathrm{rot}\!\left(\tilde{Ξ}_{nm}\vec e_{\imath}\right),
 $$
@@ -136,7 +136,7 @@ That single dichotomy is what the programme turns into bosons and leptons, and t
 For the spherically symmetric scalar potential $\tilde{Ξ}_{00}(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z,\omega) = j_0(\omega r)$ the pulsar amplitude closes in elementary functions. Using $\frac{dj_0}{dz}(z) = -j_1(z)$,
 
 $$
-\tilde J_{\Phi,\mathrm{eg},00}^{\,0}(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z,\omega)
+\tilde J_{\Phi,\mathrm{eg},00,0}(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z,\omega)
 = \omega\left(j_0(\omega r) + j_1(\omega r)\,\vec u_x\right),
 \qquad
 \vec u_x = \frac{r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z}{r},$$
@@ -154,7 +154,7 @@ $$
 the conjugation negates the vector part and complex-conjugates the coefficients, exactly the corpus's ${}^{*}$. Its scalar part is the energy density and its vector part the Poynting analogue. For the spherical pulsar,
 
 $$
-\boxed{\;W_{00}^{\,0} = \tfrac12\,\omega^2\left(j_0^2(\omega r) + j_1^2(\omega r)\right),
+\boxed{\;W_{00,0} = \tfrac12\,\omega^2\left(j_0^2(\omega r) + j_1^2(\omega r)\right),
 \qquad
 \vec P_{00}^{\,0} \equiv 0\;}
 $$
@@ -166,9 +166,9 @@ The asymptotics follow from the same two closed forms and are the quantitative c
 $$
 \boxed{\;\rho_{00}^{\,0} \to \omega ,
 \qquad
-\left\|\vec J_{00}^{\,0}\right\| \to \frac{\omega^2 r}{3},
+\left\|\vec J_{00,0}\right\| \to \frac{\omega^2 r}{3},
 \qquad
-W_{00}^{\,0} \to \tfrac12\omega^2 ,
+W_{00,0} \to \tfrac12\omega^2 ,
 \qquad
 \vec P_{00}^{\,0} \equiv 0\;}
 $$
@@ -178,7 +178,7 @@ so the charge density at the centre is **equal to the oscillation frequency**, t
 $$
 \rho_{00}^{\,0} = \frac{\sin(\omega r)}{r},
 \qquad
-W_{00}^{\,0} \to \frac{1}{2r^2},
+W_{00,0} \to \frac{1}{2r^2},
 $$
 
 so the density falls as $r^{-1}$ and the energy as $r^{-2}$. One numerical detail differs: the source states the current asymptote as $\tfrac{2}{3}\omega^2r$ where the derivation gives $\tfrac13\omega^2r$, and the closed form gives the smaller value.
@@ -217,7 +217,7 @@ $$
 identically, the two contributions complete to
 
 $$
-W_{00}^{\,1} = \tfrac12\,\omega^2\left(j_0^2(\omega r) + j_1^2(\omega r)\right),
+W_{00,1} = \tfrac12\,\omega^2\left(j_0^2(\omega r) + j_1^2(\omega r)\right),
 \qquad
 \vec P_{00}^{\,1} \equiv 0 ,
 $$
@@ -348,12 +348,12 @@ Not established, and not derivable from the algebra.
 2. **The factorisation.** $\vec\nabla_\Phi\circ\nabla=-\Delta_\Phi$ gives $(\omega+\vec\nabla_\Phi)(\omega-\vec\nabla_\Phi)=\omega^2+\Delta_\Phi$, the Helmholtz operator.
 3. **The Bessel asymptotics.** $j_n(z)\sim z^n/(2n+1)!!$ gives $j_0(0)=1$ and $j_1(z)\sim z/3$, so a scalar part built on $j_1$ carries one power of $r$ and vanishes at the origin.
 4. **The pulsar.** With $\mathrm{grad}\,j_0(\omega r)=-\omega j_1(\omega r)\vec u_x$ from $dj_0/dz=-j_1$, the amplitude is $\omega(j_0(\omega r)+j_1(\omega r)\vec u_x)$, scalar part $\omega j_0$ and radial vector part $\omega j_1$.
-5. **The pulsar density.** $W_{00}^{\,0}=\tfrac12\omega^2(j_0^2+j_1^2)$ and $\vec P_{00}^{\,0}\equiv0$; the vanishing holds for real amplitude components because the vector part $-s\bar{\vec V}+\bar s\vec V-[\vec V,\bar{\vec V}]_{\mathrm{vec}}$ of the product vanishes identically.
-6. **The centre values.** $\rho_{00}^{\,0}\to\omega j_0(0)=\omega$, $\|\vec J_{00}^{\,0}\|\to\omega^2r/3$ from $j_1\sim\omega r/3$, $W_{00}^{\,0}\to\tfrac12\omega^2$, $\vec P_{00}^{\,0}\equiv0$.
-7. **The far field.** $j_0(\omega r)=\sin(\omega r)/(\omega r)$ gives $\rho_{00}^{\,0}=\omega j_0=\sin(\omega r)/r$ and $W_{00}^{\,0}\to\tfrac12\omega^2(\omega r)^{-2}=1/(2r^2)$.
+5. **The pulsar density.** $W_{00,0}=\tfrac12\omega^2(j_0^2+j_1^2)$ and $\vec P_{00}^{\,0}\equiv0$; the vanishing holds for real amplitude components because the vector part $-s\bar{\vec V}+\bar s\vec V-[\vec V,\bar{\vec V}]_{\mathrm{vec}}$ of the product vanishes identically.
+6. **The centre values.** $\rho_{00}^{\,0}\to\omega j_0(0)=\omega$, $\|\vec J_{00,0}\|\to\omega^2r/3$ from $j_1\sim\omega r/3$, $W_{00,0}\to\tfrac12\omega^2$, $\vec P_{00}^{\,0}\equiv0$.
+7. **The far field.** $j_0(\omega r)=\sin(\omega r)/(\omega r)$ gives $\rho_{00}^{\,0}=\omega j_0=\sin(\omega r)/r$ and $W_{00,0}\to\tfrac12\omega^2(\omega r)^{-2}=1/(2r^2)$.
 8. **The nodes.** $j_0(\omega r)=0$ gives the nodal spheres of the charge density, verified for $k=1,\dots,4$; the energy node condition, cleared of denominators, is $x^2+\sin^2x-x\sin2x=0$ with $x=\omega r$, which has no positive root, so the energy density has no nodes.
 9. **The spinor.** $\tilde J_{\Phi,\mathrm{eg},00}^{\,1}=-\omega j_1r_{,1}+\omega(j_0\vec e_x+j_1(r_{,3}\vec e_y-r_{,2}\vec e_z))$, whose scalar part is $\mathrm{div}(j_0\vec e_x)=\partial j_0/\partial r_1=-\omega j_1r_{,1}$, carrying $j_1$ and vanishing at the origin.
-10. **The spinor density.** $\sum_{\imath}r_{,\imath}^2=1$ makes the weights $r_{,1}^2$ and $r_{,2}^2+r_{,3}^2$ complete, so $W_{00}^{\,1}=\tfrac12\omega^2(j_0^2+j_1^2)$, the pulsar's density.
+10. **The spinor density.** $\sum_{\imath}r_{,\imath}^2=1$ makes the weights $r_{,1}^2$ and $r_{,2}^2+r_{,3}^2$ complete, so $W_{00,1}=\tfrac12\omega^2(j_0^2+j_1^2)$, the pulsar's density.
 11. **The dichotomy.** The central scalar part is $\omega$ for the spherical pulsar and $0$ for every spinor and every pulsar with $n\geq1$: one heavy particle and an unlimited light family.
 12. **The convolution.** $D(S_{\vec s}f)=S_{\vec s}(Df)$ because a shift commutes with a derivative, so $K=\sum_{l,m,n}a_{lmn}\delta(r_x-lh_l)\delta(r_y-mh_m)\delta(r_z-nh_n)$ gives a lattice of shifted particles that is again a monochromatic solution.
 13. **The scale.** Ratios $1,\tfrac98,\tfrac54,\tfrac43,\tfrac32,\tfrac53,\tfrac{15}8,2$ with $\omega_{n\imath}=2^n\varrho_{\imath}\omega$: eight tones per octave and consecutive octaves differing by the factor $2$.
@@ -393,8 +393,8 @@ The corpus's relation to this part of the programme is therefore the same as to 
 | $\tilde{Ξ}$ | Helmholtz potential, $\Delta_\Phi\tilde{Ξ} + \omega^2\tilde{Ξ} = 0$ |
 | $\tilde{Ξ}_{nm} = j_n(\omega r)P_{nm}(\cos\theta)\exp(im\theta_{\mathrm{azm}})$ | Regular spherical Helmholtz solutions |
 | $j_n$ | Spherical Bessel function of order $n$ |
-| $\tilde J_{\Phi,\mathrm{eg},nm}^{\,0} = (\omega-\vec\nabla_\Phi)\circ\,\tilde{Ξ}_{nm}$ | Pulsar (scalar potential) |
-| $\tilde J_{\Phi,\mathrm{eg},nm}^{\,j} = (\omega-\vec\nabla_\Phi)\circ(\tilde{Ξ}_{nm}\vec e_{\imath})$ | Spinor (vector potential) |
+| $\tilde J_{\Phi,\mathrm{eg},nm,0} = (\omega-\vec\nabla_\Phi)\circ\,\tilde{Ξ}_{nm}$ | Pulsar (scalar potential) |
+| $\tilde J_{\Phi,\mathrm{eg},nm,j} = (\omega-\vec\nabla_\Phi)\circ(\tilde{Ξ}_{nm}\vec e_{\imath})$ | Spinor (vector potential) |
 | $\vec u_x = (r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z)/r$ | Radial unit vector |
 | $r_{,\imath} = r_{\imath}/r$ | Direction cosines; $\sum_{\imath\in\{x,y,z\}} r_{,\imath}^2 = 1$ |
 | $\tilde{\Sigma}_{\Psi} = \tfrac12\tilde J_{\Phi,\mathrm{eg}}\circ\tilde J_{\Phi,\mathrm{eg}}^{*}$ | Energy–momentum biquaternion |

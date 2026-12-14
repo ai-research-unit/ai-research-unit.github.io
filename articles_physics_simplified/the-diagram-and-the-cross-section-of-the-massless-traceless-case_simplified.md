@@ -13,7 +13,7 @@ a logarithm — not a mass.
 ### 1. The propagators
 
 $$
-\bigl\langle\Xi_{0}^{a}\Xi_{0}^{b}\bigr\rangle=\frac{i\delta^{ab}}{k^{2}+i\epsilon},
+\bigl\langle\Xi_{0,a}\Xi_{0,b}\bigr\rangle=\frac{i\delta_{ab}}{k^{2}+i\epsilon},
 \qquad
 \bigl\langle\tau\tau\bigr\rangle=\frac{i}{k^{2}-4\mu_{s}+i\epsilon}.
 $$

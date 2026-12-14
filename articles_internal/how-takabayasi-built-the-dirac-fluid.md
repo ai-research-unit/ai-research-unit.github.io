@@ -41,11 +41,11 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 **Three identities carry the reduction.** They are
 
 $$
-S_{\imath} S^{\imath}=-\rho^2,
+S_{\imath} S_{\imath}=-\rho^2,
 \qquad
-S_{\imath}S^{\imath}=\rho^2,
+S_{\imath}S_{\imath}=\rho^2,
 \qquad
-S_{\imath}S^{\imath}=0,
+S_{\imath}S_{\imath}=0,
 $$
 
 with
@@ -69,16 +69,16 @@ $$
 with the branch of the angle fixed by the signs of the two densities. The first subsidiary conditions follow; the paper labels them (I'):
 
 $$
-v_{\imath} v^{\imath}=-1,\quad v_0\ge1,
+v_{\imath} v_{\imath}=-1,\quad v_0\ge1,
 \qquad
-w_{\imath} w^{\imath}=1,
+w_{\imath} w_{\imath}=1,
 \qquad
-v_{\imath} w^{\imath}=0 .
+v_{\imath} w_{\imath}=0 .
 $$
 
 **The count is $16-9=7$.** The same count reads $1+1+3+2=7$: one density, one angle, three components of the timelike unit vector, two components of the spacelike unit vector. The tensor is not an independent function; the identities express it through $\rho$, $v_{\imath}$, $w_{\imath}$, and $\theta$. The count is the first check that the variables are the right size. It is not yet the whole field.
 
-**The physical interpretation is immediate.** $\rho$ is the particle density in the local rest frame. $v_{\imath}$ is the four-velocity. $w_{\imath}$ is the spin direction; the intrinsic angular momentum per particle is $(\frac{1}{4\pi})w_{\imath}$. The condition $w_{\imath} w^{\imath}=1$ says the spin has constant magnitude everywhere. $\theta$ is an internal angle that mixes the scalar and pseudoscalar densities.
+**The physical interpretation is immediate.** $\rho$ is the particle density in the local rest frame. $v_{\imath}$ is the four-velocity. $w_{\imath}$ is the spin direction; the intrinsic angular momentum per particle is $(\frac{1}{4\pi})w_{\imath}$. The condition $w_{\imath} w_{\imath}=1$ says the spin has constant magnitude everywhere. $\theta$ is an internal angle that mixes the scalar and pseudoscalar densities.
 
 **A note on the pseudovector.** The pseudovector is sometimes written as $-\bar\digamma_{\mathrm{fer}}\mathbf{g}_{\imath}\digamma_{\mathrm{fer}}$ without $\mathsf{V}_{\mathrm{vol}}$ and without the $i$. That object is a vector, not a pseudovector. The correct bilinear is $-i\bar\digamma_{\mathrm{fer}}\mathbf{g}_{\imath}\mathsf{V}_{\mathrm{vol}}\digamma_{\mathrm{fer}}$. The identities above hold only with the axial factor.
 
@@ -89,9 +89,9 @@ $$
 **The phase is not a bilinear.** No product of $\digamma_{\mathrm{fer}}$ and $\bar\digamma_{\mathrm{fer}}$ can read it, because the phase cancels. It enters only through a derivative. Takabayasi introduces the second-kind quantities
 
 $$
-\delta_{\imath}(\bar\digamma_{\mathrm{fer}}\tau^A\digamma_{\mathrm{fer}})
+\delta_{\imath}(\bar\digamma_{\mathrm{fer}}\tau_{A}\digamma_{\mathrm{fer}})
 =
-i\left(\partial_{\imath}\bar\digamma_{\mathrm{fer}}\,\tau^A\digamma_{\mathrm{fer}}-\bar\digamma_{\mathrm{fer}}\tau^A\partial_{\imath}\digamma_{\mathrm{fer}}\right).
+i\left(\partial_{\imath}\bar\digamma_{\mathrm{fer}}\,\tau_{A}\digamma_{\mathrm{fer}}-\bar\digamma_{\mathrm{fer}}\tau_{A}\partial_{\imath}\digamma_{\mathrm{fer}}\right).
 $$
 
 These are the bilinears of the derivative. They are the fluid's momentum and stress.
@@ -122,11 +122,11 @@ $$
 \partial_{\imath} k_{\jmath}-\partial_{\jmath} k_{\imath}
 =
 -\frac{i}{2\kappa}\epsilon_{\alpha\beta\gamma\delta}
-v^\alpha w^\beta
+v_{\alpha} w_{\beta}
 \left(
-\partial_{\imath} v^\gamma\partial_{\jmath} v^\delta
+\partial_{\imath} v_{\gamma}\partial_{\jmath} v_{\delta}
 -
-\partial_{\imath} w^\gamma\partial_{\jmath} w^\delta
+\partial_{\imath} w_{\gamma}\partial_{\jmath} w_{\delta}
 \right)
 -\eta F_{{\imath}{\jmath}},
 $$
@@ -150,49 +150,49 @@ with $\kappa=2\pi\nu_m$ the angular mass wave number, $\nu_m=m$, and $\eta=e/m$.
 **The Dirac equation becomes a set of tensor equations.** The paper first derives a primary set of ten tensor equations, thirty-two component equations in all. It then reduces them to a standard form. The standard form, the paper's (d'), is six equations, numbered (1'), (2'), (3'), (4'), (11'), and (12'):
 
 $$
-\partial_{\imath}(\rho v^{\imath})=0,
+\partial_{\imath}(\rho v_{\imath})=0,
 $$
 
 $$
-\partial_{\imath}(\rho w^{\imath})=-2\kappa\rho\sin\theta,
+\partial_{\imath}(\rho w_{\imath})=-2\kappa\rho\sin\theta,
 $$
 
 $$
-w^{\imath}\partial_{\imath}\theta
-+2\kappa v^{\imath} k_{\imath}
-+i\epsilon_{{\imath}{\jmath}\sigma\lambda}v^{\imath} w^{\jmath}\partial^\sigma v^\lambda
+w_{\imath}\partial_{\imath}\theta
++2\kappa v_{\imath} k_{\imath}
++i\epsilon_{{\imath}{\jmath}\sigma\lambda}v_{\imath} w_{\jmath}\partial_{\sigma} v_{\lambda}
 =
 -2\kappa\cos\theta,
 $$
 
 $$
-v^{\imath}\partial_{\imath}\theta
-+2\kappa w^{\imath} k_{\imath}
-+i\epsilon_{{\imath}{\jmath}\sigma\lambda}v^{\imath} w^{\jmath}\partial^\sigma w^\lambda
+v_{\imath}\partial_{\imath}\theta
++2\kappa w_{\imath} k_{\imath}
++i\epsilon_{{\imath}{\jmath}\sigma\lambda}v_{\imath} w_{\jmath}\partial_{\sigma} w_{\lambda}
 =
 0,
 $$
 
 $$
-v^{\imath}\partial_{\jmath}(\rho v_{\imath})
--w^{\imath}\partial_{\jmath}(\rho w_{\imath})
+v_{\imath}\partial_{\jmath}(\rho v_{\imath})
+-w_{\imath}\partial_{\jmath}(\rho w_{\imath})
 =
 -\partial_{\jmath}\rho
--\rho v_{\jmath} w^{\imath} z_{\imath}
-+2i\kappa\rho\epsilon_{{\jmath}{\imath}\sigma\lambda}v^{\imath} w^\sigma k^\lambda,
+-\rho v_{\jmath} w_{\imath} z_{\imath}
++2i\kappa\rho\epsilon_{{\jmath}{\imath}\sigma\lambda}v_{\imath} w_{\sigma} k_{\lambda},
 $$
 
 $$
-v^{\imath}\partial_{\imath} w_{\jmath}
--w^{\imath}\partial_{\imath} v_{\jmath}
+v_{\imath}\partial_{\imath} w_{\jmath}
+-w_{\imath}\partial_{\imath} v_{\jmath}
 =
-z_{\jmath}-\sigma_{{\jmath}{\imath}}\partial^{\imath}\theta,
+z_{\jmath}-\sigma_{{\jmath}{\imath}}\partial_{\imath}\theta,
 $$
 
 with
 
 $$
-z_{\imath}=w^{\jmath}\partial_{\imath} v_{\jmath}=-v^{\jmath}\partial_{\imath} w_{\jmath} .
+z_{\imath}=w_{\jmath}\partial_{\imath} v_{\jmath}=-v_{\jmath}\partial_{\imath} w_{\jmath} .
 $$
 
 The numbering is the paper's; the gaps are equations of the primary set that the standard form replaces.
@@ -231,9 +231,9 @@ m\rho\left\{
 +
 \frac{1}{2\kappa}
 \left(
-w^{\imath}\partial_{\imath}\theta
+w_{\imath}\partial_{\imath}\theta
 +
-i\epsilon_{\alpha\beta\gamma\delta}v^\alpha w^\beta\partial^\gamma v^\delta
+i\epsilon_{\alpha\beta\gamma\delta}v_{\alpha} w_{\beta}\partial_{\gamma} v_{\delta}
 \right)
 \right\}.
 $$
@@ -262,7 +262,7 @@ k_{\imath} v_{\jmath}
 w_{\jmath}\partial_{\imath}\theta
 +
 i\epsilon_{{\jmath}\alpha\beta\gamma}
-v^\alpha w^\beta\partial_{\imath} v^\gamma
+v_{\alpha} w_{\beta}\partial_{\imath} v_{\gamma}
 \right)
 \right\}.
 $$
@@ -272,7 +272,7 @@ It is not symmetric.
 **Its conservation law is not the Euler equation.** The law is
 
 $$
-\partial^{\jmath} L_{{\imath}{\jmath}}=e\rho F_{{\imath}{\jmath}}v^{\jmath} .
+\partial_{\jmath} L_{{\imath}{\jmath}}=e\rho F_{{\imath}{\jmath}}v_{\jmath} .
 $$
 
 The right side is the Lorentz force. The left side is the transport of momentum and energy, including the quantum stress and heat flow.
@@ -282,7 +282,7 @@ The right side is the Lorentz force. The left side is the transport of momentum 
 $$
 L_{{\imath}{\jmath}}=m\rho k_{\imath} v_{\jmath}+t^*_{{\imath}{\jmath}},
 \qquad
-t^*_{{\imath}{\jmath}}v^{\jmath}=0 .
+t^*_{{\imath}{\jmath}}v_{\jmath}=0 .
 $$
 
 The first term is the transport of the particle momentum. The second is the internal stress and heat flow:
@@ -298,11 +298,11 @@ $q_{\jmath}$ is the heat flow, spatial and orthogonal to $v$. $t_{{\imath}{\jmat
 $$
 \rho\frac{d\varepsilon_{\mathrm{den}}}{d\tau}
 +
-\partial_{\imath} q^{\imath}
+\partial_{\imath} q_{\imath}
 +
-m\rho k_{\imath}\frac{dv^{\imath}}{d\tau}
+m\rho k_{\imath}\frac{dv_{\imath}}{d\tau}
 +
-t_{{\imath}{\jmath}}\partial^{\jmath} v^{\imath}
+t_{{\imath}{\jmath}}\partial_{\jmath} v_{\imath}
 =
 0 .
 $$
@@ -316,13 +316,13 @@ $$
 The pressure is the trace of the stress:
 
 $$
-P=\frac{t^{\imath}_{\ {\imath}}}{3}
+P=\frac{t_{\imath,\imath}}{3}
 =
 \frac{1}{12\pi}\rho
 \left\{
-\partial_{\imath}\theta\,w^{\imath}
+\partial_{\imath}\theta\,w_{\imath}
 +
-i\epsilon_{\alpha\beta\gamma\delta}v^\alpha w^\beta\partial^\gamma v^\delta
+i\epsilon_{\alpha\beta\gamma\delta}v_{\alpha} w_{\beta}\partial_{\gamma} v_{\delta}
 \right\}.
 $$
 
@@ -435,9 +435,9 @@ The scale is the density. The boost is the velocity. The rotor is the spin. The 
 
 ## What Was Checked
 
-**The bilinear identities were checked on 100 random spinors.** The representation is the Dirac representation with $\mathbf{g}_{0}=\beta$ and $\mathbf{g}_{k}=\beta\alpha_k$, the metric $(+,-,-,-)$, and $\mathsf{V}_{\mathrm{vol}}=i\mathbf{g}_{0}\mathbf{g}_{1}\mathbf{g}_{2}\mathbf{g}_{3}$. The definitions are those of the table. The largest residuals are $1.4\times10^{-13}$ for $S_{\imath} S^{\imath}=-\rho^2$, $6.0\times10^{-14}$ for $S_{\imath}S^{\imath}=\rho^2$, and $3.3\times10^{-14}$ for $S_{\imath}S^{\imath}=0$.
+**The bilinear identities were checked on 100 random spinors.** The representation is the Dirac representation with $\mathbf{g}_{0}=\beta$ and $\mathbf{g}_{k}=\beta\alpha_k$, the metric $(+,-,-,-)$, and $\mathsf{V}_{\mathrm{vol}}=i\mathbf{g}_{0}\mathbf{g}_{1}\mathbf{g}_{2}\mathbf{g}_{3}$. The definitions are those of the table. The largest residuals are $1.4\times10^{-13}$ for $S_{\imath} S_{\imath}=-\rho^2$, $6.0\times10^{-14}$ for $S_{\imath}S_{\imath}=\rho^2$, and $3.3\times10^{-14}$ for $S_{\imath}S_{\imath}=0$.
 
-**The unit-vector conditions were checked on the same 100 spinors.** The largest residuals are $5.0\times10^{-14}$ for $v_{\imath} v^{\imath}=-1$, $1.6\times10^{-14}$ for $w_{\imath} w^{\imath}=1$, and $1.4\times10^{-14}$ for $v_{\imath} w^{\imath}=0$.
+**The unit-vector conditions were checked on the same 100 spinors.** The largest residuals are $5.0\times10^{-14}$ for $v_{\imath} v_{\imath}=-1$, $1.6\times10^{-14}$ for $w_{\imath} w_{\imath}=1$, and $1.4\times10^{-14}$ for $v_{\imath} w_{\imath}=0$.
 
 **The closure of the first term of the second subsidiary condition was checked on 100 random unit fields.** The fields satisfy the three first subsidiary conditions at each point. The curl of the term is zero to the truncation error of the difference scheme; the largest value is $2.4\times10^{-5}$ with a step of $10^{-4}$. The term is a curl, so its curl vanishes identically.
 
@@ -464,7 +464,7 @@ The scale is the density. The boost is the velocity. The rotor is the spin. The 
 | $\eta_{{\imath}{\jmath}}$ | metric, $\mathrm{diag}(+1,-1,-1,-1)$; indices are raised and lowered with it |
 | $\digamma_{\mathrm{fer}}$ | Dirac spinor, four complex components |
 | $\bar\digamma_{\mathrm{fer}}$ | Dirac adjoint, $\digamma_{\mathrm{fer}}^\dagger\mathbf{g}_{0}$ |
-| $\tau^A$ | the sixteen basis products, $A=1,\dots,16$ |
+| $\tau_{A}$ | the sixteen basis products, $A=1,\dots,16$ |
 | $\mathbf{g}_{\imath}$ | frame basis operators, $\{\mathbf{g}_{\imath},\mathbf{g}_{\jmath}\}=2\varepsilon_{\imath}\delta_{\imath\jmath}$ |
 | $\mathsf{V}_{\mathrm{vol}}$ | $i\mathbf{g}_{0}\mathbf{g}_{1}\mathbf{g}_{2}\mathbf{g}_{3}$ |
 | $S_{{\imath}{\jmath}}$ | $\frac{i}{2}[\mathbf{g}_{\imath},\mathbf{g}_{\jmath}]$ |
@@ -483,7 +483,7 @@ The scale is the density. The boost is the velocity. The rotor is the spin. The 
 | $\eta$ | $e/m$ |
 | $F_{{\imath}{\jmath}}$ | electromagnetic field strength |
 | $\epsilon_{\alpha\beta\gamma\delta}$ | Levi-Civita symbol, $\epsilon_{0123}=+1$ |
-| $z_{\imath}$ | $w^{\jmath}\partial_{\imath} v_{\jmath}=-v^{\jmath}\partial_{\imath} w_{\jmath}$ |
+| $z_{\imath}$ | $w_{\jmath}\partial_{\imath} v_{\jmath}=-v_{\jmath}\partial_{\imath} w_{\jmath}$ |
 | $\mu^0$ | proper mass density |
 | $\rho\varepsilon_{\mathrm{den}}$ | internal energy density |
 | $L_{{\imath}{\jmath}}$ | canonical energy-momentum tensor |

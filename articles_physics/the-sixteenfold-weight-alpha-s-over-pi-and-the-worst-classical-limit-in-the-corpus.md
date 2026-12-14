@@ -13,7 +13,7 @@ the move deletes is the correction the loop makes to every coefficient, and the 
 corner prints.
 
 **The term it deletes.** The loop's contribution is the quantum piece of the coefficient in front of
-$\tfrac14G^a_{\mu\nu}G^a_{\mu\nu}$: the residue $-b_0g_s^3/(16\pi^2)$ that the counterterm absorbs, together with
+$\tfrac14G_{a,\mu\nu}G_{a,\mu\nu}$: the residue $-b_0g_s^3/(16\pi^2)$ that the counterterm absorbs, together with
 the running that residue generates. The quark kinetic term $-\sum_{\mu}\bar q\,\vec e_{\mu}\,(D_{\mu}q)\,\vec e_{\mathrm{spt}(\mu)}$ carries a matching
 correction of the same order and the mass term $-\bar q\,m q$ carries an anomalous dimension of the same order. At
 $\varepsilon_{\mathrm{cls}}\to0$ the density is the same four pieces with every coefficient at its tree value.
@@ -98,7 +98,7 @@ is therefore a function of the ratio of the two scales and of nothing else, and 
 is good" without that ratio is not a statement.
 
 **The trace anomaly as the same number.** The coefficient also appears in
-$\langle\Theta^{\mu}_{\ \mu}\rangle=(\beta_{g_s}/2g_s)\langle G^2\rangle$, the trace anomaly. At the corner the
+$\langle\Theta_{\mu,\mu}\rangle=(\beta_{g_s}/2g_s)\langle G^2\rangle$, the trace anomaly. At the corner the
 anomaly vanishes, because $\beta_{g_s}$ is the residue and the residue is what was deleted. That is the sharpest way
 to say what the classical limit costs: a classical Yang–Mills theory has a traceless stress tensor, and the proton's
 mass is not a classical object.
@@ -106,7 +106,7 @@ mass is not a classical object.
 ## The Density and the Action from the Force
 
 **Which piece carries the weight.** The curvature square carries it, and the curvature square is the piece the
-corner cannot shorten. The three-gluon and four-gluon vertices sit inside $G^a_{\mu\nu}G^a_{\mu\nu}$ with coefficients
+corner cannot shorten. The three-gluon and four-gluon vertices sit inside $G_{a,\mu\nu}G_{a,\mu\nu}$ with coefficients
 $g_s$ and $g_s^2$ and no power of the action constant, so the classical limit keeps them. The article
 [The Classical Limit That Is Not Free](../articles_physics/the-classical-limit-that-is-not-free-gluon-self-coupling-at-tree-order.html)
 is that statement's development; here it is the bookkeeping that matters: the weight multiplies a coefficient the
@@ -214,7 +214,7 @@ article belongs to spends a section on.
 ## Summary
 
 Corner 1 is the classical limit, the coordinate is $\varepsilon_{\mathrm{cls}}$, and the term it deletes is the quantum correction
-to the coefficient in front of $\tfrac14G^aG^a$ together with the running that correction generates. The number the
+to the coefficient in front of $\tfrac14G_{a}G_{a}$ together with the running that correction generates. The number the
 corner prints is $\alpha_s/\pi=3.75\times10^{-2}$ against QED's $2.32\times10^{-3}$, a factor $16.2$, and that factor
 is the reason every mixed strong–electromagnetic budget is set by the strong sector.
 
@@ -238,7 +238,7 @@ of this plan that involves a loop carries this weight, which is why the note cal
 | $g_s$ | the strong coupling, $\alpha_s=g_s^2/4\pi$ |
 | $N_f$ | the effective flavour number, five at the $Z$ pole |
 | $\Lambda_5$, $\Lambda_3$ | the scales, $2.84\times10^{-21}$ and $4.64\times10^{-21}$ |
-| $\Theta^{\mu}_{\ \mu}$ | the trace of the energy–momentum tensor |
+| $\Theta_{\mu,\mu}$ | the trace of the energy–momentum tensor |
 
 ## Further Reading
 

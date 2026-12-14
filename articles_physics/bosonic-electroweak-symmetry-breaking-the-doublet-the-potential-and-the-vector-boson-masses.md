@@ -38,11 +38,11 @@ The four real components of $H$ split into the three Goldstones and the radial H
 The scalar kinetic term at the vacuum is
 
 $$
-(D_\mu H_0)^\dagger(D^\mu H_0)
-=\frac{v^2}{8}\left[g^2\left((W^1_\mu)^2+(W^2_\mu)^2\right)+(gW^3_\mu-g_{\mathrm Y}B_\mu)^2\right].
+(D_\mu H_0)^\dagger(D_{\mu} H_0)
+=\frac{v^2}{8}\left[g^2\left((W_{1,\mu})^2+(W_{2,\mu})^2\right)+(gW_{3,\mu}-g_{\mathrm Y}B_\mu)^2\right].
 $$
 
-In the charged basis $W^\pm=(W^1\mp iW^2)/\sqrt2$:
+In the charged basis $W^\pm=(W_{1}\mp iW_{2})/\sqrt2$:
 
 $$
 M_W^2=\frac{g^2v^2}{4}.
@@ -58,7 +58,7 @@ $$
 with eigenvalues $0$ and $(g^2+g_{\mathrm Y}^2)v^2/4$. The massless eigenstate is
 
 $$
-A_\mu=\sin\theta_W\,W^3_\mu+\cos\theta_W\,B_\mu,
+A_\mu=\sin\theta_W\,W_{3,\mu}+\cos\theta_W\,B_\mu,
 \qquad
 \sin\theta_W=\frac{g_{\mathrm Y}}{\sqrt{g^2+g_{\mathrm Y}^2}},
 $$
@@ -66,7 +66,7 @@ $$
 and the massive eigenstate is
 
 $$
-Z_\mu=\cos\theta_W\,W^3_\mu-\sin\theta_W\,B_\mu,
+Z_\mu=\cos\theta_W\,W_{3,\mu}-\sin\theta_W\,B_\mu,
 \qquad
 M_Z=\frac{\sqrt{g^2+g_{\mathrm Y}^2}\,v}{2}=\frac{M_W}{\cos\theta_W}.
 $$
@@ -140,17 +140,17 @@ while the three angular fluctuations are massless in the symmetric potential and
 The scalar kinetic term on the vacuum is
 
 $$
-(D_\mu H_0)^\dagger(D^\mu H_0)
-=\frac{v^2}{8}\left[g^2\bigl((W^1_\mu)^2+(W^2_\mu)^2\bigr)+(gW^3_\mu-g_{\mathrm Y}B_\mu)^2\right].
+(D_\mu H_0)^\dagger(D_{\mu} H_0)
+=\frac{v^2}{8}\left[g^2\bigl((W_{1,\mu})^2+(W_{2,\mu})^2\bigr)+(gW_{3,\mu}-g_{\mathrm Y}B_\mu)^2\right].
 $$
 
 The charged part gives
 
 $$
-M_W^2W^+_\mu W^{-\mu},\qquad M_W=\frac{gv}{2},
+M_W^2W^+_\mu W_{-,\mu},\qquad M_W=\frac{gv}{2},
 $$
 
-with $W^\pm=(W^1\mp iW^2)/\sqrt2$. The neutral mass matrix in the $(W^3,B)$ basis is
+with $W^\pm=(W_{1}\mp iW_{2})/\sqrt2$. The neutral mass matrix in the $(W_{3},B)$ basis is
 
 $$
 \mathcal M_{\mathrm N}^2=\frac{v^2}{4}
@@ -163,9 +163,9 @@ $$
 Its eigenvalues are $0$ and $(g^2+g_{\mathrm Y}^2)v^2/4$; its eigenvectors are
 
 $$
-A_\mu=\sin\theta_W W^3_\mu+\cos\theta_W B_\mu,
+A_\mu=\sin\theta_W W_{3,\mu}+\cos\theta_W B_\mu,
 \qquad
-Z_\mu=\cos\theta_W W^3_\mu-\sin\theta_W B_\mu,
+Z_\mu=\cos\theta_W W_{3,\mu}-\sin\theta_W B_\mu,
 $$
 
 with
@@ -178,7 +178,7 @@ $$
 \tan\theta_W=\frac{g_{\mathrm Y}}{g}.
 $$
 
-The masses are $M_A=0$ and $M_Z=(g^2+g_{\mathrm Y}^2)^{1/2}v/2$. The rotation is orthogonal, so it preserves the kinetic terms of the neutral fields; the $A$ and $Z$ fields have canonical kinetic terms $-\tfrac14F_{\mu\nu}F^{\mu\nu}$ and $-\tfrac14Z_{\mu\nu}Z^{\mu\nu}$ in the broken basis. The electric coupling is
+The masses are $M_A=0$ and $M_Z=(g^2+g_{\mathrm Y}^2)^{1/2}v/2$. The rotation is orthogonal, so it preserves the kinetic terms of the neutral fields; the $A$ and $Z$ fields have canonical kinetic terms $-\tfrac14F_{\mu\nu}F_{\mu\nu}$ and $-\tfrac14Z_{\mu\nu}Z_{\mu\nu}$ in the broken basis. The electric coupling is
 
 $$
 e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W,
@@ -209,10 +209,10 @@ $$
 with the linear term removed by the tadpole condition $\mu^2=\lambda v^2$. The kinetic term becomes
 
 $$
-\frac12\partial_\mu h\,\partial^\mu h
-+M_W^2W^+_\mu W^{-\mu}
-+\frac12M_Z^2Z_\mu Z^\mu
-+\frac{m_h^2}{2v}h\,W^+_\mu W^{-\mu}
+\frac12\partial_\mu h\,\partial_{\mu} h
++M_W^2W^+_\mu W_{-,\mu}
++\frac12M_Z^2Z_\mu Z_{\mu}
++\frac{m_h^2}{2v}h\,W^+_\mu W_{-,\mu}
 +\cdots,
 $$
 

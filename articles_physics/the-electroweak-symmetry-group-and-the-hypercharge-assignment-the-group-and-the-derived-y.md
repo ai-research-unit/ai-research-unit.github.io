@@ -17,7 +17,7 @@ G_{\mathrm{EW}}=\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y,
 \qquad
 Q=T_3+Y,
 \qquad
-D_\mu=\partial_\mu-ig\frac{\tau^a}{2}W^a_\mu-ig_{\mathrm Y}YB_\mu ,
+D_\mu=\partial_\mu-ig\frac{\tau_{a}}{2}W_{a,\mu}-ig_{\mathrm Y}YB_\mu ,
 \;}
 $$
 
@@ -59,12 +59,12 @@ The solution of the anomaly system up to normalisation is one-dimensional once t
 After the doublet acquires $v$, the neutral rotation is
 
 $$
-A_\mu=\sin\theta_W W^3_\mu+\cos\theta_W B_\mu,\qquad
-Z_\mu=\cos\theta_W W^3_\mu-\sin\theta_W B_\mu,\qquad
+A_\mu=\sin\theta_W W_{3,\mu}+\cos\theta_W B_\mu,\qquad
+Z_\mu=\cos\theta_W W_{3,\mu}-\sin\theta_W B_\mu,\qquad
 \tan\theta_W=\frac{g_{\mathrm Y}}{g}.
 $$
 
-The photon couples to $eQ$; the $Z$ couples to $g/\cos\theta_W(T_3-\sin^2\theta_WQ)$; the charged fields $W^\pm=(W^1\mp iW^2)/\sqrt{2}$ couple with $g/\sqrt{2}$ to left-handed currents. The measured $\sin^2\theta_W(M_Z)\approx0.23122$ in the $\overline{\mathrm{MS}}$ scheme is scheme-dependent; [the Weinberg-angle article](the-weinberg-angle-and-the-three-neutral-states.html) gives the three values and their ratios. The biquaternion framework supplies $\mathrm{SU}(2)$ and $\mathrm{U}(1)$ structures, but it does not determine the chiral content or the coupling ratio; [the electroweak pair article](the-electroweak-pair-in-the-biquaternion-framework-the-quotient-and-the-parity-lock.html) states the parity-lock relation, which does not replace anomaly cancellation.
+The photon couples to $eQ$; the $Z$ couples to $g/\cos\theta_W(T_3-\sin^2\theta_WQ)$; the charged fields $W^\pm=(W_{1}\mp iW_{2})/\sqrt{2}$ couple with $g/\sqrt{2}$ to left-handed currents. The measured $\sin^2\theta_W(M_Z)\approx0.23122$ in the $\overline{\mathrm{MS}}$ scheme is scheme-dependent; [the Weinberg-angle article](the-weinberg-angle-and-the-three-neutral-states.html) gives the three values and their ratios. The biquaternion framework supplies $\mathrm{SU}(2)$ and $\mathrm{U}(1)$ structures, but it does not determine the chiral content or the coupling ratio; [the electroweak pair article](the-electroweak-pair-in-the-biquaternion-framework-the-quotient-and-the-parity-lock.html) states the parity-lock relation, which does not replace anomaly cancellation.
 
 ## Detail: The Group and the Derived $Y$
 This article is about the shape of the model rather than a new dynamical calculation: the group, the field content and the boundary conditions determine what can be written.
@@ -77,11 +77,11 @@ G_{\mathrm{EW}}=\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y,
 \qquad
 Q=T_3+Y,
 \qquad
-D_\mu=\partial_\mu-ig\frac{\tau^a}{2}W^a_\mu-ig_{\mathrm Y}YB_\mu ,
+D_\mu=\partial_\mu-ig\frac{\tau_{a}}{2}W_{a,\mu}-ig_{\mathrm Y}YB_\mu ,
 \;}
 $$
 
-The conventions are those fixed at the head of the category: the gauge group is $\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$ with four connections $W^1,W^2,W^3,B$; the fermion list is twelve species with colour entering only as multiplicity three on every quark line; the scalar is one complex doublet $H$ with $Y_H=1/2$; and the truncation is dimension four. No colour connection is present, so no colour generator can be contracted and no colour vertex exists. Every equation below is dimensionless in the Original Planck Units, and every quark sum carries the explicit factor three.
+The conventions are those fixed at the head of the category: the gauge group is $\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$ with four connections $W_{1},W_{2},W_{3},B$; the fermion list is twelve species with colour entering only as multiplicity three on every quark line; the scalar is one complex doublet $H$ with $Y_H=1/2$; and the truncation is dimension four. No colour connection is present, so no colour generator can be contracted and no colour vertex exists. Every equation below is dimensionless in the Original Planck Units, and every quark sum carries the explicit factor three.
 
 **Step 1.** with $\tan\theta_W=g_{\mathrm Y}/g$ and $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$.
 
@@ -98,7 +98,7 @@ The ledger records what the article counts and how each item enters the action.
 
 | item | entry in the Electroweak Model | colour role | status |
 |---|---|---|---|
-| gauge connections | $W^1,W^2,W^3,B$ (four real vectors) | none | kept |
+| gauge connections | $W_{1},W_{2},W_{3},B$ (four real vectors) | none | kept |
 | fermion species | six quark flavours and six lepton flavours | multiplicity $3$ on quarks only | kept |
 | scalar doublet | $H=(H^+,H^0)^T$, $Y=1/2$ | none | kept |
 | parameters | $g,g_{\mathrm Y},v,m_h$, nine fermion masses, four CKM parameters | none | $17$ total |
@@ -108,7 +108,7 @@ Applied to this article, the ledger gives: The Group and the Derived $Y$ is coun
 
 The count of parameters is stable under the choice of basis. One may use $(g,g_{\mathrm Y},v,m_h)$ or the equivalent broken-phase set $(e,M_W,M_Z,m_h)$ together with the tree-level relations $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$, $M_W=gv/2$ and $M_Z=M_W/\cos\theta_W$. The nine fermion masses and the four CKM parameters are common to both bases. A reader who changes basis must not add a parameter: the bases are invertible at tree level.
 
-The signs in the ledger follow from the covariant derivative $D_\mu=\partial_\mu-ig\tau^aW^a_\mu/2-ig_{\mathrm Y}YB_\mu$. The $\mathrm{SU}(2)_L$ generator is $T^a=\tau^a/2$ and the charge is $Q=T_3+Y$. In the broken basis the photon couples to $eQ$, the $Z$ to $g(T_3-\sin^2\theta_WQ)/\cos\theta_W$, and the $W^\pm$ to $g/\sqrt2$ acting on left-handed doublets. The quark current carries the extra factor three in the sum over degenerate colour copies; it carries no colour matrix.
+The signs in the ledger follow from the covariant derivative $D_\mu=\partial_\mu-ig\tau_{a}W_{a,\mu}/2-ig_{\mathrm Y}YB_\mu$. The $\mathrm{SU}(2)_L$ generator is $T_{a}=\tau_{a}/2$ and the charge is $Q=T_3+Y$. In the broken basis the photon couples to $eQ$, the $Z$ to $g(T_3-\sin^2\theta_WQ)/\cos\theta_W$, and the $W^\pm$ to $g/\sqrt2$ acting on left-handed doublets. The quark current carries the extra factor three in the sum over degenerate colour copies; it carries no colour matrix.
 
 ## Limits and Special Cases
 The article's statement is stable under the standard limiting operations of the category, and each limit removes a definite piece.
@@ -140,7 +140,7 @@ The article does not derive the numerical values of the couplings or masses; it 
 ## Summary of Notation
 | symbol | meaning in this article |
 |---|---|
-| $W^a_\mu$ | $\mathrm{SU}(2)_L$ connection, $a=1,2,3$ |
+| $W_{a,\mu}$ | $\mathrm{SU}(2)_L$ connection, $a=1,2,3$ |
 | $B_\mu$ | $\mathrm{U}(1)_Y$ connection |
 | $g$, $g_{\mathrm Y}$ | $\mathrm{SU}(2)_L$ and $\mathrm{U}(1)_Y$ couplings |
 | $\theta_W$ | weak mixing angle, $\tan\theta_W=g_{\mathrm Y}/g$ |

@@ -63,7 +63,7 @@ A density is defined at a scale: a density without a $Q^2$ is not a density. Eac
 
 The valence distributions peak around $x\approx0.15$ at $Q^2$ of a few times $6.663\times10^{-59}$, falling at $x\to1$ because a single quark cannot carry all the momentum without the others being absent, and at $x\to0$ for its own reason.
 
-Of the three sum rules, two hold and one fails: the momentum sum rule $\int_0^1x\bigl[\sum_f(q_f+\bar q_f)+g\bigr]dx=1$ is imposed on the fit rather than tested by it, and it is what fixes the gluon's normalisation; the baryon-number rules $\int_0^1(u-\bar u)dx=2$ and $\int_0^1(d-\bar d)dx=1$ hold to the accuracy of the fit; and the Gottfried rule $\int_0^1\frac{dx}{x}(F_2^p-F_2^n)=\frac13$ fails, measuring $S_G=0.235\pm0.026$.
+Of the three sum rules, two hold and one fails: the momentum sum rule $\int_0^1x\bigl[\sum_f(q_f+\bar q_f)+g\bigr]dx=1$ is imposed on the fit rather than tested by it, and it is what fixes the gluon's normalisation; the baryon-number rules $\int_0^1(u-\bar u)dx=2$ and $\int_0^1(d-\bar d)dx=1$ hold to the accuracy of the fit; and the Gottfried rule $\int_0^1\frac{dx}{x}(F_2^p-F_{2,n})=\frac13$ fails, measuring $S_G=0.235\pm0.026$.
 
 The failure is a measurement, not a defect: since the naive relation is $\frac13+\frac23\int_0^1(\bar u-\bar d)dx$, the datum gives $\int_0^1(\bar u-\bar d)dx=\frac32(S_G-\frac13)=-0.147\pm0.039$ — an excess of $\bar d$ over $\bar u$ of about $0.147$, which is what pion-cloud models predict, since the proton can emit a $\pi_+$ (giving $\bar d$) more readily than a $\pi_-$. What fails is the assumption that the sea is flavour-symmetric, and the article states the failure because a list of confirmed predictions is not evidence.
 

@@ -41,7 +41,7 @@ $\Lambda=\mu_0\exp(-2\pi/b_0\alpha_s(\mu_0))$. The scale is not a ninth paramete
 It does not confine, does not give the spectrum, does not fix $N_c$, and does not say where perturbation theory fails — only that it must.
 
 ### 7. The self-energy's tensor structure
-$\Pi^{ab}_{\imath\jmath}\propto(k^2\eta_{\imath\jmath}-k_{\imath} k_{\jmath})\Pi(k^2)$: gauge invariance allows only the transverse structure, and the longitudinal part is gauge-dependent and cancels.
+$\Pi_{ab,\imath\jmath}\propto(k^2\eta_{\imath\jmath}-k_{\imath} k_{\jmath})\Pi(k^2)$: gauge invariance allows only the transverse structure, and the longitudinal part is gauge-dependent and cancels.
 
 ### 8. The three diagrams, in order
 Gluon loop $+\tfrac{11}{3}C_A$ after the symmetry factor, ghost loop $-\tfrac13C_A$ with its vertex's sign, quark loop $-\tfrac43T_RN_f$. The sum is $b_0=11-\tfrac23N_f$ with $C_A=3$, $T_R=\tfrac12$.

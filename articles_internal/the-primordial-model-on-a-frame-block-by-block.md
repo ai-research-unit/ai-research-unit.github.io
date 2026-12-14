@@ -53,7 +53,7 @@ On a frame the fermion's derivative gains $\vec\Gamma_{\imath}$, the spin connec
 | $\mathcal L_{1/2\otimes0}$ | $\sum y\,\bar\xi\Xi_{0}\xi+y'(\operatorname{tr}\Xi)\bar\xi\xi+\text{h.c.}$ | unchanged |
 | $\mathcal L_{1,\mathrm{top}}$ | $\theta_{4}\frac{g_{4}^{2}}{16\pi^{2}}\sum\varepsilon\varepsilon\varepsilon\varepsilon\,\varepsilon_{\imath\jmath\kappa\lambda}\operatorname{tr}F_{\imath\jmath}F_{\kappa\lambda}$ | unchanged |
 | $\mathcal L_{\mathrm{gf}}$ | $-\frac{1}{2\zeta}\sum_{a}(\partial_{\imath}A_{a,\imath})^{2}$ | $-\frac{1}{2\zeta}\sum_{a}\bigl(\sum_{\imath}\varepsilon_{\imath}\partial_{\imath}A_{a,\imath}\bigr)^{2}$ |
-| curvature | absent | $\xi_{1}R\operatorname{tr}\Xi^{2}+\xi_{2}R(\operatorname{tr}\Xi)^{2}+\xi_{R}R\operatorname{tr}\Xi+R\bar\xi\xi+RF^{2}+R^{2}+R_{\imath\jmath}R^{\imath\jmath}+\Lambda$ |
+| curvature | absent | $\xi_{1}R\operatorname{tr}\Xi^{2}+\xi_{2}R(\operatorname{tr}\Xi)^{2}+\xi_{R}R\operatorname{tr}\Xi+R\bar\xi\xi+RF^{2}+R^{2}+R_{\imath\jmath}R_{\imath\jmath}+\Lambda$ |
 
 Three rows do not change at all, and the reason is the same in all three: no derivative to transform. One row is the only one whose operator changes shape. One row is added by the frame and is not a block. The rest are the same expression with $G$ written where $\digamma_{\mathrm{met}}$ was.
 
@@ -79,16 +79,16 @@ $$
 
 **What changed.** Two inverse Gram matrices. The curvature's own expression is identical to the flat one — and that is the content of the next paragraph.
 
-**Why.** $F$ is a two-form: its two frame indices are independent, so each is contracted by the metric, hence two $G$'s. And because it is built from an *antisymmetrised* derivative, the spacetime connection cancels inside it. Explicitly, $\nabla_{\imath}A_{\jmath}=\partial_{\imath}A_{\jmath}-\Gamma^{\lambda}_{\ \imath\jmath}A_{\lambda}$, so
+**Why.** $F$ is a two-form: its two frame indices are independent, so each is contracted by the metric, hence two $G$'s. And because it is built from an *antisymmetrised* derivative, the spacetime connection cancels inside it. Explicitly, $\nabla_{\imath}A_{\jmath}=\partial_{\imath}A_{\jmath}-\Gamma_{\lambda,\imath\jmath}A_{\lambda}$, so
 
 $$
 \nabla_{\imath}A_{\jmath}-\nabla_{\jmath}A_{\imath}
-=\partial_{\imath}A_{\jmath}-\partial_{\jmath}A_{\imath}-\big(\Gamma^{\lambda}_{\ \imath\jmath}-\Gamma^{\lambda}_{\ \jmath\imath}\big)A_{\lambda},
+=\partial_{\imath}A_{\jmath}-\partial_{\jmath}A_{\imath}-\big(\Gamma_{\lambda,\imath\jmath}-\Gamma_{\lambda,\jmath\imath}\big)A_{\lambda},
 $$
 
 and the bracket vanishes because the connection is torsion-free. So the field strength computed with $\nabla$ equals the one computed with $\partial$, and the gauge block never sees a Christoffel symbol and never sees the spin connection. **The sector with the largest field content is the cheapest one to put on a frame.**
 
-**On the source.** Because the block contains $g$ twice explicitly, its source is not proportional to itself: $\Theta^{(A)}_{\imath\jmath}=F_{a,\imath n}F_{a,\jmath}{}^{n}-\tfrac14g_{\imath\jmath}F_{a}^{2}$, summed over the fifteen. Its trace is zero identically in four dimensions, because the Yang–Mills action is conformally invariant there — an off-shell statement, not an on-shell one.
+**On the source.** Because the block contains $g$ twice explicitly, its source is not proportional to itself: $\Theta^{(A)}_{\imath\jmath}=F_{a,\imath n}F_{a,\jmath,n}-\tfrac14g_{\imath\jmath}F_{a}^{2}$, summed over the fifteen. Its trace is zero identically in four dimensions, because the Yang–Mills action is conformally invariant there — an off-shell statement, not an on-shell one.
 
 ### 4.2 $\mathcal L_{1/2}$ — the fermion block
 
@@ -112,7 +112,7 @@ with $\mathbf{g}_{\imath}$ satisfying $\{\mathbf{g}_{\imath},\mathbf{g}_{\jmath}
 
 **What changed.** The operator is written identically; what changes is that $\mathbf{g}_{\imath}$ is no longer a fixed set of matrices but a function of the frame, and the derivative gains $\vec\Gamma_{\imath}$.
 
-**Why this block and no other.** A spinor is a representation of the local Lorentz group, so when the frame rotates from point to point its components change and the derivative must be corrected. A metric cannot do the correction, because there is no invariant way to contract a derivative with $g_{\imath\jmath}$ alone. Ordinary general relativity therefore introduces a vierbein $e^{a}_{\ \imath}$ by hand, gives it a spin connection $\omega_{\imath}^{\ ab}$, and then proves by the tetrad postulate that the pair carries no information beyond the metric. Here the frame $\tilde E_{\Phi,\imath}$ is the primitive and $g_{\imath\jmath}$ is its Gram matrix, so the object GR bolts on is where the construction started. That is this framework's one structural advantage in the section, and it is a statement about this row of the table and no other.
+**Why this block and no other.** A spinor is a representation of the local Lorentz group, so when the frame rotates from point to point its components change and the derivative must be corrected. A metric cannot do the correction, because there is no invariant way to contract a derivative with $g_{\imath\jmath}$ alone. Ordinary general relativity therefore introduces a vierbein $e_{a,\imath}$ by hand, gives it a spin connection $\omega_{\imath,ab}$, and then proves by the tetrad postulate that the pair carries no information beyond the metric. Here the frame $\tilde E_{\Phi,\imath}$ is the primitive and $g_{\imath\jmath}$ is its Gram matrix, so the object GR bolts on is where the construction started. That is this framework's one structural advantage in the section, and it is a statement about this row of the table and no other.
 
 The two connections commute, and that is the precise content of blindness. $\vec\Gamma_{\imath}$ is valued in the six-dimensional Lie subspace of $\mathbb B$ and $A_{a,\imath}t_{a}$ in the internal algebra; they act on different tensor factors, so the sum is well defined and the order does not matter. Gravity does not ignore $\mathrm{SU}(4)$; it acts on the other factor.
 
@@ -251,7 +251,7 @@ Taking the canonical $-\tfrac12$ for the scalar kinetic term (§4.3), the primor
 $$
 \boxed{
 \begin{aligned}
-S_{\uparrow}=\int d^{4}x\,\sqrt{|g|}\Big[&\frac{c^{4}}{16\pi G}\big(R-2\Lambda\big)+\alpha_{1}R^{2}+\alpha_{2}R_{\imath\jmath}R^{\imath\jmath}\\
+S_{\uparrow}=\int d^{4}x\,\sqrt{|g|}\Big[&\frac{c^{4}}{16\pi G}\big(R-2\Lambda\big)+\alpha_{1}R^{2}+\alpha_{2}R_{\imath\jmath}R_{\imath\jmath}\\
 &+\mathcal L_{1}+\mathcal L_{1/2}+\mathcal L_{0}+\mathcal L_{1/2\otimes0}+\mathcal L_{1,\mathrm{top}}+\mathcal L_{\mathrm{curv}}+\mathcal L_{\mathrm{gf}}+\mathcal L_{\mathrm{gh}}\Big],
 \end{aligned}}
 $$
@@ -294,7 +294,7 @@ The two terms are worth reading as physics rather than as a formula. The first i
 
 | block | explicit $g$? | source |
 |---|---|---|
-| $\mathcal L_{1}$ | yes, twice | $F_{a,\imath n}F_{a,\jmath}{}^{n}-\tfrac14g_{\imath\jmath}F_{a}^{2}$ |
+| $\mathcal L_{1}$ | yes, twice | $F_{a,\imath n}F_{a,\jmath,n}-\tfrac14g_{\imath\jmath}F_{a}^{2}$ |
 | $\mathcal L_{1/2}$ | through $\mathbf{g}_{\imath}$ and $\vec\Gamma_{\imath}$ | canonical $+$ Belinfante |
 | $\mathcal L_{0}$ | once per derivative | $\operatorname{tr}(\partial_{\imath}\Xi\,\partial_{\jmath}\Xi)+g_{\imath\jmath}\mathcal L_{0}$ |
 | $\mathcal L_{1/2\otimes0}$ | no | $g_{\imath\jmath}\mathcal L_{1/2\otimes0}$ |
@@ -306,7 +306,7 @@ Two structural facts about the sum. It is blind: no term depends on $a$, $f$ or 
 
 ## 8. The trace, and why only the scalar block has one
 
-Contract the source with $G^{\imath\jmath}$ and sum. In four dimensions:
+Contract the source with $G_{\imath\jmath}$ and sum. In four dimensions:
 
 - $\mathcal L_{1}$: zero identically. A massless vector's stress is traceless off shell, because the Yang–Mills action is conformally invariant in four dimensions.
 - $\mathcal L_{1/2}$: zero on shell for a massless fermion, for the same reason. The fermions are massless above $M_{\mathrm{VR}}$.

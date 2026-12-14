@@ -10,7 +10,7 @@
 ### 1. The amplitude and its three signs
 
 $$
-i\Pi^{\mu\nu}_{ab}=-g^{2}T_R\delta_{ab}\int\frac{d^{d}k}{(2\pi)^{d}}\frac{\operatorname{tr}\left[\mathbf{g}^{\mu}\bigl(\mathbf{g}_{\alpha}k_{\alpha}+\mathbf{g}_{\alpha}q_{\alpha}\bigr)\mathbf{g}^{\nu}\mathbf{g}_{\beta}k_{\beta}\right]}{k^{2}(k+q)^{2}},
+i\Pi_{\mu\nu,ab}=-g^{2}T_R\delta_{ab}\int\frac{d^{d}k}{(2\pi)^{d}}\frac{\operatorname{tr}\left[\mathbf{g}_{\mu}\bigl(\mathbf{g}_{\alpha}k_{\alpha}+\mathbf{g}_{\alpha}q_{\alpha}\bigr)\mathbf{g}_{\nu}\mathbf{g}_{\beta}k_{\beta}\right]}{k^{2}(k+q)^{2}},
 $$
 
 from $(ig)^{2}=-g^{2}$ at the vertices, $(i)^{2}=-1$ from the propagators, and $-1$ from the closed loop.
@@ -18,22 +18,22 @@ from $(ig)^{2}=-g^{2}$ at the vertices, $(i)^{2}=-1$ from the propagators, and $
 ### 2. The trace
 
 $$
-\operatorname{tr}\left[\mathbf{g}^{\mu}\bigl(\mathbf{g}_{\alpha}k_{\alpha}+\mathbf{g}_{\alpha}q_{\alpha}\bigr)\mathbf{g}^{\nu}\mathbf{g}_{\beta}k_{\beta}\right]=4\left[(k+q)^{\mu}k^{\nu}+(k+q)^{\nu}k^{\mu}-g^{\mu\nu}(k^{2}+k\cdot q)\right].
+\operatorname{tr}\left[\mathbf{g}_{\mu}\bigl(\mathbf{g}_{\alpha}k_{\alpha}+\mathbf{g}_{\alpha}q_{\alpha}\bigr)\mathbf{g}_{\nu}\mathbf{g}_{\beta}k_{\beta}\right]=4\left[(k+q)_{\mu}k_{\nu}+(k+q)_{\nu}k_{\mu}-(g^{-1})_{\mu\nu}(k^{2}+k\cdot q)\right].
 $$
 
-The $4$ is the spinor dimension; the $g^{\mu\nu}$ subtraction is what a scalar loop does not have, and it is the whole difference between $\frac43$ and $\frac13$.
+The $4$ is the spinor dimension; the $(g^{-1})_{\mu\nu}$ subtraction is what a scalar loop does not have, and it is the whole difference between $\frac43$ and $\frac13$.
 
 ### 3. The shift, and what the numerator becomes
 
-With $\ell=k+xq$, $\Delta=x(1-x)q^{2}$, and $\ell^{\mu}\ell^{\nu}\to\frac1d\ell^{2}g^{\mu\nu}$:
+With $\ell=k+xq$, $\Delta=x(1-x)q^{2}$, and $\ell_{\mu}\ell_{\nu}\to\frac1d\ell^{2}(g^{-1})_{\mu\nu}$:
 
 $$
-\frac14\operatorname{tr}[\dots]\;\longrightarrow\;\frac{2-d}{d}\ell^{2}g^{\mu\nu}-x(1-x)\left(2q^{\mu}q^{\nu}-q^{2}g^{\mu\nu}\right).
+\frac14\operatorname{tr}[\dots]\;\longrightarrow\;\frac{2-d}{d}\ell^{2}(g^{-1})_{\mu\nu}-x(1-x)\left(2q_{\mu}q_{\nu}-q^{2}(g^{-1})_{\mu\nu}\right).
 $$
 
 ### 4. The projection and the two integrals
 
-$P_{\mu\nu}=q^{2}g_{\mu\nu}-q_{\mu}q_{\nu}$ with $P_{\mu\nu}q^{\mu}q^{\nu}=0$, $P_{\mu\nu}g^{\mu\nu}=q^{2}(d-1)$, $P_{\mu\nu}\ell^{\mu}\ell^{\nu}\to q^{2}\ell^{2}\frac{d-1}{d}$. At the pole,
+$P_{\mu\nu}=q^{2}g_{\mu\nu}-q_{\mu}q_{\nu}$ with $P_{\mu\nu}q_{\mu}q_{\nu}=0$, $P_{\mu\nu}(g^{-1})_{\mu\nu}=q^{2}(d-1)$, $P_{\mu\nu}\ell_{\mu}\ell_{\nu}\to q^{2}\ell^{2}\frac{d-1}{d}$. At the pole,
 
 $$
 \int\frac{d^{d}\ell}{(2\pi)^{d}}\frac{1}{(\ell^{2}+\Delta)^{2}}=\frac{i}{16\pi^{2}}\frac{1}{\bar\epsilon},
@@ -59,7 +59,7 @@ The matter Ward identity makes the quark–gluon vertex constant equal the quark
 1. The fermion loop's transverse pole is $-\frac43T_R$ times $g^{2}/16\pi^{2}\bar\epsilon$.
 2. The $\frac43$ is the trace's four times the projection's two divided by the parameter integral's sixth.
 3. The $d$-dependence of the angular average and of the projector cancels exactly, which is why the coefficient is rational and scheme-independent.
-4. The $g^{\mu\nu}(k^{2}+k\cdot q)$ subtraction is the difference from the scalar loop, and it is worth a factor of four.
+4. The $(g^{-1})_{\mu\nu}(k^{2}+k\cdot q)$ subtraction is the difference from the scalar loop, and it is worth a factor of four.
 5. The sign is fixed by QED: one Dirac of unit charge gives $b_0=-\frac43$, measured.
 
 ## One-Sentence Version

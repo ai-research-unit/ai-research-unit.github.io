@@ -89,7 +89,7 @@ $$
 
 **Three observations about the lines.** First, every Yukawa amplitude carries $\Xi_{0}$ and never $\operatorname{tr}\Xi$; there is no amplitude in the list into which the trace can enter. Second, the exchange propagator is the fermion's, whose mass matrix is $\mathbb M=y\Xi_{0}$, so the same object appears twice — in the vertex and in the propagator — and the amplitude is a function of $\Xi_{0}$ alone. Third, the quartic amplitudes are untouched: they contain no $y$ at all, so no deletion in the Yukawa block can reach them.
 
-**The polarisation sum.** Summing over the fifteen traceless scalar polarisations gives $\sum_{a=1}^{15}\operatorname{tr}(T^{a}\Xi_{0})\operatorname{tr}(T^{a}\Xi_{0})=\operatorname{tr}\Xi_{0}^{2}$ up to normalisation, and summing over sixteen would add $\operatorname{tr}\Xi_{0}\cdot\operatorname{tr}\Xi_{0}=0$. So the sixteenth polarisation contributes nothing to any fermion amplitude — not small, nothing — and the completeness relation is the traceless one.
+**The polarisation sum.** Summing over the fifteen traceless scalar polarisations gives $\sum_{a=1}^{15}\operatorname{tr}(T_{a}\Xi_{0})\operatorname{tr}(T_{a}\Xi_{0})=\operatorname{tr}\Xi_{0}^{2}$ up to normalisation, and summing over sixteen would add $\operatorname{tr}\Xi_{0}\cdot\operatorname{tr}\Xi_{0}=0$. So the sixteenth polarisation contributes nothing to any fermion amplitude — not small, nothing — and the completeness relation is the traceless one.
 
 ## Counting the Diagrams
 

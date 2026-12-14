@@ -121,7 +121,7 @@ so the divergence of the unnormalised leg is neither the trace nor a multiple of
 
 The size of the two errors, measured. On the flat circle at $R=0.5$, where $K=2$, a leg of norm $1.3$ gave an unnormalised divergence of $2.6$ — thirty per cent high — and a leg of norm $1.5$ gave $3.0$ — fifty per cent high. Dividing by the norm cured the multiplicative error exactly and left $2.000000$ at both norms; that division does not cure the additive term, which vanishes only when the norm is constant along the normal. The lesson is not that the check is delicate; it is that the corpus's own conventions guarantee the naive form fails, because every leg it writes carries a factor.
 
-Why this deserves its own paragraph. The action article's boundary section writes the Gibbons–Hawking–York coefficient and sign by transcribing the tensor result, and a reader who then writes $K=\nabla_{a}(\text{normal leg})^{a}$ in frame letters will get a number that is wrong by a factor and an additive term at once. The error is invisible on a boundary where the lapse is constant and the leg is normalised, which is every example in the literature and none in this corpus.
+Why this deserves its own paragraph. The action article's boundary section writes the Gibbons–Hawking–York coefficient and sign by transcribing the tensor result, and a reader who then writes $K=\nabla_{a}(\text{normal leg})_{a}$ in frame letters will get a number that is wrong by a factor and an additive term at once. The error is invisible on a boundary where the lapse is constant and the leg is normalised, which is every example in the literature and none in this corpus.
 
 ## The Induced Gram Matrix: a Different Determinant
 

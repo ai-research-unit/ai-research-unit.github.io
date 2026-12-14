@@ -48,7 +48,7 @@ types stay.
 same $g_{4}$. Sixteen states, no mass term: a mass term for these fields is not invariant under the local group
 without a scalar, and the scalar's expectation value is zero in the phase.
 
-**The scalar kinetic block, row $3$.** $\operatorname{tr}(D_{\mu}\Xi)(D^{\mu}\Xi)$ with
+**The scalar kinetic block, row $3$.** $\operatorname{tr}(D_{\mu}\Xi)(D_{\mu}\Xi)$ with
 $D_{\mu}\Xi=\partial_{\mu}\Xi-ig_{4}[A_{\mu},\Xi]$. One commutator, one coupling, sixteen real components. This
 row is where the $A\Xi\Xi$ and $AA\Xi\Xi$ vertices come from, and it is untouched by the deletion.
 
@@ -152,7 +152,7 @@ the trace direction can be distinguished. So the deletion of $\mu_{s}$ removes a
 four-structure space intact, which is why the case is still a matrix model and not a doublet in disguise.
 
 **The projectors.** In the sixteen-dimensional space the quartics' second derivatives at a background are
-built from two projectors, $P^{15}$ onto the traceless directions and $P^{1}$ onto the trace. The four
+built from two projectors, $P_{15}$ onto the traceless directions and $P^{1}$ onto the trace. The four
 structures differ by how they weight the two, and the weights are the entries of the table the
 effective-theory article computes.
 

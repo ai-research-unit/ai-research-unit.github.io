@@ -21,7 +21,7 @@ $$
 \partial_\mu\longrightarrow D_\mu=\partial_\mu+ig_s\sum_aG_{a,\mu}T_a+ig\sum_aW_{a,\mu}T_a+ig_{\mathrm Y}B_\mu Y,
 $$
 
-with $T_a$ the group generators, $Y$ the hypercharge and $g_s$, $g$, $g_{\mathrm Y}$ the three couplings; and in the mass basis, with $W^3=\cos\theta_WZ+\sin\theta_WA$ and $B=-\sin\theta_WZ+\cos\theta_WA$,
+with $T_a$ the group generators, $Y$ the hypercharge and $g_s$, $g$, $g_{\mathrm Y}$ the three couplings; and in the mass basis, with $W_{3}=\cos\theta_WZ+\sin\theta_WA$ and $B=-\sin\theta_WZ+\cos\theta_WA$,
 
 $$
 D_\mu=\partial_\mu+ig_s\sum_aG_{a,\mu}T_a+ieQA_\mu+i\frac{g}{\cos\theta_W}\Bigl(T_3-Q\sin^2\theta_W\Bigr)Z_\mu+i\frac{g}{\sqrt2}\bigl(T_+W_{+,\mu}+T_-W_{-,\mu}\bigr),

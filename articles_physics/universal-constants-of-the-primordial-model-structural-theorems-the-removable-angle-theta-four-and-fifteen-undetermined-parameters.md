@@ -97,9 +97,9 @@ A natural first candidate is the norm of the corner direction, and it has to be 
 |---|---|---|---|
 | $iD$ | $\operatorname{diag}(-3i,i,i,i)$ | $12$ | the array articles |
 | $B-L$ | $\operatorname{diag}(-1,\tfrac13,\tfrac13,\tfrac13)$ | $\tfrac43$ | the charge statements |
-| $T^{15}$ | $\operatorname{diag}(-3,1,1,1)/\sqrt{24}$ | $\tfrac12$ | the connection articles and the running |
+| $T_{15}$ | $\operatorname{diag}(-3,1,1,1)/\sqrt{24}$ | $\tfrac12$ | the connection articles and the running |
 
-These three are one direction. The conversion between the second and the third is a single number, $B-L=\sqrt{\tfrac83}\,T^{15}$, and the first is the third multiplied by $\sqrt{24}$. So the norm is a value a normalisation assigns, and the corpus prints the choice instead of hiding it.
+These three are one direction. The conversion between the second and the third is a single number, $B-L=\sqrt{\tfrac83}\,T_{15}$, and the first is the third multiplied by $\sqrt{24}$. So the norm is a value a normalisation assigns, and the corpus prints the choice instead of hiding it.
 
 And the direction is not one of the fifteen. Every one of the fifteen printed arrays has $\operatorname{tr}(X^{\dagger}X)=2$; the entry $-3$ survives only in the sum $D=M_{x}+M_{y}+M_{z}$, which combines three generators and is not itself a generator of the list. Its norm is the norm of a sum, in one basis, of one direction, in one normalisation.
 
@@ -322,7 +322,7 @@ Three numerals are refused as structures. The trace norm is one direction printe
 | $A_{jk}$, $iS_{jk}$ | the real and imaginary planes; nine of the fifteen preserve the declared line with the diagonals |
 | $M_{j}=E_{jj}-E_{tt}$ | a spatial diagonal, of norm $2$; three of them, one orbit |
 | $D=M_{x}+M_{y}+M_{z}$ | the corner, $\operatorname{diag}(-3,1,1,1)$; a sum, not a generator |
-| $iD$, $B-L$, $T^{15}$ | one direction in three normalisations; not a constant |
+| $iD$, $B-L$, $T_{15}$ | one direction in three normalisations; not a constant |
 | $\Xi$ | the Hermitian scalar matrix; $\Xi=0$ in this phase |
 | $\theta_{4}$ | the coefficient of $\operatorname{tr}F\wedge F$; no row; period $2\pi$ |
 | $\bar\theta_{4}$ | $\theta_{4}+\arg\det m$, the invariant; zero here because $m=0$ |

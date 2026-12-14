@@ -55,7 +55,7 @@ $$
 
 ## The Entanglement Channel, Counted
 
-**A channel is a direction the fermions couple to, and the case has fifteen.** Writing the interaction as $\sum_{a}\bar\xi\,T^{a}\xi\,\Xi_{a}$ with $T^{a}$ the generators, each $a$ is a channel between the fermionic sector and one scalar direction. The case's sum runs over fifteen $a$'s; the parent's runs over fifteen plus the identity.
+**A channel is a direction the fermions couple to, and the case has fifteen.** Writing the interaction as $\sum_{a}\bar\xi\,T_{a}\xi\,\Xi_{a}$ with $T_{a}$ the generators, each $a$ is a channel between the fermionic sector and one scalar direction. The case's sum runs over fifteen $a$'s; the parent's runs over fifteen plus the identity.
 
 **What the sixteenth channel would be.** The identity direction's coupling, $\bar\xi\xi\,\operatorname{tr}\Xi$. In the case it is absent, so the sixteenth channel has zero capacity — not a small capacity, zero. A reader who computes an entanglement entropy by summing sixteen channels and weighting each by a coupling will find the sixteenth term's weight is zero and the sum is the fifteen-term sum.
 

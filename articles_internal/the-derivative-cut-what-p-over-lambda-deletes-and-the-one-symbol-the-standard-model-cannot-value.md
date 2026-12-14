@@ -75,7 +75,7 @@ The cut is usually stated as the first alone. The other two are consequences, an
 philosophical weight.
 
 1. **Deletion.** Every operator of dimension five and above is removed. The Weinberg neutrino-mass term, the
-   four-fermion contact terms, the dipole moments, the $H^\dagger H\,F_{\mu\nu}F^{\mu\nu}$ operators and the whole
+   four-fermion contact terms, the dipole moments, the $H^\dagger H\,F_{\mu\nu}F_{\mu\nu}$ operators and the whole
    SMEFT tower go.
 2. **Production.** The condition $d\le4$ is the truncation restated. The eight lines are not "the theory" with a
    tower attached; they are the tower's leading order, kept and named.
@@ -187,8 +187,8 @@ operators, and four more that violate baryon number. With three generations the 
 |---|---|---|
 | four-fermion, charged | $(\bar q\mathbf{g}_{\mu} q)(\bar q\mathbf{g}_{\mu} q)$ | contact interactions, proton decay (with leptons) |
 | four-fermion, neutral | $(\bar\ell\gamma\ell)(\bar\ell\gamma\ell)$ | compositeness bounds |
-| dipoles | $\bar qS_{\mu\nu}q\,G^{\mu\nu}$, $\bar\ell S_{\mu\nu}\ell\,B^{\mu\nu}$ | anomalous moments, electric dipole moments |
-| Higgs–gauge | $H^\dagger H\,B_{\mu\nu}B^{\mu\nu}$ | shifts $h\to\gamma\gamma$, $h\to ZZ$ |
+| dipoles | $\bar qS_{\mu\nu}q\,G_{\mu\nu}$, $\bar\ell S_{\mu\nu}\ell\,B_{\mu\nu}$ | anomalous moments, electric dipole moments |
+| Higgs–gauge | $H^\dagger H\,B_{\mu\nu}B_{\mu\nu}$ | shifts $h\to\gamma\gamma$, $h\to ZZ$ |
 | Higgs–fermion | $H^\dagger H\,\bar L H e_R$ | shifts Yukawa couplings |
 | pure Higgs | $\left(H^\dagger H\right)^{3}$ | shifts the trilinear and quartic |
 
@@ -490,7 +490,7 @@ quadratic: a factor ten in precision is a factor three in $\Lambda$.
 
 ### 8.11 The neutron electric dipole moment, $d=6$
 
-The chromo-electric dipole operator $\bar qS_{\mu\nu}q\,G^{\mu\nu}$ contributes to $d_n$ at the scale
+The chromo-electric dipole operator $\bar qS_{\mu\nu}q\,G_{\mu\nu}$ contributes to $d_n$ at the scale
 $e m_q/\Lambda^{2}$ times a QCD matrix element. The bound $d_n<4.44\times10^{6}\,e$ puts $\Lambda$ in
 the few-TeV range for a coefficient of order one.
 

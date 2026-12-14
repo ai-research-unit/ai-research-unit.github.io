@@ -7,10 +7,10 @@
 
 ## The Load-Bearing Ideas
 
-1. **Gauge kinetic:** $-\tfrac14W^a_{\mu\nu}W^{a\mu\nu}-\tfrac14B_{\mu\nu}B^{\mu\nu}$ for the four connections $W^1,W^2,W^3,B$.
+1. **Gauge kinetic:** $-\tfrac14W_{a,\mu\nu}W_{a,\mu\nu}-\tfrac14B_{\mu\nu}B_{\mu\nu}$ for the four connections $W_{1},W_{2},W_{3},B$.
 2. **Fermion kinetic:** $\sum_q3\,\bar q \mathbf D q+\sum_\ell\bar\ell \mathbf D\ell$; colour is a multiplicity three, not a gauge generator.
-3. **Scalar:** $(D_\mu H)^\dagger(D^\mu H)+\mu^2H^\dagger H-\lambda(H^\dagger H)^2$ for one doublet with $Y=1/2$.
-4. **Yukawa:** three $3\times3$ matrices with $H$ and $\tilde H=i\tau^2H^*$, giving nine masses and four CKM parameters.
+3. **Scalar:** $(D_\mu H)^\dagger(D_{\mu} H)+\mu^2H^\dagger H-\lambda(H^\dagger H)^2$ for one doublet with $Y=1/2$.
+4. **Yukawa:** three $3\times3$ matrices with $H$ and $\tilde H=i\tau_{2}H^*$, giving nine masses and four CKM parameters.
 5. **Broken phase:** $v^2=\mu^2/\lambda$, $M_W=gv/2$, $M_Z=M_W/\cos\theta_W$, $M_A=0$, $m_h^2=2\lambda v^2$, $m_f=y_fv/\sqrt2$; no colour or strong $\theta$ term anywhere.
 
 ## Preserved Numbers and Qualifications
@@ -22,7 +22,7 @@ The following relations are the exact ones preserved from the full article; they
 
 | relation | content |
 |---|---|
-| gauge content | four connections $W^1,W^2,W^3,B$; twelve species; one doublet |
+| gauge content | four connections $W_{1},W_{2},W_{3},B$; twelve species; one doublet |
 | colour | multiplicity $3$ on quark sums only; no colour connection |
 | parameter count | $17=4+9+4$ in the broken basis |
 | The quark sums carry an explicit factor three and no colour generator. The field strengths and covariant derivative are | preserved relation |

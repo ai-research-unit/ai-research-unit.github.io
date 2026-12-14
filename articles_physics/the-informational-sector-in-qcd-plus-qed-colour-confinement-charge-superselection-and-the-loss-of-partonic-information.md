@@ -13,9 +13,9 @@
 
 ## The Physical Hilbert Space and Superselection
 
-**Electric charge.** The electric current is conserved, $\partial_\mu J_{\mathrm{em}}^\mu=0$, and the total charge operator
+**Electric charge.** The electric current is conserved, $\partial_\mu J_{\mathrm{em},\mu}=0$, and the total charge operator
 $$
-Q_{\mathrm{em}}=\int\mathrm d^3x\,J^0_{\mathrm{em}}(x)
+Q_{\mathrm{em}}=\int\mathrm d^3x\,J_{\mathrm{em},0}(x)
 $$
 commutes with the Hamiltonian. The physical Hilbert space decomposes as a direct sum over charge eigenvalues:
 $$
@@ -29,7 +29,7 @@ where the quark fractional charges combine with colour multiplicity so that ever
 $$
 \mathcal H_{\mathrm{phys}}\subset\mathcal H_{\mathrm{colour\ singlet}},
 \qquad
-Q_{\mathrm{colour}}^a|\psi\rangle=0.
+Q_{\mathrm{colour},a}|\psi\rangle=0.
 $$
 There is no observable coloured charge; a single quark cannot be prepared as an asymptotic state. This is stronger than ordinary superselection: it is a gauge restriction, not merely a lack of coherence. The colour charge operator generates gauge transformations and annihilates physical states (Gauss law); coloured states are not in the physical spectrum.
 
@@ -59,7 +59,7 @@ The entropy of $\rho_{\mathrm{had}}$ is larger than that of the pure partonic st
 
 | Quantity | Conserved? | Carrier after hadronization | Superselection? |
 |---|---|---|---|
-| Electric charge | yes ($\partial_\mu J_{\mathrm{em}}^\mu=0$) | hadrons, charged leptons, antiparticles | yes |
+| Electric charge | yes ($\partial_\mu J_{\mathrm{em},\mu}=0$) | hadrons, charged leptons, antiparticles | yes |
 | Quark number / baryon number | yes (perturbatively exact) | baryons, mesons (net) | yes |
 | Lepton number | yes | charged leptons | yes |
 | Colour charge | only singlets physical | none (confined) | gauge restriction |

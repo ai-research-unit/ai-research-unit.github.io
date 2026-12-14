@@ -9,13 +9,13 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 
 **What this article is.** The opening article of *Biquaternion Universe Electroweak Model*. It states what the category is, what it deletes from the Standard Model, and where its boundary lies.
 
-**The claim.** This category is a particular case of the Standard Model. It keeps the four electroweak gauge fields $W^1,W^2,W^3,B$, the twelve fermion species with colour represented as a threefold multiplicity, the one scalar doublet $H$, and the Yukawa block. It deletes the eight gluon fields, every quark–gluon vertex, and the strong topological term. The resulting density has four gauge connections, one doublet and twelve species, and carries seventeen parameters. The parent category keeps its complete Lagrangian unchanged; the projection is taken here, not imposed there.
+**The claim.** This category is a particular case of the Standard Model. It keeps the four electroweak gauge fields $W_{1},W_{2},W_{3},B$, the twelve fermion species with colour represented as a threefold multiplicity, the one scalar doublet $H$, and the Yukawa block. It deletes the eight gluon fields, every quark–gluon vertex, and the strong topological term. The resulting density has four gauge connections, one doublet and twelve species, and carries seventeen parameters. The parent category keeps its complete Lagrangian unchanged; the projection is taken here, not imposed there.
 
 **The answer.**
 
 $$
 \boxed{\;
-\mathcal L_{\mathrm{EW}}=\mathcal L_{\mathrm{SM}}\Big|_{A^{a}_{\mu}=0,\ g_s=0,\ \theta_{\mathrm{top}}=0},
+\mathcal L_{\mathrm{EW}}=\mathcal L_{\mathrm{SM}}\Big|_{A_{a,\mu}=0,\ g_s=0,\ \theta_{\mathrm{top}}=0},
 \qquad
 \text{four gauge fields, twelve species, one doublet, seventeen parameters.}
 \;}
@@ -31,7 +31,7 @@ The Standard Model has a gauge group $\mathrm{SU}(3)_c\times\mathrm{SU}(2)_L\tim
 |---|---|---|
 | gauge group | $\mathrm{SU}(3)_c\times\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$ | $\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$ |
 | gauge connections | $8+3+1$ | $3+1$ |
-| colour treatment | gauged octet with $T^a$ and $f^{abc}$ | multiplicity three on every quark row; no generator |
+| colour treatment | gauged octet with $T_{a}$ and $f_{abc}$ | multiplicity three on every quark row; no generator |
 | fermion species | twelve | twelve |
 | scalar | one doublet | one doublet |
 | parameters | nineteen | seventeen |
@@ -39,7 +39,7 @@ The Standard Model has a gauge group $\mathrm{SU}(3)_c\times\mathrm{SU}(2)_L\tim
 
 The boundary is therefore exact and local in the Lagrangian: delete the colour connection from the covariant derivative, set the colour coupling to zero, and delete the strong topological term. Nothing in the electroweak kinetic, scalar-potential, Yukawa or gauge-kinetic blocks changes. The deletion is not a claim that strong interactions do not exist in nature; it is the definition of this particular case.
 
-The retained fields have the quantum numbers of [the Standard Model content article](the-standard-model-content-quantum-numbers-and-the-nineteen-parameters.html). The four gauge fields are $W^a_\mu$ for $a=1,2,3$ and $B_\mu$. The scalar is $H=(H^+,H^0)^T$ with hypercharge $Y=1/2$. The twelve species are six quark flavours and six lepton flavours; three generations supply the observed replication. Quarks appear with colour multiplicity three, while leptons have multiplicity one.
+The retained fields have the quantum numbers of [the Standard Model content article](the-standard-model-content-quantum-numbers-and-the-nineteen-parameters.html). The four gauge fields are $W_{a,\mu}$ for $a=1,2,3$ and $B_\mu$. The scalar is $H=(H^+,H^0)^T$ with hypercharge $Y=1/2$. The twelve species are six quark flavours and six lepton flavours; three generations supply the observed replication. Quarks appear with colour multiplicity three, while leptons have multiplicity one.
 
 ## The Colour Multiplicity
 
@@ -50,7 +50,7 @@ $$
 =\sum_{q}3\,\bar q\,\mathbf D q
 +\sum_{\ell}\bar\ell\,\mathbf D\ell ,
 \qquad
-D_\mu=\partial_\mu-ig\sum_{a=1}^3\frac{\tau^a}{2}W^a_\mu-ig_{\mathrm Y}Y B_\mu .
+D_\mu=\partial_\mu-ig\sum_{a=1}^3\frac{\tau_{a}}{2}W_{a,\mu}-ig_{\mathrm Y}Y B_\mu .
 $$
 
 The factor three is also kept in the anomaly sums, which is why the hypercharge assignment works: the quark doublet contributes with weight three in the $\mathrm{SU}(2)_L^2\mathrm{U}(1)_Y$ condition. Deleting the quarks themselves does not leave a consistent gauge theory; that branch is worked out in [the lepton-only article](the-lepton-only-electroweak-model-is-anomalous-why-quarks-cannot-be-deleted.html).
@@ -72,13 +72,13 @@ The central relation of the article is
 
 $$
 \boxed{\;
-\mathcal L_{\mathrm{EW}}=\mathcal L_{\mathrm{SM}}\Big|_{A^{a}_{\mu}=0,\ g_s=0,\ \theta_{\mathrm{top}}=0},
+\mathcal L_{\mathrm{EW}}=\mathcal L_{\mathrm{SM}}\Big|_{A_{a,\mu}=0,\ g_s=0,\ \theta_{\mathrm{top}}=0},
 \qquad
 \text{four gauge fields, twelve species, one doublet, seventeen parameters.}
 \;}
 $$
 
-The conventions are those fixed at the head of the category: the gauge group is $\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$ with four connections $W^1,W^2,W^3,B$; the fermion list is twelve species with colour entering only as multiplicity three on every quark line; the scalar is one complex doublet $H$ with $Y_H=1/2$; and the truncation is dimension four. No colour connection is present, so no colour generator can be contracted and no colour vertex exists. Every equation below is dimensionless in the Original Planck Units, and every quark sum carries the explicit factor three.
+The conventions are those fixed at the head of the category: the gauge group is $\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$ with four connections $W_{1},W_{2},W_{3},B$; the fermion list is twelve species with colour entering only as multiplicity three on every quark line; the scalar is one complex doublet $H$ with $Y_H=1/2$; and the truncation is dimension four. No colour connection is present, so no colour generator can be contracted and no colour vertex exists. Every equation below is dimensionless in the Original Planck Units, and every quark sum carries the explicit factor three.
 
 **Step 1.** **What this article is.** The opening article of *Biquaternion Universe Electroweak Model*. It states what the category is, what it deletes from the Standard Model, and where its boundary lies.
 
@@ -95,7 +95,7 @@ The ledger records what the article counts and how each item enters the action.
 
 | item | entry in the Electroweak Model | colour role | status |
 |---|---|---|---|
-| gauge connections | $W^1,W^2,W^3,B$ (four real vectors) | none | kept |
+| gauge connections | $W_{1},W_{2},W_{3},B$ (four real vectors) | none | kept |
 | fermion species | six quark flavours and six lepton flavours | multiplicity $3$ on quarks only | kept |
 | scalar doublet | $H=(H^+,H^0)^T$, $Y=1/2$ | none | kept |
 | parameters | $g,g_{\mathrm Y},v,m_h$, nine fermion masses, four CKM parameters | none | $17$ total |
@@ -105,7 +105,7 @@ Applied to this article, the ledger gives: The Electroweak Projection, the Colou
 
 The count of parameters is stable under the choice of basis. One may use $(g,g_{\mathrm Y},v,m_h)$ or the equivalent broken-phase set $(e,M_W,M_Z,m_h)$ together with the tree-level relations $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$, $M_W=gv/2$ and $M_Z=M_W/\cos\theta_W$. The nine fermion masses and the four CKM parameters are common to both bases. A reader who changes basis must not add a parameter: the bases are invertible at tree level.
 
-The signs in the ledger follow from the covariant derivative $D_\mu=\partial_\mu-ig\tau^aW^a_\mu/2-ig_{\mathrm Y}YB_\mu$. The $\mathrm{SU}(2)_L$ generator is $T^a=\tau^a/2$ and the charge is $Q=T_3+Y$. In the broken basis the photon couples to $eQ$, the $Z$ to $g(T_3-\sin^2\theta_WQ)/\cos\theta_W$, and the $W^\pm$ to $g/\sqrt2$ acting on left-handed doublets. The quark current carries the extra factor three in the sum over degenerate colour copies; it carries no colour matrix.
+The signs in the ledger follow from the covariant derivative $D_\mu=\partial_\mu-ig\tau_{a}W_{a,\mu}/2-ig_{\mathrm Y}YB_\mu$. The $\mathrm{SU}(2)_L$ generator is $T_{a}=\tau_{a}/2$ and the charge is $Q=T_3+Y$. In the broken basis the photon couples to $eQ$, the $Z$ to $g(T_3-\sin^2\theta_WQ)/\cos\theta_W$, and the $W^\pm$ to $g/\sqrt2$ acting on left-handed doublets. The quark current carries the extra factor three in the sum over degenerate colour copies; it carries no colour matrix.
 
 ## Limits and Special Cases
 The article's statement is stable under the standard limiting operations of the category, and each limit removes a definite piece.
@@ -139,7 +139,7 @@ The article does not derive the numerical values of the couplings or masses; it 
 ## Summary of Notation
 | symbol | meaning in this article |
 |---|---|
-| $W^a_\mu$ | $\mathrm{SU}(2)_L$ connection, $a=1,2,3$ |
+| $W_{a,\mu}$ | $\mathrm{SU}(2)_L$ connection, $a=1,2,3$ |
 | $B_\mu$ | $\mathrm{U}(1)_Y$ connection |
 | $g$, $g_{\mathrm Y}$ | $\mathrm{SU}(2)_L$ and $\mathrm{U}(1)_Y$ couplings |
 | $\theta_W$ | weak mixing angle, $\tan\theta_W=g_{\mathrm Y}/g$ |
@@ -161,7 +161,7 @@ The parent Standard Model Lagrangian remains intact. This category deletes the g
 
 ## Checks
 
-1. Four gauge fields: $W^1,W^2,W^3,B$; equivalently three massive vectors and one massless photon after breaking.
+1. Four gauge fields: $W_{1},W_{2},W_{3},B$; equivalently three massive vectors and one massless photon after breaking.
 2. Twelve fermion species: six quark flavours (colour multiplicity three) and six lepton flavours (multiplicity one).
 3. One complex scalar doublet, four real components, three eaten by the massive vectors.
 4. No colour connection, no colour generator, no colour vertex, no strong topological term.

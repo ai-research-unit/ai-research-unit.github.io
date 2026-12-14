@@ -13,7 +13,7 @@ $$
 \boxed{\;\vec v=\frac{\partial S}{m},\qquad \nabla\times\vec v=0,\qquad \oint_{\mathcal C}\vec v\!\cdot\!d\vec l=\frac{2\pi n}{m},\qquad c_{s}^{2}=V''(A)=\bigl(\mu_{\Xi}+4\mu_{s}\bigr)+6\Lambda_{4}A^{2}.\;}
 $$
 
-Three statements, and the first two are the corner's gift. The velocity is a gradient, so the phase's flow is **irrotational** and its circulation is quantised. The third — the material derivative — is the trap this article springs: $d/ds=\partial_{\imath}S\,\partial^{\imath}$ does exist in the corner, and the velocity it differentiates along is the *phase's* and not the frame's.
+Three statements, and the first two are the corner's gift. The velocity is a gradient, so the phase's flow is **irrotational** and its circulation is quantised. The third — the material derivative — is the trap this article springs: $d/ds=\partial_{\imath}S\,\partial_{\imath}$ does exist in the corner, and the velocity it differentiates along is the *phase's* and not the frame's.
 
 The trade, stated before it is used, and it is a substitution of one object for another. The parent's chart is exact and has no rays because its velocity is the frame's $\Omega$; the corner has rays because its velocity is a gradient on the base. But a gradient on the base is a scalar's phase gradient and not the frame's derivative, so what the corner supplies is a worldline for the condensate's phase — which is the free theory's — and not for the fifteen. That is why the corner's new half is empty in the fluid's own variables, and why the display it produces is a guidance equation wearing an Euler equation's name.
 
@@ -80,9 +80,9 @@ Quantised circulation does not quantise the vorticity. The $2\pi n$ is a propert
 The derivative the parent could not write.
 
 $$
-\frac{d}{ds}\equiv\partial_{\imath}S\,\partial^{\imath},
+\frac{d}{ds}\equiv\partial_{\imath}S\,\partial_{\imath},
 \qquad
-\frac{d\vec v}{ds}=\bigl(\partial_{\imath}S\,\partial^{\imath}\bigr)\partial_{\jmath}S=\tfrac12\partial_{\jmath}\bigl((\partial S)^{2}\bigr),
+\frac{d\vec v}{ds}=\bigl(\partial_{\imath}S\,\partial_{\imath}\bigr)\partial_{\jmath}S=\tfrac12\partial_{\jmath}\bigl((\partial S)^{2}\bigr),
 $$
 
 so the acceleration is the gradient of the eikonal function's square, which is the gradient of the effective mass. The corner's Euler equation is therefore
@@ -179,7 +179,7 @@ The quartic's sound speed is $\mu_{\Xi}+4\mu_{s}+6\Lambda_{4}c^{2}$ on the trace
 | symbol | meaning |
 |---|---|
 | $\vec v=\partial S/m$ | the corner's velocity, a gradient on the base |
-| $d/ds=\partial_{\imath}S\,\partial^{\imath}$ | the material derivative the exact chart does not have |
+| $d/ds=\partial_{\imath}S\,\partial_{\imath}$ | the material derivative the exact chart does not have |
 | $2\pi n/m$ | the quantised circulation of the condensate's potential flow |
 | $c_{s}^{2}$ | the sound speed: half the label Hessian's eigenvalue, and $V''$ in the canonical amplitude |
 | $\rho=A^{2}$ | the corner's density, the amplitude squared |

@@ -7,7 +7,7 @@
 
 ## The Load-Bearing Ideas
 
-1. **Gauge fixing and ghosts.** $\mathcal L_{\mathrm{gf+gh}}=-\tfrac{1}{2\xi_W}(\partial W^a)^2-\tfrac{1}{2\xi_B}(\partial B)^2+\bar c(-\partial D)c+\bar c^B(-\partial^2)c^B$; three $\mathrm{SU}(2)_L$ ghosts and one decoupled abelian ghost.
+1. **Gauge fixing and ghosts.** $\mathcal L_{\mathrm{gf+gh}}=-\tfrac{1}{2\xi_W}(\partial W_{a})^2-\tfrac{1}{2\xi_B}(\partial B)^2+\bar c(-\partial D)c+\bar c_{B}(-\partial^2)c_{B}$; three $\mathrm{SU}(2)_L$ ghosts and one decoupled abelian ghost.
 2. **Slavnov–Taylor.** $\mathcal S(\Gamma)=0$ constrains counterterms to gauge-invariant dimension-four operators; physical amplitudes are $\zeta$-independent.
 3. **Counterterms.** Gauge kinetic ($g,g_{\mathrm Y}$ or $e,\theta_W$) and scalar potential ($v,m_h$): four physical combinations.
 4. **Anomaly.** The anomaly sums are empty because there are no chiral spin-half fields; no anomaly constraint is needed.

@@ -652,12 +652,12 @@ The square, and not the amplitude, is what appears. Nothing was inserted: §2.5 
 In the mechanical letters $\vec p=\gamma m\vec v$ and $E=\gamma m$, so
 
 $$
-j^{0}=\rho E=\rho\,\gamma m,\qquad
+j_{0}=\rho E=\rho\,\gamma m,\qquad
 \vec j=\rho\,\vec p=\rho\,\gamma m\vec v,\qquad
 j_{{\imath}}=\rho\,m\,u_{{\imath}},\qquad u_{{\imath}}=\gamma\left(1,-\vec v\right),
 $$
 
-and the conservation law is $\frac{\partial}{\partial t}\left(\rho\gamma\right)+\nabla\cdot\left(\rho\gamma\vec v\right)=0$. The $\gamma$ is not decoration: it is what makes the current a four-vector. The integrated $j^{0}$ over a Cauchy surface is conserved, and it is the number of excitations in the region.
+and the conservation law is $\frac{\partial}{\partial t}\left(\rho\gamma\right)+\nabla\cdot\left(\rho\gamma\vec v\right)=0$. The $\gamma$ is not decoration: it is what makes the current a four-vector. The integrated $j_{0}$ over a Cauchy surface is conserved, and it is the number of excitations in the region.
 
 ### 5.3 The Amplitude in a Steady Beam
 

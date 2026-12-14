@@ -44,7 +44,7 @@ So the ancestor is the vacuum and not a term — that is the precise content of 
 
 ### 4. The three Goldstones
 
-In a general gauge, expanding around a general direction as $H=(G_+/\sqrt2,\,(v+h+iG^0)/\sqrt2)$, the scalar kinetic term contains the three Goldstone fields and the mixing terms $M_W\partial_\mu G_+W^{-\mu}$ and $M_Z\partial_\mu G^0Z_\mu$ — those mixing terms are what the longitudinal polarisation is made of. In unitary gauge the choice $G_\pm=G^0=0$ removes them and the mixing terms with them: the three fields leave the content and their degrees of freedom appear as the third polarisation of $W_+$, $W_-$ and $Z$, and nothing else in the Lagrangian changes, because the gauge transformation that sets them to zero acts on the whole expression at once.
+In a general gauge, expanding around a general direction as $H=(G_+/\sqrt2,\,(v+h+iG^0)/\sqrt2)$, the scalar kinetic term contains the three Goldstone fields and the mixing terms $M_W\partial_\mu G_+W_{-,\mu}$ and $M_Z\partial_\mu G^0Z_\mu$ — those mixing terms are what the longitudinal polarisation is made of. In unitary gauge the choice $G_\pm=G^0=0$ removes them and the mixing terms with them: the three fields leave the content and their degrees of freedom appear as the third polarisation of $W_+$, $W_-$ and $Z$, and nothing else in the Lagrangian changes, because the gauge transformation that sets them to zero acts on the whole expression at once.
 
 No piece is built from them: the Goldstones carry no colour and no charge, so a piece built from $G_+$ alone would violate $\mathrm{U}(1)_{\mathrm{em}}$ — the only places they appear are the mixing terms and the quartic scalar couplings, and both are removed or absorbed by the same gauge choice. The general gauge is not a different list: in an $R_\xi$ gauge the Goldstones stay, the mixing terms stay, and gauge-fixing and ghost terms appear, while the physical content is unchanged, since the Goldstones and the third polarisations are two descriptions of one degree of freedom.
 
@@ -60,7 +60,7 @@ $$
 M_W=\tfrac12gv,\qquad M_Z=\tfrac12\sqrt{g^2+g_{\mathrm Y}^2}\,v=\frac{M_W}{\cos\theta_W},\qquad m_f=\frac{y_fv}{\sqrt2},\qquad m_h=\sqrt{2\varpi_{\mathrm{cpl}}}\,v.
 $$
 
-The couplings that are not masses come from the same expansion, $\mathcal{L}\supset-\frac{2M_W^2}{v}h\,W_{+,\mu}W^{-\mu}-\frac{M_Z^2}{v}h\,Z_\mu Z_\mu$, so the coefficient of $hW_+W_-$ is twice $M_W^2/v$ and that of $hZZ$ is $M_Z^2/v$ — the factor of two is stated and not cancelled, coming from the charged pair being two real fields against the $Z$'s one; with the conventional $\tfrac12$ in front of the $ZZ$ term the same physics reads $g_{hZZ}=2M_Z^2/v$, and in that notation $g_{hWW}/g_{hZZ}=\cos^2\theta_W$.
+The couplings that are not masses come from the same expansion, $\mathcal{L}\supset-\frac{2M_W^2}{v}h\,W_{+,\mu}W_{-,\mu}-\frac{M_Z^2}{v}h\,Z_\mu Z_\mu$, so the coefficient of $hW_+W_-$ is twice $M_W^2/v$ and that of $hZZ$ is $M_Z^2/v$ — the factor of two is stated and not cancelled, coming from the charged pair being two real fields against the $Z$'s one; with the conventional $\tfrac12$ in front of the $ZZ$ term the same physics reads $g_{hZZ}=2M_Z^2/v$, and in that notation $g_{hWW}/g_{hZZ}=\cos^2\theta_W$.
 
 The mixing matrix has no relation of this kind: it is what is left of the two Yukawa matrices after the two diagonalisations and is not a function of the masses — which is why the flavour sector contributes four parameters in both descriptions and why the map there is many-to-one rather than one-to-one.
 

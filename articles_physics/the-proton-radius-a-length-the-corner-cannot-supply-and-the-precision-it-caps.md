@@ -188,8 +188,8 @@ that requires terms the corner does not have, and the proton radius's extraction
 the same apparatus, and separating them requires either a second transition or a second atom. The corner supplies the
 first part and not the second, and the separation is the article's subject.
 
-**The two atoms' ratio.** The muonic Bohr radius is $a_0^{\mu}=a_0(m_e/m_\mu)=6.319\times10^{21}$, so the muon sits
-inside the proton's charge distribution a fraction $r_p/a_0^{\mu}=3.3$ of the time against $1.6\times10^{-5}$ for the
+**The two atoms' ratio.** The muonic Bohr radius is $a_{0,\mu}=a_0(m_e/m_\mu)=6.319\times10^{21}$, so the muon sits
+inside the proton's charge distribution a fraction $r_p/a_{0,\mu}=3.3$ of the time against $1.6\times10^{-5}$ for the
 electron. The cube of that ratio is the enhancement the muonic measurement enjoys.
 
 **The corner's honest statement.** The corner's level energies are exact to $(2\pi Z\alpha_u)^{2}$ and its finite-size term

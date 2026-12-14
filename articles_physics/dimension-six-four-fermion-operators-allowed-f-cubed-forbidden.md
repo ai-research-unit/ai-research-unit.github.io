@@ -11,7 +11,7 @@ some terms exist and some do not. The article asks which, and why the purely pho
 
 **The claim.** At dimension 6 the four-fermion operators $(\bar{\tilde{Ξ}}\tilde{Ξ})^{2}$ and
 $(i\bar{\tilde{Ξ}}\,\vec e_{\mu}\,\tilde{Ξ}\,\vec e_{\mathrm{spt}(\mu)})(i\bar{\tilde{Ξ}}\,\vec e_{\mu}\,\tilde{Ξ}\,\vec e_{\mathrm{spt}(\mu)})$ are allowed: they are gauge invariant, Lorentz invariant and
-built from the density's own fields. The purely photonic $F^{3}=F_{\mu\nu}F^{\nu\rho}F_{\rho}{}^{\mu}$ is forbidden
+built from the density's own fields. The purely photonic $F^{3}=F_{\mu\nu}F_{\nu\rho}F_{\rho,\mu}$ is forbidden
 identically: the trace of an antisymmetric matrix's odd power vanishes, and the wedge of three 2-forms is a 6-form,
 zero in four dimensions. The distinction the title draws is that the corner's truncation also drops operators that
 *exist* — the four-fermion pair, which the density could carry and the corner's field content does not need — and a
@@ -21,7 +21,7 @@ truncation is not a symmetry's verdict.
 
 $$
 \boxed{\;
-F^{3}=F_{\mu\nu}F^{\nu\rho}F_{\rho}{}^{\mu}=0\ \ \text{identically in }d=4,
+F^{3}=F_{\mu\nu}F_{\nu\rho}F_{\rho,\mu}=0\ \ \text{identically in }d=4,
 \qquad
 \bigl(\bar{\tilde{Ξ}}\tilde{Ξ}\bigr)^{2}\ \text{and}\ \bigl(i\bar{\tilde{Ξ}}\,\vec e_{\mu}\,\tilde{Ξ}\,\vec e_{\mathrm{spt}(\mu)}\bigr)^{2}\ \text{allowed}
 \;}
@@ -47,7 +47,7 @@ strengths, and the only Lorentz scalars are $F^{3}$, $F^{2}\tilde F$ and their p
 $\pm\lambda$, so the trace of any odd power is zero: $\operatorname{tr}F^{3}=0$. The identity is algebraic and holds
 for every field configuration, not only for solutions.
 
-**The wedge argument.** The same statement in form language: $F=\frac12F_{\mu\nu}\mathrm dx^\mu\wedge\mathrm dx^\nu$
+**The wedge argument.** The same statement in form language: $F=\frac12F_{\mu\nu}\mathrm dx_{\mu}\wedge\mathrm dx_{\nu}$
 is a 2-form, and $F\wedge F\wedge F$ is a 6-form. In four dimensions there is no 6-form, so the wedge vanishes. The
 two arguments are the same identity in two languages, and the article states both because the algebraic one is the
 one the operator list uses.
@@ -189,7 +189,7 @@ are not.
 
 **The $F^{3}$ identity, algebraically.** For an antisymmetric $F_{\mu\nu}$, $\operatorname{tr}F^{3}=0$ because the
 trace of an odd power of an antisymmetric matrix vanishes; the only invariants at dimension 6 built from $F$ alone
-would be $\operatorname{tr}F^{3}$ and $F_{\mu\nu}F^{\nu\rho}\tilde F_{\rho}{}^{\mu}$, and both vanish in four
+would be $\operatorname{tr}F^{3}$ and $F_{\mu\nu}F_{\nu\rho}\tilde F_{\rho,\mu}$, and both vanish in four
 dimensions. The absence is therefore an identity and not a symmetry's accident.
 
 **The four-fermion operators' symmetry status.** Both are invariant under the density's gauge and Lorentz symmetries
@@ -245,7 +245,7 @@ at dimension 6 sets the corner's fourth-order remainder.
 
 | symbol | meaning |
 |---|---|
-| $F^{3}$ | $F_{\mu\nu}F^{\nu\rho}F_{\rho}{}^{\mu}$, identically zero |
+| $F^{3}$ | $F_{\mu\nu}F_{\nu\rho}F_{\rho,\mu}$, identically zero |
 | $\operatorname{tr}F^{3}$ | the odd power's trace |
 | $(\bar{\tilde{Ξ}}\tilde{Ξ})^{2}$ | the scalar four-fermion operator |
 | $(i\bar{\tilde{Ξ}}\,\vec e_{\mu}\,\tilde{Ξ}\,\vec e_{\mathrm{spt}(\mu)})^{2}$ | the vector four-fermion operator |

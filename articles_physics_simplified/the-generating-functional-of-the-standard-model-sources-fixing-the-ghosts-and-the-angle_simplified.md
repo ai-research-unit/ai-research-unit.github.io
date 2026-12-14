@@ -54,13 +54,13 @@ It is also the only entry in the nineteen whose value is fixed by a measurement 
 
 ### 5. The angle's arithmetic
 
-$F\tilde F=\partial_\mu K^\mu$ is a total derivative, so the operator adds no local dynamics and its integral is a surface term. Large gauge invariance forces the integral to be $32\pi^{2}n/g_{s}^{2}$ with $n\in\mathbb Z$, so $\theta$ is literally an angle with period $2\pi$.
+$F\tilde F=\partial_\mu K_{\mu}$ is a total derivative, so the operator adds no local dynamics and its integral is a surface term. Large gauge invariance forces the integral to be $32\pi^{2}n/g_{s}^{2}$ with $n\in\mathbb Z$, so $\theta$ is literally an angle with period $2\pi$.
 
 The axial rotation is anomalous and moves $\theta$ while rotating the mass matrix, so the invariant is $\bar\theta=\theta+\arg\det M_{q}$, and quoting $\theta$ alone quotes half of one number. Above $M_{\mathrm{VR}}$ the same rotation is a symmetry and the primordial angle is removed outright; below, it moves into the mass matrix and back.
 
 Three checks: $\theta$ is periodic, $\theta$ does not run (a dimensionless coefficient of a dimension-four total derivative), and $\theta\to-\theta$ under $CP$ so its observable is an electric dipole moment.
 
-The density is a divergence of a Chern–Simons current, $F\tilde F=\partial_{\mu}K^{\mu}$ with $K^{\mu}=2\epsilon^{\mu\nu\rho\sigma}(A^{a}_{\nu}\partial_{\rho}A^{a}_{\sigma}+\tfrac23g_{s}f^{abc}A^{a}_{\nu}A^{b}_{\rho}A^{c}_{\sigma})$, so the operator adds no local dynamics and its integral is a surface term. That is why the parameter is topological and why the vacuum splits into sectors instead of acquiring a term.
+The density is a divergence of a Chern–Simons current, $F\tilde F=\partial_{\mu}K_{\mu}$ with $K_{\mu}=2\epsilon_{\mu\nu\rho\sigma}(A_{a,\nu}\partial_{\rho}A_{a,\sigma}+\tfrac23g_{s}f_{abc}A_{a,\nu}A_{b,\rho}A_{c,\sigma})$, so the operator adds no local dynamics and its integral is a surface term. That is why the parameter is topological and why the vacuum splits into sectors instead of acquiring a term.
 
 ### 6. The chiral measure and the four conditions
 

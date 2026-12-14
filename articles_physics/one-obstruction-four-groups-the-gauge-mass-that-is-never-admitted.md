@@ -27,7 +27,7 @@ $$
 
 Expand and the cross term survives. The conjugation part gives back $m^2\sum A_{\imath} A_{\imath}$ by cyclicity of the trace; the derivative part gives a positive-definite contribution; and the cross term, linear in $\partial\tilde g^{-1}$, is nonzero whenever $\tilde g$ varies. The failure is not a cancellation gone wrong — it is that the cross term has no partner, because there is no second term in a mass term that could cancel it.
 
-The same statement in the infinitesimal form, which is what this section's filter actually runs. With $\tilde g=e^{\alpha^a\tau_a}$ and $\tau_a$ anti-Hermitian, the infinitesimal variation is $\delta A_{\imath}=[A_{\imath},\alpha]+\partial_{\imath}\alpha$, and the variation of the mass term is
+The same statement in the infinitesimal form, which is what this section's filter actually runs. With $\tilde g=e^{\alpha_{a}\tau_a}$ and $\tau_a$ anti-Hermitian, the infinitesimal variation is $\delta A_{\imath}=[A_{\imath},\alpha]+\partial_{\imath}\alpha$, and the variation of the mass term is
 
 $$
 \delta\Bigl(m^2\sum_{\imath} A_{\imath} A_{\imath}\Bigr)=2m^2\sum_{\imath} A_{\imath}\bigl([A_{\imath},\alpha]+\partial_{\imath}\alpha\bigr),

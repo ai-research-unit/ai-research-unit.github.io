@@ -33,7 +33,7 @@ $$
 
 with $\omega_{\mu}$ the mode's frequency, so a state with one frequency has one chemical potential and no entropy — the $n\to0$ limit of a Bose gas. The corner therefore supplies the $T\to0$, $n\to0$ edge of the closure exactly and supplies nothing at finite occupation.
 
-What it cannot supply is the distribution: the transport equation conserves the amplitude-squared current, and that current is a number current — it counts what flows, not how it is distributed. The entropy current is $\sigma u^{\mu}$ with $\sigma$ a functional of the occupation, and no manipulation of $A$ and $S$ produces it; the two agree only in the degenerate limit, where both reduce to the same single mode. That is why the corner is not a thermodynamics: the closure's first test, determinacy, asks whether the local data fix the state, and here they do not, by one whole function.
+What it cannot supply is the distribution: the transport equation conserves the amplitude-squared current, and that current is a number current — it counts what flows, not how it is distributed. The entropy current is $\sigma u_{\mu}$ with $\sigma$ a functional of the occupation, and no manipulation of $A$ and $S$ produces it; the two agree only in the degenerate limit, where both reduce to the same single mode. That is why the corner is not a thermodynamics: the closure's first test, determinacy, asks whether the local data fix the state, and here they do not, by one whole function.
 
 ### 3. Their solutions
 

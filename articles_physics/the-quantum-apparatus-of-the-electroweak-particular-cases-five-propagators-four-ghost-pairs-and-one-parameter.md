@@ -58,12 +58,12 @@ G_{a}=\partial\!\cdot\!W_{a}-\zeta M_W\xi_{a}\quad(a=1,2),
 \qquad
 G^{Z}=\partial\!\cdot\!Z-\zeta M_Z\xi_{0},
 \qquad
-G^{A}=\partial\!\cdot\!A.
+G_{A}=\partial\!\cdot\!A.
 $$
 
 Four functionals, four parameters if they are weighted independently, one if a common $\zeta$ is used. The first two are the charged pair, the third is the neutral, and the fourth is the photon's ordinary Lorenz condition. The $-\zeta M\xi$ insertion is the one addition the electroweak theory makes to the Yang--Mills functional, and it does two jobs at once: it gives the Goldstone a mass $\zeta M^{2}$ and cancels the derivative mixing between the Goldstone and the vector that ate it.
 
-The ghosts are four pairs, $c_{\pm}$ with multiplicity two, $c^{Z}$ with multiplicity one, and $c^{A}$ with multiplicity one. **Their masses follow the Goldstones**: $\zeta M_W^{2}$ for the charged pair, $\zeta M_Z^{2}$ for the neutral, and $0$ for the photon's ghost. The zero is the statement that $\mathrm{U}(1)_{\mathrm{em}}$ is unbroken, and the determinant of the neutral ghost mass matrix vanishes identically for every $\zeta$.
+The ghosts are four pairs, $c_{\pm}$ with multiplicity two, $c^{Z}$ with multiplicity one, and $c_{A}$ with multiplicity one. **Their masses follow the Goldstones**: $\zeta M_W^{2}$ for the charged pair, $\zeta M_Z^{2}$ for the neutral, and $0$ for the photon's ghost. The zero is the statement that $\mathrm{U}(1)_{\mathrm{em}}$ is unbroken, and the determinant of the neutral ghost mass matrix vanishes identically for every $\zeta$.
 
 The relative minus of a closed ghost loop is the measure's, not the propagator's. The ghost number is $+1$ for $c$ and $-1$ for $\bar c$, and the ghost fields live in the Grassmann envelope $\mathbb{B}\otimes\Lambda$, not in $\mathbb{B}$ itself.
 
@@ -118,7 +118,7 @@ The electroweak apparatus is five propagator types, four ghost pairs and one par
 | $P,L$ | the transverse and longitudinal projectors |
 | $\zeta$ | the $R_\xi$ gauge parameter |
 | $\xi_{a},\xi_{0}$ | the charged and neutral Goldstones |
-| $c_{\pm},c^{Z},c^{A}$ | the four ghost pairs |
+| $c_{\pm},c^{Z},c_{A}$ | the four ghost pairs |
 
 ## Further Reading
 

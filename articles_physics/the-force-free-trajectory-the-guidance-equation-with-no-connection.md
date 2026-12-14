@@ -201,7 +201,7 @@ the point at rest. The check is the trajectory.
 The free trajectory is the zero-charge trajectory, and the contrast with the interacting one is the content of the
 case.
 
-**The Lorentz force.** In the display the trajectory obeys $m\,\mathrm du_\mu/\mathrm d\tau=eF_{\mu\nu}u^\nu$. In
+**The Lorentz force.** In the display the trajectory obeys $m\,\mathrm du_\mu/\mathrm d\tau=eF_{\mu\nu}u_{\nu}$. In
 the free layer the right-hand side is zero, because the charge is zero. The statement is not that the force is small;
 it is that the charge that would produce it is not there.
 

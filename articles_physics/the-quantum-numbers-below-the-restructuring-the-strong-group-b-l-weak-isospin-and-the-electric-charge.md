@@ -57,9 +57,9 @@ One condition, four equivalent statements, one proof.
 | electric, $Q$ | $T_{3L}+Y$ | below $M_W$ only | at every scale below $M_W$ | never below $M_W$ | it annihilates both vevs |
 | the strong charge | $\mathfrak{su}(3)$ | at every scale | at every scale | never | $X e_t=0$ |
 | $B-L$ | the surviving $\mathrm{SU}(4)$ Cartan | as a direction of $\mathrm{SU}(4)$ above $M_{\mathrm{VR}}$ | no | $M_{\mathrm{VR}}$ | the matrix vacuum has $[B-L,\Xi_0]=0$; the stage doublet lies on the lepton line with $B-L=-1$, so $[B-L,\Delta_R]=-\Delta_R\neq0$ |
-| $T_{3R}$ | $\sigma^{3}/2$ | above $M_{\mathrm{VR}}$ | no | $M_{\mathrm{VR}}$ | the right line is a $T_{3R}$ eigenstate, not an eigenstate of the other two |
+| $T_{3R}$ | $\sigma_{3}/2$ | above $M_{\mathrm{VR}}$ | no | $M_{\mathrm{VR}}$ | the right line is a $T_{3R}$ eigenstate, not an eigenstate of the other two |
 | $Y$ | $T_{3R}+\tfrac12(B-L)$ | above $M_W$ | no | $M_W$ | the left line breaks it |
-| $T_{3L}$ | $\tau^{3}/2$ | above $M_W$ | no | $M_W$ | the left line is a $T_{3L}$ eigenstate |
+| $T_{3L}$ | $\tau_{3}/2$ | above $M_W$ | no | $M_W$ | the left line is a $T_{3L}$ eigenstate |
 
 **2.1 The reading.** Above its breaking scale each charge is exact and its boson is massless. Below it, the charge is not a symmetry and the boson is massive. There is no intermediate status.
 
@@ -89,7 +89,7 @@ The charge that is the article's hardest case, because its number never moves wh
 
 4.3 What does annihilate the vacuum is hypercharge. $Y=T_{3R}+\tfrac12(B-L)$ gives $\tfrac12-\tfrac12=0$ on that line, so $Y$ is the unbroken direction and $B-L$ alone is not. Below $M_{\mathrm{VR}}$ the exact symmetry charges are the strong charge, $Y$, and — below $v$ — $Q$. The charge that survives in $B-L$'s place does so by accident: $B$, because the renormalisable Lagrangian contains no operator that violates it once the leptoquarks are gone (§*The Charges That Are Merely Accidental*).
 
-4.4 The eigenvalue is what does not move, and it is a different statement. $B-L$ takes the same values at every scale — $-1$ on the lepton line, $\tfrac13$ on the three spatial lines — because an eigenvalue is a property of an array and not of the vacuum, and no mixing between $W^{3}_{L}$, $W^{3}_{R}$ and $B'$ changes a diagonal entry of $B'$. "The chain never renormalises $B-L$" is true; "$B-L$ is conserved below $M_{\mathrm{VR}}$" is false, and the two are easy to run together because both are sentences about a number that stays put.
+4.4 The eigenvalue is what does not move, and it is a different statement. $B-L$ takes the same values at every scale — $-1$ on the lepton line, $\tfrac13$ on the three spatial lines — because an eigenvalue is a property of an array and not of the vacuum, and no mixing between $W_{L,3}$, $W_{R,3}$ and $B'$ changes a diagonal entry of $B'$. "The chain never renormalises $B-L$" is true; "$B-L$ is conserved below $M_{\mathrm{VR}}$" is false, and the two are easy to run together because both are sentences about a number that stays put.
 
 4.5 The breaking is wanted twice over, and it costs no Goldstone. A Majorana mass for the right-handed neutrino carries $B-L=-2$, so it needs a vacuum that breaks the charge — and the restructuring supplies one. That is the seesaw's licence, and it is the same vev that breaks $\mathrm{SU}(2)_R$ ([The Seesaw Mechanism](the-seesaw-mechanism-and-majorana-mass-in-biquaternionic-form.html)). And because the broken direction was a direction of a *representative* group above $M_{\mathrm{VR}}$, the would-be Goldstone is eaten: it is the longitudinal mode of the $Z_R$, whose mass $\tfrac58g^2v_C^2$ is the neutral sector's ([The Weak Sector Below $M_{\mathrm{VR}}$](the-weak-sector-below-m-c-three-neutrals-of-rank-two-a-charged-pair-and-rho-equals-one.html)).
 

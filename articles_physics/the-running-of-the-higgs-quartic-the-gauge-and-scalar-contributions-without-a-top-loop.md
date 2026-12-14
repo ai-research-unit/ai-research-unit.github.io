@@ -86,7 +86,7 @@ $$
 16\pi^2\frac{dg_{\mathrm Y}}{dt}=+\frac{1}{6}g_{\mathrm Y}^3.
 $$
 
-The $\mathrm{SU}(2)_L$ coefficient $-43/6$ is the sum of the pure Yang–Mills term $-22/3$ and the complex scalar doublet contribution $+1/6$ (for one complex doublet with four real components in the fundamental representation); the Standard Model would add the fermion contribution $+4/3$? With the colour and generation content the net is $-19/6$. The hypercharge coefficient $+1/6$ comes from the scalar hypercharge trace; the fermions would contribute a negative term and change the sign to $+41/6$ in the Standard Model. The bosonic traces are computed with the hypercharge assignments of the doublet $Y=1/2$ and the gauge generators normalized so that $\mathrm{Tr}\,T^aT^b=\frac12\delta^{ab}$; the scalar contribution to the hypercharge beta function is $+\frac{1}{6}$ for one complex doublet.
+The $\mathrm{SU}(2)_L$ coefficient $-43/6$ is the sum of the pure Yang–Mills term $-22/3$ and the complex scalar doublet contribution $+1/6$ (for one complex doublet with four real components in the fundamental representation); the Standard Model would add the fermion contribution $+4/3$? With the colour and generation content the net is $-19/6$. The hypercharge coefficient $+1/6$ comes from the scalar hypercharge trace; the fermions would contribute a negative term and change the sign to $+41/6$ in the Standard Model. The bosonic traces are computed with the hypercharge assignments of the doublet $Y=1/2$ and the gauge generators normalized so that $\mathrm{Tr}\,T_{a}T_{b}=\frac12\delta_{ab}$; the scalar contribution to the hypercharge beta function is $+\frac{1}{6}$ for one complex doublet.
 
 ## Solving the Running Numerically
 

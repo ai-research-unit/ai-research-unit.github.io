@@ -19,14 +19,14 @@ $$
 \text{parameters }=4\;}
 $$
 
-The three curvature terms are the broken-basis count: the charged $W$ pair is one complex curvature term, the $Z$ is one real term and the photon is one real term. In the symmetric basis the same four connections appear as the two invariants $F^aF^a$ and $B^2$; the rotation trades two symmetric invariants for three mass-basis kinetic terms and must not be double-counted.
+The three curvature terms are the broken-basis count: the charged $W$ pair is one complex curvature term, the $Z$ is one real term and the photon is one real term. In the symmetric basis the same four connections appear as the two invariants $F_{a}F_{a}$ and $B^2$; the rotation trades two symmetric invariants for three mass-basis kinetic terms and must not be double-counted.
 
 ## Why Three Curvatures
 
 | Basis | Kinetic terms | Count |
 |---|---|---:|
-| Symmetric | $-\tfrac14F^a_{\mu\nu}F^{a\mu\nu}$, $-\tfrac14B_{\mu\nu}B^{\mu\nu}$ | $2$ invariants for $4$ connections |
-| Broken | $-\tfrac12W^+_{\mu\nu}W^{-\mu\nu}$, $-\tfrac14Z_{\mu\nu}Z^{\mu\nu}$, $-\tfrac14F_{\mu\nu}F^{\mu\nu}$ | $3$ curvature terms for $4$ fields |
+| Symmetric | $-\tfrac14F_{a,\mu\nu}F_{a,\mu\nu}$, $-\tfrac14B_{\mu\nu}B_{\mu\nu}$ | $2$ invariants for $4$ connections |
+| Broken | $-\tfrac12W^+_{\mu\nu}W_{-,\mu\nu}$, $-\tfrac14Z_{\mu\nu}Z_{\mu\nu}$, $-\tfrac14F_{\mu\nu}F_{\mu\nu}$ | $3$ curvature terms for $4$ fields |
 
 $W^+$ and $W^-$ are conjugates and make one complex term; the photon and $Z$ are two real neutral terms. Both descriptions are the same Lagrangian and the same four connections.
 
@@ -61,37 +61,37 @@ The difference is the expansion of the scalar kinetic term and the potential int
 
 ## Deriving Each Row of the Census
 
-The census rule can be derived directly from the symmetric density. The gauge part has two invariants, $-\tfrac14F^a_{\mu\nu}F^{a\mu\nu}$ and $-\tfrac14B_{\mu\nu}B^{\mu\nu}$. After the neutral rotation
+The census rule can be derived directly from the symmetric density. The gauge part has two invariants, $-\tfrac14F_{a,\mu\nu}F_{a,\mu\nu}$ and $-\tfrac14B_{\mu\nu}B_{\mu\nu}$. After the neutral rotation
 
 $$
 \begin{pmatrix}Z_\mu\\ A_\mu\end{pmatrix}
 =
 \begin{pmatrix}\cos\theta_W & -\sin\theta_W\\ \sin\theta_W & \cos\theta_W\end{pmatrix}
-\begin{pmatrix}W^3_\mu\\ B_\mu\end{pmatrix},
+\begin{pmatrix}W_{3,\mu}\\ B_\mu\end{pmatrix},
 \qquad
-W^\pm_\mu=\frac{W^1_\mu\mp iW^2_\mu}{\sqrt2},
+W^\pm_\mu=\frac{W_{1,\mu}\mp iW_{2,\mu}}{\sqrt2},
 $$
 
 the quadratic gauge action becomes
 
 $$
--\frac12 W^+_{\mu\nu}W^{-\mu\nu}
--\frac14 Z_{\mu\nu}Z^{\mu\nu}
--\frac14 F_{\mu\nu}F^{\mu\nu}.
+-\frac12 W^+_{\mu\nu}W_{-,\mu\nu}
+-\frac14 Z_{\mu\nu}Z_{\mu\nu}
+-\frac14 F_{\mu\nu}F_{\mu\nu}.
 $$
 
 The charged pair contributes one complex curvature term because $W^-_{\mu\nu}$ is the complex conjugate of $W^+_{\mu\nu}$; the neutral sector contributes two real terms, one for the massive $Z$ and one for the massless photon. This gives the count three curvature terms for four connections. The rotation is orthogonal, so it does not change the number of physical fields; it only reorganises the two neutral connections into a mass eigenbasis.
 
-The scalar kinetic term in the symmetric basis is $(D_\mu H)^\dagger D^\mu H$. Inserting $H=(0,(v+h)/\sqrt2)^T$ and the neutral rotation gives
+The scalar kinetic term in the symmetric basis is $(D_\mu H)^\dagger D_{\mu} H$. Inserting $H=(0,(v+h)/\sqrt2)^T$ and the neutral rotation gives
 
 $$
-(D_\mu H)^\dagger D^\mu H
+(D_\mu H)^\dagger D_{\mu} H
 =\frac12(\partial_\mu h)^2
-+M_W^2 W^+_\mu W^{-\mu}
-+\frac12M_Z^2 Z_\mu Z^\mu
-+\frac{m_h^2}{2v}h\,W^+_\mu W^{-\mu}
-+\frac{m_h^2}{2v}h^2 W^+_\mu W^{-\mu}
-+\frac{m_h^2}{4v^2}h^2 Z_\mu Z^\mu
++M_W^2 W^+_\mu W_{-,\mu}
++\frac12M_Z^2 Z_\mu Z_{\mu}
++\frac{m_h^2}{2v}h\,W^+_\mu W_{-,\mu}
++\frac{m_h^2}{2v}h^2 W^+_\mu W_{-,\mu}
++\frac{m_h^2}{4v^2}h^2 Z_\mu Z_{\mu}
 +\cdots,
 $$
 
@@ -123,7 +123,7 @@ The eleven pieces in the broken list are:
 
 These account for all terms that are not simply quadratic vector mass terms. Adding the two vector mass rows $M_W^2W^+W^-$ and $\tfrac12M_Z^2Z^2$ gives thirteen rows. The difference between pieces and rows is therefore exactly two, the number of massive vector species. There is no row for the photon mass because it is zero; there is no row for a Goldstone mass because the Goldstones are eaten; there is no row for a fermion mass because there are no spin-half fields.
 
-The vertices are counted separately from the pieces because the curvature terms are not single monomials in the broken basis: expanding $W^+_{\mu\nu}W^{-\mu\nu}$ produces derivative terms plus cubic and quartic interactions among the broken-basis vectors, and expanding $Z_{\mu\nu}Z^{\mu\nu}$ and $F_{\mu\nu}F^{\mu\nu}$ produces the photon and $Z$ self-interactions and mixed $AZW^+W^-$ terms. The six gauge self-structures are:
+The vertices are counted separately from the pieces because the curvature terms are not single monomials in the broken basis: expanding $W^+_{\mu\nu}W_{-,\mu\nu}$ produces derivative terms plus cubic and quartic interactions among the broken-basis vectors, and expanding $Z_{\mu\nu}Z_{\mu\nu}$ and $F_{\mu\nu}F_{\mu\nu}$ produces the photon and $Z$ self-interactions and mixed $AZW^+W^-$ terms. The six gauge self-structures are:
 
 $$
 \gamma W^+W^-,\quad ZW^+W^-,\quad W^+W^-W^+W^-,\quad W^+W^-AA,\quad W^+W^-ZZ,\quad W^+W^-AZ.
@@ -137,7 +137,7 @@ The parameter count is four: $(g,g_{\mathrm Y},v,m_h)$ or equivalently $(e,\thet
 
 The symmetric basis has two gauge kinetic invariants and one scalar kinetic term, while the broken basis has three curvature terms and separates the scalar kinetic term into a radial kinetic term plus mass and interaction terms. The difference is a change of variables in field space and a choice of how to display the quadratic terms. In the symmetric basis the scalar has four real components and the gauge connections are massless; in the broken basis one scalar component is the radial Higgs, three are eaten, and the gauge fields are mass eigenstates. The number of physical degrees of freedom is unchanged: $8$ vector polarisations plus $4$ scalars in the symmetric phase, and $11$ massive/ massless vector polarisations plus $1$ Higgs in the broken phase.
 
-There is a second, more formal reason for the different gauge kinetic counts. In the symmetric basis, the four connections are the components of an $\mathrm{SU}(2)_L$ triplet and a $\mathrm{U}(1)_Y$ singlet, and the two invariant contractions are $F^aF^a$ and $B^2$. In the broken basis, the four connections are the real fields $W^+$, $W^-$, $Z$ and $A$; the complex combination $W^+W^-$ is one term, while $Z^2$ and $A^2$ are two real terms. The count of three is therefore a count of irreducible real representations after the rotation, not a claim that a new gauge invariant has appeared. If one kept the unbroken basis, the count of two invariants would be the natural one; if one uses the mass basis, the count of three curvature terms is the natural one. Both descriptions have the same action.
+There is a second, more formal reason for the different gauge kinetic counts. In the symmetric basis, the four connections are the components of an $\mathrm{SU}(2)_L$ triplet and a $\mathrm{U}(1)_Y$ singlet, and the two invariant contractions are $F_{a}F_{a}$ and $B^2$. In the broken basis, the four connections are the real fields $W^+$, $W^-$, $Z$ and $A$; the complex combination $W^+W^-$ is one term, while $Z^2$ and $A^2$ are two real terms. The count of three is therefore a count of irreducible real representations after the rotation, not a claim that a new gauge invariant has appeared. If one kept the unbroken basis, the count of two invariants would be the natural one; if one uses the mass basis, the count of three curvature terms is the natural one. Both descriptions have the same action.
 
 ## Comparison with the Parent Standard Model Census
 
@@ -156,7 +156,7 @@ The census rule is the Standard Model's [The Census Rule: Dimension Four, Residu
 ## Checks
 
 1. Broken-basis curvature terms: $3$ ($W^\pm$ complex, $Z$, photon).
-2. Symmetric-basis invariants: $2$ ($F^aF^a$, $B^2$) for the same four connections.
+2. Symmetric-basis invariants: $2$ ($F_{a}F_{a}$, $B^2$) for the same four connections.
 3. Pieces: $3+2+4+2=11$.
 4. Rows: $11+2=13$.
 5. Vertices: $11+6=17$.

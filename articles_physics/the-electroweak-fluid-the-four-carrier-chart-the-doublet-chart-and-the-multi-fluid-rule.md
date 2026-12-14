@@ -13,11 +13,11 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 
 $$
 \boxed{\;
-\partial_\mu J^{a\mu}+g\epsilon^{abc}W^b_\mu J^{c\mu}=0,\qquad
-\partial_\mu J_Y^\mu=0,\qquad
-\partial_\mu J_{\mathrm{em}}^\mu=0;
+\partial_\mu J_{a,\mu}+g\epsilon_{abc}W_{b,\mu} J_{c,\mu}=0,\qquad
+\partial_\mu J_{Y,\mu}=0,\qquad
+\partial_\mu J_{\mathrm{em},\mu}=0;
 \qquad
-J^\mu_{f}=n_f\,\bar\psi_f\mathbf{g}_\mu\psi_f,\quad n_f=3\ (\text{quarks}),\ 1\ (\text{leptons}).
+J_{\mu,f}=n_f\,\bar\psi_f\mathbf{g}_\mu\psi_f,\quad n_f=3\ (\text{quarks}),\ 1\ (\text{leptons}).
 \;}
 $$
 
@@ -26,12 +26,12 @@ $$
 The gauge carriers are the four connections. In the broken basis they are the charged $W^\pm$, the neutral $Z$, and the photon $A$. The corresponding currents are
 
 $$
-J^\mu_{\mathrm{em}}=\sum_f n_fQ_f\bar f\mathbf{g}_\mu f,\qquad
-J^\mu_Z=\sum_f n_f\bar f\mathbf{g}_\mu(T_3P_L-Q_f s_W^2)f,\qquad
-J^{\mu+}_W=\frac{1}{\sqrt2}\sum_f n_f\,\bar f'\mathbf{g}_\mu(V P_L)f .
+J_{\mathrm{em},\mu}=\sum_f n_fQ_f\bar f\mathbf{g}_\mu f,\qquad
+J_{\mu,Z}=\sum_f n_f\bar f\mathbf{g}_\mu(T_3P_L-Q_f s_W^2)f,\qquad
+J_{W,+,\mu}=\frac{1}{\sqrt2}\sum_f n_f\,\bar f'\mathbf{g}_\mu(V P_L)f .
 $$
 
-The fluid equations are the covariant conservation laws obtained by taking the divergence of the Yang–Mills equations. In the unbroken basis the $\mathrm{SU}(2)_L$ current obeys $\partial_\mu J^{a\mu}+g\epsilon^{abc}W^b_\mu J^{c\mu}=0$ and the hypercharge current is conserved, $\partial_\mu J_Y^\mu=0$. The two combine to the electromagnetic current conservation of the broken phase. The sources are the fluid densities and velocities; a fluid element moves along the guidance velocity $v^\mu=J^\mu/\rho$ discussed in [the trajectory article](the-force-on-a-trajectory-in-the-electroweak-model-the-charged-and-neutral-currents.html).
+The fluid equations are the covariant conservation laws obtained by taking the divergence of the Yang–Mills equations. In the unbroken basis the $\mathrm{SU}(2)_L$ current obeys $\partial_\mu J_{a,\mu}+g\epsilon_{abc}W_{b,\mu} J_{c,\mu}=0$ and the hypercharge current is conserved, $\partial_\mu J_{Y,\mu}=0$. The two combine to the electromagnetic current conservation of the broken phase. The sources are the fluid densities and velocities; a fluid element moves along the guidance velocity $v_{\mu}=J_{\mu}/\rho$ discussed in [the trajectory article](the-force-on-a-trajectory-in-the-electroweak-model-the-charged-and-neutral-currents.html).
 
 The four carriers are not independent ideal fluids: they share the same matter sources and interact through the non-abelian $W$ self-interactions. In the broken phase the photon fluid couples to $Q$, the $Z$ fluid to $T_3-Q s_W^2$, and the charged carriers to left-handed flavour-changing currents. The equations close with the constitutive relations of the fermion fluids and the scalar condensate.
 
@@ -39,7 +39,7 @@ The four carriers are not independent ideal fluids: they share the same matter s
 
 The scalar doublet $H$ has four real components. Writing $H=\rho\,U(\theta)$ with $\rho\ge0$ the modulus and $U\in\mathrm{SU}(2)$ the angular part, the doublet chart separates the radial fluid (the Higgs modulus) from the three Goldstone directions. At the vacuum $\rho=v/\sqrt2$ and the angular directions are pure gauge; the three Goldstone fluids are eaten by $W^\pm,Z$. In the unbroken phase all four components are dynamical; the scalar kinetic term gives a $4$-component fluid with a global $\mathrm{SU}(2)\times\mathrm{U}(1)$ symmetry, and the potential supplies the pressure with minimum at $|H|^2=v^2/2$.
 
-The doublet couples to the four carriers through $|D_\mu H|^2$; its hypercharge current contributes to $J_Y^\mu$ and its isospin current to $J^{a\mu}$. The energy-momentum tensor of the scalar fluid is added to the fermion and gauge contributions; the total is conserved. No colour charge or colour fluid is associated with the doublet, which is a colour singlet.
+The doublet couples to the four carriers through $|D_\mu H|^2$; its hypercharge current contributes to $J_{Y,\mu}$ and its isospin current to $J_{a,\mu}$. The energy-momentum tensor of the scalar fluid is added to the fermion and gauge contributions; the total is conserved. No colour charge or colour fluid is associated with the doublet, which is a colour singlet.
 
 ## Multi-Fluid Rule
 
@@ -62,19 +62,19 @@ The central relation of the article is
 
 $$
 \boxed{\;
-\partial_\mu J^{a\mu}+g\epsilon^{abc}W^b_\mu J^{c\mu}=0,\qquad
-\partial_\mu J_Y^\mu=0,\qquad
-\partial_\mu J_{\mathrm{em}}^\mu=0;
+\partial_\mu J_{a,\mu}+g\epsilon_{abc}W_{b,\mu} J_{c,\mu}=0,\qquad
+\partial_\mu J_{Y,\mu}=0,\qquad
+\partial_\mu J_{\mathrm{em},\mu}=0;
 \qquad
-J^\mu_{f}=n_f\,\bar\psi_f\mathbf{g}_\mu\psi_f,\quad n_f=3\ (\text{quarks}),\ 1\ (\text{leptons}).
+J_{\mu,f}=n_f\,\bar\psi_f\mathbf{g}_\mu\psi_f,\quad n_f=3\ (\text{quarks}),\ 1\ (\text{leptons}).
 \;}
 $$
 
-The conventions are those fixed at the head of the category: the gauge group is $\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$ with four connections $W^1,W^2,W^3,B$; the fermion list is twelve species with colour entering only as multiplicity three on every quark line; the scalar is one complex doublet $H$ with $Y_H=1/2$; and the truncation is dimension four. No colour connection is present, so no colour generator can be contracted and no colour vertex exists. Every equation below is dimensionless in the Original Planck Units, and every quark sum carries the explicit factor three.
+The conventions are those fixed at the head of the category: the gauge group is $\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$ with four connections $W_{1},W_{2},W_{3},B$; the fermion list is twelve species with colour entering only as multiplicity three on every quark line; the scalar is one complex doublet $H$ with $Y_H=1/2$; and the truncation is dimension four. No colour connection is present, so no colour generator can be contracted and no colour vertex exists. Every equation below is dimensionless in the Original Planck Units, and every quark sum carries the explicit factor three.
 
 **Step 1.** The gauge carriers are the four connections. In the broken basis they are the charged $W^\pm$, the neutral $Z$, and the photon $A$. The corresponding currents are
 
-**Step 2.** The fluid equations are the covariant conservation laws obtained by taking the divergence of the Yang–Mills equations. In the unbroken basis the $\mathrm{SU}(2)_L$ current obeys $\partial_\mu J^{a\mu}+g\epsilon^{abc}W^b_\mu J^{c\mu}=0$ and the hypercharge current is conserved, $\partial_\mu J_Y^\mu=0$.
+**Step 2.** The fluid equations are the covariant conservation laws obtained by taking the divergence of the Yang–Mills equations. In the unbroken basis the $\mathrm{SU}(2)_L$ current obeys $\partial_\mu J_{a,\mu}+g\epsilon_{abc}W_{b,\mu} J_{c,\mu}=0$ and the hypercharge current is conserved, $\partial_\mu J_{Y,\mu}=0$.
 
 **Step 3.** The four carriers are not independent ideal fluids: they share the same matter sources and interact through the non-abelian $W$ self-interactions. In the broken phase the photon fluid couples to $Q$, the $Z$ fluid to $T_3-Q s_W^2$, and the charged carriers to left-handed flavour-changing currents.
 
@@ -87,7 +87,7 @@ The ledger records what the article counts and how each item enters the action.
 
 | item | entry in the Electroweak Model | colour role | status |
 |---|---|---|---|
-| gauge connections | $W^1,W^2,W^3,B$ (four real vectors) | none | kept |
+| gauge connections | $W_{1},W_{2},W_{3},B$ (four real vectors) | none | kept |
 | fermion species | six quark flavours and six lepton flavours | multiplicity $3$ on quarks only | kept |
 | scalar doublet | $H=(H^+,H^0)^T$, $Y=1/2$ | none | kept |
 | parameters | $g,g_{\mathrm Y},v,m_h$, nine fermion masses, four CKM parameters | none | $17$ total |
@@ -97,7 +97,7 @@ Applied to this article, the ledger gives: The Four-Carrier Chart, the Doublet C
 
 The count of parameters is stable under the choice of basis. One may use $(g,g_{\mathrm Y},v,m_h)$ or the equivalent broken-phase set $(e,M_W,M_Z,m_h)$ together with the tree-level relations $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$, $M_W=gv/2$ and $M_Z=M_W/\cos\theta_W$. The nine fermion masses and the four CKM parameters are common to both bases. A reader who changes basis must not add a parameter: the bases are invertible at tree level.
 
-The signs in the ledger follow from the covariant derivative $D_\mu=\partial_\mu-ig\tau^aW^a_\mu/2-ig_{\mathrm Y}YB_\mu$. The $\mathrm{SU}(2)_L$ generator is $T^a=\tau^a/2$ and the charge is $Q=T_3+Y$. In the broken basis the photon couples to $eQ$, the $Z$ to $g(T_3-\sin^2\theta_WQ)/\cos\theta_W$, and the $W^\pm$ to $g/\sqrt2$ acting on left-handed doublets. The quark current carries the extra factor three in the sum over degenerate colour copies; it carries no colour matrix.
+The signs in the ledger follow from the covariant derivative $D_\mu=\partial_\mu-ig\tau_{a}W_{a,\mu}/2-ig_{\mathrm Y}YB_\mu$. The $\mathrm{SU}(2)_L$ generator is $T_{a}=\tau_{a}/2$ and the charge is $Q=T_3+Y$. In the broken basis the photon couples to $eQ$, the $Z$ to $g(T_3-\sin^2\theta_WQ)/\cos\theta_W$, and the $W^\pm$ to $g/\sqrt2$ acting on left-handed doublets. The quark current carries the extra factor three in the sum over degenerate colour copies; it carries no colour matrix.
 
 ## Limits and Special Cases
 The article's statement is stable under the standard limiting operations of the category, and each limit removes a definite piece.
@@ -130,7 +130,7 @@ The article does not derive the numerical values of the couplings or masses; it 
 ## Summary of Notation
 | symbol | meaning in this article |
 |---|---|
-| $W^a_\mu$ | $\mathrm{SU}(2)_L$ connection, $a=1,2,3$ |
+| $W_{a,\mu}$ | $\mathrm{SU}(2)_L$ connection, $a=1,2,3$ |
 | $B_\mu$ | $\mathrm{U}(1)_Y$ connection |
 | $g$, $g_{\mathrm Y}$ | $\mathrm{SU}(2)_L$ and $\mathrm{U}(1)_Y$ couplings |
 | $\theta_W$ | weak mixing angle, $\tan\theta_W=g_{\mathrm Y}/g$ |

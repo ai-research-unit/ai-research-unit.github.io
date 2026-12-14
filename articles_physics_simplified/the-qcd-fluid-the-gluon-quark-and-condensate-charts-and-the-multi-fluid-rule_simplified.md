@@ -8,7 +8,7 @@
 ## The Load-Bearing Ideas
 
 ### 1. The gluon chart
-Three currents: energy, momentum and colour. A compressibility, because $\Theta^{\imath}_{\imath}=(\beta_{g_s}/2g_s)\sum GG$ does not vanish — the fluid's reading of the trace anomaly. Two transverse modes and no longitudinal one, which is what "massless" means in fluid language.
+Three currents: energy, momentum and colour. A compressibility, because $\Theta_{\imath,\imath}=(\beta_{g_s}/2g_s)\sum GG$ does not vanish — the fluid's reading of the trace anomaly. Two transverse modes and no longitudinal one, which is what "massless" means in fluid language.
 
 ### 2. The colour charge precesses
 The colour current is *covariantly* conserved, not conserved: a fluid element's colour changes as it moves, by precession in the adjoint.

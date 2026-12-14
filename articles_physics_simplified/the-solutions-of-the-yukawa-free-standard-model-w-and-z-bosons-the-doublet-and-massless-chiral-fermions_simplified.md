@@ -22,7 +22,7 @@ In the free limit the Higgs and vector modes are plane waves with $\omega_k=\sqr
 
 $$
 \boxed{\;
-W^\pm,Z:\ \text{massive Proca};\quad A,G^A:\ \text{massless Maxwell/Yang--Mills};\quad
+W^\pm,Z:\ \text{massive Proca};\quad A,G_{A}:\ \text{massless Maxwell/Yang--Mills};\quad
 h:\ (\partial^2+m_h^2)h=0;\quad \psi_f:\ \mathbf D\psi_f=0.\;}
 $$
 

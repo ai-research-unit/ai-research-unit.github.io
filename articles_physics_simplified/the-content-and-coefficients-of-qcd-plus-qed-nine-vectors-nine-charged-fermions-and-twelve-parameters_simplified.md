@@ -10,7 +10,7 @@
 ### 1. Nine gauge fields
 | Field | Origin | Number | Mass | Polarisation states |
 |---|---|---:|---:|---:|
-| gluons $G^a_\mu$ | adjoint of $\mathrm{SU}(3)_c$ | 8 | 0 | 16 |
+| gluons $G_{a,\mu}$ | adjoint of $\mathrm{SU}(3)_c$ | 8 | 0 | 16 |
 | photon $A_\mu$ | $\mathrm{U}(1)_{\mathrm{em}}$ | 1 | 0 | 2 |
 | **Total** | | **9** | | **18** |
 

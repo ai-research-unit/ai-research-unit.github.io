@@ -12,7 +12,7 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 **The answer.** The rules come from
 
 $$
-\mathcal L_{\mathrm{BE}}=-\frac14(F^a_{\mu\nu})^2-\frac14B_{\mu\nu}^2+(D_\mu H)^\dagger(D^\mu H)+\mu^2H^\dagger H-\lambda(H^\dagger H)^2
+\mathcal L_{\mathrm{BE}}=-\frac14(F_{a,\mu\nu})^2-\frac14B_{\mu\nu}^2+(D_\mu H)^\dagger(D_{\mu} H)+\mu^2H^\dagger H-\lambda(H^\dagger H)^2
 $$
 
 in the broken basis, with $W^\pm,Z,A,h$ and the $R_\xi$ ghost/Goldstone fields.
@@ -63,7 +63,7 @@ The factors of two and six come from the symmetry factors of the identical field
 
 ## Ghost and Goldstone Vertices
 
-In a covariant $R_\xi$ gauge the ghost fields $c^\pm,c^Z,c^A$ have interactions with the gauge bosons and the Goldstones, fixed by the BRST variation of the gauge-fixing functional. The charged Goldstones $G^\pm$ and neutral $G^0$ have couplings to $h$ and to the vectors proportional to their masses; in the unitary limit they decouple. The Goldstone equivalence theorem states that external longitudinal vector amplitudes equal the corresponding Goldstone amplitudes up to $O(M/E)$.
+In a covariant $R_\xi$ gauge the ghost fields $c^\pm,c^Z,c_{A}$ have interactions with the gauge bosons and the Goldstones, fixed by the BRST variation of the gauge-fixing functional. The charged Goldstones $G^\pm$ and neutral $G^0$ have couplings to $h$ and to the vectors proportional to their masses; in the unitary limit they decouple. The Goldstone equivalence theorem states that external longitudinal vector amplitudes equal the corresponding Goldstone amplitudes up to $O(M/E)$.
 
 The ghost and Goldstone rules are not new parameters; they are determined by the same $g$, $g_{\mathrm Y}$ and $\zeta$. No ghost has a physical asymptotic state.
 
@@ -85,19 +85,19 @@ The Feynman rules are read from the broken-phase density
 
 $$
 \mathcal L_{\mathrm{BE,br}}
-=-\frac12W^+_{\mu\nu}W^{-\mu\nu}
--\frac14Z_{\mu\nu}Z^{\mu\nu}
--\frac14F_{\mu\nu}F^{\mu\nu}
-+M_W^2W^+_\mu W^{-\mu}
-+\frac12M_Z^2Z_\mu Z^\mu
-+\frac12\partial_\mu h\,\partial^\mu h-\frac12m_h^2h^2
+=-\frac12W^+_{\mu\nu}W_{-,\mu\nu}
+-\frac14Z_{\mu\nu}Z_{\mu\nu}
+-\frac14F_{\mu\nu}F_{\mu\nu}
++M_W^2W^+_\mu W_{-,\mu}
++\frac12M_Z^2Z_\mu Z_{\mu}
++\frac12\partial_\mu h\,\partial_{\mu} h-\frac12m_h^2h^2
 $$
 
 plus the Higgs–vector terms
 
 $$
-\frac{2M_W^2}{v}hW^+_\mu W^{-\mu}+\frac{M_Z^2}{v}hZ_\mu Z^\mu
-+\frac{M_W^2}{v^2}h^2W^+_\mu W^{-\mu}+\frac{M_Z^2}{2v^2}h^2Z_\mu Z^\mu
+\frac{2M_W^2}{v}hW^+_\mu W_{-,\mu}+\frac{M_Z^2}{v}hZ_\mu Z_{\mu}
++\frac{M_W^2}{v^2}h^2W^+_\mu W_{-,\mu}+\frac{M_Z^2}{2v^2}h^2Z_\mu Z_{\mu}
 $$
 
 and the Higgs self-terms
@@ -106,7 +106,7 @@ $$
 -\frac{m_h^2}{2v}h^3-\frac{m_h^2}{8v^2}h^4,
 $$
 
-together with the gauge-fixing and ghost terms. The cubic and quartic gauge vertices are contained in the three curvature terms: expanding $W^+_{\mu\nu}W^{-\mu\nu}$ gives the $\gamma W^+W^-$ and $ZW^+W^-$ triples and the four-vector contacts; expanding $Z_{\mu\nu}Z^{\mu\nu}$ and $F_{\mu\nu}F^{\mu\nu}$ gives the remaining contacts and mixed terms. The photon curvature is abelian and has no photon self-interaction.
+together with the gauge-fixing and ghost terms. The cubic and quartic gauge vertices are contained in the three curvature terms: expanding $W^+_{\mu\nu}W_{-,\mu\nu}$ gives the $\gamma W^+W^-$ and $ZW^+W^-$ triples and the four-vector contacts; expanding $Z_{\mu\nu}Z_{\mu\nu}$ and $F_{\mu\nu}F_{\mu\nu}$ gives the remaining contacts and mixed terms. The photon curvature is abelian and has no photon self-interaction.
 
 The propagator table in Feynman gauge $\xi=1$ is:
 
@@ -117,7 +117,7 @@ The propagator table in Feynman gauge $\xi=1$ is:
 | $A_\mu$ | $-i g_{\mu\nu}/(p^2+i\epsilon)$ | $0$ | $2$ |
 | $h$ | $i/(p^2-m_h^2+i\epsilon)$ | $m_h$ | $1$ |
 | $G^\pm,G^0$ | $i/(p^2-\xi M_{W,Z}^2+i\epsilon)$ | $\sqrt{\xi}M_{W,Z}$ | unphysical |
-| $c^\pm,c^Z,c^A$ | $i/(p^2-\xi M_{W,Z}^2+i\epsilon)$ | $\sqrt{\xi}M_{W,Z}$ or $0$ | unphysical |
+| $c^\pm,c^Z,c_{A}$ | $i/(p^2-\xi M_{W,Z}^2+i\epsilon)$ | $\sqrt{\xi}M_{W,Z}$ or $0$ | unphysical |
 
 The five propagator types are massive vector ($W^\pm,Z$), photon, Goldstone, ghost and physical scalar; the table separates the field realisations for clarity. In unitary gauge $\xi\to\infty$ the massive-vector numerator becomes $-i(g_{\mu\nu}-p_\mu p_\nu/M^2)$ and the Goldstones and ghosts decouple. The physical count is $3+3+3+2+1=12$; no spin-half propagator is present.
 
@@ -126,13 +126,13 @@ The five propagator types are massive vector ($W^\pm,Z$), photon, Goldstone, gho
 The two triple vertices are
 
 $$
-\Gamma_{\gamma WW}^{\mu\nu\rho}
-=ie\left[g^{\mu\nu}(k_1-k_2)^\rho+g^{\nu\rho}(k_2-k_3)^\mu+g^{\rho\mu}(k_3-k_1)^\nu\right],
+\Gamma_{\gamma WW,\mu\nu\rho}
+=ie\left[(g^{-1})_{\mu\nu}(k_1-k_2)_{\rho}+(g^{-1})_{\nu\rho}(k_2-k_3)_{\mu}+(g^{-1})_{\rho\mu}(k_3-k_1)_{\nu}\right],
 $$
 
 $$
-\Gamma_{ZWW}^{\mu\nu\rho}
-=ig\cos\theta_W\left[g^{\mu\nu}(k_1-k_2)^\rho+g^{\nu\rho}(k_2-k_3)^\mu+g^{\rho\mu}(k_3-k_1)^\nu\right],
+\Gamma_{ZWW,\mu\nu\rho}
+=ig\cos\theta_W\left[(g^{-1})_{\mu\nu}(k_1-k_2)_{\rho}+(g^{-1})_{\nu\rho}(k_2-k_3)_{\mu}+(g^{-1})_{\rho\mu}(k_3-k_1)_{\nu}\right],
 $$
 
 with all momenta incoming and the $W$ lines carrying charge signs. The ratio is $\cot\theta_W$. There is no $\gamma\gamma\gamma$, $\gamma\gamma Z$, $\gamma ZZ$ or $ZZZ$ tree vertex and no three-$W$ vertex; the neutral triple vertices vanish because the unbroken gauge algebra has no antisymmetric triple with repeated neutral generator, and the three-$W$ vertex is forbidden by electric charge conservation.
@@ -140,8 +140,8 @@ with all momenta incoming and the $W$ lines carrying charge signs. The ratio is 
 The four quartic vertices share the tensor bracket
 
 $$
-\Gamma_{4V}^{\mu\nu\rho\sigma}
-=-i\,c_{4V}\left[2g^{\mu\nu}g^{\rho\sigma}-g^{\mu\rho}g^{\nu\sigma}-g^{\mu\sigma}g^{\nu\rho}\right],
+\Gamma_{4V,\mu\nu\rho\sigma}
+=-i\,c_{4V}\left[2(g^{-1})_{\mu\nu}(g^{-1})_{\rho\sigma}-(g^{-1})_{\mu\rho}(g^{-1})_{\nu\sigma}-(g^{-1})_{\mu\sigma}(g^{-1})_{\nu\rho}\right],
 $$
 
 with coefficients
@@ -172,7 +172,7 @@ The factors are $2!$ for two identical $Z$ fields and for two identical $h$ fiel
 
 ## Ghost and Goldstone Vertices and the Equivalence Theorem
 
-In a covariant $R_\xi$ gauge the ghost fields $c^\pm,c^Z,c^A$ have interactions with the gauge bosons and Goldstones determined by the BRST variation of the gauge-fixing functional. The charged Goldstones $G^\pm$ and the neutral Goldstone $G^0$ have derivative couplings to the gauge bosons and couplings to the Higgs proportional to their masses; in the unitary limit they decouple. The ghost–gauge and ghost–Goldstone vertices are required for the cancellation of gauge-dependent terms in loops. The photon ghost is free and decouples. The Goldstone equivalence theorem states that amplitudes with external longitudinal massive vectors equal the amplitudes with external Goldstones up to corrections of order $M_V/E$; this is a consequence of the BRST structure and provides a check on the high-energy behaviour of the gauge amplitudes.
+In a covariant $R_\xi$ gauge the ghost fields $c^\pm,c^Z,c_{A}$ have interactions with the gauge bosons and Goldstones determined by the BRST variation of the gauge-fixing functional. The charged Goldstones $G^\pm$ and the neutral Goldstone $G^0$ have derivative couplings to the gauge bosons and couplings to the Higgs proportional to their masses; in the unitary limit they decouple. The ghost–gauge and ghost–Goldstone vertices are required for the cancellation of gauge-dependent terms in loops. The photon ghost is free and decouples. The Goldstone equivalence theorem states that amplitudes with external longitudinal massive vectors equal the amplitudes with external Goldstones up to corrections of order $M_V/E$; this is a consequence of the BRST structure and provides a check on the high-energy behaviour of the gauge amplitudes.
 
 The ghost and Goldstone rules are not new interactions of the classical model; they are the gauge-fixing sector required for a local quantum action. They carry the gauge parameter $\xi$, but physical amplitudes are independent of $\xi$ by the Slavnov–Taylor identity. No ghost or Goldstone appears as an asymptotic physical state.
 
@@ -216,7 +216,7 @@ There are no Yukawa, colour or mixing vertices, and no tree-level $h\gamma\gamma
 | $g,e,\theta_W$ | Gauge couplings |
 | $h$ | Physical scalar |
 | $G^\pm,G^0$ | Goldstones |
-| $c^\pm,c^Z,c^A$ | Ghosts |
+| $c^\pm,c^Z,c_{A}$ | Ghosts |
 
 ## Further Reading
 

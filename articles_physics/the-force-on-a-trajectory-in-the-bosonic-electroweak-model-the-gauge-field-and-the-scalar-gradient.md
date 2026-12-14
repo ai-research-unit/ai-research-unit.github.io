@@ -13,33 +13,33 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 
 $$
 \boxed{\;
-u^\mu=\frac{j^\mu}{\rho},\qquad
-m\frac{du^\mu}{d\tau}
-=q\,F^{\mu\nu}u_\nu+q_Z\,F_Z^{\mu\nu}u_\nu
--\partial^\mu V_{\mathrm{eff}},\qquad
+u_{\mu}=\frac{j_{\mu}}{\rho},\qquad
+m\frac{du_{\mu}}{d\tau}
+=q\,F_{\mu\nu}u_\nu+q_Z\,F_{Z,\mu\nu}u_\nu
+-\partial_{\mu} V_{\mathrm{eff}},\qquad
 V_{\mathrm{eff}}=V(H)+V_{\mathrm{grad}}(H)\;}
 $$
 
-where $j^\mu$ is the scalar doublet's current and $V_{\mathrm{grad}}$ contains the gradient and quantum-potential terms of the scalar modulus. The gauge force is the electroweak one; the scalar force is the gradient of the Mexican-hat potential.
+where $j_{\mu}$ is the scalar doublet's current and $V_{\mathrm{grad}}$ contains the gradient and quantum-potential terms of the scalar modulus. The gauge force is the electroweak one; the scalar force is the gradient of the Mexican-hat potential.
 
 ## The Guidance Current
 
 The conserved current of the complex doublet is
 
 $$
-j^\mu=i\Bigl[H^\dagger D^\mu H-(D^\mu H)^\dagger H\Bigr],
+j_{\mu}=i\Bigl[H^\dagger D_{\mu} H-(D_{\mu} H)^\dagger H\Bigr],
 $$
 
-real by construction, with $D_\mu=\partial_\mu+ig\tau_aW^a_\mu+ig_{\mathrm Y}Y_{\mathrm{hch}}B_\mu$. The density is $\rho=j^0$ and the trajectory four-velocity is
+real by construction, with $D_\mu=\partial_\mu+ig\tau_aW_{a,\mu}+ig_{\mathrm Y}Y_{\mathrm{hch}}B_\mu$. The density is $\rho=j_{0}$ and the trajectory four-velocity is
 
 $$
-u^\mu=\frac{j^\mu}{\rho},\qquad u_\mu u^\mu=1.
+u_{\mu}=\frac{j_{\mu}}{\rho},\qquad u_\mu u_{\mu}=1.
 $$
 
 Differentiating along the worldline and using the scalar equation
 
 $$
-D_\mu D^\mu H+\mu^2H-2\lambda(H^\dagger H)H=0
+D_\mu D_{\mu} H+\mu^2H-2\lambda(H^\dagger H)H=0
 $$
 
 gives the force law below. The derivation is the scalar analogue of the parent guidance-equation derivation; the difference is that there is no Dirac current and therefore no spin transport equation.
@@ -49,12 +49,12 @@ gives the force law below. The derivation is the scalar analogue of the parent g
 The gauge part is the Lorentz force in the electroweak background:
 
 $$
-f^\mu_{\mathrm{gauge}}
-=q\,F^{\mu\nu}u_\nu+q_Z\,F_Z^{\mu\nu}u_\nu
-+q_W\bigl(W^{+\mu\nu}u_\nu\bigr)\,\text{(charge-changing part)},
+f_{\mathrm{gauge},\mu}
+=q\,F_{\mu\nu}u_\nu+q_Z\,F_{Z,\mu\nu}u_\nu
++q_W\bigl(W_{+,\mu\nu}u_\nu\bigr)\,\text{(charge-changing part)},
 $$
 
-with $q$ the electric charge of the trajectory, $q_Z$ its neutral-current charge, and $F^{\mu\nu}$, $F_Z^{\mu\nu}$ the broken-basis curvatures. In the symmetric basis the same force is written with the $\mathrm{SU}(2)_L$ and hypercharge curvatures and the generator of the representation.
+with $q$ the electric charge of the trajectory, $q_Z$ its neutral-current charge, and $F_{\mu\nu}$, $F_{Z,\mu\nu}$ the broken-basis curvatures. In the symmetric basis the same force is written with the $\mathrm{SU}(2)_L$ and hypercharge curvatures and the generator of the representation.
 
 For a neutral trajectory $q=0$ and the long-range electromagnetic force vanishes; the $Z$ force is short range and suppressed by $1/M_Z^2$ in the local limit. For a charged trajectory the photon force is the long-range one. The $W^\pm$ part changes the charge of the trajectory and is short range.
 
@@ -77,7 +77,7 @@ $$
 
 The linear term is the restoring force of the Higgs mode with range $1/m_h$; the quadratic and cubic terms are the self-interaction of the mode. At the vacuum $h=0$ the force vanishes; for a displacement along the flat direction of the symmetric phase the only force is the gauge one.
 
-The scalar modulus contributes a gradient term from the kinetic energy as well. In the polar decomposition $H=\rho_0\,e^{i\xi^a\tau_a/2}(0,1)^T/\sqrt2$, the modulus and the three Goldstone phases separate; the Goldstones are pure gauge and their gradients are absorbed by the longitudinal components of $W^\pm$ and $Z$. The physical scalar force is the gradient of the modulus potential above.
+The scalar modulus contributes a gradient term from the kinetic energy as well. In the polar decomposition $H=\rho_0\,e^{i\xi_{a}\tau_a/2}(0,1)^T/\sqrt2$, the modulus and the three Goldstone phases separate; the Goldstones are pure gauge and their gradients are absorbed by the longitudinal components of $W^\pm$ and $Z$. The physical scalar force is the gradient of the modulus potential above.
 
 ## What Is Absent
 
@@ -88,23 +88,23 @@ There is no spin–field force and no Stern–Gerlach term, because the model ha
 The bosonic electroweak model has one complex scalar doublet $H$. Its conserved current is
 
 $$
-j^\mu=i\left[H^\dagger D^\mu H-(D^\mu H)^\dagger H\right],
+j_{\mu}=i\left[H^\dagger D_{\mu} H-(D_{\mu} H)^\dagger H\right],
 $$
 
-with $D_\mu H=\partial_\mu H+ig\tau_aW^a_\mu H+ig_{\mathrm Y}Y_{\mathrm{hch}}B_\mu H$ and $Y_{\mathrm{hch}}=\tfrac12$. The current is real and gauge invariant; it is the Noether current of the global phase transformation $H\to e^{i\alpha}H$, which is part of the gauge group and is conserved on shell by the scalar equation. The temporal component is the density $\rho=j^0$, and the trajectory four-velocity is defined by
+with $D_\mu H=\partial_\mu H+ig\tau_aW_{a,\mu} H+ig_{\mathrm Y}Y_{\mathrm{hch}}B_\mu H$ and $Y_{\mathrm{hch}}=\tfrac12$. The current is real and gauge invariant; it is the Noether current of the global phase transformation $H\to e^{i\alpha}H$, which is part of the gauge group and is conserved on shell by the scalar equation. The temporal component is the density $\rho=j_{0}$, and the trajectory four-velocity is defined by
 
 $$
-u^\mu=\frac{j^\mu}{\rho},
+u_{\mu}=\frac{j_{\mu}}{\rho},
 \qquad
-u_\mu u^\mu=1.
+u_\mu u_{\mu}=1.
 $$
 
-The normalization $u_\mu u^\mu=1$ requires $j_\mu j^\mu=\rho^2$, which holds for a positive lumi-like density in the guidance-equation construction; in the scalar model the current is timelike for a positive-frequency solution and vanishes in the vacuum. The trajectory is the integral curve of $u^\mu$; it is not a particle worldline in the sense of a quantized spin-half field, but the guidance-equation kinematic variable associated with the scalar density.
+The normalization $u_\mu u_{\mu}=1$ requires $j_\mu j_{\mu}=\rho^2$, which holds for a positive lumi-like density in the guidance-equation construction; in the scalar model the current is timelike for a positive-frequency solution and vanishes in the vacuum. The trajectory is the integral curve of $u_{\mu}$; it is not a particle worldline in the sense of a quantized spin-half field, but the guidance-equation kinematic variable associated with the scalar density.
 
-Differentiating $u^\mu$ along the worldline and using the scalar equation
+Differentiating $u_{\mu}$ along the worldline and using the scalar equation
 
 $$
-D_\mu D^\mu H+\mu^2H-2\lambda(H^\dagger H)H=0
+D_\mu D_{\mu} H+\mu^2H-2\lambda(H^\dagger H)H=0
 $$
 
 produces an acceleration with two contributions: the gauge Lorentz force from the connections and the gradient of the effective scalar potential. This is the derivation pattern of the parent guidance-equation article, with the Dirac current replaced by the scalar current and with no spin transport equation because there is no spin density. The scalar is a bosonic collective degree of freedom; its current has no spinor indices and no colour indices.
@@ -116,17 +116,17 @@ In the symmetric phase, before the doublet acquires a vacuum expectation value, 
 In the symmetric basis the gauge force on the scalar trajectory is
 
 $$
-f^\mu_{\mathrm{gauge}}
-=g\,F^{a\mu\nu}J^{a}{}_\nu
-+g_{\mathrm Y}\,B^{\mu\nu}J_Y{}_\nu,
+f_{\mathrm{gauge},\mu}
+=g\,F_{a,\mu\nu}J_{a,\nu}
++g_{\mathrm Y}\,B_{\mu\nu}J_Y{}_\nu,
 $$
 
-where $J^a{}_\nu$ and $J_Y{}_\nu$ are the representation currents of the doublet. In the broken mass basis, where the photon and $Z$ are defined by
+where $J_{a,\nu}$ and $J_Y{}_\nu$ are the representation currents of the doublet. In the broken mass basis, where the photon and $Z$ are defined by
 
 $$
-A_\mu=\sin\theta_W W^3_\mu+\cos\theta_W B_\mu,
+A_\mu=\sin\theta_W W_{3,\mu}+\cos\theta_W B_\mu,
 \qquad
-Z_\mu=\cos\theta_W W^3_\mu-\sin\theta_W B_\mu,
+Z_\mu=\cos\theta_W W_{3,\mu}-\sin\theta_W B_\mu,
 $$
 
 the neutral force separates into an electromagnetic part with charge $q$ and coupling $e$, and a neutral-current part with coupling $g\cos\theta_W$ (or $g_Z=g/\cos\theta_W$ depending on the conventional normalization of the $Z$ current). The charged force involves $W^\pm$ and changes the charge of the scalar trajectory because the scalar doublet contains both charged and neutral components.
@@ -155,7 +155,7 @@ The linear term is the restoring force of the radial Higgs mode with mass $m_h$;
 In the symmetric phase the potential is $V(H)=-\mu^2H^\dagger H+\lambda(H^\dagger H)^2$. The gradient is
 
 $$
--\partial^\mu V=-2\left(-\mu^2+2\lambda H^\dagger H\right)H^\dagger\cdots
+-\partial_{\mu} V=-2\left(-\mu^2+2\lambda H^\dagger H\right)H^\dagger\cdots
 $$
 
 in the appropriate real-component notation; the origin is unstable for $\mu^2>0$ and the force pushes the field outward toward the vacuum manifold $H^\dagger H=v^2/2$. On the vacuum manifold the potential gradient vanishes; the only force is the gauge force. The Goldstone directions along the vacuum manifold are flat in the potential; in the gauge theory they are eaten by the massive vectors, and their would-be gradient forces become the longitudinal vector interactions.
@@ -166,10 +166,10 @@ $$
 H=\frac{\rho}{\sqrt2}U(\xi)\begin{pmatrix}0\\1\end{pmatrix},
 $$
 
-where $U(\xi)=\exp(i\xi^a\tau_a)$ is a gauge rotation and $\rho$ is the modulus. The kinetic term becomes
+where $U(\xi)=\exp(i\xi_{a}\tau_a)$ is a gauge rotation and $\rho$ is the modulus. The kinetic term becomes
 
 $$
-(D_\mu H)^\dagger D^\mu H
+(D_\mu H)^\dagger D_{\mu} H
 =\frac12(\partial_\mu\rho)^2
 +\frac{\rho^2}{8}\operatorname{tr}\left[(D_\mu U)U^{-1}\right]^2.
 $$
@@ -184,7 +184,7 @@ In the pure Higgs sector (no gauge fields) the gauge force is absent and only th
 
 ## Checks on the Force Law
 
-First, the guidance current is $j^\mu=i[H^\dagger D^\mu H-(D^\mu H)^\dagger H]$ and $u^\mu=j^\mu/\rho$. Second, the gauge force in the broken basis has a long-range photon term for charge, a short-range $Z$ term and a short-range charge-changing $W^\pm$ term, all with couplings fixed by $g,g_{\mathrm Y},\theta_W$. Third, the scalar force is the gradient of the broken potential with linear restoring term $m_h^2h$ and nonlinear terms fixed by $m_h,v$. Fourth, there is no spin force, no Stern–Gerlach term, no Wong precession, no colour force and no flavour-changing force. Fifth, at $h=0$ the scalar force vanishes and the vacuum is force-free in the scalar sector. Sixth, on the vacuum manifold the potential gradient vanishes and only the gauge force remains; the angular Goldstone gradients are gauge artefacts. These checks confirm that the trajectory force has exactly the two bosonic contributions and no hidden spin-half or colour term.
+First, the guidance current is $j_{\mu}=i[H^\dagger D_{\mu} H-(D_{\mu} H)^\dagger H]$ and $u_{\mu}=j_{\mu}/\rho$. Second, the gauge force in the broken basis has a long-range photon term for charge, a short-range $Z$ term and a short-range charge-changing $W^\pm$ term, all with couplings fixed by $g,g_{\mathrm Y},\theta_W$. Third, the scalar force is the gradient of the broken potential with linear restoring term $m_h^2h$ and nonlinear terms fixed by $m_h,v$. Fourth, there is no spin force, no Stern–Gerlach term, no Wong precession, no colour force and no flavour-changing force. Fifth, at $h=0$ the scalar force vanishes and the vacuum is force-free in the scalar sector. Sixth, on the vacuum manifold the potential gradient vanishes and only the gauge force remains; the angular Goldstone gradients are gauge artefacts. These checks confirm that the trajectory force has exactly the two bosonic contributions and no hidden spin-half or colour term.
 
 ## Standing
 
@@ -192,7 +192,7 @@ The parent trajectory article is [The Force on a Trajectory in the Electroweak M
 
 ## Checks
 
-1. Guidance equation $u^\mu=j^\mu/\rho$ from the scalar current $j^\mu=i[H^\dagger D^\mu H-(D^\mu H)^\dagger H]$.
+1. Guidance equation $u_{\mu}=j_{\mu}/\rho$ from the scalar current $j_{\mu}=i[H^\dagger D_{\mu} H-(D_{\mu} H)^\dagger H]$.
 2. Gauge force: photon term for charge, $Z$ term for neutral current, $W^\pm$ term for charge changing; short-range suppression $1/M_{W,Z}^2$.
 3. Scalar force: gradient of $V(h)$ with linear restoring term $m_h^2h$.
 4. No spin force, no Wong precession, no colour force, no flavour-changing force.
@@ -208,10 +208,10 @@ The scalar gradient is the restoring force of the Higgs mode with range $1/m_h$,
 
 | Symbol | Meaning |
 |---|---|
-| $j^\mu$ | Scalar doublet current |
-| $\rho=j^0$ | Density |
-| $u^\mu$ | Trajectory four-velocity |
-| $F^{\mu\nu},F_Z^{\mu\nu}$ | Broken-basis curvatures |
+| $j_{\mu}$ | Scalar doublet current |
+| $\rho=j_{0}$ | Density |
+| $u_{\mu}$ | Trajectory four-velocity |
+| $F_{\mu\nu},F_{Z,\mu\nu}$ | Broken-basis curvatures |
 | $V(h)$ | Broken scalar potential |
 
 ## Further Reading

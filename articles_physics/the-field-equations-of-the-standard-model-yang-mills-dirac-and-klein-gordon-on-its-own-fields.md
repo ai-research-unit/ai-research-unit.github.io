@@ -30,22 +30,22 @@ with the coupling and the generator normalisation of the factor. The curvature a
 The current is the Noether current of the fermion and scalar fields. For the strong factor it is the quark current,
 
 $$
-J^{\nu}_{a}=g_{s}\left(i\bar q\,\vec e_{\nu}\,T_{a}\,q\,\vec e_{\mathrm{spt}(\nu)}\right),
+J_{\nu,a}=g_{s}\left(i\bar q\,\vec e_{\nu}\,T_{a}\,q\,\vec e_{\mathrm{spt}(\nu)}\right),
 $$
 
 and for the electroweak factor it is the sum of the chiral fermion currents and the scalar current,
 
 $$
-J^{\nu}_{a}=g\left(i\bar{\tilde{Ξ}}\,\vec e_{\nu}\,T_{a}\,\tilde{Ξ}\,\vec e_{\mathrm{spt}(\nu)}\right)
-+g\,\Bigl(H^{\dagger}T_{a}D^{\nu}H-(D^{\nu}H)^{\dagger}T_{a}H\Bigr),
+J_{\nu,a}=g\left(i\bar{\tilde{Ξ}}\,\vec e_{\nu}\,T_{a}\,\tilde{Ξ}\,\vec e_{\mathrm{spt}(\nu)}\right)
++g\,\Bigl(H^{\dagger}T_{a}D_{\nu}H-(D_{\nu}H)^{\dagger}T_{a}H\Bigr),
 \qquad
-J^{\nu}_{Y}=g_{Y}\,\bar{\tilde{Ξ}}\,iL_{e_{\nu}}R_{\vec e_{\mathrm{spt}(\nu)}}Y\tilde{Ξ}
-+g_{Y}\Bigl(H^{\dagger}YD^{\nu}H-(D^{\nu}H)^{\dagger}YH\Bigr).
+J_{Y,\nu}=g_{Y}\,\bar{\tilde{Ξ}}\,iL_{e_{\nu}}R_{\vec e_{\mathrm{spt}(\nu)}}Y\tilde{Ξ}
++g_{Y}\Bigl(H^{\dagger}YD_{\nu}H-(D_{\nu}H)^{\dagger}YH\Bigr).
 $$
 
 The scalar current is the part the pure gauge theory does not have. It is the reason the electroweak connection equation is not QCD with a different group: the Higgs carries the quantum numbers and the vacuum gives it a background, so the current has a term proportional to $v^{2}$ and the connection acquires a mass.
 
-**The covariant conservation is not an extra equation.** Acting on the equation with $D_{\nu}$ and using the Bianchi identity gives $D_{\nu}J^{\nu}=0$. The conservation is the compatibility of the equation with the curvature's identity, not a separate law imposed on the current.
+**The covariant conservation is not an extra equation.** Acting on the equation with $D_{\nu}$ and using the Bianchi identity gives $D_{\nu}J_{\nu}=0$. The conservation is the compatibility of the equation with the curvature's identity, not a separate law imposed on the current.
 
 ## The Fermion Sector: Twelve Species, One Dirac Equation
 
@@ -66,7 +66,7 @@ where $D_{\mu}$ contains the gluon, the weak and the hypercharge connections in 
 The scalar sector is one complex doublet $H$, four real components. It obeys
 
 $$
-\boxed{\;D_{\mu}D^{\mu}H+\frac{\partial V}{\partial H^{\dagger}}=0,
+\boxed{\;D_{\mu}D_{\mu}H+\frac{\partial V}{\partial H^{\dagger}}=0,
 \qquad
 V(H)=-\mu^{2}H^{\dagger}H+\lambda(H^{\dagger}H)^{2}.\;}
 $$

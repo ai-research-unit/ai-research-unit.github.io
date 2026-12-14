@@ -11,11 +11,11 @@
 $$
 \boxed{
 \mathcal L_{\mathrm{QCD+QED}}
-=-\frac14\sum_{a,\mu\nu}G^a_{\mu\nu}G^{a\mu\nu}
--\frac14\sum_{\mu\nu}F_{\mu\nu}F^{\mu\nu}
+=-\frac14\sum_{a,\mu\nu}G_{a,\mu\nu}G_{a,\mu\nu}
+-\frac14\sum_{\mu\nu}F_{\mu\nu}F_{\mu\nu}
 +\sum_{f=u,d,s,c,b,t}\bar q_f\left(\mathbf D-m_f\right)q_f
 +\sum_{\alpha=e,\mu,\tau}\bar\ell_\alpha\left(\mathbf D-m_\alpha\right)\ell_\alpha
-+\frac{\theta_{\mathrm{QCD}}g_s^2}{32\pi^2}\sum_{a,\mu\nu}G^a_{\mu\nu}\tilde G^{a\mu\nu}.
++\frac{\theta_{\mathrm{QCD}}g_s^2}{32\pi^2}\sum_{a,\mu\nu}G_{a,\mu\nu}\tilde G_{a,\mu\nu}.
 }
 $$
 
@@ -23,17 +23,17 @@ $$
 
 ## Definitions
 
-**Connections and curvatures.** With $a=1,\dots,8$ and $T^a=\lambda^a/2$ the Gell-Mann generators,
+**Connections and curvatures.** With $a=1,\dots,8$ and $T_{a}=\lambda_{a}/2$ the Gell-Mann generators,
 $$
-G^a_{\mu\nu}=\partial_\mu G^a_\nu-\partial_\nu G^a_\mu+g_s f^{abc}G^b_\mu G^c_\nu,
+G_{a,\mu\nu}=\partial_\mu G_{a,\nu}-\partial_\nu G_{a,\mu}+g_s f_{abc}G_{b,\mu} G_{c,\nu},
 \qquad
 F_{\mu\nu}=\partial_\mu A_\nu-\partial_\nu A_\mu.
 $$
-The structure constants satisfy $[T^a,T^b]=if^{abc}T^c$ and $\mathrm{Tr}(T^aT^b)=\tfrac12\delta^{ab}$.
+The structure constants satisfy $[T_{a},T_{b}]=if_{abc}T_{c}$ and $\mathrm{Tr}(T_{a}T_{b})=\tfrac12\delta_{ab}$.
 
 **Covariant derivative.** On quarks, with colour index $i=1,2,3$ and charge $Q_f$,
 $$
-(D_\mu q_f)_i=\left(\delta_{ij}\partial_\mu-i g_s T^a_{ij}G^a_\mu-i e Q_f\delta_{ij}A_\mu\right)q_{f,j}.
+(D_\mu q_f)_i=\left(\delta_{ij}\partial_\mu-i g_s T_{a,ij}G_{a,\mu}-i e Q_f\delta_{ij}A_\mu\right)q_{f,j}.
 $$
 On charged leptons, which are colour singlets,
 $$
@@ -43,7 +43,7 @@ The quark charges are $Q_{u,c,t}=+\tfrac23$ and $Q_{d,s,b}=-\tfrac13$.
 
 **Dual field strength and theta.**
 $$
-\tilde G^a_{\mu\nu}=\tfrac12\sum_{\rho\sigma}\varepsilon_{\mu\nu\rho\sigma}G^{a\rho\sigma},
+\tilde G_{a,\mu\nu}=\tfrac12\sum_{\rho\sigma}\varepsilon_{\mu\nu\rho\sigma}G_{a,\rho\sigma},
 \qquad
 \theta_{\mathrm{QCD}}\in\mathbb R,\quad \text{period }2\pi.
 $$
@@ -55,25 +55,25 @@ The normalisation $g_s^2/(32\pi^2)$ makes the theta term's integral $32\pi^2$ ti
 
 | Block | Name | Expression | Coefficient count |
 |---|---|---|---:|
-| $\mathcal L_G$ | colour curvature square | $-\tfrac14G^a_{\mu\nu}G^{a\mu\nu}$ | $g_s$ inside curvature |
-| $\mathcal L_A$ | photon curvature square | $-\tfrac14F_{\mu\nu}F^{\mu\nu}$ | $e$ inside $D_\mu$ |
+| $\mathcal L_G$ | colour curvature square | $-\tfrac14G_{a,\mu\nu}G_{a,\mu\nu}$ | $g_s$ inside curvature |
+| $\mathcal L_A$ | photon curvature square | $-\tfrac14F_{\mu\nu}F_{\mu\nu}$ | $e$ inside $D_\mu$ |
 | $\mathcal L_q$ | quark Dirac term | $\sum_f\bar q_f(\mathbf D-m_f)q_f$ | six masses |
 | $\mathcal L_\ell$ | lepton Dirac term | $\sum_\alpha\bar\ell_\alpha(\mathbf D-m_\alpha)\ell_\alpha$ | three masses |
-| $\mathcal L_\theta$ | theta term | $\theta_{\mathrm{QCD}}g_s^2/(32\pi^2)G^a\tilde G^a$ | one angle |
+| $\mathcal L_\theta$ | theta term | $\theta_{\mathrm{QCD}}g_s^2/(32\pi^2)G_{a}\tilde G_{a}$ | one angle |
 
 **Expanded vertices.** The density contains:
-- the gluon propagator inverse, the three-gluon vertex $\propto g_s f^{abc}$ and the four-gluon vertex $\propto g_s^2$;
+- the gluon propagator inverse, the three-gluon vertex $\propto g_s f_{abc}$ and the four-gluon vertex $\propto g_s^2$;
 - the photon propagator inverse and no photon self-vertex;
-- the quark–gluon vertex $-g_s\sum_\mu\varepsilon_\mu\bar q\mathbf{g}_\mu T^a q\,G^a_\mu$ and the quark–photon vertex $-eQ_f\sum_\mu\varepsilon_\mu\bar q\mathbf{g}_\mu q\,A_\mu$;
+- the quark–gluon vertex $-g_s\sum_\mu\varepsilon_\mu\bar q\mathbf{g}_\mu T_{a} q\,G_{a,\mu}$ and the quark–photon vertex $-eQ_f\sum_\mu\varepsilon_\mu\bar q\mathbf{g}_\mu q\,A_\mu$;
 - the lepton–photon vertex $-eQ_\alpha\sum_\mu\varepsilon_\mu\bar\ell\mathbf{g}_\mu\ell A_\mu$;
 - the nine mass terms $-\sum m\bar\psi\psi$;
 - the theta term, a total derivative.
 
 **Not in the density.** Gauge fixing and ghosts:
 $$
-\mathcal L_{\mathrm{gf}}=-\frac1{2\zeta}\sum_a\big(\partial_\mu G^{a\mu}\big)^2-\frac1{2\xi}\big(\partial_\mu A^\mu\big)^2,
+\mathcal L_{\mathrm{gf}}=-\frac1{2\zeta}\sum_a\big(\partial_\mu G_{a,\mu}\big)^2-\frac1{2\xi}\big(\partial_\mu A_{\mu}\big)^2,
 \qquad
-\mathcal L_{\mathrm{ghost}}=\sum_a\bar c^a(-\partial^2)c^a+\cdots,
+\mathcal L_{\mathrm{ghost}}=\sum_a\bar c_{a}(-\partial^2)c_{a}+\cdots,
 $$
 are added by the promotion and are not physical. Their role is to make the quadratic kernels invertible; they appear in [The Promotion of the Quark-Gluon-Photon System](the-promotion-of-the-quark-gluon-photon-system-mode-expansions-gauge-fixing-and-the-ghosts.html).
 
@@ -110,7 +110,7 @@ This article collects the complete Lagrangian density in one boxed expression wi
 
 On the derivation side, the logic is the gauge principle followed by the census. One writes the most general local density of dimension four that is invariant under $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{\mathrm{em}}$, allows the nine charged Dirac species their colour and electric charges, and includes every renormalisable term compatible with the field content. The curvature squares are forced by the kinetic terms, the covariant Dirac bilinears are forced by minimal coupling, the nine mass terms are permitted because the retained representations are vector-like, and the theta term is the single dimension-four total derivative in the colour sector. Nothing else survives: no second scalar, no four-fermion term at dimension four, no gauge-field mass term, and no mixing between the two gauge curvatures. The classification is the complete answer to a finite enumeration problem.
 
-Conventions matter more in this calculation than in a numerical estimate. The generators are normalised by $\mathrm{Tr}(T^aT^b)=\tfrac12\delta^{ab}$, the curvature is $G^a_{\mu\nu}=\partial_\mu G^a_\nu-\partial_\nu G^a_\mu+g_s f^{abc}G^b_\mu G^c_\nu$, and the theta term uses $\tilde G^{a}_{\mu\nu}=\tfrac12\varepsilon_{\mu\nu\rho\sigma}G^{a\rho\sigma}$. A change of generator normalisation rescales $g_s$ and every colour trace together, leaving physical ratios unchanged. A change of theta normalisation would change the period of the angle, so the conventional period $2\pi$ is part of the parameter's definition. The metric signature changes index placement and signs of summed pairs, not the operator content or the parameter count.
+Conventions matter more in this calculation than in a numerical estimate. The generators are normalised by $\mathrm{Tr}(T_{a}T_{b})=\tfrac12\delta_{ab}$, the curvature is $G_{a,\mu\nu}=\partial_\mu G_{a,\nu}-\partial_\nu G_{a,\mu}+g_s f_{abc}G_{b,\mu} G_{c,\nu}$, and the theta term uses $\tilde G_{a,\mu\nu}=\tfrac12\varepsilon_{\mu\nu\rho\sigma}G_{a,\rho\sigma}$. A change of generator normalisation rescales $g_s$ and every colour trace together, leaving physical ratios unchanged. A change of theta normalisation would change the period of the angle, so the conventional period $2\pi$ is part of the parameter's definition. The metric signature changes index placement and signs of summed pairs, not the operator content or the parameter count.
 
 Field-by-field bookkeeping is the cleanest audit of the census. The gauge sector contributes eight adjoint colour fields and one real abelian vector: nine Lorentz vectors and eighteen massless physical polarisations. The matter sector contributes six quark Dirac species, each a colour triplet, and three charged-lepton Dirac species, each a colour singlet: nine Dirac species, eighteen particle-antiparticle helicity labels before masses and thirty-six massive one-particle states after masses. The discrete data — three colours, quark charges $+\tfrac23$ and $-\tfrac13$, lepton charge $-1$ — are not continuous parameters. The continuous list is exactly $g_s$, $e$, the nine masses, and $\theta_{\mathrm{QCD}}$, giving twelve. Any different count has included a derived scale such as $\Lambda_{\mathrm{QCD}}$, a group constant such as $N_c=3$, or a redundant coupling absorbed by a field redefinition.
 
@@ -120,7 +120,7 @@ It is useful to separate three questions that are often conflated in a field-lis
 
 The distinction between a parameter and a derived quantity is especially sharp here. The two couplings and nine masses are inputs that must be measured or fixed by matching; $\theta_{\mathrm{QCD}}$ is a dimensionless angle whose periodicity follows from the topology of the colour gauge group; $\Lambda_{\mathrm{QCD}}$ is generated by dimensional transmutation and is not an independent entry. The group constants $N_c=3$, $C_F=4/3$, $C_A=3$, and $T_F=1/2$ are fixed by the representation and normalisation, while the electric charges are quantised discrete data of the retained fermions. A careful count therefore lists only $2+9+1=12$ continuous parameters and treats every other number as either discrete data, a convention, or a derived scale.
 
-The boxed expression is checked by expanding each block in components and comparing with the separate articles. The colour curvature square gives the gluon kinetic term and the two self-vertices; the photon curvature square gives the photon kinetic term and no self-vertex; the quark Dirac operator $\mathbf D-m_f$ with $D_\mu=\partial_\mu-ig_sT^aG^a_\mu-ieQ_fA_\mu$ gives the free quark kinetic term, the quark–gluon vertex and the quark–photon vertex; the charged-lepton operator with $D_\mu=\partial_\mu-ieQ_\alpha A_\mu$ gives the lepton kinetic term and the lepton–photon vertex. The theta term is written with $\tilde G^a_{\mu\nu}=\tfrac12\varepsilon_{\mu\nu\rho\sigma}G^{a\rho\sigma}$ and coefficient $\theta_{\mathrm{QCD}}g_s^2/(32\pi^2)$, so its integral is an integer multiple of $2\pi$ times the coupling factor. The covariant derivative on quarks carries both connections; on leptons it carries only the abelian connection; the colour index is contracted within each quark bilinear. The sign and normalisation conventions are the same as in the parent articles: $\mathrm{Tr}(T^aT^b)=\tfrac12\delta^{ab}$, the metric contractions follow the sign rule, and the sum over flavour runs over $u,d,s,c,b,t$ while the lepton sum runs over $e,\mu,\tau$. No gauge-fixing or ghost term appears in the box because those are not part of the classical density. The mass parameters are positive Dirac masses; the theta parameter is real with period $2\pi$.
+The boxed expression is checked by expanding each block in components and comparing with the separate articles. The colour curvature square gives the gluon kinetic term and the two self-vertices; the photon curvature square gives the photon kinetic term and no self-vertex; the quark Dirac operator $\mathbf D-m_f$ with $D_\mu=\partial_\mu-ig_sT_{a}G_{a,\mu}-ieQ_fA_\mu$ gives the free quark kinetic term, the quark–gluon vertex and the quark–photon vertex; the charged-lepton operator with $D_\mu=\partial_\mu-ieQ_\alpha A_\mu$ gives the lepton kinetic term and the lepton–photon vertex. The theta term is written with $\tilde G_{a,\mu\nu}=\tfrac12\varepsilon_{\mu\nu\rho\sigma}G_{a,\rho\sigma}$ and coefficient $\theta_{\mathrm{QCD}}g_s^2/(32\pi^2)$, so its integral is an integer multiple of $2\pi$ times the coupling factor. The covariant derivative on quarks carries both connections; on leptons it carries only the abelian connection; the colour index is contracted within each quark bilinear. The sign and normalisation conventions are the same as in the parent articles: $\mathrm{Tr}(T_{a}T_{b})=\tfrac12\delta_{ab}$, the metric contractions follow the sign rule, and the sum over flavour runs over $u,d,s,c,b,t$ while the lepton sum runs over $e,\mu,\tau$. No gauge-fixing or ghost term appears in the box because those are not part of the classical density. The mass parameters are positive Dirac masses; the theta parameter is real with period $2\pi$.
 
 ### Consistency Audit
 
@@ -135,7 +135,7 @@ The boxed expression is checked by expanding each block in components and compar
 
 Three independent limits organise consistency. Setting $g_s=0$ removes the colour interaction while retaining the photon and the charged spectrum; setting $e=0$ removes the electromagnetic interaction while retaining the colour octet and its self-couplings; setting both to zero leaves the free layer with nine massless vectors and nine massive Dirac fermions. The theta angle is a colour topological parameter and disappears with the gluon field. In each limit the parameter count drops by the expected number of couplings, while the discrete colour and charge assignments remain bookkeeping labels.
 
-Another check is operator uniqueness at dimension four. The two curvature squares are the only gauge-invariant four-derivative structures; the Dirac kinetic terms are the only fermion bilinears with one derivative; the mass terms are the only Lorentz scalars formed from one left and one right field; and the theta term is the only total derivative not fixed as the divergence of a gauge-covariant current alone. There is no dimension-four operator mixing colour and electromagnetic field strengths, because the only singlet contractions vanish by the tracelessness of the generators and the abelian curvature is colour-neutral. A term such as $G^a_{\mu\nu}F^{\mu\nu}$ would require a colour octet source, which the photon does not supply.
+Another check is operator uniqueness at dimension four. The two curvature squares are the only gauge-invariant four-derivative structures; the Dirac kinetic terms are the only fermion bilinears with one derivative; the mass terms are the only Lorentz scalars formed from one left and one right field; and the theta term is the only total derivative not fixed as the divergence of a gauge-covariant current alone. There is no dimension-four operator mixing colour and electromagnetic field strengths, because the only singlet contractions vanish by the tracelessness of the generators and the abelian curvature is colour-neutral. A term such as $G_{a,\mu\nu}F_{\mu\nu}$ would require a colour octet source, which the photon does not supply.
 
 Finally, the quantum numbers of the retained fields close under the gauge group without additional matter. A quark triplet with charge $Q_f$ and its Dirac conjugate are in the same colour representation, so the mass bilinear is invariant and no scalar is needed to pair them. The charged lepton is a colour singlet with the same structure. Consequently the gauge anomalies of the vector currents cancel between left and right for each Dirac species, while the axial anomaly remains and is accounted for by the triangle diagram. This is the structural reason the category is anomaly-free without a Green–Schwarz term, extra fermions, or a scalar sector.
 

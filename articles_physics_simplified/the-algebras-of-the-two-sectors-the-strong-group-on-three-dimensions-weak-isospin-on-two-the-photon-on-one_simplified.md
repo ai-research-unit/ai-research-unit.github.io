@@ -62,7 +62,7 @@ The counting, which is the sharp form of the same statement: four generators sur
 
 | Standard Model generator | count | drawn from |
 | --- | --- | --- |
-| $W^1_L,W^2_L,W^3_L$ | $3$ | $\mathrm{SU}(2)_L$, as a factor |
+| $W_{L,1},W_{L,2},W_{L,3}$ | $3$ | $\mathrm{SU}(2)_L$, as a factor |
 | $Y$ | $1$ | one direction of $\mathrm{SU}(2)_R$ and one of $\mathrm{SU}(4)$, mixed |
 
 The surplus is not an error in the count: the two neutral raw directions span a plane, $Y$ is one direction in it, and the orthogonal direction is a physical state, the $Z_R$, which becomes massive at $M_{\mathrm{VR}}$ — so the step $5\to4$ is the step in which one connection acquires a mass, entirely inside that plane.
@@ -85,7 +85,7 @@ The module of the last algebra is one-dimensional, and that is what *on one* mea
 
 Why this is not a triviality: it fixes what the photon can and cannot do — it cannot change a charge, so it cannot connect two different species; it cannot change the triplet index, so it commutes with $\mathfrak{su}(3)$; and it cannot change the generation, so it is diagonal in flavour; every selection rule of electromagnetism is the one-dimensionality of the module written out.
 
-The photon as a direction in a three-dimensional space: the algebra is one-dimensional, but the field that realises it is a particular vector in the three-dimensional neutral space spanned by $W^3_L$, $W^3_R$ and $B$ — the one dimension is the algebra's, the three-dimensional space is the neutral block's, and the map between them is the mixing, which is why *the photon is a mixture* and *the photon's algebra is one-dimensional* are both true and do not contradict. One statement is about the module, the other about the basis.
+The photon as a direction in a three-dimensional space: the algebra is one-dimensional, but the field that realises it is a particular vector in the three-dimensional neutral space spanned by $W_{L,3}$, $W_{R,3}$ and $B$ — the one dimension is the algebra's, the three-dimensional space is the neutral block's, and the map between them is the mixing, which is why *the photon is a mixture* and *the photon's algebra is one-dimensional* are both true and do not contradict. One statement is about the module, the other about the basis.
 
 ### 6. What the reduction loses
 

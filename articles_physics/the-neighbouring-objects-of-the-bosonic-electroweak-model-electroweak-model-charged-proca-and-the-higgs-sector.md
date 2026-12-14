@@ -13,8 +13,8 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 
 | Object | Gauge fields | Scalar | Spin-half | Parameters | Complete? |
 |---|---|---|---|---:|---|
-| Electroweak Model | $W^1,W^2,W^3,B$ | one doublet | twelve species | $17$ | yes |
-| Bosonic electroweak (this category) | $W^1,W^2,W^3,B$ | one doublet | none | $4$ | yes |
+| Electroweak Model | $W_{1},W_{2},W_{3},B$ | one doublet | twelve species | $17$ | yes |
+| Bosonic electroweak (this category) | $W_{1},W_{2},W_{3},B$ | one doublet | none | $4$ | yes |
 | Charged Proca | $W^\pm,A$ | none | none | $2$ | no (cutoff) |
 | Higgs sector | none | one real scalar | none | $2$ | yes |
 
@@ -32,10 +32,10 @@ The charged Proca case keeps the charged vector pair $W^\pm$ coupled to the elec
 
 $$
 \mathcal L_{\mathrm{Proca}}
-=-\frac14F_{\mu\nu}F^{\mu\nu}
--\frac12W^+_{\mu\nu}W^{-\mu\nu}
-+M_W^2W^+_\mu W^{-\mu}
-+ieA_\mu\bigl(W^+_\nu W^{-\nu\mu}-W^-_\nu W^{+\nu\mu}\bigr)+\cdots
+=-\frac14F_{\mu\nu}F_{\mu\nu}
+-\frac12W^+_{\mu\nu}W_{-,\mu\nu}
++M_W^2W^+_\mu W_{-,\mu}
++ieA_\mu\bigl(W^+_\nu W_{-,\nu\mu}-W^-_\nu W_{+,\nu\mu}\bigr)+\cdots
 $$
 
 with the $AWW$ and $AAWW$ minimal-coupling terms. The parameters reduce to $e$ and $M_W$ (plus the normalization of the self-coupling fixed by the charge). The mass term is added by hand and breaks gauge invariance; the longitudinal $W$ mode has no Goldstone or Higgs partner, so tree-level unitarity fails above $M_W$. The case is an effective theory with cutoff $\Lambda\lesssim M_W$, not a complete quantum theory.
@@ -48,7 +48,7 @@ The Higgs sector keeps one real scalar $h$ with
 
 $$
 \mathcal L_{\mathrm{Higgs}}
-=\frac12\partial_\mu h\,\partial^\mu h-\frac12m_h^2h^2-\frac{m_h^2}{2v}h^3-\frac{m_h^2}{8v^2}h^4,
+=\frac12\partial_\mu h\,\partial_{\mu} h-\frac12m_h^2h^2-\frac{m_h^2}{2v}h^3-\frac{m_h^2}{8v^2}h^4,
 $$
 
 with parameters $m_h$ and $v$ (or $m_h$ and $\lambda=m_h^2/(2v^2)$). It has no gauge connections, no Goldstones, no spin-half fields and no colour. The model is renormalisable and the potential is bounded below for $\lambda>0$. It is obtained from the bosonic electroweak model by deleting all four gauge connections and taking the scalar doublet to its real neutral component; the three Goldstones and the gauge fields disappear together.
@@ -76,10 +76,10 @@ The charged Proca case keeps the charged vector pair $W^\pm$ coupled to the elec
 
 $$
 \mathcal L_{\mathrm{Proca}}
-=-\frac14F_{\mu\nu}F^{\mu\nu}
--\frac12W^+_{\mu\nu}W^{-\mu\nu}
-+M_W^2W^+_\mu W^{-\mu}
-+ieA_\mu\left(W^+_\nu W^{-\nu\mu}-W^-_\nu W^{+\nu\mu}\right)
+=-\frac14F_{\mu\nu}F_{\mu\nu}
+-\frac12W^+_{\mu\nu}W_{-,\mu\nu}
++M_W^2W^+_\mu W_{-,\mu}
++ieA_\mu\left(W^+_\nu W_{-,\nu\mu}-W^-_\nu W_{+,\nu\mu}\right)
 +\text{quartic terms},
 $$
 
@@ -93,7 +93,7 @@ The Higgs sector keeps one real scalar $h$ with the density
 
 $$
 \mathcal L_{\mathrm{Higgs}}
-=\frac12\partial_\mu h\,\partial^\mu h-\frac12m_h^2h^2-\frac{m_h^2}{2v}h^3-\frac{m_h^2}{8v^2}h^4,
+=\frac12\partial_\mu h\,\partial_{\mu} h-\frac12m_h^2h^2-\frac{m_h^2}{2v}h^3-\frac{m_h^2}{8v^2}h^4,
 $$
 
 with parameters $m_h$ and $v$ (or $m_h$ and $\lambda=m_h^2/(2v^2)$). It has no gauge connections, no Goldstones, no spin-half fields and no colour. The model is renormalisable and the potential is bounded below for $\lambda>0$; it is the scalar sector of the bosonic electroweak model with all gauge fields deleted and with the doublet reduced to its real neutral modulus. The Goldstones and the gauge fields disappear together in this limit. The Higgs sector has a single physical scalar and no gauge anomaly; its triviality Landau pole is the same as that of the scalar quartic in the larger model.

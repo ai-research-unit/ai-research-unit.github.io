@@ -120,7 +120,7 @@ $$
 
 **A tensor product.** On $\mathbb{B}\otimes\mathbb{B}$ the carrier is the $4\times4$ image, so the factor is $4$ and a factor trace is $2\,\mathrm{Sc}_B$. The identity $\operatorname{tr}(x\otimes y)=\operatorname{tr}(x)\operatorname{tr}(y)$ is what makes the factors multiply, and it is a matrix identity.
 
-**A representative factor.** $\operatorname{Tr}_R(T^aT^b)=T(R)\delta^{ab}$ is a trace in a representation, its value is the Dynkin index, and it sets the normalisation of $\operatorname{Tr}(F\wedge F)$. Lattice connection theory is written entirely in this trace, and the lattice article keeps all of its $30$ sites for that reason, each one now written on the explicit $2\times2$ image $\mathsf{M}_2(\cdot)$.
+**A representative factor.** $\operatorname{Tr}_R(T_{a}T_{b})=T(R)\delta_{ab}$ is a trace in a representation, its value is the Dynkin index, and it sets the normalisation of $\operatorname{Tr}(F\wedge F)$. Lattice connection theory is written entirely in this trace, and the lattice article keeps all of its $30$ sites for that reason, each one now written on the explicit $2\times2$ image $\mathsf{M}_2(\cdot)$.
 
 **A regular representation.** In the reduced biquaternion articles the trace of an element is the trace of its left multiplication operator, $\operatorname{tr}L_{\breve Q}=Q_{+}+Q_{-}=2Q_{\blacktriangle}$. The symbol is correct there and the carrier was missing, so the pass kept the trace and named $L$.
 

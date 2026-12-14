@@ -13,15 +13,15 @@
 
 ## The Three Diagrams and Their Numerators
 
-**The vertices.** Three-gluon: $-gf^{abc}\left[g^{\mu\nu}(p-q)^{\rho}+g^{\nu\rho}(q-r)^{\mu}+g^{\rho\mu}(r-p)^{\nu}\right]$. Seagull: $-ig^{2}\left[f^{abe}f^{cde}(g^{\mu\rho}g^{\nu\sigma}-g^{\mu\sigma}g^{\nu\rho})+\text{two permutations}\right]$. Ghost-gluon: $gf^{abc}k^{\mu}$, one momentum rather than two. Gluon propagator $-ig^{\mu\nu}/k^{2}$ in Feynman gauge; ghost propagator $i/k^{2}$; closed ghost loop $-1$; $f^{acd}f^{bcd}=C_A\delta^{ab}$.
+**The vertices.** Three-gluon: $-gf_{abc}\left[(g^{-1})_{\mu\nu}(p-q)_{\rho}+(g^{-1})_{\nu\rho}(q-r)_{\mu}+(g^{-1})_{\rho\mu}(r-p)_{\nu}\right]$. Seagull: $-ig^{2}\left[f^{abe}f^{cde}((g^{-1})_{\mu\rho}(g^{-1})_{\nu\sigma}-(g^{-1})_{\mu\sigma}(g^{-1})_{\nu\rho})+\text{two permutations}\right]$. Ghost-gluon: $gf_{abc}k_{\mu}$, one momentum rather than two. Gluon propagator $-ig_{\mu\nu}/k^{2}$ in Feynman gauge; ghost propagator $i/k^{2}$; closed ghost loop $-1$; $f_{acd}f_{bcd}=C_A\delta_{ab}$.
 
 **What each becomes after the shift.** Write $k=\ell-xq$ and $\Delta=x(1-x)q^{2}$ as in [the fermion article](the-fermion-loop-a-dirac-trace-one-parameter-integral-and-the-four-thirds.html). The three numerators reduce to
 
 | diagram | numerator after symmetrisation | $\ell^{2}$ coefficient |
 | --- | --- | --- |
-| three-gluon | $\left[\cdots\right]g^{\mu\nu}+\cdots$, twelve index contractions | not evaluated here |
-| seagull | $g^{\mu\nu}\int d^{d}k/k^{2}$ | $0$ (scaleless) |
-| ghost | $\frac{2}{d}\ell^{2}g^{\mu\nu}-2x(1-x)q^{\mu}q^{\nu}$ | $\frac{2}{d}$ |
+| three-gluon | $\left[\cdots\right](g^{-1})_{\mu\nu}+\cdots$, twelve index contractions | not evaluated here |
+| seagull | $(g^{-1})_{\mu\nu}\int d^{d}k/k^{2}$ | $0$ (scaleless) |
+| ghost | $\frac{2}{d}\ell^{2}(g^{-1})_{\mu\nu}-2x(1-x)q_{\mu}q_{\nu}$ | $\frac{2}{d}$ |
 
 **The seagull, once more.** It is a tadpole: $\int d^{d}k/k^{2}=0$ in dimensional regularisation, nonzero and cutoff-squared in a cutoff. It cancels the three-gluon loop's longitudinal piece there, and it is required by the Ward identity in both schemes. Its vanishing in $\overline{\mathrm{MS}}$ is why the gauge sector's computation is three diagrams and not four in the scheme the corpus uses.
 
@@ -30,20 +30,20 @@
 **The amplitude.** With the ghost-gluon vertex carrying one momentum, the loop is
 
 $$
-i\Pi^{\mu\nu}_{ab}(q)=(-1)\int\frac{d^{d}k}{(2\pi)^{d}}\frac{\left[gf^{acd}k^{\mu}\right]\left[gf^{bdc}(k+q)^{\nu}\right]}{k^{2}(k+q)^{2}}
-=-g^{2}C_A\delta^{ab}\int\frac{d^{d}k}{(2\pi)^{d}}\frac{k^{\mu}(k+q)^{\nu}}{k^{2}(k+q)^{2}},
+i\Pi_{\mu\nu,ab}(q)=(-1)\int\frac{d^{d}k}{(2\pi)^{d}}\frac{\left[gf_{acd}k_{\mu}\right]\left[gf_{bdc}(k+q)_{\nu}\right]}{k^{2}(k+q)^{2}}
+=-g^{2}C_A\delta_{ab}\int\frac{d^{d}k}{(2\pi)^{d}}\frac{k_{\mu}(k+q)_{\nu}}{k^{2}(k+q)^{2}},
 $$
 
-where the two structure constants give $-C_A\delta^{ab}$ and the closed loop's $-1$ restores the overall minus. Symmetrising and shifting,
+where the two structure constants give $-C_A\delta_{ab}$ and the closed loop's $-1$ restores the overall minus. Symmetrising and shifting,
 
 $$
-k^{\mu}(k+q)^{\nu}+(\mu\leftrightarrow\nu)\;\longrightarrow\;\frac{2}{d}\ell^{2}g^{\mu\nu}-2x(1-x)q^{\mu}q^{\nu},
+k_{\mu}(k+q)_{\nu}+(\mu\leftrightarrow\nu)\;\longrightarrow\;\frac{2}{d}\ell^{2}(g^{-1})_{\mu\nu}-2x(1-x)q_{\mu}q_{\nu},
 $$
 
 and projecting with $P_{\mu\nu}$,
 
 $$
-P_{\mu\nu}i\Pi^{\mu\nu}=i\Pi(d-1)q^{4}=-g^{2}C_A\int_{0}^{1}dx\left[\frac{2}{d}\ell^{2}q^{2}(d-1)\right]\frac{i}{16\pi^{2}}\frac{1}{\bar\epsilon},
+P_{\mu\nu}i\Pi_{\mu\nu}=i\Pi(d-1)q^{4}=-g^{2}C_A\int_{0}^{1}dx\left[\frac{2}{d}\ell^{2}q^{2}(d-1)\right]\frac{i}{16\pi^{2}}\frac{1}{\bar\epsilon},
 $$
 
 which with $\ell^{2}\to-2\Delta$ gives
@@ -67,7 +67,7 @@ $$
 
 ## Checks
 
-1. **The ghost's numerator.** $k^{\mu}(k+q)^{\nu}\to\frac{2}{d}\ell^{2}g^{\mu\nu}-2x(1-x)q^{\mu}q^{\nu}$; the coefficient $\frac{2}{d}$ is half the scalar's $\frac{4}{d}$ ✓.
+1. **The ghost's numerator.** $k_{\mu}(k+q)_{\nu}\to\frac{2}{d}\ell^{2}(g^{-1})_{\mu\nu}-2x(1-x)q_{\mu}q_{\nu}$; the coefficient $\frac{2}{d}$ is half the scalar's $\frac{4}{d}$ ✓.
 2. **The ghost's value.** $\frac{2}{3d}\big|_{d=4}=\frac16$ ✓.
 3. **The ratio to the complex adjoint scalar.** $\frac{1/6}{1/3}=\frac12$, with the sign reversed by statistics ✓.
 4. **The sum.** $-\frac32-\frac16=-\frac53$ ✓, and $\frac{11}{3}-\frac53=2$ ✓ — the $2C_A$ gap.

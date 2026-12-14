@@ -38,8 +38,8 @@ The coupling, and there is one. $g_4$ at every vertex, the gluon's included: the
 In the model's indices, and this is where the diagram becomes a matrix statement. The $d$ and the $s$ are both spatial-line states with $B-L=+\tfrac13$; the $\mu$ and the $e$ are both lepton-line states with $B-L=-1$. So each quark leg needs an entry that carries $\Delta(B-L)=-\tfrac43$ into the lepton, and the only entries with that value are the six mixed planes. Two legs, two vertices, two entries, one index:
 
 $$
-d^{\,a}\ \xrightarrow{\ A_{ta}\ }\ e^{-},\qquad
-s^{\,a}\ \xrightarrow{\ A_{ta}\ }\ \mu_{-},
+d_{a}\ \xrightarrow{\ A_{ta}\ }\ e^{-},\qquad
+s_{a}\ \xrightarrow{\ A_{ta}\ }\ \mu_{-},
 \qquad
 \text{the same }a\in\{r,g,b\}\ \text{for both},
 $$
@@ -77,7 +77,7 @@ Why three vertices and not one. Each leptoquark vertex converts one quark into o
 The chain, in the model's indices.
 
 $$
-u^{\,a}\to e^{+},\qquad u^{\,b}\to e^{+},\qquad d^{\,c}\to\nu,
+u_{a}\to e^{+},\qquad u_{b}\to e^{+},\qquad d_{c}\to\nu,
 \qquad
 a\neq b\neq c,
 $$

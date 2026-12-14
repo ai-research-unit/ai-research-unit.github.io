@@ -42,7 +42,7 @@ $$
 
 **Limit check.** Restoring the Yukawa matrices gives $m_f=y_fv/\sqrt2$ and $h\bar ff$ couplings; CKM becomes physical when both quark Yukawa matrices are nonzero. Deleting all fermions gives Bosonic Electroweak, where the chiral content is absent and the parameter count drops to four. Decoupling the weak sector gives massless QCD+QED with six massless quarks, three charged leptons, eight gluons and a photon.
 
-**Consistency check.** Count $6+3+3+2+1=15$ per generation and $45$ in total, including colour and weak multiplicity. Check the chiral gauge couplings: left-handed doublets couple to $W^1,W^2,W^3,B$; right-handed fields couple only to colour and hypercharge. Check that the Weyl kinetic operator has no $\bar\psi\psi$ mass term and no $h\bar\psi\psi$ term. Check that the anomaly coefficients are those of the parent and cancel over three generations.
+**Consistency check.** Count $6+3+3+2+1=15$ per generation and $45$ in total, including colour and weak multiplicity. Check the chiral gauge couplings: left-handed doublets couple to $W_{1},W_{2},W_{3},B$; right-handed fields couple only to colour and hypercharge. Check that the Weyl kinetic operator has no $\bar\psi\psi$ mass term and no $h\bar\psi\psi$ term. Check that the anomaly coefficients are those of the parent and cancel over three generations.
 
 **Place in the category.** This simplified account keeps the claim, the main equation, the load-bearing facts and the limits; the full article supplies the detailed derivation, the consistency audit, the internal links and the convention notes.
 

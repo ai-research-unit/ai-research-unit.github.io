@@ -17,7 +17,7 @@ The quaternionic norm is the interval on the material sector and half the linear
 
 ### 2. Velocity space is the Klein ball, and the distance is the rapidity
 
-Cutting the future sheet $\langle\tilde V_\Phi\rangle_\natural=-1$ with $V^{0}=1$ gives $\vec v=\vec V/V^{0}$, and the induced metric from $(d\vec V)^{2}-(dV^{0})^{2}$ is the Beltrami–Klein metric,
+Cutting the future sheet $\langle\tilde V_\Phi\rangle_\natural=-1$ with $V_{0}=1$ gives $\vec v=\vec V/V_{0}$, and the induced metric from $(d\vec V)^{2}-(dV_{0})^{2}$ is the Beltrami–Klein metric,
 
 $$
 ds^{2}=\frac{\lvert d\vec v\rvert^{2}}{1-q^{2}}+\frac{\left(\vec v\cdot d\vec v\right)^{2}}{\left(1-q^{2}\right)^{2}},

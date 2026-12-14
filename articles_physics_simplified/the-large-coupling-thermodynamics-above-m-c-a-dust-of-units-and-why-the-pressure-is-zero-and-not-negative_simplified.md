@@ -3,10 +3,10 @@
 ----> <a href="../articles_physics/the-large-coupling-thermodynamics-above-m-c-a-dust-of-units-and-why-the-pressure-is-zero-and-not-negative.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** A self-dual configuration's stress vanishes pointwise, so its energy is not the integral of a $T^{00}$ but the integral of a topological density fixed by the unit count and independent of the box — and that independence is why the pressure is zero: the gas is a dust with $w=0$, not a cosmological constant with $w=-1$.
+**Claim.** A self-dual configuration's stress vanishes pointwise, so its energy is not the integral of a $T_{00}$ but the integral of a topological density fixed by the unit count and independent of the box — and that independence is why the pressure is zero: the gas is a dust with $w=0$, not a cosmological constant with $w=-1$.
 
 $$
-T^{\mu\nu}_{\text{one unit}}=0\ \text{identically for a self-dual field};\qquad \varepsilon>0,\quad p=0,\quad w=0;\qquad p\neq-\varepsilon\ \text{because }\theta_4\ \text{rotates away}
+T_{\text{one unit},\mu\nu}=0\ \text{identically for a self-dual field};\qquad \varepsilon>0,\quad p=0,\quad w=0;\qquad p\neq-\varepsilon\ \text{because }\theta_4\ \text{rotates away}
 $$
 
 ## The Load-Bearing Ideas
@@ -14,17 +14,17 @@ $$
 ### 1. The stress of one unit
 
 $$
-F=\pm\tilde{F}\ \Longrightarrow\ T^{\mu\nu}=2\operatorname{tr}\bigl(F^{\mu\alpha}F^{\nu}{}_{\alpha}-\tfrac14\eta^{\mu\nu}F^2\bigr)=0\ \text{pointwise},\qquad E=\frac{1}{g_4^2}\int\!\mathrm{d}^3x\,\operatorname{tr}\bigl(F\wedge\star F\bigr),
+F=\pm\tilde{F}\ \Longrightarrow\ T_{\mu\nu}=2\operatorname{tr}\bigl(F_{\mu\alpha}F_{\nu,\alpha}-\tfrac14(\eta^{-1})_{\mu\nu}F^2\bigr)=0\ \text{pointwise},\qquad E=\frac{1}{g_4^2}\int\!\mathrm{d}^3x\,\operatorname{tr}\bigl(F\wedge\star F\bigr),
 $$
 
-with $\vec{B}=\pm\vec{E}$ and $\eta^{\mu\nu}$ the metric. The two statements are not in conflict, because the energy is the topological charge's and not the stress's: $T^{00}$ vanishes with the rest of the stress, while what is positive is $E$, the integral of $\operatorname{tr}(F\wedge\star F)$, which is $8\pi^2/g_4^2=2\pi/\alpha_4$ per unit and does not depend on the box.
+with $\vec{B}=\pm\vec{E}$ and $(\eta^{-1})_{\mu\nu}$ the metric. The two statements are not in conflict, because the energy is the topological charge's and not the stress's: $T_{00}$ vanishes with the rest of the stress, while what is positive is $E$, the integral of $\operatorname{tr}(F\wedge\star F)$, which is $8\pi^2/g_4^2=2\pi/\alpha_4$ per unit and does not depend on the box.
 
 So the pressure is zero and the energy is positive: a gas of such units at density $n$ has $\varepsilon=n\cdot2\pi/\alpha_4$ and $p=0$ — a dust. The trace vanishes for the ordinary reason too, which is why the two articles agree: a conformal field's stress has zero trace, and a (anti-)self-dual one has a zero stress.
 
 ### 2. Why not $w=-1$
 
 $$
-T^{\mu\nu}_{\text{vac}}=-\varepsilon_{\text{vac}}\,\eta^{\mu\nu}\ (w=-1)\qquad\text{against}\qquad T^{\mu\nu}_{\text{unit}}=0\ (w=0),
+T_{\text{vac},\mu\nu}=-\varepsilon_{\text{vac}}\,(\eta^{-1})_{\mu\nu}\ (w=-1)\qquad\text{against}\qquad T_{\text{unit},\mu\nu}=0\ (w=0),
 $$
 
 the two differing in the pressure's sign and in the pressure's existence. A $\theta$-vacuum would give the first, and this phase has no $\theta$ dependence at all: $\theta_4$ is a total derivative by the census and removable again by a chiral rotation of the sixteen massless Weyl fields — so the sector's energy cannot be the $\theta$-dependent vacuum energy, and its equation of state cannot be $-1$.

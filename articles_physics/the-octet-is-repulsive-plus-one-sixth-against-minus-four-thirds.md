@@ -35,7 +35,7 @@ an antitriplet, and for no other pair. The two channels' coefficients sum to $\t
 
 ## The Field Equation
 
-**The static equation, once more.** $\partial_{\imath} G^{a\imath0}=g_s\rho^a$ with $\rho^a$ the colour charge density of
+**The static equation, once more.** $\partial_{\imath} G_{a,\imath0}=g_s\rho_{a}$ with $\rho_{a}$ the colour charge density of
 the pair. Its solution is the Coulomb field, and the energy of the field is the potential of the channel the pair is in.
 
 **The projector's arithmetic.** A $q\bar q$ pair's colour state is a sum over the singlet and octet projectors, and the

@@ -47,7 +47,7 @@ The gradient of the phase is the momentum: $\partial_\mu S=p_\mu$.
 Hamilton–Jacobi equation,
 
 $$
-g^{\mu\nu}\partial_\mu S\,\partial_\nu S=m^{2},
+(g^{-1})_{\mu\nu}\partial_\mu S\,\partial_\nu S=m^{2},
 $$
 
 with $m=0$ for the photon and the gluon. The phase does not know which carrier it belongs to.
@@ -77,10 +77,10 @@ The next order in the expansion is the transport equation, and it depends on the
 **The scalar.** For a scalar the transport is
 
 $$
-\partial_\mu\left(a^{2}\,\partial^{\mu}S\right)=0,
+\partial_\mu\left(a^{2}\,\partial_{\mu}S\right)=0,
 $$
 
-which is current conservation for the current $j^\mu=a^{2}\partial^{\mu}S$. One amplitude, one equation, and the
+which is current conservation for the current $j_{\mu}=a^{2}\partial_{\mu}S$. One amplitude, one equation, and the
 equation closes.
 
 **The Dirac field.** For a spinor the amplitude is a spinor, and the transport is a matrix equation for the spin
@@ -104,7 +104,7 @@ $\varepsilon_{\mathrm{ad}}$.
 | massive vector | $3$ | three polarisations | no, longitudinal suppressed |
 
 **The transport is a divergence condition.** Each transport equation is the statement that a current built from the
-amplitude is conserved along the ray. For the scalar the current is $a^{2}\partial^{\mu}S$ and the statement is one
+amplitude is conserved along the ray. For the scalar the current is $a^{2}\partial_{\mu}S$ and the statement is one
 real equation. For the spinor the current carries a spin density and the statement is a matrix equation, because a
 spin density has more components than a scalar current. For the vector the current carries a polarisation and the
 statement is a condition on the polarisation's parallel transport. The pattern is: the number of transport equations
@@ -117,7 +117,7 @@ The massive vector's third polarisation is the article's sharpest example of a t
 **The polarisations.** A massive spin-one field has three polarisations: two transverse and one longitudinal. A
 massless one has two. The difference is the longitudinal mode.
 
-**The suppression.** The longitudinal polarisation vector is $\epsilon_L^\mu\sim k^\mu/m$ at high momentum, and the
+**The suppression.** The longitudinal polarisation vector is $\epsilon_{L,\mu}\sim k_{\mu}/m$ at high momentum, and the
 amplitude for emitting it is suppressed by $m/E$ relative to the transverse amplitudes. That ratio is $\varepsilon_{\mathrm{ad}}$,
 the eikonal parameter.
 
@@ -218,7 +218,7 @@ controlled by $\varepsilon_{\mathrm{ad}}$. The one thing this article adds is th
 | $S$ | the eikonal phase |
 | $a$ | the eikonal amplitude |
 | $\varepsilon_{\mathrm{ad}}$ | the short-wavelength parameter |
-| $\epsilon_L^\mu$ | the longitudinal polarisation of a massive vector |
+| $\epsilon_{L,\mu}$ | the longitudinal polarisation of a massive vector |
 
 ## Further Reading
 

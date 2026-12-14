@@ -69,7 +69,7 @@ No new object: a change of basis, applied twice. The derivative is restricted, a
 
 $$
 g_4A_{A}T_{A}\ \longrightarrow\
-g_4\,\sum_{a}G_{a}T_{a}+g_4\,B\,T^{15}+g_4\left(\sum_{a}X_{a,\mu}\,T_{a,t}+\text{h.c.}\right),
+g_4\,\sum_{a}G_{a}T_{a}+g_4\,B\,T_{15}+g_4\left(\sum_{a}X_{a,\mu}\,T_{a,t}+\text{h.c.}\right),
 $$
 
 where $T_{a,t}$ are the six mixed generators. The gluon piece and the $B-L$ piece are the residual ones; the mixed piece is heavy. Note that all three carry the same $g_4$: the split is a split of generators, not of couplings.
@@ -79,7 +79,7 @@ The weak pieces are not a split of the fifteen. They are new connections, and th
 **2.2 At $M_{\mathrm{VR}}$.** The right triplet splits into a surviving $\mathrm{U}(1)_R$ and two heavy directions, and the surviving piece combines with $B-L$ into hypercharge:
 
 $$
-g_4\,B\,T^{15}+g_R\,V^{3}\frac{\sigma^{3}}{2}\ \longrightarrow\
+g_4\,B\,T_{15}+g_R\,V_{3}\frac{\sigma_{3}}{2}\ \longrightarrow\
 g_Y\,B'\,Y+g_R\,(\text{heavy neutral}),
 $$
 
@@ -88,7 +88,7 @@ with $Y=T_{3R}+\tfrac12(B-L)$, $B'$ the hypercharge field, and the heavy neutral
 **2.3 After $M_W$.** The left triplet splits into the surviving $\mathrm{U}(1)$ and two heavy directions, and the neutral fields mix again:
 
 $$
-g\,W^{3}\frac{\tau^{3}}{2}+g_Y\,B'\,Y\ \longrightarrow\
+g\,W_{3}\frac{\tau_{3}}{2}+g_Y\,B'\,Y\ \longrightarrow\
 e\,A\,Q+g\,(\text{heavy neutral}),
 $$
 

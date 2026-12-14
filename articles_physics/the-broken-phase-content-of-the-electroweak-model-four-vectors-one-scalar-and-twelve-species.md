@@ -24,8 +24,8 @@ The physical degrees of freedom are $3\times3+2+1=12$: three massive vectors at 
 
 | field | type | mass | degrees of freedom | origin |
 |---|---|---|---|---|
-| $W^\pm_\mu$ | complex vector | $M_W=gv/2$ | $2\times3=6$ | $W^1,W^2,\tau^aL_L$ |
-| $Z_\mu$ | real vector | $M_Z=M_W/\cos\theta_W$ | $3$ | neutral rotation of $W^3,B$ |
+| $W^\pm_\mu$ | complex vector | $M_W=gv/2$ | $2\times3=6$ | $W_{1},W_{2},\tau_{a}L_L$ |
+| $Z_\mu$ | real vector | $M_Z=M_W/\cos\theta_W$ | $3$ | neutral rotation of $W_{3},B$ |
 | $A_\mu$ | real vector | $0$ | $2$ | orthogonal neutral combination |
 | $h$ | real scalar | $m_h=\sqrt{2\lambda}\,v$ | $1$ | radial component of $H$ |
 | $G^\pm,G^0$ | would-be Goldstones | eaten | $0$ physical | angular components of $H$ |
@@ -38,8 +38,8 @@ The nine massive fermion species are the six quarks and three charged leptons; t
 The neutral rotation that defines $A$ and $Z$ is
 
 $$
-A_\mu=\sin\theta_W W^3_\mu+\cos\theta_W B_\mu,\qquad
-Z_\mu=\cos\theta_W W^3_\mu-\sin\theta_W B_\mu,\qquad
+A_\mu=\sin\theta_W W_{3,\mu}+\cos\theta_W B_\mu,\qquad
+Z_\mu=\cos\theta_W W_{3,\mu}-\sin\theta_W B_\mu,\qquad
 \tan\theta_W=\frac{g_{\mathrm Y}}{g}.
 $$
 
@@ -51,15 +51,15 @@ In unitary gauge the scalar doublet is $H=(0,(v+h)/\sqrt2)^T$, and the density i
 
 $$
 \mathcal L_{\mathrm{EW}}^{\mathrm{broken}}
-=-\tfrac14 W^a_{\mu\nu}W^{a\mu\nu}-\tfrac14B_{\mu\nu}B^{\mu\nu}
+=-\tfrac14 W_{a,\mu\nu}W_{a,\mu\nu}-\tfrac14B_{\mu\nu}B_{\mu\nu}
 +\sum_f n_f\bar\psi_f(\mathbf D-m_f)\psi_f
-+\tfrac12\partial_\mu h\partial^\mu h-\tfrac12m_h^2h^2
++\tfrac12\partial_\mu h\partial_{\mu} h-\tfrac12m_h^2h^2
 -\frac{m_f}{v}h\bar\psi_f\psi_f
-+\frac{2m_W^2}{v}hW^+_\mu W^{-\mu}+\frac{m_Z^2}{v}hZ_\mu Z^\mu
++\frac{2m_W^2}{v}hW^+_\mu W_{-,\mu}+\frac{m_Z^2}{v}hZ_\mu Z_{\mu}
 +\cdots ,
 $$
 
-where the displayed terms are the mass and cubic $h$ couplings; the $hVV$ and $hhVV$ terms come from $(D_\mu H)^\dagger D^\mu H$, and the Goldstones are absent in unitary gauge. The fermion sum carries $n_f=3$ for quarks and $n_f=1$ for leptons, and there is no colour vertex.
+where the displayed terms are the mass and cubic $h$ couplings; the $hVV$ and $hhVV$ terms come from $(D_\mu H)^\dagger D_{\mu} H$, and the Goldstones are absent in unitary gauge. The fermion sum carries $n_f=3$ for quarks and $n_f=1$ for leptons, and there is no colour vertex.
 
 The broken-phase parameter basis is $(g,g_{\mathrm Y},v,m_h)$ plus nine fermion masses and four CKM parameters, totaling $17$. Equivalently one may use $(e,\sin^2\theta_W,M_Z,m_h)$ plus the same fermion data, with the tree-level relations $M_W=M_Z\cos\theta_W$ and $G_F=1/(\sqrt2v^2)$. The scalar potential's two parameters map to $(v,m_h)$; see [the Higgs pieces article](the-higgs-kinetic-and-mass-pieces-and-the-tadpole-condition-that-fixes-v.html).
 
@@ -75,7 +75,7 @@ M_W=\frac{gv}{2},\quad M_Z=\frac{\sqrt{g^2+g_{\mathrm Y}^2}\,v}{2},\quad M_A=0,\
 \;}
 $$
 
-The conventions are those fixed at the head of the category: the gauge group is $\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$ with four connections $W^1,W^2,W^3,B$; the fermion list is twelve species with colour entering only as multiplicity three on every quark line; the scalar is one complex doublet $H$ with $Y_H=1/2$; and the truncation is dimension four. No colour connection is present, so no colour generator can be contracted and no colour vertex exists. Every equation below is dimensionless in the Original Planck Units, and every quark sum carries the explicit factor three.
+The conventions are those fixed at the head of the category: the gauge group is $\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$ with four connections $W_{1},W_{2},W_{3},B$; the fermion list is twelve species with colour entering only as multiplicity three on every quark line; the scalar is one complex doublet $H$ with $Y_H=1/2$; and the truncation is dimension four. No colour connection is present, so no colour generator can be contracted and no colour vertex exists. Every equation below is dimensionless in the Original Planck Units, and every quark sum carries the explicit factor three.
 
 **Step 1.** The physical degrees of freedom are $3\times3+2+1=12$: three massive vectors at three polarisations each, the photon at two, and one neutral scalar. Before breaking the count is the same: four massless vectors at two polarisations ($8$) plus four real scalar components ($4$).
 
@@ -92,7 +92,7 @@ The ledger records what the article counts and how each item enters the action.
 
 | item | entry in the Electroweak Model | colour role | status |
 |---|---|---|---|
-| gauge connections | $W^1,W^2,W^3,B$ (four real vectors) | none | kept |
+| gauge connections | $W_{1},W_{2},W_{3},B$ (four real vectors) | none | kept |
 | fermion species | six quark flavours and six lepton flavours | multiplicity $3$ on quarks only | kept |
 | scalar doublet | $H=(H^+,H^0)^T$, $Y=1/2$ | none | kept |
 | parameters | $g,g_{\mathrm Y},v,m_h$, nine fermion masses, four CKM parameters | none | $17$ total |
@@ -102,11 +102,11 @@ Applied to this article, the ledger gives: Four Vectors, One Scalar and Twelve S
 
 The count of parameters is stable under the choice of basis. One may use $(g,g_{\mathrm Y},v,m_h)$ or the equivalent broken-phase set $(e,M_W,M_Z,m_h)$ together with the tree-level relations $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$, $M_W=gv/2$ and $M_Z=M_W/\cos\theta_W$. The nine fermion masses and the four CKM parameters are common to both bases. A reader who changes basis must not add a parameter: the bases are invertible at tree level.
 
-The signs in the ledger follow from the covariant derivative $D_\mu=\partial_\mu-ig\tau^aW^a_\mu/2-ig_{\mathrm Y}YB_\mu$. The $\mathrm{SU}(2)_L$ generator is $T^a=\tau^a/2$ and the charge is $Q=T_3+Y$. In the broken basis the photon couples to $eQ$, the $Z$ to $g(T_3-\sin^2\theta_WQ)/\cos\theta_W$, and the $W^\pm$ to $g/\sqrt2$ acting on left-handed doublets. The quark current carries the extra factor three in the sum over degenerate colour copies; it carries no colour matrix.
+The signs in the ledger follow from the covariant derivative $D_\mu=\partial_\mu-ig\tau_{a}W_{a,\mu}/2-ig_{\mathrm Y}YB_\mu$. The $\mathrm{SU}(2)_L$ generator is $T_{a}=\tau_{a}/2$ and the charge is $Q=T_3+Y$. In the broken basis the photon couples to $eQ$, the $Z$ to $g(T_3-\sin^2\theta_WQ)/\cos\theta_W$, and the $W^\pm$ to $g/\sqrt2$ acting on left-handed doublets. The quark current carries the extra factor three in the sum over degenerate colour copies; it carries no colour matrix.
 
 ## Limits and Special Cases
 The article's statement is stable under the standard limiting operations of the category, and each limit removes a definite piece.
-- In unitary gauge the scalar doublet is $H=(0,(v+h)/\sqrt2)^T$, and the density is where the displayed terms are the mass and cubic $h$ couplings; the $hVV$ and $hhVV$ terms come from $(D_\mu H)^\dagger D^\mu H$, and the Goldstones are absent in unitary gauge.
+- In unitary gauge the scalar doublet is $H=(0,(v+h)/\sqrt2)^T$, and the density is where the displayed terms are the mass and cubic $h$ couplings; the $hVV$ and $hhVV$ terms come from $(D_\mu H)^\dagger D_{\mu} H$, and the Goldstones are absent in unitary gauge.
 - The fermion sum carries $n_f=3$ for quarks and $n_f=1$ for leptons, and there is no colour vertex.
 - **Free-layer limit.** Turning the gauge couplings to zero leaves the four vector fields, the twelve species and the scalar as a free layer; the vertices disappear while the colour multiplicity three remains in the quark sums.
 - **No-scalar or decoupling limit.** Removing the doublet or taking its mass scale to infinity deletes the scalar block; the electroweak gauge fields are then not given masses by a vacuum value, and the resulting theory is not the broken Electroweak Model. The category records this as a different particular case, not as a deformation inside the model.
@@ -135,7 +135,7 @@ The article does not derive the numerical values of the couplings or masses; it 
 ## Summary of Notation
 | symbol | meaning in this article |
 |---|---|
-| $W^a_\mu$ | $\mathrm{SU}(2)_L$ connection, $a=1,2,3$ |
+| $W_{a,\mu}$ | $\mathrm{SU}(2)_L$ connection, $a=1,2,3$ |
 | $B_\mu$ | $\mathrm{U}(1)_Y$ connection |
 | $g$, $g_{\mathrm Y}$ | $\mathrm{SU}(2)_L$ and $\mathrm{U}(1)_Y$ couplings |
 | $\theta_W$ | weak mixing angle, $\tan\theta_W=g_{\mathrm Y}/g$ |

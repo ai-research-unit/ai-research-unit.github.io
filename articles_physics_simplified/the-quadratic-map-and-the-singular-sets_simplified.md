@@ -45,7 +45,7 @@ $$
 
 and the orbit escapes — verified on one hundred random pairs of a parameter and a point, with no counterexample. $\delta$ vanishes exactly on the cone, so the theorem is the honest replacement of the single radius: a family of radii indexed by the distance to the zero divisors, diverging as that distance goes to zero.
 
-The Green's function on the escaping set is $G_{\tilde C}(\tilde Q)=\lim_{n\to\infty}2^{-n}\log^{+}\lVert F_{\tilde C}^{n}(\tilde Q)\rVert$, and
+The Green's function on the escaping set is $G_{\tilde C}(\tilde Q)=\lim_{n\to\infty}2^{-n}\log^{+}\lVert F_{\tilde C,n}(\tilde Q)\rVert$, and
 
 $$
 G_{\tilde C}\circ F_{\tilde C}=2G_{\tilde C},

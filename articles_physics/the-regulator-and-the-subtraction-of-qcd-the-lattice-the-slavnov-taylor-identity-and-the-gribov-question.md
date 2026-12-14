@@ -120,7 +120,7 @@ article's ending states that.
 ## The Counterterms, Enumerated
 
 **The four renormalisations.** The gluon's wavefunction $Z_3$, the quark's $Z_2$, the quark's mass $Z_m$, and the
-coupling $Z_{g_s}$. The ghost's $Z_3^{c}$ and the vertex renormalisations $Z_1$ (quark–gluon), $Z_{1}^{3g}$
+coupling $Z_{g_s}$. The ghost's $Z_{3,c}$ and the vertex renormalisations $Z_1$ (quark–gluon), $Z_{1}^{3g}$
 (three-gluon) and $Z_{1}^{4g}$ (four-gluon) complete the list.
 
 **The identities that reduce the list.** The Slavnov–Taylor identities force
@@ -147,7 +147,7 @@ multi-year computation and the answer is that the list suffices.
 ## The Slavnov–Taylor Identity, Written
 
 **The identity for the quark–gluon vertex.** In a general covariant gauge,
-$k^{\imath}\Gamma_{a,\imath}(p,p-k)=g_sT_a\bigl[S^{-1}(p)-S^{-1}(p-k)\bigr]$ up to the ghost's contribution. The
+$k_{\imath}\Gamma_{a,\imath}(p,p-k)=g_sT_a\bigl[S^{-1}(p)-S^{-1}(p-k)\bigr]$ up to the ghost's contribution. The
 statement is that the vertex's longitudinal part is the difference of inverse propagators, exactly as in QED, with the
 extra ghost term.
 
@@ -156,7 +156,7 @@ carries it, and the identity is the statement that the ghost's contribution rest
 would otherwise break. In the abelian limit the ghost decouples and the identity reduces to the Ward identity.
 
 **The identity for the three-gluon vertex.**
-$k^{\imath}\Gamma^{3g}_{\imath\jmath\rho}=g_sf_{abc}\bigl[\Pi_{\jmath\rho} (k_2)-\Pi_{\jmath\rho}(k_3)\bigr]$ with
+$k_{\imath}\Gamma^{3g}_{\imath\jmath\rho}=g_sf_{abc}\bigl[\Pi_{\jmath\rho} (k_2)-\Pi_{\jmath\rho}(k_3)\bigr]$ with
 $\Pi$ the gluon's inverse propagator. The longitudinal part of the vertex is the
 difference of the transverse projections, which is why the vacuum polarisation's longitudinal part cancels.
 

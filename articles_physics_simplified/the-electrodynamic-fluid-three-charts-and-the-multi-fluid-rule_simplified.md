@@ -18,10 +18,10 @@ Each chart is a choice of variables that makes one identity trivial; a reader wi
 | chart | the variables | good for | what it makes trivial |
 |---|---|---|---|
 | Eulerian | $n$, $\vec v$, $p$ | conservation laws and shocks | continuity is a divergence |
-| Lagrangian | comoving labels $X^{i}$ | trajectories and vorticity | acceleration is a material derivative |
+| Lagrangian | comoving labels $X_{i}$ | trajectories and vorticity | acceleration is a material derivative |
 | polar | amplitude $\sqrt{n}$, phase $\varsigma$ | gauge coupling and the quantum limit | minimal coupling is a shift |
 
-The map is a change of variables: the density is the amplitude squared, $n=\psi^{\natural}\psi$, so the amplitude is $\sqrt{n}$ and the density a modulus, not a signed quantity; the velocity is the phase's gradient shifted by the connection, $\vec v=(\nabla\varsigma-ϙ\vec A)/m$; and the Lagrangian labels are the velocity's integral curves, $\mathrm dX^{i}/\mathrm dt=v^{i}$, invertible as long as the flow has no caustic. In the polar word $\psi=\sqrt{n}\,U$ the modulus carries the density and $U^{\natural}U=1$ makes $\psi^{\natural}\psi$ phase-blind, which is why the charge density precedes any current.
+The map is a change of variables: the density is the amplitude squared, $n=\psi^{\natural}\psi$, so the amplitude is $\sqrt{n}$ and the density a modulus, not a signed quantity; the velocity is the phase's gradient shifted by the connection, $\vec v=(\nabla\varsigma-ϙ\vec A)/m$; and the Lagrangian labels are the velocity's integral curves, $\mathrm dX_{i}/\mathrm dt=v_{i}$, invertible as long as the flow has no caustic. In the polar word $\psi=\sqrt{n}\,U$ the modulus carries the density and $U^{\natural}U=1$ makes $\psi^{\natural}\psi$ phase-blind, which is why the charge density precedes any current.
 
 ### 2. The connection
 

@@ -33,7 +33,7 @@ sections cite row by row.
 
 $$
 \begin{aligned}
-\mathcal L_{\mu_{\Xi}=\mu_{s}=0}={}&-\tfrac14\operatorname{tr}F_{\mu\nu}F^{\mu\nu}
+\mathcal L_{\mu_{\Xi}=\mu_{s}=0}={}&-\tfrac14\operatorname{tr}F_{\mu\nu}F_{\mu\nu}
 +\bar\xi\,\mathbf{D}\xi
 +\operatorname{tr}\bigl(D_{\mu}\Xi\bigr)^{2}\\
 &-\lambda_{1}\operatorname{tr}\Xi^{4}-\lambda_{2}\bigl(\operatorname{tr}\Xi^{2}\bigr)^{2}
@@ -47,8 +47,8 @@ $$
 with $F_{\mu\nu}=\partial_{\mu}A_{\nu}-\partial_{\nu}A_{\mu}-ig_{4}[A_{\mu},A_{\nu}]$,
 $D_{\mu}=\partial_{\mu}-ig_{4}A_{\mu}$ on the adjoint and on the quartet,
 $\Xi_{0}=\Xi-\tfrac14(\operatorname{tr}\Xi)\mathbb 1$, and
-$\mathcal L_{\mathrm{gf}}=-\tfrac{1}{2\zeta}\operatorname{tr}(\partial^{\mu}A_{\mu})^{2}$ with its ghost pair
-and $\mathcal L_{\theta_{4}}=\theta_{4}\,\epsilon^{\mu\nu\rho\sigma}\operatorname{tr}F_{\mu\nu}F_{\rho\sigma}$.
+$\mathcal L_{\mathrm{gf}}=-\tfrac{1}{2\zeta}\operatorname{tr}(\partial_{\mu}A_{\mu})^{2}$ with its ghost pair
+and $\mathcal L_{\theta_{4}}=\theta_{4}\,\epsilon_{\mu\nu\rho\sigma}\operatorname{tr}F_{\mu\nu}F_{\rho\sigma}$.
 
 **The one-line difference from the parent.** The parent's $\mathcal L_{0}$ begins with
 $-\mu_{\Xi}\operatorname{tr}\Xi^{2}-\mu_{s}(\operatorname{tr}\Xi)^{2}$; the case's begins with the first
@@ -138,7 +138,7 @@ every field has its canonical dimension:
 
 | object | dimension | under $\omega$ |
 | --- | --- | --- |
-| $x^{\mu}$ | $-1$ | $x\mapsto e^{-\omega}x$ |
+| $x_{\mu}$ | $-1$ | $x\mapsto e^{-\omega}x$ |
 | $A_{\mu}$ | $1$ | $A_{\mu}\mapsto e^{\omega}A_{\mu}$ |
 | $\xi$ | $3/2$ | $\xi\mapsto e^{3\omega/2}\xi$ |
 | $\Xi$ | $1$ | $\Xi\mapsto e^{\omega}\Xi$ |
@@ -158,9 +158,9 @@ for constant $\omega$. The proof is the table: every term has dimension four, ev
 zero, and the measure and the derivatives scale by opposite factors. No term is improved, no total derivative
 is added, and no anomaly is invoked — this is the classical statement.
 
-**The current.** The Noether current of the dilatation is $J^{D}_{\mu}=x^{\nu}\Theta_{\mu\nu}$ up to the usual
+**The current.** The Noether current of the dilatation is $J^{D}_{\mu}=x_{\nu}\Theta_{\mu\nu}$ up to the usual
 improvement of the stress tensor, and its conservation is the classical Ward identity
-$\partial^{\mu}J^{D}_{\mu}=0$. The article prints the current's form and does not compute the improvement
+$\partial_{\mu}J^{D}_{\mu}=0$. The article prints the current's form and does not compute the improvement
 coefficients; the gauge-identity article states the one-loop anomaly.
 
 **Why it is accidental.** $\mathrm{SU}(4)$ has no scale generator. The invariance exists because the two

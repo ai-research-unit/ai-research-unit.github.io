@@ -25,7 +25,7 @@ Write each field as $a(x)e^{2\pi iS(x)}$, with a slowly varying amplitude and a 
 
 ### 2. The phase equation is universal
 
-In the eikonal limit every carrier gives $g^{\mu\nu}\partial_\mu S\partial_\nu S=m^{2}$, with $m=0$
+In the eikonal limit every carrier gives $(g^{-1})_{\mu\nu}\partial_\mu S\partial_\nu S=m^{2}$, with $m=0$
 for the photon and gluon. The mass and the spin enter only at the next order, so the phase does not know
 which carrier it belongs to. The universality is of the equation's form, not of its solution:
 $(\partial S-eA)^{2}=m^{2}$ contains the charge and the mass, so a scalar and a photon share a phase
@@ -46,7 +46,7 @@ The transport is the next order in the expansion, and it depends on the carrier'
 
 ### 4. The vector loses the longitudinal mode
 
-A massive vector has three polarisations and a massless one has two. The longitudinal polarisation vector is $\epsilon_L^\mu\sim k^\mu/m$, and its emission amplitude is suppressed by $m/E$, which is $\varepsilon_{\mathrm{ad}}$. At leading eikonal order the massive vector transports like a massless one.
+A massive vector has three polarisations and a massless one has two. The longitudinal polarisation vector is $\epsilon_{L,\mu}\sim k_{\mu}/m$, and its emission amplitude is suppressed by $m/E$, which is $\varepsilon_{\mathrm{ad}}$. At leading eikonal order the massive vector transports like a massless one.
 
 ### 5. The Dirac field transports spin
 
@@ -57,7 +57,7 @@ the spin, so the spinor's eikonal error is of order $\varepsilon_{\mathrm{ad}}/2
 
 ### 6. The scalar closes
 
-The scalar's amplitude is one complex number, and its transport is one real equation for the modulus: $\partial_\mu(a^2\partial^\mu S)=0$. There is no leftover component, so the equation closes on the ansatz and the eikonal is exact at the eikonal order.
+The scalar's amplitude is one complex number, and its transport is one real equation for the modulus: $\partial_\mu(a^2\partial_{\mu} S)=0$. There is no leftover component, so the equation closes on the ansatz and the eikonal is exact at the eikonal order.
 
 ### 7. The refusal
 

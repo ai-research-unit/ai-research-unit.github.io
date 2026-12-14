@@ -53,7 +53,7 @@ $$
 \frac{g_{ZWW}}{g_{\gamma WW}}=\frac{g\cos\theta_W}{e}=\frac{\cos\theta_W}{\sin\theta_W}=\cot\theta_W .
 $$
 
-Why there is no three-$W$ vertex. Charge conservation. Three $W$ fields carry charges $\pm1$ and cannot sum to zero unless one is neutral, and the neutral member of the triplet is $W^3$, whose couplings are the $\gamma$ and $Z$ rules above. The absence is not an accident of the normalisation; it is the $U(1)_{\mathrm{em}}$ selection rule.
+Why there is no three-$W$ vertex. Charge conservation. Three $W$ fields carry charges $\pm1$ and cannot sum to zero unless one is neutral, and the neutral member of the triplet is $W_{3}$, whose couplings are the $\gamma$ and $Z$ rules above. The absence is not an accident of the normalisation; it is the $U(1)_{\mathrm{em}}$ selection rule.
 
 ## The Electroweak Quartics
 
@@ -72,7 +72,7 @@ with $c_{4V}$ one of the four entries of the table and the indices $\mu\nu$ on o
 | $W_{+}W_{-}ZZ$ | $g^2\cos^2\theta_W$ | $e^2\cot^2\theta_W$ |
 | $W_{+}W_{-}AZ$ | $eg\cos\theta_W$ | $e^2\cot\theta_W$ |
 
-The four coefficients are one product. Each is the product of the two couplings that the corresponding pair of legs carries: the charged pair carries $g$ twice, through its two $W^3$ couplings, and the neutral pair carries whichever of $e$ and $g\cos\theta_W$ its two legs have. The $W_{+}W_{-}AZ$ entry is the cross term and carries one of each.
+The four coefficients are one product. Each is the product of the two couplings that the corresponding pair of legs carries: the charged pair carries $g$ twice, through its two $W_{3}$ couplings, and the neutral pair carries whichever of $e$ and $g\cos\theta_W$ its two legs have. The $W_{+}W_{-}AZ$ entry is the cross term and carries one of each.
 
 **The ratio test.** The four coefficients satisfy $c_{WWAA}c_{WWZZ}=c_{WWWZ}^2$, because the middle entry is a geometric mean. That identity is a one-line check that the four come from one square and not from four independent parameters.
 

@@ -40,7 +40,7 @@ because the fermion pair and the traceless scalar are contracted into a gauge si
 **The fermion two-point identity.** For the gauge current,
 
 $$
-k_{\mu}\Gamma^{\mu}(p+k,p)=S_{F}^{-1}(p+k)-S_{F}^{-1}(p),
+k_{\mu}\Gamma_{\mu}(p+k,p)=S_{F}^{-1}(p+k)-S_{F}^{-1}(p),
 $$
 
 with $S_{F}^{-1}(p)=y\Xi_{0}-\sum_{\mu}p_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}$ in the case. The right-hand side is the difference of two inverse propagators, so the mass term cancels in the difference: $y\Xi_{0}-y\Xi_{0}=0$. The identity is satisfied with the case's propagator for the same reason it is satisfied with the parent's — the mass term is momentum-independent and cancels.
@@ -51,14 +51,14 @@ with $S_{F}^{-1}(p)=y\Xi_{0}-\sum_{\mu}p_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}
 
 ## The Anomaly
 
-**The triangle.** The cubic anomaly is proportional to $\operatorname{tr}\bigl(\{T^{a},T^{b}\}T^{c}\bigr)$ summed over the fermion content. The content is the parent's — eight Weyl fields in $\mathbf4\oplus\bar{\mathbf4}$ — so the sum is the parent's and it cancels.
+**The triangle.** The cubic anomaly is proportional to $\operatorname{tr}\bigl(\{T_{a},T_{b}\}T_{c}\bigr)$ summed over the fermion content. The content is the parent's — eight Weyl fields in $\mathbf4\oplus\bar{\mathbf4}$ — so the sum is the parent's and it cancels.
 
 **Why a Yukawa cannot enter.** The anomaly is a property of the gauge currents' triangle. A Yukawa vertex attaches a scalar to two fermions; it is not a gauge current. Deleting a Yukawa row therefore cannot create or remove an anomaly.
 
 **The axial current.** Its divergence has the standard form
 
 $$
-\partial_{\mu}j^{\mu}_{5}=2i\,\bar\xi\,M\,\mathsf{V}_{\mathrm{vol}}\,\xi+\frac{g_{4}^{2}}{16\pi^{2}}\epsilon^{\mu\nu\kappa\lambda}\operatorname{tr}F_{\mu\nu}F_{\kappa\lambda},
+\partial_{\mu}j_{\mu,5}=2i\,\bar\xi\,M\,\mathsf{V}_{\mathrm{vol}}\,\xi+\frac{g_{4}^{2}}{16\pi^{2}}\epsilon_{\mu\nu\kappa\lambda}\operatorname{tr}F_{\mu\nu}F_{\kappa\lambda},
 $$
 
 with $M=y\Xi_{0}$. The mass term is traceless, so the trace direction contributes nothing to the axial divergence. In the parent the trace piece $y'(\operatorname{tr}\Xi)\left(-i\bar\xi\,\xi\,\vec e_z\right)$ was present; the case removes it.
@@ -148,8 +148,8 @@ The parent's BRST system, Ward identities, anomaly cancellation and axioms all s
 | symbol | meaning |
 | --- | --- |
 | $s$ | the BRST operator, $s^{2}=0$ |
-| $\Gamma^{\mu}$ | the amputated fermion–gauge vertex |
-| $j^{\mu}_{5}$ | the axial current |
+| $\Gamma_{\mu}$ | the amputated fermion–gauge vertex |
+| $j_{\mu,5}$ | the axial current |
 | $\arg(y'/y)$ | the parent's invariant matter phase, absent |
 | $\theta_{4}$ | the topological angle, the remaining $CP$-odd parameter |
 

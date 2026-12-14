@@ -13,9 +13,9 @@
 
 ## The Identity
 
-**What the method does.** Split the gauge field into a background $B$ and a quantum fluctuation $A$, $A_{\mu}=B_{\mu}+a_{\mu}$, and fix the gauge of the *fluctuation* with a term $\frac{1}{2\xi}\left(D_{\mu}(B)a^{\mu}\right)^{2}$ that is covariant with respect to the background. The gauge-fixing term then breaks the quantum gauge symmetry but preserves the background one, and the consequence is that the effective action $\Gamma[B]$ is a gauge-invariant functional of $B$ alone.
+**What the method does.** Split the gauge field into a background $B$ and a quantum fluctuation $A$, $A_{\mu}=B_{\mu}+a_{\mu}$, and fix the gauge of the *fluctuation* with a term $\frac{1}{2\xi}\left(D_{\mu}(B)a_{\mu}\right)^{2}$ that is covariant with respect to the background. The gauge-fixing term then breaks the quantum gauge symmetry but preserves the background one, and the consequence is that the effective action $\Gamma[B]$ is a gauge-invariant functional of $B$ alone.
 
-**The consequence for the coupling.** Because $\Gamma[B]$ is invariant under $B\to B+\delta B$ with the background transformation, the coefficient of $\frac{1}{4}F_{\mu\nu}^{a}(B)F^{a\mu\nu}(B)$ in $\Gamma$ is renormalised by a single constant, and the coupling that multiplies it is the same $g$ that multiplies the quantum vertices. Writing $B_{0}=Z_{B}^{1/2}B$ and $g_{0}=Z_{g}g$, background gauge invariance forces
+**The consequence for the coupling.** Because $\Gamma[B]$ is invariant under $B\to B+\delta B$ with the background transformation, the coefficient of $\frac{1}{4}F_{\mu\nu,a}(B)F_{a,\mu\nu}(B)$ in $\Gamma$ is renormalised by a single constant, and the coupling that multiplies it is the same $g$ that multiplies the quantum vertices. Writing $B_{0}=Z_{B}^{1/2}B$ and $g_{0}=Z_{g}g$, background gauge invariance forces
 
 $$
 Z_{g}\,Z_{B}=\text{the constant that normalises}\ F^{2}\ \text{once},

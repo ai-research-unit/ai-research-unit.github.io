@@ -108,7 +108,7 @@ is a total derivative whose divergence is $F_{a}\tilde F_{a}$, so its integral o
 **The three-dimensional object, for contrast.** In three dimensions the same term is not a total derivative:
 
 $$
-\mathcal L_{\mathrm{CS}}=\frac{\kappa}{4\pi}\sum_{a}\epsilon^{\imath\jmath k}A_{a,\imath}\partial_{\jmath}A_{a,k},
+\mathcal L_{\mathrm{CS}}=\frac{\kappa}{4\pi}\sum_{a}\epsilon_{\imath\jmath k}A_{a,\imath}\partial_{\jmath}A_{a,k},
 $$
 
 and it gives each connection a mass $\mu=|\kappa|$ — with a sign that depends on the helicity. That is the topological mass proper: the two helicities acquire $\pm\kappa$, so the theory is parity-odd and the mass is not a screening scale but a helicity splitting.

@@ -23,7 +23,7 @@ The following relations are the exact ones preserved from the full article; they
 
 | relation | content |
 |---|---|
-| gauge content | four connections $W^1,W^2,W^3,B$; twelve species; one doublet |
+| gauge content | four connections $W_{1},W_{2},W_{3},B$; twelve species; one doublet |
 | colour | multiplicity $3$ on quark sums only; no colour connection |
 | parameter count | $17=4+9+4$ in the broken basis |
 | Standard Model: $12$ gauge fields ($8$ gluons + $4$ electroweak), $12$ species with colour multiplicity three, doublet, QCD vertex, $\theta_{\mathrm{QCD}}$; $19$ parameters. | preserved relation |

@@ -33,7 +33,7 @@ $$
 -\frac{g}{\cos\theta_W}\sum_f\,i\bar f\,\vec e_{\mu}\Bigl(\tfrac12T_3^f\bigl(f+i\,f\vec e_z\bigr)-Q_f\sin^2\theta_W f\Bigr)\vec e_{\mathrm{spt}(\mu)}\,Z_\mu .
 $$
 
-Where $1/\cos\theta_W$ comes from, in three lines. In the unbroken basis the neutral couplings are $gW^3_\mu T_3+g_{\mathrm Y}B_\mu Y$, with $Y=Q-T_3$ and $g_{\mathrm Y}=g\tan\theta_W$. Substituting $W^3=\cos\theta_WZ+\sin\theta_WA$ and $B=-\sin\theta_WZ+\cos\theta_WA$ and collecting the $Z$ terms,
+Where $1/\cos\theta_W$ comes from, in three lines. In the unbroken basis the neutral couplings are $gW_{3,\mu} T_3+g_{\mathrm Y}B_\mu Y$, with $Y=Q-T_3$ and $g_{\mathrm Y}=g\tan\theta_W$. Substituting $W_{3}=\cos\theta_WZ+\sin\theta_WA$ and $B=-\sin\theta_WZ+\cos\theta_WA$ and collecting the $Z$ terms,
 
 $$
 g\cos\theta_WT_3-\frac{g\sin^2\theta_W}{\cos\theta_W}(Q-T_3)=\frac{g}{\cos\theta_W}\Bigl[T_3(\cos^2\theta_W+\sin^2\theta_W)-Q\sin^2\theta_W\Bigr],

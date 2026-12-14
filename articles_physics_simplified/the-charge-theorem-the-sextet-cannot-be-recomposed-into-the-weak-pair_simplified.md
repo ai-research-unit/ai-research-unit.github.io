@@ -80,7 +80,7 @@ $$
 
 with the heavy eigenvector $T_{L,x}+T_{R,x}$, which is $-A_{tx}$, a leptoquark plane, and the massless one $T_{L,x}-T_{R,x}$, which is $-A_{yz}$, a spatial plane — the physical states are the leptoquark and the adjoint direction, and the halves are the $45^\circ$ rotated basis.
 
-What a mixing angle needs, and what is missing: mass mixing requires degeneracy — $W^3$ and $B$ mix into $Z$ and $\gamma$ because both are massless before the breaking — while here the two halves are split $32v^2$ against $0$, maximally non-degenerate, so there is nothing for them to mix with; the condensate destroys degeneracy by design, and that is what makes the identities bookkeeping rather than dynamics.
+What a mixing angle needs, and what is missing: mass mixing requires degeneracy — $W_{3}$ and $B$ mix into $Z$ and $\gamma$ because both are massless before the breaking — while here the two halves are split $32v^2$ against $0$, maximally non-degenerate, so there is nothing for them to mix with; the condensate destroys degeneracy by design, and that is what makes the identities bookkeeping rather than dynamics.
 
 ### 5. The $45^\circ$, and the factor $2.16$
 

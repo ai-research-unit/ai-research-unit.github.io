@@ -10,7 +10,7 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 **The corner.** Corner 5, coordinate $1/N\to0$. The corner's field content has one object whose $N$ scaling is not the
 meson's: the baryon, built from $N$ quarks. This article states what that construction does to the spectrum.
 
-**The term it exploits.** The epsilon tensor that makes the baryon a colour singlet: $\epsilon^{i_1\cdots i_N}$ with $N$
+**The term it exploits.** The epsilon tensor that makes the baryon a colour singlet: $\epsilon_{i_1\cdots i_N}$ with $N$
 indices, saturated by $N$ quark fields. Its index count is what makes the mass grow.
 
 **The number it prints.** Only the baryon's mass grows with $N$: $M_B/N=3.072\times10^{-20}/3=1.024\times10^{-20}$ per quark, while the meson's
@@ -152,7 +152,7 @@ constituent-count effect, and the epsilon tensor is where the count comes from.
 | $M_B$ | $3.072\times10^{-20}$ |
 | $M_\rho$ | $2.536\times10^{-20}$ |
 | $R_B$ | the baryon's radius, $2.073\times10^{19}$ at $N=3$ |
-| $\epsilon^{i_1\cdots i_N}$ | the antisymmetric singlet tensor |
+| $\epsilon_{i_1\cdots i_N}$ | the antisymmetric singlet tensor |
 
 ## Further Reading
 

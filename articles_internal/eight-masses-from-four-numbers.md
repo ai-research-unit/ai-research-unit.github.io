@@ -71,10 +71,10 @@ Every symbol in the two papers is a mass or a mixing parameter of a named partic
 | $m_b$ | bottom quark | quark, generation 3 | same cell, third rung |
 | $m_t$ | top quark | quark, generation 3 | same cell, third rung |
 | $m_W$ | $W$ boson | charged vector boson | $W^{\pm}_L$ of the frame |
-| $m_Z$ | $Z$ boson | neutral vector boson | a mixture of $W^3_L$, $W^3_R$, $B'$ |
+| $m_Z$ | $Z$ boson | neutral vector boson | a mixture of $W_{L,3}$, $W_{R,3}$, $B'$ |
 | $m_H$ | Higgs boson | the observed scalar, $2.22833\times10^{-25}$ | the lighter of two neutral states |
 
-[ALGEBRA] The frame's list of vector bosons is longer than the Standard Model's, and the two papers never mention the extra ones. The frame has twenty-one: eight gluons, six leptoquarks $X^{r},X^{g},X^{b}$ and their conjugates, the two charged pairs $W^{\pm}$ and $W^{\pm}_R$, and the three neutral states $\gamma$, $Z$ and $Z_R$. The papers predict nothing for the leptoquarks, for the $W_R$, for the $Z_R$, or for anything coloured. Their eight masses are the eight that the Standard Model also has.
+[ALGEBRA] The frame's list of vector bosons is longer than the Standard Model's, and the two papers never mention the extra ones. The frame has twenty-one: eight gluons, six leptoquarks $X_{r},X_{g},X_{b}$ and their conjugates, the two charged pairs $W^{\pm}$ and $W^{\pm}_R$, and the three neutral states $\gamma$, $Z$ and $Z_R$. The papers predict nothing for the leptoquarks, for the $W_R$, for the $Z_R$, or for anything coloured. Their eight masses are the eight that the Standard Model also has.
 
 ### The constants the search was given
 
@@ -128,7 +128,7 @@ Three of the four flavour parameters of the frame appear in the papers' mass for
 
 ### The Weinberg angle, which is a different object
 
-[ALGEBRA] The electroweak mixing angle $\theta_W$ is not a flavour angle. It rotates the two neutral connection fields $W^3$ and $B$ into the $Z$ and the photon, with $\tan\theta_W=g_{\mathrm Y}/g$. It involves no generation index and no quark.
+[ALGEBRA] The electroweak mixing angle $\theta_W$ is not a flavour angle. It rotates the two neutral connection fields $W_{3}$ and $B$ into the $Z$ and the photon, with $\tan\theta_W=g_{\mathrm Y}/g$. It involves no generation index and no quark.
 
 [ALGEBRA] The frame's breaking chain produces the same rotation from three fields rather than two, because the fourth colour adds $B'$. The photon is the direction that stays massless; $Z$ and $Z_R$ are the two directions orthogonal to it.
 
@@ -602,7 +602,7 @@ The verdict on the papers is that they contain no relation. They contain a relea
 | $\Delta_D$ | relative difference between a snippet's output and the measurement |
 | $G_{4f}$ | $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{B-L}\times\mathrm{SU}(2)_L\times\mathrm{SU}(2)_R$, the group at $M_{\mathrm{VR}}$ |
 | $B'$ | the $B-L$ vector boson, the $(\nu_{\mathrm{neu}},\nu_{\mathrm{neu}})$ cell of the frame's grid |
-| $X^{r},X^{g},X^{b}$ | the leptoquark vector bosons, one per colour |
+| $X_{r},X_{g},X_{b}$ | the leptoquark vector bosons, one per colour |
 
 ## Further Reading
 

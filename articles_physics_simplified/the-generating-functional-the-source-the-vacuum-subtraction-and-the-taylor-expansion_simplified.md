@@ -37,7 +37,7 @@ For a $\frac{\lambda}{4!}\phi^{4}$ vertex: as a closed diagram (figure-eight) th
 
 ### 5. An exact table, because it can be done
 
-For the one-point theory with $\langle\phi^{2m}\rangle_0=(2m-1)!!/K^{m}$, to first order in $\lambda$:
+For the one-point theory with $\langle\phi^{2m}\rangle_0=(2m-1)!!/K_{m}$, to first order in $\lambda$:
 
 | quantity | value | reading |
 |---|---|---|

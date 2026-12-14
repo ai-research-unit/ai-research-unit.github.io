@@ -87,7 +87,7 @@ The fluid has five variables per point, and none of them carries colour.
 **The energy density.** $\varepsilon$ is a singlet. Every thermodynamic variable is a singlet, because
 thermodynamics is defined on colour-averaged states.
 
-**The comparison.** The colour-charge density $n^{a}$ would be a non-singlet variable, and the fluid does not have
+**The comparison.** The colour-charge density $n_{a}$ would be a non-singlet variable, and the fluid does not have
 it. The fluid's $n$ is the trace part; the adjoint part is not in the description.
 
 **The table.** What the fluid keeps and what it sums.
@@ -97,7 +97,7 @@ it. The fluid's $n$ is the trace part; the adjoint part is not in the descriptio
 | number density $n$ | singlet | yes |
 | velocity $\mathbf u$ | singlet | yes |
 | energy density $\varepsilon$ | singlet | yes |
-| colour charge $n^{a}$ | adjoint | no |
+| colour charge $n_{a}$ | adjoint | no |
 | octet potential | adjoint | no |
 
 **The algebra of the sum.** The order of operations is a statement about traces, and the traces are worth writing once.

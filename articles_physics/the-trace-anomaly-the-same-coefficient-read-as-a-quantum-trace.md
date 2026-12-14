@@ -8,8 +8,8 @@
 **The claim.** The energy-momentum trace of a gauge theory is not zero in the quantum theory even when it is zero classically. It is proportional to the logarithmic derivative of the coupling:
 
 $$
-\Theta^{\mu}{}_{\mu}\supset\frac12\frac{d\ln g}{d\ln\mu}\,F^{a}_{\mu\nu}F^{a\mu\nu}
-=-\frac{b_0g^{2}}{32\pi^{2}}F^{a}_{\mu\nu}F^{a\mu\nu},
+\Theta_{\mu,\mu}\supset\frac12\frac{d\ln g}{d\ln\mu}\,F_{a,\mu\nu}F_{a,\mu\nu}
+=-\frac{b_0g^{2}}{32\pi^{2}}F_{a,\mu\nu}F_{a,\mu\nu},
 $$
 
 so the *same* $b_0$ that fixes the direction of the running fixes the size of the conformal anomaly. The object multiplying $F^{2}$ is half the derivative of $\ln g$ — the running rate itself, scaled — and no new coefficient is introduced by the anomaly. Read in units of the gauge Lagrangian density $-\frac14F^{2}$ the coefficient is $+\frac{b_0g^{2}}{8\pi^{2}}$ — which is also $d\ln g^{-2}/d\ln\mu$, the logarithmic rate at which the inverse coupling runs. Two names — asymptotic freedom and the trace anomaly — for one number, evaluated at one coupling.
@@ -25,7 +25,7 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 **The theorem.** A classical theory with no dimensionful parameter has a traceless energy-momentum tensor. The quantum theory does not: the renormalisation that makes the coupling finite introduces a scale, and the trace acquires
 
 $$
-\Theta^{\mu}{}_{\mu}=\frac12\frac{d\ln g}{d\ln\mu}F^{a}_{\mu\nu}F^{a\mu\nu}+\sum_{f}m_f\bar q_fq_f ,
+\Theta_{\mu,\mu}=\frac12\frac{d\ln g}{d\ln\mu}F_{a,\mu\nu}F_{a,\mu\nu}+\sum_{f}m_f\bar q_fq_f ,
 $$
 
 the first term the gauge anomaly and the second the explicit breaking by masses. In the primordial phase the fermions are massless above $M_{\mathrm{VR}}$, so the second term is absent. That does not make the trace the anomaly alone: the scalar sector contributes a classical trace of its own, and [the minimal-coupling article](minimal-coupling-and-the-total-action-with-the-primordial-model.html) shows it to be the whole of the classical trace above $M_{\mathrm{VR}}$, the fifteen gauge fields and the eight Weyl fields each contributing nothing because they are massless. At the conformal point — $\xi_{1}=\frac16$, $\xi_{2}=0$, potential quartic — that classical scalar trace vanishes on shell, and the anomaly is what remains at nonzero field strength. That is the precise form of the two phases' "different gravitating objects".
@@ -39,12 +39,12 @@ $$
 so
 
 $$
-\Theta^{\mu}{}_{\mu}=-\frac{b_0g^{2}}{32\pi^{2}}F^{2}
+\Theta_{\mu,\mu}=-\frac{b_0g^{2}}{32\pi^{2}}F^{2}
 =\left(\frac{b_0g^{2}}{8\pi^{2}}\right)\left(-\frac14F^{2}\right)
 =\frac{b_0g^{2}}{8\pi^{2}}\,\mathcal L_{\text{gauge}} .
 $$
 
-The factor four is the one between $F^{a}_{\mu\nu}F^{a\mu\nu}$ and its Lagrangian density. Every author who writes $\Theta\supset cF^{2}$ and every author who writes $\Theta\supset c'\mathcal L$ is quoting the same physics; the corpus quotes the coefficient of the *density*, $\frac{b_0g^{2}}{8\pi^{2}}$, because that is the normalisation-independent statement and because it also equals a running quantity:
+The factor four is the one between $F_{a,\mu\nu}F_{a,\mu\nu}$ and its Lagrangian density. Every author who writes $\Theta\supset cF^{2}$ and every author who writes $\Theta\supset c'\mathcal L$ is quoting the same physics; the corpus quotes the coefficient of the *density*, $\frac{b_0g^{2}}{8\pi^{2}}$, because that is the normalisation-independent statement and because it also equals a running quantity:
 
 $$
 \frac{b_0g^{2}}{8\pi^{2}}=g^{2}\frac{d}{d\ln\mu}\frac{1}{g^{2}}=\frac{d\ln g^{-2}}{d\ln\mu}.
@@ -106,7 +106,7 @@ At $M_Z$ with five flavours, $b_0=\frac{23}{3}$ and $g_s^{2}=1.483$, giving $0.1
 
 ## Summary
 
-The trace anomaly is $\Theta^{\mu}{}_{\mu}\supset\frac{1}{2g}\frac{dg}{d\ln\mu}F^{2}=-\frac{b_0g^{2}}{32\pi^{2}}F^{2}$, which in units of the gauge Lagrangian density is $\frac{b_0g^{2}}{8\pi^{2}}$ — the same number as $d\ln g^{-2}/d\ln\mu$. The primordial phase's value is $0.105$ at $M_X$; $\mathrm{SU}(3)$'s is $0.673$ at $3.27\times10^{-20}$ with the three flavours that are active there; electromagnetism's is $1.5\times10^{-3}$.
+The trace anomaly is $\Theta_{\mu,\mu}\supset\frac{1}{2g}\frac{dg}{d\ln\mu}F^{2}=-\frac{b_0g^{2}}{32\pi^{2}}F^{2}$, which in units of the gauge Lagrangian density is $\frac{b_0g^{2}}{8\pi^{2}}$ — the same number as $d\ln g^{-2}/d\ln\mu$. The primordial phase's value is $0.105$ at $M_X$; $\mathrm{SU}(3)$'s is $0.673$ at $3.27\times10^{-20}$ with the three flavours that are active there; electromagnetism's is $1.5\times10^{-3}$.
 
 The anomaly is the quantum breaking of scale invariance, its coefficient is the running coefficient, and it is scheme-independent because that coefficient is. What it is not is a vacuum source — it vanishes at $F=0$ — nor a mass fraction, nor a mass gap. The one coefficient is read twice, and both readings are the same number at the same coupling.
 
@@ -114,7 +114,7 @@ The anomaly is the quantum breaking of scale invariance, its coefficient is the 
 
 | symbol | meaning |
 | --- | --- |
-| $\Theta^{\mu}{}_{\mu}$ | the trace of the energy-momentum tensor |
+| $\Theta_{\mu,\mu}$ | the trace of the energy-momentum tensor |
 | $\frac{1}{2g}\frac{dg}{d\ln\mu}$ | the anomaly's coefficient; $-\frac{b_0g^{2}}{32\pi^{2}}$ |
 | $\frac{b_0g^{2}}{8\pi^{2}}$ | the coefficient in units of $-\frac14F^{2}$; equals $d\ln g^{-2}/d\ln\mu$ |
 | $0.105$, $0.673$, $0.144$ | primordial at $M_X$; $\mathrm{SU}(3)$ at $3.27\times10^{-20}$ (3 flavours); $\mathrm{SU}(3)$ at $M_Z$ (5 flavours) |

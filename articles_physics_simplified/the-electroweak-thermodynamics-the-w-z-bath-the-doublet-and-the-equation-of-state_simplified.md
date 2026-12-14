@@ -22,11 +22,11 @@ The following relations are the exact ones preserved from the full article; they
 
 | relation | content |
 |---|---|
-| gauge content | four connections $W^1,W^2,W^3,B$; twelve species; one doublet |
+| gauge content | four connections $W_{1},W_{2},W_{3},B$; twelve species; one doublet |
 | colour | multiplicity $3$ on quark sums only; no colour connection |
 | parameter count | $17=4+9+4$ in the broken basis |
 | The equation of state is $p=\rho/3$ up to mass thresholds; the trace anomaly $\epsilon-3p$ measures the departure from conformality near the crossover. | preserved relation |
-| The high-temperature plasma contains the four gauge connections $W^1,W^2,W^3,B$, which are massless in the symmetric phase; they contribute $4\times 2=8$ bosonic degrees of freedom. The scalar doublet has four real components, contributing $4$, so the bosonic count is $12$. | preserved relation |
+| The high-temperature plasma contains the four gauge connections $W_{1},W_{2},W_{3},B$, which are massless in the symmetric phase; they contribute $4\times 2=8$ bosonic degrees of freedom. The scalar doublet has four real components, contributing $4$, so the bosonic count is $12$. | preserved relation |
 | Fermions contribute the same $90$ degrees of freedom in either phase because their masses are negligible compared with the electroweak temperature: $45$ Weyl fields with colour multiplicity three on the quarks, each Weyl field carrying two degrees of freedom. The thermal pressure is | preserved relation |
 
 The qualifications are the same as in the full article: colour is not gauged, the dimension-four cut excludes higher-dimensional operators, the Standard Model parent is not edited, and the numerical values of the parameters are inputs rather than predictions.

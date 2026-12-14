@@ -5,7 +5,7 @@
 
 ## Introduction
 
-**The claim.** One-gluon exchange between two coloured particles at short distance produces a Coulomb-like potential whose sign and strength are determined by the colour representation: for a $q\bar q$ pair in the colour singlet it is attractive with coefficient $C_F=\tfrac43$, $V=-\tfrac43\alpha_s/r$; in the colour octet it is repulsive, $V=+\tfrac{1}{6}\alpha_s/r$. For a quark–quark pair the antisymmetric $\bar{\mathbf3}$ channel is attractive with $-\tfrac23\alpha_s/r$ and the symmetric $\mathbf6$ channel is repulsive with $+\tfrac13\alpha_s/r$. The coefficients follow from $T^aT^a=C_F$ and the quadratic Casimirs of $\mathrm{SU}(3)$; the electric Coulomb potential has the same $1/r$ form with $Q_1Q_2\alpha_u/r$.
+**The claim.** One-gluon exchange between two coloured particles at short distance produces a Coulomb-like potential whose sign and strength are determined by the colour representation: for a $q\bar q$ pair in the colour singlet it is attractive with coefficient $C_F=\tfrac43$, $V=-\tfrac43\alpha_s/r$; in the colour octet it is repulsive, $V=+\tfrac{1}{6}\alpha_s/r$. For a quark–quark pair the antisymmetric $\bar{\mathbf3}$ channel is attractive with $-\tfrac23\alpha_s/r$ and the symmetric $\mathbf6$ channel is repulsive with $+\tfrac13\alpha_s/r$. The coefficients follow from $T_{a}T_{a}=C_F$ and the quadratic Casimirs of $\mathrm{SU}(3)$; the electric Coulomb potential has the same $1/r$ form with $Q_1Q_2\alpha_u/r$.
 
 **The one-line statement.** At short distance: $V_{q\bar q}^{\mathrm{singlet}}=-\tfrac43\alpha_s/r$, $V_{q\bar q}^{\mathrm{octet}}=+\tfrac16\alpha_s/r$, $V_{qq}^{\bar3}=-\tfrac23\alpha_s/r$, $V_{qq}^{6}=+\tfrac13\alpha_s/r$; $C_F=4/3$, $C_A=3$.
 
@@ -13,22 +13,22 @@
 
 ## The Colour Algebra
 
-**Generators and normalisation.** The quark field is in the fundamental $\mathbf3$ of $\mathrm{SU}(3)_c$; the antiquark in the conjugate $\bar{\mathbf3}$; the gluon in the adjoint $\mathbf8$. The generators $T^a$ ($a=1,\dots,8$) satisfy
+**Generators and normalisation.** The quark field is in the fundamental $\mathbf3$ of $\mathrm{SU}(3)_c$; the antiquark in the conjugate $\bar{\mathbf3}$; the gluon in the adjoint $\mathbf8$. The generators $T_{a}$ ($a=1,\dots,8$) satisfy
 $$
-[T^a,T^b]=if^{abc}T^c,\qquad
-\operatorname{tr}(T^aT^b)=T_F\delta^{ab}=\frac12\delta^{ab},
+[T_{a},T_{b}]=if_{abc}T_{c},\qquad
+\operatorname{tr}(T_{a}T_{b})=T_F\delta_{ab}=\frac12\delta_{ab},
 $$
 with the Casimirs
 $$
-T^aT^a=C_F\mathbf 1=\frac{N^2-1}{2N}\mathbf 1=\frac43\mathbf 1,
+T_{a}T_{a}=C_F\mathbf 1=\frac{N^2-1}{2N}\mathbf 1=\frac43\mathbf 1,
 \qquad
-f^{acd}f^{bcd}=C_A\delta^{ab}=N\delta^{ab}=3\delta^{ab}.
+f_{acd}f_{bcd}=C_A\delta_{ab}=N\delta_{ab}=3\delta_{ab}.
 $$
-The colour charge of a field in representation $R$ is $Q_R^a$ with $[Q_R^a,Q_R^b]=if^{abc}Q_R^c$; for the fundamental $Q^a=T^a$; for the antiquark $Q_{\bar3}^a=-(T^a)^*=-T^{a*}$ (equivalently the representation conjugate).
+The colour charge of a field in representation $R$ is $Q_{R,a}$ with $[Q_{R,a},Q_{R,b}]=if_{abc}Q_{R,c}$; for the fundamental $Q_{a}=T_{a}$; for the antiquark $Q_{\bar3,a}=-(T_{a})^*=-T_{a}^{*}$ (equivalently the representation conjugate).
 
-**Two-body colour operators.** For a pair of particles with colour charges $Q_1^a$ and $Q_2^a$, the one-gluon exchange amplitude is proportional to
+**Two-body colour operators.** For a pair of particles with colour charges $Q_{1,a}$ and $Q_{2,a}$, the one-gluon exchange amplitude is proportional to
 $$
-Q_1^aQ_2^a\equiv \mathbf T_1\cdot\mathbf T_2
+Q_{1,a}Q_{2,a}\equiv \mathbf T_1\cdot\mathbf T_2
 =\frac12\left[(\mathbf T_1+\mathbf T_2)^2-\mathbf T_1^2-\mathbf T_2^2\right].
 $$
 The total colour $\mathbf T_{\mathrm{tot}}=\mathbf T_1+\mathbf T_2$ has eigenvalue $C_{R_{\mathrm{tot}}}$ in the total representation $R_{\mathrm{tot}}$, so
@@ -145,7 +145,7 @@ The effective-theory logic is the same in every corner: match, run, and expand. 
 
 The corners also illustrate the difference between a parameter and a computed coefficient. The Wilson coefficients of the effective theory are not new parameters of QCD+QED; they are functions of $g_s$, $e$, the nine masses, and $\theta_{\mathrm{QCD}}$, computed by matching. A corner article that lists a coefficient such as the Euler–Heisenberg coefficient, the colour-Coulomb potential, or a hyperfine splitting is therefore reporting a derived number. If the coefficient depends on a non-perturbative matrix element such as a condensate or a decay constant, the article labels it as an input from the confined sector rather than as a perturbative prediction. This labelling is the main safeguard against overstating what the corner has computed.
 
-The colour factor for a pair in representation $R$ is obtained from the quadratic Casimir: for $\mathrm{SU}(3)$, $T^aT^a=C_F=\tfrac43$ in the fundamental, $C_A=3$ in the adjoint, and the pair potential is proportional to $\tfrac12(C_R-C_1-C_2)$ for channel $R$. For $q\bar q$, $\mathbf3\otimes\bar{\mathbf3}=\mathbf1\oplus\mathbf8$, giving $V_{\mathbf1}=-C_F\alpha_s/r=-\tfrac43\alpha_s/r$ and $V_{\mathbf8}=+\tfrac{1}{2N_c}\alpha_s/r=+\tfrac16\alpha_s/r$. For $qq$, $\mathbf3\otimes\mathbf3=\bar{\mathbf3}\oplus\mathbf6$, giving $V_{\bar3}=-\tfrac12C_F\alpha_s/r=-\tfrac23\alpha_s/r$ and $V_{\mathbf6}=+\tfrac12C_F\alpha_s/r=+\tfrac13\alpha_s/r$. The sign follows from the exchange of a colour connection: the singlet is attractive because the two colour charges can combine to zero, while the octet cannot. The electromagnetic potential is $Q_1Q_2 2\pi\alpha_u/r)=Q_1Q_2\alpha_u/r$, which is attractive for opposite charges and repulsive for equal charges; for a $q\bar q$ pair in the same flavour the electromagnetic sign depends on $Q_qQ_{\bar q}=-Q_q^2<0$, so it is attractive, while for two identical quarks it is repulsive. At short distances the one-gluon exchange dominates over confinement but is itself modified by the running of $\alpha_s$; at long distances confinement adds a linear term and the perturbative Coulomb form is replaced by the string potential. The electric potential remains $1/r$ all the way to long distance because the photon is massless and unconfined.
+The colour factor for a pair in representation $R$ is obtained from the quadratic Casimir: for $\mathrm{SU}(3)$, $T_{a}T_{a}=C_F=\tfrac43$ in the fundamental, $C_A=3$ in the adjoint, and the pair potential is proportional to $\tfrac12(C_R-C_1-C_2)$ for channel $R$. For $q\bar q$, $\mathbf3\otimes\bar{\mathbf3}=\mathbf1\oplus\mathbf8$, giving $V_{\mathbf1}=-C_F\alpha_s/r=-\tfrac43\alpha_s/r$ and $V_{\mathbf8}=+\tfrac{1}{2N_c}\alpha_s/r=+\tfrac16\alpha_s/r$. For $qq$, $\mathbf3\otimes\mathbf3=\bar{\mathbf3}\oplus\mathbf6$, giving $V_{\bar3}=-\tfrac12C_F\alpha_s/r=-\tfrac23\alpha_s/r$ and $V_{\mathbf6}=+\tfrac12C_F\alpha_s/r=+\tfrac13\alpha_s/r$. The sign follows from the exchange of a colour connection: the singlet is attractive because the two colour charges can combine to zero, while the octet cannot. The electromagnetic potential is $Q_1Q_2 2\pi\alpha_u/r)=Q_1Q_2\alpha_u/r$, which is attractive for opposite charges and repulsive for equal charges; for a $q\bar q$ pair in the same flavour the electromagnetic sign depends on $Q_qQ_{\bar q}=-Q_q^2<0$, so it is attractive, while for two identical quarks it is repulsive. At short distances the one-gluon exchange dominates over confinement but is itself modified by the running of $\alpha_s$; at long distances confinement adds a linear term and the perturbative Coulomb form is replaced by the string potential. The electric potential remains $1/r$ all the way to long distance because the photon is massless and unconfined.
 
 ### Consistency Audit
 

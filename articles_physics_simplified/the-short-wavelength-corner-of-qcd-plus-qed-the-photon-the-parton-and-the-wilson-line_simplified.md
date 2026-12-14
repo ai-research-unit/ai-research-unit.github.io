@@ -9,9 +9,9 @@
 
 ### 1. The photon as probe
 $$
-J^\mu_{\mathrm{em}}=\sum_fQ_f\bar q_f\mathbf{g}_\mu q_f+\sum_2\pi\alpha_u Q_\alpha\bar\ell_2\pi\alpha_u\mathbf{g}_\mu\ell_2\pi\alpha_u,
+J_{\mathrm{em},\mu}=\sum_fQ_f\bar q_f\mathbf{g}_\mu q_f+\sum_2\pi\alpha_u Q_\alpha\bar\ell_2\pi\alpha_u\mathbf{g}_\mu\ell_2\pi\alpha_u,
 \qquad
-\mathcal L_{\mathrm{int}}=-eA_\mu J^\mu_{\mathrm{em}}.
+\mathcal L_{\mathrm{int}}=-eA_\mu J_{\mathrm{em},\mu}.
 $$
 There is no $Z$ or $W$ exchange and no neutrino probe: the structure functions are purely electromagnetic, coupling through $Q_f^2$ in the cross-section. At high $Q$, $2\pi\alpha_u(Q)$ is small and $\alpha_s(Q)\ll1$ thanks to $b_0=7$.
 
@@ -32,7 +32,7 @@ Gauge-invariant bilinears need a Wilson line:
 $$
 \mathcal O_\Gamma(x,y)=\bar q_f(x)\Gamma\mathcal W(x,y)q_f(y),
 \qquad
-\mathcal W(x,y)=\mathcal P\exp\!\left[i\int_y^x dz^\mu\left(g_sT^aG^a_\mu+eQ_fA_\mu\right)\right].
+\mathcal W(x,y)=\mathcal P\exp\!\left[i\int_y^x dz_{\mu}\left(g_sT_{a}G_{a,\mu}+eQ_fA_\mu\right)\right].
 $$
 The quark PDF is the matrix element of this bilinear with a light-like Wilson line:
 $$
@@ -59,7 +59,7 @@ The full article writes the electromagnetic current, derives the need for the Wi
 
 ### 7. Key checks and limits
 
-**Derivation snapshot.** The photon interacts through the electromagnetic current $J^\mu=\sum_\psi eQ_\psi\bar\psi\mathbf{g}_\mu\psi$, so the deep-inelastic structure functions are matrix elements of products of this current. Because quarks carry colour, a gauge-invariant operator cannot be a bare bilinear $\bar q(x)\mathbf{g}_\mu q(0)$; it requires a Wilson line $\mathcal W(x,0)=\mathcal P\exp[ig_s\int_0^xT^aG^a_\mu dz^\mu]$ connecting the two points, which makes the operator invariant under both colour and electromagnetic gauge transformations.
+**Derivation snapshot.** The photon interacts through the electromagnetic current $J_{\mu}=\sum_\psi eQ_\psi\bar\psi\mathbf{g}_\mu\psi$, so the deep-inelastic structure functions are matrix elements of products of this current. Because quarks carry colour, a gauge-invariant operator cannot be a bare bilinear $\bar q(x)\mathbf{g}_\mu q(0)$; it requires a Wilson line $\mathcal W(x,0)=\mathcal P\exp[ig_s\int_0^xT_{a}G_{a,\mu} dz_{\mu}]$ connecting the two points, which makes the operator invariant under both colour and electromagnetic gauge transformations.
 
 **Counting check.** At short distance the hard coefficients are small because $\alpha_s\to0$; the parton densities are gauge-invariant because they include a colour Wilson line. The photon couples through $eQ_\psi$ and there is no weak boson exchange.
 

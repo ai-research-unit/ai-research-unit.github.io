@@ -22,10 +22,10 @@ The following relations are the exact ones preserved from the full article; they
 
 | relation | content |
 |---|---|
-| gauge content | four connections $W^1,W^2,W^3,B$; twelve species; one doublet |
+| gauge content | four connections $W_{1},W_{2},W_{3},B$; twelve species; one doublet |
 | colour | multiplicity $3$ on quark sums only; no colour connection |
 | parameter count | $17=4+9+4$ in the broken basis |
-| with $F^A$ massless, $Z,W^\pm$ massive, twelve fermion species with colour multiplicity three on quarks, and one real scalar; no vertices. | preserved relation |
+| with $F_{A}$ massless, $Z,W^\pm$ massive, twelve fermion species with colour multiplicity three on quarks, and one real scalar; no vertices. | preserved relation |
 | The four vectors are the photon $A$ (massless), the neutral $Z$ and the charged pair $W^\pm$ (massive, with $M_W$ and $M_Z$ independent in the free layer because there is no symmetry relation). | preserved relation |
 | The free equations of motion are the Klein–Gordon equation for each massive vector and scalar, the Maxwell equation for the photon, and the Dirac equation for each fermion. | preserved relation |
 

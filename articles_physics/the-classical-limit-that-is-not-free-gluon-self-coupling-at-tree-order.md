@@ -11,9 +11,9 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 and described the kind of number it prints. This one asks what survives of the density when the move is taken, and
 the answer is not the free theory.
 
-**The term it exploits.** The curvature square, $\tfrac14G^a_{\mu\nu}G^a_{\mu\nu}$, contains three pieces when it is
-expanded: the quadratic one that gives the propagator, the three-gluon vertex with coefficient $g_sf^{abc}$, and the
-four-gluon vertex with coefficient $g_s^2f^{abc}f^{ade}$. None of the three carries a power of the action constant. The corner deletes the
+**The term it exploits.** The curvature square, $\tfrac14G_{a,\mu\nu}G_{a,\mu\nu}$, contains three pieces when it is
+expanded: the quadratic one that gives the propagator, the three-gluon vertex with coefficient $g_sf_{abc}$, and the
+four-gluon vertex with coefficient $g_s^2f_{abc}f^{ade}$. None of the three carries a power of the action constant. The corner deletes the
 loop corrections to their coefficients and keeps the vertices themselves, so the surviving density is interacting.
 
 **The number it prints.** The gluon's own colour charge against the quark's: $C_A/C_F=3/(4/3)=9/4=2.25$. A gluon
@@ -28,10 +28,10 @@ carries no charge and therefore cannot source itself.
 **The answer.**
 
 $$
-\boxed{\;\mathcal L_{\text{tree}}=-\tfrac14G^a_{\mu\nu}G^a_{\mu\nu}
-\;=\;-\tfrac14(\partial_\mu A^a_\nu-\partial_\nu A^a_\mu)^2
--g_sf^{abc}(\partial_\mu A^a_\nu)A^{b\mu}A^{c\nu}
--\tfrac14g_s^2f^{abc}f^{ade}A^b_\mu A^c_\nu A^{d\mu}A^{e\nu},
+\boxed{\;\mathcal L_{\text{tree}}=-\tfrac14G_{a,\mu\nu}G_{a,\mu\nu}
+\;=\;-\tfrac14(\partial_\mu A_{a,\nu}-\partial_\nu A_{a,\mu})^2
+-g_sf_{abc}(\partial_\mu A_{a,\nu})A_{b,\mu}A_{c,\nu}
+-\tfrac14g_s^2f_{abc}f^{ade}A_{b,\mu} A_{c,\nu} A_{d,\mu}A_{e,\nu},
 \qquad \frac{C_A}{C_F}=\frac94\;}
 $$
 
@@ -41,16 +41,16 @@ $\alpha_s=g_s^2/4\pi=0.1179$ at $M_Z$, and at tree order it is a constant.
 
 ## The Density and the Action from the Force
 
-**The expansion, term by term.** Write $G^a_{\mu\nu}=\partial_\mu A^a_\nu-\partial_\nu A^a_\mu+g_sf^{abc}A^b_\mu A^c_\nu$
+**The expansion, term by term.** Write $G_{a,\mu\nu}=\partial_\mu A_{a,\nu}-\partial_\nu A_{a,\mu}+g_sf_{abc}A_{b,\mu} A_{c,\nu}$
 and square it. The square has three kinds of term: the derivative squared, which is the kinetic term; the cross term
 between the derivative and the bilinear, which is the three-gluon vertex; and the bilinear squared, which is the
 four-gluon vertex. The counting is $1+2+1=4$ terms from a square of three, and the two interaction terms are the ones
 the abelian case does not have.
 
 **Why the abelian case has none.** In $\mathrm{U}(1)$ the structure constants vanish, so both interaction terms carry
-a factor of $f^{abc}$ and both are zero. Maxwell's density is the first term alone, which is why the classical limit of
+a factor of $f_{abc}$ and both are zero. Maxwell's density is the first term alone, which is why the classical limit of
 electrodynamics is a linear theory of one field with no self-interaction. The whole difference between the two
-classical limits is one tensor: $f^{abc}$, nonzero for the imported colour group and zero for the imported
+classical limits is one tensor: $f_{abc}$, nonzero for the imported colour group and zero for the imported
 electromagnetic one.
 
 **What the vertices cost at tree order.** The three-gluon vertex is order $g_s$ and the four-gluon vertex order
@@ -65,30 +65,30 @@ vertex gives $C_F=\tfrac43$. The ratio $9/4$ is therefore not a dynamical statem
 gluon's charge under its own group is larger than the quark's, and larger by a rational number.
 
 **The current that sources the field.** Varying the tree action gives
-$D_\mu G^{\mu\nu}_a=g_s\left(i\bar q\,\vec e_{\nu}\,T_a\,q\,\vec e_{\mathrm{spt}(\nu)}\right)$ with $D_\mu^{ac}=\partial_\mu\delta^{ac}+g_sf^{abc}A^b_\mu$. Moving the
+$D_\mu G_{\mu\nu,a}=g_s\left(i\bar q\,\vec e_{\nu}\,T_a\,q\,\vec e_{\mathrm{spt}(\nu)}\right)$ with $D_{\mu,ac}=\partial_\mu\delta_{ac}+g_sf_{abc}A_{b,\mu}$. Moving the
 structure-constant term to the right-hand side produces an effective current
-$j^\nu_a=i\bar q\,\vec e_{\nu}\,T_a\,q\,\vec e_{\mathrm{spt}(\nu)}-f_{abc}G^{b\nu\mu}A^c_\mu$, whose second term is the gluon's own contribution. So the
+$j_{\nu,a}=i\bar q\,\vec e_{\nu}\,T_a\,q\,\vec e_{\mathrm{spt}(\nu)}-f_{abc}G_{b,\nu\mu}A_{c,\mu}$, whose second term is the gluon's own contribution. So the
 field sources itself, and the statement "the source is the matter current" is false at tree order in this category and
 true in the abelian one.
 
-**What the action's variation does not produce.** It does not produce a mass term: a mass term $m^2A^a_\mu A^a_\mu$
+**What the action's variation does not produce.** It does not produce a mass term: a mass term $m^2A_{a,\mu} A_{a,\mu}$
 would break the gauge invariance that the density's four pieces are built to have, and the Proca obstruction is the
 category's first article's subject. It does not produce a theta term either; that term is a separate piece with its own
 coefficient and its own article in this corner.
 
 ## The Field Equation
 
-**The equation, and its nonlinearity.** The classical equation is $D_\mu G^{\mu\nu}_a=g_s\left(i\bar q\,\vec e_{\nu}\,T_a\,q\,\vec e_{\mathrm{spt}(\nu)}\right)$, and
+**The equation, and its nonlinearity.** The classical equation is $D_\mu G_{\mu\nu,a}=g_s\left(i\bar q\,\vec e_{\nu}\,T_a\,q\,\vec e_{\mathrm{spt}(\nu)}\right)$, and
 the covariant derivative contains the field. So the equation is nonlinear in $A$ even when the right-hand side is zero.
 The vacuum equations of this category have nontrivial solutions, and that is a statement about the equation and not
 about its quantization.
 
 **Superposition, and why it fails.** In Maxwell's theory two solutions add because the equation is linear. Here they
-do not: the sum of two solutions fails the equation by a term proportional to $g_sf^{abc}A^bA^c$. The failure is
+do not: the sum of two solutions fails the equation by a term proportional to $g_sf_{abc}A_{b}A_{c}$. The failure is
 first order in the coupling, so it is not a small correction to a linear law; it is the absence of the law.
 
 **Gauss's law and the constraint.** The time component of the equation is a constraint,
-$D_{\imath} G^{\imath0}_a=g_s\left(i\bar q\,\vec e_{0}\,T_a\,q\,\vec e_{\mathrm{spt}(0)}\right)$, and it is first class: its bracket with itself closes on the
+$D_{\imath} G_{\imath0,a}=g_s\left(i\bar q\,\vec e_{0}\,T_a\,q\,\vec e_{\mathrm{spt}(0)}\right)$, and it is first class: its bracket with itself closes on the
 structure constants. That closure is the classical statement of the non-abelianity, and it survives the corner. In
 the abelian case the same bracket closes on zero and the constraint is a single abelian statement.
 
@@ -100,7 +100,7 @@ into a whole ledger.
 
 ## The Solutions
 
-**Plane waves do not solve it.** A plane wave $A^a_\mu\epsilon_\mu e^{ikx}$ solves the free equation and fails the
+**Plane waves do not solve it.** A plane wave $A_{a,\mu}\epsilon_\mu e^{ikx}$ solves the free equation and fails the
 full one by a term quadratic in the amplitude. So the corner's solution set does not contain the free wave as an exact
 element, only as a leading term of a nonlinear expansion. That is the classical face of the statement that the gluon
 is not free.
@@ -111,8 +111,8 @@ exists because a cancellation makes the nonlinear terms vanish or become total d
 the corner's equation with the corner's coupling.
 
 **The energy of a static field, and the sign of the interaction.** For a static configuration the energy is
-$\int\mathrm d^3x\,\tfrac12(E^a_{\imath})^2$ plus the magnetic part, and the cross terms between two separated colour
-sources are not the abelian ones: the adjoint charges contract with $f^{abc}$ as well as with $\delta^{ab}$, so the
+$\int\mathrm d^3x\,\tfrac12(E_{a,\imath})^2$ plus the magnetic part, and the cross terms between two separated colour
+sources are not the abelian ones: the adjoint charges contract with $f_{abc}$ as well as with $\delta_{ab}$, so the
 interaction of two colour sources depends on their colour orientations and not only on their magnitudes. The corner
 prints this as a matrix of interactions rather than a product of charges.
 
@@ -140,7 +140,7 @@ same cut in both theories; the difference is the size of what the cut leaves beh
 
 ## The Diagram and the Cross Section
 
-**Two tree vertices, no loop.** The density's expansion carries a three-gluon vertex of weight $g_s f^{abc}$ and a
+**Two tree vertices, no loop.** The density's expansion carries a three-gluon vertex of weight $g_s f_{abc}$ and a
 four-gluon vertex of weight $g_s^2 f^{abe}f^{cde}$. Both are tree: neither is a loop correction, and neither is deleted
 by $\varepsilon_{\mathrm{cls}}\to0$. The four-gluon vertex's colour weight is $C_A=3$, so the contact interaction is not suppressed
 relative to exchange.
@@ -182,7 +182,7 @@ structure constant is not zero. The import is not an approximation with an error
 3. **The charge ratio.** $C_A/C_F=3/(4/3)=9/4=2.25$.
 4. **The coupling's value.** $\alpha_s=g_s^2/4\pi$ gives $g_s=\sqrt{4\pi\times0.1179}=1.218$ at the $Z$ pole, and
    $g_s^2=1.482$.
-5. **The superposition failure.** Two solutions' sum misses the equation by $g_sf^{abc}A^bA^c$, which is first order
+5. **The superposition failure.** Two solutions' sum misses the equation by $g_sf_{abc}A_{b}A_{c}$, which is first order
    in $g_s$; at $g_s=1.218$ and unit fields the defect is $1.218$ times the structure constant, which is not small.
 6. **The de-gauged polarisation count.** $2$ transverse polarisations per adjoint direction times $8$ directions give
    $16$ gluon degrees of freedom, the number the thermodynamics uses.
@@ -206,12 +206,12 @@ vector, and corner 6 lives entirely in the region where the nonlinear terms are 
 
 | Symbol | Meaning |
 |---|---|
-| $G^a_{\mu\nu}$ | the field strength, with the structure-constant term |
-| $A^a_\mu$ | the gluon field, adjoint index imported |
-| $f^{abc}$ | the structure constants, nonzero here and zero abelian |
+| $G_{a,\mu\nu}$ | the field strength, with the structure-constant term |
+| $A_{a,\mu}$ | the gluon field, adjoint index imported |
+| $f_{abc}$ | the structure constants, nonzero here and zero abelian |
 | $g_s$ | the strong coupling, $1.218$ at $M_Z$ |
 | $C_A$, $C_F$ | the adjoint and triplet Casimirs, $3$ and $\tfrac43$ |
-| $j^\nu_a$ | the effective current, matter plus gluon |
+| $j_{\nu,a}$ | the effective current, matter plus gluon |
 | $N_f$ | the flavour number, zero in pure Yang–Mills |
 
 ## Further Reading

@@ -201,7 +201,7 @@ What is not postulated, and this list is the reason the construction is worth ha
 | a new symmetry group | no | the endpoint is $\mathrm{SU}(3)\times\mathrm{U}(1)\times\mathrm{SU}(2)\times\mathrm{SU}(2)$ |
 | a new scale $\Lambda$ | no | the scales are $M_{\mathrm{VR}}$ and $v$, both of them the corpus's |
 | a new confining dynamics | no | no bound state is built |
-| a matching rule for $W^{3}_L,W^{3}_R$ | no | they are the Cartans of factors that exist from the restructuring on |
+| a matching rule for $W_{L,3},W_{R,3}$ | no | they are the Cartans of factors that exist from the restructuring on |
 | a new vacuum | no | $iD=\operatorname{diag}(-3i,i,i,i)$ is the corpus's |
 
 So the construction adds one line to the ledger and removes a question the corpus could not answer: why the weak force exists at all.

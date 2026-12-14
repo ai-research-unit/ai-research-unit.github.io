@@ -14,13 +14,13 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 $$
 \boxed{\;
 \mathcal L_{\mathrm{int}}^{\mathrm{ferm}}
-=eA_\mu J^\mu_{\mathrm{em}}
-+\frac{g}{\sqrt2}\big(W^+_\mu J^{\mu+}_W+W^-_\mu J^{\mu-}_W\big)
-+\frac{g}{\cos\theta_W}Z_\mu J^\mu_Z ,
+=eA_\mu J_{\mathrm{em},\mu}
++\frac{g}{\sqrt2}\big(W^+_\mu J_{W,+,\mu}+W^-_\mu J_{W,-,\mu}\big)
++\frac{g}{\cos\theta_W}Z_\mu J_{\mu,Z} ,
 \;}
 $$
 
-with $J^\mu_{\mathrm{em}}=\sum_f n_f Q_f\bar f\mathbf{g}_\mu f$, $J^\mu_Z=\sum_f n_f\bar f\mathbf{g}_\mu(T_{3f}P_L-Q_f\sin^2\theta_W)f$, and $J^{\mu+}_W=\sum_{\mathrm{gen}}\sum_{u,d}3\,V_{ud}^*\bar u_L\mathbf{g}_\mu d_L+\sum_\ell\bar\nu_L\mathbf{g}_\mu e_L$.
+with $J_{\mathrm{em},\mu}=\sum_f n_f Q_f\bar f\mathbf{g}_\mu f$, $J_{\mu,Z}=\sum_f n_f\bar f\mathbf{g}_\mu(T_{3f}P_L-Q_f\sin^2\theta_W)f$, and $J_{W,+,\mu}=\sum_{\mathrm{gen}}\sum_{u,d}3\,V_{ud}^*\bar u_L\mathbf{g}_\mu d_L+\sum_\ell\bar\nu_L\mathbf{g}_\mu e_L$.
 
 ## The Three Couplings
 
@@ -68,15 +68,15 @@ The central relation of the article is
 $$
 \boxed{\;
 \mathcal L_{\mathrm{int}}^{\mathrm{ferm}}
-=eA_\mu J^\mu_{\mathrm{em}}
-+\frac{g}{\sqrt2}\big(W^+_\mu J^{\mu+}_W+W^-_\mu J^{\mu-}_W\big)
-+\frac{g}{\cos\theta_W}Z_\mu J^\mu_Z ,
+=eA_\mu J_{\mathrm{em},\mu}
++\frac{g}{\sqrt2}\big(W^+_\mu J_{W,+,\mu}+W^-_\mu J_{W,-,\mu}\big)
++\frac{g}{\cos\theta_W}Z_\mu J_{\mu,Z} ,
 \;}
 $$
 
-The conventions are those fixed at the head of the category: the gauge group is $\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$ with four connections $W^1,W^2,W^3,B$; the fermion list is twelve species with colour entering only as multiplicity three on every quark line; the scalar is one complex doublet $H$ with $Y_H=1/2$; and the truncation is dimension four. No colour connection is present, so no colour generator can be contracted and no colour vertex exists. Every equation below is dimensionless in the Original Planck Units, and every quark sum carries the explicit factor three.
+The conventions are those fixed at the head of the category: the gauge group is $\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$ with four connections $W_{1},W_{2},W_{3},B$; the fermion list is twelve species with colour entering only as multiplicity three on every quark line; the scalar is one complex doublet $H$ with $Y_H=1/2$; and the truncation is dimension four. No colour connection is present, so no colour generator can be contracted and no colour vertex exists. Every equation below is dimensionless in the Original Planck Units, and every quark sum carries the explicit factor three.
 
-**Step 1.** with $J^\mu_{\mathrm{em}}=\sum_f n_f Q_f\bar f\mathbf{g}_\mu f$, $J^\mu_Z=\sum_f n_f\bar f\mathbf{g}_\mu(T_{3f}P_L-Q_f\sin^2\theta_W)f$, and $J^{\mu+}_W=\sum_{\mathrm{gen}}\sum_{u,d}3\,V_{ud}^*\bar u_L\mathbf{g}_\mu d_L+\sum_\ell\bar\nu_L\mathbf{g}_\mu e_L$.
+**Step 1.** with $J_{\mathrm{em},\mu}=\sum_f n_f Q_f\bar f\mathbf{g}_\mu f$, $J_{\mu,Z}=\sum_f n_f\bar f\mathbf{g}_\mu(T_{3f}P_L-Q_f\sin^2\theta_W)f$, and $J_{W,+,\mu}=\sum_{\mathrm{gen}}\sum_{u,d}3\,V_{ud}^*\bar u_L\mathbf{g}_\mu d_L+\sum_\ell\bar\nu_L\mathbf{g}_\mu e_L$.
 
 **Step 2.** Here $s_W^2=\sin^2\theta_W$, $P_L=(1-\mathsf{V}_{\mathrm{vol}})/2$, and $n_f$ is the colour multiplicity. The $Z$ couplings for a fermion with $T_3$ and $Q$ are $g_V=T_3-2Q s_W^2$ and $g_A=T_3$ in the convention where the overall factor is $g/(2\cos\theta_W)$; the two conventions differ only by the placement of the factor two.
 
@@ -91,7 +91,7 @@ The ledger records what the article counts and how each item enters the action.
 
 | item | entry in the Electroweak Model | colour role | status |
 |---|---|---|---|
-| gauge connections | $W^1,W^2,W^3,B$ (four real vectors) | none | kept |
+| gauge connections | $W_{1},W_{2},W_{3},B$ (four real vectors) | none | kept |
 | fermion species | six quark flavours and six lepton flavours | multiplicity $3$ on quarks only | kept |
 | scalar doublet | $H=(H^+,H^0)^T$, $Y=1/2$ | none | kept |
 | parameters | $g,g_{\mathrm Y},v,m_h$, nine fermion masses, four CKM parameters | none | $17$ total |
@@ -101,7 +101,7 @@ Applied to this article, the ledger gives: The Charged-Current and Neutral-Curre
 
 The count of parameters is stable under the choice of basis. One may use $(g,g_{\mathrm Y},v,m_h)$ or the equivalent broken-phase set $(e,M_W,M_Z,m_h)$ together with the tree-level relations $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$, $M_W=gv/2$ and $M_Z=M_W/\cos\theta_W$. The nine fermion masses and the four CKM parameters are common to both bases. A reader who changes basis must not add a parameter: the bases are invertible at tree level.
 
-The signs in the ledger follow from the covariant derivative $D_\mu=\partial_\mu-ig\tau^aW^a_\mu/2-ig_{\mathrm Y}YB_\mu$. The $\mathrm{SU}(2)_L$ generator is $T^a=\tau^a/2$ and the charge is $Q=T_3+Y$. In the broken basis the photon couples to $eQ$, the $Z$ to $g(T_3-\sin^2\theta_WQ)/\cos\theta_W$, and the $W^\pm$ to $g/\sqrt2$ acting on left-handed doublets. The quark current carries the extra factor three in the sum over degenerate colour copies; it carries no colour matrix.
+The signs in the ledger follow from the covariant derivative $D_\mu=\partial_\mu-ig\tau_{a}W_{a,\mu}/2-ig_{\mathrm Y}YB_\mu$. The $\mathrm{SU}(2)_L$ generator is $T_{a}=\tau_{a}/2$ and the charge is $Q=T_3+Y$. In the broken basis the photon couples to $eQ$, the $Z$ to $g(T_3-\sin^2\theta_WQ)/\cos\theta_W$, and the $W^\pm$ to $g/\sqrt2$ acting on left-handed doublets. The quark current carries the extra factor three in the sum over degenerate colour copies; it carries no colour matrix.
 
 ## Limits and Special Cases
 The article's statement is stable under the standard limiting operations of the category, and each limit removes a definite piece.
@@ -136,7 +136,7 @@ The article does not derive the numerical values of the couplings or masses; it 
 ## Summary of Notation
 | symbol | meaning in this article |
 |---|---|
-| $W^a_\mu$ | $\mathrm{SU}(2)_L$ connection, $a=1,2,3$ |
+| $W_{a,\mu}$ | $\mathrm{SU}(2)_L$ connection, $a=1,2,3$ |
 | $B_\mu$ | $\mathrm{U}(1)_Y$ connection |
 | $g$, $g_{\mathrm Y}$ | $\mathrm{SU}(2)_L$ and $\mathrm{U}(1)_Y$ couplings |
 | $\theta_W$ | weak mixing angle, $\tan\theta_W=g_{\mathrm Y}/g$ |

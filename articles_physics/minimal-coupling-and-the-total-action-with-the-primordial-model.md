@@ -131,7 +131,7 @@ The dictionary applies row by row. Every row of $\mathcal L_{\mathrm{primordial}
 **The three contributions.**
 
 $$
-\Theta_{\mathrm{g},\imath\jmath}=\sum_{a=1}^{15}\left(F_{a,\imath n}F_{a,\jmath}{}^{n}-\tfrac14 g_{\imath\jmath}F_{a}^{2}\right),
+\Theta_{\mathrm{g},\imath\jmath}=\sum_{a=1}^{15}\left(F_{a,\imath n}F_{a,\jmath,n}-\tfrac14 g_{\imath\jmath}F_{a}^{2}\right),
 \qquad
 \Theta^{(\Xi)}_{\imath\jmath}=\operatorname{tr}\left(\partial_{\imath}\Xi\,\partial_{\jmath}\Xi\right)+g_{\imath\jmath}\mathcal L_{\Xi},
 $$

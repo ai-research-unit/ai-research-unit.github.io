@@ -10,7 +10,7 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 force equation and a precession equation, and this article compares the precession's structure with the spin's.
 
 **The term it exploits.** The force on a trajectory from the guidance equation: the colour Lorentz force
-$dp^\mu/d\tau=g_sT^aF^{a\mu\nu}u_\nu$ together with the charge's precession. The spin's precession in the same limit
+$dp_{\mu}/d\tau=g_sT_{a}F_{a,\mu\nu}u_\nu$ together with the charge's precession. The spin's precession in the same limit
 carries a Thomas half; the colour's carries none, and the article's claim is that the difference is the whole of the
 twinning.
 
@@ -20,31 +20,31 @@ $\omega_{\text{colour}}=g_sB$.
 
 **What it refuses.** It refuses to transfer the Thomas half to the colour precession. It refuses the reading of the
 colour precession as a spin precession with a different coefficient, because the two act on different spaces. And it
-refuses the abelian limit as a smooth one: at $f^{abc}\to0$ the colour equation becomes trivial and the spin equation
+refuses the abelian limit as a smooth one: at $f_{abc}\to0$ the colour equation becomes trivial and the spin equation
 does not.
 
 **The answer.**
 
 $$
-\boxed{\;\frac{dp^\mu}{d\tau}=g_sT^aF^{a\mu\nu}u_\nu,\qquad \frac{dQ^a}{d\tau}=-g_sf^{abc}u^\mu A^b_\mu Q^c;
+\boxed{\;\frac{dp_{\mu}}{d\tau}=g_sT_{a}F_{a,\mu\nu}u_\nu,\qquad \frac{dQ_{a}}{d\tau}=-g_sf_{abc}u_{\mu} A_{b,\mu} Q_{c};
 \qquad \omega_{\text{colour}}=g_sB,\quad \omega_{\text{spin}}=\frac{g_sB}{2m}\cdot\frac{g-2}{2}+\ldots\;}
 $$
 
 **Standing.** $C_F=\tfrac43$ and $C_A=3$ are imported; the Thomas half is the $\tfrac12$ that the spin–orbit
-correction carries after the kinematic subtraction; $\alpha_s(6.54\times10^{-20})=0.2672$. The colour charge $Q^a$ has
+correction carries after the kinematic subtraction; $\alpha_s(6.54\times10^{-20})=0.2672$. The colour charge $Q_{a}$ has
 eight components.
 
 ## The Force on a Trajectory from the Guidance Equation
 
 **The guidance equation's content.** The guidance equation gives a trajectory from the field, and the force on it is
-the colour Lorentz force. The force's structure is fixed by gauge invariance: it must be $g_sT^aF^{a\mu\nu}u_\nu$, with
+the colour Lorentz force. The force's structure is fixed by gauge invariance: it must be $g_sT_{a}F_{a,\mu\nu}u_\nu$, with
 the generator in the fundamental or the adjoint according to the charge's representation.
 
 **The two halves of Wong's equation.** The momentum equation and the charge equation are one system. The first moves
 the particle; the second rotates its charge. Neither is optional: a trajectory that moved without the charge rotating
 would violate the field's own equation.
 
-**Why the charge must precess.** The colour charge's magnitude is conserved because $f^{abc}$ is antisymmetric, and its
+**Why the charge must precess.** The colour charge's magnitude is conserved because $f_{abc}$ is antisymmetric, and its
 direction must follow the field because the field is what the charge couples to. The precession is the statement that
 the coupling is to a direction in colour space that changes.
 
@@ -89,7 +89,7 @@ precession, and refuse the identification of the two frequencies. The first is d
 structure.
 
 
-**The precession's frequency.** The colour charge obeys $dQ^a/d\tau=-g_sf^{abc}u^\mu A^b_\mu Q^c$, which for a charge
+**The precession's frequency.** The colour charge obeys $dQ_{a}/d\tau=-g_sf_{abc}u_{\mu} A_{b,\mu} Q_{c}$, which for a charge
 moving through a constant colour field is a rotation with frequency $\omega_{\text{colour}}=g_sB$. At $g_s=1.5$ and a
 field strength of order $T^2=4.27\times10^{-41}$ the frequency is $1.5\times6.54\times10^{-21}=9.80\times10^{-21}$, so the charge rotates once
 in $1.0\times10^{20}$.
@@ -135,7 +135,7 @@ designed to prevent.
 
 ## The Particular Cases
 
-**The abelian case.** $f^{abc}=0$, so the charge is constant and the precession equation is empty. The spin's Thomas
+**The abelian case.** $f_{abc}=0$, so the charge is constant and the precession equation is empty. The spin's Thomas
 half survives. The case is the sharpest statement that the twin is non-abelian.
 
 **The adjoint case.** A gluon's charge precesses with the adjoint generators, and the coefficient ratio becomes
@@ -153,8 +153,8 @@ the twin exactly.
 2. **The spin frequency.** $\omega_{\text{spin}}=g_sB/(2m)=8.17\times10^{-21}$ at $m=4.90\times10^{-20}$.
 3. **Their ratio.** $2.45\times10^{-20}/8.17\times10^{-21}=3$, which grows with the mass.
 4. **The coefficient ratio.** $C_A/C_F=3/\tfrac43=\tfrac94=2.25$.
-5. **The charge's conservation.** $\sum_aQ^aQ^a$ is conserved because $\sum_{a,b,c}f^{abc}Q^aQ^b=0$ by antisymmetry.
-6. **The abelian limit.** At $f^{abc}=0$ the precession frequency is zero while the spin frequency stays $8.17\times10^{-21}$.
+5. **The charge's conservation.** $\sum_aQ_{a}Q_{a}$ is conserved because $\sum_{a,b,c}f_{abc}Q_{a}Q_{b}=0$ by antisymmetry.
+6. **The abelian limit.** At $f_{abc}=0$ the precession frequency is zero while the spin frequency stays $8.17\times10^{-21}$.
 
 ## Summary
 
@@ -172,9 +172,9 @@ smooth abelian limit. The twin is structural, and the structure's two numbers ar
 
 | Symbol | Meaning |
 |---|---|
-| $p^\mu$ | the trajectory's momentum |
-| $Q^a$ | the colour charge, eight components |
-| $f^{abc}$ | the structure constants |
+| $p_{\mu}$ | the trajectory's momentum |
+| $Q_{a}$ | the colour charge, eight components |
+| $f_{abc}$ | the structure constants |
 | $\omega_{\text{colour}}$ | $g_sB$ |
 | $\omega_{\text{spin}}$ | $g_sB/(2m)$ |
 | $C_A/C_F$ | $\tfrac94$ |

@@ -31,7 +31,7 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 
 ### 2.1 What is exact, and what is only assumed
 
-**The normalisation is a trace identity.** $B-L$ is the fifteenth Cartan generator of $\mathrm{SU}(4)$, its trace norm is $\operatorname{tr}(T^{15})^{2}=\tfrac12$, and the consequence is
+**The normalisation is a trace identity.** $B-L$ is the fifteenth Cartan generator of $\mathrm{SU}(4)$, its trace norm is $\operatorname{tr}(T_{15})^{2}=\tfrac12$, and the consequence is
 
 $$
 g_{B-L}^{2}=\tfrac38\,g_4^{2}\quad\text{at }M_{\mathrm{VR}} .
@@ -184,7 +184,7 @@ with $C_A=4$, eight Dirac fermions from the sixteen Weyl fields, and one real ad
 **Step two: $y$ multiplies both lines.** The mass matrix is
 
 $$
-M_{\alpha\beta}^{\ \ \ \imath\jmath}=y_{\alpha\beta}\,v\,D_{\imath}\,\delta_{\imath\jmath},
+M_{\alpha\beta,\imath\jmath}=y_{\alpha\beta}\,v\,D_{\imath}\,\delta_{\imath\jmath},
 $$
 
 so whatever $y$ does, it does to the lepton line and the colour line alike. **The ratio $-3$ against $+1$ is therefore invariant under every change of the Yukawa sector that the model allows.**

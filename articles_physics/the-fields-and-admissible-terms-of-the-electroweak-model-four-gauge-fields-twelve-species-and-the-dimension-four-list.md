@@ -14,9 +14,9 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 $$
 \boxed{\;
 \mathcal L^{(4)}_{\mathrm{EW}}
-=-\tfrac14 W^a_{\mu\nu}W^{a\mu\nu}-\tfrac14 B_{\mu\nu}B^{\mu\nu}
+=-\tfrac14 W_{a,\mu\nu}W_{a,\mu\nu}-\tfrac14 B_{\mu\nu}B_{\mu\nu}
 +\mathcal L_{\mathrm{kin}}^{\mathrm{ferm}}
-+(D_\mu H)^\dagger(D^\mu H)-V(H)
++(D_\mu H)^\dagger(D_{\mu} H)-V(H)
 +\mathcal L_{\mathrm{Yuk}},
 \qquad
 V(H)=-\mu^2H^\dagger H+\lambda(H^\dagger H)^2 .
@@ -25,7 +25,7 @@ $$
 
 ## The Field Content
 
-The gauge connections are $W^a_\mu$ ($a=1,2,3$) and $B_\mu$, four real vector fields before breaking. There is no colour connection. The scalar is $H=(H^+,H^0)^T$ with hypercharge $Y=1/2$, four real components. The fermions are chiral:
+The gauge connections are $W_{a,\mu}$ ($a=1,2,3$) and $B_\mu$, four real vector fields before breaking. There is no colour connection. The scalar is $H=(H^+,H^0)^T$ with hypercharge $Y=1/2$, four real components. The fermions are chiral:
 
 | field | $\mathrm{SU}(2)_L$ | $Y$ | colour mult. | Weyl fields per generation |
 |---|---|---|---|---|
@@ -38,12 +38,12 @@ The gauge connections are $W^a_\mu$ ($a=1,2,3$) and $B_\mu$, four real vector fi
 Each row repeats for three generations, so there are $15$ Weyl fields per generation with colour counted and $45$ across three generations. The twelve species are six quark flavours and six lepton flavours; the colour column is a multiplicity, not a gauge index. The gauge kinetic terms use
 
 $$
-W^a_{\mu\nu}=\partial_\mu W^a_\nu-\partial_\nu W^a_\mu+g\epsilon^{abc}W^b_\mu W^c_\nu ,
+W_{a,\mu\nu}=\partial_\mu W_{a,\nu}-\partial_\nu W_{a,\mu}+g\epsilon_{abc}W_{b,\mu} W_{c,\nu} ,
 \qquad
 B_{\mu\nu}=\partial_\mu B_\nu-\partial_\nu B_\mu ,
 $$
 
-and the common covariant derivative is $D_\mu=\partial_\mu-ig\tau^a W^a_\mu/2-ig_{\mathrm Y}YB_\mu$. A quark kinetic sum carries the explicit factor three: $\sum_q 3\,\bar q \mathbf D q$, while the lepton sum has no factor.
+and the common covariant derivative is $D_\mu=\partial_\mu-ig\tau_{a} W_{a,\mu}/2-ig_{\mathrm Y}YB_\mu$. A quark kinetic sum carries the explicit factor three: $\sum_q 3\,\bar q \mathbf D q$, while the lepton sum has no factor.
 
 ## The Admissible List
 
@@ -51,10 +51,10 @@ Local terms of dimension at most four, invariant under $\mathrm{SU}(2)_L\times\m
 
 | block | term | dimension | parameters entering |
 |---|---|---|---|
-| gauge kinetic | $-\tfrac14 W^a_{\mu\nu}W^{a\mu\nu}$ | $4$ | $g$ |
-| gauge kinetic | $-\tfrac14 B_{\mu\nu}B^{\mu\nu}$ | $4$ | $g_{\mathrm Y}$ |
+| gauge kinetic | $-\tfrac14 W_{a,\mu\nu}W_{a,\mu\nu}$ | $4$ | $g$ |
+| gauge kinetic | $-\tfrac14 B_{\mu\nu}B_{\mu\nu}$ | $4$ | $g_{\mathrm Y}$ |
 | fermion kinetic | $\sum_q3\,\bar q \mathbf D q+\sum_\ell\bar\ell \mathbf D\ell$ | $4$ | shared $g,g_{\mathrm Y}$ |
-| scalar kinetic | $(D_\mu H)^\dagger(D^\mu H)$ | $4$ | shared $g,g_{\mathrm Y}$ |
+| scalar kinetic | $(D_\mu H)^\dagger(D_{\mu} H)$ | $4$ | shared $g,g_{\mathrm Y}$ |
 | scalar mass | $-\mu^2H^\dagger H$ | $2$ | $\mu^2$ or $v$ |
 | scalar quartic | $+\lambda(H^\dagger H)^2$ | $4$ | $\lambda$ or $m_h$ |
 | Yukawa | $-\sum_{u,d,e}Y^{u,d,e}_{ij}\bar Q_L\tilde H u_R+\dots$, factor $3$ on quarks | $4$ | $3$ Yukawa matrices |
@@ -71,22 +71,22 @@ The central relation of the article is
 $$
 \boxed{\;
 \mathcal L^{(4)}_{\mathrm{EW}}
-=-\tfrac14 W^a_{\mu\nu}W^{a\mu\nu}-\tfrac14 B_{\mu\nu}B^{\mu\nu}
+=-\tfrac14 W_{a,\mu\nu}W_{a,\mu\nu}-\tfrac14 B_{\mu\nu}B_{\mu\nu}
 +\mathcal L_{\mathrm{kin}}^{\mathrm{ferm}}
-+(D_\mu H)^\dagger(D^\mu H)-V(H)
++(D_\mu H)^\dagger(D_{\mu} H)-V(H)
 +\mathcal L_{\mathrm{Yuk}},
 \qquad
 V(H)=-\mu^2H^\dagger H+\lambda(H^\dagger H)^2 .
 \;}
 $$
 
-The conventions are those fixed at the head of the category: the gauge group is $\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$ with four connections $W^1,W^2,W^3,B$; the fermion list is twelve species with colour entering only as multiplicity three on every quark line; the scalar is one complex doublet $H$ with $Y_H=1/2$; and the truncation is dimension four. No colour connection is present, so no colour generator can be contracted and no colour vertex exists. Every equation below is dimensionless in the Original Planck Units, and every quark sum carries the explicit factor three.
+The conventions are those fixed at the head of the category: the gauge group is $\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$ with four connections $W_{1},W_{2},W_{3},B$; the fermion list is twelve species with colour entering only as multiplicity three on every quark line; the scalar is one complex doublet $H$ with $Y_H=1/2$; and the truncation is dimension four. No colour connection is present, so no colour generator can be contracted and no colour vertex exists. Every equation below is dimensionless in the Original Planck Units, and every quark sum carries the explicit factor three.
 
-**Step 1.** The gauge connections are $W^a_\mu$ ($a=1,2,3$) and $B_\mu$, four real vector fields before breaking. There is no colour connection. The scalar is $H=(H^+,H^0)^T$ with hypercharge $Y=1/2$, four real components. The fermions are chiral:
+**Step 1.** The gauge connections are $W_{a,\mu}$ ($a=1,2,3$) and $B_\mu$, four real vector fields before breaking. There is no colour connection. The scalar is $H=(H^+,H^0)^T$ with hypercharge $Y=1/2$, four real components. The fermions are chiral:
 
 **Step 2.** Each row repeats for three generations, so there are $15$ Weyl fields per generation with colour counted and $45$ across three generations. The twelve species are six quark flavours and six lepton flavours; the colour column is a multiplicity, not a gauge index. The gauge kinetic terms use
 
-**Step 3.** and the common covariant derivative is $D_\mu=\partial_\mu-ig\tau^a W^a_\mu/2-ig_{\mathrm Y}YB_\mu$. A quark kinetic sum carries the explicit factor three: $\sum_q 3\,\bar q \mathbf D q$, while the lepton sum has no factor.
+**Step 3.** and the common covariant derivative is $D_\mu=\partial_\mu-ig\tau_{a} W_{a,\mu}/2-ig_{\mathrm Y}YB_\mu$. A quark kinetic sum carries the explicit factor three: $\sum_q 3\,\bar q \mathbf D q$, while the lepton sum has no factor.
 
 **Step 4.** Local terms of dimension at most four, invariant under $\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$, and containing no colour generator are exhausted by:
 
@@ -97,7 +97,7 @@ The ledger records what the article counts and how each item enters the action.
 
 | item | entry in the Electroweak Model | colour role | status |
 |---|---|---|---|
-| gauge connections | $W^1,W^2,W^3,B$ (four real vectors) | none | kept |
+| gauge connections | $W_{1},W_{2},W_{3},B$ (four real vectors) | none | kept |
 | fermion species | six quark flavours and six lepton flavours | multiplicity $3$ on quarks only | kept |
 | scalar doublet | $H=(H^+,H^0)^T$, $Y=1/2$ | none | kept |
 | parameters | $g,g_{\mathrm Y},v,m_h$, nine fermion masses, four CKM parameters | none | $17$ total |
@@ -107,7 +107,7 @@ Applied to this article, the ledger gives: Four Gauge Fields, Twelve Species and
 
 The count of parameters is stable under the choice of basis. One may use $(g,g_{\mathrm Y},v,m_h)$ or the equivalent broken-phase set $(e,M_W,M_Z,m_h)$ together with the tree-level relations $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$, $M_W=gv/2$ and $M_Z=M_W/\cos\theta_W$. The nine fermion masses and the four CKM parameters are common to both bases. A reader who changes basis must not add a parameter: the bases are invertible at tree level.
 
-The signs in the ledger follow from the covariant derivative $D_\mu=\partial_\mu-ig\tau^aW^a_\mu/2-ig_{\mathrm Y}YB_\mu$. The $\mathrm{SU}(2)_L$ generator is $T^a=\tau^a/2$ and the charge is $Q=T_3+Y$. In the broken basis the photon couples to $eQ$, the $Z$ to $g(T_3-\sin^2\theta_WQ)/\cos\theta_W$, and the $W^\pm$ to $g/\sqrt2$ acting on left-handed doublets. The quark current carries the extra factor three in the sum over degenerate colour copies; it carries no colour matrix.
+The signs in the ledger follow from the covariant derivative $D_\mu=\partial_\mu-ig\tau_{a}W_{a,\mu}/2-ig_{\mathrm Y}YB_\mu$. The $\mathrm{SU}(2)_L$ generator is $T_{a}=\tau_{a}/2$ and the charge is $Q=T_3+Y$. In the broken basis the photon couples to $eQ$, the $Z$ to $g(T_3-\sin^2\theta_WQ)/\cos\theta_W$, and the $W^\pm$ to $g/\sqrt2$ acting on left-handed doublets. The quark current carries the extra factor three in the sum over degenerate colour copies; it carries no colour matrix.
 
 ## Limits and Special Cases
 The article's statement is stable under the standard limiting operations of the category, and each limit removes a definite piece.
@@ -141,7 +141,7 @@ The article does not derive the numerical values of the couplings or masses; it 
 ## Summary of Notation
 | symbol | meaning in this article |
 |---|---|
-| $W^a_\mu$ | $\mathrm{SU}(2)_L$ connection, $a=1,2,3$ |
+| $W_{a,\mu}$ | $\mathrm{SU}(2)_L$ connection, $a=1,2,3$ |
 | $B_\mu$ | $\mathrm{U}(1)_Y$ connection |
 | $g$, $g_{\mathrm Y}$ | $\mathrm{SU}(2)_L$ and $\mathrm{U}(1)_Y$ couplings |
 | $\theta_W$ | weak mixing angle, $\tan\theta_W=g_{\mathrm Y}/g$ |
@@ -163,7 +163,7 @@ The parent Standard Model Lagrangian remains intact. This category deletes the g
 
 ## Checks
 
-1. Four gauge connections: $W^1,W^2,W^3,B$; no colour connection.
+1. Four gauge connections: $W_{1},W_{2},W_{3},B$; no colour connection.
 2. Twelve species: six quark flavours (colour multiplicity three) and six lepton flavours.
 3. One doublet, four real components; $15$ Weyl fields per generation, $45$ with colour counted.
 4. The dimension-four list has two gauge kinetic, one fermion kinetic, one scalar kinetic, two potential and three Yukawa blocks.

@@ -65,7 +65,7 @@ is block-diagonal: gauge, ghost, fermion, with no off-diagonal entry.
 **The three-gauge vertex.** With all momenta incoming,
 
 $$
-V^{abc}_{\imath\jmath\kappa}(k_{1},k_{2},k_{3})
+V_{abc,\imath\jmath\kappa}(k_{1},k_{2},k_{3})
 =g_{4}f_{abc}\Bigl[(k_{1}-k_{2})_{\kappa}g_{\imath\jmath}
 +(k_{2}-k_{3})_{\imath}g_{\jmath\kappa}
 +(k_{3}-k_{1})_{\jmath}g_{\kappa\imath}\Bigr],
@@ -88,7 +88,7 @@ of the amplitude, and it is the parent's.
 **The fermion–gauge vertex.**
 
 $$
-V^{a}_{\imath}=g_{4}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}t_{a}
+V_{a,\imath}=g_{4}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}t_{a}
 $$
 
 on the fundamental, and $-g_{4}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}t_{a}^{*}$ on the conjugate. It is the only vertex with a fermion
@@ -271,9 +271,9 @@ literature.
 
 | symbol | meaning |
 | --- | --- |
-| $V^{abc}_{\imath\jmath\kappa}$ | the three-gauge vertex, $g_{4}f_{abc}$ times momenta |
+| $V_{abc,\imath\jmath\kappa}$ | the three-gauge vertex, $g_{4}f_{abc}$ times momenta |
 | $V^{abcd}_{\imath\jmath\kappa\lambda}$ | the four-gauge vertex, $g_{4}^{2}$ times two brackets |
-| $V^{a}_{\imath}$ | $g_{4}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}t_{a}$, the fermion–gauge vertex |
+| $V_{a,\imath}$ | $g_{4}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}t_{a}$, the fermion–gauge vertex |
 | $C_{A}=4$, $C_{F}=15/8$ | the two Casimirs the amplitudes use |
 | $32/15$ | $C_{A}/C_{F}$, the self-coupling's excess |
 

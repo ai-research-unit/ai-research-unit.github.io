@@ -5,20 +5,20 @@
 
 We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 
-**Claim.** $\Theta^{\mu}{}_{\mu}\supset\frac{1}{2g}\frac{dg}{d\ln\mu}F^{2}=-\frac{b_0g^{2}}{32\pi^{2}}F^{2}$, which in units of the gauge Lagrangian density $-\frac14F^{2}$ is $+\frac{b_0g^{2}}{8\pi^{2}}$ — the same number as $d\ln g^{-2}/d\ln\mu$. Asymptotic freedom and the conformal anomaly are one coefficient read twice. The primordial value is $0.105$ at $M_X$; $\mathrm{SU}(3)$'s is $0.673$ at $3.27\times10^{-20}$ with three flavours; electromagnetism's is $1.5\times10^{-3}$.
+**Claim.** $\Theta_{\mu,\mu}\supset\frac{1}{2g}\frac{dg}{d\ln\mu}F^{2}=-\frac{b_0g^{2}}{32\pi^{2}}F^{2}$, which in units of the gauge Lagrangian density $-\frac14F^{2}$ is $+\frac{b_0g^{2}}{8\pi^{2}}$ — the same number as $d\ln g^{-2}/d\ln\mu$. Asymptotic freedom and the conformal anomaly are one coefficient read twice. The primordial value is $0.105$ at $M_X$; $\mathrm{SU}(3)$'s is $0.673$ at $3.27\times10^{-20}$ with three flavours; electromagnetism's is $1.5\times10^{-3}$.
 
 ## The Load-Bearing Ideas
 
 ### 1. The theorem and its second term
 
-A classically scale-invariant theory has a traceless stress tensor; the quantum theory acquires $\Theta^{\mu}{}_{\mu}=\frac{1}{2g}\frac{dg}{d\ln\mu}F^{2}+\sum m_f\bar q_fq_f$. In the primordial phase the fermions are massless, so the mass term is absent; the scalar's classical trace is the rest of the classical trace and vanishes at the conformal point, so at nonzero field strength the anomaly is what remains.
+A classically scale-invariant theory has a traceless stress tensor; the quantum theory acquires $\Theta_{\mu,\mu}=\frac{1}{2g}\frac{dg}{d\ln\mu}F^{2}+\sum m_f\bar q_fq_f$. In the primordial phase the fermions are massless, so the mass term is absent; the scalar's classical trace is the rest of the classical trace and vanishes at the conformal point, so at nonzero field strength the anomaly is what remains.
 
 ### 2. The factor of four, made explicit
 
 $\frac{1}{2g}\frac{dg}{d\ln\mu}=-\frac{b_0g^{2}}{32\pi^{2}}$, so
 
 $$
-\Theta^{\mu}{}_{\mu}=-\frac{b_0g^{2}}{32\pi^{2}}F^{2}=\left(\frac{b_0g^{2}}{8\pi^{2}}\right)\left(-\frac14F^{2}\right).
+\Theta_{\mu,\mu}=-\frac{b_0g^{2}}{32\pi^{2}}F^{2}=\left(\frac{b_0g^{2}}{8\pi^{2}}\right)\left(-\frac14F^{2}\right).
 $$
 
 The corpus quotes the coefficient of the *density*, $\frac{b_0g^{2}}{8\pi^{2}}$, because it is normalisation-independent and equals $g^{2}\,d(1/g^{2})/d\ln\mu$.
@@ -52,7 +52,7 @@ Not a vacuum source (it vanishes at $F=0$); not a mass fraction (that needs the 
 
 ## One-Sentence Version
 
-$\Theta^{\mu}{}_{\mu}=-\frac{b_0g^{2}}{32\pi^{2}}F^{2}$, so the coefficient that runs the coupling also weighs the field.
+$\Theta_{\mu,\mu}=-\frac{b_0g^{2}}{32\pi^{2}}F^{2}$, so the coefficient that runs the coupling also weighs the field.
 
 ## What This Simplification Omits
 

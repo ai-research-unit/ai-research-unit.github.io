@@ -13,9 +13,9 @@ mass and the restoring curvature together.
 ### 1. The system
 
 $$
-\frac{dx^{\mu}}{d\tau}=u^{\mu},\qquad
-m\frac{du^{\mu}}{d\tau}=g_{4}Q_{a}F^{\mu\nu}_{a}u_{\nu}-\partial^{\mu}V,\qquad
-\frac{dQ}{d\tau}=-ig_{4}\bigl[A_{\mu}u^{\mu},Q\bigr].
+\frac{dx_{\mu}}{d\tau}=u_{\mu},\qquad
+m\frac{du_{\mu}}{d\tau}=g_{4}Q_{a}F_{\mu\nu,a}u_{\nu}-\partial_{\mu}V,\qquad
+\frac{dQ}{d\tau}=-ig_{4}\bigl[A_{\mu}u_{\mu},Q\bigr].
 $$
 
 The precession and the Lorentz force are built from $g_{4}$, $A_{\mu}$, $F_{\mu\nu}$, $Q$ and nothing else, so the

@@ -7,7 +7,7 @@
 
 ## The Load-Bearing Ideas
 
-1. **Four connections:** $W^1,W^2,W^3$ of $\mathrm{SU}(2)_L$ and $B$ of $\mathrm{U}(1)_Y$. No colour gauge field exists.
+1. **Four connections:** $W_{1},W_{2},W_{3}$ of $\mathrm{SU}(2)_L$ and $B$ of $\mathrm{U}(1)_Y$. No colour gauge field exists.
 2. **Twelve species:** six quark flavours and six lepton flavours in three generations. Quark rows carry multiplicity three in every sum; lepton rows carry multiplicity one.
 3. **One doublet:** $H$ has $Y=1/2$ and four real components; three become Goldstones after breaking and one is the physical Higgs.
 4. **Dimension-four list:** $-\tfrac14 W^2-\tfrac14 B^2$, fermion kinetic with $D_\mu$, scalar kinetic, $-\mu^2H^\dagger H+\lambda(H^\dagger H)^2$, and three Yukawa matrices with factor three on quarks.
@@ -22,10 +22,10 @@ The following relations are the exact ones preserved from the full article; they
 
 | relation | content |
 |---|---|
-| gauge content | four connections $W^1,W^2,W^3,B$; twelve species; one doublet |
+| gauge content | four connections $W_{1},W_{2},W_{3},B$; twelve species; one doublet |
 | colour | multiplicity $3$ on quark sums only; no colour connection |
 | parameter count | $17=4+9+4$ in the broken basis |
-| Four gauge connections: $W^1,W^2,W^3,B$; no colour connection. | preserved relation |
+| Four gauge connections: $W_{1},W_{2},W_{3},B$; no colour connection. | preserved relation |
 | One doublet, four real components; $15$ Weyl fields per generation, $45$ with colour counted. | preserved relation |
 | The broken-phase parameter count is $2+2+9+4=17$. | preserved relation |
 
@@ -42,7 +42,7 @@ The content is four electroweak connections, twelve fermion species, and one sca
 
 ## One-Sentence Version
 
-The Electroweak Model's dimension-four list consists of two gauge kinetic terms for $W^1,W^2,W^3,B$, one fermion kinetic term with colour multiplicity three on quarks, one scalar kinetic and potential block, and three Yukawa matrices, with no colour connection.
+The Electroweak Model's dimension-four list consists of two gauge kinetic terms for $W_{1},W_{2},W_{3},B$, one fermion kinetic term with colour multiplicity three on quarks, one scalar kinetic and potential block, and three Yukawa matrices, with no colour connection.
 
 ## What This Simplification Omits
 

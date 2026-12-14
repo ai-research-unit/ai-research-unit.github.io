@@ -9,11 +9,11 @@
 
 ### 1. Bare fields and parameters
 $$
-G^a_{0\mu}=Z_G^{1/2}G^a_\mu,\quad
+G_{a,0\mu}=Z_G^{1/2}G_{a,\mu},\quad
 A_{0\mu}=Z_A^{1/2}A_\mu,\quad
 q_{f0}=Z_{q_f}^{1/2}q_f,\quad
 \ell_{\alpha0}=Z_{\ell_\alpha}^{1/2}\ell_\alpha,\quad
-c^a_0=Z_c^{1/2}c^a,
+c_{a,0}=Z_c^{1/2}c_{a},
 $$
 $$
 g_{s0}=Z_{g_s}g_s,\qquad e_0=Z_ee,\qquad m_{f0}=Z_{m_f}m_f,\qquad m_{\alpha0}=Z_{m_\alpha}m_\alpha.

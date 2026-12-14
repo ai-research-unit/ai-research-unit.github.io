@@ -5,7 +5,7 @@
 
 We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 
-**Claim.** In corner 5 the baryon is the epsilon tensor $\epsilon^{i_1\cdots i_N}$ saturated by $N$ quarks, so its constituent count grows with $N$ and its mass does too: $1.023\times10^{-20}$ per quark at $N=3$. The meson's count does not grow, so its mass does not: $2.536\times10^{-20}$ at any $N$. The baryon's radius grows as $N^{1/3}$, keeping the density constant.
+**Claim.** In corner 5 the baryon is the epsilon tensor $\epsilon_{i_1\cdots i_N}$ saturated by $N$ quarks, so its constituent count grows with $N$ and its mass does too: $1.023\times10^{-20}$ per quark at $N=3$. The meson's count does not grow, so its mass does not: $2.536\times10^{-20}$ at any $N$. The baryon's radius grows as $N^{1/3}$, keeping the density constant.
 
 $$
 \boxed{\;M_{\text{baryon}}\propto N,\qquad M_{\text{meson}}\propto N^0;\qquad

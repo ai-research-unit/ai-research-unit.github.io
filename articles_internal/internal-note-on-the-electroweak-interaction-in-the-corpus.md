@@ -14,7 +14,7 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 
 ## What the Electroweak Interaction Is
 
-**One interaction with two charges, one of them chiral.** Above the breaking scale the carriers are four massless vector fields, $W^1,W^2,W^3$ and $B$, with couplings $g$ and $g_{\mathrm Y}$. Below it, one neutral direction stays massless — the photon — and three acquire mass.
+**One interaction with two charges, one of them chiral.** Above the breaking scale the carriers are four massless vector fields, $W_{1},W_{2},W_{3}$ and $B$, with couplings $g$ and $g_{\mathrm Y}$. Below it, one neutral direction stays massless — the photon — and three acquire mass.
 
 **The group is $SU(2)_L\times \mathrm{U}(1)_Y$.** The $L$ is the whole content of the word electroweak: the $SU(2)$ acts on left-handed fields only. That one letter is what the framework cannot reproduce, for a reason that is a theorem rather than a gap in the work.
 
@@ -26,7 +26,7 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 |---|---|
 | Group | $SU(2)_L\times\mathrm{U}(1)_Y$, couplings $g$ and $g_{\mathrm Y}$ |
 | Charge | $Q=T_3+Y$ |
-| Carriers | $W^1,W^2,W^3,B$, massless before breaking |
+| Carriers | $W_{1},W_{2},W_{3},B$, massless before breaking |
 | Breaking | a complex doublet of hypercharge $\tfrac12$, vacuum value $v=8.0455\times10^{-18}$ |
 | Masses | $M_W=gv/2$, $M_Z=\sqrt{g^2+g_{\mathrm Y}^2}\,v/2$, $M_\gamma=0$ |
 | Mixing | $\tan\theta_W=g_{\mathrm Y}/g$, $\sin^2\theta_W=0.23122$ |
@@ -346,7 +346,7 @@ The residual of the automorphism law over forty random pairs is $2\times 10^{-15
 
 **11. Custodial Symmetry and the Rho Parameter: From Accidental to Local..** The custodial symmetry of a scalar sector; its action in the algebra; the mass matrices and $\rho=M_W^2/(M_Z^2\cos^2\theta_W)$; the relation to the chiral Lagrangian; and the empirical status. (one relation among the vector masses)
 
-**12. Electroweak Precision Observables: the Oblique Parameters $S$, $T$, $U$..** The count $8-2-3=3$; transversality as a Ward identity; $\alpha T=\rho-1$, so that entry 11's $\rho$ is this article's numerator; $S$ as the $W^3$–$B$ mixing coefficient; the Veltman bracket and its two limits; and the measurements with their correlation. (the sector as measured)
+**12. Electroweak Precision Observables: the Oblique Parameters $S$, $T$, $U$..** The count $8-2-3=3$; transversality as a Ward identity; $\alpha T=\rho-1$, so that entry 11's $\rho$ is this article's numerator; $S$ as the $W_{3}$–$B$ mixing coefficient; the Veltman bracket and its two limits; and the measurements with their correlation. (the sector as measured)
 
 **13. Chiral Fermions in the Biquaternion Framework..** *Modified: a section now states the letter law as the obstruction — left multiplication keeps the letter and applies one matrix to both values — and names the left action as the spin representation on a minimal left ideal.* The two values and the projectors; chiral local symmetry on the Dirac module; what the centre supplies, a vector-like abelian sector; the mass term and the real structure; and what the framework supplies, transcribes and does not supply. (matter, and the obstruction that stops the sector)
 

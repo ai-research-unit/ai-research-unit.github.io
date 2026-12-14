@@ -10,7 +10,7 @@
 **The answer.**
 
 $$
-\boxed{\;4=1+3:\quad \rho\ \text{(modulus)},\quad U\in\mathrm{SU}(2)\ \text{(three directions)},\quad A^{a}_{\imath}\ (a=1,2,3),\ B_{\imath};\qquad \text{the flow is the phase, and the phase is eaten.}\;}
+\boxed{\;4=1+3:\quad \rho\ \text{(modulus)},\quad U\in\mathrm{SU}(2)\ \text{(three directions)},\quad A_{a,\imath}\ (a=1,2,3),\ B_{\imath};\qquad \text{the flow is the phase, and the phase is eaten.}\;}
 $$
 
 Two statements, and the second is the sector's mark. The doublet's polar decomposition is exact and gives a genuine fluid chart: a density $\rho^{2}$, a three-parameter orientation, and the four connections as the vorticity. But the phase and two of the orientation's directions are the Goldstones, so the flow is the would-be longitudinal vector and is removed by the gauge choice; in unitary gauge the doublet is one real field and the fluid has no independent velocity.
@@ -41,7 +41,7 @@ The three directions are the Goldstones. The potential depends on $H^{\dagger}H=
 The covariant derivative splits the word.
 
 $$
-D_{\imath}H=\Bigl(\partial_{\imath}-igA^{a}_{\imath}\frac{\tau_{a}}{2}-ig_{Y}YB_{\imath}\Bigr)H,
+D_{\imath}H=\Bigl(\partial_{\imath}-igA_{a,\imath}\frac{\tau_{a}}{2}-ig_{Y}YB_{\imath}\Bigr)H,
 \qquad
 Y=\tfrac12 .
 $$
@@ -86,19 +86,19 @@ $$
 \Box_\Phi\rho+\rho\,\mathcal{A}^{2}+\frac{\partial V}{\partial\rho}=0,
 $$
 
-with $\mathcal{A}^{2}=\frac{g^{2}}{4}A^{a}_{\imath}A^{a}_{\imath}+\frac{g_{Y}^{2}}{4}B_{\imath}B_{\imath}$ the gauge fields' quadratic form; it is the Higgs equation with the gauge fields' contribution. The three orthogonal equations are the Goldstone equations; in unitary gauge they are the longitudinal components of $W^{\pm}$ and $Z$, not independent scalars.
+with $\mathcal{A}^{2}=\frac{g^{2}}{4}A_{a,\imath}A_{a,\imath}+\frac{g_{Y}^{2}}{4}B_{\imath}B_{\imath}$ the gauge fields' quadratic form; it is the Higgs equation with the gauge fields' contribution. The three orthogonal equations are the Goldstone equations; in unitary gauge they are the longitudinal components of $W^{\pm}$ and $Z$, not independent scalars.
 
 The four Yang–Mills equations are the vorticity's.
 
 $$
-\sum_{\imath}\varepsilon_{\imath}D_{\imath}\mathbb{F}^{a}_{\imath\jmath}=g\,j^{a}_{\jmath},
+\sum_{\imath}\varepsilon_{\imath}D_{\imath}\mathbb{F}^{a}_{\imath\jmath}=g\,j_{a,\jmath},
 \qquad
 \sum_{\imath}\varepsilon_{\imath}\partial_{\imath}B_{\imath\jmath}=g_{Y}\,j_{Y,\jmath},
 $$
 
-with the doublet's current $j^{a}_{\jmath}=i(H^{\dagger}\tau^{a}D_{\jmath}H-(D_{\jmath}H)^{\dagger}\tau^{a}H)/2$ and its hypercharge partner. The $B$ equation is abelian and its ordinary divergence vanishes; the three $\mathrm{SU}(2)$ equations are non-abelian and their ordinary divergences fail by the connection term, exactly as the strong sector's eight do.
+with the doublet's current $j_{a,\jmath}=i(H^{\dagger}\tau_{a}D_{\jmath}H-(D_{\jmath}H)^{\dagger}\tau_{a}H)/2$ and its hypercharge partner. The $B$ equation is abelian and its ordinary divergence vanishes; the three $\mathrm{SU}(2)$ equations are non-abelian and their ordinary divergences fail by the connection term, exactly as the strong sector's eight do.
 
-The Gauss law is the constraint. The temporal components carry no $\partial_{t}^{2}$ of $A^{a}_{0},B_{0}$ because the four connections have no mass term at the tree level; they fix the potentials from the charges. After the breaking, one combination is the photon's Gauss law and the other three are the massive vectors' constraints.
+The Gauss law is the constraint. The temporal components carry no $\partial_{t}^{2}$ of $A_{a,0},B_{0}$ because the four connections have no mass term at the tree level; they fix the potentials from the charges. After the breaking, one combination is the photon's Gauss law and the other three are the massive vectors' constraints.
 
 Continuity is the phase's equation. The phase direction's current is the hypercharge current; its ordinary divergence vanishes because the abelian field strength's divergence is identically zero, and its covariant divergence is the statement that the doublet's charge is conserved. The non-abelian part of the current is covariantly conserved and not ordinarily. So the quantity the slot carries is a charge and not a number, and the ladder's degradation of continuity arrives here by a road of its own: not by changing the carrier but by eating the phase, so the flow that would have carried a density rate is spent on the longitudinal gauge field.
 
@@ -122,7 +122,7 @@ This is the sector's mark and it is a negative one. The strong sector's fluid ha
 
 Three configurations, and the first is the only exact vacuum.
 
-*The vacuum.* $H=(0,v/\sqrt{2})$, constant, $A^{a}_{\imath}=B_{\imath}=0$. The modulus is at the minimum, $\partial V/\partial\rho=0$, the flow vanishes, and $p=-V(v)$. The fluid is at rest and its pressure is the vacuum energy, which is the sector's cosmological term.
+*The vacuum.* $H=(0,v/\sqrt{2})$, constant, $A_{a,\imath}=B_{\imath}=0$. The modulus is at the minimum, $\partial V/\partial\rho=0$, the flow vanishes, and $p=-V(v)$. The fluid is at rest and its pressure is the vacuum energy, which is the sector's cosmological term.
 
 *The homogeneous modulus.* $H=(0,\xi_{\mathrm{scl}}(t)/\sqrt{2})$, $A=B=0$. The modulus equation is the scalar's, $\ddot\xi_{\mathrm{scl}}+3H\dot\xi_{\mathrm{scl}}+V'(\xi_{\mathrm{scl}})=0$ in a cosmological background or $\ddot\xi_{\mathrm{scl}}+V'(\xi_{\mathrm{scl}})=0$ in flat space; **the equation of state sweeps $w\in[-1,+1]$**. This is the sector's rolling condensate, and it is the only solution with a non-trivial density.
 
@@ -158,7 +158,7 @@ The chart's flow is the Goldstone direction. After gauge fixing the flow vanishe
 | $H$ | the complex doublet, hypercharge $\tfrac12$ |
 | $\rho$ | the modulus, $H^{\dagger}H=\rho^{2}$ |
 | $U$ | the $\mathrm{SU}(2)$ orientation of the doublet |
-| $A^{a}_{\imath},B_{\imath}$ | the three $\mathrm{SU}(2)$ connections and the hypercharge connection |
+| $A_{a,\imath},B_{\imath}$ | the three $\mathrm{SU}(2)$ connections and the hypercharge connection |
 | $\mathbb{F}^{a}_{\imath\jmath}$ | the $\mathrm{SU}(2)$ curvature |
 | $V(\rho)$ | $-\mu^{2}\rho^{2}+\lambda\rho^{4}$ |
 | $w$ | $p/\varepsilon$ |

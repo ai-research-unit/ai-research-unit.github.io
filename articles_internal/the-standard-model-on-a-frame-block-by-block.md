@@ -55,7 +55,7 @@ with $\tau_{a}$ the three weak-isospin generators on the doublet, $[\tau_{a},\ta
 | $\mathcal L_{1/2\otimes0}$ | $-\sum\bigl(y_{u}\bar Q_{L}\tilde H u_{R}+\dots\bigr)+\text{h.c.}$ | unchanged |
 | $\mathcal L_{1,\mathrm{top}}$ | $\frac{\theta g_{s}^{2}}{32\pi^{2}}\sum_{a}\sum_{\mu\nu}G_{a,\mu\nu}\tilde G_{a,\mu\nu}$ | unchanged |
 | $\mathcal L_{\mathrm{gf}}$, $\mathcal L_{\mathrm{gh}}$ | unitary gauge: absent | absent |
-| curvature | absent | $\xi R\,H^{\dagger}H+R\bar\psi\psi+RF^{2}+R^{2}+R_{\imath\jmath}R^{\imath\jmath}+\Lambda$ |
+| curvature | absent | $\xi R\,H^{\dagger}H+R\bar\psi\psi+RF^{2}+R^{2}+R_{\imath\jmath}R_{\imath\jmath}+\Lambda$ |
 
 Three rows do not change at all — potential, Yukawa, topological — and in each case for the same reason: no derivative to transform. One row changes only by $G$'s; one by $G$'s and a spin connection; the curvature row is added by the frame and is not a block.
 
@@ -85,12 +85,12 @@ $$
 
 $$
 \nabla_{\imath}A_{\jmath}-\nabla_{\jmath}A_{\imath}
-=\partial_{\imath}A_{\jmath}-\partial_{\jmath}A_{\imath}-\big(\Gamma^{\lambda}_{\ \imath\jmath}-\Gamma^{\lambda}_{\ \jmath\imath}\big)A_{\lambda},
+=\partial_{\imath}A_{\jmath}-\partial_{\jmath}A_{\imath}-\big(\Gamma_{\lambda,\imath\jmath}-\Gamma_{\lambda,\jmath\imath}\big)A_{\lambda},
 $$
 
 and the bracket vanishes for a torsion-free connection. So the field strength built from $\nabla$ equals the one built from $\partial$: the gauge block needs no Christoffel symbol and no spin connection. The sector with the most fields is the cheapest to place on a frame.
 
-**On the source.** Having two explicit $G$'s, the block's source is not proportional to itself: $\Theta^{(A)}_{\imath\jmath}=F_{a,\imath n}F_{a,\jmath}{}^{n}-\tfrac14g_{\imath\jmath}F_{a}^{2}$, summed over the twelve (or fifteen, unbroken). Its trace vanishes identically in four dimensions, because the Yang–Mills action is conformally invariant there. Note that this is *off shell*: a massless vector's stress is traceless without using its equation of motion.
+**On the source.** Having two explicit $G$'s, the block's source is not proportional to itself: $\Theta^{(A)}_{\imath\jmath}=F_{a,\imath n}F_{a,\jmath,n}-\tfrac14g_{\imath\jmath}F_{a}^{2}$, summed over the twelve (or fifteen, unbroken). Its trace vanishes identically in four dimensions, because the Yang–Mills action is conformally invariant there. Note that this is *off shell*: a massless vector's stress is traceless without using its equation of motion.
 
 ### 4.2 $\mathcal L_{1/2}$ — the fermion block
 
@@ -229,7 +229,7 @@ which is identically zero for a pure quartic and $-m^{2}\phi^{2}$ for a mass. So
 $$
 \boxed{
 \begin{aligned}
-S_{\downarrow}=\int d^{4}x\,\sqrt{|g|}\Big[&\frac{1}{16\pi G}\big(R-2\Lambda\big)+\alpha_{1}R^{2}+\alpha_{2}R_{\imath\jmath}R^{\imath\jmath}\\
+S_{\downarrow}=\int d^{4}x\,\sqrt{|g|}\Big[&\frac{1}{16\pi G}\big(R-2\Lambda\big)+\alpha_{1}R^{2}+\alpha_{2}R_{\imath\jmath}R_{\imath\jmath}\\
 &+\mathcal L_{1}+\mathcal L_{1/2}+\mathcal L_{0}+\mathcal L_{1/2\otimes0}+\mathcal L_{1,\mathrm{top}}+\xi R\,H^{\dagger}H\Big],
 \end{aligned}}
 $$
@@ -266,7 +266,7 @@ The two terms are the measure's variation and the explicit metric dependence, an
 
 | block | explicit $g$? | source |
 |---|---|---|
-| $\mathcal L_{1}$ | yes, twice | $F_{a,\imath n}F_{a,\jmath}{}^{n}-\tfrac14g_{\imath\jmath}F_{a}^{2}$ |
+| $\mathcal L_{1}$ | yes, twice | $F_{a,\imath n}F_{a,\jmath,n}-\tfrac14g_{\imath\jmath}F_{a}^{2}$ |
 | $\mathcal L_{1/2}$ | through $\mathbf{g}_{\imath}$ and $\vec\Gamma_{\imath}$ | canonical $+$ Belinfante |
 | $\mathcal L_{0}$ | once per derivative | $(\partial_{\imath}H)^{\dagger}(\partial_{\jmath}H)+g_{\imath\jmath}\mathcal L_{H}$ |
 | $\mathcal L_{1/2\otimes0}$ | no | $g_{\imath\jmath}\mathcal L_{\mathrm{Yuk}}$ |

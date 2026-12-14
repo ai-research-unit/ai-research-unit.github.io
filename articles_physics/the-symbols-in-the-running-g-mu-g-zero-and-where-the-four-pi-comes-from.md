@@ -26,12 +26,12 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 **Where it sits.** The coupling multiplies every interaction vertex. It enters through the covariant derivative
 
 $$
-D_{\mu}=\partial_{\mu}-igA_{\mu}^{a}T^{a},
+D_{\mu}=\partial_{\mu}-igA_{\mu,a}T_{a},
 $$
 
-so the gauge field $A_{\mu}^{a}$ couples to whatever carries the charge with strength $g$: $g_4$ for the primordial $\mathrm{SU}(4)$, $g_s$ for $\mathrm{SU}(3)$, $g_2$ and $g_1$ for the Standard Model's two factors. Nothing else in the Lagrangian carries a strength for the gauge force — the kinetic term's coefficient is fixed by gauge invariance — so $g$ is the whole of the force's parameter.
+so the gauge field $A_{\mu,a}$ couples to whatever carries the charge with strength $g$: $g_4$ for the primordial $\mathrm{SU}(4)$, $g_s$ for $\mathrm{SU}(3)$, $g_2$ and $g_1$ for the Standard Model's two factors. Nothing else in the Lagrangian carries a strength for the gauge force — the kinetic term's coefficient is fixed by gauge invariance — so $g$ is the whole of the force's parameter.
 
-**Its dimensions.** In four dimensions $g$ is dimensionless, which is why no Standard Model gauge coupling carries a mass scale. In $d=4-2\epsilon$ it is not, once the kinetic term is written $\frac14F^{a}_{\mu\nu}F^{a\mu\nu}$: the gauge field has dimension $1-\epsilon$, so $D_{\mu}=\partial_{\mu}-igA_{\mu}$ forces $[g]=\epsilon$. That $\epsilon$-dependence is not a detail — it is what makes the coupling run, and it is why the coefficient is defined in dimensional regularisation rather than in a cutoff, as [the beta-function article](the-beta-function-as-the-residue-of-a-counterterm-scheme-dependence-and-the-running-coupling.html) argues. (The other normalisation, $\frac{1}{4g^{2}}F^{2}$, keeps $g$ dimensionless in $d$ dimensions and puts the $\mu^{\epsilon}$ into the relation between the bare and renormalised couplings instead; the physics is the same and the two are related by rescaling the field.)
+**Its dimensions.** In four dimensions $g$ is dimensionless, which is why no Standard Model gauge coupling carries a mass scale. In $d=4-2\epsilon$ it is not, once the kinetic term is written $\frac14F_{a,\mu\nu}F_{a,\mu\nu}$: the gauge field has dimension $1-\epsilon$, so $D_{\mu}=\partial_{\mu}-igA_{\mu}$ forces $[g]=\epsilon$. That $\epsilon$-dependence is not a detail — it is what makes the coupling run, and it is why the coefficient is defined in dimensional regularisation rather than in a cutoff, as [the beta-function article](the-beta-function-as-the-residue-of-a-counterterm-scheme-dependence-and-the-running-coupling.html) argues. (The other normalisation, $\frac{1}{4g^{2}}F^{2}$, keeps $g$ dimensionless in $d$ dimensions and puts the $\mu^{\epsilon}$ into the relation between the bare and renormalised couplings instead; the physics is the same and the two are related by rescaling the field.)
 
 **The values, in the corpus's cases.**
 
@@ -144,7 +144,7 @@ $g_0$ is the bare coupling: constant in $\mu$, one per force, scheme-dependent, 
 
 | symbol | meaning | units | primordial value |
 | --- | --- | --- | --- |
-| $g$ | the gauge coupling, $D_\mu=\partial_\mu-igA^{a}_{\mu}T^{a}$ | dimensionless in $4d$ | $g_4=0.854$ at $M_X$ |
+| $g$ | the gauge coupling, $D_\mu=\partial_\mu-igA_{a,\mu}T_{a}$ | dimensionless in $4d$ | $g_4=0.854$ at $M_X$ |
 | $\mu$ | renormalisation scale, the subtraction point | energy | $M_X=7.61\times10^{-15}$ |
 | $dg/d\ln\mu$ | the rate; $=\mu\,dg/d\mu$ | dimensionless | $-\frac{g_4^{3}}{16\pi^{2}}\frac{34}{3}$ |
 | $b_0$ | the one-loop coefficient | dimensionless | $\frac{34}{3}$ |

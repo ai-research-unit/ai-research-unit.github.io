@@ -7,7 +7,7 @@
 
 $$
 \boxed{\;
-\partial_\mu j^{\mu}_{5}=2\alpha_uF_{\mu\nu}\tilde F_{\mu\nu}+2im_f\bar\psi\mathsf{V}_{\mathrm{vol}}\psi,
+\partial_\mu j_{\mu,5}=2\alpha_uF_{\mu\nu}\tilde F_{\mu\nu}+2im_f\bar\psi\mathsf{V}_{\mathrm{vol}}\psi,
 \qquad
 2\alpha_u=2\alpha_u=2.32\times10^{-3},
 \qquad

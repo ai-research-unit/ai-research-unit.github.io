@@ -40,7 +40,7 @@ No new object: a change of basis, applied twice, and the restriction is exact.
 After $M_{\mathrm{VR}}$, split the fifteen into the eight $\mathfrak{su}(3)$ directions, the one $B-L$ direction and the six leptoquark directions:
 
 $$
-g_4A_AT_A\ \longrightarrow\ g_4\sum_a G_aT_a+g_4B\,T^{15}+g_4\Bigl(\sum_a X_{a,\mu}T_{a,t}+\text{h.c.}\Bigr),
+g_4A_AT_A\ \longrightarrow\ g_4\sum_a G_aT_a+g_4B\,T_{15}+g_4\Bigl(\sum_a X_{a,\mu}T_{a,t}+\text{h.c.}\Bigr),
 $$
 
 with $T_{a,t}$ the six mixed generators — the gluon and $B-L$ pieces residual, the mixed piece heavy. All three carry the same $g_4$: the split is a split of generators, not of couplings.
@@ -50,7 +50,7 @@ The weak pieces are not a split of the fifteen: they are new connections, appear
 At $M_{\mathrm{VR}}$ the right triplet splits into a surviving $\mathrm{U}(1)_R$ and two heavy directions, and the surviving piece combines with $B-L$ into hypercharge:
 
 $$
-g_4B\,T^{15}+g_RV^3\frac{\sigma^3}{2}\ \longrightarrow\ g_YB'Y+g_R(\text{heavy neutral}),
+g_4B\,T_{15}+g_RV_{3}\frac{\sigma_{3}}{2}\ \longrightarrow\ g_YB'Y+g_R(\text{heavy neutral}),
 $$
 
 with $B'$ the hypercharge field and the heavy neutral the combination orthogonal to it; the mixing angle is fixed by the two couplings, not chosen.
@@ -58,7 +58,7 @@ with $B'$ the hypercharge field and the heavy neutral the combination orthogonal
 After $M_W$ the left triplet splits into the surviving $\mathrm{U}(1)$ and two heavy directions, and the neutral fields mix again:
 
 $$
-gW^3\frac{\tau^3}{2}+g_YB'Y\ \longrightarrow\ eAQ+g(\text{heavy neutral}),
+gW_{3}\frac{\tau_{3}}{2}+g_YB'Y\ \longrightarrow\ eAQ+g(\text{heavy neutral}),
 $$
 
 with $Q=T_{3L}+Y$ and $A$ the photon, and the angle here $\theta_W$.

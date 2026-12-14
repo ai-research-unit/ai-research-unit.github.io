@@ -41,7 +41,7 @@ $\mathrm{tr}(U_1U_2^\dagger)$ is a product of two phases per colour. Its modulus
 each come from one scattering centre, so the sum over centres exponentiates: the medium multiplies the amplitude by a
 phase per centre, and many centres give an exponential.
 
-**Why the octet does not.** The octet projector carries $T^a$'s, and $T^aU_1T^a$ does not factorize into a product of
+**Why the octet does not.** The octet projector carries $T_{a}$'s, and $T_{a}U_1T_{a}$ does not factorize into a product of
 scalar phases. The colour matrices at different centres do not commute, so the product is a matrix and its modulus
 squared is not an exponential of a scalar.
 

@@ -52,7 +52,7 @@ $$
 
 with $s$ the lepton–proton centre-of-mass energy squared: $s=2ME$ for a fixed target, with $M$ the proton mass and $E$ the beam energy, and $s=4E_eE_p$ for a collider. The fixed-target form is therefore $Q^2=2MExy$, and it is the one to use below only when the target is at rest. The relation is worth keeping in mind because it is why a fixed-$x$ scan is a scan in $y$: raising $Q^2$ at fixed $x$ means raising the energy loss, and the kinematic ceiling is $y\le1$, hence $Q^2\le sx$ — the collider number in the next paragraph, not the fixed-target one, and the two differ by the factor $2E_p/M$.
 
-**Why $x$ is a fraction of null momentum.** Write the momenta in light-cone components, $p_{\pm}=(p^0\pm p^3)/\sqrt2$. A boost along the collision axis sends $p_{+}\to\digamma_{\mathrm{scl}} p_{+}$, $p_{-}\to\digamma_{\mathrm{scl}}^{-1}p_{-}$, and leaves $p\cdot q=p_{+}q^-+p_{-}q^+-\vec p_\perp\!\cdot\vec q_\perp$ unchanged. So $Q^2$ and the denominator $2p\cdot q$, and therefore $x$, are **invariant under the collinear boost**: $x$ does not care how fast the proton moves along the beam. That is the formal reason the parton picture is frame-independent, and the statement the parton model needs is that in a frame where $p_{+}$ is large, the struck parton carries a fraction $x$ of it,
+**Why $x$ is a fraction of null momentum.** Write the momenta in light-cone components, $p_{\pm}=(p_{0}\pm p_{3})/\sqrt2$. A boost along the collision axis sends $p_{+}\to\digamma_{\mathrm{scl}} p_{+}$, $p_{-}\to\digamma_{\mathrm{scl}}^{-1}p_{-}$, and leaves $p\cdot q=p_{+}q^-+p_{-}q^+-\vec p_\perp\!\cdot\vec q_\perp$ unchanged. So $Q^2$ and the denominator $2p\cdot q$, and therefore $x$, are **invariant under the collinear boost**: $x$ does not care how fast the proton moves along the beam. That is the formal reason the parton picture is frame-independent, and the statement the parton model needs is that in a frame where $p_{+}$ is large, the struck parton carries a fraction $x$ of it,
 
 $$
 k^+=x\,p_{+} ,
@@ -207,14 +207,14 @@ Three integrals, two verdicts. Each sum rule is an exact statement of the parton
 |---|---|---|
 | Momentum | $\displaystyle\int_0^1 x\Big[\sum_f\left(q_f+\bar q_f\right)+g\Big]dx=1$ | Holds, by construction of the fit |
 | Baryon number | $\displaystyle\int_0^1\left(u-\bar u\right)dx=2,\quad \int_0^1\left(d-\bar d\right)dx=1$ | Holds to the accuracy of the fit |
-| Gottfried | $\displaystyle\int_0^1\frac{dx}{x}\left(F_2^{p}-F_2^{n}\right)=\frac13$ | **Fails**: $0.235\pm0.026$ |
+| Gottfried | $\displaystyle\int_0^1\frac{dx}{x}\left(F_2^{p}-F_{2,n}\right)=\frac13$ | **Fails**: $0.235\pm0.026$ |
 
 The momentum sum rule is the one that is not a test. It says that the momentum fractions add to one, and it is imposed on the fit rather than checked by it. What it does is fix the gluon's normalisation once the quark densities are known, which is why the gluon density at a low scale is determined indirectly: no leading-order process measures it directly, and the momentum sum rule is what pins it down.
 
 The Gottfried sum rule, and its failure. In the naive parton model
 
 $$
-\int_0^1\frac{dx}{x}\left(F_2^{p}-F_2^{n}\right)=\frac13+\frac23\int_0^1\left(\bar u-\bar d\right)dx ,
+\int_0^1\frac{dx}{x}\left(F_2^{p}-F_{2,n}\right)=\frac13+\frac23\int_0^1\left(\bar u-\bar d\right)dx ,
 $$
 
 which equals $\tfrac13$ if the sea is flavour-symmetric, $\bar u=\bar d$. The measured value is $S_G=0.235\pm0.026$, so
@@ -427,7 +427,7 @@ The framework supplies the null direction, and with it the light-cone decomposit
 | $y=p\cdot q/(p\cdot k)$ | Inelasticity, $Q^2=sxy$; $s=2ME$ fixed target, $4E_eE_p$ collider |
 | $e_f$ | Quark charge in units of $e$; the weight $e_f^2$ in $F_2$ |
 | $L_{\imath\jmath}$ | Lepton tensor, $2(\nu_{\imath} k'_{\jmath}+\nu_{\jmath} k'_{\imath}-g_{\imath\jmath}k\cdot k')$ |
-| $p_{\pm}=(p^0\pm p^3)/\sqrt2$ | Light-cone components; $x=k^+/p_{+}$ |
+| $p_{\pm}=(p_{0}\pm p_{3})/\sqrt2$ | Light-cone components; $x=k^+/p_{+}$ |
 | $F_L=F_2\left(1+\tfrac{4M^2x^2}{Q^2}\right)-2xF_1$ | Longitudinal structure function; $R=F_L/(2xF_1)$, and $F_L=0$ for massless spin-$\tfrac12$ at leading order |
 | $z$, $\xi$ | Momentum fraction in the splitting ($z$) and in the convolution ($\xi$) |
 | $c_2$ | Two-loop coefficient of the Gross–Llewellyn Smith sum rule, $\tfrac{55}{12}-\tfrac13N_f$ |

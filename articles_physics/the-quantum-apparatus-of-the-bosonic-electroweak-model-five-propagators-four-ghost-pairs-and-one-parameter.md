@@ -46,15 +46,15 @@ The gauge-fixing functionals are
 $$
 G_a=\partial\cdot W_a-\zeta M_W\xi_a\ (a=1,2),\qquad
 G^Z=\partial\cdot Z-\zeta M_Z\xi_0,\qquad
-G^A=\partial\cdot A.
+G_{A}=\partial\cdot A.
 $$
 
-Each functional has its own ghost pair: $c^\pm$ (multiplicity two), $c^Z$ (one) and $c^A$ (one). The ghost masses are
+Each functional has its own ghost pair: $c^\pm$ (multiplicity two), $c^Z$ (one) and $c_{A}$ (one). The ghost masses are
 
 $$
 m_{c^\pm}^2=\zeta M_W^2,\qquad
 m_{c^Z}^2=\zeta M_Z^2,\qquad
-m_{c^A}^2=0.
+m_{c_{A}}^2=0.
 $$
 
 The photon ghost is massless because the residual $\mathrm{U}(1)_{\mathrm{em}}$ is unbroken. A closed ghost loop carries the measure's minus sign, not a different propagator.
@@ -85,7 +85,7 @@ There is no spin-half propagator, no spinor wave-function expansion, no Yukawa g
 
 ## Counting the Apparatus from the Field Content
 
-The quantum apparatus is determined by the field content and the gauge redundancy. The bosonic electroweak model has four real connections $W^1,W^2,W^3,B$ and one complex scalar doublet $H$. After symmetry breaking the four connections split into the photon $A$, the neutral massive vector $Z$ and the charged pair $W^\pm$; the doublet splits into the physical Higgs $h$ and the three Goldstone modes $G^\pm,G^0$. The gauge redundancy of the four connections requires one gauge-fixing condition and one ghost pair for each of the four components in the unbroken basis, or equivalently one for each of $W^+$, $W^-$, $Z$ and $A$ in the broken basis.
+The quantum apparatus is determined by the field content and the gauge redundancy. The bosonic electroweak model has four real connections $W_{1},W_{2},W_{3},B$ and one complex scalar doublet $H$. After symmetry breaking the four connections split into the photon $A$, the neutral massive vector $Z$ and the charged pair $W^\pm$; the doublet splits into the physical Higgs $h$ and the three Goldstone modes $G^\pm,G^0$. The gauge redundancy of the four connections requires one gauge-fixing condition and one ghost pair for each of the four components in the unbroken basis, or equivalently one for each of $W^+$, $W^-$, $Z$ and $A$ in the broken basis.
 
 The five propagator types are not five independent fields in addition to the classical content; they are the five Lorentz/statistical structures that appear in the quadratic gauge-fixed action. The massive vector type is shared by $W^+$, $W^-$ and $Z$, so it has multiplicity three. The photon type is the massless vector type and has multiplicity one. The Goldstone type is the scalar propagator with mass $\xi M_{W,Z}^2$ and has multiplicity three. The ghost type is the Grassmann scalar propagator with the same $\xi$-dependent masses and has multiplicity four pairs. The physical scalar type is the Higgs propagator with mass $m_h$ and multiplicity one. Counting realisations rather than types gives $3+1+3+4+1=12$ field entries, of which the physical entries are the three massive vectors, the photon and the Higgs, with $3\times3+2+1=12$ polarisations.
 
@@ -94,10 +94,10 @@ The ghost count is one pair for each gauge-fixing functional. In the broken basi
 $$
 G^\pm=\partial\cdot W^\pm-\xi_W M_W G^\pm,\qquad
 G^Z=\partial\cdot Z-\xi_Z M_Z G^0,\qquad
-G^A=\partial\cdot A.
+G_{A}=\partial\cdot A.
 $$
 
-The charged pair has multiplicity two (the complex conjugate pair $c^+,c^-$ and their antighosts), the neutral one multiplicity one, and the photon one multiplicity one; total four ghost pairs. The photon ghost is massless because the unbroken $\mathrm{U}(1)_{\mathrm{em}}$ is abelian and its gauge-fixing functional is $G^A=\partial\cdot A$ with no mass term. The massive ghosts have masses $\xi_W M_W^2$ and $\xi_Z M_Z^2$, the same as the corresponding Goldstones.
+The charged pair has multiplicity two (the complex conjugate pair $c^+,c^-$ and their antighosts), the neutral one multiplicity one, and the photon one multiplicity one; total four ghost pairs. The photon ghost is massless because the unbroken $\mathrm{U}(1)_{\mathrm{em}}$ is abelian and its gauge-fixing functional is $G_{A}=\partial\cdot A$ with no mass term. The massive ghosts have masses $\xi_W M_W^2$ and $\xi_Z M_Z^2$, the same as the corresponding Goldstones.
 
 ## The Propagators and the Gauge Parameter
 
@@ -128,7 +128,7 @@ $$
 The Goldstone propagator is $i/(p^2-\xi M^2+i\varepsilon)$ for each of the three Goldstones; the ghost propagator is $i/(p^2-\xi M^2+i\varepsilon)$ with the Grassmann minus sign at loops; the photon propagator is the $M=0$ limit of the vector formula,
 
 $$
-D^{AA}_{\mu\nu}(p)=\frac{-i}{p^2+i\varepsilon}
+D_{AA,\mu\nu}(p)=\frac{-i}{p^2+i\varepsilon}
 \left(g_{\mu\nu}-(1-\xi_A)\frac{p_\mu p_\nu}{p^2}\right),
 $$
 
@@ -184,7 +184,7 @@ The apparatus contains no spin-half propagator, no Yukawa ghost, no colour ghost
 | $P,L$ | Transverse and longitudinal projectors |
 | $\zeta$ | $R_\xi$ gauge parameter |
 | $G^\pm,G^0$ | Goldstones |
-| $c^\pm,c^Z,c^A$ | Ghosts |
+| $c^\pm,c^Z,c_{A}$ | Ghosts |
 
 ## Further Reading
 

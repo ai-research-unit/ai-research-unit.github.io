@@ -22,7 +22,7 @@ with $\alpha_u=e^2/(\epsilon_0hc_0)=1/861.023$ and the tree-level density of [Th
 
 ## Tree-Level Content
 
-At tree level the model has four parameters $g,g_{\mathrm Y},v,m_h$ (or $e,\theta_W,v,m_h$), the four gauge connections $W^1,W^2,W^3,B$, the scalar doublet and the physical Higgs. The tree-level relations hold exactly:
+At tree level the model has four parameters $g,g_{\mathrm Y},v,m_h$ (or $e,\theta_W,v,m_h$), the four gauge connections $W_{1},W_{2},W_{3},B$, the scalar doublet and the physical Higgs. The tree-level relations hold exactly:
 
 $$
 M_W=\frac{gv}{2},\qquad
@@ -46,7 +46,7 @@ The loop expansion is organized in powers of $2\alpha_u$ (or $g^2/(16\pi^2)$). A
 
 ## What Survives
 
-The tree-level vertices of the bosonic model survive: the $WWW$ and $WWWW$-type gauge self-interactions, the gauge-scalar vertices from $|D_\mu H|^2$, the Higgs cubic and quartic, and the mixing of $W^3,B$ into $Z,A$. Tree-level diboson scattering and the tree-level Higgs potential are classical; they do not vanish in the limit.
+The tree-level vertices of the bosonic model survive: the $WWW$ and $WWWW$-type gauge self-interactions, the gauge-scalar vertices from $|D_\mu H|^2$, the Higgs cubic and quartic, and the mixing of $W_{3},B$ into $Z,A$. Tree-level diboson scattering and the tree-level Higgs potential are classical; they do not vanish in the limit.
 
 There is no tree-level fermion coupling, no Yukawa vertex, no CKM or PMNS vertex and no colour vertex. The absence of chiral fermions means there is no anomaly cancellation condition to maintain as a quantum consistency condition; the perturbative gauge anomaly is identically zero. The anomaly question is therefore empty in this category, though the quantum Slavnov–Taylor identity of the full theory still holds.
 
@@ -58,11 +58,11 @@ The tree-level Lagrangian is the complete bosonic electroweak density of [The Co
 
 $$
 \mathcal L_{\mathrm{BE}}
-=-\frac14(F^a_{\mu\nu})^2-\frac14B_{\mu\nu}^2
-+(D_\mu H)^\dagger D^\mu H+\mu^2H^\dagger H-\lambda(H^\dagger H)^2,
+=-\frac14(F_{a,\mu\nu})^2-\frac14B_{\mu\nu}^2
++(D_\mu H)^\dagger D_{\mu} H+\mu^2H^\dagger H-\lambda(H^\dagger H)^2,
 $$
 
-with $D_\mu H=(\partial_\mu+ig\tau_aW^a_\mu+ig_{\mathrm Y}YB_\mu)H$. The tree-level parameters are $g,g_{\mathrm Y},v,m_h$ (or $e,\theta_W,v,m_h$); the tree-level relations
+with $D_\mu H=(\partial_\mu+ig\tau_aW_{a,\mu}+ig_{\mathrm Y}YB_\mu)H$. The tree-level parameters are $g,g_{\mathrm Y},v,m_h$ (or $e,\theta_W,v,m_h$); the tree-level relations
 
 $$
 M_W=\frac{gv}{2},\qquad

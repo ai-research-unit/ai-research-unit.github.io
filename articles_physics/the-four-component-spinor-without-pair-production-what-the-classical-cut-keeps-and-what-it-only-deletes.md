@@ -122,7 +122,7 @@ The solutions are the plane waves of both signs and the bound states of the Coul
 $\varepsilon_{\mathrm{cls}}=0$ and neither is a pair.
 
 **The plane waves.** For a free field, $u_s(\mathbf p)e^{-ipx}$ and $v_s(\mathbf p)e^{+ipx}$ with
-$p^{0}=+\sqrt{\mathbf p^{2}+m^{2}}$. The $u$'s are the positive-energy solutions and the $v$'s the negative-energy
+$p_{0}=+\sqrt{\mathbf p^{2}+m^{2}}$. The $u$'s are the positive-energy solutions and the $v$'s the negative-energy
 ones; the two sets are exchanged by $C$. The completeness relation sums over both, and the sum is the statement
 that the four components are all needed.
 

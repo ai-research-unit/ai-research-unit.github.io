@@ -7,7 +7,7 @@
 
 ## The Load-Bearing Ideas
 
-1. **The four census numbers:** four gauge connections ($W^1,W^2,W^3,B$), one scalar doublet, twelve fermion species, and a dimension-four cut.
+1. **The four census numbers:** four gauge connections ($W_{1},W_{2},W_{3},B$), one scalar doublet, twelve fermion species, and a dimension-four cut.
 2. **The complete list:** two gauge kinetic terms, one fermion kinetic term, one scalar kinetic term, the mass and quartic potential terms, and three Yukawa matrices.
 3. **Colour is excluded as a gauge term:** quarks carry multiplicity three in every sum, but there is no colour generator, field strength, ghost, vertex or strong topological term.
 4. **Exclusions:** bare masses are forbidden by chirality; $hF\tilde F$ is dimension five; four-fermion terms are dimension six.
@@ -22,12 +22,12 @@ The following relations are the exact ones preserved from the full article; they
 
 | relation | content |
 |---|---|
-| gauge content | four connections $W^1,W^2,W^3,B$; twelve species; one doublet |
+| gauge content | four connections $W_{1},W_{2},W_{3},B$; twelve species; one doublet |
 | colour | multiplicity $3$ on quark sums only; no colour connection |
 | parameter count | $17=4+9+4$ in the broken basis |
 | The list's parameters reduce to $17$ after breaking and flavour rotations. | preserved relation |
 | A term belongs to the list if and only if it is local, Lorentz invariant, invariant under $\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$, has mass dimension at most four, and contains no colour generator. The first three conditions are the definition of a gauge-invariant action. The dimension cut is the truncation that defines the renormalisable particular case. | preserved relation |
-| The four gauge connections are counted as fields; the three $W^a$ are the components of one adjoint. The twelve species are six quark flavours and six lepton flavours across three generations. The scalar contributes four real components, of which three are eaten after breaking. | preserved relation |
+| The four gauge connections are counted as fields; the three $W_{a}$ are the components of one adjoint. The twelve species are six quark flavours and six lepton flavours across three generations. The scalar contributes four real components, of which three are eaten after breaking. | preserved relation |
 
 The qualifications are the same as in the full article: colour is not gauged, the dimension-four cut excludes higher-dimensional operators, the Standard Model parent is not edited, and the numerical values of the parameters are inputs rather than predictions.
 

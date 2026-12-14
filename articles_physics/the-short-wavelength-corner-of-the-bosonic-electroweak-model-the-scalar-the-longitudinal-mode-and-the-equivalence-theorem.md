@@ -16,7 +16,7 @@ $$
 \mathcal M\bigl(W_L^\pm,Z_L,h\bigr)
 =\mathcal M\bigl(\pi^\pm,\pi^0,h\bigr)\left[1+O\!\left(\frac{M_W}{E}\right)\right],
 \qquad
-\epsilon_L^\mu(p)=\frac{p^\mu}{M_W}+O\!\left(\frac{M_W}{E}\right).\;}
+\epsilon_{L,\mu}(p)=\frac{p_{\mu}}{M_W}+O\!\left(\frac{M_W}{E}\right).\;}
 $$
 
 The equivalence theorem replaces each longitudinal massive vector by its eaten Goldstone at leading order in $M_W/E$; the residual terms are power-suppressed.
@@ -26,7 +26,7 @@ The equivalence theorem replaces each longitudinal massive vector by its eaten G
 A massive vector's longitudinal polarisation has the high-energy form
 
 $$
-\epsilon_L^\mu(p)\simeq\frac{p^\mu}{M_W}
+\epsilon_{L,\mu}(p)\simeq\frac{p_{\mu}}{M_W}
 $$
 
 up to terms of order $M_W/E$. In the gauge-fixing formulation the Goldstone kinetic and derivative couplings generate the same high-energy amplitude as the longitudinal vector. The precise statement is the equivalence theorem:
@@ -43,8 +43,8 @@ The Goldstone Lagrangian is the scalar sector of the bosonic model:
 
 $$
 \mathcal L_{\mathrm{scalar}}
-=\frac12\partial_\mu h\,\partial^\mu h+\frac12\partial_\mu\pi^a\,\partial^\mu\pi^a
--\frac{\lambda}{4}\left(h^2+2vh+\pi^a\pi^a\right)^2 .
+=\frac12\partial_\mu h\,\partial_{\mu} h+\frac12\partial_\mu\pi_{a}\,\partial_{\mu}\pi_{a}
+-\frac{\lambda}{4}\left(h^2+2vh+\pi_{a}\pi_{a}\right)^2 .
 $$
 
 At high energy the derivative couplings of the Goldstones produce amplitudes that grow as $E^2/v^2$; the Higgs exchange and the gauge quartic terms cancel the leading growth; what remains is a weakly coupled theory below the perturbative unitarity scale of [The Strong-Coupling Corner](the-strong-coupling-corner-of-the-bosonic-electroweak-model-the-higgs-quartic-and-the-unitarity-bound.html).
@@ -80,7 +80,7 @@ There are no quark, lepton, neutrino, Yukawa, CKM or PMNS amplitudes at short wa
 The equivalence theorem can be derived from the gauge-fixed action in a general $R_\xi$ gauge. The longitudinal polarization of a massive vector of momentum $p$ and mass $M$ is
 
 $$
-\epsilon_L^\mu(p)=\frac{p^\mu}{M}+\frac{M}{|\mathbf p|}\left(0,\hat{\mathbf p}\right)
+\epsilon_{L,\mu}(p)=\frac{p_{\mu}}{M}+\frac{M}{|\mathbf p|}\left(0,\hat{\mathbf p}\right)
 $$
 
 in the frame where the vector moves with momentum $\mathbf p$, up to corrections of order $M/E$. Contracting a longitudinal polarization with a gauge-invariant amplitude gives a factor $p_\mu/M$ at leading order. In the gauge-fixed theory the Goldstone field appears in the gauge-fixing and ghost sector and couples to the conserved currents with the same momentum factor; the Slavnov–Taylor identity relates the two amplitudes. The result is
@@ -105,14 +105,14 @@ and the scalar potential is
 
 $$
 V(H)=\lambda\left(H^\dagger H-\frac{v^2}{2}\right)^2
-=\frac{\lambda}{4}\left(h^2+2vh+\pi^a\pi^a\right)^2 .
+=\frac{\lambda}{4}\left(h^2+2vh+\pi_{a}\pi_{a}\right)^2 .
 $$
 
-The kinetic term $(D_\mu H)^\dagger D^\mu H$ supplies the canonical kinetic terms of $h$ and $\pi^a$ together with the gauge–Goldstone derivative couplings and the vector mass terms. In the unitary gauge $\pi^a=0$ the Goldstones disappear and the longitudinal vectors are physical; in a covariant gauge they remain as unphysical scalar lines that cancel the $\xi$-dependence.
+The kinetic term $(D_\mu H)^\dagger D_{\mu} H$ supplies the canonical kinetic terms of $h$ and $\pi_{a}$ together with the gauge–Goldstone derivative couplings and the vector mass terms. In the unitary gauge $\pi_{a}=0$ the Goldstones disappear and the longitudinal vectors are physical; in a covariant gauge they remain as unphysical scalar lines that cancel the $\xi$-dependence.
 
 ## High-Energy Scalar Scattering
 
-At high energy the Goldstone self-interactions from the quartic potential give contact amplitudes proportional to $\lambda E^2/v^2$? More precisely, the Goldstone derivative couplings to the gauge bosons and the scalar potential produce amplitudes that grow as $E^2/v^2$ in the longitudinal sector. The tree-level amplitude for $\pi^a\pi^b\to\pi^c\pi^d$ receives contributions from the contact quartic, from $h$ exchange and from gauge-boson exchange in the covariant derivative. The leading $E^2/v^2$ pieces cancel when the full set of diagrams is summed, leaving an amplitude of order $\lambda$ or $g^2$ at high energy, provided the Higgs mass and the gauge couplings satisfy the unitarity bound of [The Strong-Coupling Corner](the-strong-coupling-corner-of-the-bosonic-electroweak-model-the-higgs-quartic-and-the-unitarity-bound.html). If the Higgs is absent or too heavy, the cancellation fails above the scale set by the Higgs mass and the theory becomes strongly coupled; the bosonic electroweak model with a light enough Higgs is perturbatively unitary up to high energies.
+At high energy the Goldstone self-interactions from the quartic potential give contact amplitudes proportional to $\lambda E^2/v^2$? More precisely, the Goldstone derivative couplings to the gauge bosons and the scalar potential produce amplitudes that grow as $E^2/v^2$ in the longitudinal sector. The tree-level amplitude for $\pi_{a}\pi_{b}\to\pi_{c}\pi^d$ receives contributions from the contact quartic, from $h$ exchange and from gauge-boson exchange in the covariant derivative. The leading $E^2/v^2$ pieces cancel when the full set of diagrams is summed, leaving an amplitude of order $\lambda$ or $g^2$ at high energy, provided the Higgs mass and the gauge couplings satisfy the unitarity bound of [The Strong-Coupling Corner](the-strong-coupling-corner-of-the-bosonic-electroweak-model-the-higgs-quartic-and-the-unitarity-bound.html). If the Higgs is absent or too heavy, the cancellation fails above the scale set by the Higgs mass and the theory becomes strongly coupled; the bosonic electroweak model with a light enough Higgs is perturbatively unitary up to high energies.
 
 The Higgs exchange amplitude at high energy is
 
@@ -132,15 +132,15 @@ The short-wavelength corner contains no quark, lepton, neutrino, Yukawa, CKM or 
 
 ## Gauge-Fixing and the Equivalence Theorem
 
-The equivalence theorem is most transparent in a gauge-fixed formulation. In $R_\xi$ gauge the gauge-fixing term for the massive vectors and the ghost terms are chosen so that the Goldstone fields have propagators $i/(p^2-\xi M_W^2)$ and the ghosts have masses $\sqrt{\xi}M_W$. The Slavnov–Taylor identities ensure that the $\xi$ dependence cancels in physical amplitudes. When an external longitudinal polarization is replaced by $p^\mu/M_W$, the resulting amplitude is related by the Ward–Takahashi–Slavnov–Taylor identity to the amplitude with an external Goldstone field; the difference is suppressed by powers of $M_W/E$ because the longitudinal polarization differs from $p^\mu/M_W$ by terms of order $M_W/E$. The same argument applies to internal longitudinal vector lines: at high energy the longitudinal propagator's $p_\mu p_\nu/M_W^2$ term sums into the Goldstone exchange plus gauge-dependent pieces that cancel against ghosts. In unitary gauge the Goldstones are absent and the longitudinal vectors are physical, so the theorem is less transparent; in a renormalisable $R_\xi$ gauge the high-energy behaviour is manifestly scalar-like. The Goldstone potential and derivative couplings are those of the scalar doublet, and the Higgs exchange cancels the leading $E^2/v^2$ growth of the Goldstone amplitudes when the Higgs mass is below the unitarity bound. The transverse gauge modes remain weakly coupled and the photon remains massless; the equivalence theorem organizes the high-energy limit into a scalar sector plus a transverse gauge sector with twelve states in either phase. No spin-half or colour contribution enters this cancellation, so the high-energy behaviour of the bosonic electroweak model is determined entirely by the gauge and scalar sectors.
+The equivalence theorem is most transparent in a gauge-fixed formulation. In $R_\xi$ gauge the gauge-fixing term for the massive vectors and the ghost terms are chosen so that the Goldstone fields have propagators $i/(p^2-\xi M_W^2)$ and the ghosts have masses $\sqrt{\xi}M_W$. The Slavnov–Taylor identities ensure that the $\xi$ dependence cancels in physical amplitudes. When an external longitudinal polarization is replaced by $p_{\mu}/M_W$, the resulting amplitude is related by the Ward–Takahashi–Slavnov–Taylor identity to the amplitude with an external Goldstone field; the difference is suppressed by powers of $M_W/E$ because the longitudinal polarization differs from $p_{\mu}/M_W$ by terms of order $M_W/E$. The same argument applies to internal longitudinal vector lines: at high energy the longitudinal propagator's $p_\mu p_\nu/M_W^2$ term sums into the Goldstone exchange plus gauge-dependent pieces that cancel against ghosts. In unitary gauge the Goldstones are absent and the longitudinal vectors are physical, so the theorem is less transparent; in a renormalisable $R_\xi$ gauge the high-energy behaviour is manifestly scalar-like. The Goldstone potential and derivative couplings are those of the scalar doublet, and the Higgs exchange cancels the leading $E^2/v^2$ growth of the Goldstone amplitudes when the Higgs mass is below the unitarity bound. The transverse gauge modes remain weakly coupled and the photon remains massless; the equivalence theorem organizes the high-energy limit into a scalar sector plus a transverse gauge sector with twelve states in either phase. No spin-half or colour contribution enters this cancellation, so the high-energy behaviour of the bosonic electroweak model is determined entirely by the gauge and scalar sectors.
 
 ## Checks on the Short-Wavelength Corner
 
-First, the high-energy limit is $E\gg M_W$ and the longitudinal polarization obeys $\epsilon_L^\mu\simeq p^\mu/M_W$. Second, the equivalence theorem equates longitudinal vector amplitudes to Goldstone amplitudes up to $O(M_W/E)$. Third, the scalar sector has one Higgs and three Goldstones, and the $E^2/v^2$ growth of Goldstone amplitudes is cancelled by Higgs and gauge exchange. Fourth, the transverse modes are weakly coupled, the photon is massless, and the $AWW$ and $AAWW$ vertices are present. Fifth, there are twelve bosonic states in both phases and there is no spin-half, colour or fermion-loop unitarity contribution. These checks show that the short-wavelength corner is the scalar–Goldstone high-energy limit of the bosonic electroweak model and that the equivalence theorem and Higgs exchange are its organising principles.
+First, the high-energy limit is $E\gg M_W$ and the longitudinal polarization obeys $\epsilon_{L,\mu}\simeq p_{\mu}/M_W$. Second, the equivalence theorem equates longitudinal vector amplitudes to Goldstone amplitudes up to $O(M_W/E)$. Third, the scalar sector has one Higgs and three Goldstones, and the $E^2/v^2$ growth of Goldstone amplitudes is cancelled by Higgs and gauge exchange. Fourth, the transverse modes are weakly coupled, the photon is massless, and the $AWW$ and $AAWW$ vertices are present. Fifth, there are twelve bosonic states in both phases and there is no spin-half, colour or fermion-loop unitarity contribution. These checks show that the short-wavelength corner is the scalar–Goldstone high-energy limit of the bosonic electroweak model and that the equivalence theorem and Higgs exchange are its organising principles.
 
 ## Checks
 
-1. High-energy limit $E\gg M_W$; longitudinal polarisation $\epsilon_L^\mu\simeq p^\mu/M_W$.
+1. High-energy limit $E\gg M_W$; longitudinal polarisation $\epsilon_{L,\mu}\simeq p_{\mu}/M_W$.
 2. Equivalence theorem: longitudinal $W$ amplitudes equal Goldstone amplitudes up to $O(M_W/E)$.
 3. Scalar sector has one Higgs and three Goldstones; Goldstone amplitude growth $E^2/v^2$ cancelled by Higgs and gauge exchange.
 4. Transverse modes weakly coupled; photon massless; $AWW$ and $AAWW$ vertices.
@@ -157,8 +157,8 @@ The transverse gauge modes remain weakly coupled, and the Higgs exchange cancels
 | Symbol | Meaning |
 |---|---|
 | $W_L,Z_L$ | Longitudinal massive vectors |
-| $\pi^a$ | Eaten Goldstones |
-| $\epsilon_L^\mu$ | Longitudinal polarisation vector |
+| $\pi_{a}$ | Eaten Goldstones |
+| $\epsilon_{L,\mu}$ | Longitudinal polarisation vector |
 | $E$ | External energy |
 | $\lambda$ | Higgs quartic |
 

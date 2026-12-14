@@ -3,13 +3,13 @@
 ----> <a href="../articles_physics/the-classical-limit-that-is-not-free-gluon-self-coupling-at-tree-order.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** Corner 1 sends $\varepsilon_{\mathrm{cls}}$ to zero and deletes the loop corrections to the curvature square's coefficients, but it cannot delete the vertices inside $\tfrac14G^a_{\mu\nu}G^a_{\mu\nu}$. Expanding the square gives a kinetic term, a three-gluon vertex of order $g_s$ and a four-gluon vertex of order $g_s^2$, none of them carrying $\frac{1}{2\pi}$. So the classical limit of this density is self-coupled Yang–Mills, not Maxwell, and the gluon's charge under its own group is $C_A/C_F=9/4$ times the quark's.
+**Claim.** Corner 1 sends $\varepsilon_{\mathrm{cls}}$ to zero and deletes the loop corrections to the curvature square's coefficients, but it cannot delete the vertices inside $\tfrac14G_{a,\mu\nu}G_{a,\mu\nu}$. Expanding the square gives a kinetic term, a three-gluon vertex of order $g_s$ and a four-gluon vertex of order $g_s^2$, none of them carrying $\frac{1}{2\pi}$. So the classical limit of this density is self-coupled Yang–Mills, not Maxwell, and the gluon's charge under its own group is $C_A/C_F=9/4$ times the quark's.
 
 $$
 \boxed{\;\mathcal L_{\text{tree}}
-=-\tfrac14(\partial_\mu A^a_\nu-\partial_\nu A^a_\mu)^2
--g_sf^{abc}(\partial_\mu A^a_\nu)A^{b\mu}A^{c\nu}
--\tfrac14g_s^2f^{abc}f^{ade}A^b_\mu A^c_\nu A^{d\mu}A^{e\nu},
+=-\tfrac14(\partial_\mu A_{a,\nu}-\partial_\nu A_{a,\mu})^2
+-g_sf_{abc}(\partial_\mu A_{a,\nu})A_{b,\mu}A_{c,\nu}
+-\tfrac14g_s^2f_{abc}f^{ade}A_{b,\mu} A_{c,\nu} A_{d,\mu}A_{e,\nu},
 \qquad \frac{C_A}{C_F}=\frac94\;}
 $$
 
@@ -19,17 +19,17 @@ $$
 |---|---|
 | corner | 1, the classical limit |
 | coordinate | $\varepsilon_{\mathrm{cls}}\to0$ |
-| term exploited | the $g_sf^{abc}$ and $g_s^2f^{abc}f^{ade}$ pieces of $\tfrac14G^a_{\mu\nu}G^a_{\mu\nu}$ |
+| term exploited | the $g_sf_{abc}$ and $g_s^2f_{abc}f^{ade}$ pieces of $\tfrac14G_{a,\mu\nu}G_{a,\mu\nu}$ |
 | number printed | $C_A/C_F=9/4=2.25$, and $\alpha_s=g_s^2/4\pi=0.1179$ |
 | refused | Maxwell, superposition, a free Fock space, the chargeless field |
 
 ## The Load-Bearing Ideas
 
 ### 1. The expansion of the square
-$G^a_{\mu\nu}=\partial_\mu A^a_\nu-\partial_\nu A^a_\mu+g_sf^{abc}A^b_\mu A^c_\nu$. Squaring it gives derivative squared, cross term and bilinear squared: $1+2+1=4$ structures, of which $2$ are interactions.
+$G_{a,\mu\nu}=\partial_\mu A_{a,\nu}-\partial_\nu A_{a,\mu}+g_sf_{abc}A_{b,\mu} A_{c,\nu}$. Squaring it gives derivative squared, cross term and bilinear squared: $1+2+1=4$ structures, of which $2$ are interactions.
 
 ### 2. Why the abelian case has none of them
-In $\mathrm{U}(1)$ the structure constants vanish, so both interaction terms carry $f^{abc}=0$. The whole difference between the two classical limits is one tensor, and the tensor is nonzero for the imported colour group.
+In $\mathrm{U}(1)$ the structure constants vanish, so both interaction terms carry $f_{abc}=0$. The whole difference between the two classical limits is one tensor, and the tensor is nonzero for the imported colour group.
 
 ### 3. The price appears as a coupling, not as a loop
 The three-gluon vertex is $\mathcal O(g_s)$ and the four-gluon vertex $\mathcal O(g_s^2)$, so two three-gluon vertices against one four-gluon vertex differ by one power of $g_s$. A tree amplitude already carries the corner's weight $3.75\times10^{-2}$ in this way.
@@ -38,11 +38,11 @@ The three-gluon vertex is $\mathcal O(g_s)$ and the four-gluon vertex $\mathcal 
 Contracting with external gluons gives $C_A=3$; contracting the quark vertex gives $C_F=\tfrac43$. The ratio is $3/(4/3)=9/4=2.25$: the gluon's charge under its own group is two and a quarter times the quark's, and the number is rational because it is a bookkeeping of the algebra.
 
 ### 5. The field sources itself
-Moving the structure-constant term of $D_\mu G^{\mu\nu}_a=g_s\bar q\mathbf{g}^\nu T_aq$ to the right gives
-$j^\nu_a=\bar q\mathbf{g}^\nu T_aq-f_{abc}G^{b\nu\mu}A^c_\mu$. The second term is the gluon's own contribution, so "the source is the matter current" is false at tree order here and true in the abelian case.
+Moving the structure-constant term of $D_\mu G_{\mu\nu,a}=g_s\bar q\mathbf{g}_{\nu} T_aq$ to the right gives
+$j_{\nu,a}=\bar q\mathbf{g}_{\nu} T_aq-f_{abc}G_{b,\nu\mu}A_{c,\mu}$. The second term is the gluon's own contribution, so "the source is the matter current" is false at tree order here and true in the abelian case.
 
 ### 6. Superposition fails at first order
-The sum of two solutions misses the equation by $g_sf^{abc}A^bA^c$, which is first order in $g_s$. At the $Z$ pole $g_s=\sqrt{4\pi\times0.1179}=1.218$, so the defect is not small at unit field strength. There is no exact Coulomb solution for a coloured source either, and plane waves solve only the free equation.
+The sum of two solutions misses the equation by $g_sf_{abc}A_{b}A_{c}$, which is first order in $g_s$. At the $Z$ pole $g_s=\sqrt{4\pi\times0.1179}=1.218$, so the defect is not small at unit field strength. There is no exact Coulomb solution for a coloured source either, and plane waves solve only the free equation.
 
 ### 7. The solutions that do exist
 The self-dual configurations, the Wu–Yang monopole, the null-field plane waves and the Euclidean instanton. Each exists because a cancellation makes the nonlinear terms vanish or become total derivatives. The smallness of the closed-form inventory is a consequence of the self-coupling the corner kept.
@@ -51,7 +51,7 @@ The self-dual configurations, the Wu–Yang monopole, the null-field plane waves
 Pure Yang–Mills at $N_f=0$ is the corner's clean statement: the curvature square alone, one parameter, self-coupled. De-gauging at $g_s\to0$ is its opposite, deleting both vertices and leaving $2\times8=16$ free polarisations.
 
 ### 9. Two tree vertices, no loop
-The density's expansion carries a three-gluon vertex of weight $g_sf^{abc}$ and a four-gluon vertex of weight
+The density's expansion carries a three-gluon vertex of weight $g_sf_{abc}$ and a four-gluon vertex of weight
 $g_s^2f^{abe}f^{cde}$. Both are tree, neither is deleted by $\varepsilon_{\mathrm{cls}}\to0$, and the contact vertex's colour weight is
 $C_A=3$, so the four-gluon interaction is not suppressed against exchange.
 

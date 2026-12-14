@@ -28,13 +28,13 @@ surviving Wong terms and the one changed contribution, and defers the derivation
 
 ## The Wong System
 
-A trajectory carries a position $x^{\mu}(\tau)$, a velocity $u^{\mu}$, and a matrix-valued charge $Q$ in the
+A trajectory carries a position $x_{\mu}(\tau)$, a velocity $u_{\mu}$, and a matrix-valued charge $Q$ in the
 fundamental. The parent's system is
 
 $$
-\frac{dQ}{d\tau}=-ig_{4}\bigl[A_{\mu}u^{\mu},Q\bigr],
+\frac{dQ}{d\tau}=-ig_{4}\bigl[A_{\mu}u_{\mu},Q\bigr],
 \qquad
-\frac{d}{d\tau}\bigl(mu_{\mu}\bigr)=g_{4}\operatorname{tr}\bigl(QF_{\mu\nu}\bigr)u^{\nu}
+\frac{d}{d\tau}\bigl(mu_{\mu}\bigr)=g_{4}\operatorname{tr}\bigl(QF_{\mu\nu}\bigr)u_{\nu}
 +\partial_{\mu}\bigl(\text{scalar contribution}\bigr),
 $$
 
@@ -93,12 +93,12 @@ preferred direction: exactly the statement the potential made, in the language o
 
 ## The Wong Equations, Written Out
 
-**The system.** A coloured trajectory $x^{\mu}(\tau)$ with charge $Q=Q_{a}t_{a}$ obeys
+**The system.** A coloured trajectory $x_{\mu}(\tau)$ with charge $Q=Q_{a}t_{a}$ obeys
 
 $$
-\frac{dx^{\mu}}{d\tau}=u^{\mu},\qquad
-m\frac{du^{\mu}}{d\tau}=g_{4}Q_{a}F^{\mu\nu}_{a}u_{\nu}+f^{\mu}_{\text{scalar}},\qquad
-\frac{dQ}{d\tau}=-ig_{4}[A_{\mu}u^{\mu},Q],
+\frac{dx_{\mu}}{d\tau}=u_{\mu},\qquad
+m\frac{du_{\mu}}{d\tau}=g_{4}Q_{a}F_{\mu\nu,a}u_{\nu}+f_{\text{scalar},\mu},\qquad
+\frac{dQ}{d\tau}=-ig_{4}[A_{\mu}u_{\mu},Q],
 $$
 
 the third equation being the Wong equation proper: the charge precesses in the connection along the worldline.
@@ -106,7 +106,7 @@ The first two terms are the parent's and neither contains $\mu_{\Xi}$; the scala
 only place the deletion shows.
 
 **The scalar force.** For a scalar potential $V(\Xi)$ the force on a trajectory coupled through $\Xi$ is
-$f^{\mu}_{\text{scalar}}=-\partial^{\mu}V$ evaluated on the worldline, and for a static background
+$f_{\text{scalar},\mu}=-\partial_{\mu}V$ evaluated on the worldline, and for a static background
 $f^{0}=0$, $\mathbf f=-\nabla V$. In the parent $\nabla V$ contains $2\mu_{\Xi}\Xi$ plus the quartic gradient; in
 the case only the quartic gradient remains. So the case's trajectories are the parent's with the linear
 restoring force removed — the same statement as the fluid article's, in the language of a single particle.
@@ -165,7 +165,7 @@ a preferred direction nor a preferred amplitude, which is the potential's statem
 | symbol | meaning |
 | --- | --- |
 | $Q$ | the matrix-valued charge in the fundamental |
-| $\tau$, $u^{\mu}$ | proper time and four-velocity of the trajectory |
+| $\tau$, $u_{\mu}$ | proper time and four-velocity of the trajectory |
 | $m_{i}$ | the fermion mass eigenvalues $y\xi\lvert u_{i}\rvert+4y't$ |
 
 ## Further Reading

@@ -12,14 +12,14 @@ The conserved charges commute with the Hamiltonian and decompose the physical Hi
 $$
 \mathcal H_{\mathrm{phys}}=\bigoplus_{Q_{\mathrm{em}},N_q,N_\ell}\mathcal H_{Q,N_q,N_\ell},
 \qquad
-J_{\mathrm{em}}^\mu\ \text{conserved},\ \ N_q,\ N_\ell\ \text{conserved}.
+J_{\mathrm{em},\mu}\ \text{conserved},\ \ N_q,\ N_\ell\ \text{conserved}.
 $$
 Coherences between different charge sectors are unobservable. Every colour-singlet hadron has integer electric charge even though quarks carry $+\tfrac23$ or $-\tfrac13$.
 
 ### 2. Colour confinement
 The physical Hilbert space is the colour-singlet subspace:
 $$
-Q^a_{\mathrm{colour}}|\psi\rangle=0\quad\text{for all physical states}.
+Q_{\mathrm{colour},a}|\psi\rangle=0\quad\text{for all physical states}.
 $$
 Colour is a gauge restriction, stronger than ordinary superselection. The Wilson loop obeys the area law $\langle W(C)\rangle\propto e^{-\sigma\mathrm{Area}}$; a colour flux tube forms and breaks into hadrons at large separation. No coloured asymptotic state exists.
 

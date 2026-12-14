@@ -289,7 +289,7 @@ $$
 which is Euler's equation with an extra term: the quantum potential. The imaginary part gives
 
 $$
-\partial_{\mu}\left(\rho\,u^{\mu}\right)=0,
+\partial_{\mu}\left(\rho\,u_{\mu}\right)=0,
 $$
 
 which is continuity, exact.

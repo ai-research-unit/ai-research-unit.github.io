@@ -41,9 +41,9 @@ which implies the Ward identities for the electromagnetic current and the Slavno
 The perturbative gauge anomaly is the failure of the regularised measure to be invariant under $\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$. It is local and dimension four:
 
 $$
-\mathcal A\propto\epsilon^{\mu\nu\rho\sigma}
+\mathcal A\propto\epsilon_{\mu\nu\rho\sigma}
 \left[A_2\operatorname{tr}(W_{\mu\nu}W_{\rho\sigma})+B\,B_{\mu\nu}B_{\rho\sigma}
-+C\operatorname{tr}(\tau^aW_{\mu\nu})B_{\rho\sigma}\right],
++C\operatorname{tr}(\tau_{a}W_{\mu\nu})B_{\rho\sigma}\right],
 $$
 
 with coefficients given by the triangle sums over left-handed chiral fields. In the bosonic electroweak model there are no chiral spin-half fields, so all three triangle sums are identically zero. The anomaly vanishes trivially; no hypercharge cancellation condition is required.
@@ -83,7 +83,7 @@ Conversely, the gauge identity, locality and the stated field content force the 
 
 The bosonic electroweak model is defined by the following axioms:
 
-1. **Gauge group.** The local gauge group is $\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$, with three $\mathrm{SU}(2)_L$ connections $W^a_\mu$ and one hypercharge connection $B_\mu$.
+1. **Gauge group.** The local gauge group is $\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$, with three $\mathrm{SU}(2)_L$ connections $W_{a,\mu}$ and one hypercharge connection $B_\mu$.
 2. **Scalar representation.** There is one complex scalar doublet $H$ in the fundamental of $\mathrm{SU}(2)_L$ with hypercharge $Y_{\mathrm{hch}}=\tfrac12$. There are no other scalar fields.
 3. **Locality and dimension.** The Lagrangian is local and contains operators of mass dimension at most four. It is Lorentz invariant and Hermitian.
 4. **Parameters.** There are four independent parameters: $g$, $g_{\mathrm Y}$, $\mu^2$ and $\lambda$, or equivalently $g$, $g_{\mathrm Y}$, $v$ and $m_h$ after the tadpole condition.
@@ -119,7 +119,7 @@ Conversely, the gauge identity, locality, the field content and the dimension-fo
 
 ## The Topological Sector and the Anomaly Distinction
 
-The bosonic gauge theory has a nontrivial vacuum structure because $\pi_3(\mathrm{SU}(2))=Z$: the space of gauge-field configurations has winding-number sectors, and there is a static sphaleron saddle between adjacent vacua. The theta term $\theta F^a_{\mu\nu}\widetilde F^{a\mu\nu}$ is a total derivative and is not included in the density; its coefficient is deleted with the vacuum-angle block. The sphaleron is a classical saddle of the bosonic energy functional and contributes to the finite-temperature transition rate; it changes the Chern–Simons number by one.
+The bosonic gauge theory has a nontrivial vacuum structure because $\pi_3(\mathrm{SU}(2))=Z$: the space of gauge-field configurations has winding-number sectors, and there is a static sphaleron saddle between adjacent vacua. The theta term $\theta F_{a,\mu\nu}\widetilde F_{a,\mu\nu}$ is a total derivative and is not included in the density; its coefficient is deleted with the vacuum-angle block. The sphaleron is a classical saddle of the bosonic energy functional and contributes to the finite-temperature transition rate; it changes the Chern–Simons number by one.
 
 It is important to distinguish this topological statement from the anomaly statement. In the parent Standard Model with chiral fermions, the anomaly equation relates the change of Chern–Simons number to a change of fermion number, and the sphaleron is said to violate baryon and lepton number. In the bosonic model there is no fermion-number current and no chiral spin-half field, so there is no anomaly equation of that form and no fermion-number observable to change. The sphaleron remains a bosonic saddle and a topological transition, but it does not violate any number conservation law because no such number is carried by the fields. The gauge anomaly vanishes identically, and the topological sector is purely bosonic.
 

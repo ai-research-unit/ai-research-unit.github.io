@@ -3,7 +3,7 @@
 ----> <a href="../articles_physics/colour-transparency-why-the-singlet-exponentiates-and-the-octet-does-not.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** In corner 4 the cross section's colour structure decides the shape of the attenuation. The singlet projector makes the two Wilson lines' trace factorize, so the amplitude exponentiates with $C_F=\tfrac43$ in the exponent; the octet projector inserts $T^a$'s that do not commute, so it does not exponentiate and its weight is $C_A=3$. The exponent ratio is $2.25$, and at unit singlet exponent the survivals are $0.368$ and $0.105$.
+**Claim.** In corner 4 the cross section's colour structure decides the shape of the attenuation. The singlet projector makes the two Wilson lines' trace factorize, so the amplitude exponentiates with $C_F=\tfrac43$ in the exponent; the octet projector inserts $T_{a}$'s that do not commute, so it does not exponentiate and its weight is $C_A=3$. The exponent ratio is $2.25$, and at unit singlet exponent the survivals are $0.368$ and $0.105$.
 
 $$
 \boxed{\;\sigma_{\text{singlet}}\propto C_F\sigma_0L,\qquad \sigma_{\text{octet}}\propto C_A\sigma_0L,\qquad
@@ -29,7 +29,7 @@ A $q\bar q$ dipole's amplitude is a trace of two Wilson lines with the colour pr
 The singlet projector is $\delta_{ij}\delta_{kl}/N_c$, and each scattering centre multiplies the amplitude by a phase. Many centres give an exponential of a scalar.
 
 ### 3. Why the octet does not
-$T^aU_1T^a$ does not factorize into scalar phases; the matrices at different centres do not commute, so the product is a matrix and its modulus is not an exponential.
+$T_{a}U_1T_{a}$ does not factorize into scalar phases; the matrices at different centres do not commute, so the product is a matrix and its modulus is not an exponential.
 
 ### 4. The shape of the cross section
 Singlet: $e^{-\sigma_0LC_F}$, exponential in length with the colour factor in the exponent. Octet: not of that form beyond first order, decaying faster.
@@ -49,7 +49,7 @@ Octet transparency, the equality of the channels, and the reading of the octet's
 ## Five-Sentence Summary
 
 1. The singlet's colour sum factorizes and its cross section exponentiates with $C_F=\tfrac43$.
-2. The octet's does not, because the $T^a$'s between the lines do not commute.
+2. The octet's does not, because the $T_{a}$'s between the lines do not commute.
 3. The exponent ratio is $C_A/C_F=2.25$.
 4. At unit singlet exponent the survivals are $0.368$ and $0.105$.
 5. The corner refuses octet transparency, channel equality, and the word absorption.

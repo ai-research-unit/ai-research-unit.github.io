@@ -37,8 +37,8 @@ generators $J_k$.
 
 The trajectory is where the acceleration would live, and the guidance equation gives none.
 
-**The equation.** The Lorentz force is $\mathrm dp^{\mu}/\mathrm d\tau=eF^{\mu\nu}u_\nu$. With $F=0$ the right-hand
-side is zero, so $p^{\mu}$ is constant and the four-acceleration $a^{\mu}=\mathrm du^{\mu}/\mathrm d\tau$ vanishes
+**The equation.** The Lorentz force is $\mathrm dp_{\mu}/\mathrm d\tau=eF_{\mu\nu}u_\nu$. With $F=0$ the right-hand
+side is zero, so $p_{\mu}$ is constant and the four-acceleration $a_{\mu}=\mathrm du_{\mu}/\mathrm d\tau$ vanishes
 identically.
 
 **What a non-zero acceleration does.** A carrier with $a\neq0$ is, at each instant, in a different inertial frame.
@@ -113,7 +113,7 @@ a straight line.
 so it is zero by the equation of motion and not by a cancellation.
 
 **The spin's equation.** The BMT equation's $g/2-1$ structure multiplies the acceleration through the term
-$u^{\mu}S^{\nu\lambda}F_{\nu\lambda}$, and both factors vanish. The Thomas structure is the one that survives when
+$u_{\mu}S_{\nu\lambda}F_{\nu\lambda}$, and both factors vanish. The Thomas structure is the one that survives when
 the magnetic term is subtracted, and here there is nothing to subtract from.
 
 **What the density would need.** A force term — any term that makes the trajectory curve. The ray deleted all

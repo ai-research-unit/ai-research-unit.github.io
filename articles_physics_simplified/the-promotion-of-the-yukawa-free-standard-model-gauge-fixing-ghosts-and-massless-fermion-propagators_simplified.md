@@ -22,14 +22,14 @@ The five-parameter renormalisation is closed by the gauge and scalar counterterm
 
 $$
 \boxed{\;
-\mathcal L_{\mathrm{gf}}=-\frac{1}{2\xi}\sum_A(\partial^\mu G^A_\mu)^2-\frac{1}{2\xi_W}\sum_a(\partial^\mu W^a_\mu)^2-\frac{1}{2\xi_B}(\partial^\mu B_\mu)^2
-+\bar c\,(-\partial^\mu D_\mu)c;\qquad
+\mathcal L_{\mathrm{gf}}=-\frac{1}{2\xi}\sum_A(\partial_{\mu} G_{A,\mu})^2-\frac{1}{2\xi_W}\sum_a(\partial_{\mu} W_{a,\mu})^2-\frac{1}{2\xi_B}(\partial_{\mu} B_\mu)^2
++\bar c\,(-\partial_{\mu} D_\mu)c;\qquad
 S_f=\frac{i}{i\sum_\mu p_\mu L_{e_\mu}R_{\vec e_{\mathrm{spt}(\mu)}}};\;}
 $$
 
 ## Additional Review Points
 
-- The gauge-fixing Lagrangian is $\mathcal L_{\mathrm{gf}}=-\frac{1}{2\xi}\sum_A(\partial^\mu G^A_\mu)^2-\frac{1}{2\xi_W}\sum_a(\partial^\mu W^a_\mu)^2-\frac{1}{2\xi_B}(\partial^\mu B_\mu)^2+\bar c\,(-\partial^\mu D_\mu)c$.
+- The gauge-fixing Lagrangian is $\mathcal L_{\mathrm{gf}}=-\frac{1}{2\xi}\sum_A(\partial_{\mu} G_{A,\mu})^2-\frac{1}{2\xi_W}\sum_a(\partial_{\mu} W_{a,\mu})^2-\frac{1}{2\xi_B}(\partial_{\mu} B_\mu)^2+\bar c\,(-\partial_{\mu} D_\mu)c$.
 - In $R_\xi$ gauge the massive vector propagator contains $(g_{\mu\nu}-(1-\xi)k_\mu k_\nu/(k^2-\xi M^2))/(k^2-M^2+i\epsilon)$; the Goldstone and ghost masses are gauge dependent and cancel in physical amplitudes.
 - The fermion propagator is $\frac{i k\!\!\!/}{k^2+i\epsilon}$ for each of the $45$ massless Weyl components, with the colour and weak indices carried inertly.
 - The counterterm Lagrangian has the same operator basis as the classical density with five parameters; no Yukawa counterterm can appear because the Yukawa matrices vanish identically.
@@ -37,7 +37,7 @@ $$
 
 ## Key Checks and Limits
 
-**Derivation snapshot.** Add the gauge-fixing terms $-\frac{1}{2\xi}\sum_A(\partial^\mu G^A_\mu)^2-\frac{1}{2\xi_W}\sum_a(\partial^\mu W^a_\mu)^2-\frac{1}{2\xi_B}(\partial^\mu B_\mu)^2$ to invert the quadratic gauge kernels. Introduce the Faddeev–Popov ghosts $c^A,c^a,c^B$ with the ghost Lagrangian $\bar c(-\partial^\mu D_\mu)c$; ghosts are not physical fields and cancel unphysical polarisations. In the broken phase choose $R_\xi$ gauge so that the $W^\pm$ and $Z$ propagators are $(-i)(g_{\mu\nu}-(1-\xi)k_\mu k_\nu/(k^2-\xi M^2))/(k^2-M^2+i\epsilon)$ and the Goldstones have masses $\xi M_W$ and $\xi M_Z$. The massless fermion propagator is $i k\!\!\!/(k^2+i\epsilon)$ with colour and weak indices; there is no mass term and no chirality-flipping propagator. Identify the counterterms: wavefunction renormalisation of the gauge bosons, ghosts, scalar and fermions, and parameter counterterms for the three gauge couplings, $v$ and $m_h$; no Yukawa counterterms are needed. Check the Slavnov–Taylor identities that follow from BRST symmetry and ensure gauge independence of physical amplitudes order by order.
+**Derivation snapshot.** Add the gauge-fixing terms $-\frac{1}{2\xi}\sum_A(\partial_{\mu} G_{A,\mu})^2-\frac{1}{2\xi_W}\sum_a(\partial_{\mu} W_{a,\mu})^2-\frac{1}{2\xi_B}(\partial_{\mu} B_\mu)^2$ to invert the quadratic gauge kernels. Introduce the Faddeev–Popov ghosts $c_{A},c_{a},c_{B}$ with the ghost Lagrangian $\bar c(-\partial_{\mu} D_\mu)c$; ghosts are not physical fields and cancel unphysical polarisations. In the broken phase choose $R_\xi$ gauge so that the $W^\pm$ and $Z$ propagators are $(-i)(g_{\mu\nu}-(1-\xi)k_\mu k_\nu/(k^2-\xi M^2))/(k^2-M^2+i\epsilon)$ and the Goldstones have masses $\xi M_W$ and $\xi M_Z$. The massless fermion propagator is $i k\!\!\!/(k^2+i\epsilon)$ with colour and weak indices; there is no mass term and no chirality-flipping propagator. Identify the counterterms: wavefunction renormalisation of the gauge bosons, ghosts, scalar and fermions, and parameter counterterms for the three gauge couplings, $v$ and $m_h$; no Yukawa counterterms are needed. Check the Slavnov–Taylor identities that follow from BRST symmetry and ensure gauge independence of physical amplitudes order by order.
 
 **Counting check.** The counterterms renormalise $g_s,g,g_{\mathrm Y},v,m_h$ and the field wavefunctions; no Yukawa counterterm exists because $Y^u=Y^d=Y^e=0$. The fields are twelve gauge bosons, $45$ massless Weyl components and one complex scalar doublet; all Yukawa matrices vanish.
 

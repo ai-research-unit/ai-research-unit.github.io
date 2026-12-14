@@ -8,7 +8,7 @@
 ## The Load-Bearing Ideas
 
 1. **Kept matter and scalar:** twelve fermion species with colour multiplicity three on quarks, one complex scalar doublet, the scalar potential and the three Yukawa matrices $Y^u,Y^d,Y^e$; derivatives are ordinary, not covariant.
-2. **Deleted gauge sector:** the four connections $W^1,W^2,W^3,B$, gauge kinetic terms, gauge vertices, ghosts, $g$, $g_{\mathrm Y}$ and the weak mixing angle $\theta_W$; there is no colour connection, gluon, QCD vertex or $\theta_{\mathrm{QCD}}$ term.
+2. **Deleted gauge sector:** the four connections $W_{1},W_{2},W_{3},B$, gauge kinetic terms, gauge vertices, ghosts, $g$, $g_{\mathrm Y}$ and the weak mixing angle $\theta_W$; there is no colour connection, gluon, QCD vertex or $\theta_{\mathrm{QCD}}$ term.
 3. **Scalar breaking without gauge fields:** the potential gives $v^2=\mu^2/\lambda$, $m_h^2=2\lambda v^2$, one physical scalar $h$ and three massless global Goldstones; $v$ is the Yukawa mass scale, not a vector-boson scale.
 4. **Flavour:** the nine fermion masses survive as $m_f=Y_f v/\sqrt2$; the physical scalar couples diagonally as $-m_f h\bar\psi_f\psi_f/v$. Without the $W^\pm$ charged current, the CKM matrix is removable by flavour rotations, leaving no CP phase; the massless neutrinos still have no PMNS matrix.
 5. **Parameters:** eleven in total — $v$, $m_h$ and nine fermion masses — against seventeen in the Electroweak Model.

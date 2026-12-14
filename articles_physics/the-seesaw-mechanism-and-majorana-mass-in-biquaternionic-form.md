@@ -196,7 +196,7 @@ $$
 which is algebraic, so the heavy field can be eliminated exactly at tree level. Substituting it back gives a dimension-five operator among the light fields alone,
 
 $$
-\mathcal{L}_5 = -\frac{y^2}{M_R}\,(\bar{L}\tilde\omicron_{\mathrm{hgs}})(\tilde\omicron_{\mathrm{hgs}}^{T}L^{c}) + \text{h.c.},
+\mathcal{L}_5 = -\frac{y^2}{M_R}\,(\bar{L}\tilde\omicron_{\mathrm{hgs}})(\tilde\omicron_{\mathrm{hgs}}^{T}L_{c}) + \text{h.c.},
 $$
 
 the Weinberg operator, with coefficient $c_5/\Lambda = y^2/M_R$. After electroweak symmetry breaking the operator generates the light Majorana mass

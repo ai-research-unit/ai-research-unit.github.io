@@ -17,7 +17,7 @@
 
 - one coupling $g_{i}$ per factor, and one $b_{0}^{(i)}$ per factor — there is no other option, because each factor's field strength is separately gauge invariant and must be normalised separately;
 - matter multiplets in representations $(R_{1},R_{2},\dots)$, one representation per factor, each contributing its index to each factor's coefficient;
-- if two factors are both Abelian, one extra parameter: a kinetic mixing $\varepsilon F_{1,\mu\nu}F_{2}^{\mu\nu}$, which is dimension four, gauge invariant, and therefore allowed.
+- if two factors are both Abelian, one extra parameter: a kinetic mixing $\varepsilon F_{1,\mu\nu}F_{2,\mu\nu}$, which is dimension four, gauge invariant, and therefore allowed.
 
 **What it does not have, when the factors are simple.** No invariant tensor joining an index of $G_{1}$ to an index of $G_{2}$: the two factors rotate independently, so the only invariant tensors are $\delta_{ab}$ within a factor and $\delta_{a'b'}$ within the other. There is no $\delta_{ab'}$ and no $f_{ab'c}$ to build a mixed two-point function from.
 
@@ -25,7 +25,7 @@
 
 ## Why Simple Factors Do Not Mix
 
-**The two-point function across factors.** Consider $\Pi^{\mu\nu}_{a b'}(q)$ with $a$ an adjoint index of $G_{1}$ and $b'$ an adjoint index of $G_{2}$. The only tensors available are $\delta_{ab'}$ and structures built from the two groups' invariant tensors with mixed indices; none exists, because an invariant tensor with one index in each factor would be a map between the two groups' adjoint spaces commuting with both actions, and Schur's lemma allows one only if the two representations are equivalent — which for distinct simple factors they are not.
+**The two-point function across factors.** Consider $\Pi_{\mu\nu,ab'}(q)$ with $a$ an adjoint index of $G_{1}$ and $b'$ an adjoint index of $G_{2}$. The only tensors available are $\delta_{ab'}$ and structures built from the two groups' invariant tensors with mixed indices; none exists, because an invariant tensor with one index in each factor would be a map between the two groups' adjoint spaces commuting with both actions, and Schur's lemma allows one only if the two representations are equivalent — which for distinct simple factors they are not.
 
 **So the correlator vanishes identically.** Not perturbatively, not at one loop: the mixed two-point function is zero at every order, because the symmetry forbids the operator it would renormalise. This is stronger than the statement "the one-loop diagram happens to cancel", and it is enough for the one-loop result: $b_0^{(i)}$ can receive only the $i$-th factor's own self-coupling and the index of matter in that factor, so the one-loop matrix is diagonal. It is not enough for the matrix at every order, and the article's title is careful about the range: at two loops a vertex correction to $g_i$ can contain a $j$-boson loop whenever a field carries both charges, and the matrix then has off-diagonal entries. The Standard Model's two-loop coefficients are quoted as a non-diagonal matrix for exactly that reason.
 
@@ -81,11 +81,11 @@ Three factors, three numbers, no fourth. The signs are the Standard Model's stor
 
 ## The One Exception: Kinetic Mixing Between Two Abelian Factors
 
-**What it is.** With two $\mathrm{U}(1)$'s, the term $\varepsilon F_{1,\mu\nu}F_{2}^{\mu\nu}$ is gauge invariant and dimension four, so it is a legitimate parameter of the theory and is not forbidden by any symmetry. It can be generated at one loop by any field charged under both, with a coefficient $\propto g_{1}g_{2}\sum Q_{1}Q_{2}$, and once generated it must be kept.
+**What it is.** With two $\mathrm{U}(1)$'s, the term $\varepsilon F_{1,\mu\nu}F_{2,\mu\nu}$ is gauge invariant and dimension four, so it is a legitimate parameter of the theory and is not forbidden by any symmetry. It can be generated at one loop by any field charged under both, with a coefficient $\propto g_{1}g_{2}\sum Q_{1}Q_{2}$, and once generated it must be kept.
 
 **Why it is not a $b_0$.** Kinetic mixing renormalises the *off-diagonal* field-strength term; the beta functions remain the two diagonal coefficients. A theory with kinetic mixing has three parameters in its gauge kinetic sector — two normalisations and one mixing angle — and three is not the number of $b_0$'s, which is two. The mixing is therefore a separate object, and [the renormalization-group article](the-renormalization-group-in-biquaternionic-form.html)'s flow is a flow in a larger space than the two couplings alone.
 
-**Why a non-Abelian product cannot do this.** $F^{a}_{\mu\nu}F^{a'}_{\mu\nu}$ with $a$ in one factor and $a'$ in another is not invariant, since the two indices rotate independently: the only invariant contraction is within a factor, and that is the term whose coefficient is $b_0$. The one qualification is two *isomorphic* simple factors, where the two adjoints can be identified index by index and $\sum_{a}F^{a}F'^{a}$ is invariant — but that term is removable by a rotation of the two gauge fields, so it is a choice of basis rather than a new parameter, and the corpus has no such pair. The exception proper is therefore Abelian, and it is the precise sense in which "any non-Abelian gauge group" is a smaller class than "any gauge group".
+**Why a non-Abelian product cannot do this.** $F_{a,\mu\nu}F^{a'}_{\mu\nu}$ with $a$ in one factor and $a'$ in another is not invariant, since the two indices rotate independently: the only invariant contraction is within a factor, and that is the term whose coefficient is $b_0$. The one qualification is two *isomorphic* simple factors, where the two adjoints can be identified index by index and $\sum_{a}F_{a}F'^{a}$ is invariant — but that term is removable by a rotation of the two gauge fields, so it is a choice of basis rather than a new parameter, and the corpus has no such pair. The exception proper is therefore Abelian, and it is the precise sense in which "any non-Abelian gauge group" is a smaller class than "any gauge group".
 
 **Does the corpus need this?** No. One simple factor: no second factor to mix with, no kinetic mixing, no matrix of coefficients. The article exists so that a reader coming from the Standard Model — where all three features are present — does not import them into a phase that has none.
 

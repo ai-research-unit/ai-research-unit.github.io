@@ -853,7 +853,7 @@ $$
 | the division algebra | $M_3(\mathbb{C})$ has zero divisors, and no quaternionic inverse or norm lives in it |
 | the natural complex structure | the central $i$ of $\mathbb{B}$ multiplies the algebra; in the defining representation the $i$ only multiplies vectors |
 | the quaternionic orientation as a multiplication table | the determinant of $R$ records the orientation of $\mathbb{R}^{3}$, and the table $\vec e_x\vec e_y=\vec e_z$ is not in the matrix |
-| the structure-constant entries | the entries of $T$ are quadratic in the coefficients of the element, not the constants $\varepsilon_{{\imath}{\jmath}}^{\ \ \rho}$ |
+| the structure-constant entries | the entries of $T$ are quadratic in the coefficients of the element, not the constants $\varepsilon_{{\imath}{\jmath},\rho}$ |
 | the element itself | $T(\tilde Q)$ is quadratic, so the element is recovered only up to sign, and for a rotor only up to $\pm\tilde u_{\mathrm r}$ |
 
 **The first entry is the serious one.** The whole point of the spinor sector of the corpus is the double cover: the sign under $2\pi$, the two sheets, the topology of the boosts, the reality conditions. None of it is in a $3\times3$ real matrix. A reader who replaces the rotor by $R$ everywhere loses those articles, and the loss is not repairable inside the matrix.

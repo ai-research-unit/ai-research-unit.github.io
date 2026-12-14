@@ -30,7 +30,7 @@ $q\bar q\to q\bar q$, $qg\to qg$, $q\bar q\to gg$, $gg\to gg$ — the last with 
 Soft and collinear divergences cancel between real emission and virtual correction only for infrared-safe observables. A jet is the operational answer. A differential cross section at fixed parton number is not finite — the perturbative shadow of confinement.
 
 ### 6. The propagators, with denominators
-Gluon $\Delta^{ab}_{\imath\jmath}$ with a transverse projector and the gauge parameter; quark $i\delta^{ij}/(\mathbf{g}_\mu k_\mu-m_f)$; ghost $i\delta^{ab}/k^2$. The colour factors are $\delta^{ab}$ and $\delta^{ij}$: the quadratic part is colour-diagonal.
+Gluon $\Delta^{ab}_{\imath\jmath}$ with a transverse projector and the gauge parameter; quark $i\delta_{ij}/(\mathbf{g}_\mu k_\mu-m_f)$; ghost $i\delta_{ab}/k^2$. The colour factors are $\delta_{ab}$ and $\delta_{ij}$: the quadratic part is colour-diagonal.
 
 ### 7. The four-gluon vertex, in two colour structures
 Three pairings minus one linear combination leaves two independent structures; in the trace basis they are the planar and the $1/N_c$ terms. The vertex has no derivative because the curvature's commutator has none.

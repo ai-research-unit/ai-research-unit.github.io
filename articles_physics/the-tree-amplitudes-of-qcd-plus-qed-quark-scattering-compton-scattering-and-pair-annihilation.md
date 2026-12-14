@@ -5,7 +5,7 @@
 
 ## Introduction
 
-**The claim.** Tree amplitudes in QCD+QED are built from the propagators and vertices of [The QCD+QED Feynman Rules](the-qcd-plus-qed-feynman-rules-three-propagators-the-quark-gluon-and-quark-photon-vertices-and-the-tree-amplitudes.html). The four generic processes — quark–quark scattering, Compton scattering on a quark, quark–antiquark pair annihilation, and lepton–photon scattering — each exhibit the same structure: a sum of exchange or annihilation diagrams, with colour factors from $T^a$ and electric factors from $Q_\psi$. There is no photon self-vertex and no mixed vertex.
+**The claim.** Tree amplitudes in QCD+QED are built from the propagators and vertices of [The QCD+QED Feynman Rules](the-qcd-plus-qed-feynman-rules-three-propagators-the-quark-gluon-and-quark-photon-vertices-and-the-tree-amplitudes.html). The four generic processes — quark–quark scattering, Compton scattering on a quark, quark–antiquark pair annihilation, and lepton–photon scattering — each exhibit the same structure: a sum of exchange or annihilation diagrams, with colour factors from $T_{a}$ and electric factors from $Q_\psi$. There is no photon self-vertex and no mixed vertex.
 
 **The one-line statement.** Four topologies, factorised colour and charge, and a squared amplitude averaged over colour and spin.
 
@@ -20,17 +20,17 @@ $$
 where the spinor factor is $\sum_\mu\varepsilon_\mu\bar u(p_3)\mathbf{g}_\mu u(p_1)\,\bar u(p_4)\mathbf{g}_\mu u(p_2)$ and the coefficient is
 $$
 \mathcal M_q
-=(-i g_s)^2\frac{T^a_{i'i}T^a_{j'j}}{t}
+=(-i g_s)^2\frac{T_{a,i'i}T_{a,j'j}}{t}
 +(-i eQ_f)(-i eQ_{f'})\frac{\delta_{i'i}\delta_{j'j}}{t}
-=\frac{i}{t}\left[g_s^2T^a_{i'i}T^a_{j'j}+e^2Q_fQ_{f'}\delta_{i'i}\delta_{j'j}\right].
+=\frac{i}{t}\left[g_s^2T_{a,i'i}T_{a,j'j}+e^2Q_fQ_{f'}\delta_{i'i}\delta_{j'j}\right].
 $$
 The colour-averaged square of the first term gives $C_F=\tfrac43$ in the colour-singlet channel and the standard colour factor in the octet channels; the photon term contributes with the initial colour average $1/N_c^2$ times $N_c^2$ from the colour deltas, so it is proportional to $e^4Q_f^2Q_{f'}^2$. There is no interference between the colour-matrix term and the colour-delta term after colour averaging:
 $$
-\frac{1}{N_c^2}\sum_{i,i'}\mathrm{Tr}(T^aT^a)=0
+\frac{1}{N_c^2}\sum_{i,i'}\mathrm{Tr}(T_{a}T_{a})=0
 $$
-because $\sum_aT^a=0$ in any trace with one generator; more directly, the colour average of $T^a_{i'i}T^a_{j'j}$ is zero when contracted with $\delta_{i'i}\delta_{j'j}$, since $\sum_{i,i'}T^a_{ii}=0$. Hence the gluon and photon exchanges add incoherently in the colour-averaged cross-section.
+because $\sum_aT_{a}=0$ in any trace with one generator; more directly, the colour average of $T_{a,i'i}T_{a,j'j}$ is zero when contracted with $\delta_{i'i}\delta_{j'j}$, since $\sum_{i,i'}T_{a,ii}=0$. Hence the gluon and photon exchanges add incoherently in the colour-averaged cross-section.
 
-**Identical quarks.** For $q_fq_f\to q_fq_f$ there is also a $u$-channel diagram with $p_3\leftrightarrow p_4$, with a relative minus sign from Fermi statistics and the colour indices exchanged. The two gluon diagrams combine into the colour tensors $T^a_{i'i}T^a_{j'j}-T^a_{i'j}T^a_{j'i}$ (up to the crossing momentum), which is the QCD result.
+**Identical quarks.** For $q_fq_f\to q_fq_f$ there is also a $u$-channel diagram with $p_3\leftrightarrow p_4$, with a relative minus sign from Fermi statistics and the colour indices exchanged. The two gluon diagrams combine into the colour tensors $T_{a,i'i}T_{a,j'j}-T_{a,i'j}T_{a,j'i}$ (up to the crossing momentum), which is the QCD result.
 
 **What is absent.** No $Z$ or $W$ exchange, no scalar exchange. The photon coupling is diagonal in flavour and colour, $\delta_{ff'}\delta_{ij}Q_f$.
 
@@ -52,7 +52,7 @@ $$
 $$
 which gives the $1+\cos^2\theta$ angular dependence of the massless cross-section.
 
-**Quark–gluon Compton.** The colour analogue $g q\to g q$ has the same two diagrams with gluon vertices; each vertex carries a Gell-Mann matrix and a $g_s$, and the colour factors are $(T^aT^b)_{ij}$ in the $s$ channel and $(T^bT^a)_{ij}$ in the $u$ channel. The sum over final colours and average over initial colours gives the standard QCD colour factors ($C_F$ and $C_A$ pieces in the squared amplitude). There is no three-gluon $s$-channel diagram because the incoming gluon–quark system has net colour; the $s$-channel gluon would couple to a quark–antiquark pair, not to a single quark.
+**Quark–gluon Compton.** The colour analogue $g q\to g q$ has the same two diagrams with gluon vertices; each vertex carries a Gell-Mann matrix and a $g_s$, and the colour factors are $(T_{a}T_{b})_{ij}$ in the $s$ channel and $(T_{b}T_{a})_{ij}$ in the $u$ channel. The sum over final colours and average over initial colours gives the standard QCD colour factors ($C_F$ and $C_A$ pieces in the squared amplitude). There is no three-gluon $s$-channel diagram because the incoming gluon–quark system has net colour; the $s$-channel gluon would couple to a quark–antiquark pair, not to a single quark.
 
 **Absence check.** No three-photon vertex, no photon–gluon mixing, no scalar exchange.
 
@@ -61,12 +61,12 @@ which gives the $1+\cos^2\theta$ angular dependence of the massless cross-sectio
 **To two photons.** $q_f(p_1)+\bar q_f(p_2)\to\gamma(k_1)+\gamma(k_2)$ has a $t$-channel quark exchange and a $u$-channel quark exchange (crossed Compton diagrams). The amplitude is proportional to $e^2Q_f^2$ and carries the colour delta $\delta_{ij}$ on the quark line. There is no $s$-channel photon diagram because the photon has no self-coupling, so the two diagrams are the whole tree amplitude. The cross-section has the same form as $e^+e^-\to\gamma\gamma$ with $e^2Q_f^2$ in place of $e^2$.
 
 **To two gluons.** $q_f\bar q_f\to g(k_1,a)+g(k_2,b)$ has:
-- a $t$-channel quark exchange with colour factor $(T^aT^b)_{ij}$ and $g_s^2$;
-- a $u$-channel quark exchange with $(T^bT^a)_{ij}$ and $g_s^2$;
-- an $s$-channel gluon exchange through the three-gluon vertex, with colour factor $if^{abc}T^c_{ij}$ and overall coupling $g_s^2$ (one quark–antiquark–gluon vertex and one three-gluon vertex; the $t$- and $u$-channel diagrams each have two quark–gluon vertices, also order $g_s^2$). The colour factor is the standard combination of $T^aT^b$ and $f^{abc}T^c$.
+- a $t$-channel quark exchange with colour factor $(T_{a}T_{b})_{ij}$ and $g_s^2$;
+- a $u$-channel quark exchange with $(T_{b}T_{a})_{ij}$ and $g_s^2$;
+- an $s$-channel gluon exchange through the three-gluon vertex, with colour factor $if_{abc}T_{c,ij}$ and overall coupling $g_s^2$ (one quark–antiquark–gluon vertex and one three-gluon vertex; the $t$- and $u$-channel diagrams each have two quark–gluon vertices, also order $g_s^2$). The colour factor is the standard combination of $T_{a}T_{b}$ and $f_{abc}T_{c}$.
 The sum is gauge invariant and gives the QCD $q\bar q\to gg$ amplitude. Colour averaged square contains $C_F$ and $C_A$ terms; the three-gluon vertex contribution carries $C_A=3$.
 
-**To a gluon and a photon.** $q_f\bar q_f\to g(k,a)+\gamma(k')$ has only $t$- and $u$-channel quark exchanges (no mixed vertex). Amplitude proportional to $g_s eQ_f T^a_{ij}$; colour-averaged squared coefficient $C_F e^2 g_s^2Q_f^2$. This process separates the two couplings and directly probes the quark's colour and charge.
+**To a gluon and a photon.** $q_f\bar q_f\to g(k,a)+\gamma(k')$ has only $t$- and $u$-channel quark exchanges (no mixed vertex). Amplitude proportional to $g_s eQ_f T_{a,ij}$; colour-averaged squared coefficient $C_F e^2 g_s^2Q_f^2$. This process separates the two couplings and directly probes the quark's colour and charge.
 
 **Lepton pair annihilation.** $e^+(p_1)+e^-(p_2)\to\mu^+(k_1)+\mu^-(k_2)$ has only the photon $s$-channel, $e^+e^-\to\gamma^*\to\mu^+\mu^-$; the amplitude is proportional to $e^2Q_eQ_\mu$, and its spin-averaged square is $2e^4(t^2+u^2)/s^2$. No gluon channel exists because leptons are colour singlets.
 
@@ -79,13 +79,13 @@ $$
 $$
 The colour average uses $\frac1{N_c^m}\sum_{\text{colour}}\mathrm{Tr}(\cdots)$ with $m$ the number of initial coloured particles; the charge factor is the sum/average of products of $Q_\psi$'s.
 
-**Key constants.** $\mathrm{Tr}(T^aT^b)=\tfrac12\delta^{ab}$, $T_R=\tfrac12$, $C_F=\tfrac43$, $C_A=3$, $\sum_\psi N_cQ_\psi^2=8$.
+**Key constants.** $\mathrm{Tr}(T_{a}T_{b})=\tfrac12\delta_{ab}$, $T_R=\tfrac12$, $C_F=\tfrac43$, $C_A=3$, $\sum_\psi N_cQ_\psi^2=8$.
 
 ## Checks
 
 **Order in couplings.** $q\bar q\to\gamma$: $e$; $q\bar q\to g$: $g_s$; $q\bar q\to g\gamma$: $g_se$; $q\bar q\to\gamma\gamma$: $e^2$; $q\bar q\to gg$: $g_s^2$; $e^+e^-\to\mu^+\mu^-$: $e^2$; Compton: $e^2$; $qg\to qg$: $g_s^2$. All match the number of vertices in each tree diagram.
 
-**Colour trace checks.** A single external colour index gives a matrix element $(T^a)_{ij}$; no trace. A closed quark loop with two gluons gives $\tfrac12\delta^{ab}$; with one gluon gives $\mathrm{Tr}(T^a)=0$; with one gluon and one photon gives zero.
+**Colour trace checks.** A single external colour index gives a matrix element $(T_{a})_{ij}$; no trace. A closed quark loop with two gluons gives $\tfrac12\delta_{ab}$; with one gluon gives $\mathrm{Tr}(T_{a})=0$; with one gluon and one photon gives zero.
 
 **Gauge invariance.** The sum of $s$- and $u$-channel diagrams in Compton and in $q\bar q\to gg$ is required by the Ward/Slavnov–Taylor identities; the individual diagrams are not transverse. In $q\bar q\to gg$ the three-gluon $s$-channel is necessary for gauge invariance.
 
@@ -101,9 +101,9 @@ The tree amplitudes cover quark–quark and quark–antiquark scattering by gluo
 
 The quantum construction starts from the generating functional with sources for the gauge fields and the fermion bilinears. The quadratic gauge kernel is not invertible along gauge orbits, so a gauge-fixing term and a Faddeev–Popov determinant are introduced. For the gluon the ghost is an adjoint scalar with a colour-dependent operator; for the photon the ghost decouples in the abelian gauge-fixing sector, or the photon propagator is written with a gauge parameter and the Ward identity removes the parameter from physical amplitudes. The quark loop couples to both gauge fields, so its colour trace and electric charge factor multiply in every closed fermion loop. The lepton loop couples only to the photon and carries no colour factor.
 
-The propagator and vertex list follows from expanding the density around the quadratic terms. There is a gluon propagator, a photon propagator, and a Dirac propagator for each of the nine species. The vertices are the quark–gluon vertex with $g_sT^a$, the quark–photon vertex with $eQ_f$, the lepton–photon vertex with $eQ_2\pi\alpha_u$, the three-gluon vertex with $g_s f^{abc}$, and the four-gluon vertex with $g_s^2$. There is no three-photon or four-photon vertex, no photon–gluon–gluon vertex, and no lepton–gluon vertex. Ghosts couple to the gluon through the non-abelian gauge-fixing operator, but not to the photon. Every vertex factor is fixed by gauge invariance once the generator and curvature normalisations are chosen.
+The propagator and vertex list follows from expanding the density around the quadratic terms. There is a gluon propagator, a photon propagator, and a Dirac propagator for each of the nine species. The vertices are the quark–gluon vertex with $g_sT_{a}$, the quark–photon vertex with $eQ_f$, the lepton–photon vertex with $eQ_2\pi\alpha_u$, the three-gluon vertex with $g_s f_{abc}$, and the four-gluon vertex with $g_s^2$. There is no three-photon or four-photon vertex, no photon–gluon–gluon vertex, and no lepton–gluon vertex. Ghosts couple to the gluon through the non-abelian gauge-fixing operator, but not to the photon. Every vertex factor is fixed by gauge invariance once the generator and curvature normalisations are chosen.
 
-Loop integrals inherit this factorisation. A closed quark loop attached to gluons carries a colour trace such as $\mathrm{Tr}(T^aT^b)=\tfrac12\delta^{ab}$ and a charge factor from its photon attachments; a closed lepton loop carries no colour trace. The gluon self-energy receives gluon, ghost, and quark contributions, while the photon self-energy receives quark and charged-lepton contributions. The mixed two-point function vanishes at every loop order because $\mathrm{Tr}(T^a)=0$; the first mixed amplitudes have external legs such as $gg\gamma$ and are finite at one loop because no dimension-four local counterterm with three gauge fields exists. The counterterm list is correspondingly small: two gauge couplings, nine fermion masses, field and mass renormalisations, and the theta angle.
+Loop integrals inherit this factorisation. A closed quark loop attached to gluons carries a colour trace such as $\mathrm{Tr}(T_{a}T_{b})=\tfrac12\delta_{ab}$ and a charge factor from its photon attachments; a closed lepton loop carries no colour trace. The gluon self-energy receives gluon, ghost, and quark contributions, while the photon self-energy receives quark and charged-lepton contributions. The mixed two-point function vanishes at every loop order because $\mathrm{Tr}(T_{a})=0$; the first mixed amplitudes have external legs such as $gg\gamma$ and are finite at one loop because no dimension-four local counterterm with three gauge fields exists. The counterterm list is correspondingly small: two gauge couplings, nine fermion masses, field and mass renormalisations, and the theta angle.
 
 The renormalisation program is most transparent in a mass-independent subtraction scheme. Divergences are local polynomials in external momenta and masses, so they are absorbed into the twelve parameters and the field normalisations. The Ward identity for the abelian current keeps the electric charge unrenormalised in the on-shell sense, while the non-abelian Slavnov–Taylor identity relates the gluon and ghost self-energies and the quark–gluon vertex. At one loop the beta coefficients are $b_0=7$ with all six quark flavours active and $b_{\mathrm{em}}=32/3$ with all nine charged species active; at thresholds the active content changes and the coefficients step. The signs are opposite in physics: asymptotic freedom in the colour sector, screening in the electromagnetic sector. No scalar, weak-boson, or neutrino loop contributes because those fields are not present.
 
@@ -111,7 +111,7 @@ The loop expansion is organised by the number of closed loops and by the power o
 
 Renormalisability follows from power counting and gauge invariance. The propagators fall as $1/p^2$ (or $1/p$ for fermions), the vertices are dimension four or less, and the gauge-fixing terms are quadratic; the superficial degree of divergence is bounded as in Yang–Mills and QED. The only allowed counterterms are the twelve parameters, the field normalisations, and the gauge-fixing/ghost terms. The theta term is not renormalised multiplicatively in perturbation theory because it is a total derivative; it can be shifted by a chiral rotation only when the corresponding anomaly is included. The article's quantum checks verify this finite list and do not introduce a new counterterm for the mixed sector.
 
-Quark–quark scattering receives a gluon-exchange diagram with colour factor $T^a_{ij}T^a_{kl}$ and a photon-exchange diagram with charge factor $Q_fQ_{f'}$; the two add incoherently after squaring when the final states are distinguished by colour or charge, and their interference is absent at tree level for different exchanged bosons. Quark–antiquark scattering has both $s$-channel annihilation and $t$-channel exchange diagrams; the colour factors reduce via $T^a_{ij}T^a_{kl}$ and the identity $T^a_{ij}T^a_{kl}=\tfrac12(\delta_{il}\delta_{jk}-\tfrac1{N_c}\delta_{ij}\delta_{kl})$, separating colour-singlet and octet channels. Compton scattering $q\gamma\to q\gamma$ has two diagrams from the two photon attachments to the quark line; their sum is gauge-invariant by the Ward identity, and the quark's electric charge enters as $e^2Q_f^2$. Pair annihilation $q\bar q\to\gamma\gamma$ has the same two-diagram structure with the photon attachments crossed; the amplitude is proportional to $e^2Q_f^2$ and has no gluon exchange because the final photons are colour singlets. Pair annihilation into $gg$ is proportional to $g_s^2$ and carries a colour factor $\mathrm{Tr}(T^aT^b)=\tfrac12\delta^{ab}$; the photon cannot be exchanged in the $s$-channel because it is colour-neutral. Amplitudes with one photon and one gluon in the final state combine a quark–photon and a quark–gluon vertex and carry $eQ_f g_sT^a$.
+Quark–quark scattering receives a gluon-exchange diagram with colour factor $T_{a,ij}T_{a,kl}$ and a photon-exchange diagram with charge factor $Q_fQ_{f'}$; the two add incoherently after squaring when the final states are distinguished by colour or charge, and their interference is absent at tree level for different exchanged bosons. Quark–antiquark scattering has both $s$-channel annihilation and $t$-channel exchange diagrams; the colour factors reduce via $T_{a,ij}T_{a,kl}$ and the identity $T_{a,ij}T_{a,kl}=\tfrac12(\delta_{il}\delta_{jk}-\tfrac1{N_c}\delta_{ij}\delta_{kl})$, separating colour-singlet and octet channels. Compton scattering $q\gamma\to q\gamma$ has two diagrams from the two photon attachments to the quark line; their sum is gauge-invariant by the Ward identity, and the quark's electric charge enters as $e^2Q_f^2$. Pair annihilation $q\bar q\to\gamma\gamma$ has the same two-diagram structure with the photon attachments crossed; the amplitude is proportional to $e^2Q_f^2$ and has no gluon exchange because the final photons are colour singlets. Pair annihilation into $gg$ is proportional to $g_s^2$ and carries a colour factor $\mathrm{Tr}(T_{a}T_{b})=\tfrac12\delta_{ab}$; the photon cannot be exchanged in the $s$-channel because it is colour-neutral. Amplitudes with one photon and one gluon in the final state combine a quark–photon and a quark–gluon vertex and carry $eQ_f g_sT_{a}$.
 
 ### Consistency Audit
 
@@ -132,7 +132,7 @@ The third check is the anomaly. Vector gauge anomalies cancel pairwise because e
 
 ### Worked Checks and Exercises
 
-1. **Counting check.** Quark–quark scattering has gluon exchange with colour factor $T^aT^a$ and photon exchange with $Q_fQ_{f'}$. Compton scattering has two photon attachments and charge factor $e^2Q_f^2$. Reproduce the count from the terms displayed in the article and explain why the derived scale $\Lambda_{\mathrm{QCD}}$, the group constant $N_c=3$, and the normalisation constants are not parameters.
+1. **Counting check.** Quark–quark scattering has gluon exchange with colour factor $T_{a}T_{a}$ and photon exchange with $Q_fQ_{f'}$. Compton scattering has two photon attachments and charge factor $e^2Q_f^2$. Reproduce the count from the terms displayed in the article and explain why the derived scale $\Lambda_{\mathrm{QCD}}$, the group constant $N_c=3$, and the normalisation constants are not parameters.
 2. **Limit check.** Delete the photon: the purely colour amplitudes reduce to QCD tree amplitudes. Delete the gluon: the QED Compton, annihilation, and scattering amplitudes remain for the charged species. Identify which terms disappear and which discrete labels remain, then compare with the corresponding QCD, QED, or free-layer article.
 3. **Boundary and review check.** Verify that no retained equation contains a scalar, weak boson, neutrino, Yukawa, or flavour-mixing entry. If a sentence mentions such an object, it must be stating only what is deleted or comparing with the Standard Model parent.
 

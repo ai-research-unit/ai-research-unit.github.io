@@ -76,8 +76,8 @@ The count is one and three. The four field equations split into the divergence, 
 The part of the field equation orthogonal to the flow is the acceleration law.
 
 $$
-u^{\imath}\partial_{\imath}u_{\jmath}
-=-\frac{1}{\epsilon+p}\Bigl(\partial_{\jmath}p+u_{\jmath}\,u^{\imath}\partial_{\imath}p\Bigr),
+u_{\imath}\partial_{\imath}u_{\jmath}
+=-\frac{1}{\epsilon+p}\Bigl(\partial_{\jmath}p+u_{\jmath}\,u_{\imath}\partial_{\imath}p\Bigr),
 \qquad
 p=\epsilon=\tfrac12m^{2}\varrho^{2},
 $$

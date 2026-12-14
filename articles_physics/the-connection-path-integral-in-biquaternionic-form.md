@@ -36,12 +36,12 @@ $$
 the second form being the bilinear writing of the companion article. The constants are carried. Every exponent is written $2\pi\,i\,S[\tilde{A}_{\Phi}]$, the action a pure number in these units, so the exponent is a pure number with $h=1$; the coupling $\kappa=2\pi\,ϙ$ stands in the covariant derivative, and no charge is absorbed into the connection. The action depends on $\tilde{A}_{\Phi}$ only through $\tilde{F}$, and $\tilde{F}$ is invariant under the local transformation
 
 $$
-\tilde{A}_{\Phi}\;\longmapsto\;\tilde{A}_{\Phi}^{\Gamma}=\tilde{A}_{\Phi}-\tilde\nabla_\Phi\Gamma,
+\tilde{A}_{\Phi}\;\longmapsto\;\tilde{A}_{\Phi,\Gamma}=\tilde{A}_{\Phi}-\tilde\nabla_\Phi\Gamma,
 \qquad
-S[\tilde{A}_{\Phi}^{\Gamma}] = S[\tilde{A}_{\Phi}].
+S[\tilde{A}_{\Phi,\Gamma}] = S[\tilde{A}_{\Phi}].
 $$
 
-The integration measure is invariant as well, because the transformation is a shift in field space with unit Jacobian: $\mathcal{D}\tilde{A}_{\Phi}^{\Gamma}=\mathcal{D}\tilde{A}_{\Phi}$. Therefore the integrand is constant on each orbit, the set of $\tilde{A}_{\Phi}$ related to one another by a local transformation, and the integral factorizes into an integral over the orbit and an integral along it,
+The integration measure is invariant as well, because the transformation is a shift in field space with unit Jacobian: $\mathcal{D}\tilde{A}_{\Phi,\Gamma}=\mathcal{D}\tilde{A}_{\Phi}$. Therefore the integrand is constant on each orbit, the set of $\tilde{A}_{\Phi}$ related to one another by a local transformation, and the integral factorizes into an integral over the orbit and an integral along it,
 
 $$
 Z = \left(\int\mathcal{D}\tilde{A}_{\Phi}\;\exp(i\theta_{\mathrm{act}})\right)
@@ -70,13 +70,13 @@ with $A_0$ and $A_{\imath}$ the real component fields, the coefficients being $Q
 The Faddeev–Popov trick inserts unity into the integral in the form
 
 $$
-1 = \mathcal{J}_{\mathrm{FP}}[\tilde{A}_{\Phi}]\int\mathcal{D}\Gamma\;\delta\!\left(G[\tilde{A}_{\Phi}^{\Gamma}]\right),
+1 = \mathcal{J}_{\mathrm{FP}}[\tilde{A}_{\Phi}]\int\mathcal{D}\Gamma\;\delta\!\left(G[\tilde{A}_{\Phi,\Gamma}]\right),
 $$
 
 where $G[\tilde{A}_{\Phi}]=0$ is the fixing condition and $\mathcal{J}_{\mathrm{FP}}[\tilde{A}_{\Phi}]$ is the Faddeev–Popov determinant, defined by this identity. The determinant depends on $\tilde{A}_{\Phi}$ in general. The crucial simplification is that it is **invariant**,
 
 $$
-\mathcal{J}_{\mathrm{FP}}[\tilde{A}_{\Phi}^{\Gamma}] = \mathcal{J}_{\mathrm{FP}}[\tilde{A}_{\Phi}],
+\mathcal{J}_{\mathrm{FP}}[\tilde{A}_{\Phi,\Gamma}] = \mathcal{J}_{\mathrm{FP}}[\tilde{A}_{\Phi}],
 $$
 
 because the composition of two local transformations is a local transformation. One may therefore shift the integration variable $\tilde{A}_{\Phi}\to\tilde{A}_{\Phi}^{\Gamma^{-1}}$ at fixed $\Gamma$, use the invariance of the measure and of $\mathcal{J}_{\mathrm{FP}}$ and of $S$, and obtain
@@ -97,10 +97,10 @@ G[\tilde{A}_{\Phi}] = \langle\tilde\nabla_\Phi,\tilde A_{\Phi}\rangle_{\natural}
 S=\langle\tilde\nabla_\Phi,\tilde A_{\Phi}\rangle_{\natural} ,
 $$
 
-with $\omega$ a fixed function. Under a local transformation $S\mapsto S-\Box_\Phi\Gamma$, so the condition $G[\tilde{A}_{\Phi}^\Gamma]=0$ is $S-\Box_\Phi\Gamma-\omega=0$, i.e., $\Box_\Phi\Gamma=S-\omega$. The Faddeev–Popov determinant is the Jacobian of the map $\Gamma\mapsto G[\tilde{A}_{\Phi}^\Gamma]$, which is the operator $-\Box_\Phi$ acting on $\Gamma$; the identity $1=\mathcal{J}_{\mathrm{FP}}[\tilde{A}_{\Phi}]\int\mathcal{D}\Gamma\,\delta(G[\tilde{A}_{\Phi}^\Gamma])$ fixes it to be the determinant of that variation, the reciprocal of the factor the delta functional alone would contribute:
+with $\omega$ a fixed function. Under a local transformation $S\mapsto S-\Box_\Phi\Gamma$, so the condition $G[\tilde{A}_{\Phi,\Gamma}]=0$ is $S-\Box_\Phi\Gamma-\omega=0$, i.e., $\Box_\Phi\Gamma=S-\omega$. The Faddeev–Popov determinant is the Jacobian of the map $\Gamma\mapsto G[\tilde{A}_{\Phi,\Gamma}]$, which is the operator $-\Box_\Phi$ acting on $\Gamma$; the identity $1=\mathcal{J}_{\mathrm{FP}}[\tilde{A}_{\Phi}]\int\mathcal{D}\Gamma\,\delta(G[\tilde{A}_{\Phi,\Gamma}])$ fixes it to be the determinant of that variation, the reciprocal of the factor the delta functional alone would contribute:
 
 $$
-\boxed{\;\mathcal{J}_{\mathrm{FP}}[\tilde{A}_{\Phi}] = \det\left(\frac{\delta G[\tilde{A}_{\Phi}^\Gamma]}{\delta\Gamma}\right)
+\boxed{\;\mathcal{J}_{\mathrm{FP}}[\tilde{A}_{\Phi}] = \det\left(\frac{\delta G[\tilde{A}_{\Phi,\Gamma}]}{\delta\Gamma}\right)
 = \det\left(-\Box_\Phi\right)\;},
 $$
 
@@ -132,7 +132,7 @@ the term of the BRST companion, and its elimination of $B$ returns $-\tfrac{1}{2
 For a non-abelian theory the determinant is not constant. With the fixing condition $G_a[\tilde{A}_{\Phi}]=\sum_{\imath}\partial/\partial R_{\imath} A_{\imath a}-\omega_a$, the variation under a local transformation is
 
 $$
-\frac{\delta G_a[\tilde{A}_{\Phi}^\Gamma]}{\delta\Gamma_b} = \sum_{\imath}\partial/\partial R_{\imath}(D_{\imath})_{ab},
+\frac{\delta G_a[\tilde{A}_{\Phi,\Gamma}]}{\delta\Gamma_b} = \sum_{\imath}\partial/\partial R_{\imath}(D_{\imath})_{ab},
 \qquad
 (D_{\imath})_{ab}=\partial/\partial R_{\imath}\delta_{ab}+g\sum_c f_{abc}A_{\imath c} ,
 $$
@@ -292,10 +292,10 @@ The fixed-representative quadratic action is Gaussian, and its inverse is the pr
 |---|---|
 | $\mathcal{D}\tilde{A}_{\Phi}$ | Measure on $\mathbb{B}_{\Phi}$-valued configurations; $\mathcal{D}A_0\,\mathcal{D}\vec A$ in components |
 | $S[\tilde{A}_{\Phi}]=\int d^4r\,(-\tfrac14\sum_{\imath,\jmath}F_{\imath\jmath}F_{\imath\jmath})=-\tfrac12\int\mathrm{Re}\,\mathrm{Sc}(\tilde{F}\tilde{F}^{\natural})$ | Connection action, component and bilinear forms |
-| $\tilde{A}_{\Phi}^\Gamma=\tilde{A}_{\Phi}-\tilde\nabla_\Phi\Gamma$, $S[\tilde{A}_{\Phi}^\Gamma]=S[\tilde{A}_{\Phi}]$ | Local transformation and invariance of the action |
+| $\tilde{A}_{\Phi,\Gamma}=\tilde{A}_{\Phi}-\tilde\nabla_\Phi\Gamma$, $S[\tilde{A}_{\Phi,\Gamma}]=S[\tilde{A}_{\Phi}]$ | Local transformation and invariance of the action |
 | $\mathrm{Vol}(\mathcal{G})$ | Infinite symmetry group volume; the pathology of the naive integral |
 | $G[\tilde{A}_{\Phi}]=\langle\tilde\nabla_\Phi,\tilde A_{\Phi}\rangle_{\natural}-\omega$ | Fixing condition |
-| $1=\mathcal{J}_{\mathrm{FP}}[\tilde{A}_{\Phi}]\int\mathcal{D}\Gamma\,\delta(G[\tilde{A}_{\Phi}^\Gamma])$ | Faddeev–Popov identity |
+| $1=\mathcal{J}_{\mathrm{FP}}[\tilde{A}_{\Phi}]\int\mathcal{D}\Gamma\,\delta(G[\tilde{A}_{\Phi,\Gamma}])$ | Faddeev–Popov identity |
 | $\mathcal{J}_{\mathrm{FP}}[\tilde{A}_{\Phi}]$ | Faddeev–Popov determinant; invariant |
 | $\mathcal{J}_{\mathrm{FP}}=\det(-\Box_\Phi)$ (abelian) | Field-independent determinant; no ghosts |
 | $\mathcal{J}_{\mathrm{FP}}=\det(\partial\cdot D)$ (non-abelian) | Field-dependent determinant; ghosts required |

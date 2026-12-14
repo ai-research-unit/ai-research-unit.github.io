@@ -8,40 +8,40 @@
 ## The Load-Bearing Ideas
 
 ### 1. Two charges
-The particle carries a constant electric charge $Q_{\mathrm{em}}\in\{+\tfrac23,-\tfrac13,-1\}$ and an adjoint colour charge $Q^a$, $a=1,\dots,8$. There is no scalar or weak charge.
+The particle carries a constant electric charge $Q_{\mathrm{em}}\in\{+\tfrac23,-\tfrac13,-1\}$ and an adjoint colour charge $Q_{a}$, $a=1,\dots,8$. There is no scalar or weak charge.
 
 ### 2. The force equation
 $$
-\frac{\mathrm dp^\mu}{\mathrm d\tau}
-=eQ_{\mathrm{em}}F^{\mu\nu}\dot x_\nu
-+g_sQ^aG^{a\mu\nu}\dot x_\nu.
+\frac{\mathrm dp_{\mu}}{\mathrm d\tau}
+=eQ_{\mathrm{em}}F_{\mu\nu}\dot x_\nu
++g_sQ_{a}G_{a,\mu\nu}\dot x_\nu.
 $$
 The first term is the ordinary Lorentz force $eQ_{\mathrm{em}}(\mathbf E+\mathbf v\times\mathbf B)$; the second is the Wong force with the non-abelian field strength. There is no mixed $A G$ term.
 
 ### 3. The Wong precession equation
 $$
-\frac{\mathrm dQ^a}{\mathrm d\tau}
-+g_s f^{abc}\dot x_\mu G^{b\mu}Q^c=0.
+\frac{\mathrm dQ_{a}}{\mathrm d\tau}
++g_s f_{abc}\dot x_\mu G_{b,\mu}Q_{c}=0.
 $$
-The colour charge is parallel-transported in the adjoint along the worldline. Its norm $Q^aQ^a$ is conserved because $f^{abc}$ is antisymmetric:
+The colour charge is parallel-transported in the adjoint along the worldline. Its norm $Q_{a}Q_{a}$ is conserved because $f_{abc}$ is antisymmetric:
 $$
-\frac{\mathrm d}{\mathrm d\tau}(Q^aQ^a)=2g_s f^{abc}\dot x_\mu G^{b\mu}Q^aQ^c=0.
+\frac{\mathrm d}{\mathrm d\tau}(Q_{a}Q_{a})=2g_s f_{abc}\dot x_\mu G_{b,\mu}Q_{a}Q_{c}=0.
 $$
 So the colour charge rotates but does not change magnitude.
 
 ### 4. Limits
-- Abelian limit $f^{abc}=0$: $\dot Q^a=0$; eight constant abelian colour charges each obey a Lorentz force.
-- Colour singlet $Q^aQ^a=0$: the colour force vanishes; only the electric force acts.
+- Abelian limit $f_{abc}=0$: $\dot Q_{a}=0$; eight constant abelian colour charges each obey a Lorentz force.
+- Colour singlet $Q_{a}Q_{a}=0$: the colour force vanishes; only the electric force acts.
 - Free limit $g_s=e=0$: the particle moves inertially.
 
 ### 5. The fields
-The photon field is a Maxwell solution (e.g. $A_0=eQ_{\mathrm{tot}}/(4\pi r)$ for a static charge). The gluon field is a solution of the Yang–Mills equation, e.g. a weak plane wave or a Euclidean instanton. Backreaction enters through the currents in the field equations; the particle current is $eQ_{\mathrm{em}}\dot x^\nu\delta^3$ plus the colour current $g_sQ^a\dot x^\nu\delta^3$.
+The photon field is a Maxwell solution (e.g. $A_0=eQ_{\mathrm{tot}}/(4\pi r)$ for a static charge). The gluon field is a solution of the Yang–Mills equation, e.g. a weak plane wave or a Euclidean instanton. Backreaction enters through the currents in the field equations; the particle current is $eQ_{\mathrm{em}}\dot x_{\nu}\delta^3$ plus the colour current $g_sQ_{a}\dot x_{\nu}\delta^3$.
 
 
 ### 6. Additional review points
 - A coloured charged particle obeys the Wong equation for colour precession and the Lorentz force for electric acceleration.
-- The force couples $Q^a$ to the gluon field strength and $Q_{\mathrm{em}}$ to the photon field strength; there are no crossed couplings.
-- The colour charge norm $Q^aQ^a$ is conserved by the colour-space rotation.
+- The force couples $Q_{a}$ to the gluon field strength and $Q_{\mathrm{em}}$ to the photon field strength; there are no crossed couplings.
+- The colour charge norm $Q_{a}Q_{a}$ is conserved by the colour-space rotation.
 - A colour-singlet composite has zero total colour charge and feels no net colour force, but its total electric charge couples to the photon.
 - The classical equations are the eikonal limit of the corresponding quantum scattering amplitudes.
 
@@ -52,17 +52,17 @@ The full article writes the trajectory and colour-precession equations, distingu
 
 ### 7. Key checks and limits
 
-**Derivation snapshot.** The particle's trajectory $x^\mu(\tau)$ and colour charge $Q^a(\tau)$ are subject to $m\,d u^\mu/d\tau=g_sQ^aG^{a\mu\nu}u_\nu+eQ_{\mathrm{em}}F^{\mu\nu}u_\nu$ and $dQ^a/d\tau=-g_s f^{abc}Q^bG^{c\mu}u_\mu$ (with signs fixed by the convention). The colour charge precesses in the colour space under the gluon potential, while the electric charge is a scalar and does not precess.
+**Derivation snapshot.** The particle's trajectory $x_{\mu}(\tau)$ and colour charge $Q_{a}(\tau)$ are subject to $m\,d u_{\mu}/d\tau=g_sQ_{a}G_{a,\mu\nu}u_\nu+eQ_{\mathrm{em}}F_{\mu\nu}u_\nu$ and $dQ_{a}/d\tau=-g_s f_{abc}Q_{b}G_{c,\mu}u_\mu$ (with signs fixed by the convention). The colour charge precesses in the colour space under the gluon potential, while the electric charge is a scalar and does not precess.
 
-**Counting check.** The force has a colour term $g_sQ^aG^{a\mu\nu}$ and an electric term $eQ_{\mathrm{em}}F^{\mu\nu}$. The colour charge precesses via the Wong equation; the electric charge is a scalar constant.
+**Counting check.** The force has a colour term $g_sQ_{a}G_{a,\mu\nu}$ and an electric term $eQ_{\mathrm{em}}F_{\mu\nu}$. The colour charge precesses via the Wong equation; the electric charge is a scalar constant.
 
-**Limit check.** For a colour singlet $Q^a=0$, only the Lorentz force remains. For a neutral particle $Q_{\mathrm{em}}=0$, only the colour force and precession remain.
+**Limit check.** For a colour singlet $Q_{a}=0$, only the Lorentz force remains. For a neutral particle $Q_{\mathrm{em}}=0$, only the colour force and precession remain.
 
 
 **Place in the category.** The equations are the classical limit of The Field Equation and are applied to a quark in The Quark Trajectory and to composites in The Composite Corner. The parent limits are obtained by setting the other coupling to zero, and the boundary statements above identify which fields and parameters are deleted.
 
 ## Five-Sentence Summary
-A trajectory in QCD+QED feels both the Lorentz force from its constant electric charge and the Wong force from its precessing colour charge. The combined equation is $\mathrm dp^\mu/\mathrm d\tau=eQ_{\mathrm{em}}F^{\mu\nu}\dot x_\nu+g_sQ^aG^{a\mu\nu}\dot x_\nu$. The colour charge evolves by adjoint parallel transport, $\mathrm dQ^a/\mathrm d\tau+g_sf^{abc}\dot x_\mu G^{b\mu}Q^c=0$, with conserved norm. In the abelian limit the colour charges freeze; for a colour singlet the colour force vanishes. No scalar, weak or mixed force appears.
+A trajectory in QCD+QED feels both the Lorentz force from its constant electric charge and the Wong force from its precessing colour charge. The combined equation is $\mathrm dp_{\mu}/\mathrm d\tau=eQ_{\mathrm{em}}F_{\mu\nu}\dot x_\nu+g_sQ_{a}G_{a,\mu\nu}\dot x_\nu$. The colour charge evolves by adjoint parallel transport, $\mathrm dQ_{a}/\mathrm d\tau+g_sf_{abc}\dot x_\mu G_{b,\mu}Q_{c}=0$, with conserved norm. In the abelian limit the colour charges freeze; for a colour singlet the colour force vanishes. No scalar, weak or mixed force appears.
 
 ## The One-Sentence Version
 The particle obeys a summed Lorentz and Wong force with a constant electric charge and an adjoint colour charge that is parallel-transported with conserved norm.

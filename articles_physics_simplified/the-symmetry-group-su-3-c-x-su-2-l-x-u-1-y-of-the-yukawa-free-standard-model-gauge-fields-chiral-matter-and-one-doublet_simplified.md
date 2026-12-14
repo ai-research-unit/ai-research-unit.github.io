@@ -16,14 +16,14 @@
 
 ## Preserved Numbers and Qualifications
 
-The covariant derivative contains $g_sT^AG^A_\mu+g\tau^aW^a_\mu/2+g_{\mathrm Y}YB_\mu$. Photon and eight gluons are massless after breaking; $W^\pm$ and $Z$ are massive. Five parameters remain.
+The covariant derivative contains $g_sT_{A}G_{A,\mu}+g\tau_{a}W_{a,\mu}/2+g_{\mathrm Y}YB_\mu$. Photon and eight gluons are massless after breaking; $W^\pm$ and $Z$ are massive. Five parameters remain.
 
 ## The Main Equation
 
 $$
 \boxed{\;
 \mathcal G=\mathrm{SU}(3)_c\times\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y,\qquad
-D_\mu=\partial_\mu-ig_sT^AG^A_\mu-ig\frac{\tau^a}{2}W^a_\mu-ig_{\mathrm Y}YB_\mu.\;}
+D_\mu=\partial_\mu-ig_sT_{A}G_{A,\mu}-ig\frac{\tau_{a}}{2}W_{a,\mu}-ig_{\mathrm Y}YB_\mu.\;}
 $$
 
 ## Additional Review Points
@@ -35,7 +35,7 @@ $$
 
 ## Key Checks and Limits
 
-**Derivation snapshot.** Fix $\mathrm{SU}(3)_c$ with eight generators $T^A=\lambda^A/2$ normalised by $\mathrm{Tr}(T^AT^B)=\tfrac12\delta^{AB}$. Fix $\mathrm{SU}(2)_L$ with generators $\tau^a/2$ acting only on left-handed doublets and $\mathrm{U}(1)_Y$ with generator $Y$. Assign the three chiral generations to $Q_L\sim(3,2,1/6)$, $u_R\sim(3,1,2/3)$, $d_R\sim(3,1,-1/3)$, $L_L\sim(1,2,-1/2)$ and $e_R\sim(1,1,-1)$; assign $H\sim(1,2,1/2)$. Form the covariant derivative $D_\mu=\partial_\mu-ig_sT^AG^A_\mu-ig\tau^aW^a_\mu/2-ig_{\mathrm Y}YB_\mu$ and verify gauge invariance of every allowed kinetic term. Check anomaly cancellation generation by generation; the content is unchanged from the Standard Model so the local anomalies cancel.
+**Derivation snapshot.** Fix $\mathrm{SU}(3)_c$ with eight generators $T_{A}=\lambda_{A}/2$ normalised by $\mathrm{Tr}(T_{A}T_{B})=\tfrac12\delta_{AB}$. Fix $\mathrm{SU}(2)_L$ with generators $\tau_{a}/2$ acting only on left-handed doublets and $\mathrm{U}(1)_Y$ with generator $Y$. Assign the three chiral generations to $Q_L\sim(3,2,1/6)$, $u_R\sim(3,1,2/3)$, $d_R\sim(3,1,-1/3)$, $L_L\sim(1,2,-1/2)$ and $e_R\sim(1,1,-1)$; assign $H\sim(1,2,1/2)$. Form the covariant derivative $D_\mu=\partial_\mu-ig_sT_{A}G_{A,\mu}-ig\tau_{a}W_{a,\mu}/2-ig_{\mathrm Y}YB_\mu$ and verify gauge invariance of every allowed kinetic term. Check anomaly cancellation generation by generation; the content is unchanged from the Standard Model so the local anomalies cancel.
 
 **Counting check.** No parameter of the symmetry group is continuous beyond the three gauge couplings; the group and representations are discrete data fixed by the Standard Model. The fields are twelve gauge bosons, $45$ massless Weyl components and one complex scalar doublet; all Yukawa matrices vanish.
 

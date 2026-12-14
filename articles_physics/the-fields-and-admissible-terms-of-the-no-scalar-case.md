@@ -55,7 +55,7 @@ space.
 $\mathbf4\otimes\mathbf4=\mathbf{10}\oplus\mathbf6$. The first contains a singlet, the second does not.
 
 **The consequence for masses.** A Dirac mass is a singlet in $\mathbf4\otimes\bar{\mathbf4}$ — the invariant
-$\delta^{\alpha}{}_{\beta}$ — so it is allowed by the group and is proportional to the identity in the quartet
+$\delta_{\alpha,\beta}$ — so it is allowed by the group and is proportional to the identity in the quartet
 index: one number, the same on all four lines, and no component of the fifteen in it. A Majorana mass would need
 a singlet in $\mathbf4\otimes\mathbf4$, and $\mathbf{10}\oplus\mathbf6$ has none. So the case's fermions can
 have a Dirac mass and cannot have a Majorana mass, and the one Dirac mass they can have is the declared zero.
@@ -109,14 +109,14 @@ describe a force.
 | $T(\mathbf4)$ | $\tfrac12$ | the fundamental's index |
 | $C_{F}$ | $\tfrac{15}{8}$ | $(N_{c}^{2}-1)/(2N_{c})$ |
 | $C_{A}$ | $4$ | $N_{c}$ |
-| $d^{ab}$ | nonzero | the symmetric invariant, cubic |
+| $d_{ab}$ | nonzero | the symmetric invariant, cubic |
 
 **What the table is for.** Every number the case's articles quote is in it: the thirty states are $2$ times the
 fifteen; the colour factors of the amplitudes are $C_{F}$ and $C_{A}$; the anomaly's non-singlet part uses
-$d^{ab}$; and the eighty brackets are the precession's content. A reader who has the table has the group.
+$d_{ab}$; and the eighty brackets are the precession's content. A reader who has the table has the group.
 
 **The one that is zero.** The fundamental's trace: $\operatorname{tr}t_{a}=0$ for every generator. It is what
-makes the gauge anomaly cancel pairwise and what makes the $d^{ab}$ contraction the only cubic invariant. The
+makes the gauge anomaly cancel pairwise and what makes the $d_{ab}$ contraction the only cubic invariant. The
 zero is as load-bearing as the others.
 
 **What the table does not fix.** $N_{f}$. Four Dirac fields are a declaration and not a group number; the
