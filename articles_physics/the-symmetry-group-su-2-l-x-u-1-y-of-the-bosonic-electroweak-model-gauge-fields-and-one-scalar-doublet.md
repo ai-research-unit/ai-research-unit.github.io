@@ -1,0 +1,216 @@
+# __The Symmetry Group SU(2)_L × U(1)_Y of the Bosonic Electroweak Model: Gauge Fields and One Scalar Doublet__
+
+----> <a href="../articles_physics_simplified/the-symmetry-group-su-2-l-x-u-1-y-of-the-bosonic-electroweak-model-gauge-fields-and-one-scalar-doublet_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives. The only gauge group is $\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$ with one scalar doublet; all fields in this category are bosonic.
+
+## Introduction
+
+**The claim.** The bosonic electroweak model has gauge group $\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$ and one scalar doublet of hypercharge $\tfrac12$. Four connections gauge the group; the neutral vacuum component breaks it to $\mathrm{U}(1)_{\mathrm{em}}$.
+
+**The answer.**
+
+$$
+\boxed{\;
+G=\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y,\qquad
+H\sim(\mathbf2,\tfrac12),\qquad
+Q=T_3+Y,\qquad
+G\longrightarrow \mathrm{U}(1)_{\mathrm{em}}\;}
+$$
+
+The group has dimension $3+1=4$. Three generators are broken by the vacuum and one unbroken combination survives, the photon's $\mathrm{U}(1)_{\mathrm{em}}$.
+
+## The Group and the Representations
+
+**The gauge algebra.** $\mathfrak{su}(2)\oplus\mathfrak u(1)$ has dimension $4$. The three $\mathrm{SU}(2)_L$ generators $\tau_a=\tfrac12\sigma_a$ obey $[\tau_a,\tau_b]=i\epsilon_{abc}\tau_c$; the hypercharge generator $Y$ commutes with them.
+
+**The fields.** The gauge fields are the four connections $W^a_\mu$ ($a=1,2,3$) and $B_\mu$, with couplings $g$ and $g_{\mathrm Y}$. The scalar is one complex doublet
+
+$$
+H=\begin{pmatrix}H^+\\ H^0\end{pmatrix},
+\qquad
+T_3(H^+)=\tfrac12,\quad T_3(H^0)=-\tfrac12,\quad
+Y_{\mathrm{hch}}=+\tfrac12 .
+$$
+
+The electric charges are $Q(H^+)=+1$ and $Q(H^0)=0$.
+
+**Why the hypercharge is $\tfrac12$.** The normalization is fixed in the Standard Model by the observed charges and by the requirement that the neutral component acquire a vacuum expectation value without breaking electromagnetism. In this category the assignment is an input; the anomaly conditions that constrain it in the parent are empty because there are no chiral spin-half fields.
+
+## The Covariant Derivative
+
+$$
+D_\mu H=\partial_\mu H+i g\,\tau_aW^a_\mu H+i g_{\mathrm Y}Y_{\mathrm{hch}}B_\mu H.
+$$
+
+On the neutral vacuum direction $H_0=(0,v/\sqrt2)^T$, $Q H_0=(T_3+Y)H_0=0$, while the orthogonal three generators act nontrivially. That alignment is the whole breaking pattern.
+
+## The Four Connections and Their Curvatures
+
+| Connection | Generator | Curvature | Coupling |
+|---|---|---|---:|
+| $W^1_\mu,W^2_\mu,W^3_\mu$ | $\tau_a=\tfrac12\sigma_a$ | $F^a_{\mu\nu}=\partial_\mu W^a_\nu-\partial_\nu W^a_\mu+g\epsilon^{abc}W^b_\mu W^c_\nu$ | $g$ |
+| $B_\mu$ | $Y$ | $B_{\mu\nu}=\partial_\mu B_\nu-\partial_\nu B_\mu$ | $g_{\mathrm Y}$ |
+
+The non-abelian curvature contains the self-interactions of the three $W$ connections; the abelian curvature has no commutator term.
+
+## The Broken Basis
+
+After symmetry breaking the neutral connections mix by the Weinberg angle,
+
+$$
+\begin{pmatrix}Z_\mu\\ A_\mu\end{pmatrix}
+=
+\begin{pmatrix}\cos\theta_W & -\sin\theta_W\\ \sin\theta_W & \cos\theta_W\end{pmatrix}
+\begin{pmatrix}W^3_\mu\\ B_\mu\end{pmatrix},
+\quad
+\cos\theta_W=\frac{g}{\sqrt{g^2+g_{\mathrm Y}^2}},
+\quad
+\sin\theta_W=\frac{g_{\mathrm Y}}{\sqrt{g^2+g_{\mathrm Y}^2}}.
+$$
+
+The charged combinations are $W^\pm_\mu=(W^1_\mu\mp iW^2_\mu)/\sqrt2$. The surviving massless field is $A_\mu$ with $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$; the massive neutral field is $Z_\mu$. The four connections are the same four fields before and after the rotation.
+
+## No Colour and No Spin-Half Content
+
+The group has no $\mathrm{SU}(3)_c$ factor, no gluon and no colour index. Its representations are the adjoint of $\mathrm{SU}(2)_L$, the singlet of $\mathrm{U}(1)_Y$, and the doublet $H$. There is no spin-half representation, so no chiral gauge anomaly sum exists; the anomaly condition is empty.
+
+## The Algebra, Normalisations and Transformation Laws
+
+The Lie algebra $\mathfrak{su}(2)\oplus\mathfrak u(1)$ has four real generators. The three $\mathrm{SU}(2)_L$ generators are $\tau_a=\tfrac12\sigma_a$ with $[\tau_a,\tau_b]=i\epsilon_{abc}\tau_c$ and $\operatorname{tr}(\tau_a\tau_b)=\tfrac12\delta_{ab}$; the hypercharge generator $Y$ commutes with all of them. A group element acts on the doublet as
+
+$$
+U(x)=\exp\!\bigl(i\alpha_a(x)\tau_a+i\beta(x)Y\bigr),
+\qquad
+H(x)\to U(x)H(x).
+$$
+
+The connection transforms as $W^a_\mu\tau_a\to U W^a_\mu\tau_a U^{-1}+\frac{i}{g}(\partial_\mu U)U^{-1}$ in the fundamental representation, and $B_\mu\to B_\mu-\frac{1}{g_{\mathrm Y}}\partial_\mu\beta$. The curvature tensors
+
+$$
+F^a_{\mu\nu}=\partial_\mu W^a_\nu-\partial_\nu W^a_\mu+g\epsilon^{abc}W^b_\mu W^c_\nu,
+\qquad
+B_{\mu\nu}=\partial_\mu B_\nu-\partial_\nu B_\mu
+$$
+
+transform homogeneously, $F^a_{\mu\nu}\tau_a\to U F^a_{\mu\nu}\tau_a U^{-1}$ and $B_{\mu\nu}\to B_{\mu\nu}$. The covariant derivative $D_\mu=\partial_\mu+i g\tau_aW^a_\mu+i g_{\mathrm Y}Y B_\mu$ transforms as $D_\mu\to U D_\mu U^{-1}$ on the doublet, so $(D_\mu H)^\dagger D^\mu H$ is invariant. These transformation laws are the definition of the gauge symmetry in the category and fix the relative sign and normalisation of the couplings.
+
+The group is non-abelian because of the $\mathrm{SU}(2)_L$ factor; its structure constants are $\epsilon_{abc}$, and the curvature contains the quadratic term $g\epsilon^{abc}W^b_\mu W^c_\nu$. The $\mathrm{U}(1)_Y$ factor is abelian, so $B_{\mu\nu}$ has no self-interaction. The direct product is a product because $Y$ commutes with $\tau_a$; there is no mixed structure constant and no mixed curvature term. The absence of a mixed term is a consequence of the group, not of a choice of parameters.
+
+## Representations, Hypercharge and Electric Charge
+
+The field representations are the adjoint $\mathbf3$ for $W^a_\mu$ (hypercharge zero), the singlet $\mathbf1$ for $B_\mu$ (hypercharge zero), and the fundamental $\mathbf2$ with $Y_{\mathrm{hch}}=\tfrac12$ for the scalar doublet. The scalar components are
+
+$$
+H=\begin{pmatrix}H^+\\ H^0\end{pmatrix},
+\qquad
+T_3(H^+)=\tfrac12,\quad T_3(H^0)=-\tfrac12,
+\qquad
+Q=T_3+Y.
+$$
+
+Thus $Q(H^+)=\tfrac12+\tfrac12=+1$ and $Q(H^0)=-\tfrac12+\tfrac12=0$. The conjugate fields have the opposite charges: $Q(H^-)=-1$, $Q(H^{0*})=0$. The neutral component $H^0$ is the only component that can acquire a real vacuum expectation value without breaking electric charge; a vacuum expectation value in $H^+$ would break $\mathrm{U}(1)_{\mathrm{em}}$ and give the photon a mass. The choice $v\ne0$ in the neutral direction therefore defines the residual symmetry.
+
+The hypercharge assignment is an input of this category. In the parent Standard Model it is selected together with the chiral fermion representations by anomaly cancellation and by the known electric charges of the matter fields. Here there are no chiral spin-half fields, so the anomaly sums vanish identically and do not constrain $Y_{\mathrm{hch}}$. The normalisation $Y_{\mathrm{hch}}=\tfrac12$ is nevertheless the one that gives the observed quark and lepton charges in the parent and gives integer charges to the scalar components through $Q=T_3+Y$; changing it would change the photon coupling and the relation between $e$, $g$ and $g_{\mathrm Y}$. In the category it is part of the definition of the particular case.
+
+## Curvatures, Signs and the Free Limit
+
+The sign conventions in $D_\mu$ and $F^a_{\mu\nu}$ are tied together. With $D_\mu=\partial_\mu+ig\tau_aW^a_\mu+ig_{\mathrm Y}YB_\mu$, one finds
+
+$$
+[D_\mu,D_\nu]H=ig\tau_aF^a_{\mu\nu}H+ig_{\mathrm Y}Y B_{\mu\nu}H,
+$$
+
+so the curvature defined above is the one that appears in the commutator. Under $g\to0$ and $g_{\mathrm Y}\to0$, the four connections become four independent abelian Maxwell fields; the covariant derivative becomes the ordinary derivative, the curvature becomes the abelian field strength, and the scalar kinetic term becomes the free kinetic term of four real massless scalars. The gauge symmetry is then absent, and the four connections have no self-interaction. At nonzero couplings the non-abelian curvature produces the two triple and four quartic gauge vertices; the abelian curvature produces no self-vertex. The gauge boson part of the action is therefore the standard Yang–Mills action for $\mathrm{SU}(2)_L$ plus Maxwell for $\mathrm{U}(1)_Y$.
+
+The scalar kinetic term contains the interactions between the connections and the doublet. Writing $H=(\phi_1+i\phi_2,\phi_3+i\phi_4)^T/\sqrt2$ and expanding $(D_\mu H)^\dagger D^\mu H$ gives quadratic terms in the connections multiplied by $\phi_i\phi_j$ and linear terms in $W^a_\mu$ multiplied by $\phi_i\partial^\mu\phi_j$. The latter are the Goldstone–vector mixing terms that vanish in unitary gauge after the Goldstone fields are eaten; the former become the vector mass matrix after $\phi_3=v$. No independent gauge-scalar coupling appears, because the entire interaction is generated by the covariant derivative.
+
+## The Broken Basis and the Residual Group
+
+After the neutral component acquires $v$, the mass matrix for the neutral connections is
+
+$$
+\mathcal M_{\mathrm N}^2=\frac{v^2}{4}
+\begin{pmatrix}
+g^2 & -g g_{\mathrm Y}\\
+-g g_{\mathrm Y} & g_{\mathrm Y}^2
+\end{pmatrix}
+$$
+
+in the $(W^3,B)$ basis. It has eigenvalues $0$ and $(g^2+g_{\mathrm Y}^2)v^2/4$. The massless eigenvector is
+
+$$
+A_\mu=\sin\theta_W W^3_\mu+\cos\theta_W B_\mu,
+\qquad
+\sin\theta_W=\frac{g_{\mathrm Y}}{\sqrt{g^2+g_{\mathrm Y}^2}},
+$$
+
+and the massive eigenvector is
+
+$$
+Z_\mu=\cos\theta_W W^3_\mu-\sin\theta_W B_\mu,
+\qquad
+M_Z=\frac{\sqrt{g^2+g_{\mathrm Y}^2}\,v}{2}.
+$$
+
+The charged combinations $W^\pm_\mu=(W^1_\mu\mp iW^2_\mu)/\sqrt2$ have mass $M_W=gv/2$. The surviving gauge transformation is generated by $Q=T_3+Y$; its coupling is
+
+$$
+e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W.
+$$
+
+The relation $M_W=M_Z\cos\theta_W$ follows from the two eigenvalues and defines the custodial parameter $\rho=M_W^2/(M_Z^2\cos^2\theta_W)=1$ at tree level. There is no independent mixing angle beyond $\theta_W$; it is fixed by the ratio of the two gauge couplings and runs only through their running.
+
+## Quantum Consistency Without Colour or Spin-Half Fields
+
+The gauge-fixing and ghost sector of the bosonic model has one ghost pair for each of the four connections in a covariant gauge, plus the standard Nielsen–Kallosh ghost if one chooses; these are unphysical anticommuting fields, not spin-half matter. They are required for the Slavnov–Taylor identity and for unitarity of the gauge-fixed amplitude, and they cancel the unphysical longitudinal and timelike polarisations. There are no matter ghosts and no colour ghosts.
+
+The perturbative gauge anomaly is absent because there are no chiral spin-half fields. The Wess–Zumino consistency condition forces any gauge anomaly to be a local dimension-four polynomial in the curvatures, and the only possible terms are the three listed in the article on the gauge identity; each coefficient is a sum over chiral fermions. With no chiral fermions all coefficients vanish. The global $\mathrm{SU}(2)_L$ anomaly is also absent in the sense that $\pi_4(\mathrm{SU}(2))=Z_2$ does not lead to a perturbative anomaly; the bosonic theory is consistent as a gauge theory. The topological structure $\pi_3(\mathrm{SU}(2))=Z$ remains and gives the sphaleron and winding-number sectors, but it does not produce a gauge anomaly without fermions.
+
+The category has no $\mathrm{SU}(3)_c$ factor: there are no colour generators, no colour-indexed connection, no colour curvature and no colour ghost. The only non-abelian structure is $\mathrm{SU}(2)_L$, with its three generators and its adjoint connection. The absence of colour also means there is no strong CP angle and no colour contribution to any beta function or thermal potential. These are not extra assumptions; they follow from the stated field content and gauge group, and they distinguish the model sharply from the parent Standard Model and from QCD.
+
+## Additional Structural Notes
+
+## Normalisation and Consistency Remarks
+
+The generator conventions used throughout the category are fixed so that the Pauli matrices $\tau^a$ obey $\tau^a\tau^b=\delta^{ab}+i\epsilon^{abc}\tau^c$ and $\operatorname{Tr}(\tau^a\tau^b)=2\delta^{ab}$, with the $\mathrm{SU}(2)_L$ generators in the fundamental representation equal to $\tau^a/2$ and the covariant derivative $D_\mu=\partial_\mu+ig(\tau^a/2)W^a_\mu+ig_{\mathrm Y}YB_\mu$. The scalar doublet has hypercharge $Y=1/2$, so its electric charge matrix is $Q=T^3+Y=\operatorname{diag}(1,0)$ in the convention where the upper component is the charged field and the lower component is neutral in the vacuum. The gauge couplings $g,g_{\mathrm Y}$ and the vacuum expectation value $v$ define the tree-level masses $M_W=gv/2$ and $M_Z=\sqrt{g^2+g_{\mathrm Y}^2}v/2$, and the electromagnetic coupling is $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$.
+
+Because the bosonic content has no chiral spin-half fields, all triangle anomaly coefficients are identically zero: there are no fermion lines to trace and no left-right hypercharge asymmetry. The only fields in loops are the gauge connections, the ghosts and the scalar doublet, and the scalar is a real representation of the gauge group in the sense that its contribution to the gauge anomaly vanishes. The theory is therefore consistent without any anomaly-cancellation condition; the price is the absence of the fermion and Yukawa sectors that the Standard Model parent supplies.
+
+## Standing
+
+This is the Standard Model's electroweak group with the color factor and spin-half content deleted. The parent treatment is [The Symmetry Group SU(2)\_L × U(1)\_Y of the Electroweak Force](the-symmetry-group-su2l-times-u1y-of-the-electroweak-force.html) and [The Electroweak Symmetry Group and the Hypercharge Assignment](the-electroweak-symmetry-group-and-the-hypercharge-assignment.html).
+
+## Checks
+
+1. $\dim(\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y)=3+1=4$.
+2. Four connections: $W^1,W^2,W^3,B$.
+3. One doublet of hypercharge $\tfrac12$, four real components.
+4. $Q=T_3+Y$: charges $+1$ and $0$.
+5. $Q H_0=0$: the vacuum preserves one $\mathrm{U}(1)$.
+6. $M_W=gv/2$, $M_Z=\sqrt{g^2+g_{\mathrm Y}^2}\,v/2$, $M_A=0$.
+7. No colour factor, no gluon and no spin-half representation.
+
+## Summary
+
+The bosonic electroweak model is an $\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$ gauge theory with four connections and one complex doublet of hypercharge $\tfrac12$. The electric charge is $Q=T_3+Y$; the neutral vacuum component is annihilated by $Q$, leaving $\mathrm{U}(1)_{\mathrm{em}}$ unbroken.
+
+The mass basis is the photon $A$, the massive $Z$ and the charged pair $W^\pm$, with $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$. The group has no colour factor and no spin-half representation.
+
+## Summary of Notation
+
+| Symbol | Meaning |
+|---|---|
+| $\tau_a$ | $\tfrac12\sigma_a$, the $\mathrm{SU}(2)_L$ generators |
+| $Y$ | Hypercharge generator |
+| $Q=T_3+Y$ | Electric charge |
+| $W^a_\mu$, $B_\mu$ | The four connections |
+| $\theta_W$ | Weinberg angle |
+| $e$ | Electromagnetic coupling |
+
+## Further Reading
+
+- [The Electroweak Symmetry Group and the Hypercharge Assignment](the-electroweak-symmetry-group-and-the-hypercharge-assignment.html). The parent's derivation.
+- [The Fields and Admissible Terms of the Bosonic Electroweak Model](the-fields-and-admissible-terms-of-the-bosonic-electroweak-model-four-vectors-one-doublet-and-the-dimension-four-list.html). The field and operator list.
+- [Bosonic Electroweak Symmetry Breaking](bosonic-electroweak-symmetry-breaking-the-doublet-the-potential-and-the-vector-boson-masses.html). The breaking and masses.

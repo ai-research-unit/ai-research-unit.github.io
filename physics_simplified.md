@@ -6276,9 +6276,9 @@ projected leaves a smaller exact display, and neither move owes an error bar. --
 
 <a href="articles_physics_simplified/the-solutions-of-the-electroweak-model-the-w-and-z-bosons-the-doublet-and-the-three-goldstones_simplified.html">The Solutions of the Electroweak Model: The $W$ and $Z$ Bosons, the Doublet and the Three Goldstones (simplified)</a>
 
-<a href="articles_physics_simplified/electroweak-symmetry-breaking-the-doublet-the-potential-and-the-vector-boson-masses_simplified.html">Electroweak Symmetry Breaking: the Doublet, the Potential and the Vector-Boson Masses (simplified)</a>
+<a href="articles_physics_simplified/electroweak-symmetry-breaking-in-the-electroweak-model-the-doublet-the-potential-and-the-vector-boson-masses_simplified.html">Electroweak Symmetry Breaking in the Electroweak Model: The Doublet, the Potential and the Vector-Boson Masses (simplified)</a>
 
-<a href="articles_physics_simplified/the-majorana-equation-in-biquaternionic-form_simplified.html">The Majorana Equation in Biquaternionic Form (simplified)</a>
+<a href="articles_physics_simplified/the-majorana-equation-in-the-electroweak-model-the-neutral-fermion-and-its-mass_simplified.html">The Majorana Equation in the Electroweak Model: The Neutral Fermion and Its Mass (simplified)</a>
 
 ### The Applications
 
@@ -6356,6 +6356,8 @@ projected leaves a smaller exact display, and neither move owes an error bar. --
 
 <a href="articles_physics_simplified/the-no-mixing-and-cp-conserving-cases-v-ckm-1-and-delta-ckm-0_simplified.html">The No-Mixing and CP-Conserving Cases: $V_{\mathrm{CKM}}=1$ and $\delta_{\mathrm{CKM}}=0$ (simplified)</a>
 
+<a href="articles_physics_simplified/the-yukawa-sector-of-the-electroweak-model-fermions-one-doublet-and-no-gauge-fields_simplified.html">The Yukawa Sector of the Electroweak Model: Fermions, One Doublet and No Gauge Fields (simplified)</a>
+
 ### Approximations
 
 <a href="articles_physics_simplified/the-classical-limit-of-the-electroweak-model-alpha-pi-and-the-width-it-deletes_simplified.html">The Classical Limit of the Electroweak Model: $\alpha/\pi$ and the Width It Deletes (simplified)</a>
@@ -6364,7 +6366,7 @@ projected leaves a smaller exact display, and neither move owes an error bar. --
 
 <a href="articles_physics_simplified/the-muon-at-gamma-29-3-one-coordinate-two-verdicts_simplified.html">The Muon at $\gamma=29.3$: One Coordinate, Two Verdicts (simplified)</a>
 
-<a href="articles_physics_simplified/nine-carriers-have-a-thomas-half-and-three-do-not-the-corner-that-needs-a-rest-frame_simplified.html">Nine Carriers Have a Thomas Half and Three Do Not: The Corner That Needs a Rest Frame (simplified)</a>
+<a href="articles_physics_simplified/nine-carriers-have-a-thomas-half-and-three-do-not-in-the-electroweak-model-the-corner-that-needs-a-rest-frame_simplified.html">Nine Carriers Have a Thomas Half and Three Do Not in the Electroweak Model: The Corner That Needs a Rest Frame (simplified)</a>
 
 <a href="articles_physics_simplified/the-composite-corner-of-the-electroweak-model-the-thomas-half-and-the-neutral-current_simplified.html">The Composite Corner of the Electroweak Model: The Thomas Half and the Neutral Current (simplified)</a>
 
@@ -6425,7 +6427,7 @@ projected leaves a smaller exact display, and neither move owes an error bar. --
 
 <a href="articles_physics_simplified/the-solutions-of-the-bosonic-electroweak-model-the-w-and-z-bosons-the-doublet-and-the-three-goldstones_simplified.html">The Solutions of the Bosonic Electroweak Model: The $W$ and $Z$ Bosons, the Doublet and the Three Goldstones (simplified)</a>
 
-<a href="articles_physics_simplified/electroweak-symmetry-breaking-the-doublet-the-potential-and-the-vector-boson-masses_simplified.html">Electroweak Symmetry Breaking: the Doublet, the Potential and the Vector-Boson Masses (simplified)</a>
+<a href="articles_physics_simplified/bosonic-electroweak-symmetry-breaking-the-doublet-the-potential-and-the-vector-boson-masses_simplified.html">Bosonic Electroweak Symmetry Breaking: The Doublet, the Potential and the Vector-Boson Masses (simplified)</a>
 
 <a href="articles_physics_simplified/the-sphaleron-in-the-bosonic-electroweak-model-the-barrier-without-fermions_simplified.html">The Sphaleron in the Bosonic Electroweak Model: The Barrier Without Fermions (simplified)</a>
 
@@ -6441,7 +6443,7 @@ projected leaves a smaller exact display, and neither move owes an error bar. --
 
 <a href="articles_physics_simplified/the-promotion-of-the-bosonic-electroweak-system-the-gauge-fixed-action-the-ghosts-and-the-five-propagators_simplified.html">The Promotion of the Bosonic Electroweak System: The Gauge-Fixed Action, the Ghosts and the Five Propagators (simplified)</a>
 
-<a href="articles_physics_simplified/the-quantum-apparatus-of-the-electroweak-particular-cases-five-propagators-four-ghost-pairs-and-one-parameter_simplified.html">The Quantum Apparatus of the Electroweak Particular Cases: Five Propagators, Four Ghost Pairs and One Parameter (simplified)</a>
+<a href="articles_physics_simplified/the-quantum-apparatus-of-the-bosonic-electroweak-model-five-propagators-four-ghost-pairs-and-one-parameter_simplified.html">The Quantum Apparatus of the Bosonic Electroweak Model: Five Propagators, Four Ghost Pairs and One Parameter (simplified)</a>
 
 ### The Chain
 
@@ -6493,7 +6495,7 @@ projected leaves a smaller exact display, and neither move owes an error bar. --
 
 <a href="articles_physics_simplified/the-particular-cases-of-the-bosonic-electroweak-model-charged-proca-the-higgs-sector-and-the-free-bosonic-layer_simplified.html">The Particular Cases of the Bosonic Electroweak Model: Charged Proca, the Higgs Sector and the Free Bosonic Layer (simplified)</a>
 
-<a href="articles_physics_simplified/the-charged-proca-case-w-coupled-to-a-without-z-and-the-higgs_simplified.html">The Charged Proca Case: $W^\pm$ Coupled to $A$ Without $Z$ and the Higgs (simplified)</a>
+<a href="articles_physics_simplified/the-charged-proca-case-in-the-bosonic-electroweak-model-w-coupled-to-a-without-z-and-the-higgs_simplified.html">The Charged Proca Case in the Bosonic Electroweak Model: $W^\pm$ Coupled to $A$ Without $Z$ and the Higgs (simplified)</a>
 
 <a href="articles_physics_simplified/the-higgs-sector-one-real-scalar-without-gauge-fields_simplified.html">The Higgs Sector: One Real Scalar Without Gauge Fields (simplified)</a>
 
@@ -6522,153 +6524,7 @@ projected leaves a smaller exact display, and neither move owes an error bar. --
 <a href="articles_physics_simplified/the-stability-of-the-potential-the-bosonic-one-loop-effective-potential_simplified.html">The Stability of the Potential: The Bosonic One-Loop Effective Potential (simplified)</a>
 
 
-## Biquaternion Universe QCD+QED
-
-<!-- particular case of the Standard Model: the strong and electromagnetic sectors together, with the weak sector deleted. Keeps the gluon octet, the photon, nine charged fermions with colour, the six quark masses, three charged-lepton masses and the theta term; no scalar; twelve parameters. Twenty-one sections in the common order, with one synthesis article per section. -->
-
-### Origin of the Model
-
-<a href="articles_physics_simplified/origin-of-the-model-the-strong-electromagnetic-projection-and-the-deletion-of-the-weak-sector_simplified.html">Origin of the Model: The Strong-Electromagnetic Projection and the Deletion of the Weak Sector (simplified)</a>
-
-### Fields, Representations and Admissible Terms
-
-<a href="articles_physics_simplified/the-fields-and-admissible-terms-of-qcd-plus-qed-the-octet-the-photon-the-triplet-and-the-dimension-four-list_simplified.html">The Fields and Admissible Terms of QCD+QED: The Octet, the Photon, the Triplet and the Dimension-Four List (simplified)</a>
-
-<a href="articles_physics_simplified/the-symmetry-group-su-3-c-x-u-1-em-of-qcd-plus-qed-two-factors-two-couplings-and-one-charge-matrix_simplified.html">The Symmetry Group SU(3)_c × U(1)_em of QCD+QED: Two Factors, Two Couplings and One Charge Matrix (simplified)</a>
-
-<a href="articles_physics_simplified/the-content-and-coefficients-of-qcd-plus-qed-nine-vectors-nine-charged-fermions-and-twelve-parameters_simplified.html">The Content and Coefficients of QCD+QED: Nine Vectors, Nine Charged Fermions and Twelve Parameters (simplified)</a>
-
-### The Density and the Action from the Force
-
-<a href="articles_physics_simplified/the-density-and-the-action-of-qcd-plus-qed-two-curvatures-one-dirac-term-and-the-theta-term_simplified.html">The Density and the Action of QCD+QED: Two Curvatures, One Dirac Term and the Theta Term (simplified)</a>
-
-<a href="articles_physics_simplified/the-gauge-self-interactions-of-qcd-plus-qed-the-gluon-triple-and-quartic-vertices-and-no-photon-self-coupling_simplified.html">The Gauge Self-Interactions of QCD+QED: The Gluon Triple and Quartic Vertices and No Photon Self-Coupling (simplified)</a>
-
-<a href="articles_physics_simplified/the-complete-lagrangian-density-of-qcd-plus-qed_simplified.html">The Complete Lagrangian Density of QCD+QED (simplified)</a>
-
-### The Field Equation
-
-<a href="articles_physics_simplified/the-field-equation-of-qcd-plus-qed-yang-mills-with-a-colour-current-and-maxwell-with-an-electric-current_simplified.html">The Field Equation of QCD+QED: Yang–Mills with a Colour Current and Maxwell with an Electric Current (simplified)</a>
-
-### The Solutions
-
-<a href="articles_physics_simplified/the-solutions-of-qcd-plus-qed-instantons-the-theta-vacuum-and-the-coulomb-field_simplified.html">The Solutions of QCD+QED: Instantons, the Theta Vacuum and the Coulomb Field (simplified)</a>
-
-<a href="articles_physics_simplified/the-classical-solutions-of-qcd-plus-qed-plane-waves-coulomb-fields-and-the-non-abelian-vacuum_simplified.html">The Classical Solutions of QCD+QED: Plane Waves, Coulomb Fields and the Non-Abelian Vacuum (simplified)</a>
-
-### The Applications
-
-<a href="articles_physics_simplified/the-applications-of-qcd-plus-qed-the-parton-model-jets-and-hadron-structure_simplified.html">The Applications of QCD+QED: The Parton Model, Jets and Hadron Structure (simplified)</a>
-
-<a href="articles_physics_simplified/the-applications-of-qcd-plus-qed-bound-states-compton-scattering-and-radiative-corrections_simplified.html">The Applications of QCD+QED: Bound States, Compton Scattering and Radiative Corrections (simplified)</a>
-
-### The Force on a Trajectory from the Guidance Equation
-
-<a href="articles_physics_simplified/the-force-on-a-trajectory-in-qcd-plus-qed-the-wong-equation-and-the-lorentz-force-together_simplified.html">The Force on a Trajectory in QCD+QED: The Wong Equation and the Lorentz Force Together (simplified)</a>
-
-<a href="articles_physics_simplified/the-quark-trajectory-in-qcd-plus-qed-colour-precession-and-electric-acceleration_simplified.html">The Quark Trajectory in QCD+QED: Colour Precession and Electric Acceleration (simplified)</a>
-
-### The Promotion
-
-<a href="articles_physics_simplified/the-promotion-of-the-quark-gluon-photon-system-mode-expansions-gauge-fixing-and-the-ghosts_simplified.html">The Promotion of the Quark-Gluon-Photon System: Mode Expansions, Gauge Fixing and the Ghosts (simplified)</a>
-
-### The Chain
-
-<a href="articles_physics_simplified/the-chain-of-qcd-plus-qed-the-generating-functional-the-colour-and-electric-traces-and-the-cross-section_simplified.html">The Chain of QCD+QED: The Generating Functional, the Colour and Electric Traces and the Cross Section (simplified)</a>
-
-### The Diagram and the Cross Section
-
-<a href="articles_physics_simplified/the-qcd-plus-qed-feynman-rules-three-propagators-the-quark-gluon-and-quark-photon-vertices-and-the-tree-amplitudes_simplified.html">The QCD+QED Feynman Rules: Three Propagators, the Quark-Gluon and Quark-Photon Vertices and the Tree Amplitudes (simplified)</a>
-
-<a href="articles_physics_simplified/the-tree-amplitudes-of-qcd-plus-qed-quark-scattering-compton-scattering-and-pair-annihilation_simplified.html">The Tree Amplitudes of QCD+QED: Quark Scattering, Compton Scattering and Pair Annihilation (simplified)</a>
-
-### The Regulator and the Subtraction
-
-<a href="articles_physics_simplified/the-regulator-and-the-subtraction-of-qcd-plus-qed-the-lattice-the-ward-identity-and-the-slavnov-taylor-identity_simplified.html">The Regulator and the Subtraction of QCD+QED: The Lattice, the Ward Identity and the Slavnov–Taylor Identity (simplified)</a>
-
-<a href="articles_physics_simplified/the-counterterms-of-qcd-plus-qed-two-couplings-nine-masses-and-the-theta-term_simplified.html">The Counterterms of QCD+QED: Two Couplings, Nine Masses and the Theta Term (simplified)</a>
-
-### The One-Loop Coefficient
-
-<a href="articles_physics_simplified/the-one-loop-coefficient-of-qcd-plus-qed-the-two-beta-functions-the-sign-of-b-0-and-the-screening-of-alpha_simplified.html">The One-Loop Coefficient of QCD+QED: The Two Beta Functions, the Sign of $b_0$ and the Screening of $\alpha$ (simplified)</a>
-
-<a href="articles_physics_simplified/the-mixed-one-loop-contributions-quark-loops-in-the-photon-self-energy-and-charged-loop-corrections-to-the-gluon_simplified.html">The Mixed One-Loop Contributions: Quark Loops in the Photon Self-Energy and Charged-Loop Corrections to the Gluon (simplified)</a>
-
-### What the Coefficient Is For
-
-<a href="articles_physics_simplified/what-the-coefficient-is-for-in-qcd-plus-qed-asymptotic-freedom-the-running-of-alpha-and-the-scale_simplified.html">What the Coefficient Is For in QCD+QED: Asymptotic Freedom, the Running of $\alpha$ and the Scale (simplified)</a>
-
-### The Effective Theory
-
-<a href="articles_physics_simplified/the-effective-theory-of-qcd-plus-qed-chiral-perturbation-theory-euler-heisenberg-and-the-matching-at-the-decoupling-scale_simplified.html">The Effective Theory of QCD+QED: Chiral Perturbation Theory, Euler–Heisenberg and the Matching at the Decoupling Scale (simplified)</a>
-
-<a href="articles_physics_simplified/the-threshold-scales-of-qcd-plus-qed-the-electron-threshold-and-the-qcd-scale_simplified.html">The Threshold Scales of QCD+QED: The Electron Threshold and the QCD Scale (simplified)</a>
-
-### The Gauge Promotion, the Anomaly and the Axioms
-
-<a href="articles_physics_simplified/the-gauge-identity-the-anomaly-and-the-axioms-of-qcd-plus-qed_simplified.html">The Gauge Identity, the Anomaly and the Axioms of QCD+QED (simplified)</a>
-
-### From the Element to the Fluid Equations
-
-<a href="articles_physics_simplified/the-qcd-plus-qed-fluid-the-gluon-quark-photon-and-charged-lepton-charts-and-the-multi-fluid-rule_simplified.html">The QCD+QED Fluid: The Gluon, Quark, Photon and Charged-Lepton Charts and the Multi-Fluid Rule (simplified)</a>
-
-### From the Fluid Equations to the Thermodynamic Equations
-
-<a href="articles_physics_simplified/the-qcd-plus-qed-thermodynamics-the-quark-gluon-plasma-the-pair-plasma-and-the-equation-of-state_simplified.html">The QCD+QED Thermodynamics: The Quark-Gluon Plasma, the Pair Plasma and the Equation of State (simplified)</a>
-
-### The Informational Sector: Multi-Qubit Composition, Entanglement and Entropy
-
-<a href="articles_physics_simplified/the-informational-sector-in-qcd-plus-qed-colour-confinement-charge-superselection-and-the-loss-of-partonic-information_simplified.html">The Informational Sector in QCD+QED: Colour Confinement, Charge Superselection and the Loss of Partonic Information (simplified)</a>
-
-### Neighbouring Objects, Deformations and Branches Not Taken
-
-<a href="articles_physics_simplified/the-neighbouring-objects-of-qcd-plus-qed-pure-qcd-pure-quantum-electrodynamics-and-the-standard-model_simplified.html">The Neighbouring Objects of QCD+QED: Pure QCD, Pure Quantum Electrodynamics and the Standard Model (simplified)</a>
-
-<a href="articles_physics_simplified/branches-not-taken-in-qcd-plus-qed-a-scalar-sector-weak-currents-and-the-ckm-matrix_simplified.html">Branches Not Taken in QCD+QED: A Scalar Sector, Weak Currents and the CKM Matrix (simplified)</a>
-
-<a href="articles_physics_simplified/deformations-of-qcd-plus-qed-adding-a-scalar-adding-a-weak-boson-and-the-return-to-the-standard-model_simplified.html">Deformations of QCD+QED: Adding a Scalar, Adding a Weak Boson and the Return to the Standard Model (simplified)</a>
-
-### The Particular Cases
-
-<a href="articles_physics_simplified/the-particular-cases-of-qcd-plus-qed-pure-yang-mills-quantum-electrodynamics-and-the-free-layer_simplified.html">The Particular Cases of QCD+QED: Pure Yang–Mills, Quantum Electrodynamics and the Free Layer (simplified)</a>
-
-<a href="articles_physics_simplified/the-pure-yang-mills-case-the-gluon-octet-without-quarks_simplified.html">The Pure Yang–Mills Case: The Gluon Octet Without Quarks (simplified)</a>
-
-<a href="articles_physics_simplified/the-quantum-electrodynamics-case-the-photon-quarks-and-charged-leptons-without-gluons_simplified.html">The Quantum Electrodynamics Case: The Photon, Quarks and Charged Leptons Without Gluons (simplified)</a>
-
-<a href="articles_physics_simplified/the-free-layer-of-qcd-plus-qed-one-photon-eight-gluons-and-nine-charged-fermions_simplified.html">The Free Layer of QCD+QED: One Photon, Eight Gluons and Nine Charged Fermions (simplified)</a>
-
-<a href="articles_physics_simplified/the-quenched-and-theta-zero-cases-one-fermion-loop-removed-and-cp-conserving-qcd-plus-qed_simplified.html">The Quenched and Theta-Zero Cases: One Fermion Loop Removed and CP-Conserving QCD+QED (simplified)</a>
-
-### Approximations
-
-<a href="articles_physics_simplified/the-classical-limit-of-qcd-plus-qed-two-couplings-two-loop-weights-and-one-budget_simplified.html">The Classical Limit of QCD+QED: Two Couplings, Two Loop Weights and One Budget (simplified)</a>
-
-<a href="articles_physics_simplified/the-non-relativistic-corner-of-qcd-plus-qed-colour-coulomb-positronium-and-the-integrated-out-positron_simplified.html">The Non-Relativistic Corner of QCD+QED: Colour–Coulomb, Positronium and the Integrated-Out Positron (simplified)</a>
-
-<a href="articles_physics_simplified/the-composite-corner-of-qcd-plus-qed-thomas-precession-and-wong-s-equation_simplified.html">The Composite Corner of QCD+QED: Thomas Precession and Wong's Equation (simplified)</a>
-
-<a href="articles_physics_simplified/the-short-wavelength-corner-of-qcd-plus-qed-the-photon-the-parton-and-the-wilson-line_simplified.html">The Short-Wavelength Corner of QCD+QED: The Photon, the Parton and the Wilson Line (simplified)</a>
-
-<a href="articles_physics_simplified/the-decoupling-corner-of-qcd-plus-qed-the-electron-threshold-and-the-qcd-scale_simplified.html">The Decoupling Corner of QCD+QED: The Electron Threshold and the QCD Scale (simplified)</a>
-
-<a href="articles_physics_simplified/the-large-n-corner-of-qcd-plus-qed-colour-at-n-3-and-the-abelian-limit_simplified.html">The Large-$N$ Corner of QCD+QED: Colour at $N=3$ and the Abelian Limit (simplified)</a>
-
-<a href="articles_physics_simplified/the-strong-coupling-corner-of-qcd-plus-qed-confinement-and-the-chiral-condensate_simplified.html">The Strong-Coupling Corner of QCD+QED: Confinement and the Chiral Condensate (simplified)</a>
-
-<a href="articles_physics_simplified/the-two-scales-of-qcd-plus-qed-lambda-qcd-and-m-e-in-one-category_simplified.html">The Two Scales of QCD+QED: $\Lambda_{\mathrm{QCD}}$ and $m_e$ in One Category (simplified)</a>
-
-<a href="articles_physics_simplified/the-colour-coulomb-potential-at-n-3-c-f-4-3-and-the-octet-repulsion_simplified.html">The Colour–Coulomb Potential at $N=3$: $C_F=4/3$ and the Octet Repulsion (simplified)</a>
-
-<a href="articles_physics_simplified/the-hyperfine-splitting-as-a-corner-only-number_simplified.html">The Hyperfine Splitting as a Corner-Only Number (simplified)</a>
-
-<a href="articles_physics_simplified/the-photon-gas-and-the-pair-plasma-at-finite-temperature_simplified.html">The Photon Gas and the Pair Plasma at Finite Temperature (simplified)</a>
-
-<a href="articles_physics_simplified/the-running-of-the-two-couplings-thresholds-and-the-piecewise-coupling_simplified.html">The Running of the Two Couplings: Thresholds and the Piecewise Coupling (simplified)</a>
-
-<a href="articles_physics_simplified/the-angle-the-classical-limit-cannot-see-why-theta-is-a-total-derivative-until-the-loop_simplified.html">The Angle the Classical Limit Cannot See: Why $\theta$ Is a Total Derivative Until the Loop (simplified)</a>
-
-## Biquaternion Universe Quantum Chromodynamics
+## Biquaternion Universe Quantum Chromodynamics (QCD)
 
 <!-- the strong sector written as a model of its own: one simple non-abelian group, the octet and the triplet
      outside the algebra, six flavours, and one angle. The category is the dimension-four display after the
@@ -7101,7 +6957,7 @@ projected leaves a smaller exact display, and neither move owes an error bar. --
 <a href="articles_physics_simplified/why-the-angle-is-a-parameter-and-not-a-corner_simplified.html">Why the Angle Is a Parameter and Not a Corner (simplified)</a>
 <!-- the density and the action from the force: $\theta$ is bounded below $10^{-10}$ by the neutron's electric dipole moment and is still not a coordinate: an angle with a bound is a value, and its smallness is a fact about the vacuum rather than a knob a process turns. -->
 
-## Biquaternion Universe Quantum Electrodynamics
+## Biquaternion Universe Quantum Electrodynamics (QED)
 
 <!-- the electromagnetic sector written as a model of its own: one abelian group, one massless vector, the
      charged fermions as sources, and an optional charged scalar. The category is the display after the
@@ -7579,6 +7435,152 @@ projected leaves a smaller exact display, and neither move owes an error bar. --
 
 <a href="articles_physics_simplified/the-photon-gas-at-dimension-eight-alpha-squared-t-over-m-e-to-the-fourth-and-the-casimir-coefficient_simplified.html">The Photon Gas at Dimension Eight: $\alpha^2(T/m_e)^4$ and the Casimir Coefficient (simplified)</a>
 <!-- from the fluid equations to the thermodynamic equations: Stefan--Boltzmann acquires a relative correction of order $\alpha^2(T/m_e)^4$, and the Casimir free energy is the same coefficient at $T\to0$; the corner's thermodynamics is the free photon gas plus one number, and that number is the corner's. -->
+
+## Biquaternion Universe Quantum Chromodynamics with Electrodynamics (QCD+QED)
+
+<!-- particular case of the Standard Model: the strong and electromagnetic sectors together, with the weak sector deleted. Keeps the gluon octet, the photon, nine charged fermions with colour, the six quark masses, three charged-lepton masses and the theta term; no scalar; twelve parameters. Twenty-one sections in the common order, with one synthesis article per section. -->
+
+### Origin of the Model
+
+<a href="articles_physics_simplified/origin-of-the-model-the-strong-electromagnetic-projection-and-the-deletion-of-the-weak-sector_simplified.html">Origin of the Model: The Strong-Electromagnetic Projection and the Deletion of the Weak Sector (simplified)</a>
+
+### Fields, Representations and Admissible Terms
+
+<a href="articles_physics_simplified/the-fields-and-admissible-terms-of-qcd-plus-qed-the-octet-the-photon-the-triplet-and-the-dimension-four-list_simplified.html">The Fields and Admissible Terms of QCD+QED: The Octet, the Photon, the Triplet and the Dimension-Four List (simplified)</a>
+
+<a href="articles_physics_simplified/the-symmetry-group-su-3-c-x-u-1-em-of-qcd-plus-qed-two-factors-two-couplings-and-one-charge-matrix_simplified.html">The Symmetry Group SU(3)_c × U(1)_em of QCD+QED: Two Factors, Two Couplings and One Charge Matrix (simplified)</a>
+
+<a href="articles_physics_simplified/the-content-and-coefficients-of-qcd-plus-qed-nine-vectors-nine-charged-fermions-and-twelve-parameters_simplified.html">The Content and Coefficients of QCD+QED: Nine Vectors, Nine Charged Fermions and Twelve Parameters (simplified)</a>
+
+### The Density and the Action from the Force
+
+<a href="articles_physics_simplified/the-density-and-the-action-of-qcd-plus-qed-two-curvatures-one-dirac-term-and-the-theta-term_simplified.html">The Density and the Action of QCD+QED: Two Curvatures, One Dirac Term and the Theta Term (simplified)</a>
+
+<a href="articles_physics_simplified/the-gauge-self-interactions-of-qcd-plus-qed-the-gluon-triple-and-quartic-vertices-and-no-photon-self-coupling_simplified.html">The Gauge Self-Interactions of QCD+QED: The Gluon Triple and Quartic Vertices and No Photon Self-Coupling (simplified)</a>
+
+<a href="articles_physics_simplified/the-complete-lagrangian-density-of-qcd-plus-qed_simplified.html">The Complete Lagrangian Density of QCD+QED (simplified)</a>
+
+### The Field Equation
+
+<a href="articles_physics_simplified/the-field-equation-of-qcd-plus-qed-yang-mills-with-a-colour-current-and-maxwell-with-an-electric-current_simplified.html">The Field Equation of QCD+QED: Yang–Mills with a Colour Current and Maxwell with an Electric Current (simplified)</a>
+
+### The Solutions
+
+<a href="articles_physics_simplified/the-solutions-of-qcd-plus-qed-instantons-the-theta-vacuum-and-the-coulomb-field_simplified.html">The Solutions of QCD+QED: Instantons, the Theta Vacuum and the Coulomb Field (simplified)</a>
+
+<a href="articles_physics_simplified/the-classical-solutions-of-qcd-plus-qed-plane-waves-coulomb-fields-and-the-non-abelian-vacuum_simplified.html">The Classical Solutions of QCD+QED: Plane Waves, Coulomb Fields and the Non-Abelian Vacuum (simplified)</a>
+
+### The Applications
+
+<a href="articles_physics_simplified/the-applications-of-qcd-plus-qed-the-parton-model-jets-and-hadron-structure_simplified.html">The Applications of QCD+QED: The Parton Model, Jets and Hadron Structure (simplified)</a>
+
+<a href="articles_physics_simplified/the-applications-of-qcd-plus-qed-bound-states-compton-scattering-and-radiative-corrections_simplified.html">The Applications of QCD+QED: Bound States, Compton Scattering and Radiative Corrections (simplified)</a>
+
+### The Force on a Trajectory from the Guidance Equation
+
+<a href="articles_physics_simplified/the-force-on-a-trajectory-in-qcd-plus-qed-the-wong-equation-and-the-lorentz-force-together_simplified.html">The Force on a Trajectory in QCD+QED: The Wong Equation and the Lorentz Force Together (simplified)</a>
+
+<a href="articles_physics_simplified/the-quark-trajectory-in-qcd-plus-qed-colour-precession-and-electric-acceleration_simplified.html">The Quark Trajectory in QCD+QED: Colour Precession and Electric Acceleration (simplified)</a>
+
+### The Promotion
+
+<a href="articles_physics_simplified/the-promotion-of-the-quark-gluon-photon-system-mode-expansions-gauge-fixing-and-the-ghosts_simplified.html">The Promotion of the Quark-Gluon-Photon System: Mode Expansions, Gauge Fixing and the Ghosts (simplified)</a>
+
+### The Chain
+
+<a href="articles_physics_simplified/the-chain-of-qcd-plus-qed-the-generating-functional-the-colour-and-electric-traces-and-the-cross-section_simplified.html">The Chain of QCD+QED: The Generating Functional, the Colour and Electric Traces and the Cross Section (simplified)</a>
+
+### The Diagram and the Cross Section
+
+<a href="articles_physics_simplified/the-qcd-plus-qed-feynman-rules-three-propagators-the-quark-gluon-and-quark-photon-vertices-and-the-tree-amplitudes_simplified.html">The QCD+QED Feynman Rules: Three Propagators, the Quark-Gluon and Quark-Photon Vertices and the Tree Amplitudes (simplified)</a>
+
+<a href="articles_physics_simplified/the-tree-amplitudes-of-qcd-plus-qed-quark-scattering-compton-scattering-and-pair-annihilation_simplified.html">The Tree Amplitudes of QCD+QED: Quark Scattering, Compton Scattering and Pair Annihilation (simplified)</a>
+
+### The Regulator and the Subtraction
+
+<a href="articles_physics_simplified/the-regulator-and-the-subtraction-of-qcd-plus-qed-the-lattice-the-ward-identity-and-the-slavnov-taylor-identity_simplified.html">The Regulator and the Subtraction of QCD+QED: The Lattice, the Ward Identity and the Slavnov–Taylor Identity (simplified)</a>
+
+<a href="articles_physics_simplified/the-counterterms-of-qcd-plus-qed-two-couplings-nine-masses-and-the-theta-term_simplified.html">The Counterterms of QCD+QED: Two Couplings, Nine Masses and the Theta Term (simplified)</a>
+
+### The One-Loop Coefficient
+
+<a href="articles_physics_simplified/the-one-loop-coefficient-of-qcd-plus-qed-the-two-beta-functions-the-sign-of-b-0-and-the-screening-of-alpha_simplified.html">The One-Loop Coefficient of QCD+QED: The Two Beta Functions, the Sign of $b_0$ and the Screening of $\alpha$ (simplified)</a>
+
+<a href="articles_physics_simplified/the-mixed-one-loop-contributions-quark-loops-in-the-photon-self-energy-and-charged-loop-corrections-to-the-gluon_simplified.html">The Mixed One-Loop Contributions: Quark Loops in the Photon Self-Energy and Charged-Loop Corrections to the Gluon (simplified)</a>
+
+### What the Coefficient Is For
+
+<a href="articles_physics_simplified/what-the-coefficient-is-for-in-qcd-plus-qed-asymptotic-freedom-the-running-of-alpha-and-the-scale_simplified.html">What the Coefficient Is For in QCD+QED: Asymptotic Freedom, the Running of $\alpha$ and the Scale (simplified)</a>
+
+### The Effective Theory
+
+<a href="articles_physics_simplified/the-effective-theory-of-qcd-plus-qed-chiral-perturbation-theory-euler-heisenberg-and-the-matching-at-the-decoupling-scale_simplified.html">The Effective Theory of QCD+QED: Chiral Perturbation Theory, Euler–Heisenberg and the Matching at the Decoupling Scale (simplified)</a>
+
+<a href="articles_physics_simplified/the-threshold-scales-of-qcd-plus-qed-the-electron-threshold-and-the-qcd-scale_simplified.html">The Threshold Scales of QCD+QED: The Electron Threshold and the QCD Scale (simplified)</a>
+
+### The Gauge Promotion, the Anomaly and the Axioms
+
+<a href="articles_physics_simplified/the-gauge-identity-the-anomaly-and-the-axioms-of-qcd-plus-qed_simplified.html">The Gauge Identity, the Anomaly and the Axioms of QCD+QED (simplified)</a>
+
+### From the Element to the Fluid Equations
+
+<a href="articles_physics_simplified/the-qcd-plus-qed-fluid-the-gluon-quark-photon-and-charged-lepton-charts-and-the-multi-fluid-rule_simplified.html">The QCD+QED Fluid: The Gluon, Quark, Photon and Charged-Lepton Charts and the Multi-Fluid Rule (simplified)</a>
+
+### From the Fluid Equations to the Thermodynamic Equations
+
+<a href="articles_physics_simplified/the-qcd-plus-qed-thermodynamics-the-quark-gluon-plasma-the-pair-plasma-and-the-equation-of-state_simplified.html">The QCD+QED Thermodynamics: The Quark-Gluon Plasma, the Pair Plasma and the Equation of State (simplified)</a>
+
+### The Informational Sector: Multi-Qubit Composition, Entanglement and Entropy
+
+<a href="articles_physics_simplified/the-informational-sector-in-qcd-plus-qed-colour-confinement-charge-superselection-and-the-loss-of-partonic-information_simplified.html">The Informational Sector in QCD+QED: Colour Confinement, Charge Superselection and the Loss of Partonic Information (simplified)</a>
+
+### Neighbouring Objects, Deformations and Branches Not Taken
+
+<a href="articles_physics_simplified/the-neighbouring-objects-of-qcd-plus-qed-pure-qcd-pure-quantum-electrodynamics-and-the-standard-model_simplified.html">The Neighbouring Objects of QCD+QED: Pure QCD, Pure Quantum Electrodynamics and the Standard Model (simplified)</a>
+
+<a href="articles_physics_simplified/branches-not-taken-in-qcd-plus-qed-a-scalar-sector-weak-currents-and-the-ckm-matrix_simplified.html">Branches Not Taken in QCD+QED: A Scalar Sector, Weak Currents and the CKM Matrix (simplified)</a>
+
+<a href="articles_physics_simplified/deformations-of-qcd-plus-qed-adding-a-scalar-adding-a-weak-boson-and-the-return-to-the-standard-model_simplified.html">Deformations of QCD+QED: Adding a Scalar, Adding a Weak Boson and the Return to the Standard Model (simplified)</a>
+
+### The Particular Cases
+
+<a href="articles_physics_simplified/the-particular-cases-of-qcd-plus-qed-pure-yang-mills-quantum-electrodynamics-and-the-free-layer_simplified.html">The Particular Cases of QCD+QED: Pure Yang–Mills, Quantum Electrodynamics and the Free Layer (simplified)</a>
+
+<a href="articles_physics_simplified/the-pure-yang-mills-case-the-gluon-octet-without-quarks_simplified.html">The Pure Yang–Mills Case: The Gluon Octet Without Quarks (simplified)</a>
+
+<a href="articles_physics_simplified/the-quantum-electrodynamics-case-the-photon-quarks-and-charged-leptons-without-gluons_simplified.html">The Quantum Electrodynamics Case: The Photon, Quarks and Charged Leptons Without Gluons (simplified)</a>
+
+<a href="articles_physics_simplified/the-free-layer-of-qcd-plus-qed-one-photon-eight-gluons-and-nine-charged-fermions_simplified.html">The Free Layer of QCD+QED: One Photon, Eight Gluons and Nine Charged Fermions (simplified)</a>
+
+<a href="articles_physics_simplified/the-quenched-and-theta-zero-cases-one-fermion-loop-removed-and-cp-conserving-qcd-plus-qed_simplified.html">The Quenched and Theta-Zero Cases: One Fermion Loop Removed and CP-Conserving QCD+QED (simplified)</a>
+
+### Approximations
+
+<a href="articles_physics_simplified/the-classical-limit-of-qcd-plus-qed-two-couplings-two-loop-weights-and-one-budget_simplified.html">The Classical Limit of QCD+QED: Two Couplings, Two Loop Weights and One Budget (simplified)</a>
+
+<a href="articles_physics_simplified/the-non-relativistic-corner-of-qcd-plus-qed-colour-coulomb-positronium-and-the-integrated-out-positron_simplified.html">The Non-Relativistic Corner of QCD+QED: Colour–Coulomb, Positronium and the Integrated-Out Positron (simplified)</a>
+
+<a href="articles_physics_simplified/the-composite-corner-of-qcd-plus-qed-thomas-precession-and-wong-s-equation_simplified.html">The Composite Corner of QCD+QED: Thomas Precession and Wong's Equation (simplified)</a>
+
+<a href="articles_physics_simplified/the-short-wavelength-corner-of-qcd-plus-qed-the-photon-the-parton-and-the-wilson-line_simplified.html">The Short-Wavelength Corner of QCD+QED: The Photon, the Parton and the Wilson Line (simplified)</a>
+
+<a href="articles_physics_simplified/the-decoupling-corner-of-qcd-plus-qed-the-electron-threshold-and-the-qcd-scale_simplified.html">The Decoupling Corner of QCD+QED: The Electron Threshold and the QCD Scale (simplified)</a>
+
+<a href="articles_physics_simplified/the-large-n-corner-of-qcd-plus-qed-colour-at-n-3-and-the-abelian-limit_simplified.html">The Large-$N$ Corner of QCD+QED: Colour at $N=3$ and the Abelian Limit (simplified)</a>
+
+<a href="articles_physics_simplified/the-strong-coupling-corner-of-qcd-plus-qed-confinement-and-the-chiral-condensate_simplified.html">The Strong-Coupling Corner of QCD+QED: Confinement and the Chiral Condensate (simplified)</a>
+
+<a href="articles_physics_simplified/the-two-scales-of-qcd-plus-qed-lambda-qcd-and-m-e-in-one-category_simplified.html">The Two Scales of QCD+QED: $\Lambda_{\mathrm{QCD}}$ and $m_e$ in One Category (simplified)</a>
+
+<a href="articles_physics_simplified/the-colour-coulomb-potential-at-n-3-c-f-4-3-and-the-octet-repulsion_simplified.html">The Colour–Coulomb Potential at $N=3$: $C_F=4/3$ and the Octet Repulsion (simplified)</a>
+
+<a href="articles_physics_simplified/the-hyperfine-splitting-as-a-corner-only-number_simplified.html">The Hyperfine Splitting as a Corner-Only Number (simplified)</a>
+
+<a href="articles_physics_simplified/the-photon-gas-and-the-pair-plasma-at-finite-temperature_simplified.html">The Photon Gas and the Pair Plasma at Finite Temperature (simplified)</a>
+
+<a href="articles_physics_simplified/the-running-of-the-two-couplings-thresholds-and-the-piecewise-coupling_simplified.html">The Running of the Two Couplings: Thresholds and the Piecewise Coupling (simplified)</a>
+
+<a href="articles_physics_simplified/the-angle-the-classical-limit-cannot-see-in-qcd-plus-qed-why-theta-is-a-total-derivative-until-the-loop_simplified.html">The Angle the Classical Limit Cannot See in QCD+QED: Why $\theta$ Is a Total Derivative Until the Loop (simplified)</a>
 
 ## Biquaternion Universe Gravity and Cosmology
 

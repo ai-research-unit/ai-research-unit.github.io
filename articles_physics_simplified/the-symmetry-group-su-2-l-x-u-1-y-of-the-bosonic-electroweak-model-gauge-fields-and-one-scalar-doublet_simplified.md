@@ -1,0 +1,34 @@
+# __The Symmetry Group SU(2)_L × U(1)_Y of the Bosonic Electroweak Model: Gauge Fields and One Scalar Doublet__ (simplified)
+
+----> <a href="../articles_physics/the-symmetry-group-su-2-l-x-u-1-y-of-the-bosonic-electroweak-model-gauge-fields-and-one-scalar-doublet.html">Full version of this article</a>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+**Claim.** The bosonic electroweak model has gauge group $\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$ with four connections and one complex doublet of hypercharge $\tfrac12$, and its vacuum breaks the group to the electromagnetic $\mathrm{U}(1)_{\mathrm{em}}$.
+
+## The Load-Bearing Ideas
+
+1. **Group.** $\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$ has dimension $3+1=4$, with generators $\tau_a=\tfrac12\sigma_a$ and $Y$.
+2. **Content.** The connections are $W^1,W^2,W^3,B$; the scalar is one doublet $H=(H^+,H^0)$ with $Y_{\mathrm{hch}}=\tfrac12$.
+3. **Charge.** $Q=T_3+Y$ gives $Q(H^+)=+1$ and $Q(H^0)=0$.
+4. **Breaking.** The neutral vacuum $H_0=(0,v/\sqrt2)^T$ satisfies $QH_0=0$, so $\mathrm{U}(1)_{\mathrm{em}}$ survives and three directions are broken.
+5. **Mass basis.** $W^\pm=(W^1\mp iW^2)/\sqrt2$, and $(Z,A)$ is the orthogonal $(\cos\theta_W,-\sin\theta_W;\,\sin\theta_W,\cos\theta_W)$ rotation of $(W^3,B)$, with $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$.
+
+## Preserved Numbers and Qualifications
+
+The hypercharge assignment is an input in this category; there are no chiral spin-half fields, so no gauge-anomaly cancellation conditions arise. There is no colour factor and no colour index.
+
+The gauge algebra has four real generators, three $\mathrm{SU}(2)_L$ generators $\tau_a=\sigma_a/2$ with $[\tau_a,\tau_b]=i\epsilon_{abc}\tau_c$ and one commuting hypercharge generator $Y$. With $D_\mu=\partial_\mu+ig\tau_aW^a_\mu+ig_{\mathrm Y}YB_\mu$ the curvature tensors are $F^a_{\mu\nu}=\partial_\mu W^a_\nu-\partial_\nu W^a_\mu+g\epsilon^{abc}W^b_\mu W^c_\nu$ and $B_{\mu\nu}=\partial_\mu B_\nu-\partial_\nu B_\mu$, and the commutator $[D_\mu,D_\nu]H=ig\tau_aF^a_{\mu\nu}H+ig_{\mathrm Y}YB_{\mu\nu}H$ fixes the sign conventions. The doublet $H=(H^+,H^0)^T$ has hypercharge $1/2$, so $Q=T_3+Y$ gives charges $+1$ and $0$. The neutral component is the only component that can acquire a vacuum expectation value without breaking electromagnetism.
+
+The neutral mass matrix in the $(W^3,B)$ basis is $\frac{v^2}{4}\begin{pmatrix}g^2&-gg_{\mathrm Y}\\-gg_{\mathrm Y}&g_{\mathrm Y}^2\end{pmatrix}$ with eigenvalues $0$ and $(g^2+g_{\mathrm Y}^2)v^2/4$. The massless eigenstate is the photon $A_\mu=\sin\theta_W W^3_\mu+\cos\theta_W B_\mu$ and the massive eigenstate is $Z_\mu=\cos\theta_W W^3_\mu-\sin\theta_W B_\mu$, with $\sin\theta_W=g_{\mathrm Y}/\sqrt{g^2+g_{\mathrm Y}^2}$ and $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$. The charged combinations $W^\pm$ have mass $M_W=gv/2$, and $M_Z=M_W/\cos\theta_W$, so $\rho=1$ at tree level. The perturbative gauge anomaly vanishes identically because there are no chiral spin-half fields; the surviving residual symmetry is $\mathrm{U}(1)_{\mathrm{em}}$. There is no colour factor and no spin-half representation in the group or in the field list.
+
+## Five-Sentence Summary
+
+The group is $\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$ with four connections. The scalar is one complex doublet of hypercharge $\tfrac12$ with charges $+1$ and $0$ under $Q=T_3+Y$. The vacuum is neutral under $Q$, preserving $\mathrm{U}(1)_{\mathrm{em}}$ and breaking three generators. The broken basis is the photon, the $Z$ and the charged pair $W^\pm$. The relation $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$ fixes the electric coupling from the two gauge couplings.
+
+## One-Sentence Version
+
+Bosonic Electroweak is an $\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$ gauge theory with four connections and one hypercharge-$\tfrac12$ scalar doublet, broken by its neutral vacuum to $\mathrm{U}(1)_{\mathrm{em}}$.
+
+## What This Simplification Omits
+
+The derivation of the mass matrix, the gauge-anomaly discussion of the parent Standard Model and the detailed rotation algebra.

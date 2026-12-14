@@ -1,0 +1,157 @@
+# __The Effective Theory of the Electroweak Model: The Fermi Theory, the Derivative Cut and the Matching at $M_W$__
+
+----> <a href="../articles_physics_simplified/the-effective-theory-of-the-electroweak-model-the-fermi-theory-the-derivative-cut-and-the-matching-at-m-w_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives. Quark sums carry the colour multiplicity three; colour is not gauged in this category.
+
+## Introduction
+
+**The claim.** Below $M_W$ the Electroweak Model is described by an effective Fermi theory in which $W^\pm,Z$ and $h$ are integrated out. The expansion is in derivatives over $M_W$ and in momenta over $m_t$; the leading four-fermion operators are the muon-decay and neutrino-scattering contact interactions with $G_F/\sqrt2=g^2/(8M_W^2)$. The derivative cut is $\Lambda=M_W$; matching at $M_W$ fixes the coefficients. There is no QCD running or colour-mixing of operators because the strong coupling is absent; the only colour factor is the multiplicity three on quark currents.
+
+**The answer.**
+
+$$
+\boxed{\;
+\mathcal L_{\mathrm{Fermi}}
+=-\frac{4G_F}{\sqrt2}\big(\bar\nu_\mu\gamma^\mu P_L\mu\big)\big(\bar e\gamma_\mu P_L\nu_e\big)
+-\frac{4G_F}{\sqrt2}\sum_{q}\big(\bar\nu_\mu\gamma^\mu P_L\mu\big)\big(\bar q\gamma_\mu(g_V^q-g_A^q\gamma_5)q\big)+\cdots,
+\quad
+\frac{G_F}{\sqrt2}=\frac{g^2}{8M_W^2};
+\;}
+$$
+
+with $G_F$ replaced by the matched combination including the $Z$ coupling for neutral-current processes.
+
+## The Derivative Cut and Operator Basis
+
+Expanding the $W$ and $Z$ propagators for $q^2\ll M_{W,Z}^2$,
+
+$$
+\frac{1}{q^2-M_W^2}=-\frac{1}{M_W^2}\left(1+\frac{q^2}{M_W^2}+\cdots\right),
+$$
+
+generates local operators of increasing dimension. Dimension six gives four-fermion contact terms; dimension eight gives two-derivative four-fermion operators; the expansion parameter is $q^2/M_W^2$ or $\partial^2/M_W^2$. The leading operators are the charged-current and neutral-current products
+
+$$
+\mathcal O_{CC}^{(6)}\sim(\bar e\gamma^\mu P_L\nu_e)(\bar\nu_\mu\gamma_\mu P_L\mu),\qquad
+\mathcal O_{NC}^{(6)}\sim(\bar f\gamma^\mu(g_V-g_A\gamma_5)f)(\bar f'\gamma_\mu(g_V'-g_A'\gamma_5)f').
+$$
+
+The coefficients are fixed by matching at $M_W$: the full tree amplitudes expanded to zeroth order in $q^2/M_W^2$ equal the effective amplitudes. For muon decay this gives $C_{CC}=4G_F/\sqrt2=g^2/(2M_W^2)$. The normalization is chosen so that $\mathcal L\supset -4G_F/\sqrt2(\bar e\gamma^\mu P_L\nu_e)(\bar\nu_\mu\gamma_\mu P_L\mu)$; the matching condition fixes $G_F/\sqrt2=g^2/(8M_W^2)=1/(2v^2)$. The neutral-current coefficient is fixed by $g^2/(M_Z^2\cos^2\theta_W)$ and equals the same $G_F$ normalization by the tree-level relation $M_Z=M_W/\cos\theta_W$.
+
+## Matching and Content
+
+The heavy fields $W^\pm,Z$ and the Higgs are not dynamical below $M_W$; their effects are encoded in the coefficients of the effective operators. The remaining light fields are the photon, the twelve fermion species (with colour multiplicity three on quarks), the physical Higgs (if kept as a light field) and the massless neutrinos. Because there is no colour gauge field, the effective theory has no QCD operators, no gluon field strength and no colour running; the quark currents are colour-singlet bilinears summed over three copies. The operator product expansion of two weak currents is colour-trivial in this sense.
+
+The matching scale is $M_W$ (or $M_Z$ for neutral-current processes); below it the coefficients run only by the electroweak anomalous dimensions of the four-fermion operators and by QED. In the leading approximation the tree-level matching is exact at order $1/M_W^2$; one-loop matching adds finite corrections and the running of the Fermi constant with scale. The effective theory is not a replacement for the full model above $M_W$: it is the low-energy expansion of the same seventeen-parameter theory, with $G_F$ traded for $v$ and $g/M_W$.
+
+The dimension-six Fermi operators preserve the global symmetries of the minimal model and generate no new sources of CP violation beyond the CKM phase inherited from the matching. Neutrino masses do not appear because the minimal dimension-four model has none; the Weinberg operator is a separate dimension-five deformation, not part of the Fermi reduction. The effective theory therefore has the same field content below $M_W$ and no colour interaction.
+
+## Detail: The Fermi Theory, the Derivative Cut and the Matching at $M_W$
+This article passes from the classical density to the quantum bookkeeping: modes, gauge fixing, propagators or loops, with the colour multiplicity kept as a plain factor of three.
+
+The central relation of the article is
+
+$$
+\boxed{\;
+\mathcal L_{\mathrm{Fermi}}
+=-\frac{4G_F}{\sqrt2}\big(\bar\nu_\mu\gamma^\mu P_L\mu\big)\big(\bar e\gamma_\mu P_L\nu_e\big)
+-\frac{4G_F}{\sqrt2}\sum_{q}\big(\bar\nu_\mu\gamma^\mu P_L\mu\big)\big(\bar q\gamma_\mu(g_V^q-g_A^q\gamma_5)q\big)+\cdots,
+\quad
+\frac{G_F}{\sqrt2}=\frac{g^2}{8M_W^2};
+\;}
+$$
+
+The conventions are those fixed at the head of the category: the gauge group is $\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$ with four connections $W^1,W^2,W^3,B$; the fermion list is twelve species with colour entering only as multiplicity three on every quark line; the scalar is one complex doublet $H$ with $Y_H=1/2$; and the truncation is dimension four. No colour connection is present, so no colour generator can be contracted and no colour vertex exists. Every equation below is dimensionless in the Original Planck Units, and every quark sum carries the explicit factor three.
+
+**Step 1.** with $G_F$ replaced by the matched combination including the $Z$ coupling for neutral-current processes.
+
+**Step 2.** generates local operators of increasing dimension. Dimension six gives four-fermion contact terms; dimension eight gives two-derivative four-fermion operators; the expansion parameter is $q^2/M_W^2$ or $\partial^2/M_W^2$. The leading operators are the charged-current and neutral-current products
+
+**Step 3.** The coefficients are fixed by matching at $M_W$: the full tree amplitudes expanded to zeroth order in $q^2/M_W^2$ equal the effective amplitudes. For muon decay this gives $C_{CC}=4G_F/\sqrt2=g^2/(2M_W^2)$.
+
+**Step 4.** The heavy fields $W^\pm,Z$ and the Higgs are not dynamical below $M_W$; their effects are encoded in the coefficients of the effective operators. The remaining light fields are the photon, the twelve fermion species (with colour multiplicity three on quarks), the physical Higgs (if kept as a light field) and the massless neutrinos.
+
+**What the derivation fixes.** It fixes the coefficient structure, the signs and the counting of rows. It does not fix the numerical values of the seventeen parameters; those are inputs of the model, and the separate parameter articles record their measured values and scheme dependence. The derivation also does not introduce any colour-charged object: the deleted gluon fields, QCD vertex and $\theta_{\mathrm{QCD}}$ term are absent throughout, and the word colour in this article always means the multiplicity factor three.
+
+## Component and Coefficient Ledger
+The ledger records what the article counts and how each item enters the action.
+
+| item | entry in the Electroweak Model | colour role | status |
+|---|---|---|---|
+| gauge connections | $W^1,W^2,W^3,B$ (four real vectors) | none | kept |
+| fermion species | six quark flavours and six lepton flavours | multiplicity $3$ on quarks only | kept |
+| scalar doublet | $H=(H^+,H^0)^T$, $Y=1/2$ | none | kept |
+| parameters | $g,g_{\mathrm Y},v,m_h$, nine fermion masses, four CKM parameters | none | $17$ total |
+| colour connection, colour vertex, $\theta_{\mathrm{QCD}}$ | absent | colour not gauged | deleted from the parent |
+
+Applied to this article, the ledger gives: The Fermi Theory, the Derivative Cut and the Matching at $M_W$ is counted with the same four gauge connections, twelve fermion species, one doublet and colour multiplicity three on quarks; no colour connection is present.
+
+The count of parameters is stable under the choice of basis. One may use $(g,g_{\mathrm Y},v,m_h)$ or the equivalent broken-phase set $(e,M_W,M_Z,m_h)$ together with the tree-level relations $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$, $M_W=gv/2$ and $M_Z=M_W/\cos\theta_W$. The nine fermion masses and the four CKM parameters are common to both bases. A reader who changes basis must not add a parameter: the bases are invertible at tree level.
+
+The signs in the ledger follow from the covariant derivative $D_\mu=\partial_\mu-ig\tau^aW^a_\mu/2-ig_{\mathrm Y}YB_\mu$. The $\mathrm{SU}(2)_L$ generator is $T^a=\tau^a/2$ and the charge is $Q=T_3+Y$. In the broken basis the photon couples to $eQ$, the $Z$ to $g(T_3-\sin^2\theta_WQ)/\cos\theta_W$, and the $W^\pm$ to $g/\sqrt2$ acting on left-handed doublets. The quark current carries the extra factor three in the sum over degenerate colour copies; it carries no colour matrix.
+
+## Limits and Special Cases
+The article's statement is stable under the standard limiting operations of the category, and each limit removes a definite piece.
+- The heavy fields $W^\pm,Z$ and the Higgs are not dynamical below $M_W$; their effects are encoded in the coefficients of the effective operators.
+- Neutrino masses do not appear because the minimal dimension-four model has none; the Weinberg operator is a separate dimension-five deformation, not part of the Fermi reduction.
+- **Free-layer limit.** Turning the gauge couplings to zero leaves the four vector fields, the twelve species and the scalar as a free layer; the vertices disappear while the colour multiplicity three remains in the quark sums.
+- **No-scalar or decoupling limit.** Removing the doublet or taking its mass scale to infinity deletes the scalar block; the electroweak gauge fields are then not given masses by a vacuum value, and the resulting theory is not the broken Electroweak Model. The category records this as a different particular case, not as a deformation inside the model.
+
+In every limit the Standard Model's complete Lagrangian has not been edited. The Electroweak Model is the particular case of that parent in which the gluon fields, the QCD vertex and the $\theta_{\mathrm{QCD}}$ term are deleted, while the four electroweak gauge fields, twelve fermion species with colour multiplicity three, the scalar doublet and the Yukawa block are retained. The limits above may delete further pieces of the Electroweak Model, but they never add a forbidden colour term.
+
+## Consistency and Completeness
+This article is consistent with the category's census when the following checks are read together with the shorter list in its Checks section: (i) the four gauge connections are counted as $3+1$; (ii) the twelve species are six quark flavours and six lepton flavours, with colour as a factor of three; (iii) the scalar contributes one doublet of four real components; (iv) the dimension-four list contains no bare fermion mass, no dimension-five operator and no dimension-six operator; (v) no colour generator, colour field strength or colour topological term appears except in a sentence recording its deletion; and (vi) the broken-phase count is $2+2+9+4=17$ parameters.
+
+For the present topic, the completeness statement is: the displayed terms are all the local, Lorentz-invariant, gauge-invariant monomials of dimension at most four allowed by the stated content. The statement is a completeness statement at dimension four only. The effective tower begins at dimension five with the neutrino-mass operator and at dimension six with four-fermion operators; those are outside this category and are treated in the effective-theory article.
+
+The anomaly conditions are part of the same consistency test. With colour multiplicity three on quark rows, the $\mathrm{SU}(2)_L^2\mathrm{U}(1)_Y$, gravitational–$\mathrm{U}(1)_Y$ and $\mathrm{U}(1)_Y^3$ sums vanish for the Standard Model charges. Deleting the quarks would leave a nonzero lepton anomaly; therefore the quark rows are not optional, and the colour multiplicity three is load-bearing even though colour is not gauged.
+
+## Parent, Neighbours and the Boundary
+The parent object is the complete Standard Model Lagrangian. The Electroweak Model is a particular case of it obtained by deleting the gluon fields, the QCD vertex and the $\theta_{\mathrm{QCD}}$ term, while keeping the four electroweak gauge fields, the twelve fermion species with colour multiplicity three, the scalar doublet and the Yukawa block. It is not obtained by deleting the colour multiplicity from the quark sums: the factor three remains as a degeneration of the quark copies, but the colour connection and its interactions are gone.
+
+The nearest neighbours are QCD+QED, Bose-only electroweak, the lepton-only branch and the electroweak free layer. QCD+QED keeps the colour connection and the gluon field and therefore also the QCD vertex and the strong angle; the present category does not. The bosonic electroweak category removes the spin-half species and the Yukawa block; the present category keeps them. The lepton-only branch sets the quark rows to zero and is anomalous, so it is a branch not taken rather than a consistent particular case. The free layer removes the gauge couplings and all vertices, leaving only the fields and their masses.
+
+This article's place in that list is: it keeps the four electroweak gauge connections, twelve species with colour multiplicity three, one doublet and the Yukawa block, while the gluon fields, QCD vertex and theta_QCD term are absent. When a sentence names a colour field strength, a colour vertex or the strong angle, it is naming a deleted object for the purpose of stating the boundary, not introducing a term into the density.
+
+## Reading Notes
+Read this article alongside its checks and cross-links. The central content is the fermi theory, the derivative cut and the matching at $m_w$. The reader should keep three distinctions: the gauge group has four connections, not eight; colour is a multiplicity factor three on quark lines, not a gauge symmetry in this category; and the dimension-four cut is what makes the parameter list finite at seventeen, not a claim that the full quantum theory has no higher-dimensional operators.
+
+The article does not derive the numerical values of the couplings or masses; it states their place and their count. It does not include right-handed neutrinos, a second scalar doublet, or a dimension-five Weinberg operator. It does not include a colour connection, a QCD vertex, a colour ghost or a strong topological term. It does not modify the Standard Model parent. These qualifications are part of the article, not an apology for it: they locate the particular case precisely.
+
+## Summary of Notation
+| symbol | meaning in this article |
+|---|---|
+| $W^a_\mu$ | $\mathrm{SU}(2)_L$ connection, $a=1,2,3$ |
+| $B_\mu$ | $\mathrm{U}(1)_Y$ connection |
+| $g$, $g_{\mathrm Y}$ | $\mathrm{SU}(2)_L$ and $\mathrm{U}(1)_Y$ couplings |
+| $\theta_W$ | weak mixing angle, $\tan\theta_W=g_{\mathrm Y}/g$ |
+| $H$, $v$ | scalar doublet and vacuum value, $v^2=\mu^2/\lambda$ |
+| $Q_L,u_R,d_R,L_L,e_R$ | chiral fermion fields; quark rows carry colour multiplicity $3$ |
+| $Y^u,Y^d,Y^e$ | three $3\times3$ Yukawa matrices |
+| $n_f$ | colour multiplicity, $3$ for quarks and $1$ for leptons |
+
+## Summary
+The Effective Theory of the Electroweak Model: The Fermi Theory, the Derivative Cut and the Matching at $M_W$ states one part of the Electroweak Model: the fermi theory, the derivative cut and the matching at $m_w$. The model has four electroweak gauge connections, twelve fermion species with colour multiplicity three on quarks, one complex scalar doublet and seventeen parameters after breaking. Its dimension-four density keeps the two gauge kinetic terms, the fermion kinetic term, the scalar kinetic term, the two scalar potential terms and the three Yukawa matrices; it has no bare fermion mass and no colour connection.
+
+The parent Standard Model Lagrangian remains intact. This category deletes the gluon fields, the QCD vertex and the $\theta_{\mathrm{QCD}}$ term only, and it never introduces them as terms of the Electroweak Model. Colour persists as the factor three in quark sums and as the anomaly-cancellation multiplicity.
+
+## Further Reading
+- [What the Coefficient Is For in the Electroweak Model: The Running of $g$ and $g_{\mathrm Y}$ and the Weinberg Angle](what-the-coefficient-is-for-in-the-electroweak-model-the-running-of-g-and-g-y-and-the-weinberg-angle.html) — the previous article in this category.
+- [the-complete-lagrangian-density-of-the-standard-model](the-complete-lagrangian-density-of-the-standard-model.html) — the complete Standard Model Lagrangian.
+- [the-standard-model-content-quantum-numbers-and-the-nineteen-parameters](the-standard-model-content-quantum-numbers-and-the-nineteen-parameters.html) — the Standard Model content and parameter count.
+- [origin-of-the-model-the-strong-projection-and-the-colour-wall](origin-of-the-model-the-strong-projection-and-the-colour-wall.html) — the QCD particular case.
+
+## Checks
+
+1. Expanded propagators generate four-fermion operators with coefficient $G_F/\sqrt2=g^2/(8M_W^2)$.
+2. Derivative cut $\Lambda=M_W$; expansion parameter $q^2/M_W^2$.
+3. Leading operators are charged-current and neutral-current four-fermion contact terms.
+4. Quark currents carry colour factor $3$; no colour gauge field, QCD running or colour-mixing.
+5. Matching at $M_W$ fixes the coefficients; above $M_W$ the full theory applies.
+6. No neutrino mass operator in the minimal reduction; CP violation enters only through CKM matching.
+
+## Cross-Links
+
+The matching in the full theory is [The Tree Amplitudes of the Electroweak Model](the-tree-amplitudes-of-the-electroweak-model-muon-decay-neutrino-scattering-and-w-z-production.html). The threshold article is [The Threshold Scales of the Electroweak Model](the-threshold-scales-of-the-electroweak-model-one-restructuring-and-four-routes-to-a-value.html). The two scales are [The Two Scales of the Electroweak Model](the-two-scales-of-the-electroweak-model-m-w-and-the-fermi-constant.html).

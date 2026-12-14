@@ -14,8 +14,11 @@
 - [Biquaternion Universe Primordial Model No-Scalar](physics.html#biquaternion-universe-primordial-model-no-scalar)
 - [Biquaternion Universe Standard Model](physics.html#biquaternion-universe-standard-model)
 - [Biquaternion Universe Standard Model Force-Free](physics.html#biquaternion-universe-standard-model-force-free)
-- [Biquaternion Universe Quantum Chromodynamics](physics.html#biquaternion-universe-quantum-chromodynamics)
-- [Biquaternion Universe Quantum Electrodynamics](physics.html#biquaternion-universe-quantum-electrodynamics)
+- [Biquaternion Universe Electroweak Model](physics.html#biquaternion-universe-electroweak-model)
+- [Biquaternion Universe Bosonic Electroweak](physics.html#biquaternion-universe-bosonic-electroweak)
+- [Biquaternion Universe Quantum Chromodynamics (QCD)](physics.html#biquaternion-universe-quantum-chromodynamics-qcd)
+- [Biquaternion Universe Quantum Electrodynamics (QED)](physics.html#biquaternion-universe-quantum-electrodynamics-qed)
+- [Biquaternion Universe Quantum Chromodynamics with Electrodynamics (QCD+QED)](physics.html#biquaternion-universe-quantum-chromodynamics-with-electrodynamics-qcdqed)
 - [Biquaternion Universe Gravity and Cosmology](physics.html#biquaternion-universe-gravity-and-cosmology)
 
 ## Physics (simplified)
@@ -32,8 +35,11 @@
 - [Biquaternion Universe Primordial Model No-Scalar](physics_simplified.html#biquaternion-universe-primordial-model-no-scalar)
 - [Biquaternion Universe Standard Model](physics_simplified.html#biquaternion-universe-standard-model)
 - [Biquaternion Universe Standard Model Force-Free](physics_simplified.html#biquaternion-universe-standard-model-force-free)
-- [Biquaternion Universe Quantum Chromodynamics](physics_simplified.html#biquaternion-universe-quantum-chromodynamics)
-- [Biquaternion Universe Quantum Electrodynamics](physics_simplified.html#biquaternion-universe-quantum-electrodynamics)
+- [Biquaternion Universe Electroweak Model](physics_simplified.html#biquaternion-universe-electroweak-model)
+- [Biquaternion Universe Bosonic Electroweak](physics_simplified.html#biquaternion-universe-bosonic-electroweak)
+- [Biquaternion Universe Quantum Chromodynamics (QCD)](physics_simplified.html#biquaternion-universe-quantum-chromodynamics-qcd)
+- [Biquaternion Universe Quantum Electrodynamics (QED)](physics_simplified.html#biquaternion-universe-quantum-electrodynamics-qed)
+- [Biquaternion Universe Quantum Chromodynamics with Electrodynamics (QCD+QED)](physics_simplified.html#biquaternion-universe-quantum-chromodynamics-with-electrodynamics-qcdqed)
 - [Biquaternion Universe Gravity and Cosmology](physics_simplified.html#biquaternion-universe-gravity-and-cosmology)
 
 ## Mathematics
