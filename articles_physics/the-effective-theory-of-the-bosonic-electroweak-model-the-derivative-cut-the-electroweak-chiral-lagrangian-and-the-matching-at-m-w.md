@@ -17,7 +17,7 @@ $$
 =\frac{v^2}{4}\operatorname{Tr}\bigl[(D_\mu U)^\dagger D_{\mu} U\bigr]
 +\sum_{d\ge6}\frac{c_d}{M_W^{d-4}}\mathcal O_d
 +\mathcal L_{\mathrm{EM}},\qquad
-\mathcal L_{\mathrm{EM}}=-\frac14F_{\mu\nu}F_{\mu\nu}+\mathcal O\!\left(\frac{\alpha^2}{M_W^4}F^4\right) .\;}
+\mathcal L_{\mathrm{EM}}=-\frac14F_{\mu\nu}F_{\mu\nu}+\mathcal O\!\left(\frac{(2\pi\alpha_u)^{2}{M_W^4}F^4\right) .\;}
 $$
 
 The derivative cut keeps the two-derivative Goldstone term at leading order and the first gauge-invariant photon self-interactions at dimension eight. No Fermi four-fermion operator exists because there are no spin-half fields.
@@ -33,7 +33,7 @@ In the bosonic model there are no spin-half fields and no colour fields, so the 
 - the electroweak chiral Lagrangian for the Goldstone directions if the Higgs is heavy compared with the matching scale;
 - if $m_h$ is near the matching scale, the Higgs field is kept and the transverse/longitudinal vector description is the linear one of [The Complete Lagrangian Density](the-complete-lagrangian-density-of-the-bosonic-electroweak-model.html).
 
-At tree level the photon has no self-interaction: the abelian field strength is linear in $A_\mu$, and integrating out the massive vectors at tree level produces no $F^4$ term. The leading photon self-coupling is a one-loop $W$ effect, of order $\alpha^2/M_W^4$.
+At tree level the photon has no self-interaction: the abelian field strength is linear in $A_\mu$, and integrating out the massive vectors at tree level produces no $F^4$ term. The leading photon self-coupling is a one-loop $W$ effect, of order $(2\pi\alpha_u)^{2}/M_W^4$.
 
 ## The Electroweak Chiral Lagrangian
 
@@ -70,7 +70,7 @@ Matching the full bosonic electroweak model onto the effective theory at the sca
 | $\frac{v^2}{4}\operatorname{Tr}[(D_\mu U)^\dagger D_{\mu} U]$ | $1$ | scalar kinetic term |
 | $(\partial h)^2/2$ | $1$ if $h$ retained | scalar kinetic term |
 | $hVV$ and $h^2VV$ | $2M_V^2/v$, $M_V^2/v^2$ | scalar kinetic term |
-| $F^4/M_W^4$ | $O(\alpha^2)$ at one loop | virtual $W^\pm$ exchange |
+| $F^4/M_W^4$ | $O((2\pi\alpha_u)^{2})$ at one loop | virtual $W^\pm$ exchange |
 | $\theta$-type terms | none | no $\theta$ term in the bosonic category |
 
 The matching is performed at $M_W$ because that is the lightest heavy-vector threshold; below it the $W^\pm$ are removed. The $Z$ and $h$ thresholds are nearby and enter through finite threshold corrections of order $m_h^2/M_W^2$ when $h$ is integrated out. The photon remains and its effective coupling is $e$ at the matching scale, running only through the scalar and vector loops of [The One-Loop Coefficient](the-one-loop-coefficient-of-the-bosonic-electroweak-model-the-beta-functions-of-g-and-g-y-and-the-higgs-quartic.html).
@@ -94,7 +94,7 @@ The leading operators of the low-energy expansion are:
 - the electroweak chiral Lagrangian for the Goldstone directions if the Higgs is heavy compared with the matching scale;
 - if $m_h$ is near or below the matching scale, the Higgs field is retained and the linear description of the broken bosonic electroweak model is used.
 
-At tree level the photon has no self-interaction because the abelian field strength is linear in $A_\mu$. Integrating out the massive vectors at tree level cannot generate an $F^4$ term because the heavy vectors couple to the photon only through the gauge-invariant kinetic and mass terms, and the tree-level exchange of a massive vector between photons produces operators of dimension six or higher that vanish on shell for on-shell photons or are absent by gauge invariance. The leading photon self-coupling is a one-loop $W^\pm$ effect, the Euler–Heisenberg-type operator of order $\alpha^2/M_W^4$, analogous to the electron loop in QED but with the $W$ replacing the electron. There is no top-quark or other spin-half loop contribution.
+At tree level the photon has no self-interaction because the abelian field strength is linear in $A_\mu$. Integrating out the massive vectors at tree level cannot generate an $F^4$ term because the heavy vectors couple to the photon only through the gauge-invariant kinetic and mass terms, and the tree-level exchange of a massive vector between photons produces operators of dimension six or higher that vanish on shell for on-shell photons or are absent by gauge invariance. The leading photon self-coupling is a one-loop $W^\pm$ effect, the Euler–Heisenberg-type operator of order $(2\pi\alpha_u)^{2}/M_W^4$, analogous to the electron loop in QED but with the $W$ replacing the electron. There is no top-quark or other spin-half loop contribution.
 
 ## The Electroweak Chiral Lagrangian
 
@@ -149,7 +149,7 @@ where $V(h)=\tfrac12m_h^2h^2+\tfrac{m_h^2}{2v}h^3+\tfrac{m_h^2}{8v^2}h^4$. Expan
 
 Matching the full bosonic electroweak model onto the effective theory at the scale $\mu=M_W$ fixes the Wilson coefficients of the leading operators. The scalar kinetic term matches onto the chiral term with coefficient one; the Higgs kinetic and potential terms match onto the retained-Higgs effective Lagrangian if $h$ is kept. The $hVV$ and $h^2VV$ couplings are matched to $2M_W^2/v$, $2M_Z^2/v$, $M_W^2/v^2$ and $M_Z^2/(2v^2)$ in the density normalization, and the gauge self-interactions match onto the chiral covariant derivative. The photon remains massless and its effective coupling is $e$ at the matching scale; below $M_W$ it runs only through the light fields, which are the photon and possibly the Higgs, and the scalar and vector loops are encoded in the matching coefficients. The matching scale $M_W$ is chosen because the $W^\pm$ are the lightest heavy-vector threshold; the $Z$ and $h$ thresholds are nearby and enter through finite threshold corrections when they are integrated out.
 
-The leading photon self-interaction $F^4$ appears at one loop through the $W$ loop. In the parent Standard Model the same operator receives contributions from the $W$ loop and from charged fermion loops (top, charm, tau, etc.); in the bosonic model only the $W$ loop contributes. The coefficient is of order $\alpha^2/M_W^4$ and is fixed by $g$ and $M_W$; there is no independent Wilson coefficient for the Euler–Heisenberg operator at this order beyond the gauge coupling and the vector mass. At dimension six there are operators such as $hF_{\mu\nu}F_{\mu\nu}$ or $hF_{\mu\nu}Z_{\mu\nu}$; in the linear model these are absent at tree level and generated at one loop by the $W$ loop. In the effective theory below $M_W$ they appear as local operators with coefficients determined by the matching. In the bosonic category there is no $h\to\gamma\gamma$ tree coupling and no four-fermion operator; the one-loop $h\gamma\gamma$ amplitude is finite and fixed by the $W$ loop.
+The leading photon self-interaction $F^4$ appears at one loop through the $W$ loop. In the parent Standard Model the same operator receives contributions from the $W$ loop and from charged fermion loops (top, charm, tau, etc.); in the bosonic model only the $W$ loop contributes. The coefficient is of order $(2\pi\alpha_u)^{2}/M_W^4$ and is fixed by $g$ and $M_W$; there is no independent Wilson coefficient for the Euler–Heisenberg operator at this order beyond the gauge coupling and the vector mass. At dimension six there are operators such as $hF_{\mu\nu}F_{\mu\nu}$ or $hF_{\mu\nu}Z_{\mu\nu}$; in the linear model these are absent at tree level and generated at one loop by the $W$ loop. In the effective theory below $M_W$ they appear as local operators with coefficients determined by the matching. In the bosonic category there is no $h\to\gamma\gamma$ tree coupling and no four-fermion operator; the one-loop $h\gamma\gamma$ amplitude is finite and fixed by the $W$ loop.
 
 There is no matching to a Fermi four-fermion operator. In the parent Standard Model, integrating out the $W$ and $Z$ at low energies produces the Fermi interaction $G_F/\sqrt2 \sum_\mu\varepsilon_\mu(\bar\psi\mathbf{g}_\mu P_L\psi)(\bar\psi\mathbf{g}_\mu P_L\psi)$ with $G_F=\sqrt2/(4v^2)$; the operator requires external spin-half fields. In the bosonic model there are no spin-half fields, so the four-fermion operator does not exist. The analogous low-energy limit of the bosonic model is pure electromagnetism plus possible Higgs interactions; the chiral Lagrangian describes the Goldstone sector that is absorbed into the massive vectors above the threshold.
 
@@ -159,7 +159,7 @@ The effective theory contains no spin-half operator, no magnetic-dipole operator
 
 ## Checks on the Effective Theory
 
-First, the derivative cut keeps $-\tfrac14F^2$, the chiral Goldstone term and the dimension-eight photon self-interactions; heavier fields decouple. Second, there is no spin-half, colour, Yukawa or four-fermion operator. Third, the chiral Lagrangian is $\tfrac{v^2}{4}\operatorname{Tr}[(D_\mu U)^\dagger D_{\mu} U]$ with $U=e^{i\pi_{a}\tau_a/v}$; with the Higgs retained, the factor $(1+h/v)^2$ multiplies the chiral term. Fourth, matching at $M_W$ fixes the leading coefficients in terms of $g,g_{\mathrm Y},v$ and $m_h$ if retained. Fifth, the tree-level photon self-interaction vanishes; the first $F^4$ term is one-loop $W$ exchange of order $\alpha^2/M_W^4$. Sixth, there is no theta term and no colour matching. These checks show that the effective theory is the correct low-energy derivative expansion of the bosonic electroweak model and that its content is determined by the same four parameters as the full theory.
+First, the derivative cut keeps $-\tfrac14F^2$, the chiral Goldstone term and the dimension-eight photon self-interactions; heavier fields decouple. Second, there is no spin-half, colour, Yukawa or four-fermion operator. Third, the chiral Lagrangian is $\tfrac{v^2}{4}\operatorname{Tr}[(D_\mu U)^\dagger D_{\mu} U]$ with $U=e^{i\pi_{a}\tau_a/v}$; with the Higgs retained, the factor $(1+h/v)^2$ multiplies the chiral term. Fourth, matching at $M_W$ fixes the leading coefficients in terms of $g,g_{\mathrm Y},v$ and $m_h$ if retained. Fifth, the tree-level photon self-interaction vanishes; the first $F^4$ term is one-loop $W$ exchange of order $(2\pi\alpha_u)^{2}/M_W^4$. Sixth, there is no theta term and no colour matching. These checks show that the effective theory is the correct low-energy derivative expansion of the bosonic electroweak model and that its content is determined by the same four parameters as the full theory.
 
 ## Standing
 
@@ -171,7 +171,7 @@ The parent effective theory is [The Effective Theory of the Electroweak Model](t
 2. No spin-half, colour, Yukawa or four-fermion operator.
 3. Chiral Lagrangian $v^2/4\operatorname{Tr}[(D_\mu U)^\dagger D_{\mu} U]$ with $U=e^{i\pi_{a}\tau_a/v}$; with Higgs, factor $(1+h/v)^2$.
 4. Matching at $M_W$ fixes leading coefficients in terms of $g,g_{\mathrm Y},v$ and $m_h$ if retained.
-5. Tree-level photon self-interaction vanishes; first $F^4$ term is one-loop $W$ exchange of order $\alpha^2/M_W^4$.
+5. Tree-level photon self-interaction vanishes; first $F^4$ term is one-loop $W$ exchange of order $(2\pi\alpha_u)^{2}/M_W^4$.
 6. No theta term and no colour matching.
 
 ## Summary

@@ -131,7 +131,7 @@ object, and it is measurable.
 
 **4.4 Short-wavelength limit, ε_ad=λ_Φ/(2πL)→0.** One radian of the phase's wavelength over the length on which the
 amplitude changes by order itself: the envelope is slow against its own carrier. Nothing is sent to zero but this
-ratio, and ℏ stays finite — it enters only inside λ_Φ, and the corner can be reached at fixed ℏ by letting L grow.
+ratio, and $\hbar=1/(2\pi)$ stays finite — it enters only inside λ_Φ, and the corner can be reached at fixed ℏ by letting L grow.
 This is not a statement about the quantum of action; row 1 is. What goes is the interference between amplitudes arriving at one point
 by separated paths; one history is kept, transported by the current, its spin precessed by BMT. Bohr–Sommerfeld
 survives in its two exact cases and tunnelling survives beyond every order. The value is Zα=7.3×10⁻³ in hydrogen,

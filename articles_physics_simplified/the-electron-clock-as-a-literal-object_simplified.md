@@ -3,6 +3,8 @@
 ----> <a href="../articles_physics/the-electron-clock-as-a-literal-object.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
+**Convention.** $h=c_0=1$ and $\hbar=1/(2\pi)$ in the Original Planck Units.
+
 **Claim.** The electron's trembling is taken literally as a path — and only as a path, since every coupling it has goes through the period averages, as a hypothesis and not as a result: a massless charge circulating at the unit speed on a null helix of radius $1/(4\pi\nu_{m_e})$ about a timelike centreline, with angular frequency $4\pi\nu_{m_e}$ and period $1/(2\nu_{m_e})=4.0466\times10^{-21}$ s, whose Dirac current is the period average, whose spin is the helix's orbital angular momentum $\hbar/2=1/(4\pi)$, and whose rest energy is the rotation's projection on the spin. The arithmetic introduces no parameter; the physics is a reading, it is not mainstream, and two of its consequences turn out to be theorems that exclude it — a charge loop must have $g=1$, and a null bivector carries no real magnetic moment.
 
 **Symbols:** $\nu_{m_e}=1.6698\times10^{-23}$ the electron mass; $\digamma_{\mathrm{ztr}}=1/(4\pi\nu_{m_e})$ the helix radius; $\omega_\zeta=4\pi\nu_{m_e}$ the clock frequency; $\tau_\zeta=2\pi/\omega_\zeta$ its period; $\tilde V_{\Phi,\mathrm{ztr}}$ the null tangent, $\tilde V_\Phi$ its average; $S$ the averaged spin bivector, $S_{\mathrm{ztr}}$ the instantaneous one; $\vec s$ the complex vector with $S=i\vec s$; $\Omega_\zeta$ the clock's rotational velocity; $r_{\mathrm{chg}}$ and $r_{\mathrm{nrg}}$ the charge and angular-momentum radii; $ϙ$ the charge; $\theta_{\mathrm{cpx}}$ the angle of the complex density; $d$ the lattice spacing.

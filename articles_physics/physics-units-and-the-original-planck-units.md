@@ -116,7 +116,7 @@ $$
 q_P=\sqrt{\epsilon_0hc_0}=4.701\,297\times10^{-18}\ \mathrm{C} ,
 $$
 
-and it reads $1$. The definition contains $\epsilon_0$, $h$ and $c_0$ and nothing else, and it contains no circle constant because the law it is read from carries none. The integral form, $\oint E\cdot dA=q/\epsilon_0$, is free of a circle constant too; one appears only if a reader picks a spherical surface and writes its area out, which is the geometry of the surface and not a property of the charge.
+and it reads $1$. The definition contains $\epsilon_0$, $h$ and $c_0$ and nothing else, and its Coulomb law carries no circle constant. The integral form of that law is $\oint E\cdot dA=4\pi q/\epsilon_0$ (equivalently $\nabla\cdot E=4\pi\rho/\epsilon_0$); the $4\pi$ is the area of the unit sphere, a property of the surface and not of the charge.
 
 **A rationalized convention would rescale $\epsilon_0$ and $q_P$ by a fixed convention factor; that factor is not part of this set and is not quoted here.** The one arithmetic error to avoid is taking an $\epsilon_0$ from a rationalized table and using it in the law above while keeping this $q_P$: the pair then describes a different charge. **The charge is the same physical object in either convention; only the permittivity that divides the law changes.** This article fixes the unrationalized one and does not mix it.
 

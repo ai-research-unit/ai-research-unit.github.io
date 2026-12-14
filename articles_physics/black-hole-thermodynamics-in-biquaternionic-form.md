@@ -3,7 +3,7 @@
 ----> <a href="../articles_physics_simplified/black-hole-thermodynamics-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
-We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+We work in the Original Planck Units, so $h=c_0=1$ and $\hbar=1/(2\pi)$; every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 
 ## Introduction
 

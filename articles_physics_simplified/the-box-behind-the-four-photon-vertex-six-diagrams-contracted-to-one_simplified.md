@@ -10,7 +10,7 @@ $$
 N_{\mathrm{box}}=\frac{4!}{4}=6,
 \qquad
 \mathcal M_{4\gamma}\xrightarrow[p\ll m_e]{}
-\frac{\alpha^{2}}{90m_e^{4}}(F^{2})^{2}+\frac{7\alpha^{2}}{360m_e^{4}}(F\tilde F)^{2}
+\frac{(2\pi\alpha_u)^{2}}{90m_e^{4}}(F^{2})^{2}+\frac{7(2\pi\alpha_u)^{2}}{360m_e^{4}}(F\tilde F)^{2}
 \;}
 $$
 
@@ -22,7 +22,7 @@ Four photons attach to the loop in $4!=24$ ordered ways; a cyclic rotation gives
 
 ### 2. The contraction
 
-Each of the four loop segments carries a propagator $1/(\mathbf{g}_\mu p_\mu+m_e)$, and at low external momentum each is $1/m_e$. The measure and four vertices give $\alpha^{2}/m_e^{4}$, and the spinor structure reduces to the two four-photon invariants. The expansion's next term has two derivatives and is the dimension-10 correction the corner omits.
+Each of the four loop segments carries a propagator $1/(\mathbf{g}_\mu p_\mu+m_e)$, and at low external momentum each is $1/m_e$. The measure and four vertices give $(2\pi\alpha_u)^{2}/m_e^{4}$, and the spinor structure reduces to the two four-photon invariants. The expansion's next term has two derivatives and is the dimension-10 correction the corner omits.
 
 ### 3. Gauge invariance is the sum's
 
@@ -30,7 +30,7 @@ No single diagram is gauge invariant; the sum is, by the Ward identity applied t
 
 ### 4. Six diagrams, two structures
 
-The Ward identity relates the six, and only two independent structures survive: $(F^{2})^{2}$ and $(F\tilde F)^{2}$, with coefficients $\alpha^{2}/(90m_e^{4})$ and $7\alpha^{2}/(360m_e^{4})$. "Six diagrams to one vertex" is a counting statement, not a claim of six independent vertices.
+The Ward identity relates the six, and only two independent structures survive: $(F^{2})^{2}$ and $(F\tilde F)^{2}$, with coefficients $(2\pi\alpha_u)^{2}/(90m_e^{4})$ and $7(2\pi\alpha_u)^{2}/(360m_e^{4})$. "Six diagrams to one vertex" is a counting statement, not a claim of six independent vertices.
 
 ### 5. The error's origin
 
@@ -76,9 +76,9 @@ The six diagrams' sum is described by two invariant amplitudes, one even and one
 ## Five-Sentence Summary
 
 1. The one-loop four-photon amplitude is six box diagrams, the cyclic orderings of four photons.
-2. At low momentum each propagator is $1/m_e$, so the amplitude scales as $\alpha^{2}/m_e^{4}$.
+2. At low momentum each propagator is $1/m_e$, so the amplitude scales as $(2\pi\alpha_u)^{2}/m_e^{4}$.
 3. The Ward identity makes the sum gauge invariant and reduces the six to two structures.
-4. The six become the local dimension-8 vertex with coefficients $\alpha^{2}/(90m_e^{4})$ and $7\alpha^{2}/(360m_e^{4})$.
+4. The six become the local dimension-8 vertex with coefficients $(2\pi\alpha_u)^{2}/(90m_e^{4})$ and $7(2\pi\alpha_u)^{2}/(360m_e^{4})$.
 5. The contraction's truncation is the corner's $(p/m_e)^{4}$ error.
 
 ## One-Sentence Version

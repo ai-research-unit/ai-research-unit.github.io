@@ -21,7 +21,7 @@ $$
 N_{\mathrm{box}}=\frac{4!}{4}=6,
 \qquad
 \mathcal M_{4\gamma}\xrightarrow[p\ll m_e]{}\mathcal M_{\mathrm{local}}
-=\frac{\alpha^{2}}{90m_e^{4}}(F^{2})^{2}+\frac{7\alpha^{2}}{360m_e^{4}}(F\tilde F)^{2}
+=\frac{(2\pi\alpha_u)^{2}}{90m_e^{4}}(F^{2})^{2}+\frac{7(2\pi\alpha_u)^{2}}{360m_e^{4}}(F\tilde F)^{2}
 \;}
 $$
 
@@ -33,7 +33,7 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 
 **Standing.** The charge is $e$, the mass $m_e=1.67\times10^{-23}$, and the loop is the fermion box. The six diagrams are the
 cyclic orderings; the reversal is the charge conjugate and is not counted. The coefficients are the matching's,
-$\alpha^{2}/(90m_e^{4})$ and $7\alpha^{2}/(360m_e^{4})$.
+$(2\pi\alpha_u)^{2}/(90m_e^{4})$ and $7(2\pi\alpha_u)^{2}/(360m_e^{4})$.
 
 ## The Diagram and the Cross Section
 
@@ -45,7 +45,7 @@ loop's orientation is the charge conjugate diagram and gives the same amplitude,
 
 **The propagators.** Each of the four segments of the loop carries a fermion propagator $1/(i\sum_{\mu}p_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}+m_e)$, and at low
 external momentum each is $1/m_e$ up to the external momenta's insertions. The loop's measure and the four vertices
-give $\alpha^{2}/m_e^{4}$ times the spinor structure, and the spinor structure is the four-photon invariant.
+give $(2\pi\alpha_u)^{2}/m_e^{4}$ times the spinor structure, and the spinor structure is the four-photon invariant.
 
 **The contraction.** The six diagrams' sum, expanded in $p/m_e$, has a leading term with no derivatives: the
 dimension-8 four-photon vertex. The expansion's next term has two derivatives and is the dimension-10 correction,
@@ -68,7 +68,7 @@ one vertex" is a counting statement and not a claim of six independent vertices.
 The vertex is the effective theory's operator, and the box is its derivation.
 
 **The operator's dimension.** The four-photon vertex has dimension 8, and its coefficient has dimension $-4$. The
-box's loop gives $\alpha^{2}$, and the four propagators give $1/m_e^{4}$: the two powers match, and the matching is
+box's loop gives $(2\pi\alpha_u)^{2}$, and the four propagators give $1/m_e^{4}$: the two powers match, and the matching is
 the statement that they are the same number.
 
 **The vertex's locality.** The box is non-local at momenta of order $m_e$, and the effective vertex is local. The
@@ -117,7 +117,7 @@ The chain from the density to the six diagrams has three links, and the third is
 **The density.** Maxwell plus Dirac. The loop is the Dirac field's, and the four vertices are the minimal coupling's.
 
 **The amplitude.** The six cyclic orderings, each a product of four fermion propagators and four vertex factors. The
-link is the box's, and it is exact in $\alpha$.
+link is the box's, and it is exact in $2\pi\alpha_u$.
 
 **The contraction.** At $p\ll m_e$ each propagator is $1/m_e$, and the six become the two invariants with the
 matched coefficients. The link is the effective vertex, and its error is the expansion's next term.
@@ -207,9 +207,9 @@ statement that the integral's leading term is a polynomial.
 2. The reversal. The charge conjugate, not counted.
 3. The propagators. $1/m_e$ each at low momentum.
 4. The dimension. 8; coefficient dimension $-4$.
-5. The loop. One, $\alpha^{2}$.
+5. The loop. One, $(2\pi\alpha_u)^{2}$.
 6. The invariants. $(F^{2})^{2}$, $(F\tilde F)^{2}$.
-7. The coefficients. $\alpha^{2}/(90m_e^{4})$, $7\alpha^{2}/(360m_e^{4})$.
+7. The coefficients. $(2\pi\alpha_u)^{2}/(90m_e^{4})$, $7(2\pi\alpha_u)^{2}/(360m_e^{4})$.
 8. The gauge invariance. Of the sum, by the Ward identity.
 9. The contraction. The leading term of the $p/m_e$ expansion.
 10. The next term. Dimension 10, omitted.
