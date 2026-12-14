@@ -6236,6 +6236,438 @@ projected leaves a smaller exact display, and neither move owes an error bar. --
 <a href="articles_physics_simplified/a-corner-needs-a-coupling-one-over-alpha-to-infinity-where-alpha-equals-zero_simplified.html">A Corner Needs a Coupling: $1/\alpha\to\infty$ Where $\alpha=0$ (simplified)</a>
 <!-- the gauge promotion, the anomaly and the axioms: the strong-coupling corner is reached by making a coupling large; here all five couplings are zero, and $1/0$ is not a limit: the corner is absent from the definition rather than empty of content, which gives the corpus three verdicts on one corner — void in its first form above $M_{\mathrm{VR}}$, full in the strong sector, and undefinable here. -->
 
+## Biquaternion Universe Electroweak Model
+
+<!-- particular case of the Standard Model: the electroweak sector on its own. Deletes the eight gluons, the QCD vertex and the theta term; keeps four gauge fields, twelve fermion species with colour multiplicity three, the scalar doublet and the Yukawa block; seventeen parameters. Twenty-one sections in the common order, with one synthesis article per section and extra articles where the particular case has its own content. -->
+
+### Origin of the Model
+
+<a href="articles_physics_simplified/origin-of-the-model-the-electroweak-projection-the-colour-multiplicity-and-the-boundary-of-the-category_simplified.html">Origin of the Model: The Electroweak Projection, the Colour Multiplicity, and the Boundary of the Category (simplified)</a>
+
+### Fields, Representations and Admissible Terms
+
+<a href="articles_physics_simplified/the-fields-and-admissible-terms-of-the-electroweak-model-four-gauge-fields-twelve-species-and-the-dimension-four-list_simplified.html">The Fields and Admissible Terms of the Electroweak Model: Four Gauge Fields, Twelve Species and the Dimension-Four List (simplified)</a>
+
+<a href="articles_physics_simplified/the-electroweak-symmetry-group-and-the-hypercharge-assignment-the-group-and-the-derived-y_simplified.html">The Electroweak Symmetry Group and the Hypercharge Assignment: The Group and the Derived $Y$ (simplified)</a>
+
+<a href="articles_physics_simplified/the-chiral-content-of-the-electroweak-model-left-doublets-right-singlets-and-the-colour-degeneracy_simplified.html">The Chiral Content of the Electroweak Model: Left Doublets, Right Singlets and the Colour Degeneracy (simplified)</a>
+
+<a href="articles_physics_simplified/the-census-rule-of-the-electroweak-model-four-gauge-fields-one-doublet-and-the-dimension-four-list_simplified.html">The Census Rule of the Electroweak Model: Four Gauge Fields, One Doublet and the Dimension-Four List (simplified)</a>
+
+<a href="articles_physics_simplified/the-broken-phase-content-of-the-electroweak-model-four-vectors-one-scalar-and-twelve-species_simplified.html">The Broken-Phase Content of the Electroweak Model: Four Vectors, One Scalar and Twelve Species (simplified)</a>
+
+### The Density and the Action from the Force
+
+<a href="articles_physics_simplified/the-density-and-the-action-of-the-electroweak-model-four-field-strengths-the-fermion-kinetic-and-the-scalar-potential_simplified.html">The Density and the Action of the Electroweak Model: Four Field Strengths, the Fermion Kinetic and the Scalar Potential (simplified)</a>
+
+<a href="articles_physics_simplified/the-four-field-strengths-of-the-electroweak-model-the-photon-the-z-and-the-charged-pair_simplified.html">The Four Field Strengths of the Electroweak Model: The Photon, the $Z$ and the Charged Pair (simplified)</a>
+
+<a href="articles_physics_simplified/the-charged-current-and-neutral-current-pieces-of-the-electroweak-model_simplified.html">The Charged-Current and Neutral-Current Pieces of the Electroweak Model (simplified)</a>
+
+<a href="articles_physics_simplified/the-scalar-and-yukawa-pieces-of-the-electroweak-model-one-doublet-and-nine-masses_simplified.html">The Scalar and Yukawa Pieces of the Electroweak Model: One Doublet and Nine Masses (simplified)</a>
+
+<a href="articles_physics_simplified/the-complete-lagrangian-density-of-the-electroweak-model_simplified.html">The Complete Lagrangian Density of the Electroweak Model (simplified)</a>
+
+### The Field Equation
+
+<a href="articles_physics_simplified/the-field-equation-of-the-electroweak-model-yang-mills-dirac-and-klein-gordon-on-its-own-fields_simplified.html">The Field Equation of the Electroweak Model: Yang–Mills, Dirac and Klein–Gordon on Its Own Fields (simplified)</a>
+
+### The Solutions
+
+<a href="articles_physics_simplified/the-solutions-of-the-electroweak-model-the-w-and-z-bosons-the-doublet-and-the-three-goldstones_simplified.html">The Solutions of the Electroweak Model: The $W$ and $Z$ Bosons, the Doublet and the Three Goldstones (simplified)</a>
+
+<a href="articles_physics_simplified/electroweak-symmetry-breaking-the-doublet-the-potential-and-the-vector-boson-masses_simplified.html">Electroweak Symmetry Breaking: the Doublet, the Potential and the Vector-Boson Masses (simplified)</a>
+
+<a href="articles_physics_simplified/the-majorana-equation-in-biquaternionic-form_simplified.html">The Majorana Equation in Biquaternionic Form (simplified)</a>
+
+### The Applications
+
+<a href="articles_physics_simplified/the-applications-of-the-electroweak-model-muon-decay-neutrino-scattering-and-electroweak-precision_simplified.html">The Applications of the Electroweak Model: Muon Decay, Neutrino Scattering and Electroweak Precision (simplified)</a>
+
+### The Force on a Trajectory from the Guidance Equation
+
+<a href="articles_physics_simplified/the-force-on-a-trajectory-in-the-electroweak-model-the-charged-and-neutral-currents_simplified.html">The Force on a Trajectory in the Electroweak Model: The Charged and Neutral Currents (simplified)</a>
+
+### The Promotion
+
+<a href="articles_physics_simplified/the-promotion-of-the-electroweak-system-mode-expansions-gauge-fixing-and-the-ghosts_simplified.html">The Promotion of the Electroweak System: Mode Expansions, Gauge Fixing and the Ghosts (simplified)</a>
+
+### The Chain
+
+<a href="articles_physics_simplified/the-chain-of-the-electroweak-model-the-propagators-the-generating-functional-and-the-amplitudes_simplified.html">The Chain of the Electroweak Model: The Propagators, the Generating Functional and the Amplitudes (simplified)</a>
+
+### The Diagram and the Cross Section
+
+<a href="articles_physics_simplified/the-electroweak-feynman-rules-three-propagators-the-charged-and-neutral-vertices-and-the-tree-amplitudes_simplified.html">The Electroweak Feynman Rules: Three Propagators, the Charged and Neutral Vertices and the Tree Amplitudes (simplified)</a>
+
+<a href="articles_physics_simplified/the-tree-amplitudes-of-the-electroweak-model-muon-decay-neutrino-scattering-and-w-z-production_simplified.html">The Tree Amplitudes of the Electroweak Model: Muon Decay, Neutrino Scattering and $W/Z$ Production (simplified)</a>
+
+<a href="articles_physics_simplified/the-ckm-matrix-cp-violation-and-the-pmns-matrix-in-the-electroweak-model_simplified.html">The CKM Matrix, CP Violation and the PMNS Matrix in the Electroweak Model (simplified)</a>
+
+### The Regulator and the Subtraction
+
+<a href="articles_physics_simplified/the-regulator-and-the-subtraction-of-the-electroweak-model-gauge-fixing-the-slavnov-taylor-identity-and-the-counterterms_simplified.html">The Regulator and the Subtraction of the Electroweak Model: Gauge Fixing, the Slavnov–Taylor Identity and the Counterterms (simplified)</a>
+
+### The One-Loop Coefficient
+
+<a href="articles_physics_simplified/the-one-loop-coefficient-of-the-electroweak-model-the-beta-functions-of-g-and-g-y-the-top-yukawa-and-the-higgs-quartic_simplified.html">The One-Loop Coefficient of the Electroweak Model: The Beta Functions of $g$ and $g_{\mathrm Y}$, the Top Yukawa and the Higgs Quartic (simplified)</a>
+
+### What the Coefficient Is For
+
+<a href="articles_physics_simplified/what-the-coefficient-is-for-in-the-electroweak-model-the-running-of-g-and-g-y-and-the-weinberg-angle_simplified.html">What the Coefficient Is For in the Electroweak Model: The Running of $g$ and $g_{\mathrm Y}$ and the Weinberg Angle (simplified)</a>
+
+### The Effective Theory
+
+<a href="articles_physics_simplified/the-effective-theory-of-the-electroweak-model-the-fermi-theory-the-derivative-cut-and-the-matching-at-m-w_simplified.html">The Effective Theory of the Electroweak Model: The Fermi Theory, the Derivative Cut and the Matching at $M_W$ (simplified)</a>
+
+### The Gauge Promotion, the Anomaly and the Axioms
+
+<a href="articles_physics_simplified/the-gauge-identity-the-anomaly-and-the-axioms-of-the-electroweak-model_simplified.html">The Gauge Identity, the Anomaly and the Axioms of the Electroweak Model (simplified)</a>
+
+### From the Element to the Fluid Equations
+
+<a href="articles_physics_simplified/the-electroweak-fluid-the-four-carrier-chart-the-doublet-chart-and-the-multi-fluid-rule_simplified.html">The Electroweak Fluid: The Four-Carrier Chart, the Doublet Chart and the Multi-Fluid Rule (simplified)</a>
+
+### From the Fluid Equations to the Thermodynamic Equations
+
+<a href="articles_physics_simplified/the-electroweak-thermodynamics-the-w-z-bath-the-doublet-and-the-equation-of-state_simplified.html">The Electroweak Thermodynamics: The $W/Z$ Bath, the Doublet and the Equation of State (simplified)</a>
+
+### The Informational Sector: Multi-Qubit Composition, Entanglement and Entropy
+
+<a href="articles_physics_simplified/the-informational-sector-in-the-electroweak-model-chiral-fermions-hypercharge-and-the-singlet-reduction_simplified.html">The Informational Sector in the Electroweak Model: Chiral Fermions, Hypercharge and the Singlet Reduction (simplified)</a>
+
+### Neighbouring Objects, Deformations and Branches Not Taken
+
+<a href="articles_physics_simplified/the-neighbouring-objects-of-the-electroweak-model-qcd-plus-qed-bosonic-electroweak-and-the-free-layer_simplified.html">The Neighbouring Objects of the Electroweak Model: QCD+QED, Bosonic Electroweak and the Free Layer (simplified)</a>
+
+<a href="articles_physics_simplified/branches-not-taken-in-the-electroweak-model-the-lepton-only-anomaly-and-the-chiral-non-abelian-route_simplified.html">Branches Not Taken in the Electroweak Model: The Lepton-Only Anomaly and the Chiral Non-Abelian Route (simplified)</a>
+
+<a href="articles_physics_simplified/deformations-of-the-electroweak-model-right-handed-neutrinos-and-a-second-doublet_simplified.html">Deformations of the Electroweak Model: Right-Handed Neutrinos and a Second Doublet (simplified)</a>
+
+### The Particular Cases
+
+<a href="articles_physics_simplified/the-particular-cases-of-the-electroweak-model-bosonic-electroweak-lepton-only-and-the-free-layer_simplified.html">The Particular Cases of the Electroweak Model: Bosonic Electroweak, Lepton-Only and the Free Layer (simplified)</a>
+
+<a href="articles_physics_simplified/the-lepton-only-electroweak-model-is-anomalous-why-quarks-cannot-be-deleted_simplified.html">The Lepton-Only Electroweak Model Is Anomalous: Why Quarks Cannot Be Deleted (simplified)</a>
+
+<a href="articles_physics_simplified/the-charged-proca-case-w-coupled-to-a-without-z-and-the-higgs_simplified.html">The Charged Proca Case: $W^\pm$ Coupled to $A$ Without $Z$ and the Higgs (simplified)</a>
+
+<a href="articles_physics_simplified/the-electroweak-free-layer-four-vectors-twelve-species-and-one-scalar-without-vertices_simplified.html">The Electroweak Free Layer: Four Vectors, Twelve Species and One Scalar Without Vertices (simplified)</a>
+
+<a href="articles_physics_simplified/the-no-mixing-and-cp-conserving-cases-v-ckm-1-and-delta-ckm-0_simplified.html">The No-Mixing and CP-Conserving Cases: $V_{\mathrm{CKM}}=1$ and $\delta_{\mathrm{CKM}}=0$ (simplified)</a>
+
+### Approximations
+
+<a href="articles_physics_simplified/the-classical-limit-of-the-electroweak-model-alpha-pi-and-the-width-it-deletes_simplified.html">The Classical Limit of the Electroweak Model: $\alpha/\pi$ and the Width It Deletes (simplified)</a>
+
+<a href="articles_physics_simplified/the-non-relativistic-corner-of-the-electroweak-model-thomas-precession-and-the-charged-carriers_simplified.html">The Non-Relativistic Corner of the Electroweak Model: Thomas Precession and the Charged Carriers (simplified)</a>
+
+<a href="articles_physics_simplified/the-muon-at-gamma-29-3-one-coordinate-two-verdicts_simplified.html">The Muon at $\gamma=29.3$: One Coordinate, Two Verdicts (simplified)</a>
+
+<a href="articles_physics_simplified/nine-carriers-have-a-thomas-half-and-three-do-not-the-corner-that-needs-a-rest-frame_simplified.html">Nine Carriers Have a Thomas Half and Three Do Not: The Corner That Needs a Rest Frame (simplified)</a>
+
+<a href="articles_physics_simplified/the-composite-corner-of-the-electroweak-model-the-thomas-half-and-the-neutral-current_simplified.html">The Composite Corner of the Electroweak Model: The Thomas Half and the Neutral Current (simplified)</a>
+
+<a href="articles_physics_simplified/the-short-wavelength-corner-of-the-electroweak-model-zalpha-and-the-eikonal-of-charged-carriers_simplified.html">The Short-Wavelength Corner of the Electroweak Model: $Z\alpha$ and the Eikonal of Charged Carriers (simplified)</a>
+
+<a href="articles_physics_simplified/the-decoupling-corner-of-the-electroweak-model-lambda-at-m-w-and-the-fermi-constant_simplified.html">The Decoupling Corner of the Electroweak Model: $\Lambda$ at $M_W$ and the Fermi Constant (simplified)</a>
+
+<a href="articles_physics_simplified/the-mean-field-corner-of-the-electroweak-model-n-2-and-the-doublet-gradient_simplified.html">The Mean-Field Corner of the Electroweak Model: $N=2$ and the Doublet Gradient (simplified)</a>
+
+<a href="articles_physics_simplified/the-missing-strong-coupling-corner-why-the-electroweak-model-has-no-alpha-s_simplified.html">The Missing Strong-Coupling Corner: Why the Electroweak Model Has No $\alpha_s$ (simplified)</a>
+
+<a href="articles_physics_simplified/the-electroweak-precision-fit-three-inputs-the-observables-and-the-constraint-on-new-content_simplified.html">The Electroweak Precision Fit: Three Inputs, the Observables and the Constraint on New Content (simplified)</a>
+
+<a href="articles_physics_simplified/the-running-of-the-weak-mixing-angle-two-couplings-one-ratio-and-three-thresholds_simplified.html">The Running of the Weak Mixing Angle: Two Couplings, One Ratio and Three Thresholds (simplified)</a>
+
+<a href="articles_physics_simplified/the-loop-induced-pieces-of-the-electroweak-model-hgammagamma-and-hzgamma-without-hgg_simplified.html">The Loop-Induced Pieces of the Electroweak Model: $h\gamma\gamma$ and $hZ\gamma$ Without $hgg$ (simplified)</a>
+
+<a href="articles_physics_simplified/the-threshold-scales-of-the-electroweak-model-one-restructuring-and-four-routes-to-a-value_simplified.html">The Threshold Scales of the Electroweak Model: One Restructuring and Four Routes to a Value (simplified)</a>
+
+<a href="articles_physics_simplified/the-stability-and-triviality-corner-of-the-electroweak-model-the-higgs-quartic-at-one-loop_simplified.html">The Stability and Triviality Corner of the Electroweak Model: The Higgs Quartic at One Loop (simplified)</a>
+
+<a href="articles_physics_simplified/the-two-scales-of-the-electroweak-model-m-w-and-the-fermi-constant_simplified.html">The Two Scales of the Electroweak Model: $M_W$ and the Fermi Constant (simplified)</a>
+
+
+## Biquaternion Universe Bosonic Electroweak
+
+<!-- particular case of the Standard Model: the electroweak gauge and scalar sector without fermions. Deletes the eight gluons, all spin-half fields, the Yukawa block, the theta term and the mixing parameters; keeps four gauge fields and the scalar doublet; four parameters. Twenty-one sections in the common order, with one synthesis article per section. -->
+
+### Origin of the Model
+
+<a href="articles_physics_simplified/origin-of-the-model-the-bosonic-projection-the-deletion-of-the-spin-half-block-and-the-boundary-of-the-category_simplified.html">Origin of the Model: The Bosonic Projection, the Deletion of the Spin-Half Block and the Boundary of the Category (simplified)</a>
+
+### Fields, Representations and Admissible Terms
+
+<a href="articles_physics_simplified/the-fields-and-admissible-terms-of-the-bosonic-electroweak-model-four-vectors-one-doublet-and-the-dimension-four-list_simplified.html">The Fields and Admissible Terms of the Bosonic Electroweak Model: Four Vectors, One Doublet and the Dimension-Four List (simplified)</a>
+
+<a href="articles_physics_simplified/the-symmetry-group-su-2-l-x-u-1-y-of-the-bosonic-electroweak-model-gauge-fields-and-one-scalar-doublet_simplified.html">The Symmetry Group SU(2)_L × U(1)_Y of the Bosonic Electroweak Model: Gauge Fields and One Scalar Doublet (simplified)</a>
+
+<a href="articles_physics_simplified/the-census-rule-of-the-bosonic-electroweak-model-three-curvatures-one-scalar-kinetic-and-the-potential_simplified.html">The Census Rule of the Bosonic Electroweak Model: Three Curvatures, One Scalar Kinetic and the Potential (simplified)</a>
+
+<a href="articles_physics_simplified/the-broken-phase-content-of-the-bosonic-electroweak-model-four-vectors-three-goldstones-and-one-higgs_simplified.html">The Broken-Phase Content of the Bosonic Electroweak Model: Four Vectors, Three Goldstones and One Higgs (simplified)</a>
+
+### The Density and the Action from the Force
+
+<a href="articles_physics_simplified/the-density-and-the-action-of-the-bosonic-electroweak-model-three-curvatures-the-scalar-kinetic-and-the-potential_simplified.html">The Density and the Action of the Bosonic Electroweak Model: Three Curvatures, the Scalar Kinetic and the Potential (simplified)</a>
+
+<a href="articles_physics_simplified/the-gauge-self-interactions-of-the-bosonic-electroweak-model-two-triple-vertices-and-four-quartic-vertices_simplified.html">The Gauge Self-Interactions of the Bosonic Electroweak Model: Two Triple Vertices and Four Quartic Vertices (simplified)</a>
+
+<a href="articles_physics_simplified/the-two-vector-masses-and-the-higgs-potential-one-doublet-four-parameters-and-the-tadpole-condition_simplified.html">The Two Vector Masses and the Higgs Potential: One Doublet, Four Parameters and the Tadpole Condition (simplified)</a>
+
+<a href="articles_physics_simplified/the-complete-lagrangian-density-of-the-bosonic-electroweak-model_simplified.html">The Complete Lagrangian Density of the Bosonic Electroweak Model (simplified)</a>
+
+### The Field Equation
+
+<a href="articles_physics_simplified/the-field-equations-of-the-bosonic-electroweak-model-yang-mills-and-the-scalar-doublet_simplified.html">The Field Equations of the Bosonic Electroweak Model: Yang–Mills and the Scalar Doublet (simplified)</a>
+
+### The Solutions
+
+<a href="articles_physics_simplified/the-solutions-of-the-bosonic-electroweak-model-the-w-and-z-bosons-the-doublet-and-the-three-goldstones_simplified.html">The Solutions of the Bosonic Electroweak Model: The $W$ and $Z$ Bosons, the Doublet and the Three Goldstones (simplified)</a>
+
+<a href="articles_physics_simplified/electroweak-symmetry-breaking-the-doublet-the-potential-and-the-vector-boson-masses_simplified.html">Electroweak Symmetry Breaking: the Doublet, the Potential and the Vector-Boson Masses (simplified)</a>
+
+<a href="articles_physics_simplified/the-sphaleron-in-the-bosonic-electroweak-model-the-barrier-without-fermions_simplified.html">The Sphaleron in the Bosonic Electroweak Model: The Barrier Without Fermions (simplified)</a>
+
+### The Applications
+
+<a href="articles_physics_simplified/the-applications-of-the-bosonic-electroweak-model-diboson-scattering-triple-gauge-couplings-and-the-electroweak-phase-transition_simplified.html">The Applications of the Bosonic Electroweak Model: Diboson Scattering, Triple Gauge Couplings and the Electroweak Phase Transition (simplified)</a>
+
+### The Force on a Trajectory from the Guidance Equation
+
+<a href="articles_physics_simplified/the-force-on-a-trajectory-in-the-bosonic-electroweak-model-the-gauge-field-and-the-scalar-gradient_simplified.html">The Force on a Trajectory in the Bosonic Electroweak Model: The Gauge Field and the Scalar Gradient (simplified)</a>
+
+### The Promotion
+
+<a href="articles_physics_simplified/the-promotion-of-the-bosonic-electroweak-system-the-gauge-fixed-action-the-ghosts-and-the-five-propagators_simplified.html">The Promotion of the Bosonic Electroweak System: The Gauge-Fixed Action, the Ghosts and the Five Propagators (simplified)</a>
+
+<a href="articles_physics_simplified/the-quantum-apparatus-of-the-electroweak-particular-cases-five-propagators-four-ghost-pairs-and-one-parameter_simplified.html">The Quantum Apparatus of the Electroweak Particular Cases: Five Propagators, Four Ghost Pairs and One Parameter (simplified)</a>
+
+### The Chain
+
+<a href="articles_physics_simplified/the-chain-of-the-bosonic-electroweak-model-the-generating-functional-the-propagators-and-the-tree-level-amplitudes_simplified.html">The Chain of the Bosonic Electroweak Model: The Generating Functional, the Propagators and the Tree-Level Amplitudes (simplified)</a>
+
+### The Diagram and the Cross Section
+
+<a href="articles_physics_simplified/the-bosonic-electroweak-feynman-rules-five-propagators-the-gauge-vertices-and-the-tree-amplitudes_simplified.html">The Bosonic Electroweak Feynman Rules: Five Propagators, the Gauge Vertices and the Tree Amplitudes (simplified)</a>
+
+### The Regulator and the Subtraction
+
+<a href="articles_physics_simplified/the-regulator-and-the-subtraction-of-the-bosonic-electroweak-model-gauge-fixing-the-slavnov-taylor-identity-and-the-counterterms_simplified.html">The Regulator and the Subtraction of the Bosonic Electroweak Model: Gauge Fixing, the Slavnov–Taylor Identity and the Counterterms (simplified)</a>
+
+### The One-Loop Coefficient
+
+<a href="articles_physics_simplified/the-one-loop-coefficient-of-the-bosonic-electroweak-model-the-beta-functions-of-g-and-g-y-and-the-higgs-quartic_simplified.html">The One-Loop Coefficient of the Bosonic Electroweak Model: The Beta Functions of $g$ and $g_{\mathrm Y}$ and the Higgs Quartic (simplified)</a>
+
+### What the Coefficient Is For
+
+<a href="articles_physics_simplified/what-the-coefficient-is-for-in-the-bosonic-electroweak-model-the-running-of-g-and-g-y-and-the-stability-of-the-potential_simplified.html">What the Coefficient Is For in the Bosonic Electroweak Model: The Running of $g$ and $g_{\mathrm Y}$ and the Stability of the Potential (simplified)</a>
+
+### The Effective Theory
+
+<a href="articles_physics_simplified/the-effective-theory-of-the-bosonic-electroweak-model-the-derivative-cut-the-electroweak-chiral-lagrangian-and-the-matching-at-m-w_simplified.html">The Effective Theory of the Bosonic Electroweak Model: The Derivative Cut, the Electroweak Chiral Lagrangian and the Matching at $M_W$ (simplified)</a>
+
+### The Gauge Promotion, the Anomaly and the Axioms
+
+<a href="articles_physics_simplified/the-gauge-identity-the-anomaly-and-the-axioms-of-the-bosonic-electroweak-model_simplified.html">The Gauge Identity, the Anomaly and the Axioms of the Bosonic Electroweak Model (simplified)</a>
+
+### From the Element to the Fluid Equations
+
+<a href="articles_physics_simplified/the-bosonic-electroweak-fluid-the-gauge-and-scalar-charts-and-the-multi-fluid-rule_simplified.html">The Bosonic Electroweak Fluid: The Gauge and Scalar Charts and the Multi-Fluid Rule (simplified)</a>
+
+### From the Fluid Equations to the Thermodynamic Equations
+
+<a href="articles_physics_simplified/the-bosonic-electroweak-thermodynamics-the-gauge-higgs-plasma-and-the-electroweak-phase-transition_simplified.html">The Bosonic Electroweak Thermodynamics: The Gauge-Higgs Plasma and the Electroweak Phase Transition (simplified)</a>
+
+### The Informational Sector: Multi-Qubit Composition, Entanglement and Entropy
+
+<a href="articles_physics_simplified/the-informational-sector-in-the-bosonic-electroweak-model-the-real-doublet-the-gauge-redundancy-and-the-absence-of-entanglement-carriers_simplified.html">The Informational Sector in the Bosonic Electroweak Model: The Real Doublet, the Gauge Redundancy and the Absence of Entanglement Carriers (simplified)</a>
+
+### Neighbouring Objects, Deformations and Branches Not Taken
+
+<a href="articles_physics_simplified/the-neighbouring-objects-of-the-bosonic-electroweak-model-electroweak-model-charged-proca-and-the-higgs-sector_simplified.html">The Neighbouring Objects of the Bosonic Electroweak Model: Electroweak Model, Charged Proca and the Higgs Sector (simplified)</a>
+
+<a href="articles_physics_simplified/branches-not-taken-in-the-bosonic-electroweak-model-fermions-yukawa-couplings-and-the-chiral-wall_simplified.html">Branches Not Taken in the Bosonic Electroweak Model: Fermions, Yukawa Couplings and the Chiral Wall (simplified)</a>
+
+### The Particular Cases
+
+<a href="articles_physics_simplified/the-particular-cases-of-the-bosonic-electroweak-model-charged-proca-the-higgs-sector-and-the-free-bosonic-layer_simplified.html">The Particular Cases of the Bosonic Electroweak Model: Charged Proca, the Higgs Sector and the Free Bosonic Layer (simplified)</a>
+
+<a href="articles_physics_simplified/the-charged-proca-case-w-coupled-to-a-without-z-and-the-higgs_simplified.html">The Charged Proca Case: $W^\pm$ Coupled to $A$ Without $Z$ and the Higgs (simplified)</a>
+
+<a href="articles_physics_simplified/the-higgs-sector-one-real-scalar-without-gauge-fields_simplified.html">The Higgs Sector: One Real Scalar Without Gauge Fields (simplified)</a>
+
+<a href="articles_physics_simplified/the-free-bosonic-layer-maxwell-proca-and-klein-gordon_simplified.html">The Free Bosonic Layer: Maxwell, Proca and Klein–Gordon (simplified)</a>
+
+### Approximations
+
+<a href="articles_physics_simplified/the-classical-limit-of-the-bosonic-electroweak-model-alpha-pi-and-the-loop-expansion_simplified.html">The Classical Limit of the Bosonic Electroweak Model: $\alpha/\pi$ and the Loop Expansion (simplified)</a>
+
+<a href="articles_physics_simplified/the-non-relativistic-corner-of-the-bosonic-electroweak-model-the-scalar-and-the-longitudinal-w_simplified.html">The Non-Relativistic Corner of the Bosonic Electroweak Model: The Scalar and the Longitudinal $W$ (simplified)</a>
+
+<a href="articles_physics_simplified/the-composite-corner-of-the-bosonic-electroweak-model-thomas-precession-is-absent-without-spin-half-carriers_simplified.html">The Composite Corner of the Bosonic Electroweak Model: Thomas Precession Is Absent Without Spin-Half Carriers (simplified)</a>
+
+<a href="articles_physics_simplified/the-short-wavelength-corner-of-the-bosonic-electroweak-model-the-scalar-the-longitudinal-mode-and-the-equivalence-theorem_simplified.html">The Short-Wavelength Corner of the Bosonic Electroweak Model: The Scalar, the Longitudinal Mode and the Equivalence Theorem (simplified)</a>
+
+<a href="articles_physics_simplified/the-decoupling-corner-of-the-bosonic-electroweak-model-lambda-at-m-w-and-the-bosonic-effective-theory_simplified.html">The Decoupling Corner of the Bosonic Electroweak Model: $\Lambda$ at $M_W$ and the Bosonic Effective Theory (simplified)</a>
+
+<a href="articles_physics_simplified/the-mean-field-corner-of-the-bosonic-electroweak-model-n-2-and-the-doublet-gradient_simplified.html">The Mean-Field Corner of the Bosonic Electroweak Model: $N=2$ and the Doublet Gradient (simplified)</a>
+
+<a href="articles_physics_simplified/the-strong-coupling-corner-of-the-bosonic-electroweak-model-the-higgs-quartic-and-the-unitarity-bound_simplified.html">The Strong-Coupling Corner of the Bosonic Electroweak Model: The Higgs Quartic and the Unitarity Bound (simplified)</a>
+
+<a href="articles_physics_simplified/the-electroweak-phase-transition-at-finite-temperature-the-higgs-potential-without-fermions_simplified.html">The Electroweak Phase Transition at Finite Temperature: The Higgs Potential Without Fermions (simplified)</a>
+
+<a href="articles_physics_simplified/the-running-of-the-higgs-quartic-the-gauge-and-scalar-contributions-without-a-top-loop_simplified.html">The Running of the Higgs Quartic: The Gauge and Scalar Contributions Without a Top Loop (simplified)</a>
+
+<a href="articles_physics_simplified/the-stability-of-the-potential-the-bosonic-one-loop-effective-potential_simplified.html">The Stability of the Potential: The Bosonic One-Loop Effective Potential (simplified)</a>
+
+
+## Biquaternion Universe QCD+QED
+
+<!-- particular case of the Standard Model: the strong and electromagnetic sectors together, with the weak sector deleted. Keeps the gluon octet, the photon, nine charged fermions with colour, the six quark masses, three charged-lepton masses and the theta term; no scalar; twelve parameters. Twenty-one sections in the common order, with one synthesis article per section. -->
+
+### Origin of the Model
+
+<a href="articles_physics_simplified/origin-of-the-model-the-strong-electromagnetic-projection-and-the-deletion-of-the-weak-sector_simplified.html">Origin of the Model: The Strong-Electromagnetic Projection and the Deletion of the Weak Sector (simplified)</a>
+
+### Fields, Representations and Admissible Terms
+
+<a href="articles_physics_simplified/the-fields-and-admissible-terms-of-qcd-plus-qed-the-octet-the-photon-the-triplet-and-the-dimension-four-list_simplified.html">The Fields and Admissible Terms of QCD+QED: The Octet, the Photon, the Triplet and the Dimension-Four List (simplified)</a>
+
+<a href="articles_physics_simplified/the-symmetry-group-su-3-c-x-u-1-em-of-qcd-plus-qed-two-factors-two-couplings-and-one-charge-matrix_simplified.html">The Symmetry Group SU(3)_c × U(1)_em of QCD+QED: Two Factors, Two Couplings and One Charge Matrix (simplified)</a>
+
+<a href="articles_physics_simplified/the-content-and-coefficients-of-qcd-plus-qed-nine-vectors-nine-charged-fermions-and-twelve-parameters_simplified.html">The Content and Coefficients of QCD+QED: Nine Vectors, Nine Charged Fermions and Twelve Parameters (simplified)</a>
+
+### The Density and the Action from the Force
+
+<a href="articles_physics_simplified/the-density-and-the-action-of-qcd-plus-qed-two-curvatures-one-dirac-term-and-the-theta-term_simplified.html">The Density and the Action of QCD+QED: Two Curvatures, One Dirac Term and the Theta Term (simplified)</a>
+
+<a href="articles_physics_simplified/the-gauge-self-interactions-of-qcd-plus-qed-the-gluon-triple-and-quartic-vertices-and-no-photon-self-coupling_simplified.html">The Gauge Self-Interactions of QCD+QED: The Gluon Triple and Quartic Vertices and No Photon Self-Coupling (simplified)</a>
+
+<a href="articles_physics_simplified/the-complete-lagrangian-density-of-qcd-plus-qed_simplified.html">The Complete Lagrangian Density of QCD+QED (simplified)</a>
+
+### The Field Equation
+
+<a href="articles_physics_simplified/the-field-equation-of-qcd-plus-qed-yang-mills-with-a-colour-current-and-maxwell-with-an-electric-current_simplified.html">The Field Equation of QCD+QED: Yang–Mills with a Colour Current and Maxwell with an Electric Current (simplified)</a>
+
+### The Solutions
+
+<a href="articles_physics_simplified/the-solutions-of-qcd-plus-qed-instantons-the-theta-vacuum-and-the-coulomb-field_simplified.html">The Solutions of QCD+QED: Instantons, the Theta Vacuum and the Coulomb Field (simplified)</a>
+
+<a href="articles_physics_simplified/the-classical-solutions-of-qcd-plus-qed-plane-waves-coulomb-fields-and-the-non-abelian-vacuum_simplified.html">The Classical Solutions of QCD+QED: Plane Waves, Coulomb Fields and the Non-Abelian Vacuum (simplified)</a>
+
+### The Applications
+
+<a href="articles_physics_simplified/the-applications-of-qcd-plus-qed-the-parton-model-jets-and-hadron-structure_simplified.html">The Applications of QCD+QED: The Parton Model, Jets and Hadron Structure (simplified)</a>
+
+<a href="articles_physics_simplified/the-applications-of-qcd-plus-qed-bound-states-compton-scattering-and-radiative-corrections_simplified.html">The Applications of QCD+QED: Bound States, Compton Scattering and Radiative Corrections (simplified)</a>
+
+### The Force on a Trajectory from the Guidance Equation
+
+<a href="articles_physics_simplified/the-force-on-a-trajectory-in-qcd-plus-qed-the-wong-equation-and-the-lorentz-force-together_simplified.html">The Force on a Trajectory in QCD+QED: The Wong Equation and the Lorentz Force Together (simplified)</a>
+
+<a href="articles_physics_simplified/the-quark-trajectory-in-qcd-plus-qed-colour-precession-and-electric-acceleration_simplified.html">The Quark Trajectory in QCD+QED: Colour Precession and Electric Acceleration (simplified)</a>
+
+### The Promotion
+
+<a href="articles_physics_simplified/the-promotion-of-the-quark-gluon-photon-system-mode-expansions-gauge-fixing-and-the-ghosts_simplified.html">The Promotion of the Quark-Gluon-Photon System: Mode Expansions, Gauge Fixing and the Ghosts (simplified)</a>
+
+### The Chain
+
+<a href="articles_physics_simplified/the-chain-of-qcd-plus-qed-the-generating-functional-the-colour-and-electric-traces-and-the-cross-section_simplified.html">The Chain of QCD+QED: The Generating Functional, the Colour and Electric Traces and the Cross Section (simplified)</a>
+
+### The Diagram and the Cross Section
+
+<a href="articles_physics_simplified/the-qcd-plus-qed-feynman-rules-three-propagators-the-quark-gluon-and-quark-photon-vertices-and-the-tree-amplitudes_simplified.html">The QCD+QED Feynman Rules: Three Propagators, the Quark-Gluon and Quark-Photon Vertices and the Tree Amplitudes (simplified)</a>
+
+<a href="articles_physics_simplified/the-tree-amplitudes-of-qcd-plus-qed-quark-scattering-compton-scattering-and-pair-annihilation_simplified.html">The Tree Amplitudes of QCD+QED: Quark Scattering, Compton Scattering and Pair Annihilation (simplified)</a>
+
+### The Regulator and the Subtraction
+
+<a href="articles_physics_simplified/the-regulator-and-the-subtraction-of-qcd-plus-qed-the-lattice-the-ward-identity-and-the-slavnov-taylor-identity_simplified.html">The Regulator and the Subtraction of QCD+QED: The Lattice, the Ward Identity and the Slavnov–Taylor Identity (simplified)</a>
+
+<a href="articles_physics_simplified/the-counterterms-of-qcd-plus-qed-two-couplings-nine-masses-and-the-theta-term_simplified.html">The Counterterms of QCD+QED: Two Couplings, Nine Masses and the Theta Term (simplified)</a>
+
+### The One-Loop Coefficient
+
+<a href="articles_physics_simplified/the-one-loop-coefficient-of-qcd-plus-qed-the-two-beta-functions-the-sign-of-b-0-and-the-screening-of-alpha_simplified.html">The One-Loop Coefficient of QCD+QED: The Two Beta Functions, the Sign of $b_0$ and the Screening of $\alpha$ (simplified)</a>
+
+<a href="articles_physics_simplified/the-mixed-one-loop-contributions-quark-loops-in-the-photon-self-energy-and-charged-loop-corrections-to-the-gluon_simplified.html">The Mixed One-Loop Contributions: Quark Loops in the Photon Self-Energy and Charged-Loop Corrections to the Gluon (simplified)</a>
+
+### What the Coefficient Is For
+
+<a href="articles_physics_simplified/what-the-coefficient-is-for-in-qcd-plus-qed-asymptotic-freedom-the-running-of-alpha-and-the-scale_simplified.html">What the Coefficient Is For in QCD+QED: Asymptotic Freedom, the Running of $\alpha$ and the Scale (simplified)</a>
+
+### The Effective Theory
+
+<a href="articles_physics_simplified/the-effective-theory-of-qcd-plus-qed-chiral-perturbation-theory-euler-heisenberg-and-the-matching-at-the-decoupling-scale_simplified.html">The Effective Theory of QCD+QED: Chiral Perturbation Theory, Euler–Heisenberg and the Matching at the Decoupling Scale (simplified)</a>
+
+<a href="articles_physics_simplified/the-threshold-scales-of-qcd-plus-qed-the-electron-threshold-and-the-qcd-scale_simplified.html">The Threshold Scales of QCD+QED: The Electron Threshold and the QCD Scale (simplified)</a>
+
+### The Gauge Promotion, the Anomaly and the Axioms
+
+<a href="articles_physics_simplified/the-gauge-identity-the-anomaly-and-the-axioms-of-qcd-plus-qed_simplified.html">The Gauge Identity, the Anomaly and the Axioms of QCD+QED (simplified)</a>
+
+### From the Element to the Fluid Equations
+
+<a href="articles_physics_simplified/the-qcd-plus-qed-fluid-the-gluon-quark-photon-and-charged-lepton-charts-and-the-multi-fluid-rule_simplified.html">The QCD+QED Fluid: The Gluon, Quark, Photon and Charged-Lepton Charts and the Multi-Fluid Rule (simplified)</a>
+
+### From the Fluid Equations to the Thermodynamic Equations
+
+<a href="articles_physics_simplified/the-qcd-plus-qed-thermodynamics-the-quark-gluon-plasma-the-pair-plasma-and-the-equation-of-state_simplified.html">The QCD+QED Thermodynamics: The Quark-Gluon Plasma, the Pair Plasma and the Equation of State (simplified)</a>
+
+### The Informational Sector: Multi-Qubit Composition, Entanglement and Entropy
+
+<a href="articles_physics_simplified/the-informational-sector-in-qcd-plus-qed-colour-confinement-charge-superselection-and-the-loss-of-partonic-information_simplified.html">The Informational Sector in QCD+QED: Colour Confinement, Charge Superselection and the Loss of Partonic Information (simplified)</a>
+
+### Neighbouring Objects, Deformations and Branches Not Taken
+
+<a href="articles_physics_simplified/the-neighbouring-objects-of-qcd-plus-qed-pure-qcd-pure-quantum-electrodynamics-and-the-standard-model_simplified.html">The Neighbouring Objects of QCD+QED: Pure QCD, Pure Quantum Electrodynamics and the Standard Model (simplified)</a>
+
+<a href="articles_physics_simplified/branches-not-taken-in-qcd-plus-qed-a-scalar-sector-weak-currents-and-the-ckm-matrix_simplified.html">Branches Not Taken in QCD+QED: A Scalar Sector, Weak Currents and the CKM Matrix (simplified)</a>
+
+<a href="articles_physics_simplified/deformations-of-qcd-plus-qed-adding-a-scalar-adding-a-weak-boson-and-the-return-to-the-standard-model_simplified.html">Deformations of QCD+QED: Adding a Scalar, Adding a Weak Boson and the Return to the Standard Model (simplified)</a>
+
+### The Particular Cases
+
+<a href="articles_physics_simplified/the-particular-cases-of-qcd-plus-qed-pure-yang-mills-quantum-electrodynamics-and-the-free-layer_simplified.html">The Particular Cases of QCD+QED: Pure Yang–Mills, Quantum Electrodynamics and the Free Layer (simplified)</a>
+
+<a href="articles_physics_simplified/the-pure-yang-mills-case-the-gluon-octet-without-quarks_simplified.html">The Pure Yang–Mills Case: The Gluon Octet Without Quarks (simplified)</a>
+
+<a href="articles_physics_simplified/the-quantum-electrodynamics-case-the-photon-quarks-and-charged-leptons-without-gluons_simplified.html">The Quantum Electrodynamics Case: The Photon, Quarks and Charged Leptons Without Gluons (simplified)</a>
+
+<a href="articles_physics_simplified/the-free-layer-of-qcd-plus-qed-one-photon-eight-gluons-and-nine-charged-fermions_simplified.html">The Free Layer of QCD+QED: One Photon, Eight Gluons and Nine Charged Fermions (simplified)</a>
+
+<a href="articles_physics_simplified/the-quenched-and-theta-zero-cases-one-fermion-loop-removed-and-cp-conserving-qcd-plus-qed_simplified.html">The Quenched and Theta-Zero Cases: One Fermion Loop Removed and CP-Conserving QCD+QED (simplified)</a>
+
+### Approximations
+
+<a href="articles_physics_simplified/the-classical-limit-of-qcd-plus-qed-two-couplings-two-loop-weights-and-one-budget_simplified.html">The Classical Limit of QCD+QED: Two Couplings, Two Loop Weights and One Budget (simplified)</a>
+
+<a href="articles_physics_simplified/the-non-relativistic-corner-of-qcd-plus-qed-colour-coulomb-positronium-and-the-integrated-out-positron_simplified.html">The Non-Relativistic Corner of QCD+QED: Colour–Coulomb, Positronium and the Integrated-Out Positron (simplified)</a>
+
+<a href="articles_physics_simplified/the-composite-corner-of-qcd-plus-qed-thomas-precession-and-wong-s-equation_simplified.html">The Composite Corner of QCD+QED: Thomas Precession and Wong's Equation (simplified)</a>
+
+<a href="articles_physics_simplified/the-short-wavelength-corner-of-qcd-plus-qed-the-photon-the-parton-and-the-wilson-line_simplified.html">The Short-Wavelength Corner of QCD+QED: The Photon, the Parton and the Wilson Line (simplified)</a>
+
+<a href="articles_physics_simplified/the-decoupling-corner-of-qcd-plus-qed-the-electron-threshold-and-the-qcd-scale_simplified.html">The Decoupling Corner of QCD+QED: The Electron Threshold and the QCD Scale (simplified)</a>
+
+<a href="articles_physics_simplified/the-large-n-corner-of-qcd-plus-qed-colour-at-n-3-and-the-abelian-limit_simplified.html">The Large-$N$ Corner of QCD+QED: Colour at $N=3$ and the Abelian Limit (simplified)</a>
+
+<a href="articles_physics_simplified/the-strong-coupling-corner-of-qcd-plus-qed-confinement-and-the-chiral-condensate_simplified.html">The Strong-Coupling Corner of QCD+QED: Confinement and the Chiral Condensate (simplified)</a>
+
+<a href="articles_physics_simplified/the-two-scales-of-qcd-plus-qed-lambda-qcd-and-m-e-in-one-category_simplified.html">The Two Scales of QCD+QED: $\Lambda_{\mathrm{QCD}}$ and $m_e$ in One Category (simplified)</a>
+
+<a href="articles_physics_simplified/the-colour-coulomb-potential-at-n-3-c-f-4-3-and-the-octet-repulsion_simplified.html">The Colour–Coulomb Potential at $N=3$: $C_F=4/3$ and the Octet Repulsion (simplified)</a>
+
+<a href="articles_physics_simplified/the-hyperfine-splitting-as-a-corner-only-number_simplified.html">The Hyperfine Splitting as a Corner-Only Number (simplified)</a>
+
+<a href="articles_physics_simplified/the-photon-gas-and-the-pair-plasma-at-finite-temperature_simplified.html">The Photon Gas and the Pair Plasma at Finite Temperature (simplified)</a>
+
+<a href="articles_physics_simplified/the-running-of-the-two-couplings-thresholds-and-the-piecewise-coupling_simplified.html">The Running of the Two Couplings: Thresholds and the Piecewise Coupling (simplified)</a>
+
+<a href="articles_physics_simplified/the-angle-the-classical-limit-cannot-see-why-theta-is-a-total-derivative-until-the-loop_simplified.html">The Angle the Classical Limit Cannot See: Why $\theta$ Is a Total Derivative Until the Loop (simplified)</a>
+
 ## Biquaternion Universe Quantum Chromodynamics
 
 <!-- the strong sector written as a model of its own: one simple non-abelian group, the octet and the triplet
@@ -6983,9 +7415,15 @@ projected leaves a smaller exact display, and neither move owes an error bar. --
 <a href="articles_physics_simplified/null-maxwell-fields-are-the-real-part-of-a-two-eikonal-product-batemans-converse-derived-without-spin-coefficients_simplified.html">Null Maxwell Fields Are the Real Part of a Two-Eikonal Product: Bateman's Converse Derived Without Spin Coefficients (simplified)</a>
 <!-- the normal form of a null field; the complexification F+i*F made duality-pure, null and simple; the totally null annihilator; Frobenius on it once, which is where the Maxwell equations enter; the three eikonal conditions as consequences; the real normal form with one null and one spacelike closed leg; the twist criterion for a real eikonal leg; the GL(2,C) freedom of the pair and the profile f(alpha,beta); the checks that separate nullness from closure. -->
 
-<a href="articles_physics_simplified/the-optical-scalars-of-the-radial-null-congruence-zero-shear-zero-twist-and-the-expansion-that-follows-the-ray_simplified.html">The Optical Scalars of the Radial Null Congruence: Zero Shear, Zero Twist, and the Expansion That Follows the Ray (simplified)</a>
+<a href="articles_physics_simplified/the-mariot-robinson-theorem-in-spin-coefficient-form-the-four-maxwell-equations-and-the-two-that-force-geodesy-and-shear-freeness_simplified.html">The Mariot–Robinson Theorem in Spin-Coefficient Form: The Four Maxwell Equations, and the Two That Force Geodesy and Shear-Freeness (simplified)</a>
 
 <a href="articles_physics_simplified/the-profile-freedom-of-a-null-field-one-function-of-one-characteristic-and-the-three-conditions-it-leaves-intact_simplified.html">The Profile Freedom of a Null Field: One Function of One Characteristic, and the Three Conditions It Leaves Intact (simplified)</a>
+
+<a href="articles_physics_simplified/the-optical-scalars-of-the-radial-null-congruence-zero-shear-zero-twist-and-the-expansion-that-follows-the-ray_simplified.html">The Optical Scalars of the Radial Null Congruence: Zero Shear, Zero Twist, and the Expansion That Follows the Ray (simplified)</a>
+
+<a href="articles_physics_simplified/the-string-is-the-chart-two-stereographic-charts-the-spinor-pair-and-the-locus-that-does-not-move_simplified.html">The String Is the Chart: Two Stereographic Charts, the Spinor Pair and the Locus That Does Not Move (simplified)</a>
+
+<a href="articles_physics_simplified/nullness-is-not-radiation-a-static-null-field-its-divergence-free-flux-and-the-source-radiation-needs_simplified.html">Nullness Is Not Radiation: A Static Null Field, Its Divergence-Free Flux, and the Source Radiation Needs (simplified)</a>
 
 <a href="articles_physics_simplified/the-boost-of-an-electromagnetic-plane-wave-as-a-rotation-and-a-dilation_simplified.html">The Boost of an Electromagnetic Plane Wave as a Rotation and a Dilation (simplified)</a>
 
@@ -6993,13 +7431,10 @@ projected leaves a smaller exact display, and neither move owes an error bar. --
 
 <a href="articles_physics_simplified/radiation-from-accelerated-charges-in-biquaternionic-form_simplified.html">Radiation from Accelerated Charges in Biquaternionic Form (simplified)</a>
 
-<a href="articles_physics_simplified/nullness-is-not-radiation-a-static-null-field-its-divergence-free-flux-and-the-source-radiation-needs_simplified.html">Nullness Is Not Radiation: A Static Null Field, Its Divergence-Free Flux, and the Source Radiation Needs (simplified)</a>
-
 <a href="articles_physics_simplified/exercise-the-retarded-potentials-and-the-greens-function_simplified.html">Exercise: The Retarded Potentials and the Green's Function (simplified)</a>
 
-<a href="articles_physics_simplified/the-string-is-the-chart-two-stereographic-charts-the-spinor-pair-and-the-locus-that-does-not-move_simplified.html">The String Is the Chart: Two Stereographic Charts, the Spinor Pair and the Locus That Does Not Move (simplified)</a>
-
 <a href="articles_physics_simplified/the-complex-displaced-singularity-and-the-circle-electron_simplified.html">The Complex-Displaced Singularity and the Circle Electron (simplified)</a>
+
 <a href="articles_physics_simplified/the-electron-clock-as-a-literal-object_simplified.html">The Electron Clock as a Literal Object: What the Path Supplies and What It Cannot (simplified)</a>
 <!-- the trembling read as a path: a massless charge on a null helix of radius $1/(4\pi\nu_{m_e})$, period $4.0466\times10^{-21}$ s, $h/2$ of action per turn; the Dirac current as the period average; the spin as orbital angular momentum $\hbar/2=1/(4\pi)$; the rest energy as $S\cdot\Omega_\zeta=\nu_{m_e}$, minimal coupling with the rotational momentum; the half-angle agreement with the corpus's factor of two, a consistency check; the null bivector $i(\vec e_x+i\vec e_y)$ and the coupling that denies a null spin a real moment; the moment as $g=1$ by the corpus's convective theorem and $g=2$ as $r_{\mathrm{chg}}=2r_{\mathrm{nrg}}$; the size bound and the fork; the channeling number, its calibration and the second-spacing test; and what is not claimed. -->
 
@@ -7197,8 +7632,6 @@ projected leaves a smaller exact display, and neither move owes an error bar. --
 
 <a href="articles_physics_simplified/the-twelve-spin-coefficients-in-the-null-tetrad_simplified.html">The Twelve Spin Coefficients in the Null Tetrad (simplified)</a>
 <!-- the connection in the null frame, $\Gamma_{abc}$ antisymmetric in the last pair and $4\times6=24$ real, twelve complex, the third count from the six-dimensional bivector $\mathrm{SL}(2,\mathbb{C})_{\mathbb{R}}$ taken four ways; the twelve named and grouped as $\kappa,\sigma,\rho,\tau$ on $\nabla l$, $\pi,\varsigma_{\mathrm{nps}},\mu,\jmath$ on $\nabla n$ and the four real $\varepsilon,\gamma,\beta,\alpha$; the four directional derivatives and the six commutators that carry the coefficients; the weight rule, each coefficient a contraction of one gradient with two legs, $\nabla l\sim(1,0)$ and $\nabla n\sim(-1,0)$ and $\nabla m\sim(0,1)$, reproducing $\kappa(2,1)$, $\sigma(1,2)$, $\rho(1,0)$, $\tau(0,1)$ and the negative weights of the $n$ block; the two quadruples as the two idempotent corners and the asymmetry $lm=\sigma m$, $ml=0$ as the reason the boost is not an algebra automorphism; the three readings of the coefficients, connection in the frame, non-integrability of the frame and optical scalars $\rho$ and $\sigma$; and Goldberg–Sachs, geodesic and shear-free equivalent to $\tilde{Ξ}_0=0$ in an Einstein space, as a theorem the algebra hosts the vocabulary of and does not derive. -->
-
-<a href="articles_physics_simplified/the-mariot-robinson-theorem-in-spin-coefficient-form-the-four-maxwell-equations-and-the-two-that-force-geodesy-and-shear-freeness_simplified.html">The Mariot–Robinson Theorem in Spin-Coefficient Form: The Four Maxwell Equations, and the Two That Force Geodesy and Shear-Freeness (simplified)</a>
 
 <a href="articles_physics_simplified/the-gap_simplified.html">The Gap: Three Native Objects and Three Transcribed (simplified)</a>
 <!-- the ledger once, itemised: native, the four legs as zero divisors and rank-one matrices, the identity with the matrix-unit basis, the multiplication table, the block-antidiagonal pairing, the trace criterion, the sphere of idempotents and the link, the dyad and its normalization, the inner products and the interval, the bivector for the connection's values, and the spinor module $S$; not native, the connection, the curvature and the dynamics with the global structure, in increasing order of severity; and the notation of the section in one table. -->
