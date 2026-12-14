@@ -79,9 +79,9 @@
 <h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
 <h3 id="1-the-photon-as-probe">1. The photon as probe</h3>
 <p>$$
-J^\mu_{\mathrm{em}}=\sum_fQ_f\bar q_f\mathbf{g}_\mu q_f+\sum_2\pi\alpha_u Q_\alpha\bar\ell_2\pi\alpha_u\mathbf{g}_\mu\ell_2\pi\alpha_u,
+J_{\mathrm{em},\mu}=\sum_fQ_f\bar q_f\mathbf{g}_\mu q_f+\sum_2\pi\alpha_u Q_\alpha\bar\ell_2\pi\alpha_u\mathbf{g}_\mu\ell_2\pi\alpha_u,
 \qquad
-\mathcal L_{\mathrm{int}}=-eA_\mu J^\mu_{\mathrm{em}}.
+\mathcal L_{\mathrm{int}}=-eA_\mu J_{\mathrm{em},\mu}.
 $$
 There is no $Z$ or $W$ exchange and no neutrino probe: the structure functions are purely electromagnetic, coupling through $Q_f^2$ in the cross-section. At high $Q$, $2\pi\alpha_u(Q)$ is small and $\alpha_s(Q)\ll1$ thanks to $b_0=7$.</p>
 <h3 id="2-partons-and-photon-splitting">2. Partons and photon splitting</h3>
@@ -100,7 +100,7 @@ PDFs evolve by DGLAP with $\alpha_s(\mu)$ (and $2\pi\alpha_u(\mu)$ for lepton/ph
 $$
 \mathcal O_\Gamma(x,y)=\bar q_f(x)\Gamma\mathcal W(x,y)q_f(y),
 \qquad
-\mathcal W(x,y)=\mathcal P\exp\!\left[i\int_y^x dz^\mu\left(g_sT^aG^a_\mu+eQ_fA_\mu\right)\right].
+\mathcal W(x,y)=\mathcal P\exp\!\left[i\int_y^x dz_{\mu}\left(g_sT_{a}G_{a,\mu}+eQ_fA_\mu\right)\right].
 $$
 The quark PDF is the matrix element of this bilinear with a light-like Wilson line:
 $$
@@ -121,7 +121,7 @@ Gluon PDFs use an adjoint Wilson line; the cusp anomalous dimension has colour a
 <h3 id="why-this-article-is-longer-than-a-bare-definition">Why this article is longer than a bare definition</h3>
 <p>The full article writes the electromagnetic current, derives the need for the Wilson line, explains the factorisation of hard coefficients and parton densities, and distinguishes this short-distance regime from the confining infrared.</p>
 <h3 id="7-key-checks-and-limits">7. Key checks and limits</h3>
-<p><strong>Derivation snapshot.</strong> The photon interacts through the electromagnetic current $J^\mu=\sum_\psi eQ_\psi\bar\psi\mathbf{g}_\mu\psi$, so the deep-inelastic structure functions are matrix elements of products of this current. Because quarks carry colour, a gauge-invariant operator cannot be a bare bilinear $\bar q(x)\mathbf{g}_\mu q(0)$; it requires a Wilson line $\mathcal W(x,0)=\mathcal P\exp[ig_s\int_0^xT^aG^a_\mu dz^\mu]$ connecting the two points, which makes the operator invariant under both colour and electromagnetic gauge transformations.</p>
+<p><strong>Derivation snapshot.</strong> The photon interacts through the electromagnetic current $J_{\mu}=\sum_\psi eQ_\psi\bar\psi\mathbf{g}_\mu\psi$, so the deep-inelastic structure functions are matrix elements of products of this current. Because quarks carry colour, a gauge-invariant operator cannot be a bare bilinear $\bar q(x)\mathbf{g}_\mu q(0)$; it requires a Wilson line $\mathcal W(x,0)=\mathcal P\exp[ig_s\int_0^xT_{a}G_{a,\mu} dz_{\mu}]$ connecting the two points, which makes the operator invariant under both colour and electromagnetic gauge transformations.</p>
 <p><strong>Counting check.</strong> At short distance the hard coefficients are small because $\alpha_s\to0$; the parton densities are gauge-invariant because they include a colour Wilson line. The photon couples through $eQ_\psi$ and there is no weak boson exchange.</p>
 <p><strong>Limit check.</strong> Set $g_s=0$: the Wilson line becomes the identity and the parton densities reduce to free quark number densities, the QED short-distance limit. Set $e=0$: the photon probe disappears and only gluon-initiated hard processes remain.</p>
 <p><strong>Place in the category.</strong> The corner uses What the Coefficient Is For and The Applications of QCD+QED. Its confining counterpart is The Strong-Coupling Corner. The parent limits are obtained by setting the other coupling to zero, and the boundary statements above identify which fields and parameters are deleted.</p>

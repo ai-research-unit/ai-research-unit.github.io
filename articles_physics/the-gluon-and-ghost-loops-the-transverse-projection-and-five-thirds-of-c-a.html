@@ -80,7 +80,7 @@
 <p><strong>Why the article exists.</strong> <a href="the-vacuum-polarization-transversality-and-the-four-diagrams.html">The vacuum-polarization article</a> establishes the <em>structure</em> — one function, four diagrams, the ghost's sign — and quotes $-\frac53C_A$. <a href="the-one-loop-coefficient-one-formula-four-inputs-and-the-groups-it-serves.html">The one-loop coefficient</a> never sees it, because $-\frac53C_A$ is not the coefficient: the coefficient is $\frac{11}{3}C_A$, and the gap of $2C_A$ is the vertex and the field strength. A reader who wants the algebra behind $-\frac53$, and wants to know where the boundary between "computed" and "quoted" lies, has had neither. This article gives both.</p>
 <p><strong>The standing.</strong> Standard quantum field theory. The transverse projection is the textbook computation of the gluon self-energy in Feynman gauge; the ghost loop is the same computation one power of the momentum simpler.</p>
 <h2 id="the-three-diagrams-and-their-numerators">The Three Diagrams and Their Numerators</h2>
-<p><strong>The vertices.</strong> Three-gluon: $-gf^{abc}\left[g^{\mu\nu}(p-q)^{\rho}+g^{\nu\rho}(q-r)^{\mu}+g^{\rho\mu}(r-p)^{\nu}\right]$. Seagull: $-ig^{2}\left[f^{abe}f^{cde}(g^{\mu\rho}g^{\nu\sigma}-g^{\mu\sigma}g^{\nu\rho})+\text{two permutations}\right]$. Ghost-gluon: $gf^{abc}k^{\mu}$, one momentum rather than two. Gluon propagator $-ig^{\mu\nu}/k^{2}$ in Feynman gauge; ghost propagator $i/k^{2}$; closed ghost loop $-1$; $f^{acd}f^{bcd}=C_A\delta^{ab}$.</p>
+<p><strong>The vertices.</strong> Three-gluon: $-gf_{abc}\left[(g^{-1})_{\mu\nu}(p-q)_{\rho}+(g^{-1})_{\nu\rho}(q-r)_{\mu}+(g^{-1})_{\rho\mu}(r-p)_{\nu}\right]$. Seagull: $-ig^{2}\left[f^{abe}f^{cde}((g^{-1})_{\mu\rho}(g^{-1})_{\nu\sigma}-(g^{-1})_{\mu\sigma}(g^{-1})_{\nu\rho})+\text{two permutations}\right]$. Ghost-gluon: $gf_{abc}k_{\mu}$, one momentum rather than two. Gluon propagator $-ig_{\mu\nu}/k^{2}$ in Feynman gauge; ghost propagator $i/k^{2}$; closed ghost loop $-1$; $f_{acd}f_{bcd}=C_A\delta_{ab}$.</p>
 <p><strong>What each becomes after the shift.</strong> Write $k=\ell-xq$ and $\Delta=x(1-x)q^{2}$ as in <a href="the-fermion-loop-a-dirac-trace-one-parameter-integral-and-the-four-thirds.html">the fermion article</a>. The three numerators reduce to</p>
 <div class="table-scroll"><table>
 <thead>
@@ -93,17 +93,17 @@
 <tbody>
 <tr>
 <td>three-gluon</td>
-<td>$\left[\cdots\right]g^{\mu\nu}+\cdots$, twelve index contractions</td>
+<td>$\left[\cdots\right](g^{-1})_{\mu\nu}+\cdots$, twelve index contractions</td>
 <td>not evaluated here</td>
 </tr>
 <tr>
 <td>seagull</td>
-<td>$g^{\mu\nu}\int d^{d}k/k^{2}$</td>
+<td>$(g^{-1})_{\mu\nu}\int d^{d}k/k^{2}$</td>
 <td>$0$ (scaleless)</td>
 </tr>
 <tr>
 <td>ghost</td>
-<td>$\frac{2}{d}\ell^{2}g^{\mu\nu}-2x(1-x)q^{\mu}q^{\nu}$</td>
+<td>$\frac{2}{d}\ell^{2}(g^{-1})_{\mu\nu}-2x(1-x)q_{\mu}q_{\nu}$</td>
 <td>$\frac{2}{d}$</td>
 </tr>
 </tbody>
@@ -112,16 +112,16 @@
 <h2 id="the-ghost-loop-computed">The Ghost Loop, Computed</h2>
 <p><strong>The amplitude.</strong> With the ghost-gluon vertex carrying one momentum, the loop is</p>
 <p>$$
-i\Pi^{\mu\nu}_{ab}(q)=(-1)\int\frac{d^{d}k}{(2\pi)^{d}}\frac{\left[gf^{acd}k^{\mu}\right]\left[gf^{bdc}(k+q)^{\nu}\right]}{k^{2}(k+q)^{2}}
-=-g^{2}C_A\delta^{ab}\int\frac{d^{d}k}{(2\pi)^{d}}\frac{k^{\mu}(k+q)^{\nu}}{k^{2}(k+q)^{2}},
+i\Pi_{\mu\nu,ab}(q)=(-1)\int\frac{d^{d}k}{(2\pi)^{d}}\frac{\left[gf_{acd}k_{\mu}\right]\left[gf_{bdc}(k+q)_{\nu}\right]}{k^{2}(k+q)^{2}}
+=-g^{2}C_A\delta_{ab}\int\frac{d^{d}k}{(2\pi)^{d}}\frac{k_{\mu}(k+q)_{\nu}}{k^{2}(k+q)^{2}},
 $$</p>
-<p>where the two structure constants give $-C_A\delta^{ab}$ and the closed loop's $-1$ restores the overall minus. Symmetrising and shifting,</p>
+<p>where the two structure constants give $-C_A\delta_{ab}$ and the closed loop's $-1$ restores the overall minus. Symmetrising and shifting,</p>
 <p>$$
-k^{\mu}(k+q)^{\nu}+(\mu\leftrightarrow\nu)\;\longrightarrow\;\frac{2}{d}\ell^{2}g^{\mu\nu}-2x(1-x)q^{\mu}q^{\nu},
+k_{\mu}(k+q)_{\nu}+(\mu\leftrightarrow\nu)\;\longrightarrow\;\frac{2}{d}\ell^{2}(g^{-1})_{\mu\nu}-2x(1-x)q_{\mu}q_{\nu},
 $$</p>
 <p>and projecting with $P_{\mu\nu}$,</p>
 <p>$$
-P_{\mu\nu}i\Pi^{\mu\nu}=i\Pi(d-1)q^{4}=-g^{2}C_A\int_{0}^{1}dx\left[\frac{2}{d}\ell^{2}q^{2}(d-1)\right]\frac{i}{16\pi^{2}}\frac{1}{\bar\epsilon},
+P_{\mu\nu}i\Pi_{\mu\nu}=i\Pi(d-1)q^{4}=-g^{2}C_A\int_{0}^{1}dx\left[\frac{2}{d}\ell^{2}q^{2}(d-1)\right]\frac{i}{16\pi^{2}}\frac{1}{\bar\epsilon},
 $$</p>
 <p>which with $\ell^{2}\to-2\Delta$ gives</p>
 <p>$$
@@ -136,7 +136,7 @@ $$</p>
 <p><strong>Why the split is bookkeeping and the total is not.</strong> The attribution of $-\frac16C_A$ to the ghost and $-\frac32C_A$ to the three-gluon loop is scheme- and gauge-dependent, as <a href="the-vacuum-polarization-transversality-and-the-four-diagrams.html">the vacuum-polarization article</a> states. The total $-\frac53C_A$ in Feynman gauge, and the coefficient $\frac{11}{3}C_A$ in any gauge, are not. The corpus quotes the total, and the ghost's share is the one piece of the split that the corpus computes — because it is the piece with the sign errors in it.</p>
 <h2 id="checks">Checks</h2>
 <ol>
-<li><strong>The ghost's numerator.</strong> $k^{\mu}(k+q)^{\nu}\to\frac{2}{d}\ell^{2}g^{\mu\nu}-2x(1-x)q^{\mu}q^{\nu}$; the coefficient $\frac{2}{d}$ is half the scalar's $\frac{4}{d}$ ✓.</li>
+<li><strong>The ghost's numerator.</strong> $k_{\mu}(k+q)_{\nu}\to\frac{2}{d}\ell^{2}(g^{-1})_{\mu\nu}-2x(1-x)q_{\mu}q_{\nu}$; the coefficient $\frac{2}{d}$ is half the scalar's $\frac{4}{d}$ ✓.</li>
 <li><strong>The ghost's value.</strong> $\frac{2}{3d}\big|_{d=4}=\frac16$ ✓.</li>
 <li><strong>The ratio to the complex adjoint scalar.</strong> $\frac{1/6}{1/3}=\frac12$, with the sign reversed by statistics ✓.</li>
 <li><strong>The sum.</strong> $-\frac32-\frac16=-\frac53$ ✓, and $\frac{11}{3}-\frac53=2$ ✓ — the $2C_A$ gap.</li>

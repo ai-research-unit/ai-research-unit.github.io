@@ -83,7 +83,7 @@
 Z=\int\mathcal{D}\tilde A_{\Phi}\exp(i\theta_{\mathrm{act}}),\qquad
 S[\tilde A_{\Phi}]=\int d^{4}r\Bigl(-\tfrac14\sum_{\imath,\jmath}F_{\imath\jmath}F_{\imath\jmath}\Bigr)=-\tfrac12\int d^{4}r\,\mathrm{Re}\,\mathrm{Sc}\bigl(\tilde F\tilde F^{\natural}\bigr),
 $$</p>
-<p>with every exponent written $2\pi\,i\,S$ so that it is a pure number with $h=1$, the coupling $\kappa=2\pi\,Q$ sitting in the covariant derivative and no charge absorbed into the connection. The action depends on $\tilde A_{\Phi}$ only through $\tilde F$, invariant under $\tilde A_{\Phi}\mapsto\tilde A_{\Phi}^{\Gamma}=\tilde A_{\Phi}-\tilde\nabla_{\Phi}\Gamma$, and the measure is invariant too since the transformation is a unit-Jacobian shift: $\mathcal{D}\tilde A_{\Phi}^{\Gamma}=\mathcal{D}\tilde A_{\Phi}$. Hence the integrand is constant on each orbit and</p>
+<p>with every exponent written $2\pi\,i\,S$ so that it is a pure number with $h=1$, the coupling $\kappa=2\pi\,Q$ sitting in the covariant derivative and no charge absorbed into the connection. The action depends on $\tilde A_{\Phi}$ only through $\tilde F$, invariant under $\tilde A_{\Phi}\mapsto\tilde A_{\Phi,\Gamma}=\tilde A_{\Phi}-\tilde\nabla_{\Phi}\Gamma$, and the measure is invariant too since the transformation is a unit-Jacobian shift: $\mathcal{D}\tilde A_{\Phi,\Gamma}=\mathcal{D}\tilde A_{\Phi}$. Hence the integrand is constant on each orbit and</p>
 <p>$$
 Z=\mathrm{Vol}(\mathcal{G})\times\int_{\text{orbits}}\mathcal{D}\tilde A_{\Phi,\mathrm{rep}}\exp(i\theta_{\mathrm{act}}),
 $$</p>
@@ -92,17 +92,17 @@ $$</p>
 <h3 id="2-the-answer-the-faddeevpopov-identity">2. The answer: the Faddeev–Popov identity</h3>
 <p>Insert unity as</p>
 <p>$$
-1=\mathcal{J}_{\mathrm{FP}}[\tilde A_{\Phi}]\int\mathcal{D}\Gamma\,\delta\bigl(G[\tilde A_{\Phi}^{\Gamma}]\bigr),
+1=\mathcal{J}_{\mathrm{FP}}[\tilde A_{\Phi}]\int\mathcal{D}\Gamma\,\delta\bigl(G[\tilde A_{\Phi,\Gamma}]\bigr),
 $$</p>
-<p>with $G[\tilde A_{\Phi}]=0$ the fixing condition and $\mathcal{J}_{\mathrm{FP}}$ the determinant so defined. Its crucial property is invariance, $\mathcal{J}_{\mathrm{FP}}[\tilde A_{\Phi}^{\Gamma}]=\mathcal{J}_{\mathrm{FP}}[\tilde A_{\Phi}]$, because two local transformations compose to a local transformation. Shifting $\tilde A_{\Phi}\to\tilde A_{\Phi}^{\Gamma^{-1}}$ at fixed $\Gamma$ and using the invariance of measure, determinant and action,</p>
+<p>with $G[\tilde A_{\Phi}]=0$ the fixing condition and $\mathcal{J}_{\mathrm{FP}}$ the determinant so defined. Its crucial property is invariance, $\mathcal{J}_{\mathrm{FP}}[\tilde A_{\Phi,\Gamma}]=\mathcal{J}_{\mathrm{FP}}[\tilde A_{\Phi}]$, because two local transformations compose to a local transformation. Shifting $\tilde A_{\Phi}\to\tilde A_{\Phi}^{\Gamma^{-1}}$ at fixed $\Gamma$ and using the invariance of measure, determinant and action,</p>
 <p>$$
 Z=\int\mathcal{D}\tilde A_{\Phi}\,\mathcal{J}_{\mathrm{FP}}[\tilde A_{\Phi}]\,\delta\bigl(G[\tilde A_{\Phi}]\bigr)\exp(i\theta_{\mathrm{act}}):
 $$</p>
 <p>the infinite factor has been traded for a delta functional and a determinant, neither of which depends on the group volume.</p>
 <h3 id="3-the-abelian-determinant-is-a-constant-built-from-math26">3. The abelian determinant is a constant built from $\Box_{\Phi}$</h3>
-<p>Take $G[\tilde A_{\Phi}]=\langle\tilde\nabla_{\Phi},\tilde A_{\Phi}\rangle_{\natural}-\omega$ with $\omega$ fixed. Under a local transformation $S\mapsto S-\Box_{\Phi}\Gamma$ (writing $S=\langle\tilde\nabla_{\Phi},\tilde A_{\Phi}\rangle_{\natural}$), so $G[\tilde A_{\Phi}^{\Gamma}]=0$ means $\Box_{\Phi}\Gamma=S-\omega$, and the Jacobian of $\Gamma\mapsto G[\tilde A_{\Phi}^{\Gamma}]$ is the operator $-\Box_{\Phi}$ acting on $\Gamma$:</p>
+<p>Take $G[\tilde A_{\Phi}]=\langle\tilde\nabla_{\Phi},\tilde A_{\Phi}\rangle_{\natural}-\omega$ with $\omega$ fixed. Under a local transformation $S\mapsto S-\Box_{\Phi}\Gamma$ (writing $S=\langle\tilde\nabla_{\Phi},\tilde A_{\Phi}\rangle_{\natural}$), so $G[\tilde A_{\Phi,\Gamma}]=0$ means $\Box_{\Phi}\Gamma=S-\omega$, and the Jacobian of $\Gamma\mapsto G[\tilde A_{\Phi,\Gamma}]$ is the operator $-\Box_{\Phi}$ acting on $\Gamma$:</p>
 <p>$$
-\mathcal{J}_{\mathrm{FP}}[\tilde A_{\Phi}]=\det\Bigl(\frac{\delta G[\tilde A_{\Phi}^{\Gamma}]}{\delta\Gamma}\Bigr)=\det(-\Box_{\Phi})
+\mathcal{J}_{\mathrm{FP}}[\tilde A_{\Phi}]=\det\Bigl(\frac{\delta G[\tilde A_{\Phi,\Gamma}]}{\delta\Gamma}\Bigr)=\det(-\Box_{\Phi})
 $$</p>
 <p>up to a sign convention. This is independent of $\tilde A_{\Phi}$ — a constant functional built from the central scalar d'Alembertian, absorbable into the normalisation — so for the abelian connection there are no ghosts in the path integral: the determinant is constant and only the delta functional survives. The biquaternion content is exactly the centrality of $\Box_{\Phi}$.</p>
 <p>Representing the delta by a Nakanishi–Lautrup field, $\delta(\langle\tilde\nabla_{\Phi},\tilde A_{\Phi}\rangle_{\natural}-\omega)=\int\mathcal{D}B\exp(i\theta_{\mathrm{lgr}})$ with $\theta_{\mathrm{lgr}}=\int d^{4}r\,B(\langle\tilde\nabla_{\Phi},\tilde A_{\Phi}\rangle_{\natural}-\omega)\in\mathbb{R}$, and averaging over $\omega$ with the Gaussian weight $w(\omega)=\exp(-i\omega^{2}/(2\zeta))$ — completing the square, $-\omega^{2}/(2\zeta)-B\omega=-\frac{1}{2\zeta}(\omega+\zeta B)^{2}+\tfrac{\zeta}{2}B^{2}$ — leaves</p>
@@ -112,7 +112,7 @@ $$</p>
 <p>the BRST article's term; eliminating $B$ returns $-\tfrac{1}{2\zeta}(\langle\tilde\nabla_{\Phi},\tilde A_{\Phi}\rangle_{\natural})^{2}$, whose momentum-space form $\mathcal{F}_{\mathrm{med},\imath\jmath}=-N\delta_{\imath\jmath}+(1-\zeta^{-1})p_{\imath}p_{\jmath}$ is the one inverted below. The canonical and path-integral routes rejoin at the same Lagrangian.</p>
 <p>For the non-abelian theory the determinant is not constant: with $G_{a}=\sum_{\imath}\partial A_{\imath a}/\partial R_{\imath}-\omega_{a}$,</p>
 <p>$$
-\frac{\delta G_{a}[\tilde A_{\Phi}^{\Gamma}]}{\delta\Gamma_{b}}=\sum_{\imath}\frac{\partial}{\partial R_{\imath}}(D_{\imath})_{ab},\qquad
+\frac{\delta G_{a}[\tilde A_{\Phi,\Gamma}]}{\delta\Gamma_{b}}=\sum_{\imath}\frac{\partial}{\partial R_{\imath}}(D_{\imath})_{ab},\qquad
 \mathcal{J}_{\mathrm{FP}}=\det\Bigl(\sum_{\imath}\frac{\partial}{\partial R_{\imath}}D_{\imath}\Bigr),
 $$</p>
 <p>a functional of the potential through the structure constants, and it must be represented by ghosts: the Gaussian representation over anticommuting $c,\bar c$ gives the ghost Lagrangian $-\sum_{\imath,a}\bar c_{a}\partial(D_{\imath}c)_{a}/\partial R_{\imath}$. The algebra is realized by the commutator on a subspace of $\mathbb{B}_{\Psi}$, so the field-dependence of the determinant <em>is</em> the statement that the algebra is non-abelian.</p>

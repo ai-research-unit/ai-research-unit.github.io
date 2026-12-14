@@ -81,9 +81,9 @@
 <p><strong>The answer.</strong></p>
 <p>$$
 \boxed{\;
-\partial_\mu J^{a\mu}+g\epsilon^{abc}W^b_\mu J^{c\mu}=0,\quad
-\partial_\mu J_Y^\mu=0,\quad
-\partial_\mu J_{\mathrm{em}}^\mu=0;\qquad
+\partial_\mu J_{a,\mu}+g\epsilon_{abc}W_{b,\mu} J_{c,\mu}=0,\quad
+\partial_\mu J_{Y,\mu}=0,\quad
+\partial_\mu J_{\mathrm{em},\mu}=0;\qquad
 H=\rho\,U\chi_0,\quad
 \rho^2=H^\dagger H;\qquad
 \text{4 gauge fluids}+1\text{ scalar fluid}.\;}
@@ -92,16 +92,16 @@ $$</p>
 <h2 id="the-gauge-chart">The Gauge Chart</h2>
 <p>In the broken basis the four connections are $W^\pm_\mu$, $Z_\mu$ and $A_\mu$. Their field strengths are the four vorticities. The currents are those of the scalar doublet:</p>
 <p>$$
-J^{a\mu}=i\Bigl[H^\dagger\frac{\tau^a}{2}D^\mu H-(D^\mu H)^\dagger\frac{\tau^a}{2}H\Bigr],
+J_{a,\mu}=i\Bigl[H^\dagger\frac{\tau_{a}}{2}D_{\mu} H-(D_{\mu} H)^\dagger\frac{\tau_{a}}{2}H\Bigr],
 \qquad
-J_Y^\mu=i\Bigl[H^\dagger YD^\mu H-(D^\mu H)^\dagger YH\Bigr],
+J_{Y,\mu}=i\Bigl[H^\dagger YD_{\mu} H-(D_{\mu} H)^\dagger YH\Bigr],
 $$</p>
 <p>with $Y=1/2$ for the doublet. The Yang–Mills equations are</p>
 <p>$$
-D_\mu F^{a\mu\nu}=gJ^{a\nu},\qquad
-\partial_\mu B^{\mu\nu}=g_{\mathrm Y}J_Y^\nu,
+D_\mu F_{a,\mu\nu}=gJ_{a,\nu},\qquad
+\partial_\mu B_{\mu\nu}=g_{\mathrm Y}J_{Y,\nu},
 $$</p>
-<p>and their covariant divergences give the conserved currents. In the broken basis the neutral combination gives the electromagnetic current conservation $\partial_\mu J_{\mathrm{em}}^\mu=0$ and the massive-vector currents are conserved covariantly.</p>
+<p>and their covariant divergences give the conserved currents. In the broken basis the neutral combination gives the electromagnetic current conservation $\partial_\mu J_{\mathrm{em},\mu}=0$ and the massive-vector currents are conserved covariantly.</p>
 <p>The gauge chart has four fluid carriers, one for each connection, and four vorticities. There are no spin-half densities in the chart and no colour fluid.</p>
 <h2 id="the-scalar-chart">The Scalar Chart</h2>
 <p>The doublet has four real components. Write</p>
@@ -124,7 +124,7 @@ $$</p>
 <p>The three directions of $U$ are the Goldstones. In the broken phase they are absorbed by $W^\pm$ and $Z$, so the scalar flow is pure gauge and the physical scalar fluid has one density and no independent velocity. The modulus $\rho$ is the Higgs field; its fluctuation around the vacuum is the physical Higgs $h$ with mass $m_h$.</p>
 <p>The scalar equation is</p>
 <p>$$
-D_\mu D^\mu H+\mu^2H-2\lambda(H^\dagger H)H=0,
+D_\mu D_{\mu} H+\mu^2H-2\lambda(H^\dagger H)H=0,
 $$</p>
 <p>which splits into the modulus equation and three Goldstone equations. The modulus equation is the Higgs equation with the gauge-field contribution $\mathcal A^2\rho$; the Goldstone equations are the longitudinal-vector constraints in unitary gauge.</p>
 <h2 id="the-multi-fluid-rule">The Multi-Fluid Rule</h2>
@@ -142,7 +142,7 @@ $$</p>
 <tr>
 <td>gauge carrier fluids</td>
 <td style="text-align: right;">$4$</td>
-<td>$F^a_{\mu\nu}$, $B_{\mu\nu}$</td>
+<td>$F_{a,\mu\nu}$, $B_{\mu\nu}$</td>
 <td>$\mathrm{SU}(2)_L$, $\mathrm{U}(1)_Y$</td>
 </tr>
 <tr>
@@ -176,32 +176,32 @@ $$</p>
 <h2 id="currents-equations-of-motion-and-conservation">Currents, Equations of Motion and Conservation</h2>
 <p>The gauge chart is built from the gauge-invariant currents of the scalar doublet. In the unbroken basis they are</p>
 <p>$$
-J^{a\mu}=i\left[H^\dagger\frac{\tau^a}{2}D^\mu H-(D^\mu H)^\dagger\frac{\tau^a}{2}H\right],
+J_{a,\mu}=i\left[H^\dagger\frac{\tau_{a}}{2}D_{\mu} H-(D_{\mu} H)^\dagger\frac{\tau_{a}}{2}H\right],
 \qquad
-J_Y^\mu=i\left[H^\dagger Y D^\mu H-(D^\mu H)^\dagger Y H\right],
+J_{Y,\mu}=i\left[H^\dagger Y D_{\mu} H-(D_{\mu} H)^\dagger Y H\right],
 $$</p>
-<p>with $Y=\tfrac12$ and $D_\mu H=(\partial_\mu+ig\tau_aW^a_\mu+ig_{\mathrm Y}YB_\mu)H$. The scalar equation of motion is</p>
+<p>with $Y=\tfrac12$ and $D_\mu H=(\partial_\mu+ig\tau_aW_{a,\mu}+ig_{\mathrm Y}YB_\mu)H$. The scalar equation of motion is</p>
 <p>$$
-D_\mu D^\mu H+\mu^2H-2\lambda(H^\dagger H)H=0,
+D_\mu D_{\mu} H+\mu^2H-2\lambda(H^\dagger H)H=0,
 $$</p>
 <p>and the Yang–Mills equations are</p>
 <p>$$
-D_\mu F^{a\mu\nu}=gJ^{a\nu},\qquad
-\partial_\mu B^{\mu\nu}=g_{\mathrm Y}J_Y^\nu .
+D_\mu F_{a,\mu\nu}=gJ_{a,\nu},\qquad
+\partial_\mu B_{\mu\nu}=g_{\mathrm Y}J_{Y,\nu} .
 $$</p>
 <p>Taking the covariant divergence of the non-abelian equation gives the covariant conservation law</p>
 <p>$$
-D_\mu J^{a\mu}=0,
+D_\mu J_{a,\mu}=0,
 $$</p>
 <p>which in components reads</p>
 <p>$$
-\partial_\mu J^{a\mu}+g\epsilon^{abc}W^b_\mu J^{c\mu}=0,
+\partial_\mu J_{a,\mu}+g\epsilon_{abc}W_{b,\mu} J_{c,\mu}=0,
 $$</p>
-<p>and the abelian equation gives the ordinary conservation $\partial_\mu J_Y^\mu=0$. The electromagnetic current is the linear combination</p>
+<p>and the abelian equation gives the ordinary conservation $\partial_\mu J_{Y,\mu}=0$. The electromagnetic current is the linear combination</p>
 <p>$$
-J_{\mathrm{em}}^\mu=J^{3\mu}+J_Y^\mu,
+J_{\mathrm{em},\mu}=J_{3,\mu}+J_{Y,\mu},
 $$</p>
-<p>because the unbroken generator is $Q=T_3+Y$; its conservation is the residual $\mathrm{U}(1)_{\mathrm{em}}$ Ward identity. The corresponding electric charge is the integral of $J_{\mathrm{em}}^0$. In the broken basis the four connections are $W^\pm,Z,A$; the charged currents are the combinations $J^{1\mu}\pm iJ^{2\mu}$, the neutral currents are the orthogonal combinations of $J^{3\mu}$ and $J_Y^\mu$, and the massive currents are conserved covariantly.</p>
+<p>because the unbroken generator is $Q=T_3+Y$; its conservation is the residual $\mathrm{U}(1)_{\mathrm{em}}$ Ward identity. The corresponding electric charge is the integral of $J_{\mathrm{em},0}$. In the broken basis the four connections are $W^\pm,Z,A$; the charged currents are the combinations $J_{1,\mu}\pm iJ_{2,\mu}$, the neutral currents are the orthogonal combinations of $J_{3,\mu}$ and $J_{Y,\mu}$, and the massive currents are conserved covariantly.</p>
 <p>The fluid interpretation assigns to each independent connection a fluid with a vorticity given by the corresponding field strength and a density given by the energy component of the field. The four gauge-carrier fluids are coupled through the nonlinear Yang–Mills terms and through the common scalar source. In the broken phase the $W^\pm$, $Z$ and photon fluids are the gauge chart around the Higgs vacuum; the photon vorticity is gauge invariant and massless, while the massive vorticities decay below their mass thresholds.</p>
 <h2 id="the-scalar-chart-and-the-equation-of-state">The Scalar Chart and the Equation of State</h2>
 <p>The polar decomposition of the doublet is</p>
@@ -227,15 +227,15 @@ $$</p>
 <p>The energy-momentum tensor $T_{\mu\nu}=\partial_\mu\rho\,\partial_\nu\rho-g_{\mu\nu}\mathcal L$ is conserved when the scalar equation is satisfied in the absence of gauge fields. With gauge fields the covariant conservation of the total energy-momentum tensor combines the scalar and gauge contributions; the explicit scalar stress tensor contains the gauge-invariant kinetic term $(D_\mu H)^\dagger D_\nu H$ and the potential.</p>
 <p>The scalar equation splits into the modulus equation and the Goldstone equations. Writing $D_\mu H=(\partial_\mu\rho+i\rho\mathcal A_\mu)U\chi_0+\rho U\partial_\mu\chi_0$ in a gauge where the Goldstones are eliminated, the modulus equation is</p>
 <p>$$
-\partial_\mu\partial^\mu\rho+\mathcal A_\mu\mathcal A^\mu\rho+\mu^2\rho-2\lambda\rho^3=0,
+\partial_\mu\partial_{\mu}\rho+\mathcal A_\mu\mathcal A_{\mu}\rho+\mu^2\rho-2\lambda\rho^3=0,
 $$</p>
 <p>where $\mathcal A_\mu$ contains the massive vector fields. The term $\mathcal A^2\rho$ is the gauge-field contribution that gives the Higgs a mass and produces the $hVV$ and irrelevant $h^2VV$ interactions. The three Goldstone equations are the constraints that become the longitudinal components of the massive vectors in unitary gauge. In the linear broken basis the same content is written with $h=\rho-v$, the three Goldstones $G^\pm,G^0$, and the massive vector fields.</p>
 <h2 id="the-multi-fluid-rule-and-the-independent-carriers">The Multi-Fluid Rule and the Independent Carriers</h2>
 <p>The multi-fluid rule is the statement that the number of independent fluids equals the number of independent gauge-invariant carriers. In the bosonic electroweak model the carriers are the four gauge connections and the scalar modulus. The scalar modulus is one fluid with density $\rho^2$ and a single velocity; the three Goldstone orientations are not independent fluids because they are pure gauge and are absorbed by the three massive vectors. The gauge connections give four fluids, one for each connection in the unbroken basis; in the broken basis they are the $W^+$, $W^-$, $Z$ and photon fluids.</p>
 <p>The energy-momentum tensor is the sum of the gauge and scalar contributions and is covariantly conserved:</p>
 <p>$$
-\nabla_\mu T^{\mu\nu}=0,\qquad
-T^{\mu\nu}=T^{\mu\nu}_{\mathrm{gauge}}+T^{\mu\nu}_{\mathrm{scalar}}.
+\nabla_\mu T_{\mu\nu}=0,\qquad
+T_{\mu\nu}=T_{\mathrm{gauge},\mu\nu}+T_{\mathrm{scalar},\mu\nu}.
 $$</p>
 <p>The gauge part contains the field-strength squares; the scalar part contains the covariant kinetic term and the potential. The total energy density and pressure of a homogeneous configuration are the sums over the fluids. Because the gauge couplings appear in the covariant derivative of the scalar, the scalar fluid exchanges energy and momentum with the gauge fluids through the interaction terms; the total is conserved. The electromagnetic current is conserved separately after symmetry breaking, so the photon fluid has an independent conserved charge.</p>
 <p>The counting table is:</p>
@@ -252,14 +252,14 @@ $$</p>
 <tr>
 <td>$\mathrm{SU}(2)_L$ gauge fluids</td>
 <td style="text-align: right;">$3$</td>
-<td>$F^a_{\mu\nu}$</td>
-<td>$g$, scalar current $J^{a\mu}$</td>
+<td>$F_{a,\mu\nu}$</td>
+<td>$g$, scalar current $J_{a,\mu}$</td>
 </tr>
 <tr>
 <td>$\mathrm{U}(1)_Y$ gauge fluid</td>
 <td style="text-align: right;">$1$</td>
 <td>$B_{\mu\nu}$</td>
-<td>$g_{\mathrm Y}$, scalar current $J_Y^\mu$</td>
+<td>$g_{\mathrm Y}$, scalar current $J_{Y,\mu}$</td>
 </tr>
 <tr>
 <td>scalar modulus fluid</td>
@@ -289,7 +289,7 @@ $$</p>
 </table></div>
 <p>The total of independent physical fluids is $3+1+1=5$, corresponding to the four gauge connections plus the one scalar modulus. The three Goldstones are counted in the scalar field content but not as independent fluids; after symmetry breaking they become the longitudinal components of the three massive vectors, which are already contained in the gauge fluids. The counting is consistent with the twelve physical states: the gauge fluids carry the eight polarisations of four massless vectors in the symmetric phase or the eleven polarisations of three massive vectors plus the photon in the broken phase, and the scalar modulus carries the Higgs degree of freedom.</p>
 <h2 id="the-two-charts-are-gauge-equivalent">The Two Charts Are Gauge Equivalent</h2>
-<p>The gauge chart and the scalar chart are two descriptions of the same gauge-invariant system. A local $\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$ transformation changes the orientation $U$ and the connections $W^a_\mu,B_\mu$ together, leaving the curvature components and the modulus $\rho$ invariant. The physical observables are the gauge-invariant combinations: the curvatures, the modulus, and the covariant derivatives contracted into scalars. The Goldstone orientations are not observable separately; they are the longitudinal polarisations of the massive vectors in the broken phase. The fluid description therefore has no gauge-dependent entropy or density; the physical fluid variables are the gauge-invariant ones.</p>
+<p>The gauge chart and the scalar chart are two descriptions of the same gauge-invariant system. A local $\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$ transformation changes the orientation $U$ and the connections $W_{a,\mu},B_\mu$ together, leaving the curvature components and the modulus $\rho$ invariant. The physical observables are the gauge-invariant combinations: the curvatures, the modulus, and the covariant derivatives contracted into scalars. The Goldstone orientations are not observable separately; they are the longitudinal polarisations of the massive vectors in the broken phase. The fluid description therefore has no gauge-dependent entropy or density; the physical fluid variables are the gauge-invariant ones.</p>
 <p>In the unbroken phase the two charts describe four massless gauge fluids and four real scalar components. After breaking, the three scalar orientations are eaten and the three combinations of gauge fields become massive; the four gauge fluids split into three massive fluids and one massless photon fluid, while the scalar chart reduces to the modulus fluid around the vacuum. The total number of physical degrees of freedom is twelve in both phases, and the fluid count is five independent carriers in both descriptions. There is no spin-half fluid, no colour fluid and no separate fluid for the ghosts or Goldstones.</p>
 <h2 id="checks-on-the-fluid-description">Checks on the Fluid Description</h2>
 <p>First, the gauge chart has four connections, four vorticities and conserved currents; the non-abelian current is conserved covariantly and the electromagnetic current is conserved ordinarily. Second, the scalar chart has $H=\rho U\chi_0$, one modulus and three gauge directions, with the potential depending only on $\rho^2$. Third, the scalar equation of state satisfies $w\in[-1,1]$ and the density is $\rho^2$. Fourth, the multi-fluid rule gives four gauge-carrier fluids plus one scalar modulus fluid; the three Goldstones are eaten and are not independent fluids. Fifth, there is no spin-half fluid and no colour fluid. Sixth, the total energy-momentum tensor is conserved. These checks show that the two charts and the five-fluid count are the exact gauge-invariant content of the bosonic electroweak model and contain no spin-half or colour carrier.</p>
@@ -315,7 +315,7 @@ $$</p>
 </thead>
 <tbody>
 <tr>
-<td>$J^{a\mu},J_Y^\mu$</td>
+<td>$J_{a,\mu},J_{Y,\mu}$</td>
 <td>$\mathrm{SU}(2)_L$ and hypercharge currents</td>
 </tr>
 <tr>

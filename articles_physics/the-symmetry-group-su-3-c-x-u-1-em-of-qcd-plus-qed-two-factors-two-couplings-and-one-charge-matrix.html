@@ -92,10 +92,10 @@ where $U\in\mathrm{SU}(3)_c$ acts on colour indices and $e^{i2\pi\alpha_u Q}$ is
 $$
 \mathfrak{su}(3)_c\oplus\mathfrak u(1)_{\mathrm{em}}.
 $$</p>
-<p><strong>Colour generators.</strong> Eight Hermitian generators $T^a=\lambda^a/2$, $a=1,\dots,8$, satisfy
+<p><strong>Colour generators.</strong> Eight Hermitian generators $T_{a}=\lambda_{a}/2$, $a=1,\dots,8$, satisfy
 $$
-[T^a,T^b]=i f^{abc}T^c,\qquad
-\mathrm{Tr}(T^aT^b)=\tfrac12\delta^{ab}.
+[T_{a},T_{b}]=i f_{abc}T_{c},\qquad
+\mathrm{Tr}(T_{a}T_{b})=\tfrac12\delta_{ab}.
 $$
 They act in the fundamental on the quark triplet, in the conjugate on the antiquark, in the adjoint on the gluon via the structure constants, and trivially on leptons and the photon. The Casimirs are
 $$
@@ -117,7 +117,7 @@ in the basis $(u,c,t,d,s,b,e,\mu,\tau)$. On the gluon and photon, $Q=0$. On the 
 </thead>
 <tbody>
 <tr>
-<td>$G^a_\mu$</td>
+<td>$G_{a,\mu}$</td>
 <td>$\mathbf 8$ (adjoint)</td>
 <td style="text-align: right;">0</td>
 </tr>
@@ -160,15 +160,15 @@ in the basis $(u,c,t,d,s,b,e,\mu,\tau)$. On the gluon and photon, $Q=0$. On the 
 </table></div>
 <p>All left- and right-handed components of a given Dirac field sit in the same row: $q_{u,L}$ and $q_{u,R}$ both transform as $(\mathbf 3,+\tfrac23)$. This is the <strong>vector-like</strong> property produced by the projection onto $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{\mathrm{em}}$, and it is why mass terms are allowed.</p>
 <h2 id="the-covariant-derivative-and-the-two-couplings">The Covariant Derivative and the Two Couplings</h2>
-<p>On a field $\psi$ with colour generator $T^a$ and charge $Q$, the covariant derivative is
+<p>On a field $\psi$ with colour generator $T_{a}$ and charge $Q$, the covariant derivative is
 $$
-D_\mu\psi=\left(\partial_\mu-i g_s T^a G^a_\mu-i e Q A_\mu\right)\psi.
+D_\mu\psi=\left(\partial_\mu-i g_s T_{a} G_{a,\mu}-i e Q A_\mu\right)\psi.
 $$
-The two couplings appear once each, multiplying the two commuting generators. There is no cross term: a mixed generator proportional to both $T^a$ and $Q$ would require a non-central element commuting with all of $\mathrm{SU}(3)$, and none exists beyond the identity, already absorbed into $Q$.</p>
+The two couplings appear once each, multiplying the two commuting generators. There is no cross term: a mixed generator proportional to both $T_{a}$ and $Q$ would require a non-central element commuting with all of $\mathrm{SU}(3)$, and none exists beyond the identity, already absorbed into $Q$.</p>
 <p><strong>Why exactly two couplings.</strong> A single coupling would require the two factors to be embedded in a simple group. Here no embedding is present, so the colour coupling $g_s$ and the electric coupling $e$ are independent parameters. The weak coupling and hypercharge coupling are absent because the weak factor is deleted.</p>
 <p><strong>The field strengths.</strong> The colour curvature is
 $$
-G^a_{\mu\nu}=\partial_\mu G^a_\nu-\partial_\nu G^a_\mu+g_s f^{abc}G^b_\mu G^c_\nu,
+G_{a,\mu\nu}=\partial_\mu G_{a,\nu}-\partial_\nu G_{a,\mu}+g_s f_{abc}G_{b,\mu} G_{c,\nu},
 $$
 and the electromagnetic curvature is
 $$
@@ -182,7 +182,7 @@ Q_u=Q_c=Q_t=+\frac23,\qquad Q_d=Q_s=Q_b=-\frac13,\qquad Q_e=Q_\mu=Q_\tau=-1.
 $$</p>
 <p><strong>Vector-like check.</strong> On each Dirac field, $Q_L=Q_R$. Therefore the electromagnetic current is purely vector,
 $$
-J^\mu_{\mathrm{em}}=\sum_\psi Q_\psi\bar\psi\mathbf{g}_\mu\psi,
+J_{\mathrm{em},\mu}=\sum_\psi Q_\psi\bar\psi\mathbf{g}_\mu\psi,
 $$
 with no axial part.</p>
 <p><strong>Gauge anomalies.</strong> The triangle anomaly is proportional to the difference between left- and right-handed charges. Because $Q_L=Q_R$ for every species, each species contributes zero to the gauge anomaly sums; hence the $\mathrm{SU}(3)^3$, $\mathrm{SU}(3)^2\mathrm{U}(1)$, $\mathrm{U}(1)^3$ and mixed gravitational anomalies cancel pairwise. The charge sums that enter loop amplitudes are not zero:
@@ -193,33 +193,33 @@ $$
 The first counts colour singlets as one; the second includes $N_c=3$ for the six quarks and $1$ for the three leptons. The fact that $\sum_\psi Q_\psi=-2\neq0$ does not signal a gauge anomaly in a vector-like theory; it is the coefficient of a mixed anomaly with an external axial current, not a gauge-gauge-gauge triangle.</p>
 <p><strong>The axial anomaly.</strong> The singlet axial current
 $$
-j_5^\mu=\sum_{\text{species}}\bar\psi\mathbf{g}_\mu\mathsf{V}_{\mathrm{vol}}\psi
+j_{5,\mu}=\sum_{\text{species}}\bar\psi\mathbf{g}_\mu\mathsf{V}_{\mathrm{vol}}\psi
 $$
 is not conserved:
 $$
-\partial_\mu j_5^\mu=\frac{g_s^2 N_f}{16\pi^2}\sum_a G^a_{\mu\nu}\tilde G^{a\mu\nu}
-+\alpha_u/2\sum_\psi N_c Q_\psi^2\,F_{\mu\nu}\tilde F^{\mu\nu},
+\partial_\mu j_{5,\mu}=\frac{g_s^2 N_f}{16\pi^2}\sum_a G_{a,\mu\nu}\tilde G_{a,\mu\nu}
++\alpha_u/2\sum_\psi N_c Q_\psi^2\,F_{\mu\nu}\tilde F_{\mu\nu},
 $$
-with the trace normalisation $\mathrm{Tr}(T^aT^b)=\tfrac12\delta^{ab}$ and $N_f=6$ coloured quark flavours. The colour coefficient is fixed by the same normalisation that fixes the coefficient of the theta term; the anomaly and $\theta_{\mathrm{QCD}}$ are two readings of one number. This surviving axial anomaly is treated in <a href="the-gauge-identity-the-anomaly-and-the-axioms-of-qcd-plus-qed.html">The Gauge Identity, the Anomaly and the Axioms of QCD+QED</a>.</p>
+with the trace normalisation $\mathrm{Tr}(T_{a}T_{b})=\tfrac12\delta_{ab}$ and $N_f=6$ coloured quark flavours. The colour coefficient is fixed by the same normalisation that fixes the coefficient of the theta term; the anomaly and $\theta_{\mathrm{QCD}}$ are two readings of one number. This surviving axial anomaly is treated in <a href="the-gauge-identity-the-anomaly-and-the-axioms-of-qcd-plus-qed.html">The Gauge Identity, the Anomaly and the Axioms of QCD+QED</a>.</p>
 <h2 id="trace-factorisation-and-the-biquaternion-language">Trace Factorisation and the Biquaternion Language</h2>
 <p>The trace conventions are inherited from the QCD parent:
 $$
-\mathrm{Tr}(T^aT^b)=\tfrac12\delta^{ab},\qquad
-\sum_a T^a_{ij}T^a_{kl}=C_F\left(\delta_{il}\delta_{jk}-\tfrac1{N_c}\delta_{ij}\delta_{kl}\right).
+\mathrm{Tr}(T_{a}T_{b})=\tfrac12\delta_{ab},\qquad
+\sum_a T_{a,ij}T_{a,kl}=C_F\left(\delta_{il}\delta_{jk}-\tfrac1{N_c}\delta_{ij}\delta_{kl}\right).
 $$
 Because $Q$ is proportional to the identity in colour, a closed quark loop with both gluons and photons attached factorises into a colour trace $\mathrm{Tr}(T^{a_1}\cdots T^{a_m})$ and a charge factor $\prod Q_f$. Every mixed amplitude therefore has a colour factor equal to the pure QCD factor times a charge factor.</p>
-<p>In the biquaternion language the algebra carries the Lorentz/spinor structure, while the group acts on internal indices and commutes with the spacetime algebra. The $\mathrm{U}(1)_{\mathrm{em}}$ factor is the charge matrix $Q$, and the colour factor is the set of Gell-Mann matrices transcribed from the QCD parent (the algebra has no $\mathfrak{su}(3)$). The combined covariant derivative $D_\mu=\partial_\mu-ig_sT^aG^a_\mu-ieQA_\mu$ is the one that enters the retained Dirac kinetic term in <a href="the-density-and-the-action-of-qcd-plus-qed-two-curvatures-one-dirac-term-and-the-theta-term.html">The Density and the Action of QCD+QED</a>.</p>
+<p>In the biquaternion language the algebra carries the Lorentz/spinor structure, while the group acts on internal indices and commutes with the spacetime algebra. The $\mathrm{U}(1)_{\mathrm{em}}$ factor is the charge matrix $Q$, and the colour factor is the set of Gell-Mann matrices transcribed from the QCD parent (the algebra has no $\mathfrak{su}(3)$). The combined covariant derivative $D_\mu=\partial_\mu-ig_sT_{a}G_{a,\mu}-ieQA_\mu$ is the one that enters the retained Dirac kinetic term in <a href="the-density-and-the-action-of-qcd-plus-qed-two-curvatures-one-dirac-term-and-the-theta-term.html">The Density and the Action of QCD+QED</a>.</p>
 <h2 id="checks">Checks</h2>
-<p><strong>Commuting check.</strong> $[T^a,Q]=0$ on every multiplet because $Q=Q_f\mathbf 1_3$ on the quark triplet and $T^a=0$ on leptons; the group is a direct product.</p>
+<p><strong>Commuting check.</strong> $[T_{a},Q]=0$ on every multiplet because $Q=Q_f\mathbf 1_3$ on the quark triplet and $T_{a}=0$ on leptons; the group is a direct product.</p>
 <p><strong>Charge-assignment check.</strong> The charges are those of the retained Standard Model fermions: $+\tfrac23$ for up-type quarks, $-\tfrac13$ for down-type quarks, $-1$ for charged leptons.</p>
 <p><strong>Count check.</strong> Nine gauge fields: eight from the adjoint of $\mathrm{SU}(3)$ and one from $\mathrm{U}(1)$. Two couplings: one per factor. One charge matrix: one $\mathrm{U}(1)$ generator.</p>
 <p><strong>Anomaly check.</strong> Vector-likeness $Q_L=Q_R$ cancels all gauge triangle anomalies pairwise; the singlet axial anomaly is nonzero and proportional to $G\tilde G$ and $F\tilde F$.</p>
 <h2 id="summary">Summary</h2>
-<p>The gauge group is the direct product $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{\mathrm{em}}$, with eight colour generators $T^a=\lambda^a/2$ and one charge matrix $Q$. Two independent couplings $g_s$ and $e$ enter the covariant derivative; the colour curvature is non-abelian and the photon curvature abelian. The retained fermions are vector-like, so gauge anomalies cancel pairwise; the axial anomaly remains and is tied to the theta term. Colour and charge traces factorise, which fixes the mixed one-loop arithmetic.</p>
+<p>The gauge group is the direct product $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{\mathrm{em}}$, with eight colour generators $T_{a}=\lambda_{a}/2$ and one charge matrix $Q$. Two independent couplings $g_s$ and $e$ enter the covariant derivative; the colour curvature is non-abelian and the photon curvature abelian. The retained fermions are vector-like, so gauge anomalies cancel pairwise; the axial anomaly remains and is tied to the theta term. Colour and charge traces factorise, which fixes the mixed one-loop arithmetic.</p>
 <h2 id="extended-review-derivation-limits-and-consistency">Extended Review: Derivation, Limits, and Consistency</h2>
 <p>The group is the direct product $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{\mathrm{em}}$. The factors commute, so there is no kinetic mixing and no mixed gauge self-coupling; the charge matrix assigns $+\tfrac23$ or $-\tfrac13$ to each quark flavour and $-1$ to each charged lepton.</p>
 <p>On the derivation side, the logic is the gauge principle followed by the census. One writes the most general local density of dimension four that is invariant under $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{\mathrm{em}}$, allows the nine charged Dirac species their colour and electric charges, and includes every renormalisable term compatible with the field content. The curvature squares are forced by the kinetic terms, the covariant Dirac bilinears are forced by minimal coupling, the nine mass terms are permitted because the retained representations are vector-like, and the theta term is the single dimension-four total derivative in the colour sector. Nothing else survives: no second scalar, no four-fermion term at dimension four, no gauge-field mass term, and no mixing between the two gauge curvatures. The classification is the complete answer to a finite enumeration problem.</p>
-<p>Conventions matter more in this calculation than in a numerical estimate. The generators are normalised by $\mathrm{Tr}(T^aT^b)=\tfrac12\delta^{ab}$, the curvature is $G^a_{\mu\nu}=\partial_\mu G^a_\nu-\partial_\nu G^a_\mu+g_s f^{abc}G^b_\mu G^c_\nu$, and the theta term uses $\tilde G^{a}_{\mu\nu}=\tfrac12\varepsilon_{\mu\nu\rho\sigma}G^{a\rho\sigma}$. A change of generator normalisation rescales $g_s$ and every colour trace together, leaving physical ratios unchanged. A change of theta normalisation would change the period of the angle, so the conventional period $2\pi$ is part of the parameter's definition. The metric signature changes index placement and signs of summed pairs, not the operator content or the parameter count.</p>
+<p>Conventions matter more in this calculation than in a numerical estimate. The generators are normalised by $\mathrm{Tr}(T_{a}T_{b})=\tfrac12\delta_{ab}$, the curvature is $G_{a,\mu\nu}=\partial_\mu G_{a,\nu}-\partial_\nu G_{a,\mu}+g_s f_{abc}G_{b,\mu} G_{c,\nu}$, and the theta term uses $\tilde G_{a,\mu\nu}=\tfrac12\varepsilon_{\mu\nu\rho\sigma}G_{a,\rho\sigma}$. A change of generator normalisation rescales $g_s$ and every colour trace together, leaving physical ratios unchanged. A change of theta normalisation would change the period of the angle, so the conventional period $2\pi$ is part of the parameter's definition. The metric signature changes index placement and signs of summed pairs, not the operator content or the parameter count.</p>
 <p>Field-by-field bookkeeping is the cleanest audit of the census. The gauge sector contributes eight adjoint colour fields and one real abelian vector: nine Lorentz vectors and eighteen massless physical polarisations. The matter sector contributes six quark Dirac species, each a colour triplet, and three charged-lepton Dirac species, each a colour singlet: nine Dirac species, eighteen particle-antiparticle helicity labels before masses and thirty-six massive one-particle states after masses. The discrete data — three colours, quark charges $+\tfrac23$ and $-\tfrac13$, lepton charge $-1$ — are not continuous parameters. The continuous list is exactly $g_s$, $e$, the nine masses, and $\theta_{\mathrm{QCD}}$, giving twelve. Any different count has included a derived scale such as $\Lambda_{\mathrm{QCD}}$, a group constant such as $N_c=3$, or a redundant coupling absorbed by a field redefinition.</p>
 <p>The boundary of the category is equally important. Every statement must reduce to the QCD or QED parent when the other sector is switched off, and to the Standard Model when the deleted weak, scalar, neutrino, and flavour-mixing data are restored. The deletion is not a dynamical decoupling limit with a new scalar left behind: it is the restriction of the field list and symmetry group. That is why the retained fermions are vector-like, why their masses are Dirac parameters, why there is no Goldstone mode, and why the axial anomaly survives as a real quantum effect even though the mixed vector anomalies cancel.</p>
 <p>It is useful to separate three questions that are often conflated in a field-list article: which fields exist, which symmetries act on them, and which parameters are independent. The field list is fixed by the representation content of $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{\mathrm{em}}$; the symmetry group is fixed by the gauge principle and by the choice of representations; the parameter list is fixed by the census of gauge-invariant dimension-four operators plus the topological angle. A reader who changes one of the three must redo the others, because the three are linked by gauge invariance. For example, adding a coloured scalar would enlarge the field list and add a scalar quartic and mass, but it would also add a new contribution to the colour beta function and a new gauge-invariant operator to the census. Deleting the gluon would remove the theta angle and the colour axial anomaly along with the colour coupling.</p>
@@ -268,7 +268,7 @@ Because $Q$ is proportional to the identity in colour, a closed quark loop with 
 </tbody>
 </table></div>
 <p>Three independent limits organise consistency. Setting $g_s=0$ removes the colour interaction while retaining the photon and the charged spectrum; setting $e=0$ removes the electromagnetic interaction while retaining the colour octet and its self-couplings; setting both to zero leaves the free layer with nine massless vectors and nine massive Dirac fermions. The theta angle is a colour topological parameter and disappears with the gluon field. In each limit the parameter count drops by the expected number of couplings, while the discrete colour and charge assignments remain bookkeeping labels.</p>
-<p>Another check is operator uniqueness at dimension four. The two curvature squares are the only gauge-invariant four-derivative structures; the Dirac kinetic terms are the only fermion bilinears with one derivative; the mass terms are the only Lorentz scalars formed from one left and one right field; and the theta term is the only total derivative not fixed as the divergence of a gauge-covariant current alone. There is no dimension-four operator mixing colour and electromagnetic field strengths, because the only singlet contractions vanish by the tracelessness of the generators and the abelian curvature is colour-neutral. A term such as $G^a_{\mu\nu}F^{\mu\nu}$ would require a colour octet source, which the photon does not supply.</p>
+<p>Another check is operator uniqueness at dimension four. The two curvature squares are the only gauge-invariant four-derivative structures; the Dirac kinetic terms are the only fermion bilinears with one derivative; the mass terms are the only Lorentz scalars formed from one left and one right field; and the theta term is the only total derivative not fixed as the divergence of a gauge-covariant current alone. There is no dimension-four operator mixing colour and electromagnetic field strengths, because the only singlet contractions vanish by the tracelessness of the generators and the abelian curvature is colour-neutral. A term such as $G_{a,\mu\nu}F_{\mu\nu}$ would require a colour octet source, which the photon does not supply.</p>
 <p>Finally, the quantum numbers of the retained fields close under the gauge group without additional matter. A quark triplet with charge $Q_f$ and its Dirac conjugate are in the same colour representation, so the mass bilinear is invariant and no scalar is needed to pair them. The charged lepton is a colour singlet with the same structure. Consequently the gauge anomalies of the vector currents cancel between left and right for each Dirac species, while the axial anomaly remains and is accounted for by the triangle diagram. This is the structural reason the category is anomaly-free without a Green–Schwarz term, extra fermions, or a scalar sector.</p>
 <h3 id="worked-checks-and-exercises">Worked Checks and Exercises</h3>
 <ol>

@@ -92,7 +92,7 @@
 </thead>
 <tbody>
 <tr>
-<td>gluon octet $G^a_\mu$</td>
+<td>gluon octet $G_{a,\mu}$</td>
 <td style="text-align: right;">1</td>
 <td>$(\mathbf 8,0)$</td>
 <td style="text-align: right;">$8\times 2$ physical polarisations</td>
@@ -121,7 +121,7 @@
 </tr>
 </tbody>
 </table></div>
-<p><strong>The gluon.</strong> Eight real fields $G^a_\mu$, $a=1,\dots,8$, in the adjoint representation of $\mathrm{SU}(3)_c$. It is massless and carries no electric charge. Its colour index is a free index in every term, summed only through contractions or traces.</p>
+<p><strong>The gluon.</strong> Eight real fields $G_{a,\mu}$, $a=1,\dots,8$, in the adjoint representation of $\mathrm{SU}(3)_c$. It is massless and carries no electric charge. Its colour index is a free index in every term, summed only through contractions or traces.</p>
 <p><strong>The photon.</strong> One real field $A_\mu$, singlet under $\mathrm{SU}(3)_c$ and the gauge boson of $\mathrm{U}(1)_{\mathrm{em}}$. It is massless, neutral, and does not couple to itself.</p>
 <p><strong>The quarks.</strong> Six Dirac fields $q_f$, $f=u,d,s,c,b,t$, each with a colour triplet index $i=1,2,3$ and electric charge $Q_u=Q_c=Q_t=+\tfrac23$, $Q_d=Q_s=Q_b=-\tfrac13$. The antiquark is the conjugate field $\bar q_f$ in the antitriplet; it is not an independent carrier.</p>
 <p><strong>The charged leptons.</strong> Three Dirac fields $\ell_\alpha$, $\alpha=e,\mu,\tau$, colour singlets and charge $Q_\alpha=-1$. There are no neutral leptons in the category.</p>
@@ -140,13 +140,13 @@
 <tbody>
 <tr>
 <td>Gluon kinetic</td>
-<td>$-\tfrac14\sum_{a,\mu\nu}G^a_{\mu\nu}G^{a\mu\nu}$</td>
+<td>$-\tfrac14\sum_{a,\mu\nu}G_{a,\mu\nu}G_{a,\mu\nu}$</td>
 <td style="text-align: right;">4</td>
 <td style="text-align: right;">one ($g_s$ sits in $G$)</td>
 </tr>
 <tr>
 <td>Photon kinetic</td>
-<td>$-\tfrac14\sum_{\mu\nu}F_{\mu\nu}F^{\mu\nu}$</td>
+<td>$-\tfrac14\sum_{\mu\nu}F_{\mu\nu}F_{\mu\nu}$</td>
 <td style="text-align: right;">4</td>
 <td style="text-align: right;">one ($e$ sits in $D$)</td>
 </tr>
@@ -164,7 +164,7 @@
 </tr>
 <tr>
 <td>Theta term</td>
-<td>$\dfrac{\theta_{\mathrm{QCD}}g_s^2}{32\pi^2}\sum_{a,\mu\nu}G^a_{\mu\nu}\tilde G^{a\mu\nu}$</td>
+<td>$\dfrac{\theta_{\mathrm{QCD}}g_s^2}{32\pi^2}\sum_{a,\mu\nu}G_{a,\mu\nu}\tilde G_{a,\mu\nu}$</td>
 <td style="text-align: right;">4</td>
 <td style="text-align: right;">one angle</td>
 </tr>
@@ -177,14 +177,14 @@ $$
 $$
 with the colour index inert under the biquaternion product; the covariant derivative is
 $$
-D_\mu=\partial_\mu-i g_s T^a G^a_\mu-i e Q A_\mu.
+D_\mu=\partial_\mu-i g_s T_{a} G_{a,\mu}-i e Q A_\mu.
 $$
-Here $T^a=\lambda^a/2$ are the eight Gell-Mann generators on the triplet, $T^a=0$ on the colour singlet, and $Q$ is the charge matrix of the previous article.</p>
-<p><strong>Why the gluon and photon masses are absent.</strong> A mass term $m_G^2G^a_\mu G^{a\mu}$ or $m_\gamma^2A_\mu A^\mu$ is not gauge invariant. For the photon the failure is the Proca obstruction; for the gluon the mass term also destroys the local algebra required by the self-couplings. Both gauge bosons are massless because no mass row is admissible, not because a mass has been tuned to zero.</p>
-<p><strong>Why the gluon self-couplings are not separate rows.</strong> They are contained in the square $G^a_{\mu\nu}G^{a\mu\nu}$: the curvature contains the abelian curl and the commutator $g_s f^{abc}G^b_\mu G^c_\nu$; squaring produces the quadratic inverse propagator, the three-gluon vertex and the four-gluon vertex in the fixed ratio $1:g_s:g_s^2$. The photon curvature $F_{\mu\nu}=\partial_\mu A_\nu-\partial_\nu A_\mu$ has no commutator term, so no photon self-coupling exists.</p>
-<p><strong>Why mixed gauge invariants are absent.</strong> A term $F_{\mu\nu}G^{a\mu\nu}$ vanishes identically because $F$ is a colour singlet and $G^a$ is in the adjoint: the colour trace of a single generator is zero. A term $A_\mu G^{a\mu}$ is not gauge invariant. There is no kinetic mixing between the two factors: the direct product and the commuting generators forbid it.</p>
-<p><strong>Why four-fermion operators are absent.</strong> They have dimension six and belong to the effective-theory tower. The first genuinely new dimension-five operator is the magnetic-moment term $\bar q\sigma^{\mu\nu}G^a_{\mu\nu}T^a q$, suppressed by one power of a scale; it is not part of the dimension-four density.</p>
-<p><strong>Why the theta term has only one coefficient.</strong> The colour topological density $G\tilde G$ is gauge invariant, dimension four, and a total derivative. Its integral over a configuration is $32\pi^2$ times an integer (with the trace normalisation $\mathrm{Tr}(T^aT^b)=\tfrac12\delta^{ab}$). The abelian density $F\tilde F$ is also a total derivative and has no instanton sectors on $\mathbb R^4$, so no independent $\theta_{\mathrm{em}}$ parameter appears; only $\theta_{\mathrm{QCD}}$ is retained.</p>
+Here $T_{a}=\lambda_{a}/2$ are the eight Gell-Mann generators on the triplet, $T_{a}=0$ on the colour singlet, and $Q$ is the charge matrix of the previous article.</p>
+<p><strong>Why the gluon and photon masses are absent.</strong> A mass term $m_G^2G_{a,\mu} G_{a,\mu}$ or $m_\gamma^2A_\mu A_{\mu}$ is not gauge invariant. For the photon the failure is the Proca obstruction; for the gluon the mass term also destroys the local algebra required by the self-couplings. Both gauge bosons are massless because no mass row is admissible, not because a mass has been tuned to zero.</p>
+<p><strong>Why the gluon self-couplings are not separate rows.</strong> They are contained in the square $G_{a,\mu\nu}G_{a,\mu\nu}$: the curvature contains the abelian curl and the commutator $g_s f_{abc}G_{b,\mu} G_{c,\nu}$; squaring produces the quadratic inverse propagator, the three-gluon vertex and the four-gluon vertex in the fixed ratio $1:g_s:g_s^2$. The photon curvature $F_{\mu\nu}=\partial_\mu A_\nu-\partial_\nu A_\mu$ has no commutator term, so no photon self-coupling exists.</p>
+<p><strong>Why mixed gauge invariants are absent.</strong> A term $F_{\mu\nu}G_{a,\mu\nu}$ vanishes identically because $F$ is a colour singlet and $G_{a}$ is in the adjoint: the colour trace of a single generator is zero. A term $A_\mu G_{a,\mu}$ is not gauge invariant. There is no kinetic mixing between the two factors: the direct product and the commuting generators forbid it.</p>
+<p><strong>Why four-fermion operators are absent.</strong> They have dimension six and belong to the effective-theory tower. The first genuinely new dimension-five operator is the magnetic-moment term $\bar q\sigma_{\mu\nu}G_{a,\mu\nu}T_{a} q$, suppressed by one power of a scale; it is not part of the dimension-four density.</p>
+<p><strong>Why the theta term has only one coefficient.</strong> The colour topological density $G\tilde G$ is gauge invariant, dimension four, and a total derivative. Its integral over a configuration is $32\pi^2$ times an integer (with the trace normalisation $\mathrm{Tr}(T_{a}T_{b})=\tfrac12\delta_{ab}$). The abelian density $F\tilde F$ is also a total derivative and has no instanton sectors on $\mathbb R^4$, so no independent $\theta_{\mathrm{em}}$ parameter appears; only $\theta_{\mathrm{QCD}}$ is retained.</p>
 <h2 id="the-census-table-row-by-row">The Census Table, Row by Row</h2>
 <div class="table-scroll"><table>
 <thead>
@@ -199,7 +199,7 @@ Here $T^a=\lambda^a/2$ are the eight Gell-Mann generators on the triplet, $T^a=0
 </thead>
 <tbody>
 <tr>
-<td>$G^a_{\mu\nu}G^{a\mu\nu}$</td>
+<td>$G_{a,\mu\nu}G_{a,\mu\nu}$</td>
 <td>yes</td>
 <td>yes</td>
 <td style="text-align: right;">gluon</td>
@@ -207,7 +207,7 @@ Here $T^a=\lambda^a/2$ are the eight Gell-Mann generators on the triplet, $T^a=0
 <td>kept</td>
 </tr>
 <tr>
-<td>$F_{\mu\nu}F^{\mu\nu}$</td>
+<td>$F_{\mu\nu}F_{\mu\nu}$</td>
 <td>yes</td>
 <td>yes</td>
 <td style="text-align: right;">photon</td>
@@ -255,7 +255,7 @@ Here $T^a=\lambda^a/2$ are the eight Gell-Mann generators on the triplet, $T^a=0
 <td>kept, $\theta$</td>
 </tr>
 <tr>
-<td>$G^a_\mu G^{a\mu}$</td>
+<td>$G_{a,\mu} G_{a,\mu}$</td>
 <td>yes</td>
 <td>no</td>
 <td style="text-align: right;">gluon</td>
@@ -263,7 +263,7 @@ Here $T^a=\lambda^a/2$ are the eight Gell-Mann generators on the triplet, $T^a=0
 <td>forbidden</td>
 </tr>
 <tr>
-<td>$A_\mu A^\mu$</td>
+<td>$A_\mu A_{\mu}$</td>
 <td>yes</td>
 <td>no</td>
 <td style="text-align: right;">photon</td>
@@ -271,7 +271,7 @@ Here $T^a=\lambda^a/2$ are the eight Gell-Mann generators on the triplet, $T^a=0
 <td>forbidden</td>
 </tr>
 <tr>
-<td>$F_{\mu\nu}G^{a\mu\nu}$</td>
+<td>$F_{\mu\nu}G_{a,\mu\nu}$</td>
 <td>yes</td>
 <td>no (colour trace zero)</td>
 <td style="text-align: right;">both</td>
@@ -306,15 +306,15 @@ Here $T^a=\lambda^a/2$ are the eight Gell-Mann generators on the triplet, $T^a=0
 </table></div>
 <p>The last row is the statement of minimal coupling: the photon–fermion interaction is in $D_\mu$, not a separate term. The same holds for the gluon.</p>
 <h2 id="the-representations-and-their-traces">The Representations and Their Traces</h2>
-<p>The colour factors are fixed by the QCD parent. With $T^a=\lambda^a/2$:
+<p>The colour factors are fixed by the QCD parent. With $T_{a}=\lambda_{a}/2$:
 $$
-\mathrm{Tr}(T^aT^b)=\tfrac12\delta^{ab},\qquad
-[T^a,T^b]=if^{abc}T^c,\qquad
-f^{acd}f^{bcd}=C_A\delta^{ab},\quad C_A=3,
+\mathrm{Tr}(T_{a}T_{b})=\tfrac12\delta_{ab},\qquad
+[T_{a},T_{b}]=if_{abc}T_{c},\qquad
+f_{acd}f_{bcd}=C_A\delta_{ab},\quad C_A=3,
 $$
 and
 $$
-\sum_a T^a_{ij}T^a_{kl}=C_F\left(\delta_{il}\delta_{jk}-\frac1{N_c}\delta_{ij}\delta_{kl}\right),\qquad
+\sum_a T_{a,ij}T_{a,kl}=C_F\left(\delta_{il}\delta_{jk}-\frac1{N_c}\delta_{ij}\delta_{kl}\right),\qquad
 C_F=\frac{N_c^2-1}{2N_c}=\frac43,
 $$
 with $T_R=\tfrac12$ for the quark loop. The electromagnetic factor acts by the charge matrix $Q$; because $Q$ is proportional to the identity in colour space, the two factors commute and no mixed colour–charge generator exists. The one-loop charge sum that enters the photon self-energy is
@@ -339,11 +339,11 @@ the first bracket from the six quarks and the last term from the three charged l
 </thead>
 <tbody>
 <tr>
-<td>$G^a_\mu$, $a=1,\dots,8$</td>
+<td>$G_{a,\mu}$, $a=1,\dots,8$</td>
 <td>gluon connection, adjoint of $\mathrm{SU}(3)_c$</td>
 </tr>
 <tr>
-<td>$G^a_{\mu\nu}$</td>
+<td>$G_{a,\mu\nu}$</td>
 <td>gluon field strength</td>
 </tr>
 <tr>
@@ -363,7 +363,7 @@ the first bracket from the six quarks and the last term from the three charged l
 <td>charged-lepton Dirac fields, colour singlet</td>
 </tr>
 <tr>
-<td>$T^a=\lambda^a/2$</td>
+<td>$T_{a}=\lambda_{a}/2$</td>
 <td>$\mathrm{SU}(3)$ generators</td>
 </tr>
 <tr>
@@ -371,7 +371,7 @@ the first bracket from the six quarks and the last term from the three charged l
 <td>electric charge matrix, $\mathrm{diag}(+\tfrac23^3,-\tfrac13^3,-1^3)$</td>
 </tr>
 <tr>
-<td>$D_\mu=\partial_\mu-ig_sT^aG^a_\mu-ieQA_\mu$</td>
+<td>$D_\mu=\partial_\mu-ig_sT_{a}G_{a,\mu}-ieQA_\mu$</td>
 <td>covariant derivative</td>
 </tr>
 <tr>
@@ -383,14 +383,14 @@ the first bracket from the six quarks and the last term from the three charged l
 <h2 id="summary">Summary</h2>
 <p>The field content is the gluon octet, the photon, six coloured quark Dirac fields and three colour-singlet charged-lepton Dirac fields. The dimension-four admissible list consists of the two curvature squares, the two covariant Dirac kinetic terms, nine Dirac masses, and the theta term. Every absence in the list is a statement: gauge invariance forbids gauge-boson masses, the abelian curvature has no commutator so the photon has no self-coupling, four-fermion operators are dimension six, and the scalar, weak bosons, neutrinos and CKM matrix are deleted with the weak sector.</p>
 <h2 id="extended-review-derivation-limits-and-consistency">Extended Review: Derivation, Limits, and Consistency</h2>
-<p>The field list is the octet $G^a_\mu$, the photon $A_\mu$, six quark triplets $q_{f,i}$ with charges $+\tfrac23$ or $-\tfrac13$, and three charged-lepton singlets $\ell_\alpha$. The dimension-four census admits exactly two curvature squares, the covariant Dirac kinetic terms, nine mass terms, and the colour theta term.</p>
+<p>The field list is the octet $G_{a,\mu}$, the photon $A_\mu$, six quark triplets $q_{f,i}$ with charges $+\tfrac23$ or $-\tfrac13$, and three charged-lepton singlets $\ell_\alpha$. The dimension-four census admits exactly two curvature squares, the covariant Dirac kinetic terms, nine mass terms, and the colour theta term.</p>
 <p>On the derivation side, the logic is the gauge principle followed by the census. One writes the most general local density of dimension four that is invariant under $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{\mathrm{em}}$, allows the nine charged Dirac species their colour and electric charges, and includes every renormalisable term compatible with the field content. The curvature squares are forced by the kinetic terms, the covariant Dirac bilinears are forced by minimal coupling, the nine mass terms are permitted because the retained representations are vector-like, and the theta term is the single dimension-four total derivative in the colour sector. Nothing else survives: no second scalar, no four-fermion term at dimension four, no gauge-field mass term, and no mixing between the two gauge curvatures. The classification is the complete answer to a finite enumeration problem.</p>
-<p>Conventions matter more in this calculation than in a numerical estimate. The generators are normalised by $\mathrm{Tr}(T^aT^b)=\tfrac12\delta^{ab}$, the curvature is $G^a_{\mu\nu}=\partial_\mu G^a_\nu-\partial_\nu G^a_\mu+g_s f^{abc}G^b_\mu G^c_\nu$, and the theta term uses $\tilde G^{a}_{\mu\nu}=\tfrac12\varepsilon_{\mu\nu\rho\sigma}G^{a\rho\sigma}$. A change of generator normalisation rescales $g_s$ and every colour trace together, leaving physical ratios unchanged. A change of theta normalisation would change the period of the angle, so the conventional period $2\pi$ is part of the parameter's definition. The metric signature changes index placement and signs of summed pairs, not the operator content or the parameter count.</p>
+<p>Conventions matter more in this calculation than in a numerical estimate. The generators are normalised by $\mathrm{Tr}(T_{a}T_{b})=\tfrac12\delta_{ab}$, the curvature is $G_{a,\mu\nu}=\partial_\mu G_{a,\nu}-\partial_\nu G_{a,\mu}+g_s f_{abc}G_{b,\mu} G_{c,\nu}$, and the theta term uses $\tilde G_{a,\mu\nu}=\tfrac12\varepsilon_{\mu\nu\rho\sigma}G_{a,\rho\sigma}$. A change of generator normalisation rescales $g_s$ and every colour trace together, leaving physical ratios unchanged. A change of theta normalisation would change the period of the angle, so the conventional period $2\pi$ is part of the parameter's definition. The metric signature changes index placement and signs of summed pairs, not the operator content or the parameter count.</p>
 <p>Field-by-field bookkeeping is the cleanest audit of the census. The gauge sector contributes eight adjoint colour fields and one real abelian vector: nine Lorentz vectors and eighteen massless physical polarisations. The matter sector contributes six quark Dirac species, each a colour triplet, and three charged-lepton Dirac species, each a colour singlet: nine Dirac species, eighteen particle-antiparticle helicity labels before masses and thirty-six massive one-particle states after masses. The discrete data — three colours, quark charges $+\tfrac23$ and $-\tfrac13$, lepton charge $-1$ — are not continuous parameters. The continuous list is exactly $g_s$, $e$, the nine masses, and $\theta_{\mathrm{QCD}}$, giving twelve. Any different count has included a derived scale such as $\Lambda_{\mathrm{QCD}}$, a group constant such as $N_c=3$, or a redundant coupling absorbed by a field redefinition.</p>
 <p>The boundary of the category is equally important. Every statement must reduce to the QCD or QED parent when the other sector is switched off, and to the Standard Model when the deleted weak, scalar, neutrino, and flavour-mixing data are restored. The deletion is not a dynamical decoupling limit with a new scalar left behind: it is the restriction of the field list and symmetry group. That is why the retained fermions are vector-like, why their masses are Dirac parameters, why there is no Goldstone mode, and why the axial anomaly survives as a real quantum effect even though the mixed vector anomalies cancel.</p>
 <p>It is useful to separate three questions that are often conflated in a field-list article: which fields exist, which symmetries act on them, and which parameters are independent. The field list is fixed by the representation content of $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{\mathrm{em}}$; the symmetry group is fixed by the gauge principle and by the choice of representations; the parameter list is fixed by the census of gauge-invariant dimension-four operators plus the topological angle. A reader who changes one of the three must redo the others, because the three are linked by gauge invariance. For example, adding a coloured scalar would enlarge the field list and add a scalar quartic and mass, but it would also add a new contribution to the colour beta function and a new gauge-invariant operator to the census. Deleting the gluon would remove the theta angle and the colour axial anomaly along with the colour coupling.</p>
 <p>The distinction between a parameter and a derived quantity is especially sharp here. The two couplings and nine masses are inputs that must be measured or fixed by matching; $\theta_{\mathrm{QCD}}$ is a dimensionless angle whose periodicity follows from the topology of the colour gauge group; $\Lambda_{\mathrm{QCD}}$ is generated by dimensional transmutation and is not an independent entry. The group constants $N_c=3$, $C_F=4/3$, $C_A=3$, and $T_F=1/2$ are fixed by the representation and normalisation, while the electric charges are quantised discrete data of the retained fermions. A careful count therefore lists only $2+9+1=12$ continuous parameters and treats every other number as either discrete data, a convention, or a derived scale.</p>
-<p>The census lists all gauge-invariant local operators without derivatives beyond those required by Lorentz invariance. For the gauge fields the only dimension-four Lorentz scalars are $G^a_{\mu\nu}G^{a\mu\nu}$ and $F_{\mu\nu}F^{\mu\nu}$; a mixed term $G^a_{\mu\nu}F^{\mu\nu}$ would be a colour octet and cannot be formed because the photon curvature is a colour singlet, so any contraction with $G^a$ leaves a free adjoint index. Three- or four-field gauge interactions without curvature are forbidden by gauge invariance except through the non-abelian curvature square already included. For the fermions the only dimension-four bilinears are $\bar\psi \mathbf D\psi$ and $\bar\psi\psi$; the first carries one derivative and the second is the mass term. A pseudoscalar bilinear $\bar\psi i\mathsf{V}_{\mathrm{vol}}\psi$ is not gauge-invariant for the vector-like charge assignment because left and right mass terms are not independent. Four-fermion operators have dimension six and are excluded. For the gauge sector the only total derivative that can be added is $g_s^2G\tilde G/(32\pi^2)$; the abelian analogue is also a total derivative but has no topological quantisation in the QED limit. The resulting list is unique up to field redefinitions and total derivatives.</p>
+<p>The census lists all gauge-invariant local operators without derivatives beyond those required by Lorentz invariance. For the gauge fields the only dimension-four Lorentz scalars are $G_{a,\mu\nu}G_{a,\mu\nu}$ and $F_{\mu\nu}F_{\mu\nu}$; a mixed term $G_{a,\mu\nu}F_{\mu\nu}$ would be a colour octet and cannot be formed because the photon curvature is a colour singlet, so any contraction with $G_{a}$ leaves a free adjoint index. Three- or four-field gauge interactions without curvature are forbidden by gauge invariance except through the non-abelian curvature square already included. For the fermions the only dimension-four bilinears are $\bar\psi \mathbf D\psi$ and $\bar\psi\psi$; the first carries one derivative and the second is the mass term. A pseudoscalar bilinear $\bar\psi i\mathsf{V}_{\mathrm{vol}}\psi$ is not gauge-invariant for the vector-like charge assignment because left and right mass terms are not independent. Four-fermion operators have dimension six and are excluded. For the gauge sector the only total derivative that can be added is $g_s^2G\tilde G/(32\pi^2)$; the abelian analogue is also a total derivative but has no topological quantisation in the QED limit. The resulting list is unique up to field redefinitions and total derivatives.</p>
 <h3 id="consistency-audit">Consistency Audit</h3>
 <div class="table-scroll"><table>
 <thead>
@@ -434,7 +434,7 @@ the first bracket from the six quarks and the last term from the three charged l
 </tbody>
 </table></div>
 <p>Three independent limits organise consistency. Setting $g_s=0$ removes the colour interaction while retaining the photon and the charged spectrum; setting $e=0$ removes the electromagnetic interaction while retaining the colour octet and its self-couplings; setting both to zero leaves the free layer with nine massless vectors and nine massive Dirac fermions. The theta angle is a colour topological parameter and disappears with the gluon field. In each limit the parameter count drops by the expected number of couplings, while the discrete colour and charge assignments remain bookkeeping labels.</p>
-<p>Another check is operator uniqueness at dimension four. The two curvature squares are the only gauge-invariant four-derivative structures; the Dirac kinetic terms are the only fermion bilinears with one derivative; the mass terms are the only Lorentz scalars formed from one left and one right field; and the theta term is the only total derivative not fixed as the divergence of a gauge-covariant current alone. There is no dimension-four operator mixing colour and electromagnetic field strengths, because the only singlet contractions vanish by the tracelessness of the generators and the abelian curvature is colour-neutral. A term such as $G^a_{\mu\nu}F^{\mu\nu}$ would require a colour octet source, which the photon does not supply.</p>
+<p>Another check is operator uniqueness at dimension four. The two curvature squares are the only gauge-invariant four-derivative structures; the Dirac kinetic terms are the only fermion bilinears with one derivative; the mass terms are the only Lorentz scalars formed from one left and one right field; and the theta term is the only total derivative not fixed as the divergence of a gauge-covariant current alone. There is no dimension-four operator mixing colour and electromagnetic field strengths, because the only singlet contractions vanish by the tracelessness of the generators and the abelian curvature is colour-neutral. A term such as $G_{a,\mu\nu}F_{\mu\nu}$ would require a colour octet source, which the photon does not supply.</p>
 <p>Finally, the quantum numbers of the retained fields close under the gauge group without additional matter. A quark triplet with charge $Q_f$ and its Dirac conjugate are in the same colour representation, so the mass bilinear is invariant and no scalar is needed to pair them. The charged lepton is a colour singlet with the same structure. Consequently the gauge anomalies of the vector currents cancel between left and right for each Dirac species, while the axial anomaly remains and is accounted for by the triangle diagram. This is the structural reason the category is anomaly-free without a Green–Schwarz term, extra fermions, or a scalar sector.</p>
 <h3 id="worked-checks-and-exercises">Worked Checks and Exercises</h3>
 <ol>

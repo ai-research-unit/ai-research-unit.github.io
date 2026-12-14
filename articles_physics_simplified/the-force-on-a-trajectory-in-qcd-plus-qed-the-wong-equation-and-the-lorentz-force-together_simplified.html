@@ -78,49 +78,49 @@
 <p><strong>Claim.</strong> A point particle in QCD+QED obeys the sum of the Lorentz force and the Wong colour force, while its colour charge is parallel-transported and its electric charge is constant.</p>
 <h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
 <h3 id="1-two-charges">1. Two charges</h3>
-<p>The particle carries a constant electric charge $Q_{\mathrm{em}}\in\{+\tfrac23,-\tfrac13,-1\}$ and an adjoint colour charge $Q^a$, $a=1,\dots,8$. There is no scalar or weak charge.</p>
+<p>The particle carries a constant electric charge $Q_{\mathrm{em}}\in\{+\tfrac23,-\tfrac13,-1\}$ and an adjoint colour charge $Q_{a}$, $a=1,\dots,8$. There is no scalar or weak charge.</p>
 <h3 id="2-the-force-equation">2. The force equation</h3>
 <p>$$
-\frac{\mathrm dp^\mu}{\mathrm d\tau}
-=eQ_{\mathrm{em}}F^{\mu\nu}\dot x_\nu
-+g_sQ^aG^{a\mu\nu}\dot x_\nu.
+\frac{\mathrm dp_{\mu}}{\mathrm d\tau}
+=eQ_{\mathrm{em}}F_{\mu\nu}\dot x_\nu
++g_sQ_{a}G_{a,\mu\nu}\dot x_\nu.
 $$
 The first term is the ordinary Lorentz force $eQ_{\mathrm{em}}(\mathbf E+\mathbf v\times\mathbf B)$; the second is the Wong force with the non-abelian field strength. There is no mixed $A G$ term.</p>
 <h3 id="3-the-wong-precession-equation">3. The Wong precession equation</h3>
 <p>$$
-\frac{\mathrm dQ^a}{\mathrm d\tau}
-+g_s f^{abc}\dot x_\mu G^{b\mu}Q^c=0.
+\frac{\mathrm dQ_{a}}{\mathrm d\tau}
++g_s f_{abc}\dot x_\mu G_{b,\mu}Q_{c}=0.
 $$
-The colour charge is parallel-transported in the adjoint along the worldline. Its norm $Q^aQ^a$ is conserved because $f^{abc}$ is antisymmetric:
+The colour charge is parallel-transported in the adjoint along the worldline. Its norm $Q_{a}Q_{a}$ is conserved because $f_{abc}$ is antisymmetric:
 $$
-\frac{\mathrm d}{\mathrm d\tau}(Q^aQ^a)=2g_s f^{abc}\dot x_\mu G^{b\mu}Q^aQ^c=0.
+\frac{\mathrm d}{\mathrm d\tau}(Q_{a}Q_{a})=2g_s f_{abc}\dot x_\mu G_{b,\mu}Q_{a}Q_{c}=0.
 $$
 So the colour charge rotates but does not change magnitude.</p>
 <h3 id="4-limits">4. Limits</h3>
 <ul>
-<li>Abelian limit $f^{abc}=0$: $\dot Q^a=0$; eight constant abelian colour charges each obey a Lorentz force.</li>
-<li>Colour singlet $Q^aQ^a=0$: the colour force vanishes; only the electric force acts.</li>
+<li>Abelian limit $f_{abc}=0$: $\dot Q_{a}=0$; eight constant abelian colour charges each obey a Lorentz force.</li>
+<li>Colour singlet $Q_{a}Q_{a}=0$: the colour force vanishes; only the electric force acts.</li>
 <li>Free limit $g_s=e=0$: the particle moves inertially.</li>
 </ul>
 <h3 id="5-the-fields">5. The fields</h3>
-<p>The photon field is a Maxwell solution (e.g. $A_0=eQ_{\mathrm{tot}}/(4\pi r)$ for a static charge). The gluon field is a solution of the Yang–Mills equation, e.g. a weak plane wave or a Euclidean instanton. Backreaction enters through the currents in the field equations; the particle current is $eQ_{\mathrm{em}}\dot x^\nu\delta^3$ plus the colour current $g_sQ^a\dot x^\nu\delta^3$.</p>
+<p>The photon field is a Maxwell solution (e.g. $A_0=eQ_{\mathrm{tot}}/(4\pi r)$ for a static charge). The gluon field is a solution of the Yang–Mills equation, e.g. a weak plane wave or a Euclidean instanton. Backreaction enters through the currents in the field equations; the particle current is $eQ_{\mathrm{em}}\dot x_{\nu}\delta^3$ plus the colour current $g_sQ_{a}\dot x_{\nu}\delta^3$.</p>
 <h3 id="6-additional-review-points">6. Additional review points</h3>
 <ul>
 <li>A coloured charged particle obeys the Wong equation for colour precession and the Lorentz force for electric acceleration.</li>
-<li>The force couples $Q^a$ to the gluon field strength and $Q_{\mathrm{em}}$ to the photon field strength; there are no crossed couplings.</li>
-<li>The colour charge norm $Q^aQ^a$ is conserved by the colour-space rotation.</li>
+<li>The force couples $Q_{a}$ to the gluon field strength and $Q_{\mathrm{em}}$ to the photon field strength; there are no crossed couplings.</li>
+<li>The colour charge norm $Q_{a}Q_{a}$ is conserved by the colour-space rotation.</li>
 <li>A colour-singlet composite has zero total colour charge and feels no net colour force, but its total electric charge couples to the photon.</li>
 <li>The classical equations are the eikonal limit of the corresponding quantum scattering amplitudes.</li>
 </ul>
 <h3 id="why-this-article-is-longer-than-a-bare-definition">Why this article is longer than a bare definition</h3>
 <p>The full article writes the trajectory and colour-precession equations, distinguishes the two charges and curvatures, checks the conservation of the colour Casimir, and explains the colour-singlet limit.</p>
 <h3 id="7-key-checks-and-limits">7. Key checks and limits</h3>
-<p><strong>Derivation snapshot.</strong> The particle's trajectory $x^\mu(\tau)$ and colour charge $Q^a(\tau)$ are subject to $m\,d u^\mu/d\tau=g_sQ^aG^{a\mu\nu}u_\nu+eQ_{\mathrm{em}}F^{\mu\nu}u_\nu$ and $dQ^a/d\tau=-g_s f^{abc}Q^bG^{c\mu}u_\mu$ (with signs fixed by the convention). The colour charge precesses in the colour space under the gluon potential, while the electric charge is a scalar and does not precess.</p>
-<p><strong>Counting check.</strong> The force has a colour term $g_sQ^aG^{a\mu\nu}$ and an electric term $eQ_{\mathrm{em}}F^{\mu\nu}$. The colour charge precesses via the Wong equation; the electric charge is a scalar constant.</p>
-<p><strong>Limit check.</strong> For a colour singlet $Q^a=0$, only the Lorentz force remains. For a neutral particle $Q_{\mathrm{em}}=0$, only the colour force and precession remain.</p>
+<p><strong>Derivation snapshot.</strong> The particle's trajectory $x_{\mu}(\tau)$ and colour charge $Q_{a}(\tau)$ are subject to $m\,d u_{\mu}/d\tau=g_sQ_{a}G_{a,\mu\nu}u_\nu+eQ_{\mathrm{em}}F_{\mu\nu}u_\nu$ and $dQ_{a}/d\tau=-g_s f_{abc}Q_{b}G_{c,\mu}u_\mu$ (with signs fixed by the convention). The colour charge precesses in the colour space under the gluon potential, while the electric charge is a scalar and does not precess.</p>
+<p><strong>Counting check.</strong> The force has a colour term $g_sQ_{a}G_{a,\mu\nu}$ and an electric term $eQ_{\mathrm{em}}F_{\mu\nu}$. The colour charge precesses via the Wong equation; the electric charge is a scalar constant.</p>
+<p><strong>Limit check.</strong> For a colour singlet $Q_{a}=0$, only the Lorentz force remains. For a neutral particle $Q_{\mathrm{em}}=0$, only the colour force and precession remain.</p>
 <p><strong>Place in the category.</strong> The equations are the classical limit of The Field Equation and are applied to a quark in The Quark Trajectory and to composites in The Composite Corner. The parent limits are obtained by setting the other coupling to zero, and the boundary statements above identify which fields and parameters are deleted.</p>
 <h2 id="five-sentence-summary">Five-Sentence Summary</h2>
-<p>A trajectory in QCD+QED feels both the Lorentz force from its constant electric charge and the Wong force from its precessing colour charge. The combined equation is $\mathrm dp^\mu/\mathrm d\tau=eQ_{\mathrm{em}}F^{\mu\nu}\dot x_\nu+g_sQ^aG^{a\mu\nu}\dot x_\nu$. The colour charge evolves by adjoint parallel transport, $\mathrm dQ^a/\mathrm d\tau+g_sf^{abc}\dot x_\mu G^{b\mu}Q^c=0$, with conserved norm. In the abelian limit the colour charges freeze; for a colour singlet the colour force vanishes. No scalar, weak or mixed force appears.</p>
+<p>A trajectory in QCD+QED feels both the Lorentz force from its constant electric charge and the Wong force from its precessing colour charge. The combined equation is $\mathrm dp_{\mu}/\mathrm d\tau=eQ_{\mathrm{em}}F_{\mu\nu}\dot x_\nu+g_sQ_{a}G_{a,\mu\nu}\dot x_\nu$. The colour charge evolves by adjoint parallel transport, $\mathrm dQ_{a}/\mathrm d\tau+g_sf_{abc}\dot x_\mu G_{b,\mu}Q_{c}=0$, with conserved norm. In the abelian limit the colour charges freeze; for a colour singlet the colour force vanishes. No scalar, weak or mixed force appears.</p>
 <h2 id="the-one-sentence-version">The One-Sentence Version</h2>
 <p>The particle obeys a summed Lorentz and Wong force with a constant electric charge and an adjoint colour charge that is parallel-transported with conserved norm.</p>
 <h2 id="what-this-simplification-omits">What This Simplification Omits</h2>

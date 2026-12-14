@@ -79,7 +79,7 @@
 <h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
 <h3 id="1-the-commutator-is-the-whole-source">1. The commutator is the whole source</h3>
 <p>$$
-G^a_{\mu\nu}=\partial_\mu G^a_\nu-\partial_\nu G^a_\mu+g_s f^{abc}G^b_\mu G^c_\nu.
+G_{a,\mu\nu}=\partial_\mu G_{a,\nu}-\partial_\nu G_{a,\mu}+g_s f_{abc}G_{b,\mu} G_{c,\nu}.
 $$
 Split $G=G^{(1)}+G^{(2)}$ with $G^{(1)}$ the abelian curl and $G^{(2)}$ the commutator. Then
 $$
@@ -89,21 +89,21 @@ The three pieces are respectively the inverse gluon propagator, the three-gluon 
 <h3 id="2-the-three-gluon-vertex">2. The three-gluon vertex</h3>
 <p>With incoming momenta $p_1,p_2,p_3$ and legs $(a,\mu),(b,\nu),(c,\rho)$,
 $$
-g_s f^{abc}\Big[(p_1-p_2)_\rho\delta_{\mu\nu}+(p_2-p_3)_\mu\delta_{\nu\rho}+(p_3-p_1)_\nu\delta_{\rho\mu}\Big].
+g_s f_{abc}\Big[(p_1-p_2)_\rho\delta_{\mu\nu}+(p_2-p_3)_\mu\delta_{\nu\rho}+(p_3-p_1)_\nu\delta_{\rho\mu}\Big].
 $$
 It is linear in $g_s$, antisymmetric in colour and satisfies Bose symmetry. Flipping $g_s\to-g_s$ flips it.</p>
 <h3 id="3-the-four-gluon-vertex">3. The four-gluon vertex</h3>
 <p>It is proportional to $-ig_s^2$ times three $f f$ pairings contracted with products of Kronecker deltas. It is even in $g_s$ and carries no derivatives.</p>
 <h3 id="4-why-the-photon-has-no-self-coupling">4. Why the photon has no self-coupling</h3>
-<p>$F_{\mu\nu}=\partial_\mu A_\nu-\partial_\nu A_\mu$ is linear in $A$, so $F_{\mu\nu}F^{\mu\nu}$ is quadratic; there is no cubic or quartic photon term. A term $(A_\mu A^\mu)^2$ is not gauge invariant. There is no mixed $A\,G\,G$ term because the colour factor would need a singlet in the adjoint, and none exists.</p>
+<p>$F_{\mu\nu}=\partial_\mu A_\nu-\partial_\nu A_\mu$ is linear in $A$, so $F_{\mu\nu}F_{\mu\nu}$ is quadratic; there is no cubic or quartic photon term. A term $(A_\mu A_{\mu})^2$ is not gauge invariant. There is no mixed $A\,G\,G$ term because the colour factor would need a singlet in the adjoint, and none exists.</p>
 <h3 id="5-loop-induced-photon-interactions">5. Loop-induced photon interactions</h3>
 <p>The photon does self-interact through a charged-fermion loop: the Euler–Heisenberg effective Lagrangian contains terms quartic in $F$ with coefficient proportional to $(2\pi\alpha_u)^{2}/m^4$. This is a higher-dimension effective operator, not a missing dimension-four term.</p>
 <h3 id="6-gauge-invariance-and-the-coupling-ratio">6. Gauge invariance and the coupling ratio</h3>
-<p>None of the three pieces of the gluon curvature square is separately gauge invariant; only their sum is. The three coefficients stand in the fixed ratio $1:g_s:g_s^2$ for quadratic, cubic and quartic vertices, the operational meaning of one coupling per factor. The abelian limit $f^{abc}=0$ leaves only the quadratic Maxwell term. Colour factors are $C_A=3$, $C_F=\tfrac43$, $T_R=\tfrac12$.</p>
+<p>None of the three pieces of the gluon curvature square is separately gauge invariant; only their sum is. The three coefficients stand in the fixed ratio $1:g_s:g_s^2$ for quadratic, cubic and quartic vertices, the operational meaning of one coupling per factor. The abelian limit $f_{abc}=0$ leaves only the quadratic Maxwell term. Colour factors are $C_A=3$, $C_F=\tfrac43$, $T_R=\tfrac12$.</p>
 <h3 id="6-additional-review-points">6. Additional review points</h3>
 <ul>
 <li>Squaring the non-abelian curvature produces the three-gluon and four-gluon vertices.</li>
-<li>The triple-gluon vertex carries one power of $g_s$ and one structure constant $f^{abc}$; the quartic carries $g_s^2$.</li>
+<li>The triple-gluon vertex carries one power of $g_s$ and one structure constant $f_{abc}$; the quartic carries $g_s^2$.</li>
 <li>The photon curvature has no hidden $A^2$ term because the abelian structure constants vanish, so there are no photon self-vertices.</li>
 <li>No photon–gluon mixed self-vertex exists because the gauge group is a direct product with a colour-singlet photon.</li>
 <li>The theta term is a total derivative, so its contributions to local gauge amplitudes cancel perturbatively.</li>
@@ -111,12 +111,12 @@ It is linear in $g_s$, antisymmetric in colour and satisfies Bose symmetry. Flip
 <h3 id="why-this-article-is-longer-than-a-bare-definition">Why this article is longer than a bare definition</h3>
 <p>The full article expands both curvature squares term by term, gives the colour trace and Jacobi-identity origin of the coefficients, and explains why direct-product symmetry forbids mixed gauge self-couplings.</p>
 <h3 id="7-key-checks-and-limits">7. Key checks and limits</h3>
-<p><strong>Derivation snapshot.</strong> The non-abelian curvature $G^a_{\mu\nu}=\partial_\mu G^a_\nu-\partial_\nu G^a_\mu+g_s f^{abc}G^b_\mu G^c_\nu$ contains one term linear in the coupling. Squaring it produces $\partial G\,\partial G$ (the inverse propagator), a cross term $2\partial G\,g_s f G G$ with one derivative and one gluon self-vertex, and a term $g_s^2 f f G G G G$ giving the four-gluon vertex.</p>
-<p><strong>Counting check.</strong> The gauge self-interaction list is: gluon triple vertex $\sim g_s f^{abc}$, gluon quartic vertex $\sim g_s^2$, and no photon triple or quartic vertex.</p>
+<p><strong>Derivation snapshot.</strong> The non-abelian curvature $G_{a,\mu\nu}=\partial_\mu G_{a,\nu}-\partial_\nu G_{a,\mu}+g_s f_{abc}G_{b,\mu} G_{c,\nu}$ contains one term linear in the coupling. Squaring it produces $\partial G\,\partial G$ (the inverse propagator), a cross term $2\partial G\,g_s f G G$ with one derivative and one gluon self-vertex, and a term $g_s^2 f f G G G G$ giving the four-gluon vertex.</p>
+<p><strong>Counting check.</strong> The gauge self-interaction list is: gluon triple vertex $\sim g_s f_{abc}$, gluon quartic vertex $\sim g_s^2$, and no photon triple or quartic vertex.</p>
 <p><strong>Limit check.</strong> Set $g_s=0$: all gluon self-vertices disappear and the free gauge sector is nine massless vectors. Set $e=0$: the photon disappears but the gluon self-vertices remain.</p>
 <p><strong>Place in the category.</strong> The vertices are used in The Feynman Rules of QCD+QED and The Chain of QCD+QED. The pure colour comparison is in the QCD parent articles. The parent limits are obtained by setting the other coupling to zero, and the boundary statements above identify which fields and parameters are deleted.</p>
 <h2 id="five-sentence-summary">Five-Sentence Summary</h2>
-<p>The gauge self-interactions are obtained by expanding the square of the non-abelian colour curvature. That expansion produces an inverse propagator, a three-gluon vertex linear in $g_s$ with colour factor $f^{abc}$, and a four-gluon vertex quadratic in $g_s$. The photon curvature is abelian, so no three-photon, four-photon or mixed photon–gluon vertex exists at dimension four. Gauge invariance holds only for the sum of the three gluon pieces, with vertex coefficients fixed in the ratio $1:g_s:g_s^2$. Photon self-interactions appear only as loop-induced higher-dimension Euler–Heisenberg terms.</p>
+<p>The gauge self-interactions are obtained by expanding the square of the non-abelian colour curvature. That expansion produces an inverse propagator, a three-gluon vertex linear in $g_s$ with colour factor $f_{abc}$, and a four-gluon vertex quadratic in $g_s$. The photon curvature is abelian, so no three-photon, four-photon or mixed photon–gluon vertex exists at dimension four. Gauge invariance holds only for the sum of the three gluon pieces, with vertex coefficients fixed in the ratio $1:g_s:g_s^2$. Photon self-interactions appear only as loop-induced higher-dimension Euler–Heisenberg terms.</p>
 <h2 id="the-one-sentence-version">The One-Sentence Version</h2>
 <p>The gluon has cubic and quartic self-vertices fixed in the ratio $1:g_s:g_s^2$ by the non-abelian curvature square, while the photon has no self-coupling at dimension four.</p>
 <h2 id="what-this-simplification-omits">What This Simplification Omits</h2>

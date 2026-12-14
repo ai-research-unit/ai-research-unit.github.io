@@ -85,7 +85,7 @@
 k=\vec u_t-\vec u_r=-\nabla\beta .
 $$</p>
 <p>The ray is the negative gradient of a scalar. That single fact gives the twist, because a gradient is hypersurface-orthogonal: $\nabla_{[\imath}k_{\jmath]}=-\nabla_{[\imath}\nabla_{\jmath]}\beta=0$, the commutator of partial derivatives. So the twist vanishes identically, and it vanishes for a structural reason that is worth naming: the congruence is orthogonal to the family of spheres $\beta=\text{const}$, which are the contracting light cones of the advanced time.</p>
-<p><strong>The acceleration.</strong> $k^{\jmath}\nabla_{\jmath}k_{\imath}=k^{\jmath}\nabla_{\imath}k_{\jmath}=\tfrac12\nabla_{\imath}(k\cdot k)=0$, since $k$ is null everywhere. The ray is therefore geodesic, and affinely parametrised: the coefficient $\varepsilon$ of the null tetrad vanishes, and the integral curves are the radial null lines.</p>
+<p><strong>The acceleration.</strong> $k_{\jmath}\nabla_{\jmath}k_{\imath}=k_{\jmath}\nabla_{\imath}k_{\jmath}=\tfrac12\nabla_{\imath}(k\cdot k)=0$, since $k$ is null everywhere. The ray is therefore geodesic, and affinely parametrised: the coefficient $\varepsilon$ of the null tetrad vanishes, and the integral curves are the radial null lines.</p>
 <h2 id="the-expansion-and-the-shear">The Expansion and the Shear</h2>
 <p>The derivative of the ray separates into a trace and a trace-free part on the transverse plane. In the orthonormal frame the only non-vanishing components of $\nabla_{\imath}k_{\jmath}$ are spatial, and they are the Hessian of the radius,</p>
 <p>$$
@@ -93,7 +93,7 @@ $$</p>
 $$</p>
 <p>with $\hat r$ the radial unit three-vector. The right-hand side is exactly the transverse projector divided by $r$: it has trace $-2/r$ in the two transverse directions and no trace-free part. Hence</p>
 <p>$$
-\Theta=\nabla_{\imath}k^{\imath}=-\frac{2}{r},\qquad \sigma_{\imath\jmath}=0,
+\Theta=\nabla_{\imath}k_{\imath}=-\frac{2}{r},\qquad \sigma_{\imath\jmath}=0,
 $$</p>
 <p>where $\sigma_{\imath\jmath}$ is the shear, the trace-free symmetric part of the transverse derivative. The shear vanishes because the Hessian of the radius is pure trace on the transverse plane, which is the analytic statement of spherical symmetry: a sphere expanded about its centre is not distorted.</p>
 <p><strong>The three scalars, and the null-tetrad coefficient.</strong> In the null tetrad $(\vec l,\vec n,\vec m,\bar{\vec m})$ with $\vec l=k$, the expansion is $\Theta=-(\rho+\bar\rho)$ and the shear is $\sigma$, the spin coefficient of the null-field article. For a real ray $\rho=\bar\rho$, so</p>
@@ -101,7 +101,7 @@ $$</p>
 \rho=-\tfrac12\Theta=\frac{1}{r}.
 $$</p>
 <p>The sign is worth a sentence. The congruence is contracting, $\Theta&lt;0$, and the NP coefficient of a contracting real congruence is positive. A reader who takes $\rho$ to be the expansion will get the sign backwards; a reader who takes it to be $-\Theta/2$ will not. This article writes both, and the corpus's glyph rule keeps $\varrho$ for a scale, a different object.</p>
-<p><strong>What the expansion does to the field.</strong> The amplitude of the example is $\digamma_{\mathrm{mxw},2}=e^{i\theta_{\mathrm{azm}}}/(2r\cos^2(\theta/2))$, and its derivative along the ray is $\vec l^{\,\imath}\partial_{\imath}\digamma_{\mathrm{mxw},2}=\digamma_{\mathrm{mxw},2}/r$: the amplitude falls as $1/r$ precisely because the cross-section of the congruence grows as $r^2$. The parallel transport of a transverse vector and the decay of the amplitude are one statement, and the propagation equation of the spin-coefficient article is that statement written in coefficients.</p>
+<p><strong>What the expansion does to the field.</strong> The amplitude of the example is $\digamma_{\mathrm{mxw},2}=e^{i\theta_{\mathrm{azm}}}/(2r\cos^2(\theta/2))$, and its derivative along the ray is $\vec l_{\imath}\partial_{\imath}\digamma_{\mathrm{mxw},2}=\digamma_{\mathrm{mxw},2}/r$: the amplitude falls as $1/r$ precisely because the cross-section of the congruence grows as $r^2$. The parallel transport of a transverse vector and the decay of the amplitude are one statement, and the propagation equation of the spin-coefficient article is that statement written in coefficients.</p>
 <h2 id="the-flux-is-exactly-conserved">The Flux Is Exactly Conserved</h2>
 <p>The energy density and the Poynting vector of the example are</p>
 <p>$$
@@ -123,7 +123,7 @@ $$</p>
 <li><strong>The trace.</strong> With $\nabla_{\imath}k_{\jmath}=-(1/r)(\delta_{\imath\jmath}-\hat r_{\imath}\hat r_{\jmath})$ the trace over the three spatial directions is $-(1/r)(3-1)=-2/r$, and over the two transverse directions it is also $-2/r$ because $\hat r$ has no transverse component. Hence $\Theta=-2/r$.</li>
 <li><strong>The shear.</strong> The transverse part of $-(1/r)(\delta_{\imath\jmath}-\hat r_{\imath}\hat r_{\jmath})$ is proportional to the transverse projector, which is pure trace: the trace-free part vanishes, so $\sigma=0$.</li>
 <li><strong>The twist.</strong> $k=-\nabla\beta$ with $\beta=r'_t+r$, so $\nabla_{[\imath}k_{\jmath]}=0$ identically.</li>
-<li><strong>The geodesy.</strong> $k^{\jmath}\nabla_{\jmath}k_{\imath}=0$ because $k^2=0$ and $k$ is a gradient; equivalently $\varepsilon=0$ in the tetrad.</li>
+<li><strong>The geodesy.</strong> $k_{\jmath}\nabla_{\jmath}k_{\imath}=0$ because $k^2=0$ and $k$ is a gradient; equivalently $\varepsilon=0$ in the tetrad.</li>
 <li><strong>The divergence.</strong> $r^2W=1/(4\cos^4(\theta/2))$ is independent of $r$, so $\partial_r(r^2W)=0$ and $\nabla\cdot\vec S=0$.</li>
 <li><strong>The cutoff integral.</strong> $\int\sin\theta\cos^{-4}(\theta/2)\,d\theta=2\cos^{-2}(\theta/2)$ by differentiation, since $d/d\theta\,[2\cos^{-2}(\theta/2)]=\sin\theta\cos^{-4}(\theta/2)$; evaluated between $0$ and $\pi-\varepsilon$ it gives $2[\csc^2(\varepsilon/2)-1]$, and with the azimuthal factor $2\pi/4$ the result is $\pi[\csc^2(\varepsilon/2)-1]$.</li>
 <li><strong>The three cutoffs.</strong> $\varepsilon=0.1$: $1/\sin^2(0.05)-1=399.334$, times $\pi$ is $1254.54$. $\varepsilon=0.01$: $1/\sin^2(0.005)-1=39999.33$, times $\pi$ is $125661.6$. $\varepsilon=0.001$: $1/\sin^2(0.0005)-1=3999999.33$, times $\pi$ is $1.256637\times10^{7}$. The ratio of consecutive values is $10^{2}$ to three figures.</li>
@@ -145,7 +145,7 @@ $$</p>
 <td>The inward radial null ray, the congruence's tangent</td>
 </tr>
 <tr>
-<td>$\Theta=\nabla_{\imath}k^{\imath}$</td>
+<td>$\Theta=\nabla_{\imath}k_{\imath}$</td>
 <td>The expansion; $-2/r$ here</td>
 </tr>
 <tr>

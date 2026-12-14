@@ -82,7 +82,7 @@
 <h2 id="the-fermion-loop">The Fermion Loop</h2>
 <p><strong>The diagram.</strong> A fermion circling a loop with two external gauge legs. Its value is</p>
 <p>$$
-i\Pi^{\mu\nu}_{ab}(q)=-\int\frac{d^{d}k}{(2\pi)^{d}}\operatorname{tr}\left[(giL_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}t_{a})\frac{im-\sum_{\rho}k_{\rho}L_{e_{\rho}}R_{\vec e_{\mathrm{spt}(\rho)}}}{k^{2}-m^{2}}(giL_{e_{\nu}}R_{\vec e_{\mathrm{spt}(\nu)}}t_{b})\frac{im-\sum_{\rho}(k+q)_{\rho}L_{e_{\rho}}R_{\vec e_{\mathrm{spt}(\rho)}}}{(k+q)^{2}-m^{2}}\right],
+i\Pi_{\mu\nu,ab}(q)=-\int\frac{d^{d}k}{(2\pi)^{d}}\operatorname{tr}\left[(giL_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}t_{a})\frac{im-\sum_{\rho}k_{\rho}L_{e_{\rho}}R_{\vec e_{\mathrm{spt}(\rho)}}}{k^{2}-m^{2}}(giL_{e_{\nu}}R_{\vec e_{\mathrm{spt}(\nu)}}t_{b})\frac{im-\sum_{\rho}(k+q)_{\rho}L_{e_{\rho}}R_{\vec e_{\mathrm{spt}(\rho)}}}{(k+q)^{2}-m^{2}}\right],
 $$</p>
 <p>and the three factors in it are the whole computation:</p>
 <div class="table-scroll"><table>
@@ -116,10 +116,10 @@ $$</p>
 \pi_{\text{fermion}}=+\frac{4}{3}\,T_{R}N_{f},
 $$</p>
 <p>in the normalisation of <a href="the-vacuum-polarization-transversality-and-the-four-diagrams.html">the vacuum-polarization article</a>: $\pi$ is the coefficient of $1/\bar\epsilon$ in $Z_{3}=1-\pi a$, and a positive $\pi$ <em>screens</em>, because $b_{0}=2C_{A}-\pi$ subtracts it.</p>
-<p><strong>Where the numbers in $\frac43$ come from.</strong> Three ingredients, and no more. The numerator's Dirac trace produces $2k^{\mu}k^{\nu}-g^{\mu\nu}k^{2}$ times $4$. The $d$-dimensional tensor integral replaces $k^{\mu}k^{\nu}$ by $\frac{1}{d}g^{\mu\nu}k^{2}$, so the trace's $4$ meets the integral's $1/d=\frac14$ and the momentum dependence collapses onto $g^{\mu\nu}$:</p>
+<p><strong>Where the numbers in $\frac43$ come from.</strong> Three ingredients, and no more. The numerator's Dirac trace produces $2k_{\mu}k_{\nu}-(g^{-1})_{\mu\nu}k^{2}$ times $4$. The $d$-dimensional tensor integral replaces $k_{\mu}k_{\nu}$ by $\frac{1}{d}(g^{-1})_{\mu\nu}k^{2}$, so the trace's $4$ meets the integral's $1/d=\frac14$ and the momentum dependence collapses onto $(g^{-1})_{\mu\nu}$:</p>
 <p>$$
-\int\frac{d^{d}k}{(2\pi)^{d}}\frac{k^{\mu}k^{\nu}}{\left(k^{2}-\Delta\right)^{2}}
-=\frac{i}{(4\pi)^{2}}\frac{g^{\mu\nu}}{4}\left(\frac{2}{\bar\epsilon}+\ldots\right).
+\int\frac{d^{d}k}{(2\pi)^{d}}\frac{k_{\mu}k_{\nu}}{\left(k^{2}-\Delta\right)^{2}}
+=\frac{i}{(4\pi)^{2}}\frac{(g^{-1})_{\mu\nu}}{4}\left(\frac{2}{\bar\epsilon}+\ldots\right).
 $$</p>
 <p>The remaining dependence is on the Feynman parameter, through $\int_{0}^{1}dx\,x(1-x)=\frac16$, and the transverse projection supplies the last factor. The net is $\frac43$, and the reader who wants it term by term will find that every published derivation of QED's vacuum polarisation is this computation with $T_R=1$ and $C_A=0$.</p>
 <p><strong>The same number per Weyl field.</strong> A Dirac field is two Weyl fields, so</p>

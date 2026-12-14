@@ -81,13 +81,13 @@ version of this article</a></p>
 <p><strong>The question.</strong> What force does the case exert on a trajectory, and how does the trajectory's charge move?</p>
 <p><strong>The answer.</strong></p>
 <p>$$
-\boxed{\;\frac{\mathrm d p_{\imath}}{\mathrm d s}=g_{4}\sum_{a}Q_{a}(s)F_{a,\imath\jmath}\dot r^{\jmath},
+\boxed{\;\frac{\mathrm d p_{\imath}}{\mathrm d s}=g_{4}\sum_{a}Q_{a}(s)F_{a,\imath\jmath}\dot r_{\jmath},
 \qquad
-\frac{\mathrm d Q_{a}}{\mathrm d s}=-g_{4}\sum_{b,c}f_{abc}\dot r^{\jmath}A_{b,\jmath}Q_{c}.\;}
+\frac{\mathrm d Q_{a}}{\mathrm d s}=-g_{4}\sum_{b,c}f_{abc}\dot r_{\jmath}A_{b,\jmath}Q_{c}.\;}
 $$</p>
 <p>Two Wong terms: the Lorentz-like term that changes the momentum and the precession term that changes the charge.
 There is no third term, because there is no scalar force.</p>
-<p><strong>What a "force law" is here.</strong> A trajectory is a curve $r^{\jmath}(s)$ with a charge vector $Q_{a}(s)$ in the
+<p><strong>What a "force law" is here.</strong> A trajectory is a curve $r_{\jmath}(s)$ with a charge vector $Q_{a}(s)$ in the
 adjoint, and the two equations say how the pair evolves in a prescribed connection. The first is the
 generalisation of the Lorentz force to a non-Abelian charge; the second says that the charge is parallel-
 transported along the curve, so that a charge that starts colour-aligned does not stay aligned.</p>
@@ -102,7 +102,7 @@ to <em>The Fields and Admissible Terms</em> and the fluid reading to <em>From th
 <h2 id="the-first-term">The First Term</h2>
 <p><strong>The Lorentz term.</strong></p>
 <p>$$
-\frac{\mathrm d p_{\imath}}{\mathrm d s}=g_{4}\sum_{a}Q_{a}(s)F_{a,\imath\jmath}\dot r^{\jmath}.
+\frac{\mathrm d p_{\imath}}{\mathrm d s}=g_{4}\sum_{a}Q_{a}(s)F_{a,\imath\jmath}\dot r_{\jmath}.
 $$</p>
 <p>It has the same shape as the Abelian Lorentz force, with the charge promoted to a vector in the adjoint and the
 field strength promoted to a matrix in the adjoint. The contraction $\sum_{a}Q_{a}F_{a,\imath\jmath}$ is the
@@ -116,7 +116,7 @@ is no potential.</p>
 <h2 id="the-second-term">The Second Term</h2>
 <p><strong>The precession.</strong></p>
 <p>$$
-\frac{\mathrm d Q_{a}}{\mathrm d s}=-g_{4}\sum_{b,c}f_{abc}\dot r^{\jmath}A_{b,\jmath}Q_{c}.
+\frac{\mathrm d Q_{a}}{\mathrm d s}=-g_{4}\sum_{b,c}f_{abc}\dot r_{\jmath}A_{b,\jmath}Q_{c}.
 $$</p>
 <p>It is the parallel transport of the charge in the adjoint: $Q$ is a vector in the fifteen-dimensional space and
 the connection moves it, exactly as $D_{\imath}$ moves a matter field. The eighty nonzero brackets are the whole
@@ -152,7 +152,7 @@ of the spectrum. The spectrum's states are the plane waves of <em>The Solutions<
 the force law, and the two objects belong to different articles.</p>
 <h2 id="the-invariants-of-the-charge">The Invariants of the Charge</h2>
 <p><strong>The quadratic Casimir.</strong> $\sum_{a}Q_{a}Q_{a}$ is conserved: differentiating and using the precession gives
-$2g_{4}\sum_{a,b,c}f_{abc}Q_{a}Q_{c}\dot r^{\jmath}A_{b,\jmath}=0$, because $f_{abc}$ is antisymmetric while
+$2g_{4}\sum_{a,b,c}f_{abc}Q_{a}Q_{c}\dot r_{\jmath}A_{b,\jmath}=0$, because $f_{abc}$ is antisymmetric while
 $Q_{a}Q_{c}$ is symmetric.</p>
 <p><strong>The cubic invariant.</strong> For $\mathrm{SU}(4)$ the ring of invariant polynomials has a cubic generator,
 $d_{abc}Q_{a}Q_{b}Q_{c}$ with $d_{abc}=\operatorname{tr}(t_{a}\{t_{b},t_{c}\})$, and it too is conserved, for the
@@ -168,8 +168,8 @@ The precession's right-hand side is zero and $Q$ is constant; the trajectory is 
 charge vector. The case's non-abelian content is invisible in this background, which is why it is the wrong
 example for the precession and the right one for the Lorentz term.</p>
 <p><strong>A plane wave.</strong> Take $A_{a,\imath}=\varepsilon_{a,\imath}f(k\!\cdot\!r)$ with $k^{2}=0$ and $k\!\cdot\! \varepsilon_{a}=0$.
-The transport's generator is $\dot r^{\jmath}A_{b,\jmath}$, and on a null trajectory parallel
-to $k$ the contraction $k^{\jmath}A_{b,\jmath}$ vanishes in the light-cone gauge. The charge is then constant
+The transport's generator is $\dot r_{\jmath}A_{b,\jmath}$, and on a null trajectory parallel
+to $k$ the contraction $k_{\jmath}A_{b,\jmath}$ vanishes in the light-cone gauge. The charge is then constant
 along the curve, and the trajectory is the classical null geodesic of the wave. The example is the case's
 cleanest exact solution of the pair, and it is the one the eikonal approximation uses.</p>
 <p><strong>What the two backgrounds teach.</strong> The precession needs a field that varies along the curve and has a component
@@ -214,7 +214,7 @@ Diagram and the Cross Section</em>'s.</p>
 <li>The trajectory's current is covariantly conserved, and the Wong equations are its characteristics.</li>
 <li>A null probe stays null: the force does no work on it, because $\dot r^{2}=0$.</li>
 <li>$\sum Q_{a}Q_{a}$ and $d_{abc}Q_{a}Q_{b}Q_{c}$ are conserved; the components $Q_{a}$ are not.</li>
-<li>In light-cone gauge a plane wave transports no charge: $k^{\jmath}A_{b,\jmath}=0$.</li>
+<li>In light-cone gauge a plane wave transports no charge: $k_{\jmath}A_{b,\jmath}=0$.</li>
 <li>The force law and the field equation are two readings of one identity.</li>
 </ol>
 <h2 id="summary">Summary</h2>
@@ -237,7 +237,7 @@ parent's two scalar terms are absent and not zeroed, and the case's force is the
 <td>the trajectory's charge in the adjoint</td>
 </tr>
 <tr>
-<td>$F_{a,\imath\jmath}\dot r^{\jmath}$</td>
+<td>$F_{a,\imath\jmath}\dot r_{\jmath}$</td>
 <td>the colour field projected on the charge</td>
 </tr>
 <tr>

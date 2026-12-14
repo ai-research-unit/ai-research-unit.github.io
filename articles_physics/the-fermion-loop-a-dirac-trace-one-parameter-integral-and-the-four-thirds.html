@@ -80,33 +80,33 @@
 <p><strong>Why the article exists.</strong> <a href="the-fermion-and-scalar-loops-weyl-dirac-majorana-and-the-count-of-states.html">The fermion-and-scalar-loops article</a> states $+\frac43T_RN_f$ and then spends its length on the counting of states, which is where the factors of two go wrong. <a href="the-one-loop-coefficient-one-formula-four-inputs-and-the-groups-it-serves.html">The one-loop coefficient</a> lists $\frac43$ as one of three universal numbers. Neither integrates. Until this article, a reader who asked where $\frac43$ comes from was handed the literature's answer; here is the integral.</p>
 <p><strong>The standing.</strong> Standard quantum field theory, and the computation every textbook performs for QED. The corpus's contribution is to do it in its own normalisation and to separate the three things that can be checked — the trace, the parameter integral, the projection — so that the same three steps can be read again for the scalar (next article) and recognised in the gauge sector (two articles further on).</p>
 <h2 id="the-amplitude">The Amplitude</h2>
-<p><strong>The conventions, once.</strong> Propagator $i\,\bigl(i\sum_{\imath}k_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}\bigr)/k^{2}$ for a massless fermion; vertex $g\,L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}t^{a}$; a closed fermion loop carries $-1$; $\operatorname{tr}(t^{a}t^{b})=T_R\delta^{ab}$. The amplitude for the vacuum polarization with one Dirac field in the loop is</p>
+<p><strong>The conventions, once.</strong> Propagator $i\,\bigl(i\sum_{\imath}k_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}\bigr)/k^{2}$ for a massless fermion; vertex $g\,L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}t_{a}$; a closed fermion loop carries $-1$; $\operatorname{tr}(t_{a}t_{b})=T_R\delta_{ab}$. The amplitude for the vacuum polarization with one Dirac field in the loop is</p>
 <p>$$
-i\Pi^{\mu\nu}_{ab}(q)=(-1)\int\frac{d^{d}k}{(2\pi)^{d}}\operatorname{tr}\left[g\,L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}t^{a}\,\frac{i\bigl(\bigl(i\sum_{\imath}k_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}\bigr)+\bigl(i\sum_{\imath}q_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}\bigr)\bigr)}{(k+q)^{2}}\,g\,L_{e_{\nu}}R_{\vec e_{\mathrm{spt}(\nu)}}t^{b}\,\frac{i\,\bigl(i\sum_{\imath}k_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}\bigr)}{k^{2}}\right],
+i\Pi_{\mu\nu,ab}(q)=(-1)\int\frac{d^{d}k}{(2\pi)^{d}}\operatorname{tr}\left[g\,L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}t_{a}\,\frac{i\bigl(\bigl(i\sum_{\imath}k_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}\bigr)+\bigl(i\sum_{\imath}q_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}\bigr)\bigr)}{(k+q)^{2}}\,g\,L_{e_{\nu}}R_{\vec e_{\mathrm{spt}(\nu)}}t_{b}\,\frac{i\,\bigl(i\sum_{\imath}k_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}\bigr)}{k^{2}}\right],
 $$</p>
 <p>and the three signs multiply to one: $(-ig)^{2}=-g^{2}$ from the vertices, $(i)^{2}=-1$ from the two propagators, $-1$ from the closed loop, and $(-g^{2})(-1)(-1)=-g^{2}$. Hence</p>
 <p>$$
-i\Pi^{\mu\nu}_{ab}(q)=-g^{2}T_R\delta_{ab}\int\frac{d^{d}k}{(2\pi)^{d}}\frac{\operatorname{tr}\left[L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}\bigl(\bigl(i\sum_{\imath}k_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}\bigr)+\bigl(i\sum_{\imath}q_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}\bigr)\bigr)L_{e_{\nu}}R_{\vec e_{\mathrm{spt}(\nu)}}\bigl(i\sum_{\imath}k_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}\bigr)\right]}{k^{2}(k+q)^{2}} .
+i\Pi_{\mu\nu,ab}(q)=-g^{2}T_R\delta_{ab}\int\frac{d^{d}k}{(2\pi)^{d}}\frac{\operatorname{tr}\left[L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}\bigl(\bigl(i\sum_{\imath}k_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}\bigr)+\bigl(i\sum_{\imath}q_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}\bigr)\bigr)L_{e_{\nu}}R_{\vec e_{\mathrm{spt}(\nu)}}\bigl(i\sum_{\imath}k_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}\bigr)\right]}{k^{2}(k+q)^{2}} .
 $$</p>
-<p><strong>The trace.</strong> With $\operatorname{tr}[iL_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}\,iL_{e_{\alpha}}R_{\vec e_{\mathrm{spt}(\alpha)}}\,iL_{e_{\nu}}R_{\vec e_{\mathrm{spt}(\nu)}}\,iL_{e_{\beta}}R_{\vec e_{\mathrm{spt}(\beta)}}]=4(g^{\mu\alpha}g^{\nu\beta}-g^{\mu\nu}g^{\alpha\beta}+g^{\mu\beta}g^{\nu\alpha})$,</p>
+<p><strong>The trace.</strong> With $\operatorname{tr}[iL_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}\,iL_{e_{\alpha}}R_{\vec e_{\mathrm{spt}(\alpha)}}\,iL_{e_{\nu}}R_{\vec e_{\mathrm{spt}(\nu)}}\,iL_{e_{\beta}}R_{\vec e_{\mathrm{spt}(\beta)}}]=4((g^{-1})_{\mu\alpha}(g^{-1})_{\nu\beta}-(g^{-1})_{\mu\nu}(g^{-1})_{\alpha\beta}+(g^{-1})_{\mu\beta}(g^{-1})_{\nu\alpha})$,</p>
 <p>$$
 \operatorname{tr}\left[L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}\bigl(\bigl(i\sum_{\imath}k_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}\bigr)+\bigl(i\sum_{\imath}q_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}\bigr)\bigr)L_{e_{\nu}}R_{\vec e_{\mathrm{spt}(\nu)}}\bigl(i\sum_{\imath}k_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}\bigr)\right]
-=4\left[(k+q)^{\mu}k^{\nu}+(k+q)^{\nu}k^{\mu}-g^{\mu\nu}(k^{2}+k\cdot q)\right].
+=4\left[(k+q)_{\mu}k_{\nu}+(k+q)_{\nu}k_{\mu}-(g^{-1})_{\mu\nu}(k^{2}+k\cdot q)\right].
 $$</p>
-<p>The $4$ is the spinor dimension and it is the first of the three factors in $\frac43$; the bracket's last term, proportional to $g^{\mu\nu}$, is what distinguishes this loop from a scalar's, and it is why the two coefficients differ by a factor of four rather than by a factor of two.</p>
+<p>The $4$ is the spinor dimension and it is the first of the three factors in $\frac43$; the bracket's last term, proportional to $(g^{-1})_{\mu\nu}$, is what distinguishes this loop from a scalar's, and it is why the two coefficients differ by a factor of four rather than by a factor of two.</p>
 <h2 id="the-shift-the-projection-and-the-two-integrals">The Shift, the Projection, and the Two Integrals</h2>
 <p><strong>The shift.</strong> Combine the denominators with one Feynman parameter,
 $$
 \frac{1}{k^{2}(k+q)^{2}}=\int_{0}^{1}\frac{dx}{\left[\ell^{2}+\Delta\right]^{2}},\qquad \ell=k+xq,\qquad \Delta=x(1-x)q^{2},
 $$
-and use $\ell^{\mu}\ell^{\nu}\to\frac1d\ell^{2}g^{\mu\nu}$ under the symmetric integral. With $k=\ell-xq$ the bracket of the trace becomes</p>
+and use $\ell_{\mu}\ell_{\nu}\to\frac1d\ell^{2}(g^{-1})_{\mu\nu}$ under the symmetric integral. With $k=\ell-xq$ the bracket of the trace becomes</p>
 <p>$$
-\frac{1}{4}\operatorname{tr}\left[\dots\right]\;\longrightarrow\;\frac{2-d}{d}\,\ell^{2}g^{\mu\nu}-x(1-x)\left(2q^{\mu}q^{\nu}-q^{2}g^{\mu\nu}\right).
+\frac{1}{4}\operatorname{tr}\left[\dots\right]\;\longrightarrow\;\frac{2-d}{d}\,\ell^{2}(g^{-1})_{\mu\nu}-x(1-x)\left(2q_{\mu}q_{\nu}-q^{2}(g^{-1})_{\mu\nu}\right).
 $$</p>
-<p>Two lines of algebra produce it: $2k^{\mu}k^{\nu}\to2\left(\frac1d\ell^{2}g^{\mu\nu}+x^{2}q^{\mu}q^{\nu}\right)$, the cross terms give $-2xq^{\mu}q^{\nu}$, and the $g^{\mu\nu}$ piece gives $-\ell^{2}-(x^{2}-x)q^{2}$.</p>
+<p>Two lines of algebra produce it: $2k_{\mu}k_{\nu}\to2\left(\frac1d\ell^{2}(g^{-1})_{\mu\nu}+x^{2}q_{\mu}q_{\nu}\right)$, the cross terms give $-2xq_{\mu}q_{\nu}$, and the $(g^{-1})_{\mu\nu}$ piece gives $-\ell^{2}-(x^{2}-x)q^{2}$.</p>
 <p><strong>The projection.</strong> Contract with $P_{\mu\nu}=q^{2}g_{\mu\nu}-q_{\mu}q_{\nu}$, the transverse projector. Three contractions are needed and each is one line:
 $$
-P_{\mu\nu}q^{\mu}q^{\nu}=0,\qquad P_{\mu\nu}g^{\mu\nu}=q^{2}(d-1),\qquad P_{\mu\nu}\ell^{\mu}\ell^{\nu}=q^{2}\ell^{2}-(\ell\cdot q)^{2}\longrightarrow q^{2}\ell^{2}\frac{d-1}{d}.
+P_{\mu\nu}q_{\mu}q_{\nu}=0,\qquad P_{\mu\nu}(g^{-1})_{\mu\nu}=q^{2}(d-1),\qquad P_{\mu\nu}\ell_{\mu}\ell_{\nu}=q^{2}\ell^{2}-(\ell\cdot q)^{2}\longrightarrow q^{2}\ell^{2}\frac{d-1}{d}.
 $$
 So</p>
 <p>$$
@@ -124,7 +124,7 @@ $$</p>
 \ell^{2}\frac{2-d}{d}+x(1-x)q^{2}\;\longrightarrow\;x(1-x)q^{2}\left[-\frac{2(2-d)}{d}+1\right]=x(1-x)q^{2}\,\frac{3d-4}{d}.
 $$</p>
 <h2 id="the-result">The Result</h2>
-<p><strong>The two sides.</strong> On one side $P_{\mu\nu}i\Pi^{\mu\nu}=i\Pi\,P_{\mu\nu}P^{\mu\nu}=i\Pi\,(d-1)q^{4}$, because $P_{\mu\nu}P^{\mu\nu}=(d-1)q^{4}$. On the other, the three ingredients above. Dividing,</p>
+<p><strong>The two sides.</strong> On one side $P_{\mu\nu}i\Pi_{\mu\nu}=i\Pi\,P_{\mu\nu}P_{\mu\nu}=i\Pi\,(d-1)q^{4}$, because $P_{\mu\nu}P_{\mu\nu}=(d-1)q^{4}$. On the other, the three ingredients above. Dividing,</p>
 <p>$$
 \Pi(q^{2})\Big|_{\text{pole}}=-\frac{4T_R}{d-1}\cdot\frac{1}{6}\cdot\frac{3d-4}{d}\cdot\frac{g^{2}}{16\pi^{2}}\frac{1}{\bar\epsilon}
 =-\frac{2}{3}\,\frac{3d-4}{d}\,T_R\,\frac{g^{2}}{16\pi^{2}}\frac{1}{\bar\epsilon}.
@@ -138,8 +138,8 @@ $$</p>
 <h2 id="checks">Checks</h2>
 <ol>
 <li><strong>The parameter integral.</strong> $\int_0^1x(1-x)\,dx=\frac16$; two lines by parts, and the only transcendental-free integral in the computation.</li>
-<li><strong>The projector.</strong> $P_{\mu\nu}P^{\mu\nu}=(q^{2}g_{\mu\nu}-q_\mu q_\nu)(q^{2}g^{\mu\nu}-q^{\mu}q^{\nu})=q^{4}d-2q^{4}+q^{4}=(d-1)q^{4}$ ✓.</li>
-<li><strong>The cancellation.</strong> The projected numerator carries a $(d-1)$ from $P_{\mu\nu}P^{\mu\nu}$ and the same $(d-1)$ sits in the denominator; the quotient is $d$-independent in that factor. A computation that forgets to divide gives $4T_R$ at $d=4$ instead of $\frac43$ — a factor three too large, which names the error.</li>
+<li><strong>The projector.</strong> $P_{\mu\nu}P_{\mu\nu}=(q^{2}g_{\mu\nu}-q_\mu q_\nu)(q^{2}(g^{-1})_{\mu\nu}-q_{\mu}q_{\nu})=q^{4}d-2q^{4}+q^{4}=(d-1)q^{4}$ ✓.</li>
+<li><strong>The cancellation.</strong> The projected numerator carries a $(d-1)$ from $P_{\mu\nu}P_{\mu\nu}$ and the same $(d-1)$ sits in the denominator; the quotient is $d$-independent in that factor. A computation that forgets to divide gives $4T_R$ at $d=4$ instead of $\frac43$ — a factor three too large, which names the error.</li>
 <li><strong>The value.</strong> $\frac43=\frac{4\cdot2}{6}$ ✓, and $\frac{3d-4}{d}\big|_{d=4}=2$ ✓.</li>
 <li><strong>QED.</strong> $T_R=1$, $N_f=1$, one Dirac of unit charge: $b_0=-\frac43$, which is the measured running's slope in the form $\frac{1}{\alpha(\mu)}=\frac{1}{\alpha(\mu_0)}-\frac{2}{3\pi}\ln\frac{\mu}{\mu_0}$ ✓.</li>
 <li><strong>Per Weyl field.</strong> Half a Dirac: $\frac23$, which is the number <a href="the-fermion-and-scalar-loops-weyl-dirac-majorana-and-the-count-of-states.html">the matter article</a> uses to get $-\frac83$ from eight Weyl fields by the second route ✓.</li>
@@ -158,8 +158,8 @@ $$</p>
 </thead>
 <tbody>
 <tr>
-<td>$\Pi^{\mu\nu}_{ab}$</td>
-<td>the one-loop vacuum polarization, $i\delta_{ab}(q^{2}g^{\mu\nu}-q^{\mu}q^{\nu})\Pi$</td>
+<td>$\Pi_{\mu\nu,ab}$</td>
+<td>the one-loop vacuum polarization, $i\delta_{ab}(q^{2}(g^{-1})_{\mu\nu}-q_{\mu}q_{\nu})\Pi$</td>
 </tr>
 <tr>
 <td>$P_{\mu\nu}$</td>

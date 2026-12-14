@@ -82,10 +82,10 @@
 <p>$$
 \boxed{\;
 \mathcal L_{\mathrm{Proca}}
-=-\frac14F_{\mu\nu}F^{\mu\nu}
--\frac12W^+_{\mu\nu}W^{-\mu\nu}
-+M_W^2W^+_\mu W^{-\mu}
-+ieA_\mu\bigl(W^+_\nu W^{-\nu\mu}-W^-_\nu W^{+\nu\mu}\bigr)
+=-\frac14F_{\mu\nu}F_{\mu\nu}
+-\frac12W^+_{\mu\nu}W_{-,\mu\nu}
++M_W^2W^+_\mu W_{-,\mu}
++ieA_\mu\bigl(W^+_\nu W_{-,\nu\mu}-W^-_\nu W_{+,\nu\mu}\bigr)
 +\text{quartic}+\cdots
 \;}
 $$</p>
@@ -101,7 +101,7 @@ $$</p>
 <p>The electromagnetic interactions of the charged vectors follow from minimal coupling: the $W^\pm$ carry charge $\pm e$, so the photon couples to the charged-vector current with the $AWW$ vertex, and the $AAWW$ contact term is required by gauge invariance of the massless part.</p>
 <h2 id="the-proca-obstruction">The Proca Obstruction</h2>
 <p>A massive vector has three polarisations. The longitudinal polarisation has a propagator numerator $q_\mu q_\nu/M_W^2$ that grows with energy. In the bosonic electroweak model this growth is cancelled by the Goldstone/Higgs sector through the equivalence theorem; deleting the Higgs and the Goldstones removes the cancellation.</p>
-<p>In the charged Proca case the tree-level amplitude for longitudinal $W$ scattering grows as powers of $E/M_W$; the longitudinal mode behaves as a scalar with derivative coupling at energies above $M_W$, and unitarity is violated at a scale $\Lambda\lesssim M_W$. The Proca mass term also breaks the gauge invariance of the $AWW$ vertex, so the Ward identity $q^\mu\mathcal M_\mu=0$ fails for photon amplitudes; restoring it would require the gauge-fixing/Goldstone structure that the case deletes. The theory therefore needs a cutoff and an infinite tower of higher-dimensional counterterms; it is an effective theory, not a complete quantum field theory.</p>
+<p>In the charged Proca case the tree-level amplitude for longitudinal $W$ scattering grows as powers of $E/M_W$; the longitudinal mode behaves as a scalar with derivative coupling at energies above $M_W$, and unitarity is violated at a scale $\Lambda\lesssim M_W$. The Proca mass term also breaks the gauge invariance of the $AWW$ vertex, so the Ward identity $q_{\mu}\mathcal M_\mu=0$ fails for photon amplitudes; restoring it would require the gauge-fixing/Goldstone structure that the case deletes. The theory therefore needs a cutoff and an infinite tower of higher-dimensional counterterms; it is an effective theory, not a complete quantum field theory.</p>
 <p>The photon remains massless and the conserved electromagnetic current is the only exact gauge current. The charged vector current is conserved only in the massless limit; at $M_W\neq0$ its ordinary divergence vanishes but the longitudinal amplitude is not protected.</p>
 <h2 id="quantised-content-and-checks">Quantised Content and Checks</h2>
 <p>The physical states are the photon (two transverse polarisations) and $W^\pm$ (three polarisations each): $2+6=8$ states. There is no $Z$, no Higgs, no Goldstone, no spin-half state and no colour state.</p>
@@ -158,20 +158,20 @@ D_\mu W^\pm_\nu=\partial_\mu W^\pm_\nu\mp ieA_\mu W^\pm_\nu,
 $$</p>
 <p>and the kinetic term is</p>
 <p>$$
--\frac12(D_\mu W^+_\nu-D_\nu W^+_\mu)^\dagger(D^\mu W^{-\nu}-D^\nu W^{-\mu}).
+-\frac12(D_\mu W^+_\nu-D_\nu W^+_\mu)^\dagger(D_{\mu} W_{-,\nu}-D_{\nu} W_{-,\mu}).
 $$</p>
 <p>Expanding the covariant derivative gives the massless $W$ kinetic term, the $AWW$ triple vertex and the $AAWW$ quartic contact term. The mass term is</p>
 <p>$$
-M_W^2W^+_\mu W^{-\mu},
+M_W^2W^+_\mu W_{-,\mu},
 $$</p>
 <p>added by hand after the symmetry breaking that the case deletes. The full density is therefore</p>
 <p>$$
 \mathcal L_{\mathrm{Proca}}
-=-\frac14F_{\mu\nu}F^{\mu\nu}
--\frac12W^+_{\mu\nu}W^{-\mu\nu}
-+M_W^2W^+_\mu W^{-\mu}
-+ieA_\mu\left(W^+_\nu W^{-\nu\mu}-W^-_\nu W^{+\nu\mu}\right)
-+e^2\left(A_\mu A^\mu W^+_\nu W^{-\nu}-A_\mu A_\nu W^{+\mu}W^{-\nu}\right).
+=-\frac14F_{\mu\nu}F_{\mu\nu}
+-\frac12W^+_{\mu\nu}W_{-,\mu\nu}
++M_W^2W^+_\mu W_{-,\mu}
++ieA_\mu\left(W^+_\nu W_{-,\nu\mu}-W^-_\nu W_{+,\nu\mu}\right)
++e^2\left(A_\mu A_{\mu} W^+_\nu W_{-,\nu}-A_\mu A_\nu W_{+,\mu}W_{-,\nu}\right).
 $$</p>
 <p>The signs and charge conventions are chosen so that $W^+$ has charge $+e$ and $W^-$ has charge $-e$; the photon is neutral. The independent parameters are $e$ and $M_W$; the triple and quartic vertices are fixed by $e$ and the mass by $M_W$. There are no other couplings, no neutral $Z$, no scalar doublet, no Higgs, no Goldstones, no spin-half fields and no colour fields.</p>
 <h2 id="gauge-invariance-and-the-proca-obstruction">Gauge Invariance and the Proca Obstruction</h2>
@@ -180,10 +180,10 @@ $$</p>
 A_\mu\to A_\mu+\frac{1}{e}\partial_\mu\alpha,\qquad
 W^\pm_\mu\to e^{\pm i\alpha}W^\pm_\mu,
 $$</p>
-<p>but the mass term $M_W^2W^+_\mu W^{-\mu}$ is not invariant under this transformation: it transforms by a phase $e^{\pm2i\alpha}$ unless $\alpha$ is constant. The mass term therefore breaks the local gauge invariance explicitly to a global $\mathrm{U}(1)_{\mathrm{em}}$. The would-be Ward identity $q^\mu\mathcal M_\mu=0$ for the longitudinal part of the $AWW$ vertex is spoiled by the mass term; the longitudinal polarization vector of a massive vector behaves as $q^\mu/M_W$ at high energy, and without a Goldstone or Higgs partner the amplitude for longitudinal $W$ scattering grows as a power of $E/M_W$.</p>
+<p>but the mass term $M_W^2W^+_\mu W_{-,\mu}$ is not invariant under this transformation: it transforms by a phase $e^{\pm2i\alpha}$ unless $\alpha$ is constant. The mass term therefore breaks the local gauge invariance explicitly to a global $\mathrm{U}(1)_{\mathrm{em}}$. The would-be Ward identity $q_{\mu}\mathcal M_\mu=0$ for the longitudinal part of the $AWW$ vertex is spoiled by the mass term; the longitudinal polarization vector of a massive vector behaves as $q_{\mu}/M_W$ at high energy, and without a Goldstone or Higgs partner the amplitude for longitudinal $W$ scattering grows as a power of $E/M_W$.</p>
 <p>Concretely, the longitudinal polarization of a massive vector can be written</p>
 <p>$$
-\varepsilon_L^\mu(p)=\frac{p^\mu}{M_W}+\mathcal O\left(\frac{M_W}{E}\right),
+\varepsilon_{L,\mu}(p)=\frac{p_{\mu}}{M_W}+\mathcal O\left(\frac{M_W}{E}\right),
 $$</p>
 <p>so the contraction of a longitudinal polarization with a vertex grows with the energy. In a gauge theory with a Higgs mechanism, the Goldstone equivalence theorem reorganizes these growing terms into amplitudes with external Goldstones, and the Higgs exchange cancels the growth in $W^+W^-\to W^+W^-$. In the charged Proca case the Goldstone and Higgs are deleted, so the cancellation is absent. The tree-level amplitude for longitudinal $W^+W^-\to W^+W^-$ grows as $E^2/M_W^2$ and violates unitarity at a scale of order $M_W$. Restoring unitarity requires either the Higgs sector or a tower of higher-dimensional operators with a cutoff; the charged Proca case is therefore an effective theory valid only below a cutoff $\Lambda\lesssim M_W$ (up to order-one factors).</p>
 <p>The photon remains massless and its two transverse polarisations are the only exactly massless states. The global $\mathrm{U}(1)_{\mathrm{em}}$ charge is conserved; the charged vector current is conserved ordinarily because the mass term is quadratic in $W$ and commutes with the global phase, but the longitudinal amplitude is not protected.</p>
@@ -204,9 +204,9 @@ $$</p>
 D^{W}_{\mu\nu}(p)=\frac{-i}{p^2-M_W^2+i\varepsilon}
 \left(g_{\mu\nu}-\frac{p_\mu p_\nu}{M_W^2}\right),
 $$</p>
-<p>which propagates the three physical polarisations and has no ghost. The photon propagator in Feynman gauge is $D^{AA}_{\mu\nu}=-ig_{\mu\nu}/(p^2+i\varepsilon)$; in Landau gauge the numerator is transverse. The $AWW$ vertex is</p>
+<p>which propagates the three physical polarisations and has no ghost. The photon propagator in Feynman gauge is $D_{AA,\mu\nu}=-ig_{\mu\nu}/(p^2+i\varepsilon)$; in Landau gauge the numerator is transverse. The $AWW$ vertex is</p>
 <p>$$
-\Gamma^{\alpha\mu\nu}_{AWW}(k,p,q)=ie\left[(p-q)^\alpha g^{\mu\nu}+(q-k)^\mu g^{\nu\alpha}+(k-p)^\nu g^{\alpha\mu}\right],
+\Gamma_{\alpha\mu\nu,AWW}(k,p,q)=ie\left[(p-q)_{\alpha} (g^{-1})_{\mu\nu}+(q-k)_{\mu} (g^{-1})_{\nu\alpha}+(k-p)_{\nu} (g^{-1})_{\alpha\mu}\right],
 $$</p>
 <p>with all momenta incoming and $k+p+q=0$, and the $AAWW$ contact vertex follows from the minimal-coupling quartic term. These vertices are exactly those of the Yang–Mills kinetic term with the $Z$ and scalar deleted. The Ward identity that would relate the longitudinal part of these vertices to the Goldstone amplitude is broken by the mass term; the divergence of the $AWW$ vertex is not zero when contracted with a longitudinal polarization, and the missing Goldstone/Higgs exchange is precisely what would restore the identity. The tree-level longitudinal scattering amplitude therefore grows with energy and the theory is unitary only below the cutoff of order $M_W$, as stated. The physical spectrum contains the photon (two polarisations) and $W^\pm$ (three each), total eight states; no ghost, scalar or neutral massive vector is present.</p>
 <h2 id="standing">Standing</h2>

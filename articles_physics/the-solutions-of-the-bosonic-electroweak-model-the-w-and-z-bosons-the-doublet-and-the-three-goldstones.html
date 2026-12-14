@@ -89,7 +89,7 @@ $$</p>
 <p>The vacuum is</p>
 <p>$$
 H_0=\begin{pmatrix}0\\ v/\sqrt2\end{pmatrix},\qquad
-W^a_\mu=B_\mu=0,\qquad
+W_{a,\mu}=B_\mu=0,\qquad
 h=0 .
 $$</p>
 <p>It solves the scalar equation because $v^2=\mu^2/\lambda$, and it solves the gauge equations because the currents vanish and the curvatures vanish. Its energy density is $V_0=-\lambda v^4/4$ (or zero after the cosmological subtraction); its pressure is $p=-V_0$.</p>
@@ -114,7 +114,7 @@ $$</p>
 <tbody>
 <tr>
 <td>$A_\mu$</td>
-<td>$\partial_\mu F^{\mu\nu}=0$</td>
+<td>$\partial_\mu F_{\mu\nu}=0$</td>
 <td>$E=|\mathbf p|$</td>
 <td style="text-align: right;">$2$</td>
 </tr>
@@ -158,34 +158,34 @@ $$</p>
 <h2 id="no-generic-closed-form">No Generic Closed Form</h2>
 <p>The coupled Yang–Mills–Higgs equations with four connections and one doublet are not integrable in closed form. The known solutions above are either symmetric reductions (vacuum, homogeneous, plane waves), abelian limits (vortex) or static saddle points (sphaleron). No generic time-dependent non-abelian solution is claimed.</p>
 <h2 id="plane-waves-polarizations-and-the-free-spectrum">Plane Waves, Polarizations and the Free Spectrum</h2>
-<p>Linearising the broken-phase equations about the vacuum gives the free theory of the bosonic electroweak model. The photon satisfies $\partial_\mu F^{\mu\nu}=0$ and has two transverse polarisations with dispersion $E=|\mathbf p|$. The massive neutral vector satisfies</p>
+<p>Linearising the broken-phase equations about the vacuum gives the free theory of the bosonic electroweak model. The photon satisfies $\partial_\mu F_{\mu\nu}=0$ and has two transverse polarisations with dispersion $E=|\mathbf p|$. The massive neutral vector satisfies</p>
 <p>$$
-(\Box+M_Z^2)Z_\mu=0,\qquad \partial_\mu Z^\mu=0,
+(\Box+M_Z^2)Z_\mu=0,\qquad \partial_\mu Z_{\mu}=0,
 $$</p>
 <p>and has three polarisations with $E^2=\mathbf p^2+M_Z^2$. The charged vectors satisfy</p>
 <p>$$
-(\Box+M_W^2)W^\pm_\mu=0,\qquad \partial_\mu W^{\pm\mu}=0,
+(\Box+M_W^2)W^\pm_\mu=0,\qquad \partial_\mu W_{\pm,\mu}=0,
 $$</p>
 <p>each with three polarisations and the same dispersion with $M_W$. The Higgs satisfies $(\Box+m_h^2)h=0$ with one polarisation and $E^2=\mathbf p^2+m_h^2$. The total number of physical polarisations is $2+3+3+3+1=12$, matching the symmetric-phase count.</p>
-<p>For a massive vector of momentum $p^\mu=(E,\mathbf p)$ and mass $M$, the three polarisation vectors can be chosen as two transverse vectors perpendicular to $\mathbf p$ and one longitudinal vector</p>
+<p>For a massive vector of momentum $p_{\mu}=(E,\mathbf p)$ and mass $M$, the three polarisation vectors can be chosen as two transverse vectors perpendicular to $\mathbf p$ and one longitudinal vector</p>
 <p>$$
-\epsilon_L^\mu(p)=\frac{1}{M}\left(|\mathbf p|,\ E\,\hat{\mathbf p}\right),
+\epsilon_{L,\mu}(p)=\frac{1}{M}\left(|\mathbf p|,\ E\,\hat{\mathbf p}\right),
 \qquad
-p_\mu\epsilon_L^\mu=0,
+p_\mu\epsilon_{L,\mu}=0,
 \qquad
 \epsilon_L\cdot\epsilon_L=-1 .
 $$</p>
-<p>In the high-energy limit $E\gg M$, $\epsilon_L^\mu(p)\simeq p^\mu/M+O(M/E)$, so amplitudes with external longitudinal vectors grow with energy unless the Goldstone and Higgs exchanges cancel the growth. The Goldstone fields $\xi_\pm,\xi_0$ are the would-be Nambu–Goldstone modes; in a general $R_\xi$ gauge their propagators carry gauge-dependent masses $\xi M_W^2$ and $\xi M_Z^2$, and they are not physical asymptotic states. The equivalence theorem makes this explicit: the amplitude for longitudinal $W$'s equals the amplitude for the corresponding Goldstone fields up to corrections of order $M_W/E$.</p>
+<p>In the high-energy limit $E\gg M$, $\epsilon_{L,\mu}(p)\simeq p_{\mu}/M+O(M/E)$, so amplitudes with external longitudinal vectors grow with energy unless the Goldstone and Higgs exchanges cancel the growth. The Goldstone fields $\xi_\pm,\xi_0$ are the would-be Nambu–Goldstone modes; in a general $R_\xi$ gauge their propagators carry gauge-dependent masses $\xi M_W^2$ and $\xi M_Z^2$, and they are not physical asymptotic states. The equivalence theorem makes this explicit: the amplitude for longitudinal $W$'s equals the amplitude for the corresponding Goldstone fields up to corrections of order $M_W/E$.</p>
 <p>The free propagators in the broken basis are</p>
 <p>$$
-D^{AA}_{\mu\nu}(q)=\frac{-i}{q^2+i\varepsilon}\left(g_{\mu\nu}-\frac{q_\mu q_\nu}{q^2}\right),
+D_{AA,\mu\nu}(q)=\frac{-i}{q^2+i\varepsilon}\left(g_{\mu\nu}-\frac{q_\mu q_\nu}{q^2}\right),
 $$</p>
 <p>$$
 D^{ZZ}_{\mu\nu}(q)=\frac{-i}{q^2-M_Z^2+i\varepsilon}\left(g_{\mu\nu}-\frac{q_\mu q_\nu}{M_Z^2}\right),
 $$</p>
 <p>and similarly for $W^\pm$ with $M_W$; the Higgs propagator is $i/(q^2-m_h^2+i\varepsilon)$. These propagators show the Proca structure of the massive vectors and the Maxwell structure of the photon. The massless photon has a residual gauge redundancy $A_\mu\to A_\mu+\partial_\mu\chi$; for the free field no ghost is needed, but in the interacting theory the gauge-fixing and ghost terms are required.</p>
 <h2 id="the-vacuum-the-homogeneous-modulus-and-the-scalar-potential">The Vacuum, the Homogeneous Modulus and the Scalar Potential</h2>
-<p>The vacuum solution is constant: $W^a_\mu=B_\mu=0$, $A_\mu=Z_\mu=W^\pm_\mu=0$, $h=0$ and $H=(0,v/\sqrt2)^T$. It solves the scalar equation because $\mu^2=\lambda v^2$, and it solves the gauge equations because all curvatures and currents vanish. Its energy density is the constant $V_0=-\lambda v^4/4$; subtracting this cosmological term gives zero vacuum energy in flat space. The vacuum is not unique in field space: any gauge transformation of $H_0$ gives the same physical state, and the three Goldstone directions are gauge-equivalent to zero.</p>
+<p>The vacuum solution is constant: $W_{a,\mu}=B_\mu=0$, $A_\mu=Z_\mu=W^\pm_\mu=0$, $h=0$ and $H=(0,v/\sqrt2)^T$. It solves the scalar equation because $\mu^2=\lambda v^2$, and it solves the gauge equations because all curvatures and currents vanish. Its energy density is the constant $V_0=-\lambda v^4/4$; subtracting this cosmological term gives zero vacuum energy in flat space. The vacuum is not unique in field space: any gauge transformation of $H_0$ gives the same physical state, and the three Goldstone directions are gauge-equivalent to zero.</p>
 <p>For a spatially homogeneous real scalar $h(t)$ with vanishing vectors, the equation is</p>
 <p>$$
 \ddot h+m_h^2h+\frac{3m_h^2}{2v}h^2+\frac{m_h^2}{2v^2}h^3=0
