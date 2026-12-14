@@ -47,7 +47,7 @@ A charge loop of radius $1.93\times10^{-13}$ m is excluded by the bound $2.468\t
 
 ### 9. One empirical contact, and what it is worth
 
-One de Broglie period per lattice cell of $d=3.84$ Å gives $\nu_\Phi=d\,\nu_{m_e}^2=2.643\times10^{-21}$, that is $158.3$ electron masses or $80.9$ MeV/$c$; Gouanère's channeling experiment reports an $8\%$ dip at $81.1$ MeV/$c$. The difference is $0.28\%$ against a calibration uncertainty of $\pm0.3\%$: the experiment does not distinguish the prediction, and that is a fact about the experiment in both directions. The finer numbers — a $0.226$ MeV/$c$ shift and a $0.751$ MeV/$c$ width — come from a Mathieu reduction whose modulation depth is the channel radius, so they show the package is consistent rather than that three quantities were predicted. One experiment, one group, one axis; the decisive test is a second lattice spacing, where $d\,\nu_{m_e}^2$ moves the momentum and the de Broglie condition alone does not.
+One de Broglie period per lattice cell of $d=3.84$ Å gives $\nu_\Phi=d\,\nu_{m_e}^2=2.643\times10^{-21}$, that is $158.3$ electron masses or $2.6435\times10^{-21}$; Gouanère's channeling experiment reports an $8\%$ dip at $2.6501\times10^{-21}$. The difference is $0.28\%$ against a calibration uncertainty of $\pm0.3\%$: the experiment does not distinguish the prediction, and that is a fact about the experiment in both directions. The finer numbers — a $7.3849\times10^{-24}$ shift and a $2.454\times10^{-23}$ width — come from a Mathieu reduction whose modulation depth is the channel radius, so they show the package is consistent rather than that three quantities were predicted. One experiment, one group, one axis; the decisive test is a second lattice spacing, where $d\,\nu_{m_e}^2$ moves the momentum and the de Broglie condition alone does not.
 
 ## What the Article Does Not Claim
 
@@ -66,7 +66,7 @@ One de Broglie period per lattice cell of $d=3.84$ Å gives $\nu_\Phi=d\,\nu_{m_
 2. Its period average is the Dirac four-velocity, its orbital angular momentum is the spin $\hbar/2=1/(4\pi)$, and the projection of the clock's rotation on that spin is the rest energy, $S\cdot\Omega_\zeta=\nu_{m_e}$ — which is minimal coupling with the rotational momentum.
 3. One turn carries $h/2$ of action, the half-integer of the old quantum condition, and the wave function's phase advances half as fast as the frame turns — the same factor of two the corpus derives from the two branches, though a spinor would give it anyway.
 4. The averaged spin is spacelike and is the corpus's own spin element; the instantaneous one is null, and a null bivector has no real axial vector, so it cannot carry $-\vec\mu\cdot\vec B$ — the average is not a convenience but a necessity.
-5. The model's moment is half a Bohr magneton, $g=1$, which is exactly what the corpus's convective theorem requires of a charge loop, and $g=2$ would need the charge radius to be twice the angular-momentum radius; it is excluded as a literal charge distribution by the size bound, and its only empirical contact is the channeling resonance at $80.9$ MeV/$c$ against a measured $81.1$.
+5. The model's moment is half a Bohr magneton, $g=1$, which is exactly what the corpus's convective theorem requires of a charge loop, and $g=2$ would need the charge radius to be twice the angular-momentum radius; it is excluded as a literal charge distribution by the size bound, and its only empirical contact is the channeling resonance at $2.6435\times10^{-21}$ against a measured $2.6501\times10^{-21}$.
 
 ## One-Sentence Version
 

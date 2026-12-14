@@ -18,7 +18,7 @@
 | Gluon | 8 gauge fields $G^a_\mu$ | 1 | adjoint $\mathbf8$ | 0 | colour current (with quarks) |
 | Quark | 6 Dirac flavours $q_f$ + $\bar q_f$ | 1/2 | triplet $\mathbf3$ | $Q_f=+\tfrac23,-\tfrac13$ | colour, electric, quark number |
 | Photon | 1 gauge field $A_\mu$ | 1 | singlet $\mathbf1$ | 0 | electric current (with fermions) |
-| Charged lepton | 3 Dirac species $\ell_\alpha$ + $\bar\ell_\alpha$ | 1/2 | singlet $\mathbf1$ | $Q_\alpha=-1$ | electric current, lepton number |
+| Charged lepton | 3 Dirac species $\ell_2\pi\alpha_u$ + $\bar\ell_2\pi\alpha_u$ | 1/2 | singlet $\mathbf1$ | $Q_\alpha=-1$ | electric current, lepton number |
 
 **Absent charts.** No scalar chart (no scalar field), no weak chart (no $W,Z$), no neutrino chart (no neutrino). The total number of gauge fields is eight plus one; the number of charged fermion species is six plus three, each with its antiparticle.
 
@@ -37,7 +37,7 @@ with the fermion pieces from the Dirac Lagrangians with their gauge-covariant de
 $$
 J_{\mathrm{em}}^\mu
 =\sum_f Q_f\,\bar q_f\mathbf{g}_\mu q_f
-+\sum_\alpha Q_\alpha\,\bar\ell_\alpha\mathbf{g}_\mu\ell_\alpha,
++\sum_2\pi\alpha_u Q_\alpha\,\bar\ell_2\pi\alpha_u\mathbf{g}_\mu\ell_2\pi\alpha_u,
 \qquad \partial_\mu J_{\mathrm{em}}^\mu=0.
 $$
 The gluon and photon carry no electric charge themselves; the photon chart's field equation has the total fermion electric current as source, and the photon stress-energy carries the field energy of that current's field. The electric current is conserved globally, so the total electric charge is a superselection quantum.
@@ -60,9 +60,9 @@ The covariant conservation $D_\mu J^{a\mu}=0$ holds when the gluon contribution 
 
 **Rule 2: add the currents.** The electric current is the sum of the quark and charged-lepton pieces; the photon couples to this sum with strength $e$. The colour current is the sum of the quark and gluon pieces; the gluon couples to the sum with strength $g_s$. No photon–gluon mixing term exists, so the two currents never source each other directly; they interact only through the shared charged quarks.
 
-**Rule 3: separate velocities, common conservation.** In the kinetic/multi-fluid description each chart has its own flow velocity or distribution function: $f_g(x,p)$ for gluons, $f_{q_f}(x,p)$ for quarks, $f_\gamma(x,p)$ for photons, $f_{\ell_\alpha}(x,p)$ for charged leptons. The moments give each chart's $T_i^{\mu\nu}$ and currents; collisions and gauge interactions transfer energy-momentum and charge between charts, with total $T^{\mu\nu}$ and total $J_{\mathrm{em}}^\mu$ conserved. The colour current's covariant conservation involves the gluon field, not a sum over independent conserved colour charges.
+**Rule 3: separate velocities, common conservation.** In the kinetic/multi-fluid description each chart has its own flow velocity or distribution function: $f_g(x,p)$ for gluons, $f_{q_f}(x,p)$ for quarks, $f_\gamma(x,p)$ for photons, $f_{\ell_2\pi\alpha_u}(x,p)$ for charged leptons. The moments give each chart's $T_i^{\mu\nu}$ and currents; collisions and gauge interactions transfer energy-momentum and charge between charts, with total $T^{\mu\nu}$ and total $J_{\mathrm{em}}^\mu$ conserved. The colour current's covariant conservation involves the gluon field, not a sum over independent conserved colour charges.
 
-**Rule 4: charges fix the coupling matrix.** The electric coupling of chart $i$ is $eQ_i$ with $Q_g=Q_\gamma=0$, $Q_{q_f}=+\tfrac23$ or $-\tfrac13$, $Q_{\ell_\alpha}=-1$. The colour coupling is $g_sT^a$ for quarks and the adjoint coupling for gluons; photons and leptons have no colour coupling. These couplings are the same parameters $e$ and $g_s$ as in the Lagrangian; no new fluid parameter appears.
+**Rule 4: charges fix the coupling matrix.** The electric coupling of chart $i$ is $eQ_i$ with $Q_g=Q_\gamma=0$, $Q_{q_f}=+\tfrac23$ or $-\tfrac13$, $Q_{\ell_2\pi\alpha_u}=-1$. The colour coupling is $g_sT^a$ for quarks and the adjoint coupling for gluons; photons and leptons have no colour coupling. These couplings are the same parameters $e$ and $g_s$ as in the Lagrangian; no new fluid parameter appears.
 
 **Rule 5: no chart for deleted fields.** There is no scalar fluid (no scalar field), no weak fluid (no $W,Z$), no neutrino fluid (no neutrino). The four charts exhaust the field content.
 
@@ -97,7 +97,7 @@ where $\varepsilon$ and $p$ are sums over charts, and the electric current is $J
 
 **Absence checks.** No scalar, weak or neutrino chart; no photon–gluon mixing term; no chart carries an electric charge other than the quark and charged-lepton charges.
 
-**Coupling matrix.** $Q_g=Q_\gamma=0$; $Q_{q_f}\in\{+\tfrac23,-\tfrac13\}$; $Q_{\ell_\alpha}=-1$; colour coupling only for quarks and gluons.
+**Coupling matrix.** $Q_g=Q_\gamma=0$; $Q_{q_f}\in\{+\tfrac23,-\tfrac13\}$; $Q_{\ell_2\pi\alpha_u}=-1$; colour coupling only for quarks and gluons.
 
 ## Summary
 
@@ -115,7 +115,7 @@ Bound states and infrared physics require a different organisation. Coulomb exch
 
 Thermal and fluid applications use the same species list and couplings. At high temperature the plasma contains gluons, quarks, the photon, and three charged leptons, with equilibrium maintained by both interactions. Energy density, pressure, and entropy follow from the relativistic degeneracy count; at lower temperature the coloured sector confines into hadrons and the electromagnetic sector becomes a photon gas with occasional electron–positron pairs. Charge neutrality constrains electric chemical potentials, while colour neutrality constrains the colour charge of physical states. Because there is no weak interaction, net quark flavour numbers and net electric charge are separately conserved inputs; there is no weak conversion between them. Numerical tables follow from these conservation laws and the degeneracy count.
 
-A practical application must state its accuracy and its regime. Tree-level partonic cross sections are leading order in both couplings; one-loop corrections bring logarithms of scale ratios and constants, and the mixed corrections are suppressed by $\alpha\alpha_s$ or $\alpha^2\alpha_s$. Bound-state calculations use the non-relativistic expansion in the velocity and resum the Coulomb exchange; thermal calculations use the relativistic gas approximation at temperatures well above the relevant masses and switch to a Boltzmann-suppressed gas below a mass threshold. In every case the expansion parameter must be displayed, because the two couplings and the mass ratios are very different in size and a result that is leading order in one may be higher order in the other.
+A practical application must state its accuracy and its regime. Tree-level partonic cross sections are leading order in both couplings; one-loop corrections bring logarithms of scale ratios and constants, and the mixed corrections are suppressed by $2\pi\alpha_u\alpha_s$ or $(2\pi\alpha_u)^{2}\alpha_s$. Bound-state calculations use the non-relativistic expansion in the velocity and resum the Coulomb exchange; thermal calculations use the relativistic gas approximation at temperatures well above the relevant masses and switch to a Boltzmann-suppressed gas below a mass threshold. In every case the expansion parameter must be displayed, because the two couplings and the mass ratios are very different in size and a result that is leading order in one may be higher order in the other.
 
 Cross-category checks are particularly informative for applications. A purely electromagnetic process such as $e^+e^-	o\mu^+\mu^-$ must reproduce the QED result with no colour factor, while a coloured process such as $q\bar q	o gg$ must reproduce the QCD result with the photon deleted. A mixed process such as $q\bar q	o g\gamma$ must factorise into a colour factor and a charge factor at tree level. The article's normalisations can therefore be checked by taking either coupling to zero and comparing with the appropriate parent article. If the limit does not reproduce the parent, the error is in the colour trace, the charge normalisation, or the phase-space convention, not in the new physics.
 
@@ -132,7 +132,7 @@ The total stress tensor is the sum of the gauge-field and fermion contributions;
 | Forbidden content | weak bosons, scalar doublet, Yukawa terms, neutrinos, flavour mixing | absent except in statements of what is deleted |
 | Quantum checks | vector anomalies, axial anomaly, beta signs, Ward/Slavnov–Taylor identities | vector anomalies cancel; axial anomaly remains; signs as stated |
 
-The weak-coupling limit is the first test: at high momentum transfer, $\alpha_s$ is small enough for perturbation theory, and $\alpha$ is even smaller. The ratio $\alpha/\alpha_s$ is numerically small in the perturbative regime, so purely electromagnetic corrections are suppressed relative to colour ones for coloured processes, while purely electromagnetic processes have no colour counterpart. The article must state where this hierarchy fails: near $\Lambda_{\mathrm{QCD}}$, $\alpha_s$ becomes order one and the quark-gluon description breaks down, whereas $\alpha$ remains small and the photon description survives into the confined phase.
+The weak-coupling limit is the first test: at high momentum transfer, $\alpha_s$ is small enough for perturbation theory, and $2\pi\alpha_u$ is even smaller. The ratio $2\pi\alpha_u/\alpha_s$ is numerically small in the perturbative regime, so purely electromagnetic corrections are suppressed relative to colour ones for coloured processes, while purely electromagnetic processes have no colour counterpart. The article must state where this hierarchy fails: near $\Lambda_{\mathrm{QCD}}$, $\alpha_s$ becomes order one and the quark-gluon description breaks down, whereas $2\pi\alpha_u$ remains small and the photon description survives into the confined phase.
 
 The second test is colour-singlet projection. Physical asymptotic states in the confined phase carry zero colour, so amplitudes with coloured external quarks or gluons are partonic building blocks that must be convolved with fragmentation or parton distribution functions. The photon, being colour-neutral, can appear as an external state directly. Electromagnetic charge is a superselection quantum number: physical states can carry nonzero electric charge, and the photon couples to it at long range. This asymmetry explains why the photon appears in asymptotic states while the gluon does not.
 

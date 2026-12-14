@@ -15,17 +15,17 @@ article asks where the term sits, how large it is, and which error bar it sets.
 **The claim.** The proton radius is not a parameter of the fixed density: it is a hadronic length, fixed by the strong
 interaction, and the corner can only book it. Its contribution to the $1S$ level is $1.487\times10^{-37}$ and to the $2S$ level,
 which is the one the $2S$–$2P$ Lamb splitting samples, $1.892\times10^{-38}$ for $r_p=2.073\times10^{19}$; a $1$ per cent radius uncertainty
-is $3.784\times10^{-40}$ on the splitting; and in the $2S$–$2P$ difference the corner's own $(Z\alpha)^{2}$ bar cancels, so the
+is $3.784\times10^{-40}$ on the splitting; and in the $2S$–$2P$ difference the corner's own $(2\pi Z\alpha_u)^{2}$ bar cancels, so the
 radius becomes the limiting input at the precision frontier.
 
 **The answer.**
 
 $$
 \boxed{\;
-\Delta E_{\mathrm{fs}}(1S)=\frac{2}{3}(Z\alpha)^{4}m_e\Bigl(\frac{r_p}{\lambda_{m_e}/(2\pi)}\Bigr)^{2}
+\Delta E_{\mathrm{fs}}(1S)=\frac{2}{3}(2\pi Z\alpha_u)^{4}m_e\Bigl(\frac{r_p}{\lambda_{m_e}/(2\pi)}\Bigr)^{2}
 =1.487\times10^{-37},
 \qquad
-\Delta E_{\mathrm{fs}}(2S)=\frac{1}{12}(Z\alpha)^{4}m_e\Bigl(\frac{r_p}{\lambda_{m_e}/(2\pi)}\Bigr)^{2}
+\Delta E_{\mathrm{fs}}(2S)=\frac{1}{12}(2\pi Z\alpha_u)^{4}m_e\Bigl(\frac{r_p}{\lambda_{m_e}/(2\pi)}\Bigr)^{2}
 =1.892\times10^{-38},
 \qquad
 \delta r_p/r_p=1\%\Rightarrow\delta\Delta E_{\mathrm{fs}}(2S)=3.784\times10^{-40}
@@ -39,8 +39,8 @@ statement of what the radius costs the corner's precision, and why the cost is n
 **Standing.** The charge is $e$, the mass $m_e=1.670\times10^{-23}$, and the radius is $r_p=2.073\times10^{19}$. The relevant comparison
 length is one radian of the Compton wavelength, $\lambda_{m_e}/(2\pi)=9.533\times10^{21}$, so the ratio is
 $r_p/(\lambda_{m_e}/(2\pi))=2.18\times10^{-3}$ and its square is $4.73\times10^{-6}$. The fine-structure scale is
-$(Z\alpha)^{4}m_e=4.738\times10^{-32}$, and the Lamb splitting is $1.429\times10^{-34}$. The coefficient's $1/n^{3}$
-scaling is the density at the origin, $|\tilde{Ξ}_{nS}(0)|^{2}=(Z\alpha m_e)^{3}/(\pi n^{3})$: the $2S$ level sees one
+$(2\pi Z\alpha_u)^{4}m_e=4.738\times10^{-32}$, and the Lamb splitting is $1.429\times10^{-34}$. The coefficient's $1/n^{3}$
+scaling is the density at the origin, $|\tilde{Ξ}_{nS}(0)|^{2}=(2\pi Z\alpha_u m_e)^{3}/(\pi n^{3})$: the $2S$ level sees one
 eighth of the $1S$ shift.
 
 ## The Chain
@@ -56,7 +56,7 @@ charge distribution. At distances large compared with $r_p$ the difference is a 
 leading term is a delta-function correction at the origin proportional to $r_p^{2}$:
 
 $$
-V(\mathbf r)=-\frac{e^{2}}{4\pi r}-\frac{e^{2}r_p^{2}}{6}\delta^{3}(\mathbf r)+\cdots .
+V(\mathbf r)=-\frac{e^{2}}{r}-\frac{e^{2}r_p^{2}}{6}\delta^{3}(\mathbf r)+\cdots .
 $$
 
 **The level shift.** The delta function's expectation value is the square of the wavefunction at the origin, which is
@@ -65,8 +65,8 @@ and for the $2P$ level it is negligible because the $p$-wavefunction vanishes at
 therefore takes the $2S$ shift whole, $1.892\times10^{-38}$, and not the $1S$ value: the "$1.351\times10^{-37}$" often quoted for a finite-size
 term is the $1S$ number, and the splitting sees an eighth of it.
 
-**The scaling.** The wavefunction at the origin scales as $(Z\alpha m_e)^{3/2}$, so the shift scales as
-$Z^{4}\alpha^{4}m_e^{3}r_p^{2}$, which is $(Z\alpha)^{4}m_e(r_p/\lambda_{m_e}/(2\pi))^{2}$ up to the numerical
+**The scaling.** The wavefunction at the origin scales as $(2\pi Z\alpha_u m_e)^{3/2}$, so the shift scales as
+$Z^{4}(2\pi\alpha_u)^{4}m_e^{3}r_p^{2}$, which is $(2\pi Z\alpha_u)^{4}m_e(r_p/\lambda_{m_e}/(2\pi))^{2}$ up to the numerical
 factor. The radius enters squared, which is why a $1$ per cent radius uncertainty is a $2$ per cent shift
 uncertainty.
 
@@ -85,16 +85,16 @@ the cube of the bound-state mass, so it dominates the muonic shift and is a smal
 article does not adjudicate the disagreement; it records that both determinations are extractions of the same
 hadronic input through the same corner's bookkeeping.
 
-**The corner's part.** The corner supplies the $(Z\alpha)^{4}$ binding, the $(Z\alpha)^{5}\ln$ Lamb structure and the
+**The corner's part.** The corner supplies the $(2\pi Z\alpha_u)^{4}$ binding, the $(2\pi Z\alpha_u)^{5}\ln$ Lamb structure and the
 Darwin coefficient. It does not supply the radius, and the radius's uncertainty is not reduced by improving the
 corner's order.
 
-**The precision ceiling.** The corner's systematic bar on a level energy is $(Z\alpha)^{2}=5.3\times10^{-5}$ relative
+**The precision ceiling.** The corner's systematic bar on a level energy is $(2\pi Z\alpha_u)^{2}=5.3\times10^{-5}$ relative
 to the binding, which is $2.353\times10^{-32}$ $=2.297\times10^{-29}$. That number is five orders larger than the Lamb
-shift itself, and it is useless as an error bar here because the $(Z\alpha)^{2}$ and $(Z\alpha)^{4}$ terms cancel
+shift itself, and it is useless as an error bar here because the $(2\pi Z\alpha_u)^{2}$ and $(2\pi Z\alpha_u)^{4}$ terms cancel
 between the $2S$ and $2P$ levels: the Dirac equation makes them degenerate exactly. The surviving terms are the loop's
-$(Z\alpha)^{5}\ln$ and the finite-size $r_p^{2}$, and the radius's $3.784\times10^{-40}$ sits at that level. That is the precise
-sense in which the $(Z\alpha)^{2}$ bar is not the limiting error.
+$(2\pi Z\alpha_u)^{5}\ln$ and the finite-size $r_p^{2}$, and the radius's $3.784\times10^{-40}$ sits at that level. That is the precise
+sense in which the $(2\pi Z\alpha_u)^{2}$ bar is not the limiting error.
 
 ## The Regulator and the Subtraction
 
@@ -139,12 +139,12 @@ as the neighbouring object and not as a corner.
 ## The Solutions
 
 **The point-source solutions.** The Coulomb problem's solutions for a point nucleus are exact, and their $s$-states
-have a wavefunction at the origin that does not vanish: $|\tilde{Ξ}(0)|^{2}=(Z\alpha m_e)^{3}/\pi$. That value is what
+have a wavefunction at the origin that does not vanish: $|\tilde{Ξ}(0)|^{2}=(2\pi Z\alpha_u m_e)^{3}/\pi$. That value is what
 converts a short-range potential into a level shift, and it is the reason only $s$-states feel the proton's size at
 leading order.
 
 **The extended-source correction.** The nucleus's charge distribution modifies the potential inside a radius
-$r_p=2.073\times10^{19}$, and the modification's effect on a solution is a perturbation of order $(Z\alpha m_e r_p)^{2}$ times the
+$r_p=2.073\times10^{19}$, and the modification's effect on a solution is a perturbation of order $(2\pi Z\alpha_u m_e r_p)^{2}$ times the
 $s$-state's binding. The correction is a solution of the same equation with a different source, and the difference is
 what the measurement extracts.
 
@@ -159,7 +159,7 @@ source is not, and the gap between them is the length the article is about.
 ## The Diagram and the Cross Section
 
 **The diagrams the corner has.** One-photon exchange, iterated to all orders by the bound-state equation. That is the
-Coulomb ladder, and it produces the binding, the fine structure and the $(Z\alpha)^{2}$ corrections.
+Coulomb ladder, and it produces the binding, the fine structure and the $(2\pi Z\alpha_u)^{2}$ corrections.
 
 **The diagram the size sits in.** Two-photon exchange with the proton's electromagnetic form factor at each vertex.
 The form factor's slope at zero momentum is the radius squared over six, so the diagram carries the size as a
@@ -180,7 +180,7 @@ the potential's deviation is the charge distribution's second moment. The measur
 squared's square root, and the convention for extracting it — the slope of the form factor at zero momentum divided by
 six — is part of the number's meaning.
 
-**The corner's ceiling, as a fraction.** The $(Z\alpha)^{2}$ truncation is $5.3\times10^{-5}$ of the binding, and
+**The corner's ceiling, as a fraction.** The $(2\pi Z\alpha_u)^{2}$ truncation is $5.3\times10^{-5}$ of the binding, and
 $5.3\times10^{-5}\times4.444\times10^{-28}=2.353\times10^{-32}$ $=2.297\times10^{-35}$. Any target whose precision is finer than
 that requires terms the corner does not have, and the proton radius's extraction sits at that boundary.
 
@@ -192,7 +192,7 @@ first part and not the second, and the separation is the article's subject.
 inside the proton's charge distribution a fraction $r_p/a_0^{\mu}=3.3$ of the time against $1.6\times10^{-5}$ for the
 electron. The cube of that ratio is the enhancement the muonic measurement enjoys.
 
-**The corner's honest statement.** The corner's level energies are exact to $(Z\alpha)^{2}$ and its finite-size term
+**The corner's honest statement.** The corner's level energies are exact to $(2\pi Z\alpha_u)^{2}$ and its finite-size term
 is exact to the same order, so the radius's extraction is limited by the truncation and not by the size's treatment.
 The limitation is $5.3\times10^{-5}$ of the binding and it is the article's ceiling.
 
@@ -202,15 +202,15 @@ The limitation is $5.3\times10^{-5}$ of the binding and it is the article's ceil
 2. The comparison length. $\lambda_{m_e}/(2\pi)=9.533\times10^{21}$.
 3. The ratio. $r_p/(\lambda_{m_e}/(2\pi))=2.18\times10^{-3}$.
 4. The squared ratio. $4.73\times10^{-6}$.
-5. The finite-size shift. $\frac{2}{3}(Z\alpha)^{4}m_e\times4.73\times10^{-6}=1.487\times10^{-37}$ for $1S$; one eighth of that, $1.892\times10^{-38}$, for $2S$.
+5. The finite-size shift. $\frac{2}{3}(2\pi Z\alpha_u)^{4}m_e\times4.73\times10^{-6}=1.487\times10^{-37}$ for $1S$; one eighth of that, $1.892\times10^{-38}$, for $2S$.
 6. The fraction of the Lamb splitting. $1.892\times10^{-38}/1.429\times10^{-34}=0.013$ per cent.
 7. The radius's $1$ per cent. $3.784\times10^{-40}$ on the $2S$–$2P$ difference, $2.973\times10^{-39}$ on $1S$.
 8. The potential's correction. $-\frac{e^{2}r_p^{2}}{6}\delta^{3}(\mathbf r)$.
 9. The $s$-state selectivity. $\tilde{Ξ}(0)\neq0$; the $p$-states see nothing at leading order.
-10. The scaling. $Z^{4}\alpha^{4}m_e^{3}r_p^{2}$, i.e. $(r_p m_ec)^{2}$ times the fine-structure scale.
-11. The corner's bar. $(Z\alpha)^{2}=5.3\times10^{-5}$ of the binding, i.e. $2.297\times10^{-29}$.
-12. The cancellation. Dirac degeneracy removes the $(Z\alpha)^{2}$ and $(Z\alpha)^{4}$ terms from the difference.
-13. The surviving terms. $(Z\alpha)^{5}\ln$ and $r_p^{2}$, at the same level.
+10. The scaling. $Z^{4}(2\pi\alpha_u)^{4}m_e^{3}r_p^{2}$, i.e. $(r_p m_ec)^{2}$ times the fine-structure scale.
+11. The corner's bar. $(2\pi Z\alpha_u)^{2}=5.3\times10^{-5}$ of the binding, i.e. $2.297\times10^{-29}$.
+12. The cancellation. Dirac degeneracy removes the $(2\pi Z\alpha_u)^{2}$ and $(2\pi Z\alpha_u)^{4}$ terms from the difference.
+13. The surviving terms. $(2\pi Z\alpha_u)^{5}\ln$ and $r_p^{2}$, at the same level.
 14. The moment. $r_p^{2}=-6\,\mathrm dF/\mathrm dq^{2}$ at $q^{2}=0$.
 15. The input's status. Not in the density, not a counterterm, not scheme-dependent.
 
@@ -219,7 +219,7 @@ The limitation is $5.3\times10^{-5}$ of the binding and it is the article's ceil
 The proton radius is a length the corner cannot supply. It enters the $s$-levels through a delta-function
 correction proportional to $r_p^{2}$, contributes $1.892\times10^{-38}$ to the $2S$ level that the Lamb splitting samples and
 $1.487\times10^{-37}$ to $1S$, and its $1$ per cent uncertainty is $3.784\times10^{-40}$ on the splitting. The corner's own
-$(Z\alpha)^{2}$ bar cancels in the $2S$–$2P$ difference, so the radius becomes the limiting input at the precision
+$(2\pi Z\alpha_u)^{2}$ bar cancels in the $2S$–$2P$ difference, so the radius becomes the limiting input at the precision
 frontier.
 
 | quantity | value |
@@ -230,7 +230,7 @@ frontier.
 | finite-size shift, $2S$ | $1.892\times10^{-38}$ |
 | $1$ per cent of the $2S$ value | $3.784\times10^{-40}$ |
 | fraction of the Lamb splitting | $0.013$ per cent |
-| corner's $(Z\alpha)^{2}$ bar | $2.297\times10^{-29}$, cancelled |
+| corner's $(2\pi Z\alpha_u)^{2}$ bar | $2.297\times10^{-29}$, cancelled |
 
 The article's structural statement is that the corner's chain has a slot for a length and the slot is filled from
 outside; its quantitative statement is that the slot's uncertainty is the limiting one at the frontier.
@@ -244,7 +244,7 @@ outside; its quantitative statement is that the slot's uncertainty is the limiti
 | $\Delta E_{\mathrm{fs}}(nS)$ | the finite-size shift, one $n^{-3}$ of the $1S$ value |
 | $\lambda_{m_e}/(2\pi)$ | $9.533\times10^{21}$ |
 | $\delta^{3}(\mathbf r)$ | the delta function at the origin |
-| $(Z\alpha)^{4}m_e$ | $4.738\times10^{-32}$, the fine-structure scale |
+| $(2\pi Z\alpha_u)^{4}m_e$ | $4.738\times10^{-32}$, the fine-structure scale |
 
 ## Further Reading
 

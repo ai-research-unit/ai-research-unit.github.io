@@ -44,7 +44,7 @@ The self-energy corrections are $\delta m^2_{\mathbf{15}}=O(1/N)$ and $\delta m^
 ### 3. The fermions at order $1/N$
 
 $$
-\Sigma(p)\ \propto\ y^2\int\frac{d^4k}{(2\pi)^4}\,\frac{\mathbb{M}(\bar\Xi)}{(k^2-m^2)\bigl((p-k)^2-m^2\bigr)}=0\qquad\text{because }\mathbb{M}(0)=0,
+\Sigma(p)\ \propto\ y^2\intd^4k\,\frac{\mathbb{M}(\bar\Xi)}{(k^2-m^2)\bigl((p-k)^2-m^2\bigr)}=0\qquad\text{because }\mathbb{M}(0)=0,
 $$
 
 with $\Sigma$ the self-energy and $\mathbb{M}$ the mass matrix, which is linear in $\bar\Xi$: every diagram that would generate a fermion mass carries $\bar\Xi$ as a factor, and at the symmetric saddle the factor is zero. The mean field's "no gap" and the fermion's "no mass" are one fact: the object that would supply both is $\langle\Xi\rangle$, and the parity keeps it at zero.

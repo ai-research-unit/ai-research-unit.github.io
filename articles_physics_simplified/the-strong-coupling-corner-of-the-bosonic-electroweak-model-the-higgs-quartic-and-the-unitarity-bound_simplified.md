@@ -3,7 +3,7 @@
 ----> <a href="../articles_physics/the-strong-coupling-corner-of-the-bosonic-electroweak-model-the-higgs-quartic-and-the-unitarity-bound.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** In the strong-coupling corner the Higgs quartic is large; partial-wave unitarity of $hh\to hh$ (and Goldstone/longitudinal-vector scattering) requires $\lambda\lesssim8\pi/3$, equivalently $m_h\lesssim\sqrt{16\pi/3}\,v\approx4.1v\approx1$ TeV, with no spin-half or colour channel.
+**Claim.** In the strong-coupling corner the Higgs quartic is large; partial-wave unitarity of $hh\to hh$ (and Goldstone/longitudinal-vector scattering) requires $\lambda\lesssim8\pi/3$, equivalently $m_h\lesssim\sqrt{16\pi/3}\,v\approx4.1v\approx3.2676\times10^{-17}$, with no spin-half or colour channel.
 
 ## The Load-Bearing Ideas
 
@@ -17,7 +17,7 @@
 
 The precise $\lambda$ bound depends on the partial-wave convention ($4\pi/3$ to $8\pi/3$); the standard $O(4)$ result is $\lambda\lesssim8\pi/3$, $m_h\lesssim4.1v$.
 
-In the strong-coupling corner the Higgs quartic $\lambda$ is large, and the high-energy $hh\to hh$ contact amplitude $\mathcal M\simeq-6\lambda$ gives a $J=0$ partial wave $a_0\simeq-6\lambda/(16\pi)$; requiring $|a_0|\le\frac12$ yields the bound $\lambda\lesssim8\pi/3$. With $m_h^2=2\lambda v^2$ this is $m_h^2\lesssim\frac{16\pi}{3}v^2$, or $m_h\lesssim\sqrt{16\pi/3}\,v\approx4.1v\approx1$ TeV. Equivalently, longitudinal $W$ and Goldstone amplitudes grow as $E^2/v^2$ and are unitarised by Higgs exchange below the bound, through the equivalence theorem $\mathcal M(W_L)=\mathcal M(\pi)+O(M_W/E)$. Above the bound the scalar sector becomes strongly coupled at energies of order $m_h$, the tree-level expansion fails, and the positive $24\lambda^2$ term in $16\pi^2\beta_\lambda=24\lambda^2-(9g^2+3g_{\mathrm Y}^2)\lambda+\frac38[2g^4+(g^2+g_{\mathrm Y}^2)^2]$ drives a Landau pole at a scale not far above $m_h$. There is no top-Yukawa term to soften the growth and no spin-half or colour channel to alter the bound or add inelasticity; the only scalar channels are the one Higgs and three Goldstones, with the gauge sector contributing transverse modes governed by $g$.
+In the strong-coupling corner the Higgs quartic $\lambda$ is large, and the high-energy $hh\to hh$ contact amplitude $\mathcal M\simeq-6\lambda$ gives a $J=0$ partial wave $a_0\simeq-6\lambda/(16\pi)$; requiring $|a_0|\le\frac12$ yields the bound $\lambda\lesssim8\pi/3$. With $m_h^2=2\lambda v^2$ this is $m_h^2\lesssim\frac{16\pi}{3}v^2$, or $m_h\lesssim\sqrt{16\pi/3}\,v\approx4.1v\approx3.2676\times10^{-17}$. Equivalently, longitudinal $W$ and Goldstone amplitudes grow as $E^2/v^2$ and are unitarised by Higgs exchange below the bound, through the equivalence theorem $\mathcal M(W_L)=\mathcal M(\pi)+O(M_W/E)$. Above the bound the scalar sector becomes strongly coupled at energies of order $m_h$, the tree-level expansion fails, and the positive $24\lambda^2$ term in $16\pi^2\beta_\lambda=24\lambda^2-(9g^2+3g_{\mathrm Y}^2)\lambda+\frac38[2g^4+(g^2+g_{\mathrm Y}^2)^2]$ drives a Landau pole at a scale not far above $m_h$. There is no top-Yukawa term to soften the growth and no spin-half or colour channel to alter the bound or add inelasticity; the only scalar channels are the one Higgs and three Goldstones, with the gauge sector contributing transverse modes governed by $g$.
 
 ## Five-Sentence Summary
 

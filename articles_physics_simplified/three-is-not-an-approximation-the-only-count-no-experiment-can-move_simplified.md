@@ -44,11 +44,11 @@ corpus's corner is the first: $\lambda=g_s^{2}N$ fixed, $N\to\infty$ .
 ### 4. Thirty-three per cent
 
 The ladder is steep: $1/N_c$ is $8.9$ times $\alpha_s/\pi$, $574$ times $\Lambda_3/v$ and $6.3\times10^{3}$
-times $(Z\alpha)^{2}$ .
+times $(2\pi Z\alpha_u)^{2}$ .
 | corner | parameter | value | movable? |
 |---|---|---|---|
-| loop | $\alpha/\pi$ | $2.3\times10^{-3}$ | yes |
-| non-relativistic | $(Z\alpha)^{2}$ | $5.3\times10^{-5}$ | yes |
+| loop | $2\alpha_u$ | $2.3\times10^{-3}$ | yes |
+| non-relativistic | $(2\pi Z\alpha_u)^{2}$ | $5.3\times10^{-5}$ | yes |
 | short-wavelength | $\Lambda_3/v$ | $5.8\times10^{-4}$ | yes |
 | large-$N$ | $1/N_c$ | $0.333$ | no |
 

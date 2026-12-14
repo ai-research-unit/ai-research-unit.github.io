@@ -31,7 +31,7 @@ It is proportional to $-ig_s^2$ times three $f f$ pairings contracted with produ
 $F_{\mu\nu}=\partial_\mu A_\nu-\partial_\nu A_\mu$ is linear in $A$, so $F_{\mu\nu}F^{\mu\nu}$ is quadratic; there is no cubic or quartic photon term. A term $(A_\mu A^\mu)^2$ is not gauge invariant. There is no mixed $A\,G\,G$ term because the colour factor would need a singlet in the adjoint, and none exists.
 
 ### 5. Loop-induced photon interactions
-The photon does self-interact through a charged-fermion loop: the Euler–Heisenberg effective Lagrangian contains terms quartic in $F$ with coefficient proportional to $\alpha^2/m^4$. This is a higher-dimension effective operator, not a missing dimension-four term.
+The photon does self-interact through a charged-fermion loop: the Euler–Heisenberg effective Lagrangian contains terms quartic in $F$ with coefficient proportional to $(2\pi\alpha_u)^{2}/m^4$. This is a higher-dimension effective operator, not a missing dimension-four term.
 
 ### 6. Gauge invariance and the coupling ratio
 None of the three pieces of the gluon curvature square is separately gauge invariant; only their sum is. The three coefficients stand in the fixed ratio $1:g_s:g_s^2$ for quadratic, cubic and quartic vertices, the operational meaning of one coupling per factor. The abelian limit $f^{abc}=0$ leaves only the quadratic Maxwell term. Colour factors are $C_A=3$, $C_F=\tfrac43$, $T_R=\tfrac12$.

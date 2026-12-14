@@ -130,7 +130,7 @@ The Non-Relativistic Corner of the Electroweak Model: Thomas Precession and the 
 The parent Standard Model Lagrangian remains intact. This category deletes the gluon fields, the QCD vertex and the $\theta_{\mathrm{QCD}}$ term only, and it never introduces them as terms of the Electroweak Model. Colour persists as the factor three in quark sums and as the anomaly-cancellation multiplicity.
 
 ## Further Reading
-- [The Classical Limit of the Electroweak Model: $\alpha/\pi$ and the Width It Deletes](the-classical-limit-of-the-electroweak-model-alpha-pi-and-the-width-it-deletes.html) — the previous article in this category.
+- [The Classical Limit of the Electroweak Model: $2\alpha_u$ and the Width It Deletes](the-classical-limit-of-the-electroweak-model-alpha-pi-and-the-width-it-deletes.html) — the previous article in this category.
 - [the-complete-lagrangian-density-of-the-standard-model](the-complete-lagrangian-density-of-the-standard-model.html) — the complete Standard Model Lagrangian.
 - [the-standard-model-content-quantum-numbers-and-the-nineteen-parameters](the-standard-model-content-quantum-numbers-and-the-nineteen-parameters.html) — the Standard Model content and parameter count.
 - [origin-of-the-model-the-strong-projection-and-the-colour-wall](origin-of-the-model-the-strong-projection-and-the-colour-wall.html) — the QCD particular case.

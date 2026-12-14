@@ -13,7 +13,7 @@ scale is the electron mass. The article asks where the cutoff sits, what it cuts
 bar are the same number.
 
 **The claim.** The cutoff is $\Lambda=m_e=1.67\times10^{-23}$, the positron threshold, and the corner's own error bar is
-the expansion parameter at that cutoff: $(p/\Lambda)^{2}=(Z\alpha)^{2}=5.3\times10^{-5}$. The contact terms'
+the expansion parameter at that cutoff: $(p/\Lambda)^{2}=(2\pi Z\alpha_u)^{2}=5.3\times10^{-5}$. The contact terms'
 divergences are absorbed by the matching at $\Lambda$ and add no new counterterm. The corner's regulator is its
 coordinate, and its subtraction is one matching.
 
@@ -25,7 +25,7 @@ $$
 \qquad
 \frac{1}{\Lambda}=\frac{\lambda_{m_e}}{2\pi}=9.53\times10^{21},
 \qquad
-\frac{p}{\Lambda}\Big|_{\mathrm{atomic}}=Z\alpha=7.3\times10^{-3},
+\frac{p}{\Lambda}\Big|_{\mathrm{atomic}}=2\pi Z\alpha_u=7.3\times10^{-3},
 \qquad
 \Bigl(\frac{p}{\Lambda}\Bigr)^{2}=5.3\times10^{-5}
 \;}
@@ -37,7 +37,7 @@ and it is not a renormalisation-group analysis, which the corner does not need. 
 and priced.
 
 **Standing.** The charge is $e$, the mass $m_e=1.67\times10^{-23}$, and the pair threshold is $2m_e=3.34\times10^{-23}$. The
-atomic momentum is $p\sim Z\alpha m_ec=1.21\times10^{-25}$, so $p/\Lambda=Z\alpha=7.3\times10^{-3}$ and
+atomic momentum is $p\sim 2\pi Z\alpha_u m_ec=1.21\times10^{-25}$, so $p/\Lambda=2\pi Z\alpha_u=7.3\times10^{-3}$ and
 $(p/\Lambda)^{2}=5.3\times10^{-5}$. The length $1/\Lambda$ is one radian of the Compton wavelength,
 $9.53\times10^{21}$.
 
@@ -101,10 +101,10 @@ three-orders article uses, read as a counting in $p/\Lambda$.
 allow a finite number of operators at each $k$, and the coefficients are the corner's parameters. The list's
 finiteness is what makes the effective theory predictive, and the cutoff is what makes the list truncable.
 
-**The matching's accuracy.** The matching is done at one loop, so the coefficients are known to order $\alpha$. The
+**The matching's accuracy.** The matching is done at one loop, so the coefficients are known to order $2\pi\alpha_u$. The
 next order's matching would be two loops, and the corner's error at $(p/\Lambda)^{2}$ is larger than the two-loop
 matching's correction at the atomic scale, so the one-loop matching is sufficient. The statement is a comparison of
-two small numbers: $\alpha/\pi=2.3\times10^{-3}$ against $(p/\Lambda)^{2}=5.3\times10^{-5}$. The loop is larger, so
+two small numbers: $2\alpha_u=2.3\times10^{-3}$ against $(p/\Lambda)^{2}=5.3\times10^{-5}$. The loop is larger, so
 the loop must be kept and the two-loop may be dropped.
 
 **The effective theory's boundary.** Below the cutoff the theory is complete; above it the theory is replaced by the
@@ -205,8 +205,8 @@ kind.
 
 1. The cutoff. $\Lambda=m_e=1.67\times10^{-23}$.
 2. The length. $1/\Lambda=9.53\times10^{21}$.
-3. The atomic momentum. $p=Z\alpha m_ec=1.21\times10^{-25}$.
-4. The expansion parameter. $p/\Lambda=Z\alpha=7.3\times10^{-3}$.
+3. The atomic momentum. $p=2\pi Z\alpha_u m_ec=1.21\times10^{-25}$.
+4. The expansion parameter. $p/\Lambda=2\pi Z\alpha_u=7.3\times10^{-3}$.
 5. The squared parameter. $5.3\times10^{-5}$.
 6. The pair threshold. $2\Lambda=3.34\times10^{-23}$.
 7. The matching. One, at $\Lambda$, with the four coefficients.
@@ -214,7 +214,7 @@ kind.
 9. The counterterms. The matching's constants; no others.
 10. The running. None; one heavy scale.
 11. The truncation. $(p/\Lambda)^{2}$ relative, uniform.
-12. The loop against the truncation. $\alpha/\pi=2.3\times10^{-3}$ against $5.3\times10^{-5}$.
+12. The loop against the truncation. $2\alpha_u=2.3\times10^{-3}$ against $5.3\times10^{-5}$.
 13. The two-loop matching. Not needed at the atomic scale.
 14. The boundary. $p\sim\Lambda$; the expansion parameter is one.
 15. The status. An effective theory with a threshold, not a fundamental one.
@@ -222,7 +222,7 @@ kind.
 ## Summary
 
 The corner's cutoff is the positron threshold, $\Lambda=m_e=1.67\times10^{-23}$, and its error bar is the expansion
-parameter at that cutoff, $(p/\Lambda)^{2}=(Z\alpha)^{2}=5.3\times10^{-5}$. The contact terms' divergences are
+parameter at that cutoff, $(p/\Lambda)^{2}=(2\pi Z\alpha_u)^{2}=5.3\times10^{-5}$. The contact terms' divergences are
 absorbed by one matching at $\Lambda$, and the corner needs no other counterterm and no running.
 
 | quantity | value |
@@ -242,7 +242,7 @@ its error is the distance from the cutoff measured in the same units.
 | symbol | meaning |
 |---|---|
 | $\Lambda$ | the cutoff, $m_e$ |
-| $p$ | the atomic momentum, $Z\alpha m_ec$ |
+| $p$ | the atomic momentum, $2\pi Z\alpha_u m_ec$ |
 | $p/\Lambda$ | the expansion parameter |
 | $1/\Lambda$ | $9.53\times10^{21}$ |
 | $1/\varepsilon$ | the contact's divergence |

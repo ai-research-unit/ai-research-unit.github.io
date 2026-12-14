@@ -1,19 +1,19 @@
-# __The Corner's Error Bar Is Its Best Measurement: $a_e=\alpha/2\pi$ at $99.85\%$__
+# __The Corner's Error Bar Is Its Best Measurement: $a_e=\alpha_u$ at $99.85\%$__
 
 ----> <a href="../articles_physics/the-corner-s-error-bar-is-its-best-measurement-a-e-equals-alpha-over-two-pi.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is a simplified version. -->
 
-**Claim.** The anomalous moment vanishes at the loop corner, so the corner's first neglected term is the whole measurement. That term is $a_e=\alpha/2\pi=1.1614\times10^{-3}$; the measured value is $1.159652\times10^{-3}$, which is $99.85\%$ of it. The $0.15\%$ deficit is the two-loop term, and it is measured to one part in ten million.
+**Claim.** The anomalous moment vanishes at the loop corner, so the corner's first neglected term is the whole measurement. That term is $a_e=\alpha_u=1.1614\times10^{-3}$; the measured value is $1.159652\times10^{-3}$, which is $99.85\%$ of it. The $0.15\%$ deficit is the two-loop term, and it is measured to one part in ten million.
 
 $$
 \boxed{\;
-a_e=\frac{\alpha}{2\pi}=1.1614\times10^{-3},
+a_e=\alpha_u=1.1614\times10^{-3},
 \qquad
 a_e^{\mathrm{meas}}=1.159652\times10^{-3},
 \qquad
-\frac{a_e^{\mathrm{meas}}}{\alpha/2\pi}=0.9985,
+\frac{a_e^{\mathrm{meas}}}{\alpha_u}=0.9985,
 \qquad
-a_e^{\mathrm{meas}}-\frac{\alpha}{2\pi}=-1.76\times10^{-6}
+a_e^{\mathrm{meas}}-\alpha_u=-1.76\times10^{-6}
 \;}
 $$
 
@@ -28,15 +28,15 @@ At $\varepsilon_{\mathrm{cls}}=0$ the Dirac equation gives $g=2$, so $a_e=(g-2)/
 The one-loop vertex correction gives
 
 $$
-a_e^{(1)}=\frac{\alpha}{2\pi}=1.1614\times10^{-3}.
+a_e^{(1)}=\alpha_u=1.1614\times10^{-3}.
 $$
 
 Nothing in the row list is corrected to obtain it. The loop corrects a vertex the rows do carry, and the finite part left after the counterterms is the anomaly.
 
-### 3. The series converges at the rate $\alpha/\pi$
+### 3. The series converges at the rate $2\alpha_u$
 
-With $t=\alpha/\pi=2.3228\times10^{-3}$, the series is geometric rather than merely small, because every
-extra loop costs one more factor of $\alpha/\pi$ and adds no new logarithm at this order.
+With $t=2\alpha_u=2.3228\times10^{-3}$, the series is geometric rather than merely small, because every
+extra loop costs one more factor of $2\alpha_u$ and adds no new logarithm at this order.
 
 $$
 a_e=\frac{t}{2}-0.328479\,t^{2}+1.181241\,t^{3}-1.9144\,t^{4}+\cdots
@@ -57,14 +57,14 @@ After four loops the truncation is below $10^{-13}$, smaller than the measuremen
 ### 5. No row shows it
 
 The Pauli term has dimension five, and the census stops at four. The loop produces it with a coefficient
-proportional to $\alpha/2\pi$, so the number is a property of the correction and not of the content. No
+proportional to $\alpha_u$, so the number is a property of the correction and not of the content. No
 scan of the forty-nine rows finds it. A loop is not a term in the Lagrangian, which is why a count of rows
 cannot see the term that dominates the measurement.
 
 ### 6. The discarded piece is the best-measured piece
 
 The measurement is precise to about $10^{-12}$ relative, and the one-loop term is known to the precision of
-$\alpha$, $1.3\times10^{-10}$ relative. The $0.15\%$ deficit is therefore measured to one part in ten
+$2\pi\alpha_u$, $1.3\times10^{-10}$ relative. The $0.15\%$ deficit is therefore measured to one part in ten
 million: the corner's error bar is its best measurement.
 
 ## What Is Not Claimed
@@ -76,7 +76,7 @@ million: the corner's error bar is its best measurement.
 ## Five-Sentence Summary
 
 1. The anomalous moment vanishes at the loop corner, so the first neglected term is the whole observable.
-2. One loop gives $\alpha/2\pi=1.1614\times10^{-3}$.
+2. One loop gives $\alpha_u=1.1614\times10^{-3}$.
 3. The measured value is $1.159652\times10^{-3}$, which is $99.85\%$ of the one-loop term.
 4. The $0.15\%$ deficit is the two-loop term, $-1.77\times10^{-6}$.
 5. The deficit is measured to one part in ten million, making the corner's discarded piece its best-measured quantity.

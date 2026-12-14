@@ -1,9 +1,9 @@
-# __The Darwin Lagrangian: The Exact $v^{2}$ Current–Current Term and Its $(Z\alpha)^2$ Error__
+# __The Darwin Lagrangian: The Exact $v^{2}$ Current–Current Term and Its $(2\pi Z\alpha_u)^2$ Error__
 
 ----> <a href="../articles_physics/the-darwin-lagrangian-the-exact-v-squared-current-current-term-and-its-z-alpha-squared-error.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** The $v^{2}$ current–current term is exact at its order — its coefficient is fixed by the charge and current densities with no freedom — and its error is $(Z\alpha)^{2}=5.3\times10^{-5}$ relative to itself, the size of the omitted $v^{4}$ terms.
+**Claim.** The $v^{2}$ current–current term is exact at its order — its coefficient is fixed by the charge and current densities with no freedom — and its error is $(2\pi Z\alpha_u)^{2}=5.3\times10^{-5}$ relative to itself, the size of the omitted $v^{4}$ terms.
 
 We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 
@@ -11,7 +11,7 @@ $$
 \boxed{\;
 L_{\mathrm{int}}=\frac{e^{2}}{8\pi}\frac{\mathbf v_1\cdot\mathbf v_2+(\mathbf v_1\cdot\vec u_r)(\mathbf v_2\cdot\vec u_r)}{r},
 \qquad
-\frac{\delta L_{\mathrm{int}}}{L_{\mathrm{int}}}\sim\Bigl(v\Bigr)^{2}=(Z\alpha)^{2}
+\frac{\delta L_{\mathrm{int}}}{L_{\mathrm{int}}}\sim\Bigl(v\Bigr)^{2}=(2\pi Z\alpha_u)^{2}
 \;}
 $$
 
@@ -33,7 +33,7 @@ The transverse and longitudinal pieces come from the same vector potential, and 
 ### 3. The force and the Hamiltonian
 
 $$
-m_a\mathbf a_a=\sum_{b\neq a}\Bigl[-\frac{e^{2}}{4\pi}\frac{\vec u_{r,ab}}{r_{ab}^{2}}
+m_a\mathbf a_a=\sum_{b\neq a}\Bigl[-e^{2}\frac{\vec u_{r,ab}}{r_{ab}^{2}}
 +\frac{e^{2}}{8\pi}\frac{\mathrm d}{\mathrm dt}\frac{\mathbf v_a+\mathbf v_b-(\mathbf v_a\cdot\vec u_r)\vec u_r}{r_{ab}}\Bigr].
 $$
 
@@ -41,7 +41,7 @@ The Darwin force is velocity-dependent and acceleration-dependent through the ti
 
 ### 4. The error
 
-The omitted $v^{4}$ terms are smaller by $v^{2}=(Z\alpha)^{2}=5.3\times10^{-5}$ relative to the Darwin term. In the spectrum that is $(Z\alpha)^{4}=2.8\times10^{-9}$ of $m_e$, $4.7381\times10^{-32}$: the fine structure's order, and the composite corner's series remainder.
+The omitted $v^{4}$ terms are smaller by $v^{2}=(2\pi Z\alpha_u)^{2}=5.3\times10^{-5}$ relative to the Darwin term. In the spectrum that is $(2\pi Z\alpha_u)^{4}=2.8\times10^{-9}$ of $m_e$, $4.7381\times10^{-32}$: the fine structure's order, and the composite corner's series remainder.
 
 ### 5. The name trap
 
@@ -58,7 +58,7 @@ The term is finite and classical: no loop, no pole, no matching constant. Its on
 | order | $v^{2}$ |
 | pieces | $\mathbf v_1\cdot\mathbf v_2$ and a radial part |
 | weight | $1:1$, transverse and longitudinal |
-| spectrum's error | $(Z\alpha)^{4}m_e=2.8\times10^{-9}$ |
+| spectrum's error | $(2\pi Z\alpha_u)^{4}m_e=2.8\times10^{-9}$ |
 | spin | absent: a classical two-body Lagrangian has none |
 
 ### 7. Exact at its order
@@ -81,12 +81,12 @@ It is not a field theory: the field has been eliminated, and the resulting objec
 1. The Darwin term is the $v^{2}$ current–current interaction of two charges, with coefficient $e^{2}/8\pi$ and no free parameter.
 2. Its $1:1$ transverse-to-longitudinal weight is fixed by the continuity equation and by Galilean invariance.
 3. Its force is Newton's with a velocity- and acceleration-dependent Darwin force.
-4. Its error is $v^{2}=(Z\alpha)^{2}=5.3\times10^{-5}$ relative, which is $4.7381\times10^{-32}$ in the spectrum.
+4. Its error is $v^{2}=(2\pi Z\alpha_u)^{2}=5.3\times10^{-5}$ relative, which is $4.7381\times10^{-32}$ in the spectrum.
 5. It has no divergence and no subtraction: exact at its order is the whole story.
 
 ## One-Sentence Version
 
-The Darwin Lagrangian's $v^{2}$ term is exact at its order with no free coefficient, weighted $1:1$ between its transverse and longitudinal pieces, and wrong only by the $v^{4}$ terms at $(Z\alpha)^{2}$ relative.
+The Darwin Lagrangian's $v^{2}$ term is exact at its order with no free coefficient, weighted $1:1$ between its transverse and longitudinal pieces, and wrong only by the $v^{4}$ terms at $(2\pi Z\alpha_u)^{2}$ relative.
 
 ## What This Simplification Omits
 

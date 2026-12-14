@@ -31,7 +31,7 @@ two. It is not a claim that the two potentials are the only solvable ones; they 
 expansion terminates.
 
 **Standing.** The density is $\mathcal L^{(4)}$: eight lines, forty-nine rows, nineteen parameters. The parameters
-used are $\alpha=0.007297$, $m_e=1.670\times10^{-23}$ and the oscillator frequency $\omega$. The values assumed are the
+used are $\alpha_u=1.161410\times10^{-3}$, $m_e=1.670\times10^{-23}$ and the oscillator frequency $\omega$. The values assumed are the
 hydrogen levels $-4.444\times10^{-28}/n^{2}$ and the oscillator levels $\frac{\omega}{2\pi}(n+\tfrac12)$.
 
 ## The Condition
@@ -42,7 +42,7 @@ The corner quantises by requiring the action to be an an integer.
 $\oint p\,dq=n+\gamma$, with $\gamma$ fixed by the turning points. For a smooth potential with two simple
 turning points, $\gamma=\tfrac12$.
 
-**The hydrogen case.** With $V=-Z\alpha/(2\pi r)$ the integral gives $E_n=-Z^{2}\alpha^{2}m_e/(2n^{2})$, which is
+**The hydrogen case.** With $V=-Z\alpha_u r)$ the integral gives $E_n=-Z^{2}(2\pi\alpha_u)^{2}m_e/(2n^{2})$, which is
 the exact non-relativistic spectrum. The condition reproduces the Balmer formula exactly, not approximately.
 
 **The oscillator case.** With $V=\tfrac12m\omega^{2}q^{2}$ the integral gives $E_n=\frac{\omega}{2\pi}(n+\tfrac12)$, which is
@@ -92,7 +92,7 @@ The comparison is short and decisive.
 | potential | $S_0'$ | Schwarzian | condition exact? |
 |---|---|---|---|
 | oscillator | $\sqrt{2mE-m^{2}\omega^{2}q^{2}}$ | $0$ | yes |
-| Coulomb | $\sqrt{2mE+2mZ\alpha/(2\pi r)}$ | $0$ | yes |
+| Coulomb | $\sqrt{2mE+2mZ\alpha_u r)}$ | $0$ | yes |
 | constant field | $\sqrt{2m(E+e\mathcal E q)}$ | $0$, but one turning point | no, needs Airy |
 | quartic | $\sqrt{2m(E-\lambda q^{4})}$ | nonzero | no, asymptotic |
 
@@ -219,6 +219,6 @@ problem and not for a quartic. The one thing this article adds is that criterion
 ## Further Reading
 
 - [The Semiclassical Expansion and the Instanton Gas in Biquaternionic Form](../articles_physics/the-semiclassical-expansion-and-the-instanton-gas-in-biquaternionic-form.html). The expansion this article terminates.
-- [The Coulomb Phase, Exact in $Z\alpha$: The Eikonal That Reproduces Rutherford](../articles_physics/the-coulomb-phase-exact-in-z-alpha-the-eikonal-that-reproduces-rutherford.html). The Coulomb case's exactness in another corner.
+- [The Coulomb Phase, Exact in $2\pi Z\alpha_u$: The Eikonal That Reproduces Rutherford](../articles_physics/the-coulomb-phase-exact-in-z-alpha-the-eikonal-that-reproduces-rutherford.html). The Coulomb case's exactness in another corner.
 - [The Hydrogen Atom in Biquaternionic Form: The Non-Relativistic Case](../articles_physics/the-hydrogen-atom-in-biquaternionic-form-the-non-relativistic-case.html). The spectrum the condition reproduces.
-- [$Z\alpha$ Is Two Things at Once: Curvature and Velocity, Equal Only in a Coulomb Problem](../articles_physics/z-alpha-is-two-things-at-once-curvature-and-velocity-equal-only-in-a-coulomb-problem.html). The other Coulomb coincidence.
+- [$2\pi Z\alpha_u$ Is Two Things at Once: Curvature and Velocity, Equal Only in a Coulomb Problem](../articles_physics/z-alpha-is-two-things-at-once-curvature-and-velocity-equal-only-in-a-coulomb-problem.html). The other Coulomb coincidence.

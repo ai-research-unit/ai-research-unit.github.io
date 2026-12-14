@@ -15,7 +15,7 @@
 
 ## Preserved Numbers and Qualifications
 
-There are $3$ neutral species, all left-handed and massless in the minimal content; the parameter count stays $17$. The Weinberg operator is dimension five. A seesaw-scale estimate for $0.1\ \mathrm{eV}$ masses is $\Lambda/\kappa\sim10^{14}\ \mathrm{GeV}$, but this is a deformation input, not a prediction.
+There are $3$ neutral species, all left-handed and massless in the minimal content; the parameter count stays $17$. The Weinberg operator is dimension five. A seesaw-scale estimate for $3.2676\times10^{-30}$ masses is $\Lambda/\kappa\sim3.2676\times10^{-6}$, but this is a deformation input, not a prediction.
 
 ## Worked Numbers and Relations
 The following relations are the exact ones preserved from the full article; they introduce no new claim and no rounded value.

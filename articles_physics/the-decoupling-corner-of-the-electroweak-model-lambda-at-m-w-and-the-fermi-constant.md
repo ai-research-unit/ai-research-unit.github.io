@@ -26,7 +26,7 @@ the effective expansion parameter is $p^2/M_W^2$ or $\partial^2/M_W^2$, and the 
 
 The decoupling theorem says that if a theory contains heavy fields of mass $M$ and light fields, the low-energy amplitudes for light external states are reproduced by a local effective Lagrangian with operators suppressed by powers of $1/M$. In the Electroweak Model the heavy fields are the $W^\pm$, $Z$ and the Higgs radial mode; the light fields are the photon, the twelve fermion species (with colour multiplicity three on quarks) and the massless neutrinos. Matching at $\Lambda=M_W$ fixes the coefficients of the dimension-six four-fermion operators; the first corrections are dimension eight, suppressed by $\partial^2/M_W^2$.
 
-The Fermi constant is the characteristic low-energy coupling. From the $W$ exchange between two left-handed currents, $\mathcal M\sim g^2/(M_W^2)$ in the local limit; normalizing to the Fermi amplitude gives $G_F/\sqrt2=g^2/(8M_W^2)=1/(2v^2)$. Equivalently, $v=(\sqrt2 G_F)^{-1/2}\simeq246$ GeV, and $M_W=gv/2$. The matching is a tree-level relation; one-loop matching adds finite corrections proportional to $\alpha/\pi$ and the running of the four-fermion operators.
+The Fermi constant is the characteristic low-energy coupling. From the $W$ exchange between two left-handed currents, $\mathcal M\sim g^2/(M_W^2)$ in the local limit; normalizing to the Fermi amplitude gives $G_F/\sqrt2=g^2/(8M_W^2)=1/(2v^2)$. Equivalently, $v=(\sqrt2 G_F)^{-1/2}\simeq8.0384\times10^{-18}$, and $M_W=gv/2$. The matching is a tree-level relation; one-loop matching adds finite corrections proportional to $2\alpha_u$ and the running of the four-fermion operators.
 
 ## Content Below the Cut and Absence of Colour
 
@@ -56,7 +56,7 @@ The conventions are those fixed at the head of the category: the gauge group is 
 
 **Step 2.** The decoupling theorem says that if a theory contains heavy fields of mass $M$ and light fields, the low-energy amplitudes for light external states are reproduced by a local effective Lagrangian with operators suppressed by powers of $1/M$.
 
-**Step 3.** The Fermi constant is the characteristic low-energy coupling. From the $W$ exchange between two left-handed currents, $\mathcal M\sim g^2/(M_W^2)$ in the local limit; normalizing to the Fermi amplitude gives $G_F/\sqrt2=g^2/(8M_W^2)=1/(2v^2)$. Equivalently, $v=(\sqrt2 G_F)^{-1/2}\simeq246$ GeV, and $M_W=gv/2$.
+**Step 3.** The Fermi constant is the characteristic low-energy coupling. From the $W$ exchange between two left-handed currents, $\mathcal M\sim g^2/(M_W^2)$ in the local limit; normalizing to the Fermi amplitude gives $G_F/\sqrt2=g^2/(8M_W^2)=1/(2v^2)$. Equivalently, $v=(\sqrt2 G_F)^{-1/2}\simeq8.0384\times10^{-18}$, and $M_W=gv/2$.
 
 **Step 4.** The low-energy theory contains the photon, the twelve fermion species with colour multiplicity three on quarks, and the massless neutrinos. If the Higgs is lighter than $M_W$ it may be kept as a light field; otherwise it is integrated out with the massive vectors.
 
@@ -126,7 +126,7 @@ The Decoupling Corner of the Electroweak Model: $\Lambda$ at $M_W$ and the Fermi
 The parent Standard Model Lagrangian remains intact. This category deletes the gluon fields, the QCD vertex and the $\theta_{\mathrm{QCD}}$ term only, and it never introduces them as terms of the Electroweak Model. Colour persists as the factor three in quark sums and as the anomaly-cancellation multiplicity.
 
 ## Further Reading
-- [The Short-Wavelength Corner of the Electroweak Model: $Z\alpha$ and the Eikonal of Charged Carriers](the-short-wavelength-corner-of-the-electroweak-model-zalpha-and-the-eikonal-of-charged-carriers.html) — the previous article in this category.
+- [The Short-Wavelength Corner of the Electroweak Model: $2\pi Z\alpha_u$ and the Eikonal of Charged Carriers](the-short-wavelength-corner-of-the-electroweak-model-zalpha-and-the-eikonal-of-charged-carriers.html) — the previous article in this category.
 - [the-complete-lagrangian-density-of-the-standard-model](the-complete-lagrangian-density-of-the-standard-model.html) — the complete Standard Model Lagrangian.
 - [the-standard-model-content-quantum-numbers-and-the-nineteen-parameters](the-standard-model-content-quantum-numbers-and-the-nineteen-parameters.html) — the Standard Model content and parameter count.
 - [origin-of-the-model-the-strong-projection-and-the-colour-wall](origin-of-the-model-the-strong-projection-and-the-colour-wall.html) — the QCD particular case.

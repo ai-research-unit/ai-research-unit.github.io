@@ -5,106 +5,106 @@
 
 ## Introduction
 
-**The claim.** The classical limit of QCD+QED is obtained by taking $\hbar\to0$ at fixed dimensionful couplings $g_s,e$ and masses: the path integral is dominated by its saddle points, the equations of motion are the Yang–Mills equation with the colour current, Maxwell's equation with the electric current, and the Dirac equation with the combined gauge field. In the loop expansion, each loop carries one factor of $\hbar$; this is the single loop budget. The two couplings furnish two loop weights, $g_s^2/(16\pi^2)$ and $e^2/(16\pi^2)$ (or $\alpha_s/(4\pi)$ and $\alpha/(4\pi)$ in the standard convention), which multiply independently at vertices, but the number of loops is counted once: a diagram with $L$ loops carries $\hbar^L$ regardless of how many are colour loops and how many are electromagnetic. There is no separate classical limit for the two sectors.
+**The claim.** The classical limit of QCD+QED is obtained by taking $\lambda\to0$ at fixed dimensionful couplings $g_s,e$ and masses: the path integral is dominated by its saddle points, the equations of motion are the Yang–Mills equation with the colour current, Maxwell's equation with the electric current, and the Dirac equation with the combined gauge field. In the loop expansion, each loop carries one factor of $\lambda$; this is the single loop budget. The two couplings furnish two loop weights, $g_s^2/(16\pi^2)$ and $\alpha_u/2$ (or $\alpha_s/(4\pi)$ and $\alpha_u/2$ in the standard convention), which multiply independently at vertices, but the number of loops is counted once: a diagram with $L$ loops carries $\lambda^L$ regardless of how many are colour loops and how many are electromagnetic. There is no separate classical limit for the two sectors.
 
-**The one-line statement.** One $\hbar$ counts the loops; two couplings weight the vertices; the classical equations are the sum of the Yang–Mills, Maxwell and Dirac equations.
+**The one-line statement.** One $\lambda$ counts the loops; two couplings weight the vertices; the classical equations are the sum of the Yang–Mills, Maxwell and Dirac equations.
 
 **Where this sits.** This is the formal statement behind the classical solutions of [The Classical Solutions of QCD+QED](the-classical-solutions-of-qcd-plus-qed-plane-waves-coulomb-fields-and-the-non-abelian-vacuum.html) and the one-loop coefficients of [The One-Loop Coefficient of QCD+QED](the-one-loop-coefficient-of-qcd-plus-qed-the-two-beta-functions-the-sign-of-b-0-and-the-screening-of-alpha.html). It is the combined version of the classical-limit articles of the QCD and QED menus.
 
 ## The Saddle Point and the Classical Equations
 
-Restoring $\hbar$ in the path integral,
+Restoring $\lambda$ in the path integral,
 $$
-Z=\int\mathcal D\Phi\;\exp\!\left(\frac{i}{\hbar}S[\Phi]\right),
+Z=\int\mathcal D\Phi\;\exp\!\left(\frac{i}{\lambda}S[\Phi]\right),
 $$
-where $\Phi$ collects $G^a_\mu,A_\mu,q_f,\ell_\alpha$ and $\hbar$ has been factored out of the action (equivalently, the couplings and masses are held fixed in the classical limit). As $\hbar\to0$ the stationary phase is exact:
+where $\Phi$ collects $G^a_\mu,A_\mu,q_f,\ell_2\pi\alpha_u$ and $\lambda$ has been factored out of the action (equivalently, the couplings and masses are held fixed in the classical limit). As $\lambda\to0$ the stationary phase is exact:
 $$
 \frac{\delta S}{\delta\Phi}=0.
 $$
 The equations are:
 - the Yang–Mills equation $D_\nu G^{a\nu\mu}=g_s J^{a\mu}$ with the colour current $J^{a\mu}=\sum_f\bar q_f\mathbf{g}_\mu T^a q_f$;
-- Maxwell's equation $\partial_\nu F^{\nu\mu}=e J^\mu_{\mathrm{em}}$ with the electric current $J^\mu_{\mathrm{em}}=\sum_fQ_f\bar q_f\mathbf{g}_\mu q_f+\sum_\alpha Q_\alpha\bar\ell_\alpha\mathbf{g}_\mu\ell_\alpha$;
-- the Dirac equations $(\mathbf D-m_f)q_f=0$ and $(\mathbf D_\partial-eQ_\alpha\sum_\mu\varepsilon_\mu\mathbf{g}_\mu A_\mu-m_\alpha)\ell_\alpha=0$, where $D_\mu=\partial_\mu-ig_sT^aG^a_\mu-ieQ_fA_\mu$ for quarks.
+- Maxwell's equation $\partial_\nu F^{\nu\mu}=e J^\mu_{\mathrm{em}}$ with the electric current $J^\mu_{\mathrm{em}}=\sum_fQ_f\bar q_f\mathbf{g}_\mu q_f+\sum_2\pi\alpha_u Q_\alpha\bar\ell_2\pi\alpha_u\mathbf{g}_\mu\ell_2\pi\alpha_u$;
+- the Dirac equations $(\mathbf D-m_f)q_f=0$ and $(\mathbf D_\partial-eQ_2\pi\alpha_u\sum_\mu\varepsilon_\mu\mathbf{g}_\mu A_\mu-m_2\pi\alpha_u)\ell_2\pi\alpha_u=0$, where $D_\mu=\partial_\mu-ig_sT^aG^a_\mu-ieQ_fA_\mu$ for quarks.
 
-The two gauge fields couple to the same quarks, with $g_sT^a$ and $eQ_f$ respectively; the photon couples to the leptons with $eQ_\alpha$; the gluon does not couple to leptons. The classical equations are coupled through the quark current only — there is no direct photon–gluon coupling.
+The two gauge fields couple to the same quarks, with $g_sT^a$ and $eQ_f$ respectively; the photon couples to the leptons with $eQ_2\pi\alpha_u$; the gluon does not couple to leptons. The classical equations are coupled through the quark current only — there is no direct photon–gluon coupling.
 
 **Classical charges and currents.** The quark colour current sources the gluon field non-abelianly; the quark and lepton electric currents source the photon. The classical action is $S=\int\mathrm d^4x\,\mathcal L_{\mathrm{QCD+QED}}$ with the theta term omitted from the local equations: it is a total derivative at the classical level and does not affect the classical equations of motion, contributing only to boundary/topological sectors and quantum phases. This is the content of [The Angle the Classical Limit Cannot See in QCD+QED](the-angle-the-classical-limit-cannot-see-in-qcd-plus-qed-why-theta-is-a-total-derivative-until-the-loop.html).
 
 ## The Two Loop Weights
 
-**Definition.** In the loop expansion, each interaction vertex brings a coupling, and each loop brings a factor of $\hbar$ times $1/(16\pi^2)$ in four dimensions after the standard momentum integrals. It is convenient to define the two dimensionless loop weights
+**Definition.** In the loop expansion, each interaction vertex brings a coupling, and each loop brings a factor of $\lambda$ times $1/(16\pi^2)$ in four dimensions after the standard momentum integrals. It is convenient to define the two dimensionless loop weights
 $$
-w_s=\frac{g_s^2}{16\pi^2},\qquad w_e=\frac{e^2}{16\pi^2}=\frac{\alpha}{4\pi},
+w_s=\frac{g_s^2}{16\pi^2},\qquad w_e=\alpha_u/2=\alpha_u/2,
 \qquad
-\alpha_s=\frac{g_s^2}{4\pi},\quad \alpha=\frac{e^2}{4\pi}.
+\alpha_s=\frac{g_s^2}{4\pi},\quad \alpha_u=e^2/(\epsilon_0hc_0)=1/861.023.
 $$
 An $L$-loop diagram with $V_s$ colour vertices, $V_e$ electromagnetic vertices and $V$ total vertices scales as
 $$
-\mathcal M^{(L)}\sim \left(\frac{1}{16\pi^2}\right)^L g_s^{V_s}e^{V_e}\,\hbar^L\times(\text{kinematic factor}).
+\mathcal M^{(L)}\sim \left(\frac{1}{16\pi^2}\right)^L g_s^{V_s}e^{V_e}\,\lambda^L\times(\text{kinematic factor}).
 $$
-The two couplings track the vertices; the factor $\hbar^L$ tracks the loops. In the alternative convention the weights are $\alpha_s/(4\pi)$ and $\alpha/(4\pi)$ per loop; the powers of $4\pi$ are bookkeeping and cancel in physical ratios.
+The two couplings track the vertices; the factor $\lambda^L$ tracks the loops. In the alternative convention the weights are $\alpha_s/(4\pi)$ and $\alpha_u/2$ per loop; the powers of $4\pi$ are bookkeeping and cancel in physical ratios.
 
 **Two weights, one budget.** The total loop number is
 $$
 L=L_{\mathrm{colour}}+L_{\mathrm{em}}+L_{\mathrm{mixed}},
 $$
-where a loop containing both a gluon and a photon propagator is a mixed loop. It is counted once in $L$: there is a single $\hbar^L$ for the diagram. The two couplings multiply the vertices (or the renormalisation factors) independently, but there is no separate $\hbar_s$ and $\hbar_e$. Consequently:
-- the classical limit kills all loops simultaneously: $L\ge1$ terms vanish as $\hbar\to0$ for both sectors at once;
-- the relative importance of colour and electromagnetic loops at a given loop order is set by $w_s$ and $w_e$ (and the colour/charge factors), not by different powers of $\hbar$;
-- the mixed loops carry both weights in their couplings but one power of $\hbar$.
+where a loop containing both a gluon and a photon propagator is a mixed loop. It is counted once in $L$: there is a single $\lambda^L$ for the diagram. The two couplings multiply the vertices (or the renormalisation factors) independently, but there is no separate $\lambda_s$ and $\lambda_e$. Consequently:
+- the classical limit kills all loops simultaneously: $L\ge1$ terms vanish as $\lambda\to0$ for both sectors at once;
+- the relative importance of colour and electromagnetic loops at a given loop order is set by $w_s$ and $w_e$ (and the colour/charge factors), not by different powers of $\lambda$;
+- the mixed loops carry both weights in their couplings but one power of $\lambda$.
 
-**One-loop examples.** The gluon self-energy at one loop carries $w_s$ times the colour coefficient $b_0=7$ (including quarks); the photon self-energy carries $w_e$ times $b_{\mathrm{em}}=32/3$; the mixed corrections of [The Mixed One-Loop Contributions](the-mixed-one-loop-contributions-quark-loops-in-the-photon-self-energy-and-charged-loop-corrections-to-the-gluon.html) carry products of $w_s$ and $w_e$ at higher loop order with one fewer power of $\hbar$ per mixed vertex insertion.
+**One-loop examples.** The gluon self-energy at one loop carries $w_s$ times the colour coefficient $b_0=7$ (including quarks); the photon self-energy carries $w_e$ times $b_{\mathrm{em}}=32/3$; the mixed corrections of [The Mixed One-Loop Contributions](the-mixed-one-loop-contributions-quark-loops-in-the-photon-self-energy-and-charged-loop-corrections-to-the-gluon.html) carry products of $w_s$ and $w_e$ at higher loop order with one fewer power of $\lambda$ per mixed vertex insertion.
 
-## The Loop Expansion in Powers of $\hbar$
+## The Loop Expansion in Powers of $\lambda$
 
 Write the effective action as
 $$
-\Gamma[\Phi_{\mathrm{cl}}]=S[\Phi_{\mathrm{cl}}]+\hbar\,\Gamma_1[\Phi_{\mathrm{cl}}]+\hbar^2\Gamma_2[\Phi_{\mathrm{cl}}]+\cdots.
+\Gamma[\Phi_{\mathrm{cl}}]=S[\Phi_{\mathrm{cl}}]+\lambda\,\Gamma_1[\Phi_{\mathrm{cl}}]+\lambda^2\Gamma_2[\Phi_{\mathrm{cl}}]+\cdots.
 $$
-$\Gamma_0=S$ is the classical action; $\Gamma_1$ is the one-loop determinant (the sum of the log-det terms from the fluctuation operators of all fields: gluon, photon, quark, lepton, ghosts); each $\Gamma_L$ is a sum of $L$-loop vacuum diagrams. The background-field method makes the gauge invariance of each order manifest, with the background fields including both $G^a_\mu$ and $A_\mu$. The loop expansion is thus a single expansion in powers of $\hbar$; the two couplings enter the fluctuation operators through the background-field covariant derivatives and the vertices.
+$\Gamma_0=S$ is the classical action; $\Gamma_1$ is the one-loop determinant (the sum of the log-det terms from the fluctuation operators of all fields: gluon, photon, quark, lepton, ghosts); each $\Gamma_L$ is a sum of $L$-loop vacuum diagrams. The background-field method makes the gauge invariance of each order manifest, with the background fields including both $G^a_\mu$ and $A_\mu$. The loop expansion is thus a single expansion in powers of $\lambda$; the two couplings enter the fluctuation operators through the background-field covariant derivatives and the vertices.
 
 **Weights in the effective potential.** For a constant background field strength, the one-loop effective Lagrangian has the form
 $$
-\mathcal L_1=\frac{\hbar}{64\pi^2}\left[
+\mathcal L_1=\frac{\lambda}{64\pi^2}\left[
 \sum_{\mathrm{bos}}\text{(coefficients)}\left(g_s^2(G^a_{\mu\nu})^2+e^2F_{\mu\nu}^2\right)\ln\frac{\cdot}{\mu^2}
 -\sum_{\mathrm{ferm}}\cdots\right],
 $$
-with the colour and electromagnetic field strengths entering through the covariant derivatives; the two loop weights are the coefficients $g_s^2/(16\pi^2)$ and $e^2/(16\pi^2)$ multiplying the respective field invariants and the running logs. The Euler–Heisenberg term is the order-$\hbar$ four-photon term in this expansion, with coefficient $e^4/(16\pi^2 m_e^4)$ times kinematics.
+with the colour and electromagnetic field strengths entering through the covariant derivatives; the two loop weights are the coefficients $g_s^2/(16\pi^2)$ and $\alpha_u/2$ multiplying the respective field invariants and the running logs. The Euler–Heisenberg term is the order-$\lambda$ four-photon term in this expansion, with coefficient $e^4/(16\pi^2 m_e^4)$ times kinematics.
 
-**Classical limit as a formal limit.** Because the loop weights contain $\hbar$, setting $\hbar\to0$ with $g_s,e$ fixed keeps only $\Gamma_0=S$: the classical Yang–Mills–Maxwell–Dirac system. The one-loop beta functions are quantum ($\hbar$) corrections; the theta term is a total derivative at $\Gamma_0$ and acquires quantum significance through instantons and the anomaly at loop level. If instead one sends the couplings to zero while keeping $\hbar$, one approaches the free layer of [The Free Layer](the-free-layer-of-qcd-plus-qed-one-photon-eight-gluons-and-nine-charged-fermions.html) (for the gauge interactions; the free limit is not the classical limit unless both $\hbar$ and couplings are handled).
+**Classical limit as a formal limit.** Because the loop weights contain $\lambda$, setting $\lambda\to0$ with $g_s,e$ fixed keeps only $\Gamma_0=S$: the classical Yang–Mills–Maxwell–Dirac system. The one-loop beta functions are quantum ($\lambda$) corrections; the theta term is a total derivative at $\Gamma_0$ and acquires quantum significance through instantons and the anomaly at loop level. If instead one sends the couplings to zero while keeping $\lambda$, one approaches the free layer of [The Free Layer](the-free-layer-of-qcd-plus-qed-one-photon-eight-gluons-and-nine-charged-fermions.html) (for the gauge interactions; the free limit is not the classical limit unless both $\lambda$ and couplings are handled).
 
 ## One Budget Table
 
 | Expansion parameter | Colour sector | Electromagnetic sector | Mixed |
 |---|---|---|---|
 | Coupling weight per vertex | $g_s$ | $eQ_\psi$ | $g_seQ_\psi$ |
-| Loop weight (conventional) | $w_s=g_s^2/(16\pi^2)$ | $w_e=e^2/(16\pi^2)$ | product $w_sw_e$ at higher loops |
+| Loop weight (conventional) | $w_s=g_s^2/(16\pi^2)$ | $w_e=\alpha_u/2$ | product $w_sw_e$ at higher loops |
 | Loop count | $L_{\mathrm{colour}}$ | $L_{\mathrm{em}}$ | $L_{\mathrm{mixed}}$ (counted once in $L$) |
-| $\hbar$ factor | $\hbar^L$ shared | $\hbar^L$ shared | $\hbar^L$ shared |
+| $\lambda$ factor | $\lambda^L$ shared | $\lambda^L$ shared | $\lambda^L$ shared |
 | One-loop coefficient | $b_0=7$ | $b_{\mathrm{em}}=32/3$ | mixed at two loops |
-| Classical limit ($\hbar\to0$) | tree Yang–Mills | tree Maxwell | tree coupled |
+| Classical limit ($\lambda\to0$) | tree Yang–Mills | tree Maxwell | tree coupled |
 
 **No additional budget.** There is no separate loop-counting parameter for $\theta$ (it multiplies $G\tilde G$ with $g_s^2$, and its classical effect is a total derivative); no scalar, weak or neutrino loop weights; no gravitational coupling. The total budget is the single loop number $L$.
 
 ## Checks
 
-**Classical equations.** $\delta S/\delta G^{a}_\mu$ gives $D_\nu G^{a\nu\mu}=g_sJ^{a\mu}$; $\delta S/\delta A_\mu$ gives $\partial_\nu F^{\nu\mu}=eJ^\mu_{\mathrm{em}}$; $\delta S/\delta\bar q_f$ gives the Dirac equation with both $g_sT^aG^a$ and $eQ_fA$; $\delta S/\delta\bar\ell_\alpha$ gives the Dirac equation with $eQ_\alpha A$ only. The theta term's variation is a total derivative (topological), vanishing for perturbative variations.
+**Classical equations.** $\delta S/\delta G^{a}_\mu$ gives $D_\nu G^{a\nu\mu}=g_sJ^{a\mu}$; $\delta S/\delta A_\mu$ gives $\partial_\nu F^{\nu\mu}=eJ^\mu_{\mathrm{em}}$; $\delta S/\delta\bar q_f$ gives the Dirac equation with both $g_sT^aG^a$ and $eQ_fA$; $\delta S/\delta\bar\ell_2\pi\alpha_u$ gives the Dirac equation with $eQ_2\pi\alpha_u A$ only. The theta term's variation is a total derivative (topological), vanishing for perturbative variations.
 
-**Loop weights.** $q\bar q\to\gamma$ tree is $e$ (no loop, $\hbar^0$); the one-loop photon vacuum polarisation is $e^2\hbar$ with coefficient $b_{\mathrm{em}}=32/3$; the one-loop gluon vacuum polarisation is $g_s^2\hbar$ with coefficient $b_0=7$; a two-loop mixed diagram is order $g_s^2e^2\hbar^2$ with $L=2$. Correct.
+**Loop weights.** $q\bar q\to\gamma$ tree is $e$ (no loop, $\lambda^0$); the one-loop photon vacuum polarisation is $e^2\lambda$ with coefficient $b_{\mathrm{em}}=32/3$; the one-loop gluon vacuum polarisation is $g_s^2\lambda$ with coefficient $b_0=7$; a two-loop mixed diagram is order $g_s^2e^2\lambda^2$ with $L=2$. Correct.
 
-**Single $\hbar$ budget.** In the effective action expansion $\Gamma=S+\hbar\Gamma_1+\hbar^2\Gamma_2+\cdots$, every $L$-loop contribution sits at $\hbar^L$; the colour and electromagnetic fields both appear in the fluctuation operator at the same order.
+**Single $\lambda$ budget.** In the effective action expansion $\Gamma=S+\lambda\Gamma_1+\lambda^2\Gamma_2+\cdots$, every $L$-loop contribution sits at $\lambda^L$; the colour and electromagnetic fields both appear in the fluctuation operator at the same order.
 
 **Absence checks.** No scalar, weak, neutrino or gravitational loop weight; no separate theta loop count; no sector-specific classical limit.
 
 ## Summary
 
-The classical limit of QCD+QED is the tree-level saddle-point system: Yang–Mills with the colour current, Maxwell with the electric current and the Dirac equations with the combined gauge fields. The loop expansion is a single expansion in powers of $\hbar$: one loop budget $L=L_{\mathrm{colour}}+L_{\mathrm{em}}+L_{\mathrm{mixed}}$, with $\hbar^L$ per diagram. The two couplings give two loop weights $w_s=g_s^2/(16\pi^2)$ and $w_e=e^2/(16\pi^2)$ multiplying the vertices and the one-loop coefficients $b_0=7$ and $b_{\mathrm{em}}=32/3$. There is no separate loop budget per sector and no scalar, weak or neutrino contribution; the theta term is a total derivative classically and quantum-mechanically active at loop/topological level.
+The classical limit of QCD+QED is the tree-level saddle-point system: Yang–Mills with the colour current, Maxwell with the electric current and the Dirac equations with the combined gauge fields. The loop expansion is a single expansion in powers of $\lambda$: one loop budget $L=L_{\mathrm{colour}}+L_{\mathrm{em}}+L_{\mathrm{mixed}}$, with $\lambda^L$ per diagram. The two couplings give two loop weights $w_s=g_s^2/(16\pi^2)$ and $w_e=\alpha_u/2$ multiplying the vertices and the one-loop coefficients $b_0=7$ and $b_{\mathrm{em}}=32/3$. There is no separate loop budget per sector and no scalar, weak or neutrino contribution; the theta term is a total derivative classically and quantum-mechanically active at loop/topological level.
 
 ## Extended Review: Derivation, Limits, and Consistency
 
-The classical limit takes $\hbar\to0$ at fixed couplings and masses: the path integral is dominated by saddle points and the equations of motion are the Yang–Mills, Maxwell, and Dirac equations. In the loop expansion one $\hbar$ counts the loops, while the two couplings weight vertices; there is one loop budget, not two.
+The classical limit takes $\lambda\to0$ at fixed couplings and masses: the path integral is dominated by saddle points and the equations of motion are the Yang–Mills, Maxwell, and Dirac equations. In the loop expansion one $\lambda$ counts the loops, while the two couplings weight vertices; there is one loop budget, not two.
 
-The classical analysis begins by varying the density with respect to the independent connection fields and the fermion fields. Varying with respect to the gluon potential produces the Yang–Mills equation with a colour current; varying with respect to the photon potential produces Maxwell's equation with an electric current. The colour current is $g_s\bar q\mathbf{g}_\mu T^a q$, while the electric current contains both quark and lepton contributions, $e\sum_f Q_f\bar q_f\mathbf{g}_\mu q_f+e\sum_\alpha Q_\alpha\bar\ell_\alpha\mathbf{g}_\mu\ell_\alpha$. The fermion equation is the covariant Dirac equation with both connections. Because the colour group is non-abelian, the gluon equation is nonlinear; because the abelian group is not, Maxwell's equation is linear in the photon field apart from its sources.
+The classical analysis begins by varying the density with respect to the independent connection fields and the fermion fields. Varying with respect to the gluon potential produces the Yang–Mills equation with a colour current; varying with respect to the photon potential produces Maxwell's equation with an electric current. The colour current is $g_s\bar q\mathbf{g}_\mu T^a q$, while the electric current contains both quark and lepton contributions, $e\sum_f Q_f\bar q_f\mathbf{g}_\mu q_f+e\sum_2\pi\alpha_u Q_\alpha\bar\ell_2\pi\alpha_u\mathbf{g}_\mu\ell_2\pi\alpha_u$. The fermion equation is the covariant Dirac equation with both connections. Because the colour group is non-abelian, the gluon equation is nonlinear; because the abelian group is not, Maxwell's equation is linear in the photon field apart from its sources.
 
 The Bianchi identity $D_\mu\tilde G^{a\mu\nu}=0$ is an identity of the curvature, not an equation of motion. The electric Bianchi identity $\partial_\mu\tilde F^{\mu\nu}=0$ similarly follows from the definition of $F_{\mu\nu}$. Taking the divergence of the Yang–Mills equation mixes the colour current with the commutator of the potential and the field strength, so its conservation law is covariant rather than ordinary; taking the divergence of Maxwell's equation gives ordinary conservation of the total electric current because the photon has no self-coupling. The two conservation equations are independent and reflect the two gauge factors.
 
@@ -116,7 +116,7 @@ The classical equations are best read in pairs: the colour equation is nonlinear
 
 A subtlety in the classical analysis is the difference between the colour current and the electric current. The colour current carries an adjoint index and is covariantly conserved; its conservation law contains a term with the gluon potential because the colour group is non-abelian. The electric current is a colour singlet and is ordinarily conserved because the photon has no self-interaction. When quarks are present, the same quark field contributes to both currents, so the two conservation laws are not independent at the level of the fermion equations: they are two faces of the same covariant Dirac equation. This coupling is the classical origin of mixed loop contributions such as quark loops with both gluon and photon external legs.
 
-Restoring $\hbar$ in the path integral gives $Z=\int\mathcal D\Phi\,e^{iS[\Phi]/\hbar}$, so as $\hbar\to0$ the stationary phase is governed by $\delta S=0$, which yields the classical field equations. A diagram with $L$ independent loops carries $\hbar^L$ regardless of whether the loop is a colour loop or an electromagnetic loop; the couplings enter through vertex factors $g_s$ and $e$, and the loop weights are $g_s^2/(16\pi^2)$ and $e^2/(16\pi^2)$ or their $\alpha_s/(4\pi)$, $\alpha/(4\pi)$ equivalents. There is no separate expansion parameter for colour and electromagnetism: expanding simultaneously in both couplings counts each diagram once with its $\!\hbar$ power and its order in each coupling. A quark loop with one gluon and one photon insertion is a single loop with weight proportional to $g_se$; it is not the product of two separate loop expansions in a way that would double-count. The classical equations are the combined equations derived from the full density, with the colour current containing quarks and the electric current containing both quarks and charged leptons; the theta term is a total derivative and does not enter the local classical equations. The classical limit is therefore the common saddle-point limit of both sectors, not the separate classical limits superposed.
+Restoring $\lambda$ in the path integral gives $Z=\int\mathcal D\Phi\,e^{iS[\Phi]/\lambda}$, so as $\lambda\to0$ the stationary phase is governed by $\delta S=0$, which yields the classical field equations. A diagram with $L$ independent loops carries $\lambda^L$ regardless of whether the loop is a colour loop or an electromagnetic loop; the couplings enter through vertex factors $g_s$ and $e$, and the loop weights are $g_s^2/(16\pi^2)$ and $\alpha_u/2$ or their $\alpha_s/(4\pi)$, $\alpha_u/2$ equivalents. There is no separate expansion parameter for colour and electromagnetism: expanding simultaneously in both couplings counts each diagram once with its $\!\lambda$ power and its order in each coupling. A quark loop with one gluon and one photon insertion is a single loop with weight proportional to $g_se$; it is not the product of two separate loop expansions in a way that would double-count. The classical equations are the combined equations derived from the full density, with the colour current containing quarks and the electric current containing both quarks and charged leptons; the theta term is a total derivative and does not enter the local classical equations. The classical limit is therefore the common saddle-point limit of both sectors, not the separate classical limits superposed.
 
 ### Consistency Audit
 
@@ -137,8 +137,8 @@ The third check is dimensional and covariance. The density has mass dimension fo
 
 ### Worked Checks and Exercises
 
-1. **Counting check.** The saddle-point condition $\delta S=0$ gives the combined field equations. A diagram with $L$ loops carries $\hbar^L$ and vertex factors from $g_s$ and $e$; the loop expansion is organised by $L$, not by two independent loop counts. Reproduce the count from the terms displayed in the article and explain why the derived scale $\Lambda_{\mathrm{QCD}}$, the group constant $N_c=3$, and the normalisation constants are not parameters.
-2. **Limit check.** Set $g_s=0$: the colour vertices drop out and the classical limit is Maxwell plus Dirac. Set $e=0$: the photon vertices drop out and the classical limit is Yang–Mills plus Dirac. The loop-counting rule remains one $\hbar$ per loop in both limits. Identify which terms disappear and which discrete labels remain, then compare with the corresponding QCD, QED, or free-layer article.
+1. **Counting check.** The saddle-point condition $\delta S=0$ gives the combined field equations. A diagram with $L$ loops carries $\lambda^L$ and vertex factors from $g_s$ and $e$; the loop expansion is organised by $L$, not by two independent loop counts. Reproduce the count from the terms displayed in the article and explain why the derived scale $\Lambda_{\mathrm{QCD}}$, the group constant $N_c=3$, and the normalisation constants are not parameters.
+2. **Limit check.** Set $g_s=0$: the colour vertices drop out and the classical limit is Maxwell plus Dirac. Set $e=0$: the photon vertices drop out and the classical limit is Yang–Mills plus Dirac. The loop-counting rule remains one $\lambda$ per loop in both limits. Identify which terms disappear and which discrete labels remain, then compare with the corresponding QCD, QED, or free-layer article.
 3. **Boundary and review check.** Verify that no retained equation contains a scalar, weak boson, neutrino, Yukawa, or flavour-mixing entry. If a sentence mentions such an object, it must be stating only what is deleted or comparing with the Standard Model parent.
 
 ### Relation to the Rest of the Category

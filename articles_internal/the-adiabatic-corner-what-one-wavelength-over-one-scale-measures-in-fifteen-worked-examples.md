@@ -145,7 +145,7 @@ At $\beta=0.01$, $\lambda_{\Phi}=5.9886\times10^{24}$ lengths, so $\lambda_{\Phi
 | $2.4683\times10^{22}$ | $38.6$ | amplitude faster than phase, no ray picture |
 | $9.5276\times10^{23}$ | $1$ | the boundary |
 | $2.4683\times10^{25}$ | $3.86\times10^{-2}$ | holds, dropped term at $1.5\times10^{-3}$ of the scale |
-| $1\ \mathrm{\mu m}$ | $3.86\times10^{-5}$ | holds comfortably |
+| $2.4683\times10^{28}$ | $3.86\times10^{-5}$ | holds comfortably |
 
 **The boundary is the only place the number matters.** For every $\varepsilon_{\mathrm{ad}}<1$ the corner holds locally, and the
 question is only how far it holds. §4.5 shows that the answer is "not uniformly".
@@ -308,7 +308,7 @@ $y\simeq\sqrt{2}/\varepsilon_{\mathrm{ad}}$, so for every $\varepsilon_{\mathrm{
 the error changes across $y=\sqrt{2}$, so no single number represents it.
 
 **The contrast with row 1.** The tree-level error is a number: $\alpha_s/\pi=3.75\times10^{-2}$ or
-$\alpha/\pi=2.32\times10^{-3}$, the same everywhere in the process. The eikonal error is an operator. A reader asking
+$2\alpha_u=2.32\times10^{-3}$, the same everywhere in the process. The eikonal error is an operator. A reader asking
 which corner is "better" is comparing a number with an operator, and the question has no answer until a region and a
 state are named.
 
@@ -344,7 +344,7 @@ Every amplitude in the theory carries two independent small numbers, and the two
 series along two different axes:
 
 $$
-\mathcal{A}=\sum_{\ell\ge0}\sum_{k\ge0}c_{\ell k}\left(\frac{\alpha}{\pi}\right)^{\ell}\varepsilon_{\mathrm{ad}}^{k},
+\mathcal{A}=\sum_{\ell\ge0}\sum_{k\ge0}c_{\ell k}\left(2\alpha_u\right)^{\ell}\varepsilon_{\mathrm{ad}}^{k},
 $$
 
 with $\ell$ the loop order and $k$ the order in the adiabatic ratio. The axes are independent because their

@@ -9,7 +9,7 @@ $$
 \boxed{\;
 \mathcal M_{\mathrm{eik}}=\sum_{n=0}^{\infty}\frac{(i\chi)^{n}}{n!}=e^{i\chi},
 \qquad
-\chi=2Z\alpha\ln\frac{b_0}{b},
+\chi=4\pi Z\alpha_u\ln\frac{b_0}{b},
 \qquad
 n\chi\ \text{from the }n\text{-rung ladder},\ \frac{1}{n!}\ \text{from the ordering}
 \;}
@@ -45,7 +45,7 @@ Multiple scattering in a foil: the exponentiated phase gives a Gaussian angular 
 
 ### 6. The boundary with the next article
 
-The ladder is the virtual part. The next article computes the one-loop real-virtual cancellation and shows that what survives it is the double log $\alpha\ln^{2}(E/\Delta E)$; the single log is cancelled at every order. The bookkeeping is therefore threefold: reorganised in the amplitude, cancelled in the rate, resummed in the Sudakov factor.
+The ladder is the virtual part. The next article computes the one-loop real-virtual cancellation and shows that what survives it is the double log $2\pi\alpha_u\ln^{2}(E/\Delta E)$; the single log is cancelled at every order. The bookkeeping is therefore threefold: reorganised in the amplitude, cancelled in the rate, resummed in the Sudakov factor.
 
 ## The Ladder
 
@@ -56,7 +56,7 @@ The ladder is the virtual part. The next article computes the one-loop real-virt
 | virtual log's sign | negative |
 | real log's sign | positive |
 | sum of the two | finite, the remainder |
-| convergence | $Z\alpha\ln\ll1$ |
+| convergence | $2\pi Z\alpha_u\ln\ll1$ |
 
 ### 7. Where the cancellation comes from
 

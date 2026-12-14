@@ -21,7 +21,7 @@ $$
 
 ## Running and Stability
 
-At a reference scale with $m_h\simeq125$ GeV, $v\simeq246$ GeV, $\lambda=m_h^2/(2v^2)\simeq0.129$, $g\simeq0.65$ and $g_{\mathrm Y}\simeq0.35$, the bracket is approximately
+At a reference scale with $m_h\simeq4.0845\times10^{-18}$, $v\simeq8.0384\times10^{-18}$, $\lambda=m_h^2/(2v^2)\simeq0.129$, $g\simeq0.65$ and $g_{\mathrm Y}\simeq0.35$, the bracket is approximately
 
 $$
 24(0.129)^2-(9(0.65)^2+3(0.35)^2)(0.129)
@@ -77,7 +77,7 @@ In this review the derivation is separated from the result: first the logical st
 The statement of this article follows from the field content, the gauge group and the dimension-four census. The steps below make the chain explicit; each step is a finite algebraic or counting operation, not an appeal to a dynamical approximation.
 
 1. Write the one-loop quartic beta function without Yukawa terms: $16\pi^2\beta_\lambda=24\lambda^2-(9g^2+3g_{\mathrm Y}^2)\lambda+\frac38[2g^4+(g^2+g_{\mathrm Y}^2)^2]$.
-2. At the reference scale with $m_h\simeq125$ GeV, $v\simeq246$ GeV, $\lambda=m_h^2/(2v^2)\simeq0.129$, $g\simeq0.65$ and $g_{\mathrm Y}\simeq0.35$, evaluate the bracket as approximately $0.107>0$.
+2. At the reference scale with $m_h\simeq4.0845\times10^{-18}$, $v\simeq8.0384\times10^{-18}$, $\lambda=m_h^2/(2v^2)\simeq0.129$, $g\simeq0.65$ and $g_{\mathrm Y}\simeq0.35$, evaluate the bracket as approximately $0.107>0$.
 3. Conclude that $\lambda$ increases slowly with $\mu$ and does not cross zero in the perturbative range; the top-Yukawa term $-6y_t^4$ that drives the parent Standard Model toward instability is absent.
 4. Because $24\lambda^2$ is positive, a large $\lambda$ grows with scale and eventually hits a Landau pole at a cutoff $\Lambda$; requiring $\lambda(\Lambda)$ to remain perturbative gives the triviality upper bound on $m_h$.
 5. With no Yukawa coupling there is no top-induced lower stability bound on $m_h$; the only requirement is $\lambda>0$ at the matching scale for the broken vacuum.
@@ -103,7 +103,7 @@ The table below records the census that is used throughout the category.
 The load-bearing facts specific to this article are:
 
 - The one-loop quartic beta function is $16\pi^2\beta_\lambda=24\lambda^2-(9g^2+3g_{\mathrm Y}^2)\lambda+\frac38[2g^4+(g^2+g_{\mathrm Y}^2)^2]$ with no $12\lambda y_t^2$ or $-6y_t^4$ term.
-- At reference $m_h\simeq125$ GeV, $v\simeq246$ GeV, $\lambda\simeq0.129$, $g\simeq0.65$ and $g_{\mathrm Y}\simeq0.35$, the bracket is approximately $0.107>0$.
+- At reference $m_h\simeq4.0845\times10^{-18}$, $v\simeq8.0384\times10^{-18}$, $\lambda\simeq0.129$, $g\simeq0.65$ and $g_{\mathrm Y}\simeq0.35$, the bracket is approximately $0.107>0$.
 - There is no top-Yukawa-driven instability; the potential is stable for positive $\lambda$ throughout the perturbative range.
 - Triviality bounds $m_h$ from above for a given cutoff because $24\lambda^2$ drives a Landau pole at large $\lambda$; there is no top-induced lower stability bound.
 - No top mass or top threshold enters the scalar running; the massless top still contributes through gauge couplings to the gauge beta functions.

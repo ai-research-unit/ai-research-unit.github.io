@@ -10,7 +10,7 @@ question is what the corner pays for its two-component field. The antiparticle i
 article asks whether it is gone from the theory, and the answer is that it is gone from the spectrum and retained
 in the loop, where it appears as a number in a coefficient.
 
-**The claim.** The pair is deleted and its trace survives in $c_F$'s $\alpha/2\pi$ and in the contact term. The
+**The claim.** The pair is deleted and its trace survives in $c_F$'s $\alpha_u$ and in the contact term. The
 corner buys a two-component field at the price of a coefficient that only a loop could have produced — a commerce
 corner 3 cannot make, because corner 3 has no loop to pay with.
 
@@ -18,11 +18,11 @@ corner 3 cannot make, because corner 3 has no loop to pay with.
 
 $$
 \boxed{\;
-c_F-1=\frac{\alpha}{2\pi}\ \text{is the positron's trace},
+c_F-1=\alpha_u\ \text{is the positron's trace},
 \qquad
 \mathcal L_{\mathrm{contact}}=\frac{c_{4}}{m^{2}}(\tilde{Ξ}_{\mathrm{sp}}^{\dagger}\tilde{Ξ}_{\mathrm{sp}})^{2},
 \qquad
-c_{4}=\mathcal O(\alpha),
+c_{4}=\mathcal O(2\pi\alpha_u),
 \qquad
 \text{the pair is absent from the spectrum and present in the coefficients}
 \;}
@@ -35,7 +35,7 @@ what is retained, and where the retained part is booked.
 
 We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 
-**Standing.** The charge is $e$, the mass $m_e=1.67\times10^{-23}$, and the expansion parameter is $v\sim Z\alpha$. The
+**Standing.** The charge is $e$, the mass $m_e=1.67\times10^{-23}$, and the expansion parameter is $v\sim 2\pi Z\alpha_u$. The
 two-component field is the large component of the Dirac spinor; the small component is eliminated algebraically. The
 one-loop matching is at $\mu=m_e$, and the contact coefficient $c_{4}$ is the coefficient of the four-fermion
 operator in units of $1/m^{2}$.
@@ -55,9 +55,9 @@ states are not merely unexcited; they are absent from the asymptotic space, so n
 the deletion, and it is a deletion of *states*, not of the field's algebra.
 
 **The two steps are often conflated.** A reader who treats the Foldy–Wouthuysen reduction as the whole story will
-expect the coefficients to be exactly one, and will be surprised by the $\alpha/2\pi$. The $\alpha/2\pi$ comes from
+expect the coefficients to be exactly one, and will be surprised by the $\alpha_u$. The $\alpha_u$ comes from
 the loop, and the loop's fermion line is not the two-component field's: it is the four-component field's, closed
-through the branch that the second step removed. The usual loop weight $\alpha/\pi=2.32\times10^{-3}$ is twice this
+through the branch that the second step removed. The usual loop weight $2\alpha_u=2.32\times10^{-3}$ is twice this
 number, because it counts $g-2=2(c_F-1)$; the coefficient's own shift is $a_e$.
 
 **Why the branch cannot be removed from the loop as well.** If it were, the coefficients would be those of a
@@ -101,12 +101,12 @@ and it is finite after the charge's renormalisation.
 field has no negative-energy branch to run in the loop. The coefficient is therefore an input, fixed by the matching.
 The number is the same; the diagram is not.
 
-**The size.** $c_F-1=a_e=\alpha/2\pi=1.1614\times10^{-3}$, and $g-2=2(c_F-1)=\alpha/\pi$. The number is small, and its
+**The size.** $c_F-1=a_e=\alpha_u=1.1614\times10^{-3}$, and $g-2=2(c_F-1)=2\alpha_u$. The number is small, and its
 smallness is the smallness of the branch's virtual contribution: the positron's trace is a loop effect, suppressed
-by $\alpha$, and it is the largest of the corner's retained corrections.
+by $2\pi\alpha_u$, and it is the largest of the corner's retained corrections.
 
 **The contact term.** The four-fermion coefficient is the other residue. Its tree value is zero, its one-loop value is
-$\mathcal O(\alpha/m^{2})$, and its diagram is the box with two fermion and two photon legs, shrunk to a point at
+$\mathcal O(2\pi\alpha_u/m^{2})$, and its diagram is the box with two fermion and two photon legs, shrunk to a point at
 low momentum. The box's internal line is again the branch the corner deleted. The contact term is therefore the
 second place the positron is booked.
 
@@ -173,7 +173,7 @@ smaller rather than its Hamiltonian different.
 ## The Applications
 
 **The moment.** The Penning-trap measurement of $a_e$ is the corner's $c_F$ read as a frequency ratio, and it is the
-most precise test the corner has: the coefficient is $\alpha/2\pi$ and the measurement confirms the one-loop value to
+most precise test the corner has: the coefficient is $\alpha_u$ and the measurement confirms the one-loop value to
 a few parts in $10^{10}$.
 
 **The contact term.** Electron–electron and electron–positron scattering at low energy are the contact operator's
@@ -207,11 +207,11 @@ at any order.
 
 1. The two steps. Algebraic elimination first, deletion of states second.
 2. The tree coefficients. $c_F=c_D=c_S=1$; no loop.
-3. The one-loop magnetic. $c_F-1=a_e=\alpha/2\pi$; $g-2=2(c_F-1)=\alpha/\pi$.
-4. The measured anomaly. $a_e=\alpha/2\pi$.
+3. The one-loop magnetic. $c_F-1=a_e=\alpha_u$; $g-2=2(c_F-1)=2\alpha_u$.
+4. The measured anomaly. $a_e=\alpha_u$.
 5. The loop's line. Closed through both energy signs in the four-component theory.
 6. The reduced theory. No negative-energy branch in the loop; the coefficient is matched.
-7. The contact. Tree value zero, one-loop $\mathcal O(\alpha/m^{2})$.
+7. The contact. Tree value zero, one-loop $\mathcal O(2\pi\alpha_u/m^{2})$.
 8. The box. Two fermion and two photon legs, shrunk to a point.
 9. The chain's length. One matching at $m_e$, no running.
 10. The divergences. $1/\varepsilon$ poles cancelled by the matching constants.
@@ -224,15 +224,15 @@ at any order.
 ## Summary
 
 The positron is deleted from the spectrum and retained in the loop. Its trace is booked in two places: the magnetic
-coefficient's $\alpha/2\pi$ and the contact term's $\mathcal O(\alpha/m^{2})$. The corner buys a two-component field
+coefficient's $\alpha_u$ and the contact term's $\mathcal O(2\pi\alpha_u/m^{2})$. The corner buys a two-component field
 at the price of coefficients that only a loop could produce, and it pays the price in a single matching at $m_e$.
 
 | object | four-component theory | two-component corner |
 |---|---|---|
 | the pair in the spectrum | present | deleted |
 | the pair in the loop | present | retained, as a coefficient |
-| $c_F-1$ | computed from the vertex | matched, $\alpha/2\pi$ |
-| contact | box with two photons | matched, $\mathcal O(\alpha/m^{2})$ |
+| $c_F-1$ | computed from the vertex | matched, $\alpha_u$ |
+| contact | box with two photons | matched, $\mathcal O(2\pi\alpha_u/m^{2})$ |
 | divergences | $Z_1,Z_2,Z_3,\delta m$ | the matching's constants |
 
 Corner 3 makes the same reduction without the loop, so its coefficients are exactly one and its loop slots
@@ -246,8 +246,8 @@ are empty. That is why the commerce is this corner's alone: the price is a loop,
 | $c_F,c_D,c_S$ | the three $1/m$ coefficients |
 | $c_{4}$ | the contact coefficient in units of $1/m^{2}$ |
 | $\mu$ | the matching scale, $m_e$ |
-| $\alpha/2\pi$ | the positron's retained trace in $c_F$ |
-| $\mathcal O(\alpha/m^{2})$ | the contact's size |
+| $\alpha_u$ | the positron's retained trace in $c_F$ |
+| $\mathcal O(2\pi\alpha_u/m^{2})$ | the contact's size |
 
 ## Further Reading
 

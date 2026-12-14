@@ -80,13 +80,13 @@ Every symbol in the two papers is a mass or a mixing parameter of a named partic
 
 | symbol | name | the object, not its value | status |
 |---|---|---|---|
-| $\alpha^{-1}$ | inverse fine-structure constant | the strength of electromagnetism at zero momentum | measured coupling, value in the flagged article |
+| $\alpha_u^{-1}$ | inverse fine-structure constant | the strength of electromagnetism at zero momentum | measured coupling, value in the flagged article |
 | $\alpha_S$ | strong coupling at the $Z$ pole | the strength of the strong force at one named scale | measured coupling, value in the flagged article |
 | $\theta_{12},\theta_{23},\theta_{13}$ | CKM angles | three coordinates of the quark mixing matrix | measured, see the next section |
 | $\delta$ | CKM phase | the one CP-odd coordinate of that matrix | measured, see the next section |
 | $\pi$ | the circle constant | mathematics, not a measurement | exact |
 
-[ALGEBRA] The two couplings enter the papers' equations as numbers of about $10^{2}$ and $10^{-1}$, and the two carry different scales: the first is quoted at zero momentum, the second at the $Z$ pole. A mass formula that multiplies a mass by a power of $\alpha^{-1}$ is therefore mixing scales, because the mass has a scale of its own. The papers do not address this. It is the strongest technical objection in this note, and it is developed in *The Objections, Strongest First*.
+[ALGEBRA] The two couplings enter the papers' equations as numbers of about $10^{2}$ and $10^{-1}$, and the two carry different scales: the first is quoted at zero momentum, the second at the $Z$ pole. A mass formula that multiplies a mass by a power of $\alpha_u^{-1}$ is therefore mixing scales, because the mass has a scale of its own. The papers do not address this. It is the strongest technical objection in this note, and it is developed in *The Objections, Strongest First*.
 
 ### The two measures the search invented
 
@@ -146,7 +146,7 @@ The request that produced this note asked for the factors to be defined. The wor
 
 ### The papers' factors
 
-[ALGEBRA] A factor in the papers is a multiplicative factor in an expression: the $3$ in $m_H/(3(\alpha^{-1})^2)$, the $1/6$ in $m_H\theta_{13}^{3/2}/6$, the $9$ in $9m_H\theta_{13}(1-\theta_{13})$. These are integers and small fractions chosen by the search because they shorten the expression, not because a group supplies them.
+[ALGEBRA] A factor in the papers is a multiplicative factor in an expression: the $3$ in $m_H/(3(\alpha_u^{-1})^2)$, the $1/6$ in $m_H\theta_{13}^{3/2}/6$, the $9$ in $9m_H\theta_{13}(1-\theta_{13})$. These are integers and small fractions chosen by the search because they shorten the expression, not because a group supplies them.
 
 [ALGEBRA] The papers' integers are $3$, $4$, $5$, $6$, $7$, $9$ and $10$, together with $\pi$ and $1/7$. Nothing in either paper says where they come from. The rank measure rewards small integers, so their smallness is partly an artefact of the scoring.
 
@@ -154,7 +154,7 @@ The request that produced this note asked for the factors to be defined. The wor
 
 [ALGEBRA] The frame has one integer with a derivational home: the third. The charge quantum is $e/(N-1)$, and $N-1=3$ because the lepton stands against three colours. The trace of $B-L$ over the quartet vanishes, $\tfrac13+\tfrac13+\tfrac13-1=0$, and that vanishing is the proton–electron charge relation.
 
-[ALGEBRA] The papers' arithmetic is built from halves and whole numbers, not thirds. They use $\theta_{13}^{1/2}$ and $\theta_{13}^{3/2}$, and they use $3$, $5$, $6$, $9$, $10$. The single integer the two vocabularies share is the $3$, and the papers use it as a coefficient in the up-quark formula, $m_u=m_H/(3(\alpha^{-1})^2)$.
+[ALGEBRA] The papers' arithmetic is built from halves and whole numbers, not thirds. They use $\theta_{13}^{1/2}$ and $\theta_{13}^{3/2}$, and they use $3$, $5$, $6$, $9$, $10$. The single integer the two vocabularies share is the $3$, and the papers use it as a coefficient in the up-quark formula, $m_u=m_H/(3(\alpha_u^{-1})^2)$.
 
 [SPECULATION] A reader sympathetic to the frame will want that $3$ to be the colour count. It cannot be claimed: the search chose it because it shortened the expression, and $3$ is the commonest coefficient in any such search. The coincidence is recorded and not used.
 
@@ -164,7 +164,7 @@ The first system has four inputs and eight outputs. Each equation is read here b
 
 ### The four inputs
 
-[PUBLISHED] The inputs are the Higgs mass $m_H$, the inverse fine-structure constant $\alpha^{-1}$, the CKM phase $\delta$, and the smallest mixing sine $\theta_{13}$. Two of the four are masses or angles of the flavour problem; one is an electromagnetic coupling; one is the mass of the scalar that the frame says is a mixture of two neutral states.
+[PUBLISHED] The inputs are the Higgs mass $m_H$, the inverse fine-structure constant $\alpha_u^{-1}$, the CKM phase $\delta$, and the smallest mixing sine $\theta_{13}$. Two of the four are masses or angles of the flavour problem; one is an electromagnetic coupling; one is the mass of the scalar that the frame says is a mixture of two neutral states.
 
 [ALGEBRA] The system fixes no up-type mass from another up-type mass and no down-type mass from another down-type mass. Every entry is a multiple of $m_H$ alone. The single scale of the system is therefore the Higgs mass, and the five dimensionless ratios among the six quark masses are the whole of the content.
 
@@ -172,7 +172,7 @@ The first system has four inputs and eight outputs. Each equation is read here b
 
 | particle | the paper's expression | what the expression uses | deviation from measurement |
 |---|---|---|---|
-| $m_u$ | $m_H/(3(\alpha^{-1})^2)$ | the fine-structure constant squared | $+2.9\%$ |
+| $m_u$ | $m_H/(3(\alpha_u^{-1})^2)$ | the fine-structure constant squared | $+2.9\%$ |
 | $m_d$ | $m_H\theta_{13}^{3/2}/6$ | the smallest mixing sine, power $3/2$ | $+1.2\%$ |
 | $m_s$ | $m_H\theta_{13}/5$ | the smallest mixing sine, power $1$ | $-0.05\%$ |
 | $m_c$ | $m_H\theta_{13}^{1/2}/6$ | the smallest mixing sine, power $1/2$ | $+0.14\%$ |
@@ -592,7 +592,7 @@ The verdict on the papers is that they contain no relation. They contain a relea
 | $m_e,m_\mu,m_\tau$ | electron, muon, tau masses |
 | $m_u,m_d,m_s,m_c,m_b,m_t$ | up, down, strange, charm, bottom, top masses |
 | $m_W,m_Z$ | charged and neutral vector-boson masses |
-| $\alpha^{-1}$ | inverse fine-structure constant, a measured coupling at zero momentum |
+| $\alpha_u^{-1}$ | inverse fine-structure constant, a measured coupling at zero momentum |
 | $\alpha_S$ | strong coupling at the $Z$ pole, a measured coupling at one scale |
 | $\theta_{12},\theta_{23},\theta_{13}$ | CKM angles, quoting sines in the papers and degrees in the corpus |
 | $\delta$ | CKM phase, the one CP-odd coordinate of the mixing matrix |

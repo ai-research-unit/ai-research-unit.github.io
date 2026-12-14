@@ -3,15 +3,15 @@
 ----> <a href="../articles_physics/the-positron-returned-as-a-coefficient-what-the-antiparticle-costs-when-it-is-integrated-out.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** The pair is deleted from the spectrum and retained in the loop, where it appears as $c_F$'s $\alpha/2\pi$ and the contact term's $\mathcal O(\alpha/m^{2})$. The corner buys a two-component field at the price of a coefficient only a loop could produce — a commerce corner 3 cannot make, having no loop.
+**Claim.** The pair is deleted from the spectrum and retained in the loop, where it appears as $c_F$'s $\alpha_u$ and the contact term's $\mathcal O(2\pi\alpha_u/m^{2})$. The corner buys a two-component field at the price of a coefficient only a loop could produce — a commerce corner 3 cannot make, having no loop.
 
 $$
 \boxed{\;
-c_F-1=\frac{\alpha}{2\pi}\ \text{is the positron's trace},
+c_F-1=\alpha_u\ \text{is the positron's trace},
 \qquad
 \mathcal L_{\mathrm{contact}}=\frac{c_{4}}{m^{2}}(\psi^{\dagger}\psi)^{2},
 \qquad
-c_{4}=\mathcal O(\alpha)
+c_{4}=\mathcal O(2\pi\alpha_u)
 \;}
 $$
 
@@ -23,7 +23,7 @@ Write the Dirac spinor as $(\phi,\chi)$. The lower row of the Dirac equation giv
 
 The second step removes states: the two-component theory's Hilbert space has no negative-energy branch, so no pair can be created. That is the deletion, and it is a deletion of states, not of the field's algebra.
 
-### 2. The $\alpha/2\pi$ comes from the loop, not the algebra
+### 2. The $\alpha_u$ comes from the loop, not the algebra
 
 The vertex correction's fermion propagator carries both signs of the energy; the negative-energy part is the positron's virtual contribution. In the two-component theory that diagram does not exist, so the coefficient is an input fixed by matching. The number is the same; the diagram is not.
 
@@ -32,9 +32,9 @@ The vertex correction's fermion propagator carries both signs of the energy; the
 If the branch were removed from the loop as well, the finite pieces would be wrong by its contribution. The matching at $m_e$ is exactly the statement: the branch is retained virtually and absent from the asymptotic space. That is the precise content of "returned as a coefficient".
 
 $$
-c_F-1=\frac{\alpha}{2\pi},
+c_F-1=\alpha_u,
 \qquad
-a_e=\frac{\alpha}{2\pi},
+a_e=\alpha_u,
 \qquad
 c_F-1=a_e=F_2(0),
 $$
@@ -47,8 +47,8 @@ the factor two being the normalisation of $\boldsymbol\sigma$ against $\mathbf S
 |---|---|---|
 | pair in the spectrum | present | deleted |
 | pair in the loop | present | retained, as a coefficient |
-| $c_F-1$ | vertex correction | matched, $\alpha/2\pi$ |
-| contact | box with two photons | matched, $\mathcal O(\alpha/m^{2})$ |
+| $c_F-1$ | vertex correction | matched, $\alpha_u$ |
+| contact | box with two photons | matched, $\mathcal O(2\pi\alpha_u/m^{2})$ |
 | divergences | $Z_1,Z_2,Z_3,\delta m$ | the matching's constants |
 
 The contact is the box with two fermion and two photon legs shrunk to a point; its internal line is again the deleted branch. Both coefficients are finite, scheme-dependent only through their constants, and both are the residue of a diagram that does not exist below the cut.
@@ -65,9 +65,9 @@ Each coefficient is a moment of the position smearing that the deleted branch wo
 
 | coefficient | source | value at one loop |
 |---|---|---|
-| $c_F$ | vertex, antiparticle's branch | $1+\alpha/2\pi$ |
-| $c_D$ | Darwin, pair creation | $1+\mathcal O(\alpha\ln)$ |
-| $c_S$ | spin–orbit, pair creation | $1+\mathcal O(\alpha\ln)$ |
+| $c_F$ | vertex, antiparticle's branch | $1+\alpha_u$ |
+| $c_D$ | Darwin, pair creation | $1+\mathcal O(2\pi\alpha_u\ln)$ |
+| $c_S$ | spin–orbit, pair creation | $1+\mathcal O(2\pi\alpha_u\ln)$ |
 | contact | annihilation channel | $\sim e^{2}/m_e^{2}$ |
 
 ## What the Article Does Not Claim
@@ -81,13 +81,13 @@ Each coefficient is a moment of the position smearing that the deleted branch wo
 
 1. The reduction has two steps: an algebraic elimination that removes no state, and a deletion of the negative-energy states.
 2. The one-loop coefficients are matched, not computed, because their diagrams' internal lines are the deleted branch.
-3. $c_F-1=a_e=\alpha/2\pi$, with $g-2$ the usual $\alpha/\pi$ weight, and the contact is $\mathcal O(\alpha/m^{2})$: the two receipts.
+3. $c_F-1=a_e=\alpha_u$, with $g-2$ the usual $2\alpha_u$ weight, and the contact is $\mathcal O(2\pi\alpha_u/m^{2})$: the two receipts.
 4. The branch is retained virtually and removed asymptotically, which is exactly what the matching encodes.
 5. Corner 3 makes the same reduction without a loop, so its coefficients are exactly one and its loop slots are empty.
 
 ## One-Sentence Version
 
-The positron leaves the spectrum and returns as $c_F$'s $\alpha/2\pi$ and the contact term, which is the price of a two-component field and the one commerce corner 3 cannot make.
+The positron leaves the spectrum and returns as $c_F$'s $\alpha_u$ and the contact term, which is the price of a two-component field and the one commerce corner 3 cannot make.
 
 ## What This Simplification Omits
 

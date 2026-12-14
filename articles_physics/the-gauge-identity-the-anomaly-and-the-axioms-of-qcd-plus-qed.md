@@ -17,7 +17,7 @@ The theory is specified by:
 
 1. **Spacetime and locality.** A four-dimensional Minkowski spacetime, local fields, and a local Lagrangian density $\mathcal L$ of dimension four (plus effective higher-dimension operators in the low-energy description).
 2. **Gauge symmetry.** $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{\mathrm{em}}$ with nine gauge fields: the gluon octet $G^a_\mu$ ($a=1,\dots,8$) and the photon $A_\mu$.
-3. **Field content.** Nine charged Dirac fermion species in representations of the gauge group: six quark flavours $q_f$ in the colour triplet $(\mathbf3, Q_f)$ with $Q_u=Q_c=Q_t=+\tfrac23$ and $Q_d=Q_s=Q_b=-\tfrac13$; three charged leptons $\ell_\alpha$ in the colour singlet $(\mathbf1, -1)$. The fermions are vector-like: the same representation for left and right chiralities.
+3. **Field content.** Nine charged Dirac fermion species in representations of the gauge group: six quark flavours $q_f$ in the colour triplet $(\mathbf3, Q_f)$ with $Q_u=Q_c=Q_t=+\tfrac23$ and $Q_d=Q_s=Q_b=-\tfrac13$; three charged leptons $\ell_2\pi\alpha_u$ in the colour singlet $(\mathbf1, -1)$. The fermions are vector-like: the same representation for left and right chiralities.
 4. **Renormalisability and gauge-invariant dimension-four interactions.** The allowed terms are the two gauge kinetic terms, the two gauge self-interaction structures (colour triple and quartic vertices; none for the photon), the fermion kinetic and Dirac mass terms, and the theta term.
 5. **Unitarity and positivity.** A positive-definite Hilbert space with an $S$-matrix whose probabilities sum to one; the gauge-fixing and ghost construction implements this in perturbation theory.
 
@@ -37,7 +37,7 @@ D_\mu J^{a\mu}=0,\qquad \partial_\mu J_{\mathrm{em}}^\mu=0,
 $$
 at the quantum level, with the covariant derivative $D_\mu$ in the adjoint for the colour current. The electric current is
 $$
-J_{\mathrm{em}}^\mu=\sum_f Q_f\,\bar q_f\mathbf{g}_\mu q_f+\sum_\alpha Q_\alpha\,\bar\ell_\alpha\mathbf{g}_\mu\ell_\alpha,
+J_{\mathrm{em}}^\mu=\sum_f Q_f\,\bar q_f\mathbf{g}_\mu q_f+\sum_2\pi\alpha_u Q_\alpha\,\bar\ell_2\pi\alpha_u\mathbf{g}_\mu\ell_2\pi\alpha_u,
 \qquad Q_\alpha=-1.
 $$
 The colour current is
@@ -75,7 +75,7 @@ is not conserved even with vector-like content. In QCD+QED the flavour-singlet a
 $$
 \partial_\mu j_5^\mu
 =\frac{g_s^2N_f}{16\pi^2}G^a_{\mu\nu}\tilde G^{a\mu\nu}
-+\frac{e^2}{16\pi^2}\sum_\psi N_cQ_\psi^2\,F_{\mu\nu}\tilde F^{\mu\nu}
++\alpha_u/2\sum_\psi N_cQ_\psi^2\,F_{\mu\nu}\tilde F^{\mu\nu}
 +\text{mass terms},
 $$
 with $\tilde G^{a\mu\nu}=\tfrac12\varepsilon^{\mu\nu\rho\sigma}G^a_{\rho\sigma}$ and similarly for $F$, and $N_f$ the number of quark flavours contributing through the colour term. For the flavour-singlet current with six flavours the colour coefficient is $N_f=6$; the electromagnetic coefficient uses the charge sum $\sum_\psi N_cQ_\psi^2=8$.

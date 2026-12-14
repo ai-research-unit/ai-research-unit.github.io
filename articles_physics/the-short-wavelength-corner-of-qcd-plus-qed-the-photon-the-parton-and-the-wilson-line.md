@@ -15,18 +15,18 @@
 
 **Electromagnetic current.** The photon couples to the electric current
 $$
-J^\mu_{\mathrm{em}}=\sum_fQ_f\,\bar q_f\mathbf{g}_\mu q_f+\sum_\alpha Q_\alpha\,\bar\ell_\alpha\mathbf{g}_\mu\ell_\alpha,
+J^\mu_{\mathrm{em}}=\sum_fQ_f\,\bar q_f\mathbf{g}_\mu q_f+\sum_2\pi\alpha_u Q_\alpha\,\bar\ell_2\pi\alpha_u\mathbf{g}_\mu\ell_2\pi\alpha_u,
 \qquad \mathcal L_{\mathrm{int}}=-eA_\mu J^\mu_{\mathrm{em}}.
 $$
-At momentum transfer $Q\gg\Lambda_{\mathrm{QCD}}$, the photon wavelength $1/Q$ resolves individual quarks and leptons; the coupling $\alpha(Q)$ is small and runs slowly upward. Deep inelastic scattering of a charged lepton off a hadron proceeds by one-photon exchange (there is no $Z$-exchange in this category); the structure functions are the quark and gluon distributions.
+At momentum transfer $Q\gg\Lambda_{\mathrm{QCD}}$, the photon wavelength $1/Q$ resolves individual quarks and leptons; the coupling $2\pi\alpha_u(Q)$ is small and runs slowly upward. Deep inelastic scattering of a charged lepton off a hadron proceeds by one-photon exchange (there is no $Z$-exchange in this category); the structure functions are the quark and gluon distributions.
 
 **No weak probe.** The neutral-current and charged-current exchanges of the Standard Model are deleted; the only electroweak-like probe is the photon. Consequently the structure functions are purely electromagnetic: the photon couples to $Q_f^2$ (in the cross-section), and there are no parity-violating structure functions from $Z$ exchange, no $W$-exchange charged-current processes, and no neutrino scattering (no neutrinos).
 
-**Photon splitting and resolved photon.** At short distances the photon can fluctuate into a $q\bar q$ pair (or a lepton pair) with probability order $\alpha$, giving the resolved-photon contribution: the photon's parton content is
+**Photon splitting and resolved photon.** At short distances the photon can fluctuate into a $q\bar q$ pair (or a lepton pair) with probability order $2\pi\alpha_u$, giving the resolved-photon contribution: the photon's parton content is
 $$
 \gamma\to q\bar q,\qquad \gamma\to\ell^+\ell^-,
 $$
-with splitting functions proportional to $\alpha\,N_cQ_q^2$. This is a QED effect (order $e^2$); asymptotically free QCD radiation dresses the pair. The photon remains massless and has no self-interaction; its splitting is the leading QED source of hadronic-like fluctuations in the photon.
+with splitting functions proportional to $2\pi\alpha_u\,N_cQ_q^2$. This is a QED effect (order $e^2$); asymptotically free QCD radiation dresses the pair. The photon remains massless and has no self-interaction; its splitting is the leading QED source of hadronic-like fluctuations in the photon.
 
 ## Partons and the Parton Model
 
@@ -36,11 +36,11 @@ $$
 =\sum_{i}\int_0^1\mathrm dx\,f_{i/H}(x,\mu)\,f_{i/\ell}(y,\mu)\,\mathrm d\hat\sigma_{\ell i\to\ell i}(Q^2,\mu)
 +\text{photon-splitting terms}.
 $$
-The hard subprocess is computed in perturbation theory with $\alpha_s(\mu)$ and $\alpha(\mu)$ at the hard scale $\mu\sim Q$; the PDFs contain the non-perturbative long-distance physics and are universal. The $Q^2$ dependence of the PDFs is given by the DGLAP equations with splitting functions depending on $\alpha_s$ (and, for the photon's parton content and the lepton PDFs, on $\alpha$).
+The hard subprocess is computed in perturbation theory with $\alpha_s(\mu)$ and $2\pi\alpha_u(\mu)$ at the hard scale $\mu\sim Q$; the PDFs contain the non-perturbative long-distance physics and are universal. The $Q^2$ dependence of the PDFs is given by the DGLAP equations with splitting functions depending on $\alpha_s$ (and, for the photon's parton content and the lepton PDFs, on $2\pi\alpha_u$).
 
-**Asymptotic freedom input.** The hard subprocess uses $\alpha_s(Q)\ll1$ because $b_0=7>0$; the soft PDFs are non-perturbative but their evolution is perturbative. The photon coupling at $Q$ is $\alpha(Q)$ from the QED beta function $b_{\mathrm{em}}=32/3$ (with all nine species active) or the appropriate threshold value.
+**Asymptotic freedom input.** The hard subprocess uses $\alpha_s(Q)\ll1$ because $b_0=7>0$; the soft PDFs are non-perturbative but their evolution is perturbative. The photon coupling at $Q$ is $2\pi\alpha_u(Q)$ from the QED beta function $b_{\mathrm{em}}=32/3$ (with all nine species active) or the appropriate threshold value.
 
-**Jets and fragmentation.** Quarks and gluons produced at high $Q$ hadronise into jets; the jet cross-section is calculable in perturbation theory with $\alpha_s(Q)$, and the fragmentation functions obey DGLAP-like evolution with the same $\alpha_s$. Photons produced in hard scattering (prompt photons) can be isolated; the photon fragmentation contribution is order $\alpha$ (or $\alpha/\alpha_s$ depending on the process) and involves the photon's splitting functions.
+**Jets and fragmentation.** Quarks and gluons produced at high $Q$ hadronise into jets; the jet cross-section is calculable in perturbation theory with $\alpha_s(Q)$, and the fragmentation functions obey DGLAP-like evolution with the same $\alpha_s$. Photons produced in hard scattering (prompt photons) can be isolated; the photon fragmentation contribution is order $2\pi\alpha_u$ (or $2\pi\alpha_u/\alpha_s$ depending on the process) and involves the photon's splitting functions.
 
 ## The Wilson Line
 
@@ -63,9 +63,9 @@ f_{q/H}(x,\mu)
 \langle H(P)|\bar q(\xi^-)\Bigl(i\sum_\mu n_\mu L_{e_\mu}R_{\vec e_{\mathrm{spt}(\mu)}}\Bigr)\,
 \mathcal W(\xi^-,0)\,q(0)|H(P)\rangle,
 $$
-with $\mathcal W$ the colour (and, when the quark field carries electric charge, the electromagnetic) Wilson line; the renormalisation scale is $\mu$, and the $\overline{\mathrm{MS}}$ matching subtracts the collinear divergences. The gluon PDF is the analogous matrix element of $G^a_{\mu\nu}$ with a Wilson line in the adjoint representation; The photon can also be treated as a resolved parton with its own distribution in an electron or hadron, governed by QED splitting functions; in the hadron the photon distribution is induced by the quarks' electric charges at order $\alpha$ and is small. The Wilson line makes each definition gauge invariant and removes the dependence on the gauge choice for the light-like direction.
+with $\mathcal W$ the colour (and, when the quark field carries electric charge, the electromagnetic) Wilson line; the renormalisation scale is $\mu$, and the $\overline{\mathrm{MS}}$ matching subtracts the collinear divergences. The gluon PDF is the analogous matrix element of $G^a_{\mu\nu}$ with a Wilson line in the adjoint representation; The photon can also be treated as a resolved parton with its own distribution in an electron or hadron, governed by QED splitting functions; in the hadron the photon distribution is induced by the quarks' electric charges at order $2\pi\alpha_u$ and is small. The Wilson line makes each definition gauge invariant and removes the dependence on the gauge choice for the light-like direction.
 
-**Gauge invariance and the soft sector.** The Wilson line is the same object that appears in the definition of transverse-momentum-dependent PDFs (with a more intricate path) and in the soft function of factorisation theorems; its renormalisation introduces the cusp anomalous dimension, which depends on the representation (colour and electric charge) and on $\alpha_s$ and $\alpha$. The electromagnetic contribution is suppressed by $\alpha$ relative to $\alpha_s$ for colour cusp, but it is present and combines with the colour piece in the exponentiation of soft gluons and photons.
+**Gauge invariance and the soft sector.** The Wilson line is the same object that appears in the definition of transverse-momentum-dependent PDFs (with a more intricate path) and in the soft function of factorisation theorems; its renormalisation introduces the cusp anomalous dimension, which depends on the representation (colour and electric charge) and on $\alpha_s$ and $2\pi\alpha_u$. The electromagnetic contribution is suppressed by $2\pi\alpha_u$ relative to $\alpha_s$ for colour cusp, but it is present and combines with the colour piece in the exponentiation of soft gluons and photons.
 
 ## The Short-Wavelength Table
 
@@ -73,27 +73,27 @@ with $\mathcal W$ the colour (and, when the quark field carries electric charge,
 |---|---|---|---|
 | Photon probe | one-photon exchange; resolves quarks/leptons | $eQ_i$ | $\mathrm{U}(1)_{\mathrm{em}}$ |
 | Quark/gluon parton | asymptotically free at $Q\gg\Lambda$ | $\alpha_s(Q)$ | colour $\mathrm{SU}(3)$ |
-| Photon splitting | $\gamma\to q\bar q,\ell^+\ell^-$ | $\alpha$ | QED |
+| Photon splitting | $\gamma\to q\bar q,\ell^+\ell^-$ | $2\pi\alpha_u$ | QED |
 | Quark PDF | bilinear + Wilson line matrix element | $\alpha_s(\mu)$ evolution | colour + EM Wilson lines |
 | Gluon PDF | field-strength bilinear + adjoint Wilson line | $\alpha_s(\mu)$ | colour |
-| Resolved photon PDF | photon's parton content | $\alpha$ splitting | QED |
-| Hard subprocess | partonic cross-section | $\alpha_s(Q),\alpha(Q)$ | both |
+| Resolved photon PDF | photon's parton content | $2\pi\alpha_u$ splitting | QED |
+| Hard subprocess | partonic cross-section | $\alpha_s(Q),2\pi\alpha_u(Q)$ | both |
 
 **Absence.** No $Z$-exchange structure functions, no $W$-exchange charged current, no neutrino probe, no scalar-mediated process.
 
 ## Checks
 
-**Asymptotic freedom.** $\alpha_s(Q)\ll1$ for $Q\gg\Lambda_{\mathrm{QCD}}$ with $b_0=7$; the hard subprocess is perturbative. The photon coupling $\alpha(Q)$ is small and grows slowly (\b_em=32/3 with all species active).
+**Asymptotic freedom.** $\alpha_s(Q)\ll1$ for $Q\gg\Lambda_{\mathrm{QCD}}$ with $b_0=7$; the hard subprocess is perturbative. The photon coupling $2\pi\alpha_u(Q)$ is small and grows slowly (\b_em=32/3 with all species active).
 
 **Gauge invariance of the PDF.** The operator $\bar q(x)\Gamma\mathcal W(x,y)q(y)$ is invariant under local $\mathrm{SU}(3)_c$ and $\mathrm{U}(1)_{\mathrm{em}}$; the Wilson line transformation cancels the fields' transformations exactly because the gauge fields enter with $g_sT^a$ and $eQ_f$.
 
-**Only photon exchange.** No $Z$ or $W$ appears in the probe or in the splitting functions; no neutrino in the resolved content; the photon splitting is $O(\alpha)$ and involves $q\bar q$ and $\ell^+\ell^-$.
+**Only photon exchange.** No $Z$ or $W$ appears in the probe or in the splitting functions; no neutrino in the resolved content; the photon splitting is $O(2\pi\alpha_u)$ and involves $q\bar q$ and $\ell^+\ell^-$.
 
-**Wilson line representations.** Fundamental for quark bilinears, adjoint for gluon operators, phase for charged leptons; the colour cusp anomalous dimension scales with $C_F$ or $C_A$, the electromagnetic cusp with $Q_i^2\alpha$, both present.
+**Wilson line representations.** Fundamental for quark bilinears, adjoint for gluon operators, phase for charged leptons; the colour cusp anomalous dimension scales with $C_F$ or $C_A$, the electromagnetic cusp with $Q_i^4\pi\alpha_u$, both present.
 
 ## Summary
 
-At short wavelengths $Q\gg\Lambda_{\mathrm{QCD}}$, QCD+QED is asymptotically free partons probed by a pointlike photon: only one-photon exchange exists (no $Z$, $W$ or neutrino), and the hard cross-sections factorise into partonic subprocesses times PDFs. The photon can itself split into $q\bar q$ or $\ell^+\ell^-$ at order $\alpha$, giving resolved-photon contributions. Gauge-invariant quark and gluon distributions require Wilson lines carrying the colour (and electromagnetic) gauge connections; the colour and electric cusp anomalous dimensions follow. The running couplings at the hard scale are $\alpha_s(Q)$ with $b_0=7$ and $\alpha(Q)$ with $b_{\mathrm{em}}=32/3$.
+At short wavelengths $Q\gg\Lambda_{\mathrm{QCD}}$, QCD+QED is asymptotically free partons probed by a pointlike photon: only one-photon exchange exists (no $Z$, $W$ or neutrino), and the hard cross-sections factorise into partonic subprocesses times PDFs. The photon can itself split into $q\bar q$ or $\ell^+\ell^-$ at order $2\pi\alpha_u$, giving resolved-photon contributions. Gauge-invariant quark and gluon distributions require Wilson lines carrying the colour (and electromagnetic) gauge connections; the colour and electric cusp anomalous dimensions follow. The running couplings at the hard scale are $\alpha_s(Q)$ with $b_0=7$ and $2\pi\alpha_u(Q)$ with $b_{\mathrm{em}}=32/3$.
 
 ## Extended Review: Derivation, Limits, and Consistency
 
@@ -105,13 +105,13 @@ For the non-relativistic corner the expansion parameter is the typical velocity 
 
 Thresholds are places where the active species list changes. At each charged-fermion mass the vacuum polarisation changes its logarithmic slope; at each quark mass the colour beta coefficient changes by $-\tfrac23$ when a new flavour is added above threshold; at $\Lambda_{\mathrm{QCD}}$ the quark-gluon description is replaced by a hadronic effective theory. Matching conditions require continuity of physical amplitudes, not necessarily continuity of a particular subtraction-scheme coupling beyond leading order. The article records leading-order jumps and marks finite matching constants as higher-order corrections. $\Lambda_{\mathrm{QCD}}$ itself is generated by dimensional transmutation, not a parameter of the fundamental density.
 
-Power counting also controls the error estimate. A corner result is trustworthy only when the neglected operator is higher order in the expansion parameter and its coefficient is not enhanced by a large logarithm or a non-perturbative matrix element. Colour-Coulomb bound states have $\alpha_s$ small at short distances but non-perturbative corrections at the confinement scale; electromagnetic bound states have $\alpha$ small and are under excellent perturbative control; the long-distance confining potential is non-perturbative and cannot be obtained from a finite-order quark-gluon expansion. The article states which parts of its result are perturbative corner numbers, which are exact consequences of symmetry or gauge invariance, and which are model-dependent inputs such as a condensate or a hadronic matrix element.
+Power counting also controls the error estimate. A corner result is trustworthy only when the neglected operator is higher order in the expansion parameter and its coefficient is not enhanced by a large logarithm or a non-perturbative matrix element. Colour-Coulomb bound states have $\alpha_s$ small at short distances but non-perturbative corrections at the confinement scale; electromagnetic bound states have $2\pi\alpha_u$ small and are under excellent perturbative control; the long-distance confining potential is non-perturbative and cannot be obtained from a finite-order quark-gluon expansion. The article states which parts of its result are perturbative corner numbers, which are exact consequences of symmetry or gauge invariance, and which are model-dependent inputs such as a condensate or a hadronic matrix element.
 
 The effective-theory logic is the same in every corner: match, run, and expand. Matching fixes the Wilson coefficients at the hard scale by requiring equality of amplitudes; running evolves them to the soft scale using the anomalous dimensions of the retained operators; expanding in the small parameter truncates the operator tower to the desired order. In QCD+QED the matching can involve both couplings, and an operator that is colour-neutral can still be charged under electromagnetism, so the two anomalous dimensions must be kept separate unless a symmetry relates them. The photon's abelian Ward identity often simplifies the electromagnetic matching, while the colour matching requires the usual non-abelian considerations.
 
 The corners also illustrate the difference between a parameter and a computed coefficient. The Wilson coefficients of the effective theory are not new parameters of QCD+QED; they are functions of $g_s$, $e$, the nine masses, and $\theta_{\mathrm{QCD}}$, computed by matching. A corner article that lists a coefficient such as the Euler–Heisenberg coefficient, the colour-Coulomb potential, or a hyperfine splitting is therefore reporting a derived number. If the coefficient depends on a non-perturbative matrix element such as a condensate or a decay constant, the article labels it as an input from the confined sector rather than as a perturbative prediction. This labelling is the main safeguard against overstating what the corner has computed.
 
-The photon interacts through the electromagnetic current $J^\mu=\sum_\psi eQ_\psi\bar\psi\mathbf{g}_\mu\psi$, so the deep-inelastic structure functions are matrix elements of products of this current. Because quarks carry colour, a gauge-invariant operator cannot be a bare bilinear $\bar q(x)\mathbf{g}_\mu q(0)$; it requires a Wilson line $\mathcal W(x,0)=\mathcal P\exp[ig_s\int_0^xT^aG^a_\mu dz^\mu]$ connecting the two points, which makes the operator invariant under both colour and electromagnetic gauge transformations. In a physical gauge the Wilson line becomes a simple transverse gauge link. The hard coefficient functions are expanded in $\alpha_s(Q)$ and $\alpha(Q)$; because $\alpha_s$ decreases at high $Q$, the partonic calculation is reliable, while the parton distribution functions are non-perturbative matrix elements matched at a low scale and evolved with DGLAP. The photon can also split into a quark–antiquark pair at order $e^2$, giving photon-initiated contributions suppressed by $\alpha$. There is no $Z$ or $W$ exchange and no weak charge; the only neutral vector probe is the photon. The Wilson line carries only colour, because the photon is a colour singlet and the bilinear already carries the electric charge through $Q_\psi$.
+The photon interacts through the electromagnetic current $J^\mu=\sum_\psi eQ_\psi\bar\psi\mathbf{g}_\mu\psi$, so the deep-inelastic structure functions are matrix elements of products of this current. Because quarks carry colour, a gauge-invariant operator cannot be a bare bilinear $\bar q(x)\mathbf{g}_\mu q(0)$; it requires a Wilson line $\mathcal W(x,0)=\mathcal P\exp[ig_s\int_0^xT^aG^a_\mu dz^\mu]$ connecting the two points, which makes the operator invariant under both colour and electromagnetic gauge transformations. In a physical gauge the Wilson line becomes a simple transverse gauge link. The hard coefficient functions are expanded in $\alpha_s(Q)$ and $2\pi\alpha_u(Q)$; because $\alpha_s$ decreases at high $Q$, the partonic calculation is reliable, while the parton distribution functions are non-perturbative matrix elements matched at a low scale and evolved with DGLAP. The photon can also split into a quark–antiquark pair at order $e^2$, giving photon-initiated contributions suppressed by $2\pi\alpha_u$. There is no $Z$ or $W$ exchange and no weak charge; the only neutral vector probe is the photon. The Wilson line carries only colour, because the photon is a colour singlet and the bilinear already carries the electric charge through $Q_\psi$.
 
 ### Consistency Audit
 
@@ -126,7 +126,7 @@ The photon interacts through the electromagnetic current $J^\mu=\sum_\psi eQ_\ps
 
 The first test of a corner result is matching to the full theory at the boundary of the expansion. At the heavy scale the corner amplitude must approach the full tree or one-loop amplitude; at the light scale the effective theory must reproduce the same low-energy scattering lengths, potentials, or thermodynamic functions after heavy fields are integrated out. A mismatch signals an omitted operator or a wrong matching coefficient. The article's equations include leading matching relations so continuity can be checked order by order.
 
-The second test is the small-parameter hierarchy. In QCD+QED there are two couplings, $\alpha_s$ and $\alpha$, and several mass ratios such as $m_e/m_\mu$, $m_e/\Lambda_{\mathrm{QCD}}$, and $m_Q/\Lambda_{\mathrm{QCD}}$. A corner expansion must specify which ratio is small. In the perturbative high-energy corner $\alpha_s$ and $\alpha$ are both small; in the non-relativistic corner the velocity is small while $\alpha_s$ may be order one at the binding scale; in the decoupling corner $E/M$ is small and the coupling at $M$ is perturbative if $M$ is heavy enough. Confusing these hierarchies is the most common source of overstatement.
+The second test is the small-parameter hierarchy. In QCD+QED there are two couplings, $\alpha_s$ and $2\pi\alpha_u$, and several mass ratios such as $m_e/m_\mu$, $m_e/\Lambda_{\mathrm{QCD}}$, and $m_Q/\Lambda_{\mathrm{QCD}}$. A corner expansion must specify which ratio is small. In the perturbative high-energy corner $\alpha_s$ and $2\pi\alpha_u$ are both small; in the non-relativistic corner the velocity is small while $\alpha_s$ may be order one at the binding scale; in the decoupling corner $E/M$ is small and the coupling at $M$ is perturbative if $M$ is heavy enough. Confusing these hierarchies is the most common source of overstatement.
 
 The third test is symmetry and anomaly content of the effective theory. Integrating out a heavy fermion can generate local operators such as the Euler–Heisenberg four-photon term or higher-dimension colour operators, but it cannot change the gauge group or the anomaly coefficient of retained massless fields. Anomaly matching requires the effective theory to reproduce the full anomaly of the light content; the Wess–Zumino–Witten term in the hadronic theory is the classic example. The article states where anomaly matching fixes a coefficient and where a non-perturbative matrix element remains an input.
 

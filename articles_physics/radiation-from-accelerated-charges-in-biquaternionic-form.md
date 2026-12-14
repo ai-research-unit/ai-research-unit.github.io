@@ -152,7 +152,7 @@ This is the central object of the retarded theory. Its scalar part is the scalar
 $$
 \tilde{A}_{\Phi} = i\,a'_t\,e_t + \vec A,
 \qquad
-\xi_{\mathrm{scp}} = \frac{ϙ}{4\pi\epsilon D}, \qquad
+\xi_{\mathrm{scp}} = \frac{ϙ}{\epsilon D}, \qquad
 \vec A = \frac{\mu ϙ\,\vec v}{4\pi D} = \frac{\vec v}{c^2}\,\xi_{\mathrm{scp}} .
 $$
 
@@ -265,10 +265,10 @@ $$
 with
 
 $$
-\boxed{\;\vec E_v = \frac{ϙ}{4\pi\epsilon}\,
+\boxed{\;\vec E_v = \frac{ϙ}{\epsilon}\,
 \frac{(\operatorname{sech}^{2}\theta_{\mathrm{rap}})\left(\vec u_R - \vec v\right)}{\kappa^3 R^2},
 \qquad
-\vec E_a = \frac{ϙ}{4\pi\epsilon c}\,
+\vec E_a = \frac{ϙ}{\epsilon c}\,
 \frac{\vec u_R\times\left[\left(\vec u_R - \vec v\right)\times\,\frac{d(\vec v)}{dt'_{\mathrm{ret}}}\right]}{\kappa^3 R}\;}
 $$
 
@@ -293,7 +293,7 @@ The field $\tilde{F}_v$ depends only on the position and velocity of the charge 
 The factor $\operatorname{sech}^{2}\theta_{\mathrm{rap}}=1-\tanh^{2}\theta_{\mathrm{rap}}=\operatorname{sech}^{2}\theta_{\mathrm{rap}}$ makes $\vec E_v$ a **contracted** Coulomb field: at $\vec v = 0$ it reduces to the ordinary Coulomb field
 
 $$
-\vec E_v \;\xrightarrow{\ \vec v=0\ }\; \frac{ϙ}{4\pi\epsilon}\frac{\vec u_R}{R^2},
+\vec E_v \;\xrightarrow{\ \vec v=0\ }\; \frac{ϙ}{\epsilon}\frac{\vec u_R}{R^2},
 $$
 
 in agreement with the static solution of the Maxwell article, and in general the $\operatorname{sech}^{2}\theta_{\mathrm{rap}}$ factor and the replacement $\vec u_R\to\vec u_R-\vec v$ are precisely the Lorentz contraction of the Coulomb field in the direction of motion. The magnetic field is the accompanying $\vec u_R\times\vec E_v$; the whole structure is the boosted static field of the charge.
@@ -309,7 +309,7 @@ while the first is positive:
 $$
 I_{1,v} = \vec E_v^2 - c^2\vec B_v^2
 = (\vec u_R\cdot\vec E_v)^2
-= \left(\frac{ϙ}{4\pi\epsilon}\frac{\operatorname{sech}^{2}\theta_{\mathrm{rap}}}{\kappa^2 R^2}\right)^{\!2} > 0 .
+= \left(\frac{ϙ}{\epsilon}\frac{\operatorname{sech}^{2}\theta_{\mathrm{rap}}}{\kappa^2 R^2}\right)^{\!2} > 0 .
 $$
 
 The biquaternion norm of $\tilde{F}_v$ is therefore nonzero, $\langle\tilde{F}_v\rangle_{\natural} = -\epsilon(I_{1,v} + 2ic\,I_{2,v}) = -\epsilon I_{1,v} \neq 0$, and $\tilde{F}_v$ is not a zero divisor. In the classification of the invariants article it is a field of **electric type**: there is a frame (the rest frame of the charge) in which the magnetic field vanishes and the field is purely electric. This is the algebraic statement that the velocity field is bound to the charge: at any event it can be reduced to a purely electric Coulomb field by passing to the instantaneous rest frame of the charge.
@@ -506,7 +506,7 @@ the general self-interaction force is obtained in closed form with limits that r
 
 The construction above is the declared foundation for two downstream exercises, and it is worth recording explicitly which parts each one uses.
 
-*Exercise: The Electromagnetic Field of a Uniformly Moving Charge* is the case of vanishing acceleration. Setting $\frac{d(\vec v)}{dt'_{\mathrm{ret}}} = 0$ in the field formulas of the section "The Field of the Retarded Potential" leaves $\tilde{F} = \tilde{F}_v$; the exercise is then the evaluation of $\vec E_v = \frac{ϙ}{4\pi\epsilon}\frac{(\operatorname{sech}^{2}\theta_{\mathrm{rap}})(\vec u_R-\vec v)}{\kappa^3R^2}$ and $\vec B_v = \vec u_R\times\vec E_v$, and the identification of the result as the Heaviside ellipsoid field, equivalently as the boost of the Coulomb field. The pieces needed are the Liénard–Wiechert potential of "The Retarded Null Biquaternion" and the velocity field of "The Velocity Field".
+*Exercise: The Electromagnetic Field of a Uniformly Moving Charge* is the case of vanishing acceleration. Setting $\frac{d(\vec v)}{dt'_{\mathrm{ret}}} = 0$ in the field formulas of the section "The Field of the Retarded Potential" leaves $\tilde{F} = \tilde{F}_v$; the exercise is then the evaluation of $\vec E_v = \frac{ϙ}{\epsilon}\frac{(\operatorname{sech}^{2}\theta_{\mathrm{rap}})(\vec u_R-\vec v)}{\kappa^3R^2}$ and $\vec B_v = \vec u_R\times\vec E_v$, and the identification of the result as the Heaviside ellipsoid field, equivalently as the boost of the Coulomb field. The pieces needed are the Liénard–Wiechert potential of "The Retarded Null Biquaternion" and the velocity field of "The Velocity Field".
 
 *Exercise: The Electromagnetic Field of a Moving Charge* is the general case. It uses the full Liénard–Wiechert potential, the field split $\tilde{F} = \tilde{F}_v + \tilde{F}_a$ of "The Field of the Retarded Potential", and the two component expressions of "The Velocity Field" and "The Acceleration Field as the Radiation Field". The exercise is then the evaluation of both parts for a specified worldline, and the demonstration that the far-zone field is the radiation field alone.
 
@@ -517,7 +517,7 @@ The construction above is the declared foundation for two downstream exercises, 
 2. **The four-velocity norms.** $\langle\tilde V_{\Phi}/\cosh\theta_{\mathrm{rap}}\rangle_{\natural}=-1+\vec v^2=-c^2(\operatorname{sech}^{2}\theta_{\mathrm{rap}})=-c^2\operatorname{sech}^{2}\theta_{\mathrm{rap}}=-c^2/\cosh^{2}\theta_{\mathrm{rap}}$, and $\cosh^{2}\theta_{\mathrm{rap}}$ times it is $\langle\tilde V_{\Phi}\rangle_{\natural}=-1$.
 3. **The denominator.** $\mathrm{Sc}((\tilde V_{\Phi}/\cosh\theta_{\mathrm{rap}})(iR\,e_t+\vec R)^{\natural})=(ic)(iR)-\vec v\cdot(-\vec R)=-cR+\vec v\cdot\vec R=-cD$.
 4. **The invariant distance.** $\mathrm{Sc}((\tilde V_{\Phi}/ic)(iR\,e_t+\vec R)^{\natural})=\cosh\theta_{\mathrm{rap}}(iR)-(-i\cosh\theta_{\mathrm{rap}}\vec v)\cdot(-\vec R)=i\cosh\theta_{\mathrm{rap}} D$, so $\zeta=-i(i\cosh\theta_{\mathrm{rap}} D)=\cosh\theta_{\mathrm{rap}} D$.
-5. **The potential's two forms.** $\vec A=\muϙ\vec v/(4\pi D)$ and $\vec A=(\vec v^2)\xi_{\mathrm{scp}}$ agree because $\epsilon c^2=1/\mu$ turns $ϙ/(4\pi\epsilon c^2D)$ into $\muϙ/(4\pi D)$.
+5. **The potential's two forms.** $\vec A=\muϙ\vec v/(4\pi D)$ and $\vec A=(\vec v^2)\xi_{\mathrm{scp}}$ agree because $\epsilon c^2=1/\mu$ turns $ϙ/(\epsilon c^2D)$ into $\muϙ/(4\pi D)$.
 6. **The idempotent.** $\sigma^2=\tfrac14(e_t+2i\vec u+\vec u^2)=\tfrac12(e_t+i\vec u)=\sigma$ since $\vec u^2=-e_t$, and $\sigma\sigma^{\natural}=\tfrac14(e_t+\vec u^2)=0$.
 7. **The spinor square.** $B^2=(\cosh^2\tfrac{\theta_{\mathrm{rap}}}{2}+\sinh^2\tfrac{\theta_{\mathrm{rap}}}{2})-2i\sinh\tfrac{\theta_{\mathrm{rap}}}{2}\cosh\tfrac{\theta_{\mathrm{rap}}}{2}\vec u_{\mathrm{rap}}=\cosh\theta_{\mathrm{rap}}-i\sinh\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}}$, so $icB^2=i\,\cosh\theta_{\mathrm{rap}}+\cosh\theta_{\mathrm{rap}}\vec v=\tilde V_{\Phi}$ with $\sinh\theta_{\mathrm{rap}}=\cosh\theta_{\mathrm{rap}}\tanh\theta_{\mathrm{rap}}$.
 8. **The velocity field.** $I_{1,v}=\vec E_v^2-c^2\vec B_v^2=\vec E_v^2-|\vec u_R\times\vec E_v|^2=(\vec u_R\cdot\vec E_v)^2$, positive and vanishing only where the field is radial.

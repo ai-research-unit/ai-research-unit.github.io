@@ -68,7 +68,7 @@ The measured range. At HERA, $E_e=8.986\times10^{-19}$ against $E_p=3.000\times1
 **The cross section factorises into a lepton tensor and a hadron tensor.** With $L_{\imath\jmath}=2\left(2\pi\nu_{\imath} k'_{\jmath}+2\pi\nu_{\jmath} k'_{\imath}-g_{\imath\jmath}k\cdot k'\right)$ for an unpolarised lepton, the cross section is the contraction of $L$ with $W$, and carrying out the contraction leaves two independent coefficients:
 
 $$
-\frac{d^2\sigma}{dx\,dQ^2}=\frac{4\pi\alpha^2}{xQ^4}\left[\left(1-y-\frac{M^2x^2y^2}{Q^2}\right)F_2(x,Q^2)+y^2x\,F_1(x,Q^2)\right] ,
+\frac{d^2\sigma}{dx\,dQ^2}=\frac{16\pi^3\alpha_u^2}{xQ^4}\left[\left(1-y-\frac{M^2x^2y^2}{Q^2}\right)F_2(x,Q^2)+y^2x\,F_1(x,Q^2)\right] ,
 $$
 
 and the two coefficients are what the experiment separates. The combination in brackets is the reason a measurement at one $y$ cannot give both functions: two energies are needed, and that is why the Rosenbluth separation exists in elastic scattering and its analogue in deep inelastic scattering is a scan in $y$.
@@ -446,7 +446,7 @@ The framework supplies the null direction, and with it the light-cone decomposit
 | $b_0=11-\tfrac23N_f$ | One-loop coefficient of the running, $\tfrac{25}{3}$ at four flavours |
 | $C_F=\tfrac43$ | Quadratic Casimir of the triplet; the quark's strong charge |
 | $q_n=\int_0^1x^{n-1}q(x)dx$ | The $n$-th moment whose evolution the exponent governs |
-| $\alpha$ | Fine-structure constant; the cross section above carries $\alpha^2$ |
+| $2\pi\alpha_u$ | Fine-structure constant; the cross section above carries $(2\pi\alpha_u)^{2}$ |
 | $S_G$ | Gottfried sum, measured $0.235\pm0.026$ |
 | $\mu_R$, $\mu_F$ | Renormalisation and factorisation scales |
 | $s$ | Lepton–proton centre-of-mass energy squared; $2ME$ fixed target, $4E_eE_p$ collider |

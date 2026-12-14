@@ -60,4 +60,4 @@ Kept: the three-way equivalence with the $g^{2}$ form; the ledger and the edge; 
 
 The body writes the derivative out as $dg/d\ln\mu$ and never as a $\beta$: the sign of a derivative needs no name, and the corpus's earlier articles' $\beta$ is that same derivative with a letter on it.
 
-In $\alpha=g^{2}/4\pi$ the same equivalence reads $b_0>0\iff d\alpha/d\ln\mu<0$, and the two measured comparisons are $1/137.036\to1/128.9$ for electromagnetism against $0.47\to0.118$ for $\mathrm{SU}(3)$. The five $b_0$ values are unchanged: the coefficient belongs to the group and the content, not to the variable.
+In $\alpha=g^{2}/4\pi$ the same equivalence reads $b_0>0\iff d\alpha/d\ln\mu<0$, and the two measured comparisons are $1/861.023\to1/128.9$ for electromagnetism against $0.47\to0.118$ for $\mathrm{SU}(3)$. The five $b_0$ values are unchanged: the coefficient belongs to the group and the content, not to the variable.

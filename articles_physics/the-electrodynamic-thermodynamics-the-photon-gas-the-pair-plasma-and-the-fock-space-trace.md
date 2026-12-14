@@ -35,7 +35,7 @@ with the photon's two polarisations and the pair's two spin states counted.
 plasma's transport. It states the two ideal gases, their mixture, and the trace that defines them.
 
 **Standing.** The conventions are those of *Algebra and Element Conventions*: the metric is $\delta_{\imath\jmath}$
-with four $+1$, the weight is $\varepsilon=(1,-1,-1,-1)$, the measure is $\mathrm d^4r_\Phi$ with the temporal slot already a length, and the charge is $ϙ$ with $ϙ^{2}/(4\pi)=\alpha$. The thermal weight carries the temperature, and the
+with four $+1$, the weight is $\varepsilon=(1,-1,-1,-1)$, the measure is $\mathrm d^4r_\Phi$ with the temporal slot already a length, and the charge is $ϙ$ with $ϙ^{2}/(4\pi)=2\pi\alpha_u$. The thermal weight carries the temperature, and the
 mode count uses the unit cell of phase space: one state occupies the unit phase-space volume, and a quantum carries the
 action $h$.
 
@@ -245,8 +245,8 @@ case is the cosmology's, and the corpus treats it there.
 
 **The trace anomaly's thermal reading.** The trace anomaly is a zero-temperature statement, but it survives at finite
 temperature as a contribution to the pressure's deviation from $\varepsilon/3$. The deviation is of order
-$\alpha^{2}(T)^{4}/m^{4}$ in the low-temperature expansion, and it is the thermal Euler–Heisenberg term. At
-$T=m_e$ its relative size is $\alpha^{2}=(1/137)^{2}=5.3\times10^{-5}$, and it falls as $(T/m_e)^{4}$.
+$(2\pi\alpha_u)^{2}(T)^{4}/m^{4}$ in the low-temperature expansion, and it is the thermal Euler–Heisenberg term. At
+$T=m_e$ its relative size is $(2\pi\alpha_u)^2=5.3\times10^{-5}$, and it falls as $(T/m_e)^{4}$.
 The category does not compute it here; it states where it comes from.
 
 ## The Degenerate Limit: Two Numbers Where One Was Enough
@@ -321,7 +321,7 @@ $g_*=5.5$ and the photon's two polarisations are one part in $5.5$ of the total.
 11. The threshold. $2m_e=3.340\times10^{-23}$; $3.351\times10^{-23}$, with suppression from $1.670\times10^{-23}$.
 12. The freeze-out. $T\sim8.169\times10^{-25}$; $e^{-20}=2.06\times10^{-9}$.
 13. The mixture. $g_*=2+\frac78\times4=5.5$; $\varepsilon=2.75\,aT^{4}$.
-14. The residue. $\alpha^{2}(T)^{4}/m^{4}$; $5.3\times10^{-5}$ relative at $T=m_e$.
+14. The residue. $(2\pi\alpha_u)^{2}(T)^{4}/m^{4}$; $5.3\times10^{-5}$ relative at $T=m_e$.
 
 ## Summary
 
@@ -332,7 +332,7 @@ species in the massless limit.
 
 The mixture has one temperature in equilibrium, $g_*=5.5$, and $\varepsilon=2.75\,aT^{4}$ above the pair threshold. The
 trace anomaly's thermal residue is the pressure's deviation from $\varepsilon/3$, of order
-$\alpha^{2}(T)^{4}/m^{4}$. Second quantisation changes the statistics, the vacuum energy's convention and the
+$(2\pi\alpha_u)^{2}(T)^{4}/m^{4}$. Second quantisation changes the statistics, the vacuum energy's convention and the
 chemical potentials, and nothing else.
 
 ## Summary of Notation

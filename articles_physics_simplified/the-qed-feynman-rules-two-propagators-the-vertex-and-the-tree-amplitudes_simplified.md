@@ -33,11 +33,11 @@ A fermion leg satisfies $(\mathbf{g}_\mu p_\mu-m)u(p)=0$ with $p^{2}=m^{2}$, an 
 $$
 \mathrm{tr}\,\mathbf 1=4,\qquad
 \mathrm{tr}\,\mathbf{g}_\mu\mathbf{g}_\nu=4\delta_{\mu\nu},\qquad
-\mathrm{tr}\,\mathbf{g}_\mu\mathbf{g}_\nu\mathbf{g}_\alpha\mathbf{g}_\beta
-=4\bigl(\delta_{\mu\nu}\delta_{\alpha\beta}-\delta_{\mu\alpha}\delta_{\nu\beta}
-+\delta_{\mu\beta}\delta_{\nu\alpha}\bigr),
+\mathrm{tr}\,\mathbf{g}_\mu\mathbf{g}_\nu\mathbf{g}_2\pi\alpha_u\mathbf{g}_\beta
+=4\bigl(\delta_{\mu\nu}\delta_{2\pi\alpha_u\beta}-\delta_{\mu2\pi\alpha_u}\delta_{\nu\beta}
++\delta_{\mu\beta}\delta_{\nu2\pi\alpha_u}\bigr),
 $$
-with every odd trace zero; the $4$ is the spinor dimension.  The vertex is $\mathbf{g}_\mu$ and nothing else, so there is no $S_{\mu\nu}q_\nu$ term and the tree magnetic moment is $g=2$; the one-loop correction, outside this table, gives $F_2(0)=\alpha/2\pi$ and $g-2=\alpha/\pi=0.0023193$.
+with every odd trace zero; the $4$ is the spinor dimension.  The vertex is $\mathbf{g}_\mu$ and nothing else, so there is no $S_{\mu\nu}q_\nu$ term and the tree magnetic moment is $g=2$; the one-loop correction, outside this table, gives $F_2(0)=\alpha_u$ and $g-2=2\alpha_u=0.0023193$.
 
 ### 3. The scalar's second vertex
 
@@ -60,24 +60,24 @@ with $s=(p_1+p_2)^{2}$: a coupling squared, a spinor string and a propagator. Tw
 $$
 \overline{\lvert\mathcal M\rvert^{2}}=\frac{2ϙ^{4}(t^{2}+u^{2})}{s^{2}}=ϙ^{4}\bigl(1+\cos^{2}\theta\bigr),
 $$
-the last equality using $t=-s(1-\cos\theta)/2$ and $u=-s(1+\cos\theta)/2$, so that $t^{2}+u^{2}=s^{2}(1+\cos^{2}\theta)/2$. With $\mathrm d\sigma/\mathrm d\Omega=\overline{\lvert\mathcal M\rvert^{2}}/(64\pi^{2}s)$ and $ϙ^{4}=16\pi^{2}\alpha^{2}$,
+the last equality using $t=-s(1-\cos\theta)/2$ and $u=-s(1+\cos\theta)/2$, so that $t^{2}+u^{2}=s^{2}(1+\cos^{2}\theta)/2$. With $\mathrm d\sigma/\mathrm d\Omega=\overline{\lvert\mathcal M\rvert^{2}}/(64\pi^{2}s)$ and $ϙ^{4}=16\pi^{2}(2\pi\alpha_u)^{2}$,
 $$
-\frac{\mathrm d\sigma}{\mathrm d\Omega}=\frac{\alpha^{2}}{4s}\bigl(1+\cos^{2}\theta\bigr),
+\frac{\mathrm d\sigma}{\mathrm d\Omega}=\frac{(2\pi\alpha_u)^{2}}{4s}\bigl(1+\cos^{2}\theta\bigr),
 \qquad
-\sigma=\frac{4\pi\alpha^{2}}{3s},
+\sigma=\frac{16\pi^3\alpha_u^{2}}{3s},
 $$
-and the total into all charged species multiplies by $\sum_fQ_f^{2}=14/3$, giving $56\pi\alpha^{2}/(9s)$.
+and the total into all charged species multiplies by $\sum_fQ_f^{2}=14/3$, giving $56\pi(2\pi\alpha_u)^{2}/(9s)$.
 
 ### 5. The five amplitudes and crossing
 
-Compton, $\gamma e^{-}\to\gamma e^{-}$, is the $s$- and $u$-channel fermion exchange; its spin-summed square is Klein–Nishina, reducing at low energy to the Thomson value $\sigma_{\mathrm T}=8\pi r_e^{2}/3$ with $r_e=ϙ^{2}/(4\pi m)=\alpha/m=6.96\times10^{19}$ and $\sigma_{\mathrm T}=4.05\times10^{40}$. Bhabha, $e^{+}e^{-}\to e^{+}e^{-}$, is the $s$-channel annihilation and the $t$-channel exchange with a relative sign, the $1/t$ the forward peak. Møller, $e^{-}e^{-}\to e^{-}e^{-}$, is the $t$- and $u$-channel exchange with the relative minus of two identical fermions, which reverses the sign of the interference term. Coulomb, $e^{-}Z\to e^{-}Z$, is the $t$-channel photon exchange in the static limit, whose non-relativistic reduction is Rutherford's formula $\mathrm d\sigma/\mathrm d\Omega=(Z\alpha)^{2}/(16E_{\mathrm{kin}}^{2}\sin^{4}(\theta/2))$, multiplied for a spin-$\tfrac12$ electron by the Mott factor $1-v^{2}\sin^{2}(\theta/2)$. Annihilation, $e^{+}e^{-}\to\gamma\gamma$, is the $t$- and $u$-channel fermion exchange, the crossing of Compton, with threshold $\sqrt s\geq2m$.
+Compton, $\gamma e^{-}\to\gamma e^{-}$, is the $s$- and $u$-channel fermion exchange; its spin-summed square is Klein–Nishina, reducing at low energy to the Thomson value $\sigma_{\mathrm T}=8\pi r_e^{2}/3$ with $r_e=ϙ^{2}/(4\pi m)=2\pi\alpha_u/m=6.96\times10^{19}$ and $\sigma_{\mathrm T}=4.05\times10^{40}$. Bhabha, $e^{+}e^{-}\to e^{+}e^{-}$, is the $s$-channel annihilation and the $t$-channel exchange with a relative sign, the $1/t$ the forward peak. Møller, $e^{-}e^{-}\to e^{-}e^{-}$, is the $t$- and $u$-channel exchange with the relative minus of two identical fermions, which reverses the sign of the interference term. Coulomb, $e^{-}Z\to e^{-}Z$, is the $t$-channel photon exchange in the static limit, whose non-relativistic reduction is Rutherford's formula $\mathrm d\sigma/\mathrm d\Omega=(2\pi Z\alpha_u)^{2}/(16E_{\mathrm{kin}}^{2}\sin^{4}(\theta/2))$, multiplied for a spin-$\tfrac12$ electron by the Mott factor $1-v^{2}\sin^{2}(\theta/2)$. Annihilation, $e^{+}e^{-}\to\gamma\gamma$, is the $t$- and $u$-channel fermion exchange, the crossing of Compton, with threshold $\sqrt s\geq2m$.
 
 The invariants obey $s+t+u=\sum_im_i^{2}$, zero in the massless limit, and the five processes are one function of the three. Crossing replaces an outgoing momentum $p$ by an incoming $-p$ and flips $u\leftrightarrow v$: the amplitude does not change, only the region of the Mandelstam plane, so one computation produces four processes.
 
 ## What the Article Does Not Claim
 
 - It does not evaluate a loop, renormalise, or include a counterterm, a running coupling or a resummed propagator.
-- It does not contain the numbers $g-2$, the running of $\alpha$ or the Uehling correction; each is a one-loop correction to a line or vertex fixed here at tree.
+- It does not contain the numbers $g-2$, the running of $2\pi\alpha_u$ or the Uehling correction; each is a one-loop correction to a line or vertex fixed here at tree.
 - It does not go beyond tree order: a reader who uses these rules at a loop and finds a divergence has used them outside their order.
 
 ## Five-Sentence Summary
@@ -85,7 +85,7 @@ The invariants obey $s+t+u=\sum_im_i^{2}$, zero in the massless limit, and the f
 1. Two propagators and one vertex — plus the scalar's two — are read off the density's quadratic and cubic parts, and the angle's $2\pi$ multiplies each vertex.
 2. The photon propagator carries $\xi$, the fermion propagator is the Dirac inverse, and the vertex is $-iϙ\mathbf{g}_\mu Q$.
 3. External legs are $u,\bar u,v,\bar v,\epsilon$; the spin sums give Dirac traces, the trace table and tree $g=2$.
-4. The worked $e^{+}e^{-}\to\mu^{+}\mu^{-}$ amplitude gives $\overline{\lvert\mathcal M\rvert^{2}}=ϙ^{4}(1+\cos^{2}\theta)$ and $\sigma=4\pi\alpha^{2}/(3s)$, times $14/3$ for all species.
+4. The worked $e^{+}e^{-}\to\mu^{+}\mu^{-}$ amplitude gives $\overline{\lvert\mathcal M\rvert^{2}}=ϙ^{4}(1+\cos^{2}\theta)$ and $\sigma=16\pi^3\alpha_u^{2}/(3s)$, times $14/3$ for all species.
 5. Compton, Bhabha, Møller, Coulomb and pair annihilation are two diagrams each, one analytic function of $s,t,u$ under crossing, and the rules contain no loop.
 
 ## One-Sentence Version

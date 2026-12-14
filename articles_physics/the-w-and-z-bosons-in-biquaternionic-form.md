@@ -82,7 +82,7 @@ The electromagnetic coupling is the combination that the unbroken generator carr
 $$
 e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W ,
 \qquad
-\alpha=\frac{e^2}{4\pi},
+\alpha_u=e^2/(\epsilon_0hc_0)=1/861.023,
 $$
 and the Fermi constant fixes the scale,
 $$

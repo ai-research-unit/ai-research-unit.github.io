@@ -68,7 +68,7 @@ themselves.
 
 **The correction stated plainly.** The row's phrase "with no loop there is no decay" is too strong. The correct
 statement is: with no vertex there is no decay, and the loop corner keeps the vertices. The widths are a property of
-the content at tree level, and the loop shifts them by a correction of order $\alpha_s/\pi$ or $\alpha/\pi$.
+the content at tree level, and the loop shifts them by a correction of order $\alpha_s/\pi$ or $2\alpha_u$.
 
 **What the loop corner does to a width.** It corrects it. The hadronic width of the $Z$ receives a QCD correction
 that multiplies the tree value by $1+\alpha_s/\pi$ to leading order, with an order-one coefficient, so the strong

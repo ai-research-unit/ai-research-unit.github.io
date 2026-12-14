@@ -55,7 +55,7 @@ a propagator and not about an observable.
 
 ## The Confinement Transition
 
-**What happens.** As the temperature falls through a few hundred MeV the plasma ceases to be the right description: the
+**What happens.** As the temperature falls through a scale of order $10^{-21}$ the plasma ceases to be the right description: the
 thermodynamic quantities change rapidly, the coloured degrees of freedom disappear from the spectrum, and the pions
 become the relevant variables.
 

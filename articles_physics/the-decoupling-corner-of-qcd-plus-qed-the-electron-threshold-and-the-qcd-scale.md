@@ -7,7 +7,7 @@
 
 **The claim.** In QCD+QED the two scales $m_e$ (the electron threshold, the lightest charged-fermion mass) and $\Lambda_{\mathrm{QCD}}$ (the confinement/chiral scale) separate the theory into regimes described by effective field theories: above all thresholds the full theory is active; crossing a heavy-fermion threshold that fermion decouples and the couplings are matched; below $\Lambda_{\mathrm{QCD}}$ the coloured degrees of freedom are replaced by colour-singlet hadrons and chiral perturbation theory; below $m_e$ the electron and positron are integrated out into the Euler–Heisenberg Lagrangian. The decoupling theorem guarantees that heavy fields leave only local, suppressed operators in the low-energy theory.
 
-**The one-line statement.** As the energy is lowered: heavy quarks and leptons decouple at their masses, the coloured theory becomes hadronic at $\Lambda_{\mathrm{QCD}}$, and the electron/positron decouple at $m_e$ into Euler–Heisenberg operators; in the QCD+QED category $m_e\simeq0.511\ \mathrm{MeV}$ lies well below $\Lambda_{\mathrm{QCD}}\sim200\ \mathrm{MeV}$.
+**The one-line statement.** As the energy is lowered: heavy quarks and leptons decouple at their masses, the coloured theory becomes hadronic at $\Lambda_{\mathrm{QCD}}$, and the electron/positron decouple at $m_e$ into Euler–Heisenberg operators; in the QCD+QED category $m_e\simeq1.6698\times10^{-23}$ lies well below $\Lambda_{\mathrm{QCD}}\sim6.5353\times10^{-21}$.
 
 **Where this sits.** This is the explicit threshold analysis behind [The Threshold Scales of QCD+QED](the-threshold-scales-of-qcd-plus-qed-the-electron-threshold-and-the-qcd-scale.html) and [The Effective Theory of QCD+QED](the-effective-theory-of-qcd-plus-qed-chiral-perturbation-theory-euler-heisenberg-and-the-matching-at-the-decoupling-scale.html); it specialises [The Decoupling Corner of the Standard Model](../articles_physics/the-heavy-sector-below-its-threshold-decoupling-matching-and-the-one-loop.html) to QCD+QED.
 
@@ -26,11 +26,11 @@ c_d^{(d)}(\mu\sim M)
 =\text{(hard contribution of the heavy field)},\qquad
 \mu\frac{\mathrm dc_d^{(d)}}{\mathrm d\mu}=\gamma_d\,c_d^{(d)}
 $$
-with the anomalous dimension of the operator. The heavy field's mass appears only in the matching coefficients and in decoupling shifts of the light couplings; for QCD+QED the largest effects are the shifts of $\alpha_s$ and $\alpha$ across heavy-quark thresholds and the Euler–Heisenberg operators from the electron.
+with the anomalous dimension of the operator. The heavy field's mass appears only in the matching coefficients and in decoupling shifts of the light couplings; for QCD+QED the largest effects are the shifts of $\alpha_s$ and $2\pi\alpha_u$ across heavy-quark thresholds and the Euler–Heisenberg operators from the electron.
 
 **Decoupling of the couplings.** The QED coupling defined in the full theory and in the effective theory below a heavy fermion differ by a matching constant; the beta function changes because the heavy fermion no longer contributes to $b_{\mathrm{em}}$ (and, for quarks, to $b_0$). The relation between the couplings is
 $$
-\alpha^{(n_f-1)}(\mu)=\alpha^{(n_f)}(\mu)\left[1+\frac{\alpha^{(n_f)}(\mu)}{6\pi}\ln\frac{\mu}{M}+\cdots\right]
+2\pi\alpha_u^{(n_f-1)}(\mu)=2\pi\alpha_u^{(n_f)}(\mu)\left[1+\frac{2\pi\alpha_u^{(n_f)}(\mu)}{6\pi}\ln\frac{\mu}{M}+\cdots\right]
 $$
 for a heavy charged fermion integrated out; the coefficient is the finite matching term. Similarly for $\alpha_s$ across a heavy-quark threshold with
 $$
@@ -42,16 +42,16 @@ in the conventional scheme (the colour factor for a heavy quark loop). Below the
 
 The charged fermion masses in QCD+QED, from heaviest to lightest (approximate values):
 $$
-m_t\simeq173\ \mathrm{GeV},\quad
-m_b\simeq4.2\ \mathrm{GeV},\quad
-m_\tau\simeq1.78\ \mathrm{GeV},\quad
-m_c\simeq1.3\ \mathrm{GeV},\quad
-m_\mu\simeq105\ \mathrm{MeV},\quad
-m_s\simeq93\ \mathrm{MeV},\quad
-m_e\simeq0.511\ \mathrm{MeV},
-\quad m_u,m_d\sim(2\text{--}5)\ \mathrm{MeV}.
+m_t\simeq5.653\times10^{-18},\quad
+m_b\simeq1.3724\times10^{-19},\quad
+m_\tau\simeq5.8164\times10^{-20},\quad
+m_c\simeq4.2479\times10^{-20},\quad
+m_\mu\simeq3.431\times10^{-21},\quad
+m_s\simeq3.0389\times10^{-21},\quad
+m_e\simeq1.6698\times10^{-23},
+\quad m_u,m_d\sim(6.5353\times10^{-23}\text{--}1.6338\times10^{-22}).
 $$
-The QCD scale is $\Lambda_{\mathrm{QCD}}\sim200\ \mathrm{MeV}$ (with $n_f=3$ light flavours; the precise value depends on the scheme and flavour number). The hierarchy is
+The QCD scale is $\Lambda_{\mathrm{QCD}}\sim6.5353\times10^{-21}$ (with $n_f=3$ light flavours; the precise value depends on the scheme and flavour number). The hierarchy is
 $$
 m_e\ \ll\ \Lambda_{\mathrm{QCD}}\ \lesssim\ m_s,m_\mu\ <\ m_c,m_\tau\ <\ m_b\ <\ m_t,
 $$
@@ -82,7 +82,7 @@ with the light quark masses $m_u,m_d$ below $\Lambda_{\mathrm{QCD}}$ and treated
 | $m_e<E<m_\mu$ | hadrons + photon | chiral EFT + QED (no $\mu$, no $e$) | muon matching: $b_{\mathrm{em}}$ loses $\tfrac43$ |
 | $E<m_e$ | hadrons + photon | chiral EFT + Euler–Heisenberg | electron matching: $b_{\mathrm{em}}$ loses $\tfrac43$; $\mathcal L_{\mathrm{EH}}$ |
 
-**Note on the ordering.** The exact ordering of $m_\mu\sim105\ \mathrm{MeV}$ and $\Lambda_{\mathrm{QCD}}\sim200$–$340\ \mathrm{MeV}$ (depending on the definition) is scheme-dependent; the qualitative statement is that the muon and the light-quark/hadronic scale are close, while the electron is well below both. The matching across the hadronic scale is non-perturbative for the colour sector; the electromagnetic matching is perturbative.
+**Note on the ordering.** The exact ordering of $m_\mu\sim3.431\times10^{-21}$ and $\Lambda_{\mathrm{QCD}}\sim200$–$1.111\times10^{-20}$ (depending on the definition) is scheme-dependent; the qualitative statement is that the muon and the light-quark/hadronic scale are close, while the electron is well below both. The matching across the hadronic scale is non-perturbative for the colour sector; the electromagnetic matching is perturbative.
 
 ## Checks
 
@@ -96,7 +96,7 @@ with the light quark masses $m_u,m_d$ below $\Lambda_{\mathrm{QCD}}$ and treated
 
 ## Summary
 
-In the decoupling corner, the heavy charged fermions are integrated out at their masses with matching shifts of $\alpha_s$ and $\alpha$ (each heavy quark changes $b_0$ by $\tfrac23$ and $b_{\mathrm{em}}$ by $\tfrac43N_cQ_q^2$; each charged lepton changes $b_{\mathrm{em}}$ by $\tfrac43$). At the dynamically generated scale $\Lambda_{\mathrm{QCD}}$ the three light colours confine and the description passes to chiral perturbation theory with photons; at $m_e\ll\Lambda_{\mathrm{QCD}}$ the electron and positron decouple into the Euler–Heisenberg Lagrangian. The hierarchy $m_e\ll\Lambda_{\mathrm{QCD}}\lesssim m_s,m_\mu<m_c,m_\tau<m_b<m_t$ organises the thresholds, and no weak, scalar or neutrino threshold exists.
+In the decoupling corner, the heavy charged fermions are integrated out at their masses with matching shifts of $\alpha_s$ and $2\pi\alpha_u$ (each heavy quark changes $b_0$ by $\tfrac23$ and $b_{\mathrm{em}}$ by $\tfrac43N_cQ_q^2$; each charged lepton changes $b_{\mathrm{em}}$ by $\tfrac43$). At the dynamically generated scale $\Lambda_{\mathrm{QCD}}$ the three light colours confine and the description passes to chiral perturbation theory with photons; at $m_e\ll\Lambda_{\mathrm{QCD}}$ the electron and positron decouple into the Euler–Heisenberg Lagrangian. The hierarchy $m_e\ll\Lambda_{\mathrm{QCD}}\lesssim m_s,m_\mu<m_c,m_\tau<m_b<m_t$ organises the thresholds, and no weak, scalar or neutrino threshold exists.
 
 ## Extended Review: Derivation, Limits, and Consistency
 
@@ -108,13 +108,13 @@ For the non-relativistic corner the expansion parameter is the typical velocity 
 
 Thresholds are places where the active species list changes. At each charged-fermion mass the vacuum polarisation changes its logarithmic slope; at each quark mass the colour beta coefficient changes by $-\tfrac23$ when a new flavour is added above threshold; at $\Lambda_{\mathrm{QCD}}$ the quark-gluon description is replaced by a hadronic effective theory. Matching conditions require continuity of physical amplitudes, not necessarily continuity of a particular subtraction-scheme coupling beyond leading order. The article records leading-order jumps and marks finite matching constants as higher-order corrections. $\Lambda_{\mathrm{QCD}}$ itself is generated by dimensional transmutation, not a parameter of the fundamental density.
 
-Power counting also controls the error estimate. A corner result is trustworthy only when the neglected operator is higher order in the expansion parameter and its coefficient is not enhanced by a large logarithm or a non-perturbative matrix element. Colour-Coulomb bound states have $\alpha_s$ small at short distances but non-perturbative corrections at the confinement scale; electromagnetic bound states have $\alpha$ small and are under excellent perturbative control; the long-distance confining potential is non-perturbative and cannot be obtained from a finite-order quark-gluon expansion. The article states which parts of its result are perturbative corner numbers, which are exact consequences of symmetry or gauge invariance, and which are model-dependent inputs such as a condensate or a hadronic matrix element.
+Power counting also controls the error estimate. A corner result is trustworthy only when the neglected operator is higher order in the expansion parameter and its coefficient is not enhanced by a large logarithm or a non-perturbative matrix element. Colour-Coulomb bound states have $\alpha_s$ small at short distances but non-perturbative corrections at the confinement scale; electromagnetic bound states have $2\pi\alpha_u$ small and are under excellent perturbative control; the long-distance confining potential is non-perturbative and cannot be obtained from a finite-order quark-gluon expansion. The article states which parts of its result are perturbative corner numbers, which are exact consequences of symmetry or gauge invariance, and which are model-dependent inputs such as a condensate or a hadronic matrix element.
 
 The effective-theory logic is the same in every corner: match, run, and expand. Matching fixes the Wilson coefficients at the hard scale by requiring equality of amplitudes; running evolves them to the soft scale using the anomalous dimensions of the retained operators; expanding in the small parameter truncates the operator tower to the desired order. In QCD+QED the matching can involve both couplings, and an operator that is colour-neutral can still be charged under electromagnetism, so the two anomalous dimensions must be kept separate unless a symmetry relates them. The photon's abelian Ward identity often simplifies the electromagnetic matching, while the colour matching requires the usual non-abelian considerations.
 
 The corners also illustrate the difference between a parameter and a computed coefficient. The Wilson coefficients of the effective theory are not new parameters of QCD+QED; they are functions of $g_s$, $e$, the nine masses, and $\theta_{\mathrm{QCD}}$, computed by matching. A corner article that lists a coefficient such as the Euler–Heisenberg coefficient, the colour-Coulomb potential, or a hyperfine splitting is therefore reporting a derived number. If the coefficient depends on a non-perturbative matrix element such as a condensate or a decay constant, the article labels it as an input from the confined sector rather than as a perturbative prediction. This labelling is the main safeguard against overstating what the corner has computed.
 
-The Appelquist–Carazzone decoupling theorem states that a heavy field of mass $M$ leaves low-energy amplitudes containing local operators suppressed by powers of $E/M$; the low-energy couplings are matched to the full theory at $\mu\sim M$. For a heavy quark, its loop contributions to the gluon and photon self-energies are removed below its mass and its effects appear in higher-dimension operators such as four-fermion or magnetic-moment terms suppressed by $1/M^2$. At $\Lambda_{\mathrm{QCD}}$ the coupling becomes strong and the quarks and gluons are replaced by colour-singlet mesons and baryons; this matching is non-perturbative and the chiral low-energy constants are inputs. Below $m_e\simeq0.511$ MeV the electron and positron are integrated out; the photon remains massless and its self-interactions are described by the Euler–Heisenberg operators proportional to $\alpha^2/m_e^4$. Because $m_e\ll\Lambda_{\mathrm{QCD}}\ll m_\mu,m_\tau$ and the heavy-quark masses, the thresholds are well separated and the effective descriptions apply over wide ranges. The photon remains the external field throughout, and because the weak sector is deleted there is no weak threshold or weak mixing to include.
+The Appelquist–Carazzone decoupling theorem states that a heavy field of mass $M$ leaves low-energy amplitudes containing local operators suppressed by powers of $E/M$; the low-energy couplings are matched to the full theory at $\mu\sim M$. For a heavy quark, its loop contributions to the gluon and photon self-energies are removed below its mass and its effects appear in higher-dimension operators such as four-fermion or magnetic-moment terms suppressed by $1/M^2$. At $\Lambda_{\mathrm{QCD}}$ the coupling becomes strong and the quarks and gluons are replaced by colour-singlet mesons and baryons; this matching is non-perturbative and the chiral low-energy constants are inputs. Below $m_e\simeq1.6698\times10^{-23}$ the electron and positron are integrated out; the photon remains massless and its self-interactions are described by the Euler–Heisenberg operators proportional to $(2\pi\alpha_u)^{2}/m_e^4$. Because $m_e\ll\Lambda_{\mathrm{QCD}}\ll m_\mu,m_\tau$ and the heavy-quark masses, the thresholds are well separated and the effective descriptions apply over wide ranges. The photon remains the external field throughout, and because the weak sector is deleted there is no weak threshold or weak mixing to include.
 
 ### Consistency Audit
 
@@ -129,7 +129,7 @@ The Appelquist–Carazzone decoupling theorem states that a heavy field of mass 
 
 The first test of a corner result is matching to the full theory at the boundary of the expansion. At the heavy scale the corner amplitude must approach the full tree or one-loop amplitude; at the light scale the effective theory must reproduce the same low-energy scattering lengths, potentials, or thermodynamic functions after heavy fields are integrated out. A mismatch signals an omitted operator or a wrong matching coefficient. The article's equations include leading matching relations so continuity can be checked order by order.
 
-The second test is the small-parameter hierarchy. In QCD+QED there are two couplings, $\alpha_s$ and $\alpha$, and several mass ratios such as $m_e/m_\mu$, $m_e/\Lambda_{\mathrm{QCD}}$, and $m_Q/\Lambda_{\mathrm{QCD}}$. A corner expansion must specify which ratio is small. In the perturbative high-energy corner $\alpha_s$ and $\alpha$ are both small; in the non-relativistic corner the velocity is small while $\alpha_s$ may be order one at the binding scale; in the decoupling corner $E/M$ is small and the coupling at $M$ is perturbative if $M$ is heavy enough. Confusing these hierarchies is the most common source of overstatement.
+The second test is the small-parameter hierarchy. In QCD+QED there are two couplings, $\alpha_s$ and $2\pi\alpha_u$, and several mass ratios such as $m_e/m_\mu$, $m_e/\Lambda_{\mathrm{QCD}}$, and $m_Q/\Lambda_{\mathrm{QCD}}$. A corner expansion must specify which ratio is small. In the perturbative high-energy corner $\alpha_s$ and $2\pi\alpha_u$ are both small; in the non-relativistic corner the velocity is small while $\alpha_s$ may be order one at the binding scale; in the decoupling corner $E/M$ is small and the coupling at $M$ is perturbative if $M$ is heavy enough. Confusing these hierarchies is the most common source of overstatement.
 
 The third test is symmetry and anomaly content of the effective theory. Integrating out a heavy fermion can generate local operators such as the Euler–Heisenberg four-photon term or higher-dimension colour operators, but it cannot change the gauge group or the anomaly coefficient of retained massless fields. Anomaly matching requires the effective theory to reproduce the full anomaly of the light content; the Wess–Zumino–Witten term in the hadronic theory is the classic example. The article states where anomaly matching fixes a coefficient and where a non-perturbative matrix element remains an input.
 

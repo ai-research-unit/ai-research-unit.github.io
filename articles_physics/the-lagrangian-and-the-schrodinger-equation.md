@@ -166,16 +166,16 @@ which is $i\hbar\,\Xi^{\star}/2$ at $\hbar=1/(2\pi)$: the standard conjugate mom
 
 ### The phase rotation
 
-**Let $\Xi\mapsto e^{i\alpha}\Xi$ with $\alpha$ a real number.** Since $i$ is central the factor passes through the derivative, the kinetic density is unchanged, and the potential density is unchanged. The Lagrangian is invariant.
+**Let $\Xi\mapsto e^{i2\pi\alpha_u}\Xi$ with $2\pi\alpha_u$ a real number.** Since $i$ is central the factor passes through the derivative, the kinetic density is unchanged, and the potential density is unchanged. The Lagrangian is invariant.
 
-**The Noether charge is read off the derivative's coefficient.** With $\partial L/\partial(\partial\Xi)=\tfrac{i}{4\pi}\Xi^{\star}$ and $L$'s dependence on $\partial\Xi^{\star}$ equal to $-\tfrac{i}{4\pi}\Xi$, the charge for the variation $(\delta\Xi,\delta\Xi^{\star})=(i\alpha\Xi,-i\alpha\Xi^{\star})$ is
+**The Noether charge is read off the derivative's coefficient.** With $\partial L/\partial(\partial\Xi)=\tfrac{i}{4\pi}\Xi^{\star}$ and $L$'s dependence on $\partial\Xi^{\star}$ equal to $-\tfrac{i}{4\pi}\Xi$, the charge for the variation $(\delta\Xi,\delta\Xi^{\star})=(i2\pi\alpha_u\Xi,-i2\pi\alpha_u\Xi^{\star})$ is
 
 $$
-Q=\frac{i}{4\pi}\Xi^{\star}(i\alpha\Xi)-\frac{i}{4\pi}\Xi(-i\alpha\Xi^{\star})
-=-\frac{\alpha}{2\pi}\left|\Xi\right|^{2},
+Q=\frac{i}{4\pi}\Xi^{\star}(i2\pi\alpha_u\Xi)-\frac{i}{4\pi}\Xi(-i2\pi\alpha_u\Xi^{\star})
+=-\alpha_u\left|\Xi\right|^{2},
 $$
 
-where the two terms are equal because $i^{2}=-e_t$ and the products commute. The sign is the orientation given to $\alpha$, and with the parameter and the constants absorbed into the normalisation the conserved quantity is
+where the two terms are equal because $i^{2}=-e_t$ and the products commute. The sign is the orientation given to $2\pi\alpha_u$, and with the parameter and the constants absorbed into the normalisation the conserved quantity is
 
 $$
 N=\left|\Xi\right|^{2}=\mathrm{Sc}\left(\Xi^{\star}\Xi\right),

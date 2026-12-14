@@ -1,4 +1,4 @@
-# __The One-Loop Coefficient of QCD+QED: The Two Beta Functions, the Sign of $b_0$ and the Screening of $\alpha$ (simplified)__
+# __The One-Loop Coefficient of QCD+QED: The Two Beta Functions, the Sign of $b_0$ and the Screening of $2\pi\alpha_u$ (simplified)__
 
 ----> <a href="../articles_physics/the-one-loop-coefficient-of-qcd-plus-qed-the-two-beta-functions-the-sign-of-b-0-and-the-screening-of-alpha.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
@@ -35,15 +35,15 @@ $$
 There is no $W$-boson, scalar or neutrino contribution.
 
 ### 4. Running solutions
-With $\alpha_s=g_s^2/(4\pi)$ and $\alpha=e^2/(4\pi)$:
+With $\alpha_s=g_s^2/(4\pi)$ and $\alpha_u=e^2/(\epsilon_0hc_0)=1/861.023$:
 $$
 \alpha_s(\mu)=\frac{\alpha_s(\mu_0)}{1+\frac{b_0\alpha_s(\mu_0)}{2\pi}\ln(\mu/\mu_0)}
 $$
 (decreases at high $\mu$; $\Lambda_{\mathrm{QCD}}$ follows by dimensional transmutation), and
 $$
-\alpha(\mu)=\frac{\alpha(\mu_0)}{1-\frac{b_{\mathrm{em}}\alpha(\mu_0)}{2\pi}\ln(\mu/\mu_0)}
+2\pi\alpha_u(\mu)=\frac{2\pi\alpha_u(\mu_0)}{1-\frac{b_{\mathrm{em}}2\pi\alpha_u(\mu_0)}{2\pi}\ln(\mu/\mu_0)}
 $$
-(increases at high $\mu$). At one loop, $\alpha_s$ drops by roughly $30\%$ per decade in the six-flavour regime near $M_Z$; $\alpha$ rises by roughly $3\%$ per decade in the leading-log approximation.
+(increases at high $\mu$). At one loop, $\alpha_s$ drops by roughly $30\%$ per decade in the six-flavour regime near $M_Z$; $2\pi\alpha_u$ rises by roughly $3\%$ per decade in the leading-log approximation.
 
 ### 5. Universality
 The one-loop coefficients are scheme- and gauge-independent, depending only on the field content and representations. The two-loop coefficients are scheme-dependent. The theta term does not enter either beta function.
@@ -73,7 +73,7 @@ The full article computes both one-loop coefficients from the loop content, comp
 **Place in the category.** The coefficients follow from the counterterms of The Counterterms and the amplitudes of The Mixed One-Loop Contributions. Their consequences are in What the Coefficient Is For and The Running of the Two Couplings. The parent limits are obtained by setting the other coupling to zero, and the boundary statements above identify which fields and parameters are deleted.
 
 ## Five-Sentence Summary
-The colour beta function has $b_0=11-\tfrac23N_f$, equalling $7$ with six active quarks because gluon and ghost antiscreening beats quark screening. The electric beta function has $b_{\mathrm{em}}=\tfrac43\sum_\psi N_cQ_\psi^2=32/3$ because only fermion loops contribute. Hence $\alpha_s$ decreases at high energy and $\alpha$ increases. The running of $\alpha_s$ generates $\Lambda_{\mathrm{QCD}}$, while $\alpha$ grows toward a distant Landau pole. Both one-loop coefficients are universal and independent of scheme, gauge, theta and absent weak or scalar content.
+The colour beta function has $b_0=11-\tfrac23N_f$, equalling $7$ with six active quarks because gluon and ghost antiscreening beats quark screening. The electric beta function has $b_{\mathrm{em}}=\tfrac43\sum_\psi N_cQ_\psi^2=32/3$ because only fermion loops contribute. Hence $\alpha_s$ decreases at high energy and $2\pi\alpha_u$ increases. The running of $\alpha_s$ generates $\Lambda_{\mathrm{QCD}}$, while $2\pi\alpha_u$ grows toward a distant Landau pole. Both one-loop coefficients are universal and independent of scheme, gauge, theta and absent weak or scalar content.
 
 ## The One-Sentence Version
 $b_0=11-\tfrac23\cdot6=7$ gives asymptotic freedom for colour, and $b_{\mathrm{em}}=\tfrac43\cdot8=\tfrac{32}{3}$ gives screening for the photon.

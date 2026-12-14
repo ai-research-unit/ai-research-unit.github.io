@@ -3,17 +3,17 @@
 ----> <a href="../articles_physics/bloch-nordsieck-at-one-loop-the-double-log-the-corner-produces.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** At one loop the virtual correction and the real emission each carry the double logarithm $\alpha\ln^{2}(E/\Delta E)$, and their sum is finite: the Bloch–Nordsieck cancellation. The corner produces the double log because its exchanges are soft and its ray is collinear; at a per cent resolution the double log is $0.049$, larger than $Z\alpha$.
+**Claim.** At one loop the virtual correction and the real emission each carry the double logarithm $2\pi\alpha_u\ln^{2}(E/\Delta E)$, and their sum is finite: the Bloch–Nordsieck cancellation. The corner produces the double log because its exchanges are soft and its ray is collinear; at a per cent resolution the double log is $0.049$, larger than $2\pi Z\alpha_u$.
 
 $$
 \boxed{\;
-\delta_{\mathrm{virt}}=-\frac{\alpha}{\pi}\ln^{2}\frac{E}{\Delta E},
+\delta_{\mathrm{virt}}=-2\alpha_u\ln^{2}\frac{E}{\Delta E},
 \qquad
-\delta_{\mathrm{real}}=+\frac{\alpha}{\pi}\ln^{2}\frac{E}{\Delta E},
+\delta_{\mathrm{real}}=+2\alpha_u\ln^{2}\frac{E}{\Delta E},
 \qquad
 \delta_{\mathrm{virt}}+\delta_{\mathrm{real}}=0,
 \qquad
-\frac{\alpha}{\pi}\ln^{2}100=0.049
+2\alpha_u\ln^{2}100=0.049
 \;}
 $$
 
@@ -21,7 +21,7 @@ $$
 
 ### 1. Two diagrams, one log
 
-The virtual vertex correction with a soft photon below $\Delta E$ gives $-\frac{\alpha}{\pi}\ln^{2}(E/\Delta E)$; the real emission below $\Delta E$, summed over angles, gives the same with the opposite sign. One logarithm comes from the soft integration, the second from the collinear one, and the two diagrams share both regions.
+The virtual vertex correction with a soft photon below $\Delta E$ gives $-2\alpha_u\ln^{2}(E/\Delta E)$; the real emission below $\Delta E$, summed over angles, gives the same with the opposite sign. One logarithm comes from the soft integration, the second from the collinear one, and the two diagrams share both regions.
 
 ### 2. The double log's origin
 
@@ -37,12 +37,12 @@ The corner's exchanges are soft and collinear by construction: the eikonal's pho
 
 ### 4. The size
 
-| resolution | $\ln(E/\Delta E)$ | $\ln^{2}$ | $\frac{\alpha}{\pi}\ln^{2}$ |
+| resolution | $\ln(E/\Delta E)$ | $\ln^{2}$ | $2\alpha_u\ln^{2}$ |
 |---|---|---|---|
 | $1\%$ | $4.61$ | $21.2$ | $0.049$ |
 | $0.1\%$ | $6.91$ | $47.7$ | $0.111$ |
 
-At a per cent resolution the double log is a five per cent correction, larger than $Z\alpha=7.3\times10^{-3}$ and larger than $\alpha/\pi$. It is the corner's largest radiative number, and it is the corner's own.
+At a per cent resolution the double log is a five per cent correction, larger than $2\pi Z\alpha_u=7.3\times10^{-3}$ and larger than $2\alpha_u$. It is the corner's largest radiative number, and it is the corner's own.
 
 ### 5. The regulators
 
@@ -50,13 +50,13 @@ The soft region's lower limit is the resolution $\Delta E$ — a physical regula
 
 ### 6. The two expansions
 
-The corner's error budget has two expansions in it: the eikonal's $Z\alpha$ and the infrared's $\alpha\ln^{2}$. They are different small parameters, and at high resolution the second can dominate. Beyond one loop the double log must be resummed, and the resummation is the Sudakov form factor: the corner's double log is the first term of its exponent.
+The corner's error budget has two expansions in it: the eikonal's $2\pi Z\alpha_u$ and the infrared's $2\pi\alpha_u\ln^{2}$. They are different small parameters, and at high resolution the second can dominate. Beyond one loop the double log must be resummed, and the resummation is the Sudakov form factor: the corner's double log is the first term of its exponent.
 
 ## The Double Log
 
 | item | content |
 |---|---|
-| coefficient | $-(\alpha/\pi)\ln(E/E_{\min})\ln(\theta_{\max}/\theta_{\min})$ |
+| coefficient | $-(2\alpha_u)\ln(E/E_{\min})\ln(\theta_{\max}/\theta_{\min})$ |
 | mechanism | soft emission factorises |
 | loop needed? | no |
 | all orders | the Sudakov exponential |
@@ -74,12 +74,12 @@ The exclusive cross section has an infrared divergence; summing over unresolved 
 
 - It does not resum the double logarithms.
 - It does not claim the individual diagrams are finite; only the sum is.
-- It does not identify the double log with the corner's remainder $Z\alpha$.
+- It does not identify the double log with the corner's remainder $2\pi Z\alpha_u$.
 - It does not claim the corner computes the Sudakov factor.
 
 ## Five-Sentence Summary
 
-1. At one loop the virtual correction is $-\frac{\alpha}{\pi}\ln^{2}(E/\Delta E)$ and the real emission is its negative.
+1. At one loop the virtual correction is $-2\alpha_u\ln^{2}(E/\Delta E)$ and the real emission is its negative.
 2. Their sum vanishes by Bloch–Nordsieck, leaving only the next order's single logarithms.
 3. The double log is soft times collinear, and the corner produces both because its exchanges are soft and its ray is collinear.
 4. At a per cent resolution it is $0.049$, the corner's largest radiative correction.
@@ -87,7 +87,7 @@ The exclusive cross section has an infrared divergence; summing over unresolved 
 
 ## One-Sentence Version
 
-The corner's soft, collinear exchanges produce the one-loop double log $\alpha\ln^{2}(E/\Delta E)$, which cancels between virtual and real emission by Bloch–Nordsieck and is $0.049$ at a per cent resolution — the corner's largest radiative number and a second small parameter beside $Z\alpha$.
+The corner's soft, collinear exchanges produce the one-loop double log $2\pi\alpha_u\ln^{2}(E/\Delta E)$, which cancels between virtual and real emission by Bloch–Nordsieck and is $0.049$ at a per cent resolution — the corner's largest radiative number and a second small parameter beside $2\pi Z\alpha_u$.
 
 ## What This Simplification Omits
 

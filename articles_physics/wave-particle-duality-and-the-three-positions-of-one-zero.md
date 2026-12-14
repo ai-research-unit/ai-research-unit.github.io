@@ -236,7 +236,7 @@ $$
 
 A width is a distance from the real axis, measured in energy. Nothing in the definition mentions an integral, a density of states, or a continuum; the Golden Rule is how the width is *computed*, and this is what the computed number *is*.
 
-In the non-relativistic variable the identity acquires a second form, and the second form is exact. With $\nu_{\mathrm{s}}=\nu_{\Phi}^{2}/(2\nu_m)$ and $\operatorname{Im}\nu_{\Phi}=-\alpha/(2\pi)$,
+In the non-relativistic variable the identity acquires a second form, and the second form is exact. With $\nu_{\mathrm{s}}=\nu_{\Phi}^{2}/(2\nu_m)$ and $\operatorname{Im}\nu_{\Phi}=-\alpha_u$,
 
 $$
 \Im \nu_{\mathrm{s}}=\frac{\Re \nu_{\Phi}\,\Im \nu_{\Phi}}{\nu_m}=-\frac{\Re\nu_{\Phi}\,\alpha}{2\pi\nu_m},
@@ -266,7 +266,7 @@ The ladder's slow rise is the well's fault and not the equation's. A deeper well
 
 ### The two exponentials, and why they cancel
 
-The third position produces one exponential in time and one in space, and the identity of the previous section makes them cancel along the outgoing ray. The mode is $e^{2\pi i(\nu_{\Phi} x-\nu_t^{\prime}r'_t)}$ with $\operatorname{Im}\nu_{\Phi}=-\alpha/(2\pi)$ and $\nu_I\equiv\lvert\operatorname{Im}\nu_t^{\prime}\rvert$. Its squared modulus is
+The third position produces one exponential in time and one in space, and the identity of the previous section makes them cancel along the outgoing ray. The mode is $e^{2\pi i(\nu_{\Phi} x-\nu_t^{\prime}r'_t)}$ with $\operatorname{Im}\nu_{\Phi}=-\alpha_u$ and $\nu_I\equiv\lvert\operatorname{Im}\nu_t^{\prime}\rvert$. Its squared modulus is
 
 $$
 \bigl\lvert e^{2\pi i(\nu_{\Phi} x-\nu_t^{\prime}r'_t)}\bigr\rvert^{2}=e^{2\alpha x}\,e^{-4\pi\nu_Ir'_t} .

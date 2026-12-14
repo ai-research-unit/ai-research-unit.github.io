@@ -35,7 +35,7 @@ s+t+u=\sum_i m_i^{2}
 \;}
 $$
 
-**What it does not do.** It does not carry the loop corrections, the running of $\alpha$, the bound-state effects or
+**What it does not do.** It does not carry the loop corrections, the running of $2\pi\alpha_u$, the bound-state effects or
 the $Z$ exchange. It does not make a cross section finite at $\theta=0$, where the exchanged photon's propagator is
 singular and the electron mass, or a detector's acceptance, is what cuts the divergence off. The tree is the
 category's, and the loops are the one-loop slot's.
@@ -154,17 +154,17 @@ The $1/4$ and the $8$ combine to the $2$ of the displayed square. Finally
 $t^{2}+u^{2}=(s^{2}/2)(1+\cos^{2}\theta)$, because $(1-\cos\theta)^{2}+(1+\cos\theta)^{2}=2(1+\cos^{2}\theta)$, which is the second equality.
 
 **The cross section.** With $\mathrm d\sigma/\mathrm d\Omega=\overline{|\mathcal M|^{2}}/(64\pi^{2}s)$ and
-$ϙ^{2}=4\pi\alpha$,
+$ϙ^{2}=4\pi2\pi\alpha_u$,
 
 $$
 \frac{\mathrm d\sigma}{\mathrm d\Omega}
-=\frac{\alpha^{2}}{4s}\bigl(1+\cos^{2}\theta\bigr).
+=\frac{(2\pi\alpha_u)^{2}}{4s}\bigl(1+\cos^{2}\theta\bigr).
 $$
 
-The angular integral is $\alpha^{2}/(4s)\times16\pi/3=4\pi\alpha^{2}/(3s)$, which with $\alpha^{-1}=137.036$ is
+The angular integral is $(2\pi\alpha_u)^{2}/(4s)\times16\pi/3=16\pi^3\alpha_u^{2}/(3s)$, which with $\alpha_u^{-1}=861.023$ is
 $5.29\times10^{33}$ at $\sqrt{s}=3.27\times10^{-20}$ and $6.34\times10^{29}$ at $\sqrt{s}=2.98\times10^{-18}$; with the
-$Z$-pole value $\alpha^{-1}=127.95$ the $2.98\times10^{-18}$ number is $7.31\times10^{29}$. The differential value at
-$90^\circ$ is $3.16\times10^{32}$ per unit solid angle at $\sqrt{s}=3.27\times10^{-20}$ with $\alpha^{-1}=137.036$; the scaling is $1/s$, so doubling
+$Z$-pole value $\alpha_u^{-1}=803.934$ the $2.98\times10^{-18}$ number is $7.31\times10^{29}$. The differential value at
+$90^\circ$ is $3.16\times10^{32}$ per unit solid angle at $\sqrt{s}=3.27\times10^{-20}$ with $\alpha_u^{-1}=861.023$; the scaling is $1/s$, so doubling
 the energy quarters the cross section. The conversion is $2.37\times10^{37}$ Planck areas for one unit of inverse energy squared in the old scale, which
 is the one number that turns every display above into a cross section.
 
@@ -179,7 +179,7 @@ the full result is Klein–Nishina,
 
 $$
 \frac{\mathrm d\sigma}{\mathrm d\Omega}
-=\frac{\alpha^{2}}{2m^{2}}\Bigl(\frac{\omega'}{\omega}\Bigr)^{2}
+=\frac{(2\pi\alpha_u)^{2}}{2m^{2}}\Bigl(\frac{\omega'}{\omega}\Bigr)^{2}
 \Bigl[\frac{\omega'}{\omega}+\frac{\omega}{\omega'}-\sin^{2}\theta\Bigr],
 \qquad
 \frac{\omega'}{\omega}=\frac{1}{1+(\omega/m)(1-\cos\theta)} .
@@ -198,7 +198,7 @@ $$
 $$
 
 and the interference term is negative because $st<0$. At small angles $t\to0^{-}$ and the bracket tends to
-$2s^{2}/t^{2}$, so $\mathrm d\sigma/\mathrm d(\cos\theta)\sim2\pi\alpha^{2}s/t^{2}$: the forward peak that makes the
+$2s^{2}/t^{2}$, so $\mathrm d\sigma/\mathrm d(\cos\theta)\sim2\pi(2\pi\alpha_u)^{2}s/t^{2}$: the forward peak that makes the
 process a luminosity monitor. At $\sqrt{s}=3.27\times10^{-20}$ and $90^\circ$ the bracket is $4.5$ and
 $\mathrm d\sigma/\mathrm d\Omega=2.85\times10^{33}$ per unit solid angle, nine times the muon-pair value at the same angle.
 
@@ -207,11 +207,11 @@ sign is the anticommutator's and it is the difference from Bhabha. The two limit
 
 $$
 \frac{\mathrm d\sigma}{\mathrm d\Omega}
-=\frac{2m^{2}\alpha^{2}}{p^{4}\sin^{4}\theta}
+=\frac{2m^{2}(2\pi\alpha_u)^{2}}{p^{4}\sin^{4}\theta}
 \quad(m\gg p),
 \qquad
 \frac{\mathrm d\sigma}{\mathrm d\Omega}
-=\frac{\alpha^{2}}{E_{\mathrm{CM}}^{2}\sin^{4}\theta}(3+\cos^{2}\theta)^{2}
+=\frac{(2\pi\alpha_u)^{2}}{E_{\mathrm{CM}}^{2}\sin^{4}\theta}(3+\cos^{2}\theta)^{2}
 \quad(m\ll p).
 $$
 
@@ -224,7 +224,7 @@ formula,
 
 $$
 \frac{\mathrm d\sigma}{\mathrm d\Omega}
-=\frac{(Z\alpha)^{2}}{4p^{2}\tanh^{2}\theta_{\mathrm{rap}}\sin^{4}(\theta/2)},
+=\frac{(2\pi Z\alpha_u)^{2}}{4p^{2}\tanh^{2}\theta_{\mathrm{rap}}\sin^{4}(\theta/2)},
 $$
 
 with $\tanh\theta_{\mathrm{rap}}=v$. At $p=3.27\times10^{-23}$, $Z=1$ and $\theta=90^\circ$ it is
@@ -235,7 +235,7 @@ photon propagator's $1/t^{2}$ rewritten, since $t=-4p^{2}\sin^{2}(\theta/2)$.
 
 $$
 \frac{\mathrm d\sigma}{\mathrm d\Omega}
-=\frac{\alpha^{2}}{2s}\Bigl(\frac{u}{t}+\frac{t}{u}\Bigr),
+=\frac{(2\pi\alpha_u)^{2}}{2s}\Bigl(\frac{u}{t}+\frac{t}{u}\Bigr),
 $$
 
 which at $90^\circ$ and $\sqrt{s}=3.27\times10^{-20}$ is $1.26\times10^{33}$ per unit solid angle. The mantissa coincides
@@ -245,7 +245,7 @@ coincidence is the unit's, not the physics', and it is the reason every number i
 energy scale. The total is collinear divergent in the massless limit; with the electron mass,
 
 $$
-\sigma(e^{+}e^{-}\to\gamma\gamma)=\frac{4\pi\alpha^{2}}{s}
+\sigma(e^{+}e^{-}\to\gamma\gamma)=\frac{16\pi^3\alpha_u^{2}}{s}
 \left[\ln\frac{s}{m^{2}}-1\right],
 $$
 
@@ -359,9 +359,9 @@ carries the static limit.
 
 ## What the Tree Does Not Do
 
-**It does not run.** $\alpha$ is a constant here, evaluated at zero momentum. The one-loop slot makes it
-$\alpha(\mu)$ with $\alpha^{-1}(0)=137.036$ and $\alpha^{-1}(M_Z)=127.95$; the difference is $9.09$ in the inverse,
-and it is a loop effect of order $\alpha$ relative to everything above.
+**It does not run.** $2\pi\alpha_u$ is a constant here, evaluated at zero momentum. The one-loop slot makes it
+$2\pi\alpha_u(\mu)$ with $\alpha_u^{-1}(0)=861.023$ and $\alpha_u^{-1}(M_Z)=803.934$; the difference is $9.09$ in the inverse,
+and it is a loop effect of order $2\pi\alpha_u$ relative to everything above.
 
 **It does not make the collinear region finite.** The $t$- and $u$-channel photon exchanges diverge as $\theta\to0$
 and $\theta\to\pi$; the electron mass cuts the divergence at $\theta\sim m/E$, and the integrated cross section then
@@ -382,10 +382,10 @@ non-relativistic regime; the tree cross section is the Born term those correctio
 3. The constraint. $s+t+u=4m^{2}$; massless, $s+t+u=0$.
 4. Right angles. $t=u=-s/2$; at $\sqrt{s}=3.27\times10^{-20}$, $t=-5.34\times10^{-40}$.
 5. The worked square. $2ϙ^{4}(t^{2}+u^{2})/s^{2}=ϙ^{4}(1+\cos^{2}\theta)$.
-6. The differential cross section. $\mathrm d\sigma/\mathrm d\Omega=\alpha^{2}(1+\cos^{2}\theta)/(4s)$.
+6. The differential cross section. $\mathrm d\sigma/\mathrm d\Omega=(2\pi\alpha_u)^{2}(1+\cos^{2}\theta)/(4s)$.
 7. The numbers at $\sqrt{s}=3.27\times10^{-20}$. $3.16\times10^{32}$ per unit solid angle at $90^\circ$; $5.29\times10^{33}$ total.
 8. The scaling. $\sigma\propto1/s$; at $\sqrt{s}=6.54\times10^{-20}$ the total is $1.32\times10^{33}$.
-9. The $Z$ scale. $6.34\times10^{29}$ at $\sqrt{s}=2.98\times10^{-18}$ with $\alpha^{-1}=137.036$, $7.31\times10^{29}$ with $127.95$; photon exchange alone in both.
+9. The $Z$ scale. $6.34\times10^{29}$ at $\sqrt{s}=2.98\times10^{-18}$ with $\alpha_u^{-1}=861.023$, $7.31\times10^{29}$ with $803.934$; photon exchange alone in both.
 10. Thomson. $8\pi r_e^{2}/3=4.05\times10^{40}$.
 11. Klein–Nishina at $x=10^{-4}$. $8.3760\,r_e^{2}$ against $8.3776\,r_e^{2}$.
 12. Bhabha at $90^\circ$, $\sqrt{s}=3.27\times10^{-20}$. Bracket $4.5$; $2.85\times10^{33}$ per unit solid angle.
@@ -398,10 +398,10 @@ Five tree processes, two diagrams each, one coupling. The amplitude is the coupl
 a propagator; the signs are the exchange's; and the gauge invariance is the Ward identity on the external legs.
 
 The worked $s$-channel example gives $\overline{|\mathcal M|^{2}}=ϙ^{4}(1+\cos^{2}\theta)$ and
-$\mathrm d\sigma/\mathrm d\Omega=\alpha^{2}(1+\cos^{2}\theta)/(4s)$, which is $3.16\times10^{32}$ per unit solid angle at $90^\circ$ and
+$\mathrm d\sigma/\mathrm d\Omega=(2\pi\alpha_u)^{2}(1+\cos^{2}\theta)/(4s)$, which is $3.16\times10^{32}$ per unit solid angle at $90^\circ$ and
 $\sqrt{s}=3.27\times10^{-20}$. The other four add one diagram, one sign or one polarisation sum, and each has its own article.
 
-What the tree leaves out is stated rather than hidden: the loop that runs $\alpha$, the mass that cuts the collinear
+What the tree leaves out is stated rather than hidden: the loop that runs $2\pi\alpha_u$, the mass that cuts the collinear
 singularity, the $Z$ that takes over above $2.98\times10^{-18}$, and the binding that the Born term only approximates.
 
 ## Summary of Notation
@@ -412,8 +412,8 @@ singularity, the $Z$ that takes over above $2.98\times10^{-18}$, and the binding
 | $s,t,u$ | the Mandelstam variables, $s+t+u=\sum m_i^{2}$ |
 | $u_s,v_s$ | the spinors; $\bar u,\bar v$ their conjugates |
 | $\epsilon_\mu$ | the photon polarisation |
-| $ϙ$ | the charge, $ϙ^{2}=4\pi\alpha$ |
-| $r_e$ | the classical electron radius, $\alpha/m$ |
+| $ϙ$ | the charge, $ϙ^{2}=4\pi2\pi\alpha_u$ |
+| $r_e$ | the classical electron radius, $2\pi\alpha_u/m$ |
 | $E_{\mathrm{CM}}$ | $\sqrt{s}$ |
 | $\mathrm d\Phi_n$ | the $n$-body phase space |
 

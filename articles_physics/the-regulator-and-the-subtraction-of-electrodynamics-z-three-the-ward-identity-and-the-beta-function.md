@@ -65,12 +65,12 @@ $$
 $$
 
 The integral of $x(1-x)$ is the whole coefficient. Multiplying $1/6$ by $ϙ^{2}/(2\pi^{2})$ gives
-$ϙ^{2}/(12\pi^{2})$, which is the $Z_3$ of the box. In units of $\alpha=ϙ^{2}/(4\pi)$ the same number is
+$ϙ^{2}/(12\pi^{2})$, which is the $Z_3$ of the box. In units of $2\pi\alpha_u=ϙ^{2}/(4\pi)$ the same number is
 
 $$
-\frac{ϙ^{2}}{12\pi^{2}}=\frac{4\pi\alpha}{12\pi^{2}}=\frac{\alpha}{3\pi},
+\frac{ϙ^{2}}{12\pi^{2}}=\frac{4\pi2\pi\alpha_u}{12\pi^{2}}=\frac{2\pi\alpha_u}{3\pi},
 \qquad
-Z_3=1-\frac{\alpha}{3\pi}\frac{1}{\bar\epsilon}.
+Z_3=1-\frac{2\pi\alpha_u}{3\pi}\frac{1}{\bar\epsilon}.
 $$
 
 **What the divergence is.** $\Pi(k^{2})$ has a quadratic divergence and a logarithmic one. The quadratic one is a
@@ -95,25 +95,25 @@ cancels against the fermion self-energy's by the Ward identity.
 **The finite part.** At large $k^{2}$ the logarithm dominates,
 
 $$
-\Pi(k^{2})\to\frac{\alpha}{3\pi}\left(\ln\frac{k^{2}}{m^{2}}-\frac53\right),
+\Pi(k^{2})\to\frac{2\pi\alpha_u}{3\pi}\left(\ln\frac{k^{2}}{m^{2}}-\frac53\right),
 $$
 
 and the constant $5/3$ comes from
-$\int_0^1x(1-x)\ln(x(1-x))\mathrm dx=2\times(-5/36)=-5/18$, multiplied by the $2\alpha/\pi$:
-$2\alpha/\pi\times(-5/18)=-5\alpha/(9\pi)=(\alpha/3\pi)(-5/3)$. This is the finite part the
+$\int_0^1x(1-x)\ln(x(1-x))\mathrm dx=2\times(-5/36)=-5/18$, multiplied by the $4\alpha_u$:
+$4\alpha_u\times(-5/18)=-10\pi\alpha_u/(9\pi)=(2\pi\alpha_u/3\pi)(-5/3)$. This is the finite part the
 subtraction leaves, and it is the one-loop slot's.
 
 ## The Regulator
 
 **The three.** A divergence is not a number until a cutoff is put on the integral, and the category uses three: a
 momentum cutoff $\Lambda$, a heavy Pauli–Villars partner of mass $M$, and dimensional continuation away from four. Each
-returns the same coefficient $\alpha/3\pi$ and a different bookkeeping of what the subtraction removes.
+returns the same coefficient $2\pi\alpha_u/3\pi$ and a different bookkeeping of what the subtraction removes.
 
 | regulator | what it gives for $Z_3$ | what it costs |
 |---|---|---|
-| cutoff | $1-\dfrac{\alpha}{3\pi}\ln\dfrac{\Lambda^{2}}{m^{2}}$ | breaks gauge invariance; the quadratic piece $\propto\Lambda^{2}/m^{2}$ is gauge-dependent and would carry a photon mass |
-| Pauli–Villars | $1-\dfrac{\alpha}{3\pi}\ln\dfrac{M^{2}}{m^{2}}$ | a heavy ghost with wrong-sign metric; unitarity only below $M$ |
-| dimensional | $1-\dfrac{\alpha}{3\pi}\dfrac{1}{\bar\epsilon}$, $\bar\epsilon^{-1}=\dfrac{2}{4-d}-\gamma_{\mathrm E}+\ln4\pi$ | the quadratic piece vanishes identically, and $-iR_{\vec e_z}$ needs a prescription that keeps the axial Ward identity |
+| cutoff | $1-\dfrac{2\pi\alpha_u}{3\pi}\ln\dfrac{\Lambda^{2}}{m^{2}}$ | breaks gauge invariance; the quadratic piece $\propto\Lambda^{2}/m^{2}$ is gauge-dependent and would carry a photon mass |
+| Pauli–Villars | $1-\dfrac{2\pi\alpha_u}{3\pi}\ln\dfrac{M^{2}}{m^{2}}$ | a heavy ghost with wrong-sign metric; unitarity only below $M$ |
+| dimensional | $1-\dfrac{2\pi\alpha_u}{3\pi}\dfrac{1}{\bar\epsilon}$, $\bar\epsilon^{-1}=\dfrac{2}{4-d}-\gamma_{\mathrm E}+\ln4\pi$ | the quadratic piece vanishes identically, and $-iR_{\vec e_z}$ needs a prescription that keeps the axial Ward identity |
 
 **The dictionary.** The three agree because a logarithm is a logarithm: $\ln(\Lambda^{2}/m^{2})$,
 $\ln(M^{2}/m^{2})$ and $\bar\epsilon^{-1}$ differ by constants and by the scale at which the finite part is quoted, and
@@ -131,7 +131,7 @@ heavy partner's quadratic term against the light fermion's.
 
 **The one place the choice shows.** The axial current's triangle. A regulator that does not preserve the chiral
 symmetry generates a spurious term in $\partial_\mu j^{5}_\mu$, and the coefficient of that term is
-$\alpha/(4\pi)$ per unit charge squared whether or not the symmetry was wanted. Pauli–Villars with a mass term breaks
+$\alpha_u/2$ per unit charge squared whether or not the symmetry was wanted. Pauli–Villars with a mass term breaks
 it; naive dimensional regularisation breaks it; the 't Hooft–Veltman prescription keeps it and reproduces the same
 anomaly from the regulated triangle. The anomaly is therefore regulator-independent in value and regulator-dependent in
 derivation — the one place in the category where the choice is visible in the answer rather than only in the
@@ -193,15 +193,15 @@ sense in which the abelian charge is not renormalised by the vertex.
 
 | constant | one-loop value | divergence | gauge dependence |
 |---|---|---|---|
-| $Z_1$ | $1-\dfrac{\alpha}{4\pi}\dfrac{1}{\bar\epsilon}$ | vertex | yes |
-| $Z_2$ | $1-\dfrac{\alpha}{4\pi}\dfrac{1}{\bar\epsilon}$ | fermion field | yes |
-| $Z_3$ | $1-\dfrac{\alpha}{3\pi}\dfrac{1}{\bar\epsilon}$ | photon field | yes |
+| $Z_1$ | $1-\dfrac{2\pi\alpha_u}{4\pi}\dfrac{1}{\bar\epsilon}$ | vertex | yes |
+| $Z_2$ | $1-\dfrac{2\pi\alpha_u}{4\pi}\dfrac{1}{\bar\epsilon}$ | fermion field | yes |
+| $Z_3$ | $1-\dfrac{2\pi\alpha_u}{3\pi}\dfrac{1}{\bar\epsilon}$ | photon field | yes |
 | $Z_1/Z_2$ | $1$ exactly | none | no |
 
 The individual values are gauge-dependent: a change of the gauge parameter moves $Z_1$ and $Z_2$ by the same amount
 and leaves the ratio. The ratio is the physical statement, and it is exact. Expanding $Z_3^{-1/2}$ gives
-$1+\alpha/(6\pi\bar\epsilon)$, so the renormalised charge exceeds the bare one by the divergent factor
-$1+3.87\times10^{-4}/\bar\epsilon$ at $\alpha=1/137$; the size is the one-loop coefficient, not a free parameter.
+$1+2\pi\alpha_u/(6\pi\bar\epsilon)$, so the renormalised charge exceeds the bare one by the divergent factor
+$1+3.87\times10^{-4}/\bar\epsilon$ at $\alpha_u=1.161410\times10^{-3}$; the size is the one-loop coefficient, not a free parameter.
 
 **Why this matters.** In a non-abelian theory the analogous identity involves the ghost and the triple-gauge vertex, and
 the cancellation is a conspiracy of four constants. Here it is one line, and the line is the whole difference.
@@ -266,11 +266,11 @@ matrix, $\sum_fQ_f^{2}=14/3$, so
 $$
 \beta(ϙ)=\frac{14}{3}\frac{ϙ^{3}}{12\pi^{2}}=\frac{7ϙ^{3}}{18\pi^{2}},
 \qquad
-\beta(\alpha)=\frac{2\alpha^{2}}{3\pi}\sum_fQ_f^{2}=\frac{28\alpha^{2}}{9\pi},
+\beta(\alpha_u)=\frac{2\alpha_u^{2}}{3\pi}\sum_fQ_f^{2}=\frac{28\alpha_u^{2}}{9\pi},
 $$
 
-where the second form uses $\alpha=ϙ^{2}/(4\pi)$ and $\beta(\alpha)=(ϙ/2\pi)\beta(ϙ)$. In the
-$1/\alpha$ variable the slope is $-\frac{2}{3\pi}\sum Q^{2}=-0.990$: the inverse charge falls by one unit per
+where the second form uses $2\pi\alpha_u=ϙ^{2}/(4\pi)$ and $\beta(\alpha_u)=(ϙ/2\pi)\beta(ϙ)$. In the
+$1/\alpha_u$ variable the slope is $-\frac{2}{3\pi}\sum Q^{2}=-0.990$: the inverse charge falls by one unit per
 $\Delta\ln\mu=1.01$.
 
 **The sign.** Positive: the charge grows with the scale. The physical picture is screening: the vacuum polarisation
@@ -278,7 +278,7 @@ puts virtual pairs between the probe and the charge, and at short distance the s
 effective charge is larger. The sign is the same sign as the positivity of the spectral density,
 
 $$
-\mathrm{Im}\,\Pi(k^{2})=\frac{\alpha}{3}\left(1+\frac{2m^{2}}{k^{2}}\right)
+\mathrm{Im}\,\Pi(k^{2})=\frac{2\pi\alpha_u}{3}\left(1+\frac{2m^{2}}{k^{2}}\right)
 \sqrt{1-\frac{4m^{2}}{k^{2}}}\;\theta(k^{2}-4m^{2})>0,
 $$
 
@@ -302,8 +302,8 @@ mass-independent scheme.
 $\mu=\mu_0\exp(6\pi^{2}/ϙ^{2})$, the Landau pole. The exponent is
 
 $$
-\frac{6\pi^{2}}{ϙ^{2}}=\frac{3\pi}{2\alpha}=645.7
-\quad(\alpha^{-1}=137.036),
+\frac{6\pi^{2}}{ϙ^{2}}=\frac{3\pi}{4\pi\alpha_u}=645.7
+\quad(\alpha_u^{-1}=861.023),
 $$
 
 so the pole sits at $\mu\approx10^{280}\mu_0$: the $280$ is $645.7/\ln10$. Its existence is the statement that the
@@ -314,9 +314,9 @@ $10^{280}$ should read it as "unreachable", not as a scale.
 
 | quantity | value | where it comes from |
 |---|---|---|
-| $\alpha^{-1}(0)$ | $137.036$ | the atomic measurements |
-| $\alpha^{-1}(M_Z)$ | $127.95$ | the $Z$ scale |
-| $\Delta\alpha^{-1}$ | $9.09$ | the difference |
+| $\alpha_u^{-1}(0)$ | $861.023$ | the atomic measurements |
+| $\alpha_u^{-1}(M_Z)$ | $803.934$ | the $Z$ scale |
+| $\Delta\alpha_u^{-1}$ | $9.09$ | the difference |
 | leptons: $e,\mu,\tau$ | $2.57+1.43+0.84=4.84$ | the $\ln(M_Z^{2}/m_l^{2})$ terms |
 | hadrons | $4.25$ | an input, not a calculation |
 | all nine species massless | $11.97$ | $0.990\times\ln(91188/0.511)$ |
@@ -356,31 +356,31 @@ the one place where the regulator's consistency matters: a regulator that breaks
 spurious anomaly, and the dimensional one does not.
 
 **The finite magnetic moment.** The subtraction leaves the vertex's finite part, and its value at zero momentum is
-$a=(g-2)/2=\alpha/(2\pi)=1.1614\times10^{-3}$ at one loop. The measured value is $0.00115965$, $g=2.00231930$: the
+$a=(g-2)/2=\alpha_u=1.1614\times10^{-3}$ at one loop. The measured value is $0.00115965$, $g=2.00231930$: the
 difference, $1.7\times10^{-6}$, is the two-loop and hadronic series, and it is finite. Nothing about it is subtracted.
 
 ## Checks
 
 1. The divergent object. The photon self-energy, transverse; one $Z_3$.
 2. The pole's coefficient. $\int_0^1x(1-x)\mathrm dx=1/6$; $1/6\times1/(2\pi^{2})=1/(12\pi^{2})$.
-3. The $\alpha$ form. $Z_3=1-\alpha/(3\pi\bar\epsilon)$; $ϙ^{2}/(12\pi^{2})=\alpha/(3\pi)$.
-4. The large-$k^{2}$ part. $\Pi\to(\alpha/3\pi)(\ln(k^{2}/m^{2})-5/3)$.
-5. The constants. $Z_1=Z_2=1-\alpha/(4\pi\bar\epsilon)$ in Feynman gauge; ratio $1$ exactly.
-6. The beta. $\beta(ϙ)=ϙ^{3}/(12\pi^{2})$; $\beta(\alpha)=2\alpha^{2}/(3\pi)$ per species.
-7. The weight. $b=2/3$ per species in $\mathrm d\alpha/\mathrm d\ln\mu=b\alpha^{2}/\pi$.
+3. The $2\pi\alpha_u$ form. $Z_3=1-2\pi\alpha_u/(3\pi\bar\epsilon)$; $ϙ^{2}/(12\pi^{2})=2\pi\alpha_u/(3\pi)$.
+4. The large-$k^{2}$ part. $\Pi\to(2\pi\alpha_u/3\pi)(\ln(k^{2}/m^{2})-5/3)$.
+5. The constants. $Z_1=Z_2=1-\alpha_u/2\bar\epsilon)$ in Feynman gauge; ratio $1$ exactly.
+6. The beta. $\beta(ϙ)=ϙ^{3}/(12\pi^{2})$; $\beta(\alpha_u)=2\alpha_u^{2}/(3\pi)$ per species.
+7. The weight. $b=2/3$ per species in $\mathrm d(2\pi\alpha_u)/\mathrm d\ln\mu=b\alpha_u^{2}/\pi$.
 8. The content. $\sum Q^{2}=14/3$; $b=28/9=3.111$; $\beta(ϙ)=7ϙ^{3}/(18\pi^{2})$.
-9. The slope. $-b/\pi=-0.990$; $\Delta\alpha^{-1}=1$ per $\Delta\ln\mu=1.01$.
+9. The slope. $-b/\pi=-0.990$; $\Delta\alpha_u^{-1}=1$ per $\Delta\ln\mu=1.01$.
 10. The massless run. $0.990\times12.09=11.97$, against the observed $9.09$.
 11. The split. Leptons $4.84$ (2.57, 1.43, 0.84) plus hadrons $4.25$.
-12. The values. $\alpha^{-1}(0)=137.036$; $\alpha^{-1}(M_Z)=127.95$.
+12. The values. $\alpha_u^{-1}(0)=861.023$; $\alpha_u^{-1}(M_Z)=803.934$.
 13. The Landau pole. $6\pi^{2}/ϙ^{2}=645.7$; $\mu=10^{280}\mu_0$.
-14. The magnetic moment. $a=\alpha/(2\pi)=1.1614\times10^{-3}$; measured $0.00115965$, $g=2.00231930$.
+14. The magnetic moment. $a=\alpha_u=1.1614\times10^{-3}$; measured $0.00115965$, $g=2.00231930$.
 15. The three regulators. Cutoff $\ln(\Lambda^{2}/m^{2})$, Pauli–Villars $\ln(M^{2}/m^{2})$, dimensional
-$\bar\epsilon^{-1}$: one coefficient $\alpha/3\pi$ in all three.
+$\bar\epsilon^{-1}$: one coefficient $2\pi\alpha_u/3\pi$ in all three.
 16. The dictionary. $\bar\epsilon^{-1}=2/(4-d)-\gamma_{\mathrm E}+\ln4\pi$; $\ln4\pi-\gamma_{\mathrm E}=1.9538$.
 17. The quadratic piece. Cutoff: $\propto\Lambda^{2}\delta_{\mu\nu}$, not the transverse projector; dimensional:
 absent, no dimensionful parameter.
-18. The anomaly's coefficient. $\alpha/(4\pi)=5.81\times10^{-4}$ in every regulator that preserves the axial Ward
+18. The anomaly's coefficient. $\alpha_u/2=5.81\times10^{-4}$ in every regulator that preserves the axial Ward
 identity, and the same value generated spuriously by one that does not.
 
 ## Summary
@@ -394,12 +394,12 @@ unreachable: the exponent is $645.7$ and the scale is $10^{280}$ times the refer
 
 Nothing is subtracted that the fields slot did not admit: no photon mass, no $\theta$ term, no anomaly. The
 subtraction is local, dimension four, and of the list's shape, which is the category's renormalisability. The numbers
-that survive are the two couplings, $137.036$ and $127.95$, and the three constants of the table.
+that survive are the two couplings, $861.023$ and $803.934$, and the three constants of the table.
 
 The regulator is a choice and the answer does not depend on it. Cutoff, Pauli–Villars and dimensional continuation
-return the same coefficient $\alpha/3\pi$ against $\ln(\Lambda^{2}/m^{2})$, $\ln(M^{2}/m^{2})$ and $\bar\epsilon^{-1}$
+return the same coefficient $2\pi\alpha_u/3\pi$ against $\ln(\Lambda^{2}/m^{2})$, $\ln(M^{2}/m^{2})$ and $\bar\epsilon^{-1}$
 respectively; they differ in whether a quadratic piece appears and in what the quadratic piece costs. The one place the
-choice reaches the answer is the axial triangle, and there it reaches it as the same number $\alpha/(4\pi)$, obtained
+choice reaches the answer is the axial triangle, and there it reaches it as the same number $\alpha_u/2$, obtained
 twice.
 
 ## Summary of Notation
@@ -413,7 +413,7 @@ twice.
 | $\beta(ϙ)$ | $\mu\,\mathrm dϙ/\mathrm d\mu$ |
 | $\delta Z_3$ | the counterterm coefficient, $-ϙ^{2}/(12\pi^{2}\bar\epsilon)$ |
 | $\mu$ | the subtraction scale |
-| $b$ | $2/3$ per species in $\mathrm d\alpha/\mathrm d\ln\mu=b\alpha^{2}/\pi$ |
+| $b$ | $2/3$ per species in $\mathrm d(2\pi\alpha_u)/\mathrm d\ln\mu=b\alpha_u^{2}/\pi$ |
 | $\Lambda$, $M$ | the cutoff and the Pauli–Villars mass |
 | $\gamma_{\mathrm E}$ | Euler's constant, $0.5772$ |
 

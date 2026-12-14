@@ -44,7 +44,7 @@ Per mille at the $Z$ pole, two per cent at $6.54\times10^{-20}$ where $1/0.2672=
 A chain of nested loops produces $n!$ orderings of the loop momenta; the renormalon is the soft configuration of that chain. Its Borel transform has a pole at $2\pi/b_0$, and the pole's residue times $e^{-2\pi/b_0\alpha_s}=e^{-7.6}=5\times10^{-4}$ is the Borel ambiguity, of the same order as the smallest term.
 
 ### 7. QED's invisibility, which is the point
-The mechanism is identical and the numbers are not. QED's optimal order is $1/\alpha=137$ and its smallest term is $e^{-137}=10^{-60}$, so no measurement reaches it and the series behaves as if it converged. The sixteenfold in the coupling is the whole difference.
+The mechanism is identical and the numbers are not. QED's optimal order is $1/\alpha_u=861$ and its smallest term is $e^{-861}=10^{-374}$, so no measurement reaches it and the series behaves as if it converged. The sixteenfold in the coupling is the whole difference.
 
 ### 8. What the corner refuses
 An error bar. The instruction to take one more order, since one more order is worse. And the identification of the smallest term with the instanton: $e^{-1/\alpha_s}=2\times10^{-4}$ against $e^{-2\pi/\alpha_s}=7\times10^{-24}$ is a factor $2.9\times10^{19}$.
@@ -75,7 +75,7 @@ where more orders stop helping.
 2. Truncation stops improving at order $1/\alpha_s=8.5$, with a smallest term of $2\times10^{-4}$.
 3. That smallest term is the best accuracy the series allows at the $Z$ pole, and it is a weight rather than a bound.
 4. Past the minimum the terms grow, so adding orders makes the answer worse and the error unbounded.
-5. QED has the same mechanism with an optimal order of $137$, which is why its asymptotic character is invisible and QCD's is not.
+5. QED has the same mechanism with an optimal order of $861$, which is why its asymptotic character is invisible and QCD's is not.
 
 ## One-Sentence Version
 

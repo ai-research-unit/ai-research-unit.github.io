@@ -1,4 +1,4 @@
-# __Two Ratios and Neither Is $Z\alpha$: The Photon and the Parton in One Corner__
+# __Two Ratios and Neither Is $2\pi Z\alpha_u$: The Photon and the Parton in One Corner__
 
 ----> <a href="../articles_physics_simplified/two-ratios-and-neither-is-z-alpha-the-photon-and-the-parton-in-one-corner_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
@@ -9,7 +9,7 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 
 **The corner.** Corner 4, the short-wavelength limit, coordinate $\varepsilon_{\mathrm{ad}}=\lambda/(2\pi L)\to0$: the probe's
 wavelength is short against the target's size. In this corner two ratios appear, and the article's claim is that
-neither of them is $Z\alpha$.
+neither of them is $2\pi Z\alpha_u$.
 
 **The term it exploits.** The bilinear's coupling to the probe, which in the short-wavelength limit becomes an eikonal
 phase. The coupling's weight is $\alpha_s/\pi$, and the probe's resolution is $\varepsilon_{\mathrm{ad}}$; these are the two ratios.
@@ -17,8 +17,8 @@ phase. The coupling's weight is $\alpha_s/\pi$, and the probe's resolution is $\
 **The number it prints.** $\alpha_s/\pi=3.75\times10^{-2}$ and, for a $3.268\times10^{-19}$ probe on a $2.468\times10^{19}$ target,
 $\varepsilon_{\mathrm{ad}}=0.628/(2\pi\times2.469\times10^{19})=0.0197$. Two numbers, both of order a few per cent, and neither contains $Z$.
 
-**What it refuses.** It refuses $Z\alpha$: the density has no electromagnetic coupling, no $Z$, no $W$, no lepton, so
-there is no $Z\alpha$ to appear. It refuses the photon as a parton: the probe is external and the density does not
+**What it refuses.** It refuses $2\pi Z\alpha_u$: the density has no electromagnetic coupling, no $Z$, no $W$, no lepton, so
+there is no $2\pi Z\alpha_u$ to appear. It refuses the photon as a parton: the probe is external and the density does not
 contain it. And it refuses to conflate the two ratios, because one is a coupling weight and the other a resolution.
 
 **The answer.**
@@ -44,8 +44,8 @@ density and not of the probe, and it is the number the corpus's sixteenfold arti
 **The second ratio.** $\varepsilon_{\mathrm{ad}}=\lambda/(2\pi L)$ is the resolution: how finely the probe sees the target. It is a
 property of the probe and the target, and it is the number that makes the corner a corner.
 
-**Why neither is $Z\alpha$.** $Z\alpha$ is the product of a charge number and the electromagnetic coupling, and the
-density has neither. A reader who expects $Z\alpha$ is thinking of a different category, and the article's point is
+**Why neither is $2\pi Z\alpha_u$.** $2\pi Z\alpha_u$ is the product of a charge number and the electromagnetic coupling, and the
+density has neither. A reader who expects $2\pi Z\alpha_u$ is thinking of a different category, and the article's point is
 that this corner's two ratios are both strong-interaction objects.
 
 **What the photon does here.** The photon is the probe and not a constituent: it appears in the initial state and in
@@ -69,7 +69,7 @@ $\alpha_s/\pi$.
 $Q=5.392\times10^{-19}$. Above that energy the coupling weight is the larger expansion parameter.
 
 **What the solutions establish.** Two ratios of the same order, one a coupling and one a resolution, and a crossing
-energy that tells which expansion is the slower. None of the three numbers is $Z\alpha$.
+energy that tells which expansion is the slower. None of the three numbers is $2\pi Z\alpha_u$.
 
 
 **The two ratios at three scales.** At $Q=3.268\times10^{-19}$ the wavelength is $3.059\times10^{18}$ and the ratio is
@@ -137,17 +137,17 @@ couple to.
 4. **The resolution.** $3.060\times10^{18}/(6.2832\times2.468\times10^{19})=0.0197$.
 5. **The crossing energy.** $QL=2\pi/(2\times3.753\times10^{-2})=83.7$,
 so $Q=5.392\times10^{-19}$ at $L=2.468\times10^{19}$.
-6. **The $Z\alpha$ check.** $Z\alpha$ appears nowhere: the density's parameters are $g_s$, $\theta$ and six masses.
+6. **The $2\pi Z\alpha_u$ check.** $2\pi Z\alpha_u$ appears nowhere: the density's parameters are $g_s$, $\theta$ and six masses.
 
 ## Summary
 
-Corner 4 has two ratios and neither is $Z\alpha$: the coupling weight $\alpha_s/\pi=3.75\times10^{-2}$ and the
+Corner 4 has two ratios and neither is $2\pi Z\alpha_u$: the coupling weight $\alpha_s/\pi=3.75\times10^{-2}$ and the
 resolution $\varepsilon_{\mathrm{ad}}=\lambda/(2\pi L)=0.0197$ for a $3.268\times10^{-19}$ probe on a $2.468\times10^{19}$ target.
 
 The resolution is the smaller at low energy and the coupling weight at high; they cross at $Q=5.392\times10^{-19}$ for a $2.468\times10^{19}$
 target. So the corner's expansion is in the resolution below that energy and in the coupling above it.
 
-The corner refuses $Z\alpha$, refuses the photon as a parton, and refuses to conflate the two ratios. The photon is the
+The corner refuses $2\pi Z\alpha_u$, refuses the photon as a parton, and refuses to conflate the two ratios. The photon is the
 probe, the parton is the target's constituent, and the density contains only the second.
 
 ## Summary of Notation

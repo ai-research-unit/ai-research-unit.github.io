@@ -3,22 +3,22 @@
 ----> <a href="../articles_physics/the-threshold-scales-of-qcd-plus-qed-the-electron-threshold-and-the-qcd-scale.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** The two principal thresholds of QCD+QED are the electron mass $m_e\simeq0.511\ \mathrm{MeV}$ and the generated QCD scale $\Lambda_{\mathrm{QCD}}\sim200\text{--}300\ \mathrm{MeV}$; together with the other fermion masses they are the only thresholds, with no weak or scalar scale.
+**Claim.** The two principal thresholds of QCD+QED are the electron mass $m_e\simeq1.6698\times10^{-23}$ and the generated QCD scale $\Lambda_{\mathrm{QCD}}\sim6.5353\times10^{-21}\text{--}9.8029\times10^{-21}$; together with the other fermion masses they are the only thresholds, with no weak or scalar scale.
 
 ## The Load-Bearing Ideas
 
 ### 1. The threshold list
 | Threshold | Approximate value | Effect crossing downward |
 |---|---:|---|
-| top quark | $\sim172\ \mathrm{GeV}$ | $N_f:6\to5$, $b_0$ rises by $\tfrac23$ |
-| bottom quark | $\sim4.18\ \mathrm{GeV}$ | $N_f:5\to4$ |
-| tau | $1.777\ \mathrm{GeV}$ | $b_{\mathrm{em}}$ drops by $\tfrac43$ |
-| charm quark | $\sim1.27\ \mathrm{GeV}$ | $N_f:4\to3$ |
-| $\Lambda_{\mathrm{QCD}}$ | $\sim200\text{--}300\ \mathrm{MeV}$ | perturbative QCD ends; confinement/chiral breaking |
-| muon | $105.66\ \mathrm{MeV}$ | $b_{\mathrm{em}}$ drops by $\tfrac43$ |
-| strange quark | $\sim93\ \mathrm{MeV}$ | light chiral flavour |
-| down/up quarks | $\sim4.7/2.2\ \mathrm{MeV}$ | light chiral flavours |
-| electron | $0.511\ \mathrm{MeV}$ | electron integrated out below; Euler–Heisenberg |
+| top quark | $\sim5.6203\times10^{-18}$ | $N_f:6\to5$, $b_0$ rises by $\tfrac23$ |
+| bottom quark | $\sim1.3659\times10^{-19}$ | $N_f:5\to4$ |
+| tau | $5.8066\times10^{-20}$ | $b_{\mathrm{em}}$ drops by $\tfrac43$ |
+| charm quark | $\sim4.1499\times10^{-20}$ | $N_f:4\to3$ |
+| $\Lambda_{\mathrm{QCD}}$ | $\sim6.5353\times10^{-21}\text{--}9.8029\times10^{-21}$ | perturbative QCD ends; confinement/chiral breaking |
+| muon | $3.4526\times10^{-21}$ | $b_{\mathrm{em}}$ drops by $\tfrac43$ |
+| strange quark | $\sim3.0389\times10^{-21}$ | light chiral flavour |
+| down/up quarks | $\sim4.7/7.1888\times10^{-23}$ | light chiral flavours |
+| electron | $1.6698\times10^{-23}$ | electron integrated out below; Euler–Heisenberg |
 
 Light-quark masses are scheme-dependent; their order below $\Lambda_{\mathrm{QCD}}$ is qualitative.
 
@@ -26,11 +26,11 @@ Light-quark masses are scheme-dependent; their order below $\Lambda_{\mathrm{QCD
 Above $m_e$ the electron contributes $Q_e^2=1$ to the photon vacuum polarisation ($\tfrac43$ in $b_{\mathrm{em}}$). Below $m_e$ it is integrated out and the photon theory becomes
 $$
 \mathcal L_{\mathrm{EH}}
-=\frac{2\alpha^2}{45m_e^4}\left[(E^2-B^2)^2+7(\mathbf E\cdot\mathbf B)^2\right].
+=\frac{2(2\pi\alpha_u)^{2}}{45m_e^4}\left[(E^2-B^2)^2+7(\mathbf E\cdot\mathbf B)^2\right].
 $$
-The running freezes at the Thomson value $\alpha(0)\simeq1/137.036$ because no charged fermion is active below $m_e$. The electron loop dominates the low-energy vacuum polarisation and gives the leading log between $m_e$ and $m_\mu$:
+The running freezes at the Thomson value $\alpha_u(0)\simeq1/861.023$ because no charged fermion is active below $m_e$. The electron loop dominates the low-energy vacuum polarisation and gives the leading log between $m_e$ and $m_\mu$:
 $$
-\alpha(m_\mu)\simeq\alpha(0)\left[1+\frac{2\alpha(0)}{3\pi}\ln\frac{m_\mu}{m_e}\right].
+2\pi\alpha_u(m_\mu)\simeq2\pi\alpha_u(0)\left[1+\frac{4\pi\alpha_u(0)}{3\pi}\ln\frac{m_\mu}{m_e}\right].
 $$
 
 ### 3. The QCD scale
@@ -41,10 +41,10 @@ $$
 Below it quarks and gluons confine into colour-singlet hadrons and chiral symmetry breaks, giving the pions as pseudo-Goldstone bosons; the effective theory becomes chiral perturbation theory with the photon and charge matrix $Q=\mathrm{diag}(+\tfrac23,-\tfrac13,-\tfrac13)$. It is the only scale generated from a coupling.
 
 ### 4. The hierarchy
-$m_e/\Lambda_{\mathrm{QCD}}\simeq2\times10^{-3}$, about $2.7$ decades. The QCD scale is the strong binding scale; the electron scale is the QED atomic scale ($\alpha^2m_e$). There is no weak or scalar scale; the muon sits just below $\Lambda_{\mathrm{QCD}}$, so it stays active through the confinement transition.
+$m_e/\Lambda_{\mathrm{QCD}}\simeq2\times10^{-3}$, about $2.7$ decades. The QCD scale is the strong binding scale; the electron scale is the QED atomic scale ($(2\pi\alpha_u)^{2}m_e$). There is no weak or scalar scale; the muon sits just below $\Lambda_{\mathrm{QCD}}$, so it stays active through the confinement transition.
 
 ### 5. Absence checks
-No $W,Z,h$ threshold; no neutrino; no scalar; no CKM factor. Threshold continuity: $\alpha_s$ continuous at quark masses, $\alpha$ continuous at charged-lepton and quark masses.
+No $W,Z,h$ threshold; no neutrino; no scalar; no CKM factor. Threshold continuity: $\alpha_s$ continuous at quark masses, $2\pi\alpha_u$ continuous at charged-lepton and quark masses.
 
 
 ### 6. Additional review points
@@ -71,7 +71,7 @@ The full article derives the QCD scale from the running coupling, distinguishes 
 **Place in the category.** The scales are used in The Two Scales of QCD+QED, The Running of the Two Couplings, and The Decoupling Corner. The parent limits are obtained by setting the other coupling to zero, and the boundary statements above identify which fields and parameters are deleted.
 
 ## Five-Sentence Summary
-The nine fermion masses and the generated scale $\Lambda_{\mathrm{QCD}}$ are the only thresholds of QCD+QED. The electron threshold at $0.511\ \mathrm{MeV}$ marks the bottom of the effective chain, below which the photon becomes Euler–Heisenberg and $\alpha$ freezes. The QCD scale at $200\text{--}300\ \mathrm{MeV}$ is generated by dimensional transmutation from $g_s$ and marks the onset of confinement and chiral symmetry breaking. The two scales are separated by about $2.7$ decades, with the muon just below the QCD scale. No weak, scalar or neutrino threshold exists.
+The nine fermion masses and the generated scale $\Lambda_{\mathrm{QCD}}$ are the only thresholds of QCD+QED. The electron threshold at $1.6698\times10^{-23}$ marks the bottom of the effective chain, below which the photon becomes Euler–Heisenberg and $2\pi\alpha_u$ freezes. The QCD scale at $6.5353\times10^{-21}\text{--}9.8029\times10^{-21}$ is generated by dimensional transmutation from $g_s$ and marks the onset of confinement and chiral symmetry breaking. The two scales are separated by about $2.7$ decades, with the muon just below the QCD scale. No weak, scalar or neutrino threshold exists.
 
 ## The One-Sentence Version
 The electron mass and $\Lambda_{\mathrm{QCD}}$ are the two principal thresholds of QCD+QED, separated by about $2.7$ decades, with no weak or scalar scale.

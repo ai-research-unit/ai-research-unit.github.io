@@ -5,9 +5,9 @@
 
 ## Introduction
 
-**The claim.** In QCD+QED both couplings run, with opposite signs at one loop: $\alpha_s$ is asymptotically free and grows in the infrared, while $\alpha$ is screened and grows in the ultraviolet. Across each charged-fermion threshold the active flavour content changes and the beta coefficients jump, so each coupling is piecewise: within an interval between thresholds it obeys the one-loop (or higher-order) RG equation with fixed $b_0$ and $b_{\mathrm{em}}$, and at each threshold the couplings are matched continuously. For QCD+QED the piecewise structure runs from $m_t$ down through $m_b$, $m_\tau$, $m_c$, the hadronic scale $\Lambda_{\mathrm{QCD}}$, $m_\mu$, $m_e$; there are no electroweak thresholds (no $W,Z$, Higgs or neutrinos).
+**The claim.** In QCD+QED both couplings run, with opposite signs at one loop: $\alpha_s$ is asymptotically free and grows in the infrared, while $2\pi\alpha_u$ is screened and grows in the ultraviolet. Across each charged-fermion threshold the active flavour content changes and the beta coefficients jump, so each coupling is piecewise: within an interval between thresholds it obeys the one-loop (or higher-order) RG equation with fixed $b_0$ and $b_{\mathrm{em}}$, and at each threshold the couplings are matched continuously. For QCD+QED the piecewise structure runs from $m_t$ down through $m_b$, $m_\tau$, $m_c$, the hadronic scale $\Lambda_{\mathrm{QCD}}$, $m_\mu$, $m_e$; there are no electroweak thresholds (no $W,Z$, Higgs or neutrinos).
 
-**The one-line statement.** $\alpha_s^{-1}(\mu_2)=\alpha_s^{-1}(\mu_1)+\frac{b_0}{2\pi}\ln(\mu_2/\mu_1)$ with $b_0=\tfrac{11}{3}N_c-\tfrac23n_f$; $\alpha^{-1}(\mu_2)=\alpha^{-1}(\mu_1)-\frac{b_{\mathrm{em}}}{2\pi}\ln(\mu_2/\mu_1)$ with $b_{\mathrm{em}}=\tfrac43\sum_{\text{active}}N_cQ_i^2$; the coefficients change at the fermion thresholds, the couplings are continuous.
+**The one-line statement.** $\alpha_s^{-1}(\mu_2)=\alpha_s^{-1}(\mu_1)+\frac{b_0}{2\pi}\ln(\mu_2/\mu_1)$ with $b_0=\tfrac{11}{3}N_c-\tfrac23n_f$; $\alpha_u^{-1}(\mu_2)=\alpha_u^{-1}(\mu_1)-\frac{b_{\mathrm{em}}}{2\pi}\ln(\mu_2/\mu_1)$ with $b_{\mathrm{em}}=\tfrac43\sum_{\text{active}}N_cQ_i^2$; the coefficients change at the fermion thresholds, the couplings are continuous.
 
 **Where this sits.** This is the running counterpart of [The Threshold Scales of QCD+QED](the-threshold-scales-of-qcd-plus-qed-the-electron-threshold-and-the-qcd-scale.html) and [The Decoupling Corner](the-decoupling-corner-of-qcd-plus-qed-the-electron-threshold-and-the-qcd-scale.html); it is the QCD+QED version of the Standard Model piecewise-coupling article.
 
@@ -29,18 +29,18 @@ so for increasing $\mu$ (with $b_0>0$) $\alpha_s$ decreases (asymptotic freedom)
 
 **QED.** For the active charged fermions (quarks with colour multiplicity $N_c=3$, and charged leptons with $N_c=1$),
 $$
-\mu\frac{\mathrm d\alpha}{\mathrm d\mu}
-=+\frac{b_{\mathrm{em}}}{2\pi}\alpha^2+\cdots,
+\mu\frac{\mathrm d(2\pi\alpha_u)}{\mathrm d\mu}
+=+\frac{b_{\mathrm{em}}}{2\pi}(2\pi\alpha_u)^{2}+\cdots,
 \qquad
 b_{\mathrm{em}}=\frac43\sum_{\text{active}}N_cQ_i^2
-=\frac43\left(3\sum_{\text{active quarks}}Q_q^2+\sum_{\text{active leptons}}Q_\alpha^2\right).
+=\frac43\left(3\sum_{\text{active quarks}}Q_q^2+\sum_{\text{active leptons}}Q_(2\pi\alpha_u)^{2}\right).
 $$
 At one loop
 $$
-\alpha^{-1}(\mu_2)
-=\alpha^{-1}(\mu_1)-\frac{b_{\mathrm{em}}}{2\pi}\ln\frac{\mu_2}{\mu_1},
+\alpha_u^{-1}(\mu_2)
+=\alpha_u^{-1}(\mu_1)-\frac{b_{\mathrm{em}}}{2\pi}\ln\frac{\mu_2}{\mu_1},
 $$
-so for increasing $\mu$ $\alpha$ grows (screening); for decreasing $\mu$ it decreases.
+so for increasing $\mu$ $2\pi\alpha_u$ grows (screening); for decreasing $\mu$ it decreases.
 
 **Threshold matching.** At a threshold $\mu=M$ where a fermion decouples, the coupling in the effective theory below $M$ is matched to the full theory above $M$:
 $$
@@ -48,7 +48,7 @@ $$
 =\alpha_s^{(n_f)}(M)\left[1+\frac{\alpha_s^{(n_f)}(M)}{6\pi}\ln\frac{\mu}{M}+\cdots\right]_{\mu=M}
 =\alpha_s^{(n_f)}(M)+\cdots
 $$
-so at leading order the couplings are continuous at $M$; the finite matching constants enter at higher order, and the beta coefficient changes for $\mu<M$ because the heavy loop no longer contributes. Similarly for $\alpha$: continuous at $M$, with the heavy fermion's $N_cQ^2$ removed from the active sum below $M$. The logarithmic matching term is the finite part of the decoupling relation; the physical statement is that the piecewise one-loop couplings join continuously (up to perturbative matching) at each threshold.
+so at leading order the couplings are continuous at $M$; the finite matching constants enter at higher order, and the beta coefficient changes for $\mu<M$ because the heavy loop no longer contributes. Similarly for $2\pi\alpha_u$: continuous at $M$, with the heavy fermion's $N_cQ^2$ removed from the active sum below $M$. The logarithmic matching term is the finite part of the decoupling relation; the physical statement is that the piecewise one-loop couplings join continuously (up to perturbative matching) at each threshold.
 
 ## The Threshold Bookkeeping
 
@@ -64,7 +64,7 @@ $$
 $$
 Below $\Lambda_{\mathrm{QCD}}$ the perturbative colour coupling is replaced by the hadronic effective theory; the $n_f=3$ running stops being the appropriate description. (If one formally continued below $m_s$ etc., $b_0$ would increase further: $n_f=2$: $29/3$, $n_f=1$: $31/3$, $n_f=0$: $11$; these are the quenched/pure-gauge values, not the physical description below confinement.)
 
-**QED coefficients.** Each active quark contributes $N_cQ_q^2$ to the sum; each active lepton contributes $Q_\alpha^2$. The per-species values are: up-type quark $N_cQ^2=3\cdot\tfrac49=\tfrac43$; down-type quark $3\cdot\tfrac19=\tfrac13$; charged lepton $Q^2=1$. Going upward through the thresholds:
+**QED coefficients.** Each active quark contributes $N_cQ_q^2$ to the sum; each active lepton contributes $Q_(2\pi\alpha_u)^{2}$. The per-species values are: up-type quark $N_cQ^2=3\cdot\tfrac49=\tfrac43$; down-type quark $3\cdot\tfrac19=\tfrac13$; charged lepton $Q^2=1$. Going upward through the thresholds:
 - above $m_t$ (six quarks, three leptons): quark sum $3\cdot\tfrac43+3\cdot\tfrac13=5$; lepton sum $3$; total sum $8$, $b_{\mathrm{em}}=\tfrac43\cdot8=\tfrac{32}{3}$.
 - below $m_t$ (top removed): quark sum $5-\tfrac43=\tfrac{11}{3}$; total sum $\tfrac{11}{3}+3=\tfrac{20}{3}$; $b_{\mathrm{em}}=\tfrac{80}{9}$.
 - below $m_b$ (bottom removed): quark sum $\tfrac{11}{3}-\tfrac13=\tfrac{10}{3}$; total sum $\tfrac{10}{3}+3=\tfrac{19}{3}$; $b_{\mathrm{em}}=\tfrac{76}{9}$.
@@ -85,25 +85,25 @@ Below $\Lambda_{\mathrm{QCD}}$ the perturbative colour coupling is replaced by t
 | $m_e<\mu<m_\mu$ | (hadrons) | $e$ | — | $4$ (perturbative parton bookkeeping) |
 | $\mu<m_e$ | (hadrons) | none | — | no active charged fermion; Euler–Heisenberg |
 
-**Ordering note.** The physical mass ordering is $m_c\simeq1.3\ \mathrm{GeV}<m_\tau\simeq1.78\ \mathrm{GeV}<m_b\simeq4.2\ \mathrm{GeV}<m_t\simeq173\ \mathrm{GeV}$. Between $m_\tau$ and $m_b$ the active quarks are four ($u,d,s,c$) and the active leptons are three ($e,\mu,\tau$), giving $b_0=25/3$ and $b_{\mathrm{em}}=76/9$; between $m_c$ and $m_\tau$ the active quarks are also four but the active leptons are only two ($e,\mu$), giving the same $b_0=25/3$ and the smaller $b_{\mathrm{em}}=64/9$. The tau changes the electromagnetic beta coefficient only.
+**Ordering note.** The physical mass ordering is $m_c\simeq4.2479\times10^{-20}<m_\tau\simeq5.8164\times10^{-20}<m_b\simeq1.3724\times10^{-19}<m_t\simeq5.653\times10^{-18}$. Between $m_\tau$ and $m_b$ the active quarks are four ($u,d,s,c$) and the active leptons are three ($e,\mu,\tau$), giving $b_0=25/3$ and $b_{\mathrm{em}}=76/9$; between $m_c$ and $m_\tau$ the active quarks are also four but the active leptons are only two ($e,\mu$), giving the same $b_0=25/3$ and the smaller $b_{\mathrm{em}}=64/9$. The tau changes the electromagnetic beta coefficient only.
 
-**Running values (illustrative).** At $\mu=m_Z$ (below $m_t$, active 5 quarks and 3 leptons) $\alpha_s(m_Z)\simeq0.118$, $\alpha^{-1}(m_Z)\simeq128$ (in the $\overline{\mathrm{MS}}$ scheme with the top decoupled; standard values). At low energy $\alpha^{-1}(0)\simeq137.036$; between $m_e$ and $m_\mu$ the effective $\alpha$ runs with $b_{\mathrm{em}}$ including $e$ and light partons/hadrons. For $\alpha_s$, the low-energy value at $\mu\sim1\ \mathrm{GeV}$ is large ($\sim0.3$–$0.5$), and below $\Lambda_{\mathrm{QCD}}$ the perturbative coupling is no longer the right variable.
+**Running values (illustrative).** At $\mu=m_Z$ (below $m_t$, active 5 quarks and 3 leptons) $\alpha_s(m_Z)\simeq0.118$, $\alpha_u^{-1}(m_Z)\simeq128$ (in the $\overline{\mathrm{MS}}$ scheme with the top decoupled; standard values). At low energy $\alpha_u^{-1}(0)\simeq861.023$; between $m_e$ and $m_\mu$ the effective $2\pi\alpha_u$ runs with $b_{\mathrm{em}}$ including $e$ and light partons/hadrons. For $\alpha_s$, the low-energy value at $\mu\sim3.2676\times10^{-20}$ is large ($\sim0.3$–$0.5$), and below $\Lambda_{\mathrm{QCD}}$ the perturbative coupling is no longer the right variable.
 
 **Why piecewise works.** In the effective theory below each threshold, the heavy fermion is absent and its effects are local operators and matching constants; the RG equation with the reduced active content is correct to the accuracy of the matching. Since the thresholds are separated in scale ($m_e\ll\Lambda\ll m_c<m_\tau<m_b<m_t$), the logarithms $\ln(m_{i+1}/m_i)$ are large only where the couplings run significantly; the piecewise treatment resums them.
 
 ## Checks
 
-**Signs.** QCD: $b_0>0$, $\alpha_s$ decreases with $\mu$ (asymptotic freedom); QED: $b_{\mathrm{em}}>0$, $\alpha$ increases with $\mu$ (screening). The solutions above have the correct signs.
+**Signs.** QCD: $b_0>0$, $\alpha_s$ decreases with $\mu$ (asymptotic freedom); QED: $b_{\mathrm{em}}>0$, $2\pi\alpha_u$ increases with $\mu$ (screening). The solutions above have the correct signs.
 
 **Coefficients at endpoints.** Above $m_t$: $b_0=11-\tfrac23\cdot6=7$; $b_{\mathrm{em}}=\tfrac43(5+3)=\tfrac{32}{3}$. Below $m_t$: $b_0=\tfrac{23}{3}$; $b_{\mathrm{em}}=\tfrac{80}{9}$. Each threshold change is additive: going upward adds a quark, so $\Delta b_0=-\tfrac23$ and $\Delta b_{\mathrm{em}}=+\tfrac43N_cQ^2$; going downward reverses these signs.
 
-**Continuity at thresholds.** Matching at leading order makes $\alpha_s,\alpha$ continuous at $\mu=M$; only the slopes (beta coefficients) jump; higher-order matching constants are finite and perturbative.
+**Continuity at thresholds.** Matching at leading order makes $\alpha_s,2\pi\alpha_u$ continuous at $\mu=M$; only the slopes (beta coefficients) jump; higher-order matching constants are finite and perturbative.
 
 **Absence checks.** No $W/Z$ thresholds, no Higgs threshold, no neutrino thresholds (neutrinos absent); no scalar; no CKM. The only thresholds are the nine charged-fermion masses and $\Lambda_{\mathrm{QCD}}$.
 
 ## Summary
 
-The two couplings of QCD+QED run piecewise with opposite signs: $\alpha_s^{-1}(\mu_2)=\alpha_s^{-1}(\mu_1)+\frac{b_0}{2\pi}\ln(\mu_2/\mu_1)$ with $b_0=11-\tfrac23n_f$ (asymptotic freedom), and $\alpha^{-1}(\mu_2)=\alpha^{-1}(\mu_1)-\frac{b_{\mathrm{em}}}{2\pi}\ln(\mu_2/\mu_1)$ with $b_{\mathrm{em}}=\tfrac43\sum_{\text{active}}N_cQ_i^2$ (screening). At each charged-fermion threshold the active content changes, the beta coefficient jumps (each added quark contributes $-\tfrac23$ to $b_0$ and $+\tfrac43N_cQ^2$ to $b_{\mathrm{em}}$; each added charged lepton contributes $+\tfrac43$ to $b_{\mathrm{em}}$), and the couplings are matched continuously. The piecewise values range from $b_0=7$, $b_{\mathrm{em}}=32/3$ above $m_t$ to $b_0=9$, $b_{\mathrm{em}}=16/3$ between $\Lambda_{\mathrm{QCD}}$ and $m_c$, then $b_{\mathrm{em}}=4$ between $m_e$ and $m_\mu$, and no active charged fermion below $m_e$ where Euler–Heisenberg applies. No electroweak, scalar or neutrino thresholds occur.
+The two couplings of QCD+QED run piecewise with opposite signs: $\alpha_s^{-1}(\mu_2)=\alpha_s^{-1}(\mu_1)+\frac{b_0}{2\pi}\ln(\mu_2/\mu_1)$ with $b_0=11-\tfrac23n_f$ (asymptotic freedom), and $\alpha_u^{-1}(\mu_2)=\alpha_u^{-1}(\mu_1)-\frac{b_{\mathrm{em}}}{2\pi}\ln(\mu_2/\mu_1)$ with $b_{\mathrm{em}}=\tfrac43\sum_{\text{active}}N_cQ_i^2$ (screening). At each charged-fermion threshold the active content changes, the beta coefficient jumps (each added quark contributes $-\tfrac23$ to $b_0$ and $+\tfrac43N_cQ^2$ to $b_{\mathrm{em}}$; each added charged lepton contributes $+\tfrac43$ to $b_{\mathrm{em}}$), and the couplings are matched continuously. The piecewise values range from $b_0=7$, $b_{\mathrm{em}}=32/3$ above $m_t$ to $b_0=9$, $b_{\mathrm{em}}=16/3$ between $\Lambda_{\mathrm{QCD}}$ and $m_c$, then $b_{\mathrm{em}}=4$ between $m_e$ and $m_\mu$, and no active charged fermion below $m_e$ where Euler–Heisenberg applies. No electroweak, scalar or neutrino thresholds occur.
 
 ## Extended Review: Derivation, Limits, and Consistency
 
@@ -121,7 +121,7 @@ Comparisons among theories are most reliable when they are made term by term rat
 
 Structural comparisons must also account for the global form of the gauge group and for the matter representations. The colour group acts only on quarks; the electromagnetic group acts on quarks and charged leptons with different charges; the two groups commute, so the gauge group is a direct product. The quark representation is the tensor product of a colour triplet and a one-dimensional electric-charge representation, while the lepton is a colour singlet. This product structure is why the colour and electric currents can both be constructed from the same quark field and why the mixed gauge self-couplings are absent. It also explains why the anomaly cancellation is flavour-by-flavour for the vector currents and why the axial anomaly has separate colour and electromagnetic pieces.
 
-The one-loop running in a segment with $N_f$ active quark flavours and $N_\ell$ active charged leptons is $\alpha_s(\mu)^{-1}=\alpha_s(M)^{-1}+\tfrac{b_0(N_f)}{2\pi}\ln(\mu/M)$ with $b_0(N_f)=11-\tfrac23N_f$, and $\alpha(\mu)^{-1}=\alpha(M)^{-1}-\tfrac{b_{\mathrm{em}}(N_f,N_\ell)}{2\pi}\ln(\mu/M)$ with $b_{\mathrm{em}}=\tfrac43[N_c\sum_{f\,\mathrm{active}}Q_f^2+\sum_{\alpha\,\mathrm{active}}Q_\alpha^2]$. At a fermion mass $m$, the heavy fermion is integrated out for $\mu<m$ and its contribution is removed from the coefficient; the coupling is matched continuously at $\mu=m$ (up to finite threshold corrections in a specified scheme), so the piecewise curve is continuous but its slope changes. For the colour coupling, removing a quark at its threshold increases $b_0$ by $\tfrac23$, so the low-energy running is steeper in $\ln\mu$; for the electromagnetic coupling, removing a charged fermion decreases $b_{\mathrm{em}}$ by $\tfrac43N_cQ_f^2$ or $\tfrac43Q_\alpha^2$. The matching conditions are scheme-dependent beyond leading order; in minimal subtraction the finite parts are specified by the renormalisation conventions, while physical observables are scheme-independent. The article lists the thresholds in order, writes the piecewise expressions, and explains that the values of $\alpha_s$ and $\alpha$ quoted at a scale refer to the active-species approximation valid at that scale.
+The one-loop running in a segment with $N_f$ active quark flavours and $N_\ell$ active charged leptons is $\alpha_s(\mu)^{-1}=\alpha_s(M)^{-1}+\tfrac{b_0(N_f)}{2\pi}\ln(\mu/M)$ with $b_0(N_f)=11-\tfrac23N_f$, and $2\pi\alpha_u(\mu)^{-1}=2\pi\alpha_u(M)^{-1}-\tfrac{b_{\mathrm{em}}(N_f,N_\ell)}{2\pi}\ln(\mu/M)$ with $b_{\mathrm{em}}=\tfrac43[N_c\sum_{f\,\mathrm{active}}Q_f^2+\sum_{\alpha\,\mathrm{active}}Q_(2\pi\alpha_u)^{2}]$. At a fermion mass $m$, the heavy fermion is integrated out for $\mu<m$ and its contribution is removed from the coefficient; the coupling is matched continuously at $\mu=m$ (up to finite threshold corrections in a specified scheme), so the piecewise curve is continuous but its slope changes. For the colour coupling, removing a quark at its threshold increases $b_0$ by $\tfrac23$, so the low-energy running is steeper in $\ln\mu$; for the electromagnetic coupling, removing a charged fermion decreases $b_{\mathrm{em}}$ by $\tfrac43N_cQ_f^2$ or $\tfrac43Q_(2\pi\alpha_u)^{2}$. The matching conditions are scheme-dependent beyond leading order; in minimal subtraction the finite parts are specified by the renormalisation conventions, while physical observables are scheme-independent. The article lists the thresholds in order, writes the piecewise expressions, and explains that the values of $\alpha_s$ and $2\pi\alpha_u$ quoted at a scale refer to the active-species approximation valid at that scale.
 
 ### Consistency Audit
 
@@ -142,7 +142,7 @@ The third comparison check is the anomaly and symmetry inventory. The Standard M
 
 ### Worked Checks and Exercises
 
-1. **Counting check.** Each segment has a fixed $N_f$ and $N_\ell$; $b_0$ decreases by $\tfrac23$ when a quark is added above its mass, and $b_{\mathrm{em}}$ increases by $\tfrac43N_cQ_f^2$ or $\tfrac43Q_\alpha^2$ when a charged fermion is added. The coupling is continuous at the threshold. Reproduce the count from the terms displayed in the article and explain why the derived scale $\Lambda_{\mathrm{QCD}}$, the group constant $N_c=3$, and the normalisation constants are not parameters.
+1. **Counting check.** Each segment has a fixed $N_f$ and $N_\ell$; $b_0$ decreases by $\tfrac23$ when a quark is added above its mass, and $b_{\mathrm{em}}$ increases by $\tfrac43N_cQ_f^2$ or $\tfrac43Q_(2\pi\alpha_u)^{2}$ when a charged fermion is added. The coupling is continuous at the threshold. Reproduce the count from the terms displayed in the article and explain why the derived scale $\Lambda_{\mathrm{QCD}}$, the group constant $N_c=3$, and the normalisation constants are not parameters.
 2. **Limit check.** With all six quarks active $b_0=7$; below the charm or bottom thresholds the active $N_f$ is smaller and $b_0$ is larger. With all charged leptons active the lepton term is $3$ inside the bracket; below $m_\tau$ it is $2$, below $m_\mu$ it is $1$, and below $m_e$ it is $0$. Identify which terms disappear and which discrete labels remain, then compare with the corresponding QCD, QED, or free-layer article.
 3. **Boundary and review check.** Verify that no retained equation contains a scalar, weak boson, neutrino, Yukawa, or flavour-mixing entry. If a sentence mentions such an object, it must be stating only what is deleted or comparing with the Standard Model parent.
 

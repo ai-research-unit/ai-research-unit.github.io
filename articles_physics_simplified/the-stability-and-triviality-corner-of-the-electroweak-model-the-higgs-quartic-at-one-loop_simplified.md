@@ -8,14 +8,14 @@
 ## The Load-Bearing Ideas
 
 1. **Beta function:** $16\pi^2\beta_\lambda=24\lambda^2-6y_t^4+\frac{3}{8}(2g^4+(g^2+g_{\mathrm Y}^2)^2)+\cdots$; the top term's factor $6$ includes colour multiplicity three and the Dirac trace; no gluon contribution.
-2. **Stability:** top Yukawa drives $\lambda$ negative at high scales when $\lambda$ is small; $\lambda(\Lambda)\gtrsim0$ gives a lower bound on $m_h$ for given $m_t$ and cutoff; the measured $m_h\simeq125$ GeV and $m_t\simeq173$ GeV are near the metastability edge.
+2. **Stability:** top Yukawa drives $\lambda$ negative at high scales when $\lambda$ is small; $\lambda(\Lambda)\gtrsim0$ gives a lower bound on $m_h$ for given $m_t$ and cutoff; the measured $m_h\simeq4.0845\times10^{-18}$ and $m_t\simeq5.653\times10^{-18}$ are near the metastability edge.
 3. **Triviality:** $24\lambda^2>0$ makes large $\lambda$ grow and hit a Landau pole below the cutoff; this gives an upper bound on $\lambda$ and $m_h$ for a given cutoff.
 4. **Mass relation:** $m_h^2=2\lambda v^2$; combining stability and triviality gives an allowed band in $(m_h,m_t)$.
 5. **No colour sector:** no gluon loop or colour threshold enters $\beta_\lambda$; colour multiplicity three enters only through the top Yukawa term.
 
 ## Preserved Numbers and Qualifications
 
-Coefficients: $24\lambda^2$, $-6y_t^4$, gauge $\frac{3}{8}(2g^4+(g^2+g_{\mathrm Y}^2)^2)$; $m_h^2=2\lambda v^2$; $m_h\simeq125$ GeV; $m_t\simeq173$ GeV. Stability lower bound and triviality upper bound depend on cutoff and include higher-order corrections; no colour gauge term.
+Coefficients: $24\lambda^2$, $-6y_t^4$, gauge $\frac{3}{8}(2g^4+(g^2+g_{\mathrm Y}^2)^2)$; $m_h^2=2\lambda v^2$; $m_h\simeq4.0845\times10^{-18}$; $m_t\simeq5.653\times10^{-18}$. Stability lower bound and triviality upper bound depend on cutoff and include higher-order corrections; no colour gauge term.
 
 ## Worked Numbers and Relations
 The following relations are the exact ones preserved from the full article; they introduce no new claim and no rounded value.
@@ -27,7 +27,7 @@ The following relations are the exact ones preserved from the full article; they
 | parameter count | $17=4+9+4$ in the broken basis |
 | with stability $\lambda(\Lambda)\gtrsim0$ and triviality $\lambda(\Lambda)\lesssim$ perturbative bound; no colour gauge term. | preserved relation |
 | The scalar potential at tree level is $V=\mu^2H^\dagger H+\lambda(H^\dagger H)^2$ with $\mu^2<0$ and $\lambda>0$ in the broken minimum. At one loop the top Yukawa drives $\lambda$ negative at high scales because the term $-6y_t^4$ (the factor six includes colour multiplicity three and the Dirac trace) dominates over the positive $24\lambda^2$ when $\lambda$. | preserved relation |
-| the precise bound includes two-loop terms and the gauge contributions. For the measured $m_h\simeq125$ GeV and $m_t\simeq173$ GeV the vacuum is near-critical (meta-stable) at one loop when extrapolated to high scales. | preserved relation |
+| the precise bound includes two-loop terms and the gauge contributions. For the measured $m_h\simeq4.0845\times10^{-18}$ and $m_t\simeq5.653\times10^{-18}$ the vacuum is near-critical (meta-stable) at one loop when extrapolated to high scales. | preserved relation |
 
 The qualifications are the same as in the full article: colour is not gauged, the dimension-four cut excludes higher-dimensional operators, the Standard Model parent is not edited, and the numerical values of the parameters are inputs rather than predictions.
 

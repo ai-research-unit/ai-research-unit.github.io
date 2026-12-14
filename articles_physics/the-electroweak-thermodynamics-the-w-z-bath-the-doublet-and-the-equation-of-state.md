@@ -34,7 +34,7 @@ $$
 
 where the bracket counts the four gauge fields, the doublet and the fermions with the Fermi weight; more transparently one writes $g_* = 12+\frac78\cdot90$.
 
-The bath is coupled to the doublet through the thermal mass. The one-loop finite-temperature effective potential adds $c\,T^2|H|^2$ with $c$ containing $g^2,g_{\mathrm Y}^2$ and $y_t^2$ (and no colour gauge coupling). The thermal mass makes the curvature positive at high $T$, so the origin $H=0$ is stable in the symmetric phase. As $T$ decreases the effective mass-squared becomes negative and the modulus rolls to a nonzero value; because the barrier is absent or small for the physical Higgs mass, the transition is a crossover. The critical temperature is around $160$ GeV, well above $M_W$; the exact value depends on the renormalized parameters and the thermal resummation.
+The bath is coupled to the doublet through the thermal mass. The one-loop finite-temperature effective potential adds $c\,T^2|H|^2$ with $c$ containing $g^2,g_{\mathrm Y}^2$ and $y_t^2$ (and no colour gauge coupling). The thermal mass makes the curvature positive at high $T$, so the origin $H=0$ is stable in the symmetric phase. As $T$ decreases the effective mass-squared becomes negative and the modulus rolls to a nonzero value; because the barrier is absent or small for the physical Higgs mass, the transition is a crossover. The critical temperature is around $5.2282\times10^{-18}$, well above $M_W$; the exact value depends on the renormalized parameters and the thermal resummation.
 
 ## Equation of State and Trace Anomaly
 
@@ -54,7 +54,7 @@ $$
 
 which vanishes for a conformal plasma and is peaked at the electroweak crossover where the masses and couplings vary rapidly. The equation of state $p(\epsilon)$ is close to $p=\epsilon/3$ except in the narrow crossover region. The absence of a colour gauge sector removes the gluon contribution $16$ from the bosonic count and removes the QCD phase transition; there is no colour deconfinement transition and no colour condensate. The quark contribution to $g_*$ remains because the colour multiplicity three is retained.
 
-Checks: four gauge connections and one doublet; twelve fermion species with colour multiplicity three; $g_*^{\mathrm{bos}}=12$, $g_*^{\mathrm{ferm}}=90$, $g_*=90.75$; radiation equation of state $p=\rho/3$; smooth crossover at $T\sim160$ GeV; no colour plasma.
+Checks: four gauge connections and one doublet; twelve fermion species with colour multiplicity three; $g_*^{\mathrm{bos}}=12$, $g_*^{\mathrm{ferm}}=90$, $g_*=90.75$; radiation equation of state $p=\rho/3$; smooth crossover at $T\sim5.2282\times10^{-18}$; no colour plasma.
 
 ## Detail: The $W/Z$ Bath, the Doublet and the Equation of State
 This article passes from the classical density to the quantum bookkeeping: modes, gauge fixing, propagators or loops, with the colour multiplicity kept as a plain factor of three.

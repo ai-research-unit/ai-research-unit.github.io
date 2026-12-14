@@ -7,8 +7,8 @@
 
 $$
 \boxed{\;\frac{\alpha_s}{\pi}=\frac{0.1179}{\pi}=3.75\times10^{-2},
-\qquad \frac{\alpha}{\pi}=2.32\times10^{-3},
-\qquad \frac{\alpha_s/\pi}{\alpha/\pi}=16.2\;}
+\qquad 2\alpha_u=2.32\times10^{-3},
+\qquad \frac{\alpha_s/\pi}{2\alpha_u}=16.2\;}
 $$
 
 ## The Corner in Brief
@@ -30,7 +30,7 @@ No row of the density is deleted and the parameter count stays at eight. The cor
 One power of $\frac{1}{2\pi}$ is one closed loop, so the corner spends one weight per loop and prints it once. The weight is $\alpha_s/\pi=0.1179/3.14159=3.753\times10^{-2}$. It is not an error bar; it is the price of the cut.
 
 ### 3. The comparison with the electromagnetic sector
-$\alpha/\pi=2.32\times10^{-3}$ at zero momentum, which is $1/(137\pi)$. The ratio is $3.753\times10^{-2}/2.32\times10^{-3}=16.18$. At the $Z$ pole the electromagnetic weight rises to $2.49\times10^{-3}$ and the ratio falls to $15.1$, so $16.2$ is the conservative reading of the corpus's number.
+$2\alpha_u=2.32\times10^{-3}$ at zero momentum, which is $1/(430.5)$. The ratio is $3.753\times10^{-2}/2.32\times10^{-3}=16.18$. At the $Z$ pole the electromagnetic weight rises to $2.49\times10^{-3}$ and the ratio falls to $15.1$, so $16.2$ is the conservative reading of the corpus's number.
 
 ### 4. The coefficients are not small either
 The series' coefficients are $11$, $-2/3$, $102$, $-38/3$. The product $(\alpha_s/\pi)\times11=0.41$ is the size of the two-loop correction against the one-loop one, which is why the running is a one-loop story with a visible second term rather than a series of negligible refinements.

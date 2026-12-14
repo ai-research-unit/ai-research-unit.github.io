@@ -10,7 +10,7 @@ away. The non-relativistic corner throws away the tower above $p^{2}/2m$. What i
 throws away, and where does that size come from?
 
 **The claim.** The relative size of the first deleted term is $p^{2}/4m^{2}$, which is $v^{2}/4$: a formula in the
-coordinate with no coefficient from the layer. QED's version printed $(Z\alpha)^{2}$ because a Coulomb problem
+coordinate with no coefficient from the layer. QED's version printed $(2\pi Z\alpha_u)^{2}$ because a Coulomb problem
 supplied $Z$. Here the theory supplies only $c$, which sits in the arena and in none of the ten parameters. So the
 corner cannot print a value. It is the first corner in the corpus whose budget is empty for want of a quantity rather
 than for want of a symbol.
@@ -33,7 +33,7 @@ corpus supplies.
 **Standing.** The expansion is the one of [the Foldy–Wouthuysen
 article](../articles_physics/foldy-wouthuysen-without-a-field-the-four-terms-that-survive-and-the-three-that-do-not.html);
 the carriers are the twelve Dirac fields with the nine charged masses; $c=1$ in these units is in the arena.
-The QED comparison uses $p=Z\alpha m_ec$ for the hydrogen ground state, with $Z=1$ and $\alpha=7.297\times10^{-3}$.
+The QED comparison uses $p=2\pi Z\alpha_u m_ec$ for the hydrogen ground state, with $Z=1$ and $2\pi\alpha_u=7.297\times10^{-3}$.
 
 ## The Density and the Action from the Force
 
@@ -77,14 +77,14 @@ The solutions supply the missing $p$, and the comparison with QED shows why thei
 $v^{2}/4$ varies continuously from $0$ to $\tfrac14$ as $p$ goes from $0$ to $m$. The layer has no preferred $p$ and
 therefore no preferred value of its own expansion parameter.
 
-**QED's supply.** In hydrogen the Coulomb problem fixes $p\sim Z\alpha m_ec$ for the ground state. Substituting,
+**QED's supply.** In hydrogen the Coulomb problem fixes $p\sim 2\pi Z\alpha_u m_ec$ for the ground state. Substituting,
 
 $$
-\frac{p^{2}}{4m^{2}}=\frac{(Z\alpha)^{2}}{4}=1.33\times10^{-5}\quad(Z=1),
+\frac{p^{2}}{4m^{2}}=\frac{(2\pi Z\alpha_u)^{2}}{4}=1.33\times10^{-5}\quad(Z=1),
 $$
 
-which is the $(Z\alpha)^{2}=5.3\times10^{-5}$ scale of the fine structure, up to the coefficient $\tfrac14$. The
-number exists because the potential supplied $Z$ and $\alpha$; the theory did not.
+which is the $(2\pi Z\alpha_u)^{2}=5.3\times10^{-5}$ scale of the fine structure, up to the coefficient $\tfrac14$. The
+number exists because the potential supplied $Z$ and $2\pi\alpha_u$; the theory did not.
 
 **The free layer's supply.** There is no potential. The only candidate for a fixed momentum is a boundary condition
 — a box, a beam energy, a thermal bath — and each is a property of the apparatus. So the corner's value is a
@@ -105,15 +105,15 @@ $v^{2}/4=9.8\times10^{-7}$. The number is small and it is not the layer's.
 **The top at $3.2676\times10^{-29}$.** $m=5.653\times10^{-18}$, so $v=3.40\times10^{-6}$ and $v^{2}/4=2.9\times10^{-12}$.
 The same formula, a different process, a different number.
 
-**The atomic case.** A hydrogen electron has $v=\alpha=7.3\times10^{-3}$ and $v^{2}/4=1.3\times10^{-5}$. The
-coincidence with $(Z\alpha)^{2}/4$ is the statement that the atom's momentum is the charge's, not the layer's.
+**The atomic case.** A hydrogen electron has $v=2\pi\alpha_u=7.3\times10^{-3}$ and $v^{2}/4=1.3\times10^{-5}$. The
+coincidence with $(2\pi Z\alpha_u)^{2}/4$ is the statement that the atom's momentum is the charge's, not the layer's.
 
 **The thermal case.** At temperature $T$, a non-relativistic carrier has $v\sim\sqrt{3T/m}$. At room
 temperature and for the electron this is $1.3\times10^{-5}$, and the correction is $4\times10^{-11}$. The bath sets
 the number.
 
 **The comparison of budgets.** The corpus's other corners print $\alpha_s/\pi=3.75\times10^{-2}$,
-$\alpha/\pi=2.3\times10^{-3}$, $(Z\alpha)^{2}=5.3\times10^{-5}$ and $Z\alpha=7.3\times10^{-3}$. Each carries a
+$2\alpha_u=2.3\times10^{-3}$, $(2\pi Z\alpha_u)^{2}=5.3\times10^{-5}$ and $2\pi Z\alpha_u=7.3\times10^{-3}$. Each carries a
 coupling or a charge. This one carries neither, and that is its signature.
 
 ## The Effective Theory
@@ -166,8 +166,8 @@ only constant in it, $c$, belongs to the arena.
 **Why the trajectory can supply it and the theory cannot.** A trajectory is a solution, and a solution carries a
 velocity. The density is a functional of fields, and a field carries no velocity until a solution is chosen. That is
 the sense in which the corner's budget is empty for want of a quantity rather than a symbol: the symbol $v$ exists,
-and the quantity is supplied by the solution and not by the theory. QED's $(Z\alpha)^{2}$ is the opposite case, where
-a Coulomb problem supplies $Z$ from outside and the theory supplies $\alpha$ from inside.
+and the quantity is supplied by the solution and not by the theory. QED's $(2\pi Z\alpha_u)^{2}$ is the opposite case, where
+a Coulomb problem supplies $Z$ from outside and the theory supplies $2\pi\alpha_u$ from inside.
 
 **The scale the corner prints.** At $v=0.1$ the relative size is $2.5\times10^{-3}$; at $v=0.01$ it is
 $2.5\times10^{-5}$. The number moves with the process and not with the carrier, so a single carrier can present
@@ -183,10 +183,10 @@ statement about a chosen solution and never about the layer.
 1. The ratio. $(p^{4}/8m^{3})/(p^{2}/2m)=p^{2}/4m^{2}$, and $p=mv$ at leading order gives $v^{2}/4$.
 2. The electron at $3.2676\times10^{-29}$. $v=\sqrt{2(3.2676\times10^{-29})/(1.6698\times10^{-23})}=1.98\times10^{-3}$, so $v^{2}/4=9.8\times10^{-7}$.
 3. The top at $3.2676\times10^{-29}$. $v=\sqrt{2(3.2676\times10^{-29})/(5.653\times10^{-18})}=3.40\times10^{-6}$, so $v^{2}/4=2.9\times10^{-12}$.
-4. QED's value. $p=Z\alpha m$ gives $p^{2}/4m^{2}=(Z\alpha)^{2}/4=1.33\times10^{-5}$, of the order of the fine
+4. QED's value. $p=2\pi Z\alpha_u m$ gives $p^{2}/4m^{2}=(2\pi Z\alpha_u)^{2}/4=1.33\times10^{-5}$, of the order of the fine
    structure's $5.3\times10^{-5}$.
 5. The parameters. The ten are nine masses and $m_h$; $c$ is not among them, and $v$ is not a parameter at all.
-6. The budget comparison. $\alpha_s/\pi=3.75\times10^{-2}$ and $\alpha/\pi=2.3\times10^{-3}$ both carry a coupling;
+6. The budget comparison. $\alpha_s/\pi=3.75\times10^{-2}$ and $2\alpha_u=2.3\times10^{-3}$ both carry a coupling;
    $v^{2}/4$ carries none, and its value is $0$ to $\tfrac14$ depending on the process.
 
 ## Summary
@@ -194,7 +194,7 @@ statement about a chosen solution and never about the layer.
 The first term the non-relativistic corner deletes is $p^{4}/8m^{3}$, and its size relative to the kinetic term is
 $p^{2}/4m^{2}=v^{2}/4$. The coefficient is the layer's; the variable is not.
 
-QED could print $(Z\alpha)^{2}$ because a Coulomb problem fixed the momentum. The free layer has no potential, so its
+QED could print $(2\pi Z\alpha_u)^{2}$ because a Coulomb problem fixed the momentum. The free layer has no potential, so its
 momentum is whatever the process supplies, and the corner's value varies from zero to a quarter with the process.
 
 This is the first corner in the corpus whose budget is empty for want of a quantity rather than a symbol. It prints
@@ -209,7 +209,7 @@ a formula, and the formula is the whole of what it can print.
 | $v$ | the carrier speed |
 | $c$ | $1$, in the arena |
 | $Z$ | the nuclear charge, absent here |
-| $\alpha$ | $7.297\times10^{-3}$, zero in the layer |
+| $2\pi\alpha_u$ | $7.297\times10^{-3}$, zero in the layer |
 | $\mathbf v$ | the guidance velocity, $\nabla S/m$ |
 | $S$ | the phase of the solution |
 | $v^{2}/4$ | the deleted term's relative size |
@@ -221,4 +221,4 @@ a formula, and the formula is the whole of what it can print.
 - [The Galilean Limit of a Dirac Field Is the Lévy-Leblond Field](../articles_physics/the-galilean-limit-of-a-dirac-field-is-the-levy-leblond-field.html). The corner stated as an equation rather than a series.
 - [The Free Effective Theory: The Leading Term and the Interaction-Sized Error](../articles_physics/the-free-effective-theory-the-leading-term-and-the-interaction-sized-error.html). The truncation this corner prices.
 - [Asymptotic But Not Convergent: Why $\alpha_s/\pi$ Is a Weight and Not a Remainder](../articles_physics/asymptotic-but-not-convergent-why-alpha-s-over-pi-is-a-weight-and-not-a-remainder.html). The comparison bar, which carries a coupling.
-- [The Corner the Parameters Cannot Price: $(Z\alpha)^2$ Is Hydrogen's, and Hydrogen Is Not in the Density](../articles_physics/the-corner-the-parameters-cannot-price-z-alpha-squared-is-hydrogen-s.html). The comparison case in which a problem supplies the missing symbol.
+- [The Corner the Parameters Cannot Price: $(2\pi Z\alpha_u)^2$ Is Hydrogen's, and Hydrogen Is Not in the Density](../articles_physics/the-corner-the-parameters-cannot-price-z-alpha-squared-is-hydrogen-s.html). The comparison case in which a problem supplies the missing symbol.

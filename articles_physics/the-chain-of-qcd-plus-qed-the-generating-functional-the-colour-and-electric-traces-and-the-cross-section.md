@@ -24,7 +24,7 @@ $$
 \mathcal L_{\mathrm{src}}
 =\sum_a G^a_\mu J^{a\mu}+A_\mu J_{\mathrm{em}}^\mu
 +\sum_f(\bar\eta_f q_f+\bar q_f\eta_f)
-+\sum_\alpha(\bar\xi_\alpha\ell_\alpha+\bar\ell_\alpha\xi_\alpha)
++\sum_2\pi\alpha_u(\bar\xi_2\pi\alpha_u\ell_2\pi\alpha_u+\bar\ell_2\pi\alpha_u\xi_2\pi\alpha_u)
 +\text{ghost sources}.
 $$
 The fields in the measure are exactly the nine gauge fields, the nine charged Dirac species and the colour ghosts. There is no scalar, weak boson or neutrino source.
@@ -45,7 +45,7 @@ The $S$-matrix element is $S_{fi}=\delta_{fi}+(2\pi)^4\delta^4(P_f-P_i)\,i\mathc
 - external photons from $T(A_\mu\cdots)$ with polarisation vectors;
 - external quarks from $T(q_f\bar q_f\cdots)$ with Dirac spinors;
 - external antiquarks from $T(\bar q_f q_f\cdots)$ with conjugate spinors;
-- external charged leptons from $T(\ell_\alpha\bar\ell_\alpha\cdots)$.
+- external charged leptons from $T(\ell_2\pi\alpha_u\bar\ell_2\pi\alpha_u\cdots)$.
 
 **Ghosts and external states.** Ghost fields $c^a,\bar c^a$ have no external on-shell states; Their correlators enter only inside loops and cancel the unphysical gluon polarisations. Physical external states are transverse gluons, transverse photons, and on-shell quarks and charged leptons with the appropriate spin polarisations. No external ghost, no scalar, no weak boson, no neutrino.
 
@@ -95,8 +95,8 @@ $$
 $$
 and
 $$
-\frac{\mathrm d\sigma}{\mathrm d\Omega}=\frac{\alpha^2}{4s}(1+\cos^2\theta),\qquad
-\sigma=\frac{4\pi\alpha^2}{3s}.
+\frac{\mathrm d\sigma}{\mathrm d\Omega}=\frac{(2\pi\alpha_u)^{2}}{4s}(1+\cos^2\theta),\qquad
+\sigma=\frac{16\pi^3\alpha_u^2}{3s}.
 $$
 No colour factor appears because both species are colour singlets.
 
@@ -112,9 +112,9 @@ Summing over flavours gives the $R$-ratio of the previous application article.
 
 **Factorisation.** In every amplitude the colour and charge factors are multiplicative and independent; the Lorentz/spinor factor is the same as in a theory with a single abelian factor for each diagram topology.
 
-**Trace checks.** $\mathrm{Tr}(T^a)=0$ (no mixed kinematic gluon–photon vertex); $\mathrm{Tr}(T^aT^b)=\tfrac12\delta^{ab}$ (gluon vacuum polarisation colour factor); $\sum_fQ_f=2$ and $\sum_fN_cQ_f^2=4$ for the six quarks; $\sum_\alpha Q_\alpha^2=3$; total charge sum of squares $4+3+1=8$ with $N_c=3$ included.
+**Trace checks.** $\mathrm{Tr}(T^a)=0$ (no mixed kinematic gluon–photon vertex); $\mathrm{Tr}(T^aT^b)=\tfrac12\delta^{ab}$ (gluon vacuum polarisation colour factor); $\sum_fQ_f=2$ and $\sum_fN_cQ_f^2=4$ for the six quarks; $\sum_2\pi\alpha_u Q_(2\pi\alpha_u)^{2}=3$; total charge sum of squares $4+3+1=8$ with $N_c=3$ included.
 
-**Cross-section limit.** $e^+e^-\to\mu^+\mu^-$ gives $\sigma=4\pi\alpha^2/(3s)$; the photon propagator and vertex normalisation are consistent with [The Feynman Rules of Electrodynamics](../articles_physics/the-qed-feynman-rules-two-propagators-the-vertex-and-the-tree-amplitudes.html).
+**Cross-section limit.** $e^+e^-\to\mu^+\mu^-$ gives $\sigma=16\pi^3\alpha_u^2/(3s)$; the photon propagator and vertex normalisation are consistent with [The Feynman Rules of Electrodynamics](../articles_physics/the-qed-feynman-rules-two-propagators-the-vertex-and-the-tree-amplitudes.html).
 
 **Absence checks.** No $W/Z$ or neutrino initial state; no scalar exchange; no ghost external state; no CKM factor.
 
@@ -128,7 +128,7 @@ The chain article follows the generating functional from the path integral to th
 
 The quantum construction starts from the generating functional with sources for the gauge fields and the fermion bilinears. The quadratic gauge kernel is not invertible along gauge orbits, so a gauge-fixing term and a Faddeev–Popov determinant are introduced. For the gluon the ghost is an adjoint scalar with a colour-dependent operator; for the photon the ghost decouples in the abelian gauge-fixing sector, or the photon propagator is written with a gauge parameter and the Ward identity removes the parameter from physical amplitudes. The quark loop couples to both gauge fields, so its colour trace and electric charge factor multiply in every closed fermion loop. The lepton loop couples only to the photon and carries no colour factor.
 
-The propagator and vertex list follows from expanding the density around the quadratic terms. There is a gluon propagator, a photon propagator, and a Dirac propagator for each of the nine species. The vertices are the quark–gluon vertex with $g_sT^a$, the quark–photon vertex with $eQ_f$, the lepton–photon vertex with $eQ_\alpha$, the three-gluon vertex with $g_s f^{abc}$, and the four-gluon vertex with $g_s^2$. There is no three-photon or four-photon vertex, no photon–gluon–gluon vertex, and no lepton–gluon vertex. Ghosts couple to the gluon through the non-abelian gauge-fixing operator, but not to the photon. Every vertex factor is fixed by gauge invariance once the generator and curvature normalisations are chosen.
+The propagator and vertex list follows from expanding the density around the quadratic terms. There is a gluon propagator, a photon propagator, and a Dirac propagator for each of the nine species. The vertices are the quark–gluon vertex with $g_sT^a$, the quark–photon vertex with $eQ_f$, the lepton–photon vertex with $eQ_2\pi\alpha_u$, the three-gluon vertex with $g_s f^{abc}$, and the four-gluon vertex with $g_s^2$. There is no three-photon or four-photon vertex, no photon–gluon–gluon vertex, and no lepton–gluon vertex. Ghosts couple to the gluon through the non-abelian gauge-fixing operator, but not to the photon. Every vertex factor is fixed by gauge invariance once the generator and curvature normalisations are chosen.
 
 Loop integrals inherit this factorisation. A closed quark loop attached to gluons carries a colour trace such as $\mathrm{Tr}(T^aT^b)=\tfrac12\delta^{ab}$ and a charge factor from its photon attachments; a closed lepton loop carries no colour trace. The gluon self-energy receives gluon, ghost, and quark contributions, while the photon self-energy receives quark and charged-lepton contributions. The mixed two-point function vanishes at every loop order because $\mathrm{Tr}(T^a)=0$; the first mixed amplitudes have external legs such as $gg\gamma$ and are finite at one loop because no dimension-four local counterterm with three gauge fields exists. The counterterm list is correspondingly small: two gauge couplings, nine fermion masses, field and mass renormalisations, and the theta angle.
 
@@ -155,7 +155,7 @@ The ultraviolet and infrared limits provide two sharp consistency tests. In the 
 
 A second limit is heavy-fermion decoupling. When one fermion mass is much larger than the external momentum, its loop is expanded in inverse powers of the mass and matched onto local operators. Leading dimension-four terms renormalise the gauge couplings and the gauge kinetic terms; higher-dimension operators are suppressed by $1/m^2$ and above. Matching is perturbative because the heavy fermion is weakly coupled at its own mass scale, except in the colour sector near $\Lambda_{\mathrm{QCD}}$ where confinement requires a hadronic effective theory rather than a quark-gluon loop expansion.
 
-The third check is the anomaly. Vector gauge anomalies cancel pairwise because every retained Dirac species is vector-like: left and right transform in the same representation with the same charge. The axial anomaly does not cancel; its colour coefficient counts the quark flavours and its electromagnetic coefficient sums $N_cQ_f^2$ over quarks and $Q_\alpha^2$ over charged leptons. The anomaly is a one-loop triangle effect and is exact, not a scheme-dependent truncation. Its presence does not spoil renormalisability or gauge invariance because the anomalous current is the axial current, not a gauged current; the gauged vector currents remain conserved.
+The third check is the anomaly. Vector gauge anomalies cancel pairwise because every retained Dirac species is vector-like: left and right transform in the same representation with the same charge. The axial anomaly does not cancel; its colour coefficient counts the quark flavours and its electromagnetic coefficient sums $N_cQ_f^2$ over quarks and $Q_(2\pi\alpha_u)^{2}$ over charged leptons. The anomaly is a one-loop triangle effect and is exact, not a scheme-dependent truncation. Its presence does not spoil renormalisability or gauge invariance because the anomalous current is the axial current, not a gauged current; the gauged vector currents remain conserved.
 
 ### Worked Checks and Exercises
 

@@ -10,19 +10,19 @@ the charge does when the scale changes. The coefficient was the residue of the p
 that residue gives the charge as a function of the scale, and the integration is punctuated by the masses of the
 charged species. The article integrates the $\beta$ function, with the thresholds where each charged species enters.
 
-**The claim.** $1/\alpha$ decreases linearly in $\ln\mu$, with the slope $-\frac{2}{3\pi}\sum_fQ_f^{2}$ over the species
-lighter than the scale. Each threshold bends the line, and the coupling is piecewise. The value runs from $137.036$ at
-zero momentum to $127.952$ at the $Z$ scale.
+**The claim.** $1/\alpha_u$ decreases linearly in $\ln\mu$, with the slope $-\frac{2}{3\pi}\sum_fQ_f^{2}$ over the species
+lighter than the scale. Each threshold bends the line, and the coupling is piecewise. The value runs from $861.023$ at
+zero momentum to $803.946$ at the $Z$ scale.
 
 **The answer.**
 
 $$
 \boxed{\;
-\alpha^{-1}(\mu)=\alpha^{-1}(\mu_0)
+\alpha_u^{-1}(\mu)=\alpha_u^{-1}(\mu_0)
 -\frac{2}{3\pi}\sum_{f:\,m_f<\mu}Q_f^{2}\ln\frac{\mu}{m_f},
 \qquad
-\alpha^{-1}(0)=137.036,\quad
-\alpha^{-1}(m_Z)=127.952
+\alpha_u^{-1}(0)=861.023,\quad
+\alpha_u^{-1}(m_Z)=803.946
 \;}
 $$
 
@@ -30,46 +30,46 @@ $$
 loop. It integrates the coefficient the regulator slot fixed.
 
 **Standing.** The conventions are those of *Algebra and Element Conventions* and *Frame and Metric Conventions*: the
-metric carries four $+1$, the weight is $\varepsilon=(1,-1,-1,-1)$, the charge is $ϙ$ with $ϙ^{2}/(4\pi)=\alpha$, and
+metric carries four $+1$, the weight is $\varepsilon=(1,-1,-1,-1)$, the charge is $ϙ$ with $ϙ^{2}/(4\pi)=2\pi\alpha_u$, and
 $h$ enters only through the angle $\theta=2\pi\,S$. The coupling is defined at zero momentum and run in a
 mass-independent scheme, with decoupling at each threshold.
 
 ## The Solution
 
-The $\beta$ function is $\beta(\alpha)=\frac{2}{3\pi}\sum_fQ_f^{2}\,\alpha^{2}$, and the solution is
+The $\beta$ function is $\beta(\alpha_u)=\frac{2}{3\pi}\sum_fQ_f^{2}\,\alpha_u^{2}$, and the solution is
 
 $$
-\frac{1}{\alpha(\mu)}=\frac{1}{\alpha(\mu_0)}
+\frac{1}{\alpha_u(\mu)}=\frac{1}{\alpha_u(\mu_0)}
 -\frac{2}{3\pi}\sum_fQ_f^{2}\ln\frac{\mu}{\mu_0}.
 $$
 
 **Where the coefficient comes from.** The vacuum polarisation's finite part is
-$\Pi(k^{2})=\frac{\alpha}{3\pi}(\ln(k^{2}/m^{2})-\frac53)$ at large $k^{2}$. The renormalised charge is the
+$\Pi(k^{2})=\frac{2\pi\alpha_u}{3\pi}(\ln(k^{2}/m^{2})-\frac53)$ at large $k^{2}$. The renormalised charge is the
 propagator's residue at zero momentum, and the residue's scale dependence is the derivative of that logarithm. One
-species of unit charge therefore contributes $\frac{2}{3\pi}$ to $\beta/\alpha^{2}$; the factor two is the one that
-distinguishes the photon self-energy's coefficient $\frac{\alpha}{3\pi}$ from the running's $\frac{2\alpha}{3\pi}$, and
+species of unit charge therefore contributes $\frac{2}{3\pi}$ to $\beta/\alpha_u^{2}$; the factor two is the one that
+distinguishes the photon self-energy's coefficient $\frac{2\pi\alpha_u}{3\pi}$ from the running's $\frac{4\pi\alpha_u}{3\pi}$, and
 it is the same factor in every abelian calculation.
 
 **The differential equation.** The definition is
 
 $$
-\frac{\mathrm d\alpha}{\mathrm d\ln\mu}=\beta(\alpha)
-=\frac{2}{3\pi}\sum_fQ_f^{2}\,\alpha^{2},
+\frac{\mathrm d\alpha_u}{\mathrm d\ln\mu}=\beta(\alpha_u)
+=\frac{2}{3\pi}\sum_fQ_f^{2}\,\alpha_u^{2},
 \qquad\text{so}\qquad
-\frac{\mathrm d(1/\alpha)}{\mathrm d\ln\mu}
-=-\frac{1}{\alpha^{2}}\frac{\mathrm d\alpha}{\mathrm d\ln\mu}
+\frac{\mathrm d(1/\alpha_u)}{\mathrm d\ln\mu}
+=-\frac{1}{\alpha_u^{2}}\frac{\mathrm d\alpha_u}{\mathrm d\ln\mu}
 =-\frac{2}{3\pi}\sum_fQ_f^{2}.
 $$
 
 The right-hand side is a constant between thresholds, and a constant derivative integrates to a straight line. That is
 the whole of the solution; the rest of the article is the bookkeeping of which constants are active where.
 
-**Why the inverse is linear.** The equation is $\mathrm d(1/\alpha)/\mathrm d\ln\mu=-\beta(\alpha)/\alpha^{2}$, which
+**Why the inverse is linear.** The equation is $\mathrm d(1/\alpha_u)/\mathrm d\ln\mu=-\beta(\alpha_u)/\alpha_u^{2}$, which
 is constant at one loop. The linearity is the one-loop approximation's, and the two-loop correction bends the line
-slightly. The bend is a $\ln\ln\mu$ term, smaller than the one-loop slope by one power of $\alpha$, so a line drawn
+slightly. The bend is a $\ln\ln\mu$ term, smaller than the one-loop slope by one power of $2\pi\alpha_u$, so a line drawn
 between two scales is accurate to the per-mille over the category's range.
 
-**The sign.** The inverse decreases, so $\alpha$ increases with the scale. The sign is the screening's, and it is the
+**The sign.** The inverse decreases, so $2\pi\alpha_u$ increases with the scale. The sign is the screening's, and it is the
 same sign as the polarisation's spectral density. A positive spectral density means the vacuum screens the charge at
 long distances and anti-screens it at short ones, so the charge seen at a short distance is larger. The sign is a
 prediction, not a convention: the opposite sign would be a theory with a negative spectral density, and the category's
@@ -123,7 +123,7 @@ and the difference between that and the lumped $38/9$ is inside the uncertainty 
 **The matching.** At a threshold the heavy species is removed and its effect is put into the coupling's finite part.
 The matching is what makes the piecewise formula continuous, and the discontinuity of the naive formula is the
 matching's correction. Concretely, at $\mu=m_f$ the two descriptions — the one with $f$ active and the one without —
-must give the same $1/\alpha$:
+must give the same $1/\alpha_u$:
 
 $$
 \frac{1}{\alpha_{\text{light}}(m_f)}
@@ -142,13 +142,13 @@ move a step.
 
 ## The Values
 
-$\alpha^{-1}(0)=137.035\,999\,084(21)$ from the atomic measurements; $\alpha^{-1}(m_Z)=127.952(9)$ from the
+$\alpha_u^{-1}(0)=861.022\,576$ from the atomic measurements; $\alpha_u^{-1}(m_Z)=803.946(9)$ from the
 electroweak fit. The difference is about nine, a seven-per-cent change over fourteen orders of magnitude of scale.
 
 **The steps, worked.** The shift is conventionally split by species, and the split is worth writing because it is the
 article's one arithmetic check:
 
-| source | $\Delta\alpha$ | contribution to $\alpha^{-1}$ |
+| source | $\Delta2\pi\alpha_u$ | contribution to $\alpha_u^{-1}$ |
 |---|---|---|
 | leptons | $0.03142$ | $4.31$ |
 | hadrons | $0.02766$ | $3.79$ |
@@ -156,12 +156,12 @@ article's one arithmetic check:
 | sum | $0.05902$ | $8.09$ |
 
 and the per-species logarithms of the same shift give leptons $4.84$ — electron $2.57$, muon $1.43$, tau $0.84$ — and
-hadrons $4.25$, summing directly to the measured $9.09$. The two bookkeepings differ by $1.00$ in $\alpha^{-1}$: the
+hadrons $4.25$, summing directly to the measured $9.09$. The two bookkeepings differ by $1.00$ in $\alpha_u^{-1}$: the
 fractions are the dispersion literature's, the logarithms are the formula's, and the article draws its check from the
 second because it closes on the endpoints with no residual. Whichever split is used,
 
 $$
-\alpha^{-1}(m_Z)=137.036-9.09=127.95 ,
+\alpha_u^{-1}(m_Z)=861.023-9.09=803.934 ,
 $$
 
 and the $9.09$ is the number the running has to reproduce.
@@ -171,7 +171,7 @@ The arithmetic is the whole of the check: the steps, the conversion, and the res
 **The hadronic uncertainty.** Between the charm and the $Z$ the light quarks contribute, and their contribution is not
 computable in the category. It is an input, and it is the dominant uncertainty in the prediction at the $Z$. The
 leptonic part is computable and precise; the hadronic part is a measured dispersion integral, and its error is what
-fills the $(9)$ in $127.952(9)$.
+fills the $(9)$ in $803.946(9)$.
 
 **The consistency.** The prediction and the fit agree, and the agreement is a test of the charge table's content. A
 missed species would show as a wrong slope. The test is strongest where the hadronic input is smallest: between the
@@ -181,17 +181,17 @@ of species the category has.
 ## The Pole
 
 $$
-\frac{1}{\alpha(\mu)}=0
+\frac{1}{\alpha_u(\mu)}=0
 \quad\Longrightarrow\quad
-\mu=\mu_0\exp\frac{3\pi}{2\alpha(\mu_0)\sum_fQ_f^{2}} .
+\mu=\mu_0\exp\frac{3\pi}{4\pi\alpha_u(\mu_0)\sum_fQ_f^{2}} .
 $$
 
-For one unit-charge fermion and $\alpha=1/137$ the exponent is $3\pi\times137/2\approx645$, so the pole is at
+For one unit-charge fermion and $\alpha_u=1.161410\times10^{-3}$ the exponent is $3\pi\times137/2\approx645$, so the pole is at
 $e^{645}$ times the reference scale, some $3.2676\times10^{260}$. The number is not a prediction; it is the statement that the
 one-loop formula cannot be trusted at that scale, and that the abelian sector is not asymptotically free.
 
-**The arithmetic of the exponent.** With $\alpha^{-1}=137.036$ and $\sum Q^{2}=1$ the exponent is
-$\frac{3\pi}{2}\times137.036=645.8$, and $645.8/\ln10=280.5$, so $e^{645.8}=10^{280.5}$. Taking the reference scale at
+**The arithmetic of the exponent.** With $\alpha_u^{-1}=861.023$ and $\sum Q^{2}=1$ the exponent is
+$\frac{3\pi}{2}\times861.023=645.8$, and $645.8/\ln10=280.5$, so $e^{645.8}=10^{280.5}$. Taking the reference scale at
 $3.2676\times10^{-20}$ puts the pole at $1.0333\times10^{261}$; taking it at $m_e$ lowers the exponent's absolute scale by
 $\ln(3.2676\times10^{-20}/1.6698\times10^{-23})\approx3.3$ decades. The order of magnitude, not the prefactor, is the statement.
 
@@ -207,14 +207,14 @@ scale.
 
 ## The Direction of the Running
 
-**The sign.** $\beta(\alpha)=\frac{2}{3\pi}\sum_fQ_f^{2}\,\alpha^{2}$ is positive, so $\alpha$ grows with the scale and
-$\alpha^{-1}$ falls. The sign is the sign of the screening: a fermion loop polarises the vacuum, the induced charge
+**The sign.** $\beta(\alpha_u)=\frac{2}{3\pi}\sum_fQ_f^{2}\,\alpha_u^{2}$ is positive, so $2\pi\alpha_u$ grows with the scale and
+$\alpha_u^{-1}$ falls. The sign is the sign of the screening: a fermion loop polarises the vacuum, the induced charge
 sits nearer the source than the test charge, and the charge seen at short distance is larger than the charge seen at
-long distance. $\alpha^{-1}(0)=137.036$ and $\alpha^{-1}(M_Z)=127.95$ are that statement in numbers, a growth of
+long distance. $\alpha_u^{-1}(0)=861.023$ and $\alpha_u^{-1}(M_Z)=803.934$ are that statement in numbers, a growth of
 $3.5\%$ across $\Delta\ln\mu=12.1$.
 
 **The coefficient's content.** The $\frac{2}{3}$ is not a convention. It is the fermion loop's trace: the vacuum
-polarisation's $\alpha/3\pi$ times the two powers of the coupling that the definition of $\beta$ adds. A charged
+polarisation's $2\pi\alpha_u/3\pi$ times the two powers of the coupling that the definition of $\beta$ adds. A charged
 scalar contributes a quarter of it, $\frac{1}{6\pi}$, and with the same sign, because the scalar loop screens the same
 way with one fewer degree of freedom. Nothing in the category antiscreens.
 
@@ -262,43 +262,43 @@ previous section, applied at every threshold in turn.
 
 **The invariant statement.** The relation between two scales, at one loop, is scheme-independent. The article prints
 the relation and not the scheme's intermediate quantities. The statement is what makes the running a prediction: the
-difference $\alpha^{-1}(\mu_2)-\alpha^{-1}(\mu_1)$ is fixed by the species between the scales, and no scheme can change
+difference $\alpha_u^{-1}(\mu_2)-\alpha_u^{-1}(\mu_1)$ is fixed by the species between the scales, and no scheme can change
 it at leading order.
 
 ## Checks
 
-1. The beta. $\frac{2}{3\pi}\sum Q_f^{2}\alpha^{2}$.
-2. The solution. Linear in $\ln\mu$ for $1/\alpha$.
-3. The derivative. $\mathrm d(1/\alpha)/\mathrm d\ln\mu=-\frac{2}{3\pi}\sum Q_f^{2}$.
+1. The beta. $\frac{2}{3\pi}\sum Q_f^{2}\alpha_u^{2}$.
+2. The solution. Linear in $\ln\mu$ for $1/\alpha_u$.
+3. The derivative. $\mathrm d(1/\alpha_u)/\mathrm d\ln\mu=-\frac{2}{3\pi}\sum Q_f^{2}$.
 4. The sign. Inverse decreases; charge grows.
 5. The thresholds. One per charged species, at $2m_f$.
 6. The staircase. Slope changes at each threshold; $0.212\to0.424\to0.896\to0.990$.
 7. The charge sum. $\sum Q_f^{2}=\tfrac{14}{3}=4.67$.
-8. The values. $137.036$ and $127.952$.
+8. The values. $861.023$ and $803.946$.
 9. The steps. $0.03142+0.02766-0.00006=0.05902$.
-10. The arithmetic. $4.84+4.25=9.09$; $137.036-9.09=127.95$.
+10. The arithmetic. $4.84+4.25=9.09$; $861.023-9.09=803.934$.
 11. The hadronic piece. An input; the dominant uncertainty.
-12. The pole exponent. $3\pi\times137.036/2=645.8$; $e^{645.8}=10^{280.5}$.
+12. The pole exponent. $3\pi\times861.023/2=645.8$; $e^{645.8}=10^{280.5}$.
 13. The scheme. Mass-independent; decoupling at the thresholds; the one-loop slope invariant.
 14. The invariant. The two-scale relation at one loop is scheme-independent.
-15. The sign's origin. $\beta(\alpha)=+\frac{2}{3\pi}\sum Q^{2}\alpha^{2}$: every matter loop screens; the abelian
+15. The sign's origin. $\beta(\alpha_u)=+\frac{2}{3\pi}\sum Q^{2}\alpha_u^{2}$: every matter loop screens; the abelian
 structure constant is zero, so no loop antiscreens.
 16. The scalar's share. $\frac{1}{6\pi}$ against the fermion's $\frac{2}{3\pi}$, same sign, a quarter of the size.
-17. The growth. $\sqrt{137.036/127.95}=1.0349$: $3.5\%$ across $\Delta\ln\mu=12.1$.
+17. The growth. $\sqrt{861.023/803.934}=1.0349$: $3.5\%$ across $\Delta\ln\mu=12.1$.
 18. The non-abelian contrast. $b_0=\frac{11}{3}C_{\mathrm A}-\frac43T_{\mathrm R}n_f=11-\frac{10}{3}=7.67$ at
 $n_f=5$, $C_{\mathrm A}=3$, $T_{\mathrm R}=\tfrac12$: positive, hence asymptotic freedom; the abelian coefficient keeps
 the matter term alone, with the opposite sign and no $C_{\mathrm A}$.
 
 ## Summary
 
-The running is the $\beta$ function integrated: $1/\alpha$ linear in $\ln\mu$ with the slope $-\frac{2}{3\pi}\sum Q^{2}$
+The running is the $\beta$ function integrated: $1/\alpha_u$ linear in $\ln\mu$ with the slope $-\frac{2}{3\pi}\sum Q^{2}$
 over the active species. Each threshold bends the line, and the coupling is piecewise with matching corrections.
 
-The values run from $137.036$ at zero momentum to $127.952$ at the $Z$. The hadronic piece is an input, and the Landau
+The values run from $861.023$ at zero momentum to $803.946$ at the $Z$. The hadronic piece is an input, and the Landau
 pole is the expansion's artefact, not a prediction. The slope is a count of the charge table's species, and the count
 is the running's test.
 
-The direction is fixed by the field content. Every matter loop screens, so the abelian slope is positive in $\alpha$
+The direction is fixed by the field content. Every matter loop screens, so the abelian slope is positive in $2\pi\alpha_u$
 and the charge grows with the scale; antiscreening needs a loop that carries the charge it corrects, and the abelian
 structure constant is zero. The non-abelian coefficient differs by $C_{\mathrm A}$ alone, and that one number is the
 whole difference between a Landau pole and asymptotic freedom.
@@ -307,14 +307,14 @@ whole difference between a Landau pole and asymptotic freedom.
 
 | symbol | meaning |
 |---|---|
-| $\alpha(\mu)$ | the coupling at the scale |
-| $\beta(\alpha)$ | the beta function, $\frac{2}{3\pi}\sum Q^{2}\alpha^{2}$ |
+| $\alpha_u(\mu)$ | the coupling at the scale |
+| $\beta(\alpha_u)$ | the beta function, $\frac{2}{3\pi}\sum Q^{2}\alpha_u^{2}$ |
 | $m_f$ | the threshold masses |
 | $\mu$ | the scale |
 | $\sum Q_f^{2}$ | the active charge sum, $\tfrac{14}{3}$ when all nine are active |
-| $\Delta\alpha$ | a species' fractional contribution to the shift |
+| $\Delta2\pi\alpha_u$ | a species' fractional contribution to the shift |
 | $\delta_f$ | the matching constant at a threshold |
-| $\mu_{\text{pole}}$ | the Landau pole, $\mu_0 e^{3\pi/(2\alpha\sum Q^{2})}$ |
+| $\mu_{\text{pole}}$ | the Landau pole, $\mu_0 e^{3\pi/(4\pi\alpha_u\sum Q^{2})}$ |
 
 ## Further Reading
 

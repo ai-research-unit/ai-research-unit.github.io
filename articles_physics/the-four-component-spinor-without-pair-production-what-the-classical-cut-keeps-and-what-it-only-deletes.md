@@ -14,7 +14,7 @@ article's work is to say exactly which structures of the Dirac field survive $\v
 
 **The claim.** The corner keeps all four components and both signs of the energy, and it deletes only the
 *production* of pairs. The negative-energy solutions remain solutions of the same equation; what disappears is the
-transition amplitude between the two branches, which is a loop quantity of order $\alpha$. Corner 2 is the
+transition amplitude between the two branches, which is a loop quantity of order $2\pi\alpha_u$. Corner 2 is the
 different move: there the small component and the negative-energy states themselves are integrated out. So the
 classical corner is not the Dirac theory with the loop switched off; it is the Dirac theory with no pair channel.
 
@@ -25,7 +25,7 @@ $$
 \bigl(-\sum_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}\partial_{\mu}+i e\sum_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}A_{\mu}-m\bigr)\tilde{Ξ}=0
 \ \text{with}\ \tilde{Ξ}\in\mathbb{C}^{4},
 \qquad
-\sigma_{\mathrm{pair}}\propto\alpha^{2}\ \text{deleted},
+\sigma_{\mathrm{pair}}\propto(2\pi\alpha_u)^{2}\ \text{deleted},
 \qquad
 \tilde{Ξ}\ \text{and}\ C\bar{\tilde{Ξ}}^{\mathrm T}\ \text{both kept}
 \;}
@@ -127,8 +127,8 @@ ones; the two sets are exchanged by $C$. The completeness relation sums over bot
 that the four components are all needed.
 
 **The Coulomb solutions.** In a $1/r$ potential the equation separates and gives the hydrogen spectrum with the
-fine structure at order $(Z\alpha)^{2}$. The negative-energy solutions are the states that continue the spectrum
-below $-m$; they are square-integrable for $Z\alpha<1$ and become pathological at $Z\alpha>1$, where the
+fine structure at order $(2\pi Z\alpha_u)^{2}$. The negative-energy solutions are the states that continue the spectrum
+below $-m$; they are square-integrable for $2\pi Z\alpha_u<1$ and become pathological at $2\pi Z\alpha_u>1$, where the
 point-Coulomb problem loses its self-adjointness. That pathology is the classical shadow of the pair channel, and
 the corner inherits it without being able to cure it.
 
@@ -162,13 +162,13 @@ measurement, and it is missing only those whose observable is a pair.
 ## The Applications
 
 The corner's applications are the ones that do not need the pair channel: the hydrogen fine structure at
-$(Z\alpha)^{2}$, the tree-level magnetic moment, the classical current and its radiation, and the spin precession
+$(2\pi Z\alpha_u)^{2}$, the tree-level magnetic moment, the classical current and its radiation, and the spin precession
 in an external field. Each is a solution of the same four-component equation, and each is computed from it without
 a loop.
 
 **What is lost in each.** The fine structure loses its radiative corrections, which are the Lamb shift's; the
-magnetic moment loses its anomaly, $\alpha/2\pi$; the radiation loses its loop-induced corrections, which are
-smaller than the classical Liénard–Wiechert field by $\alpha/\pi$; and the precession loses the anomalous part of
+magnetic moment loses its anomaly, $\alpha_u$; the radiation loses its loop-induced corrections, which are
+smaller than the classical Liénard–Wiechert field by $2\alpha_u$; and the precession loses the anomalous part of
 $g$. In each case the loss is a loop, and in each case the loop is what the corner's remainder prices.
 
 **The one place the loss is qualitative.** At fields of order $B_{\mathrm c}$ or gradients of order
@@ -212,13 +212,13 @@ spinor.
 1. The components. Four complex, unchanged by $\varepsilon_{\mathrm{cls}}\to0$.
 2. The branches. Two, $E=\pm\sqrt{\mathbf p^{2}+m^{2}}$, both retained as solutions.
 3. The pair threshold. $2m_e=3.340\times10^{-23}$.
-4. The deleted object. The transition amplitude between branches, of order $\alpha$, not the states.
+4. The deleted object. The transition amplitude between branches, of order $2\pi\alpha_u$, not the states.
 5. The $C$-invariance. $C\bar{\tilde{Ξ}}^{\mathrm T}$ solves the equation in $-A$; the antiparticle survives as a solution.
 6. The squared equation. $D^{2}+\tfrac{e}{2}S_{\mu\nu}F_{\mu\nu}+m^{2}=0$, with $g=2$ at tree level.
 7. The axial divergence. $2im\left(-i\bar{\tilde{Ξ}}\,\tilde{Ξ}\,\vec e_z\right)$, a classical identity, no loop.
 8. The critical field. $B_{\mathrm c}=m_e^{2}/e=5.12\times10^{-44}$, $E_{\mathrm c}=B_{\mathrm c}=5.12\times10^{-44}$.
 9. The Klein step. Height $V_{0}>3.340\times10^{-23}$ over a Compton wavelength $5.988\times10^{22}$.
-10. The Coulomb breakdown. $Z\alpha>1$ loses self-adjointness; the classical shadow of the pair channel.
+10. The Coulomb breakdown. $2\pi Z\alpha_u>1$ loses self-adjointness; the classical shadow of the pair channel.
 11. The energy's sign. Unbounded below for a field with both branches; the corner's price.
 12. The restriction. Positive energy only costs $C$ as an involution.
 13. The anomalous moment. Absent: the corner's $g$ is exactly two.
@@ -235,8 +235,8 @@ and the anomaly do not.
 | four components | kept |
 | negative-energy solutions | kept |
 | charge conjugation | kept as a solution map |
-| pair production | deleted, order $\alpha$ |
-| anomalous moment | deleted, order $\alpha/\pi$ |
+| pair production | deleted, order $2\pi\alpha_u$ |
+| anomalous moment | deleted, order $2\alpha_u$ |
 | Dirac sea | not available (requires quantisation) |
 
 The price is an energy unbounded below unless the field is restricted to positive energy, and the restriction costs

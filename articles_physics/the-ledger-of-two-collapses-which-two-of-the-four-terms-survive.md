@@ -18,8 +18,8 @@ term is absorbed into the Coulomb term's $O(v^{2})$ correction. The two losses a
 different orders: the loop cut deletes the magnetic field's own dynamics exactly — with no loop there is no
 correction to the $\frac12|\nabla\times\mathbf A|^{2}$ coefficient and none to the $\frac12(\nabla A_0)^{2}$ one, and the
 deletion is exact — while the velocity cut deletes the transverse current–current term only to leading order, at
-$O(v^{2})$, and its deletion is the one that carries the $(Z\alpha)^{2}$ price. The remainder is therefore one exact
-number, the spin label $\frac12$, and one series, $(Z\alpha)^{4}=2.8\times10^{-9}$. No other corner can draw the
+$O(v^{2})$, and its deletion is the one that carries the $(2\pi Z\alpha_u)^{2}$ price. The remainder is therefore one exact
+number, the spin label $\frac12$, and one series, $(2\pi Z\alpha_u)^{4}=2.8\times10^{-9}$. No other corner can draw the
 distinction, because elsewhere a deletion is either exact or approximate and never both.
 
 **The answer.**
@@ -38,7 +38,7 @@ the non-relativistic corner's reduction, which removes the antiparticle in one s
 the density. It is the composition of two corners already taken, and the ledger of the double deletion.
 
 **Standing.** The charge is $e$, the masses $m_a$, and the two limits are $\varepsilon_{\mathrm{cls}}\to0$ and $v\to0$. The
-$(Z\alpha)^{4}$ remainder is $2.8\times10^{-9}$ of $m_e$, and the spin label is exactly $\frac12$. The
+$(2\pi Z\alpha_u)^{4}$ remainder is $2.8\times10^{-9}$ of $m_e$, and the spin label is exactly $\frac12$. The
 interaction is expanded to order $v^{2}$; the terms beyond it are the next order's.
 
 ## The Density and the Action from the Force
@@ -46,7 +46,7 @@ interaction is expanded to order $v^{2}$; the terms beyond it are the next order
 The two collapses are operations on different objects, and the order matters.
 
 **The first collapse.** $\varepsilon_{\mathrm{cls}}\to0$ removes the loop. The field becomes a classical Dirac field, the pair channel
-closes, and the coefficients of the effective action lose their $\alpha$ series. The first collapse changes the
+closes, and the coefficients of the effective action lose their $2\pi\alpha_u$ series. The first collapse changes the
 *content*: what diagrams exist.
 
 **The second collapse.** $v\to0$ removes the small component. The Dirac field becomes a two-component Pauli field,
@@ -54,10 +54,10 @@ the antiparticle leaves the spectrum if it had not already, and the interaction'
 collapse changes the *representation*: which components exist.
 
 **Why the order is fixed.** The two collapses do not commute in their bookkeeping. If $v\to0$ is taken first, the
-theory is still quantum and the reduction's coefficients carry the loop's $\alpha/\pi$; if $\varepsilon_{\mathrm{cls}}\to0$ is taken
+theory is still quantum and the reduction's coefficients carry the loop's $2\alpha_u$; if $\varepsilon_{\mathrm{cls}}\to0$ is taken
 first, the coefficients are exactly one and the reduction is the classical Darwin one. The corpus takes the
 classical limit first, and the ledger is written for that order. The composition's remainder is therefore the
-classical one, $(Z\alpha)^{4}$, and not the quantum one, which would carry $\alpha/\pi$.
+classical one, $(2\pi Z\alpha_u)^{4}$, and not the quantum one, which would carry $2\alpha_u$.
 
 **What the order buys.** A ledger with no loop in it. Every entry is a classical term of the interaction's $v$
 expansion, and the entries can be counted exactly. That is the point of the composite corner: it is the one place
@@ -69,7 +69,7 @@ The interaction is expanded in $v$, and at order $v^{2}$ there are four structur
 these, and only two survive.
 
 **The Coulomb term.** The instantaneous scalar interaction,
-$-\frac{e^{2}}{4\pi r}$, is the $v^{0}$ term. It survives: the second collapse keeps it, and it is the largest
+$-\frac{e^{2}}{r}$, is the $v^{0}$ term. It survives: the second collapse keeps it, and it is the largest
 term of the interaction.
 
 **The charge–current term.** The term $\mathbf j\cdot\mathbf A$ with the vector potential of a moving charge is odd in
@@ -108,7 +108,7 @@ displacement current.
 **The matter's equation.** The charges obey Newton's law with the Coulomb and Darwin forces:
 
 $$
-m_a\mathbf a_a=\sum_{b\neq a}\Bigl[-\frac{e^{2}}{4\pi}\frac{\vec u_{r,ab}}{r_{ab}^{2}}
+m_a\mathbf a_a=\sum_{b\neq a}\Bigl[-e^{2}\frac{\vec u_{r,ab}}{r_{ab}^{2}}
 +\frac{e^{2}}{8\pi}\frac{\mathrm d}{\mathrm dt}\frac{\mathbf v_a+\mathbf v_b-(\mathbf v_a\cdot\vec u_r)\vec u_r}{r_{ab}}\Bigr]+\cdots .
 $$
 
@@ -122,7 +122,7 @@ group with $v$ as a parameter. The second collapse has changed the symmetry grou
 order kept.
 
 **The remainder.** The terms beyond $v^{2}$ are of order $v^{4}$, and their size in the bound state is
-$(Z\alpha)^{4}=2.8\times10^{-9}$ relative to $m_e$. That is the ledger's second entry: the expansion's next
+$(2\pi Z\alpha_u)^{4}=2.8\times10^{-9}$ relative to $m_e$. That is the ledger's second entry: the expansion's next
 order, which the double collapse omits.
 
 ## The Solutions
@@ -143,8 +143,8 @@ Lagrangian, because the spin is put in by hand.
 field, the representation is unchanged by either collapse, and the label is not renormalised by anything the double
 limit does. That is the ledger's first entry, and it is the only entry that is an exact number rather than a series.
 
-**The series' entry.** The energy's error is $(Z\alpha)^{4}m_e=4.74\times10^{-32}$, and the relative error is
-$(Z\alpha)^{4}=2.8\times10^{-9}$. The double collapse's accuracy is therefore the fine structure's order, which is
+**The series' entry.** The energy's error is $(2\pi Z\alpha_u)^{4}m_e=4.74\times10^{-32}$, and the relative error is
+$(2\pi Z\alpha_u)^{4}=2.8\times10^{-9}$. The double collapse's accuracy is therefore the fine structure's order, which is
 why the corner is the natural home of the classical fine structure and not of the Lamb shift.
 
 ## The Chain
@@ -164,7 +164,7 @@ field's retardation.
 magnetic interactions and no field of its own. The chain's output is a Lagrangian, and the ledger is the statement of
 which of the density's four interaction structures survived the two links.
 
-**The chain's error.** The omitted terms are $v^{4}$ and $(Z\alpha)^{4}m_e=2.8\times10^{-9}$ in the spectrum.
+**The chain's error.** The omitted terms are $v^{4}$ and $(2\pi Z\alpha_u)^{4}m_e=2.8\times10^{-9}$ in the spectrum.
 The chain's error is therefore a series' next term and not a coefficient's mistake, and the whole of the corner's
 accuracy is that one number.
 
@@ -176,7 +176,7 @@ deformation is legitimate and it costs the closed two-body form, which is why th
 
 **The deformation that keeps the loop.** Restoring the action constant, $1/(2\pi)$, restores the vacuum polarisation and the anomalous
 moment, and the Coulomb potential becomes a running one at short distances. The deformation's first effect is a
-$(Z\alpha)^{2}\alpha$ correction to the levels, smaller than the corner's truncation by one power of $\alpha$.
+$(2\pi Z\alpha_u)^{2}2\pi\alpha_u$ correction to the levels, smaller than the corner's truncation by one power of $2\pi\alpha_u$.
 
 **The branch with the collapses reversed.** Taking $v\to0$ first gives the non-relativistic corner with the loop
 present, and then $\varepsilon_{\mathrm{cls}}\to0$ gives the same Darwin Lagrangian with the loop's coefficients frozen at their
@@ -200,15 +200,15 @@ which powers are large.
 
 1. The two limits. $\varepsilon_{\mathrm{cls}}\to0$ then $v\to0$.
 2. The order's effect. Classical coefficients first, then the reduction; the remainder is classical.
-3. The Coulomb term. $-\frac{e^{2}}{4\pi r}$, $v^{0}$, survives.
+3. The Coulomb term. $-\frac{e^{2}}{r}$, $v^{0}$, survives.
 4. The charge–current term. Odd in $v$, vanishes for a static pair.
 5. The transverse current–current term. Even, $v^{2}$, survives.
 6. The longitudinal current–current term. Merges with the Coulomb $O(v^{2})$ correction.
 7. The Darwin interaction. $\frac{e^{2}}{8\pi r}[\mathbf v_1\cdot\mathbf v_2+(\mathbf v_1\cdot\vec u_r)(\mathbf v_2\cdot\vec u_r)]$.
 8. The independent survivors. Two.
 9. The deleted structures. One vanished, one merged.
-10. The remainder. $(Z\alpha)^{4}=2.8\times10^{-9}$.
-11. The remainder in energy. $(Z\alpha)^{4}m_e=4.74\times10^{-32}$.
+10. The remainder. $(2\pi Z\alpha_u)^{4}=2.8\times10^{-9}$.
+11. The remainder in energy. $(2\pi Z\alpha_u)^{4}m_e=4.74\times10^{-32}$.
 12. The exact number. The spin label $\frac12$, unchanged by either limit.
 13. The symmetry. Galilean at order $v^{2}$.
 14. The next order. $v^{4}$, omitted.
@@ -219,7 +219,7 @@ which powers are large.
 The composite corner takes two collapses in a fixed order and keeps two of the interaction's four structures. The
 Coulomb term survives, the charge–current term vanishes, the transverse current–current term survives, and the
 longitudinal one merges with the Coulomb correction. The remainder is the exact spin label $\frac12$ and the series
-$(Z\alpha)^{4}=2.8\times10^{-9}$.
+$(2\pi Z\alpha_u)^{4}=2.8\times10^{-9}$.
 
 | ledger entry | value |
 |---|---|
@@ -227,7 +227,7 @@ $(Z\alpha)^{4}=2.8\times10^{-9}$.
 | vanished | charge–current |
 | merged | longitudinal current–current |
 | exact remainder | spin $\frac12$ |
-| series remainder | $(Z\alpha)^{4}=2.8\times10^{-9}$ |
+| series remainder | $(2\pi Z\alpha_u)^{4}=2.8\times10^{-9}$ |
 | symmetry | Galilean |
 
 The ledger's use is to fix what the corner can be asked: the classical fine structure of a two-body system, with the
@@ -242,7 +242,7 @@ spin as an exact label and the next relativistic order as its error.
 | $\mathbf r_{ab}$ | the separation of charges $a$ and $b$ |
 | $\vec u_r$ | the unit separation |
 | Darwin interaction | the $v^{2}$ survivor |
-| $(Z\alpha)^{4}$ | $2.8\times10^{-9}$ |
+| $(2\pi Z\alpha_u)^{4}$ | $2.8\times10^{-9}$ |
 
 ## Further Reading
 

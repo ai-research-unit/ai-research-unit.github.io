@@ -51,7 +51,7 @@ Z_{0}[J]=\bigl(\det W\bigr)^{-1/2}\exp\Bigl(-\tfrac12\int J\Delta J\Bigr),\qquad
 \Delta=iW^{-1},
 $$
 
-where $Z_{0}$ and $\Delta$ in the second line are written in the units $2\pi=1$ that the rest of the section uses.
+where $Z_{0}$ and $\Delta$ in the second line are written in the Original Planck Units $h=1$, $\hbar=1/(2\pi)$.
 
 Stage $3$ expands the rest. One monomial of $\mathcal L_{\ge3}$ is one vertex, and the functional derivatives bring down fields that Wick's theorem pairs,
 

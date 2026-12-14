@@ -7,9 +7,9 @@
 
 $$
 \boxed{\;
-\partial_\mu j^{\mu}_{5}=\frac{e^{2}}{4\pi^{2}}F_{\mu\nu}\tilde F_{\mu\nu}+2im_f\bar\psi\mathsf{V}_{\mathrm{vol}}\psi,
+\partial_\mu j^{\mu}_{5}=2\alpha_uF_{\mu\nu}\tilde F_{\mu\nu}+2im_f\bar\psi\mathsf{V}_{\mathrm{vol}}\psi,
 \qquad
-\frac{e^{2}}{4\pi^{2}}=\frac{\alpha}{\pi}=2.32\times10^{-3},
+2\alpha_u=2\alpha_u=2.32\times10^{-3},
 \qquad
 \text{carried, not computed}
 \;}
@@ -19,7 +19,7 @@ $$
 
 ### 1. The number is exact
 
-The triangle's coefficient is an integer times $e^{2}/4\pi^{2}$, fixed by the fermion's charge and multiplicity and by nothing else. The Adler–Bardeen theorem says the one-loop coefficient is the exact coefficient, so importing it loses no accuracy at any order. Numerically $e^{2}/4\pi^{2}=\alpha/\pi=2.32\times10^{-3}$: the coefficient the corner cannot compute is the corner's own remainder.
+The triangle's coefficient is an integer times $2\alpha_u$, fixed by the fermion's charge and multiplicity and by nothing else. The Adler–Bardeen theorem says the one-loop coefficient is the exact coefficient, so importing it loses no accuracy at any order. Numerically $2\alpha_u=2\alpha_u=2.32\times10^{-3}$: the coefficient the corner cannot compute is the corner's own remainder.
 
 ### 2. Why the corner cannot form the triangle
 
@@ -33,10 +33,10 @@ The corner's operators are local and ordered in $1/m$; the anomaly is the diverg
 
 | object | value | kind | corner |
 |---|---|---|---|
-| anomalous moment $F_2(0)$ | $\alpha/2\pi=1.1614\times10^{-3}$ | local coefficient | matched |
-| anomaly | $e^{2}/4\pi^{2}=\alpha/\pi$ | current divergence | imported |
+| anomalous moment $F_2(0)$ | $\alpha_u=1.1614\times10^{-3}$ | local coefficient | matched |
+| anomaly | $2\alpha_u=2\alpha_u$ | current divergence | imported |
 
-Both are one-loop and of order $\alpha$; one is a coefficient of the corner's action, the other a statement about the measure. The difference is the object, not the size. The corner's boundary is therefore precise: complete for local operators, silent about anomalies.
+Both are one-loop and of order $2\pi\alpha_u$; one is a coefficient of the corner's action, the other a statement about the measure. The difference is the object, not the size. The corner's boundary is therefore precise: complete for local operators, silent about anomalies.
 
 ### 5. The exactness makes the import legitimate
 
@@ -50,13 +50,13 @@ The corner cannot show that the coefficient is what it is, and it cannot derive 
 
 | number | value | computed by the corner? |
 |---|---|---|
-| $F_2(0)=a_e$ | $\alpha/2\pi=1.1614\times10^{-3}$ | yes, carried |
-| anomaly | $e^{2}/4\pi^{2}=\alpha/\pi=2.32\times10^{-3}$ | no, imported |
+| $F_2(0)=a_e$ | $\alpha_u=1.1614\times10^{-3}$ | yes, carried |
+| anomaly | $2\alpha_u=2\alpha_u=2.32\times10^{-3}$ | no, imported |
 | difference | factor $2\pi$ | structure, not coincidence |
 
 ### 7. Why the coefficient is exact
 
-The triangle's coefficient is fixed by the fermion's charge and the number of species and receives no correction at any order: it is an integer times $e^{2}/4\pi^{2}$. That rigidity is why the corner can state the number without computing it, and why quoting it is not an approximation.
+The triangle's coefficient is fixed by the fermion's charge and the number of species and receives no correction at any order: it is an integer times $2\alpha_u$. That rigidity is why the corner can state the number without computing it, and why quoting it is not an approximation.
 
 ### 8. What the corner's axioms become
 
@@ -75,7 +75,7 @@ The axial current's conservation becomes a theorem with a source term, so the co
 
 ## Five-Sentence Summary
 
-1. The anomaly's coefficient $e^{2}/4\pi^{2}=\alpha/\pi$ is exact, by Adler–Bardeen.
+1. The anomaly's coefficient $2\alpha_u=2\alpha_u$ is exact, by Adler–Bardeen.
 2. The corner cannot compute it, because the triangle needs the closed line through the deleted branch.
 3. It is not a local operator of the $1/m$ expansion, so no coefficient of the corner's list can be it.
 4. The corner can import the number with no loss and use it wherever the coefficient alone is needed.

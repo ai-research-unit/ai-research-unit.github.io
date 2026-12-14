@@ -15,7 +15,7 @@ $$
 \boxed{\;
 \lambda\lesssim\frac{8\pi}{3},\qquad
 m_h^2=2\lambda v^2\lesssim\frac{16\pi}{3}v^2,\qquad
-m_h\lesssim\sqrt{\frac{16\pi}{3}}\,v\approx4.1\,v\ \ (\sim1\ \mathrm{TeV}) .\;}
+m_h\lesssim\sqrt{\frac{16\pi}{3}}\,v\approx4.1\,v\ \ (\sim3.2676\times10^{-17}) .\;}
 $$
 
 The bound is the perturbative partial-wave unitarity condition for the scalar sector; above it the Higgs sector becomes strongly coupled and the tree-level expansion is no longer reliable.
@@ -56,14 +56,14 @@ in the most conservative convention, while including the full set of $s,t,u$ exc
 
 $$
 \lambda\lesssim\frac{8\pi}{3},\qquad
-m_h\lesssim\sqrt{\frac{16\pi}{3}}\,v\approx4.1\,v\approx1\ \mathrm{TeV}.
+m_h\lesssim\sqrt{\frac{16\pi}{3}}\,v\approx4.1\,v\approx3.2676\times10^{-17}.
 $$
 
 Equivalently, the Goldstone/ longitudinal-vector amplitude grows as $E^2/v^2$; the condition that its partial wave stay below $\frac12$ at $E\sim m_h$ gives the same scale. The Higgs exchange is what cancels the $E^2$ growth below the bound; when $m_h$ exceeds the bound the cancellation is postponed to a scale above the region where the tree approximation is valid, and the scalar sector is strongly coupled at energies of order $m_h$.
 
 ## The Strongly Coupled Regime
 
-For $\lambda\gtrsim8\pi/3$ (or $m_h\gtrsim1$ TeV), the perturbative expansion in $\lambda$ fails at energies of order $m_h$. The scattering of longitudinal $W$'s and Higgs bosons becomes strong, and the tree-level unitarity condition is saturated. The one-loop beta function of $\lambda$,
+For $\lambda\gtrsim8\pi/3$ (or $m_h\gtrsim3.2676\times10^{-17}$), the perturbative expansion in $\lambda$ fails at energies of order $m_h$. The scattering of longitudinal $W$'s and Higgs bosons becomes strong, and the tree-level unitarity condition is saturated. The one-loop beta function of $\lambda$,
 
 $$
 16\pi^2\beta_\lambda=24\lambda^2-(9g^2+3g_{\mathrm Y}^2)\lambda
@@ -120,7 +120,7 @@ The full analysis including the three Goldstone channels and the gauge-boson cha
 $$
 m_h^2=2\lambda v^2\lesssim\frac{16\pi}{3}v^2,
 \qquad
-m_h\lesssim\sqrt{\frac{16\pi}{3}}\,v\approx4.1\,v\approx1\ \mathrm{TeV}.
+m_h\lesssim\sqrt{\frac{16\pi}{3}}\,v\approx4.1\,v\approx3.2676\times10^{-17}.
 $$
 
 The bound is the perturbative partial-wave unitarity limit of the scalar sector. It does not mean the theory does not exist above the bound; it means the tree-level perturbative expansion breaks down and the scalar sector becomes strongly coupled at energies of order $m_h$. The bound is independent of spin-half or colour channels because those channels are absent.
@@ -159,20 +159,20 @@ The partial-wave unitarity bound $m_h\lesssim4.1v$ and the triviality Landau pol
 
 ## Checks on the Strong-Coupling Corner
 
-First, the shifted potential has cubic coefficient $\lambda v$ and quartic coefficient $\lambda/4$, with $m_h^2=2\lambda v^2$. Second, the high-energy $hh\to hh$ contact amplitude is $-6\lambda$ and partial-wave unitarity gives $\lambda\lesssim8\pi/3$. Third, the equivalent bound is $m_h\lesssim4.1v\approx1$ TeV. Fourth, the longitudinal $W$ and Goldstone amplitude growth $E^2/v^2$ is unitarised by Higgs exchange below the bound. Fifth, above the bound the scalar sector is strongly coupled and the positive $\lambda^2$ beta function drives a Landau pole. Sixth, no spin-half or colour channel modifies the bound. These checks confirm that the strong-coupling corner is determined entirely by the bosonic scalar self-interaction and the Higgs exchange, with the partial-wave bound and the triviality scale as its two boundaries.
+First, the shifted potential has cubic coefficient $\lambda v$ and quartic coefficient $\lambda/4$, with $m_h^2=2\lambda v^2$. Second, the high-energy $hh\to hh$ contact amplitude is $-6\lambda$ and partial-wave unitarity gives $\lambda\lesssim8\pi/3$. Third, the equivalent bound is $m_h\lesssim4.1v\approx3.2676\times10^{-17}$. Fourth, the longitudinal $W$ and Goldstone amplitude growth $E^2/v^2$ is unitarised by Higgs exchange below the bound. Fifth, above the bound the scalar sector is strongly coupled and the positive $\lambda^2$ beta function drives a Landau pole. Sixth, no spin-half or colour channel modifies the bound. These checks confirm that the strong-coupling corner is determined entirely by the bosonic scalar self-interaction and the Higgs exchange, with the partial-wave bound and the triviality scale as its two boundaries.
 
 ## Checks
 
 1. Shifted potential cubic $= \lambda v h^3$, quartic $=\lambda h^4/4$; $m_h^2=2\lambda v^2$.
 2. High-energy $hh\to hh$ contact amplitude $-6\lambda$; partial-wave unitarity gives $\lambda\lesssim 8\pi/3$.
-3. Equivalent bound $m_h\lesssim4.1v\approx1$ TeV.
+3. Equivalent bound $m_h\lesssim4.1v\approx3.2676\times10^{-17}$.
 4. Longitudinal $W$ / Goldstone amplitude growth $E^2/v^2$ unitarised by Higgs below the bound.
 5. Above bound scalar sector strongly coupled; $\beta_\lambda$ positive large-$\lambda$ growth; Landau pole.
 6. No spin-half or colour channel modifies the bound.
 
 ## Summary
 
-In the strong-coupling corner the Higgs quartic is large and the scalar scattering amplitude violates partial-wave unitarity unless $\lambda\lesssim8\pi/3$, equivalently $m_h\lesssim4.1v\approx1$ TeV. The bound comes from the high-energy $hh\to hh$ contact amplitude and the equivalent Goldstone/longitudinal-vector scattering.
+In the strong-coupling corner the Higgs quartic is large and the scalar scattering amplitude violates partial-wave unitarity unless $\lambda\lesssim8\pi/3$, equivalently $m_h\lesssim4.1v\approx3.2676\times10^{-17}$. The bound comes from the high-energy $hh\to hh$ contact amplitude and the equivalent Goldstone/longitudinal-vector scattering.
 
 Above the bound the Higgs sector is strongly coupled, the tree-level expansion fails, and the positive $\lambda^2$ term in the beta function drives a Landau pole. There is no spin-half or colour channel in the bosonic model.
 

@@ -64,7 +64,7 @@ The neutral fermion is electrically neutral and couples to the $Z$ through $T_3=
 
 There is no colour coupling, no colour multiplicity and no colour Majorana partner: the neutral fermion is a colour singlet. The three left-handed neutrinos contribute one Weyl field each to the $45$ Weyl fields counted with colour across three generations; their Majorana mass, if added, does not add species. The continuum photon coupling is absent because $Q=0$; the neutrino couples only to $Z$ and $W^\pm$.
 
-A light Majorana mass $m_\nu\sim0.1\ \mathrm{eV}$ corresponds to $\Lambda/\kappa\sim10^{14}\ \mathrm{GeV}$ for the seesaw estimate, far above the electroweak scale; this is the standard reason the dimension-five operator is naturally small. In the Original Planck Units $0.1\ \mathrm{eV}\sim4\times10^{-29}$ and $10^{14}\ \mathrm{GeV}\sim4\times10^{-5}$. The exact values are not predictions of the category; they are inputs of a deformation.
+A light Majorana mass $m_\nu\sim3.2676\times10^{-30}$ corresponds to $\Lambda/\kappa\sim3.2676\times10^{-6}$ for the seesaw estimate, far above the electroweak scale; this is the standard reason the dimension-five operator is naturally small. The exact values are not predictions of the category; they are inputs of a deformation.
 
 ## Detail: The Neutral Fermion and Its Mass
 This article follows the equations of motion that the density produces, keeping the four electroweak connections, the twelve species and the single doublet in view.

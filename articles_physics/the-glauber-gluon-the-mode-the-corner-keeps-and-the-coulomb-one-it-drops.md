@@ -165,5 +165,5 @@ emission. The mode is exchanged, and its off-shellness is small but not zero.
 
 - [The Wilson Line as the Eikonal](../articles_physics/the-wilson-line-as-the-eikonal-a-phase-that-is-an-element-of-su-three.html). What the Glauber mode builds.
 - [Colour Transparency](../articles_physics/colour-transparency-why-the-singlet-exponentiates-and-the-octet-does-not.html). What many Glauber exchanges do.
-- [Two Ratios and Neither Is $Z\alpha$](../articles_physics/two-ratios-and-neither-is-z-alpha-the-photon-and-the-parton-in-one-corner.html). The corner's small parameter.
+- [Two Ratios and Neither Is $2\pi Z\alpha_u$](../articles_physics/two-ratios-and-neither-is-z-alpha-the-photon-and-the-parton-in-one-corner.html). The corner's small parameter.
 - [Jets: The QCD Cross Section and the Infrared Structure](../articles_physics/jets-the-qcd-cross-section-and-the-infrared-structure.html). The modes' roles in the cross section.

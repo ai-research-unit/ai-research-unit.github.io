@@ -9,7 +9,7 @@
 
 1. **Beta function.** $16\pi^2\beta_\lambda=24\lambda^2-(9g^2+3g_{\mathrm Y}^2)\lambda+\frac38[2g^4+(g^2+g_{\mathrm Y}^2)^2]$.
 2. **Absent terms.** No $-6y_t^4$ and no $+12\lambda y_t^2$; no top-Yukawa instability.
-3. **Reference running.** For $m_h\simeq125$ GeV, $v\simeq246$ GeV, $\lambda\simeq0.129$, the beta bracket is $\simeq+0.107$.
+3. **Reference running.** For $m_h\simeq4.0845\times10^{-18}$, $v\simeq8.0384\times10^{-18}$, $\lambda\simeq0.129$, the beta bracket is $\simeq+0.107$.
 4. **Stability.** Requires $\lambda>0$; potential stays stable along the running.
 5. **Triviality.** Positive $24\lambda^2$ drives a Landau pole for large $\lambda$, giving an upper bound on $m_h$ for a cutoff.
 6. **Thresholds.** No top threshold; top gauge loops still enter $g_s,g,g_{\mathrm Y}$.
@@ -31,14 +31,14 @@ $$
 ## Additional Review Points
 
 - The one-loop quartic beta function is $16\pi^2\beta_\lambda=24\lambda^2-(9g^2+3g_{\mathrm Y}^2)\lambda+\frac38[2g^4+(g^2+g_{\mathrm Y}^2)^2]$ with no $12\lambda y_t^2$ or $-6y_t^4$ term.
-- At reference $m_h\simeq125$ GeV, $v\simeq246$ GeV, $\lambda\simeq0.129$, $g\simeq0.65$ and $g_{\mathrm Y}\simeq0.35$, the bracket is approximately $0.107>0$.
+- At reference $m_h\simeq4.0845\times10^{-18}$, $v\simeq8.0384\times10^{-18}$, $\lambda\simeq0.129$, $g\simeq0.65$ and $g_{\mathrm Y}\simeq0.35$, the bracket is approximately $0.107>0$.
 - There is no top-Yukawa-driven instability; the potential is stable for positive $\lambda$ throughout the perturbative range.
 - Triviality bounds $m_h$ from above for a given cutoff because $24\lambda^2$ drives a Landau pole at large $\lambda$; there is no top-induced lower stability bound.
 - No top mass or top threshold enters the scalar running; the massless top still contributes through gauge couplings to the gauge beta functions.
 
 ## Key Checks and Limits
 
-**Derivation snapshot.** Write the one-loop quartic beta function without Yukawa terms: $16\pi^2\beta_\lambda=24\lambda^2-(9g^2+3g_{\mathrm Y}^2)\lambda+\frac38[2g^4+(g^2+g_{\mathrm Y}^2)^2]$. At the reference scale with $m_h\simeq125$ GeV, $v\simeq246$ GeV, $\lambda=m_h^2/(2v^2)\simeq0.129$, $g\simeq0.65$ and $g_{\mathrm Y}\simeq0.35$, evaluate the bracket as approximately $0.107>0$. Conclude that $\lambda$ increases slowly with $\mu$ and does not cross zero in the perturbative range; the top-Yukawa term $-6y_t^4$ that drives the parent Standard Model toward instability is absent. Because $24\lambda^2$ is positive, a large $\lambda$ grows with scale and eventually hits a Landau pole at a cutoff $\Lambda$; requiring $\lambda(\Lambda)$ to remain perturbative gives the triviality upper bound on $m_h$. With no Yukawa coupling there is no top-induced lower stability bound on $m_h$; the only requirement is $\lambda>0$ at the matching scale for the broken vacuum. Check that no top threshold appears in the scalar running because the top is massless and has no Yukawa interaction, while its gauge charges still contribute to the gauge beta functions.
+**Derivation snapshot.** Write the one-loop quartic beta function without Yukawa terms: $16\pi^2\beta_\lambda=24\lambda^2-(9g^2+3g_{\mathrm Y}^2)\lambda+\frac38[2g^4+(g^2+g_{\mathrm Y}^2)^2]$. At the reference scale with $m_h\simeq4.0845\times10^{-18}$, $v\simeq8.0384\times10^{-18}$, $\lambda=m_h^2/(2v^2)\simeq0.129$, $g\simeq0.65$ and $g_{\mathrm Y}\simeq0.35$, evaluate the bracket as approximately $0.107>0$. Conclude that $\lambda$ increases slowly with $\mu$ and does not cross zero in the perturbative range; the top-Yukawa term $-6y_t^4$ that drives the parent Standard Model toward instability is absent. Because $24\lambda^2$ is positive, a large $\lambda$ grows with scale and eventually hits a Landau pole at a cutoff $\Lambda$; requiring $\lambda(\Lambda)$ to remain perturbative gives the triviality upper bound on $m_h$. With no Yukawa coupling there is no top-induced lower stability bound on $m_h$; the only requirement is $\lambda>0$ at the matching scale for the broken vacuum. Check that no top threshold appears in the scalar running because the top is massless and has no Yukawa interaction, while its gauge charges still contribute to the gauge beta functions.
 
 **Counting check.** The running depends on $\lambda,g,g_{\mathrm Y}$ and the matching $m_h^2=2\lambda v^2$; no top mass or top threshold enters because $y_t=0$. The fields are twelve gauge bosons, $45$ massless Weyl components and one complex scalar doublet; all Yukawa matrices vanish.
 

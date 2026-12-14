@@ -39,11 +39,11 @@ Because the photonic dimension-6 list is empty, the first surviving photonic cor
 
 ### 5. Allowedness versus coefficient
 
-Allowedness is symmetry's statement; the coefficient is the matching's. The four-fermion operators are allowed and their coefficients are fixed elsewhere ($1/M_W^{2}$ for the weak ones, $\alpha^{2}/m_e^{2}$ for the box's). The photonic cubic has no coefficient because it has no operator.
+Allowedness is symmetry's statement; the coefficient is the matching's. The four-fermion operators are allowed and their coefficients are fixed elsewhere ($1/M_W^{2}$ for the weak ones, $(2\pi\alpha_u)^{2}/m_e^{2}$ for the box's). The photonic cubic has no coefficient because it has no operator.
 
 ### 6. Consequences
 
-The photon gas's correction is $\alpha^{2}(T/m_e)^{4}$; light-by-light's leading term is $(p/m_e)^{4}$; the vacuum's optical activity's leading term is dimension 8. Each is the gap's consequence, and each is a fourth-order statement.
+The photon gas's correction is $(2\pi\alpha_u)^{2}(T/m_e)^{4}$; light-by-light's leading term is $(p/m_e)^{4}$; the vacuum's optical activity's leading term is dimension 8. Each is the gap's consequence, and each is a fourth-order statement.
 
 ## The List at Dimension Six
 

@@ -266,9 +266,9 @@ massless $2\to2$ cross section is in the amplitude and in $1/s$.
 gives $\overline{|\mathcal M|^{2}}=ϙ^{4}(1+\cos^{2}\theta)$, so
 
 $$
-\frac{\mathrm d\sigma}{\mathrm d\Omega}=\frac{\alpha^{2}}{4(2\pi)^{2}s}\bigl(1+\cos^{2}\theta\bigr),
+\frac{\mathrm d\sigma}{\mathrm d\Omega}=\frac{(2\pi\alpha_u)^{2}}{4(2\pi)^{2}s}\bigl(1+\cos^{2}\theta\bigr),
 \qquad
-\sigma=\frac{4\pi\alpha^{2}}{3(2\pi)^{2}s}=\frac{5.65\times10^{-6}}{s} .
+\sigma=\frac{16\pi^3\alpha_u^{2}}{3(2\pi)^{2}s}=\frac{5.65\times10^{-6}}{s} .
 $$
 
 The integral is elementary: $\int\mathrm d\Omega\,(1+\cos^{2}\theta)=16\pi/3$. At $\sqrt s=3.27\times10^{-19}$ the number is $5.30\times10^{31}$.
@@ -320,7 +320,7 @@ objects, not the ladder.
 10. The parameters. None added by the chain.
 11. The free orders. $G_1=0$, $G_2=D$, $G_3=0$, $G_4$ the three pairings.
 12. The massless $2\to2$. Flux $1/(2s)$, $\mathrm d\Phi_2=\mathrm d\Omega/(32\pi^{2})$, so $\mathrm d\sigma/\mathrm d\Omega=|\mathcal M|^{2}/(64\pi^{2}s)$.
-13. The annihilation rate. $\overline{|\mathcal M|^{2}}=ϙ^{4}(1+\cos^{2}\theta)$ gives $\sigma=4\pi\alpha^{2}/(3(2\pi)^{2}s)=5.65\times10^{-6}/s$.
+13. The annihilation rate. $\overline{|\mathcal M|^{2}}=ϙ^{4}(1+\cos^{2}\theta)$ gives $\sigma=16\pi^3\alpha_u^{2}/(3(2\pi)^{2}s)=5.65\times10^{-6}/s$.
 14. The optical theorem. $2\,\mathrm{Im}\,T=T^{\dagger}T$; empty at tree, filled by the $s$-channel cut at one loop.
 
 ## Summary
@@ -331,7 +331,7 @@ Each rung is a functional of the one above, and each discards what the next does
 The abelian sector's chain has two sources, two propagators and one vertex, and its gauge parameter cancels from every
 physical amplitude. The $S$-matrix is the on-shell amputated correlator and the cross section is its square times the
 flux. The three numerical rungs are one formula: $\mathrm d\sigma/\mathrm d\Omega=|\mathcal M|^{2}/(64\pi^{2}s)$ for a
-massless $2\to2$ process, $4\pi\alpha^{2}/(3(2\pi)^{2}s)$ for annihilation.
+massless $2\to2$ process, $16\pi^3\alpha_u^{2}/(3(2\pi)^{2}s)$ for annihilation.
 
 The loops are corrections to the objects the chain names, and the regulator slot renormalises the objects and not the
 ladder. Nothing in the chain adds a parameter, and the only place the chain meets the quantum is the optical

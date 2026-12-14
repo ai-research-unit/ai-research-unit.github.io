@@ -130,7 +130,7 @@ fails for a sharper reason than in the Standard Model.
 | 3 | $\varepsilon_{\mathrm{ad}}\to0$ | $6.1\times10^{-12}$ | a bar that carries the length $L$ |
 | 4 | $1/N\to0$ | $0.333$ | a counting |
 
-**Not one of the four is a coupling.** The Standard Model's four bars were $\alpha_s/\pi$, $\alpha/\pi$, $(Z\alpha)^2$
+**Not one of the four is a coupling.** The Standard Model's four bars were $\alpha_s/\pi$, $2\alpha_u$, $(Z\alpha)^2$
 and $Z\alpha$, and the strong sector's were $\alpha_s/\pi$, $v^2$, $\alpha_s\ln(1/x)$ and $1/N$; all of them carried
 a coupling or a charge. This layer has no coupling to carry, so its budgets must be built from an action, a speed, a mass
 and a count. The substitution is visible in the third row: a bar that depends on $L$ is not a bar on the theory but

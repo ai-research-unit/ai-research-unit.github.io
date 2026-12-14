@@ -33,7 +33,7 @@ four-dimensional gauge theory. It states which axiom each construction uses and 
 stands.
 
 **Standing.** The conventions are those of *Algebra and Element Conventions*: the metric is $\delta_{\mu\nu}$ with
-four $+1$, the weight is $(1,-1,-1,-1)$, the charge is $ϙ$ with $ϙ^{2}/(4\pi)=\alpha$ and $\alpha^{-1}=137.036$,
+four $+1$, the weight is $(1,-1,-1,-1)$, the charge is $ϙ$ with $ϙ^{2}/(4\pi)=2\pi\alpha_u$ and $\alpha_u^{-1}=861.023$,
 the quantum is $2\pi$, the gauge coupling $2\piϙ$; the vertex below is $iL_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}$.
 
 ## The Ward Identity
@@ -119,7 +119,7 @@ $$
 \Gamma_\mu=iL_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}\,F_1(k^{2})+\frac{iS_{\mu\nu}k_\nu}{2m}F_2(k^{2}).
 $$
 
-The identity fixes $F_1(0)=1$, the charge, and says nothing about $F_2(0)=\alpha/(2\pi)=1.161\times10^{-3}$, the
+The identity fixes $F_1(0)=1$, the charge, and says nothing about $F_2(0)=\alpha_u=1.161\times10^{-3}$, the
 anomalous moment. $F_1$ is the longitudinal slot and $F_2$ the transverse, and only the longitudinal is contracted
 with $k_\mu$; a reader who expects both has confused the two.
 
@@ -191,7 +191,7 @@ anomaly is therefore the price of the vector's exactness, and the vector is the 
 **The physical consequence.** $\pi^{0}\to\gamma\gamma$ proceeds through the anomaly, and its rate
 
 $$
-\Gamma(\pi^{0}\to\gamma\gamma)=\frac{\alpha^{2}m_{\pi}^{3}}{64\pi^{3}f_{\pi}^{2}}
+\Gamma(\pi^{0}\to\gamma\gamma)=\frac{(2\pi\alpha_u)^{2}m_{\pi}^{3}}{64\pi^{3}f_{\pi}^{2}}
 $$
 
 agrees with the measured lifetime once $f_\pi$ is the measured decay constant. The anomaly is the reason the process
@@ -201,7 +201,7 @@ computes the triangle.
 **The bracket is one.** For the pion the rate carries the charge factor of its constituents,
 
 $$
-\Gamma(\pi^{0}\to\gamma\gamma)=\frac{\alpha^{2}m_{\pi}^{3}}{64\pi^{3}f_{\pi}^{2}}
+\Gamma(\pi^{0}\to\gamma\gamma)=\frac{(2\pi\alpha_u)^{2}m_{\pi}^{3}}{64\pi^{3}f_{\pi}^{2}}
 \bigl[N_{c}(Q_u^{2}-Q_d^{2})\bigr]^{2},
 \qquad
 N_{c}(Q_u^{2}-Q_d^{2})=3\Bigl(\frac49-\frac19\Bigr)=1 .
@@ -212,7 +212,7 @@ colour multiplicity and the difference of squares is the up-down split; the prod
 in its smallest instance — the quark triangle and the pion coupling carry the same coefficient.
 
 **The numbers.** With $m_\pi=4.41\times10^{-21}$ and $f_\pi=3.02\times10^{-21}$,
-and $\alpha^{-1}=137.036$,
+and $\alpha_u^{-1}=861.023$,
 
 $$
 \Gamma=\frac{(5.325\times10^{-5})\,(8.58\times10^{-62})}
@@ -233,7 +233,7 @@ $$
 \theta\,\frac{ϙ^{2}}{16\pi^{2}}\,\epsilon_{\mu\nu\rho\sigma}F_{\mu\nu}F_{\rho\sigma}
 $$
 
-in the functional, with $\theta$ a parameter, and the axial anomaly above carry the **same coefficient**, and the reason is not a coincidence of normalisation: an axial rotation $\tilde{Ξ}\mapsto\tilde{Ξ}\,e^{\alpha\vec e_z}$ **shifts** $\theta$ by $2\alpha$. The anomaly is the statement that the axial rotation is not a symmetry because it **moves a parameter**; the $\theta$ term is the statement that the parameter it moves is **observable**. **One structure, seen from its two sides** — from the transformation, and from the functional.
+in the functional, with $\theta$ a parameter, and the axial anomaly above carry the **same coefficient**, and the reason is not a coincidence of normalisation: an axial rotation $\tilde{Ξ}\mapsto\tilde{Ξ}\,e^{2\pi\alpha_u\vec e_z}$ **shifts** $\theta$ by $4\pi\alpha_u$. The anomaly is the statement that the axial rotation is not a symmetry because it **moves a parameter**; the $\theta$ term is the statement that the parameter it moves is **observable**. **One structure, seen from its two sides** — from the transformation, and from the functional.
 
 **Why a total derivative is not invisible.** The anomaly density is a total derivative, so it cannot appear in the local equations of motion; a reader who concludes that it therefore does nothing is half right. It is invisible in the **equations** and visible in the **measure** — that is exactly what Fujikawa's Jacobian says — so the physics it changes is the physics of boundary data: the transported axial charge, the instanton number, the vacuum's $\theta$ dependence. **A total derivative can be a parameter and not an effect**, and the anomaly is the proof.
 

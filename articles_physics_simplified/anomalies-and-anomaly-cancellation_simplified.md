@@ -18,7 +18,7 @@ The axial (Adler–Bell–Jackiw) anomaly breaks a *global* symmetry the classic
 The axial current carries the basis operator, $j_{5\imath}=\tilde{\Xi}^{\dagger}iR_{\mathrm{axf},\vec e_x}(e_{\imath}\tilde{\Xi}\vec e_z\vec e_{\mathrm{spt}(\imath)})$, the $i$ of the frame operator and the $-i$ of the chirality operator reducing by $i(-i)=+1$ and the right multipliers composing in the order they act. The divergence is
 
 $$
-\langle\tilde{\nabla}_\Phi,\tilde J_{\Phi,5}\rangle_{\natural}=2m\,\tilde{\Xi}^{\dagger}iR_{\mathrm{axf},\vec e_x}(\tilde{\Xi}\vec e_z)-\frac{e^2}{16\pi^2}\epsilon_{\imath\jmath\rho\sigma}F_{\imath\jmath}F_{\rho\sigma},
+\langle\tilde{\nabla}_\Phi,\tilde J_{\Phi,5}\rangle_{\natural}=2m\,\tilde{\Xi}^{\dagger}iR_{\mathrm{axf},\vec e_x}(\tilde{\Xi}\vec e_z)-\alpha_u/2\epsilon_{\imath\jmath\rho\sigma}F_{\imath\jmath}F_{\rho\sigma},
 $$
 
 the first term the classical explicit breaking by the mass, the second the anomaly, present even at $m=0$, with the standard Adler–Bell–Jackiw coefficient.
@@ -66,7 +66,7 @@ The two traces and the one that is not involved: every coefficient in the articl
 ## Five-Sentence Summary
 
 1. An anomaly is a classical symmetry lost to quantisation, exactly and at one loop, and the two kinds are the axial anomaly that breaks a global symmetry physically and the gauge anomaly that would make a chiral connection theory inconsistent.
-2. The axial divergence carries the classical mass term plus the anomaly term $-\frac{e^2}{16\pi^2}\epsilon_{\imath\jmath\rho\sigma}F_{\imath\jmath}F_{\rho\sigma}$, which contracts to $-\frac{e^2}{2\pi^2}I_2$ — a parity-odd total derivative, hence unrenormalised and topological, with the integrated form twice the Dirac index.
+2. The axial divergence carries the classical mass term plus the anomaly term $-\alpha_u/2\epsilon_{\imath\jmath\rho\sigma}F_{\imath\jmath}F_{\rho\sigma}$, which contracts to $-\frac{e^2}{2\pi^2}I_2$ — a parity-odd total derivative, hence unrenormalised and topological, with the integrated form twice the Dirac index.
 3. The triangle coefficient is $\mathrm{Tr}_R[T_a\{T_b,T_c\}]$; it vanishes identically for $SU(2)$ because $\mathrm{Sc}(\vec e_a\vec e_b\vec e_c)=-\varepsilon_{abc}$ is totally antisymmetric, and for the central $\mathrm{U}(1)$ because that phase is vector-like.
 4. The Standard Model's four conditions — $\sum Y$, $\sum Y^3$, the doublet sum and the triplet sum — are transcribed and each verified to return $0$ in exact rational arithmetic, with the cubic sums equal at $-2/9$ on each value so the cancellation is a genuine conspiracy.
 5. The framework's own factors are therefore anomaly-free automatically, but it has no chiral symmetry group to derive the spectrum from, and the conditions do not fix the hypercharges uniquely, say nothing about the number of generations, and give no information about sterile fermions.

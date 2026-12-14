@@ -40,7 +40,7 @@ $$
 $\overline{|\mathcal M|^2}$ averages initial colour and spin and sums over final ones.
 
 ### 5. Examples
-- $e^+e^-\to\mu^+\mu^-$: $\overline{|\mathcal M|^2}=e^4(1+\cos^2\theta)$, $d\sigma/d\Omega=\alpha^2(1+\cos^2\theta)/(4s)$, $\sigma=4\pi\alpha^2/(3s)$.
+- $e^+e^-\to\mu^+\mu^-$: $\overline{|\mathcal M|^2}=e^4(1+\cos^2\theta)$, $d\sigma/d\Omega=(2\pi\alpha_u)^{2}(1+\cos^2\theta)/(4s)$, $\sigma=16\pi^3\alpha_u^2/(3s)$.
 - $e^+e^-\to q\bar q$: same photon diagram times $N_cQ_f^2=3Q_f^2$, giving the $R$-ratio.
 - $q\bar q\to g\gamma$: amplitude $\propto g_s eQ_fT^a_{ij}$, colour-averaged square carries $C_F=\tfrac43$ and $Q_f^2$.
 

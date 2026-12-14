@@ -33,7 +33,7 @@ The bound-state space is not a module over $\mathbb{B}$: the algebra is finite-d
 
 ### 6. The relativistic spectrum is the same closed form
 
-The same three steps, with $\kappa=\pm(j+\tfrac12)$ replacing $\ell$: radial reduction, Laguerre closed form, and the **Sommerfeld–Dirac** spectrum, which reproduces Balmer at $(Z\alpha)^{2}$ and adds the **fine structure** at $(Z\alpha)^{4}$. The correction is to the **energy**, not to the method.
+The same three steps, with $\kappa=\pm(j+\tfrac12)$ replacing $\ell$: radial reduction, Laguerre closed form, and the **Sommerfeld–Dirac** spectrum, which reproduces Balmer at $(2\pi Z\alpha_u)^{2}$ and adds the **fine structure** at $(2\pi Z\alpha_u)^{4}$. The correction is to the **energy**, not to the method.
 
 ## Five-Sentence Summary
 

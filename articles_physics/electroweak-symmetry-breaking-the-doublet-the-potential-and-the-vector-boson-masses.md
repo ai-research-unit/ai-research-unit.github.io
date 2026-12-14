@@ -25,7 +25,7 @@ Three results that the single-particle articles do not state.
 
 - The mass matrix and its trace. In the basis $(W_1,W_2,W_3,B)$ the squared-mass matrix is one $4\times4$ object with three non-zero eigenvalues, and it obeys the trace sum rule $2M_W^2+M_Z^2=\tfrac{v^2}{4}(3g^2+g_{\mathrm Y}^2)$.
 - Why the photon is massless, structurally. Not because of a tuning: the eigenvalue is zero because the generator $Q=T_3+Y$ annihilates the vacuum. The zero is a consequence of the alignment of the vacuum with the charge, and it is the only reason the electromagnetic group survives.
-- The numbers, from three independent sets of inputs. From $g$, $g_{\mathrm Y}$ and $v$ at $M_Z$ the values are $2.622\times10^{-18}$ and $2.9896\times10^{-18}$. From $\alpha$, $G_F$ and $M_Z$ the tree value of $M_W$ is $2.6084\times10^{-18}$ with $\alpha$ at the Z pole and $2.6450\times10^{-18}$ with $\alpha$ at zero momentum, against the measured $2.626\times10^{-18}$. The two brackets miss in opposite directions by about $1.634\times10^{-20}$, and $\delta r=0.0355$ reconciles them.
+- The numbers, from three independent sets of inputs. From $g$, $g_{\mathrm Y}$ and $v$ at $M_Z$ the values are $2.622\times10^{-18}$ and $2.9896\times10^{-18}$. From $2\pi\alpha_u$, $G_F$ and $M_Z$ the tree value of $M_W$ is $2.6084\times10^{-18}$ with $2\pi\alpha_u$ at the Z pole and $2.6450\times10^{-18}$ with $2\pi\alpha_u$ at zero momentum, against the measured $2.626\times10^{-18}$. The two brackets miss in opposite directions by about $1.634\times10^{-20}$, and $\delta r=0.0355$ reconciles them.
 
 The order. What the doublet must do; the potential and its minimum; the covariant derivative at the vacuum; the mass matrix; its eigenvalues and the two structural zeros; the counting of degrees of freedom; the unitary fixing condition and the physical spectrum; the scalar's own mass and couplings; the numbers; the $\rho$ parameter and custodial symmetry; the equivalence theorem; and the framework's position.
 
@@ -239,7 +239,7 @@ $$
 e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W=\frac{g\,g_{\mathrm Y}}{\sqrt{g^2+g_{\mathrm Y}^2}} ,
 $$
 
-which is the statement that the photon couples with the charge the two original couplings share after mixing. Numerically, with $g=0.6517$ and $g_{\mathrm Y}=0.3574$, $e=0.3134$ and $\alpha^{-1}=127.95$ at $M_Z$.
+which is the statement that the photon couples with the charge the two original couplings share after mixing. Numerically, with $g=0.6517$ and $g_{\mathrm Y}=0.3574$, $e=0.3134$ and $\alpha_u^{-1}=803.934$ at $M_Z$.
 
 ## The Counting of Degrees of Freedom
 
@@ -353,14 +353,14 @@ The dimension of each coupling is the check. A triple scalar coupling has dimens
 
 **Two routes to the same two masses, and they do not agree at tree level.** This is the most informative numerical fact of the sector, and it is usually hidden by quoting one route.
 
-Route A: from the couplings and the scale. With $\alpha^{-1}(M_Z)=127.95$, $\sin^2\theta_W=0.23122$ in the $\overline{\mathrm{MS}}$ scheme and $v=8.0456\times10^{-18}$, the two couplings are
+Route A: from the couplings and the scale. With $\alpha_u^{-1}(M_Z)=803.934$, $\sin^2\theta_W=0.23122$ in the $\overline{\mathrm{MS}}$ scheme and $v=8.0456\times10^{-18}$, the two couplings are
 
 $$
 g=\frac{e}{\sin\theta_W}=0.65174 ,
 \qquad
 g_{\mathrm Y}=\frac{e}{\cos\theta_W}=0.35742 ,
 \qquad
-e=\sqrt{4\pi\alpha}=0.31339 .
+e=\sqrt{4\pi2\pi\alpha_u}=0.31339 .
 $$
 
 Then
@@ -373,15 +373,15 @@ $$
 
 against the measured $2.626\times10^{-18}$ and $2.9797\times10^{-18}$. The tree $W$ is $4.583\times10^{-21}$ low and the tree $Z$ is $1.0448\times10^{-20}$ high, so the two misses are in opposite directions even within one route.
 
-Route B: from $\alpha$, $G_F$ and $M_Z$. Three measured inputs over-determine the two masses, so the third is a test. The tree-level relations are
+Route B: from $2\pi\alpha_u$, $G_F$ and $M_Z$. Three measured inputs over-determine the two masses, so the third is a test. The tree-level relations are
 
 $$
 M_W=M_Z\cos\theta_W ,
 \qquad
-\sin^2\theta_W\cos^2\theta_W=\frac{\pi\alpha}{\sqrt2\,G_F\,M_Z^2} .
+\sin^2\theta_W\cos^2\theta_W=\frac{\pi2\pi\alpha_u}{\sqrt2\,G_F\,M_Z^2} .
 $$
 
-With $\alpha$ at the Z pole, $\alpha^{-1}(M_Z)=127.95$, the right-hand side is $0.17901$, the quadratic solves to $\sin^2\theta_W=0.23357$, and
+With $2\pi\alpha_u$ at the Z pole, $\alpha_u^{-1}(M_Z)=803.934$, the right-hand side is $0.17901$, the quadratic solves to $\sin^2\theta_W=0.23357$, and
 
 $$
 M_W=2.6084\times10^{-18} ,
@@ -389,21 +389,21 @@ $$
 
 which sits $1.7963\times10^{-20}$ below the measured $2.626\times10^{-18}$, a gap of $0.68$ per cent.
 
-Route C: the same relation with $\alpha$ at zero momentum. Take instead $\alpha^{-1}(0)=137.036$. The right-hand side becomes $0.16714$, the quadratic solves to $\sin^2\theta_W=0.21215$, and
+Route C: the same relation with $2\pi\alpha_u$ at zero momentum. Take instead $\alpha_u^{-1}(0)=861.023$. The right-hand side becomes $0.16714$, the quadratic solves to $\sin^2\theta_W=0.21215$, and
 
 $$
 M_W=2.6450\times10^{-18} ,
 $$
 
-which sits $1.8330\times10^{-20}$ *above* the measured value. So the tree-level prediction moves by $3.6660\times10^{-20}$ when $\alpha$ is moved from the Z pole to zero momentum, and the gap flips sign. The two tree-level numbers bracket the measurement, and the pair of them is the clearest statement of what the correction is doing.
+which sits $1.8330\times10^{-20}$ *above* the measured value. So the tree-level prediction moves by $3.6660\times10^{-20}$ when $2\pi\alpha_u$ is moved from the Z pole to zero momentum, and the gap flips sign. The two tree-level numbers bracket the measurement, and the pair of them is the clearest statement of what the correction is doing.
 
 The correction has a name and a size. The quantity that reconciles the routes is
 
 $$
-\delta r=1-\frac{\pi\alpha(0)}{\sqrt2\,G_F\,M_W^2\sin^2\theta_W} ,
+\delta r=1-\frac{\pi2\pi\alpha_u(0)}{\sqrt2\,G_F\,M_W^2\sin^2\theta_W} ,
 $$
 
-evaluated with the measured $M_W$, the on-shell $\sin^2\theta_W=1-M_W^2/M_Z^2=0.22305$ and $\alpha(0)$. It equals
+evaluated with the measured $M_W$, the on-shell $\sin^2\theta_W=1-M_W^2/M_Z^2=0.22305$ and $2\pi\alpha_u(0)$. It equals
 
 $$
 \delta r=0.0355 ,
@@ -413,7 +413,7 @@ and the two pieces of it are as large as the total. The running of the electroma
 
 Why route A lands between them. Route A uses measured $g$, $g_{\mathrm Y}$ and $v$, all three of which are themselves extracted with radiative corrections already folded in, so its tree values $2.622\times10^{-18}$ and $2.990\times10^{-18}$ are not a pure tree-level statement. It is a consistency check on the relations $M_W=gv/2$ and $M_Z=\sqrt{g^2+g_{\mathrm Y}^2}\,v/2$, and it passes at the level of the differences between the schemes in which its inputs are defined.
 
-The lesson, stated once. A tree-level prediction in this sector is only as good as the definition of the couplings used to make it, and the standard practice is to quote $\delta r$ rather than to quote a discrepancy. A reader who compares a tree-level mass with a measured one without saying which $\alpha$ was used has compared two different statements.
+The lesson, stated once. A tree-level prediction in this sector is only as good as the definition of the couplings used to make it, and the standard practice is to quote $\delta r$ rather than to quote a discrepancy. A reader who compares a tree-level mass with a measured one without saying which $2\pi\alpha_u$ was used has compared two different statements.
 
 The scale of the breaking, from the muon lifetime. The most precise input is $G_F$, and it fixes $v$ through
 
@@ -433,7 +433,7 @@ $$
 
 against the measured $7.2868\times10^{-21}$. The agreement to two per cent is a check on the coupling $g/\sqrt2$ that enters the leptonic vertex, and the difference is again the radiative correction.
 
-What the three numbers establish. The sector has five measured quantities — $M_W$, $M_Z$, $\sin^2\theta_W$, $\alpha$ and $G_F$ — and four relations among them at tree level, so one combination is a genuine test. The test passes at tree level to the accuracy of the one-loop correction, which is the strongest empirical statement available about the sector and is the subject of [The Electroweak Precision Observables](electroweak-precision-observables-the-oblique-parameters-s-t-u.html).
+What the three numbers establish. The sector has five measured quantities — $M_W$, $M_Z$, $\sin^2\theta_W$, $2\pi\alpha_u$ and $G_F$ — and four relations among them at tree level, so one combination is a genuine test. The test passes at tree level to the accuracy of the one-loop correction, which is the strongest empirical statement available about the sector and is the subject of [The Electroweak Precision Observables](electroweak-precision-observables-the-oblique-parameters-s-t-u.html).
 
 ## The $\rho$ Parameter and Custodial Symmetry
 
@@ -499,7 +499,7 @@ The mass matrix in the basis $(W_1,W_2,W_3,B)$ is $\tfrac{v^2}{4}$ times a block
 
 The counting balances at twelve. Before the breaking, four massless vectors give eight polarisations and the four real scalar components give four. After, the photon gives two, the three massive vectors nine and the physical scalar one. Three scalar components ceased to be independent fields and three fixing condition polarisations were gained, and the two events are one. In the unitary fixing condition the spectrum is a massless photon, a $W$ pair, a $Z$ and one scalar, with couplings $g_{hWW}=2M_W^2/v$, $g_{hZZ}=2M_Z^2/v$, $g_{hhh}=3M_H^2/v$ and $g_{hhhh}=3M_H^2/v^2$, all fixed by the masses.
 
-Numerically the sector is over-determined and the over-determination is the test. From $g$, $g_{\mathrm Y}$ and $v$ the tree masses are $2.622\times10^{-18}$ and $2.9896\times10^{-18}$; from $\alpha$, $G_F$ and $M_Z$ the tree value of $M_W$ is $2.6084\times10^{-18}$ against the measured $2.626\times10^{-18}$. Both routes miss by about $1.634\times10^{-20}$, in opposite directions, and the discrepancy is the one-loop correction: $\delta r=0.0355$, of which $+0.071$ is the running of $\alpha$ from zero momentum to $M_Z$ and about $-0.033$ is the top-quark and scalar loop contribution. The scale itself comes from the muon lifetime, $v=(\sqrt2G_F)^{-1/2}=8.0456\times10^{-18}$, which is the electroweak counterpart of a pion decay constant. The same three inputs give $\Gamma(W\to e\xi_{\mathrm{neu}})=7.418\times10^{-21}$ at tree level against $7.2868\times10^{-21}$ measured.
+Numerically the sector is over-determined and the over-determination is the test. From $g$, $g_{\mathrm Y}$ and $v$ the tree masses are $2.622\times10^{-18}$ and $2.9896\times10^{-18}$; from $2\pi\alpha_u$, $G_F$ and $M_Z$ the tree value of $M_W$ is $2.6084\times10^{-18}$ against the measured $2.626\times10^{-18}$. Both routes miss by about $1.634\times10^{-20}$, in opposite directions, and the discrepancy is the one-loop correction: $\delta r=0.0355$, of which $+0.071$ is the running of $2\pi\alpha_u$ from zero momentum to $M_Z$ and about $-0.033$ is the top-quark and scalar loop contribution. The scale itself comes from the muon lifetime, $v=(\sqrt2G_F)^{-1/2}=8.0456\times10^{-18}$, which is the electroweak counterpart of a pion decay constant. The same three inputs give $\Gamma(W\to e\xi_{\mathrm{neu}})=7.418\times10^{-21}$ at tree level against $7.2868\times10^{-21}$ measured.
 
 The $\rho$ parameter is unity by identity for a doublet and deviates for larger multiplets, through the general formula $\rho=\sum v_i^2[T_i(T_i+1)-T_{3i}^2]/\sum 2v_i^2T_{3i}^2$, which gives one half for a triplet. The identity is the visible sign of a custodial $SU(2)$ symmetry of the potential that the vacuum preserves and the hypercharge making local breaks. The measurement of $\rho$ to four parts in $10^4$ is therefore a bound on any additional multiplet's vacuum expectation value.
 
@@ -524,7 +524,7 @@ The framework supplies the abelian mechanism whole and stops at three items: the
 | $e$ | $g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$ |
 | $g_{hWW}$, $g_{hZZ}$, $g_{hhh}$, $g_{hhhh}$ | Scalar couplings, fixed by the masses |
 | $\rho$ | $M_W^2/(M_Z^2\cos^2\theta_W)$, identically one for a doublet |
-| $\delta r$ | The correction to the tree-level mass relation, $0.0355$, computed from $\alpha(0)$ |
+| $\delta r$ | The correction to the tree-level mass relation, $0.0355$, computed from $2\pi\alpha_u(0)$ |
 | $G_F$ | $1.0924\times10^{34}$, fixing $v$ |
 | $\xi_a$ | The three would-be Goldstone fields |
 

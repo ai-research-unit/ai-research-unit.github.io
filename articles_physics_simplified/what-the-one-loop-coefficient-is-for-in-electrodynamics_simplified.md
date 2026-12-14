@@ -9,17 +9,17 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 
 $$
 \boxed{\;
-\alpha^{-1}(0)=137.036,\qquad
-\alpha^{-1}(m_Z)=127.952,\qquad
-a_e=\frac{\alpha}{2\pi}+\cdots=1.1597\times10^{-3},\qquad
+\alpha_u^{-1}(0)=861.023,\qquad
+\alpha_u^{-1}(m_Z)=803.946,\qquad
+a_e=\alpha_u+\cdots=1.1597\times10^{-3},\qquad
 \Delta E_{2S-2P}=1.430\times10^{-34}
 \;}
 $$
 
 | the use | the number |
 |---|---|
-| the input, $\alpha^{-1}(0)$ | $137.035\,999\,084(21)$ |
-| the prediction at the $Z$ scale, $\alpha^{-1}(m_Z)$ | $127.952(9)$ |
+| the input, $\alpha_u^{-1}(0)$ | $861.022\,576$ |
+| the prediction at the $Z$ scale, $\alpha_u^{-1}(m_Z)$ | $803.946(9)$ |
 | the magnetic moment, $a_e$ | $1.159\,652\,180\,59(13)\times10^{-3}$ |
 | the Lamb shift, $2S_{1/2}-2P_{1/2}$ | $1.430\times10^{-34}$ |
 
@@ -27,21 +27,21 @@ $$
 
 ### 1. The input
 
-$\alpha^{-1}=137.035\,999\,084(21)$ at zero momentum, the category's one input besides the masses, measured and not computed: the electron's anomalous moment and atomic recoil interferometry give the two most precise determinations. The condition is at $q^{2}=0$ because the charge is defined by the static Coulomb force, and every other value is the running's prediction; the choice of condition is a convention, while the relation between two scales is scheme-independent at one loop. The vertex's strength, the current's normalisation and the Coulomb force's strength are one number. A single number carries the electron's, proton's and muon's couplings because the charge matrix multiplies the one $ϙ$ by each species' eigenvalue — the electron's $-1$, the up quark's $+\tfrac23$, the down quark's $-\tfrac13$ — so only the overall scale is measured, and the input is one number because the content is one abelian generator; a second would need a second input, and the projection deletes it.
+$\alpha_u^{-1}=861.022\,576$ at zero momentum, the category's one input besides the masses, measured and not computed: the electron's anomalous moment and atomic recoil interferometry give the two most precise determinations. The condition is at $q^{2}=0$ because the charge is defined by the static Coulomb force, and every other value is the running's prediction; the choice of condition is a convention, while the relation between two scales is scheme-independent at one loop. The vertex's strength, the current's normalisation and the Coulomb force's strength are one number. A single number carries the electron's, proton's and muon's couplings because the charge matrix multiplies the one $ϙ$ by each species' eigenvalue — the electron's $-1$, the up quark's $+\tfrac23$, the down quark's $-\tfrac13$ — so only the overall scale is measured, and the input is one number because the content is one abelian generator; a second would need a second input, and the projection deletes it.
 
 ### 2. The running across thresholds
 
 The polarisation's logarithm differentiates to a constant, so
 
 $$
-\beta(\alpha)=\frac{2}{3\pi}\sum_f Q_f^{2}\,\alpha^{2},
+\beta(2\pi\alpha_u)=\frac{2}{3\pi}\sum_f Q_f^{2}\,(2\pi\alpha_u)^{2},
 \qquad
-\frac{\mathrm d\alpha^{-1}}{\mathrm d\ln\mu}=-\frac{2}{3\pi}\sum_f Q_f^{2},
+\frac{\mathrm d\alpha_u^{-1}}{\mathrm d\ln\mu}=-\frac{2}{3\pi}\sum_f Q_f^{2},
 \qquad
-\alpha^{-1}(\mu)=\alpha^{-1}(0)-\frac{2}{3\pi}\sum_{f:\,m_f<\mu}Q_f^{2}\ln\frac{\mu}{m_f}
+\alpha_u^{-1}(\mu)=\alpha_u^{-1}(0)-\frac{2}{3\pi}\sum_{f:\,m_f<\mu}Q_f^{2}\ln\frac{\mu}{m_f}
 $$
 
-piecewise, the sum running over fermions lighter than the scale. Since the right-hand side is a sum of constants, $1/\alpha$ is a straight line in $\ln\mu$ between thresholds. Across the nine charged species the slope changes nine times:
+piecewise, the sum running over fermions lighter than the scale. Since the right-hand side is a sum of constants, $1/(2\pi\alpha_u)$ is a straight line in $\ln\mu$ between thresholds. Across the nine charged species the slope changes nine times:
 
 | range | active species | $\sum Q_f^{2}$ | slope magnitude $\frac{2}{3\pi}\sum Q_f^{2}$ |
 |---|---|---|---|
@@ -50,26 +50,26 @@ piecewise, the sum running over fermions lighter than the scale. Since the right
 | $m_\tau<\mu<m_t$ | eight below the top | $\tfrac{38}{9}=4.22$ | $0.896$ |
 | $\mu>m_t$ | all nine | $\tfrac{14}{3}=4.67$ | $0.990$ |
 
-Each species adds its $Q_f^{2}$ and never subtracts, so the line steepens; the light quarks are lumped because their thresholds lie where perturbation theory fails, and the hadronic piece is an input. The value at the $Z$ is $\alpha^{-1}(m_Z)=127.952(9)$, a fall of about nine over fourteen orders of magnitude. The conventional split is the article's one worked number:
+Each species adds its $Q_f^{2}$ and never subtracts, so the line steepens; the light quarks are lumped because their thresholds lie where perturbation theory fails, and the hadronic piece is an input. The value at the $Z$ is $\alpha_u^{-1}(m_Z)=803.946(9)$, a fall of about nine over fourteen orders of magnitude. The conventional split is the article's one worked number:
 
-| source | $\Delta\alpha$ | contribution to $\alpha^{-1}$ |
+| source | $\Delta2\pi\alpha_u$ | contribution to $\alpha_u^{-1}$ |
 |---|---|---|
 | leptons | $0.03142$ | $4.31$ |
 | hadrons | $0.02766$ | $3.79$ |
 | top | $-0.00006$ | $-0.01$ |
 | sum | $0.05902$ | $8.09$ |
 
-The three fractions sum to $0.05902$ and convert to $8.09$, while the endpoints need $9.09$; the per-species logarithms give leptons $4.84$ and hadrons $4.25$, which sum to $9.09$ with no residual, and that is the bookkeeping the formula produces, so $137.036-9.09=127.95$. The running tests the number of charged species and their charges: the slope is a count, and a missed species shows as a wrong slope before it shows anywhere else.
+The three fractions sum to $0.05902$ and convert to $8.09$, while the endpoints need $9.09$; the per-species logarithms give leptons $4.84$ and hadrons $4.25$, which sum to $9.09$ with no residual, and that is the bookkeeping the formula produces, so $861.023-9.09=803.934$. The running tests the number of charged species and their charges: the slope is a count, and a missed species shows as a wrong slope before it shows anywhere else.
 
 ### 3. The magnetic moment
 
 $$
-a_e=\frac{\alpha}{2\pi}-0.328\,478\,965\left(\frac{\alpha}{\pi}\right)^{2}
-+1.181\,241\,456\left(\frac{\alpha}{\pi}\right)^{3}-\cdots
+a_e=\alpha_u-0.328\,478\,965\left(2\alpha_u\right)^{2}
++1.181\,241\,456\left(2\alpha_u\right)^{3}-\cdots
 =1.159\,652\,180\,59(13)\times10^{-3}.
 $$
 
-The one-loop term is $\alpha/(2\pi)=1.1614\times10^{-3}$; the two-loop term is $-1.770\times10^{-6}$, about $0.15$ per cent of the first, moving the moment down to $1.1596\times10^{-3}$; the three-loop term is $+1.48\times10^{-8}$, three orders smaller again. The measured value sits at the sum; the twelve-digit agreement is the category's most precise test. It tests the finite part, the species count through the two-loop piece, and the absence of constituent structure in the electron down to $2.468\times10^{16}$ — but not the high-scale completion, because the loop momentum is of order $m_e$ and the $Z$ scale never enters. A deviation would mean a new charged particle or interaction coupling to the electron.
+The one-loop term is $\alpha_u=1.1614\times10^{-3}$; the two-loop term is $-1.770\times10^{-6}$, about $0.15$ per cent of the first, moving the moment down to $1.1596\times10^{-3}$; the three-loop term is $+1.48\times10^{-8}$, three orders smaller again. The measured value sits at the sum; the twelve-digit agreement is the category's most precise test. It tests the finite part, the species count through the two-loop piece, and the absence of constituent structure in the electron down to $2.468\times10^{16}$ — but not the high-scale completion, because the loop momentum is of order $m_e$ and the $Z$ scale never enters. A deviation would mean a new charged particle or interaction coupling to the electron.
 
 ### 4. The Lamb shift
 
@@ -77,11 +77,11 @@ The coefficient also splits the levels the Dirac equation leaves degenerate. The
 
 $$
 \Delta E_{2S_{1/2}-2P_{1/2}}
-\simeq\frac{\alpha^{5}m_e}{3\pi}\ln\frac{1}{\pi\alpha}
+\simeq\frac{(2\pi\alpha_u)^{5}m_e}{3\pi}\ln\frac{1}{\pi2\pi\alpha_u}
 \approx1.378\times10^{-34},
 $$
 
-against a measured $1.430\times10^{-34}$; the three-per-cent difference is the non-logarithmic part the estimate omits. The logarithm comes from the Uehling potential's Fourier transform: the atomic wavefunction samples $r\sim1/(\alpha m_e)$, so the logarithm is $\ln(1/\alpha)$ up to the $\pi$ inside the coupling's definition, the ratio of Compton wavelength to Bohr radius. The splitting is the running read at two scales, the electron's mass and the Bohr radius — the running's atomic signature, visible before the $Z$ scale was reachable. The stub printed $\frac{4\alpha^{5}m_e}{3\pi}\ln\frac1\alpha$, which is $7.216\times10^{-34}$, five times too large: the factor four is the stub's error and the $\pi$ inside the logarithm the convention's, together accounting for the factor five.
+against a measured $1.430\times10^{-34}$; the three-per-cent difference is the non-logarithmic part the estimate omits. The logarithm comes from the Uehling potential's Fourier transform: the atomic wavefunction samples $r\sim1/(2\pi\alpha_u m_e)$, so the logarithm is $\ln(1/(2\pi\alpha_u))$ up to the $\pi$ inside the coupling's definition, the ratio of Compton wavelength to Bohr radius. The splitting is the running read at two scales, the electron's mass and the Bohr radius — the running's atomic signature, visible before the $Z$ scale was reachable. The stub printed $\frac{4(2\pi\alpha_u)^{5}m_e}{3\pi}\ln\frac{1}{2\pi\alpha_u}$, which is $7.216\times10^{-34}$, five times too large: the factor four is the stub's error and the $\pi$ inside the logarithm the convention's, together accounting for the factor five.
 
 ### 5. The shift is three terms
 
@@ -95,21 +95,21 @@ The Uehling term is still worth isolating, for two reasons: it is **radius-free*
 
 ### 6. The four uses are one calculation
 
-The input, the running, the moment and the bound on new physics are not four computations. The moment is the vertex's finite part, the running is the bubble's, and the input is the value at which the two are normalised; the coefficient ties them, and the ties are the Ward identity's. A new charged particle would enter the running above its mass and the moment at one loop, and the agreement of the three bounds its mass and coupling: a heavy particle decouples from the low-energy moment but not from the running above its mass, so a mismatch signals it. The honest ledger has two kinds of number — inputs ($\alpha$ and the masses) and predictions (the relations) — and one charge plus nine masses produce the whole electromagnetic sector.
+The input, the running, the moment and the bound on new physics are not four computations. The moment is the vertex's finite part, the running is the bubble's, and the input is the value at which the two are normalised; the coefficient ties them, and the ties are the Ward identity's. A new charged particle would enter the running above its mass and the moment at one loop, and the agreement of the three bounds its mass and coupling: a heavy particle decouples from the low-energy moment but not from the running above its mass, so a mismatch signals it. The honest ledger has two kinds of number — inputs ($2\pi\alpha_u$ and the masses) and predictions (the relations) — and one charge plus nine masses produce the whole electromagnetic sector.
 
 ## What the Article Does Not Claim
 
-- It does not derive $\alpha$: the charge's value is the measurement's.
+- It does not derive $2\pi\alpha_u$: the charge's value is the measurement's.
 - It does not compute the hadronic vacuum polarisation, which enters the running and is an input from QCD.
 - It does not predict the masses, which are the other inputs.
 - It does not make the four uses four independent calculations: they are one coefficient read at different scales.
 
 ## Five-Sentence Summary
 
-1. The input is $\alpha^{-1}(0)=137.035\,999\,084(21)$, one number because the content is one abelian generator, the species' charges being fixed ratios.
-2. The running is $\alpha^{-1}(\mu)=\alpha^{-1}(0)-\frac{2}{3\pi}\sum_{f:m_f<\mu}Q_f^{2}\ln(\mu/m_f)$, piecewise across nine thresholds, giving $\alpha^{-1}(m_Z)=127.952(9)$.
-3. The fraction rows sum to $0.05902$ ($8.09$); the per-species logarithms sum to $9.09$; both endpoints give $127.95$.
-4. The magnetic moment is $\alpha/(2\pi)$ plus two- and three-loop terms, agreeing to twelve digits at $1.159\,652\,180\,59\times10^{-3}$.
+1. The input is $\alpha_u^{-1}(0)=861.022\,576$, one number because the content is one abelian generator, the species' charges being fixed ratios.
+2. The running is $\alpha_u^{-1}(\mu)=\alpha_u^{-1}(0)-\frac{2}{3\pi}\sum_{f:m_f<\mu}Q_f^{2}\ln(\mu/m_f)$, piecewise across nine thresholds, giving $\alpha_u^{-1}(m_Z)=803.946(9)$.
+3. The fraction rows sum to $0.05902$ ($8.09$); the per-species logarithms sum to $9.09$; both endpoints give $803.934$.
+4. The magnetic moment is $\alpha_u$ plus two- and three-loop terms, agreeing to twelve digits at $1.159\,652\,180\,59\times10^{-3}$.
 5. The Lamb shift is the Bethe $1.378\times10^{-34}$ against $1.430\times10^{-34}$, the stub's $7.216\times10^{-34}$ being five times too large.
 
 ## One-Sentence Version
@@ -118,6 +118,6 @@ The coefficient turns one measured charge into the scale dependence, the twelve-
 
 ## What This Simplification Omits
 
-- The conventions preamble (metric with four $+1$, weight $\varepsilon=(1,-1,-1,-1)$, $ϙ^{2}/(4\pi)=\alpha$, the angle $2\pi S$), the checks list, the summary, the notation table and the further reading.
+- The conventions preamble (metric with four $+1$, weight $\varepsilon=(1,-1,-1,-1)$, $ϙ^{2}/(4\pi)=2\pi\alpha_u$, the angle $2\pi S$), the checks list, the summary, the notation table and the further reading.
 
-Kept: the four numbers and their table; the input's zero-momentum condition, one-generator argument and the charge-matrix eigenvalues; the $\beta$ function, the integrated piecewise formula, the four-row staircase and the step table with the $0.05902$ fractions, the $4.84+4.25=9.09$ logarithms and the $127.95$ endpoint; the moment series with its one-, two- and three-loop sizes and what it tests; the Bethe estimate, the logarithm's origin and the stub's $7.216\times10^{-34}$ error; the four uses as one calculation and the input/prediction ledger.
+Kept: the four numbers and their table; the input's zero-momentum condition, one-generator argument and the charge-matrix eigenvalues; the $\beta$ function, the integrated piecewise formula, the four-row staircase and the step table with the $0.05902$ fractions, the $4.84+4.25=9.09$ logarithms and the $803.934$ endpoint; the moment series with its one-, two- and three-loop sizes and what it tests; the Bethe estimate, the logarithm's origin and the stub's $7.216\times10^{-34}$ error; the four uses as one calculation and the input/prediction ledger.

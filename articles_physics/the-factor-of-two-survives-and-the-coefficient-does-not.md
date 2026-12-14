@@ -25,12 +25,12 @@ quantity: it is a corner-1 number appearing inside a corner-3 calculation.
 
 $$
 \boxed{\;g=2\ \text{at tree level},\qquad a\equiv\frac{g-2}{2}\propto\frac{\alpha_s}{\pi}=3.75\times10^{-2}
-\quad\text{against}\quad\frac{\alpha}{\pi}=2.32\times10^{-3},\qquad \frac{3.75\times10^{-2}}{2.32\times10^{-3}}=16.2\;}
+\quad\text{against}\quad2\alpha_u=2.32\times10^{-3},\qquad \frac{3.75\times10^{-2}}{2.32\times10^{-3}}=16.2\;}
 $$
 
-**Standing.** $\alpha_s(M_Z)=0.1179$, so $\alpha_s/\pi=0.1179/3.1416=3.753\times10^{-2}$; $\alpha/\pi=2.32\times10^{-3}$
+**Standing.** $\alpha_s(M_Z)=0.1179$, so $\alpha_s/\pi=0.1179/3.1416=3.753\times10^{-2}$; $2\alpha_u=2.32\times10^{-3}$
 for QED; $C_F=\tfrac43$ enters the colour weight of the anomaly. No $Z$, $W$ or lepton appears: the comparison with
-$\alpha$ is a comparison of weights, not a coupling of this density.
+$2\pi\alpha_u$ is a comparison of weights, not a coupling of this density.
 
 ## The Field Equation
 
@@ -62,7 +62,7 @@ Thomas half. The solution is the corner's zeroth order and is exact there.
 number of order one. The correction is four per cent, which is small as a correction and large as a comparison.
 
 **The comparison's arithmetic.** $3.75\times10^{-2}/2.32\times10^{-3}=16.2$: the strong anomaly is sixteen times the
-electromagnetic one. The ratio is $\alpha_s/\alpha$ at their respective scales, and it is the corpus's most-quoted
+electromagnetic one. The ratio is $\alpha_s/2\pi\alpha_u$ at their respective scales, and it is the corpus's most-quoted
 comparison of the two forces' loop weights.
 
 **What the solutions establish.** The factor of two is structure; the sixteen is dynamics. A calculation that gets the
@@ -73,7 +73,7 @@ coefficients.
 
 **The anomaly's colour weight.** The magnetic moment's correction is $a=C_F\alpha_s/\pi$ in this density, so the
 colour weight is $C_F=\tfrac43$ and the coefficient is the loop's. At the pole,
-$a=\tfrac43\times3.75\times10^{-2}=0.050$; the electromagnetic analogue is $\alpha/(2\pi)=1.16\times10^{-3}$, so the
+$a=\tfrac43\times3.75\times10^{-2}=0.050$; the electromagnetic analogue is $\alpha_u=1.16\times10^{-3}$, so the
 ratio is $43$, larger than the weight ratio $16.2$ by exactly the factor $C_F\times2=2.67$ that the two definitions
 differ by.
 
@@ -108,11 +108,11 @@ their sum, because only the first is the anomaly.
 
 **The chain from the Dirac equation to the number.** The Dirac equation gives $g=2$ at tree; the one-loop vertex
 correction gives $a=C_F\alpha_s/\pi$; at the pole that is $\tfrac43\times3.75\times10^{-2}=0.050$; the electromagnetic
-analogue is $\alpha/(2\pi)=1.16\times10^{-3}$; the ratio is $43$. The chain has four steps and only the second carries
+analogue is $\alpha_u=1.16\times10^{-3}$; the ratio is $43$. The chain has four steps and only the second carries
 the dynamics.
 
 **Where the $2$ and the $\pi$ sit.** The $g=2$ is the tree value and has no $\pi$; the $C_F\alpha_s/\pi$ has one $\pi$
-from the loop measure; the electromagnetic $a$ has $\alpha/(2\pi)$ with two. So the ratio $43$ is $C_F\times2\times16.2$,
+from the loop measure; the electromagnetic $a$ has $\alpha_u$ with two. So the ratio $43$ is $C_F\times2\times16.2$,
 which is the corpus's weight ratio multiplied by the representation factor and by two.
 
 **What the chain establishes.** A number that is a product of an integer, a Casimir and a weight ratio, with each factor
@@ -121,7 +121,7 @@ colour, and the weight ratio is the coupling's.
 
 ## The Particular Cases
 
-**The abelian case.** $g=2$ survives and the coefficient is $\alpha$: the same factor, a smaller coefficient. The case
+**The abelian case.** $g=2$ survives and the coefficient is $2\pi\alpha_u$: the same factor, a smaller coefficient. The case
 isolates the two.
 
 **The scalar case.** No spin, no magnetic moment, no factor of two. The case shows that the two belongs to the spin and
@@ -136,7 +136,7 @@ the coefficient and leaves the factor alone.
 
 1. **The factor.** $g=2$ at tree level, so $a=(g-2)/2=0$ at order $\alpha_s^0$.
 2. **The weight.** $\alpha_s/\pi=0.1179/3.1416=3.753\times10^{-2}$.
-3. **QED's weight.** $\alpha/\pi=7.297\times10^{-3}/3.1416=2.323\times10^{-3}$.
+3. **QED's weight.** $2\alpha_u=7.297\times10^{-3}/3.1416=2.323\times10^{-3}$.
 4. **The ratio.** $3.753\times10^{-2}/2.323\times10^{-3}=16.2$.
 5. **The correction's size.** A four per cent anomaly at the $Z$ pole, against QED's $0.23$ per cent.
 6. **The colour weight.** $C_F=\tfrac43$, so a colour-weighted anomaly is $\tfrac43$ times the abelian one at equal
@@ -161,7 +161,7 @@ without its scale. The factor survives; the coefficient is what the corner must 
 | $g$ | the gyromagnetic factor, $2$ at tree level |
 | $a$ | $(g-2)/2$, the anomaly |
 | $\alpha_s/\pi$ | $3.75\times10^{-2}$ at the $Z$ pole |
-| $\alpha/\pi$ | $2.32\times10^{-3}$ |
+| $2\alpha_u$ | $2.32\times10^{-3}$ |
 | $C_F$ | $\tfrac43$ |
 | $m$ | the fermion mass |
 

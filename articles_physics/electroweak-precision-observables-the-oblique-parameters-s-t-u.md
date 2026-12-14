@@ -275,7 +275,7 @@ Three choices change the numbers.
 
 | Choice | Options | Size of the effect |
 |---|---|---|
-| which $\alpha$ | $\alpha(M_Z)=1/127.95$ or $\alpha(0)=1/137.04$ | $7$ per cent on $S$ |
+| which $\alpha$ | $\alpha(M_Z)=1/803.934$ or $\alpha(0)=1/861.023.04$ | $7$ per cent on $S$ |
 | reference $m_t$ | $5.6429\times10^{-18}$, or the fitted value | shifts $T$ by the top contribution |
 | reference $M_H$ | $4.0876\times10^{-18}$, or free | shifts $S$ by $1/(6\pi)$ per unit $\ln$ |
 
@@ -285,7 +285,7 @@ Moving the reference top mass by $3.2994\times10^{-20}$ moves $T$ by $0.0148$, s
 
 What does not depend on the scheme is the physical prediction: $M_W$, the $Z$-pole asymmetries and the cross sections. The parameters are coordinates on the space of heavy sectors, and coordinates move when the axes do, which is why the content article carries a scheme column.
 
-Every number here is normalised with $\alpha(0)=1/137.036$, not $\alpha(M_Z)$. That is the convention the definitions were written in, and it is visible in two of the numbers above. $T=\delta\rho/\alpha$ at the top row gives $1.27$ with $\alpha(0)$ and $1.19$ with $\alpha(M_Z)$. And $\alpha T=\rho-1$ at $T=0.05$ gives $3.6\times10^{-4}$ with $\alpha(0)$ and $3.9\times10^{-4}$ with $\alpha(M_Z)$. Using $\alpha(M_Z)$ throughout would rescale $S$ and $T$ by $0.934$ — the $7$ per cent of the table, and nothing else changes.
+Every number here is normalised with $\alpha(0)=1/861.023$, not $\alpha(M_Z)$. That is the convention the definitions were written in, and it is visible in two of the numbers above. $T=\delta\rho/\alpha$ at the top row gives $1.27$ with $\alpha(0)$ and $1.19$ with $\alpha(M_Z)$. And $\alpha T=\rho-1$ at $T=0.05$ gives $3.6\times10^{-4}$ with $\alpha(0)$ and $3.9\times10^{-4}$ with $\alpha(M_Z)$. Using $\alpha(M_Z)$ throughout would rescale $S$ and $T$ by $0.934$ — the $7$ per cent of the table, and nothing else changes.
 
 The rest of the corpus uses $\alpha(M_Z)$: the Weinberg angle is stated at $M_Z$ in the $\overline{\mathrm{MS}}$ scheme, and the couplings are taken at $M_Z$. The oblique parameters are the exception, because their normalisation is inherited from Peskin and Takeuchi and is a statement about the reference theory rather than about the $Z$ pole. So the normalisation inside $S$, $T$ and $U$ is $\alpha(0)$ throughout, and a reader comparing with a table that used $\alpha(M_Z)$ must accept the $7$ per cent before comparing digits. A statement of the form "$S=0.00$" without an $\alpha$ is not a number, and neither is "$T=1.27$".
 
@@ -338,7 +338,7 @@ The framework supplies the transversality of the self-energy through the fixing 
 | $P_{\imath\jmath}$, $L_{\imath\jmath}$ | The transverse and longitudinal projectors |
 | $\Pi$ | $-\sum_{\imath} q_{\imath} q_{\imath}$, the positive momentum invariant |
 | $s_W$, $c_W$ | $\sin\theta_W$, $\cos\theta_W$ |
-| $\alpha$ | $1/137.036$ inside $S$, $T$ and $U$ — the definitions' normalisation; $\alpha(M_Z)=1/127.95$ elsewhere in the corpus |
+| $\alpha$ | $1/861.023$ inside $S$, $T$ and $U$ — the definitions' normalisation; $\alpha(M_Z)=1/803.934$ elsewhere in the corpus |
 | $\rho$ | $M_W^2/(M_Z^2c_W^2)$, equal to $1+\alpha T$ at leading order |
 | $\Pi_{33}$, $\Pi_{3Y}$, $\Pi_{YY}$ | The $W_3W_3$, $W_3B$ and $BB$ self-energies, in terms of which $\Pi_{ZZ}$, $\Pi_{Z\gamma}$ and $\Pi_{\gamma\gamma}$ are written |
 | $q^2$ | The momentum transfer squared of the self-energy |

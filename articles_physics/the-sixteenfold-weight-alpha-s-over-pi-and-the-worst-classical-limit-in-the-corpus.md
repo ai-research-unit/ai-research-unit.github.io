@@ -19,7 +19,7 @@ correction of the same order and the mass term $-\bar q\,m q$ carries an anomalo
 $\varepsilon_{\mathrm{cls}}\to0$ the density is the same four pieces with every coefficient at its tree value.
 
 **The number it prints.** $\alpha_s/\pi=0.1179/\pi=3.75\times10^{-2}$, against QED's
-$\alpha/\pi=2.32\times10^{-3}$: a factor $16.2$. It is the largest loop weight in the corpus, and it is the number
+$2\alpha_u=2.32\times10^{-3}$: a factor $16.2$. It is the largest loop weight in the corpus, and it is the number
 that fixes every budget in which this density and the electromagnetic one are added.
 
 **What it refuses.** It refuses an error bar: the series it truncates is asymptotic, so the first neglected term is
@@ -31,14 +31,14 @@ word "free": the tree density of this category is Yang–Mills, not Maxwell, so 
 
 $$
 \boxed{\;\frac{\alpha_s}{\pi}=\frac{0.1179}{\pi}=3.75\times10^{-2},
-\qquad \frac{\alpha}{\pi}=2.32\times10^{-3},
-\qquad \frac{\alpha_s/\pi}{\alpha/\pi}=16.2\;}
+\qquad 2\alpha_u=2.32\times10^{-3},
+\qquad \frac{\alpha_s/\pi}{2\alpha_u}=16.2\;}
 $$
 
 **Standing.** The measured coupling is $\alpha_s(M_Z)=0.1179\pm0.0009$, the world average. The one-loop coefficient
 is $b_0=11-\tfrac23N_f$, which is $7$ at five flavours. The scales are $\Lambda_5=2.84\times10^{-21}$ and $\Lambda_3$, which is
 $4.64\times10^{-21}$; neither is ever quoted without its subscript. The electromagnetic comparison
-uses $\alpha^{-1}=137$, the value at zero momentum.
+uses $\alpha_u^{-1}=861.023$, the value at zero momentum.
 
 ## Origin of the Model
 
@@ -53,8 +53,8 @@ loop. The classical limit therefore deletes the loop and keeps the weight by whi
 weight is what the corner spends, and it spends it once per loop. That is the precise sense in which
 $3.75\times10^{-2}$ is the classical limit's price rather than its error.
 
-**The comparison, done twice.** At zero momentum QED's weight is $\alpha/\pi=1/(137\pi)=2.32\times10^{-3}$. At the
-$Z$ pole the electromagnetic coupling has run to $\alpha^{-1}\approx128$, so its weight is $2.49\times10^{-3}$ and
+**The comparison, done twice.** At zero momentum QED's weight is $2\alpha_u=1/(430.5)=2.32\times10^{-3}$. At the
+$Z$ pole the electromagnetic coupling has run to $\alpha_u^{-1}\approx804$, so its weight is $2.49\times10^{-3}$ and
 the ratio falls to $15.1$. Either way the strong weight is more than fifteen times the electromagnetic one, and the
 factor $16.2$ quoted in the corpus is the conservative of the two readings: it uses the larger of QED's two values.
 
@@ -202,7 +202,7 @@ article belongs to spends a section on.
 1. **The weight.** $\alpha_s/\pi=0.1179/3.14159=3.753\times10^{-2}$, and the corpus's $3.75\times10^{-2}$ is that
    number to three figures.
 2. **The ratio.** $3.753\times10^{-2}/2.32\times10^{-3}=16.18$, which is $16.2$ to three figures.
-3. **The electromagnetic weight's origin.** $2.32\times10^{-3}\times\pi=7.29\times10^{-3}=1/137.2$, the
+3. **The electromagnetic weight's origin.** $2.32\times10^{-3}\times\pi=7.29\times10^{-3}=1/861.023.2$, the
    fine-structure constant at zero momentum.
 4. **The second order.** $(3.753\times10^{-2})^2=1.41\times10^{-3}$, so the second-order term is
    $3.753\times10^{-2}/1.41\times10^{-3}=26.6$ times smaller than the first.
@@ -233,7 +233,7 @@ of this plan that involves a loop carries this weight, which is why the note cal
 | $\varepsilon_{\mathrm{cls}}$ | the corner's coordinate, sent to zero |
 | $\alpha_s$ | the strong coupling, $0.1179$ at $M_Z$ |
 | $\alpha_s/\pi$ | the loop weight, $3.75\times10^{-2}$ |
-| $\alpha$ | the fine-structure constant, $1/137$ at zero momentum |
+| $2\pi\alpha_u$ | the fine-structure constant, $1/861.023$ at zero momentum |
 | $b_0$ | the one-loop coefficient, $11-\tfrac23N_f$ |
 | $g_s$ | the strong coupling, $\alpha_s=g_s^2/4\pi$ |
 | $N_f$ | the effective flavour number, five at the $Z$ pole |

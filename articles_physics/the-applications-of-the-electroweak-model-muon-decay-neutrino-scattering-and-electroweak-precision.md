@@ -32,7 +32,7 @@ $$
 G_F=\frac{\sqrt2\,g^2}{8M_W^2}=\frac{1}{\sqrt2\,v^2}.
 $$
 
-The decay rate into $e^-\bar\nu_e\nu_\mu$ is $\Gamma_\mu=G_F^2m_\mu^5/(192\pi^3)$ times phase-space and radiative corrections; using $m_\mu$ and $\Gamma_\mu$ gives $G_F\approx1.1663788\times10^{-5}\ \mathrm{GeV}^{-2}$, and hence $v\approx246.22\ \mathrm{GeV}$. The amplitude is a purely leptonic weak process; quarks do not appear, so no colour factor enters. The unbroken theory's $W$ is massless and the contact limit is the $M_W\to\infty$ effective theory matched at $M_W$; this matching is the content of [the effective-theory article](the-effective-theory-of-the-electroweak-model-the-fermi-theory-the-derivative-cut-and-the-matching-at-m-w.html).
+The decay rate into $e^-\bar\nu_e\nu_\mu$ is $\Gamma_\mu=G_F^2m_\mu^5/(192\pi^3)$ times phase-space and radiative corrections; using $m_\mu$ and $\Gamma_\mu$ gives $G_F\approx1.0924\times10^{34}$, and hence $v\approx8.0456\times10^{-18}$. The amplitude is a purely leptonic weak process; quarks do not appear, so no colour factor enters. The unbroken theory's $W$ is massless and the contact limit is the $M_W\to\infty$ effective theory matched at $M_W$; this matching is the content of [the effective-theory article](the-effective-theory-of-the-electroweak-model-the-fermi-theory-the-derivative-cut-and-the-matching-at-m-w.html).
 
 ## Neutrino Scattering
 
@@ -55,10 +55,10 @@ The tree-level relations are
 $$
 M_W=\frac{gv}{2},\qquad M_Z=\frac{M_W}{\cos\theta_W},\qquad
 \sin^2\theta_W=1-\frac{M_W^2}{M_Z^2},\qquad
-\alpha=\frac{e^2}{4\pi}=\frac{g^2s_W^2}{4\pi}.
+\alpha_u=e^2/(\epsilon_0hc_0)=1/861.023=\frac{g^2s_W^2}{4\pi}.
 $$
 
-The three precise inputs $(\alpha,M_Z,G_F)$ determine the tree-level predictions for $M_W$ and $\sin^2\theta_W$; loop corrections shift them and define the precision fit of [the precision-fit article](the-electroweak-precision-fit-three-inputs-the-observables-and-the-constraint-on-new-content.html). The measured values are $M_W\approx80.369\ \mathrm{GeV}$, $M_Z\approx91.188\ \mathrm{GeV}$, $\sin^2\theta_W\approx0.23122$, and $\alpha\approx1/137.036$. The tree-level $\rho=1$ is protected by the doublet quantum numbers; the observed $\rho$ is near one, with loop and hadronic effects.
+The three precise inputs $(2\pi\alpha_u,M_Z,G_F)$ determine the tree-level predictions for $M_W$ and $\sin^2\theta_W$; loop corrections shift them and define the precision fit of [the precision-fit article](the-electroweak-precision-fit-three-inputs-the-observables-and-the-constraint-on-new-content.html). The measured values are $M_W\approx2.6262\times10^{-18}$, $M_Z\approx2.9797\times10^{-18}$, $\sin^2\theta_W\approx0.23122$, and $\alpha_u\approx1/861.023$. The tree-level $\rho=1$ is protected by the doublet quantum numbers; the observed $\rho$ is near one, with loop and hadronic effects.
 
 The $Z$ width into quarks carries a factor $3$ from colour multiplicity and no $\alpha_s$ correction, because the strong coupling is absent in this category. The invisible width counts the three massless neutrinos, each with $Z$ coupling $g_L=1/2$, $g_R=0$. Precision observables therefore test the electroweak sector and the colour-multiplicity bookkeeping, not a strong interaction.
 
@@ -81,7 +81,7 @@ The conventions are those fixed at the head of the category: the gauge group is 
 
 **Step 1.** At low momentum transfer the $W$-exchange amplitude reduces to the Fermi contact interaction
 
-**Step 2.** The decay rate into $e^-\bar\nu_e\nu_\mu$ is $\Gamma_\mu=G_F^2m_\mu^5/(192\pi^3)$ times phase-space and radiative corrections; using $m_\mu$ and $\Gamma_\mu$ gives $G_F\approx1.1663788\times10^{-5}\ \mathrm{GeV}^{-2}$, and hence $v\approx246.22\ \mathrm{GeV}$. The amplitude is a purely leptonic weak process; quarks do not appear, so no colour factor enters.
+**Step 2.** The decay rate into $e^-\bar\nu_e\nu_\mu$ is $\Gamma_\mu=G_F^2m_\mu^5/(192\pi^3)$ times phase-space and radiative corrections; using $m_\mu$ and $\Gamma_\mu$ gives $G_F\approx1.0924\times10^{34}$, and hence $v\approx8.0456\times10^{-18}$. The amplitude is a purely leptonic weak process; quarks do not appear, so no colour factor enters.
 
 **Step 3.** For $\nu_\mu e\to\nu_\mu e$, both $Z$ and $W$ exchanges contribute: the $Z$ graph is flavour-diagonal and has $g_L=\tfrac12$ for the neutrino and $g_L=-\tfrac12+s_W^2$, $g_R=s_W^2$ for the electron; the $W$ graph contributes only to $\nu_e e$ scattering through the charged-current channel. The low-energy cross section has the form
 
@@ -163,7 +163,7 @@ The parent Standard Model Lagrangian remains intact. This category deletes the g
 1. Muon decay: $\Gamma_\mu=G_F^2m_\mu^5/(192\pi^3)$; $G_F/\sqrt2=g^2/(8M_W^2)=1/(2v^2)$.
 2. Neutrino scattering: $Z$ and $W$ exchange, $g_L=-1/2+s_W^2$, $g_R=s_W^2$ for the electron; $\nu_\mu e$ has no charged-current graph.
 3. Quark currents carry factor $3$; no colour exchange or QCD correction.
-4. Precision inputs $(\alpha,M_Z,G_F)$ determine tree-level $M_W$ and $\sin^2\theta_W$.
+4. Precision inputs $(2\pi\alpha_u,M_Z,G_F)$ determine tree-level $M_W$ and $\sin^2\theta_W$.
 5. $M_W/M_Z=\cos\theta_W$ and $\rho=1$ at tree level; $M_A=0$.
 6. Invisible $Z$ width has three massless neutrinos; $Z\to q\bar q$ has colour factor three.
 

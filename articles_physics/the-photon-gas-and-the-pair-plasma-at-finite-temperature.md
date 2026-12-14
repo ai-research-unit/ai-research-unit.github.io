@@ -30,7 +30,7 @@ $$
 $$
 This is the blackbody radiation of the photon; it is the $T\to0$ (below $m_e$) limit of the electromagnetic sector when no charged particles are active.
 
-**Photon number and entropy.** $n_\gamma\simeq20.3\ \mathrm{cm}^{-3}(T/\mathrm{K})^3$; the entropy density is $s_\gamma=\tfrac{4\pi^2}{45}T^3$. The photon chemical potential is zero because photon number is not conserved (the electromagnetic interactions $e^+\!e^-\leftrightarrow\gamma\gamma$ and $\gamma\gamma\leftrightarrow e^+e^-$ change photon number freely). There is no photon self-interaction and no photon mass; the photon remains one of the two lightest degrees of freedom at all temperatures.
+**Photon number and entropy.** $n_\gamma\simeq60.5\,T^3$; the entropy density is $s_\gamma=\tfrac{4\pi^2}{45}T^3$. The photon chemical potential is zero because photon number is not conserved (the electromagnetic interactions $e^+\!e^-\leftrightarrow\gamma\gamma$ and $\gamma\gamma\leftrightarrow e^+e^-$ change photon number freely). There is no photon self-interaction and no photon mass; the photon remains one of the two lightest degrees of freedom at all temperatures.
 
 **At low $T$.** For $T\ll m_e$, the electron/positron are Boltzmann suppressed ($n_{e}\propto(m_eT)^{3/2}e^{-m_e/T}$), the photon gas is essentially blackbody radiation, and the effective degrees of freedom are $g_*=2$; the Euler–Heisenberg interaction between photons is an irrelevant operator suppressed by $T^4/m_e^4$ (its contribution to the pressure is $\sim\alpha^2T^8/m_e^4$).
 
@@ -79,9 +79,9 @@ The entropy density is $s_{\mathrm{tot}}=\tfrac{4\rho_{\mathrm{tot}}}{3T}=\tfrac
 $$
 n_{e^\pm}\simeq 2\left(\frac{m_eT}{2\pi}\right)^{3/2}e^{-m_e/T}\quad(T\ll m_e),
 $$
-and the plasma reduces to the pure photon gas. At $T\sim m_e$ the transition is a smooth crossover (the electron mass is fixed; there is no phase transition, just Boltzmann suppression), with $g_*$ interpolating from $11/2$ to $2$. The pair plasma at $T\sim$ few MeV is the relevant setting for primordial-like pair equilibrium in this theory — but there is no weak interaction and no neutrinos, so there is no neutrino decoupling and no big-bang nucleosynthesis weak freeze-out.
+and the plasma reduces to the pure photon gas. At $T\sim m_e$ the transition is a smooth crossover (the electron mass is fixed; there is no phase transition, just Boltzmann suppression), with $g_*$ interpolating from $11/2$ to $2$. The pair plasma at $T\sim$ few $\times10^{-23}$ is the relevant setting for primordial-like pair equilibrium in this theory — but there is no weak interaction and no neutrinos, so there is no neutrino decoupling and no big-bang nucleosynthesis weak freeze-out.
 
-**Higher thresholds.** At $T\gtrsim m_\mu\simeq105\ \mathrm{MeV}$ the muon pairs join ($g_f$ adds 4 states), then at $T\gtrsim m_\pi,\Lambda_{\mathrm{QCD}}$ the hadrons/quarks-and-gluons join, and at $T\gtrsim m_\tau$ the tauons. In this article the pair plasma is the electromagnetic $e^\pm\gamma$ plasma; the full QCD+QED equation of state including the quark–gluon plasma is in [The QCD+QED Thermodynamics](the-qcd-plus-qed-thermodynamics-the-quark-gluon-plasma-the-pair-plasma-and-the-equation-of-state.html).
+**Higher thresholds.** At $T\gtrsim m_\mu\simeq3.431\times10^{-21}$ the muon pairs join ($g_f$ adds 4 states), then at $T\gtrsim m_\pi,\Lambda_{\mathrm{QCD}}$ the hadrons/quarks-and-gluons join, and at $T\gtrsim m_\tau$ the tauons. In this article the pair plasma is the electromagnetic $e^\pm\gamma$ plasma; the full QCD+QED equation of state including the quark–gluon plasma is in [The QCD+QED Thermodynamics](the-qcd-plus-qed-thermodynamics-the-quark-gluon-plasma-the-pair-plasma-and-the-equation-of-state.html).
 
 ## The Plasma Table
 

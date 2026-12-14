@@ -36,7 +36,7 @@ relativistic number the muon has is $1/\gamma^{2}=1.2\times10^{-3}$ .
 
 ### 3. Two verdicts at once
 
-For the loop corner the muon is an excellent carrier: $\alpha/\pi=2.32\times10^{-3}$ is small and the anomalous moment is measured precisely. For the velocity corner the muon in the ring is a failure: the coordinate is $0.999$, not $0$. One coordinate each, opposite verdicts.
+For the loop corner the muon is an excellent carrier: $2\alpha_u=2.32\times10^{-3}$ is small and the anomalous moment is measured precisely. For the velocity corner the muon in the ring is a failure: the coordinate is $0.999$, not $0$. One coordinate each, opposite verdicts.
 
 ### 4. The process decides
 
@@ -51,8 +51,8 @@ The ring that makes the anomaly measurable is the ring that makes the velocity e
 
 ### 5. An error bar without its process is undefined
 
-Quoting $(Z\alpha)^2=5.3\times10^{-5}$ for a muon in a ring is wrong twice: the number is hydrogenic, and
-the velocity expansion is unavailable. The right parameter for the ring is $\alpha/\pi$, quoted with the
+Quoting $(2\pi Z\alpha_u)^2=5.3\times10^{-5}$ for a muon in a ring is wrong twice: the number is hydrogenic, and
+the velocity expansion is unavailable. The right parameter for the ring is $2\alpha_u$, quoted with the
 magnetic field as its process. The same muon supplies $a_\mu$ at rest and a failed velocity series in
 flight, which is why an error bar quoted without its process is either too small or undefined.
 

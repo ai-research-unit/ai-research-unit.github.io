@@ -30,7 +30,7 @@ the sector where they are heavy and cannot be excited; what remains is a functio
 coefficients that are functions of the removed scale. The operation is exact as a statement about the generating
 functional and approximate as a statement about the series.
 
-**Where the cut sits.** At the confinement scale, of order a few hundred MeV. Below it the quark and gluon fields are
+**Where the cut sits.** At the confinement scale, of order $10^{-21}$. Below it the quark and gluon fields are
 not asymptotic and the composite ones are; above it the reverse. The category therefore has two descriptions with a
 crossover region in which neither is systematic, and no article pretends the crossover is sharp.
 

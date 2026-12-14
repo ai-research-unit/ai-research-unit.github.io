@@ -16,7 +16,7 @@ $$
 \begin{aligned}
 &\text{rows: } 49\to49 &&\text{the loop is struck and no row is}\\
 &\text{parameters: } 19\to19 &&\text{cutting a correction adds and removes nothing}\\
-&\text{error: } \alpha/\pi,\ \alpha_s/\pi &&\text{the size of the first loop that is dropped}\\
+&\text{error: } 2\alpha_u,\ \alpha_s/\pi &&\text{the size of the first loop that is dropped}\\
 &\text{truncation: } \epsilon=1/(2\pi\nu_\Phi L) &&\text{an inverse length, not a constant}
 \end{aligned}
 \;}
@@ -156,7 +156,7 @@ Five refusals, and each is a named zero rather than an imprecision.
 | running of a coupling | none; couplings are constants | $\alpha_s$ moves by $\sim9\%$ per decade |
 | $h\to\gamma\gamma$ | $0$ | $\mathrm{Br}\approx2.3\times10^{-3}$ |
 | the Lamb shift | $0$; $2s_{1/2}$ and $2p_{1/2}$ degenerate | $1.43\times10^{-34}$ |
-| vacuum polarisation, hence screening | none; $\alpha$ is a number | the muon's hadronic and electroweak pieces |
+| vacuum polarisation, hence screening | none; $2\pi\alpha_u$ is a number | the muon's hadronic and electroweak pieces |
 
 The third and the fifth are structural and not numerical. No order of the category's own expansion produces the $h\to\gamma\gamma$ vertex, because the vertex exists only as a loop; and no order of it produces a screening charge, because screening is the vacuum's polarisation and the vacuum here has no pairs to polarise at the order computed. These are refusals of kind, not of accuracy, and the distinction is the same one the quantum article draws between an error bar and a scope.
 
@@ -170,11 +170,11 @@ No sector in which the limit exists. The corpus states where the passage fails, 
 
 The category carries two truncations, and they are independent.
 
-The loop cut's error is the size of the first loop dropped. For an electroweak observable it is $\mathcal O(\alpha/\pi)=2.3\times10^{-3}$; for a QCD observable $\mathcal O(\alpha_s/\pi)\approx3.8\%$. A process involving both is a $4\%$ calculation, and quoting $10^{-3}$ for it would be false. The category is therefore a $1\%$-level theory of the electroweak sector and a $4\%$-level theory of the strong sector, and the difference between those two sentences is the whole content of the budget.
+The loop cut's error is the size of the first loop dropped. For an electroweak observable it is $\mathcal O(2\alpha_u)=2.3\times10^{-3}$; for a QCD observable $\mathcal O(\alpha_s/\pi)\approx3.8\%$. A process involving both is a $4\%$ calculation, and quoting $10^{-3}$ for it would be false. The category is therefore a $1\%$-level theory of the electroweak sector and a $4\%$-level theory of the strong sector, and the difference between those two sentences is the whole content of the budget.
 
 The gradient cut's error is $\epsilon$, and it is an inverse length. It is set by the problem through $L$, the length over which the amplitude varies, and it is not a constant of nature.
 
-The lattice's rule applies and gives the combination. Errors from independent coordinates add in quadrature; errors from one coordinate do not. **$\epsilon$ and $\alpha/\pi$ are independent** — one is a property of the state, the other a property of the theory — so a prediction carries both, and the larger dominates.
+The lattice's rule applies and gives the combination. Errors from independent coordinates add in quadrature; errors from one coordinate do not. **$\epsilon$ and $2\alpha_u$ are independent** — one is a property of the state, the other a property of the theory — so a prediction carries both, and the larger dominates.
 
 And the radius of usability is a comparison, not a threshold. The corner is usable while the observable's loop correction is smaller than the effect being discussed: for a parity-violating asymmetry at tree level the correction is a few per cent and the corner is adequate; for a magnetic moment the correction is the entire signal and the corner is useless. That sentence is the error bar's operational form, and it is the one to quote.
 
@@ -215,7 +215,7 @@ The fluid subsections are the one place where the category's menu does not yet c
 11. The constants. $c$ derived from the norm's multiplicativity, $m$ added, $\frac{1}{2\pi}$ absent, $e$ inherited.
 12. The refusals. $a_e$, running, $h\to\gamma\gamma$, the Lamb shift, screening — five zeros with measured counterparts.
 13. The partitions. One partition is classical, two are quantum; the limit removes the second and not the wave.
-14. The errors. $\alpha/\pi$ and $\alpha_s/\pi$ for the loop cut, $\epsilon$ for the gradient, added in quadrature since they are independent.
+14. The errors. $2\alpha_u$ and $\alpha_s/\pi$ for the loop cut, $\epsilon$ for the gradient, added in quadrature since they are independent.
 15. The neighbouring objects. The Pauli equation ($3$/$4$), Thomas and BMT ($5$), the central scalar ($2$ applied), and the fluid subsections empty because those articles were written in the fluid category.
 
 ## Summary
@@ -226,7 +226,7 @@ The cut is on a sum and not on a list. No loop correction is a row of the census
 
 The operation is not the coordinate's name. **The algebra carries no $\frac{1}{2\pi}$**, and a limit on it at fixed mass deepens the mass term, so the corpus states the smallness as a gradient on the amplitude, $\epsilon=1/(2\pi\nu_\Phi L)$, and drops the quantum potential at order $\epsilon^{2}$. The limit is formal and the approximation is not: the first says which equations survive, the second says what is put back and what it costs, and the truncated equation holds on a region of a solution and never on the whole solution.
 
-Of the constants, $c$ is derived from the multiplicativity of the norm, $m$ is added and the corpus says so, and $\frac{1}{2\pi}$ is absent because the algebra has no element for it. The refusals — the moment, the running, the diphoton, the Lamb shift, the screening — are zeros of kind and not of accuracy, and the category's own error is $\alpha/\pi$ or $\alpha_s/\pi$ for the loop and $\epsilon$ for the gradient, two independent coordinates added in quadrature.
+Of the constants, $c$ is derived from the multiplicativity of the norm, $m$ is added and the corpus says so, and $\frac{1}{2\pi}$ is absent because the algebra has no element for it. The refusals — the moment, the running, the diphoton, the Lamb shift, the screening — are zeros of kind and not of accuracy, and the category's own error is $2\alpha_u$ or $\alpha_s/\pi$ for the loop and $\epsilon$ for the gradient, two independent coordinates added in quadrature.
 
 ## Summary of Notation
 

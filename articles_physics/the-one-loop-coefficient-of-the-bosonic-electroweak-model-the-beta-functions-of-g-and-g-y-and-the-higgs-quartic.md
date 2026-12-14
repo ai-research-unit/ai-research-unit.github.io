@@ -144,7 +144,7 @@ $$
 
 The scalar term $24\lambda^2$ comes from the box, triangle and bubble diagrams with four external Higgs legs and internal scalar lines; the factor reflects the four real components of the doublet and the $O(4)$ symmetry of the potential. The mixed term $-(9g^2+3g_{\mathrm Y}^2)\lambda$ comes from diagrams with two external Higgs legs, one gauge loop and one scalar loop; it is negative and tends to reduce the quartic as the scale increases. The pure gauge quartic terms come from diagrams with four external Higgs legs and internal gauge-boson loops; they are positive and grow with the fourth power of the gauge couplings.
 
-In the parent Standard Model there are additional Yukawa terms $+12\lambda y_t^2-6y_t^4$ (and smaller terms from other fermions). The $-6y_t^4$ term is negative and large because $y_t\approx1$; it drives $\lambda$ negative at a scale of order $10^{10}$–$10^{12}$ GeV. In the bosonic model there is no top quark, no Yukawa coupling and no spin-half field, so these terms are absent. The beta function is the purely bosonic part.
+In the parent Standard Model there are additional Yukawa terms $+12\lambda y_t^2-6y_t^4$ (and smaller terms from other fermions). The $-6y_t^4$ term is negative and large because $y_t\approx1$; it drives $\lambda$ negative at a scale of order $3.2676\times10^{-10}$–$3.2676\times10^{-8}$. In the bosonic model there is no top quark, no Yukawa coupling and no spin-half field, so these terms are absent. The beta function is the purely bosonic part.
 
 The numerical evaluation at the physical point illustrates the balance. With $g\simeq0.65174$, $g_{\mathrm Y}\simeq0.35742$, $\lambda\simeq0.129085$:
 

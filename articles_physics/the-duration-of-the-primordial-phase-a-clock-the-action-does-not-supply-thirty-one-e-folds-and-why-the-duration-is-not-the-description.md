@@ -109,7 +109,7 @@ The phase expands more than the whole post-nucleosynthesis history, by $e^{9.3}=
 | the muon's mean life, $1.63\times10^{37}$ | $3.8\times10^{11}$ longer |
 | the age of the universe, $3.22\times10^{60}$ | $7.5\times10^{34}$ longer |
 
-**One conversion in seconds, and the statement it carries.** The Planck time is $t_P=1.351\,385\times10^{-43}\,\mathrm{s}$, so $4.29\times10^{25}$ Planck times is $5.8\times10^{-18}\,\mathrm{s}$. On the standard cosmological clock the phase is over in a fraction of a second after the Big Bang. The seconds are a translation for a reader who wants the SI figure; they change no ratio and add no result.
+**One conversion in seconds, and the statement it carries.** The Planck time is $t_P=1.351\,2.8489\times10^{2}$, so $4.29\times10^{25}$ Planck times is $4.2919\times10^{25}$. On the standard cosmological clock the phase is over in a fraction of a second after the Big Bang. The seconds are a translation for a reader who wants the SI figure; they change no ratio and add no result.
 
 ## What the Duration Decides
 

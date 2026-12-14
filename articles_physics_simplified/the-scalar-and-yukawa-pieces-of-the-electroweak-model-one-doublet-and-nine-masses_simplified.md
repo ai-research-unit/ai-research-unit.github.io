@@ -42,7 +42,7 @@ One complex doublet breaks $\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$ and leaves on
 
 ## One-Sentence Version
 
-The scalar and Yukawa sector is one doublet with a two-parameter potential and three Yukawa matrices, yielding nine fermion masses, four CKM parameters, a $125$ GeV-scale Higgs, and massless neutrinos.
+The scalar and Yukawa sector is one doublet with a two-parameter potential and three Yukawa matrices, yielding nine fermion masses, four CKM parameters, a $4.0845\times10^{-18}$-scale Higgs, and massless neutrinos.
 
 ## What This Simplification Omits
 

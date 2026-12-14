@@ -1,17 +1,17 @@
-# __The Corner the Parameters Cannot Price: $(Z\alpha)^2$ Is Hydrogen's, and Hydrogen Is Not in the Density__
+# __The Corner the Parameters Cannot Price: $(2\pi Z\alpha_u)^2$ Is Hydrogen's, and Hydrogen Is Not in the Density__
 
 ----> <a href="../articles_physics/the-corner-the-parameters-cannot-price-z-alpha-squared-is-hydrogen-s.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is a simplified version. -->
 
 We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 
-**Claim.** The non-relativistic corner's value in hydrogen is $(Z\alpha)^2=5.3\times10^{-5}$, the most accurately tested expansion parameter in physics. But the value is a fact about a bound state bound by $4.444\times10^{-28}$ inside a carrier of $3.065\times10^{-20}$, a ratio $1.4\times10^{-8}$ whose numerator the parameters fix and whose denominator, the $3.065\times10^{-20}$, none of them fixes. The density cannot state hydrogen without importing the proton.
+**Claim.** The non-relativistic corner's value in hydrogen is $(2\pi Z\alpha_u)^2=5.3\times10^{-5}$, the most accurately tested expansion parameter in physics. But the value is a fact about a bound state bound by $4.444\times10^{-28}$ inside a carrier of $3.065\times10^{-20}$, a ratio $1.4\times10^{-8}$ whose numerator the parameters fix and whose denominator, the $3.065\times10^{-20}$, none of them fixes. The density cannot state hydrogen without importing the proton.
 
 $$
 \boxed{\;
-(Z\alpha)^{2}=5.3\times10^{-5},
+(2\pi Z\alpha_u)^{2}=5.3\times10^{-5},
 \qquad
-4.444\times10^{-28}=\frac{Z^{2}\alpha^{2}m_e}{2},
+4.444\times10^{-28}=\frac{Z^{2}(2\pi\alpha_u)^{2}m_e}{2},
 \qquad
 \frac{4.444\times10^{-28}}{3.065\times10^{-20}}=1.4\times10^{-8}
 \;}
@@ -21,7 +21,7 @@ $$
 
 ### 1. The velocity is the parameter
 
-A Coulomb bound state has $v=Z\alpha$, so in hydrogen $v=7.3\times10^{-3}$ and $(v)^2=5.3\times10^{-5}$. The binding energy is $E=-Z^2\alpha^2m_e/2$, so the corner's small number and the bound state's binding are one number seen twice.
+A Coulomb bound state has $v=2\pi Z\alpha_u$, so in hydrogen $v=7.3\times10^{-3}$ and $(v)^2=5.3\times10^{-5}$. The binding energy is $E=-Z^2(2\pi\alpha_u)^{2}m_e/2$, so the corner's small number and the bound state's binding are one number seen twice.
 
 ### 2. The corner is tested at its second order
 
@@ -29,14 +29,14 @@ Hydrogen keeps the Coulomb potential, the Schrödinger equation and the spin as 
 
 ### 3. The number is about a solution
 
-$(Z\alpha)^2$ is the square of the electron's orbital velocity, and the orbital velocity is set by the proton's charge. The density supplies the electron, the photon, $e$ and $m_e$; it does not supply a proton field. The number is a property of a solution, not of the rows.
+$(2\pi Z\alpha_u)^2$ is the square of the electron's orbital velocity, and the orbital velocity is set by the proton's charge. The density supplies the electron, the photon, $e$ and $m_e$; it does not supply a proton field. The number is a property of a solution, not of the rows.
 
 ### 4. The two small numbers
 
-The corner's parameter is $(Z\alpha)^2=5.3\times10^{-5}$. The binding over the carrier is
+The corner's parameter is $(2\pi Z\alpha_u)^2=5.3\times10^{-5}$. The binding over the carrier is
 $4.444\times10^{-28}/3.065\times10^{-20}=1.4\times10^{-8}$. Both are small, and only the first is a coordinate;
 the second is a ratio of two scales, one of which the density does not own. The two numbers are
-$(Z\alpha)^{2}=5.3\times10^{-5}$ for the velocity corner and $1.4\times10^{-8}$ for the binding over the
+$(2\pi Z\alpha_u)^{2}=5.3\times10^{-5}$ for the velocity corner and $1.4\times10^{-8}$ for the binding over the
 carrier mass; the second is the smaller, and it is the one the density cannot write.
 
 ### 5. Only some bound states are in the density
@@ -75,7 +75,7 @@ fourth row, the deuteron at $7.189\times10^{-20}$, is nuclear binding and lies o
 
 ## Five-Sentence Summary
 
-1. The corner's value in hydrogen is $(Z\alpha)^2=5.3\times10^{-5}$.
+1. The corner's value in hydrogen is $(2\pi Z\alpha_u)^2=5.3\times10^{-5}$.
 2. The binding energy is $4.444\times10^{-28}$, and the carrier is $3.065\times10^{-20}$.
 3. The ratio $1.4\times10^{-8}$ is not one of the nineteen parameters.
 4. The density can state positronium and muonium but not hydrogen.
@@ -83,7 +83,7 @@ fourth row, the deuteron at $7.189\times10^{-20}$, is nuclear binding and lies o
 
 ## One-Sentence Version
 
-The best-tested corner in physics prints $(Z\alpha)^2=5.3\times10^{-5}$ for a bound state the density cannot write, because the object that binds it, the proton, is not one of the nineteen.
+The best-tested corner in physics prints $(2\pi Z\alpha_u)^2=5.3\times10^{-5}$ for a bound state the density cannot write, because the object that binds it, the proton, is not one of the nineteen.
 
 ## What This Simplification Omits
 

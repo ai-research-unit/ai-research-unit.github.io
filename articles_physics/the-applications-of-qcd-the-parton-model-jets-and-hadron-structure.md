@@ -90,7 +90,7 @@ is a variation on it.
 **The hard cross section.** For a lepton pair annihilating into a quark pair, the partonic cross section is
 
 $$
-\sigma(e^+e^-\to q_f\bar q_f)=\frac{4\pi\alpha^2}{3s}N_c\,Q_f^2\Bigl(1+\frac{\alpha_s}{\pi}\Bigr),
+\sigma(e^+e^-\to q_f\bar q_f)=\frac{16\pi^3\alpha_u^2}{3s}N_c\,Q_f^2\Bigl(1+\frac{\alpha_s}{\pi}\Bigr),
 $$
 
 with $N_c$ from the colour sum, $Q_f$ the quark's electric charge, and the bracket the first QCD correction. The colour

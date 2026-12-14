@@ -377,7 +377,7 @@ expansion's, at the point where both are used.
 | expansion | parameter | geometric sum | leading-order error |
 |---|---|---|---|
 | loops, QCD | $\alpha_s/\pi=0.0375$ | $1.039$ | $3.9\%$ |
-| loops, QED | $\alpha/\pi=0.0023$ | $1.0023$ | $0.23\%$ |
+| loops, QED | $2\alpha_u=0.0023$ | $1.0023$ | $0.23\%$ |
 | adiabatic | $\varepsilon_{\mathrm{ad}}=(Z\alpha)^{2}$ or $1/n$ | $1+\varepsilon_{\mathrm{ad}}$ | $\varepsilon_{\mathrm{ad}}$ |
 | derivative cut | $(p/\Lambda)^{2}$ | $1+(p/\Lambda)^{2}$ | $(p/\Lambda)^{2}$ |
 | mean field | $1/N=0.333$ | $1.5$ | $50\%$ |

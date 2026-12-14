@@ -7,7 +7,7 @@
 
 ## The Load-Bearing Ideas
 
-1. **Loop parameters.** $\alpha/\pi\simeq2.3\times10^{-3}$; $\alpha_s/\pi\simeq3.8\times10^{-2}$ at $M_Z$.
+1. **Loop parameters.** $2\alpha_u\simeq2.3\times10^{-3}$; $\alpha_s/\pi\simeq3.8\times10^{-2}$ at $M_Z$.
 2. **Kept.** Dimension-four vertices, tree masses, tree decays $W,Z,h\to$ bosons/fermions where allowed.
 3. **Deleted.** Imaginary self-energy parts and widths, running couplings, oblique corrections, loop-induced $h\to\gamma\gamma$.
 4. **No fermion thresholds.** All fermions massless at every loop order; no $t\bar t$ threshold.
@@ -22,15 +22,15 @@ Tree-level $W,Z,h$ poles are real in the classical limit. The massless photon an
 
 $$
 \boxed{\;
-\frac{\alpha}{\pi}\simeq2.3\times10^{-3},\quad
+2\alpha_u\simeq2.3\times10^{-3},\quad
 \frac{\alpha_s}{\pi}\simeq3.8\times10^{-2}\ \text{at }M_Z,\qquad
-\text{classical limit: }\alpha,\alpha_s\to0\ \text{at fixed tree couplings};\qquad
+\text{classical limit: }2\pi\alpha_u,\alpha_s\to0\ \text{at fixed tree couplings};\qquad
 m_f=0\ \forall f.\;}
 $$
 
 ## Additional Review Points
 
-- The loop parameters are $\alpha/\pi\simeq2.3\times10^{-3}$ and $\alpha_s/\pi\simeq3.8\times10^{-2}$ at $M_Z$.
+- The loop parameters are $2\alpha_u\simeq2.3\times10^{-3}$ and $\alpha_s/\pi\simeq3.8\times10^{-2}$ at $M_Z$.
 - The classical limit keeps the dimension-four tree Lagrangian; it removes running couplings, loop-induced widths and the loop-induced $h\to\gamma\gamma$ vertex.
 - There are no fermion mass thresholds: $m_f=0$ for all fermions, so every fermion remains relativistic at every scale and all six quark flavours contribute to $b_3=-7$.
 - Tree-level $W,Z,h$ couplings and tree decays are retained; $h\to f\bar f$ and tree-level $h\to gg$ vanish, and $h\to\gamma\gamma$ is absent in the classical limit.
@@ -38,13 +38,13 @@ $$
 
 ## Key Checks and Limits
 
-**Derivation snapshot.** Send the loop-counting couplings $\alpha$ and $\alpha_s$ to zero at fixed ratios to tree couplings, keeping the dimension-four Lagrangian and its tree vertices. The propagators have real poles on the real axis, so the $W,Z,h$ widths vanish; the photon and gluons remain massless with two polarisations. List the tree-level processes: $q\bar q\to W/Z$, diboson scattering, $gg\to gg,q\bar q$ and the tree decays $W\to f\bar f$, $Z\to f\bar f$ and $h\to W^+W^-,ZZ$ when kinematically open. Delete the loop-induced $h\to\gamma\gamma$ and all loop corrections to vertices and self-energies; tree-level $h\to f\bar f$ and $h\to gg$ are already zero because the Yukawa couplings vanish. Because all fermions are massless, no fermion mass threshold appears at any loop order; all six quark flavours contribute at every scale to beta functions before the classical limit is taken. Check that anomaly cancellation is a consistency condition on the field content and survives the classical limit; it is not a loop correction.
+**Derivation snapshot.** Send the loop-counting couplings $2\pi\alpha_u$ and $\alpha_s$ to zero at fixed ratios to tree couplings, keeping the dimension-four Lagrangian and its tree vertices. The propagators have real poles on the real axis, so the $W,Z,h$ widths vanish; the photon and gluons remain massless with two polarisations. List the tree-level processes: $q\bar q\to W/Z$, diboson scattering, $gg\to gg,q\bar q$ and the tree decays $W\to f\bar f$, $Z\to f\bar f$ and $h\to W^+W^-,ZZ$ when kinematically open. Delete the loop-induced $h\to\gamma\gamma$ and all loop corrections to vertices and self-energies; tree-level $h\to f\bar f$ and $h\to gg$ are already zero because the Yukawa couplings vanish. Because all fermions are massless, no fermion mass threshold appears at any loop order; all six quark flavours contribute at every scale to beta functions before the classical limit is taken. Check that anomaly cancellation is a consistency condition on the field content and survives the classical limit; it is not a loop correction.
 
 **Counting check.** The classical limit keeps the five tree parameters $g_s,g,g_{\mathrm Y},v,m_h$; running couplings, loop-induced widths and the loop-induced $h\gamma\gamma$ coupling are removed. The fields are twelve gauge bosons, $45$ massless Weyl components and one complex scalar doublet; all Yukawa matrices vanish.
 
 **Limit check.** Including loops restores running couplings, widths, the loop-induced $h\to\gamma\gamma$ and the full quantum corrections. Restoring the top Yukawa introduces a top mass threshold and top-loop contributions to gauge and scalar observables. Deleting the weak sector leaves the classical QCD+QED limit with massless quarks and charged leptons.
 
-**Consistency check.** Verify the numerical loop parameters $\alpha/\pi\simeq2.3\times10^{-3}$ and $\alpha_s/\pi\simeq3.8\times10^{-2}$ at $M_Z$. Check that tree-level vertices and decays are retained and that loop-induced quantities are deleted. Check that no fermion mass threshold exists because $m_f=0$ at every order. Check that anomaly cancellation and the theta removal are unaffected by taking the classical limit.
+**Consistency check.** Verify the numerical loop parameters $2\alpha_u\simeq2.3\times10^{-3}$ and $\alpha_s/\pi\simeq3.8\times10^{-2}$ at $M_Z$. Check that tree-level vertices and decays are retained and that loop-induced quantities are deleted. Check that no fermion mass threshold exists because $m_f=0$ at every order. Check that anomaly cancellation and the theta removal are unaffected by taking the classical limit.
 
 **Place in the category.** This simplified account keeps the claim, the main equation, the load-bearing facts and the limits; the full article supplies the detailed derivation, the consistency audit, the internal links and the convention notes.
 

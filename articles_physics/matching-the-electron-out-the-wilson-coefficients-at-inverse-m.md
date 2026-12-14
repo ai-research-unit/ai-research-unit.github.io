@@ -11,7 +11,7 @@ operators whose coefficients are powers of $1/m_e$. The article asks which opera
 the matching fixes them.
 
 **The claim.** The electron's cut produces the four-photon operators at dimension 8 with coefficients at
-$1/m_e^{4}$: $c_1=\alpha^{2}/(90m_e^{4})$ for $(F^{2})^{2}$ and $c_2=7\alpha^{2}/(360m_e^{4})$ for
+$1/m_e^{4}$: $c_1=(2\pi\alpha_u)^{2}/(90m_e^{4})$ for $(F^{2})^{2}$ and $c_2=7(2\pi\alpha_u)^{2}/(360m_e^{4})$ for
 $(F\tilde F)^{2}$. The matching at $m_e$ fixes them at one loop, and the inverse-mass expansion's next order is the
 corner's $(p/m_e)^{4}$ remainder.
 
@@ -22,9 +22,9 @@ $$
 \mathcal L_{\mathrm{eff}}=-\frac14F_{\mu\nu}F_{\mu\nu}
 +c_1(F_{\mu\nu}F_{\mu\nu})^{2}+c_2(F_{\mu\nu}\tilde F_{\mu\nu})^{2}+\cdots,
 \qquad
-c_1=\frac{\alpha^{2}}{90m_e^{4}},
+c_1=\frac{(2\pi\alpha_u)^{2}}{90m_e^{4}},
 \qquad
-c_2=\frac{7\alpha^{2}}{360m_e^{4}}
+c_2=\frac{7(2\pi\alpha_u)^{2}}{360m_e^{4}}
 \;}
 $$
 
@@ -35,7 +35,7 @@ matching's result, its numbers and its order.
 We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 
 **Standing.** The charge is $e$, the mass $m_e=1.66976\times10^{-23}$, and the coefficients carry dimension $-4$ with
-$m_e^{4}=7.7753\times10^{-92}$ and $\alpha^{2}=5.325\times10^{-5}$. The next-order remainder is $(p/m_e)^{4}$.
+$m_e^{4}=7.7753\times10^{-92}$ and $(2\pi\alpha_u)^{2}=5.325\times10^{-5}$. The next-order remainder is $(p/m_e)^{4}$.
 
 ## The Effective Theory
 
@@ -47,7 +47,7 @@ operators $(F^{2})^{2}$ and $(F\tilde F)^{2}$, plus the parity-odd $F^{2}F\tilde
 four dimensions. The list is finite at each dimension, and the corner keeps the dimension-8 pair.
 
 **The coefficients' dimension.** A dimension-8 operator's coefficient has dimension $-4$, so it is a power of
-$1/m_e$. The power is fixed by the electron's loop: the box diagram is one loop and gives $\alpha^{2}$, and the
+$1/m_e$. The power is fixed by the electron's loop: the box diagram is one loop and gives $(2\pi\alpha_u)^{2}$, and the
 mass enters as $1/m_e^{4}$.
 
 **The two invariants.** $(F^{2})^{2}$ is parity-even and CP-even; $(F\tilde F)^{2}$ is parity-even and CP-even but
@@ -71,16 +71,16 @@ $p\ll m_e$ fixes the two coefficients.
 
 **The one-loop input.** The full theory's amplitude is the box diagram at one loop, and its low-momentum expansion's
 leading term is the $(F^{2})^{2}$ structure. The coefficient's value is the box's low-energy limit, and it is
-$\alpha^{2}/90m_e^{4}$ for the parity-even part and $7\alpha^{2}/360m_e^{4}$ for the parity-odd part.
+$(2\pi\alpha_u)^{2}/90m_e^{4}$ for the parity-even part and $7(2\pi\alpha_u)^{2}/360m_e^{4}$ for the parity-odd part.
 
 **The two bases.** The same pair has two standard writings, and the corpus's Euler–Heisenberg shelf uses the
 second. With $F^{2}\equiv F_{\mu\nu}F_{\mu\nu}=2(\mathbf B^{2}-\mathbf E^{2})$ and
 $F\tilde F=-4\,\mathbf E\cdot\mathbf B$,
 
 $$
-\mathcal L_{\mathrm{eff}}=\frac{2\alpha^{2}}{45m_e^{4}}\Bigl[(\mathbf E^{2}-\mathbf B^{2})^{2}
+\mathcal L_{\mathrm{eff}}=\frac{2(2\pi\alpha_u)^{2}}{45m_e^{4}}\Bigl[(\mathbf E^{2}-\mathbf B^{2})^{2}
 +7(\mathbf E\cdot\mathbf B)^{2}\Bigr]
-=\frac{\alpha^{2}}{90m_e^{4}}(F^{2})^{2}+\frac{7\alpha^{2}}{360m_e^{4}}(F\tilde F)^{2}.
+=\frac{(2\pi\alpha_u)^{2}}{90m_e^{4}}(F^{2})^{2}+\frac{7(2\pi\alpha_u)^{2}}{360m_e^{4}}(F\tilde F)^{2}.
 $$
 
 The bracket's two terms are the two invariants, and one substitution carries the first writing into the second: the
@@ -97,8 +97,8 @@ c_1=\frac{5.325\times10^{-5}}{90\times7.7753\times10^{-92}}=7.6311\times10^{84},
 c_2=\frac{7\times5.325\times10^{-5}}{360\times7.7753\times10^{-92}}=1.3157\times10^{85}.
 $$
 
-**The matching's order.** The coefficients are known to $\alpha^{2}$, because the box is one loop. The next order
-would be two loops, $\alpha^{3}$, and it is smaller than the corner's $(p/m_e)^{4}$ remainder at optical momenta.
+**The matching's order.** The coefficients are known to $(2\pi\alpha_u)^{2}$, because the box is one loop. The next order
+would be two loops, $(2\pi\alpha_u)^{3}$, and it is smaller than the corner's $(p/m_e)^{4}$ remainder at optical momenta.
 
 **The matching's uniqueness.** The coefficients are fixed by the on-shell amplitude and are scheme-independent at
 this order, because the operators are the only ones with the right quantum numbers at dimension 8. The article
@@ -109,7 +109,7 @@ topologies of the same four-point function. The photon channel — two photons i
 running round the loop — is the box, and it feeds the four-photon pair at dimension 8 with the $1/m_e^{4}$ above.
 The fermion channel — two electron lines in, two electron lines out — is single-photon exchange at tree level,
 giving the four-fermion pair at dimension 6 with a coefficient $e^{2}/m_e^{2}$ at leading order and a loop
-correction of order $\alpha^{2}/m_e^{2}$; that pair is the contact term the two-component theory carries as one of
+correction of order $(2\pi\alpha_u)^{2}/m_e^{2}$; that pair is the contact term the two-component theory carries as one of
 its four coefficients. The two sets are independent: they have different external legs, they sit at different
 dimensions, and no single diagram feeds both. The article separates them because a calculation that reports one set
 and calls it the matching has reported half the output.
@@ -141,10 +141,10 @@ $(p/m_e)^{4}$ remainder.
 The coefficients are applied in the photon gas, in the Casimir effect and in light-by-light scattering.
 
 **The photon gas.** The $(F^{2})^{2}$ coefficient gives the Stefan–Boltzmann law's correction
-$\alpha^{2}(T/m_e)^{4}$, which is the dimension-8 article's subject.
+$(2\pi\alpha_u)^{2}(T/m_e)^{4}$, which is the dimension-8 article's subject.
 
 **The Casimir effect.** The same coefficient gives the Casimir pressure's correction at order
-$\alpha^{2}/(m_e^{4}d^{8})$, and the correction's smallness is the coefficient's dimension.
+$(2\pi\alpha_u)^{2}/(m_e^{4}d^{8})$, and the correction's smallness is the coefficient's dimension.
 
 **The light-by-light scattering.** The low-energy cross section is the coefficients' prediction, and its measurement
 at low momentum is a measurement of the matching.
@@ -166,7 +166,7 @@ fermion channel's matching gives single-photon exchange, which is the dimension-
 coefficient $e^{2}/m_e^{2}$.
 
 **The loop link.** At one loop the photon channel gives the box's two dimension-8 four-photon operators with
-coefficients of order $\alpha^{2}/m_e^{4}$, and the fermion channel gives the $\alpha^{2}/m_e^{2}$ correction to the
+coefficients of order $(2\pi\alpha_u)^{2}/m_e^{4}$, and the fermion channel gives the $(2\pi\alpha_u)^{2}/m_e^{2}$ correction to the
 four-fermion coefficient.
 
 **The chain's output.** The Wilson coefficients of the effective theory below $m_e$, complete to the order kept and
@@ -199,12 +199,12 @@ several widely separated scales, and this corner has one scale and does not need
 ## Checks
 
 1. The operators. $(F^{2})^{2}$ and $(F\tilde F)^{2}$, dimension 8.
-2. The coefficients in the $F$ basis. $c_1=\alpha^{2}/(90m_e^{4})$, $c_2=7\alpha^{2}/(360m_e^{4})$.
-3. The same pair in the $(\mathbf E,\mathbf B)$ basis. $2\alpha^{2}/45m_e^{4}$ times
+2. The coefficients in the $F$ basis. $c_1=(2\pi\alpha_u)^{2}/(90m_e^{4})$, $c_2=7(2\pi\alpha_u)^{2}/(360m_e^{4})$.
+3. The same pair in the $(\mathbf E,\mathbf B)$ basis. $2(2\pi\alpha_u)^{2}/45m_e^{4}$ times
 $[(\mathbf E^{2}-\mathbf B^{2})^{2}+7(\mathbf E\cdot\mathbf B)^{2}]$.
 4. The values. $7.6311\times10^{84}$ and $1.3157\times10^{85}$.
 5. The dimension. $-4$, i.e. $1/m_e^{4}$.
-6. The loop order. One, giving $\alpha^{2}$.
+6. The loop order. One, giving $(2\pi\alpha_u)^{2}$.
 7. The absence. No dimension-6 purely photonic operator.
 8. The matching's point. $p\sim m_e$; the amplitude is the box's low-momentum limit.
 9. The two sets. The four-photon pair at dimension 8, from the photon channel; the four-fermion pair at
@@ -213,14 +213,14 @@ dimension 8.
 10. The finiteness. No counterterm; the amplitude is finite.
 11. The running. None at leading order.
 12. The remainder. $(p/m_e)^{4}$.
-13. The photon gas. $\alpha^{2}(T/m_e)^{4}$; the Casimir, $\alpha^{2}/(m_e^{4}d^{8})$.
+13. The photon gas. $(2\pi\alpha_u)^{2}(T/m_e)^{4}$; the Casimir, $(2\pi\alpha_u)^{2}/(m_e^{4}d^{8})$.
 14. The birefringence. $c_2B^{2}$.
 15. The conversion. $2/45\times\tfrac14=1/90$ and $14/45\times\tfrac1{16}=7/360$.
 
 ## Summary
 
 Integrating the electron out at $m_e$ produces the two four-photon operators at dimension 8, with coefficients
-$\alpha^{2}/(90m_e^{4})$ and $7\alpha^{2}/(360m_e^{4})$. The matching at $m_e$ fixes them at one loop, and the
+$(2\pi\alpha_u)^{2}/(90m_e^{4})$ and $7(2\pi\alpha_u)^{2}/(360m_e^{4})$. The matching at $m_e$ fixes them at one loop, and the
 inverse-mass expansion's truncation is the corner's $(p/m_e)^{4}$.
 
 | quantity | value |
@@ -228,7 +228,7 @@ inverse-mass expansion's truncation is the corner's $(p/m_e)^{4}$.
 | $c_1$ | $7.6311\times10^{84}$ |
 | $c_2$ | $1.3157\times10^{85}$ |
 | dimension | 8 |
-| loop order | one, $\alpha^{2}$ |
+| loop order | one, $(2\pi\alpha_u)^{2}$ |
 | matching point | $m_e$ |
 | remainder | $(p/m_e)^{4}$ |
 

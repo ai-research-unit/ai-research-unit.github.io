@@ -170,7 +170,7 @@ is what grows.
 
 ## Further Reading
 
-- [Two Ratios and Neither Is $Z\alpha$](../articles_physics/two-ratios-and-neither-is-z-alpha-the-photon-and-the-parton-in-one-corner.html). The corner's two parameters.
+- [Two Ratios and Neither Is $2\pi Z\alpha_u$](../articles_physics/two-ratios-and-neither-is-z-alpha-the-photon-and-the-parton-in-one-corner.html). The corner's two parameters.
 - [The Wilson Line as the Eikonal](../articles_physics/the-wilson-line-as-the-eikonal-a-phase-that-is-an-element-of-su-three.html). The object the resummation exponentiates.
 - [Jets: The QCD Cross Section and the Infrared Structure](../articles_physics/jets-the-qcd-cross-section-and-the-infrared-structure.html). The cross section's logarithms.
 - [Asymptotic But Not Convergent](../articles_physics/asymptotic-but-not-convergent-why-alpha-s-over-pi-is-a-weight-and-not-a-remainder.html). The other series that fails.

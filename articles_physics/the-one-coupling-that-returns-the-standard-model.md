@@ -104,7 +104,7 @@ and the solution exists only while the bracket is positive. Two consequences fol
 - $g_R$ comes out below $g_L$, between $0.62$ and $0.73$ of it over the admissible region, so the fourth line's right-handed sector is weaker than its left-handed one at the threshold.
 - The ratio $M_X/M_{W_R}=8\,g_4/g_R$ — $8$ at equal couplings and rising with $g_4/g_R$ — lies between $12$ and $18$ over the admissible region, so a leptoquark floor of $6.5\times10^{-15}$ corresponds to a $W_R$ floor of $3.6\times10^{-16}$ to $5.2\times10^{-16}$. The $W_R$ bound is an order of magnitude weaker than the leptoquark bound, and that is the sense in which the $W_R$ is the lighter of the two.
 
-**3.3 What it confirms.** The relation reproduces $\alpha_{\mathrm{em}}$, $\alpha_s$ and $\sin^2\theta_W$ at $M_Z$ exactly and for any admissible pair of scales, because each is built from those three numbers at $M_Z$ and run up. Those three are data at $M_Z$ — $\alpha^{-1}(M_Z)=127.95$ and $\sin^2\theta_W=0.23122$ among them — and the relation is imposed on top of them. A statement that reproduces its own inputs is a consistency condition, and a consistency condition confirms nothing.
+**3.3 What it confirms.** The relation reproduces $\alpha_{\mathrm{em}}$, $\alpha_s$ and $\sin^2\theta_W$ at $M_Z$ exactly and for any admissible pair of scales, because each is built from those three numbers at $M_Z$ and run up. Those three are data at $M_Z$ — $\alpha_u^{-1}(M_Z)=803.934$ and $\sin^2\theta_W=0.23122$ among them — and the relation is imposed on top of them. A statement that reproduces its own inputs is a consistency condition, and a consistency condition confirms nothing.
 
 ### The One Number a Coupling Produces
 

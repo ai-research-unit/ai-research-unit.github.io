@@ -1,15 +1,15 @@
-# __The Term Nobody Adds: $\alpha/\pi\cdot(Z\alpha)^2=1.2\times10^{-7}$ Is the Size of the Lamb Shift__
+# __The Term Nobody Adds: $2\alpha_u\cdot(2\pi Z\alpha_u)^2=1.2\times10^{-7}$ Is the Size of the Lamb Shift__
 
 ----> <a href="../articles_physics/the-term-nobody-adds-alpha-over-pi-times-z-alpha-squared-is-the-size-of-the-lamb-shift.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is a simplified version. -->
 
 We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 
-**Claim.** The composite's own remainder is the product of the two corners' first corrections: $\alpha/\pi$ times $(Z\alpha)^2$, or $1.2\times10^{-7}$ relative. In hydrogen that is $5.555\times10^{-35}$, which is ${39}\%$ of the $1.438\times10^{-34}$ Lamb shift. The two corrections cannot be quoted separately without their product.
+**Claim.** The composite's own remainder is the product of the two corners' first corrections: $2\alpha_u$ times $(2\pi Z\alpha_u)^2$, or $1.2\times10^{-7}$ relative. In hydrogen that is $5.555\times10^{-35}$, which is ${39}\%$ of the $1.438\times10^{-34}$ Lamb shift. The two corrections cannot be quoted separately without their product.
 
 $$
 \boxed{\;
-\frac{\alpha}{\pi}\,(Z\alpha)^{2}=1.2\times10^{-7},
+2\alpha_u\,(2\pi Z\alpha_u)^{2}=1.2\times10^{-7},
 \qquad
 4.444\times10^{-28}\times1.2\times10^{-7}=5.555\times10^{-35},
 \qquad
@@ -21,11 +21,11 @@ $$
 
 ### 1. Two first corrections multiply
 
-The loop corner's first correction is $\alpha/\pi=2.32\times10^{-3}$, and the velocity corner's is $(Z\alpha)^2=5.3\times10^{-5}$. A calculation that keeps one loop and one relativistic correction keeps both, and their product is $1.24\times10^{-7}$.
+The loop corner's first correction is $2\alpha_u=2.32\times10^{-3}$, and the velocity corner's is $(2\pi Z\alpha_u)^2=5.3\times10^{-5}$. A calculation that keeps one loop and one relativistic correction keeps both, and their product is $1.24\times10^{-7}$.
 
 ### 2. The product is a third-order term
 
-It is order $\alpha^3$ relative to the Born term: one power from $\alpha/\pi$ and two from $(Z\alpha)^2$. It sits below the two-loop term, which is order $\alpha^2$, and it is the term the composite owns.
+It is order $(2\pi\alpha_u)^{3}$ relative to the Born term: one power from $2\alpha_u$ and two from $(2\pi Z\alpha_u)^2$. It sits below the two-loop term, which is order $(2\pi\alpha_u)^{2}$, and it is the term the composite owns.
 
 ### 3. In hydrogen it is an energy
 
@@ -71,8 +71,8 @@ For charmonium the two weights are $\alpha_s/\pi\approx0.035$ and $v^{2}\approx0
 
 ## Five-Sentence Summary
 
-1. The loop corner's first correction is $\alpha/\pi=2.32\times10^{-3}$.
-2. The velocity corner's first correction is $(Z\alpha)^2=5.3\times10^{-5}$.
+1. The loop corner's first correction is $2\alpha_u=2.32\times10^{-3}$.
+2. The velocity corner's first correction is $(2\pi Z\alpha_u)^2=5.3\times10^{-5}$.
 3. Their product is $1.2\times10^{-7}$ relative, or $5.555\times10^{-35}$ in hydrogen.
 4. That is ${39}\%$ of the $1.428\times10^{-34}$ Lamb shift.
 5. The product is nobody's first correction, and the composite must add it.

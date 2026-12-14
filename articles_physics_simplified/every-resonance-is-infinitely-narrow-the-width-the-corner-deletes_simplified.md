@@ -60,7 +60,7 @@ corner it sits exactly on it, which is the narrow-width approximation's content.
 ### 7. The correction is priced by the loop weight
 
 The width itself is a tree number. The loop shifts it by a term of order $\alpha_s/\pi$ for a coloured final
-state and $\alpha/\pi$ for a leptonic one, which are the two weights of the same loop corner. That shift is
+state and $2\alpha_u$ for a leptonic one, which are the two weights of the same loop corner. That shift is
 the corner's remainder for an unstable state: a correction to a width, not the width. The structure is one
 coupling squared, one loop factor and a count of open channels:
 $\Gamma/M=(g^{2}/16\pi)\times(\text{phasespace})\times(\text{count})$, and only the count differs between

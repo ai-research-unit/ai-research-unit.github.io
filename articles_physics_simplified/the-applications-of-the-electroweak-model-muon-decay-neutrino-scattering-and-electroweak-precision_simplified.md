@@ -7,7 +7,7 @@
 
 ## The Load-Bearing Ideas
 
-1. **Muon decay:** low-energy $W$ exchange gives the Fermi contact interaction with $G_F/\sqrt2=g^2/(8M_W^2)=1/(2v^2)$ and $\Gamma_\mu=G_F^2m_\mu^5/(192\pi^3)$; hence $v\approx246.22\ \mathrm{GeV}$.
+1. **Muon decay:** low-energy $W$ exchange gives the Fermi contact interaction with $G_F/\sqrt2=g^2/(8M_W^2)=1/(2v^2)$ and $\Gamma_\mu=G_F^2m_\mu^5/(192\pi^3)$; hence $v\approx8.0456\times10^{-18}$.
 2. **Neutrino scattering:** $\nu_\mu e$ proceeds through $Z$ exchange with $g_L=-1/2+s_W^2$, $g_R=s_W^2$; $\nu_e e$ adds a $W$ graph; cross-section ratios measure $\sin^2\theta_W$.
 3. **Quarks:** quark currents carry colour multiplicity three, which multiplies rates; there is no colour exchange and no strong correction.
 4. **Precision relations:** $M_W=gv/2$, $M_Z=M_W/\cos\theta_W$, $\alpha=g^2\sin^2\theta_W/(4\pi)$; inputs $(\alpha,M_Z,G_F)$ predict tree-level $M_W$ and $\sin^2\theta_W$.
@@ -15,7 +15,7 @@
 
 ## Preserved Numbers and Qualifications
 
-$G_F\approx1.1663788\times10^{-5}\ \mathrm{GeV}^{-2}$, $v\approx246.22\ \mathrm{GeV}$; measured $M_W\approx80.369\ \mathrm{GeV}$, $M_Z\approx91.188\ \mathrm{GeV}$, $\sin^2\theta_W\approx0.23122$, $\alpha\approx1/137.036$. Tree-level $\rho=1$; loop corrections are treated in the precision-fit article.
+$G_F\approx1.0924\times10^{34}$, $v\approx8.0456\times10^{-18}$; measured $M_W\approx2.6262\times10^{-18}$, $M_Z\approx2.9797\times10^{-18}$, $\sin^2\theta_W\approx0.23122$, $\alpha\approx1/861.023$. Tree-level $\rho=1$; loop corrections are treated in the precision-fit article.
 
 ## Worked Numbers and Relations
 The following relations are the exact ones preserved from the full article; they introduce no new claim and no rounded value.

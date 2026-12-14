@@ -1,4 +1,4 @@
-# __What the Coefficient Is For in QCD+QED: Asymptotic Freedom, the Running of $\alpha$ and the Scale (simplified)__
+# __What the Coefficient Is For in QCD+QED: Asymptotic Freedom, the Running of $2\pi\alpha_u$ and the Scale (simplified)__
 
 ----> <a href="../articles_physics/what-the-coefficient-is-for-in-qcd-plus-qed-asymptotic-freedom-the-running-of-alpha-and-the-scale.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
@@ -12,7 +12,7 @@ $$
 \alpha_s(\mu)=\frac{\alpha_s(\mu_0)}{1+\frac{b_0\alpha_s(\mu_0)}{2\pi}\ln(\mu/\mu_0)},\qquad b_0=7,
 $$
 $$
-\alpha(\mu)=\frac{\alpha(\mu_0)}{1-\frac{b_{\mathrm{em}}\alpha(\mu_0)}{2\pi}\ln(\mu/\mu_0)},\qquad b_{\mathrm{em}}=\frac{32}{3}.
+2\pi\alpha_u(\mu)=\frac{2\pi\alpha_u(\mu_0)}{1-\frac{b_{\mathrm{em}}2\pi\alpha_u(\mu_0)}{2\pi}\ln(\mu/\mu_0)},\qquad b_{\mathrm{em}}=\frac{32}{3}.
 $$
 The opposite signs come from the gluon's self-interaction ($+11$) versus the fermions' screening ($-4$), and from the absence of any photon self-interaction.
 
@@ -24,10 +24,10 @@ The running produces
 $$
 \Lambda_{\mathrm{QCD}}=\mu_0\exp\!\left(-\frac{2\pi}{b_0\alpha_s(\mu_0)}\right),
 $$
-of order $200\text{--}300\ \mathrm{MeV}$ (scheme-dependent), from the dimensionless $g_s$ by dimensional transmutation. It is the only scale generated from a coupling; the electric coupling generates none, since QED does not confine.
+of order $6.5353\times10^{-21}\text{--}9.8029\times10^{-21}$ (scheme-dependent), from the dimensionless $g_s$ by dimensional transmutation. It is the only scale generated from a coupling; the electric coupling generates none, since QED does not confine.
 
-### 4. The running of $\alpha$
-$\alpha$ grows logarithmically with energy: from $\sim1/137$ at low energy to $\sim1/128$ at $M_Z$, with thresholds at the fermion masses. The photon remains weakly coupled and long-ranged; there is no confinement because the abelian factor has no self-interaction.
+### 4. The running of $2\pi\alpha_u$
+$2\pi\alpha_u$ grows logarithmically with energy: from $\sim1/861.023$ at low energy to $\sim1/128$ at $M_Z$, with thresholds at the fermion masses. The photon remains weakly coupled and long-ranged; there is no confinement because the abelian factor has no self-interaction.
 
 ### 5. Thresholds and no unification
 Only the nine fermion masses (six quarks, three charged leptons) provide thresholds; no $W$, $Z$ or scalar thresholds. The two couplings run independently with opposite signs and are not required to meet; no unification is claimed. The hierarchy is $\Lambda_{\mathrm{QCD}}$, $m_e$, and the charged-lepton/quark mass ratios.
@@ -47,7 +47,7 @@ The full article writes both running formulas, explains asymptotic freedom and s
 
 ### 7. Key checks and limits
 
-**Derivation snapshot.** The running of the colour coupling is $\alpha_s(\mu)=\alpha_s(\mu_0)/[1+\tfrac{b_0\alpha_s(\mu_0)}{2\pi}\ln(\mu/\mu_0)]$, which tends to zero as $\mu\to\infty$; the scale at which the denominator vanishes in the extrapolation to low scales defines $\Lambda_{\mathrm{QCD}}$ through dimensional transmutation, so $\Lambda_{\mathrm{QCD}}$ is not a parameter but a derived scale. The running of the electric coupling is $\alpha(\mu)=\alpha(\mu_0)/[1-\tfrac{b_{\mathrm{em}}\alpha(\mu_0)}{2\pi}\ln(\mu/\mu_0)]$, so $\alpha$ increases at short distances and would reach a Landau pole at exponentially high scales if the one-loop formula were valid there.
+**Derivation snapshot.** The running of the colour coupling is $\alpha_s(\mu)=\alpha_s(\mu_0)/[1+\tfrac{b_0\alpha_s(\mu_0)}{2\pi}\ln(\mu/\mu_0)]$, which tends to zero as $\mu\to\infty$; the scale at which the denominator vanishes in the extrapolation to low scales defines $\Lambda_{\mathrm{QCD}}$ through dimensional transmutation, so $\Lambda_{\mathrm{QCD}}$ is not a parameter but a derived scale. The running of the electric coupling is $2\pi\alpha_u(\mu)=2\pi\alpha_u(\mu_0)/[1-\tfrac{b_{\mathrm{em}}2\pi\alpha_u(\mu_0)}{2\pi}\ln(\mu/\mu_0)]$, so $2\pi\alpha_u$ increases at short distances and would reach a Landau pole at exponentially high scales if the one-loop formula were valid there.
 
 **Counting check.** The colour coupling decreases with $\mu$ because $b_0=7>0$; the electric coupling increases because $b_{\mathrm{em}}=32/3>0$. $\Lambda_{\mathrm{QCD}}$ is the dimensionally transmuted scale where the colour coupling becomes strong.
 
@@ -57,7 +57,7 @@ The full article writes both running formulas, explains asymptotic freedom and s
 **Place in the category.** The coefficients are computed in The One-Loop Coefficient. The effective descriptions are in The Effective Theory of QCD+QED and The Threshold Scales. The parent limits are obtained by setting the other coupling to zero, and the boundary statements above identify which fields and parameters are deleted.
 
 ## Five-Sentence Summary
-Positive $b_0=7$ makes $\alpha_s$ decrease logarithmically at high energy, explaining asymptotic freedom and the parton model. The same running generates $\Lambda_{\mathrm{QCD}}$ by dimensional transmutation from $g_s$. Positive $b_{\mathrm{em}}=32/3$ makes $\alpha$ increase logarithmically, so the photon remains weakly coupled and long-ranged. Only the nine fermion masses act as thresholds; there are no weak or scalar thresholds. The two couplings run independently with opposite signs and no claimed unification.
+Positive $b_0=7$ makes $\alpha_s$ decrease logarithmically at high energy, explaining asymptotic freedom and the parton model. The same running generates $\Lambda_{\mathrm{QCD}}$ by dimensional transmutation from $g_s$. Positive $b_{\mathrm{em}}=32/3$ makes $2\pi\alpha_u$ increase logarithmically, so the photon remains weakly coupled and long-ranged. Only the nine fermion masses act as thresholds; there are no weak or scalar thresholds. The two couplings run independently with opposite signs and no claimed unification.
 
 ## The One-Sentence Version
 The one-loop coefficients make colour asymptotically free and generate $\Lambda_{\mathrm{QCD}}$, while electricity is screened and stays long-ranged.

@@ -34,7 +34,7 @@ even at $g=2$. It is not a claim that the two forms are two theories; they are o
 projections.
 
 **Standing.** The density is $\mathcal L^{(4)}$: eight lines, forty-nine rows, nineteen parameters. The parameters
-used are $\alpha=0.007297$, $m_e=1.670\times10^{-23}$ and the gyromagnetic ratio $g=2$ at the tree level. The value assumed is
+used are $\alpha_u=1.161410\times10^{-3}$, $m_e=1.670\times10^{-23}$ and the gyromagnetic ratio $g=2$ at the tree level. The value assumed is
 the hydrogen fine-structure splitting $1.473\times10^{-33}$, which is $1.470\times10^{-33}$.
 
 ## Squaring the Dirac Operator
@@ -137,8 +137,8 @@ spin-one-half carrier. A reader who counts only one of them gets a coefficient t
 is the commonest error with this term, and it is why the article prints the coefficient in one place and refers to
 it.
 
-**The magnitude in hydrogen.** With $V=-Z\alpha/r$ the coefficient gives a $2P$ splitting of
-$\alpha^{4}m_e/{32}$, which is $1.470\times10^{-33}$, or $1.473\times10^{-33}$. That is the number the next section compares
+**The magnitude in hydrogen.** With $V=-Z\alpha_u/r$ the coefficient gives a $2P$ splitting of
+$(2\pi\alpha_u)^{4}m_e/{32}$, which is $1.470\times10^{-33}$, or $1.473\times10^{-33}$. That is the number the next section compares
 with the measurement, and it is the corner's remainder for a spin-one-half carrier in a Coulomb field.
 
 ## The Measurement
@@ -195,7 +195,7 @@ at $\tfrac12$ the $2P$ splitting is $1.473\times10^{-33}$, which is the measured
 spin precession without the Thomas half, $g-1=1$ — it is $2.946\times10^{-33}$, exactly twice, and the measurement
 excludes it at once. With the coefficient at $(g-2)/2=1.16\times10^{-3}$ it would be $3.378\times10^{-36}$, a factor
 $4.3\times10^{2}$ too small. The measurement also resolves the anomaly's own contribution,
-$1.473\times10^{-33}\times1.16\times10^{-3}=1.703\times10^{-36}$, so the same line fixes the half and measures $\alpha$.
+$1.473\times10^{-33}\times1.16\times10^{-3}=1.703\times10^{-36}$, so the same line fixes the half and measures $2\pi\alpha_u$.
 
 ## The Refusal
 
@@ -235,4 +235,4 @@ thing this article adds is that ratio and that exclusion.
 
 - [The Covariant Derivative and Connection in Biquaternionic Form](../articles_physics/the-covariant-derivative-and-connection-in-biquaternionic-form.html). The commutator of two covariant derivatives, in its original setting.
 - [Nine Carriers Have a Thomas Half and Three Do Not: The Corner That Needs a Rest Frame](../articles_physics/nine-carriers-have-a-thomas-half-and-three-do-not-the-corner-that-needs-a-rest-frame.html). The domain of the half.
-- [The Corner's Error Bar Is Its Best Measurement: $a_e=\alpha/2\pi$ at $99.85\%$](../articles_physics/the-corner-s-error-bar-is-its-best-measurement-a-e-equals-alpha-over-two-pi.html). The anomaly that sits beside the half.
+- [The Corner's Error Bar Is Its Best Measurement: $a_e=\alpha_u$ at $99.85\%$](../articles_physics/the-corner-s-error-bar-is-its-best-measurement-a-e-equals-alpha-over-two-pi.html). The anomaly that sits beside the half.

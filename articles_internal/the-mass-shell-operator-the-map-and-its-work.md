@@ -33,7 +33,7 @@ $$
 \mathcal{M}(\tilde Q_{\Phi})=-E^{2}+\vec p^{\,2}+m^{2}.
 $$
 
-The numerator is the residual of the dispersion relation, and the operator is that residual with the two terms carrying one dimension, $\mathrm{M}^{2}\,\mathrm{L}^{2}\,\mathrm{T}^{-2}$. It is central, so it multiplies every component of a field by the same number and commutes with the two sectors.
+The numerator is the residual of the dispersion relation, and the operator is that residual with the two terms carrying the dimension of an energy squared. It is central, so it multiplies every component of a field by the same number and commutes with the two sectors.
 
 **The two slots are of different kinds.** A parameter is not a variable, and the semicolon is the corpus's way of saying so.
 
@@ -150,7 +150,7 @@ $$
 
 so the familiar $\frac{1}{2E}$ is a Jacobian and not a convention. **Invariance is inherited from the level set.** The map depends on the element only through $N(\tilde Q_{\Phi})$, and $\mathcal{M}=0$ is one equation in the four coefficients, so the set it cuts is the hyperboloid on which the interval takes its fixed value and the measure carried on that set is the hyperboloid's own, not a frame-dependent density. The invariant-measure article constructs it as the homogeneous-space measure of the shell and records the $\frac{1}{2E}$ as the Jacobian of the delta function.
 
-**The dimension of the delta function is the inverse of the map's.** $\mathcal{M}$ carries $\mathrm{M}^{2}\,\mathrm{L}^{2}\,\mathrm{T}^{-2}$, so $\delta(\mathcal{M})$ carries the inverse, and the product with $d^{4}p$ is dimensionless in the standard normalization. A delta function of a bare norm symbol would have the same dimension and no defined argument; the dimension check alone does not catch the error, which is why the argument must be written.
+**The dimension of the delta function is the inverse of the map's.** $\mathcal{M}$ carries the dimension of an energy squared, so $\delta(\mathcal{M})$ carries its inverse, and the product with $d^{4}p$ is dimensionless in the standard normalization. A delta function of a bare norm symbol would have the same dimension and no defined argument; the dimension check alone does not catch the error, which is why the argument must be written.
 
 ## Use 4: The Determinant, the Effective Action and the Thermal Free Energy
 

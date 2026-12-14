@@ -7,7 +7,7 @@
 
 $$
 \boxed{\;
-\beta(\alpha)\Big|_{\varepsilon_{\mathrm{cls}}\to0}=0,
+\beta(2\pi\alpha_u)\Big|_{\varepsilon_{\mathrm{cls}}\to0}=0,
 \qquad
 \gamma_m\Big|_{\varepsilon_{\mathrm{cls}}\to0}=0,
 \qquad
@@ -23,10 +23,10 @@ $$
 
 | slot | full theory | corner | kind of zero |
 |---|---|---|---|
-| $\beta$ | $\frac{2}{3\pi}\sum Q^{2}\alpha^{2}$ | $0$ | a power of $\frac{1}{2\pi}$ |
-| $\gamma_m$ | $3\alpha/2\pi$ | $0$ | a power of $\frac{1}{2\pi}$ |
+| $\beta$ | $\frac{2}{3\pi}\sum Q^{2}(2\pi\alpha_u)^{2}$ | $0$ | a power of $\frac{1}{2\pi}$ |
+| $\gamma_m$ | $3\alpha_u$ | $0$ | a power of $\frac{1}{2\pi}$ |
 | widths | loop amplitudes | $0$ | no quanta in the final state |
-| anomaly | $e^{2}/4\pi^{2}$, exact | absent | the triangle does not exist |
+| anomaly | $2\alpha_u$, exact | absent | the triangle does not exist |
 
 The first two vanish because they are loops: the loop expansion is an expansion in $\frac{1}{2\pi}$ and the corner keeps the zeroth term. The widths vanish because every one of them ends in a set of quanta the corner does not have. The fourth is not a zero of the same kind.
 
@@ -35,10 +35,10 @@ The first two vanish because they are loops: the loop expansion is an expansion 
 The axial divergence is
 
 $$
-\partial_\mu j^{\mu}_{5}=\frac{e^{2}}{4\pi^{2}}F_{\mu\nu}\tilde F_{\mu\nu}+2im_f\bar\psi\mathsf{V}_{\mathrm{vol}}\psi ,
+\partial_\mu j^{\mu}_{5}=2\alpha_uF_{\mu\nu}\tilde F_{\mu\nu}+2im_f\bar\psi\mathsf{V}_{\mathrm{vol}}\psi ,
 $$
 
-and the coefficient $e^{2}/4\pi^{2}$ is the whole of the anomaly, fixed by the triangle's topology, exact at one loop. It is not the first term of a series the corner is truncating: it exists only when the triangle exists. The triangle's fermion line is closed through both energy signs, so the corner has the branch as a solution and not as a loop. It can be told the number and use it; it can derive none of it.
+and the coefficient $2\alpha_u$ is the whole of the anomaly, fixed by the triangle's topology, exact at one loop. It is not the first term of a series the corner is truncating: it exists only when the triangle exists. The triangle's fermion line is closed through both energy signs, so the corner has the branch as a solution and not as a loop. It can be told the number and use it; it can derive none of it.
 
 ### 3. The operational content
 
@@ -46,7 +46,7 @@ The corner's diagrams are trees: two propagators, one vertex, and the scalar's c
 
 ### 4. The mismatch with the measurement
 
-The measured $\alpha^{-1}$ moves from $137.036$ to $127.95$ between $m_e$ and $M_Z$, a shift of $9.09$. The corner predicts the same value at both ends. The discrepancy is seven per cent in $\alpha$: the corner's largest single error, and one that is visible only because the measurement is precise.
+The measured $\alpha_u^{-1}$ moves from $861.023$ to $803.934$ between $m_e$ and $M_Z$, a shift of $9.09$. The corner predicts the same value at both ends. The discrepancy is seven per cent in $2\pi\alpha_u$: the corner's largest single error, and one that is visible only because the measurement is precise.
 
 ### 5. No regulator, no counterterm, no scale
 
@@ -54,7 +54,7 @@ $Z_1=Z_2=Z_3=1$ and $\delta m=0$. The classical Maxwell stress is traceless and 
 
 ### 6. The restoration is one move
 
-Restoring $\frac{1}{2\pi}$ fills all four slots at once: $\beta=\frac{2}{3\pi}\sum Q^{2}\alpha^{2}=1.13\times10^{-5}$ at $m_e$, $\gamma_m=3\alpha/2\pi=3.48\times10^{-3}$, the widths, and the anomaly. The emptiness is a property of the coordinate, not of the density. And it is not transferable: corner 2 keeps the loop, so its $\beta$ slot is full and only its anomaly slot is carry-only.
+Restoring $\frac{1}{2\pi}$ fills all four slots at once: $\beta=\frac{2}{3\pi}\sum Q^{2}(2\pi\alpha_u)^{2}=1.13\times10^{-5}$ at $m_e$, $\gamma_m=3\alpha_u=3.48\times10^{-3}$, the widths, and the anomaly. The emptiness is a property of the coordinate, not of the density. And it is not transferable: corner 2 keeps the loop, so its $\beta$ slot is full and only its anomaly slot is carry-only.
 
 ### 7. Where the three zeros come from
 
@@ -67,8 +67,8 @@ All three are loop residues: $\beta$ from the photon self-energy at zero momentu
 | $\beta$ | $0$ | $b=\frac{2}{3\pi}\sum_fQ_f^{2}$ set to zero |
 | $\gamma_m$ | $0$ | the mass does not run |
 | width | $0$ | the electron is stable in QED |
-| $a_e$ | $\alpha/2\pi=1.1614\times10^{-3}$ | carried, not computed |
-| anomaly | $e^{2}/4\pi^{2}$ | carried, not computed |
+| $a_e$ | $\alpha_u=1.1614\times10^{-3}$ | carried, not computed |
+| anomaly | $2\alpha_u$ | carried, not computed |
 
 ## What the Article Does Not Claim
 
@@ -80,10 +80,10 @@ All three are loop residues: $\beta$ from the photon self-energy at zero momentu
 ## Five-Sentence Summary
 
 1. The beta function, the anomalous dimension and the widths are zero at the corner because they are loop or quanta objects.
-2. The anomaly's slot is empty because the triangle is absent, although its coefficient $e^{2}/4\pi^{2}$ is exact.
+2. The anomaly's slot is empty because the triangle is absent, although its coefficient $2\alpha_u$ is exact.
 3. The corner's diagrams are trees, and its cross sections carry no scale logarithm.
 4. $e$ is the Lagrangian's $e$ at every scale, and no counterterm, regulator or scale is needed.
-5. The price is that the whole measured running, $9.09$ in $\alpha^{-1}$, is the corner's largest visible error.
+5. The price is that the whole measured running, $9.09$ in $\alpha_u^{-1}$, is the corner's largest visible error.
 
 ## One-Sentence Version
 

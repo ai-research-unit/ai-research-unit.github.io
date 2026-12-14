@@ -163,10 +163,10 @@ For a single particle the total energy of the field is its **effective mass**, s
 The fourth-power scaling suggests a comparison with a mass formula, and the one the source uses is **Barut's leptonic formula** (1979). It is external: it is not derived from any of the systems above, it is an empirical fit, and it has the form
 
 $$
-M(N) = M_e\left(1 + \tfrac{3}{2}\,\alpha^{-1}\sum_{n=0}^{N} n^4\right),
+M(N) = M_e\left(1 + \tfrac{3}{2}\,\alpha_u^{-1}\sum_{n=0}^{N} n^4\right),
 $$
 
-where $\alpha$ is the fine-structure constant, $M_e$ the electron mass, and $N=0,1,2,\dots$ a new quantum number counting the leptons of the chain $e,\mu,\tau,\dots$. The increment from one lepton to the next is a quantised self-energy of magnitude $\tfrac{3}{2}\alpha^{-1}M_e  N^4$, proportional to the **fourth power** of the quantum number — the same fourth power that the Petiau Hamiltonian carries. Read against the data, the formula gives the following.
+where $2\pi\alpha_u$ is the fine-structure constant, $M_e$ the electron mass, and $N=0,1,2,\dots$ a new quantum number counting the leptons of the chain $e,\mu,\tau,\dots$. The increment from one lepton to the next is a quantised self-energy of magnitude $\tfrac{3}{2}\alpha_u^{-1}M_e  N^4$, proportional to the **fourth power** of the quantum number — the same fourth power that the Petiau Hamiltonian carries. Read against the data, the formula gives the following.
 
 | $N$ | lepton | Barut's formula | measured |
 |---|---|---|---|
@@ -216,7 +216,7 @@ Empirical, and not a framework result. Barut's leptonic formula and its quark ex
 
 2. The quantisation of $\mu$. Petiau's quantisation of the proper mass comes from the periodic-orbit structure of the nonlinear system. Whether that structure can be stated inside $\mathbb{B}$ — as a condition on the elliptic modulus, on an idempotent, or on a topological invariant of the solution — is not settled, and the corpus records only the shape of the result.
 
-3. The $n^4$ contact. Whether the fourth-power scaling of the Petiau Hamiltonian and the fourth-power increment of Barut's formula are two faces of one mechanism, or two unrelated quartics, is the source's speculation and remains a speculation. A derivation would have to produce the increment coefficient $\tfrac{3}{2}\alpha^{-1}$ from the closed system, which nothing in the corpus does.
+3. The $n^4$ contact. Whether the fourth-power scaling of the Petiau Hamiltonian and the fourth-power increment of Barut's formula are two faces of one mechanism, or two unrelated quartics, is the source's speculation and remains a speculation. A derivation would have to produce the increment coefficient $\tfrac{3}{2}\alpha_u^{-1}$ from the closed system, which nothing in the corpus does.
 
 4. The moduli assignment. The assignment of the harmonic and equianharmonic moduli to leptons and quarks is a choice. Whether the closed system selects the exceptional moduli — rather than admitting them among many — would be the test, and it is not made.
 
@@ -242,7 +242,7 @@ The two projectors $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u_{\mathrm
 
 The biquaternion framework carries a definite line of work on mass, and this article states it with its parts separated. The **Lanczos** system $\tilde\nabla_\Phi\tilde Q_1=m\tilde Q_2$, $\tilde\nabla_\Phi\tilde Q_2=m\tilde Q_1$ is Maxwell's equation with a feedback, and it is strictly equivalent to a massive spin-$\frac{1}{2}$ equation; the **Einstein–Mayer** system $\tilde\nabla_\Phi\tilde Q_1=\tilde Q_2\tilde m_{\mathrm{fld}}^{*}$, $\tilde\nabla_\Phi\tilde Q_2=\tilde Q_1\tilde m_{\mathrm{fld}}$ promotes the scalar mass to a biquaternion $\tilde m_{\mathrm{fld}}$, so that the second-order equations become eigenvalue equations for the mass, with mass-squared operators $\tilde m_{\mathrm{fld}}\tilde m_{\mathrm{fld}}^{*}$ for $\tilde Q_1$ and $\tilde m_{\mathrm{fld}}^{*}\tilde m_{\mathrm{fld}}$ for $\tilde Q_2$; the two eigenvalues are the two masses of a doublet, equal when $\tilde m_{\mathrm{fld}}$ is a real scalar (the proton–neutron case), split with one massless mode when $\tilde m_{\mathrm{fld}}$ is a Hermitian idempotent or, more generally, a singular biquaternion (the electron–neutrino skeleton), the general case being controlled by $\det\mathsf{M}_2(\tilde m_{\mathrm{fld}}\tilde m_{\mathrm{fld}}^{*})=|\langle\tilde m_{\mathrm{fld}}\rangle_{\natural}|^2$. The **Petiau** system $\tilde\nabla_\Phi\tilde Q_1=\tilde Q_2\tilde Q_3$, $\tilde\nabla_\Phi\tilde Q_2=\tilde Q_1\tilde Q_3$, $\tilde\nabla_\Phi\tilde Q_3=\tilde Q_1\tilde Q_2$ closes the system by giving the mass field its own equation, at the cost of nonlinearity, and reduces exactly to Lanczos when $\tilde Q_3$ is constant. Its solutions are the **double-periodic Petiau waves**, built from elliptic functions, interpolating between de Broglie waves at modulus $k=0$ and solitons at $k=1$, with quantised amplitude and proper mass and with the quartic Hamiltonian $H=C_0\mu^4k^2$.
 
-The empirical side is kept separate: **Barut's** formula $M(N)=M_e\bigl(1+\tfrac{3}{2}\alpha^{-1}\sum_{n=0}^{N}n^4\bigr)$ fits the lepton data to a few parts in $10^3$, matches the quartically-scaling Petiau Hamiltonian in shape, and is explained by the source as a moduli ratio $[\sin(\pi/4)/\sin(\pi/12)]^2=7.464$ between the harmonic and equianharmonic elliptic cases — a speculation the source itself labels as such, and one that predicts a fourth lepton the data exclude. The framework derives no mass value; what it supplies is a structure in which the mass is a field with an equation, the masses of a doublet are the eigenvalues of a biquaternion, and the spectrum problem becomes a nonlinear one. That is the article's result, and the mass values remain, as before, outside the algebra.
+The empirical side is kept separate: **Barut's** formula $M(N)=M_e\bigl(1+\tfrac{3}{2}\alpha_u^{-1}\sum_{n=0}^{N}n^4\bigr)$ fits the lepton data to a few parts in $10^3$, matches the quartically-scaling Petiau Hamiltonian in shape, and is explained by the source as a moduli ratio $[\sin(\pi/4)/\sin(\pi/12)]^2=7.464$ between the harmonic and equianharmonic elliptic cases — a speculation the source itself labels as such, and one that predicts a fourth lepton the data exclude. The framework derives no mass value; what it supplies is a structure in which the mass is a field with an equation, the masses of a doublet are the eigenvalues of a biquaternion, and the spectrum problem becomes a nonlinear one. That is the article's result, and the mass values remain, as before, outside the algebra.
 
 ## Summary of Notation
 
@@ -268,8 +268,8 @@ The empirical side is kept separate: **Barut's** formula $M(N)=M_e\bigl(1+\tfrac
 | $k\in[0,1]$ | Modulus; $k=0$ de Broglie, $k=1$ soliton |
 | $\mu$ | Proper mass of the Petiau field |
 | $H=C_0\mu^4k^2$ | Petiau Hamiltonian (source) |
-| $M(N)=M_e(1+\tfrac{3}{2}\alpha^{-1}\sum_{n=0}^{N}n^4)$ | Barut's empirical leptonic formula |
-| $\alpha\approx1/137$ | Fine-structure constant |
+| $M(N)=M_e(1+\tfrac{3}{2}\alpha_u^{-1}\sum_{n=0}^{N}n^4)$ | Barut's empirical leptonic formula |
+| $\alpha_u\approx1/861.023$ | Fine-structure constant |
 | $[\sin(\pi/4)/\sin(\pi/12)]^2=7.464$ | Harmonic-to-equianharmonic moduli ratio (source) |
 | $\langle\tilde{Q}_1,\tilde{Q}_2\rangle_{*}$ | the general plain bilinear form, the scalar part of the general plain bilinear product, $\mathrm{Sc}(\tilde{Q}_1\tilde{Q}_2)$ |
 | $\langle\tilde{Q}_1,\tilde{Q}_2\rangle_{*}$ | the general plain sesquilinear form, $\mathrm{Sc}(\tilde{Q}_1\tilde{Q}_2^{*})$; on the diagonal $\langle\tilde{Q}_2,\tilde{Q}_2\rangle_{*}=\sum_{\imath}\lvert Q_{2\imath}\rvert^{2}$ |

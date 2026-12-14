@@ -9,7 +9,7 @@ $$
 \boxed{\;
 2m_e=3.34\times10^{-23},
 \qquad
-(Z\alpha)^{2}=5.3\times10^{-5}\ \text{below},
+(2\pi Z\alpha_u)^{2}=5.3\times10^{-5}\ \text{below},
 \qquad
 \text{no expansion above}
 \;}

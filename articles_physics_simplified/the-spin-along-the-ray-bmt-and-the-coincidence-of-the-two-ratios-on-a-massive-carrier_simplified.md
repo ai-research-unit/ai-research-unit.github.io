@@ -3,7 +3,7 @@
 ----> <a href="../articles_physics/the-spin-along-the-ray-bmt-and-the-coincidence-of-the-two-ratios-on-a-massive-carrier.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** The spin's transport along the eikonal ray is the BMT equation. The ratio of the spin's relative precession to the momentum's rotation is $g/2-1$, and on a massive carrier it coincides with the massless helicity's ratio, zero, exactly at $g=2$. One loop breaks the coincidence by $g-2=\alpha/\pi=2.32\times10^{-3}$. The title's other coincidence is kinematical: the de Broglie relation ties $\varepsilon_{\mathrm{ad}}$ to $v$, so the short-wavelength limit on a massive carrier is the ultra-relativistic limit.
+**Claim.** The spin's transport along the eikonal ray is the BMT equation. The ratio of the spin's relative precession to the momentum's rotation is $g/2-1$, and on a massive carrier it coincides with the massless helicity's ratio, zero, exactly at $g=2$. One loop breaks the coincidence by $g-2=2\alpha_u=2.32\times10^{-3}$. The title's other coincidence is kinematical: the de Broglie relation ties $\varepsilon_{\mathrm{ad}}$ to $v$, so the short-wavelength limit on a massive carrier is the ultra-relativistic limit.
 
 $$
 \boxed{\;
@@ -11,9 +11,9 @@ $$
 \qquad
 g=2\ \text{makes the relative ratio }0,
 \qquad
-g-2=\frac{\alpha}{\pi},
+g-2=2\alpha_u,
 \qquad
-a_e=\frac{\alpha}{2\pi}=1.1614\times10^{-3}
+a_e=\alpha_u=1.1614\times10^{-3}
 \;}
 $$
 
@@ -34,9 +34,9 @@ For a massive particle with $g=2$ the relative ratio $g/2-1$ is zero: the spin f
 ### 4. The breaking
 
 $$
-g-2=\frac{\alpha}{\pi}=2.32\times10^{-3},
+g-2=2\alpha_u=2.32\times10^{-3},
 \qquad
-a_e=\frac{g-2}{2}=\frac{\alpha}{2\pi}=1.1614\times10^{-3},
+a_e=\frac{g-2}{2}=\alpha_u=1.1614\times10^{-3},
 \qquad
 \text{precession per orbit}=a_e.
 $$
@@ -49,11 +49,11 @@ A stored muon precesses at the anomalous rate $a_\mu eB/m_\mu$, and the frequenc
 
 ### 6. The velocity coincidence
 
-On a massive carrier $\lambda=2\pi/(\gamma mv)$ with $\gamma=\cosh\theta_{\mathrm{rap}}$, $v=\tanh\theta_{\mathrm{rap}}$, so $\varepsilon_{\mathrm{ad}}=1/(pL)=(\lambda_{m_e}/(2\pi L))\,1/(\sinh\theta_{\mathrm{rap}})=Z\alpha\,1/(\sinh\theta_{\mathrm{rap}})$ for a Coulomb centre. At $\theta_{\mathrm{rap}}=0$, $\gamma=1$, the eikonal parameter exceeds $Z\alpha$; it falls below only as $\sinh\theta_{\mathrm{rap}}$ exceeds $1$. The short-wavelength parameter is therefore a velocity parameter, and on a massless carrier the two collapse into $v=1$.
+On a massive carrier $\lambda=2\pi/(\gamma mv)$ with $\gamma=\cosh\theta_{\mathrm{rap}}$, $v=\tanh\theta_{\mathrm{rap}}$, so $\varepsilon_{\mathrm{ad}}=1/(pL)=(\lambda_{m_e}/(2\pi L))\,1/(\sinh\theta_{\mathrm{rap}})=2\pi Z\alpha_u\,1/(\sinh\theta_{\mathrm{rap}})$ for a Coulomb centre. At $\theta_{\mathrm{rap}}=0$, $\gamma=1$, the eikonal parameter exceeds $2\pi Z\alpha_u$; it falls below only as $\sinh\theta_{\mathrm{rap}}$ exceeds $1$. The short-wavelength parameter is therefore a velocity parameter, and on a massless carrier the two collapse into $v=1$.
 
 ### 7. The spin's place in the corner
 
-The spin's transport is a correction to the eikonal's leading phase, and its size is $\alpha/\pi$, smaller than the corner's remainder $Z\alpha=7.3\times10^{-3}$. The spin's transport is not the corner's limiting error, and the article records the comparison.
+The spin's transport is a correction to the eikonal's leading phase, and its size is $2\alpha_u$, smaller than the corner's remainder $2\pi Z\alpha_u=7.3\times10^{-3}$. The spin's transport is not the corner's limiting error, and the article records the comparison.
 
 ## The Precession
 
@@ -61,7 +61,7 @@ The spin's transport is a correction to the eikonal's leading phase, and its siz
 |---|---|
 | leading rate | the field's, along the orbit |
 | Thomas correction | order $\varepsilon_{\mathrm{ad}}$ relative |
-| anomaly's share | order $\alpha$ relative |
+| anomaly's share | order $2\pi\alpha_u$ relative |
 | coincidence | $\varepsilon_{\mathrm{ad}}=v$ at $\gamma=1$ |
 | failure | fields near $B_{\mathrm c}=4.4\times10^{9}$ T |
 
@@ -81,15 +81,15 @@ At $\gamma=1$ the small-wavelength parameter equals $v$, so the eikonal's expans
 1. The spin is transported along the eikonal ray by the BMT equation, with relative precession $(g/2-1)$ times the bending.
 2. A massless carrier has helicity ratio exactly one; a massive carrier with $g=2$ has the same ratio in its rest frame.
 3. The coincidence of the two ratios holds exactly at $g=2$ and is the Dirac equation's minimal structure.
-4. One loop breaks it by $g-2=\alpha/\pi=2.32\times10^{-3}$, i.e. $a_e=1.1614\times10^{-3}$ of a turn per turn.
-5. The breaking is the anomaly, its measurement the stored-muon precession, and the corner's short-wavelength parameter is on a massive carrier a velocity parameter, $\varepsilon_{\mathrm{ad}}=Z\alpha\,1/(\sinh\theta_{\mathrm{rap}})$.
+4. One loop breaks it by $g-2=2\alpha_u=2.32\times10^{-3}$, i.e. $a_e=1.1614\times10^{-3}$ of a turn per turn.
+5. The breaking is the anomaly, its measurement the stored-muon precession, and the corner's short-wavelength parameter is on a massive carrier a velocity parameter, $\varepsilon_{\mathrm{ad}}=2\pi Z\alpha_u\,1/(\sinh\theta_{\mathrm{rap}})$.
 
 ## One-Sentence Version
 
-The spin along the ray precesses at $g/2$ times the orbit's rate, the relative ratio $g/2-1$ vanishing exactly at $g=2$ where the massive carrier's helicity matches the massless one, and one loop breaks that coincidence by $g-2=\alpha/\pi$.
+The spin along the ray precesses at $g/2$ times the orbit's rate, the relative ratio $g/2-1$ vanishing exactly at $g=2$ where the massive carrier's helicity matches the massless one, and one loop breaks that coincidence by $g-2=2\alpha_u$.
 
 ## What This Simplification Omits
 
 - The conventions preamble, the chain's links, the straight- and curved-ray solutions, the five applications, the fifteen-item checks list, the notation table and the further reading.
 
-Kept: the BMT transport and the two ratios; the velocity coincidence; the massless ratio; the $g=2$ coincidence; the loop breaking and its numbers; the muon/beam observables; the spin's place against $Z\alpha$.
+Kept: the BMT transport and the two ratios; the velocity coincidence; the massless ratio; the $g=2$ coincidence; the loop breaking and its numbers; the muon/beam observables; the spin's place against $2\pi Z\alpha_u$.

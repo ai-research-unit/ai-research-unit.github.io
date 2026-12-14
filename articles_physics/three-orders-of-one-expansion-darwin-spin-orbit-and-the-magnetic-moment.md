@@ -25,7 +25,7 @@ H=\frac{p^{2}}{2m}-\frac{p^{4}}{8m^{3}}
 +\frac{e}{4m^{2}}\boldsymbol\sigma\cdot(\mathbf E\times\mathbf p)
 +\cdots,
 \qquad
-\frac{\text{order }1/m^{2}}{\text{order }1/m}\sim(Z\alpha)^{2}
+\frac{\text{order }1/m^{2}}{\text{order }1/m}\sim(2\pi Z\alpha_u)^{2}
 \;}
 $$
 
@@ -36,9 +36,9 @@ measurement sits at which order.
 
 We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 
-**Standing.** The charge is $e$, the mass $m_e=1.6698\times10^{-23}$, and the expansion parameter is $v\sim Z\alpha$. The
-orders differ by one factor of $(v)^{2}=(Z\alpha)^{2}=5.3\times10^{-5}$ each, because the expansion is in powers of
-$p/m$ and the momenta are atomic. The fine-structure scale is $(Z\alpha)^{4}m_e=4.7381\times10^{-32}$, the
+**Standing.** The charge is $e$, the mass $m_e=1.6698\times10^{-23}$, and the expansion parameter is $v\sim 2\pi Z\alpha_u$. The
+orders differ by one factor of $(v)^{2}=(2\pi Z\alpha_u)^{2}=5.3\times10^{-5}$ each, because the expansion is in powers of
+$p/m$ and the momenta are atomic. The fine-structure scale is $(2\pi Z\alpha_u)^{4}m_e=4.7381\times10^{-32}$, the
 $2P$ splitting is one thirty-second of it, $1.4704\times10^{-33}$, and the Lamb splitting is
 $1.4280\times10^{-34}$.
 
@@ -49,13 +49,13 @@ structures at the orders listed.
 
 **The $1/m$ term.** The magnetic term $\frac{e}{2m}\boldsymbol\sigma\cdot\mathbf B$ is the lowest-order spin
 interaction. It is the term that survives the non-relativistic limit at leading order, and its coefficient is
-$c_F=1+\alpha/\pi$ at one loop. In the expansion of the energy in powers of $1/m$, it is the leading spin term.
+$c_F=1+2\alpha_u$ at one loop. In the expansion of the energy in powers of $1/m$, it is the leading spin term.
 
 **The $1/m^{2}$ terms.** There are two: the Darwin term $\frac{e}{8m^{2}}\nabla\!\cdot\!\mathbf E$, which is a
 contact interaction at the origin, and the spin–orbit term
 $\frac{e}{4m^{2}}\boldsymbol\sigma\cdot(\mathbf E\times\mathbf p)$, which couples the spin to the orbital motion. Both
 are suppressed by one factor of $(v)^{2}$ relative to the magnetic term. The spin–orbit term's coefficient is
-$c_S$; the Darwin's is $c_D$; both equal one at tree level and receive $\alpha/\pi$ corrections at one loop.
+$c_S$; the Darwin's is $c_D$; both equal one at tree level and receive $2\alpha_u$ corrections at one loop.
 
 **The $1/m^{3}$ term.** The relativistic kinetic correction $-\frac{p^{4}}{8m^{3}}$ is the first correction to the
 kinetic energy. It carries no spin and no field, and it is suppressed by two factors of $(v)^{2}$ relative to the
@@ -74,20 +74,20 @@ power counting, and its coefficient has dimension $k$; the factor of $1/m^{k}$ i
 has one derivative on the spin and one on the field, the Darwin term has one divergence, the spin–orbit has two
 derivatives, and the relativistic kinetic has four.
 
-**The orders' ratios.** The ratio of a $1/m^{2}$ term to a $1/m$ term is of order $p/m\sim Z\alpha$ per derivative,
-so the ratio of the coefficients' contributions is $(Z\alpha)^{2}=5.3\times10^{-5}$; the ratio of the $1/m^{3}$ term
-to the $1/m$ term is $(Z\alpha)^{4}=2.8\times10^{-9}$. The three orders are therefore separated by two factors of
-$(Z\alpha)^{2}$, which is what makes them separately measurable in a sufficiently precise experiment.
+**The orders' ratios.** The ratio of a $1/m^{2}$ term to a $1/m$ term is of order $p/m\sim 2\pi Z\alpha_u$ per derivative,
+so the ratio of the coefficients' contributions is $(2\pi Z\alpha_u)^{2}=5.3\times10^{-5}$; the ratio of the $1/m^{3}$ term
+to the $1/m$ term is $(2\pi Z\alpha_u)^{4}=2.8\times10^{-9}$. The three orders are therefore separated by two factors of
+$(2\pi Z\alpha_u)^{2}$, which is what makes them separately measurable in a sufficiently precise experiment.
 
-**The loop's place.** The loop corrections sit inside the coefficients, not in new operators: $c_F-1=\alpha/\pi$,
-$c_D-1$ and $c_S-1$ contain $\frac{\alpha}{\pi}\ln(m_e/\mu)$. The loop is therefore not a fourth order; it is a
-modification of the three orders' coefficients, and its size $\alpha/\pi=2.32\times10^{-3}$ is larger than
-$(Z\alpha)^{2}=5.3\times10^{-5}$, which is why the one-loop terms must be kept even at the non-relativistic corner's
+**The loop's place.** The loop corrections sit inside the coefficients, not in new operators: $c_F-1=2\alpha_u$,
+$c_D-1$ and $c_S-1$ contain $2\alpha_u\ln(m_e/\mu)$. The loop is therefore not a fourth order; it is a
+modification of the three orders' coefficients, and its size $2\alpha_u=2.32\times10^{-3}$ is larger than
+$(2\pi Z\alpha_u)^{2}=5.3\times10^{-5}$, which is why the one-loop terms must be kept even at the non-relativistic corner's
 accuracy.
 
-**The remainder.** The corner's systematic error is $(Z\alpha)^{2}$ relative to the leading term for a general
+**The remainder.** The corner's systematic error is $(2\pi Z\alpha_u)^{2}$ relative to the leading term for a general
 observable, because the reduction truncates at $(v)^{2}$; for the energy, the three orders listed reach
-$(v)^{4}$, and the next term is $(v)^{6}=(Z\alpha)^{6}=1.5\times10^{-13}$. The article states both numbers and
+$(v)^{4}$, and the next term is $(v)^{6}=(2\pi Z\alpha_u)^{6}=1.5\times10^{-13}$. The article states both numbers and
 says which one is the corner's bar.
 
 ## The Field Equation
@@ -101,7 +101,7 @@ i\partial_0\tilde{Ξ}_{\mathrm{sp}}=\Bigl[-\frac{\mathbf D^{2}}{2m}-\frac{\mathb
 -c_S\frac{e}{4m^{2}}\boldsymbol\sigma\cdot(\mathbf E\times\mathbf D)\Bigr]\tilde{Ξ}_{\mathrm{sp}} .
 $$
 
-**What each order does to a level.** The $p^{4}$ term shifts every level by an amount of order $(Z\alpha)^{4}m_e$
+**What each order does to a level.** The $p^{4}$ term shifts every level by an amount of order $(2\pi Z\alpha_u)^{4}m_e$
 with an $n$- and $l$-dependent coefficient; the Darwin term shifts only the $s$-levels, because $\nabla\!\cdot\!\mathbf E$
 is a delta function at the origin for a point Coulomb source; the spin–orbit term splits each $l\neq0$ level into
 $j=l\pm\frac12$; the magnetic term splits the levels in an external field.
@@ -113,14 +113,14 @@ separated by the field dependence. The article's table is the pattern.
 
 ## The Solutions
 
-The solutions are the hydrogen levels at order $(Z\alpha)^{4}$, and the three orders contribute in a fixed
+The solutions are the hydrogen levels at order $(2\pi Z\alpha_u)^{4}$, and the three orders contribute in a fixed
 combination.
 
-**The Dirac expansion.** The exact Dirac Coulomb energy, expanded in $(Z\alpha)^{2}$, gives
+**The Dirac expansion.** The exact Dirac Coulomb energy, expanded in $(2\pi Z\alpha_u)^{2}$, gives
 
 $$
-E_{nj}=m_e-\frac{(Z\alpha)^{2}m_e}{2n^{2}}
--\frac{(Z\alpha)^{4}m_e}{2n^{3}}\Bigl(\frac{1}{j+\frac12}-\frac{3}{4n}\Bigr)+\cdots,
+E_{nj}=m_e-\frac{(2\pi Z\alpha_u)^{2}m_e}{2n^{2}}
+-\frac{(2\pi Z\alpha_u)^{4}m_e}{2n^{3}}\Bigl(\frac{1}{j+\frac12}-\frac{3}{4n}\Bigr)+\cdots,
 $$
 
 and the second correction is the sum of the three orders' contributions: the $p^{4}$ term, the Darwin term and the
@@ -128,7 +128,7 @@ spin–orbit term. Their sum is what the Dirac equation gives, and the decomposi
 it.
 
 **The $s$-level.** For $l=0$ the spin–orbit term vanishes and the Darwin term is non-zero; the $p^{4}$ term is
-non-zero. The $s$-level's $(Z\alpha)^{4}$ shift is the sum of two of the three orders.
+non-zero. The $s$-level's $(2\pi Z\alpha_u)^{4}$ shift is the sum of two of the three orders.
 
 **The $p$-level.** For $l\neq0$ the Darwin term vanishes and the spin–orbit term is non-zero. The $p$-level's shift
 is the sum of the other two.
@@ -136,18 +136,18 @@ is the sum of the other two.
 **The fine structure.** The difference between the $p$-levels' two $j$ values is pure spin–orbit (the $p^{4}$ and
 Darwin terms are $j$-independent for fixed $l$). That is why the fine-structure splitting isolates $c_S$ better than
 any other measurement: the other two orders cancel in the difference. The $2P$ splitting is
-$\frac{1}{32}(Z\alpha)^{4}m_e=1.4704\times10^{-33}$.
+$\frac{1}{32}(2\pi Z\alpha_u)^{4}m_e=1.4704\times10^{-33}$.
 
 **The Lamb shift.** The $2S_{1/2}$–$2P_{1/2}$ difference is not pure spin–orbit, because the Dirac equation makes
 the two levels degenerate. The difference is the Lamb shift, and its leading term is the loop's
-$(Z\alpha)^{5}\ln$ term, with the Darwin coefficient's deviation from one as one of its parts.
+$(2\pi Z\alpha_u)^{5}\ln$ term, with the Darwin coefficient's deviation from one as one of its parts.
 
 ## The Applications
 
 The three orders are applied three ways, and each application is a measurement of one order.
 
 **The anomalous moment.** A single electron in a Penning trap measures the $1/m$ coefficient to twelve digits:
-$a_e=\alpha/2\pi=1.1614\times10^{-3}$. No other order contributes to the spin frequency at that precision.
+$a_e=\alpha_u=1.1614\times10^{-3}$. No other order contributes to the spin frequency at that precision.
 
 **The fine structure.** The $2P_{3/2}$–$2P_{1/2}$ splitting measures the $1/m^{2}$ spin–orbit coefficient, and the
 $1S$–$2S$ difference measures the combination of $p^{4}$ and Darwin. The two together separate the $1/m^{2}$ and
@@ -175,7 +175,7 @@ the reason the article can treat the three orders together.
 
 **The chain's test.** The chain's prediction is a set of level shifts with coefficients $1$, $1/8$ and $-1/8$, and the
 test is that the measured splittings reproduce the ratios. The ratios are the corner's content; the overall scale is
-$(Z\alpha)^{2}$ and is not.
+$(2\pi Z\alpha_u)^{2}$ and is not.
 
 ## Neighbouring Objects, Deformations and Branches Not Taken
 
@@ -194,8 +194,8 @@ the same numbers and loses the operator language, and it is the branch the corpu
 The corner takes the other, and the price is the truncation the article has priced.
 
 **The contrast with the Lamb shift.** The three operators shift levels by amounts fixed by the Coulomb
-wavefunction's expectation values, and the shifts are $(Z\alpha)^{4}m_e$ in size. The Lamb shift is
-$(Z\alpha)^{5}m_e\ln(1/\alpha)$ and is not among them: it is the loop's, and the article that prices it is the
+wavefunction's expectation values, and the shifts are $(2\pi Z\alpha_u)^{4}m_e$ in size. The Lamb shift is
+$(2\pi Z\alpha_u)^{5}m_e\ln(1/(2\pi\alpha_u))$ and is not among them: it is the loop's, and the article that prices it is the
 neighbour. The three orders and the logarithm are therefore two different bookkeepings, and the corner holds both
 without confusing them.
 
@@ -207,37 +207,37 @@ the proton-radius article prices the closure's failure.
 ## Checks
 
 1. The orders. $1/m$ magnetic, $1/m^{2}$ Darwin and spin–orbit, $1/m^{3}$ relativistic kinetic.
-2. The successive ratio. One factor of $(Z\alpha)^{2}=5.3\times10^{-5}$ per order.
-3. The $1/m^{3}$-to-$1/m$ ratio. $(Z\alpha)^{4}=2.8\times10^{-9}$.
-4. The fine-structure scale. $(Z\alpha)^{4}m_e=4.7381\times10^{-32}$.
-5. The $2P$ splitting. $\frac{1}{32}(Z\alpha)^{4}m_e=1.4704\times10^{-33}$.
+2. The successive ratio. One factor of $(2\pi Z\alpha_u)^{2}=5.3\times10^{-5}$ per order.
+3. The $1/m^{3}$-to-$1/m$ ratio. $(2\pi Z\alpha_u)^{4}=2.8\times10^{-9}$.
+4. The fine-structure scale. $(2\pi Z\alpha_u)^{4}m_e=4.7381\times10^{-32}$.
+5. The $2P$ splitting. $\frac{1}{32}(2\pi Z\alpha_u)^{4}m_e=1.4704\times10^{-33}$.
 6. The Lamb splitting. $1.4280\times10^{-34}$.
 7. The tree coefficients. $c_F=c_D=c_S=1$.
-8. The one-loop magnetic. $c_F-1=\alpha/\pi=2.32\times10^{-3}$.
-9. The loop's size against the order spacing. $\alpha/\pi>(Z\alpha)^{2}$.
+8. The one-loop magnetic. $c_F-1=2\alpha_u=2.32\times10^{-3}$.
+9. The loop's size against the order spacing. $2\alpha_u>(2\pi Z\alpha_u)^{2}$.
 10. The Darwin term's support. A delta function at the origin; $s$-levels only.
 11. The spin–orbit's effect. Splits $l\neq0$ levels into $j=l\pm\frac12$.
 12. The $p^{4}$ term's effect. $n$- and $l$-dependent, spin-independent.
 13. The two terms that mix in the $s$-level. $p^{4}$ and Darwin.
 14. The two that mix in the $p$-level. $p^{4}$ and spin–orbit.
-15. The remainder's two readings. $(Z\alpha)^{2}$ for a general observable; $(Z\alpha)^{6}=1.5\times10^{-13}$ for the energy after three orders.
+15. The remainder's two readings. $(2\pi Z\alpha_u)^{2}$ for a general observable; $(2\pi Z\alpha_u)^{6}=1.5\times10^{-13}$ for the energy after three orders.
 
 ## Summary
 
 The corner's operators are three consecutive orders of one expansion in $p/m$. The magnetic term is $1/m$, the
 Darwin and spin–orbit terms are $1/m^{2}$, and the relativistic kinetic term is $1/m^{3}$; each successive order is
-smaller by $(Z\alpha)^{2}=5.3\times10^{-5}$. Three measurements isolate them: $a_e$ the first, the fine structure
+smaller by $(2\pi Z\alpha_u)^{2}=5.3\times10^{-5}$. Three measurements isolate them: $a_e$ the first, the fine structure
 the second and third, the Lamb shift the second.
 
 | order | operator | size relative to $1/m$ | isolated by |
 |---|---|---|---|
 | $1/m$ | $\boldsymbol\sigma\cdot\mathbf B$ | $1$ | $a_e$ |
-| $1/m^{2}$ | $\nabla\!\cdot\!\mathbf E$, $\boldsymbol\sigma\cdot(\mathbf E\times\mathbf p)$ | $(Z\alpha)^{2}$ | Lamb, fine structure |
-| $1/m^{3}$ | $p^{4}$ | $(Z\alpha)^{4}$ | fine structure |
+| $1/m^{2}$ | $\nabla\!\cdot\!\mathbf E$, $\boldsymbol\sigma\cdot(\mathbf E\times\mathbf p)$ | $(2\pi Z\alpha_u)^{2}$ | Lamb, fine structure |
+| $1/m^{3}$ | $p^{4}$ | $(2\pi Z\alpha_u)^{4}$ | fine structure |
 
-The loop sits inside the coefficients and is larger than the order spacing, $\alpha/\pi>(Z\alpha)^{2}$, which is why
-the one-loop values cannot be omitted even at the corner's accuracy. The corner's bar is $(Z\alpha)^{2}$ for a
-general observable and $(Z\alpha)^{6}$ for the energy after three orders.
+The loop sits inside the coefficients and is larger than the order spacing, $2\alpha_u>(2\pi Z\alpha_u)^{2}$, which is why
+the one-loop values cannot be omitted even at the corner's accuracy. The corner's bar is $(2\pi Z\alpha_u)^{2}$ for a
+general observable and $(2\pi Z\alpha_u)^{6}$ for the energy after three orders.
 
 ## Summary of Notation
 
@@ -248,7 +248,7 @@ general observable and $(Z\alpha)^{6}$ for the energy after three orders.
 | $\boldsymbol\sigma\cdot(\mathbf E\times\mathbf p)$ | the spin–orbit structure |
 | $\boldsymbol\sigma\cdot\mathbf B$ | the magnetic structure at order $1/m$ |
 | $c_F,c_D,c_S$ | the three coefficients |
-| $(Z\alpha)^{2}$ | $5.3\times10^{-5}$, the order spacing |
+| $(2\pi Z\alpha_u)^{2}$ | $5.3\times10^{-5}$, the order spacing |
 | $1.4704\times10^{-33}$ | the $2P$ fine-structure splitting |
 
 ## Further Reading

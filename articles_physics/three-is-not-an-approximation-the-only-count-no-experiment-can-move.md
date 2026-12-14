@@ -31,8 +31,8 @@ not a claim that the large-$N$ limit is useless; it is a claim about what its $3
 the other corners' parameters are unmeasured; they are.
 
 **Standing.** The density is $\mathcal L^{(4)}$: eight lines, forty-nine rows, nineteen parameters. The parameters
-used are $N_c=3$ and $\alpha_s(m_Z)=0.1179$. The values assumed are $1/N_c=0.333$, $\alpha/\pi=2.32\times10^{-3}$,
-$(Z\alpha)^{2}=5.3\times10^{-5}$ and $\Lambda_3/v=5.8\times10^{-4}$.
+used are $N_c=3$ and $\alpha_s(m_Z)=0.1179$. The values assumed are $1/N_c=0.333$, $2\alpha_u=2.32\times10^{-3}$,
+$(2\pi Z\alpha_u)^{2}=5.3\times10^{-5}$ and $\Lambda_3/v=5.8\times10^{-4}$.
 
 ## The Count Is Not a Parameter
 
@@ -102,7 +102,7 @@ title is the tension between the two.
 **The parameter in units of the others.** Divide $1/N_c=0.333$ by the three smaller parameters and the ordering is
 a ladder: $8.9$ times the strong loop parameter $\alpha_s/\pi=3.75\times10^{-2}$, $574$ times the short-wavelength
 parameter $\Lambda_3/v=5.8\times10^{-4}$, and $6.3\times10^{3}$ times the non-relativistic parameter
-$(Z\alpha)^{2}=5.3\times10^{-5}$. The large-$N$ expansion is not merely the largest of the four; it is larger by an
+$(2\pi Z\alpha_u)^{2}=5.3\times10^{-5}$. The large-$N$ expansion is not merely the largest of the four; it is larger by an
 order of magnitude than the next one, which is why mixing it with the others in a single error budget would be
 misleading.
 
@@ -112,8 +112,8 @@ The parameter's size is the article's warning, and the comparison with the other
 
 | corner | parameter | value | measurement can move it? |
 |---|---|---|---|
-| loop | $\alpha/\pi$ | $2.3\times10^{-3}$ | yes, $\alpha$ is measured |
-| non-relativistic | $(Z\alpha)^{2}$ | $5.3\times10^{-5}$ | yes, $\alpha$ is measured |
+| loop | $2\alpha_u$ | $2.3\times10^{-3}$ | yes, $2\pi\alpha_u$ is measured |
+| non-relativistic | $(2\pi Z\alpha_u)^{2}$ | $5.3\times10^{-5}$ | yes, $2\pi\alpha_u$ is measured |
 | short-wavelength | $\Lambda_3/v$ | $5.8\times10^{-4}$ | yes, $\Lambda_3$ is matched |
 | large-$N$ | $1/N_c$ | $0.333$ | no, it is fixed by the group |
 
@@ -151,7 +151,7 @@ theory with an integer $N$ can take.
 **The reading.** The corpus's $33\%$ sits between $25\%$ and $50\%$. In the sequence's own terms, $N=3$ is the
 second step, not a point close to the limit.
 
-**The contrast.** The loop parameter $\alpha/\pi$ can be made smaller by a measurement refining $\alpha$; the
+**The contrast.** The loop parameter $2\alpha_u$ can be made smaller by a measurement refining $2\pi\alpha_u$; the
 large-$N$ parameter cannot be made smaller at all. The sequence is fixed.
 
 **Why the expansion is still used.** Because the sequence's first step is a theory with a rich structure — planar

@@ -20,7 +20,7 @@ renormalisation group, no subtraction and no scale.
 
 $$
 \boxed{\;
-\beta(\alpha)\Big|_{\varepsilon_{\mathrm{cls}}\to0}=0,
+\beta(2\pi\alpha_u)\Big|_{\varepsilon_{\mathrm{cls}}\to0}=0,
 \qquad
 \gamma_m\Big|_{\varepsilon_{\mathrm{cls}}\to0}=0,
 \qquad
@@ -37,20 +37,20 @@ slot.
 
 **Standing.** The density is the fixed Maxwell–Dirac one with one charge $e$. The corner sends $\varepsilon_{\mathrm{cls}}\to0$ at
 fixed $e$ and fixed masses. The full theory's values, quoted for contrast, are
-$\beta(\alpha)=\frac{2}{3\pi}\alpha^{2}=1.13\times10^{-5}$ at the electron mass, $\gamma_m=3\alpha/2\pi=3.48\times10^{-3}$
-and the axial anomaly's coefficient, which is exact and is not a power series in $\alpha$.
+$\beta(2\pi\alpha_u)=\frac{2}{3\pi}(2\pi\alpha_u)^{2}=1.13\times10^{-5}$ at the electron mass, $\gamma_m=3\alpha_u=3.48\times10^{-3}$
+and the axial anomaly's coefficient, which is exact and is not a power series in $2\pi\alpha_u$.
 
 ## The One-Loop Coefficient
 
 The one-loop coefficient is a function of the loop measure, and the loop measure is a function of $\frac{1}{2\pi}$. Every
 slot is proportional to at least one power of it.
 
-**The beta function.** $\beta(\alpha)=\frac{2}{3\pi}\sum_fQ_f^{2}\alpha^{2}$ comes from the fermion bubble on the
+**The beta function.** $\beta(2\pi\alpha_u)=\frac{2}{3\pi}\sum_fQ_f^{2}(2\pi\alpha_u)^{2}$ comes from the fermion bubble on the
 photon line. The bubble is a closed fermion loop; with no loop there is no bubble, and the coefficient is zero. The
 vanishing is a power of $\frac{1}{2\pi}$, not a cancellation: the loop expansion is an expansion in $\frac{1}{2\pi}$, and the
 corner keeps the zeroth term.
 
-**The anomalous dimension.** $\gamma_m=3\alpha/2\pi$ comes from the fermion self-energy, another closed loop. It
+**The anomalous dimension.** $\gamma_m=3\alpha_u$ comes from the fermion self-energy, another closed loop. It
 too vanishes, and with it the scale dependence of the mass. The corner's masses are the Lagrangian's masses at
 every scale, which is the statement that the mass term does not renormalise.
 
@@ -60,8 +60,8 @@ into a photon and a fermion, but not the loop amplitude into two photons or into
 loop are zero, and the widths that need a pair final state have no final state to reach. Both vanish for the same
 reason: the final state is a set of quanta, and the corner has no quanta.
 
-**The one slot that is not a power series.** The anomaly's coefficient is not $\alpha$ times a logarithm; it is an
-integer times $e^{2}/4\pi^{2}$, fixed by the triangle's topology and not by the loop's size. It does not vanish as
+**The one slot that is not a power series.** The anomaly's coefficient is not $2\pi\alpha_u$ times a logarithm; it is an
+integer times $2\alpha_u$, fixed by the triangle's topology and not by the loop's size. It does not vanish as
 a power of $\frac{1}{2\pi}$ in the same way, because it is not the zeroth-order term of a series that the corner is
 keeping: it is a coefficient that exists only when the triangle exists. The corner's slot is therefore empty
 because the object is absent, not because the object's series starts at a higher order. The distinction is the
@@ -78,11 +78,11 @@ proportional to $F\tilde F$ whose coefficient is fixed by the fermion's charge a
 else:
 
 $$
-\partial_\mu j^{\mu}_{5}=\frac{e^{2}}{4\pi^{2}}F_{\mu\nu}\tilde F_{\mu\nu}
+\partial_\mu j^{\mu}_{5}=2\alpha_uF_{\mu\nu}\tilde F_{\mu\nu}
 +2im_f\left(-i\bar{\tilde{Ξ}}\,\tilde{Ξ}\,\vec e_z\right) .
 $$
 
-The coefficient $e^{2}/4\pi^{2}$ is not a correction to a tree term; it is the whole of the anomaly, and it is
+The coefficient $2\alpha_u$ is not a correction to a tree term; it is the whole of the anomaly, and it is
 exact at one loop.
 
 **Why the corner cannot have it.** The triangle's fermion line is closed. Closing it requires the negative-energy
@@ -112,14 +112,14 @@ self-energy, box — are absent, and with them the entire content of the one-loo
 | the box | one | absent | the light-by-light amplitude |
 
 **What the corner's cross sections are.** They are the tree cross sections: Thomson, Compton at tree level,
-Bhabha and Møller at tree level, and pair annihilation at tree level. Each is a function of $\alpha$ and the
+Bhabha and Møller at tree level, and pair annihilation at tree level. Each is a function of $2\pi\alpha_u$ and the
 masses and has no logarithm of a scale. That is the operational content of "the charge does not run": a tree cross
 section computed at one scale equals the same cross section computed at another, because the coupling in it is the
 same number.
 
-**The one comparison that shows the emptiness.** The measured running moves $\alpha^{-1}$ from $137.036$ to
-$127.95$ between the electron mass and the $Z$. The corner predicts the same number at both ends. The discrepancy
-is $9.09$ in $\alpha^{-1}$, and it is the corner's largest single error — not a small correction but a
+**The one comparison that shows the emptiness.** The measured running moves $\alpha_u^{-1}$ from $861.023$ to
+$803.934$ between the electron mass and the $Z$. The corner predicts the same number at both ends. The discrepancy
+is $9.09$ in $\alpha_u^{-1}$, and it is the corner's largest single error — not a small correction but a
 seven-per-cent effect. The emptiness of the $\beta$ slot is therefore the corner's most visible failure, and it is
 visible only because the measurement is precise.
 
@@ -151,8 +151,8 @@ running to zero: that is not a corner but a fine-tuning of the theory's content,
 coefficients of the bubble to vanish species by species.
 
 **The deformation that fills the slot.** Restoring $\frac{1}{2\pi}$ restores every entry in the table at once. The
-$\beta$ slot fills with $\frac{2}{3\pi}\sum Q^{2}\alpha^{2}$, the anomalous dimension with $3\alpha/2\pi$, the
-widths with the loop amplitudes, and the anomaly with $e^{2}/4\pi^{2}$. The restoration is one move, and it is the
+$\beta$ slot fills with $\frac{2}{3\pi}\sum Q^{2}(2\pi\alpha_u)^{2}$, the anomalous dimension with $3\alpha_u$, the
+widths with the loop amplitudes, and the anomaly with $2\alpha_u$. The restoration is one move, and it is the
 promotion's. The corner's emptiness is therefore not a property of the density but of the coordinate.
 
 **The deformation that empties it differently.** Corner 2 keeps the loop and deletes the antiparticle states. Its
@@ -182,11 +182,11 @@ closed by the antiparticle. The corner's chain therefore has four links and one 
 imported whole, which is the subject of the next section and of the anomaly's own article.
 
 **The empty slot as a measurement.** Each of the three zeros is measurable in the quantised theory and each measures
-something different: the running of $\alpha$ measures the photon's self-energy, the mass's anomalous dimension
+something different: the running of $2\pi\alpha_u$ measures the photon's self-energy, the mass's anomalous dimension
 measures the fermion's, and a lifetime measures the imaginary part. The corner's three zeros are therefore three
 distinct predictions of nothing, and the corpus's running-of-the-charge article prices the first of them.
 
-**The one nonzero number in the same slot.** $a_e=\alpha/2\pi=1.1614\times10^{-3}$ sits in the vertex slot and is
+**The one nonzero number in the same slot.** $a_e=\alpha_u=1.1614\times10^{-3}$ sits in the vertex slot and is
 not zero, because the anomalous moment is a coefficient the corner carries rather than a divergence it lacks. The
 contrast between an empty slot and a carried number is the whole content of the corner's one-loop ledger.
 
@@ -198,17 +198,17 @@ problem of the kind the word names.
 ## Checks
 
 1. The corner's beta. $\beta=0$; no bubble, no coefficient.
-2. The full theory's beta at $m_e$. $\frac{2}{3\pi}\alpha^{2}=1.13\times10^{-5}$.
+2. The full theory's beta at $m_e$. $\frac{2}{3\pi}(2\pi\alpha_u)^{2}=1.13\times10^{-5}$.
 3. The corner's anomalous dimension. $\gamma_m=0$; the mass does not run.
-4. The full theory's $\gamma_m$. $3\alpha/2\pi=3.48\times10^{-3}$.
+4. The full theory's $\gamma_m$. $3\alpha_u=3.48\times10^{-3}$.
 5. The corner's widths. Zero; no quanta in the final state.
-6. The anomaly's coefficient. $e^{2}/4\pi^{2}$, exact, not a power series in $\alpha$.
+6. The anomaly's coefficient. $2\alpha_u$, exact, not a power series in $2\pi\alpha_u$.
 7. The triangle's fermion line. Closed through both energy signs; absent at the corner.
 8. The diagram inventory. Two propagators and one vertex, no loop.
 9. The tree cross sections. Thomson, Compton, Bhabha, Møller, annihilation at tree level.
 10. The corner's charge. $e(\mu)=e$ at every $\mu$.
-11. The measured running. $137.036\to127.95$, a shift of $9.09$ in $\alpha^{-1}$.
-12. The corner's discrepancy. The full $9.09$, seven per cent in $\alpha$.
+11. The measured running. $861.023\to803.934$, a shift of $9.09$ in $\alpha_u^{-1}$.
+12. The corner's discrepancy. The full $9.09$, seven per cent in $2\pi\alpha_u$.
 13. The counterterms. $Z_1=Z_2=Z_3=1$, $\delta m=0$.
 14. The trace. Classical Maxwell stress traceless; the trace anomaly is loop-induced and absent.
 15. The restoration. One move, $\frac{1}{2\pi}\neq0$, fills all four slots.
@@ -222,10 +222,10 @@ the corner can carry it but not compute it.
 
 | slot | full theory | corner | kind of zero |
 |---|---|---|---|
-| $\beta$ | $\frac{2}{3\pi}\sum Q^{2}\alpha^{2}$ | $0$ | a power of $\frac{1}{2\pi}$ |
-| $\gamma_m$ | $3\alpha/2\pi$ | $0$ | a power of $\frac{1}{2\pi}$ |
+| $\beta$ | $\frac{2}{3\pi}\sum Q^{2}(2\pi\alpha_u)^{2}$ | $0$ | a power of $\frac{1}{2\pi}$ |
+| $\gamma_m$ | $3\alpha_u$ | $0$ | a power of $\frac{1}{2\pi}$ |
 | widths | loop amplitudes | $0$ | no quanta in the final state |
-| anomaly | $e^{2}/4\pi^{2}$, exact | absent | the triangle does not exist |
+| anomaly | $2\alpha_u$, exact | absent | the triangle does not exist |
 
 The operational consequence is that $e$ is the Lagrangian's $e$ at every scale, the corner needs no
 renormalisation group, and its largest visible error is the whole measured running of the charge.
@@ -234,7 +234,7 @@ renormalisation group, and its largest visible error is the whole measured runni
 
 | symbol | meaning |
 |---|---|
-| $\beta(\alpha)$ | the beta function, zero at the corner |
+| $\beta(2\pi\alpha_u)$ | the beta function, zero at the corner |
 | $\gamma_m$ | the mass's anomalous dimension, zero at the corner |
 | $\Gamma$ | a decay width, zero at the corner |
 | $j^{\mu}_{5}$ | the axial current |

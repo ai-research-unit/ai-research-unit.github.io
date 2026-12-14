@@ -48,18 +48,18 @@ $$
 \overline{|\mathcal M|^{2}}=2ϙ^{4}\frac{t^{2}+u^{2}}{s^{2}}
 =ϙ^{4}\bigl(1+\cos^{2}\theta\bigr)
 $$
-in the massless limit, with $t=-s(1-\cos\theta)/2$ and $u=-s(1+\cos\theta)/2$. The average is one quarter, and the square contracts two fermion currents, $\frac14\sum|\mathcal M|^{2}=\frac{ϙ^{4}}{4s^{2}}L^{e}_{\mu\nu}L_{e}^{\mu\nu}$ with $L_{\mu\nu}=4[p_\mu q_\nu+p_\nu q_\mu-(p\cdot q)\delta_{\mu\nu}]$ in the massless limit; two such tensors contract to $32[(p_1\cdot p_3)(p_2\cdot p_4)+(p_1\cdot p_4)(p_2\cdot p_3)]$, and the invariants replace the dot products by $-t/2$ and $-u/2$, giving $8(t^{2}+u^{2})$. The $1/4$ and the $8$ combine to the $2$ of the displayed square, and $t^{2}+u^{2}=(s^{2}/2)(1+\cos^{2}\theta)$. With $\mathrm d\sigma/\mathrm d\Omega=\overline{|\mathcal M|^{2}}/(64\pi^{2}s)$ and $ϙ^{2}=4\pi\alpha$,
+in the massless limit, with $t=-s(1-\cos\theta)/2$ and $u=-s(1+\cos\theta)/2$. The average is one quarter, and the square contracts two fermion currents, $\frac14\sum|\mathcal M|^{2}=\frac{ϙ^{4}}{4s^{2}}L^{e}_{\mu\nu}L_{e}^{\mu\nu}$ with $L_{\mu\nu}=4[p_\mu q_\nu+p_\nu q_\mu-(p\cdot q)\delta_{\mu\nu}]$ in the massless limit; two such tensors contract to $32[(p_1\cdot p_3)(p_2\cdot p_4)+(p_1\cdot p_4)(p_2\cdot p_3)]$, and the invariants replace the dot products by $-t/2$ and $-u/2$, giving $8(t^{2}+u^{2})$. The $1/4$ and the $8$ combine to the $2$ of the displayed square, and $t^{2}+u^{2}=(s^{2}/2)(1+\cos^{2}\theta)$. With $\mathrm d\sigma/\mathrm d\Omega=\overline{|\mathcal M|^{2}}/(64\pi^{2}s)$ and $ϙ^{2}=4\pi2\pi\alpha_u$,
 $$
-\frac{\mathrm d\sigma}{\mathrm d\Omega}=\frac{\alpha^{2}}{4s}\bigl(1+\cos^{2}\theta\bigr),
+\frac{\mathrm d\sigma}{\mathrm d\Omega}=\frac{(2\pi\alpha_u)^{2}}{4s}\bigl(1+\cos^{2}\theta\bigr),
 $$
-whose angular integral is $4\pi\alpha^{2}/(3s)$: $5.29\times10^{33}$ at $\sqrt{s}=3.27\times10^{-20}$, $6.34\times10^{29}$ at $\sqrt{s}=2.98\times10^{-18}$, and $7.31\times10^{29}$ at the $Z$ scale with $\alpha^{-1}=127.95$. The differential value at $90^\circ$ is $3.16\times10^{32}$ per unit solid angle at $\sqrt{s}=3.27\times10^{-20}$, the scaling is $1/s$, and every cross section is in Planck areas.
+whose angular integral is $16\pi^3\alpha_u^{2}/(3s)$: $5.29\times10^{33}$ at $\sqrt{s}=3.27\times10^{-20}$, $6.34\times10^{29}$ at $\sqrt{s}=2.98\times10^{-18}$, and $7.31\times10^{29}$ at the $Z$ scale with $\alpha_u^{-1}=803.934$. The differential value at $90^\circ$ is $3.16\times10^{32}$ per unit solid angle at $\sqrt{s}=3.27\times10^{-20}$, the scaling is $1/s$, and every cross section is in Planck areas.
 
 ### 4. The five processes
 
 Compton has two diagrams, the $s$- and $u$-channel fermion exchange; its low-energy limit is Thomson, $\sigma_T=8\pi r_e^{2}/3=4.05\times10^{40}$, and the full result is Klein–Nishina,
 $$
 \frac{\mathrm d\sigma}{\mathrm d\Omega}
-=\frac{\alpha^{2}}{2m^{2}}\Bigl(\frac{\omega'}{\omega}\Bigr)^{2}
+=\frac{(2\pi\alpha_u)^{2}}{2m^{2}}\Bigl(\frac{\omega'}{\omega}\Bigr)^{2}
 \Bigl[\frac{\omega'}{\omega}+\frac{\omega}{\omega'}-\sin^{2}\theta\Bigr],
 \qquad
 \frac{\omega'}{\omega}=\frac{1}{1+(\omega/m)(1-\cos\theta)} .
@@ -70,7 +70,7 @@ $$
 =2ϙ^{4}\left[\frac{s^{2}+u^{2}}{t^{2}}+\frac{t^{2}+u^{2}}{s^{2}}
 +\frac{2u^{2}}{st}\right],
 $$
-whose interference term is negative because $st<0$; at small angles the bracket tends to $2s^{2}/t^{2}$, the forward peak that makes the process a luminosity monitor, and at $\sqrt{s}=3.27\times10^{-20}$ and $90^\circ$ the bracket is $4.5$ and $\mathrm d\sigma/\mathrm d\Omega=2.85\times10^{33}$. Møller is the $t$- and $u$-channel exchange with the relative minus of identical fermions, which reverses the interference; its limits are $\mathrm d\sigma/\mathrm d\Omega=2m^{2}\alpha^{2}/(p^{4}\sin^{4}\theta)$ for $m\gg p$ and $\alpha^{2}(3+\cos^{2}\theta)^{2}/(E_{\mathrm{CM}}^{2}\sin^{4}\theta)$ for $m\ll p$, the latter $9$ at $90^\circ$ and $1.14\times10^{34}$ at $\sqrt{s}=3.27\times10^{-20}$. Coulomb is the $t$-channel photon exchange in the static limit, with Rutherford's $\mathrm d\sigma/\mathrm d\Omega=(Z\alpha)^{2}/(4p^{2}\tanh^{2}\theta_{\mathrm{rap}}\sin^{4}(\theta/2))$, which is $1.26\times10^{39}$ per unit solid angle at $p=3.27\times10^{-23}$, $Z=1$ and $90^\circ$. Annihilation is Compton crossed, with $\mathrm d\sigma/\mathrm d\Omega=\alpha^{2}(u/t+t/u)/(2s)$ in the massless limit, $1.26\times10^{33}$ per unit solid angle at $90^\circ$ and $\sqrt{s}=3.27\times10^{-20}$, and total $\sigma=4\pi\alpha^{2}/s\,[\ln(s/m^{2})-1]=2.25\times10^{35}$ at $\sqrt{s}=3.27\times10^{-20}$ once the electron mass cuts the collinear divergence.
+whose interference term is negative because $st<0$; at small angles the bracket tends to $2s^{2}/t^{2}$, the forward peak that makes the process a luminosity monitor, and at $\sqrt{s}=3.27\times10^{-20}$ and $90^\circ$ the bracket is $4.5$ and $\mathrm d\sigma/\mathrm d\Omega=2.85\times10^{33}$. Møller is the $t$- and $u$-channel exchange with the relative minus of identical fermions, which reverses the interference; its limits are $\mathrm d\sigma/\mathrm d\Omega=2m^{2}(2\pi\alpha_u)^{2}/(p^{4}\sin^{4}\theta)$ for $m\gg p$ and $(2\pi\alpha_u)^{2}(3+\cos^{2}\theta)^{2}/(E_{\mathrm{CM}}^{2}\sin^{4}\theta)$ for $m\ll p$, the latter $9$ at $90^\circ$ and $1.14\times10^{34}$ at $\sqrt{s}=3.27\times10^{-20}$. Coulomb is the $t$-channel photon exchange in the static limit, with Rutherford's $\mathrm d\sigma/\mathrm d\Omega=(2\pi Z\alpha_u)^{2}/(4p^{2}\tanh^{2}\theta_{\mathrm{rap}}\sin^{4}(\theta/2))$, which is $1.26\times10^{39}$ per unit solid angle at $p=3.27\times10^{-23}$, $Z=1$ and $90^\circ$. Annihilation is Compton crossed, with $\mathrm d\sigma/\mathrm d\Omega=(2\pi\alpha_u)^{2}(u/t+t/u)/(2s)$ in the massless limit, $1.26\times10^{33}$ per unit solid angle at $90^\circ$ and $\sqrt{s}=3.27\times10^{-20}$, and total $\sigma=16\pi^3\alpha_u^{2}/s\,[\ln(s/m^{2})-1]=2.25\times10^{35}$ at $\sqrt{s}=3.27\times10^{-20}$ once the electron mass cuts the collinear divergence.
 
 ### 5. The polarized amplitude is a pairing
 
@@ -86,15 +86,15 @@ Each amplitude is invariant under $\epsilon\to\epsilon+\lambda k$ for an externa
 
 ## What the Article Does Not Claim
 
-- It does not carry the loop corrections, the running of $\alpha$, the bound-state effects or the $Z$ exchange.
+- It does not carry the loop corrections, the running of $2\pi\alpha_u$, the bound-state effects or the $Z$ exchange.
 - It does not make the cross section finite at $\theta=0$, where the exchanged photon's propagator is singular and the electron mass or a detector's acceptance cuts the divergence off.
-- It does not run $\alpha$: the value here is at zero momentum, and the difference to $127.95$ at $M_Z$ is $9.09$, a loop effect.
+- It does not run $2\pi\alpha_u$: the value here is at zero momentum, and the difference to $803.934$ at $M_Z$ is $9.09$, a loop effect.
 
 ## Five-Sentence Summary
 
 1. Every tree amplitude is the coupling squared times a spinor string times a propagator, and all five processes are order $ϙ^{2}$.
 2. The kinematics obey $s+t+u=4m^{2}$, zero in the massless limit, with $t=u=-s/2$ at $90^\circ$ and the forward and backward divergences from the $t$- and $u$-channels.
-3. The worked $e^{+}e^{-}\to\mu^{+}\mu^{-}$ example gives $\overline{|\mathcal M|^{2}}=ϙ^{4}(1+\cos^{2}\theta)$ and $\mathrm d\sigma/\mathrm d\Omega=\alpha^{2}(1+\cos^{2}\theta)/(4s)$, which is $3.16\times10^{32}$ per unit solid angle at $90^\circ$ and $\sqrt{s}=3.27\times10^{-20}$.
+3. The worked $e^{+}e^{-}\to\mu^{+}\mu^{-}$ example gives $\overline{|\mathcal M|^{2}}=ϙ^{4}(1+\cos^{2}\theta)$ and $\mathrm d\sigma/\mathrm d\Omega=(2\pi\alpha_u)^{2}(1+\cos^{2}\theta)/(4s)$, which is $3.16\times10^{32}$ per unit solid angle at $90^\circ$ and $\sqrt{s}=3.27\times10^{-20}$.
 4. Compton, Bhabha, Møller, Coulomb and annihilation add one diagram, one sign or one polarisation sum each, with Thomson, the Bhabha forward peak, the Møller minus, Rutherford and the annihilation logarithm.
 5. Gauge invariance is the Ward identity on the external legs, the signs are the exchange's, and the traces are what make each square a polynomial in $s,t,u$.
 

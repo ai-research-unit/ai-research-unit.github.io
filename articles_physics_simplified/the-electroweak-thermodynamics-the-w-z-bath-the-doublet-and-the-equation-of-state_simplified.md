@@ -3,7 +3,7 @@
 ----> <a href="../articles_physics/the-electroweak-thermodynamics-the-w-z-bath-the-doublet-and-the-equation-of-state.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** Above the electroweak scale the model is a plasma with $g_*=90.75$ ($12$ bosonic degrees of freedom from four gauge fields and one doublet, plus $90$ fermionic degrees with colour multiplicity three on quarks), radiation equation of state $p=\rho/3$, and a smooth crossover around $160$ GeV with no colour plasma.
+**Claim.** Above the electroweak scale the model is a plasma with $g_*=90.75$ ($12$ bosonic degrees of freedom from four gauge fields and one doublet, plus $90$ fermionic degrees with colour multiplicity three on quarks), radiation equation of state $p=\rho/3$, and a smooth crossover around $5.2282\times10^{-18}$ with no colour plasma.
 
 ## The Load-Bearing Ideas
 
@@ -11,11 +11,11 @@
 2. **Degrees of freedom:** $g_*^{\mathrm{bos}}=12$, $g_*^{\mathrm{ferm}}=90$, so $g_* = 12+\frac78\cdot90=90.75$, unchanged across the crossover because Goldstones are eaten by longitudinal $W/Z$ modes.
 3. **Thermal potential:** finite-temperature corrections add $cT^2|H|^2$ with $c$ from $g^2,g_{\mathrm Y}^2,y_t^2$ and no strong coupling; the origin is stable at high $T$ and the modulus becomes nonzero at low $T$.
 4. **Equation of state:** $p=\pi^2g_*T^4/90$, $\rho=\pi^2g_*T^4/30$, $s=2\pi^2g_{*s}T^3/45$, with $p=\rho/3$ away from thresholds; the trace anomaly peaks at the crossover.
-5. **Crossover:** for the physical Higgs mass the electroweak transition is a smooth crossover around $T\sim160$ GeV, not first order; no colour transition exists.
+5. **Crossover:** for the physical Higgs mass the electroweak transition is a smooth crossover around $T\sim5.2282\times10^{-18}$, not first order; no colour transition exists.
 
 ## Preserved Numbers and Qualifications
 
-Bosonic degrees $12$; fermionic degrees $90$; total $g_*=90.75$; $g_{*s}$ shares the same counting for massless species. $p=\rho/3$; crossover scale about $160$ GeV. Colour multiplicity three is retained in fermion count; no colour gauge bosons or plasma.
+Bosonic degrees $12$; fermionic degrees $90$; total $g_*=90.75$; $g_{*s}$ shares the same counting for massless species. $p=\rho/3$; crossover scale about $5.2282\times10^{-18}$. Colour multiplicity three is retained in fermion count; no colour gauge bosons or plasma.
 
 ## Worked Numbers and Relations
 The following relations are the exact ones preserved from the full article; they introduce no new claim and no rounded value.
@@ -42,7 +42,7 @@ The high-temperature model contains four gauge connections, one doublet and twel
 
 ## One-Sentence Version
 
-The electroweak plasma has $g_*=90.75$ from four gauge fields, one doublet and coloured-multiplicity fermions, obeys $p=\rho/3$, crosses over smoothly near $160$ GeV, and has no colour sector.
+The electroweak plasma has $g_*=90.75$ from four gauge fields, one doublet and coloured-multiplicity fermions, obeys $p=\rho/3$, crosses over smoothly near $5.2282\times10^{-18}$, and has no colour sector.
 
 ## What This Simplification Omits
 

@@ -71,9 +71,9 @@ $$
 For two massless particles the flux is $F=s/2$, so the prefactor is $1/(2s)$; with $\mathrm d\Phi_2=\mathrm d\Omega/(32\pi^{2})$ this gives $\mathrm d\sigma/\mathrm d\Omega=\overline{|\mathcal M|^{2}}/(64\pi^{2}s)$, the whole kinematic dependence being in the amplitude and $1/s$. For $e^+e^-\to\mu^+\mu^-$ with $\overline{|\mathcal M|^2}=ϙ^4(1+\cos^2\theta)$,
 
 $$
-\frac{\mathrm d\sigma}{\mathrm d\Omega}=\frac{\alpha^{2}}{4(2\pi)^{2}s}\bigl(1+\cos^{2}\theta\bigr),
+\frac{\mathrm d\sigma}{\mathrm d\Omega}=\frac{(2\pi\alpha_u)^{2}}{4(2\pi)^{2}s}\bigl(1+\cos^{2}\theta\bigr),
 \qquad
-\sigma=\frac{4\pi\alpha^{2}}{3(2\pi)^{2}s}=\frac{5.65\times10^{-6}}{s},
+\sigma=\frac{16\pi^3\alpha_u^{2}}{3(2\pi)^{2}s}=\frac{5.65\times10^{-6}}{s},
 $$
 
 $5.30\times10^{31}$ at $\sqrt s=3.27\times10^{-19}$. The dimensions close: $\mathcal M$ is dimensionless, $s$ has mass dimension two, and the cross section is an area restored by the phase space; each initial-state spin is averaged by $2$ per fermion and per photon.
@@ -96,7 +96,7 @@ Unitarity is the last rung's consistency condition: with $S=1+iT$, $S^\dagger S=
 2. The abelian sector has two sources $J$ and $\bar\eta,\eta$, one vertex, and two propagators, and no rung adds a parameter.
 3. The generating functional's two angles are $2\pi S$ and the source pairing's, and division, logarithm and Legendre transform give $Z/Z[0]$, $W$ and $\Gamma$.
 4. The $S$-matrix is the on-shell amputated correlator, and the cross section is its square times the flux and phase space.
-5. For a massless $2\to2$ process $\mathrm d\sigma/\mathrm d\Omega=\overline{|\mathcal M|^2}/(64\pi^2s)$, and annihilation gives $4\pi\alpha^2/(3(2\pi)^2s)$.
+5. For a massless $2\to2$ process $\mathrm d\sigma/\mathrm d\Omega=\overline{|\mathcal M|^2}/(64\pi^2s)$, and annihilation gives $16\pi^3\alpha_u^2/(3(2\pi)^2s)$.
 
 ## One-Sentence Version
 

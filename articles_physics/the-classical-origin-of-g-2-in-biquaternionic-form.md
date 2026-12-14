@@ -276,7 +276,7 @@ $$
 a = \frac{g-2}{2} = 1.159652\times10^{-3},
 $$
 
-and the anomaly $a=(g-2)/2$ is the one-loop Schwinger value $a\approx\alpha/2\pi = 1.161410\times10^{-3}$ together with the higher-order corrections of quantum electrodynamics. The anomaly is a radiative correction and lies outside the classical algebra; the tree-level value $g=2$, which is what the classical account supplies and what the two companion articles presuppose, is the whole of the agreement claimed.
+and the anomaly $a=(g-2)/2$ is the one-loop Schwinger value $a\approx\alpha_u = 1.161410\times10^{-3}$ together with the higher-order corrections of quantum electrodynamics. The anomaly is a radiative correction and lies outside the classical algebra; the tree-level value $g=2$, which is what the classical account supplies and what the two companion articles presuppose, is the whole of the agreement claimed.
 
 ## Summary
 
@@ -312,7 +312,7 @@ $$
 \boxed{\;g = 2\; }.
 $$
 
-The factor two is thus the double-cover factor of the biquaternion rotor, an algebraic property of the representation and not a dynamical coincidence; it is present in the non-relativistic, non-quantum algebra, and it is the factor that the companion articles on Larmor precession and on the Einstein–de Haas and Barnett effects presuppose. The same value follows dynamically from the coefficient $1/2m$ produced by eliminating the small component of the relativistic Dirac field, and the two accounts agree because they compute the same double cover. The algebra fixes the ratio and hence $g$; the scale of the moment, one Bohr magneton $\mu_B = e\dfrac{1}{4\pi\nu_{m_e}}$, is imported from the quantum normalization. The measured anomaly $a=(g-2)/2\approx\alpha/2\pi$ is a radiative correction outside the classical account.
+The factor two is thus the double-cover factor of the biquaternion rotor, an algebraic property of the representation and not a dynamical coincidence; it is present in the non-relativistic, non-quantum algebra, and it is the factor that the companion articles on Larmor precession and on the Einstein–de Haas and Barnett effects presuppose. The same value follows dynamically from the coefficient $1/2m$ produced by eliminating the small component of the relativistic Dirac field, and the two accounts agree because they compute the same double cover. The algebra fixes the ratio and hence $g$; the scale of the moment, one Bohr magneton $\mu_B = e\dfrac{1}{4\pi\nu_{m_e}}$, is imported from the quantum normalization. The measured anomaly $a=(g-2)/2\approx\alpha_u$ is a radiative correction outside the classical account.
 
 ## Summary of Notation
 
@@ -348,6 +348,6 @@ The factor two is thus the double-cover factor of the biquaternion rotor, an alg
 - J. D. Bjorken and S. D. Drell, *Relativistic Quantum Mechanics* (McGraw-Hill, 1964), for the Gordon decomposition and the $1/2m$ coefficient of the spin current.
 - V. B. Berestetskii, E. M. Lifshitz, and L. P. Pitaevskii, *Quantum Electrodynamics* (Pergamon, 1982), for the relativistic treatment of the electron moment and the tree-level $g=2$.
 - J. J. Sakurai, *Advanced Quantum Mechanics* (Addison-Wesley, 1967), for the non-relativistic limit of the Dirac equation and the spin–magnetic coupling.
-- J. Schwinger, "On quantum-electrodynamics and the magnetic moment of the electron," *Physical Review* **73** (1948) 416–417, for the one-loop anomaly $a\approx\alpha/2\pi$.
+- J. Schwinger, "On quantum-electrodynamics and the magnetic moment of the electron," *Physical Review* **73** (1948) 416–417, for the one-loop anomaly $a\approx\alpha_u$.
 - CODATA Task Group on Fundamental Constants, *CODATA recommended values of the fundamental physical constants* (2018), for the measured electron $g$-factor and the Bohr magneton.
 - S. Weinberg, *The Quantum Theory of Fields*, Vol. 1 (Cambridge, 1995), for the representation-theoretic origin of the gyromagnetic factor of a spin-$\tfrac{1}{2}$ field.

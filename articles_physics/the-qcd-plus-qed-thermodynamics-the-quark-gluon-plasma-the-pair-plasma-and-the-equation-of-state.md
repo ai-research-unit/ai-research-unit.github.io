@@ -7,7 +7,7 @@
 
 **The claim.** At finite temperature QCD+QED has two characteristic regimes: the quark–gluon plasma at $T\gtrsim\Lambda_{\mathrm{QCD}}$ (quarks and gluons deconfined, with the photon and charged leptons also present), and the pair plasma at $T\sim m_e$ (electrons, positrons and photons in equilibrium, with leftover hadrons/leptons depending on $T$). The equation of state is fixed by the field content: 18 bosonic degrees of freedom (16 gluon + 2 photon) and 84 fermionic degrees of freedom (72 quark + 12 charged lepton), giving the massless Ste­fan–Boltzmann coefficient $g_*=18+\tfrac78\cdot84=91.5$. There is no weak, scalar or neutrino contribution.
 
-**The one-line statement.** Count the retained degrees of freedom: $g_* = 18 + \tfrac78\times84=91.5$ at high $T$; confinement at $T_c\sim150\text{--}160\ \mathrm{MeV}$; electron pair annihilation near $T\sim m_e$; no weak or scalar transition.
+**The one-line statement.** Count the retained degrees of freedom: $g_* = 18 + \tfrac78\times84=91.5$ at high $T$; confinement at $T_c\sim4.9014\times10^{-21}\text{--}5.2282\times10^{-21}$; electron pair annihilation near $T\sim m_e$; no weak or scalar transition.
 
 **Where this sits.** This is the thermodynamic reduction of [The QCD+QED Fluid](the-qcd-plus-qed-fluid-the-gluon-quark-photon-and-charged-lepton-charts-and-the-multi-fluid-rule.html), and the companion of [The Photon Gas and the Pair Plasma at Finite Temperature](the-photon-gas-and-the-pair-plasma-at-finite-temperature.html).
 
@@ -34,7 +34,7 @@ $$
 
 ## The Quark–Gluon Plasma
 
-**Regime.** For $T\gtrsim T_c\simeq150\text{--}160\ \mathrm{MeV}$ (lattice QCD value; in this category the transition is a crossover for physical light quark masses, not a first-order transition as in pure Yang–Mills) quarks and gluons are deconfined and chiral symmetry is restored. The plasma is weakly coupled at $T\gg\Lambda_{\mathrm{QCD}}$ (asymptotic freedom) and becomes strongly coupled near $T_c$.
+**Regime.** For $T\gtrsim T_c\simeq4.9014\times10^{-21}\text{--}5.2282\times10^{-21}$ (lattice QCD value; in this category the transition is a crossover for physical light quark masses, not a first-order transition as in pure Yang–Mills) quarks and gluons are deconfined and chiral symmetry is restored. The plasma is weakly coupled at $T\gg\Lambda_{\mathrm{QCD}}$ (asymptotic freedom) and becomes strongly coupled near $T_c$.
 
 **Equation of state at high $T$.** For massless free quarks and gluons (plus photon and leptons), the pressure, energy density and entropy density are
 $$
@@ -50,7 +50,7 @@ With $g_*=91.5$ this is the ideal-gas limit with QCD+QED degrees of freedom. Int
 
 ## The Pair Plasma
 
-**Regime.** At $T\sim m_e\simeq0.511\ \mathrm{MeV}$, below the QCD scale so hadronic matter is confined, the gas consists of photons and electron–positron pairs. Muons with $m_\mu\simeq105.7\ \mathrm{MeV}>m_e$ are non-relativistic and absent near $m_e$, and muon pairs appear only at higher $T\sim m_\mu$. Electrons and positrons are in thermal equilibrium with photons through $e^+e^-\leftrightarrow\gamma\gamma$ and Compton scattering.
+**Regime.** At $T\sim m_e\simeq1.6698\times10^{-23}$, below the QCD scale so hadronic matter is confined, the gas consists of photons and electron–positron pairs. Muons with $m_\mu\simeq3.4539\times10^{-21}>m_e$ are non-relativistic and absent near $m_e$, and muon pairs appear only at higher $T\sim m_\mu$. Electrons and positrons are in thermal equilibrium with photons through $e^+e^-\leftrightarrow\gamma\gamma$ and Compton scattering.
 
 **Equation of state.** With electrons and positrons relativistic ($T\gg m_e$) and photons, the effective degeneracy is
 $$
@@ -68,7 +68,7 @@ Electrons: spin 2 × particle/antiparticle 2 = 4; $\tfrac78\cdot4=3.5$; total $5
 |---|---|---:|---:|
 | full QCD+QED | $T\gg m_t$ | 6 quarks, 3 leptons, gluon, photon | $91.5$ |
 | QGP + leptons | $\Lambda_{\mathrm{QCD}}\ll T\ll m_t$ | 3–5 quarks, 3 leptons, gluon, photon | $<91.5$ with mass thresholds |
-| QGP threshold | $T\sim T_c\sim150\text{--}160\ \mathrm{MeV}$ | confined hadrons vanish into QGP | crossover |
+| QGP threshold | $T\sim T_c\sim4.9014\times10^{-21}\text{--}5.2282\times10^{-21}$ | confined hadrons vanish into QGP | crossover |
 | hadron + photon gas | $m_\mu\ll T\ll\Lambda_{\mathrm{QCD}}$ | pions, kaons, photon (muons Boltzmann) | hadronic dof + 2 |
 | pair plasma | $T\sim m_e$ | $e^\pm$ + photon (+ muons if $T\gtrsim m_\mu$) | $5.5$ (e^\pm+\gamma) |
 | photon gas | $T\ll m_e$ | photon only | $2$ |
@@ -89,7 +89,7 @@ Electrons: spin 2 × particle/antiparticle 2 = 4; $\tfrac78\cdot4=3.5$; total $5
 
 ## Summary
 
-At high temperature QCD+QED is a quark–gluon plasma with the photon and charged leptons, with $g_*=18+\tfrac78\cdot84=91.5$ in the massless limit and an equation of state modified by the QCD trace anomaly near the confinement crossover $T_c\sim150\text{--}160\ \mathrm{MeV}$. At $T\sim m_e$ the system is an electron–positron–photon pair plasma with $g_*=5.5$; below $m_e$ the pairs annihilate and the photon gas remains with $g_*=2$. Electric charge neutrality and conserved quark number are imposed through chemical potentials. There is no weak, scalar or neutrino transition.
+At high temperature QCD+QED is a quark–gluon plasma with the photon and charged leptons, with $g_*=18+\tfrac78\cdot84=91.5$ in the massless limit and an equation of state modified by the QCD trace anomaly near the confinement crossover $T_c\sim4.9014\times10^{-21}\text{--}5.2282\times10^{-21}$. At $T\sim m_e$ the system is an electron–positron–photon pair plasma with $g_*=5.5$; below $m_e$ the pairs annihilate and the photon gas remains with $g_*=2$. Electric charge neutrality and conserved quark number are imposed through chemical potentials. There is no weak, scalar or neutrino transition.
 
 ## Extended Review: Derivation, Limits, and Consistency
 

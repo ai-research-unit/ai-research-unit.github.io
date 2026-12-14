@@ -17,7 +17,7 @@
 
 The model is assumed to describe an unbroken primordial phase. The title's *universe creation* names that phase, not an event this article computes. The article does not model the transition out of the phase, the origin of the phase, or the history before it. It states what the phase is and what follows from it.
 
-**The phase in time.** Read on the standard cosmological clock, the phase opens at the Planck epoch and is over in a fraction of a second after the Big Bang. *The Duration of the Primordial Phase* computes its clock as $4.29\times10^{25}$ Planck times, which is $5.8\times10^{-18}\,\mathrm{s}$. The number is conditional on a bath and on radiation domination; what survives without those imports is the qualitative statement, that this is the earliest interval the corpus describes and that it is short.
+**The phase in time.** Read on the standard cosmological clock, the phase opens at the Planck epoch and is over in a fraction of a second after the Big Bang. *The Duration of the Primordial Phase* computes its clock as $4.29\times10^{25}$ Planck times, which is $4.2919\times10^{25}$. The number is conditional on a bath and on radiation domination; what survives without those imports is the qualitative statement, that this is the earliest interval the corpus describes and that it is short.
 
 The assumption has four parts.
 

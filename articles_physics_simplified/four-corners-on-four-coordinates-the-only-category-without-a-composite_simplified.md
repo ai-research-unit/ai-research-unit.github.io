@@ -31,7 +31,7 @@ pair of limits commutes.
 ### 3. The pairs
 
 Four coordinates give $\binom{4}{2}=6$ pairs, and none is a composite. In the display the pair
-$(v,\ \text{acceleration})$ is one, and it prints the $(Z\alpha)^{2}$ of the non-relativistic corner of a bound
+$(v,\ \text{acceleration})$ is one, and it prints the $(2\pi Z\alpha_u)^{2}$ of the non-relativistic corner of a bound
 state.
 
 ### 4. The comparison

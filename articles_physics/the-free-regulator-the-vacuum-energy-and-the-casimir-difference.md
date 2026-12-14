@@ -42,18 +42,18 @@ $$
 E_0=\frac12\sum_k\omega_k .
 $$
 
-The sum over $k$ diverges. In a box of volume $V$ the density of modes is $V\mathrm d^3k/(2\pi)^3$, and the sum
+The sum over $k$ diverges. In a box of volume $V$ the density of modes is $V\mathrm d^3k$, and the sum
 becomes
 
 $$
-E_0=\frac{V}{2}\int\frac{\mathrm d^3k}{(2\pi)^3}\omega_k .
+E_0=\frac{V}{2}\int\mathrm d^3k\omega_k .
 $$
 
 For large $k$, $\omega_k\approx |k|$, and the integral is quartically divergent:
 
 $$
-E_0\sim Vc\int^{\Lambda}\frac{\mathrm d^3k}{(2\pi)^3}|k|
-\sim Vc\frac{\Lambda^4}{8\pi^2}.
+E_0\sim Vc\int^{\Lambda}\mathrm d^3k|k|
+\sim Vc\,\pi\Lambda^4.
 $$
 
 The divergence is the free layer's one ultraviolet problem. It is not a loop divergence, because there is no loop;
@@ -66,7 +66,7 @@ A regulator makes the sum finite. Three are standard.
 **The cutoff.** Restrict the momentum to $|k|<\Lambda$. The integral becomes finite and depends on $\Lambda$:
 
 $$
-E_0(\Lambda)=Vc\frac{\Lambda^4}{8\pi^2}.
+E_0(\Lambda)=Vc\,\pi\Lambda^4.
 $$
 
 **Dimensional regularisation.** Continue the momentum integral to $d=4-\epsilon$ dimensions. The integral becomes a
@@ -123,21 +123,21 @@ $$
 The energy is
 
 $$
-E_0(d)=\frac{cA}{2}\int\frac{\mathrm d^2k_\parallel}{(2\pi)^2}
+E_0(d)=\frac{cA}{2}\int\mathrm d^2k_\parallel
 \sum_{n=1}^{\infty}\sqrt{k_\parallel^2+\left(\frac{n\pi}{d}\right)^2}.
 $$
 
 The sum diverges, and the difference is finite. The standard result is
 
 $$
-E_{\mathrm{Casimir}}(d)=-\frac{\pi^2cA}{720d^3}.
+E_{\mathrm{Casimir}}(d)=-\frac{\pi^4cA}{180d^3}.
 $$
 
 The negative sign is the attraction. The force is the derivative:
 
 $$
 F=-\frac{\partial E}{\partial d}
-=-\frac{\pi^2cA}{240d^4}.
+=-\frac{\pi^4cA}{60d^4}.
 $$
 
 The force is measurable, and it has been measured. It is the free layer's one finite quantum effect, and it needs no

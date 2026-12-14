@@ -204,7 +204,7 @@ The two are one truncation apart, and the truncation is the removal of a branch.
 
 | $\beta$ | relative error of $\Omega$ | phase rate | path for one radian | drift over $a_{0}$ |
 |---|---|---|---|---|
-| $1/137.036$ | $3.99\times10^{-5}$ | $1.114\times10^{-31}$ | $8.9599\times10^{30}$ | $1.46\times10^{-7}\ \mathrm{rad}$ |
+| $1/861.023$ | $3.99\times10^{-5}$ | $1.114\times10^{-31}$ | $8.9599\times10^{30}$ | $1.46\times10^{-7}\ \mathrm{rad}$ |
 | $0.01$ | $7.50\times10^{-5}$ | $3.934\times10^{-31}$ | $2.5423\times10^{30}$ | $5.14\times10^{-7}\ \mathrm{rad}$ |
 | $0.10$ | $7.51\times10^{-3}$ | $3.966\times10^{-27}$ | $2.5177\times10^{26}$ | $5.18\times10^{-3}\ \mathrm{rad}$ |
 | $0.50$ | $1.92\times10^{-1}$ | $3.115\times10^{-24}$ | $3.2088\times10^{23}$ | $4.07\ \mathrm{rad}$ |

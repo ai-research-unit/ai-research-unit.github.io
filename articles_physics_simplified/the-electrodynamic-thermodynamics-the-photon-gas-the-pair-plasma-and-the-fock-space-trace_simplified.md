@@ -114,7 +114,7 @@ And the gap is sharper here than one rung down: the Fock space **knows the spin*
 
 ### 7. What second quantisation changes, and the anomaly's residue
 
-The classical gas has no exclusion and no stimulated emission; the trace has both, and the two occupations are the difference. A classical Maxwell gas would have $n_\gamma$ independent of $T$, while the trace ties it to $T$ through $\mu_\gamma=0$. Normal ordering removes the zero-point sum, so the vacuum energy is zero by convention and the thermal energy is the excitation's; a different convention shifts the zero and changes nothing observable. The numbers are the trace's chemical potentials: $\mu_\gamma=0$ exactly, and $\mu_{e^-}=-\mu_{e^+}$ fixed by neutrality. The trace anomaly survives at finite temperature as a deviation of the pressure from $\varepsilon/3$ of order $\alpha^2(T)^4/m^4$, the thermal Euler–Heisenberg term; at $T=m_e$ its relative size is $\alpha^2=(1/137)^2=5.3\times10^{-5}$, falling as $(T/m_e)^4$.
+The classical gas has no exclusion and no stimulated emission; the trace has both, and the two occupations are the difference. A classical Maxwell gas would have $n_\gamma$ independent of $T$, while the trace ties it to $T$ through $\mu_\gamma=0$. Normal ordering removes the zero-point sum, so the vacuum energy is zero by convention and the thermal energy is the excitation's; a different convention shifts the zero and changes nothing observable. The numbers are the trace's chemical potentials: $\mu_\gamma=0$ exactly, and $\mu_{e^-}=-\mu_{e^+}$ fixed by neutrality. The trace anomaly survives at finite temperature as a deviation of the pressure from $\varepsilon/3$ of order $(2\pi\alpha_u)^{2}(T)^4/m^4$, the thermal Euler–Heisenberg term; at $T=m_e$ its relative size is $(2\pi\alpha_u)^2=5.3\times10^{-5}$, falling as $(T/m_e)^4$.
 
 ## What the Article Does Not Claim
 
@@ -130,7 +130,7 @@ The classical gas has no exclusion and no stimulated emission; the trace has bot
 2. The pressure is $\varepsilon/3$ because a massless mode's energy scales as $V^{-1/3}$, and the KMS period is $h/(T)=1.30\times10^{32}$ at $7.673\times10^{-33}$.
 3. The photon gas has $\varepsilon_\gamma=aT^4$ with $a=1.632\times10^{2}$, $n_\gamma=1.349\times10^{-96}(T/2.816\times10^{-33})^3$ and $\mu_\gamma=0$.
 4. The pair plasma has $\mu=0$ by neutrality and, per species, $\frac34$ of the photon's number and $\frac78$ of its energy, so the pair totals $1.75\,aT^4$.
-5. The mixture has $g_*=5.5$ and $\varepsilon=2.75\,aT^4$, with the trace anomaly's residue of order $\alpha^2(T)^4/m^4$.
+5. The mixture has $g_*=5.5$ and $\varepsilon=2.75\,aT^4$, with the trace anomaly's residue of order $(2\pi\alpha_u)^{2}(T)^4/m^4$.
 
 ## One-Sentence Version
 
@@ -140,4 +140,4 @@ The Gibbs trace over the promoted Fock space gives a photon gas with two polaris
 
 - The derivations of the Bose and Fermi products, the full KMS discussion, the integral evaluations, the entropy derivation, the freeze-out and Boltzmann-tail details, the vacuum-energy and second-quantisation discussion in full, the checks list, the summary of notation, the summary, and the further reading.
 
-Kept: the boxed trace, density and neutrality; the factorisation with $Z_{\mathrm B}$, $Z_{\mathrm F}$ and both occupations plus the comparison table; $p=\varepsilon/3$ from $\partial\omega/\partial V=-\omega/(3V)$ and the KMS period; $aT^4$, $a=1.632\times10^{2}$, $n_\gamma$ and the present-universe table; the neutrality proof, $\frac34$ and $\frac78$, the threshold, the $0.192$ mass correction and the $e^{-20}$ freeze-out; $g_*=5.5$, the species table and the $10^{17}$-against-$1.35\times10^{-43}$ rate; and the trace anomaly's $\alpha^2(T)^4/m^4$.
+Kept: the boxed trace, density and neutrality; the factorisation with $Z_{\mathrm B}$, $Z_{\mathrm F}$ and both occupations plus the comparison table; $p=\varepsilon/3$ from $\partial\omega/\partial V=-\omega/(3V)$ and the KMS period; $aT^4$, $a=1.632\times10^{2}$, $n_\gamma$ and the present-universe table; the neutrality proof, $\frac34$ and $\frac78$, the threshold, the $0.192$ mass correction and the $e^{-20}$ freeze-out; $g_*=5.5$, the species table and the $10^{17}$-against-$1.35\times10^{-43}$ rate; and the trace anomaly's $(2\pi\alpha_u)^{2}(T)^4/m^4$.

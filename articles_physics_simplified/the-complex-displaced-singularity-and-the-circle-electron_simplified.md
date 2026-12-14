@@ -5,7 +5,7 @@
 
 **Claim.** Displacing the point singularity of the vacuum Coulomb potential by the purely imaginary amount $\delta\tilde Q=-i\rho_{\mathrm{dsp}}\vec e_z$ opens it into a ring of radius $\rho_{\mathrm{dsp}}$ — Lanczos's circle electron — whose field is complex with a mesomagnetic imaginary part, and whose Hamiltonian function vanishes because the two divergent energies cancel exactly.
 
-**Symbols:** $\tilde A_\Phi=i a_t^{\prime}e_t$ the stationary potential, $Ξ$ its scalar potential $\frac{ϙ}{4\pi\epsilon}$ times the reciprocal distance; $\vec r_0$ the singularity's position; $\rho_{\mathrm{dsp}}>0$ the imaginary displacement; $\mathbb B_\Phi$ the material sector, $\mathbb B_\Psi$ the informational sector; $\Gamma$ the singular ring, $D$ the branch disk; $ϙ$ the charge; $r_b$ the complex retarded distance; $v$ the imaginary velocity; $H$ the Hamiltonian function.
+**Symbols:** $\tilde A_\Phi=i a_t^{\prime}e_t$ the stationary potential, $Ξ$ its scalar potential $\frac{ϙ}{\epsilon}$ times the reciprocal distance; $\vec r_0$ the singularity's position; $\rho_{\mathrm{dsp}}>0$ the imaginary displacement; $\mathbb B_\Phi$ the material sector, $\mathbb B_\Psi$ the informational sector; $\Gamma$ the singular ring, $D$ the branch disk; $ϙ$ the charge; $r_b$ the complex retarded distance; $v$ the imaginary velocity; $H$ the Hamiltonian function.
 
 ## The Load-Bearing Ideas
 

@@ -7,14 +7,14 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 
 ## Introduction
 
-**The claim.** The Electroweak Model has one restructuring — electroweak symmetry breaking at the scale $v\simeq246$ GeV — and four routes to the value of the electroweak scale or $M_W$: the tree-level gauge relation $M_W=gv/2$, the Fermi constant $G_F/\sqrt2=1/(2v^2)$, the radiative precision relation via $\Delta r$, and the threshold matching at $M_W,M_Z$ (with the top and Higgs thresholds). There is no colour threshold and no $\Lambda_{\mathrm{QCD}}$; the only thresholds are $v$ (the restructuring), $m_t$, $m_h$ and $M_W,M_Z$ (the massive gauge threshold).
+**The claim.** The Electroweak Model has one restructuring — electroweak symmetry breaking at the scale $v\simeq8.0384\times10^{-18}$ — and four routes to the value of the electroweak scale or $M_W$: the tree-level gauge relation $M_W=gv/2$, the Fermi constant $G_F/\sqrt2=1/(2v^2)$, the radiative precision relation via $\Delta r$, and the threshold matching at $M_W,M_Z$ (with the top and Higgs thresholds). There is no colour threshold and no $\Lambda_{\mathrm{QCD}}$; the only thresholds are $v$ (the restructuring), $m_t$, $m_h$ and $M_W,M_Z$ (the massive gauge threshold).
 
 **The answer.**
 
 $$
 \boxed{\;
 \text{one restructuring: }\ \mathrm{SU}(2)_L\times\mathrm{U}(1)_Y\to\mathrm{U}(1)_{\mathrm{em}}
-\ \text{at }v\simeq246\ \mathrm{GeV};
+\ \text{at }v\simeq8.0384\times10^{-18};
 \;}
 $$
 
@@ -28,7 +28,7 @@ M_W=\frac{gv}{2};\quad
 \;}
 $$
 
-with $M_W\simeq80.4$ GeV, $M_Z\simeq91.2$ GeV, $m_t\simeq173$ GeV, $m_h\simeq125$ GeV.
+with $M_W\simeq2.6272\times10^{-18}$, $M_Z\simeq2.9801\times10^{-18}$, $m_t\simeq5.653\times10^{-18}$, $m_h\simeq4.0845\times10^{-18}$.
 
 ## One Restructuring
 
@@ -41,13 +41,13 @@ The number of thresholds in the running is therefore four in structure: $v$ (the
 The same scale can be expressed in four ways:
 
 1. **Tree gauge relation:** $M_W=gv/2$ with $g$ from the gauge sector; at tree level $M_W/M_Z=\cos\theta_W$.
-2. **Fermi constant:** $G_F/\sqrt2=1/(2v^2)$, fixing $v\simeq246$ GeV; the $W$ exchange matching at $\Lambda=M_W$ gives $G_F/\sqrt2=g^2/(8M_W^2)$.
+2. **Fermi constant:** $G_F/\sqrt2=1/(2v^2)$, fixing $v\simeq8.0384\times10^{-18}$; the $W$ exchange matching at $\Lambda=M_W$ gives $G_F/\sqrt2=g^2/(8M_W^2)$.
 3. **Radiative precision:** the measured $M_W$ and $M_Z$ are related by $M_W^2=\rho M_Z^2\cos^2\theta_W$ with the loop correction $\Delta r$; using $\alpha,G_F,M_Z$ as inputs predicts $M_W$ including top and Higgs loops.
 4. **Threshold matching:** running the couplings from high scales through the top, Higgs and $W/Z$ thresholds gives the low-energy couplings and masses; matching at $M_W$ produces the Fermi theory.
 
 These four routes agree at tree level and differ by the loop corrections $\Delta r$, $\Delta\rho$ and the threshold finite terms; the agreement of the precision fit is a consistency test of the four-gauge-field, one-doublet content. Colour multiplicity three enters the top loops in the radiative route; no colour threshold or $g_s$ enters any route. Deformations (extra doublets, right-handed neutrinos) shift the threshold matching and the prediction.
 
-Checks: one restructuring $\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y\to\mathrm{U}(1)_{\mathrm{em}}$ at $v\simeq246$ GeV; four routes to $M_W$; values $M_W\simeq80.4$, $M_Z\simeq91.2$, $v\simeq246$, $m_t\simeq173$, $m_h\simeq125$ GeV; no colour threshold or $\Lambda_{\mathrm{QCD}}$; colour multiplicity three in top loops only.
+Checks: one restructuring $\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y\to\mathrm{U}(1)_{\mathrm{em}}$ at $v\simeq8.0384\times10^{-18}$; four routes to $M_W$; values $M_W\simeq80.4$, $M_Z\simeq91.2$, $v\simeq246$, $m_t\simeq173$, $m_h\simeq4.0845\times10^{-18}$; no colour threshold or $\Lambda_{\mathrm{QCD}}$; colour multiplicity three in top loops only.
 
 ## Detail: One Restructuring and Four Routes to a Value
 This article applies the Electroweak Model to an observable or a precision test, where the seventeen parameters enter through a small number of measured combinations.
@@ -57,19 +57,19 @@ The central relation of the article is
 $$
 \boxed{\;
 \text{one restructuring: }\ \mathrm{SU}(2)_L\times\mathrm{U}(1)_Y\to\mathrm{U}(1)_{\mathrm{em}}
-\ \text{at }v\simeq246\ \mathrm{GeV};
+\ \text{at }v\simeq8.0384\times10^{-18};
 \;}
 $$
 
 The conventions are those fixed at the head of the category: the gauge group is $\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$ with four connections $W^1,W^2,W^3,B$; the fermion list is twelve species with colour entering only as multiplicity three on every quark line; the scalar is one complex doublet $H$ with $Y_H=1/2$; and the truncation is dimension four. No colour connection is present, so no colour generator can be contracted and no colour vertex exists. Every equation below is dimensionless in the Original Planck Units, and every quark sum carries the explicit factor three.
 
-**Step 1.** with $M_W\simeq80.4$ GeV, $M_Z\simeq91.2$ GeV, $m_t\simeq173$ GeV, $m_h\simeq125$ GeV.
+**Step 1.** with $M_W\simeq2.6272\times10^{-18}$, $M_Z\simeq2.9801\times10^{-18}$, $m_t\simeq5.653\times10^{-18}$, $m_h\simeq4.0845\times10^{-18}$.
 
 **Step 2.** The electroweak symmetry breaking is the single phase restructuring of the model: the scalar doublet acquires the expectation value $v$, the three Goldstones become the longitudinal modes of $W^\pm,Z$, and the photon remains massless.
 
 **Step 3.** The number of thresholds in the running is therefore four in structure: $v$ (the symmetry breaking/mass generation), $M_W,M_Z$ (massive vector decoupling), $m_t$ (top quark), and $m_h$ (radial scalar); with the light fermion thresholds at their masses.
 
-**Step 4.** 1. **Tree gauge relation:** $M_W=gv/2$ with $g$ from the gauge sector; at tree level $M_W/M_Z=\cos\theta_W$. 2. **Fermi constant:** $G_F/\sqrt2=1/(2v^2)$, fixing $v\simeq246$ GeV; the $W$ exchange matching at $\Lambda=M_W$ gives $G_F/\sqrt2=g^2/(8M_W^2)$. 3.
+**Step 4.** 1. **Tree gauge relation:** $M_W=gv/2$ with $g$ from the gauge sector; at tree level $M_W/M_Z=\cos\theta_W$. 2. **Fermi constant:** $G_F/\sqrt2=1/(2v^2)$, fixing $v\simeq8.0384\times10^{-18}$; the $W$ exchange matching at $\Lambda=M_W$ gives $G_F/\sqrt2=g^2/(8M_W^2)$. 3.
 
 **What the derivation fixes.** It fixes the coefficient structure, the signs and the counting of rows. It does not fix the numerical values of the seventeen parameters; those are inputs of the model, and the separate parameter articles record their measured values and scheme dependence. The derivation also does not introduce any colour-charged object: the deleted gluon fields, QCD vertex and $\theta_{\mathrm{QCD}}$ term are absent throughout, and the word colour in this article always means the multiplicity factor three.
 

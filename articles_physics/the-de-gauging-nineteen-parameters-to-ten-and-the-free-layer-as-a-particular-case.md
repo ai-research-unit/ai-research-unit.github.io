@@ -235,7 +235,7 @@ Case 8 is the exception, and the exception is not a gap. The non-perturbative co
 
 We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 
-No binding, and the failure is total rather than gradual. The hydrogen spectrum is $E_n=-\tfrac12\alpha^2m_e/n^2$; the number $4.44\times10^{-28}$ is proportional to $\alpha^2$, and the layer sets $\alpha=0$. So the layer does not predict the spectrum with an error — it predicts a continuum. A free theory has no bound states, and every number in chemistry is a bound-state number.
+No binding, and the failure is total rather than gradual. The hydrogen spectrum is $E_n=-\tfrac12(2\pi\alpha_u)^{2}m_e/n^2$; the number $4.44\times10^{-28}$ is proportional to $(2\pi\alpha_u)^{2}$, and the layer sets $2\pi\alpha_u=0$. So the layer does not predict the spectrum with an error — it predicts a continuum. A free theory has no bound states, and every number in chemistry is a bound-state number.
 
 No width and no decay. A decay is a three-point process, and the layer's vertex count is zero (§*The Four Counts*). The $W$, the $Z$, the Higgs and the top all have tree-level widths in Case 2; in the layer they have none, and the loss is structural rather than numeric.
 

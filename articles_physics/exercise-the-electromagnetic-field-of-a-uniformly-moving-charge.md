@@ -25,7 +25,7 @@ D = R\kappa,
 $$
 the Liénard–Wiechert potential is $\tilde{A}_{\Phi} = \frac{\mu ϙ}{4\pi D}\tilde{V}_{\Phi}$ with $\tilde{V}_{\Phi} = i\,e_t + \vec v(t'_{\mathrm{ret}})$. The field splits exactly into a velocity part and an acceleration part, and for the velocity part the parent's closed component formula is
 $$
-\vec E_v = \frac{ϙ}{4\pi\epsilon}\,\frac{(\operatorname{sech}^{2}\theta_{\mathrm{rap}})\left(\vec u_R-\vec v\right)}{\kappa^3 R^2},
+\vec E_v = \frac{ϙ}{\epsilon}\,\frac{(\operatorname{sech}^{2}\theta_{\mathrm{rap}})\left(\vec u_R-\vec v\right)}{\kappa^3 R^2},
 \qquad
 \vec B = \frac{1}{c}\,\vec u_R\times\vec E,
 \qquad
@@ -61,14 +61,14 @@ D = \sqrt{d_\parallel^2 + (\operatorname{sech}^{2}\theta_{\mathrm{rap}})\,d_\per
 $$
 the field of a charge in uniform motion is, in closed form about the **present** position,
 $$
-\vec E = \frac{ϙ}{4\pi\epsilon}\,\frac{\operatorname{sech}^{2}\theta_{\mathrm{rap}}\,\vec d}{\left(d_\parallel^2 + (\operatorname{sech}^{2}\theta_{\mathrm{rap}})\,d_\perp^2\right)^{3/2}}
-= \frac{ϙ}{4\pi\epsilon}\,\frac{(\operatorname{sech}^{2}\theta_{\mathrm{rap}})\,\vec d}{\left(d_\parallel^2 + d_\perp^2/\cosh^{2}\theta_{\mathrm{rap}}\right)^{3/2}},
+\vec E = \frac{ϙ}{\epsilon}\,\frac{\operatorname{sech}^{2}\theta_{\mathrm{rap}}\,\vec d}{\left(d_\parallel^2 + (\operatorname{sech}^{2}\theta_{\mathrm{rap}})\,d_\perp^2\right)^{3/2}}
+= \frac{ϙ}{\epsilon}\,\frac{(\operatorname{sech}^{2}\theta_{\mathrm{rap}})\,\vec d}{\left(d_\parallel^2 + d_\perp^2/\cosh^{2}\theta_{\mathrm{rap}}\right)^{3/2}},
 \qquad
 \vec B = \vec v\times\vec E,
 $$
 with $\cosh\theta_{\mathrm{rap}}=(1-\tanh^{2}\theta_{\mathrm{rap}})^{-1/2}=\cosh\theta_{\mathrm{rap}}$. In the parameter the same field is
 $$
-\vec E = \frac{ϙ}{4\pi\epsilon}\,\frac{\operatorname{sech}^{2}\theta_{\mathrm{rap}}\,\vec d}{\left(d_\parallel^2 + d_\perp^2\operatorname{sech}^{2}\theta_{\mathrm{rap}}\right)^{3/2}},
+\vec E = \frac{ϙ}{\epsilon}\,\frac{\operatorname{sech}^{2}\theta_{\mathrm{rap}}\,\vec d}{\left(d_\parallel^2 + d_\perp^2\operatorname{sech}^{2}\theta_{\mathrm{rap}}\right)^{3/2}},
 \qquad
 \vec B = \tanh\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}}\times\vec E ,
 $$
@@ -157,7 +157,7 @@ the emission event is $2.13$ away from the present position while the field poin
 
 **Statement.** (a) Substitute the present-position identities of Problem 1 into the parent's velocity field to obtain
 $$
-\vec E = \frac{ϙ}{4\pi\epsilon}\,\frac{\operatorname{sech}^{2}\theta_{\mathrm{rap}}\,\vec d}{D^3},
+\vec E = \frac{ϙ}{\epsilon}\,\frac{\operatorname{sech}^{2}\theta_{\mathrm{rap}}\,\vec d}{D^3},
 \qquad
 \vec B = \vec v\times\vec E,
 $$
@@ -165,9 +165,9 @@ and note that $\vec E\parallel\vec d$. (b) Show that the field falls as $1/d^2$ 
 
 **Solution (a).** Insert $\vec u_R-\vec v = \vec d/R$ and $\kappa R = D$ into $\vec E_v$:
 $$
-\vec E_v = \frac{ϙ}{4\pi\epsilon}\,\frac{(\operatorname{sech}^{2}\theta_{\mathrm{rap}})}{\kappa^3 R^2}\,\frac{\vec d}{R}
-= \frac{ϙ}{4\pi\epsilon}\,\frac{(\operatorname{sech}^{2}\theta_{\mathrm{rap}})\,\vec d}{\kappa^3 R^3}
-= \frac{ϙ}{4\pi\epsilon}\,\frac{(\operatorname{sech}^{2}\theta_{\mathrm{rap}})\,\vec d}{D^3},
+\vec E_v = \frac{ϙ}{\epsilon}\,\frac{(\operatorname{sech}^{2}\theta_{\mathrm{rap}})}{\kappa^3 R^2}\,\frac{\vec d}{R}
+= \frac{ϙ}{\epsilon}\,\frac{(\operatorname{sech}^{2}\theta_{\mathrm{rap}})\,\vec d}{\kappa^3 R^3}
+= \frac{ϙ}{\epsilon}\,\frac{(\operatorname{sech}^{2}\theta_{\mathrm{rap}})\,\vec d}{D^3},
 $$
 so $\vec E$ is **parallel to the present separation** $\vec d$: the field points radially away from the charge's *present* position even though it propagated from the retarded one. For the magnetic field, write $\vec u_R = \vec d/R + \vec v$; then
 $$
@@ -177,18 +177,18 @@ because $\vec E\parallel\vec d$, and hence $\vec B = \frac{1}{c}\vec u_R\times\v
 
 **Solution (b).** At a fixed direction $\vec u_d$ one has $D = d\sqrt{\cos^2\theta + \sin^2\theta/\cosh^{2}\theta_{\mathrm{rap}}}$, where $\theta$ is the angle between $\vec d$ and $\vec v$, so $D\propto d$ and
 $$
-|\vec E| = \frac{ϙ}{4\pi\epsilon}\,\frac{\operatorname{sech}^{2}\theta_{\mathrm{rap}}}{d^2\left(\cos^2\theta + \sin^2\theta/\cosh^{2}\theta_{\mathrm{rap}}\right)^{3/2}} \propto \frac{1}{d^2}.
+|\vec E| = \frac{ϙ}{\epsilon}\,\frac{\operatorname{sech}^{2}\theta_{\mathrm{rap}}}{d^2\left(\cos^2\theta + \sin^2\theta/\cosh^{2}\theta_{\mathrm{rap}}\right)^{3/2}} \propto \frac{1}{d^2}.
 $$
-The falloff is therefore inverse-square about the present position, with no residual $\kappa$-dependence once the direction is held fixed. The surfaces of constant scalar potential, $\xi_{\mathrm{scp}} = \frac{ϙ}{4\pi\epsilon D} = \text{const}$, are
+The falloff is therefore inverse-square about the present position, with no residual $\kappa$-dependence once the direction is held fixed. The surfaces of constant scalar potential, $\xi_{\mathrm{scp}} = \frac{ϙ}{\epsilon D} = \text{const}$, are
 $$
 d_\parallel^2 + \frac{d_\perp^2}{\cosh^{2}\theta_{\mathrm{rap}}} = D_0^2 ,
 $$
 ellipsoids of revolution about the velocity axis, with $D_0$ the constant value of $D$ on the surface: semiaxis $D_0$ along the motion and $\cosh\theta_{\mathrm{rap}} D_0$ transverse to it, flattened along the direction of motion, the **Heaviside ellipsoid**. The same flattening is visible in the field: it is enhanced in the transverse plane and suppressed along the motion, as Problem 4 makes quantitative.
 
-**Solution (c).** Since $d\vec v/dt'_{\mathrm{ret}} = 0$ identically, the parent's acceleration field $\vec E_a$, which is linear in $d\vec v/dt'_{\mathrm{ret}}$, vanishes at every event; the uniform field is entirely the velocity field. With $\vec B = \vec v\times\vec E$ one has $\vec E\perp\vec B$ and, using $\vec u_R\cdot\vec E = \frac{ϙ}{4\pi\epsilon}\frac{\operatorname{sech}^{2}\theta_{\mathrm{rap}}}{D^2}$ (from Problem 1(c) and the parent),
+**Solution (c).** Since $d\vec v/dt'_{\mathrm{ret}} = 0$ identically, the parent's acceleration field $\vec E_a$, which is linear in $d\vec v/dt'_{\mathrm{ret}}$, vanishes at every event; the uniform field is entirely the velocity field. With $\vec B = \vec v\times\vec E$ one has $\vec E\perp\vec B$ and, using $\vec u_R\cdot\vec E = \frac{ϙ}{\epsilon}\frac{\operatorname{sech}^{2}\theta_{\mathrm{rap}}}{D^2}$ (from Problem 1(c) and the parent),
 $$
 I_1 = \vec E^2 - c^2\vec B^2 = \left(\vec u_R\cdot\vec E\right)^2
-= \left(\frac{ϙ}{4\pi\epsilon}\,\frac{\operatorname{sech}^{2}\theta_{\mathrm{rap}}}{D^2}\right)^{\!2} > 0,
+= \left(\frac{ϙ}{\epsilon}\,\frac{\operatorname{sech}^{2}\theta_{\mathrm{rap}}}{D^2}\right)^{\!2} > 0,
 \qquad
 I_2 = \vec E\cdot\vec B = 0 .
 $$
@@ -198,11 +198,11 @@ The field is of electric type with a nonzero longitudinal component and is **not
 
 ## Problem 3: The Non-Relativistic Limit Must Reduce to Coulomb
 
-**Statement.** Take $\tanh\theta_{\mathrm{rap}}\to0$ at fixed present separation $\vec d$ and show that the closed form reduces to the Coulomb field $\vec E = \frac{ϙ}{4\pi\epsilon}\vec u_d/d^2$, that the magnetic field vanishes linearly in $\tanh\theta_{\mathrm{rap}}$, and that the leading correction is of order $\tanh^{2}\theta_{\mathrm{rap}}$. Confirm that the retarded and present positions coincide in this limit.
+**Statement.** Take $\tanh\theta_{\mathrm{rap}}\to0$ at fixed present separation $\vec d$ and show that the closed form reduces to the Coulomb field $\vec E = \frac{ϙ}{\epsilon}\vec u_d/d^2$, that the magnetic field vanishes linearly in $\tanh\theta_{\mathrm{rap}}$, and that the leading correction is of order $\tanh^{2}\theta_{\mathrm{rap}}$. Confirm that the retarded and present positions coincide in this limit.
 
 **Solution.** As $\tanh\theta_{\mathrm{rap}}\to0$ one has $D = \sqrt{d_\parallel^2+(\operatorname{sech}^{2}\theta_{\mathrm{rap}})d_\perp^2}\to d$ and $\operatorname{sech}^{2}\theta_{\mathrm{rap}}\to1$, so
 $$
-\vec E \to \frac{ϙ}{4\pi\epsilon}\,\frac{\vec d}{d^3} = \frac{ϙ}{4\pi\epsilon}\,\frac{\vec u_d}{d^2},
+\vec E \to \frac{ϙ}{\epsilon}\,\frac{\vec d}{d^3} = \frac{ϙ}{\epsilon}\,\frac{\vec u_d}{d^2},
 \qquad
 \vec B = \vec v\times\vec E \to 0 .
 $$
@@ -213,7 +213,7 @@ $$
 \frac{|\vec E|}{E_C} = \frac{\operatorname{sech}^{2}\theta_{\mathrm{rap}}}{\left(\operatorname{sech}^{2}\theta_{\mathrm{rap}}\sin^2\theta\right)^{3/2}}
 = 1 + \tanh^{2}\theta_{\mathrm{rap}}\left(\tfrac{3}{2}\sin^2\theta - 1\right) + O(\tanh^{4}\theta_{\mathrm{rap}}),
 $$
-where $E_C = \frac{ϙ}{4\pi\epsilon d^2}$ is the Coulomb field at the same distance. There is **no term linear in $\tanh\theta_{\mathrm{rap}}$**: the field depends on the velocity only through $\tanh^{2}\theta_{\mathrm{rap}}$ and the fixed direction $\vec u_{\mathrm{rap}}$. The leading correction is $O(\tanh^{2}\theta_{\mathrm{rap}})$, is anisotropic, and sits entirely in the magnitude — the direction is already the radial direction at every $\tanh\theta_{\mathrm{rap}}$. It is a suppression of relative size $\tanh^{2}\theta_{\mathrm{rap}}$ along the motion ($\theta=0$) and an enhancement of relative size $\tfrac12\tanh^{2}\theta_{\mathrm{rap}}$ in the transverse plane ($\theta=\pi/2$), the first glimpse of the flattening that dominates at the other end of the range.
+where $E_C = \frac{ϙ}{\epsilon d^2}$ is the Coulomb field at the same distance. There is **no term linear in $\tanh\theta_{\mathrm{rap}}$**: the field depends on the velocity only through $\tanh^{2}\theta_{\mathrm{rap}}$ and the fixed direction $\vec u_{\mathrm{rap}}$. The leading correction is $O(\tanh^{2}\theta_{\mathrm{rap}})$, is anisotropic, and sits entirely in the magnitude — the direction is already the radial direction at every $\tanh\theta_{\mathrm{rap}}$. It is a suppression of relative size $\tanh^{2}\theta_{\mathrm{rap}}$ along the motion ($\theta=0$) and an enhancement of relative size $\tfrac12\tanh^{2}\theta_{\mathrm{rap}}$ in the transverse plane ($\theta=\pi/2$), the first glimpse of the flattening that dominates at the other end of the range.
 
 **Evidence.** The maximum relative deviation from Coulomb over the sphere was computed exactly, and at $\tanh\theta_{\mathrm{rap}} = 0.1,\,0.01,\,0.001$ it equalled $\tanh^{2}\theta_{\mathrm{rap}}$ to six decimals, attained at $\theta=0$; the transverse value was $1+\tfrac12\tanh^{2}\theta_{\mathrm{rap}}+O(\tanh^{4}\theta_{\mathrm{rap}})$ (e.g. $1.005038$ at $\tanh\theta_{\mathrm{rap}}=0.1$). The direction test $|\vec E\times\vec d| = 0$ held for every $\tanh\theta_{\mathrm{rap}}$, not only in the limit, and the retarded offset $\tanh\theta_{\mathrm{rap}} R$ vanished as $\tanh\theta_{\mathrm{rap}}\to0$. This limit is the familiar static anchor and therefore the check a reader reaches for first; by itself it could not distinguish the closed form from any other expression with the same static limit, which is why Problem 4 and Problem 5 are checked as well.
 
@@ -221,7 +221,7 @@ where $E_C = \frac{ϙ}{4\pi\epsilon d^2}$ is the Coulomb field at the same dista
 
 **Statement.** (a) With $\theta$ the angle between $\vec d$ and $\vec v$, write the field magnitude as
 $$
-|\vec E| = \frac{ϙ}{4\pi\epsilon d^2}\,\frac{1}{\cosh^{2}\theta_{\mathrm{rap}}\left(\operatorname{sech}^{2}\theta_{\mathrm{rap}}\sin^2\theta\right)^{3/2}},
+|\vec E| = \frac{ϙ}{\epsilon d^2}\,\frac{1}{\cosh^{2}\theta_{\mathrm{rap}}\left(\operatorname{sech}^{2}\theta_{\mathrm{rap}}\sin^2\theta\right)^{3/2}},
 $$
 and show that it is peaked at $\theta=\pi/2$, enhanced by $\cosh\theta_{\mathrm{rap}}$ over the Coulomb field at the same distance, suppressed by $\operatorname{sech}^{2}\theta_{\mathrm{rap}}$ at $\theta=0$, and of angular width of order $1/\cosh\theta_{\mathrm{rap}}$. (b) Determine in exactly what sense the field becomes purely transverse. (c) Show that the $1/d^2$ law and the radial direction survive the limit.
 
@@ -233,7 +233,7 @@ so
 $$
 \frac{|\vec E|}{E_C} = \frac{1}{\cosh^{2}\theta_{\mathrm{rap}}\left(\operatorname{sech}^{2}\theta_{\mathrm{rap}}\sin^2\theta\right)^{3/2}},
 \qquad
-E_C = \frac{ϙ}{4\pi\epsilon d^2}.
+E_C = \frac{ϙ}{\epsilon d^2}.
 $$
 At $\theta=\pi/2$ the factor is $1/(\cosh^{2}\theta_{\mathrm{rap}}(\operatorname{sech}^{2}\theta_{\mathrm{rap}})^{3/2}) = 1/(\cosh^{2}\theta_{\mathrm{rap}}\cosh\theta_{\mathrm{rap}}^{-3}) = \cosh\theta_{\mathrm{rap}}$: the transverse field is larger than the Coulomb field at the same distance by $\cosh\theta_{\mathrm{rap}}$. At $\theta=0$ it is $\operatorname{sech}^{2}\theta_{\mathrm{rap}}$. The profile is monotone in $\theta\in[0,\pi/2]$ and symmetric about the transverse plane. Expanding near $\theta=\pi/2$, with $\delta = \pi/2-\theta$,
 $$
@@ -249,16 +249,16 @@ The field is therefore concentrated into a **pancake** of angular half-width $\s
 
 - In the **transverse plane** $d_\parallel=0$, one has $\vec E\parallel\vec d_\perp\perp\vec v$ and $\vec B = \vec v\times\vec E$ perpendicular to both, so both fields are purely transverse there, with
 $$
-|\vec E| = \frac{\cosh\theta_{\mathrm{rap}}\,ϙ}{4\pi\epsilon\,d_\perp^2}.
+|\vec E| = \frac{\cosh\theta_{\mathrm{rap}}\,ϙ}{\epsilon\,d_\perp^2}.
 $$
-- At a fixed **impact parameter** $b = d_\perp$, the field is concentrated in $|d_\parallel|\lesssim b/\cosh\theta_{\mathrm{rap}}$. The transverse peak at $d_\parallel = 0$ is $\cosh\theta_{\mathrm{rap}} ϙ/(4\pi\epsilon b^2)$, while the longitudinal component has a $\cosh\theta_{\mathrm{rap}}$-independent maximum. From
+- At a fixed **impact parameter** $b = d_\perp$, the field is concentrated in $|d_\parallel|\lesssim b/\cosh\theta_{\mathrm{rap}}$. The transverse peak at $d_\parallel = 0$ is $\cosh\theta_{\mathrm{rap}} ϙ/(\epsilon b^2)$, while the longitudinal component has a $\cosh\theta_{\mathrm{rap}}$-independent maximum. From
 $$
-E_\parallel = \frac{ϙ}{4\pi\epsilon}\,\frac{(\operatorname{sech}^{2}\theta_{\mathrm{rap}})\,d_\parallel}{\left(d_\parallel^2+b^2/\cosh^{2}\theta_{\mathrm{rap}}\right)^{3/2}},
+E_\parallel = \frac{ϙ}{\epsilon}\,\frac{(\operatorname{sech}^{2}\theta_{\mathrm{rap}})\,d_\parallel}{\left(d_\parallel^2+b^2/\cosh^{2}\theta_{\mathrm{rap}}\right)^{3/2}},
 $$
 the maximum of $|E_\parallel|$ occurs at $|d_\parallel| = b/(\sqrt{2}\cosh\theta_{\mathrm{rap}})$ and equals
 $$
-\max_{d_\parallel}|E_\parallel| = \frac{ϙ}{4\pi\epsilon b^2}\,\frac{1}{\sqrt{2}\,(3/2)^{3/2}}
-= \frac{0.3849\,ϙ}{4\pi\epsilon b^2}.
+\max_{d_\parallel}|E_\parallel| = \frac{ϙ}{\epsilon b^2}\,\frac{1}{\sqrt{2}\,(3/2)^{3/2}}
+= \frac{0.3849\,ϙ}{\epsilon b^2}.
 $$
 Hence
 $$
@@ -310,7 +310,7 @@ d_2 = \sqrt{\cosh^{2}\theta_{\mathrm{rap}}d_\parallel^2+d_\perp^2} = \cosh\theta
 $$
 the parallel component is stretched by $\cosh\theta_{\mathrm{rap}}$, which is length contraction read in the inverse direction — the rest-frame sphere of radius $d_2$ appears in the lab as the Heaviside ellipsoid of Problem 2. The rest-frame field is
 $$
-\vec E_2 = \frac{ϙ}{4\pi\epsilon}\,\frac{\vec d_2}{d_2^3},
+\vec E_2 = \frac{ϙ}{\epsilon}\,\frac{\vec d_2}{d_2^3},
 \qquad
 \vec B_2 = 0,
 \qquad
@@ -318,9 +318,9 @@ $$
 $$
 Transforming back to the lab, $\vec E_\parallel = \vec E_{2,\parallel}$ and $\vec E_\perp = \cosh\theta_{\mathrm{rap}}\vec E_{2,\perp}$ (since $\vec B_2=0$), so
 $$
-\vec E = \frac{ϙ}{4\pi\epsilon}\,\frac{\cosh\theta_{\mathrm{rap}}\,\vec d}{d_2^3}
-= \frac{ϙ}{4\pi\epsilon}\,\frac{\cosh\theta_{\mathrm{rap}}\,\vec d}{\cosh^{3}\theta_{\mathrm{rap}} D^3}
-= \frac{ϙ}{4\pi\epsilon}\,\frac{(\operatorname{sech}^{2}\theta_{\mathrm{rap}})\,\vec d}{D^3},
+\vec E = \frac{ϙ}{\epsilon}\,\frac{\cosh\theta_{\mathrm{rap}}\,\vec d}{d_2^3}
+= \frac{ϙ}{\epsilon}\,\frac{\cosh\theta_{\mathrm{rap}}\,\vec d}{\cosh^{3}\theta_{\mathrm{rap}} D^3}
+= \frac{ϙ}{\epsilon}\,\frac{(\operatorname{sech}^{2}\theta_{\mathrm{rap}})\,\vec d}{D^3},
 $$
 which is exactly the closed form of Problem 2. The magnetic field carried back by the boost is $\vec B = \vec v\times\vec E$.
 
@@ -332,22 +332,22 @@ which is exactly the closed form of Problem 2. The magnetic field carried back b
 
 **Statement.** (a) Verify the closed form on two independent cases. (b) Quantify the present-position fallacy by comparing the true field with the Coulomb field of the present position and with the Coulomb field of the retarded position. (c) Evaluate the invariants $I_1, I_2$, the biquaternion norm, and $\tilde{F}^2$, and state what they imply about radiation.
 
-**Solution (a).** The two cases of Problems 3 and 4 are logically independent. The non-relativistic limit returns Coulomb with an $O(\tanh^{2}\theta_{\mathrm{rap}})$ anisotropic correction and is insensitive to the $\cosh\theta_{\mathrm{rap}}$-dependent factor that dominates at high speed; the ultrarelativistic transverse-plane value $|\vec E| = \cosh\theta_{\mathrm{rap}} ϙ/(4\pi\epsilon d_\perp^2)$ is not accessible from the static theory by any limit and does not follow from Problem 3. Both are reproduced by the closed form exactly, and a third independent check — the rotor boost of Problem 5, which uses the biquaternion algebra rather than the Liénard–Wiechert formula — agrees as well. None of the checks is the configuration that suggested the formula: the closed form was obtained by eliminating $\vec R$ from the parent's formula, a route that could have produced the wrong present-position dependence while still passing the Coulomb limit.
+**Solution (a).** The two cases of Problems 3 and 4 are logically independent. The non-relativistic limit returns Coulomb with an $O(\tanh^{2}\theta_{\mathrm{rap}})$ anisotropic correction and is insensitive to the $\cosh\theta_{\mathrm{rap}}$-dependent factor that dominates at high speed; the ultrarelativistic transverse-plane value $|\vec E| = \cosh\theta_{\mathrm{rap}} ϙ/(\epsilon d_\perp^2)$ is not accessible from the static theory by any limit and does not follow from Problem 3. Both are reproduced by the closed form exactly, and a third independent check — the rotor boost of Problem 5, which uses the biquaternion algebra rather than the Liénard–Wiechert formula — agrees as well. None of the checks is the configuration that suggested the formula: the closed form was obtained by eliminating $\vec R$ from the parent's formula, a route that could have produced the wrong present-position dependence while still passing the Coulomb limit.
 
 **Solution (b).** The true electric field points along $\vec d$, so it is tempting to write it as the Coulomb field of the present position. It is not: with $\theta$ the angle between $\vec d$ and $\vec v$,
 $$
 \vec E = \Lambda(\theta)\,\vec E_{C,\text{present}},
 \qquad
-\vec E_{C,\text{present}} = \frac{ϙ}{4\pi\epsilon}\,\frac{\vec d}{d^3},
+\vec E_{C,\text{present}} = \frac{ϙ}{\epsilon}\,\frac{\vec d}{d^3},
 \qquad
 \Lambda(\theta) = \frac{\operatorname{sech}^{2}\theta_{\mathrm{rap}}}{\left(\operatorname{sech}^{2}\theta_{\mathrm{rap}}\sin^2\theta\right)^{3/2}} = \frac{(\operatorname{sech}^{2}\theta_{\mathrm{rap}})\,d^3}{D^3}.
 $$
-The scalar factor $\Lambda$ runs from $\operatorname{sech}^{2}\theta_{\mathrm{rap}}$ along the motion to $\cosh\theta_{\mathrm{rap}}$ in the transverse plane, so the present-position Coulomb formula fails by an anisotropic factor that is not a small correction at relativistic speeds. Nor is the retarded-position Coulomb formula correct: $\vec E_{\mathrm{ret},C} = \frac{ϙ}{4\pi\epsilon}\vec u_R/R^2$ points along $\vec u_R$, not along $\vec d$, and its magnitude differs as well. The correct statement is the exact one of Problem 2: the field is radial *from the present position* with the Heaviside magnitude; neither the retarded nor the present position alone determines it.
+The scalar factor $\Lambda$ runs from $\operatorname{sech}^{2}\theta_{\mathrm{rap}}$ along the motion to $\cosh\theta_{\mathrm{rap}}$ in the transverse plane, so the present-position Coulomb formula fails by an anisotropic factor that is not a small correction at relativistic speeds. Nor is the retarded-position Coulomb formula correct: $\vec E_{\mathrm{ret},C} = \frac{ϙ}{\epsilon}\vec u_R/R^2$ points along $\vec u_R$, not along $\vec d$, and its magnitude differs as well. The correct statement is the exact one of Problem 2: the field is radial *from the present position* with the Heaviside magnitude; neither the retarded nor the present position alone determines it.
 
 **Solution (c).** With $\vec B = \vec v\times\vec E$ one has $\vec E\perp\vec B$ and
 $$
 I_1 = \vec E^2 - c^2\vec B^2 = \left(\vec u_R\cdot\vec E\right)^2
-= \left(\frac{ϙ}{4\pi\epsilon}\,\frac{\operatorname{sech}^{2}\theta_{\mathrm{rap}}}{D^2}\right)^{\!2} > 0,
+= \left(\frac{ϙ}{\epsilon}\,\frac{\operatorname{sech}^{2}\theta_{\mathrm{rap}}}{D^2}\right)^{\!2} > 0,
 \qquad
 I_2 = \vec E\cdot\vec B = 0 .
 $$
@@ -381,14 +381,14 @@ The field is of electric type, is **not** null, and is not a zero divisor: $\lan
 3. **The root.** $R=(\tanh\theta_{\mathrm{rap}} d_\parallel\pm\sqrt{\tanh^{2}\theta_{\mathrm{rap}}d_\parallel^2+(\operatorname{sech}^{2}\theta_{\mathrm{rap}})d^2})/(\operatorname{sech}^{2}\theta_{\mathrm{rap}})$, and since $\sqrt{\tanh^{2}\theta_{\mathrm{rap}}d_\parallel^2+(\operatorname{sech}^{2}\theta_{\mathrm{rap}})d^2}\ge\tanh\theta_{\mathrm{rap}}|d_\parallel|\ge\tanh\theta_{\mathrm{rap}} d_\parallel$ the minus branch is non-positive.
 4. **The denominator.** $D=R(\operatorname{sech}^{2}\theta_{\mathrm{rap}})-\tanh\theta_{\mathrm{rap}} d_\parallel=\sqrt{\tanh^{2}\theta_{\mathrm{rap}}d_\parallel^2+(\operatorname{sech}^{2}\theta_{\mathrm{rap}})d^2}=\sqrt{d_\parallel^2+(\operatorname{sech}^{2}\theta_{\mathrm{rap}})d_\perp^2}=\sqrt{d_\parallel^2+d_\perp^2/\cosh^{2}\theta_{\mathrm{rap}}}$.
 5. **The present-direction identities.** $\vec u_R-\vec v=(\vec R-R\vec v)/R=\vec d/R$, and $\vec u_R\cdot\vec d=d^2/R+\tanh\theta_{\mathrm{rap}} d_\parallel=D$ by the quadratic.
-6. **The closed field.** $\vec E_v=(ϙ/4\pi\epsilon)(\operatorname{sech}^{2}\theta_{\mathrm{rap}})\vec d/(\kappa^3R^3)=ϙ(\operatorname{sech}^{2}\theta_{\mathrm{rap}})\vec d/(4\pi\epsilon D^3)$, parallel to $\vec d$; then $\vec u_R\times\vec E=\vec d\times\vec E/R+\vec v\times\vec E=\vec v\times\vec E$, so $\vec B=\vec u_R\times\vec E/c=\vec v\times\vec E/c^2$.
-7. **The Heaviside ellipsoid.** $\vec u_R\cdot\vec E=ϙ(\operatorname{sech}^{2}\theta_{\mathrm{rap}})/(4\pi\epsilon D^2)$, and $D=d\sqrt{\cos^2\theta+\sin^2\theta/\cosh^{2}\theta_{\mathrm{rap}}}$ makes $|\vec E|=(ϙ/4\pi\epsilon)(\operatorname{sech}^{2}\theta_{\mathrm{rap}})/(d^2(\cos^2\theta+\sin^2\theta/\cosh^{2}\theta_{\mathrm{rap}})^{3/2})$; the constant-$D$ surfaces $d_\parallel^2+d_\perp^2/\cosh^{2}\theta_{\mathrm{rap}}=D_0^2$ have semiaxes $D_0$ and $\cosh\theta_{\mathrm{rap}} D_0$.
+6. **The closed field.** $\vec E_v=(ϙ/\epsilon)(\operatorname{sech}^{2}\theta_{\mathrm{rap}})\vec d/(\kappa^3R^3)=ϙ(\operatorname{sech}^{2}\theta_{\mathrm{rap}})\vec d/(\epsilon D^3)$, parallel to $\vec d$; then $\vec u_R\times\vec E=\vec d\times\vec E/R+\vec v\times\vec E=\vec v\times\vec E$, so $\vec B=\vec u_R\times\vec E/c=\vec v\times\vec E/c^2$.
+7. **The Heaviside ellipsoid.** $\vec u_R\cdot\vec E=ϙ(\operatorname{sech}^{2}\theta_{\mathrm{rap}})/(\epsilon D^2)$, and $D=d\sqrt{\cos^2\theta+\sin^2\theta/\cosh^{2}\theta_{\mathrm{rap}}}$ makes $|\vec E|=(ϙ/\epsilon)(\operatorname{sech}^{2}\theta_{\mathrm{rap}})/(d^2(\cos^2\theta+\sin^2\theta/\cosh^{2}\theta_{\mathrm{rap}})^{3/2})$; the constant-$D$ surfaces $d_\parallel^2+d_\perp^2/\cosh^{2}\theta_{\mathrm{rap}}=D_0^2$ have semiaxes $D_0$ and $\cosh\theta_{\mathrm{rap}} D_0$.
 8. **The electric type.** $I_1=\vec E^2-c^2\vec B^2=(\vec u_R\cdot\vec E)^2>0$ and $I_2=\vec E\cdot\vec B=0$, so $\langle\tilde F\rangle_{\natural}=-I_1\neq0$ and $\tilde F^2\neq0$: not a radiation field.
-9. **The Coulomb limit.** $\tanh\theta_{\mathrm{rap}}\to0$ gives $D\to d$, $\vec E\to(ϙ/4\pi\epsilon)\vec u_d/d^2$, $\vec B\to0$, and $R\to d$ with the offset $\tanh\theta_{\mathrm{rap}} R\to0$.
+9. **The Coulomb limit.** $\tanh\theta_{\mathrm{rap}}\to0$ gives $D\to d$, $\vec E\to(ϙ/\epsilon)\vec u_d/d^2$, $\vec B\to0$, and $R\to d$ with the offset $\tanh\theta_{\mathrm{rap}} R\to0$.
 10. **The correction.** $|E|/E_C=(\operatorname{sech}^{2}\theta_{\mathrm{rap}})/(\operatorname{sech}^{2}\theta_{\mathrm{rap}}\sin^2\theta)^{3/2}=1+\tanh^{2}\theta_{\mathrm{rap}}(\tfrac32\sin^2\theta-1)+O(\tanh^{4}\theta_{\mathrm{rap}})$: no linear term, suppression $\tanh^{2}\theta_{\mathrm{rap}}$ at $\theta=0$ and enhancement $\tfrac12\tanh^{2}\theta_{\mathrm{rap}}$ at $\theta=\pi/2$ (e.g. $1.005038$ at $\tanh\theta_{\mathrm{rap}}=0.1$).
 11. **The transverse enhancement.** At $\theta=\pi/2$ the factor is $1/(\cosh^{2}\theta_{\mathrm{rap}}(\operatorname{sech}^{2}\theta_{\mathrm{rap}})^{3/2})=1/(\cosh^{2}\theta_{\mathrm{rap}}\cosh\theta_{\mathrm{rap}}^{-3})=\cosh\theta_{\mathrm{rap}}$; at $\theta=0$ it is $\operatorname{sech}^{2}\theta_{\mathrm{rap}}$.
 12. **The pancake width.** The half-maximum condition gives $\delta_{1/2}^2=(2^{2/3}-1)/\cosh^{2}\theta_{\mathrm{rap}}$, that is $\delta_{1/2}\approx0.766/\cosh\theta_{\mathrm{rap}}$.
-13. **The longitudinal maximum.** $|E_\parallel|$ peaks at $|d_\parallel|=b/(\sqrt2\cosh\theta_{\mathrm{rap}})$ with $\max|E_\parallel|=(ϙ/4\pi\epsilon b^2)/(\sqrt2(3/2)^{3/2})=0.3849\,ϙ/(4\pi\epsilon b^2)$, a factor $0.3849/\cosh\theta_{\mathrm{rap}}$ below the transverse peak.
+13. **The longitudinal maximum.** $|E_\parallel|$ peaks at $|d_\parallel|=b/(\sqrt2\cosh\theta_{\mathrm{rap}})$ with $\max|E_\parallel|=(ϙ/\epsilon b^2)/(\sqrt2(3/2)^{3/2})=0.3849\,ϙ/(\epsilon b^2)$, a factor $0.3849/\cosh\theta_{\mathrm{rap}}$ below the transverse peak.
 14. **The representative case.** $\vec v=0.9(1,1,1)/\sqrt3$, $r'_t=3$, $(r_x,r_y,r_z)=(2,-1.3,0.7)$: $d=3.0175$, $R=2.362563$, $\kappa=0.910632$, $D=R\kappa=2.151426$, and $\tanh\theta_{\mathrm{rap}} R=0.9\cdot2.362563=2.1263$, some $70\%$ of $d$.
 
 ## Summary
@@ -404,11 +404,11 @@ $$
 The second of these is the key: the retarded combination in the numerator of the parent's velocity field is **parallel to the present separation**, so the field can be written entirely in terms of $\vec d$. Substituting into the parent's $\vec E_v$ gives the Heaviside ellipsoid field
 $$
 \boxed{\;
-\vec E = \frac{ϙ}{4\pi\epsilon}\,\frac{\operatorname{sech}^{2}\theta_{\mathrm{rap}}\,\vec d}{\left(d_\parallel^2+d_\perp^2/\cosh^{2}\theta_{\mathrm{rap}}\right)^{3/2}},
+\vec E = \frac{ϙ}{\epsilon}\,\frac{\operatorname{sech}^{2}\theta_{\mathrm{rap}}\,\vec d}{\left(d_\parallel^2+d_\perp^2/\cosh^{2}\theta_{\mathrm{rap}}\right)^{3/2}},
 \qquad
 \vec B = \vec v\times\vec E\;},
 $$
-which is radial from the *present* position, falls as $1/d^2$ at fixed direction, and is flattened along the motion. The acceleration field vanishes identically, so the field is of electric type and not null: $I_1 = \left(\frac{ϙ}{4\pi\epsilon}\frac{\operatorname{sech}^{2}\theta_{\mathrm{rap}}}{D^2}\right)^2>0$, $I_2=0$, $\langle\tilde{F}\rangle_{\natural}=-\epsilon I_1\neq0$, $\tilde{F}^2=\epsilon I_1\neq0$; it is never a zero divisor and never radiation.
+which is radial from the *present* position, falls as $1/d^2$ at fixed direction, and is flattened along the motion. The acceleration field vanishes identically, so the field is of electric type and not null: $I_1 = \left(\frac{ϙ}{\epsilon}\frac{\operatorname{sech}^{2}\theta_{\mathrm{rap}}}{D^2}\right)^2>0$, $I_2=0$, $\langle\tilde{F}\rangle_{\natural}=-\epsilon I_1\neq0$, $\tilde{F}^2=\epsilon I_1\neq0$; it is never a zero divisor and never radiation.
 
 The non-relativistic limit returns Coulomb with an anisotropic $O(\tanh^{2}\theta_{\mathrm{rap}})$ correction — no linear term — and the retarded position converges to the present one; the ultrarelativistic limit concentrates the field into a transverse pancake of angular half-width $\approx0.766/\cosh\theta_{\mathrm{rap}}$, with transverse enhancement $\cosh\theta_{\mathrm{rap}}$, axial suppression $\operatorname{sech}^{2}\theta_{\mathrm{rap}}$, and a longitudinal component at fixed impact parameter that is a factor $0.385/\cosh\theta_{\mathrm{rap}}$ below the transverse peak, so the field becomes purely transverse in that precise (pancake) sense while remaining radial from the present position. A third, algebraically independent check boosts the rest-frame Coulomb field with the rotor $\tilde U_{\vec v_b}$ and recovers the same closed form to $2.1\times10^{-17}$. The convention used throughout is that the rotor built with $+\vec v_b$ carries the laboratory to the frame moving with $+\vec v_b$, and that the field transforms by the similarity $\tilde{F}_2 = \tilde U^{\natural}_{\vec v_b}\tilde{F}\tilde U_{\vec v_b}$, not by four-vector rotor conjugation.
 

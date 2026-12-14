@@ -65,7 +65,7 @@ $$
 
 For $\lambda\simeq0.129$, $g\simeq0.652$, $g_{\mathrm Y}\simeq0.357$ the three terms are approximately $+0.400$, $-0.544$ and $+0.251$, summing to $+0.107$, so $\beta_\lambda>0$. Since the beta function is positive, a positive $\lambda$ stays positive as the scale increases; there is no zero crossing and no metastability.
 
-The absence of the term $-6y_t^4$ is decisive. In the Standard Model the top loop drives $\lambda$ negative at a scale around $10^{10}$–$10^{12}$ GeV; here there is no top loop, no spin-half field and no Yukawa coupling. The gauge terms alone cannot overpower $24\lambda^2$ for the physical $\lambda$ in this range.
+The absence of the term $-6y_t^4$ is decisive. In the Standard Model the top loop drives $\lambda$ negative at a scale around $3.2676\times10^{-10}$–$3.2676\times10^{-8}$; here there is no top loop, no spin-half field and no Yukawa coupling. The gauge terms alone cannot overpower $24\lambda^2$ for the physical $\lambda$ in this range.
 
 ## Triviality
 

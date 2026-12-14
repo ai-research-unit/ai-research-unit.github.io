@@ -143,7 +143,7 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 
 **The recipe.** Take a one-loop potential $V_{\mathrm{eff}}(\xi;\zeta)$, find its minimum $\xi_{*}(\zeta)$, compute the physical mass from the propagator at that point, and vary $\zeta$ over a range where the truncation is claimed to hold. The variation of the *mass* is the error bar; the variation of $\xi_{*}$ is not, because $\xi_{*}$ is gauge-dependent by construction and the identity says so.
 
-**A number to calibrate against.** The expected size is the truncation's own small parameter: at one loop the two-loop correction is of order $\alpha/(4\pi)$ times the one-loop term, so a $\zeta$-variation larger than that is a failure of the truncation rather than a physical effect. At this rung $\alpha_{s}(M_{Z})\approx0.118$ gives $\alpha_{s}/\pi\approx0.038$: a $\zeta$-variation of the Higgs mass beyond a few per cent at one loop is a signal that the potential at that order does not support the number.
+**A number to calibrate against.** The expected size is the truncation's own small parameter: at one loop the two-loop correction is of order $\alpha_u/2$ times the one-loop term, so a $\zeta$-variation larger than that is a failure of the truncation rather than a physical effect. At this rung $\alpha_{s}(M_{Z})\approx0.118$ gives $\alpha_{s}/\pi\approx0.038$: a $\zeta$-variation of the Higgs mass beyond a few per cent at one loop is a signal that the potential at that order does not support the number.
 
 **Three readings of the same recipe.**
 

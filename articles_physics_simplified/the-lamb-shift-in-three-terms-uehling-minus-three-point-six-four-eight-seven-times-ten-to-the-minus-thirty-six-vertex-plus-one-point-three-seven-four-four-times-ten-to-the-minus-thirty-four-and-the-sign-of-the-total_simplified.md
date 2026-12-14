@@ -23,7 +23,7 @@ $$
 
 ### 1. The degeneracy and its breaking
 
-The Dirac equation makes the $2S_{1/2}$ and $2P_{1/2}$ levels of hydrogen degenerate to all orders in $Z\alpha$. The Lamb shift is the breaking, and it is of order $(Z\alpha)^{5}m_e=3.4596\times10^{-34}$ times a coefficient: the extra factor $\alpha$ and the logarithm are what place it below the fine structure.
+The Dirac equation makes the $2S_{1/2}$ and $2P_{1/2}$ levels of hydrogen degenerate to all orders in $2\pi Z\alpha_u$. The Lamb shift is the breaking, and it is of order $(2\pi Z\alpha_u)^{5}m_e=3.4596\times10^{-34}$ times a coefficient: the extra factor $2\pi\alpha_u$ and the logarithm are what place it below the fine structure.
 
 ### 2. The two diagrams
 
@@ -34,7 +34,7 @@ In a covariant gauge the two are one gauge-invariant combination; the split is a
 
 ### 3. Why the vertex wins
 
-The two are of the same order — both one loop, both $\propto\alpha$, both enhanced by the $s$-state's wavefunction at the origin — and their ratio is $1.3744\times10^{-34}/3.6487\times10^{-36}=38$. The vertex carries $\frac{\alpha}{\pi}\ln(m_e^{2}/q^{2})$ and the bubble carries no large logarithm, and the logarithm is what makes the difference. In units of the scale $3.4596\times10^{-34}$ the coefficients are $-0.0105$ and $+0.397$.
+The two are of the same order — both one loop, both $\propto2\pi\alpha_u$, both enhanced by the $s$-state's wavefunction at the origin — and their ratio is $1.3744\times10^{-34}/3.6487\times10^{-36}=38$. The vertex carries $2\alpha_u\ln(m_e^{2}/q^{2})$ and the bubble carries no large logarithm, and the logarithm is what makes the difference. In units of the scale $3.4596\times10^{-34}$ the coefficients are $-0.0105$ and $+0.397$.
 
 ### 4. The signs
 
@@ -64,7 +64,7 @@ The bubble's screening lowers the effective charge inside a Compton wavelength a
 
 ### 8. What the two terms do not include
 
-The $9.1218\times10^{-36}$ remainder contains the non-logarithmic parts of the same diagrams, the two-loop terms of order $\alpha^{2}$, the recoil and the proton's finite size. A bookkeeping of two terms is entitled to miss all four, and the article prices them rather than hiding them.
+The $9.1218\times10^{-36}$ remainder contains the non-logarithmic parts of the same diagrams, the two-loop terms of order $(2\pi\alpha_u)^{2}$, the recoil and the proton's finite size. A bookkeeping of two terms is entitled to miss all four, and the article prices them rather than hiding them.
 
 ## What the Article Does Not Claim
 

@@ -7,15 +7,15 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 
 ## Introduction
 
-**The claim.** The classical limit sends the loop expansion parameters $\alpha/\pi\simeq2.3\times10^{-3}$ (electromagnetic) and $\alpha_s/\pi\simeq3.8\times10^{-2}$ (strong, at $M_Z$) to zero. It keeps the dimension-four tree Lagrangian, tree-level vertices, masses and tree-level decays, and deletes running couplings, widths from one-loop self-energies and loop-induced vertices. Because all fermions are massless, no fermion mass threshold appears at any loop order; only the bosonic thresholds $M_W,M_Z,m_h$ remain.
+**The claim.** The classical limit sends the loop expansion parameters $2\alpha_u\simeq2.3\times10^{-3}$ (electromagnetic) and $\alpha_s/\pi\simeq3.8\times10^{-2}$ (strong, at $M_Z$) to zero. It keeps the dimension-four tree Lagrangian, tree-level vertices, masses and tree-level decays, and deletes running couplings, widths from one-loop self-energies and loop-induced vertices. Because all fermions are massless, no fermion mass threshold appears at any loop order; only the bosonic thresholds $M_W,M_Z,m_h$ remain.
 
 **The answer.**
 
 $$
 \boxed{\;
-\frac{\alpha}{\pi}\simeq2.3\times10^{-3},\quad
+2\alpha_u\simeq2.3\times10^{-3},\quad
 \frac{\alpha_s}{\pi}\simeq3.8\times10^{-2}\ \text{at }M_Z,\qquad
-\text{classical limit: }\alpha,\alpha_s\to0\ \text{at fixed tree couplings};\qquad
+\text{classical limit: }2\pi\alpha_u,\alpha_s\to0\ \text{at fixed tree couplings};\qquad
 m_f=0\ \forall f.\;}
 $$
 
@@ -29,7 +29,7 @@ Fermion loops still renormalise gauge couplings, but there is no scale at which 
 
 ## Checks
 
-1. Loop parameters $\alpha/\pi\simeq2.3\times10^{-3}$, $\alpha_s/\pi\simeq3.8\times10^{-2}$.
+1. Loop parameters $2\alpha_u\simeq2.3\times10^{-3}$, $\alpha_s/\pi\simeq3.8\times10^{-2}$.
 2. Tree-level Lagrangian kept; running, widths and loop-induced $h\gamma\gamma$ deleted.
 3. No fermion mass thresholds; all $m_f=0$ at every loop order.
 4. Tree-level $W,Z,h$ couplings and decays retained; $h\to f\bar f=0$, $h\to gg=0$.
@@ -37,7 +37,7 @@ Fermion loops still renormalise gauge couplings, but there is no scale at which 
 
 ## Summary
 
-The classical limit is the tree-level approximation with $\alpha,\alpha_s$ counting loops. It keeps the dimension-four vertices and tree processes and removes widths, running and loop-induced couplings.
+The classical limit is the tree-level approximation with $2\pi\alpha_u,\alpha_s$ counting loops. It keeps the dimension-four vertices and tree processes and removes widths, running and loop-induced couplings.
 
 Because all fermions are massless there are no fermion mass thresholds; only the vector and Higgs masses set bosonic thresholds.
 
@@ -53,13 +53,13 @@ Because all fermions are massless there are no fermion mass thresholds; only the
 
 ## Extended Review: Derivation, Limits, and Consistency
 
-**The result at equation level.** The classical limit sends the loop expansion parameters $\alpha/\pi\simeq2.3\times10^{-3}$ and $\alpha_s/\pi\simeq3.8\times10^{-2}$ at $M_Z$ to zero; it keeps the dimension-four tree Lagrangian, tree vertices, masses and tree decays, and deletes running, loop-induced widths and loop-induced vertices, with no fermion mass threshold because all $m_f=0$. The load-bearing equation is reproduced here to fix signs, normalisations and index placement:
+**The result at equation level.** The classical limit sends the loop expansion parameters $2\alpha_u\simeq2.3\times10^{-3}$ and $\alpha_s/\pi\simeq3.8\times10^{-2}$ at $M_Z$ to zero; it keeps the dimension-four tree Lagrangian, tree vertices, masses and tree decays, and deletes running, loop-induced widths and loop-induced vertices, with no fermion mass threshold because all $m_f=0$. The load-bearing equation is reproduced here to fix signs, normalisations and index placement:
 
 $$
 \boxed{\;
-\frac{\alpha}{\pi}\simeq2.3\times10^{-3},\quad
+2\alpha_u\simeq2.3\times10^{-3},\quad
 \frac{\alpha_s}{\pi}\simeq3.8\times10^{-2}\ \text{at }M_Z,\qquad
-\text{classical limit: }\alpha,\alpha_s\to0\ \text{at fixed tree couplings};\qquad
+\text{classical limit: }2\pi\alpha_u,\alpha_s\to0\ \text{at fixed tree couplings};\qquad
 m_f=0\ \forall f.\;}
 $$
 
@@ -69,7 +69,7 @@ In this review the derivation is separated from the result: first the logical st
 
 The statement of this article follows from the field content, the gauge group and the dimension-four census. The steps below make the chain explicit; each step is a finite algebraic or counting operation, not an appeal to a dynamical approximation.
 
-1. Send the loop-counting couplings $\alpha$ and $\alpha_s$ to zero at fixed ratios to tree couplings, keeping the dimension-four Lagrangian and its tree vertices.
+1. Send the loop-counting couplings $2\pi\alpha_u$ and $\alpha_s$ to zero at fixed ratios to tree couplings, keeping the dimension-four Lagrangian and its tree vertices.
 2. The propagators have real poles on the real axis, so the $W,Z,h$ widths vanish; the photon and gluons remain massless with two polarisations.
 3. List the tree-level processes: $q\bar q\to W/Z$, diboson scattering, $gg\to gg,q\bar q$ and the tree decays $W\to f\bar f$, $Z\to f\bar f$ and $h\to W^+W^-,ZZ$ when kinematically open.
 4. Delete the loop-induced $h\to\gamma\gamma$ and all loop corrections to vertices and self-energies; tree-level $h\to f\bar f$ and $h\to gg$ are already zero because the Yukawa couplings vanish.
@@ -95,7 +95,7 @@ The table below records the census that is used throughout the category.
 
 The load-bearing facts specific to this article are:
 
-- The loop parameters are $\alpha/\pi\simeq2.3\times10^{-3}$ and $\alpha_s/\pi\simeq3.8\times10^{-2}$ at $M_Z$.
+- The loop parameters are $2\alpha_u\simeq2.3\times10^{-3}$ and $\alpha_s/\pi\simeq3.8\times10^{-2}$ at $M_Z$.
 - The classical limit keeps the dimension-four tree Lagrangian; it removes running couplings, loop-induced widths and the loop-induced $h\to\gamma\gamma$ vertex.
 - There are no fermion mass thresholds: $m_f=0$ for all fermions, so every fermion remains relativistic at every scale and all six quark flavours contribute to $b_3=-7$.
 - Tree-level $W,Z,h$ couplings and tree decays are retained; $h\to f\bar f$ and tree-level $h\to gg$ vanish, and $h\to\gamma\gamma$ is absent in the classical limit.
@@ -140,7 +140,7 @@ Within the 21-slot architecture this article plays its declared role: it presupp
 
 ### Worked Checks
 
-1. Verify the numerical loop parameters $\alpha/\pi\simeq2.3\times10^{-3}$ and $\alpha_s/\pi\simeq3.8\times10^{-2}$ at $M_Z$.
+1. Verify the numerical loop parameters $2\alpha_u\simeq2.3\times10^{-3}$ and $\alpha_s/\pi\simeq3.8\times10^{-2}$ at $M_Z$.
 2. Check that tree-level vertices and decays are retained and that loop-induced quantities are deleted.
 3. Check that no fermion mass threshold exists because $m_f=0$ at every order.
 4. Check that anomaly cancellation and the theta removal are unaffected by taking the classical limit.

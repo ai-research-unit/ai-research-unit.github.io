@@ -7,15 +7,15 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 
 ## Introduction
 
-**The claim.** The Electroweak Model has two characteristic scales: the gauge-boson mass $M_W$ and the Fermi scale $v=(\sqrt2 G_F)^{-1/2}\simeq246$ GeV set by the Fermi constant. They are not independent parameters: at tree level $G_F/\sqrt2=g^2/(8M_W^2)=1/(2v^2)$, so $M_W=gv/2$ and the ratio $M_W/v=g/2\simeq0.326$ measures the $\mathrm{SU}(2)_L$ coupling. The distinction between the two scales is renormalization/loop-level ($\Delta r$) and is a test of the electroweak content; there is no colour scale or $\Lambda_{\mathrm{QCD}}$.
+**The claim.** The Electroweak Model has two characteristic scales: the gauge-boson mass $M_W$ and the Fermi scale $v=(\sqrt2 G_F)^{-1/2}\simeq8.0384\times10^{-18}$ set by the Fermi constant. They are not independent parameters: at tree level $G_F/\sqrt2=g^2/(8M_W^2)=1/(2v^2)$, so $M_W=gv/2$ and the ratio $M_W/v=g/2\simeq0.326$ measures the $\mathrm{SU}(2)_L$ coupling. The distinction between the two scales is renormalization/loop-level ($\Delta r$) and is a test of the electroweak content; there is no colour scale or $\Lambda_{\mathrm{QCD}}$.
 
 **The answer.**
 
 $$
 \boxed{\;
 \frac{G_F}{\sqrt2}=\frac{1}{2v^2}=\frac{g^2}{8M_W^2},\qquad
-v=\frac{1}{\sqrt{\sqrt2 G_F}}\simeq246\ \mathrm{GeV},\qquad
-M_W=\frac{gv}{2}\simeq80.4\ \mathrm{GeV},\qquad
+v=\frac{1}{\sqrt{\sqrt2 G_F}}\simeq8.0384\times10^{-18},\qquad
+M_W=\frac{gv}{2}\simeq2.6272\times10^{-18},\qquad
 \frac{M_W}{v}=\frac{g}{2}\simeq0.326 ;
 \;}
 $$
@@ -47,7 +47,7 @@ $$
 
 so the two scales are distinguished by the loop correction; the measured $M_W$ and $G_F$ test $\Delta r$, which contains top and Higgs contributions (with colour multiplicity three in the top loop) and no colour gauge contribution. The ratio $M_W/v$ is thus a tree-level coupling marker and a loop-level precision observable. The absence of a colour sector means there is no third scale $\Lambda_{\mathrm{QCD}}$ and no colour threshold; the two electroweak scales are the only dimensional scales of the gauge/Higgs sector, together with the fermion masses.
 
-Checks: $G_F/\sqrt2=1/(2v^2)=g^2/(8M_W^2)$; $v\simeq246$ GeV; $M_W\simeq80.4$ GeV; $M_W/v=g/2\simeq0.32$; $M_Z=\sqrt{g^2+g_{\mathrm Y}^2}v/2$; tree relation modified by $\Delta r$; $M_W,M_Z,G_F$ derived from $g,g_{\mathrm Y},v$; no colour scale.
+Checks: $G_F/\sqrt2=1/(2v^2)=g^2/(8M_W^2)$; $v\simeq8.0384\times10^{-18}$; $M_W\simeq2.6272\times10^{-18}$; $M_W/v=g/2\simeq0.32$; $M_Z=\sqrt{g^2+g_{\mathrm Y}^2}v/2$; tree relation modified by $\Delta r$; $M_W,M_Z,G_F$ derived from $g,g_{\mathrm Y},v$; no colour scale.
 
 ## Detail: $M_W$ and the Fermi Constant
 This article applies the Electroweak Model to an observable or a precision test, where the seventeen parameters enter through a small number of measured combinations.
@@ -57,8 +57,8 @@ The central relation of the article is
 $$
 \boxed{\;
 \frac{G_F}{\sqrt2}=\frac{1}{2v^2}=\frac{g^2}{8M_W^2},\qquad
-v=\frac{1}{\sqrt{\sqrt2 G_F}}\simeq246\ \mathrm{GeV},\qquad
-M_W=\frac{gv}{2}\simeq80.4\ \mathrm{GeV},\qquad
+v=\frac{1}{\sqrt{\sqrt2 G_F}}\simeq8.0384\times10^{-18},\qquad
+M_W=\frac{gv}{2}\simeq2.6272\times10^{-18},\qquad
 \frac{M_W}{v}=\frac{g}{2}\simeq0.326 ;
 \;}
 $$

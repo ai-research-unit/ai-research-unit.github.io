@@ -139,7 +139,7 @@ The boundary $\varepsilon_{\mathrm{ad}}=1$ is at $L=\frac{\lambda_{\Phi}}{2\pi}$
 | $2.4683\times10^{22}$ | $38.6$ | $\varepsilon_{\mathrm{ad}}\gg1$: amplitude varies faster than the phase, no ray picture |
 | $9.5276\times10^{23}$ | $1$ | the boundary |
 | $2.4683\times10^{25}$ | $3.86\times10^{-2}$ | $\varepsilon_{\mathrm{ad}}\ll1$: the limit holds, with the dropped term at $1.5\times10^{-3}$ of the scale |
-| $1\ \mathrm{\mu m}$ | $3.86\times10^{-5}$ | $\varepsilon_{\mathrm{ad}}\ll1$: the limit holds comfortably |
+| $2.4683\times10^{28}$ | $3.86\times10^{-5}$ | $\varepsilon_{\mathrm{ad}}\ll1$: the limit holds comfortably |
 
 The distinction matters in practice. An atomic wave function varies on $L\sim a_{0}=1.3057\times10^{24}$ at this speed, which is $\varepsilon_{\mathrm{ad}}\simeq0.73$: borderline, and that is the correct verdict. The same wave function at $\beta=0.5$ has $\frac{\lambda_{\Phi}}{2\pi}=1.6513\times10^{22}$ and $\varepsilon_{\mathrm{ad}}=1.26\times10^{-2}$: the limit holds. **The limit is not a statement about size, it is a statement about the ratio of two lengths, and both move with the state.**
 
@@ -1161,7 +1161,7 @@ The boundary is at $L=\frac{\lambda_{\Phi}}{2\pi}=9.5311\times10^{23}$.
 | $2.4683\times10^{22}$ | $38.614$ | $1.491\times10^{3}$ | $0.386$ | $\varepsilon_{\mathrm{ad}}\gg1$: no ray picture, the expansion fails |
 | $9.5311\times10^{23}$ | $1.000$ | $1.000$ | $1.00\times10^{-2}$ | the boundary |
 | $2.4683\times10^{25}$ | $3.8614\times10^{-2}$ | $1.491\times10^{-3}$ | $3.862\times10^{-4}$ | $\varepsilon_{\mathrm{ad}}\ll1$: holds, dropped term at $1.5\times10^{-3}$ of the scale |
-| $1\ \mathrm{\mu m}$ | $3.8614\times10^{-5}$ | $1.491\times10^{-9}$ | $3.862\times10^{-7}$ | holds comfortably |
+| $2.4683\times10^{28}$ | $3.8614\times10^{-5}$ | $1.491\times10^{-9}$ | $3.862\times10^{-7}$ | holds comfortably |
 | $1.3057\times10^{24}$ (the Bohr radius) | $0.7299$ | $0.5328$ | $7.30\times10^{-3}$ | borderline: $\varepsilon_{\mathrm{ad}}^{2}$ is not small, the limit is failing |
 
 The $\frac{\lambda_{m}}{2\pi L}$ row is $\mu$ times smaller than the $\varepsilon_{\mathrm{ad}}$ row, at every length, because $\lambda_{\Phi}=\mu\lambda_{m}$. That ratio is why the two must not be used interchangeably: taking $\frac{\lambda_{m}}{2\pi L}$ as the classicality parameter puts the boundary at $9.5276\times10^{21}$ instead of $9.5276\times10^{23}$, two and a half orders of magnitude too small, and declares the limit dead for atoms when it is merely marginal. The two columns are two lengths in the end, which is the point: the classicality parameter is one radian of the phase over $L$, not one radian of the mass over $L$.
@@ -1175,7 +1175,7 @@ The relative phase error is $\varepsilon_{\mathrm{ad}}^{2}/2$, §6.3:
 | $L$ | $\varepsilon_{\mathrm{ad}}^{2}/2$ | reading |
 |---|---|---|
 | $2.4683\times10^{25}$ | $7.46\times10^{-4}$ | less than a milliradian per radian |
-| $1\ \mathrm{\mu m}$ | $7.46\times10^{-10}$ | unmeasurable |
+| $2.4683\times10^{28}$ | $7.46\times10^{-10}$ | unmeasurable |
 | $1.3057\times10^{24}$ | $0.266$ | a quarter radian per radian: the limit has failed |
 
 ### 10.5 The Macroscopic End

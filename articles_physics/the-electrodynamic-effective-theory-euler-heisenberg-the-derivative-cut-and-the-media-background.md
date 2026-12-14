@@ -14,7 +14,7 @@ states what the category becomes below the electron mass: Maxwell plus four fiel
 the fermion determinant fixes.
 
 **The claim.** Integrating out the charged fermion at the scale $m_e$ produces the Euler–Heisenberg density. Its two
-structures are $F^{2}$ and $G^{2}$ squared, its coefficient is $\alpha^{2}/m^{4}$, and the ratio of the two
+structures are $F^{2}$ and $G^{2}$ squared, its coefficient is $(2\pi\alpha_u)^{2}/m^{4}$, and the ratio of the two
 coefficients is $4:7$. The effective theory is the category's own low-energy limit, and its two predictions are
 vacuum birefringence and the critical field.
 
@@ -22,7 +22,7 @@ vacuum birefringence and the critical field.
 
 $$
 \boxed{\;
-\mathcal L_{\mathrm{EH}}=\frac{2\alpha^{2}}{45m^{4}}\Bigl(4F^{2}+7G^{2}\Bigr),
+\mathcal L_{\mathrm{EH}}=\frac{2(2\pi\alpha_u)^{2}}{45m^{4}}\Bigl(4F^{2}+7G^{2}\Bigr),
 \qquad
 F=\tfrac12\bigl(\vec B^{2}-\vec E^{2}\bigr),\quad G=\vec E\cdot\vec B,
 \qquad
@@ -36,7 +36,7 @@ with $m$ the electron's mass. The charged scalar gives a quarter of the fermion'
 include the hadronic contributions, which are an input. The effective theory is the low-energy corner, not the whole.
 
 **Standing.** The conventions are those of *Algebra and Element Conventions* and *Frame and Metric Conventions*: the
-metric carries four $+1$, the weight is $\varepsilon=(1,-1,-1,-1)$, the charge is $ϙ$ with $ϙ^{2}/(4\pi)=\alpha$, and
+metric carries four $+1$, the weight is $\varepsilon=(1,-1,-1,-1)$, the charge is $ϙ$ with $ϙ^{2}/(4\pi)=2\pi\alpha_u$, and
 $h$ enters only through the angle $\theta=2\pi S$. The fields are the classical background fields, and the
 effective action is the fermion determinant's logarithm.
 
@@ -61,9 +61,9 @@ theory's logic.
 | operator | dimension | coefficient | suppression |
 |---|---|---|---|
 | $F^{2}$ | $4$ | normalisation | none; the Maxwell term |
-| $F^{4}$ | $8$ | $\alpha^{2}/m^{4}$ | $(p/m_e)^{4}$ |
-| $F^{2}G^{2}$ | $8$ | $\alpha^{2}/m^{4}$ | $(p/m_e)^{4}$ |
-| $F^{6}$ | $12$ | $\alpha^{3}/m^{8}$ | $(p/m_e)^{8}$ |
+| $F^{4}$ | $8$ | $(2\pi\alpha_u)^{2}/m^{4}$ | $(p/m_e)^{4}$ |
+| $F^{2}G^{2}$ | $8$ | $(2\pi\alpha_u)^{2}/m^{4}$ | $(p/m_e)^{4}$ |
+| $F^{6}$ | $12$ | $(2\pi\alpha_u)^{3}/m^{8}$ | $(p/m_e)^{8}$ |
 
 **Why the cut is at the electron's mass.** The lightest charged species sets it. Above the muon the muon's box
 contributes too, and the coefficient becomes a sum over the species lighter than the scale, each weighted by
@@ -79,8 +79,8 @@ the two descriptions agree below $\Lambda$.
 The fermion determinant at one loop, expanded in powers of the field, gives
 
 $$
-\mathcal L_{\mathrm{EH}}=\frac{2\alpha^{2}}{45m^{4}}\Bigl(4F^{2}+7G^{2}\Bigr)
-=\frac{2\alpha^{2}}{45m^{4}}\Bigl[(\vec E^{2}-\vec B^{2})^{2}+7(\vec E\cdot\vec B)^{2}\Bigr],
+\mathcal L_{\mathrm{EH}}=\frac{2(2\pi\alpha_u)^{2}}{45m^{4}}\Bigl(4F^{2}+7G^{2}\Bigr)
+=\frac{2(2\pi\alpha_u)^{2}}{45m^{4}}\Bigl[(\vec E^{2}-\vec B^{2})^{2}+7(\vec E\cdot\vec B)^{2}\Bigr],
 $$
 
 with the second form showing the two invariants explicitly. The bracket's first term is the square of the Maxwell
@@ -99,7 +99,7 @@ $$
 where the trace runs over spinor indices and the field strength is the background's. Expanding the exponential in
 powers of $F$ gives a polynomial whose quadratic term is the Maxwell Lagrangian's counterterm and whose quartic term is
 the Euler–Heisenberg density. The $s$-integral of $s^{2}e^{-sm^{2}}$ is $2/m^{6}$, and the trace of four
-$\sigma$'s supplies the rational coefficient; together they produce $\frac{2\alpha^{2}}{45m^{4}}$.
+$\sigma$'s supplies the rational coefficient; together they produce $\frac{2(2\pi\alpha_u)^{2}}{45m^{4}}$.
 
 **The coefficients.** The $4$ multiplies the square of the Maxwell invariant and the $7$ the square of the
 pseudoscalar. The ratio is the trace algebra's: the trace of four frame basis operators gives the $4$, and the trace with
@@ -107,11 +107,11 @@ one chirality operator gives the $7$. The scalar loop has no chirality operator 
 ratio. The quarter is exact, not approximate: the scalar's spin sum is one against the fermion's four, and no other
 factor distinguishes the two loops at this order.
 
-**The magnitude.** With $\alpha=1/137.036$ the prefactor is
-$\frac{2\alpha^{2}}{45}=2.37\times10^{-6}$, so the density is $2.37\times10^{-6}$ times $F^{4}$ in units of $m_e^{4}$.
+**The magnitude.** With $\alpha_u=1.161410\times10^{-3}$ the prefactor is
+$\frac{2(2\pi\alpha_u)^{2}}{45}=2.37\times10^{-6}$, so the density is $2.37\times10^{-6}$ times $F^{4}$ in units of $m_e^{4}$.
 In Planck units, $m_e=1.670\times10^{-23}$ and $m_e^{4}=7.775\times10^{-92}$, so the coefficient is
 $3.07\times10^{85}$. The smallness is the statement that the vacuum's nonlinearity is quartic in the fields:
-two powers of $\alpha$ and four inverse powers of the electron mass.
+two powers of $2\pi\alpha_u$ and four inverse powers of the electron mass.
 
 **Why the result is exact at this order.** The expansion is in $F/F_{\mathrm c}$ with $F_{\mathrm c}=m^{2}/ϙ$ the
 critical field, and the two structures are the only gauge-invariant, Lorentz-invariant, parity-even combinations of
@@ -133,7 +133,7 @@ cut. The dictionary has three entries.
 **The light fields.** $A_\mu$ keeps its normalisation and its charge; the matching does not shift them, because the
 heavy field's loops are already in the coefficients.
 
-**The coefficients.** $\alpha^{2}/m^{4}$ times $4$ and $7$. The matching fixes both, and the ratio is a prediction.
+**The coefficients.** $(2\pi\alpha_u)^{2}/m^{4}$ times $4$ and $7$. The matching fixes both, and the ratio is a prediction.
 The overall normalisation is fixed by the one-loop determinant; the ratio is fixed by the trace algebra, and the fact
 that the same ratio appears for the scalar is the statement that the trace's structure is spin-independent up to the
 factor four.
@@ -146,7 +146,7 @@ states the general procedure.
 threshold effect, and it is in the running and not in the local coefficients. The two descriptions agree on the
 physical amplitudes, and the agreement is the matching's content. The point is worth stating sharply: integrating out
 a fermion changes the *running* of the charge below the cut, not the charge at the cut, and the local coefficients
-carry the difference in the amplitudes rather than a difference in $\alpha$.
+carry the difference in the amplitudes rather than a difference in $2\pi\alpha_u$.
 
 **Why the ratio is the test.** A calculation that produced the overall coefficient but the wrong ratio would still
 reproduce the trace anomaly's magnitude; only the ratio distinguishes the parity-even from the parity-odd structure.
@@ -159,7 +159,7 @@ relations of a medium.
 
 **The polarisation and the magnetisation.** Varying the density with respect to $\vec E$ and $\vec B$ gives
 $\vec D$ and $\vec H$ as nonlinear functions of the fields. The vacuum becomes a medium with a field-dependent
-susceptibility, and the susceptibility is the coefficient $\alpha^{2}/m^{4}$ times the field squared. The constitutive
+susceptibility, and the susceptibility is the coefficient $(2\pi\alpha_u)^{2}/m^{4}$ times the field squared. The constitutive
 relations are the derivatives
 
 $$
@@ -176,7 +176,7 @@ it is the effect the magnetar observations and the PVLAS-type experiments look f
 two indices differ by
 
 $$
-\Delta n\simeq\frac{\alpha}{15\pi}\Bigl(\frac{B}{B_{\mathrm c}}\Bigr)^{2}
+\Delta n\simeq\frac{2\pi\alpha_u}{15\pi}\Bigl(\frac{B}{B_{\mathrm c}}\Bigr)^{2}
 =1.55\times10^{-4}\Bigl(\frac{B}{B_{\mathrm c}}\Bigr)^{2},
 $$
 
@@ -235,10 +235,10 @@ truncation would be used.
 
 1. The cut. $\Lambda=m_e$, the lightest charged species.
 2. The structures. $F^{2}$ and $G^{2}$ squared; no others at dimension eight.
-3. The coefficient. $2\alpha^{2}/(45m^{4})$.
+3. The coefficient. $2(2\pi\alpha_u)^{2}/(45m^{4})$.
 4. The ratio. $4:7$.
 5. The scalar. A quarter of the fermion's.
-6. The prefactor. $2\alpha^{2}/45=2.37\times10^{-6}$.
+6. The prefactor. $2(2\pi\alpha_u)^{2}/45=2.37\times10^{-6}$.
 7. The critical field. $m^{2}/ϙ=5.12\times10^{-44}$.
 8. The birefringence. $\Delta n\simeq1.55\times10^{-4}(B/B_{\mathrm c})^{2}$.
 9. The matching. Three entries; no charge shift.
@@ -251,11 +251,11 @@ truncation would be used.
 ## Summary
 
 Below the electron mass the category is Maxwell plus Euler–Heisenberg: $F^{2}$ and $G^{2}$ squared, with coefficient
-$\alpha^{2}/m^{4}$ and ratio $4:7$. The ratio is the trace algebra's, and the scalar gives a quarter.
+$(2\pi\alpha_u)^{2}/m^{4}$ and ratio $4:7$. The ratio is the trace algebra's, and the scalar gives a quarter.
 
 The effective theory's predictions are vacuum birefringence and the critical field $5.12\times10^{-44}$. Its matching
 shifts no charge, and its failures are pair production above the threshold and the hadronic input. The coefficient
-$2\alpha^{2}/45m^{4}$ is small because it carries two powers of $\alpha$ and four inverse powers of the electron mass,
+$2(2\pi\alpha_u)^{2}/45m^{4}$ is small because it carries two powers of $2\pi\alpha_u$ and four inverse powers of the electron mass,
 and the ratio $4:7$ is the part of the answer that the trace computes.
 
 ## Summary of Notation

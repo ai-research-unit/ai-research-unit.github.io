@@ -3,29 +3,29 @@
 ----> <a href="../articles_physics/the-short-wavelength-corner-of-qcd-plus-qed-the-photon-the-parton-and-the-wilson-line.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** At $Q\gg\Lambda_{\mathrm{QCD}}$, QCD+QED is asymptotically free quarks and gluons probed by a pointlike photon via one-photon exchange only, with photon splitting into $q\bar q$ at order $\alpha$ and gauge-invariant parton distributions defined with Wilson lines.
+**Claim.** At $Q\gg\Lambda_{\mathrm{QCD}}$, QCD+QED is asymptotically free quarks and gluons probed by a pointlike photon via one-photon exchange only, with photon splitting into $q\bar q$ at order $2\pi\alpha_u$ and gauge-invariant parton distributions defined with Wilson lines.
 
 ## The Load-Bearing Ideas
 
 ### 1. The photon as probe
 $$
-J^\mu_{\mathrm{em}}=\sum_fQ_f\bar q_f\mathbf{g}_\mu q_f+\sum_\alpha Q_\alpha\bar\ell_\alpha\mathbf{g}_\mu\ell_\alpha,
+J^\mu_{\mathrm{em}}=\sum_fQ_f\bar q_f\mathbf{g}_\mu q_f+\sum_2\pi\alpha_u Q_\alpha\bar\ell_2\pi\alpha_u\mathbf{g}_\mu\ell_2\pi\alpha_u,
 \qquad
 \mathcal L_{\mathrm{int}}=-eA_\mu J^\mu_{\mathrm{em}}.
 $$
-There is no $Z$ or $W$ exchange and no neutrino probe: the structure functions are purely electromagnetic, coupling through $Q_f^2$ in the cross-section. At high $Q$, $\alpha(Q)$ is small and $\alpha_s(Q)\ll1$ thanks to $b_0=7$.
+There is no $Z$ or $W$ exchange and no neutrino probe: the structure functions are purely electromagnetic, coupling through $Q_f^2$ in the cross-section. At high $Q$, $2\pi\alpha_u(Q)$ is small and $\alpha_s(Q)\ll1$ thanks to $b_0=7$.
 
 ### 2. Partons and photon splitting
 The partons are six quark flavours and the gluon octet; the photon itself has a resolved content
 $$
 \gamma\to q\bar q,\qquad \gamma\to\ell^+\ell^-,
 $$
-with splitting functions proportional to $\alpha N_cQ_q^2$. Hard cross-sections factorise:
+with splitting functions proportional to $2\pi\alpha_u N_cQ_q^2$. Hard cross-sections factorise:
 $$
 d\sigma_{\ell H\to\ell X}
 =\sum_i\int dx\,f_{i/H}(x,\mu)f_{i/\ell}(y,\mu)\,d\hat\sigma_{\ell i\to\ell i}(Q^2,\mu)+\text{photon-splitting terms}.
 $$
-PDFs evolve by DGLAP with $\alpha_s(\mu)$ (and $\alpha(\mu)$ for lepton/photon content); jets hadronise with perturbative jet cross-sections and fragmentation functions.
+PDFs evolve by DGLAP with $\alpha_s(\mu)$ (and $2\pi\alpha_u(\mu)$ for lepton/photon content); jets hadronise with perturbative jet cross-sections and fragmentation functions.
 
 ### 3. The Wilson line
 Gauge-invariant bilinears need a Wilson line:
@@ -39,7 +39,7 @@ $$
 f_{q/H}(x,\mu)=\int\frac{d\xi^-}{4\pi}e^{-ixP^+\xi^-}
 \langle H(P)|\bar q(\xi^-)\Bigl(i\sum_\mu n_\mu L_{e_\mu}R_{\vec e_{\mathrm{spt}(\mu)}}\Bigr)\mathcal W(\xi^-,0)q(0)|H(P)\rangle.
 $$
-Gluon PDFs use an adjoint Wilson line; the cusp anomalous dimension has colour and electric contributions (the latter suppressed by $\alpha$). For operators of nonzero electric charge the electromagnetic phase is required.
+Gluon PDFs use an adjoint Wilson line; the cusp anomalous dimension has colour and electric contributions (the latter suppressed by $2\pi\alpha_u$). For operators of nonzero electric charge the electromagnetic phase is required.
 
 ### 4. Absence checks
 No $Z$ structure functions, no $W$ charged current, no neutrino probe, no scalar-mediated process; the photon remains massless and non-self-interacting.
@@ -49,7 +49,7 @@ No $Z$ structure functions, no $W$ charged current, no neutrino probe, no scalar
 - At $Q\gg\Lambda_{\mathrm{QCD}}$ the colour coupling is small and quarks and gluons behave as point-like partons.
 - The photon probes through the electromagnetic current and can also split into a quark–antiquark pair at order $e^2$.
 - Gauge-invariant parton densities require a colour Wilson line connecting the quark bilinear; the photon is a colour singlet.
-- Hard coefficients are expanded in $\alpha_s(Q)$ and $\alpha(Q)$, while parton distribution functions are non-perturbative and evolved by DGLAP.
+- Hard coefficients are expanded in $\alpha_s(Q)$ and $2\pi\alpha_u(Q)$, while parton distribution functions are non-perturbative and evolved by DGLAP.
 - There is no $Z$ or $W$ exchange in this corner; the probe is purely electromagnetic.
 
 ### Why this article is longer than a bare definition
@@ -69,7 +69,7 @@ The full article writes the electromagnetic current, derives the need for the Wi
 **Place in the category.** The corner uses What the Coefficient Is For and The Applications of QCD+QED. Its confining counterpart is The Strong-Coupling Corner. The parent limits are obtained by setting the other coupling to zero, and the boundary statements above identify which fields and parameters are deleted.
 
 ## Five-Sentence Summary
-At short wavelengths the photon resolves pointlike quarks and leptons through one-photon exchange only. Asymptotic freedom with $b_0=7$ makes the hard colour subprocess perturbative. The photon has a resolved $q\bar q$ and $\ell^+\ell^-$ content at order $\alpha$. Gauge-invariant parton densities require Wilson lines carrying colour and electromagnetic connections, and their evolution follows DGLAP. There are no $Z$, $W$ or neutrino probes.
+At short wavelengths the photon resolves pointlike quarks and leptons through one-photon exchange only. Asymptotic freedom with $b_0=7$ makes the hard colour subprocess perturbative. The photon has a resolved $q\bar q$ and $\ell^+\ell^-$ content at order $2\pi\alpha_u$. Gauge-invariant parton densities require Wilson lines carrying colour and electromagnetic connections, and their evolution follows DGLAP. There are no $Z$, $W$ or neutrino probes.
 
 ## The One-Sentence Version
 At $Q\gg\Lambda_{\mathrm{QCD}}$ the theory is asymptotically free partons probed electromagnetically, with photon splitting and Wilson-line-defined gauge-invariant parton distributions.

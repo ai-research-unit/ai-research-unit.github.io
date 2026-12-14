@@ -28,11 +28,11 @@ k_\mu\Gamma^\mu_i=eQ_i[S_i^{-1}(p+k)-S_i^{-1}(p)],\qquad k_\mu\Pi^{\mu\nu}=0.
 $$
 The photon stays massless; the self-energy is transverse; the running is
 $$
-\alpha(\mu)=\frac{\alpha(\mu_0)}{1-\frac{b_{\mathrm{em}}\alpha(\mu_0)}{2\pi}\ln(\mu/\mu_0)},
+2\pi\alpha_u(\mu)=\frac{2\pi\alpha_u(\mu_0)}{1-\frac{b_{\mathrm{em}}2\pi\alpha_u(\mu_0)}{2\pi}\ln(\mu/\mu_0)},
 $$
 increasing at high energy (screening). Below $m_e$, the Euler–Heisenberg Lagrangian applies:
 $$
-\mathcal L_{\mathrm{EH}}=\frac{2\alpha^2}{45m_e^4}\left[(E^2-B^2)^2+7(\mathbf E\cdot\mathbf B)^2\right]+\text{heavier species}.
+\mathcal L_{\mathrm{EH}}=\frac{2(2\pi\alpha_u)^{2}}{45m_e^4}\left[(E^2-B^2)^2+7(\mathbf E\cdot\mathbf B)^2\right]+\text{heavier species}.
 $$
 
 ### 4. No gluon dynamics
@@ -45,7 +45,7 @@ No gluon, colour interaction, theta angle, confinement or colour anomaly; no wea
 ### 6. Additional review points
 - The QED case has one photon, nine charged Dirac species (six quarks and three leptons), and ten parameters: $e$ plus nine masses.
 - The photon self-energy is transverse by the Ward identity, so the photon remains massless and charge renormalisation is universal.
-- The electromagnetic coupling is screened with $b_{\mathrm{em}}=\tfrac43[3\sum_fQ_f^2+\sum_\alpha Q_\alpha^2]>0$; there is no confinement.
+- The electromagnetic coupling is screened with $b_{\mathrm{em}}=\tfrac43[3\sum_fQ_f^2+\sum_2\pi\alpha_u Q_(2\pi\alpha_u)^{2}]>0$; there is no confinement.
 - Colour multiplicity $N_c=3$ enters quark loops but there is no colour gauge interaction or theta term.
 - Below $m_e$ the electron is integrated out and the effective photon theory becomes Euler–Heisenberg with $F\tilde F$ and four-photon operators.
 
@@ -56,7 +56,7 @@ The full article writes the QED-case Lagrangian, derives transversality and the 
 
 ### 7. Key checks and limits
 
-**Derivation snapshot.** The Lagrangian is $\mathcal L_{\mathrm{QED}}=-\tfrac14F_{\mu\nu}F^{\mu\nu}+\sum_\psi\bar\psi(\mathbf D-m_\psi)\psi$ with $D_\mu=\partial_\mu-ieQ_\psi A_\mu$, summed over six quark flavours and three charged leptons. The photon self-energy is transverse by the Ward identity, so no photon mass is generated and electric charge renormalisation is universal; the beta function is $\beta(e)=+b_{\mathrm{em}}e^3/(16\pi^2)$ with $b_{\mathrm{em}}=\tfrac43[N_c\sum_fQ_f^2+\sum_\alpha Q_\alpha^2]$ where $N_c=3$ is the multiplicity of the quark colour index, which here is a global degeneracy rather than a gauge interaction.
+**Derivation snapshot.** The Lagrangian is $\mathcal L_{\mathrm{QED}}=-\tfrac14F_{\mu\nu}F^{\mu\nu}+\sum_\psi\bar\psi(\mathbf D-m_\psi)\psi$ with $D_\mu=\partial_\mu-ieQ_\psi A_\mu$, summed over six quark flavours and three charged leptons. The photon self-energy is transverse by the Ward identity, so no photon mass is generated and electric charge renormalisation is universal; the beta function is $\beta(e)=+b_{\mathrm{em}}e^3/(16\pi^2)$ with $b_{\mathrm{em}}=\tfrac43[N_c\sum_fQ_f^2+\sum_2\pi\alpha_u Q_(2\pi\alpha_u)^{2}]$ where $N_c=3$ is the multiplicity of the quark colour index, which here is a global degeneracy rather than a gauge interaction.
 
 **Counting check.** The QED case has one gauge field, nine charged Dirac species, one coupling, nine masses, and ten parameters. The photon is massless and transverse; the beta coefficient is positive; there is no theta term.
 

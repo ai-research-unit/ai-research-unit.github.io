@@ -15,7 +15,7 @@ $$
 \boxed{\;
 \mathcal M(s,t)\simeq2s\int d^2b\,e^{i\mathbf q_\perp\cdot\mathbf b}
 \bigl(e^{i\chi(b)}-1\bigr),\qquad
-\chi_{\mathrm{em}}(b)=-2q_1q_2\alpha\ln b,\quad
+\chi_{\mathrm{em}}(b)=-2q_1q_4\pi\alpha_u\ln b,\quad
 \chi_{g}(b)\propto\alpha_s\,T^A_1\otimes T^A_2\,\ln b.\;}
 $$
 
@@ -24,7 +24,7 @@ More precisely, for massless fermions in the eikonal regime,
 $$
 \mathcal M(s,t)\simeq 2s\int d^2b\,e^{i\mathbf q_\perp\cdot\mathbf b}\left[\exp\left(i\chi_{\mathrm{tot}}(\mathbf b)\right)-1\right],
 \qquad
-\chi_{\mathrm{em}}(b)=-2q_1q_2\alpha\ln(b\mu),
+\chi_{\mathrm{em}}(b)=-2q_1q_4\pi\alpha_u\ln(b\mu),
 $$
 
 where the exact normalisation of the logarithm is fixed by the two-dimensional Coulomb Green function; the physically important statements are the logarithmic impact-parameter dependence, the colour-matrix ordering for QCD, and the exponential suppression of the massive-vector contribution at $b\gg M_V^{-1}$.
@@ -65,7 +65,7 @@ $$
 \boxed{\;
 \mathcal M(s,t)\simeq2s\int d^2b\,e^{i\mathbf q_\perp\cdot\mathbf b}
 \bigl(e^{i\chi(b)}-1\bigr),\qquad
-\chi_{\mathrm{em}}(b)=-2q_1q_2\alpha\ln b,\quad
+\chi_{\mathrm{em}}(b)=-2q_1q_4\pi\alpha_u\ln b,\quad
 \chi_{g}(b)\propto\alpha_s\,T^A_1\otimes T^A_2\,\ln b.\;}
 $$
 
@@ -76,7 +76,7 @@ In this review the derivation is separated from the result: first the logical st
 The statement of this article follows from the field content, the gauge group and the dimension-four census. The steps below make the chain explicit; each step is a finite algebraic or counting operation, not an appeal to a dynamical approximation.
 
 1. For $s\gg|t|$ write the amplitude as $\mathcal M(s,t)\simeq2s\int d^2b\,e^{i\mathbf q_\perp\cdot\mathbf b}(e^{i\chi(b)}-1)$ with the eikonal phase determined by the exchanged gauge field.
-2. For massless photon exchange the momentum-space $1/t$ Fourier transforms to the two-dimensional Coulomb logarithm, giving $\chi_{\mathrm{em}}(b)=-2q_1q_2\alpha\ln(b\mu)$.
+2. For massless photon exchange the momentum-space $1/t$ Fourier transforms to the two-dimensional Coulomb logarithm, giving $\chi_{\mathrm{em}}(b)=-2q_1q_4\pi\alpha_u\ln(b\mu)$.
 3. For gluon exchange the phase is a colour matrix proportional to $\alpha_s T^A_1\otimes T^A_2\ln b$ and must be path-ordered when several gluons are exchanged; this resums ladder and crossed-ladder exchanges at leading logarithm.
 4. For massive $W,Z$ exchange the propagator $1/(t-M_V^2)$ gives a modified Bessel function $K_0(M_Vb)$ falling as $e^{-M_Vb}$ for $b\gg M_V^{-1}$, so weak exchange is short-range.
 5. Note that massless-fermion helicity is conserved in the eikonal limit and there is no mass term to flip chirality; the eikonal phase does not depend on a fermion rest frame.
@@ -102,7 +102,7 @@ The table below records the census that is used throughout the category.
 The load-bearing facts specific to this article are:
 
 - The eikonal amplitude is $\mathcal M(s,t)\simeq2s\int d^2b\,e^{i\mathbf q_\perp\cdot\mathbf b}(e^{i\chi_{\mathrm{tot}}(b)}-1)$ for $s\gg|t|$.
-- Electromagnetic exchange gives a logarithmic phase $\chi_{\mathrm{em}}(b)=-2q_1q_2\alpha\ln(b\mu)$; QCD exchange gives a colour-matrix phase proportional to $\alpha_s T^A_1\otimes T^A_2\ln b$.
+- Electromagnetic exchange gives a logarithmic phase $\chi_{\mathrm{em}}(b)=-2q_1q_4\pi\alpha_u\ln(b\mu)$; QCD exchange gives a colour-matrix phase proportional to $\alpha_s T^A_1\otimes T^A_2\ln b$.
 - Massive $W,Z$ exchange gives a short-range phase governed by $K_0(M_Vb)$, exponentially suppressed for $b\gg M_V^{-1}$.
 - Massless-fermion helicity is conserved in the eikonal limit; there is no mass term to flip chirality and no rest frame.
 - No Yukawa exchange or $t\bar t$ threshold appears because $h\bar ff=0$ and all fermions are massless.

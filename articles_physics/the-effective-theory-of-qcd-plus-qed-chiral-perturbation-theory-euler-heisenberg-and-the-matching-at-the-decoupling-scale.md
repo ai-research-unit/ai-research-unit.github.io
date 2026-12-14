@@ -17,7 +17,7 @@
 $$
 Q=\mathrm{diag}\big(+\tfrac23,-\tfrac13,-\tfrac13\big)
 $$
-in the light three-flavour space; because $Q$ is not proportional to the identity, the electromagnetic interaction breaks $\mathrm{SU}(3)_V$ explicitly, giving the charged pions and kaons a Coulomb self-energy shift proportional to $\alpha$. This is the QED correction to the pseudoscalar masses.
+in the light three-flavour space; because $Q$ is not proportional to the identity, the electromagnetic interaction breaks $\mathrm{SU}(3)_V$ explicitly, giving the charged pions and kaons a Coulomb self-energy shift proportional to $2\pi\alpha_u$. This is the QED correction to the pseudoscalar masses.
 
 **The chiral Lagrangian.** The leading-order Lagrangian in the external photon field is
 $$
@@ -28,7 +28,7 @@ $$
 \qquad
 D_\mu U=\partial_\mu U-i e A_\mu[Q,U],
 $$
-where $U=\exp(2i\Phi/f_\pi)$ collects the pseudoscalar fields, $M_q=\mathrm{diag}(m_u,m_d,m_s)$ is the light quark mass matrix, $f_\pi\simeq92\ \mathrm{MeV}$ is the decay constant, and $B_0$ fixes the quark-condensate normalisation. The photon enters only through the covariant derivative $D_\mu U$ with the commutator $[Q,U]$; the neutral pseudoscalars do not couple to the photon at this order except through the two-photon anomaly term.
+where $U=\exp(2i\Phi/f_\pi)$ collects the pseudoscalar fields, $M_q=\mathrm{diag}(m_u,m_d,m_s)$ is the light quark mass matrix, $f_\pi\simeq3.0062\times10^{-21}$ is the decay constant, and $B_0$ fixes the quark-condensate normalisation. The photon enters only through the covariant derivative $D_\mu U$ with the commutator $[Q,U]$; the neutral pseudoscalars do not couple to the photon at this order except through the two-photon anomaly term.
 
 **Charged and neutral states.** With $Q=\mathrm{diag}(Q_u,Q_d,Q_s)$, the charged combinations $\pi^\pm,K^\pm$ couple to $A_\mu$; the neutral $\pi^0,K^0,\bar K^0,\eta$ do not at leading order but receive two-photon couplings through the Wess–Zumino–Witten term, fixed by the axial anomaly:
 $$
@@ -36,9 +36,9 @@ $$
 $$
 which reproduces the $\pi^0\to\gamma\gamma$ amplitude with $N_c=3$. This is the same axial anomaly that gives the theta term its status.
 
-**Power counting.** Momenta and meson masses count as $O(p)$, the photon field as $O(p)$ through $eA_\mu$, and the chiral Lagrangian is organised in derivatives; loops generate corrections at $O(p^4)$ with the coefficients of the chiral Lagrangian matched to the underlying QCD+QED theory. The expansion parameter is $p^2/(4\pi f_\pi)^2$ and the QED expansion adds $e^2/(4\pi)^2$. No scalar doublet or weak boson enters; the $\eta'$ is integrated out or treated separately because the axial anomaly gives it a large mass.
+**Power counting.** Momenta and meson masses count as $O(p)$, the photon field as $O(p)$ through $eA_\mu$, and the chiral Lagrangian is organised in derivatives; loops generate corrections at $O(p^4)$ with the coefficients of the chiral Lagrangian matched to the underlying QCD+QED theory. The expansion parameter is $p^2/(4\pi f_\pi)^2$ and the QED expansion adds $\alpha_u/2$. No scalar doublet or weak boson enters; the $\eta'$ is integrated out or treated separately because the axial anomaly gives it a large mass.
 
-**Validity.** $\chi$PT applies for momenta and meson masses well below the scale of chiral symmetry breaking $\sim4\pi f_\pi\sim1\ \mathrm{GeV}$ and below $m_Q$ of integrated-out heavy quarks. It does not apply above the QCD scale, where quarks and gluons are the right degrees of freedom, nor at the electron threshold and below in the purely electromagnetic sector, where the electron is integrated out.
+**Validity.** $\chi$PT applies for momenta and meson masses well below the scale of chiral symmetry breaking $\sim4\pi f_\pi\sim3.2676\times10^{-20}$ and below $m_Q$ of integrated-out heavy quarks. It does not apply above the QCD scale, where quarks and gluons are the right degrees of freedom, nor at the electron threshold and below in the purely electromagnetic sector, where the electron is integrated out.
 
 ## Integrating Out Heavy Quarks
 
@@ -46,7 +46,7 @@ which reproduces the $\pi^0\to\gamma\gamma$ amplitude with $N_c=3$. This is the 
 $$
 \alpha_s^{(N_f-1)}(\mu)=\alpha_s^{(N_f)}(\mu)+O(\alpha_s^2),
 $$
-with finite matching corrections at higher orders; at one loop the beta-function coefficient changes by $\Delta b_0=+\tfrac23$ (the coefficient increases as $N_f$ drops). Similarly the photon coupling receives a threshold correction when a heavy charged quark is integrated out, and the heavy quark's contribution to the photon vacuum polarisation is absorbed into the matching constant of $\alpha$.
+with finite matching corrections at higher orders; at one loop the beta-function coefficient changes by $\Delta b_0=+\tfrac23$ (the coefficient increases as $N_f$ drops). Similarly the photon coupling receives a threshold correction when a heavy charged quark is integrated out, and the heavy quark's contribution to the photon vacuum polarisation is absorbed into the matching constant of $2\pi\alpha_u$.
 
 **Operators generated.** Integrating out a heavy quark at tree level generates no new dimension-four operator beyond the retained ones, because the heavy quark only appears in gauge-invariant kinetic and mass terms. At loop level it generates higher-dimension operators suppressed by $1/m_Q^2$: four-quark operators, chromomagnetic and electromagnetic dipole operators
 $$
@@ -62,12 +62,12 @@ with coefficients proportional to $eQ_f$ and $g_s$ respectively. These are effec
 **Integrating out the electron.** For photon energies $\omega\ll m_e$, the electron is integrated out. The leading effective Lagrangian for the photon at dimension eight (four field strengths) is
 $$
 \mathcal L_{\mathrm{EH}}
-=\frac{2\alpha^2}{45m_e^4}
+=\frac{2(2\pi\alpha_u)^{2}}{45m_e^4}
 \left[\left(E^2-B^2\right)^2+7\left(\mathbf E\cdot\mathbf B\right)^2\right],
 $$
 with $E^2=\sum_iF_{0i}F^{0i}$, $B^2=\tfrac12\sum_{ij}F_{ij}F^{ij}$, and $\mathbf E\cdot\mathbf B=\tfrac14\varepsilon_{ijkl}F_{ij}F_{kl}$ in the appropriate normalisation. The coefficients follow from the one-loop electron box: one diagram with four photon legs, no photon self-vertex. This is the leading low-energy photon self-interaction; it is suppressed by $1/m_e^4$, which is why the dimension-four Maxwell theory has no photon self-coupling.
 
-**Physical effects.** The Euler–Heisenberg terms give vacuum birefringence in strong magnetic fields, light-by-light scattering, and the Delbrück scattering of photons in the Coulomb field of a nucleus. They also contribute to the anomalous magnetic moment of the muon through the electron vacuum polarisation at higher order. The coefficients are proportional to $\alpha^2$ and to the fourth power of the charge-to-mass ratio; heavier charged leptons ($\mu,\tau$) contribute with their own $1/m^4$ suppression, so the electron dominates.
+**Physical effects.** The Euler–Heisenberg terms give vacuum birefringence in strong magnetic fields, light-by-light scattering, and the Delbrück scattering of photons in the Coulomb field of a nucleus. They also contribute to the anomalous magnetic moment of the muon through the electron vacuum polarisation at higher order. The coefficients are proportional to $(2\pi\alpha_u)^{2}$ and to the fourth power of the charge-to-mass ratio; heavier charged leptons ($\mu,\tau$) contribute with their own $1/m^4$ suppression, so the electron dominates.
 
 **What Euler–Heisenberg does not contain.** No photon mass term (gauge invariance forbids it), no photon–gluon coupling (the electron loop has no colour; at higher orders, quark loops with external photons and gluons appear in the hadronic light-by-light contribution, matched from the chiral theory), no weak or scalar operator.
 
@@ -80,7 +80,7 @@ with $E^2=\sum_iF_{0i}F^{0i}$, $B^2=\tfrac12\sum_{ij}F_{ij}F^{ij}$, and $\mathbf
 | $m_b>\mu>m_c$ | $N_f=4$ | 4 quarks, 3 leptons | match $\alpha_s$ at $m_b$ |
 | $m_c>\mu>\Lambda_{\mathrm{QCD}}$ | $N_f=3$ | 3 quarks, 3 leptons | match $\alpha_s$ at $m_c$ |
 | $\Lambda_{\mathrm{QCD}}>\mu>m_e$ | $\chi$PT + photon | pions, kaons, $\eta$, photon, leptons (above $m_e$ if $\mu>m_e$) | match $f_\pi,B_0$ to QCD; WZW fixed by anomaly |
-| $\mu<m_e$ | Euler–Heisenberg | photon only (electrons integrated out) | match $\alpha$, EH coefficients to one-loop QED |
+| $\mu<m_e$ | Euler–Heisenberg | photon only (electrons integrated out) | match $2\pi\alpha_u$, EH coefficients to one-loop QED |
 
 **Continuity of observables.** At each threshold the effective description is matched so that physical amplitudes agree at the matching scale; the running below the threshold uses the reduced field content. The two couplings run piecewise with the thresholds of the fermion masses, as described in [The Running of the Two Couplings](the-running-of-the-two-couplings-thresholds-and-the-piecewise-coupling.html).
 
@@ -92,15 +92,15 @@ with $E^2=\sum_iF_{0i}F^{0i}$, $B^2=\tfrac12\sum_{ij}F_{ij}F^{ij}$, and $\mathbf
 
 **WZW normalisation.** The $\pi^0\to\gamma\gamma$ amplitude is proportional to $N_c\,e^2/(24\pi^2 f_\pi)$ (with the standard factor from the two identical photons and the trace of $Q^2$); the colour factor $N_c=3$ is required.
 
-**Euler–Heisenberg dimension.** $E$ and $B$ have dimension 2; the quartic terms have dimension 8, suppressed by $m_e^{-4}$; coefficient $2\alpha^2/45$ for $(E^2-B^2)^2$ and $14\alpha^2/45$ for $(\mathbf E\cdot\mathbf B)^2$.
+**Euler–Heisenberg dimension.** $E$ and $B$ have dimension 2; the quartic terms have dimension 8, suppressed by $m_e^{-4}$; coefficient $2(2\pi\alpha_u)^{2}/45$ for $(E^2-B^2)^2$ and $14(2\pi\alpha_u)^{2}/45$ for $(\mathbf E\cdot\mathbf B)^2$.
 
-**Matching check.** $\alpha_s$ is continuous at $m_Q$ at one loop; $b_0$ changes by $+\tfrac23$ per removed flavour; $\alpha$ is continuous across charged-fermion thresholds at one loop with threshold constants at higher order.
+**Matching check.** $\alpha_s$ is continuous at $m_Q$ at one loop; $b_0$ changes by $+\tfrac23$ per removed flavour; $2\pi\alpha_u$ is continuous across charged-fermion thresholds at one loop with threshold constants at higher order.
 
 **Absence checks.** No scalar, weak, neutrino or CKM field or operator appears at any level of the effective-theory chain.
 
 ## Summary
 
-Below the QCD scale QCD+QED is chiral perturbation theory for the pseudoscalar mesons with the photon as an external gauge field; the Wess–Zumino–Witten term carries the anomaly and the colour factor $N_c=3$. Integrating out heavy quarks changes $N_f$ and generates suppressed dipole and four-quark operators matched at the quark masses. Below the electron mass the photon theory becomes the Euler–Heisenberg effective Lagrangian with coefficients $\alpha^2/m_e^4$. No scalar, weak, neutrino or CKM content appears in any regime.
+Below the QCD scale QCD+QED is chiral perturbation theory for the pseudoscalar mesons with the photon as an external gauge field; the Wess–Zumino–Witten term carries the anomaly and the colour factor $N_c=3$. Integrating out heavy quarks changes $N_f$ and generates suppressed dipole and four-quark operators matched at the quark masses. Below the electron mass the photon theory becomes the Euler–Heisenberg effective Lagrangian with coefficients $(2\pi\alpha_u)^{2}/m_e^4$. No scalar, weak, neutrino or CKM content appears in any regime.
 
 ## Extended Review: Derivation, Limits, and Consistency
 
@@ -112,13 +112,13 @@ For the non-relativistic corner the expansion parameter is the typical velocity 
 
 Thresholds are places where the active species list changes. At each charged-fermion mass the vacuum polarisation changes its logarithmic slope; at each quark mass the colour beta coefficient changes by $-\tfrac23$ when a new flavour is added above threshold; at $\Lambda_{\mathrm{QCD}}$ the quark-gluon description is replaced by a hadronic effective theory. Matching conditions require continuity of physical amplitudes, not necessarily continuity of a particular subtraction-scheme coupling beyond leading order. The article records leading-order jumps and marks finite matching constants as higher-order corrections. $\Lambda_{\mathrm{QCD}}$ itself is generated by dimensional transmutation, not a parameter of the fundamental density.
 
-Power counting also controls the error estimate. A corner result is trustworthy only when the neglected operator is higher order in the expansion parameter and its coefficient is not enhanced by a large logarithm or a non-perturbative matrix element. Colour-Coulomb bound states have $\alpha_s$ small at short distances but non-perturbative corrections at the confinement scale; electromagnetic bound states have $\alpha$ small and are under excellent perturbative control; the long-distance confining potential is non-perturbative and cannot be obtained from a finite-order quark-gluon expansion. The article states which parts of its result are perturbative corner numbers, which are exact consequences of symmetry or gauge invariance, and which are model-dependent inputs such as a condensate or a hadronic matrix element.
+Power counting also controls the error estimate. A corner result is trustworthy only when the neglected operator is higher order in the expansion parameter and its coefficient is not enhanced by a large logarithm or a non-perturbative matrix element. Colour-Coulomb bound states have $\alpha_s$ small at short distances but non-perturbative corrections at the confinement scale; electromagnetic bound states have $2\pi\alpha_u$ small and are under excellent perturbative control; the long-distance confining potential is non-perturbative and cannot be obtained from a finite-order quark-gluon expansion. The article states which parts of its result are perturbative corner numbers, which are exact consequences of symmetry or gauge invariance, and which are model-dependent inputs such as a condensate or a hadronic matrix element.
 
 The effective-theory logic is the same in every corner: match, run, and expand. Matching fixes the Wilson coefficients at the hard scale by requiring equality of amplitudes; running evolves them to the soft scale using the anomalous dimensions of the retained operators; expanding in the small parameter truncates the operator tower to the desired order. In QCD+QED the matching can involve both couplings, and an operator that is colour-neutral can still be charged under electromagnetism, so the two anomalous dimensions must be kept separate unless a symmetry relates them. The photon's abelian Ward identity often simplifies the electromagnetic matching, while the colour matching requires the usual non-abelian considerations.
 
 The corners also illustrate the difference between a parameter and a computed coefficient. The Wilson coefficients of the effective theory are not new parameters of QCD+QED; they are functions of $g_s$, $e$, the nine masses, and $\theta_{\mathrm{QCD}}$, computed by matching. A corner article that lists a coefficient such as the Euler–Heisenberg coefficient, the colour-Coulomb potential, or a hyperfine splitting is therefore reporting a derived number. If the coefficient depends on a non-perturbative matrix element such as a condensate or a decay constant, the article labels it as an input from the confined sector rather than as a perturbative prediction. This labelling is the main safeguard against overstating what the corner has computed.
 
-In the massless three-flavour limit the colour sector has chiral symmetry $\mathrm{SU}(3)_L\times\mathrm{SU}(3)_R$, broken spontaneously by the quark condensate to the diagonal vector group and producing eight pseudoscalar mesons. The photon couples through the charge matrix $Q=\mathrm{diag}(+2/3,-1/3,-1/3)$ on the light quarks; because this matrix is not proportional to the identity, electromagnetism breaks the vector flavour symmetry explicitly and gives charged pions and kaons a Coulomb mass shift proportional to $\alpha$. The chiral Lagrangian is organised by derivative and mass expansion; the low-energy constants are matched to the underlying QCD+QED theory at $\Lambda_{\mathrm{QCD}}$, with electromagnetic corrections included in the matching. Below the electron mass the electron is integrated out, generating the Euler–Heisenberg local operators $\alpha^2/m_e^4$ times four-photon field strength invariants, plus light-by-light scattering terms; the photon remains as the external gauge field. Between thresholds the effective couplings run with the appropriate beta functions, and at each threshold the matching conditions ensure continuity of physical amplitudes. The matching is perturbative when the integrated-out fermion is heavy compared with the external scale; in the colour sector near $\Lambda_{\mathrm{QCD}}$, the matching to mesons is non-perturbative and its low-energy constants are inputs. No scalar doublet, weak boson, neutrino, or mixing matrix appears in any effective description because none exists in the category.
+In the massless three-flavour limit the colour sector has chiral symmetry $\mathrm{SU}(3)_L\times\mathrm{SU}(3)_R$, broken spontaneously by the quark condensate to the diagonal vector group and producing eight pseudoscalar mesons. The photon couples through the charge matrix $Q=\mathrm{diag}(+2/3,-1/3,-1/3)$ on the light quarks; because this matrix is not proportional to the identity, electromagnetism breaks the vector flavour symmetry explicitly and gives charged pions and kaons a Coulomb mass shift proportional to $2\pi\alpha_u$. The chiral Lagrangian is organised by derivative and mass expansion; the low-energy constants are matched to the underlying QCD+QED theory at $\Lambda_{\mathrm{QCD}}$, with electromagnetic corrections included in the matching. Below the electron mass the electron is integrated out, generating the Euler–Heisenberg local operators $(2\pi\alpha_u)^{2}/m_e^4$ times four-photon field strength invariants, plus light-by-light scattering terms; the photon remains as the external gauge field. Between thresholds the effective couplings run with the appropriate beta functions, and at each threshold the matching conditions ensure continuity of physical amplitudes. The matching is perturbative when the integrated-out fermion is heavy compared with the external scale; in the colour sector near $\Lambda_{\mathrm{QCD}}$, the matching to mesons is non-perturbative and its low-energy constants are inputs. No scalar doublet, weak boson, neutrino, or mixing matrix appears in any effective description because none exists in the category.
 
 ### Consistency Audit
 
@@ -133,7 +133,7 @@ In the massless three-flavour limit the colour sector has chiral symmetry $\math
 
 The first test of a corner result is matching to the full theory at the boundary of the expansion. At the heavy scale the corner amplitude must approach the full tree or one-loop amplitude; at the light scale the effective theory must reproduce the same low-energy scattering lengths, potentials, or thermodynamic functions after heavy fields are integrated out. A mismatch signals an omitted operator or a wrong matching coefficient. The article's equations include leading matching relations so continuity can be checked order by order.
 
-The second test is the small-parameter hierarchy. In QCD+QED there are two couplings, $\alpha_s$ and $\alpha$, and several mass ratios such as $m_e/m_\mu$, $m_e/\Lambda_{\mathrm{QCD}}$, and $m_Q/\Lambda_{\mathrm{QCD}}$. A corner expansion must specify which ratio is small. In the perturbative high-energy corner $\alpha_s$ and $\alpha$ are both small; in the non-relativistic corner the velocity is small while $\alpha_s$ may be order one at the binding scale; in the decoupling corner $E/M$ is small and the coupling at $M$ is perturbative if $M$ is heavy enough. Confusing these hierarchies is the most common source of overstatement.
+The second test is the small-parameter hierarchy. In QCD+QED there are two couplings, $\alpha_s$ and $2\pi\alpha_u$, and several mass ratios such as $m_e/m_\mu$, $m_e/\Lambda_{\mathrm{QCD}}$, and $m_Q/\Lambda_{\mathrm{QCD}}$. A corner expansion must specify which ratio is small. In the perturbative high-energy corner $\alpha_s$ and $2\pi\alpha_u$ are both small; in the non-relativistic corner the velocity is small while $\alpha_s$ may be order one at the binding scale; in the decoupling corner $E/M$ is small and the coupling at $M$ is perturbative if $M$ is heavy enough. Confusing these hierarchies is the most common source of overstatement.
 
 The third test is symmetry and anomaly content of the effective theory. Integrating out a heavy fermion can generate local operators such as the Euler–Heisenberg four-photon term or higher-dimension colour operators, but it cannot change the gauge group or the anomaly coefficient of retained massless fields. Anomaly matching requires the effective theory to reproduce the full anomaly of the light content; the Wess–Zumino–Witten term in the hadronic theory is the classic example. The article states where anomaly matching fixes a coefficient and where a non-perturbative matrix element remains an input.
 

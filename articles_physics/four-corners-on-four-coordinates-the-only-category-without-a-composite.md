@@ -81,7 +81,7 @@ The neighbouring objects are the other categories, and the table is the comparis
 
 **The display.** Seven corners on six coordinates. The six are the display's own coordinates, counted in its
 approximation note; the seventh is the composite of the non-relativistic corner with the acceleration of a charged
-carrier. The composite prints $(Z\alpha)^{2}$, the number [The Corner With No Theory-Side Number: $v^2/4$ and Nothing Else](../articles_physics/the-corner-with-no-theory-side-number-v-squared-over-four-and-nothing-else.html)
+carrier. The composite prints $(2\pi Z\alpha_u)^{2}$, the number [The Corner With No Theory-Side Number: $v^2/4$ and Nothing Else](../articles_physics/the-corner-with-no-theory-side-number-v-squared-over-four-and-nothing-else.html)
 compares with $v^{2}/4$.
 
 **Electrodynamics.** Five on four. The composite is the same Thomas structure, with the acceleration supplied by the

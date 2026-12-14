@@ -33,8 +33,8 @@ $$
 $$
 
 **Standing.** The series in question is the perturbative expansion of any QCD coefficient; the growth rate is set by
-$b_0=11-\tfrac23N_f$; the comparison is QED's, where the same mechanism gives an optimal order of $1/\alpha=137$ and
-a smallest term of order $e^{-137}=10^{-60}$.
+$b_0=11-\tfrac23N_f$; the comparison is QED's, where the same mechanism gives an optimal order of $1/\alpha_u=861$ and
+a smallest term of order $e^{-861}=10^{-374}$.
 
 ## Origin of the Model
 
@@ -130,9 +130,9 @@ times a factor of order one. Neither factor moves the exponential, and the expon
 
 ## Neighbouring Objects
 
-**The electromagnetic series.** The same mechanism with $\alpha=1/137$: the optimal order is $1/\alpha=137$ and the
-minimal term is $e^{-137}=10^{-59.5}=3\times10^{-60}$. Against this corner's $2\times10^{-4}$ the ratio is
-$e^{128.5}=10^{55.8}$, so the electromagnetic series is fifty-six orders more accurate at its best than this one is at
+**The electromagnetic series.** The same mechanism with $\alpha_u=1/861.023$: the optimal order is $1/\alpha_u=861$ and the
+minimal term is $e^{-861}=10^{-373.9}=1.2\times10^{-374}$. Against this corner's $2\times10^{-4}$ the ratio is
+$e^{852.5}=10^{370.2}$, so the electromagnetic series is three hundred seventy orders more accurate at its best than this one is at
 its best. That is the quantitative form of the phrase "the worst classical limit in the corpus".
 
 **The convergent neighbours.** Not every small parameter in the corpus is asymptotic. The $\varepsilon$ expansion of
@@ -152,11 +152,11 @@ the neglected terms would have described. The neglected terms are not wrong; the
 the truncation does not resolve, and their size is the size of that effect.
 
 **The comparison with QED, which is the point.** QED's series is asymptotic for the same reason, with the same
-factorial growth. Its optimal order is $1/\alpha=137$ and its smallest term is $e^{-137}=10^{-60}$. No measurement in
-the corpus reaches $10^{-60}$, so QED's asymptotic character is invisible and its perturbation series behaves as if it
+factorial growth. Its optimal order is $1/\alpha_u=861$ and its smallest term is $e^{-861}=10^{-374}$. No measurement in
+the corpus reaches $10^{-374}$, so QED's asymptotic character is invisible and its perturbation series behaves as if it
 converged. QCD's optimal order is $8.5$ and its smallest term is $2\times10^{-4}$, both within reach. The difference is
 not a difference in the mechanism; it is the value $\alpha_s/\pi=3.75\times10^{-2}$ against
-$\alpha/\pi=2.32\times10^{-3}$, the same sixteenfold the previous article printed.
+$2\alpha_u=2.32\times10^{-3}$, the same sixteenfold the previous article printed.
 
 **What this buys and what it costs.** It buys the right to quote a theory error as the smallest term, which is what
 precision QCD does. It costs the right to improve indefinitely: an eight-loop calculation is the best this series
@@ -183,7 +183,7 @@ corner 6 article is where that distinction is priced.
    eighteen per cent larger than the eighth.
 5. **The ceiling at $6.54\times10^{-20}$.** $1/0.2672=3.74$ and $e^{-3.74}=2.4\times10^{-2}$, so the best accuracy is two per
    cent against the $Z$ pole's per mille.
-6. **QED's invisibility.** $e^{-137}=10^{-59.5}$, which is $10^{55}$ times smaller than QCD's smallest term at the
+6. **QED's invisibility.** $e^{-861}=10^{-373.9}$, which is $10^{370}$ times smaller than QCD's smallest term at the
    $Z$ pole.
 
 ## Summary
@@ -196,7 +196,7 @@ That number is a weight and not a remainder. It says what a loop costs, not what
 matters because a remainder can be shrunk by taking more orders and a weight cannot. Past order eight at the $Z$ pole
 the terms grow again, and the best accuracy available is per mille.
 
-QED has the same mechanism with an optimal order of $137$ and a smallest term of $10^{-60}$, so its asymptotic
+QED has the same mechanism with an optimal order of $861$ and a smallest term of $10^{-374}$, so its asymptotic
 character is invisible. The sixteenfold in the coupling is what makes the difference visible here, and the corner's
 refusal is sharp: no error bar, no more orders, and no identification with the instanton.
 

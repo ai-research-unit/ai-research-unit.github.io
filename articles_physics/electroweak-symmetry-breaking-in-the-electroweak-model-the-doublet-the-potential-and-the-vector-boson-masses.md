@@ -53,7 +53,7 @@ $$
 
 follows because the breaking is by a single doublet with $Y=1/2$. The Higgs boson is the fluctuation of $H^\dagger H$ around $v^2/2$; its mass is $m_h=\sqrt{2\lambda}\,v$. The Goldstone bosons are absent from the physical spectrum in unitary gauge; in a general gauge they appear as massless fields with propagators cancelled by the gauge-fixing and ghost sectors.
 
-The scale $v$ is fixed by the Fermi constant, $v=(\sqrt2\,G_F)^{-1/2}\approx246.22\ \mathrm{GeV}$ in conventional units, or $v\approx1.202\times10^{-17}$ in Planck units. The measured vector masses are $M_W\approx80.369\ \mathrm{GeV}$ and $M_Z\approx91.188\ \mathrm{GeV}$; the tree-level relation is corrected by loops as discussed in the precision article. In the Original Planck Units these are $M_W\approx3.383\times10^{-19}$ and $M_Z\approx3.832\times10^{-19}$ in reduced Planck units; the convention used in this corpus is stated in the running and threshold articles.
+The scale $v$ is fixed by the Fermi constant, $v=(\sqrt2\,G_F)^{-1/2}\approx8.0456\times10^{-18}$ in conventional units, or $v\approx8.045\times10^{-18}$ in Planck units. The measured vector masses are $M_W\approx2.6262\times10^{-18}$ and $M_Z\approx2.9797\times10^{-18}$; the tree-level relation is corrected by loops as discussed in the precision article. In the Original Planck Units these are $M_W\approx2.626\times10^{-18}$ and $M_Z\approx2.980\times10^{-18}$ in the Original Planck Units; the convention used in this corpus is stated in the running and threshold articles.
 
 ## What Is Not Broken
 

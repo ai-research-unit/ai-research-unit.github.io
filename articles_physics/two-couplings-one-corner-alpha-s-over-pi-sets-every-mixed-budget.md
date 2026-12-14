@@ -12,7 +12,7 @@ with a divided budget, and which number does a calculation that carries both rel
 
 **The claim.** It is one corner with two remainders. The strong sector's is
 $\alpha_s/\pi=0.1179/\pi=3.75\times10^{-2}$ and the electromagnetic sector's is
-$\alpha/\pi=0.007297/\pi=2.32\times10^{-3}$, a factor $16.2$ apart. A calculation that carries both relics is priced
+$2\alpha_u=0.0011614/\pi=2.32\times10^{-3}$, a factor $16.2$ apart. A calculation that carries both relics is priced
 by the larger, because errors add in quadrature and the larger square dominates: the strong sector spends $99.6\%$ of
 the budget, and no improvement in electromagnetic precision recovers what the strong sector has already spent.
 
@@ -22,11 +22,11 @@ $$
 \boxed{\;
 \frac{\alpha_s}{\pi}=3.75\times10^{-2},
 \qquad
-\frac{\alpha}{\pi}=2.32\times10^{-3},
+2\alpha_u=2.32\times10^{-3},
 \qquad
-\frac{\alpha_s/\pi}{\alpha/\pi}=16.2,
+\frac{\alpha_s/\pi}{2\alpha_u}=16.2,
 \qquad
-\frac{(\alpha_s/\pi)^{2}}{(\alpha_s/\pi)^{2}+(\alpha/\pi)^{2}}=0.996
+\frac{(\alpha_s/\pi)^{2}}{(\alpha_s/\pi)^{2}+(2\alpha_u)^{2}}=0.996
 \;}
 $$
 
@@ -36,7 +36,7 @@ the statement that the two couplings are one coupling, which is false; and it is
 is two corners, which would double a count that stays at seven.
 
 **Standing.** The density is $\mathcal L^{(4)}$: eight lines, forty-nine rows, nineteen parameters. The two numbers
-are $\alpha_s(M_Z)=0.1179$ and $\alpha(0)=1/137.036=0.007297$, both among the nineteen. The corner deletes no row of
+are $\alpha_s(M_Z)=0.1179$ and $\alpha_u(0)=1/861.023=0.0011614$, both among the nineteen. The corner deletes no row of
 the forty-nine; it deletes the corrections to them, and the loop adds pieces outside the tree census, which
 [the loop-induced-pieces article](../articles_physics/the-loop-induced-pieces-the-tree-level-census-omits.html)
 separates from the rows.
@@ -57,7 +57,7 @@ corner, two rates.
 
 **What the two rates are.** The strong rate is read at the $Z$ mass,
 $\alpha_s(M_Z)=0.1179$, so one strong loop costs $3.75\times10^{-2}$. The electromagnetic rate is read at zero
-momentum, $\alpha(0)=0.007297$, so one electromagnetic loop costs $2.32\times10^{-3}$. The ratio is $16.2$, and it
+momentum, $\alpha_u(0)=0.0011614$, so one electromagnetic loop costs $2.32\times10^{-3}$. The ratio is $16.2$, and it
 is a ratio of couplings at two different scales, which is why it is quoted with both scales.
 
 **What the corner deletes.** It deletes no row. A loop corrects a coefficient, and the coefficient is already in the
@@ -78,12 +78,12 @@ to.
 
 A calculation that carries both relics has an error, and the error is a sum of two squares.
 
-**The shape of the error.** Write the two first neglected terms as $c_s\alpha_s/\pi$ and $c_e\alpha/\pi$, with
+**The shape of the error.** Write the two first neglected terms as $c_s\alpha_s/\pi$ and $c_e2\alpha_u$, with
 $c_s$ and $c_e$ of order one and process dependent. The truncation error is not their sum, because the two sectors
 are independent coordinates: it is
 
 $$
-\delta=\sqrt{\left(c_s\frac{\alpha_s}{\pi}\right)^{2}+\left(c_e\frac{\alpha}{\pi}\right)^{2}}.
+\delta=\sqrt{\left(c_s\frac{\alpha_s}{\pi}\right)^{2}+\left(c_e2\alpha_u\right)^{2}}.
 $$
 
 Independence is the statement that no order in one coupling determines an order in the other. It is not a statement
@@ -105,7 +105,7 @@ correction to the error bar and not to the answer.
 | sector | coupling at its scale | one loop | square | share of the variance |
 |---|---|---|---|---|
 | strong | $\alpha_s(M_Z)=0.1179$ | $3.75\times10^{-2}$ | $1.409\times10^{-3}$ | $0.996$ |
-| electromagnetic | $\alpha(0)=0.007297$ | $2.32\times10^{-3}$ | $5.40\times10^{-6}$ | $0.004$ |
+| electromagnetic | $\alpha_u(0)=0.0011614$ | $2.32\times10^{-3}$ | $5.40\times10^{-6}$ | $0.004$ |
 | both | two independent series | $3.76\times10^{-2}$ | $1.414\times10^{-3}$ | $1.000$ |
 
 The table is the article's whole content in three rows: one corner, two remainders, and a total that is the larger
@@ -142,7 +142,7 @@ a change of $0.16\%$ in the error bar. The strong sector's term is unchanged, be
 improved.
 
 **Why the improvement does not transfer.** The two remainders are functions of two different couplings evaluated at
-two different scales. A better measurement of $\alpha$ moves the second and leaves the first. There is no
+two different scales. A better measurement of $2\pi\alpha_u$ moves the second and leaves the first. There is no
 renormalisation-group equation that trades one for the other: the mixed diagram's single divergence is subtracted
 once, but the two beta functions remain two, and the cancellation of the divergence does not make the finite
 remainders equal.
@@ -160,7 +160,7 @@ reported the smaller square and called it the budget.
 **A worked mixed number.** The muon's anomalous moment is $1.1659\times10^{-3}$. The purely electromagnetic part is
 $1.1658\times10^{-3}$; the hadronic part is about $6.9\times10^{-8}$, which is $0.006\%$ of the total; the weak part
 is $1.5\times10^{-9}$. The hadronic piece sits far below one strong loop's $3.75\times10^{-2}$ because it enters at
-two loops with two electromagnetic vertices attached, and each vertex costs $\alpha/\pi$. A strong loop's price is a
+two loops with two electromagnetic vertices attached, and each vertex costs $2\alpha_u$. A strong loop's price is a
 ceiling on what a strong correction can cost, not a fixed surcharge on every mixed number.
 
 **What that does to the rule.** The rule holds where it applies: when a process carries one strong loop and one
@@ -189,7 +189,7 @@ The corner refuses three things, and each refusal is a sentence in the density.
 The corner has one coordinate and two couplings, and the error is a vector with two components, not a scalar.
 
 **It refuses a common subtraction.** One subtraction for two sectors was proposed for this corner and is false. The
-two runnings are two computations: $\alpha_s$ runs because the gluon and quark loops carry colour, $\alpha$ runs
+two runnings are two computations: $\alpha_s$ runs because the gluon and quark loops carry colour, $2\pi\alpha_u$ runs
 because the charged loops carry charge, and the coefficients of the two beta functions are different functions of
 the content. A single divergence in a mixed diagram cancels once; it does not fuse the two remainders.
 
@@ -214,9 +214,9 @@ improvement moves the total by $0.16\%$. The one thing this article adds is that
 | symbol | meaning |
 |---|---|
 | $\alpha_s(M_Z)$ | the strong coupling at the $Z$ mass, $0.1179$ |
-| $\alpha(0)$ | the fine-structure constant at zero momentum, $0.007297$ |
+| $2\pi\alpha_u(0)$ | the fine-structure constant at zero momentum, $0.0011614$ |
 | $\alpha_s/\pi$ | one strong loop's weight, $3.75\times10^{-2}$ |
-| $\alpha/\pi$ | one electromagnetic loop's weight, $2.32\times10^{-3}$ |
+| $2\alpha_u$ | one electromagnetic loop's weight, $2.32\times10^{-3}$ |
 | $c_s,c_e$ | process-dependent coefficients of the first neglected terms |
 | $\delta$ | the quadrature sum of the two neglected terms |
 

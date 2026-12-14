@@ -80,9 +80,9 @@ species" is the same count: nine carriers with mass and charge, three with neith
 We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 
 **The half's value on the nine.** The coefficient is $\tfrac12$ for every Dirac fermion, but the *rate* it controls
-is not universal. For a circular orbit at $v=Z\alpha$ the Thomas precession rate is
+is not universal. For a circular orbit at $v=2\pi Z\alpha_u$ the Thomas precession rate is
 $\Omega_T\approx(v^{2}/2)\,\omega_{\mathrm{orbit}}$, so the precession frequency is half the orbital frequency
-times $(Z\alpha)^{2}$. In hydrogen that is $7.297\times10^{-34}$, half of the $1.473\times10^{-33}$ $2P$ splitting. For a muon in a muonic
+times $(2\pi Z\alpha_u)^{2}$. In hydrogen that is $7.297\times10^{-34}$, half of the $1.473\times10^{-33}$ $2P$ splitting. For a muon in a muonic
 atom the charge is the same and the Bohr radius is $207$ times smaller, so the orbital frequency is larger by
 $207$ and the precession frequency with it. The half is the same number on all nine carriers; the clock it runs
 on is not.

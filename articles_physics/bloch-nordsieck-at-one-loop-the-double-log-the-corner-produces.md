@@ -11,21 +11,21 @@ real emission carries the same logarithm with the opposite sign. The article ask
 the combination is.
 
 **The claim.** At one loop the virtual correction and the real emission each carry the infrared double logarithm
-$\alpha\ln^{2}(E/\Delta E)$, and their sum is finite: the Bloch–Nordsieck cancellation. The corner produces the
-double log because its soft exchanges are the same logarithms, and the double log's size, $\alpha/\pi$ times the
+$2\pi\alpha_u\ln^{2}(E/\Delta E)$, and their sum is finite: the Bloch–Nordsieck cancellation. The corner produces the
+double log because its soft exchanges are the same logarithms, and the double log's size, $2\alpha_u$ times the
 square of the resolution's logarithm, is the corner's infrared remainder.
 
 **The answer.**
 
 $$
 \boxed{\;
-\delta_{\mathrm{virt}}=-\frac{\alpha}{\pi}\ln^{2}\frac{E}{\Delta E},
+\delta_{\mathrm{virt}}=-2\alpha_u\ln^{2}\frac{E}{\Delta E},
 \qquad
-\delta_{\mathrm{real}}=+\frac{\alpha}{\pi}\ln^{2}\frac{E}{\Delta E},
+\delta_{\mathrm{real}}=+2\alpha_u\ln^{2}\frac{E}{\Delta E},
 \qquad
 \delta_{\mathrm{virt}}+\delta_{\mathrm{real}}=0\ \text{at this order},
 \qquad
-\frac{\alpha}{\pi}\ln^{2}100=0.049
+2\alpha_u\ln^{2}100=0.049
 \;}
 $$
 
@@ -35,8 +35,8 @@ corner's cross section is finite without the real emission. It is the one-loop c
 corner's part in producing it.
 
 **Standing.** The charge is $e$, the energy $E$, the resolution $\Delta E$, and the double log is
-$\ln^{2}(E/\Delta E)$. The coefficient is $\alpha/\pi=2.32\times10^{-3}$. The corner's remainder is
-$Z\alpha=7.3\times10^{-3}$, and the double log is a different small parameter, $\alpha\ln^{2}$, which the article
+$\ln^{2}(E/\Delta E)$. The coefficient is $2\alpha_u=2.32\times10^{-3}$. The corner's remainder is
+$2\pi Z\alpha_u=7.3\times10^{-3}$, and the double log is a different small parameter, $2\pi\alpha_u\ln^{2}$, which the article
 keeps separate.
 
 ## The Diagram and the Cross Section
@@ -44,7 +44,7 @@ keeps separate.
 The two diagrams are the vertex correction and the emission, and their logs cancel.
 
 **The virtual diagram.** The one-loop vertex correction with a soft photon of energy below $\Delta E$ gives
-$-\frac{\alpha}{\pi}\ln^{2}(E/\Delta E)$: one logarithm from the soft region and one from the collinear region, the
+$-2\alpha_u\ln^{2}(E/\Delta E)$: one logarithm from the soft region and one from the collinear region, the
 second because the soft photon's angle is integrated down to the electron's mass shell.
 
 **The real diagram.** The emission of a photon of energy below $\Delta E$, summed over angles, gives the same double
@@ -67,11 +67,11 @@ the corner's log's second power.
 
 **The size.** For a resolution of one per cent, $\ln(100)=4.61$ and $\ln^{2}=21.2$, so the double log's coefficient
 is $0.049$: a five per cent correction at one loop. That is large enough to be the dominant radiative correction at
-a per cent resolution, and the article quotes it because it is the corner's largest number after $Z\alpha$.
+a per cent resolution, and the article quotes it because it is the corner's largest number after $2\pi Z\alpha_u$.
 
 **The remainder's separation.** The double log is a radiative correction to the cross section and not a correction
-to the eikonal's phase; its small parameter is $\alpha\ln^{2}$ and not $\varepsilon_{\mathrm{ad}}$ or $Z\alpha$. The article
-separates the three because the corner's remainder is $Z\alpha$ and the double log can be larger at high resolution.
+to the eikonal's phase; its small parameter is $2\pi\alpha_u\ln^{2}$ and not $\varepsilon_{\mathrm{ad}}$ or $2\pi Z\alpha_u$. The article
+separates the three because the corner's remainder is $2\pi Z\alpha_u$ and the double log can be larger at high resolution.
 
 ## The One-Loop Coefficient
 
@@ -87,7 +87,7 @@ and the integral gives the second logarithm. The region is the corner's too: the
 that is both soft and collinear contributes to both integrals, and the overlap is the product. The double log is
 therefore the corner's two small parameters' product, $\ln(E/\Delta E)\times\ln(E/m)$.
 
-**The coefficient.** The coefficient $\alpha/\pi$ is the one-loop charge's, and its sign is negative for the virtual
+**The coefficient.** The coefficient $2\alpha_u$ is the one-loop charge's, and its sign is negative for the virtual
 correction and positive for the real one. The cancellation is exact at this order and leaves the next order's
 single logarithms.
 
@@ -130,11 +130,11 @@ corner's one loop, and the corner's double log is the first term of the exponent
 **The electron's energy loss.** The emission's double log is the leading term of the energy-loss distribution, and the
 corner's soft exchanges give it. The application is the corner's, and the distribution's tail is the resummation's.
 
-**The corner's largest correction.** At a per cent resolution the double log is $0.049$, larger than $Z\alpha$ and
-larger than $\alpha/\pi$. It is the corner's largest radiative number, and it is the corner's own.
+**The corner's largest correction.** At a per cent resolution the double log is $0.049$, larger than $2\pi Z\alpha_u$ and
+larger than $2\alpha_u$. It is the corner's largest radiative number, and it is the corner's own.
 
-**The separation from the remainder.** The corner's remainder is the eikonal's, $Z\alpha$; the double log is the
-infrared's, $\alpha\ln^{2}$. The two are different expansions, and the article states the difference because the
+**The separation from the remainder.** The corner's remainder is the eikonal's, $2\pi Z\alpha_u$; the double log is the
+infrared's, $2\pi\alpha_u\ln^{2}$. The two are different expansions, and the article states the difference because the
 corner's error budget is the sum of the two.
 
 ## The Chain
@@ -155,13 +155,13 @@ factor, so the sum over $n$ exponentiates. The corner's double log is the first 
 exponentiation is what makes the term's coefficient robust.
 
 **The chain's error.** The soft approximation's error is the ratio of the photon's energy to the charge's, and the
-chain is exact in the double-logarithmic approximation. The corner's error is therefore not a truncation in $\alpha$
+chain is exact in the double-logarithmic approximation. The corner's error is therefore not a truncation in $2\pi\alpha_u$
 but an approximation in the photon's momentum.
 
 ## Neighbouring Objects, Deformations and Branches Not Taken
 
 **The deformation to all orders.** Summing the exponential gives the Sudakov factor, and the factor suppresses the
-cross section without a photon by $\exp(-\alpha\ln^{2})$. The deformation is the corner's term exponentiated, and
+cross section without a photon by $\exp(-2\pi\alpha_u\ln^{2})$. The deformation is the corner's term exponentiated, and
 it is the form in which the double log is usually quoted.
 
 **The deformation to a hard photon.** Removing the soft approximation makes the emission's factor depend on the
@@ -176,9 +176,9 @@ it makes the corner's term a measured quantity rather than an idealised one.
 which gives the same double log and additional single logs. The branch is the exact calculation, and the corner's
 contribution is the statement that the double log is the leading term of it and is produced without a loop.
 
-**The double log's coefficient.** The coefficient is $-(\alpha/\pi)\ln(E/E_{\min})\ln(\theta_{\max}/\theta_{\min})$
+**The double log's coefficient.** The coefficient is $-(2\alpha_u)\ln(E/E_{\min})\ln(\theta_{\max}/\theta_{\min})$
 for the emission's contribution to the no-emission cross section, and the two logarithms are the energy's and the
-angle's. The product is the double log, and the coefficient's $\alpha/\pi$ is the one-loop factor without a loop
+angle's. The product is the double log, and the coefficient's $2\alpha_u$ is the one-loop factor without a loop
 being drawn.
 
 **The exponentiation's basis.** Soft photons' emissions are independent, so their probabilities multiply and the
@@ -198,10 +198,10 @@ emissions together, and the inclusive sum is what the double log corrects. The e
 infrared divergence that the inclusive one cancels, and the cancellation is the Bloch–Nordsieck theorem's content.
 ## Checks
 
-1. The virtual correction. $-\frac{\alpha}{\pi}\ln^{2}(E/\Delta E)$.
-2. The real correction. $+\frac{\alpha}{\pi}\ln^{2}(E/\Delta E)$.
+1. The virtual correction. $-2\alpha_u\ln^{2}(E/\Delta E)$.
+2. The real correction. $+2\alpha_u\ln^{2}(E/\Delta E)$.
 3. The sum. Zero at one loop.
-4. The coefficient. $\alpha/\pi=2.32\times10^{-3}$.
+4. The coefficient. $2\alpha_u=2.32\times10^{-3}$.
 5. The resolution's log. $\ln(100)=4.61$; squared $21.2$; product $0.049$.
 6. The soft region. $\Delta E$ to $E$; one logarithm.
 7. The collinear region. $\theta$ from $m/E$ to one; the second logarithm.
@@ -211,27 +211,27 @@ infrared divergence that the inclusive one cancels, and the cancellation is the 
 11. The remainder. The next order's single logarithm.
 12. The corner's role. It produces the soft exchanges and the collinear ray.
 13. The resummation. The Sudakov form factor; beyond the corner.
-14. The comparison. $0.049$ against $Z\alpha=7.3\times10^{-3}$.
+14. The comparison. $0.049$ against $2\pi Z\alpha_u=7.3\times10^{-3}$.
 15. The error budget. The two expansions added.
 
 ## Summary
 
 At one loop the virtual correction and the real emission each carry the double logarithm
-$\alpha\ln^{2}(E/\Delta E)$, and their sum is finite by the Bloch–Nordsieck theorem. The corner produces the double
+$2\pi\alpha_u\ln^{2}(E/\Delta E)$, and their sum is finite by the Bloch–Nordsieck theorem. The corner produces the double
 log because its exchanges are soft and its ray is collinear; the log's size at a per cent resolution is $0.049$,
-larger than $Z\alpha$.
+larger than $2\pi Z\alpha_u$.
 
 | quantity | expression |
 |---|---|
-| virtual | $-\frac{\alpha}{\pi}\ln^{2}(E/\Delta E)$ |
-| real | $+\frac{\alpha}{\pi}\ln^{2}(E/\Delta E)$ |
+| virtual | $-2\alpha_u\ln^{2}(E/\Delta E)$ |
+| real | $+2\alpha_u\ln^{2}(E/\Delta E)$ |
 | sum | zero at one loop |
 | size at 1 per cent | $0.049$ |
 | regulators | $\Delta E$, $m$ |
 | beyond | Sudakov resummation |
 
 The article's point is that the corner's own exchanges produce the double log, and that the corner's error budget
-has two expansions in it: the eikonal's $Z\alpha$ and the infrared's $\alpha\ln^{2}$.
+has two expansions in it: the eikonal's $2\pi Z\alpha_u$ and the infrared's $2\pi\alpha_u\ln^{2}$.
 
 ## Summary of Notation
 
@@ -240,7 +240,7 @@ has two expansions in it: the eikonal's $Z\alpha$ and the infrared's $\alpha\ln^
 | $E$ | the beam energy |
 | $\Delta E$ | the resolution |
 | $\ln^{2}(E/\Delta E)$ | the double logarithm |
-| $\alpha/\pi$ | $2.32\times10^{-3}$ |
+| $2\alpha_u$ | $2.32\times10^{-3}$ |
 | $\theta$ | the emission angle |
 | Bloch–Nordsieck | the real–virtual cancellation |
 

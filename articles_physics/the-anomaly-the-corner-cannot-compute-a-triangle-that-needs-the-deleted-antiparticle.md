@@ -7,7 +7,7 @@
 
 **The question.** This is the *Gauge Promotion, the Anomaly and the Axioms* slot of the non-relativistic corner, and
 its question is what the corner does with the one one-loop number that is exact. The anomaly's coefficient is not an
-expansion in $\alpha$; it is a fixed integer times $e^{2}/4\pi^{2}$. The article asks whether the corner can derive
+expansion in $2\pi\alpha_u$; it is a fixed integer times $2\alpha_u$. The article asks whether the corner can derive
 it, and what it costs when it cannot.
 
 **The claim.** The anomaly is an exact one-loop coefficient that the corner can carry but cannot compute. The
@@ -20,10 +20,10 @@ it.
 
 $$
 \boxed{\;
-\partial_\mu j^{\mu}_{5}=\frac{e^{2}}{4\pi^{2}}F_{\mu\nu}\tilde F_{\mu\nu}
+\partial_\mu j^{\mu}_{5}=2\alpha_uF_{\mu\nu}\tilde F_{\mu\nu}
 +2im_f\left(-i\bar{\tilde{Ξ}}\,\tilde{Ξ}\,\vec e_z\right),
 \qquad
-\frac{e^{2}}{4\pi^{2}}=\frac{\alpha}{\pi}=2.32\times10^{-3},
+2\alpha_u=2\alpha_u=2.32\times10^{-3},
 \qquad
 \text{carried, not computed}
 \;}
@@ -37,13 +37,13 @@ and why the answer is a structural one.
 We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 
 **Standing.** The charge is $e$, the mass $m_e=1.67\times10^{-23}$, and the axial current is
-$j^{\mu}_{5}=\bar{\tilde{Ξ}}\,\vec e_{\mu}\,\tilde{Ξ}\,\vec e_z\vec e_{\mathrm{spt}(\mu)}$. The anomaly's coefficient is $e^{2}/4\pi^{2}=\alpha/\pi$, and the
-anomalous moment is $a_e=F_2(0)=\alpha/2\pi=1.1614\times10^{-3}$. The triangle's three vertices are one axial and two
+$j^{\mu}_{5}=\bar{\tilde{Ξ}}\,\vec e_{\mu}\,\tilde{Ξ}\,\vec e_z\vec e_{\mathrm{spt}(\mu)}$. The anomaly's coefficient is $2\alpha_u=2\alpha_u$, and the
+anomalous moment is $a_e=F_2(0)=\alpha_u=1.1614\times10^{-3}$. The triangle's three vertices are one axial and two
 vector, or two axial and one vector; both forms carry the same closed fermion line. The normalisation is stated
-once: the coefficient $e^{2}/4\pi^{2}$ is the one belonging to the invariant
+once: the coefficient $2\alpha_u$ is the one belonging to the invariant
 $F\tilde F=\tfrac14\varepsilon_{\mu\nu\rho\sigma}F^{\mu\nu}F^{\rho\sigma}$. With the text-book
 $\tfrac12$ normalisation of $\tilde F_{\mu\nu}=\tfrac12\varepsilon_{\mu\nu\rho\sigma}F^{\rho\sigma}$ the
-same single-fermion triangle reads $\frac{e^{2}}{8\pi^{2}}F\tilde F=\frac{\alpha}{2\pi}F\tilde F$. The
+same single-fermion triangle reads $\frac{e^{2}}{8\pi^{2}}F\tilde F=\alpha_uF\tilde F$. The
 factor is the dual's, not the loop's, and it is the only factor that separates the two writings.
 
 ## The Gauge Promotion, the Anomaly and the Axioms
@@ -60,7 +60,7 @@ fixed by the fermion's charge and multiplicity and by nothing else. The term doe
 so the classical conservation is broken by the quantum theory — and broken by an amount that is not a correction to
 a classical term but the whole of a new term.
 
-**Why the coefficient is exact.** The triangle's coefficient is an integer times $e^{2}/4\pi^{2}$, and it is not
+**Why the coefficient is exact.** The triangle's coefficient is an integer times $2\alpha_u$, and it is not
 renormalised: the Adler–Bardeen theorem says that the one-loop coefficient is the exact coefficient. The exactness
 is what makes the corner's inability to compute it cost nothing numerically: the corner can take the number from
 the theory above the cut and be right to all orders.
@@ -101,7 +101,7 @@ can use it. Every prediction that depends on the coefficient alone — a decay r
 topological susceptibility, the $\pi^{0}\to\gamma\gamma$ amplitude — is then available with the coefficient as an
 input. What is not available is the statement that the coefficient is what it is.
 
-**The number's coincidence.** The coefficient $e^{2}/4\pi^{2}$ equals $\alpha/\pi=2.32\times10^{-3}$, which is
+**The number's coincidence.** The coefficient $2\alpha_u$ equals $2\alpha_u=2.32\times10^{-3}$, which is
 numerically the corner's own remainder. The coincidence is not accidental: both are one-loop effects with one power
 of the charge squared and a $4\pi$ from the loop's measure. The corner's remainder and its uncomputable coefficient
 are the same number, and the article records the coincidence because it is the shortest statement of the corner's
@@ -112,15 +112,15 @@ situation.
 The anomalous moment is the corner's other one-loop number, and the contrast between the two is the article's
 sharpest.
 
-**The moment's coefficient.** $F_2(0)=\alpha/2\pi=1.1614\times10^{-3}$ is computed in the four-component theory by
-the vertex diagram, and it is the coefficient's shift: $c_F-1=F_2(0)$, with $g-2=2F_2(0)=\alpha/\pi$ for the $g=2$
+**The moment's coefficient.** $F_2(0)=\alpha_u=1.1614\times10^{-3}$ is computed in the four-component theory by
+the vertex diagram, and it is the coefficient's shift: $c_F-1=F_2(0)$, with $g-2=2F_2(0)=2\alpha_u$ for the $g=2$
 tree coupling. The corner carries it as a matched coefficient, and the matching is at one scale.
 
-**The anomaly's coefficient.** $e^{2}/4\pi^{2}=\alpha/\pi$ is not a coefficient of any local operator of the
+**The anomaly's coefficient.** $2\alpha_u=2\alpha_u$ is not a coefficient of any local operator of the
 corner's list. It is the divergence of a current, and its value is fixed by the triangle. The corner carries it as
 an input, but the carrying is not a matching: there is no operator in the corner's list whose coefficient it is.
 
-**The contrast.** Both numbers are one-loop and of order $\alpha$. One is a coefficient the corner can match and
+**The contrast.** Both numbers are one-loop and of order $2\pi\alpha_u$. One is a coefficient the corner can match and
 test; the other is a coefficient the corner can only import. The difference is not the size but the object: a local
 operator's coefficient is a parameter of the corner's action, while a current divergence's coefficient is a
 statement about the measure.
@@ -145,7 +145,7 @@ import legitimate: there is no scheme in which the number is different.
 is not among them. The corner therefore has no anomaly divergence to subtract, and its counterterm list does not
 contain the operator that would be needed.
 
-**The check.** The anomaly's coefficient's numerical value, $\alpha/\pi=2.32\times10^{-3}$, is the same in every
+**The check.** The anomaly's coefficient's numerical value, $2\alpha_u=2.32\times10^{-3}$, is the same in every
 regularisation and at every scale; the corner's remainder is the same number. The agreement is the check, and it is
 a check that the two numbers are one.
 
@@ -157,8 +157,8 @@ The anomaly does not enter the guidance equation, and that absence is part of it
 is not a term in the particle's equation of motion. The corner's trajectory is the Pauli equation's with the matched
 coefficients, and the anomaly is not one of them.
 
-**The spin's anomalous moment.** The spin's coupling to the field is $c_F$, and $c_F-1=a_e=\alpha/2\pi$: the
-$g-2=\alpha/\pi$ of the tree-level $g=2$ coupling is twice that. This is the moment's coefficient, and the anomaly is
+**The spin's anomalous moment.** The spin's coupling to the field is $c_F$, and $c_F-1=a_e=\alpha_u$: the
+$g-2=2\alpha_u$ of the tree-level $g=2$ coupling is twice that. This is the moment's coefficient, and the anomaly is
 a different object, a coefficient of the axial current's divergence.
 
 **The distinction in one line.** The moment is a coefficient of the trajectory's equation; the anomaly is a
@@ -210,21 +210,21 @@ Its applications are the statements that use the number once it is imported, and
 
 ## Checks
 
-1. The coefficient. $e^{2}/4\pi^{2}=\alpha/\pi=2.32\times10^{-3}$.
+1. The coefficient. $2\alpha_u=2\alpha_u=2.32\times10^{-3}$.
 2. The axial divergence. $2im_f\left(-i\bar{\tilde{Ξ}}\,\tilde{Ξ}\,\vec e_z\right)$ at the classical level.
-3. The anomaly's term. $\frac{e^{2}}{4\pi^{2}}F_{\mu\nu}\tilde F_{\mu\nu}$.
+3. The anomaly's term. $2\alpha_uF_{\mu\nu}\tilde F_{\mu\nu}$.
 4. The exactness. Adler–Bardeen: the one-loop coefficient is exact.
 5. The triangle's line. Closed through both energy signs.
 6. The corner's field. One branch; no closed line.
 7. The power counting. The anomaly is not a term of the $1/m$ expansion.
 8. The local operator. No corner operator has the anomaly's coefficient.
 9. The chiral route. The measure's Jacobian, also outside the corner's Hilbert space.
-10. The moment. $a_e=\alpha/2\pi=1.1614\times10^{-3}$.
-11. The two numbers. Both of order $\alpha$; one local, one a divergence.
-12. The scheme independence. Every regularisation gives $e^{2}/4\pi^{2}$.
+10. The moment. $a_e=\alpha_u=1.1614\times10^{-3}$.
+11. The two numbers. Both of order $2\pi\alpha_u$; one local, one a divergence.
+12. The scheme independence. Every regularisation gives $2\alpha_u$.
 13. The corner's counterterms. No operator for the anomaly.
 14. The guidance equation. The anomaly does not enter it.
-15. The coincidence. The anomaly's coefficient equals the corner's remainder $\alpha/\pi$.
+15. The coincidence. The anomaly's coefficient equals the corner's remainder $2\alpha_u$.
 
 ## Summary
 
@@ -234,11 +234,11 @@ the $1/m$ expansion. The inability costs nothing numerically and everything stru
 
 | statement | relativistic theory | non-relativistic corner |
 |---|---|---|
-| the coefficient | $e^{2}/4\pi^{2}$, exact | imported |
+| the coefficient | $2\alpha_u$, exact | imported |
 | the triangle | closed fermion line | absent |
 | the operator | the current's divergence | not in the list |
-| the moment | $a_e=\alpha/2\pi$ | matched |
-| the number | $\alpha/\pi$ | $\alpha/\pi$, the same |
+| the moment | $a_e=\alpha_u$ | matched |
+| the number | $2\alpha_u$ | $2\alpha_u$, the same |
 
 The corner's boundary is therefore precise: complete for local operators, silent about anomalies. That is the
 statement the article contributes to the ledger.
@@ -249,8 +249,8 @@ statement the article contributes to the ledger.
 |---|---|
 | $j^{\mu}_{5}$ | the axial current |
 | $F_{\mu\nu}\tilde F_{\mu\nu}$ | the pseudoscalar invariant |
-| $e^{2}/4\pi^{2}$ | the anomaly's coefficient, $\alpha/\pi$ |
-| $F_2(0)$ | the anomalous moment, $\alpha/2\pi$ |
+| $2\alpha_u$ | the anomaly's coefficient, $2\alpha_u$ |
+| $F_2(0)$ | the anomalous moment, $\alpha_u$ |
 | $c_F-1$ | $F_2(0)$; twice it is $g-2$ |
 | Adler–Bardeen | the theorem that the coefficient is exact |
 
@@ -261,4 +261,4 @@ statement the article contributes to the ledger.
 - [The One-Loop Coefficient](the-one-loop-coefficient-of-electrodynamics-vacuum-polarisation-the-vertex-and-the-running.html). The moment's coefficient beside it.
 - [The Positron Returned as a Coefficient](the-positron-returned-as-a-coefficient-what-the-antiparticle-costs-when-it-is-integrated-out.html). The general commerce of which this is the exception.
 - [The Cutoff at $m_e$](the-cutoff-at-m-e-the-positron-threshold-as-the-corners-own-error-bar.html). What the matching can and cannot import.
-- [The Direction the Remainder Grows](the-direction-the-remainder-grows-alpha-over-pi-at-the-electron-mass-and-at-m-z.html). The same $\alpha/\pi$.
+- [The Direction the Remainder Grows](the-direction-the-remainder-grows-alpha-over-pi-at-the-electron-mass-and-at-m-z.html). The same $2\alpha_u$.

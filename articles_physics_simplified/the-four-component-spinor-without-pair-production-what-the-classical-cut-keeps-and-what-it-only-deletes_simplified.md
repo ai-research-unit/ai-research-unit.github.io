@@ -11,7 +11,7 @@ $$
 \boxed{\;
 \bigl(\mathbf D_\partial+e\sum_\mu\varepsilon_\mu\mathbf{g}_\mu A_\mu-m\bigr)\psi=0\ \text{with}\ \psi\in\mathbb{C}^{4},
 \qquad
-\sigma_{\mathrm{pair}}\propto\alpha^{2}\ \text{deleted},
+\sigma_{\mathrm{pair}}\propto(2\pi\alpha_u)^{2}\ \text{deleted},
 \qquad
 \psi\ \text{and}\ C\bar\psi^{\mathrm T}\ \text{kept}
 \;}
@@ -50,7 +50,7 @@ $$
 \bigl(D^{2}+\tfrac{e}{2}S_{\mu\nu}F_{\mu\nu}+m^{2}\bigr)\psi=0 .
 $$
 
-The squared form carries the tree magnetic moment, $g=2$ exactly, and the axial divergence $2im\bar\psi\mathsf{V}_{\mathrm{vol}}\psi$ is a classical identity. The anomalous moment $\alpha/2\pi$ is absent because the anomaly is the loop the corner deletes. Charge conjugation is a symmetry of the equation: $C\bar\psi^{\mathrm T}$ solves it in $-A$.
+The squared form carries the tree magnetic moment, $g=2$ exactly, and the axial divergence $2im\bar\psi\mathsf{V}_{\mathrm{vol}}\psi$ is a classical identity. The anomalous moment $\alpha_u$ is absent because the anomaly is the loop the corner deletes. Charge conjugation is a symmetry of the equation: $C\bar\psi^{\mathrm T}$ solves it in $-A$.
 
 ### 6. The Klein step: kinematics without dynamics
 
@@ -86,7 +86,7 @@ $B_{\mathrm c}=m_e^{2}/(e/(2\pi))=5.12\times10^{-44}$ marks where the negative-e
 ## Five-Sentence Summary
 
 1. The corner keeps four components, both energy branches, the mass term and charge conjugation.
-2. It deletes the pair-production amplitude, which is a loop object of order $\alpha$.
+2. It deletes the pair-production amplitude, which is a loop object of order $2\pi\alpha_u$.
 3. It also deletes the anomalous moment, leaving $g=2$ exactly.
 4. Its price is an energy unbounded below, and its repair by restricting to positive energy costs the antiparticle as a solution.
 5. The Klein step shows the corner has the kinematics of the negative-energy branch and not the dynamics of pair creation.
@@ -97,6 +97,6 @@ $\varepsilon_{\mathrm{cls}}\to0$ on the Dirac density keeps every solution and d
 
 ## What This Simplification Omits
 
-- The conventions preamble, the decomposition of the bilinears, the Coulomb solutions and the $Z\alpha>1$ breakdown, the applications section, the checks list, the notation table and the further reading.
+- The conventions preamble, the decomposition of the bilinears, the Coulomb solutions and the $2\pi Z\alpha_u>1$ breakdown, the applications section, the checks list, the notation table and the further reading.
 
 Kept: the representation's invariance; the rate-versus-states distinction and the corner-2 table; the energy-sign price and the charge-conjugation cost; the squared equation and $g=2$; the Klein step and the critical field.

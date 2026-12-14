@@ -27,7 +27,7 @@ The following relations are the exact ones preserved from the full article; they
 | parameter count | $17=4+9+4$ in the broken basis |
 | for $a_\mu\simeq1.1659\times10^{-3}$, the electric focusing term proportional to $a_\mu-1/(\gamma^2-1)$ vanishes and the ring measures $\omega_a$ directly. | preserved relation |
 | where the second term is the Thomas-precession/electric-field term. At $\gamma=29.3$ the bracket multiplying $\beta\times\mathbf E$ vanishes; the coordinate $\omega_a$ becomes a pure measurement of $a_\mu$ times the magnetic field. | preserved relation |
-| The weak contribution to $a_\mu$ is a one-loop effect of the electroweak gauge bosons and the Higgs; in the Electroweak Model it is computable from the $W,Z,h$ couplings and is small compared with the QED Schwinger term $\alpha/(2\pi)$. | preserved relation |
+| The weak contribution to $a_\mu$ is a one-loop effect of the electroweak gauge bosons and the Higgs; in the Electroweak Model it is computable from the $W,Z,h$ couplings and is small compared with the QED Schwinger term $\alpha_u$. | preserved relation |
 
 The qualifications are the same as in the full article: colour is not gauged, the dimension-four cut excludes higher-dimensional operators, the Standard Model parent is not edited, and the numerical values of the parameters are inputs rather than predictions.
 

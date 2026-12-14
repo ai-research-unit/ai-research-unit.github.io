@@ -1,4 +1,4 @@
-# __Two Ratios That Are Not One: $\lambda/L$ for the Photon and $\lambda_m/(2\pi L)=Z\alpha$ for the Electron__
+# __Two Ratios That Are Not One: $\lambda/L$ for the Photon and $\lambda_m/(2\pi L)=2\pi Z\alpha_u$ for the Electron__
 
 ----> <a href="../articles_physics_simplified/two-ratios-that-are-not-one-the-wavelength-ratio-of-the-photon-and-the-compton-wavelength-of-the-electron_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
@@ -14,7 +14,7 @@ different number and does not vanish in the corner.
 
 **The claim.** The corner's parameter is the photon's wavelength over the scale on which the potential varies,
 $\varepsilon_{\mathrm{ad}}=\lambda_\gamma/L$, and it vanishes. The electron's own ratio over the same scale is
-$\lambda_{m_e}/(2\pi L)=Z\alpha=7.3\times10^{-3}$, which does not vanish and is the eikonal's remainder rather
+$\lambda_{m_e}/(2\pi L)=2\pi Z\alpha_u=7.3\times10^{-3}$, which does not vanish and is the eikonal's remainder rather
 than its parameter; and $\lambda_\gamma/\lambda_{m_e}=E_\gamma/(m_e)$ is a third ratio, which vanishes only
 if the photon is soft. Confusing the three turns a short-wavelength limit into a soft-photon limit or into a
 non-relativistic one, and misplaces the corner's remainder.
@@ -25,7 +25,7 @@ $$
 \boxed{\;
 \varepsilon_{\mathrm{ad}}=\frac{\lambda_\gamma}{L}\to0,
 \qquad
-\frac{\lambda_{m_e}}{2\pi L}=Z\alpha=7.3\times10^{-3},
+\frac{\lambda_{m_e}}{2\pi L}=2\pi Z\alpha_u=7.3\times10^{-3},
 \qquad
 \frac{\lambda_\gamma}{\lambda_{m_e}}=\frac{E_\gamma}{m_e}\to0\ \text{only if}\ E_\gamma\ll m_e
 \;}
@@ -53,11 +53,11 @@ wavelength, not about the photon's energy in absolute terms.
 **The electron's ratio.** The electron supplies one length, $\lambda_{m_e}$, and its ratio to the same $L$ is the
 second ratio of the title. For the Coulomb potential of a nucleus of charge $Z$ the relevant scale is the Bohr
 radius, $L=a_0/Z$, and the ratio is exact:
-$\lambda_{m_e}/(2\pi L)=\lambda_{m_e}Z/(2\pi a_0)=\lambda_{m_e}/(2\pi a_0)\times Z=Z\alpha=7.3\times10^{-3}$
+$\lambda_{m_e}/(2\pi L)=\lambda_{m_e}Z/(2\pi a_0)=\lambda_{m_e}/(2\pi a_0)\times Z=2\pi Z\alpha_u=7.3\times10^{-3}$
 at $Z=1$, with $\lambda_{m_e}/(2\pi a_0)=3.862\times10^{-13}/5.292\times10^{-11}=7.297\times10^{-3}$. The
-identity is $\alpha=\lambda_{m_e}/(2\pi a_0)$ read backwards, and it is exact because the Bohr radius is defined
-by $\alpha$. This ratio does not vanish in the corner: it is the coefficient of the eikonal's remainder, and it is
-what makes the Coulomb eikonal an expansion in $Z\alpha$.
+identity is $2\pi\alpha_u=\lambda_{m_e}/(2\pi a_0)$ read backwards, and it is exact because the Bohr radius is defined
+by $2\pi\alpha_u$. This ratio does not vanish in the corner: it is the coefficient of the eikonal's remainder, and it is
+what makes the Coulomb eikonal an expansion in $2\pi Z\alpha_u$.
 
 **The Compton ratio.** $\lambda_\gamma/\lambda_{m_e}=E_\gamma/(m_e)$ is the photon's energy in electron masses.
 For a photon of energy $3.268\times10^{-26}$ it is $2\times10^{-3}$; for a photon of energy $3.268\times10^{-23}$ it is $2$; for a photon of energy $3.268\times10^{-20}$ it is $2\times10^{3}$.
@@ -75,7 +75,7 @@ what makes the spin's dynamics and the pair production possible at all. A corner
 $\lambda_{m_e}\to0$ would be a different corner — the massless electron's — and it is not this one.
 
 **The remainder's place.** The eikonal's error is a power of $\varepsilon_{\mathrm{ad}}$, and for the Coulomb potential the
-coefficient carries $Z\alpha=7.3\times10^{-3}$. The Compton ratio does not enter the remainder; it enters the
+coefficient carries $2\pi Z\alpha_u=7.3\times10^{-3}$. The Compton ratio does not enter the remainder; it enters the
 physics the corner keeps. The article states the separation because it is the corner's most common
 misidentification.
 
@@ -94,7 +94,7 @@ makes no statement about $\lambda_{m_e}$ against $L$; the ratio $\lambda_{m_e}/L
 not the eikonal's.
 
 **The cross section.** The eikonal amplitude's square gives the cross section, and the cross section's error is the
-expansion's: a power of $\varepsilon_{\mathrm{ad}}$ with a $Z\alpha$ coefficient for the Coulomb potential.
+expansion's: a power of $\varepsilon_{\mathrm{ad}}$ with a $2\pi Z\alpha_u$ coefficient for the Coulomb potential.
 
 **The chain's lesson.** The corner's parameter is the ratio of two lengths that the density supplies at different
 links — the field's wavelength and the potential's extent — and the Compton wavelength is the third length, which
@@ -135,7 +135,7 @@ grows and the spin's dynamics becomes relativistic.
 $\lambda_\gamma\ll$ the interatomic spacing, which is the eikonal's condition. The Compton ratio at channeling
 energies is large, and the spin's precession is the BMT one.
 
-**The nuclear target.** The eikonal's condition for a nucleus needs hundreds of MeV, where the Compton ratio is in
+**The nuclear target.** The eikonal's condition for a nucleus needs $\sim10^{-21}$, where the Compton ratio is in
 the hundreds: the photon resolves the electron's structure and not only the potential's. The application is where
 the two ratios' separation is largest.
 
@@ -159,12 +159,12 @@ $\lambda=2\pi/k$; for the electron it is $\lambda_{m_e}/(2\pi L)$ times $1/(\sin
 their ratio is the carrier's momentum in units of its mass, $(p/m)^{-1}$ for the photon's case and
 $(\sinh\theta_{\mathrm{rap}})^{-1}$ for the electron's.
 
-**What a subtraction would be.** There is nothing divergent to subtract: the phase is finite and exact in $Z\alpha$,
+**What a subtraction would be.** There is nothing divergent to subtract: the phase is finite and exact in $2\pi Z\alpha_u$,
 and the only expansion is in $\varepsilon_{\mathrm{ad}}$. The corner's regulator is therefore kinematic, and its residue is the
 first correction the article's title names.
 
 **The regulator's price at finite $\varepsilon_{\mathrm{ad}}$.** A finite-wavelength correction changes the phase by a term of order
-$\varepsilon_{\mathrm{ad}}^{2}Z\alpha$, and the term is what the exact eikonal does not have. The price is small and it is the only
+$\varepsilon_{\mathrm{ad}}^{2}2\pi Z\alpha_u$, and the term is what the exact eikonal does not have. The price is small and it is the only
 one, which is why the corner's statement is exact in one parameter and approximate in the other.
 
 ## Neighbouring Objects, Deformations and Branches Not Taken
@@ -204,13 +204,13 @@ is why every formula here carries a $2\pi$ beside its wavelength.
 
 **The two limits confused.** $\varepsilon_{\mathrm{ad}}\to0$ at fixed carrier is not the same limit as $\varepsilon_{\mathrm{cls}}\to0$: the first
 keeps the quantum and makes the wavelength short, the second removes the quantum. This article's corner is the first,
-and its remainder is $Z\alpha$ while the second corner's remainder is $\alpha/\pi$.
+and its remainder is $2\pi Z\alpha_u$ while the second corner's remainder is $2\alpha_u$.
 
 ## Checks
 
 1. The corner's parameter. $\varepsilon_{\mathrm{ad}}=\lambda_\gamma/L$.
 2. The Compton wavelength. $\lambda_{m_e}=5.989\times10^{22}$.
-3. The two non-eikonal ratios. $\lambda_{m_e}/(2\pi L)=Z\alpha=7.3\times10^{-3}$ and
+3. The two non-eikonal ratios. $\lambda_{m_e}/(2\pi L)=2\pi Z\alpha_u=7.3\times10^{-3}$ and
 $\lambda_\gamma/\lambda_{m_e}=E_\gamma/(m_e)$.
 4. A photon of energy $3.268\times10^{-26}$. $\lambda_\gamma=3.061\times10^{25}$; ratio $2\times10^{-3}$.
 5. A photon of energy $3.268\times10^{-23}$. $\lambda_\gamma=3.061\times10^{22}$; ratio $2$.
@@ -221,7 +221,7 @@ $\lambda_\gamma/\lambda_{m_e}=E_\gamma/(m_e)$.
 10. The eikonal condition. $\lambda_\gamma\ll L$, not $\lambda_\gamma\ll\lambda_{m_e}$.
 11. The mass's status. Fixed; not sent to zero.
 12. The spin's status. Non-trivial precisely because the mass is fixed.
-13. The remainder. Power of $\varepsilon_{\mathrm{ad}}$ with a $Z\alpha=7.3\times10^{-3}$ coefficient.
+13. The remainder. Power of $\varepsilon_{\mathrm{ad}}$ with a $2\pi Z\alpha_u=7.3\times10^{-3}$ coefficient.
 14. The massless corner. A different corner, not this one.
 15. The soft corner. The low-energy corner, not this one.
 
@@ -229,13 +229,13 @@ $\lambda_\gamma/\lambda_{m_e}=E_\gamma/(m_e)$.
 
 The short-wavelength corner's parameter is the photon's wavelength over the potential's scale, and it vanishes. Two
 other ratios over the same scale do not vanish and are not the parameter: the electron's,
-$\lambda_{m_e}/(2\pi L)=Z\alpha$, which is the remainder's coefficient, and the photon-to-Compton ratio,
+$\lambda_{m_e}/(2\pi L)=2\pi Z\alpha_u$, which is the remainder's coefficient, and the photon-to-Compton ratio,
 $E_\gamma/(m_e)$, which is the softness of the photon and grows in the corner.
 
 | ratio | definition | in the corner |
 |---|---|---|
 | eikonal | $\lambda_\gamma/L$ | $\to0$ |
-| the electron's | $\lambda_{m_e}/(2\pi L)=Z\alpha$ | $7.3\times10^{-3}$, the remainder's coefficient |
+| the electron's | $\lambda_{m_e}/(2\pi L)=2\pi Z\alpha_u$ | $7.3\times10^{-3}$, the remainder's coefficient |
 | Compton | $\lambda_\gamma/\lambda_{m_e}=E_\gamma/m_e$ | finite, often large |
 
 The article's point is that a short-wavelength limit is a statement about the potential's smoothness, and that the
@@ -249,7 +249,7 @@ electron's Compton wavelength is part of the physics the corner keeps.
 | $\lambda_\gamma$ | the photon's wavelength, $1/E_\gamma$ |
 | $\lambda_{m_e}$ | the Compton wavelength, $5.989\times10^{22}$ |
 | $L$ | the potential's scale, $a_0/Z$ for a Coulomb centre |
-| $\lambda_{m_e}/(2\pi L)$ | the electron's ratio, $Z\alpha$ for the Coulomb case |
+| $\lambda_{m_e}/(2\pi L)$ | the electron's ratio, $2\pi Z\alpha_u$ for the Coulomb case |
 | $a_0$ | the Bohr radius, $1.308\times10^{24}$ |
 
 ## Further Reading

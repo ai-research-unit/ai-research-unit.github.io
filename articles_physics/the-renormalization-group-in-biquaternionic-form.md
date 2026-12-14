@@ -135,7 +135,7 @@ Split the field into slow and fast modes, $\xi = \xi_< + \xi_>$, where $\xi_>$ c
 $$
 \Gamma^{(4)}_{\text{1-loop}}(p) = \frac{1}{2}\cdot 3\,(-\varpi_{\mathrm{cpl}})^2\, I_>(p),
 \qquad
-I_>(p) = \int_{\text{shell}}\!\frac{d^4k}{(2\pi)^4}\,\frac{1}{\big(k^2+m_0^2\big)\big((k+p)^2+m_0^2\big)},
+I_>(p) = \int_{\text{shell}}\!d^4k\,\frac{1}{\big(k^2+m_0^2\big)\big((k+p)^2+m_0^2\big)},
 $$
 
 where the factor $3$ counts the channels and $1/2$ is the symmetry factor of the bubble. At zero external momentum the shell integral is elementary. Using $\int d^4k = 2\pi^2 k^3\,dk$ and $u = k^2$,

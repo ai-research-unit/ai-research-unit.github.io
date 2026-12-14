@@ -14,7 +14,7 @@ $$
 
 and gives the flow in the constant setting as the phase $\exp(-2\pi i E r'_t)$. This article takes the transform of that equation and reads what the transform returns: one number in place of one differential operator.
 
-**The replacement is exact and it costs nothing.** Differentiation in $t'$ becomes multiplication by $-i\omega$, so the operator $i\partial_{t'}-2\pi E$ becomes the number $2\pi\left(f_{\mathrm{frq}}-E\right)$, where $f_{\mathrm{frq}}=\omega/(2\pi)$ is the frequency counted in units of $\hbar^{-1}$. **That number is the symbol**, and every statement below is a statement about it.
+**The replacement is exact and it costs nothing.** Differentiation in $t'$ becomes multiplication by $-i\omega$, so the operator $i\partial_{t'}-2\pi E$ becomes the number $2\pi\left(f_{\mathrm{frq}}-E\right)$, where $f_{\mathrm{frq}}=\omega/(2\pi)$ is the frequency counted in units of $\hbar^{-1}$ (with $\hbar=1/(2\pi)$). **That number is the symbol**, and every statement below is a statement about it.
 
 **What the transform does not do here is what it did in the element-valued writing, and the difference is the whole point of the migration.** There, the symbol was an element of $\mathbb{B}$ acting by left multiplication on a four-dimensional complex space, and its determinant was a perfect square whose multiplicity counted the carrier's dimension. Here the carrier is the centre, the symbol is a complex number, and there is no array, no determinant and no square. **The square was the dimension of a carrier this equation does not have**, and recording its absence is more informative than reproducing it.
 

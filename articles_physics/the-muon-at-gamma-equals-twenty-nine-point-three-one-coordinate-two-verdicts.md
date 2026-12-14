@@ -38,8 +38,8 @@ carrier and a different process.
 We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 
 **Standing.** The density is $\mathcal L^{(4)}$: eight lines, forty-nine rows, nineteen parameters. The parameters
-used are $m_\mu=3.4526\times10^{-21}$ and $\alpha=0.007297$. The values assumed are the storage-ring momentum
-$p=1.0097\times10^{-19}$ and the resulting $\gamma=29.3$. The loop weight is $\alpha/\pi=2.32\times10^{-3}$, and the
+used are $m_\mu=3.4526\times10^{-21}$ and $\alpha_u=1.161410\times10^{-3}$. The values assumed are the storage-ring momentum
+$p=1.0097\times10^{-19}$ and the resulting $\gamma=29.3$. The loop weight is $2\alpha_u=2.32\times10^{-3}$, and the
 velocity coordinate is $v$, which is not small here.
 
 ## One Particle, Two Coordinates
@@ -60,7 +60,7 @@ small number for a series.
 velocity, and the velocity supplies the ratio. A carrier with a mass can be placed in a process where the ratio is
 anywhere between zero and one.
 
-**The two verdicts.** For the loop corner the muon is an excellent carrier: the loop weight $\alpha/\pi$ is small and
+**The two verdicts.** For the loop corner the muon is an excellent carrier: the loop weight $2\alpha_u$ is small and
 the anomalous moment is measured precisely. For the velocity corner the muon in the ring is a failure: the
 coordinate is $0.999$, not $0$. Same particle, two verdicts, one coordinate each.
 
@@ -149,11 +149,11 @@ mistake the particle for the process. The muon makes the mistake harder.
 
 A number quoted without its process is not an error bar, and the muon shows why.
 
-**The wrong quotation.** A reader who knows that the non-relativistic corner's parameter is $(Z\alpha)^{2}$ might
+**The wrong quotation.** A reader who knows that the non-relativistic corner's parameter is $(2\pi Z\alpha_u)^{2}$ might
 quote $5.3\times10^{-5}$ for a muon in a ring. The number is a hydrogenic value, and the ring is not hydrogenic. The
-correct statement is that the velocity expansion is unavailable, so there is no $(Z\alpha)^{2}$ error at all.
+correct statement is that the velocity expansion is unavailable, so there is no $(2\pi Z\alpha_u)^{2}$ error at all.
 
-**The right quotation.** The loop corner's parameter is $\alpha/\pi=2.32\times10^{-3}$ for the same muon, and it is
+**The right quotation.** The loop corner's parameter is $2\alpha_u=2.32\times10^{-3}$ for the same muon, and it is
 quoted with the process: the anomalous moment in a magnetic field. The process supplies the momentum transfer, and
 the momentum transfer supplies the expansion.
 
@@ -178,7 +178,7 @@ The ring is a loop-corner experiment, and it is worth stating what it tests befo
 
 **The observable.** The ring measures the spin precession frequency relative to the cyclotron frequency, and the
 difference is the anomalous moment: $\omega_a=\omega_s-\omega_c=(e/m)a_\mu B$. The quantity is
-$a_\mu=1.1659\times10^{-3}$, about $\alpha/2\pi$ plus the hadronic and weak corrections.
+$a_\mu=1.1659\times10^{-3}$, about $\alpha_u$ plus the hadronic and weak corrections.
 
 **The precision.** The measurement is precise to about two parts in $10^{7}$ relative. The theory's uncertainty is
 larger and is dominated by the hadronic vacuum polarisation, which is a strong-sector input. The comparison is
@@ -232,11 +232,11 @@ without its process is undefined. The one thing this article adds is that table 
 | $\theta_{\mathrm{rap}}$ | the rapidity, $\operatorname{arcosh}29.3=4.070$ in the ring |
 | $v$ | the velocity coordinate, $0.99942$ in the ring |
 | $p/m_\mu$ | the relativistic expansion parameter, $29.3$ |
-| $\alpha/\pi$ | the loop weight, $2.32\times10^{-3}$ |
-| $(Z\alpha)^{2}$ | the hydrogenic velocity parameter, $5.3\times10^{-5}$ |
+| $2\alpha_u$ | the loop weight, $2.32\times10^{-3}$ |
+| $(2\pi Z\alpha_u)^{2}$ | the hydrogenic velocity parameter, $5.3\times10^{-5}$ |
 
 ## Further Reading
 
-- [The Corner's Error Bar Is Its Best Measurement: $a_e=\alpha/2\pi$ at $99.85\%$](../articles_physics/the-corner-s-error-bar-is-its-best-measurement-a-e-equals-alpha-over-two-pi.html). The loop corner the ring tests.
+- [The Corner's Error Bar Is Its Best Measurement: $a_e=\alpha_u$ at $99.85\%$](../articles_physics/the-corner-s-error-bar-is-its-best-measurement-a-e-equals-alpha-over-two-pi.html). The loop corner the ring tests.
 - [Two Couplings, One Corner: $\alpha_s/\pi$ Sets Every Mixed Budget](../articles_physics/two-couplings-one-corner-alpha-s-over-pi-sets-every-mixed-budget.html). The other corner the muon's processes use.
 - [The Standard Model: Content, Quantum Numbers and the Nineteen Parameters](../articles_physics/the-standard-model-content-quantum-numbers-and-the-nineteen-parameters.html). Where $m_\mu$ is one of the nineteen.

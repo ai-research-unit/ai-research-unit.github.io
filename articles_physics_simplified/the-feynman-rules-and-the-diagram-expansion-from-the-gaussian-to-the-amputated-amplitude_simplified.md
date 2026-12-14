@@ -115,7 +115,7 @@ The second row corrects the usual misreading: a four-point interaction is one ve
 | loop momentum | integrate $\int\mathrm{d}^{4}k$ over every momentum the external data do not fix | the Fourier transform of an internal point |
 | symmetry factor | multiply by $n!$ divided by the graph's automorphism count | the expansion's $1/n!$ |
 
-The loop measure is the corpus's own: $\mathrm{d}^{4}k$ in these units, and $\mathrm{d}^{4}k/(2\pi)^{4}$ in the older normalisation with $h=2\pi$ that some sector articles use; mixing the two measures across a computation gets a power of $2\pi$ per loop — an error invisible in a ratio. The rules are stated for a connected graph with external legs; the vacuum bubbles are the determinant's terms and divide out, the connected diagrams are $\log Z$, the one-particle-irreducible ones the effective action.
+The loop measure is the corpus's own: $\mathrm{d}^{4}k$ in these units, used consistently in every loop integral. The rules are stated for a connected graph with external legs; the vacuum bubbles are the determinant's terms and divide out, the connected diagrams are $\log Z$, the one-particle-irreducible ones the effective action.
 
 ### 7. Tree amplitude, one loop, and the $S$-matrix
 
@@ -133,7 +133,7 @@ $$
 \Gamma^{(2)}_{1}(p)\propto\varpi_{\mathrm{cpl}}\int\mathrm{d}^{4}k\Delta(k)=\varpi_{\mathrm{cpl}}\int\mathrm{d}^{4}k\frac{i}{-\mathcal{M}(\tilde K_{\Phi})+i\epsilon}.
 $$
 
-The integral is quadratically divergent, and the divergence is not a technicality. Over a Euclidean ball of radius $\Lambda$ in the raw measure $\mathrm{d}^{4}k$ (before the $(2\pi)^{-4}$ each loop carries), the integral is $\frac{\pi^{2}}{2\pi}[\Lambda^{2}-m^{2}\log(1+\Lambda^{2}/m^{2})]$ with the $1/(2\pi)$ of the internal line included, so $\int\Delta$ grows like $\Lambda^{2}$: the ratio to $\Lambda^{2}$ approached $\frac{\pi}{2}$ as $4.8609$, $4.9236$, $4.9335$, $4.9347$, $4.9348$ at $\Lambda=10,30,100,300,1000$ with $m=\tfrac12$; with $h=2\pi$ the same number is $\frac{\Lambda^{2}}{16\pi^{2}}$, and the quoted one is what the log term makes visible. "Quadratically divergent" is a claim about a limit, and the limit was taken. The divergence is removed by a counterterm of the same form as the mass term — mass renormalisation — so the finite part is a prediction and the divergent part is not: the divergence is removed by a choice, and the choice is a measurement.
+The integral is quadratically divergent, and the divergence is not a technicality. Over a Euclidean ball of radius $\Lambda$ in the raw measure $\mathrm{d}^{4}k$, the integral is $\frac{\pi^{2}}{2\pi}[\Lambda^{2}-m^{2}\log(1+\Lambda^{2}/m^{2})]$ with the $1/(2\pi)$ of the internal line included, so $\int\Delta$ grows like $\Lambda^{2}$: the ratio to $\Lambda^{2}$ approached $\frac{\pi}{2}$ as $4.8609$, $4.9236$, $4.9335$, $4.9347$, $4.9348$ at $\Lambda=10,30,100,300,1000$ with $m=\tfrac12$. "Quadratically divergent" is a claim about a limit, and the limit was taken. The divergence is removed by a counterterm of the same form as the mass term — mass renormalisation — so the finite part is a prediction and the divergent part is not: the divergence is removed by a choice, and the choice is a measurement.
 
 A correlator is not an amplitude. LSZ: Fourier transform each external leg with its plane-wave phase, amputate by the wave operator, put every external momentum on shell, divide by $\sqrt Z$ per leg. Amputation is multiplication by $\mathcal{M}$ and removes exactly the propagator the leg carried:
 

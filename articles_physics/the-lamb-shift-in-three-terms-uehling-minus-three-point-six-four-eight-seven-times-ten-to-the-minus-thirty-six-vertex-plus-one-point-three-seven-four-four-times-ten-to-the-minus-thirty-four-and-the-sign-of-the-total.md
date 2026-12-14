@@ -37,7 +37,7 @@ article; it is not the vertex function's calculation, which is the one-loop coef
 Lamb shift's logarithmic scaling, which is the next article's. It is the three-term bookkeeping and the sign.
 
 **Standing.** The charge is $e$, the mass $m_e=1.6697\times10^{-23}$, and the hydrogen $Z=1$. The natural scale of the
-splitting is $(Z\alpha)^{5}m_e=3.4596\times10^{-34}$, so the two coefficients are $-0.0105$ and $+0.397$ in those units.
+splitting is $(2\pi Z\alpha_u)^{5}m_e=3.4596\times10^{-34}$, so the two coefficients are $-0.0105$ and $+0.397$ in those units.
 The measurement quoted is the classic microwave result, $1.4289\times10^{-34}\pm1.351\times10^{-38}$; the modern value is $1.4294\times10^{-34}$, and
 the $4.054\times10^{-38}$ between them is itself larger than the bookkeeping's third decimal, which is the point of the
 remainder below.
@@ -62,9 +62,9 @@ $s$-state's Uehling shift, and its value is $-3.6487\times10^{-36}$.
 **The vertex term.** The vertex correction and the self-energy change the electron's coupling to the Coulomb field at
 short distances. Their effect is also largest for the $s$-states, and its value is $+1.3744\times10^{-34}$.
 
-**Why the two are of the same order.** Both are one-loop, both are proportional to $\alpha$, and both are enhanced
+**Why the two are of the same order.** Both are one-loop, both are proportional to $2\pi\alpha_u$, and both are enhanced
 by the $s$-state's wavefunction at the origin. Their ratio is $1.3744\times10^{-34}/3.6487\times10^{-36}=38$, which is a number of order
-$1/\alpha$ times a logarithm: the vertex carries $\ln(m_e/\Delta E)$ and the bubble does not, so the logarithm is
+$1/(2\pi\alpha_u)$ times a logarithm: the vertex carries $\ln(m_e/\Delta E)$ and the bubble does not, so the logarithm is
 what makes the vertex the larger.
 
 **The remainder.** The two computed terms sum to $1.3379\times10^{-34}$ and the measurement is $1.4289\times10^{-34}$, so $9.1218\times10^{-36}$ is
@@ -85,17 +85,17 @@ because the $9.1218\times10^{-36}$ it leaves over is exactly what the next two o
 The two terms are the real and the imaginary parts of the same one-loop structure, read at different kinematics.
 
 **The vertex function.** The vertex correction is $F_1(q^{2})iL_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}+F_2(q^{2})\frac{iS_{\mu\nu}q_\nu}{2m}$.
-At $q^{2}=0$ the two form factors are $F_1(0)=1$ (the charge) and $F_2(0)=\alpha/2\pi$ (the anomaly). The Lamb shift
+At $q^{2}=0$ the two form factors are $F_1(0)=1$ (the charge) and $F_2(0)=\alpha_u$ (the anomaly). The Lamb shift
 samples the form factors at $q^{2}$ of order the atomic momentum transfer, not at zero, and the difference
 $F_1(q^{2})-F_1(0)$ is the part that shifts the levels.
 
-**The logarithm.** At small $q^{2}$ the form factor contains $\frac{\alpha}{\pi}\ln(m_e^{2}/q^{2})$, and the
+**The logarithm.** At small $q^{2}$ the form factor contains $2\alpha_u\ln(m_e^{2}/q^{2})$, and the
 logarithm is large because the atomic momentum is small compared with the electron mass. That logarithm is the
 reason the vertex dominates the bubble, which has no such enhancement.
 
 **The bubble.** The bubble is the imaginary part of the same polarisation at spacelike momentum, and its contribution
 to the potential is the Uehling integral. It has no large logarithm, so its coefficient is a pure number of order one
-in units of $\alpha$.
+in units of $2\pi\alpha_u$.
 
 **The signs, from the coefficients.** The bubble's coefficient is negative because screening makes the effective
 charge larger at the origin and binds the $s$-state more, lowering the $2S$ level relative to the $2P$. The vertex's
@@ -125,7 +125,7 @@ moving the sum, which is why the article can quote the two pieces separately and
 
 **The check.** The two computed terms carry the right sign and the right magnitude: $1.3379\times10^{-34}$ of $1.4289\times10^{-34}$, with the
 two pieces in a ratio of $38$. Once the omitted $9.1218\times10^{-36}$ is added the total reproduces the measurement, and that
-reproduction is the one-loop coefficient's precision test at the $(Z\alpha)^{5}$ order.
+reproduction is the one-loop coefficient's precision test at the $(2\pi Z\alpha_u)^{5}$ order.
 
 ## The Applications
 
@@ -170,7 +170,7 @@ between a screening that weakens the binding and a vertex that strengthens it, a
 which is why the total is positive and why the $2S$ level lies above the $2P_{1/2}$.
 
 **The chain's remainder.** $1.4289\times10^{-34}-1.3379\times10^{-34}=9.1218\times10^{-36}$ is the part of the measurement the two links do not produce: the
-non-logarithmic pieces of the same diagrams, the two-loop terms of order $\alpha^{2}$, the recoil, and the proton's
+non-logarithmic pieces of the same diagrams, the two-loop terms of order $(2\pi\alpha_u)^{2}$, the recoil, and the proton's
 finite size. The chain is therefore complete at its own order and short by six per cent of the total, which is the
 honest statement of what a two-term bookkeeping delivers.
 
@@ -182,13 +182,13 @@ deformation is the right one for the bookkeeping and the wrong one for the corne
 theory is what makes the matrix elements computable in closed form.
 
 **The deformation to the two-photon exchange.** Adding the second photon's exchange gives a term of order
-$\alpha^{2}(Z\alpha)^{4}m_e$, smaller than the one-loop terms by one power of $\alpha$ but with a logarithm of its
+$(2\pi\alpha_u)^{2}(2\pi Z\alpha_u)^{4}m_e$, smaller than the one-loop terms by one power of $2\pi\alpha_u$ but with a logarithm of its
 own. The deformation does not change the sign or the order of magnitude of the total, and it is the first of the
 series the remainder absorbs.
 
 **The branch that removes the ambiguity.** Measuring the $2S$–$2P$ separation in a hydrogen-like ion of high $Z$
 multiplies every term by powers of $Z$ and separates them by their $Z$ scaling: the one-loop terms scale as $Z^{4}$,
-the two-loop as $Z^{4}\alpha$, the finite size as $Z^{4}$ times a nuclear radius. The branch is the standard one and it
+the two-loop as $Z^{4}2\pi\alpha_u$, the finite size as $Z^{4}$ times a nuclear radius. The branch is the standard one and it
 leaves the corner's bookkeeping intact.
 
 **What the branch cannot remove.** The proton's size enters at the same order as the two-loop terms, and no $Z$
@@ -203,11 +203,11 @@ reason the Lamb shift is still a measurement of two things at once.
 4. The two-term total. $-3.6487\times10^{-36}+1.3744\times10^{-34}=+1.3379\times10^{-34}$.
 5. The measurement. $+1.4289\times10^{-34}$ classic, $+1.4294\times10^{-34}$ modern.
 6. The remainder. $1.4289\times10^{-34}-1.3379\times10^{-34}=9.1218\times10^{-36}$, $6.4$ per cent of the total.
-7. The scale. $(Z\alpha)^{5}m_e=3.4596\times10^{-34}$.
+7. The scale. $(2\pi Z\alpha_u)^{5}m_e=3.4596\times10^{-34}$.
 8. The coefficients. $-0.0105$ and $+0.397$ in units of the scale.
-9. The ratio. $1.3744\times10^{-34}/3.6487\times10^{-36}=38$, of order $1/\alpha$ times a logarithm.
-10. The logarithm. $\frac{\alpha}{\pi}\ln(m_e^{2}/q^{2})$ in the vertex, absent in the bubble.
-11. The form factors. $F_1(0)=1$, $F_2(0)=\alpha/2\pi$.
+9. The ratio. $1.3744\times10^{-34}/3.6487\times10^{-36}=38$, of order $1/(2\pi\alpha_u)$ times a logarithm.
+10. The logarithm. $2\alpha_u\ln(m_e^{2}/q^{2})$ in the vertex, absent in the bubble.
+11. The form factors. $F_1(0)=1$, $F_2(0)=\alpha_u$.
 12. The signs. The bubble lowers the $2S$ level; the vertex raises it; the sum is the vertex's sign.
 13. The divergences. Absorbed by $Z_1,Z_2,Z_3,\delta m$; the Ward identity makes the combination finite.
 14. The infrared. Cancels against bremsstrahlung for the inclusive difference.
@@ -227,7 +227,7 @@ vertex's and had to be measured.
 | two-term total | $+1.3379\times10^{-34}$ | the vertex's sign |
 | omitted | $+9.1218\times10^{-36}$ | higher orders, recoil, finite size |
 | measured | $+1.4289\times10^{-34}$ | the three rows above |
-| scale | $(Z\alpha)^{5}m_e=3.4596\times10^{-34}$ | the natural unit |
+| scale | $(2\pi Z\alpha_u)^{5}m_e=3.4596\times10^{-34}$ | the natural unit |
 
 The remainder of $9.1218\times10^{-36}$ is the price of a bookkeeping that keeps two terms, and the proton radius is the price
 of the hadronic input. Neither is an error of the corner's own loop.
@@ -240,7 +240,7 @@ of the hadronic input. Neither is an error of the corner's own loop.
 | Uehling | the bubble's contribution, $-3.6487\times10^{-36}$ |
 | vertex | the vertex and self-energy, $+1.3744\times10^{-34}$ |
 | $F_1,F_2$ | the vertex form factors |
-| $(Z\alpha)^{5}m_e$ | $3.4596\times10^{-34}$, the natural scale |
+| $(2\pi Z\alpha_u)^{5}m_e$ | $3.4596\times10^{-34}$, the natural scale |
 | $r_p$ | the proton charge radius, $2.0734\times10^{19}$ |
 
 ## Further Reading

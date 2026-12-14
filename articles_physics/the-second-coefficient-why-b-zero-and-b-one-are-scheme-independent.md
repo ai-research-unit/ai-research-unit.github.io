@@ -29,10 +29,10 @@ The two forms are the same series; the second makes the loop counting explicit, 
 
 **Why a series at all.** The beta function is the residue of a pole, and the pole at two loops is a sum of diagrams whose number grows; the series is the loop expansion of that residue. Its coefficients are the only quantities in the running that do not depend on the scale, since every scale dependence has been absorbed into the couplings.
 
-**In terms of $\alpha$.** With $\alpha=g^{2}/4\pi$,
+**In terms of $2\pi\alpha_u$.** With $2\pi\alpha_u=g^{2}/4\pi$,
 
 $$
-\beta_{\alpha}\equiv\frac{d\alpha}{d\ln\mu}=-\frac{b_{0}}{2\pi}\alpha^{2}-\frac{b_{1}}{8\pi^{2}}\alpha^{3}-\cdots ,
+\beta_{2\pi\alpha_u}\equiv\frac{d2\pi\alpha_u}{d\ln\mu}=-\frac{b_{0}}{2\pi}(2\pi\alpha_u)^{2}-\frac{b_{1}}{8\pi^{2}}(2\pi\alpha_u)^{3}-\cdots ,
 $$
 
 which is the form in which the two-loop fixed point is read below.
@@ -108,15 +108,15 @@ so $b_{0}=3C_{A}$ and $b_{1}=6C_{A}^{2}$. This is the only case in which both co
 
 ## The Conformal Window
 
-**The two-loop zero.** Solving $\beta_{\alpha}=0$ at two loops,
+**The two-loop zero.** Solving $\beta_{2\pi\alpha_u}=0$ at two loops,
 
 $$
-\alpha^{*}=-\frac{4\pi b_{0}}{b_{1}},
+2\pi\alpha_u^{*}=-\frac{4\pi b_{0}}{b_{1}},
 $$
 
 which is positive and physical exactly when $b_{0}$ and $b_{1}$ have opposite signs. With $b_{0}=11-\frac23N_{f}$ and $b_{1}=102-\frac{38}{3}N_{f}$ at $\mathrm{SU}(3)$:
 
-| $N_f$ | $b_{0}$ | $b_{1}$ | $\alpha^{*}$ |
+| $N_f$ | $b_{0}$ | $b_{1}$ | $2\pi\alpha_u^{*}$ |
 | --- | --- | --- | --- |
 | $6$ | $7$ | $26$ | none (both positive: asymptotically free, and free in the infrared) |
 | $9$ | $5$ | $-12$ | $5.236$ |
@@ -129,7 +129,7 @@ which is positive and physical exactly when $b_{0}$ and $b_{1}$ have opposite si
 
 ## The Two-Loop Estimate, Labelled
 
-**What the corpus says.** The primordial coupling's two-loop correction is estimated at "about two per cent" from a calibration: at $\alpha_s\approx0.3$ the known QCD two-loop correction is about ten per cent, the relative size of the second term scales with $\alpha$, and so at $\alpha_4(M_X)=0.058$ it is $10\%\times0.058/0.3\approx2\%$. Read in the $\pi$ normalisation the same estimate is $b_1a/b_0$ with $a=\alpha/4\pi\approx0.0046$ and $b_1/b_0$ of order five: about two per cent at the matching scale, growing logarithmically upward. The numerator $0.058$ is the coupling, the denominator $0.3$ is QCD's coupling where the ten per cent is measured, and neither is a fitted constant.
+**What the corpus says.** The primordial coupling's two-loop correction is estimated at "about two per cent" from a calibration: at $\alpha_s\approx0.3$ the known QCD two-loop correction is about ten per cent, the relative size of the second term scales with $2\pi\alpha_u$, and so at $\alpha_4(M_X)=0.058$ it is $10\%\times0.058/0.3\approx2\%$. Read in the $\pi$ normalisation the same estimate is $b_1a/b_0$ with $a=\alpha_u/2\approx0.0046$ and $b_1/b_0$ of order five: about two per cent at the matching scale, growing logarithmically upward. The numerator $0.058$ is the coupling, the denominator $0.3$ is QCD's coupling where the ten per cent is measured, and neither is a fitted constant.
 
 **What it is not.** It is not a computation: no diagram was evaluated, the scalar's two-loop term is absent, and the coefficient $b_1$ of the primordial content is not quoted anywhere in the corpus. A reader who wants the number to two digits must evaluate the two-loop vacuum-polarisation topologies with the adjoint scalar — the four listed below — in a stated scheme, and match at a stated scale.
 
@@ -143,7 +143,7 @@ which is positive and physical exactly when $b_{0}$ and $b_{1}$ have opposite si
 2. **The pure Yang–Mills value.** $\frac{34}{3}C_A^{2}$: $102$ at $\mathrm{SU}(3)$, $181.333$ at $\mathrm{SU}(4)$.
 3. **The QCD values.** $26$ at $N_f=6$; $38.667$ at $N_f=5$; zero at $8.0526$.
 4. **The NSVZ check.** $b_{0}=3C_A$, $b_{1}=6C_A^{2}$, from the exact expression's expansion.
-5. **The fixed point.** $\alpha^{*}=-\frac{4\pi b_{0}}{b_{1}}$: $0.754$ at $N_f=12$, $5.236$ at $N_f=9$.
+5. **The fixed point.** $2\pi\alpha_u^{*}=-\frac{4\pi b_{0}}{b_{1}}$: $0.754$ at $N_f=12$, $5.236$ at $N_f=9$.
 6. **The window's edges.** $8.0526$ and $16.5$.
 7. **The heuristic's order.** $a(M_X)=0.058/4\pi=0.0046$; with $b_1/b_0\approx5$ — QCD's own ratio at five flavours — $b_{1}a/b_{0}\approx0.023$: some two per cent, which is the estimate's content.
 
@@ -151,7 +151,7 @@ which is positive and physical exactly when $b_{0}$ and $b_{1}$ have opposite si
 
 $b_0$ and $b_1$ are scheme-independent because a scheme change is a coordinate change on the coupling space and the first two coefficients of the expansion at a zero survive it; $b_2$ does not, and neither does any quantity built on it.
 
-The values are known: $\frac{34}{3}C_A^2$ for pure Yang–Mills, $102-\frac{38}{3}N_f$ for QCD, $6C_A^2$ for super-Yang–Mills. At two loops the running acquires a fixed point $\alpha^{*}=-4\pi b_0/b_1$, and the window between $8.0526$ and $16.5$ flavours is where it is physical.
+The values are known: $\frac{34}{3}C_A^2$ for pure Yang–Mills, $102-\frac{38}{3}N_f$ for QCD, $6C_A^2$ for super-Yang–Mills. At two loops the running acquires a fixed point $2\pi\alpha_u^{*}=-4\pi b_0/b_1$, and the window between $8.0526$ and $16.5$ flavours is where it is physical.
 
 The corpus's "about two per cent" is an order-of-magnitude estimate, not a computation: no primordial $b_1$ is quoted, no diagram was evaluated, and the qualitative conclusions do not depend on it. The article's contribution is to say so in the same place where it gives the values that would make it a computation.
 
@@ -162,7 +162,7 @@ The corpus's "about two per cent" is an order-of-magnitude estimate, not a compu
 | $b_0,b_1,b_2$ | the coefficients of $\beta_{g}=-g\,a(b_0+b_1a+b_2a^{2}+\cdots)$ |
 | $a$ | $g^{2}/16\pi^{2}$ |
 | $\kappa_{1}$ | the first coefficient of a scheme change, $g'=g(1+\kappa_{1}a+\cdots)$ |
-| $\alpha^{*}$ | the two-loop fixed point, $-4\pi b_{0}/b_{1}$ |
+| $2\pi\alpha_u^{*}$ | the two-loop fixed point, $-4\pi b_{0}/b_{1}$ |
 | NSVZ | the exact super-Yang–Mills beta function |
 
 ## Further Reading
@@ -171,4 +171,4 @@ The corpus's "about two per cent" is an order-of-magnitude estimate, not a compu
 - [Assembling the Coefficient](assembling-the-coefficient-a-check-ladder-that-is-not-self-certifying.html). What the one-loop ladder cannot test.
 - [The Primordial Coupling](the-primordial-coupling.html). The article whose two-loop estimate this one labels.
 - [Asymptotic Freedom and the Running of the Strong Coupling](asymptotic-freedom-and-the-running-of-the-strong-coupling.html). $b_1$ in QCD, with measured numbers.
-- [The Renormalization Group in Biquaternionic Form](the-renormalization-group-in-biquaternionic-form.html). Fixed points, of which $\alpha^{*}$ is the two-loop instance.
+- [The Renormalization Group in Biquaternionic Form](the-renormalization-group-in-biquaternionic-form.html). Fixed points, of which $2\pi\alpha_u^{*}$ is the two-loop instance.

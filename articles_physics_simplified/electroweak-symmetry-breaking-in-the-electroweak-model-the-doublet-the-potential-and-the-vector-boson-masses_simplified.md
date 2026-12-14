@@ -15,7 +15,7 @@
 
 ## Preserved Numbers and Qualifications
 
-The scale is $v\approx246.22\ \mathrm{GeV}$ from $G_F$; tree-level $M_W=gv/2$ and $M_Z=M_W/\cos\theta_W$; $M_A=0$ exactly; $m_h^2=2\lambda v^2$; $\rho=1$ at tree level. There is no right-handed neutrino and no colour connection.
+The scale is $v\approx8.0456\times10^{-18}$ from $G_F$; tree-level $M_W=gv/2$ and $M_Z=M_W/\cos\theta_W$; $M_A=0$ exactly; $m_h^2=2\lambda v^2$; $\rho=1$ at tree level. There is no right-handed neutrino and no colour connection.
 
 ## Worked Numbers and Relations
 The following relations are the exact ones preserved from the full article; they introduce no new claim and no rounded value.

@@ -5,13 +5,13 @@
 
 We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 
-**Claim.** $\varepsilon_{\mathrm{cls}}\to0$ deletes no term of the fixed density but removes the whole loop-induced $F^{4}$ tower, whose leading rung is the Euler–Heisenberg Lagrangian with coefficient $2\alpha^{2}/45m_e^{4}$. At $1.16\times10^{-53}$ the leading rung is $2.4\times10^{-25}$ of the Maxwell term.
+**Claim.** $\varepsilon_{\mathrm{cls}}\to0$ deletes no term of the fixed density but removes the whole loop-induced $F^{4}$ tower, whose leading rung is the Euler–Heisenberg Lagrangian with coefficient $2(2\pi\alpha_u)^{2}/45m_e^{4}$. At $1.16\times10^{-53}$ the leading rung is $2.4\times10^{-25}$ of the Maxwell term.
 
 $$
 \boxed{\;
-\mathcal L_{\mathrm{EH}}=\frac{2\alpha^{2}}{45m_e^{4}}\Bigl[\bigl(E^{2}-B^{2}\bigr)^{2}+7\bigl(\mathbf E\cdot\mathbf B\bigr)^{2}\Bigr],
+\mathcal L_{\mathrm{EH}}=\frac{2(2\pi\alpha_u)^{2}}{45m_e^{4}}\Bigl[\bigl(E^{2}-B^{2}\bigr)^{2}+7\bigl(\mathbf E\cdot\mathbf B\bigr)^{2}\Bigr],
 \qquad
-\frac{\mathcal L_{\mathrm{EH}}}{S}=\frac{4\alpha^{2}}{45}\Bigl(\frac{B}{B_{\mathrm c}}\Bigr)^{2}=2.4\times10^{-25}\ \text{at }1.16\times10^{-53}
+\frac{\mathcal L_{\mathrm{EH}}}{S}=\frac{4(2\pi\alpha_u)^{2}}{45}\Bigl(\frac{B}{B_{\mathrm c}}\Bigr)^{2}=2.4\times10^{-25}\ \text{at }1.16\times10^{-53}
 \;}
 $$
 
@@ -22,20 +22,20 @@ $$
 The density is dimension four and renormalisable, so no dimension-eight operator appears in it. Expanding the fermion determinant in the background field gives, at second variation, the polarisation (dimension four, absorbed by $Z_3$), and at fourth variation a dimension-eight operator that nothing absorbs. That finite remainder is Euler–Heisenberg.
 
 $$
-\mathcal L_{\mathrm{EH}}=\frac{2\alpha^{2}}{45m_e^{4}}\Bigl[\bigl(E^{2}-B^{2}\bigr)^{2}+7\bigl(\mathbf E\cdot\mathbf B\bigr)^{2}\Bigr]
-=\frac{8\alpha^{2}}{45m_e^{4}}S^{2}+\frac{14\alpha^{2}}{45m_e^{4}}P^{2},
+\mathcal L_{\mathrm{EH}}=\frac{2(2\pi\alpha_u)^{2}}{45m_e^{4}}\Bigl[\bigl(E^{2}-B^{2}\bigr)^{2}+7\bigl(\mathbf E\cdot\mathbf B\bigr)^{2}\Bigr]
+=\frac{8(2\pi\alpha_u)^{2}}{45m_e^{4}}S^{2}+\frac{14(2\pi\alpha_u)^{2}}{45m_e^{4}}P^{2},
 $$
 
 with $S=\tfrac12(E^{2}-B^{2})$ and $P=\mathbf E\cdot\mathbf B$. The coefficients stand in the ratio $4:7$; the $7$ is the trace's count of spin states.
 
 ### 2. Why the whole tower goes
 
-Every operator the determinant generates and no dimension-four counterterm absorbs carries at least four field strengths or two derivatives more than Maxwell, and one factor of $\alpha$ per loop. Sending $\varepsilon_{\mathrm{cls}}\to0$ sends every such factor to zero, so the corner deletes the tower as a whole and not one rung of it. There is no other loop-induced structure, because there is no other interaction.
+Every operator the determinant generates and no dimension-four counterterm absorbs carries at least four field strengths or two derivatives more than Maxwell, and one factor of $2\pi\alpha_u$ per loop. Sending $\varepsilon_{\mathrm{cls}}\to0$ sends every such factor to zero, so the corner deletes the tower as a whole and not one rung of it. There is no other loop-induced structure, because there is no other interaction.
 
 ### 3. The size at a laboratory field
 
 $$
-\frac{\mathcal L_{\mathrm{EH}}}{S}=\frac{4\alpha^{2}}{45}\Bigl(\frac{B}{B_{\mathrm c}}\Bigr)^{2},
+\frac{\mathcal L_{\mathrm{EH}}}{S}=\frac{4(2\pi\alpha_u)^{2}}{45}\Bigl(\frac{B}{B_{\mathrm c}}\Bigr)^{2},
 \qquad
 B_{\mathrm c}=5.12\times10^{-44},
 \qquad
@@ -46,21 +46,21 @@ Then $(B/B_{\mathrm c})^{2}=5.16\times10^{-20}$ and the ratio is $2.4\times10^{-
 
 ### 4. The two readings of the plan's number
 
-The plan quotes the deleted piece as $\alpha^{2}(F/F_{\mathrm c})^{4}$. The squared reading gives $2.4\times10^{-25}$; the fourth-power reading gives $\alpha^{2}(B/B_{\mathrm c})^{4}=1.4\times10^{-43}$. The rounded $10^{-48}$ is not reproduced by either with the corpus's $B_{\mathrm c}$, and the article quotes the computed pair. Both readings agree that the deletion is unobservably small at laboratory fields.
+The plan quotes the deleted piece as $(2\pi\alpha_u)^{2}(F/F_{\mathrm c})^{4}$. The squared reading gives $2.4\times10^{-25}$; the fourth-power reading gives $(2\pi\alpha_u)^{2}(B/B_{\mathrm c})^{4}=1.4\times10^{-43}$. The rounded $10^{-48}$ is not reproduced by either with the corpus's $B_{\mathrm c}$, and the article quotes the computed pair. Both readings agree that the deletion is unobservably small at laboratory fields.
 
 ### 5. Two corners delete the same operator for two reasons
 
 | | corner 1 | corner 5 |
 |---|---|---|
 | coordinate | $\varepsilon_{\mathrm{cls}}\to0$ | $p/\Lambda\to0$ |
-| suppression | $\alpha^{2}=5.3\times10^{-5}$ | $(p/m_e)^{4}\le2.8\times10^{-9}$ |
+| suppression | $(2\pi\alpha_u)^{2}=5.3\times10^{-5}$ | $(p/m_e)^{4}\le2.8\times10^{-9}$ |
 | at $B\sim B_{\mathrm c}$, $p\sim m_e$ | $10^{-5}$ | $1$ |
 
 The classical corner removes the coefficient; the low-energy corner keeps the operator and truncates the tower. At atomic momenta the derivative cut's suppression is the larger of the two, so corner 5's deletion of $F^{4}$ bites first. A statement that "$F^{4}$ is negligible" must say which small parameter it means.
 
 ### 6. A finite, unsubtracted deletion
 
-No dimension-eight counterterm exists, so nothing subtracts the coefficient: it is a prediction of the one-loop determinant, scheme-independent at leading order, with the only scale dependence entering through the running of the $\alpha$ inside it. The corner's remainder is therefore not a renormalisation artefact. The boundary is $m_e\to0$, where the coefficient diverges and the tower is no longer suppressed; that is a case boundary, not a corner.
+No dimension-eight counterterm exists, so nothing subtracts the coefficient: it is a prediction of the one-loop determinant, scheme-independent at leading order, with the only scale dependence entering through the running of the $2\pi\alpha_u$ inside it. The corner's remainder is therefore not a renormalisation artefact. The boundary is $m_e\to0$, where the coefficient diverges and the tower is no longer suppressed; that is a case boundary, not a corner.
 
 ### 7. The chain, and where the deletion sits
 
@@ -70,7 +70,7 @@ Integrating the fermion out gives $\det(\mathbf{D}-m_e)$, whose logarithm expand
 
 | quantity | value |
 |---|---|
-| leading coefficient | $2\alpha^{2}/45m_e^{4}$ |
+| leading coefficient | $2(2\pi\alpha_u)^{2}/45m_e^{4}$ |
 | invariants' weights | $1/90$ and $7/360$ |
 | ratio at $1$ T | $2.4\times10^{-25}$ |
 | ratio at $10^{11}$ T | $2.4\times10^{-7}$ |
@@ -86,9 +86,9 @@ Integrating the fermion out gives $\det(\mathbf{D}-m_e)$, whose logarithm expand
 ## Five-Sentence Summary
 
 1. The density has no $F^{4}$ term; the one-loop fermion determinant produces it as a finite dimension-eight operator.
-2. Its coefficient is $2\alpha^{2}/45m_e^{4}$, with the invariants in the ratio $4:7$.
-3. Its ratio to the Maxwell term is $\frac{4\alpha^{2}}{45}(B/B_{\mathrm c})^{2}$, which is $2.4\times10^{-25}$ at $1.16\times10^{-53}$.
-4. Every rung of the tower carries a factor $\alpha$, so $\varepsilon_{\mathrm{cls}}\to0$ deletes the tower as a whole, cleanly and without a counterterm.
+2. Its coefficient is $2(2\pi\alpha_u)^{2}/45m_e^{4}$, with the invariants in the ratio $4:7$.
+3. Its ratio to the Maxwell term is $\frac{4(2\pi\alpha_u)^{2}}{45}(B/B_{\mathrm c})^{2}$, which is $2.4\times10^{-25}$ at $1.16\times10^{-53}$.
+4. Every rung of the tower carries a factor $2\pi\alpha_u$, so $\varepsilon_{\mathrm{cls}}\to0$ deletes the tower as a whole, cleanly and without a counterterm.
 5. The same operator is deleted by corner 5 through $(p/m_e)^{4}$, a different small parameter and a larger suppression at atomic momenta.
 
 ## One-Sentence Version

@@ -9,13 +9,13 @@
 
 1. **Matching scale:** $\Lambda=M_W$; the heavy fields are $W^\pm,Z$ and the Higgs radial mode, and the light fields are the photon, twelve fermion species with colour multiplicity three, and massless neutrinos.
 2. **Decoupling theorem:** low-energy amplitudes for light states are reproduced by local operators suppressed by powers of $1/M_W$.
-3. **Fermi matching:** $G_F/\sqrt2=1/(2v^2)=g^2/(8M_W^2)$, with $v\simeq246$ GeV and $M_W=gv/2$; tree-level matching is exact for dimension-six four-fermion operators.
+3. **Fermi matching:** $G_F/\sqrt2=1/(2v^2)=g^2/(8M_W^2)$, with $v\simeq8.0384\times10^{-18}$ and $M_W=gv/2$; tree-level matching is exact for dimension-six four-fermion operators.
 4. **Expansion:** leading dimension-six four-fermion terms, then dimension-eight corrections suppressed by $\partial^2/M_W^2$.
 5. **No colour decoupling:** the model has no colour gauge field, so there is no colour threshold or colour resonance to integrate out; quark colour multiplicity three is a degeneracy at all scales.
 
 ## Preserved Numbers and Qualifications
 
-$\Lambda=M_W$; $G_F/\sqrt2=1/(2v^2)=g^2/(8M_W^2)$; $v\simeq246$ GeV; expansion parameter $\partial^2/M_W^2$. Twelve fermion species with colour multiplicity three. One-loop matching and running corrections are $O(\alpha/\pi)$ and not included in the leading tree matching.
+$\Lambda=M_W$; $G_F/\sqrt2=1/(2v^2)=g^2/(8M_W^2)$; $v\simeq8.0384\times10^{-18}$; expansion parameter $\partial^2/M_W^2$. Twelve fermion species with colour multiplicity three. One-loop matching and running corrections are $O(2\alpha_u)$ and not included in the leading tree matching.
 
 ## Worked Numbers and Relations
 The following relations are the exact ones preserved from the full article; they introduce no new claim and no rounded value.
@@ -27,7 +27,7 @@ The following relations are the exact ones preserved from the full article; they
 | parameter count | $17=4+9+4$ in the broken basis |
 | the effective expansion parameter is $p^2/M_W^2$ or $\partial^2/M_W^2$, and the matching is exact at tree level for the dimension-six four-fermion operators. | preserved relation |
 | The decoupling theorem says that if a theory contains heavy fields of mass $M$ and light fields, the low-energy amplitudes for light external states are reproduced by a local effective Lagrangian with operators suppressed by powers of $1/M$. | preserved relation |
-| The Fermi constant is the characteristic low-energy coupling. From the $W$ exchange between two left-handed currents, $\mathcal M\sim g^2/(M_W^2)$ in the local limit; normalizing to the Fermi amplitude gives $G_F/\sqrt2=g^2/(8M_W^2)=1/(2v^2)$. Equivalently, $v=(\sqrt2 G_F)^{-1/2}\simeq246$ GeV, and $M_W=gv/2$. | preserved relation |
+| The Fermi constant is the characteristic low-energy coupling. From the $W$ exchange between two left-handed currents, $\mathcal M\sim g^2/(M_W^2)$ in the local limit; normalizing to the Fermi amplitude gives $G_F/\sqrt2=g^2/(8M_W^2)=1/(2v^2)$. Equivalently, $v=(\sqrt2 G_F)^{-1/2}\simeq8.0384\times10^{-18}$, and $M_W=gv/2$. | preserved relation |
 
 The qualifications are the same as in the full article: colour is not gauged, the dimension-four cut excludes higher-dimensional operators, the Standard Model parent is not edited, and the numerical values of the parameters are inputs rather than predictions.
 

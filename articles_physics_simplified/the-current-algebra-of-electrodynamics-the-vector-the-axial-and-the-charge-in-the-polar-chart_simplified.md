@@ -50,7 +50,7 @@ $$
 \partial_\mu j^{5}_\mu=\frac{ϙ^{2}}{16\pi^{2}}F\tilde F+2m\bar\psi i\mathsf{V}_{\mathrm{vol}}\psi .
 $$
 
-With $ϙ^2=4\pi\alpha$ the anomaly coefficient is $\alpha/(4\pi)=1/(137.036\times4\pi)=5.81\times10^{-4}$, loop-suppressed, dimensionless and the model's only anomaly because one species sums against nothing. The mass coefficient $2m$ is a frequency: for the electron $2m_e=3.34\times10^{-23}$. The algebra ties the pseudoscalar to the scalar condensate — with $P=\bar\psi i\mathsf{V}_{\mathrm{vol}}\psi$, $\delta P=2i\alpha\bar\psi\psi$, so $[Q_5,P]=2i\bar\psi\psi$ — and Goldberger–Treiman $g_Am_N=f_\pi g_{\pi NN}$ illustrates it: $1.27\times3.068\times10^{-20}=3.895\times10^{-20}$ against $3.010\times10^{-21}\times4.313\times10^{-22}$, about two per cent. The vector charge commutes with the axial current, $[Q,j^{5}_\mu]=0$, and the anomaly shifts the divergence by a fixed multiple of $F\tilde F$ without changing any commutator.
+With $ϙ^2=4\pi2\pi\alpha_u$ the anomaly coefficient is $\alpha_u/2=1/(861.023\times4\pi)=5.81\times10^{-4}$, loop-suppressed, dimensionless and the model's only anomaly because one species sums against nothing. The mass coefficient $2m$ is a frequency: for the electron $2m_e=3.34\times10^{-23}$. The algebra ties the pseudoscalar to the scalar condensate — with $P=\bar\psi i\mathsf{V}_{\mathrm{vol}}\psi$, $\delta P=2i2\pi\alpha_u\bar\psi\psi$, so $[Q_5,P]=2i\bar\psi\psi$ — and Goldberger–Treiman $g_Am_N=f_\pi g_{\pi NN}$ illustrates it: $1.27\times3.068\times10^{-20}=3.895\times10^{-20}$ against $3.010\times10^{-21}\times4.313\times10^{-22}$, about two per cent. The vector charge commutes with the axial current, $[Q,j^{5}_\mu]=0$, and the anomaly shifts the divergence by a fixed multiple of $F\tilde F$ without changing any commutator.
 
 ### 5. The axial Gordon companion: the two slots exchanged
 
@@ -91,15 +91,15 @@ The trembling is the interference of the $\pm$-frequency branches: angular frequ
 1. The abelian charges commute and are superselected, with $\langle q'|\mathcal O|q\rangle\propto\delta_{q',q+q_\mathcal O}$.
 2. The current algebra is not trivial: the equal-time commutator carries the derivative term and the Schwinger term, a c-number central extension.
 3. In the regulated vector case the coefficient vanishes because the current is neutral, so $[Q,j_k]=0$ while the local derivative term survives.
-4. The axial current closes with the anomaly $ϙ^2F\tilde F/(16\pi^2)+2m\bar\psi i\mathsf{V}_{\mathrm{vol}}\psi$, whose coefficient is $\alpha/4\pi=5.81\times10^{-4}$.
+4. The axial current closes with the anomaly $ϙ^2F\tilde F/(16\pi^2)+2m\bar\psi i\mathsf{V}_{\mathrm{vol}}\psi$, whose coefficient is $\alpha_u/2=5.81\times10^{-4}$.
 5. The polar chart writes $\rho_Q=ϙ n$ and $\vec j_Q=ϙ n\vec v$, and its bracket reproduces the algebra.
 
 ## One-Sentence Version
 
-The abelian charges commute and are superselected, the current commutator carries a Schwinger term whose regulated vector coefficient vanishes, the axial current closes with an anomaly of coefficient $\alpha/4\pi$, and the polar chart writes the charge as $ϙ n$.
+The abelian charges commute and are superselected, the current commutator carries a Schwinger term whose regulated vector coefficient vanishes, the axial current closes with an anomaly of coefficient $\alpha_u/2$, and the polar chart writes the charge as $ϙ n$.
 
 ## What This Simplification Omits
 
 - The non-abelian construction, the full proofs of the commutator's support, the anomaly's loop computation, the fluid's base-valued-versus-internal discussion in full, the second chart check, the checks list, the summary of notation, the summary, and the further reading.
 
-Kept: the boxed algebra; the two-level table and the integration proof of $[Q,Q']=0$; superselection and the charge expression with the copper density; the vector commutator with the derivative and Schwinger terms; the three-setting table with $0$, the axial coefficient and $ϙ^2/\pi$; the axial divergence, $\alpha/4\pi=5.81\times10^{-4}$, $2m_e=3.34\times10^{-23}$ and Goldberger–Treiman; the axial Gordon companion with the two slots exchanged and the weight/bivector reason; the polar chart with $\rho_Q$, $\vec j_Q$ and gauge invariance; and the phase bracket, the $2.60\times10^{-122}$ current and $\lambda=4.44\times10^{26}$.
+Kept: the boxed algebra; the two-level table and the integration proof of $[Q,Q']=0$; superselection and the charge expression with the copper density; the vector commutator with the derivative and Schwinger terms; the three-setting table with $0$, the axial coefficient and $ϙ^2/\pi$; the axial divergence, $\alpha_u/2=5.81\times10^{-4}$, $2m_e=3.34\times10^{-23}$ and Goldberger–Treiman; the axial Gordon companion with the two slots exchanged and the weight/bivector reason; the polar chart with $\rho_Q$, $\vec j_Q$ and gauge invariance; and the phase bracket, the $2.60\times10^{-122}$ current and $\lambda=4.44\times10^{26}$.

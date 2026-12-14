@@ -14,13 +14,13 @@ that state, and the corner's relation to it is the sharpest test of where the co
 **The claim.** Positronium's binding is $2.222\times10^{-28}$, and the corner reproduces that number from the two-body Coulomb
 problem with the reduced mass $m_e/2$. But the state's identity — its charge conjugation, its annihilation width,
 its hyperfine structure's annihilation part — is outside the corner, and there the corner's error is $\mathcal O(1)$
-rather than $(Z\alpha)^{2}$. The corner is right about the energy and wrong about the state.
+rather than $(2\pi Z\alpha_u)^{2}$. The corner is right about the energy and wrong about the state.
 
 **The answer.**
 
 $$
 \boxed{\;
-E_{\mathrm{bind}}=\frac{1}{2}\cdot\frac{\alpha^{2}m_e}{2}=2.222\times10^{-28}
+E_{\mathrm{bind}}=\frac{1}{2}\cdot\frac{(2\pi\alpha_u)^{2}m_e}{2}=2.222\times10^{-28}
 \quad\text{(reduced mass }m_e/2\text{)},
 \qquad
 \Gamma_{\mathrm{ann}}\ \text{and}\ C\ \text{are}\ \mathcal O(1)\ \text{outside}
@@ -34,8 +34,8 @@ not, and why the two are different in kind.
 
 **Standing.** The charge is $e$, the mass $m_e=1.670\times10^{-23}$, and the reduced mass of the pair is $m_e/2$, so the
 binding is half the hydrogen binding: $2.222\times10^{-28}$. The Bohr radius of the pair is $2a_0=2.611\times10^{24}$ with
-$a_0=1.306\times10^{24}$. The expansion parameter of the state is $\alpha=7.3\times10^{-3}$, whose square is
-$(Z\alpha)^{2}=5.3\times10^{-5}$ at $Z=1$.
+$a_0=1.306\times10^{24}$. The expansion parameter of the state is $2\pi\alpha_u=7.3\times10^{-3}$, whose square is
+$(2\pi Z\alpha_u)^{2}=5.3\times10^{-5}$ at $Z=1$.
 
 ## The Solutions
 
@@ -47,7 +47,7 @@ two masses only through the reduced mass. For two particles of mass $m_e$ the re
 binding of the ground state is
 
 $$
-E_{\mathrm{bind}}=\frac{(m_e/2)\alpha^{2}}{2}=\frac{1}{2}\cdot4.444\times10^{-28}=2.222\times10^{-28}.
+E_{\mathrm{bind}}=\frac{(m_e/2)(2\pi\alpha_u)^{2}}{2}=\frac{1}{2}\cdot4.444\times10^{-28}=2.222\times10^{-28}.
 $$
 
 The corner's Schrödinger equation does not know that the two particles are a particle and an antiparticle; it knows
@@ -59,18 +59,18 @@ pair as a pair, and they require the antiparticle as a degree of freedom.
 
 **The widths.** Para-positronium annihilates into two photons and ortho-positronium into three, and the rates are
 matrix elements between the bound state and the photon final states. The corner has no antiparticle in the initial
-state and no amplitude for the process, so it has no width. The error is not a power of $\alpha$: it is the whole
+state and no amplitude for the process, so it has no width. The error is not a power of $2\pi\alpha_u$: it is the whole
 width.
 
 **The charge conjugation.** The two spin states have opposite $C$, and $C$ is a symmetry that exchanges the two
 constituents. The corner's field has one constituent, so $C$ is not an operator of the corner's Hilbert space. The
-error on the state's $C$ is again not a power of $\alpha$.
+error on the state's $C$ is again not a power of $2\pi\alpha_u$.
 
 **The hyperfine structure.** The spin–spin interaction has two parts: the magnetic dipole–dipole part, which the
 corner has through $c_F$, and the annihilation part, which it does not. The measured hyperfine splitting is the sum,
 and the corner's prediction is the first part only.
 
-**The relativistic corrections.** The $(Z\alpha)^{2}$ corrections to the energy — the fine structure of positronium —
+**The relativistic corrections.** The $(2\pi Z\alpha_u)^{2}$ corrections to the energy — the fine structure of positronium —
 are computable in the corner's power counting, with $Z=1$, and they are of relative size $5.3\times10^{-5}$. They are
 not the issue. The issue is that the corner's power counting applies to the energy and not to the state.
 
@@ -141,7 +141,7 @@ properties.
 ## The Field Equation
 
 **The two-body equation.** The corner's field equation for the pair is the Schrödinger equation with the reduced mass
-$m_e/2$, so every binding is half the hydrogen binding at the same coupling: $\tfrac12\alpha^{2}(m_e/2)=2.222\times10^{-28}$.
+$m_e/2$, so every binding is half the hydrogen binding at the same coupling: $\tfrac12(2\pi\alpha_u)^{2}(m_e/2)=2.222\times10^{-28}$.
 The factor of one half in the mass and the factor of one half in the energy are the same factor of one half, and
 confusing them is the standard error about positronium.
 
@@ -150,7 +150,7 @@ with the reduced mass, and the corner's solution of that problem is exact at its
 that its two constituents are a particle and an antiparticle, and that ignorance is what makes the binding right.
 
 **What the equation misses.** The annihilation channel, the spin-dependent interactions and the relativistic
-corrections are not in it. Each is a correction of relative order $\alpha^{2}$, and each is matched from the
+corrections are not in it. Each is a correction of relative order $(2\pi\alpha_u)^{2}$, and each is matched from the
 four-component theory exactly as the four coefficients are.
 
 **The equation's one exactness.** The Coulomb problem's spectrum is exact for the potential $1/r$, so the corner's
@@ -167,7 +167,7 @@ subtraction is the same matching the four-coefficient article performs, applied 
 in an $s$-state is finite while its loop corrections are not. The divergence is absorbed at the matching scale, and
 the absorbed piece is the coefficient's scheme dependence.
 
-**The widths' order.** The annihilation widths are of order $\alpha^{5}m_e$: two powers for the two-photon
+**The widths' order.** The annihilation widths are of order $(2\pi\alpha_u)^{5}m_e$: two powers for the two-photon
 amplitude, three for the Coulomb wavefunction's value at the origin. The corner produces the wavefunction and not the
 amplitude, so it produces the scaling and not the rate.
 
@@ -175,22 +175,22 @@ amplitude, so it produces the scaling and not the rate.
 coefficient is fixed, and the fixing is the whole of the subtraction. The corner's pair is therefore described by a
 finite theory whose one input is the residue of the channel it deleted.
 
-**The factor of one half, counted.** The Rydberg for a two-body system at coupling $\alpha$ is
-$\tfrac12\alpha^{2}(m_e/2)$, and $\alpha^{2}m_e/4=2.222\times10^{-28}$. Hydrogen's $4.444\times10^{-28}$ is twice that, and the
+**The factor of one half, counted.** The Rydberg for a two-body system at coupling $2\pi\alpha_u$ is
+$\tfrac12(2\pi\alpha_u)^{2}(m_e/2)$, and $(2\pi\alpha_u)^{2}m_e/4=2.222\times10^{-28}$. Hydrogen's $4.444\times10^{-28}$ is twice that, and the
 ratio of two is the reduced mass's ratio to the electron's mass, not a dynamical suppression.
 
-**The correction's order.** The annihilation and relativistic corrections are of relative order $\alpha^{2}$, which
+**The correction's order.** The annihilation and relativistic corrections are of relative order $(2\pi\alpha_u)^{2}$, which
 for positronium is $5.3\times10^{-5}$ of $2.222\times10^{-28}$, or $1.176\times10^{-32}$. The corner's binding is therefore the
-total to four significant figures, and its error bar is the fine structure's, which is the same $(Z\alpha)^{2}$ the
+total to four significant figures, and its error bar is the fine structure's, which is the same $(2\pi Z\alpha_u)^{2}$ the
 corner carries everywhere.
 
 **What the widths are not.** The widths are not corrections to the binding: they are the state's decay rate, of order
-$\alpha^{5}m_e$, and they require the two-photon or three-photon amplitude the corner does not have. The corner
+$(2\pi\alpha_u)^{5}m_e$, and they require the two-photon or three-photon amplitude the corner does not have. The corner
 can state the scaling and cannot state the rate, and the two statements are independent.
 
 **The ground state's two lifetimes.** Para-positronium's two-photon lifetime is $9.250\times10^{32}$ and
 ortho-positronium's three-photon lifetime is $1.036\times10^{36}$, a ratio of $1.12\times10^{3}$. The corner produces neither
-number: both are $\alpha^{5}$ and both need the annihilation amplitude, so the lifetimes are the corner's boundary
+number: both are $(2\pi\alpha_u)^{5}$ and both need the annihilation amplitude, so the lifetimes are the corner's boundary
 written as two times.
 
 **The state's size.** The Bohr radius of positronium is $2a_0=2.611\times10^{24}$, twice hydrogen's, and the
@@ -202,9 +202,9 @@ which is why the corner can state the rates' scaling and not their values.
 1. The reduced mass. $m_e/2$.
 2. The binding. $\frac{1}{2}\cdot4.444\times10^{-28}=2.222\times10^{-28}$.
 3. The Bohr radius. $2a_0=2.611\times10^{24}$.
-4. The expansion parameter. $\alpha=7.3\times10^{-3}$; $\alpha^{2}=5.3\times10^{-5}$.
-5. The energy's corrections. $(Z\alpha)^{2}$ relative, the corner's own order.
-6. The width. Outside; the error is the whole width, not a power of $\alpha$.
+4. The expansion parameter. $2\pi\alpha_u=7.3\times10^{-3}$; $(2\pi\alpha_u)^{2}=5.3\times10^{-5}$.
+5. The energy's corrections. $(2\pi Z\alpha_u)^{2}$ relative, the corner's own order.
+6. The width. Outside; the error is the whole width, not a power of $2\pi\alpha_u$.
 7. The charge conjugation. Not an operator of the corner's Hilbert space.
 8. The hyperfine. Magnetic part in the corner; annihilation part outside.
 9. The binding diagram. Coulomb exchange with the reduced mass.
@@ -218,17 +218,17 @@ which is why the corner can state the rates' scaling and not their values.
 ## Summary
 
 Positronium is the bound state of the pair the corner deleted. The corner reproduces its binding, $2.222\times10^{-28}$, from
-the reduced-mass Coulomb problem, and its $(Z\alpha)^{2}$ fine structure from the matched coefficients. It cannot
+the reduced-mass Coulomb problem, and its $(2\pi Z\alpha_u)^{2}$ fine structure from the matched coefficients. It cannot
 reproduce the state's $C$, its widths, or the annihilation part of its hyperfine structure, and there its error is
 $\mathcal O(1)$.
 
 | property | corner | error |
 |---|---|---|
-| binding | $2.222\times10^{-28}$ | $(Z\alpha)^{2}$ |
-| fine structure | $c_F,c_D,c_S$ | $(Z\alpha)^{2}$ |
+| binding | $2.222\times10^{-28}$ | $(2\pi Z\alpha_u)^{2}$ |
+| fine structure | $c_F,c_D,c_S$ | $(2\pi Z\alpha_u)^{2}$ |
 | charge conjugation | absent | $\mathcal O(1)$ |
 | annihilation widths | absent | $\mathcal O(1)$ |
-| hyperfine, magnetic part | present | $(Z\alpha)^{2}$ |
+| hyperfine, magnetic part | present | $(2\pi Z\alpha_u)^{2}$ |
 | hyperfine, annihilation part | absent | $\mathcal O(1)$ |
 
 The table is the article: the corner's power counting governs the energy and not the state, and positronium is
@@ -243,7 +243,7 @@ where the difference is visible.
 | $2a_0$ | the pair's Bohr radius, $2.611\times10^{24}$ |
 | $C$ | charge conjugation |
 | $\Gamma_{\mathrm{ann}}$ | the annihilation width |
-| $\alpha^{2}$ | $5.3\times10^{-5}$, the state's expansion parameter |
+| $(2\pi\alpha_u)^{2}$ | $5.3\times10^{-5}$, the state's expansion parameter |
 
 ## Further Reading
 

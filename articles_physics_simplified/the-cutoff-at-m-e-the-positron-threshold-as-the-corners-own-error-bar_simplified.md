@@ -5,7 +5,7 @@
 
 We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 
-**Claim.** The cutoff is $\Lambda=m_e=1.67\times10^{-23}$, the positron threshold, and the corner's error bar is the expansion parameter at that cutoff, $(p/\Lambda)^{2}=(Z\alpha)^{2}=5.3\times10^{-5}$. The contact divergences are absorbed by one matching at $\Lambda$; the cutoff and the error bar are the same number.
+**Claim.** The cutoff is $\Lambda=m_e=1.67\times10^{-23}$, the positron threshold, and the corner's error bar is the expansion parameter at that cutoff, $(p/\Lambda)^{2}=(2\pi Z\alpha_u)^{2}=5.3\times10^{-5}$. The contact divergences are absorbed by one matching at $\Lambda$; the cutoff and the error bar are the same number.
 
 $$
 \boxed{\;
@@ -13,7 +13,7 @@ $$
 \qquad
 \frac{1}{\Lambda}=\frac{\lambda_{m_e}}{2\pi}=9.53\times10^{21},
 \qquad
-\frac{p}{\Lambda}\Big|_{\mathrm{atomic}}=Z\alpha=7.3\times10^{-3}
+\frac{p}{\Lambda}\Big|_{\mathrm{atomic}}=2\pi Z\alpha_u=7.3\times10^{-3}
 \;}
 $$
 
@@ -34,18 +34,18 @@ The matching at $\Lambda$ fixes the four coefficients, and each coefficient's di
 ### 4. The cutoff is the error bar
 
 $$
-p=Z\alpha m_ec=1.21\times10^{-25},
+p=2\pi Z\alpha_u m_ec=1.21\times10^{-25},
 \qquad
-\frac{p}{\Lambda}=Z\alpha=7.3\times10^{-3},
+\frac{p}{\Lambda}=2\pi Z\alpha_u=7.3\times10^{-3},
 \qquad
-\Bigl(\frac{p}{\Lambda}\Bigr)^{2}=(Z\alpha)^{2}=5.3\times10^{-5}.
+\Bigl(\frac{p}{\Lambda}\Bigr)^{2}=(2\pi Z\alpha_u)^{2}=5.3\times10^{-5}.
 $$
 
 The truncation at order $(p/\Lambda)^{2}$ leaves that relative error, uniformly across observables, because the error is the expansion's and not any single coefficient's. The corner's regulator is its coordinate, and its error is the distance from the cutoff measured in the same units.
 
 ### 5. The loop against the truncation
 
-The matching is one loop, so the coefficients are known to $\alpha/\pi=2.3\times10^{-3}$; the truncation is $(p/\Lambda)^{2}=5.3\times10^{-5}$. The loop is the larger of the two, so it must be kept and the two-loop matching may be dropped. A comparison of the two small numbers is the whole of the accuracy bookkeeping.
+The matching is one loop, so the coefficients are known to $2\alpha_u=2.3\times10^{-3}$; the truncation is $(p/\Lambda)^{2}=5.3\times10^{-5}$. The loop is the larger of the two, so it must be kept and the two-loop matching may be dropped. A comparison of the two small numbers is the whole of the accuracy bookkeeping.
 
 ### 6. The boundary
 
@@ -80,12 +80,12 @@ Every diagram with internal momenta below $m_ec$ survives; every diagram needing
 1. The cutoff is the positron threshold, $\Lambda=1.67\times10^{-23}$, and $1/\Lambda=9.53\times10^{21}$.
 2. Above it the deleted pair channel opens, so it cuts exactly what the corner removed.
 3. One matching at $\Lambda$ absorbs the contact divergences and fixes the four coefficients.
-4. The error bar is $(p/\Lambda)^{2}=(Z\alpha)^{2}=5.3\times10^{-5}$, the same at every link.
+4. The error bar is $(p/\Lambda)^{2}=(2\pi Z\alpha_u)^{2}=5.3\times10^{-5}$, the same at every link.
 5. The corner is an effective theory with a sharp threshold, and the cutoff and the error are one number.
 
 ## One-Sentence Version
 
-The corner's cutoff is the positron threshold $\Lambda=m_e$, its subtraction is a single matching there, and its error bar is the expansion parameter at that cutoff, $(Z\alpha)^{2}=5.3\times10^{-5}$.
+The corner's cutoff is the positron threshold $\Lambda=m_e$, its subtraction is a single matching there, and its error bar is the expansion parameter at that cutoff, $(2\pi Z\alpha_u)^{2}=5.3\times10^{-5}$.
 
 ## What This Simplification Omits
 

@@ -22,7 +22,7 @@ $$
 $$
 whose scalar and vector parts are the standard retarded potentials
 $$
-\xi_{\mathrm{scp}} = \frac{1}{4\pi\epsilon}\int \frac{\rho(\vec y,\,r'_t - R)}{R}\,d^3y,
+\xi_{\mathrm{scp}} = \frac{1}{\epsilon}\int \frac{\rho(\vec y,\,r'_t - R)}{R}\,d^3y,
 \qquad
 \vec A = \frac{\mu}{4\pi}\int \frac{\vec J(\vec y,\,r'_t - R)}{R}\,d^3y .
 $$
@@ -209,7 +209,7 @@ the $r'_{t,2}$ integral having been performed against the delta. Every source co
 $$
 i\,a'_t = \frac{\mu}{4\pi}\int\frac{ic\,\rho_{\mathrm{ret}}}{R}\,d^3y
 \;\Longrightarrow\;
-\xi_{\mathrm{scp}} = \frac{\mu c^2}{4\pi}\int\frac{\rho_{\mathrm{ret}}}{R}\,d^3y = \frac{1}{4\pi\epsilon}\int\frac{\rho_{\mathrm{ret}}}{R}\,d^3y,
+\xi_{\mathrm{scp}} = \frac{\mu c^2}{4\pi}\int\frac{\rho_{\mathrm{ret}}}{R}\,d^3y = \frac{1}{\epsilon}\int\frac{\rho_{\mathrm{ret}}}{R}\,d^3y,
 $$
 using $\mu c^2 = \mu/(\epsilon\mu) = 1/\epsilon$. The vector part is unchanged by the extraction,
 $$
@@ -235,7 +235,7 @@ where the last equality is the conservation of charge, and where the derivatives
 
 **Solution. (a) The static reduction.** If $\partial/\partial r'_t\,\rho = 0$ and $\partial/\partial r'_t\,\vec J = 0$, then $\rho(\vec y, r'_t - R) = \rho(\vec y)$ and $\vec J(\vec y, r'_t - R) = \vec J(\vec y)$, and the retarded time drops out of the integrand:
 $$
-\xi_{\mathrm{scp}}(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z) = \frac{1}{4\pi\epsilon}\int\frac{\rho(\vec y)}{R}\,d^3y,
+\xi_{\mathrm{scp}}(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z) = \frac{1}{\epsilon}\int\frac{\rho(\vec y)}{R}\,d^3y,
 \qquad
 \vec A(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z) = \frac{\mu}{4\pi}\int\frac{\vec J(\vec y)}{R}\,d^3y,
 \qquad R = |r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z-\vec y|.
@@ -244,15 +244,15 @@ The kernel that was $\frac{\delta(r'_t-R)}{4\pi R}$ becomes the Newton kernel $\
 
 **(b) The static equations and the known solutions.** With $\partial/\partial r'_t \to 0$ the operator reduces to the Laplacian, $\Box_\Phi \to \Delta_\Phi$, and the identity $\Delta_\Phi\frac{1}{R} = -4\pi\delta^{(3)}(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z-\vec y)$ gives
 $$
-\Delta_\Phi\xi_{\mathrm{scp}} = \frac{1}{4\pi\epsilon}\int \rho(\vec y)\,\Delta_\Phi\frac{1}{R}\,d^3y = -\frac{1}{\epsilon}\int\rho(\vec y)\,\delta^{(3)}(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z-\vec y)\,d^3y = -\frac{\rho(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z)}{\epsilon},
+\Delta_\Phi\xi_{\mathrm{scp}} = \frac{1}{\epsilon}\int \rho(\vec y)\,\Delta_\Phi\frac{1}{R}\,d^3y = -\frac{1}{\epsilon}\int\rho(\vec y)\,\delta^{(3)}(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z-\vec y)\,d^3y = -\frac{\rho(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z)}{\epsilon},
 $$
 and likewise $\Delta_\Phi\vec A = -\mu\vec J(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z)$; in biquaternion form $\Delta_\Phi\tilde{A}_{\Phi} = -\mu\tilde J_{\Phi}$, which is the static limit of $\Box_\Phi\tilde{A}_{\Phi} = -\mu\tilde J_{\Phi}$. For a point charge at the origin, $\rho = ϙ\,\delta^{(3)}(\vec y)$, so
 $$
-\boxed{\;\xi_{\mathrm{scp}} = \frac{ϙ}{4\pi\epsilon R},
+\boxed{\;\xi_{\mathrm{scp}} = \frac{ϙ}{\epsilon R},
 \qquad
-\vec E = -\vec\nabla_\Phi\xi_{\mathrm{scp}} = \frac{ϙ\,\vec u_R}{4\pi\epsilon R^2},
+\vec E = -\vec\nabla_\Phi\xi_{\mathrm{scp}} = \frac{ϙ\,\vec u_R}{\epsilon R^2},
 \qquad
-\tilde{F} = i\vec E = \frac{iϙ\,\vec u_R}{4\pi\epsilon\,R^2}\;}
+\tilde{F} = i\vec E = \frac{iϙ\,\vec u_R}{\epsilon\,R^2}\;}
 $$
 which is exactly the parent's static point-charge field; the retarded construction reproduces it as a limiting case. The parent reaches this field from the first-order static equation by taking the gradient of the Newton kernel; here the same field follows from the second-order potential equation, whose static solution is the Newton kernel itself, differentiated once to give $\vec E$. Both routes yield the same Coulomb field, and the retarded potentials supply the second-order route. For a steady current, starting from $\vec A$ and using $\vec\nabla_\Phi(1/R) = -\vec u_R/R^2$,
 $$
@@ -302,9 +302,9 @@ The parent and its companion are correct where they are defined, and the derivat
 8. **The Fourier kernel.** $(\omega^{2}-|2\pi\vec\nu_\Phi|^2)G=-1$ gives $G(\vec\nu_\Phi,\omega)=1/(|\vec\nu_\Phi|^2-\omega^2)$.
 9. **The mode integral.** The retarded contour gives $(c/k)\sin(kr'_t)\mathrm{H}_{\mathrm{hvs}}(r'_t)$, and $\int_0^\infty\sin(kR)\sin(kr'_t)dk=(\pi/2)[\delta(r'_t-R)-\delta(r'_t+R)]$ with the past term discarded turns the angular integral into $G_{\mathrm{ret}}$, coefficient included.
 10. **The retarded potentials.** $\tilde A_{\Phi}=\mu\int\delta(r'_t-r'_{t,2}-R)\tilde J_{\Phi}(\vec y,r'_{t,2})/(4\pi R)\,d^3y\,dr'_{t,2}=(\mu/4\pi)\int\tilde J_{\Phi}(\vec y,r'_t-R)/R\,d^3y$.
-11. **The components.** $ia'_t=(\mu/4\pi)\int ic\rho_{\mathrm{ret}}/R\,d^3y$ gives $\xi_{\mathrm{scp}}=(\mu c^2/4\pi)\int\rho_{\mathrm{ret}}/R\,d^3y=(1/4\pi\epsilon)\int\rho_{\mathrm{ret}}/R\,d^3y$ since $\mu c^2=1/\epsilon$, and $\vec A=(\mu/4\pi)\int\vec J_{\mathrm{ret}}/R\,d^3y$.
+11. **The components.** $ia'_t=(\mu/4\pi)\int ic\rho_{\mathrm{ret}}/R\,d^3y$ gives $\xi_{\mathrm{scp}}=(\mu c^2/4\pi)\int\rho_{\mathrm{ret}}/R\,d^3y=(1/\epsilon)\int\rho_{\mathrm{ret}}/R\,d^3y$ since $\mu c^2=1/\epsilon$, and $\vec A=(\mu/4\pi)\int\vec J_{\mathrm{ret}}/R\,d^3y$.
 12. **The Lorenz condition.** $\Box_\Phi S=-\mu(c\,\partial\rho/\partial r'_t+\mathrm{div}\,\vec J)=0$ by conservation, and the retarded solution of $\Box_\Phi S=0$ with no incoming radiation is $S=0$.
-13. **The static limit.** $\Box_\Phi\to\Delta_\Phi$ with $\Delta_\Phi(1/R)=-4\pi\delta^{(3)}$ gives $\Delta_\Phi\xi_{\mathrm{scp}}=-\rho/\epsilon$; for $\rho=ϙ\delta^{(3)}$ this is $\xi_{\mathrm{scp}}=ϙ/(4\pi\epsilon R)$, $\vec E=-\vec\nabla_\Phi\xi_{\mathrm{scp}}=ϙ\vec u_R/(4\pi\epsilon R^2)$, $\tilde F=i\vec E$.
+13. **The static limit.** $\Box_\Phi\to\Delta_\Phi$ with $\Delta_\Phi(1/R)=-4\pi\delta^{(3)}$ gives $\Delta_\Phi\xi_{\mathrm{scp}}=-\rho/\epsilon$; for $\rho=ϙ\delta^{(3)}$ this is $\xi_{\mathrm{scp}}=ϙ/(\epsilon R)$, $\vec E=-\vec\nabla_\Phi\xi_{\mathrm{scp}}=ϙ\vec u_R/(\epsilon R^2)$, $\tilde F=i\vec E$.
 14. **The Biot–Savart law.** $\vec\nabla_\Phi(1/R)=-\vec u_R/R^2$ gives $\vec B=(\mu/4\pi)\int\vec J\times\vec u_R/R^2\,d^3y$, the standard sign with $\vec u_R$ from source to field point.
 
 ## Summary
@@ -320,7 +320,7 @@ derived in three ways that agree: by applying $\Box_\Phi$ to a radial ansatz $\f
 
 The defining equation does not select the kernel: the advanced kernel $\frac{1}{4\pi R}\delta(r'_t+R)$ solves it equally, the difference is a solution of the homogeneous equation, and the retarded choice is fixed by the causality (no-incoming-radiation) boundary condition, implemented by displacing both frequency poles below the real axis. Convolving the retarded kernel with the source gives the retarded potentials
 $$
-\boxed{\;\xi_{\mathrm{scp}} = \frac{1}{4\pi\epsilon}\int \frac{\rho_{\mathrm{ret}}}{R}\,d^3y,
+\boxed{\;\xi_{\mathrm{scp}} = \frac{1}{\epsilon}\int \frac{\rho_{\mathrm{ret}}}{R}\,d^3y,
 \qquad
 \vec A = \frac{\mu}{4\pi}\int \frac{\vec J_{\mathrm{ret}}}{R}\,d^3y,
 \qquad R = |r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z-\vec y|\;}

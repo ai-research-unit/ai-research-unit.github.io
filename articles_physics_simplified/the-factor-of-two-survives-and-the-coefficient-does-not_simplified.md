@@ -7,7 +7,7 @@
 
 $$
 \boxed{\;g=2,\qquad \frac{g-2}{2}\propto\frac{\alpha_s}{\pi}=3.75\times10^{-2}
-\quad\text{against}\quad\frac{\alpha}{\pi}=2.32\times10^{-3},\qquad \frac{3.75\times10^{-2}}{2.32\times10^{-3}}=16.2\;}
+\quad\text{against}\quad2\alpha_u=2.32\times10^{-3},\qquad \frac{3.75\times10^{-2}}{2.32\times10^{-3}}=16.2\;}
 $$
 
 ## The Corner in Brief
@@ -35,7 +35,7 @@ The coefficient is the coupling, and the coupling is what the expansions change:
 The correction is of order $\alpha_s/\pi$, which is the corner-1 weight appearing inside a corner-3 calculation. The equation has a factor that survives and a coefficient that must be computed.
 
 ### 5. The comparison's arithmetic
-$\alpha_s/\pi=0.1179/3.1416=3.753\times10^{-2}$; $\alpha/\pi=2.323\times10^{-3}$; the ratio is $16.2$ – the corpus's most-quoted comparison of the two forces' loop weights.
+$\alpha_s/\pi=0.1179/3.1416=3.753\times10^{-2}$; $2\alpha_u=2.323\times10^{-3}$; the ratio is $16.2$ – the corpus's most-quoted comparison of the two forces' loop weights.
 
 ### 6. What is structure and what is dynamics
 The two is structure; the sixteen is dynamics. A calculation right about the two and wrong about the sixteen is wrong in the coefficient, which is where the precision claims live.

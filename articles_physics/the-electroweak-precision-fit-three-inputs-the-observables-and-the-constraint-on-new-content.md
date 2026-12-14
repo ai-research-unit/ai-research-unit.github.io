@@ -7,13 +7,13 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 
 ## Introduction
 
-**The claim.** The electroweak precision fit uses three inputs — the fine-structure constant $\alpha$, the Fermi constant $G_F$ and the $Z$ mass $M_Z$ (or equivalently $g,g_{\mathrm Y},v$ in the on-shell scheme) — together with the seventeen-parameter content, to predict the remaining electroweak observables: $M_W$, the effective weak mixing angle, the $Z$ partial widths and asymmetries, and the Higgs couplings. The fit constrains new content: additional chiral fermions, a second doublet or a fourth generation would shift the oblique parameters $S,T,U$ and the $Z$-pole observables beyond the measured tolerances. There is no QCD correction in the model's own loops; hadronic contributions enter only through low-energy effective couplings, not through a colour gauge sector.
+**The claim.** The electroweak precision fit uses three inputs — the fine-structure constant $2\pi\alpha_u$, the Fermi constant $G_F$ and the $Z$ mass $M_Z$ (or equivalently $g,g_{\mathrm Y},v$ in the on-shell scheme) — together with the seventeen-parameter content, to predict the remaining electroweak observables: $M_W$, the effective weak mixing angle, the $Z$ partial widths and asymmetries, and the Higgs couplings. The fit constrains new content: additional chiral fermions, a second doublet or a fourth generation would shift the oblique parameters $S,T,U$ and the $Z$-pole observables beyond the measured tolerances. There is no QCD correction in the model's own loops; hadronic contributions enter only through low-energy effective couplings, not through a colour gauge sector.
 
 **The answer.**
 
 $$
 \boxed{\;
-\alpha,\ G_F,\ M_Z\ \longrightarrow\ 
+2\pi\alpha_u,\ G_F,\ M_Z\ \longrightarrow\ 
 M_W,\ \sin^2\theta_{\mathrm{eff}}^{\mathrm{lep}},\ 
 \Gamma_Z,\ R_\ell,\ A_{FB}^\ell,\ A_\ell,\ m_t,\ m_h,\ \sin^2\theta_W^{\overline{\mathrm{MS}}};
 \;}
@@ -23,11 +23,11 @@ at tree level $M_W=M_Z\cos\theta_W$ and $G_F/\sqrt2=g^2/(8M_W^2)=1/(2v^2)$; the 
 
 ## The Three Inputs and the Observables
 
-The three input parameters are chosen among the most precisely measured electroweak quantities: $\alpha^{-1}\simeq137.036$, $G_F\simeq1.1664\times10^{-5}\,\mathrm{GeV}^{-2}$ and $M_Z\simeq91.1876$ GeV. From them the tree-level predictions are
+The three input parameters are chosen among the most precisely measured electroweak quantities: $\alpha_u^{-1}\simeq861.023$, $G_F\simeq1.0924\times10^{34}$ and $M_Z\simeq2.9797\times10^{-18}$. From them the tree-level predictions are
 
 $$
-e=\sqrt{4\pi\alpha},\qquad
-s_W^2=\frac{1}{2}\left(1-\sqrt{1-\frac{4\pi\alpha}{\sqrt2 G_F M_Z^2}}\right),\qquad
+e=\sqrt{4\pi2\pi\alpha_u},\qquad
+s_W^2=\frac{1}{2}\left(1-\sqrt{1-\frac{4\pi2\pi\alpha_u}{\sqrt2 G_F M_Z^2}}\right),\qquad
 M_W=M_Z\cos\theta_W,
 $$
 
@@ -41,15 +41,15 @@ T=\frac{\Pi_{WW}(0)}{M_W^2}-\frac{\Pi_{ZZ}(0)}{M_Z^2},\quad
 U=\cdots
 $$
 
-with $\alpha S/(4s_W^2c_W^2)$ contributions to the gauge couplings. In the minimal model the reference values are $S\approx0.0$, $T\approx0.0$ within the SM loop corrections; new chiral matter or a second doublet shifts $S,T,U$ and is constrained by the fit.
+with $2\pi\alpha_u S/(4s_W^2c_W^2)$ contributions to the gauge couplings. In the minimal model the reference values are $S\approx0.0$, $T\approx0.0$ within the SM loop corrections; new chiral matter or a second doublet shifts $S,T,U$ and is constrained by the fit.
 
 ## Constraint on New Content and Absence of Colour
 
 The fit constrains any new content beyond the twelve species and one doublet. A fourth chiral generation or additional chiral fermions with non-degenerate masses would contribute to $S,T$ and shift $M_W$ and the $Z$ widths; a second doublet adds scalar loops and can contribute to $T$; heavy colour-singlet or colour-triplet fermions would change the gauge self-energies. The Electroweak Model's own loops contain no colour gauge boson, so there is no $g_s$ correction to the precision observables; the quark loops carry colour multiplicity three and are included. The measured $M_W$ and $Z$-pole observables are consistent with the minimal content and constrain new physics at the per-mille level; the exact central values depend on the hadronic input and the reference $m_t,m_h$.
 
-The precision fit uses the seventeen-parameter content as its reference point; the three inputs fix the gauge and scalar sector ($g,g_{\mathrm Y},v$ or $\alpha,G_F,M_Z$), while the nine fermion masses and the CKM parameters enter the quark loops and the $Z$ partial widths. Colour multiplicity three enters each quark loop in the self-energies; no colour coupling enters. The fit is therefore a test of the four-gauge-field, one-doublet, twelve-species structure and constrains deformations such as right-handed neutrinos (if heavy), a second doublet or extra chiral matter.
+The precision fit uses the seventeen-parameter content as its reference point; the three inputs fix the gauge and scalar sector ($g,g_{\mathrm Y},v$ or $2\pi\alpha_u,G_F,M_Z$), while the nine fermion masses and the CKM parameters enter the quark loops and the $Z$ partial widths. Colour multiplicity three enters each quark loop in the self-energies; no colour coupling enters. The fit is therefore a test of the four-gauge-field, one-doublet, twelve-species structure and constrains deformations such as right-handed neutrinos (if heavy), a second doublet or extra chiral matter.
 
-Checks: three inputs $\alpha,G_F,M_Z$; tree relations $M_W=M_Z\cos\theta_W$, $G_F/\sqrt2=1/(2v^2)$; loop shifts $\Delta r,S,T,U$; observables $M_W,\sin^2\theta_{\mathrm{eff}},\Gamma_Z,R_\ell,A_{FB},A_\ell$; colour multiplicity three in quark loops; no colour gauge coupling; new content constrained at per-mille level.
+Checks: three inputs $2\pi\alpha_u,G_F,M_Z$; tree relations $M_W=M_Z\cos\theta_W$, $G_F/\sqrt2=1/(2v^2)$; loop shifts $\Delta r,S,T,U$; observables $M_W,\sin^2\theta_{\mathrm{eff}},\Gamma_Z,R_\ell,A_{FB},A_\ell$; colour multiplicity three in quark loops; no colour gauge coupling; new content constrained at per-mille level.
 
 ## Detail: Three Inputs, the Observables and the Constraint on New Content
 This article applies the Electroweak Model to an observable or a precision test, where the seventeen parameters enter through a small number of measured combinations.
@@ -58,7 +58,7 @@ The central relation of the article is
 
 $$
 \boxed{\;
-\alpha,\ G_F,\ M_Z\ \longrightarrow\ 
+2\pi\alpha_u,\ G_F,\ M_Z\ \longrightarrow\ 
 M_W,\ \sin^2\theta_{\mathrm{eff}}^{\mathrm{lep}},\ 
 \Gamma_Z,\ R_\ell,\ A_{FB}^\ell,\ A_\ell,\ m_t,\ m_h,\ \sin^2\theta_W^{\overline{\mathrm{MS}}};
 \;}
@@ -68,7 +68,7 @@ The conventions are those fixed at the head of the category: the gauge group is 
 
 **Step 1.** at tree level $M_W=M_Z\cos\theta_W$ and $G_F/\sqrt2=g^2/(8M_W^2)=1/(2v^2)$; the loop corrections are summarized by $\Delta r$ and the oblique parameters $S,T,U$.
 
-**Step 2.** The three input parameters are chosen among the most precisely measured electroweak quantities: $\alpha^{-1}\simeq137.036$, $G_F\simeq1.1664\times10^{-5}\,\mathrm{GeV}^{-2}$ and $M_Z\simeq91.1876$ GeV. From them the tree-level predictions are
+**Step 2.** The three input parameters are chosen among the most precisely measured electroweak quantities: $\alpha_u^{-1}\simeq861.023$, $G_F\simeq1.0924\times10^{34}$ and $M_Z\simeq2.9797\times10^{-18}$. From them the tree-level predictions are
 
 **Step 3.** with the loop corrections replacing the tree relation by $M_W^2 = \rho M_Z^2\cos^2\theta_W$ and a shifted $\sin^2\theta_{\mathrm{eff}}$. The $Z$ couplings to fermions are $g_V^f=T_3^f-2Q_f s_{\mathrm{eff}}^2$ and $g_A^f=T_3^f$, and the observables are the partial widths $\Gamma_f$, the total width $\Gamma_Z$, the hadronic cross section $R_\ell$ and the asymm.
 

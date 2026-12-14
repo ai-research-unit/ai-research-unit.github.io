@@ -24,7 +24,7 @@ Lorentz invariance and parity fix the hadronic tensor to two structures for an u
 The dimensionless versions are $F_1=MW_1$ and $F_2=\nu_{\mathrm{str}}W_2$, and the cross section separates them as
 
 $$
-\frac{d^2\sigma}{dx\,dQ^2}=\frac{4\pi\alpha^2}{xQ^4}\Bigl[\Bigl(1-y-\frac{M^2x^2y^2}{Q^2}\Bigr)F_2(x,Q^2)+y^2x\,F_1(x,Q^2)\Bigr],
+\frac{d^2\sigma}{dx\,dQ^2}=\frac{16\pi^3\alpha_u^2}{xQ^4}\Bigl[\Bigl(1-y-\frac{M^2x^2y^2}{Q^2}\Bigr)F_2(x,Q^2)+y^2x\,F_1(x,Q^2)\Bigr],
 $$
 
 with $y=p\cdot q/p\cdot k$ — which is why a measurement at one $y$ cannot give both functions, so deep inelastic scattering scans in $y$ as elastic scattering does through Rosenbluth separation.

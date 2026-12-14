@@ -90,7 +90,7 @@ attribution.
 **The synchrotron.** The radiation-reaction force's leading effect is the radiation damping of the orbit, and for
 an electron in a magnetic field the damping time is long compared with $\tau_{0}$ by the ratio of the energy to
 $m$. The classical calculation is accurate and the quantum correction is a fractional change of order
-$\alpha/\pi$ times the recoil parameter, which is the corner's remainder in a different guise.
+$2\alpha_u$ times the recoil parameter, which is the corner's remainder in a different guise.
 
 **The beam.** In a linear accelerator the radiation reaction is the beamstrahlung, and its classical description is
 the ALD force. The quantum correction is the discrete photon emission, and it is a correction of order

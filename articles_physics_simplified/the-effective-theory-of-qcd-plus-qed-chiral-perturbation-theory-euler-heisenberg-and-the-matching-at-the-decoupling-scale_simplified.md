@@ -20,7 +20,7 @@ Because $Q=\mathrm{diag}(+\tfrac23,-\tfrac13,-\tfrac13)$ is not proportional to 
 $$
 \mathcal L_{\mathrm{WZW}}\supset\frac{N_ce^2}{48\pi^2f_\pi}\pi^0\varepsilon^{\mu\nu\rho\sigma}F_{\mu\nu}F_{\rho\sigma}.
 $$
-Validity: momenta/masses well below $\sim4\pi f_\pi\sim1\ \mathrm{GeV}$ and below integrated-out heavy-quark masses.
+Validity: momenta/masses well below $\sim4\pi f_\pi\sim3.2676\times10^{-20}$ and below integrated-out heavy-quark masses.
 
 ### 2. Integrating out heavy quarks
 At each heavy quark mass $m_Q$ the flavour is removed, $\alpha_s$ is matched continuously, and $b_0$ increases by $\tfrac23$ per removed flavour. Loop effects generate higher-dimension operators suppressed by $1/m_Q^2$, such as the dipoles
@@ -28,13 +28,13 @@ $$
 \frac{C_{f\gamma}}{m_Q}\bar f\sigma^{\mu\nu}F_{\mu\nu}f
 +\frac{C_{fg}}{m_Q}\bar f\sigma^{\mu\nu}G^a_{\mu\nu}T^af.
 $$
-At one loop in matching, $\alpha_s^{(N_f-1)}=\alpha_s^{(N_f)}+O(\alpha_s^2)$; $\alpha$ also matches across charged thresholds.
+At one loop in matching, $\alpha_s^{(N_f-1)}=\alpha_s^{(N_f)}+O(\alpha_s^2)$; $2\pi\alpha_u$ also matches across charged thresholds.
 
 ### 3. Euler–Heisenberg
 Below the electron mass, integrating out the electron gives
 $$
 \mathcal L_{\mathrm{EH}}
-=\frac{2\alpha^2}{45m_e^4}\left[(E^2-B^2)^2+7(\mathbf E\cdot\mathbf B)^2\right].
+=\frac{2(2\pi\alpha_u)^{2}}{45m_e^4}\left[(E^2-B^2)^2+7(\mathbf E\cdot\mathbf B)^2\right].
 $$
 This is dimension eight, suppressed by $m_e^{-4}$, and arises from the one-loop electron box. It describes vacuum birefringence, light-by-light scattering and Delbrück scattering. It contains no photon mass term and no electron–photon coupling (the electron is gone).
 
@@ -56,7 +56,7 @@ No scalar, weak boson, neutrino or CKM entry appears at any level of the chain.
 
 ### 6. Additional review points
 - Below $\Lambda_{\mathrm{QCD}}$, chiral perturbation theory describes colour-singlet mesons with the photon as an external gauge field.
-- The charge matrix on light quarks is not proportional to the identity, so electromagnetism breaks vector flavour symmetry and shifts charged-meson masses by $O(\alpha)$.
+- The charge matrix on light quarks is not proportional to the identity, so electromagnetism breaks vector flavour symmetry and shifts charged-meson masses by $O(2\pi\alpha_u)$.
 - Below the electron mass, the electron is integrated out and the photon theory becomes the Euler–Heisenberg effective Lagrangian.
 - At each fermion threshold the effective couplings are matched so physical amplitudes are continuous.
 - Low-energy constants in the meson theory are non-perturbative inputs; heavy-fermion matching is perturbative when the fermion is heavy compared with the external scale.
@@ -68,7 +68,7 @@ The full article derives the chiral symmetry breaking pattern with the photon, w
 
 ### 7. Key checks and limits
 
-**Derivation snapshot.** In the massless three-flavour limit the colour sector has chiral symmetry $\mathrm{SU}(3)_L\times\mathrm{SU}(3)_R$, broken spontaneously by the quark condensate to the diagonal vector group and producing eight pseudoscalar mesons. The photon couples through the charge matrix $Q=\mathrm{diag}(+2/3,-1/3,-1/3)$ on the light quarks; because this matrix is not proportional to the identity, electromagnetism breaks the vector flavour symmetry explicitly and gives charged pions and kaons a Coulomb mass shift proportional to $\alpha$.
+**Derivation snapshot.** In the massless three-flavour limit the colour sector has chiral symmetry $\mathrm{SU}(3)_L\times\mathrm{SU}(3)_R$, broken spontaneously by the quark condensate to the diagonal vector group and producing eight pseudoscalar mesons. The photon couples through the charge matrix $Q=\mathrm{diag}(+2/3,-1/3,-1/3)$ on the light quarks; because this matrix is not proportional to the identity, electromagnetism breaks the vector flavour symmetry explicitly and gives charged pions and kaons a Coulomb mass shift proportional to $2\pi\alpha_u$.
 
 **Counting check.** Below $\Lambda_{\mathrm{QCD}}$ the degrees of freedom are colour-singlet mesons plus the photon; below $m_e$ the electron is integrated out and the photon Lagrangian gains Euler–Heisenberg operators. The matching conditions ensure continuity at each threshold.
 
@@ -78,7 +78,7 @@ The full article derives the chiral symmetry breaking pattern with the photon, w
 **Place in the category.** The matching uses The Threshold Scales and the running of The Running of the Two Couplings. The decoupling corner is The Decoupling Corner. The parent limits are obtained by setting the other coupling to zero, and the boundary statements above identify which fields and parameters are deleted.
 
 ## Five-Sentence Summary
-Below the QCD scale the category is described by chiral perturbation theory of the pseudoscalar mesons coupled to the photon through $[Q,U]$. The Wess–Zumino–Witten term, fixed by $N_c=3$ and the axial anomaly, gives the $\pi^0\gamma\gamma$ coupling. Heavy quarks are integrated out at their masses with continuous $\alpha_s$ matching and suppressed dipole operators. Below the electron mass the photon becomes the Euler–Heisenberg theory with coefficients $\propto\alpha^2/m_e^4$. No scalar, weak, neutrino or CKM content occurs in any effective description.
+Below the QCD scale the category is described by chiral perturbation theory of the pseudoscalar mesons coupled to the photon through $[Q,U]$. The Wess–Zumino–Witten term, fixed by $N_c=3$ and the axial anomaly, gives the $\pi^0\gamma\gamma$ coupling. Heavy quarks are integrated out at their masses with continuous $\alpha_s$ matching and suppressed dipole operators. Below the electron mass the photon becomes the Euler–Heisenberg theory with coefficients $\propto(2\pi\alpha_u)^{2}/m_e^4$. No scalar, weak, neutrino or CKM content occurs in any effective description.
 
 ## The One-Sentence Version
 The effective-theory chain runs from full QCD+QED through heavy-quark thresholds and chiral perturbation theory with the photon to the Euler–Heisenberg photon theory.

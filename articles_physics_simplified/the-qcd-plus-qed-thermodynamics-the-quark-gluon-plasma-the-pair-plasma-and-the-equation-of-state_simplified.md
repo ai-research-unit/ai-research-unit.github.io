@@ -23,7 +23,7 @@ p=\frac{\pi^2}{90}g_*T^4,\qquad
 \varepsilon=3p=\frac{\pi^2}{30}g_*T^4,\qquad
 s=\frac{4p}{T}.
 $$
-Interactions modify this via the QCD trace anomaly (running of $g_s$, quark masses) near the confinement crossover $T_c\sim150\text{--}160\ \mathrm{MeV}$ and via QED plasma screening ($\alpha$ corrections).
+Interactions modify this via the QCD trace anomaly (running of $g_s$, quark masses) near the confinement crossover $T_c\sim4.9014\times10^{-21}\text{--}5.2282\times10^{-21}$ and via QED plasma screening ($\alpha$ corrections).
 
 ### 3. Quark–gluon plasma
 For $T\gtrsim\Lambda_{\mathrm{QCD}}$, quarks and gluons are deconfined and chiral symmetry is restored; the transition with physical light quark masses is a crossover. The photon is screened with a Debye mass $m_D^2\sim e^2\sum N_cQ_f^2\,\partial n/\partial\mu$; quarks and charged leptons contribute, neutrinos would not (absent).
@@ -67,10 +67,10 @@ The full article counts the relativistic degrees of freedom, writes the ideal-ga
 **Place in the category.** The thermodynamic content follows from the species count in The Content and Coefficients and the fluid description in The Fluid of QCD+QED. The photon gas limit is in The Photon Gas and the Pair Plasma. The parent limits are obtained by setting the other coupling to zero, and the boundary statements above identify which fields and parameters are deleted.
 
 ## Five-Sentence Summary
-The high-temperature massless content is $18$ bosonic and $84$ fermionic degrees of freedom, giving $g_*=91.5$. The quark–gluon plasma exists above $T_c\sim150\text{--}160\ \mathrm{MeV}$ with interactions described by the trace anomaly and QED screening. Near $T\sim m_e$ an electron–positron–photon pair plasma has $g_*=5.5$, and below $m_e$ the pairs annihilate leaving a photon gas with $g_*=2$. Chemical potentials enforce charge neutrality and conserve quark and lepton numbers. No weak, scalar or neutrino transition occurs.
+The high-temperature massless content is $18$ bosonic and $84$ fermionic degrees of freedom, giving $g_*=91.5$. The quark–gluon plasma exists above $T_c\sim4.9014\times10^{-21}\text{--}5.2282\times10^{-21}$ with interactions described by the trace anomaly and QED screening. Near $T\sim m_e$ an electron–positron–photon pair plasma has $g_*=5.5$, and below $m_e$ the pairs annihilate leaving a photon gas with $g_*=2$. Chemical potentials enforce charge neutrality and conserve quark and lepton numbers. No weak, scalar or neutrino transition occurs.
 
 ## The One-Sentence Version
-The QCD+QED equation of state counts $g_*=91.5$ at high temperature, crosses the QCD confinement transition near $150\text{--}160\ \mathrm{MeV}$, passes through an $e^\pm\gamma$ pair plasma with $g_*=5.5$, and ends as a photon gas with $g_*=2$.
+The QCD+QED equation of state counts $g_*=91.5$ at high temperature, crosses the QCD confinement transition near $4.9014\times10^{-21}\text{--}5.2282\times10^{-21}$, passes through an $e^\pm\gamma$ pair plasma with $g_*=5.5$, and ends as a photon gas with $g_*=2$.
 
 ## What This Simplification Omits
 The interaction measure and lattice details, the Debye screening formula, the Boltzmann-suppressed pair density and freeze-out, and the full equation-of-state table are compressed. The full article contains the table and the checks.

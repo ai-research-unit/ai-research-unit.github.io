@@ -344,7 +344,7 @@ with $R_0 = Z\,ic\rho = i\rho/\epsilon = \mathrm{Sc}(Z\,\tilde J_{\Phi})$, $\vec
 For a point charge $ϙ$ at the origin, the four-current is $\tilde J_{\Phi} = i c ϙ\,\delta(\vec r)\,e_t$, so the source is $Z\,\tilde{J}_{\Phi} = i ϙ/\epsilon\,\delta(\vec r)\,e_t$, and the solution is
 
 $$
-\tilde{F}(\vec r) = \frac{i ϙ\,\vec u_x}{4\pi\epsilon\,\|\vec r\|^2},
+\tilde{F}(\vec r) = \frac{i ϙ\,\vec u_x}{\epsilon\,\|\vec r\|^2},
 \qquad
 \vec u_x = \frac{\vec r}{\|\vec r\|},
 $$
@@ -837,7 +837,7 @@ This is the natural generalization of the $i r'_t$ structure. The electromagneti
 3. **The symbol.** The eigenvalues $0,\pm|\vec\zeta|$ of $\vec F\mapsto i\vec\zeta\times\vec F$ give the determinant $-({\omega}/{c})\bigl(({\omega}/{c})^2-|\vec\zeta|^2\bigr)$, whose zeros are $\omega=0$ and $|\omega|=c|\vec\zeta|$ — one zero where the four standard equations carry two.
 4. **The conservation law.** $\mathrm{Sc}((\tilde\nabla_\Phi)^{\natural}\tilde J_{\Phi})=-i\partial(ic\rho)/\partial r'_t+\mathrm{div}\,\vec J=c\,\partial\rho/\partial r'_t+\mathrm{div}\,\vec J$, since $i\cdot i=-1$ restores the sign of the time term.
 5. **The retarded kernel.** $\tilde\nabla_\Phi\tilde G_{\Phi,\tilde\nabla_\Phi}=(\tilde\nabla_\Phi(\tilde\nabla_\Phi)^{\natural})G_{\Box_\Phi}=\Box_\Phi G_{\Box_\Phi}e_t=-\delta(\tilde Q)e_t$, with two layers on the cone, $\delta'$ double and $\delta$ single.
-6. **The point charge.** $\tilde J_{\Phi}=icϙ\delta(\vec r)e_t$ gives $Z\tilde J_{\Phi}=iϙ\delta(\vec r)e_t/\epsilon$ and $\tilde F=iϙ\vec u_x/(4\pi\epsilon\|\vec r\|^2)$, falling as $\|\vec r\|^{-2}$.
+6. **The point charge.** $\tilde J_{\Phi}=icϙ\delta(\vec r)e_t$ gives $Z\tilde J_{\Phi}=iϙ\delta(\vec r)e_t/\epsilon$ and $\tilde F=iϙ\vec u_x/(\epsilon\|\vec r\|^2)$, falling as $\|\vec r\|^{-2}$.
 7. **The gauge shift.** $\tilde A_{\Phi}\mapsto\tilde A_{\Phi}-\tilde\nabla_\Phi\Gamma$ leaves $\tilde F$ fixed because $(\tilde\nabla_\Phi)^{\natural}\tilde\nabla_\Phi\Gamma=\Box_\Phi\Gamma$ is scalar, and moves $S\mapsto S-\Box_\Phi\Gamma$: one scalar function of freedom.
 8. **The Lorenz condition.** $S=-i\partial(i\,a'_t)/\partial r'_t+\mathrm{div}\,\vec A=\partial a'_t/\partial r'_t+\mathrm{div}\,\vec A=\frac{1}{c}\partial\xi_{\mathrm{scp}}/\partial r'_t+\mathrm{div}\,\vec A$.
 9. **The energy density.** $\tilde F\tilde F^{*}=(i\vec E-c\vec B)(-i\vec E-c\vec B)=\vec E^2+c^2\mu^2\vec H^2$, the cross terms cancelling, and $\tfrac{\epsilon}{2}$ of it is $\tfrac12(\epsilon\vec E^2+\mu\vec H^2)$ because $\epsilon c^2\mu^2=\mu$.

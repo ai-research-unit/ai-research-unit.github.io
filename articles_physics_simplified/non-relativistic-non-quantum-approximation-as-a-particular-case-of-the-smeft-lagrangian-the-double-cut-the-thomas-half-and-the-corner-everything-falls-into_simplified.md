@@ -5,7 +5,7 @@
 
 **Claim.** This band is the Standard Model's composite corner, the only corner defined as an ordered composition — $\varepsilon_{\mathrm{cls}}\to0$ first, then $v\to0$ — and that order is the content: the first move leaves a classical spinning particle and the second expands it into $H=\frac{p^{2}}{2m}+V(r)+\frac{1}{2m^{2}}\frac1r\frac{dV}{dr}\mathbf L\cdot\mathbf S$, whose spin–orbit term is the Thomas half.
 
-**Symbols:** $h$ the quantum of action (the algebra carries no $\frac{1}{2\pi}$ to set to zero, so the cut is a two-parameter truncation $\epsilon$ for amplitude and $\tanh\theta_{\mathrm{rap}}$ for velocity); $\bar{\tilde\Xi}(i\sum_\mu\varepsilon_\mu\mathbf D-m)\tilde\Xi$ the fermion row with $\mathbf{g}_\mu$ the Dirac matrices, $D_\mu$ the covariant derivative, $\varepsilon=(1,-1,-1,-1)$; $\mathbf p$ momentum, $m$ mass, $V(r)$ potential, $\mathbf L$ orbital angular momentum, $\mathbf S$ spin; $\mathbf A$ vector potential, $A_0$ scalar potential, $\vec B$ magnetic field; $g$ the gyromagnetic ratio, $\mu_B=e/(4\pi\nu_{m_e})$ the Bohr magneton; $a_e$ the anomalous moment; $\alpha$ the fine-structure constant.
+**Symbols:** $h$ the quantum of action (the algebra carries no $\frac{1}{2\pi}$ to set to zero, so the cut is a two-parameter truncation $\epsilon$ for amplitude and $\tanh\theta_{\mathrm{rap}}$ for velocity); $\bar{\tilde\Xi}(i\sum_\mu\varepsilon_\mu\mathbf D-m)\tilde\Xi$ the fermion row with $\mathbf{g}_\mu$ the Dirac matrices, $D_\mu$ the covariant derivative, $\varepsilon=(1,-1,-1,-1)$; $\mathbf p$ momentum, $m$ mass, $V(r)$ potential, $\mathbf L$ orbital angular momentum, $\mathbf S$ spin; $\mathbf A$ vector potential, $A_0$ scalar potential, $\vec B$ magnetic field; $g$ the gyromagnetic ratio, $\mu_B=e/(4\pi\nu_{m_e})$ the Bohr magneton; $a_e$ the anomalous moment; $2\pi\alpha_u$ the fine-structure constant.
 
 ## The Load-Bearing Ideas
 
@@ -40,7 +40,7 @@ The magnitude is imported: one Bohr magneton, $\mu_B=e/(4\pi\nu_{m_e})$, is not 
 
 ### 6. Four refusals and the error budget
 
-The category cannot produce the Lamb shift or $a_e$ (both need a loop, absent at every order, the degeneracy being a property of the exact relativistic spectrum, and $g=2$ exactly means the fine structure is off by a relative $\alpha/2\pi$), the antiparticle or pair creation (the small component is gone), radiation or a propagating magnetic field (the gauge sector is electrostatic), and no interference or phase information of the quantum kind, nor any scale for a quantised number. All four are consequences of two cuts, the smallest refusal list in the section.
+The category cannot produce the Lamb shift or $a_e$ (both need a loop, absent at every order, the degeneracy being a property of the exact relativistic spectrum, and $g=2$ exactly means the fine structure is off by a relative $\alpha_u$), the antiparticle or pair creation (the small component is gone), radiation or a propagating magnetic field (the gauge sector is electrostatic), and no interference or phase information of the quantum kind, nor any scale for a quantised number. All four are consequences of two cuts, the smallest refusal list in the section.
 
 | Source | Size in hydrogen |
 | --- | --- |

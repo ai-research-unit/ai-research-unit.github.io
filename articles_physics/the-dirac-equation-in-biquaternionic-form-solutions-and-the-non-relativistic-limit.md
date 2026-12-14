@@ -266,7 +266,7 @@ $$
 \boxed{\;g=2\;}
 $$
 
-The factor is not put in by hand: it is the coefficient $1/2m$ that the elimination produced, and the elimination is the one the mass term of the biquaternionic equation allows. For the electron $ϙ=-e$ and $\vec\mu_e=-\frac{e}{m_e}\vec S=-g\frac{e}{2m_e}\vec S$ with $g=2$, of magnitude one Bohr magneton $\mu_B=e\dfrac{1}{4\pi\nu_{m_e}}$ at $S_z=\frac{1}{4\pi}$. The observed value differs from $2$ by the anomalous part $a=(g-2)/2\approx\alpha/2\pi$, a radiative correction outside the classical equation treated here.
+The factor is not put in by hand: it is the coefficient $1/2m$ that the elimination produced, and the elimination is the one the mass term of the biquaternionic equation allows. For the electron $ϙ=-e$ and $\vec\mu_e=-\frac{e}{m_e}\vec S=-g\frac{e}{2m_e}\vec S$ with $g=2$, of magnitude one Bohr magneton $\mu_B=e\dfrac{1}{4\pi\nu_{m_e}}$ at $S_z=\frac{1}{4\pi}$. The observed value differs from $2$ by the anomalous part $a=(g-2)/2\approx\alpha_u$, a radiative correction outside the classical equation treated here.
 
 Here $1/(2\pi\nu_{m_e})=\frac{1}{2\pi m_e}$ is the electron mass length.
 

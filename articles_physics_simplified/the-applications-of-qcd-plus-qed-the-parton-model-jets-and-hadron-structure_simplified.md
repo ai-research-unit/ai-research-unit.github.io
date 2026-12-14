@@ -23,7 +23,7 @@ $$
 \qquad
 \sum_{f=u,d,s}\int_0^1dx\,(q_f-\bar q_f)=N_{\mathrm{valence}},
 $$
-with $N_{\mathrm{valence}}=3$ for a nucleon. They evolve with $Q^2$ through DGLAP splitting functions built from the quark–gluon and quark–photon vertices; colour evolution dominates, electromagnetic splitting is an $\alpha$ correction. The gluon carries about half the proton momentum at $Q^2\sim$ few GeV$^2$, though it is probed indirectly.
+with $N_{\mathrm{valence}}=3$ for a nucleon. They evolve with $Q^2$ through DGLAP splitting functions built from the quark–gluon and quark–photon vertices; colour evolution dominates, electromagnetic splitting is an $\alpha_u$ correction. The gluon carries about half the proton momentum at $Q^2\sim$ order $10^{-39}$, though it is probed indirectly.
 
 ### 3. Jets and the $R$-ratio
 Quarks and gluons fragment into collimated colour-singlet hadrons (jets). In $e^+e^-\to\gamma^*\to q\bar q$,
@@ -49,9 +49,9 @@ No $W/Z$ exchange, no neutrino scattering, no CKM-dependent flavour-changing pro
 
 ### 6. Additional review points
 - Parton-model cross sections convolve a hard partonic amplitude with non-perturbative parton distribution and fragmentation functions.
-- Gluon emissions carry $\alpha_s$ and colour factors; photon emissions carry $\alpha$ and charge factors $Q_f$.
+- Gluon emissions carry $\alpha_s$ and colour factors; photon emissions carry $2\pi\alpha_u$ and charge factors $Q_f$.
 - Initial-state colour averaging gives $1/N_c$ or $1/(N_c^2-1)$; final states are summed over colours.
-- Evolution splitting kernels receive both colour and electromagnetic contributions, including mixed kernels proportional to $\alpha\alpha_s$.
+- Evolution splitting kernels receive both colour and electromagnetic contributions, including mixed kernels proportional to $2\pi\alpha_u\alpha_s$.
 - The photon can be an external final state; coloured partons must fragment into colour-singlet hadrons.
 
 ### Why this article is longer than a bare definition
@@ -61,7 +61,7 @@ The full article writes the factorisation convolution, the colour and charge fac
 
 ### 7. Key checks and limits
 
-**Derivation snapshot.** The parton-model cross section is written as a convolution of a hard partonic cross section with parton distribution functions for the initial hadrons and fragmentation functions for the final hadrons. The hard cross section is expanded in $\alpha_s$ and $\alpha$; the colour factors come from traces of $T^a$ and the charge factors from $Q_f$, so a photon emission is suppressed by $\alpha$ relative to a gluon emission by $\alpha/\alpha_s$.
+**Derivation snapshot.** The parton-model cross section is written as a convolution of a hard partonic cross section with parton distribution functions for the initial hadrons and fragmentation functions for the final hadrons. The hard cross section is expanded in $\alpha_s$ and $2\pi\alpha_u$; the colour factors come from traces of $T^a$ and the charge factors from $Q_f$, so a photon emission is suppressed by $2\pi\alpha_u$ relative to a gluon emission by $2\pi\alpha_u/\alpha_s$.
 
 **Counting check.** The hard partonic cross section has colour factors from $\mathrm{Tr}(T^aT^b)=\tfrac12\delta^{ab}$ and charge factors $Q_f$; the distribution functions and fragmentation functions are non-perturbative inputs, not parameters of the Lagrangian.
 

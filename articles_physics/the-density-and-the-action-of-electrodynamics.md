@@ -258,7 +258,7 @@ carries the quantum statement.
 
 **The value.** In the Standard Model $e=g g_{\mathrm Y}/\sqrt{g^{2}+g_{\mathrm Y}^{2}}$, so the charge is derived from
 two couplings. The projection promotes it to primitive: in this category $ϙ$ is the one coupling and its value is
-the measurement's. For the electron $ϙ=-e$ with $e^{2}/(4\pi)=\alpha$, and the sign is the content's, not the
+the measurement's. For the electron $ϙ=-e$ with $e^{2}=\alpha$, and the sign is the content's, not the
 algebra's.
 
 ## The Current and the Stress

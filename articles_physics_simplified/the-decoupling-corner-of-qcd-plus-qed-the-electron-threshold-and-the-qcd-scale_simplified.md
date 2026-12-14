@@ -3,7 +3,7 @@
 ----> <a href="../articles_physics/the-decoupling-corner-of-qcd-plus-qed-the-electron-threshold-and-the-qcd-scale.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** Lowering the energy in QCD+QED, heavy charged fermions decouple at their masses with matching shifts of $\alpha_s$ and $\alpha$, colour confines at $\Lambda_{\mathrm{QCD}}$ into hadrons and chiral perturbation theory, and the electron/positron decouple at $m_e\ll\Lambda_{\mathrm{QCD}}$ into Euler–Heisenberg operators.
+**Claim.** Lowering the energy in QCD+QED, heavy charged fermions decouple at their masses with matching shifts of $\alpha_s$ and $2\pi\alpha_u$, colour confines at $\Lambda_{\mathrm{QCD}}$ into hadrons and chiral perturbation theory, and the electron/positron decouple at $m_e\ll\Lambda_{\mathrm{QCD}}$ into Euler–Heisenberg operators.
 
 ## The Load-Bearing Ideas
 
@@ -13,17 +13,17 @@ $$
 \mathcal L_{\mathrm{eff}}^{(<M)}
 =\mathcal L_{\mathrm{light}}+\sum_{d>4}\frac{c_d^{(d)}}{M^{d-4}}\mathcal O_d,
 $$
-with matching at $\mu\sim M$ and RG evolution of the coefficients. For QCD+QED the matching shifts the couplings and changes the beta functions because the heavy species no longer contributes: removing a heavy quark changes $b_0$ by $+\tfrac23$ and $b_{\mathrm{em}}$ by $-\tfrac43N_cQ_q^2$; removing a charged lepton changes $b_{\mathrm{em}}$ by $-\tfrac43$ and leaves $b_0$ unchanged. The finite matching term for a heavy fermion is $[1+\alpha/(6\pi)\ln(\mu/M)+\cdots]$.
+with matching at $\mu\sim M$ and RG evolution of the coefficients. For QCD+QED the matching shifts the couplings and changes the beta functions because the heavy species no longer contributes: removing a heavy quark changes $b_0$ by $+\tfrac23$ and $b_{\mathrm{em}}$ by $-\tfrac43N_cQ_q^2$; removing a charged lepton changes $b_{\mathrm{em}}$ by $-\tfrac43$ and leaves $b_0$ unchanged. The finite matching term for a heavy fermion is $[1+2\pi\alpha_u/(6\pi)\ln(\mu/M)+\cdots]$.
 
 ### 2. The thresholds
 Approximate masses (heavy to light):
 $$
-m_t\simeq173\ \mathrm{GeV},\ m_b\simeq4.2\ \mathrm{GeV},\ m_\tau\simeq1.78\ \mathrm{GeV},\ m_c\simeq1.3\ \mathrm{GeV},
+m_t\simeq5.653\times10^{-18},\ m_b\simeq1.3724\times10^{-19},\ m_\tau\simeq5.8164\times10^{-20},\ m_c\simeq4.2479\times10^{-20},
 $$
 $$
-m_\mu\simeq105\ \mathrm{MeV},\ m_s\simeq93\ \mathrm{MeV},\ m_e\simeq0.511\ \mathrm{MeV},\ m_u,m_d\sim(2\text{--}5)\ \mathrm{MeV},
+m_\mu\simeq3.431\times10^{-21},\ m_s\simeq3.0389\times10^{-21},\ m_e\simeq1.6698\times10^{-23},\ m_u,m_d\sim(6.5353\times10^{-23}\text{--}1.6338\times10^{-22}),
 $$
-with $\Lambda_{\mathrm{QCD}}\sim200\ \mathrm{MeV}$ (scheme-dependent) and the hierarchy
+with $\Lambda_{\mathrm{QCD}}\sim6.5353\times10^{-21}$ (scheme-dependent) and the hierarchy
 $$
 m_e\ll\Lambda_{\mathrm{QCD}}\lesssim m_s,m_\mu<m_c,m_\tau<m_b<m_t.
 $$
@@ -47,7 +47,7 @@ No $W/Z$, Higgs or neutrino thresholds; no CKM mixing; only the nine charged-fer
 ### 6. Additional review points
 - Heavy fields decouple below their masses, leaving local operators suppressed by inverse powers of the heavy mass.
 - Below the QCD scale, quarks and gluons are replaced by colour-singlet hadrons; this matching is non-perturbative and its low-energy constants are inputs.
-- Below $m_e\simeq0.511$ MeV the electron and positron are integrated out, giving Euler–Heisenberg operators proportional to $\alpha^2/m_e^4$.
+- Below $m_e\simeq1.6698\times10^{-23}$ the electron and positron are integrated out, giving Euler–Heisenberg operators proportional to $(2\pi\alpha_u)^{2}/m_e^4$.
 - Thresholds are well separated with $m_e\ll\Lambda_{\mathrm{QCD}}$ and heavier fermion masses above the QCD scale.
 - The photon remains as the external gauge field across all thresholds, and no weak threshold exists because the weak sector is deleted.
 

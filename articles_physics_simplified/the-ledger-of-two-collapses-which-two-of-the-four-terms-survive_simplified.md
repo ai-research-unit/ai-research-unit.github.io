@@ -3,7 +3,7 @@
 ----> <a href="../articles_physics/the-ledger-of-two-collapses-which-two-of-the-four-terms-survive.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** The double limit $\varepsilon_{\mathrm{cls}}\to0$ then $v\to0$ keeps two of the interaction's four structures — the Coulomb term and the $v^{2}$ current–current combination — loses the charge–current term and merges the longitudinal current–current into the Coulomb correction. The remainder is the exact spin label $\frac12$ and $(Z\alpha)^{4}=2.8\times10^{-9}$.
+**Claim.** The double limit $\varepsilon_{\mathrm{cls}}\to0$ then $v\to0$ keeps two of the interaction's four structures — the Coulomb term and the $v^{2}$ current–current combination — loses the charge–current term and merges the longitudinal current–current into the Coulomb correction. The remainder is the exact spin label $\frac12$ and $(2\pi Z\alpha_u)^{4}=2.8\times10^{-9}$.
 
 $$
 \boxed{\;
@@ -18,7 +18,7 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 
 ### 1. Two collapses, in a fixed order
 
-$\varepsilon_{\mathrm{cls}}\to0$ changes the content: the loop goes, the pair channel closes, coefficients lose their $\alpha$ series. $v\to0$ changes the representation: the small component goes, the field becomes two-component. The two do not commute in their bookkeeping. Taken in the corpus's order — classical first — the coefficients are exactly one, so the ledger is purely classical and its remainder is $(Z\alpha)^{4}$ rather than an $\alpha/\pi$ series.
+$\varepsilon_{\mathrm{cls}}\to0$ changes the content: the loop goes, the pair channel closes, coefficients lose their $2\pi\alpha_u$ series. $v\to0$ changes the representation: the small component goes, the field becomes two-component. The two do not commute in their bookkeeping. Taken in the corpus's order — classical first — the coefficients are exactly one, so the ledger is purely classical and its remainder is $(2\pi Z\alpha_u)^{4}$ rather than an $2\alpha_u$ series.
 
 ### 2. The four structures
 
@@ -43,7 +43,7 @@ the Galilean-invariant $v^{2}$ interaction. Its force law is Newton's with the C
 ### 4. The two remainders
 
 - **The exact one.** The spin label $\frac12$. The two-component field is a spin-$\frac12$ field, the representation is unchanged by either collapse, and nothing in the double limit renormalises the label. It is the ledger's only exact entry.
-- **The series one.** $(Z\alpha)^{4}=2.8\times10^{-9}$ relative to $m_e$, i.e. $4.74\times10^{-32}$: the next relativistic order, which the $v^{2}$ truncation omits. The corner is the natural home of the classical fine structure and not of the Lamb shift.
+- **The series one.** $(2\pi Z\alpha_u)^{4}=2.8\times10^{-9}$ relative to $m_e$, i.e. $4.74\times10^{-32}$: the next relativistic order, which the $v^{2}$ truncation omits. The corner is the natural home of the classical fine structure and not of the Lamb shift.
 
 ### 5. What the corner can be asked
 
@@ -64,7 +64,7 @@ The two survivors are not of one order: Coulomb is order $1$ and the current–c
 
 ### 7. The remainder
 
-The omitted terms are $v^{4}$, and in a Coulomb bound state they are $(Z\alpha)^{4}m_e=2.8\times10^{-9}$. The corner's accuracy is a series' next term and not a coefficient's mistake.
+The omitted terms are $v^{4}$, and in a Coulomb bound state they are $(2\pi Z\alpha_u)^{4}m_e=2.8\times10^{-9}$. The corner's accuracy is a series' next term and not a coefficient's mistake.
 
 ## What the Article Does Not Claim
 
@@ -78,12 +78,12 @@ The omitted terms are $v^{4}$, and in a Coulomb bound state they are $(Z\alpha)^
 1. The composite corner is $\varepsilon_{\mathrm{cls}}\to0$ followed by $v\to0$, and the order fixes the remainder as classical.
 2. Of the four interaction structures at order $v^{2}$, the Coulomb and the current–current combination survive.
 3. The charge–current term is odd and vanishes; the longitudinal current–current merges into the Coulomb correction.
-4. The remainder is the exact spin label $\frac12$ and the series $(Z\alpha)^{4}=2.8\times10^{-9}$.
+4. The remainder is the exact spin label $\frac12$ and the series $(2\pi Z\alpha_u)^{4}=2.8\times10^{-9}$.
 5. The corner can be asked for the classical fine structure and not for anything that needs a retarded field.
 
 ## One-Sentence Version
 
-The two collapses keep the Coulomb and Darwin interaction terms, delete the charge–current term, merge the longitudinal current–current term, and leave an exact spin label $\frac12$ with a $(Z\alpha)^{4}$ error.
+The two collapses keep the Coulomb and Darwin interaction terms, delete the charge–current term, merge the longitudinal current–current term, and leave an exact spin label $\frac12$ with a $(2\pi Z\alpha_u)^{4}$ error.
 
 ## What This Simplification Omits
 

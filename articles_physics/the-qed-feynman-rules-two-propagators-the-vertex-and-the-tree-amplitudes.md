@@ -47,7 +47,7 @@ form and states the counting once.
 rules are the category's tree.
 
 **Standing.** The metric is $\delta_{\imath\jmath}$ with four $+1$, the weight is $\varepsilon=(1,-1,-1,-1)$, the
-charge is $ϙ$ with $ϙ^{2}/(4\pi)=\alpha\approx1/137.036$, and the action enters only through the angle
+charge is $ϙ$ with $ϙ^{2}/(4\pi)=\alpha_u\approx1/861.023$, and the action enters only through the angle
 $\theta=2\pi S$. The charge matrix is $Q=\mathrm{diag}(\tfrac23,\tfrac23,\tfrac23;-\tfrac13,-\tfrac13,-\tfrac13;-1,-1,-1)$,
 with the neutrinos' zero entries omitted.
 
@@ -143,10 +143,10 @@ the longitudinal pieces dropping against the conserved current.
 $$
 \mathrm{tr}\,\mathbf 1=4,\qquad
 \mathrm{tr}\,\bigl(iL_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}\,iL_{e_{\nu}}R_{\vec e_{\mathrm{spt}(\nu)}}\bigr)=4\varepsilon_\mu\delta_{\mu\nu},\qquad
-\mathrm{tr}\,\bigl(iL_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}\,iL_{e_{\nu}}R_{\vec e_{\mathrm{spt}(\nu)}}\,iL_{e_{\alpha}}R_{\vec e_{\mathrm{spt}(\alpha)}}\,iL_{e_{\beta}}R_{\vec e_{\mathrm{spt}(\beta)}}\bigr)
-=4\bigl(\varepsilon_\mu\delta_{\mu\nu}\varepsilon_\alpha\delta_{\alpha\beta}
--\varepsilon_\mu\delta_{\mu\alpha}\varepsilon_\nu\delta_{\nu\beta}
-+\varepsilon_\mu\delta_{\mu\beta}\varepsilon_\nu\delta_{\nu\alpha}\bigr),
+\mathrm{tr}\,\bigl(iL_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}\,iL_{e_{\nu}}R_{\vec e_{\mathrm{spt}(\nu)}}\,iL_{e_{2\pi\alpha_u}}R_{\vec e_{\mathrm{spt}(2\pi\alpha_u)}}\,iL_{e_{\beta}}R_{\vec e_{\mathrm{spt}(\beta)}}\bigr)
+=4\bigl(\varepsilon_\mu\delta_{\mu\nu}\varepsilon_2\pi\alpha_u\delta_{2\pi\alpha_u\beta}
+-\varepsilon_\mu\delta_{\mu2\pi\alpha_u}\varepsilon_\nu\delta_{\nu\beta}
++\varepsilon_\mu\delta_{\mu\beta}\varepsilon_\nu\delta_{\nu2\pi\alpha_u}\bigr),
 $$
 
 with every odd trace zero. The $4$ is the spinor dimension and the reason a closed loop is a trace of a $4\times4$
@@ -161,8 +161,8 @@ $S_{\mu\nu}q_\nu$ term, so the tree-level magnetic moment is the Dirac one, $g=2
 $F_2(q^{2})$ would be a second structure, and at dimension four the list has none: the Pauli term
 $\bar{\tilde{Ξ}}S_{\mu\nu}F_{\mu\nu}\tilde{Ξ}$ is dimension five, with a coefficient of inverse mass, and
 [The Census Rule](the-census-rule-of-electrodynamics-one-charge-matrix-and-the-four-term-list.html) puts it in the
-tower. The one-loop correction generates it anyway, $F_2(0)=\alpha/2\pi$, so
-$g-2=\alpha/\pi=0.0023193$; that number is not in this table, and
+tower. The one-loop correction generates it anyway, $F_2(0)=\alpha_u$, so
+$g-2=2\alpha_u=0.0023193$; that number is not in this table, and
 [The Anomalous Magnetic Moment](the-one-loop-coefficient-of-electrodynamics-vacuum-polarisation-the-vertex-and-the-running.html) computes it.
 
 ## The Second Vertex
@@ -242,16 +242,16 @@ the last equality using $t=-s(1-\cos\theta)/2$, $u=-s(1+\cos\theta)/2$, so that
 $t^{2}+u^{2}=s^{2}(1+\cos^{2}\theta)/2$.
 
 **The cross section.** With $\mathrm d\sigma/\mathrm d\Omega=\overline{\lvert\mathcal M\rvert^{2}}/(64\pi^{2}s)$ and
-$ϙ^{4}=16\pi^{2}\alpha^{2}$,
+$ϙ^{4}=16\pi^{2}(2\pi\alpha_u)^{2}$,
 
 $$
-\frac{\mathrm d\sigma}{\mathrm d\Omega}=\frac{\alpha^{2}}{4s}\bigl(1+\cos^{2}\theta\bigr),
+\frac{\mathrm d\sigma}{\mathrm d\Omega}=\frac{(2\pi\alpha_u)^{2}}{4s}\bigl(1+\cos^{2}\theta\bigr),
 \qquad
-\sigma=\frac{4\pi\alpha^{2}}{3s},
+\sigma=\frac{16\pi^3\alpha_u^{2}}{3s},
 $$
 
 and the total into all the charged species multiplies by $\sum_fQ_f^{2}=14/3$,
-$56\pi\alpha^{2}/(9s)$.
+$56\pi(2\pi\alpha_u)^{2}/(9s)$.
 
 **Why this example.** It has one diagram, no identical-fermion sign and no photon in the final state, so the
 structure is visible without the bookkeeping. The other four add one diagram, one sign or one polarisation sum.
@@ -268,7 +268,7 @@ i\mathcal M=-ϙ^{2}\,\epsilon^{*}_{\mu}(k')\epsilon_{\nu}(k)\;
 $$
 
 and its spin-summed square is the Klein–Nishina cross section. At low energy it reduces to the Thomson value
-$\sigma_{\mathrm T}=8\pi r_e^{2}/3$ with $r_e=ϙ^{2}/(4\pi m)$; numerically $r_e=\alpha/m=6.96\times10^{19}$ and
+$\sigma_{\mathrm T}=8\pi r_e^{2}/3$ with $r_e=ϙ^{2}/(4\pi m)$; numerically $r_e=2\pi\alpha_u/m=6.96\times10^{19}$ and
 $\sigma_{\mathrm T}=4.05\times10^{40}$. [Thomson and Compton Scattering](the-tree-amplitudes-of-qed-compton-bhabha-moller-and-pair-annihilation.html)
 carries the polarisation algebra.
 
@@ -285,7 +285,7 @@ the sign of the interference term between the two channels.
 non-relativistic reduction is the Rutherford formula,
 
 $$
-\frac{\mathrm d\sigma}{\mathrm d\Omega}=\frac{(Z\alpha)^{2}}{16E_{\mathrm{kin}}^{2}\sin^{4}(\theta/2)},
+\frac{\mathrm d\sigma}{\mathrm d\Omega}=\frac{(2\pi Z\alpha_u)^{2}}{16E_{\mathrm{kin}}^{2}\sin^{4}(\theta/2)},
 $$
 
 multiplied for a spin-$\tfrac12$ electron by the Mott factor $1-v^{2}\sin^{2}(\theta/2)$.
@@ -333,7 +333,7 @@ at the order it is written.
 **The boundary.** A reader who uses these rules at a loop and finds a divergence has used them outside their order.
 The divergence is the regulator slot's subject, and the counterterms are not in this table.
 
-**The three numbers the table does not contain.** The running of $\alpha$, the anomalous moment $g-2=\alpha/\pi$, and
+**The three numbers the table does not contain.** The running of $2\pi\alpha_u$, the anomalous moment $g-2=2\alpha_u$, and
 the Uehling correction to the Coulomb potential are all one-loop; each is a correction to a line or a vertex this
 table fixes at tree, and none of them is a new rule.
 
@@ -350,9 +350,9 @@ table fixes at tree, and none of them is a new rule.
 9. The Møller amplitude. $t$ and $u$ with the relative minus.
 10. The crossing. One function, five processes, one coupling.
 11. The muon-pair amplitude. $s$-channel only; $\sum\lvert\mathcal M\rvert^{2}=8ϙ^{4}(t^{2}+u^{2})/s^{2}$.
-12. The averaged square. $ϙ^{4}(1+\cos^{2}\theta)$; $\mathrm d\sigma/\mathrm d\Omega=\alpha^{2}(1+\cos^{2}\theta)/(4s)$.
-13. The rate. $\sigma=4\pi\alpha^{2}/(3s)$; $56\pi\alpha^{2}/(9s)$ for all species.
-14. The vertex's moment. Tree $g=2$; one loop $g-2=\alpha/\pi=0.0023193$, outside this table.
+12. The averaged square. $ϙ^{4}(1+\cos^{2}\theta)$; $\mathrm d\sigma/\mathrm d\Omega=(2\pi\alpha_u)^{2}(1+\cos^{2}\theta)/(4s)$.
+13. The rate. $\sigma=16\pi^3\alpha_u^{2}/(3s)$; $56\pi(2\pi\alpha_u)^{2}/(9s)$ for all species.
+14. The vertex's moment. Tree $g=2$; one loop $g-2=2\alpha_u=0.0023193$, outside this table.
 
 ## Summary
 
@@ -380,7 +380,7 @@ pattern with one more diagram, one sign or one polarisation sum.
 | $u(p),\bar u(p)$ | incoming and outgoing fermion spinors |
 | $v(p),\bar v(p)$ | incoming and outgoing antifermion spinors |
 | $\epsilon_\mu(k)$ | the photon polarisation |
-| $r_e$ | $ϙ^{2}/(4\pi m)=\alpha/m$, the classical electron radius |
+| $r_e$ | $ϙ^{2}/(4\pi m)=2\pi\alpha_u/m$, the classical electron radius |
 
 ## Further Reading
 

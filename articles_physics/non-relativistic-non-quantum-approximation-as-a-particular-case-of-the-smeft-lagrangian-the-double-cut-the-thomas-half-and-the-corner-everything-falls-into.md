@@ -37,7 +37,7 @@ The four quadrants of the $(h,\,v)$ plane, and this is the one with both coordin
 
 Two checks fix the row and the column, and the second is the one that matters.
 
-*The column.* No article here carries an $\frac{1}{2\pi}$ anywhere except where a magnitude is imported from the quantum normalization. The anomalous moment is zero by construction, the loop is absent, and the fine structure is off by a relative $\alpha/2\pi$ for exactly that reason.
+*The column.* No article here carries an $\frac{1}{2\pi}$ anywhere except where a magnitude is imported from the quantum normalization. The anomalous moment is zero by construction, the loop is absent, and the fine structure is off by a relative $\alpha_u$ for exactly that reason.
 
 *The row.* No article here uses $\Box_\Phi$. The kinetic operator is $\mathbf p^2/2m$, the field equation for the gauge sector is $\tfrac12(\nabla A_0)^2$, and the position is a three-vector inside the material sector rather than a four-vector on the cone.
 
@@ -150,7 +150,7 @@ Four refusals, and the first two are the same refusals the corner article states
 | Cannot produce | Why |
 |---|---|
 | the Lamb shift | a loop; absent at every order, because the degeneracy it breaks is a property of the exact relativistic spectrum |
-| $a_e$ | a loop; $g=2$ exactly, so the fine structure is off by a relative $\alpha/2\pi$ |
+| $a_e$ | a loop; $g=2$ exactly, so the fine structure is off by a relative $\alpha_u$ |
 | the antiparticle, and pair creation | the small component is gone |
 | radiation, and a propagating magnetic field | the gauge sector is electrostatic |
 

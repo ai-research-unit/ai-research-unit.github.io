@@ -7,11 +7,11 @@
 
 $$
 \boxed{\;
-\Pi(k^{2})\Big|_{k^{2}\gg m^{2}}=\frac{\alpha}{3\pi}\left(\ln\frac{k^{2}}{m^{2}}-\frac53\right),
+\Pi(k^{2})\Big|_{k^{2}\gg m^{2}}=\frac{2\pi\alpha_u}{3\pi}\left(\ln\frac{k^{2}}{m^{2}}-\frac53\right),
 \qquad
-F_2(0)=\frac{\alpha}{2\pi},
+F_2(0)=\alpha_u,
 \qquad
-V_{\mathrm{Uehling}}(r)=-\frac{ϙ^{2}}{4\pi r}\Bigl(1+\frac{\alpha}{4\sqrt{\pi}}\,\frac{e^{-2mr}}{(mr)^{3/2}}+\cdots\Bigr)
+V_{\mathrm{Uehling}}(r)=-\frac{ϙ^{2}}{4\pi r}\Bigl(1+\frac{2\pi\alpha_u}{4\sqrt{\pi}}\,\frac{e^{-2mr}}{(mr)^{3/2}}+\cdots\Bigr)
 \;}
 $$
 
@@ -39,7 +39,7 @@ $$
 and the trace leaves a transverse tensor times a scalar. With $S(p)=i(\mathbf{g}_\mu p_\mu+m)/(p^{2}-m^{2})$ the trace is $4[2p_\mu p_\nu-p_\mu k_\nu-p_\nu k_\mu+g_{\mu\nu}(m^{2}-p^{2}+p\cdot k)]$, and the $p_\mu p_\nu$ term carries the divergence while the rest reorganises, after the shift, into the transverse projector times a scalar; the projector is the only rank-two tensor available that vanishes at $k=0$, so no separate cancellation is needed. Combining the denominators with a parameter $x$, shifting $p\mapsto p+xk$ and dropping the odd term leaves one dimension:
 
 $$
-\Pi(k^{2})=\frac{2\alpha}{\pi}\int_0^{1}\mathrm dx\,x(1-x)
+\Pi(k^{2})=\frac{4\pi\alpha_u}{\pi}\int_0^{1}\mathrm dx\,x(1-x)
 \ln\frac{m^{2}}{m^{2}-k^{2}x(1-x)}.
 $$
 
@@ -51,14 +51,14 @@ $$
 \int_0^1 x(1-x)\ln[x(1-x)]\,\mathrm dx=-\frac{5}{18}.
 $$
 
-The first gives $\frac{\alpha}{3\pi}\ln(k^{2}/m^{2})$ and the second $-\frac{5\alpha}{9\pi}$, which is $-\frac53$ times the first coefficient: the $\frac53$ is a weighted logarithm, not a fitted number. The spectral density is positive, so the imaginary part is positive above threshold and the real part grows with $k^{2}$ — screening, the positive $\beta$ sign read as a finite part. Above the pair threshold
+The first gives $\frac{2\pi\alpha_u}{3\pi}\ln(k^{2}/m^{2})$ and the second $-\frac{10\pi\alpha_u}{9\pi}$, which is $-\frac53$ times the first coefficient: the $\frac53$ is a weighted logarithm, not a fitted number. The spectral density is positive, so the imaginary part is positive above threshold and the real part grows with $k^{2}$ — screening, the positive $\beta$ sign read as a finite part. Above the pair threshold
 
 $$
-\operatorname{Im}\Pi(k^{2})=\frac{\alpha}{3}\Bigl(1+\frac{2m^{2}}{k^{2}}\Bigr)
+\operatorname{Im}\Pi(k^{2})=\frac{2\pi\alpha_u}{3}\Bigl(1+\frac{2m^{2}}{k^{2}}\Bigr)
 \sqrt{1-\frac{4m^{2}}{k^{2}}},\qquad k^{2}>4m^{2},
 $$
 
-vanishing at $k^{2}=4m^{2}$ like the square root of the excess energy and tending to $\frac{\alpha}{3}$ at large $k^{2}$ — the same coefficient in the real logarithm and the asymptotic imaginary constant. Below $2m$ the correction is a small real negative constant; above it the imaginary part is the pair production, the cross section's by the optical theorem. The Fourier transform of the corrected propagator gives the Uehling potential, falling exponentially beyond the Compton wavelength: the coefficient is $\alpha/(4\sqrt{\pi})=1.03\times10^{-3}$, and at $r=1/m$, where $e^{-2}=0.135$, the potential differs from Coulomb by $1.4\times10^{-4}$ — the first quantum correction to a classical force.
+vanishing at $k^{2}=4m^{2}$ like the square root of the excess energy and tending to $\frac{2\pi\alpha_u}{3}$ at large $k^{2}$ — the same coefficient in the real logarithm and the asymptotic imaginary constant. Below $2m$ the correction is a small real negative constant; above it the imaginary part is the pair production, the cross section's by the optical theorem. The Fourier transform of the corrected propagator gives the Uehling potential, falling exponentially beyond the Compton wavelength: the coefficient is $2\pi\alpha_u/(4\sqrt{\pi})=1.03\times10^{-3}$, and at $r=1/m$, where $e^{-2}=0.135$, the potential differs from Coulomb by $1.4\times10^{-4}$ — the first quantum correction to a classical force.
 
 ### 3. The vertex
 
@@ -69,7 +69,7 @@ $$
 \qquad q=p'-p,
 $$
 
-with $F_1(0)=1+\frac{\alpha}{3\pi}(\ln\frac{m}{\mu_{\mathrm{IR}}}+\cdots)$ and $F_2(0)=\frac{\alpha}{2\pi}$. $F_1$ multiplies the structure the tree vertex already has, so it is the charge's correction and its value at $q^{2}=0$ is the wavefunction renormalisation, tied to $Z_2$; $F_2$ multiplies $S_{\mu\nu}q_\nu$, a structure the tree vertex does not have, so its value at $q^{2}=0$ is a new number — which is why the moment is the cleaner test. It is $a=(g-2)/2=\alpha/(2\pi)=1.1614\times10^{-3}$, with the two-loop term $-0.328\,478\,965(\alpha/\pi)^{2}$ smaller by $\alpha/\pi\approx2.3\times10^{-3}$ and the three-loop term smaller again. The infrared logarithm in $F_1$ cancels against bremsstrahlung's when the two are added, by Bloch–Nordsieck, and only the sum has a limit as $\mu_{\mathrm{IR}}\to0$.
+with $F_1(0)=1+\frac{2\pi\alpha_u}{3\pi}(\ln\frac{m}{\mu_{\mathrm{IR}}}+\cdots)$ and $F_2(0)=\alpha_u$. $F_1$ multiplies the structure the tree vertex already has, so it is the charge's correction and its value at $q^{2}=0$ is the wavefunction renormalisation, tied to $Z_2$; $F_2$ multiplies $S_{\mu\nu}q_\nu$, a structure the tree vertex does not have, so its value at $q^{2}=0$ is a new number — which is why the moment is the cleaner test. It is $a=(g-2)/2=\alpha_u=1.1614\times10^{-3}$, with the two-loop term $-0.328\,478\,965(2\alpha_u)^{2}$ smaller by $2\alpha_u\approx2.3\times10^{-3}$ and the three-loop term smaller again. The infrared logarithm in $F_1$ cancels against bremsstrahlung's when the two are added, by Bloch–Nordsieck, and only the sum has a limit as $\mu_{\mathrm{IR}}\to0$.
 
 ### 4. Three structures, three sectors
 
@@ -81,7 +81,7 @@ The bivectors then split by type, and the star sorts them: a rotation-type bivec
 
 **And that is why one correction is absorbed and the other is a prediction.** $F_1$'s correction multiplies the **central** convection structure, and a central correction cannot be told apart from a rescaling of the field, so $Z_2$ absorbs it. $F_2$'s multiplies an **informational** structure, which is not where the kinetic term lives, so nothing absorbs it and it stands as a number. *The charge's correction is absorbable because it is central; the moment's is a prediction because it is not.* The usual "a structure the tree vertex has versus one it does not" is the same statement, and the sectors are what make the two cases visibly different rather than distinguished by inspection.
 
-The sector reading names **which object** the anomaly multiplies. It does not compute the loop and does not fix $\alpha$: the coefficient is the theory's and $\alpha$ is empirical.
+The sector reading names **which object** the anomaly multiplies. It does not compute the loop and does not fix $2\pi\alpha_u$: the coefficient is the theory's and $2\pi\alpha_u$ is empirical.
 
 ### 5. The self-energy
 
@@ -91,17 +91,17 @@ $$
 S'(p)=\frac{i}{\mathbf{g}_\mu p_\mu-m-\Sigma(p)},
 $$
 
-and its divergent part is absorbed by $Z_2$ and $\delta m$. The finite part is the mass's scale dependence: writing $\mathrm dm/\mathrm d\ln\mu=-\gamma_m m$, the one-loop value is $\gamma_m=3\alpha/(2\pi)=3.48\times10^{-3}$, small enough that the electron's mass is nearly scale-independent between atomic and $Z$ scales, but not zero. Its proportionality to $m$ is the statement that the correction vanishes in the chiral limit: no mass is generated for a massless fermion in the abelian sector at one loop, and this is the one place where the category's masslessness is protected by a symmetry rather than a tuning.
+and its divergent part is absorbed by $Z_2$ and $\delta m$. The finite part is the mass's scale dependence: writing $\mathrm dm/\mathrm d\ln\mu=-\gamma_m m$, the one-loop value is $\gamma_m=3\alpha_u=3.48\times10^{-3}$, small enough that the electron's mass is nearly scale-independent between atomic and $Z$ scales, but not zero. Its proportionality to $m$ is the statement that the correction vanishes in the chiral limit: no mass is generated for a massless fermion in the abelian sector at one loop, and this is the one place where the category's masslessness is protected by a symmetry rather than a tuning.
 
 ### 6. The cancellation and the running
 
 The three objects are not three predictions: $Z_1=Z_2$ makes the vertex and self-energy divergences cancel in every on-shell amplitude, the only surviving renormalisation is the photon's, and the count is two constants. The finite scale dependence is the running,
 
 $$
-\alpha(\mu)=\frac{\alpha_0}{1-\frac{2\alpha_0}{3\pi}\ln(\mu/\mu_0)} ,
+2\pi\alpha_u(\mu)=\frac{\alpha_0}{1-\frac{2\alpha_0}{3\pi}\ln(\mu/\mu_0)} ,
 $$
 
-the $\beta$ function integrated at one loop, with $\frac{2\alpha_0}{3\pi}$ the polarisation's $\frac{\alpha}{3\pi}$ read at the scale rather than the momentum. For the electron alone and $\mu_0=m_e$, $\ln(91.19/0.000511)=12.09$, so the inverse charge shifts by $\frac{2}{3\pi}\times12.09=2.57$ and $\alpha^{-1}(m_Z)=137.036-2.57=134.47$; adding the muon and the heavier species moves it towards the measured $127.95$. The denominator's linear form is the one-loop solution, and a two-loop term adds a $\ln\ln$ piece that bends the line by a fraction of the one-loop shift.
+the $\beta$ function integrated at one loop, with $\frac{2\alpha_0}{3\pi}$ the polarisation's $\frac{2\pi\alpha_u}{3\pi}$ read at the scale rather than the momentum. For the electron alone and $\mu_0=m_e$, $\ln(91.19/0.000511)=12.09$, so the inverse charge shifts by $\frac{2}{3\pi}\times12.09=2.57$ and $\alpha_u^{-1}(m_Z)=861.023-2.57=134.47$; adding the muon and the heavier species moves it towards the measured $803.934$. The denominator's linear form is the one-loop solution, and a two-loop term adds a $\ln\ln$ piece that bends the line by a fraction of the one-loop shift.
 
 ## What the Article Does Not Claim
 
@@ -113,17 +113,17 @@ the $\beta$ function integrated at one loop, with $\frac{2\alpha_0}{3\pi}$ the p
 ## Five-Sentence Summary
 
 1. The loop has three objects — bubble, triangle, self-energy — but the Ward identity makes the vertex's divergence the self-energy's, leaving two constants $Z_3$ and $Z_2$.
-2. The bubble gives $\Pi(k^{2})=\frac{\alpha}{3\pi}(\ln(k^{2}/m^{2})-\frac53)$ at large $k^{2}$, the $\frac53$ coming from $\int_0^1x(1-x)\ln[x(1-x)]=-\frac{5}{18}$.
+2. The bubble gives $\Pi(k^{2})=\frac{2\pi\alpha_u}{3\pi}(\ln(k^{2}/m^{2})-\frac53)$ at large $k^{2}$, the $\frac53$ coming from $\int_0^1x(1-x)\ln[x(1-x)]=-\frac{5}{18}$.
 3. The positive spectral density means screening and a charge that grows with scale, with an imaginary part above $2m$ and the Uehling potential below it.
-4. The triangle gives $F_2(0)=\alpha/(2\pi)=1.1614\times10^{-3}$ and an infrared logarithm that cancels against bremsstrahlung.
-5. The self-energy gives $\gamma_m=3\alpha/(2\pi)$ proportional to $m$, and the running $\alpha_0/(1-\frac{2\alpha_0}{3\pi}\ln(\mu/\mu_0))$ moves the electron-only value $137.036\to134.47$.
+4. The triangle gives $F_2(0)=\alpha_u=1.1614\times10^{-3}$ and an infrared logarithm that cancels against bremsstrahlung.
+5. The self-energy gives $\gamma_m=3\alpha_u$ proportional to $m$, and the running $\alpha_0/(1-\frac{2\alpha_0}{3\pi}\ln(\mu/\mu_0))$ moves the electron-only value $861.023\to134.47$.
 
 ## One-Sentence Version
 
-Three one-loop objects, two constants and three measured finite parts: the polarisation's $\alpha/(3\pi)$ logarithm, the vertex's $\alpha/(2\pi)$ moment and the self-energy's mass running, with the Ward identity making the charge's renormalisation the photon's alone.
+Three one-loop objects, two constants and three measured finite parts: the polarisation's $2\pi\alpha_u/(3\pi)$ logarithm, the vertex's $\alpha_u$ moment and the self-energy's mass running, with the Ward identity making the charge's renormalisation the photon's alone.
 
 ## What This Simplification Omits
 
-- The conventions preamble (metric with four $+1$, weight $\varepsilon=(1,-1,-1,-1)$, $ϙ^{2}/(4\pi)=\alpha$, the angle $2\pi S$, dimensional regularisation), the divergence-bookkeeping table's scalar quarter discussion in full, the checks list, the summary, the notation table and the further reading.
+- The conventions preamble (metric with four $+1$, weight $\varepsilon=(1,-1,-1,-1)$, $ϙ^{2}/(4\pi)=2\pi\alpha_u$, the angle $2\pi S$, dimensional regularisation), the divergence-bookkeeping table's scalar quarter discussion in full, the checks list, the summary, the notation table and the further reading.
 
-Kept: the three-object table and the two-constant count; the bubble's trace, parameter integral, the $\frac16$ and $-\frac{5}{18}$ weights, the $\frac53$, the sign and spectral-density displays, the threshold and the Uehling numbers; the vertex split, $F_1$'s infrared logarithm and $F_2(0)$ with its two-loop comparison; the self-energy's $\gamma_m$ and chiral-limit statement; the $Z_1=Z_2$ cancellation, the running formula and the electron-only $137.036\to134.47$ arithmetic.
+Kept: the three-object table and the two-constant count; the bubble's trace, parameter integral, the $\frac16$ and $-\frac{5}{18}$ weights, the $\frac53$, the sign and spectral-density displays, the threshold and the Uehling numbers; the vertex split, $F_1$'s infrared logarithm and $F_2(0)$ with its two-loop comparison; the self-energy's $\gamma_m$ and chiral-limit statement; the $Z_1=Z_2$ cancellation, the running formula and the electron-only $861.023\to134.47$ arithmetic.

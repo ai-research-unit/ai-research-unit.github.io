@@ -246,7 +246,7 @@ $$
 \tau_{\mu}=1.6185\times10^{37}
 $$
 
-against the measured $2.1969811\ \mu\mathrm{s}$. The difference is $0.45\%$, and it is the radiative correction,
+against the measured $1.6258\times10^{37}$. The difference is $0.45\%$, and it is the radiative correction,
 which the corner does not contain.
 
 **What the success means.** The prediction uses no $W$ and no $M_W$. The corner has one number, $G_F$, and it is
@@ -317,7 +317,7 @@ The same letter names two unrelated quantities, and the confusion is common enou
 | what it is | the scale of omitted new physics | the scale at which $\alpha_s$ reaches order one |
 | where it comes from | outside the eight lines | a function of $\alpha_s$ and $b_0$ |
 | is it a parameter? | no, and it is not valued | no, and it is computed from a parameter |
-| its value | unknown; bounded below at a few TeV by contact terms, $3.2676\times10^{-5}$ by neutrino mass | $6.862\times10^{-21}$ measured; $2.8755\times10^{-21}$ at one loop |
+| its value | unknown; bounded below at a few $\times10^{-16}$ by contact terms, $3.2676\times10^{-5}$ by neutrino mass | $6.862\times10^{-21}$ measured; $2.8755\times10^{-21}$ at one loop |
 | what it cuts | operators of dimension five and above | the perturbative expansion itself |
 
 **Why the confusion is tempting.** Both are scales at which "new physics" appears, both are written $\Lambda$, and
@@ -586,7 +586,7 @@ because a $d=4$ contact term does not grow.
 4. Renormalisability. $d\le4$ is the derivative cut at infinity. §2.2.
 5. The objection. A vanishing coefficient is a choice, and the Weinberg operator is the counterexample. §2.3.
 6. The inner cut. $G_F/\sqrt2=g^{2}/8M_W^{2}$, with $g=0.653$. §4.1.
-7. The lifetime. $2.187\ \mu\mathrm{s}$ at leading order against $2.1969811\ \mu\mathrm{s}$ measured. §4.2.
+7. The lifetime. $1.6184\times10^{37}$ at leading order against $1.6258\times10^{37}$ measured. §4.2.
 8. The two error bars. Tower $(p/\Lambda)^{2}$ and propagator $p^{2}/M_W^{2}$, with the second larger when
    $\Lambda>M_W$. §2.4.
 9. The blank. $\Lambda$ in none of the nineteen, the forty-nine or the fifty-three. §5.1.

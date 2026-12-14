@@ -22,7 +22,7 @@ It implies:
 
 ### 3. Anomalous axial Ward identity
 $$
-\partial_\mu j_5^\mu=\frac{g_s^2N_f}{16\pi^2}G\tilde G+\frac{e^2}{16\pi^2}\sum_\psi N_cQ_\psi^2 F\tilde F.
+\partial_\mu j_5^\mu=\frac{g_s^2N_f}{16\pi^2}G\tilde G+\alpha_u/2\sum_\psi N_cQ_\psi^2 F\tilde F.
 $$
 The gauge currents are vector and conserved; this is the axial anomaly, not a gauge anomaly. It carries the same coefficient as the theta term.
 

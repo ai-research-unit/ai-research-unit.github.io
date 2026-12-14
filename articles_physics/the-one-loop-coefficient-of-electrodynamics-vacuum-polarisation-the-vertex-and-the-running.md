@@ -20,11 +20,11 @@ the Uehling potential.
 
 $$
 \boxed{\;
-\Pi(k^{2})\Big|_{k^{2}\gg m^{2}}=\frac{\alpha}{3\pi}\left(\ln\frac{k^{2}}{m^{2}}-\frac53\right),
+\Pi(k^{2})\Big|_{k^{2}\gg m^{2}}=\frac{2\pi\alpha_u}{3\pi}\left(\ln\frac{k^{2}}{m^{2}}-\frac53\right),
 \qquad
-F_2(0)=\frac{\alpha}{2\pi},
+F_2(0)=\alpha_u,
 \qquad
-V_{\mathrm{Uehling}}(r)=-\frac{ϙ^{2}}{4\pi r}\Bigl(1+\frac{\alpha}{4\sqrt{\pi}}\,\frac{e^{-2mr}}{(mr)^{3/2}}+\cdots\Bigr)
+V_{\mathrm{Uehling}}(r)=-\frac{ϙ^{2}}{4\pi r}\Bigl(1+\frac{2\pi\alpha_u}{4\sqrt{\pi}}\,\frac{e^{-2mr}}{(mr)^{3/2}}+\cdots\Bigr)
 \;}
 $$
 
@@ -33,7 +33,7 @@ first is a longer calculation of the same kind; the second is outside the catego
 content is the fermion list and not the bound states of QCD.
 
 **Standing.** The conventions are those of *Algebra and Element Conventions* and *Frame and Metric Conventions*: the
-metric carries four $+1$, the weight is $\varepsilon=(1,-1,-1,-1)$, the charge is $ϙ$ with $ϙ^{2}/(4\pi)=\alpha$, and
+metric carries four $+1$, the weight is $\varepsilon=(1,-1,-1,-1)$, the charge is $ϙ$ with $ϙ^{2}/(4\pi)=2\pi\alpha_u$, and
 $h$ enters only through the angle $\theta=2\pi S$. The loop is the one the regulator slot subtracts, and the
 subtraction is dimensional regularisation's.
 
@@ -86,7 +86,7 @@ $p\mapsto p+xk$ and dropping the odd term makes the numerator symmetric, and the
 survives is one dimension:
 
 $$
-\Pi(k^{2})=\frac{2\alpha}{\pi}\int_0^{1}\mathrm dx\,x(1-x)
+\Pi(k^{2})=\frac{4\pi\alpha_u}{\pi}\int_0^{1}\mathrm dx\,x(1-x)
 \ln\frac{m^{2}}{m^{2}-k^{2}x(1-x)}.
 $$
 
@@ -99,12 +99,12 @@ $$
 \int_0^1 x(1-x)\ln[x(1-x)]\,\mathrm dx=-\frac{5}{18}.
 $$
 
-The first multiplies the logarithm and gives $\frac{\alpha}{3\pi}\ln(k^{2}/m^{2})$; the second gives
-$-\frac{5\alpha}{9\pi}$, which is $-\frac53$ times the first coefficient. That is the origin of the $\frac53$: a
+The first multiplies the logarithm and gives $\frac{2\pi\alpha_u}{3\pi}\ln(k^{2}/m^{2})$; the second gives
+$-\frac{10\pi\alpha_u}{9\pi}$, which is $-\frac53$ times the first coefficient. That is the origin of the $\frac53$: a
 weighted logarithm, not a fitted number.
 
 After the subtraction the integral keeps its form — the subtraction removes the divergence and leaves the finite part —
-and for $k^{2}\gg m^{2}$ it becomes $\frac{\alpha}{3\pi}(\ln(k^{2}/m^{2})-\frac53)$. The $\frac53$ is the finite part's
+and for $k^{2}\gg m^{2}$ it becomes $\frac{2\pi\alpha_u}{3\pi}(\ln(k^{2}/m^{2})-\frac53)$. The $\frac53$ is the finite part's
 constant; the logarithm is the scale dependence the $\beta$ function integrates.
 
 **The sign.** The spectral density is positive, so the imaginary part is positive above threshold and the real part
@@ -115,13 +115,13 @@ positive sign read as a finite part.
 the closed form
 
 $$
-\operatorname{Im}\Pi(k^{2})=\frac{\alpha}{3}\Bigl(1+\frac{2m^{2}}{k^{2}}\Bigr)
+\operatorname{Im}\Pi(k^{2})=\frac{2\pi\alpha_u}{3}\Bigl(1+\frac{2m^{2}}{k^{2}}\Bigr)
 \sqrt{1-\frac{4m^{2}}{k^{2}}},\qquad k^{2}>4m^{2}.
 $$
 
-It vanishes at $k^{2}=4m^{2}$ like the square root of the excess energy, and it tends to $\frac{\alpha}{3}$ at large
+It vanishes at $k^{2}=4m^{2}$ like the square root of the excess energy, and it tends to $\frac{2\pi\alpha_u}{3}$ at large
 $k^{2}$, the residue that the real part's logarithm differentiates to. The two limits are the article's check on the
-finite part: the same coefficient $\frac{\alpha}{3\pi}$ appears in the real logarithm and in the asymptotic imaginary
+finite part: the same coefficient $\frac{2\pi\alpha_u}{3\pi}$ appears in the real logarithm and in the asymptotic imaginary
 constant.
 
 **The threshold.** Below $2m$ the logarithm is real and the correction is a small negative constant; above $2m$ the
@@ -132,7 +132,7 @@ propagator.
 **The Uehling potential.** The Fourier transform of the corrected propagator gives a correction to the Coulomb
 potential that falls exponentially beyond the Compton wavelength of the loop fermion. The correction is the
 polarisation's finite part, and it is the first quantum correction to a classical force. The coefficient in front of
-the exponential is $\alpha/(4\sqrt{\pi})=1.03\times10^{-3}$, and at $r=1/m$ the correction carries $e^{-2}=0.135$, so
+the exponential is $2\pi\alpha_u/(4\sqrt{\pi})=1.03\times10^{-3}$, and at $r=1/m$ the correction carries $e^{-2}=0.135$, so
 the potential differs from Coulomb by $1.4\times10^{-4}$ at one Compton wavelength and by far less outside.
 [What the One-Loop Coefficient Is For](what-the-one-loop-coefficient-is-for-in-electrodynamics.html)
 computes the potential and its atomic effect.
@@ -148,9 +148,9 @@ $$
 with $q=p'-p$. The two form factors are the charge and the magnetic moment, and at one loop
 
 $$
-F_1(0)=1+\frac{\alpha}{3\pi}\Bigl(\ln\frac{m}{\mu_{\mathrm{IR}}}+\cdots\Bigr),
+F_1(0)=1+\frac{2\pi\alpha_u}{3\pi}\Bigl(\ln\frac{m}{\mu_{\mathrm{IR}}}+\cdots\Bigr),
 \qquad
-F_2(0)=\frac{\alpha}{2\pi}.
+F_2(0)=\alpha_u.
 $$
 
 **The form factors' division of labour.** $F_1$ multiplies the structure the tree vertex already has, so it is the
@@ -159,10 +159,10 @@ tree vertex does not have, $S_{\mu\nu}q_\nu$, which is a magnetic moment; its va
 number, not a correction to an old one. That division is why the moment is the cleaner test: $F_1(0)$ is tied to
 $Z_2$, and $F_2(0)$ is tied to nothing and is a pure prediction.
 
-**The magnetic moment.** $F_2(0)$ is the anomalous moment, $a=(g-2)/2=\alpha/(2\pi)=1.1614\times10^{-3}$. It is the
+**The magnetic moment.** $F_2(0)$ is the anomalous moment, $a=(g-2)/2=\alpha_u=1.1614\times10^{-3}$. It is the
 one-loop coefficient's most precise test, and the measured value agrees to twelve digits after the two- and
 three-loop terms are added. The one-loop term alone is $0.116$ per cent of the moment; the two-loop term is
-$-0.328\,478\,965(\alpha/\pi)^{2}$, smaller by a factor $\alpha/\pi\approx2.3\times10^{-3}$, and the three-loop term
+$-0.328\,478\,965(2\alpha_u)^{2}$, smaller by a factor $2\alpha_u\approx2.3\times10^{-3}$, and the three-loop term
 smaller again. The coefficient $1/(2m)$ in front of the second structure is the same one that fixes $g=2$ at tree
 level and is untouched by the renormalisation; the Ward identity $q_\mu\Gamma^{\mu}=0$ forces the divergent part onto
 the first structure, so nothing divergent reaches the second and the anomaly is finite with no counterterm of its own.
@@ -199,7 +199,7 @@ $$
 
 **And that explains the absorption asymmetry, which is the point.** $F_1$'s correction multiplies the convection structure, which is **central**: a central correction has no sector to distinguish it from the kinetic term, so it is indistinguishable from a rescaling of the field and is absorbed by $Z_2$. $F_2$'s correction multiplies an **informational** structure, and the informational sector is not where the kinetic term lives, so the correction cannot be absorbed by anything and stands as a number. **The charge's correction is absorbable because it is central; the moment's is a prediction because it is not.** That is the same statement as the standard "a structure the tree vertex already has versus one it does not", read in the algebra's own vocabulary — and the vocabulary is what makes the two cases visibly different rather than distinguished by inspection.
 
-**What the sector reading does not do.** It does not compute the loop, and it does not fix $\alpha$. It names **which object** the anomaly multiplies, and therefore which sector carries the correction; the coefficient is the theory's and $\alpha$ is empirical. That is the same division the minimal-coupling article draws: the algebra names the axis, and physics fixes the magnitude and orientation.
+**What the sector reading does not do.** It does not compute the loop, and it does not fix $2\pi\alpha_u$. It names **which object** the anomaly multiplies, and therefore which sector carries the correction; the coefficient is the theory's and $2\pi\alpha_u$ is empirical. That is the same division the minimal-coupling article draws: the algebra names the axis, and physics fixes the magnitude and orientation.
 
 ## The Self-Energy
 
@@ -213,7 +213,7 @@ and its divergent part is absorbed by $Z_2$ and $\delta m$. The finite part is t
 mass's anomalous dimension is proportional to $m$: a massless fermion stays massless.
 
 **The anomalous dimension.** Writing the mass's running as $\mathrm dm/\mathrm d\ln\mu=-\gamma_m m$, the one-loop value
-is $\gamma_m=3\alpha/(2\pi)=3.48\times10^{-3}$. The number is small, which is why the electron's mass is nearly
+is $\gamma_m=3\alpha_u=3.48\times10^{-3}$. The number is small, which is why the electron's mass is nearly
 scale-independent between the atomic and the $Z$ scales; but it is not zero, and its proportionality to $m$ is the
 statement that the correction vanishes in the chiral limit.
 
@@ -241,18 +241,18 @@ fermion's. The non-abelian case needs the ghost and the triple vertex; here the 
 The finite part's scale dependence is the running:
 
 $$
-\alpha(\mu)=\frac{\alpha_0}{1-\frac{2\alpha_0}{3\pi}\ln(\mu/\mu_0)} ,
+2\pi\alpha_u(\mu)=\frac{\alpha_0}{1-\frac{2\alpha_0}{3\pi}\ln(\mu/\mu_0)} ,
 $$
 
 which is the $\beta$ function integrated at one loop. The coefficient $\frac{2\alpha_0}{3\pi}$ is the same
-$\frac{\alpha}{3\pi}$ of the polarisation, read at the scale instead of at the momentum. [The Running of the Charge](the-running-of-the-charge-the-thresholds-and-the-piecewise-coupling.html)
+$\frac{2\pi\alpha_u}{3\pi}$ of the polarisation, read at the scale instead of at the momentum. [The Running of the Charge](the-running-of-the-charge-the-thresholds-and-the-piecewise-coupling.html)
 integrates it across the thresholds; [The Vacuum Polarisation for One Abelian Charge](the-one-loop-coefficient-of-electrodynamics-vacuum-polarisation-the-vertex-and-the-running.html)
 carries the diagram.
 
 **One species, worked.** For the electron alone and $\mu_0=m_e$, the logarithm to $m_Z$ is
 $\ln(91.19/0.000511)=12.09$, so the shift in the inverse charge is $\frac{2}{3\pi}\times12.09=2.57$ and
-$\alpha^{-1}(m_Z)=137.036-2.57=134.47$. Adding the muon and the heavier species moves the number down towards the
-measured $127.95$; the bookkeeping is the running article's and the arithmetic here is the single-species check.
+$\alpha_u^{-1}(m_Z)=861.023-2.57=134.47$. Adding the muon and the heavier species moves the number down towards the
+measured $803.934$; the bookkeeping is the running article's and the arithmetic here is the single-species check.
 
 **The two-loop remark.** The denominator's linear form is the one-loop solution. A two-loop term adds a
 $\ln\ln$ piece and bends the line by a fraction of the one-loop shift, which is why the linear formula is quoted to the
@@ -274,15 +274,15 @@ calculation of the same kind or an input from a category the projection deleted,
 3. The trace. $4[2p_\mu p_\nu-p_\mu k_\nu-p_\nu k_\mu+g_{\mu\nu}(m^{2}-p^{2}+p\cdot k)]$, transverse afterwards.
 4. The parameter integral. Weight $\int_0^1x(1-x)=\tfrac16$.
 5. The constant. $\int_0^1x(1-x)\ln[x(1-x)]=-\tfrac{5}{18}$, giving $-\tfrac53$.
-6. The polarisation. $\frac{\alpha}{3\pi}(\ln(k^{2}/m^{2})-\frac53)$ at large $k^{2}$.
-7. The coefficient. $\alpha/(3\pi)=7.74\times10^{-4}$.
+6. The polarisation. $\frac{2\pi\alpha_u}{3\pi}(\ln(k^{2}/m^{2})-\frac53)$ at large $k^{2}$.
+7. The coefficient. $2\pi\alpha_u/(3\pi)=7.74\times10^{-4}$.
 8. The sign. Positive spectral density; screening.
-9. The spectral density. $\frac{\alpha}{3}(1+2m^{2}/k^{2})\sqrt{1-4m^{2}/k^{2}}$, vanishing at $2m$.
+9. The spectral density. $\frac{2\pi\alpha_u}{3}(1+2m^{2}/k^{2})\sqrt{1-4m^{2}/k^{2}}$, vanishing at $2m$.
 10. The threshold. Imaginary part above $2m$.
-11. The magnetic moment. $F_2(0)=\alpha/(2\pi)=1.1614\times10^{-3}$.
+11. The magnetic moment. $F_2(0)=\alpha_u=1.1614\times10^{-3}$.
 12. The infrared. Logarithm cancels against bremsstrahlung.
-13. The mass. $\gamma_m=3\alpha/(2\pi)=3.48\times10^{-3}$, proportional to $m$.
-14. The running. $\alpha_0/(1-\frac{2\alpha_0}{3\pi}\ln(\mu/\mu_0))$; the electron alone moves $137.036\to134.47$.
+13. The mass. $\gamma_m=3\alpha_u=3.48\times10^{-3}$, proportional to $m$.
+14. The running. $\alpha_0/(1-\frac{2\alpha_0}{3\pi}\ln(\mu/\mu_0))$; the electron alone moves $861.023\to134.47$.
 
 **The sign of the left action.** A left multiplier is an element of the algebra, and the algebra covers the rotation group twice: the rotor that returns a frame after a full turn is $-e_t$ on a field multiplied on the left, $\tilde u(\theta+2\pi)=-\tilde u(\theta)$, so the frame returns after $2\pi$ and the field after $4\pi$. The sign is the double cover, a property of the carrier and not of this equation (*The Classical Origin of $g-2$ in Biquaternionic Form*, §*The Algebraic Factor Two*).
 
@@ -292,7 +292,7 @@ Three one-loop objects, two independent constants. The bubble gives the running 
 gives the anomalous moment; the self-energy gives the mass's scale dependence. The Ward identity ties the vertex to the
 self-energy, so the charge's renormalisation is the photon's alone.
 
-The finite parts are the measured ones: $\alpha/(3\pi)$ in the polarisation, $\alpha/(2\pi)$ in the moment, and the
+The finite parts are the measured ones: $2\pi\alpha_u/(3\pi)$ in the polarisation, $\alpha_u$ in the moment, and the
 logarithm that runs the charge. The $\frac53$ is a weighted logarithm, $\int_0^1x(1-x)\ln[x(1-x)]=-\frac{5}{18}$, so it
 is computed and not chosen. The two-loop and the hadronic pieces are outside the category, and the article names them
 as outside.
@@ -307,7 +307,7 @@ as outside.
 | $\mathbb{B}_{\Psi}$, $\mathbb{B}_{\Phi}$ | the informational and material sectors; Hermitian and anti-Hermitian insertions |
 | $i\vec e_m$, $i\vec e_{\imath}(\cdot)\vec e_z$ | the rotation (single-element) and boost (two-sided) bivector actions |
 | $\Sigma(p)$ | the fermion self-energy |
-| $\alpha$ | $ϙ^{2}/(4\pi)$ |
+| $2\pi\alpha_u$ | $ϙ^{2}/(4\pi)$ |
 | $m$ | the loop fermion's mass |
 | $V_{\mathrm{Uehling}}$ | the corrected Coulomb potential |
 | $\mu_{\mathrm{IR}}$ | the infrared regulator |

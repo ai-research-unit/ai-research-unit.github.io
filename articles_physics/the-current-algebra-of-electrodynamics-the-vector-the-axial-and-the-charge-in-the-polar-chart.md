@@ -37,7 +37,7 @@ coefficient from first principles; the coefficient is the vacuum polarisation's,
 
 **Standing.** The conventions are those of *Algebra and Element Conventions* and *Frame and Metric Conventions*: the
 metric is $\delta_{\imath\jmath}$ with four $+1$, the weight is $\varepsilon=(1,-1,-1,-1)$, the measure is
-$\mathrm d^4r_\Phi$, the charge is $ϙ$ with $ϙ^{2}/(4\pi)=\alpha$, and the constant of action is $1$, so the angle
+$\mathrm d^4r_\Phi$, the charge is $ϙ$ with $ϙ^{2}/(4\pi)=2\pi\alpha_u$, and the constant of action is $1$, so the angle
 $\theta=2\pi S$ is the phase and one quantum of action is one unit of the count.
 
 ## The Two Levels
@@ -158,11 +158,11 @@ $$
 \partial_\mu j^{5}_\mu=\frac{ϙ^{2}}{16\pi^{2}}F\tilde F+2m\left(\bar{\tilde{Ξ}}\,\tilde{Ξ}\,\vec e_z\right) .
 $$
 
-**The divergence's coefficient, in numbers.** With $ϙ^{2}=4\pi\alpha$ the anomaly coefficient is
+**The divergence's coefficient, in numbers.** With $ϙ^{2}=4\pi2\pi\alpha_u$ the anomaly coefficient is
 
 $$
-\frac{ϙ^{2}}{16\pi^{2}}=\frac{4\pi\alpha}{16\pi^{2}}=\frac{\alpha}{4\pi}
-=\frac{1}{137.036\times4\pi}=5.81\times10^{-4}.
+\frac{ϙ^{2}}{16\pi^{2}}=\frac{4\pi2\pi\alpha_u}{16\pi^{2}}=\alpha_u/2
+=\frac{1}{861.023\times4\pi}=5.81\times10^{-4}.
 $$
 
 It is loop-suppressed and dimensionless, and it is the model's one anomaly: one species, nothing sums against it.
@@ -173,8 +173,8 @@ which is $2m$ with the constant of action at one. The mass term is what breaks t
 what breaks it after the mass is taken to zero.
 
 **The algebra's role.** The axial charge's commutator with the pseudoscalar density is the chiral rotation's. Writing
-$P=\bar{\tilde{Ξ}}\,\tilde{Ξ}\,\vec e_z$ and rotating $\tilde{Ξ}\mapsto\tilde{Ξ}\,e^{\alpha\vec e_z}$, the bilinear moves by
-$\delta P=2i\alpha\,\bar{\tilde{Ξ}}\tilde{Ξ}$, so $[Q_5,P]=2i\,\bar{\tilde{Ξ}}\tilde{Ξ}$ at equal times. The algebra therefore ties the
+$P=\bar{\tilde{Ξ}}\,\tilde{Ξ}\,\vec e_z$ and rotating $\tilde{Ξ}\mapsto\tilde{Ξ}\,e^{2\pi\alpha_u\vec e_z}$, the bilinear moves by
+$\delta P=2i2\pi\alpha_u\,\bar{\tilde{Ξ}}\tilde{Ξ}$, so $[Q_5,P]=2i\,\bar{\tilde{Ξ}}\tilde{Ξ}$ at equal times. The algebra therefore ties the
 pseudoscalar to the scalar condensate, and the anomaly makes the axial charge non-conserved. The
 Goldberger–Treiman relation is the algebra's textbook consequence: $g_Am_N=f_\pi g_{\pi NN}$, and the numbers
 $1.27\times3.068\times10^{-20}=3.895\times10^{-20}$ against $3.010\times10^{-21}\times4.313\times10^{-22}=1.298\times10^{-42}$ agree to about two per cent. The
@@ -253,7 +253,7 @@ $$
 =-iϙ ,
 $$
 
-so the charge shifts the phase by $ϙ$: $e^{iQ\alpha}\varsigma e^{-iQ\alpha}=\varsigma+ϙ\alpha$. That is the
+so the charge shifts the phase by $ϙ$: $e^{iQ2\pi\alpha_u}\varsigma e^{-iQ2\pi\alpha_u}=\varsigma+ϙ2\pi\alpha_u$. That is the
 canonical statement in its integrated form, and it is exact.
 
 **The chart's check.** The density's commutator with the current follows from the same bracket:
@@ -306,7 +306,7 @@ non-abelian coefficient to the loop articles.
 6. The current at the drift speed $3.34\times10^{-12}$. $j=2.60\times10^{-122}$.
 7. The vector Schwinger term. Zero after regulation; $[Q,j_k]=0$ because the current is neutral.
 8. The $1+1$ coefficient. $ϙ^{2}/\pi$; central charge $c=1$; photon mass $ϙ/\sqrt{\pi}$.
-9. The axial coefficient. $ϙ^{2}/16\pi^{2}=\alpha/4\pi=5.81\times10^{-4}$.
+9. The axial coefficient. $ϙ^{2}/16\pi^{2}=\alpha_u/2=5.81\times10^{-4}$.
 10. The mass term. The coefficient is
     $3.34\times10^{-23}$ for the electron, twice its mass.
 11. The vector-axial bracket. $[Q,j^{5}_\mu]=0$ at equal time.
@@ -324,7 +324,7 @@ the density and the current do not commute at coincident points.
 
 The axial current closes on the same algebra with an anomalous divergence, and the polar chart writes the charge density
 as $ϙ n$ and the current as $ϙ n\vec v$. The chart's commutators reproduce the algebra, which is the
-consistency check. The anomaly's coefficient is $\alpha/4\pi$, the mass term's is $2m$, and the $1+1$ central charge
+consistency check. The anomaly's coefficient is $\alpha_u/2$, the mass term's is $2m$, and the $1+1$ central charge
 is one.
 
 ## Summary of Notation
@@ -337,7 +337,7 @@ is one.
 | $S_k$ | the Schwinger term, the c-number in the equal-time commutator |
 | $n$ | $\tilde{Ξ}^{\natural}\tilde{Ξ}$, the number density |
 | $\varsigma$ | the phase, the velocity's potential |
-| $ϙ$ | the charge, with $ϙ^{2}/(4\pi)=\alpha$ |
+| $ϙ$ | the charge, with $ϙ^{2}/(4\pi)=2\pi\alpha_u$ |
 
 ## Further Reading
 

@@ -11,7 +11,7 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 
 ### 1. The identity, and why it is not an anomaly
 
-The identity is the local phase's conservation between two fermion states, $(p'-p)_\mu\Gamma_\mu(p',p)=S^{-1}(p')-S^{-1}(p)$, exact at every order. At tree level $\Gamma_\mu=\mathbf{g}_\mu$ and $S^{-1}(p)=\mathbf{g}_\mu p_\mu-m$, so $(p'-p)_\mu\mathbf{g}_\mu=\mathbf{g}_\mu p'_\mu-\mathbf{g}_\mu p_\mu=S^{-1}(p')-S^{-1}(p)$ and the check fixes the normalisation. Putting $p'=p-k$ gives the boxed form with the labels reversed, $k$ being the photon's momentum and the longitudinal part the two propagators' difference. Beyond the tree, $\Gamma_\mu=\mathbf{g}_\mu+\Lambda_\mu$ and $S^{-1}(p)=\mathbf{g}_\mu p_\mu-m-\Sigma(p)$ leave $k_\mu\Lambda_\mu(p,p-k)=\Sigma(p-k)-\Sigma(p)$, so a two-point computation fixes the vertex's longitudinal content; differentiating at $k=0$ gives $\Gamma_\nu(p,p)=\partial S^{-1}(p)/\partial p_\nu$. Near the pole $\Gamma_\nu=Z_1^{-1}\mathbf{g}_\nu+\dots$ and $S^{-1}=Z_2^{-1}(\mathbf{g}_\mu p_\mu-m)+\dots$, so the identity reads $Z_1^{-1}\mathbf{g}_\nu=Z_2^{-1}\mathbf{g}_\nu$ and $Z_1=Z_2$. Hence $ϙ_{\mathrm R}=Z_1^{-1}Z_2Z_3^{-1/2}ϙ_0=Z_3^{-1/2}ϙ_0$: the vertex and the fermion renormalise together and the charge runs only through $Z_3$. On $\Gamma_\mu=\mathbf{g}_\mu F_1(k^{2})+\frac{iS_{\mu\nu}k_\nu}{2m}F_2(k^{2})$ the identity fixes $F_1(0)=1$ and says nothing about $F_2(0)=\alpha/(2\pi)=1.161\times10^{-3}$, since only the longitudinal slot is contracted with $k_\mu$.
+The identity is the local phase's conservation between two fermion states, $(p'-p)_\mu\Gamma_\mu(p',p)=S^{-1}(p')-S^{-1}(p)$, exact at every order. At tree level $\Gamma_\mu=\mathbf{g}_\mu$ and $S^{-1}(p)=\mathbf{g}_\mu p_\mu-m$, so $(p'-p)_\mu\mathbf{g}_\mu=\mathbf{g}_\mu p'_\mu-\mathbf{g}_\mu p_\mu=S^{-1}(p')-S^{-1}(p)$ and the check fixes the normalisation. Putting $p'=p-k$ gives the boxed form with the labels reversed, $k$ being the photon's momentum and the longitudinal part the two propagators' difference. Beyond the tree, $\Gamma_\mu=\mathbf{g}_\mu+\Lambda_\mu$ and $S^{-1}(p)=\mathbf{g}_\mu p_\mu-m-\Sigma(p)$ leave $k_\mu\Lambda_\mu(p,p-k)=\Sigma(p-k)-\Sigma(p)$, so a two-point computation fixes the vertex's longitudinal content; differentiating at $k=0$ gives $\Gamma_\nu(p,p)=\partial S^{-1}(p)/\partial p_\nu$. Near the pole $\Gamma_\nu=Z_1^{-1}\mathbf{g}_\nu+\dots$ and $S^{-1}=Z_2^{-1}(\mathbf{g}_\mu p_\mu-m)+\dots$, so the identity reads $Z_1^{-1}\mathbf{g}_\nu=Z_2^{-1}\mathbf{g}_\nu$ and $Z_1=Z_2$. Hence $ϙ_{\mathrm R}=Z_1^{-1}Z_2Z_3^{-1/2}ϙ_0=Z_3^{-1/2}ϙ_0$: the vertex and the fermion renormalise together and the charge runs only through $Z_3$. On $\Gamma_\mu=\mathbf{g}_\mu F_1(k^{2})+\frac{iS_{\mu\nu}k_\nu}{2m}F_2(k^{2})$ the identity fixes $F_1(0)=1$ and says nothing about $F_2(0)=\alpha_u=1.161\times10^{-3}$, since only the longitudinal slot is contracted with $k_\mu$.
 
 ### 2. BRST, and what the abelian case simplifies
 
@@ -40,18 +40,18 @@ $$
 The divergence is the triangle's, and the triangle is the only contributing diagram; the coefficient is exact at one loop because the anomaly is a topological property of the fermion determinant. It is one number because the AVV amplitude's three longitudinal contractions are not independent — the external momenta sum to zero and the trace is cyclic — so two vector Ward identities can be imposed and the third is fixed: the coefficient is a theorem, not a regulator choice. Higher orders cannot change it: two-loop corrections cancel by $Z_1=Z_2$, and Fujikawa's Jacobian is a one-loop determinant. Hence $\pi^{0}\to\gamma\gamma$, which the classical axial symmetry would forbid, has rate
 
 $$
-\Gamma(\pi^{0}\to\gamma\gamma)=\frac{\alpha^{2}m_{\pi}^{3}}{64\pi^{3}f_{\pi}^{2}}
+\Gamma(\pi^{0}\to\gamma\gamma)=\frac{(2\pi\alpha_u)^{2}m_{\pi}^{3}}{64\pi^{3}f_{\pi}^{2}}
 \bigl[N_{c}(Q_u^{2}-Q_d^{2})\bigr]^{2},
 \qquad
 N_{c}(Q_u^{2}-Q_d^{2})=3\Bigl(\frac49-\frac19\Bigr)=1 ,
 $$
 
-so the bracket is one and the expression is the full result — 't Hooft matching. With $\alpha^{-1}=137.036$,
+so the bracket is one and the expression is the full result — 't Hooft matching. With $\alpha_u^{-1}=861.023$,
 the pion constants $m_\pi=4.41\times10^{-21}$ and $f_\pi=3.02\times10^{-21}$ give $\Gamma=2.52\times10^{-28}$ and $\tau=1/(2\pi\Gamma)=6.29\times10^{26}$ against the measured $6.21\times10^{26}$. The vector identity is exact and the axial one anomalous: no regulator preserves both, the dimensional regulator keeps the vector one, and the axial anomaly is the price of the vector's exactness.
 
 ### 4. The theta term is this anomaly read backwards
 
-A term $\theta\,\frac{ϙ^{2}}{16\pi^{2}}\epsilon_{\mu\nu\rho\sigma}F_{\mu\nu}F_{\rho\sigma}$ and the axial anomaly carry the **same coefficient**, because an axial rotation shifts $\theta$ by $2\alpha$. **The anomaly says the rotation moves a parameter; the theta term says the parameter is observable** — one structure from its two sides.
+A term $\theta\,\frac{ϙ^{2}}{16\pi^{2}}\epsilon_{\mu\nu\rho\sigma}F_{\mu\nu}F_{\rho\sigma}$ and the axial anomaly carry the **same coefficient**, because an axial rotation shifts $\theta$ by $4\pi\alpha_u$. **The anomaly says the rotation moves a parameter; the theta term says the parameter is observable** — one structure from its two sides.
 
 A total derivative is invisible in the **equations** and visible in the **measure** (Fujikawa's Jacobian), so what it changes is the physics of boundary data: transported axial charge, instanton number, vacuum $\theta$-dependence. **The census's four terms omit $\theta\epsilon FF$ as a choice**, and the anomaly is what makes the omission physical: an irreducible coefficient is a parameter.
 
@@ -103,6 +103,6 @@ The Ward identity is exact and makes the charge universal, BRST's cohomology is 
 
 ## What This Simplification Omits
 
-- The conventions preamble (metric $\delta_{\mu\nu}$, weight $(1,-1,-1,-1)$, $ϙ^{2}/(4\pi)=\alpha$, $\alpha^{-1}=137.036$, quantum $2\pi$, gauge coupling $2\piϙ$), the checks list, the summary, the notation table and the further reading.
+- The conventions preamble (metric $\delta_{\mu\nu}$, weight $(1,-1,-1,-1)$, $ϙ^{2}/(4\pi)=2\pi\alpha_u$, $\alpha_u^{-1}=861.023$, quantum $2\pi$, gauge coupling $2\piϙ$), the checks list, the summary, the notation table and the further reading.
 
 Kept: the tree check, momentum transfer, vertex split and differentiation, $Z_1=Z_2$ with $ϙ_{\mathrm R}=Z_3^{-1/2}ϙ_0$, and the $F_1/F_2$ split; the BRST transformations, nilpotency, free ghost, gauge-fixing fermion and $\xi$-exactness; the axial display, contraction argument, one-loop exactness, pion bracket and the $2.52\times10^{-28}$/$6.29\times10^{26}$ numbers; the trace algebra with $\tfrac{14}{3}$, $-\tfrac{56}{9}$ and $7ϙ^{2}/(36\pi^{2})$; the two-not-three correction, four-category table, axioms and $-\tfrac{20}{9}$ cubic sum.

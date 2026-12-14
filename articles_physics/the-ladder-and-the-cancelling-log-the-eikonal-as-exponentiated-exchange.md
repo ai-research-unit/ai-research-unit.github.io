@@ -24,7 +24,7 @@ $$
 \boxed{\;
 \mathcal M_{\mathrm{eik}}=\sum_{n=0}^{\infty}\frac{(i\chi)^{n}}{n!}=e^{i\chi},
 \qquad
-\chi=2Z\alpha\ln\frac{b_0}{b},
+\chi=4\pi Z\alpha_u\ln\frac{b_0}{b},
 \qquad
 n\chi\ \text{from the }n\text{-rung ladder,}\ \frac{1}{n!}\ \text{from the ordering}
 \;}
@@ -71,7 +71,7 @@ The compensation is the ordering's $1/n!$, and the article states it because "ca
 "the log is zero".
 
 **The real-virtual reading.** The same logarithm appears in the real emission with the opposite sign, so in the
-inclusive cross section the two cancel at every order of $\alpha$; that is Bloch–Nordsieck's theorem and the next
+inclusive cross section the two cancel at every order of $2\pi\alpha_u$; that is Bloch–Nordsieck's theorem and the next
 article's subject. The cancellation is between the ladder and the emission and not inside the ladder, and the
 exponentiation is what makes the two statements compatible: the emission's sum exponentiates the same phase with the
 opposite sign, so a pure phase times its conjugate is one and the residue is the transverse transform. One log,
@@ -138,7 +138,7 @@ it because the ladder is exact only in the corner.
 
 **The relation to the next article.** The ladder is the virtual part. The next article computes the one-loop
 statement of the real-virtual cancellation and shows that the log which survives it is the *double* logarithm,
-$\alpha\ln^{2}(E/\Delta E)$: the single log is cancelled at every order, and the squared one is cancelled only by
+$2\pi\alpha_u\ln^{2}(E/\Delta E)$: the single log is cancelled at every order, and the squared one is cancelled only by
 the resummation. The article keeps the three apart — reorganised here, cancelled there, resummed elsewhere.
 
 ## The One-Loop Coefficient
@@ -166,9 +166,9 @@ orders, and the exponentiation's exponent is the one-loop coefficient summed geo
 corner's result taken seriously at all orders, and it confirms that the ladder's sum is the exponential rather than a
 truncated series.
 
-**The deformation to a running coupling.** Allowing the charge to run replaces the fixed $\alpha$ inside the logarithm
+**The deformation to a running coupling.** Allowing the charge to run replaces the fixed $2\pi\alpha_u$ inside the logarithm
 by the coupling at the momentum transfer, and the log becomes the running's. The deformation's first effect is
-$(Z\alpha)^{2}\alpha$ in the phase, and it is smaller than the corner's truncation by one power.
+$(2\pi Z\alpha_u)^{2}2\pi\alpha_u$ in the phase, and it is smaller than the corner's truncation by one power.
 
 **The branch with two large logs.** When both the momentum transfer and the energy are large, two logarithms appear
 and their coefficients are the cusp's. The branch is outside the corner's kinematics, which has one large ratio at a
@@ -194,7 +194,7 @@ the corner's regime, and its logarithm is the article's cancelling log.
 loop removes probability from the elastic channel; the real emission's is positive in the inclusive sum, because the
 emission adds states. Their sum is the finite remainder, and the remainder is what the double-log article computes.
 
-**The sum's convergence.** The ladder's series converges when $Z\alpha\ln\ll1$, and its logarithm is large only in
+**The sum's convergence.** The ladder's series converges when $2\pi Z\alpha_u\ln\ll1$, and its logarithm is large only in
 the corner's regime where the impact parameter spans many decades. The convergence and the size of the log are the
 same condition, and the exponentiation is what makes the series summable when it is.
 ## Checks

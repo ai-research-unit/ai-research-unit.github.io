@@ -18,7 +18,7 @@ $$
 G^a_{0\mu}=Z_G^{1/2}G^a_\mu,\qquad
 A_{0\mu}=Z_A^{1/2}A_\mu,\qquad
 q_{f0}=Z_{q_f}^{1/2}q_f,\qquad
-\ell_{\alpha0}=Z_{\ell_\alpha}^{1/2}\ell_\alpha,\qquad
+\ell_{\alpha0}=Z_{\ell_2\pi\alpha_u}^{1/2}\ell_2\pi\alpha_u,\qquad
 c^a_0=Z_c^{1/2}c^a,\qquad
 \bar c^a_0=Z_c^{1/2}\bar c^a.
 $$
@@ -26,7 +26,7 @@ The colour and electromagnetic couplings and the nine masses are
 $$
 g_{s0}=Z_{g_s}g_s,\qquad e_0=Z_e e,\qquad
 m_{f0}=Z_{m_f}m_f\ (f=u,d,s,c,b,t),\qquad
-m_{\alpha0}=Z_{m_\alpha}m_\alpha\ (\alpha=e,\mu,\tau).
+m_{\alpha0}=Z_{m_2\pi\alpha_u}m_2\pi\alpha_u\ (2\pi\alpha_u=e,\mu,\tau).
 $$
 The theta parameter is
 $$
@@ -53,10 +53,10 @@ $$
 -\frac14(Z_G-1)G^a_{\mu\nu}G^{a\mu\nu}
 -\frac14(Z_A-1)F_{\mu\nu}F^{\mu\nu}
 +\sum_f\bar q_f\left[\big(\delta Z_{2,f}+\delta Z_{1,g}T^a+\delta Z_{1,e}Q_f\big)\mathbf D-\delta m_f\right]q_f
-+\sum_\alpha\bar\ell_\alpha\left[(\delta Z_{2,\alpha}+\delta Z_{1,e}Q_\alpha)\mathbf D-\delta m_\alpha\right]\ell_\alpha
++\sum_2\pi\alpha_u\bar\ell_2\pi\alpha_u\left[(\delta Z_{2,2\pi\alpha_u}+\delta Z_{1,e}Q_\alpha)\mathbf D-\delta m_2\pi\alpha_u\right]\ell_2\pi\alpha_u
 +\text{ghost and gauge-vertex counterterms}.
 $$
-The precise linear combinations of $Z_G,Z_A,Z_{g_s},Z_e,Z_{q_f},Z_{2,\alpha}$ are fixed by the renormalisation conditions; the key point is that the independent types are those of the table below.
+The precise linear combinations of $Z_G,Z_A,Z_{g_s},Z_e,Z_{q_f},Z_{2,2\pi\alpha_u}$ are fixed by the renormalisation conditions; the key point is that the independent types are those of the table below.
 
 ## The Counterterm Table
 
@@ -69,7 +69,7 @@ The precise linear combinations of $Z_G,Z_A,Z_{g_s},Z_e,Z_{q_f},Z_{2,\alpha}$ ar
 | Gluon field $Z_G$ | 1 | colour self-energy transverse |
 | Photon field $Z_A$ | 1 | photon self-energy transverse |
 | Quark fields $Z_{q_f}$ | 6 | tied to electric vertices by Ward |
-| Lepton fields $Z_{\ell_\alpha}$ | 3 | tied to electric vertices by Ward |
+| Lepton fields $Z_{\ell_2\pi\alpha_u}$ | 3 | tied to electric vertices by Ward |
 | Colour ghosts $Z_c$ | 1 | adjoint; ghost–gluon identity |
 | Gauge-fixing parameters | ($\xi,\zeta$) | renormalised but unphysical; independent of physical parameters |
 | Theta $\theta_{\mathrm{QCD}}$ | 0 perturbative counterterms | total derivative; physical non-perturbatively |
@@ -82,7 +82,7 @@ The precise linear combinations of $Z_G,Z_A,Z_{g_s},Z_e,Z_{q_f},Z_{2,\alpha}$ ar
 
 **$\overline{\mathrm{MS}}$ scheme.** The counterterms cancel only the poles in $\epsilon=(4-D)/2$ plus the standard $\ln4\pi-\gamma_E$ constants. The renormalised couplings and masses depend on the scale $\mu$; the beta functions and anomalous dimensions are mass-independent.
 
-**On-shell scheme.** The photon vacuum polarisation vanishes at $q^2=0$, fixing $\alpha=e^2/(4\pi)$ to its Thomson value; the fermion masses are the pole masses of the nine species; the electron anomalous magnetic moment is then a finite prediction. The colour coupling can be defined in a physical scheme or in $\overline{\mathrm{MS}}$.
+**On-shell scheme.** The photon vacuum polarisation vanishes at $q^2=0$, fixing $\alpha_u=e^2/(\epsilon_0hc_0)=1/861.023$ to its Thomson value; the fermion masses are the pole masses of the nine species; the electron anomalous magnetic moment is then a finite prediction. The colour coupling can be defined in a physical scheme or in $\overline{\mathrm{MS}}$.
 
 **Relation between schemes.** $\overline{\mathrm{MS}}$ and on-shell differ by finite terms computed from the one-loop self-energies; the beta-function coefficients are universal at one loop. Physical cross-sections agree when expressed in the same scheme.
 
@@ -108,7 +108,7 @@ The counterterm list contains the two gauge couplings, the nine fermion masses, 
 
 The quantum construction starts from the generating functional with sources for the gauge fields and the fermion bilinears. The quadratic gauge kernel is not invertible along gauge orbits, so a gauge-fixing term and a Faddeev–Popov determinant are introduced. For the gluon the ghost is an adjoint scalar with a colour-dependent operator; for the photon the ghost decouples in the abelian gauge-fixing sector, or the photon propagator is written with a gauge parameter and the Ward identity removes the parameter from physical amplitudes. The quark loop couples to both gauge fields, so its colour trace and electric charge factor multiply in every closed fermion loop. The lepton loop couples only to the photon and carries no colour factor.
 
-The propagator and vertex list follows from expanding the density around the quadratic terms. There is a gluon propagator, a photon propagator, and a Dirac propagator for each of the nine species. The vertices are the quark–gluon vertex with $g_sT^a$, the quark–photon vertex with $eQ_f$, the lepton–photon vertex with $eQ_\alpha$, the three-gluon vertex with $g_s f^{abc}$, and the four-gluon vertex with $g_s^2$. There is no three-photon or four-photon vertex, no photon–gluon–gluon vertex, and no lepton–gluon vertex. Ghosts couple to the gluon through the non-abelian gauge-fixing operator, but not to the photon. Every vertex factor is fixed by gauge invariance once the generator and curvature normalisations are chosen.
+The propagator and vertex list follows from expanding the density around the quadratic terms. There is a gluon propagator, a photon propagator, and a Dirac propagator for each of the nine species. The vertices are the quark–gluon vertex with $g_sT^a$, the quark–photon vertex with $eQ_f$, the lepton–photon vertex with $eQ_2\pi\alpha_u$, the three-gluon vertex with $g_s f^{abc}$, and the four-gluon vertex with $g_s^2$. There is no three-photon or four-photon vertex, no photon–gluon–gluon vertex, and no lepton–gluon vertex. Ghosts couple to the gluon through the non-abelian gauge-fixing operator, but not to the photon. Every vertex factor is fixed by gauge invariance once the generator and curvature normalisations are chosen.
 
 Loop integrals inherit this factorisation. A closed quark loop attached to gluons carries a colour trace such as $\mathrm{Tr}(T^aT^b)=\tfrac12\delta^{ab}$ and a charge factor from its photon attachments; a closed lepton loop carries no colour trace. The gluon self-energy receives gluon, ghost, and quark contributions, while the photon self-energy receives quark and charged-lepton contributions. The mixed two-point function vanishes at every loop order because $\mathrm{Tr}(T^a)=0$; the first mixed amplitudes have external legs such as $gg\gamma$ and are finite at one loop because no dimension-four local counterterm with three gauge fields exists. The counterterm list is correspondingly small: two gauge couplings, nine fermion masses, field and mass renormalisations, and the theta angle.
 
@@ -118,7 +118,7 @@ The loop expansion is organised by the number of closed loops and by the power o
 
 Renormalisability follows from power counting and gauge invariance. The propagators fall as $1/p^2$ (or $1/p$ for fermions), the vertices are dimension four or less, and the gauge-fixing terms are quadratic; the superficial degree of divergence is bounded as in Yang–Mills and QED. The only allowed counterterms are the twelve parameters, the field normalisations, and the gauge-fixing/ghost terms. The theta term is not renormalised multiplicatively in perturbation theory because it is a total derivative; it can be shifted by a chiral rotation only when the corresponding anomaly is included. The article's quantum checks verify this finite list and do not introduce a new counterterm for the mixed sector.
 
-Writing $\mathcal L_{\mathrm{ren}}=\mathcal L+\delta\mathcal L$, the quadratic gauge terms receive $\delta Z_G$ and $\delta Z_A$ for the colour and photon curvatures; the fermion kinetic terms receive $\delta Z_{q_f}$ and $\delta Z_{\ell_\alpha}$; the mass terms receive $\delta m_f$ and $\delta m_\alpha$; and the couplings receive $\delta g_s$ and $\delta e$. The theta term can be shifted by the anomaly-induced phase of the fermion measure, so its renormalisation is tied to the chiral rotation and is not an independent perturbative divergence. The three-gluon and four-gluon vertices are not given independent counterterms because the Slavnov–Taylor identity ties them to the gluon field and coupling renormalisation; likewise the quark–gluon vertex is tied to $\delta Z_g$ and the quark wave function. The quark–photon and lepton–photon vertices are tied to $\delta e$ and the fermion wave functions by the Ward identity. The absence of a photon self-energy counterterm beyond $\delta Z_A$ follows from transversality; the absence of a mass counterterm for the gauge fields follows from gauge invariance; the absence of a four-fermion counterterm follows from dimension counting. The number of independent counterterms therefore matches the twelve parameters plus the field normalisations, which is the operational definition of renormalisability for this category.
+Writing $\mathcal L_{\mathrm{ren}}=\mathcal L+\delta\mathcal L$, the quadratic gauge terms receive $\delta Z_G$ and $\delta Z_A$ for the colour and photon curvatures; the fermion kinetic terms receive $\delta Z_{q_f}$ and $\delta Z_{\ell_2\pi\alpha_u}$; the mass terms receive $\delta m_f$ and $\delta m_2\pi\alpha_u$; and the couplings receive $\delta g_s$ and $\delta e$. The theta term can be shifted by the anomaly-induced phase of the fermion measure, so its renormalisation is tied to the chiral rotation and is not an independent perturbative divergence. The three-gluon and four-gluon vertices are not given independent counterterms because the Slavnov–Taylor identity ties them to the gluon field and coupling renormalisation; likewise the quark–gluon vertex is tied to $\delta Z_g$ and the quark wave function. The quark–photon and lepton–photon vertices are tied to $\delta e$ and the fermion wave functions by the Ward identity. The absence of a photon self-energy counterterm beyond $\delta Z_A$ follows from transversality; the absence of a mass counterterm for the gauge fields follows from gauge invariance; the absence of a four-fermion counterterm follows from dimension counting. The number of independent counterterms therefore matches the twelve parameters plus the field normalisations, which is the operational definition of renormalisability for this category.
 
 ### Consistency Audit
 
@@ -135,7 +135,7 @@ The ultraviolet and infrared limits provide two sharp consistency tests. In the 
 
 A second limit is heavy-fermion decoupling. When one fermion mass is much larger than the external momentum, its loop is expanded in inverse powers of the mass and matched onto local operators. Leading dimension-four terms renormalise the gauge couplings and the gauge kinetic terms; higher-dimension operators are suppressed by $1/m^2$ and above. Matching is perturbative because the heavy fermion is weakly coupled at its own mass scale, except in the colour sector near $\Lambda_{\mathrm{QCD}}$ where confinement requires a hadronic effective theory rather than a quark-gluon loop expansion.
 
-The third check is the anomaly. Vector gauge anomalies cancel pairwise because every retained Dirac species is vector-like: left and right transform in the same representation with the same charge. The axial anomaly does not cancel; its colour coefficient counts the quark flavours and its electromagnetic coefficient sums $N_cQ_f^2$ over quarks and $Q_\alpha^2$ over charged leptons. The anomaly is a one-loop triangle effect and is exact, not a scheme-dependent truncation. Its presence does not spoil renormalisability or gauge invariance because the anomalous current is the axial current, not a gauged current; the gauged vector currents remain conserved.
+The third check is the anomaly. Vector gauge anomalies cancel pairwise because every retained Dirac species is vector-like: left and right transform in the same representation with the same charge. The axial anomaly does not cancel; its colour coefficient counts the quark flavours and its electromagnetic coefficient sums $N_cQ_f^2$ over quarks and $Q_(2\pi\alpha_u)^{2}$ over charged leptons. The anomaly is a one-loop triangle effect and is exact, not a scheme-dependent truncation. Its presence does not spoil renormalisability or gauge invariance because the anomalous current is the axial current, not a gauged current; the gauged vector currents remain conserved.
 
 ### Worked Checks and Exercises
 

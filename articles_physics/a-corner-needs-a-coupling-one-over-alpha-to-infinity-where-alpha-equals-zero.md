@@ -1,12 +1,12 @@
-# __A Corner Needs a Coupling: $1/\alpha\to\infty$ Where $\alpha=0$__
+# __A Corner Needs a Coupling: $1/(2\pi\alpha_u)\to\infty$ Where $2\pi\alpha_u=0$__
 
 ----> <a href="../articles_physics_simplified/a-corner-needs-a-coupling-one-over-alpha-to-infinity-where-alpha-equals-zero_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
 ## Introduction
 
-**The question.** The strong-coupling corner is reached by making a coupling large: $\alpha\to\infty$, which is
-$1/\alpha\to0$ from the positive side. In the free layer every coupling is zero. Is $1/0$ a limit, and what kind of
+**The question.** The strong-coupling corner is reached by making a coupling large: $2\pi\alpha_u\to\infty$, which is
+$1/(2\pi\alpha_u)\to0$ from the positive side. In the free layer every coupling is zero. Is $1/0$ a limit, and what kind of
 corner does a vanishing coupling define?
 
 **The claim.** The strong-coupling corner is reached by making a coupling large; here all five are zero, and $1/0$
@@ -17,25 +17,25 @@ here.
 **The answer.**
 
 $$
-\boxed{\;\alpha\to\infty\ \Longrightarrow\ \frac1\alpha\to0\ \text{(the corner)};
-\qquad \alpha\equiv0\ \Longrightarrow\ \frac10\ \text{is not a limit}.\;}
+\boxed{\;2\pi\alpha_u\to\infty\ \Longrightarrow\ \frac{1}{2\pi\alpha_u}\to0\ \text{(the corner)};
+\qquad 2\pi\alpha_u\equiv0\ \Longrightarrow\ \frac10\ \text{is not a limit}.\;}
 $$
 
-**The four parts.** (1) The corner is $\alpha\to\infty$, equivalently $1/\alpha\to0$; the coordinate is the
-inverse coupling. (2) The term it would delete is the perturbative series in $\alpha$, order by order; here the
-series has one term, the free one, and there is no $\alpha$ to order it by. (3) The number it prints is none: $1/0$ is undefined, not infinite. (4) What it
+**The four parts.** (1) The corner is $2\pi\alpha_u\to\infty$, equivalently $1/(2\pi\alpha_u)\to0$; the coordinate is the
+inverse coupling. (2) The term it would delete is the perturbative series in $2\pi\alpha_u$, order by order; here the
+series has one term, the free one, and there is no $2\pi\alpha_u$ to order it by. (3) The number it prints is none: $1/0$ is undefined, not infinite. (4) What it
 refuses is a strong-coupling regime: a regime needs a coupling that can be made large, and the layer's is identically
 zero.
 
-**Why the title says $1/\alpha\to\infty$.** The corner requires $\alpha\to\infty$. The layer sits at $\alpha=0$,
-and there the inverse diverges in the opposite direction: $1/\alpha\to+\infty$ as $\alpha\to0^{+}$. So the title
+**Why the title says $1/(2\pi\alpha_u)\to\infty$.** The corner requires $2\pi\alpha_u\to\infty$. The layer sits at $2\pi\alpha_u=0$,
+and there the inverse diverges in the opposite direction: $1/(2\pi\alpha_u)\to+\infty$ as $2\pi\alpha_u\to0^{+}$. So the title
 names the failure rather than the corner. What the corner needs is an inverse that *vanishes*; what the layer has is
 an inverse that *blows up*. The two ends of the coupling line are not symmetric, because one is a theory and the
 other is a limit, and $1/0$ is at neither.
 
 **Standing.** The five couplings are the strong coupling, the weak isospin coupling, the hypercharge coupling, the
 Yukawa couplings and the quartic. All five are zero. The comparison values are
-$\alpha=1/137.036=7.297\times10^{-3}$ and $\alpha_s(M_Z)=0.1181$, so $1/\alpha_s=8.47$. The anomaly is the triangle
+$\alpha_u=1/861.023=1.161410\times10^{-3}$ and $\alpha_s(M_Z)=0.1181$, so $1/\alpha_s=8.47$. The anomaly is the triangle
 diagram, and the layer has no triangle.
 
 ## The Gauge Promotion, the Anomaly and the Axioms
@@ -53,11 +53,11 @@ vertices; the layer has none. So the anomaly coefficient is zero, and it is zero
 diagram does not exist. A reader may say the anomaly "cancels"; the sharper statement is that there is no triangle to
 cancel.
 
-**The axioms.** The layer's axioms include $\alpha=0$ for all five couplings. An axiom cannot be made large. The
+**The axioms.** The layer's axioms include $2\pi\alpha_u=0$ for all five couplings. An axiom cannot be made large. The
 strong-coupling corner is therefore not a limit the layer can take; it is a value the layer's definition excludes.
 
-**The corner's status.** A corner is a limit of a coordinate inside the theory. Here the coordinate $1/\alpha$
-exists only as a formal expression at $\alpha=0$, and a formal expression with a zero denominator is not a
+**The corner's status.** A corner is a limit of a coordinate inside the theory. Here the coordinate $1/(2\pi\alpha_u)$
+exists only as a formal expression at $2\pi\alpha_u=0$, and a formal expression with a zero denominator is not a
 coordinate. That is the article's first sentence in technical form.
 
 ## The Effective Theory
@@ -65,19 +65,19 @@ coordinate. That is the article's first sentence in technical form.
 The effective-theory language makes the difference between "large" and "undefined" precise, because it treats the
 coupling as a coordinate in a space.
 
-**The coupling space.** A theory with a coupling $\alpha$ has a one-dimensional family of theories parametrised by
-it. The strong-coupling corner is the endpoint $\alpha=\infty$ of that family, and the free theory is the endpoint
-$\alpha=0$.
+**The coupling space.** A theory with a coupling $2\pi\alpha_u$ has a one-dimensional family of theories parametrised by
+it. The strong-coupling corner is the endpoint $2\pi\alpha_u=\infty$ of that family, and the free theory is the endpoint
+$2\pi\alpha_u=0$.
 
-**The endpoints.** $\alpha=0$ is a perfectly good theory: it is the free one. $\alpha=\infty$ is a corner: the
+**The endpoints.** $2\pi\alpha_u=0$ is a perfectly good theory: it is the free one. $2\pi\alpha_u=\infty$ is a corner: the
 perturbative expansion fails there. The two endpoints are different kinds of object, and the layer sits exactly at
 the first.
 
-**The path.** To approach $\alpha=\infty$ one needs a path in the coupling space, and the path is supplied by the
+**The path.** To approach $2\pi\alpha_u=\infty$ one needs a path in the coupling space, and the path is supplied by the
 renormalisation group. The layer's beta function is zero, so there is no path: the coupling does not move. The
 endpoint is not approached, it is occupied.
 
-**The consequence.** The layer's position at $\alpha=0$ is not a limit point of the flow; it is a fixed point with
+**The consequence.** The layer's position at $2\pi\alpha_u=0$ is not a limit point of the flow; it is a fixed point with
 no flow. The strong-coupling corner is therefore not "far away" in the layer; it is not on the same line.
 
 ## Origin of the Model
@@ -88,9 +88,9 @@ The layer's origin is the ray, and the ray's output is the zero coupling.
 with the couplings removed.
 
 **The origin's arithmetic.** Fifty-three vertices become zero; the running becomes zero; the anomaly becomes zero.
-Each of those is a consequence of $\alpha=0$ and not an independent fact.
+Each of those is a consequence of $2\pi\alpha_u=0$ and not an independent fact.
 
-**The corner's absence.** Because $\alpha=0$ is definitional, the strong-coupling corner is absent from the
+**The corner's absence.** Because $2\pi\alpha_u=0$ is definitional, the strong-coupling corner is absent from the
 definition rather than empty of content. The distinction matters: an empty corner would have a coordinate and no
 term; an absent one has no coordinate at all.
 
@@ -111,11 +111,11 @@ makes the strong regime unreachable, and the corner is not part of the phase's d
 **The strong sector.** The corner is full: $\alpha_s$ grows in the infrared, and the strong-coupling regime is where
 confinement lives. The corner is a real regime with real content.
 
-**This layer.** The corner is undefinable: $\alpha\equiv0$, and $1/0$ is not a limit.
+**This layer.** The corner is undefinable: $2\pi\alpha_u\equiv0$, and $1/0$ is not a limit.
 
 **The table.**
 
-| category | $\alpha$ | $1/\alpha$ | verdict |
+| category | $2\pi\alpha_u$ | $1/(2\pi\alpha_u)$ | verdict |
 |---|---|---|---|
 | primordial phase, above $M_{\mathrm{VR}}$ | running | not reached | void |
 | strong sector | $0.1181$ at $M_Z$, growing | $8.47$ and falling | full |
@@ -130,10 +130,10 @@ The solutions are where the coupling's absence is most visible, because a strong
 about which solutions exist.
 
 **The solution set.** The twenty-five carriers' free equations have the usual mode expansions: plane waves for the
-vectors and the scalar, spinors for the fermions. The coefficients are arbitrary complex numbers, and no $\alpha$
+vectors and the scalar, spinors for the fermions. The coefficients are arbitrary complex numbers, and no $2\pi\alpha_u$
 appears in their equations.
 
-**Perturbation theory's premise.** In the display a solution is written as a series in $\alpha$ around the free one,
+**Perturbation theory's premise.** In the display a solution is written as a series in $2\pi\alpha_u$ around the free one,
 and the strong-coupling corner is where the series fails. Here the series has one term, and it is the free solution.
 
 **The would-be regime.** A strong-coupling regime would be a set of solutions not obtainable by perturbing the free
@@ -168,7 +168,7 @@ does not have to be applied to each of them separately: it is applied to the *ki
 | $y_f$ | the Yukawa vertex | no vertex |
 | $\varpi$ | the quartic $h^{4}$ | no vertex |
 
-**Why that matters for the corner.** The strong-coupling corner is $1/\alpha\to0$, and $\alpha$ is the coefficient of
+**Why that matters for the corner.** The strong-coupling corner is $1/(2\pi\alpha_u)\to0$, and $2\pi\alpha_u$ is the coefficient of
 a vertex. With no vertex there is no coefficient to invert, which is why the corner is undefinable rather than
 merely unreached. The argument is structural: it does not depend on the value zero, only on the absence of the kind
 of term that could carry a value.
@@ -184,20 +184,20 @@ description.
 
 ## Checks
 
-1. The electromagnetic value. $1/\alpha=137.036$, so $\alpha=7.297\times10^{-3}$.
+1. The electromagnetic value. $\alpha_u^{-1}=861.023$, so $\alpha_u=1.161410\times10^{-3}$.
 2. The strong value. $\alpha_s(M_Z)=0.1181$, so $1/\alpha_s=8.47$.
 3. The five couplings. All zero; the ray's output.
-4. The limit. $\alpha\to0^{+}$ gives $1/\alpha\to+\infty$ along every path, but $\alpha\equiv0$ has no path; the
-   corner's own expression $1/\alpha\to0$ is at the far end, $\alpha\to\infty$.
+4. The limit. $2\pi\alpha_u\to0^{+}$ gives $1/(2\pi\alpha_u)\to+\infty$ along every path, but $2\pi\alpha_u\equiv0$ has no path; the
+   corner's own expression $1/(2\pi\alpha_u)\to0$ is at the far end, $2\pi\alpha_u\to\infty$.
 5. The anomaly. The triangle has three vertices; the layer has $0$ of $53$, so the coefficient is zero by absence.
 6. The verdicts. Three categories, three verdicts: void, full, undefinable.
 
 ## Summary
 
-The strong-coupling corner is the endpoint $\alpha=\infty$ of a one-parameter family of theories. The free layer
-sits at the other endpoint, $\alpha=0$, and it sits there definitionally.
+The strong-coupling corner is the endpoint $2\pi\alpha_u=\infty$ of a one-parameter family of theories. The free layer
+sits at the other endpoint, $2\pi\alpha_u=0$, and it sits there definitionally.
 
-At $\alpha\equiv0$ the expression $1/\alpha$ is undefined, not infinite, so the corner is absent from the definition
+At $2\pi\alpha_u\equiv0$ the expression $1/(2\pi\alpha_u)$ is undefined, not infinite, so the corner is absent from the definition
 rather than empty of content. A corner needs a coupling that can be varied.
 
 The corpus therefore has three verdicts on one corner: void in the primordial phase's first form, full in the strong
@@ -207,8 +207,8 @@ sector, undefinable here.
 
 | symbol | meaning |
 |---|---|
-| $\alpha$ | a coupling; zero for all five here |
-| $1/\alpha$ | the corner's coordinate |
+| $2\pi\alpha_u$ | a coupling; zero for all five here |
+| $1/(2\pi\alpha_u)$ | the corner's coordinate |
 | $\alpha_s$ | the strong coupling, $0.1181$ at $M_Z$ |
 | $M_{\mathrm{VR}}$ | the scale above which the primordial phase's first form is stated |
 | $53$ | the display's vertex count, zero here |

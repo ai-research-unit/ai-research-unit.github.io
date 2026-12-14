@@ -3,7 +3,7 @@
 ----> <a href="../articles_physics/the-corner-with-no-theory-side-number-v-squared-over-four-and-nothing-else.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** The first term the non-relativistic corner deletes is $p^{4}/8m^{3}$, and its relative size is $p^{2}/4m^{2}=v^{2}/4$. The coefficient is fixed by the layer; the variable is not in the layer. QED printed $(Z\alpha)^{2}$ because a Coulomb problem supplied $Z$, but here there is no potential and the theory supplies only $c$, which is in the arena and none of the ten parameters. So the corner prints a formula and no value: the first budget in the corpus empty for want of a quantity rather than a symbol.
+**Claim.** The first term the non-relativistic corner deletes is $p^{4}/8m^{3}$, and its relative size is $p^{2}/4m^{2}=v^{2}/4$. The coefficient is fixed by the layer; the variable is not in the layer. QED printed $(2\pi Z\alpha_u)^{2}$ because a Coulomb problem supplied $Z$, but here there is no potential and the theory supplies only $c$, which is in the arena and none of the ten parameters. So the corner prints a formula and no value: the first budget in the corpus empty for want of a quantity rather than a symbol.
 
 We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 
@@ -24,13 +24,13 @@ The coefficient $\tfrac14$ is the layer's. The momentum $p$ is a property of a s
 
 ### 2. QED's contrast
 
-In hydrogen the Coulomb problem fixes $p=Z\alpha m_ec$, so
+In hydrogen the Coulomb problem fixes $p=2\pi Z\alpha_u m_ec$, so
 
 $$
-\frac{p^{2}}{4m^{2}}=\frac{(Z\alpha)^{2}}{4}=1.33\times10^{-5},
+\frac{p^{2}}{4m^{2}}=\frac{(2\pi Z\alpha_u)^{2}}{4}=1.33\times10^{-5},
 $$
 
-of the same order as the fine structure's $(Z\alpha)^{2}=5.3\times10^{-5}$. The number exists because the potential supplied $Z$ and $\alpha$.
+of the same order as the fine structure's $(2\pi Z\alpha_u)^{2}=5.3\times10^{-5}$. The number exists because the potential supplied $Z$ and $2\pi\alpha_u$.
 
 ### 3. The free layer has no potential
 
@@ -46,8 +46,8 @@ There is no force, so no binding energy sets $v$. The only candidates are bounda
 | corner | bar | carries |
 |---|---|---|
 | strong coupling | $\alpha_s/\pi=3.75\times10^{-2}$ | a coupling |
-| electrodynamics | $\alpha/\pi=2.3\times10^{-3}$ | a coupling |
-| fine structure | $(Z\alpha)^{2}=5.3\times10^{-5}$ | a charge |
+| electrodynamics | $2\alpha_u=2.3\times10^{-3}$ | a coupling |
+| fine structure | $(2\pi Z\alpha_u)^{2}=5.3\times10^{-5}$ | a charge |
 | this corner | $v^{2}/4$ | nothing |
 
 The first three are prices. The fourth is a formula without a price, and that is the article's signature.
@@ -86,7 +86,7 @@ every value, depending on how it is prepared.
 
 1. The first deleted term of the non-relativistic tower is $p^{4}/8m^{3}$, of relative size $p^{2}/4m^{2}=v^{2}/4$.
 2. The coefficient is the layer's; the momentum is not.
-3. QED could print $(Z\alpha)^{2}$ because a Coulomb problem fixed the momentum.
+3. QED could print $(2\pi Z\alpha_u)^{2}$ because a Coulomb problem fixed the momentum.
 4. The free layer has no potential, so the process sets $v$ and the corner prints no value.
 5. It is the first budget in the corpus empty for want of a quantity rather than a symbol.
 

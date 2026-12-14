@@ -1,4 +1,4 @@
-# __The Darwin Lagrangian: The Exact $v^{2}$ Current–Current Term and Its $(Z\alpha)^2$ Error__
+# __The Darwin Lagrangian: The Exact $v^{2}$ Current–Current Term and Its $(2\pi Z\alpha_u)^2$ Error__
 
 ----> <a href="../articles_physics_simplified/the-darwin-lagrangian-the-exact-v-squared-current-current-term-and-its-z-alpha-squared-error_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
@@ -11,7 +11,7 @@ coefficient has no free parameter and no loop. The article asks what "exact at i
 term's own error is.
 
 **The claim.** The $v^{2}$ current–current term is exact at its order — the Liénard–Wiechert expansion's
-coefficient is fixed by the charge and current densities with no freedom — and its error is $(Z\alpha)^{2}$ relative
+coefficient is fixed by the charge and current densities with no freedom — and its error is $(2\pi Z\alpha_u)^{2}$ relative
 to itself, because the omitted $v^{4}$ terms are smaller by $v^{2}$.
 
 **The answer.**
@@ -21,7 +21,7 @@ $$
 L_{\mathrm{int}}=\frac{e^{2}}{8\pi}\frac{\mathbf v_1\cdot\mathbf v_2
 +(\mathbf v_1\cdot\vec u_r)(\mathbf v_2\cdot\vec u_r)}{r},
 \qquad
-\frac{\delta L_{\mathrm{int}}}{L_{\mathrm{int}}}\sim\Bigl(v\Bigr)^{2}=(Z\alpha)^{2}=5.3\times10^{-5}
+\frac{\delta L_{\mathrm{int}}}{L_{\mathrm{int}}}\sim\Bigl(v\Bigr)^{2}=(2\pi Z\alpha_u)^{2}=5.3\times10^{-5}
 \;}
 $$
 
@@ -30,9 +30,9 @@ not the non-relativistic reduction's Darwin *term* in the hydrogen Hamiltonian, 
 same name; and it is not a calculation of the fine structure, which belongs to the bound-state article. It is one
 term, its exactness and its error.
 
-**Standing.** The charge is $e$, the masses $m_a$, and the separation $r$. The expansion parameter is $v\sim Z\alpha$,
-so $(Z\alpha)^{2}=5.3\times10^{-5}$; for hydrogen the $v^{2}$ correction to the binding is of that relative size,
-about $2.3527\times10^{-32}$. The coefficient $\alpha/2$ is $e^{2}/8\pi$ in the units of the box.
+**Standing.** The charge is $e$, the masses $m_a$, and the separation $r$. The expansion parameter is $v\sim 2\pi Z\alpha_u$,
+so $(2\pi Z\alpha_u)^{2}=5.3\times10^{-5}$; for hydrogen the $v^{2}$ correction to the binding is of that relative size,
+about $2.3527\times10^{-32}$. The coefficient $2\pi\alpha_u/2$ is $e^{2}/8\pi$ in the units of the box.
 
 ## The Density and the Action from the Force
 
@@ -61,7 +61,7 @@ longitudinal piece's weight is fixed by the continuity equation that the Coulomb
 $1:1$ is therefore not a fit: it is the statement that the interaction is the minimal coupling's, expanded.
 
 **The error.** The omitted terms are $v^{4}$, and their size relative to the Darwin term is $v^{2}$, which at
-the atomic scale is $(Z\alpha)^{2}=5.3\times10^{-5}$. That is the term's own error, and the article states it as a
+the atomic scale is $(2\pi Z\alpha_u)^{2}=5.3\times10^{-5}$. That is the term's own error, and the article states it as a
 relative error because the term is itself a relative correction.
 
 ## The Field Equation
@@ -71,7 +71,7 @@ The Darwin Lagrangian's equations of motion are Newton's law with the Darwin for
 **The force.** Varying the Lagrangian gives
 
 $$
-m_a\mathbf a_a=\sum_{b\neq a}\Bigl[-\frac{e^{2}}{4\pi}\frac{\vec u_{r,ab}}{r_{ab}^{2}}
+m_a\mathbf a_a=\sum_{b\neq a}\Bigl[-e^{2}\frac{\vec u_{r,ab}}{r_{ab}^{2}}
 +\frac{e^{2}}{8\pi}\frac{\mathrm d}{\mathrm dt}\frac{\mathbf v_a+\mathbf v_b-(\mathbf v_a\cdot\vec u_r)\vec u_r}{r_{ab}}\Bigr],
 $$
 
@@ -121,7 +121,7 @@ the same coefficient read in the two settings, and not through an identity. The 
 corpus contains both.
 
 **The error's size in the spectrum.** The Darwin Lagrangian's omitted $v^{4}$ terms shift the levels by
-$(Z\alpha)^{2}$ relative to the $v^{2}$ correction, which is $(Z\alpha)^{4}=2.8\times10^{-9}$ of $m_e$,
+$(2\pi Z\alpha_u)^{2}$ relative to the $v^{2}$ correction, which is $(2\pi Z\alpha_u)^{4}=2.8\times10^{-9}$ of $m_e$,
 $4.7381\times10^{-32}$. That is the fine structure's order, and it is the previous article's series remainder.
 
 ## The Regulator and the Subtraction
@@ -154,13 +154,13 @@ nontrivial number and it is exact.
 **The chain's output.** The Darwin Lagrangian, whose Euler–Lagrange equations are the two-body equations of motion
 at order $v^{2}$. The output is closed: two positions, two velocities, no field.
 
-**The chain's error.** The next term is $v^{4}$, and its matrix elements are $(Z\alpha)^{4}m_e$. The chain is
+**The chain's error.** The next term is $v^{4}$, and its matrix elements are $(2\pi Z\alpha_u)^{4}m_e$. The chain is
 therefore exact at its order and short by the series' next term, which is the article's one error statement.
 
 ## The Applications
 
 **The hydrogen fine structure.** The Darwin Lagrangian's $v^{2}$ terms give the relativistic kinetic correction, the
-spin–orbit coupling and the contact term, and the three together produce the fine structure's $(Z\alpha)^{4}$
+spin–orbit coupling and the contact term, and the three together produce the fine structure's $(2\pi Z\alpha_u)^{4}$
 splitting. The coefficient's exactness is what makes the splitting a test of the expansion rather than of a fit.
 
 **The two-electron atom.** The electron–electron interaction's $v^{2}$ terms give the magnetic and retardation
@@ -172,7 +172,7 @@ fine structure larger by the same factor. The application tests the coefficient 
 the Lagrangian.
 
 **The bound-state QED comparison.** The Darwin Lagrangian's spectrum, compared with the exact Dirac Coulomb spectrum
-expanded in $(Z\alpha)^{2}$, agrees term by term at order $(Z\alpha)^{4}$. The comparison is the article's check, and
+expanded in $(2\pi Z\alpha_u)^{2}$, agrees term by term at order $(2\pi Z\alpha_u)^{4}$. The comparison is the article's check, and
 it is exact at that order rather than approximate.
 
 **The variational route.** Varying the Lagrangian with respect to the two positions gives the Lorentz force on each
@@ -198,15 +198,15 @@ the Lorentz force's $\mathbf v\times\mathbf B$ and whose other half is the retar
 weight in the action, and separating them is what the corpus's magnetic-interaction article already does.
 
 **The order's meaning in the spectrum.** A $v^{2}$ term in the Lagrangian is a $v^{2}$ correction to an energy
-of order $m_e$, and in a Coulomb bound state $v^{2}$ is $(Z\alpha)^{2}$. The four fine-structure terms are
+of order $m_e$, and in a Coulomb bound state $v^{2}$ is $(2\pi Z\alpha_u)^{2}$. The four fine-structure terms are
 therefore one order in the Lagrangian's parameter and four structures in the spectrum.
 ## Checks
 
 1. The term. $\frac{e^{2}}{8\pi\,r}[\mathbf v_1\cdot\mathbf v_2+(\mathbf v_1\cdot\vec u_r)(\mathbf v_2\cdot\vec u_r)]$.
 2. The order. $v^{2}$.
-3. The coefficient. $e^{2}/8\pi=\alpha/2$ in the article's units; no free parameter.
+3. The coefficient. $e^{2}/8\pi=2\pi\alpha_u/2$ in the article's units; no free parameter.
 4. The exactness. Exact at its order; the $1:1$ weight is fixed by Galilean invariance and the continuity equation.
-5. The error. $v^{2}=(Z\alpha)^{2}=5.3\times10^{-5}$ relative.
+5. The error. $v^{2}=(2\pi Z\alpha_u)^{2}=5.3\times10^{-5}$ relative.
 6. The omitted order. $v^{4}$.
 7. The force. Newton's with the Darwin force, velocity- and acceleration-dependent.
 8. The Hamiltonian. Kinetic plus the interaction at the canonical momenta.
@@ -216,21 +216,21 @@ therefore one order in the Lagrangian's parameter and four structures in the spe
 12. The spin–orbit. Absent from the Lagrangian; the spin is a label.
 13. The name trap. Darwin Lagrangian $\neq$ Darwin term $\frac{e}{8m^{2}}\nabla\!\cdot\!\mathbf E$; the two meet
 at the contact piece $\frac{e^{2}}{8m^{2}}\delta^{3}(\mathbf r_{12})$.
-14. The spectral size. $(Z\alpha)^{2}$ of the $v^{2}$ correction $=4.7381\times10^{-32}$.
+14. The spectral size. $(2\pi Z\alpha_u)^{2}$ of the $v^{2}$ correction $=4.7381\times10^{-32}$.
 15. The corner's accuracy. The fine structure's order, not the Lamb shift's.
 
 ## Summary
 
 The Darwin Lagrangian's $v^{2}$ current–current term is exact at its order: the coefficient is fixed, the $1:1$
-weight is fixed by Galilean invariance, and there is no loop. Its error is $(Z\alpha)^{2}=5.3\times10^{-5}$ relative
-to itself, which in the spectrum is $(Z\alpha)^{4}=2.8\times10^{-9}$ of $m_e$.
+weight is fixed by Galilean invariance, and there is no loop. Its error is $(2\pi Z\alpha_u)^{2}=5.3\times10^{-5}$ relative
+to itself, which in the spectrum is $(2\pi Z\alpha_u)^{4}=2.8\times10^{-9}$ of $m_e$.
 
 | quantity | value |
 |---|---|
 | the term | $\frac{e^{2}}{8\pi\,r}[\mathbf v_1\cdot\mathbf v_2+(\mathbf v_1\cdot\vec u_r)(\mathbf v_2\cdot\vec u_r)]$ |
 | order | $v^{2}$ |
 | coefficient | $e^{2}/8\pi$, no freedom |
-| error | $(Z\alpha)^{2}=5.3\times10^{-5}$ relative |
+| error | $(2\pi Z\alpha_u)^{2}=5.3\times10^{-5}$ relative |
 | spectral size | $4.7381\times10^{-32}$ |
 | symmetry | Galilean |
 
@@ -243,8 +243,8 @@ coefficient is not a matching parameter.
 |---|---|
 | $L_{\mathrm{int}}$ | the Darwin interaction |
 | $\vec u_r$ | the unit separation |
-| $e^{2}/8\pi$ | the coefficient, $\alpha/2$ |
-| $(Z\alpha)^{2}$ | $5.3\times10^{-5}$, the term's error |
+| $e^{2}/8\pi$ | the coefficient, $2\pi\alpha_u/2$ |
+| $(2\pi Z\alpha_u)^{2}$ | $5.3\times10^{-5}$, the term's error |
 | Darwin term | $\frac{e}{8m^{2}}\nabla\!\cdot\!\mathbf E$, a different object |
 | Darwin Lagrangian | the $v^{2}$ two-body interaction |
 

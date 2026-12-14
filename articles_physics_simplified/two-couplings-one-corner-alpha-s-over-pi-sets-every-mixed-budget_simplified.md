@@ -3,17 +3,17 @@
 ----> <a href="../articles_physics/two-couplings-one-corner-alpha-s-over-pi-sets-every-mixed-budget.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is a simplified version. -->
 
-**Claim.** The loop corner is one corner with two remainders. The strong one is $\alpha_s/\pi=3.75\times10^{-2}$ and the electromagnetic one is $\alpha/\pi=2.32\times10^{-3}$, a factor $16.2$ apart. A calculation carrying both is priced by the larger: the strong sector spends $99.6\%$ of the budget, and no electromagnetic precision recovers it.
+**Claim.** The loop corner is one corner with two remainders. The strong one is $\alpha_s/\pi=3.75\times10^{-2}$ and the electromagnetic one is $2\alpha_u=2.32\times10^{-3}$, a factor $16.2$ apart. A calculation carrying both is priced by the larger: the strong sector spends $99.6\%$ of the budget, and no electromagnetic precision recovers it.
 
 $$
 \boxed{\;
 \frac{\alpha_s}{\pi}=3.75\times10^{-2},
 \qquad
-\frac{\alpha}{\pi}=2.32\times10^{-3},
+2\alpha_u=2.32\times10^{-3},
 \qquad
-\frac{\alpha_s/\pi}{\alpha/\pi}=16.2,
+\frac{\alpha_s/\pi}{2\alpha_u}=16.2,
 \qquad
-\frac{(\alpha_s/\pi)^{2}}{(\alpha_s/\pi)^{2}+(\alpha/\pi)^{2}}=0.996
+\frac{(\alpha_s/\pi)^{2}}{(\alpha_s/\pi)^{2}+(2\alpha_u)^{2}}=0.996
 \;}
 $$
 
@@ -26,7 +26,7 @@ The corner sends $\varepsilon_{\mathrm{cls}}\to0$ once. The Gaussian determinant
 ### 2. The two rates
 
 $$ \frac{\alpha_s}{\pi}=\frac{0.1179}{\pi}=3.75\times10^{-2}, \qquad
-\frac{\alpha}{\pi}=\frac{0.007297}{\pi}=2.32\times10^{-3}. $$ The two rates differ by the group factor
+2\alpha_u=\frac{0.0011614}{\pi}=2.32\times10^{-3}. $$ The two rates differ by the group factor
 $C_F=4/3$ and by the charge, so the ratio $16.2$ is a statement about the representation the relic is
 attached to, not about how well either is measured.
 
@@ -39,7 +39,7 @@ squares, the smaller relic can never be recovered from the sum: it moves the tot
 is four parts in a thousand of the larger one.
 
 $$
-\delta=\sqrt{\left(c_s\frac{\alpha_s}{\pi}\right)^{2}+\left(c_e\frac{\alpha}{\pi}\right)^{2}}.
+\delta=\sqrt{\left(c_s\frac{\alpha_s}{\pi}\right)^{2}+\left(c_e2\alpha_u\right)^{2}}.
 $$
 
 With unit coefficients this is $3.76\times10^{-2}$, which differs from the strong term alone by $0.2\%$. The electromagnetic term corrects the error bar, not the answer.

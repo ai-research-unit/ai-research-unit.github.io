@@ -1,4 +1,4 @@
-# __The Corner the Parameters Cannot Price: $(Z\alpha)^2$ Is Hydrogen's, and Hydrogen Is Not in the Density__
+# __The Corner the Parameters Cannot Price: $(2\pi Z\alpha_u)^2$ Is Hydrogen's, and Hydrogen Is Not in the Density__
 
 ----> <a href="../articles_physics_simplified/the-corner-the-parameters-cannot-price-z-alpha-squared-is-hydrogen-s_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
@@ -8,7 +8,7 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 ## Introduction
 
 **The question.** This is the *The Applications* sub-slot of the non-relativistic limit, corner 2. The corner's value
-in hydrogen is $(Z\alpha)^{2}=5.3\times10^{-5}$, and that number is the most accurately tested expansion parameter in
+in hydrogen is $(2\pi Z\alpha_u)^{2}=5.3\times10^{-5}$, and that number is the most accurately tested expansion parameter in
 physics. But hydrogen is a bound state of an electron and a proton, and the proton is not one of the twelve fermion
 fields of the display. What is the corner's value a fact about, and can the density state it without leaving itself?
 
@@ -21,9 +21,9 @@ is the proton.
 
 $$
 \boxed{\;
-(Z\alpha)^{2}=5.3\times10^{-5},
+(2\pi Z\alpha_u)^{2}=5.3\times10^{-5},
 \qquad
-4.444\times10^{-28}=\frac{Z^{2}\alpha^{2}m_e}{2},
+4.444\times10^{-28}=\frac{Z^{2}(2\pi\alpha_u)^{2}m_e}{2},
 \qquad
 \frac{4.444\times10^{-28}}{3.065\times10^{-20}}=1.4\times10^{-8}
 \;}
@@ -35,7 +35,7 @@ hydrogen-atom article, which solves the Coulomb problem; this article asks what 
 the display.
 
 **Standing.** The density is $\mathcal L^{(4)}$: eight lines, forty-nine rows, nineteen parameters. The parameters
-used are $\alpha(0)=0.007297$ and $m_e=1.670\times10^{-20}$. The values assumed are the Rydberg $4.444\times10^{-28}$, the proton mass
+used are $\alpha_u(0)=0.0011614$ and $m_e=1.670\times10^{-20}$. The values assumed are the Rydberg $4.444\times10^{-28}$, the proton mass
 $3.0659\times10^{-20}$, and $Z=1$. The proton is not a field of the density; it is a composite of the quark fields the density
 does carry.
 
@@ -43,17 +43,17 @@ does carry.
 
 The non-relativistic corner is reached by $v\to0$, and in a hydrogenic atom the velocity is fixed by the coupling.
 
-**The velocity.** A Coulomb bound state has $v=Z\alpha$ in the Bohr model, and the virial theorem makes the same
+**The velocity.** A Coulomb bound state has $v=2\pi Z\alpha_u$ in the Bohr model, and the virial theorem makes the same
 statement for the expectation values. For hydrogen, $v=7.3\times10^{-3}$ and $(v)^{2}=5.3\times10^{-5}$. The
 corner is turned by a factor $2\times10^{4}$ in the squared ratio, which is why hydrogen is the corner's showcase.
 
 **The energy.** The binding energy is
 
 $$
-E_n=-\frac{Z^{2}\alpha^{2}m_e}{2n^{2}},
+E_n=-\frac{Z^{2}(2\pi\alpha_u)^{2}m_e}{2n^{2}},
 $$
 
-so the ground state sits $4.444\times10^{-28}$ below the threshold. The same $\alpha^{2}$ appears in the energy and in the
+so the ground state sits $4.444\times10^{-28}$ below the threshold. The same $(2\pi\alpha_u)^{2}$ appears in the energy and in the
 expansion parameter: the corner's small number and the bound state's binding are one number seen twice.
 
 **What the corner keeps.** It keeps the Coulomb potential, the Schrödinger equation, the discrete spectrum and the
@@ -73,7 +73,7 @@ places each of them against the corner's parameter.
 | reduced mass | $2.418\times10^{-30}$ | $5.4\times10^{-4}$ | the proton's mass |
 | fine structure | $1.470\times10^{-33}$ | $3.3\times10^{-6}$ | the corner's own remainder |
 | hyperfine splitting | $1.928\times10^{-33}$ | $4.3\times10^{-7}$ | the proton's magnetic moment |
-| Lamb splitting | $1.438\times10^{-33}$ | $3.2\times10^{-7}$ | the loop, at $Z\alpha$ order |
+| Lamb splitting | $1.438\times10^{-33}$ | $3.2\times10^{-7}$ | the loop, at $2\pi Z\alpha_u$ order |
 | finite proton size | $1.503\times10^{-36}$ | $3.4\times10^{-10}$ | the proton's charge radius |
 
 **How to read the ledger.** The largest entry is a property of the proton's mass, not of the density's coupling. The
@@ -91,7 +91,7 @@ corrections, not the object they correct, and that distinction is the article's 
 The corner's value is not a property of the density. It is a property of a solution of the density's equations, and
 the solution needs an object the density does not contain.
 
-**What $(Z\alpha)^{2}$ is.** It is the square of the electron's orbital velocity, the speed of light being one. The orbital velocity is set by the binding potential, and the binding potential is set by the proton's
+**What $(2\pi Z\alpha_u)^{2}$ is.** It is the square of the electron's orbital velocity, the speed of light being one. The orbital velocity is set by the binding potential, and the binding potential is set by the proton's
 charge. The number therefore depends on the proton, and the proton is not one of the nineteen parameters.
 
 **What the density supplies.** The density supplies the electron field, the photon field, the charge $e$ and the
@@ -103,11 +103,11 @@ $1.4\times10^{-8}$ of the carrier's rest energy. That ratio is the small number 
 treatment of the *nucleus* excellent, and it is not one of the nineteen. It is a ratio of two scales, one of which the
 density does not own.
 
-**The two small numbers.** $(Z\alpha)^{2}=5.3\times10^{-5}$ is the electron's velocity squared, and $4.444\times10^{-28}$ over $3.065\times10^{-20}$ is $1.4\times10^{-8}$, the binding over the proton mass. The first is the corner's parameter; the second is
+**The two small numbers.** $(2\pi Z\alpha_u)^{2}=5.3\times10^{-5}$ is the electron's velocity squared, and $4.444\times10^{-28}$ over $3.065\times10^{-20}$ is $1.4\times10^{-8}$, the binding over the proton mass. The first is the corner's parameter; the second is
 the ratio that makes the proton slow. Both are small, and only the first is a coordinate.
 
 **Why the number is not a parameter's value.** A parameter's value is a number the density states and a measurement
-fixes. $(Z\alpha)^{2}$ is neither: it is computed from a solution, and the solution needs a charge the density does
+fixes. $(2\pi Z\alpha_u)^{2}$ is neither: it is computed from a solution, and the solution needs a charge the density does
 not carry. The one way to make it a parameter's value is to add the proton as an external background field. Then
 $Z$ is a label on the background, the density is a density *in* a background, and the row count has not changed
 because a background is not a field of the content. The corpus's background-field article makes exactly this move for
@@ -122,10 +122,10 @@ The density can state a bound state of two fields it contains, and it cannot sta
 
 | bound state | constituents | in the density? | corner value |
 |---|---|---|---|
-| positronium | $e^{+}e^{-}$ | yes, both are electron fields | $(Z\alpha)^{2}=5.3\times10^{-5}$ |
-| muonium | $\mu^{+}e^{-}$ | yes, both are charged leptons | $(Z\alpha)^{2}=5.3\times10^{-5}$ |
-| hydrogen | $p e^{-}$ | no, the proton is composite | $(Z\alpha)^{2}=5.3\times10^{-5}$ |
-| deuterium | $d e^{-}$ | no, the deuteron is composite | $(Z\alpha)^{2}=5.3\times10^{-5}$ |
+| positronium | $e^{+}e^{-}$ | yes, both are electron fields | $(2\pi Z\alpha_u)^{2}=5.3\times10^{-5}$ |
+| muonium | $\mu^{+}e^{-}$ | yes, both are charged leptons | $(2\pi Z\alpha_u)^{2}=5.3\times10^{-5}$ |
+| hydrogen | $p e^{-}$ | no, the proton is composite | $(2\pi Z\alpha_u)^{2}=5.3\times10^{-5}$ |
+| deuterium | $d e^{-}$ | no, the deuteron is composite | $(2\pi Z\alpha_u)^{2}=5.3\times10^{-5}$ |
 
 The corner's value is the same in all four because it depends on the charge and the electron mass, not on the
 nucleus's internal structure. What differs is whether the density can write the bound state down.
@@ -151,7 +151,7 @@ a reader mistakes it for a table of accuracies.
 
 The proton is imported once as a charge and once as a mass, and the second import is the larger of the two.
 
-**The reduced mass.** The Rydberg is not $\alpha^{2}m_e/2$ but $\alpha^{2}\mu/2$, with
+**The reduced mass.** The Rydberg is not $(2\pi\alpha_u)^{2}m_e/2$ but $(2\pi\alpha_u)^{2}\mu/2$, with
 $\mu=m_em_p/(m_e+m_p)$. The correction is
 
 $$
@@ -176,10 +176,10 @@ parameter is the smallest of the three numbers, which is the precise sense in wh
 the most dependent on what the density does not contain.
 
 **The finite-size shift in numbers.** The charge radius gives a level shift of
-$(2/3)\pi Z\alpha\,|\tilde{Ξ}(0)|^{2}r_p^{2}$, which for the $1S$ state is $1.503\times10^{-36}$. That is two orders
+$(2/3)\pi 2\pi Z\alpha_u\,|\tilde{Ξ}(0)|^{2}r_p^{2}$, which for the $1S$ state is $1.503\times10^{-36}$. That is two orders
 below the corner's fine structure and seven below the reduced-mass shift. The proton's size is therefore the smallest
 of the three imports in hydrogen, and the largest in muonic hydrogen, where the muon's Bohr radius is $207$ times
-smaller and the same radius shifts the levels by $5$ meV. One import, two atoms, two completely different
+smaller and the same radius shifts the levels by $1.6338\times10^{-31}$. One import, two atoms, two completely different
 consequences: that is what it means for the object to be outside the density.
 
 
@@ -205,7 +205,7 @@ enumerate.
 
 ## What This Article Adds
 
-The corpus states $(Z\alpha)^{2}=5.3\times10^{-5}$ in the non-relativistic articles and solves the hydrogen problem in
+The corpus states $(2\pi Z\alpha_u)^{2}=5.3\times10^{-5}$ in the non-relativistic articles and solves the hydrogen problem in
 [the hydrogen article](../articles_physics/the-hydrogen-atom-in-biquaternionic-form-the-non-relativistic-case.html).
 What is not already there is the bookkeeping of what the number is a fact about: the binding-over-carrier ratio
 $1.4\times10^{-8}$, the table of four bound states and which of them the density can write, and the statement that the
@@ -216,9 +216,9 @@ missing object is the proton. The one thing this article adds is that ledger.
 | symbol | meaning |
 |---|---|
 | $Z$ | the nuclear charge, $1$ for hydrogen |
-| $\alpha$ | the fine-structure constant, $0.007297$ |
-| $Z\alpha$ | the bound-state velocity ratio, $7.3\times10^{-3}$ |
-| $(Z\alpha)^{2}$ | the corner's parameter, $5.3\times10^{-5}$ |
+| $2\pi\alpha_u$ | the fine-structure constant, $0.0011614$ |
+| $2\pi Z\alpha_u$ | the bound-state velocity ratio, $7.3\times10^{-3}$ |
+| $(2\pi Z\alpha_u)^{2}$ | the corner's parameter, $5.3\times10^{-5}$ |
 | $4.444\times10^{-28}$ | the hydrogen binding energy |
 | $3.065\times10^{-20}$ | the proton rest energy |
 

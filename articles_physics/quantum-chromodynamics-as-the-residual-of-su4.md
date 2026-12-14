@@ -207,7 +207,7 @@ The anomaly is now partly supplied, and the position has to be stated carefully 
 
 $$
 \langle\tilde\nabla_\Phi,\tilde J_{\Phi,5}\rangle_{\natural}=\sum_{\imath}\frac{\partial j_{5\imath}}{\partial R_{\imath}}
-=2im\,\mathrm{Sc}\bigl(\tilde{Ξ}^*\tilde{Ξ}\,\vec e_y\bigr)-\frac{e^2}{16\pi^2}\,\epsilon_{\imath\jmath\rho\sigma}F_{\imath\jmath}F_{\rho\sigma},
+=2im\,\mathrm{Sc}\bigl(\tilde{Ξ}^*\tilde{Ξ}\,\vec e_y\bigr)-\alpha_u/2\,\epsilon_{\imath\jmath\rho\sigma}F_{\imath\jmath}F_{\rho\sigma},
 $$
 
 identifies the anomaly density with the second biquaternion invariant $I_2=\vec E\cdot\vec B$, exhibits the 't Hooft vertex as a product of the bilinears the framework already carries, and verifies the Standard Model's cancellation conditions generation by generation. What is imported there is the coefficient, quoted from standard field theory rather than derived, and the triangle coefficient $\mathrm{Tr}_R[T_a\{T_b,T_c\}]$ runs over the representation $R$ of whatever symmetry group is supplied — for the strong group, which the framework does not own. The $\theta$-angle and strong $CP$ lie outside that article by its own statement. So the QCD-specific gap is narrower than it was and is still real: the anomaly is formulated at the level of a single abelian current, and the dressed coefficient, the flavour-singlet $\mathrm{U}(1)_A$ at $N_f$ flavours, and the strong $CP$ question remain unbuilt.

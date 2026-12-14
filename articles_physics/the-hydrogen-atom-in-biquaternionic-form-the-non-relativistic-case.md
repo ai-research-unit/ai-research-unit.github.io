@@ -7,7 +7,7 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 
 ## Introduction
 
-The hydrogen atom is the Coulomb problem: a particle of mass $m$ bound by the central potential $V(r)=-\kappa/r$, where $\kappa = Ze^2/(4\pi)$ for a nucleus of charge $Ze$. In the standard non-relativistic treatment the problem is solved by separating the Laplacian in spherical coordinates, reducing it to a radial equation. The bound-state energies are
+The hydrogen atom is the Coulomb problem: a particle of mass $m$ bound by the central potential $V(r)=-\kappa/r$, where $\kappa = Z2\pi\alpha_u$ for a nucleus of charge $Ze$. In the standard non-relativistic treatment the problem is solved by separating the Laplacian in spherical coordinates, reducing it to a radial equation. The bound-state energies are
 
 $$
 E_n = -\frac{m\,\kappa^{2}}{2\,\frac{1}{4\pi^{2}}\,n^{2}},
@@ -264,10 +264,10 @@ A fifth, smaller point is worth a line. The corpus's biquaternion special-functi
 **The relativistic case is solved by the same three steps, with one substitution.** The radial reduction produces a two-component system whose angular part is labelled by the Dirac–Coulomb quantum number $\kappa_{\mathrm{dc}}=\pm(j+\tfrac12)$ rather than by $\ell$; the bound-state solution is again a Laguerre polynomial times a power; and the spectrum is the Sommerfeld–Dirac formula
 
 $$
-E_{n,\kappa_{\mathrm{dc}}}=m\left[1+\frac{(Z\alpha)^{2}}{\bigl(n-|\kappa_{\mathrm{dc}}|+\sqrt{\kappa_{\mathrm{dc}}^{2}-(Z\alpha)^{2}}\bigr)^{2}}\right]^{-1/2},
+E_{n,\kappa_{\mathrm{dc}}}=m\left[1+\frac{(2\pi Z\alpha_u)^{2}}{\bigl(n-|\kappa_{\mathrm{dc}}|+\sqrt{\kappa_{\mathrm{dc}}^{2}-(2\pi Z\alpha_u)^{2}}\bigr)^{2}}\right]^{-1/2},
 $$
 
-which **reproduces the Balmer series at order $(Z\alpha)^{2}$ and adds the fine structure at order $(Z\alpha)^{4}$**.
+which **reproduces the Balmer series at order $(2\pi Z\alpha_u)^{2}$ and adds the fine structure at order $(2\pi Z\alpha_u)^{4}$**.
 
 **The correction is a correction to the energy, not to the state.** The angular labels change — $\kappa_{\mathrm{dc}}$ replaces $\ell$ and the degeneracy is lifted — but the closed form is the same shape, and the non-relativistic article's separation survives it. **That is the point of stating the two together**: the relativistic case is not a new solution method, it is the same method with the angular quantum number replaced by the one the Dirac equation admits, and the difference it makes is precisely the fine structure the non-relativistic treatment cannot supply.
 
@@ -307,7 +307,7 @@ $$
 
 **The label is derived.** The quantum number of the previous section is the eigenvalue, in units of $1/2\pi$, of an element of the Dirac algebra assembled from operators the article already uses. The two rows of the spin–orbit table **are** the two signs of $\kappa_{\mathrm{dc}}$: the table was printed for the centrifugal barrier, and read through $K_{\mathrm{dc}}$ it is the spectrum of the angular label. This is the corpus's accounting pattern applied to one entry that was in the imported column, and it moves that entry to the derived column.
 
-**Why the label survives the dynamics.** An eigenvalue is a good quantum number only if the Hamiltonian preserves its eigenspaces. Three statements, and they are not of one kind. *The mass term.* $[K_{\mathrm{dc}},\beta m]=0$, because $\beta^{2}=\mathbf 1$ and $\beta$ commutes with every rotation scalar, $\vec S_{\Psi}\cdot\vec L$ included: this is one line from the product. *The potential.* $[K_{\mathrm{dc}},V(r)]=0$ for central $V$, because $K_{\mathrm{dc}}$ carries no $r$-dependence and is rotation-invariant: also one line. *The kinetic term.* $[K_{\mathrm{dc}},\tilde\alpha\cdot\tilde p]=0$ is the standard identity of the Dirac operator in spherical coordinates, which writes the angular part of $\tilde\alpha\cdot\tilde p$ as $K_{\mathrm{dc}}$ and leaves the derivative radial. It is a theorem about the Dirac operator and not a consequence of the product of $\mathbb{B}$ alone, and this article records it as such — the one step of the three that is **represented** rather than derived, in the sense of *The Dirac Equation: What the Algebra Supplies and What It Imports*. Its content is that on the eigenspaces of $K_{\mathrm{dc}}$ — the spinor spherical harmonics $\Omega_{\kappa_{\mathrm{dc}},m}$, one spherical harmonic per spin state — the angular derivatives are gone.
+**Why the label survives the dynamics.** An eigenvalue is a good quantum number only if the Hamiltonian preserves its eigenspaces. Three statements, and they are not of one kind. *The mass term.* $[K_{\mathrm{dc}},\beta m]=0$, because $\beta^{2}=\mathbf 1$ and $\beta$ commutes with every rotation scalar, $\vec S_{\Psi}\cdot\vec L$ included: this is one line from the product. *The potential.* $[K_{\mathrm{dc}},V(r)]=0$ for central $V$, because $K_{\mathrm{dc}}$ carries no $r$-dependence and is rotation-invariant: also one line. *The kinetic term.* $[K_{\mathrm{dc}},\tilde2\pi\alpha_u\cdot\tilde p]=0$ is the standard identity of the Dirac operator in spherical coordinates, which writes the angular part of $\tilde2\pi\alpha_u\cdot\tilde p$ as $K_{\mathrm{dc}}$ and leaves the derivative radial. It is a theorem about the Dirac operator and not a consequence of the product of $\mathbb{B}$ alone, and this article records it as such — the one step of the three that is **represented** rather than derived, in the sense of *The Dirac Equation: What the Algebra Supplies and What It Imports*. Its content is that on the eigenspaces of $K_{\mathrm{dc}}$ — the spinor spherical harmonics $\Omega_{\kappa_{\mathrm{dc}},m}$, one spherical harmonic per spin state — the angular derivatives are gone.
 
 **What the reduction then is.** On a $K_{\mathrm{dc}}$ eigenspace the Dirac pair becomes two first-order radial equations, with $\pm\kappa_{\mathrm{dc}}/r$ on the diagonal — one sign in each component, and the two signs are the two rows above — and the energy–mass combination off it. The solution is again a power times a Laguerre polynomial, and the bound-state energies are the Sommerfeld–Dirac formula of the previous section. The non-relativistic article's separation survives; what changes is the angular coefficient, which is now $\kappa_{\mathrm{dc}}$ and not $\ell$, and the difference it makes is the fine structure, now carried by an element rather than by an imported label.
 
@@ -328,18 +328,18 @@ and the relevant basis is the coupled one, $|n,l,s_{\mathrm{tot}},s_{\mathrm{tot
 
 **The good quantum numbers change.** In the non-relativistic problem the level depends on $n$ alone and $l,l_z,s_z$ are all good. Relativistically the level depends on $n$ and $s_{\mathrm{tot}}$, not on $l$: the $l$-degeneracy at fixed $n$ is lifted, and what survives is a degeneracy between the two $l=s_{\mathrm{tot}}\pm\tfrac12$ states at the same $s_{\mathrm{tot}}$ (with no partner for the extreme $s_{\mathrm{tot}}=n-\tfrac12$).
 
-**The spectrum is the Sommerfeld/Dirac form.** Writing $\alpha=e^{2}/2$ for the fine-structure constant, the exact bound-state energies are
+**The spectrum is the Sommerfeld/Dirac form.** Writing $2\pi\alpha_u=e^{2}/2$ for the fine-structure constant, the exact bound-state energies are
 
 $$
-E_{n s_{\mathrm{tot}}} = m\left[1+\frac{(Z\alpha)^2}{\bigl(n-\delta_{s_{\mathrm{tot}}}\bigr)^2}\right]^{-1/2},
+E_{n s_{\mathrm{tot}}} = m\left[1+\frac{(2\pi Z\alpha_u)^2}{\bigl(n-\delta_{s_{\mathrm{tot}}}\bigr)^2}\right]^{-1/2},
 \qquad
-\delta_{s_{\mathrm{tot}}} = s_{\mathrm{tot}}+\tfrac12-\sqrt{\bigl(s_{\mathrm{tot}}+\tfrac12\bigr)^2-(Z\alpha)^2},
+\delta_{s_{\mathrm{tot}}} = s_{\mathrm{tot}}+\tfrac12-\sqrt{\bigl(s_{\mathrm{tot}}+\tfrac12\bigr)^2-(2\pi Z\alpha_u)^2},
 $$
 
-whose expansion in $(Z\alpha)^2$ returns the non-relativistic $E_n$ at leading order and the fine structure
+whose expansion in $(2\pi Z\alpha_u)^2$ returns the non-relativistic $E_n$ at leading order and the fine structure
 
 $$
-\delta E_{\text{fs}} = -\frac{m(Z\alpha)^4}{2n^3}\left(\frac{1}{s_{\mathrm{tot}}+\tfrac12}-\frac{3}{4n}\right)
+\delta E_{\text{fs}} = -\frac{m(2\pi Z\alpha_u)^4}{2n^3}\left(\frac{1}{s_{\mathrm{tot}}+\tfrac12}-\frac{3}{4n}\right)
 $$
 
 at the next order. The Darwin term, the relativistic kinetic correction and the gyromagnetic factor $g=2$ appear in the same expansion, as the framework's Dirac articles and the Foldy–Wouthuysen exercise develop.
@@ -399,7 +399,7 @@ The framework's contribution is therefore structural, not spectral. It identifie
 | $T=-\tilde p^{\,2}/(2m)$ | Kinetic energy |
 | $H=h_t\,e_t$, $h_t=-\frac{1}{8\pi^{2}m}\Delta_\Phi-\frac{\kappa}{r}$ | Coulomb Hamiltonian, central, in $\mathbb{B}_{\Psi}$ |
 | $-2\pi i\,H \in \mathbb{B}_{\Phi}$ | Time-translation generator, $H$ read through $i$ |
-| $\kappa=Ze^2/(4\pi)$ | Coulomb coupling |
+| $\kappa=Z2\pi\alpha_u$ | Coulomb coupling |
 | $\varkappa$ | not used here; the notation conventions reserve it for the Lyapunov and stereographic exponents, so the Coulomb coupling keeps the plain $\kappa$ |
 | $K_{\mathrm{dc}}=\beta\bigl(\frac{1}{2\pi}\mathbf 1+4\pi\vec S_{\Psi}\cdot\vec L\bigr)$ | Dirac–Coulomb operator, an element of the operator algebra; $\beta=\mathbf g_0$ |
 | $\kappa_{\mathrm{dc}}=\pm(s_{\mathrm{tot}}+\tfrac12)$ | Dirac–Coulomb quantum number, the eigenvalue of $K_{\mathrm{dc}}$ in units of $1/2\pi$ |

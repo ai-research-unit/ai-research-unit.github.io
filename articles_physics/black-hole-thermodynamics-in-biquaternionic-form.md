@@ -158,15 +158,15 @@ The area law is thus **forced** by the thermodynamics, not fitted to it. A volum
 The coefficient of the area term is not free, and the cleanest way to see what is convention and what is content is to keep the reduced action visible in the two dictionary entries:
 
 $$
-T=\frac{\hbar\kappa}{2\pi},
+T=\frac{\kappa}{4\pi^{2}},
 \qquad
-S=\frac{A}{4\hbar G}.
+S=\frac{\pi A}{2G}.
 $$
 
 The product is where the geometry sits, and the two factors of $\hbar$ cancel in it:
 
 $$
-T\,dS=\frac{\hbar\kappa}{2\pi}\cdot\frac{dA}{4\hbar G}=\frac{\kappa}{8\pi G}\,dA,
+T\,dS=\frac{\kappa}{4\pi^{2}}\cdot\frac{\pi\,dA}{2G}=\frac{\kappa}{8\pi G}\,dA,
 $$
 
 which is exactly the geometric area term of Bardeen–Carter–Hawking. **The coefficient $\kappa/(8\pi G)$ is a statement of general relativity and carries no action; the partition of it between $T$ and $S$ is the one place the action enters.** In the Original Planck Units the reduced constant is the number $\frac{1}{2\pi}$, so the two entries read
@@ -177,7 +177,7 @@ T=\frac{\kappa}{(2\pi)^{2}}=\frac{\kappa}{4\pi^{2}},
 S=\frac{\pi A}{2}=\frac{\pi A}{2G},
 $$
 
-and the product is unchanged, $T\,dS=\frac{\kappa}{8\pi}\,dA$. The familiar pair $T=\kappa/2\pi$, $S=A/4$ is the same pair in the reduced set, where $\hbar=1$ and the area unit is $2\pi l_P^{2}$; the corpus's area unit is $l_P^{2}$, hence the printed coefficients $\frac{1}{4\pi^{2}}$ and $\frac{\pi}{2}$. A reader comparing the corpus with a textbook should compare the product, which is invariant, and not the factors, which are not. Conversely, given the temperature and the first law, $dS=dM/T$ determines the entropy up to an additive constant, fixed by the Euclidean normalisation (equivalently, by requiring a zero-area horizon to carry no entropy).
+and the product is unchanged, $T\,dS=\frac{\kappa}{8\pi}\,dA$. The familiar pair $T=\kappa/2\pi$, $S=A/4$ is the same pair in the reduced set, whose area unit is $2\pi l_P^{2}$; the corpus's area unit is $l_P^{2}$, hence the printed coefficients $\frac{1}{4\pi^{2}}$ and $\frac{\pi}{2}$. A reader comparing the corpus with a textbook should compare the product, which is invariant, and not the factors, which are not. Conversely, given the temperature and the first law, $dS=dM/T$ determines the entropy up to an additive constant, fixed by the Euclidean normalisation (equivalently, by requiring a zero-area horizon to carry no entropy).
 
 ### The Entropy Here Is Not a State Count
 

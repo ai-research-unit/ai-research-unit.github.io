@@ -30,7 +30,7 @@ $$
 m_h^2\gtrsim \frac{3}{2\pi^2}\frac{m_t^4}{v^2}\ln\frac{\Lambda}{m_t}+\cdots ;
 $$
 
-the precise bound includes two-loop terms and the gauge contributions. For the measured $m_h\simeq125$ GeV and $m_t\simeq173$ GeV the vacuum is near-critical (meta-stable) at one loop when extrapolated to high scales.
+the precise bound includes two-loop terms and the gauge contributions. For the measured $m_h\simeq4.0845\times10^{-18}$ and $m_t\simeq5.653\times10^{-18}$ the vacuum is near-critical (meta-stable) at one loop when extrapolated to high scales.
 
 ## Triviality Bound
 
@@ -43,7 +43,7 @@ m_h^2\lesssim\frac{8\pi^2 v^2}{3\ln(\Lambda/m_h)}
 
 (up to matching and two-loop corrections). Combined with stability, the allowed region in $(m_h,m_t)$ for a given cutoff is a band; the measured values lie near the lower (stability) edge for large cutoff. Because the model has no colour gauge sector, there is no gluon contribution to $\beta_\lambda$; the top colour multiplicity three enters the $\beta_\lambda$ through the top Yukawa coefficient. No colour Landau pole or colour threshold enters.
 
-Checks: $\beta_\lambda$ includes $24\lambda^2$, $-6y_t^4$, gauge terms; no colour gauge term; $m_h^2=2\lambda v^2$; stability lower bound from top Yukawa; triviality upper bound from $24\lambda^2$; measured $m_h\simeq125$ GeV near metastability edge; colour multiplicity three in $-6y_t^4$; no colour threshold.
+Checks: $\beta_\lambda$ includes $24\lambda^2$, $-6y_t^4$, gauge terms; no colour gauge term; $m_h^2=2\lambda v^2$; stability lower bound from top Yukawa; triviality upper bound from $24\lambda^2$; measured $m_h\simeq4.0845\times10^{-18}$ near metastability edge; colour multiplicity three in $-6y_t^4$; no colour threshold.
 
 ## Detail: The Higgs Quartic at One Loop
 This article applies the Electroweak Model to an observable or a precision test, where the seventeen parameters enter through a small number of measured combinations.
@@ -64,7 +64,7 @@ The conventions are those fixed at the head of the category: the gauge group is 
 
 **Step 2.** The scalar potential at tree level is $V=\mu^2H^\dagger H+\lambda(H^\dagger H)^2$ with $\mu^2<0$ and $\lambda>0$ in the broken minimum. At one loop the top Yukawa drives $\lambda$ negative at high scales because the term $-6y_t^4$ (the factor six includes colour multiplicity three and the Dirac trace) dominates over the positive $24\lambda^2$ when $\lambda$.
 
-**Step 3.** the precise bound includes two-loop terms and the gauge contributions. For the measured $m_h\simeq125$ GeV and $m_t\simeq173$ GeV the vacuum is near-critical (meta-stable) at one loop when extrapolated to high scales.
+**Step 3.** the precise bound includes two-loop terms and the gauge contributions. For the measured $m_h\simeq4.0845\times10^{-18}$ and $m_t\simeq5.653\times10^{-18}$ the vacuum is near-critical (meta-stable) at one loop when extrapolated to high scales.
 
 **Step 4.** The positive $24\lambda^2$ term makes $\lambda$ grow with scale if it is large; for sufficiently large $\lambda(m_h)$ it hits a Landau pole below the cutoff $\Lambda$, implying that the continuum scalar theory is trivial (the cutoff cannot be taken to infinity while keeping $\lambda$ finite and positive).
 

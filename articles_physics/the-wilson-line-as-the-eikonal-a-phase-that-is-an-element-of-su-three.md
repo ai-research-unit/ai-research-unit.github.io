@@ -166,7 +166,7 @@ invariance on its own. The line is covariant along a path, and the path is the e
 
 ## Further Reading
 
-- [Two Ratios and Neither Is $Z\alpha$](../articles_physics/two-ratios-and-neither-is-z-alpha-the-photon-and-the-parton-in-one-corner.html). The corner's parameters.
+- [Two Ratios and Neither Is $2\pi Z\alpha_u$](../articles_physics/two-ratios-and-neither-is-z-alpha-the-photon-and-the-parton-in-one-corner.html). The corner's parameters.
 - [Colour Transparency](../articles_physics/colour-transparency-why-the-singlet-exponentiates-and-the-octet-does-not.html). Where the trace exponentiate or not.
 - [The Glauber Gluon](../articles_physics/the-glauber-gluon-the-mode-the-corner-keeps-and-the-coulomb-one-it-drops.html). The mode that builds the line.
 - [Jets: The QCD Cross Section and the Infrared Structure](../articles_physics/jets-the-qcd-cross-section-and-the-infrared-structure.html). The chain's end.

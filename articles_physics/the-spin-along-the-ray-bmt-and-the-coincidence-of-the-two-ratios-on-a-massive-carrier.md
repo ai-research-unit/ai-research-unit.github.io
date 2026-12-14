@@ -12,7 +12,7 @@ ratio at which two ratios coincide.
 
 **The claim.** The spin's transport along the ray is the BMT equation. The ratio of the spin's precession rate to
 the momentum's rotation rate is $g/2$, and on a massive carrier this ratio coincides with the massless helicity's
-ratio, which is $1$, exactly when $g=2$. The coincidence is broken at one loop by $g-2=\alpha/\pi=2.32\times10^{-3}$.
+ratio, which is $1$, exactly when $g=2$. The coincidence is broken at one loop by $g-2=2\alpha_u=2.32\times10^{-3}$.
 The title's second coincidence is the kinematical one: on a massive carrier the de Broglie relation
 $p=\gamma mv$ ties the short-wavelength parameter to the velocity ratio, with $\gamma=\cosh\theta_{\mathrm{rap}}$ and $v=\tanh\theta_{\mathrm{rap}}$ the readings of one rapidity,
 $\varepsilon_{\mathrm{ad}}=\lambda/(2\pi L)=(\lambda_{m_e}/(2\pi L))1/(\sinh\theta_{\mathrm{rap}})$, so $\varepsilon_{\mathrm{ad}}$ can be made small only by
@@ -26,9 +26,9 @@ $$
 \qquad
 g=2\ \Longrightarrow\ \text{the ratio is }1,
 \qquad
-g-2=\frac{\alpha}{\pi}=2.32\times10^{-3},
+g-2=2\alpha_u=2.32\times10^{-3},
 \qquad
-a_e=\frac{g-2}{2}=\frac{\alpha}{2\pi}=1.1614\times10^{-3}
+a_e=\frac{g-2}{2}=\alpha_u=1.1614\times10^{-3}
 \;}
 $$
 
@@ -37,7 +37,7 @@ is not the Thomas precession's derivation in full, which is the BMT equation's t
 claim that the coincidence is exact. It is the transport law, the two ratios and the size of their breaking.
 
 **Standing.** The charge is $e$, the mass $m_e$, the field $\mathbf B$, and the gyromagnetic ratio $g$. The
-anomalous part is $a_e=(g-2)/2=\alpha/2\pi=1.1614\times10^{-3}$, and the tree-level value is $g=2$. The ray's
+anomalous part is $a_e=(g-2)/2=\alpha_u=1.1614\times10^{-3}$, and the tree-level value is $g=2$. The ray's
 direction is $\vec u_p$, and the spin's component along it is the helicity.
 
 ## The Force on a Trajectory from the Guidance Equation
@@ -69,15 +69,15 @@ spin's precession relative to the momentum vanishes: the helicity is conserved a
 carrier's ratio coincides with the massless carrier's. The coincidence is the statement that $g=2$ is the value at
 which the spin's transport is the momentum's, and it is exact at tree level.
 
-**The breaking.** At one loop $g-2=\alpha/\pi=2.32\times10^{-3}$, so the ratio is $1+\alpha/2\pi$ and the helicity
+**The breaking.** At one loop $g-2=2\alpha_u=2.32\times10^{-3}$, so the ratio is $1+\alpha_u$ and the helicity
 is no longer conserved: the spin precesses relative to the momentum by
 $a_e=1.1614\times10^{-3}$ of a turn per turn of orbit. The breaking is the anomalous moment, and the article
 identifies the two.
 
 **The velocity coincidence.** On a massive carrier the wavelength is not an independent datum: it is
 $\lambda=2\pi/p$ with $p=\gamma mv$, so the short-wavelength parameter is
-$\varepsilon_{\mathrm{ad}}=1/(pL)=(\lambda_{m_e}/(2\pi L))\,1/(\sinh\theta_{\mathrm{rap}})$. For a Coulomb centre the bracket is $Z\alpha$, so
-$\varepsilon_{\mathrm{ad}}=Z\alpha\,1/(\sinh\theta_{\mathrm{rap}})$: at $\theta_{\mathrm{rap}}=0$, $\gamma=1$, the parameter is larger than $Z\alpha$ and grows as the
+$\varepsilon_{\mathrm{ad}}=1/(pL)=(\lambda_{m_e}/(2\pi L))\,1/(\sinh\theta_{\mathrm{rap}})$. For a Coulomb centre the bracket is $2\pi Z\alpha_u$, so
+$\varepsilon_{\mathrm{ad}}=2\pi Z\alpha_u\,1/(\sinh\theta_{\mathrm{rap}})$: at $\theta_{\mathrm{rap}}=0$, $\gamma=1$, the parameter is larger than $2\pi Z\alpha_u$ and grows as the
 carrier slows, and it falls only as the carrier becomes ultra-relativistic. The short-wavelength corner is therefore
 a high-velocity corner on a massive carrier, and $\varepsilon_{\mathrm{ad}}$ and $v$ are one number up to the factor
 $\lambda_{m_e}/(2\pi L)$ — the identity the title calls the coincidence. On a massless carrier the wavelength and
@@ -149,7 +149,7 @@ anomaly.
 rate. The application is the polarimetry's, and the drift's measurement is the anomaly's second determination.
 
 **The spin's role in the eikonal's error.** The spin's transport is a correction to the eikonal's leading phase, and
-its size is the anomaly's, $\alpha/\pi$, which is smaller than the corner's remainder $Z\alpha$. The article states
+its size is the anomaly's, $2\alpha_u$, which is smaller than the corner's remainder $2\pi Z\alpha_u$. The article states
 the comparison because the spin's transport is not the corner's limiting error.
 
 ## The Regulator and the Subtraction
@@ -159,7 +159,7 @@ phase, with the same parameter $\varepsilon_{\mathrm{ad}}$. To leading order the
 is the Thomas precession's, of order $\varepsilon_{\mathrm{ad}}$ relative.
 
 **The anomaly's place.** The magnetic moment's deviation from $g=2$ adds a precession rate proportional to $a_e$, and
-the addition is of order $\alpha$ relative to the leading precession. The corner carries the coefficient and the
+the addition is of order $2\pi\alpha_u$ relative to the leading precession. The corner carries the coefficient and the
 regulator does not touch it.
 
 **Nothing divergent to subtract.** The precession is finite and its only expansion is in $\varepsilon_{\mathrm{ad}}$. The
@@ -167,13 +167,13 @@ subtraction the article has in mind is of the Thomas precession, which is a kine
 frame rather than a divergence removed by a counterterm.
 
 **The regulator's price.** The finite-$\varepsilon_{\mathrm{ad}}$ correction to the precession is of order $\varepsilon_{\mathrm{ad}}^{2}$ times
-$Z\alpha$, and it is the same price the orbital phase pays. The two ratios' coincidence is therefore a statement at
+$2\pi Z\alpha_u$, and it is the same price the orbital phase pays. The two ratios' coincidence is therefore a statement at
 leading order, and the corrections differ.
 
 ## Neighbouring Objects, Deformations and Branches Not Taken
 
-**The deformation to $g\neq2$.** Setting $g=2+\alpha/\pi$ adds the anomalous precession, and the precession's rate
-becomes $(g/2)\omega_{\mathrm{orbit}}$ with the anomaly's share of order $\alpha$. The deformation is the one the
+**The deformation to $g\neq2$.** Setting $g=2+2\alpha_u$ adds the anomalous precession, and the precession's rate
+becomes $(g/2)\omega_{\mathrm{orbit}}$ with the anomaly's share of order $2\pi\alpha_u$. The deformation is the one the
 measurement of $a_e$ exploits, and it leaves the coincidence at leading order intact because the anomaly is smaller
 than the coincidence's precision.
 
@@ -197,30 +197,30 @@ automatically, which is why the corpus's exact-solution articles can bypass the 
 4. The massless ratio. $1$, exact.
 5. The coincidence. $g=2$ makes the relative ratio zero.
 6. The tree-level value. $g=2$.
-7. The breaking. $g-2=\alpha/\pi=2.32\times10^{-3}$.
-8. The anomalous part. $a_e=\alpha/2\pi=1.1614\times10^{-3}$.
+7. The breaking. $g-2=2\alpha_u=2.32\times10^{-3}$.
+8. The anomalous part. $a_e=\alpha_u=1.1614\times10^{-3}$.
 9. The precession per orbit. $a_e$ of a turn per turn.
 10. The Thomas term. $\vec v\times\mathbf E$, absorbed in BMT.
 11. The spin's length. Preserved; the label $\frac12$.
 12. The straight ray. Helicity constant at $g=2$.
 13. The curved ray. Spin follows momentum at $g=2$.
 14. The muon. The anomalous precession's measurement.
-15. The two comparisons. $\alpha/\pi$ against $Z\alpha=7.3\times10^{-3}$; and
-$\varepsilon_{\mathrm{ad}}=(\lambda_{m_e}/(2\pi L))1/(\sinh\theta_{\mathrm{rap}})=Z\alpha\,1/(\sinh\theta_{\mathrm{rap}})$, so $\varepsilon_{\mathrm{ad}}$ is a velocity
+15. The two comparisons. $2\alpha_u$ against $2\pi Z\alpha_u=7.3\times10^{-3}$; and
+$\varepsilon_{\mathrm{ad}}=(\lambda_{m_e}/(2\pi L))1/(\sinh\theta_{\mathrm{rap}})=2\pi Z\alpha_u\,1/(\sinh\theta_{\mathrm{rap}})$, so $\varepsilon_{\mathrm{ad}}$ is a velocity
 parameter on a massive carrier.
 
 ## Summary
 
 The spin's transport along the eikonal ray is the BMT equation, and the ratio of the spin's relative precession to
 the momentum's rotation is $g/2-1$. On a massive carrier this ratio coincides with the massless helicity's ratio,
-zero, exactly at $g=2$; the coincidence is broken at one loop by $g-2=\alpha/\pi$.
+zero, exactly at $g=2$; the coincidence is broken at one loop by $g-2=2\alpha_u$.
 
 | quantity | value |
 |---|---|
 | relative ratio | $g/2-1$ |
 | coincidence | $g=2$ |
 | tree level | $g=2$ |
-| one loop | $g-2=\alpha/\pi=2.32\times10^{-3}$ |
+| one loop | $g-2=2\alpha_u=2.32\times10^{-3}$ |
 | anomalous part | $a_e=1.1614\times10^{-3}$ |
 | precession per orbit | $a_e$, turn per turn |
 

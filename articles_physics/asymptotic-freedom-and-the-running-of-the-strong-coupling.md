@@ -71,7 +71,7 @@ The physical picture, and what it is worth. A strong charge placed in the vacuum
 
 What the sign actually says. In the ultraviolet, $g_s\to0$ and the partonic description becomes exact. In the infrared, $g_s$ grows without bound in perturbation theory and the expansion dies. Both halves matter, and only the first is under control: asymptotic freedom is a statement about short distances that is *derived*, and confinement is a statement about long distances that is *not* derived from the same information, even though it is the natural continuation of the same sign. This article is about the derived half.
 
-The contrast with QED, in one number. For QED with one Dirac fermion $b_0=-\tfrac43$, so $1/\alpha$ *decreases* with energy: from $137.036$ at the electron mass to $128.1$ at $3.27\times10^{-5}$. The two signs differ because the adjoint Casimir is absent in the abelian case, and that is a group-theoretic fact about the symmetry group, not about the algebra $\mathbb{B}$ or about the coordinates. The group article's table states all four cases side by side.
+The contrast with QED, in one number. For QED with one Dirac fermion $b_0=-\tfrac43$, so $1/\alpha$ *decreases* with energy: from $861.023$ at the electron mass to $128.1$ at $3.27\times10^{-5}$. The two signs differ because the adjoint Casimir is absent in the abelian case, and that is a group-theoretic fact about the symmetry group, not about the algebra $\mathbb{B}$ or about the coordinates. The group article's table states all four cases side by side.
 
 ## The Solution
 
@@ -311,7 +311,7 @@ The framework supplies the sign rule and the group factors and nothing else. The
 | $\sigma$ | String tension; $\frac{2\pi m_p^{2}}{\sigma h}$ is the pure number the theory predicts, and it is written squared because the root of the tension is a half power of the base units |
 | $\sum_{\imath}\varepsilon_{\imath} T_{\imath\imath}$ | Trace of the energy–momentum tensor, proportional to $G_{a,\imath\jmath}G_{a,\imath\jmath}$ with coefficient $b_0$ |
 | $G_{a,\imath\jmath}$ | Gluon field strength, $a=1,\dots,8$; the operator of the conformal anomaly |
-| $\alpha$ | Fine-structure constant, $\alpha(0)=1/137.036$; used only in the QED contrast |
+| $\alpha$ | Fine-structure constant, $\alpha(0)=1/861.023$; used only in the QED contrast |
 | $\delta\alpha_s$, $\delta\Lambda$ | The uncertainties, and their propagation from $M_Z$ to $\Lambda$ |
 
 ## Further Reading

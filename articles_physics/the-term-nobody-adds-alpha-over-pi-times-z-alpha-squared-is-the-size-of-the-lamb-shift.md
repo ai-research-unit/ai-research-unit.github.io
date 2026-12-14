@@ -1,4 +1,4 @@
-# __The Term Nobody Adds: $\alpha/\pi\cdot(Z\alpha)^2=1.2\times10^{-7}$ Is the Size of the Lamb Shift__
+# __The Term Nobody Adds: $2\alpha_u\cdot(2\pi Z\alpha_u)^2=1.2\times10^{-7}$ Is the Size of the Lamb Shift__
 
 ----> <a href="../articles_physics_simplified/the-term-nobody-adds-alpha-over-pi-times-z-alpha-squared-is-the-size-of-the-lamb-shift_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
@@ -8,8 +8,8 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 ## Introduction
 
 **The question.** This is the *The Regulator and the Subtraction* sub-slot of the non-relativistic limit, corner 3.
-Two corners print two small numbers: the loop corner prints $\alpha/\pi=2.32\times10^{-3}$ and the velocity corner
-prints $(Z\alpha)^{2}=5.3\times10^{-5}$. A calculation that carries both relics carries their product. Does the
+Two corners print two small numbers: the loop corner prints $2\alpha_u=2.32\times10^{-3}$ and the velocity corner
+prints $(2\pi Z\alpha_u)^{2}=5.3\times10^{-5}$. A calculation that carries both relics carries their product. Does the
 corpus ever quote that product, and what is it the size of?
 
 **The claim.** The composite's own remainder is the product of the two coordinates' first corrections,
@@ -21,7 +21,7 @@ without their product, and the composite's error bar is a measured quantity.
 
 $$
 \boxed{\;
-\frac{\alpha}{\pi}\,(Z\alpha)^{2}=1.2\times10^{-7},
+2\alpha_u\,(2\pi Z\alpha_u)^{2}=1.2\times10^{-7},
 \qquad
 4.444\times10^{-28}\times1.2\times10^{-7}=5.555\times10^{-35},
 \qquad
@@ -35,18 +35,18 @@ proper, which is coordinate 1's subject; it is about the mixed term the composit
 quote.
 
 **Standing.** The density is $\mathcal L^{(4)}$: eight lines, forty-nine rows, nineteen parameters. The parameters
-used are $\alpha=0.007297$ and $m_e=1.670\times10^{-20}$. The values assumed are the Rydberg $4.444\times10^{-28}$ and the Lamb shift
+used are $\alpha_u=1.161410\times10^{-3}$ and $m_e=1.670\times10^{-20}$. The values assumed are the Rydberg $4.444\times10^{-28}$ and the Lamb shift
 $1.428\times10^{-34}$, which is $1.438\times10^{-34}$.
 
 ## Two Remainders and Their Product
 
 Each corner has a first neglected term, and the composite has the product of the two.
 
-**The loop's first correction.** The loop corner expands in $\alpha/\pi$, and its first term is $2.3228\times10^{-3}$.
-For the electron anomalous moment the first term is $\alpha/2\pi$; for a vertex correction it is $\alpha/\pi$ with a
+**The loop's first correction.** The loop corner expands in $2\alpha_u$, and its first term is $2.3228\times10^{-3}$.
+For the electron anomalous moment the first term is $\alpha_u$; for a vertex correction it is $2\alpha_u$ with a
 different coefficient. The order of magnitude is the loop weight.
 
-**The velocity's first correction.** The non-relativistic corner expands in $(Z\alpha)^{2}$, and in hydrogen that is
+**The velocity's first correction.** The non-relativistic corner expands in $(2\pi Z\alpha_u)^{2}$, and in hydrogen that is
 $5.325\times10^{-5}$. The first neglected term is the fine structure, a relative $3\times10^{-6}$ per unit of the
 coefficient.
 
@@ -58,8 +58,8 @@ number.
 the one-loop correction and the relativistic correction" has, by that sentence, included the product. A paper that
 quotes the two remainders separately has not.
 
-**The order in $\alpha$.** The product is order $\alpha^{3}$ relative to the Born term, since $\alpha/\pi$ is one
-power and $(Z\alpha)^{2}$ is two. It sits beside the two-loop term, which is order $\alpha^{2}$, and below it. The
+**The order in $2\pi\alpha_u$.** The product is order $(2\pi\alpha_u)^{3}$ relative to the Born term, since $2\alpha_u$ is one
+power and $(2\pi Z\alpha_u)^{2}$ is two. It sits beside the two-loop term, which is order $(2\pi\alpha_u)^{2}$, and below it. The
 mixed term is the third-order correction, and it is the one the composite owns.
 
 ## What the Product Is the Size Of
@@ -85,21 +85,21 @@ the corpus's three-term decomposition cannot be read as a leading-order truncati
 
 | term | order | size in hydrogen |
 |---|---|---|
-| Uehling | $\alpha(Z\alpha)^{2}$ | $-3.649\times10^{-36}$ |
-| vertex | $\alpha(Z\alpha)^{2}$ | $+1.374\times10^{-34}$ |
-| mixed product | $(\alpha/\pi)(Z\alpha)^{2}$ | about $5.500\times10^{-35}$ |
+| Uehling | $2\pi\alpha_u(2\pi Z\alpha_u)^{2}$ | $-3.649\times10^{-36}$ |
+| vertex | $2\pi\alpha_u(2\pi Z\alpha_u)^{2}$ | $+1.374\times10^{-34}$ |
+| mixed product | $(2\alpha_u)(2\pi Z\alpha_u)^{2}$ | about $5.500\times10^{-35}$ |
 | measured total | — | $1.428\times10^{-34}$ |
 
 **Why the product and the Lamb shift are the same order.** Neither small parameter alone can produce the Lamb shift's
-size. $\alpha/\pi$ relative is $3.2\times10^{-5}$, which is $1.027\times10^{-30}$, three orders too large;
-$(Z\alpha)^{2}$ relative is $5.3\times10^{-5}$, which is $2.432\times10^{-29}$, four orders too large. The only
+size. $2\alpha_u$ relative is $3.2\times10^{-5}$, which is $1.027\times10^{-30}$, three orders too large;
+$(2\pi Z\alpha_u)^{2}$ relative is $5.3\times10^{-5}$, which is $2.432\times10^{-29}$, four orders too large. The only
 product of the two corners' parameters that lands near $1.351\times10^{-34}$ is the mixed one, $1.2\times10^{-7}$ relative. The
 Lamb shift is therefore a mixed object by construction: it cannot be assigned to either corner alone, because either
 corner alone would predict a number a thousand times larger.
 
 **What the product is not.** It is not the Lamb shift. The Lamb shift is a splitting between levels that are
 degenerate in the Dirac spectrum, and the pieces of the product that are common to both levels cancel in the
-splitting. What survives carries a logarithm, $\ln(1/\alpha)$, from the loop's infrared region, and the logarithm is
+splitting. What survives carries a logarithm, $\ln(1/(2\pi\alpha_u))$, from the loop's infrared region, and the logarithm is
 what turns a scale into a number. The product sets the scale; the log and the coefficients set the value. An article
 that claimed the product *is* the Lamb shift would have the right order and the wrong coefficient, and the
 distinction is the difference between a dimensional estimate and a calculation.
@@ -110,11 +110,11 @@ distinction is the difference between a dimensional estimate and a calculation.
 The product is not a third correction added to two. It is what the two corrections do when they act together, and the
 separation is a choice of bookkeeping.
 
-**The expansion.** Write the answer as a double series in $\alpha/\pi$ and $(Z\alpha)^{2}$:
+**The expansion.** Write the answer as a double series in $2\alpha_u$ and $(2\pi Z\alpha_u)^{2}$:
 
 $$
-E=E_{0}\left[1+c_{10}\frac{\alpha}{\pi}+c_{01}(Z\alpha)^{2}
-+c_{11}\frac{\alpha}{\pi}(Z\alpha)^{2}+\cdots\right].
+E=E_{0}\left[1+c_{10}2\alpha_u+c_{01}(2\pi Z\alpha_u)^{2}
++c_{11}2\alpha_u(2\pi Z\alpha_u)^{2}+\cdots\right].
 $$
 
 The $c_{11}$ term is the product. It is generated by diagrams that have both a loop and a relativistic vertex, and it
@@ -133,9 +133,9 @@ product's size, $5.500\times10^{-35}$, is known far better than that from the tw
 therefore dominated by the measurement, not by the truncation: the mixed term is computable and the experiment is the
 limit.
 
-**The scheme dependence in numbers.** The split between "loop" and "relativistic" at order $\alpha^{3}$ is
+**The scheme dependence in numbers.** The split between "loop" and "relativistic" at order $(2\pi\alpha_u)^{3}$ is
 prescription-dependent, and the dependence is not small: a change of subtraction that moves a term of order
-$(\alpha/\pi)(Z\alpha)^{2}\ln(1/\alpha)$ moves the split by the same order as the split itself. The sum of the two is
+$(2\alpha_u)(2\pi Z\alpha_u)^{2}\ln(1/(2\pi\alpha_u))$ moves the split by the same order as the split itself. The sum of the two is
 scheme-independent; the division is not. A paper that quotes "the loop part of the Lamb shift" and "the relativistic
 part" without saying which subtraction it used has quoted two numbers that are not separately meaningful. The
 composite's contribution is to insist that only the sum is an observable.
@@ -157,7 +157,7 @@ The mixed term is a subtraction in the same sense as the loop's, and it is worth
 term inherits that subtraction: its coefficient is finite only after the same counterterms are applied. There is no
 new divergence and no new counterterm.
 
-**The finite part.** What remains is the $c_{11}$ coefficient, which is a number times $\alpha/\pi\,(Z\alpha)^{2}$.
+**The finite part.** What remains is the $c_{11}$ coefficient, which is a number times $2\alpha_u\,(2\pi Z\alpha_u)^{2}$.
 The corpus's three-term Lamb decomposition is the finite part at leading order in each corner, and the mixed term is
 the next coefficient in the same expansion.
 
@@ -186,7 +186,7 @@ $7\times10^{-3}$: thirteen orders larger than the hydrogen product.
 **Why the product is large there.** The velocity corner in charmonium is not a small parameter; $v\approx0.45$. The
 composite's mixed term is then comparable to the leading corrections, and the double expansion is badly ordered.
 
-**The lesson.** The product $\alpha/\pi\,(Z\alpha)^{2}=1.2\times10^{-7}$ is small because hydrogen is doubly
+**The lesson.** The product $2\alpha_u\,(2\pi Z\alpha_u)^{2}=1.2\times10^{-7}$ is small because hydrogen is doubly
 non-relativistic and weakly coupled. The same bookkeeping in a strongly coupled bound state gives a large mixed term,
 which is why the corpus does not use the composite corner for quarkonium.
 
@@ -195,7 +195,7 @@ which is why the corpus does not use the composite corner for quarkonium.
 The composite refuses three simplifications.
 
 **It refuses to quote the two remainders without the product.** A calculation that carries both corners and reports
-only $\alpha/\pi$ and $(Z\alpha)^{2}$ has understated its own accuracy by a factor of about $20$ in the mixed term.
+only $2\alpha_u$ and $(2\pi Z\alpha_u)^{2}$ has understated its own accuracy by a factor of about $20$ in the mixed term.
 
 **It refuses to assign the product to one corner.** The product is not a loop correction to the velocity expansion or
 a velocity correction to the loop. It is the mixed term, and its split is scheme-dependent.
@@ -209,7 +209,7 @@ is $1.438\times10^{-34}$. Those three numbers are the article.
 
 ## What This Article Adds
 
-The corpus quotes $\alpha/\pi$ in the loop articles and $(Z\alpha)^{2}$ in the non-relativistic articles, and it
+The corpus quotes $2\alpha_u$ in the loop articles and $(2\pi Z\alpha_u)^{2}$ in the non-relativistic articles, and it
 decomposes the Lamb shift into Uehling and vertex terms. What is not already there is the statement that the two
 first corrections multiply, that the product is $1.2\times10^{-7}$ relative and $5.555\times10^{-35}$ in hydrogen, and
 that this is $39\%$ of the Lamb shift. The one thing this article adds is that multiplication and its number.
@@ -218,8 +218,8 @@ that this is $39\%$ of the Lamb shift. The one thing this article adds is that m
 
 | symbol | meaning |
 |---|---|
-| $\alpha/\pi$ | the loop's first correction, $2.32\times10^{-3}$ |
-| $(Z\alpha)^{2}$ | the velocity's first correction, $5.3\times10^{-5}$ |
+| $2\alpha_u$ | the loop's first correction, $2.32\times10^{-3}$ |
+| $(2\pi Z\alpha_u)^{2}$ | the velocity's first correction, $5.3\times10^{-5}$ |
 | $c_{11}$ | the mixed coefficient in the double expansion |
 | $1.428\times10^{-34}$ | the measured Lamb shift, $1.438\times10^{-34}$ |
 
@@ -227,5 +227,5 @@ that this is $39\%$ of the Lamb shift. The one thing this article adds is that m
 
 - [The Lamb Shift in Three Terms: Uehling $-3.649\times10^{-36}$, Vertex $+1.374\times10^{-34}$ and the Sign of the Total](../articles_physics/the-lamb-shift-in-three-terms-uehling-minus-three-point-six-four-eight-seven-times-ten-to-the-minus-thirty-six-vertex-plus-one-point-three-seven-four-four-times-ten-to-the-minus-thirty-four-and-the-sign-of-the-total.html). The decomposition this article multiplies.
 - [Two Couplings, One Corner: $\alpha_s/\pi$ Sets Every Mixed Budget](../articles_physics/two-couplings-one-corner-alpha-s-over-pi-sets-every-mixed-budget.html). The same product in a different sector.
-- [The Corner's Error Bar Is Its Best Measurement: $a_e=\alpha/2\pi$ at $99.85\%$](../articles_physics/the-corner-s-error-bar-is-its-best-measurement-a-e-equals-alpha-over-two-pi.html). The loop weight the product uses.
-- [$Z\alpha$ Is Two Things at Once: Curvature and Velocity, Equal Only in a Coulomb Problem](../articles_physics/z-alpha-is-two-things-at-once-curvature-and-velocity-equal-only-in-a-coulomb-problem.html). The coordinate whose square enters the product.
+- [The Corner's Error Bar Is Its Best Measurement: $a_e=\alpha_u$ at $99.85\%$](../articles_physics/the-corner-s-error-bar-is-its-best-measurement-a-e-equals-alpha-over-two-pi.html). The loop weight the product uses.
+- [$2\pi Z\alpha_u$ Is Two Things at Once: Curvature and Velocity, Equal Only in a Coulomb Problem](../articles_physics/z-alpha-is-two-things-at-once-curvature-and-velocity-equal-only-in-a-coulomb-problem.html). The coordinate whose square enters the product.

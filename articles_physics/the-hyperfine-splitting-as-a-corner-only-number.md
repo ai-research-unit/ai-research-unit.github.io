@@ -39,7 +39,7 @@ $$
 $$
 \Delta E_{\mathrm{hfs}}^{\mathrm{Ps}}
 =\frac{7}{12}m_e\alpha^4
-\simeq 8.4\times10^{-4}\ \mathrm{eV}
+\simeq 2.7448\times10^{-32}
 \quad(\Delta\nu\simeq203\ \mathrm{GHz}).
 $$
 The coefficient $\tfrac{7}{12}$ includes the one-photon annihilation contribution (which adds to the contact term for the triplet state); the pure magnetic dipole contact gives $\tfrac12 m_e\alpha^4$ and the annihilation contribution gives the remaining $\tfrac{1}{12}m_e\alpha^4$. Higher-order corrections are $O(m_e\alpha^5\ln\alpha)$ and $O(m_e\alpha^5)$; the measured value agrees with QED (and here QCD plays no role since leptons are colour singlets).
@@ -62,20 +62,20 @@ $$
 =\frac{256}{243}\,m_Q\alpha_s^4
 \simeq1.05\,m_Q\alpha_s^4.
 $$
-This is the leading-order result in the Coulombic approximation; it uses the colour factor $C_F=\tfrac43$ and the singlet colour algebra $\mathbf T_q\cdot\mathbf T_{\bar q}=-C_F$. For charmonium ($m_c\simeq1.3\ \mathrm{GeV}$, $\alpha_s\sim0.3$–$0.4$), this gives a splitting of order tens of MeV; the physical $J/\psi$–$\eta_c$ splitting is $\simeq117\ \mathrm{MeV}$ because the actual wavefunction is modified by confinement and relativistic corrections, and the coupling is larger at the relevant scale. For bottomonium the splitting is smaller ($\Upsilon$–$\eta_b\simeq\ $ tens of MeV), scaling approximately as $m_b\alpha_s^4$ with $\alpha_s$ evaluated at the shorter distance. The formula is the leading short-distance term; the full spectrum requires solving the non-relativistic Schrödinger equation with the Coulomb-plus-linear potential and adding relativistic/spin-orbit/tensor corrections. The hyperfine splitting is not a parameter; it is predicted from $\alpha_s$, $m_Q$ and the wavefunction at the origin (itself determined by the potential).
+This is the leading-order result in the Coulombic approximation; it uses the colour factor $C_F=\tfrac43$ and the singlet colour algebra $\mathbf T_q\cdot\mathbf T_{\bar q}=-C_F$. For charmonium ($m_c\simeq4.2479\times10^{-20}$, $\alpha_s\sim0.3$–$0.4$), this gives a splitting of order $10^{-22}$; the physical $J/\psi$–$\eta_c$ splitting is $\simeq3.8231\times10^{-21}$ because the actual wavefunction is modified by confinement and relativistic corrections, and the coupling is larger at the relevant scale. For bottomonium the splitting is smaller ($\Upsilon$–$\eta_b$ is of order $10^{-22}$), scaling approximately as $m_b\alpha_s^4$ with $\alpha_s$ evaluated at the shorter distance. The formula is the leading short-distance term; the full spectrum requires solving the non-relativistic Schrödinger equation with the Coulomb-plus-linear potential and adding relativistic/spin-orbit/tensor corrections. The hyperfine splitting is not a parameter; it is predicted from $\alpha_s$, $m_Q$ and the wavefunction at the origin (itself determined by the potential).
 
-**Light hadrons.** For light quarks the non-relativistic expansion is not valid; the hyperfine splitting (e.g. the $\rho$–$\pi$ mass difference $\simeq630\ \mathrm{MeV}$, or the $J/\psi$–$\eta_c$ comparison) is a non-perturbative strong-interaction quantity, not a corner-only perturbative number. The hyperfine splitting of the hydrogen-like systems (muonium) follows the positronium formula with the reduced mass and the appropriate magnetic moments.
+**Light hadrons.** For light quarks the non-relativistic expansion is not valid; the hyperfine splitting (e.g. the $\rho$–$\pi$ mass difference $\simeq2.0586\times10^{-20}$, or the $J/\psi$–$\eta_c$ comparison) is a non-perturbative strong-interaction quantity, not a corner-only perturbative number. The hyperfine splitting of the hydrogen-like systems (muonium) follows the positronium formula with the reduced mass and the appropriate magnetic moments.
 
 **Table of hyperfine splittings.**
 
 | System | Leading formula | Scale / example | Coupling |
 |---|---|---:|---|
-| Positronium ($e^+e^-$) | $\tfrac{7}{12}m_e\alpha^4$ | $\Delta\nu\simeq203\ \mathrm{GHz}$, $8.4\times10^{-4}\ \mathrm{eV}$ | $\alpha$ |
+| Positronium ($e^+e^-$) | $\tfrac{7}{12}m_e\alpha^4$ | $\Delta\nu\simeq203\ \mathrm{GHz}$, $2.7448\times10^{-32}$ | $\alpha$ |
 | Muonium ($\mu^+e^-$) | Fermi contact with $\mu$ | $\Delta\nu\simeq4.46\ \mathrm{GHz}$ | $\alpha$ |
 | Hydrogen ($p e^-$) | Fermi contact with $g_p$ | $\Delta\nu\simeq1.42\ \mathrm{GHz}$ | $\alpha$ |
-| Heavy quarkonium ($c\bar c$) | $\tfrac{256}{243}m_Q\alpha_s^4$ (Coulomb) | $J/\psi$–$\eta_c\simeq117\ \mathrm{MeV}$ | $\alpha_s$, $C_F=4/3$ |
-| Heavy quarkonium ($b\bar b$) | same with $m_b$ | $\Upsilon$–$\eta_b$ tens of MeV | $\alpha_s$ |
-| Light hadrons | non-perturbative | $\rho$–$\pi\simeq630\ \mathrm{MeV}$ | strong |
+| Heavy quarkonium ($c\bar c$) | $\tfrac{256}{243}m_Q\alpha_s^4$ (Coulomb) | $J/\psi$–$\eta_c\simeq3.8231\times10^{-21}$ | $\alpha_s$, $C_F=4/3$ |
+| Heavy quarkonium ($b\bar b$) | same with $m_b$ | $\Upsilon$–$\eta_b$ $\sim10^{-22}$ | $\alpha_s$ |
+| Light hadrons | non-perturbative | $\rho$–$\pi\simeq2.0586\times10^{-20}$ | strong |
 
 ## Why "Corner-Only"
 

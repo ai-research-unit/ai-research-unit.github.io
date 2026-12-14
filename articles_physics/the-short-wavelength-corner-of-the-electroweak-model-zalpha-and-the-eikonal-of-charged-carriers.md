@@ -1,4 +1,4 @@
-# __The Short-Wavelength Corner of the Electroweak Model: $Z\alpha$ and the Eikonal of Charged Carriers__
+# __The Short-Wavelength Corner of the Electroweak Model: $2\pi Z\alpha_u$ and the Eikonal of Charged Carriers__
 
 ----> <a href="../articles_physics_simplified/the-short-wavelength-corner-of-the-electroweak-model-zalpha-and-the-eikonal-of-charged-carriers_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
@@ -7,7 +7,7 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 
 ## Introduction
 
-**The claim.** At short wavelengths the scattering of charged carriers is described by the eikonal approximation: for $s\gg|t|$ and impact parameter $b$ small compared with the interaction range, the amplitude exponentiates the Coulomb phase $\chi(b)\sim Z_1Z_2\alpha\ln b$. The expansion parameter is $Z\alpha$ (for a charged projectile in the field of a charge $Z$), not a loop factor or a colour coupling; the eikonal resums the leading powers automatically. In the Electroweak Model the photon gives the long-range Coulomb phase, the massive $W,Z$ give a short-range Yukawa phase that falls like $e^{-M_W b}$, and there is no colour eikonal because there is no colour gauge field.
+**The claim.** At short wavelengths the scattering of charged carriers is described by the eikonal approximation: for $s\gg|t|$ and impact parameter $b$ small compared with the interaction range, the amplitude exponentiates the Coulomb phase $\chi(b)\sim Z_1Z_4\pi\alpha_u\ln b$. The expansion parameter is $2\pi Z\alpha_u$ (for a charged projectile in the field of a charge $Z$), not a loop factor or a colour coupling; the eikonal resums the leading powers automatically. In the Electroweak Model the photon gives the long-range Coulomb phase, the massive $W,Z$ give a short-range Yukawa phase that falls like $e^{-M_W b}$, and there is no colour eikonal because there is no colour gauge field.
 
 **The answer.**
 
@@ -15,7 +15,7 @@ $$
 \boxed{\;
 \mathcal M(s,t)\simeq \int d^2b\,e^{i\mathbf q_\perp\cdot\mathbf b}
 \left(e^{2i\delta(b)}-1\right),\qquad
-2\delta(b)=-\frac{Z_1Z_2\alpha}{\pi}\ln(b\Lambda)+\chi_{\mathrm{short}}(b);
+2\delta(b)=-\frac{Z_1Z_4\pi\alpha_u}{\pi}\ln(b\Lambda)+\chi_{\mathrm{short}}(b);
 \;}
 $$
 
@@ -26,11 +26,11 @@ with $\chi_{\mathrm{short}}(b)\sim e^{-M_W b}$ from the massive electroweak exch
 In the short-wavelength limit $s\gg|t|$ and $b\ll R_{\mathrm{int}}$, the scattering amplitude is the two-dimensional Fourier transform of the eikonal phase. For a Coulomb field the phase is logarithmically divergent at large $b$ (regulated by a screening or mass) and gives the exact Coulomb amplitude when exponentiated:
 
 $$
-2\delta_C(b)=-\frac{Z_1Z_2\alpha}{\pi}\ln(b\,\mu_{\mathrm{IR}}),\qquad
+2\delta_C(b)=-\frac{Z_1Z_4\pi\alpha_u}{\pi}\ln(b\,\mu_{\mathrm{IR}}),\qquad
 \mathcal M_C\propto\frac{1}{\mathbf q_\perp^2},
 $$
 
-where $Z_1$ is the projectile charge and $Z_2$ the target charge. The parameter $Z\alpha$ controls the strength: for $Z=1$ it is $\alpha$, for heavy ions it can be $Z\alpha\sim0.1$–$0.6$, still allowing an eikonal treatment; for $Z\alpha\to1$ the expansion breaks down and the Dirac equation must be solved nonperturbatively. The leading eikonal approximation is insensitivity to the spin and to the detailed short-distance structure; spin effects enter as subleading $1/s$ corrections.
+where $Z_1$ is the projectile charge and $Z_2$ the target charge. The parameter $2\pi Z\alpha_u$ controls the strength: for $Z=1$ it is $2\pi\alpha_u$, for heavy ions it can be $2\pi Z\alpha_u\sim0.1$–$0.6$, still allowing an eikonal treatment; for $2\pi Z\alpha_u\to1$ the expansion breaks down and the Dirac equation must be solved nonperturbatively. The leading eikonal approximation is insensitivity to the spin and to the detailed short-distance structure; spin effects enter as subleading $1/s$ corrections.
 
 The massive electroweak exchanges ($W^\pm,Z$) are short-ranged: their eikonal phase decays exponentially with $b$ on the scale $1/M_W$, so at short wavelength they act as contact interactions rather than Coulomb fields. The photon remains massless and gives the long-range phase; the $Z$ and $W$ give local corrections to the phase and to the prefactor. The weak interactions violate parity (the $Z$ axial coupling and the $W$ charged current) and therefore generate spin-dependent eikonal phases at short distance, which are suppressed by $g^2$ relative to the electromagnetic $e^2$ at the same impact parameter.
 
@@ -40,9 +40,9 @@ The charged carriers in the Electroweak Model are the nine charged fermion speci
 
 At asymptotically short wavelengths $E\gg M_W$ the massive gauge bosons become effectively massless and the electroweak symmetry is restored; the eikonal phase then contains the full $\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$ gauge structure, still with no colour. The short-wavelength limit of the Electroweak Model is therefore a weakly coupled electroweak eikonal theory with the photon Coulomb phase, the local $W,Z$ phase, and no colour eikonal.
 
-Checks: short-wavelength condition $s\gg|t|$; eikonal phase $2\delta_C=-Z_1Z_2\alpha\ln(b\Lambda)/\pi$; expansion parameter $Z\alpha$; exact Coulomb amplitude from exponentiation; massive $W,Z$ phase exponentially suppressed at large $b$; nine charged fermion species and $W^\pm$ have Coulomb phase; neutrinos do not; no colour eikonal or colour phase.
+Checks: short-wavelength condition $s\gg|t|$; eikonal phase $2\delta_C=-Z_1Z_4\pi\alpha_u\ln(b\Lambda)/\pi$; expansion parameter $2\pi Z\alpha_u$; exact Coulomb amplitude from exponentiation; massive $W,Z$ phase exponentially suppressed at large $b$; nine charged fermion species and $W^\pm$ have Coulomb phase; neutrinos do not; no colour eikonal or colour phase.
 
-## Detail: $Z\alpha$ and the Eikonal of Charged Carriers
+## Detail: $2\pi Z\alpha_u$ and the Eikonal of Charged Carriers
 This article isolates one corner of the Electroweak Model by taking a limit or deleting a sector, and records both what survives and what the limit removes.
 
 The central relation of the article is
@@ -51,7 +51,7 @@ $$
 \boxed{\;
 \mathcal M(s,t)\simeq \int d^2b\,e^{i\mathbf q_\perp\cdot\mathbf b}
 \left(e^{2i\delta(b)}-1\right),\qquad
-2\delta(b)=-\frac{Z_1Z_2\alpha}{\pi}\ln(b\Lambda)+\chi_{\mathrm{short}}(b);
+2\delta(b)=-\frac{Z_1Z_4\pi\alpha_u}{\pi}\ln(b\Lambda)+\chi_{\mathrm{short}}(b);
 \;}
 $$
 
@@ -61,7 +61,7 @@ The conventions are those fixed at the head of the category: the gauge group is 
 
 **Step 2.** In the short-wavelength limit $s\gg|t|$ and $b\ll R_{\mathrm{int}}$, the scattering amplitude is the two-dimensional Fourier transform of the eikonal phase. For a Coulomb field the phase is logarithmically divergent at large $b$ (regulated by a screening or mass) and gives the exact Coulomb amplitude when exponentiated:
 
-**Step 3.** where $Z_1$ is the projectile charge and $Z_2$ the target charge. The parameter $Z\alpha$ controls the strength: for $Z=1$ it is $\alpha$, for heavy ions it can be $Z\alpha\sim0.1$–$0.6$, still allowing an eikonal treatment; for $Z\alpha\to1$ the expansion breaks down and the Dirac equation must be solved nonperturbatively.
+**Step 3.** where $Z_1$ is the projectile charge and $Z_2$ the target charge. The parameter $2\pi Z\alpha_u$ controls the strength: for $Z=1$ it is $2\pi\alpha_u$, for heavy ions it can be $2\pi Z\alpha_u\sim0.1$–$0.6$, still allowing an eikonal treatment; for $2\pi Z\alpha_u\to1$ the expansion breaks down and the Dirac equation must be solved nonperturbatively.
 
 **Step 4.** The massive electroweak exchanges ($W^\pm,Z$) are short-ranged: their eikonal phase decays exponentially with $b$ on the scale $1/M_W$, so at short wavelength they act as contact interactions rather than Coulomb fields. The photon remains massless and gives the long-range phase; the $Z$ and $W$ give local corrections to the phase and to the prefactor.
 
@@ -78,7 +78,7 @@ The ledger records what the article counts and how each item enters the action.
 | parameters | $g,g_{\mathrm Y},v,m_h$, nine fermion masses, four CKM parameters | none | $17$ total |
 | colour connection, colour vertex, $\theta_{\mathrm{QCD}}$ | absent | colour not gauged | deleted from the parent |
 
-Applied to this article, the ledger gives: $Z\alpha$ and the Eikonal of Charged Carriers is counted with the same four gauge connections, twelve fermion species, one doublet and colour multiplicity three on quarks; no colour connection is present.
+Applied to this article, the ledger gives: $2\pi Z\alpha_u$ and the Eikonal of Charged Carriers is counted with the same four gauge connections, twelve fermion species, one doublet and colour multiplicity three on quarks; no colour connection is present.
 
 The count of parameters is stable under the choice of basis. One may use $(g,g_{\mathrm Y},v,m_h)$ or the equivalent broken-phase set $(e,M_W,M_Z,m_h)$ together with the tree-level relations $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$, $M_W=gv/2$ and $M_Z=M_W/\cos\theta_W$. The nine fermion masses and the four CKM parameters are common to both bases. A reader who changes basis must not add a parameter: the bases are invertible at tree level.
 
@@ -110,7 +110,7 @@ The nearest neighbours are QCD+QED, Bose-only electroweak, the lepton-only branc
 This article's place in that list is: it keeps the four electroweak gauge connections, twelve species with colour multiplicity three, one doublet and the Yukawa block, while the gluon fields, QCD vertex and theta_QCD term are absent. When a sentence names a colour field strength, a colour vertex or the strong angle, it is naming a deleted object for the purpose of stating the boundary, not introducing a term into the density.
 
 ## Reading Notes
-Read this article alongside its checks and cross-links. The central content is $z\alpha$ and the eikonal of charged carriers. The reader should keep three distinctions: the gauge group has four connections, not eight; colour is a multiplicity factor three on quark lines, not a gauge symmetry in this category; and the dimension-four cut is what makes the parameter list finite at seventeen, not a claim that the full quantum theory has no higher-dimensional operators.
+Read this article alongside its checks and cross-links. The central content is $z2\pi\alpha_u$ and the eikonal of charged carriers. The reader should keep three distinctions: the gauge group has four connections, not eight; colour is a multiplicity factor three on quark lines, not a gauge symmetry in this category; and the dimension-four cut is what makes the parameter list finite at seventeen, not a claim that the full quantum theory has no higher-dimensional operators.
 
 The article does not derive the numerical values of the couplings or masses; it states their place and their count. It does not include right-handed neutrinos, a second scalar doublet, or a dimension-five Weinberg operator. It does not include a colour connection, a QCD vertex, a colour ghost or a strong topological term. It does not modify the Standard Model parent. These qualifications are part of the article, not an apology for it: they locate the particular case precisely.
 
@@ -127,7 +127,7 @@ The article does not derive the numerical values of the couplings or masses; it 
 | $n_f$ | colour multiplicity, $3$ for quarks and $1$ for leptons |
 
 ## Summary
-The Short-Wavelength Corner of the Electroweak Model: $Z\alpha$ and the Eikonal of Charged Carriers states one part of the Electroweak Model: $z\alpha$ and the eikonal of charged carriers. The model has four electroweak gauge connections, twelve fermion species with colour multiplicity three on quarks, one complex scalar doublet and seventeen parameters after breaking. Its dimension-four density keeps the two gauge kinetic terms, the fermion kinetic term, the scalar kinetic term, the two scalar potential terms and the three Yukawa matrices; it has no bare fermion mass and no colour connection.
+The Short-Wavelength Corner of the Electroweak Model: $2\pi Z\alpha_u$ and the Eikonal of Charged Carriers states one part of the Electroweak Model: $z2\pi\alpha_u$ and the eikonal of charged carriers. The model has four electroweak gauge connections, twelve fermion species with colour multiplicity three on quarks, one complex scalar doublet and seventeen parameters after breaking. Its dimension-four density keeps the two gauge kinetic terms, the fermion kinetic term, the scalar kinetic term, the two scalar potential terms and the three Yukawa matrices; it has no bare fermion mass and no colour connection.
 
 The parent Standard Model Lagrangian remains intact. This category deletes the gluon fields, the QCD vertex and the $\theta_{\mathrm{QCD}}$ term only, and it never introduces them as terms of the Electroweak Model. Colour persists as the factor three in quark sums and as the anomaly-cancellation multiplicity.
 

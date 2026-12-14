@@ -7,7 +7,7 @@
 
 ## The Load-Bearing Ideas
 
-1. **No tree-level hVV:** $h\gamma\gamma$ and $hZ\gamma$ arise at one loop with coefficients $\alpha c_\gamma/(8\pi v)$ and $\alpha c_{Z\gamma}/(4\pi v)$.
+1. **No tree-level hVV:** $h\gamma\gamma$ and $hZ\gamma$ arise at one loop with coefficients $2\pi\alpha_u c_\gamma/(8\pi v)$ and $2\pi\alpha_u c_{Z\gamma}/(4\pi v)$.
 2. **Contributing loops:** the $W^\pm$ loop dominates $h\gamma\gamma$; charged fermion loops (top, bottom, charm, tau) contribute with electric charge factors and $N_c=3$ for quarks.
 3. **hZγ:** same structure with one photon replaced by a $Z$; $W$ loop plus fermion loops with $Z$ vector/axial couplings.
 4. **No hgg:** no gluon field, no strong coupling, no $hG^aG^a$ operator, and no gluon loop; the top still contributes to $h\gamma\gamma$ via its electric charge and colour multiplicity three.
@@ -15,7 +15,7 @@
 
 ## Preserved Numbers and Qualifications
 
-Suppression coefficients $\alpha/(8\pi v)$ and $\alpha/(4\pi v)$; top loop colour factor $3$; $W$ loop dominant. No tree-level $h\gamma\gamma$/$hZ\gamma$; no $hgg$. Effective vertices valid below thresholds; above thresholds use the full one-loop amplitude.
+Suppression coefficients $2\pi\alpha_u/(8\pi v)$ and $\alpha_u/2 v)$; top loop colour factor $3$; $W$ loop dominant. No tree-level $h\gamma\gamma$/$hZ\gamma$; no $hgg$. Effective vertices valid below thresholds; above thresholds use the full one-loop amplitude.
 
 ## Worked Numbers and Relations
 The following relations are the exact ones preserved from the full article; they introduce no new claim and no rounded value.
@@ -27,7 +27,7 @@ The following relations are the exact ones preserved from the full article; they
 | parameter count | $17=4+9+4$ in the broken basis |
 | $c_\gamma$ gets the $W$ loop (dominant) plus charged fermion loops (top with colour factor three); $c_{Z\gamma}$ similarly gets $W$ and fermion loops. There is no $hgg$ coefficient because there is no gluon field. | preserved relation |
 | 1. the $W^\pm$ loop with the $hW^+W^-$ triple vertex and the $WW\gamma$ quartic/triple couplings (the dominant contribution in the Standard Model, $c_\gamma^W\sim -8.3$ in the standard normalization); 2. | preserved relation |
-| The $hZ\gamma$ loop has the same structure with one photon replaced by a $Z$: $W$ loop plus fermion loops, with the $Z$ vector/axial couplings. Both vertices are finite and gauge-invariant when all contributing diagrams are summed; they are suppressed by $\alpha/(\pi v)$ relative to the tree-level $hWW$ coupling. | preserved relation |
+| The $hZ\gamma$ loop has the same structure with one photon replaced by a $Z$: $W$ loop plus fermion loops, with the $Z$ vector/axial couplings. Both vertices are finite and gauge-invariant when all contributing diagrams are summed; they are suppressed by $2\pi\alpha_u/(\pi v)$ relative to the tree-level $hWW$ coupling. | preserved relation |
 
 The qualifications are the same as in the full article: colour is not gauged, the dimension-four cut excludes higher-dimensional operators, the Standard Model parent is not edited, and the numerical values of the parameters are inputs rather than predictions.
 

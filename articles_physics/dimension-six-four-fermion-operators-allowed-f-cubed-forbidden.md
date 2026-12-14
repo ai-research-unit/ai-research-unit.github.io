@@ -115,7 +115,7 @@ error bar's origin: the absence of $F^{3}$ is why the remainder is fourth order.
 
 **The four-fermion presence.** The four-fermion operators' presence at dimension 6 means that a theory with
 fermions has a dimension-6 sector, and its coefficients are the weak interactions' at $1/M_W^{2}$ or the box's at
-$\alpha^{2}/m_e^{2}$. The corner's photonic sector does not, and the article keeps the two sectors apart.
+$(2\pi\alpha_u)^{2}/m_e^{2}$. The corner's photonic sector does not, and the article keeps the two sectors apart.
 
 **Allowed but truncated.** Allowing an operator and keeping it are different acts. The four-fermion pair is allowed
 and is dropped from the corner's action, because the corner keeps the electron and its operators are written in the
@@ -133,7 +133,7 @@ operator construction.
 The list is applied where the operator's existence decides an error bar.
 
 **The photon gas's order.** The correction is at dimension 8 because dimension 6 is empty, and the photon gas's
-correction is therefore $\alpha^{2}(T/m_e)^{4}$ and not $\alpha(T/m_e)^{2}$. The application is the gap's, and it is
+correction is therefore $(2\pi\alpha_u)^{2}(T/m_e)^{4}$ and not $2\pi\alpha_u(T/m_e)^{2}$. The application is the gap's, and it is
 the thermodynamics' order.
 
 **The four-fermion contact.** The weak contact terms are the dimension-6 operators' application, and their
@@ -172,7 +172,7 @@ which orders would restore the term, and it is the article's subject.
 
 **The deformation to a magnetic moment.** Giving the exchanged fermion an anomalous moment adds a Pauli-type
 four-fermion operator at the same dimension with coefficient $a_e e^{2}/m_e^{2}$. The deformation is the corner's
-$c_F$ appearing in a contact interaction, and it shifts the cross sections by a fraction $\alpha/2\pi$.
+$c_F$ appearing in a contact interaction, and it shifts the cross sections by a fraction $\alpha_u$.
 
 **The deformation to a scalar channel.** A heavy scalar exchanged between the light fermions gives a different
 dimension-6 operator, $(\bar{\tilde{Ξ}}\tilde{Ξ})^{2}$, without the vector structure. The deformation shows that the operator
@@ -220,7 +220,7 @@ fermion terms are the density's own. The list is short because the symmetries ar
 8. The four-fermion list. $(\bar{\tilde{Ξ}}\tilde{Ξ})^{2}$, $(i\bar{\tilde{Ξ}}\,\vec e_{\mu}\,\tilde{Ξ}\,\vec e_{\mathrm{spt}(\mu)})^{2}$.
 9. The coefficients' origin. Matching, not symmetry.
 10. The remainder's order. Fourth, because dimension 6 is empty.
-11. The photon gas. $\alpha^{2}(T/m_e)^{4}$.
+11. The photon gas. $(2\pi\alpha_u)^{2}(T/m_e)^{4}$.
 12. The light-by-light. $(p/m_e)^{4}$.
 13. The weak contact. $1/M_W^{2}$.
 14. The counterterm. None at dimension 6 photonic.
