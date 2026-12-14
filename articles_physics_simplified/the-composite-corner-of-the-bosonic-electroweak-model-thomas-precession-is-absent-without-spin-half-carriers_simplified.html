@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Composite Corner of the Bosonic Electroweak Model: Thomas Precession Is Absent Without Spin-Half Carriers__ (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The bosonic electroweak composite corner has no spin-half composite carriers: all fields and states have integer spin, so there is no Pauli spinor…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-composite-corner-of-the-bosonic-electroweak-model-thomas-precession-is-absent-without-spin-half-carriers-simplified"><strong>The Composite Corner of the Bosonic Electroweak Model: Thomas Precession Is Absent Without Spin-Half Carriers</strong> (simplified)</h1>
+<p>----&gt; <a href="../articles_physics/the-composite-corner-of-the-bosonic-electroweak-model-thomas-precession-is-absent-without-spin-half-carriers.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The bosonic electroweak composite corner has no spin-half composite carriers: all fields and states have integer spin, so there is no Pauli spinor, no Thomas half and no spinor bound state.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<ol>
+<li><strong>Spectrum.</strong> $W^\pm,Z,\gamma$ spin $1$; $h$ spin $0$; no half-integer state.</li>
+<li><strong>Ingredients missing.</strong> No spin-half constituent, no colour binding, no spinor bound state.</li>
+<li><strong>Thomas precession.</strong> Requires a spin-half two-component Pauli spinor; absent.</li>
+<li><strong>Spin-one alternative.</strong> Vector polarisation can precess in a field, but this is not Thomas–BMT spin-half precession.</li>
+<li><strong>Composites.</strong> Any composite of integer-spin fields has integer spin; no composite spin-half carrier exists.</li>
+</ol>
+<h2 id="preserved-numbers-and-qualifications">Preserved Numbers and Qualifications</h2>
+<p>The $W^\pm$ magnetic moment is a gauge coupling with $g=2$ at tree level; its radiative corrections are gauge and scalar loops only.</p>
+<p>A composite spin-half carrier requires spin-half constituents, a binding interaction producing a spinor bound state, and a two-component Pauli spinor for Thomas–BMT precession; the Standard Model supplies quarks and leptons and colour confinement, but the bosonic electroweak model has none of these. Its only fields are integer-spin gauge connections and one scalar doublet, and its physical states are the photon, $W^\pm$, $Z$ (all spin one) and the Higgs $h$ (spin zero), all elementary, with twelve polarisations in total. Any composite of integer-spin fields has integer total spin, so no composite spin-half carrier can be formed; there is no baryon, lepton, constituent quark or spinor density. The $W^\pm$ have a tree-level Yang–Mills magnetic dipole with $g_W=2$ and bosonic radiative corrections, but their polarisation precession is a spin-one effect, not the spin-half Thomas half; there is no anomalous magnetic moment of a spin-half carrier, no spin–orbit Thomas term, no Fermi pressure and no composite spin-half neutral current. Thomas precession is therefore absent because there is no Pauli spinor to carry it, and the composite corner reduces to the elementary bosonic spectrum.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<p>The bosonic electroweak model contains only integer-spin fields and states. It has no spin-half constituents, no colour binding and no spinor bound states. Thomas precession requires a spin-half Pauli spinor and is therefore absent. Spin-one polarisation precession is not Thomas–BMT precession. Any composite of integer-spin fields has integer spin.</p>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The bosonic electroweak composite corner has no spin-half carriers, so no Thomas precession and no composite spin-half state exists.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<p>The explicit Thomas–BMT equation, the spin-one polarisation calculation and the hadron/composite comparison.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Complete Lagrangian Density of QCD+QED (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The complete QCD+QED density is two curvature squares, one covariant Dirac term for six coloured quarks and three charged leptons with nine Dirac…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-complete-lagrangian-density-of-qcdqed-simplified"><strong>The Complete Lagrangian Density of QCD+QED (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-complete-lagrangian-density-of-qcd-plus-qed.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The complete QCD+QED density is two curvature squares, one covariant Dirac term for six coloured quarks and three charged leptons with nine Dirac masses, and the theta term, with twelve parameters and no scalar or weak sector.</p>
+<p>$$
+\mathcal L_{\mathrm{QCD+QED}}
+=-\frac14 G^a_{\mu\nu}G^{a\mu\nu}
+-\frac14 F_{\mu\nu}F^{\mu\nu}
++\sum_{f}\bar q_f(i\gamma^\mu D_\mu-m_f)q_f
++\sum_{\alpha}\bar\ell_\alpha(i\gamma^\mu D_\mu-m_\alpha)\ell_\alpha
++\frac{\theta_{\mathrm{QCD}}g_s^2}{32\pi^2}G^a_{\mu\nu}\tilde G^{a\mu\nu}.
+$$</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-definitions">1. Definitions</h3>
+<p>With $T^a=\lambda^a/2$, $a=1,\dots,8$, $\mathrm{Tr}(T^aT^b)=\tfrac12\delta^{ab}$:
+$$
+G^a_{\mu\nu}=\partial_\mu G^a_\nu-\partial_\nu G^a_\mu+g_s f^{abc}G^b_\mu G^c_\nu,
+\qquad
+F_{\mu\nu}=\partial_\mu A_\nu-\partial_\nu A_\mu,
+$$
+$$
+D_\mu q_f=\left(\partial_\mu-i g_s T^a G^a_\mu-i e Q_f A_\mu\right)q_f,
+\qquad
+D_\mu\ell_\alpha=\left(\partial_\mu-i e Q_\alpha A_\mu\right)\ell_\alpha.
+$$
+The charges are $Q_{u,c,t}=+\tfrac23$, $Q_{d,s,b}=-\tfrac13$, $Q_{e,\mu,\tau}=-1$.</p>
+<h3 id="2-the-five-blocks-and-their-contents">2. The five blocks and their contents</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Block</th>
+<th>Expression</th>
+<th>What it contains</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>colour curvature</td>
+<td>$-\tfrac14G^a_{\mu\nu}G^{a\mu\nu}$</td>
+<td>gluon propagator, three- and four-gluon vertices</td>
+</tr>
+<tr>
+<td>photon curvature</td>
+<td>$-\tfrac14F_{\mu\nu}F^{\mu\nu}$</td>
+<td>photon propagator, no self-coupling</td>
+</tr>
+<tr>
+<td>quark Dirac</td>
+<td>$\sum_f\bar q_f(i\gamma^\mu D_\mu-m_f)q_f$</td>
+<td>quark kinetic, quark–gluon and quark–photon vertices, six masses</td>
+</tr>
+<tr>
+<td>lepton Dirac</td>
+<td>$\sum_\alpha\bar\ell_\alpha(i\gamma^\mu D_\mu-m_\alpha)\ell_\alpha$</td>
+<td>lepton kinetic, lepton–photon vertex, three masses</td>
+</tr>
+<tr>
+<td>theta</td>
+<td>$\theta_{\mathrm{QCD}}g_s^2/(32\pi^2)G^a\tilde G^a$</td>
+<td>total derivative, topological angle</td>
+</tr>
+</tbody>
+</table></div>
+<p>There are no photon self-vertices, no mixed photon–gluon self-vertices, no scalar and no four-fermion terms at dimension four.</p>
+<h3 id="3-the-twelve-parameters">3. The twelve parameters</h3>
+<p>$g_s$, $e$, nine masses $m_u,m_d,m_s,m_c,m_b,m_t,m_e,m_\mu,m_\tau$, and $\theta_{\mathrm{QCD}}$. With $\tilde G^a_{\mu\nu}=\tfrac12\varepsilon_{\mu\nu\rho\sigma}G^{a\rho\sigma}$, the theta normalisation makes its integral $32\pi^2$ times an integer.</p>
+<h3 id="4-what-is-not-in-the-density">4. What is not in the density</h3>
+<p>The gauge-fixing terms $-\frac1{2\zeta}(\partial_\mu G^{a\mu})^2-\frac1{2\xi}(\partial_\mu A^\mu)^2$ and the ghost term belong to the promotion, not the classical density. They depend on gauge parameters and are not physical fields.</p>
+<h3 id="5-relation-to-the-parent">5. Relation to the parent</h3>
+<p>Deleting the weak bosons, scalar and Higgs blocks, Yukawa terms, neutrinos and CKM matrix from the complete Standard Model density, and using the covariant derivative above, gives exactly this density. No retained term is absent from the parent.</p>
+<h3 id="6-additional-review-points">6. Additional review points</h3>
+<ul>
+<li>The complete density has five blocks: colour curvature, photon curvature, quark Dirac, lepton Dirac, and theta.</li>
+<li>The quark covariant derivative carries both colour and electric connections; the lepton carries only the electric one.</li>
+<li>The nine masses sit inside the two Dirac terms, and the two gauge couplings sit in the covariant derivatives and curvature.</li>
+<li>The theta term uses the dual colour curvature and has period $2\pi$.</li>
+<li>Gauge-fixing and ghost terms are absent from this classical density and appear only in the quantum promotion.</li>
+</ul>
+<h3 id="why-this-article-is-longer-than-a-bare-definition">Why this article is longer than a bare definition</h3>
+<p>The full article expands the boxed density block by block, states every normalisation and sign convention, and verifies that the expression matches the separate field, vertex, and equation articles.</p>
+<h3 id="7-key-checks-and-limits">7. Key checks and limits</h3>
+<p><strong>Derivation snapshot.</strong> The boxed expression is checked by expanding each block in components and comparing with the separate articles. The colour curvature square gives the gluon kinetic term and the two self-vertices; the photon curvature square gives the photon kinetic term and no self-vertex; the quark Dirac operator $i\gamma^\mu D_\mu-m_f$ with $D_\mu=\partial_\mu-ig_sT^aG^a_\mu-ieQ_fA_\mu$ gives the free quark kinetic term, the quark–gluon vertex and the quark–photon vertex; the charged-lepton operator with $D_\mu=\partial_\mu-ieQ_\alpha A_\mu$ gives the lepton kinetic term and the lepton–photon vertex.</p>
+<p><strong>Counting check.</strong> Count the blocks: two curvature squares, one quark Dirac term, one lepton Dirac term, one theta term. Count the parameters: two couplings, nine masses, one angle.</p>
+<p><strong>Limit check.</strong> Set $g_s=0$ and remove the theta term: the density reduces to QED with six quark species that have become electrically charged colour labels and three charged leptons. Set $e=0$: it reduces to QCD with six quarks and no lepton coupling.</p>
+<p><strong>Place in the category.</strong> The article is the reference summary for The Density and Action, The Gauge Self-Interactions, and The Field Equation. Its parent comparison is The Complete Lagrangian Density of the Standard Model. The parent limits are obtained by setting the other coupling to zero, and the boundary statements above identify which fields and parameters are deleted.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<p>The QCD+QED density has five blocks: a non-abelian curvature square, an abelian curvature square, quark and lepton covariant Dirac terms, and the theta term. The Dirac terms contain the nine masses and all fermion–gauge vertices. The density has twelve parameters: two couplings, nine masses and one angle. Gauge-fixing and ghost terms are added only by the quantum promotion. It is exactly the Standard Model density with the weak and scalar rows deleted.</p>
+<h2 id="the-one-sentence-version">The One-Sentence Version</h2>
+<p>The complete QCD+QED density is the Standard Model density restricted to the gluon, photon and nine charged fermions, with five blocks and twelve parameters.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<p>The full block-by-block consistency checks, the biquaternion writing of the Dirac operator, the sign conventions, and the expanded form of every vertex are compressed. The full article also lists the gauge-fixing and ghost action explicitly and compares term by term with the parent.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

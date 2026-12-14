@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Force on a Trajectory in the Bosonic Electroweak Model: The Gauge Field and the Scalar Gradient__ (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. A trajectory in the bosonic electroweak model follows the scalar doublet&#x27;s conserved current and feels exactly two forces: the electroweak Lorentz…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-force-on-a-trajectory-in-the-bosonic-electroweak-model-the-gauge-field-and-the-scalar-gradient-simplified"><strong>The Force on a Trajectory in the Bosonic Electroweak Model: The Gauge Field and the Scalar Gradient</strong> (simplified)</h1>
+<p>----&gt; <a href="../articles_physics/the-force-on-a-trajectory-in-the-bosonic-electroweak-model-the-gauge-field-and-the-scalar-gradient.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> A trajectory in the bosonic electroweak model follows the scalar doublet's conserved current and feels exactly two forces: the electroweak Lorentz force from the four connections and the gradient of the scalar potential; there is no spin, colour or flavour-changing force.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<ol>
+<li><strong>Guidance current.</strong> $j^\mu=i[H^\dagger D^\mu H-(D^\mu H)^\dagger H]$, $\rho=j^0$, $u^\mu=j^\mu/\rho$.</li>
+<li><strong>Gauge force.</strong> $f^\mu_{\mathrm{gauge}}=qF^{\mu\nu}u_\nu+q_ZF_Z^{\mu\nu}u_\nu+\text{charge-changing }W^\pm$ term; $Z$ and $W$ parts are short range, photon part long range for charged trajectories.</li>
+<li><strong>Scalar gradient.</strong> From $V(h)=\tfrac12m_h^2h^2+\tfrac{m_h^2}{2v}h^3+\tfrac{m_h^2}{8v^2}h^4$, the linear restoring force is $-m_h^2h$ with range $1/m_h$.</li>
+<li><strong>Absences.</strong> No spin or Stern–Gerlach force, no Wong precession, no colour force, no flavour-changing force.</li>
+<li><strong>Vacuum.</strong> At $h=0$ the scalar force vanishes.</li>
+</ol>
+<h2 id="preserved-numbers-and-qualifications">Preserved Numbers and Qualifications</h2>
+<p>The Goldstone gradients are absorbed by the longitudinal $W^\pm$ and $Z$; only the modulus potential gives a physical scalar force. The trajectory carries fixed representation labels, so no matrix-charge precession occurs.</p>
+<p>The scalar doublet current is $j^\mu=i[H^\dagger D^\mu H-(D^\mu H)^\dagger H]$, with density $\rho=j^0$ and trajectory velocity $u^\mu=j^\mu/\rho$, $u_\mu u^\mu=1$. Differentiating along the worldline using $D_\mu D^\mu H+\mu^2H-2\lambda(H^\dagger H)H=0$ gives an acceleration with exactly two parts: the gauge Lorentz force and the scalar gradient. In the broken basis the gauge force has a long-range photon term for charge $q$, a short-range $Z$ term with strength set by $g\cos\theta_W$ and $g/\cos\theta_W$ according to normalization, and a short-range charge-changing $W^\pm$ term; the vector masses suppress the short-range pieces as $e^{-Mr}/r$. The scalar force is $-\partial V/\partial h=-m_h^2h-3m_h^2h^2/(2v)-m_h^2h^3/(2v^2)$, the restoring force of the radial Higgs mode with range $1/m_h$, vanishing at the vacuum $h=0$. In the symmetric phase the gradient pushes the field toward $H^\dagger H=v^2/2$; on the vacuum manifold the potential gradient vanishes and only the gauge force remains, while the Goldstone angular gradients are gauge artefacts absorbed by the massive vectors. There is no spin force, no Stern–Gerlach term, no Wong precession, no colour force and no flavour-changing force.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<p>A trajectory follows the scalar doublet's current $j^\mu$ via $u^\mu=j^\mu/\rho$. Its gauge force is the electroweak Lorentz force from the photon, $Z$ and $W^\pm$ curvatures. The photon force is long range for charged trajectories, while the massive-vector forces are short range. The scalar force is the gradient of the Mexican-hat potential, with restoring term $-m_h^2h$. There is no spin, colour or flavour-changing force, and the scalar force vanishes at the vacuum.</p>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>A bosonic electroweak trajectory feels only the electroweak gauge Lorentz force and the Higgs-potential gradient, with no spin, colour or flavour-changing term.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<p>The explicit polar decomposition of the doublet, the detailed derivation from the scalar equation of motion, and the broken-basis charge assignments.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

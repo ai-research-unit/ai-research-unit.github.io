@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Content and Coefficients of QCD+QED: Nine Vectors, Nine Charged Fermions and Twelve Parameters (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. QCD+QED has nine gauge fields, nine charged fermion species and twelve parameters: eight gluons plus one photon, six coloured quarks plus three…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-content-and-coefficients-of-qcdqed-nine-vectors-nine-charged-fermions-and-twelve-parameters-simplified"><strong>The Content and Coefficients of QCD+QED: Nine Vectors, Nine Charged Fermions and Twelve Parameters (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-content-and-coefficients-of-qcd-plus-qed-nine-vectors-nine-charged-fermions-and-twelve-parameters.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> QCD+QED has nine gauge fields, nine charged fermion species and twelve parameters: eight gluons plus one photon, six coloured quarks plus three charged leptons, and two couplings plus nine masses plus $\theta_{\mathrm{QCD}}$.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-nine-gauge-fields">1. Nine gauge fields</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Origin</th>
+<th style="text-align: right;">Number</th>
+<th style="text-align: right;">Mass</th>
+<th style="text-align: right;">Polarisation states</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>gluons $G^a_\mu$</td>
+<td>adjoint of $\mathrm{SU}(3)_c$</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">16</td>
+</tr>
+<tr>
+<td>photon $A_\mu$</td>
+<td>$\mathrm{U}(1)_{\mathrm{em}}$</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td><strong>Total</strong></td>
+<td></td>
+<td style="text-align: right;"><strong>9</strong></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"><strong>18</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p>The Standard Model's twelve gauge fields become nine when the three weak bosons are deleted.</p>
+<h3 id="2-nine-charged-fermion-species">2. Nine charged fermion species</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Species</th>
+<th>Colour</th>
+<th style="text-align: right;">Charge</th>
+<th>Masses</th>
+<th style="text-align: right;">Count</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$u,c,t$</td>
+<td>$\mathbf 3$</td>
+<td style="text-align: right;">$+\tfrac23$</td>
+<td>$m_u,m_c,m_t$</td>
+<td style="text-align: right;">3</td>
+</tr>
+<tr>
+<td>$d,s,b$</td>
+<td>$\mathbf 3$</td>
+<td style="text-align: right;">$-\tfrac13$</td>
+<td>$m_d,m_s,m_b$</td>
+<td style="text-align: right;">3</td>
+</tr>
+<tr>
+<td>$e,\mu,\tau$</td>
+<td>$\mathbf 1$</td>
+<td style="text-align: right;">$-1$</td>
+<td>$m_e,m_\mu,m_\tau$</td>
+<td style="text-align: right;">3</td>
+</tr>
+<tr>
+<td><strong>Total</strong></td>
+<td></td>
+<td style="text-align: right;"></td>
+<td><strong>9 masses</strong></td>
+<td style="text-align: right;"><strong>9</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p>Counting Dirac components with colour gives $6\times3+3=21$ Dirac fields; counting massive internal states gives $21\times4=84$. Antiparticles belong to the same Dirac fields and are not extra species. There are no neutrinos because, with the weak sector deleted, no retained interaction contains them.</p>
+<h3 id="3-twelve-parameters">3. Twelve parameters</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Parameter</th>
+<th style="text-align: right;">Count</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>strong coupling $g_s$</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>electric coupling $e$</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>quark masses $m_u,m_d,m_s,m_c,m_b,m_t$</td>
+<td style="text-align: right;">6</td>
+</tr>
+<tr>
+<td>charged-lepton masses $m_e,m_\mu,m_\tau$</td>
+<td style="text-align: right;">3</td>
+</tr>
+<tr>
+<td>$\theta_{\mathrm{QCD}}$</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td><strong>Total</strong></td>
+<td style="text-align: right;"><strong>12</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p>From the parent's nineteen parameters: $19-1-2-4=12$, removing one weak gauge coupling, two scalar parameters and four CKM parameters.</p>
+<h3 id="4-what-is-not-a-parameter">4. What is not a parameter</h3>
+<p>$N_c=3$ is group data; $C_A=3$, $C_F=\tfrac43$ and $T_R=\tfrac12$ are arithmetic; $\alpha=e^2/(4\pi)$ and $\alpha_s=g_s^2/(4\pi)$ are derived; $\Lambda_{\mathrm{QCD}}$ is generated by dimensional transmutation from $g_s$; the charges $Q_f$ are fixed by the representation. There is no independent electromagnetic theta angle.</p>
+<h3 id="5-the-one-loop-arithmetic-associated-with-the-count">5. The one-loop arithmetic associated with the count</h3>
+<p>With all six quarks active,
+$$
+b_0^{\mathrm{QCD}}=11-\frac23 N_f=7&gt;0
+$$
+(asymptotic freedom), while
+$$
+b_{\mathrm{em}}=\frac43\sum_\psi N_cQ_\psi^2=\frac43\cdot 8=\frac{32}{3}&gt;0
+$$
+(screening). The charge sum uses $N_c=3$ for quarks and $1$ for leptons:
+$$
+\sum_\psi N_cQ_\psi^2=3\left(3\cdot\frac49+3\cdot\frac19\right)+3=4+1+3=8.
+$$</p>
+<h3 id="6-the-theta-angle">6. The theta angle</h3>
+<p>$\theta_{\mathrm{QCD}}$ is dimensionless, classically a total derivative, and quantum-mechanically physical through the axial anomaly. Its bound is $|\bar\theta|\lesssim10^{-10}$ from the neutron electric dipole moment.</p>
+<h3 id="6-additional-review-points">6. Additional review points</h3>
+<ul>
+<li>Nine gauge fields: eight gluons and one photon, giving eighteen massless polarisations.</li>
+<li>Nine charged Dirac species: six coloured quarks and three colour-singlet charged leptons.</li>
+<li>Twelve parameters: $g_s$, $e$, nine masses, and $\theta_{\mathrm{QCD}}$; $\Lambda_{\mathrm{QCD}}$ is derived.</li>
+<li>Discrete data include three colours, the Casimirs, the trace normalisation, and the electric charges.</li>
+<li>The Standard Model has twelve gauge bosons, twelve fermion species, and nineteen parameters; the difference is the deleted sector.</li>
+</ul>
+<h3 id="why-this-article-is-longer-than-a-bare-definition">Why this article is longer than a bare definition</h3>
+<p>The full article justifies every count: gauge polarisations, Dirac degrees of freedom, particle-antiparticle states, parameter independence, and the distinction between continuous parameters and discrete group data.</p>
+<h3 id="7-key-checks-and-limits">7. Key checks and limits</h3>
+<p><strong>Derivation snapshot.</strong> Every count has a reason that can be checked against the field table. The gluon count is $N_c^2-1=8$ for $N_c=3$, and the photon is one real vector for the abelian factor, so the gauge sector has $9$ fields and $18$ massless physical polarisations.</p>
+<p><strong>Counting check.</strong> Check the gauge sector as $8+1=9$ vectors, the matter sector as $6$ quark Dirac species plus $3$ charged-lepton Dirac species equals $9$, and the parameter sector as $2+9+1=12$.</p>
+<p><strong>Limit check.</strong> Delete the photon and the three charged leptons: $9-1=8$ gauge fields, $6$ Dirac species, and $8$ parameters $(g_s,6\text{ masses},\theta)$. Delete the gluon and theta: the QED case keeps one photon and all nine charged species, so the field count is one vector plus nine Dirac species and the parameter count is $1+9=10$.</p>
+<p><strong>Place in the category.</strong> The count is the bookkeeping convention for The Complete Lagrangian Density of QCD+QED, The Particular Cases of QCD+QED, and The Neighbouring Objects of QCD+QED. The parent limits are obtained by setting the other coupling to zero, and the boundary statements above identify which fields and parameters are deleted.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<p>QCD+QED contains eight gluons and one photon, giving nine massless gauge fields with eighteen physical polarisation states. Its matter content is six coloured quark species and three colour-singlet charged-lepton species, giving nine Dirac masses and eighty-four massive fermionic states counting colour and spin. Its parameters are the two gauge couplings, the nine fermion masses and $\theta_{\mathrm{QCD}}$, twelve in number. The reduction from the Standard Model's nineteen removes one gauge coupling, two scalar parameters and four CKM parameters. Quantities such as $N_c$, the Casimirs, $\alpha$, $\alpha_s$ and $\Lambda_{\mathrm{QCD}}$ are derived or group data, not inputs.</p>
+<h2 id="the-one-sentence-version">The One-Sentence Version</h2>
+<p>QCD+QED has nine gauge fields, nine charged fermion species and twelve parameters — two couplings, nine masses and $\theta_{\mathrm{QCD}}$ — with all other quantities derived.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<p>The detailed degree-of-freedom counting per particle/antiparticle, the origin of each deleted parameter, the discussion of off-shell field components and ghosts, and the full derivation of the beta coefficients are compressed. The full article tabulates the complete parameter arithmetic and the biquaternion dictionary.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

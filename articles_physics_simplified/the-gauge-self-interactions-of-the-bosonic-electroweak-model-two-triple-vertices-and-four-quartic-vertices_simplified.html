@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Gauge Self-Interactions of the Bosonic Electroweak Model: Two Triple Vertices and Four Quartic Vertices__ (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The bosonic electroweak curvatures contain two triple gauge vertices, and, and four quartic gauge vertices,,, and, with coefficients fixed by the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-gauge-self-interactions-of-the-bosonic-electroweak-model-two-triple-vertices-and-four-quartic-vertices-simplified"><strong>The Gauge Self-Interactions of the Bosonic Electroweak Model: Two Triple Vertices and Four Quartic Vertices</strong> (simplified)</h1>
+<p>----&gt; <a href="../articles_physics/the-gauge-self-interactions-of-the-bosonic-electroweak-model-two-triple-vertices-and-four-quartic-vertices.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The bosonic electroweak curvatures contain two triple gauge vertices, $\gamma W^+W^-$ and $ZW^+W^-$, and four quartic gauge vertices, $W^+W^-W^+W^-$, $W^+W^-AA$, $W^+W^-ZZ$ and $W^+W^-AZ$, with coefficients fixed by the two gauge couplings and no new constant.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<ol>
+<li><strong>Two triples.</strong> $\gamma W^+W^-$ with coefficient $e$ and $ZW^+W^-$ with $g\cos\theta_W$; the ratio is $\cot\theta_W$.</li>
+<li><strong>Four quartics.</strong> Coefficients $g^2$, $e^2$, $g^2\cos^2\theta_W$, $eg\cos\theta_W$.</li>
+<li><strong>Identity.</strong> $c_{WWAA}c_{WWZZ}=c_{WWAZ}^2$.</li>
+<li><strong>No three-$W$ vertex.</strong> Charge conservation forbids three charged fields from summing to zero.</li>
+<li><strong>No new parameter and no colour.</strong> The six structures are functions of $g$ and $g_{\mathrm Y}$ (or $e$ and $\theta_W$); there is no colour factor or gluon vertex.</li>
+</ol>
+<h2 id="preserved-numbers-and-qualifications">Preserved Numbers and Qualifications</h2>
+<p>The structures are vertices inside the three broken-basis curvature terms, not separate pieces. The vertex count is $11+6=17$.</p>
+<p>The cubic and quartic gauge self-interactions follow from expanding $-\frac14F^a_{\mu\nu}F^{a\mu\nu}$ in the broken mass basis. The charged combination $W^\pm$ couples to $W^3=\cos\theta_W Z+\sin\theta_W A$, producing two triple vertices: $\gamma W^+W^-$ with coupling $e=g\sin\theta_W$ and $ZW^+W^-$ with coupling $g\cos\theta_W$; their ratio is $\cot\theta_W$. The common tensor structure is fixed by gauge invariance, and there is no three-$W$ vertex because three charged fields cannot have zero total electric charge. The quartic vertices are $W^+W^-W^+W^-$, $W^+W^-AA$, $W^+W^-ZZ$ and $W^+W^-AZ$, with coefficients $g^2$, $e^2$, $g^2\cos^2\theta_W$ and $eg\cos\theta_W$ multiplying the standard tensor bracket. The geometric-mean identity $c_{WWAA}c_{WWZZ}=c_{WWAZ}^2$ holds identically. There are six gauge structures and two gauge couplings; no new parameter is introduced, and no colour or gluon self-interaction is present. The six structures sit inside the three broken-basis curvature terms, giving seventeen vertices when combined with the eleven pieces of the broken list.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<p>The curvatures contain two triple vertices: $\gamma W^+W^-$ and $ZW^+W^-$. They contain four quartic vertices: $W^+W^-W^+W^-$, $W^+W^-AA$, $W^+W^-ZZ$ and $W^+W^-AZ$. The coefficients are products of $g$ and $g_{\mathrm Y}$, with the geometric-mean identity holding. There is no three-$W$ vertex by charge conservation. There is no colour factor or gluon vertex, and the six structures add no parameter.</p>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>Bosonic Electroweak has six gauge self-interaction structures — two triple and four quartic — all fixed by the two gauge couplings.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<p>The explicit Feynman-rule tensor structures, the derivation from the non-abelian curvature, and the comparison with the parent's gluon pair.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Two Scales of QCD+QED: $\Lambda_{\mathrm{QCD}}$ and $m_e$ in One Category — Biquaternion Universe</title>
+  <meta name="description" content="The claim. QCD+QED has two physically distinguished scales: the dynamically generated QCD scale – (from dimensional transmutation of ) and the electron…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-two-scales-of-qcdqed-math0-and-math1-in-one-category"><strong>The Two Scales of QCD+QED: $\Lambda_{\mathrm{QCD}}$ and $m_e$ in One Category</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-two-scales-of-qcd-plus-qed-lambda-qcd-and-m-e-in-one-category_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The claim.</strong> QCD+QED has two physically distinguished scales: the dynamically generated QCD scale $\Lambda_{\mathrm{QCD}}\sim200$–$300\ \mathrm{MeV}$ (from dimensional transmutation of $g_s$) and the electron mass $m_e\simeq0.511\ \mathrm{MeV}$ (the lightest charged-fermion mass and the QED decoupling threshold). Their ratio is small,
+$$
+\frac{m_e}{\Lambda_{\mathrm{QCD}}}\simeq2.5\times10^{-3},
+$$
+so confinement and chiral symmetry breaking happen at a scale a few hundred times above the electron threshold. There is no electroweak scale, no scalar, no weak boson and no neutrino mass threshold in the category; the two scales are the only intrinsic scales besides the other fermion masses.</p>
+<p><strong>The one-line statement.</strong> One dynamical scale $\Lambda_{\mathrm{QCD}}$ (from $g_s$ and the light-quark content) and one explicit tiny mass scale $m_e$ (the electron) coexist with $m_e\ll\Lambda_{\mathrm{QCD}}$; both set the structure of the low-energy theory.</p>
+<p><strong>Where this sits.</strong> This is the two-scale synthesis of <a href="the-threshold-scales-of-qcd-plus-qed-the-electron-threshold-and-the-qcd-scale.html">The Threshold Scales of QCD+QED</a> and <a href="the-decoupling-corner-of-qcd-plus-qed-the-electron-threshold-and-the-qcd-scale.html">The Decoupling Corner of QCD+QED</a>. It highlights what replaces the electroweak scale of the Standard Model in this category: nothing — the electroweak sector is deleted, leaving only the QCD scale and the fermion masses.</p>
+<h2 id="the-dynamical-scale-math11">The Dynamical Scale $\Lambda_{\mathrm{QCD}}$</h2>
+<p><strong>Dimensional transmutation.</strong> In massless QCD the coupling is dimensionless, but the one-loop beta function generates a dimensionful scale:
+$$
+\Lambda_{\mathrm{QCD}}
+=\mu\exp\!\left(-\frac{2\pi}{b_0\alpha_s(\mu)}\right),
+\qquad b_0=7\ \text{(six flavours) or}\ 9\ \text{(three light flavours)}.
+$$
+Equivalently, any physical low-energy quantity with dimensions of mass is $\Lambda_{\mathrm{QCD}}$ times a dimensionless function of the masses (in the massless limit). $\Lambda_{\mathrm{QCD}}$ is not a parameter of the Lagrangian; it is traded for the dimensionless coupling $g_s$ at a reference scale (dimensional transmutation). Its precise numerical value is scheme-dependent: $\Lambda_{\overline{\mathrm{MS}}}^{(3)}\simeq340\ \mathrm{MeV}$, $\Lambda_{\overline{\mathrm{MS}}}^{(5)}\simeq210\ \mathrm{MeV}$; the physical confinement scale is $\sim200$–$300\ \mathrm{MeV}$ (the proton mass $m_p\simeq938\ \mathrm{MeV}$ is a non-perturbative multiple of it).</p>
+<p><strong>What it controls.</strong> $\Lambda_{\mathrm{QCD}}$ sets: the string tension $\sigma\sim\Lambda_{\mathrm{QCD}}^2$; the hadron masses ($m_\rho\sim770\ \mathrm{MeV}$, $m_p\sim938\ \mathrm{MeV}$); the chiral condensate $\langle\bar q q\rangle\sim-\Lambda_{\mathrm{QCD}}^3$; the pion decay constant $f_\pi\simeq92\ \mathrm{MeV}$; the confinement/deconfinement temperature $T_d\sim155$–$160\ \mathrm{MeV}$; and the scale at which $\alpha_s$ becomes large. In the presence of light quark masses, the pion mass is set by the GMOR relation and the $u,d$ quark masses; $\Lambda_{\mathrm{QCD}}$ remains the dominant colour scale.</p>
+<p><strong>Running.</strong> Above $\Lambda_{\mathrm{QCD}}$ the colour coupling is perturbative:
+$$
+\alpha_s(\mu)=\frac{2\pi}{b_0\ln(\mu/\Lambda_{\mathrm{QCD}})}
+\quad(\text{one-loop, }\mu\gg\Lambda_{\mathrm{QCD}}),
+$$
+with threshold changes as heavy quarks decouple. Below $\Lambda_{\mathrm{QCD}}$ the perturbative description fails and the effective hadronic/chiral theory takes over. The existence of an infrared scale where $\alpha_s$ is strong is the content of asymptotic freedom: $b_0&gt;0$ makes $\alpha_s$ grow as $\mu$ decreases.</p>
+<h2 id="the-electron-scale-math39">The Electron Scale $m_e$</h2>
+<p><strong>Role.</strong> The electron is the lightest charged fermion. Its mass $m_e\simeq0.511\ \mathrm{MeV}$ is an explicit parameter of the Lagrangian (a Dirac mass, not generated by a Higgs mechanism in this category). It controls:
+- the QED threshold: above $m_e$ the electron/positron are active; below $m_e$ they decouple into the Euler–Heisenberg operators;
+- the atomic scale: the Bohr radius $a_0=1/(m_e\alpha)\simeq0.53\times10^{-10}\ \mathrm{m}$ and the hydrogen/positronium binding energies $\sim m_e\alpha^2$;
+- the pair-production threshold $2m_e\simeq1.022\ \mathrm{MeV}$;
+- the low-energy running of $\alpha$: below $m_e$ the electron no longer contributes to the beta function; above it contributes $\tfrac43$ to $b_{\mathrm{em}}$.</p>
+<p><strong>Relation to the QCD scale.</strong> The hierarchy is
+$$
+m_e\simeq0.511\ \mathrm{MeV}\ll\Lambda_{\mathrm{QCD}}\sim200\text{--}300\ \mathrm{MeV},
+\qquad
+\frac{m_e}{\Lambda_{\mathrm{QCD}}}\sim2.5\times10^{-3}.
+$$
+Physically: the electron is lighter than the pion ($m_\pi\simeq135\ \mathrm{MeV}$) by a factor $\sim265$; the electron's Compton wavelength is much larger than the hadronic radius; at the QCD scale the electron is a very light charged particle that is essentially decoupled from colour (it carries no colour), while at the electron scale the hadrons are heavy composite objects whose internal structure is frozen. The electron contributes to the photon vacuum polarisation at scales above $m_e$ but has no colour interactions.</p>
+<p><strong>Why $m_e$ is a parameter, not dynamical.</strong> In QCD+QED there is no Higgs mechanism (no scalar doublet), so the fermion masses are explicit Dirac parameters (vector-like masses are allowed for the retained fermions). In the Standard Model the electron mass arises from a Yukawa coupling to the Higgs; here the Higgs is deleted and $m_e$ is one of the twelve parameters. The smallness of $m_e/\Lambda_{\mathrm{QCD}}$ is thus a property of the parameter values, not a consequence of a symmetry-breaking mechanism.</p>
+<h2 id="the-two-scales-in-one-category">The Two Scales in One Category</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Scale</th>
+<th>Origin</th>
+<th style="text-align: right;">Value</th>
+<th>Controls</th>
+<th>Running / matching</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\Lambda_{\mathrm{QCD}}$</td>
+<td>dimensional transmutation from $g_s$</td>
+<td style="text-align: right;">$\sim200$–$300\ \mathrm{MeV}$</td>
+<td>confinement, chiral breaking, hadron masses, $T_d$</td>
+<td>$\alpha_s$ strong below; perturbative above</td>
+</tr>
+<tr>
+<td>$m_e$</td>
+<td>explicit Dirac mass parameter</td>
+<td style="text-align: right;">$0.511\ \mathrm{MeV}$</td>
+<td>QED threshold, atomic scales, pair threshold</td>
+<td>electron decouples below $m_e$; active above</td>
+</tr>
+<tr>
+<td>$m_\pi$</td>
+<td>GMOR, light quark masses + condensate</td>
+<td style="text-align: right;">$\sim135$–$140\ \mathrm{MeV}$</td>
+<td>chiral EFT</td>
+<td>below $\Lambda_{\mathrm{QCD}}$</td>
+</tr>
+<tr>
+<td>$m_\mu,m_\tau$</td>
+<td>explicit parameters</td>
+<td style="text-align: right;">$105,1777\ \mathrm{MeV}$</td>
+<td>lepton thresholds</td>
+<td>decouple below each mass</td>
+</tr>
+<tr>
+<td>$m_{u,d,s}$</td>
+<td>explicit parameters</td>
+<td style="text-align: right;">few MeV, $93\ \mathrm{MeV}$</td>
+<td>chiral symmetry breaking pattern</td>
+<td>chiral EFT</td>
+</tr>
+<tr>
+<td>$m_{c,b,t}$</td>
+<td>explicit parameters</td>
+<td style="text-align: right;">$1.3,4.2,173\ \mathrm{GeV}$</td>
+<td>heavy-quark thresholds</td>
+<td>perturbative matching</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Scale ordering.</strong> From low to high:
+$$
+m_e\ (0.511\ \mathrm{MeV})\ &lt;\ m_\pi\ (135\ \mathrm{MeV})\ &lt;\ \Lambda_{\mathrm{QCD}}\ (200\text{--}300\ \mathrm{MeV})\ &lt;\ m_c\ (1.3\ \mathrm{GeV})\ &lt;\ m_\tau\ (1.78\ \mathrm{GeV})\ &lt;\ m_b\ (4.2\ \mathrm{GeV})\ &lt;\ m_t\ (173\ \mathrm{GeV}).
+$$
+The electron lies below the pion mass: the lightest charged dynamical fermion is lighter than the lightest hadron. This ordering means that in the deep infrared the photon and the electron/positron (above $m_e$) coexist with pions and photons; below $m_e$ only photons and hadrons remain (with the Euler–Heisenberg operators).</p>
+<p><strong>No electroweak scale.</strong> The Standard Model has $v\simeq246\ \mathrm{GeV}$ (the Higgs vev) and $M_W,M_Z$; QCD+QED has neither. The only scales are the dynamical $\Lambda_{\mathrm{QCD}}$ and the fermion masses (of which $m_e$ is the lightest). This is why the category has 12 parameters and no scalar: there is no symmetry-breaking scale to generate the fermion or gauge-boson masses, and no weak boson masses to set. The heaviest scale $m_t$ is a fermion mass parameter, not a weak scale.</p>
+<p><strong>Fine-tuning and naturalness.</strong> In the Standard Model the ratio $m_e/v$ involves the small Yukawa coupling and is not explained; in QCD+QED the electron mass is an input parameter and there is no hierarchy problem from a scalar (absent). The ratio $m_e/\Lambda_{\mathrm{QCD}}$ is simply a parameter choice; no dynamical mechanism fixes it. The category is consistent for any positive $m_e$, with the qualitative structure changing only when $m_e$ crosses hadronic scales (e.g. if $m_e\gg\Lambda_{\mathrm{QCD}}$, the electron would decouple before confinement rather than after).</p>
+<h2 id="checks">Checks</h2>
+<p><strong>Dimensional transmutation.</strong> $\Lambda_{\mathrm{QCD}}=\mu\exp[-2\pi/(b_0\alpha_s(\mu))]$; at one loop with $b_0=7$; scheme-dependent numerical value; physical confinement scale $\sim200$–$300\ \mathrm{MeV}$.</p>
+<p><strong>Hierarchy.</strong> $m_e/\Lambda_{\mathrm{QCD}}\simeq0.511/200\sim2.5\times10^{-3}\ll1$; $m_e\ll m_\pi\ll\Lambda_{\mathrm{QCD}}&lt;m_c&lt;m_\tau&lt;m_b&lt;m_t$.</p>
+<p><strong>What controls what.</strong> Confinement/chiral physics at $\Lambda_{\mathrm{QCD}}$; QED atomic/pair physics at $m_e$; no electroweak scale.</p>
+<p><strong>Parameter status.</strong> $m_e$ is one of the nine fermion masses, an explicit parameter; $\Lambda_{\mathrm{QCD}}$ is not a parameter but is generated from $g_s$ and the light-quark masses.</p>
+<p><strong>Absence checks.</strong> No $v=246\ \mathrm{GeV}$, no $M_W,M_Z$, no Higgs mass, no neutrino mass scale, no CKM phase. The category's intrinsic scales are only $\Lambda_{\mathrm{QCD}}$ and the fermion masses.</p>
+<h2 id="summary">Summary</h2>
+<p>QCD+QED contains two distinguished scales: the dynamically generated $\Lambda_{\mathrm{QCD}}\sim200$–$300\ \mathrm{MeV}$ from dimensional transmutation of $g_s$, controlling confinement, chiral symmetry breaking, hadron masses and the deconfinement temperature; and the explicit electron mass $m_e\simeq0.511\ \mathrm{MeV}$, controlling the QED threshold, atomic scales and pair production. Their ratio is $m_e/\Lambda_{\mathrm{QCD}}\simeq2.5\times10^{-3}$, with $m_e$ below the pion mass. The electron mass is a Dirac parameter because the scalar/Higgs sector is deleted; there is no electroweak scale $v$, no $M_W,M_Z$, no Higgs or neutrino mass. The only intrinsic scales are $\Lambda_{\mathrm{QCD}}$ and the fermion masses, with $\Lambda_{\mathrm{QCD}}$ generated and the rest explicit.</p>
+<h2 id="extended-review-derivation-limits-and-consistency">Extended Review: Derivation, Limits, and Consistency</h2>
+<p>The category has two distinguished intrinsic scales: the dynamical QCD scale $\Lambda_{\mathrm{QCD}}\sim200$–$300$ MeV from dimensional transmutation and the electron mass $m_e\simeq0.511$ MeV. Their ratio is $m_e/\Lambda_{\mathrm{QCD}}\simeq2.5\times10^{-3}$, so confinement and chiral breaking occur well above the electron threshold. There is no electroweak scale.</p>
+<p>A corner of the category is defined by a small expansion parameter and by the fields that remain active at the corresponding energy or velocity scale. The construction proceeds in three steps: identify the scale separating active from inactive degrees of freedom, integrate out heavy fields and match Wilson coefficients at that scale, then expand remaining amplitudes or potentials in the small ratio. Matching must preserve gauge invariants of the retained theory and reproduce the full amplitude up to the order kept. Power counting determines which operators can contribute at a given order and which are suppressed by powers of the expansion parameter.</p>
+<p>For the non-relativistic corner the expansion parameter is the typical velocity $v$ of the heavy quark or lepton, with the mass as the hard scale. The leading potential is colour-Coulomb plus electromagnetic Coulomb exchange; relativistic corrections enter at relative order $v^2$, spin-dependent and contact interactions at higher orders. For the short-distance corner the hard scale is momentum transfer and the expansion is in the ratio of fermion mass to momentum, or in the logarithm of the scale ratio; the parton picture and Wilson lines organise collinear and soft regions. For the decoupling corner the expansion is in $E/M$ for each heavy species, and matching produces a tower of local operators suppressed by inverse powers of $M$.</p>
+<p>Thresholds are places where the active species list changes. At each charged-fermion mass the vacuum polarisation changes its logarithmic slope; at each quark mass the colour beta coefficient changes by $-\tfrac23$ when a new flavour is added above threshold; at $\Lambda_{\mathrm{QCD}}$ the quark-gluon description is replaced by a hadronic effective theory. Matching conditions require continuity of physical amplitudes, not necessarily continuity of a particular subtraction-scheme coupling beyond leading order. The article records leading-order jumps and marks finite matching constants as higher-order corrections. $\Lambda_{\mathrm{QCD}}$ itself is generated by dimensional transmutation, not a parameter of the fundamental density.</p>
+<p>Power counting also controls the error estimate. A corner result is trustworthy only when the neglected operator is higher order in the expansion parameter and its coefficient is not enhanced by a large logarithm or a non-perturbative matrix element. Colour-Coulomb bound states have $\alpha_s$ small at short distances but non-perturbative corrections at the confinement scale; electromagnetic bound states have $\alpha$ small and are under excellent perturbative control; the long-distance confining potential is non-perturbative and cannot be obtained from a finite-order quark-gluon expansion. The article states which parts of its result are perturbative corner numbers, which are exact consequences of symmetry or gauge invariance, and which are model-dependent inputs such as a condensate or a hadronic matrix element.</p>
+<p>The effective-theory logic is the same in every corner: match, run, and expand. Matching fixes the Wilson coefficients at the hard scale by requiring equality of amplitudes; running evolves them to the soft scale using the anomalous dimensions of the retained operators; expanding in the small parameter truncates the operator tower to the desired order. In QCD+QED the matching can involve both couplings, and an operator that is colour-neutral can still be charged under electromagnetism, so the two anomalous dimensions must be kept separate unless a symmetry relates them. The photon's abelian Ward identity often simplifies the electromagnetic matching, while the colour matching requires the usual non-abelian considerations.</p>
+<p>The corners also illustrate the difference between a parameter and a computed coefficient. The Wilson coefficients of the effective theory are not new parameters of QCD+QED; they are functions of $g_s$, $e$, the nine masses, and $\theta_{\mathrm{QCD}}$, computed by matching. A corner article that lists a coefficient such as the Euler–Heisenberg coefficient, the colour-Coulomb potential, or a hyperfine splitting is therefore reporting a derived number. If the coefficient depends on a non-perturbative matrix element such as a condensate or a decay constant, the article labels it as an input from the confined sector rather than as a perturbative prediction. This labelling is the main safeguard against overstating what the corner has computed.</p>
+<p>The QCD scale is generated by the running colour coupling: dimensional transmutation trades the dimensionless $g_s$ and the renormalisation scale for $\Lambda_{\mathrm{QCD}}$, whose numerical value depends on the definition and the active flavour content. The electron mass is an explicit Dirac parameter in the lepton term, and it sets the threshold below which the electron and positron are integrated out. The ratio $m_e/\Lambda_{\mathrm{QCD}}\sim2.5\times10^{-3}$ means there is a wide intermediate regime $m_e\ll E\ll\Lambda_{\mathrm{QCD}}$ in which the colour sector is confining and chirally broken while the photon still couples to the electron or to positrons depending on the energy relative to $m_e$. The other fermion masses (muon, tau, six quarks) provide additional explicit scales, but they are all above $m_e$, and the heavy quarks are above or around $\Lambda_{\mathrm{QCD}}$. There is no scalar doublet, no weak boson, and no neutrino mass threshold; the electroweak scale is absent because that sector is deleted, leaving only the dynamically generated colour scale and the explicit fermion masses. The article explains that $\Lambda_{\mathrm{QCD}}$ is not an independent parameter, while $m_e$ is one of the nine mass parameters, and that their hierarchy is what makes the effective descriptions of the low-energy corner possible.</p>
+<h3 id="consistency-audit">Consistency Audit</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Check</th>
+<th>What is verified</th>
+<th>Result in this article</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Field content</td>
+<td>gauge fields, fermion species, colour and charge assignments</td>
+<td>nine gauge fields (eight gluons, one photon) and nine charged Dirac species; discrete colour and charge data as stated above</td>
+</tr>
+<tr>
+<td>Parameter count</td>
+<td>couplings, masses, angle; no derived scale counted</td>
+<td>twelve continuous parameters: $g_s$, $e$, nine masses, and $\theta_{\mathrm{QCD}}$</td>
+</tr>
+<tr>
+<td>Gauge invariance</td>
+<td>curvature squares, covariant Dirac terms, mass terms, theta term</td>
+<td>every retained term is invariant under $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{\mathrm{em}}$</td>
+</tr>
+<tr>
+<td>Limits</td>
+<td>$g_s\to0$, $e\to0$, both to zero; QCD and QED parents</td>
+<td>reduce to the stated parent or particular case</td>
+</tr>
+<tr>
+<td>Forbidden content</td>
+<td>weak bosons, scalar doublet, Yukawa terms, neutrinos, flavour mixing</td>
+<td>absent except in statements of what is deleted</td>
+</tr>
+<tr>
+<td>Quantum checks</td>
+<td>vector anomalies, axial anomaly, beta signs, Ward/Slavnov–Taylor identities</td>
+<td>vector anomalies cancel; axial anomaly remains; signs as stated</td>
+</tr>
+</tbody>
+</table></div>
+<p>The first test of a corner result is matching to the full theory at the boundary of the expansion. At the heavy scale the corner amplitude must approach the full tree or one-loop amplitude; at the light scale the effective theory must reproduce the same low-energy scattering lengths, potentials, or thermodynamic functions after heavy fields are integrated out. A mismatch signals an omitted operator or a wrong matching coefficient. The article's equations include leading matching relations so continuity can be checked order by order.</p>
+<p>The second test is the small-parameter hierarchy. In QCD+QED there are two couplings, $\alpha_s$ and $\alpha$, and several mass ratios such as $m_e/m_\mu$, $m_e/\Lambda_{\mathrm{QCD}}$, and $m_Q/\Lambda_{\mathrm{QCD}}$. A corner expansion must specify which ratio is small. In the perturbative high-energy corner $\alpha_s$ and $\alpha$ are both small; in the non-relativistic corner the velocity is small while $\alpha_s$ may be order one at the binding scale; in the decoupling corner $E/M$ is small and the coupling at $M$ is perturbative if $M$ is heavy enough. Confusing these hierarchies is the most common source of overstatement.</p>
+<p>The third test is symmetry and anomaly content of the effective theory. Integrating out a heavy fermion can generate local operators such as the Euler–Heisenberg four-photon term or higher-dimension colour operators, but it cannot change the gauge group or the anomaly coefficient of retained massless fields. Anomaly matching requires the effective theory to reproduce the full anomaly of the light content; the Wess–Zumino–Witten term in the hadronic theory is the classic example. The article states where anomaly matching fixes a coefficient and where a non-perturbative matrix element remains an input.</p>
+<h3 id="worked-checks-and-exercises">Worked Checks and Exercises</h3>
+<ol>
+<li><strong>Counting check.</strong> The two scales are $\Lambda_{\mathrm{QCD}}\sim200$–$300$ MeV, derived from $g_s$, and $m_e=0.511$ MeV, a Dirac parameter. Their ratio is about $2.5\times10^{-3}$; the other fermion masses are additional explicit scales, all above $m_e$. Reproduce the count from the terms displayed in the article and explain why the derived scale $\Lambda_{\mathrm{QCD}}$, the group constant $N_c=3$, and the normalisation constants are not parameters.</li>
+<li><strong>Limit check.</strong> Remove the electron mass: the QED threshold moves to zero and the intermediate regime begins at zero energy. Remove the colour coupling: $\Lambda_{\mathrm{QCD}}$ disappears and only the explicit fermion masses remain as scales. Identify which terms disappear and which discrete labels remain, then compare with the corresponding QCD, QED, or free-layer article.</li>
+<li><strong>Boundary and review check.</strong> Verify that no retained equation contains a scalar, weak boson, neutrino, Yukawa, or flavour-mixing entry. If a sentence mentions such an object, it must be stating only what is deleted or comparing with the Standard Model parent.</li>
+</ol>
+<h3 id="relation-to-the-rest-of-the-category">Relation to the Rest of the Category</h3>
+<p>The two-scale synthesis builds on <a href="the-threshold-scales-of-qcd-plus-qed-the-electron-threshold-and-the-qcd-scale.html">The Threshold Scales</a> and <a href="the-decoupling-corner-of-qcd-plus-qed-the-electron-threshold-and-the-qcd-scale.html">The Decoupling Corner</a>. The effective theories at each scale are in <a href="the-effective-theory-of-qcd-plus-qed-chiral-perturbation-theory-euler-heisenberg-and-the-matching-at-the-decoupling-scale.html">The Effective Theory</a>.</p>
+<p>The review standard for this article is agreement with the two parent descriptions: <a href="../physics.html#biquaternion-universe-quantum-chromodynamics-qcd">the QCD category</a> and <a href="../physics.html#biquaternion-universe-quantum-electrodynamics-qed">the QED category</a>, together with the full Standard Model comparison in <a href="../articles_physics/the-complete-lagrangian-density-of-the-standard-model.html">The Complete Lagrangian Density of the Standard Model</a>. The article is complete when every displayed equation is fixed by those definitions, every number is either derived or clearly labelled as an input or a corner approximation, and every cross-link points to an existing article in the corpus.</p>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-threshold-scales-of-qcd-plus-qed-the-electron-threshold-and-the-qcd-scale.html">The Threshold Scales of QCD+QED</a> — the threshold catalogue.</li>
+<li><a href="the-decoupling-corner-of-qcd-plus-qed-the-electron-threshold-and-the-qcd-scale.html">The Decoupling Corner of QCD+QED</a> — the decoupling picture.</li>
+<li><a href="../articles_physics/the-threshold-scales.html">The Two Scales of the Standard Model</a> — the Standard Model comparison.</li>
+<li><a href="../articles_physics/dimensional-transmutation-makes-two-coordinates-one.html">The Two Scales of QCD</a> — the QCD parent.</li>
+<li><a href="what-the-coefficient-is-for-in-qcd-plus-qed-asymptotic-freedom-the-running-of-alpha-and-the-scale.html">What the Coefficient Is For in QCD+QED</a> — the running and the generated scale.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Informational Sector in the Bosonic Electroweak Model: The Real Doublet, the Gauge Redundancy and the Absence of Entanglement Carriers__ (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The informational sector of the bosonic electroweak model is the gauge-singlet BRST cohomology of the gauge and scalar fields; the real doublet has…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-informational-sector-in-the-bosonic-electroweak-model-the-real-doublet-the-gauge-redundancy-and-the-absence-of-entanglement-carriers-simplified"><strong>The Informational Sector in the Bosonic Electroweak Model: The Real Doublet, the Gauge Redundancy and the Absence of Entanglement Carriers</strong> (simplified)</h1>
+<p>----&gt; <a href="../articles_physics/the-informational-sector-in-the-bosonic-electroweak-model-the-real-doublet-the-gauge-redundancy-and-the-absence-of-entanglement-carriers.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The informational sector of the bosonic electroweak model is the gauge-singlet BRST cohomology of the gauge and scalar fields; the real doublet has one physical modulus plus three gauge Goldstones, and with no spin-half fields there are no qubit or colour entanglement carriers.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<ol>
+<li><strong>Real doublet.</strong> Four real components: one modulus $\rho^2=H^\dagger H$ and three Goldstone directions.</li>
+<li><strong>Gauge redundancy.</strong> $\mathcal H_{\mathrm{phys}}=\mathrm H^0(\mathcal H,Q_{\mathrm{BRST}})$ is a quotient, not a tensor factor; gauge transformations do not create entanglement.</li>
+<li><strong>Physical states.</strong> $W^\pm$ ($6$), $Z$ ($3$), photon ($2$), Higgs ($1$): $12$ bosonic states.</li>
+<li><strong>No carriers.</strong> No spin-half qubits, no chiral hypercharge qubit, no colour degeneracy or $\ln3$ entropy, no multi-qubit algebra.</li>
+<li><strong>Entropy.</strong> Only bosonic entropy of the gauge and Higgs modes.</li>
+</ol>
+<h2 id="preserved-numbers-and-qualifications">Preserved Numbers and Qualifications</h2>
+<p>Ghosts are Grassmann and unphysical; Goldstones are longitudinal vector polarisations. The only local gauge-invariant scalar observable is $H^\dagger H$.</p>
+<p>The physical Hilbert space is the BRST cohomology $\mathcal H_{\mathrm{phys}}=\mathrm H^0(\mathcal H,Q_{\mathrm{BRST}})$ with $Q_{\mathrm{BRST}}^2=0$; gauge redundancy is a quotient, not a tensor factor. The complex doublet has four real components, decomposed as $H=\rho U\chi_0$ into one modulus $\rho$ and three gauge orientations in $U$; the only local gauge-invariant scalar observable is $\rho^2=H^\dagger H$, and after symmetry breaking the modulus fluctuates as the Higgs while the three orientations become longitudinal vector modes. The physical states are $W^\pm$ (six polarisations), $Z$ (three), photon (two) and Higgs (one), total twelve; Goldstones and ghosts are not physical. Because there are no spin-half fields, no colour index and no flavour index, there are no local spin qubits, no colour degeneracy factor $3$, no $\ln3$ colour entropy and no chiral fermion multiplets to supply entanglement carriers. The gauge redundancy cannot store or transmit quantum information, and the entropy $S=-\operatorname{Tr}\rho\ln\rho$ is the bosonic entropy of the twelve modes, with no Fermi–Dirac term. The only conserved physical charge is electric charge from the unbroken $\mathrm{U}(1)_{\mathrm{em}}$, whose generator is $Q=T_3+Y$. There is no multi-qubit, spinor or colour singlet algebra in the informational sector.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<p>The bosonic electroweak informational sector is the BRST-cohomology gauge-singlet subspace. The complex doublet has four real components: one modulus and three gauge directions. Gauge redundancy is a quotient, not an entanglement carrier. There are no spin-half qubits and no colour copies, so no fermionic or colour entanglement exists. The twelve physical bosonic states carry only bosonic entropy.</p>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The bosonic electroweak informational sector is the gauge-singlet BRST cohomology of one real modulus, three eaten Goldstones and twelve bosonic states, with no spin-half or colour entanglement carriers.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<p>The explicit BRST cohomology construction, the polar decomposition and the thermal entropy calculation.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

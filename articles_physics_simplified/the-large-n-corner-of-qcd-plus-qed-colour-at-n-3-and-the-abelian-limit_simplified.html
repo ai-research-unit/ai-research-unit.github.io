@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Large-$N$ Corner of QCD+QED: Colour at $N=3$ and the Abelian Limit (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. Generalising colour to gives and; gives and, the large- limit is planar with suppressed quark loops and a fixed weakly coupled photon, and the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-large-math0-corner-of-qcdqed-colour-at-math1-and-the-abelian-limit-simplified"><strong>The Large-$N$ Corner of QCD+QED: Colour at $N=3$ and the Abelian Limit (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-large-n-corner-of-qcd-plus-qed-colour-at-n-3-and-the-abelian-limit.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> Generalising colour to $\mathrm{SU}(N)$ gives $b_0=\tfrac{11}{3}N-\tfrac23N_f$ and $b_{\mathrm{em}}=\tfrac43(\tfrac53N+3)$; $N=3$ gives $7$ and $32/3$, the large-$N$ limit is planar with $1/N$ suppressed quark loops and a fixed weakly coupled photon, and the formal Abel limit $N=1$ leaves only $\mathrm{U}(1)_{\mathrm{em}}$ with $b_{\mathrm{em}}=56/9$.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-math13-formulas">1. The $\mathrm{SU}(N)$ formulas</h3>
+<p>Casimirs:
+$$
+C_F=\frac{N^2-1}{2N},\qquad C_A=N,\qquad T_F=\frac12,
+$$
+at $N=3$: $C_F=4/3$, $C_A=3$. With $N_f=6$ quark flavours and three charged leptons:
+$$
+b_0(N)=\frac{11}{3}N-\frac23N_f,\qquad
+b_{\mathrm{em}}(N)=\frac43\left(N\sum_{f=1}^{6}Q_f^2+\sum_{\alpha=1}^{3}Q_\alpha^2\right)=\frac43\left(\frac53N+3\right).
+$$
+At $N=3$: $b_0=11-4=7$, $b_{\mathrm{em}}=\tfrac43(5+3)=32/3$. At $N=1$: no gluons, $b_{\mathrm{em}}=\tfrac43(\tfrac53+3)=56/9$. Asymptotic freedom requires $b_0(N)&gt;0$, i.e. $N&gt;2N_f/11=12/11$, so $N\ge2$ for six flavours. Parameter count is 12 for $N\ge2$; 10 ($e$ + 9 masses) at $N=1$.</p>
+<h3 id="2-large-math31-limit">2. Large-$N$ limit</h3>
+<p>Hold $\lambda=g_s^2N$ fixed and $e$, masses fixed, send $N\to\infty$. Then $g_s\sim1/\sqrt N$; leading diagrams are planar, non-planar suppressed by $1/N^2$; closed quark loops are $1/N$ suppressed (quenched approximation exact at leading order); meson widths $O(1/N)$, baryon masses $O(N)$, meson/glueball masses $O(1)$. The photon is colour-singlet and does not participate in planar colour counting; $e$ is fixed so the photon remains weakly coupled, while its one-loop beta coefficient grows as $b_{\mathrm{em}}\sim\tfrac43\cdot\tfrac53N$.</p>
+<h3 id="3-abelian-limit-math43">3. Abelian limit $N=1$</h3>
+<p>$\mathrm{SU}(1)$ is trivial: $N^2-1=0$ gluons, $C_A=C_F=0$, $f^{abc}=0$. All colour interactions, confinement, gluon self-interactions and theta disappear; the gauge group is $\mathrm{U}(1)_{\mathrm{em}}$ with nine colour-singlet charged species and ten parameters ($e$, nine masses). This is the QED case.</p>
+<h3 id="4-table">4. Table</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Quantity</th>
+<th>$N=3$</th>
+<th>Large $N$</th>
+<th>$N=1$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Gluons</td>
+<td>8</td>
+<td>$N^2-1$</td>
+<td>0</td>
+</tr>
+<tr>
+<td>$b_0$</td>
+<td>7</td>
+<td>$\tfrac{11}{3}N-\tfrac23N_f$</td>
+<td>absent</td>
+</tr>
+<tr>
+<td>$b_{\mathrm{em}}$</td>
+<td>$32/3$</td>
+<td>$\tfrac43(\tfrac53N+3)$</td>
+<td>$56/9$</td>
+</tr>
+<tr>
+<td>Quark loops</td>
+<td>present</td>
+<td>$1/N$ suppressed</td>
+<td>present</td>
+</tr>
+<tr>
+<td>Confinement</td>
+<td>yes</td>
+<td>yes ($N\ge2$)</td>
+<td>no</td>
+</tr>
+<tr>
+<td>Parameters</td>
+<td>12</td>
+<td>12</td>
+<td>10</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="5-checks-and-absence">5. Checks and absence</h3>
+<p>$b_0(3)=7$, $b_{\mathrm{em}}(3)=32/3$, $b_{\mathrm{em}}(1)=56/9$; colour–Coulomb coefficients $C_F=4/3$ and $\tfrac{1}{2N}=1/6$ at $N=3$; no scalar, weak, neutrino or CKM content at any $N$.</p>
+<h3 id="6-additional-review-points">6. Additional review points</h3>
+<ul>
+<li>For $\mathrm{SU}(N_c)$, $C_F=(N_c^2-1)/(2N_c)$, $C_A=N_c$, $T_F=1/2$; at $N_c=3$ this gives $C_F=4/3$ and $C_A=3$.</li>
+<li>The 't Hooft limit takes $N_c\to\infty$ with $g_s^2N_c$ fixed, making planar diagrams dominant and $b_0\sim\tfrac{11}{3}N_c$.</li>
+<li>At $N_c=1$ the adjoint dimension is zero and the gluon self-interactions vanish, giving an abelian-like colour sector.</li>
+<li>The quark colour multiplicity $N_c$ enters the photon vacuum polarisation even when the non-abelian interactions are turned off.</li>
+<li>The baryon mass scales as $N_c$ and mesons become weakly interacting in the large-$N_c$ limit.</li>
+</ul>
+<h3 id="why-this-article-is-longer-than-a-bare-definition">Why this article is longer than a bare definition</h3>
+<p>The full article derives the colour factors, the 't Hooft scaling of the coupling and beta function, the baryon and meson scaling, and the subtle difference between the abelian limit and deleting the colour factor from loops.</p>
+<h3 id="7-key-checks-and-limits">7. Key checks and limits</h3>
+<p><strong>Derivation snapshot.</strong> The colour factors for $\mathrm{SU}(N_c)$ are $C_F=(N_c^2-1)/(2N_c)$, $C_A=N_c$, and $T_F=1/2$. At $N_c=3$ they give $C_F=4/3$ and $C_A=3$; at $N_c=1$ the adjoint has dimension zero and the non-abelian self-interactions vanish, leaving an abelian theory of a single photon-like field coupled to fermions of charge $Q_f$ with the colour multiplicity removed.</p>
+<p><strong>Counting check.</strong> At $N_c=3$, $C_F=4/3$, $C_A=3$, $T_F=1/2$; the 't Hooft limit keeps $\lambda=g_s^2N_c$ fixed and makes planar diagrams dominant. The abelian limit $N_c\to1$ removes non-abelian self-interactions.</p>
+<p><strong>Limit check.</strong> Set $N_c=1$ in the colour factors: $C_F=0$ and $C_A=0$, so gluon loops and self-vertices vanish and the colour sector becomes abelian-like; the quark multiplicity in the photon vacuum polarisation is then one.</p>
+<p><strong>Place in the category.</strong> The large-$N$ limit organises the amplitudes of The Tree Amplitudes and the colour traces of The Chain of QCD+QED. The abelian limit is compared with The Quantum Electrodynamics Case. The parent limits are obtained by setting the other coupling to zero, and the boundary statements above identify which fields and parameters are deleted.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<p>For $\mathrm{SU}(N)$ colour with six quark flavours, $b_0=\tfrac{11}{3}N-\tfrac23N_f$ and $b_{\mathrm{em}}=\tfrac43(\tfrac53N+3)$, giving $7$ and $32/3$ at $N=3$. The large-$N$ limit at fixed $\lambda=g_s^2N$ is planar, with quark loops suppressed by $1/N$, meson widths $O(1/N)$ and baryon masses $O(N)$. The photon remains a fixed weakly coupled colour singlet, while its beta coefficient grows linearly with $N$. The formal $N=1$ Abelian limit removes gluons, colour dynamics, confinement and theta, leaving QED with nine species and $b_{\mathrm{em}}=56/9$. Parameter count stays 12 for $N\ge2$ and drops to 10 at $N=1$.</p>
+<h2 id="the-one-sentence-version">The One-Sentence Version</h2>
+<p>The $\mathrm{SU}(N)$ colour extension interpolates between the $N=3$ QCD+QED category, its planar large-$N$ limit with suppressed quark loops, and the $N=1$ photon-only Abelian limit.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<p>The 't Hooft double-line counting, the large-$N$ chiral/glueball dynamics, the detailed photon large-$N$ diagram counting, and the formal extrapolation to $N\to1$ are compressed. The full article contains the table and checks.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

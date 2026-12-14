@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Symmetry Group SU(2)_L × U(1)_Y of the Bosonic Electroweak Model: Gauge Fields and One Scalar Doublet__ (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The bosonic electroweak model has gauge group with four connections and one complex doublet of hypercharge, and its vacuum breaks the group to the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="__the-symmetry-group-su2l-u1y-of-the-bosonic-electroweak-model-gauge-fields-and-one-scalar-doublet-simplified">__The Symmetry Group SU(2)<em>L × U(1)<em>Y of the Bosonic Electroweak Model: Gauge Fields and One Scalar Doublet</em></em> (simplified)</h1>
+<p>----&gt; <a href="../articles_physics/the-symmetry-group-su-2-l-x-u-1-y-of-the-bosonic-electroweak-model-gauge-fields-and-one-scalar-doublet.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The bosonic electroweak model has gauge group $\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$ with four connections and one complex doublet of hypercharge $\tfrac12$, and its vacuum breaks the group to the electromagnetic $\mathrm{U}(1)_{\mathrm{em}}$.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<ol>
+<li><strong>Group.</strong> $\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$ has dimension $3+1=4$, with generators $\tau_a=\tfrac12\sigma_a$ and $Y$.</li>
+<li><strong>Content.</strong> The connections are $W^1,W^2,W^3,B$; the scalar is one doublet $H=(H^+,H^0)$ with $Y_{\mathrm{hch}}=\tfrac12$.</li>
+<li><strong>Charge.</strong> $Q=T_3+Y$ gives $Q(H^+)=+1$ and $Q(H^0)=0$.</li>
+<li><strong>Breaking.</strong> The neutral vacuum $H_0=(0,v/\sqrt2)^T$ satisfies $QH_0=0$, so $\mathrm{U}(1)_{\mathrm{em}}$ survives and three directions are broken.</li>
+<li><strong>Mass basis.</strong> $W^\pm=(W^1\mp iW^2)/\sqrt2$, and $(Z,A)$ is the orthogonal $(\cos\theta_W,-\sin\theta_W;\,\sin\theta_W,\cos\theta_W)$ rotation of $(W^3,B)$, with $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$.</li>
+</ol>
+<h2 id="preserved-numbers-and-qualifications">Preserved Numbers and Qualifications</h2>
+<p>The hypercharge assignment is an input in this category; there are no chiral spin-half fields, so no gauge-anomaly cancellation conditions arise. There is no colour factor and no colour index.</p>
+<p>The gauge algebra has four real generators, three $\mathrm{SU}(2)_L$ generators $\tau_a=\sigma_a/2$ with $[\tau_a,\tau_b]=i\epsilon_{abc}\tau_c$ and one commuting hypercharge generator $Y$. With $D_\mu=\partial_\mu+ig\tau_aW^a_\mu+ig_{\mathrm Y}YB_\mu$ the curvature tensors are $F^a_{\mu\nu}=\partial_\mu W^a_\nu-\partial_\nu W^a_\mu+g\epsilon^{abc}W^b_\mu W^c_\nu$ and $B_{\mu\nu}=\partial_\mu B_\nu-\partial_\nu B_\mu$, and the commutator $[D_\mu,D_\nu]H=ig\tau_aF^a_{\mu\nu}H+ig_{\mathrm Y}YB_{\mu\nu}H$ fixes the sign conventions. The doublet $H=(H^+,H^0)^T$ has hypercharge $1/2$, so $Q=T_3+Y$ gives charges $+1$ and $0$. The neutral component is the only component that can acquire a vacuum expectation value without breaking electromagnetism.</p>
+<p>The neutral mass matrix in the $(W^3,B)$ basis is $\frac{v^2}{4}\begin{pmatrix}g^2&amp;-gg_{\mathrm Y}\\-gg_{\mathrm Y}&amp;g_{\mathrm Y}^2\end{pmatrix}$ with eigenvalues $0$ and $(g^2+g_{\mathrm Y}^2)v^2/4$. The massless eigenstate is the photon $A_\mu=\sin\theta_W W^3_\mu+\cos\theta_W B_\mu$ and the massive eigenstate is $Z_\mu=\cos\theta_W W^3_\mu-\sin\theta_W B_\mu$, with $\sin\theta_W=g_{\mathrm Y}/\sqrt{g^2+g_{\mathrm Y}^2}$ and $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$. The charged combinations $W^\pm$ have mass $M_W=gv/2$, and $M_Z=M_W/\cos\theta_W$, so $\rho=1$ at tree level. The perturbative gauge anomaly vanishes identically because there are no chiral spin-half fields; the surviving residual symmetry is $\mathrm{U}(1)_{\mathrm{em}}$. There is no colour factor and no spin-half representation in the group or in the field list.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<p>The group is $\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$ with four connections. The scalar is one complex doublet of hypercharge $\tfrac12$ with charges $+1$ and $0$ under $Q=T_3+Y$. The vacuum is neutral under $Q$, preserving $\mathrm{U}(1)_{\mathrm{em}}$ and breaking three generators. The broken basis is the photon, the $Z$ and the charged pair $W^\pm$. The relation $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$ fixes the electric coupling from the two gauge couplings.</p>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>Bosonic Electroweak is an $\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$ gauge theory with four connections and one hypercharge-$\tfrac12$ scalar doublet, broken by its neutral vacuum to $\mathrm{U}(1)_{\mathrm{em}}$.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<p>The derivation of the mass matrix, the gauge-anomaly discussion of the parent Standard Model and the detailed rotation algebra.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

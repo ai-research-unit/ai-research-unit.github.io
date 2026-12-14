@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Mixed One-Loop Contributions: Quark Loops in the Photon Self-Energy and Charged-Loop Corrections to the Gluon (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The two gauge sectors meet through the charged quark loop: it screens the photon with weight and contributes to the gluon self-energy with weight…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-mixed-one-loop-contributions-quark-loops-in-the-photon-self-energy-and-charged-loop-corrections-to-the-gluon-simplified"><strong>The Mixed One-Loop Contributions: Quark Loops in the Photon Self-Energy and Charged-Loop Corrections to the Gluon (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-mixed-one-loop-contributions-quark-loops-in-the-photon-self-energy-and-charged-loop-corrections-to-the-gluon.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The two gauge sectors meet through the charged quark loop: it screens the photon with weight $N_cQ_f^2$ and contributes to the gluon self-energy with weight $T_R=\tfrac12$ independent of charge. Gluon–photon two-point mixing vanishes because $\mathrm{Tr}(T^a)=0$.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-quark-loops-in-the-photon-self-energy">1. Quark loops in the photon self-energy</h3>
+<p>The photon self-energy is transverse, $\Pi^{\mu\nu}(q)=i(q^\mu q^\nu-q^2g^{\mu\nu})\Pi(q^2)$, and the divergence is proportional to
+$$
+\sum_{\text{quarks}}N_cQ_f^2
+=3\left(3\cdot\frac49+3\cdot\frac19\right)
+=5,
+$$
+with the three charged leptons adding $3$, total $8$. Hence
+$$
+b_{\mathrm{em}}=\frac43\cdot 8=\frac{32}{3}.
+$$
+The colour factor $N_c=3$ enhances the quark contribution relative to a colour-singlet fermion. Heavy quarks decouple below their masses.</p>
+<h3 id="2-charged-quark-loops-in-the-gluon-self-energy">2. Charged quark loops in the gluon self-energy</h3>
+<p>The one-loop gluon self-energy from quarks has colour factor $T_R=\tfrac12$ per flavour and is <strong>independent of electric charge</strong>. With six flavours its screening contribution to $b_0$ is
+$$
+-\frac43T_RN_f=-\frac43\cdot\frac12\cdot6=-4,
+$$
+giving $b_0=11-4=7$. Leptons cannot enter because they are colour singlets.</p>
+<h3 id="3-no-gluonphoton-mixing">3. No gluon–photon mixing</h3>
+<p>The mixed two-point diagram has colour trace
+$$
+\mathrm{Tr}(T^a)=0,
+$$
+so it vanishes at every loop order. There is no kinetic or mass mixing $F_{\mu\nu}G^{a\mu\nu}$.</p>
+<h3 id="4-genuine-mixed-loop-contributions">4. Genuine mixed loop contributions</h3>
+<p>At the level of vertices, a quark loop with two gluons and a photon has colour factor $\mathrm{Tr}(T^aT^b)=\tfrac12\delta^{ab}$ and charge factor $\sum_fQ_f=3\cdot\tfrac23+3\cdot(-\tfrac13)=1$. A gluon exchanged inside the quark–photon vertex or a photon inside the quark–gluon vertex gives mixed one-loop corrections proportional to $e g_s^2$ or $g_s e^2$ with colour factor $C_F=\tfrac43$. Their divergences are not new parameters: the Ward and Slavnov–Taylor identities tie them to the existing field and coupling renormalisations.</p>
+<h3 id="5-what-is-absent">5. What is absent</h3>
+<p>No lepton loop in the gluon self-energy; no gluon loop in the photon self-energy; no weak, scalar or neutrino loop; no mixed mass term. The one-loop signs $b_0&gt;0$ and $b_{\mathrm{em}}&gt;0$ are unchanged by mixed corrections.</p>
+<h3 id="6-additional-review-points">6. Additional review points</h3>
+<ul>
+<li>A quark loop in the photon self-energy carries colour multiplicity $N_c=3$ and charge weight $Q_f^2$; a lepton loop carries only $Q_\alpha^2$.</li>
+<li>A quark loop in the gluon self-energy carries colour factor $\tfrac12\delta^{ab}$ and no electric charge factor.</li>
+<li>The mixed two-point function vanishes because the colour trace of a single generator is zero.</li>
+<li>Mixed three-leg amplitudes such as $gg\gamma$ are finite at one loop because no dimension-four three-gauge counterterm exists.</li>
+<li>The shared quark loops do not generate kinetic mixing between the gluon and the photon.</li>
+</ul>
+<h3 id="why-this-article-is-longer-than-a-bare-definition">Why this article is longer than a bare definition</h3>
+<p>The full article writes the quark and lepton loop factors, explains the vanishing mixed two-point function by colour trace, discusses finite mixed three-leg amplitudes, and shows why the two beta functions remain independent.</p>
+<h3 id="7-key-checks-and-limits">7. Key checks and limits</h3>
+<p><strong>Derivation snapshot.</strong> The photon self-energy has a fermion bubble with two photon vertices; the loop factor is $(-1)$ from Fermi statistics, $N_c Q_f^2$ for quarks, and $Q_\alpha^2$ for charged leptons. Summing over colour for a quark gives $N_c=3$, which is why the quark contribution to $b_{\mathrm{em}}$ is three times what it would be without colour.</p>
+<p><strong>Counting check.</strong> A quark loop in the photon self-energy carries $N_cQ_f^2=3Q_f^2$ and a lepton loop carries $Q_\alpha^2$. A quark loop in the gluon self-energy carries $\tfrac12\delta^{ab}$ and no charge factor.</p>
+<p><strong>Limit check.</strong> Set $Q_f=0$: the quark loop disappears from the photon self-energy but remains in the gluon self-energy. Set $g_s=0$: the quark colour trace reduces to a multiplicity factor in the photon loop and the gluon self-energy disappears.</p>
+<p><strong>Place in the category.</strong> The diagrams are drawn with The Feynman Rules and feed The One-Loop Coefficient. The tree-level counterpart is The Tree Amplitudes. The parent limits are obtained by setting the other coupling to zero, and the boundary statements above identify which fields and parameters are deleted.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<p>A closed quark loop screens the photon with colour factor $N_c=3$ and charge squared $Q_f^2$, giving a quark contribution of $5$ to the charge sum; the three leptons add $3$ for a total of $8$ and $b_{\mathrm{em}}=32/3$. The same quark loop contributes to the gluon self-energy with $T_R=\tfrac12$ per flavour, independent of electric charge, giving $-4$ in $b_0=7$. The gluon–photon two-point function vanishes identically because the single-generator colour trace is zero. Mixed vertex corrections involve both couplings with colour factor $C_F$ and are constrained by the Ward and Slavnov–Taylor identities. The quark-loop $gg\gamma$ three-point amplitude is finite and has colour factor $\tfrac12\delta^{ab}$ and charge sum $1$.</p>
+<h2 id="the-one-sentence-version">The One-Sentence Version</h2>
+<p>Quark loops screen the photon with $N_cQ_f^2$ and contribute to the gluon with $T_R$, with no gluon–photon mixing because $\mathrm{Tr}(T^a)=0$.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<p>The explicit vacuum-polarisation integral, the detailed two-loop mixed diagrams, the matching discussion, and the full mixed contribution table are compressed. The full article includes the table and the trace checks.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Regulator and the Subtraction of the Bosonic Electroweak Model: Gauge Fixing, the Slavnov–Taylor Identity and the Counterterms — Biquaternion Universe</title>
+  <meta name="description" content="We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-regulator-and-the-subtraction-of-the-bosonic-electroweak-model-gauge-fixing-the-slavnovtaylor-identity-and-the-counterterms"><strong>The Regulator and the Subtraction of the Bosonic Electroweak Model: Gauge Fixing, the Slavnov–Taylor Identity and the Counterterms</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-regulator-and-the-subtraction-of-the-bosonic-electroweak-model-gauge-fixing-the-slavnov-taylor-identity-and-the-counterterms_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<p>We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives. The only gauge group is $\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$ with one scalar doublet; all fields in this category are bosonic.</p>
+<h2 id="introduction">Introduction</h2>
+<p><strong>The claim.</strong> The bosonic electroweak model is renormalisable. After gauge fixing and ghost introduction the Slavnov–Taylor identities protect the gauge structure, and the divergences are absorbed by counterterms of the same dimension-four form. The physical counterterms renormalise the four bosonic parameters; there are no spin-half, Yukawa or colour counterterms because those fields and interactions are absent.</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;
+\mathcal L_{\mathrm{ct}}
+=-\frac14\delta Z_W W^a_{\mu\nu}W^{a\mu\nu}
+-\frac14\delta Z_B B_{\mu\nu}B^{\mu\nu}
++\delta Z_H|D_\mu H|^2
+-\delta\mu^2 H^\dagger H+\delta\lambda(H^\dagger H)^2\;}
+$$</p>
+<p>The four physical renormalised quantities are $g$, $g_{\mathrm Y}$ (or $e$, $\theta_W$), $v$ and $m_h$. Field renormalisations, the gauge parameter $\zeta$ and ghost renormalisation are unphysical and cancel from the $S$-matrix.</p>
+<h2 id="gauge-fixing-and-slavnovtaylor">Gauge Fixing and Slavnov–Taylor</h2>
+<p>The gauge-fixing and ghost terms are</p>
+<p>$$
+\mathcal L_{\mathrm{gf+gh}}
+=-\frac{1}{2\xi_W}(\partial^\mu W^a_\mu)^2
+-\frac{1}{2\xi_B}(\partial^\mu B_\mu)^2
++\bar c^a(-\partial^\mu D_\mu^{ac})c^c
++\bar c^B(-\partial^2)c^B,
+$$</p>
+<p>with three $\mathrm{SU}(2)_L$ ghosts and one decoupled abelian ghost. The BRST transformation is nilpotent and leaves the total action invariant. The Slavnov–Taylor identity</p>
+<p>$$
+\mathcal S(\Gamma)=0
+$$</p>
+<p>is the quantum statement of this invariance and constrains the divergent counterterms to be gauge-invariant combinations of dimension four. Physical amplitudes are independent of $\zeta$.</p>
+<p>The one-loop consistency of the Slavnov–Taylor identity requires that no gauge anomaly breaks the BRST symmetry. In the bosonic electroweak model the anomaly sums are empty because there are no chiral spin-half fields to contribute; the gauge symmetry is anomaly-free trivially. This is why the bosonic category is consistent without any anomaly cancellation condition.</p>
+<h2 id="the-counterterms">The Counterterms</h2>
+<p>A gauge-invariant regulator (dimensional regularisation or a symmetry-preserving Pauli–Villars regulator) preserves the Slavnov–Taylor identity. The one-loop divergences are local dimension-four polynomials and are absorbed by</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Counterterm</th>
+<th>Physical parameter(s)</th>
+<th style="text-align: right;">Number</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>gauge kinetic $W,B$ and coupling renormalisation</td>
+<td>$g$, $g_{\mathrm Y}$ (or $e$, $\theta_W$)</td>
+<td style="text-align: right;">$2$</td>
+</tr>
+<tr>
+<td>scalar kinetic and potential $\delta Z_H,\delta\mu^2,\delta\lambda$</td>
+<td>$v$, $m_h$</td>
+<td style="text-align: right;">$2$</td>
+</tr>
+<tr>
+<td>wave-function renormalisation</td>
+<td>absorbed into field normalisation</td>
+<td style="text-align: right;">not physical</td>
+</tr>
+<tr>
+<td>gauge-fixing and ghost</td>
+<td>$\zeta$, ghost wave-function</td>
+<td style="text-align: right;">not physical</td>
+</tr>
+</tbody>
+</table></div>
+<p>The count of physical counterterm combinations is $2+2=4$, matching the parameter count of the bosonic electroweak model. The scalar counterterms obey the tadpole condition that fixes $v$; in the on-shell scheme $v$ and $m_h$ are inputs.</p>
+<p>The gauge coupling counterterm is the combination $\delta Z_W=2\delta g/g+\delta Z_{W,\mathrm{field}}$ (and similarly for $B$) fixed by the Slavnov–Taylor identity. The relation between $g$, $g_{\mathrm Y}$ and $e,\theta_W$ is preserved by the counterterms; no independent counterterm for $\theta_W$ exists beyond the two couplings.</p>
+<h2 id="no-other-counterterms">No Other Counterterms</h2>
+<p>There is no spin-half kinetic counterterm, no Yukawa counterterm, no fermion-mass counterterm, no CKM counterterm and no neutrino counterterm. There is no colour field-strength counterterm, no strong-coupling counterterm, no gluon wave-function counterterm and no $\theta_{\mathrm{QCD}}$ counterterm. There is no vacuum-angle counterterm because the theta term is a total derivative in the bosonic model and is deleted with the vacuum-angle block.</p>
+<p>The only counterterms are the five displayed operators; after the field redefinitions they reduce to the four physical parameter renormalisations.</p>
+<h2 id="scheme-dependence">Scheme Dependence</h2>
+<p>The four physical parameters may be renormalised on shell, in $\overline{\mathrm{MS}}$, or in another scheme. The difference is a finite redefinition of $g$, $g_{\mathrm Y}$, $v$ and $m_h$, and the beta functions of <a href="the-one-loop-coefficient-of-the-bosonic-electroweak-model-the-beta-functions-of-g-and-g-y-and-the-higgs-quartic.html">The One-Loop Coefficient</a> depend on the scheme only through the definition of the couplings. The one-loop counterterm poles are universal.</p>
+<h2 id="power-counting-and-renormalisability">Power Counting and Renormalisability</h2>
+<p>The bosonic electroweak model is renormalisable by power counting. The gauge connections have mass dimension one, the scalar has dimension one, and the couplings $g,g_{\mathrm Y}$ are dimensionless. The curvature squares, the scalar kinetic term and the scalar quartic are dimension four; the scalar mass operator $\mu^2H^\dagger H$ has dimension two with $\mu^2$ of dimension two. Every interaction vertex has dimension at most four, so the superficial degree of divergence of a diagram with $E$ external bosonic legs and $L$ loops is bounded by $D=4-E$ (or better with gauge invariance), independent of the number of loops for the renormalisable couplings. The theory is therefore renormalisable in four dimensions; the only possible divergent structures are local operators of dimension four or less with the symmetries of the action.</p>
+<p>Gauge invariance and the BRST symmetry constrain the divergent operators further. The Slavnov–Taylor identity of the gauge-fixed action requires that the counterterms be invariant under the BRST transformation up to the renormalisation of the gauge-fixing and ghost sectors. The gauge-invariant dimension-four operators are precisely the five of the classical density:</p>
+<p>$$
+F^a_{\mu\nu}F^{a\mu\nu},\quad
+B_{\mu\nu}B^{\mu\nu},\quad
+(D_\mu H)^\dagger D^\mu H,\quad
+H^\dagger H,\quad
+(H^\dagger H)^2 .
+$$</p>
+<p>There is no gauge-invariant dimension-four operator with a colour index, a spin-half field, a Yukawa structure or a theta angle because those fields and indices are absent. The counterterm Lagrangian is therefore a linear combination of these five operators plus the wave-function and gauge-fixing renormalisations:</p>
+<p>$$
+\mathcal L_{\mathrm{ct}}
+=-\frac14\delta Z_W F^a_{\mu\nu}F^{a\mu\nu}
+-\frac14\delta Z_B B_{\mu\nu}B^{\mu\nu}
++\delta Z_H(D_\mu H)^\dagger D^\mu H
+-\delta\mu^2 H^\dagger H+\delta\lambda(H^\dagger H)^2 .
+$$</p>
+<p>The five coefficients are related to the renormalisation of the two gauge couplings, the scalar wave function, the scalar mass and the quartic. After the field redefinitions, the physical counterterms renormalise four parameters: $g,g_{\mathrm Y}$ (or $e,\theta_W$), $v$ and $m_h$.</p>
+<h2 id="gauge-fixing-ghosts-and-the-slavnovtaylor-identity">Gauge Fixing, Ghosts and the Slavnov–Taylor Identity</h2>
+<p>The gauge-fixing and ghost terms in the symmetric basis are</p>
+<p>$$
+\mathcal L_{\mathrm{gf+gh}}
+=-\frac{1}{2\xi}\sum_a(\partial^\mu W^a_\mu)^2
+-\frac{1}{2\xi}(\partial^\mu B_\mu)^2
++\bar c^a\left(-\partial^\mu D_\mu^{ac}\right)c^c
++\bar c^B(-\partial^2)c^B,
+$$</p>
+<p>with the covariant derivative in the adjoint representation for the $\mathrm{SU}(2)_L$ ghosts. The BRST transformations are nilpotent and leave the total action invariant; the Slavnov–Taylor identity</p>
+<p>$$
+\mathcal S(\Gamma)=0
+$$</p>
+<p>is the quantum statement of this invariance. It relates the divergent parts of the Green's functions and forces the counterterms to be gauge-invariant combinations. In particular, it relates the longitudinal vector self-energies to the Goldstone and ghost self-energies and ensures that the gauge parameter $\xi$ drops out of physical amplitudes. The identity is the renormalised version of the Ward–Takahashi identities of the unbroken gauge symmetry; in the broken phase the residual $\mathrm{U}(1)_{\mathrm{em}}$ Ward identity holds for the photon, and the full $\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$ Slavnov–Taylor identities hold for the massive and massless sectors together.</p>
+<p>The perturbative gauge anomaly is the possible breaking of the Slavnov–Taylor identity by the regularised measure. It is computed from triangle diagrams with one external gauge field at each vertex and a chiral spin-half field in the loop. In the bosonic model there are no chiral spin-half fields, so all anomaly coefficients are empty sums and vanish identically. The gauge symmetry is anomaly-free without any cancellation condition between species. This is why the renormalisation programme closes with only the five counterterm operators and no anomalous counterterm for a gauge anomaly. The global $\mathrm{SU}(2)_L$ anomaly is absent; the topological winding sectors of the gauge field remain, giving the sphaleron, but no local anomaly term.</p>
+<h2 id="the-counterterms-and-their-parameter-count">The Counterterms and Their Parameter Count</h2>
+<p>A gauge-invariant regulator preserves the Slavnov–Taylor identity. Dimensional regularisation in $d=4-2\varepsilon$ dimensions preserves the gauge symmetry and the BRST identity order by order, and the divergences appear as poles in $1/\varepsilon$. A symmetry-preserving Pauli–Villars regulator can also be used for the bosonic sector, with regulator masses sent to infinity after the subtraction. In either scheme the one-loop divergences are local dimension-four polynomials, and the poles are absorbed into the counterterms listed above.</p>
+<p>The physical content of the counterterms is:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Counterterm combination</th>
+<th>Physical parameter(s)</th>
+<th style="text-align: right;">Number</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>gauge kinetic and coupling renormalisation for $W^a$ and $B$</td>
+<td>$g$, $g_{\mathrm Y}$ (or $e$, $\theta_W$)</td>
+<td style="text-align: right;">$2$</td>
+</tr>
+<tr>
+<td>scalar kinetic, mass and quartic</td>
+<td>$v$, $m_h$</td>
+<td style="text-align: right;">$2$</td>
+</tr>
+<tr>
+<td>field wave-function renormalisation</td>
+<td>absorbed into field normalisation</td>
+<td style="text-align: right;">not physical</td>
+</tr>
+<tr>
+<td>gauge-fixing and ghost</td>
+<td>$\xi$, ghost wave function</td>
+<td style="text-align: right;">not physical</td>
+</tr>
+</tbody>
+</table></div>
+<p>The total number of physical combinations is $2+2=4$, matching the parameter count of the model. The two gauge couplings are independent because the gauge group is a product of two factors; the scalar vacuum value and the Higgs mass are the two scalar parameters. The relation $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$ and $\tan\theta_W=g_{\mathrm Y}/g$ is preserved by the counterterms: there is no independent counterterm for $\theta_W$ beyond the two gauge-coupling counterterms. The tadpole counterterm is fixed by the condition that the vacuum is at $h=0$ in the renormalised theory; in the on-shell scheme $v$ and $m_h$ are inputs, while in $\overline{\mathrm{MS}}$ the renormalised parameters run according to the beta functions.</p>
+<p>The fact that the number of physical counterterms equals the number of parameters is a nontrivial consistency check. It means the model is renormalisable with the same field content and no new interactions; the counterterms do not introduce a new coupling, a new mass or a new mixing angle. In the parent Standard Model the additional Yukawa, colour and theta counterterms enlarge the parameter set; here those entries are absent because the fields that would generate them are absent.</p>
+<h2 id="scheme-dependence-and-finite-parts">Scheme Dependence and Finite Parts</h2>
+<p>The four physical parameters may be defined on shell, in $\overline{\mathrm{MS}}$, in the Thomson limit for $e$, or in any other scheme. The difference between schemes is a finite redefinition of $g,g_{\mathrm Y},v,m_h$; the beta functions of <a href="the-one-loop-coefficient-of-the-bosonic-electroweak-model-the-beta-functions-of-g-and-g-y-and-the-higgs-quartic.html">The One-Loop Coefficient</a> depend on the scheme through the definition of the couplings, while the one-loop pole coefficients are universal. The finite parts of the counterterms are chosen to satisfy the renormalisation conditions; they do not affect the ultraviolet structure. The Slavnov–Taylor identity holds in every scheme that preserves the BRST symmetry; a scheme that breaks gauge invariance would require non-invariant counterterms and would obscure the cancellation of $\xi$-dependent terms, but the physical amplitudes would still be the same after the finite redefinition.</p>
+<p>There is no spin-half kinetic counterterm, no Yukawa counterterm, no fermion-mass counterterm, no CKM or PMNS counterterm and no neutrino counterterm. There is no colour field-strength counterterm, no strong-coupling counterterm, no gluon wave-function counterterm and no $\theta_{\mathrm{QCD}}$ counterterm. There is no vacuum-angle counterterm because the theta term is a total derivative in the bosonic theory and is removed with the vacuum-angle block. The only counterterms are the five displayed operators, which reduce after field redefinitions to the four physical parameter renormalisations.</p>
+<h2 id="checks-on-the-regulator-and-subtraction">Checks on the Regulator and Subtraction</h2>
+<p>First, the gauge-fixing terms fix the four connections and introduce four ghost pairs, with the photon ghost decoupled. Second, the Slavnov–Taylor identity constrains the counterterms to gauge-invariant dimension-four operators. Third, the anomaly sums are empty because there are no chiral spin-half fields; the gauge symmetry is anomaly-free trivially. Fourth, the counterterms renormalise $g,g_{\mathrm Y},v,m_h$ (or $e,\theta_W,v,m_h$), four physical combinations. Fifth, wave-function, gauge-parameter and ghost renormalisations are unphysical and cancel from the $S$-matrix. Sixth, there is no Yukawa, fermion-mass, colour, gluon or theta counterterm. Seventh, scheme dependence is a finite redefinition of the four parameters, while the pole coefficients are universal. These checks confirm that the bosonic electroweak model is renormalisable with the same four parameters as its classical action and with no spin-half or colour counterterm.</p>
+<h2 id="standing">Standing</h2>
+<p>The parent regulator is <a href="the-regulator-and-the-subtraction-of-the-electroweak-model-gauge-fixing-the-slavnov-taylor-identity-and-the-counterterms.html">The Regulator and the Subtraction of the Electroweak Model</a>. The quantum apparatus is <a href="the-promotion-of-the-bosonic-electroweak-system-the-gauge-fixed-action-the-ghosts-and-the-five-propagators.html">The Promotion of the Bosonic Electroweak System</a>. The gauge identity is <a href="the-gauge-identity-the-anomaly-and-the-axioms-of-the-bosonic-electroweak-model.html">The Gauge Identity, the Anomaly and the Axioms of the Bosonic Electroweak Model</a>.</p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li>Gauge-fixing terms for $W^a$ and $B$; three $\mathrm{SU}(2)_L$ ghosts and one decoupled abelian ghost.</li>
+<li>Slavnov–Taylor identity constrains counterterms to gauge-invariant dimension-four operators.</li>
+<li>Anomaly sums empty because there are no chiral spin-half fields.</li>
+<li>Counterterms renormalise $g,g_{\mathrm Y},v,m_h$: four physical combinations.</li>
+<li>Wave-function, $\zeta$ and ghost renormalisations are unphysical.</li>
+<li>No Yukawa, fermion-mass, colour, gluon or $\theta_{\mathrm{QCD}}$ counterterm.</li>
+</ol>
+<h2 id="summary">Summary</h2>
+<p>The bosonic electroweak model is renormalisable; after gauge fixing and ghosts the Slavnov–Taylor identity constrains the divergent counterterms to gauge-invariant dimension-four operators. The physical counterterms renormalise $g$, $g_{\mathrm Y}$ (or $e,\theta_W$), $v$ and $m_h$, four combinations.</p>
+<p>The anomaly sums are empty and there are no Yukawa, fermion-mass, colour, gluon or theta counterterms. Scheme dependence is a finite redefinition of the four parameters.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathcal L_{\mathrm{ct}}$</td>
+<td>Counterterm Lagrangian</td>
+</tr>
+<tr>
+<td>$\delta Z_W,\delta Z_B,\delta Z_H$</td>
+<td>Field renormalisation constants</td>
+</tr>
+<tr>
+<td>$\delta\mu^2,\delta\lambda$</td>
+<td>Potential counterterms</td>
+</tr>
+<tr>
+<td>$\zeta$</td>
+<td>Gauge parameter</td>
+</tr>
+<tr>
+<td>$c^a,c^B$</td>
+<td>Ghosts</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-regulator-and-the-subtraction-of-the-electroweak-model-gauge-fixing-the-slavnov-taylor-identity-and-the-counterterms.html">The Regulator and the Subtraction of the Electroweak Model</a>. The parent regulator.</li>
+<li><a href="the-gauge-identity-the-anomaly-and-the-axioms-of-the-bosonic-electroweak-model.html">The Gauge Identity, the Anomaly and the Axioms of the Bosonic Electroweak Model</a>. Why the anomaly is empty.</li>
+<li><a href="the-one-loop-coefficient-of-the-bosonic-electroweak-model-the-beta-functions-of-g-and-g-y-and-the-higgs-quartic.html">The One-Loop Coefficient of the Bosonic Electroweak Model</a>. The coefficients of these counterterms.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

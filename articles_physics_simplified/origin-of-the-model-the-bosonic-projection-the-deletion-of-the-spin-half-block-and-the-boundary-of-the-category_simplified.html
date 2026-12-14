@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Origin of the Model: The Bosonic Projection, the Deletion of the Spin-Half Block and the Boundary of the Category__ (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The bosonic electroweak model is the Standard Model with the four electroweak gauge fields and one scalar doublet retained, and with all spin-half…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="origin-of-the-model-the-bosonic-projection-the-deletion-of-the-spin-half-block-and-the-boundary-of-the-category-simplified"><strong>Origin of the Model: The Bosonic Projection, the Deletion of the Spin-Half Block and the Boundary of the Category</strong> (simplified)</h1>
+<p>----&gt; <a href="../articles_physics/origin-of-the-model-the-bosonic-projection-the-deletion-of-the-spin-half-block-and-the-boundary-of-the-category.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The bosonic electroweak model is the Standard Model with the four electroweak gauge fields and one scalar doublet retained, and with all spin-half fields, colour terms, Yukawa couplings, the fermion masses, $\theta_{\mathrm{QCD}}$ and the four mixing parameters deleted; it has four parameters.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<ol>
+<li><strong>Content.</strong> Four gauge fields $W^1,W^2,W^3,B$ (or $A,Z,W_\pm$) and one complex scalar doublet $H$ of hypercharge $\tfrac12$, with four real components: three Goldstones and one Higgs $h$.</li>
+<li><strong>Density.</strong> $\mathcal L_{\mathrm{BE}}=-\tfrac14F^a_{\mu\nu}F^{a\mu\nu}-\tfrac14B_{\mu\nu}B^{\mu\nu}+(D_\mu H)^\dagger(D^\mu H)+\mu^2H^\dagger H-\lambda(H^\dagger H)^2$.</li>
+<li><strong>Parameters.</strong> Exactly four: $(g,g_{\mathrm Y},v,m_h)$, equivalently $(e,\theta_W,v,m_h)$.</li>
+<li><strong>Empty anomaly sums.</strong> No chiral spin-half fields means no gauge-anomaly triangle sums; there is no fermion mass, no Yukawa coupling, no CKM or PMNS mixing and no neutrino.</li>
+<li><strong>Boundary.</strong> No baryon or lepton number exists; a sphaleron changes Chern–Simons number and is not a baryon-number-violating process. CP violation from mixing is absent because the mixing block is deleted.</li>
+</ol>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Item</th>
+<th style="text-align: right;">Standard Model</th>
+<th style="text-align: right;">Bosonic Electroweak</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Gauge fields</td>
+<td style="text-align: right;">$12$</td>
+<td style="text-align: right;">$4$</td>
+</tr>
+<tr>
+<td>Spin-half species</td>
+<td style="text-align: right;">$12$</td>
+<td style="text-align: right;">$0$</td>
+</tr>
+<tr>
+<td>Parameters</td>
+<td style="text-align: right;">$19$</td>
+<td style="text-align: right;">$4$</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="preserved-numbers-and-qualifications">Preserved Numbers and Qualifications</h2>
+<p>The Standard Model remains intact and keeps its complete Lagrangian; this model is a separate particular case. Deleting the spin-half block removes the eight gluons, all colour terms, the entire Yukawa block, the nine fermion masses, $\theta_{\mathrm{QCD}}$ and the four mixing parameters. Nothing is claimed about baryogenesis or fermion masses in this category.</p>
+<p>The deletion is blockwise and commutes: removing the colour sector and the spin-half sector in either order leaves the same four electroweak connections, one complex doublet and four parameters. The power-counting closure is exact because every retained operator has dimension four except the scalar mass operator, and no higher-dimension counterterm is required in a renormalisable theory. The three perturbative gauge-anomaly coefficients are empty sums over chiral spin-half species and therefore vanish identically; there is no hypercharge quantisation condition from an anomaly. The kappa theta term is a total derivative in the bosonic theory and is removed with the vacuum-angle block.</p>
+<p>The broken-basis expansion has three curvature terms, one radial scalar kinetic term, one scalar mass, four Higgs–vector interactions, two Higgs self-interactions and two vector masses, giving eleven pieces or thirteen rows with the masses, and seventeen vertices including the six gauge self-structures. The vector masses $M_W=gv/2$ and $M_Z=\sqrt{g^2+g_{\mathrm Y}^2}v/2$ are derived, not independent. No bare vector mass is gauge invariant, no scalar cubic is hypercharge invariant, and no Yukawa, fermion mass, CKM or PMNS parameter can be built without spin-half fields. The sphaleron remains a bosonic saddle changing Chern–Simons number, but there is no baryon or lepton current in the model, so no baryon-number or lepton-number violation is claimed. The Standard Model parent is unchanged and retains its complete Lagrangian, gluon, fermion, Yukawa and theta blocks.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<p>The category keeps the four electroweak gauge fields and one complex scalar doublet. It deletes every spin-half field, every colour term and gluon, the Yukawa block, the fermion masses, $\theta_{\mathrm{QCD}}$ and the mixing parameters. Its Lagrangian contains two gauge curvatures, the scalar kinetic term and the electroweak potential. Its four parameters are $g$, $g_{\mathrm Y}$, $v$ and $m_h$, or $e$, $\theta_W$, $v$ and $m_h$. Its anomaly sums are empty, it has no baryon or lepton number, and the Standard Model remains unchanged.</p>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>Bosonic Electroweak is the four-parameter electroweak gauge-and-scalar sector of the Standard Model with all spin-half, colour, Yukawa, theta and mixing content deleted.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<p>The detailed term-by-term invariance audit, the full derivation of the symmetry-breaking mass matrix and the detailed comparison with the parent Standard Model. The parent articles are cited in the full version.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

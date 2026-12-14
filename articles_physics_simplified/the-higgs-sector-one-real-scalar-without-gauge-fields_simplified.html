@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Higgs Sector: One Real Scalar Without Gauge Fields__ (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The Higgs sector is the bosonic electroweak model with all gauge fields deleted: one real scalar with two parameters and (or and ), renormalisable…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-higgs-sector-one-real-scalar-without-gauge-fields-simplified"><strong>The Higgs Sector: One Real Scalar Without Gauge Fields</strong> (simplified)</h1>
+<p>----&gt; <a href="../articles_physics/the-higgs-sector-one-real-scalar-without-gauge-fields.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The Higgs sector is the bosonic electroweak model with all gauge fields deleted: one real scalar $h$ with two parameters $m_h$ and $v$ (or $m_h$ and $\lambda=m_h^2/(2v^2)$), renormalisable, with no Goldstones, spin-half fields or colour.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<ol>
+<li><strong>Density.</strong> $\mathcal L=\frac12(\partial h)^2-\frac12m_h^2h^2-\frac{m_h^2}{2v}h^3-\frac{m_h^2}{8v^2}h^4$; $\lambda=m_h^2/(2v^2)$.</li>
+<li><strong>Equation.</strong> $\Box h+m_h^2h+\frac{3m_h^2}{2v}h^2+\frac{m_h^2}{2v^2}h^3=0$; one propagator and cubic/quartic self-vertices.</li>
+<li><strong>Parameters and states.</strong> Two parameters; one neutral scalar of mass $m_h$; no Goldstones because no gauge symmetry.</li>
+<li><strong>Renormalisability.</strong> Two parameters plus wave-function renormalisation; one-loop quartic beta $\beta_\lambda=18\lambda^2/(16\pi^2)$.</li>
+<li><strong>Absences.</strong> No gauge fields, spin-half fields or colour.</li>
+</ol>
+<h2 id="preserved-numbers-and-qualifications">Preserved Numbers and Qualifications</h2>
+<p>The cubic and quartic coefficients are fixed by $v$ and $m_h$; the constant vacuum energy is $m_h^2v^2/8$. A static kink exists only in the 1+1-dimensional reduction.</p>
+<p>The Higgs sector keeps one real scalar $h$ with $\mathcal L=\frac12(\partial h)^2-\frac12m_h^2h^2-\frac{m_h^2}{2v}h^3-\frac{m_h^2}{8v^2}h^4$, obtained from $\lambda(H^\dagger H-v^2/2)^2$ by setting $H=(0,(v+h)/\sqrt2)^T$ and deleting the Goldstones and all gauge connections. It has two parameters $m_h$ and $v$, with $\lambda=m_h^2/(2v^2)$; the cubic and quartic couplings are fixed by them, and the vacuum energy is $m_h^2v^2/8$. The equation of motion is $\Box h+m_h^2h+3m_h^2h^2/(2v)+m_h^2h^3/(2v^2)=0$; the propagator is $i/(p^2-m_h^2+i\epsilon)$, the cubic vertex is $-i3m_h^2/v$ and the quartic vertex is $-i3m_h^2/v^2$. The model is renormalisable with two parameters plus wave-function renormalisation; its quartic beta function is the one-real-scalar value $16\pi^2\beta_\lambda=18\lambda^2$, with no gauge or top-Yukawa terms, and it has a triviality Landau pole. There are no gauge fields, Goldstones, spin-half fields or colour; the physical spectrum is one neutral scalar of mass $m_h$. A static (1+1)-dimensional kink $\varphi=v\tanh(\sqrt{\lambda/2} vx)$ with mass $2\sqrt2\sqrt\lambda v^3/3$ illustrates the double-well structure of the unshifted field.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<p>The Higgs sector keeps one real scalar and deletes all gauge fields. Its potential has a mass, cubic and quartic term fixed by $m_h$ and $v$. It has two parameters and one physical scalar state. It is renormalisable with one-loop beta $\beta_\lambda=18\lambda^2/(16\pi^2)$. There are no Goldstones, spin-half fields or colour.</p>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The Higgs sector is a renormalisable two-parameter real scalar with $m_h$ and $v$, cubic and quartic self-couplings, and no gauge, fermion or colour fields.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<p>The explicit kink solution, the cubic/quartic vertex normalizations and the renormalisation counterterm details.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

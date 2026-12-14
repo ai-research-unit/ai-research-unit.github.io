@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Informational Sector in the Bosonic Electroweak Model: The Real Doublet, the Gauge Redundancy and the Absence of Entanglement Carriers — Biquaternion Universe</title>
+  <meta name="description" content="We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-informational-sector-in-the-bosonic-electroweak-model-the-real-doublet-the-gauge-redundancy-and-the-absence-of-entanglement-carriers"><strong>The Informational Sector in the Bosonic Electroweak Model: The Real Doublet, the Gauge Redundancy and the Absence of Entanglement Carriers</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-informational-sector-in-the-bosonic-electroweak-model-the-real-doublet-the-gauge-redundancy-and-the-absence-of-entanglement-carriers_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<p>We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives. The only gauge group is $\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$ with one scalar doublet; all fields in this category are bosonic.</p>
+<h2 id="introduction">Introduction</h2>
+<p><strong>The claim.</strong> The informational sector of the bosonic electroweak model is the gauge-singlet subspace of the gauge-and-scalar Hilbert space. The doublet has four real components; three directions are gauge Goldstones and only one modulus is physical. Gauge redundancy is a quotient, not an entanglement resource, and there are no spin-half fields, no qubits and no colour copies to supply entanglement carriers.</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;
+\mathcal H_{\mathrm{phys}}=\mathcal H_{\mathrm{BRST}}^{\,Q_{\mathrm{BRST}}=0}
+\subset\mathcal H_{\mathrm{gauge}}\otimes\mathcal H_{\mathrm{scalar}},
+\qquad
+H\simeq\mathbb R^4=\text{1 modulus}+\text{3 gauge directions},
+\qquad
+12\text{ physical bosonic states}.\;}
+$$</p>
+<p>The gauge-singlet condition removes the four local gauge redundancies; the three Goldstone directions become the longitudinal polarisations of $W^\pm$ and $Z$. No tensor-product qubit factor exists.</p>
+<h2 id="the-real-doublet">The Real Doublet</h2>
+<p>The complex scalar doublet has two complex components, hence four real components:</p>
+<p>$$
+H=\begin{pmatrix}\phi^+\\\phi^0\end{pmatrix},\qquad
+H^\dagger H=|\phi^+|^2+|\phi^0|^2\in\mathbb R .
+$$</p>
+<p>The polar decomposition is</p>
+<p>$$
+H=\rho\,U\chi_0,\qquad
+\rho\ge0,\qquad
+U\in\mathrm{SU}(2),
+$$</p>
+<p>with $1+3=4$ real parameters. The potential depends only on $\rho^2=H^\dagger H$; the three directions of $U$ are the Goldstones. In the broken phase $U$ is fixed to the vacuum and $\rho$ fluctuates as the real Higgs $h$.</p>
+<p>The only local gauge-invariant scalar observable is $\rho^2$. The four real components are not four independent qubits; they are coordinates on a real four-dimensional vector space with a gauge action.</p>
+<h2 id="gauge-redundancy-and-the-physical-subspace">Gauge Redundancy and the Physical Subspace</h2>
+<p>The gauge group is $\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$. Its four local parameters act on $H$ and the four connections. The physical Hilbert space is the BRST cohomology:</p>
+<p>$$
+\mathcal H_{\mathrm{phys}}=\mathrm{H}^0(\mathcal H,\ Q_{\mathrm{BRST}}),
+\qquad
+Q_{\mathrm{BRST}}^2=0 .
+$$</p>
+<p>The gauge redundancy is therefore a quotient: two field configurations related by a local gauge transformation are the same physical state. It is not a tensor factor and it does not generate entanglement entropy. The physical states in the broken phase are:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Sector</th>
+<th>States</th>
+<th style="text-align: right;">Count</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$W^\pm$</td>
+<td>three polarisations each</td>
+<td style="text-align: right;">$6$</td>
+</tr>
+<tr>
+<td>$Z$</td>
+<td>three polarisations</td>
+<td style="text-align: right;">$3$</td>
+</tr>
+<tr>
+<td>photon</td>
+<td>two transverse polarisations</td>
+<td style="text-align: right;">$2$</td>
+</tr>
+<tr>
+<td>Higgs</td>
+<td>one real scalar</td>
+<td style="text-align: right;">$1$</td>
+</tr>
+<tr>
+<td>total</td>
+<td></td>
+<td style="text-align: right;">$12$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The three Goldstones are not physical states; they are the longitudinal components of the massive vectors. The ghost fields are Grassmann (unphysical) and do not appear in the physical Hilbert space.</p>
+<h2 id="the-absence-of-entanglement-carriers">The Absence of Entanglement Carriers</h2>
+<p>Entanglement requires a tensor-product decomposition into distinguishable subsystems. In the bosonic electroweak model there are no spin-half fields, hence no local spin qubits and no chiral fermion multiplets. The real doublet is a single four-component real field; its components are not independent tensor factors after the gauge-singlet reduction. The four gauge connections are not qubits either: the physical polarisations are bosonic modes with no internal two-state factor.</p>
+<p>Consequently:</p>
+<ul>
+<li>there is no spin-half entanglement entropy;</li>
+<li>there is no colour degeneracy factor $3$ and no $\ln3$ colour entropy;</li>
+<li>there is no chiral hypercharge qubit;</li>
+<li>the only entropy is the bosonic entropy of the gauge and Higgs modes in a thermal or reduced state.</li>
+</ul>
+<p>The gauge redundancy is a redundancy of description, not an entanglement carrier. A density matrix on the physical subspace is block-diagonal in charge sectors and has $S=-\operatorname{Tr}\rho\ln\rho$ bounded by the dimension of the bosonic singlet sector; it cannot acquire entanglement through gauge transformations.</p>
+<h2 id="what-the-informational-sector-contains">What the Informational Sector Contains</h2>
+<p>The informational content is the list of gauge-invariant bosonic observables: the curvature components $F^a_{\mu\nu},B_{\mu\nu}$, the modulus $\rho^2$, and the physical polarisations of $W^\pm,Z,\gamma,h$. The total count is $12$. The thermodynamic entropy of <a href="the-bosonic-electroweak-thermodynamics-the-gauge-higgs-plasma-and-the-electroweak-phase-transition.html">The Bosonic Electroweak Thermodynamics</a> is the entropy of these twelve bosonic modes; there is no Fermi-Dirac term and no colour factor.</p>
+<p>There is no multi-qubit algebra, no spinor tensor product, no colour singlet algebra and no fermionic entanglement. The gauge-singlet reduction is the only reduction, and its content is the elimination of the four gauge redundancies and the three Goldstone directions.</p>
+<h2 id="the-hilbert-space-and-the-gauge-quotient">The Hilbert Space and the Gauge Quotient</h2>
+<p>The classical field content is four connections $W^a_\mu,B_\mu$ and one complex scalar doublet $H$. The Hilbert space before gauge fixing is the tensor product of the gauge-field Fock space and the scalar Fock space. The gauge symmetry is not a physical symmetry but a redundancy: two configurations related by a local $\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$ transformation are the same physical state. The physical Hilbert space is obtained by imposing the BRST condition</p>
+<p>$$
+Q_{\mathrm{BRST}}|\psi\rangle=0,
+\qquad
+|\psi\rangle\sim|\psi\rangle+Q_{\mathrm{BRST}}|\chi\rangle,
+$$</p>
+<p>so that</p>
+<p>$$
+\mathcal H_{\mathrm{phys}}=\mathrm{H}^0(\mathcal H,\,Q_{\mathrm{BRST}}),
+\qquad Q_{\mathrm{BRST}}^2=0 .
+$$</p>
+<p>The cohomology is graded by the ghost number; physical states have ghost number zero. The longitudinal components of the massive vectors, the Goldstones and the ghosts combine into BRST multiplets that cancel out of the cohomology, leaving the three massive vectors with three polarisations each, the photon with two and the Higgs with one. This is the same physical count obtained from the classical field content, and it is the definition of the gauge-singlet subspace.</p>
+<p>The gauge-fixing conditions and the ghost fields are not physical degrees of freedom. In a covariant $R_\xi$ gauge they make the path integral local and the propagator invertible; the Slavnov–Taylor identity ensures that the physical cohomology is independent of the gauge parameter. The ghosts are Grassmann fields and carry no physical states; the antighosts and the Nakanishi–Lautrup field are auxiliary. The physical inner product is positive definite on the cohomology; the unphysical longitudinal and scalar modes have indefinite norm in a covariant gauge and are removed by the BRST condition.</p>
+<h2 id="the-real-doublet-and-the-gauge-directions">The Real Doublet and the Gauge Directions</h2>
+<p>The scalar doublet has two complex components and hence four real components:</p>
+<p>$$
+H=\begin{pmatrix}\phi^+\\\phi^0\end{pmatrix},\qquad
+H^\dagger H=|\phi^+|^2+|\phi^0|^2 .
+$$</p>
+<p>The polar decomposition separates the modulus and the orientation:</p>
+<p>$$
+H=\rho\,U\chi_0,\qquad \rho\ge0,\qquad U\in\mathrm{SU}(2),\qquad \chi_0=\begin{pmatrix}0\\1\end{pmatrix}.
+$$</p>
+<p>The dimension count is $1+3=4$: one modulus $\rho$ and three orientation parameters in $U$. The potential depends only on $\rho^2$; the three orientation directions are the Goldstones. In the broken phase the vacuum chooses an orientation, and the three orientation fluctuations are absorbed by the three massive vectors; the modulus fluctuates as the physical Higgs $h=\rho-v$. The only local gauge-invariant scalar observable is $\rho^2=H^\dagger H$, which is the density of the scalar fluid.</p>
+<p>The four real components are not independent qubits. They are coordinates on $\mathbb R^4$ with a gauge action; the gauge orbit has dimension three, and the quotient by the gauge group is one-dimensional locally, corresponding to the modulus. At the origin $\rho=0$ the polar decomposition is singular, but the gauge-invariant variable $\rho^2$ is smooth. The scalar field therefore contributes one physical bosonic mode, the Higgs, after symmetry breaking; the other three real modes are gauge directions, not independent information carriers.</p>
+<h2 id="entropy-and-the-absence-of-entanglement-carriers">Entropy and the Absence of Entanglement Carriers</h2>
+<p>Entanglement requires a tensor-product decomposition into two or more distinguishable subsystems, $|\psi\rangle=\sum_{ij}c_{ij}|i\rangle_A\otimes|j\rangle_B$ with a nontrivial matrix of coefficients. In the bosonic electroweak model the available tensor factors are the bosonic mode factors of the gauge fields and the scalar modulus. There is no spin-half field, hence no local spin qubit and no chiral fermion multiplet; there is no colour index, hence no colour degeneracy factor and no colour singlet algebra; there is no flavour or generation index, hence no mixing-matrix qubit. The gauge redundancy is a quotient, not a tensor factor, so it does not supply an entanglement carrier either.</p>
+<p>The entropy of a reduced state on the physical subspace is the von Neumann entropy</p>
+<p>$$
+S=-\operatorname{Tr}\rho\ln\rho,
+$$</p>
+<p>with $\rho$ a positive operator on $\mathcal H_{\mathrm{phys}}$. Because the physical states are bosonic, the entropy is the bosonic entropy of the gauge and Higgs modes. At high temperature it reproduces the twelve bosonic degrees of freedom of <a href="the-bosonic-electroweak-thermodynamics-the-gauge-higgs-plasma-and-the-electroweak-phase-transition.html">The Bosonic Electroweak Thermodynamics</a>, with no Fermi–Dirac term and no $\ln 3$ colour entropy. The gauge-singlet constraint restricts the allowed density matrices to block-diagonal form in the conserved charge sectors; it does not create entanglement between gauge-equivalent descriptions.</p>
+<p>The only gauge-invariant observables that can carry information are the curvature components $F^a_{\mu\nu},B_{\mu\nu}$, the modulus $\rho^2$, and the physical polarisations of $W^\pm,Z,\gamma,h$. The physical count is $6+3+2+1=12$. There is no spinor tensor product, no colour singlet algebra and no multi-qubit algebra in the informational sector. The informational content is therefore the bosonic mode content of the twelve physical states; the gauge redundancy, the Goldstone directions and the ghosts are not part of it.</p>
+<h2 id="gauge-fixing-and-the-physical-inner-product">Gauge Fixing and the Physical Inner Product</h2>
+<p>To compute transition amplitudes and entropies one must gauge fix. A covariant gauge adds the gauge-fixing term and the ghost action; the physical states are still the BRST cohomology. A unitary gauge eliminates the Goldstones and ghosts altogether, at the price of non-manifest Lorentz invariance; in that gauge the physical Hilbert space is simply the Fock space of the massive vectors, the photon and the Higgs. The two descriptions are related by a BRST transformation and give the same physical inner product on the cohomology. The gauge redundancy is therefore a redundancy of description, not a resource: it cannot be used to store or transmit quantum information, and it does not generate entanglement entropy between regions.</p>
+<p>The absence of spin-half fields also means that there are no Grassmann-valued conserved charges beyond the BRST ghost number, which is unphysical. The only conserved physical charge is the electric charge of the unbroken $\mathrm{U}(1)_{\mathrm{em}}$, whose generator is $Q=T_3+Y$. The charge sectors of the physical Hilbert space are labelled by the electric charge and by the total momentum and energy; there are no baryon, lepton, colour or flavour charges because no corresponding currents exist. The informational sector is therefore simpler than the parent electroweak model: it is a bosonic gauge theory with one conserved abelian charge and twelve physical modes, and its entropy is purely bosonic.</p>
+<h2 id="checks-on-the-informational-sector">Checks on the Informational Sector</h2>
+<p>First, the doublet has four real components: one modulus and three gauge directions. Second, the physical Hilbert space is the BRST cohomology; the gauge redundancy is a quotient, not a tensor factor. Third, the physical states are $W^\pm$ (six), $Z$ (three), photon (two) and Higgs (one), total twelve. Fourth, there are no spin-half qubits, no colour degeneracy and no chiral hypercharge qubit. Fifth, the entropy is bosonic only, with no $\ln3$ colour entropy and no fermionic entanglement. Sixth, there is no multi-qubit or spinor algebra in the informational sector. These checks confirm that the informational content of the bosonic electroweak model is exhausted by its twelve physical bosonic modes and the single unbroken electric charge.</p>
+<h2 id="standing">Standing</h2>
+<p>The parent informational article is <a href="the-informational-sector-in-the-electroweak-model-chiral-fermions-hypercharge-and-the-singlet-reduction.html">The Informational Sector in the Electroweak Model</a>. The field content is <a href="the-fields-and-admissible-terms-of-the-bosonic-electroweak-model-four-vectors-one-doublet-and-the-dimension-four-list.html">The Fields and Admissible Terms of the Bosonic Electroweak Model</a>. The thermodynamics is <a href="the-bosonic-electroweak-thermodynamics-the-gauge-higgs-plasma-and-the-electroweak-phase-transition.html">The Bosonic Electroweak Thermodynamics</a>.</p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li>Doublet has four real components: one modulus plus three gauge directions.</li>
+<li>Physical Hilbert space is BRST cohomology; gauge redundancy is a quotient, not a tensor factor.</li>
+<li>Physical states: $6+3+2+1=12$.</li>
+<li>No spin-half qubits, no colour degeneracy, no chiral hypercharge qubit.</li>
+<li>Entropy is bosonic only; no $\ln3$ colour entropy and no fermionic entanglement.</li>
+<li>No multi-qubit or spinor algebra in the informational sector.</li>
+</ol>
+<h2 id="summary">Summary</h2>
+<p>The informational sector of the bosonic electroweak model is the gauge-singlet BRST cohomology of the gauge-and-scalar fields. The real doublet has one physical modulus and three gauge Goldstones; the gauge redundancy is a quotient, not an entanglement carrier.</p>
+<p>There are no spin-half qubits, no colour copies and no chiral fermion multiplets. The twelve physical bosonic states carry only bosonic entropy, with no fermionic or colour entanglement.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$H$</td>
+<td>Complex scalar doublet, four real components</td>
+</tr>
+<tr>
+<td>$Q_{\mathrm{BRST}}$</td>
+<td>BRST charge</td>
+</tr>
+<tr>
+<td>$\mathcal H_{\mathrm{phys}}$</td>
+<td>Physical gauge-singlet Hilbert space</td>
+</tr>
+<tr>
+<td>$\rho^2=H^\dagger H$</td>
+<td>Modulus-squared observable</td>
+</tr>
+<tr>
+<td>$S$</td>
+<td>Entropy $-\operatorname{Tr}\rho\ln\rho$</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-informational-sector-in-the-electroweak-model-chiral-fermions-hypercharge-and-the-singlet-reduction.html">The Informational Sector in the Electroweak Model</a>. The parent with spin-half carriers.</li>
+<li><a href="the-fields-and-admissible-terms-of-the-bosonic-electroweak-model-four-vectors-one-doublet-and-the-dimension-four-list.html">The Fields and Admissible Terms of the Bosonic Electroweak Model</a>. The real doublet and gauge fields.</li>
+<li><a href="the-bosonic-electroweak-thermodynamics-the-gauge-higgs-plasma-and-the-electroweak-phase-transition.html">The Bosonic Electroweak Thermodynamics</a>. The bosonic entropy count.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

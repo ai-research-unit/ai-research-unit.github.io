@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Short-Wavelength Corner of the Electroweak Model: $Z\alpha$ and the Eikonal of Charged Carriers__ (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. At short wavelengths charged-carrier scattering is given by the eikonal approximation with expansion parameter: the photon produces the Coulomb…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-short-wavelength-corner-of-the-electroweak-model-math0-and-the-eikonal-of-charged-carriers-simplified"><strong>The Short-Wavelength Corner of the Electroweak Model: $Z\alpha$ and the Eikonal of Charged Carriers</strong> (simplified)</h1>
+<p>----&gt; <a href="../articles_physics/the-short-wavelength-corner-of-the-electroweak-model-zalpha-and-the-eikonal-of-charged-carriers.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> At short wavelengths charged-carrier scattering is given by the eikonal approximation with expansion parameter $Z\alpha$: the photon produces the Coulomb phase $\frac{Z_1Z_2\alpha}{\pi}\ln(b\Lambda)$, the massive $W,Z$ give a short-range Yukawa phase, and there is no colour eikonal because colour is not gauged.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<ol>
+<li><strong>Eikonal form:</strong> for $s\gg|t|$, $\mathcal M\simeq\int d^2b\,e^{i\mathbf q_\perp\cdot\mathbf b}(e^{2i\delta(b)}-1)$; the phase exponentiates.</li>
+<li><strong>Coulomb phase:</strong> $2\delta_C=-Z_1Z_2\alpha\ln(b\Lambda)/\pi$ gives the Coulomb amplitude; $Z\alpha$ is the expansion/strength parameter.</li>
+<li><strong>Short-range electroweak phase:</strong> massive $W,Z$ exchanges contribute a phase decaying as $e^{-M_Wb}$, acting as contact interactions at $b\gg1/M_W$.</li>
+<li><strong>Charged carriers:</strong> nine charged fermion species and $W^\pm$ have the Coulomb phase; neutrinos have only short-range neutral-current exchange; colour multiplicity three multiplies amplitudes but gives no colour phase.</li>
+<li><strong>High-energy restoration:</strong> for $E\gg M_W$ the gauge sector is effectively symmetric; the eikonal has electroweak structure and no colour structure.</li>
+</ol>
+<h2 id="preserved-numbers-and-qualifications">Preserved Numbers and Qualifications</h2>
+<p>Coulomb phase coefficient $Z_1Z_2\alpha/\pi$; expansion parameter $Z\alpha$; nine charged fermion species plus $W^\pm$; three neutral neutrinos. The eikonal is leading in $1/s$ and valid for $Z\alpha\ll1$; spin and parity-violating weak effects are subleading or short-range. No colour phase.</p>
+<h2 id="worked-numbers-and-relations">Worked Numbers and Relations</h2>
+<p>The following relations are the exact ones preserved from the full article; they introduce no new claim and no rounded value.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>relation</th>
+<th>content</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>gauge content</td>
+<td>four connections $W^1,W^2,W^3,B$; twelve species; one doublet</td>
+</tr>
+<tr>
+<td>colour</td>
+<td>multiplicity $3$ on quark sums only; no colour connection</td>
+</tr>
+<tr>
+<td>parameter count</td>
+<td>$17=4+9+4$ in the broken basis</td>
+</tr>
+<tr>
+<td>with $\chi_{\mathrm{short}}(b)\sim e^{-M_W b}$ from the massive electroweak exchanges and no colour contribution.</td>
+<td>preserved relation</td>
+</tr>
+<tr>
+<td>In the short-wavelength limit $s\gg|t|$ and $b\ll R_{\mathrm{int}}$, the scattering amplitude is the two-dimensional Fourier transform of the eikonal phase. For a Coulomb field the phase is logarithmically divergent at large $b$ (regulated by a screening or mass) and gives the exact Coulomb amplitude when exponentiated:</td>
+<td>preserved relation</td>
+</tr>
+<tr>
+<td>where $Z_1$ is the projectile charge and $Z_2$ the target charge. The parameter $Z\alpha$ controls the strength: for $Z=1$ it is $\alpha$, for heavy ions it can be $Z\alpha\sim0.1$–$0.6$, still allowing an eikonal treatment; for $Z\alpha\to1$ the expansion breaks down and the Dirac equation must be solved nonperturbatively.</td>
+<td>preserved relation</td>
+</tr>
+</tbody>
+</table></div>
+<p>The qualifications are the same as in the full article: colour is not gauged, the dimension-four cut excludes higher-dimensional operators, the Standard Model parent is not edited, and the numerical values of the parameters are inputs rather than predictions.</p>
+<p>Kept in plain words, the content of this simplified article is the statement named in the title, with the same four connections, twelve species, one doublet, colour multiplicity three on quarks and seventeen parameters. The central relation, the counting of fields, and the deletion of the colour sector are stated once above and are not enlarged by the simplification. No new example, analogy or numerical claim is added here.</p>
+<p>For a check of the direction of the statements, read the full article's Calculation and Checks sections: the simplified version preserves the claim, the load-bearing ideas, the numbers and the qualifications, while omitting the explicit intermediate algebra, the longer tables and the cross-links. Where a symbol appeared in the full article, its plain-language gloss is the one given at first use above.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<p>At short wavelengths scattering amplitudes exponentiate the eikonal phase. The photon gives a logarithmic Coulomb phase proportional to $Z_1Z_2\alpha$. The massive $W$ and $Z$ give a short-range phase suppressed as $e^{-M_Wb}$. Nine charged fermion species and $W^\pm$ carry the Coulomb phase, while neutrinos do not. Colour multiplicity three is a real factor with no colour eikonal or colour phase.</p>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The short-wavelength corner is a $Z\alpha$-controlled eikonal with a photon Coulomb phase, short-range massive electroweak phases, nine charged fermion species plus $W^\pm$, and no colour eikonal.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<p>It omits the derivation of the two-dimensional Fourier transform, the Coulomb phase regulation details, the spin and weak parity-violating corrections, the high-energy symmetry restoration discussion, and the cross-links to the effective-theory, mean-field and strong-coupling articles.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Neighbouring Objects of QCD+QED: Pure QCD, Pure Quantum Electrodynamics and the Standard Model — Biquaternion Universe</title>
+  <meta name="description" content="The claim. QCD+QED sits between three neighbouring theories: pure QCD (colour sector with quarks, no photon), pure QED (photon with quarks and charged…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-neighbouring-objects-of-qcdqed-pure-qcd-pure-quantum-electrodynamics-and-the-standard-model"><strong>The Neighbouring Objects of QCD+QED: Pure QCD, Pure Quantum Electrodynamics and the Standard Model</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-neighbouring-objects-of-qcd-plus-qed-pure-qcd-pure-quantum-electrodynamics-and-the-standard-model_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The claim.</strong> QCD+QED sits between three neighbouring theories: pure QCD (colour sector with quarks, no photon), pure QED (photon with quarks and charged leptons, no gluon) and the Standard Model (both sectors plus the weak/Higgs sector, neutrinos and CKM). Each neighbour is obtained by deleting fields from QCD+QED or by adding the deleted fields back. The comparison fixes the exact content of the category: nine gauge fields, nine charged fermion species, no scalar, vector-like fermions, twelve parameters.</p>
+<p><strong>The one-line statement.</strong> Pure QCD keeps the octet and quarks; pure QED keeps the photon and all nine charged species; the Standard Model adds $W,Z$, the scalar doublet, neutrinos and CKM to QCD+QED.</p>
+<p><strong>Where this sits.</strong> This is the starting point for <a href="branches-not-taken-in-qcd-plus-qed-a-scalar-sector-weak-currents-and-the-ckm-matrix.html">Branches Not Taken in QCD+QED</a> and <a href="deformations-of-qcd-plus-qed-adding-a-scalar-adding-a-weak-boson-and-the-return-to-the-standard-model.html">Deformations of QCD+QED</a>. It relates the category to the QCD, QED and Standard Model menus.</p>
+<h2 id="the-three-neighbours">The Three Neighbours</h2>
+<p><strong>Pure QCD.</strong> Field content: the gluon octet $G^a_\mu$ ($8$ gauge fields) and the six quark flavours in the colour triplet. No photon, no charged leptons (or they are spectators with no interaction). Global symmetry $\mathrm{SU}(3)_c$; local gauge group $\mathrm{SU}(3)_c$; no electric charge. Parameters: $g_s$, six quark masses, $\theta_{\mathrm{QCD}}$ — eight parameters. The theory is vector-like and asymptotically free with $b_0=11-\tfrac23\cdot6=7$. It has confinement, chiral symmetry breaking, instantons and the theta vacuum. It is obtained from QCD+QED by deleting the photon and the three charged leptons and setting $e=0$ (or, equivalently, restricting to electrically neutral observables).</p>
+<p><strong>Pure QED.</strong> Field content: the photon $A_\mu$ ($1$ gauge field) and the nine charged Dirac species — six quarks and three charged leptons — with no gluon; the quarks are colour singlets in this limit (or colour is a global spectator). Local gauge group $\mathrm{U}(1)_{\mathrm{em}}$. Parameters: $e$, six quark masses, three charged-lepton masses — ten parameters; no theta term in the abelian theory (no instantons; no CP-odd angle). The theory has screening, $b_{\mathrm{em}}=\tfrac43\sum_\psi N_cQ_\psi^2=\tfrac32}{3}$ with the colour multiplicity counted if quarks are included as $N_c$ copies, or with $N_c=1$ if they are singlets. It is obtained from QCD+QED by deleting the gluon octet and setting $g_s=0$; the quarks then become charged colour-singlet fermions with fractional charges (or decouple if confinement is taken first).</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Feature</th>
+<th style="text-align: right;">Pure QCD</th>
+<th style="text-align: right;">Pure QED</th>
+<th style="text-align: right;">QCD+QED</th>
+<th style="text-align: right;">Standard Model</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Gauge group</td>
+<td style="text-align: right;">$\mathrm{SU}(3)_c$</td>
+<td style="text-align: right;">$\mathrm{U}(1)_{\mathrm{em}}$</td>
+<td style="text-align: right;">$\mathrm{SU}(3)_c\times\mathrm{U}(1)_{\mathrm{em}}$</td>
+<td style="text-align: right;">$\mathrm{SU}(3)_c\times\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$</td>
+</tr>
+<tr>
+<td>Gauge fields</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">9</td>
+<td style="text-align: right;">12</td>
+</tr>
+<tr>
+<td>Charged fermion species</td>
+<td style="text-align: right;">6 quarks (colour)</td>
+<td style="text-align: right;">9</td>
+<td style="text-align: right;">9</td>
+<td style="text-align: right;">12 (incl. 3 neutrinos)</td>
+</tr>
+<tr>
+<td>Real scalars</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>Couplings</td>
+<td style="text-align: right;">$g_s$</td>
+<td style="text-align: right;">$e$</td>
+<td style="text-align: right;">$g_s,e$</td>
+<td style="text-align: right;">$g_s,g,g'$</td>
+</tr>
+<tr>
+<td>Masses</td>
+<td style="text-align: right;">6 quark</td>
+<td style="text-align: right;">6 quark + 3 lepton</td>
+<td style="text-align: right;">6 quark + 3 lepton</td>
+<td style="text-align: right;">9 fermion + Higgs</td>
+</tr>
+<tr>
+<td>Theta angle</td>
+<td style="text-align: right;">$\theta_{\mathrm{QCD}}$</td>
+<td style="text-align: right;">none</td>
+<td style="text-align: right;">$\theta_{\mathrm{QCD}}$</td>
+<td style="text-align: right;">$\theta_{\mathrm{QCD}}$</td>
+</tr>
+<tr>
+<td>Mixing matrix</td>
+<td style="text-align: right;">none</td>
+<td style="text-align: right;">none</td>
+<td style="text-align: right;">none</td>
+<td style="text-align: right;">CKM</td>
+</tr>
+<tr>
+<td>Total parameters</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">10</td>
+<td style="text-align: right;">12</td>
+<td style="text-align: right;">19</td>
+</tr>
+<tr>
+<td>Gauge anomaly</td>
+<td style="text-align: right;">cancelled (vector-like)</td>
+<td style="text-align: right;">cancelled</td>
+<td style="text-align: right;">cancelled</td>
+<td style="text-align: right;">cancelled (with content)</td>
+</tr>
+<tr>
+<td>Axial anomaly</td>
+<td style="text-align: right;">colour only</td>
+<td style="text-align: right;">electromagnetic only</td>
+<td style="text-align: right;">both</td>
+<td style="text-align: right;">both (plus weak structure)</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The counts add up.</strong> QCD+QED parameters: $g_s,e$ (2) + six quark masses + three charged-lepton masses (9) + $\theta_{\mathrm{QCD}}$ (1) = 12. Pure QCD: $g_s$ + six quark masses + $\theta$ = 8. Pure QED: $e$ + nine masses = 10. Standard Model: 19 = 12 + 7 added (one extra coupling $g$ or $g'$ combination, four CKM parameters, Higgs mass and vev). Note the Standard Model's photon coupling is $e=gg'/\sqrt{g^2+g'^2}$, so the number of electroweak couplings is two where QCD+QED has one $e$; that is one of the seven.</p>
+<h2 id="the-standard-model-neighbour">The Standard Model Neighbour</h2>
+<p><strong>What the Standard Model adds to QCD+QED.</strong> The $\mathrm{SU}(2)_L$ weak factor and the hypercharge $\mathrm{U}(1)_Y$ (with the photon being the unbroken combination after symmetry breaking), the $W^\pm$ and $Z$ bosons, the complex scalar doublet and its potential, the Yukawa couplings, the Higgs boson, the three neutrinos, and the CKM mixing matrix. Its fermion content is chiral under the weak group; the gauge anomalies cancel only with the full content (including the top/bottom and the leptons and the colour factor $N_c=3$).</p>
+<p><strong>What is deleted to reach QCD+QED.</strong> Conversely, from the Standard Model one deletes $Z_\mu,W^\pm_\mu$ and their kinetic/self-interaction terms, the weak charged-current and neutral-current vertices, the scalar doublet and all symmetry-breaking and Higgs-block terms, the $h\bar ff$ terms, the neutrinos, and the CKM matrix. What remains is precisely the gluon octet with colour, the photon, the six quarks and three charged leptons with Dirac masses, and $\theta_{\mathrm{QCD}}$. The Standard Model itself keeps every article and its full Lagrangian; nothing is removed from it. The QCD+QED category is the particular-case projection.</p>
+<p><strong>What is shared.</strong> Both theories share the colour sector (gluon octet, quark colour, $g_s$, six quark masses, $\theta_{\mathrm{QCD}}$, confinement, asymptotic freedom, chiral perturbation theory) and the electromagnetic coupling of the charged fermions. The QCD+QED calculations of the colour beta function $b_0=7$, the QED beta function $b_{\mathrm{em}}=32/3$, the colour Coulomb potential, the Wong equation, the anomaly coefficients and the chiral perturbation theory with the photon are the same as their Standard Model counterparts restricted to the retained content; the differences are only the deleted thresholds and the absence of weak/Higgs diagrams in loops.</p>
+<p><strong>What is not shared.</strong> The Standard Model's electroweak symmetry breaking, $W/Z$ masses, neutral-current interactions, Yukawa couplings, neutrino oscillations and CKM CP violation have no counterpart here. In QCD+QED the only CP-odd parameter is $\theta_{\mathrm{QCD}}$, whereas the Standard Model has both $\theta_{\mathrm{QCD}}$ and the CKM phase (and no axion in either).</p>
+<h2 id="checks">Checks</h2>
+<p><strong>Field count.</strong> Pure QCD: 8; pure QED: 1; QCD+QED: 9; Standard Model: 12. $8+1=9$; $9+3=12$ (three extra weak gauge fields: $W^\pm,Z$). Correct.</p>
+<p><strong>Fermion count.</strong> Pure QCD six quarks; pure QED nine charged species; QCD+QED nine; Standard Model twelve (nine charged plus three neutrinos). The neutrinos are colour and charge singlets but carry weak isospin.</p>
+<p><strong>Parameter count.</strong> $8$ (pure QCD), $10$ (pure QED), $12$ (QCD+QED), $19$ (Standard Model). $12-8=4$ (photon coupling $e$ plus three charged-lepton masses); $12-10=2$ (colour coupling $g_s$ plus $\theta_{\mathrm{QCD}}$); $19-12=7$ (weak couplings and CKM/Higgs parameters).</p>
+<p><strong>Limit checks.</strong> Setting $e=0$ in QCD+QED leaves the QCD sector with colour coupling and six quarks; the photon and leptons decouple. Setting $g_s=0$ leaves QED with nine charged fermions; in pure QED the quarks are colour singlets, so $N_c=1$, while the category's $N_c=3$ belongs to the colour gauge sector that is absent when $g_s=0$. Taking $g,g'\to0$ with $e$ fixed and the Higgs decoupled returns the QCD+QED content.</p>
+<p><strong>Absence checks.</strong> Pure QCD has no photon; pure QED has no gluon; QCD+QED has no scalar, $W/Z$, neutrino or CKM; the Standard Model has all of them.</p>
+<h2 id="summary">Summary</h2>
+<p>QCD+QED is the union of the colour and electromagnetic sectors with the weak/Higgs content deleted: it has nine gauge fields (8 gluons + photon), nine charged vector-like fermion species (6 quarks with colour + 3 charged leptons), no scalar, no weak boson, no neutrino, no CKM, and twelve parameters. Pure QCD is obtained by deleting the photon and leptons ($8$ parameters); pure QED by deleting the gluon ($10$ parameters); the Standard Model by adding $W,Z$, the scalar doublet, neutrinos, CKM and the weak couplings ($19$ parameters). The Standard Model retains its full Lagrangian and all its articles; QCD+QED is a particular case of it.</p>
+<h2 id="extended-review-derivation-limits-and-consistency">Extended Review: Derivation, Limits, and Consistency</h2>
+<p>The neighbouring-object article maps QCD+QED onto pure QCD, pure QED, and the Standard Model. It lists the gauge fields, fermion species, parameters, and anomalies of each theory and shows how each is obtained by deleting or adding rows.</p>
+<p>This article positions QCD+QED among its neighbouring theories rather than deriving a new term. The comparison is made at the level of field content, gauge group, parameter count, symmetries, and anomaly structure. The full category has gauge group $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{\mathrm{em}}$, eight gluons and one photon, nine charged Dirac species, and twelve parameters. Deleting the colour sector gives the QED case with one photon and the same charged fermions; deleting the electromagnetic sector gives QCD with the octet and six quarks; deleting both interactions leaves the free layer. Restoring the weak and scalar content gives the Standard Model, the parent, which is not modified by this comparison.</p>
+<p>The map between theories is most clearly written as a table of inclusions and limits. Each row records gauge fields, fermion species, continuous parameters, and surviving quantum numbers. A limit that sends a coupling to zero removes interactions but may leave discrete labels such as colour multiplicity or electric charge; a deletion that removes a field also removes its kinetic term, ghosts, and topological angle. The distinction between a coupling limit and a field deletion matters for the anomaly and the parameter count, and the article keeps the two operations separate.</p>
+<p>Structural comparisons explain which features are shared and which are inherited from the parent. The non-abelian curvature, asymptotic freedom of the colour coupling, the theta vacuum, confinement, and the colour axial anomaly belong to the colour factor. The abelian curvature, screening, the photon gas, positronium, and the electromagnetic axial anomaly belong to the electromagnetic factor. The quark carries both colour and electric charge, so it couples the two sectors in its covariant derivative and loop contributions; the charged lepton carries only electric charge. The absence of mixed gauge self-coupling follows from the product structure of the group and the tracelessness of the colour generators.</p>
+<p>The comparison must also respect the global and information-theoretic structure. Colour is confined in the infrared, so physical states are colour singlets and partonic colour information is lost in hadronisation; electric charge is a superselection quantum number and remains visible through the long-range photon field. The theta angle is a parameter of the colour topological sector; the abelian theory has no corresponding physical angle. Because the retained fermions are vector-like, discrete symmetries are simpler than in the parent with chiral weak couplings, and there is no flavour-mixing matrix. These statements are consequences of the field list, not additional assumptions.</p>
+<p>Comparisons among theories are most reliable when they are made term by term rather than by analogy. The QCD+QED density has five blocks: two curvature squares, two covariant Dirac terms, and the theta term. Every neighbouring theory is obtained by deleting a subset of these blocks and their associated fields and parameters. The Standard Model adds the weak and scalar blocks; the QED case deletes the colour curvature and theta; pure QCD deletes the photon curvature and the lepton Dirac term; the free layer deletes the interaction terms by setting both couplings to zero and dropping theta. A table of blocks makes clear which features are inherited and which are genuinely new.</p>
+<p>Structural comparisons must also account for the global form of the gauge group and for the matter representations. The colour group acts only on quarks; the electromagnetic group acts on quarks and charged leptons with different charges; the two groups commute, so the gauge group is a direct product. The quark representation is the tensor product of a colour triplet and a one-dimensional electric-charge representation, while the lepton is a colour singlet. This product structure is why the colour and electric currents can both be constructed from the same quark field and why the mixed gauge self-couplings are absent. It also explains why the anomaly cancellation is flavour-by-flavour for the vector currents and why the axial anomaly has separate colour and electromagnetic pieces.</p>
+<p>The map is a lattice of theories ordered by field content. Pure Yang–Mills retains only the colour octet, the colour coupling, and theta, with no matter fields; pure QCD adds six quark triplets and their masses, giving eight parameters; the nine-species QED case retains the photon and all nine charged species with one coupling and nine masses, giving ten parameters; the free layer removes both gauge interactions and theta, leaving nine masses; and QCD+QED combines the colour and electromagnetic sectors with twelve parameters. The Standard Model adds the weak and scalar blocks and the flavour structure, giving nineteen parameters and twelve gauge bosons. The operations are of two kinds: a coupling limit sets a coupling to zero while leaving the field content as global labels, and a field deletion removes the kinetic term, interactions, and topological angle of a field. The two operations differ in the anomaly inventory and in the spectrum: a pure Yang–Mills theory has no fermionic anomaly but has a mass gap and theta; a QED theory has a photon, charged fermions, and an electromagnetic axial anomaly but no theta; a free theory has no gauge anomaly. The article records these differences in a table and notes that the Standard Model's weak sector is not recovered by a singular limit of QCD+QED but by restoring the deleted chiral and scalar fields.</p>
+<h3 id="consistency-audit">Consistency Audit</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Check</th>
+<th>What is verified</th>
+<th>Result in this article</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Field content</td>
+<td>gauge fields, fermion species, colour and charge assignments</td>
+<td>nine gauge fields (eight gluons, one photon) and nine charged Dirac species; discrete colour and charge data as stated above</td>
+</tr>
+<tr>
+<td>Parameter count</td>
+<td>couplings, masses, angle; no derived scale counted</td>
+<td>twelve continuous parameters: $g_s$, $e$, nine masses, and $\theta_{\mathrm{QCD}}$</td>
+</tr>
+<tr>
+<td>Gauge invariance</td>
+<td>curvature squares, covariant Dirac terms, mass terms, theta term</td>
+<td>every retained term is invariant under $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{\mathrm{em}}$</td>
+</tr>
+<tr>
+<td>Limits</td>
+<td>$g_s\to0$, $e\to0$, both to zero; QCD and QED parents</td>
+<td>reduce to the stated parent or particular case</td>
+</tr>
+<tr>
+<td>Forbidden content</td>
+<td>weak bosons, scalar doublet, Yukawa terms, neutrinos, flavour mixing</td>
+<td>absent except in statements of what is deleted</td>
+</tr>
+<tr>
+<td>Quantum checks</td>
+<td>vector anomalies, axial anomaly, beta signs, Ward/Slavnov–Taylor identities</td>
+<td>vector anomalies cancel; axial anomaly remains; signs as stated</td>
+</tr>
+</tbody>
+</table></div>
+<p>The first comparison check is parameter arithmetic. From the Standard Model's nineteen parameters, deleting weak couplings and mixing, the scalar mass and quartic, and treating the nine fermion masses as Dirac parameters leaves twelve: $g_s$, $e$, nine masses, and $\theta_{\mathrm{QCD}}$. From those twelve, deleting the photon coupling and three charged-lepton masses leaves eight for pure QCD; deleting the colour coupling, theta, and six quark masses leaves ten for the nine-species QED case; deleting both couplings and theta leaves nine masses for the free layer. Every difference must correspond to a deleted term or parameter.</p>
+<p>The second comparison check is symmetry and limit structure. Sending weak couplings to zero while retaining the scalar would not give QCD+QED, because the retained scalar would still be present and its loops would contribute; the correct relation is deletion of the weak and scalar fields, not a singular limit leaving them in the spectrum. Similarly, sending $g_s\to0$ while retaining coloured quarks as gauge-singlets is a different bookkeeping from deleting the colour gauge field; the article states which convention is used for $N_c$ in each limit.</p>
+<p>The third comparison check is the anomaly and symmetry inventory. The Standard Model's gauge anomalies cancel only with the full chiral content including leptons and quarks and the scalar sector's quantum numbers; QCD+QED is vector-like, so its vector anomalies cancel species by species and its axial anomaly survives. QCD alone has the colour axial anomaly and no electromagnetic one; QED alone has the electromagnetic axial anomaly and no colour one; the free layer has no gauge axial anomaly. This inventory is a precise fingerprint of the field content and an independent check on the inclusion map.</p>
+<h3 id="worked-checks-and-exercises">Worked Checks and Exercises</h3>
+<ol>
+<li><strong>Counting check.</strong> Every neighbouring theory is obtained by a row operation on the field and parameter tables. The parameter counts satisfy: pure Yang–Mills $2$ ($g_s,\theta$), pure QCD $8$, nine-species QED $10$, free layer $9$, QCD+QED $12$, Standard Model $19$. Reproduce the count from the terms displayed in the article and explain why the derived scale $\Lambda_{\mathrm{QCD}}$, the group constant $N_c=3$, and the normalisation constants are not parameters.</li>
+<li><strong>Limit check.</strong> Setting $g_s=0$ and $e=0$ removes the interactions and theta but leaves the nine masses in the free layer. Deleting the photon and lepton rows from QCD+QED gives pure QCD, not a limit with $e\to0$ while keeping the photon. Identify which terms disappear and which discrete labels remain, then compare with the corresponding QCD, QED, or free-layer article.</li>
+<li><strong>Boundary and review check.</strong> Verify that no retained equation contains a scalar, weak boson, neutrino, Yukawa, or flavour-mixing entry. If a sentence mentions such an object, it must be stating only what is deleted or comparing with the Standard Model parent.</li>
+</ol>
+<h3 id="relation-to-the-rest-of-the-category">Relation to the Rest of the Category</h3>
+<p>The detailed cases are in <a href="the-particular-cases-of-qcd-plus-qed-pure-yang-mills-quantum-electrodynamics-and-the-free-layer.html">The Particular Cases of QCD+QED</a>, <a href="the-pure-yang-mills-case-the-gluon-octet-without-quarks.html">The Pure Yang–Mills Case</a>, and <a href="the-quantum-electrodynamics-case-the-photon-quarks-and-charged-leptons-without-gluons.html">The Quantum Electrodynamics Case</a>. The parent is <a href="../articles_physics/the-complete-lagrangian-density-of-the-standard-model.html">The Complete Lagrangian Density of the Standard Model</a>.</p>
+<p>The review standard for this article is agreement with the two parent descriptions: <a href="../physics.html#biquaternion-universe-quantum-chromodynamics-qcd">the QCD category</a> and <a href="../physics.html#biquaternion-universe-quantum-electrodynamics-qed">the QED category</a>, together with the full Standard Model comparison in <a href="../articles_physics/the-complete-lagrangian-density-of-the-standard-model.html">The Complete Lagrangian Density of the Standard Model</a>. The article is complete when every displayed equation is fixed by those definitions, every number is either derived or clearly labelled as an input or a corner approximation, and every cross-link points to an existing article in the corpus.</p>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="../articles_physics/the-neighbouring-objects-of-the-electroweak-model-qcd-plus-qed-bosonic-electroweak-and-the-free-layer.html">The Neighbouring Objects of the Electroweak Model: QCD+QED, Bosonic Electroweak and the Free Layer</a> — the Standard Model neighbourhood.</li>
+<li><a href="../articles_physics/the-neighbouring-objects-of-qcd-the-enlarged-carrier-the-octonions-and-the-primordial-su-4.html">The Neighbouring Objects of QCD</a> — the pure QCD comparison.</li>
+<li><a href="branches-not-taken-in-qcd-plus-qed-a-scalar-sector-weak-currents-and-the-ckm-matrix.html">Branches Not Taken in QCD+QED</a> — why the deleted content is absent.</li>
+<li><a href="deformations-of-qcd-plus-qed-adding-a-scalar-adding-a-weak-boson-and-the-return-to-the-standard-model.html">Deformations of QCD+QED</a> — adding it back.</li>
+<li><a href="the-particular-cases-of-qcd-plus-qed-pure-yang-mills-quantum-electrodynamics-and-the-free-layer.html">The Particular Cases of QCD+QED</a> — the sub-cases.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

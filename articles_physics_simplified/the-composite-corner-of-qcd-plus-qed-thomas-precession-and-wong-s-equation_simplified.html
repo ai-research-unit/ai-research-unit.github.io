@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Composite Corner of QCD+QED: Thomas Precession and Wong&#x27;s Equation (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. A colour-singlet composite moves electrically with no net colour force or centre-of-mass colour precession; its spin undergoes Thomas precession…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-composite-corner-of-qcdqed-thomas-precession-and-wongs-equation-simplified"><strong>The Composite Corner of QCD+QED: Thomas Precession and Wong's Equation (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-composite-corner-of-qcd-plus-qed-thomas-precession-and-wong-s-equation.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> A colour-singlet composite moves electrically with no net colour force or centre-of-mass colour precession; its spin undergoes Thomas precession from acceleration while its coloured constituents obey Wong's colour precession internally, and the photon never rotates colour.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-composite-charges">1. Composite charges</h3>
+<p>For a colour-singlet composite,
+$$
+Q^a_{\mathrm{colour}}=\sum_iQ_i^a=0,
+\qquad
+Q_{\mathrm{em}}=\sum_iQ_i,
+$$
+so the centre-of-mass motion obeys the Lorentz equation
+$$
+\frac{dp^\mu}{d\tau}=eQ_{\mathrm{em}}F^{\mu\nu}\dot x_\nu,
+\qquad \frac{dQ^a}{d\tau}=0\ (Q^a=0).
+$$
+No net colour force or centre-of-mass colour precession. A coloured composite would have $Q^a\ne0$ and obey the full Wong equation, but it is not asymptotic because of confinement. The sum $\sum_iQ_i^a=0$ is preserved by Wong's equation because it is linear in $Q^a$.</p>
+<h3 id="2-thomas-precession">2. Thomas precession</h3>
+<p>Kinematic spin precession from acceleration:
+$$
+\boldsymbol\omega_T
+=\frac{\gamma^2}{\gamma+1}\,\mathbf a\times\mathbf v
+=\frac{\gamma-1}{v^2}\,\mathbf v\times\mathbf a
+\simeq\frac12\,\mathbf a\times\mathbf v\quad(v\ll1).
+$$
+The spin obeys
+$$
+\frac{d\mathbf S}{dt}=\boldsymbol\omega_T\times\mathbf S+\text{(magnetic-moment term)},
+$$
+described by the Bargmann–Michel–Telegdi equation. In circular motion Thomas precession is opposite to the orbital rotation and supplies the Thomas factor $1/2$ in spin–orbit coupling. It is driven by acceleration regardless of whether the force is electric or confining colour.</p>
+<h3 id="3-wongs-equation-for-constituents">3. Wong's equation for constituents</h3>
+<p>Each quark constituent obeys
+$$
+\frac{dQ_i^a}{d\tau}+g_sf^{abc}\dot x_{i\mu}G^{b\mu}Q_i^c=0.
+$$
+Internal colour precession is fast ($\sim\Lambda_{\mathrm{QCD}}$) and part of the binding; the sum over constituents gives the total colour charge, which is identically zero for a singlet. The photon enters only the momentum equation, not the colour precession equation.</p>
+<h3 id="4-the-two-precessions-compared">4. The two precessions compared</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Precession</th>
+<th>Precesses</th>
+<th>Driver</th>
+<th>Exists for singlet?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Thomas</td>
+<td>spin</td>
+<td>acceleration</td>
+<td>yes (centre of mass and constituents)</td>
+</tr>
+<tr>
+<td>Magnetic spin</td>
+<td>spin</td>
+<td>external $B,E$</td>
+<td>yes (with $g,Q$)</td>
+</tr>
+<tr>
+<td>Wong colour</td>
+<td>colour charge $Q^a$</td>
+<td>gluon potential</td>
+<td>total $Q^a=0$: no; constituents: yes</td>
+</tr>
+<tr>
+<td>Electric acceleration</td>
+<td>momentum</td>
+<td>photon $F^{\mu\nu}$</td>
+<td>yes (total charge)</td>
+</tr>
+</tbody>
+</table></div>
+<p>The hadron's magnetic moment is a strong-interaction matrix element, not just the sum of Dirac moments.</p>
+<h3 id="5-checks-and-absence">5. Checks and absence</h3>
+<p>$\sum_iQ_i^a=0$ preserved; Thomas formula non-relativistic limit $\tfrac12\mathbf a\times\mathbf v$; no photon colour rotation; no scalar, weak or neutrino contribution to either precession.</p>
+<h3 id="6-additional-review-points">6. Additional review points</h3>
+<ul>
+<li>A colour-singlet composite has zero total colour charge, so its centre-of-mass feels only the total electric charge.</li>
+<li>Thomas precession is the kinematic spin precession caused by the acceleration of the centre-of-mass trajectory in an external electromagnetic field.</li>
+<li>The coloured constituents inside the composite obey Wong's equation and can precess internally under an external colour field despite the singlet total charge being zero.</li>
+<li>An ordinary magnetic dipole moment adds Larmor precession; the Thomas term combines with it so that the net ring precession isolates the anomalous moment.</li>
+<li>There is no net colour precession of a colour-singlet composite because its total colour charge vanishes.</li>
+</ul>
+<h3 id="why-this-article-is-longer-than-a-bare-definition">Why this article is longer than a bare definition</h3>
+<p>The full article separates total electromagnetic motion, kinematic Thomas spin precession, and internal constituent Wong precession, and explains why a colour singlet has no net colour force or external colour precession.</p>
+<h3 id="7-key-checks-and-limits">7. Key checks and limits</h3>
+<p><strong>Derivation snapshot.</strong> For a composite with constituents $i$, the total colour charge is $Q_{\mathrm{colour}}^a=\sum_i Q_i^a=0$ in a colour singlet, and the total electric charge is $Q_{\mathrm{em}}=\sum_iQ_i$. The centre-of-mass force equation is $m\,du^\mu/d\tau=eQ_{\mathrm{em}}F^{\mu\nu}u_\nu$ with no colour term; the colour forces cancel between constituents and only the internal binding remains.</p>
+<p><strong>Counting check.</strong> A colour singlet has $\sum_iQ_i^a=0$, so the centre-of-mass feels only the total electric charge. The spin precesses by Thomas precession from acceleration plus any magnetic-moment term; constituents precess by Wong's equation internally.</p>
+<p><strong>Limit check.</strong> Set the total electric charge to zero: the centre-of-mass moves inertially and only internal colour precession remains. Set the colour charges of constituents to zero: the internal Wong precession disappears, leaving the electromagnetic composite with Thomas precession.</p>
+<p><strong>Place in the category.</strong> The corner combines The Force on a Trajectory, The Quark Trajectory, and The Non-Relativistic Corner. The spin precession comparison is in the Standard Model Thomas-precession article. The parent limits are obtained by setting the other coupling to zero, and the boundary statements above identify which fields and parameters are deleted.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<p>A colour-singlet composite has zero total colour charge and moves only under its total electric charge. Its spin undergoes Thomas precession $\boldsymbol\omega_T=\gamma^2(\mathbf a\times\mathbf v)/(\gamma+1)$ plus magnetic-moment precession. The coloured constituents inside obey Wong's colour precession around the internal gluon field, but their summed colour charge remains zero. The photon drives acceleration and magnetic spin precession but never rotates colour. No scalar, weak or neutrino force contributes.</p>
+<h2 id="the-one-sentence-version">The One-Sentence Version</h2>
+<p>A colour-singlet composite moves electrically with Thomas-precessing spin while its constituents undergo internal Wong colour precession with zero net colour charge.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<p>The BMT equation details, the magnetic-moment matrix elements, the long-wavelength approximation for summing constituent colour charges, and the internal colour dynamics are compressed. The full article gives the comparison table and checks.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

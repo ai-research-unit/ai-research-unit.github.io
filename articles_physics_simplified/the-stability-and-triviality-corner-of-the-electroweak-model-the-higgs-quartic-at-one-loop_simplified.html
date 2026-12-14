@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Stability and Triviality Corner of the Electroweak Model: The Higgs Quartic at One Loop__ (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The one-loop Higgs quartic beta function (no colour gauge term) gives a stability lower bound and a triviality upper bound from, with and the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-stability-and-triviality-corner-of-the-electroweak-model-the-higgs-quartic-at-one-loop-simplified"><strong>The Stability and Triviality Corner of the Electroweak Model: The Higgs Quartic at One Loop</strong> (simplified)</h1>
+<p>----&gt; <a href="../articles_physics/the-stability-and-triviality-corner-of-the-electroweak-model-the-higgs-quartic-at-one-loop.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The one-loop Higgs quartic beta function $\beta_\lambda=16\pi^{-2}[24\lambda^2-6y_t^4+\text{gauge terms}]$ (no colour gauge term) gives a stability lower bound $\lambda(\Lambda)\gtrsim0$ and a triviality upper bound from $24\lambda^2$, with $m_h^2=2\lambda v^2$ and the measured masses near metastability.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<ol>
+<li><strong>Beta function:</strong> $16\pi^2\beta_\lambda=24\lambda^2-6y_t^4+\frac{3}{8}(2g^4+(g^2+g_{\mathrm Y}^2)^2)+\cdots$; the top term's factor $6$ includes colour multiplicity three and the Dirac trace; no gluon contribution.</li>
+<li><strong>Stability:</strong> top Yukawa drives $\lambda$ negative at high scales when $\lambda$ is small; $\lambda(\Lambda)\gtrsim0$ gives a lower bound on $m_h$ for given $m_t$ and cutoff; the measured $m_h\simeq125$ GeV and $m_t\simeq173$ GeV are near the metastability edge.</li>
+<li><strong>Triviality:</strong> $24\lambda^2&gt;0$ makes large $\lambda$ grow and hit a Landau pole below the cutoff; this gives an upper bound on $\lambda$ and $m_h$ for a given cutoff.</li>
+<li><strong>Mass relation:</strong> $m_h^2=2\lambda v^2$; combining stability and triviality gives an allowed band in $(m_h,m_t)$.</li>
+<li><strong>No colour sector:</strong> no gluon loop or colour threshold enters $\beta_\lambda$; colour multiplicity three enters only through the top Yukawa term.</li>
+</ol>
+<h2 id="preserved-numbers-and-qualifications">Preserved Numbers and Qualifications</h2>
+<p>Coefficients: $24\lambda^2$, $-6y_t^4$, gauge $\frac{3}{8}(2g^4+(g^2+g_{\mathrm Y}^2)^2)$; $m_h^2=2\lambda v^2$; $m_h\simeq125$ GeV; $m_t\simeq173$ GeV. Stability lower bound and triviality upper bound depend on cutoff and include higher-order corrections; no colour gauge term.</p>
+<h2 id="worked-numbers-and-relations">Worked Numbers and Relations</h2>
+<p>The following relations are the exact ones preserved from the full article; they introduce no new claim and no rounded value.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>relation</th>
+<th>content</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>gauge content</td>
+<td>four connections $W^1,W^2,W^3,B$; twelve species; one doublet</td>
+</tr>
+<tr>
+<td>colour</td>
+<td>multiplicity $3$ on quark sums only; no colour connection</td>
+</tr>
+<tr>
+<td>parameter count</td>
+<td>$17=4+9+4$ in the broken basis</td>
+</tr>
+<tr>
+<td>with stability $\lambda(\Lambda)\gtrsim0$ and triviality $\lambda(\Lambda)\lesssim$ perturbative bound; no colour gauge term.</td>
+<td>preserved relation</td>
+</tr>
+<tr>
+<td>The scalar potential at tree level is $V=\mu^2H^\dagger H+\lambda(H^\dagger H)^2$ with $\mu^2&lt;0$ and $\lambda&gt;0$ in the broken minimum. At one loop the top Yukawa drives $\lambda$ negative at high scales because the term $-6y_t^4$ (the factor six includes colour multiplicity three and the Dirac trace) dominates over the positive $24\lambda^2$ when $\lambda$.</td>
+<td>preserved relation</td>
+</tr>
+<tr>
+<td>the precise bound includes two-loop terms and the gauge contributions. For the measured $m_h\simeq125$ GeV and $m_t\simeq173$ GeV the vacuum is near-critical (meta-stable) at one loop when extrapolated to high scales.</td>
+<td>preserved relation</td>
+</tr>
+</tbody>
+</table></div>
+<p>The qualifications are the same as in the full article: colour is not gauged, the dimension-four cut excludes higher-dimensional operators, the Standard Model parent is not edited, and the numerical values of the parameters are inputs rather than predictions.</p>
+<p>Kept in plain words, the content of this simplified article is the statement named in the title, with the same four connections, twelve species, one doublet, colour multiplicity three on quarks and seventeen parameters. The central relation, the counting of fields, and the deletion of the colour sector are stated once above and are not enlarged by the simplification. No new example, analogy or numerical claim is added here.</p>
+<p>For a check of the direction of the statements, read the full article's Calculation and Checks sections: the simplified version preserves the claim, the load-bearing ideas, the numbers and the qualifications, while omitting the explicit intermediate algebra, the longer tables and the cross-links. Where a symbol appeared in the full article, its plain-language gloss is the one given at first use above.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<p>The one-loop Higgs quartic beta function balances positive $\lambda^2$ against negative top-Yukawa terms. The negative top contribution drives the stability bound on $\lambda$ and $m_h$. The positive $\lambda^2$ contribution drives the triviality bound for a finite cutoff. The Higgs mass relation is $m_h^2=2\lambda v^2$. The top term carries colour multiplicity three but no gluon loop contributes.</p>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The Higgs quartic at one loop has stability and triviality bounds from $\beta_\lambda\propto 24\lambda^2-6y_t^4+$ gauge terms, with $m_h^2=2\lambda v^2$, no colour gauge term, and the measured masses near the metastability edge.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<p>It omits the explicit one-loop potential derivation, the detailed stability and triviality inequalities with logarithms and matching corrections, the two-loop caveat, the numerical metastability discussion, and the cross-links to the one-loop, symmetry-breaking and threshold articles.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

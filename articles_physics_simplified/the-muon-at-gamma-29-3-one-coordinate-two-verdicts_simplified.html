@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Muon at $\gamma=29.3$: One Coordinate, Two Verdicts__ (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. At the magic Lorentz factor the electric-field spin-precession term for a muon vanishes, so one coordinate measures the anomalous moment and yields…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-muon-at-math0-one-coordinate-two-verdicts-simplified"><strong>The Muon at $\gamma=29.3$: One Coordinate, Two Verdicts</strong> (simplified)</h1>
+<p>----&gt; <a href="../articles_physics/the-muon-at-gamma-29-3-one-coordinate-two-verdicts.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> At the magic Lorentz factor $\gamma=29.3$ the electric-field spin-precession term for a muon vanishes, so one coordinate $\omega_a=a_\mu eB/m_\mu$ measures the anomalous moment and yields two verdicts: agreement of the electroweak tree/loop structure and a loop-level precision tension, with no colour contribution.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<ol>
+<li><strong>Magic gamma:</strong> $1/(\gamma^2-1)=a_\mu$ gives $\gamma=\sqrt{1+1/a_\mu}\simeq29.3$ for $a_\mu\simeq1.1659\times10^{-3}$; the electric focusing term in the spin-precession formula vanishes.</li>
+<li><strong>One coordinate:</strong> $\omega_a=a_\mu eB/m_\mu$ measures $a_\mu$ directly in the storage ring; the Thomas half term is kinematic and cancels at the magic point.</li>
+<li><strong>Two verdicts:</strong> the measured $a_\mu$ agrees with the electroweak plus QED prediction at loop level (tree-level $g=2$), while the residual tension with the data-driven estimate is a precision hadronic-loop issue, not a tree-level failure.</li>
+<li><strong>Electroweak contribution:</strong> the weak $W,Z,h$ loops give a small one-loop correction to $a_\mu$; the Schwinger QED term dominates.</li>
+<li><strong>No colour loop:</strong> the model has no colour gauge sector, so QCD/hadronic contributions enter only through the low-energy effective description, not through gluon loops.</li>
+</ol>
+<h2 id="preserved-numbers-and-qualifications">Preserved Numbers and Qualifications</h2>
+<p>$\gamma=29.3$; $a_\mu\simeq1.1659\times10^{-3}$; tree-level $g=2$; $a_\mu$ is loop-induced; magic condition $1/(\gamma^2-1)=a_\mu$. Hadronic-loop contributions are not part of the model's colour sector, which does not exist.</p>
+<h2 id="worked-numbers-and-relations">Worked Numbers and Relations</h2>
+<p>The following relations are the exact ones preserved from the full article; they introduce no new claim and no rounded value.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>relation</th>
+<th>content</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>gauge content</td>
+<td>four connections $W^1,W^2,W^3,B$; twelve species; one doublet</td>
+</tr>
+<tr>
+<td>colour</td>
+<td>multiplicity $3$ on quark sums only; no colour connection</td>
+</tr>
+<tr>
+<td>parameter count</td>
+<td>$17=4+9+4$ in the broken basis</td>
+</tr>
+<tr>
+<td>for $a_\mu\simeq1.1659\times10^{-3}$, the electric focusing term proportional to $a_\mu-1/(\gamma^2-1)$ vanishes and the ring measures $\omega_a$ directly.</td>
+<td>preserved relation</td>
+</tr>
+<tr>
+<td>where the second term is the Thomas-precession/electric-field term. At $\gamma=29.3$ the bracket multiplying $\beta\times\mathbf E$ vanishes; the coordinate $\omega_a$ becomes a pure measurement of $a_\mu$ times the magnetic field.</td>
+<td>preserved relation</td>
+</tr>
+<tr>
+<td>The weak contribution to $a_\mu$ is a one-loop effect of the electroweak gauge bosons and the Higgs; in the Electroweak Model it is computable from the $W,Z,h$ couplings and is small compared with the QED Schwinger term $\alpha/(2\pi)$.</td>
+<td>preserved relation</td>
+</tr>
+</tbody>
+</table></div>
+<p>The qualifications are the same as in the full article: colour is not gauged, the dimension-four cut excludes higher-dimensional operators, the Standard Model parent is not edited, and the numerical values of the parameters are inputs rather than predictions.</p>
+<p>Kept in plain words, the content of this simplified article is the statement named in the title, with the same four connections, twelve species, one doublet, colour multiplicity three on quarks and seventeen parameters. The central relation, the counting of fields, and the deletion of the colour sector are stated once above and are not enlarged by the simplification. No new example, analogy or numerical claim is added here.</p>
+<p>For a check of the direction of the statements, read the full article's Calculation and Checks sections: the simplified version preserves the claim, the load-bearing ideas, the numbers and the qualifications, while omitting the explicit intermediate algebra, the longer tables and the cross-links. Where a symbol appeared in the full article, its plain-language gloss is the one given at first use above.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<p>At $\gamma=29.3$ the electric-field term in muon spin precession vanishes. The precession frequency then measures $a_\mu$ directly. The tree-level electroweak prediction is $g=2$, with the anomalous moment generated at loop level. The measured value tests the electroweak and QED loop structure, leaving a precision-level hadronic-loop tension. No colour loop contributes in this category.</p>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>At the magic $\gamma=29.3$ the muon spin-precession coordinate reduces to $\omega_a=a_\mu eB/m_\mu$, giving a loop-level test of the electroweak prediction with a precision hadronic tension and no colour contribution.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<p>It omits the full BMT spin-precession formula, the derivation of the magic condition, the interpretation of the two verdicts in detail, the weak-loop contribution structure, and the cross-links to the non-relativistic, nine-carrier and precision-fit articles.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

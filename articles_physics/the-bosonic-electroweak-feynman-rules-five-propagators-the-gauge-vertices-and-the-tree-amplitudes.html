@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Bosonic Electroweak Feynman Rules: Five Propagators, the Gauge Vertices and the Tree Amplitudes — Biquaternion Universe</title>
+  <meta name="description" content="We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-bosonic-electroweak-feynman-rules-five-propagators-the-gauge-vertices-and-the-tree-amplitudes"><strong>The Bosonic Electroweak Feynman Rules: Five Propagators, the Gauge Vertices and the Tree Amplitudes</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-bosonic-electroweak-feynman-rules-five-propagators-the-gauge-vertices-and-the-tree-amplitudes_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<p>We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives. The only gauge group is $\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$ with one scalar doublet; all fields in this category are bosonic.</p>
+<h2 id="introduction">Introduction</h2>
+<p><strong>The claim.</strong> The Feynman rules of the bosonic electroweak model are the five propagators of the quantised action plus the vertices obtained from the curvatures, the scalar kinetic term and the scalar potential. Every vertex is fixed by $g$, $g_{\mathrm Y}$, $v$ and $m_h$; there are no Yukawa vertices and no colour vertices.</p>
+<p><strong>The answer.</strong> The rules come from</p>
+<p>$$
+\mathcal L_{\mathrm{BE}}=-\frac14(F^a_{\mu\nu})^2-\frac14B_{\mu\nu}^2+(D_\mu H)^\dagger(D^\mu H)+\mu^2H^\dagger H-\lambda(H^\dagger H)^2
+$$</p>
+<p>in the broken basis, with $W^\pm,Z,A,h$ and the $R_\xi$ ghost/Goldstone fields.</p>
+<h2 id="the-five-propagators">The Five Propagators</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Particle</th>
+<th>Propagator in Feynman gauge</th>
+<th style="text-align: right;">Mass</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$W^\pm$</td>
+<td>$-i g_{\mu\nu}/(p^2-M_W^2+i\epsilon)$</td>
+<td style="text-align: right;">$M_W=gv/2$</td>
+</tr>
+<tr>
+<td>$Z$</td>
+<td>$-i g_{\mu\nu}/(p^2-M_Z^2+i\epsilon)$</td>
+<td style="text-align: right;">$M_Z=\sqrt{g^2+g_{\mathrm Y}^2}v/2$</td>
+</tr>
+<tr>
+<td>$\gamma$</td>
+<td>$-i g_{\mu\nu}/(p^2+i\epsilon)$</td>
+<td style="text-align: right;">$0$</td>
+</tr>
+<tr>
+<td>$h$</td>
+<td>$i/(p^2-m_h^2+i\epsilon)$</td>
+<td style="text-align: right;">$m_h$</td>
+</tr>
+<tr>
+<td>ghost / Goldstone</td>
+<td>$i/(p^2-\zeta M_{W,Z}^2+i\epsilon)$</td>
+<td style="text-align: right;">$\sqrt\zeta M_{W,Z}$</td>
+</tr>
+</tbody>
+</table></div>
+<p>In unitary gauge the $W$ and $Z$ numerators become $-i(g_{\mu\nu}-p_\mu p_\nu/M^2)$. The photon has only two physical polarisations, each massive vector three, the Higgs one: $12$ physical states. No spin-half propagator is present.</p>
+<h2 id="the-gauge-vertices">The Gauge Vertices</h2>
+<p>The curvatures produce the six gauge self-vertices:</p>
+<p>$$
+\begin{aligned}
+\gamma_\mu W^+_\nu W^-_\rho &amp;: \quad i e \bigl[g_{\mu\nu}(k_1-k_2)_\rho+\text{cyclic}\bigr],\\
+Z_\mu W^+_\nu W^-_\rho &amp;: \quad i g\cos\theta_W \bigl[g_{\mu\nu}(k_1-k_2)_\rho+\text{cyclic}\bigr],\\
+W^+_\mu W^-_\nu W^+_\rho W^-_\sigma &amp;: \quad -i g^2 [2g_{\mu\nu}g_{\rho\sigma}-g_{\mu\rho}g_{\nu\sigma}-g_{\mu\sigma}g_{\nu\rho}],\\
+W^+_\mu W^-_\nu A_\rho A_\sigma &amp;: \quad -i e^2 [\cdots],\\
+W^+_\mu W^-_\nu Z_\rho Z_\sigma &amp;: \quad -i g^2\cos^2\theta_W[\cdots],\\
+W^+_\mu W^-_\nu A_\rho Z_\sigma &amp;: \quad -i eg\cos\theta_W[\cdots],
+\end{aligned}
+$$</p>
+<p>with all momenta incoming and the quartic bracket as in <a href="the-gauge-self-interactions-of-the-bosonic-electroweak-model-two-triple-vertices-and-four-quartic-vertices.html">The Gauge Self-Interactions</a>. There is no $\gamma\gamma\gamma$, $\gamma\gamma Z$, $\gamma ZZ$ or $ZZZ$ tree vertex, and no three-$W$ vertex.</p>
+<h2 id="the-higgs-vertices">The Higgs Vertices</h2>
+<p>From the broken scalar and Higgs–vector terms:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Vertex</th>
+<th style="text-align: right;">Coefficient from the density</th>
+<th style="text-align: right;">Feynman rule factor</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$hW^+_\mu W^-_\nu$</td>
+<td style="text-align: right;">$2M_W^2/v$</td>
+<td style="text-align: right;">$i\,\delta_{\mu\nu}\,2M_W^2/v$</td>
+</tr>
+<tr>
+<td>$hZ_\mu Z_\nu$</td>
+<td style="text-align: right;">$M_Z^2/v$</td>
+<td style="text-align: right;">$i\,\delta_{\mu\nu}\,2M_Z^2/v$</td>
+</tr>
+<tr>
+<td>$h^2W^+_\mu W^-_\nu$</td>
+<td style="text-align: right;">$M_W^2/v^2$</td>
+<td style="text-align: right;">$i\,\delta_{\mu\nu}\,2M_W^2/v^2$</td>
+</tr>
+<tr>
+<td>$h^2Z_\mu Z_\nu$</td>
+<td style="text-align: right;">$M_Z^2/(2v^2)$</td>
+<td style="text-align: right;">$i\,\delta_{\mu\nu}\,2M_Z^2/v^2$</td>
+</tr>
+<tr>
+<td>$hhh$</td>
+<td style="text-align: right;">$-m_h^2/(2v)$</td>
+<td style="text-align: right;">$-i\,3m_h^2/v$</td>
+</tr>
+<tr>
+<td>$hhhh$</td>
+<td style="text-align: right;">$-m_h^2/(8v^2)$</td>
+<td style="text-align: right;">$-i\,3m_h^2/v^2$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The factors of two and six come from the symmetry factors of the identical fields; the density coefficients are the entries in the second column. The $h\gamma\gamma$ and $h\gamma Z$ vertices vanish at tree level; there is no $hZZZ$ or $hWWZ$ contact term at tree level in the broken basis.</p>
+<h2 id="ghost-and-goldstone-vertices">Ghost and Goldstone Vertices</h2>
+<p>In a covariant $R_\xi$ gauge the ghost fields $c^\pm,c^Z,c^A$ have interactions with the gauge bosons and the Goldstones, fixed by the BRST variation of the gauge-fixing functional. The charged Goldstones $G^\pm$ and neutral $G^0$ have couplings to $h$ and to the vectors proportional to their masses; in the unitary limit they decouple. The Goldstone equivalence theorem states that external longitudinal vector amplitudes equal the corresponding Goldstone amplitudes up to $O(M/E)$.</p>
+<p>The ghost and Goldstone rules are not new parameters; they are determined by the same $g$, $g_{\mathrm Y}$ and $\zeta$. No ghost has a physical asymptotic state.</p>
+<h2 id="the-tree-amplitudes">The Tree Amplitudes</h2>
+<p>With these rules the principal tree amplitudes are:</p>
+<ol>
+<li><strong>$h\to W^+W^-$ and $h\to ZZ$:</strong> from the $hVV$ vertices; the decay rate is proportional to $m_h^3(1-4M_V^2/m_h^2+\cdots)/v^2$ for each channel, up to identical-final-state factors.</li>
+<li><strong>$h\to hh$:</strong> from the $hhh$ vertex.</li>
+<li><strong>$W^+W^-\to W^+W^-$:</strong> contact quartic plus $\gamma,Z$ exchange plus $h$ exchange. The high-energy growth cancels; without the Higgs exchange the amplitude would violate unitarity around $\sqrt{s}\sim4\pi v$.</li>
+<li><strong>$W^\pm\gamma\to W^\pm\gamma$ and $W^+W^-\to Z\gamma$:</strong> from the $\gamma WW$/$ZWW$ and quartic vertices.</li>
+<li><strong>$h\gamma\to h\gamma$</strong> through a $W$ loop at one loop, not a tree process.</li>
+</ol>
+<p>All amplitudes are independent of $\zeta$. There is no fermionic tree amplitude and no colour factor.</p>
+<h2 id="deriving-the-rules-from-the-broken-action">Deriving the Rules from the Broken Action</h2>
+<p>The Feynman rules are read from the broken-phase density</p>
+<p>$$
+\mathcal L_{\mathrm{BE,br}}
+=-\frac12W^+_{\mu\nu}W^{-\mu\nu}
+-\frac14Z_{\mu\nu}Z^{\mu\nu}
+-\frac14F_{\mu\nu}F^{\mu\nu}
++M_W^2W^+_\mu W^{-\mu}
++\frac12M_Z^2Z_\mu Z^\mu
++\frac12\partial_\mu h\,\partial^\mu h-\frac12m_h^2h^2
+$$</p>
+<p>plus the Higgs–vector terms</p>
+<p>$$
+\frac{2M_W^2}{v}hW^+_\mu W^{-\mu}+\frac{M_Z^2}{v}hZ_\mu Z^\mu
++\frac{M_W^2}{v^2}h^2W^+_\mu W^{-\mu}+\frac{M_Z^2}{2v^2}h^2Z_\mu Z^\mu
+$$</p>
+<p>and the Higgs self-terms</p>
+<p>$$
+-\frac{m_h^2}{2v}h^3-\frac{m_h^2}{8v^2}h^4,
+$$</p>
+<p>together with the gauge-fixing and ghost terms. The cubic and quartic gauge vertices are contained in the three curvature terms: expanding $W^+_{\mu\nu}W^{-\mu\nu}$ gives the $\gamma W^+W^-$ and $ZW^+W^-$ triples and the four-vector contacts; expanding $Z_{\mu\nu}Z^{\mu\nu}$ and $F_{\mu\nu}F^{\mu\nu}$ gives the remaining contacts and mixed terms. The photon curvature is abelian and has no photon self-interaction.</p>
+<p>The propagator table in Feynman gauge $\xi=1$ is:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Propagator</th>
+<th style="text-align: right;">Mass</th>
+<th style="text-align: right;">Physical polarisations</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$W^\pm_\mu$</td>
+<td>$-i g_{\mu\nu}/(p^2-M_W^2+i\epsilon)$</td>
+<td style="text-align: right;">$M_W=gv/2$</td>
+<td style="text-align: right;">$3$</td>
+</tr>
+<tr>
+<td>$Z_\mu$</td>
+<td>$-i g_{\mu\nu}/(p^2-M_Z^2+i\epsilon)$</td>
+<td style="text-align: right;">$M_Z=\sqrt{g^2+g_{\mathrm Y}^2}v/2$</td>
+<td style="text-align: right;">$3$</td>
+</tr>
+<tr>
+<td>$A_\mu$</td>
+<td>$-i g_{\mu\nu}/(p^2+i\epsilon)$</td>
+<td style="text-align: right;">$0$</td>
+<td style="text-align: right;">$2$</td>
+</tr>
+<tr>
+<td>$h$</td>
+<td>$i/(p^2-m_h^2+i\epsilon)$</td>
+<td style="text-align: right;">$m_h$</td>
+<td style="text-align: right;">$1$</td>
+</tr>
+<tr>
+<td>$G^\pm,G^0$</td>
+<td>$i/(p^2-\xi M_{W,Z}^2+i\epsilon)$</td>
+<td style="text-align: right;">$\sqrt{\xi}M_{W,Z}$</td>
+<td style="text-align: right;">unphysical</td>
+</tr>
+<tr>
+<td>$c^\pm,c^Z,c^A$</td>
+<td>$i/(p^2-\xi M_{W,Z}^2+i\epsilon)$</td>
+<td style="text-align: right;">$\sqrt{\xi}M_{W,Z}$ or $0$</td>
+<td style="text-align: right;">unphysical</td>
+</tr>
+</tbody>
+</table></div>
+<p>The five propagator types are massive vector ($W^\pm,Z$), photon, Goldstone, ghost and physical scalar; the table separates the field realisations for clarity. In unitary gauge $\xi\to\infty$ the massive-vector numerator becomes $-i(g_{\mu\nu}-p_\mu p_\nu/M^2)$ and the Goldstones and ghosts decouple. The physical count is $3+3+3+2+1=12$; no spin-half propagator is present.</p>
+<h2 id="the-gauge-vertices_1">The Gauge Vertices</h2>
+<p>The two triple vertices are</p>
+<p>$$
+\Gamma_{\gamma WW}^{\mu\nu\rho}
+=ie\left[g^{\mu\nu}(k_1-k_2)^\rho+g^{\nu\rho}(k_2-k_3)^\mu+g^{\rho\mu}(k_3-k_1)^\nu\right],
+$$</p>
+<p>$$
+\Gamma_{ZWW}^{\mu\nu\rho}
+=ig\cos\theta_W\left[g^{\mu\nu}(k_1-k_2)^\rho+g^{\nu\rho}(k_2-k_3)^\mu+g^{\rho\mu}(k_3-k_1)^\nu\right],
+$$</p>
+<p>with all momenta incoming and the $W$ lines carrying charge signs. The ratio is $\cot\theta_W$. There is no $\gamma\gamma\gamma$, $\gamma\gamma Z$, $\gamma ZZ$ or $ZZZ$ tree vertex and no three-$W$ vertex; the neutral triple vertices vanish because the unbroken gauge algebra has no antisymmetric triple with repeated neutral generator, and the three-$W$ vertex is forbidden by electric charge conservation.</p>
+<p>The four quartic vertices share the tensor bracket</p>
+<p>$$
+\Gamma_{4V}^{\mu\nu\rho\sigma}
+=-i\,c_{4V}\left[2g^{\mu\nu}g^{\rho\sigma}-g^{\mu\rho}g^{\nu\sigma}-g^{\mu\sigma}g^{\nu\rho}\right],
+$$</p>
+<p>with coefficients</p>
+<p>$$
+c_{W^+W^-W^+W^-}=g^2,\quad
+c_{W^+W^-AA}=e^2,\quad
+c_{W^+W^-ZZ}=g^2\cos^2\theta_W,\quad
+c_{W^+W^-AZ}=eg\cos\theta_W .
+$$</p>
+<p>The geometric-mean relation $c_{WWAA}c_{WWZZ}=c_{WWAZ}^2$ holds identically. The four coefficients are fixed by the two gauge couplings; no independent quartic coupling exists.</p>
+<h2 id="the-higgs-and-higgsvector-vertices">The Higgs and Higgs–Vector Vertices</h2>
+<p>The Higgs–vector and Higgs self-vertices are obtained by differentiating the broken density with respect to the fields; the symmetry factors from identical fields are included in the Feynman rule:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Vertex</th>
+<th style="text-align: right;">Density coefficient</th>
+<th style="text-align: right;">Feynman rule</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$hW^+_\mu W^-_\nu$</td>
+<td style="text-align: right;">$2M_W^2/v$</td>
+<td style="text-align: right;">$i\,\delta_{\mu\nu}\,2M_W^2/v$</td>
+</tr>
+<tr>
+<td>$hZ_\mu Z_\nu$</td>
+<td style="text-align: right;">$M_Z^2/v$</td>
+<td style="text-align: right;">$i\,\delta_{\mu\nu}\,2M_Z^2/v$</td>
+</tr>
+<tr>
+<td>$h^2W^+_\mu W^-_\nu$</td>
+<td style="text-align: right;">$M_W^2/v^2$</td>
+<td style="text-align: right;">$i\,\delta_{\mu\nu}\,2M_W^2/v^2$</td>
+</tr>
+<tr>
+<td>$h^2Z_\mu Z_\nu$</td>
+<td style="text-align: right;">$M_Z^2/(2v^2)$</td>
+<td style="text-align: right;">$i\,\delta_{\mu\nu}\,2M_Z^2/v^2$</td>
+</tr>
+<tr>
+<td>$hhh$</td>
+<td style="text-align: right;">$-m_h^2/(2v)$</td>
+<td style="text-align: right;">$-i\,3m_h^2/v$</td>
+</tr>
+<tr>
+<td>$hhhh$</td>
+<td style="text-align: right;">$-m_h^2/(8v^2)$</td>
+<td style="text-align: right;">$-i\,3m_h^2/v^2$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The factors are $2!$ for two identical $Z$ fields and for two identical $h$ fields, and $3!$ or $4!$ for the Higgs self-vertices. The $hW^+W^-$ vertex has no $2!$ because $W^+$ and $W^-$ are distinct fields. The $h\gamma\gamma$ and $h\gamma Z$ vertices vanish at tree level; there is no $hWWZ$ or $hZZZ$ contact term because the scalar kinetic term is quadratic in the gauge fields. In the unitary gauge the Goldstone vertices are absent; in a general $R_\xi$ gauge the Goldstone and ghost vertices are fixed by the gauge-fixing functional and the BRST variation, with no new parameter beyond $g,g_{\mathrm Y},\xi$.</p>
+<h2 id="ghost-and-goldstone-vertices-and-the-equivalence-theorem">Ghost and Goldstone Vertices and the Equivalence Theorem</h2>
+<p>In a covariant $R_\xi$ gauge the ghost fields $c^\pm,c^Z,c^A$ have interactions with the gauge bosons and Goldstones determined by the BRST variation of the gauge-fixing functional. The charged Goldstones $G^\pm$ and the neutral Goldstone $G^0$ have derivative couplings to the gauge bosons and couplings to the Higgs proportional to their masses; in the unitary limit they decouple. The ghost–gauge and ghost–Goldstone vertices are required for the cancellation of gauge-dependent terms in loops. The photon ghost is free and decouples. The Goldstone equivalence theorem states that amplitudes with external longitudinal massive vectors equal the amplitudes with external Goldstones up to corrections of order $M_V/E$; this is a consequence of the BRST structure and provides a check on the high-energy behaviour of the gauge amplitudes.</p>
+<p>The ghost and Goldstone rules are not new interactions of the classical model; they are the gauge-fixing sector required for a local quantum action. They carry the gauge parameter $\xi$, but physical amplitudes are independent of $\xi$ by the Slavnov–Taylor identity. No ghost or Goldstone appears as an asymptotic physical state.</p>
+<h2 id="tree-amplitudes-from-the-rules">Tree Amplitudes from the Rules</h2>
+<p>The principal tree amplitudes are:</p>
+<ol>
+<li><strong>$h\to W^+W^-$ and $h\to ZZ$.</strong> The amplitude is the contraction of the $hVV$ Feynman rule with the two polarisation vectors. The partial widths are proportional to $m_h^3/v^2$ times the phase-space factors; the $h\to\gamma\gamma$ channel is absent at tree level.</li>
+<li><strong>$h\to hh$.</strong> The amplitude is the $hhh$ vertex $-i\,3m_h^2/v$; the partial width is proportional to $m_h^3/v^2$.</li>
+<li><strong>$W^+W^-\to W^+W^-$ and $ZZ\to ZZ$.</strong> The contact quartic, gauge exchange and Higgs exchange diagrams combine. The high-energy growth cancels in the physical longitudinal amplitudes; without the Higgs exchange the amplitude would grow as $E^2/v^2$ and violate unitarity around $\sqrt{s}\sim4\pi v$.</li>
+<li><strong>$W^\pm\gamma\to W^\pm\gamma$ and $W^+W^-\to Z\gamma$.</strong> These use the triple gauge vertices and the quartic vertices $W^+W^-AA$ and $W^+W^-AZ$.</li>
+<li><strong>$h\to\gamma\gamma$ and $h\gamma\to h\gamma$.</strong> These vanish at tree level and arise at one loop through a charged $W$ loop; there is no top-quark or other charged fermion loop in this category.</li>
+</ol>
+<p>All amplitudes are independent of $\xi$; there is no spin-half amplitude, no Yukawa vertex and no colour factor. The decay channels into spin-half pairs that exist in the parent are absent because the corresponding fields and couplings are deleted.</p>
+<h2 id="checks-on-the-feynman-rules">Checks on the Feynman Rules</h2>
+<p>First, five propagator types with masses $M_W$, $M_Z$, $0$, $m_h$ and $\xi$-dependent Goldstone/ghost masses. Second, six gauge self-vertices: two triples and four quartics. Third, the Higgs vertices have coefficients fixed by $M_W$, $M_Z$, $m_h$ and $v$, with the correct symmetry factors for identical fields. Fourth, no tree-level $h\gamma\gamma$, $h\gamma Z$ or neutral triple gauge vertex. Fifth, the ghost and Goldstone rules are fixed by gauge fixing and contain no new parameter. Sixth, there is no Yukawa, colour or mixing vertex. Seventh, the tree amplitudes are the bosonic Higgs decays, Higgs self-coupling, vector scattering and vector-photon processes. These checks verify that the rules are the exact expansion of the broken action and that the physical content is the twelve bosonic states.</p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li>Five propagator types; $M_W$, $M_Z$, $m_h$ fixed by four parameters.</li>
+<li>Six gauge self-vertices (two triple, four quartic) as in the curvatures.</li>
+<li>Higgs–vector and Higgs self-vertices with coefficients fixed by $M_W$, $M_Z$, $m_h$, $v$.</li>
+<li>No tree-level $h\gamma\gamma$, $h\gamma Z$ or neutral triple gauge vertex.</li>
+<li>Ghost and Goldstone rules fixed by gauge fixing; no new parameter.</li>
+<li>No Yukawa, colour or mixing vertex.</li>
+<li>Tree amplitudes: Higgs decays, Higgs self-coupling, vector scattering and vector-photon processes.</li>
+</ol>
+<h2 id="summary">Summary</h2>
+<p>The bosonic electroweak Feynman rules consist of five propagator types and the vertices of the gauge curvatures, scalar kinetic term and scalar potential. The gauge vertices are the two triples and four quartics; the Higgs vertices are the two $hVV$, two $h^2VV$, $hhh$ and $hhhh$ couplings.</p>
+<p>There are no Yukawa, colour or mixing vertices, and no tree-level $h\gamma\gamma$ or neutral triple gauge coupling. The ghost and Goldstone rules are fixed by gauge fixing and cancel in physical amplitudes.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$M_W,M_Z,m_h$</td>
+<td>Masses</td>
+</tr>
+<tr>
+<td>$g,e,\theta_W$</td>
+<td>Gauge couplings</td>
+</tr>
+<tr>
+<td>$h$</td>
+<td>Physical scalar</td>
+</tr>
+<tr>
+<td>$G^\pm,G^0$</td>
+<td>Goldstones</td>
+</tr>
+<tr>
+<td>$c^\pm,c^Z,c^A$</td>
+<td>Ghosts</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-chain-of-the-bosonic-electroweak-model-the-generating-functional-the-propagators-and-the-tree-level-amplitudes.html">The Chain of the Bosonic Electroweak Model</a>. The amplitudes built from these rules.</li>
+<li><a href="the-gauge-self-interactions-of-the-bosonic-electroweak-model-two-triple-vertices-and-four-quartic-vertices.html">The Gauge Self-Interactions</a>. The gauge vertices in detail.</li>
+<li><a href="the-complete-lagrangian-density-of-the-bosonic-electroweak-model.html">The Complete Lagrangian Density of the Bosonic Electroweak Model</a>. The source of the rules.</li>
+<li><a href="the-electroweak-feynman-rules-three-propagators-the-charged-and-neutral-vertices-and-the-tree-amplitudes.html">The Electroweak Feynman Rules</a>. The parent rules including spin-half lines.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

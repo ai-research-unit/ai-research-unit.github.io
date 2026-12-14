@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Electroweak Precision Fit: Three Inputs, the Observables and the Constraint on New Content__ (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The electroweak precision fit takes three inputs ( ) and predicts,, partial widths and asymmetries through loop corrections, constraining new…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-electroweak-precision-fit-three-inputs-the-observables-and-the-constraint-on-new-content-simplified"><strong>The Electroweak Precision Fit: Three Inputs, the Observables and the Constraint on New Content</strong> (simplified)</h1>
+<p>----&gt; <a href="../articles_physics/the-electroweak-precision-fit-three-inputs-the-observables-and-the-constraint-on-new-content.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The electroweak precision fit takes three inputs ($\alpha,G_F,M_Z$) and predicts $M_W$, $\sin^2\theta_{\mathrm{eff}}$, $Z$ partial widths and asymmetries through loop corrections $\Delta r,S,T,U$, constraining new content at the per-mille level, with colour multiplicity three in quark loops and no colour gauge corrections.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<ol>
+<li><strong>Three inputs:</strong> $\alpha$, $G_F$, $M_Z$ (or $g,g_{\mathrm Y},v$); tree-level relations $M_W=M_Z\cos\theta_W$, $s_W^2=\frac12(1-\sqrt{1-4\pi\alpha/(\sqrt2 G_FM_Z^2)})$, $G_F/\sqrt2=1/(2v^2)$.</li>
+<li><strong>Predictions:</strong> $M_W$, $\sin^2\theta_{\mathrm{eff}}^{\mathrm{lep}}$, $Z$ partial widths and total width, $R_\ell$, forward–backward asymmetries $A_{FB}$, lepton asymmetry $A_\ell$; top and Higgs masses enter through loops.</li>
+<li><strong>Oblique parameters:</strong> $S,T,U$ encode gauge self-energy corrections; the minimal model is consistent with $S\approx T\approx0$ including loop corrections.</li>
+<li><strong>Constraint on new content:</strong> extra chiral matter, a fourth generation or a second doublet shift $S,T,U$ and the $Z$ widths and are constrained at per-mille level; hadronic contributions enter only through low-energy effective couplings.</li>
+<li><strong>No colour loop:</strong> model loops contain the twelve species with colour multiplicity three on quarks but no gluon; there is no $g_s$ correction to the precision observables.</li>
+</ol>
+<h2 id="preserved-numbers-and-qualifications">Preserved Numbers and Qualifications</h2>
+<p>Three inputs ($\alpha,G_F,M_Z$); minimal content $17$ parameters; colour multiplicity three in quark loops; observables $M_W,\sin^2\theta_{\mathrm{eff}},\Gamma_Z,R_\ell,A_{FB},A_\ell$; oblique parameters $S,T,U$; no colour gauge boson. Exact central values depend on hadronic inputs and reference $m_t,m_h$.</p>
+<h2 id="worked-numbers-and-relations">Worked Numbers and Relations</h2>
+<p>The following relations are the exact ones preserved from the full article; they introduce no new claim and no rounded value.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>relation</th>
+<th>content</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>gauge content</td>
+<td>four connections $W^1,W^2,W^3,B$; twelve species; one doublet</td>
+</tr>
+<tr>
+<td>colour</td>
+<td>multiplicity $3$ on quark sums only; no colour connection</td>
+</tr>
+<tr>
+<td>parameter count</td>
+<td>$17=4+9+4$ in the broken basis</td>
+</tr>
+<tr>
+<td>at tree level $M_W=M_Z\cos\theta_W$ and $G_F/\sqrt2=g^2/(8M_W^2)=1/(2v^2)$; the loop corrections are summarized by $\Delta r$ and the oblique parameters $S,T,U$.</td>
+<td>preserved relation</td>
+</tr>
+<tr>
+<td>The three input parameters are chosen among the most precisely measured electroweak quantities: $\alpha^{-1}\simeq137.036$, $G_F\simeq1.1664\times10^{-5}\,\mathrm{GeV}^{-2}$ and $M_Z\simeq91.1876$ GeV. From them the tree-level predictions are</td>
+<td>preserved relation</td>
+</tr>
+<tr>
+<td>with the loop corrections replacing the tree relation by $M_W^2 = \rho M_Z^2\cos^2\theta_W$ and a shifted $\sin^2\theta_{\mathrm{eff}}$. The $Z$ couplings to fermions are $g_V^f=T_3^f-2Q_f s_{\mathrm{eff}}^2$ and $g_A^f=T_3^f$, and the observables are the partial widths $\Gamma_f$, the total width $\Gamma_Z$, the hadronic cross section $R_\ell$ and the asymm.</td>
+<td>preserved relation</td>
+</tr>
+</tbody>
+</table></div>
+<p>The qualifications are the same as in the full article: colour is not gauged, the dimension-four cut excludes higher-dimensional operators, the Standard Model parent is not edited, and the numerical values of the parameters are inputs rather than predictions.</p>
+<p>Kept in plain words, the content of this simplified article is the statement named in the title, with the same four connections, twelve species, one doublet, colour multiplicity three on quarks and seventeen parameters. The central relation, the counting of fields, and the deletion of the colour sector are stated once above and are not enlarged by the simplification. No new example, analogy or numerical claim is added here.</p>
+<p>For a check of the direction of the statements, read the full article's Calculation and Checks sections: the simplified version preserves the claim, the load-bearing ideas, the numbers and the qualifications, while omitting the explicit intermediate algebra, the longer tables and the cross-links. Where a symbol appeared in the full article, its plain-language gloss is the one given at first use above.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<p>The precision fit uses $\alpha$, $G_F$ and $M_Z$ as inputs. It predicts $M_W$, the effective weak angle and the $Z$-pole observables. Loop corrections are summarized by $\Delta r$ and the oblique parameters $S,T,U$. Quark loops carry colour multiplicity three but no colour gauge boson contributes. The fit constrains additional chiral matter, a fourth generation or a second doublet.</p>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The electroweak precision fit takes $\alpha,G_F,M_Z$ and predicts $M_W$, weak-angle and $Z$-pole observables via $\Delta r,S,T,U$, constraining new content with quark colour multiplicity three and no colour gauge corrections.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<p>It omits the explicit input values, the tree-level mixing-angle and width formulas, the $Z$-coupling and asymmetry definitions, the oblique-parameter expressions, the detailed new-physics constraints, and the cross-links to the running-angle, threshold and deformation articles.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

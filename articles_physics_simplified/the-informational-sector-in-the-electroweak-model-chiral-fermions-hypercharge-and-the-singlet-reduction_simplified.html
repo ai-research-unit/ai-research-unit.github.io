@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Informational Sector in the Electroweak Model: Chiral Fermions, Hypercharge and the Singlet Reduction__ (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The informational sector is the gauge-singlet subspace of the chiral fermion, scalar and gauge tensor product; hypercharge and isospin constraints…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-informational-sector-in-the-electroweak-model-chiral-fermions-hypercharge-and-the-singlet-reduction-simplified"><strong>The Informational Sector in the Electroweak Model: Chiral Fermions, Hypercharge and the Singlet Reduction</strong> (simplified)</h1>
+<p>----&gt; <a href="../articles_physics/the-informational-sector-in-the-electroweak-model-chiral-fermions-hypercharge-and-the-singlet-reduction.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The informational sector is the gauge-singlet subspace of the chiral fermion, scalar and gauge tensor product; hypercharge and isospin constraints perform the singlet reduction, and colour multiplicity three contributes only a degeneracy factor $3$ and possible $\ln3$ entropy, with no colour entanglement.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<ol>
+<li><strong>Chiral content:</strong> twelve fermion species in five Weyl multiplets per generation ($Q_L,u_R^c,d_R^c,L_L,e_R^c$), colour multiplicity three on quarks; gauge group $\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$.</li>
+<li><strong>Gauge constraints:</strong> physical states are singlets under total $Q=T^3+Y$ and under the broken isospin generators; the singlet reduction keeps the invariant component of each tensor product.</li>
+<li><strong>Hypercharge condition:</strong> $\sum_iY_i n_i=0$; $\mathbf2\otimes\mathbf2=\mathbf1\oplus\mathbf3$ leaves one singlet for a doublet pair.</li>
+<li><strong>Colour degeneracy:</strong> three identical copies give $\rho=\rho_{\mathrm{colour}}\otimes\rho_{\mathrm{ew}}$ with no colour interaction; tracing colour adds $N_q\ln3$ entropy but no colour entanglement.</li>
+<li><strong>Physical counting:</strong> singlet reduction leaves $12$ bosonic and $90$ fermionic degrees with the $7/8$ weight; no colour gauge entanglement or colour singlet sector exists.</li>
+</ol>
+<h2 id="preserved-numbers-and-qualifications">Preserved Numbers and Qualifications</h2>
+<p>Twelve fermion species, colour multiplicity three, one scalar doublet, four gauge connections. Gauge-singlet conditions: one electric charge and one isospin. Colour entropy is $\ln3$ per traced quark copy; no colour interaction or colour entanglement.</p>
+<h2 id="worked-numbers-and-relations">Worked Numbers and Relations</h2>
+<p>The following relations are the exact ones preserved from the full article; they introduce no new claim and no rounded value.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>relation</th>
+<th>content</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>gauge content</td>
+<td>four connections $W^1,W^2,W^3,B$; twelve species; one doublet</td>
+</tr>
+<tr>
+<td>colour</td>
+<td>multiplicity $3$ on quark sums only; no colour connection</td>
+</tr>
+<tr>
+<td>parameter count</td>
+<td>$17=4+9+4$ in the broken basis</td>
+</tr>
+<tr>
+<td>the singlet reduction removes one gauge generator (the unbroken electric charge) and two broken generators (eaten Goldstones), leaving the $3$ massive directions as constraints on the physical states in the unbroken description.</td>
+<td>preserved relation</td>
+</tr>
+<tr>
+<td>The twelve fermion species sit in five Weyl multiplets per generation: $Q_L=(3,2)_{1/6}$, $u_R^c=(\bar3,1)_{2/3}$, $d_R^c=(\bar3,1)_{-1/3}$, $L_L=(1,2)_{-1/2}$, $e_R^c=(1,1)_{-1}$. The colour multiplicity is three identical copies; it is not a gauge factor.</td>
+<td>preserved relation</td>
+</tr>
+<tr>
+<td>The gauge-invariant states are obtained by imposing the Gauss-law constraint on the total charge. For a state with $n$ species, the hypercharge constraint is $\sum_i Y_i n_i=0$ and the isospin constraint $\sum_i T^3_i n_i=0$ (with the appropriate signs for antiparticles and for the $L/R$ chirality).</td>
+<td>preserved relation</td>
+</tr>
+</tbody>
+</table></div>
+<p>The qualifications are the same as in the full article: colour is not gauged, the dimension-four cut excludes higher-dimensional operators, the Standard Model parent is not edited, and the numerical values of the parameters are inputs rather than predictions.</p>
+<p>Kept in plain words, the content of this simplified article is the statement named in the title, with the same four connections, twelve species, one doublet, colour multiplicity three on quarks and seventeen parameters. The central relation, the counting of fields, and the deletion of the colour sector are stated once above and are not enlarged by the simplification. No new example, analogy or numerical claim is added here.</p>
+<p>For a check of the direction of the statements, read the full article's Calculation and Checks sections: the simplified version preserves the claim, the load-bearing ideas, the numbers and the qualifications, while omitting the explicit intermediate algebra, the longer tables and the cross-links. Where a symbol appeared in the full article, its plain-language gloss is the one given at first use above.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<p>The informational sector is the gauge-invariant subspace of the electroweak Hilbert space. Chiral fermions carry $\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$ representations with colour multiplicity three. Physical states satisfy the total hypercharge and isospin singlet conditions. The singlet reduction leaves the physical polarisations and singlet density matrix. Colour contributes only a factor three and $\ln3$ degeneracy entropy, not entanglement.</p>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The electroweak informational sector is the gauge-singlet subspace of twelve chiral species and one doublet, with hypercharge and isospin singlet reduction and colour multiplicity acting only as a degeneracy factor.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<p>It omits the detailed multiplet assignment, the explicit singlet-counting formula, the reduced-density-matrix and entanglement-entropy discussion, the physical degree count and the cross-links to the chiral-content, thermodynamics and hypercharge articles.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

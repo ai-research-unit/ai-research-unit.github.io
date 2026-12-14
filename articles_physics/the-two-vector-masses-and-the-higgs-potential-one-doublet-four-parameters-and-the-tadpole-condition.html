@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Two Vector Masses and the Higgs Potential: One Doublet, Four Parameters and the Tadpole Condition — Biquaternion Universe</title>
+  <meta name="description" content="We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-two-vector-masses-and-the-higgs-potential-one-doublet-four-parameters-and-the-tadpole-condition"><strong>The Two Vector Masses and the Higgs Potential: One Doublet, Four Parameters and the Tadpole Condition</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-two-vector-masses-and-the-higgs-potential-one-doublet-four-parameters-and-the-tadpole-condition_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<p>We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives. The only gauge group is $\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$ with one scalar doublet; all fields in this category are bosonic.</p>
+<h2 id="introduction">Introduction</h2>
+<p><strong>The claim.</strong> One complex scalar doublet breaks $\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$ to $\mathrm{U}(1)_{\mathrm{em}}$ and gives masses to three vector fields while leaving the photon massless. The bosonic electroweak model has four parameters, and the tadpole condition removes the would-be linear term in the physical Higgs field.</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;
+V(H)=-\mu^2H^\dagger H+\lambda(H^\dagger H)^2,\quad
+v^2=\frac{\mu^2}{\lambda},\quad
+m_h^2=2\lambda v^2,\quad
+\lambda=\frac{m_h^2}{2v^2};\qquad
+M_W=\frac{gv}{2},\quad
+M_Z=\frac{\sqrt{g^2+g_{\mathrm Y}^2}\,v}{2},\quad
+M_A=0\;}
+$$</p>
+<p>The four parameters are $(g,g_{\mathrm Y},v,m_h)$, or equivalently $(e,\theta_W,v,m_h)$. The vector masses are not independent parameters.</p>
+<h2 id="the-potential-and-its-minimum">The Potential and Its Minimum</h2>
+<p>With $H^\dagger H=\rho^2$, the potential is</p>
+<p>$$
+V(\rho)=-\mu^2\rho^2+\lambda\rho^4 .
+$$</p>
+<p>For $\mu^2&gt;0$ and $\lambda&gt;0$ the minimum is at $\rho^2=v^2/2$ (when the doublet is normalized so that the vacuum is $H_0=(0,v/\sqrt2)^T$), where</p>
+<p>$$
+\left.\frac{\partial V}{\partial\rho}\right|_{v/\sqrt2}=0
+\quad\Longrightarrow\quad
+v^2=\frac{\mu^2}{\lambda}.
+$$</p>
+<p>The value at the minimum is $V_0=-\mu^4/(4\lambda)=-\lambda v^4/4$, the cosmological term of the sector. Its sign is not a prediction of the model; the vacuum energy is a separate gravitational input in the parent.</p>
+<h2 id="the-tadpole-condition">The Tadpole Condition</h2>
+<p>Expand around the vacuum in the unitary chart,</p>
+<p>$$
+H=\begin{pmatrix}0\\ \dfrac{v+h}{\sqrt2}\end{pmatrix}.
+$$</p>
+<p>Then</p>
+<p>$$
+H^\dagger H=\frac{(v+h)^2}{2},
+\qquad
+V(h)=-\frac{\mu^2(v+h)^2}{2}+\frac{\lambda(v+h)^4}{4}.
+$$</p>
+<p>The linear term is</p>
+<p>$$
+\left.\frac{\partial V}{\partial h}\right|_{h=0}
+=-\mu^2v+\lambda v^3=v(-\mu^2+\lambda v^2)=0
+\quad\Longleftrightarrow\quad v^2=\frac{\mu^2}{\lambda}.
+$$</p>
+<p>That is the tadpole condition: the same equation that locates the minimum removes the term linear in $h$. The quadratic term is</p>
+<p>$$
+\frac12\left.\frac{\partial^2V}{\partial h^2}\right|_{h=0}h^2
+=\frac12(2\lambda v^2)h^2=\frac12m_h^2h^2,
+\qquad
+m_h^2=2\lambda v^2 .
+$$</p>
+<p>The cubic and quartic terms are fixed by the same two parameters:</p>
+<p>$$
+V(h)\supset \frac{m_h^2}{2v}h^3+\frac{m_h^2}{8v^2}h^4
+$$</p>
+<p>with the sign convention of the broken Lagrangian.</p>
+<h2 id="the-vector-mass-matrix">The Vector Mass Matrix</h2>
+<p>The scalar kinetic term evaluated on the vacuum gives</p>
+<p>$$
+(D_\mu H_0)^\dagger(D^\mu H_0)
+=\frac{v^2}{8}\left[g^2\bigl((W^1_\mu)^2+(W^2_\mu)^2\bigr)+(gW^3_\mu-g_{\mathrm Y}B_\mu)^2\right].
+$$</p>
+<p>In the charged basis $W^\pm=(W^1\mp iW^2)/\sqrt2$ this gives</p>
+<p>$$
+M_W^2W^+_\mu W^{-\mu},\qquad M_W=\frac{gv}{2}.
+$$</p>
+<p>In the neutral basis the $(W^3,B)$ mass matrix is</p>
+<p>$$
+\frac{v^2}{4}
+\begin{pmatrix} g^2 &amp; -gg_{\mathrm Y}\\ -gg_{\mathrm Y} &amp; g_{\mathrm Y}^2\end{pmatrix},
+$$</p>
+<p>with eigenvalues $0$ and $(g^2+g_{\mathrm Y}^2)v^2/4$. The massless eigenvector is the photon $A_\mu$; the massive one is $Z_\mu$ with</p>
+<p>$$
+M_Z=\frac{\sqrt{g^2+g_{\mathrm Y}^2}\,v}{2},
+\qquad
+\frac{M_Z}{M_W}=\frac{1}{\cos\theta_W},
+\qquad
+\rho\equiv\frac{M_W^2}{M_Z^2\cos^2\theta_W}=1 .
+$$</p>
+<p>The angle is fixed by the couplings:</p>
+<p>$$
+\cos\theta_W=\frac{g}{\sqrt{g^2+g_{\mathrm Y}^2}},
+\qquad
+\sin\theta_W=\frac{g_{\mathrm Y}}{\sqrt{g^2+g_{\mathrm Y}^2}},
+\qquad
+e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W .
+$$</p>
+<h2 id="the-four-parameters">The Four Parameters</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Parameter set</th>
+<th>Members</th>
+<th>Derivation</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Symmetric</td>
+<td>$g$, $g_{\mathrm Y}$, $v$, $m_h$</td>
+<td>$g$, $g_{\mathrm Y}$ from curvature and covariant derivative; $v$ from the minimum; $m_h$ from the radial curvature</td>
+</tr>
+<tr>
+<td>Broken</td>
+<td>$e$, $\theta_W$, $v$, $m_h$</td>
+<td>$e=g\sin\theta_W$, $\tan\theta_W=g_{\mathrm Y}/g$</td>
+</tr>
+<tr>
+<td>Derived</td>
+<td>$M_W$, $M_Z$, $\lambda$, all Higgs couplings</td>
+<td>$M_W=gv/2$, $M_Z=M_W/\cos\theta_W$, $\lambda=m_h^2/(2v^2)$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The number is four, not five: the vector masses do not add parameters because they are fixed by $g$, $g_{\mathrm Y}$ and $v$. The photon mass is zero because one eigenvalue of the neutral mass matrix is identically zero.</p>
+<h2 id="numerical-values">Numerical Values</h2>
+<p>In the corpus's original Planck units, with the Standard Model's precision inputs carried to the bosonic sector:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Quantity</th>
+<th style="text-align: right;">Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$v$</td>
+<td style="text-align: right;">$8.0456\times10^{-18}$</td>
+</tr>
+<tr>
+<td>$m_h$</td>
+<td style="text-align: right;">$4.088\times10^{-18}$</td>
+</tr>
+<tr>
+<td>$g$</td>
+<td style="text-align: right;">$0.65174$</td>
+</tr>
+<tr>
+<td>$g_{\mathrm Y}$</td>
+<td style="text-align: right;">$0.35742$</td>
+</tr>
+<tr>
+<td>$e$</td>
+<td style="text-align: right;">$0.31339$</td>
+</tr>
+<tr>
+<td>$\sin^2\theta_W$</td>
+<td style="text-align: right;">$0.23121$</td>
+</tr>
+<tr>
+<td>$\theta_W$</td>
+<td style="text-align: right;">$28.7408^\circ$</td>
+</tr>
+<tr>
+<td>$M_W$ (tree)</td>
+<td style="text-align: right;">$2.62182\times10^{-18}$</td>
+</tr>
+<tr>
+<td>$M_Z$ (tree)</td>
+<td style="text-align: right;">$2.99020\times10^{-18}$</td>
+</tr>
+<tr>
+<td>$\lambda(v)$</td>
+<td style="text-align: right;">$0.129085$</td>
+</tr>
+<tr>
+<td>$\rho$</td>
+<td style="text-align: right;">$1$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The numerical values are quoted as the Standard Model's bosonic inputs; no fermion loop or fermion mass enters them in this category. The mass ratio $M_W/M_Z=\cos\theta_W$ is the tree-level custodial relation of the single-doublet model.</p>
+<h2 id="the-potential-the-minimum-and-the-scalar-mass">The Potential, the Minimum and the Scalar Mass</h2>
+<p>The bosonic electroweak potential is</p>
+<p>$$
+V(H)=-\mu^2H^\dagger H+\lambda(H^\dagger H)^2,
+\qquad \mu^2&gt;0,\quad \lambda&gt;0 .
+$$</p>
+<p>Let $\rho^2=H^\dagger H$. Then $V(\rho)=-\mu^2\rho^2+\lambda\rho^4$. The stationary points satisfy</p>
+<p>$$
+\frac{\partial V}{\partial \rho}=2\rho(-\mu^2+\lambda\rho^2)=0,
+$$</p>
+<p>so $\rho=0$ is a local maximum for $\mu^2&gt;0$ and the minimum is at $\rho^2=\mu^2/\lambda$. The value of the potential at the minimum is</p>
+<p>$$
+V_{\min}=-\frac{\mu^4}{\lambda}+\frac{\mu^4}{\lambda}\cdot\frac14
+=-\frac{\mu^4}{4\lambda}
+=-\frac{\lambda v^4}{4},
+$$</p>
+<p>where $v^2=\mu^2/\lambda$. The constant vacuum energy is not a prediction of the electroweak model alone; in the parent it is a gravitational input. The combination $H^\dagger H=v^2/2$ is the standard normalisation when the vacuum is written as $H_0=(0,v/\sqrt2)^T$.</p>
+<p>Expanding around the vacuum in the unitary chart,</p>
+<p>$$
+H=\frac{1}{\sqrt2}\begin{pmatrix}0\\ v+h\end{pmatrix},
+\qquad
+H^\dagger H=\frac{(v+h)^2}{2},
+$$</p>
+<p>gives</p>
+<p>$$
+V(h)=-\frac{\mu^2(v+h)^2}{2}+\frac{\lambda(v+h)^4}{4}.
+$$</p>
+<p>The linear term is</p>
+<p>$$
+\left.\frac{\partial V}{\partial h}\right|_{h=0}
+=-\mu^2v+\lambda v^3
+=v(-\mu^2+\lambda v^2)=0,
+$$</p>
+<p>which is the tadpole condition: the same equation that locates the minimum removes the term linear in $h$. The quadratic term is</p>
+<p>$$
+\frac12\left.\frac{\partial^2V}{\partial h^2}\right|_{h=0}h^2
+=\frac12(2\lambda v^2)h^2=\frac12m_h^2h^2,
+\qquad m_h^2=2\lambda v^2 .
+$$</p>
+<p>The cubic and quartic terms are</p>
+<p>$$
+V(h)\supset \frac{m_h^2}{2v}h^3+\frac{m_h^2}{8v^2}h^4 .
+$$</p>
+<p>Thus the two potential parameters $(\mu^2,\lambda)$ are equivalent to $(v,m_h)$ for $\lambda&gt;0$; the map is</p>
+<p>$$
+v^2=\frac{\mu^2}{\lambda},\qquad
+m_h^2=2\lambda v^2,\qquad
+\lambda=\frac{m_h^2}{2v^2},\qquad
+\mu^2=\frac{m_h^2}{2}.
+$$</p>
+<p>There is no additional scalar cubic or quartic parameter. The cubic and quartic couplings are fixed by $m_h$ and $v$, and the constant term is fixed by the minimum condition. The radial mass $m_h$ is the only physical scalar mass in the model.</p>
+<h2 id="the-vector-mass-matrix-and-its-eigenvalues">The Vector Mass Matrix and Its Eigenvalues</h2>
+<p>The scalar kinetic term evaluated on the vacuum is</p>
+<p>$$
+(D_\mu H_0)^\dagger(D^\mu H_0)
+=\frac{v^2}{8}\left[g^2\bigl((W^1_\mu)^2+(W^2_\mu)^2\bigr)+(gW^3_\mu-g_{\mathrm Y}B_\mu)^2\right].
+$$</p>
+<p>In the charged basis $W^\pm_\mu=(W^1_\mu\mp iW^2_\mu)/\sqrt2$,</p>
+<p>$$
+\frac{g^2v^2}{8}\bigl((W^1_\mu)^2+(W^2_\mu)^2\bigr)
+=\frac{g^2v^2}{4}W^+_\mu W^{-\mu}
+=M_W^2W^+_\mu W^{-\mu},
+\qquad M_W=\frac{gv}{2}.
+$$</p>
+<p>In the neutral basis $(W^3,B)$ the mass matrix is</p>
+<p>$$
+\mathcal M_{\mathrm N}^2
+=\frac{v^2}{4}
+\begin{pmatrix}
+g^2 &amp; -g g_{\mathrm Y}\\
+-g g_{\mathrm Y} &amp; g_{\mathrm Y}^2
+\end{pmatrix},
+$$</p>
+<p>whose trace is $(g^2+g_{\mathrm Y}^2)v^2/4$ and whose determinant is zero. Its eigenvalues are $0$ and $(g^2+g_{\mathrm Y}^2)v^2/4$. The massless eigenvector is the photon:</p>
+<p>$$
+A_\mu=\sin\theta_W W^3_\mu+\cos\theta_W B_\mu,
+\qquad
+\sin\theta_W=\frac{g_{\mathrm Y}}{\sqrt{g^2+g_{\mathrm Y}^2}},
+$$</p>
+<p>and the massive eigenvector is</p>
+<p>$$
+Z_\mu=\cos\theta_W W^3_\mu-\sin\theta_W B_\mu,
+\qquad
+M_Z=\frac{\sqrt{g^2+g_{\mathrm Y}^2}\,v}{2}.
+$$</p>
+<p>The angle satisfies $\tan\theta_W=g_{\mathrm Y}/g$, and the electric coupling is</p>
+<p>$$
+e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W.
+$$</p>
+<p>The mass ratio is</p>
+<p>$$
+\frac{M_Z}{M_W}=\frac{1}{\cos\theta_W},
+\qquad
+\rho\equiv\frac{M_W^2}{M_Z^2\cos^2\theta_W}=1 .
+$$</p>
+<p>The photon masslessness is exact because the determinant of the neutral mass matrix vanishes identically; the zero eigenvalue is protected by the unbroken $\mathrm{U}(1)_{\mathrm{em}}$ generated by $Q=T_3+Y$.</p>
+<h2 id="the-four-parameter-ledger-and-its-transformations">The Four-Parameter Ledger and Its Transformations</h2>
+<p>The parameters can be given in two equivalent sets:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Set</th>
+<th>Members</th>
+<th>How they enter</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Symmetric</td>
+<td>$g$, $g_{\mathrm Y}$, $v$, $m_h$</td>
+<td>$g,g_{\mathrm Y}$ in the curvature and covariant derivative; $v$ in the vacuum and vector masses; $m_h$ in the scalar potential</td>
+</tr>
+<tr>
+<td>Broken</td>
+<td>$e$, $\theta_W$, $v$, $m_h$</td>
+<td>$e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$, $\tan\theta_W=g_{\mathrm Y}/g$</td>
+</tr>
+</tbody>
+</table></div>
+<p>A third representation uses $(g,g_{\mathrm Y},\mu^2,\lambda)$ with $\mu^2=\lambda v^2$ and $m_h^2=2\lambda v^2$. All three sets have four members; the transformations between them are algebraic and invertible for $\lambda&gt;0$. The vector masses $M_W,M_Z$ are not independent: they are fixed by $g,g_{\mathrm Y},v$. The scalar self-couplings are not independent: they are fixed by $m_h$ and $v$. The gauge self-interactions are fixed by $g$ and $g_{\mathrm Y}$. There is no fermion mass, no Yukawa coupling, no CKM or PMNS matrix and no theta angle; those would add parameters to the parent but have no carriers in this category.</p>
+<p>The same counting applies in the broken basis. The three parameters $e,\theta_W,v$ determine $M_W$ and $M_Z$ through</p>
+<p>$$
+M_W=\frac{e v}{2\sin\theta_W},
+\qquad
+M_Z=\frac{e v}{2\sin\theta_W\cos\theta_W},
+$$</p>
+<p>and the fourth parameter $m_h$ determines the quartic through</p>
+<p>$$
+\lambda=\frac{m_h^2}{2v^2}.
+$$</p>
+<p>A measurement of $M_W$, $M_Z$ and $e$ determines $v$ and $\sin^2\theta_W$; a measurement of $m_h$ then determines $\lambda$. The model has one more prediction than measurements needed to fix these four parameters: all Higgs–vector couplings and all gauge self-interactions are determined once the four are known. In particular the $hWW$ and $hZZ$ couplings are proportional to $M_W^2$ and $M_Z^2$, and the $hhWW$ and $hhZZ$ couplings are proportional to $M_W^2$ and $M_Z^2$ divided by $v^2$.</p>
+<h2 id="numerical-values-and-checks">Numerical Values and Checks</h2>
+<p>Using the Standard Model's bosonic inputs in the corpus's original Planck units:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Quantity</th>
+<th style="text-align: right;">Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$v$</td>
+<td style="text-align: right;">$8.0456\times10^{-18}$</td>
+</tr>
+<tr>
+<td>$m_h$</td>
+<td style="text-align: right;">$4.088\times10^{-18}$</td>
+</tr>
+<tr>
+<td>$g$</td>
+<td style="text-align: right;">$0.65174$</td>
+</tr>
+<tr>
+<td>$g_{\mathrm Y}$</td>
+<td style="text-align: right;">$0.35742$</td>
+</tr>
+<tr>
+<td>$e$</td>
+<td style="text-align: right;">$0.31339$</td>
+</tr>
+<tr>
+<td>$\sin^2\theta_W$</td>
+<td style="text-align: right;">$0.23121$</td>
+</tr>
+<tr>
+<td>$\theta_W$</td>
+<td style="text-align: right;">$28.7408^\circ$</td>
+</tr>
+<tr>
+<td>$M_W$</td>
+<td style="text-align: right;">$2.62182\times10^{-18}$</td>
+</tr>
+<tr>
+<td>$M_Z$</td>
+<td style="text-align: right;">$2.99020\times10^{-18}$</td>
+</tr>
+<tr>
+<td>$\lambda$</td>
+<td style="text-align: right;">$0.129$</td>
+</tr>
+</tbody>
+</table></div>
+<p>These numbers illustrate the relations; they are not additional parameters. The vector mass ratio $M_Z/M_W=1/\cos\theta_W$ and the custodial parameter $\rho=1$ hold at tree level for the single-doublet potential. The tadpole condition removes the linear term and fixes $v^2=\mu^2/\lambda$; the scalar mass fixes $m_h^2=2\lambda v^2$; the gauge couplings fix $e$ and $\theta_W$. No spin-half loop or fermion mass enters these tree-level relations. At one loop the relations receive computable gauge and scalar corrections, but there is still no fermion or colour loop in this category. The broken-phase potential is bounded below for $\lambda&gt;0$, and the vacuum is stable against the scalar radial direction for $m_h^2&gt;0$. These are the consistency conditions that make the four-parameter electroweak vacuum well defined.</p>
+<h2 id="additional-structural-notes">Additional Structural Notes</h2>
+<h2 id="tadpole-vacuum-and-tree-level-relations">Tadpole, Vacuum and Tree-Level Relations</h2>
+<p>The tadpole condition is the statement that the coefficient of the linear term in the shifted Higgs field vanishes at the vacuum. With $H=(0,(v+h)/\sqrt2)^T$ and $V=-\mu^2H^\dagger H+\lambda(H^\dagger H)^2$, the linear term in $h$ is $-\mu^2v+\lambda v^3=v(\lambda v^2-\mu^2)$; setting it to zero gives $\mu^2=\lambda v^2$ and fixes the vacuum expectation value in terms of the two potential parameters. The quadratic term is $\frac12(3\lambda v^2-\mu^2)h^2=\frac12(2\lambda v^2)h^2=\frac12m_h^2h^2$, so $m_h^2=2\lambda v^2$ and the independent parameters can be taken as $v$ and $m_h$ instead of $\mu$ and $\lambda$; the quartic is $\lambda=m_h^2/(2v^2)$. The mass matrix of the gauge bosons in the neutral and charged sectors is obtained from $(D_\mu H)^\dagger D^\mu H$ evaluated at the vacuum: the charged $W^\pm$ have mass $M_W=gv/2$, the neutral $Z$ has mass $M_Z=\sqrt{g^2+g_{\mathrm Y}^2}v/2$ and the photon is massless. The tree-level relation $M_W=M_Z\cos\theta_W$ with $\cos\theta_W=g/\sqrt{g^2+g_{\mathrm Y}^2}$ follows from the same matrix; the four parameters $g,g_{\mathrm Y},v,m_h$ determine all tree-level masses and couplings. The tadpole condition is maintained by the shift, so no linear term remains in the physical Higgs potential and the stability of the vacuum follows from $m_h^2&gt;0$ and $\lambda&gt;0$.</p>
+<h2 id="standing">Standing</h2>
+<p>The parent derivation is <a href="electroweak-symmetry-breaking-the-doublet-the-potential-and-the-vector-boson-masses.html">Electroweak Symmetry Breaking: the Doublet, the Potential and the Vector-Boson Masses</a>. The charge assignment is <a href="the-symmetry-group-su-2-l-x-u-1-y-of-the-bosonic-electroweak-model-gauge-fields-and-one-scalar-doublet.html">The Symmetry Group SU(2)_L × U(1)_Y of the Bosonic Electroweak Model</a>.</p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li>$V(H)=-\mu^2H^\dagger H+\lambda(H^\dagger H)^2$ has its minimum at $v^2=\mu^2/\lambda$.</li>
+<li>The tadpole condition is $v(-\mu^2+\lambda v^2)=0$.</li>
+<li>$m_h^2=2\lambda v^2$ and $\lambda=m_h^2/(2v^2)$.</li>
+<li>$M_W=gv/2$, $M_Z=\sqrt{g^2+g_{\mathrm Y}^2}v/2$, $M_A=0$.</li>
+<li>$M_Z/M_W=1/\cos\theta_W$ and $\rho=1$.</li>
+<li>Four parameters: $(g,g_{\mathrm Y},v,m_h)$ or $(e,\theta_W,v,m_h)$.</li>
+<li>No spin-half loop or fermion mass enters the bosonic potential.</li>
+</ol>
+<h2 id="summary">Summary</h2>
+<p>The potential $V=-\mu^2H^\dagger H+\lambda(H^\dagger H)^2$ has its minimum at $v^2=\mu^2/\lambda$; the tadpole condition removes the linear term in $h$ and gives $m_h^2=2\lambda v^2$. The same vacuum gives $M_W=gv/2$ and $M_Z=\sqrt{g^2+g_{\mathrm Y}^2}v/2$ with a massless photon and $\rho=1$.</p>
+<p>The bosonic electroweak model has four parameters, $(g,g_{\mathrm Y},v,m_h)$ or $(e,\theta_W,v,m_h)$. The vector masses and all Higgs couplings follow from them.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mu^2$, $\lambda$</td>
+<td>Potential parameters</td>
+</tr>
+<tr>
+<td>$v$</td>
+<td>Vacuum value</td>
+</tr>
+<tr>
+<td>$m_h$</td>
+<td>Physical scalar mass</td>
+</tr>
+<tr>
+<td>$M_W$, $M_Z$</td>
+<td>Vector masses</td>
+</tr>
+<tr>
+<td>$\theta_W$</td>
+<td>Weinberg angle</td>
+</tr>
+<tr>
+<td>$\rho=M_W^2/(M_Z^2\cos^2\theta_W)$</td>
+<td>Custodial mass ratio</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="electroweak-symmetry-breaking-the-doublet-the-potential-and-the-vector-boson-masses.html">Electroweak Symmetry Breaking: the Doublet, the Potential and the Vector-Boson Masses</a>. The parent derivation.</li>
+<li><a href="bosonic-electroweak-symmetry-breaking-the-doublet-the-potential-and-the-vector-boson-masses.html">Bosonic Electroweak Symmetry Breaking</a>. The category's re-derivation.</li>
+<li><a href="the-complete-lagrangian-density-of-the-bosonic-electroweak-model.html">The Complete Lagrangian Density of the Bosonic Electroweak Model</a>. The broken density.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Classical Solutions of QCD+QED: Plane Waves, Coulomb Fields and the Non-Abelian Vacuum (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The classical solutions are plane waves for photon and gluon, Coulomb fields for electric charge, a perturbative colour-Coulomb potential, and a…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-classical-solutions-of-qcdqed-plane-waves-coulomb-fields-and-the-non-abelian-vacuum-simplified"><strong>The Classical Solutions of QCD+QED: Plane Waves, Coulomb Fields and the Non-Abelian Vacuum (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-classical-solutions-of-qcd-plus-qed-plane-waves-coulomb-fields-and-the-non-abelian-vacuum.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The classical solutions are plane waves for photon and gluon, Coulomb fields for electric charge, a perturbative colour-Coulomb potential, and a winding-numbered non-abelian vacuum that the photon does not have.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-plane-waves">1. Plane waves</h3>
+<p>Photon: $\Box A^\mu=0$ in Lorenz gauge, with $A_\mu=\epsilon_\mu e^{-i\omega t+i\mathbf k\cdot\mathbf x}$ and $\omega=|\mathbf k|$, two transverse polarisations. Gluon: eight copies of the same linearised solution, giving sixteen states. Maxwell solutions superpose; Yang–Mills solutions do not because of the nonlinear term $g_sf^{abc}G^bG^c$.</p>
+<h3 id="2-coulomb-fields">2. Coulomb fields</h3>
+<p>For a static point charge $Q_{\mathrm{tot}}$,
+$$
+A_0(r)=\frac{eQ_{\mathrm{tot}}}{4\pi r},\qquad
+\mathbf E=\frac{eQ_{\mathrm{tot}}}{4\pi r^2}\hat{\mathbf r}.
+$$
+In the colour sector the linearised one-gluon exchange gives
+$$
+V_{q\bar q}(r)=-\frac{C_F\alpha_s}{r},\qquad C_F=\frac43,
+$$
+valid at short distance only; at long distance confinement replaces it.</p>
+<h3 id="3-pure-gauge-and-the-non-abelian-vacuum">3. Pure gauge and the non-abelian vacuum</h3>
+<p>$G^a_\mu=\frac{i}{g_s}U^{-1}\partial_\mu U$ has zero curvature. For the abelian factor all such configurations connect to $A_\mu=0$ on $\mathbb R^4$ (trivial bundle, no theta angle). For $\mathrm{SU}(3)$ the map $U$ carries an integer winding number
+$$
+n[U]=\frac{1}{24\pi^2}\int d^3x\,\varepsilon_{ijk}\mathrm{Tr}\big[(U^{-1}\partial_iU)(U^{-1}\partial_jU)(U^{-1}\partial_kU)\big]\in\mathbb Z.
+$$
+The classical vacuum is a set of copies $|n\rangle$; an instanton tunnels $|n\rangle\to|n+1\rangle$; the theta vacuum is
+$$
+|\theta_{\mathrm{QCD}}\rangle=\sum_n e^{in\theta_{\mathrm{QCD}}}|n\rangle.
+$$</p>
+<h3 id="4-what-is-absent">4. What is absent</h3>
+<p>No magnetic monopole source in Maxwell. No 't Hooft–Polyakov monopole because there is no adjoint scalar. No scalar lump or Q-ball. No photon instanton, no weak or neutrino solution. Gribov copies are a non-perturbative colour-sector issue, absent abelianly.</p>
+<h3 id="6-additional-review-points">6. Additional review points</h3>
+<ul>
+<li>Free photons and gluons both have two transverse polarisations per colour component.</li>
+<li>The photon equation is linear, so plane waves superpose; the gluon equation is nonlinear, so generic plane-wave superpositions fail.</li>
+<li>The abelian Coulomb solution is $A_0=Q/(4\pi r)$; the colour analogue is modified by self-interaction and confinement.</li>
+<li>The colour vacuum includes topological theta sectors; the abelian vacuum has no theta parameter.</li>
+<li>A single special gluon plane wave can behave abelian-like only when its colour and polarisation commute.</li>
+</ul>
+<h3 id="why-this-article-is-longer-than-a-bare-definition">Why this article is longer than a bare definition</h3>
+<p>The full article contrasts the linear wave equation of the photon with the nonlinear Yang–Mills equation, writes the Coulomb solution, and explains why the colour vacuum has topological sectors and a non-perturbative long-distance regime.</p>
+<h3 id="7-key-checks-and-limits">7. Key checks and limits</h3>
+<p><strong>Derivation snapshot.</strong> In the free limit the photon satisfies $\partial^2A_\nu-\partial_\nu\partial^\mu A_\mu=0$, which in Lorenz gauge reduces to $\partial^2A_\nu=0$ with two transverse polarisations. The gluon in the free limit satisfies the same wave equation for each colour component, but the non-abelian self-coupling makes the full equation nonlinear: a sum of plane waves is not a solution because the quadratic and cubic terms generate new harmonics.</p>
+<p><strong>Counting check.</strong> The free photon has two transverse plane-wave polarisations; each of the eight gluon colour components also has two in the free limit, but the interacting gluon equation is nonlinear and does not superpose plane waves.</p>
+<p><strong>Limit check.</strong> Set $g_s=0$: the gluon equation linearises into eight abelian copies and plane waves superpose. Set $e=0$: the Coulomb field disappears and only the colour non-abelian solutions remain.</p>
+<p><strong>Place in the category.</strong> The solutions are classified after The Solutions of QCD+QED and before The Applications of QCD+QED. The non-relativistic Coulomb corner is in The Non-Relativistic Corner. The parent limits are obtained by setting the other coupling to zero, and the boundary statements above identify which fields and parameters are deleted.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<p>The photon and gluon have free plane-wave solutions with $\omega=|\mathbf k|$ and two transverse polarisations each, but only Maxwell is linear so only photon waves superpose freely. Electric charges produce the Coulomb field $A_0=eQ/(4\pi r)$, and quarks in a colour singlet have the perturbative potential $-C_F\alpha_s/r$. Pure-gauge colour configurations carry an integer winding number and give a set of classical vacua $|n\rangle$, whereas the abelian pure gauges are all trivial on $\mathbb R^4$. Instantons tunnel between winding sectors and the theta vacuum superposes them. No monopole or scalar soliton exists because there is no scalar field.</p>
+<h2 id="the-one-sentence-version">The One-Sentence Version</h2>
+<p>QCD+QED classically has plane waves, $1/r$ Coulomb fields, a perturbative colour-Coulomb potential, and a winding-numbered colour vacuum leading to the theta superposition, with no photon instanton and no scalar soliton.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<p>The explicit pure-gauge transformation, the details of Gribov copies, the colour-factor dependence of the quark–quark potential, and the full solution table are compressed. The full article gives the solution table and the consistency checks.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Decoupling Corner of QCD+QED: The Electron Threshold and the QCD Scale (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. Lowering the energy in QCD+QED, heavy charged fermions decouple at their masses with matching shifts of and, colour confines at into hadrons and…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-decoupling-corner-of-qcdqed-the-electron-threshold-and-the-qcd-scale-simplified"><strong>The Decoupling Corner of QCD+QED: The Electron Threshold and the QCD Scale (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-decoupling-corner-of-qcd-plus-qed-the-electron-threshold-and-the-qcd-scale.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> Lowering the energy in QCD+QED, heavy charged fermions decouple at their masses with matching shifts of $\alpha_s$ and $\alpha$, colour confines at $\Lambda_{\mathrm{QCD}}$ into hadrons and chiral perturbation theory, and the electron/positron decouple at $m_e\ll\Lambda_{\mathrm{QCD}}$ into Euler–Heisenberg operators.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-decoupling-theorem-and-matching">1. Decoupling theorem and matching</h3>
+<p>A heavy field of mass $M$ leaves the low-energy theory only local operators suppressed by $1/M$:
+$$
+\mathcal L_{\mathrm{eff}}^{(&lt;M)}
+=\mathcal L_{\mathrm{light}}+\sum_{d&gt;4}\frac{c_d^{(d)}}{M^{d-4}}\mathcal O_d,
+$$
+with matching at $\mu\sim M$ and RG evolution of the coefficients. For QCD+QED the matching shifts the couplings and changes the beta functions because the heavy species no longer contributes: removing a heavy quark changes $b_0$ by $+\tfrac23$ and $b_{\mathrm{em}}$ by $-\tfrac43N_cQ_q^2$; removing a charged lepton changes $b_{\mathrm{em}}$ by $-\tfrac43$ and leaves $b_0$ unchanged. The finite matching term for a heavy fermion is $[1+\alpha/(6\pi)\ln(\mu/M)+\cdots]$.</p>
+<h3 id="2-the-thresholds">2. The thresholds</h3>
+<p>Approximate masses (heavy to light):
+$$
+m_t\simeq173\ \mathrm{GeV},\ m_b\simeq4.2\ \mathrm{GeV},\ m_\tau\simeq1.78\ \mathrm{GeV},\ m_c\simeq1.3\ \mathrm{GeV},
+$$
+$$
+m_\mu\simeq105\ \mathrm{MeV},\ m_s\simeq93\ \mathrm{MeV},\ m_e\simeq0.511\ \mathrm{MeV},\ m_u,m_d\sim(2\text{--}5)\ \mathrm{MeV},
+$$
+with $\Lambda_{\mathrm{QCD}}\sim200\ \mathrm{MeV}$ (scheme-dependent) and the hierarchy
+$$
+m_e\ll\Lambda_{\mathrm{QCD}}\lesssim m_s,m_\mu&lt;m_c,m_\tau&lt;m_b&lt;m_t.
+$$
+Going downward: integrate out $t$, then $b$, $\tau$, $c$; the three light quarks confine at $\Lambda_{\mathrm{QCD}}$ (chiral EFT + photons); integrate out the muon below $m_\mu$; integrate out the electron/positron below $m_e$, leaving hadrons + photon + Euler–Heisenberg operators. Above all thresholds $b_0=7$, $b_{\mathrm{em}}=32/3$.</p>
+<h3 id="3-effective-theories-by-scale">3. Effective theories by scale</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Energy range</th>
+<th>Active content</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$E\gg m_t$</td>
+<td>9 charged species + gauges</td>
+<td>full QCD+QED ($n_f=6$)</td>
+</tr>
+<tr>
+<td>$m_b&lt;E&lt;m_t$</td>
+<td>5 quarks, 3 leptons</td>
+<td>top matched out; $b_0=\tfrac{23}{3}=7+\tfrac23$</td>
+</tr>
+<tr>
+<td>$\Lambda&lt;E&lt;m_c$</td>
+<td>3 light quarks, $e,\mu$, photon, gluon</td>
+<td>perturbative QCD+QED; $b_0=9$</td>
+</tr>
+<tr>
+<td>$m_e&lt;E&lt;\Lambda$</td>
+<td>hadrons + photon</td>
+<td>chiral perturbation theory + QED</td>
+</tr>
+<tr>
+<td>$E&lt;m_e$</td>
+<td>hadrons + photon</td>
+<td>chiral EFT + Euler–Heisenberg</td>
+</tr>
+</tbody>
+</table></div>
+<p>The QCD scale is dynamically generated from $g_s$; the electron threshold is in the deep infrared ($m_e/\Lambda_{\mathrm{QCD}}\sim2.5\times10^{-3}$).</p>
+<h3 id="4-absence-checks">4. Absence checks</h3>
+<p>No $W/Z$, Higgs or neutrino thresholds; no CKM mixing; only the nine charged-fermion masses and $\Lambda_{\mathrm{QCD}}$ set the threshold structure.</p>
+<h3 id="6-additional-review-points">6. Additional review points</h3>
+<ul>
+<li>Heavy fields decouple below their masses, leaving local operators suppressed by inverse powers of the heavy mass.</li>
+<li>Below the QCD scale, quarks and gluons are replaced by colour-singlet hadrons; this matching is non-perturbative and its low-energy constants are inputs.</li>
+<li>Below $m_e\simeq0.511$ MeV the electron and positron are integrated out, giving Euler–Heisenberg operators proportional to $\alpha^2/m_e^4$.</li>
+<li>Thresholds are well separated with $m_e\ll\Lambda_{\mathrm{QCD}}$ and heavier fermion masses above the QCD scale.</li>
+<li>The photon remains as the external gauge field across all thresholds, and no weak threshold exists because the weak sector is deleted.</li>
+</ul>
+<h3 id="why-this-article-is-longer-than-a-bare-definition">Why this article is longer than a bare definition</h3>
+<p>The full article states the decoupling theorem, lists the thresholds and the operators generated at each, explains the non-perturbative meson matching, and checks the hierarchy and the QCD and QED limits.</p>
+<h3 id="7-key-checks-and-limits">7. Key checks and limits</h3>
+<p><strong>Derivation snapshot.</strong> The Appelquist–Carazzone decoupling theorem states that a heavy field of mass $M$ leaves low-energy amplitudes containing local operators suppressed by powers of $E/M$; the low-energy couplings are matched to the full theory at $\mu\sim M$. For a heavy quark, its loop contributions to the gluon and photon self-energies are removed below its mass and its effects appear in higher-dimension operators such as four-fermion or magnetic-moment terms suppressed by $1/M^2$.</p>
+<p><strong>Counting check.</strong> The threshold list is: heavy quarks and tau/muon at their masses, the QCD scale where quarks and gluons are replaced by hadrons, and the electron mass where $e^\pm$ are replaced by Euler–Heisenberg operators. The photon remains at all scales.</p>
+<p><strong>Limit check.</strong> Set $g_s=0$: the QCD-scale matching disappears, leaving the electromagnetic thresholds and Euler–Heisenberg theory. Set $e=0$: the electron and all electromagnetic thresholds disappear, leaving the colour decoupling and chiral matching.</p>
+<p><strong>Place in the category.</strong> The corner specialises The Threshold Scales and The Effective Theory. The strong-coupling endpoint is The Strong-Coupling Corner. The parent limits are obtained by setting the other coupling to zero, and the boundary statements above identify which fields and parameters are deleted.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<p>Lowering the energy, heavy charged fermions decouple at their masses with matching shifts of the two gauge couplings. Removing a heavy quark raises $b_0$ by $\tfrac23$ and lowers $b_{\mathrm{em}}$ by $\tfrac43N_cQ_q^2$; removing a charged lepton lowers $b_{\mathrm{em}}$ by $\tfrac43$. The three light quarks confine at $\Lambda_{\mathrm{QCD}}$ into hadrons described by chiral perturbation theory with photons. The electron and positron decouple at $m_e$, which lies far below $\Lambda_{\mathrm{QCD}}$, leaving Euler–Heisenberg photon operators. There are no weak, scalar or neutrino thresholds.</p>
+<h2 id="the-one-sentence-version">The One-Sentence Version</h2>
+<p>Crossing thresholds downward, heavy fermions decouple with coupling matching, colour confines at $\Lambda_{\mathrm{QCD}}$, and the electron decouples at $m_e\ll\Lambda_{\mathrm{QCD}}$ into Euler–Heisenberg operators.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<p>The explicit matching constants and anomalous dimensions, the full beta-function jump bookkeeping across all thresholds, and the discussion of the scheme dependence of $\Lambda_{\mathrm{QCD}}$ and $m_\mu$ ordering are compressed. The full article contains the threshold table and checks.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

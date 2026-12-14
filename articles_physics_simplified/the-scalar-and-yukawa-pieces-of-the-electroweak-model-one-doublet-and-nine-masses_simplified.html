@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Scalar and Yukawa Pieces of the Electroweak Model: One Doublet and Nine Masses__ (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. One complex scalar doublet with potential and three Yukawa matrices produce the Higgs mechanism, nine charged-fermion masses, four CKM parameters…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-scalar-and-yukawa-pieces-of-the-electroweak-model-one-doublet-and-nine-masses-simplified"><strong>The Scalar and Yukawa Pieces of the Electroweak Model: One Doublet and Nine Masses</strong> (simplified)</h1>
+<p>----&gt; <a href="../articles_physics/the-scalar-and-yukawa-pieces-of-the-electroweak-model-one-doublet-and-nine-masses.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> One complex scalar doublet with potential $-\mu^2H^\dagger H+\lambda(H^\dagger H)^2$ and three $3\times3$ Yukawa matrices produce the Higgs mechanism, nine charged-fermion masses, four CKM parameters, and massless neutrinos in the minimal content; colour multiplicity three multiplies all quark Yukawa terms.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<ol>
+<li><strong>Doublet:</strong> $H$ has $Y=1/2$, four real components; after breaking three are Goldstones and one is the physical Higgs $h$.</li>
+<li><strong>Potential:</strong> $v^2=\mu^2/\lambda$, $m_h^2=2\lambda v^2$; the minimum supplies the tree-level vector masses and the scalar self-couplings.</li>
+<li><strong>Yukawa matrices:</strong> $Y^u,Y^d,Y^e$ couple $Q_L$ and $L_L$ to the right-handed singlets via $H$ and $\tilde H=i\tau^2H^*$; quark terms carry colour multiplicity three.</li>
+<li><strong>Mass spectrum:</strong> $m_f=y_fv/\sqrt2$ gives nine masses (six quarks, three charged leptons), three CKM angles and one CP phase; $h\bar ff$ coupling is $m_f/v$.</li>
+<li><strong>No neutrino mass:</strong> no $\nu_R$ and no neutrino Yukawa; the three neutrinos stay massless. $hAA$ is absent at tree level.</li>
+</ol>
+<h2 id="preserved-numbers-and-qualifications">Preserved Numbers and Qualifications</h2>
+<p>One scalar doublet, $Y=1/2$; three Yukawa matrices; nine masses; four CKM parameters; colour factor $3$ on quarks. The scalar sector has two parameters mapping to $(v,m_h)$. There is no colour generator in any Yukawa term.</p>
+<h2 id="worked-numbers-and-relations">Worked Numbers and Relations</h2>
+<p>The following relations are the exact ones preserved from the full article; they introduce no new claim and no rounded value.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>relation</th>
+<th>content</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>gauge content</td>
+<td>four connections $W^1,W^2,W^3,B$; twelve species; one doublet</td>
+</tr>
+<tr>
+<td>colour</td>
+<td>multiplicity $3$ on quark sums only; no colour connection</td>
+</tr>
+<tr>
+<td>parameter count</td>
+<td>$17=4+9+4$ in the broken basis</td>
+</tr>
+<tr>
+<td>One complex doublet with $Y=1/2$; four real components, three Goldstones and one physical $h$.</td>
+<td>preserved relation</td>
+</tr>
+<tr>
+<td>Potential has two parameters $\mu^2,\lambda$ mapping to $v^2=\mu^2/\lambda$ and $m_h^2=2\lambda v^2$.</td>
+<td>preserved relation</td>
+</tr>
+<tr>
+<td>Three Yukawa matrices give nine charged-fermion masses; $h\bar ff$ couplings are $m_f/v$.</td>
+<td>preserved relation</td>
+</tr>
+</tbody>
+</table></div>
+<p>The qualifications are the same as in the full article: colour is not gauged, the dimension-four cut excludes higher-dimensional operators, the Standard Model parent is not edited, and the numerical values of the parameters are inputs rather than predictions.</p>
+<p>Kept in plain words, the content of this simplified article is the statement named in the title, with the same four connections, twelve species, one doublet, colour multiplicity three on quarks and seventeen parameters. The central relation, the counting of fields, and the deletion of the colour sector are stated once above and are not enlarged by the simplification. No new example, analogy or numerical claim is added here.</p>
+<p>For a check of the direction of the statements, read the full article's Calculation and Checks sections: the simplified version preserves the claim, the load-bearing ideas, the numbers and the qualifications, while omitting the explicit intermediate algebra, the longer tables and the cross-links. Where a symbol appeared in the full article, its plain-language gloss is the one given at first use above.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<p>One complex doublet breaks $\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$ and leaves one physical Higgs. Its potential fixes $v$ and $m_h$ through two parameters. Three Yukawa matrices generate the nine charged-fermion masses and the four CKM parameters. The quark Yukawa terms carry colour multiplicity three but no colour generator. The minimal content has no neutrino Yukawa, so the three neutrinos remain massless.</p>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The scalar and Yukawa sector is one doublet with a two-parameter potential and three Yukawa matrices, yielding nine fermion masses, four CKM parameters, a $125$ GeV-scale Higgs, and massless neutrinos.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<p>It omits the unitary-gauge expansion of the potential, the explicit scalar kinetic mass terms and Higgs–vector couplings, the biunitary diagonalization, the $h\bar ff$ formula details, and the cross-links to the Higgs, CKM and complete-density articles.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

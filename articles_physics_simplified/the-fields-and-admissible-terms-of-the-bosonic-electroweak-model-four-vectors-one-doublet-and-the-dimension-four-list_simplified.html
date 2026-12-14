@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Fields and Admissible Terms of the Bosonic Electroweak Model: Four Vectors, One Doublet and the Dimension-Four List__ (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The bosonic electroweak model has four vector fields and one complex scalar doublet, and its admissible terms are two curvature squares, the scalar…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-fields-and-admissible-terms-of-the-bosonic-electroweak-model-four-vectors-one-doublet-and-the-dimension-four-list-simplified"><strong>The Fields and Admissible Terms of the Bosonic Electroweak Model: Four Vectors, One Doublet and the Dimension-Four List</strong> (simplified)</h1>
+<p>----&gt; <a href="../articles_physics/the-fields-and-admissible-terms-of-the-bosonic-electroweak-model-four-vectors-one-doublet-and-the-dimension-four-list.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The bosonic electroweak model has four vector fields and one complex scalar doublet, and its admissible terms are two curvature squares, the scalar kinetic term, the scalar mass operator and the scalar quartic.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<ol>
+<li><strong>Vector content.</strong> $W^1_\mu,W^2_\mu,W^3_\mu$ in the adjoint of $\mathrm{SU}(2)_L$ and $B_\mu$ for $\mathrm{U}(1)_Y$: four vectors, sixteen real components.</li>
+<li><strong>Scalar content.</strong> One complex doublet $H=(H^+,H^0)$ of hypercharge $Y_{\mathrm{hch}}=\tfrac12$: four real fields, charges $+1$ and $0$.</li>
+<li><strong>Curvatures.</strong> $F^a_{\mu\nu}=\partial_\mu W^a_\nu-\partial_\nu W^a_\mu+g\epsilon^{abc}W^b_\mu W^c_\nu$ and $B_{\mu\nu}=\partial_\mu B_\nu-\partial_\nu B_\mu$.</li>
+<li><strong>Admissible list (five operators).</strong> $-\tfrac14F^aF^a$, $-\tfrac14B^2$, $(D_\mu H)^\dagger(D^\mu H)$, $H^\dagger H$, $(H^\dagger H)^2$.</li>
+<li><strong>No other term.</strong> No bare vector mass, no odd-power scalar invariant, no dimension-five operator, no colour index and no spin-half field.</li>
+</ol>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Operator</th>
+<th style="text-align: right;">Dimension</th>
+<th>Parameter</th>
+<th>Role</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$-\tfrac14F^a_{\mu\nu}F^{a\mu\nu}$</td>
+<td style="text-align: right;">$4$</td>
+<td>fixed</td>
+<td>$\mathrm{SU}(2)_L$ kinetic</td>
+</tr>
+<tr>
+<td>$-\tfrac14B_{\mu\nu}B^{\mu\nu}$</td>
+<td style="text-align: right;">$4$</td>
+<td>fixed</td>
+<td>$\mathrm{U}(1)_Y$ kinetic</td>
+</tr>
+<tr>
+<td>$(D_\mu H)^\dagger(D^\mu H)$</td>
+<td style="text-align: right;">$4$</td>
+<td>fixed</td>
+<td>scalar kinetic and vector masses</td>
+</tr>
+<tr>
+<td>$H^\dagger H$</td>
+<td style="text-align: right;">$2$</td>
+<td>$\mu^2$</td>
+<td>scalar mass term</td>
+</tr>
+<tr>
+<td>$(H^\dagger H)^2$</td>
+<td style="text-align: right;">$4$</td>
+<td>$-\lambda$</td>
+<td>scalar quartic</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="preserved-numbers-and-qualifications">Preserved Numbers and Qualifications</h2>
+<p>The list is in the symmetric phase before a vacuum is chosen. The conjugate doublet is not an independent field here because the Yukawa block is deleted.</p>
+<p>The five operators are linearly independent modulo total derivatives and equations of motion. Gauge invariance forces every derivative of a connection into a curvature, so the only pure-gauge dimension-four invariants are the two curvature squares; a mixed $F^aB$ contraction is not an $\mathrm{SU}(2)_L$ singlet, and $F\widetilde F$ is a total derivative excluded with the theta angle. Hypercharge invariance forces every scalar potential term to contain equal numbers of $H$ and $H^\dagger$; with one doublet the only invariants are $H^\dagger H$ and $(H^\dagger H)^2$. The covariant derivative inserts both gauge connections into the scalar kinetic term and thereby generates all gauge-scalar couplings, the vector masses and the Higgs–vector interactions without independent parameters.</p>
+<p>In components the field content is four real vector connections, sixteen components before gauge fixing, and one complex doublet with four real components. The electric charge is $Q=T_3+Y$, so $H^+$ has charge $+1$ and $H^0$ has charge $0$. The parameter count is four after trading $(\mu^2,\lambda)$ for $(v,m_h)$ through $v^2=\mu^2/\lambda$ and $m_h^2=2\lambda v^2$. There is no dimension-three invariant, no odd power of $H$, no bare vector mass and no gauge-invariant scalar cubic. Dimension-five and higher terms are outside the renormalisable cut. In the parent Standard Model the additional rows are the colour curvature, the fermion kinetic terms with colour multiplicity on quarks, the Yukawa matrices and the theta term; deleting them leaves exactly this five-operator list, with no surviving coefficient changed.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<p>The model has four vector fields and one complex scalar doublet with four real components. Its two curvatures are the $\mathrm{SU}(2)_L$ triplet and the hypercharge curvature. Its admissible operators are the two curvature squares, the scalar kinetic term, the mass operator and the quartic. No bare vector mass, odd scalar power or higher-dimension operator is allowed. The four parameters enter through the two gauge couplings and the two potential parameters, traded for $v$ and $m_h$.</p>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The bosonic electroweak content is four vectors and one complex scalar doublet with the five-term dimension-four list: two curvatures, one scalar kinetic term and the two scalar potential operators.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<p>The full derivation of the covariant derivative expansion, the term-by-term audit of forbidden invariants, and the broken-phase expansion.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

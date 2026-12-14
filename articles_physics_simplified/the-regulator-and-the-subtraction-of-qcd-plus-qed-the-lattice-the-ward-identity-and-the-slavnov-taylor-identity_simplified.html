@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Regulator and the Subtraction of QCD+QED: The Lattice, the Ward Identity and the Slavnov–Taylor Identity (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. QCD+QED requires a regulator that preserves both gauge symmetries, and its subtraction must respect the abelian Ward identity and the non-abelian…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-regulator-and-the-subtraction-of-qcdqed-the-lattice-the-ward-identity-and-the-slavnovtaylor-identity-simplified"><strong>The Regulator and the Subtraction of QCD+QED: The Lattice, the Ward Identity and the Slavnov–Taylor Identity (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-regulator-and-the-subtraction-of-qcd-plus-qed-the-lattice-the-ward-identity-and-the-slavnov-taylor-identity.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> QCD+QED requires a regulator that preserves both gauge symmetries, and its subtraction must respect the abelian Ward identity and the non-abelian Slavnov–Taylor identities; these protect massless photons and gluons, single couplings, and the absence of mixed counterterms.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-gauge-invariant-regulators">1. Gauge-invariant regulators</h3>
+<ul>
+<li><strong>Dimensional regularisation</strong> ($D=4-2\epsilon$): preserves both gauge symmetries and the abelian Ward identity; used for perturbation theory; the axial anomaly and $\gamma_5$ need the standard prescription, and instanton sectors are not regulated by it.</li>
+<li><strong>The lattice</strong>: compact $\mathrm{SU}(3)$ links $U_\mu(x)$ and $\mathrm{U}(1)$ phases preserve both gauge symmetries exactly at finite spacing and regulate instantons/theta non-perturbatively. Wilson fermions remove doublers at the cost of explicit chiral-symmetry breaking; staggered/domain-wall/overlap forms restore chiral symmetry. Because the fermions are vector-like, the Nielsen–Ninomiya obstruction is milder; there is no scalar or weak link variable.</li>
+</ul>
+<h3 id="2-abelian-wardtakahashi-identity">2. Abelian Ward–Takahashi identity</h3>
+<p>$$
+k_\mu\Gamma^\mu_\psi(p+k,p)=eQ_\psi\left[S_\psi^{-1}(p+k)-S_\psi^{-1}(p)\right],\qquad k=p'-p.
+$$
+It implies:
+- $k_\mu\Pi^{\mu\nu}(k)=0$: the photon self-energy is transverse, so no photon mass is generated;
+- $Z_{1,\psi}^e=Z_{2,\psi}$: the vertex renormalisation is tied to the fermion field renormalisation, leaving one electric coupling $e$;
+- no mixed photon–gluon counterterm (together with $\mathrm{Tr}(T^a)=0$).</p>
+<h3 id="3-anomalous-axial-ward-identity">3. Anomalous axial Ward identity</h3>
+<p>$$
+\partial_\mu j_5^\mu=\frac{g_s^2N_f}{16\pi^2}G\tilde G+\frac{e^2}{16\pi^2}\sum_\psi N_cQ_\psi^2 F\tilde F.
+$$
+The gauge currents are vector and conserved; this is the axial anomaly, not a gauge anomaly. It carries the same coefficient as the theta term.</p>
+<h3 id="4-slavnovtaylor-identities">4. Slavnov–Taylor identities</h3>
+<p>For the quark–gluon vertex,
+$$
+k_\mu\Gamma^{a\mu}_{q\bar q g}(p+k,p)
+=g_sT^a\left[S^{-1}(p+k)-S^{-1}(p)\right]+\text{ghost dressing term}.
+$$
+The ghost dressing term vanishes in Feynman gauge (or for the longitudinal part in Landau gauge). The ghost–gluon, three-gluon and four-gluon identities enforce the single colour coupling $g_s$ and gluon transversality. Both symmetries combine into a two-parameter BRST master equation; only the colour ghosts couple, the abelian ghost decouples.</p>
+<h3 id="5-subtraction">5. Subtraction</h3>
+<p>Counterterms are chosen in a scheme ($\overline{\mathrm{MS}}$ or on shell) preserving the identities: two couplings, nine masses, field renormalisations, and no perturbative theta counterterm because $G\tilde G$ is a total derivative and there is no other dimension-four CP-odd colour operator to mix with. $\theta_{\mathrm{QCD}}$ is defined physically through the theta vacuum and $\bar\theta$.</p>
+<h3 id="6-additional-review-points">6. Additional review points</h3>
+<ul>
+<li>A lattice regulator preserves gauge invariance at the cost of explicit Lorentz breaking; dimensional regularisation preserves Lorentz invariance and requires care with gamma-five.</li>
+<li>The Ward identity makes the photon–fermion vertex transverse and keeps electric-charge renormalisation universal.</li>
+<li>The Slavnov–Taylor identities relate gluon, ghost, three-gluon, and quark–gluon renormalisations in the colour sector.</li>
+<li>Subtractions are local and order-by-order; minimal subtraction keeps only poles, on-shell subtraction fixes physical electric charge and masses.</li>
+<li>Mixed amplitudes obey both identities, so a regulator must preserve or restore both before predictions are extracted.</li>
+</ul>
+<h3 id="why-this-article-is-longer-than-a-bare-definition">Why this article is longer than a bare definition</h3>
+<p>The full article compares lattice and dimensional regularization, derives the Ward and Slavnov–Taylor constraints, explains the subtraction schemes, and shows how the identities restrict the counterterm list.</p>
+<h3 id="7-key-checks-and-limits">7. Key checks and limits</h3>
+<p><strong>Derivation snapshot.</strong> A lattice regulator preserves gauge invariance and the compact topology of the colour group, at the cost of breaking Lorentz invariance explicitly; a dimensional regulator preserves Lorentz invariance and the Ward identities for the abelian sector, and the non-abelian Slavnov–Taylor identities require a consistent treatment of the Levi-Civita tensor and the gamma-five sector, though the vector current and the beta functions do not depend on that choice. In either scheme the divergences are local polynomials in momenta and masses.</p>
+<p><strong>Counting check.</strong> The Ward identity protects the abelian vertex and electric-charge universality; the Slavnov–Taylor identity relates the gluon, ghost, and quark–gluon renormalisations. The regulator must preserve or restore these identities.</p>
+<p><strong>Limit check.</strong> In the QED limit $g_s=0$, only the Ward identity remains and the photon self-energy is transverse. In the QCD limit $e=0$, only the Slavnov–Taylor identities remain and the gluon–ghost relation fixes the colour beta function.</p>
+<p><strong>Place in the category.</strong> The identities constrain the counterterms of The Counterterms of QCD+QED and the one-loop coefficients of The One-Loop Coefficient. The gauge-fixing and ghost sector is in The Promotion. The parent limits are obtained by setting the other coupling to zero, and the boundary statements above identify which fields and parameters are deleted.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<p>Dimensional regularisation and the lattice provide gauge-invariant regulators for the colour and electromagnetic factors. The abelian Ward–Takahashi identity makes the photon self-energy transverse and ties the electric vertex to the fermion field renormalisation. The non-abelian Slavnov–Taylor identities make the gluon transverse and ensure one colour coupling across all vertices. The anomalous axial Ward identity has coefficients matching the theta term. Subtraction removes the divergences while preserving these identities, leaving two couplings, nine masses and $\theta_{\mathrm{QCD}}$ unrenormalised perturbatively.</p>
+<h2 id="the-one-sentence-version">The One-Sentence Version</h2>
+<p>Gauge-invariant regulation plus the Ward and Slavnov–Taylor identities restrict the counterterms to two couplings, nine masses and field renormalisations, with $\theta_{\mathrm{QCD}}$ perturbatively unrenormalised.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<p>The detailed lattice fermion formulations, the full BRST derivation, the explicit ghost dressing structure, and the renormalisation-condition discussion are compressed. The full article states the identities, their consequences and the checks.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

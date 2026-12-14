@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Gauge Identity, the Anomaly and the Axioms of QCD+QED (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. Vector-like fermions make QCD+QED gauge-anomaly-free and conserve both gauge currents; the axial anomaly remains and is the origin of the theta…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-gauge-identity-the-anomaly-and-the-axioms-of-qcdqed-simplified"><strong>The Gauge Identity, the Anomaly and the Axioms of QCD+QED (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-gauge-identity-the-anomaly-and-the-axioms-of-qcd-plus-qed.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> Vector-like fermions make QCD+QED gauge-anomaly-free and conserve both gauge currents; the axial anomaly remains and is the origin of the theta term and the $\pi^0\gamma\gamma$ coupling.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-axioms">1. The axioms</h3>
+<ul>
+<li>Four-dimensional Minkowski spacetime, locality, dimension-four local Lagrangian, unitarity.</li>
+<li>Gauge group $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{\mathrm{em}}$ with nine gauge fields (gluon octet + photon).</li>
+<li>Nine vector-like charged Dirac species: six quark flavours in the colour triplet with $Q_f=+\tfrac23$ (up-type) or $-\tfrac13$ (down-type); three charged leptons as colour singlets with $Q_\alpha=-1$.</li>
+<li>Twelve parameters: $g_s$, $e$, six quark masses, three charged-lepton masses, $\theta_{\mathrm{QCD}}$.</li>
+</ul>
+<h3 id="2-gauge-identities">2. Gauge identities</h3>
+<ul>
+<li>BRST symmetry with colour ghosts; the abelian ghost decouples; the master equation is $\mathcal S(\Gamma)=0$.</li>
+<li>Gauge currents conserved:
+$$
+D_\mu J^{a\mu}=0,\qquad \partial_\mu J_{\mathrm{em}}^\mu=0.
+$$</li>
+<li>Ward identities make the photon self-energy transverse; Slavnov–Taylor identities do the same for the gluon and fix the counterterms.</li>
+</ul>
+<h3 id="3-why-gauge-anomalies-cancel">3. Why gauge anomalies cancel</h3>
+<p>The gauge anomaly coefficient is the left-minus-right difference of
+$$
+\mathrm{Tr}(\{T^A,T^B\}T^C).
+$$
+Because the fermions are vector-like (left and right in the same representation with the same charge), left and right cancel pairwise for every diagram: colour–colour–colour, colour–colour–photon, photon–photon–photon, and gravitational. No new fields, scalars or Green–Schwarz mechanism are required.</p>
+<h3 id="4-the-axial-anomaly-remains">4. The axial anomaly remains</h3>
+<p>For the singlet axial current,
+$$
+\partial_\mu j_5^\mu
+=\frac{g_s^2N_f}{16\pi^2}G^a_{\mu\nu}\tilde G^{a\mu\nu}
++\frac{e^2}{16\pi^2}\sum_\psi N_cQ_\psi^2\,F_{\mu\nu}\tilde F^{\mu\nu}
++\text{mass terms},
+$$
+with $N_f=6$ for the colour part and
+$$
+\sum_\psi N_cQ_\psi^2=5+3=8
+$$
+for the electromagnetic part. Both coefficients are one-loop exact (Adler–Bardeen). The axial anomaly is not a gauge anomaly: the vector gauge currents are conserved, so unitarity and gauge invariance survive.</p>
+<h3 id="5-theta-and-effective-matching">5. Theta and effective matching</h3>
+<p>The theta term $\frac{\theta_{\mathrm{QCD}}g_s^2}{32\pi^2}G\tilde G$ is a total derivative, but $\mathrm{SU}(3)$ instantons make it physical in the theta vacuum; it is the single CP-odd parameter. $F\tilde F$ is also a total derivative but $\mathrm{U}(1)$ has no instantons, so there is no $\theta_{\mathrm{em}}$ parameter. The invariant combination is $\bar\theta=\theta_{\mathrm{QCD}}+\arg\det M_q$. The Wess–Zumino–Witten term in the chiral theory matches the anomaly with the colour factor $N_c=3$.</p>
+<h3 id="6-additional-review-points">6. Additional review points</h3>
+<ul>
+<li>QCD+QED is defined by local gauge invariance under $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{\mathrm{em}}$, Lorentz invariance, unitarity, and renormalisability.</li>
+<li>The Ward and Slavnov–Taylor identities protect the abelian and non-abelian gauge sectors and remove the gauge parameters from physical amplitudes.</li>
+<li>Vector gauge anomalies cancel between left and right components of each Dirac species.</li>
+<li>The axial anomaly remains and has separate colour and electromagnetic contributions fixed by the triangle diagram.</li>
+<li>The anomaly is consistent with gauge invariance because it involves a global axial current, not a gauged vector current.</li>
+</ul>
+<h3 id="why-this-article-is-longer-than-a-bare-definition">Why this article is longer than a bare definition</h3>
+<p>The full article states the gauge-theory axioms, derives the vector and axial current identities, writes the anomaly coefficients, and explains why the anomaly does not spoil gauge invariance or renormalisability.</p>
+<h3 id="7-key-checks-and-limits">7. Key checks and limits</h3>
+<p><strong>Derivation snapshot.</strong> The axioms are the standard ones of a four-dimensional local gauge theory: the fields transform under $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{\mathrm{em}}$, the action is local and Lorentz invariant, the S-matrix is unitary, and the theory is renormalisable with the twelve parameters and field normalisations. The gauge identities follow from the Slavnov–Taylor and Ward identities; they imply that unphysical polarisations decouple and that the gauge parameters drop out of physical amplitudes.</p>
+<p><strong>Counting check.</strong> The vector gauge currents are conserved and the vector anomalies cancel; the axial currents have triangle anomalies proportional to the colour and electromagnetic topological densities. The gauge identities hold in both sectors.</p>
+<p><strong>Limit check.</strong> Set $g_s=0$: the colour term in the anomaly disappears and only the electromagnetic axial anomaly remains. Set $e=0$: the electromagnetic term disappears and only the colour axial anomaly remains. Set both to zero: no gauge axial anomaly remains.</p>
+<p><strong>Place in the category.</strong> The axioms underpin The Symmetry Group, The Regulator and Subtraction, and The Angle the Classical Limit Cannot See. The parent limits are obtained by setting the other coupling to zero, and the boundary statements above identify which fields and parameters are deleted.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<p>The axioms specify $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{\mathrm{em}}$ with nine gauge fields and nine vector-like charged fermions, and twelve parameters. Because the content is vector-like, every gauge anomaly cancels pairwise and both gauge currents are conserved. The axial anomaly remains, with colour coefficient $N_f=6$ and electromagnetic coefficient $\sum_\psi N_cQ_\psi^2=8$, both one-loop exact. The theta term is the single CP-odd parameter, because $\mathrm{SU}(3)$ instantons make $G\tilde G$ physical while $\mathrm{U}(1)$ has no instantons and no $\theta_{\mathrm{em}}$. The same anomaly fixes the Wess–Zumino–Witten term with $N_c=3$.</p>
+<h2 id="the-one-sentence-version">The One-Sentence Version</h2>
+<p>Vector-like content cancels all gauge anomalies and conserves the gauge currents, while the axial anomaly survives with coefficients matching the theta term and the Wess–Zumino–Witten term.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<p>The explicit BRST master equation, the detailed component-by-component gauge-anomaly cancellation, the Adler–Bardeen derivation, and the axial-rotation invariance of $\bar\theta$ are compressed. The full article gives the equations and the checks.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

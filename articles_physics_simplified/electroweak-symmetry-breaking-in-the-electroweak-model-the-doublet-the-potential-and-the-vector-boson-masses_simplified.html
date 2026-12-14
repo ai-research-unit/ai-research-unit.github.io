@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Electroweak Symmetry Breaking in the Electroweak Model: The Doublet, the Potential and the Vector-Boson Masses__ (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. One complex scalar doublet with potential breaks to at, giving masses,,, and.">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="electroweak-symmetry-breaking-in-the-electroweak-model-the-doublet-the-potential-and-the-vector-boson-masses-simplified"><strong>Electroweak Symmetry Breaking in the Electroweak Model: The Doublet, the Potential and the Vector-Boson Masses</strong> (simplified)</h1>
+<p>----&gt; <a href="../articles_physics/electroweak-symmetry-breaking-in-the-electroweak-model-the-doublet-the-potential-and-the-vector-boson-masses.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> One complex scalar doublet with potential $-\mu^2H^\dagger H+\lambda(H^\dagger H)^2$ breaks $\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$ to $\mathrm{U}(1)_{\mathrm{em}}$ at $v^2=\mu^2/\lambda$, giving masses $M_W=gv/2$, $M_Z=M_W/\cos\theta_W$, $M_A=0$, and $m_h^2=2\lambda v^2$.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<ol>
+<li><strong>Potential and vacuum:</strong> the minimum lies at $H^\dagger H=v^2/2$ with $v^2=\mu^2/\lambda$; the potential's two parameters map to $v$ and $m_h$.</li>
+<li><strong>Breaking pattern:</strong> three generators of the four-generator electroweak group are broken; the unbroken combination is $Q=T_3+Y$, so the photon remains massless.</li>
+<li><strong>Vector masses:</strong> $W^\pm$ and $Z$ acquire masses from $(D_\mu H)^\dagger(D^\mu H)$; the tree-level ratio gives $\rho=M_W^2/(M_Z^2\cos^2\theta_W)=1$.</li>
+<li><strong>Scalar spectrum:</strong> one radial Higgs with $m_h=\sqrt{2\lambda}v$; three Goldstones are eaten as longitudinal vector modes.</li>
+<li><strong>No colour breaking:</strong> colour is not gauged here, so there is no colour Goldstone or colour mass; fermion masses come from Yukawa couplings on the same vacuum.</li>
+</ol>
+<h2 id="preserved-numbers-and-qualifications">Preserved Numbers and Qualifications</h2>
+<p>The scale is $v\approx246.22\ \mathrm{GeV}$ from $G_F$; tree-level $M_W=gv/2$ and $M_Z=M_W/\cos\theta_W$; $M_A=0$ exactly; $m_h^2=2\lambda v^2$; $\rho=1$ at tree level. There is no right-handed neutrino and no colour connection.</p>
+<h2 id="worked-numbers-and-relations">Worked Numbers and Relations</h2>
+<p>The following relations are the exact ones preserved from the full article; they introduce no new claim and no rounded value.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>relation</th>
+<th>content</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>gauge content</td>
+<td>four connections $W^1,W^2,W^3,B$; twelve species; one doublet</td>
+</tr>
+<tr>
+<td>colour</td>
+<td>multiplicity $3$ on quark sums only; no colour connection</td>
+</tr>
+<tr>
+<td>parameter count</td>
+<td>$17=4+9+4$ in the broken basis</td>
+</tr>
+<tr>
+<td>The doublet is $H=(H^+,H^0)^T$ with $Y=1/2$. Its four real components are three Goldstone directions and one radial mode. The potential is bounded below for $\lambda&gt;0$ and has a degenerate circle of minima when $\mu^2&gt;0$:</td>
+<td>preserved relation</td>
+</tr>
+<tr>
+<td>Choosing the vacuum $H=(0,v/\sqrt2)^T$ breaks the group to the electromagnetic $\mathrm{U}(1)$, generated by $Q=T_3+Y$. The unbroken generator annihilates the vacuum: $QH_0=0$. The three broken generators are the charged and neutral weak directions; their would-be Goldstones are $G^\pm,G^0$.</td>
+<td>preserved relation</td>
+</tr>
+<tr>
+<td>The potential's two parameters are $\mu^2,\lambda$, mapping invertibly to $v$ and $m_h$: $v^2=\mu^2/\lambda$ and $m_h^2=2\lambda v^2$. Quantum corrections shift the relation through the tadpole condition, which fixes the renormalized $v$; the classical map is the tree-level statement.</td>
+<td>preserved relation</td>
+</tr>
+</tbody>
+</table></div>
+<p>The qualifications are the same as in the full article: colour is not gauged, the dimension-four cut excludes higher-dimensional operators, the Standard Model parent is not edited, and the numerical values of the parameters are inputs rather than predictions.</p>
+<p>Kept in plain words, the content of this simplified article is the statement named in the title, with the same four connections, twelve species, one doublet, colour multiplicity three on quarks and seventeen parameters. The central relation, the counting of fields, and the deletion of the colour sector are stated once above and are not enlarged by the simplification. No new example, analogy or numerical claim is added here.</p>
+<p>For a check of the direction of the statements, read the full article's Calculation and Checks sections: the simplified version preserves the claim, the load-bearing ideas, the numbers and the qualifications, while omitting the explicit intermediate algebra, the longer tables and the cross-links. Where a symbol appeared in the full article, its plain-language gloss is the one given at first use above.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<p>A single scalar doublet with a Mexican-hat potential breaks the electroweak group spontaneously. The minimum fixes $v^2=\mu^2/\lambda$ and breaks three of the four generators. The gauge fields $W^\pm$ and $Z$ become massive, while the photon stays massless. One radial scalar remains with mass $m_h=\sqrt{2\lambda}v$, and three Goldstones are eaten. Colour is not gauged, so no colour mode is broken or generated.</p>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>Electroweak symmetry breaking by one doublet with potential $-\mu^2H^\dagger H+\lambda(H^\dagger H)^2$ gives $v=\sqrt{\mu^2/\lambda}$, masses $M_W=gv/2$, $M_Z=M_W/\cos\theta_W$, $M_A=0$, and $m_h=\sqrt{2\lambda}v$.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<p>It omits the explicit potential expansion, the scalar kinetic mass matrix, the gauge-rotation formulas, the discussion of quantum tadpole corrections, the scale conversion, and the cross-links to the broken-phase, scalar-Yukawa and precision articles.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

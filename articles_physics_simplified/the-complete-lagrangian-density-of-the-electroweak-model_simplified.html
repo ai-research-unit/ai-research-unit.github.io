@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Complete Lagrangian Density of the Electroweak Model__ (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The complete Electroweak Model Lagrangian is the Standard Model density with the colour connection, colour vertices and strong topological term…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-complete-lagrangian-density-of-the-electroweak-model-simplified"><strong>The Complete Lagrangian Density of the Electroweak Model</strong> (simplified)</h1>
+<p>----&gt; <a href="../articles_physics/the-complete-lagrangian-density-of-the-electroweak-model.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The complete Electroweak Model Lagrangian is the Standard Model density with the colour connection, colour vertices and strong topological term deleted, keeping four electroweak gauge fields, twelve fermion species with colour multiplicity three, one scalar doublet, and three Yukawa matrices, with seventeen parameters.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<ol>
+<li><strong>Gauge kinetic:</strong> $-\tfrac14W^a_{\mu\nu}W^{a\mu\nu}-\tfrac14B_{\mu\nu}B^{\mu\nu}$ for the four connections $W^1,W^2,W^3,B$.</li>
+<li><strong>Fermion kinetic:</strong> $\sum_q3\,\bar q i\gamma^\mu D_\mu q+\sum_\ell\bar\ell i\gamma^\mu D_\mu\ell$; colour is a multiplicity three, not a gauge generator.</li>
+<li><strong>Scalar:</strong> $(D_\mu H)^\dagger(D^\mu H)+\mu^2H^\dagger H-\lambda(H^\dagger H)^2$ for one doublet with $Y=1/2$.</li>
+<li><strong>Yukawa:</strong> three $3\times3$ matrices with $H$ and $\tilde H=i\tau^2H^*$, giving nine masses and four CKM parameters.</li>
+<li><strong>Broken phase:</strong> $v^2=\mu^2/\lambda$, $M_W=gv/2$, $M_Z=M_W/\cos\theta_W$, $M_A=0$, $m_h^2=2\lambda v^2$, $m_f=y_fv/\sqrt2$; no colour or strong $\theta$ term anywhere.</li>
+</ol>
+<h2 id="preserved-numbers-and-qualifications">Preserved Numbers and Qualifications</h2>
+<p>The parameters are $g,g_{\mathrm Y},v,m_h$, nine fermion masses, and four CKM parameters, totaling $17$. Measured scales in Original Planck Units: $v\approx8.045\times10^{-18}$, $M_W\approx2.626\times10^{-18}$, $M_Z\approx2.980\times10^{-18}$, $m_h\approx4.088\times10^{-18}$, $\sin^2\theta_W\approx0.23122$. The three neutrinos are massless.</p>
+<h2 id="worked-numbers-and-relations">Worked Numbers and Relations</h2>
+<p>The following relations are the exact ones preserved from the full article; they introduce no new claim and no rounded value.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>relation</th>
+<th>content</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>gauge content</td>
+<td>four connections $W^1,W^2,W^3,B$; twelve species; one doublet</td>
+</tr>
+<tr>
+<td>colour</td>
+<td>multiplicity $3$ on quark sums only; no colour connection</td>
+</tr>
+<tr>
+<td>parameter count</td>
+<td>$17=4+9+4$ in the broken basis</td>
+</tr>
+<tr>
+<td>The quark sums carry an explicit factor three and no colour generator. The field strengths and covariant derivative are</td>
+<td>preserved relation</td>
+</tr>
+<tr>
+<td>There is no colour field strength, no quark–colour vertex, no colour ghost and no strong topological term. When those objects are named, it is only to record their absence.</td>
+<td>preserved relation</td>
+</tr>
+<tr>
+<td>where $n_f=3$ for quarks and $1$ for leptons, and $D_\mu$ contains only $A,Z,W^\pm$. The vector masses and mixing are</td>
+<td>preserved relation</td>
+</tr>
+</tbody>
+</table></div>
+<p>The qualifications are the same as in the full article: colour is not gauged, the dimension-four cut excludes higher-dimensional operators, the Standard Model parent is not edited, and the numerical values of the parameters are inputs rather than predictions.</p>
+<p>Kept in plain words, the content of this simplified article is the statement named in the title, with the same four connections, twelve species, one doublet, colour multiplicity three on quarks and seventeen parameters. The central relation, the counting of fields, and the deletion of the colour sector are stated once above and are not enlarged by the simplification. No new example, analogy or numerical claim is added here.</p>
+<p>For a check of the direction of the statements, read the full article's Calculation and Checks sections: the simplified version preserves the claim, the load-bearing ideas, the numbers and the qualifications, while omitting the explicit intermediate algebra, the longer tables and the cross-links. Where a symbol appeared in the full article, its plain-language gloss is the one given at first use above.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<p>The complete density is the gauge kinetic block, the fermion kinetic block, the scalar kinetic and potential block, and the Yukawa block. It has four electroweak connections and no colour connection. Quark sums carry colour multiplicity three but no colour vertex. The scalar potential breaks the symmetry and generates the vector and fermion masses. The theory is renormalisable and carries seventeen parameters, with the strong topological term deleted.</p>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The complete Electroweak Model Lagrangian is the Standard Model density with colour restricted to a threefold quark multiplicity and all colour terms and strong topological term deleted, carrying four gauge fields, one doublet, twelve species and seventeen parameters.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<p>It omits the full unbroken and broken density displays, the explicit field-strength and covariant-derivative formulas, the Higgs self-coupling notation, the tree-level parameter relations, and the cross-links to the Standard Model density, the field-strength block and the scalar-Yukawa article.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

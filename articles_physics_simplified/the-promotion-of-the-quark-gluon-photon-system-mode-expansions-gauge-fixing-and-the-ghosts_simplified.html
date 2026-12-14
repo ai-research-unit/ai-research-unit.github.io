@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Promotion of the Quark-Gluon-Photon System: Mode Expansions, Gauge Fixing and the Ghosts (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. Quantising QCD+QED needs gauge fixing for both factors and Faddeev–Popov ghosts only for the colour factor; the physical content is eighteen…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-promotion-of-the-quark-gluon-photon-system-mode-expansions-gauge-fixing-and-the-ghosts-simplified"><strong>The Promotion of the Quark-Gluon-Photon System: Mode Expansions, Gauge Fixing and the Ghosts (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-promotion-of-the-quark-gluon-photon-system-mode-expansions-gauge-fixing-and-the-ghosts.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> Quantising QCD+QED needs gauge fixing for both factors and Faddeev–Popov ghosts only for the colour factor; the physical content is eighteen massless gauge-boson states and eighty-four massive fermionic states.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-gauge-fixing">1. Gauge fixing</h3>
+<p>The covariant choice adds
+$$
+\mathcal L_{\mathrm{gf}}=-\frac1{2\xi}(\partial^\mu G^a_\mu)^2-\frac1{2\zeta}(\partial^\mu A_\mu)^2.
+$$
+The gluon propagator is $-i\left(g_{\mu\nu}-(1-\xi)k_\mu k_\nu/k^2\right)\delta^{ab}/(k^2+i0)$, and the photon propagator is the same without $\delta^{ab}$ and with $\zeta$. The parameters $\xi,\zeta$ are unphysical; amplitudes are independent of them. Coulomb gauge fixes $\nabla\cdot\mathbf G^a=\nabla\cdot\mathbf A=0$.</p>
+<h3 id="2-ghosts-only-for-colour">2. Ghosts only for colour</h3>
+<p>For the non-abelian factor,
+$$
+\mathcal L_{\mathrm{gh}}=\bar c^a\big(-\partial^2\delta^{ab}-g_s f^{abc}\partial_\mu G^{c\mu}\big)c^b,
+$$
+with Grassmann-valued adjoint ghosts $c^a,\bar c^a$. They cancel the two unphysical polarisations of each gluon. The photon is abelian ($f^{abc}=0$), so its ghost decouples; there is no ghost–photon vertex. No weak or scalar ghosts exist.</p>
+<h3 id="3-mode-expansions">3. Mode expansions</h3>
+<ul>
+<li>Gluon: eight colours times two transverse polarisations, with the usual $1/\sqrt{2\omega_kV}$ expansion and creation/annihilation operators $a^{a\dagger}_{\mathbf k,\lambda}$.</li>
+<li>Photon: one colour label times two polarisations.</li>
+<li>Quarks: six flavours, three colours, particle/antiparticle and two spins each; $6\times3\times4=72$ states.</li>
+<li>Charged leptons: three species, colour singlets; $3\times4=12$ states.</li>
+</ul>
+<h3 id="4-degrees-of-freedom">4. Degrees of freedom</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Field</th>
+<th style="text-align: right;">Off-shell components</th>
+<th>Ghost?</th>
+<th style="text-align: right;">Physical states</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>gluons</td>
+<td style="text-align: right;">32</td>
+<td>yes (cancels 16)</td>
+<td style="text-align: right;">16</td>
+</tr>
+<tr>
+<td>photon</td>
+<td style="text-align: right;">4</td>
+<td>no (decouples)</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>quarks</td>
+<td style="text-align: right;">72</td>
+<td>no</td>
+<td style="text-align: right;">72</td>
+</tr>
+<tr>
+<td>charged leptons</td>
+<td style="text-align: right;">12</td>
+<td>no</td>
+<td style="text-align: right;">12</td>
+</tr>
+<tr>
+<td><strong>Bosonic total</strong></td>
+<td style="text-align: right;"></td>
+<td></td>
+<td style="text-align: right;"><strong>18</strong></td>
+</tr>
+<tr>
+<td><strong>Fermionic total</strong></td>
+<td style="text-align: right;"></td>
+<td></td>
+<td style="text-align: right;"><strong>84</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p>The temporal components are non-dynamical and enforce Gauss's law; in covariant gauge BRST cohomology selects physical states, in Coulomb gauge the constraints are explicit.</p>
+<h3 id="5-path-integral">5. Path integral</h3>
+<p>$$
+Z=\int\mathcal DG\,\mathcal DA\,\mathcal Dq\,\mathcal D\bar q\,\mathcal D\ell\,\mathcal D\bar\ell\,\mathcal D\bar c\,\mathcal Dc\;
+e^{i\int d^4x(\mathcal L_{\mathrm{QCD+QED}}+\mathcal L_{\mathrm{gf}}+\mathcal L_{\mathrm{gh}})}.
+$$
+No scalar, weak boson, neutrino or CKM parameter enters the measure.</p>
+<h3 id="6-additional-review-points">6. Additional review points</h3>
+<ul>
+<li>Gauge fixing is required to invert the quadratic kernels of the gluon and photon propagators.</li>
+<li>The non-abelian factor contributes a Faddeev–Popov ghost determinant; the abelian factor does not produce a propagating ghost.</li>
+<li>Ghosts are adjoint Grassmann scalars coupled to gluons through the gauge-fixing operator, not through a classical three-field vertex.</li>
+<li>Mode expansion keeps two physical polarisations per massless vector and cancels the unphysical modes against the gauge condition and ghosts.</li>
+<li>The gauge parameters appear only in propagators and drop out of the physical S-matrix by the Ward and Slavnov–Taylor identities.</li>
+</ul>
+<h3 id="why-this-article-is-longer-than-a-bare-definition">Why this article is longer than a bare definition</h3>
+<p>The full article derives the gauge-fixing terms and ghost action, writes the mode expansions and propagators, and explains how the residual gauge condition removes unphysical polarisations and how the gauge parameters cancel.</p>
+<h3 id="7-key-checks-and-limits">7. Key checks and limits</h3>
+<p><strong>Derivation snapshot.</strong> The naive gauge-field measure is redundant along gauge orbits, so the path integral is written with a gauge-fixing condition $\partial_\mu G^{a\mu}-\omega^a=0$ and $\partial_\mu A^\mu-\omega=0$, averaged over Gaussian $\omega$ with parameters $\zeta$ and $\xi$. The Faddeev–Popov determinant for the colour factor is represented by an adjoint Grassmann scalar $c^a,\bar c^a$ with ghost action $\bar c^a(-\partial^2\delta^{ab}-g_s f^{abc}\partial^\mu G^{c}_\mu)c^b$; the abelian determinant is field-independent and can be absorbed into the normalisation, so no photon ghost couples.</p>
+<p><strong>Counting check.</strong> The colour sector has one ghost determinant (adjoint Grassmann scalar); the abelian sector has no propagating ghost. Gauge parameters $\zeta,\xi$ appear only in propagators and cancel from physical amplitudes.</p>
+<p><strong>Limit check.</strong> Set $g_s=0$: the ghost action reduces to a free scalar determinant that decouples, leaving the QED gauge-fixing sector. Set $e=0$: the photon gauge-fixing disappears, leaving the Yang–Mills ghost system.</p>
+<p><strong>Place in the category.</strong> The promotion turns The Complete Lagrangian Density into the generating functional of The Chain of QCD+QED and the Feynman rules of The Feynman Rules. The parent limits are obtained by setting the other coupling to zero, and the boundary statements above identify which fields and parameters are deleted.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<p>Promoting QCD+QED to a quantum theory adds gauge-fixing terms for both gauge factors and Faddeev–Popov ghosts only for the non-abelian factor. The gluon ghosts cancel the unphysical gluon polarisations, while the abelian photon ghost decouples. Mode expansions give sixteen gluon polarisation states, two photon states, seventy-two quark states and twelve charged-lepton states counting colour and spin. The temporal components are constrained by Gauss's law, leaving eighteen physical bosonic and eighty-four fermionic states. No scalar, weak or neutrino mode appears.</p>
+<h2 id="the-one-sentence-version">The One-Sentence Version</h2>
+<p>Gauge fixing plus colour-only Faddeev–Popov ghosts promote QCD+QED to a quantum theory with eighteen physical gauge-boson states and eighty-four massive fermionic states.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<p>The full propagator derivations, the BRST and Coulomb-gauge constraint details, the ghost–gluon vertex formula, and the explicit mode-expansion normalisations are compressed. The full article lists the expansions and the path-integral measure.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

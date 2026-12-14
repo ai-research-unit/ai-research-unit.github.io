@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Bosonic $W$ and $Z$ Bosons: Two Masses, Three Polarizations and No Fermions (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The bosonic electroweak model has and with masses and, three polarizations each, gauge couplings fixed by and, and a massless photon; no fermion…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-bosonic-math0-and-math1-bosons-two-masses-three-polarizations-and-no-fermions-simplified"><strong>The Bosonic $W$ and $Z$ Bosons: Two Masses, Three Polarizations and No Fermions (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-bosonic-w-and-z-bosons-two-masses-three-polarizations-and-no-fermions.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The bosonic electroweak model has $W^\pm$ and $Z$ with masses $M_W=gv/2$ and $M_Z=\sqrt{g^2+g_{\mathrm Y}^2}v/2=M_W/\cos\theta_W$, three polarizations each, gauge couplings fixed by $g$ and $g_{\mathrm Y}$, and a massless photon; no fermion coupling exists.</p>
+<p><strong>Load-bearing ideas.</strong></p>
+<ol>
+<li><strong>Charged vector.</strong> $W^\pm=(W^1\mp iW^2)/\sqrt2$, $M_W=gv/2=2.62182\times10^{-18}$, charge $\pm1$.</li>
+<li><strong>Neutral vector.</strong> $Z=\cos\theta_W W^3-\sin\theta_W B$, $M_Z=M_W/\cos\theta_W=2.99020\times10^{-18}$.</li>
+<li><strong>Photon.</strong> $A=\sin\theta_W W^3+\cos\theta_W B$, $M_A=0$.</li>
+<li><strong>Polarizations.</strong> Three for each massive vector, two for the photon; the longitudinal modes are the eaten Goldstones.</li>
+<li><strong>Couplings and vertices.</strong> Higgs couplings $2M_W^2/v$ and $2M_Z^2/v$; the six gauge self-vertices are fixed by the curvatures. No spin-half line appears.</li>
+</ol>
+<p><strong>Qualifications.</strong> The masses are derived from $g$, $g_{\mathrm Y}$ and $v$. In this category there are no fermionic decays, so the widths are not the Standard Model's.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<p>The charged $W^\pm$ and neutral $Z$ are the two massive vector multiplets of the broken bosonic electroweak model. Their masses are $M_W=gv/2$ and $M_Z=M_W/\cos\theta_W$. Each has three polarizations, with the longitudinal mode supplied by the eaten Goldstone. The photon is the orthogonal massless neutral combination. There are no fermion couplings or fermionic decay channels in this category.</p>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The bosonic electroweak $W^\pm$ and $Z$ have three polarizations each and masses $M_W=gv/2$ and $M_Z=M_W/\cos\theta_W$, with gauge and Higgs couplings fixed by the curvatures and no fermion content.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<p>The detailed broken-basis vertices, the discussion of decay widths and the explicit neutral-current quantum numbers.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

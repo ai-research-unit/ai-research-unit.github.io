@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Bosonic Electroweak Thermodynamics: The Gauge-Higgs Plasma and the Electroweak Phase Transition__ (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The bosonic electroweak plasma has degrees of freedom in both phases and no spin-half or colour species; its one-loop finite-temperature potential…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-bosonic-electroweak-thermodynamics-the-gauge-higgs-plasma-and-the-electroweak-phase-transition-simplified"><strong>The Bosonic Electroweak Thermodynamics: The Gauge-Higgs Plasma and the Electroweak Phase Transition</strong> (simplified)</h1>
+<p>----&gt; <a href="../articles_physics/the-bosonic-electroweak-thermodynamics-the-gauge-higgs-plasma-and-the-electroweak-phase-transition.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The bosonic electroweak plasma has $12$ degrees of freedom in both phases and no spin-half or colour species; its one-loop finite-temperature potential has a Debye mass and a gauge-boson cubic barrier, giving a first-order critical temperature without any top-Yukawa term.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<ol>
+<li><strong>Plasma content.</strong> Symmetric: $4\times2+4=12$; broken: $3\times3+2+1=12$; no fermions or colour.</li>
+<li><strong>Potential.</strong> $V_T=\frac12(-\mu^2+cT^2)h^2-ETh^3+\frac{\lambda}{4}h^4+\cdots$, with $c=(3g^2+g_{\mathrm Y}^2)/16+\lambda/2$ and $E=[2g^3+(g^2+g_{\mathrm Y}^2)^{3/2}]/(96\pi)$.</li>
+<li><strong>No top term.</strong> No $y_t^2/4$ in $c$ and no top loop in $E$ or the free energy.</li>
+<li><strong>Critical point.</strong> $h_c=2ET_c/\lambda$, $T_c^2=\mu^2/(c-2E^2/\lambda)$.</li>
+<li><strong>Barrier.</strong> The cubic gauge-boson term gives a first-order one-loop transition; daisy resummation can weaken it. Below $T_c$: massive $W^\pm,Z$, photon, Higgs.</li>
+</ol>
+<h2 id="preserved-numbers-and-qualifications">Preserved Numbers and Qualifications</h2>
+<p>The one-loop first-order result is the perturbative starting point; a complete treatment includes ring resummation. There is no spin-half or colour contribution anywhere.</p>
+<p>The bosonic electroweak plasma has $g_*=12$ in both phases: symmetric $4\times2+4=12$ (four massless connections and four real scalar components) and broken $3\times3+2+1=12$ (three massive vectors, photon and Higgs). There are no spin-half or colour species. The high-temperature potential is $V_T(h;T)=\frac12(-\mu^2+cT^2)h^2-ETh^3+\frac{\lambda}{4}h^4+\cdots$, with Debye coefficient $c=(3g^2+g_{\mathrm Y}^2)/16+\lambda/2$ (no $y_t^2/4$) and cubic coefficient $E=[2g^3+(g^2+g_{\mathrm Y}^2)^{3/2}]/(96\pi)$ from the gauge-boson zero Matsubara modes (no top loop). The cubic term gives a first-order barrier at one loop; the degenerate minima occur at $h_c=2ET_c/\lambda$ and $T_c^2=\mu^2/(c-2E^2/\lambda)$. Daisy resummation modifies the cubic term and is required for a complete treatment. Below $T_c$ the plasma consists of massive $W^\pm,Z$, the massless photon and the Higgs; the photon dominates the entropy at low temperature, and there is no neutrino, quark-gluon or colour plasma. The sphaleron is the static bosonic saddle between gauge vacua and carries no fermion number. The free-energy and pressure formulas contain only bosonic terms.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<p>The bosonic electroweak plasma has twelve degrees of freedom in both phases. Its high-temperature potential gets a Debye mass from gauge and scalar loops and a cubic barrier from gauge-boson zero modes. There is no top-Yukawa contribution and no colour plasma. The one-loop potential gives a first-order transition with $h_c=2ET_c/\lambda$. Below the transition the plasma contains massive $W^\pm,Z$, the photon and the Higgs.</p>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The bosonic electroweak plasma has twelve degrees of freedom in both phases, no fermion or colour species, and a one-loop gauge-boson cubic barrier giving a first-order transition.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<p>The explicit thermal sum-integral derivation, the daisy resummation details and the low-temperature pressure expansion.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

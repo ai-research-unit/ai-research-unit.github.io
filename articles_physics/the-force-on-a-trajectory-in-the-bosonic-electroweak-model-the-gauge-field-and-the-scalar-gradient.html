@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Force on a Trajectory in the Bosonic Electroweak Model: The Gauge Field and the Scalar Gradient — Biquaternion Universe</title>
+  <meta name="description" content="We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-force-on-a-trajectory-in-the-bosonic-electroweak-model-the-gauge-field-and-the-scalar-gradient"><strong>The Force on a Trajectory in the Bosonic Electroweak Model: The Gauge Field and the Scalar Gradient</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-force-on-a-trajectory-in-the-bosonic-electroweak-model-the-gauge-field-and-the-scalar-gradient_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<p>We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives. The only gauge group is $\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$ with one scalar doublet; all fields in this category are bosonic.</p>
+<h2 id="introduction">Introduction</h2>
+<p><strong>The claim.</strong> In the guidance-equation picture, a bosonic trajectory follows the scalar doublet's conserved current. Its acceleration has two parts and only two: a gauge Lorentz force built from the electroweak field strengths, and the gradient of the scalar potential. There is no spin term because there is no spin-half field, and no colour term because there is no colour connection.</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;
+u^\mu=\frac{j^\mu}{\rho},\qquad
+m\frac{du^\mu}{d\tau}
+=q\,F^{\mu\nu}u_\nu+q_Z\,F_Z^{\mu\nu}u_\nu
+-\partial^\mu V_{\mathrm{eff}},\qquad
+V_{\mathrm{eff}}=V(H)+V_{\mathrm{grad}}(H)\;}
+$$</p>
+<p>where $j^\mu$ is the scalar doublet's current and $V_{\mathrm{grad}}$ contains the gradient and quantum-potential terms of the scalar modulus. The gauge force is the electroweak one; the scalar force is the gradient of the Mexican-hat potential.</p>
+<h2 id="the-guidance-current">The Guidance Current</h2>
+<p>The conserved current of the complex doublet is</p>
+<p>$$
+j^\mu=i\Bigl[H^\dagger D^\mu H-(D^\mu H)^\dagger H\Bigr],
+$$</p>
+<p>real by construction, with $D_\mu=\partial_\mu+ig\tau_aW^a_\mu+ig_{\mathrm Y}Y_{\mathrm{hch}}B_\mu$. The density is $\rho=j^0$ and the trajectory four-velocity is</p>
+<p>$$
+u^\mu=\frac{j^\mu}{\rho},\qquad u_\mu u^\mu=1.
+$$</p>
+<p>Differentiating along the worldline and using the scalar equation</p>
+<p>$$
+D_\mu D^\mu H+\mu^2H-2\lambda(H^\dagger H)H=0
+$$</p>
+<p>gives the force law below. The derivation is the scalar analogue of the parent guidance-equation derivation; the difference is that there is no Dirac current and therefore no spin transport equation.</p>
+<h2 id="the-gauge-force">The Gauge Force</h2>
+<p>The gauge part is the Lorentz force in the electroweak background:</p>
+<p>$$
+f^\mu_{\mathrm{gauge}}
+=q\,F^{\mu\nu}u_\nu+q_Z\,F_Z^{\mu\nu}u_\nu
++q_W\bigl(W^{+\mu\nu}u_\nu\bigr)\,\text{(charge-changing part)},
+$$</p>
+<p>with $q$ the electric charge of the trajectory, $q_Z$ its neutral-current charge, and $F^{\mu\nu}$, $F_Z^{\mu\nu}$ the broken-basis curvatures. In the symmetric basis the same force is written with the $\mathrm{SU}(2)_L$ and hypercharge curvatures and the generator of the representation.</p>
+<p>For a neutral trajectory $q=0$ and the long-range electromagnetic force vanishes; the $Z$ force is short range and suppressed by $1/M_Z^2$ in the local limit. For a charged trajectory the photon force is the long-range one. The $W^\pm$ part changes the charge of the trajectory and is short range.</p>
+<p>There is no Wong precession term because the trajectory carries no matrix-valued charge in the bosonic model: the only charge is the representation label of the scalar doublet, which is fixed. There is no spin force because there is no spin density.</p>
+<h2 id="the-scalar-gradient">The Scalar Gradient</h2>
+<p>The scalar part is the gradient of the effective scalar potential. For a real background $H_0=(0,(v+h)/\sqrt2)^T$,</p>
+<p>$$
+V(h)=\frac12m_h^2h^2+\frac{m_h^2}{2v}h^3+\frac{m_h^2}{8v^2}h^4,
+$$</p>
+<p>so</p>
+<p>$$
+-\frac{\partial V}{\partial h}
+=-m_h^2h-\frac{3m_h^2}{2v}h^2-\frac{m_h^2}{2v^2}h^3 .
+$$</p>
+<p>The linear term is the restoring force of the Higgs mode with range $1/m_h$; the quadratic and cubic terms are the self-interaction of the mode. At the vacuum $h=0$ the force vanishes; for a displacement along the flat direction of the symmetric phase the only force is the gauge one.</p>
+<p>The scalar modulus contributes a gradient term from the kinetic energy as well. In the polar decomposition $H=\rho_0\,e^{i\xi^a\tau_a/2}(0,1)^T/\sqrt2$, the modulus and the three Goldstone phases separate; the Goldstones are pure gauge and their gradients are absorbed by the longitudinal components of $W^\pm$ and $Z$. The physical scalar force is the gradient of the modulus potential above.</p>
+<h2 id="what-is-absent">What Is Absent</h2>
+<p>There is no spin–field force and no Stern–Gerlach term, because the model has no spin-half field and no spin density. There is no colour force, because the model has no colour connection and no colour index. There is no flavour-changing force, because there is no mixing matrix in the bosonic category. The only force terms are the gauge Lorentz force of the four connections and the scalar gradient of the Mexican-hat potential.</p>
+<h2 id="the-scalar-current-and-the-guidance-equation">The Scalar Current and the Guidance Equation</h2>
+<p>The bosonic electroweak model has one complex scalar doublet $H$. Its conserved current is</p>
+<p>$$
+j^\mu=i\left[H^\dagger D^\mu H-(D^\mu H)^\dagger H\right],
+$$</p>
+<p>with $D_\mu H=\partial_\mu H+ig\tau_aW^a_\mu H+ig_{\mathrm Y}Y_{\mathrm{hch}}B_\mu H$ and $Y_{\mathrm{hch}}=\tfrac12$. The current is real and gauge invariant; it is the Noether current of the global phase transformation $H\to e^{i\alpha}H$, which is part of the gauge group and is conserved on shell by the scalar equation. The temporal component is the density $\rho=j^0$, and the trajectory four-velocity is defined by</p>
+<p>$$
+u^\mu=\frac{j^\mu}{\rho},
+\qquad
+u_\mu u^\mu=1.
+$$</p>
+<p>The normalization $u_\mu u^\mu=1$ requires $j_\mu j^\mu=\rho^2$, which holds for a positive lumi-like density in the guidance-equation construction; in the scalar model the current is timelike for a positive-frequency solution and vanishes in the vacuum. The trajectory is the integral curve of $u^\mu$; it is not a particle worldline in the sense of a quantized spin-half field, but the guidance-equation kinematic variable associated with the scalar density.</p>
+<p>Differentiating $u^\mu$ along the worldline and using the scalar equation</p>
+<p>$$
+D_\mu D^\mu H+\mu^2H-2\lambda(H^\dagger H)H=0
+$$</p>
+<p>produces an acceleration with two contributions: the gauge Lorentz force from the connections and the gradient of the effective scalar potential. This is the derivation pattern of the parent guidance-equation article, with the Dirac current replaced by the scalar current and with no spin transport equation because there is no spin density. The scalar is a bosonic collective degree of freedom; its current has no spinor indices and no colour indices.</p>
+<p>In the symmetric phase, before the doublet acquires a vacuum expectation value, the scalar field has four real components and the current is the current of a four-component real scalar multiplet. The gauge force acts in the fundamental representation of $\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$; the potential force is the gradient of $-\mu^2H^\dagger H+\lambda(H^\dagger H)^2$. In the broken phase, after shifting $H$ to $(0,(v+h)/\sqrt2)^T$, the scalar current includes the Higgs current and the Goldstone currents; the Goldstone directions are pure gauge and their gradients are absorbed by the longitudinal components of $W^\pm$ and $Z$.</p>
+<h2 id="the-gauge-force-in-the-symmetric-and-broken-bases">The Gauge Force in the Symmetric and Broken Bases</h2>
+<p>In the symmetric basis the gauge force on the scalar trajectory is</p>
+<p>$$
+f^\mu_{\mathrm{gauge}}
+=g\,F^{a\mu\nu}J^{a}{}_\nu
++g_{\mathrm Y}\,B^{\mu\nu}J_Y{}_\nu,
+$$</p>
+<p>where $J^a{}_\nu$ and $J_Y{}_\nu$ are the representation currents of the doublet. In the broken mass basis, where the photon and $Z$ are defined by</p>
+<p>$$
+A_\mu=\sin\theta_W W^3_\mu+\cos\theta_W B_\mu,
+\qquad
+Z_\mu=\cos\theta_W W^3_\mu-\sin\theta_W B_\mu,
+$$</p>
+<p>the neutral force separates into an electromagnetic part with charge $q$ and coupling $e$, and a neutral-current part with coupling $g\cos\theta_W$ (or $g_Z=g/\cos\theta_W$ depending on the conventional normalization of the $Z$ current). The charged force involves $W^\pm$ and changes the charge of the scalar trajectory because the scalar doublet contains both charged and neutral components.</p>
+<p>The long-range piece is the photon force. Since $M_A=0$, the electromagnetic interaction has an infinite-range $1/r$ potential between separated charged scalar configurations. The $Z$ and $W$ forces are short range, with Yukawa suppression $e^{-M_Z r}/r$ and $e^{-M_W r}/r$; at distances larger than $1/M_W$ they are negligible. The scalar current couples to the $W$ and $Z$ with strengths fixed by the gauge couplings and the representation; there is no independent magnetic moment or anomalous coupling because the scalar has spin zero and no spin density. There is no Stern–Gerlach term, no spin–field coupling, no Wong precession term and no colour Lorentz force. The Wong precession term in the parent appears for a colored particle carrying a matrix-valued charge that precesses in the gauge field; here there is no colour representation and no matrix-valued charge beyond the fixed representation of the doublet.</p>
+<p>The electric charge of the scalar doublet components is $Q=T_3+Y$: $H^+$ has charge $+1$, $H^0$ has charge $0$, and their conjugates have the opposite charges. A trajectory built from the upper component couples to the photon with unit charge; a trajectory built from the lower component is neutral in the broken vacuum. The scalar current in the broken phase is a combination of these components; its electromagnetic coupling is determined by the component composition. The $W^\pm$ coupling connects the two components and is therefore charge-changing, as in the parent electroweak theory.</p>
+<h2 id="the-scalar-gradient-and-the-effective-potential">The Scalar Gradient and the Effective Potential</h2>
+<p>The scalar force from the potential is minus the gradient of the effective potential with respect to the scalar field. In the broken phase with $H=(0,(v+h)/\sqrt2)^T$,</p>
+<p>$$
+V(h)=\frac12m_h^2h^2+\frac{m_h^2}{2v}h^3+\frac{m_h^2}{8v^2}h^4,
+$$</p>
+<p>so</p>
+<p>$$
+-\frac{\partial V}{\partial h}
+=-m_h^2h-\frac{3m_h^2}{2v}h^2-\frac{m_h^2}{2v^2}h^3.
+$$</p>
+<p>The linear term is the restoring force of the radial Higgs mode with mass $m_h$; the quadratic and cubic terms are the nonlinear self-interactions. The force vanishes at $h=0$, the vacuum. For a homogeneous scalar condensate the gradient vanishes and the trajectory is force-free in the scalar sector except for the time-dependent damping in a cosmological background; for an inhomogeneous configuration the gradient pushes the field toward the vacuum.</p>
+<p>In the symmetric phase the potential is $V(H)=-\mu^2H^\dagger H+\lambda(H^\dagger H)^2$. The gradient is</p>
+<p>$$
+-\partial^\mu V=-2\left(-\mu^2+2\lambda H^\dagger H\right)H^\dagger\cdots
+$$</p>
+<p>in the appropriate real-component notation; the origin is unstable for $\mu^2&gt;0$ and the force pushes the field outward toward the vacuum manifold $H^\dagger H=v^2/2$. On the vacuum manifold the potential gradient vanishes; the only force is the gauge force. The Goldstone directions along the vacuum manifold are flat in the potential; in the gauge theory they are eaten by the massive vectors, and their would-be gradient forces become the longitudinal vector interactions.</p>
+<p>There is also a gradient term from the scalar kinetic energy in the polar decomposition. Write</p>
+<p>$$
+H=\frac{\rho}{\sqrt2}U(\xi)\begin{pmatrix}0\\1\end{pmatrix},
+$$</p>
+<p>where $U(\xi)=\exp(i\xi^a\tau_a)$ is a gauge rotation and $\rho$ is the modulus. The kinetic term becomes</p>
+<p>$$
+(D_\mu H)^\dagger D^\mu H
+=\frac12(\partial_\mu\rho)^2
++\frac{\rho^2}{8}\operatorname{tr}\left[(D_\mu U)U^{-1}\right]^2.
+$$</p>
+<p>The angular part is the Goldstone kinetic term; in unitary gauge $U=1$ and it vanishes, while the gauge fields acquire masses proportional to $\rho^2$. The physical scalar force is the gradient of the modulus potential; the angular gradients are gauge artefacts absorbed into the longitudinal vector modes. This is the bosonic analogue of the phase-force separation in the parent, without any spin or colour contribution.</p>
+<h2 id="comparison-with-the-parent-and-with-the-pure-higgs-case">Comparison with the Parent and with the Pure Higgs Case</h2>
+<p>In the parent electroweak model the trajectory current is the sum of the scalar current and the spin-half currents; the spin-half part carries spin density, a magnetic moment and a Dirac equation. In this category the spin-half currents are deleted, so the only current is the scalar current and the only force is the gauge Lorentz force plus the scalar gradient. The absence of the spin term is not an approximation; there is no spin-half field to supply it. The absence of the colour force is similarly structural: there is no colour connection and no colour index.</p>
+<p>In the pure Higgs sector (no gauge fields) the gauge force is absent and only the scalar gradient remains. In the charged Proca case the scalar doublet and Higgs are absent, so the scalar current and scalar gradient are absent and the force on a charge is the Maxwell-Proca Lorentz force. The bosonic electroweak model combines both: the four connections supply the gauge force and the doublet supplies the scalar current and the scalar gradient. This is why the force law has exactly two terms, one gauge and one scalar, with no third term from spin or colour.</p>
+<h2 id="checks-on-the-force-law">Checks on the Force Law</h2>
+<p>First, the guidance current is $j^\mu=i[H^\dagger D^\mu H-(D^\mu H)^\dagger H]$ and $u^\mu=j^\mu/\rho$. Second, the gauge force in the broken basis has a long-range photon term for charge, a short-range $Z$ term and a short-range charge-changing $W^\pm$ term, all with couplings fixed by $g,g_{\mathrm Y},\theta_W$. Third, the scalar force is the gradient of the broken potential with linear restoring term $m_h^2h$ and nonlinear terms fixed by $m_h,v$. Fourth, there is no spin force, no Stern–Gerlach term, no Wong precession, no colour force and no flavour-changing force. Fifth, at $h=0$ the scalar force vanishes and the vacuum is force-free in the scalar sector. Sixth, on the vacuum manifold the potential gradient vanishes and only the gauge force remains; the angular Goldstone gradients are gauge artefacts. These checks confirm that the trajectory force has exactly the two bosonic contributions and no hidden spin-half or colour term.</p>
+<h2 id="standing">Standing</h2>
+<p>The parent trajectory article is <a href="the-force-on-a-trajectory-in-the-electroweak-model-the-charged-and-neutral-currents.html">The Force on a Trajectory in the Electroweak Model: The Charged and Neutral Currents</a>. The scalar current is derived in <a href="the-field-equations-of-the-bosonic-electroweak-model-yang-mills-and-the-scalar-doublet.html">The Field Equations of the Bosonic Electroweak Model</a>. The potential is <a href="the-two-vector-masses-and-the-higgs-potential-one-doublet-four-parameters-and-the-tadpole-condition.html">The Two Vector Masses and the Higgs Potential</a>.</p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li>Guidance equation $u^\mu=j^\mu/\rho$ from the scalar current $j^\mu=i[H^\dagger D^\mu H-(D^\mu H)^\dagger H]$.</li>
+<li>Gauge force: photon term for charge, $Z$ term for neutral current, $W^\pm$ term for charge changing; short-range suppression $1/M_{W,Z}^2$.</li>
+<li>Scalar force: gradient of $V(h)$ with linear restoring term $m_h^2h$.</li>
+<li>No spin force, no Wong precession, no colour force, no flavour-changing force.</li>
+<li>At $h=0$ the scalar force vanishes and the vacuum is force-free in the scalar sector.</li>
+</ol>
+<h2 id="summary">Summary</h2>
+<p>A bosonic trajectory follows the scalar doublet current and feels the electroweak Lorentz force plus the gradient of the scalar potential. The photon force is long range for charged trajectories; the $Z$ and $W$ forces are short range and suppressed by the vector masses.</p>
+<p>The scalar gradient is the restoring force of the Higgs mode with range $1/m_h$, and it vanishes at the vacuum. There is no spin force, no Wong precession, no colour force and no flavour-changing force in the bosonic electroweak model.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$j^\mu$</td>
+<td>Scalar doublet current</td>
+</tr>
+<tr>
+<td>$\rho=j^0$</td>
+<td>Density</td>
+</tr>
+<tr>
+<td>$u^\mu$</td>
+<td>Trajectory four-velocity</td>
+</tr>
+<tr>
+<td>$F^{\mu\nu},F_Z^{\mu\nu}$</td>
+<td>Broken-basis curvatures</td>
+</tr>
+<tr>
+<td>$V(h)$</td>
+<td>Broken scalar potential</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-force-on-a-trajectory-in-the-electroweak-model-the-charged-and-neutral-currents.html">The Force on a Trajectory in the Electroweak Model</a>. The parent trajectory article.</li>
+<li><a href="the-field-equations-of-the-bosonic-electroweak-model-yang-mills-and-the-scalar-doublet.html">The Field Equations of the Bosonic Electroweak Model</a>. The current and its conservation.</li>
+<li><a href="the-two-vector-masses-and-the-higgs-potential-one-doublet-four-parameters-and-the-tadpole-condition.html">The Two Vector Masses and the Higgs Potential</a>. The scalar potential.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

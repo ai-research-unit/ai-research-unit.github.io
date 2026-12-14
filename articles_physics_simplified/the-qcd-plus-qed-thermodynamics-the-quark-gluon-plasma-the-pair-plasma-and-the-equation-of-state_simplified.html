@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The QCD+QED Thermodynamics: The Quark-Gluon Plasma, the Pair Plasma and the Equation of State (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. At high temperature QCD+QED is a quark–gluon plasma with the photon and charged leptons and; at it is an electron–positron–photon pair plasma with…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-qcdqed-thermodynamics-the-quark-gluon-plasma-the-pair-plasma-and-the-equation-of-state-simplified"><strong>The QCD+QED Thermodynamics: The Quark-Gluon Plasma, the Pair Plasma and the Equation of State (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-qcd-plus-qed-thermodynamics-the-quark-gluon-plasma-the-pair-plasma-and-the-equation-of-state.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> At high temperature QCD+QED is a quark–gluon plasma with the photon and charged leptons and $g_*=18+\tfrac78\cdot84=91.5$; at $T\sim m_e$ it is an electron–positron–photon pair plasma with $g_*=5.5$; below $m_e$ only the photon gas remains. There is no weak, scalar or neutrino transition.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-degrees-of-freedom">1. Degrees of freedom</h3>
+<ul>
+<li>Bosons: gluons $8\times2=16$; photon $1\times2=2$; total $g_{\mathrm{bos}}=18$.</li>
+<li>Fermions: quarks $6\times3\times2\times2=72$; charged leptons $3\times2\times2=12$; total $g_{\mathrm{ferm}}=84$.</li>
+<li>Weighted:
+$$
+g_*=g_{\mathrm{bos}}+\frac78g_{\mathrm{ferm}}=18+\frac78\cdot84=91.5.
+$$
+No neutrino, $W/Z$ or scalar degrees of freedom.</li>
+</ul>
+<h3 id="2-massless-equation-of-state">2. Massless equation of state</h3>
+<p>For $g_*$ massless degrees of freedom:
+$$
+p=\frac{\pi^2}{90}g_*T^4,\qquad
+\varepsilon=3p=\frac{\pi^2}{30}g_*T^4,\qquad
+s=\frac{4p}{T}.
+$$
+Interactions modify this via the QCD trace anomaly (running of $g_s$, quark masses) near the confinement crossover $T_c\sim150\text{--}160\ \mathrm{MeV}$ and via QED plasma screening ($\alpha$ corrections).</p>
+<h3 id="3-quarkgluon-plasma">3. Quark–gluon plasma</h3>
+<p>For $T\gtrsim\Lambda_{\mathrm{QCD}}$, quarks and gluons are deconfined and chiral symmetry is restored; the transition with physical light quark masses is a crossover. The photon is screened with a Debye mass $m_D^2\sim e^2\sum N_cQ_f^2\,\partial n/\partial\mu$; quarks and charged leptons contribute, neutrinos would not (absent).</p>
+<h3 id="4-pair-plasma">4. Pair plasma</h3>
+<p>Near $T\sim m_e$: photons plus relativistic electron–positron pairs,
+$$
+g_*^{\mathrm{pair}}=2+\frac78\cdot4=5.5.
+$$
+At $T\ll m_e$ the pairs annihilate and only the photon remains: $g_*=2$, with
+$$
+p=\frac{\pi^2T^4}{45},\qquad \varepsilon=\frac{\pi^2T^4}{15}.
+$$
+Muons appear when $T\sim m_\mu$, adding up to $10.5$ for the three charged leptons in the relativistic limit. Chemical potentials enforce electric charge neutrality and fixed net quark number; there is no weak conversion between protons and neutrons.</p>
+<h3 id="5-absence-checks">5. Absence checks</h3>
+<p>No $W,Z$ threshold, no electroweak transition, no scalar transition, no neutrino decoupling or neutrino contribution. The only phase transition is the QCD confinement/chiral crossover.</p>
+<h3 id="6-additional-review-points">6. Additional review points</h3>
+<ul>
+<li>At high temperature the plasma contains gluons, quarks, photons, and charged leptons, with $g_*$ counting 16 gluon, 2 photon, 72 quark, and 12 lepton states.</li>
+<li>Relativistic pressure and energy density follow $P=g_*\pi^2T^4/90$ and $\epsilon=g_*\pi^2T^4/30$ with $7/8$ for fermions, plus interaction corrections.</li>
+<li>The colour sector changes degrees of freedom at $T\sim\Lambda_{\mathrm{QCD}}$ through confinement or a crossover; the electromagnetic sector has only mass thresholds.</li>
+<li>At low temperature the plasma becomes a photon gas with exponentially suppressed electron–positron pairs plus a hadron gas.</li>
+<li>Electric charge neutrality fixes the charge chemical potential; colour neutrality is automatic for colour-singlet physical states.</li>
+</ul>
+<h3 id="why-this-article-is-longer-than-a-bare-definition">Why this article is longer than a bare definition</h3>
+<p>The full article counts the relativistic degrees of freedom, writes the ideal-gas equation of state and the interaction corrections, distinguishes the colour crossover from electromagnetic thresholds, and explains charge neutrality.</p>
+<h3 id="7-key-checks-and-limits">7. Key checks and limits</h3>
+<p><strong>Derivation snapshot.</strong> For a relativistic ideal gas the pressure is $P=g_*\pi^2T^4/90$ and the energy density is $\epsilon=g_*\pi^2T^4/30$ for bosons plus the corresponding Fermi-Dirac coefficient $7/8$ for fermions, where $g_*$ counts the relativistic degrees of freedom. The gluons contribute $2(N_c^2-1)=16$ bosonic states; the photon contributes $2$; the six quarks with three colours and particle-antiparticle degrees of freedom contribute $6\times3\times2\times2=72$ fermionic states before spin; the three charged leptons contribute $3\times2\times2=12$ fermionic states.</p>
+<p><strong>Counting check.</strong> At high temperature the relativistic degrees of freedom count gluons (16 bosonic), photon (2 bosonic), six quark flavours (72 fermionic including colour and particle-antiparticle), and three charged leptons (12 fermionic). The pressure and energy density follow from the standard $g_*$ formulas plus interaction corrections.</p>
+<p><strong>Limit check.</strong> At low temperature the coloured sector is replaced by a hadron gas and the electromagnetic sector by a photon gas with suppressed pairs; the equation of state must match the high-temperature one across the crossover through the appropriate degrees-of-freedom change.</p>
+<p><strong>Place in the category.</strong> The thermodynamic content follows from the species count in The Content and Coefficients and the fluid description in The Fluid of QCD+QED. The photon gas limit is in The Photon Gas and the Pair Plasma. The parent limits are obtained by setting the other coupling to zero, and the boundary statements above identify which fields and parameters are deleted.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<p>The high-temperature massless content is $18$ bosonic and $84$ fermionic degrees of freedom, giving $g_*=91.5$. The quark–gluon plasma exists above $T_c\sim150\text{--}160\ \mathrm{MeV}$ with interactions described by the trace anomaly and QED screening. Near $T\sim m_e$ an electron–positron–photon pair plasma has $g_*=5.5$, and below $m_e$ the pairs annihilate leaving a photon gas with $g_*=2$. Chemical potentials enforce charge neutrality and conserve quark and lepton numbers. No weak, scalar or neutrino transition occurs.</p>
+<h2 id="the-one-sentence-version">The One-Sentence Version</h2>
+<p>The QCD+QED equation of state counts $g_*=91.5$ at high temperature, crosses the QCD confinement transition near $150\text{--}160\ \mathrm{MeV}$, passes through an $e^\pm\gamma$ pair plasma with $g_*=5.5$, and ends as a photon gas with $g_*=2$.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<p>The interaction measure and lattice details, the Debye screening formula, the Boltzmann-suppressed pair density and freeze-out, and the full equation-of-state table are compressed. The full article contains the table and the checks.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Stability of the Potential: The Bosonic One-Loop Effective Potential__ (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The bosonic electroweak potential is stable at one loop: gauge and scalar loops give positive contributions and the negative top-quark term that…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-stability-of-the-potential-the-bosonic-one-loop-effective-potential-simplified"><strong>The Stability of the Potential: The Bosonic One-Loop Effective Potential</strong> (simplified)</h1>
+<p>----&gt; <a href="../articles_physics/the-stability-of-the-potential-the-bosonic-one-loop-effective-potential.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The bosonic electroweak potential is stable at one loop: gauge and scalar loops give positive contributions and the negative top-quark term that can destabilise the Standard Model vacuum is absent; the only UV issue is the Landau pole.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<ol>
+<li><strong>Potential.</strong> $V_0=-\frac{\mu^2}{2}h^2+\frac{\lambda}{4}h^4$; $V_1=\frac{1}{64\pi^2}\sum_{\mathrm{bosons}} n_i m_i^4(h)[\ln(m_i^2/\mu^2)-c_i]$; no spin-half term.</li>
+<li><strong>Masses.</strong> $m_W=gh/2$, $m_Z=\sqrt{g^2+g_{\mathrm Y}^2}h/2$, $m_A=0$; radial and three Goldstone scalar masses.</li>
+<li><strong>Large field.</strong> Effective quartic positive; positive $h^4\ln(h^2/\mu^2)$ coefficient; no top-induced second minimum.</li>
+<li><strong>Running.</strong> Positive scalar and gauge-quartic terms keep $\lambda&gt;0$; growth to Landau pole, no sign change.</li>
+<li><strong>Absences and caveats.</strong> No colour or spin-half loops; scale choice, Goldstone resummation and Landau pole limit validity.</li>
+</ol>
+<h2 id="preserved-numbers-and-qualifications">Preserved Numbers and Qualifications</h2>
+<p>The one-loop effective potential is scale-dependent and fails at the Landau pole; Goldstone masses are negative inside the broken phase and need resummation.</p>
+<p>The bosonic one-loop effective potential is $V_{\mathrm{eff}}(h)=V_0(h)+\frac{1}{64\pi^2}\sum_{i\in\text{bosons}}n_i m_i^4(h)[\ln(m_i^2(h)/\bar\mu^2)-c_i]$, with $V_0=-\frac{\mu^2}{2}h^2+\frac{\lambda}{4}h^4$, $\mu^2=\lambda v^2$, and the sum over the four gauge fields, the radial Higgs and three Goldstones ($W^\pm$ weight $6$, $Z$ weight $3$, radial $1$, Goldstones $3$; photon massless so no contribution). There is no top-quark term $-3y_t^4h^4/(32\pi^2)[\ln(m_t^2(h)/\bar\mu^2)-3/2]$ and no other spin-half or colour loop, so the negative fermionic contribution that destabilises the Standard Model vacuum at large field is absent. At large $h$ the effective potential behaves as $\frac{h^4}{4}[\lambda+\frac{1}{16\pi^2}(\frac{3}{16}[2g^4+(g^2+g_{\mathrm Y}^2)^2]+12\lambda^2)\ln(h^2/\bar\mu^2)+\cdots]$, whose logarithmic coefficient is positive for $\lambda&gt;0$ and is half the corresponding beta-function combination. Hence the potential is bounded below at one loop, with the electroweak minimum stable against large-field runaway; the only ultraviolet issue is the Landau pole of $\lambda$ and the gauge couplings. Qualifications: $\bar\mu$ should be chosen of order $h$ or the largest field-dependent mass, the one-loop potential fails at the strong-coupling scale, and the tachyonic Goldstone masses for $h&lt;v$ require standard resummation or a suitable gauge.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<p>The bosonic electroweak potential is stable at one loop. Gauge-boson and scalar loops give positive contributions to the effective potential. The negative top-quark term of the Standard Model is absent. At large field values the effective quartic stays positive, and the running quartic grows toward a Landau pole. There are no colour or spin-half contributions.</p>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The bosonic electroweak potential is one-loop stable because gauge and scalar loops are positive and the destabilising top loop is absent, leaving only a UV Landau pole.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<p>The explicit Coleman–Weinberg sum, the renormalisation constants, the Goldstone resummation and the large-field logarithmic coefficient.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

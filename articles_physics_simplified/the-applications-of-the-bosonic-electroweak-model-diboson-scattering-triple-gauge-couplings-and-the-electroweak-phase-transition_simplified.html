@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Applications of the Bosonic Electroweak Model: Diboson Scattering, Triple Gauge Couplings and the Electroweak Phase Transition__ (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The bosonic electroweak model gives definite tree-level predictions for diboson scattering, the two triple gauge couplings and the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-applications-of-the-bosonic-electroweak-model-diboson-scattering-triple-gauge-couplings-and-the-electroweak-phase-transition-simplified"><strong>The Applications of the Bosonic Electroweak Model: Diboson Scattering, Triple Gauge Couplings and the Electroweak Phase Transition</strong> (simplified)</h1>
+<p>----&gt; <a href="../articles_physics/the-applications-of-the-bosonic-electroweak-model-diboson-scattering-triple-gauge-couplings-and-the-electroweak-phase-transition.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The bosonic electroweak model gives definite tree-level predictions for diboson scattering, the two triple gauge couplings and the finite-temperature electroweak phase transition, using only its four parameters and no spin-half input.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<ol>
+<li><strong>Diboson scattering.</strong> $VV\to VV$ amplitudes combine the quartic vertices, $\gamma/Z$ exchange and Higgs exchange; the gauge-Higgs cancellation removes the bad high-energy growth and requires the single Higgs.</li>
+<li><strong>Triple gauge couplings.</strong> $g_{\gamma WW}=e$, $g_{ZWW}=g\cos\theta_W$, so their ratio is $\cot\theta_W$; all anomalous couplings vanish.</li>
+<li><strong>Phase transition.</strong> At finite temperature $V_T(\rho)=V(\rho)+\tfrac{T^2}{24}\sum c_iM_i^2(\rho)+\cdots$; the origin becomes the minimum above $T_c\sim v$.</li>
+<li><strong>Transition order.</strong> Vector loops generate a cubic barrier in the one-loop potential; at the physical Higgs mass the transition is not strongly first order (crossover in the full Standard Model). No spin-half loop contributes.</li>
+<li><strong>Scope.</strong> No fermion decay or fermion-scattering application exists in this category.</li>
+</ol>
+<h2 id="preserved-numbers-and-qualifications">Preserved Numbers and Qualifications</h2>
+<p>The $T_c$ and latent heat are order-of-magnitude statements fixed by the four parameters; no spin-half loop shifts the transition. The thermal potential is given schematically.</p>
+<p>Diboson scattering amplitudes are built from the four gauge quartic vertices, the two triple gauge vertices and the $hVV$ Higgs couplings. At high energy the individual longitudinal amplitudes grow as $E^4$ and $E^2$, but gauge invariance relates the contact, gauge-exchange and Higgs-exchange terms so that the growing pieces cancel and the residual is at most constant; without the Higgs exchange the amplitude grows as $E^2/v^2$ and violates unitarity around $\sqrt{s}\sim4\pi v$. The same cancellations hold for $WZ$, $ZZ$, $W^+W^-\to ZZ$ and the mixed channels, with no fermion-loop or colour-loop contributions. The triple gauge couplings are $g_{\gamma WW}=e=g\sin\theta_W$ and $g_{ZWW}=g\cos\theta_W$, with ratio $\cot\theta_W$ and $g_{ZWW}/g_{\gamma WW}=\cot\theta_W$; the neutral triple vertices $ZZZ$, $ZZ\gamma$, $Z\gamma\gamma$ and $\gamma\gamma\gamma$ vanish at tree level. All anomalous triple-coupling parameters vanish in the renormalisable model. At finite temperature the bosonic gauge-Higgs plasma has one-loop effective potential with a vector-loop cubic term; the symmetry is restored at high $T$, $T_c\sim v$, and at the physical $m_h$ the transition is not strongly first order (a crossover in the full Standard Model). There is no top loop, no fermionic decay and no baryon-asymmetry generation. All three applications use only the four parameters $g,g_{\mathrm Y},v,m_h$ or $(e,\theta_W,v,m_h)$.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<p>The bosonic electroweak model predicts diboson scattering through its quartic and triple gauge vertices plus Higgs exchange. The single Higgs is required to restore unitarity of longitudinal-vector scattering. The two triple gauge couplings are $e$ and $g\cos\theta_W$, with ratio $\cot\theta_W$ and no anomalous parameters. At finite temperature the gauge-Higgs plasma restores the symmetry above $T_c\sim v$. The vector-loop cubic term can produce a barrier, but at the physical Higgs mass the transition is not strongly first order; there is no spin-half contribution.</p>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>Bosonic Electroweak predicts diboson scattering, the fixed triple gauge couplings $e$ and $g\cos\theta_W$, and a gauge-Higgs phase transition above $T_c\sim v$ that is not strongly first order at the physical Higgs mass, all from four parameters.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<p>The explicit scattering amplitudes, the anomalous-coupling parameterisation, the field-dependent mass formulas and the thermal effective-potential coefficients.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

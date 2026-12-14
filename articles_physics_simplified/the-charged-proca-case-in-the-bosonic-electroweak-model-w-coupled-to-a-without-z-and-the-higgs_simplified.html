@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Charged Proca Case in the Bosonic Electroweak Model: $W^\pm$ Coupled to $A$ Without $Z$ and the Higgs__ (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The charged Proca case keeps massive coupled to the photon and deletes the, scalar doublet and Higgs; it has two parameters and, breaks gauge…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-charged-proca-case-in-the-bosonic-electroweak-model-math0-coupled-to-math1-without-math2-and-the-higgs-simplified"><strong>The Charged Proca Case in the Bosonic Electroweak Model: $W^\pm$ Coupled to $A$ Without $Z$ and the Higgs</strong> (simplified)</h1>
+<p>----&gt; <a href="../articles_physics/the-charged-proca-case-in-the-bosonic-electroweak-model-w-coupled-to-a-without-z-and-the-higgs.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The charged Proca case keeps massive $W^\pm$ coupled to the photon and deletes the $Z$, scalar doublet and Higgs; it has two parameters $e$ and $M_W$, breaks gauge invariance through the Proca mass, and fails longitudinal unitarity above $M_W$.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<ol>
+<li><strong>Density.</strong> $\mathcal L_{\mathrm{Proca}}=-\frac14F^2-\frac12W^+_{\mu\nu}W^{-\mu\nu}+M_W^2W^+_\mu W^{-\mu}+ieA_\mu(W^+_\nu W^{-\nu\mu}-W^-_\nu W^{+\nu\mu})+\text{quartic}$.</li>
+<li><strong>Deleted.</strong> $Z$, scalar doublet, Higgs, Goldstones; no spin-half, no colour.</li>
+<li><strong>Parameters.</strong> $e$ and $M_W$.</li>
+<li><strong>Proca obstruction.</strong> Longitudinal propagator $q_\mu q_\nu/M_W^2$ grows with energy; no Goldstone/Higgs partner; unitarity fails above $M_W$.</li>
+<li><strong>Consequences.</strong> Ward identity for photon amplitudes fails; cutoff $\Lambda\lesssim M_W$; effective theory, not renormalisable gauge theory. States: $2+6=8$.</li>
+</ol>
+<h2 id="preserved-numbers-and-qualifications">Preserved Numbers and Qualifications</h2>
+<p>The photon remains massless and the electromagnetic current is conserved. The charged vector current is conserved only in the massless limit.</p>
+<p>The charged Proca case keeps $W^\pm$ and the photon $A$ with density $-\frac14F^2-\frac12|D W-D W|^2+M_W^2W^+W^-$, where $D_\mu W^\pm_\nu=\partial_\mu W^\pm_\nu\mp ieA_\mu W^\pm_\nu$ generates the $AWW$ triple and $AAWW$ quartic vertices; the parameters are $e$ and $M_W$. It deletes the $Z$, the scalar doublet, the Higgs and the Goldstones, leaves $\mathrm{U}(1)_{\mathrm{em}}$ as an exact gauge symmetry of the massless part, and has no spin-half or colour fields. The Proca mass term breaks local gauge invariance explicitly, so the Ward identity $q^\mu\mathcal M_\mu=0$ fails; the longitudinal polarization $\varepsilon_L^\mu\sim p^\mu/M_W$ makes the longitudinal $W^+W^-\to W^+W^-$ amplitude grow as $E^2/M_W^2$, and without a Goldstone/Higgs partner unitarity is violated around $M_W$. The theory is therefore an effective theory with cutoff $\Lambda\lesssim M_W$, not a complete renormalisable quantum field theory; it can be viewed as the large-Higgs-mass limit of the bosonic electroweak model below the cutoff. The physical states are the photon (two polarisations) and $W^\pm$ (three each), total $8$; the unitary-gauge Proca propagator is $-i(g_{\mu\nu}-p_\mu p_\nu/M_W^2)/(p^2-M_W^2+i\epsilon)$. The global electromagnetic charge is conserved, and the charged vector current is conserved ordinarily, but the longitudinal amplitude is unprotected.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<p>The charged Proca case keeps $W^\pm$ and the photon and deletes the $Z$, scalar doublet and Higgs. Its Lagrangian is the Proca mass term plus minimal electromagnetic coupling. It has two parameters, $e$ and $M_W$. The longitudinal vector mode has no Higgs or Goldstone partner, so unitarity fails above $M_W$. The case is an effective cutoff theory with no spin-half or colour fields.</p>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The charged Proca case is $W^\pm$ minimally coupled to the photon with a Proca mass, no $Z$ or Higgs, two parameters, and a cutoff at $M_W$ because longitudinal unitarity fails.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<p>The explicit amplitude growth calculation, the Ward identity derivation and the list of higher-dimensional counterterms.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

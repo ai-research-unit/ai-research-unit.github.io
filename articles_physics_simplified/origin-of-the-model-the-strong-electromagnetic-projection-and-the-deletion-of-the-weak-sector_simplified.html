@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Origin of the Model: The Strong-Electromagnetic Projection and the Deletion of the Weak Sector (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. QCD+QED is the Standard Model restricted to by deleting the weak sector: it keeps the gluon octet, the photon, nine charged fermion species, nine…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="origin-of-the-model-the-strong-electromagnetic-projection-and-the-deletion-of-the-weak-sector-simplified"><strong>Origin of the Model: The Strong-Electromagnetic Projection and the Deletion of the Weak Sector (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/origin-of-the-model-the-strong-electromagnetic-projection-and-the-deletion-of-the-weak-sector.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> QCD+QED is the Standard Model restricted to $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{\mathrm{em}}$ by deleting the weak sector: it keeps the gluon octet, the photon, nine charged fermion species, nine masses, two couplings and $\theta_{\mathrm{QCD}}$, with no scalar, giving twelve parameters.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-a-projection-not-a-new-model">1. A projection, not a new model</h3>
+<p>The Standard Model stays intact with its complete Lagrangian and weak sector. This category is the particular case obtained by keeping the colour and electromagnetic rows and deleting everything that exists only because of the weak sector.</p>
+<h3 id="2-what-is-deleted">2. What is deleted</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Deleted object</th>
+<th>What goes with it</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$W^\pm_\mu$, $Z_\mu$</td>
+<td>weak charged and neutral currents, mixing angle, weak coupling</td>
+</tr>
+<tr>
+<td>scalar doublet $H$</td>
+<td>symmetry breaking, $v$, $m_h$, quartic coupling</td>
+</tr>
+<tr>
+<td>Yukawa and $h\bar ff$ terms</td>
+<td>the Yukawa couplings; retained masses become Dirac masses</td>
+</tr>
+<tr>
+<td>neutrinos</td>
+<td>no retained colour or electric interaction</td>
+</tr>
+<tr>
+<td>CKM matrix</td>
+<td>removable by flavour rotations without the charged current</td>
+</tr>
+</tbody>
+</table></div>
+<p>The neutrinos go because they are colourless and electrically neutral; once the weak current is deleted, no dimension-four term contains them. The CKM matrix disappears because with no charged current the six quark fields can be rephased so that the mass matrix is diagonal.</p>
+<h3 id="3-what-is-kept">3. What is kept</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Kept object</th>
+<th>Representation under $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{\mathrm{em}}$</th>
+<th style="text-align: right;">Count</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>gluon octet</td>
+<td>$(\mathbf 8,0)$</td>
+<td style="text-align: right;">8</td>
+</tr>
+<tr>
+<td>photon</td>
+<td>$(\mathbf 1,0)$</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>up-type quarks $u,c,t$</td>
+<td>$(\mathbf 3,+\tfrac23)$</td>
+<td style="text-align: right;">3 Dirac species</td>
+</tr>
+<tr>
+<td>down-type quarks $d,s,b$</td>
+<td>$(\mathbf 3,-\tfrac13)$</td>
+<td style="text-align: right;">3 Dirac species</td>
+</tr>
+<tr>
+<td>charged leptons $e,\mu,\tau$</td>
+<td>$(\mathbf 1,-1)$</td>
+<td style="text-align: right;">3 Dirac species</td>
+</tr>
+</tbody>
+</table></div>
+<p>The charge matrix in the basis $(u,c,t,d,s,b,e,\mu,\tau)$ is
+$$
+Q=\mathrm{diag}\Big(+\tfrac23,+\tfrac23,+\tfrac23,\,-\tfrac13,-\tfrac13,-\tfrac13,\,-1,-1,-1\Big).
+$$</p>
+<h3 id="4-the-counts-12-parameters-9-gauge-fields-9-fermion-species">4. The counts: 12 parameters, 9 gauge fields, 9 fermion species</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Item</th>
+<th style="text-align: right;">Standard Model</th>
+<th style="text-align: right;">QCD+QED</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Gauge group</td>
+<td style="text-align: right;">$\mathrm{SU}(3)_c\times\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$</td>
+<td style="text-align: right;">$\mathrm{SU}(3)_c\times\mathrm{U}(1)_{\mathrm{em}}$</td>
+</tr>
+<tr>
+<td>Gauge fields</td>
+<td style="text-align: right;">12</td>
+<td style="text-align: right;">9</td>
+</tr>
+<tr>
+<td>Fermion species</td>
+<td style="text-align: right;">12</td>
+<td style="text-align: right;">9</td>
+</tr>
+<tr>
+<td>Real scalar</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Parameters</td>
+<td style="text-align: right;">19</td>
+<td style="text-align: right;">12</td>
+</tr>
+</tbody>
+</table></div>
+<p>The twelve parameters are $g_s$, $e$, the six quark masses $m_u,m_d,m_s,m_c,m_b,m_t$, the three charged-lepton masses $m_e,m_\mu,m_\tau$, and $\theta_{\mathrm{QCD}}$. They follow from $19-1-2-4=12$: one weak coupling, two scalar parameters, and four mixing parameters are removed. $N_c=3$ is group data, not a parameter; $C_F=\tfrac43$ and $C_A=3$ are arithmetic; $\alpha$ and $\alpha_s$ are derived; $\Lambda_{\mathrm{QCD}}$ is generated by dimensional transmutation.</p>
+<h3 id="5-vector-like-fermions-and-the-anomaly">5. Vector-like fermions and the anomaly</h3>
+<p>Every retained Dirac field has the same $\mathrm{SU}(3)_c$ representation and the same $\mathrm{U}(1)_{\mathrm{em}}$ charge for its left- and right-handed components. Gauge triangle anomalies therefore cancel pairwise for each species. The axial anomaly does <strong>not</strong> cancel: the singlet axial current's divergence is proportional to $G\tilde G$ and $F\tilde F$. This surviving anomaly is why $\theta_{\mathrm{QCD}}$ is physical.</p>
+<h3 id="6-the-biquaternion-boundary">6. The biquaternion boundary</h3>
+<p>The biquaternion algebra supplies the spacetime/spinor part; the colour octet is transcribed (the algebra has no $\mathfrak{su}(3)$), and the weak sector is simply deleted. No term of the retained density contains $W^\pm$, $Z$, the scalar doublet, a Yukawa coupling, a neutrino, or a CKM entry.</p>
+<h3 id="6-additional-review-points">6. Additional review points</h3>
+<ul>
+<li>The category is a projection of the Standard Model onto the colour and electromagnetic subgroup, not a replacement model.</li>
+<li>Nine gauge fields, nine charged Dirac species and twelve parameters are the surviving rows of the parent's tables.</li>
+<li>The weak bosons, scalar doublet, symmetry breaking, Yukawa couplings, neutrinos and flavour mixing are deleted, not set to zero while kept.</li>
+<li>Vector-like retained fermions permit Dirac masses without a scalar and cancel vector gauge anomalies while leaving the axial anomaly.</li>
+<li>Every retained equation closes on the retained fields, so no deleted field is needed to renormalise or solve the theory.</li>
+</ul>
+<h3 id="why-this-article-is-longer-than-a-bare-definition">Why this article is longer than a bare definition</h3>
+<p>The full article explains the block-by-block projection, the closure check, and the parameter arithmetic that connects the twelve inputs to the parent's nineteen. It also distinguishes a field deletion from a coupling limit.</p>
+<h3 id="7-key-checks-and-limits">7. Key checks and limits</h3>
+<p><strong>Derivation snapshot.</strong> The projection is checked by writing the parent density block by block and crossing out rows that contain deleted fields. The colour curvature square survives unchanged; the photon curvature square is the abelian factor obtained from the parent's neutral gauge sector; the quark Dirac term retains its colour and electric couplings and loses its weak chiral couplings; the lepton Dirac term keeps the electron, muon and tau as charged Dirac fields and drops the neutrino row; the scalar kinetic, potential and Yukawa blocks are removed in full; and the theta term survives because it belongs to the colour factor.</p>
+<p><strong>Counting check.</strong> Start with the Standard Model list of twelve gauge bosons and twelve chiral fermion species; delete the three weak bosons, the scalar, the neutrinos and the mixing matrix, then combine each Dirac pair. The result is nine gauge fields, nine charged Dirac species, and twelve entries.</p>
+<p><strong>Limit check.</strong> Set $e=0$ to obtain pure QCD with six quark masses, $g_s$ and theta; set $g_s=0$ to obtain the QED case with nine charged species and one photon; set both to zero to obtain the free layer with nine masses.</p>
+<p><strong>Place in the category.</strong> The projection is the inverse of the inclusion map discussed in Deformations of QCD+QED. Its neighbouring-object comparison is in The Neighbouring Objects of QCD+QED, and the deleted branches are catalogued in Branches Not Taken. The parent limits are obtained by setting the other coupling to zero, and the boundary statements above identify which fields and parameters are deleted.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<p>QCD+QED is a particular case of the Standard Model, formed by projecting onto $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{\mathrm{em}}$. The projection deletes the weak bosons, the scalar doublet and symmetry breaking, the Yukawa/Higgs terms, the neutrinos and the CKM matrix. It keeps the gluon octet, the photon, six quark Dirac fields with colour, three charged-lepton Dirac fields, nine Dirac masses, two couplings and $\theta_{\mathrm{QCD}}$. The counts are twelve parameters, nine gauge fields, nine fermion species and no scalar. The retained fermions are vector-like, so gauge anomalies cancel pairwise while the axial anomaly remains.</p>
+<h2 id="the-one-sentence-version">The One-Sentence Version</h2>
+<p>QCD+QED is the Standard Model restricted to $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{\mathrm{em}}$: two gauge factors, nine gauge fields, nine charged fermion species and twelve parameters, with the weak sector, scalar, neutrinos and CKM matrix deleted.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<p>The full derivation of the projection table, the detailed discussion of why the CKM matrix becomes removable, the biquaternion placement of the charge matrix, and the explicit anomaly-cancellation argument are compressed here. The full article also spells out the complete parameter arithmetic and the checks on representations and counts.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

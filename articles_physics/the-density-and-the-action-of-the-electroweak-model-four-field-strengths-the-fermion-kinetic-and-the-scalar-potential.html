@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Density and the Action of the Electroweak Model: Four Field Strengths, the Fermion Kinetic and the Scalar Potential — Biquaternion Universe</title>
+  <meta name="description" content="We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-density-and-the-action-of-the-electroweak-model-four-field-strengths-the-fermion-kinetic-and-the-scalar-potential"><strong>The Density and the Action of the Electroweak Model: Four Field Strengths, the Fermion Kinetic and the Scalar Potential</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-density-and-the-action-of-the-electroweak-model-four-field-strengths-the-fermion-kinetic-and-the-scalar-potential_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<p>We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives. Quark sums carry the colour multiplicity three; colour is not gauged in this category.</p>
+<h2 id="introduction">Introduction</h2>
+<p><strong>The claim.</strong> The Electroweak Model's density is the sum of four blocks: the gauge kinetic terms for the four connections ($W^1,W^2,W^3,B$), the fermion kinetic term with colour multiplicity three on quarks, the scalar kinetic and potential terms, and the Yukawa term. In the unbroken basis it is manifestly gauge invariant. In the broken basis it produces the vector masses, the Higgs mass and the fermion masses. The action is $S=\int\mathrm d^4x\,\mathcal L_{\mathrm{EW}}$, with no strong topological term.</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;
+\mathcal L_{\mathrm{EW}}
+=-\tfrac14 W^a_{\mu\nu}W^{a\mu\nu}-\tfrac14 B_{\mu\nu}B^{\mu\nu}
++\sum_q3\,\bar q i\gamma^\mu D_\mu q+\sum_\ell\bar\ell i\gamma^\mu D_\mu\ell
++(D_\mu H)^\dagger(D^\mu H)
++\mu^2H^\dagger H-\lambda(H^\dagger H)^2
++\mathcal L_{\mathrm{Yuk}} .
+\;}
+$$</p>
+<p>The Yukawa block is $-\sum_{u,d,e}(Y^u_{ij}\bar Q_{Li}\tilde H u_{Rj}+Y^d_{ij}\bar Q_{Li}H d_{Rj}+Y^e_{ij}\bar L_{Li}H e_{Rj}+\mathrm{h.c.})$, with an explicit factor three on the quark sums.</p>
+<h2 id="the-four-blocks">The Four Blocks</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>block</th>
+<th>expression</th>
+<th>fields</th>
+<th>parameters</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>gauge</td>
+<td>$-\tfrac14 W^a_{\mu\nu}W^{a\mu\nu}-\tfrac14 B_{\mu\nu}B^{\mu\nu}$</td>
+<td>four connections</td>
+<td>$g,g_{\mathrm Y}$</td>
+</tr>
+<tr>
+<td>matter</td>
+<td>$\sum_q3\,\bar q i\gamma^\mu D_\mu q+\sum_\ell\bar\ell i\gamma^\mu D_\mu\ell$</td>
+<td>twelve species</td>
+<td>shared $g,g_{\mathrm Y}$; masses from Yukawa</td>
+</tr>
+<tr>
+<td>scalar</td>
+<td>$(D_\mu H)^\dagger(D^\mu H)+\mu^2H^\dagger H-\lambda(H^\dagger H)^2$</td>
+<td>one doublet</td>
+<td>$\mu^2,\lambda$ (or $v,m_h$)</td>
+</tr>
+<tr>
+<td>Yukawa</td>
+<td>three $3\times3$ matrices with $\tilde H$ and $H$</td>
+<td>quarks, charged leptons</td>
+<td>nine masses, four CKM</td>
+</tr>
+</tbody>
+</table></div>
+<p>The field strengths are $W^a_{\mu\nu}=\partial_\mu W^a_\nu-\partial_\nu W^a_\mu+g\epsilon^{abc}W^b_\mu W^c_\nu$ and $B_{\mu\nu}=\partial_\mu B_\nu-\partial_\nu B_\mu$. There is no colour field strength, no colour vertex and no strong topological term. The fifth block one might write for the Standard Model's topological term is zero here by definition.</p>
+<p>The covariant derivative is</p>
+<p>$$
+D_\mu=\partial_\mu-ig\sum_{a=1}^3\frac{\tau^a}{2}W^a_\mu-ig_{\mathrm Y}YB_\mu ,
+$$</p>
+<p>with $Y$ the hypercharges of <a href="the-electroweak-symmetry-group-and-the-hypercharge-assignment-the-group-and-the-derived-y.html">the hypercharge article</a>. Quarks are triplets under the colour multiplicity inside the sums, not under a gauge group; their electroweak covariant derivative is the same matrix in each of the three copies.</p>
+<h2 id="the-action-and-its-broken-form">The Action and Its Broken Form</h2>
+<p>The action is $S_{\mathrm{EW}}=\int\mathrm d^4x\,\mathcal L_{\mathrm{EW}}$. Under a local $\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$ transformation the kinetic and Yukawa terms are invariant because the scalar and fermion transformations cancel the connection terms. The scalar potential is minimized at $H^\dagger H=v^2/2$ with $v^2=\mu^2/\lambda$; expanding around this point gives the W and Z masses and the Higgs mass $m_h^2=2\lambda v^2$. The unitary gauge removes the three Goldstones and leaves</p>
+<p>$$
+\mathcal L_{\mathrm{EW}}^{\mathrm{broken}}
+=\mathcal L_{\mathrm{gauge}}
++\sum_f n_f\bar\psi_f(i\gamma^\mu D_\mu-m_f)\psi_f
++\tfrac12(\partial h)^2-\tfrac12m_h^2h^2
++\frac{2m_W^2}{v}hW^+W^-+\frac{m_Z^2}{v}hZZ+\cdots ,
+$$</p>
+<p>where $n_f=3$ for quarks and $1$ for leptons, and $D_\mu$ now contains $A,Z,W^\pm$ only. The ellipsis denotes the $hhVV$ terms, the $h\bar ff$ terms and the vector self-interactions generated by $W^a_{\mu\nu}W^{a\mu\nu}$. No colour term is generated because none was present.</p>
+<p>The parameter count is $17$: $g,g_{\mathrm Y},v,m_h$, nine fermion masses and four CKM parameters. Equivalently the broken basis uses $e,\sin^2\theta_W,M_Z,m_h$ plus the same fermion data. The density is identical in content to the electroweak part of <a href="the-complete-lagrangian-density-of-the-standard-model.html">The Complete Lagrangian Density of the Standard Model</a>, with colour multiplicity retained and the colour connection deleted.</p>
+<h2 id="detail-four-field-strengths-the-fermion-kinetic-and-the-scalar-potential">Detail: Four Field Strengths, the Fermion Kinetic and the Scalar Potential</h2>
+<p>This article follows the equations of motion that the density produces, keeping the four electroweak connections, the twelve species and the single doublet in view.</p>
+<p>The central relation of the article is</p>
+<p>$$
+\boxed{\;
+\mathcal L_{\mathrm{EW}}
+=-\tfrac14 W^a_{\mu\nu}W^{a\mu\nu}-\tfrac14 B_{\mu\nu}B^{\mu\nu}
++\sum_q3\,\bar q i\gamma^\mu D_\mu q+\sum_\ell\bar\ell i\gamma^\mu D_\mu\ell
++(D_\mu H)^\dagger(D^\mu H)
++\mu^2H^\dagger H-\lambda(H^\dagger H)^2
++\mathcal L_{\mathrm{Yuk}} .
+\;}
+$$</p>
+<p>The conventions are those fixed at the head of the category: the gauge group is $\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$ with four connections $W^1,W^2,W^3,B$; the fermion list is twelve species with colour entering only as multiplicity three on every quark line; the scalar is one complex doublet $H$ with $Y_H=1/2$; and the truncation is dimension four. No colour connection is present, so no colour generator can be contracted and no colour vertex exists. Every equation below is dimensionless in the Original Planck Units, and every quark sum carries the explicit factor three.</p>
+<p><strong>Step 1.</strong> The Yukawa block is $-\sum_{u,d,e}(Y^u_{ij}\bar Q_{Li}\tilde H u_{Rj}+Y^d_{ij}\bar Q_{Li}H d_{Rj}+Y^e_{ij}\bar L_{Li}H e_{Rj}+\mathrm{h.c.})$, with an explicit factor three on the quark sums.</p>
+<p><strong>Step 2.</strong> The field strengths are $W^a_{\mu\nu}=\partial_\mu W^a_\nu-\partial_\nu W^a_\mu+g\epsilon^{abc}W^b_\mu W^c_\nu$ and $B_{\mu\nu}=\partial_\mu B_\nu-\partial_\nu B_\mu$. There is no colour field strength, no colour vertex and no strong topological term. The fifth block one might write for the Standard Model's topological term is zero here by definition.</p>
+<p><strong>Step 3.</strong> with $Y$ the hypercharges of <a href="the-electroweak-symmetry-group-and-the-hypercharge-assignment-the-group-and-the-derived-y.html">the hypercharge article</a>. Quarks are triplets under the colour multiplicity inside the sums, not under a gauge group; their electroweak covariant derivative is the same matrix in each of the three copies.</p>
+<p><strong>Step 4.</strong> The action is $S_{\mathrm{EW}}=\int\mathrm d^4x\,\mathcal L_{\mathrm{EW}}$. Under a local $\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$ transformation the kinetic and Yukawa terms are invariant because the scalar and fermion transformations cancel the connection terms.</p>
+<p><strong>What the derivation fixes.</strong> It fixes the coefficient structure, the signs and the counting of rows. It does not fix the numerical values of the seventeen parameters; those are inputs of the model, and the separate parameter articles record their measured values and scheme dependence. The derivation also does not introduce any colour-charged object: the deleted gluon fields, QCD vertex and $\theta_{\mathrm{QCD}}$ term are absent throughout, and the word colour in this article always means the multiplicity factor three.</p>
+<h2 id="component-and-coefficient-ledger">Component and Coefficient Ledger</h2>
+<p>The ledger records what the article counts and how each item enters the action.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>item</th>
+<th>entry in the Electroweak Model</th>
+<th>colour role</th>
+<th>status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>gauge connections</td>
+<td>$W^1,W^2,W^3,B$ (four real vectors)</td>
+<td>none</td>
+<td>kept</td>
+</tr>
+<tr>
+<td>fermion species</td>
+<td>six quark flavours and six lepton flavours</td>
+<td>multiplicity $3$ on quarks only</td>
+<td>kept</td>
+</tr>
+<tr>
+<td>scalar doublet</td>
+<td>$H=(H^+,H^0)^T$, $Y=1/2$</td>
+<td>none</td>
+<td>kept</td>
+</tr>
+<tr>
+<td>parameters</td>
+<td>$g,g_{\mathrm Y},v,m_h$, nine fermion masses, four CKM parameters</td>
+<td>none</td>
+<td>$17$ total</td>
+</tr>
+<tr>
+<td>colour connection, colour vertex, $\theta_{\mathrm{QCD}}$</td>
+<td>absent</td>
+<td>colour not gauged</td>
+<td>deleted from the parent</td>
+</tr>
+</tbody>
+</table></div>
+<p>Applied to this article, the ledger gives: Four Field Strengths, the Fermion Kinetic and the Scalar Potential is counted with the same four gauge connections, twelve fermion species, one doublet and colour multiplicity three on quarks; no colour connection is present.</p>
+<p>The count of parameters is stable under the choice of basis. One may use $(g,g_{\mathrm Y},v,m_h)$ or the equivalent broken-phase set $(e,M_W,M_Z,m_h)$ together with the tree-level relations $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$, $M_W=gv/2$ and $M_Z=M_W/\cos\theta_W$. The nine fermion masses and the four CKM parameters are common to both bases. A reader who changes basis must not add a parameter: the bases are invertible at tree level.</p>
+<p>The signs in the ledger follow from the covariant derivative $D_\mu=\partial_\mu-ig\tau^aW^a_\mu/2-ig_{\mathrm Y}YB_\mu$. The $\mathrm{SU}(2)_L$ generator is $T^a=\tau^a/2$ and the charge is $Q=T_3+Y$. In the broken basis the photon couples to $eQ$, the $Z$ to $g(T_3-\sin^2\theta_WQ)/\cos\theta_W$, and the $W^\pm$ to $g/\sqrt2$ acting on left-handed doublets. The quark current carries the extra factor three in the sum over degenerate colour copies; it carries no colour matrix.</p>
+<h2 id="limits-and-special-cases">Limits and Special Cases</h2>
+<p>The article's statement is stable under the standard limiting operations of the category, and each limit removes a definite piece.
+- There is no colour field strength, no colour vertex and no strong topological term.
+- No colour term is generated because none was present.
+- <strong>Free-layer limit.</strong> Turning the gauge couplings to zero leaves the four vector fields, the twelve species and the scalar as a free layer; the vertices disappear while the colour multiplicity three remains in the quark sums.
+- <strong>No-scalar or decoupling limit.</strong> Removing the doublet or taking its mass scale to infinity deletes the scalar block; the electroweak gauge fields are then not given masses by a vacuum value, and the resulting theory is not the broken Electroweak Model. The category records this as a different particular case, not as a deformation inside the model.</p>
+<p>In every limit the Standard Model's complete Lagrangian has not been edited. The Electroweak Model is the particular case of that parent in which the gluon fields, the QCD vertex and the $\theta_{\mathrm{QCD}}$ term are deleted, while the four electroweak gauge fields, twelve fermion species with colour multiplicity three, the scalar doublet and the Yukawa block are retained. The limits above may delete further pieces of the Electroweak Model, but they never add a forbidden colour term.</p>
+<h2 id="consistency-and-completeness">Consistency and Completeness</h2>
+<p>This article is consistent with the category's census when the following checks are read together with the shorter list in its Checks section: (i) the four gauge connections are counted as $3+1$; (ii) the twelve species are six quark flavours and six lepton flavours, with colour as a factor of three; (iii) the scalar contributes one doublet of four real components; (iv) the dimension-four list contains no bare fermion mass, no dimension-five operator and no dimension-six operator; (v) no colour generator, colour field strength or colour topological term appears except in a sentence recording its deletion; and (vi) the broken-phase count is $2+2+9+4=17$ parameters.</p>
+<p>For the present topic, the completeness statement is: the displayed terms are all the local, Lorentz-invariant, gauge-invariant monomials of dimension at most four allowed by the stated content. The statement is a completeness statement at dimension four only. The effective tower begins at dimension five with the neutrino-mass operator and at dimension six with four-fermion operators; those are outside this category and are treated in the effective-theory article.</p>
+<p>The anomaly conditions are part of the same consistency test. With colour multiplicity three on quark rows, the $\mathrm{SU}(2)_L^2\mathrm{U}(1)_Y$, gravitational–$\mathrm{U}(1)_Y$ and $\mathrm{U}(1)_Y^3$ sums vanish for the Standard Model charges. Deleting the quarks would leave a nonzero lepton anomaly; therefore the quark rows are not optional, and the colour multiplicity three is load-bearing even though colour is not gauged.</p>
+<h2 id="parent-neighbours-and-the-boundary">Parent, Neighbours and the Boundary</h2>
+<p>The parent object is the complete Standard Model Lagrangian. The Electroweak Model is a particular case of it obtained by deleting the gluon fields, the QCD vertex and the $\theta_{\mathrm{QCD}}$ term, while keeping the four electroweak gauge fields, the twelve fermion species with colour multiplicity three, the scalar doublet and the Yukawa block. It is not obtained by deleting the colour multiplicity from the quark sums: the factor three remains as a degeneration of the quark copies, but the colour connection and its interactions are gone.</p>
+<p>The nearest neighbours are QCD+QED, Bose-only electroweak, the lepton-only branch and the electroweak free layer. QCD+QED keeps the colour connection and the gluon field and therefore also the QCD vertex and the strong angle; the present category does not. The bosonic electroweak category removes the spin-half species and the Yukawa block; the present category keeps them. The lepton-only branch sets the quark rows to zero and is anomalous, so it is a branch not taken rather than a consistent particular case. The free layer removes the gauge couplings and all vertices, leaving only the fields and their masses.</p>
+<p>This article's place in that list is: it keeps the four electroweak gauge connections, twelve species with colour multiplicity three, one doublet and the Yukawa block, while the gluon fields, QCD vertex and theta_QCD term are absent. When a sentence names a colour field strength, a colour vertex or the strong angle, it is naming a deleted object for the purpose of stating the boundary, not introducing a term into the density.</p>
+<h2 id="reading-notes">Reading Notes</h2>
+<p>Read this article alongside its checks and cross-links. The central content is four field strengths, the fermion kinetic and the scalar potential. The reader should keep three distinctions: the gauge group has four connections, not eight; colour is a multiplicity factor three on quark lines, not a gauge symmetry in this category; and the dimension-four cut is what makes the parameter list finite at seventeen, not a claim that the full quantum theory has no higher-dimensional operators.</p>
+<p>The article does not derive the numerical values of the couplings or masses; it states their place and their count. It does not include right-handed neutrinos, a second scalar doublet, or a dimension-five Weinberg operator. It does not include a colour connection, a QCD vertex, a colour ghost or a strong topological term. It does not modify the Standard Model parent. These qualifications are part of the article, not an apology for it: they locate the particular case precisely.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning in this article</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$W^a_\mu$</td>
+<td>$\mathrm{SU}(2)_L$ connection, $a=1,2,3$</td>
+</tr>
+<tr>
+<td>$B_\mu$</td>
+<td>$\mathrm{U}(1)_Y$ connection</td>
+</tr>
+<tr>
+<td>$g$, $g_{\mathrm Y}$</td>
+<td>$\mathrm{SU}(2)_L$ and $\mathrm{U}(1)_Y$ couplings</td>
+</tr>
+<tr>
+<td>$\theta_W$</td>
+<td>weak mixing angle, $\tan\theta_W=g_{\mathrm Y}/g$</td>
+</tr>
+<tr>
+<td>$H$, $v$</td>
+<td>scalar doublet and vacuum value, $v^2=\mu^2/\lambda$</td>
+</tr>
+<tr>
+<td>$Q_L,u_R,d_R,L_L,e_R$</td>
+<td>chiral fermion fields; quark rows carry colour multiplicity $3$</td>
+</tr>
+<tr>
+<td>$Y^u,Y^d,Y^e$</td>
+<td>three $3\times3$ Yukawa matrices</td>
+</tr>
+<tr>
+<td>$n_f$</td>
+<td>colour multiplicity, $3$ for quarks and $1$ for leptons</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="summary">Summary</h2>
+<p>The Density and the Action of the Electroweak Model: Four Field Strengths, the Fermion Kinetic and the Scalar Potential states one part of the Electroweak Model: four field strengths, the fermion kinetic and the scalar potential. The model has four electroweak gauge connections, twelve fermion species with colour multiplicity three on quarks, one complex scalar doublet and seventeen parameters after breaking. Its dimension-four density keeps the two gauge kinetic terms, the fermion kinetic term, the scalar kinetic term, the two scalar potential terms and the three Yukawa matrices; it has no bare fermion mass and no colour connection.</p>
+<p>The parent Standard Model Lagrangian remains intact. This category deletes the gluon fields, the QCD vertex and the $\theta_{\mathrm{QCD}}$ term only, and it never introduces them as terms of the Electroweak Model. Colour persists as the factor three in quark sums and as the anomaly-cancellation multiplicity.</p>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-broken-phase-content-of-the-electroweak-model-four-vectors-one-scalar-and-twelve-species.html">The Broken-Phase Content of the Electroweak Model: Four Vectors, One Scalar and Twelve Species</a> — the previous article in this category.</li>
+<li><a href="the-complete-lagrangian-density-of-the-standard-model.html">the-complete-lagrangian-density-of-the-standard-model</a> — the complete Standard Model Lagrangian.</li>
+<li><a href="the-standard-model-content-quantum-numbers-and-the-nineteen-parameters.html">the-standard-model-content-quantum-numbers-and-the-nineteen-parameters</a> — the Standard Model content and parameter count.</li>
+<li><a href="origin-of-the-model-the-strong-projection-and-the-colour-wall.html">origin-of-the-model-the-strong-projection-and-the-colour-wall</a> — the QCD particular case.</li>
+</ul>
+<h2 id="checks">Checks</h2>
+<ol>
+<li>Four gauge fields and their two field-strength blocks: $W^a$ and $B$.</li>
+<li>Fermion kinetic sums carry factor $3$ on quarks and factor $1$ on leptons; no colour generator.</li>
+<li>Scalar kinetic and potential use the doublet $H$ with $Y=1/2$; two scalar parameters.</li>
+<li>Three Yukawa matrices give nine masses and four CKM parameters.</li>
+<li>No colour connection, field strength, vertex or strong topological term.</li>
+<li>Action is dimensionless in the Original Planck Units; parameter count is $17$.</li>
+</ol>
+<h2 id="cross-links">Cross-Links</h2>
+<p>The detailed field strengths are in <a href="the-four-field-strengths-of-the-electroweak-model-the-photon-the-z-and-the-charged-pair.html">The Four Field Strengths of the Electroweak Model</a>. The currents are in <a href="the-charged-current-and-neutral-current-pieces-of-the-electroweak-model.html">The Charged-Current and Neutral-Current Pieces of the Electroweak Model</a>. The full broken density is in <a href="the-complete-lagrangian-density-of-the-electroweak-model.html">The Complete Lagrangian Density of the Electroweak Model</a>.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

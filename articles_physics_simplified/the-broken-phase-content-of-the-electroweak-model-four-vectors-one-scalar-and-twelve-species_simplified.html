@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Broken-Phase Content of the Electroweak Model: Four Vectors, One Scalar and Twelve Species__ (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. After symmetry breaking the Electroweak Model has four vectors ( ), one physical scalar, three eaten Goldstones, and twelve fermion species with…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-broken-phase-content-of-the-electroweak-model-four-vectors-one-scalar-and-twelve-species-simplified"><strong>The Broken-Phase Content of the Electroweak Model: Four Vectors, One Scalar and Twelve Species</strong> (simplified)</h1>
+<p>----&gt; <a href="../articles_physics/the-broken-phase-content-of-the-electroweak-model-four-vectors-one-scalar-and-twelve-species.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> After symmetry breaking the Electroweak Model has four vectors ($W^\pm,Z,A$), one physical scalar $h$, three eaten Goldstones, and twelve fermion species with colour multiplicity three; there are nine massive fermions and three massless neutrinos, and the photon is massless.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<ol>
+<li><strong>Four vectors:</strong> $W^\pm$ with $M_W=gv/2$, $Z$ with $M_Z=\sqrt{g^2+g_{\mathrm Y}^2}\,v/2$, and the massless photon $A$ from the neutral rotation with $\tan\theta_W=g_{\mathrm Y}/g$.</li>
+<li><strong>One scalar and three Goldstones:</strong> the doublet supplies one radial Higgs $h$ with $m_h=\sqrt{2\lambda}\,v$ and three would-be Goldstones eaten as longitudinal polarisations.</li>
+<li><strong>Degree count:</strong> before breaking $4\times2+4=12$; after breaking $3\times3+2+1=12$.</li>
+<li><strong>Fermion spectrum:</strong> nine massive species (six quarks, three charged leptons) get masses $y_fv/\sqrt2$; the three neutrinos are massless; quarks carry colour multiplicity three.</li>
+<li><strong>Parameters:</strong> $(g,g_{\mathrm Y},v,m_h)$, nine masses and four CKM parameters give $17$; tree-level $\rho=1$.</li>
+</ol>
+<h2 id="preserved-numbers-and-qualifications">Preserved Numbers and Qualifications</h2>
+<p>The four vectors are $W^+,W^-,Z,A$; the physical count is $12$ degrees of freedom. $M_A=0$ exactly; the photon coupling is $e=g\sin\theta_W$. There is no colour connection or colour vertex in the broken phase either; colour is only a multiplicity three.</p>
+<h2 id="worked-numbers-and-relations">Worked Numbers and Relations</h2>
+<p>The following relations are the exact ones preserved from the full article; they introduce no new claim and no rounded value.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>relation</th>
+<th>content</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>gauge content</td>
+<td>four connections $W^1,W^2,W^3,B$; twelve species; one doublet</td>
+</tr>
+<tr>
+<td>colour</td>
+<td>multiplicity $3$ on quark sums only; no colour connection</td>
+</tr>
+<tr>
+<td>parameter count</td>
+<td>$17=4+9+4$ in the broken basis</td>
+</tr>
+<tr>
+<td>Four vectors: $W^\pm,Z,A$; one massive scalar $h$; three Goldstones eaten.</td>
+<td>preserved relation</td>
+</tr>
+<tr>
+<td>Physical degrees of freedom $6+3+2+1=12$, equal to $4\times2+4=12$ before breaking.</td>
+<td>preserved relation</td>
+</tr>
+<tr>
+<td>Masses: $M_W=gv/2$, $M_Z=\sqrt{g^2+g_{\mathrm Y}^2}v/2$, $M_A=0$, $m_h=\sqrt{2\lambda}v$; tree-level $\rho=1$.</td>
+<td>preserved relation</td>
+</tr>
+</tbody>
+</table></div>
+<p>The qualifications are the same as in the full article: colour is not gauged, the dimension-four cut excludes higher-dimensional operators, the Standard Model parent is not edited, and the numerical values of the parameters are inputs rather than predictions.</p>
+<p>Kept in plain words, the content of this simplified article is the statement named in the title, with the same four connections, twelve species, one doublet, colour multiplicity three on quarks and seventeen parameters. The central relation, the counting of fields, and the deletion of the colour sector are stated once above and are not enlarged by the simplification. No new example, analogy or numerical claim is added here.</p>
+<p>For a check of the direction of the statements, read the full article's Calculation and Checks sections: the simplified version preserves the claim, the load-bearing ideas, the numbers and the qualifications, while omitting the explicit intermediate algebra, the longer tables and the cross-links. Where a symbol appeared in the full article, its plain-language gloss is the one given at first use above.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<p>Symmetry breaking turns the four massless electroweak connections into $W^\pm$, $Z$ and the photon. The doublet supplies the physical Higgs and three eaten Goldstones. The W and Z acquire masses proportional to $v$, while the photon stays massless. Nine fermion species acquire Yukawa masses and the three neutrinos stay massless in the minimal content. The physical spectrum has twelve degrees of freedom and the parameter count stays at seventeen.</p>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>In the broken phase the model has $W^\pm$, $Z$, a massless photon, one Higgs boson, three eaten Goldstones, and twelve fermion species with nine massive species and colour multiplicity three on quarks.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<p>It omits the broken-phase field table, the explicit mass and Higgs-coupling formulas, the neutral-rotation equations, the unitary-gauge density, and the cross-links to the electroweak symmetry breaking, complete-density and census-rule articles.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

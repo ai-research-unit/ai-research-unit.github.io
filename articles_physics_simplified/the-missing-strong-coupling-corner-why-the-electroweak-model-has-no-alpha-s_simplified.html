@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Missing Strong-Coupling Corner: Why the Electroweak Model Has No $\alpha_s$__ (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The Electroweak Model has no strong-coupling corner: it deletes the eight gluons, the QCD vertex and from the Standard Model, so there is no, no…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-missing-strong-coupling-corner-why-the-electroweak-model-has-no-math0-simplified"><strong>The Missing Strong-Coupling Corner: Why the Electroweak Model Has No $\alpha_s$</strong> (simplified)</h1>
+<p>----&gt; <a href="../articles_physics/the-missing-strong-coupling-corner-why-the-electroweak-model-has-no-alpha-s.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The Electroweak Model has no strong-coupling corner: it deletes the eight gluons, the QCD vertex and $\theta_{\mathrm{QCD}}$ from the Standard Model, so there is no $\alpha_s$, no $\Lambda_{\mathrm{QCD}}$, no colour confinement or colour phase transition; quark colour multiplicity three remains only as an exact degeneracy.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<ol>
+<li><strong>Deleted colour sector:</strong> no gluon fields $G^a_{\mu\nu}$, no $g_s$, no quark–gluon vertex, no gluon self-interactions, no colour ghosts, no $\theta_{\mathrm{QCD}}$ term; these belong only to the parent Standard Model.</li>
+<li><strong>No colour running:</strong> no beta function for $\alpha_s$, no $\Lambda_{\mathrm{QCD}}$, no confinement, no colour screening or colour plasma; the only gauge couplings are $g$ and $g_{\mathrm Y}$.</li>
+<li><strong>Missing observables:</strong> no gluon loops in precision observables or beta functions, no $hgg$ vertex, no colour Debye mass; the high-temperature count is $g_*=90.75$ (no $16$ gluonic degrees) while the fermionic $90$ degrees with colour multiplicity three remain.</li>
+<li><strong>Colour multiplicity is not a strong coupling:</strong> each quark has three identical copies; the action is diagonal in the copy index, so there is no colour charge, colour current or colour gauge field to become strong.</li>
+<li><strong>Parent intact:</strong> the Standard Model keeps its complete QCD Lagrangian; the Electroweak Model is its particular case.</li>
+</ol>
+<h2 id="preserved-numbers-and-qualifications">Preserved Numbers and Qualifications</h2>
+<p>Deleted: $8$ gluons, $1$ strong coupling, QCD vertex, gluon self-interactions, $\theta_{\mathrm{QCD}}$, colour ghosts, $\Lambda_{\mathrm{QCD}}$. Retained: $4$ electroweak gauge fields, $12$ species with colour multiplicity $3$ on quarks, $1$ doublet, $17$ parameters. High-temperature degrees $90.75$; no $hgg$.</p>
+<h2 id="worked-numbers-and-relations">Worked Numbers and Relations</h2>
+<p>The following relations are the exact ones preserved from the full article; they introduce no new claim and no rounded value.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>relation</th>
+<th>content</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>gauge content</td>
+<td>four connections $W^1,W^2,W^3,B$; twelve species; one doublet</td>
+</tr>
+<tr>
+<td>colour</td>
+<td>multiplicity $3$ on quark sums only; no colour connection</td>
+</tr>
+<tr>
+<td>parameter count</td>
+<td>$17=4+9+4$ in the broken basis</td>
+</tr>
+<tr>
+<td>the electroweak couplings $g,g_{\mathrm Y}$ are the only gauge couplings; the running is given by $16\pi^2\dot g=-\frac{19}{6}g^3$ and $16\pi^2\dot g_{\mathrm Y}=+\frac{41}{6}g_{\mathrm Y}^3$, with colour multiplicity three in the fermion traces.</td>
+<td>preserved relation</td>
+</tr>
+<tr>
+<td>In the parent Standard Model the colour sector contains eight gluon fields with field strength $G^a_{\mu\nu}$, the coupling $g_s$, the covariant derivative coupling quarks to gluons with generator $T^a$, the gluon self-interactions and the theta term $\theta_{\mathrm{QCD}}G\tilde G$.</td>
+<td>preserved relation</td>
+</tr>
+<tr>
+<td>1. no running of a colour coupling and no $\Lambda_{\mathrm{QCD}}$; 2. no colour confinement, asymptotic freedom or colour screening; 3. no gluon loops in the beta functions, anomalous dimensions or precision observables; 4. no colour Debye mass or colour plasma quasiparticles; 5. no $\theta_{\mathrm{QCD}}$ term and no colour CP-violating parameter; 6.</td>
+<td>preserved relation</td>
+</tr>
+</tbody>
+</table></div>
+<p>The qualifications are the same as in the full article: colour is not gauged, the dimension-four cut excludes higher-dimensional operators, the Standard Model parent is not edited, and the numerical values of the parameters are inputs rather than predictions.</p>
+<p>Kept in plain words, the content of this simplified article is the statement named in the title, with the same four connections, twelve species, one doublet, colour multiplicity three on quarks and seventeen parameters. The central relation, the counting of fields, and the deletion of the colour sector are stated once above and are not enlarged by the simplification. No new example, analogy or numerical claim is added here.</p>
+<p>For a check of the direction of the statements, read the full article's Calculation and Checks sections: the simplified version preserves the claim, the load-bearing ideas, the numbers and the qualifications, while omitting the explicit intermediate algebra, the longer tables and the cross-links. Where a symbol appeared in the full article, its plain-language gloss is the one given at first use above.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<p>The Electroweak Model has no colour gauge group. Therefore it has no strong coupling, colour running or colour confinement. The gluons, QCD vertex and strong theta term are deleted from the parent Standard Model. Quark colour multiplicity three remains as an exact degeneracy without interactions. Consequently there is no $hgg$ vertex and no colour contribution to the thermal or precision observables.</p>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The model lacks $\alpha_s$ because the colour gauge sector is deleted — no gluons, QCD vertex or strong theta term — while quark colour multiplicity three survives only as a degeneracy.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<p>It omits the explicit list of deleted QCD fields and terms, the catalogue of consequences for running, screening, thermodynamics and Higgs vertices, the argument that colour multiplicity is not a gauge coupling, and the cross-links to the neighbouring-objects, one-loop and loop-induced articles.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Quark Trajectory in QCD+QED: Colour Precession and Electric Acceleration — Biquaternion Universe</title>
+  <meta name="description" content="The claim. A quark in external gluon and photon fields has two simultaneous motions: its position accelerates under the electric force plus the colour…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-quark-trajectory-in-qcdqed-colour-precession-and-electric-acceleration"><strong>The Quark Trajectory in QCD+QED: Colour Precession and Electric Acceleration</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-quark-trajectory-in-qcd-plus-qed-colour-precession-and-electric-acceleration_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The claim.</strong> A quark in external gluon and photon fields has two simultaneous motions: its position accelerates under the electric force $eQ_f\mathbf E$ plus the colour force, and its colour charge precesses in the adjoint under the gluon potential. The electric acceleration is ordinary Lorentz acceleration; the colour precession is a rotation in colour space with conserved norm. The two are independent in the sense that the photon field does not rotate colour and the colour field does not change electric charge.</p>
+<p><strong>The one-line statement.</strong> Position follows the summed Lorentz–Wong force; colour follows the Wong parallel-transport equation; electric charge is a constant.</p>
+<p><strong>Where this sits.</strong> This specialises <a href="the-force-on-a-trajectory-in-qcd-plus-qed-the-wong-equation-and-the-lorentz-force-together.html">The Force on a Trajectory in QCD+QED</a> to a single quark and separates the two motions. It is the trajectory counterpart of <a href="the-classical-solutions-of-qcd-plus-qed-plane-waves-coulomb-fields-and-the-non-abelian-vacuum.html">The Classical Solutions of QCD+QED</a>.</p>
+<h2 id="the-equations-for-a-quark">The Equations for a Quark</h2>
+<p>A quark of flavour $f$ has electric charge $Q_f=+\tfrac23$ or $-\tfrac13$, mass $m_f$, and colour charge $Q^a$ in the adjoint (classical limit of the colour line). Its equations are
+$$
+\frac{\mathrm dp^\mu}{\mathrm d\tau}
+=eQ_fF^{\mu\nu}\dot x_\nu
++g_sQ^aG^{a\mu\nu}\dot x_\nu,
+\qquad
+\frac{\mathrm dQ^a}{\mathrm d\tau}
++g_s f^{abc}\dot x_\mu G^{b\mu}Q^c=0,
+$$
+with $\dot x^\mu=\mathrm dx^\mu/\mathrm d\tau$, $p^\mu=m_f\dot x^\mu$, and
+$$
+\sum_aQ^aQ^a=\text{const}.
+$$
+The quark also feels the strong force from its own colour charge; a single isolated quark is confined, so the trajectory is a formal classical description useful in perturbation theory, in a colour field, or inside a colour-singlet composite.</p>
+<h2 id="electric-acceleration">Electric Acceleration</h2>
+<p>Take a purely electric static photon field in the $z$ direction, $A_0=-\mathbf E\cdot\mathbf x$ (sign convention), $F^{0i}=E_i$, and set the colour field to zero. Then
+$$
+\frac{\mathrm dp^\mu}{\mathrm d\tau}=eQ_fF^{\mu\nu}\dot x_\nu.
+$$
+For a quark starting from rest, the spatial momentum grows in the field direction and the energy grows according to the relativistic work equation; in the non-relativistic limit
+$$
+m_f\frac{\mathrm d^2\mathbf x}{\mathrm dt^2}=eQ_f\mathbf E,
+$$
+so the acceleration is $\mathbf a=eQ_f\mathbf E/m_f$: up-type quarks accelerate in the direction of $\mathbf E$ with $+\tfrac23 e$, down-type quarks opposite with $-\tfrac13 e$, and the acceleration is inversely proportional to the quark mass. The quarks are never asymptotically free because of confinement, but in a short-lived hard process the electric acceleration is the ordinary Lorentz result.</p>
+<p><strong>Magnetic part.</strong> For a pure magnetic field $\mathbf B$, the spatial force is $eQ_f\mathbf v\times\mathbf B$; the speed is constant and the motion is circular with cyclotron frequency $eQ_fB/E$. The quark's electric charge is the only coupling to the photon; there is no anomalous magnetic moment term at dimension four.</p>
+<h2 id="colour-precession">Colour Precession</h2>
+<p>Take a purely electric colour potential, $G^{b0}=\phi^b(\mathbf x)$, $G^{bi}=0$, and set the photon field to zero. For a slowly moving quark ($\dot x^0\simeq1$, $\dot x^i\simeq0$), the precession equation becomes
+$$
+\frac{\mathrm dQ^a}{\mathrm dt}
+=-g_s f^{abc}\phi^bQ^c.
+$$
+This is a rotation of the adjoint vector $Q^a$ with generator $(T^b_{\mathrm{adj}})^{ac}=-if^{abc}$ (in the convention where the adjoint generators satisfy $[T^b_{\mathrm{adj}},T^c_{\mathrm{adj}}]=if^{bcd}T^d_{\mathrm{adj}}$): the colour charge rotates in colour space under the colour-electric potential. The angular frequency is of order $g_s|\phi|$, and the rotation axis is the direction $\phi^b$ in adjoint space.</p>
+<p><strong>Norm conservation.</strong> The norm $\sum_aQ^aQ^a$ is constant because $f^{abc}$ is antisymmetric in $a,c$. The precession does not shrink the colour charge; it changes its orientation. A colour-singlet combination $\sum_aQ^aQ^a=0$ would not precess (classically), consistent with its zero net colour.</p>
+<p><strong>Magnetic colour.</strong> For a colour-magnetic field $G^{bi}$, the equation has the analogous $\dot x_iG^{bi}$ term, giving a colour-magnetic rotation much like the Lorentz force's magnetic part. The full covariant equation is the adjoint parallel transport along the worldline, valid for arbitrary velocity.</p>
+<p><strong>Abelian limit.</strong> Setting $f^{abc}=0$ freezes the colour charge: $\mathrm dQ^a/\mathrm dt=0$. The precession is a purely non-abelian phenomenon; eight independent abelian colour charges would each be constant.</p>
+<h2 id="comparing-the-two-motions">Comparing the Two Motions</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Motion</th>
+<th>Field that drives it</th>
+<th>Rate</th>
+<th>Conserved quantity</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>electric acceleration</td>
+<td>photon $F^{\mu\nu}$</td>
+<td>$eQ_fE/m_f$ (non-relativistic)</td>
+<td>electric charge $Q_f$</td>
+</tr>
+<tr>
+<td>magnetic bending</td>
+<td>photon $F^{\mu\nu}$</td>
+<td>$eQ_fB/E$</td>
+<td>speed $|\mathbf v|$</td>
+</tr>
+<tr>
+<td>colour precession</td>
+<td>gluon $G^{a\mu}$</td>
+<td>$\sim g_s|\phi|$</td>
+<td>colour norm $Q^aQ^a$</td>
+</tr>
+<tr>
+<td>colour magnetic rotation</td>
+<td>gluon $G^{ai}$</td>
+<td>$\sim g_s|\mathbf A|$</td>
+<td>colour norm $Q^aQ^a$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The photon drives the position but never rotates the colour index. The gluon drives both position (through the colour field strength) and colour orientation (through parallel transport). Electric charge is a fixed label of the species; colour orientation is dynamical.</p>
+<p><strong>Time-scale remark.</strong> For a relativistic quark in a hard process, the colour precession frequency $g_s\phi$ and the electric acceleration rate $eQ_fE/m_f$ are independent; neither is tuned to the other. In a colour-singlet bound state, the colour field adjusts so that the net colour force cancels, while the electric Coulomb field acts on the fractional charges.</p>
+<h2 id="biquaternion-form">Biquaternion Form</h2>
+<p>In the biquaternion language the four-velocity and momentum are biquaternion-valued, the force equation is one biquaternion equation with the summed field strength $F^{\mu\nu}+g_sQ^aG^{a\mu\nu}/(eQ_f)$ (with the colour index inert), and the precession equation acts on the adjoint colour label. The photon and gluon contributions add because they multiply the same four-velocity; the colour rotation is an internal adjoint action independent of the spacetime part. The charge $Q_f$ is a real number multiplying the photon connection; no colour matrix multiplies it.</p>
+<h2 id="checks">Checks</h2>
+<p><strong>Charge constancy.</strong> $\dot Q_f=0$; the photon coupling does not change the species.</p>
+<p><strong>Norm conservation.</strong> $\mathrm d(Q^aQ^a)/\mathrm dt=-2g_sf^{abc}\phi^bQ^aQ^c=0$ by antisymmetry of $f^{abc}$.</p>
+<p><strong>Abelian limit.</strong> $f^{abc}=0$ gives $\dot Q^a=0$ and an ordinary Lorentz force for each off the eight colour directions.</p>
+<p><strong>Non-relativistic limit.</strong> For $\mathbf v\ll1$, $\mathrm d\mathbf p/\mathrm dt\simeq m_f\mathrm d\mathbf v/\mathrm dt=eQ_f\mathbf E+\text{colour term}$, matching the Newtonian form.</p>
+<p><strong>Absence checks.</strong> No weak force, no scalar force, no electric-charge precession, no colour mixing from the photon.</p>
+<h2 id="summary">Summary</h2>
+<p>A quark trajectory in QCD+QED is the superposition of electric acceleration under the Lorentz force $eQ_fF^{\mu\nu}\dot x_\nu$ and colour motion under the Wong equation. In a static colour potential the colour charge precesses in the adjoint at a rate set by $g_s\phi$ with conserved norm; in an abelian limit the precession freezes. The electric charge is constant and the photon does not rotate colour. The two forces add in the momentum equation without mixing.</p>
+<h2 id="extended-review-derivation-limits-and-consistency">Extended Review: Derivation, Limits, and Consistency</h2>
+<p>The quark trajectory is the concrete case of a colour triplet with electric charge $Q_f$. In an external gluon field its colour charge rotates; in an external photon field its electric charge accelerates it; the two effects add without mixing.</p>
+<p>The classical analysis begins by varying the density with respect to the independent connection fields and the fermion fields. Varying with respect to the gluon potential produces the Yang–Mills equation with a colour current; varying with respect to the photon potential produces Maxwell's equation with an electric current. The colour current is $g_s\bar q\gamma^\mu T^a q$, while the electric current contains both quark and lepton contributions, $e\sum_f Q_f\bar q_f\gamma^\mu q_f+e\sum_\alpha Q_\alpha\bar\ell_\alpha\gamma^\mu\ell_\alpha$. The fermion equation is the covariant Dirac equation with both connections. Because the colour group is non-abelian, the gluon equation is nonlinear; because the abelian group is not, Maxwell's equation is linear in the photon field apart from its sources.</p>
+<p>The Bianchi identity $D_\mu\tilde G^{a\mu\nu}=0$ is an identity of the curvature, not an equation of motion. The electric Bianchi identity $\partial_\mu\tilde F^{\mu\nu}=0$ similarly follows from the definition of $F_{\mu\nu}$. Taking the divergence of the Yang–Mills equation mixes the colour current with the commutator of the potential and the field strength, so its conservation law is covariant rather than ordinary; taking the divergence of Maxwell's equation gives ordinary conservation of the total electric current because the photon has no self-coupling. The two conservation equations are independent and reflect the two gauge factors.</p>
+<p>Boundary terms and the theta angle require separate treatment. At the classical level $G\tilde G$ is a total derivative, so it changes the action only by a boundary term and does not alter the local field equations for variations that vanish at infinity. It nevertheless contributes to the value of the action on topological sectors and therefore to the phase of a quantum configuration. The classical article must state both facts: theta is invisible in the local equations of motion, and theta is not a redundant parameter of the quantum theory. For the abelian field $F\tilde F$ is also a total derivative, but there is no instanton sector and no physical angle in the QED limit.</p>
+<p>Plane-wave and Coulomb solutions illustrate the different characters of the two sectors. In the free limit the photon has two transverse polarisations, while the gluon has two transverse polarisations for each of eight colour directions. Around a weakly coupled Coulomb source the photon field is the standard $1/r$ potential; the colour field is not an abelian copy because the gluon self-coupling rearranges the nonlinear solution. At short distances asymptotic freedom makes the colour potential Coulomb-like with colour factor $C_F=4/3$ or $C_A=3$; at long distances the perturbative solution ceases to describe confinement. The article keeps these regimes distinct and does not import a linear confining term into the fundamental equations.</p>
+<p>The classical equations are best read in pairs: the colour equation is nonlinear and covariant, while the electromagnetic equation is linear and supplies a long-range field. The quark and lepton equations are the same Dirac equation with different connections, so the coupling of matter to the two gauge fields is fixed by the same minimal-coupling prescription. The stress tensor obtained by varying the action with respect to the metric is the sum of the gauge-field stress tensors and the fermion stress tensors; each piece is separately conserved only when its own current is conserved, while the total is conserved identically. Boundary terms in the action change the canonical charges but not the local equations, which is why the theta term can be a total derivative and still label a distinct quantum vacuum.</p>
+<p>A subtlety in the classical analysis is the difference between the colour current and the electric current. The colour current carries an adjoint index and is covariantly conserved; its conservation law contains a term with the gluon potential because the colour group is non-abelian. The electric current is a colour singlet and is ordinarily conserved because the photon has no self-interaction. When quarks are present, the same quark field contributes to both currents, so the two conservation laws are not independent at the level of the fermion equations: they are two faces of the same covariant Dirac equation. This coupling is the classical origin of mixed loop contributions such as quark loops with both gluon and photon external legs.</p>
+<p>A quark in a static background has a colour charge $Q^a$ in the fundamental representation and an electric charge $Q_f=+2/3$ or $-1/3$. The colour precession rate is proportional to $g_s|G|$; the electric acceleration is proportional to $eQ_f|F|$. Because the colour field is non-abelian, the precession is a rotation generated by the structure constants and the colour charge remains in the same representation; the colour Casimir $C_F=4/3$ is conserved. In a pure Coulomb electric field the quark accelerates along the field with the usual Lorentz force, while its colour charge is unchanged if no gluon field is present. In a pure chromoelectric field the colour charge precesses and the quark feels a colour force depending on its colour orientation; the resulting trajectory is not a simple Coulomb scattering because the orientation changes along the path. If both fields are present, the acceleration is the sum of the electric and colour forces, and the precession is driven only by the gluon potential. At short distances the quark's colour charge is well defined and the classical equation applies; at long distances confinement binds it into a colour-singlet hadron, where the individual colour charge is no longer an observable. The article uses the trajectory to connect the field equations to the Wong equation and to the non-relativistic potential of the heavy-quark bound-state corner.</p>
+<h3 id="consistency-audit">Consistency Audit</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Check</th>
+<th>What is verified</th>
+<th>Result in this article</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Field content</td>
+<td>gauge fields, fermion species, colour and charge assignments</td>
+<td>nine gauge fields (eight gluons, one photon) and nine charged Dirac species; discrete colour and charge data as stated above</td>
+</tr>
+<tr>
+<td>Parameter count</td>
+<td>couplings, masses, angle; no derived scale counted</td>
+<td>twelve continuous parameters: $g_s$, $e$, nine masses, and $\theta_{\mathrm{QCD}}$</td>
+</tr>
+<tr>
+<td>Gauge invariance</td>
+<td>curvature squares, covariant Dirac terms, mass terms, theta term</td>
+<td>every retained term is invariant under $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{\mathrm{em}}$</td>
+</tr>
+<tr>
+<td>Limits</td>
+<td>$g_s\to0$, $e\to0$, both to zero; QCD and QED parents</td>
+<td>reduce to the stated parent or particular case</td>
+</tr>
+<tr>
+<td>Forbidden content</td>
+<td>weak bosons, scalar doublet, Yukawa terms, neutrinos, flavour mixing</td>
+<td>absent except in statements of what is deleted</td>
+</tr>
+<tr>
+<td>Quantum checks</td>
+<td>vector anomalies, axial anomaly, beta signs, Ward/Slavnov–Taylor identities</td>
+<td>vector anomalies cancel; axial anomaly remains; signs as stated</td>
+</tr>
+</tbody>
+</table></div>
+<p>The zero-coupling limits test the equations directly. Setting $g_s=0$ turns the Yang–Mills equation into eight copies of Maxwell's equation with colour-current sources that decouple from the photon; setting $e=0$ leaves the Yang–Mills equation with only the colour current and the Dirac equation with only the colour connection. Setting both couplings to zero leaves the free Dirac and wave equations, whose solutions are plane waves and Coulomb scattering states. The theta term decouples with $g_s^2$ and is absent from the free equations, as required by its total-derivative form.</p>
+<p>A second check is current conservation and its anomalous exception. The vector colour current and the total electric current are conserved by the equations of motion. The axial currents are not conserved in the quantum theory: their divergence contains the gauge-field terms of the Adler–Bell–Jackiw anomaly. At the classical level axial-current conservation is broken by the fermion masses; at one loop the anomaly adds $G\tilde G$ and $F\tilde F$ terms with coefficients proportional to the number and charges of the retained species.</p>
+<p>The third check is dimensional and covariance. The density has mass dimension four; $G^a_{\mu\nu}$ and $F_{\mu\nu}$ have dimension two; the couplings are dimensionless; the nine masses and $\Lambda_{\mathrm{QCD}}$ have dimension one. The equations are covariant under general coordinate changes and the two gauge groups, and the stress tensor is conserved. No dimensionful coupling or gauge-field mass is introduced, so the classical theory has exactly the two dimensionless couplings, the nine masses, and the dimensionless theta angle allowed by the field content.</p>
+<h3 id="worked-checks-and-exercises">Worked Checks and Exercises</h3>
+<ol>
+<li><strong>Counting check.</strong> The quark has $Q_f=+2/3$ (up-type) or $-1/3$ (down-type) and colour representation $\mathbf3$ with $C_F=4/3$; the colour precession is generated by the gluon field, the electric acceleration by the photon field. Reproduce the count from the terms displayed in the article and explain why the derived scale $\Lambda_{\mathrm{QCD}}$, the group constant $N_c=3$, and the normalisation constants are not parameters.</li>
+<li><strong>Limit check.</strong> Turn off the gluon: the colour charge is constant and the trajectory is ordinary electromagnetic. Turn off the photon: the colour charge precesses and the electric acceleration disappears. Identify which terms disappear and which discrete labels remain, then compare with the corresponding QCD, QED, or free-layer article.</li>
+<li><strong>Boundary and review check.</strong> Verify that no retained equation contains a scalar, weak boson, neutrino, Yukawa, or flavour-mixing entry. If a sentence mentions such an object, it must be stating only what is deleted or comparing with the Standard Model parent.</li>
+</ol>
+<h3 id="relation-to-the-rest-of-the-category">Relation to the Rest of the Category</h3>
+<p>The trajectory follows from <a href="the-force-on-a-trajectory-in-qcd-plus-qed-the-wong-equation-and-the-lorentz-force-together.html">The Force on a Trajectory</a> and is used in the non-relativistic corner <a href="the-colour-coulomb-potential-at-n-3-c-f-4-3-and-the-octet-repulsion.html">The Colour Coulomb Potential</a> and <a href="the-composite-corner-of-qcd-plus-qed-thomas-precession-and-wong-s-equation.html">The Composite Corner</a>.</p>
+<p>The review standard for this article is agreement with the two parent descriptions: <a href="../physics.html#biquaternion-universe-quantum-chromodynamics-qcd">the QCD category</a> and <a href="../physics.html#biquaternion-universe-quantum-electrodynamics-qed">the QED category</a>, together with the full Standard Model comparison in <a href="../articles_physics/the-complete-lagrangian-density-of-the-standard-model.html">The Complete Lagrangian Density of the Standard Model</a>. The article is complete when every displayed equation is fixed by those definitions, every number is either derived or clearly labelled as an input or a corner approximation, and every cross-link points to an existing article in the corpus.</p>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-force-on-a-trajectory-in-qcd-plus-qed-the-wong-equation-and-the-lorentz-force-together.html">The Force on a Trajectory in QCD+QED</a> — the combined force equation.</li>
+<li><a href="../articles_physics/the-force-on-a-trajectory-in-qcd-the-wong-equation-and-the-limit-of-the-probe.html">The Wong Equation</a> — colour precession in the QCD parent.</li>
+<li><a href="../articles_physics/the-lorentz-force-in-biquaternion-form.html">The Lorentz Force</a> — electric acceleration in the QED parent.</li>
+<li><a href="the-classical-solutions-of-qcd-plus-qed-plane-waves-coulomb-fields-and-the-non-abelian-vacuum.html">The Classical Solutions of QCD+QED</a> — the fields acting on the quark.</li>
+<li><a href="the-composite-corner-of-qcd-plus-qed-thomas-precession-and-wong-s-equation.html">The Composite Corner of QCD+QED</a> — the composite trajectory.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

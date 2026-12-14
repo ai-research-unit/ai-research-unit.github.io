@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>What the Coefficient Is For in QCD+QED: Asymptotic Freedom, the Running of $\alpha$ and the Scale (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. makes the colour coupling decrease at short distances (asymptotic freedom) and generates, while makes the electric coupling increase…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="what-the-coefficient-is-for-in-qcdqed-asymptotic-freedom-the-running-of-math0-and-the-scale-simplified"><strong>What the Coefficient Is For in QCD+QED: Asymptotic Freedom, the Running of $\alpha$ and the Scale (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/what-the-coefficient-is-for-in-qcd-plus-qed-asymptotic-freedom-the-running-of-alpha-and-the-scale.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> $b_0=7&gt;0$ makes the colour coupling decrease at short distances (asymptotic freedom) and generates $\Lambda_{\mathrm{QCD}}$, while $b_{\mathrm{em}}=32/3&gt;0$ makes the electric coupling increase logarithmically (screening), leaving the photon long-ranged.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-two-running-laws">1. The two running laws</h3>
+<p>$$
+\alpha_s(\mu)=\frac{\alpha_s(\mu_0)}{1+\frac{b_0\alpha_s(\mu_0)}{2\pi}\ln(\mu/\mu_0)},\qquad b_0=7,
+$$
+$$
+\alpha(\mu)=\frac{\alpha(\mu_0)}{1-\frac{b_{\mathrm{em}}\alpha(\mu_0)}{2\pi}\ln(\mu/\mu_0)},\qquad b_{\mathrm{em}}=\frac{32}{3}.
+$$
+The opposite signs come from the gluon's self-interaction ($+11$) versus the fermions' screening ($-4$), and from the absence of any photon self-interaction.</p>
+<h3 id="2-asymptotic-freedom">2. Asymptotic freedom</h3>
+<p>As $\mu\to\infty$, $\alpha_s\to0$: quarks and gluons are resolved as nearly free partons at high $Q^2$. With six flavours $b_0=11-\tfrac23\cdot6=7&gt;0$; with more than sixteen flavours the sign would flip, but the category has six. No scalar, weak or neutrino contribution exists.</p>
+<h3 id="3-the-generated-scale">3. The generated scale</h3>
+<p>The running produces
+$$
+\Lambda_{\mathrm{QCD}}=\mu_0\exp\!\left(-\frac{2\pi}{b_0\alpha_s(\mu_0)}\right),
+$$
+of order $200\text{--}300\ \mathrm{MeV}$ (scheme-dependent), from the dimensionless $g_s$ by dimensional transmutation. It is the only scale generated from a coupling; the electric coupling generates none, since QED does not confine.</p>
+<h3 id="4-the-running-of-math15">4. The running of $\alpha$</h3>
+<p>$\alpha$ grows logarithmically with energy: from $\sim1/137$ at low energy to $\sim1/128$ at $M_Z$, with thresholds at the fermion masses. The photon remains weakly coupled and long-ranged; there is no confinement because the abelian factor has no self-interaction.</p>
+<h3 id="5-thresholds-and-no-unification">5. Thresholds and no unification</h3>
+<p>Only the nine fermion masses (six quarks, three charged leptons) provide thresholds; no $W$, $Z$ or scalar thresholds. The two couplings run independently with opposite signs and are not required to meet; no unification is claimed. The hierarchy is $\Lambda_{\mathrm{QCD}}$, $m_e$, and the charged-lepton/quark mass ratios.</p>
+<h3 id="6-additional-review-points">6. Additional review points</h3>
+<ul>
+<li>$b_0=11-4=7&gt;0$ makes the colour coupling decrease logarithmically at high momentum transfer, giving asymptotic freedom.</li>
+<li>The colour scale $\Lambda_{\mathrm{QCD}}$ is generated by dimensional transmutation and is not an independent parameter.</li>
+<li>$b_{\mathrm{em}}=32/3&gt;0$ makes the electric coupling increase with scale, corresponding to screening at long distances.</li>
+<li>At each quark or charged-lepton threshold the active species count changes and the corresponding coefficient steps.</li>
+<li>At low scales the colour coupling becomes strong and perturbation theory is replaced by the confined effective theory, while the photon remains weakly coupled.</li>
+</ul>
+<h3 id="why-this-article-is-longer-than-a-bare-definition">Why this article is longer than a bare definition</h3>
+<p>The full article writes both running formulas, explains asymptotic freedom and screening, derives the dimensional-transmutation scale, and tracks the threshold dependence of the coefficients.</p>
+<h3 id="7-key-checks-and-limits">7. Key checks and limits</h3>
+<p><strong>Derivation snapshot.</strong> The running of the colour coupling is $\alpha_s(\mu)=\alpha_s(\mu_0)/[1+\tfrac{b_0\alpha_s(\mu_0)}{2\pi}\ln(\mu/\mu_0)]$, which tends to zero as $\mu\to\infty$; the scale at which the denominator vanishes in the extrapolation to low scales defines $\Lambda_{\mathrm{QCD}}$ through dimensional transmutation, so $\Lambda_{\mathrm{QCD}}$ is not a parameter but a derived scale. The running of the electric coupling is $\alpha(\mu)=\alpha(\mu_0)/[1-\tfrac{b_{\mathrm{em}}\alpha(\mu_0)}{2\pi}\ln(\mu/\mu_0)]$, so $\alpha$ increases at short distances and would reach a Landau pole at exponentially high scales if the one-loop formula were valid there.</p>
+<p><strong>Counting check.</strong> The colour coupling decreases with $\mu$ because $b_0=7&gt;0$; the electric coupling increases because $b_{\mathrm{em}}=32/3&gt;0$. $\Lambda_{\mathrm{QCD}}$ is the dimensionally transmuted scale where the colour coupling becomes strong.</p>
+<p><strong>Limit check.</strong> With all quarks removed above their thresholds, $b_0$ approaches $11$; with all charged fermions removed, $b_{\mathrm{em}}$ approaches zero and the photon becomes free. In the QED limit $N_c$ enters only through the quark multiplicity in the vacuum polarisation.</p>
+<p><strong>Place in the category.</strong> The coefficients are computed in The One-Loop Coefficient. The effective descriptions are in The Effective Theory of QCD+QED and The Threshold Scales. The parent limits are obtained by setting the other coupling to zero, and the boundary statements above identify which fields and parameters are deleted.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<p>Positive $b_0=7$ makes $\alpha_s$ decrease logarithmically at high energy, explaining asymptotic freedom and the parton model. The same running generates $\Lambda_{\mathrm{QCD}}$ by dimensional transmutation from $g_s$. Positive $b_{\mathrm{em}}=32/3$ makes $\alpha$ increase logarithmically, so the photon remains weakly coupled and long-ranged. Only the nine fermion masses act as thresholds; there are no weak or scalar thresholds. The two couplings run independently with opposite signs and no claimed unification.</p>
+<h2 id="the-one-sentence-version">The One-Sentence Version</h2>
+<p>The one-loop coefficients make colour asymptotically free and generate $\Lambda_{\mathrm{QCD}}$, while electricity is screened and stays long-ranged.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<p>The detailed scale table, the Landau-pole discussion, the scheme and flavour-number dependence of $\Lambda_{\mathrm{QCD}}$, and the numerical leading-log estimates are compressed. The full article includes the checks and the scale table.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

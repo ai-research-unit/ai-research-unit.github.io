@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Solutions of the Electroweak Model: The $W$ and $Z$ Bosons, the Doublet and the Three Goldstones__ (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The classical solutions are plane waves for the massive and, Maxwell waves for the massless photon, the constant vacuum doublet plus one physical…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-solutions-of-the-electroweak-model-the-math0-and-math1-bosons-the-doublet-and-the-three-goldstones-simplified"><strong>The Solutions of the Electroweak Model: The $W$ and $Z$ Bosons, the Doublet and the Three Goldstones</strong> (simplified)</h1>
+<p>----&gt; <a href="../articles_physics/the-solutions-of-the-electroweak-model-the-w-and-z-bosons-the-doublet-and-the-three-goldstones.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The classical solutions are plane waves for the massive $W^\pm$ and $Z$, Maxwell waves for the massless photon, the constant vacuum doublet plus one physical Higgs and three Goldstones, and fermion plane waves; there is no colour solution.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<ol>
+<li><strong>Massive vectors:</strong> $(\Box+M_W^2)W^\pm=0$ and $(\Box+M_Z^2)Z=0$ with transversality conditions, three polarisations each.</li>
+<li><strong>Photon:</strong> $\Box A=0$ with two transverse polarisations and zero mass.</li>
+<li><strong>Scalar:</strong> the vacuum sits at $H^\dagger H=v^2/2$; the fluctuation $h$ obeys $(\Box+m_h^2)h=0$ with $m_h^2=2\lambda v^2$, while three Goldstones are massless and eaten.</li>
+<li><strong>Counting:</strong> three massive polarisations each for $W^+,W^-,Z$ plus two for the photon plus one for $h$ gives $12$; there are $3$ Goldstones, equal to the broken generators.</li>
+<li><strong>Fermions and colour:</strong> fermion plane waves have masses $m_f=y_fv/\sqrt2$; quarks appear in three degenerate copies; no colour field or colour soliton exists.</li>
+</ol>
+<h2 id="preserved-numbers-and-qualifications">Preserved Numbers and Qualifications</h2>
+<p>There are $4$ vector fields ($W^\pm,Z,A$), $1$ physical scalar, $3$ Goldstones, and $12$ fermion species with colour multiplicity three on quarks. $M_A=0$; $M_W=gv/2$; $M_Z=M_W/\cos\theta_W$; $m_h^2=2\lambda v^2$. The sphaleron is a classical saddle of the same equations, not an additional field.</p>
+<h2 id="worked-numbers-and-relations">Worked Numbers and Relations</h2>
+<p>The following relations are the exact ones preserved from the full article; they introduce no new claim and no rounded value.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>relation</th>
+<th>content</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>gauge content</td>
+<td>four connections $W^1,W^2,W^3,B$; twelve species; one doublet</td>
+</tr>
+<tr>
+<td>colour</td>
+<td>multiplicity $3$ on quark sums only; no colour connection</td>
+</tr>
+<tr>
+<td>parameter count</td>
+<td>$17=4+9+4$ in the broken basis</td>
+</tr>
+<tr>
+<td>Three massive vector families ($W^\pm$ counts as one charged pair) plus the massless photon: $3\times3+2=11$ polarisations, plus one scalar = $12$.</td>
+<td>preserved relation</td>
+</tr>
+<tr>
+<td>Transversality: $\partial^\mu W^\pm_\mu=\partial^\mu Z_\mu=\partial^\mu A_\mu=0$ on shell.</td>
+<td>preserved relation</td>
+</tr>
+<tr>
+<td>Scalar equations: $m_h^2=2\lambda v^2$; three massless Goldstones eaten.</td>
+<td>preserved relation</td>
+</tr>
+</tbody>
+</table></div>
+<p>The qualifications are the same as in the full article: colour is not gauged, the dimension-four cut excludes higher-dimensional operators, the Standard Model parent is not edited, and the numerical values of the parameters are inputs rather than predictions.</p>
+<p>Kept in plain words, the content of this simplified article is the statement named in the title, with the same four connections, twelve species, one doublet, colour multiplicity three on quarks and seventeen parameters. The central relation, the counting of fields, and the deletion of the colour sector are stated once above and are not enlarged by the simplification. No new example, analogy or numerical claim is added here.</p>
+<p>For a check of the direction of the statements, read the full article's Calculation and Checks sections: the simplified version preserves the claim, the load-bearing ideas, the numbers and the qualifications, while omitting the explicit intermediate algebra, the longer tables and the cross-links. Where a symbol appeared in the full article, its plain-language gloss is the one given at first use above.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<p>The massive electroweak bosons obey Proca equations with three polarisations each. The photon obeys Maxwell's equation with two polarisations and zero mass. The scalar doublet has a constant vacuum solution, one massive Higgs fluctuation, and three Goldstone modes eaten by the vectors. Fermions have plane-wave solutions with Yukawa masses, with quarks in three identical copies. There is no colour solution because there is no colour connection.</p>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The solutions are massive $W^\pm$ and $Z$ Proca waves, a massless photon, a vacuum doublet with one Higgs and three eaten Goldstones, and fermion waves with nine masses and massless neutrinos, with no colour solution.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<p>It omits the explicit plane-wave formulas, the detailed Goldstone parameterisation, the sphaleron discussion, the fermion spinor solutions, and the cross-links to the breaking, fluid and field-equation articles.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

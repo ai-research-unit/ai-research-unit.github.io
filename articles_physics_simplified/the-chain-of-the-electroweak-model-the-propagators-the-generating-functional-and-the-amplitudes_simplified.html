@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Chain of the Electroweak Model: The Propagators, the Generating Functional and the Amplitudes__ (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The path integral over four gauge connections, one doublet and twelve species (colour multiplicity three on quarks) gives the photon,,, fermion…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-chain-of-the-electroweak-model-the-propagators-the-generating-functional-and-the-amplitudes-simplified"><strong>The Chain of the Electroweak Model: The Propagators, the Generating Functional and the Amplitudes</strong> (simplified)</h1>
+<p>----&gt; <a href="../articles_physics/the-chain-of-the-electroweak-model-the-propagators-the-generating-functional-and-the-amplitudes.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The path integral over four gauge connections, one doublet and twelve species (colour multiplicity three on quarks) gives the photon, $Z$, $W^\pm$, fermion, Higgs and ghost propagators, with no colour propagator; amputated connected Green's functions give the amplitudes.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<ol>
+<li><strong>Generating functional:</strong> $Z$ integrates over $W^a,B,H,\psi,\bar\psi$ with gauge-fixing, ghost terms and sources; the quark measure carries three identical copies and no colour gauge field.</li>
+<li><strong>Three vector propagators:</strong> photon $-ig_{\mu\nu}/(q^2+i\epsilon)$; $Z$ and $W$ Proca propagators $-i(g_{\mu\nu}-q_\mu q_\nu/M^2)/(q^2-M^2+i\epsilon)$; $R_\xi$ replaces the longitudinal piece.</li>
+<li><strong>Matter propagators:</strong> fermion $i(\not q+m_f)/(q^2-m_f^2+i\epsilon)$, Higgs $i/(q^2-m_h^2+i\epsilon)$, and $\mathrm{SU}(2)_L$ ghost $i/(q^2-\xi_WM_W^2+i\epsilon)$.</li>
+<li><strong>Colour multiplicity:</strong> closed quark loops and quark sums carry factor $3$; there is no colour propagator or colour ghost.</li>
+<li><strong>Amplitudes:</strong> LSZ reduction of connected Green's functions gives S-matrix elements; Slavnov–Taylor identities ensure $\xi$-independence and counterterms renormalize the electroweak parameters only.</li>
+</ol>
+<h2 id="preserved-numbers-and-qualifications">Preserved Numbers and Qualifications</h2>
+<p>The four gauge connections yield one massless photon, one massive $Z$, and one massive charged pair $W^\pm$. There are $12$ fermion species; quark sums carry factor $3$. No colour ghost or colour exchange exists. The <strong>answer</strong> box displays three propagators; scalar, fermion and ghost propagators are listed separately.</p>
+<h2 id="worked-numbers-and-relations">Worked Numbers and Relations</h2>
+<p>The following relations are the exact ones preserved from the full article; they introduce no new claim and no rounded value.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>relation</th>
+<th>content</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>gauge content</td>
+<td>four connections $W^1,W^2,W^3,B$; twelve species; one doublet</td>
+</tr>
+<tr>
+<td>colour</td>
+<td>multiplicity $3$ on quark sums only; no colour connection</td>
+</tr>
+<tr>
+<td>parameter count</td>
+<td>$17=4+9+4$ in the broken basis</td>
+</tr>
+<tr>
+<td>in unitary gauge; in $R_\xi$ gauges the longitudinal numerator is replaced by $-i(g_{\mu\nu}-(1-\xi)q_\mu q_\nu/(q^2-\xi M^2))/(q^2-M^2+i\epsilon)$. The fermion propagator is $S_f(q)=i(\not q+m_f)/(q^2-m_f^2+i\epsilon)$; the ghost propagator is $i/(q^2-\xi M^2+i\epsilon)$ for the adjoint $\mathrm{SU}(2)_L$ ghosts.</td>
+<td>preserved relation</td>
+</tr>
+<tr>
+<td>with a factor three for the three degenerate colour copies in the quark measure (or equivalently three identical quark fields with no colour interaction). The gauge-fixing and ghost terms remove the overcounting of gauge orbits.</td>
+<td>preserved relation</td>
+</tr>
+<tr>
+<td>The generating functional of connected Green's functions is $W=-i\ln Z$, and the effective action is the Legendre transform $\Gamma$. The tree-level $\Gamma$ is the classical action with the gauge fixing and ghosts; quantum corrections add the one-loop determinant and higher loops.</td>
+<td>preserved relation</td>
+</tr>
+</tbody>
+</table></div>
+<p>The qualifications are the same as in the full article: colour is not gauged, the dimension-four cut excludes higher-dimensional operators, the Standard Model parent is not edited, and the numerical values of the parameters are inputs rather than predictions.</p>
+<p>Kept in plain words, the content of this simplified article is the statement named in the title, with the same four connections, twelve species, one doublet, colour multiplicity three on quarks and seventeen parameters. The central relation, the counting of fields, and the deletion of the colour sector are stated once above and are not enlarged by the simplification. No new example, analogy or numerical claim is added here.</p>
+<p>For a check of the direction of the statements, read the full article's Calculation and Checks sections: the simplified version preserves the claim, the load-bearing ideas, the numbers and the qualifications, while omitting the explicit intermediate algebra, the longer tables and the cross-links. Where a symbol appeared in the full article, its plain-language gloss is the one given at first use above.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<p>The generating functional integrates over the electroweak fields, gauge-fixing terms, ghosts and sources. Its quadratic terms give the photon, $W$, $Z$, fermion, Higgs and ghost propagators. Quark loops and external quark sums carry colour multiplicity three but no colour propagator. Connected Green's functions with LSZ reduction produce the scattering amplitudes. Slavnov–Taylor identities guarantee gauge-parameter independence and renormalizability.</p>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The electroweak generating functional gives photon, $W$, $Z$, fermion, Higgs and ghost propagators and LSZ amplitudes, with colour entering only as a factor three on quarks and no colour propagator.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<p>It omits the explicit path-integral expression, the $R_\xi$ propagator formulas, the propagator table, the effective-action discussion, the counterterm analysis, and the cross-links to the ghost, Feynman-rule and tree-amplitude articles.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

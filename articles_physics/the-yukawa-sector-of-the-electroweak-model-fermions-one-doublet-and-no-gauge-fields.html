@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Yukawa Sector of the Electroweak Model: Fermions, One Doublet and No Gauge Fields — Biquaternion Universe</title>
+  <meta name="description" content="We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-yukawa-sector-of-the-electroweak-model-fermions-one-doublet-and-no-gauge-fields"><strong>The Yukawa Sector of the Electroweak Model: Fermions, One Doublet and No Gauge Fields</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-yukawa-sector-of-the-electroweak-model-fermions-one-doublet-and-no-gauge-fields_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<p>We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives. Quark sums carry the colour multiplicity three; colour is not gauged in this category.</p>
+<h2 id="introduction">Introduction</h2>
+<p><strong>The claim.</strong> The Yukawa sector of the Electroweak Model is the particular case that deletes the four gauge connections $W^1,W^2,W^3,B$ and retains the twelve fermion species, the one complex scalar doublet and the three Yukawa matrices. With ordinary derivatives in place of covariant derivatives, the scalar can still take a vacuum value $v$ through its potential, so the nine fermion masses and the Higgs–fermion couplings survive. The charged-current definition of the CKM matrix disappears with the gauge fields: the mixing angles and the CP phase are removable by flavour-basis rotations, and no CP-violating phase remains in the dimension-four Yukawa sector. The Standard Model keeps its complete Lagrangian; this is only a particular case of the Electroweak Model.</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;
+\mathcal L_{\mathrm{Yuk}}
+=\sum_{\psi}\bar\psi\,i\gamma^\mu\partial_\mu\psi
++\partial_\mu H^\dagger\partial^\mu H+\mu^2H^\dagger H-\lambda(H^\dagger H)^2
+-\bar Q_L\tilde H Y^u u_R-\bar Q_L H Y^d d_R-\bar L_L H Y^e e_R+\text{h.c.}
+\;}
+$$</p>
+<p>There are no gauge fields, no covariant derivatives, no gauge-fixing terms and no ghosts in this density. The Yukawa matrices are the same three $3\times3$ matrices of the Electroweak Model, and colour enters only as the multiplicity three on every quark line.</p>
+<h2 id="what-is-kept-and-what-is-deleted">What Is Kept and What Is Deleted</h2>
+<p>The Electroweak Model has four gauge connections, twelve fermion species with colour multiplicity three on quarks, one scalar doublet, the Yukawa block and seventeen parameters. This particular case removes the gauge connections and leaves the matter and Yukawa content in place.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Item</th>
+<th style="text-align: right;">Electroweak Model</th>
+<th style="text-align: right;">Yukawa sector</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Gauge connections</td>
+<td style="text-align: right;">$W^1,W^2,W^3,B$ (four)</td>
+<td style="text-align: right;">none</td>
+</tr>
+<tr>
+<td>Fermion species</td>
+<td style="text-align: right;">twelve, colour multiplicity three on quarks</td>
+<td style="text-align: right;">twelve, colour multiplicity three on quarks</td>
+</tr>
+<tr>
+<td>Scalar doublet</td>
+<td style="text-align: right;">one complex doublet</td>
+<td style="text-align: right;">one complex doublet</td>
+</tr>
+<tr>
+<td>Gauge couplings</td>
+<td style="text-align: right;">$g$, $g_{\mathrm Y}$</td>
+<td style="text-align: right;">absent</td>
+</tr>
+<tr>
+<td>Yukawa matrices</td>
+<td style="text-align: right;">$Y^u,Y^d,Y^e$</td>
+<td style="text-align: right;">$Y^u,Y^d,Y^e$</td>
+</tr>
+<tr>
+<td>Parameters</td>
+<td style="text-align: right;">$17$</td>
+<td style="text-align: right;">$11$</td>
+</tr>
+</tbody>
+</table></div>
+<p>Deleted: the four gauge connections and their field strengths; the gauge kinetic terms; the triple and quartic gauge vertices; the gauge-fixing and ghost pieces; the gauge couplings $g$ and $g_{\mathrm Y}$; the weak mixing angle; and the charged-current basis in which the CKM matrix is defined. Kept: the twelve fermion species with their kinetic terms and colour multiplicity three on quarks; the scalar doublet with its kinetic term and potential; the three Yukawa matrices; the scalar vacuum value $v$; the physical scalar $h$; and the nine fermion masses. There is no gluon, no colour connection, no QCD vertex and no $\theta_{\mathrm{QCD}}$ term: colour is only a degeneracy factor three, as in the parent Electroweak Model.</p>
+<h2 id="the-scalar-sector-without-gauge-fields">The Scalar Sector Without Gauge Fields</h2>
+<p>Without gauge connections the scalar sector carries the global group $\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$, not a local one. The potential is</p>
+<p>$$
+V(H)=-\mu^2 H^\dagger H+\lambda(H^\dagger H)^2,\qquad v^2=\frac{\mu^2}{\lambda},\qquad m_h^2=2\lambda v^2,
+$$</p>
+<p>and the doublet takes the vacuum value $H=(0,v/\sqrt2)^T$. Because no gauge field is present, the three Goldstone modes are not eaten: they remain massless in the global breaking, while the fourth component is the physical scalar $h$ of mass $m_h$. The scale $v$ is still the scale of the Yukawa block, through $m_f=Y_f v/\sqrt2$; it no longer fixes any vector-boson mass because there are no vector bosons in this case. The parameters of the scalar and Yukawa blocks in this basis are $v$, $m_h$ and the nine fermion masses, eleven in total.</p>
+<h2 id="flavour-basis-ckm-and-cp">Flavour Basis, CKM and CP</h2>
+<p>In the Electroweak Model the quark Yukawa matrices are two independent $3\times3$ matrices, and the mismatch of their left-handed diagonalisations is the CKM matrix. That matrix is physical because the $W^\pm$ charged current couples to the mismatch; its three mixing angles and one Dirac phase appear in the charged-current vertices, and the phase is the only dimension-four source of CP violation. Deleting the gauge connections deletes the charged current together with the $W^\pm$. The only flavour-dependent terms left are the kinetic terms, which are universal, and the Yukawa matrices themselves. Flavour-basis rotations can therefore bring the up, down and charged-lepton Yukawa matrices to diagonal form, leaving nine masses and no mixing matrix. The three quark mixing angles and the CP phase are unphysical; the leptonic PMNS matrix was already removable in the minimal content because the three neutrinos are massless. The Yukawa sector has no CP-violating phase at dimension four.</p>
+<p>The physical scalar $h$ couples diagonally in the same mass basis:</p>
+<p>$$
+\mathcal L_{h\bar f f}=-\sum_f\frac{m_f}{v}\,h\,\bar\psi_f\psi_f,
+$$</p>
+<p>so the Higgs–fermion couplings are fixed by the same nine masses that enter the kinetic terms. There is no $hWW$, $hZZ$ or $h\gamma\gamma$ coupling because there are no gauge fields, and no $hgg$ coupling because there is no colour connection.</p>
+<h2 id="parameters-and-counting">Parameters and Counting</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Parameter</th>
+<th style="text-align: right;">Count</th>
+<th>Origin</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$v$</td>
+<td style="text-align: right;">1</td>
+<td>scalar potential, equivalently $\mu^2/\lambda$</td>
+</tr>
+<tr>
+<td>$m_h$</td>
+<td style="text-align: right;">1</td>
+<td>scalar potential, equivalently $2\lambda v^2$</td>
+</tr>
+<tr>
+<td>Fermion masses</td>
+<td style="text-align: right;">9</td>
+<td>six quark masses and three charged-lepton masses</td>
+</tr>
+<tr>
+<td>CKM angles and CP phase</td>
+<td style="text-align: right;">0</td>
+<td>removed with the charged current</td>
+</tr>
+<tr>
+<td>Gauge couplings and mixing angle</td>
+<td style="text-align: right;">0</td>
+<td>removed with $g,g_{\mathrm Y},\theta_W$</td>
+</tr>
+<tr>
+<td><strong>Total</strong></td>
+<td style="text-align: right;"><strong>11</strong></td>
+<td>$2+9$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The count is the Electroweak Model's $17$ minus $g$, $g_{\mathrm Y}$, the three mixing angles and the CP phase, with the same nine fermion masses and the same two scalar parameters. The three neutrinos remain massless: the minimal content has no right-handed neutrino and therefore no neutrino Yukawa matrix. Colour multiplicity three is not a parameter; it is a fixed degeneracy of the quark copies. The Standard Model's nineteen parameters are not changed or moved; this table records only the particular case.</p>
+<h2 id="quantum-consistency-and-the-anomaly-boundary">Quantum Consistency and the Anomaly Boundary</h2>
+<p>With no gauge connections the theory is not a gauge theory, so the gauge anomaly conditions of the Electroweak Model are not consistency conditions here. The matter content still has the same twelve species and the same colour multiplicity three as the parent; deleting the gauge fields does not delete the quark rows or change their colour degeneracy. Restoring the four connections brings back the gauge couplings, the weak mixing angle, the charged-current basis of the CKM matrix, the CP phase and the requirement that the gauge anomaly sums vanish. The anomaly cancellation that ties quarks and leptons together is therefore a statement about the parent and about every gauge-restoring neighbour, not a condition imposed on this global-Yukawa subcase. The three Goldstones are physical massless scalars in the global breaking; there is no Higgs mechanism and no eaten mode.</p>
+<h2 id="relation-to-the-parent-and-the-neighbours">Relation to the Parent and the Neighbours</h2>
+<p>The parent object is the complete Standard Model Lagrangian, which remains intact and keeps every article it has. The immediate parent is the Electroweak Model: it deletes the eight gluons, the QCD vertex and the $\theta_{\mathrm{QCD}}$ term while retaining four electroweak gauge connections, twelve species, one doublet and the Yukawa block. This Yukawa sector deletes the remaining four gauge connections and keeps the fermion and scalar matter plus the Yukawa block. It is a particular case of the Electroweak Model, not a new parent and not a modification of the Standard Model.</p>
+<p>The other particular cases sit on different boundaries: the bosonic electroweak model deletes the twelve fermion species and the Yukawa block while keeping the four gauge connections and the doublet; the lepton-only case deletes the quarks and is anomalous; the charged Proca case keeps $W^\pm$ coupled to $A$ and deletes $Z$ and the Higgs doublet; the free layer deletes all vertices, gauge and Yukawa alike; and the no-mixing and CP-conserving cases retain the gauge fields while restricting the CKM parameters. The Yukawa sector is the only one that removes the gauge connections while retaining the full Yukawa block, which is why the CKM matrix disappears rather than becoming a constrained matrix.</p>
+<h2 id="reading-notes">Reading Notes</h2>
+<p>Read this article alongside the scalar and Yukawa pieces of the Electroweak Model, the particular-cases overview and the neighbouring-objects article. Keep three distinctions: the global symmetry is not gauged, so there is no photon, $W$, $Z$ or gluon; the scalar doublet still breaks the global symmetry and supplies $v$, one physical scalar and three massless Goldstones; and the nine fermion masses are the same nine masses of the parent, while the mixing angles and CP phase are removed because there is no charged current. Colour remains a multiplicity factor three on quarks and never a gauge connection. The article does not add right-handed neutrinos, a second doublet, a dimension-five Weinberg operator or any colour-charged object; those are outside this particular case.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning in this article</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$H$</td>
+<td>complex scalar doublet, $Y_H=1/2$</td>
+</tr>
+<tr>
+<td>$v$</td>
+<td>vacuum value of the doublet, $v^2=\mu^2/\lambda$</td>
+</tr>
+<tr>
+<td>$h$</td>
+<td>physical neutral scalar of mass $m_h$</td>
+</tr>
+<tr>
+<td>$Q_L,u_R,d_R,L_L,e_R$</td>
+<td>chiral fermion fields; quark rows carry colour multiplicity $3$</td>
+</tr>
+<tr>
+<td>$Y^u,Y^d,Y^e$</td>
+<td>three $3\times3$ Yukawa matrices</td>
+</tr>
+<tr>
+<td>$m_f$</td>
+<td>nine fermion masses, $m_f=Y_f v/\sqrt2$</td>
+</tr>
+<tr>
+<td>$n_f$</td>
+<td>colour multiplicity, $3$ for quarks and $1$ for leptons</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="summary">Summary</h2>
+<p>The Yukawa Sector of the Electroweak Model: Fermions, One Doublet and No Gauge Fields keeps the twelve fermion species with colour multiplicity three on quarks, one complex scalar doublet and the three Yukawa matrices, and deletes the four electroweak gauge connections. The scalar potential still gives $v$ and the physical scalar $h$, with three massless global Goldstones, so the nine fermion masses and the Higgs–fermion couplings survive. The CKM matrix is removable by flavour rotations and no CP phase survives because there is no charged current. The eleven parameters are $v$, $m_h$ and nine masses. The Standard Model parent Lagrangian remains complete and is not edited.</p>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-scalar-and-yukawa-pieces-of-the-electroweak-model-one-doublet-and-nine-masses.html">The Scalar and Yukawa Pieces of the Electroweak Model: One Doublet and Nine Masses</a> — the parent Yukawa block and scalar potential.</li>
+<li><a href="the-particular-cases-of-the-electroweak-model-bosonic-electroweak-lepton-only-and-the-free-layer.html">The Particular Cases of the Electroweak Model: Bosonic Electroweak, Lepton-Only and the Free Layer</a> — the other particular cases.</li>
+<li><a href="the-neighbouring-objects-of-the-electroweak-model-qcd-plus-qed-bosonic-electroweak-and-the-free-layer.html">The Neighbouring Objects of the Electroweak Model: QCD+QED, Bosonic Electroweak and the Free Layer</a> — the boundary of the category.</li>
+<li><a href="the-complete-lagrangian-density-of-the-standard-model.html">The Complete Lagrangian Density of the Standard Model</a> — the parent theory, kept complete.</li>
+</ul>
+<h2 id="checks">Checks</h2>
+<ol>
+<li>Kept fields: twelve fermion species with colour multiplicity three on quarks, one complex scalar doublet, three Yukawa matrices; all with ordinary derivatives.</li>
+<li>Deleted fields: four electroweak gauge connections $W^1,W^2,W^3,B$, their field strengths and all gauge vertices; no colour connection and no gluon.</li>
+<li>Scalar: global $\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$ breaking gives $v$, one physical scalar $h$ and three massless Goldstones; no $W$ or $Z$ mass.</li>
+<li>Parameters: $v$, $m_h$ and nine fermion masses, total $11$; no $g$, no $g_{\mathrm Y}$, no $\theta_W$, no CKM angles and no CP phase.</li>
+<li>Flavour: the nine masses remain; the CKM matrix is removable because the charged current is absent; the three neutrinos remain massless.</li>
+</ol>
+<h2 id="cross-links">Cross-Links</h2>
+<p>The parent electroweak scalar and Yukawa content is <a href="the-scalar-and-yukawa-pieces-of-the-electroweak-model-one-doublet-and-nine-masses.html">The Scalar and Yukawa Pieces of the Electroweak Model</a>. The particular-cases overview is <a href="the-particular-cases-of-the-electroweak-model-bosonic-electroweak-lepton-only-and-the-free-layer.html">The Particular Cases of the Electroweak Model</a>. The charged Proca neighbour is <a href="the-charged-proca-case-w-coupled-to-a-without-z-and-the-higgs.html">The Charged Proca Case</a>, and the free boundary is <a href="the-electroweak-free-layer-four-vectors-twelve-species-and-one-scalar-without-vertices.html">The Electroweak Free Layer</a>.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

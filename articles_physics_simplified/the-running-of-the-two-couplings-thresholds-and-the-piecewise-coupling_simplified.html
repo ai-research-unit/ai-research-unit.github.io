@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Running of the Two Couplings: Thresholds and the Piecewise Coupling (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. Both couplings run with opposite signs — with (asymptotic freedom) and with (screening) — and their one-loop coefficients change at each…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-running-of-the-two-couplings-thresholds-and-the-piecewise-coupling-simplified"><strong>The Running of the Two Couplings: Thresholds and the Piecewise Coupling (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-running-of-the-two-couplings-thresholds-and-the-piecewise-coupling.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> Both couplings run with opposite signs — $\alpha_s$ with $b_0=11-\tfrac23n_f$ (asymptotic freedom) and $\alpha$ with $b_{\mathrm{em}}=\tfrac43\sum_{\text{active}}N_cQ_i^2$ (screening) — and their one-loop coefficients change at each charged-fermion threshold while the couplings stay continuous.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-two-one-loop-rg-equations">1. The two one-loop RG equations</h3>
+<p>$$
+\mu\frac{d\alpha_s}{d\mu}=-\frac{b_0(n_f)}{2\pi}\alpha_s^2,
+\qquad b_0=11-\frac23n_f,
+$$
+$$
+\alpha_s^{-1}(\mu_2)=\alpha_s^{-1}(\mu_1)+\frac{b_0}{2\pi}\ln\frac{\mu_2}{\mu_1};
+$$
+$$
+\mu\frac{d\alpha}{d\mu}=+\frac{b_{\mathrm{em}}}{2\pi}\alpha^2,
+\qquad b_{\mathrm{em}}=\frac43\sum_{\text{active}}N_cQ_i^2,
+$$
+$$
+\alpha^{-1}(\mu_2)=\alpha^{-1}(\mu_1)-\frac{b_{\mathrm{em}}}{2\pi}\ln\frac{\mu_2}{\mu_1}.
+$$
+QCD: $\alpha_s$ decreases with increasing $\mu$; QED: $\alpha$ increases with increasing $\mu$.</p>
+<h3 id="2-threshold-matching">2. Threshold matching</h3>
+<p>At each threshold $M$ the couplings are matched continuously; the heavy fermion's contribution is removed below $M$ and the beta coefficient changes. Each added quark contributes $\Delta b_0=-\tfrac23$ and $\Delta b_{\mathrm{em}}=+\tfrac43N_cQ_q^2$; each added charged lepton contributes $\Delta b_{\mathrm{em}}=+\tfrac43$ and no $b_0$. (Up-type quarks: $N_cQ^2=4/3$; down-type: $1/3$.)</p>
+<h3 id="3-piecewise-table-physical-ordering">3. Piecewise table (physical ordering)</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Interval</th>
+<th>Active quarks</th>
+<th style="text-align: right;">Active leptons</th>
+<th style="text-align: right;">$b_0$</th>
+<th style="text-align: right;">$b_{\mathrm{em}}$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mu&gt;m_t$</td>
+<td>6</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">7</td>
+<td style="text-align: right;">$32/3$</td>
+</tr>
+<tr>
+<td>$m_b&lt;\mu&lt;m_t$</td>
+<td>5</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">$23/3$</td>
+<td style="text-align: right;">$80/9$</td>
+</tr>
+<tr>
+<td>$m_\tau&lt;\mu&lt;m_b$</td>
+<td>4</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">$25/3$</td>
+<td style="text-align: right;">$76/9$</td>
+</tr>
+<tr>
+<td>$m_c&lt;\mu&lt;m_\tau$</td>
+<td>4</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">$25/3$</td>
+<td style="text-align: right;">$64/9$</td>
+</tr>
+<tr>
+<td>$\Lambda_{\mathrm{QCD}}&lt;\mu&lt;m_c$</td>
+<td>3</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">9</td>
+<td style="text-align: right;">$16/3$</td>
+</tr>
+<tr>
+<td>$m_e&lt;\mu&lt;m_\mu$</td>
+<td>hadrons</td>
+<td style="text-align: right;">$e$</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">$4$ (parton bookkeeping)</td>
+</tr>
+<tr>
+<td>$\mu&lt;m_e$</td>
+<td>hadrons</td>
+<td style="text-align: right;">none</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">Euler–Heisenberg</td>
+</tr>
+</tbody>
+</table></div>
+<p>Illustrative values: $\alpha_s(m_Z)\simeq0.118$, $\alpha^{-1}(m_Z)\simeq128$ ($\overline{\mathrm{MS}}$, top decoupled), $\alpha^{-1}(0)\simeq137.036$. Below $\Lambda_{\mathrm{QCD}}$ the perturbative colour description is replaced by the hadronic theory.</p>
+<h3 id="4-checks-and-absence">4. Checks and absence</h3>
+<p>Signs: QCD decreases with $\mu$, QED increases. Endpoints: above $m_t$, $b_0=7$, $b_{\mathrm{em}}=\tfrac43(5+3)=32/3$; below $m_t$, $b_0=23/3$, $b_{\mathrm{em}}=80/9$. Matching continuous at thresholds. No $W/Z$, Higgs or neutrino thresholds; only the nine charged-fermion masses and $\Lambda_{\mathrm{QCD}}$.</p>
+<h3 id="6-additional-review-points">6. Additional review points</h3>
+<ul>
+<li>Between thresholds each coupling runs logarithmically with a coefficient fixed by the active quark and lepton species.</li>
+<li>For colour, $b_0(N_f)=11-\tfrac23N_f$; adding a quark above its mass decreases $b_0$ by $\tfrac23$.</li>
+<li>For electromagnetism, $b_{\mathrm{em}}=\tfrac43[N_c\sum Q_f^2+\sum Q_\alpha^2]$ over active species; adding a charged fermion increases it.</li>
+<li>At each mass threshold the heavy fermion is integrated out and the coupling is matched continuously, changing the slope of the piecewise curve.</li>
+<li>Beyond leading order the finite matching terms depend on the renormalisation scheme, while physical observables do not.</li>
+</ul>
+<h3 id="why-this-article-is-longer-than-a-bare-definition">Why this article is longer than a bare definition</h3>
+<p>The full article writes the piecewise one-loop running, derives the coefficient steps at quark and lepton thresholds, explains continuity and matching, and distinguishes scheme-dependent finite terms from physical predictions.</p>
+<h3 id="7-key-checks-and-limits">7. Key checks and limits</h3>
+<p><strong>Derivation snapshot.</strong> The one-loop running in a segment with $N_f$ active quark flavours and $N_\ell$ active charged leptons is $\alpha_s(\mu)^{-1}=\alpha_s(M)^{-1}+\tfrac{b_0(N_f)}{2\pi}\ln(\mu/M)$ with $b_0(N_f)=11-\tfrac23N_f$, and $\alpha(\mu)^{-1}=\alpha(M)^{-1}-\tfrac{b_{\mathrm{em}}(N_f,N_\ell)}{2\pi}\ln(\mu/M)$ with $b_{\mathrm{em}}=\tfrac43[N_c\sum_{f\,\mathrm{active}}Q_f^2+\sum_{\alpha\,\mathrm{active}}Q_\alpha^2]$. At a fermion mass $m$, the heavy fermion is integrated out for $\mu&lt;m$ and its contribution is removed from the coefficient; the coupling is matched continuously at $\mu=m$ (up to finite threshold corrections in a specified scheme), so the piecewise curve is continuous but its slope changes.</p>
+<p><strong>Counting check.</strong> Each segment has a fixed $N_f$ and $N_\ell$; $b_0$ decreases by $\tfrac23$ when a quark is added above its mass, and $b_{\mathrm{em}}$ increases by $\tfrac43N_cQ_f^2$ or $\tfrac43Q_\alpha^2$ when a charged fermion is added. The coupling is continuous at the threshold.</p>
+<p><strong>Limit check.</strong> With all six quarks active $b_0=7$; below the charm or bottom thresholds the active $N_f$ is smaller and $b_0$ is larger. With all charged leptons active the lepton term is $3$ inside the bracket; below $m_\tau$ it is $2$, below $m_\mu$ it is $1$, and below $m_e$ it is $0$.</p>
+<p><strong>Place in the category.</strong> The coefficients are computed in The One-Loop Coefficient, and the threshold scales are described in The Threshold Scales. The matching to effective theories is in The Effective Theory. The parent limits are obtained by setting the other coupling to zero, and the boundary statements above identify which fields and parameters are deleted.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<p>The colour coupling obeys $\alpha_s^{-1}(\mu_2)=\alpha_s^{-1}(\mu_1)+\frac{b_0}{2\pi}\ln(\mu_2/\mu_1)$ with $b_0=11-\tfrac23n_f$, so it is asymptotically free. The electromagnetic coupling obeys $\alpha^{-1}(\mu_2)=\alpha^{-1}(\mu_1)-\frac{b_{\mathrm{em}}}{2\pi}\ln(\mu_2/\mu_1)$ with $b_{\mathrm{em}}=\tfrac43\sum_{\text{active}}N_cQ_i^2$, so it is screened and increases with energy. Each charged-fermion threshold removes a species and changes the coefficient: a quark contributes $-\tfrac23$ to $b_0$ and $+\tfrac43N_cQ^2$ to $b_{\mathrm{em}}$, a charged lepton only $+\tfrac43$ to $b_{\mathrm{em}}$. The couplings are matched continuously at each threshold. There are no electroweak, Higgs or neutrino thresholds.</p>
+<h2 id="the-one-sentence-version">The One-Sentence Version</h2>
+<p>$\alpha_s$ and $\alpha$ run piecewise with opposite signs, their beta coefficients jumping at each charged-fermion threshold while the couplings remain continuous.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<p>The explicit higher-order matching constants, the threshold-by-threshold numerical running, the scheme dependence, and the discussion of light-quark/hadronic matching are compressed. The full article contains the table and checks.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Promotion of the Bosonic Electroweak System: The Gauge-Fixed Action, the Ghosts and the Five Propagators__ (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. Quantising the bosonic electroweak model requires five propagator types (massive vector, photon, Goldstone, ghost and physical scalar), four ghost…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-promotion-of-the-bosonic-electroweak-system-the-gauge-fixed-action-the-ghosts-and-the-five-propagators-simplified"><strong>The Promotion of the Bosonic Electroweak System: The Gauge-Fixed Action, the Ghosts and the Five Propagators</strong> (simplified)</h1>
+<p>----&gt; <a href="../articles_physics/the-promotion-of-the-bosonic-electroweak-system-the-gauge-fixed-action-the-ghosts-and-the-five-propagators.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> Quantising the bosonic electroweak model requires five propagator types (massive vector, photon, Goldstone, ghost and physical scalar), four ghost pairs and one $R_\xi$ parameter $\zeta$, with no spin-half or colour modes.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<ol>
+<li><strong>Propagator formula.</strong> $D_{ij}=P_{ij}/(\Pi-M^2)+\zeta L_{ij}/(\Pi-\zeta M^2)$ for massive vectors; photon has $M=0$.</li>
+<li><strong>Realizations.</strong> Massive vector three times ($W^+,W^-,Z$), photon once, Goldstone three times, ghost four times, physical scalar once.</li>
+<li><strong>Gauge-fixing functionals.</strong> $G_a=\partial\cdot W_a-\zeta M_W\xi_a$ ($a=1,2$), $G^Z=\partial\cdot Z-\zeta M_Z\xi_0$, $G^A=\partial\cdot A$.</li>
+<li><strong>Masses.</strong> $m_{G^\pm,c^\pm}^2=\zeta M_W^2$, $m_{G^0,c^Z}^2=\zeta M_Z^2$, photon ghost massless.</li>
+<li><strong>Physical count and limits.</strong> Physical states $12$; $\zeta=1$ Feynman–'t Hooft, $\zeta\to0$ Landau, $\zeta\to\infty$ unitary.</li>
+</ol>
+<h2 id="preserved-numbers-and-qualifications">Preserved Numbers and Qualifications</h2>
+<p>$\zeta$ is a coordinate, not a physical parameter; physical amplitudes are $\zeta$-independent by BRST and Slavnov–Taylor. There is no spin-half propagator, Yukawa ghost or colour ghost.</p>
+<p>Promotion to a quantum theory uses the path integral over the four connections and one scalar doublet, with gauge fixing for the gauge redundancy and Faddeev–Popov Grassmann ghosts for the four connections. The $R_\xi$ gauge-fixing terms are $-\frac{1}{2\xi_W}|\partial^\mu W^\pm_\mu-\xi_W M_W G^\pm|^2$, $-\frac{1}{2\xi_Z}(\partial^\mu Z_\mu-\xi_Z M_Z G^0)^2$ and $-\frac{1}{2\xi_A}(\partial^\mu A_\mu)^2$, which cancel the mixed Goldstone–longitudinal kinetic terms and give Goldstone and ghost masses $\xi M_W^2$ and $\xi M_Z^2$. The five propagator types are massive vector ($W^\pm,Z$), photon, Goldstone, ghost and physical scalar ($h$); the physical pole at $p^2=M^2$ is independent of $\xi$ by the Slavnov–Taylor identity. There are four ghost pairs: two charged, one neutral and one massless photon ghost that decouples because $\mathrm{U}(1)_{\mathrm{em}}$ is abelian. The BRST charge is nilpotent and the physical Hilbert space is the ghost-number-zero cohomology of $Q_{\mathrm{BRST}}$, containing $3+3+3+2+1=12$ physical polarisations. The three limits $\xi=1$, $\xi=0$ and $\xi\to\infty$ give Feynman–'t Hooft, Landau and unitary gauges; the unitary vector propagator is the Proca form with $g_{\mu\nu}-p_\mu p_\nu/M^2$. There is no spin-half propagator, no Yukawa ghost and no colour ghost.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<p>The quantised bosonic electroweak model has five propagator types: massive vector, photon, Goldstone, ghost and physical scalar. The four ghost pairs come from fixing the four gauge connections; the photon ghost is massless because electromagnetism is unbroken. The Goldstone and ghost masses are $\zeta M_W^2$ and $\zeta M_Z^2$. The physical spectrum has $12$ states and is independent of $\zeta$ by BRST and Slavnov–Taylor. There is no spin-half or colour mode in the quantum apparatus.</p>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The quantum bosonic electroweak apparatus is five propagators, four ghost pairs and one parameter $\zeta$, with $12$ physical states and no spin-half or colour modes.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<p>The explicit mode expansions, the detailed BRST/Slavnov–Taylor derivation, and the Goldstone equivalence theorem.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

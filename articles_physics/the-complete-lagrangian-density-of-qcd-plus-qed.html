@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Complete Lagrangian Density of QCD+QED — Biquaternion Universe</title>
+  <meta name="description" content="The claim. This article writes the complete QCD+QED Lagrangian density with every definition in one place. It is the Standard Model&#x27;s strong and…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-complete-lagrangian-density-of-qcdqed"><strong>The Complete Lagrangian Density of QCD+QED</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-complete-lagrangian-density-of-qcd-plus-qed_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The claim.</strong> This article writes the complete QCD+QED Lagrangian density with every definition in one place. It is the Standard Model's strong and electromagnetic blocks with the weak and scalar sectors deleted. The complete density is five blocks and twelve parameters; the gauge-fixing and ghost terms are not part of it.</p>
+<p><strong>The one-line statement.</strong> Glue, light, matter and angle:
+$$
+\boxed{
+\mathcal L_{\mathrm{QCD+QED}}
+=-\frac14\sum_{a,\mu\nu}G^a_{\mu\nu}G^{a\mu\nu}
+-\frac14\sum_{\mu\nu}F_{\mu\nu}F^{\mu\nu}
++\sum_{f=u,d,s,c,b,t}\bar q_f\left(i\gamma^\mu D_\mu-m_f\right)q_f
++\sum_{\alpha=e,\mu,\tau}\bar\ell_\alpha\left(i\gamma^\mu D_\mu-m_\alpha\right)\ell_\alpha
++\frac{\theta_{\mathrm{QCD}}g_s^2}{32\pi^2}\sum_{a,\mu\nu}G^a_{\mu\nu}\tilde G^{a\mu\nu}.
+}
+$$</p>
+<p><strong>Where this sits.</strong> It collects the results of <a href="the-density-and-the-action-of-qcd-plus-qed-two-curvatures-one-dirac-term-and-the-theta-term.html">The Density and the Action of QCD+QED</a> and <a href="the-gauge-self-interactions-of-qcd-plus-qed-the-gluon-triple-and-quartic-vertices-and-no-photon-self-coupling.html">The Gauge Self-Interactions</a>. The field equation follows in <a href="the-field-equation-of-qcd-plus-qed-yang-mills-with-a-colour-current-and-maxwell-with-an-electric-current.html">The Field Equation of QCD+QED</a>.</p>
+<h2 id="definitions">Definitions</h2>
+<p><strong>Connections and curvatures.</strong> With $a=1,\dots,8$ and $T^a=\lambda^a/2$ the Gell-Mann generators,
+$$
+G^a_{\mu\nu}=\partial_\mu G^a_\nu-\partial_\nu G^a_\mu+g_s f^{abc}G^b_\mu G^c_\nu,
+\qquad
+F_{\mu\nu}=\partial_\mu A_\nu-\partial_\nu A_\mu.
+$$
+The structure constants satisfy $[T^a,T^b]=if^{abc}T^c$ and $\mathrm{Tr}(T^aT^b)=\tfrac12\delta^{ab}$.</p>
+<p><strong>Covariant derivative.</strong> On quarks, with colour index $i=1,2,3$ and charge $Q_f$,
+$$
+(D_\mu q_f)_i=\left(\delta_{ij}\partial_\mu-i g_s T^a_{ij}G^a_\mu-i e Q_f\delta_{ij}A_\mu\right)q_{f,j}.
+$$
+On charged leptons, which are colour singlets,
+$$
+D_\mu\ell_\alpha=\left(\partial_\mu-i e Q_\alpha A_\mu\right)\ell_\alpha,\qquad Q_\alpha=-1.
+$$
+The quark charges are $Q_{u,c,t}=+\tfrac23$ and $Q_{d,s,b}=-\tfrac13$.</p>
+<p><strong>Dual field strength and theta.</strong>
+$$
+\tilde G^a_{\mu\nu}=\tfrac12\sum_{\rho\sigma}\varepsilon_{\mu\nu\rho\sigma}G^{a\rho\sigma},
+\qquad
+\theta_{\mathrm{QCD}}\in\mathbb R,\quad \text{period }2\pi.
+$$
+The normalisation $g_s^2/(32\pi^2)$ makes the theta term's integral $32\pi^2$ times an integer, so the theta action is $\theta_{\mathrm{QCD}}$ times the topological charge.</p>
+<p><strong>Masses and couplings.</strong> The nine masses are $m_u,m_d,m_s,m_c,m_b,m_t,m_e,m_\mu,m_\tau&gt;0$. The two couplings are $g_s&gt;0$ and $e&gt;0$. $N_c=3$ is fixed. There is no scalar, no weak boson, no neutrino and no CKM matrix.</p>
+<h2 id="block-structure">Block Structure</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Block</th>
+<th>Name</th>
+<th>Expression</th>
+<th style="text-align: right;">Coefficient count</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathcal L_G$</td>
+<td>colour curvature square</td>
+<td>$-\tfrac14G^a_{\mu\nu}G^{a\mu\nu}$</td>
+<td style="text-align: right;">$g_s$ inside curvature</td>
+</tr>
+<tr>
+<td>$\mathcal L_A$</td>
+<td>photon curvature square</td>
+<td>$-\tfrac14F_{\mu\nu}F^{\mu\nu}$</td>
+<td style="text-align: right;">$e$ inside $D_\mu$</td>
+</tr>
+<tr>
+<td>$\mathcal L_q$</td>
+<td>quark Dirac term</td>
+<td>$\sum_f\bar q_f(i\gamma^\mu D_\mu-m_f)q_f$</td>
+<td style="text-align: right;">six masses</td>
+</tr>
+<tr>
+<td>$\mathcal L_\ell$</td>
+<td>lepton Dirac term</td>
+<td>$\sum_\alpha\bar\ell_\alpha(i\gamma^\mu D_\mu-m_\alpha)\ell_\alpha$</td>
+<td style="text-align: right;">three masses</td>
+</tr>
+<tr>
+<td>$\mathcal L_\theta$</td>
+<td>theta term</td>
+<td>$\theta_{\mathrm{QCD}}g_s^2/(32\pi^2)G^a\tilde G^a$</td>
+<td style="text-align: right;">one angle</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Expanded vertices.</strong> The density contains:
+- the gluon propagator inverse, the three-gluon vertex $\propto g_s f^{abc}$ and the four-gluon vertex $\propto g_s^2$;
+- the photon propagator inverse and no photon self-vertex;
+- the quark–gluon vertex $-g_s\bar q\gamma^\mu T^a q\,G^a_\mu$ and the quark–photon vertex $-eQ_f\bar q\gamma^\mu q\,A_\mu$;
+- the lepton–photon vertex $-eQ_\alpha\bar\ell\gamma^\mu\ell A_\mu$;
+- the nine mass terms $-\sum m\bar\psi\psi$;
+- the theta term, a total derivative.</p>
+<p><strong>Not in the density.</strong> Gauge fixing and ghosts:
+$$
+\mathcal L_{\mathrm{gf}}=-\frac1{2\zeta}\sum_a\big(\partial_\mu G^{a\mu}\big)^2-\frac1{2\xi}\big(\partial_\mu A^\mu\big)^2,
+\qquad
+\mathcal L_{\mathrm{ghost}}=\sum_a\bar c^a(-\partial^2)c^a+\cdots,
+$$
+are added by the promotion and are not physical. Their role is to make the quadratic kernels invertible; they appear in <a href="the-promotion-of-the-quark-gluon-photon-system-mode-expansions-gauge-fixing-and-the-ghosts.html">The Promotion of the Quark-Gluon-Photon System</a>.</p>
+<h2 id="biquaternion-writing">Biquaternion Writing</h2>
+<p>The biquaternion algebra writes the spacetime-spinor part compactly:
+$$
+\mathcal L_q+\mathcal L_\ell
+=\sum_{\psi}\bar\psi\left(\sum_\mu\varepsilon_\mu L_{e_\mu}R_{\vec e_{\mathrm{spt}(\mu)}}D_\mu-m_\psi\right)\psi,
+$$
+with the colour index inert and $D_\mu$ carrying both internal connections. The two curvature squares are written as in the QCD and QED parent articles; the colour octet is transcribed because the algebra has no $\mathfrak{su}(3)$, while the photon connection and charge matrix are the algebra's $\mathrm{U}(1)$ data. The sign rule $\sum_\mu X_\mu Y_\mu=-X\cdot Y$ applies throughout.</p>
+<h2 id="comparison-with-the-parent">Comparison With the Parent</h2>
+<p>The complete Standard Model density in <a href="../articles_physics/the-complete-lagrangian-density-of-the-standard-model.html">The Complete Lagrangian Density of the Standard Model</a> contains the same five blocks plus the weak and scalar blocks. Deleting the weak bosons, scalar, symmetry breaking, Yukawa terms, neutrinos and CKM matrix leaves exactly the displayed density, with the charged leptons and quarks as Dirac fields and their masses as Dirac parameters. Nothing in the displayed density introduces a field or term absent from the parent.</p>
+<h2 id="checks">Checks</h2>
+<p><strong>Parameter count.</strong> $g_s,e$ (2) $+$ nine masses (9) $+$ $\theta_{\mathrm{QCD}}$ (1) $=12$.</p>
+<p><strong>Field count.</strong> $8$ gluons $+1$ photon $=9$ gauge fields; six quark Dirac species with colour plus three charged-lepton Dirac species $=9$ species.</p>
+<p><strong>Gauge invariance.</strong> Both curvature squares are invariant; the Dirac terms are invariant under $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{\mathrm{em}}$; the mass terms are invariant because the fermions are vector-like; the theta term is a total derivative of a gauge-invariant density.</p>
+<p><strong>Absence checks.</strong> No $W^\pm$, $Z$, scalar doublet, Yukawa coupling, neutrino or CKM entry appears. No photon self-coupling appears. No gluon or photon mass term appears. No four-fermion operator appears at dimension four.</p>
+<h2 id="summary">Summary</h2>
+<p>The complete QCD+QED density is two curvature squares, two covariant Dirac terms (six coloured quarks and three charged leptons) with nine Dirac masses, and the theta term. Its parameters are $g_s$, $e$, the nine masses and $\theta_{\mathrm{QCD}}$. It is the parent Standard Model density with the weak and scalar rows deleted; gauge fixing and ghosts are not part of it.</p>
+<h2 id="extended-review-derivation-limits-and-consistency">Extended Review: Derivation, Limits, and Consistency</h2>
+<p>This article collects the complete Lagrangian density in one boxed expression with every definition beside it. It contains two curvature squares, the covariant Dirac term for six coloured quarks and three charged leptons, the nine mass terms inside those Dirac operators, and the theta term, with twelve parameters and no scalar or weak content.</p>
+<p>On the derivation side, the logic is the gauge principle followed by the census. One writes the most general local density of dimension four that is invariant under $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{\mathrm{em}}$, allows the nine charged Dirac species their colour and electric charges, and includes every renormalisable term compatible with the field content. The curvature squares are forced by the kinetic terms, the covariant Dirac bilinears are forced by minimal coupling, the nine mass terms are permitted because the retained representations are vector-like, and the theta term is the single dimension-four total derivative in the colour sector. Nothing else survives: no second scalar, no four-fermion term at dimension four, no gauge-field mass term, and no mixing between the two gauge curvatures. The classification is the complete answer to a finite enumeration problem.</p>
+<p>Conventions matter more in this calculation than in a numerical estimate. The generators are normalised by $\mathrm{Tr}(T^aT^b)=\tfrac12\delta^{ab}$, the curvature is $G^a_{\mu\nu}=\partial_\mu G^a_\nu-\partial_\nu G^a_\mu+g_s f^{abc}G^b_\mu G^c_\nu$, and the theta term uses $\tilde G^{a}_{\mu\nu}=\tfrac12\varepsilon_{\mu\nu\rho\sigma}G^{a\rho\sigma}$. A change of generator normalisation rescales $g_s$ and every colour trace together, leaving physical ratios unchanged. A change of theta normalisation would change the period of the angle, so the conventional period $2\pi$ is part of the parameter's definition. The metric signature changes index placement and signs of summed pairs, not the operator content or the parameter count.</p>
+<p>Field-by-field bookkeeping is the cleanest audit of the census. The gauge sector contributes eight adjoint colour fields and one real abelian vector: nine Lorentz vectors and eighteen massless physical polarisations. The matter sector contributes six quark Dirac species, each a colour triplet, and three charged-lepton Dirac species, each a colour singlet: nine Dirac species, eighteen particle-antiparticle helicity labels before masses and thirty-six massive one-particle states after masses. The discrete data — three colours, quark charges $+\tfrac23$ and $-\tfrac13$, lepton charge $-1$ — are not continuous parameters. The continuous list is exactly $g_s$, $e$, the nine masses, and $\theta_{\mathrm{QCD}}$, giving twelve. Any different count has included a derived scale such as $\Lambda_{\mathrm{QCD}}$, a group constant such as $N_c=3$, or a redundant coupling absorbed by a field redefinition.</p>
+<p>The boundary of the category is equally important. Every statement must reduce to the QCD or QED parent when the other sector is switched off, and to the Standard Model when the deleted weak, scalar, neutrino, and flavour-mixing data are restored. The deletion is not a dynamical decoupling limit with a new scalar left behind: it is the restriction of the field list and symmetry group. That is why the retained fermions are vector-like, why their masses are Dirac parameters, why there is no Goldstone mode, and why the axial anomaly survives as a real quantum effect even though the mixed vector anomalies cancel.</p>
+<p>It is useful to separate three questions that are often conflated in a field-list article: which fields exist, which symmetries act on them, and which parameters are independent. The field list is fixed by the representation content of $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{\mathrm{em}}$; the symmetry group is fixed by the gauge principle and by the choice of representations; the parameter list is fixed by the census of gauge-invariant dimension-four operators plus the topological angle. A reader who changes one of the three must redo the others, because the three are linked by gauge invariance. For example, adding a coloured scalar would enlarge the field list and add a scalar quartic and mass, but it would also add a new contribution to the colour beta function and a new gauge-invariant operator to the census. Deleting the gluon would remove the theta angle and the colour axial anomaly along with the colour coupling.</p>
+<p>The distinction between a parameter and a derived quantity is especially sharp here. The two couplings and nine masses are inputs that must be measured or fixed by matching; $\theta_{\mathrm{QCD}}$ is a dimensionless angle whose periodicity follows from the topology of the colour gauge group; $\Lambda_{\mathrm{QCD}}$ is generated by dimensional transmutation and is not an independent entry. The group constants $N_c=3$, $C_F=4/3$, $C_A=3$, and $T_F=1/2$ are fixed by the representation and normalisation, while the electric charges are quantised discrete data of the retained fermions. A careful count therefore lists only $2+9+1=12$ continuous parameters and treats every other number as either discrete data, a convention, or a derived scale.</p>
+<p>The boxed expression is checked by expanding each block in components and comparing with the separate articles. The colour curvature square gives the gluon kinetic term and the two self-vertices; the photon curvature square gives the photon kinetic term and no self-vertex; the quark Dirac operator $i\gamma^\mu D_\mu-m_f$ with $D_\mu=\partial_\mu-ig_sT^aG^a_\mu-ieQ_fA_\mu$ gives the free quark kinetic term, the quark–gluon vertex and the quark–photon vertex; the charged-lepton operator with $D_\mu=\partial_\mu-ieQ_\alpha A_\mu$ gives the lepton kinetic term and the lepton–photon vertex. The theta term is written with $\tilde G^a_{\mu\nu}=\tfrac12\varepsilon_{\mu\nu\rho\sigma}G^{a\rho\sigma}$ and coefficient $\theta_{\mathrm{QCD}}g_s^2/(32\pi^2)$, so its integral is an integer multiple of $2\pi$ times the coupling factor. The covariant derivative on quarks carries both connections; on leptons it carries only the abelian connection; the colour index is contracted within each quark bilinear. The sign and normalisation conventions are the same as in the parent articles: $\mathrm{Tr}(T^aT^b)=\tfrac12\delta^{ab}$, the metric contractions follow the sign rule, and the sum over flavour runs over $u,d,s,c,b,t$ while the lepton sum runs over $e,\mu,\tau$. No gauge-fixing or ghost term appears in the box because those are not part of the classical density. The mass parameters are positive Dirac masses; the theta parameter is real with period $2\pi$.</p>
+<h3 id="consistency-audit">Consistency Audit</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Check</th>
+<th>What is verified</th>
+<th>Result in this article</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Field content</td>
+<td>gauge fields, fermion species, colour and charge assignments</td>
+<td>nine gauge fields (eight gluons, one photon) and nine charged Dirac species; discrete colour and charge data as stated above</td>
+</tr>
+<tr>
+<td>Parameter count</td>
+<td>couplings, masses, angle; no derived scale counted</td>
+<td>twelve continuous parameters: $g_s$, $e$, nine masses, and $\theta_{\mathrm{QCD}}$</td>
+</tr>
+<tr>
+<td>Gauge invariance</td>
+<td>curvature squares, covariant Dirac terms, mass terms, theta term</td>
+<td>every retained term is invariant under $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{\mathrm{em}}$</td>
+</tr>
+<tr>
+<td>Limits</td>
+<td>$g_s\to0$, $e\to0$, both to zero; QCD and QED parents</td>
+<td>reduce to the stated parent or particular case</td>
+</tr>
+<tr>
+<td>Forbidden content</td>
+<td>weak bosons, scalar doublet, Yukawa terms, neutrinos, flavour mixing</td>
+<td>absent except in statements of what is deleted</td>
+</tr>
+<tr>
+<td>Quantum checks</td>
+<td>vector anomalies, axial anomaly, beta signs, Ward/Slavnov–Taylor identities</td>
+<td>vector anomalies cancel; axial anomaly remains; signs as stated</td>
+</tr>
+</tbody>
+</table></div>
+<p>Three independent limits organise consistency. Setting $g_s=0$ removes the colour interaction while retaining the photon and the charged spectrum; setting $e=0$ removes the electromagnetic interaction while retaining the colour octet and its self-couplings; setting both to zero leaves the free layer with nine massless vectors and nine massive Dirac fermions. The theta angle is a colour topological parameter and disappears with the gluon field. In each limit the parameter count drops by the expected number of couplings, while the discrete colour and charge assignments remain bookkeeping labels.</p>
+<p>Another check is operator uniqueness at dimension four. The two curvature squares are the only gauge-invariant four-derivative structures; the Dirac kinetic terms are the only fermion bilinears with one derivative; the mass terms are the only Lorentz scalars formed from one left and one right field; and the theta term is the only total derivative not fixed as the divergence of a gauge-covariant current alone. There is no dimension-four operator mixing colour and electromagnetic field strengths, because the only singlet contractions vanish by the tracelessness of the generators and the abelian curvature is colour-neutral. A term such as $G^a_{\mu\nu}F^{\mu\nu}$ would require a colour octet source, which the photon does not supply.</p>
+<p>Finally, the quantum numbers of the retained fields close under the gauge group without additional matter. A quark triplet with charge $Q_f$ and its Dirac conjugate are in the same colour representation, so the mass bilinear is invariant and no scalar is needed to pair them. The charged lepton is a colour singlet with the same structure. Consequently the gauge anomalies of the vector currents cancel between left and right for each Dirac species, while the axial anomaly remains and is accounted for by the triangle diagram. This is the structural reason the category is anomaly-free without a Green–Schwarz term, extra fermions, or a scalar sector.</p>
+<h3 id="worked-checks-and-exercises">Worked Checks and Exercises</h3>
+<ol>
+<li><strong>Counting check.</strong> Count the blocks: two curvature squares, one quark Dirac term, one lepton Dirac term, one theta term. Count the parameters: two couplings, nine masses, one angle. Reproduce the count from the terms displayed in the article and explain why the derived scale $\Lambda_{\mathrm{QCD}}$, the group constant $N_c=3$, and the normalisation constants are not parameters.</li>
+<li><strong>Limit check.</strong> Set $g_s=0$ and remove the theta term: the density reduces to QED with six quark species that have become electrically charged colour labels and three charged leptons. Set $e=0$: it reduces to QCD with six quarks and no lepton coupling. Identify which terms disappear and which discrete labels remain, then compare with the corresponding QCD, QED, or free-layer article.</li>
+<li><strong>Boundary and review check.</strong> Verify that no retained equation contains a scalar, weak boson, neutrino, Yukawa, or flavour-mixing entry. If a sentence mentions such an object, it must be stating only what is deleted or comparing with the Standard Model parent.</li>
+</ol>
+<h3 id="relation-to-the-rest-of-the-category">Relation to the Rest of the Category</h3>
+<p>The article is the reference summary for <a href="the-density-and-the-action-of-qcd-plus-qed-two-curvatures-one-dirac-term-and-the-theta-term.html">The Density and Action</a>, <a href="the-gauge-self-interactions-of-qcd-plus-qed-the-gluon-triple-and-quartic-vertices-and-no-photon-self-coupling.html">The Gauge Self-Interactions</a>, and <a href="the-field-equation-of-qcd-plus-qed-yang-mills-with-a-colour-current-and-maxwell-with-an-electric-current.html">The Field Equation</a>. Its parent comparison is <a href="../articles_physics/the-complete-lagrangian-density-of-the-standard-model.html">The Complete Lagrangian Density of the Standard Model</a>.</p>
+<p>The review standard for this article is agreement with the two parent descriptions: <a href="../physics.html#biquaternion-universe-quantum-chromodynamics-qcd">the QCD category</a> and <a href="../physics.html#biquaternion-universe-quantum-electrodynamics-qed">the QED category</a>, together with the full Standard Model comparison in <a href="../articles_physics/the-complete-lagrangian-density-of-the-standard-model.html">The Complete Lagrangian Density of the Standard Model</a>. The article is complete when every displayed equation is fixed by those definitions, every number is either derived or clearly labelled as an input or a corner approximation, and every cross-link points to an existing article in the corpus.</p>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="../articles_physics/the-complete-lagrangian-density-of-the-standard-model.html">The Complete Lagrangian Density of the Standard Model</a> — the parent with every block.</li>
+<li><a href="the-density-and-the-action-of-qcd-plus-qed-two-curvatures-one-dirac-term-and-the-theta-term.html">The Density and the Action of QCD+QED</a> — block-by-block discussion.</li>
+<li><a href="the-gauge-self-interactions-of-qcd-plus-qed-the-gluon-triple-and-quartic-vertices-and-no-photon-self-coupling.html">The Gauge Self-Interactions of QCD+QED</a> — the expanded gauge vertices.</li>
+<li><a href="the-field-equation-of-qcd-plus-qed-yang-mills-with-a-colour-current-and-maxwell-with-an-electric-current.html">The Field Equation of QCD+QED</a> — the equations this density implies.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

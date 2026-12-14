@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Running of the Weak Mixing Angle: Two Couplings, One Ratio and Three Thresholds__ (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The weak mixing angle runs as the ratio of two running couplings, passing three thresholds (,, ) and reaching, with effective angle shifted by and…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-running-of-the-weak-mixing-angle-two-couplings-one-ratio-and-three-thresholds-simplified"><strong>The Running of the Weak Mixing Angle: Two Couplings, One Ratio and Three Thresholds</strong> (simplified)</h1>
+<p>----&gt; <a href="../articles_physics/the-running-of-the-weak-mixing-angle-two-couplings-one-ratio-and-three-thresholds.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The weak mixing angle runs as the ratio $s_W^2=g_{\mathrm Y}^2/(g^2+g_{\mathrm Y}^2)$ of two running couplings, passing three thresholds ($m_t$, $m_h$, $M_W/M_Z$) and reaching $\sin^2\hat\theta_W(M_Z)\simeq0.231$, with effective angle shifted by $\Delta\kappa$ and no colour threshold.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<ol>
+<li><strong>Running ratio:</strong> $s_W^2(\mu)=g_{\mathrm Y}^2/(g^2+g_{\mathrm Y}^2)$ with derivative $2s_W^2c_W^2(\beta_{g_{\mathrm Y}}/g_{\mathrm Y}-\beta_g/g)$; the two couplings have different one-loop beta coefficients ($41/6$ and $-19/6$), so the ratio runs.</li>
+<li><strong>Direction:</strong> $g_{\mathrm Y}$ grows and $g$ decreases with scale, so $s_W^2$ grows logarithmically with scale.</li>
+<li><strong>Three thresholds:</strong> top mass $m_t$ (top decouples, colour multiplicity three in its contribution), Higgs mass $m_h$ (radial mode decouples), and $M_W,M_Z$ (massive weak bosons and Goldstones decouple), leaving photon plus fermions below.</li>
+<li><strong>Observable angle:</strong> $s_W^2(M_Z)\simeq0.231$ in $\overline{\mathrm{MS}}$; the effective leptonic angle is $\sin^2\theta_{\mathrm{eff}}=\kappa s_W^2$ with $\kappa\simeq1.036$ from electroweak loops.</li>
+<li><strong>No colour threshold:</strong> no $\Lambda_{\mathrm{QCD}}$ or gluon decoupling; colour multiplicity three enters quark beta-function terms only.</li>
+</ol>
+<h2 id="preserved-numbers-and-qualifications">Preserved Numbers and Qualifications</h2>
+<p>One-loop coefficients: $-19/6$ for $g$, $+41/6$ for $g_{\mathrm Y}$. Thresholds: $m_t$, $m_h$, $M_W/M_Z$. Values: $s_W^2(M_Z)\simeq0.231$, $\sin^2\theta_{\mathrm{eff}}\simeq0.2315$ with $\kappa\simeq1.036$. No colour threshold; colour multiplicity three retained on quarks.</p>
+<h2 id="worked-numbers-and-relations">Worked Numbers and Relations</h2>
+<p>The following relations are the exact ones preserved from the full article; they introduce no new claim and no rounded value.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>relation</th>
+<th>content</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>gauge content</td>
+<td>four connections $W^1,W^2,W^3,B$; twelve species; one doublet</td>
+</tr>
+<tr>
+<td>colour</td>
+<td>multiplicity $3$ on quark sums only; no colour connection</td>
+</tr>
+<tr>
+<td>parameter count</td>
+<td>$17=4+9+4$ in the broken basis</td>
+</tr>
+<tr>
+<td>with one-loop $16\pi^2\beta_g=-\frac{19}{6}g^3$, $16\pi^2\beta_{g_{\mathrm Y}}=+\frac{41}{6}g_{\mathrm Y}^3$, and thresholds at $m_t$, $m_h$ and $M_W,M_Z$; no colour threshold.</td>
+<td>preserved relation</td>
+</tr>
+<tr>
+<td>The two electroweak gauge couplings $g$ (for $\mathrm{SU}(2)_L$) and $g_{\mathrm Y}$ (for $\mathrm{U}(1)_Y$) run with independent beta functions, so their ratio $s_W^2=g_{\mathrm Y}^2/(g^2+g_{\mathrm Y}^2)$ runs even at one loop. Using the one-loop coefficients, the derivative is</td>
+<td>preserved relation</td>
+</tr>
+<tr>
+<td>more directly $\beta_{s_W^2}=2s_W^2c_W^2(\beta_{g_{\mathrm Y}}/g_{\mathrm Y}-\beta_g/g)$ with $c_W^2=1-s_W^2$; the numerical sign and size follow from the hypercharge and isospin assignments of the twelve species, with colour multiplicity three in each quark term.</td>
+<td>preserved relation</td>
+</tr>
+</tbody>
+</table></div>
+<p>The qualifications are the same as in the full article: colour is not gauged, the dimension-four cut excludes higher-dimensional operators, the Standard Model parent is not edited, and the numerical values of the parameters are inputs rather than predictions.</p>
+<p>Kept in plain words, the content of this simplified article is the statement named in the title, with the same four connections, twelve species, one doublet, colour multiplicity three on quarks and seventeen parameters. The central relation, the counting of fields, and the deletion of the colour sector are stated once above and are not enlarged by the simplification. No new example, analogy or numerical claim is added here.</p>
+<p>For a check of the direction of the statements, read the full article's Calculation and Checks sections: the simplified version preserves the claim, the load-bearing ideas, the numbers and the qualifications, while omitting the explicit intermediate algebra, the longer tables and the cross-links. Where a symbol appeared in the full article, its plain-language gloss is the one given at first use above.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<p>The weak mixing angle is the ratio of the two running electroweak couplings. The two beta functions differ, so the ratio runs logarithmically upward with scale. The running has three thresholds: the top mass, the Higgs mass and the massive $W/Z$ scale. At the $Z$ pole the $\overline{\mathrm{MS}}$ value is about $0.231$, with the effective angle shifted by loop $\kappa$ factors. There is no colour threshold, though colour multiplicity three enters quark loops.</p>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The weak mixing angle runs as $s_W^2=g_{\mathrm Y}^2/(g^2+g_{\mathrm Y}^2)$ through the top, Higgs and $W/Z$ thresholds to $s_W^2(M_Z)\simeq0.231$, with an effective leptonic angle shifted by $\Delta\kappa$ and no colour threshold.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<p>It omits the explicit derivative formula, the numerical one-loop running details, the threshold matching discussion, the definition of $\kappa$ and $\rho$ form factors, and the cross-links to the one-loop, precision-fit and threshold articles.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

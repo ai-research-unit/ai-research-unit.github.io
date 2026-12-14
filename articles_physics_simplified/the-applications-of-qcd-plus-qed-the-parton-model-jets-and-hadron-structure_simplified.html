@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Applications of QCD+QED: The Parton Model, Jets and Hadron Structure (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. At high momentum transfer, a virtual photon resolves quarks inside colour-singlet hadrons; the parton model, jets and parton distribution functions…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-applications-of-qcdqed-the-parton-model-jets-and-hadron-structure-simplified"><strong>The Applications of QCD+QED: The Parton Model, Jets and Hadron Structure (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-applications-of-qcd-plus-qed-the-parton-model-jets-and-hadron-structure.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is a simplified version. -->
+
+<p><strong>Claim.</strong> At high momentum transfer, a virtual photon resolves quarks inside colour-singlet hadrons; the parton model, jets and parton distribution functions follow from the quark–photon coupling and the smallness of $\alpha_s(Q^2)$.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-deep-inelastic-scattering">1. Deep inelastic scattering</h3>
+<p>A lepton scatters through a virtual photon of $Q^2\gg\Lambda_{\mathrm{QCD}}^2$. At leading order,
+$$
+F_2(x,Q^2)=\sum_f Q_f^2\,x\big[q_f(x,Q^2)+\bar q_f(x,Q^2)\big],
+\qquad
+F_1=\frac{F_2}{2x},
+$$
+with Bjorken $x=Q^2/(2P\cdot q)$ and charges $Q_{u,c,t}=+\tfrac23$, $Q_{d,s,b}=-\tfrac13$. The photon does not couple to gluons at leading order.</p>
+<h3 id="2-parton-distribution-functions">2. Parton distribution functions</h3>
+<p>The PDFs $f_i(x,Q^2)$ for quarks, antiquarks, gluons and photons obey
+$$
+\sum_i\int_0^1dx\,x\,f_i(x,Q^2)=1,
+\qquad
+\sum_{f=u,d,s}\int_0^1dx\,(q_f-\bar q_f)=N_{\mathrm{valence}},
+$$
+with $N_{\mathrm{valence}}=3$ for a nucleon. They evolve with $Q^2$ through DGLAP splitting functions built from the quark–gluon and quark–photon vertices; colour evolution dominates, electromagnetic splitting is an $\alpha$ correction. The gluon carries about half the proton momentum at $Q^2\sim$ few GeV$^2$, though it is probed indirectly.</p>
+<h3 id="3-jets-and-the-math13-ratio">3. Jets and the $R$-ratio</h3>
+<p>Quarks and gluons fragment into collimated colour-singlet hadrons (jets). In $e^+e^-\to\gamma^*\to q\bar q$,
+$$
+R=\frac{\sigma(e^+e^-\to\mathrm{hadrons})}{\sigma(e^+e^-\to\mu^+\mu^-)}
+=N_c\sum_f Q_f^2.
+$$
+With five flavours $u,d,s,c,b$: $R=3(3\cdot4/9+2\cdot1/9)=14/3$. With all six: $R=11/3$. The factor $N_c=3$ is a direct colour measurement.</p>
+<h3 id="4-multi-jet-events">4. Multi-jet events</h3>
+<p>Three-jet events $e^+e^-\to q\bar qg$ measure the quark–gluon vertex (amplitude $\propto g_s e^2$). Four-jet events $q\bar qgg$ and $q\bar q q'\bar q'$ test the three-gluon and four-gluon vertices. Photon radiation $e^+e^-\to q\bar q\gamma$ is the QED analogue.</p>
+<h3 id="5-hadron-structure">5. Hadron structure</h3>
+<p>Observed hadrons are colour singlets. The proton is $uud$ with charge
+$$
+\frac23\big(u-\bar u\big)-\frac13\big(d-\bar d\big)+\cdots \;\Rightarrow\; +1
+$$
+after integrating over $x$; the neutron is $udd$ with charge $0$; the pion $u\bar d$ has charge $+1$. Sea quarks and gluons are generated by evolution.</p>
+<h3 id="6-what-is-absent">6. What is absent</h3>
+<p>No $W/Z$ exchange, no neutrino scattering, no CKM-dependent flavour-changing process, no scalar exchange. The hard probe is the photon; the binding and radiation are colour.</p>
+<h3 id="6-additional-review-points">6. Additional review points</h3>
+<ul>
+<li>Parton-model cross sections convolve a hard partonic amplitude with non-perturbative parton distribution and fragmentation functions.</li>
+<li>Gluon emissions carry $\alpha_s$ and colour factors; photon emissions carry $\alpha$ and charge factors $Q_f$.</li>
+<li>Initial-state colour averaging gives $1/N_c$ or $1/(N_c^2-1)$; final states are summed over colours.</li>
+<li>Evolution splitting kernels receive both colour and electromagnetic contributions, including mixed kernels proportional to $\alpha\alpha_s$.</li>
+<li>The photon can be an external final state; coloured partons must fragment into colour-singlet hadrons.</li>
+</ul>
+<h3 id="why-this-article-is-longer-than-a-bare-definition">Why this article is longer than a bare definition</h3>
+<p>The full article writes the factorisation convolution, the colour and charge factors, the DGLAP evolution with mixed kernels, and the jet and fragmentation regime, explaining why the photon is an asymptotic state while the gluon is not.</p>
+<h3 id="7-key-checks-and-limits">7. Key checks and limits</h3>
+<p><strong>Derivation snapshot.</strong> The parton-model cross section is written as a convolution of a hard partonic cross section with parton distribution functions for the initial hadrons and fragmentation functions for the final hadrons. The hard cross section is expanded in $\alpha_s$ and $\alpha$; the colour factors come from traces of $T^a$ and the charge factors from $Q_f$, so a photon emission is suppressed by $\alpha$ relative to a gluon emission by $\alpha/\alpha_s$.</p>
+<p><strong>Counting check.</strong> The hard partonic cross section has colour factors from $\mathrm{Tr}(T^aT^b)=\tfrac12\delta^{ab}$ and charge factors $Q_f$; the distribution functions and fragmentation functions are non-perturbative inputs, not parameters of the Lagrangian.</p>
+<p><strong>Limit check.</strong> Delete the photon: the result reduces to the QCD parton-model article. Set $g_s=0$: the colour splitting kernels disappear and the remaining electromagnetic splitting is the usual QED evolution, while colour labels become inert.</p>
+<p><strong>Place in the category.</strong> The hard amplitudes are built in The Tree Amplitudes of QCD+QED and The Feynman Rules. The short-distance corner is in The Short-Wavelength Corner. The parent limits are obtained by setting the other coupling to zero, and the boundary statements above identify which fields and parameters are deleted.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<p>Deep inelastic scattering resolves quarks through a virtual photon, with structure functions proportional to $Q_f^2$ and the quark PDFs. The PDFs obey momentum and baryon-number sum rules and evolve with $Q^2$ via DGLAP splitting. Jets are the colour-singlet hadronic fragmentation of quarks and gluons, with the $R$-ratio measuring $N_c=3$ and multi-jet events measuring the gluon self-couplings. Hadrons are colour singlets built from valence quarks, sea quarks and gluons. No weak, neutrino, CKM or scalar process enters these applications.</p>
+<h2 id="the-one-sentence-version">The One-Sentence Version</h2>
+<p>A virtual photon probes quark PDFs, quarks and gluons fragment into jets, and colour-singlet hadron structure follows from the same quark–gluon–photon vertices.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<p>The DGLAP equations, the jet-algorithm and infrared-safety discussion, the detailed scaling-violation and QED-correction treatment, and the numerical PDF discussion are compressed. The full article states the sum rules, the $R$-ratios and the checks.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Regulator and the Subtraction of the Bosonic Electroweak Model: Gauge Fixing, the Slavnov–Taylor Identity and the Counterterms__ (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The bosonic electroweak model is renormalisable; after gauge fixing and ghosts the Slavnov–Taylor identity constrains the divergences to…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-regulator-and-the-subtraction-of-the-bosonic-electroweak-model-gauge-fixing-the-slavnovtaylor-identity-and-the-counterterms-simplified"><strong>The Regulator and the Subtraction of the Bosonic Electroweak Model: Gauge Fixing, the Slavnov–Taylor Identity and the Counterterms</strong> (simplified)</h1>
+<p>----&gt; <a href="../articles_physics/the-regulator-and-the-subtraction-of-the-bosonic-electroweak-model-gauge-fixing-the-slavnov-taylor-identity-and-the-counterterms.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The bosonic electroweak model is renormalisable; after gauge fixing and ghosts the Slavnov–Taylor identity constrains the divergences to dimension-four gauge-invariant counterterms, and the four physical combinations renormalise $g$, $g_{\mathrm Y}$, $v$ and $m_h$, with no Yukawa, fermion or colour counterterm.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<ol>
+<li><strong>Gauge fixing and ghosts.</strong> $\mathcal L_{\mathrm{gf+gh}}=-\tfrac{1}{2\xi_W}(\partial W^a)^2-\tfrac{1}{2\xi_B}(\partial B)^2+\bar c(-\partial D)c+\bar c^B(-\partial^2)c^B$; three $\mathrm{SU}(2)_L$ ghosts and one decoupled abelian ghost.</li>
+<li><strong>Slavnov–Taylor.</strong> $\mathcal S(\Gamma)=0$ constrains counterterms to gauge-invariant dimension-four operators; physical amplitudes are $\zeta$-independent.</li>
+<li><strong>Counterterms.</strong> Gauge kinetic ($g,g_{\mathrm Y}$ or $e,\theta_W$) and scalar potential ($v,m_h$): four physical combinations.</li>
+<li><strong>Anomaly.</strong> The anomaly sums are empty because there are no chiral spin-half fields; no anomaly constraint is needed.</li>
+<li><strong>Absences.</strong> No Yukawa, fermion-mass, CKM, colour, gluon or $\theta_{\mathrm{QCD}}$ counterterm.</li>
+</ol>
+<h2 id="preserved-numbers-and-qualifications">Preserved Numbers and Qualifications</h2>
+<p>Wave-function, $\zeta$ and ghost renormalisations are unphysical and cancel. Scheme dependence is a finite redefinition of the four parameters.</p>
+<p>The bosonic electroweak model is power-counting renormalisable: the connections and scalar have dimension one, the couplings $g,g_{\mathrm Y}$ are dimensionless, and the only divergent local operators are the five gauge-invariant dimension-four forms (two curvature squares, scalar kinetic, scalar mass, scalar quartic). After gauge fixing there are three $\mathrm{SU}(2)_L$ ghosts and one decoupled abelian ghost; the BRST charge is nilpotent and the Slavnov–Taylor identity $\mathcal S(\Gamma)=0$ constrains the counterterms to gauge-invariant dimension-four operators. The gauge anomaly sums are empty because there are no chiral spin-half fields, so the gauge symmetry is anomaly-free without a cancellation condition. The five counterterm coefficients reduce after field redefinitions to four physical parameter renormalisations: $g,g_{\mathrm Y}$ (or $e,\theta_W$) and $v,m_h$; wave-function, gauge-parameter and ghost renormalisations are unphysical and cancel from the $S$-matrix. There is no spin-half kinetic, Yukawa, fermion-mass, CKM, neutrino, colour, gluon or $\theta_{\mathrm{QCD}}$ counterterm. Scheme dependence is a finite redefinition of the four parameters; the one-loop pole coefficients are universal. The relation $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$ and $\tan\theta_W=g_{\mathrm Y}/g$ is preserved by the counterterms.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<p>The bosonic electroweak model is renormalisable after gauge fixing and ghost introduction. The Slavnov–Taylor identity constrains the divergent counterterms to dimension-four gauge-invariant operators. The physical counterterms renormalise $g$, $g_{\mathrm Y}$, $v$ and $m_h$, four combinations. The anomaly sums are empty because the model has no chiral spin-half fields. There are no Yukawa, fermion-mass, colour, gluon or theta counterterms.</p>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The bosonic electroweak model is renormalisable with four physical parameter counterterms and no anomalous, Yukawa or colour counterterm.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<p>The explicit BRST transformation, the one-loop pole calculation and the discussion of regularisation schemes.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

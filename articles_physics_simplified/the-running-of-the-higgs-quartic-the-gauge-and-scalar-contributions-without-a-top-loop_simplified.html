@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Running of the Higgs Quartic: The Gauge and Scalar Contributions Without a Top Loop__ (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. In the bosonic electroweak model the Higgs quartic runs with scalar and gauge terms only; the top-Yukawa and colour terms are absent, so a positive…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-running-of-the-higgs-quartic-the-gauge-and-scalar-contributions-without-a-top-loop-simplified"><strong>The Running of the Higgs Quartic: The Gauge and Scalar Contributions Without a Top Loop</strong> (simplified)</h1>
+<p>----&gt; <a href="../articles_physics/the-running-of-the-higgs-quartic-the-gauge-and-scalar-contributions-without-a-top-loop.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> In the bosonic electroweak model the Higgs quartic runs with scalar and gauge terms only; the top-Yukawa and colour terms are absent, so a positive quartic stays positive and grows toward a Landau pole rather than developing the Standard Model instability.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<ol>
+<li><strong>Beta.</strong> $16\pi^2 d\lambda/dt=24\lambda^2-(9g^2+3g_{\mathrm Y}^2)\lambda+\frac{3}{8}[2g^4+(g^2+g_{\mathrm Y}^2)^2]$; no $+12λy_t^2-6y_t^4$ or colour.</li>
+<li><strong>Gauge running.</strong> $16\pi^2 dg/dt=-43g^3/6$, $16\pi^2 dg_{\mathrm Y}/dt=+g_{\mathrm Y}^3/6$.</li>
+<li><strong>Numerics.</strong> At $\lambda\simeq0.129,g\simeq0.652,g_{\mathrm Y}\simeq0.357$: $\beta_g\simeq-0.0126$, $\beta_{g_{\mathrm Y}}\simeq4.8\times10^{-5}$, $\beta_\lambda\simeq6.8\times10^{-4}$.</li>
+<li><strong>Trajectory.</strong> Small $\lambda$: positive gauge-quartic term; large $\lambda$: $24λ^2$ growth to Landau pole; no sign change.</li>
+<li><strong>Absence.</strong> No top loop, hence no top-driven negative term and no colour contribution.</li>
+</ol>
+<h2 id="preserved-numbers-and-qualifications">Preserved Numbers and Qualifications</h2>
+<p>The statement is one-loop; the Landau pole signals breakdown of perturbation theory at very high scale.</p>
+<p>With $t=\ln\mu$, the bosonic Higgs quartic beta function is $16\pi^2\beta_\lambda=24\lambda^2-(9g^2+3g_{\mathrm Y}^2)\lambda+\frac38[2g^4+(g^2+g_{\mathrm Y}^2)^2]$, together with $16\pi^2\beta_g=-43g^3/6$ (pure gauge $-22/3$ plus scalar $+1/6$) and $16\pi^2\beta_{g_{\mathrm Y}}=+g_{\mathrm Y}^3/6$ (scalar trace only). The Standard Model terms $+12\lambda y_t^2-6y_t^4$ and all colour terms are absent because there are no Yukawa couplings and no colour. At $\lambda\simeq0.129$, $g\simeq0.652$, $g_{\mathrm Y}\simeq0.357$, the values are $\beta_g\simeq-0.0126$, $\beta_{g_{\mathrm Y}}\simeq4.8\times10^{-5}$, $\beta_\lambda\simeq6.8\times10^{-4}$: $g$ decreases (asymptotically free), $g_{\mathrm Y}$ increases slowly, and $\lambda$ increases. For any positive $\lambda$ the gauge-quartic term is positive even at $\lambda=0$ and the $24\lambda^2$ term eventually dominates, so $\lambda$ never crosses zero as in the top-driven Standard Model instability; it instead grows to a Landau pole where the one-loop description breaks down and a UV completion is required. There is no top loop and no colour loop, and the physical potential remains stable up to the strong-coupling scale.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<p>The bosonic Higgs quartic beta function has scalar, gauge-scalar and gauge-quartic terms only. The top-Yukawa and colour contributions are absent. At the reference point the quartic beta is positive. A positive quartic remains positive and grows toward a Landau pole. There is no top-driven instability.</p>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The bosonic Higgs quartic runs with scalar and gauge terms only, stays positive, and grows to a Landau pole with no top-loop instability.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<p>The two-loop running, the exact Landau-pole scale and the numerical integration of the coupled system.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

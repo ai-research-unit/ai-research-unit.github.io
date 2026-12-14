@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Field Equations of the Bosonic Electroweak Model: Yang–Mills and the Scalar Doublet__ (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The bosonic electroweak field equations are the Yang–Mills equations for, the abelian hypercharge equation for, and the gauged Klein–Gordon…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-field-equations-of-the-bosonic-electroweak-model-yangmills-and-the-scalar-doublet-simplified"><strong>The Field Equations of the Bosonic Electroweak Model: Yang–Mills and the Scalar Doublet</strong> (simplified)</h1>
+<p>----&gt; <a href="../articles_physics/the-field-equations-of-the-bosonic-electroweak-model-yang-mills-and-the-scalar-doublet.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The bosonic electroweak field equations are the Yang–Mills equations for $W^a_\mu$, the abelian hypercharge equation for $B_\mu$, and the gauged Klein–Gordon equation for the doublet, with the scalar doublet as the only source current.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<ol>
+<li><strong>Non-abelian equations.</strong> $D_\mu F^{a\mu\nu}=g\,j^{a\nu}$, with $j^{a\nu}=\tfrac{i}{2}[H^\dagger\tau^aD^\nu H-(D^\nu H)^\dagger\tau^aH]$.</li>
+<li><strong>Abelian equation.</strong> $\partial_\mu B^{\mu\nu}=g_{\mathrm Y}j_Y^\nu$; its ordinary divergence $\partial_\nu j_Y^\nu=0$ is conserved.</li>
+<li><strong>Scalar equation.</strong> $D_\mu D^\mu H+\mu^2H-2\lambda(H^\dagger H)H=0$.</li>
+<li><strong>Conservation.</strong> The non-abelian current is covariantly conserved, not ordinarily; the abelian current is ordinarily conserved.</li>
+<li><strong>No spin-half source.</strong> There is no spin-half current and no Dirac equation; Gauss's law fixes $W^a_0,B_0$.</li>
+</ol>
+<h2 id="preserved-numbers-and-qualifications">Preserved Numbers and Qualifications</h2>
+<p>In the broken basis, the system becomes Maxwell for the photon, Proca equations with sources for $W^\pm$ and $Z$, and the Higgs equation. The scalar current is the doublet's own.</p>
+<p>Varying the action with respect to $W^a_\nu$, $B_\nu$ and $H^\dagger$ gives $D_\mu F^{a\mu\nu}=g j^{a\nu}$ with $j^{a\nu}=i[H^\dagger\tau^aD^\nu H-(D^\nu H)^\dagger\tau^aH]$, $\partial_\mu B^{\mu\nu}=g_{\mathrm Y}j_Y^\nu$ with $j_Y^\nu=i[H^\dagger Y_{\mathrm{hch}}D^\nu H-\text{h.c.}]$, and $D_\mu D^\mu H+\mu^2H-2\lambda(H^\dagger H)H=0$. The covariant derivative on the adjoint indices is $D_\mu X^a=\partial_\mu X^a+g\epsilon^{abc}W^b_\mu X^c$. The non-abelian current is covariantly conserved on shell, $D_\nu j^{a\nu}=0$; the abelian hypercharge current is ordinarily conserved, $\partial_\nu j_Y^\nu=0$. The temporal components are Gauss constraints, $D_iF^{ai0}=gj^{a0}$ and $\partial_iB^{i0}=g_{\mathrm Y}j_Y^0$, with no second time derivative of the temporal potentials; after breaking one combination is the photon Gauss law. In the mass basis the photon obeys Maxwell with $e j_{\mathrm{em}}^\nu$, the $Z$ and $W^\pm$ obey Proca equations with sources and masses $M_Z$, $M_W$, and the Higgs satisfies the nonlinear equation with $m_h^2$, the cubic and quartic self-couplings and the $hVV$ terms. There is no spin-half current, no Dirac equation and no colour current.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<p>The gauge equations are the $\mathrm{SU}(2)_L$ Yang–Mills equations and the abelian hypercharge equation. Their sources are the scalar doublet currents $j^{a\nu}$ and $j_Y^\nu$. The scalar doublet obeys the gauged Klein–Gordon equation with the Mexican-hat potential. The abelian current is ordinarily conserved; the non-abelian current is covariantly conserved. There is no spin-half current and no Dirac equation, and the Gauss law constrains the temporal components.</p>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>Bosonic Electroweak is governed by Yang–Mills and abelian gauge equations sourced by the scalar doublet, plus the gauged Klein–Gordon equation, with no spin-half current or Dirac equation.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<p>The explicit broken-basis Maxwell/Proca equations, the Bianchi identities and the detailed Gauss-law analysis.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

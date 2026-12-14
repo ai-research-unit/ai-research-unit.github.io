@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Free Layer of QCD+QED: One Photon, Eight Gluons and Nine Charged Fermions (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The free layer is QCD+QED with: one free photon, eight free gluons and nine free massive Dirac fermions, with only the nine masses as parameters…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-free-layer-of-qcdqed-one-photon-eight-gluons-and-nine-charged-fermions-simplified"><strong>The Free Layer of QCD+QED: One Photon, Eight Gluons and Nine Charged Fermions (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-free-layer-of-qcd-plus-qed-one-photon-eight-gluons-and-nine-charged-fermions.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The free layer is QCD+QED with $g_s=e=0$: one free photon, eight free gluons and nine free massive Dirac fermions, with only the nine masses as parameters, no interactions, no anomalies and no theta term.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-free-lagrangian">1. The free Lagrangian</h3>
+<p>$$
+\mathcal L_{\mathrm{free}}
+=-\frac14\sum_{a=1}^{8}(\partial_\mu G^a_\nu-\partial_\nu G^a_\mu)^2
+-\frac14F_{\mu\nu}F^{\mu\nu}
++\sum_{i=1}^{9}\bar\psi_i(i\gamma^\mu\partial_\mu-m_i)\psi_i.
+$$
+The gluons become abelian free vectors because the self-interaction is proportional to $g_s$; the photon is free Maxwell; the fermions are free massive Dirac fields. Charges and colour are inert labels.</p>
+<h3 id="2-spectrum">2. Spectrum</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Field</th>
+<th style="text-align: right;">Number</th>
+<th style="text-align: right;">On-shell states</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Gluons</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">16</td>
+</tr>
+<tr>
+<td>Photon</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>Quarks</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">24</td>
+</tr>
+<tr>
+<td>Charged leptons</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">12</td>
+</tr>
+<tr>
+<td><strong>Total</strong></td>
+<td style="text-align: right;"><strong>9 gauge + 9 fermion species</strong></td>
+<td style="text-align: right;"><strong>54</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p>Massless vectors give $9\times2=18$ bosonic states; massive Dirac fermions give $9\times4=36$ fermionic states. Nine masses are the only parameters.</p>
+<h3 id="3-mode-expansion-and-canonical-quantization">3. Mode expansion and canonical quantization</h3>
+<p>Each gauge field has the standard free expansion over plane waves with $k^0=|\mathbf k|$ and polarisation vectors, and each fermion has the standard Dirac spinor expansion with $E=\sqrt{|\mathbf p|^2+m_i^2}$. The Fock vacuum is annihilated by all annihilation operators; canonical commutation/anticommutation relations follow. The free layer is the basis of the mode expansion and propagators.</p>
+<h3 id="4-no-interactions-anomalies-or-theta">4. No interactions, anomalies or theta</h3>
+<p>Every vertex is proportional to a positive power of $e$ or $g_s$, so at zero coupling there are no vertices, no running (beta functions zero), no confinement, no bound states from gauge forces, no Euler–Heisenberg term (order $e^4$). Anomaly coefficients carry $e^2$ or $g_s^2$ and vanish; the theta term carries $g_s^2$ and vanishes (no instantons). Parameters: $12-2-1=9$.</p>
+<h3 id="5-limits">5. Limits</h3>
+<p>Turning on $e$ alone gives the QED case; turning on $g_s$ gives colour dynamics (pure QCD if photon/leptons are deleted); turning on both gives the full category.</p>
+<h3 id="6-additional-review-points">6. Additional review points</h3>
+<ul>
+<li>At $g_s=e=0$ the theory has one massless photon, eight massless non-interacting gluon fields, and nine massive Dirac fermions.</li>
+<li>The only continuous parameters are the nine fermion masses; couplings, theta, and running disappear.</li>
+<li>The gluon self-interactions and quark–gluon vertices vanish because they carry powers of $g_s$; all gauge couplings vanish because they carry $e$ or $g_s$.</li>
+<li>The anomaly and confinement are absent in the free limit because they require gauge interactions and fermion loops.</li>
+<li>The free layer supplies the mode expansion and external states used as the starting point for perturbation theory.</li>
+</ul>
+<h3 id="why-this-article-is-longer-than-a-bare-definition">Why this article is longer than a bare definition</h3>
+<p>The full article writes the quadratic Lagrangian, explains the disappearance of interactions, ghosts, anomaly, theta, and running, counts the physical states, and identifies the free layer as the kinematic basis for the interacting theory.</p>
+<h3 id="7-key-checks-and-limits">7. Key checks and limits</h3>
+<p><strong>Derivation snapshot.</strong> The Lagrangian reduces to the quadratic part, $\mathcal L_{\mathrm{free}}=-\tfrac14(\partial_\mu A_\nu-\partial_\nu A_\mu)^2-\tfrac14(\partial_\mu G^a_\nu-\partial_\nu G^a_\mu)^2+\sum_\psi\bar\psi(i\gamma^\mu\partial_\mu-m_\psi)\psi$, with eight copies of the free Maxwell term for the gluon colour components. The gauge fields have no interactions, no ghosts beyond the free determinant, and no running; each massless vector has two physical transverse polarisations.</p>
+<p><strong>Counting check.</strong> The free layer has one photon and eight gluon fields, all massless and non-interacting, plus nine massive Dirac species. Its only continuous parameters are nine masses; there is no coupling, theta, running, or confinement.</p>
+<p><strong>Limit check.</strong> Turn on $e$ only: the photon couples to the charged fermions and the QED case is recovered. Turn on $g_s$ only: the gluons acquire self-interactions and the quark colour coupling, recovering pure QCD. Turn on both: the full QCD+QED is recovered.</p>
+<p><strong>Place in the category.</strong> The free layer is one of The Particular Cases. Its mode expansion is used in The Promotion, and the zero-coupling limit of the beta functions is in The One-Loop Coefficient. The parent limits are obtained by setting the other coupling to zero, and the boundary statements above identify which fields and parameters are deleted.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<p>The free layer has one free massless photon, eight free massless gluons and nine free massive Dirac fermions. It has 18 bosonic and 36 fermionic on-shell states, for 54 total. Only the nine fermion masses are parameters; couplings and theta are zero or absent. There are no vertices, no running, no confinement, no anomalies and no Euler–Heisenberg term. It is the zeroth-order kinematic limit around which the mode expansions and Feynman rules are built.</p>
+<h2 id="the-one-sentence-version">The One-Sentence Version</h2>
+<p>With $g_s=e=0$, QCD+QED becomes nine free massless vectors and nine free massive fermions with 54 states and nine masses, and no interactions or anomalies.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<p>The explicit mode-expansion formulas, the canonical commutators, the gauge-fixing of the free fields, and the table's species details are compressed. The full article includes the checks and the decoupling discussion.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Bosonic Electroweak Fluid: The Gauge and Scalar Charts and the Multi-Fluid Rule__ (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The bosonic electroweak fluid has a gauge chart of four connections with four vorticities and a scalar chart of one modulus plus three eaten…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-bosonic-electroweak-fluid-the-gauge-and-scalar-charts-and-the-multi-fluid-rule-simplified"><strong>The Bosonic Electroweak Fluid: The Gauge and Scalar Charts and the Multi-Fluid Rule</strong> (simplified)</h1>
+<p>----&gt; <a href="../articles_physics/the-bosonic-electroweak-fluid-the-gauge-and-scalar-charts-and-the-multi-fluid-rule.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The bosonic electroweak fluid has a gauge chart of four connections with four vorticities and a scalar chart of one modulus plus three eaten Goldstone directions; the multi-fluid rule gives four gauge-carrier fluids plus one scalar modulus fluid, with no spin-half or colour fluid.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<ol>
+<li><strong>Gauge chart.</strong> Four connections $W^\pm,Z,A$ and four vorticities; currents $\partial_\mu J^{a\mu}+g\epsilon^{abc}W^b_\mu J^{c\mu}=0$, $\partial_\mu J_Y^\mu=0$, $\partial_\mu J_{\mathrm{em}}^\mu=0$.</li>
+<li><strong>Scalar chart.</strong> $H=\rho U\chi_0$, density $\rho^2$, potential $V=-\mu^2\rho^2+\lambda\rho^4$; equation of state $w\in[-1,1]$.</li>
+<li><strong>Eaten directions.</strong> Three Goldstones are absorbed by $W^\pm,Z$; the physical scalar fluid has no independent velocity.</li>
+<li><strong>Multi-fluid rule.</strong> Four gauge-carrier fluids plus one scalar modulus fluid, coupled through the common connection; total energy-momentum conserved.</li>
+<li><strong>Absences.</strong> No spin-half fluid and no colour fluid.</li>
+</ol>
+<h2 id="preserved-numbers-and-qualifications">Preserved Numbers and Qualifications</h2>
+<p>In the unbroken phase there are four scalar components and four massless connections; after breaking the count is one scalar density and four gauge vorticities.</p>
+<p>The gauge chart has four connections ($W^1,W^2,W^3,B$ in the unbroken basis; $W^\pm,Z,A$ broken) and four vorticities given by the curvatures. The scalar currents $J^{a\mu}=i[H^\dagger\tau^a D^\mu H/2-\text{h.c.}]$ and $J_Y^\mu=i[H^\dagger YD^\mu H-\text{h.c.}]$ satisfy the covariant conservation $D_\mu J^{a\mu}=0$ and ordinary $\partial_\mu J_Y^\mu=0$; the electromagnetic combination $J_{\mathrm{em}}^\mu=J^{3\mu}+J_Y^\mu$ is conserved. The scalar chart is the polar decomposition $H=\rho U\chi_0$ with $\rho^2=H^\dagger H$ and $U\in\mathrm{SU}(2)$: one modulus and three orientation directions, with $V(\rho)=-\mu^2\rho^2+\lambda\rho^4$ depending only on $\rho^2$. The modulus has density $\rho^2$, energy $\varepsilon=\frac12\dot\rho^2+V$, pressure $p=\frac12\dot\rho^2-V$ and equation of state $w\in[-1,1]$. The multi-fluid rule assigns one fluid per independent carrier: four gauge-carrier fluids plus one scalar modulus fluid, with the three Goldstone orientations absorbed into the longitudinal polarisations of the massive vectors and not independent fluids. There is no spin-half fluid and no colour fluid, and the total energy-momentum tensor is conserved. The five independent physical carriers count the four gauge connections and the single scalar modulus, consistent with twelve physical states in both phases.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<p>The bosonic electroweak fluid has a gauge chart with four connections and four vorticities. Its scalar chart writes the doublet as one modulus and three Goldstone directions. The potential depends only on the modulus squared, giving a single-scalar equation of state. The three Goldstones are eaten, so the physical scalar fluid has no independent velocity. The multi-fluid rule gives four gauge-carrier fluids plus one scalar modulus fluid, with no spin-half or colour fluid.</p>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The bosonic electroweak fluid is four gauge-carrier fluids plus one scalar modulus fluid, with three Goldstone directions eaten and no fermion or colour fluid.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<p>The explicit polar decomposition derivation, the current expressions and the energy-momentum conservation details.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

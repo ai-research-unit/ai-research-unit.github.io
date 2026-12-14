@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Quark Trajectory in QCD+QED: Colour Precession and Electric Acceleration (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. A quark accelerates electrically under the Lorentz force with constant charge, while its colour charge precesses in the adjoint under the gluon…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-quark-trajectory-in-qcdqed-colour-precession-and-electric-acceleration-simplified"><strong>The Quark Trajectory in QCD+QED: Colour Precession and Electric Acceleration (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-quark-trajectory-in-qcd-plus-qed-colour-precession-and-electric-acceleration.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> A quark accelerates electrically under the Lorentz force with constant charge $Q_f$, while its colour charge precesses in the adjoint under the gluon potential with conserved norm; the photon never rotates colour.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-two-equations">1. The two equations</h3>
+<p>$$
+\frac{dp^\mu}{d\tau}=eQ_fF^{\mu\nu}\dot x_\nu+g_sQ^aG^{a\mu\nu}\dot x_\nu,
+\qquad
+\frac{dQ^a}{d\tau}+g_sf^{abc}\dot x_\mu G^{b\mu}Q^c=0,
+$$
+with $Q_f=+\tfrac23$ or $-\tfrac13$, and
+$$
+\frac{d}{d\tau}\sum_aQ^aQ^a=0
+$$
+by antisymmetry of $f^{abc}$.</p>
+<h3 id="2-electric-acceleration">2. Electric acceleration</h3>
+<p>For a static electric field $\mathbf E$ and no gluon field, a non-relativistic quark obeys
+$$
+m_f\frac{d^2\mathbf x}{dt^2}=eQ_f\mathbf E.
+$$
+Up-type quarks accelerate along $\mathbf E$ with $+\tfrac23 e$, down-type opposite with $-\tfrac13 e$, inversely proportional to mass. In a magnetic field the Lorentz force $eQ_f\mathbf v\times\mathbf B$ bends the trajectory at the cyclotron frequency; the speed is constant.</p>
+<h3 id="3-colour-precession">3. Colour precession</h3>
+<p>For a static colour potential $G^{b0}=\phi^b$ and slow motion,
+$$
+\frac{dQ^a}{dt}=-g_sf^{abc}\phi^bQ^c.
+$$
+This rotates the adjoint colour charge with rate $\sim g_s|\phi|$, conserving its norm. A colour-singlet combination ($Q^aQ^a=0$) has no net precession. The relativistic version is adjoint parallel transport along the worldline, with a colour-magnetic term when $G^{bi}\ne0$.</p>
+<h3 id="4-abelian-limit">4. Abelian limit</h3>
+<p>Setting $f^{abc}=0$ gives $\dot Q^a=0$: colour precession is purely non-abelian. Eight abelian charges would stay constant.</p>
+<h3 id="5-independence-of-the-two-motions">5. Independence of the two motions</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Motion</th>
+<th>Driven by</th>
+<th>Conserved</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>electric acceleration</td>
+<td>photon $F^{\mu\nu}$</td>
+<td>charge $Q_f$</td>
+</tr>
+<tr>
+<td>colour precession</td>
+<td>gluon $G^{a\mu}$</td>
+<td>colour norm $Q^aQ^a$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The photon acts only on position and the electric charge; the gluon acts on both position and colour orientation. No weak or scalar force appears.</p>
+<h3 id="6-additional-review-points">6. Additional review points</h3>
+<ul>
+<li>A quark carries colour charge in the triplet and electric charge $+2/3$ or $-1/3$.</li>
+<li>An external gluon field rotates the colour charge while preserving its norm and Casimir $C_F=4/3$.</li>
+<li>An external photon field accelerates the quark electrically without changing its colour charge.</li>
+<li>The combined trajectory is the sum of the two force terms and has no mixed colour-electric force.</li>
+<li>At long distances the quark is confined into a colour-singlet hadron and its individual colour charge is not an asymptotic observable.</li>
+</ul>
+<h3 id="why-this-article-is-longer-than-a-bare-definition">Why this article is longer than a bare definition</h3>
+<p>The full article works through the static-field example, compares colour precession with electric acceleration, and connects the trajectory to the Wong equation, the Coulomb corner, and confinement.</p>
+<h3 id="7-key-checks-and-limits">7. Key checks and limits</h3>
+<p><strong>Derivation snapshot.</strong> A quark in a static background has a colour charge $Q^a$ in the fundamental representation and an electric charge $Q_f=+2/3$ or $-1/3$. The colour precession rate is proportional to $g_s|G|$; the electric acceleration is proportional to $eQ_f|F|$.</p>
+<p><strong>Counting check.</strong> The quark has $Q_f=+2/3$ (up-type) or $-1/3$ (down-type) and colour representation $\mathbf3$ with $C_F=4/3$; the colour precession is generated by the gluon field, the electric acceleration by the photon field.</p>
+<p><strong>Limit check.</strong> Turn off the gluon: the colour charge is constant and the trajectory is ordinary electromagnetic. Turn off the photon: the colour charge precesses and the electric acceleration disappears.</p>
+<p><strong>Place in the category.</strong> The trajectory follows from The Force on a Trajectory and is used in the non-relativistic corner The Colour Coulomb Potential and The Composite Corner. The parent limits are obtained by setting the other coupling to zero, and the boundary statements above identify which fields and parameters are deleted.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<p>A quark's momentum obeys the sum of the Lorentz force with constant electric charge $Q_f$ and the Wong colour force. Its colour charge is parallel-transported in the adjoint along the worldline, with conserved norm because $f^{abc}$ is antisymmetric. In a static colour potential the colour charge precesses at a rate proportional to $g_s\phi$; in the abelian limit it freezes. Electric acceleration is $eQ_f\mathbf E/m_f$ non-relativistically, with up-type quarks accelerating in the field direction and down-type opposite. The photon never rotates colour and the gluon never changes electric charge.</p>
+<h2 id="the-one-sentence-version">The One-Sentence Version</h2>
+<p>A quark accelerates under $eQ_fF^{\mu\nu}\dot x_\nu+g_sQ^aG^{a\mu\nu}\dot x_\nu$ while its colour charge precesses with conserved norm and its electric charge stays constant.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<p>The biquaternion form, the relativistic solutions in constant fields, the time-scale remarks, and the comparison with colour-singlet bound states are compressed. The full article includes the explicit precession equation and the checks.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

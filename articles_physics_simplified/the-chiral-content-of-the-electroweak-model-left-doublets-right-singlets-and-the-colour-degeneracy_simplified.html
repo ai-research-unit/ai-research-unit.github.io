@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Chiral Content of the Electroweak Model: Left Doublets, Right Singlets and the Colour Degeneracy__ (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The Electroweak Model is chiral: left-handed doublets and right-handed singlets, five multiplets and fifteen Weyl fields per generation (forty-five…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-chiral-content-of-the-electroweak-model-left-doublets-right-singlets-and-the-colour-degeneracy-simplified"><strong>The Chiral Content of the Electroweak Model: Left Doublets, Right Singlets and the Colour Degeneracy</strong> (simplified)</h1>
+<p>----&gt; <a href="../articles_physics/the-chiral-content-of-the-electroweak-model-left-doublets-right-singlets-and-the-colour-degeneracy.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The Electroweak Model is chiral: left-handed doublets and right-handed singlets, five multiplets and fifteen Weyl fields per generation (forty-five across three generations with colour counted), twelve species, colour multiplicity three on quarks, and no bare fermion masses.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<ol>
+<li><strong>Chiral representations:</strong> $Q_L,L_L$ are $\mathrm{SU}(2)_L$ doublets; $u_R,d_R,e_R$ are singlets. The right-handed fields have no $W^\pm$ coupling.</li>
+<li><strong>Count:</strong> per generation $Q_L(3\times2)+u_R(3)+d_R(3)+L_L(2)+e_R(1)=15$ Weyl fields; three generations give $45$. The twelve species are six quark flavours and six lepton flavours.</li>
+<li><strong>Colour is multiplicity:</strong> quarks have three degenerate copies, counted as a factor three in sums, with no colour generator, no colour vertex and no colour trace.</li>
+<li><strong>No bare mass:</strong> left and right fields have different electroweak representations, so masses come only from Yukawa couplings and the vacuum expectation value $v$.</li>
+<li><strong>No $\nu_R$:</strong> the minimal content has massless neutrinos; a right-handed neutrino or dimension-five Majorana operator is a deformation.</li>
+</ol>
+<h2 id="preserved-numbers-and-qualifications">Preserved Numbers and Qualifications</h2>
+<p>There are $15$ Weyl fields per generation with colour and $45$ across three generations. Quark loops and sums carry factor $3$; lepton sums carry factor $1$. There are no colour ghosts, field strengths or vertices. The chiral structure is imported from the Standard Model content, not derived from the biquaternion algebra.</p>
+<h2 id="worked-numbers-and-relations">Worked Numbers and Relations</h2>
+<p>The following relations are the exact ones preserved from the full article; they introduce no new claim and no rounded value.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>relation</th>
+<th>content</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>gauge content</td>
+<td>four connections $W^1,W^2,W^3,B$; twelve species; one doublet</td>
+</tr>
+<tr>
+<td>colour</td>
+<td>multiplicity $3$ on quark sums only; no colour connection</td>
+</tr>
+<tr>
+<td>parameter count</td>
+<td>$17=4+9+4$ in the broken basis</td>
+</tr>
+<tr>
+<td>Five multiplets per generation; $15$ Weyl fields per generation with colour; $45$ across three generations.</td>
+<td>preserved relation</td>
+</tr>
+<tr>
+<td>Left doublets: $Q_L,L_L$; right singlets: $u_R,d_R,e_R$.</td>
+<td>preserved relation</td>
+</tr>
+<tr>
+<td>Twelve species: six quark flavours and six lepton flavours; no $\nu_R$.</td>
+<td>preserved relation</td>
+</tr>
+</tbody>
+</table></div>
+<p>The qualifications are the same as in the full article: colour is not gauged, the dimension-four cut excludes higher-dimensional operators, the Standard Model parent is not edited, and the numerical values of the parameters are inputs rather than predictions.</p>
+<p>Kept in plain words, the content of this simplified article is the statement named in the title, with the same four connections, twelve species, one doublet, colour multiplicity three on quarks and seventeen parameters. The central relation, the counting of fields, and the deletion of the colour sector are stated once above and are not enlarged by the simplification. No new example, analogy or numerical claim is added here.</p>
+<p>For a check of the direction of the statements, read the full article's Calculation and Checks sections: the simplified version preserves the claim, the load-bearing ideas, the numbers and the qualifications, while omitting the explicit intermediate algebra, the longer tables and the cross-links. Where a symbol appeared in the full article, its plain-language gloss is the one given at first use above.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<p>The fermions are chiral under $\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$. Each generation has five multiplets and fifteen Weyl fields once colour multiplicity three is counted on quarks. Three generations give forty-five Weyl fields and twelve species. Because left and right fields are in different representations, there is no gauge-invariant bare mass. Masses arise only after symmetry breaking from the Yukawa couplings, and the minimal neutrinos remain massless.</p>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The Electroweak Model has chiral left doublets and right singlets, fifteen Weyl fields per generation with colour multiplicity three on quarks, forty-five across three generations, and no bare fermion mass.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<p>It omits the detailed multiplet table, the explicit statement of the covariant derivative and quark sums, the discussion of colour vs colour trace, the biquaternion chirality boundary, and the cross-links to the hypercharge, content and Yukawa articles.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

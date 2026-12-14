@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Branches Not Taken in the Electroweak Model: The Lepton-Only Anomaly and the Chiral Non-Abelian Route__ (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The lepton-only branch is inconsistent because deleting quarks leaves nonzero gauge anomalies that no lepton hypercharge assignment can cancel, and…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="branches-not-taken-in-the-electroweak-model-the-lepton-only-anomaly-and-the-chiral-non-abelian-route-simplified"><strong>Branches Not Taken in the Electroweak Model: The Lepton-Only Anomaly and the Chiral Non-Abelian Route</strong> (simplified)</h1>
+<p>----&gt; <a href="../articles_physics/branches-not-taken-in-the-electroweak-model-the-lepton-only-anomaly-and-the-chiral-non-abelian-route.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The lepton-only branch is inconsistent because deleting quarks leaves nonzero gauge anomalies that no lepton hypercharge assignment can cancel, and the chiral non-abelian alternative is not part of this category because it requires new matter or a different gauge structure.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<ol>
+<li><strong>Lepton-only failure:</strong> with no quarks, $3Y_Q+Y_L=0$ becomes $Y_L=0$, incompatible with $Y_L=-1/2$ fixed by the electron charge; the cubic sum is $2(-1/2)^3-(-1)^3=3/4\neq0$.</li>
+<li><strong>No cure by hypercharge choice:</strong> the electron and quark charges and the doublet structure fix the hypercharges; no adjustment cancels all anomalies with only leptons.</li>
+<li><strong>Chiral non-abelian route:</strong> alternative anomaly-free chiral gauge theories require new chiral fermions, a different gauge group or a different representation; they add light states and leave the twelve-species four-connection axioms.</li>
+<li><strong>Observed assignment is minimal:</strong> the Standard Model hypercharges with the single doublet and twelve species (colour multiplicity three on quarks) are the minimal consistent assignment with observed electric charges.</li>
+<li><strong>Colour factor:</strong> colour multiplicity three enters the quark anomaly sums; with no quarks it is absent and cannot rescue the lepton-only branch.</li>
+</ol>
+<h2 id="preserved-numbers-and-qualifications">Preserved Numbers and Qualifications</h2>
+<p>$Y_Q=1/6$, $Y_u=2/3$, $Y_d=-1/3$, $Y_L=-1/2$, $Y_e=-1$; cubic lepton-only sum $=3/4\neq0$; colour multiplicity $3$ on quarks. No new chiral matter is added in the category.</p>
+<h2 id="worked-numbers-and-relations">Worked Numbers and Relations</h2>
+<p>The following relations are the exact ones preserved from the full article; they introduce no new claim and no rounded value.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>relation</th>
+<th>content</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>gauge content</td>
+<td>four connections $W^1,W^2,W^3,B$; twelve species; one doublet</td>
+</tr>
+<tr>
+<td>colour</td>
+<td>multiplicity $3$ on quark sums only; no colour connection</td>
+</tr>
+<tr>
+<td>parameter count</td>
+<td>$17=4+9+4$ in the broken basis</td>
+</tr>
+<tr>
+<td>The lepton-only model cannot be made gauge-consistent by adjusting $Y_L$: the electron charge fixes $Y_e=-1$ and the doublet hypercharge fixes $Y_L=-1/2$, which cannot simultaneously satisfy the anomaly equations with only leptons.</td>
+<td>preserved relation</td>
+</tr>
+<tr>
+<td>The Standard Model hypercharge assignment satisfies the three anomaly conditions only with the quarks included. If the quarks are deleted, the $\mathrm{SU}(2)_L^2\mathrm{U}(1)_Y$ condition becomes $Y_L=0$ (since $3Y_Q$ is absent), but the left doublet must carry $Y_L=-1/2$ to give the electron charge $Q=T_3+Y=-1$ with $T_3=-1/2$. Hence $3Y_Q+Y_L=0$ fails.</td>
+<td>preserved relation</td>
+</tr>
+<tr>
+<td>The lepton-only branch is therefore not a consistent quantum theory; it appears in <a href="../articles_physics/the-lepton-only-electroweak-model-is-anomalous-why-quarks-cannot-be-deleted.html">the lepton-only article</a> as the explicit demonstration that the quarks cannot be deleted.</td>
+<td>preserved relation</td>
+</tr>
+</tbody>
+</table></div>
+<p>The qualifications are the same as in the full article: colour is not gauged, the dimension-four cut excludes higher-dimensional operators, the Standard Model parent is not edited, and the numerical values of the parameters are inputs rather than predictions.</p>
+<p>Kept in plain words, the content of this simplified article is the statement named in the title, with the same four connections, twelve species, one doublet, colour multiplicity three on quarks and seventeen parameters. The central relation, the counting of fields, and the deletion of the colour sector are stated once above and are not enlarged by the simplification. No new example, analogy or numerical claim is added here.</p>
+<p>For a check of the direction of the statements, read the full article's Calculation and Checks sections: the simplified version preserves the claim, the load-bearing ideas, the numbers and the qualifications, while omitting the explicit intermediate algebra, the longer tables and the cross-links. Where a symbol appeared in the full article, its plain-language gloss is the one given at first use above.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<p>Deleting quarks leaves the electroweak gauge anomalies nonzero. The $\mathrm{SU}(2)_L^2\mathrm{U}(1)_Y$ condition would force the lepton doublet hypercharge to vanish. The cubic hypercharge sum is also nonzero. Adjusting lepton hypercharges cannot satisfy all conditions with observed charges. Alternative chiral non-abelian theories require new matter and are not branches of this category.</p>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The lepton-only branch is anomalous because the quark contributions are needed to cancel the three gauge anomaly sums, and chiral non-abelian alternatives require new matter outside the axioms.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<p>It omits the explicit anomaly sum substitutions, the discussion of alternative anomaly-free representations and global anomalies, the effective-theory constraints on new light states, and the cross-links to the anomaly, lepton-only and deformation articles.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

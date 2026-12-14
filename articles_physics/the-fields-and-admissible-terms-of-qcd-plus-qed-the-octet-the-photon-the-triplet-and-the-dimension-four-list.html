@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Fields and Admissible Terms of QCD+QED: The Octet, the Photon, the Triplet and the Dimension-Four List — Biquaternion Universe</title>
+  <meta name="description" content="The claim. The content of QCD+QED is fixed by the parent&#x27;s census rule after the weak sector is deleted: one massless gluon octet, one massless photon…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-fields-and-admissible-terms-of-qcdqed-the-octet-the-photon-the-triplet-and-the-dimension-four-list"><strong>The Fields and Admissible Terms of QCD+QED: The Octet, the Photon, the Triplet and the Dimension-Four List</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-fields-and-admissible-terms-of-qcd-plus-qed-the-octet-the-photon-the-triplet-and-the-dimension-four-list_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The claim.</strong> The content of QCD+QED is fixed by the parent's census rule after the weak sector is deleted: one massless gluon octet, one massless photon, six quark fields in the colour triplet, three charged leptons in the colour singlet, and no scalar. The admissible terms at dimension four are exactly the two curvature squares, the covariant Dirac kinetic terms, the nine Dirac mass terms, and the theta term.</p>
+<p><strong>The one-line statement.</strong> Three carriers — the octet, the photon, and the charged Dirac fermion — plus two gauge curvatures, one Dirac kinetic operator and one vacuum angle; the list is complete at dimension four.</p>
+<p><strong>Where this sits.</strong> The previous article, <a href="origin-of-the-model-the-strong-electromagnetic-projection-and-the-deletion-of-the-weak-sector.html">Origin of the Model</a>, states the projection and the deleted sector. This article writes the resulting field list and applies the four-part census rule. The next two articles refine the group data and the parameter count, and <a href="the-density-and-the-action-of-qcd-plus-qed-two-curvatures-one-dirac-term-and-the-theta-term.html">The Density and the Action of QCD+QED</a> assembles these terms into an integrand.</p>
+<h2 id="the-field-content">The Field Content</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Field</th>
+<th style="text-align: right;">Spin</th>
+<th>Gauge representation</th>
+<th style="text-align: right;">Components / count</th>
+<th style="text-align: right;">Mass</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>gluon octet $G^a_\mu$</td>
+<td style="text-align: right;">1</td>
+<td>$(\mathbf 8,0)$</td>
+<td style="text-align: right;">$8\times 2$ physical polarisations</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>photon $A_\mu$</td>
+<td style="text-align: right;">1</td>
+<td>$(\mathbf 1,0)$</td>
+<td style="text-align: right;">$2$ physical polarisations</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>quarks $q_{f,i}$</td>
+<td style="text-align: right;">$\tfrac12$</td>
+<td>$(\mathbf 3,Q_f)$</td>
+<td style="text-align: right;">6 flavours $\times 3$ colours $\times 4$ Dirac components</td>
+<td style="text-align: right;">$m_f$</td>
+</tr>
+<tr>
+<td>charged leptons $\ell_\alpha$</td>
+<td style="text-align: right;">$\tfrac12$</td>
+<td>$(\mathbf 1,-1)$</td>
+<td style="text-align: right;">3 species $\times 4$ Dirac components</td>
+<td style="text-align: right;">$m_\alpha$</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The gluon.</strong> Eight real fields $G^a_\mu$, $a=1,\dots,8$, in the adjoint representation of $\mathrm{SU}(3)_c$. It is massless and carries no electric charge. Its colour index is a free index in every term, summed only through contractions or traces.</p>
+<p><strong>The photon.</strong> One real field $A_\mu$, singlet under $\mathrm{SU}(3)_c$ and the gauge boson of $\mathrm{U}(1)_{\mathrm{em}}$. It is massless, neutral, and does not couple to itself.</p>
+<p><strong>The quarks.</strong> Six Dirac fields $q_f$, $f=u,d,s,c,b,t$, each with a colour triplet index $i=1,2,3$ and electric charge $Q_u=Q_c=Q_t=+\tfrac23$, $Q_d=Q_s=Q_b=-\tfrac13$. The antiquark is the conjugate field $\bar q_f$ in the antitriplet; it is not an independent carrier.</p>
+<p><strong>The charged leptons.</strong> Three Dirac fields $\ell_\alpha$, $\alpha=e,\mu,\tau$, colour singlets and charge $Q_\alpha=-1$. There are no neutral leptons in the category.</p>
+<p><strong>What is absent.</strong> No elementary scalar; no colour-octet fermion; no $W^\pm$, $Z$, no neutrino, no CKM mixing. The scalar absence is a statement about the carrier list: a fundamental colour-singlet scalar doublet is an $\mathrm{SU}(2)_L$ object and is deleted with the weak sector; a colour-triplet or colour-octet scalar is simply not in the world's content. Composite scalars belong to the effective theory below the QCD scale, not to this dimension-four list.</p>
+<h2 id="the-dimension-four-census-rule">The Dimension-Four Census Rule</h2>
+<p>A term is admissible if and only if it satisfies four conditions: it is a Lorentz scalar; it is invariant under $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{\mathrm{em}}$; it is built from the fields of this category; and its dimension is at most four. Applied to the carriers above, it returns the following list.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Piece</th>
+<th>Explicit expression</th>
+<th style="text-align: right;">Dimension</th>
+<th style="text-align: right;">Coefficient count</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Gluon kinetic</td>
+<td>$-\tfrac14\sum_{a,\mu\nu}G^a_{\mu\nu}G^{a\mu\nu}$</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">one ($g_s$ sits in $G$)</td>
+</tr>
+<tr>
+<td>Photon kinetic</td>
+<td>$-\tfrac14\sum_{\mu\nu}F_{\mu\nu}F^{\mu\nu}$</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">one ($e$ sits in $D$)</td>
+</tr>
+<tr>
+<td>Quark Dirac term</td>
+<td>$\sum_f\bar q_f(i\gamma^\mu D_\mu-m_f)q_f$</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">six masses</td>
+</tr>
+<tr>
+<td>Charged-lepton Dirac term</td>
+<td>$\sum_\alpha\bar\ell_\alpha(i\gamma^\mu D_\mu-m_\alpha)\ell_\alpha$</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">three masses</td>
+</tr>
+<tr>
+<td>Theta term</td>
+<td>$\dfrac{\theta_{\mathrm{QCD}}g_s^2}{32\pi^2}\sum_{a,\mu\nu}G^a_{\mu\nu}\tilde G^{a\mu\nu}$</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">one angle</td>
+</tr>
+</tbody>
+</table></div>
+<p>In the biquaternion writing the Dirac kinetic term is
+$$
+\sum_f\sum_{\mu}\bar q_f\,\varepsilon_\mu L_{e_\mu}R_{\vec e_{\mathrm{spt}(\mu)}}D_\mu q_f
++\sum_\alpha\sum_{\mu}\bar\ell_\alpha\,\varepsilon_\mu L_{e_\mu}R_{\vec e_{\mathrm{spt}(\mu)}}D_\mu\ell_\alpha,
+$$
+with the colour index inert under the biquaternion product; the covariant derivative is
+$$
+D_\mu=\partial_\mu-i g_s T^a G^a_\mu-i e Q A_\mu.
+$$
+Here $T^a=\lambda^a/2$ are the eight Gell-Mann generators on the triplet, $T^a=0$ on the colour singlet, and $Q$ is the charge matrix of the previous article.</p>
+<p><strong>Why the gluon and photon masses are absent.</strong> A mass term $m_G^2G^a_\mu G^{a\mu}$ or $m_\gamma^2A_\mu A^\mu$ is not gauge invariant. For the photon the failure is the Proca obstruction; for the gluon the mass term also destroys the local algebra required by the self-couplings. Both gauge bosons are massless because no mass row is admissible, not because a mass has been tuned to zero.</p>
+<p><strong>Why the gluon self-couplings are not separate rows.</strong> They are contained in the square $G^a_{\mu\nu}G^{a\mu\nu}$: the curvature contains the abelian curl and the commutator $g_s f^{abc}G^b_\mu G^c_\nu$; squaring produces the quadratic inverse propagator, the three-gluon vertex and the four-gluon vertex in the fixed ratio $1:g_s:g_s^2$. The photon curvature $F_{\mu\nu}=\partial_\mu A_\nu-\partial_\nu A_\mu$ has no commutator term, so no photon self-coupling exists.</p>
+<p><strong>Why mixed gauge invariants are absent.</strong> A term $F_{\mu\nu}G^{a\mu\nu}$ vanishes identically because $F$ is a colour singlet and $G^a$ is in the adjoint: the colour trace of a single generator is zero. A term $A_\mu G^{a\mu}$ is not gauge invariant. There is no kinetic mixing between the two factors: the direct product and the commuting generators forbid it.</p>
+<p><strong>Why four-fermion operators are absent.</strong> They have dimension six and belong to the effective-theory tower. The first genuinely new dimension-five operator is the magnetic-moment term $\bar q\sigma^{\mu\nu}G^a_{\mu\nu}T^a q$, suppressed by one power of a scale; it is not part of the dimension-four density.</p>
+<p><strong>Why the theta term has only one coefficient.</strong> The colour topological density $G\tilde G$ is gauge invariant, dimension four, and a total derivative. Its integral over a configuration is $32\pi^2$ times an integer (with the trace normalisation $\mathrm{Tr}(T^aT^b)=\tfrac12\delta^{ab}$). The abelian density $F\tilde F$ is also a total derivative and has no instanton sectors on $\mathbb R^4$, so no independent $\theta_{\mathrm{em}}$ parameter appears; only $\theta_{\mathrm{QCD}}$ is retained.</p>
+<h2 id="the-census-table-row-by-row">The Census Table, Row by Row</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Candidate</th>
+<th>Lorentz scalar</th>
+<th>Gauge invariant</th>
+<th style="text-align: right;">Carriers present</th>
+<th style="text-align: right;">Dimension</th>
+<th>Verdict</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$G^a_{\mu\nu}G^{a\mu\nu}$</td>
+<td>yes</td>
+<td>yes</td>
+<td style="text-align: right;">gluon</td>
+<td style="text-align: right;">4</td>
+<td>kept</td>
+</tr>
+<tr>
+<td>$F_{\mu\nu}F^{\mu\nu}$</td>
+<td>yes</td>
+<td>yes</td>
+<td style="text-align: right;">photon</td>
+<td style="text-align: right;">4</td>
+<td>kept</td>
+</tr>
+<tr>
+<td>$\bar q\,i\gamma^\mu D_\mu q$</td>
+<td>yes</td>
+<td>yes</td>
+<td style="text-align: right;">quark, gluon, photon</td>
+<td style="text-align: right;">4</td>
+<td>kept</td>
+</tr>
+<tr>
+<td>$\bar\ell\,i\gamma^\mu D_\mu\ell$</td>
+<td>yes</td>
+<td>yes</td>
+<td style="text-align: right;">lepton, photon</td>
+<td style="text-align: right;">4</td>
+<td>kept</td>
+</tr>
+<tr>
+<td>$\bar q_f q_f$</td>
+<td>yes</td>
+<td>yes</td>
+<td style="text-align: right;">quark</td>
+<td style="text-align: right;">3</td>
+<td>kept, mass</td>
+</tr>
+<tr>
+<td>$\bar\ell_\alpha\ell_\alpha$</td>
+<td>yes</td>
+<td>yes</td>
+<td style="text-align: right;">lepton</td>
+<td style="text-align: right;">3</td>
+<td>kept, mass</td>
+</tr>
+<tr>
+<td>$G\tilde G$</td>
+<td>yes</td>
+<td>yes</td>
+<td style="text-align: right;">gluon</td>
+<td style="text-align: right;">4</td>
+<td>kept, $\theta$</td>
+</tr>
+<tr>
+<td>$G^a_\mu G^{a\mu}$</td>
+<td>yes</td>
+<td>no</td>
+<td style="text-align: right;">gluon</td>
+<td style="text-align: right;">2</td>
+<td>forbidden</td>
+</tr>
+<tr>
+<td>$A_\mu A^\mu$</td>
+<td>yes</td>
+<td>no</td>
+<td style="text-align: right;">photon</td>
+<td style="text-align: right;">2</td>
+<td>forbidden</td>
+</tr>
+<tr>
+<td>$F_{\mu\nu}G^{a\mu\nu}$</td>
+<td>yes</td>
+<td>no (colour trace zero)</td>
+<td style="text-align: right;">both</td>
+<td style="text-align: right;">4</td>
+<td>forbidden</td>
+</tr>
+<tr>
+<td>$(\bar q q)^2$</td>
+<td>yes</td>
+<td>yes</td>
+<td style="text-align: right;">quark</td>
+<td style="text-align: right;">6</td>
+<td>tower</td>
+</tr>
+<tr>
+<td>$\bar q\sigma G q$</td>
+<td>yes</td>
+<td>yes</td>
+<td style="text-align: right;">quark, gluon</td>
+<td style="text-align: right;">5</td>
+<td>tower</td>
+</tr>
+<tr>
+<td>$A_\mu\bar q\gamma^\mu q$</td>
+<td>not scalar alone</td>
+<td>requires current conservation</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">4</td>
+<td>inside $D_\mu$ kinetic term</td>
+</tr>
+</tbody>
+</table></div>
+<p>The last row is the statement of minimal coupling: the photon–fermion interaction is in $D_\mu$, not a separate term. The same holds for the gluon.</p>
+<h2 id="the-representations-and-their-traces">The Representations and Their Traces</h2>
+<p>The colour factors are fixed by the QCD parent. With $T^a=\lambda^a/2$:
+$$
+\mathrm{Tr}(T^aT^b)=\tfrac12\delta^{ab},\qquad
+[T^a,T^b]=if^{abc}T^c,\qquad
+f^{acd}f^{bcd}=C_A\delta^{ab},\quad C_A=3,
+$$
+and
+$$
+\sum_a T^a_{ij}T^a_{kl}=C_F\left(\delta_{il}\delta_{jk}-\frac1{N_c}\delta_{ij}\delta_{kl}\right),\qquad
+C_F=\frac{N_c^2-1}{2N_c}=\frac43,
+$$
+with $T_R=\tfrac12$ for the quark loop. The electromagnetic factor acts by the charge matrix $Q$; because $Q$ is proportional to the identity in colour space, the two factors commute and no mixed colour–charge generator exists. The one-loop charge sum that enters the photon self-energy is
+$$
+\sum_{\text{fermions}}N_c Q_f^2=3\left(3\cdot\frac49+3\cdot\frac19\right)+3\cdot 1=4+1+3=8,
+$$
+the first bracket from the six quarks and the last term from the three charged leptons. This number is used in the one-loop articles of the category.</p>
+<h2 id="no-scalar-and-what-the-absence-costs">No Scalar, and What the Absence Costs</h2>
+<p>A colour-singlet scalar would have been allowed by $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{\mathrm{em}}$ if it were neutral, and it would add a mass, a quartic self-coupling and Yukawa couplings. It is absent because the only scalar of the parent is the doublet, which is deleted with the weak sector. A colour-triplet scalar is also absent, for reasons of content; if present it would add a mass, a quartic and a coupling $q^T\epsilon q$. Neither appears in the dimension-four list, and their absence is why the category has no scalar line, no scalar mass, no quartic coupling and no Yukawa coupling. The scalar sector is treated only as a counterfactual in <a href="branches-not-taken-in-qcd-plus-qed-a-scalar-sector-weak-currents-and-the-ckm-matrix.html">Branches Not Taken in QCD+QED</a>.</p>
+<h2 id="checks">Checks</h2>
+<p><strong>Field count.</strong> $8$ gluons $+1$ photon $=9$ gauge fields; $6$ quarks $\times 3$ colours $+3$ leptons $=21$ Dirac species counted with colour, or $9$ species counted without colour; $9$ masses.</p>
+<p><strong>Dimension count.</strong> $[G]=[A]=1$, $[q]=[\ell]=\tfrac32$, $[g_s]=[e]=0$, $[m]=1$, $[\theta]=0$. Then $[G^2]=[F^2]=4$, $[\bar qDq]=[\bar\ell D\ell]=4$, $[\bar qq]=3$ with a mass supplying the fourth power, and $[G\tilde G]=4$.</p>
+<p><strong>Invariance checks.</strong> Both curvature squares are invariant under their own factors and singlets under the other; the Dirac kinetic terms are invariant because $D_\mu$ transforms by the same phase/colour matrix as the spinor; the mass terms are invariant because the triplet and antitriplet (or singlet) indices are contracted; the theta term is invariant and a total derivative.</p>
+<p><strong>Completeness.</strong> At dimension four the list is complete: every gauge-invariant Lorentz scalar monomial in $G$, $F$, $q$, $\bar q$, $\ell$, $\bar\ell$ is either one of the five rows or a rewriting of one.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$G^a_\mu$, $a=1,\dots,8$</td>
+<td>gluon connection, adjoint of $\mathrm{SU}(3)_c$</td>
+</tr>
+<tr>
+<td>$G^a_{\mu\nu}$</td>
+<td>gluon field strength</td>
+</tr>
+<tr>
+<td>$A_\mu$</td>
+<td>photon field</td>
+</tr>
+<tr>
+<td>$F_{\mu\nu}$</td>
+<td>photon field strength</td>
+</tr>
+<tr>
+<td>$q_f$, $f=u,d,s,c,b,t$</td>
+<td>quark Dirac fields, colour triplet</td>
+</tr>
+<tr>
+<td>$\ell_\alpha$, $\alpha=e,\mu,\tau$</td>
+<td>charged-lepton Dirac fields, colour singlet</td>
+</tr>
+<tr>
+<td>$T^a=\lambda^a/2$</td>
+<td>$\mathrm{SU}(3)$ generators</td>
+</tr>
+<tr>
+<td>$Q$</td>
+<td>electric charge matrix, $\mathrm{diag}(+\tfrac23^3,-\tfrac13^3,-1^3)$</td>
+</tr>
+<tr>
+<td>$D_\mu=\partial_\mu-ig_sT^aG^a_\mu-ieQA_\mu$</td>
+<td>covariant derivative</td>
+</tr>
+<tr>
+<td>$\theta_{\mathrm{QCD}}$</td>
+<td>vacuum angle</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="summary">Summary</h2>
+<p>The field content is the gluon octet, the photon, six coloured quark Dirac fields and three colour-singlet charged-lepton Dirac fields. The dimension-four admissible list consists of the two curvature squares, the two covariant Dirac kinetic terms, nine Dirac masses, and the theta term. Every absence in the list is a statement: gauge invariance forbids gauge-boson masses, the abelian curvature has no commutator so the photon has no self-coupling, four-fermion operators are dimension six, and the scalar, weak bosons, neutrinos and CKM matrix are deleted with the weak sector.</p>
+<h2 id="extended-review-derivation-limits-and-consistency">Extended Review: Derivation, Limits, and Consistency</h2>
+<p>The field list is the octet $G^a_\mu$, the photon $A_\mu$, six quark triplets $q_{f,i}$ with charges $+\tfrac23$ or $-\tfrac13$, and three charged-lepton singlets $\ell_\alpha$. The dimension-four census admits exactly two curvature squares, the covariant Dirac kinetic terms, nine mass terms, and the colour theta term.</p>
+<p>On the derivation side, the logic is the gauge principle followed by the census. One writes the most general local density of dimension four that is invariant under $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{\mathrm{em}}$, allows the nine charged Dirac species their colour and electric charges, and includes every renormalisable term compatible with the field content. The curvature squares are forced by the kinetic terms, the covariant Dirac bilinears are forced by minimal coupling, the nine mass terms are permitted because the retained representations are vector-like, and the theta term is the single dimension-four total derivative in the colour sector. Nothing else survives: no second scalar, no four-fermion term at dimension four, no gauge-field mass term, and no mixing between the two gauge curvatures. The classification is the complete answer to a finite enumeration problem.</p>
+<p>Conventions matter more in this calculation than in a numerical estimate. The generators are normalised by $\mathrm{Tr}(T^aT^b)=\tfrac12\delta^{ab}$, the curvature is $G^a_{\mu\nu}=\partial_\mu G^a_\nu-\partial_\nu G^a_\mu+g_s f^{abc}G^b_\mu G^c_\nu$, and the theta term uses $\tilde G^{a}_{\mu\nu}=\tfrac12\varepsilon_{\mu\nu\rho\sigma}G^{a\rho\sigma}$. A change of generator normalisation rescales $g_s$ and every colour trace together, leaving physical ratios unchanged. A change of theta normalisation would change the period of the angle, so the conventional period $2\pi$ is part of the parameter's definition. The metric signature changes index placement and signs of summed pairs, not the operator content or the parameter count.</p>
+<p>Field-by-field bookkeeping is the cleanest audit of the census. The gauge sector contributes eight adjoint colour fields and one real abelian vector: nine Lorentz vectors and eighteen massless physical polarisations. The matter sector contributes six quark Dirac species, each a colour triplet, and three charged-lepton Dirac species, each a colour singlet: nine Dirac species, eighteen particle-antiparticle helicity labels before masses and thirty-six massive one-particle states after masses. The discrete data — three colours, quark charges $+\tfrac23$ and $-\tfrac13$, lepton charge $-1$ — are not continuous parameters. The continuous list is exactly $g_s$, $e$, the nine masses, and $\theta_{\mathrm{QCD}}$, giving twelve. Any different count has included a derived scale such as $\Lambda_{\mathrm{QCD}}$, a group constant such as $N_c=3$, or a redundant coupling absorbed by a field redefinition.</p>
+<p>The boundary of the category is equally important. Every statement must reduce to the QCD or QED parent when the other sector is switched off, and to the Standard Model when the deleted weak, scalar, neutrino, and flavour-mixing data are restored. The deletion is not a dynamical decoupling limit with a new scalar left behind: it is the restriction of the field list and symmetry group. That is why the retained fermions are vector-like, why their masses are Dirac parameters, why there is no Goldstone mode, and why the axial anomaly survives as a real quantum effect even though the mixed vector anomalies cancel.</p>
+<p>It is useful to separate three questions that are often conflated in a field-list article: which fields exist, which symmetries act on them, and which parameters are independent. The field list is fixed by the representation content of $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{\mathrm{em}}$; the symmetry group is fixed by the gauge principle and by the choice of representations; the parameter list is fixed by the census of gauge-invariant dimension-four operators plus the topological angle. A reader who changes one of the three must redo the others, because the three are linked by gauge invariance. For example, adding a coloured scalar would enlarge the field list and add a scalar quartic and mass, but it would also add a new contribution to the colour beta function and a new gauge-invariant operator to the census. Deleting the gluon would remove the theta angle and the colour axial anomaly along with the colour coupling.</p>
+<p>The distinction between a parameter and a derived quantity is especially sharp here. The two couplings and nine masses are inputs that must be measured or fixed by matching; $\theta_{\mathrm{QCD}}$ is a dimensionless angle whose periodicity follows from the topology of the colour gauge group; $\Lambda_{\mathrm{QCD}}$ is generated by dimensional transmutation and is not an independent entry. The group constants $N_c=3$, $C_F=4/3$, $C_A=3$, and $T_F=1/2$ are fixed by the representation and normalisation, while the electric charges are quantised discrete data of the retained fermions. A careful count therefore lists only $2+9+1=12$ continuous parameters and treats every other number as either discrete data, a convention, or a derived scale.</p>
+<p>The census lists all gauge-invariant local operators without derivatives beyond those required by Lorentz invariance. For the gauge fields the only dimension-four Lorentz scalars are $G^a_{\mu\nu}G^{a\mu\nu}$ and $F_{\mu\nu}F^{\mu\nu}$; a mixed term $G^a_{\mu\nu}F^{\mu\nu}$ would be a colour octet and cannot be formed because the photon curvature is a colour singlet, so any contraction with $G^a$ leaves a free adjoint index. Three- or four-field gauge interactions without curvature are forbidden by gauge invariance except through the non-abelian curvature square already included. For the fermions the only dimension-four bilinears are $\bar\psi i\gamma^\mu D_\mu\psi$ and $\bar\psi\psi$; the first carries one derivative and the second is the mass term. A pseudoscalar bilinear $\bar\psi i\gamma_5\psi$ is not gauge-invariant for the vector-like charge assignment because left and right mass terms are not independent. Four-fermion operators have dimension six and are excluded. For the gauge sector the only total derivative that can be added is $g_s^2G\tilde G/(32\pi^2)$; the abelian analogue is also a total derivative but has no topological quantisation in the QED limit. The resulting list is unique up to field redefinitions and total derivatives.</p>
+<h3 id="consistency-audit">Consistency Audit</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Check</th>
+<th>What is verified</th>
+<th>Result in this article</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Field content</td>
+<td>gauge fields, fermion species, colour and charge assignments</td>
+<td>nine gauge fields (eight gluons, one photon) and nine charged Dirac species; discrete colour and charge data as stated above</td>
+</tr>
+<tr>
+<td>Parameter count</td>
+<td>couplings, masses, angle; no derived scale counted</td>
+<td>twelve continuous parameters: $g_s$, $e$, nine masses, and $\theta_{\mathrm{QCD}}$</td>
+</tr>
+<tr>
+<td>Gauge invariance</td>
+<td>curvature squares, covariant Dirac terms, mass terms, theta term</td>
+<td>every retained term is invariant under $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{\mathrm{em}}$</td>
+</tr>
+<tr>
+<td>Limits</td>
+<td>$g_s\to0$, $e\to0$, both to zero; QCD and QED parents</td>
+<td>reduce to the stated parent or particular case</td>
+</tr>
+<tr>
+<td>Forbidden content</td>
+<td>weak bosons, scalar doublet, Yukawa terms, neutrinos, flavour mixing</td>
+<td>absent except in statements of what is deleted</td>
+</tr>
+<tr>
+<td>Quantum checks</td>
+<td>vector anomalies, axial anomaly, beta signs, Ward/Slavnov–Taylor identities</td>
+<td>vector anomalies cancel; axial anomaly remains; signs as stated</td>
+</tr>
+</tbody>
+</table></div>
+<p>Three independent limits organise consistency. Setting $g_s=0$ removes the colour interaction while retaining the photon and the charged spectrum; setting $e=0$ removes the electromagnetic interaction while retaining the colour octet and its self-couplings; setting both to zero leaves the free layer with nine massless vectors and nine massive Dirac fermions. The theta angle is a colour topological parameter and disappears with the gluon field. In each limit the parameter count drops by the expected number of couplings, while the discrete colour and charge assignments remain bookkeeping labels.</p>
+<p>Another check is operator uniqueness at dimension four. The two curvature squares are the only gauge-invariant four-derivative structures; the Dirac kinetic terms are the only fermion bilinears with one derivative; the mass terms are the only Lorentz scalars formed from one left and one right field; and the theta term is the only total derivative not fixed as the divergence of a gauge-covariant current alone. There is no dimension-four operator mixing colour and electromagnetic field strengths, because the only singlet contractions vanish by the tracelessness of the generators and the abelian curvature is colour-neutral. A term such as $G^a_{\mu\nu}F^{\mu\nu}$ would require a colour octet source, which the photon does not supply.</p>
+<p>Finally, the quantum numbers of the retained fields close under the gauge group without additional matter. A quark triplet with charge $Q_f$ and its Dirac conjugate are in the same colour representation, so the mass bilinear is invariant and no scalar is needed to pair them. The charged lepton is a colour singlet with the same structure. Consequently the gauge anomalies of the vector currents cancel between left and right for each Dirac species, while the axial anomaly remains and is accounted for by the triangle diagram. This is the structural reason the category is anomaly-free without a Green–Schwarz term, extra fermions, or a scalar sector.</p>
+<h3 id="worked-checks-and-exercises">Worked Checks and Exercises</h3>
+<ol>
+<li><strong>Counting check.</strong> The field table has eight gluons plus one photon, six quark species with three colours each, and three charged leptons; the independent parameters are $g_s,e$, the nine masses and $\theta_{\mathrm{QCD}}$. Reproduce the count from the terms displayed in the article and explain why the derived scale $\Lambda_{\mathrm{QCD}}$, the group constant $N_c=3$, and the normalisation constants are not parameters.</li>
+<li><strong>Limit check.</strong> Deleting the photon and the three leptons leaves the octet and six quarks with seven parameters plus theta; deleting the octet and theta leaves the photon and nine species with one coupling plus nine masses. Identify which terms disappear and which discrete labels remain, then compare with the corresponding QCD, QED, or free-layer article.</li>
+<li><strong>Boundary and review check.</strong> Verify that no retained equation contains a scalar, weak boson, neutrino, Yukawa, or flavour-mixing entry. If a sentence mentions such an object, it must be stating only what is deleted or comparing with the Standard Model parent.</li>
+</ol>
+<h3 id="relation-to-the-rest-of-the-category">Relation to the Rest of the Category</h3>
+<p>The field list is assembled into a density in <a href="the-density-and-the-action-of-qcd-plus-qed-two-curvatures-one-dirac-term-and-the-theta-term.html">The Density and Action of QCD+QED</a>, given a group-theoretic basis in <a href="the-symmetry-group-su-3-c-x-u-1-em-of-qcd-plus-qed-two-factors-two-couplings-and-one-charge-matrix.html">The Symmetry Group</a>, and counted in <a href="the-content-and-coefficients-of-qcd-plus-qed-nine-vectors-nine-charged-fermions-and-twelve-parameters.html">The Content and Coefficients of QCD+QED</a>.</p>
+<p>The review standard for this article is agreement with the two parent descriptions: <a href="../physics.html#biquaternion-universe-quantum-chromodynamics-qcd">the QCD category</a> and <a href="../physics.html#biquaternion-universe-quantum-electrodynamics-qed">the QED category</a>, together with the full Standard Model comparison in <a href="../articles_physics/the-complete-lagrangian-density-of-the-standard-model.html">The Complete Lagrangian Density of the Standard Model</a>. The article is complete when every displayed equation is fixed by those definitions, every number is either derived or clearly labelled as an input or a corner approximation, and every cross-link points to an existing article in the corpus.</p>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="../articles_physics/the-fields-and-admissible-terms-of-qcd-the-octet-the-triplet-and-the-dimension-four-list.html">The Fields and Admissible Terms of QCD</a> — the colour part of this list.</li>
+<li><a href="../articles_physics/the-fields-and-admissible-terms-of-electrodynamics.html">The Fields and Admissible Terms of Electrodynamics</a> — the electromagnetic part.</li>
+<li><a href="the-symmetry-group-su-3-c-x-u-1-em-of-qcd-plus-qed-two-factors-two-couplings-and-one-charge-matrix.html">The Symmetry Group SU(3)_c × U(1)_em of QCD+QED</a> — the group behind the representations.</li>
+<li><a href="the-density-and-the-action-of-qcd-plus-qed-two-curvatures-one-dirac-term-and-the-theta-term.html">The Density and the Action of QCD+QED</a> — the list assembled into an integrand.</li>
+<li><a href="the-content-and-coefficients-of-qcd-plus-qed-nine-vectors-nine-charged-fermions-and-twelve-parameters.html">The Content and Coefficients of QCD+QED</a> — the parameter count that follows from the list.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

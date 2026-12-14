@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>What the Coefficient Is For in the Bosonic Electroweak Model: The Running of $g$ and $g_{\mathrm Y}$ and the Stability of the Potential__ (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The bosonic electroweak beta functions make decrease and increase weakly toward the ultraviolet, so grows; the positive Higgs quartic beta, with no…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="what-the-coefficient-is-for-in-the-bosonic-electroweak-model-the-running-of-math0-and-math1-and-the-stability-of-the-potential-simplified"><strong>What the Coefficient Is For in the Bosonic Electroweak Model: The Running of $g$ and $g_{\mathrm Y}$ and the Stability of the Potential</strong> (simplified)</h1>
+<p>----&gt; <a href="../articles_physics/what-the-coefficient-is-for-in-the-bosonic-electroweak-model-the-running-of-g-and-g-y-and-the-stability-of-the-potential.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The bosonic electroweak beta functions make $g$ decrease and $g_{\mathrm Y}$ increase weakly toward the ultraviolet, so $\sin^2\theta_W$ grows; the positive Higgs quartic beta, with no top-Yukawa term, keeps the potential stable, leaving only a far-away triviality Landau pole.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<ol>
+<li><strong>Running couplings.</strong> $1/g^2=1/g_0^2+\frac{43}{48\pi^2}\ln(\mu/\mu_0)$; $1/g_{\mathrm Y}^2=1/g_{\mathrm Y,0}^2-\frac{1}{96\pi^2}\ln(\mu/\mu_0)$.</li>
+<li><strong>Weinberg angle.</strong> $\frac{d\sin^2\theta_W}{dt}=2s^2c^2(\frac{43}{6}g^2+\frac16g_{\mathrm Y}^2)/(16\pi^2)&gt;0$; numerically $\simeq0.0069$.</li>
+<li><strong>Stability.</strong> $16\pi^2\beta_\lambda=24\lambda^2-(9g^2+3g_{\mathrm Y}^2)\lambda+\frac38[2g^4+(g^2+g_{\mathrm Y}^2)^2]$ is positive at the physical point, so $\lambda&gt;0$ stays positive.</li>
+<li><strong>No top term.</strong> The Standard Model $-6y_t^4$ term is absent, so there is no instability scale.</li>
+<li><strong>Triviality.</strong> $\lambda$ grows toward the UV, giving a Landau pole at $\ln(\Lambda_{\mathrm L}/\mu_0)\sim16\pi^2/(24\lambda)$, exponentially far away.</li>
+</ol>
+<h2 id="preserved-numbers-and-qualifications">Preserved Numbers and Qualifications</h2>
+<p>The one-loop Landau pole is a truncation artifact, not a physical instability. No spin-half, colour or Yukawa contribution enters.</p>
+<p>Integrating the beta functions gives $1/g^2(\mu)=1/g^2(\mu_0)+\frac{43}{48\pi^2}\ln(\mu/\mu_0)$ and $1/g_{\mathrm Y}^2(\mu)=1/g_{\mathrm Y}^2(\mu_0)-\frac{1}{48\pi^2}\ln(\mu/\mu_0)$: $g$ decreases toward the ultraviolet (asymptotic freedom of $\mathrm{SU}(2)_L$), while $g_{\mathrm Y}$ grows very slowly. The Weinberg angle runs as $d\sin^2\theta_W/dt=2\sin^2\theta_W\cos^2\theta_W(\frac{43}{6}g^2+\frac16g_{\mathrm Y}^2)/(16\pi^2)&gt;0$, numerically about $0.0069$ at the physical point. The quartic beta is positive there because the top-Yukawa term $-6y_t^4$ is absent; the three contributions $+0.400$, $-0.543$ and $+0.250$ sum to $+0.107$. Thus $\lambda$ remains positive under one-loop running and there is no instability scale. The only ultraviolet issue is triviality: the positive $24\lambda^2$ term drives a Landau pole at $\ln(\Lambda_{\mathrm L}/\mu_0)\sim16\pi^2/(24\lambda)\sim51$, exponentially far above the electroweak scale. The gauge terms slow the growth but do not remove the pole. No spin-half, colour or Yukawa contribution enters the running or the stability conclusion.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<p>In the bosonic electroweak model $g$ decreases and $g_{\mathrm Y}$ increases weakly with scale. The Weinberg angle therefore grows toward the ultraviolet. The Higgs quartic beta is positive at the physical point because the top-Yukawa term is absent. Consequently the potential remains stable with no zero crossing. The only ultraviolet issue is a triviality Landau pole at an exponentially high scale.</p>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The bosonic electroweak couplings run with $\sin^2\theta_W$ increasing toward the UV and the Higgs potential remaining stable, with only a far-away triviality Landau pole.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<p>The integrated running formulas, the Coleman–Weinberg effective potential and the detailed numerical two-loop discussion.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Mean-Field Corner of the Bosonic Electroweak Model: $N=2$ and the Doublet Gradient__ (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The mean-field corner replaces the complex doublet quartic by a self-consistent mass while keeping the doublet gradient; the saddle has and…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-mean-field-corner-of-the-bosonic-electroweak-model-math0-and-the-doublet-gradient-simplified"><strong>The Mean-Field Corner of the Bosonic Electroweak Model: $N=2$ and the Doublet Gradient</strong> (simplified)</h1>
+<p>----&gt; <a href="../articles_physics/the-mean-field-corner-of-the-bosonic-electroweak-model-n-2-and-the-doublet-gradient.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The mean-field corner replaces the $N=2$ complex doublet quartic by a self-consistent mass while keeping the doublet gradient; the saddle has $\langle H^\dagger H\rangle=v^2/2$ and Goldstone stiffness $v^2/4$, but $N=2$ is small so the approximation is not exact.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<ol>
+<li><strong>Mean-field replacement.</strong> $(H^\dagger H)^2\to2\langle H^\dagger H\rangle H^\dagger H-\langle H^\dagger H\rangle^2$; effective mass $-\mu^2+2\lambda\langle H^\dagger H\rangle$.</li>
+<li><strong>Saddle.</strong> $\langle H^\dagger H\rangle=v^2/2$; static Hartree potential flat; physical radial mass $m_h^2=2\lambda v^2=2\mu^2$ comes from fluctuations.</li>
+<li><strong>Gradient.</strong> $H=(\sigma/\sqrt2)U\chi_0$ gives $\frac12(\partial\sigma)^2+\frac{\sigma^2}{4}\operatorname{Tr}[(D_\mu U)^\dagger D^\mu U]$; at $\sigma=v$, chiral stiffness $v^2/4$.</li>
+<li><strong>$N=2$ caveat.</strong> Four real components; mean field is leading in $1/N$ but $N=2$ small, so fluctuations and gauge loops renormalise $\lambda,v$.</li>
+<li><strong>Absences.</strong> No fermionic mean field and no colour condensate.</li>
+</ol>
+<h2 id="preserved-numbers-and-qualifications">Preserved Numbers and Qualifications</h2>
+<p>Mean-field critical exponents are not exact for $O(4)$; the treatment is qualitative leading order.</p>
+<p>The scalar doublet is an $N=2$ complex field with four real components, and the mean-field (Hartree) approximation replaces $(H^\dagger H)^2$ by $2\langle H^\dagger H\rangle H^\dagger H-\langle H^\dagger H\rangle^2$. The saddle condition gives $\langle H^\dagger H\rangle=v^2/2$, at which the static effective quadratic mass $-\mu^2+2\lambda\langle H^\dagger H\rangle$ vanishes; the static Hartree potential is flat in both the modulus and Goldstone directions, so the physical radial mass $m_h^2=2\lambda v^2$ must come from Gaussian fluctuations and the one-loop determinant. The polar decomposition $H=(\sigma/\sqrt2)U\chi_0$ yields the gradient term $(D_\mu H)^\dagger D^\mu H=\frac12(\partial_\mu\sigma)^2+\frac{\sigma^2}{4}\operatorname{Tr}[(D_\mu U)^\dagger D^\mu U]$, whose vacuum value gives the electroweak chiral coefficient $v^2/4$ and the canonical Goldstone kinetic term when $U=e^{i\pi^a\tau^a/v}$. Because $N=2$ is small, the mean field is only the leading term of a $1/N$ expansion, not controlled or exact; fluctuations and gauge loops renormalise $\lambda$ and $v$, and the exact $O(4)$ critical exponents require the full renormalisation group. There is no fermionic mean field and no colour condensate or colour gradient; the only fields are the bosonic gauge connections and scalar doublet.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<p>The mean-field corner replaces the doublet quartic by a self-consistent mass term. The saddle has $\langle H^\dagger H\rangle=v^2/2$ and flat Goldstone directions. The gradient term gives the chiral coefficient $v^2/4$ and the modulus gradient; expanding $U$ gives canonically normalised Goldstones with kinetic coefficient $1/2$. Because $N=2$, the mean-field approximation is not controlled by a large-$N$ limit. There is no fermionic mean field and no colour condensate.</p>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The mean-field bosonic electroweak corner is an $N=2$ doublet Hartree approximation with $\langle H^\dagger H\rangle=v^2/2$ and gradient stiffness $v^2/4$, not exact because $N=2$ is small.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<p>The explicit fluctuation determinant, the $1/N$ counting and the renormalisation-group corrections to the mean-field exponents.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

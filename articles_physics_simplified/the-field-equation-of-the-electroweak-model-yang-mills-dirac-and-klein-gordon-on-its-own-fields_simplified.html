@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Field Equation of the Electroweak Model: Yang–Mills, Dirac and Klein–Gordon on Its Own Fields__ (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The field equations are the Yang–Mills equations for and, the Dirac equation for twelve fermion species with colour multiplicity three on quarks…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-field-equation-of-the-electroweak-model-yangmills-dirac-and-kleingordon-on-its-own-fields-simplified"><strong>The Field Equation of the Electroweak Model: Yang–Mills, Dirac and Klein–Gordon on Its Own Fields</strong> (simplified)</h1>
+<p>----&gt; <a href="../articles_physics/the-field-equation-of-the-electroweak-model-yang-mills-dirac-and-klein-gordon-on-its-own-fields.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The field equations are the Yang–Mills equations for $W^1,W^2,W^3$ and $B$, the Dirac equation for twelve fermion species with colour multiplicity three on quarks, and the Klein–Gordon doublet equation, with no colour equations.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<ol>
+<li><strong>Gauge equations:</strong> $\partial_\mu W^{a\mu\nu}+g\epsilon^{abc}W^b_\mu W^{c\mu\nu}=gJ^{a\nu}$ and $\partial_\mu B^{\mu\nu}=g_{\mathrm Y}J_Y^\nu$. The $W$ equation is non-abelian; the $B$ equation is abelian.</li>
+<li><strong>Dirac equations:</strong> $(i\gamma^\mu D_\mu-m_f)\psi_f=0$ for each of the twelve species; quarks appear in three identical copies and there is no colour interaction.</li>
+<li><strong>Scalar equation:</strong> $D_\mu D^\mu H+2\mu^2H-4\lambda(H^\dagger H)H=0$; expansion gives $m_h^2=2\lambda v^2$ and three Goldstone modes.</li>
+<li><strong>Coupling:</strong> the gauge fields enter $D_\mu$, and the fermion and scalar currents source the gauge equations; gauge invariance conserves the currents.</li>
+<li><strong>Absences:</strong> no colour field equation, colour current, colour ghost or strong topological term exists.</li>
+</ol>
+<h2 id="preserved-numbers-and-qualifications">Preserved Numbers and Qualifications</h2>
+<p>There are four gauge-field equations, twelve fermion species, one complex scalar doublet, and colour multiplicity three on every quark current. The unbroken fermion equation has no bare mass; masses arise only after symmetry breaking. The scalar hypercharge is $1/2$.</p>
+<h2 id="worked-numbers-and-relations">Worked Numbers and Relations</h2>
+<p>The following relations are the exact ones preserved from the full article; they introduce no new claim and no rounded value.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>relation</th>
+<th>content</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>gauge content</td>
+<td>four connections $W^1,W^2,W^3,B$; twelve species; one doublet</td>
+</tr>
+<tr>
+<td>colour</td>
+<td>multiplicity $3$ on quark sums only; no colour connection</td>
+</tr>
+<tr>
+<td>parameter count</td>
+<td>$17=4+9+4$ in the broken basis</td>
+</tr>
+<tr>
+<td>Here $(D_\mu W^{\mu\nu})^a=\partial_\mu W^{a\mu\nu}+g\epsilon^{abc}W^b_\mu W^{c\mu\nu}$ is the gauge-covariant divergence, and $D_\mu$ on the scalar includes the electroweak connection.</td>
+<td>preserved relation</td>
+</tr>
+<tr>
+<td>The left-hand sides are the covariant divergences of the curvatures. The right-hand sides contain the matter and scalar currents, which are conserved by the equations of motion and by gauge invariance. The non-abelian terms in the $W$ equation are the source of the nonlinear gauge self-interactions.</td>
+<td>preserved relation</td>
+</tr>
+<tr>
+<td>In the unbroken phase the fermion mass $m_f$ is zero, and the Dirac equation is chiral; the mass terms arise only after replacing $H$ by its vacuum expectation value through the Yukawa couplings.</td>
+<td>preserved relation</td>
+</tr>
+</tbody>
+</table></div>
+<p>The qualifications are the same as in the full article: colour is not gauged, the dimension-four cut excludes higher-dimensional operators, the Standard Model parent is not edited, and the numerical values of the parameters are inputs rather than predictions.</p>
+<p>Kept in plain words, the content of this simplified article is the statement named in the title, with the same four connections, twelve species, one doublet, colour multiplicity three on quarks and seventeen parameters. The central relation, the counting of fields, and the deletion of the colour sector are stated once above and are not enlarged by the simplification. No new example, analogy or numerical claim is added here.</p>
+<p>For a check of the direction of the statements, read the full article's Calculation and Checks sections: the simplified version preserves the claim, the load-bearing ideas, the numbers and the qualifications, while omitting the explicit intermediate algebra, the longer tables and the cross-links. Where a symbol appeared in the full article, its plain-language gloss is the one given at first use above.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<p>The electroweak field equations are obtained by varying the gauge, fermion, scalar and Yukawa terms. The three $W$ equations are non-abelian and the $B$ equation is abelian. Each fermion species obeys a Dirac equation in three colour copies, with no colour coupling. The scalar doublet obeys a Klein–Gordon equation whose expansion gives the Higgs mass and three Goldstones. The system is coupled through the covariant derivative and conserved currents.</p>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The Electroweak Model field equations are the non-abelian $W$ and abelian $B$ Yang–Mills equations, the Dirac equations for twelve species with colour multiplicity three on quarks, and the doublet Klein–Gordon equation, with no colour equation.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<p>It omits the explicit Yang–Mills currents, the scalar-current terms, the broken-phase Dirac expansion, the gauge-fixing discussion, and the cross-links to the current, solution and Standard Model field-equation articles.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Census Rule of the Bosonic Electroweak Model: Three Curvatures, One Scalar Kinetic and the Potential__ (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. In the broken phase the bosonic electroweak census is eleven pieces, thirteen rows including the two vector masses, seventeen vertices including…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-census-rule-of-the-bosonic-electroweak-model-three-curvatures-one-scalar-kinetic-and-the-potential-simplified"><strong>The Census Rule of the Bosonic Electroweak Model: Three Curvatures, One Scalar Kinetic and the Potential</strong> (simplified)</h1>
+<p>----&gt; <a href="../articles_physics/the-census-rule-of-the-bosonic-electroweak-model-three-curvatures-one-scalar-kinetic-and-the-potential.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> In the broken phase the bosonic electroweak census is eleven pieces, thirteen rows including the two vector masses, seventeen vertices including the six gauge self-structures, and four parameters.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<ol>
+<li><strong>Three curvature terms.</strong> $-\tfrac12W^+_{\mu\nu}W^{-\mu\nu}$, $-\tfrac14Z_{\mu\nu}Z^{\mu\nu}$, $-\tfrac14F_{\mu\nu}F^{\mu\nu}$; in the symmetric basis these are the two invariants $F^aF^a$ and $B^2$ for the same four connections.</li>
+<li><strong>Scalar pieces.</strong> One kinetic term, one mass term, four Higgs–vector terms ($hW^+W^-$, $hZZ$, $h^2W^+W^-$, $h^2ZZ$) and two Higgs self terms ($h^3$, $h^4$): $1+1+4+2=8$.</li>
+<li><strong>Pieces.</strong> $3+8=11$.</li>
+<li><strong>Rows and vertices.</strong> Add the two vector masses: $11+2=13$ rows. Add the six gauge self-structures inside the curvatures: $11+6=17$ vertices.</li>
+<li><strong>Parameters.</strong> Four: $(g,g_{\mathrm Y},v,m_h)$ or $(e,\theta_W,v,m_h)$.</li>
+</ol>
+<h2 id="preserved-numbers-and-qualifications">Preserved Numbers and Qualifications</h2>
+<p>The count $3$ is the broken mass-basis count; the symmetric basis has two gauge invariants, and both describe the same four connections. No colour, spin-half, Yukawa, theta or mixing row appears.</p>
+<p>The symmetric basis has two gauge kinetic invariants and one scalar kinetic term; after the neutral rotation the same gauge action is three curvature terms for the four connections because $W^+$ and $W^-$ form one complex term while $Z$ and the photon are two real terms. The scalar kinetic term expands to the radial kinetic term, the two vector masses, four Higgs–vector interactions and the two Higgs self-couplings, and the potential expands to the scalar mass and the cubic and quartic self-interactions with the linear term removed by the tadpole condition. The eleven pieces are $3+1+1+4+2$; adding the two vector mass rows gives thirteen; the six gauge self-structures inside the three curvatures give seventeen vertices. The four parameters are $(g,g_{\mathrm Y},v,m_h)$ or $(e,\theta_W,v,m_h)$; all masses and couplings follow from them through $M_W=gv/2$, $M_Z=\sqrt{g^2+g_{\mathrm Y}^2}v/2$ and $\lambda=m_h^2/(2v^2)$. The difference between symmetric and broken counts is the expansion of the scalar kinetic term and the choice of mass eigenbasis, not new fields or parameters. There is no row for colour, spin-half fields, Yukawa couplings, theta angle, fermion masses or mixing parameters, and the photon mass is identically zero.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<p>The broken-phase bosonic electroweak list has three curvature terms for the four connections. It has eight scalar pieces: kinetic, mass, four Higgs–vector interactions and two self-interactions. That gives eleven pieces, and adding the two vector masses gives thirteen rows. The six gauge self-structures raise the vertex count to seventeen. The parameter count remains four.</p>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The bosonic electroweak broken-phase census is eleven pieces, thirteen rows, seventeen vertices and four parameters.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<p>The explicit broken-phase Lagrangian expansion, the symmetric-versus-broken comparison table and the parent census-rule derivation.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

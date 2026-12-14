@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Particular Cases of QCD+QED: Pure Yang–Mills, Quantum Electrodynamics and the Free Layer (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. QCD+QED contains three distinguished sub-cases: pure Yang–Mills (8 gluons, 0 fermions, 2 parameters, ), the QED case (1 photon, 9 charged species…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-particular-cases-of-qcdqed-pure-yangmills-quantum-electrodynamics-and-the-free-layer-simplified"><strong>The Particular Cases of QCD+QED: Pure Yang–Mills, Quantum Electrodynamics and the Free Layer (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-particular-cases-of-qcd-plus-qed-pure-yang-mills-quantum-electrodynamics-and-the-free-layer.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> QCD+QED contains three distinguished sub-cases: pure Yang–Mills (8 gluons, 0 fermions, 2 parameters, $b_0=11$), the QED case (1 photon, 9 charged species, 10 parameters, $b_{\mathrm{em}}&gt;0$), and the free layer (9 free gauge fields, 9 free fermions, only the nine masses).</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-table">1. The table</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Case</th>
+<th style="text-align: right;">Gauge fields</th>
+<th style="text-align: right;">Fermion species</th>
+<th>Parameters</th>
+<th>Beta coefficients</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Full QCD+QED</td>
+<td style="text-align: right;">9</td>
+<td style="text-align: right;">9 charged</td>
+<td>12</td>
+<td>$b_0=7$, $b_{\mathrm{em}}=\tfrac{32}{3}$</td>
+</tr>
+<tr>
+<td>Pure Yang–Mills</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">0</td>
+<td>2 ($g_s,\theta$)</td>
+<td>$b_0=11$</td>
+</tr>
+<tr>
+<td>QED case</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">9 charged</td>
+<td>10 ($e$, 9 masses)</td>
+<td>$b_{\mathrm{em}}=\tfrac{32}{3}$ (with $N_c=3$)</td>
+</tr>
+<tr>
+<td>Free layer</td>
+<td style="text-align: right;">9</td>
+<td style="text-align: right;">9 charged</td>
+<td>9 masses</td>
+<td>$0$, $0$</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="2-pure-yangmills">2. Pure Yang–Mills</h3>
+<p>$$
+\mathcal L_{\mathrm{YM}}=-\frac14G^a_{\mu\nu}G^{a\mu\nu}
++\frac{\theta_{\mathrm{QCD}}g_s^2}{32\pi^2}G^a\tilde G^a.
+$$
+No quarks, no photon, no charged leptons; two parameters $g_s,\theta_{\mathrm{QCD}}$. $b_0=\tfrac{11}{3}C_A=11&gt;0$ (maximal asymptotic freedom for $\mathrm{SU}(3)$); confinement with glueballs; $\mathbb Z_3$ deconfinement transition; instantons and theta vacuum; no chiral symmetry or chiral condensate; no axial anomaly (no quarks); $\Lambda_{\mathrm{YM}}$ generated from $g_s$.</p>
+<h3 id="3-the-qed-case">3. The QED case</h3>
+<p>$$
+\mathcal L_{\mathrm{QED}}
+=-\frac14F_{\mu\nu}F^{\mu\nu}
++\sum_{i=1}^9\bar\psi_i(i\gamma^\mu\partial_\mu-eQ_i\gamma^\mu A_\mu-m_i)\psi_i.
+$$
+One photon, nine charged Dirac species (six quark flavours, three charged leptons), ten parameters $e$ and nine masses; no theta (no abelian instantons). Colour may remain as an ungauged $N_c=3$ degeneracy: then $\sum N_cQ_\psi^2=8$ and $b_{\mathrm{em}}=\tfrac{32}{3}$; if quarks are colour singlets ($N_c=1$), the total is $\tfrac{14}{3}$ and $b_{\mathrm{em}}=\tfrac{56}{9}$. Screening, Ward transversality, Euler–Heisenberg below $m_e$, pair plasma at finite $T$; no confinement, no colour interaction, no theta.</p>
+<h3 id="4-the-free-layer">4. The free layer</h3>
+<p>With $g_s=e=0$:
+$$
+\mathcal L_{\mathrm{free}}
+=-\frac14\sum_a(\partial_\mu G^a_\nu-\partial_\nu G^a_\mu)^2
+-\frac14F_{\mu\nu}F^{\mu\nu}
++\sum_{i=1}^9\bar\psi_i(i\gamma^\mu\partial_\mu-m_i)\psi_i.
+$$
+9 massless free vectors (18 states) and 9 massive free Dirac fermions (36 states); only the nine masses are parameters; no interactions, no anomalies, no theta, no confinement, no running. It is the $O(e^0g_s^0)$ benchmark of perturbation theory.</p>
+<h3 id="5-checks">5. Checks</h3>
+<p>Ward identities and transversality in the QED case; pure Yang–Mills has no fermion loops; parameter counts: 2, 10, 9 vs 12 for the full category; the quenched and theta-zero cases complete the set in the companion article.</p>
+<h3 id="6-additional-review-points">6. Additional review points</h3>
+<ul>
+<li>Pure Yang–Mills keeps eight gluons, $g_s$, and theta; it has $b_0=11$ and no fermions or axial anomaly.</li>
+<li>The QED case keeps the photon and all nine charged Dirac species with $e$ and nine masses; the photon self-energy is transverse and there is no confinement.</li>
+<li>The free layer sets both couplings to zero and keeps only the nine masses plus free massless vectors and massive Dirac fields.</li>
+<li>The quenched case removes closed fermion loops, changing beta coefficients and breaking full unitarity; the theta-zero case sets theta to zero.</li>
+<li>Deleting fields differs from taking a coupling to zero; the table records which operation produces each case.</li>
+</ul>
+<h3 id="why-this-article-is-longer-than-a-bare-definition">Why this article is longer than a bare definition</h3>
+<p>The full article tabulates each sub-case with its field content, parameters, beta coefficient, and anomaly inventory, and distinguishes field deletion from coupling limits.</p>
+<h3 id="7-key-checks-and-limits">7. Key checks and limits</h3>
+<p><strong>Derivation snapshot.</strong> The sub-cases are related by two operations: deleting a field row and setting a coupling to zero. Pure Yang–Mills deletes the photon, all nine fermions, and the electric coupling, leaving eight gluons, $g_s$, and theta; its beta coefficient is $b_0=\tfrac{11}{3}C_A=11$ and it has no axial anomaly because no fermion carries chiral charge.</p>
+<p><strong>Counting check.</strong> Pure Yang–Mills: 8 gauge fields, 0 fermions, 2 parameters, $b_0=11$. QED case: 1 gauge field, 9 charged Dirac species, 10 parameters. Free layer: 9 massless vectors, 9 massive Dirac species, 9 masses and no coupling. Quenched: fermion loops removed; theta-zero: theta set to zero.</p>
+<p><strong>Limit check.</strong> Setting $g_s=0$ in the QED case changes nothing about the photon; setting $e=0$ in pure Yang–Mills is the same theory; setting both to zero gives the free layer. Deleting the photon and leptons from the full category gives pure QCD, not pure Yang–Mills, because the quarks remain.</p>
+<p><strong>Place in the category.</strong> The cases are developed in The Pure Yang–Mills Case, The Quantum Electrodynamics Case, The Free Layer, and The Quenched and Theta-Zero Cases. The neighbouring theory map is in The Neighbouring Objects. The parent limits are obtained by setting the other coupling to zero, and the boundary statements above identify which fields and parameters are deleted.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<p>Pure Yang–Mills has eight gluons, no fermions and two parameters, with $b_0=11$, confinement and a theta vacuum. The QED case has one photon and nine charged species, ten parameters, no theta and a positive $b_{\mathrm{em}}$ (with colour multiplicity $N_c=3$ or set to one). The free layer has nine free gauge fields and nine free massive fermions, with only the nine masses as parameters. These sub-cases are obtained by deleting fields and switching off couplings from QCD+QED. The full category combines them with $b_0=7$, $b_{\mathrm{em}}=32/3$ and twelve parameters.</p>
+<h2 id="the-one-sentence-version">The One-Sentence Version</h2>
+<p>Pure Yang–Mills, the QED case and the free layer exhaust the field-deletion limits of QCD+QED, with parameter counts 2, 10 and 9 respectively.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<p>The detailed glueball and deconfinement discussion, the Euler–Heisenberg and positronium remarks, the full free-layer state count derivation, and the table notes on the quenched/theta-zero cases are compressed. The full article gives the checks.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

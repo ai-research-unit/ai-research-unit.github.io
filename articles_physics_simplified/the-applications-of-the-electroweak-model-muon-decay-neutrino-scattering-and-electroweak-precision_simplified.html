@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Applications of the Electroweak Model: Muon Decay, Neutrino Scattering and Electroweak Precision__ (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. Muon decay fixes and; neutrino scattering measures through and exchange; precision observables test, and, with colour factor three on quarks and no…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-applications-of-the-electroweak-model-muon-decay-neutrino-scattering-and-electroweak-precision-simplified"><strong>The Applications of the Electroweak Model: Muon Decay, Neutrino Scattering and Electroweak Precision</strong> (simplified)</h1>
+<p>----&gt; <a href="../articles_physics/the-applications-of-the-electroweak-model-muon-decay-neutrino-scattering-and-electroweak-precision.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> Muon decay fixes $G_F/\sqrt2=g^2/(8M_W^2)=1/(2v^2)$ and $\Gamma_\mu=G_F^2m_\mu^5/(192\pi^3)$; neutrino scattering measures $\sin^2\theta_W$ through $Z$ and $W$ exchange; precision observables test $M_W=gv/2$, $M_Z=M_W/\cos\theta_W$ and $\rho=1$, with colour factor three on quarks and no colour exchange.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<ol>
+<li><strong>Muon decay:</strong> low-energy $W$ exchange gives the Fermi contact interaction with $G_F/\sqrt2=g^2/(8M_W^2)=1/(2v^2)$ and $\Gamma_\mu=G_F^2m_\mu^5/(192\pi^3)$; hence $v\approx246.22\ \mathrm{GeV}$.</li>
+<li><strong>Neutrino scattering:</strong> $\nu_\mu e$ proceeds through $Z$ exchange with $g_L=-1/2+s_W^2$, $g_R=s_W^2$; $\nu_e e$ adds a $W$ graph; cross-section ratios measure $\sin^2\theta_W$.</li>
+<li><strong>Quarks:</strong> quark currents carry colour multiplicity three, which multiplies rates; there is no colour exchange and no strong correction.</li>
+<li><strong>Precision relations:</strong> $M_W=gv/2$, $M_Z=M_W/\cos\theta_W$, $\alpha=g^2\sin^2\theta_W/(4\pi)$; inputs $(\alpha,M_Z,G_F)$ predict tree-level $M_W$ and $\sin^2\theta_W$.</li>
+<li><strong>Z widths:</strong> invisible width counts three massless neutrinos; hadronic width has colour factor three and no $\alpha_s$.</li>
+</ol>
+<h2 id="preserved-numbers-and-qualifications">Preserved Numbers and Qualifications</h2>
+<p>$G_F\approx1.1663788\times10^{-5}\ \mathrm{GeV}^{-2}$, $v\approx246.22\ \mathrm{GeV}$; measured $M_W\approx80.369\ \mathrm{GeV}$, $M_Z\approx91.188\ \mathrm{GeV}$, $\sin^2\theta_W\approx0.23122$, $\alpha\approx1/137.036$. Tree-level $\rho=1$; loop corrections are treated in the precision-fit article.</p>
+<h2 id="worked-numbers-and-relations">Worked Numbers and Relations</h2>
+<p>The following relations are the exact ones preserved from the full article; they introduce no new claim and no rounded value.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>relation</th>
+<th>content</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>gauge content</td>
+<td>four connections $W^1,W^2,W^3,B$; twelve species; one doublet</td>
+</tr>
+<tr>
+<td>colour</td>
+<td>multiplicity $3$ on quark sums only; no colour connection</td>
+</tr>
+<tr>
+<td>parameter count</td>
+<td>$17=4+9+4$ in the broken basis</td>
+</tr>
+<tr>
+<td>Muon decay: $\Gamma_\mu=G_F^2m_\mu^5/(192\pi^3)$; $G_F/\sqrt2=g^2/(8M_W^2)=1/(2v^2)$.</td>
+<td>preserved relation</td>
+</tr>
+<tr>
+<td>Neutrino scattering: $Z$ and $W$ exchange, $g_L=-1/2+s_W^2$, $g_R=s_W^2$ for the electron; $\nu_\mu e$ has no charged-current graph.</td>
+<td>preserved relation</td>
+</tr>
+<tr>
+<td>Quark currents carry factor $3$; no colour exchange or QCD correction.</td>
+<td>preserved relation</td>
+</tr>
+</tbody>
+</table></div>
+<p>The qualifications are the same as in the full article: colour is not gauged, the dimension-four cut excludes higher-dimensional operators, the Standard Model parent is not edited, and the numerical values of the parameters are inputs rather than predictions.</p>
+<p>Kept in plain words, the content of this simplified article is the statement named in the title, with the same four connections, twelve species, one doublet, colour multiplicity three on quarks and seventeen parameters. The central relation, the counting of fields, and the deletion of the colour sector are stated once above and are not enlarged by the simplification. No new example, analogy or numerical claim is added here.</p>
+<p>For a check of the direction of the statements, read the full article's Calculation and Checks sections: the simplified version preserves the claim, the load-bearing ideas, the numbers and the qualifications, while omitting the explicit intermediate algebra, the longer tables and the cross-links. Where a symbol appeared in the full article, its plain-language gloss is the one given at first use above.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<p>Muon decay determines the Fermi constant from the $W$-exchange contact limit. Neutrino–electron scattering measures $\sin^2\theta_W$ through neutral- and charged-current interference. Precision inputs $(\alpha,M_Z,G_F)$ predict the tree-level vector masses and mixing angle. Quark rates carry colour multiplicity three without any colour exchange. The invisible $Z$ width counts the three massless neutrinos.</p>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>Muon decay fixes $G_F$ and $v$, neutrino scattering measures $\sin^2\theta_W$, and precision observables test the tree-level $W/Z$ mass relations with colour multiplicity three on quarks and no colour exchange.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<p>It omits the explicit neutrino-scattering formulas, the Fermi-Lagrangian derivation, the detailed electroweak precision-fit procedure, the measured-value comparisons, and the cross-links to the effective-theory, tree-amplitude and precision-fit articles.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

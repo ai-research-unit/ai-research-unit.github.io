@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Neighbouring Objects of the Bosonic Electroweak Model: Electroweak Model, Charged Proca and the Higgs Sector__ (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The bosonic electroweak model is bordered by the full Electroweak Model (adds spin-half, Yukawa and mixing; parameters), the charged Proca case…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-neighbouring-objects-of-the-bosonic-electroweak-model-electroweak-model-charged-proca-and-the-higgs-sector-simplified"><strong>The Neighbouring Objects of the Bosonic Electroweak Model: Electroweak Model, Charged Proca and the Higgs Sector</strong> (simplified)</h1>
+<p>----&gt; <a href="../articles_physics/the-neighbouring-objects-of-the-bosonic-electroweak-model-electroweak-model-charged-proca-and-the-higgs-sector.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The bosonic electroweak model is bordered by the full Electroweak Model (adds spin-half, Yukawa and mixing; $17$ parameters), the charged Proca case (keeps $W^\pm$ and photon, deletes $Z$ and scalar; $2$ parameters, cutoff theory), and the Higgs sector (one real scalar, no gauge fields; $2$ parameters).</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<ol>
+<li><strong>Electroweak Model.</strong> Same gauge fields and doublet plus twelve spin-half species, Yukawa matrices, nine masses, four CKM parameters: $17$ parameters; anomaly cancellation non-empty.</li>
+<li><strong>Bosonic electroweak.</strong> The parent with spin-half, Yukawa, mixing and colour multiplicity deleted: $4$ parameters, empty anomaly sums.</li>
+<li><strong>Charged Proca.</strong> Keeps $W^\pm,A$, deletes $Z$ and scalar; $e,M_W$; Proca mass breaks gauge invariance; unitarity fails above $M_W$, cutoff theory.</li>
+<li><strong>Higgs sector.</strong> One real scalar with $m_h,v$ (or $m_h,\lambda$), no gauge fields; renormalisable.</li>
+<li><strong>Lattice of deletions.</strong> Each boundary deletes rows of the dimension-four density; only the parent adds spin-half and colour fields.</li>
+</ol>
+<h2 id="preserved-numbers-and-qualifications">Preserved Numbers and Qualifications</h2>
+<p>The charged Proca case is not a complete quantum theory. The Standard Model remains intact as the parent; this category does not alter it.</p>
+<p>The neighbours form a small deletion lattice around the bosonic electroweak model (four parameters: $g,g_{\mathrm Y},v,m_h$). The parent Electroweak Model has the same gauge group and doublet plus twelve spin-half species, Yukawa matrices, fermion masses, CKM mixing, colour multiplicity three and QCD, with $17$ parameters ($4$ bosonic $+9$ masses $+4$ CKM) and non-empty anomaly sums; deleting the spin-half, Yukawa, mixing and colour rows leaves the bosonic model with four parameters and empty anomaly sums. The charged Proca case keeps $W^\pm$ coupled to the photon, deletes the $Z$, scalar doublet and Higgs, and has two parameters $e,M_W$; its explicit mass term breaks gauge invariance, its longitudinal mode has no Goldstone partner, tree unitarity fails above $M_W$, and it is a cutoff effective theory rather than a complete renormalisable one. The Higgs sector keeps one real scalar with two parameters $m_h,v$ (or $m_h,\lambda$), has no gauge fields, Goldstones, spin-half or colour fields, is renormalisable and has a bounded potential for $\lambda&gt;0$. Every neighbour is obtained by deleting rows of the dimension-four density; no neighbour adds colour or spin-half fields except the parent Electroweak Model. The complete Standard Model Lagrangian remains intact as the parent and is not modified by this category.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<p>The bosonic electroweak model is the Electroweak Model with spin-half fields, Yukawa couplings, mixing and colour multiplicity removed. It has four parameters and sits between the full Electroweak Model with seventeen parameters and two smaller cases. The charged Proca case keeps $W^\pm$ and the photon, deletes the $Z$ and scalar, and requires a cutoff. The Higgs sector keeps one real scalar with no gauge fields and is renormalisable. Each neighbour is a deletion or restoration of rows of the dimension-four density.</p>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The bosonic electroweak model is bordered by the seventeen-parameter Electroweak Model, the non-renormalisable charged Proca case with $W^\pm$ and photon, and the two-parameter Higgs sector with one real scalar.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<p>The explicit complete Lagrangians of the neighbours, the Proca unitarity argument and the anomaly cancellation details.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

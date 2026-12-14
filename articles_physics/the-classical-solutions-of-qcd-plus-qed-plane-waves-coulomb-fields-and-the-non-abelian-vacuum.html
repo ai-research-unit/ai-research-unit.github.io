@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Classical Solutions of QCD+QED: Plane Waves, Coulomb Fields and the Non-Abelian Vacuum — Biquaternion Universe</title>
+  <meta name="description" content="The claim. The classical solutions of QCD+QED split by gauge factor. The photon factor has free plane waves and Coulomb fields, and its vacuum is unique.…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-classical-solutions-of-qcdqed-plane-waves-coulomb-fields-and-the-non-abelian-vacuum"><strong>The Classical Solutions of QCD+QED: Plane Waves, Coulomb Fields and the Non-Abelian Vacuum</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-classical-solutions-of-qcd-plus-qed-plane-waves-coulomb-fields-and-the-non-abelian-vacuum_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The claim.</strong> The classical solutions of QCD+QED split by gauge factor. The photon factor has free plane waves and Coulomb fields, and its vacuum is unique. The colour factor has free plane waves and Coulomb exchanges in the weak-field regime, but its vacuum is not unique: gauge-equivalent pure-gauge configurations are labelled by a winding number, and instantons tunnel between them. This non-uniqueness is the classical seed of the theta vacuum.</p>
+<p><strong>The one-line statement.</strong> Plane waves for both factors, $1/r$ Coulomb fields for electric charge, and a periodic non-abelian vacuum structure for the colour factor that the abelian factor does not possess.</p>
+<p><strong>Where this sits.</strong> This is the solution catalogue companion to <a href="the-solutions-of-qcd-plus-qed-instantons-the-theta-vacuum-and-the-coulomb-field.html">The Solutions of QCD+QED: Instantons, the Theta Vacuum and the Coulomb Field</a>. It expands the classical side of <a href="the-field-equation-of-qcd-plus-qed-yang-mills-with-a-colour-current-and-maxwell-with-an-electric-current.html">The Field Equation of QCD+QED</a> and cites the QCD parent for the vacuum classification.</p>
+<h2 id="free-plane-waves">Free Plane Waves</h2>
+<p><strong>Photon.</strong> For $F_{\mu\nu}=\partial_\mu A_\nu-\partial_\nu A_\mu$, the free equation $\partial_\mu F^{\mu\nu}=0$ in Lorenz gauge $\partial_\mu A^\mu=0$ is $\Box A^\mu=0$. A plane wave is
+$$
+A_\mu(x)=\epsilon_\mu(\mathbf k)e^{-i\omega t+i\mathbf k\cdot\mathbf x}+\text{c.c.},\qquad \omega=|\mathbf k|,\qquad k^\mu\epsilon_\mu=0,
+$$
+with two independent transverse polarisations. The photon is exactly free in the Maxwell sector.</p>
+<p><strong>Gluon.</strong> For the colour sector, the vacuum $G^a_\mu=0$ solutions of $D_\mu G^{a\mu\nu}=0$ linearised around zero are eight copies of the Maxwell plane wave:
+$$
+G^a_\mu(x)=\epsilon^a_\mu(\mathbf k)e^{-i\omega t+i\mathbf k\cdot\mathbf x}+\text{c.c.},\qquad \omega=|\mathbf k|,\qquad k^\mu\epsilon^a_\mu=0.
+$$
+Each adjoint colour label $a=1,\dots,8$ carries two polarisations, giving sixteen states. At finite amplitude the non-abelian term $g_sf^{abc}G^bG^c$ makes the superposition nonlinear: two plane waves do not simply add. Plane waves are exact solutions only in the linearised (weak-field) limit or for special polarisations that make the commutator vanish (e.g. a single plane wave with a fixed colour direction).</p>
+<p><strong>Why linear superposition differs.</strong> Maxwell's equation is linear in $A$, so arbitrary superpositions of photon plane waves solve it. The colour equation is nonlinear, so arbitrary superpositions of gluon plane waves do not; the nonlinearity is the same term that gives the three- and four-gluon vertices.</p>
+<h2 id="coulomb-fields">Coulomb Fields</h2>
+<p><strong>Electric Coulomb field.</strong> For a static point charge $Q_{\mathrm{tot}}$ at the origin, solving $\partial_\mu F^{\mu\nu}=eJ^\nu_{\mathrm{em}}$ with $J^0=Q_{\mathrm{tot}}\delta^3(\mathbf x)$ gives
+$$
+A_0(r)=\frac{eQ_{\mathrm{tot}}}{4\pi r},\qquad A_i=0,\qquad \mathbf E=\frac{eQ_{\mathrm{tot}}}{4\pi r^2}\hat{\mathbf r},\qquad \mathbf B=0.
+$$
+The total charge of a composite state is the sum $Q_{\mathrm{tot}}=\sum_i Q_i$ of its charged constituents, so a proton has charge $+1$, a neutron $0$, a quark $+\tfrac23$ or $-\tfrac13$, and a charged lepton $-1$.</p>
+<p><strong>Colour Coulomb field.</strong> Linearising the Yang–Mills equation around a static colour source $J^{a0}=\sum_i Q_i^a\delta^3(\mathbf x-\mathbf x_i)$ gives an octet potential $G^{a}_0(r)\propto g_s Q^a/(4\pi r)$. Between a quark and an antiquark in a colour-singlet state the exchange potential is
+$$
+V_{q\bar q}(r)=-\frac{C_F\alpha_s}{r},\qquad C_F=\frac43,\qquad \alpha_s=\frac{g_s^2}{4\pi},
+$$
+the perturbative colour-Coulomb potential. Between two quarks in a colour-octet state the colour factor is positive, giving repulsion in the relevant channel; the general colour dependence is through the quadratic Casimir of the pair, treated in <a href="the-colour-coulomb-potential-at-n-3-c-f-4-3-and-the-octet-repulsion.html">The Colour–Coulomb Potential at N=3</a>.</p>
+<p><strong>Why the colour potential is only perturbative.</strong> At large separation the nonlinear self-interaction produces confinement rather than a $1/r$ tail; the $1/r$ form is the one-gluon-exchange approximation valid at short distance. The electric Coulomb field suffers no such modification because the photon has no self-interaction and electric charges are not confined.</p>
+<p><strong>No magnetic monopole solution.</strong> The Maxwell equation has no magnetic source term, so there is no magnetically charged solution. In the colour sector, a 't Hooft–Polyakov monopole would require an adjoint scalar field in a Higgs phase; the category has no scalar, so no such classical soliton exists. There is also no scalar lump or scalar Q-ball.</p>
+<h2 id="gauge-transformations-and-the-non-abelian-vacuum">Gauge Transformations and the Non-Abelian Vacuum</h2>
+<p><strong>Pure gauge configurations.</strong> For either factor, setting the curvature to zero gives a pure gauge connection:
+$$
+G^a_\mu=0 \quad\text{or}\quad G_\mu=\frac{i}{g_s}U^{-1}\partial_\mu U,
+\qquad
+F_{\mu\nu}=0.
+$$
+For the abelian factor $U=e^{-ie\alpha(x)}$ is a phase and the pure-gauge configurations are all continuously connected to $A_\mu=0$ on $\mathbb R^4$ (the abelian bundle is trivial). For the colour factor, a gauge transformation $U(\mathbf x)$ that tends to a constant at spatial infinity carries a winding number
+$$
+n[U]=\frac{1}{24\pi^2}\int\mathrm d^3x\,\varepsilon_{ijk}\,\mathrm{Tr}\big[(U^{-1}\partial_iU)(U^{-1}\partial_jU)(U^{-1}\partial_kU)\big]\in\mathbb Z.
+$$
+Gauge transformations with different $n$ cannot be continuously deformed into one another without leaving the set of vacuum configurations.</p>
+<p><strong>The $n$ vacua.</strong> The classical colour vacuum is therefore a set of copies $|n\rangle$, one per winding number, separated by energy barriers. A Euclidean instanton (of the previous article) is a finite-action configuration that interpolates from $|n\rangle$ at $t=-\infty$ to $|n+1\rangle$ at $t=+\infty$; its action is $8\pi^2/g_s^2$. The true quantum vacuum is the theta superposition
+$$
+|\theta_{\mathrm{QCD}}\rangle=\sum_{n\in\mathbb Z}e^{in\theta_{\mathrm{QCD}}}|n\rangle.
+$$
+The abelian factor has no analogous winding sectors on $\mathbb R^4$; its vacuum is unique and there is no $\theta_{\mathrm{em}}$.</p>
+<p><strong>Gribov copies.</strong> For large gauge fields the Coulomb-gauge condition can have multiple solutions (Gribov copies). This is a non-perturbative issue of the colour factor, absent in the abelian factor. It is not visible in the weak-coupling expansion used in the loop articles, and it is mentioned here only to mark the boundary of the classical count.</p>
+<h2 id="the-classical-solution-table">The Classical Solution Table</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Sector</th>
+<th>Configuration</th>
+<th>Equation</th>
+<th>Notes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>photon</td>
+<td>free plane wave</td>
+<td>$\Box A^\mu=0$</td>
+<td>two polarisations</td>
+</tr>
+<tr>
+<td>photon</td>
+<td>Coulomb field</td>
+<td>$\partial_\mu F^{\mu\nu}=eJ^\nu$</td>
+<td>$A_0=eQ/(4\pi r)$</td>
+</tr>
+<tr>
+<td>photon</td>
+<td>pure gauge $A=e^{-1}\partial\alpha$</td>
+<td>$F=0$</td>
+<td>all connected to $A=0$</td>
+</tr>
+<tr>
+<td>colour</td>
+<td>linearised plane wave</td>
+<td>$D_\mu G^{a\mu\nu}=0$</td>
+<td>eight colours, sixteen states</td>
+</tr>
+<tr>
+<td>colour</td>
+<td>perturbative colour Coulomb</td>
+<td>linearised YM</td>
+<td>$V_{q\bar q}=-C_F\alpha_s/r$</td>
+</tr>
+<tr>
+<td>colour</td>
+<td>pure gauge $G=\frac{i}{g_s}U^{-1}\partial U$</td>
+<td>$G^a_{\mu\nu}=0$</td>
+<td>winding number $n\in\mathbb Z$</td>
+</tr>
+<tr>
+<td>colour</td>
+<td>instanton</td>
+<td>Euclidean YM</td>
+<td>tunnels $n\to n+1$</td>
+</tr>
+<tr>
+<td>both</td>
+<td>point-charge self-field</td>
+<td>Gauss law</td>
+<td>unscreened electric, confined colour</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="checks">Checks</h2>
+<p><strong>Plane-wave dispersion.</strong> Both massless factors obey $\omega=|\mathbf k|$; the two transverse polarisations follow from the Lorenz condition. No longitudinal physical mode exists.</p>
+<p><strong>Coulomb normalisation.</strong> $\nabla^2(1/r)=-4\pi\delta^3(\mathbf r)$ gives the point-charge Maxwell equation with source $eQ_{\mathrm{tot}}$.</p>
+<p><strong>Winding-number integrality.</strong> The trace integral is an integer for any map $S^3\to\mathrm{SU}(3)$; for $\mathrm{U}(1)$ it vanishes because the bundle on $\mathbb R^4$ is trivial.</p>
+<p><strong>Absence checks.</strong> No scalar soliton, no monopole, no photon instanton, no weak or neutrino solution.</p>
+<h2 id="summary">Summary</h2>
+<p>The classical solutions of QCD+QED are plane waves for the photon and (linearised) for the gluon, Coulomb fields for electric charge with $A_0=eQ/(4\pi r)$, and a perturbative colour-Coulomb exchange in the colour sector. The colour vacuum is not unique: pure-gauge configurations carry an integer winding number, instantons tunnel between them, and the theta vacuum superposes the sectors. The abelian factor has a unique vacuum and no theta angle, no instanton and no monopole; the absence of a scalar removes scalar solitons from both factors.</p>
+<h2 id="extended-review-derivation-limits-and-consistency">Extended Review: Derivation, Limits, and Consistency</h2>
+<p>The classical solutions are plane waves of the free gauge fields, Coulomb fields of static electric charges, and the non-abelian vacuum with its theta sectors. The photon is linear and supports ordinary plane waves; the gluon is nonlinear, so its plane-wave superposition is not a solution except in the weak-field limit.</p>
+<p>The classical analysis begins by varying the density with respect to the independent connection fields and the fermion fields. Varying with respect to the gluon potential produces the Yang–Mills equation with a colour current; varying with respect to the photon potential produces Maxwell's equation with an electric current. The colour current is $g_s\bar q\gamma^\mu T^a q$, while the electric current contains both quark and lepton contributions, $e\sum_f Q_f\bar q_f\gamma^\mu q_f+e\sum_\alpha Q_\alpha\bar\ell_\alpha\gamma^\mu\ell_\alpha$. The fermion equation is the covariant Dirac equation with both connections. Because the colour group is non-abelian, the gluon equation is nonlinear; because the abelian group is not, Maxwell's equation is linear in the photon field apart from its sources.</p>
+<p>The Bianchi identity $D_\mu\tilde G^{a\mu\nu}=0$ is an identity of the curvature, not an equation of motion. The electric Bianchi identity $\partial_\mu\tilde F^{\mu\nu}=0$ similarly follows from the definition of $F_{\mu\nu}$. Taking the divergence of the Yang–Mills equation mixes the colour current with the commutator of the potential and the field strength, so its conservation law is covariant rather than ordinary; taking the divergence of Maxwell's equation gives ordinary conservation of the total electric current because the photon has no self-coupling. The two conservation equations are independent and reflect the two gauge factors.</p>
+<p>Boundary terms and the theta angle require separate treatment. At the classical level $G\tilde G$ is a total derivative, so it changes the action only by a boundary term and does not alter the local field equations for variations that vanish at infinity. It nevertheless contributes to the value of the action on topological sectors and therefore to the phase of a quantum configuration. The classical article must state both facts: theta is invisible in the local equations of motion, and theta is not a redundant parameter of the quantum theory. For the abelian field $F\tilde F$ is also a total derivative, but there is no instanton sector and no physical angle in the QED limit.</p>
+<p>Plane-wave and Coulomb solutions illustrate the different characters of the two sectors. In the free limit the photon has two transverse polarisations, while the gluon has two transverse polarisations for each of eight colour directions. Around a weakly coupled Coulomb source the photon field is the standard $1/r$ potential; the colour field is not an abelian copy because the gluon self-coupling rearranges the nonlinear solution. At short distances asymptotic freedom makes the colour potential Coulomb-like with colour factor $C_F=4/3$ or $C_A=3$; at long distances the perturbative solution ceases to describe confinement. The article keeps these regimes distinct and does not import a linear confining term into the fundamental equations.</p>
+<p>The classical equations are best read in pairs: the colour equation is nonlinear and covariant, while the electromagnetic equation is linear and supplies a long-range field. The quark and lepton equations are the same Dirac equation with different connections, so the coupling of matter to the two gauge fields is fixed by the same minimal-coupling prescription. The stress tensor obtained by varying the action with respect to the metric is the sum of the gauge-field stress tensors and the fermion stress tensors; each piece is separately conserved only when its own current is conserved, while the total is conserved identically. Boundary terms in the action change the canonical charges but not the local equations, which is why the theta term can be a total derivative and still label a distinct quantum vacuum.</p>
+<p>A subtlety in the classical analysis is the difference between the colour current and the electric current. The colour current carries an adjoint index and is covariantly conserved; its conservation law contains a term with the gluon potential because the colour group is non-abelian. The electric current is a colour singlet and is ordinarily conserved because the photon has no self-interaction. When quarks are present, the same quark field contributes to both currents, so the two conservation laws are not independent at the level of the fermion equations: they are two faces of the same covariant Dirac equation. This coupling is the classical origin of mixed loop contributions such as quark loops with both gluon and photon external legs.</p>
+<p>In the free limit the photon satisfies $\partial^2A_\nu-\partial_\nu\partial^\mu A_\mu=0$, which in Lorenz gauge reduces to $\partial^2A_\nu=0$ with two transverse polarisations. The gluon in the free limit satisfies the same wave equation for each colour component, but the non-abelian self-coupling makes the full equation nonlinear: a sum of plane waves is not a solution because the quadratic and cubic terms generate new harmonics. A single plane wave with fixed colour direction can be a solution only when the polarisation and colour vectors commute, which is a special abelian-like configuration; in general the nonlinear terms act. The vacuum solution $G^a_\mu=0$ and $A_\mu=0$ is unique up to gauge transformations; in the colour sector there are additionally topological vacua labelled by theta and instanton number, and the true vacuum is a superposition of them. The Coulomb solution of the photon with a static charge is $A_0=Q/(4\pi r)$; the colour analogue around a static source is not simply abelian because of the nonlinear self-interaction, and at long distances confinement replaces it. The plane-wave and Coulomb examples therefore show the difference between a linear abelian theory and a nonlinear non-abelian theory even before quantisation.</p>
+<h3 id="consistency-audit">Consistency Audit</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Check</th>
+<th>What is verified</th>
+<th>Result in this article</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Field content</td>
+<td>gauge fields, fermion species, colour and charge assignments</td>
+<td>nine gauge fields (eight gluons, one photon) and nine charged Dirac species; discrete colour and charge data as stated above</td>
+</tr>
+<tr>
+<td>Parameter count</td>
+<td>couplings, masses, angle; no derived scale counted</td>
+<td>twelve continuous parameters: $g_s$, $e$, nine masses, and $\theta_{\mathrm{QCD}}$</td>
+</tr>
+<tr>
+<td>Gauge invariance</td>
+<td>curvature squares, covariant Dirac terms, mass terms, theta term</td>
+<td>every retained term is invariant under $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{\mathrm{em}}$</td>
+</tr>
+<tr>
+<td>Limits</td>
+<td>$g_s\to0$, $e\to0$, both to zero; QCD and QED parents</td>
+<td>reduce to the stated parent or particular case</td>
+</tr>
+<tr>
+<td>Forbidden content</td>
+<td>weak bosons, scalar doublet, Yukawa terms, neutrinos, flavour mixing</td>
+<td>absent except in statements of what is deleted</td>
+</tr>
+<tr>
+<td>Quantum checks</td>
+<td>vector anomalies, axial anomaly, beta signs, Ward/Slavnov–Taylor identities</td>
+<td>vector anomalies cancel; axial anomaly remains; signs as stated</td>
+</tr>
+</tbody>
+</table></div>
+<p>The zero-coupling limits test the equations directly. Setting $g_s=0$ turns the Yang–Mills equation into eight copies of Maxwell's equation with colour-current sources that decouple from the photon; setting $e=0$ leaves the Yang–Mills equation with only the colour current and the Dirac equation with only the colour connection. Setting both couplings to zero leaves the free Dirac and wave equations, whose solutions are plane waves and Coulomb scattering states. The theta term decouples with $g_s^2$ and is absent from the free equations, as required by its total-derivative form.</p>
+<p>A second check is current conservation and its anomalous exception. The vector colour current and the total electric current are conserved by the equations of motion. The axial currents are not conserved in the quantum theory: their divergence contains the gauge-field terms of the Adler–Bell–Jackiw anomaly. At the classical level axial-current conservation is broken by the fermion masses; at one loop the anomaly adds $G\tilde G$ and $F\tilde F$ terms with coefficients proportional to the number and charges of the retained species.</p>
+<p>The third check is dimensional and covariance. The density has mass dimension four; $G^a_{\mu\nu}$ and $F_{\mu\nu}$ have dimension two; the couplings are dimensionless; the nine masses and $\Lambda_{\mathrm{QCD}}$ have dimension one. The equations are covariant under general coordinate changes and the two gauge groups, and the stress tensor is conserved. No dimensionful coupling or gauge-field mass is introduced, so the classical theory has exactly the two dimensionless couplings, the nine masses, and the dimensionless theta angle allowed by the field content.</p>
+<h3 id="worked-checks-and-exercises">Worked Checks and Exercises</h3>
+<ol>
+<li><strong>Counting check.</strong> The free photon has two transverse plane-wave polarisations; each of the eight gluon colour components also has two in the free limit, but the interacting gluon equation is nonlinear and does not superpose plane waves. Reproduce the count from the terms displayed in the article and explain why the derived scale $\Lambda_{\mathrm{QCD}}$, the group constant $N_c=3$, and the normalisation constants are not parameters.</li>
+<li><strong>Limit check.</strong> Set $g_s=0$: the gluon equation linearises into eight abelian copies and plane waves superpose. Set $e=0$: the Coulomb field disappears and only the colour non-abelian solutions remain. Identify which terms disappear and which discrete labels remain, then compare with the corresponding QCD, QED, or free-layer article.</li>
+<li><strong>Boundary and review check.</strong> Verify that no retained equation contains a scalar, weak boson, neutrino, Yukawa, or flavour-mixing entry. If a sentence mentions such an object, it must be stating only what is deleted or comparing with the Standard Model parent.</li>
+</ol>
+<h3 id="relation-to-the-rest-of-the-category">Relation to the Rest of the Category</h3>
+<p>The solutions are classified after <a href="the-solutions-of-qcd-plus-qed-instantons-the-theta-vacuum-and-the-coulomb-field.html">The Solutions of QCD+QED</a> and before <a href="the-applications-of-qcd-plus-qed-the-parton-model-jets-and-hadron-structure.html">The Applications of QCD+QED</a>. The non-relativistic Coulomb corner is in <a href="the-non-relativistic-corner-of-qcd-plus-qed-colour-coulomb-positronium-and-the-integrated-out-positron.html">The Non-Relativistic Corner</a>.</p>
+<p>The review standard for this article is agreement with the two parent descriptions: <a href="../physics.html#biquaternion-universe-quantum-chromodynamics-qcd">the QCD category</a> and <a href="../physics.html#biquaternion-universe-quantum-electrodynamics-qed">the QED category</a>, together with the full Standard Model comparison in <a href="../articles_physics/the-complete-lagrangian-density-of-the-standard-model.html">The Complete Lagrangian Density of the Standard Model</a>. The article is complete when every displayed equation is fixed by those definitions, every number is either derived or clearly labelled as an input or a corner approximation, and every cross-link points to an existing article in the corpus.</p>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-solutions-of-qcd-plus-qed-instantons-the-theta-vacuum-and-the-coulomb-field.html">The Solutions of QCD+QED</a> — instantons and the theta vacuum in detail.</li>
+<li><a href="../articles_physics/the-solutions-of-qcd-instantons-the-theta-vacuum-and-the-solitons.html">The Solutions of QCD: Instantons, the Theta Vacuum and the Solitons</a> — the colour-parent classification.</li>
+<li><a href="the-field-equation-of-qcd-plus-qed-yang-mills-with-a-colour-current-and-maxwell-with-an-electric-current.html">The Field Equation of QCD+QED</a> — the equations solved.</li>
+<li><a href="../articles_physics/the-solutions-of-qcd-instantons-the-theta-vacuum-and-the-solitons.html">The Non-Abelian Vacuum</a> — the parent vacuum discussion.</li>
+<li><a href="the-colour-coulomb-potential-at-n-3-c-f-4-3-and-the-octet-repulsion.html">The Colour–Coulomb Potential at N=3</a> — the colour potential.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

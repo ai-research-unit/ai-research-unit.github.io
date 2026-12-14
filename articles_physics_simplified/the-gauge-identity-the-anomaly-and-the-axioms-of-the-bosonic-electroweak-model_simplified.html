@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Gauge Identity, the Anomaly and the Axioms of the Bosonic Electroweak Model__ (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The bosonic electroweak model is defined by four connections, one scalar doublet, dimension-four locality and four parameters; the Slavnov–Taylor…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-gauge-identity-the-anomaly-and-the-axioms-of-the-bosonic-electroweak-model-simplified"><strong>The Gauge Identity, the Anomaly and the Axioms of the Bosonic Electroweak Model</strong> (simplified)</h1>
+<p>----&gt; <a href="../articles_physics/the-gauge-identity-the-anomaly-and-the-axioms-of-the-bosonic-electroweak-model.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The bosonic electroweak model is defined by four $\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$ connections, one scalar doublet, dimension-four locality and four parameters; the Slavnov–Taylor identity holds and the perturbative gauge anomaly vanishes identically because there are no chiral spin-half fields.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<ol>
+<li><strong>Content and parameters.</strong> Four connections, one doublet $Y=1/2$, local terms of dimension $\le4$, four parameters.</li>
+<li><strong>Gauge identity.</strong> $\mathcal S(\Gamma)=0$ constrains counterterms and makes physical amplitudes $\zeta$-independent.</li>
+<li><strong>No anomaly.</strong> The anomaly triangle sums are empty because there are no chiral spin-half fields; no hypercharge cancellation condition arises.</li>
+<li><strong>Topology.</strong> The sphaleron winding is bosonic; there is no $\theta$ term and no fermion-number current to violate.</li>
+<li><strong>Absences.</strong> No colour connection, ghost, theta term, colour anomaly, Yukawa coupling, mixing matrix or fermion mass.</li>
+</ol>
+<h2 id="preserved-numbers-and-qualifications">Preserved Numbers and Qualifications</h2>
+<p>The sphaleron exists as a classical saddle but carries no fermion-number anomaly. The doublet hypercharge is fixed by $Q=T_3+Y$ and the breaking pattern, not by an anomaly sum.</p>
+<p>The axioms are $\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$ with four connections; one complex scalar doublet with $Y=1/2$; local Hermitian operators of dimension at most four; four parameters $(g,g_{\mathrm Y},v,m_h)$ or $(g,g_{\mathrm Y},\mu^2,\lambda)$; no spin-half fields and no colour group. The Slavnov–Taylor identity $\mathcal S(\Gamma)=0$ holds, the BRST charge is nilpotent, the physical Hilbert space is its ghost-number-zero cohomology, counterterms are gauge invariant, and physical amplitudes are independent of the gauge parameter $\xi$. The perturbative gauge anomaly is a local dimension-four polynomial with coefficients given by triangle sums over chiral spin-half fields; with none present all coefficients vanish identically, no hypercharge cancellation condition is imposed, and the Witten global $\mathrm{SU}(2)$ anomaly is absent because there are zero chiral doublets. Consequences include a massless photon protected by the unbroken $\mathrm{U}(1)_{\mathrm{em}}$, $M_W=gv/2$, $M_Z=\sqrt{g^2+g_{\mathrm Y}^2}v/2$, $\rho=1$, twelve physical states, gauge self-interactions fixed by the two couplings, Higgs couplings fixed by $m_h$ and $v$, and a stable one-loop potential without a top loop. The sphaleron winding remains a bosonic topological saddle but carries no fermion number because no baryon or lepton current exists. There is no colour anomaly, colour theta term or colour instanton.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<p>The bosonic electroweak model has four $\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$ connections, one scalar doublet and four parameters. Its gauge-fixed quantum theory satisfies the Slavnov–Taylor identity. The perturbative gauge anomaly vanishes identically because there are no chiral spin-half fields. The sphaleron is a bosonic winding saddle with no fermion-number violation. There is no colour or theta sector and no fermion mass or mixing.</p>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The bosonic electroweak model satisfies the gauge identity with an identically vanishing anomaly, four parameters and a bosonic sphaleron carrying no fermion-number violation.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<p>The explicit BRST transformations, the anomaly triangle calculation and the counterterm discussion.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

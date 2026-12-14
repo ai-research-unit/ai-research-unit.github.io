@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Neighbouring Objects of the Bosonic Electroweak Model: Electroweak Model, Charged Proca and the Higgs Sector — Biquaternion Universe</title>
+  <meta name="description" content="We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-neighbouring-objects-of-the-bosonic-electroweak-model-electroweak-model-charged-proca-and-the-higgs-sector"><strong>The Neighbouring Objects of the Bosonic Electroweak Model: Electroweak Model, Charged Proca and the Higgs Sector</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-neighbouring-objects-of-the-bosonic-electroweak-model-electroweak-model-charged-proca-and-the-higgs-sector_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<p>We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives. The only gauge group is $\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$ with one scalar doublet; all fields in this category are bosonic.</p>
+<h2 id="introduction">Introduction</h2>
+<p><strong>The claim.</strong> The bosonic electroweak model sits between three neighbouring objects: the full Electroweak Model, which adds spin-half fields, Yukawa couplings and mixing; the charged Proca case, which deletes the $Z$ and the scalar doublet and keeps $W^\pm$ coupled to the photon; and the Higgs sector, which keeps one real scalar with no gauge fields. The three are obtained by deleting different rows of the four-parameter bosonic model or adding rows back to it.</p>
+<p><strong>The answer.</strong></p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Object</th>
+<th>Gauge fields</th>
+<th>Scalar</th>
+<th>Spin-half</th>
+<th style="text-align: right;">Parameters</th>
+<th>Complete?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Electroweak Model</td>
+<td>$W^1,W^2,W^3,B$</td>
+<td>one doublet</td>
+<td>twelve species</td>
+<td style="text-align: right;">$17$</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>Bosonic electroweak (this category)</td>
+<td>$W^1,W^2,W^3,B$</td>
+<td>one doublet</td>
+<td>none</td>
+<td style="text-align: right;">$4$</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>Charged Proca</td>
+<td>$W^\pm,A$</td>
+<td>none</td>
+<td>none</td>
+<td style="text-align: right;">$2$</td>
+<td>no (cutoff)</td>
+</tr>
+<tr>
+<td>Higgs sector</td>
+<td>none</td>
+<td>one real scalar</td>
+<td>none</td>
+<td style="text-align: right;">$2$</td>
+<td>yes</td>
+</tr>
+</tbody>
+</table></div>
+<p>The bosonic electroweak model is the parent Electroweak Model with the spin-half block and the Yukawa/mixing/colour rows deleted; the charged Proca case is the bosonic model with the neutral $Z$ and the scalar doublet deleted; the Higgs sector is the bosonic model with all gauge connections deleted.</p>
+<h2 id="the-electroweak-model">The Electroweak Model</h2>
+<p>The parent Electroweak Model has the same four gauge connections and the same scalar doublet, plus twelve spin-half species with colour multiplicity three on quarks, Yukawa matrices, fermion masses, CKM mixing and the electroweak gauge anomalies. Its parameter count is $17$: the four bosonic parameters $g,g_{\mathrm Y},v,m_h$ (or $e,\theta_W,v,m_h$), nine fermion masses and four CKM parameters. The anomaly cancellation conditions of <a href="the-gauge-identity-the-anomaly-and-the-axioms-of-the-electroweak-model.html">the gauge identity article</a> are non-empty because of the chiral fermions.</p>
+<p>Deleting the spin-half fields, the Yukawa block, the mixing matrices and the colour multiplicity removes $13$ parameters and all anomaly sums, leaving the bosonic model with four parameters. The Standard Model itself remains intact: its complete Lagrangian, including the fermion and Yukawa terms, is the parent and is not modified by this category.</p>
+<h2 id="the-charged-proca-case">The Charged Proca Case</h2>
+<p>The charged Proca case keeps the charged vector pair $W^\pm$ coupled to the electromagnetic field $A$ and deletes the neutral $Z$, the scalar doublet and the Higgs. Its density is</p>
+<p>$$
+\mathcal L_{\mathrm{Proca}}
+=-\frac14F_{\mu\nu}F^{\mu\nu}
+-\frac12W^+_{\mu\nu}W^{-\mu\nu}
++M_W^2W^+_\mu W^{-\mu}
++ieA_\mu\bigl(W^+_\nu W^{-\nu\mu}-W^-_\nu W^{+\nu\mu}\bigr)+\cdots
+$$</p>
+<p>with the $AWW$ and $AAWW$ minimal-coupling terms. The parameters reduce to $e$ and $M_W$ (plus the normalization of the self-coupling fixed by the charge). The mass term is added by hand and breaks gauge invariance; the longitudinal $W$ mode has no Goldstone or Higgs partner, so tree-level unitarity fails above $M_W$. The case is an effective theory with cutoff $\Lambda\lesssim M_W$, not a complete quantum theory.</p>
+<p>The Proca case is obtained from the bosonic electroweak model by deleting the neutral $Z$, the scalar doublet and the Higgs; the photon remains and the $W^\pm$ stay massive. There is no colour and no spin-half field in either model.</p>
+<h2 id="the-higgs-sector">The Higgs Sector</h2>
+<p>The Higgs sector keeps one real scalar $h$ with</p>
+<p>$$
+\mathcal L_{\mathrm{Higgs}}
+=\frac12\partial_\mu h\,\partial^\mu h-\frac12m_h^2h^2-\frac{m_h^2}{2v}h^3-\frac{m_h^2}{8v^2}h^4,
+$$</p>
+<p>with parameters $m_h$ and $v$ (or $m_h$ and $\lambda=m_h^2/(2v^2)$). It has no gauge connections, no Goldstones, no spin-half fields and no colour. The model is renormalisable and the potential is bounded below for $\lambda&gt;0$. It is obtained from the bosonic electroweak model by deleting all four gauge connections and taking the scalar doublet to its real neutral component; the three Goldstones and the gauge fields disappear together.</p>
+<h2 id="how-the-neighbours-sit">How the Neighbours Sit</h2>
+<p>The four objects form a small lattice of deletions:</p>
+<ul>
+<li><strong>Electroweak Model $\to$ Bosonic electroweak:</strong> delete the spin-half sector, Yukawa block, fermion masses, mixing and colour multiplicity; parameters $17\to4$; no anomaly sums remain.</li>
+<li><strong>Bosonic electroweak $\to$ Charged Proca:</strong> delete the $Z$ and the scalar doublet (hence the Higgs and Goldstones); parameters $4\to2$; gauge invariance broken, cutoff required.</li>
+<li><strong>Bosonic electroweak $\to$ Higgs sector:</strong> delete all gauge fields; parameters $4\to2$ (the gauge couplings disappear); renormalisable single scalar.</li>
+<li><strong>Electroweak Model $\to$ Charged Proca / Higgs sector:</strong> the corresponding deletions applied to the parent, with the same results.</li>
+</ul>
+<p>Each boundary is a statement about which rows of the dimension-four density survive. No neighbour adds a colour field or a spin-half field to the bosonic model; only the Electroweak Model does.</p>
+<h2 id="the-full-electroweak-model-as-parent">The Full Electroweak Model as Parent</h2>
+<p>The parent Electroweak Model has the same gauge group $\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$, the same four connections and the same scalar doublet, plus the spin-half matter sector. In the Standard Model the matter sector contains three generations of quarks and leptons with colour multiplicity three for quarks, Yukawa couplings to the Higgs doublet, fermion masses, the CKM mixing matrix in the quark sector, the PMNS mixing matrix and neutrino masses in the extended version, and the QCD sector with eight gluons and the $\theta_{\mathrm{QCD}}$ term. The parameter count of the Electroweak Model is $17$: the four bosonic parameters $g,g_{\mathrm Y},v,m_h$ (or $e,\theta_W,v,m_h$), nine fermion masses and four CKM parameters. The gauge anomaly cancellation conditions are non-trivial because the chiral fermions contribute triangle anomalies; the hypercharge assignments and the colour multiplicity are chosen so that the sums vanish.</p>
+<p>The bosonic electroweak model is obtained from the parent by deleting the spin-half fields, the entire Yukawa block, the fermion masses, the mixing matrices, the neutrino sector and the colour multiplicity, and by deleting the QCD sector, the gluons, the colour gauge group and the $\theta_{\mathrm{QCD}}$ term. The deletion removes thirteen parameters and all anomaly sums. The Standard Model itself remains intact: its complete Lagrangian, including the fermion, Yukawa, colour and theta terms, is the parent and is not modified by this category. The bosonic model is a particular case of the Standard Model, not a replacement for it.</p>
+<h2 id="the-charged-proca-case_1">The Charged Proca Case</h2>
+<p>The charged Proca case keeps the charged vector pair $W^\pm$ coupled to the electromagnetic field $A$ and deletes the neutral $Z$, the scalar doublet, the Higgs and the Goldstones. Its density is</p>
+<p>$$
+\mathcal L_{\mathrm{Proca}}
+=-\frac14F_{\mu\nu}F^{\mu\nu}
+-\frac12W^+_{\mu\nu}W^{-\mu\nu}
++M_W^2W^+_\mu W^{-\mu}
++ieA_\mu\left(W^+_\nu W^{-\nu\mu}-W^-_\nu W^{+\nu\mu}\right)
++\text{quartic terms},
+$$</p>
+<p>where the field strengths are $F_{\mu\nu}=\partial_\mu A_\nu-\partial_\nu A_\mu$ and $W^\pm_{\mu\nu}=\partial_\mu W^\pm_\nu-\partial_\nu W^\pm_\mu$, and the quartic terms are fixed by the minimal coupling $D_\mu W^\pm_\nu=\partial_\mu W^\pm_\nu\mp ieA_\mu W^\pm_\nu$. The independent parameters are $e$ and $M_W$; the quartic $AWW$ coupling is the geometric-mean relation fixed by $e$. The mass term is added by hand and breaks the local gauge invariance; the longitudinal $W$ mode has no Goldstone or Higgs partner, so the tree-level amplitude for $W^+W^-\to W^+W^-$ grows as $E^2/M_W^2$ and violates unitarity above a scale of order $M_W$. The theory is therefore an effective theory with a cutoff $\Lambda\lesssim M_W$, not a complete renormalisable quantum theory. It has no scalar, no Higgs, no neutral $Z$ and no spin-half or colour fields.</p>
+<p>The Proca case is obtained from the bosonic electroweak model by deleting the neutral $Z$, the scalar doublet and the Higgs and taking the gauge group to $\mathrm{U}(1)_{\mathrm{em}}$ with the $W^\pm$ as charged massive vectors. The photon remains and the $W^\pm$ stay massive; the deletion removes the Higgs mechanism that would have made the mass term gauge invariant. The parameter count drops from four to two, and the gauge invariance is broken explicitly by the mass term.</p>
+<h2 id="the-higgs-sector_1">The Higgs Sector</h2>
+<p>The Higgs sector keeps one real scalar $h$ with the density</p>
+<p>$$
+\mathcal L_{\mathrm{Higgs}}
+=\frac12\partial_\mu h\,\partial^\mu h-\frac12m_h^2h^2-\frac{m_h^2}{2v}h^3-\frac{m_h^2}{8v^2}h^4,
+$$</p>
+<p>with parameters $m_h$ and $v$ (or $m_h$ and $\lambda=m_h^2/(2v^2)$). It has no gauge connections, no Goldstones, no spin-half fields and no colour. The model is renormalisable and the potential is bounded below for $\lambda&gt;0$; it is the scalar sector of the bosonic electroweak model with all gauge fields deleted and with the doublet reduced to its real neutral modulus. The Goldstones and the gauge fields disappear together in this limit. The Higgs sector has a single physical scalar and no gauge anomaly; its triviality Landau pole is the same as that of the scalar quartic in the larger model.</p>
+<p>The Higgs sector is obtained from the bosonic electroweak model by deleting all four gauge connections and taking the scalar doublet to its real neutral component. The scalar potential is the same Mexican-hat potential expanded around the vacuum, with the cubic and quartic self-couplings fixed by $m_h$ and $v$. The parameter count drops from four to two because the gauge couplings $g$ and $g_{\mathrm Y}$ disappear with the connections.</p>
+<h2 id="the-lattice-of-deletions">The Lattice of Deletions</h2>
+<p>The four objects form a small lattice of deletions and restorations:</p>
+<ul>
+<li><strong>Electroweak Model $\to$ Bosonic electroweak:</strong> delete the spin-half sector, the Yukawa block, the fermion masses, the mixing and the colour multiplicity. Parameters $17\to4$; all anomaly sums become empty; the QCD and theta sectors are removed.</li>
+<li><strong>Bosonic electroweak $\to$ Charged Proca:</strong> delete the $Z$ and the scalar doublet, hence the Higgs and the Goldstones. Parameters $4\to2$; gauge invariance is broken explicitly, and a cutoff is required.</li>
+<li><strong>Bosonic electroweak $\to$ Higgs sector:</strong> delete all four gauge connections and reduce the doublet to the real modulus. Parameters $4\to2$; the single scalar is renormalisable.</li>
+<li><strong>Electroweak Model $\to$ Charged Proca or Higgs sector:</strong> the corresponding deletions applied directly to the parent give the same results, because the deleted sectors are independent.</li>
+</ul>
+<p>Each boundary is a statement about which rows of the dimension-four density survive and which fields are set absent. No neighbour adds a colour field or a spin-half field to the bosonic model; only the parent Electroweak Model does. The Standard Model complete Lagrangian remains the parent and is unchanged; the bosonic category is its particular case with the spin-half, Yukawa, mixing and colour rows deleted.</p>
+<h2 id="checks-on-the-neighbouring-objects">Checks on the Neighbouring Objects</h2>
+<p>First, the parameter counts are Electroweak Model $17$, bosonic electroweak $4$, charged Proca $2$ and Higgs sector $2$. Second, the bosonic electroweak model is the Electroweak Model with the spin-half, Yukawa, mixing and colour multiplicity deleted. Third, the charged Proca case keeps $W^\pm$ and the photon, deletes the $Z$ and the scalar, and is not renormalisable, with cutoff of order $M_W$. Fourth, the Higgs sector keeps one real scalar with no gauge fields and is renormalisable with $m_h$ and $v$. Fifth, no neighbour introduces colour or spin-half fields except the parent Electroweak Model. Sixth, the complete Standard Model Lagrangian remains the parent and is unchanged. These checks locate the bosonic electroweak model precisely among its neighbours and confirm that each boundary is a consistent deletion of fields and terms.</p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li>Parameter counts: Electroweak Model $17$, bosonic electroweak $4$, charged Proca $2$, Higgs sector $2$.</li>
+<li>Bosonic electroweak is the Electroweak Model with spin-half, Yukawa, mixing and colour multiplicity deleted.</li>
+<li>Charged Proca keeps $W^\pm$ and photon, deletes $Z$ and scalar; not renormalisable, cutoff $M_W$.</li>
+<li>Higgs sector keeps one real scalar, no gauge fields; renormalisable with $m_h,v$.</li>
+<li>No neighbour introduces colour or spin-half fields except the parent Electroweak Model.</li>
+<li>The complete Standard Model Lagrangian remains the parent and is unchanged.</li>
+</ol>
+<h2 id="summary">Summary</h2>
+<p>The bosonic electroweak model has four neighbouring objects: the full Electroweak Model ($17$ parameters, with spin-half, Yukawa and mixing), the charged Proca case ($2$ parameters, $W^\pm$ plus photon, cutoff theory), and the Higgs sector ($2$ parameters, one real scalar without gauge fields).</p>
+<p>Each neighbour is a deletion or restoration of rows of the dimension-four density. The Standard Model remains intact as the parent; the bosonic category is its particular case without spin-half, Yukawa, mixing or colour.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$W^\pm$</td>
+<td>Charged massive vectors</td>
+</tr>
+<tr>
+<td>$A$</td>
+<td>Photon</td>
+</tr>
+<tr>
+<td>$h$</td>
+<td>Real Higgs scalar</td>
+</tr>
+<tr>
+<td>$v$</td>
+<td>Vacuum expectation value</td>
+</tr>
+<tr>
+<td>$M_W$</td>
+<td>Vector mass</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-charged-proca-case-w-coupled-to-a-without-z-and-the-higgs.html">The Charged Proca Case</a>. The $W^\pm$–photon subcase.</li>
+<li><a href="the-gauge-identity-the-anomaly-and-the-axioms-of-the-electroweak-model.html">The Gauge Identity, the Anomaly and the Axioms of the Electroweak Model</a>. The parent with fermions.</li>
+<li><a href="the-particular-cases-of-the-bosonic-electroweak-model-charged-proca-the-higgs-sector-and-the-free-bosonic-layer.html">The Particular Cases of the Bosonic Electroweak Model</a>. The same boundaries as formal cases.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

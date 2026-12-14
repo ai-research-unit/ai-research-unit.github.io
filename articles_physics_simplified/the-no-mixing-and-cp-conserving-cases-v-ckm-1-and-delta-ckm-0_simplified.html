@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The No-Mixing and CP-Conserving Cases: $V_{\mathrm{CKM}}=1$ and $\delta_{\mathrm{CKM}}=0$__ (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. In the no-mixing case charged currents are flavour-diagonal and the parameter count drops to; in the CP-conserving case the three angles remain…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-no-mixing-and-cp-conserving-cases-math0-and-math1-simplified"><strong>The No-Mixing and CP-Conserving Cases: $V_{\mathrm{CKM}}=1$ and $\delta_{\mathrm{CKM}}=0$</strong> (simplified)</h1>
+<p>----&gt; <a href="../articles_physics/the-no-mixing-and-cp-conserving-cases-v-ckm-1-and-delta-ckm-0.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> In the no-mixing case $V_{\mathrm{CKM}}=1$ charged currents are flavour-diagonal and the parameter count drops to $13$; in the CP-conserving case $\delta_{\mathrm{CKM}}=0$ the three angles remain, $J=0$, and the parameter count drops to $16$, with anomaly cancellation and colour structure unchanged.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<ol>
+<li><strong>No-mixing $V_{\mathrm{CKM}}=1$:</strong> quark charged currents are diagonal in generation, removal of three angles and one phase gives $13$ parameters, and the quark CP violation vanishes.</li>
+<li><strong>CP-conserving $\delta_{\mathrm{CKM}}=0$:</strong> CKM is real orthogonal ($\mathrm{SO}(3)$), three real angles remain, the Jarlskog invariant $J=0$, and $16$ parameters remain; all dimension-four CP violation is absent in the minimal model.</li>
+<li><strong>Neutral currents:</strong> always flavour-diagonal; no tree-level flavour-changing neutral current in either case.</li>
+<li><strong>Consistency:</strong> gauge invariance, anomaly cancellation and renormalizability are unaffected; only the flavour parameters are restricted.</li>
+<li><strong>Colour:</strong> colour multiplicity three multiplies the diagonal or orthogonal quark charged currents; there is no colour flavour mixing or colour CP phase.</li>
+</ol>
+<h2 id="preserved-numbers-and-qualifications">Preserved Numbers and Qualifications</h2>
+<p>Minimal parameters $17$. $V_{\mathrm{CKM}}=1$: $17-4=13$. $\delta_{\mathrm{CKM}}=0$: $17-1=16$. Jarlskog invariant $J=0$ when $\delta=0$. Colour factor $3$ retained on quark currents. Both cases are consistent corners excluded by observed flavour transitions/CP violation.</p>
+<h2 id="worked-numbers-and-relations">Worked Numbers and Relations</h2>
+<p>The following relations are the exact ones preserved from the full article; they introduce no new claim and no rounded value.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>relation</th>
+<th>content</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>gauge content</td>
+<td>four connections $W^1,W^2,W^3,B$; twelve species; one doublet</td>
+</tr>
+<tr>
+<td>colour</td>
+<td>multiplicity $3$ on quark sums only; no colour connection</td>
+</tr>
+<tr>
+<td>parameter count</td>
+<td>$17=4+9+4$ in the broken basis</td>
+</tr>
+<tr>
+<td>Setting $V_{\mathrm{CKM}}=\mathbf 1$ means the up-type and down-type quark mass matrices are simultaneously diagonal in the same weak basis. The charged current couples each up-type quark to the corresponding down-type quark in its generation, and there are no cross-generation transitions. The neutral currents remain flavour-diagonal as always.</td>
+<td>preserved relation</td>
+</tr>
+<tr>
+<td>Phenomenologically this case is excluded by the observed cross-generation charged-current transitions (kaon, $B$ and charm decays), but it is a consistent special case of the axioms: gauge invariance, anomaly cancellation and renormalizability are unaffected.</td>
+<td>preserved relation</td>
+</tr>
+<tr>
+<td>Setting the CKM phase $\delta_{\mathrm{CKM}}=0$ keeps the three real angles and removes the unique CP-odd parameter of the dimension-four model. The Jarlskog invariant vanishes, $J=0$, and all CP-violating observables in the quark sector vanish.</td>
+<td>preserved relation</td>
+</tr>
+</tbody>
+</table></div>
+<p>The qualifications are the same as in the full article: colour is not gauged, the dimension-four cut excludes higher-dimensional operators, the Standard Model parent is not edited, and the numerical values of the parameters are inputs rather than predictions.</p>
+<p>Kept in plain words, the content of this simplified article is the statement named in the title, with the same four connections, twelve species, one doublet, colour multiplicity three on quarks and seventeen parameters. The central relation, the counting of fields, and the deletion of the colour sector are stated once above and are not enlarged by the simplification. No new example, analogy or numerical claim is added here.</p>
+<p>For a check of the direction of the statements, read the full article's Calculation and Checks sections: the simplified version preserves the claim, the load-bearing ideas, the numbers and the qualifications, while omitting the explicit intermediate algebra, the longer tables and the cross-links. Where a symbol appeared in the full article, its plain-language gloss is the one given at first use above.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<p>Setting the CKM matrix to the identity makes charged currents diagonal and removes four flavour parameters. Setting the CKM phase to zero leaves three real mixing angles and removes the sole minimal CP violation. Neutral currents remain diagonal in both cases. Gauge anomaly cancellation and renormalizability are unaffected. Colour multiplicity three still multiplies quark currents, with no colour flavour mixing.</p>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The no-mixing case $V_{\mathrm{CKM}}=1$ gives diagonal charged currents and $13$ parameters, and the CP-conserving case $\delta_{\mathrm{CKM}}=0$ gives real orthogonal mixing with $J=0$ and $16$ parameters, both leaving gauge and colour structure unchanged.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<p>It omits the explicit charged-current and CKM expressions, the Jarlskog formula, the flavour-symmetry discussion, the phenomenological exclusion remarks, and the cross-links to the CKM, census and deformation articles.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

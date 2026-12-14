@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Free Bosonic Layer: Maxwell, Proca and Klein–Gordon__ (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The free bosonic layer is the zero-coupling boundary of the bosonic electroweak model: free Maxwell (, massless), free Proca (, masses ) and free…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-free-bosonic-layer-maxwell-proca-and-kleingordon-simplified"><strong>The Free Bosonic Layer: Maxwell, Proca and Klein–Gordon</strong> (simplified)</h1>
+<p>----&gt; <a href="../articles_physics/the-free-bosonic-layer-maxwell-proca-and-klein-gordon.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The free bosonic layer is the zero-coupling boundary of the bosonic electroweak model: free Maxwell ($A$, massless), free Proca ($W^\pm,Z$, masses $M_W,M_Z$) and free Klein–Gordon ($h$, mass $m_h$), with all vertices deleted and twelve physical states.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<ol>
+<li><strong>Density.</strong> $-\frac14F^2-\frac12W^+_{\mu\nu}W^{-\mu\nu}-\frac14Z^2+M_W^2W^+W^-+\frac12M_Z^2Z^2+\frac12(\partial h)^2-\frac12m_h^2h^2$.</li>
+<li><strong>Parameters.</strong> Three masses $M_W,M_Z,m_h$; photon massless; $M_W,M_Z$ independent because the interacting relations are vertices.</li>
+<li><strong>Equations.</strong> Maxwell for $A$, Proca for $W^\pm,Z$ with $\partial\cdot W=0$, Klein–Gordon for $h$.</li>
+<li><strong>States.</strong> $2+3+3+3+1=12$.</li>
+<li><strong>Absences.</strong> No couplings, scalar potential, Goldstones, ghosts, spin-half fields or colour; free theory is unitary, solvable, anomaly-free.</li>
+</ol>
+<h2 id="preserved-numbers-and-qualifications">Preserved Numbers and Qualifications</h2>
+<p>The residual free Maxwell gauge redundancy needs no ghost; the Proca longitudinal propagator causes no growth because there are no vertices.</p>
+<p>The free bosonic layer is the zero-coupling boundary of the bosonic electroweak model: free Maxwell for the photon $A$, free Proca for $W^\pm$ and $Z$, and free Klein–Gordon for the real Higgs $h$, with all vertices and Goldstones deleted. The Lagrangian is $-\frac14F^2-\frac12|W^+|^2-\frac14Z^2+M_W^2W^+W^-+\frac12M_Z^2Z^2+\frac12(\partial h)^2-\frac12m_h^2h^2$. The equations are $\partial_\mu F^{\mu\nu}=0$, $\partial_\mu W^{\mu\nu}+M_W^2W^\nu=0$ with the constraint $\partial_\mu W^\mu=0$ (and similarly for $Z$), and $(\Box+m_h^2)h=0$. The propagators are $-i(g_{\mu\nu}-q_\mu q_\nu/q^2)/(q^2+i\epsilon)$ for the photon, $-i(g_{\mu\nu}-q_\mu q_\nu/M^2)/(q^2-M^2+i\epsilon)$ for the Proca fields, and $i/(q^2-m_h^2+i\epsilon)$ for the scalar. The three independent parameters are the masses $M_W,M_Z,m_h$; the photon is massless, and the interacting relation $M_W=M_Z\cos\theta_W$ is absent because the corresponding vertices were deleted. The physical count is $2+3+3+3+1=12$, matching the broken phase of the interacting model. The free theory is unitary, exactly solvable and trivially renormalisable, with no vertices, loops, Goldstones, ghosts, spin-half fields or colour fields.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<p>The free bosonic layer keeps free Maxwell, Proca and Klein–Gordon fields with all interactions deleted. The photon is massless while $W^\pm,Z,h$ have masses $M_W,M_Z,m_h$. The three masses are independent because the interacting relations are vertices that have been removed. The physical count is twelve states. The layer is a consistent free theory with no Goldstones, spin-half fields or colour.</p>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The free bosonic layer is free Maxwell plus free Proca $W^\pm,Z$ plus free Klein–Gordon $h$, with three mass parameters, twelve states and no vertices.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<p>The explicit propagators, the residual gauge redundancy of the free photon and the deletion details.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

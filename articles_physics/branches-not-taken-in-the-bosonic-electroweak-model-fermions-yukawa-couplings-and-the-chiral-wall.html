@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Branches Not Taken in the Bosonic Electroweak Model: Fermions, Yukawa Couplings and the Chiral Wall — Biquaternion Universe</title>
+  <meta name="description" content="We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="branches-not-taken-in-the-bosonic-electroweak-model-fermions-yukawa-couplings-and-the-chiral-wall"><strong>Branches Not Taken in the Bosonic Electroweak Model: Fermions, Yukawa Couplings and the Chiral Wall</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/branches-not-taken-in-the-bosonic-electroweak-model-fermions-yukawa-couplings-and-the-chiral-wall_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<p>We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives. The only gauge group is $\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$ with one scalar doublet; all fields in this category are bosonic.</p>
+<h2 id="introduction">Introduction</h2>
+<p><strong>The claim.</strong> Two branches are not taken in the bosonic electroweak category: adding spin-half fields with chiral gauge couplings, and adding Yukawa couplings and fermion masses. Both belong to the parent Standard Model, which keeps them intact. The boundary between the two is the chiral wall: a spin-half carrier brings complex representations, anomaly conditions and a Yukawa matrix, none of which exists in the bosonic model's four-parameter density.</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;
+\text{bosonic model: }4\text{ parameters, no spinor, no Yukawa, no anomaly sum};\qquad
+\text{add spin-half fields}\Rightarrow\text{anomaly conditions}+\text{Yukawa matrices}+\text{mixing}.\;}
+$$</p>
+<p>The wall is a boundary of the category, not a no-go statement about the parent Standard Model. The parent explicitly contains the chiral spin-half fields, the Yukawa block and the mixing matrices.</p>
+<h2 id="the-fermion-branch">The Fermion Branch</h2>
+<p>Adding spin-half fields would require:</p>
+<ol>
+<li><strong>A spinor carrier.</strong> Left-handed and right-handed Weyl fields in representations of $\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$; the bosonic model has neither.</li>
+<li><strong>Anomaly cancellation.</strong> The triangle sums over chiral fields must vanish. In the parent Standard Model the hypercharges $Y_Q=1/6$, $Y_u=2/3$, $Y_d=-1/3$, $Y_L=-1/2$, $Y_e=-1$ and the colour multiplicity three on quarks satisfy the three conditions. In the bosonic category there are no chiral fields, so the conditions are empty.</li>
+<li><strong>A Yukawa matrix.</strong> The couplings $Y_u\bar Q\tilde H u$, $Y_d\bar QHd$, $Y_e\bar LHe$ require a spinor bilinear and the scalar doublet; they generate fermion masses $m_f=Y_fv/\sqrt2$.</li>
+<li><strong>Mixing matrices.</strong> After mass diagonalisation, the charged-current couplings contain the CKM matrix in the quark sector and the PMNS matrix in the lepton sector; their weak phases are the source of CP violation in the parent.</li>
+<li><strong>A colour multiplicity.</strong> Quarks carry three identical copies; colour is not gauged.</li>
+</ol>
+<p>None of these objects is present in the bosonic electroweak model. The parameter count would rise from four to seventeen: nine fermion masses, four CKM parameters, plus the original four bosonic parameters. The anomaly conditions would become non-empty, and the scalar quartic beta would acquire the top-Yukawa term that drives the potential toward instability.</p>
+<h2 id="the-yukawa-branch">The Yukawa Branch</h2>
+<p>The Yukawa couplings are dimension-four operators of the form</p>
+<p>$$
+-\mathcal L_Y=Y^u_{ij}\bar Q^i\tilde H u^j+Y^d_{ij}\bar Q^iHd^j+Y^e_{ij}\bar L^iHe^j+\text{h.c.}
+$$</p>
+<p>They are not gauge-invariant without the spinor fields, and they are not present in the bosonic Lagrangian. Their absence means:
+- no fermion masses; the only mass in the scalar sector is $m_h$;
+- no fermion self-energy or top loop;
+- no Yukawa contribution to $\beta_\lambda$ (the $-6y_t^4$ term is absent);
+- no CKM or PMNS matrix, no Jarlskog invariant and no CP-violating phase.</p>
+<p>The Standard Model's Yukawa block is not deleted globally; it is deleted <em>for this particular case</em> and remains in the parent theory.</p>
+<h2 id="the-chiral-wall">The Chiral Wall</h2>
+<p>The chiral wall is the structural reason the bosonic model cannot host the Yukawa and chiral gauge branches without changing its field content. A chiral gauge coupling acts differently on left- and right-handed components; such a coupling requires a spin-half representation and an associated complex structure. The bosonic category has only integer-spin fields (vectors and scalars), whose representations are real or complex but lack the left–right chiral split of Weyl spinors. The real scalar doublet has four real components and no fermion bilinear; the gauge connections are bosons.</p>
+<p>The wall has three faces:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Face</th>
+<th>Bosonic side</th>
+<th>Standard Model side</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>spin</td>
+<td>integer spin, bosonic commutation</td>
+<td>spin-half, Grassmann fields</td>
+</tr>
+<tr>
+<td>anomaly</td>
+<td>empty triangle sums</td>
+<td>non-empty cancellation conditions</td>
+</tr>
+<tr>
+<td>mass</td>
+<td>single scalar mass $m_h$</td>
+<td>Yukawa matrices and fermion masses</td>
+</tr>
+</tbody>
+</table></div>
+<p>The wall is not a mathematical obstruction to putting fermions into the larger algebra; the parent theory does so. It is the boundary of the four-parameter bosonic category: passing through it changes the parameter count, the anomaly structure, the beta functions and the mass spectrum. The category stops at the wall and does not take the fermion or Yukawa branches.</p>
+<h2 id="what-would-be-required-to-cross">What Would Be Required to Cross</h2>
+<p>To cross the wall one would have to:</p>
+<ul>
+<li>add the twelve spin-half species in the Standard Model representations, with colour multiplicity three on quarks;</li>
+<li>impose and solve the three anomaly conditions;</li>
+<li>add the Yukawa matrices and their complex phases;</li>
+<li>add the CKM and PMNS mixing;</li>
+<li>restore the top-Yukawa contributions to the beta functions and the potential.</li>
+</ul>
+<p>That is exactly the parent Electroweak Model / Standard Model. The bosonic category is its particular case in which those rows are deleted; no new physics is required to define the boundary.</p>
+<h2 id="the-spin-half-branch-in-detail">The Spin-Half Branch in Detail</h2>
+<p>The spin-half branch would add Weyl fields in the representations of $\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$. In the parent Standard Model the left-handed quark doublet $Q$ has representation $(\mathbf 3,\mathbf 2)_{1/6}$, the right-handed up and down quarks $u,d$ are $(\mathbf 3,\mathbf 1)_{2/3}$ and $(\mathbf 3,\mathbf 1)_{-1/3}$, the left-handed lepton doublet $L$ is $(\mathbf 1,\mathbf 2)_{-1/2}$ and the right-handed charged lepton $e$ is $(\mathbf 1,\mathbf 1)_{-1}$. The colour multiplicity three on quarks is part of the QCD sector that the bosonic category deletes. Each Weyl field carries two spin components; the chiral gauge couplings distinguish left and right, so the gauge representations are complex and the measure is not trivially real.</p>
+<p>Adding these fields would immediately introduce the gauge anomaly conditions. The $\mathrm{SU}(2)_L^2\mathrm{U}(1)_Y$ anomaly is proportional to $\sum_{\text{left}} Y T_3^2$ or equivalently the sum of hypercharge over the left-handed doublets; the $\mathrm{U}(1)_Y^3$ and $\mathrm{SU}(2)_L^2\mathrm{U}(1)_Y$ and gravitational anomalies impose further linear conditions. In the Standard Model the sums cancel between quarks and leptons because the colour multiplicity three on quarks compensates the hypercharge differences. In the bosonic category there are no left-handed or right-handed fields, so every sum is empty and every anomaly coefficient vanishes identically. The three anomaly conditions are not satisfied by a cancellation; they are absent as equations.</p>
+<p>The spin-half branch would also introduce the spin-statistics distinction. Fermionic fields anticommute and require Grassmann path-integral variables, ghost-number-odd superparts and Fermi–Dirac thermal distributions. None of these structures exists in the bosonic category, where all fields commute and the path integral is over ordinary commuting variables. The chiral wall is therefore also a wall between commuting and anticommuting degrees of freedom; adding a spinor requires enlarging the path-integral measure and the Hilbert-space tensor structure.</p>
+<h2 id="the-yukawa-branch-in-detail">The Yukawa Branch in Detail</h2>
+<p>The Yukawa branch consists of dimension-four operators coupling the scalar doublet to pairs of spin-half fields. In the Standard Model they are written</p>
+<p>$$
+-\mathcal L_Y
+=Y^u_{ij}\bar Q_i\tilde H u_j
++Y^d_{ij}\bar Q_iH d_j
++Y^e_{ij}\bar L_iH e_j+\text{h.c.},
+$$</p>
+<p>where $\tilde H=i\sigma_2H^*$ and $i,j$ are generation indices. After symmetry breaking $H=(0,(v+h)/\sqrt2)^T$, the Yukawa matrices produce the fermion mass matrices</p>
+<p>$$
+M_u=\frac{v}{\sqrt2}Y^u,\qquad
+M_d=\frac{v}{\sqrt2}Y^d,\qquad
+M_e=\frac{v}{\sqrt2}Y^e,
+$$</p>
+<p>which are diagonalised by biunitary transformations; the mismatch between the up and down rotations gives the CKM matrix, and in the lepton sector the PMNS matrix. The matrices contain complex phases, the only source of CP violation in the Standard Model (apart from the theta angle), and the Jarlskog invariant measures the rephasing-invariant strength of quark CP violation. The fermion masses and mixing are therefore not separate parameters from the Yukawa matrices at the level of the Lagrangian; they are the eigenvalues and rotations of those matrices.</p>
+<p>In the bosonic model the Yukawa operators do not exist because there are no spinor bilinears $\bar\psi\psi$ or $\bar Q u$ to contract with the scalar. The absence has several consequences beyond the trivial absence of fermion masses. The Higgs quartic beta function loses the terms $+12\lambda y_t^2-6y_t^4$; the top-Yukawa contribution would otherwise drive $\lambda$ negative at high scales and destabilise the potential. The vector-boson self-energies lose the fermion bubbles, so the gauge beta coefficients change from $-(19/6)$ and $+41/6$ to $-(43/6)$ and $+1/6$. The Higgs decay channels into spin-half pairs are absent, and the $h\to\gamma\gamma$ amplitude loses the top-quark and other charged-fermion loops, leaving only the $W$ loop. The $W$ and $Z$ decay widths into fermion pairs are absent; the only decays of the massive vectors in the bosonic model are into other bosons, when kinematically allowed.</p>
+<h2 id="the-chiral-wall-as-a-boundary">The Chiral Wall as a Boundary</h2>
+<p>The chiral wall is not a dynamical object in space-time; it is a boundary in the space of field contents and Lagrangians. On the bosonic side the fields have integer spin and commute; the representations of the gauge group are the vector and the scalar, and the gauge group acts on the scalar doublet with a real four-dimensional representation. On the Standard Model side the fields include spin-half Weyl fermions with complex representations and chiral gauge couplings; the left and right components transform differently under $\mathrm{SU}(2)_L$ and $\mathrm{U}(1)_Y$. The wall has three faces:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Face</th>
+<th>Bosonic side</th>
+<th>Standard Model side</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>spin-statistics</td>
+<td>integer spin, commuting fields</td>
+<td>half-integer spin, Grassmann fields</td>
+</tr>
+<tr>
+<td>anomaly</td>
+<td>empty triangle sums</td>
+<td>non-empty sums cancelled by hypercharge assignment</td>
+</tr>
+<tr>
+<td>mass and mixing</td>
+<td>only $m_h$ and $v$</td>
+<td>Yukawa matrices, fermion masses, CKM and PMNS</td>
+</tr>
+</tbody>
+</table></div>
+<p>Crossing the wall changes the parameter count from four to seventeen (four bosonic, nine fermion masses, four CKM parameters), changes the anomaly structure from trivially empty to a set of three cancellation conditions, changes the beta functions by the fermion contributions, and changes the physical spectrum by adding twelve spin-half species with colour multiplicity three on quarks. The bosonic model does not take this branch; the Standard Model parent does, and the parent Lagrangian is kept intact. No dynamical mechanism is proposed to generate fermions from the bosonic model; the wall is a definition of the category boundary.</p>
+<h2 id="why-the-branch-is-not-taken">Why the Branch Is Not Taken</h2>
+<p>The reason the fermion and Yukawa branches are not taken is not that they are inconsistent — the Standard Model is consistent — but that the category is defined by the four-parameter bosonic density. Adding fermions would require new representations, new couplings and new parameters, and would change every quantum coefficient and every process. The bosonic model is the particular case in which those rows are deleted. It is a consistent renormalisable quantum field theory on its own: its gauge anomaly is trivially absent, its potential is stable without the top loop, and its renormalisation requires only the four bosonic parameters. The wall marks the point where the field content changes from bosonic to fermionic; the Standard Model lives on the other side with its full fermion and Yukawa Lagrangian.</p>
+<h2 id="checks-on-the-branches">Checks on the Branches</h2>
+<p>First, the bosonic model has four parameters, no spinor, no Yukawa and empty anomaly sums. Second, adding spin-half fields introduces chiral representations, anomaly cancellation, Yukawa matrices and CKM/PMNS mixing. Third, the parameter count rises from four to seventeen: nine fermion masses, four CKM parameters and four bosonic parameters. Fourth, there is no Yukawa term in $\beta_\lambda$, no top loop and no fermion mass in the bosonic model. Fifth, the chiral wall has spin-statistics, anomaly and mass faces; it is a boundary of this category, not a no-go statement about the Standard Model. Sixth, the Standard Model retains its complete fermion and Yukawa Lagrangian. These checks confirm that the two branches are well defined on the parent side and absent on the bosonic side, and that the four-parameter bosonic model is internally consistent.</p>
+<h2 id="standing">Standing</h2>
+<p>The parent branch article is <a href="branches-not-taken-in-the-electroweak-model-the-lepton-only-anomaly-and-the-chiral-non-abelian-route.html">Branches Not Taken in the Electroweak Model</a>. The anomaly condition is <a href="the-gauge-identity-the-anomaly-and-the-axioms-of-the-electroweak-model.html">The Gauge Identity, the Anomaly and the Axioms of the Electroweak Model</a>. The complete Standard Model remains the parent of <a href="the-complete-lagrangian-density-of-the-bosonic-electroweak-model.html">The Complete Lagrangian Density of the Bosonic Electroweak Model</a>.</p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li>Bosonic model has four parameters, no spinor, no Yukawa and empty anomaly sums.</li>
+<li>Adding spin-half fields introduces chiral representations, anomaly cancellation, Yukawa matrices and CKM/PMNS mixing.</li>
+<li>Parameter count rises $4\to17$ (nine fermion masses, four CKM parameters, four bosonic parameters).</li>
+<li>No Yukawa term in $\beta_\lambda$, no top loop, no fermion masses.</li>
+<li>The chiral wall has spin, anomaly and mass faces; it is a boundary of this category, not a no-go statement about the Standard Model.</li>
+<li>The Standard Model retains its complete fermion and Yukawa Lagrangian.</li>
+</ol>
+<h2 id="summary">Summary</h2>
+<p>The bosonic electroweak model does not take the fermion or Yukawa branches. Adding spin-half fields would introduce chiral representations, non-empty anomaly conditions, Yukawa matrices and mixing, raising the parameter count from four to seventeen.</p>
+<p>The chiral wall separates integer-spin bosonic fields from spin-half chiral fields. It is the boundary of the four-parameter category, not a no-go theorem; the parent Standard Model contains the full fermion and Yukawa sectors and remains intact.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$Y^{u,d,e}$</td>
+<td>Yukawa matrices (absent here)</td>
+</tr>
+<tr>
+<td>$v$</td>
+<td>Vacuum expectation value</td>
+</tr>
+<tr>
+<td>$\beta_\lambda$</td>
+<td>Higgs quartic beta function</td>
+</tr>
+<tr>
+<td>$m_h$</td>
+<td>Higgs mass</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="branches-not-taken-in-the-electroweak-model-the-lepton-only-anomaly-and-the-chiral-non-abelian-route.html">Branches Not Taken in the Electroweak Model</a>. The parent branch discussion.</li>
+<li><a href="the-fields-and-admissible-terms-of-the-bosonic-electroweak-model-four-vectors-one-doublet-and-the-dimension-four-list.html">The Fields and Admissible Terms of the Bosonic Electroweak Model</a>. What is in the bosonic density.</li>
+<li><a href="the-one-loop-coefficient-of-the-bosonic-electroweak-model-the-beta-functions-of-g-and-g-y-and-the-higgs-quartic.html">The One-Loop Coefficient of the Bosonic Electroweak Model</a>. The beta functions without Yukawa terms.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

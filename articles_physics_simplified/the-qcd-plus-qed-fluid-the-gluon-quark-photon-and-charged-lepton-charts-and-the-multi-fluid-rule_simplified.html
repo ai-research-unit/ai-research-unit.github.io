@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The QCD+QED Fluid: The Gluon, Quark, Photon and Charged-Lepton Charts and the Multi-Fluid Rule (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The QCD+QED fluid is a multi-fluid system with four charts — gluon, quark, photon and charged lepton — whose summed stress-energy and summed…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-qcdqed-fluid-the-gluon-quark-photon-and-charged-lepton-charts-and-the-multi-fluid-rule-simplified"><strong>The QCD+QED Fluid: The Gluon, Quark, Photon and Charged-Lepton Charts and the Multi-Fluid Rule (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-qcd-plus-qed-fluid-the-gluon-quark-photon-and-charged-lepton-charts-and-the-multi-fluid-rule.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The QCD+QED fluid is a multi-fluid system with four charts — gluon, quark, photon and charged lepton — whose summed stress-energy and summed electric current are conserved, whose colour current is covariantly conserved with the gluon field, and with no scalar, weak or neutrino chart.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-four-charts">1. The four charts</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Chart</th>
+<th>Fields</th>
+<th>Spin</th>
+<th>Colour</th>
+<th>Charge</th>
+<th>Currents</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Gluon</td>
+<td>8 gauge fields</td>
+<td>1</td>
+<td>adjoint</td>
+<td>0</td>
+<td>colour</td>
+</tr>
+<tr>
+<td>Quark</td>
+<td>6 Dirac flavours (+ antiparticles)</td>
+<td>1/2</td>
+<td>triplet</td>
+<td>$+\tfrac23,-\tfrac13$</td>
+<td>colour, electric, quark number</td>
+</tr>
+<tr>
+<td>Photon</td>
+<td>1 gauge field</td>
+<td>1</td>
+<td>singlet</td>
+<td>0</td>
+<td>electric</td>
+</tr>
+<tr>
+<td>Charged lepton</td>
+<td>3 Dirac species (+ antiparticles)</td>
+<td>1/2</td>
+<td>singlet</td>
+<td>$-1$</td>
+<td>electric, lepton number</td>
+</tr>
+</tbody>
+</table></div>
+<p>No scalar, weak ($W,Z$) or neutrino chart exists.</p>
+<h3 id="2-total-stress-energy-and-currents">2. Total stress-energy and currents</h3>
+<p>$$
+T^{\mu\nu}=T^{\mu\nu}_{\text{gluon}}+T^{\mu\nu}_{\text{quark}}+T^{\mu\nu}_{\text{photon}}+T^{\mu\nu}_{\text{lepton}},
+\qquad \partial_\mu T^{\mu\nu}=0.
+$$
+The electric current is
+$$
+J_{\mathrm{em}}^\mu=\sum_fQ_f\bar q_f\gamma^\mu q_f+\sum_\alpha Q_\alpha\bar\ell_\alpha\gamma^\mu\ell_\alpha,
+\qquad \partial_\mu J_{\mathrm{em}}^\mu=0,
+$$
+with $Q_g=Q_\gamma=0$. The colour current $J^{a\mu}=\sum_f\bar q_f\gamma^\mu T^a q_f$ satisfies $D_\mu J^{a\mu}=0$ together with the gluon field; it is not a globally conserved total because gluons carry colour and only colour-singlet asymptotic states exist. Quark number and total lepton number are conserved non-gauged currents.</p>
+<h3 id="3-the-multi-fluid-rule">3. The multi-fluid rule</h3>
+<ol>
+<li>Add the stress-energy tensors: each chart exchanges energy-momentum through $g_s$ and $e$, and only the sum is conserved.</li>
+<li>Add the currents: the photon couples with $e$ to the summed quark + lepton electric current; the gluon couples with $g_s$ to the quark colour current; there is no direct photon–gluon mixing.</li>
+<li>Give each chart its own distribution function and flow velocity; collisions redistribute energy-momentum and charge while totals are conserved.</li>
+<li>Couplings are fixed by the charges: $eQ_i$ and $g_sT^a$, with no new fluid parameter.</li>
+<li>No chart for deleted fields.</li>
+</ol>
+<h3 id="4-kinetic-description-and-perfect-fluid-limit">4. Kinetic description and perfect-fluid limit</h3>
+<p>For each species, $p^\mu\partial_\mu f_i+C_i[f]=S_i[f_g,f_q,f_\gamma,f_\ell]$, with moments giving $T_i^{\mu\nu}$ and $J_i^\mu$. In local equilibrium with common temperature and chemical potentials,
+$$
+T^{\mu\nu}=(\varepsilon+p)u^\mu u^\nu-pg^{\mu\nu},
+$$
+with $\varepsilon,p$ summed over charts and $J_{\mathrm{em}}^\mu=\sum_i q_i n_i u^\mu$ in the common rest frame.</p>
+<h3 id="5-checks">5. Checks</h3>
+<p>Total electric charge and total energy-momentum are conserved; colour is covariantly conserved locally; the coupling matrix $Q_g=Q_\gamma=0$, $Q_q\in\{+\tfrac23,-\tfrac13\}$, $Q_\ell=-1$ exhausts the electric couplings.</p>
+<h3 id="6-additional-review-points">6. Additional review points</h3>
+<ul>
+<li>The total stress tensor is the sum of gluon, quark, photon, and charged-lepton pieces, and it is conserved as a whole.</li>
+<li>Each component exchanges energy and momentum through its gauge interaction; the quark participates in both colour and electric exchanges.</li>
+<li>Conserved charges are net electric charge and net quark flavour numbers when no weak conversion is present.</li>
+<li>Below $\Lambda_{\mathrm{QCD}}$, coloured components hadronise into colour-singlet hadrons while photon and lepton components remain an electromagnetic fluid.</li>
+<li>Colour neutrality is imposed on the total physical state; the multi-fluid exchange terms are fixed by the gauge currents.</li>
+</ul>
+<h3 id="why-this-article-is-longer-than-a-bare-definition">Why this article is longer than a bare definition</h3>
+<p>The full article writes the component stress tensors and exchange terms, derives total conservation, discusses the hot and confined fluid regimes, and explains the constraints from colour neutrality and charge conservation.</p>
+<h3 id="7-key-checks-and-limits">7. Key checks and limits</h3>
+<p><strong>Derivation snapshot.</strong> The total stress tensor is the sum of the gauge-field and fermion contributions; the divergence of each component's stress tensor equals the force density it receives from the other components, and the sum of the force densities vanishes by the field equations, so the total is conserved. A gluon–quark fluid exchanges energy and momentum through the colour interaction; a photon–charged-lepton fluid exchanges through the electromagnetic interaction; the quark participates in both exchanges because it carries both colour and electric charge.</p>
+<p><strong>Counting check.</strong> The total stress tensor is the sum of gauge and fermion pieces, and its conservation follows from the field equations; the quark appears in both the colour and electric currents, while the photon does not enter the colour current.</p>
+<p><strong>Limit check.</strong> Set the colour coupling to zero: the gluon and quark fluids decouple from the colour exchange, leaving a QED fluid of charged species plus a free colour multiplicity. Set the electric coupling to zero: the photon and lepton fluids decouple, leaving the colour fluid.</p>
+<p><strong>Place in the category.</strong> The fluid equations follow from The Field Equation and are applied in The Thermodynamics of QCD+QED and The Photon Gas and the Pair Plasma. The parent limits are obtained by setting the other coupling to zero, and the boundary statements above identify which fields and parameters are deleted.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<p>The fluid has gluon, quark, photon and charged-lepton charts, each with its own stress-energy tensor and currents. The sum of the stress-energy tensors is conserved, and the sum of quark and lepton electric currents is conserved and sources the photon. The colour current is covariantly conserved together with the gluon field and has no global conserved total. Each chart may have its own flow velocity, with interactions redistributing energy and charge; in equilibrium they merge into a perfect fluid with summed $\varepsilon$ and $p$. No scalar, weak or neutrino chart is present.</p>
+<h2 id="the-one-sentence-version">The One-Sentence Version</h2>
+<p>Four charts (gluon, quark, photon, charged lepton) combine by adding stress-energy and electric current, with colour current covariantly conserved and no scalar, weak or neutrino chart.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<p>The explicit stress-energy expressions, the distribution-function Boltzmann equations, the colour-fluid discussion, and the detailed absence checks are compressed. The full article states the equations and the checks.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

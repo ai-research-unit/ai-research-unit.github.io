@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Composite Corner of the Electroweak Model: The Thomas Half and the Neutral Current__ (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. For a composite spin-1/2 object the Thomas half is kinematic and universal, internal structure changes the factor and form factors, and the neutral…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-composite-corner-of-the-electroweak-model-the-thomas-half-and-the-neutral-current-simplified"><strong>The Composite Corner of the Electroweak Model: The Thomas Half and the Neutral Current</strong> (simplified)</h1>
+<p>----&gt; <a href="../articles_physics/the-composite-corner-of-the-electroweak-model-the-thomas-half-and-the-neutral-current.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> For a composite spin-1/2 object the Thomas half is kinematic and universal, internal structure changes the $g$ factor and form factors, and the neutral current adds a parity-violating $Z$ coupling that is not a Thomas term; there are no colour composites because colour is not gauged.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<ol>
+<li><strong>Composite spin:</strong> total spin transforms under boosts with a Wigner rotation, so the Thomas half $1/2$ in the non-relativistic spin–orbit term is kinematic and independent of internal structure.</li>
+<li><strong>Form factors:</strong> internal charged constituents modify $g$, magnetic moment, charge radius and polarizability, but not the coefficient of the Thomas term.</li>
+<li><strong>Neutral composite:</strong> net electric charge can be zero while magnetic moment and polarizability remain nonzero; the electromagnetic interaction is encoded in form factors.</li>
+<li><strong>Neutral current:</strong> the $Z$ coupling for a spin-1/2 composite has the form $\frac{g}{2\cos\theta_W}Z_\mu(g_V\bar\psi\gamma^\mu\psi+g_A\bar\psi\gamma^\mu\gamma_5\psi)$, with effective $g_V,g_A$ from constituents; it is parity-violating and short-ranged, not a Thomas term.</li>
+<li><strong>No colour composites:</strong> colour is not gauged, so no colour binding or colour-confined bound states exist; quark colour multiplicity is only a degeneracy.</li>
+</ol>
+<h2 id="preserved-numbers-and-qualifications">Preserved Numbers and Qualifications</h2>
+<p>Thomas half $1/2$ kinematic; neutral-current interaction with effective $g_V,g_A$ and massive $Z$; no $1/c^2$ Thomas term from the neutral current. Internal structure modifies $g$ and form factors only. No colour gauge sector or colour composites.</p>
+<h2 id="worked-numbers-and-relations">Worked Numbers and Relations</h2>
+<p>The following relations are the exact ones preserved from the full article; they introduce no new claim and no rounded value.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>relation</th>
+<th>content</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>gauge content</td>
+<td>four connections $W^1,W^2,W^3,B$; twelve species; one doublet</td>
+</tr>
+<tr>
+<td>colour</td>
+<td>multiplicity $3$ on quark sums only; no colour connection</td>
+</tr>
+<tr>
+<td>parameter count</td>
+<td>$17=4+9+4$ in the broken basis</td>
+</tr>
+<tr>
+<td>the Thomas half multiplies the electromagnetic spin–orbit coupling; the neutral-current term is a contact/vector coupling with no $1/c^2$ Thomas coefficient.</td>
+<td>preserved relation</td>
+</tr>
+<tr>
+<td>A composite particle's total spin is the sum of constituent spins and orbital angular momentum; under a Lorentz boost the spin transforms with the Wigner rotation, and the Thomas precession of the composite spin is the same kinematic effect as for an elementary Dirac particle.</td>
+<td>preserved relation</td>
+</tr>
+<tr>
+<td>The neutral current couples to the composite through its $Z$ charge and axial coupling, which are the sums of the constituent couplings weighted by the composite wave function. For a spin-1/2 composite the low-energy interaction is the same $Z\bar\psi\gamma^\mu(g_V-g_A\gamma_5)\psi$ form with effective $g_V,g_A$.</td>
+<td>preserved relation</td>
+</tr>
+</tbody>
+</table></div>
+<p>The qualifications are the same as in the full article: colour is not gauged, the dimension-four cut excludes higher-dimensional operators, the Standard Model parent is not edited, and the numerical values of the parameters are inputs rather than predictions.</p>
+<p>Kept in plain words, the content of this simplified article is the statement named in the title, with the same four connections, twelve species, one doublet, colour multiplicity three on quarks and seventeen parameters. The central relation, the counting of fields, and the deletion of the colour sector are stated once above and are not enlarged by the simplification. No new example, analogy or numerical claim is added here.</p>
+<p>For a check of the direction of the statements, read the full article's Calculation and Checks sections: the simplified version preserves the claim, the load-bearing ideas, the numbers and the qualifications, while omitting the explicit intermediate algebra, the longer tables and the cross-links. Where a symbol appeared in the full article, its plain-language gloss is the one given at first use above.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<p>A composite spin transforms under boosts like an elementary spin. Its Thomas half is therefore kinematic and universal. Internal structure changes the magnetic moment, charge radius and polarisability but not the Thomas coefficient. A neutral composite can still have a magnetic moment and couple to the $Z$ with effective vector and axial couplings. The neutral-current coupling is not a Thomas term, and no colour composites exist.</p>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>Composite spin obeys the universal Thomas half and can couple to the neutral current through effective $g_V,g_A$ form factors, with internal structure changing $g$ but not the Thomas coefficient and no colour composites in the category.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<p>It omits the Wigner-rotation derivation, the composite form-factor discussion, the explicit neutral-current Lagrangian normalization, the dense-medium precession remarks, the colour-confinement contrast, and the cross-links to the non-relativistic, carrier-count and neutral-current articles.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

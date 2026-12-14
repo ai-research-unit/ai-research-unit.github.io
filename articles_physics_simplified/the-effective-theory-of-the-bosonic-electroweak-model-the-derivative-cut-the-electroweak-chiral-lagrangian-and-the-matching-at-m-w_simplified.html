@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Effective Theory of the Bosonic Electroweak Model: The Derivative Cut, the Electroweak Chiral Lagrangian and the Matching at $M_W$__ (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. Below the bosonic electroweak model reduces by a derivative cut to the photon effective theory plus the electroweak chiral Lagrangian for the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-effective-theory-of-the-bosonic-electroweak-model-the-derivative-cut-the-electroweak-chiral-lagrangian-and-the-matching-at-math0-simplified"><strong>The Effective Theory of the Bosonic Electroweak Model: The Derivative Cut, the Electroweak Chiral Lagrangian and the Matching at $M_W$</strong> (simplified)</h1>
+<p>----&gt; <a href="../articles_physics/the-effective-theory-of-the-bosonic-electroweak-model-the-derivative-cut-the-electroweak-chiral-lagrangian-and-the-matching-at-m-w.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> Below $M_W$ the bosonic electroweak model reduces by a derivative cut to the photon effective theory plus the electroweak chiral Lagrangian for the Goldstone directions, with matching fixed by $g$, $g_{\mathrm Y}$ and $v$ and no spin-half, colour or Fermi operator.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<ol>
+<li><strong>Derivative cut.</strong> Keep $-\frac14F^2$, the two-derivative Goldstone term, and first gauge-invariant photon self-interactions at dimension eight.</li>
+<li><strong>Chiral Lagrangian.</strong> $U=e^{i\pi^a\tau_a/v}$, $\mathcal L_{\mathrm{chiral}}^{(2)}=\frac{v^2}{4}\operatorname{Tr}[(D_\mu U)^\dagger D^\mu U]$; with the Higgs kept, multiply by $(1+h/v)^2$.</li>
+<li><strong>Matching at $M_W$.</strong> Leading coefficients fixed by the scalar kinetic term; the $F^4$ term is a one-loop $W$ effect of order $\alpha^2/M_W^4$; no tree-level photon self-coupling.</li>
+<li><strong>Light content.</strong> Photon massless; Goldstones become longitudinal $W^\pm,Z$; Higgs kept if $m_h$ is near $M_W$.</li>
+<li><strong>Absences.</strong> No spin-half operator, no magnetic dipole, no four-fermion operator, no CKM/PMNS parameter, no colour or theta operator.</li>
+</ol>
+<h2 id="preserved-numbers-and-qualifications">Preserved Numbers and Qualifications</h2>
+<p>Threshold corrections of order $m_h^2/M_W^2$ appear if the Higgs is integrated out. The chiral description is the heavy-Higgs limit; the linear description applies when $h$ is retained.</p>
+<p>The derivative cut removes $W^\pm$, $Z$ and (if heavy) $h$; the massless photon survives and the Goldstone directions form the chiral field $U=\exp(i\pi^a\tau_a/v)$. The leading chiral Lagrangian is $\frac{v^2}{4}\operatorname{Tr}[(D_\mu U)^\dagger D^\mu U]$ with $D_\mu U=\partial_\mu U+ig\tau_aW^a_\mu U-ig_{\mathrm Y}B_\mu U\tau_3$; expanding it reproduces the Goldstone kinetic term and the vector masses. With the Higgs retained, the linear form has $\frac{v^2}{4}(1+h/v)^2\operatorname{Tr}[(D_\mu U)^\dagger D^\mu U]$ plus the Higgs kinetic and potential terms, reproducing the $hVV$ and $h^2VV$ couplings. Matching at $M_W$ fixes the leading Wilson coefficients from $g,g_{\mathrm Y},v$ and $m_h$ if retained; the photon coupling is $e$, and there is no Fermi four-fermion operator because there are no spin-half fields. The photon has no tree-level self-interaction; the first $F^4$ term is a one-loop $W$ loop of order $\alpha^2/M_W^4$, analogous to Euler–Heisenberg with the $W$ replacing the electron. There are no spin-half, colour, Yukawa, CKM, PMNS or theta operators, and no gluon or colour matching. The lower-energy theory is pure electromagnetism plus Higgs interactions from a $W$ loop.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<p>The bosonic electroweak effective theory is obtained by a derivative cut at $M_W$. The massive vectors and, if heavy, the Higgs are integrated out, leaving the photon and the Goldstone chiral matrix. The leading chiral term is $\frac{v^2}{4}\operatorname{Tr}[(D_\mu U)^\dagger D^\mu U]$ with $U=e^{i\pi^a\tau_a/v}$. Matching fixes its coefficients from $g$, $g_{\mathrm Y}$ and $v$, and the first photon self-interaction is a one-loop $W$ effect. There are no spin-half, colour, Fermi or theta operators.</p>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>Below $M_W$ the bosonic electroweak model becomes a photon EFT plus the electroweak chiral Lagrangian with coefficients fixed by $g$, $g_{\mathrm Y}$ and $v$, and no fermion or colour operators.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<p>The explicit operator basis beyond dimension six, the loop matching calculation for $F^4$, and the threshold-correction details.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Branches Not Taken in QCD+QED: A Scalar Sector, Weak Currents and the CKM Matrix (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. QCD+QED excludes a scalar sector, weak currents and the CKM matrix; each is structurally absent because the fermions are vector-like, the gauge…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="branches-not-taken-in-qcdqed-a-scalar-sector-weak-currents-and-the-ckm-matrix-simplified"><strong>Branches Not Taken in QCD+QED: A Scalar Sector, Weak Currents and the CKM Matrix (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/branches-not-taken-in-qcd-plus-qed-a-scalar-sector-weak-currents-and-the-ckm-matrix.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> QCD+QED excludes a scalar sector, weak currents and the CKM matrix; each is structurally absent because the fermions are vector-like, the gauge group is $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{\mathrm{em}}$, and both retained gauge interactions are flavour-diagonal.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-no-scalar-sector">1. No scalar sector</h3>
+<p>There is no $\mathrm{SU}(2)_L$ doublet to break, and the fermion masses are Dirac terms
+$$
+\mathcal L_{\mathrm{mass}}=-\sum_fm_f\bar q_fq_f-\sum_\alpha m_\alpha\bar\ell_\alpha\ell_\alpha,
+$$
+gauge invariant because the fermions are vector-like. Hence no Yukawa couplings, no symmetry breaking, no Higgs boson, no vev, no scalar quartic, no scalar loops or thresholds. A gauge-singlet scalar would be a deformation, not the Standard Model scalar.</p>
+<h3 id="2-no-weak-currents">2. No weak currents</h3>
+<p>The gauge group has no $\mathrm{SU}(2)_L$ and no hypercharge factor; the fermions are vector-like (left and right in the same representation). Hence no $W^\pm,Z$, no weak charged or neutral currents, no neutrinos, no weak thresholds, no weak corrections to $\alpha$. Flavour is conserved by both gauge interactions ($\delta_{ff'}$ in the photon and gluon vertices), and the vector-like content cancels the retained gauge anomalies pairwise.</p>
+<h3 id="3-no-ckm-matrix">3. No CKM matrix</h3>
+<p>Without a weak charged current there is no off-diagonal up-type–down-type coupling. Any unitary mixing matrix inserted between up-type and down-type quarks can be removed by the flavour rotations $U(3)_u\times U(3)_d$, which leave the kinetic, gauge and Dirac mass terms in diagonal form. There are no mixing angles and no CP-violating CKM phase; the only CP-odd parameter is $\theta_{\mathrm{QCD}}$.</p>
+<h3 id="4-the-three-are-connected">4. The three are connected</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Branch</th>
+<th>Would add</th>
+<th>Why absent</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Scalar</td>
+<td>doublet, Higgs, Yukawa, vev</td>
+<td>no $\mathrm{SU}(2)_L$; vector-like masses need no Yukawa; no symmetry breaking</td>
+</tr>
+<tr>
+<td>Weak currents</td>
+<td>$W^\pm,Z$, chiral gauge content, neutrinos</td>
+<td>gauge group is $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{\mathrm{em}}$; vector-like fermions</td>
+</tr>
+<tr>
+<td>CKM</td>
+<td>three angles + one phase</td>
+<td>flavour-diagonal gauge couplings; removable by flavour rotations</td>
+</tr>
+</tbody>
+</table></div>
+<p>The weak currents need the scalar for mass and the CKM matrix for the charged current; the scalar needs the weak group to be a doublet; the CKM matrix needs the weak charged current to be physical.</p>
+<h3 id="5-retained-content">5. Retained content</h3>
+<p>Colour and electromagnetic interactions, nine vector-like charged fermions, Dirac masses, theta term. No scalar, weak, neutrino or CKM entry appears in any retained equation.</p>
+<h3 id="6-additional-review-points">6. Additional review points</h3>
+<ul>
+<li>A scalar sector would add a spin-zero field, a potential, Yukawa couplings, and new scalar parameters; in QCD+QED the fermion masses are Dirac parameters and need no scalar.</li>
+<li>Weak currents would add the weak gauge bosons and chiral fermion representations, changing the gauge group and anomaly structure.</li>
+<li>The CKM matrix belongs to flavour-changing weak charged currents; QCD+QED has no flavour-changing current and no mixing matrix.</li>
+<li>The deleted branches are not infinitesimal deformations: their masses and couplings would change the spectrum and precision observables.</li>
+<li>Restoring all branches returns the Standard Model with nineteen parameters and twelve gauge bosons.</li>
+</ul>
+<h3 id="why-this-article-is-longer-than-a-bare-definition">Why this article is longer than a bare definition</h3>
+<p>The full article describes each deleted branch, its parameter and anomaly consequences, and why the branches are absent rather than small or hidden; it also explains that restoring them recovers the parent theory.</p>
+<h3 id="7-key-checks-and-limits">7. Key checks and limits</h3>
+<p><strong>Derivation snapshot.</strong> A scalar sector would require a new spin-zero field with its kinetic term, potential, and couplings to the fermions; it would add scalar parameters and a scalar loop to the beta functions, and its mass and quartic would be new inputs. In the Standard Model the scalar doublet is responsible for the weak symmetry breaking and the Yukawa couplings that generate the charged-fermion masses; in QCD+QED the nine masses are already Dirac parameters and no scalar is needed.</p>
+<p><strong>Counting check.</strong> The deleted branches are the scalar doublet and its potential/Yukawa terms, the weak bosons and chiral weak currents, and the CKM mixing matrix. None appears as a field, term, or parameter in QCD+QED.</p>
+<p><strong>Limit check.</strong> Adding the branches one at a time: scalar adds scalar parameters and Yukawa couplings; weak bosons add two gauge couplings and new gauge fields; CKM adds flavour mixing. Only restoring all of them gives the Standard Model's nineteen parameters.</p>
+<p><strong>Place in the category.</strong> The addition is studied in Deformations of QCD+QED; the projection that removes these branches is Origin of the Model. The complete parent is The Complete Lagrangian Density of the Standard Model. The parent limits are obtained by setting the other coupling to zero, and the boundary statements above identify which fields and parameters are deleted.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<p>QCD+QED has no scalar sector because its fermions are vector-like and their Dirac masses need no Yukawa coupling or symmetry breaking. It has no weak currents because the gauge group is $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{\mathrm{em}}$ with vector-like fermions, so there are no $W/Z$ bosons or neutrinos. It has no CKM matrix because both retained gauge couplings are flavour-diagonal, so any unitary mixing is removable by flavour rotations. The three absences are connected: the weak currents need the scalar for mass and the CKM matrix for the charged current. Only $\theta_{\mathrm{QCD}}$ remains as a CP-odd parameter.</p>
+<h2 id="the-one-sentence-version">The One-Sentence Version</h2>
+<p>No scalar, no weak currents and no CKM matrix exist in QCD+QED because the gauge group is $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{\mathrm{em}}$, the fermions are vector-like, and the retained gauge couplings are flavour-diagonal.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<p>The explicit Standard Model scalar Lagrangian, the detailed weak-current representation theory, the CKM counting and phase-absorption argument, and the anomaly cancellation discussion are compressed. The full article includes the branch table and the checks.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

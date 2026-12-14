@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Free Bosonic Layer: Maxwell, Proca and Klein–Gordon — Biquaternion Universe</title>
+  <meta name="description" content="We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-free-bosonic-layer-maxwell-proca-and-kleingordon"><strong>The Free Bosonic Layer: Maxwell, Proca and Klein–Gordon</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-free-bosonic-layer-maxwell-proca-and-klein-gordon_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<p>We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives. The only gauge group is $\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$ with one scalar doublet; all fields in this category are bosonic.</p>
+<h2 id="introduction">Introduction</h2>
+<p><strong>The claim.</strong> The free bosonic layer is the zero-coupling boundary of the bosonic electroweak model: four vector fields with kinetic and mass terms, one real scalar with kinetic and mass terms, and all vertices deleted. The photon is a free Maxwell field; $W^\pm$ and $Z$ are free Proca fields; the physical Higgs is a free real Klein–Gordon field. The layer is consistent, exactly solvable and has three mass parameters.</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;
+\mathcal L_{\mathrm{free}}
+=-\frac14F_{\mu\nu}F^{\mu\nu}
+-\frac12W^+_{\mu\nu}W^{-\mu\nu}
+-\frac14Z_{\mu\nu}Z^{\mu\nu}
++M_W^2W^+_\mu W^{-\mu}
++\frac12M_Z^2Z_\mu Z^\mu
++\frac12\partial_\mu h\,\partial^\mu h-\frac12m_h^2h^2 .\;}
+$$</p>
+<p>There are no gauge couplings, no gauge vertices, no scalar potential and no ghosts. The two vector masses $M_W,M_Z$ are independent because the symmetry relations are vertices that have been deleted.</p>
+<h2 id="field-content-and-equations">Field Content and Equations</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Type</th>
+<th>Mass</th>
+<th>Equation</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$A_\mu$</td>
+<td>Maxwell</td>
+<td>$0$</td>
+<td>$\partial_\mu F^{\mu\nu}=0$</td>
+</tr>
+<tr>
+<td>$W^\pm_\mu$</td>
+<td>Proca</td>
+<td>$M_W$</td>
+<td>$\partial_\mu W^{\pm\mu\nu}+M_W^2W^{\pm\nu}=0$</td>
+</tr>
+<tr>
+<td>$Z_\mu$</td>
+<td>Proca</td>
+<td>$M_Z$</td>
+<td>$\partial_\mu Z^{\mu\nu}+M_Z^2Z^\nu=0$</td>
+</tr>
+<tr>
+<td>$h$</td>
+<td>Klein–Gordon</td>
+<td>$m_h$</td>
+<td>$(\Box+m_h^2)h=0$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The photon has two transverse polarisations and a residual free gauge redundancy $A_\mu\to A_\mu+\partial_\mu\chi$ with no ghost needed for the free field. Each Proca field has three polarisations, with the constraint $\partial_\mu W^\mu=0$ (and likewise for $Z$) following from the divergence of the Proca equation; the longitudinal mode propagates with the numerator $q_\mu q_\nu/M^2$ but in the free theory there is no interaction to grow an amplitude. The scalar has one real degree of freedom.</p>
+<p>The free propagators are</p>
+<p>$$
+D^{AA}_{\mu\nu}(q)=\frac{-i}{q^2+i\varepsilon}\left(g_{\mu\nu}-\frac{q_\mu q_\nu}{q^2}\right),
+\qquad
+D^{WW}_{\mu\nu}(q)=\frac{-i}{q^2-M_W^2+i\varepsilon}\left(g_{\mu\nu}-\frac{q_\mu q_\nu}{M_W^2}\right),
+$$</p>
+<p>and the analogous $Z$ and scalar propagators $i/(q^2-m_h^2+i\varepsilon)$. The total physical count is $2+3+3+3+1=12$ states, matching the broken-phase count of the full bosonic model.</p>
+<h2 id="parameters-and-consistency">Parameters and Consistency</h2>
+<p>The parameters are the three masses $M_W,M_Z,m_h$; the photon is massless. There are no couplings $g,g_{\mathrm Y},e,\theta_W$ and no quartic $\lambda$: the amplitudes of the free layer do not measure them. The masses are independent; the tree-level relation $M_W=M_Z\cos\theta_W$ belongs to the interacting model and is not a relation among free masses.</p>
+<p>The theory is free, hence unitary, exactly solvable and trivially renormalisable: there are no loops with vertices, no divergences beyond the free normalisation and no anomalies. There are no Goldstones, no spin-half fields and no colour fields. The global symmetry of the free massive vectors includes charge rotations of $W^\pm$ and phase rotations of the real scalar (trivial); the photon remains a massless gauge field.</p>
+<h2 id="how-the-layer-is-reached">How the Layer Is Reached</h2>
+<p>The layer is obtained from the bosonic electroweak model by deleting every vertex:</p>
+<ul>
+<li>set $g=g_{\mathrm Y}=0$ (or delete the gauge interactions and the scalar coupling);</li>
+<li>delete the Higgs cubic and quartic terms;</li>
+<li>keep only the mass terms $M_W^2W^+W^-+\frac12M_Z^2Z^2$, the Maxwell term, and the Klein–Gordon term for $h$;</li>
+<li>delete the Goldstone fields (or fix them to zero); they have no kinetic mixing without the gauge vertices.</li>
+</ul>
+<p>The result is the direct sum of free Maxwell, free Proca and free Klein–Gordon. It is the boundary used in the approximation articles when a loop or interaction is switched off.</p>
+<h2 id="the-free-lagrangian-and-the-equations-of-motion">The Free Lagrangian and the Equations of Motion</h2>
+<p>The free layer is the quadratic part of the bosonic electroweak density after all interactions and all mass-generating vertices have been removed. Its Lagrangian is</p>
+<p>$$
+\mathcal L_{\mathrm{free}}
+=-\frac14F_{\mu\nu}F^{\mu\nu}
+-\frac12W^+_{\mu\nu}W^{-\mu\nu}
+-\frac14Z_{\mu\nu}Z^{\mu\nu}
++M_W^2W^+_\mu W^{-\mu}
++\frac12M_Z^2Z_\mu Z^\mu
++\frac12\partial_\mu h\,\partial^\mu h-\frac12m_h^2h^2.
+$$</p>
+<p>The equations of motion are:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Equation</th>
+<th>Constraint</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$A_\mu$</td>
+<td>$\partial_\mu F^{\mu\nu}=0$</td>
+<td>gauge redundancy $A_\mu\to A_\mu+\partial_\mu\chi$</td>
+</tr>
+<tr>
+<td>$W^\pm_\mu$</td>
+<td>$\partial_\mu W^{\pm\mu\nu}+M_W^2W^{\pm\nu}=0$</td>
+<td>$\partial_\mu W^{\pm\mu}=0$</td>
+</tr>
+<tr>
+<td>$Z_\mu$</td>
+<td>$\partial_\mu Z^{\mu\nu}+M_Z^2Z^\nu=0$</td>
+<td>$\partial_\mu Z^\mu=0$</td>
+</tr>
+<tr>
+<td>$h$</td>
+<td>$(\Box+m_h^2)h=0$</td>
+<td>none</td>
+</tr>
+</tbody>
+</table></div>
+<p>The Proca constraint follows by taking the divergence of the Proca equation: $\partial_\nu\partial_\mu W^{\mu\nu}=0$ identically because $W^{\mu\nu}$ is antisymmetric, so $M_W^2\partial_\nu W^\nu=0$. The constraint removes the would-be scalar mode and leaves three polarisations. The photon has the Maxwell gauge redundancy; in the free theory one may fix the gauge without ghosts, because the abelian ghost decouples. The scalar is a single real Klein–Gordon field with one degree of freedom.</p>
+<h2 id="the-propagators-and-the-physical-spectrum">The Propagators and the Physical Spectrum</h2>
+<p>In momentum space the free propagators are</p>
+<p>$$
+D^{AA}_{\mu\nu}(q)=-\frac{i}{q^2+i\varepsilon}
+\left(g_{\mu\nu}-\frac{q_\mu q_\nu}{q^2}\right),
+\qquad
+D^{WW}_{\mu\nu}(q)=-\frac{i}{q^2-M_W^2+i\varepsilon}
+\left(g_{\mu\nu}-\frac{q_\mu q_\nu}{M_W^2}\right),
+$$</p>
+<p>and the same form for $Z$ with $M_Z$, and $i/(q^2-m_h^2+i\varepsilon)$ for the scalar. The photon propagator is shown in Landau gauge; in Feynman gauge the numerator is $-i g_{\mu\nu}/(q^2+i\varepsilon)$. The Proca numerator has the longitudinal term $q_\mu q_\nu/M_W^2$, which in a free theory is harmless because there is no vertex to attach to a growing amplitude; in the interacting theory this term is the source of the longitudinal unitarity problem and is cancelled by the Goldstone/Higgs sector.</p>
+<p>The physical spectrum is:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>State</th>
+<th style="text-align: right;">Count</th>
+<th style="text-align: right;">Mass</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>photon</td>
+<td style="text-align: right;">$2$</td>
+<td style="text-align: right;">$0$</td>
+</tr>
+<tr>
+<td>$W^+$</td>
+<td style="text-align: right;">$3$</td>
+<td style="text-align: right;">$M_W$</td>
+</tr>
+<tr>
+<td>$W^-$</td>
+<td style="text-align: right;">$3$</td>
+<td style="text-align: right;">$M_W$</td>
+</tr>
+<tr>
+<td>$Z$</td>
+<td style="text-align: right;">$3$</td>
+<td style="text-align: right;">$M_Z$</td>
+</tr>
+<tr>
+<td>Higgs</td>
+<td style="text-align: right;">$1$</td>
+<td style="text-align: right;">$m_h$</td>
+</tr>
+<tr>
+<td>total</td>
+<td style="text-align: right;">$12$</td>
+<td style="text-align: right;"></td>
+</tr>
+</tbody>
+</table></div>
+<p>The count matches the broken-phase count of the interacting bosonic electroweak model. The photon's two polarisations are transverse, the massive vectors have three each and the scalar has one. There are no Goldstones and no ghosts in the physical spectrum.</p>
+<h2 id="parameters-independence-and-symmetries">Parameters, Independence and Symmetries</h2>
+<p>The parameters of the free layer are the three masses $M_W,M_Z,m_h$; the photon mass is zero. The gauge couplings $g,g_{\mathrm Y}$ and $e$, the angle $\theta_W$ and the quartic $\lambda$ are absent because the corresponding vertices have been deleted. The relation $M_W=M_Z\cos\theta_W$ belongs to the interacting theory and is not a relation among the three free masses; in the free layer $M_W$ and $M_Z$ are independent. The relation $M_Z\ge M_W$ need not hold in the free parameter space.</p>
+<p>The free theory has the global symmetry group generated by the phase rotation of $W^\pm$ (electric charge), the real shift/phase of $h$ only in the quadratic approximation (the mass term is even in $h$ and the kinetic term is shift invariant, so the free scalar has an accidental $\mathbb Z_2$ $h\to-h$), and the Poincaré group. The photon is a free abelian gauge field with its local $\mathrm{U}(1)$ gauge redundancy. There is no non-abelian gauge symmetry in the free massive sector because the gauge couplings that would make it local have been set to zero; the massive vectors are simply free Proca fields with a global charge rotation for $W^\pm$.</p>
+<p>The free theory is unitary, exactly solvable and trivially renormalisable: there are no interaction vertices, so there are no loop diagrams with vertices, no ultraviolet divergences beyond the free field normalisation and no anomalies. It serves as the boundary condition for perturbation theory at zero coupling and as the free limit used in the approximation articles. It is obtained from the bosonic electroweak model by setting the gauge couplings and the scalar self-coupling to zero, deleting the Goldstone fields and keeping only the quadratic terms; the masses remain as independent parameters of the free Lagrangian.</p>
+<h2 id="checks-on-the-free-layer">Checks on the Free Layer</h2>
+<p>First, the four vector fields consist of a massless photon and massive $W^\pm$ and $Z$, plus one real scalar; the photon is massless. Second, the parameters are $M_W,M_Z,m_h$ and the photon mass is zero. Third, the equations are Maxwell, Proca and Klein–Gordon and the propagators are as displayed. Fourth, the physical state count is $2+3+3+3+1=12$. Fifth, there are no vertices, gauge couplings, scalar potential, Goldstones, ghosts, spin-half fields or colour fields. Sixth, the free theory is unitary and exactly solvable, with independent $M_W$ and $M_Z$. These checks confirm that the free layer is the consistent zero-coupling boundary of the bosonic electroweak model.</p>
+<h2 id="additional-structural-notes">Additional Structural Notes</h2>
+<h2 id="canonical-quantisation-and-counting">Canonical Quantisation and Counting</h2>
+<p>The free layer can be quantised mode by mode. The photon field has the standard mode expansion with two transverse creation operators per momentum and a residual gauge redundancy that is removed by a gauge choice; the Proca field has three independent creation operators per momentum, with the constraint $\partial_\mu W^\mu=0$ eliminating the fourth component, and the real scalar has one creation operator per momentum. The Hamiltonian is a sum of free harmonic oscillators with frequencies $\omega_A(|\mathbf p|)=|\mathbf p|$, $\omega_W(|\mathbf p|)=\sqrt{\mathbf p^2+M_W^2}$, $\omega_Z(|\mathbf p|)=\sqrt{\mathbf p^2+M_Z^2}$ and $\omega_h(|\mathbf p|)=\sqrt{\mathbf p^2+m_h^2}$. The total number of physical polarisations is therefore $2+3+3+3+1=12$, matching the broken-phase count of the interacting bosonic electroweak model, and there are no ghosts or negative-norm states in the physical Hilbert space. The free theory has no interactions, so its S-matrix is the identity on the free Fock space; the only nonzero amplitudes are free propagation and the free two-point functions. The masses $M_W,M_Z,m_h$ are independent parameters because the relations $M_W=gv/2$ and $M_Z=\sqrt{g^2+g_{\mathrm Y}^2}v/2$ involve the gauge couplings and the vacuum expectation value, which are absent in the free layer. The photon mass is protected to be zero by the residual abelian gauge redundancy. There are no Goldstones, no ghosts in the physical spectrum, no spin-half fields and no colour fields; the layer is the direct sum of Maxwell, Proca and Klein–Gordon theories and is the zero-coupling boundary used throughout the approximation articles.</p>
+<h2 id="standing">Standing</h2>
+<p>The layer is the third particular case of <a href="the-particular-cases-of-the-bosonic-electroweak-model-charged-proca-the-higgs-sector-and-the-free-bosonic-layer.html">The Particular Cases of the Bosonic Electroweak Model</a>. The parent free layer is <a href="the-electroweak-free-layer-four-vectors-twelve-species-and-one-scalar-without-vertices.html">The Electroweak Free Layer</a>. The interacting density is <a href="the-complete-lagrangian-density-of-the-bosonic-electroweak-model.html">The Complete Lagrangian Density of the Bosonic Electroweak Model</a>.</p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li>Four vectors: massless photon and massive $W^\pm,Z$; one real scalar.</li>
+<li>Parameters: $M_W,M_Z,m_h$; photon mass zero.</li>
+<li>Maxwell, Proca and Klein–Gordon equations; propagators as stated.</li>
+<li>Physical states $2+3+3+3+1=12$.</li>
+<li>No vertices, gauge couplings, scalar potential, Goldstones, ghosts, spin-half fields or colour.</li>
+<li>Free theory: unitary, exactly solvable, no anomalies; $M_W,M_Z$ independent.</li>
+</ol>
+<h2 id="summary">Summary</h2>
+<p>The free bosonic layer keeps free Maxwell, Proca ($W^\pm,Z$) and Klein–Gordon ($h$) fields with all interactions deleted. Its parameters are the three masses $M_W,M_Z,m_h$, and the photon is massless.</p>
+<p>The layer is a consistent free theory with twelve physical states and no vertices, Goldstones, spin-half fields or colour. The vector masses are independent because the interacting relations were vertices that have been removed.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$F_{\mu\nu}$</td>
+<td>Photon field strength</td>
+</tr>
+<tr>
+<td>$W^\pm_{\mu\nu},Z_{\mu\nu}$</td>
+<td>Proca field strengths</td>
+</tr>
+<tr>
+<td>$M_W,M_Z$</td>
+<td>Vector masses</td>
+</tr>
+<tr>
+<td>$m_h$</td>
+<td>Scalar mass</td>
+</tr>
+<tr>
+<td>$h$</td>
+<td>Real Klein–Gordon field</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-particular-cases-of-the-bosonic-electroweak-model-charged-proca-the-higgs-sector-and-the-free-bosonic-layer.html">The Particular Cases of the Bosonic Electroweak Model</a>. The three cases.</li>
+<li><a href="the-electroweak-free-layer-four-vectors-twelve-species-and-one-scalar-without-vertices.html">The Electroweak Free Layer</a>. The parent free layer with spin-half species.</li>
+<li><a href="the-higgs-sector-one-real-scalar-without-gauge-fields.html">The Higgs Sector: One Real Scalar Without Gauge Fields</a>. The scalar part.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

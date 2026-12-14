@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Applications of QCD+QED: Bound States, Compton Scattering and Radiative Corrections (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. At low energy QCD+QED binds and via Coulombic potentials, scatters photons through Klein–Nishina-type amplitudes, and corrects precision…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-applications-of-qcdqed-bound-states-compton-scattering-and-radiative-corrections-simplified"><strong>The Applications of QCD+QED: Bound States, Compton Scattering and Radiative Corrections (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-applications-of-qcd-plus-qed-bound-states-compton-scattering-and-radiative-corrections.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> At low energy QCD+QED binds $e^+e^-$ and $q\bar q$ via Coulombic potentials, scatters photons through Klein–Nishina-type amplitudes, and corrects precision observables through one-loop diagrams of the nine charged species.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-bound-states">1. Bound states</h3>
+<p>Electron–positron (and hydrogen) bind by the photon Coulomb potential $V=-\alpha/r$. With reduced mass $\mu=m_e/2$,
+$$
+E_n=-\frac{\mu\alpha^2}{2n^2}=-\frac{m_e\alpha^2}{4n^2},
+$$
+so positronium's ground state is $-6.8\ \mathrm{eV}$. Heavy quarkonium binds by
+$$
+V_{q\bar q}(r)=-\frac{C_F\alpha_s}{r}+\sigma r,\qquad C_F=\frac43,
+$$
+at short distance plus confinement. The colour-octet channel is repulsive; only the colour singlet binds. No weak or scalar exchange contributes.</p>
+<h3 id="2-compton-scattering">2. Compton scattering</h3>
+<p>Electron–photon scattering follows the Klein–Nishina formula
+$$
+\frac{d\sigma}{d\Omega}=\frac{\alpha^2}{2m_e^2}\left(\frac{\omega'}{\omega}\right)^2
+\left(\frac{\omega'}{\omega}+\frac{\omega}{\omega'}-\sin^2\theta\right),
+\quad
+\frac{\omega'}{\omega}=\frac{1}{1+(\omega/m_e)(1-\cos\theta)}.
+$$
+For a quark, the same formula applies with $m_f$ and $Q_f^2$, and the coloured final quark fragments into a jet. At one higher order $\gamma q\to\gamma q g$ carries an extra $g_s$; the colour analogue $gq\to gq$ has colour factors $(T^aT^b)_{ij}$ and $(T^bT^a)_{ij}$.</p>
+<h3 id="3-radiative-corrections">3. Radiative corrections</h3>
+<p>The one-loop electron anomalous magnetic moment is
+$$
+a_e=\frac{\alpha}{2\pi}\simeq1.161\times10^{-3}.
+$$
+Photon vacuum polarisation receives loops from all nine charged species with coefficient
+$$
+b_{\mathrm{em}}=\frac43\sum_\psi N_cQ_\psi^2=\frac43\cdot8=\frac{32}{3},
+$$
+where $\sum_\psi N_cQ_\psi^2=3(3\cdot4/9+3\cdot1/9)+3=8$. The running $\alpha(Q^2)$ follows with thresholds at the fermion masses. No weak or scalar loop exists in this category.</p>
+<h3 id="4-scheme-independence">4. Scheme independence</h3>
+<p>The finite parts are fixed by the counterterms and subtraction scheme; physical observables such as $a_e$ and cross-sections are independent of the renormalisation scale when written in terms of $\alpha$ and the masses.</p>
+<h3 id="6-additional-review-points">6. Additional review points</h3>
+<ul>
+<li>Short-distance colour binding is Coulomb-like with singlet coefficient $C_F=4/3$; the octet channel is repulsive.</li>
+<li>Electromagnetic binding adds $Q_1Q_2\alpha/r$ and produces positronium and hydrogen-like states.</li>
+<li>Compton scattering is the gauge-invariant sum of photon attachments to the fermion line; the Ward identity protects it.</li>
+<li>Radiative corrections are organised by powers of $\alpha$ and $\alpha_s$, with mixed corrections suppressed by their product.</li>
+<li>Composite low-energy electromagnetic moments and polarisabilities are non-perturbative inputs when colour binding is strong.</li>
+</ul>
+<h3 id="why-this-article-is-longer-than-a-bare-definition">Why this article is longer than a bare definition</h3>
+<p>The full article treats the colour and electromagnetic binding potentials, the non-relativistic expansion, the Compton amplitude and Ward identity, and the organisation of mixed radiative corrections.</p>
+<h3 id="7-key-checks-and-limits">7. Key checks and limits</h3>
+<p><strong>Derivation snapshot.</strong> For a heavy quark–antiquark pair the short-distance potential is colour-Coulomb with coefficient $C_F=4/3$ in the singlet channel and a repulsive octet channel; the electromagnetic potential adds $Q_1Q_2\alpha/r$. The non-relativistic bound-state energy is obtained from the Schrödinger equation with these potentials at leading order, with relativistic and spin-dependent corrections in powers of the velocity.</p>
+<p><strong>Counting check.</strong> The colour-Coulomb singlet coefficient is $C_F=4/3$; the octet channel is repulsive. The electromagnetic potential adds $Q_1Q_2\alpha/r$ with the charges of the constituents.</p>
+<p><strong>Limit check.</strong> Set $g_s=0$: colour binding disappears and only electromagnetic bound states remain. Set $e=0$: positronium-like electromagnetic binding disappears and only colour singlets remain.</p>
+<p><strong>Place in the category.</strong> The bound-state corner is developed in The Non-Relativistic Corner and The Colour Coulomb Potential; the scattering amplitudes are in The Tree Amplitudes. The parent limits are obtained by setting the other coupling to zero, and the boundary statements above identify which fields and parameters are deleted.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<p>Positronium and hydrogen bind by the $1/r$ photon potential with levels $E_n=-\mu\alpha^2/(2n^2)$, and heavy quarkonium binds by $-C_F\alpha_s/r+\sigma r$. The colour-octet channel is repulsive while the singlet binds. Compton scattering obeys the Klein–Nishina formula for electrons and the same form for quarks, with extra gluon emission at order $g_s$. The one-loop electron anomalous moment is $\alpha/(2\pi)$ and the photon vacuum polarisation coefficient is $32/3$ from the nine charged species. No weak or scalar contribution is present.</p>
+<h2 id="the-one-sentence-version">The One-Sentence Version</h2>
+<p>QCD+QED gives Coulombic positronium and quarkonium binding, Klein–Nishina Compton scattering, $a_e=\alpha/(2\pi)$, and vacuum polarisation with $b_{\mathrm{em}}=32/3$.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<p>The detailed derivation of the colour-octet potential, the proton Compton regime and matching, the threshold treatment of the running, and the discussion of mixed radiative corrections are compressed. The full article includes the checks on the Thomson limit and the ground-state energy.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Hyperfine Splitting as a Corner-Only Number (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The hyperfine splitting is a short-distance spin–spin observable, not a parameter: for positronium and for quarkonium, derived in the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-hyperfine-splitting-as-a-corner-only-number-simplified"><strong>The Hyperfine Splitting as a Corner-Only Number (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-hyperfine-splitting-as-a-corner-only-number.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The hyperfine splitting is a short-distance spin–spin observable, not a parameter: $\tfrac{7}{12}m_e\alpha^4$ for positronium and $\tfrac{32\pi\alpha_s}{9m_Q^2}|\psi(0)|^2$ for quarkonium, derived in the non-relativistic corner from $\alpha$, $\alpha_s$, the masses and the wavefunction at the origin.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-hyperfine-contact-interaction">1. Hyperfine contact interaction</h3>
+<p>For two spin-$\tfrac12$ particles with magnetic moments, the Fermi contact spin–spin potential is
+$$
+V_{\mathrm{hf}}(\mathbf r)
+=\frac{2\pi}{3}\frac{g_1g_2Q_1Q_2\alpha}{m_1m_2}\mathbf S_1\cdot\mathbf S_2\,\delta^3(\mathbf r)
++\text{tensor/spin-orbit},
+$$
+with matrix element
+$$
+\Delta E_{\mathrm{hf}}
+=\frac{8\pi}{3}\frac{g_1g_2Q_1Q_2\alpha}{m_1m_2}
+\langle\mathbf S_1\cdot\mathbf S_2\rangle|\psi(0)|^2.
+$$
+For quarks the colour factor $\mathbf T_1\cdot\mathbf T_2$ replaces $Q_1Q_2$; in the singlet it equals $-C_F=-4/3$, giving
+$$
+V_{\mathrm{hf}}^{\mathrm{colour}}
+=\frac{8\pi\alpha_s}{3m_Q^2}\mathbf S_1\cdot\mathbf S_2\,\mathbf T_1\cdot\mathbf T_2\,\delta^3(\mathbf r).
+$$</p>
+<h3 id="2-positronium">2. Positronium</h3>
+<p>With $\mu=m_e/2$, $|\psi(0)|^2=(m_e\alpha/2)^3/\pi$, and spin difference $\langle\mathbf S_1\cdot\mathbf S_2\rangle_{\mathrm{triplet}}-\langle\cdot\rangle_{\mathrm{singlet}}=1$,
+$$
+\Delta E_{\mathrm{hfs}}^{\mathrm{Ps}}
+=\frac{7}{12}m_e\alpha^4
+\simeq8.4\times10^{-4}\ \mathrm{eV}
+\quad(\Delta\nu\simeq203\ \mathrm{GHz}).
+$$
+The $7/12$ is contact $1/2$ plus one-photon annihilation $1/12$. Para-positronium ($^1S_0$)\to2\gamma$, ortho-positronium ($^3S_1$)\to3\gamma.</p>
+<h3 id="3-heavy-quarkonium">3. Heavy quarkonium</h3>
+<p>With Coulomb wavefunction
+$$
+|\psi(0)|^2=\frac{(\mu C_F\alpha_s)^3}{\pi}
+=\frac{1}{\pi}\left(\frac{2m_Q\alpha_s}{3}\right)^3
+\quad(C_F=4/3),
+$$
+the leading splitting is
+$$
+\Delta M_{\mathrm{hfs}}
+=\frac{32\pi\alpha_s}{9m_Q^2}|\psi(0)|^2
+=\frac{256}{243}m_Q\alpha_s^4
+\simeq1.05\,m_Q\alpha_s^4.
+$$
+For charm ($m_c\simeq1.3\ \mathrm{GeV}$, $\alpha_s\sim0.3$–$0.4$) this gives tens of MeV; the physical $J/\psi$–$\eta_c$ is $\simeq117\ \mathrm{MeV}$ after confining/relativistic corrections. Bottomonium ($\Upsilon$–$\eta_b$) is smaller. Light-hadron splittings (e.g. $\rho$–$\pi\simeq630\ \mathrm{MeV}$) are non-perturbative, not corner-computable.</p>
+<h3 id="4-why-corner-only">4. Why corner-only</h3>
+<p>The theory still has 12 parameters; the splitting is not among them. It is a derived observable requiring the short-distance/non-relativistic expansion and the wavefunction at the origin (non-perturbative in general). It is not needed for renormalisability, unitarity or anomaly cancellation. Higher-order corrections enter at relative $O(\alpha)$ (positronium) or via relativistic/confining effects (quarkonium).</p>
+<h3 id="5-absence-of-weak-contributions">5. Absence of weak contributions</h3>
+<p>No $Z$-exchange, $W$-exchange, Higgs or neutrino loop contributes; only colour and electromagnetic contact interactions appear.</p>
+<h3 id="6-additional-review-points">6. Additional review points</h3>
+<ul>
+<li>Hyperfine splitting is the spin-triplet minus spin-singlet energy difference, derived from the short-distance spin–spin interaction.</li>
+<li>In positronium the leading splitting is $\tfrac{7}{12}m_e\alpha^4$.</li>
+<li>In heavy quarkonium the leading splitting is $\tfrac{32\pi\alpha_s}{9m_Q^2}|\psi(0)|^2$, with the wave function at the origin from the short-distance Coulomb potential.</li>
+<li>The splitting is not a Lagrangian parameter; it is a derived number that can be used to extract $\alpha_s$ or a quark mass.</li>
+<li>With the weak, scalar, and neutrino sectors deleted, only colour and electromagnetic hyperfine contributions are present.</li>
+</ul>
+<h3 id="why-this-article-is-longer-than-a-bare-definition">Why this article is longer than a bare definition</h3>
+<p>The full article derives the spin–spin contact interaction, evaluates the positronium and quarkonium splittings, explains the dependence on the wave function at the origin, and stresses that the splitting is a derived corner observable rather than an input parameter.</p>
+<h3 id="7-key-checks-and-limits">7. Key checks and limits</h3>
+<p><strong>Derivation snapshot.</strong> The spin–spin interaction between two magnetic moments plus the Darwin/Fermi contact term gives a potential proportional to $\boldsymbol\sigma_1\cdot\boldsymbol\sigma_2$ times a delta function at the origin. Taking the expectation value in the non-relativistic Coulomb wave function yields the splitting between triplet ($S=1$) and singlet ($S=0$) states.</p>
+<p><strong>Counting check.</strong> Positronium hyperfine splitting at leading order is $\tfrac{7}{12}m_e\alpha^4$; quarkonium is $\tfrac{32\pi\alpha_s}{9m_Q^2}|\psi(0)|^2$. Both are derived from the short-distance spin–spin potential and wave function, not parameters of the density.</p>
+<p><strong>Limit check.</strong> Set $\alpha=0$: the positronium hyperfine splitting vanishes. Set $\alpha_s=0$: the quarkonium hyperfine splitting vanishes and the colour Coulomb wave function is undefined in the confined theory. The absence of weak interactions removes any weak hyperfine term in both.</p>
+<p><strong>Place in the category.</strong> The splitting uses The Non-Relativistic Corner and The Colour–Coulomb Potential. It is a corner-only observable in the sense of The Applications of QCD+QED. The parent limits are obtained by setting the other coupling to zero, and the boundary statements above identify which fields and parameters are deleted.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<p>The hyperfine splitting is the short-distance spin–spin energy difference between triplet and singlet bound states. In positronium it is $\tfrac{7}{12}m_e\alpha^4\simeq8.4\times10^{-4}\ \mathrm{eV}$ ($203\ \mathrm{GHz}$), from the contact term plus one-photon annihilation. In heavy quarkonium the leading formula is $\Delta M=\tfrac{32\pi\alpha_s}{9m_Q^2}|\psi(0)|^2$, which in the Coulombic approximation becomes $\tfrac{256}{243}m_Q\alpha_s^4$ with $C_F=4/3$. It is a derived corner number, not a parameter, and does not affect renormalisability or anomaly cancellation. No weak or neutrino contribution exists.</p>
+<h2 id="the-one-sentence-version">The One-Sentence Version</h2>
+<p>Hyperfine splitting is a derived short-distance spin–spin number — $\tfrac{7}{12}m_e\alpha^4$ for positronium and $\tfrac{32\pi\alpha_s}{9m_Q^2}|\psi(0)|^2$ for quarkonium — not a parameter of QCD+QED.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<p>The detailed magnetic dipole/Darwin potential derivation, the separation of contact and annihilation terms, the light-hadron non-perturbative discussion, and the table of splittings are compressed. The full article gives the checks.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

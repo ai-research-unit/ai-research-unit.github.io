@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Charged-Current and Neutral-Current Pieces of the Electroweak Model__ (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The fermion kinetic term produces three electroweak couplings: the electromagnetic current with, the left-handed charged current with and the CKM…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-charged-current-and-neutral-current-pieces-of-the-electroweak-model-simplified"><strong>The Charged-Current and Neutral-Current Pieces of the Electroweak Model</strong> (simplified)</h1>
+<p>----&gt; <a href="../articles_physics/the-charged-current-and-neutral-current-pieces-of-the-electroweak-model.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The fermion kinetic term produces three electroweak couplings: the electromagnetic current with $eQ$, the left-handed charged current with $W^\pm$ and the CKM matrix, and the neutral current with $Z$ and $T_3-Q\sin^2\theta_W$; every quark sum carries colour multiplicity three and there is no colour vertex.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<ol>
+<li><strong>Photon:</strong> $eA_\mu\sum_f n_fQ_f\bar f\gamma^\mu f$, purely vector; $n_f=3$ for quarks and $1$ for leptons.</li>
+<li><strong>Charged current:</strong> $(g/\sqrt2)(W^+_\mu J_W^{\mu+}+\mathrm{h.c.})$, left-handed only, with $V_{\mathrm{CKM}}$ in the quark sector and no mixing in the minimal leptonic sector.</li>
+<li><strong>Neutral current:</strong> $(g/\cos\theta_W)Z_\mu\sum_f n_f\bar f\gamma^\mu(T_3P_L-Q\sin^2\theta_W)f$, diagonal in flavour and chirality-preserving; $g_L=T_3-Q\sin^2\theta_W$, $g_R=-Q\sin^2\theta_W$.</li>
+<li><strong>Flavour structure:</strong> the same rotations cancel in the neutral current, so there is no tree-level flavour-changing neutral current; they leave $V_{\mathrm{CKM}}$ in the charged current.</li>
+<li><strong>Colour:</strong> quarks enter every current as three identical copies; there is no colour generator, colour exchange or colour average.</li>
+</ol>
+<h2 id="preserved-numbers-and-qualifications">Preserved Numbers and Qualifications</h2>
+<p>The $W$ coupling is $g/\sqrt2$ and left-handed; the $Z$ coupling has $g_L=T_3-Q\sin^2\theta_W$ and $g_R=-Q\sin^2\theta_W$; the photon coupling is $eQ$. The neutrino has $T_3=1/2$ and $Q=0$, so its $Z$ coupling is left-handed and independent of $\sin^2\theta_W$ at tree level. There is no colour vertex.</p>
+<h2 id="worked-numbers-and-relations">Worked Numbers and Relations</h2>
+<p>The following relations are the exact ones preserved from the full article; they introduce no new claim and no rounded value.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>relation</th>
+<th>content</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>gauge content</td>
+<td>four connections $W^1,W^2,W^3,B$; twelve species; one doublet</td>
+</tr>
+<tr>
+<td>colour</td>
+<td>multiplicity $3$ on quark sums only; no colour connection</td>
+</tr>
+<tr>
+<td>parameter count</td>
+<td>$17=4+9+4$ in the broken basis</td>
+</tr>
+<tr>
+<td>Three couplings: electromagnetic with $eQ$, charged with $g/\sqrt2$ and CKM, neutral with $g/\cos\theta_W$ and $T_3-Q\sin^2\theta_W$.</td>
+<td>preserved relation</td>
+</tr>
+<tr>
+<td>Charged current is left-handed and changes flavour in the quark sector through $V_{\mathrm{CKM}}$; leptonic part is diagonal in the minimal model.</td>
+<td>preserved relation</td>
+</tr>
+<tr>
+<td>Neutral current is diagonal in flavour, preserves chirality, and has $g_L=T_3-Q\sin^2\theta_W$, $g_R=-Q\sin^2\theta_W$.</td>
+<td>preserved relation</td>
+</tr>
+</tbody>
+</table></div>
+<p>The qualifications are the same as in the full article: colour is not gauged, the dimension-four cut excludes higher-dimensional operators, the Standard Model parent is not edited, and the numerical values of the parameters are inputs rather than predictions.</p>
+<p>Kept in plain words, the content of this simplified article is the statement named in the title, with the same four connections, twelve species, one doublet, colour multiplicity three on quarks and seventeen parameters. The central relation, the counting of fields, and the deletion of the colour sector are stated once above and are not enlarged by the simplification. No new example, analogy or numerical claim is added here.</p>
+<p>For a check of the direction of the statements, read the full article's Calculation and Checks sections: the simplified version preserves the claim, the load-bearing ideas, the numbers and the qualifications, while omitting the explicit intermediate algebra, the longer tables and the cross-links. Where a symbol appeared in the full article, its plain-language gloss is the one given at first use above.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<p>The fermion kinetic term splits into electromagnetic, charged-current and neutral-current couplings. The photon couples vectorially to $eQ$. The $W^\pm$ couple only to left-handed currents, with the CKM matrix in the quark sector. The $Z$ couples diagonally to both chiralities with $T_3-Q\sin^2\theta_W$. All quark sums carry colour multiplicity three, and no colour exchange exists.</p>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The electroweak currents are the vector photon current $eQ$, the left-handed CKM-mixed charged current $g/\sqrt2$, and the neutral $Z$ current $g/\cos\theta_W(T_3-Q\sin^2\theta_W)$, with colour multiplicity three on quarks and no colour vertex.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<p>It omits the current table, the explicit charged- and neutral-current formulas, the GIM cancellation argument, the neutrino-$Z$ coupling discussion, and the cross-links to the CKM, tree-amplitude and field-strength articles.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
