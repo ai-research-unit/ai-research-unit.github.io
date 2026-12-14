@@ -297,7 +297,7 @@ $$</p>
 <p>with $R_0 = Z\,ic\rho = i\rho/\epsilon = \mathrm{Sc}(Z\,\tilde J_{\Phi})$, $\vec R = Z\,\vec J = \mathrm{Vect}(Z\,\tilde J_{\Phi})$, and $\|\vec r-\vec y\|$ the ordinary Euclidean distance in $\mathbb{R}^3$. The first term is the biquaternionic form of the Coulomb law and the second that of the Biot–Savart law. Its imaginary part is $\vec E$ and its real part is $-c\,\vec B$.</p>
 <p>For a point charge $ϙ$ at the origin, the four-current is $\tilde J_{\Phi} = i c ϙ\,\delta(\vec r)\,e_t$, so the source is $Z\,\tilde{J}_{\Phi} = i ϙ/\epsilon\,\delta(\vec r)\,e_t$, and the solution is</p>
 <p>$$
-\tilde{F}(\vec r) = \frac{i ϙ\,\vec u_x}{4\pi\epsilon\,\|\vec r\|^2},
+\tilde{F}(\vec r) = \frac{i ϙ\,\vec u_x}{\epsilon\,\|\vec r\|^2},
 \qquad
 \vec u_x = \frac{\vec r}{\|\vec r\|},
 $$</p>
@@ -615,7 +615,7 @@ $$</p>
 <li><strong>The symbol.</strong> The eigenvalues $0,\pm|\vec\zeta|$ of $\vec F\mapsto i\vec\zeta\times\vec F$ give the determinant $-({\omega}/{c})\bigl(({\omega}/{c})^2-|\vec\zeta|^2\bigr)$, whose zeros are $\omega=0$ and $|\omega|=c|\vec\zeta|$ — one zero where the four standard equations carry two.</li>
 <li><strong>The conservation law.</strong> $\mathrm{Sc}((\tilde\nabla_\Phi)^{\natural}\tilde J_{\Phi})=-i\partial(ic\rho)/\partial r'_t+\mathrm{div}\,\vec J=c\,\partial\rho/\partial r'_t+\mathrm{div}\,\vec J$, since $i\cdot i=-1$ restores the sign of the time term.</li>
 <li><strong>The retarded kernel.</strong> $\tilde\nabla_\Phi\tilde G_{\Phi,\tilde\nabla_\Phi}=(\tilde\nabla_\Phi(\tilde\nabla_\Phi)^{\natural})G_{\Box_\Phi}=\Box_\Phi G_{\Box_\Phi}e_t=-\delta(\tilde Q)e_t$, with two layers on the cone, $\delta'$ double and $\delta$ single.</li>
-<li><strong>The point charge.</strong> $\tilde J_{\Phi}=icϙ\delta(\vec r)e_t$ gives $Z\tilde J_{\Phi}=iϙ\delta(\vec r)e_t/\epsilon$ and $\tilde F=iϙ\vec u_x/(4\pi\epsilon\|\vec r\|^2)$, falling as $\|\vec r\|^{-2}$.</li>
+<li><strong>The point charge.</strong> $\tilde J_{\Phi}=icϙ\delta(\vec r)e_t$ gives $Z\tilde J_{\Phi}=iϙ\delta(\vec r)e_t/\epsilon$ and $\tilde F=iϙ\vec u_x/(\epsilon\|\vec r\|^2)$, falling as $\|\vec r\|^{-2}$.</li>
 <li><strong>The gauge shift.</strong> $\tilde A_{\Phi}\mapsto\tilde A_{\Phi}-\tilde\nabla_\Phi\Gamma$ leaves $\tilde F$ fixed because $(\tilde\nabla_\Phi)^{\natural}\tilde\nabla_\Phi\Gamma=\Box_\Phi\Gamma$ is scalar, and moves $S\mapsto S-\Box_\Phi\Gamma$: one scalar function of freedom.</li>
 <li><strong>The Lorenz condition.</strong> $S=-i\partial(i\,a'_t)/\partial r'_t+\mathrm{div}\,\vec A=\partial a'_t/\partial r'_t+\mathrm{div}\,\vec A=\frac{1}{c}\partial\xi_{\mathrm{scp}}/\partial r'_t+\mathrm{div}\,\vec A$.</li>
 <li><strong>The energy density.</strong> $\tilde F\tilde F^{*}=(i\vec E-c\vec B)(-i\vec E-c\vec B)=\vec E^2+c^2\mu^2\vec H^2$, the cross terms cancelling, and $\tfrac{\epsilon}{2}$ of it is $\tfrac12(\epsilon\vec E^2+\mu\vec H^2)$ because $\epsilon c^2\mu^2=\mu$.</li>

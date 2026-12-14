@@ -80,17 +80,17 @@
 order of the two operations. The corner takes $p/\Lambda\to0$ and then does its loops; the two operations do not
 commute. The article asks which order is correct, and what the wrong order buys.</p>
 <p><strong>The claim.</strong> The derivative cut must be taken before the loop cut. Taken in that order the tower's coefficients
-are the matched ones — the Pauli coefficient $a_e=\alpha/2\pi=1.1614\times10^{-3}$ and the anomaly's
-$e^{2}/4\pi^{2}$ — and $\varepsilon_{\mathrm{cls}}\to0$ afterwards deletes the loop's dynamics but not the numbers, which survive as
+are the matched ones — the Pauli coefficient $a_e=\alpha_u=1.1614\times10^{-3}$ and the anomaly's
+$2\alpha_u$ — and $\varepsilon_{\mathrm{cls}}\to0$ afterwards deletes the loop's dynamics but not the numbers, which survive as
 matched coefficients. Taken in the reverse order the loop is gone before it is ever cut, the anomaly is zero, and
 there is nothing to return to; the difference between the two answers is the whole anomalous moment.</p>
 <p><strong>The answer.</strong></p>
 <p>$$
 \boxed{\;
 \frac{p}{\Lambda}\to0\ \text{then}\ \varepsilon_{\mathrm{cls}}\to0:\ \ \
-a_e=\frac{\alpha}{2\pi}=1.1614\times10^{-3},
+a_e=\alpha_u=1.1614\times10^{-3},
 \quad
-\partial_\mu j^{\mu}_{5}=\frac{e^{2}}{4\pi^{2}}F\tilde F
+\partial_\mu j^{\mu}_{5}=2\alpha_uF\tilde F
 \qquad\text{the matched numbers},
 \;}
 $$
@@ -107,7 +107,7 @@ $$</p>
 the matching's calculation, which is the next article's; and it is not a claim that the anomaly is an artefact. It is
 the order of the two cuts, and the anomaly that the order buys or manufactures.</p>
 <p><strong>Standing.</strong> The cutoff is $\Lambda=m_e$, the derivative expansion's parameter is $p/m_e$, and the anomaly's
-coefficient is $e^{2}/4\pi^{2}=\alpha/\pi=2.32\times10^{-3}$ in the normalisation of the corner-2 article, where
+coefficient is $2\alpha_u=2\alpha_u=2.32\times10^{-3}$ in the normalisation of the corner-2 article, where
 $F\tilde F=\tfrac14\varepsilon_{\mu\nu\rho\sigma}F^{\mu\nu}F^{\rho\sigma}$. The regulator's coefficient
 $c_{\mathrm{reg}}$ is zero for a symmetry-preserving regulator and non-zero for a hard cutoff.</p>
 <h2 id="the-regulator-and-the-subtraction">The Regulator and the Subtraction</h2>
@@ -125,11 +125,11 @@ theory, and a regulator that breaks it gives an extra term, because the would-be
 violated by the regulator itself.</p>
 <p><strong>The two answers.</strong> Taking the derivative cut first, the Pauli term and the $F\tilde F$ term are already in the
 operator list when the loop is deleted; their coefficients were matched while the antiparticle still existed at
-$\Lambda=m_e$, so $\varepsilon_{\mathrm{cls}}\to0$ leaves $a_e=\alpha/2\pi$ and $e^{2}/4\pi^{2}$ behind as numbers. Taking the loop cut
+$\Lambda=m_e$, so $\varepsilon_{\mathrm{cls}}\to0$ leaves $a_e=\alpha_u$ and $2\alpha_u$ behind as numbers. Taking the loop cut
 first, the coefficient of $F\tilde F$ is zero in the classical theory, $a_e$ is zero, and the derivative cut that
 follows has nothing to match them against: the numbers cannot be recovered, because the classical theory has no
-process that fixes them. The difference between the two answers is $\alpha/\pi=2.32\times10^{-3}$ for the moment
-and $e^{2}/4\pi^{2}$ for the anomaly — the whole content of the loop, bought by the order.</p>
+process that fixes them. The difference between the two answers is $2\alpha_u=2.32\times10^{-3}$ for the moment
+and $2\alpha_u$ for the anomaly — the whole content of the loop, bought by the order.</p>
 <p><strong>Why the order matters.</strong> If the derivative cut is taken first, the coefficients are matched while the loop is
 still present — the matching compares the full theory at $\Lambda$ with the truncated one — and the loop cut then
 removes the loop from a theory that already carries the numbers. If the loop cut is taken first, the coefficients
@@ -142,7 +142,7 @@ The article's claim is therefore not that the order changes the anomaly's true v
 that the wrong order either deletes the number (no loop, no coefficient to match) or manufactures an extra term the
 right order never produces (a symmetry-breaking regulator acting before the cut).</p>
 <p><strong>The bought term's size.</strong> Where a loop is computed with a hard cutoff before the derivative cut, the spurious
-term's coefficient $c_{\mathrm{reg}}$ is of order one times $e^{2}/4\pi^{2}$: it is not small, and it is not the
+term's coefficient $c_{\mathrm{reg}}$ is of order one times $2\alpha_u$: it is not small, and it is not the
 theory's. That artefact is a second and separate consequence of the wrong order; the first is the loss of the
 numbers above. The article states the size because the term is a
 first-order error and not a correction.</p>
@@ -152,7 +152,7 @@ regulator's term is not in either. The article states the place because the matc
 <h2 id="the-gauge-promotion-the-anomaly-and-the-axioms">The Gauge Promotion, the Anomaly and the Axioms</h2>
 <p>The anomaly is the corner's one exact number, and the order decides whether it is bought or lost.</p>
 <p><strong>The exact anomaly.</strong> The vector current's Ward identity and the axial current's anomaly are the full theory's. The
-anomaly's coefficient is $e^{2}/4\pi^{2}$, and the coefficient is exact by Adler–Bardeen.</p>
+anomaly's coefficient is $2\alpha_u$, and the coefficient is exact by Adler–Bardeen.</p>
 <p><strong>The regulator's anomaly.</strong> A hard cutoff breaks the gauge invariance at the cutoff scale, and the breaking
 produces a term proportional to $F\tilde F$ whose coefficient depends on the cutoff's details. The term is the
 regulator's, and it cancels against the regulator's other artefacts only if the regulator is used consistently.</p>
@@ -201,7 +201,7 @@ corner's bookkeeping is on-shell.</p>
 <p><strong>What the derivative cut's matching does.</strong> It equates the full theory's amplitude with the truncated one at
 $p\sim\Lambda$, order by order in $p/\Lambda$, and it fixes every coefficient including the anomalous ones. The
 matching is where the loop's numbers are read before the loop is removed.</p>
-<p><strong>The matching's output at order zero.</strong> $a_e=\alpha/2\pi$ and the anomaly $e^{2}/4\pi^{2}$ enter the coefficient
+<p><strong>The matching's output at order zero.</strong> $a_e=\alpha_u$ and the anomaly $2\alpha_u$ enter the coefficient
 list, and they enter as exact numbers because the one-loop coefficient is exact. The matching's output is therefore
 finite and complete, and the loop cut that follows has nothing to change.</p>
 <p><strong>The matching in the reverse order.</strong> With the loop cut first, the full theory's amplitude already has the loop
@@ -226,10 +226,10 @@ that its numbers survive a deletion the parent theory does not perform.</p>
 <h2 id="checks">Checks</h2>
 <ol>
 <li>The order. Derivative cut, then loop cut; the reverse order gives zero for both $a_e$ and the anomaly.</li>
-<li>The anomaly's coefficient. $e^{2}/4\pi^{2}=\alpha/\pi=2.32\times10^{-3}$.</li>
+<li>The anomaly's coefficient. $2\alpha_u=2\alpha_u=2.32\times10^{-3}$.</li>
 <li>The exactness. Adler–Bardeen.</li>
 <li>The regulator's coefficient. $c_{\mathrm{reg}}=0$ for a symmetry-preserving regulator.</li>
-<li>The reverse order's term. $c_{\mathrm{reg}}\sim1\times e^{2}/4\pi^{2}$.</li>
+<li>The reverse order's term. $c_{\mathrm{reg}}\sim1\times 2\alpha_u$.</li>
 <li>The derivative expansion's parameter. $p/m_e$.</li>
 <li>The truncation's symmetry. The full theory's.</li>
 <li>The matching's position. After the derivative cut.</li>
@@ -243,7 +243,7 @@ that its numbers survive a deletion the parent theory does not perform.</p>
 </ol>
 <h2 id="summary">Summary</h2>
 <p>The two cuts do not commute, and the derivative cut must come first. In the right order the coefficients are
-matched while the loop exists, so $a_e=\alpha/2\pi$ and the anomaly $e^{2}/4\pi^{2}$ survive as numbers; in the
+matched while the loop exists, so $a_e=\alpha_u$ and the anomaly $2\alpha_u$ survive as numbers; in the
 reverse order both are zero, and a regulated loop taken before the cut adds a spurious $F\tilde F$ term whose
 coefficient is the regulator's.</p>
 <div class="table-scroll"><table>
@@ -257,13 +257,13 @@ coefficient is the regulator's.</p>
 <tbody>
 <tr>
 <td>$a_e$</td>
-<td>$\alpha/2\pi=1.1614\times10^{-3}$</td>
+<td>$\alpha_u=1.1614\times10^{-3}$</td>
 <td>$0$</td>
 </tr>
 <tr>
 <td>anomaly's coefficient</td>
-<td>$e^{2}/4\pi^{2}$</td>
-<td>$0$, or $e^{2}/4\pi^{2}+c_{\mathrm{reg}}$ with a regulated loop</td>
+<td>$2\alpha_u$</td>
+<td>$0$, or $2\alpha_u+c_{\mathrm{reg}}$ with a regulated loop</td>
 </tr>
 <tr>
 <td>$c_{\mathrm{reg}}$</td>
@@ -308,7 +308,7 @@ that the difference is the whole anomalous moment and not a correction to it.</p
 </tr>
 <tr>
 <td>$a_e$</td>
-<td>$\alpha/2\pi$, the coefficient the order buys or loses</td>
+<td>$\alpha_u$, the coefficient the order buys or loses</td>
 </tr>
 <tr>
 <td>$c_{\mathrm{reg}}$</td>

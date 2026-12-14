@@ -86,7 +86,7 @@ $$
 so the vertex's renormalisation equals the fermion field's and the charge is renormalised by the photon field alone. The charge does run — the running is the photon field's $Z_3$ — and what does not happen is a separate renormalisation of the vertex: no separate charge counterterm is needed.</p>
 <h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
 <h3 id="1-the-identity-is-the-local-phases-conservation">1. The identity is the local phase's conservation</h3>
-<p>The identity has three derivations. The path integral changes variables by a local phase, $\psi\to e^{2\pi iϙ\alpha}\psi$ and $A_\mu\to A_\mu-\partial_\mu\alpha$: the measure and the action are invariant, and the variation of the source terms gives the difference of the two fermion propagators, with a delta function at each fermion position. The Schwinger–Dyson route inserts the conserved current, $\partial_\mu J_\mu=0$, into the fermion propagator's equation, and the insertion is the vertex. The diagrammatic route says the sum of the vertex's and the self-energy's divergences cancels, and the identity is why the cancellation is exact. In position space the identity is the conservation of the current at an insertion,
+<p>The identity has three derivations. The path integral changes variables by a local phase, $\psi\to e^{2\pi iϙ2\pi\alpha_u}\psi$ and $A_\mu\to A_\mu-\partial_\mu2\pi\alpha_u$: the measure and the action are invariant, and the variation of the source terms gives the difference of the two fermion propagators, with a delta function at each fermion position. The Schwinger–Dyson route inserts the conserved current, $\partial_\mu J_\mu=0$, into the fermion propagator's equation, and the insertion is the vertex. The diagrammatic route says the sum of the vertex's and the self-energy's divergences cancels, and the identity is why the cancellation is exact. In position space the identity is the conservation of the current at an insertion,
 $$
 \partial_\mu^{(x)}\bigl\langle T\,J_\mu(x)\,\psi(x_1)\bar\psi(x_2)\bigr\rangle
 =-iϙ\bigl[\delta^{4}(x-x_1)-\delta^{4}(x-x_2)\bigr]
@@ -112,17 +112,17 @@ and between on-shell spinors the two sides vanish separately, $k_\mu\bar u(p)\ma
 <tbody>
 <tr>
 <td>$Z_1$</td>
-<td>$1-\dfrac{\alpha}{4\pi}\dfrac{1}{\bar\epsilon}$</td>
+<td>$1-\dfrac{2\pi\alpha_u}{4\pi}\dfrac{1}{\bar\epsilon}$</td>
 <td>the vertex</td>
 </tr>
 <tr>
 <td>$Z_2$</td>
-<td>$1-\dfrac{\alpha}{4\pi}\dfrac{1}{\bar\epsilon}$</td>
+<td>$1-\dfrac{2\pi\alpha_u}{4\pi}\dfrac{1}{\bar\epsilon}$</td>
 <td>the fermion field</td>
 </tr>
 <tr>
 <td>$Z_3$</td>
-<td>$1-\dfrac{\alpha}{3\pi}\dfrac{1}{\bar\epsilon}$</td>
+<td>$1-\dfrac{2\pi\alpha_u}{3\pi}\dfrac{1}{\bar\epsilon}$</td>
 <td>the photon field</td>
 </tr>
 <tr>
@@ -138,9 +138,9 @@ and between on-shell spinors the two sides vanish separately, $k_\mu\bar u(p)\ma
 $$
 ϙ_{\mathrm R}=Z_1^{-1}Z_2Z_3^{-1/2}ϙ_0=Z_3^{-1/2}ϙ_0 ,
 $$
-because $Z_1=Z_2$ exactly: the fermionic constants cancel and the charge's running is the photon field's. In Feynman gauge the constant is $Z_3^{-1/2}=1+\alpha/(6\pi\bar\epsilon)+\cdots$, so the renormalised charge exceeds the bare one by $3.87\times10^{-4}/\bar\epsilon$ at $\alpha=1/137$. This is the precise sense in which "the charge is not renormalised": no separate charge counterterm is needed, and the whole running is the photon's self-energy. A theory with $Z_1\neq Z_2$ would need one, and the non-abelian theory is the example where the ratio is not one: its field strength carries a commutator, so the gauge field carries charge and the vertex's renormalisation is not the fermion's, and the Slavnov–Taylor identity ties the fermion-gluon vertex to the ghost-gluon vertex instead.</p>
+because $Z_1=Z_2$ exactly: the fermionic constants cancel and the charge's running is the photon field's. In Feynman gauge the constant is $Z_3^{-1/2}=1+2\pi\alpha_u/(6\pi\bar\epsilon)+\cdots$, so the renormalised charge exceeds the bare one by $3.87\times10^{-4}/\bar\epsilon$ at $\alpha_u=1.161410\times10^{-3}$. This is the precise sense in which "the charge is not renormalised": no separate charge counterterm is needed, and the whole running is the photon's self-energy. A theory with $Z_1\neq Z_2$ would need one, and the non-abelian theory is the example where the ratio is not one: its field strength carries a commutator, so the gauge field carries charge and the vertex's renormalisation is not the fermion's, and the Slavnov–Taylor identity ties the fermion-gluon vertex to the ghost-gluon vertex instead.</p>
 <h3 id="5-the-numbers-and-what-the-identity-does-not-say">5. The numbers and what the identity does not say</h3>
-<p>The running's numbers are $\alpha^{-1}(0)=137.036$ and $\alpha^{-1}(M_Z)=127.95$, a difference $9.09$; the coefficient is $\beta(\alpha)=2\alpha^{2}/(3\pi)\sum_fQ_f^{2}=28\alpha^{2}/(9\pi)$ with $\sum_fQ_f^{2}=14/3$. The Landau pole sits at $\mu\approx10^{280}\mu_0$, which is unreachable, and the identity says the pole is the photon field's. The identity does not say the charge is constant: it says the vertex and the fermion legs carry the same divergence, so their ratio is finite and the running is the photon's. Charge ratios are therefore renormalisation-group invariants, the proton's charge and the electron's stay equal in magnitude at every scale, the atom stays neutral, and the single charge matrix of the census is enough. The common factor moves every charge by $3.5\%$ between zero momentum and the $Z$ scale, and no ratio moves. It does not say $Z_3=1$: the photon field is renormalised, and $Z_3$'s residue is the $\beta$ function. And it does not apply to the axial current, whose identity is anomalous.</p>
+<p>The running's numbers are $\alpha_u^{-1}(0)=861.023$ and $\alpha_u^{-1}(M_Z)=803.934$, a difference $9.09$; the coefficient is $\beta(2\pi\alpha_u)=2(2\pi\alpha_u)^{2}/(3\pi)\sum_fQ_f^{2}=28(2\pi\alpha_u)^{2}/(9\pi)$ with $\sum_fQ_f^{2}=14/3$. The Landau pole sits at $\mu\approx10^{280}\mu_0$, which is unreachable, and the identity says the pole is the photon field's. The identity does not say the charge is constant: it says the vertex and the fermion legs carry the same divergence, so their ratio is finite and the running is the photon's. Charge ratios are therefore renormalisation-group invariants, the proton's charge and the electron's stay equal in magnitude at every scale, the atom stays neutral, and the single charge matrix of the census is enough. The common factor moves every charge by $3.5\%$ between zero momentum and the $Z$ scale, and no ratio moves. It does not say $Z_3=1$: the photon field is renormalised, and $Z_3$'s residue is the $\beta$ function. And it does not apply to the axial current, whose identity is anomalous.</p>
 <h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
 <ul>
 <li>It does not compute the finite part of the vertex or the self-energy; the one-loop slot does.</li>
@@ -153,8 +153,8 @@ because $Z_1=Z_2$ exactly: the fermionic constants cancel and the charge's runni
 <li>The vector Ward identity $k_\mu\Gamma_\mu=S^{-1}(p)-S^{-1}(p-k)$ is exact at every order and makes the vertex and the fermion field share their divergence.</li>
 <li>The Ward identity $k_\mu\Gamma_\mu=S^{-1}(p)-S^{-1}(p-k)$ passes its tree check and telescopes at all orders, giving $Z_1=Z_2$.</li>
 <li>The charge is $ϙ_{\mathrm R}=Z_1^{-1}Z_2Z_3^{-1/2}ϙ_0=Z_3^{-1/2}ϙ_0$, so only the photon field renormalises it.</li>
-<li>The constants are gauge-dependent but their ratio is not, and $Z_3^{-1/2}=1+\alpha/(6\pi\bar\epsilon)$ gives the $3.87\times10^{-4}$ excess.</li>
-<li>The running is $137.036$ to $127.95$, with $\beta=28\alpha^{2}/(9\pi)$ and a Landau pole at $10^{280}$ times the reference scale, unreachable.</li>
+<li>The constants are gauge-dependent but their ratio is not, and $Z_3^{-1/2}=1+2\pi\alpha_u/(6\pi\bar\epsilon)$ gives the $3.87\times10^{-4}$ excess.</li>
+<li>The running is $861.023$ to $803.934$, with $\beta=28(2\pi\alpha_u)^{2}/(9\pi)$ and a Landau pole at $10^{280}$ times the reference scale, unreachable.</li>
 </ol>
 <h2 id="one-sentence-version">One-Sentence Version</h2>
 <p>The exact Ward identity $k_\mu\Gamma_\mu=S^{-1}(p)-S^{-1}(p-k)$ makes $Z_1=Z_2$, so the charge is renormalised only by the photon field, $ϙ_{\mathrm R}=Z_3^{-1/2}ϙ_0$, and its running is the photon's self-energy.</p>

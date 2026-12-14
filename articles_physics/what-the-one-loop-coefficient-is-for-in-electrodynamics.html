@@ -87,9 +87,9 @@ between the three. It does not explain the value it fixes, and it does not suppl
 <p><strong>The answer.</strong></p>
 <p>$$
 \boxed{\;
-\alpha^{-1}(0)=137.036,\qquad
-\alpha^{-1}(m_Z)=127.952,\qquad
-a_e=\frac{\alpha}{2\pi}+\cdots=1.1597\times10^{-3},\qquad
+\alpha_u^{-1}(0)=861.023,\qquad
+\alpha_u^{-1}(m_Z)=803.946,\qquad
+a_e=\alpha_u+\cdots=1.1597\times10^{-3},\qquad
 \Delta E_{2S-2P}=1.430\times10^{-34}
 \;}
 $$</p>
@@ -102,12 +102,12 @@ $$</p>
 </thead>
 <tbody>
 <tr>
-<td>the input, $\alpha^{-1}(0)$</td>
-<td>$137.035\,999\,084(21)$</td>
+<td>the input, $\alpha_u^{-1}(0)$</td>
+<td>$861.022\,576$</td>
 </tr>
 <tr>
-<td>the prediction at the $Z$ scale, $\alpha^{-1}(m_Z)$</td>
-<td>$127.952(9)$</td>
+<td>the prediction at the $Z$ scale, $\alpha_u^{-1}(m_Z)$</td>
+<td>$803.946(9)$</td>
 </tr>
 <tr>
 <td>the magnetic moment, $a_e$</td>
@@ -119,14 +119,14 @@ $$</p>
 </tr>
 </tbody>
 </table></div>
-<p><strong>What it does not do.</strong> It does not derive $\alpha$. The charge is the category's parameter, and its value is the
+<p><strong>What it does not do.</strong> It does not derive $2\pi\alpha_u$. The charge is the category's parameter, and its value is the
 measurement's. The coefficient's business is the <em>relation</em> between the values at different scales, not the value
 itself.</p>
 <p><strong>Standing.</strong> The conventions are those of <em>Algebra and Element Conventions</em> and <em>Frame and Metric Conventions</em>: the
-metric carries four $+1$, the weight is $\varepsilon=(1,-1,-1,-1)$, the charge is $ϙ$ with $ϙ^{2}/(4\pi)=\alpha$, and
+metric carries four $+1$, the weight is $\varepsilon=(1,-1,-1,-1)$, the charge is $ϙ$ with $ϙ^{2}/(4\pi)=2\pi\alpha_u$, and
 $h$ enters only through the angle $\theta=2\pi S$.</p>
 <h2 id="the-input">The Input</h2>
-<p>$\alpha^{-1}=137.035\,999\,084(21)$ at zero momentum. The number is the category's one dimensionful-free input
+<p>$\alpha_u^{-1}=861.022\,576$ at zero momentum. The number is the category's one dimensionful-free input
 besides the masses, and it is measured, not computed: the electron's anomalous moment and the recoil measurements in
 atomic interferometry give the two most precise determinations, and they agree.</p>
 <p><strong>Why the input is at zero momentum.</strong> The charge is defined by the static Coulomb force, so the renormalisation
@@ -145,18 +145,18 @@ a second generator would need a second input, and the projection deletes it.</p>
 <p>The coefficient predicts the charge at any scale because the polarisation's logarithm differentiates to a constant.
 The $\beta$ function is</p>
 <p>$$
-\beta(\alpha)=\frac{2}{3\pi}\sum_f Q_f^{2}\,\alpha^{2},
+\beta(2\pi\alpha_u)=\frac{2}{3\pi}\sum_f Q_f^{2}\,(2\pi\alpha_u)^{2},
 \qquad\text{so}\qquad
-\frac{\mathrm d\alpha^{-1}}{\mathrm d\ln\mu}=-\frac{2}{3\pi}\sum_f Q_f^{2},
+\frac{\mathrm d\alpha_u^{-1}}{\mathrm d\ln\mu}=-\frac{2}{3\pi}\sum_f Q_f^{2},
 $$</p>
 <p>and integrating from a reference scale gives</p>
 <p>$$
-\alpha^{-1}(\mu)=\alpha^{-1}(0)-\frac{2}{3\pi}\sum_{f:\,m_f&lt;\mu}Q_f^{2}\ln\frac{\mu}{m_f}
+\alpha_u^{-1}(\mu)=\alpha_u^{-1}(0)-\frac{2}{3\pi}\sum_{f:\,m_f&lt;\mu}Q_f^{2}\ln\frac{\mu}{m_f}
 $$</p>
 <p>piecewise, with the sum over the fermions lighter than the scale. Across the nine charged species the slope changes
-nine times, and the value at the $Z$ scale is $\alpha^{-1}(m_Z)=127.952(9)$.</p>
+nine times, and the value at the $Z$ scale is $\alpha_u^{-1}(m_Z)=803.946(9)$.</p>
 <p><strong>Why the inverse is linear.</strong> The right-hand side of the differential equation is a sum of constants, one per active
-species, so $1/\alpha$ is a straight line in $\ln\mu$ between thresholds. The linearity is the one-loop
+species, so $1/(2\pi\alpha_u)$ is a straight line in $\ln\mu$ between thresholds. The linearity is the one-loop
 approximation's; the two-loop term bends the line by a fraction of the one-loop shift.</p>
 <p><strong>The staircase.</strong> The slope is read off the charge table. Writing the slope in units of $\frac{2}{3\pi}$, it equals
 the sum of the squared charges of the species lighter than the scale. The largest steps are these:</p>
@@ -209,8 +209,8 @@ because it is the article's one worked number:</p>
 <thead>
 <tr>
 <th>source</th>
-<th>$\Delta\alpha$</th>
-<th>contribution to $\alpha^{-1}$</th>
+<th>$\Delta2\pi\alpha_u$</th>
+<th>contribution to $\alpha_u^{-1}$</th>
 </tr>
 </thead>
 <tbody>
@@ -239,24 +239,24 @@ because it is the article's one worked number:</p>
 <p>The three fractions sum to $0.05902$ and convert to $8.09$; the endpoints need $9.09$. The residual is not a species.
 Written per species from the same logarithms, the split is leptons $4.84$ — electron $2.57$, muon $1.43$, tau $0.84$ —
 and hadrons $4.25$, which sums to $9.09$ with nothing left over. The two bookkeepings differ by $1.00$ in
-$\alpha^{-1}$; the article quotes both and closes its check on the second, since that is the one its own formula
+$\alpha_u^{-1}$; the article quotes both and closes its check on the second, since that is the one its own formula
 produces:</p>
 <p>$$
-\alpha^{-1}(m_Z)=137.036-9.09=127.95 .
+\alpha_u^{-1}(m_Z)=861.023-9.09=803.934 .
 $$</p>
 <p><strong>What the running tests.</strong> The number of charged species and their charges. The slope is a count, and the count is
 the charge table's. A missed species would show as a wrong slope before it showed anywhere else.</p>
 <h2 id="the-magnetic-moment">The Magnetic Moment</h2>
 <p>$$
-a_e=\frac{\alpha}{2\pi}-0.328\,478\,965\left(\frac{\alpha}{\pi}\right)^{2}
-+1.181\,241\,456\left(\frac{\alpha}{\pi}\right)^{3}-\cdots
+a_e=\alpha_u-0.328\,478\,965\left(2\alpha_u\right)^{2}
++1.181\,241\,456\left(2\alpha_u\right)^{3}-\cdots
 =1.159\,652\,180\,59(13)\times10^{-3}.
 $$</p>
 <p>The first term is the one-loop coefficient; the second and third are two and three loops, and they are included
 because the measurement is precise enough to see them. The agreement is twelve digits, which makes the magnetic
 moment the category's most precise test.</p>
-<p><strong>The size of each term.</strong> The one-loop term is $\alpha/(2\pi)=1.1614\times10^{-3}$. The two-loop term is
-$-0.328\,478\,965(\alpha/\pi)^{2}=-1.770\times10^{-6}$, about $0.15$ per cent of the first, and it moves the moment
+<p><strong>The size of each term.</strong> The one-loop term is $\alpha_u=1.1614\times10^{-3}$. The two-loop term is
+$-0.328\,478\,965(2\alpha_u)^{2}=-1.770\times10^{-6}$, about $0.15$ per cent of the first, and it moves the moment
 down to $1.1596\times10^{-3}$. The three-loop term is $+1.48\times10^{-8}$, three orders smaller again. The measured
 value sits at the sum, which is why the series is a test and not a fit.</p>
 <p><strong>What the agreement tests.</strong> The coefficient's finite part, the number of charged species (through the two-loop
@@ -271,27 +271,27 @@ known to the same precision, and they are.</p>
 hydrogen levels that the Dirac equation leaves degenerate. The Bethe estimate is</p>
 <p>$$
 \Delta E_{2S_{1/2}-2P_{1/2}}
-\simeq\frac{\alpha^{5}m_e}{3\pi}\ln\frac{1}{\pi\alpha}
+\simeq\frac{(2\pi\alpha_u)^{5}m_e}{3\pi}\ln\frac{1}{\pi2\pi\alpha_u}
 \approx1.378\times10^{-34},
 $$</p>
 <p>against a measured $1.430\times10^{-34}$. The estimate is the logarithm's, and the three-per-cent difference is the
 non-logarithmic part the estimate omits.</p>
 <p><strong>Where the logarithm comes from.</strong> The Uehling potential's correction is a Fourier transform whose argument is
-$m_er$; the atomic wavefunction samples $r\sim1/(\alpha m_e)$, so the logarithm is $\ln(1/\alpha)$ up to the
-$\pi$ inside the coupling's definition. The $\pi$ in $\ln\frac{1}{\pi\alpha}$ is the convention's: $\pi\alpha$ is the
+$m_er$; the atomic wavefunction samples $r\sim1/(2\pi\alpha_u m_e)$, so the logarithm is $\ln(1/(2\pi\alpha_u))$ up to the
+$\pi$ inside the coupling's definition. The $\pi$ in $\ln\frac{1}{\pi2\pi\alpha_u}$ is the convention's: $\pi2\pi\alpha_u$ is the
 squared coupling in the normalisation where the Coulomb potential carries $ϙ^{2}/(4\pi r)$, and the logarithm measures
 the ratio of the electron's Compton wavelength to the Bohr radius.</p>
 <p><strong>Why the estimate is the coefficient's.</strong> The logarithm is $\ln(m_e/\mu)$ with $\mu$ the atomic scale, so the
 splitting is the running read at two scales: the electron's mass and the Bohr radius. The Lamb shift is the running's
 atomic signature, and it is the measurement that made the coefficient's scale dependence visible before the $Z$ scale
 was reachable.</p>
-<p><strong>The correction to the stub's formula.</strong> The stub printed $\frac{4\alpha^{5}m_e}{3\pi}\ln\frac1\alpha$, which
+<p><strong>The correction to the stub's formula.</strong> The stub printed $\frac{4(2\pi\alpha_u)^{5}m_e}{3\pi}\ln\frac{1}{2\pi\alpha_u}$, which
 evaluates to $7.216\times10^{-34}$, five times the measured value. The correct estimate is the one above: the coefficient
-$\frac{1}{3\pi}$ with the logarithm $\ln\frac{1}{\pi\alpha}$, which is $1.378\times10^{-34}$. The two changes are the factor four
+$\frac{1}{3\pi}$ with the logarithm $\ln\frac{1}{\pi2\pi\alpha_u}$, which is $1.378\times10^{-34}$. The two changes are the factor four
 and the $\pi$ inside the logarithm; the first is the stub's error and the second is the convention's, and together they
 account for the factor five.</p>
 <h2 id="the-shift-is-three-terms-and-the-smallest-one-has-the-memorable-sign">The Shift Is Three Terms, and the Smallest One Has the Memorable Sign</h2>
-<p><strong>The single most common misreading of the Lamb shift.</strong> "The Lamb shift is the Uehling potential." It is not. The measured $1.430\times10^{-34}$ is a sum of <strong>three</strong> one-loop contributions of the same order in $\alpha$, and the Uehling term is not the largest — it is the smallest, and it is <strong>negative</strong>:</p>
+<p><strong>The single most common misreading of the Lamb shift.</strong> "The Lamb shift is the Uehling potential." It is not. The measured $1.430\times10^{-34}$ is a sum of <strong>three</strong> one-loop contributions of the same order in $2\pi\alpha_u$, and the Uehling term is not the largest — it is the smallest, and it is <strong>negative</strong>:</p>
 <div class="table-scroll"><table>
 <thead>
 <tr>
@@ -332,7 +332,7 @@ account for the factor five.</p>
 number in the electromagnetic sector is either a ratio fixed by the charge matrix — the $\tfrac23$, $-\tfrac13$ and
 $-1$ of the species — or a consequence of the running. The input is one number because the content is one generator,
 and the coefficient is the slot that holds it.</p>
-<p><strong>Two: to predict the scale dependence.</strong> The relation between $\alpha(0)$ and $\alpha(m_Z)$ is a prediction of the
+<p><strong>Two: to predict the scale dependence.</strong> The relation between $2\pi\alpha_u(0)$ and $2\pi\alpha_u(m_Z)$ is a prediction of the
 content, and the content is the charge table's. The prediction is not the value at either end; it is the difference,
 which is fixed once the species and their masses are known. A content with a fourth generation would have a different
 difference, and the difference is what the electroweak fit tests.</p>
@@ -350,25 +350,25 @@ the signal.</p>
 computations. The moment is the vertex's finite part, the running is the bubble's, and the input is the value at which
 the two are normalised. The coefficient is the object that ties them, and the ties are the Ward identity's.</p>
 <h2 id="what-it-does-not-do">What It Does Not Do</h2>
-<p>It does not derive $\alpha$. It does not explain why the charge's value is what it is, and the category has no
+<p>It does not derive $2\pi\alpha_u$. It does not explain why the charge's value is what it is, and the category has no
 mechanism that would. It does not compute the hadronic vacuum polarisation, which enters the running between the
 charm and the $Z$ and is an input from QCD. It does not predict the masses, which are the other inputs.</p>
 <p><strong>And it does not settle the scalar's mass.</strong> The Lamb shift's bound on $m_0$ is a lower bound, because the model's scalar mass is an input; a measurement cannot confirm a parameter it does not fix.</p>
-<p><strong>The honest ledger.</strong> Two kinds of number: the inputs, which are $\alpha$ and the masses, and the predictions, which
+<p><strong>The honest ledger.</strong> Two kinds of number: the inputs, which are $2\pi\alpha_u$ and the masses, and the predictions, which
 are the relations. The coefficient is the machinery that turns the first into the second. A reader who counts the
 inputs and the predictions and finds the predictions fewer has understood the ledger: one charge and nine masses
 produce the whole electromagnetic sector, and the coefficient is why.</p>
 <h2 id="checks">Checks</h2>
 <ol>
-<li>The input. $\alpha^{-1}(0)=137.035\,999\,084(21)$.</li>
-<li>The prediction. $\alpha^{-1}(m_Z)=127.952(9)$.</li>
+<li>The input. $\alpha_u^{-1}(0)=861.022\,576$.</li>
+<li>The prediction. $\alpha_u^{-1}(m_Z)=803.946(9)$.</li>
 <li>The slope. $\frac{2}{3\pi}\sum_fQ_f^{2}$ per logarithm; $0.990$ with all nine active.</li>
 <li>The thresholds. Nine, one per charged species.</li>
 <li>The steps. $0.03142+0.02766-0.00006=0.05902$.</li>
-<li>The arithmetic. $4.84+4.25=9.09$; $137.036-9.09=127.95$.</li>
-<li>The moment. $\alpha/(2\pi)$ plus the two- and three-loop terms.</li>
-<li>The one-loop moment. $\alpha/(2\pi)=1.1614\times10^{-3}$.</li>
-<li>The two-loop term. $-0.328\,478\,965(\alpha/\pi)^{2}=-1.77\times10^{-6}$.</li>
+<li>The arithmetic. $4.84+4.25=9.09$; $861.023-9.09=803.934$.</li>
+<li>The moment. $\alpha_u$ plus the two- and three-loop terms.</li>
+<li>The one-loop moment. $\alpha_u=1.1614\times10^{-3}$.</li>
+<li>The two-loop term. $-0.328\,478\,965(2\alpha_u)^{2}=-1.77\times10^{-6}$.</li>
 <li>The moment's agreement. Twelve digits.</li>
 <li>The Lamb estimate. $1.378\times10^{-34}$ against $1.430\times10^{-34}$.</li>
 <li>The stub's error. $7.216\times10^{-34}$, five times too large.</li>
@@ -377,8 +377,8 @@ produce the whole electromagnetic sector, and the coefficient is why.</p>
 </ol>
 <h2 id="summary">Summary</h2>
 <p>The coefficient has four uses: it fixes the charge, predicts its scale dependence, predicts the magnetic moment and
-the Lamb shift, and bounds new physics. The input is $\alpha^{-1}(0)=137.036$; the prediction at the $Z$ is
-$127.952$; the moment agrees to twelve digits; the Lamb shift is $1.430\times10^{-34}$ against a Bethe estimate of
+the Lamb shift, and bounds new physics. The input is $\alpha_u^{-1}(0)=861.023$; the prediction at the $Z$ is
+$803.946$; the moment agrees to twelve digits; the Lamb shift is $1.430\times10^{-34}$ against a Bethe estimate of
 $1.378\times10^{-34}$.</p>
 <p>It does not derive the charge's value and does not compute the hadronic piece. It turns the one input into the
 relations, and the relations are the category's predictions. The running is the relation between scales, the moment
@@ -394,15 +394,15 @@ the two.</p>
 </thead>
 <tbody>
 <tr>
-<td>$\alpha$</td>
+<td>$2\pi\alpha_u$</td>
 <td>$ϙ^{2}/(4\pi)$, the fine-structure constant</td>
 </tr>
 <tr>
-<td>$\alpha(0)$</td>
+<td>$2\pi\alpha_u(0)$</td>
 <td>the value at zero momentum, the input</td>
 </tr>
 <tr>
-<td>$\alpha(m_Z)$</td>
+<td>$2\pi\alpha_u(m_Z)$</td>
 <td>the value at the $Z$ scale, the prediction</td>
 </tr>
 <tr>
@@ -418,11 +418,11 @@ the two.</p>
 <td>the $Z$ boson's mass, the high scale</td>
 </tr>
 <tr>
-<td>$\Delta\alpha$</td>
+<td>$\Delta2\pi\alpha_u$</td>
 <td>a species' fractional contribution to the shift</td>
 </tr>
 <tr>
-<td>$\beta(\alpha)$</td>
+<td>$\beta(2\pi\alpha_u)$</td>
 <td>the one-loop beta function</td>
 </tr>
 </tbody>
