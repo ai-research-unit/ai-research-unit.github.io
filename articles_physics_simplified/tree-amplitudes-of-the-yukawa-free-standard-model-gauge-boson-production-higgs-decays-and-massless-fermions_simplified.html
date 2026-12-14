@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tree Amplitudes of the Yukawa-Free Standard Model: Gauge Boson Production, Higgs Decays and Massless Fermions__ (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. Tree amplitudes include gauge boson production, diboson scattering with Higgs unitarity and Higgs decays to massive vectors, while Higgs decays to…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="tree-amplitudes-of-the-yukawa-free-standard-model-gauge-boson-production-higgs-decays-and-massless-fermions-simplified"><strong>Tree Amplitudes of the Yukawa-Free Standard Model: Gauge Boson Production, Higgs Decays and Massless Fermions</strong> (simplified)</h1>
+<p>----&gt; <a href="../articles_physics/tree-amplitudes-of-the-yukawa-free-standard-model-gauge-boson-production-higgs-decays-and-massless-fermions.html">Full version of this article</a></p>
+
+
+<p><strong>Claim.</strong> Tree amplitudes include gauge boson production, diboson scattering with Higgs unitarity and Higgs decays to massive vectors, while Higgs decays to fermions and tree-level $h\to gg$ vanish and fermions are massless.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<ol>
+<li><strong>Gauge production.</strong> $q\bar q\to W,Z,\gamma,g$ and gluon fusion present; no CKM factor.</li>
+<li><strong>Diboson scattering.</strong> Longitudinal unitarity restored by Higgs exchange with Standard Model couplings.</li>
+<li><strong>Higgs decays.</strong> $h\to W^+W^-,ZZ$ present above threshold; $h\to f\bar f=0$.</li>
+<li><strong>Gluons.</strong> $h\to gg$ has no tree coupling and no Yukawa-induced loop.</li>
+<li><strong>Fermion scattering.</strong> Photon, $Z$, $W$ and gluon exchange; all legs massless.</li>
+<li><strong>Absent states.</strong> No top-pair or other massive-fermion final state.</li>
+</ol>
+<h2 id="preserved-numbers-and-qualifications">Preserved Numbers and Qualifications</h2>
+<p>The Higgs–vector couplings are $2M_W^2/v$ and $M_Z^2/v$, and the Higgs self-couplings are Standard Model ones. Collinear divergences in massless fermion amplitudes are resummed as in massless QED/QCD.</p>
+<h2 id="the-main-equation">The Main Equation</h2>
+<p>$$
+\boxed{\;
+\mathcal A(q\bar q\to W/Z/X)\ \text{present with no CKM factors};\quad
+\mathcal A(gg\to gg,gg\to q\bar q)\ \text{present};\quad
+\mathcal A(h\to f\bar f)=0;\quad
+\mathcal A(h\to gg)_{\text{tree}}=0.\;}
+$$</p>
+<h2 id="additional-review-points">Additional Review Points</h2>
+<ul>
+<li>Quark–antiquark annihilation amplitudes to $W/Z/\gamma$ are present with no CKM factors; the weak charged current couples only to left-handed external fermions.</li>
+<li>Gluon scattering and gluon-to-quark-pair amplitudes are present and equal to the massless QCD amplitudes with $g_s$.</li>
+<li>The diboson scattering amplitude is unitarised by Higgs exchange through the $hVV$ and $hhVV$ vertices, unchanged from the parent.</li>
+<li>The Higgs decays $h\to WW$ and $h\to ZZ$ are present; $h\to f\bar f=0$ at tree level and $h\to gg=0$ at tree level.</li>
+<li>Massless fermion amplitudes have no Yukawa or mass threshold; there is no $t$-channel Higgs exchange in fermion scattering.</li>
+</ul>
+<h2 id="key-checks-and-limits">Key Checks and Limits</h2>
+<p><strong>Derivation snapshot.</strong> Compute quark–antiquark annihilation to $W$, $Z$ and photon couples using the chiral gauge vertices and massless external fermions; no CKM factor appears because there is no mass basis. Compute gluon fusion to gluons and to quark pairs from the gluon self-vertices and the quark–gluon vertex; the amplitudes match the massless-quark QCD amplitudes. Compute diboson scattering $VV\to VV$ with gauge and Higgs exchanges; the Higgs exchange unitarises the amplitude exactly as in the parent. Compute Higgs decays to massive vectors $h\to WW$ and $h\to ZZ$ from the $hVV$ vertex; these are present with the parent values. Set all Yukawa couplings to zero: $h\to f\bar f$ vanishes at tree level, as does $h\to gg$ because the Higgs couples to gluons only through a fermion loop. Check gauge invariance and high-energy unitarity cancellations for the gauge amplitudes; the massless fermion external states have no rest frame and no mass threshold.</p>
+<p><strong>Counting check.</strong> The amplitudes depend on $g_s,g,g_{\mathrm Y},v,m_h$; no fermion mass, CKM factor or Yukawa coupling enters. The fields are twelve gauge bosons, $45$ massless Weyl components and one complex scalar doublet; all Yukawa matrices vanish.</p>
+<p><strong>Limit check.</strong> Restoring the Yukawa matrices turns on $h\to f\bar f$ and adds the top loop to $h\to gg$ at one loop; the top mass threshold appears in gauge amplitudes. Deleting the fermions gives Bosonic Electroweak, where only the gauge and Higgs amplitudes remain. Turning off the weak and scalar sectors leaves the QCD tree amplitudes with massless quarks and gluons.</p>
+<p><strong>Consistency check.</strong> Verify that no CKM factor appears in any charged-current amplitude and that the external fermions are massless. Check the diboson unitarity cancellation: gauge exchange plus Higgs exchange cancels the bad energy growth. Check that $h\to f\bar f$ and tree-level $h\to gg$ vanish because every Yukawa coupling is zero. Check that the gluon amplitudes reduce to the massless QCD amplitudes in the limit of decoupling the weak sector.</p>
+<p><strong>Place in the category.</strong> This simplified account keeps the claim, the main equation, the load-bearing facts and the limits; the full article supplies the detailed derivation, the consistency audit, the internal links and the convention notes.</p>
+<h2 id="why-this-article-is-longer-than-a-bare-definition">Why This Article Is Longer Than a Bare Definition</h2>
+<p>The full article defines every symbol, writes the expanded equations and vertices, separates the classical density from the promoted quantum action where relevant, and states the parameter ledger, the sign conventions and the limits that connect this slot to the parent Standard Model and to the neighbouring categories. The simplified version keeps those load-bearing facts and compresses the derivation; it does not introduce a different convention.</p>
+<p><strong>Parent and neighbour check.</strong> Tree processes: gauge production, scattering and Higgs decays — gauge amplitudes and $h\to VV$ present; $h\to f\bar f$ and tree $h\to gg$ zero. Fermion external states: massless chiral fermions — no mass threshold and no CKM factor in the amplitudes. Restoring Yukawa couplings gives the Standard Model parent with massive fermions; deleting fields or interactions gives the QCD+QED, Bosonic Electroweak, Yukawa-free Electroweak or Free Layer boundary described above. The massless chiral fermions remain unless explicitly deleted, so the gauge beta functions keep their fermion-loop contributions whenever the corresponding gauge group and matter are present.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<p>Gauge boson production and diboson scattering are Standard Model-like. Higgs decays to massive vectors are present. Higgs decays to fermions vanish. Tree-level Higgs to gluons vanishes. All external fermions are massless with no CKM factors.</p>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>Tree amplitudes of the Yukawa-free Standard Model: gauge production and diboson scattering, vector Higgs decays, massless fermions and no Yukawa amplitudes.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<p>The explicit helicity amplitudes and phase-space integrations.</p>
+<p>The full article lists the individual tree amplitudes, their spinor structures, the unitarity cancellation checks and the comparison with the massive-fermion parent.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

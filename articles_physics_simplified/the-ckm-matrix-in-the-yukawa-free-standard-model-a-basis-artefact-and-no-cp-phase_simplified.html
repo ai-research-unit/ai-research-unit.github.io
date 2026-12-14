@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The CKM Matrix in the Yukawa-Free Standard Model: A Basis Artefact and No CP Phase__ (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. With there is no quark mass matrix or mass basis, so the CKM matrix is a basis artefact, no physical quark CP phase exists and is removable.">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-ckm-matrix-in-the-yukawa-free-standard-model-a-basis-artefact-and-no-cp-phase-simplified"><strong>The CKM Matrix in the Yukawa-Free Standard Model: A Basis Artefact and No CP Phase</strong> (simplified)</h1>
+<p>----&gt; <a href="../articles_physics/the-ckm-matrix-in-the-yukawa-free-standard-model-a-basis-artefact-and-no-cp-phase.html">Full version of this article</a></p>
+
+
+<p><strong>Claim.</strong> With $Y^u=Y^d=0$ there is no quark mass matrix or mass basis, so the CKM matrix is a basis artefact, no physical quark CP phase exists and $\theta_{\mathrm{QCD}}$ is removable.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<ol>
+<li><strong>No mass basis.</strong> $M_u=M_d=0$; left-doublet flavour rotations are unobservable.</li>
+<li><strong>Basis artefact.</strong> Any $V_{\mathrm{CKM}}$ can be removed by a common unitary redefinition.</li>
+<li><strong>CP.</strong> Jarlskog invariant vanishes identically; no physical quark CP phase.</li>
+<li><strong>Theta.</strong> Total derivative removed by chiral rephasing; strong CP absent.</li>
+<li><strong>Weak current.</strong> Purely left-handed and flavour-diagonal in a suitable basis.</li>
+<li><strong>Leptons.</strong> No PMNS matrix either; flavour basis arbitrary.</li>
+</ol>
+<h2 id="preserved-numbers-and-qualifications">Preserved Numbers and Qualifications</h2>
+<p>The CKM parameter count collapses from four to zero physical parameters. The flavour labels remain as arbitrary basis labels. There is no physical CP violation from quark mixing.</p>
+<h2 id="the-main-equation">The Main Equation</h2>
+<p>$$
+\boxed{\;
+Y^u=Y^d=0\ \Longrightarrow\ M_u=M_d=0,\qquad
+V_{\mathrm{CKM}}\ \text{basis-dependent},\qquad \delta_{\mathrm{CP}}\ \text{unphysical},\qquad \theta_{\mathrm{QCD}}\ \text{removable}.\;}
+$$</p>
+<h2 id="additional-review-points">Additional Review Points</h2>
+<ul>
+<li>With $Y^u=Y^d=0$, $M_u=M_d=0$ and no mass basis exists; $V_{\mathrm{CKM}}$ is basis-dependent.</li>
+<li>Any unitary matrix can be removed by a redefinition of the six massless quark fields; there is no flavour-invariant content in $V_{\mathrm{CKM}}$.</li>
+<li>The theta angle is removable by a chiral rephasing because the six quarks are massless; no physical strong CP phase exists.</li>
+<li>No tree-level flavour-changing neutral current and no CP asymmetry from quark mixing appears in this category.</li>
+<li>Restoring the up and down Yukawa matrices makes $V_{\mathrm{CKM}}=U_{uL}^\dagger U_{dL}$ physical, with three angles and one CP phase when the masses are non-degenerate.</li>
+</ul>
+<h2 id="key-checks-and-limits">Key Checks and Limits</h2>
+<p><strong>Derivation snapshot.</strong> With $Y^u=Y^d=0$ the up and down quark mass matrices vanish, $M_u=M_d=0$; there is no mass eigenbasis to define weak mixing. An arbitrary unitary rotation of the six massless quark flavours can be inserted in the weak charged current; the CKM matrix is the change-of-basis matrix, not a physical parameter. Because the left- and right-handed quark fields are massless, a chiral rephasing removes $\theta_{\mathrm{QCD}}$; the theta term is a total derivative. All flavour-changing and CP-violating effects in the massless-quark sector depend on basis choices and cancel in physical amplitudes. The only physical CP violation in the gauge sector at this level would require a complex invariant built from the Yukawa matrices or a physical theta angle, neither of which is present. In contrast, the parent Standard Model becomes physical CKM and a physical CP phase only after both up and down Yukawa matrices are nonzero and non-degenerate.</p>
+<p><strong>Counting check.</strong> The quark sector contributes no mixing parameters: the three quark mixing angles and the CP phase are absent because the Yukawa matrices vanish, and the theta angle is removable by chiral rephasing. The fields are twelve gauge bosons, $45$ massless Weyl components and one complex scalar doublet; all Yukawa matrices vanish.</p>
+<p><strong>Limit check.</strong> Restoring $Y^u$ and $Y^d$ gives quark masses and a physical CKM matrix with a CP phase if the two Yukawa matrices are not aligned. Restoring only one Yukawa matrix leaves a degenerate massless sector; flavour mixing remains unphysical until both sectors are massive. Decoupling the weak sector leaves massless QCD+QED, where flavour rotations of the massless quarks are exact symmetries.</p>
+<p><strong>Consistency check.</strong> Verify that $M_u=M_d=0$ implies no mass basis and therefore no invariant definition of $V_{\mathrm{CKM}}$. Verify basis independence: a unitary rotation $U$ changes $V_{\mathrm{CKM}}\to U_u^\dagger V_{\mathrm{CKM}}U_d$ and leaves all physical amplitudes unchanged. Verify theta removal: an axial rotation of the massless quark fields shifts $\theta_{\mathrm{QCD}}$ by an arbitrary amount. Verify that no CP-violating flavour invariant can be built from $Y^u=Y^d=0$ and zero theta angle.</p>
+<p><strong>Place in the category.</strong> This simplified account keeps the claim, the main equation, the load-bearing facts and the limits; the full article supplies the detailed derivation, the consistency audit, the internal links and the convention notes.</p>
+<h2 id="why-this-article-is-longer-than-a-bare-definition">Why This Article Is Longer Than a Bare Definition</h2>
+<p>The full article defines every symbol, writes the expanded equations and vertices, separates the classical density from the promoted quantum action where relevant, and states the parameter ledger, the sign conventions and the limits that connect this slot to the parent Standard Model and to the neighbouring categories. The simplified version keeps those load-bearing facts and compresses the derivation; it does not introduce a different convention.</p>
+<p><strong>Parent and neighbour check.</strong> Ckm matrix: quark mixing with massless quarks — basis-dependent and unphysical; $M_u=M_d=0$. Cp and theta: CP phase and strong CP angle — no physical CP phase in the quark sector; $\theta_{\mathrm{QCD}}$ removable. Restoring Yukawa couplings gives the Standard Model parent with massive fermions; deleting fields or interactions gives the QCD+QED, Bosonic Electroweak, Yukawa-free Electroweak or Free Layer boundary described above. The massless chiral fermions remain unless explicitly deleted, so the gauge beta functions keep their fermion-loop contributions whenever the corresponding gauge group and matter are present.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<p>The Yukawa-free quark sector has no mass matrix. Any CKM matrix is therefore a basis choice. The Jarlskog invariant vanishes because both mass matrices are zero. The theta angle is removable by chiral rephasing. No physical quark CP phase exists.</p>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>CKM is unphysical in the Yukawa-free model: a basis artefact with no CP phase and no theta angle.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<p>The explicit Jarlskog-invariant calculation and field-redefinition proof.</p>
+<p>The full article explains the basis rotations, the failure of the Jarlskog invariant construction when masses vanish, and the theta rephasing in detail.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Deformations of the Yukawa-Free Standard Model: Restoring Yukawa Couplings, Right-Handed Neutrinos and Flavour Thresholds__ (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. Restoring Yukawa couplings gives fermion masses, CKM mixing, flavour thresholds and the top-Yukawa loop term; right-handed neutrinos add Dirac…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="deformations-of-the-yukawa-free-standard-model-restoring-yukawa-couplings-right-handed-neutrinos-and-flavour-thresholds-simplified"><strong>Deformations of the Yukawa-Free Standard Model: Restoring Yukawa Couplings, Right-Handed Neutrinos and Flavour Thresholds</strong> (simplified)</h1>
+<p>----&gt; <a href="../articles_physics/deformations-of-the-yukawa-free-standard-model-restoring-yukawa-couplings-right-handed-neutrinos-and-flavour-thresholds.html">Full version of this article</a></p>
+
+
+<p><strong>Claim.</strong> Restoring Yukawa couplings gives fermion masses, CKM mixing, flavour thresholds and the top-Yukawa loop term; right-handed neutrinos add Dirac neutrino masses and PMNS mixing.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<ol>
+<li><strong>Quark Yukawas.</strong> $Y^u,Y^d$ give six quark masses and physical CKM mixing.</li>
+<li><strong>Lepton Yukawas.</strong> $Y^e$ gives three charged-lepton masses; $Y^\nu$ with a new $\nu_R$ gives Dirac neutrino masses and PMNS.</li>
+<li><strong>Top threshold.</strong> $m_t=y_tv/\sqrt2$; top loops restore $-6y_t^4+12\lambda y_t^2$ in $\beta_\lambda$.</li>
+<li><strong>Flavour thresholds.</strong> Heavy fermions decouple below their masses; gauge running changes.</li>
+<li><strong>Theta.</strong> Becomes physical once all quark masses are nonzero and the chiral rephasing is no longer available.</li>
+<li><strong>Continuity.</strong> Deformation is continuous in the Yukawa matrices.</li>
+</ol>
+<h2 id="preserved-numbers-and-qualifications">Preserved Numbers and Qualifications</h2>
+<p>The CKM matrix has four physical parameters (three angles and a CP phase) once all quark masses are nonzero. Adding a Majorana neutrino mass would go beyond the Standard Model and add lepton-number violation.</p>
+<h2 id="the-main-equation">The Main Equation</h2>
+<p>$$
+\boxed{\;
+Y^u,Y^d,Y^e\neq0:\quad m_f=\frac{y_fv}{\sqrt2},\quad
+m_f\text{ thresholds},\quad
+\beta_\lambda\supset 12\lambda y_t^2-6y_t^4;\qquad
+Y^\nu\neq0:\quad \text{right-handed neutrino and PMNS}.\;}
+$$</p>
+<h2 id="additional-review-points">Additional Review Points</h2>
+<ul>
+<li>Restoring Yukawa matrices gives $m_f=y_fv/\sqrt2$, $h\bar ff$ couplings, physical CKM mixing and the top-Yukawa terms $12\lambda y_t^2-6y_t^4$ in $\beta_\lambda$.</li>
+<li>Flavour thresholds appear at the fermion masses; the top threshold is the largest and changes the electroweak precision observables and the Higgs quartic running.</li>
+<li>With all quarks massive, $\theta_{\mathrm{QCD}}$ becomes physical unless removed by an additional mechanism such as an axion.</li>
+<li>Right-handed neutrinos with $Y^\nu\neq0$ add Dirac neutrino masses and, with a Majorana mass, the seesaw mechanism; they are not present in the Yukawa-free category.</li>
+<li>The deformations increase the parameter count beyond the five $g_s,g,g_{\mathrm Y},v,m_h$ and can introduce new sources of CP violation.</li>
+</ul>
+<h2 id="key-checks-and-limits">Key Checks and Limits</h2>
+<p><strong>Derivation snapshot.</strong> Turn on $Y^u,Y^d,Y^e$: the fermions acquire masses $m_f=y_fv/\sqrt2$, the $h\bar ff$ and Goldstone–fermion vertices appear, and the Higgs quartic beta function gains $12\lambda y_t^2-6y_t^4$. Thresholds appear at each fermion mass; in particular the top threshold enters gauge and scalar running and precision observables. The CKM matrix becomes physical when both up and down quark Yukawa matrices are nonzero and non-degenerate; a physical CP phase appears. With massive quarks the theta angle can no longer be removed by chiral rephasing, so $\theta_{\mathrm{QCD}}$ becomes a physical parameter unless an axion or other mechanism is added. Add right-handed neutrinos with a neutrino Yukawa matrix $Y^\nu$: this introduces a Dirac neutrino mass and, with a Majorana mass, the seesaw mechanism; right-handed neutrinos are absent in the category. Introduce flavour thresholds by giving the Yukawa matrices hierarchical or split eigenvalues; each threshold changes the running and can generate flavour-changing effects.</p>
+<p><strong>Counting check.</strong> Restoring Yukawa matrices adds fermion masses and mixing parameters; adding right-handed neutrinos adds neutrino masses, mixing and a Majorana scale; the deformations increase the parameter count beyond the five $g_s,g,g_{\mathrm Y},v,m_h$ of the Yukawa-free category. The fields are twelve gauge bosons, $45$ massless Weyl components and one complex scalar doublet; all Yukawa matrices vanish.</p>
+<p><strong>Limit check.</strong> Setting the new Yukawa couplings and right-handed neutrino masses to zero returns the five-parameter Yukawa-free Standard Model. If the Yukawa matrices are restored but the quark masses are kept degenerate, CKM remains unphysical until the degeneracy is lifted. Adding an axion instead of a physical theta angle keeps the strong CP problem solved while restoring massive fermions.</p>
+<p><strong>Consistency check.</strong> Check the mass relation $m_f=y_fv/\sqrt2$ and the restoration of the $h\bar ff$ coupling. Check the beta-function deformation: $12\lambda y_t^2-6y_t^4$ appears in $\beta_\lambda$ when $y_t\neq0$. Check that CKM becomes physical only when both up and down quark Yukawa matrices are non-degenerate. Check that theta becomes physical with massive quarks unless an axion or other mechanism is added.</p>
+<p><strong>Place in the category.</strong> This simplified account keeps the claim, the main equation, the load-bearing facts and the limits; the full article supplies the detailed derivation, the consistency audit, the internal links and the convention notes.</p>
+<h2 id="why-this-article-is-longer-than-a-bare-definition">Why This Article Is Longer Than a Bare Definition</h2>
+<p>The full article defines every symbol, writes the expanded equations and vertices, separates the classical density from the promoted quantum action where relevant, and states the parameter ledger, the sign conventions and the limits that connect this slot to the parent Standard Model and to the neighbouring categories. The simplified version keeps those load-bearing facts and compresses the derivation; it does not introduce a different convention.</p>
+<p><strong>Parent and neighbour check.</strong> Yukawa restoration: fermion masses and CKM — $m_f=y_fv/\sqrt2$; physical CKM and top-Yukawa beta terms restored. New fields and thresholds: right-handed neutrinos and flavour thresholds — neutrino Yukawa and seesaw; thresholds at fermion masses; theta physical unless axion added. Restoring Yukawa couplings gives the Standard Model parent with massive fermions; deleting fields or interactions gives the QCD+QED, Bosonic Electroweak, Yukawa-free Electroweak or Free Layer boundary described above. The massless chiral fermions remain unless explicitly deleted, so the gauge beta functions keep their fermion-loop contributions whenever the corresponding gauge group and matter are present.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<p>Turning on Yukawa couplings gives fermion masses. Quark Yukawas produce CKM mixing and CP violation. Charged-lepton Yukawa gives charged-lepton masses. Adding a right-handed neutrino gives Dirac neutrino masses and PMNS mixing. Flavour thresholds and top-Yukawa loop effects reappear.</p>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>Deformations of the Yukawa-free Standard Model: restoring Yukawas, right-handed neutrinos and flavour thresholds.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<p>The explicit Yukawa diagonalisation and decoupling matching.</p>
+<p>The full article discusses the Yukawa deformation, the neutrino extension, the seesaw mechanism, the flavour thresholds and the physical status of theta and CP in detail.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

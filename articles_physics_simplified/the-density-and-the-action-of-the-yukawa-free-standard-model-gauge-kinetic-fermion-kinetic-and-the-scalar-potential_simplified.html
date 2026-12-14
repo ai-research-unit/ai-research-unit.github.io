@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Density and the Action of the Yukawa-Free Standard Model: Gauge Kinetic, Fermion Kinetic and the Scalar Potential__ (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The density is three gauge curvature squares plus massless fermion kinetic, scalar kinetic and scalar potential terms; the action is its integral…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-density-and-the-action-of-the-yukawa-free-standard-model-gauge-kinetic-fermion-kinetic-and-the-scalar-potential-simplified"><strong>The Density and the Action of the Yukawa-Free Standard Model: Gauge Kinetic, Fermion Kinetic and the Scalar Potential</strong> (simplified)</h1>
+<p>----&gt; <a href="../articles_physics/the-density-and-the-action-of-the-yukawa-free-standard-model-gauge-kinetic-fermion-kinetic-and-the-scalar-potential.html">Full version of this article</a></p>
+
+
+<p><strong>Claim.</strong> The density is three gauge curvature squares plus massless fermion kinetic, scalar kinetic and scalar potential terms; the action is its integral, with no Yukawa block and no physical theta term.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<ol>
+<li><strong>Gauge kinetic.</strong> $-\frac14(G^2+W^2+B^2)$.</li>
+<li><strong>Fermion kinetic.</strong> $\sum_f\bar\psi_f\mathbf D\psi_f$ over $45$ Weyl components; no mass term.</li>
+<li><strong>Scalar.</strong> $(D_\mu H)^\dagger(D^\mu H)+\mu^2H^\dagger H-\lambda(H^\dagger H)^2$.</li>
+<li><strong>Derivative.</strong> $D_\mu=\partial_\mu-ig_sT^AG^A_\mu-ig\tau^aW^a_\mu/2-ig_{\mathrm Y}YB_\mu$.</li>
+<li><strong>Absent.</strong> Yukawa terms, fermion masses, $h\bar f f$ vertices, physical theta term.</li>
+<li><strong>Parameters.</strong> Five: $g_s,g,g_{\mathrm Y},v,m_h$.</li>
+</ol>
+<h2 id="preserved-numbers-and-qualifications">Preserved Numbers and Qualifications</h2>
+<p>The scalar potential is identical to the Standard Model, so breaking and vector masses are unchanged. Theta is removed by chiral rephasing. The fermion stress has zero trace because $m_f=0$. Gauge-fixing and ghosts belong to the quantum promotion.</p>
+<h2 id="the-main-equation">The Main Equation</h2>
+<p>$$
+\boxed{\;
+\mathcal L_{\mathrm{YF}}=-\frac14G^2-\frac14W^2-\frac14B^2+\sum_f \bar\psi_f\mathbf D\psi_f
++(D_\mu H)^\dagger(D^\mu H)+\mu^2H^\dagger H-\lambda(H^\dagger H)^2.\;}
+$$</p>
+<h2 id="additional-review-points">Additional Review Points</h2>
+<ul>
+<li>The boxed classical density is $\mathcal L_{\mathrm{YF}}=-\frac14G^2-\frac14W^2-\frac14B^2+\sum_f\bar\psi_f i\mathbf D\psi_f+(D_\mu H)^\dagger(D^\mu H)+\mu^2H^\dagger H-\lambda(H^\dagger H)^2$.</li>
+<li>The three curvature squares encode the entire gauge self-interaction: gluon cubic and quartic vertices from $G^A_{\mu\nu}$ and weak cubic and quartic vertices from $W^a_{\mu\nu}$.</li>
+<li>The scalar potential is unchanged from the parent, so electroweak breaking gives the same $v,M_W,M_Z,m_h$ at tree level; only fermion mass terms are absent.</li>
+<li>The theta term is a total derivative removed by chiral rephasing of massless quarks and does not appear in the density.</li>
+<li>Every term in the density has mass dimension four, so the action is dimensionless in natural units.</li>
+</ul>
+<h2 id="key-checks-and-limits">Key Checks and Limits</h2>
+<p><strong>Derivation snapshot.</strong> Assemble the gauge block $-\frac14G^A_{\mu\nu}G^{A\mu\nu}-\frac14W^a_{\mu\nu}W^{a\mu\nu}-\frac14B_{\mu\nu}B^{\mu\nu}$ with standard curvatures and generator normalisations. Add the massless chiral fermion kinetic block $\sum_f\bar\psi_f i\mathbf D\psi_f$ with the covariant derivative acting in the representation of each field. Add the scalar kinetic block $(D_\mu H)^\dagger(D^\mu H)$ and the potential $V=-\mu^2H^\dagger H+\lambda(H^\dagger H)^2$. Integrate over four-volume to obtain $S_{\mathrm{YF}}=\int d^4x\,\mathcal L_{\mathrm{YF}}$; boundary conditions and the variational principle are supplied by the action. Separate the classical density from the quantum action: gauge-fixing and ghost terms are added in the promotion and are not part of the physical density. Verify that no Yukawa block, theta term or fermion mass term is present, and that breaking is driven solely by the scalar potential.</p>
+<p><strong>Counting check.</strong> The density contains the five continuous parameters $g_s,g,g_{\mathrm Y},\mu^2,\lambda$, equivalently $g_s,g,g_{\mathrm Y},v,m_h$; no fermion mass, Yukawa coefficient or physical theta angle appears. The fields are twelve gauge bosons, $45$ massless Weyl components and one complex scalar doublet; all Yukawa matrices vanish.</p>
+<p><strong>Limit check.</strong> Restoring the Yukawa block adds $-\bar Q_LY^dHd_R-\bar Q_LY^u\widetilde Hu_R-\bar L_LY^eHe_R+\mathrm{h.c.}$ and gives the Standard Model density with massive fermions. Deleting the weak and scalar blocks leaves the QCD+QED density with massless quarks and charged leptons, eight gluons and the photon. Setting every coupling and the scalar potential to zero leaves the free kinetic density of the free layer.</p>
+<p><strong>Consistency check.</strong> Check dimensions: every term in $\mathcal L_{\mathrm{YF}}$ has mass dimension four. Check gauge invariance of the curvature squares, the covariant fermion kinetic term and the scalar terms. Check the scalar potential sign: $V=-\mu^2H^\dagger H+\lambda(H^\dagger H)^2$ gives $v^2=\mu^2/\lambda$ and $m_h^2=2\lambda v^2$. Check the absence of the theta term: the only dimension-four total derivative is removed by chiral rephasing of massless quarks.</p>
+<p><strong>Place in the category.</strong> This simplified account keeps the claim, the main equation, the load-bearing facts and the limits; the full article supplies the detailed derivation, the consistency audit, the internal links and the convention notes.</p>
+<h2 id="why-this-article-is-longer-than-a-bare-definition">Why This Article Is Longer Than a Bare Definition</h2>
+<p>The full article defines every symbol, writes the expanded equations and vertices, separates the classical density from the promoted quantum action where relevant, and states the parameter ledger, the sign conventions and the limits that connect this slot to the parent Standard Model and to the neighbouring categories. The simplified version keeps those load-bearing facts and compresses the derivation; it does not introduce a different convention.</p>
+<p><strong>Parent and neighbour check.</strong> Density blocks: gauge, fermion and scalar terms — three curvature squares, massless chiral kinetic term, scalar kinetic and potential; no Yukawa block. Restoring Yukawa couplings gives the Standard Model parent with massive fermions; deleting fields or interactions gives the QCD+QED, Bosonic Electroweak, Yukawa-free Electroweak or Free Layer boundary described above. The massless chiral fermions remain unless explicitly deleted, so the gauge beta functions keep their fermion-loop contributions whenever the corresponding gauge group and matter are present.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<p>The density has three gauge kinetic terms. It has the massless fermion kinetic term. It has scalar kinetic and potential terms. No Yukawa or fermion mass term is present. The action is the four-volume integral with five parameters.</p>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>Yukawa-free density: three curvature squares plus massless fermion kinetic, scalar kinetic and potential terms, with no Yukawa block.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<p>The stress-tensor derivation and broken-phase expansion.</p>
+<p>The full article writes each block explicitly, verifies gauge invariance, explains the action integral and separates the classical density from the gauge-fixed action.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

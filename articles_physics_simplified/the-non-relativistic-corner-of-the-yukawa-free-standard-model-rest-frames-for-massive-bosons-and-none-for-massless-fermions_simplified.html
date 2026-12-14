@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Non-Relativistic Corner of the Yukawa-Free Standard Model: Rest Frames for Massive Bosons and None for Massless Fermions__ (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. Massive have rest frames and non-relativistic expansions, while photon, gluons and massless chiral fermions have no rest frame and fixed helicity.">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-non-relativistic-corner-of-the-yukawa-free-standard-model-rest-frames-for-massive-bosons-and-none-for-massless-fermions-simplified"><strong>The Non-Relativistic Corner of the Yukawa-Free Standard Model: Rest Frames for Massive Bosons and None for Massless Fermions</strong> (simplified)</h1>
+<p>----&gt; <a href="../articles_physics/the-non-relativistic-corner-of-the-yukawa-free-standard-model-rest-frames-for-massive-bosons-and-none-for-massless-fermions.html">Full version of this article</a></p>
+
+
+<p><strong>Claim.</strong> Massive $W,Z,h$ have rest frames and non-relativistic $1/M$ expansions, while photon, gluons and massless chiral fermions have no rest frame and fixed helicity.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<ol>
+<li><strong>Massive bosons.</strong> $W^\pm,Z,h$ have rest frames and $E=M+\mathbf p^2/(2M)+\cdots$; $W,Z$ have three polarisations.</li>
+<li><strong>Massless vectors.</strong> Photon and gluons have two helicities and no rest frame.</li>
+<li><strong>Massless fermions.</strong> $E=|\mathbf p|$, helicity $\pm1/2$, chirality equals helicity; no rest-frame Pauli spinor.</li>
+<li><strong>No Yukawa potential.</strong> $h\bar f f=0$, so no non-relativistic Higgs exchange between fermions.</li>
+<li><strong>Longitudinal mode.</strong> Eaten Goldstone; equivalence theorem controls high-energy $W,Z$ longitudinal scattering.</li>
+<li><strong>Composite rest frame.</strong> A bound state can have a rest frame even though its massless constituents do not.</li>
+</ol>
+<h2 id="preserved-numbers-and-qualifications">Preserved Numbers and Qualifications</h2>
+<p>Massless fermions cannot be brought to rest by any boost. The weak charged current acts on left chirality, which equals left helicity in the massless limit. There is no fermion mass term to generate a magnetic dipole or Thomas precession.</p>
+<h2 id="the-main-equation">The Main Equation</h2>
+<p>$$
+\boxed{\;
+E_V=\sqrt{M_V^2+\mathbf p^2}=M_V+\frac{\mathbf p^2}{2M_V}+\cdots\quad (V=W,Z,h);
+\qquad
+E_f=|\mathbf p|,\quad \lambda_f=\pm\tfrac12,\quad \text{no rest frame}.\;}
+$$</p>
+<h2 id="additional-review-points">Additional Review Points</h2>
+<ul>
+<li>For the massive bosons $E_V=\sqrt{M_V^2+\mathbf p^2}=M_V+\mathbf p^2/(2M_V)+\cdots$ with $V=W,Z,h$.</li>
+<li>The $W^\pm$ and $Z$ have three rest-frame polarisations; the photon and gluons have two helicities and no rest frame; the Higgs has one rest-frame mode.</li>
+<li>Massless fermions satisfy $E=|\mathbf p|$ with helicity $\pm1/2$; there is no rest frame and no rest-frame Pauli spinor.</li>
+<li>Chirality equals helicity for massless fermions; the weak interaction couples only to left chirality and there is no fermion mass term or Pauli magnetic moment.</li>
+<li>No Higgs–fermion Yukawa potential appears because $h\bar ff=0$; gauge interactions still act on the chiral current.</li>
+</ul>
+<h2 id="key-checks-and-limits">Key Checks and Limits</h2>
+<p><strong>Derivation snapshot.</strong> Expand the massive vector and scalar dispersion relations as $E_V=\sqrt{M_V^2+\mathbf p^2}=M_V+\mathbf p^2/(2M_V)+\cdots$ for $V=W,Z,h$. Count the rest-frame polarisations: the massive vectors have three independent spatial polarisations, the scalar has one; the photon and gluons have two helicities and no $v=0$ frame. Use the Proca equation in the rest frame for the massive vectors and the Klein–Gordon equation for the Higgs; the longitudinal vector mode is the eaten Goldstone and obeys the equivalence theorem at high energy. For massless fermions use $E=|\mathbf p|$ and helicity $\lambda_f=\pm\tfrac12$; no boost removes a light-like momentum, so there is no rest frame and no rest-frame Pauli spinor. Note that chirality equals helicity in the massless limit, the weak interaction couples only to left chirality and there is no magnetic dipole coupling from a mass term and no Thomas precession from a fermion mass. Check that no non-relativistic Higgs–fermion potential exists because the $h\bar ff$ coupling vanishes; gauge interactions still act on the chiral current.</p>
+<p><strong>Counting check.</strong> The non-relativistic expansion depends on the three bosonic masses $M_W,M_Z,m_h$; no fermion mass or Yukawa potential enters because $m_f=0$ and $Y=0$. The fields are twelve gauge bosons, $45$ massless Weyl components and one complex scalar doublet; all Yukawa matrices vanish.</p>
+<p><strong>Limit check.</strong> At high momentum $|\mathbf p|\gg M$ the $1/M$ expansion breaks down and the full relativistic dispersion relation is required. Restoring the fermion masses provides a rest frame, a Pauli spinor and a Yukawa potential, all absent here. For massless gauge bosons there is no longitudinal rest-frame mode and no equivalence-theorem longitudinal vector.</p>
+<p><strong>Consistency check.</strong> Verify the energy expansion for $W,Z,h$ and the rest-frame polarisation counts. Check that photon, gluons and massless fermions have no rest frame and only two helicities (or helicity $\pm1/2$ for fermions). Check that massless fermions have chirality equal to helicity and no Pauli rest-frame spinor. Check that no Higgs–fermion Yukawa potential appears.</p>
+<p><strong>Place in the category.</strong> This simplified account keeps the claim, the main equation, the load-bearing facts and the limits; the full article supplies the detailed derivation, the consistency audit, the internal links and the convention notes.</p>
+<h2 id="why-this-article-is-longer-than-a-bare-definition">Why This Article Is Longer Than a Bare Definition</h2>
+<p>The full article defines every symbol, writes the expanded equations and vertices, separates the classical density from the promoted quantum action where relevant, and states the parameter ledger, the sign conventions and the limits that connect this slot to the parent Standard Model and to the neighbouring categories. The simplified version keeps those load-bearing facts and compresses the derivation; it does not introduce a different convention.</p>
+<p><strong>Parent and neighbour check.</strong> Massive bosons: rest frames and polarisations — $E=M+p^2/(2M)+\cdots$; three polarisations for $W,Z$, one for $h$. Massless fermions: dispersion and spin — $E=|p|$, helicity equals chirality, no rest frame or Pauli spinor; no Yukawa potential. Restoring Yukawa couplings gives the Standard Model parent with massive fermions; deleting fields or interactions gives the QCD+QED, Bosonic Electroweak, Yukawa-free Electroweak or Free Layer boundary described above. The massless chiral fermions remain unless explicitly deleted, so the gauge beta functions keep their fermion-loop contributions whenever the corresponding gauge group and matter are present.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<p>Massive vectors and the Higgs have rest frames and non-relativistic energy expansions. Photons, gluons and massless fermions do not. Massless fermions have fixed helicity and chirality. No Higgs–fermion Yukawa force exists. The longitudinal vector is the eaten Goldstone.</p>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>Non-relativistic corner: rest frames for massive bosons and none for massless fermions.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<p>The explicit Proca rest-frame polarisations and massless spinor helicity formalism.</p>
+<p>The full article derives the non-relativistic expansions, discusses the equivalence theorem for the longitudinal mode and explains the absence of a fermion rest frame.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

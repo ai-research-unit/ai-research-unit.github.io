@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Chain of the Yukawa-Free Standard Model: The Generating Functional, Propagators and Amplitudes__ (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The generating functional is the gauge-fixed path integral over gauge fields, ghosts, the doublet and 45 massless Weyl components; its expansion…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-chain-of-the-yukawa-free-standard-model-the-generating-functional-propagators-and-amplitudes-simplified"><strong>The Chain of the Yukawa-Free Standard Model: The Generating Functional, Propagators and Amplitudes</strong> (simplified)</h1>
+<p>----&gt; <a href="../articles_physics/the-chain-of-the-yukawa-free-standard-model-the-generating-functional-propagators-and-amplitudes.html">Full version of this article</a></p>
+
+
+<p><strong>Claim.</strong> The generating functional is the gauge-fixed path integral over gauge fields, ghosts, the doublet and 45 massless Weyl components; its expansion yields propagators and vertices with no Yukawa insertion.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<ol>
+<li><strong>Path integral.</strong> Gauge-fixed measure for gluons, weak bosons, hypercharge boson, scalar, fermions and ghosts.</li>
+<li><strong>Symmetry.</strong> BRST/Slavnov–Taylor identities ensure gauge independence.</li>
+<li><strong>Connections.</strong> Propagators from the quadratic part; vertices from the interaction terms.</li>
+<li><strong>Yukawa absence.</strong> No Yukawa expansion; no fermion–Higgs vertices or mass insertions.</li>
+<li><strong>Fermion loops.</strong> Still present through gauge vertices.</li>
+<li><strong>Effective action.</strong> Same operator content as the classical action plus loop renormalisations; no fermion mass generated.</li>
+</ol>
+<h2 id="preserved-numbers-and-qualifications">Preserved Numbers and Qualifications</h2>
+<p>Connected and one-particle-irreducible functionals are $\ln Z$ and $\Gamma$. The five parameters renormalise from gauge and scalar loops. Chiral symmetry protects the massless fermion kinetic term.</p>
+<h2 id="the-main-equation">The Main Equation</h2>
+<p>$$
+\boxed{\;
+Z[J]=\int\mathcal D G\,\mathcal D W\,\mathcal D B\,\mathcal D H\,\mathcal D\psi\,\mathcal D\bar\psi\,\mathcal D c\,
+e^{i\int d^4x(\mathcal L_{\mathrm{YF}}+\mathcal L_{\mathrm{gf}}+\mathcal L_{\mathrm{ghost}}+J\Phi)},\qquad Y^{u,d,e}=0.\;}
+$$</p>
+<h2 id="additional-review-points">Additional Review Points</h2>
+<ul>
+<li>The boxed generating functional is $Z[J]=\int\mathcal D G\,\mathcal D W\,\mathcal D B\,\mathcal D H\,\mathcal D\psi\,\mathcal D\bar\psi\,\mathcal D c\,e^{i\int d^4x(\mathcal L_{\mathrm{YF}}+\mathcal L_{\mathrm{gf}}+\mathcal L_{\mathrm{ghost}}+J\cdot\phi)}$.</li>
+<li>The effective action has the same operator structure as the classical action plus loop corrections; it depends on five parameters and no Yukawa coupling.</li>
+<li>The fermion propagator is massless, $i k\!\!\!/(k^2+i\epsilon)$, and the scalar propagator is $i/(k^2-m_h^2+i\epsilon)$.</li>
+<li>The perturbative expansion contains the full gauge, ghost, Higgs and gauge–Higgs vertices and no $h\bar ff$, Goldstone–fermion or charged-Higgs–fermion vertex.</li>
+<li>The chain from sources to connected correlators to amputated amplitudes is the standard LSZ construction, with massless fermion wavefunctions and massive vector polarisations.</li>
+</ul>
+<h2 id="key-checks-and-limits">Key Checks and Limits</h2>
+<p><strong>Derivation snapshot.</strong> Write the path integral $Z[J]=\int\mathcal D G\,\mathcal D W\,\mathcal D B\,\mathcal D H\,\mathcal D\psi\,\mathcal D\bar\psi\,\mathcal D c\,e^{i\int d^4x(\mathcal L_{\mathrm{YF}}+\mathcal L_{\mathrm{gf}}+\mathcal L_{\mathrm{ghost}}+J\cdot\phi)}$. Expand around the vacuum in the broken phase, separating the quadratic terms, the interactions and the source couplings. Introduce the generating functional $W[J]$ and the effective action $\Gamma[\phi]$ by Legendre transformation; the connected and one-particle-irreducible correlators follow by functional differentiation. The Yukawa matrices vanish, so the fermion–scalar source coupling is absent and the free fermion propagator has no mass insertion. Expand the interaction vertices: gauge self-interactions, fermion–gauge couplings, scalar potential terms and gauge–Higgs couplings; no Yukawa vertex appears. Obtain the amplitudes as sums over connected diagrams with external propagators removed and the amputated on-shell wavefunctions; the massless fermions have no threshold and the massive vectors have their Proca polarisations.</p>
+<p><strong>Counting check.</strong> The generating functional depends only on $g_s,g,g_{\mathrm Y},v,m_h$ and the gauge-fixing parameters; the source terms for fermions couple to massless chiral fields. The fields are twelve gauge bosons, $45$ massless Weyl components and one complex scalar doublet; all Yukawa matrices vanish.</p>
+<p><strong>Limit check.</strong> Restoring the Yukawa matrices adds fermion–scalar source couplings and mass terms; the chain structure is otherwise unchanged. Deleting the weak and scalar sectors leaves the QCD+QED generating functional with massless quarks and charged leptons, gluons and the photon. Taking the free limit keeps only the quadratic part of the generating functional, giving free propagators with independent bosonic masses.</p>
+<p><strong>Consistency check.</strong> Verify that every term in the exponent is the classical density plus gauge fixing and ghosts plus sources and that no Yukawa term is present. Check that the quadratic part inverts to the stated propagators: massless fermion, massive and massless vector, Higgs and ghost. Check that the interaction expansion generates the gauge self-vertices and gauge–fermion vertices but no Yukawa vertices. Check the LSZ amputation for massless fermions and massive vectors; the external wavefunctions carry the correct normalisations.</p>
+<p><strong>Place in the category.</strong> This simplified account keeps the claim, the main equation, the load-bearing facts and the limits; the full article supplies the detailed derivation, the consistency audit, the internal links and the convention notes.</p>
+<h2 id="why-this-article-is-longer-than-a-bare-definition">Why This Article Is Longer Than a Bare Definition</h2>
+<p>The full article defines every symbol, writes the expanded equations and vertices, separates the classical density from the promoted quantum action where relevant, and states the parameter ledger, the sign conventions and the limits that connect this slot to the parent Standard Model and to the neighbouring categories. The simplified version keeps those load-bearing facts and compresses the derivation; it does not introduce a different convention.</p>
+<p><strong>Parent and neighbour check.</strong> Generating functional: path integral measure and sources — gauge fields, ghosts, scalar doublet and massless Weyl fermions; no Yukawa interaction. Chain: sources to correlators to amplitudes — standard LSZ chain with massless fermions and massive vector polarisations. Restoring Yukawa couplings gives the Standard Model parent with massive fermions; deleting fields or interactions gives the QCD+QED, Bosonic Electroweak, Yukawa-free Electroweak or Free Layer boundary described above. The massless chiral fermions remain unless explicitly deleted, so the gauge beta functions keep their fermion-loop contributions whenever the corresponding gauge group and matter are present.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<p>The path integral is gauge-fixed by ghosts. Expanding it gives the propagators of the gauge, scalar and massless-fermion fields. Vertices are the gauge and Higgs-sector ones. No Yukawa insertion exists. Fermion loops enter through gauge couplings only.</p>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>Chain from path integral to propagators and amplitudes in the Yukawa-free Standard Model, with no Yukawa block.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<p>The explicit BRST source identities and effective-action derivation.</p>
+<p>The full article writes the path integral, the effective action, the LSZ reduction and the diagrammatic expansion in detail.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

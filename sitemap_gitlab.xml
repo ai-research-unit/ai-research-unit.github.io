@@ -146,7 +146,7 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics/the-axf-matrices-axis-free-integer-entries.html</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-14</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics/the-pauli-pair-and-the-gamma-frame-which-statements-survive-conjugation.html</loc>
@@ -250,7 +250,7 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics/the-derivative-the-field-and-the-transform.html</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-14</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics/the-harmonic-analysis-a-change-of-description.html</loc>
@@ -1566,7 +1566,7 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics/the-tree-level-field-equations-above-m-c-one-sourced-system-and-four-families-that-are-exact.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-14</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics/the-primordial-force-law-and-the-two-wong-terms.html</loc>
@@ -2486,7 +2486,7 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics/six-leptoquarks-above-m-c-quantum-numbers-mass-and-the-bound.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-14</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics/rank-five-from-three-the-weak-factors-as-a-condensate-index.html</loc>
@@ -3354,7 +3354,7 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics/the-free-dirac-equation-in-biquaternionic-form.html</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-14</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics/the-dirac-field-in-a-particular-spatial-direction.html</loc>
@@ -3575,6 +3575,186 @@
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics/a-corner-needs-a-coupling-one-over-alpha-to-infinity-where-alpha-equals-zero.html</loc>
     <lastmod>2026-12-04</lastmod>
+  </url>
+  <url>
+    <loc>https://a-i-research-unit.gitlab.io/articles_physics/origin-of-the-model-the-yukawa-projection-the-nine-masses-set-to-zero-and-the-boundary-of-the-category.html</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://a-i-research-unit.gitlab.io/articles_physics/the-fields-and-admissible-terms-of-the-yukawa-free-standard-model-twelve-gauge-bosons-forty-five-weyl-fermions-and-one-doublet.html</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://a-i-research-unit.gitlab.io/articles_physics/the-symmetry-group-su-3-c-x-su-2-l-x-u-1-y-of-the-yukawa-free-standard-model-gauge-fields-chiral-matter-and-one-doublet.html</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://a-i-research-unit.gitlab.io/articles_physics/the-chiral-content-of-the-yukawa-free-standard-model-three-generations-without-mass-terms.html</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://a-i-research-unit.gitlab.io/articles_physics/the-census-rule-of-the-yukawa-free-standard-model-dimension-four-terms-without-a-yukawa-block.html</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://a-i-research-unit.gitlab.io/articles_physics/the-broken-phase-content-of-the-yukawa-free-standard-model-three-massive-vectors-one-higgs-and-massless-fermions.html</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://a-i-research-unit.gitlab.io/articles_physics/the-density-and-the-action-of-the-yukawa-free-standard-model-gauge-kinetic-fermion-kinetic-and-the-scalar-potential.html</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://a-i-research-unit.gitlab.io/articles_physics/the-gauge-self-interactions-and-fermion-currents-of-the-yukawa-free-standard-model-cubic-quartic-and-chiral-vertices-without-yukawa-couplings.html</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://a-i-research-unit.gitlab.io/articles_physics/the-complete-lagrangian-density-of-the-yukawa-free-standard-model.html</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://a-i-research-unit.gitlab.io/articles_physics/the-field-equations-of-the-yukawa-free-standard-model-yang-mills-massless-dirac-and-klein-gordon.html</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://a-i-research-unit.gitlab.io/articles_physics/the-solutions-of-the-yukawa-free-standard-model-w-and-z-bosons-the-doublet-and-massless-chiral-fermions.html</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://a-i-research-unit.gitlab.io/articles_physics/electroweak-symmetry-breaking-in-the-yukawa-free-standard-model-vector-masses-without-fermion-masses.html</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://a-i-research-unit.gitlab.io/articles_physics/the-chiral-limit-of-qcd-in-the-yukawa-free-standard-model-exact-chiral-symmetry-and-massless-goldstones.html</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://a-i-research-unit.gitlab.io/articles_physics/the-ckm-matrix-in-the-yukawa-free-standard-model-a-basis-artefact-and-no-cp-phase.html</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://a-i-research-unit.gitlab.io/articles_physics/the-applications-of-the-yukawa-free-standard-model-diboson-scattering-massless-fermion-scattering-and-electroweak-precision-without-mass-thresholds.html</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://a-i-research-unit.gitlab.io/articles_physics/the-force-on-a-trajectory-in-the-yukawa-free-standard-model-charged-and-neutral-currents-without-flavour-mixing.html</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://a-i-research-unit.gitlab.io/articles_physics/the-promotion-of-the-yukawa-free-standard-model-gauge-fixing-ghosts-and-massless-fermion-propagators.html</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://a-i-research-unit.gitlab.io/articles_physics/the-quantum-apparatus-of-the-yukawa-free-standard-model-propagators-vertices-and-the-absence-of-yukawa-couplings.html</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://a-i-research-unit.gitlab.io/articles_physics/the-chain-of-the-yukawa-free-standard-model-the-generating-functional-propagators-and-amplitudes.html</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://a-i-research-unit.gitlab.io/articles_physics/the-yukawa-free-standard-model-feynman-rules-gauge-and-higgs-vertices-without-a-yukawa-block.html</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://a-i-research-unit.gitlab.io/articles_physics/tree-amplitudes-of-the-yukawa-free-standard-model-gauge-boson-production-higgs-decays-and-massless-fermions.html</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://a-i-research-unit.gitlab.io/articles_physics/the-loop-induced-pieces-of-the-yukawa-free-standard-model-h-to-gamma-gamma-through-the-w-loop-the-vanishing-of-h-to-gg-and-the-absence-of-h-to-ff.html</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://a-i-research-unit.gitlab.io/articles_physics/the-regulator-and-the-subtraction-of-the-yukawa-free-standard-model-gauge-fixing-slavnov-taylor-identities-and-counterterms.html</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://a-i-research-unit.gitlab.io/articles_physics/the-one-loop-coefficient-of-the-yukawa-free-standard-model-beta-functions-of-g-s-g-g-y-and-the-higgs-quartic-without-yukawa-terms.html</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://a-i-research-unit.gitlab.io/articles_physics/what-the-coefficient-is-for-in-the-yukawa-free-standard-model-running-couplings-the-higgs-potential-and-the-removable-theta-angle.html</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://a-i-research-unit.gitlab.io/articles_physics/the-effective-theory-of-the-yukawa-free-standard-model-the-fermi-theory-the-derivative-cut-and-the-matching-at-m-w.html</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://a-i-research-unit.gitlab.io/articles_physics/the-low-energy-limit-of-the-yukawa-free-standard-model-qcd-qed-with-massless-quarks-and-the-chiral-lagrangian.html</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://a-i-research-unit.gitlab.io/articles_physics/the-gauge-identity-the-anomaly-and-the-axioms-of-the-yukawa-free-standard-model-anomaly-cancellation-without-fermion-masses.html</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://a-i-research-unit.gitlab.io/articles_physics/the-yukawa-free-fluid-the-gauge-scalar-and-massless-fermion-charts-and-the-multi-fluid-rule.html</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://a-i-research-unit.gitlab.io/articles_physics/the-thermodynamics-of-the-yukawa-free-standard-model-the-gauge-higgs-massless-fermion-plasma-and-the-electroweak-phase-transition.html</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://a-i-research-unit.gitlab.io/articles_physics/the-informational-sector-in-the-yukawa-free-standard-model-massless-chiral-fermions-generations-and-the-absence-of-flavour-entanglement.html</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://a-i-research-unit.gitlab.io/articles_physics/the-neighbouring-objects-of-the-yukawa-free-standard-model-standard-model-bosonic-electroweak-qcd-qed-and-the-free-layer.html</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://a-i-research-unit.gitlab.io/articles_physics/deformations-of-the-yukawa-free-standard-model-restoring-yukawa-couplings-right-handed-neutrinos-and-flavour-thresholds.html</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://a-i-research-unit.gitlab.io/articles_physics/branches-not-taken-in-the-yukawa-free-standard-model-composite-higgs-non-zero-theta-and-the-massive-fermion-route.html</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://a-i-research-unit.gitlab.io/articles_physics/the-particular-cases-of-the-yukawa-free-standard-model-massless-qcd-qed-bosonic-electroweak-and-the-free-layer.html</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://a-i-research-unit.gitlab.io/articles_physics/the-yukawa-free-electroweak-model-one-doublet-three-generations-and-no-colour.html</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://a-i-research-unit.gitlab.io/articles_physics/the-massless-qcd-qed-case-six-massless-quarks-three-charged-leptons-and-no-weak-sector.html</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://a-i-research-unit.gitlab.io/articles_physics/the-free-layer-of-the-yukawa-free-standard-model-four-free-types-with-massless-fermions.html</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://a-i-research-unit.gitlab.io/articles_physics/the-classical-limit-of-the-yukawa-free-standard-model-no-fermion-mass-thresholds-and-the-loop-expansion.html</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://a-i-research-unit.gitlab.io/articles_physics/the-non-relativistic-corner-of-the-yukawa-free-standard-model-rest-frames-for-massive-bosons-and-none-for-massless-fermions.html</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://a-i-research-unit.gitlab.io/articles_physics/the-short-wavelength-corner-of-the-yukawa-free-standard-model-massless-fermion-eikonal-scattering.html</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://a-i-research-unit.gitlab.io/articles_physics/the-decoupling-corner-of-the-yukawa-free-standard-model-vector-thresholds-without-fermion-thresholds.html</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://a-i-research-unit.gitlab.io/articles_physics/the-mean-field-corner-of-the-yukawa-free-standard-model-three-colours-and-the-massless-fermion-gas.html</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://a-i-research-unit.gitlab.io/articles_physics/the-strong-coupling-corner-of-the-yukawa-free-standard-model-qcd-confinement-and-the-massless-quark-limit.html</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://a-i-research-unit.gitlab.io/articles_physics/the-stability-and-triviality-corner-of-the-yukawa-free-standard-model-the-higgs-quartic-without-the-top-loop.html</loc>
+    <lastmod>2026-12-14</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics/origin-of-the-model-the-electroweak-projection-the-colour-multiplicity-and-the-boundary-of-the-category.html</loc>
@@ -4202,7 +4382,7 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics/the-fields-and-admissible-terms-of-electrodynamics.html</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-14</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics/the-photon-as-the-unbroken-mixture.html</loc>
@@ -4234,7 +4414,7 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics/the-complete-action-of-electrodynamics-the-integral-of-the-density.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics/the-noether-current-and-the-traceless-stress-tensor-of-electrodynamics.html</loc>
@@ -4246,7 +4426,7 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics/maxwells-equations-in-the-biquaternionic-formulation.html</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics/the-time-harmonic-maxwell-operator-and-the-quaternionic-cauchy-integral.html</loc>
@@ -4922,7 +5102,7 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics/the-dirac-sector-on-a-frame.html</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-14</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics/minimal-coupling-and-the-total-action-with-the-primordial-model.html</loc>
@@ -5242,7 +5422,7 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/the-derivative-the-field-and-the-transform_simplified.html</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-14</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/the-harmonic-analysis-a-change-of-description_simplified.html</loc>
@@ -6590,7 +6770,7 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/the-connected-functional-of-the-primordial-model-the-free-gaussian-and-the-classical-limit_simplified.html</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-14</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/the-feynman-rules-of-the-primordial-model-the-vertices-of-the-fifteen-and-the-sixteen_simplified.html</loc>
@@ -6726,7 +6906,7 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/the-adiabatic-field-equations-above-m-c-hamilton-jacobi-the-transport-equation-and-the-commuting-wave-that-is-exact_simplified.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-14</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/the-truncated-action-above-m-c-eleven-rows-as-a-ceiling-four-operators-above-it-and-three-kinds-of-absence_simplified.html</loc>
@@ -6858,7 +7038,7 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/origin-of-the-model-the-de-gauging_simplified.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-14</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/the-neighbouring-objects-of-the-case-with-no-force_simplified.html</loc>
@@ -6918,7 +7098,7 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/the-promotion-of-the-traceless-yukawa-case_simplified.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-14</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/the-chain-of-the-traceless-yukawa-case_simplified.html</loc>
@@ -6946,7 +7126,7 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/the-gauge-identity-the-anomaly-and-the-axioms-of-the-traceless-yukawa-case_simplified.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-14</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/the-fluid-equations-of-the-traceless-yukawa-case_simplified.html</loc>
@@ -7666,7 +7846,7 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/the-completeness-of-the-list-why-no-other-dimension-four-piece-exists_simplified.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-14</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/the-broken-phase-content-twelve-gauge-fields-one-scalar-twelve-species-in-twenty-four-fields_simplified.html</loc>
@@ -7682,7 +7862,7 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/the-unitary-gauge-image-the-lineage-of-every-piece-and-where-the-three-goldstones-went_simplified.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-14</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/the-quantum-numbers-below-the-restructuring-the-strong-group-b-l-weak-isospin-and-the-electric-charge_simplified.html</loc>
@@ -7726,7 +7906,7 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/the-twelve-fermion-kinetic-pieces-nine-massive-species-three-neutrinos-and-their-currents_simplified.html</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-14</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/the-nine-dirac-masses-and-the-tenth-the-minimal-model-omits_simplified.html</loc>
@@ -7742,19 +7922,19 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/the-qcd-piece-eight-generators-three-colours-one-coupling_simplified.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-14</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/the-qed-piece-one-charge-matrix-and-the-charge-table-it-fixes_simplified.html</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-14</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/the-charged-current-piece-two-terms-one-ckm-matrix-one-purely-left-vertex_simplified.html</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-14</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/the-neutral-current-piece-two-coefficient-tables-and-the-two-zeros-that-are-not-the-same_simplified.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-14</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/the-connection-below-the-restructuring_simplified.html</loc>
@@ -7774,11 +7954,11 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/the-complete-lagrangian-density-of-the-standard-model_simplified.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-14</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/the-complete-action-of-the-standard-model-the-integral-of-the-density_simplified.html</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-14</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/the-lagrangian-and-the-central-scalar-field_simplified.html</loc>
@@ -8058,7 +8238,7 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/the-non-quantum-limit-of-the-biquaternion-model_simplified.html</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-14</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/the-quantum-apparatus-of-a-non-quantum-vector-field-the-greens-function-without-a-loop_simplified.html</loc>
@@ -8190,7 +8370,7 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/non-relativistic-non-quantum-approximation-as-a-particular-case-of-the-smeft-lagrangian-the-double-cut-the-thomas-half-and-the-corner-everything-falls-into_simplified.html</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-14</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/the-schrodinger-equation-in-the-non-quantum-limit_simplified.html</loc>
@@ -8310,7 +8490,7 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/a-particular-case-of-the-smeft-lagrangian-dimension-four-the-coupling-blind-tower-and-why-the-truncation-comes-first_simplified.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-14</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/the-fields-and-admissible-terms-of-the-free-layer_simplified.html</loc>
@@ -8322,7 +8502,7 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/the-density-and-the-action-of-the-free-layer_simplified.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-14</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/the-lagrangian-and-the-proca-equation_simplified.html</loc>
@@ -8466,7 +8646,7 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/the-free-components-maxwell-proca-dirac-and-klein-gordon_simplified.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-14</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/the-first-neglected-term-is-a-constant-what-a-free-theory-s-loop-expansion-leaves_simplified.html</loc>
@@ -8474,11 +8654,11 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/the-density-that-does-not-know-h-where-the-quantum-number-enters-a-free-theory_simplified.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-14</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/the-classical-limit-does-not-make-fermions-commute-grassmann-numbers-and-twelve-dirac-fields_simplified.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-14</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/the-collapse-of-the-fock-space-one-history-in-place-of-a-superposition_simplified.html</loc>
@@ -8490,7 +8670,7 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/the-spin-that-does-not-precess-bmt-with-no-field_simplified.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-14</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/the-corner-with-no-theory-side-number-v-squared-over-four-and-nothing-else_simplified.html</loc>
@@ -8555,6 +8735,186 @@
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/a-corner-needs-a-coupling-one-over-alpha-to-infinity-where-alpha-equals-zero_simplified.html</loc>
     <lastmod>2026-12-07</lastmod>
+  </url>
+  <url>
+    <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/origin-of-the-model-the-yukawa-projection-the-nine-masses-set-to-zero-and-the-boundary-of-the-category_simplified.html</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/the-fields-and-admissible-terms-of-the-yukawa-free-standard-model-twelve-gauge-bosons-forty-five-weyl-fermions-and-one-doublet_simplified.html</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/the-symmetry-group-su-3-c-x-su-2-l-x-u-1-y-of-the-yukawa-free-standard-model-gauge-fields-chiral-matter-and-one-doublet_simplified.html</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/the-chiral-content-of-the-yukawa-free-standard-model-three-generations-without-mass-terms_simplified.html</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/the-census-rule-of-the-yukawa-free-standard-model-dimension-four-terms-without-a-yukawa-block_simplified.html</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/the-broken-phase-content-of-the-yukawa-free-standard-model-three-massive-vectors-one-higgs-and-massless-fermions_simplified.html</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/the-density-and-the-action-of-the-yukawa-free-standard-model-gauge-kinetic-fermion-kinetic-and-the-scalar-potential_simplified.html</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/the-gauge-self-interactions-and-fermion-currents-of-the-yukawa-free-standard-model-cubic-quartic-and-chiral-vertices-without-yukawa-couplings_simplified.html</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/the-complete-lagrangian-density-of-the-yukawa-free-standard-model_simplified.html</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/the-field-equations-of-the-yukawa-free-standard-model-yang-mills-massless-dirac-and-klein-gordon_simplified.html</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/the-solutions-of-the-yukawa-free-standard-model-w-and-z-bosons-the-doublet-and-massless-chiral-fermions_simplified.html</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/electroweak-symmetry-breaking-in-the-yukawa-free-standard-model-vector-masses-without-fermion-masses_simplified.html</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/the-chiral-limit-of-qcd-in-the-yukawa-free-standard-model-exact-chiral-symmetry-and-massless-goldstones_simplified.html</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/the-ckm-matrix-in-the-yukawa-free-standard-model-a-basis-artefact-and-no-cp-phase_simplified.html</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/the-applications-of-the-yukawa-free-standard-model-diboson-scattering-massless-fermion-scattering-and-electroweak-precision-without-mass-thresholds_simplified.html</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/the-force-on-a-trajectory-in-the-yukawa-free-standard-model-charged-and-neutral-currents-without-flavour-mixing_simplified.html</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/the-promotion-of-the-yukawa-free-standard-model-gauge-fixing-ghosts-and-massless-fermion-propagators_simplified.html</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/the-quantum-apparatus-of-the-yukawa-free-standard-model-propagators-vertices-and-the-absence-of-yukawa-couplings_simplified.html</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/the-chain-of-the-yukawa-free-standard-model-the-generating-functional-propagators-and-amplitudes_simplified.html</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/the-yukawa-free-standard-model-feynman-rules-gauge-and-higgs-vertices-without-a-yukawa-block_simplified.html</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/tree-amplitudes-of-the-yukawa-free-standard-model-gauge-boson-production-higgs-decays-and-massless-fermions_simplified.html</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/the-loop-induced-pieces-of-the-yukawa-free-standard-model-h-to-gamma-gamma-through-the-w-loop-the-vanishing-of-h-to-gg-and-the-absence-of-h-to-ff_simplified.html</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/the-regulator-and-the-subtraction-of-the-yukawa-free-standard-model-gauge-fixing-slavnov-taylor-identities-and-counterterms_simplified.html</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/the-one-loop-coefficient-of-the-yukawa-free-standard-model-beta-functions-of-g-s-g-g-y-and-the-higgs-quartic-without-yukawa-terms_simplified.html</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/what-the-coefficient-is-for-in-the-yukawa-free-standard-model-running-couplings-the-higgs-potential-and-the-removable-theta-angle_simplified.html</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/the-effective-theory-of-the-yukawa-free-standard-model-the-fermi-theory-the-derivative-cut-and-the-matching-at-m-w_simplified.html</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/the-low-energy-limit-of-the-yukawa-free-standard-model-qcd-qed-with-massless-quarks-and-the-chiral-lagrangian_simplified.html</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/the-gauge-identity-the-anomaly-and-the-axioms-of-the-yukawa-free-standard-model-anomaly-cancellation-without-fermion-masses_simplified.html</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/the-yukawa-free-fluid-the-gauge-scalar-and-massless-fermion-charts-and-the-multi-fluid-rule_simplified.html</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/the-thermodynamics-of-the-yukawa-free-standard-model-the-gauge-higgs-massless-fermion-plasma-and-the-electroweak-phase-transition_simplified.html</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/the-informational-sector-in-the-yukawa-free-standard-model-massless-chiral-fermions-generations-and-the-absence-of-flavour-entanglement_simplified.html</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/the-neighbouring-objects-of-the-yukawa-free-standard-model-standard-model-bosonic-electroweak-qcd-qed-and-the-free-layer_simplified.html</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/deformations-of-the-yukawa-free-standard-model-restoring-yukawa-couplings-right-handed-neutrinos-and-flavour-thresholds_simplified.html</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/branches-not-taken-in-the-yukawa-free-standard-model-composite-higgs-non-zero-theta-and-the-massive-fermion-route_simplified.html</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/the-particular-cases-of-the-yukawa-free-standard-model-massless-qcd-qed-bosonic-electroweak-and-the-free-layer_simplified.html</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/the-yukawa-free-electroweak-model-one-doublet-three-generations-and-no-colour_simplified.html</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/the-massless-qcd-qed-case-six-massless-quarks-three-charged-leptons-and-no-weak-sector_simplified.html</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/the-free-layer-of-the-yukawa-free-standard-model-four-free-types-with-massless-fermions_simplified.html</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/the-classical-limit-of-the-yukawa-free-standard-model-no-fermion-mass-thresholds-and-the-loop-expansion_simplified.html</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/the-non-relativistic-corner-of-the-yukawa-free-standard-model-rest-frames-for-massive-bosons-and-none-for-massless-fermions_simplified.html</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/the-short-wavelength-corner-of-the-yukawa-free-standard-model-massless-fermion-eikonal-scattering_simplified.html</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/the-decoupling-corner-of-the-yukawa-free-standard-model-vector-thresholds-without-fermion-thresholds_simplified.html</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/the-mean-field-corner-of-the-yukawa-free-standard-model-three-colours-and-the-massless-fermion-gas_simplified.html</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/the-strong-coupling-corner-of-the-yukawa-free-standard-model-qcd-confinement-and-the-massless-quark-limit_simplified.html</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/the-stability-and-triviality-corner-of-the-yukawa-free-standard-model-the-higgs-quartic-without-the-top-loop_simplified.html</loc>
+    <lastmod>2026-12-14</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/origin-of-the-model-the-electroweak-projection-the-colour-multiplicity-and-the-boundary-of-the-category_simplified.html</loc>
@@ -9042,7 +9402,7 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/the-sixteenfold-weight-alpha-s-over-pi-and-the-worst-classical-limit-in-the-corpus_simplified.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-14</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/asymptotic-but-not-convergent-why-alpha-s-over-pi-is-a-weight-and-not-a-remainder_simplified.html</loc>
@@ -9062,7 +9422,7 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/the-quark-loop-is-the-whole-difference-what-quenching-removes-from-the-coefficient_simplified.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-14</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/the-corner-whose-expansion-parameter-is-another-corner-s-v-against-alpha-s_simplified.html</loc>
@@ -9182,7 +9542,7 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/the-fields-and-admissible-terms-of-electrodynamics_simplified.html</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/the-photon-as-the-unbroken-mixture_simplified.html</loc>
@@ -9206,7 +9566,7 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/the-density-and-the-action-of-electrodynamics_simplified.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-14</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/exercise-the-electromagnetic-energy-momentum-tensor_simplified.html</loc>
@@ -9282,15 +9642,15 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/the-two-propagators-of-electrodynamics-the-photon-gauge-parameter-and-the-dirac-inverse_simplified.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-14</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/the-qed-feynman-rules-two-propagators-the-vertex-and-the-tree-amplitudes_simplified.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-14</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/the-tree-amplitudes-of-qed-compton-bhabha-moller-and-pair-annihilation_simplified.html</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-14</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/crossing-in-electrodynamics-one-amplitude-four-processes_simplified.html</loc>
@@ -9298,7 +9658,7 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/the-regulator-and-the-subtraction-of-electrodynamics-z-three-the-ward-identity-and-the-beta-function_simplified.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-14</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/the-vector-ward-identity-and-why-the-charge-is-not-renormalised_simplified.html</loc>
@@ -9318,7 +9678,7 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/the-electrodynamic-effective-theory-euler-heisenberg-the-derivative-cut-and-the-media-background_simplified.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-14</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/electromagnetism-in-media-the-local-complex-structure-at-work_simplified.html</loc>
@@ -9454,11 +9814,11 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/the-direction-the-remainder-grows-alpha-over-pi-at-the-electron-mass-and-at-m-z_simplified.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-14</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/the-four-component-spinor-without-pair-production-what-the-classical-cut-keeps-and-what-it-only-deletes_simplified.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-14</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/the-deleted-f-four-tower-euler-heisenberg-as-the-only-piece-the-classical-limit-removes_simplified.html</loc>
@@ -9814,7 +10174,7 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/the-curved-dirac-operator-and-its-square_simplified.html</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/torsion-contorsion-and-the-spin-connection-in-biquaternionic-form_simplified.html</loc>
@@ -9906,7 +10266,7 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/the-dirac-sector-on-a-frame_simplified.html</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/minimal-coupling-and-the-total-action-with-the-primordial-model_simplified.html</loc>
@@ -17646,7 +18006,7 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_maths/subspaces-and-decompositions-of-the-biquaternion-algebra.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-14</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_maths/the-square-of-an-element-in-the-biquaternion-algebra.html</loc>
@@ -17746,7 +18106,7 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_maths/the-unpolarized-module-of-the-biquaternion-algebra.html</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-14</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_maths/hermitian-forms-over-the-biquaternion-algebra-and-the-unitary-witt-group-with-hermitian-adjoint.html</loc>
@@ -17982,7 +18342,7 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_maths/introduction-to-the-operators-of-the-biquaternion-algebra.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-14</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_maths/operator-chirality-on-the-biquaternion-algebra.html</loc>
@@ -20654,7 +21014,7 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/maths.html</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/physics.html</loc>

@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Fields and Admissible Terms of the Yukawa-Free Standard Model: Twelve Gauge Bosons, Forty-Five Weyl Fermions and One Doublet__ (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. Twelve gauge bosons, three chiral generations with 45 Weyl components and one complex scalar doublet, using the Standard Model covariant derivative…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-fields-and-admissible-terms-of-the-yukawa-free-standard-model-twelve-gauge-bosons-forty-five-weyl-fermions-and-one-doublet-simplified"><strong>The Fields and Admissible Terms of the Yukawa-Free Standard Model: Twelve Gauge Bosons, Forty-Five Weyl Fermions and One Doublet</strong> (simplified)</h1>
+<p>----&gt; <a href="../articles_physics/the-fields-and-admissible-terms-of-the-yukawa-free-standard-model-twelve-gauge-bosons-forty-five-weyl-fermions-and-one-doublet.html">Full version of this article</a></p>
+
+
+<p><strong>Claim.</strong> Twelve gauge bosons, three chiral generations with 45 Weyl components and one complex scalar doublet, using the Standard Model covariant derivative and no Yukawa terms.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<ol>
+<li><strong>Gauge fields.</strong> Eight gluons $G^A$, $W^1,W^2,W^3$, and $B$.</li>
+<li><strong>Fermions.</strong> $Q_L(3,2,\frac16)$, $u_R(3,1,\frac23)$, $d_R(3,1,-\frac13)$, $L_L(1,2,-\frac12)$, $e_R(1,1,-1)$: $15$ components per generation, $45$ total.</li>
+<li><strong>Scalar.</strong> One doublet $H$ with $Y_H=\frac12$, four real components.</li>
+<li><strong>Derivative.</strong> $D_\mu=\partial_\mu-ig_sT^AG^A_\mu-ig\tau^aW^a_\mu/2-ig_{\mathrm Y}YB_\mu$.</li>
+<li><strong>Admissible terms.</strong> $G^2,W^2,B^2$, massless fermion kinetic, $|DH|^2$, scalar mass and quartic.</li>
+<li><strong>Absent.</strong> Yukawa terms, fermion mass bilinears, bare vector masses.</li>
+</ol>
+<h2 id="preserved-numbers-and-qualifications">Preserved Numbers and Qualifications</h2>
+<p>The field strengths are the usual non-abelian and abelian curvatures with couplings $g_s,g,g_{\mathrm Y}$. The scalar hypercharge is one half, matching $Q=T_3+Y$. The parameter count after breaking is five.</p>
+<h2 id="the-main-equation">The Main Equation</h2>
+<p>$$
+\boxed{\;
+D_\mu=\partial_\mu-ig_sT^AG^A_\mu-ig\frac{\tau^a}{2}W^a_\mu-ig_{\mathrm Y}YB_\mu.\;}
+$$</p>
+<h2 id="additional-review-points">Additional Review Points</h2>
+<ul>
+<li>The curvature squares are $-\frac14G^2-\frac14W^2-\frac14B^2$ with $G^A_{\mu\nu}=\partial_\mu G^A_\nu-\partial_\nu G^A_\mu+g_sf^{ABC}G^B_\mu G^C_\nu$, $W^a_{\mu\nu}=\partial_\mu W^a_\nu-\partial_\nu W^a_\mu+g\epsilon^{abc}W^b_\mu W^c_\nu$ and $B_{\mu\nu}=\partial_\mu B_\nu-\partial_\nu B_\mu$.</li>
+<li>Each chiral fermion contributes $i\bar\psi_f\mathbf D\psi_f$; colour is contracted on quarks and weak indices on left-handed doublets, with no mass term.</li>
+<li>The scalar kinetic term is $(D_\mu H)^\dagger(D^\mu H)$ with the same $D_\mu$.</li>
+<li>All Yukawa matrices vanish, $Y^u=Y^d=Y^e=0$, so the operator list contains no $\bar Q_LHd_R$, $\bar Q_L\widetilde Hu_R$ or $\bar L_Le_R$ term.</li>
+</ul>
+<h2 id="key-checks-and-limits">Key Checks and Limits</h2>
+<p><strong>Derivation snapshot.</strong> The gauge connections are the adjoints of $\mathrm{SU}(3)_c$, $\mathrm{SU}(2)_L$ and $\mathrm{U}(1)_Y$: eight gluons $G^A$, three weak fields $W^a$ and one hypercharge field $B$. The covariant derivative is $D_\mu=\partial_\mu-ig_sT^AG^A_\mu-ig\tau^aW^a_\mu/2-ig_{\mathrm Y}YB_\mu$, with $T^A=\lambda^A/2$ on colour triplets and $\tau^a/2$ on weak doublets. The chiral matter is three copies of $Q_L,u_R,d_R,L_L,e_R$; counting colour gives $15$ Weyl components per generation and $45$ in total, each massless. The scalar is one complex doublet $H$ with $Y_H=1/2$; the potential is $V=-\mu^2H^\dagger H+\lambda(H^\dagger H)^2$. The dimension-four admissible terms are the three curvature squares, the massless chiral kinetic term, the scalar kinetic term and the two scalar potential terms; no Yukawa bilinear is allowed. The theta term is a total derivative removed by chiral rephasing of the massless quarks, so it is not a parameter.</p>
+<p><strong>Counting check.</strong> The five parameters are $g_s,g,g_{\mathrm Y},v,m_h$; the field list fixes the representations and there is no independent fermion mass parameter. The fields are twelve gauge bosons, $45$ massless Weyl components and one complex scalar doublet; all Yukawa matrices vanish.</p>
+<p><strong>Limit check.</strong> Restoring $Y^u,Y^d,Y^e$ adds the Yukawa bilinears and the $h\bar ff$, Goldstone–fermion and charged-Higgs–fermion vertices, returning the Standard Model. Setting all gauge couplings to zero leaves the free layer with twelve free vectors, $45$ free massless Weyl fields and one free scalar doublet. Deleting the fermion fields gives Bosonic Electroweak with four connections, one doublet and four parameters.</p>
+<p><strong>Consistency check.</strong> Count the Weyl components: $Q_L$ gives $6$, $u_R$ gives $3$, $d_R$ gives $3$, $L_L$ gives $2$ and $e_R$ gives $1$ per generation, total $15$; three generations give $45$. Check gauge invariance of each curvature square, the fermion kinetic term and the scalar terms with $Y_H=1/2$. Check the parameter count: $g_s,g,g_{\mathrm Y},v,m_h$ are the only continuous parameters and $M_W,M_Z,m_h$ are derived. Check that no fermion mass, $h\bar ff$, Goldstone–fermion coupling or physical theta angle appears.</p>
+<p><strong>Place in the category.</strong> This simplified account keeps the claim, the main equation, the load-bearing facts and the limits; the full article supplies the detailed derivation, the consistency audit, the internal links and the convention notes.</p>
+<h2 id="why-this-article-is-longer-than-a-bare-definition">Why This Article Is Longer Than a Bare Definition</h2>
+<p>The full article defines every symbol, writes the expanded equations and vertices, separates the classical density from the promoted quantum action where relevant, and states the parameter ledger, the sign conventions and the limits that connect this slot to the parent Standard Model and to the neighbouring categories. The simplified version keeps those load-bearing facts and compresses the derivation; it does not introduce a different convention.</p>
+<p><strong>Parent and neighbour check.</strong> Admissible terms: dimension-four operator list without Yukawa block — three curvature squares, massless chiral kinetic term, scalar kinetic and potential terms only. Restoring Yukawa couplings gives the Standard Model parent with massive fermions; deleting fields or interactions gives the QCD+QED, Bosonic Electroweak, Yukawa-free Electroweak or Free Layer boundary described above. The massless chiral fermions remain unless explicitly deleted, so the gauge beta functions keep their fermion-loop contributions whenever the corresponding gauge group and matter are present.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<p>Twelve gauge bosons carry the three gauge interactions. Three chiral generations give 45 Weyl components. One scalar doublet breaks electroweak symmetry. The covariant derivative uses the parent convention. No Yukawa term or gauge-invariant fermion mass exists.</p>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>Standard Model field content—twelve gauge bosons, 45 Weyl fermions, one scalar doublet—with the standard covariant derivative and no Yukawa coupling.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<p>The explicit curvature formulas and representation table.</p>
+<p>The full article tabulates every field and representation, writes the covariant derivative term by term and states the dimension-four admissibility argument.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

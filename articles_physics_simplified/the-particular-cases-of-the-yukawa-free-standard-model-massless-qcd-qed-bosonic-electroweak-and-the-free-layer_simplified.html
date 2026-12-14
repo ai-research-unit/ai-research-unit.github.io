@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Particular Cases of the Yukawa-Free Standard Model: Massless QCD+QED, Bosonic Electroweak and the Free Layer__ (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The particular cases of the Yukawa-free Standard Model: Massless QCD+QED, Bosonic Electroweak and the Free Layer, with the Yukawa-free Electroweak…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-particular-cases-of-the-yukawa-free-standard-model-massless-qcdqed-bosonic-electroweak-and-the-free-layer-simplified"><strong>The Particular Cases of the Yukawa-Free Standard Model: Massless QCD+QED, Bosonic Electroweak and the Free Layer</strong> (simplified)</h1>
+<p>----&gt; <a href="../articles_physics/the-particular-cases-of-the-yukawa-free-standard-model-massless-qcd-qed-bosonic-electroweak-and-the-free-layer.html">Full version of this article</a></p>
+
+
+<p><strong>Claim.</strong> The particular cases of the Yukawa-free Standard Model: Massless QCD+QED, Bosonic Electroweak and the Free Layer, with the Yukawa-free Electroweak Model as companion; fermions remain massless where present.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<ol>
+<li><strong>Massless QCD+QED.</strong> $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{\mathrm{em}}$, nine massless gauge bosons, six massless quarks, three charged leptons, couplings $g_s,e$, theta removed, $35$ Goldstones.</li>
+<li><strong>Bosonic Electroweak.</strong> Four electroweak connections, one doublet, four parameters $g,g_{\mathrm Y},v,m_h$, no fermions, no anomalies and no Yukawa sector; a field deletion.</li>
+<li><strong>Free Layer.</strong> All vertices zero; four free carrier types; massless fermions; only independent free bosonic masses; no ghosts or anomalies.</li>
+<li><strong>Companion Yukawa-Free Electroweak.</strong> Four electroweak connections, $45$ massless Weyl components with colour multiplicity three, four parameters; no gluons.</li>
+<li><strong>Different operations.</strong> Category is $Y^u=Y^d=Y^e=0$; the three named cases are a sectoral limit, a field deletion and a free limit.</li>
+<li><strong>No additions.</strong> No case adds fields; all remain anomaly-consistent.</li>
+</ol>
+<h2 id="preserved-numbers-and-qualifications">Preserved Numbers and Qualifications</h2>
+<p>Bosonic Electroweak deletes all fermions, unlike Yukawa-Free Electroweak which keeps them massless with colour multiplicity three. Massless QCD+QED is a sectoral weak-sector deletion. The Free Layer retains broken-assignment vector masses as independent free parameters and has no interactions.</p>
+<h2 id="the-main-equation">The Main Equation</h2>
+<p>$$
+\boxed{\;
+\begin{array}{l|ccc}
+\text{case} &amp; \text{Massless QCD+QED} &amp; \text{Bosonic Electroweak} &amp; \text{Free Layer}\\
+\hline
+\text{gauge bosons} &amp; 9\ (8g+\gamma) &amp; 4\ (W^1,W^2,W^3,B) &amp; 12\ \text{free}\\
+\text{fermions} &amp; \text{6 massless }q,\ 3\ e &amp; 0 &amp; 45\ \text{Weyl massless}\\
+\text{scalar} &amp; 0 &amp; 1\ \text{doublet} &amp; 1\ \text{real scalar}\\
+\text{parameters} &amp; 2\ (g_s,e) &amp; 4\ (g,g_{\mathrm Y},v,m_h) &amp; \text{masses only}\\
+\text{status} &amp; \text{sectoral limit} &amp; \text{field deletion} &amp; \text{free limit}
+\end{array}\;}
+$$</p>
+<h2 id="additional-review-points">Additional Review Points</h2>
+<ul>
+<li>Massless QCD+QED: $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{\mathrm{em}}$ with six massless quarks, three massless charged leptons, eight gluons, one photon and two couplings $g_s,e$.</li>
+<li>Bosonic Electroweak: the electroweak group with four gauge bosons, massive $W^\pm,Z$, massless photon, one doublet, no gluons and no fermions, with parameters $g,g_{\mathrm Y},v,m_h$.</li>
+<li>The Free Layer: free massless photon and gluons, free massive $W^\pm,Z$, one free Higgs scalar and $45$ free massless Weyl components, with independent bosonic masses and no interactions.</li>
+<li>The full category has five parameters $g_s,g,g_{\mathrm Y},v,m_h$ and includes the gluons, electroweak bosons, Higgs and massless chiral fermions.</li>
+<li>None of the three cases has a Yukawa interaction or a massive fermion.</li>
+</ul>
+<h2 id="key-checks-and-limits">Key Checks and Limits</h2>
+<p><strong>Derivation snapshot.</strong> Delete the weak bosons, the Higgs doublet and all weak interactions from the Yukawa-free Standard Model: only massless QCD+QED remains with six massless quarks, three charged leptons, eight gluons, one photon, $g_s$ and $e$. Delete all fermions and the colour sector, keeping the electroweak gauge group $\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$ with its four connections and one complex scalar doublet; this gives Bosonic Electroweak with four parameters $g,g_{\mathrm Y},v,m_h$. Delete all gauge couplings, the scalar quartic and the scalar potential: the carrier types remain free, with massless photon and gluons, massive $W^\pm$ and $Z$ with independent Proca masses, one Higgs scalar and massless chiral fermions, giving the Free Layer. Compare the field lists and parameter counts of the three cases with the full category and with the parent Standard Model. Check the inclusion relations: the three cases are sectors, field-deletion or coupling-deletion limits of the category, not parameter specialisations at fixed field content. Verify that none of the three cases contains a Yukawa interaction or a massive fermion.</p>
+<p><strong>Counting check.</strong> The three cases have different parameter sets: two gauge couplings for massless QCD+QED, four parameters for Bosonic Electroweak, and free bosonic masses for the Free Layer; the full category has five. The full category has twelve gauge bosons, $45$ massless Weyl components and one complex scalar doublet; the three cases delete fields or interactions as listed, and all Yukawa matrices vanish.</p>
+<p><strong>Limit check.</strong> Restoring the weak sector and Higgs returns the full Yukawa-free Standard Model from massless QCD+QED. Restoring the fermions returns the fermionic content of the category from Bosonic Electroweak. Restoring the couplings returns the interacting category from the Free Layer.</p>
+<p><strong>Consistency check.</strong> Verify the field and parameter counts of each case against the full category. Check that massless QCD+QED has two couplings and no weak sector or Higgs. Check that Bosonic Electroweak has no fermion fields and that its electroweak subsector has four parameters. Check that the Free Layer has no interactions and independent bosonic masses.</p>
+<p><strong>Place in the category.</strong> This simplified account keeps the claim, the main equation, the load-bearing facts and the limits; the full article supplies the detailed derivation, the consistency audit, the internal links and the convention notes.</p>
+<h2 id="why-this-article-is-longer-than-a-bare-definition">Why This Article Is Longer Than a Bare Definition</h2>
+<p>The full article defines every symbol, writes the expanded equations and vertices, separates the classical density from the promoted quantum action where relevant, and states the parameter ledger, the sign conventions and the limits that connect this slot to the parent Standard Model and to the neighbouring categories. The simplified version keeps those load-bearing facts and compresses the derivation; it does not introduce a different convention.</p>
+<p><strong>Parent and neighbour check.</strong> Three cases: field lists and parameter counts — Massless QCD+QED (2 couplings), Bosonic Electroweak (no fermions), Free Layer (no interactions). Restoring Yukawa couplings gives the Standard Model parent with massive fermions; deleting fields or interactions gives the QCD+QED, Bosonic Electroweak, Yukawa-free Electroweak or Free Layer boundary described above. The massless chiral fermions remain unless explicitly deleted, so the gauge beta functions keep their fermion-loop contributions whenever the corresponding gauge group and matter are present.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<p>Massless QCD+QED has nine massless gauge bosons and two couplings. Bosonic Electroweak has only the electroweak bosons and a doublet, with four parameters. The Free Layer has no interactions. The companion Yukawa-Free Electroweak keeps massless fermions without gluons. These cases are limits or deletions, not the parameter specialisation itself.</p>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>Particular cases: Massless QCD+QED, Bosonic Electroweak and the Free Layer, plus the Yukawa-Free Electroweak companion.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<p>The explicit anomaly arithmetic and free-layer parameter count.</p>
+<p>The full article tabulates the fields and parameters of the three cases, compares them with the full category and draws the inclusion diagram.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

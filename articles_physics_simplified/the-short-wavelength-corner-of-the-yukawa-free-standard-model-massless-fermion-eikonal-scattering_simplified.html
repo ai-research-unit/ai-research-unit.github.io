@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Short-Wavelength Corner of the Yukawa-Free Standard Model: Massless-Fermion Eikonal Scattering__ (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. Short-wavelength massless-fermion scattering is eikonal, with logarithmic Coulomb and colour phases, exponentially suppressed massive-vector…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-short-wavelength-corner-of-the-yukawa-free-standard-model-massless-fermion-eikonal-scattering-simplified"><strong>The Short-Wavelength Corner of the Yukawa-Free Standard Model: Massless-Fermion Eikonal Scattering</strong> (simplified)</h1>
+<p>----&gt; <a href="../articles_physics/the-short-wavelength-corner-of-the-yukawa-free-standard-model-massless-fermion-eikonal-scattering.html">Full version of this article</a></p>
+
+
+<p><strong>Claim.</strong> Short-wavelength massless-fermion scattering is eikonal, with logarithmic Coulomb and colour phases, exponentially suppressed massive-vector exchange, conserved helicity and no mass threshold or Yukawa term.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<ol>
+<li><strong>Eikonal amplitude.</strong> $\mathcal M\simeq2s\int d^2b\,e^{i\mathbf q_\perp\cdot\mathbf b}(e^{i\chi}-1)$ for $s\gg|t|$.</li>
+<li><strong>Massless exchange.</strong> Photon and gluon exchange give logarithmic impact-parameter phases.</li>
+<li><strong>Colour.</strong> QCD phase is matrix-valued in $T^A_1\otimes T^A_2$ and path-ordered.</li>
+<li><strong>Massive vectors.</strong> $W,Z$ exchange falls exponentially as $e^{-M_Vb}$ at large impact parameter.</li>
+<li><strong>Spin.</strong> Massless fermion helicity is conserved; no rest frame or mass flip.</li>
+<li><strong>Absent.</strong> No Yukawa exchange and no fermion mass threshold.</li>
+</ol>
+<h2 id="preserved-numbers-and-qualifications">Preserved Numbers and Qualifications</h2>
+<p>The electromagnetic phase is proportional to $q_1q_2\alpha\ln b$; the QCD phase is proportional to $\alpha_s$ times the colour generator product. The exact logarithm normalisation is set by the two-dimensional Coulomb Green function.</p>
+<h2 id="the-main-equation">The Main Equation</h2>
+<p>$$
+\boxed{\;
+\mathcal M(s,t)\simeq2s\int d^2b\,e^{i\mathbf q_\perp\cdot\mathbf b}
+\bigl(e^{i\chi(b)}-1\bigr),\qquad
+\chi_{\mathrm{em}}(b)=-2q_1q_2\alpha\ln b,\quad
+\chi_{g}(b)\propto\alpha_s\,T^A_1\otimes T^A_2\,\ln b.\;}
+$$</p>
+<h2 id="additional-review-points">Additional Review Points</h2>
+<ul>
+<li>The eikonal amplitude is $\mathcal M(s,t)\simeq2s\int d^2b\,e^{i\mathbf q_\perp\cdot\mathbf b}(e^{i\chi_{\mathrm{tot}}(b)}-1)$ for $s\gg|t|$.</li>
+<li>Electromagnetic exchange gives a logarithmic phase $\chi_{\mathrm{em}}(b)=-2q_1q_2\alpha\ln(b\mu)$; QCD exchange gives a colour-matrix phase proportional to $\alpha_s T^A_1\otimes T^A_2\ln b$.</li>
+<li>Massive $W,Z$ exchange gives a short-range phase governed by $K_0(M_Vb)$, exponentially suppressed for $b\gg M_V^{-1}$.</li>
+<li>Massless-fermion helicity is conserved in the eikonal limit; there is no mass term to flip chirality and no rest frame.</li>
+<li>No Yukawa exchange or $t\bar t$ threshold appears because $h\bar ff=0$ and all fermions are massless.</li>
+</ul>
+<h2 id="key-checks-and-limits">Key Checks and Limits</h2>
+<p><strong>Derivation snapshot.</strong> For $s\gg|t|$ write the amplitude as $\mathcal M(s,t)\simeq2s\int d^2b\,e^{i\mathbf q_\perp\cdot\mathbf b}(e^{i\chi(b)}-1)$ with the eikonal phase determined by the exchanged gauge field. For massless photon exchange the momentum-space $1/t$ Fourier transforms to the two-dimensional Coulomb logarithm, giving $\chi_{\mathrm{em}}(b)=-2q_1q_2\alpha\ln(b\mu)$. For gluon exchange the phase is a colour matrix proportional to $\alpha_s T^A_1\otimes T^A_2\ln b$ and must be path-ordered when several gluons are exchanged; this resums ladder and crossed-ladder exchanges at leading logarithm. For massive $W,Z$ exchange the propagator $1/(t-M_V^2)$ gives a modified Bessel function $K_0(M_Vb)$ falling as $e^{-M_Vb}$ for $b\gg M_V^{-1}$, so weak exchange is short-range. Note that massless-fermion helicity is conserved in the eikonal limit and there is no mass term to flip chirality; the eikonal phase does not depend on a fermion rest frame. Check that no Yukawa exchange contributes because $h\bar ff=0$, and that there is no $t\bar t$ threshold because all fermions are massless.</p>
+<p><strong>Counting check.</strong> The eikonal expansion uses $|t|/s$ and the couplings; there is no expansion in $m/E$ because the fermions are massless, and no Yukawa exchange or $t\bar t$ threshold appears. The fields are twelve gauge bosons, $45$ massless Weyl components and one complex scalar doublet; all Yukawa matrices vanish.</p>
+<p><strong>Limit check.</strong> For $|t|\sim s$ the eikonal approximation fails and full hard-scattering amplitudes are required. At large impact parameter the weak phase is exponentially suppressed, leaving only the massless photon and gluon exchanges. Restoring fermion masses introduces mass thresholds and a rest-frame expansion in $m/E$, absent here.</p>
+<p><strong>Consistency check.</strong> Check the eikonal expansion in $|t|/s$ and coupling for massless fermions. Verify the logarithmic impact-parameter phases for photon and gluon exchange and the colour-matrix ordering for QCD. Check the exponential suppression $e^{-M_Vb}$ of the massive-vector phase at large impact parameter. Check helicity conservation and the absence of a Yukawa exchange or $t\bar t$ threshold.</p>
+<p><strong>Place in the category.</strong> This simplified account keeps the claim, the main equation, the load-bearing facts and the limits; the full article supplies the detailed derivation, the consistency audit, the internal links and the convention notes.</p>
+<h2 id="why-this-article-is-longer-than-a-bare-definition">Why This Article Is Longer Than a Bare Definition</h2>
+<p>The full article defines every symbol, writes the expanded equations and vertices, separates the classical density from the promoted quantum action where relevant, and states the parameter ledger, the sign conventions and the limits that connect this slot to the parent Standard Model and to the neighbouring categories. The simplified version keeps those load-bearing facts and compresses the derivation; it does not introduce a different convention.</p>
+<p><strong>Parent and neighbour check.</strong> Eikonal kinematics: impact-parameter amplitude — logarithmic photon and QCD phases; colour matrix for QCD; short-range $e^{-M_Vb}$ for $W,Z$. Massless limits: helicity and thresholds — helicity conserved; no rest frame, Yukawa exchange or $t\bar t$ threshold. Restoring Yukawa couplings gives the Standard Model parent with massive fermions; deleting fields or interactions gives the QCD+QED, Bosonic Electroweak, Yukawa-free Electroweak or Free Layer boundary described above. The massless chiral fermions remain unless explicitly deleted, so the gauge beta functions keep their fermion-loop contributions whenever the corresponding gauge group and matter are present.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<p>At high energy massless-fermion scattering is described by an eikonal phase. Photon and gluon exchanges give logarithmic long-range phases. Gluon exchange carries colour matrices. Massive W and Z exchange is exponentially suppressed at large impact parameter. Helicity is conserved and no mass threshold or Yukawa term enters.</p>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>Short-wavelength corner: massless-fermion eikonal scattering with logarithmic gauge phases and no mass threshold.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<p>The explicit two-dimensional Fourier transform and path-ordered colour phase.</p>
+<p>The full article derives the eikonal amplitude, the impact-parameter phases and the colour ordering, and explains the short-range suppression of weak exchange.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

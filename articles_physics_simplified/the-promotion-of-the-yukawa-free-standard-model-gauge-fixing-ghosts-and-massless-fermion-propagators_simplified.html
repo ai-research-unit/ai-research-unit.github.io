@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Promotion of the Yukawa-Free Standard Model: Gauge Fixing, Ghosts and Massless Fermion Propagators__ (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The promoted theory adds gauge-fixing and Fadeev–Popov ghosts, has massless fermion propagators and massive vector propagators, and needs no Yukawa…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-promotion-of-the-yukawa-free-standard-model-gauge-fixing-ghosts-and-massless-fermion-propagators-simplified"><strong>The Promotion of the Yukawa-Free Standard Model: Gauge Fixing, Ghosts and Massless Fermion Propagators</strong> (simplified)</h1>
+<p>----&gt; <a href="../articles_physics/the-promotion-of-the-yukawa-free-standard-model-gauge-fixing-ghosts-and-massless-fermion-propagators.html">Full version of this article</a></p>
+
+
+<p><strong>Claim.</strong> The promoted theory adds gauge-fixing and Fadeev–Popov ghosts, has massless fermion propagators and massive vector propagators, and needs no Yukawa or fermion-mass counterterms.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<ol>
+<li><strong>Gauge fixing.</strong> Covariant $R_\xi$ terms for gluons, weak bosons and hypercharge boson.</li>
+<li><strong>Ghosts.</strong> Faddeev–Popov ghosts in adjoint representations; BRST symmetry and Slavnov–Taylor gauge independence.</li>
+<li><strong>Fermion propagator.</strong> $i\bigl(i\sum_\mu p_\mu L_{e_\mu}R_{\vec e_{\mathrm{spt}(\mu)}}\bigr)/p^2$, massless, no chiral mass insertion.</li>
+<li><strong>Vector propagator.</strong> $R_\xi$ form with mass $M_V$ in the broken phase.</li>
+<li><strong>Counterterms.</strong> Gauge couplings, scalar mass and quartic, wavefunctions; no Yukawa or fermion mass counterterm.</li>
+<li><strong>Power counting.</strong> Renormalisable; propagators as in the Standard Model gauge sector.</li>
+</ol>
+<h2 id="preserved-numbers-and-qualifications">Preserved Numbers and Qualifications</h2>
+<p>The five-parameter renormalisation is closed by the gauge and scalar counterterms. Chiral symmetry protects the massless fermion propagator. Ghosts are unphysical and cancel in physical amplitudes by Slavnov–Taylor identities.</p>
+<h2 id="the-main-equation">The Main Equation</h2>
+<p>$$
+\boxed{\;
+\mathcal L_{\mathrm{gf}}=-\frac{1}{2\xi}\sum_A(\partial^\mu G^A_\mu)^2-\frac{1}{2\xi_W}\sum_a(\partial^\mu W^a_\mu)^2-\frac{1}{2\xi_B}(\partial^\mu B_\mu)^2
++\bar c\,(-\partial^\mu D_\mu)c;\qquad
+S_f=\frac{i}{i\sum_\mu p_\mu L_{e_\mu}R_{\vec e_{\mathrm{spt}(\mu)}}};\;}
+$$</p>
+<h2 id="additional-review-points">Additional Review Points</h2>
+<ul>
+<li>The gauge-fixing Lagrangian is $\mathcal L_{\mathrm{gf}}=-\frac{1}{2\xi}\sum_A(\partial^\mu G^A_\mu)^2-\frac{1}{2\xi_W}\sum_a(\partial^\mu W^a_\mu)^2-\frac{1}{2\xi_B}(\partial^\mu B_\mu)^2+\bar c\,(-\partial^\mu D_\mu)c$.</li>
+<li>In $R_\xi$ gauge the massive vector propagator contains $(g_{\mu\nu}-(1-\xi)k_\mu k_\nu/(k^2-\xi M^2))/(k^2-M^2+i\epsilon)$; the Goldstone and ghost masses are gauge dependent and cancel in physical amplitudes.</li>
+<li>The fermion propagator is $\frac{i k\!\!\!/}{k^2+i\epsilon}$ for each of the $45$ massless Weyl components, with the colour and weak indices carried inertly.</li>
+<li>The counterterm Lagrangian has the same operator basis as the classical density with five parameters; no Yukawa counterterm can appear because the Yukawa matrices vanish identically.</li>
+<li>Slavnov–Taylor identities replace the Ward identities of the abelian theory; they ensure that the gauge-fixing and ghost dependence cancels in physical quantities.</li>
+</ul>
+<h2 id="key-checks-and-limits">Key Checks and Limits</h2>
+<p><strong>Derivation snapshot.</strong> Add the gauge-fixing terms $-\frac{1}{2\xi}\sum_A(\partial^\mu G^A_\mu)^2-\frac{1}{2\xi_W}\sum_a(\partial^\mu W^a_\mu)^2-\frac{1}{2\xi_B}(\partial^\mu B_\mu)^2$ to invert the quadratic gauge kernels. Introduce the Faddeev–Popov ghosts $c^A,c^a,c^B$ with the ghost Lagrangian $\bar c(-\partial^\mu D_\mu)c$; ghosts are not physical fields and cancel unphysical polarisations. In the broken phase choose $R_\xi$ gauge so that the $W^\pm$ and $Z$ propagators are $(-i)(g_{\mu\nu}-(1-\xi)k_\mu k_\nu/(k^2-\xi M^2))/(k^2-M^2+i\epsilon)$ and the Goldstones have masses $\xi M_W$ and $\xi M_Z$. The massless fermion propagator is $i k\!\!\!/(k^2+i\epsilon)$ with colour and weak indices; there is no mass term and no chirality-flipping propagator. Identify the counterterms: wavefunction renormalisation of the gauge bosons, ghosts, scalar and fermions, and parameter counterterms for the three gauge couplings, $v$ and $m_h$; no Yukawa counterterms are needed. Check the Slavnov–Taylor identities that follow from BRST symmetry and ensure gauge independence of physical amplitudes order by order.</p>
+<p><strong>Counting check.</strong> The counterterms renormalise $g_s,g,g_{\mathrm Y},v,m_h$ and the field wavefunctions; no Yukawa counterterm exists because $Y^u=Y^d=Y^e=0$. The fields are twelve gauge bosons, $45$ massless Weyl components and one complex scalar doublet; all Yukawa matrices vanish.</p>
+<p><strong>Limit check.</strong> Restoring the Yukawa matrices adds fermion mass counterterms and Yukawa vertex counterterms to the quantum action. Deleting the weak and scalar sectors gives the QCD+QED promotion with massless quark and lepton propagators, gluon and photon propagators, and two gauge couplings. Taking the free limit removes interactions; the promotion reduces to free propagators with independent bosonic masses.</p>
+<p><strong>Consistency check.</strong> Check that the quadratic gauge kernels are invertible after gauge fixing and that the ghost operator is the appropriate covariant Laplacian. Check that the massive vector propagator reduces to the Proca form at $\xi=0$ and to the Feynman-gauge form at $\xi=1$. Check that the fermion propagator has only one chiral structure because the mass vanishes. Check that the counterterm list contains no Yukawa term and that the number of independent parameters remains five.</p>
+<p><strong>Place in the category.</strong> This simplified account keeps the claim, the main equation, the load-bearing facts and the limits; the full article supplies the detailed derivation, the consistency audit, the internal links and the convention notes.</p>
+<h2 id="why-this-article-is-longer-than-a-bare-definition">Why This Article Is Longer Than a Bare Definition</h2>
+<p>The full article defines every symbol, writes the expanded equations and vertices, separates the classical density from the promoted quantum action where relevant, and states the parameter ledger, the sign conventions and the limits that connect this slot to the parent Standard Model and to the neighbouring categories. The simplified version keeps those load-bearing facts and compresses the derivation; it does not introduce a different convention.</p>
+<p><strong>Parent and neighbour check.</strong> Gauge fixing: gauge-fixing and ghost terms — present with parameters $\xi,\xi_W,\xi_B$; ghosts cancel unphysical polarisations. Renormalisation: counterterm basis — same operator basis as the classical density with five parameters; no Yukawa counterterm. Restoring Yukawa couplings gives the Standard Model parent with massive fermions; deleting fields or interactions gives the QCD+QED, Bosonic Electroweak, Yukawa-free Electroweak or Free Layer boundary described above. The massless chiral fermions remain unless explicitly deleted, so the gauge beta functions keep their fermion-loop contributions whenever the corresponding gauge group and matter are present.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<p>Gauge fixing requires ghosts. The massless fermion propagator has no mass insertion. Massive vector propagators are used after breaking. Counterterms cover only the five-parameter gauge-Higgs sector. No Yukawa counterterm appears.</p>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>Promotion of the Yukawa-free Standard Model: gauge fixing, ghosts, massless fermion propagators and counterterms without Yukawa terms.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<p>The explicit BRST transformations and renormalisation-group proof.</p>
+<p>The full article writes the $R_\xi$ propagators, the BRST transformation, the Slavnov–Taylor identities and the complete counterterm list in detail.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

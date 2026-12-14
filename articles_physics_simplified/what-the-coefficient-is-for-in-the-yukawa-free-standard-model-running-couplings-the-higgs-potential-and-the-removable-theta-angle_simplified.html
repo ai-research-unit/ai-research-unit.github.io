@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>What the Coefficient Is For in the Yukawa-Free Standard Model: Running Couplings, the Higgs Potential and the Removable Theta Angle__ (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The one-loop coefficient gives running of, controls the Higgs potential without the top-Yukawa instability term, and shows is removable.">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="what-the-coefficient-is-for-in-the-yukawa-free-standard-model-running-couplings-the-higgs-potential-and-the-removable-theta-angle-simplified"><strong>What the Coefficient Is For in the Yukawa-Free Standard Model: Running Couplings, the Higgs Potential and the Removable Theta Angle</strong> (simplified)</h1>
+<p>----&gt; <a href="../articles_physics/what-the-coefficient-is-for-in-the-yukawa-free-standard-model-running-couplings-the-higgs-potential-and-the-removable-theta-angle.html">Full version of this article</a></p>
+
+
+<p><strong>Claim.</strong> The one-loop coefficient gives running of $g_s,g,g_{\mathrm Y},v,m_h$, controls the Higgs potential without the top-Yukawa instability term, and shows $\theta_{\mathrm{QCD}}$ is removable.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<ol>
+<li><strong>Running.</strong> $b_3=-7$, $b_2=-19/6$, $b_Y=41/6$; gauge and scalar parameters run with $\mu$.</li>
+<li><strong>Higgs quartic.</strong> No $-6y_t^4$ or $+12\lambda y_t^2$; gauge terms and $24\lambda^2$ remain.</li>
+<li><strong>Stability.</strong> No top-Yukawa-driven sign change; triviality from $24\lambda^2$ growth.</li>
+<li><strong>Masses and mixing.</strong> $M_W,M_Z$ and $\theta_W$ run through $g,g_{\mathrm Y},v$.</li>
+<li><strong>Theta.</strong> Total derivative removed by chiral rephasing; not a physical running parameter.</li>
+<li><strong>No axion.</strong> No Peccei–Quinn field is present.</li>
+</ol>
+<h2 id="preserved-numbers-and-qualifications">Preserved Numbers and Qualifications</h2>
+<p>Fermion gauge loops still contribute to gauge running because all $45$ Weyl components remain. The top quark is massless but its gauge charges still enter $b_3,b_2,b_Y$.</p>
+<h2 id="the-main-equation">The Main Equation</h2>
+<p>$$
+\boxed{\;
+\mu\frac{d}{d\mu}\{g_s,g,g_{\mathrm Y},m_h^2,v\}=\text{one-loop RG};\qquad
+\theta_{\mathrm{QCD}}\ \text{removable};\qquad
+\beta_\lambda\ \text{has no }y_t^4\text{ term}.\;}
+$$</p>
+<h2 id="additional-review-points">Additional Review Points</h2>
+<ul>
+<li>The gauge couplings run with coefficients $b_3=-7$, $b_2=-19/6$ and $b_Y=41/6$ in the convention $16\pi^2\dot g_i=b_ig_i^3$.</li>
+<li>The Higgs quartic runs with $16\pi^2\dot\lambda=24\lambda^2-(9g^2+3g_{\mathrm Y}^2)\lambda+\frac38[2g^4+(g^2+g_{\mathrm Y}^2)^2]$, with no $y_t$ term.</li>
+<li>The scalar mass parameter running follows from $\mu^2=\lambda v^2$ and the gauge and scalar anomalous dimensions; no top-Yukawa contribution enters.</li>
+<li>The theta angle is removed by chiral rephasing of the massless quark fields and remains unphysical at every scale.</li>
+<li>No fermion mass threshold appears; the only thresholds are $M_W,M_Z,m_h$, so the running is smooth below the electroweak scale.</li>
+</ul>
+<h2 id="key-checks-and-limits">Key Checks and Limits</h2>
+<p><strong>Derivation snapshot.</strong> Integrate the one-loop gauge beta functions to run $g_s,g,g_{\mathrm Y}$ between thresholds; the coefficients are those of the parent because the fermion content is unchanged. Run $v$ and $m_h$ through $\beta_{\mu^2}$ and $\beta_\lambda$; since $y_t=0$, the quartic beta function contains only the scalar, gauge–scalar and gauge-quartic terms. Observe that $\beta_\lambda$ lacks the term $-6y_t^4$ that drives $\lambda$ negative in the parent; in this category the positive $24\lambda^2$ and gauge-quartic terms can keep $\lambda$ positive. Use the chiral rephasing of the massless quarks to remove $\theta_{\mathrm{QCD}}$; the theta angle does not run into a physical invariant and is not a parameter. Run the weak mixing angle through $s_W^2=g_{\mathrm Y}^2/(g^2+g_{\mathrm Y}^2)$; its scale dependence follows from the two gauge beta functions. Check that no fermion mass threshold appears in the running; the only thresholds are the electroweak boson and Higgs masses.</p>
+<p><strong>Counting check.</strong> The running uses the five parameters $g_s,g,g_{\mathrm Y},v,m_h$ and the one-loop coefficients $b_3=-7$, $b_2=-19/6$, $b_Y=41/6$ and the top-free $\beta_\lambda$. The fields are twelve gauge bosons, $45$ massless Weyl components and one complex scalar doublet; all Yukawa matrices vanish.</p>
+<p><strong>Limit check.</strong> Restoring the top Yukawa adds the $-6y_t^4+12\lambda y_t^2$ term to $\beta_\lambda$ and a top threshold at $m_t$, qualitatively changing the stability analysis. Deleting the fermions gives Bosonic Electroweak with gauge coefficients $b_2=-43/6$ and $b_Y=1/6$ and no fermion thresholds. Taking the free limit removes all running; the parameters stay constant.</p>
+<p><strong>Consistency check.</strong> Verify the signs of the gauge coefficients: $b_3&lt;0$ and $b_2&lt;0$ give asymptotic freedom, $b_Y&gt;0$ gives hypercharge growth. Check that $\beta_\lambda$ reduces to the parent expression when $y_t$ is restored and lacks both $y_t^2$ and $y_t^4$ terms here. Check that the theta angle can be shifted arbitrarily by an axial rotation of the massless quarks and therefore has no physical running. Check that no fermion threshold appears in the running of any of the five parameters.</p>
+<p><strong>Place in the category.</strong> This simplified account keeps the claim, the main equation, the load-bearing facts and the limits; the full article supplies the detailed derivation, the consistency audit, the internal links and the convention notes.</p>
+<h2 id="why-this-article-is-longer-than-a-bare-definition">Why This Article Is Longer Than a Bare Definition</h2>
+<p>The full article defines every symbol, writes the expanded equations and vertices, separates the classical density from the promoted quantum action where relevant, and states the parameter ledger, the sign conventions and the limits that connect this slot to the parent Standard Model and to the neighbouring categories. The simplified version keeps those load-bearing facts and compresses the derivation; it does not introduce a different convention.</p>
+<p><strong>Parent and neighbour check.</strong> Running: five parameters and thresholds — one-loop running with $b_3=-7$, $b_2=-19/6$, $b_Y=41/6$; thresholds at $M_W,M_Z,m_h$ only. Higgs quartic: qualitative effect of $y_t=0$ — no $-6y_t^4$ destabilising term; $\theta_{\mathrm{QCD}}$ removable by chiral rephasing. Restoring Yukawa couplings gives the Standard Model parent with massive fermions; deleting fields or interactions gives the QCD+QED, Bosonic Electroweak, Yukawa-free Electroweak or Free Layer boundary described above. The massless chiral fermions remain unless explicitly deleted, so the gauge beta functions keep their fermion-loop contributions whenever the corresponding gauge group and matter are present.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<p>The one-loop coefficient runs the five parameters. It shows the Higgs quartic lacks the top-Yukawa destabilising term. Gauge couplings keep all fermion loop contributions. The theta angle is removable by chiral rephasing. No axion appears.</p>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>Use of the one-loop coefficient: running couplings, a Higgs potential without the top loop, and a removable theta angle.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<p>The explicit RG integration and two-loop matching.</p>
+<p>The full article integrates the beta functions, discusses the stability of the quartic, the running of the weak mixing angle and the theta rephasing in detail.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -73,7 +73,7 @@
       <div class="article-body">
         <h1 id="the-qcdqed-feynman-rules-three-propagators-the-quark-gluon-and-quark-photon-vertices-and-the-tree-amplitudes-simplified"><strong>The QCD+QED Feynman Rules: Three Propagators, the Quark-Gluon and Quark-Photon Vertices and the Tree Amplitudes (simplified)</strong></h1>
 <p>----&gt; <a href="../articles_physics/the-qcd-plus-qed-feynman-rules-three-propagators-the-quark-gluon-and-quark-photon-vertices-and-the-tree-amplitudes.html">Full version of this article</a></p>
-<!-- link back to the full physics article, of which this is the simplified version. -->
+
 
 <p><strong>Claim.</strong> QCD+QED has three physical propagators (gluon, photon, fermion), vertices for quark–gluon and fermion–photon coupling, cubic/quartic gluon vertices and one ghost–gluon vertex, with no photon self-vertex and no mixed photon–gluon vertex.</p>
 <h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
@@ -88,7 +88,7 @@ D_{\mu\nu}(k)=\frac{-i}{k^2+i0}\left(g_{\mu\nu}-(1-\zeta)\frac{k_\mu k_\nu}{k^2}
 $$
 Fermion, quark flavour $f$ colour $ij$:
 $$
-S_{f,ij}(p)=\frac{i(\gamma^\mu p_\mu+m_f)\delta_{ij}}{p^2-m_f^2+i0},
+S_{f,ij}(p)=\frac{i(\mathbf{g}_\mu p_\mu+m_f)\delta_{ij}}{p^2-m_f^2+i0},
 $$
 and the same for a charged lepton without colour indices. Ghost propagator: $i\delta^{ab}/(k^2+i0)$.</p>
 <h3 id="2-vertices">2. Vertices</h3>
@@ -102,15 +102,15 @@ and the same for a charged lepton without colour indices. Ghost propagator: $i\d
 <tbody>
 <tr>
 <td>quark–gluon</td>
-<td>$-i g_s\gamma^\mu T^a_{ij}$</td>
+<td>$-i g_s\mathbf{g}_\mu T^a_{ij}$</td>
 </tr>
 <tr>
 <td>quark–photon</td>
-<td>$-i e\gamma^\mu Q_f\delta_{ij}$</td>
+<td>$-i e\mathbf{g}_\mu Q_f\delta_{ij}$</td>
 </tr>
 <tr>
 <td>charged-lepton–photon</td>
-<td>$-i e\gamma^\mu Q_\alpha$</td>
+<td>$-i e\mathbf{g}_\mu Q_\alpha$</td>
 </tr>
 <tr>
 <td>three-gluon</td>
@@ -131,8 +131,8 @@ and the same for a charged lepton without colour indices. Ghost propagator: $i\d
 <p>Every amplitude splits into a colour factor from $T^a$ and $f^{abc}$ times a charge factor from $Q_\psi$ and $e$. A quark loop with two gluons gives $\mathrm{Tr}(T^aT^b)=\tfrac12\delta^{ab}$; one photon plus one gluon gives $\mathrm{Tr}(T^a)=0$, matching the absence of a mixed two-gluon–photon local vertex. Diagrams with $n_\gamma$ photons and $n_g$ gluons scale as $e^{n_\gamma}g_s^{n_g}$ times charges and colour tensors.</p>
 <h3 id="4-tree-amplitudes">4. Tree amplitudes</h3>
 <ul>
-<li>$q\bar q\to\gamma$: $\mathcal M=i(-ieQ_f)\bar v\gamma^\mu u\,\epsilon_\mu$, colour $\delta_{ij}$.</li>
-<li>$q\bar q\to g$: $\mathcal M=-ig_sT^a_{ij}\bar v\gamma^\mu u\,\epsilon^{a*}_\mu$.</li>
+<li>$q\bar q\to\gamma$: $\mathcal M=i(-ieQ_f)\sum_\mu\varepsilon_\mu\bar v\mathbf{g}_\mu u\,\epsilon_\mu$, colour $\delta_{ij}$.</li>
+<li>$q\bar q\to g$: $\mathcal M=-ig_sT^a_{ij}\sum_\mu\varepsilon_\mu\bar v\mathbf{g}_\mu u\,\epsilon^{a*}_\mu$.</li>
 <li>$q\bar q\to g\gamma$: two quark-exchange diagrams in $t,u$ channels, amplitude $\propto g_s eQ_fT^a_{ij}$, colour-summed squared coefficient $\mathrm{Tr}(T^aT^a)/N_c=C_F=\tfrac43$.</li>
 <li>$q_fq_{f'}\to q_fq_{f'}$: $t$-channel gluon and photon exchanges add coherently; gluon term has $T^a_{i'i}T^a_{j'j}$, photon term has $\delta_{i'i}\delta_{j'j}Q_fQ_{f'}$.</li>
 <li>$e^-\mu^-\to e^-\mu^-$: photon exchange only, since leptons are colour singlets.</li>
@@ -152,7 +152,7 @@ and the same for a charged lepton without colour indices. Ghost propagator: $i\d
 <h3 id="why-this-article-is-longer-than-a-bare-definition">Why this article is longer than a bare definition</h3>
 <p>The full article writes the propagators, all vertex factors, the colour and momentum tensors, and the sign rules, and explains how the tree amplitudes are assembled and how they reduce to the parent limits.</p>
 <h3 id="7-key-checks-and-limits">7. Key checks and limits</h3>
-<p><strong>Derivation snapshot.</strong> The gluon propagator is $(-i)\delta^{ab}[g_{\mu\nu}-(1-\zeta)k_\mu k_\nu/k^2]/(k^2+i\epsilon)$ in a covariant gauge; the photon propagator is $(-i)\delta_{\mu\nu}[g_{\mu\nu}-(1-\xi)k_\mu k_\nu/k^2]/(k^2+i\epsilon)$; the fermion propagator is $i(\slashed p+m)/(p^2-m^2+i\epsilon)$ for each of the nine species. The quark–gluon vertex is $ig_s\gamma^\mu T^a$ (sign fixed by $D_\mu=\partial_\mu-ig_sG$), the quark–photon vertex is $ieQ_f\gamma^\mu$, and the lepton–photon vertex is $ieQ_\alpha\gamma^\mu$.</p>
+<p><strong>Derivation snapshot.</strong> The gluon propagator is $(-i)\delta^{ab}[g_{\mu\nu}-(1-\zeta)k_\mu k_\nu/k^2]/(k^2+i\epsilon)$ in a covariant gauge; the photon propagator is $(-i)\delta_{\mu\nu}[g_{\mu\nu}-(1-\xi)k_\mu k_\nu/k^2]/(k^2+i\epsilon)$; the fermion propagator is $i\bigl(i\sum_\mu p_\mu L_{e_\mu}R_{\vec e_{\mathrm{spt}(\mu)}}+m\bigr)/(p^2-m^2+i\epsilon)$ for each of the nine species. The quark–gluon vertex is $ig_s\mathbf{g}_\mu T^a$ (sign fixed by $D_\mu=\partial_\mu-ig_sG$), the quark–photon vertex is $ieQ_f\mathbf{g}_\mu$, and the lepton–photon vertex is $ieQ_\alpha\mathbf{g}_\mu$.</p>
 <p><strong>Counting check.</strong> The propagator list has one gluon, one photon, and one Dirac propagator per species. The interaction list has quark–gluon, quark–photon, lepton–photon, three-gluon, four-gluon, and ghost–gluon vertices; no photon self-vertex or mixed gauge vertex appears.</p>
 <p><strong>Limit check.</strong> Set the photon coupling to zero: the photon propagator and photon vertices decouple, leaving the QCD rules. Set the colour coupling to zero: the gluon propagator and coloured vertices decouple, leaving the QED rules; ghost vertices vanish.</p>
 <p><strong>Place in the category.</strong> The rules derive from The Complete Lagrangian Density and are used in The Tree Amplitudes, The One-Loop Coefficient, and The Mixed One-Loop Contributions. The parent limits are obtained by setting the other coupling to zero, and the boundary statements above identify which fields and parameters are deleted.</p>

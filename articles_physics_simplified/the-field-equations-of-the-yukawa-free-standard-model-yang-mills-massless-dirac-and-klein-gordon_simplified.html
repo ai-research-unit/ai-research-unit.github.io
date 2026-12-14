@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Field Equations of the Yukawa-Free Standard Model: Yang-Mills, Massless Dirac and Klein-Gordon__ (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The equations are Yang–Mills for gluons and weak bosons, Maxwell/Proca for neutral vectors, massless Dirac for all fermions and gauged Klein–Gordon…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-field-equations-of-the-yukawa-free-standard-model-yang-mills-massless-dirac-and-klein-gordon-simplified"><strong>The Field Equations of the Yukawa-Free Standard Model: Yang-Mills, Massless Dirac and Klein-Gordon</strong> (simplified)</h1>
+<p>----&gt; <a href="../articles_physics/the-field-equations-of-the-yukawa-free-standard-model-yang-mills-massless-dirac-and-klein-gordon.html">Full version of this article</a></p>
+
+
+<p><strong>Claim.</strong> The equations are Yang–Mills for gluons and weak bosons, Maxwell/Proca for neutral vectors, massless Dirac for all fermions and gauged Klein–Gordon for the doublet, with no Yukawa source.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<ol>
+<li><strong>Gauge equations.</strong> $D_\mu G^{A\mu\nu}=g_sj^{A\nu}$, $D_\mu W^{a\mu\nu}=gj^{a\nu}$, $\partial_\mu B^{\mu\nu}=g_{\mathrm Y}j_Y^\nu$.</li>
+<li><strong>Fermion equation.</strong> $\mathbf D\psi_f=0$ for every Weyl component; no mass term.</li>
+<li><strong>Scalar equation.</strong> $D_\mu D^\mu H-\mu^2H+2\lambda(H^\dagger H)H=0$; around vacuum $(\partial^2+m_h^2)h=0$.</li>
+<li><strong>Broken vectors.</strong> Proca equations with $M_W,M_Z$; photon obeys Maxwell.</li>
+<li><strong>Currents.</strong> Non-abelian currents covariantly conserved; hypercharge current ordinarily conserved.</li>
+<li><strong>Constraints.</strong> Gauss laws preserved by current conservation.</li>
+</ol>
+<h2 id="preserved-numbers-and-qualifications">Preserved Numbers and Qualifications</h2>
+<p>No scalar–fermion source exists because the Yukawa coupling is zero. The scalar current is quadratic in $H$ and enters weak and hypercharge equations.</p>
+<h2 id="the-main-equation">The Main Equation</h2>
+<p>$$
+\boxed{\;
+D_\mu G^{A\mu\nu}=g_sj^{A\nu},\quad
+D_\mu W^{a\mu\nu}=gj^{a\nu},\quad
+\partial_\mu B^{\mu\nu}=g_{\mathrm Y}j_Y^\nu,\quad
+\mathbf D\psi_f=0,\quad
+D_\mu D^\mu H-\mu^2H+2\lambda(H^\dagger H)H=0.\;}
+$$</p>
+<h2 id="additional-review-points">Additional Review Points</h2>
+<ul>
+<li>The Yang–Mills equation is $D_\mu G^{A\mu\nu}=g_sj^{A\nu}$ with $D_\mu G^{A\mu\nu}=\partial_\mu G^{A\mu\nu}+g_sf^{ABC}G^B_\mu G^{C\nu}$.</li>
+<li>The massless Dirac equation is $i\gamma^\mu D_\mu\psi_f=0$ with $D_\mu$ in the appropriate colour, weak and hypercharge representation; there is no mass term.</li>
+<li>The scalar equation is $D_\mu D^\mu H-\mu^2H+2\lambda(H^\dagger H)H=0$; the vacuum satisfies $H^\dagger H=v^2/2$ with $v^2=\mu^2/\lambda$.</li>
+<li>In the broken phase the equations are Maxwell for $A_\mu$, Proca for $Z_\mu$ and $W^\pm_\mu$, and Yang–Mills for the massless gluons.</li>
+<li>The absence of Yukawa terms means there is no fermion mass source in the Dirac equation and no $h\bar ff$ source in the scalar equation.</li>
+</ul>
+<h2 id="key-checks-and-limits">Key Checks and Limits</h2>
+<p><strong>Derivation snapshot.</strong> Vary the action with respect to $G^A_\mu$ to obtain $D_\mu G^{A\mu\nu}=g_sj^{A\nu}$ with colour current $j^{A\nu}=\bar q\mathbf g^\nu T^Aq$; the covariant divergence includes the $f^{ABC}$ term. Vary with respect to $W^a_\mu$ and $B_\mu$ to obtain the weak and hypercharge equations; in the broken phase the neutral system reduces to Maxwell for the photon and Proca for the $Z$. Vary with respect to the fermion fields to obtain the massless Dirac equation $\mathbf D\psi_f=0$, with the covariant derivative in the appropriate representation and no mass term. Vary with respect to $H^\dagger$ to obtain $D_\mu D^\mu H-\mu^2H+2\lambda(H^\dagger H)H=0$; in the broken phase the radial mode obeys $(\partial^2+m_h^2)h=0$. Check the Bianchi identities $D_\mu\tilde G^{A\mu\nu}=0$ and the weak counterpart, which follow from the curvature definitions. Check current conservation: colour and electromagnetic currents are covariantly conserved and the total energy-momentum tensor is conserved.</p>
+<p><strong>Counting check.</strong> The field equations involve $g_s,g,g_{\mathrm Y},\mu^2,\lambda$ (or $g_s,g,g_{\mathrm Y},v,m_h$ in the broken phase); no fermion mass term and no theta term appears. The fields are twelve gauge bosons, $45$ massless Weyl components and one complex scalar doublet; all Yukawa matrices vanish.</p>
+<p><strong>Limit check.</strong> Restoring the Yukawa matrices adds $m_f$ to the Dirac equation and $h\bar ff$ terms to the scalar equation; the gauge equations are unchanged in structure. Deleting the weak and scalar fields leaves the QCD+QED equations: Yang–Mills with colour current, Maxwell with electric current, and massless Dirac for quarks and charged leptons. Setting all couplings to zero leaves the free equations $\partial_\mu F^{\mu\nu}=0$, $\partial^2H=0$ and $i\partial\!\!\!/\psi=0$.</p>
+<p><strong>Consistency check.</strong> Verify the covariant divergence: $D_\mu G^{A\mu\nu}$ includes the $g_sf^{ABC}G^B_\mu G^{C\nu}$ term required for gauge covariance. Verify the scalar equation sign: varying $V=-\mu^2H^\dagger H+\lambda(H^\dagger H)^2$ gives $-\mu^2H+2\lambda(H^\dagger H)H$, so the vacuum has $v^2=\mu^2/\lambda$. Verify that the fermion equation is massless: the operator has one derivative and no constant-term mass matrix; the propagator is $i k\!\!\!/(k^2+i\epsilon)$. Verify the Bianchi identity $D_\mu\tilde G^{A\mu\nu}=0$, which holds identically for the defined curvature.</p>
+<p><strong>Place in the category.</strong> This simplified account keeps the claim, the main equation, the load-bearing facts and the limits; the full article supplies the detailed derivation, the consistency audit, the internal links and the convention notes.</p>
+<h2 id="why-this-article-is-longer-than-a-bare-definition">Why This Article Is Longer Than a Bare Definition</h2>
+<p>The full article defines every symbol, writes the expanded equations and vertices, separates the classical density from the promoted quantum action where relevant, and states the parameter ledger, the sign conventions and the limits that connect this slot to the parent Standard Model and to the neighbouring categories. The simplified version keeps those load-bearing facts and compresses the derivation; it does not introduce a different convention.</p>
+<p><strong>Parent and neighbour check.</strong> Field equations: gauge, fermion and scalar sectors — Yang–Mills with colour current, Maxwell/Proca for neutral vectors, massless Dirac and gauged Klein–Gordon. Sources: fermion current and scalar potential — no fermion mass source and no Yukawa source; scalar source is $\mu^2H-2\lambda(H^\dagger H)H$. Restoring Yukawa couplings gives the Standard Model parent with massive fermions; deleting fields or interactions gives the QCD+QED, Bosonic Electroweak, Yukawa-free Electroweak or Free Layer boundary described above. The massless chiral fermions remain unless explicitly deleted, so the gauge beta functions keep their fermion-loop contributions whenever the corresponding gauge group and matter are present.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<p>The gauge equations are Yang–Mills with fermion and scalar currents. The fermion equations have no mass term. The scalar obeys a gauged Klein–Gordon equation. In the broken phase $W$ and $Z$ obey Proca equations. No Yukawa source appears.</p>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>Standard Model field equations with massless chiral fermions, a gauged scalar doublet and no Yukawa coupling.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<p>The explicit current definitions and constraint analysis.</p>
+<p>The full article derives each equation by variation, writes the covariant divergences and Bianchi identities, and discusses the broken-phase Proca and Klein–Gordon limits.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Yukawa-Free Electroweak Model: One Doublet, Three Generations and No Colour — Biquaternion Universe</title>
+  <meta name="description" content="We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-yukawa-free-electroweak-model-one-doublet-three-generations-and-no-colour"><strong>The Yukawa-Free Electroweak Model: One Doublet, Three Generations and No Colour</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-yukawa-free-electroweak-model-one-doublet-three-generations-and-no-colour_simplified.html">Simplified version of this article</a></p>
+
+
+<p>We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.</p>
+<h2 id="introduction">Introduction</h2>
+<p><strong>The claim.</strong> The Yukawa-Free Electroweak Model is the electroweak sector of the Standard Model with the gluons deleted and all Yukawa matrices set to zero: one scalar doublet, three chiral generations of massless fermions, four electroweak gauge bosons, no colour gauge field and no colour interaction. Quark sums retain the colour multiplicity three as a degeneracy. Its parameters are four: $g,g_{\mathrm Y},v,m_h$.</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;
+\mathcal L_{\mathrm{YF-EW}}=\mathcal L_{\mathrm{SM}}\big|_{g_s=0,\ Y^u=Y^d=Y^e=0,\ \text{no gluons}},
+\qquad (g,g_{\mathrm Y},v,m_h)\ \text{four parameters}.\;}
+$$</p>
+<h2 id="field-content-and-symmetry">Field Content and Symmetry</h2>
+<p>The gauge group is $\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$ with connections $W^1,W^2,W^3,B$; there is no $\mathrm{SU}(3)_c$ connection. The fermions are three generations of massless chiral fields: six quark flavours with colour multiplicity three and six leptons, giving $45$ Weyl components in total, the colour copies being exact degeneracies. The scalar is one complex doublet $H$ with $Y_H=1/2$. Anomalies cancel generation by generation because the colour factor three enters the quark sums exactly as in the full theory; the Witten anomaly is absent with $12$ doublets.</p>
+<h2 id="broken-phase-and-parameters">Broken Phase and Parameters</h2>
+<p>The scalar potential $V=-\mu^2H^\dagger H+\lambda(H^\dagger H)^2$ gives $v=\sqrt{\mu^2/\lambda}$, $M_W=gv/2$, $M_Z=\sqrt{g^2+g_{\mathrm Y}^2}\,v/2$ and $m_h=\sqrt{2\lambda}\,v$. The photon is massless; the three Goldstones are eaten. All fermions remain massless, so there is no $h\bar ff$ vertex and no CKM matrix; $\theta_{\mathrm{QCD}}$ is absent with the gluons. The physical parameters are $g,g_{\mathrm Y},v,m_h$.</p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li>Four gauge connections, no gluon field, colour multiplicity three retained on quarks.</li>
+<li>$45$ massless Weyl components, one doublet, anomalies cancel per generation.</li>
+<li>$M_W=gv/2$, $M_Z=\sqrt{g^2+g_{\mathrm Y}^2}v/2$, $m_h=\sqrt{2\lambda}v$.</li>
+<li>No fermion masses, no Yukawa coupling, no CKM matrix.</li>
+<li>Four physical parameters.</li>
+</ol>
+<h2 id="summary">Summary</h2>
+<p>The Yukawa-Free Electroweak Model keeps the four electroweak connections, one scalar doublet and three massless chiral generations, with colour appearing only as multiplicity three on quarks. Electroweak breaking gives masses to $W,Z,h$ but not to fermions.</p>
+<p>Its anomaly sums vanish generation by generation and its parameter count is four.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$D_\mu$</td>
+<td>Covariant derivative, $\partial_\mu-ig\tau^aW^a_\mu/2-ig_{\mathrm Y}YB_\mu$ (no colour connection)</td>
+</tr>
+<tr>
+<td>$Y^u,Y^d,Y^e$</td>
+<td>Yukawa matrices, all set to zero</td>
+</tr>
+<tr>
+<td>$g,g_{\mathrm Y}$</td>
+<td>Electroweak couplings; $g_s=0$ and colour is not gauged</td>
+</tr>
+<tr>
+<td>$45$</td>
+<td>Massless Weyl components; colour multiplicity retained as an exact degeneracy</td>
+</tr>
+<tr>
+<td>$v,m_h$</td>
+<td>Vacuum value and Higgs mass; four parameters $g,g_{\mathrm Y},v,m_h$ in this companion limit</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="extended-review-derivation-limits-and-consistency">Extended Review: Derivation, Limits, and Consistency</h2>
+<p><strong>The result at equation level.</strong> The Yukawa-free Electroweak Model is the electroweak sector of the Standard Model with gluons deleted and all Yukawa matrices zero: one scalar doublet, three chiral generations of massless fermions, four electroweak gauge bosons and four parameters $g,g_{\mathrm Y},v,m_h$. The load-bearing equation is reproduced here to fix signs, normalisations and index placement:</p>
+<p>$$
+\boxed{\;
+\mathcal L_{\mathrm{YF-EW}}=\mathcal L_{\mathrm{SM}}\big|_{g_s=0,\ Y^u=Y^d=Y^e=0,\ \text{no gluons}},
+\qquad (g,g_{\mathrm Y},v,m_h)\ \text{four parameters}.\;}
+$$</p>
+<p>In this review the derivation is separated from the result: first the logical steps that force the statement, then the census of fields and parameters, then the consistency audit, then the limits that connect the article to its neighbours, and finally the checks a reader can repeat. The purpose is not to add assumptions but to make the existing statement auditable. Every symbol below has the meaning assigned in the Summary of Notation of the full article; the covariant derivative is $D_\mu=\partial_\mu-ig\tau^aW^a_\mu/2-ig_{\mathrm Y}YB_\mu$ with no colour connection, and the sign convention is the one declared in the parent Standard Model articles, so every covariant derivative and field strength in this companion has the same sign as in the electroweak siblings. No dimensionful number survives because the Original Planck Units make every ratio implicit in the letter.</p>
+<h3 id="derivation-in-steps">Derivation in Steps</h3>
+<p>The statement of this article follows from the field content, the gauge group and the dimension-four census. The steps below make the chain explicit; each step is a finite algebraic or counting operation, not an appeal to a dynamical approximation.</p>
+<ol>
+<li>Start from the Yukawa-free Standard Model and set $g_s=0$ and delete the eight gluons and the colour index; the gauge group reduces to $\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$.</li>
+<li>Keep three chiral generations of massless quarks and leptons with the standard electroweak quantum numbers; colour multiplicity three is retained as an exact degeneracy on the quark fields while the colour gauge connection is absent.</li>
+<li>Keep one scalar doublet with $Y_H=1/2$ and the potential $V=-\mu^2H^\dagger H+\lambda(H^\dagger H)^2$.</li>
+<li>Write the covariant derivative $D_\mu=\partial_\mu-ig\tau^aW^a_\mu/2-ig_{\mathrm Y}YB_\mu$ and the density with the $W$ and $B$ curvature squares, massless fermion kinetic terms and scalar kinetic and potential terms.</li>
+<li>Break the symmetry to $\mathrm{U}(1)_{\mathrm{em}}$: $M_W=gv/2$, $M_Z=\sqrt{g^2+g_{\mathrm Y}^2}v/2$, $m_h=\sqrt{2\lambda}v$, photon massless and all fermions massless.</li>
+<li>Check anomaly cancellation per generation with colour multiplicity three in the quark sums and verify that the parameter count is four.</li>
+</ol>
+<p>The order of the steps matters. One first fixes the representations and the symmetry group, because those determine which local operators are allowed. One then writes all independent dimension-four operators invariant under the group, with the fermion content kept chiral and massless. One separates the classical density from the quantum gauge-fixed action: gauge-fixing and ghost terms are not physical and do not enter the census of parameters. One checks that the parameter count is exactly the number of independent coefficients in the allowed operator list, with derived scales such as the vacuum value $v$ and group constants such as the colour multiplicity $N_c=3$ treated as fixed data rather than independent parameters; no colour gauge constants enter because colour is not gauged. Finally one verifies that setting all interactions to zero, or deleting the appropriate fields, reproduces the stated particular cases. This is the same procedure used in the QCD, QED, QCD+QED, Electroweak Model and Bosonic Electroweak categories, so the conventions and the counting rules agree across categories.</p>
+<h3 id="the-census-and-the-parameter-ledger">The Census and the Parameter Ledger</h3>
+<p>For the Yukawa-free Electroweak Model, the field content is the electroweak sector with the colour connection deleted: four gauge bosons $W^1,W^2,W^3,B$, three chiral generations of Weyl fermions with colour multiplicity three retained as an exact degeneracy giving $45$ massless Weyl components, and one complex scalar doublet $H$. The Yukawa matrices are zero, $Y^u=Y^d=Y^e=0$, so no fermion mass term and no $h\bar ff$ vertex is present. The electroweak breaking still gives $v=\sqrt{\mu^2/\lambda}$, $M_W=gv/2$, $M_Z=\sqrt{g^2+g_{\mathrm Y}^2}\,v/2$ and $m_h=\sqrt{2\lambda}\,v$; the photon stays massless and there are no gluons. The model has four parameters $g,g_{\mathrm Y},v,m_h$; the gluon coupling $g_s$ and colour are absent, and all fermion masses and mixing parameters vanish.</p>
+<p>The table below records the census of this companion limit.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>item</th>
+<th style="text-align: right;">count</th>
+<th>comment</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>gauge bosons</td>
+<td style="text-align: right;">$4$</td>
+<td>$W^1,W^2,W^3$, $B$; no gluons</td>
+</tr>
+<tr>
+<td>Weyl fermion components</td>
+<td style="text-align: right;">$45$</td>
+<td>three chiral generations; colour multiplicity retained as degeneracy</td>
+</tr>
+<tr>
+<td>scalar doublets</td>
+<td style="text-align: right;">$1$</td>
+<td>four real components; three Goldstones eaten</td>
+</tr>
+<tr>
+<td>physical parameters</td>
+<td style="text-align: right;">$4$</td>
+<td>$g,g_{\mathrm Y},v,m_h$</td>
+</tr>
+<tr>
+<td>Yukawa matrices</td>
+<td style="text-align: right;">$0$</td>
+<td>$Y^u=Y^d=Y^e=0$; no fermion masses</td>
+</tr>
+<tr>
+<td>theta angle</td>
+<td style="text-align: right;">absent</td>
+<td>no colour sector; removed where defined</td>
+</tr>
+</tbody>
+</table></div>
+<p>The load-bearing facts specific to this article are:</p>
+<ul>
+<li>The gauge group is $\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$ with four gauge bosons $W^1,W^2,W^3,B$ and no gluons.</li>
+<li>The matter content is three chiral generations of massless quarks and leptons with colour multiplicity three retained on quarks, plus one scalar doublet; the Weyl component count is $45$, the colour copies being exact degeneracies.</li>
+<li>All Yukawa matrices vanish, so all fermions are massless and there is no $h\bar ff$ or Goldstone–fermion coupling.</li>
+<li>The broken spectrum has massive $W^\pm,Z$ and Higgs, a massless photon and $45$ massless Weyl components; the three Goldstones are eaten.</li>
+<li>The parameter count is four: $g,g_{\mathrm Y},v,m_h$; the theta angle is absent because there is no colour sector.</li>
+</ul>
+<p>Two counting checks eliminate the usual ambiguities. First, the continuous parameters are $g$, $g_{\mathrm Y}$, $v$ and $m_h$: the two electroweak gauge couplings, the electroweak scale and the Higgs mass. The vector masses $M_W$ and $M_Z$ are derived from $g,g_{\mathrm Y},v$ and are not independent; the colour coupling $g_s$ and the QCD scale are absent because the colour connection is deleted. Second, there is no theta angle because there is no colour sector; the CKM matrix is a basis artefact because there is no quark mass basis to compare with the weak basis, so there is no physical quark CP phase. Neither an axion nor a right-handed neutrino is added; adding either would enlarge the field list and change the parameter count.</p>
+<h3 id="consistency-audit">Consistency Audit</h3>
+<p>The following audit is the shortest complete check that this article is consistent with the parent Standard Model and with the neighbouring categories.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>check</th>
+<th>what is verified</th>
+<th>result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>field content</td>
+<td>gauge bosons, Weyl components, scalar doublet</td>
+<td>$4$ gauge bosons, $45$ massless Weyl components, one doublet</td>
+</tr>
+<tr>
+<td>Yukawa sector</td>
+<td>all Yukawa matrices set to zero</td>
+<td>$Y^u=Y^d=Y^e=0$; no fermion mass and no $h\bar ff$ vertex</td>
+</tr>
+<tr>
+<td>parameter count</td>
+<td>independent continuous parameters</td>
+<td>four: $g,g_{\mathrm Y},v,m_h$</td>
+</tr>
+<tr>
+<td>quantum consistency</td>
+<td>anomalies and Ward identities</td>
+<td>anomalies cancel generation by generation; BRST/Slavnov–Taylor identities hold</td>
+</tr>
+<tr>
+<td>limits</td>
+<td>deformations to parents and neighbours</td>
+<td>Electroweak Model parent, Bosonic Electroweak and free layer; restoring gluons gives the full Yukawa-free Standard Model</td>
+</tr>
+<tr>
+<td>gauge sector</td>
+<td>electroweak group without colour</td>
+<td>$\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$ with four gauge bosons and no gluons</td>
+</tr>
+<tr>
+<td>matter and parameters</td>
+<td>massless chiral fermions and doublet</td>
+<td>$45$ massless Weyl components and one doublet; four parameters $g,g_{\mathrm Y},v,m_h$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The audit is not a repetition of the summary: each row tests a different risk. The field-content row catches a deletion of colour or of the fermions that would turn the companion into a different limit. The Yukawa row catches a spurious mass term or $h\bar ff$ coupling. The parameter row catches a derived scale counted as independent, a missing gluon coupling counted as present, or a theta angle retained without a colour sector. The quantum row checks that the massless chiral content has the same anomaly sums as the full category, generation by generation, with twelve doublets counting colour so the Witten anomaly is absent. The limits row checks that restoring $g_s$ and the gluons returns the five-parameter category, deleting fermions gives Bosonic Electroweak, and deleting the electroweak couplings gives the free electroweak layer. None of the rows requires an assumption beyond the definition $Y^u=Y^d=Y^e=0$ and the stated field content of this companion.</p>
+<h3 id="limits-and-degenerations">Limits and Degenerations</h3>
+<ul>
+<li>Restoring $g_s$ and the gluons returns the full Yukawa-free Standard Model with five parameters.</li>
+<li>Deleting the fermions gives Bosonic Electroweak with the same four parameters and no fermion fields.</li>
+<li>Setting the electroweak couplings to zero gives a free electroweak layer with massless and massive free vectors and free fermions.</li>
+</ul>
+<p>Each limit is a directed boundary of the companion model rather than an independent category. Restoring $g_s$ and the eight gluons returns the five-parameter Yukawa-free Standard Model. Deleting the fermions gives Bosonic Electroweak with the same four electroweak parameters. Setting $g$ and $g_{\mathrm Y}$ to zero leaves a free layer of electroweak vectors and massless fermions. Restoring the Yukawa matrices instead deforms the companion continuously to the Electroweak Model with massive fermions, physical CKM mixing and the top-Yukawa terms $12\lambda y_t^2-6y_t^4$ in $\beta_\lambda$. The Yukawa deformation is a continuous parameter path, while the colour and fermion deletions are field deletions; keeping that distinction sharp avoids confusing this companion with the full Yukawa-free Standard Model.</p>
+<h3 id="relation-to-the-rest-of-the-category">Relation to the Rest of the Category</h3>
+<p>The following internal articles supply the definitions and surrounding results used here:</p>
+<ul>
+<li><a href="electroweak-symmetry-breaking-in-the-yukawa-free-standard-model-vector-masses-without-fermion-masses.html">Electroweak Symmetry Breaking in the Yukawa-Free Standard Model: Vector Masses Without Fermion Masses</a></li>
+<li><a href="the-ckm-matrix-in-the-yukawa-free-standard-model-a-basis-artefact-and-no-cp-phase.html">The CKM Matrix in the Yukawa-Free Standard Model: A Basis Artefact and No CP Phase</a></li>
+<li><a href="the-particular-cases-of-the-yukawa-free-standard-model-massless-qcd-qed-bosonic-electroweak-and-the-free-layer.html">The Particular Cases of the Yukawa-Free Standard Model: Massless QCD+QED, Bosonic Electroweak and the Free Layer</a></li>
+<li><a href="the-massless-qcd-qed-case-six-massless-quarks-three-charged-leptons-and-no-weak-sector.html">The Massless QCD+QED Case: Six Massless Quarks, Three Charged Leptons and No Weak Sector</a></li>
+</ul>
+<p>Within the 21-slot architecture this article plays its declared role: it presupposes the preceding slots (Origin, Fields and Representations, Density and Action, Field Equation, Solutions) and supplies the input to the following slots (Promotion, Chain, Diagram and Cross Section, Regulator and Subtraction, One-Loop Coefficient, Effective Theory, Gauge Promotion and Axioms, Fluid and Thermodynamic equations, Informational Sector, Neighbours, Particular Cases, Approximations). The architecture is common to every category, so the same slot in the Bosonic Electroweak, Electroweak Model and QCD+QED categories can be read side by side. The physics differences are traceable to the colour deletion: the fermions remain massless and chiral (unlike Bosonic Electroweak, which deletes them), the electroweak gauge interactions remain, and colour survives only as an exact multiplicity degeneracy on quarks (unlike QCD+QED and the full category, where colour is gauged). Every statement about electroweak vector and Higgs masses matches the Electroweak Model and Bosonic Electroweak once the fermion-loop contributions to the electroweak beta functions are retained; pure QCD statements require restoring the gluons.</p>
+<h3 id="worked-checks">Worked Checks</h3>
+<ol>
+<li>Verify the gauge group and the absence of gluons and colour.</li>
+<li>Count the Weyl components: $15$ per generation including colour multiplicity and $45$ in total; the colour copies are degenerate because there is no colour gauge field.</li>
+<li>Check the broken masses $M_W=gv/2$, $M_Z=\sqrt{g^2+g_{\mathrm Y}^2}v/2$ and $m_h=\sqrt{2\lambda}v$.</li>
+<li>Check that the parameter count is four and that no theta angle appears.</li>
+</ol>
+<p>A reader can repeat each check with the stated conventions. The covariant derivative is $D_\mu=\partial_\mu-ig\tau^aW^a_\mu/2-ig_{\mathrm Y}YB_\mu$; the field strengths are $W^a_{\mu\nu}=\partial_\mu W^a_\nu-\partial_\nu W^a_\mu+g\epsilon^{abc}W^b_\mu W^c_\nu$ and $B_{\mu\nu}=\partial_\mu B_\nu-\partial_\nu B_\mu$; the scalar potential is $V=-\mu^2H^\dagger H+\lambda(H^\dagger H)^2$ with $v^2=\mu^2/\lambda$ and $m_h^2=2\lambda v^2$. The fermion kinetic term is $\sum_f\bar\psi_f iD\!\!\!/\psi_f$ with colour multiplicity retained as an exact degeneracy on the quarks and no mass term. Any sign discrepancy in a draft can be traced to an overall sign in the covariant derivative, the sign of the structure-constant term in the $W$ field strength, or the mostly-minus metric sign on summed Lorentz pairs; the convention stated here is the one used across the parent Standard Model and the electroweak siblings.</p>
+<h3 id="what-would-change-the-answer">What Would Change the Answer</h3>
+<p>The answer would change if any of the defining specialisations were relaxed. Restoring $Y^u,Y^d,Y^e$ gives fermion masses, flavour mixing, a physical CP phase and top-Yukawa terms in the quartic beta function. Adding a right-handed neutrino and a neutrino Yukawa matrix enlarges the field list and introduces a PMNS matrix; adding a Majorana mass would go beyond the Dirac Standard Model and introduce lepton-number violation. Adding an axion would make $\theta_{\mathrm{QCD}}$ a dynamical field and introduce a new light pseudoscalar. Changing the scalar sector to a composite Higgs or adding extra generations, leptoquarks or dark sectors would add fields and parameters. Changing the gauge group to a different global form or adding a discrete theta term would change the classification of the topological sector. None of these deformations is part of the companion model as defined; each is a different effective theory or a different model, and this companion boundary is the four-parameter electroweak limit with no colour, while the five-parameter specialisation belongs to the full Yukawa-free Standard Model.</p>
+<h3 id="sign-factor-and-convention-notes">Sign, Factor and Convention Notes</h3>
+<p>Three conventions are load-bearing and are stated once here so that they are not re-derived inconsistently in different slots. First, the metric and index rule: every summed index is written low and $\sum_\mu X_\mu Y_\mu=-X\cdot Y$; a reader comparing with a mostly-minus component text finds a sign on summed pairs and the same physics. Second, the generators: $\mathrm{Tr}(\tau^a\tau^b)=2\delta^{ab}$ for the Pauli matrices with $T^a=\tau^a/2$, and the hypercharge normalisation $Y_H=1/2$ for the Higgs doublet; the $\mathrm{SU}(3)_c$ generator trace is absent because colour is not gauged, though the colour multiplicity three remains as a degeneracy on quarks. Third, the counting of degrees of freedom: massless vectors have two polarisations, massive vectors have three, a real scalar has one, and each Weyl component carries one helicity state; the $45$ Weyl components therefore give $90$ helicity states when particle and antiparticle are counted, and the massless-fermion thermal weights carry the Fermi factor $7/8$ relative to bosons. The theta angle is absent because there is no colour sector, and no axion is added. These conventions agree with the parent Standard Model, Electroweak Model and Bosonic Electroweak articles; no article in the category declares an alternative.</p>
+<h3 id="cross-checks-against-the-parent-and-siblings">Cross-Checks Against the Parent and Siblings</h3>
+<p>The audit stated above pairs with the parent and the neighbouring categories without changing the field content. For this slot the load-bearing checks are: Gauge sector: electroweak group without colour — $\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$ with four gauge bosons and no gluons. Matter and parameters: massless chiral fermions and doublet — $45$ massless Weyl components and one doublet; four parameters $g,g_{\mathrm Y},v,m_h$. Restoring the Yukawa matrices deforms this companion limit to the Electroweak Model parent with massive fermions, physical CKM mixing once the quark masses are non-degenerate, and the top-Yukawa terms $12\lambda y_t^2-6y_t^4$ in $\beta_\lambda$; restoring $g_s$ and the gluons returns the full Yukawa-free Standard Model. Deleting the fermions gives Bosonic Electroweak, deleting the electroweak couplings gives the free electroweak layer, and restoring the colour sector returns the full Yukawa-free Standard Model, with the parameter count changing according to the fields retained. In every comparison the massless chiral fermions remain present unless the boundary explicitly deletes them, so the electroweak gauge beta functions keep the fermion-loop contributions $b_2=-19/6$ and $b_Y=41/6$ whenever the electroweak gauge group and matter are retained; there is no $b_3$ running because colour is not gauged. The covariant derivative and field strengths are $D_\mu=\partial_\mu-ig\tau^aW^a_\mu/2-ig_{\mathrm Y}YB_\mu$, $W^a_{\mu\nu}=\partial_\mu W^a_\nu-\partial_\nu W^a_\mu+g\epsilon^{abc}W^b_\mu W^c_\nu$ and $B_{\mu\nu}=\partial_\mu B_\nu-\partial_\nu B_\mu$.</p>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="electroweak-symmetry-breaking-in-the-yukawa-free-standard-model-vector-masses-without-fermion-masses.html">Electroweak Symmetry Breaking in the Yukawa-Free Standard Model: Vector Masses Without Fermion Masses</a>. Sibling article in the same category.</li>
+<li><a href="the-ckm-matrix-in-the-yukawa-free-standard-model-a-basis-artefact-and-no-cp-phase.html">The CKM Matrix in the Yukawa-Free Standard Model: A Basis Artefact and No CP Phase</a>. Sibling article in the same category.</li>
+<li><a href="the-particular-cases-of-the-yukawa-free-standard-model-massless-qcd-qed-bosonic-electroweak-and-the-free-layer.html">The Particular Cases of the Yukawa-Free Standard Model: Massless QCD+QED, Bosonic Electroweak and the Free Layer</a>. Sibling article in the same category.</li>
+<li><a href="the-massless-qcd-qed-case-six-massless-quarks-three-charged-leptons-and-no-weak-sector.html">The Massless QCD+QED Case: Six Massless Quarks, Three Charged Leptons and No Weak Sector</a>. Sibling article in the same category.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

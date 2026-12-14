@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Solutions of the Yukawa-Free Standard Model: W and Z Bosons, the Doublet and Massless Chiral Fermions__ (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The solutions are massive and, massless photon and gluons, the Higgs radial mode and massless chiral fermions; three Goldstones are eaten and no…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-solutions-of-the-yukawa-free-standard-model-w-and-z-bosons-the-doublet-and-massless-chiral-fermions-simplified"><strong>The Solutions of the Yukawa-Free Standard Model: W and Z Bosons, the Doublet and Massless Chiral Fermions</strong> (simplified)</h1>
+<p>----&gt; <a href="../articles_physics/the-solutions-of-the-yukawa-free-standard-model-w-and-z-bosons-the-doublet-and-massless-chiral-fermions.html">Full version of this article</a></p>
+
+
+<p><strong>Claim.</strong> The solutions are massive $W^\pm$ and $Z$, massless photon and gluons, the Higgs radial mode and massless chiral fermions; three Goldstones are eaten and no fermion mass threshold exists.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<ol>
+<li><strong>Vacuum.</strong> $H=(0,v/\sqrt2)^T$ breaks electroweak symmetry; radial mode has $m_h$.</li>
+<li><strong>Vectors.</strong> $W^\pm$, $Z$ Proca solutions; photon and gluons massless with two helicities.</li>
+<li><strong>Goldstones.</strong> Eaten as longitudinal vector modes.</li>
+<li><strong>Fermions.</strong> Massless Weyl solutions, two helicities each, $90$ states total; no rest frame.</li>
+<li><strong>Topology.</strong> Sphaleron changes Chern–Simons number, but there is no baryon current in the category.</li>
+<li><strong>Mixing.</strong> No mass eigenbasis; flavour basis is arbitrary.</li>
+</ol>
+<h2 id="preserved-numbers-and-qualifications">Preserved Numbers and Qualifications</h2>
+<p>In the free limit the Higgs and vector modes are plane waves with $\omega_k=\sqrt{\mathbf k^2+m^2}$; fermions have $\omega_k=|\mathbf k|$. The sphaleron is a bosonic saddle. No fermion threshold exists.</p>
+<h2 id="the-main-equation">The Main Equation</h2>
+<p>$$
+\boxed{\;
+W^\pm,Z:\ \text{massive Proca};\quad A,G^A:\ \text{massless Maxwell/Yang--Mills};\quad
+h:\ (\partial^2+m_h^2)h=0;\quad \psi_f:\ \mathbf D\psi_f=0.\;}
+$$</p>
+<h2 id="additional-review-points">Additional Review Points</h2>
+<ul>
+<li>The massive vector solutions satisfy $(\partial^2+M_W^2)W^\pm_\mu=0$ and $(\partial^2+M_Z^2)Z_\mu=0$ in $R_\xi$ gauge, with gauge-dependent Goldstone and ghost contributions cancelling physically.</li>
+<li>The Higgs solution is $h(x)=\int\frac{d^3k}{(2\pi)^3\sqrt{2\omega_k}}(a_{\mathbf k}e^{-ikx}+a_{\mathbf k}^\dagger e^{ikx})$ with $\omega_k=\sqrt{\mathbf k^2+m_h^2}$.</li>
+<li>The fermion solutions are massless chiral Weyl waves with helicity $\pm1/2$; particle and antiparticle are distinct and there is no Dirac mass gap.</li>
+<li>The photon and gluons have two transverse polarisations each; the eight gluons carry colour and the photon is colour-neutral.</li>
+<li>No fermion mass threshold or flavour mixing appears in the mode expansion; massless fermion states can be rotated freely in generation space.</li>
+</ul>
+<h2 id="key-checks-and-limits">Key Checks and Limits</h2>
+<p><strong>Derivation snapshot.</strong> Solve the free Proca equations for $W^\pm_\mu$ and $Z_\mu$: each massive vector has three polarisations with dispersion $\omega_{\mathbf k}=\sqrt{\mathbf k^2+M^2}$. Solve Maxwell for the photon and linearised Yang–Mills for the gluons: two transverse polarisations with $\omega_{\mathbf k}=|\mathbf k|$. Solve $(\partial^2+m_h^2)h=0$: one real scalar mode with $\omega_{\mathbf k}=\sqrt{\mathbf k^2+m_h^2}$. Solve the massless Weyl equation $\mathbf D\psi_f=0$: each Weyl component has two helicity states with $\omega_{\mathbf k}=|\mathbf k|$. Account for the Goldstones: three would-be Goldstone modes are eaten by $W^\pm$ and $Z$ and provide the longitudinal polarisations. Verify the broken-phase particle content and total degrees of freedom: $118$ states, unchanged from the symmetric phase.</p>
+<p><strong>Counting check.</strong> The solutions are labelled by $M_W=gv/2$, $M_Z=\sqrt{g^2+g_{\mathrm Y}^2}v/2$ and $m_h=\sqrt{2\lambda}v$, while $m_f=0$ for all fermions and $M_A=M_{\text{gluon}}=0$. The fields are twelve gauge bosons, $45$ massless Weyl components and one complex scalar doublet; all Yukawa matrices vanish.</p>
+<p><strong>Limit check.</strong> Restoring the Yukawa matrices gives each fermion a rest frame and turns the massless Weyl solutions into massive Dirac solutions. Deleting the weak and scalar sectors leaves the QCD+QED solutions: massless gluons, photon, quarks and charged leptons with no Higgs. Taking the free limit removes interactions; the mode solutions remain free plane waves with independent bosonic masses.</p>
+<p><strong>Consistency check.</strong> Count the polarisations: three for a massive vector, two for a massless vector, one for a real scalar, two helicity states for one Weyl component. Verify the dispersion relations $\omega=\sqrt{\mathbf k^2+M^2}$ for massive vectors and the Higgs, and $\omega=|\mathbf k|$ for massless vectors and fermions. Verify that the three Goldstone modes are absent from the physical spectrum in unitary gauge and appear only as longitudinal vector polarisations. Verify that no fermion rest frame or mass threshold exists: the massless dispersion relation is linear for all $45$ Weyl components.</p>
+<p><strong>Place in the category.</strong> This simplified account keeps the claim, the main equation, the load-bearing facts and the limits; the full article supplies the detailed derivation, the consistency audit, the internal links and the convention notes.</p>
+<h2 id="why-this-article-is-longer-than-a-bare-definition">Why This Article Is Longer Than a Bare Definition</h2>
+<p>The full article defines every symbol, writes the expanded equations and vertices, separates the classical density from the promoted quantum action where relevant, and states the parameter ledger, the sign conventions and the limits that connect this slot to the parent Standard Model and to the neighbouring categories. The simplified version keeps those load-bearing facts and compresses the derivation; it does not introduce a different convention.</p>
+<p><strong>Parent and neighbour check.</strong> Mode spectrum: massive and massless solutions — $W^\pm,Z,h$ massive; photon, gluons and massless chiral fermions; Goldstones eaten. Fermion thresholds: massless dispersion and mixing — no fermion mass threshold and no physical flavour mixing. Restoring Yukawa couplings gives the Standard Model parent with massive fermions; deleting fields or interactions gives the QCD+QED, Bosonic Electroweak, Yukawa-free Electroweak or Free Layer boundary described above. The massless chiral fermions remain unless explicitly deleted, so the gauge beta functions keep their fermion-loop contributions whenever the corresponding gauge group and matter are present.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<p>The broken vacuum gives vector and Higgs masses. The radial Higgs mode is a massive scalar. The photon and gluons are massless. All fermions are massless chiral solutions. No fermion rest frame exists.</p>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>Solutions of the Yukawa-free model: massive $W,Z,h$, massless photon, gluons and 45 massless Weyl fermions with no mass thresholds.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<p>The explicit mode expansions and sphaleron profile.</p>
+<p>The full article writes the mode expansions, discusses the $R_\xi$ gauge Goldstone cancellations, and checks the polarisation and degree-of-freedom counts.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

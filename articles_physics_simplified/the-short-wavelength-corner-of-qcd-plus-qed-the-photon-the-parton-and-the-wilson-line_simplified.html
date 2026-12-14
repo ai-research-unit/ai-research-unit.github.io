@@ -73,13 +73,13 @@
       <div class="article-body">
         <h1 id="the-short-wavelength-corner-of-qcdqed-the-photon-the-parton-and-the-wilson-line-simplified"><strong>The Short-Wavelength Corner of QCD+QED: The Photon, the Parton and the Wilson Line (simplified)</strong></h1>
 <p>----&gt; <a href="../articles_physics/the-short-wavelength-corner-of-qcd-plus-qed-the-photon-the-parton-and-the-wilson-line.html">Full version of this article</a></p>
-<!-- link back to the full physics article, of which this is the simplified version. -->
+
 
 <p><strong>Claim.</strong> At $Q\gg\Lambda_{\mathrm{QCD}}$, QCD+QED is asymptotically free quarks and gluons probed by a pointlike photon via one-photon exchange only, with photon splitting into $q\bar q$ at order $\alpha$ and gauge-invariant parton distributions defined with Wilson lines.</p>
 <h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
 <h3 id="1-the-photon-as-probe">1. The photon as probe</h3>
 <p>$$
-J^\mu_{\mathrm{em}}=\sum_fQ_f\bar q_f\gamma^\mu q_f+\sum_\alpha Q_\alpha\bar\ell_\alpha\gamma^\mu\ell_\alpha,
+J^\mu_{\mathrm{em}}=\sum_fQ_f\bar q_f\mathbf{g}_\mu q_f+\sum_\alpha Q_\alpha\bar\ell_\alpha\mathbf{g}_\mu\ell_\alpha,
 \qquad
 \mathcal L_{\mathrm{int}}=-eA_\mu J^\mu_{\mathrm{em}}.
 $$
@@ -105,7 +105,7 @@ $$
 The quark PDF is the matrix element of this bilinear with a light-like Wilson line:
 $$
 f_{q/H}(x,\mu)=\int\frac{d\xi^-}{4\pi}e^{-ixP^+\xi^-}
-\langle H(P)|\bar q(\xi^-)n\!\!\!/\mathcal W(\xi^-,0)q(0)|H(P)\rangle.
+\langle H(P)|\bar q(\xi^-)\Bigl(i\sum_\mu n_\mu L_{e_\mu}R_{\vec e_{\mathrm{spt}(\mu)}}\Bigr)\mathcal W(\xi^-,0)q(0)|H(P)\rangle.
 $$
 Gluon PDFs use an adjoint Wilson line; the cusp anomalous dimension has colour and electric contributions (the latter suppressed by $\alpha$). For operators of nonzero electric charge the electromagnetic phase is required.</p>
 <h3 id="4-absence-checks">4. Absence checks</h3>
@@ -121,7 +121,7 @@ Gluon PDFs use an adjoint Wilson line; the cusp anomalous dimension has colour a
 <h3 id="why-this-article-is-longer-than-a-bare-definition">Why this article is longer than a bare definition</h3>
 <p>The full article writes the electromagnetic current, derives the need for the Wilson line, explains the factorisation of hard coefficients and parton densities, and distinguishes this short-distance regime from the confining infrared.</p>
 <h3 id="7-key-checks-and-limits">7. Key checks and limits</h3>
-<p><strong>Derivation snapshot.</strong> The photon interacts through the electromagnetic current $J^\mu=\sum_\psi eQ_\psi\bar\psi\gamma^\mu\psi$, so the deep-inelastic structure functions are matrix elements of products of this current. Because quarks carry colour, a gauge-invariant operator cannot be a bare bilinear $\bar q(x)\gamma^\mu q(0)$; it requires a Wilson line $\mathcal W(x,0)=\mathcal P\exp[ig_s\int_0^xT^aG^a_\mu dz^\mu]$ connecting the two points, which makes the operator invariant under both colour and electromagnetic gauge transformations.</p>
+<p><strong>Derivation snapshot.</strong> The photon interacts through the electromagnetic current $J^\mu=\sum_\psi eQ_\psi\bar\psi\mathbf{g}_\mu\psi$, so the deep-inelastic structure functions are matrix elements of products of this current. Because quarks carry colour, a gauge-invariant operator cannot be a bare bilinear $\bar q(x)\mathbf{g}_\mu q(0)$; it requires a Wilson line $\mathcal W(x,0)=\mathcal P\exp[ig_s\int_0^xT^aG^a_\mu dz^\mu]$ connecting the two points, which makes the operator invariant under both colour and electromagnetic gauge transformations.</p>
 <p><strong>Counting check.</strong> At short distance the hard coefficients are small because $\alpha_s\to0$; the parton densities are gauge-invariant because they include a colour Wilson line. The photon couples through $eQ_\psi$ and there is no weak boson exchange.</p>
 <p><strong>Limit check.</strong> Set $g_s=0$: the Wilson line becomes the identity and the parton densities reduce to free quark number densities, the QED short-distance limit. Set $e=0$: the photon probe disappears and only gluon-initiated hard processes remain.</p>
 <p><strong>Place in the category.</strong> The corner uses What the Coefficient Is For and The Applications of QCD+QED. Its confining counterpart is The Strong-Coupling Corner. The parent limits are obtained by setting the other coupling to zero, and the boundary statements above identify which fields and parameters are deleted.</p>

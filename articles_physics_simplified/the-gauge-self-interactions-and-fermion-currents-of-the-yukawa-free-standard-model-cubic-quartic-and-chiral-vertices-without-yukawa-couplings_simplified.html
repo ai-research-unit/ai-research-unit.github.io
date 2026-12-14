@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Gauge Self-Interactions and Fermion Currents of the Yukawa-Free Standard Model: Cubic, Quartic and Chiral Vertices Without Yukawa Couplings__ (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The gauge cubic and quartic self-interactions and all four fermion current types are present; Yukawa, Higgs–fermion and Goldstone–fermion vertices…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-gauge-self-interactions-and-fermion-currents-of-the-yukawa-free-standard-model-cubic-quartic-and-chiral-vertices-without-yukawa-couplings-simplified"><strong>The Gauge Self-Interactions and Fermion Currents of the Yukawa-Free Standard Model: Cubic, Quartic and Chiral Vertices Without Yukawa Couplings</strong> (simplified)</h1>
+<p>----&gt; <a href="../articles_physics/the-gauge-self-interactions-and-fermion-currents-of-the-yukawa-free-standard-model-cubic-quartic-and-chiral-vertices-without-yukawa-couplings.html">Full version of this article</a></p>
+
+
+<p><strong>Claim.</strong> The gauge cubic and quartic self-interactions and all four fermion current types are present; Yukawa, Higgs–fermion and Goldstone–fermion vertices are absent.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<ol>
+<li><strong>Gauge vertices.</strong> Gluon and weak triple/quartic vertices; photon has no self-coupling; no photon–gluon mixing.</li>
+<li><strong>Colour current.</strong> $g_s\bar q\mathbf{g}_\mu T^Aq$, vector-like and conserved for massless quarks.</li>
+<li><strong>Electromagnetic current.</strong> $eQ_f\bar f\mathbf{g}_\mu f$, diagonal in flavour.</li>
+<li><strong>Neutral weak current.</strong> $g(T_3-\sin^2\theta_WQ)\bar f\mathbf{g}_\mu f/\cos\theta_W$.</li>
+<li><strong>Charged weak current.</strong> $(g/\sqrt2)\bar f_L\mathbf{g}_\mu T^\pm f_L$, purely left-handed, no CKM matrix.</li>
+<li><strong>Absent vertices.</strong> $h\bar f f$, Goldstone–fermion and flavour-changing Higgs vertices vanish.</li>
+</ol>
+<h2 id="preserved-numbers-and-qualifications">Preserved Numbers and Qualifications</h2>
+<p>Gauge–scalar vertices $hVV$, $hhVV$, $h^3$ and $h^4$ have Standard Model coefficients. Currents are conserved in the massless limit. Charged-current flavour labels are basis-dependent.</p>
+<h2 id="the-main-equation">The Main Equation</h2>
+<p>$$
+\boxed{\;
+j_{\mathrm{col}}^{A\mu}=g_s\bar q\mathbf{g}_\mu T^Aq,\quad
+j_{\mathrm{em}}^\mu=e\sum_fQ_f\bar f\mathbf{g}_\mu f,\quad
+j_Z^\mu=\frac{g}{\cos\theta_W}\bar f\mathbf{g}_\mu(T_3-\sin^2\theta_WQ)f,\quad
+j_W^{+\mu}=\frac{g}{\sqrt2}\bar f_L\mathbf{g}_\mu T^+f_L.\;}
+$$</p>
+<h2 id="additional-review-points">Additional Review Points</h2>
+<ul>
+<li>The gluon self-interactions are the three-gluon vertex proportional to $g_sf^{ABC}$ and the four-gluon vertex proportional to $g_s^2$; the ratio is fixed by the structure constants.</li>
+<li>The weak self-interactions are the cubic and quartic vertices of $W^1,W^2,W^3$ with $g\epsilon^{abc}$ and $g^2$; the hypercharge field $B$ has no self-interaction.</li>
+<li>The electromagnetic current couples with $eQ_f$; the $Z$ current couples with $g(T_3-\sin^2\theta_WQ)/\cos\theta_W$; the $W$ current couples only to left-handed doublets with $g/\sqrt2$.</li>
+<li>The scalar–gauge vertices $hVV$, $hhVV$ and Goldstone–gauge vertices are present and fixed by $g,g_{\mathrm Y},v$; the scalar–fermion vertices are zero.</li>
+<li>No flavour-changing neutral current appears at tree level; the GIM mechanism is exact in the massless-quark limit because CKM is unphysical.</li>
+</ul>
+<h2 id="key-checks-and-limits">Key Checks and Limits</h2>
+<p><strong>Derivation snapshot.</strong> Expand the three curvature squares to read off the quadratic inverse propagators, the cubic three-gauge vertices and the quartic four-gauge vertices. Expand the fermion kinetic term with $D_\mu=\partial_\mu-ig_sT^AG^A_\mu-ig\tau^aW^a_\mu/2-ig_{\mathrm Y}YB_\mu$ to obtain the quark–gluon, fermion–photon, fermion–$Z$ and charged-current vertices. Write the currents $j_{\mathrm{col}}^{A\mu}=g_s\bar q\mathbf g_\mu T^Aq$, $j_{\mathrm{em}}^\mu=e\sum_fQ_f\bar f\mathbf g_\mu f$, $j_Z^\mu=\frac{g}{\cos\theta_W}\bar f\mathbf g_\mu(T_3-\sin^2\theta_WQ)f$ and $j_W^{+\mu}=\frac{g}{\sqrt2}\bar f_L\mathbf g_\mu T^+f_L$. Verify that the weak charged current is purely left-handed and the neutral current has the standard chiral structure; no right-handed charged current exists. Check that the Yukawa expansion contributes no vertex because $Y^u=Y^d=Y^e=0$; the scalar couples to gauge bosons but not to fermions. Verify that the CKM matrix drops out of the charged current: with massless quarks the flavour basis can be rotated freely.</p>
+<p><strong>Counting check.</strong> The gauge vertices are fixed by $g_s,g,g_{\mathrm Y}$; the fermion currents contain no flavour-mixing parameter because the CKM matrix is unphysical. The fields are twelve gauge bosons, $45$ massless Weyl components and one complex scalar doublet; all Yukawa matrices vanish.</p>
+<p><strong>Limit check.</strong> Restoring the Yukawa matrices turns on the $h\bar ff$, Goldstone–fermion and charged-Higgs–fermion vertices and makes CKM physical. Setting $g=0$ removes the weak charged and neutral currents and leaves the electromagnetic and colour currents with massless fermions. Deleting the fermion fields removes all fermion currents and leaves the bosonic gauge self-interactions of Bosonic Electroweak.</p>
+<p><strong>Consistency check.</strong> Verify the current signs: the covariant derivative has $-i$ for each factor, so the quark–gluon vertex carries $-ig_sT^A$ and the fermion–photon vertex carries $-ieQ_f$. Verify the chiral structure: the $W$ current uses only left-handed fields, and the $Z$ current couples to both chiralities with $T_3$ and $Q$. Verify that no Yukawa vertex exists: expanding the Yukawa block with $Y=0$ gives zero for $h\bar ff$ and Goldstone–fermion couplings. Verify the colour and weak generator traces $\mathrm{Tr}(T^AT^B)=\frac12\delta^{AB}$ and $\mathrm{Tr}(\tau^a\tau^b)=2\delta^{ab}$.</p>
+<p><strong>Place in the category.</strong> This simplified account keeps the claim, the main equation, the load-bearing facts and the limits; the full article supplies the detailed derivation, the consistency audit, the internal links and the convention notes.</p>
+<h2 id="why-this-article-is-longer-than-a-bare-definition">Why This Article Is Longer Than a Bare Definition</h2>
+<p>The full article defines every symbol, writes the expanded equations and vertices, separates the classical density from the promoted quantum action where relevant, and states the parameter ledger, the sign conventions and the limits that connect this slot to the parent Standard Model and to the neighbouring categories. The simplified version keeps those load-bearing facts and compresses the derivation; it does not introduce a different convention.</p>
+<p><strong>Parent and neighbour check.</strong> Gauge vertices: cubic and quartic self-interactions — full colour and weak self-interactions; abelian hypercharge has none. Fermion vertices: chiral currents and Yukawa vertices — full chiral gauge currents; all Yukawa, Higgs–fermion and Goldstone–fermion vertices vanish. Restoring Yukawa couplings gives the Standard Model parent with massive fermions; deleting fields or interactions gives the QCD+QED, Bosonic Electroweak, Yukawa-free Electroweak or Free Layer boundary described above. The massless chiral fermions remain unless explicitly deleted, so the gauge beta functions keep their fermion-loop contributions whenever the corresponding gauge group and matter are present.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<p>Gauge self-interactions are unchanged. Colour, electromagnetic, neutral and charged currents remain. The charged current is purely left-handed. No Yukawa or Higgs–fermion vertex exists. Gauge–scalar couplings keep Standard Model values.</p>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>Full gauge self-interactions and chiral fermion currents without Yukawa, Higgs–fermion or Goldstone–fermion vertices.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<p>The explicit cubic and quartic Lagrangian terms and current conservation proof.</p>
+<p>The full article expands the curvature squares and the covariant derivative into component vertices and lists the colour, electromagnetic, $Z$ and $W$ currents with their signs.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

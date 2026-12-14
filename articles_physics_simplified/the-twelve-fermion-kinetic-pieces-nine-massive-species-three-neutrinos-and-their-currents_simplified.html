@@ -73,11 +73,11 @@
       <div class="article-body">
         <h1 id="the-twelve-fermion-kinetic-pieces-nine-massive-species-three-neutrinos-and-their-currents-simplified"><strong>The Twelve Fermion Kinetic Pieces: Nine Massive Species, Three Neutrinos and Their Currents (simplified)</strong></h1>
 <p>----&gt; <a href="../articles_physics/the-twelve-fermion-kinetic-pieces-nine-massive-species-three-neutrinos-and-their-currents.html">Full version of this article</a></p>
-<!-- link back to the full physics article, of which this is the simplified version. -->
+
 
 <p><strong>Claim.</strong> The list has twelve fermion kinetic pieces, one per species — six quarks summed over colour, three charged leptons, three neutrinos — and twelve and not nine because nine species have a mass and three do not, but all twelve propagate:</p>
 <p>$$
-\mathcal{L}_{\mathrm{ferm}}=\sum_{f=1}^{12}i\,\bar{\tilde\Xi}_f\mathbf{g}_\mu\partial_\mu\tilde\Xi_f,\qquad \tilde\Xi_f\in\{u,t,d,s,b,e,\mu,\tau,\nu_e,\nu_\mu,\nu_\tau\},
+\mathcal{L}_{\mathrm{ferm}}=\sum_{f=1}^{12}\bar{\tilde\Xi}_f\mathbf D_\partial\tilde\Xi_f,\qquad \tilde\Xi_f\in\{u,t,d,s,b,e,\mu,\tau,\nu_e,\nu_\mu,\nu_\tau\},
 $$</p>
 <p>$$
 12=6+3+3,\qquad 12\ \text{kinetic pieces},\quad 9\ \text{mass pieces}.
@@ -100,7 +100,7 @@ $$</p>
 <td>$u,t$</td>
 <td>$\mathbf3$</td>
 <td>$L$, $R$</td>
-<td>$i\bar q\mathbf{g}_\mu\partial_\mu q$, summed over colour and flavour</td>
+<td>$\bar q\mathbf D_\partial q$, summed over colour and flavour</td>
 </tr>
 <tr>
 <td>$d,s,b$</td>
@@ -112,13 +112,13 @@ $$</p>
 <td>$e,\mu,\tau$</td>
 <td>$\mathbf1$</td>
 <td>$L$, $R$</td>
-<td>$i\bar\ell\mathbf{g}_\mu\partial_\mu\ell$</td>
+<td>$\bar\ell\mathbf D_\partial\ell$</td>
 </tr>
 <tr>
 <td>$\nu_e,\nu_\mu,\nu_\tau$</td>
 <td>$\mathbf1$</td>
 <td>$L$ only</td>
-<td>$i\bar\nu_L\mathbf{g}_\mu\partial_\mu\nu_L$</td>
+<td>$\bar\nu_L\mathbf D_\partial\nu_L$</td>
 </tr>
 </tbody>
 </table></div>
@@ -127,9 +127,9 @@ $$</p>
 <h3 id="2-the-difference-between-the-nine-and-the-three">2. The difference between the nine and the three</h3>
 <p>The nine are Dirac, the three are Weyl:</p>
 <p>$$
-i\bar{\tilde\Xi}_f\mathbf{g}_\mu\partial_\mu\tilde\Xi_f\qquad\text{and}\qquad i\bar\nu_L\mathbf{g}_\mu\partial_\mu\nu_L=\tfrac12\,i\,\bar\nu\mathbf{g}_\mu(1-\mathsf{V}_{\mathrm{vol}})\partial_\mu\nu,
+\bar{\tilde\Xi}_f\mathbf D_\partial\tilde\Xi_f\qquad\text{and}\qquad \bar\nu_L\mathbf D_\partial\nu_L=\tfrac12\,\bar\nu\mathbf D_\partial(1-\mathsf{V}_{\mathrm{vol}})\nu,
 $$</p>
-<p>with $\mathbf{g}_\mu$ the Dirac matrices, $\mathsf{V}_{\mathrm{vol}}$ the chirality operator matrix and the products summed with the metric weight $\varepsilon=(1,-1,-1,-1)$.</p>
+<p>with $\mathbf{g}_\mu$ the frame basis operators, $\mathsf{V}_{\mathrm{vol}}$ the chirality operator and the products summed with the metric weight $\varepsilon=(1,-1,-1,-1)$.</p>
 <p>A Dirac field has two chiral components and a mass term couples them; a neutrino in this content has one, because there is no right-handed neutrino to couple to — the kinetic term survives the loss of the second component, the mass term does not. The difference is not a defect: the kinetic term of a Weyl field is a perfectly good dimension-four invariant of the residual group, since $\nu_L$ has $Q=0$ and no colour, and it is the <em>mass</em> term that the content forbids.</p>
 <p>The projector $\tfrac12(1-\mathsf{V}_{\mathrm{vol}})$ is idempotent — it squares to itself — so writing the Weyl piece with it twice would give the same term; the display uses it once, which is why the factor is $\tfrac12$ and not $\tfrac14$.</p>
 <h3 id="3-the-two-currents-each-piece-defines">3. The two currents each piece defines</h3>

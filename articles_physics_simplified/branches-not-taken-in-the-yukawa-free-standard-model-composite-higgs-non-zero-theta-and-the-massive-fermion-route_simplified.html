@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Branches Not Taken in the Yukawa-Free Standard Model: Composite Higgs, Non-Zero Theta and the Massive-Fermion Route__ (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. Not-taken branches include a composite Higgs, a physical theta angle or axion, right-handed neutrinos and the massive-fermion route obtained by…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="branches-not-taken-in-the-yukawa-free-standard-model-composite-higgs-non-zero-theta-and-the-massive-fermion-route-simplified"><strong>Branches Not Taken in the Yukawa-Free Standard Model: Composite Higgs, Non-Zero Theta and the Massive-Fermion Route</strong> (simplified)</h1>
+<p>----&gt; <a href="../articles_physics/branches-not-taken-in-the-yukawa-free-standard-model-composite-higgs-non-zero-theta-and-the-massive-fermion-route.html">Full version of this article</a></p>
+
+
+<p><strong>Claim.</strong> Not-taken branches include a composite Higgs, a physical theta angle or axion, right-handed neutrinos and the massive-fermion route obtained by restoring Yukawa couplings.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<ol>
+<li><strong>Composite Higgs.</strong> Scalar assumed elementary; no compositeness cutoff or extra resonances.</li>
+<li><strong>Theta/axion.</strong> Theta removed by chiral rephasing; a physical theta or axion branch is not included.</li>
+<li><strong>Massive fermions.</strong> Restoring Yukawas is a deformation to the Standard Model, not a point in this category.</li>
+<li><strong>Extra fields.</strong> No right-handed neutrinos, leptoquarks, extra generations or dark sector.</li>
+<li><strong>Gauge group.</strong> Standard $\mathrm{SU}(3)_c\times\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$ with standard cover.</li>
+<li><strong>Scalar sector.</strong> One elementary doublet only.</li>
+</ol>
+<h2 id="preserved-numbers-and-qualifications">Preserved Numbers and Qualifications</h2>
+<p>Each excluded branch adds a new scale, field or interaction and changes the five-parameter structure. A composite Higgs introduces higher-dimension operators; an axion adds a new pseudoscalar; massive fermions restore flavour thresholds.</p>
+<h2 id="the-main-equation">The Main Equation</h2>
+<p>$$
+\boxed{\;
+\text{not taken: composite }H,\quad \theta_{\mathrm{QCD}}\neq0\ \text{physical},\quad
+Y\neq0\ (\text{massive fermions}),\quad \text{axion or }\nu_R.\;}
+$$</p>
+<h2 id="additional-review-points">Additional Review Points</h2>
+<ul>
+<li>Not taken: a composite Higgs, a physical nonzero $\theta_{\mathrm{QCD}}$ without an axion, massive fermions from nonzero Yukawa matrices, and an axion or right-handed neutrinos.</li>
+<li>The elementary doublet, massless chiral fermions and the five parameters $g_s,g,g_{\mathrm Y},v,m_h$ define the category.</li>
+<li>With massless quarks theta is removable by chiral rephasing; making it physical requires an obstruction or new fields such as an axion.</li>
+<li>The massive-fermion branch restores the top-Yukawa contribution to $\beta_\lambda$ and all fermion mass thresholds.</li>
+<li>Right-handed neutrinos and an axion are absent; adding them would change the field content and the parameter count.</li>
+</ul>
+<h2 id="key-checks-and-limits">Key Checks and Limits</h2>
+<p><strong>Derivation snapshot.</strong> List the branch of a composite Higgs: if the scalar is a bound state of some new strong dynamics, the elementary doublet is replaced and the scalar potential and couplings are not those of the five-parameter theory. List the branch of a nonzero physical theta angle: with massless quarks theta is removable by chiral rephasing; making it physical requires either massive quarks or an obstructed rephasing, or an axion that relaxes it dynamically. List the massive-fermion branch: restoring $Y^u,Y^d,Y^e$ gives fermion masses, a physical CKM matrix, top-Yukawa beta terms and fermion thresholds; this is the Standard Model parent direction, not taken here. List the neutrino branch: adding right-handed neutrinos with $Y^\nu$ gives Dirac neutrino masses and, with Majorana masses, the seesaw mechanism; this extension is absent here. Explain why each branch is excluded: the category is defined by the elementary doublet, zero Yukawa matrices, massless chiral fermions and theta removed by chiral rephasing. Check that none of the excluded branches is required for consistency: anomaly cancellation and renormalisability hold within the five-parameter category.</p>
+<p><strong>Counting check.</strong> The category keeps the elementary doublet, massless chiral fermions, theta removed and no axion or right-handed neutrino; the parameter list remains the five $g_s,g,g_{\mathrm Y},v,m_h$. The fields are twelve gauge bosons, $45$ massless Weyl components and one complex scalar doublet; all Yukawa matrices vanish.</p>
+<p><strong>Limit check.</strong> Relaxing the zero-Yukawa condition reaches the Standard Model parent with massive fermions. Adding an axion or an obstruction to chiral rephasing allows a physical theta angle. Adding right-handed neutrinos allows Dirac neutrino masses and the seesaw mechanism.</p>
+<p><strong>Consistency check.</strong> Verify that the category contains no composite scalar, no axion and no right-handed neutrino. Check that theta is removed by an axial rotation of the massless quarks and has no physical effect within the category. Check that the massive-fermion branch changes the field content only by restoring Yukawa couplings, not by adding fields. Check that each excluded branch would alter the parameter count or the field list.</p>
+<p><strong>Place in the category.</strong> This simplified account keeps the claim, the main equation, the load-bearing facts and the limits; the full article supplies the detailed derivation, the consistency audit, the internal links and the convention notes.</p>
+<h2 id="why-this-article-is-longer-than-a-bare-definition">Why This Article Is Longer Than a Bare Definition</h2>
+<p>The full article defines every symbol, writes the expanded equations and vertices, separates the classical density from the promoted quantum action where relevant, and states the parameter ledger, the sign conventions and the limits that connect this slot to the parent Standard Model and to the neighbouring categories. The simplified version keeps those load-bearing facts and compresses the derivation; it does not introduce a different convention.</p>
+<p><strong>Parent and neighbour check.</strong> Excluded branches: composite Higgs, physical theta, massive fermions, axion or right-handed neutrino — all not taken; category keeps elementary doublet, massless chiral fermions, theta removed and no axion or nu_R. Restoring Yukawa couplings gives the Standard Model parent with massive fermions; deleting fields or interactions gives the QCD+QED, Bosonic Electroweak, Yukawa-free Electroweak or Free Layer boundary described above. The massless chiral fermions remain unless explicitly deleted, so the gauge beta functions keep their fermion-loop contributions whenever the corresponding gauge group and matter are present.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<p>The category assumes an elementary doublet and massless fermions. It does not include a composite Higgs or compositeness scale. Theta is removed by chiral rephasing, so no axion branch is taken. The massive-fermion route is a deformation, not a separate point. No extra fields are added.</p>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>Branches not taken: composite Higgs, non-zero theta/axion, right-handed neutrinos and massive fermions.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<p>The explicit discussion of compositeness, axion and extra-field branches.</p>
+<p>The full article discusses each excluded branch, the reason it is excluded and the consequences of relaxing the defining conditions.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

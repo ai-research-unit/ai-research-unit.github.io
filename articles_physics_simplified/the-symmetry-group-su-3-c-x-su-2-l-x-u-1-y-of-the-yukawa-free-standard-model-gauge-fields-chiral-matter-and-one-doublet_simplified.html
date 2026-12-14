@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Symmetry Group SU(3)_c x SU(2)_L x U(1)_Y of the Yukawa-Free Standard Model: Gauge Fields, Chiral Matter and One Doublet__ (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The gauge group is with Standard Model representations and one scalar doublet; all anomalies cancel generation by generation.">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="__the-symmetry-group-su3_c-x-su2l-x-u1y-of-the-yukawa-free-standard-model-gauge-fields-chiral-matter-and-one-doublet-simplified">__The Symmetry Group SU(3)_c x SU(2)<em>L x U(1)<em>Y of the Yukawa-Free Standard Model: Gauge Fields, Chiral Matter and One Doublet</em></em> (simplified)</h1>
+<p>----&gt; <a href="../articles_physics/the-symmetry-group-su-3-c-x-su-2-l-x-u-1-y-of-the-yukawa-free-standard-model-gauge-fields-chiral-matter-and-one-doublet.html">Full version of this article</a></p>
+
+
+<p><strong>Claim.</strong> The gauge group is $\mathrm{SU}(3)_c\times\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$ with Standard Model representations and one scalar doublet; all anomalies cancel generation by generation.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<ol>
+<li><strong>Gauge fields.</strong> Eight gluons, three weak bosons, one hypercharge boson.</li>
+<li><strong>Fermion reps.</strong> Left doublets and right singlets with hypercharges $\frac16,\frac23,-\frac13,-\frac12,-1$.</li>
+<li><strong>Scalar.</strong> One doublet with $Y_H=\frac12$; $Q=T_3+Y$.</li>
+<li><strong>Breaking.</strong> $\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y\to\mathrm{U}(1)_{\mathrm{em}}$; colour unbroken.</li>
+<li><strong>Anomalies.</strong> All sums vanish per generation; $12$ weak doublets make the Witten anomaly absent.</li>
+<li><strong>Yukawa zero.</strong> Representations and anomalies are unchanged by $Y^u=Y^d=Y^e=0$.</li>
+</ol>
+<h2 id="preserved-numbers-and-qualifications">Preserved Numbers and Qualifications</h2>
+<p>The covariant derivative contains $g_sT^AG^A_\mu+g\tau^aW^a_\mu/2+g_{\mathrm Y}YB_\mu$. Photon and eight gluons are massless after breaking; $W^\pm$ and $Z$ are massive. Five parameters remain.</p>
+<h2 id="the-main-equation">The Main Equation</h2>
+<p>$$
+\boxed{\;
+\mathcal G=\mathrm{SU}(3)_c\times\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y,\qquad
+D_\mu=\partial_\mu-ig_sT^AG^A_\mu-ig\frac{\tau^a}{2}W^a_\mu-ig_{\mathrm Y}YB_\mu.\;}
+$$</p>
+<h2 id="additional-review-points">Additional Review Points</h2>
+<ul>
+<li>The gauge bosons are the adjoints: eight gluons $(8,1,0)$, three weak bosons $(1,3,0)$ and one hypercharge boson $(1,1,0)$, all massless before breaking.</li>
+<li>The electroweak subgroup breaks to the electromagnetic $\mathrm{U}(1)_{\mathrm{em}}$ generated by $Q=T_3+Y$, with $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$.</li>
+<li>The hypercharge assignments satisfy $Y(Q_L)=1/6$, $Y(u_R)=2/3$, $Y(d_R)=-1/3$, $Y(L_L)=-1/2$, $Y(e_R)=-1$ and $Y(H)=1/2$.</li>
+<li>Local anomalies cancel generation by generation and the Witten global anomaly is absent with twelve $\mathrm{SU}(2)_L$ doublets counting colour.</li>
+</ul>
+<h2 id="key-checks-and-limits">Key Checks and Limits</h2>
+<p><strong>Derivation snapshot.</strong> Fix $\mathrm{SU}(3)_c$ with eight generators $T^A=\lambda^A/2$ normalised by $\mathrm{Tr}(T^AT^B)=\tfrac12\delta^{AB}$. Fix $\mathrm{SU}(2)_L$ with generators $\tau^a/2$ acting only on left-handed doublets and $\mathrm{U}(1)_Y$ with generator $Y$. Assign the three chiral generations to $Q_L\sim(3,2,1/6)$, $u_R\sim(3,1,2/3)$, $d_R\sim(3,1,-1/3)$, $L_L\sim(1,2,-1/2)$ and $e_R\sim(1,1,-1)$; assign $H\sim(1,2,1/2)$. Form the covariant derivative $D_\mu=\partial_\mu-ig_sT^AG^A_\mu-ig\tau^aW^a_\mu/2-ig_{\mathrm Y}YB_\mu$ and verify gauge invariance of every allowed kinetic term. Check anomaly cancellation generation by generation; the content is unchanged from the Standard Model so the local anomalies cancel.</p>
+<p><strong>Counting check.</strong> No parameter of the symmetry group is continuous beyond the three gauge couplings; the group and representations are discrete data fixed by the Standard Model. The fields are twelve gauge bosons, $45$ massless Weyl components and one complex scalar doublet; all Yukawa matrices vanish.</p>
+<p><strong>Limit check.</strong> Setting $g_s=0$ removes the colour group and gluons, leaving the electroweak group with three generations and one doublet. Deleting the fermions gives Bosonic Electroweak with the same electroweak group, four connections and one doublet. Adding right-handed neutrinos or other matter would change the representation list and the anomaly arithmetic.</p>
+<p><strong>Consistency check.</strong> Verify the dimensions of the adjoints: $8+3+1=12$ gauge connections. Verify $Q=T_3+Y$ with $Y_H=1/2$ gives $Q(H^+)=1$ and $Q(H^0)=0$. Verify the anomaly coefficients per generation equal those of the Standard Model and sum to zero over three generations. Verify that $D_\mu$ has one term for each gauge factor with canonical sign $-i$ and generator normalisation.</p>
+<p><strong>Place in the category.</strong> This simplified account keeps the claim, the main equation, the load-bearing facts and the limits; the full article supplies the detailed derivation, the consistency audit, the internal links and the convention notes.</p>
+<h2 id="why-this-article-is-longer-than-a-bare-definition">Why This Article Is Longer Than a Bare Definition</h2>
+<p>The full article defines every symbol, writes the expanded equations and vertices, separates the classical density from the promoted quantum action where relevant, and states the parameter ledger, the sign conventions and the limits that connect this slot to the parent Standard Model and to the neighbouring categories. The simplified version keeps those load-bearing facts and compresses the derivation; it does not introduce a different convention.</p>
+<p><strong>Parent and neighbour check.</strong> Gauge group: adjoint content and chiral representations — $\mathrm{SU}(3)_c\times\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$ with twelve connections and standard matter reps. Restoring Yukawa couplings gives the Standard Model parent with massive fermions; deleting fields or interactions gives the QCD+QED, Bosonic Electroweak, Yukawa-free Electroweak or Free Layer boundary described above. The massless chiral fermions remain unless explicitly deleted, so the gauge beta functions keep their fermion-loop contributions whenever the corresponding gauge group and matter are present.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<p>The gauge group is the Standard Model product. Fermions carry Standard Model representations. One scalar doublet carries hypercharge one half. Anomalies cancel per generation. Electroweak breaking leaves colour and electromagnetism unbroken.</p>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>Standard Model gauge group and chiral representations with one scalar doublet and all Yukawa matrices set to zero.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<p>The explicit generator algebra and anomaly-sum arithmetic.</p>
+<p>The full article lists the quantum numbers of every field, the generator normalisations and the anomaly arithmetic in detail.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

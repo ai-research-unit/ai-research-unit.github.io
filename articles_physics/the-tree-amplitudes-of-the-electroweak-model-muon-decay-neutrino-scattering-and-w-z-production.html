@@ -73,7 +73,7 @@
       <div class="article-body">
         <h1 id="the-tree-amplitudes-of-the-electroweak-model-muon-decay-neutrino-scattering-and-math0-production"><strong>The Tree Amplitudes of the Electroweak Model: Muon Decay, Neutrino Scattering and $W/Z$ Production</strong></h1>
 <p>----&gt; <a href="../articles_physics_simplified/the-tree-amplitudes-of-the-electroweak-model-muon-decay-neutrino-scattering-and-w-z-production_simplified.html">Simplified version of this article</a></p>
-<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 
 <p>We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives. Quark sums carry the colour multiplicity three; colour is not gauged in this category.</p>
 <h2 id="introduction">Introduction</h2>
@@ -81,14 +81,14 @@
 <p><strong>The answer.</strong></p>
 <p>$$
 \boxed{\;
-\mathcal M(\mu^-\to e^-\bar\nu_e\nu_\mu)=\frac{g^2}{2M_W^2}(\bar e\gamma^\mu P_L\mu)(\bar\nu_\mu\gamma_\mu P_L\nu_e)\ \xrightarrow{q^2\ll M_W^2}\ 4\frac{G_F}{\sqrt2}(\bar e\gamma^\mu P_L\mu)(\bar\nu_\mu\gamma_\mu P_L\nu_e);
+\mathcal M(\mu^-\to e^-\bar\nu_e\nu_\mu)=\frac{g^2}{2M_W^2}\sum_\mu\varepsilon_\mu(\bar e\mathbf{g}_\mu P_L\mu)(\bar\nu_\mu\mathbf{g}_\mu P_L\nu_e)\ \xrightarrow{q^2\ll M_W^2}\ 4\frac{G_F}{\sqrt2}\sum_\mu\varepsilon_\mu(\bar e\mathbf{g}_\mu P_L\mu)(\bar\nu_\mu\mathbf{g}_\mu P_L\nu_e);
 \;}
 $$</p>
 <p>with $G_F/\sqrt2=g^2/(8M_W^2)$; the $Z$ and $W$ exchange amplitudes for neutrino scattering and Drell–Yan production follow by crossing.</p>
 <h2 id="muon-decay">Muon Decay</h2>
 <p>The muon decay amplitude is the $t$-channel $W$ exchange</p>
 <p>$$
-\mathcal M=-\frac{g^2}{2}\big(\bar\nu_\mu\gamma^\mu P_L\mu\big)\frac{1}{q^2-M_W^2}\big(\bar e\gamma_\mu P_L\nu_e\big),
+\mathcal M=-\frac{g^2}{2}\sum_\mu\varepsilon_\mu\big(\bar\nu_\mu\mathbf{g}_\mu P_L\mu\big)\frac{1}{q^2-M_W^2}\big(\bar e\mathbf{g}_\mu P_L\nu_e\big),
 $$</p>
 <p>with $q=p_\mu-p_{\nu_\mu}$. For $q^2\ll M_W^2$ the propagator becomes $-1/M_W^2$ and the amplitude is the Fermi contact term with $4G_F/\sqrt2$. Squaring and integrating over three-body phase space gives</p>
 <p>$$
@@ -98,7 +98,7 @@ $$</p>
 <h2 id="neutrino-scattering">Neutrino Scattering</h2>
 <p>For $\nu_\mu e\to\nu_\mu e$ the tree amplitude is $Z$ exchange in the $t$ channel:</p>
 <p>$$
-\mathcal M_Z=\frac{g^2}{\cos^2\theta_W}\big(\bar\nu_\mu\gamma^\mu\tfrac12P_L\nu_\mu\big)\frac{1}{q^2-M_Z^2}\big(\bar e\gamma_\mu(g_V^e-g_A^e\gamma_5)e\big),
+\mathcal M_Z=\frac{g^2}{\cos^2\theta_W}\sum_\mu\varepsilon_\mu\big(\bar\nu_\mu\mathbf{g}_\mu\tfrac12P_L\nu_\mu\big)\frac{1}{q^2-M_Z^2}\big(\bar e\mathbf{g}_\mu(g_V^e-g_A^e\mathsf{V}_{\mathrm{vol}})e\big),
 $$</p>
 <p>with $g_V^e=-\tfrac12+2s_W^2$ and $g_A^e=-\tfrac12$. In the local limit $q^2\ll M_Z^2$ this becomes $4G_F/\sqrt2$ times the current product. For $\nu_e e$ there is an additional $t$-channel $W$ exchange; for $\bar\nu$ the sign of the axial coupling flips.</p>
 <p>Neutrino–quark scattering has the same structure with quark currents summed over colour multiplicity three. For $\nu_\mu q\to\nu_\mu q$ the $Z$ amplitude multiplies by the quark charge and isospin factors; for $\nu_\mu\bar q$ the axial sign reverses. The amplitude for charged-current $\nu_\mu d\to\mu^-u$ uses $g/\sqrt2$ and $V_{ud}$; its rate carries the factor three from the three quark copies. There is no colour exchange and no QCD correction at tree level.</p>
@@ -106,7 +106,7 @@ $$</p>
 <p>In $f\bar f\to W^+\to f'\bar f''$ the $s$-channel $W$ amplitude is</p>
 <p>$$
 \mathcal M(q\bar q\to W^+\to\ell^+\nu)
-=\frac{g^2}{2}V_{qq'}\big(\bar v_q\gamma^\mu P_L u_{q'}\big)\frac{1}{s-M_W^2}\big(\bar u_\ell\gamma_\mu P_L v_\nu\big)
+=\frac{g^2}{2}V_{qq'}\sum_\mu\varepsilon_\mu\big(\bar v_q\mathbf{g}_\mu P_L u_{q'}\big)\frac{1}{s-M_W^2}\big(\bar u_\ell\mathbf{g}_\mu P_L v_\nu\big)
 $$</p>
 <p>with the propagator's numerator $-i(g_{\mu\nu}-q_\mu q_\nu/M_W^2)$; the longitudinal term vanishes when contracted with the conserved massless fermion currents. The quark colour sum multiplies the cross section by three. In $f\bar f\to Z\to f'\bar f'$ the $Z$ amplitude uses $g_V,g_A$ for both currents and the same colour factor for quarks.</p>
 <p>The process $e^+e^-\to W^+W^-$ is $s$-channel photon and $Z$ exchange plus $t$-channel neutrino exchange. The individual graphs grow with energy, and only the sum including the $WW\gamma$ and $WWZ$ triple vertices is unitary. The tree-level cross section scales as $\sigma\sim\pi\alpha^2/(s s_W^4)$ times a function of the velocity; the exact tree-level expression is the benchmark for the electroweak precision tests of <a href="the-electroweak-precision-fit-three-inputs-the-observables-and-the-constraint-on-new-content.html">the precision-fit article</a>.</p>
@@ -115,7 +115,7 @@ $$</p>
 <p>The central relation of the article is</p>
 <p>$$
 \boxed{\;
-\mathcal M(\mu^-\to e^-\bar\nu_e\nu_\mu)=\frac{g^2}{2M_W^2}(\bar e\gamma^\mu P_L\mu)(\bar\nu_\mu\gamma_\mu P_L\nu_e)\ \xrightarrow{q^2\ll M_W^2}\ 4\frac{G_F}{\sqrt2}(\bar e\gamma^\mu P_L\mu)(\bar\nu_\mu\gamma_\mu P_L\nu_e);
+\mathcal M(\mu^-\to e^-\bar\nu_e\nu_\mu)=\frac{g^2}{2M_W^2}\sum_\mu\varepsilon_\mu(\bar e\mathbf{g}_\mu P_L\mu)(\bar\nu_\mu\mathbf{g}_\mu P_L\nu_e)\ \xrightarrow{q^2\ll M_W^2}\ 4\frac{G_F}{\sqrt2}\sum_\mu\varepsilon_\mu(\bar e\mathbf{g}_\mu P_L\mu)(\bar\nu_\mu\mathbf{g}_\mu P_L\nu_e);
 \;}
 $$</p>
 <p>The conventions are those fixed at the head of the category: the gauge group is $\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$ with four connections $W^1,W^2,W^3,B$; the fermion list is twelve species with colour entering only as multiplicity three on every quark line; the scalar is one complex doublet $H$ with $Y_H=1/2$; and the truncation is dimension four. No colour connection is present, so no colour generator can be contracted and no colour vertex exists. Every equation below is dimensionless in the Original Planck Units, and every quark sum carries the explicit factor three.</p>
