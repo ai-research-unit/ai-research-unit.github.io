@@ -94,7 +94,7 @@ Dropping the conditioning can only increase entropy, so each term is at most $H(
 <p><em>The $k$-fold and fractional forms.</em> The $k$-fold version is the standard strengthened Shearer inequality; it follows by applying the basic inequality to several copies and using submodularity, or directly from the fractional cover version. For the fractional form, a nonnegative weighting $w_F$ with $\sum_{F\ni i}w_F\ge1$ gives $H(X)\le\sum_Fw_FH(X_F)$; the $k$-fold form is the special case of equal weights $1/k$. The submodularity identity used in the proof is
 $$
 H(X_A)+H(X_B)-H(X_{A\cup B})-H(X_{A\cap B})
- =I(X_{A\setminus B}:X_{B\setminus A}\mid X_{A\cap B})\ge0. \qquad\square
+ =I(X_{A\setminus B}:X_{B\setminus A}\mid X_{A\cap B})\ge0.
 $$</p>
 <p><strong>Equality when the cover is a partition.</strong> If $\mathcal F$ is a partition of $\{1,\dots,m\}$ into disjoint sets, then
 $$
@@ -157,7 +157,7 @@ This is a valid Shearer bound, but it is slightly weaker than Kahn's sharp const
 $$
 \log_2i(G)\le\frac{n}{2d}\log_2(2^{d+1}-1).
 $$
-The equality case is $G=K_{d,d}$ (or a disjoint union of copies), where $i(K_{d,d})=2^{d+1}-1$ and the exponent is $n/(2d)=1$ for one copy. $\square$</p>
+The equality case is $G=K_{d,d}$ (or a disjoint union of copies), where $i(K_{d,d})=2^{d+1}-1$ and the exponent is $n/(2d)=1$ for one copy.</p>
 <p><strong>Graph/covering hypotheses.</strong> The statement is for finite $d$-regular graphs with $d\ge1$; no planarity, bipartiteness or expansion hypothesis is needed. The bound is sometimes stated for bipartite $d$-regular graphs, where the sharp fractional cover is easiest; the general $d$-regular form follows by the entropy method under the same regularity hypothesis. The entropy family must cover every vertex coordinate; sets with zero coverage would leave a free bit and violate Shearer.</p>
 <h2 id="worked-checks">Worked Checks</h2>
 <ol>

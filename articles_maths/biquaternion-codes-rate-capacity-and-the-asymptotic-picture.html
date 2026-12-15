@@ -103,7 +103,7 @@ Asymptotically, for $d=\delta n$ with $0&lt;\delta&lt;1$,
 $$
 R\le1-H_2\!\left(\frac{\delta}{2}\right)+o(1).
 $$</p>
-<p><em>Proof.</em> The Hamming balls of radius $t$ around distinct codewords are disjoint: if a word lay in two balls, the two codewords would be at distance at most $2t\le d-1$, contradicting minimum distance $d$. Each ball has $\sum_{i=0}^t\binom ni$ words, and the ambient space has $2^n$ words. The asymptotic statement uses $\frac1n\log_2\sum_{i=0}^{t}\binom ni\to H_2(t/n)$ for $t/n=\delta/2+o(1)$. $\square$</p>
+<p><em>Proof.</em> The Hamming balls of radius $t$ around distinct codewords are disjoint: if a word lay in two balls, the two codewords would be at distance at most $2t\le d-1$, contradicting minimum distance $d$. Each ball has $\sum_{i=0}^t\binom ni$ words, and the ambient space has $2^n$ words. The asymptotic statement uses $\frac1n\log_2\sum_{i=0}^{t}\binom ni\to H_2(t/n)$ for $t/n=\delta/2+o(1)$.</p>
 <p><strong>Theorem (Singleton bound).</strong> Let $\mathcal C$ be an $(n,M,d)$ code over an alphabet of size $q$. Then
 $$
 M\le q^{\,n-d+1},
@@ -112,7 +112,7 @@ so for binary codes
 $$
 R\le1-\delta+\frac1n.
 $$</p>
-<p><em>Proof.</em> Puncture (delete) any $d-1$ coordinates. If two distinct codewords became equal after puncturing, they could differ only in the deleted $d-1$ positions, so their Hamming distance would be at most $d-1$, contradicting minimum distance $d$. Thus the punctured code has $M$ distinct words of length $n-d+1$ over $q$ symbols. $\square$</p>
+<p><em>Proof.</em> Puncture (delete) any $d-1$ coordinates. If two distinct codewords became equal after puncturing, they could differ only in the deleted $d-1$ positions, so their Hamming distance would be at most $d-1$, contradicting minimum distance $d$. Thus the punctured code has $M$ distinct words of length $n-d+1$ over $q$ symbols.</p>
 <p><strong>Theorem (Gilbert–Varshamov bound).</strong> If $d\ge2$ and
 $$
 \sum_{i=0}^{d-1}\binom ni&lt;2^n,
@@ -129,7 +129,7 @@ $$</p>
 $$
 2^n\le M\sum_{i=0}^{d-1}\binom ni,
 $$
-which yields the displayed lower bound. $\square$</p>
+which yields the displayed lower bound.</p>
 <p><strong>Remark on the constants.</strong> The Hamming bound is an upper bound (sphere-packing), the Singleton bound is an upper bound (puncturing), and Gilbert–Varshamov is a lower bound (greedy existence). They do not coincide in general; the exact tradeoff between $R$ and $\delta$ is the content of coding theory beyond these bounds.</p>
 <h2 id="small-numerical-checks">Small Numerical Checks</h2>
 <ol>
@@ -171,7 +171,7 @@ $$
 C_{\mathrm{BSC}}=1-H_2(p)\quad\text{bits per use}.
 $$
 At $p=0$, $C=1$; at $p=1/2$, $C=0$; at $p=1$, $C=1$ (the channel is deterministic in the complement); at $p=0.1$, $C\approx1-0.468996=0.531004$ bits; at $p=1/4$, $C\approx1-0.811278=0.188722$ bits.</p>
-<p><strong>Proof of the BSC formula.</strong> For uniform input, $H(X)=1$ and $H(Y|X)=H_2(p)$ because given $X$ the output is $X$ with probability $1-p$ and $1-X$ with probability $p$; hence $I(X:Y)=1-H_2(p)$. For nonuniform input the output is a binary channel whose conditional entropies are still $H_2(p)$ (each row is a permutation of $(1-p,p)$), so $H(Y|X)=H_2(p)$ and $I(X:Y)=H(Y)-H_2(p)\le1-H_2(p)$, with equality at uniform input. $\square$</p>
+<p><strong>Proof of the BSC formula.</strong> For uniform input, $H(X)=1$ and $H(Y|X)=H_2(p)$ because given $X$ the output is $X$ with probability $1-p$ and $1-X$ with probability $p$; hence $I(X:Y)=1-H_2(p)$. For nonuniform input the output is a binary channel whose conditional entropies are still $H_2(p)$ (each row is a permutation of $(1-p,p)$), so $H(Y|X)=H_2(p)$ and $I(X:Y)=H(Y)-H_2(p)\le1-H_2(p)$, with equality at uniform input.</p>
 <h2 id="the-biquaternion-classical-quantum-layer">The Biquaternion Classical-Quantum Layer</h2>
 <p><strong>Definition (classical-quantum channel).</strong> A <strong>classical-quantum (cq) channel</strong> with classical input $x\in\mathcal X$ is a map
 $$

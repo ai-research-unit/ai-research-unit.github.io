@@ -138,7 +138,7 @@ On a common eigenvector with eigenvalues $(s_1,s_2,s_3)\in\{\pm1\}^3$, one has $
 $$
 \frac14\bigl(1+t_1+t_2+t_3\bigr).
 $$
-If $\epsilon_1\epsilon_2\epsilon_3=+1$, the four possible $(t_1,t_2,t_3)$ are $(1,1,1)$ and the three permutations of $(1,-1,-1)$; the four eigenvalues are $1,0,0,0$. If $\epsilon_1\epsilon_2\epsilon_3=-1$, they are the three permutations of $(-1,1,1)$ and $(-1,-1,-1)$; the eigenvalues are $-1/2,1/2,1/2,1/2$. $\square$</p>
+If $\epsilon_1\epsilon_2\epsilon_3=+1$, the four possible $(t_1,t_2,t_3)$ are $(1,1,1)$ and the three permutations of $(1,-1,-1)$; the four eigenvalues are $1,0,0,0$. If $\epsilon_1\epsilon_2\epsilon_3=-1$, they are the three permutations of $(-1,1,1)$ and $(-1,-1,-1)$; the eigenvalues are $-1/2,1/2,1/2,1/2$.</p>
 <p><strong>Corollary (the four Bell idempotents).</strong> The four positive sign triples
 $$
 (+,+,+),\quad (+,-,-),\quad (-,+,-),\quad (-,-,+)
@@ -179,7 +179,7 @@ $$
 $$</p>
 <p><em>Proof.</em> Complete positivity of the partial trace follows from its Kraus form; applying it to the rank-one idempotents of a complete family shows positivity. The normalization is
 $$
-2\,\mathrm{Sc}(\tilde\rho_A)=4\,\mathrm{Sc}(\tilde\rho)=1. \qquad\square
+2\,\mathrm{Sc}(\tilde\rho_A)=4\,\mathrm{Sc}(\tilde\rho)=1.
 $$</p>
 <p><strong>Corner form.</strong> For a product Peirce family $\{\widetilde\Pi_{\mathrm{id},k}\otimes\widetilde\Pi_{\mathrm{id},l}\}$, the reduction is
 $$
@@ -202,7 +202,7 @@ $$
 S(\tilde\rho_A)=h_{\mathrm{nat}}\!\left(\frac{1+\sqrt{1-C^2}}{2}\right).
 $$
 The same formula holds for $\tilde\rho_B$.</p>
-<p><em>Proof.</em> The reduced density matrices have the same nonzero eigenvalues, and the two eigenvalues sum to $1$ with product $\det\tilde\rho_A=|\det c|^2=C^2/4$. Thus $\lambda_\pm$ are the roots of $\lambda^2-\lambda+C^2/4=0$, giving the display. $\square$</p>
+<p><em>Proof.</em> The reduced density matrices have the same nonzero eigenvalues, and the two eigenvalues sum to $1$ with product $\det\tilde\rho_A=|\det c|^2=C^2/4$. Thus $\lambda_\pm$ are the roots of $\lambda^2-\lambda+C^2/4=0$, giving the display.</p>
 <p><strong>Proposition (entanglement is correlation).</strong> For a pure two-qubit state $\tilde\rho_{AB}$,
 $$
 S(\tilde\rho_A)=S(\tilde\rho_B)=\frac12 I(A:B),
@@ -210,7 +210,7 @@ S(\tilde\rho_A)=S(\tilde\rho_B)=\frac12 I(A:B),
 S(\tilde\rho_{AB})=0.
 $$
 The mutual information is therefore twice the entropic entanglement.</p>
-<p><em>Proof.</em> The total state is pure, so $S(AB)=0$; hence $I(A:B)=S(A)+S(B)=2S(A)$. $\square$</p>
+<p><em>Proof.</em> The total state is pure, so $S(AB)=0$; hence $I(A:B)=S(A)+S(B)=2S(A)$.</p>
 <h2 id="worked-checks">Worked Checks</h2>
 <ol>
 <li><strong>Bell idempotent.</strong> For $\widetilde\Pi_{\mathrm{id},\epsilon}$ with $\epsilon_1\epsilon_2\epsilon_3=1$, the coefficient matrix in the computational basis is unitary up to scale, so $|\det c|=1/2$ and $C=1$. The reductions are $e_t/2$, with $S(\tilde\rho_A)=\ln2$ nats. Hence $S(AB)=0$, $I(A:B)=2\ln2$ nats, and $S(A|B)=-\ln2$ nats.</li>

@@ -87,12 +87,12 @@ the operator norm is $\lVert A\rVert_2\lVert B\rVert_2$, and every Schatten norm
 $$
 T_{A,B}=(V_B^{\mathsf T}\otimes U_A)\,(\Sigma_B\otimes\Sigma_A)\,(U_B^{\mathsf T}\otimes V_A)^{*} .
 $$</p>
-<p><em>Proof.</em> $B^{\mathsf T}=\overline{V_B}\Sigma_BU_B^{\mathsf T}$, and $(U_B^{\mathsf T})^{-1}=V_B^{\mathsf T}$ because $U_B$ is unitary. The outer factors are unitary, being Kronecker products of unitary matrices, and the middle factor is diagonal because both factors are. $\square$</p>
+<p><em>Proof.</em> $B^{\mathsf T}=\overline{V_B}\Sigma_BU_B^{\mathsf T}$, and $(U_B^{\mathsf T})^{-1}=V_B^{\mathsf T}$ because $U_B$ is unitary. The outer factors are unitary, being Kronecker products of unitary matrices, and the middle factor is diagonal because both factors are.</p>
 <p><strong>Corollary.</strong> The singular values of $T_{A,B}$ are $\sigma_i(A)\sigma_j(B)$ with multiplicity one each, and
 $$
 \operatorname{rank}T_{A,B}=\operatorname{rank}A\operatorname{rank}B,\qquad \lVert T_{A,B}\rVert_2=\lVert A\rVert_2\lVert B\rVert_2 .
 $$</p>
-<p><em>Proof.</em> The diagonal of $\Sigma_B\otimes\Sigma_A$ consists of the products, in the order of the Kronecker product. The rank is the number of nonzero products, which is the product of the numbers of nonzero factors. $\square$</p>
+<p><em>Proof.</em> The diagonal of $\Sigma_B\otimes\Sigma_A$ consists of the products, in the order of the Kronecker product. The rank is the number of nonzero products, which is the product of the numbers of nonzero factors.</p>
 <p><strong>The factorisation is rank one in the table.</strong> Arrange the $n^2$ singular values as an $n\times n$ table with entry $\sigma_i(A)\sigma_j(B)$. The table has rank one as a matrix. This is the statement that the biquaternion SVD could not make: four numbers, but four numbers of the form $x_iy_j$.</p>
 <p><strong>Schatten norms.</strong> For every $p\in[1,\infty]$,
 $$
@@ -112,7 +112,7 @@ the modulus of a product is the product of the moduli. The unitary part of the p
 <h2 id="the-degenerate-cases">The Degenerate Cases</h2>
 <p><strong>A singular factor.</strong> If $\operatorname{rank}A=r$ and $\operatorname{rank}B=s$, then $T_{A,B}$ has rank $rs$ and kernel of dimension $n^2-rs$. The image is $AM_nB=\{AXB\}$, which is spanned by the $rs$ products of the chosen bases of the row and column spaces.</p>
 <p><strong>A vanishing factor.</strong> $T_{A,B}=0$ exactly when $A=0$ or $B=0$.</p>
-<p><em>Proof.</em> $T_{A,B}(E_{kl})=A_{ik}B_{lj}$ entrywise, so all these vanish for all $i,j,k,l$ only if every product $A_{ik}B_{lj}$ vanishes. If $A\neq0$ some $A_{ik}\neq0$, and then all $B_{lj}=0$. $\square$</p>
+<p><em>Proof.</em> $T_{A,B}(E_{kl})=A_{ik}B_{lj}$ entrywise, so all these vanish for all $i,j,k,l$ only if every product $A_{ik}B_{lj}$ vanishes. If $A\neq0$ some $A_{ik}\neq0$, and then all $B_{lj}=0$.</p>
 <p><strong>The condition number.</strong> For invertible $A,B$,
 $$
 \kappa(T_{A,B})=\kappa(A)\kappa(B),
@@ -148,7 +148,7 @@ the ratio of the largest to the smallest product being the product of the ratios
 <p><strong>The reading.</strong> The singular value picture is the eigenvalue picture with the signs forgotten, and for the two-sided family the signs are the signs of the two parameters, one per factor.</p>
 <h3 id="the-rank">The Rank</h3>
 <p><strong>Proposition.</strong> $\operatorname{rank}T_{A,B}=\operatorname{rank}(A)\operatorname{rank}(B)$.</p>
-<p><em>Proof.</em> $T_{A,B}=B^{\mathsf T}\otimes A$, and the rank of a Kronecker product is the product of the ranks. $\square$</p>
+<p><em>Proof.</em> $T_{A,B}=B^{\mathsf T}\otimes A$, and the rank of a Kronecker product is the product of the ranks.</p>
 <p><strong>The reading.</strong> The rank is the number of nonzero singular values, and it is multiplicative. A rank-one parameter gives a rank-$n$ operator, not a rank-one operator.</p>
 <h2 id="summary">Summary</h2>
 <p>A product has singular values $\sigma_i(A)\sigma_j(B)$, arranged as a rank-one $n\times n$ table. Its rank is the product of the ranks, its operator norm the product of the norms, and every Schatten norm is multiplicative. The modulus of a product is the product of the moduli. A general endomorphism is a sum of products and has no product formula for its singular values. At $n=2$ the four singular values form a $2\times2$ table, and that is the structure the $4\times4$ reading hid.</p>

@@ -114,26 +114,26 @@ $$</p>
 </tbody>
 </table></div>
 <p><strong>Proposition.</strong> $FT_{A,B}F=T_{B^{\mathsf T},A^{\mathsf T}}$.</p>
-<p><em>Proof.</em> $(FT_{A,B}FX)_{ij}$ is the $(i,j)$ entry of $(AX^{\mathsf T}B)^{\mathsf T}$, which is $(B^{\mathsf T}XA^{\mathsf T})_{ij}$. $\square$</p>
+<p><em>Proof.</em> $(FT_{A,B}FX)_{ij}$ is the $(i,j)$ entry of $(AX^{\mathsf T}B)^{\mathsf T}$, which is $(B^{\mathsf T}XA^{\mathsf T})_{ij}$.</p>
 <p><strong>The reading.</strong> The bilinear transpose $T\mapsto T^{\mathsf T}$ never moves a parameter from one slot to the other. Conjugation by $F$ always does. The two agree only when $A$ and $B$ are symmetric and equal, in which case both fix $T_{A,A}$.</p>
 <p><strong>The adjoint pair.</strong> $F$ is self-adjoint and unitary for the Hilbert–Schmidt form, so $FTF$ is unitarily equivalent to $T$. Conjugation by $F$ is therefore an automorphism of the operator algebra of order two, and it is the outer symmetry that the one-sided families lack.</p>
 <h2 id="exchanging-the-sides">Exchanging the Sides</h2>
 <p><strong>Proposition (the operator does it).</strong> $FL_AF=R_{A^{\mathsf T}}$ and $FR_BF=L_{B^{\mathsf T}}$.</p>
-<p><em>Proof.</em> The first is the case $B=\mathrm I$ of the formula above: $FT_{A,\mathrm I}F=T_{\mathrm I,A^{\mathsf T}}=R_{A^{\mathsf T}}$. The second follows by applying the first to $F^2=\mathrm I$. $\square$</p>
+<p><em>Proof.</em> The first is the case $B=\mathrm I$ of the formula above: $FT_{A,\mathrm I}F=T_{\mathrm I,A^{\mathsf T}}=R_{A^{\mathsf T}}$. The second follows by applying the first to $F^2=\mathrm I$.</p>
 <p><strong>Proposition (no element of the algebra does it).</strong> There is no $D\in M_n$ with $DR_AD^{-1}=L_A$ for all $A$, unless $n=1$.</p>
-<p><em>Proof.</em> The identity reads $DXA=ADX$ for all $X$. At $X=\mathrm I$ it gives $DA=AD$; substituting back gives $(DX)A=A(DX)$ for every $X$, so $DX$ is central for every $X$, hence $D$ is scalar. A scalar gives $R_A=L_A$, false. $\square$</p>
+<p><em>Proof.</em> The identity reads $DXA=ADX$ for all $X$. At $X=\mathrm I$ it gives $DA=AD$; substituting back gives $(DX)A=A(DX)$ for every $X$, so $DX$ is central for every $X$, hence $D$ is scalar. A scalar gives $R_A=L_A$, false.</p>
 <p><strong>Proposition (no single product does it).</strong> There is no pair $(P,Q)$ with $T_{P,Q}L_AT_{P,Q}^{-1}=L_A$ for all $A$.</p>
-<p><em>Proof.</em> $T_{P,Q}L_AT_{Q^{-1},P^{-1}}=T_{PAQ,Q^{-1}P^{-1}}$, which equals $L_A$ only if $Q^{-1}P^{-1}=\mathrm I$ and $PAQ=A$ for all $A$. The first gives $PQ=\mathrm I$; the second then forces $P$ and $Q$ to be scalars, and again $R_A=L_A$. $\square$</p>
+<p><em>Proof.</em> $T_{P,Q}L_AT_{Q^{-1},P^{-1}}=T_{PAQ,Q^{-1}P^{-1}}$, which equals $L_A$ only if $Q^{-1}P^{-1}=\mathrm I$ and $PAQ=A$ for all $A$. The first gives $PQ=\mathrm I$; the second then forces $P$ and $Q$ to be scalars, and again $R_A=L_A$.</p>
 <p><strong>The moral.</strong> The exchange is a genuinely operator-level symmetry. It is not inner, at any $n\ge2$. At $n=2$ it has a familiar matrix because the transpose of the coefficient frame is the quaternion conjugation, which the biquaternion series already wrote down; the existence of that matrix is not an accident of small $n$, but its interpretation as an element of the algebra is.</p>
 <h2 id="the-flip-is-outside-the-one-sided-span">The Flip Is Outside the One-Sided Span</h2>
 <p><strong>Proposition.</strong> $F\notin\operatorname{span}\{L_A,R_B\}$ for $n\ge2$.</p>
-<p><em>Proof.</em> Suppose $F=L_A+R_B$, so $X^{\mathsf T}=AX+XB$ for all $X$. At $X=\mathrm I$ this gives $A+B=\mathrm I$. At $X=E_{ij}$ the $(k,l)$ entry is $\delta_{ki}\delta_{lj}$ on the left and $A_{ki}\delta_{lj}+\delta_{ki}B_{lj}$ on the right. Taking $k=i$ and $l=j$ gives $A_{ii}+B_{jj}=1$. Taking $k=i$ and $l\neq j$ gives $B_{lj}=0$, so $B$ is diagonal; taking $k\neq i$ and $l=j$ gives $A_{ki}=0$, so $A$ is diagonal. Then $A_{ii}+B_{jj}=1$ for all $i,j$, so $B_{jj}$ is independent of $j$ and $A_{ii}$ is independent of $i$: both are scalars with $\alpha+\beta=1$. But then $X^{\mathsf T}=\alpha X+\beta X=X$, false for $n\ge2$. $\square$</p>
+<p><em>Proof.</em> Suppose $F=L_A+R_B$, so $X^{\mathsf T}=AX+XB$ for all $X$. At $X=\mathrm I$ this gives $A+B=\mathrm I$. At $X=E_{ij}$ the $(k,l)$ entry is $\delta_{ki}\delta_{lj}$ on the left and $A_{ki}\delta_{lj}+\delta_{ki}B_{lj}$ on the right. Taking $k=i$ and $l=j$ gives $A_{ii}+B_{jj}=1$. Taking $k=i$ and $l\neq j$ gives $B_{lj}=0$, so $B$ is diagonal; taking $k\neq i$ and $l=j$ gives $A_{ki}=0$, so $A$ is diagonal. Then $A_{ii}+B_{jj}=1$ for all $i,j$, so $B_{jj}$ is independent of $j$ and $A_{ii}$ is independent of $i$: both are scalars with $\alpha+\beta=1$. But then $X^{\mathsf T}=\alpha X+\beta X=X$, false for $n\ge2$.</p>
 <p><strong>The length.</strong> $F=\sum_{ij}E_{ij}\otimes E_{ji}$, a sum of $n^2$ products, so $\ell(F)\le n^2$. The value of the length is computed in <em>The Length and the Two Ranks on $M_n(\mathbb{C})$</em>; what matters here is that it is at least two, since $F$ is not a product.</p>
 <p><strong>The orthogonal direction.</strong> $F$ has both a symmetric part and an antisymmetric part under the transpose of the operator space, namely $F$ itself and the map $X\mapsto-X^{\mathsf T}$ on one half. It is therefore not orthogonal to the one-sided span in a trivial way; its distance to the span is the quantity measured in the finite check below.</p>
 <h2 id="the-group-generated">The Group Generated</h2>
 <p><strong>The two actions.</strong> For $G,H$ invertible let $\digamma_{\mathrm{tsd},G,H}$ be conjugation by $L_GR_{H^{-1}}$, the operator $T\mapsto L_GR_{H^{-1}}\,T\,R_HL_{G^{-1}}$. This is an algebra automorphism of $\operatorname{End}(M_n)$, and $\digamma_{\mathrm{tsd},G,H}\digamma_{\mathrm{tsd},G',H'}=\digamma_{\mathrm{tsd},GG',HH'}$; the kernel is the scalars.</p>
 <p><strong>Proposition (the flip normalises).</strong> $F\digamma_{\mathrm{tsd},G,H}F=\digamma_{\mathrm{tsd},H^{-\mathsf T},G^{-\mathsf T}}$.</p>
-<p><em>Proof.</em> $FL_GR_{H^{-1}}F=R_{G^{\mathsf T}}L_{H^{-\mathsf T}}=L_{H^{-\mathsf T}}R_{G^{\mathsf T}}$, using that the two copies commute and $FL_GF=R_{G^{\mathsf T}}$. $\square$</p>
+<p><em>Proof.</em> $FL_GR_{H^{-1}}F=R_{G^{\mathsf T}}L_{H^{-\mathsf T}}=L_{H^{-\mathsf T}}R_{G^{\mathsf T}}$, using that the two copies commute and $FL_GF=R_{G^{\mathsf T}}$.</p>
 <p><strong>The group.</strong> The operators $\digamma_{\mathrm{tsd},G,H}$ and $F\digamma_{\mathrm{tsd},G,H}$ form the group
 $$
 \bigl(GL_n\times GL_n\bigr)\rtimes\mathbb{Z}_2\big/ \mathbb{C}^{\times},
@@ -153,9 +153,9 @@ so the Hilbert–Schmidt adjoint fixes the product while the flip swaps the two 
 <h2 id="the-intertwining-reading">The Intertwining Reading</h2>
 <p><strong>The two representations.</strong> $A\mapsto L_A$ is a representation of the algebra $M_n$ on the carrier space of operators, and $B\mapsto R_B$ is a representation of $M_n^{\mathrm{op}}$.</p>
 <p><strong>Proposition.</strong> $L\cong R\circ\tau$: the flip intertwines the left representation with the right one composed with the transpose anti-automorphism.</p>
-<p><em>Proof.</em> $FL_AF=R_{A^{\mathsf T}}$, which is the defining relation of an intertwiner between $A\mapsto L_A$ and $A\mapsto R_{A^{\mathsf T}}$. $\square$</p>
+<p><em>Proof.</em> $FL_AF=R_{A^{\mathsf T}}$, which is the defining relation of an intertwiner between $A\mapsto L_A$ and $A\mapsto R_{A^{\mathsf T}}$.</p>
 <p><strong>Proposition.</strong> $L$ and $R$ are inequivalent as representations of $M_n$ under the identity map of the algebra.</p>
-<p><em>Proof.</em> An intertwiner $S$ satisfies $SAX=SXA$ for all $A,X$. For invertible $S$ this gives $AX=XA$ for all $A,X$, so every $A$ is scalar, false for $n\ge2$. $\square$</p>
+<p><em>Proof.</em> An intertwiner $S$ satisfies $SAX=SXA$ for all $A,X$. For invertible $S$ this gives $AX=XA$ for all $A,X$, so every $A$ is scalar, false for $n\ge2$.</p>
 <p><strong>The consequence.</strong> The two sides are the same representation only after the anti-automorphism $\tau$ is applied. At $n=2$ the coefficient frame makes $\tau$ look like the conjugation of the algebra, so the twist is invisible; at $n\ge3$ it is visible, and it is the reason the side exchange needs an operator rather than an element.</p>
 <p><strong>The tensor form.</strong> With the intertwiner in place, the operator algebra is $V\otimes V^{*}\otimes V\otimes V^{*}$ as a representation of the two copies, and the flip exchanges the first two factors with the last two. This is the representation-theoretic content of $FT_{A,B}F=T_{B^{\mathsf T},A^{\mathsf T}}$.</p>
 <h2 id="the-finite-check">The Finite Check</h2>

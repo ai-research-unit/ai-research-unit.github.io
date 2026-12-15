@@ -88,7 +88,7 @@ $$</p>
 $$
 0\le p_E(\tilde\rho)\le1.
 $$</p>
-<p><em>Proof.</em> Both $E$ and $e_t-E$ are positive, so $2\,\mathrm{Sc}(E\tilde\rho)\ge0$ and $2\,\mathrm{Sc}((e_t-E)\tilde\rho)=2\,\mathrm{Sc}(\tilde\rho)-2\,\mathrm{Sc}(E\tilde\rho)=1-p_E(\tilde\rho)\ge0$. $\square$</p>
+<p><em>Proof.</em> Both $E$ and $e_t-E$ are positive, so $2\,\mathrm{Sc}(E\tilde\rho)\ge0$ and $2\,\mathrm{Sc}((e_t-E)\tilde\rho)=2\,\mathrm{Sc}(\tilde\rho)-2\,\mathrm{Sc}(E\tilde\rho)=1-p_E(\tilde\rho)\ge0$.</p>
 <p><strong>Definition.</strong> A finite <strong>POVM</strong> is a finite family $\{E_i\}_{i=1}^m\subset\mathbb B_\Psi$ such that
 $$
 E_i\ge0\quad(1\le i\le m),\qquad \sum_{i=1}^{m}E_i=e_t.
@@ -101,7 +101,7 @@ $$</p>
 <p><em>Proof.</em> Positivity is the previous proposition. Summation gives
 $$
 \sum_i p_i(\tilde\rho)=2\,\mathrm{Sc}\!\left(\Bigl(\sum_iE_i\Bigr)\tilde\rho\right)
- =2\,\mathrm{Sc}(\tilde\rho)=1. \qquad\square
+ =2\,\mathrm{Sc}(\tilde\rho)=1.
 $$</p>
 <h2 id="sharp-measurements-and-the-rank-obstruction">Sharp Measurements and the Rank Obstruction</h2>
 <p><strong>Definition.</strong> A POVM is <strong>sharp</strong> or <strong>projective</strong> if its effects are mutually orthogonal projections:
@@ -117,7 +117,7 @@ $$</p>
 $$
 \sum_{i=1}^m\operatorname{rank}E_i=\operatorname{rank}(e_t)=2.
 $$
-Each nonzero projection has rank at least one, so $m\le2$. $\square$</p>
+Each nonzero projection has rank at least one, so $m\le2$.</p>
 <p><strong>Corollary.</strong> There is no sharp three-outcome measurement in the single-qubit biquaternion algebra. A three-outcome POVM exists, but it is necessarily unsharp. This is a dimension obstruction, not a statement about the positive cone.</p>
 <p><strong>Example (Peirce-basis projective measurement).</strong> Let $\widetilde\Pi_{\mathrm{id},+},\widetilde\Pi_{\mathrm{id},-}$ be the two orthogonal rank-one Hermitian idempotents of a Peirce basis, for instance
 $$
@@ -156,7 +156,7 @@ $$
 V^*P_iV=\sum_{j,k}E_j^{1/2}E_k^{1/2}\,\delta_{ji}\delta_{ik}
  =E_i^{1/2}E_i^{1/2}=E_i.
 $$
-The trace identity follows by inserting $V^*V=e_t$ on the module $S$. $\square$</p>
+The trace identity follows by inserting $V^*V=e_t$ on the module $S$.</p>
 <p><strong>Dimension of the dilation.</strong> The ancilla has dimension $m$, and the dilated algebra is
 $$
 \mathbb B\otimes M_m(\mathbb C)\cong M_{2m}(\mathbb C).
@@ -210,7 +210,7 @@ $$
 $$</p>
 <p><em>Proof.</em> By the defining adjoint relation,
 $$
-2\,\mathrm{Sc}(\mathcal I_i(\tilde\rho))=2\,\mathrm{Sc}\bigl(\mathcal I_i^* (e_t)\,\tilde\rho\bigr)=2\,\mathrm{Sc}(E_i\tilde\rho). \qquad\square
+2\,\mathrm{Sc}(\mathcal I_i(\tilde\rho))=2\,\mathrm{Sc}\bigl(\mathcal I_i^* (e_t)\,\tilde\rho\bigr)=2\,\mathrm{Sc}(E_i\tilde\rho).
 $$</p>
 <h2 id="the-effect-structure">The Effect Structure</h2>
 <p>Effects are partially ordered by $E\le F$ iff $F-E$ is positive. They form the [0,1] interval of the ordered vector space $\mathbb B_\Psi$. The <strong>orthogonality</strong> relation is $E\perp F$ when $E+F\le e_t$ and $EF=FE=0$. For projections this is the usual orthogonality. A POVM that is commutative, $E_iE_j=E_jE_i$ for all $i,j$, generates a commutative subalgebra and hence a classical Boolean outcome algebra. A general POVM is noncommutative and its effects form an orthomodular effect algebra rather than a Boolean algebra. The finite effect structure is treated in <em>Effect Algebras and Orthomodular Lattices</em>; here only the finite POVM formulas are used.</p>

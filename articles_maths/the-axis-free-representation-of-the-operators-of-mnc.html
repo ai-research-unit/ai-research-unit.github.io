@@ -84,10 +84,10 @@ and the transpose on $B$ cannot be removed by a change of carrier basis for $n\g
 <p><strong>Conventions.</strong> $\operatorname{vec}$ is column stacking: $\operatorname{vec}X$ is the column with entries $X_{11},X_{21},\dots,X_{nn}$. The Kronecker product is the standard one, and $E_{ij}$ are the matrix units.</p>
 <h2 id="the-three-formulas">The Three Formulas</h2>
 <p><strong>Proposition.</strong> $\operatorname{vec}(AXB)=(B^{\mathsf T}\otimes A)\operatorname{vec}X$.</p>
-<p><em>Proof.</em> Both sides are bilinear in $X$, so it suffices to take $X=E_{kl}$. Then $AE_{kl}B=A_{\cdot k}B_{l\cdot}$ has the entry $A_{ik}B_{lj}$ at $(i,j)$, while $\operatorname{vec}E_{kl}=e_l\otimes e_k$ and $(B^{\mathsf T}\otimes A)(e_l\otimes e_k)=(B^{\mathsf T}e_l)\otimes(Ae_k)$ has the same entry. $\square$</p>
+<p><em>Proof.</em> Both sides are bilinear in $X$, so it suffices to take $X=E_{kl}$. Then $AE_{kl}B=A_{\cdot k}B_{l\cdot}$ has the entry $A_{ik}B_{lj}$ at $(i,j)$, while $\operatorname{vec}E_{kl}=e_l\otimes e_k$ and $(B^{\mathsf T}\otimes A)(e_l\otimes e_k)=(B^{\mathsf T}e_l)\otimes(Ae_k)$ has the same entry.</p>
 <p><strong>The three cases.</strong> $B=\mathrm I$ gives $L_A=\mathrm I\otimes A$; $A=\mathrm I$ gives $R_B=B^{\mathsf T}\otimes\mathrm I$; the general case is the product.</p>
 <p><strong>The index pair.</strong> In the operator matrix, the row index is the pair $(i,k)$ and the column index $(j,l)$, and the entry is $A_{ij}B_{lk}$. The left multiplication moves the first index of the pair, the right multiplication the second.</p>
-<h2 id="why-the-transpose-sits-on-math34">Why the Transpose Sits on $B$</h2>
+<h2 id="why-the-transpose-sits-on-math33">Why the Transpose Sits on $B$</h2>
 <p><strong>The anti-representation law.</strong> $R_BR_C=R_{CB}$. If $R_B$ were written as $\mathrm I\otimes B$ the product law would be $\mathrm I\otimes B\cdot\mathrm I\otimes C=\mathrm I\otimes BC$, which is the wrong order. The transpose is exactly what converts the reversed product into the direct one:
 $$
 (B^{\mathsf T}\otimes\mathrm I)(C^{\mathsf T}\otimes\mathrm I)=(CB)^{\mathsf T}\otimes\mathrm I .
@@ -97,14 +97,14 @@ $$</p>
 <h2 id="can-the-transpose-be-removed">Can the Transpose Be Removed?</h2>
 <p><strong>The row-stacking alternative.</strong> If $X$ is stacked by rows instead, the two formulas exchange roles: $L_A=A^{\mathsf T}\otimes\mathrm I$ and $R_B=\mathrm I\otimes B$. The transpose moves to the other slot; it does not disappear.</p>
 <p><strong>Proposition.</strong> There is no invertible $S$ with $SBS^{-1}=B^{\mathsf T}$ for all $B\in M_n$ when $n\ge2$.</p>
-<p><em>Proof.</em> The map $B\mapsto B^{\mathsf T}$ is an anti-automorphism: $(BC)^{\mathsf T}=C^{\mathsf T}B^{\mathsf T}$, whereas an inner map is an automorphism. An anti-automorphism that is also inner would be an automorphism, and then $BC=CB$ for all $B,C$. $\square$</p>
+<p><em>Proof.</em> The map $B\mapsto B^{\mathsf T}$ is an anti-automorphism: $(BC)^{\mathsf T}=C^{\mathsf T}B^{\mathsf T}$, whereas an inner map is an automorphism. An anti-automorphism that is also inner would be an automorphism, and then $BC=CB$ for all $B,C$.</p>
 <p><strong>The single-operator case.</strong> For a single $B$ the transpose can be avoided exactly when $B$ is symmetric: then $B^{\mathsf T}=B$ and $R_B=\mathrm I\otimes B$. So the transpose is removable operator by operator, on the locus of symmetric parameters, and not uniformly.</p>
 <p><strong>The locus.</strong> The symmetric parameters form a complex subspace of dimension $n(n+1)/2$ inside $M_n$, so the removable locus is a proper subvariety of the parameter space, of codimension $n(n-1)/2$.</p>
 <h2 id="the-change-of-frame">The Change of Frame</h2>
 <p><strong>What a change of frame does.</strong> Conjugating all operators by $P\otimes P$ for $P$ invertible replaces $A$ by $PAP^{-1}$ and $B^{\mathsf T}$ by $PB^{\mathsf T}P^{-1}=(P^{-\mathsf T}BP^{\mathsf T})^{\mathsf T}$. So the formula is preserved with $B$ replaced by $P^{-\mathsf T}BP^{\mathsf T}$.</p>
 <p><strong>The invariant statement.</strong> The pair of formulas is equivariant under the change of frame, and the transpose stays in the second slot. No choice of $P$ moves it to the first slot, because that would require $P^{-\mathsf T}BP^{\mathsf T}=B$ for all $B$, that is $P^{\mathsf T}P$ central, which makes $P$ a scalar multiple of an orthogonal matrix, and then $B^{\mathsf T}=B$ for all $B$.</p>
 <p><strong>The unitary case.</strong> For $P$ unitary the formula reads $R_B=\overline{P}\ldots$, and the transpose becomes a conjugation of the entries. This is the exact form in which the biquaternion series met it.</p>
-<h2 id="the-case-math80">The Case $n=2$</h2>
+<h2 id="the-case-math78">The Case $n=2$</h2>
 <p><strong>The matrices.</strong> At $n=2$, $L_A$ is the block matrix $\operatorname{diag}(A,A)$ and $R_B$ is the block matrix with blocks $B_{lk}\mathrm I$:
 $$
 R_B=\begin{pmatrix}B_{11}\mathrm I&amp;B_{21}\mathrm I\\ B_{12}\mathrm I&amp;B_{22}\mathrm I\end{pmatrix}.

@@ -86,7 +86,7 @@ and no norm is needed; the norm enters only when the sectors are read over a rea
 <h2 id="the-two-predicates">The Two Predicates</h2>
 <p><strong>The first predicate.</strong> The reduced norm of $M_n$ is the determinant. It is a polynomial of degree $n$ in the entries and it vanishes exactly on the singular matrices.</p>
 <p><strong>The second predicate.</strong> The discriminant $\Delta$ is a polynomial of degree $n(n-1)$ in the entries, and it vanishes exactly on the matrices with a repeated eigenvalue.</p>
-<p><em>Proof.</em> $\Delta$ is a symmetric polynomial in the eigenvalues, hence a polynomial in the coefficients of the characteristic polynomial, hence in the entries. It vanishes exactly when two eigenvalues coincide. $\square$</p>
+<p><em>Proof.</em> $\Delta$ is a symmetric polynomial in the eigenvalues, hence a polynomial in the coefficients of the characteristic polynomial, hence in the entries. It vanishes exactly when two eigenvalues coincide.</p>
 <p><strong>The four sectors.</strong>
 $$
 \Sigma_{11}=\{\det\neq0,\ \Delta\neq0\},\quad
@@ -97,7 +97,7 @@ $$</p>
 <p><strong>The partition.</strong> The four sectors are disjoint and exhaustive, because each matrix has one truth value for each predicate.</p>
 <h2 id="the-dimensions">The Dimensions</h2>
 <p><strong>Proposition.</strong> $\Sigma_{11}$ is open and dense of complex dimension $n^2$; $\Sigma_{01}$ and $\Sigma_{10}$ have dimension $n^2-1$; $\Sigma_{00}$ has dimension $n^2-2$.</p>
-<p><em>Proof.</em> $\Sigma_{11}$ is the complement of the union of the two hypersurfaces $\{\det=0\}$ and $\{\Delta=0\}$, both of which have empty interior, so it is open and dense with the dimension of the ambient space. The two hypersurfaces are distinct, since $\Delta$ vanishes at $\operatorname{diag}(1,1,2,\dots)$ where $\det\neq0$, so each has dimension $n^2-1$ minus its own intersection with the other. Two distinct irreducible hypersurfaces meet in codimension two at a generic point of their intersection, so $\Sigma_{00}$ has dimension $n^2-2$. $\square$</p>
+<p><em>Proof.</em> $\Sigma_{11}$ is the complement of the union of the two hypersurfaces $\{\det=0\}$ and $\{\Delta=0\}$, both of which have empty interior, so it is open and dense with the dimension of the ambient space. The two hypersurfaces are distinct, since $\Delta$ vanishes at $\operatorname{diag}(1,1,2,\dots)$ where $\det\neq0$, so each has dimension $n^2-1$ minus its own intersection with the other. Two distinct irreducible hypersurfaces meet in codimension two at a generic point of their intersection, so $\Sigma_{00}$ has dimension $n^2-2$.</p>
 <p><strong>The table.</strong></p>
 <div class="table-scroll"><table>
 <thead>
@@ -150,10 +150,10 @@ $$</p>
 <p><strong>Survives.</strong> The partition into four; the openness and density of $\Sigma_{11}$; the frontier condition, each closure being a union of sectors; the description of $\Sigma_{11}$ as the set of invertible matrices with distinct eigenvalues.</p>
 <p><strong>Does not survive.</strong> The shapes: $\Sigma_{01}$ and $\Sigma_{10}$ are reducible for $n\ge3$, split by the rank and by the multiplicity type. The absence of a defective stratum fails: the discriminant locus of $M_n$ contains non-semisimple elements for every $n\ge2$, and the biquaternion statement that every element is semisimple is a property of a reduced algebra.</p>
 <p><strong>The closures.</strong> $\overline{\Sigma_{11}}=M_n$; $\overline{\Sigma_{01}}=\Sigma_{01}\cup\Sigma_{00}$; $\overline{\Sigma_{10}}=\Sigma_{10}\cup\Sigma_{00}$; $\overline{\Sigma_{00}}=\Sigma_{00}$.</p>
-<p><em>Proof.</em> $\Sigma_{11}$ is dense. The closure of a punctured hypersurface adds the hypersurface itself, hence adds the points where the other predicate also fails. $\Sigma_{00}$ is closed. $\square$</p>
+<p><em>Proof.</em> $\Sigma_{11}$ is dense. The closure of a punctured hypersurface adds the hypersurface itself, hence adds the points where the other predicate also fails. $\Sigma_{00}$ is closed.</p>
 <h2 id="the-operators-on-the-sectors">The Operators on the Sectors</h2>
 <p><strong>The inner automorphisms.</strong> $T_{g,g^{-1}}(X)=gXg^{-1}$ preserves $\det$ and $\Delta$ exactly, so it preserves each of the four sectors.</p>
-<p><em>Proof.</em> $\det(gXg^{-1})=\det X$ and the eigenvalues, hence $\Delta$, are unchanged by conjugation. $\square$</p>
+<p><em>Proof.</em> $\det(gXg^{-1})=\det X$ and the eigenvalues, hence $\Delta$, are unchanged by conjugation.</p>
 <p><strong>The transpose.</strong> $F(X)=X^{\mathsf T}$ preserves $\det$ and $\Delta$, so it preserves each sector as a set.</p>
 <p><strong>The left and right multiplications.</strong> $L_A$ multiplies $\det$ by $\det A$: $\det(AX)=\det A\det X$. It does not preserve $\Delta$, and it moves elements between sectors. The same holds for $R_B$ and for $T_{A,B}$, with $\det(AXB)=\det A\det B\det X$.</p>
 <p><strong>The example.</strong> $X=\operatorname{diag}(1,2)\in\Sigma_{11}$ and $A=\operatorname{diag}(1,\tfrac12)$ give $AX=\mathrm I\in\Sigma_{10}$. So a one-sided operator with an invertible parameter moves the generic sector into the repeated-eigenvalue sector.</p>

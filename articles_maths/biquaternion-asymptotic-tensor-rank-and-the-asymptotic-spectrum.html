@@ -91,7 +91,7 @@ S=(A_1\otimes\cdots\otimes A_k)T.
 $$
 The relation $\le$ is a preorder: reflexive and transitive, not necessarily antisymmetric.</p>
 <p><strong>Proposition.</strong> If $S\le T$ then $R(S)\le R(T)$. In particular rank is monotone for the restriction order.</p>
-<p><em>Proof.</em> Apply the linear maps to each term in a rank decomposition of $T$; a simple tensor is sent to a simple tensor, possibly zero. $\square$</p>
+<p><em>Proof.</em> Apply the linear maps to each term in a rank decomposition of $T$; a simple tensor is sent to a simple tensor, possibly zero.</p>
 <p><strong>Proposition (submultiplicativity).</strong> For tensors $S$ and $T$,
 $$
 R(S\otimes T)\le R(S)\,R(T).
@@ -100,7 +100,7 @@ For the direct sum in disjoint tensor factors, rank is subadditive:
 $$
 R(S\oplus T)\le R(S)+R(T).
 $$</p>
-<p><em>Proof.</em> The tensor product of two decompositions gives $R(S)R(T)$ simple terms; the union of two decompositions gives the sum. $\square$</p>
+<p><em>Proof.</em> The tensor product of two decompositions gives $R(S)R(T)$ simple terms; the union of two decompositions gives the sum.</p>
 <h2 id="the-asymptotic-rank">The Asymptotic Rank</h2>
 <p>For a tensor $T$, put
 $$
@@ -116,7 +116,7 @@ $$
 R_\infty(T)=\inf_{n\ge1}R(T^{\otimes n})^{1/n}.
 $$
 It is the <strong>asymptotic rank</strong> of $T$.</p>
-<p><em>Proof.</em> $\ln a_n$ is subadditive: $\ln a_{m+n}\le\ln a_m+\ln a_n$. Fekete's lemma gives $\lim(\ln a_n)/n=\inf(\ln a_n)/n$, hence the displayed equality. $\square$</p>
+<p><em>Proof.</em> $\ln a_n$ is subadditive: $\ln a_{m+n}\le\ln a_m+\ln a_n$. Fekete's lemma gives $\lim(\ln a_n)/n=\inf(\ln a_n)/n$, hence the displayed equality.</p>
 <p><strong>Immediate bounds.</strong>
 1. $R_\infty(T)\le R(T)$, taking $n=1$.
 2. For every linear map $L$ that is a restriction, $R_\infty(LT)\le R_\infty(T)$, because $R((LT)^{\otimes n})\le R(T^{\otimes n})$.
@@ -139,7 +139,7 @@ and taking $n$-th roots gives
 $$
 \tilde\rho_{A:B}(T)\le R_\infty(T).
 $$</p>
-<p><em>Proof.</em> A simple tensor is sent by the flattening to a rank-one matrix, so a decomposition into $r$ simple tensors gives a matrix of rank at most $r$. The matrix rank is multiplicative under tensor products, $\tilde\rho(T^{\otimes n})=\tilde\rho(T)^n$. $\square$</p>
+<p><em>Proof.</em> A simple tensor is sent by the flattening to a rank-one matrix, so a decomposition into $r$ simple tensors gives a matrix of rank at most $r$. The matrix rank is multiplicative under tensor products, $\tilde\rho(T^{\otimes n})=\tilde\rho(T)^n$.</p>
 <p><strong>The flattening bound is not always tight.</strong> For $k\ge3$ the maximum of the flattening ranks can be strictly smaller than the tensor rank; the asymptotic spectrum supplies sharper multiplicative monotones.</p>
 <h2 id="examples">Examples</h2>
 <h3 id="simple-and-matrix-tensors">Simple and Matrix Tensors</h3>
@@ -188,7 +188,7 @@ $$
 R_\infty(T)=\min_{\varphi\in\Delta}\varphi(T).
 $$
 The minimum is attained, and the spectrum is a compact Hausdorff space in the topology of pointwise convergence. For a scale $a&gt;0$, the associated spectral functional is $H=a\log_2\varphi$; its sum bound and monotonicity properties are proved in <em>Biquaternion Spectral Points and the Restriction Order</em>.</p>
-<p><em>Proof sketch.</em> Every $\varphi\in\Delta$ satisfies $\varphi(T)\le R_\infty(T)$: monotonicity and normalization give $\varphi(T)\le R(T)$, multiplicativity gives $\varphi(T)^n=\varphi(T^{\otimes n})\le R(T^{\otimes n})$, and taking $n$-th roots gives the bound. The hard direction is the separation theorem: the set of functions defined by the tensor powers and their duals separates the spectral values, and a compactness argument produces a spectral point attaining the infimum. Strassen's original proof uses the theory of compact convex sets and the asymptotic rank as a support function. The theorem is stated here and used in <em>Biquaternion Spectral Points and the Restriction Order</em>; the finite-dimensional examples above are consistent with it. $\square$</p>
+<p><em>Proof sketch.</em> Every $\varphi\in\Delta$ satisfies $\varphi(T)\le R_\infty(T)$: monotonicity and normalization give $\varphi(T)\le R(T)$, multiplicativity gives $\varphi(T)^n=\varphi(T^{\otimes n})\le R(T^{\otimes n})$, and taking $n$-th roots gives the bound. The hard direction is the separation theorem: the set of functions defined by the tensor powers and their duals separates the spectral values, and a compactness argument produces a spectral point attaining the infimum. Strassen's original proof uses the theory of compact convex sets and the asymptotic rank as a support function. The theorem is stated here and used in <em>Biquaternion Spectral Points and the Restriction Order</em>; the finite-dimensional examples above are consistent with it.</p>
 <p><strong>What the spectrum contains.</strong>
 - The flattening ranks $\tilde\rho_{A:B}$ (suitably normalized on simple tensors) are spectral points; they give the lower bounds of the previous section.
 - The <strong>quantum functionals</strong> built from the entropy of the reduced slices of a tensor, and the <strong>support functionals</strong>, are further spectral points; they are multiplicative and monotone.

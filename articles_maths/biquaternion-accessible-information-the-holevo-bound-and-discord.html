@@ -88,10 +88,10 @@ $$</p>
 <p><strong>Proposition (nonnegativity).</strong> $\chi\ge0$.</p>
 <p><em>Proof.</em> The von Neumann entropy is concave, so
 $$
-S\!\left(\sum_xp_x\tilde\rho_x\right)\ge\sum_xp_xS(\tilde\rho_x). \qquad\square
+S\!\left(\sum_xp_x\tilde\rho_x\right)\ge\sum_xp_xS(\tilde\rho_x).
 $$</p>
 <p><strong>Proposition (purity case).</strong> If every $\tilde\rho_x$ is pure, then $\chi=S(\tilde\rho_{\mathrm{avg}})$. If, in addition, the states are orthogonal rank-one projections, then $\chi=H(p)=-\sum_xp_x\ln p_x$.</p>
-<p><em>Proof.</em> A pure state has $S(\tilde\rho_x)=0$; an orthogonal ensemble has average state diagonal with eigenvalues $p_x$. $\square$</p>
+<p><em>Proof.</em> A pure state has $S(\tilde\rho_x)=0$; an orthogonal ensemble has average state diagonal with eigenvalues $p_x$.</p>
 <h2 id="accessible-information">Accessible Information</h2>
 <p><strong>Definition.</strong> For a POVM $\{E_y\}_{y=1}^{k}$, the outcome probability conditioned on $x$ is
 $$
@@ -123,7 +123,7 @@ I(X:B)
  =S(\tilde\rho_{\mathrm{avg}})-\sum_xp_xS(\tilde\rho_x)
  =\chi.
 $$
-The equality $S(\tilde\rho_B|X)=\sum_xp_xS(\tilde\rho_x)$ uses the block diagonal form of $\tilde\rho_{XB}$ in the $X$ basis. $\square$</p>
+The equality $S(\tilde\rho_B|X)=\sum_xp_xS(\tilde\rho_x)$ uses the block diagonal form of $\tilde\rho_{XB}$ in the $X$ basis.</p>
 <p><strong>Equality cases.</strong> Equality holds for an ensemble of orthogonal pure states, measured in their eigenbasis: then $p(y|x)=\delta_{xy}$ and $I(X:Y)=H(p)=\chi$. It fails in general for nonorthogonal states; the two-state example below exhibits a strict gap. The asymptotic version, in which many copies of the ensemble are available, is the Holevo–Schumacher–Westmoreland theorem and belongs to <em>Biquaternion Codes: Rate, Capacity and the Asymptotic Picture</em>. No single-copy achievability is claimed here.</p>
 <h2 id="two-pure-states-at-an-overlap">Two Pure States at an Overlap</h2>
 <p>Let $\tilde\rho_0$ and $\tilde\rho_1$ be pure rank-one Hermitian idempotents with module representatives $v_0,v_1$ having real normalised overlap
@@ -195,12 +195,12 @@ For the measurement in a family $\{\widetilde\Pi_{\mathrm{id},j}\}$,
 $$
 I(A:Y)=S(\tilde\rho_A)-\sum_jp_jS(\tilde\rho_{A|j}),
 $$
-since the joint state of $A$ and the classical outcome is block diagonal and the entropy of the outcome cancels. Taking the maximum gives $J(A|B)\le I(A:B)$, hence $D(A|B)\ge0$; the upper bound $D\le I$ is immediate from $J\ge0$. $\square$</p>
+since the joint state of $A$ and the classical outcome is block diagonal and the entropy of the outcome cancels. Taking the maximum gives $J(A|B)\le I(A:B)$, hence $D(A|B)\ge0$; the upper bound $D\le I$ is immediate from $J\ge0$.</p>
 <p><strong>Theorem (zero discord).</strong> $D(A|B)=0$ if and only if $\tilde\rho_{AB}$ is <strong>classical on $B$</strong>: there is a complete Peirce family $\{\widetilde\Pi_{\mathrm{id},j}\}$ of $B$ and states $\tilde\rho_A^j$ of $A$ such that
 $$
 \tilde\rho_{AB}=\sum_jp_j\,\tilde\rho_A^j\otimes\widetilde\Pi_{\mathrm{id},j}.
 $$</p>
-<p><em>Proof.</em> If the display holds, measuring $B$ in $\{\widetilde\Pi_{\mathrm{id},j}\}$ leaves the conditional states $\tilde\rho_A^j$ with probabilities $p_j$ and attains $J(A:B)=I(A:B)$, so $D=0$. Conversely, equality in data processing for a projective measurement forces $\tilde\rho_{AB}$ to commute with the measured projectors on $B$ and to be block diagonal in them, which is the display. $\square$</p>
+<p><em>Proof.</em> If the display holds, measuring $B$ in $\{\widetilde\Pi_{\mathrm{id},j}\}$ leaves the conditional states $\tilde\rho_A^j$ with probabilities $p_j$ and attains $J(A:B)=I(A:B)$, so $D=0$. Conversely, equality in data processing for a projective measurement forces $\tilde\rho_{AB}$ to commute with the measured projectors on $B$ and to be block diagonal in them, which is the display.</p>
 <h3 id="examples">Examples</h3>
 <ol>
 <li><strong>Product state.</strong> If $\tilde\rho_{AB}=\tilde\rho_A\otimes\tilde\rho_B$, then $I(A:B)=0$ and $D=0$.</li>

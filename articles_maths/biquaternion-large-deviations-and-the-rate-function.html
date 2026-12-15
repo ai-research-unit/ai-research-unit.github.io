@@ -130,7 +130,7 @@ $$</p>
 $$
 \frac{n!}{\prod_a(nq(a))!}.
 $$
-By Stirling's formula this is $\exp(nH(q)+o(n))$, where $H(q)=-\sum_aq(a)\ln q(a)$. The probability of any sequence of type $q$ is $\prod_a p(a)^{nq(a)}=\exp(-nD(q\|p)-nH(q))$. Multiplying by the size of the type class gives $\exp(-nD(q\|p)+o(n))$; the general statement follows by summing over the types in $G$ and using the smoothness of $D(\cdot\|p)$ on the simplex. $\square$</p>
+By Stirling's formula this is $\exp(nH(q)+o(n))$, where $H(q)=-\sum_aq(a)\ln q(a)$. The probability of any sequence of type $q$ is $\prod_a p(a)^{nq(a)}=\exp(-nD(q\|p)-nH(q))$. Multiplying by the size of the type class gives $\exp(-nD(q\|p)+o(n))$; the general statement follows by summing over the types in $G$ and using the smoothness of $D(\cdot\|p)$ on the simplex.</p>
 <p><strong>The rate is nonnegative.</strong> By Gibbs' inequality, $D(q\|p)\ge0$ with equality iff $q=p$. Thus the typical type has rate zero and all other types have exponentially small probability.</p>
 <h2 id="biquaternion-measurement-statistics">Biquaternion Measurement Statistics</h2>
 <p>Let $\{E_a\}_{a=1}^r$ be a finite POVM and let $\tilde\rho$ be a biquaternion state. On $n$ identical copies, the outcome probability of a sequence $x_1,\dots,x_n$ is
@@ -143,7 +143,7 @@ The empirical outcome frequency is therefore an i.i.d. finite-alphabet model wit
 $$
 D(q\|p)=\sum_aq(a)\ln\frac{q(a)}{2\,\mathrm{Sc}(E_a\tilde\rho)}.
 $$</p>
-<p><em>Proof.</em> This is Sanov's theorem applied to the finite alphabet of outcomes. $\square$</p>
+<p><em>Proof.</em> This is Sanov's theorem applied to the finite alphabet of outcomes.</p>
 <p><strong>Proposition (diagonal case and relative entropy).</strong> Suppose $\tilde\rho$ is diagonal in a Peirce basis, $\tilde\rho=\sum_a p_a\widetilde\Pi_{\mathrm{id},a}$ with $p_a=2\,\mathrm{Sc}(\widetilde\Pi_{\mathrm{id},a}\tilde\rho)$, and let
 $$
 \sigma_q=\sum_a q(a)\widetilde\Pi_{\mathrm{id},a}.
@@ -153,7 +153,7 @@ $$
 S(\sigma_q\|\tilde\rho)=\sum_aq(a)\ln\frac{q(a)}{p_a}=D(q\|p).
 $$
 Thus for a diagonal state and a projective Peirce measurement, the Sanov rate is exactly the biquaternion relative entropy. For a general POVM the rate is the <strong>measured relative entropy</strong> of the candidate diagonal state; it is at most the full biquaternion relative entropy, by data processing.</p>
-<p><strong>Proof of the diagonal identity.</strong> Apply $2\mathrm{Sc}(\sigma_q(\log\sigma_q-\log\tilde\rho))$ to the common Peirce basis. The eigenvalues are $q(a)$ and $p_a$, giving the displayed sum. Data processing for the measurement channel gives the inequality in the general case. $\square$</p>
+<p><strong>Proof of the diagonal identity.</strong> Apply $2\mathrm{Sc}(\sigma_q(\log\sigma_q-\log\tilde\rho))$ to the common Peirce basis. The eigenvalues are $q(a)$ and $p_a$, giving the displayed sum. Data processing for the measurement channel gives the inequality in the general case.</p>
 <h2 id="the-bernoulli-example">The Bernoulli Example</h2>
 <p>Let $X_i\in\{0,1\}$ with $\mathbb P(X_i=1)=p$, and let $q$ be a candidate empirical frequency. The rate is
 $$

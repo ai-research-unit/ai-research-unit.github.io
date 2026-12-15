@@ -102,7 +102,7 @@ $$
 \frac{2^{nH(P)}}{(n+1)^{(r-1)/2}}\le |T(P)^n|\le 2^{nH(P)}
 $$
 for all sufficiently large $n$, with the lower bound absorbing polynomial factors.</p>
-<p><em>Proof.</em> Insert $n!$ and each $(nP(a))!$ in Stirling's form $m!=(2\pi m)^{1/2}(m/e)^m(1+O(1/m))$. The powers of $e$ and $n$ give $\exp(n\ln n-\sum nP(a)\ln(nP(a)))=e^{nH_{\mathrm{nat}}(P)}=2^{nH_2(P)}$, and the square-root factors combine into the displayed polynomial denominator. The upper bound uses $(nP(a))!\ge1$ / the elementary bound; the lower bound uses the denominator estimate. $\square$</p>
+<p><em>Proof.</em> Insert $n!$ and each $(nP(a))!$ in Stirling's form $m!=(2\pi m)^{1/2}(m/e)^m(1+O(1/m))$. The powers of $e$ and $n$ give $\exp(n\ln n-\sum nP(a)\ln(nP(a)))=e^{nH_{\mathrm{nat}}(P)}=2^{nH_2(P)}$, and the square-root factors combine into the displayed polynomial denominator. The upper bound uses $(nP(a))!\ge1$ / the elementary bound; the lower bound uses the denominator estimate.</p>
 <h2 id="probability-of-a-type">Probability of a Type</h2>
 <p>Let $Q$ be a source distribution on $\mathcal A$, and let $Q^n$ be the i.i.d. product law.</p>
 <p><strong>Proposition (exact probability).</strong> Every sequence $x^n\in T(P)^n$ has probability
@@ -123,7 +123,7 @@ $$
  =-n\left(-\sum_aP(a)\log_2P(a)+\sum_aP(a)\log_2\frac{P(a)}{Q(a)}\right)
  =-n\bigl(H(P)+D(P\|Q)\bigr).
 $$
-Multiply by the type-class size and substitute the previous theorem. $\square$</p>
+Multiply by the type-class size and substitute the previous theorem.</p>
 <p><strong>Finite-$n$ Sanov bound.</strong> For any subset $E$ of types, the union bound gives
 $$
 Q^n\left(\bigcup_{P\in E}T(P)^n\right)
@@ -172,7 +172,7 @@ P(\text{failure})\le(n+1)^2\,2^{-n\min_{P:P_A\ge\alpha}D(P\|Q)}.
 $$
 The exponent is the Cramér rate of <em>Biquaternion Large Deviations</em> specialized to the binary indicator of type-$A$ errors. More refined decoders use the full ternary type and the joint event; the polynomial prefactor remains $(n+1)^{r-1}$ and does not affect the exponential rate.</p>
 <h2 id="binary-type-tables">Binary Type Tables</h2>
-<h3 id="math84">$n=3$</h3>
+<h3 id="math82">$n=3$</h3>
 <p>The binary types are $k\in\{0,1,2,3\}$ where $k$ is the number of ones.</p>
 <div class="table-scroll"><table>
 <thead>
@@ -211,7 +211,7 @@ The exponent is the Cramér rate of <em>Biquaternion Large Deviations</em> speci
 </tbody>
 </table></div>
 <p>There are $n+1=4$ types. The entropy approximation $2^{nH_2(P)}=2^3=8$ for the middle type overcounts the actual $3$; the polynomial prefactor is not negligible at $n=3$.</p>
-<h3 id="math106">$n=4$</h3>
+<h3 id="math104">$n=4$</h3>
 <p>The binary types are $k\in\{0,1,2,3,4\}$.</p>
 <div class="table-scroll"><table>
 <thead>

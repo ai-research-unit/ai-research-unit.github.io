@@ -80,13 +80,13 @@
 <p><strong>Conventions.</strong> $\tau(X)=X^{\mathsf T}$; $\operatorname{Sym}_n=\{X:\tau X=X\}$ and $\operatorname{Anti}_n=\{X:\tau X=-X\}$; $F$ is the operator $X\mapsto X^{\mathsf T}$ on the carrier; $E_{ij}$ are the matrix units.</p>
 <h2 id="the-transpose-involution">The Transpose Involution</h2>
 <p><strong>Proposition.</strong> $\tau$ is complex-linear, involutive, and an anti-automorphism: $\tau(XY)=\tau(Y)\tau(X)$.</p>
-<p><em>Proof.</em> Linearity and $\tau^2=\mathrm I$ are immediate from the entries, and $(XY)^{\mathsf T}=Y^{\mathsf T}X^{\mathsf T}$ is the entry identity $(XY)_{ij}=\sum_kX_{ik}Y_{kj}$. $\square$</p>
+<p><em>Proof.</em> Linearity and $\tau^2=\mathrm I$ are immediate from the entries, and $(XY)^{\mathsf T}=Y^{\mathsf T}X^{\mathsf T}$ is the entry identity $(XY)_{ij}=\sum_kX_{ik}Y_{kj}$.</p>
 <p><strong>Proposition (the two halves).</strong> $\operatorname{Sym}_n$ and $\operatorname{Anti}_n$ are complex subspaces of dimensions
 $$
 \dim\operatorname{Sym}_n=\frac{n(n+1)}{2},\qquad \dim\operatorname{Anti}_n=\frac{n(n-1)}{2},
 $$
 and $M_n=\operatorname{Sym}_n\oplus\operatorname{Anti}_n$.</p>
-<p><em>Proof.</em> The projections $X\mapsto\tfrac12(X\pm X^{\mathsf T})$ are linear and complementary. A symmetric matrix is free on and above the diagonal, $n(n+1)/2$ entries; an antisymmetric one is free strictly above the diagonal, $n(n-1)/2$ entries, with the diagonal zero. $\square$</p>
+<p><em>Proof.</em> The projections $X\mapsto\tfrac12(X\pm X^{\mathsf T})$ are linear and complementary. A symmetric matrix is free on and above the diagonal, $n(n+1)/2$ entries; an antisymmetric one is free strictly above the diagonal, $n(n-1)/2$ entries, with the diagonal zero.</p>
 <p><strong>The dimensions add up.</strong> $\tfrac12n(n+1)+\tfrac12n(n-1)=n^2$. At $n=2$ the two numbers are $3$ and $1$.</p>
 <h2 id="the-product-is-not-graded">The Product Is Not Graded</h2>
 <p><strong>The four products.</strong> Because $\tau$ reverses the order, the halves are not a grading of the algebra:
@@ -134,7 +134,7 @@ $$
 \tau(E M_nF)=F M_nE,\qquad \tau(F M_nE)=E M_nF,
 $$
 so the transpose exchanges the two off-diagonal Peirce corners, each of complex dimension $k(n-k)$.</p>
-<p><em>Proof.</em> If $X=EYF$ then $X^{\mathsf T}=F^{\mathsf T}Y^{\mathsf T}E^{\mathsf T}=FY^{\mathsf T}E$, which lies in $F M_nE$. Applying $\tau$ again returns $X$. $\square$</p>
+<p><em>Proof.</em> If $X=EYF$ then $X^{\mathsf T}=F^{\mathsf T}Y^{\mathsf T}E^{\mathsf T}=FY^{\mathsf T}E$, which lies in $F M_nE$. Applying $\tau$ again returns $X$.</p>
 <p><strong>The diagonal corners.</strong> $\tau$ preserves $E M_nE$ and $F M_nF$, and inside each of them it exchanges the symmetric and antisymmetric parts, of dimensions $k(k+1)/2$ and $k(k-1)/2$.</p>
 <p><strong>The two corners of the biquaternion frame.</strong> At $n=2$ with $k=1$ the two off-diagonal corners are one-dimensional each, and the transpose exchanges them. They are the two chiral corners of <em>The Spin Content of $M_4(\mathbb{C})$</em>, and the half-integer labels attached to them there come from the block reading, not from the transpose.</p>
 <h2 id="the-reversing-operator">The Reversing Operator</h2>
@@ -142,22 +142,21 @@ so the transpose exchanges the two off-diagonal Peirce corners, each of complex 
 $$
 \operatorname{tr}F=n,\qquad \operatorname{tr}F^2=n^2 .
 $$</p>
-<p><em>Proof.</em> $F^2=\mathrm I$, so the eigenvalues are $\pm1$; the multiplicities are the dimensions of the two halves, whose difference is $n$. The trace of $F^2$ is the dimension of the carrier. $\square$</p>
+<p><em>Proof.</em> $F^2=\mathrm I$, so the eigenvalues are $\pm1$; the multiplicities are the dimensions of the two halves, whose difference is $n$. The trace of $F^2$ is the dimension of the carrier.</p>
 <p><strong>Proposition (which commutators reverse the chirality).</strong> For $S\in\operatorname{Sym}_n$ the operator $\operatorname{ad}_S=L_S-R_S$ is odd for the split, and for $K\in\operatorname{Anti}_n$ it is even:
 $$
 \operatorname{ad}_S(\operatorname{Sym}_n)\subseteq\operatorname{Anti}_n,\quad
 \operatorname{ad}_S(\operatorname{Anti}_n)\subseteq\operatorname{Sym}_n,\quad
 \operatorname{ad}_K(\operatorname{Sym}_n)\subseteq\operatorname{Sym}_n .
 $$</p>
-<p><em>Proof.</em> For $S$ symmetric, $(SX-XS)^{\mathsf T}=X^{\mathsf T}S^{\mathsf T}-S^{\mathsf T}X^{\mathsf T}=XS-SX$ when $X$ is symmetric, which is $-\operatorname{ad}_SX$. The other three cases are the same computation. $\square$</p>
+<p><em>Proof.</em> For $S$ symmetric, $(SX-XS)^{\mathsf T}=X^{\mathsf T}S^{\mathsf T}-S^{\mathsf T}X^{\mathsf T}=XS-SX$ when $X$ is symmetric, which is $-\operatorname{ad}_SX$. The other three cases are the same computation.</p>
 <p><strong>The operator is a two-sided one.</strong> $\operatorname{ad}_S=L_S-R_S$ is the difference family of <em>The Two-Sided Operator, the Difference Family and the Adjoints of $M_n(\mathbb{C})$</em>, and it is the only member of the three families that reverses the chirality. Neither $L_S$ nor $R_S$ does.</p>
 <h2 id="chirality-and-the-metric">Chirality and the Metric</h2>
 <p><strong>Proposition.</strong> $F$ is self-adjoint and unitary for the Hilbert–Schmidt form, and the two halves are orthogonal.</p>
 <p><em>Proof.</em> $\langle FX,Y\rangle=\operatorname{tr}(X^{\mathsf T*}Y)=\operatorname{tr}(\overline{X}Y)=\sum_{ij}\overline{X}_{ij}Y_{ji}$, and $\langle X,FY\rangle=\operatorname{tr}(X^{*}Y^{\mathsf T})=\sum_{ij}\overline{X}_{ji}Y_{ij}$; the two sums agree after exchanging the names of the indices. Orthogonality: for $S$ symmetric and $K$ antisymmetric,
 $$
 \operatorname{tr}(SK)=\sum_{i&lt;j}S_{ij}K_{ji}+\sum_{i&lt;j}S_{ji}K_{ij}=\sum_{i&lt;j}S_{ij}K_{ij}-\sum_{i&lt;j}S_{ij}K_{ij}=0 .
-$$
-$\square$</p>
+$$</p>
 <p><strong>The consequence.</strong> The projections $\tfrac12(\mathrm I\pm F)$ are orthogonal projections, and the Hilbert–Schmidt norm obeys the Pythagorean identity
 $$
 \lVert X\rVert_{\mathrm{HS}}^2=\lVert\tfrac12(X+X^{\mathsf T})\rVert_{\mathrm{HS}}^2+\lVert\tfrac12(X-X^{\mathsf T})\rVert_{\mathrm{HS}}^2 .

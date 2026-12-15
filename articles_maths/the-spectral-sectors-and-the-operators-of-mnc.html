@@ -84,13 +84,13 @@ where $k$ is the number of parts; the regular stratum $\mu=(1,\dots,1)$ is Zaris
 <p><strong>Conventions.</strong> A partition $\mu=(\mu_1\ge\dots\ge\mu_k)$ of $n$ records the multiplicities of the distinct eigenvalues; $k$ is the number of distinct eigenvalues. $\Delta$ is the discriminant of the previous article.</p>
 <h2 id="the-discriminant">The Discriminant</h2>
 <p><strong>Proposition.</strong> $\Delta$ is homogeneous of degree $n(n-1)$, invariant under conjugation and under the transpose, and vanishes exactly on the union of the strata with $k&lt;n$.</p>
-<p><em>Proof.</em> Each difference $\lambda_i-\lambda_j$ is homogeneous of degree one, and there are $n(n-1)/2$ differences, so $\Delta$ has degree $n(n-1)$. Conjugation does not change the eigenvalues, and the transpose does not either. The vanishing is the definition. $\square$</p>
+<p><em>Proof.</em> Each difference $\lambda_i-\lambda_j$ is homogeneous of degree one, and there are $n(n-1)/2$ differences, so $\Delta$ has degree $n(n-1)$. Conjugation does not change the eigenvalues, and the transpose does not either. The vanishing is the definition.</p>
 <p><strong>The values.</strong> The degree is $2,6,12,20$ for $n=2,3,4,5$.</p>
 <p><strong>What the discriminant does not see.</strong> $\Delta$ vanishes on every stratum with a repeated eigenvalue and does not distinguish them. It is one polynomial, and its zero locus is one hypersurface, which is the union of all the degenerate strata.</p>
 <p><strong>The unreduced nature.</strong> $\Delta$ is a square in the eigenvalues but not in the entries: for $n=2$ it is $\operatorname{tr}(X)^2-4\det X$, which is not the square of a polynomial in the entries. This is why the discriminant hypersurface carries the whole degenerate set and not just the deepest stratum.</p>
 <h2 id="the-strata">The Strata</h2>
 <p><strong>Theorem.</strong> The sets $S_\mu$, over the partitions of $n$, form a partition of $M_n$. Each $S_\mu$ is a locally closed, irreducible, smooth subvariety of dimension $n^2-\sum_i\mu_i^2+k$.</p>
-<p><em>Proof.</em> The centraliser of a matrix with multiplicities $\mu$ has dimension $\sum_i\mu_i^2$ when the matrix is generic in its similarity class, so the similarity class has dimension $n^2-\sum_i\mu_i^2$. The eigenvalues are $k$ free parameters, and the stratum is the union of the classes over the eigenvalues, so the dimension is $n^2-\sum_i\mu_i^2+k$. The stratum is the image of the map (eigenvalues, frame, nilpotent part) and is smooth at the points where the frame is chosen generically. $\square$</p>
+<p><em>Proof.</em> The centraliser of a matrix with multiplicities $\mu$ has dimension $\sum_i\mu_i^2$ when the matrix is generic in its similarity class, so the similarity class has dimension $n^2-\sum_i\mu_i^2$. The eigenvalues are $k$ free parameters, and the stratum is the union of the classes over the eigenvalues, so the dimension is $n^2-\sum_i\mu_i^2+k$. The stratum is the image of the map (eigenvalues, frame, nilpotent part) and is smooth at the points where the frame is chosen generically.</p>
 <p><strong>The table at $n=4$.</strong></p>
 <div class="table-scroll"><table>
 <thead>
@@ -145,15 +145,15 @@ where $k$ is the number of parts; the regular stratum $\mu=(1,\dots,1)$ is Zaris
 <p><strong>The table at $n=5$.</strong> $1^5$: $25$; $2+1+1+1$: $22$; $2+2+1$: $19$; $3+1+1$: $17$; $3+2$: $14$; $4+1$: $10$; $5$: $1$. Seven strata, one per partition of five.</p>
 <h2 id="the-zariski-topology">The Zariski Topology</h2>
 <p><strong>Proposition.</strong> The regular stratum $S_{(1,\dots,1)}$ is Zariski open and dense, and its complement is the hypersurface $\Delta=0$.</p>
-<p><em>Proof.</em> The complement is the zero locus of the single polynomial $\Delta$, which is not identically zero. $\square$</p>
+<p><em>Proof.</em> The complement is the zero locus of the single polynomial $\Delta$, which is not identically zero.</p>
 <p><strong>The frontier condition.</strong> The closure of $S_\mu$ is the union of the strata whose partition refines $\mu$, that is, the strata obtained by splitting the parts of $\mu$.</p>
-<p><em>Proof.</em> Coalescing eigenvalues is a closed condition, and splitting them is an open condition within the closure, so the closure contains exactly the coarsenings. $\square$</p>
+<p><em>Proof.</em> Coalescing eigenvalues is a closed condition, and splitting them is an open condition within the closure, so the closure contains exactly the coarsenings.</p>
 <p><strong>The consequence.</strong> The stratification is a stratification in the sense of Whitney: the closures are unions of strata and the frontier condition holds. It is not the stratification by rank, which is a different partition.</p>
 <h2 id="the-operators">The Operators</h2>
 <p><strong>The inner automorphisms.</strong> $T_{g,g^{-1}}$ preserves every stratum exactly, because conjugation preserves the multiset of eigenvalues including multiplicities.</p>
 <p><strong>The transpose.</strong> $F$ preserves every stratum, since the characteristic polynomial of $X^{\mathsf T}$ is that of $X$.</p>
 <p><strong>The one-sided family.</strong> $L_A$ preserves the stratification only when $A$ is a scalar, and otherwise it does not map strata to strata in a controlled way: the multiplicity pattern of $AX$ is not determined by those of $A$ and $X$.</p>
-<p><em>Proof.</em> $\operatorname{rank}(AX)\le\operatorname{rank}A$, and the eigenvalues of $AX$ are not functions of those of $A$ and $X$. The example $X=\operatorname{diag}(1,2)$, $A=\operatorname{diag}(1,\tfrac12)$ sends the regular stratum to the scalar stratum. $\square$</p>
+<p><em>Proof.</em> $\operatorname{rank}(AX)\le\operatorname{rank}A$, and the eigenvalues of $AX$ are not functions of those of $A$ and $X$. The example $X=\operatorname{diag}(1,2)$, $A=\operatorname{diag}(1,\tfrac12)$ sends the regular stratum to the scalar stratum.</p>
 <p><strong>The two-sided family.</strong> $T_{A,B}$ has the same freedom, with $\operatorname{rank}(AXB)\le\min(\operatorname{rank}A,\operatorname{rank}B)$ and no control over the multiplicities.</p>
 <p><strong>The group preserving everything.</strong> The group generated by the inner automorphisms and the transpose preserves every stratum, since these are the automorphisms and the anti-automorphism of the algebra. No larger natural group does.</p>
 <h2 id="the-comparison-with-the-biquaternion-algebra">The Comparison with the Biquaternion Algebra</h2>
