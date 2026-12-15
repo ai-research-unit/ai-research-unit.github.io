@@ -166,6 +166,8 @@
 
 #### [Fractal Analysis](site_map/maths-fractal-analysis.html)
 
+#### [Information Theory](site_map/maths-information-theory.html)
+
 ### [PART IV : GEOMETRY](maths.html#part-iv-geometry)
 
 #### [Foundations of Geometry](site_map/maths-foundations-of-geometry.html)

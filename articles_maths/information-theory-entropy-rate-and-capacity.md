@@ -1,0 +1,103 @@
+# __Information Theory: Entropy, Rate and Capacity__
+
+## Introduction
+
+Information theory counts the number of bits needed to describe, transmit or recover a finite object. Its central quantity is the Shannon entropy, the average surprise of a finite random variable; its central asymptotic statements are the source-coding theorem, which identifies the entropy as the compressed rate of a source, and the noisy-channel coding theorem, which identifies the capacity as the largest rate of reliable transmission. This article is the lead of the category: it fixes the definitions, the inequalities and the coding statements used by the other articles, and it is the public statement of the Shannon entropy cited by *The Probabilistic Method* and the rate and capacity deferred by *Linear Codes over Finite Fields*.
+
+Logarithms in this article are base $2$ unless stated otherwise; the unit is the **bit**. The probabilistic background is *Measure-Theoretic Probability*, and the ergodic form of entropy is *Entropy Rates and the Shannon–McMillan–Breiman Theorem*.
+
+## Entropy
+
+**Definition.** For a finite random variable $X$ with distribution $p(x)$ the **Shannon entropy** is
+
+$$
+H(X)=-\sum_x p(x)\log_2 p(x),
+$$
+
+with the convention $0\log_2 0=0$. For a probability vector $p$ we write $H(p)$ for the same sum. The **binary entropy** is $H(\delta)=-\delta\log_2\delta-(1-\delta)\log_2(1-\delta)$ for $0\le\delta\le1$.
+
+**Definition.** The **joint entropy** of $X,Y$ is $H(X,Y)=-\sum_{x,y}p(x,y)\log_2 p(x,y)$; the **conditional entropy** is $H(X\mid Y)=H(X,Y)-H(Y)$; the **relative entropy** of $p$ with respect to $q$ is
+
+$$
+D(p\|q)=\sum_x p(x)\log_2\frac{p(x)}{q(x)};
+$$
+
+and the **mutual information** is $I(X;Y)=H(X)-H(X\mid Y)=D(p_{X,Y}\|p_Xp_Y)$.
+
+**Proposition (basic identities).** $H(X\mid Y)\ge0$, $H(X,Y)=H(X)+H(Y\mid X)=H(Y)+H(X\mid Y)$, and $I(X;Y)=H(X)+H(Y)-H(X,Y)\ge0$. Equivalently $H(X\mid Y)=H(X)$ iff $X,Y$ are independent, and $I(X;Y)=D(p_{X,Y}\|p_Xp_Y)$.
+
+*Proof.* Nonnegativity of conditional entropy is the inequality $\log_2 t\le t-1$ applied to the conditional distributions; the chain rule is algebraic; $I(X;Y)=D(p_{X,Y}\|p_Xp_Y)$ is the definition after expanding logarithms. The inequality $D(p\|q)\ge0$ follows from the same inequality, with equality iff $p=q$.
+
+**Theorem (data-processing inequality).** If $X-Y-Z$ is a Markov chain then
+
+$$
+I(X;Z)\le I(X;Y).
+$$
+
+In particular, a deterministic or random channel cannot increase distinguishability. The proof writes $I(X;Z)=H(X)-H(X\mid Z)$ and uses the conditional Markov property to compare the conditional laws. The inequality is the operating principle of all converse coding statements below.
+
+## Typical sets and source coding
+
+Fix $n$ and a source distribution $p$ on a finite alphabet. The **type** of a sequence $x^n$ is its empirical distribution $\hat p_n$; the sequence is **$\epsilon$-typical** if $\hat p_n$ is within $\epsilon$ of $p$ and every coordinate has the typical exponential probability.
+
+**Theorem (asymptotic equipartition).** For every $\epsilon>0$ and $n$ large, the set $T_\epsilon^{(n)}$ of $\epsilon$-typical sequences satisfies
+
+$$
+2^{-n(H(p)+\epsilon)}\le p(x^n)\le 2^{-n(H(p)-\epsilon)}\quad(x^n\in T_\epsilon^{(n)}),
+$$
+
+and $|T_\epsilon^{(n)}|\le 2^{n(H(p)+\epsilon)}$, with $\mathbb P(X^n\in T_\epsilon^{(n)})\to1$.
+
+**Theorem (source coding).** A memoryless source of entropy $H(p)$ can be prefix-coded at rates $R>H(p)$ with vanishing error, and no prefix code at rate $R<H(p)$ can recover the source with vanishing error. The optimum rate is $H(p)$ bits per source symbol. The converse is the asymptotic equipartition count: at rate $R$, at most $2^{nR}$ codewords are available, while the typical set has $2^{nH(p)}$ members.
+
+A **rate–distortion** pair $(R,D)$ is achievable if there is a code with rate $R$ whose expected distortion between source and reconstruction is at most $D$; the rate–distortion function $R(D)$ is the infimum of achievable rates. For a source $p$ and a distortion measure $d$, the function is the minimisation of $I(X;Y)$ over conditional laws $p(y\mid x)$ with $\mathbb E[d(X,Y)]\le D$.
+
+## Channels and capacity
+
+**Definition.** A **discrete memoryless channel** is a conditional distribution $W(y\mid x)$. Its **capacity** is
+
+$$
+C=\max_{p\in\mathcal P(\mathcal X)} I(X;Y),
+$$
+
+where $X\sim p$ and $Y$ is the output through $W$. A rate $R$ is **achievable** if there are codes of length $n$ with $M_n\ge2^{nR}$ messages and maximal error probability tending to zero.
+
+**Theorem (noisy-channel coding theorem).** For a discrete memoryless channel the capacity $C$ is the supremum of achievable rates; every $R<C$ is achievable, and every $R>C$ fails. The achievability uses a random-coding argument with typical decoding; the converse uses the Fano inequality and the data-processing inequality.
+
+**Example.** For the binary symmetric channel with crossover probability $\delta$ the capacity is $1-H(\delta)$ bits per use; for the binary erasure channel with erasure probability $\epsilon$ it is $1-\epsilon$.
+
+## The ternary entropy function
+
+For the three-way error split used in the tensor-capacity articles, let $(\theta,\alpha,\beta)$ be a probability vector with $\theta+\alpha+\beta=1$ and $\theta,\alpha,\beta\ge0$. Define
+
+$$
+h(\theta,\alpha,\beta)
+=-\theta\log_2\theta-\alpha\log_2\alpha-\beta\log_2\beta ,
+$$
+
+the Shannon entropy of the three-way split. When one coordinate is zero it reduces to a binary entropy; the maximum is $\log_2 3$ at $\theta=\alpha=\beta=1/3$. The counting exponent in *The Method of Types and the Counting of Errors* is this function, and the tensor-geometry estimates use its concavity.
+
+## Summary
+
+Shannon entropy $H(X)=-\sum p\log_2p$ measures the bits of a finite random variable. Joint and conditional entropy, relative entropy and mutual information satisfy the chain rule, nonnegativity and the data-processing inequality. Typical sequences have probability $2^{-n(H(p)\pm\epsilon)}$ and there are at most $2^{n(H(p)+\epsilon)}$ of them, which gives the source-coding rate $H(p)$. Channel capacity is $\max_p I(X;Y)$ and is the threshold for reliable communication. The ternary entropy $h(\theta,\alpha,\beta)$ is the three-way specialisation used by the method of types.
+
+## Summary of Notation
+
+| Symbol | Meaning |
+|---|---|
+| $H(X)$, $H(p)$ | Shannon entropy in bits |
+| $H(\delta)$ | Binary entropy |
+| $H(X,Y)$, $H(X\mid Y)$ | Joint and conditional entropy |
+| $D(p\|q)$ | Relative entropy |
+| $I(X;Y)$ | Mutual information |
+| $T_\epsilon^{(n)}$ | Typical set |
+| $C$ | Channel capacity |
+| $R(D)$ | Rate–distortion function |
+| $h(\theta,\alpha,\beta)$ | Ternary entropy |
+
+## Further Reading
+
+- Claude E. Shannon, "A mathematical theory of communication", *Bell System Technical Journal* 27 (1948), 379–423 and 623–656.
+- Thomas M. Cover and Joy A. Thomas, *Elements of Information Theory* (Wiley, 2nd ed. 2006).
+- Imre Csiszár and János Körner, *Information Theory: Coding Theorems for Discrete Memoryless Systems* (Academic Press, 1981).
+- David J. C. MacKay, *Information Theory, Inference, and Learning Algorithms* (Cambridge University Press, 2003).

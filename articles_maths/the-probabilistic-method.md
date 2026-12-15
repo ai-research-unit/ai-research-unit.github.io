@@ -9,7 +9,7 @@ This article develops the method and its principal techniques. It sets out the c
 
 The place of the article is fixed by four boundaries.
 
-- The **probability** — the probability space, the expectation, the moments, the inequalities of Markov and Chebyshev, the independence, the laws of large numbers, the martingales and the entropy — is the block *Measure-Theoretic Probability* through *Ergodic Theory*, and this article uses those results throughout: the Markov and Chebyshev inequalities are the first-moment and second-moment engines, the Azuma inequality is the martingale concentration inequality, and the entropy method of the last sections uses the Kolmogorov–Sinai entropy of *Ergodic Theory* and the Shannon entropy of *Measure-Theoretic Probability*.
+- The **probability** — the probability space, the expectation, the moments, the inequalities of Markov and Chebyshev, the independence, the laws of large numbers, the martingales and the entropy — is the block *Measure-Theoretic Probability* through *Ergodic Theory*, and this article uses those results throughout: the Markov and Chebyshev inequalities are the first-moment and second-moment engines, the Azuma inequality is the martingale concentration inequality, and the entropy method of the last sections uses the Kolmogorov–Sinai entropy of *Entropy Rates and the Shannon–McMillan–Breiman Theorem* and the Shannon entropy of *Information Theory: Entropy, Rate and Capacity*.
 - The **combinatorics, the graph theory and the extremal problems** — the Ramsey numbers, the chromatic number, the independence number, the set systems, the hypergraphs, the discrepancy of set systems and the counting arguments — are the subject of the Part I articles on combinatorics and of *Combinatorial Group Theory*, and the finite counting under the action of a group — the orbit-counting lemma, the cycle index, the symmetric group, the generation of a finite group by random elements — is *Combinatorial Group Theory* and the group-theory articles of Part I. The probabilistic statements about the generation of a group and about the Cayley graphs are proved by the method and quoted from there.
 - The **number-theoretic** uses of the method — the random sieve, the distribution of arithmetic functions, the random multiplicative functions and the limiting distributions — are treated in the **arithmetic articles** of Part I, in particular *Analytic Number Theory*, supply the objects. This article does not develop number theory.
 - The **random walks on groups** and the random walks whose trajectories are the objects of the method, and the **applications of the method to the analysis of a fixed number system** are Part V's. No physics is invoked.
@@ -140,15 +140,7 @@ The alteration method is the second of the classical techniques: one first produ
 
 ### The Entropy Method
 
-**Theorem (Shearer's inequality; Kahn).** Let $X = (X_1,\dots,X_n)$ be a random vector with values in a finite product and, for a family $\mathcal{F}$ of subsets of $\{1,\dots,n\}$ covering every coordinate, let $X_F$ be the restriction to $F$. Then
-
-$$
-H(X) \leq \sum_{F\in\mathcal{F}}H(X_F),
-$$
-
-where $H$ is the Shannon entropy. In particular the number of independent sets of a graph can be bounded by the entropy of a random independent set conditioned on its restriction to the vertices of higher degree, and the bound is asymptotically sharp for regular graphs.
-
-The entropy method replaces the union bound by an entropy inequality, and it is the quantitative refinement of the first moment method: the logarithm of the number of configurations is bounded by the sum of the entropies of the local restrictions, and the local entropies are computed from the degrees. For a graph on $n$ vertices with maximum degree $d$, applying the inequality to the covering family of the closed neighbourhoods of the vertices bounds the number of independent sets by $2^{n(1+o(1))\log_2(d+1)/d}$; the method was introduced by Kahn to determine the asymptotic number of independent sets and proper colourings of a graph, and it is the discrete form of the counting arguments of statistical mechanics.
+Shearer's inequality and the entropy method are developed in *Shearer's Inequality and the Entropy Method*; the container method below uses the same entropy estimate. The notation $H$ for Shannon entropy and the local-degree counting argument are fixed there.
 
 ### The Container Method
 

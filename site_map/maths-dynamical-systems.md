@@ -26,8 +26,6 @@
 
 <a href="../articles_maths/the-koopman-operator.html">The Koopman Operator</a>
 
-<a href="../articles_maths/the-transfer-operator.html">The Transfer Operator</a>
-
 <a href="../articles_maths/the-flow-operator.html">The Flow Operator</a>
 
 <a href="../articles_maths/the-poincare-map.html">The Poincaré Map</a>

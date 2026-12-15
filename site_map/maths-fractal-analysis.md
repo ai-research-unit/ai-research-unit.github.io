@@ -6,8 +6,6 @@
 
 <a href="../articles_maths/the-self-similar-measure-and-the-invariant-measure.html">The Self-Similar Measure and the Invariant Measure</a>
 
-<a href="../articles_maths/multifractal-analysis-and-the-legendre-transform.html">Multifractal Analysis and the Legendre Transform</a>
-
 <a href="../articles_maths/the-laplacian-on-a-self-similar-set.html">The Laplacian on a Self-Similar Set</a>
 
 ### Operator Theory
