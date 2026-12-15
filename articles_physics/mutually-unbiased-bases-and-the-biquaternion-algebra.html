@@ -79,7 +79,7 @@
 <p>Two orthonormal bases of a $d$-dimensional complex vector space are <strong>mutually unbiased</strong> when every vector of one has the same squared overlap, $1/d$, with every vector of the other. In this case a measurement in one basis yields no information whatever about a measurement in the other: the outcome distributions are as far from correlated as the formalism permits. Mutually unbiased bases are the extreme case of incompatible measurements, they underpin quantum key distribution, and a complete set of them permits the reconstruction of a state from the outcome probabilities of $d+1$ measurements.</p>
 <p>In the biquaternion framework the bases of the defining module are the idempotent bases of the Hermitian subspace. A basis of rays is a complete family of orthogonal rank-one idempotents, $\{\tilde\Pi_{\mathrm{id},i}\}$ with $\tilde\Pi_{\mathrm{id},i}\tilde\Pi_{\mathrm{id},j} = \delta_{ij}\tilde\Pi_{\mathrm{id},i}$ and $\sum_{\imath}\tilde\Pi_{\mathrm{id},i} = e_t$, and the Hilbert-space overlap between two rays is the normalised Hermitian form of their idempotents, read as the scalar pairing,</p>
 <p>$$
-\bigl|\langle \tilde{Ξ}|\xi_{\mathrm{alt}}\rangle\bigr|^2 = 2\,\mathrm{Sc}\bigl(\tilde\Pi_{\mathrm{id}}(\tilde{Ξ})\tilde\Pi_{\mathrm{id}}(\xi_{\mathrm{alt}})\bigr).
+\bigl|\tilde{Ξ}^{\dagger}\xi_{\mathrm{alt}}\bigr|^2 = 2\,\mathrm{Sc}\bigl(\tilde\Pi_{\mathrm{id}}(\tilde{Ξ})\tilde\Pi_{\mathrm{id}}(\xi_{\mathrm{alt}})\bigr).
 $$</p>
 <p>The mutual-unbiasedness condition therefore reads, in the algebra,</p>
 <p>$$
@@ -109,7 +109,7 @@ $$</p>
 $$</p>
 <p>using $2\,\mathrm{Sc}(e_t)=2$, $2\,\mathrm{Sc}(i\vec e_{\imath})=0$ and $2\,\mathrm{Sc}((i\vec e_{\imath})(i\vec e_{\jmath})) = 2\delta_{\imath\jmath}$. In Hilbert-space terms this is the squared overlap</p>
 <p>$$
-\bigl|\langle \tilde{Ξ}(\vec u)|\tilde{Ξ}(\vec u_{\jmath})\rangle\bigr|^2 = \tfrac{1}{2}\bigl(1-\vec u\cdot\vec v\bigr),
+\bigl|\tilde{Ξ}(\vec u)^{\dagger}\tilde{Ξ}(\vec u_{\jmath})\bigr|^2 = \tfrac{1}{2}\bigl(1-\vec u\cdot\vec v\bigr),
 $$</p>
 <p>which vanishes for antipodal directions and equals one for coincident directions. The normalised Hermitian form, read through the scalar part, is thus a measure of the distinguishability of two rays, and it is the object that the mutual-unbiasedness condition constrains.</p>
 <h3 id="the-three-coordinate-bases">The three coordinate bases</h3>
@@ -139,7 +139,7 @@ $$</p>
 $$</p>
 <p>independently of the signs. In the Hilbert-space language,</p>
 <p>$$
-\bigl|\langle \tilde{Ξ}_{s}(\vec u_j)|\tilde{Ξ}_{s_2}(\vec u_{\imath})\rangle\bigr|^2 = \tfrac{1}{2} = \frac{1}{d},
+\bigl|\tilde{Ξ}_{s}(\vec u_j)^{\dagger}\tilde{Ξ}_{s_2}(\vec u_{\imath})\bigr|^2 = \tfrac{1}{2} = \frac{1}{d},
 \qquad d=2 ,
 $$</p>
 <p>so <strong>the three coordinate bases are pairwise mutually unbiased</strong>. The derivation used only the algebra's product rules and the scalar part; unbiasedness is a property of the three imaginary units and their orthogonality, not an additional geometric input.</p>
@@ -189,7 +189,7 @@ $$</p>
 <h3 id="complementarity-and-information">Complementarity and information</h3>
 <p>The information content of the MUB structure is that the three bases are <strong>maximally complementary</strong>: certainty in one is total ignorance in the others. If the state is one of the two idempotents of $\mathcal{B}_{\imath}$, the outcome in that basis is certain, while in either other basis it is $\tfrac12$ for each outcome. The mutual information between the outcomes of measurements in two different bases is therefore zero for every state, which is the operational content of unbiasedness. The three bases are the measurements that reveal the three independent components of the state, and none of them reveals anything about the others' outcomes.</p>
 <h3 id="entropic-uncertainty">Entropic uncertainty</h3>
-<p>Complementarity can be quantified. For two bases with maximum overlap $c = \max_{a,b}|\langle a|b\rangle_{*}|^2 = 1/2$, the Maassen–Uffink inequality bounds the sum of the Shannon entropies of the two outcome distributions:</p>
+<p>Complementarity can be quantified. For two bases with maximum overlap $c = \max_{a,b}|v_a^{\dagger}v_b|^2 = 1/2$, the Maassen–Uffink inequality bounds the sum of the Shannon entropies of the two outcome distributions:</p>
 <p>$$
 H(A) + H(B) \ \geq\ \log_2\frac{1}{c} = \log_2 2 = 1 \ \text{bit} .
 $$</p>
@@ -216,7 +216,7 @@ $$</p>
 <p>$$
 4\,\mathrm{Sc}\bigl(\tilde\Pi_{\mathrm{id},\epsilon}\,\tilde\Pi_{\mathrm{id,prod}}\bigr) = \tfrac{1}{2},
 $$</p>
-<p>not $\tfrac14$. For example $|\langleΞ_{+}|\tilde{Ξ}\rangle\otimes|\tilde{Ξ}\rangle|^2 = \tfrac12$ for any product state. Hence <strong>the Bell basis is not mutually unbiased with respect to the product basis</strong>, and the two cannot belong to one complete set of MUBs. This is an instructive negative statement: the idempotent basis that the algebra singles out as maximally entangled is also the basis that is maximally <em>biased</em> with respect to the product bases. The two natural structures of $\mathbb{B}\otimes\mathbb{B}$ — maximal entanglement and mutual unbiasedness — do not coincide, and the framework exhibits both without identifying them.</p>
+<p>not $\tfrac14$. For example $\bigl|v_{\Xi_{+}}^{\dagger}\bigl(v_{\tilde{Ξ}}\otimes v_{\tilde{Ξ}}\bigr)\bigr|^2 = \tfrac12$ for any product state. Hence <strong>the Bell basis is not mutually unbiased with respect to the product basis</strong>, and the two cannot belong to one complete set of MUBs. This is an instructive negative statement: the idempotent basis that the algebra singles out as maximally entangled is also the basis that is maximally <em>biased</em> with respect to the product bases. The two natural structures of $\mathbb{B}\otimes\mathbb{B}$ — maximal entanglement and mutual unbiasedness — do not coincide, and the framework exhibits both without identifying them.</p>
 <h2 id="what-the-framework-does-and-does-not-add">What the Framework Does and Does Not Add</h2>
 <p><strong>What it does.</strong></p>
 <ul>

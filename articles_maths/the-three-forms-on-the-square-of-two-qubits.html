@@ -193,7 +193,7 @@ $$</p>
 <p>so $\omega\otimes\omega$ is invariant under the local group. The same computation for $\varepsilon\otimes\varepsilon$ gives $\varepsilon(a,c)\varepsilon(b,d)$ only when $u=v$, so it is invariant diagonally and not locally. <strong>The local group is the one that matters physically</strong> — a basis change in one subsystem is not a basis change in the other — and its unique invariant bilinear form is $\omega\otimes\omega$. One invariant, one measure.</p>
 <p><strong>The mixed pairings are not invariants.</strong> $\varepsilon\otimes\omega$ is invariant under the diagonal $\mathrm{SL}(2)$ only up to the sign of one factor, and its invariance group is smaller. The corpus uses it, in the form of the twisted product of <em>The Tensor Square of $\mathbb{C}^2$</em>, but it is not an invariant of the full group and it is not one of the two.</p>
 <h2 id="the-determinant">The Determinant</h2>
-<p><strong>The reading.</strong> Let $|\psi\rangle=\sum_{i,j}c_{ij}\,e_i\otimes e_j$ and let $c$ be the $2\times2$ matrix of coefficients. Its two columns are two vectors of $S$, and</p>
+<p><strong>The reading.</strong> Let $v_\psi=\sum_{i,j}c_{ij}\,e_i\otimes e_j$ be the auxiliary module vector in $S\otimes S$, with $c$ the $2\times2$ matrix of coefficients, and let $\widetilde\Pi_\psi=v_\psi v_\psi^{*}/(v_\psi^{*}v_\psi)$ be the pure state it represents in $\mathbb{B}\otimes_{\mathbb{C}}\mathbb{B}$. The two columns of $c$ are vectors of $S$, and</p>
 <p>$$
 \det c=\omega(\text{column}_1,\text{column}_2) ,
 $$</p>
@@ -204,6 +204,7 @@ $$</p>
 <thead>
 <tr>
 <th>state</th>
+<th>module representative $v_\psi$</th>
 <th>$c$</th>
 <th style="text-align: right;">$\det c$</th>
 <th style="text-align: right;">$C=2\lvert\det c\rvert$</th>
@@ -211,25 +212,29 @@ $$</p>
 </thead>
 <tbody>
 <tr>
-<td>$\lvert 00\rangle$</td>
+<td>$\widetilde\Pi_{\mathrm{id},00}$</td>
+<td>$e_0\otimes e_0$</td>
 <td>$\begin{pmatrix}1&amp;0\\0&amp;0\end{pmatrix}$</td>
 <td style="text-align: right;">$0$</td>
 <td style="text-align: right;">$0$</td>
 </tr>
 <tr>
-<td>$(\lvert 00\rangle+\lvert 01\rangle)/\sqrt2$</td>
+<td>$\widetilde\Pi_{\psi}$</td>
+<td>$(e_0\otimes e_0+e_0\otimes e_1)/\sqrt2$</td>
 <td>$\tfrac{1}{\sqrt2}\begin{pmatrix}1&amp;1\\0&amp;0\end{pmatrix}$</td>
 <td style="text-align: right;">$0$</td>
 <td style="text-align: right;">$0$</td>
 </tr>
 <tr>
-<td>$(\lvert 00\rangle+\lvert 11\rangle)/\sqrt2$</td>
+<td>$\widetilde\Pi_{\psi'}$</td>
+<td>$(e_0\otimes e_0+e_1\otimes e_1)/\sqrt2$</td>
 <td>$\tfrac{1}{\sqrt2}\begin{pmatrix}1&amp;0\\0&amp;1\end{pmatrix}$</td>
 <td style="text-align: right;">$\tfrac12$</td>
 <td style="text-align: right;">$1$</td>
 </tr>
 <tr>
-<td>$(\lvert 01\rangle-\lvert 10\rangle)/\sqrt2$</td>
+<td>$\widetilde\Pi_{\psi''}$</td>
+<td>$(e_0\otimes e_1-e_1\otimes e_0)/\sqrt2$</td>
 <td>$\tfrac{1}{\sqrt2}\begin{pmatrix}0&amp;1\\-1&amp;0\end{pmatrix}$</td>
 <td style="text-align: right;">$-\tfrac12$</td>
 <td style="text-align: right;">$1$</td>
@@ -273,7 +278,7 @@ $$</p>
 </tr>
 <tr>
 <td>$c$</td>
-<td>the $2\times2$ coefficient matrix of a two-qubit state</td>
+<td>the $2\times2$ coefficient matrix of the auxiliary module vector of a two-qubit state</td>
 </tr>
 <tr>
 <td>$\det c$</td>

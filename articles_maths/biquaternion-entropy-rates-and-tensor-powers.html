@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Biquaternion Entropy Rates and Tensor Powers — Biquaternion Universe</title>
+  <meta name="description" content="For a single biquaternion state, the entropy rate of the tensor-power sequence is the entropy per site: For a more general sequence of register states on…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="biquaternion-entropy-rates-and-tensor-powers"><strong>Biquaternion Entropy Rates and Tensor Powers</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>For a single biquaternion state $\tilde\rho$, the <strong>entropy rate</strong> of the tensor-power sequence $\tilde\rho^{\otimes n}$ is the entropy per site:
+$$
+\lim_{n\to\infty}\frac1nS(\tilde\rho^{\otimes n})=S(\tilde\rho).
+$$
+For a more general sequence of register states $\tilde\rho_n$ on $\mathbb B^{\otimes n}$, the entropy rate is the asymptotic entropy per site. This article proves additivity of the biquaternion entropy under tensor products, identifies the product-state rate, proves the existence of the limit for subadditive sequences, and computes two contrasting examples: a product of maximally mixed qubits and a chain of disjoint Bell pairs, whose total entropy rate is zero even though each cut has entropy $\ln2$.</p>
+<p>The conventions are those of <em>Biquaternion Information Theory</em> and <em>Biquaternion Registers</em>. The trace on $\mathbb B^{\otimes n}$ is $2^n\mathrm{Sc}$; the entropy is $S(\tilde\rho)=-2^n\mathrm{Sc}(\tilde\rho\log\tilde\rho)$ in nats. Entropies in bits are divided by $\ln2$.</p>
+<h2 id="tensor-powers-and-additivity">Tensor Powers and Additivity</h2>
+<p><strong>Definition.</strong> The $n$-fold tensor power of a state $\tilde\rho$ is the state
+$$
+\tilde\rho^{\otimes n}=\tilde\rho\otimes\cdots\otimes\tilde\rho
+\quad\text{on }\mathbb B^{\otimes_{\mathbb C}n}.
+$$
+It is normalized because the trace is multiplicative.</p>
+<p><strong>Theorem (additivity).</strong> For states $\tilde\rho_1,\dots,\tilde\rho_n$ on arbitrary biquaternion registers,
+$$
+S(\tilde\rho_1\otimes\cdots\otimes\tilde\rho_n)
+ =S(\tilde\rho_1)+\cdots+S(\tilde\rho_n).
+$$</p>
+<p><em>Proof.</em> Write the spectral resolutions $\tilde\rho_i=\sum_k p_{ik}P_{ik}$. The tensor product has spectral resolution
+$$
+\tilde\rho_1\otimes\cdots\otimes\tilde\rho_n
+ =\sum_{k_1,\dots,k_n}\Bigl(\prod_ip_{ik_i}\Bigr)
+ P_{1k_1}\otimes\cdots\otimes P_{nk_n}.
+$$
+The eigenvalues are the products $\prod_i p_{ik_i}$. Therefore
+$$
+\begin{aligned}
+-S(\tilde\rho_1\otimes\cdots\otimes\tilde\rho_n)
+ &amp;=\sum_{k_1,\dots,k_n}\Bigl(\prod_i p_{ik_i}\Bigr)
+   \sum_j\ln p_{jk_j}\\
+ &amp;=\sum_j\Bigl(\sum_{k_j}p_{jk_j}\ln p_{jk_j}\Bigr)
+   \prod_{i\ne j}\Bigl(\sum_{k_i}p_{ik_i}\Bigr)\\
+ &amp;=\sum_j\sum_{k_j}p_{jk_j}\ln p_{jk_j}
+ =-\sum_jS(\tilde\rho_j).
+\end{aligned}
+$$
+The normalization of each factor is the sum $\sum_{k_i}p_{ik_i}=1$. $\square$</p>
+<p><strong>Corollary.</strong> For a single state,
+$$
+S(\tilde\rho^{\otimes n})=n\,S(\tilde\rho),
+$$
+so the tensor-power entropy rate is
+$$
+\lim_{n\to\infty}\frac1nS(\tilde\rho^{\otimes n})=S(\tilde\rho).
+$$
+In particular, the maximally mixed qubit has rate $\ln2$ nats per site, and a pure state has rate $0$.</p>
+<h2 id="general-sequences-and-subadditivity">General Sequences and Subadditivity</h2>
+<p><strong>Definition.</strong> For a sequence of states $\tilde\rho_n$ on $\mathbb B^{\otimes n}$, the <strong>entropy rate</strong> is
+$$
+\underline S=\liminf_{n\to\infty}\frac{S(\tilde\rho_n)}{n},
+\qquad
+\overline S=\limsup_{n\to\infty}\frac{S(\tilde\rho_n)}{n}
+$$
+when these agree, the common value is called the entropy rate.</p>
+<p><strong>Theorem (subadditive limit).</strong> Suppose the sequence is consistent in the sense that
+$$
+S(\tilde\rho_{n+m})\le S(\tilde\rho_n)+S(\tilde\rho_m)
+\qquad(n,m\ge1).
+$$
+Then the limit $S(\tilde\rho_n)/n$ exists and equals $\inf_{n\ge1}S(\tilde\rho_n)/n$.</p>
+<p><em>Proof.</em> This is Fekete's subadditivity lemma. For completeness, let $a_n=S(\tilde\rho_n)$. Fix $k$ and write $n=qk+r$ with $0\le r&lt;k$. Subadditivity gives $a_n\le q a_k+a_r$, hence
+$$
+\limsup_{n\to\infty}\frac{a_n}{n}\le\frac{a_k}{k}.
+$$
+Taking the infimum over $k$ gives $\limsup a_n/n\le\inf a_k/k\le\liminf a_n/n$, so all three agree. $\square$</p>
+<p><strong>Proposition (rates under marginals).</strong> Let $\tilde\rho_{1\dots n}$ be a stationary register state, so that the entropy of a block depends only on its length; write $a_n=S(\tilde\rho_{1\dots n})$. Then subadditivity gives
+$$
+S(\tilde\rho_{1\dots n})\le S(\tilde\rho_{1\dots k})+S(\tilde\rho_{k+1\dots n})
+\ \Longrightarrow\ a_{n}\le a_k+a_{n-k}.
+$$
+Thus $a_n$ is subadditive and the entropy rate exists as the limit $a_n/n$. For a nonstationary sequence the limit need not exist, and the block entropy $S(\tilde\rho_{1\dots k})$ is still defined but does not by itself determine a single-rate law. The finite-width block entropy is the object in the cut bound; the total entropy rate is the object in this article. They are different quantities: the first is a boundary/block quantity, the second a volume quantity unless the state is highly correlated.</p>
+<h2 id="product-states">Product States</h2>
+<p>For a product state of non-identical states,
+$$
+\tilde\rho_{1\dots n}=\tilde\rho_1\otimes\cdots\otimes\tilde\rho_n,
+$$
+additivity gives
+$$
+S(\tilde\rho_{1\dots n})=\sum_{i=1}^nS(\tilde\rho_i).
+$$
+If the local states are all equal to $\tilde\rho$, the rate is $S(\tilde\rho)$. If they vary, the limit may fail unless Cesàro averages converge; the <strong>average entropy density</strong> is
+$$
+\frac1n\sum_{i=1}^nS(\tilde\rho_i),
+$$
+whose limit is the entropy rate when it exists.</p>
+<p><strong>Example (maximally mixed chain).</strong> Take $\tilde\rho_i=e_t/2$ for every site. Then $S(\tilde\rho_{1\dots n})=n\ln2$ and the rate is $\ln2$ nats per site (one bit per site). This is the volume-law benchmark.</p>
+<h2 id="disjoint-bell-pairs">Disjoint Bell Pairs</h2>
+<p><strong>Definition.</strong> For an even number $n=2m$ of sites, let
+$$
+\tilde\rho_{1\dots 2m}
+ =\widetilde\Pi_{\mathrm{id},\epsilon_1}^{(1,2)}\otimes\widetilde\Pi_{\mathrm{id},\epsilon_2}^{(3,4)}
+ \otimes\cdots\otimes\widetilde\Pi_{\mathrm{id},\epsilon_m}^{(2m-1,2m)},
+$$
+where each $\widetilde\Pi_{\mathrm{id},\epsilon_k}$ is one of the Bell idempotents of $\mathbb B\otimes\mathbb B$ from <em>Biquaternion Registers</em>, embedded in the indicated pair of sites.</p>
+<p><strong>Theorem.</strong> The total state is pure, so
+$$
+S(\tilde\rho_{1\dots2m})=0
+$$
+for every $m$, and the entropy rate is $0$. Nevertheless, a block of $2k+1$ consecutive sites has entropy $\ln2$ if its boundary cuts one Bell pair, or $0$ if the block is a union of whole pairs.</p>
+<p><em>Proof.</em> Each Bell idempotent is a rank-one projection, and a product of rank-one projections is a rank-one projection; its entropy is zero. For the block, each Bell pair contributes $\ln2$ to the entropy of a region containing exactly one of its sites and $0$ if it contains both or neither. In a contiguous block of a chain of disjoint adjacent pairs, at most one pair is split, hence the block entropy is at most $\ln2$; it equals $\ln2$ precisely when the block starts or ends in the middle of a pair. $\square$</p>
+<p><strong>Reading.</strong> The total entropy rate is zero: the number of independent Bell pairs grows like $n/2$, but they are pure correlations and contribute no total entropy. The cut entropy, in contrast, can equal $\ln2$ at every split boundary, which is the discrete area-law bound of <em>Biquaternion Entropy Inequalities</em> with one crossing bond. The two rates are not in conflict: $S(\tilde\rho_{1\dots n})/n$ is the entropy of the whole state per site, while the cut entropy is the entropy of a block. The former is zero and the latter is $\ln2$ at the cut.</p>
+<h2 id="a-classical-markov-chain">A Classical Markov Chain</h2>
+<p>Take two Peirce projections $\widetilde\Pi_{\mathrm{id},0},\widetilde\Pi_{\mathrm{id},1}$ at each site, and let $X_1,\dots,X_n$ be a stationary binary Markov chain represented by the diagonal register state
+$$
+\tilde\rho_n=\sum_{x_1,\dots,x_n}p(x_1,\dots,x_n)\,
+ \widetilde\Pi_{\mathrm{id},x_1}\otimes\cdots\otimes\widetilde\Pi_{\mathrm{id},x_n}.
+$$
+The entropy is the classical Shannon entropy of the chain, and the marginal of the first $k$ symbols gives the block entropy.</p>
+<p><strong>Example (binary symmetric Markov chain).</strong> Suppose the transition matrix is
+$$
+P=\begin{pmatrix}1-\varepsilon&amp;\varepsilon\\ \varepsilon&amp;1-\varepsilon\end{pmatrix},
+\qquad 0&lt;\varepsilon&lt;1,
+$$
+with stationary distribution $(1/2,1/2)$. Then
+$$
+S(\tilde\rho_n)=\ln2+(n-1)h_{\mathrm{nat}}(\varepsilon),
+$$
+and the entropy rate is
+$$
+\lim_{n\to\infty}\frac{S(\tilde\rho_n)}{n}=h_{\mathrm{nat}}(\varepsilon).
+$$
+For $\varepsilon=0$ the chain is constant, $h(0)=0$, and the rate is $0$; for $\varepsilon=1$ it alternates deterministically, $h(1)=0$, and the rate is $0$; at $\varepsilon=1/2$ the symbols are independent and the rate is $\ln2$.</p>
+<p><em>Proof.</em> The joint distribution is $p(x_1)\prod_{i=1}^{n-1}p(x_{i+1}|x_i)$ by the Markov property. The entropy chain rule gives
+$$
+S(X_1,\dots,X_n)=S(X_1)+\sum_{i=1}^{n-1}S(X_{i+1}|X_1,\dots,X_i)
+=\ln2+(n-1)h_{\mathrm{nat}}(\varepsilon),
+$$
+because the chain is stationary and conditionally the next symbol depends only on the previous one with error probability $\varepsilon$. $\square$</p>
+<h2 id="relative-entropy-rate">Relative Entropy Rate</h2>
+<p>For product states the relative entropy is also additive:
+$$
+S(\tilde\rho^{\otimes n}\|\sigma^{\otimes n})=n\,S(\tilde\rho\|\sigma).
+$$
+Hence the <strong>relative entropy rate</strong> of two product sequences is
+$$
+\lim_{n\to\infty}\frac1nS(\tilde\rho^{\otimes n}\|\sigma^{\otimes n})
+ =S(\tilde\rho\|\sigma).
+$$
+The finite-n relative entropy is the exponent in the likelihood ratio test and is the quantity whose asymptotic rate is the Chernoff/Sanov rate of <em>Biquaternion Large Deviations and the Rate Function</em>.</p>
+<h2 id="summary">Summary</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>quantity</th>
+<th>definition</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>tensor-power entropy</td>
+<td>$S(\tilde\rho^{\otimes n})$</td>
+<td>$nS(\tilde\rho)$</td>
+</tr>
+<tr>
+<td>product entropy rate</td>
+<td>$\lim S(\tilde\rho^{\otimes n})/n$</td>
+<td>$S(\tilde\rho)$</td>
+</tr>
+<tr>
+<td>maximally mixed qubit rate</td>
+<td>$\tilde\rho=e_t/2$</td>
+<td>$\ln2$ per site</td>
+</tr>
+<tr>
+<td>pure product rate</td>
+<td>$\tilde\rho$ pure</td>
+<td>$0$</td>
+</tr>
+<tr>
+<td>Bell-pair chain total rate</td>
+<td>disjoint Bell pairs</td>
+<td>$0$</td>
+</tr>
+<tr>
+<td>Bell-pair cut entropy</td>
+<td>one Bell pair split</td>
+<td>$\ln2$</td>
+</tr>
+<tr>
+<td>symmetric Markov rate</td>
+<td>error $\varepsilon$</td>
+<td>$h_{\mathrm{nat}}(\varepsilon)$</td>
+</tr>
+<tr>
+<td>relative-entropy product rate</td>
+<td>$\tilde\rho\|\sigma$</td>
+<td>$S(\tilde\rho\|\sigma)$</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="biquaternion-information-theory-states-entropy-and-relative-entropy.html">Biquaternion Information Theory: States, Entropy and Relative Entropy</a>. The entropy and relative-entropy conventions.</li>
+<li><a href="biquaternion-registers-tensor-products-partial-trace-and-entanglement.html">Biquaternion Registers: Tensor Products, Partial Trace and Entanglement</a>. Tensor products, Bell idempotents and the partial trace.</li>
+<li><a href="entropy-rates-and-the-shannon-mcmillan-breiman-theorem.html">Entropy Rates and the Shannon–McMillan–Breiman Theorem</a>. The classical entropy-rate theorem.</li>
+<li><a href="biquaternion-large-deviations-and-the-rate-function.html">Biquaternion Large Deviations and the Rate Function</a>. The relative-entropy rate and its large-deviation interpretation.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

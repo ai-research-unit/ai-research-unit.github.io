@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Biquaternion Gibbs States and the Modular Hamiltonian — Biquaternion Universe</title>
+  <meta name="description" content="A Gibbs state is the state of maximal entropy at fixed mean energy, or equivalently the state that minimizes the free energy. In the biquaternion algebra…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="biquaternion-gibbs-states-and-the-modular-hamiltonian"><strong>Biquaternion Gibbs States and the Modular Hamiltonian</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>A <strong>Gibbs state</strong> is the state of maximal entropy at fixed mean energy, or equivalently the state that minimizes the free energy. In the biquaternion algebra the Hamiltonian is a Hermitian element $H\in\mathbb B_\Psi$, the exponential is the spectral exponential of the two-point spectrum, and the normalising factor is the partition function. This article defines the Gibbs state, proves the variational principle, introduces the modular Hamiltonian $K=-\log\tilde\rho$, and computes the qubit example explicitly.</p>
+<p>The state, entropy and relative-entropy conventions are those of <em>Biquaternion Information Theory: States, Entropy and Relative Entropy</em>. At the element level the scalar convention is $2\,\mathrm{Sc}$ (the trace belongs to the named matrix image) and the algebra is $\mathbb B\cong M_2(\mathbb C)$.</p>
+<h2 id="gibbs-states">Gibbs States</h2>
+<p><strong>Definition.</strong> Let $H\in\mathbb B_\Psi$ be a Hamiltonian and let $\beta&gt;0$ be the inverse temperature. The <strong>partition function</strong> is
+$$
+Z(\beta)=2\,\mathrm{Sc}\bigl(e^{-\beta H}\bigr)=2\,\mathrm{Sc}(e^{-\beta H}),
+$$
+where the exponential is defined by the spectral calculus. The <strong>Gibbs state</strong> is
+$$
+\tilde\rho_\beta=\frac{e^{-\beta H}}{Z(\beta)}.
+$$
+It is a state: $e^{-\beta H}&gt;0$ and its normalising scalar is $Z&gt;0$.</p>
+<p><strong>Definition.</strong> The <strong>equilibrium free energy</strong> is
+$$
+F_\beta(H)=-\frac{1}{\beta}\ln Z(\beta).
+$$
+The <strong>mean energy</strong> of a state $\tilde\rho$ is $\langle H\rangle_\tilde\rho=2\,\mathrm{Sc}(H\tilde\rho)$.</p>
+<p><strong>Proposition.</strong> The Gibbs state has mean energy
+$$
+\langle H\rangle_{\tilde\rho_\beta}
+ =-\frac{\partial}{\partial\beta}\ln Z(\beta),
+$$
+and entropy
+$$
+S(\tilde\rho_\beta)=\ln Z(\beta)+\beta\langle H\rangle_{\tilde\rho_\beta}.
+$$
+Equivalently, $F_\beta=\langle H\rangle_{\tilde\rho_\beta}-\beta^{-1}S(\tilde\rho_\beta)$.</p>
+<p><em>Proof.</em> Differentiate $\ln Z$:
+$$
+-\frac{\partial_\beta Z}{Z}
+ =-\frac{2\,\mathrm{Sc}(-H e^{-\beta H})}{Z}
+ =2\,\mathrm{Sc}(H\tilde\rho_\beta).
+$$
+For the entropy, use $\log\tilde\rho_\beta=-\beta H-\ln Z\,e_t$:
+$$
+S(\tilde\rho_\beta)
+ =-2\,\mathrm{Sc}(\tilde\rho_\beta\log\tilde\rho_\beta)
+ =\beta\langle H\rangle_{\tilde\rho_\beta}+\ln Z.
+$$
+The free-energy identity follows by rearranging. $\square$</p>
+<h2 id="the-variational-principle">The Variational Principle</h2>
+<p><strong>Theorem (Gibbs variational principle).</strong> For every state $\tilde\rho$ and every $\beta&gt;0$,
+$$
+S(\tilde\rho\|\tilde\rho_\beta)\ge0,
+$$
+with equality if and only if $\tilde\rho=\tilde\rho_\beta$. Equivalently,
+$$
+S(\tilde\rho)\le\beta\bigl(\langle H\rangle_\tilde\rho-F_\beta\bigr),
+$$
+and the right side is the entropy of the Gibbs state when $\tilde\rho=\tilde\rho_\beta$.</p>
+<p><em>Proof.</em> Compute the relative entropy against the Gibbs state:
+$$
+S(\tilde\rho\|\tilde\rho_\beta)
+ =2\,\mathrm{Sc}\tilde\rho\bigl(\log\tilde\rho-\log\tilde\rho_\beta\bigr)
+ =-S(\tilde\rho)+\beta2\,\mathrm{Sc}(H\tilde\rho)+\ln Z(\beta).
+$$
+Since $-\ln Z=\beta F_\beta$,
+$$
+S(\tilde\rho\|\tilde\rho_\beta)
+ =\beta\bigl(\langle H\rangle_\tilde\rho-F_\beta\bigr)-S(\tilde\rho).
+$$
+The left side is nonnegative and vanishes only at $\tilde\rho=\tilde\rho_\beta$. Rearranging gives the entropy bound. $\square$</p>
+<p><strong>Corollary (free-energy minimum).</strong> The functional
+$$
+\mathcal F_\beta(\tilde\rho)=\langle H\rangle_\tilde\rho-\frac1\beta S(\tilde\rho)
+$$
+is minimized uniquely at $\tilde\rho=\tilde\rho_\beta$, with minimum $F_\beta(H)$.</p>
+<p><em>Proof.</em> From the computation, $S(\tilde\rho\|\tilde\rho_\beta)=\beta(\mathcal F_\beta(\tilde\rho)-F_\beta(H))$. $\square$</p>
+<h2 id="the-modular-hamiltonian">The Modular Hamiltonian</h2>
+<p><strong>Definition.</strong> For a faithful state $\tilde\rho&gt;0$, the <strong>modular Hamiltonian</strong> is
+$$
+K=-\log\tilde\rho.
+$$
+Then $\tilde\rho=e^{-K}$ and $2\,\mathrm{Sc}(e^{-K})=1$. For a Gibbs state,
+$$
+K_\beta=\beta H+\ln Z(\beta)\,e_t.
+$$
+The constant term is central and drops out of every inner automorphism.</p>
+<p><strong>Proposition.</strong> For any state $\tilde\rho$ and faithful state $\sigma=e^{-K_\sigma}$,
+$$
+S(\tilde\rho\|\sigma)=2\,\mathrm{Sc}\bigl(\tilde\rho(K_\sigma+\log\tilde\rho)\bigr)
+ =\langle K_\sigma\rangle_\tilde\rho-S(\tilde\rho).
+$$</p>
+<p><em>Proof.</em> Substitute $\log\sigma=-K_\sigma$ in the definition of relative entropy. $\square$</p>
+<p><strong>Proposition (invariance and additivity).</strong>
+1. The Gibbs state is invariant under the modular flow generated by $K_\beta$:
+   $$
+   e^{itK_\beta}\tilde\rho_\beta e^{-itK_\beta}=\tilde\rho_\beta.
+   $$
+2. For two uncoupled systems with Hamiltonians $H_1,H_2$, the Gibbs state is the product $\tilde\rho_{\beta,1}\otimes\tilde\rho_{\beta,2}$ and the modular Hamiltonians add:
+   $$
+   K_{\beta,12}=K_{\beta,1}\otimes e_t+e_t\otimes K_{\beta,2}.
+   $$</p>
+<p><em>Proof.</em> Part 1 holds because $K_\beta$ commutes with $\tilde\rho_\beta=e^{-K_\beta}$. Part 2 follows from
+$$
+e^{-\beta(H_1\otimes e+e\otimes H_2)}
+ =e^{-\beta H_1}\otimes e^{-\beta H_2}
+$$
+and the multiplicative partition function $Z_{12}=Z_1Z_2$. $\square$</p>
+<h2 id="the-qubit-example">The Qubit Example</h2>
+<p>Let the Hamiltonian be
+$$
+H=\omega\,\widetilde\Pi_{\mathrm{id},-},
+\qquad
+\widetilde\Pi_{\mathrm{id},-}=\frac12\bigl(e_t-i\vec e_z\bigr),
+\qquad\omega&gt;0.
+$$
+The projections $\widetilde\Pi_{\mathrm{id},+},\widetilde\Pi_{\mathrm{id},-}$ are orthogonal rank-one idempotents and $\widetilde\Pi_{\mathrm{id},+}+\widetilde\Pi_{\mathrm{id},-}=e_t$. Thus $H$ has eigenvalues $0$ and $\omega$.</p>
+<p><strong>The Gibbs state.</strong> Put $x=e^{-\beta\omega}\in(0,1)$. Then
+$$
+Z=1+x,\qquad
+\tilde\rho_\beta=\frac{\widetilde\Pi_{\mathrm{id},+} +x\widetilde\Pi_{\mathrm{id},-}}{1+x},
+$$
+with spectral weights
+$$
+p_0=\frac1{1+x},\qquad p_1=\frac{x}{1+x}.
+$$
+The mean energy is
+$$
+\langle H\rangle=\omega p_1=\frac{\omega x}{1+x},
+$$
+and the entropy is
+$$
+S=h_{\mathrm{nat}}(p_0,p_1)
+ =\ln(1+x)-\frac{x}{1+x}\ln x.
+$$
+The free energy is $F=-\beta^{-1}\ln(1+x)$, and the modular Hamiltonian is
+$$
+K_\beta=\beta\omega\widetilde\Pi_{\mathrm{id},-}+\ln(1+x)\,e_t.
+$$</p>
+<p><strong>Limits.</strong>
+- As $\beta\to\infty$, $x\to0$, $p_1\to0$, $\tilde\rho_\beta\to\widetilde\Pi_{\mathrm{id},+}$, $S\to0$, and $\langle H\rangle\to0$.
+- As $\beta\to0$, $x\to1$, $p_0=p_1=1/2$, $\tilde\rho_\beta\to e_t/2$, $S\to\ln2$, and $\langle H\rangle\to\omega/2$.</p>
+<p><strong>A numerical check.</strong> Take $\beta\omega=\ln3$, so $x=1/3$ and $Z=4/3$. Then
+$$
+p_0=\frac34,\qquad p_1=\frac14,\qquad
+S=h_{\mathrm{nat}}\!\left(\frac34\right)\approx0.562335\ \text{nats},
+\qquad
+\langle H\rangle=\frac{\omega}{4}.
+$$
+For the maximally mixed state $\tilde\rho=e_t/2$, the relative entropy to the Gibbs state is
+$$
+S\!\left(\frac{e_t}{2}\Big\|\tilde\rho_\beta\right)
+ =\frac12\ln\frac{1/2}{3/4}+\frac12\ln\frac{1/2}{1/4}
+ =\frac12\ln\frac23+\frac12\ln2
+ \approx0.143841\ \text{nats}.
+$$
+The free energy of the maximally mixed state is $\mathcal F_\beta(e_t/2)=\omega/2-\beta^{-1}\ln2$, while the equilibrium free energy is $F_\beta=\omega/4-\beta^{-1}h_{\mathrm{nat}}(3/4)$. Hence
+$$
+\beta\bigl(\mathcal F_\beta(e_t/2)-F_\beta\bigr)
+ =\beta\frac{\omega}{4}-\ln2+h_{\mathrm{nat}}\!\left(\frac34\right)
+ =\frac{\ln3}{4}-0.130812
+ \approx0.143841,
+$$
+in agreement with the direct relative entropy, as the variational identity requires.</p>
+<h2 id="summary">Summary</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>object</th>
+<th>formula</th>
+<th>qubit value at $x=e^{-\beta\omega}$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>partition function</td>
+<td>$Z=2\,\mathrm{Sc}(e^{-\beta H})$</td>
+<td>$1+x$</td>
+</tr>
+<tr>
+<td>Gibbs state</td>
+<td>$\tilde\rho_\beta=e^{-\beta H}/Z$</td>
+<td>$(p_0,p_1)=(1/(1+x),x/(1+x))$</td>
+</tr>
+<tr>
+<td>free energy</td>
+<td>$F=-\beta^{-1}\ln Z$</td>
+<td>$-\beta^{-1}\ln(1+x)$</td>
+</tr>
+<tr>
+<td>modular Hamiltonian</td>
+<td>$K=-\log\tilde\rho_\beta$</td>
+<td>$\beta\omega\widetilde\Pi_{\mathrm{id},-}+\ln(1+x)e_t$</td>
+</tr>
+<tr>
+<td>variational identity</td>
+<td>$S(\tilde\rho\|\tilde\rho_\beta)=\beta(\mathcal F_\beta(\tilde\rho)-F)$</td>
+<td>checked above</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="biquaternion-information-theory-states-entropy-and-relative-entropy.html">Biquaternion Information Theory: States, Entropy and Relative Entropy</a>. Relative entropy and the state cone.</li>
+<li><a href="biquaternion-thermality-kms-states-and-the-modular-flow.html">Biquaternion Thermality: KMS States and the Modular Flow</a>. The modular flow and the KMS condition.</li>
+<li><a href="gibbs-states-and-the-modular-hamiltonian.html">Gibbs States and the Modular Hamiltonian</a>. The general Part III treatment.</li>
+<li><a href="the-tomita-operator-and-the-j-modular-pair-for-the-biquaternion-algebra.html">The Tomita Operator and the J-Modular Pair for the Biquaternion Algebra</a>. The operator-theoretic origin of the modular Hamiltonian.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

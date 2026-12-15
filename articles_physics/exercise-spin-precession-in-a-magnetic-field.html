@@ -88,9 +88,9 @@ $$</p>
 <p>This is the classic Larmor precession exercise. It exercises the Hamiltonian, the evolution operator, and the time-dependent expectation value, in a setting where the answer is a simple harmonic function of time.</p>
 <h2 id="solution-in-the-standard-formulation">Solution in the Standard Formulation</h2>
 <h3 id="step-1-the-state">Step 1: The state</h3>
-<p>The spin-up state along the $x$-axis is the eigenvalue-$+1$ eigenvector of the Pauli matrix $\sigma_1$:</p>
+<p>The spin-up amplitude along the $x$-axis is the eigenvalue-$+1$ eigenvector of the Pauli matrix $\sigma_1$; the pure state is its rank-one idempotent $\tilde\Pi_{\mathrm{id},+x}=v_{+x}v_{+x}^{\dagger}/(v_{+x}^{\dagger}v_{+x})$:</p>
 <p>$$
-|+x\rangle = \frac{1}{\sqrt{2}}\begin{pmatrix} 1 \\ 1 \end{pmatrix}.
+v_{+x} = \frac{1}{\sqrt{2}}\begin{pmatrix} 1 \\ 1 \end{pmatrix}.
 $$</p>
 <h3 id="step-2-the-hamiltonian">Step 2: The Hamiltonian</h3>
 <p>The Hamiltonian of a magnetic moment $\vec\mu = \gamma\vec S$ in a magnetic field $\vec B = B_0\vec u_z$ is</p>
@@ -110,18 +110,18 @@ T(r'_t) = \exp(-i\theta_{\mathrm{evo}}\sigma_3/2) = \exp(\,i\omega_L r'_t\sigma_
 $$</p>
 <p>The evolved state is</p>
 <p>$$
-|\tilde{Ξ}(r'_t)\rangle = T(r'_t)\,|+r_x\rangle = \frac{1}{\sqrt{2}}\begin{pmatrix} \exp(i\theta_{\mathrm{spp}}) \\ \exp(-i\theta_{\mathrm{spp}}) \end{pmatrix}.
+v_{\tilde{Ξ}}(r'_t) = T(r'_t)\,v_{+x} = \frac{1}{\sqrt{2}}\begin{pmatrix} \exp(i\theta_{\mathrm{spp}}) \\ \exp(-i\theta_{\mathrm{spp}}) \end{pmatrix}.
 
 $$</p>
 <p>The angle is $\theta_{\mathrm{pwt}}=\omega_L r'_t$: a real frequency times a real interval, so the angle is real and dimensionless. The half-angle $\theta_{\mathrm{spp}}=\theta_{\mathrm{pwt}}/2$ is the angle the spinor carries. It is real for the same reason, and the divisor is the fixed number two.</p>
 <h3 id="step-4-the-expectation-value">Step 4: The expectation value</h3>
-<p>The expectation value of $S_x =\frac{1}{4\pi}\sigma_1$ in the state $|\tilde{Ξ}(r'_t)\rangle$ is</p>
+<p>The expectation value of $S_x =\frac{1}{4\pi}\sigma_1$ in the pure state $\tilde\Pi_{\tilde{Ξ}}(r'_t)$ is</p>
 <p>$$
-\langle S_x\rangle(r'_t) = \langle\tilde{Ξ}(r'_t)|S_x|\tilde{Ξ}(r'_t)\rangle.
+\langle S_x\rangle(r'_t) = \frac{v_{\tilde{Ξ}}(r'_t)^{\dagger}S_x v_{\tilde{Ξ}}(r'_t)}{v_{\tilde{Ξ}}(r'_t)^{\dagger}v_{\tilde{Ξ}}(r'_t)}.
 $$</p>
 <p>Computing the matrix element,</p>
 <p>$$
-\langle\tilde{Ξ}(r'_t)|\sigma_1|\tilde{Ξ}(r'_t)\rangle = \frac{1}{2}\left(\exp(-i\theta_{\mathrm{spp}}) \cdot \exp(-i\theta_{\mathrm{spp}}) + \exp(i\theta_{\mathrm{spp}}) \cdot \exp(i\theta_{\mathrm{spp}})\right) = \frac{1}{2}\left(\exp(-i\theta_{\mathrm{pwt}}) + \exp(i\theta_{\mathrm{pwt}})\right) = \cos(\omega_L r'_t).
+\frac{v_{\tilde{Ξ}}(r'_t)^{\dagger}\sigma_1 v_{\tilde{Ξ}}(r'_t)}{v_{\tilde{Ξ}}(r'_t)^{\dagger}v_{\tilde{Ξ}}(r'_t)} = \frac{1}{2}\left(\exp(-i\theta_{\mathrm{spp}}) \cdot \exp(-i\theta_{\mathrm{spp}}) + \exp(i\theta_{\mathrm{spp}}) \cdot \exp(i\theta_{\mathrm{spp}})\right) = \frac{1}{2}\left(\exp(-i\theta_{\mathrm{pwt}}) + \exp(i\theta_{\mathrm{pwt}})\right) = \cos(\omega_L r'_t).
 $$</p>
 <p>Therefore</p>
 <p>$$

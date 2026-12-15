@@ -81,8 +81,8 @@
 <p>$$
 \mathcal{H}_S\otimes\mathcal{H}_Q\otimes\mathcal{H}_\infty,
 $$</p>
-<p>and a state vector of this space is a list of the representation labelling the particle in each factor. On this space the internal symmetry groups $\mathrm{SU}(2),\mathrm{SU}(3),\dots$ act by a central extension, and the supermultiplets of the eightfold way are the orbits.</p>
-<p>The article is organised as follows. A first section recalls the abstract Hilbert space and its convergence condition. A second builds the spin multiplets and a third the charge multiplets. A fourth assembles the spin–charge space and reads a state vector. A fifth records the superselection rules, and a sixth the ray representation and the central extension that carries the internal symmetry. A closing section separates what the framework hosts from what it transcribes.</p>
+<p>and a module vector of this space is a list of the representation labelling the particle in each factor. On this space the internal symmetry groups $\mathrm{SU}(2),\mathrm{SU}(3),\dots$ act by a central extension, and the supermultiplets of the eightfold way are the orbits.</p>
+<p>The article is organised as follows. A first section recalls the abstract Hilbert space and its convergence condition. A second builds the spin multiplets and a third the charge multiplets. A fourth assembles the spin–charge space and reads a module vector. A fifth records the superselection rules, and a sixth the ray representation and the central extension that carries the internal symmetry. A closing section separates what the framework hosts from what it transcribes.</p>
 <ul>
 <li>External literature: V. V. Varlamov, for the mass formula $m^{(s)}=\mu_0(l+\tfrac12)(\bar l+\tfrac12)$ that fixes the degrees on the spin lines.</li>
 <li>Companion article <em>SU(3) Representations and the Gell-Mann–Okubo Mass Formula in Biquaternionic Form</em>, for the $\mathrm{SU}(3)$ representation theory and the mass splitting within a supermultiplet.</li>
@@ -91,23 +91,23 @@ $$</p>
 <li>Mathematics article <em>Projective Representations</em> and <em>The Peter–Weyl Theorem</em>, for the ray representation and the central extension used in the last section.</li>
 </ul>
 <h2 id="the-abstract-hilbert-space">The Abstract Hilbert Space</h2>
-<p>The starting point is von Neumann's abstract Hilbert space. Wave functions are vectors $|\tilde{Ξ}\rangle$ of a complex Hilbert space $\mathcal{H}$ on which a representation $U(g)$ of the Lorentz group acts, subject to the <strong>von Neumann condition</strong></p>
+<p>The starting point is von Neumann's abstract Hilbert space. Wave functions are vectors $v_{\tilde{Ξ}}$ of a complex Hilbert space $\mathcal{H}$ on which a representation $U(g)$ of the Lorentz group acts, subject to the <strong>von Neumann condition</strong></p>
 <p>$$
-\int_{\mathrm{SL}(2,\mathbb{C})}\bigl|\langle\tilde{Ξ}\,|\,U(g)\,|\,\tilde{Ξ}\rangle\bigr|\,dg &lt; \infty,
+\int_{\mathrm{SL}(2,\mathbb{C})}\bigl|\langle v_{\tilde{Ξ}},U(g)v_{\tilde{Ξ}}\rangle\bigr|\,dg &lt; \infty,
 $$</p>
-<p>where $dg$ is a Haar measure. The condition is what makes the representation integrable on the group and gives the space a group-averaged inner product. An infinite sequence $|\tilde{Ξ}_{1}\rangle,|\tilde{Ξ}_{2}\rangle,\dots$ spans the space in the sense of <strong>convergence in average</strong>,</p>
+<p>where $dg$ is a Haar measure. The condition is what makes the representation integrable on the group and gives the space a group-averaged inner product. An infinite sequence $v_{\tilde{Ξ}_{1}},v_{\tilde{Ξ}_{2}},\dots$ spans the space in the sense of <strong>convergence in average</strong>,</p>
 <p>$$
-\bigl\|\tilde{Ξ}\rangle - |s_n\rangle\bigr\| = \int_{\mathrm{SL}(2,\mathbb{C})}\bigl|\tilde{Ξ}\rangle-|s_n\rangle\bigr|^{2}\,dg \longrightarrow 0 \quad (n\to\infty),
-\qquad |s_n\rangle = \sum_{j=1}^{n}c_j\,|\tilde{Ξ}_{j}\rangle,
+\bigl\|v_{\tilde{Ξ}}-v_{s_n}\bigr\| = \int_{\mathrm{SL}(2,\mathbb{C})}\bigl|v_{\tilde{Ξ}}-v_{s_n}\bigr|^{2}\,dg \longrightarrow 0 \quad (n\to\infty),
+\qquad v_{s_n} = \sum_{j=1}^{n}c_j\,v_{\tilde{Ξ}_{j}},
 $$</p>
 <p>and the Gram–Schmidt process makes the sequence orthonormal. A space satisfying the von Neumann condition and the convergence condition is the <strong>abstract Hilbert space</strong> $\mathcal{H}_\infty$. It is the arena in which the spin and charge spaces are placed, and the whole construction below is a statement about how finite-dimensional factors tensor onto it.</p>
 <h2 id="spin-multiplets">Spin Multiplets</h2>
 <h3 id="the-doubling-of-the-wave-function">The Doubling of the Wave Function</h3>
-<p>Pauli's theory of electron spin is a <strong>doubling</strong> of the space of wave functions. If $|\tilde{Ξ}_{1}\rangle$ and $|\tilde{Ξ}_{2}\rangle$ are vectors of $\mathcal{H}_\infty$, the doubled space is the set of formal combinations $c_1|\tilde{Ξ}_{1}\rangle+c_2|\tilde{Ξ}_{2}\rangle$, and it is realised by the tensor product</p>
+<p>Pauli's theory of electron spin is a <strong>doubling</strong> of the space of wave functions. If $v_{\tilde{Ξ}_{1}}$ and $v_{\tilde{Ξ}_{2}}$ are vectors of $\mathcal{H}_\infty$, the doubled space is the set of formal combinations $c_1v_{\tilde{Ξ}_{1}}+c_2v_{\tilde{Ξ}_{2}}$, and it is realised by the tensor product</p>
 <p>$$
 \mathcal{H}_S^2\otimes\mathcal{H}_\infty,
 $$</p>
-<p>with basis vectors $|\vec e_x\rangle,|\vec e_y\rangle$ of $\mathcal{H}_S^2$ and general vector $\tilde{Ξ}_{S}=\sum_j|x_j\rangle\otimes|\tilde{Ξ}_{j}\rangle$. The correspondence with the formal sum shows the tensor product is the adequate description of the space of wave functions with spin.</p>
+<p>with basis vectors $v_{\vec e_x},v_{\vec e_y}$ of $\mathcal{H}_S^2$ and general vector $v_{\tilde{Ξ}_{S}}=\sum_j v_{x_j}\otimes v_{\tilde{Ξ}_{j}}$. The correspondence with the formal sum shows the tensor product is the adequate description of the space of wave functions with spin.</p>
 <h3 id="spin-doublets-and-triplets">Spin Doublets and Triplets</h3>
 <p>The simplest multiplet is the <strong>spin doublet</strong>, with the two spin states $\pm\frac12$ on the spin-$\frac12$ line and its dual:</p>
 <p>$$
@@ -139,9 +139,9 @@ $$</p>
 <p>$$
 \boxed{\;\mathcal{H}_S\otimes\mathcal{H}_Q\otimes\mathcal{H}_\infty\;},
 $$</p>
-<p>and a state vector of it is written</p>
+<p>and a module vector of it is written</p>
 <p>$$
-|A\rangle = \bigl(\tau_{l\bar l},\ \mathrm{sym}^{(k,r)},\ \mathrm{Cl}_{n,m},\ S_{(n+m)/2},\ C_{a,b,c,d,e,f,g},\ \dots\bigr),
+v_A = \bigl(\tau_{l\bar l},\ \mathrm{sym}^{(k,r)},\ \mathrm{Cl}_{n,m},\ S_{(n+m)/2},\ C_{a,b,c,d,e,f,g},\ \dots\bigr),
 $$</p>
 <p>the entries being the Lorentz representation $\tau_{l\bar l}$ that fixes the spin $s=|l-\bar l|$, the symmetric representation space $\mathrm{sym}^{(k,r)}$ of degree $(k+1)(r+1)=(2l+1)(2\bar l+1)$, the Clifford algebra $\mathrm{Cl}_{n,m}$ associated with the representation, its spin space $S_{(n+m)/2}$, and the $\mathbb{Z}_2\times\mathbb{Z}_2\times\mathbb{Z}_2$ group of the discrete operations of the companion CPT article. The <strong>main object</strong> defining a vector is the representation $\tau_{l\bar l}$; the Clifford algebra, the spin space and the discrete group belong to the spinor structure and are attached to it.</p>
 <p>The charge takes the three values $\{-1,0,\bar0\}$: the values $\pm1$ are the charged particles, carried by the complex representations; the value $0$ is the neutral particle with a distinct antiparticle, carried by the real representations of the quaternionic division ring; and the value $\bar0$ is the <strong>truly neutral</strong> particle, carried by the real representations of the real division ring. This trichotomy is the subject of the companion <em>Charge Conjugation and the Division Ring</em>, and the present section takes it as the labelling of the charge factor. A supermultiplet is then a set of vectors of $\mathcal{H}_S\otimes\mathcal{H}_Q\otimes\mathcal{H}_\infty$ sharing a Lorentz representation and a Clifford algebra and differing in the charge projection.</p>
@@ -188,14 +188,14 @@ $$</p>
 <p><strong>Superselection and the two sectors.</strong> The corpus's material/informational separation is algebraic, not a superselection rule. Is it a coherent-subspace split in the programme's sense, and would that connect the framework's sector structure to the standard superselection rules of charge and spin?</p>
 </li>
 <li>
-<p><strong>The relation to the field description.</strong> A state vector here is an element of an abstract Hilbert space; a corpus field is a function into a module. Is there a functor between the two pictures, and would the corpus's Fock-space articles supply it?</p>
+<p><strong>The relation to the field description.</strong> A module vector here is an element of an abstract Hilbert space; a corpus field is a function into a module. Is there a functor between the two pictures, and would the corpus's Fock-space articles supply it?</p>
 </li>
 <li>
 <p><strong>Mass and the charge factor.</strong> The companion mass formula attaches a mass to the spin representation. Does the charge factor modulate it — the observed charged/neutral mass splittings within an isomultiplet — and if so, is that the $\delta m$ of the Gell-Mann–Okubo machinery?</p>
 </li>
 </ol>
 <h2 id="summary">Summary</h2>
-<p>The spinor-structure programme assembles the particle content of the Standard Model into a single Hilbert space $\mathcal{H}_S\otimes\mathcal{H}_Q\otimes\mathcal{H}_\infty$: the spin factor from Pauli's doubling of the wave function, the charge factor from Heisenberg's and Kemmer's doublings for the nucleon and the three-charge particle, and the infinite-dimensional factor from Wigner's definition of an elementary particle. A state vector is a list of a Lorentz representation $\tau_{l\bar l}$ (fixing the spin), its symmetric representation space, its Clifford algebra and spin space, and the discrete-operation group; the charge takes the three values $\pm1,0,\bar0$ that the companion division-ring article separates. Superpositions are restricted by superselection rules into coherent subspaces labelled by spin and charge, and the internal symmetry groups act through a central extension of their ray representations, over $\mathbb{C}$ admitting both $*$-unitary and antiunitary maps.</p>
+<p>The spinor-structure programme assembles the particle content of the Standard Model into a single Hilbert space $\mathcal{H}_S\otimes\mathcal{H}_Q\otimes\mathcal{H}_\infty$: the spin factor from Pauli's doubling of the wave function, the charge factor from Heisenberg's and Kemmer's doublings for the nucleon and the three-charge particle, and the infinite-dimensional factor from Wigner's definition of an elementary particle. A module vector is a list of a Lorentz representation $\tau_{l\bar l}$ (fixing the spin), its symmetric representation space, its Clifford algebra and spin space, and the discrete-operation group; the charge takes the three values $\pm1,0,\bar0$ that the companion division-ring article separates. Superpositions are restricted by superselection rules into coherent subspaces labelled by spin and charge, and the internal symmetry groups act through a central extension of their ray representations, over $\mathbb{C}$ admitting both $*$-unitary and antiunitary maps.</p>
 <p>The framework's relation to this is a relation of one factor. The spin factor is its own spinor structure, with the companion mass formula fixing degrees on the spin lines. The charge factor lies beyond the symmetry group ceiling, so the $\mathrm{SU}(3)$ structure is transcribed, not contained. The infinite-dimensional factor has no constructed counterpart in the corpus's field description. Recorded as a scheme, the spin–charge space is a clean bridge between the spinor structure and the particle classification, and a clear statement of exactly where the framework stops.</p>
 <h2 id="summary-of-notation">Summary of Notation</h2>
 <div class="table-scroll"><table>

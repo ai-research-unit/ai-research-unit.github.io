@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Biquaternion Codes: Rate, Capacity and the Asymptotic Picture — Biquaternion Universe</title>
+  <meta name="description" content="A binary Peirce alphabet is the classical shadow of the two primitive idempotents of a biquaternion Peirce basis. Block codes over that alphabet have a…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="biquaternion-codes-rate-capacity-and-the-asymptotic-picture"><strong>Biquaternion Codes: Rate, Capacity and the Asymptotic Picture</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>A binary Peirce alphabet is the classical shadow of the two primitive idempotents of a biquaternion Peirce basis. Block codes over that alphabet have a rate, a minimum distance and the classical Hamming, Singleton and Gilbert–Varshamov bounds. Passing to noisy transmission gives the classical capacity of a discrete memoryless channel and, in the biquaternion layer, the Holevo quantity and Holevo capacity of a classical-quantum channel. This article proves the coding bounds, states the noisy-channel coding theorem for the binary symmetric channel, defines the Holevo bound and its biquaternion specialization, and distinguishes code rate, classical capacity, quantum capacity and entanglement-assisted capacity.</p>
+<p>The measurement and accessible-information conventions are those of <em>Biquaternion Measurements</em> and <em>Biquaternion Accessible Information</em>. Entropies are in bits when logarithms are base $2$, and in nats when they are natural.</p>
+<h2 id="block-codes-over-the-peirce-alphabet">Block Codes over the Peirce Alphabet</h2>
+<p><strong>Definition.</strong> A binary block code of length $n$ is a subset $\mathcal C\subseteq\{0,1\}^n$ of size $M=|\mathcal C|$. Its <strong>rate</strong> is
+$$
+R=\frac{\log_2M}{n}\quad\text{bits per channel use or per site}.
+$$
+Its <strong>minimum distance</strong> is
+$$
+d_{\min}=\min_{\substack{x\ne y\\x,y\in\mathcal C}}d_H(x,y),
+$$
+where $d_H$ is Hamming distance. A code is an $(n,M,d)$ code if its minimum distance is at least $d$.</p>
+<p>The alphabet is identified with the Peirce idempotent outcomes $\widetilde\Pi_{\mathrm{id},0},\widetilde\Pi_{\mathrm{id},1}$: a codeword $x\in\{0,1\}^n$ is the outcome string of the diagonal idempotent
+$$
+\widetilde\Pi_{\mathrm{id},x_1}\otimes\cdots\otimes\widetilde\Pi_{\mathrm{id},x_n}.
+$$</p>
+<p><strong>Definition (relative distance).</strong> The <strong>relative distance</strong> is $\delta=d/n$; the asymptotic rate is $R=\log_2M/n$ in the limit $n\to\infty$ with $\delta$ fixed.</p>
+<h2 id="the-classical-bounds">The Classical Bounds</h2>
+<p><strong>Theorem (Hamming bound).</strong> Let $\mathcal C$ be an $(n,M,d)$ binary code and let $t=\lfloor(d-1)/2\rfloor$. Then
+$$
+M\sum_{i=0}^t\binom ni\le2^n,
+$$
+hence
+$$
+R\le1-\frac1n\log_2\sum_{i=0}^t\binom ni.
+$$
+Asymptotically, for $d=\delta n$ with $0&lt;\delta&lt;1$,
+$$
+R\le1-H_2\!\left(\frac{\delta}{2}\right)+o(1).
+$$</p>
+<p><em>Proof.</em> The Hamming balls of radius $t$ around distinct codewords are disjoint: if a word lay in two balls, the two codewords would be at distance at most $2t\le d-1$, contradicting minimum distance $d$. Each ball has $\sum_{i=0}^t\binom ni$ words, and the ambient space has $2^n$ words. The asymptotic statement uses $\frac1n\log_2\sum_{i=0}^{t}\binom ni\to H_2(t/n)$ for $t/n=\delta/2+o(1)$. $\square$</p>
+<p><strong>Theorem (Singleton bound).</strong> Let $\mathcal C$ be an $(n,M,d)$ code over an alphabet of size $q$. Then
+$$
+M\le q^{\,n-d+1},
+$$
+so for binary codes
+$$
+R\le1-\delta+\frac1n.
+$$</p>
+<p><em>Proof.</em> Puncture (delete) any $d-1$ coordinates. If two distinct codewords became equal after puncturing, they could differ only in the deleted $d-1$ positions, so their Hamming distance would be at most $d-1$, contradicting minimum distance $d$. Thus the punctured code has $M$ distinct words of length $n-d+1$ over $q$ symbols. $\square$</p>
+<p><strong>Theorem (Gilbert–Varshamov bound).</strong> If $d\ge2$ and
+$$
+\sum_{i=0}^{d-1}\binom ni&lt;2^n,
+$$
+then there exists a binary code of length $n$, minimum distance at least $d$, and size
+$$
+M\ge\frac{2^n}{\sum_{i=0}^{d-1}\binom ni}.
+$$
+Asymptotically, for $d=\delta n$ with $0&lt;\delta&lt;1/2$,
+$$
+R\ge1-H_2(\delta)-o(1).
+$$</p>
+<p><em>Proof.</em> Greedily choose codewords. Start with any word; at each step add a word at distance at least $d$ from all previously chosen words. When no more can be added, every word lies within distance at most $d-1$ of a chosen codeword, so the radius-$(d-1)$ Hamming balls around the chosen words cover $\{0,1\}^n$. Therefore
+$$
+2^n\le M\sum_{i=0}^{d-1}\binom ni,
+$$
+which yields the displayed lower bound. $\square$</p>
+<p><strong>Remark on the constants.</strong> The Hamming bound is an upper bound (sphere-packing), the Singleton bound is an upper bound (puncturing), and Gilbert–Varshamov is a lower bound (greedy existence). They do not coincide in general; the exact tradeoff between $R$ and $\delta$ is the content of coding theory beyond these bounds.</p>
+<h2 id="small-numerical-checks">Small Numerical Checks</h2>
+<ol>
+<li><strong>$n=3$, $d=3$.</strong> The repetition code $\{000,111\}$ has $M=2$.</li>
+<li>Hamming: $t=1$, $\sum_{i=0}^1\binom3i=4$, so $M\le8/4=2$; attained.</li>
+<li>Singleton: $M\le2^{3-3+1}=2$; attained.</li>
+<li>GV: $\sum_{i=0}^{2}\binom3i=1+3+3=7&lt;8$, so $M\ge8/7$, hence $M\ge2$; attained.</li>
+<li><strong>$n=5$, $d=3$.</strong> $t=1$.</li>
+<li>Hamming: $1+5=6$, so $M\le32/6=5.333$, hence $M\le5$.</li>
+<li>Singleton: $M\le2^{5-3+1}=8$.</li>
+<li>GV: $\sum_{i=0}^{2}\binom5i=1+5+10=16$, so $M\ge32/16=2$.
+   Thus $2\le M\le5$; the bounds do not pin down $M$.</li>
+<li><strong>$n=7$, $d=3$.</strong> $t=1$.</li>
+<li>Hamming: $1+7=8$, so $M\le128/8=16$. The binary Hamming $[7,4,3]$ code has $M=2^4=16$ and attains it.</li>
+<li>Singleton: $M\le2^{7-3+1}=32$.</li>
+<li>GV: $\sum_{i=0}^{2}\binom7i=1+7+21=29$, so $M\ge128/29\approx4.41$, hence $M\ge5$. Rate lower bound $\log_2 5/7\approx0.322$; the Hamming code has rate $4/7\approx0.571$.</li>
+<li><strong>Asymptotic entropy values.</strong> For $\delta=0.1$, $H_2(0.05)\approx0.2864$ so Hamming gives $R\le0.7136$; Singleton gives $R\le0.9$; GV gives $R\ge1-H_2(0.1)\approx0.5310$.</li>
+</ol>
+<h2 id="channels-and-capacity">Channels and Capacity</h2>
+<p><strong>Definition (discrete memoryless channel).</strong> A classical channel with input alphabet $\mathcal X$ and output alphabet $\mathcal Y$ is specified by transition probabilities $W(y|x)$. It is <strong>memoryless</strong> if $W(y^n|x^n)=\prod_iW(y_i|x_i)$. Its <strong>mutual information</strong> for input distribution $p$ is
+$$
+I(X:Y)=H(X)-H(X|Y)=H(Y)-H(Y|X).
+$$
+The <strong>capacity</strong> is
+$$
+C=\max_p I(X:Y).
+$$</p>
+<p><strong>Theorem (noisy-channel coding, statement).</strong> For a memoryless channel, for every rate $R&lt;C$ there exist block codes of rate at least $R$ whose maximal error probability tends to $0$ as $n\to\infty$; for every rate $R&gt;C$ the error probability cannot tend to $0$. The capacity is the supremum of achievable rates.</p>
+<p><strong>Binary symmetric channel.</strong> Let $\mathcal X=\mathcal Y=\{0,1\}$ and let each bit be flipped independently with probability $p$:
+$$
+W(0|0)=W(1|1)=1-p,\qquad W(1|0)=W(0|1)=p.
+$$
+Its mutual information for uniform input is
+$$
+I(X:Y)=1-H_2(p),
+$$
+and this is the maximum, so
+$$
+C_{\mathrm{BSC}}=1-H_2(p)\quad\text{bits per use}.
+$$
+At $p=0$, $C=1$; at $p=1/2$, $C=0$; at $p=1$, $C=1$ (the channel is deterministic in the complement); at $p=0.1$, $C\approx1-0.468996=0.531004$ bits; at $p=1/4$, $C\approx1-0.811278=0.188722$ bits.</p>
+<p><strong>Proof of the BSC formula.</strong> For uniform input, $H(X)=1$ and $H(Y|X)=H_2(p)$ because given $X$ the output is $X$ with probability $1-p$ and $1-X$ with probability $p$; hence $I(X:Y)=1-H_2(p)$. For nonuniform input the output is a binary channel whose conditional entropies are still $H_2(p)$ (each row is a permutation of $(1-p,p)$), so $H(Y|X)=H_2(p)$ and $I(X:Y)=H(Y)-H_2(p)\le1-H_2(p)$, with equality at uniform input. $\square$</p>
+<h2 id="the-biquaternion-classical-quantum-layer">The Biquaternion Classical-Quantum Layer</h2>
+<p><strong>Definition (classical-quantum channel).</strong> A <strong>classical-quantum (cq) channel</strong> with classical input $x\in\mathcal X$ is a map
+$$
+x\longmapsto\tilde\rho_x\in\mathbb B_\Psi,\qquad \tilde\rho_x\ge0,\quad 2\,\mathrm{Sc}(\tilde\rho_x)=1.
+$$
+For an input distribution $p$ on $\mathcal X$, the average state is
+$$
+\tilde\rho_{\mathrm{avg}}=\sum_xp_x\tilde\rho_x.
+$$
+The <strong>Holevo quantity</strong> is
+$$
+\chi(\{p_x,\tilde\rho_x\})
+ =S(\tilde\rho_{\mathrm{avg}})-\sum_xp_xS(\tilde\rho_x),
+$$
+where $S$ is the biquaternion entropy (in nats or bits, consistently).</p>
+<p><strong>Theorem (Holevo bound).</strong> For any ensemble $\{p_x,\tilde\rho_x\}$ and any POVM on the output, the mutual information between the input $X$ and the measurement outcome $Y$ satisfies
+$$
+I(X:Y)\le\chi(\{p_x,\tilde\rho_x\}).
+$$
+Hence the accessible information is at most the Holevo quantity.</p>
+<p>This is the statement of <em>Biquaternion Accessible Information: The Holevo Bound and Discord</em>; its proof uses the concavity of the conditional entropy and the definitions.</p>
+<p><strong>Definition (Holevo capacity).</strong> The <strong>Holevo capacity</strong> of the cq channel $x\mapsto\tilde\rho_x$ is
+$$
+C_H=\max_p\chi(\{p_x,\tilde\rho_x\}).
+$$
+It is an upper bound on the classical capacity of the channel: any coding protocol that transmits classical messages through the cq channel has rate at most $C_H$. For a cq channel the Holevo–Schumacher–Westmoreland theorem identifies the classical capacity with $C_H$ under the standard finite-dimensional conditions; that achievability theorem is stated here and not proved.</p>
+<p><strong>Orthogonal ensemble check.</strong> Let $\mathcal X=\{0,1\}$ and let $\tilde\rho_0,\tilde\rho_1$ be orthogonal pure states, $\tilde\rho_0=\widetilde\Pi_{\mathrm{id},0}$, $\tilde\rho_1=\widetilde\Pi_{\mathrm{id},1}$ in a Peirce basis. Take $p_0=p_1=1/2$. Then $S(\tilde\rho_x)=0$, $\tilde\rho_{\mathrm{avg}}=\frac12 e_t$, and
+$$
+\chi=S(e_t/2)=\ln2\ \text{nats}=1\ \text{bit}.
+$$
+A projective measurement in the Peirce basis distinguishes the two states perfectly, so the accessible information equals $\chi=1$ bit and the Holevo bound is tight for this orthogonal ensemble.</p>
+<p><strong>Nonorthogonal check.</strong> Take $\tilde\rho_0=\widetilde\Pi_{\mathrm{id},0}$ and $\tilde\rho_1=\widetilde\Pi_{\mathrm{plus}}$ with $\widetilde\Pi_{\mathrm{plus}}=\frac12(e_t+i\vec e_x)$, equally likely. Then $\tilde\rho_{\mathrm{avg}}=\frac12(\widetilde\Pi_{\mathrm{id},0}+\widetilde\Pi_{\mathrm{plus}})$ has matrix $\begin{pmatrix}3/4&amp;1/4\\1/4&amp;1/4\end{pmatrix}$ with entropy $0.600876$ bits (using eigenvalues $(1\pm1/\sqrt2)/2$). Both states are pure, so
+$$
+\chi=0.600876\ \text{bits}.
+$$
+The accessible information is strictly smaller than $\chi$; the Holevo bound is then not tight. The numerical value of the entropy is $h_{\mathrm{nats}}((1+1/\sqrt2)/2)/\ln2\approx0.416496/0.693147\approx0.600876$ bits.</p>
+<h2 id="four-different-rates">Four Different Rates</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>notion</th>
+<th>definition</th>
+<th>status in this article</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>code rate</td>
+<td>$R=(\log_2M)/n$</td>
+<td>defined; classical bounds proved</td>
+</tr>
+<tr>
+<td>classical capacity</td>
+<td>max achievable rate of a classical channel</td>
+<td>BSC formula proved; general coding theorem stated</td>
+</tr>
+<tr>
+<td>classical capacity of a cq channel</td>
+<td>$C_H=\max_p\chi$</td>
+<td>Holevo upper bound proved; HSW achievability stated</td>
+</tr>
+<tr>
+<td>quantum capacity</td>
+<td>max rate of reliable quantum state transmission</td>
+<td>not treated; no assertion</td>
+</tr>
+<tr>
+<td>entanglement-assisted capacity</td>
+<td>max classical rate with shared entanglement</td>
+<td>not treated; no assertion</td>
+</tr>
+</tbody>
+</table></div>
+<p>A code rate is a property of a fixed block code; a capacity is an asymptotic optimisation over all codes and input distributions. The Holevo quantity bounds accessible information for a single ensemble, while $C_H$ is its maximum over ensembles. The quantum capacity and entanglement-assisted capacity require further theorems (coherent information, teleportation-assisted coding) and are outside the scope of this article.</p>
+<h2 id="summary">Summary</h2>
+<p>The binary Peirce alphabet supports block codes with rate $R=(\log_2M)/n$ and minimum distance $d$. Hamming, Singleton and Gilbert–Varshamov give the classical bounds $R\le1-H_2(\delta/2)+o(1)$, $R\le1-\delta+1/n$ and $R\ge1-H_2(\delta)-o(1)$. The binary symmetric channel has capacity $1-H_2(p)$ bits per use. For a biquaternion classical-quantum channel $x\mapsto\tilde\rho_x$, the Holevo quantity $\chi=S(\tilde\rho_{\mathrm{avg}})-\sum p_xS(\tilde\rho_x)$ upper bounds accessible information and its maximum $C_H$ bounds the classical capacity; orthogonal ensembles attain one bit with orthogonal pure states. Code rate, classical capacity, Holevo capacity, quantum capacity and entanglement-assisted capacity are distinct notions.</p>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="biquaternion-accessible-information-the-holevo-bound-and-discord.html">Biquaternion Accessible Information: The Holevo Bound and Discord</a>. The Holevo bound and accessible information.</li>
+<li><a href="biquaternion-channels-kraus-choi-and-the-reversible-irreversible-dichotomy.html">Biquaternion Channels: Kraus Operators, Choi Rank and the Reversible–Irreversible Dichotomy</a>. Channels in Kraus and Stinespring form.</li>
+<li><a href="rate-capacity-and-the-asymptotics-of-codes.html">Rate, Capacity and the Asymptotics of Codes</a>. The general Part III treatment.</li>
+<li><a href="biquaternion-method-of-types-and-the-counting-of-errors.html">Biquaternion Method of Types and the Counting of Errors</a>. Type counting and error exponents.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

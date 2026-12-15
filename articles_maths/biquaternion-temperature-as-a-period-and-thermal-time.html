@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Biquaternion Temperature as a Period and Thermal Time — Biquaternion Universe</title>
+  <meta name="description" content="For a biquaternion Gibbs state the inverse-temperature parameter is the width of the analytic strip of the KMS condition, and the modular flow is the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="biquaternion-temperature-as-a-period-and-thermal-time"><strong>Biquaternion Temperature as a Period and Thermal Time</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>For a biquaternion Gibbs state the inverse-temperature parameter $\beta$ is the width of the analytic strip of the KMS condition, and the modular flow is the group whose KMS parameter is $\beta$. This article reads $\beta$ as a period: the Euclidean thermal-circle language, the Matsubara frequencies $2\pi n/\beta$, and the rescaling between modular time and physical time for a Gibbs Hamiltonian. The analytic periodicity is the twisted periodicity of the KMS strip, with the boundary exchange of operator order.</p>
+<p>The conventions are those of <em>Biquaternion Thermality: KMS States and the Modular Flow</em> and <em>Temperature as a Period and Thermal Time</em>. The algebra is $\mathbb B^{\otimes n}\cong M_{2^n}(\mathbb C)$; $H$ is a self-adjoint Hamiltonian; $\tilde\rho_\beta=e^{-\beta H}/Z$.</p>
+<h2 id="the-thermal-circle">The Thermal Circle</h2>
+<p><strong>Definition.</strong> Let $\beta&gt;0$. The <strong>thermal circle</strong> is the real line of Euclidean time parameter with period $\beta$, with the operator-valued strip condition below. For $a,b\in\mathbb B$ and complex $\tau$, put
+$$
+a(\tau)=e^{\tau H}a e^{-\tau H},
+\qquad
+G_{a,b}(\tau)=2\,\mathrm{Sc}\bigl(\tilde\rho_\beta a(\tau)b\bigr).
+$$
+The function is entire in $\tau$ because the algebra is finite-dimensional.</p>
+<p><strong>Proposition (twisted periodicity).</strong> For all $a,b\in\mathbb B$ and all $\tau$,
+$$
+G_{a,b}(\tau+\beta)
+ =2\,\mathrm{Sc}\bigl(\tilde\rho_\beta\,b\,a(\tau)\bigr).
+$$
+In particular, the KMS boundary relation is
+$$
+G_{a,b}(t+i\beta)=2\,\mathrm{Sc}\bigl(\tilde\rho_\beta\,\sigma_t(b)a\bigr),
+\qquad \sigma_t(b)=e^{itH}be^{-itH}.
+$$</p>
+<p><em>Proof.</em> Substitute $\tilde\rho_\beta=e^{-\beta H}/Z$ and use cyclicity:
+$$
+\begin{aligned}
+G_{a,b}(\tau+\beta)
+ &amp;=\frac1Z2\,\mathrm{Sc}\bigl(e^{-\beta H}e^{(\tau+\beta)H}ae^{-(\tau+\beta)H}b\bigr)\\
+ &amp;=\frac1Z2\,\mathrm{Sc}\bigl(e^{\tau H}ae^{-\tau H}e^{-\beta H}b\bigr)
+ =2\,\mathrm{Sc}\bigl(\tilde\rho_\beta b a(\tau)\bigr),
+\end{aligned}
+$$
+where the last equality uses once more the cyclic move of $e^{-\beta H}$. The analytic continuation $\tau=t+i\beta$ gives the displayed boundary form. $\square$</p>
+<p><strong>Reading.</strong> The shift $\tau\mapsto\tau+\beta$ does not leave the fixed-order function unchanged; it moves $b$ to the opposite side of $a(\tau)$. That is the precise sense in which the correlation function lives on a circle of circumference $\beta$: the circle has a twisted boundary condition, with bosonic operators periodic and fermionic operators antiperiodic under the standard spin-statistics convention. The algebraic KMS relation is the boundary exchange.</p>
+<h2 id="matsubara-frequencies">Matsubara Frequencies</h2>
+<p>A function on the circle of circumference $\beta$ with the suitable (periodic or antiperiodic) boundary condition has Fourier frequencies
+$$
+\omega_n^{(\mathrm B)}=\frac{2\pi n}{\beta},
+\qquad
+\omega_n^{(\mathrm F)}=\frac{(2n+1)\pi}{\beta},
+\qquad n\in\mathbb Z.
+$$
+These are the <strong>Matsubara frequencies</strong>. In the biquaternion algebra the frequencies are not introduced as an approximation: the spectral expansion of the finite-dimensional correlator is a finite sum of exponentials in $\tau$, and the thermal circle packages the KMS shift.</p>
+<p><strong>Example.</strong> For the qubit Hamiltonian $H=\omega\widetilde\Pi_{\mathrm{id},-}$ of the preceding article, the off-diagonal Euclidean correlator has a single frequency $\omega$:
+$$
+G_{L^*,L}(\tau)
+ =2\,\mathrm{Sc}\bigl(\tilde\rho_\beta e^{\tau H}L^*e^{-\tau H}L\bigr)
+ =e^{\tau\omega}p_1,
+$$
+where $L\in\widetilde\Pi_{\mathrm{id},+}\mathbb B\widetilde\Pi_{\mathrm{id},-}$ is a corner matrix unit and $p_1=1/(1+e^{\beta\omega})$. The shift gives
+$$
+G_{L^*,L}(\tau+\beta)=e^{\tau\omega}e^{\beta\omega}p_1
+ =e^{\tau\omega}p_0
+ =2\,\mathrm{Sc}\bigl(\tilde\rho_\beta L (L^*)(\tau)\bigr),
+$$
+in agreement with the twisted periodicity. The exponential $e^{\tau\omega}$ is the contribution of the single Matsubara mode with energy difference $\omega$; the period appears only through the KMS relation, not as a periodicity of this fixed-order exponential alone.</p>
+<h2 id="thermal-time-and-modular-time">Thermal Time and Modular Time</h2>
+<p><strong>Definition.</strong> Let $\tilde\rho$ be a faithful biquaternion state with modular Hamiltonian $K=-\log\tilde\rho$. The <strong>modular time</strong> parameter $s\in\mathbb R$ is the parameter of
+$$
+\sigma_s^\tilde\rho(a)=e^{isK}ae^{-isK}.
+$$
+The modular flow satisfies the KMS condition at parameter $1$. For a Gibbs state at inverse temperature $\beta$, the modular Hamiltonian is
+$$
+K_\beta=\beta H+\ln Z(\beta)\,e_t,
+$$
+with $\ln Z$ central, so
+$$
+\sigma_s^{\tilde\rho_\beta}(a)=e^{is\beta H}ae^{-is\beta H}.
+$$</p>
+<p><strong>Definition.</strong> The <strong>thermal time</strong> of the Gibbs state is the physical-time flow
+$$
+t=\beta s,
+\qquad
+\alpha_t(a)=e^{itH}ae^{-itH}.
+$$
+Thus thermal time is the modular flow of the Gibbs state, with the dimensionless modular parameter rescaled by $\beta$.</p>
+<p><strong>Proposition (analytic width).</strong> The flow $\alpha_t$ satisfies the KMS condition at $\beta$: its analytic continuation has strip width $\beta$ in the imaginary time direction. The modular flow $\sigma_s^\tilde\rho$ has strip width $1$ in $s$; the rescaling $t=\beta s$ multiplies the width by $\beta$.</p>
+<p><em>Proof.</em> The rescaling of the strip is immediate from $\operatorname{Im}t=\beta\operatorname{Im}s$. The KMS property of $\sigma_s^\tilde\rho$ at parameter $1$ was proved in <em>Biquaternion Thermality</em>; applying $s=t/\beta$ transports it to parameter $\beta$. $\square$</p>
+<p><strong>The maximally mixed case.</strong> If $\tilde\rho=e_t/2$, then $K=-\log(e_t/2)=(\ln2)e_t$, which is central. The modular flow is trivial:
+$$
+\sigma_s^{e_t/2}(a)=e^{is(\ln2)e_t}ae^{-is(\ln2)e_t}=a.
+$$
+This is the infinite-temperature limit $\beta\to0$: the Hamiltonian contribution vanishes in the modular flow and only the normalization constant remains.</p>
+<p><strong>The zero-temperature limit.</strong> As $\beta\to\infty$, the Gibbs state approaches the ground projection and the modular flow becomes the Hamiltonian flow on the ground sector; the KMS strip becomes infinitely wide, which is the formal signal that the ground state is a pure rather than a faithful thermal state.</p>
+<h2 id="worked-checks">Worked Checks</h2>
+<ol>
+<li><strong>Rescaling identity.</strong> For the Gibbs state with modular Hamiltonian $K=\beta H+\ln Z\,e_t$,
+   $$
+   e^{isK}=e^{is\beta H}e^{is\ln Z}=e^{i\beta s H},
+   $$
+   since the scalar $e^{is\ln Z}$ is central and cancels in the conjugation $e^{isK}ae^{-isK}$. Hence $\sigma_s^{\tilde\rho_\beta}=\alpha_{\beta s}$, so thermal time and modular time differ by the factor $\beta$.</li>
+<li><strong>Qubit gap.</strong> For $H=\omega\widetilde\Pi_{\mathrm{id},-}$ and $x=e^{-\beta\omega}$,
+   $$
+   G_{L^*,L}(0)=p_1=\frac{x}{1+x},
+   \qquad
+   G_{L^*,L}(\beta)=2\,\mathrm{Sc}(\tilde\rho_\beta L L^*)=p_0=\frac{1}{1+x}.
+   $$
+   The ratio is $p_0/p_1=e^{\beta\omega}$, the Boltzmann factor of the gap.</li>
+<li><strong>Matsubara grid.</strong> For $\beta\omega=\ln3$, the fundamental Matsubara spacing is $2\pi/\beta=2\pi\omega/\ln3$. The thermal correlation $e^{\tau\omega}$ is not itself periodic, but its KMS-shifted value is the opposite-order trace with the Boltzmann ratio; this is the correct finite-dimensional form of the periodic Euclidean correlator.</li>
+</ol>
+<h2 id="summary">Summary</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>object</th>
+<th>definition</th>
+<th>property</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>inverse temperature</td>
+<td>$\beta&gt;0$</td>
+<td>width of KMS strip; circumference of thermal circle</td>
+</tr>
+<tr>
+<td>Euclidean correlator</td>
+<td>$G_{a,b}(\tau)=2\,\mathrm{Sc}(\tilde\rho_\beta a(\tau)b)$</td>
+<td>entire in $\tau$</td>
+</tr>
+<tr>
+<td>twisted periodicity</td>
+<td>$G_{a,b}(\tau+\beta)=2\,\mathrm{Sc}(\tilde\rho_\beta b a(\tau))$</td>
+<td>boundary exchange of order</td>
+</tr>
+<tr>
+<td>Matsubara frequencies</td>
+<td>$2\pi n/\beta$ (bosonic), $(2n+1)\pi/\beta$ (fermionic)</td>
+<td>Fourier modes on the thermal circle</td>
+</tr>
+<tr>
+<td>modular time</td>
+<td>$\sigma_s^\tilde\rho(a)=e^{isK}ae^{-isK}$</td>
+<td>KMS at parameter $1$</td>
+</tr>
+<tr>
+<td>thermal time</td>
+<td>$t=\beta s$, $\alpha_t(a)=e^{itH}ae^{-itH}$</td>
+<td>KMS at parameter $\beta$</td>
+</tr>
+<tr>
+<td>maximally mixed state</td>
+<td>$K=(\ln2)e_t$</td>
+<td>trivial modular flow</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="biquaternion-thermality-kms-states-and-the-modular-flow.html">Biquaternion Thermality: KMS States and the Modular Flow</a>. The KMS condition and modular flow.</li>
+<li><a href="biquaternion-gibbs-states-and-the-modular-hamiltonian.html">Biquaternion Gibbs States and the Modular Hamiltonian</a>. Gibbs states and the variational principle.</li>
+<li><a href="temperature-as-a-period-and-thermal-time.html">Temperature as a Period and Thermal Time</a>. The general Part III treatment.</li>
+<li><a href="the-tomita-operator-and-the-j-modular-pair-for-the-biquaternion-algebra.html">The Tomita Operator and the J-Modular Pair for the Biquaternion Algebra</a>. The operator-algebraic modular pair.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

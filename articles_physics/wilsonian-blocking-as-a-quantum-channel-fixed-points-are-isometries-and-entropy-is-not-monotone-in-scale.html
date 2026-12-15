@@ -142,9 +142,9 @@ $$</p>
 <p>where $\ell$ is the RG time of <a href="the-renormalization-group-in-biquaternionic-form.html">the renormalization-group article</a> and increases toward the infrared. The scale is the cut: the modes below $m$ are the retained ones, the modes above are the shell. On a chain the scale is an integer and $\ell$ is not continuous; nothing below depends on that, and the discrete reading is the honest one for the corpus's lattice.</p>
 <p><strong>It is completely positive and trace preserving.</strong> In the Kraus form the reduction is</p>
 <p>$$
-\mathrm{Tr}_{&gt;m}(\tilde{Ϛ}) = \sum_{j=1}^{2^{N-m}} \big(\mathrm{I}^{\otimes m}\otimes\langle j|\big)\,\tilde{Ϛ}\,\big(\mathrm{I}^{\otimes m}\otimes|j\rangle\big),
+\mathrm{Tr}_{&gt;m}(\tilde{Ϛ}) = \sum_{j=1}^{2^{N-m}} \big(\mathrm{I}^{\otimes m}\otimes v_j^{\dagger}\big)\,\tilde{Ϛ}\,\big(\mathrm{I}^{\otimes m}\otimes v_j\big),
 $$</p>
-<p>a sum of $2^{N-m}$ conjugations, so it is completely positive by the Choi–Kraus theorem; and the normalisation $\sum_j(\mathrm{I}\otimes|j\rangle)(\mathrm{I}\otimes\langle j|)=\mathrm{I}^{\otimes N}$ makes it trace preserving. The composition with the unitary is a composition of two channels, hence a channel. <strong>The Choi rank of the step is $2^{N-m}$</strong>, the number of modes discarded, and that number is the reason the step is irreversible in the sense of <a href="quantum-channels-and-the-reversible-irreversible-dichotomy.html">the channels article</a>: a Kraus rank above one is exactly the loss of invertibility.</p>
+<p>a sum of $2^{N-m}$ conjugations, so it is completely positive by the Choi–Kraus theorem; and the normalisation $\sum_j(\mathrm{I}\otimes v_j)(\mathrm{I}\otimes v_j^{\dagger})=\mathrm{I}^{\otimes N}$ makes it trace preserving. The composition with the unitary is a composition of two channels, hence a channel. <strong>The Choi rank of the step is $2^{N-m}$</strong>, the number of modes discarded, and that number is the reason the step is irreversible in the sense of <a href="quantum-channels-and-the-reversible-irreversible-dichotomy.html">the channels article</a>: a Kraus rank above one is exactly the loss of invertibility.</p>
 <p><strong>It is not idempotent.</strong> Applying $Ξ_\ell$ twice reduces two different sets of modes, and the composition is the reduction over a larger set followed by two unitaries, which is not the reduction over either. There is no image to which a second application could return, because the image is a state on $m$ modes and the next step needs a state on $N$ modes to reduce.</p>
 <p><strong>It is not unital.</strong> The reduction multiplies the identity by $2^{N-m}$, so the maximally mixed state of the chain is not sent to the maximally mixed state of the retained modes. This is the single property that decides everything below, and it is the one property the corpus's second law presupposes.</p>
 <p><strong>The scalar-part convention is the only place a normalisation enters.</strong> With $\mathrm{Tr}$ read as $2\,\mathrm{Sc}$ on one factor, every statement above is exact; with $\mathrm{Tr}$ read as $\mathrm{Sc}$, the same statements carry a factor $2^{N-m}$ on the identity and the same conclusions. No result depends on which is chosen, and the article uses the trace throughout.</p>
@@ -162,15 +162,15 @@ $$</p>
 </thead>
 <tbody>
 <tr>
-<td>the singlet $(\lvert00\rangle-\lvert11\rangle)/\sqrt2$</td>
+<td>the singlet $(v_{00}-v_{11})/\sqrt2$</td>
 <td style="text-align: right;">$0$</td>
 <td>$\tfrac12\mathrm{I}$</td>
 <td style="text-align: right;">$\log 2 = 0.6931$</td>
 </tr>
 <tr>
-<td>$\lvert0\rangle\langle0\rvert\otimes\tfrac12\mathrm{I}$</td>
+<td>$\tilde\Pi_{\mathrm{id},0}\otimes\tfrac12\mathrm{I}$</td>
 <td style="text-align: right;">$\log 2 = 0.6931$</td>
-<td>$\lvert0\rangle\langle0\rvert$</td>
+<td>$\tilde\Pi_{\mathrm{id},0}$</td>
 <td style="text-align: right;">$0$</td>
 </tr>
 </tbody>
@@ -283,7 +283,7 @@ $$</p>
 \qquad
 \mathrm{Tr}_{&gt;m}\big(\mathrm{I}^{\otimes N}\big) = 2^{N-m}\,\mathrm{I}^{\otimes m},
 $$</p>
-<p>completely positive and trace preserving, with Choi rank $2^{N-m}$. It is neither idempotent nor unital, and it is for that reason a different map from the conditional expectation on which the corpus proved its second law. The second law does not apply: a reduction can raise the entropy of what it keeps — the singlet has $\mathcal{S}=0$ and reduces to $\mathcal{S}=\log 2=0.6931$ — and it can lower it, since $\lvert0\rangle\langle0\rvert\otimes\tfrac12\mathrm{I}$ has $\mathcal{S}=\log 2$ and reduces to $\mathcal{S}=0$. In the corpus's vocabulary the step is refrigeration, exporting entropy to the modes it discards and keeping no ledger.</p>
+<p>completely positive and trace preserving, with Choi rank $2^{N-m}$. It is neither idempotent nor unital, and it is for that reason a different map from the conditional expectation on which the corpus proved its second law. The second law does not apply: a reduction can raise the entropy of what it keeps — the singlet has $\mathcal{S}=0$ and reduces to $\mathcal{S}=\log 2=0.6931$ — and it can lower it, since $\tilde\Pi_{\mathrm{id},0}\otimes\tfrac12\mathrm{I}$ has $\mathcal{S}=\log 2$ and reduces to $\mathcal{S}=0$. In the corpus's vocabulary the step is refrigeration, exporting entropy to the modes it discards and keeping no ledger.</p>
 <p>The monotone that survives is relative entropy, by the data-processing inequality, and it needs no unitality. The corpus's second law is the special case of it in which the map is unital and the reference is the maximally mixed state. At a fixed point the step leaves the state invariant, so a pure fixed-point state is carried to a pure state, so the step is an isometry and <strong>the fixed-point vacuum carries no entanglement across any cut</strong>. That is a statement about the state, logically independent of the beta functions, and its contrapositive is a diagnostic: inter-scale entanglement is what a non-trivial flow looks like from the state's side.</p>
 <p>Two boundaries are left visible. The construction is exact on a finite chain and stops at the type III algebra of the continuum, where there is no trace and no reduction — the relative-entropy half survives, the entropy half does not. And the isometry statement fails at finite temperature, because a KMS state is not pure; whether its modular Hamiltonian supplies the missing isometry is the open question the article ends on.</p>
 <h2 id="summary-of-notation">Summary of Notation</h2>

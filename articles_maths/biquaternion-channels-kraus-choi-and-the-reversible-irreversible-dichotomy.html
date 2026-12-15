@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Biquaternion Channels: Kraus Operators, Choi Rank and the Reversible–Irreversible Dichotomy — Biquaternion Universe</title>
+  <meta name="description" content="A channel is the algebraic object that carries one biquaternion state to another while preserving positivity and trace. In the finite-dimensional algebra…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="biquaternion-channels-kraus-operators-choi-rank-and-the-reversibleirreversible-dichotomy"><strong>Biquaternion Channels: Kraus Operators, Choi Rank and the Reversible–Irreversible Dichotomy</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>A <strong>channel</strong> is the algebraic object that carries one biquaternion state to another while preserving positivity and trace. In the finite-dimensional algebra $\mathbb B=\mathbb C\otimes_{\mathbb R}\mathbb H\cong M_2(\mathbb C)$ the structure theorem is complete: every channel has a Kraus representation, a Choi matrix of finite rank, and a Stinespring dilation. The rank of the Kraus representation separates the reversible channels from the non-unitary ones.</p>
+<p>The state, entropy and relative-entropy conventions are those of <em>Biquaternion Information Theory: States, Entropy and Relative Entropy</em>. In particular $2\,\mathrm{Sc}$ is the matrix trace, the identity is $e_t$, and every pair of states is written in the Hermitian slice $\mathbb B_\Psi$.</p>
+<h2 id="definition-and-first-consequences">Definition and First Consequences</h2>
+<p><strong>Definition.</strong> A <strong>biquaternion channel</strong> is a linear map
+$$
+\mathcal E:\mathbb B\longrightarrow\mathbb B
+$$
+such that</p>
+<ol>
+<li>$\mathcal E$ maps $\mathbb B_\Psi$ into $\mathbb B_\Psi$, and extends complex-linearly to $\mathbb B$;</li>
+<li>$\mathcal E$ is completely positive: for every $m\ge1$, $\mathcal E\otimes\mathrm{id}_{M_m(\mathbb C)}$ maps positive elements of $\mathbb B\otimes M_m(\mathbb C)$ to positive elements;</li>
+<li>$\mathcal E$ is trace preserving:
+$$
+2\,\mathrm{Sc}\bigl(\mathcal E(\tilde Q)\bigr)=2\,\mathrm{Sc}(\tilde Q)
+\qquad(\tilde Q\in\mathbb B).
+$$</li>
+</ol>
+<p><strong>Proposition.</strong> A channel sends states to states. Moreover,
+$$
+\mathcal E(e_t)=e_t
+$$
+is the <strong>unital</strong> condition, and a channel need not be unital.</p>
+<p><em>Proof.</em> Positivity gives $\mathcal E(\tilde\rho)\ge0$, and trace preservation gives $2\mathrm{Sc}\,\mathcal E(\tilde\rho)=2\mathrm{Sc}\,\tilde\rho=1$. $\square$</p>
+<h2 id="kraus-representation-and-the-choi-matrix">Kraus Representation and the Choi Matrix</h2>
+<p><strong>Theorem (Kraus).</strong> Every channel $\mathcal E$ has a finite representation
+$$
+\mathcal E(\tilde Q)=\sum_{l=1}^{r}M_l\tilde QM_l^*,
+\qquad
+\sum_{l=1}^{r}M_l^*M_l=e_t,
+$$
+with $M_l\in\mathbb B$. The least number $r$ of nonzero terms is the <strong>Kraus rank</strong>. The representation is unique up to a unitary change of the list $\{M_l\}$.</p>
+<p><em>Proof sketch.</em> Define the Choi element in the operator space $\mathbb B\otimes_{\mathbb C}\mathbb B^{\mathrm{opp}}\cong\operatorname{End}_{\mathbb C}(\mathbb B)$,
+$$
+J(\mathcal E)=\sum_{a,b=0}^{1}\mathcal E(E_{ab})\otimes E_{ab}^{\mathrm{opp}}\in\mathbb B\otimes_{\mathbb C}\mathbb B^{\mathrm{opp}},
+$$
+where $E_{ab}$ is a matrix-unit basis in the declared matrix display of $\mathbb B\cong M_2(\mathbb C)$. Complete positivity is equivalent to $J(\mathcal E)\ge0$. A spectral resolution into mutually orthogonal rank-one Hermitian idempotents, $J(\mathcal E)=\sum_l\lambda_l\tilde P_l$, assembles the corresponding rank-one terms into the Kraus elements $M_l\in\mathbb B$. Trace preservation is the row-sum condition $\sum_l M_l^*M_l=e_t$. The converse is immediate because $\tilde Q\mapsto\sum_lM_l\tilde QM_l^*$ is a sum of conjugations and hence completely positive. $\square$</p>
+<p><strong>Proposition (Choi rank).</strong> The Kraus rank equals $\operatorname{rank}J(\mathcal E)$. Consequently it is an invariant of the map and does not depend on the Kraus presentation.</p>
+<h3 id="stinespring-dilation">Stinespring Dilation</h3>
+<p><strong>Theorem.</strong> Let $\mathcal E$ be a channel with Kraus rank $r$. There is an isometry
+$$
+V:S\longrightarrow S\otimes\mathbb C^r
+$$
+such that
+$$
+\mathcal E(\tilde Q)=\operatorname{tr}_{\mathbb C^r}\bigl(V\tilde QV^*\bigr)
+\qquad(\tilde Q\in\mathbb B).
+$$
+In operator-algebra form, $\mathcal E$ is the compression of the embedding $\tilde Q\mapsto V\tilde QV^*$ into $\mathbb B\otimes M_r(\mathbb C)\cong M_{2r}(\mathbb C)$. The environment dimension $r$ is minimal. A second biquaternion factor $\mathbb B\otimes\mathbb B$ corresponds to environment dimension $2$ and dilates only those channels whose Choi rank is at most two.</p>
+<p><em>Proof.</em> Let $(f_a)$ be a basis of the module $S$ and $(g_l)$ an orthonormal ancilla basis, and set $Vf_a=\sum_l M_lf_a\otimes g_l$. Then
+$$
+V^*V=\sum_{k,l}M_k^*M_l\,\langle g_k,g_l\rangle=\sum_lM_l^*M_l=e_t,
+$$
+so $V$ is an isometry. Tracing the environment gives $\sum_lM_l\tilde QM_l^*=\mathcal E(\tilde Q)$. Minimality follows from the equality of $r$ with $\operatorname{rank}J(\mathcal E)$. $\square$</p>
+<h2 id="the-reversibleirreversible-dichotomy">The Reversible–Irreversible Dichotomy</h2>
+<p><strong>Theorem.</strong> The following are equivalent:</p>
+<ol>
+<li>$\mathcal E$ has Kraus rank one;</li>
+<li>$\mathcal E(\tilde Q)=U\tilde QU^*$ for a $*$-unitary $U\in\mathbb B$;</li>
+<li>$\mathcal E$ is a $*$-automorphism of $\mathbb B$;</li>
+<li>$\mathcal E$ preserves purity, spectrum and entropy for every state.</li>
+</ol>
+<p><em>Proof.</em> If the Kraus rank is one, $\mathcal E(\tilde Q)=M\tilde QM^*$ and trace preservation gives $M^*M=e_t$, hence $M$ is unitary. Conversely a conjugation by a unitary has Kraus rank one. In $\mathbb B\cong M_2(\mathbb C)$ every $*$-automorphism is inner, so (2) and (3) are equivalent. The spectral statement (4) follows from the unitary conjugation, and conversely a channel that preserves all spectra must preserve the pure boundary and hence be an isometry on states, forcing a unitary conjugation. $\square$</p>
+<p><strong>Terminology.</strong> A channel of Kraus rank one is <strong>reversible</strong> or <strong>unitary</strong>. A channel of Kraus rank at least two is <strong>non-unitary</strong>. It is important not to confuse non-unitarity with linear non-invertibility: the depolarizing channel with a small parameter is an invertible linear map on the finite-dimensional vector space $\mathbb B$, but its linear inverse is not positive and is not a channel. Reversibility means invertibility by another CPTP map, not merely by a linear map.</p>
+<p><strong>Proposition (no inverse unless unitary).</strong> If $\mathcal E$ has Kraus rank at least two, there is no channel $\mathcal F$ with $\mathcal F\circ\mathcal E=\mathcal E\circ\mathcal F=\mathrm{id}$.</p>
+<p><em>Proof.</em> A composition of channels has Kraus rank at most the product of the ranks, and the identity has rank one. If both $\mathcal E$ and its inverse were channels with ranks $r,s$ and $rs=1$, then $r=s=1$, so $\mathcal E$ is unitary. $\square$</p>
+<p><strong>Proposition (entropy and purity).</strong> A non-unitary channel need not decrease purity or increase entropy on every individual state; the robust monotone is the relative entropy of <em>Biquaternion Information Theory</em>, which is nonincreasing under every channel. If a channel is unital, the von Neumann entropy is nondecreasing on every state. For non-unital channels the entropy can move in either direction.</p>
+<p><em>Proof.</em> The relative-entropy statement is the data-processing theorem of the lead article. For unital channels, $S(\mathcal E(\tilde\rho))\ge S(\tilde\rho)$ follows from the data-processing inequality applied to $\tilde\rho$ and the maximally mixed state, since $S(\tilde\rho\|e_t/2)=\ln2-S(\tilde\rho)$. For non-unital channels the reset example below increases the entropy at one state and decreases it at another. $\square$</p>
+<p><strong>Proposition (mixed-unitary channels).</strong> A convex mixture of unitary channels is a channel, called <strong>mixed-unitary</strong>. Not every channel is of this form. In dimension two the general channel may have non-unitary extremal Kraus maps.</p>
+<h2 id="unital-maps-non-unital-maps-and-conditional-expectations">Unital Maps, Non-Unital Maps and Conditional Expectations</h2>
+<p>A <strong>conditional expectation</strong> onto a subalgebra $N\subseteq\mathbb B$ is a channel $E_N$ satisfying
+$$
+E_N(\tilde Q)=\tilde Q\quad(\tilde Q\in N),\qquad E_N(e_t)=e_t,\qquad E_N(E_N(\tilde Q))=E_N(\tilde Q).
+$$
+It is unital and idempotent.</p>
+<p><strong>Example (pinching).</strong> Let $P\in\mathbb B_\Psi$ be a projection and $Q=e_t-P$. Then
+$$
+\Delta_P(\tilde Q)=P\tilde QP+Q\tilde QQ
+$$
+is the <strong>pinching</strong> onto $\{P,Q\}$. It is the conditional expectation onto the commutative algebra $\mathbb C P\oplus\mathbb C Q$, a channel of Kraus rank at most two, and it is unital. For a rank-one $P$ in the Peirce basis it is the dephasing channel in the direction of $P$.</p>
+<p><strong>Example (reset channel).</strong> Fix a rank-one Hermitian idempotent $P_0$. Put
+$$
+\mathcal R_{P_0}(\tilde Q)=P_0\,2\,\mathrm{Sc}(\tilde Q).
+$$
+Let $P_1$ be an orthogonal rank-one Hermitian idempotent and let $U_{01}\in P_0\mathbb B P_1$ be a corner unit with $U_{01}U_{01}^*=P_0$ and $U_{01}^*U_{01}=P_1$. The Kraus operators are
+$$
+M_0=P_0,\qquad M_1=U_{01},
+$$
+so $\mathcal R_{P_0}$ is a channel of rank two. It satisfies $\mathcal R_{P_0}(e_t)=P_0\ne e_t$ and is therefore <strong>non-unital</strong>. It sends every state to the pure state $P_0$, decreasing entropy to zero.</p>
+<h2 id="standard-examples-and-their-choi-ranks">Standard Examples and Their Choi Ranks</h2>
+<h3 id="depolarizing-channel">Depolarizing Channel</h3>
+<p>For $0\le t\le1$ define
+$$
+\mathcal D_t(\tilde\rho)=t\,\tilde\rho+(1-t)\frac{e_t}{2}.
+$$
+In the oriented frame, put $H_0=e_t$ and $H_k=i\vec e_k$ for $k=1,2,3$; these four Hermitian elements are mutually orthogonal, $H_k^2=e_t$, and their $2$-by-$2$ matrix images are the corresponding orthogonal matrices. The channel has the Kraus form
+$$
+\mathcal D_t(\tilde Q)=\sum_{j=0}^{3}p_j H_j\tilde QH_j,
+\qquad
+p_0=\frac{1+3t}{4},\quad p_1=p_2=p_3=\frac{1-t}{4}.
+$$
+The identity follows by expanding $\tilde Q$ in this orthogonal frame and using $2\,\mathrm{Sc}(\tilde Q)$ for the trace-preserving normalisation.</p>
+<p><strong>Choi computation.</strong> In the declared matrix display, let $P_\Omega$ be the rank-one Hermitian idempotent corresponding to the normalised maximally correlated vector of the display, and let $I_4$ be the identity of the operator space. The unnormalised Choi element of $\mathcal D_t$ is
+$$
+J_0=2t\,P_\Omega+\frac{1-t}{2}I_{4}.
+$$
+On the one-dimensional range of $P_\Omega$ its eigenvalue is $2t+(1-t)/2=(1+3t)/2$, and on the three-dimensional orthogonal complement the eigenvalue is $(1-t)/2$. Thus the eigenvalues of $J_0$ are
+$$
+\lambda_{\mathrm{even}}=\frac{1+3t}{2}\quad\text{(once)},\qquad
+\lambda_{\mathrm{odd}}=\frac{1-t}{2}\quad\text{(three times)}.
+$$
+For $t=1$ the rank is one and $\mathcal D_1=\mathrm{id}$ is unitary. For $0\le t&lt;1$ all four eigenvalues are positive, so the Kraus rank is four. At $t=1/2$ the eigenvalues are $5/4$ and $1/4$ (three times), all positive.</p>
+<h3 id="dephasing-or-pinching-channel">Dephasing or Pinching Channel</h3>
+<p>Let $\widetilde\Pi_{\mathrm{id},+},\widetilde\Pi_{\mathrm{id},-}$ be the two orthogonal rank-one Hermitian idempotents of a Peirce basis and put
+$$
+\Delta(\tilde Q)=\widetilde\Pi_{\mathrm{id},+}\tilde Q\widetilde\Pi_{\mathrm{id},+} +\widetilde\Pi_{\mathrm{id},-}\tilde Q\widetilde\Pi_{\mathrm{id},-}.
+$$
+Its Kraus operators are $\widetilde\Pi_{\mathrm{id},+},\widetilde\Pi_{\mathrm{id},-}$, so its Kraus rank is two. It is unital and idempotent, and it is a conditional expectation. In Bloch coordinates it maps
+$$
+\frac12(e_t+i\vec r\cdot\mathbf e)\longmapsto
+\frac12\bigl(e_t+i(\vec r\cdot\vec n)\,\vec n\cdot\mathbf e\bigr),
+$$
+where $\vec n$ is the direction of the Peirce basis: the transverse components are erased.</p>
+<h3 id="reset-channel">Reset Channel</h3>
+<p>For $P_0$ as above, $\mathcal R_{P_0}$ has Kraus rank two and Choi eigenvalues $1$ and $1$ (its Kraus operators are two corner matrix units in a declared Peirce basis). It is non-unital and sends every state to $P_0$.</p>
+<h2 id="capacity-what-the-channel-gives-and-what-it-does-not">Capacity: What the Channel Gives and What It Does Not</h2>
+<p>The <strong>classical capacity</strong> of a channel is the supremum of achievable classical transmission rates; the <strong>Holevo quantity</strong> is the upper bound for ensembles of states in the Hermitian slice; the <strong>quantum capacity</strong> concerns transmission of those states. These are three different quantities. This article uses the channel only to define the object and to state the entropy monotonicity. Precise coding asymptotics for the binary Peirce alphabet are in <em>Biquaternion Codes: Rate, Capacity and the Asymptotic Picture</em>, and the Holevo bound is in <em>Biquaternion Accessible Information: The Holevo Bound and Discord</em>. No general quantum capacity theorem is asserted here.</p>
+<h2 id="worked-summary">Worked Summary</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>channel</th>
+<th style="text-align: right;">Kraus rank</th>
+<th>unital?</th>
+<th>Choi eigenvalues (unnormalised)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>unitary $U \tilde Q U^*$</td>
+<td style="text-align: right;">$1$</td>
+<td>yes</td>
+<td>one eigenvalue $2$</td>
+</tr>
+<tr>
+<td>depolarizing $\mathcal D_t$, $0\le t&lt;1$</td>
+<td style="text-align: right;">$4$</td>
+<td>yes</td>
+<td>$(1+3t)/2$, $(1-t)/2$ three times</td>
+</tr>
+<tr>
+<td>pinching $\Delta$</td>
+<td style="text-align: right;">$2$</td>
+<td>yes</td>
+<td>$1,1,0,0$</td>
+</tr>
+<tr>
+<td>reset $\mathcal R_P$</td>
+<td style="text-align: right;">$2$</td>
+<td>no</td>
+<td>$1,1,0,0$</td>
+</tr>
+</tbody>
+</table></div>
+<p>All ranks follow from $\operatorname{rank}J(\mathcal E)$, and the trace-preservation identity $\sum_lM_l^*M_l=e_t$ is checked directly in each case.</p>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="biquaternion-information-theory-states-entropy-and-relative-entropy.html">Biquaternion Information Theory: States, Entropy and Relative Entropy</a>. States, entropy and the data-processing inequality.</li>
+<li><a href="completely-positive-maps-of-a-hermitian-algebra-with-hermitian-adjoint.html">Completely Positive Maps of a Hermitian Algebra with Hermitian Adjoint</a>. The general CP-map theory behind Kraus and Choi.</li>
+<li><a href="the-conditional-expectation-operator.html">The Conditional Expectation Operator</a>. Unital idempotent maps.</li>
+<li><a href="the-biquaternion-algebra-as-a-jb-algebra.html">The Biquaternion Algebra as a JB-Algebra</a>. Positive cone and spectral normal form.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Biquaternion Thermality: KMS States and the Modular Flow — Biquaternion Universe</title>
+  <meta name="description" content="The Gibbs state of the preceding article is characterised by an analytic boundary condition on its correlation functions: the KMS condition. In the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="biquaternion-thermality-kms-states-and-the-modular-flow"><strong>Biquaternion Thermality: KMS States and the Modular Flow</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>The Gibbs state of the preceding article is characterised by an analytic boundary condition on its correlation functions: the <strong>KMS condition</strong>. In the finite-dimensional biquaternion algebra the condition is an exact identity, not an asymptotic statement, because every matrix element of $e^{itH}$ is an entire function of $t$. This article states the condition, proves that the Gibbs state satisfies it and is the unique state that does, constructs the modular flow attached to a faithful state, and verifies the boundary condition on the qubit example.</p>
+<p>The convention is the finite-dimensional one of <em>Thermality: The KMS Condition and the Modular Flow</em>. The algebra is $\mathbb B\cong M_2(\mathbb C)$ or a tensor power $\mathbb B^{\otimes n}\cong M_{2^n}(\mathbb C)$; the state functional is
+$$
+\omega_\tilde\rho(a)=2\,\mathrm{Sc}(\tilde\rho a),
+$$
+with the normalisation $2\,\mathrm{Sc}(a e_t)=2\,\mathrm{Sc}(a)$; the matrix trace belongs to the named matrix image.</p>
+<h2 id="the-kms-condition">The KMS Condition</h2>
+<p><strong>Definition.</strong> Let $H\in\mathbb B_\Psi$ be a self-adjoint Hamiltonian and let $\beta&gt;0$. Define the automorphism group
+$$
+\sigma_t(a)=e^{itH}a e^{-itH},\qquad t\in\mathbb R.
+$$
+A state $\omega$ satisfies the <strong>KMS condition at $\beta$</strong> for $\sigma_t$ if for all $a,b\in\mathbb B$, the function
+$$
+F_{a,b}(t)=\omega\bigl(a\sigma_t(b)\bigr)
+$$
+extends to the strip $0&lt;\operatorname{Im}z&lt;\beta$ and satisfies the boundary relation
+$$
+F_{a,b}(t+i\beta)=\omega\bigl(\sigma_t(b)a\bigr)
+\qquad(t\in\mathbb R).
+$$
+In finite dimension $F_{a,b}(z)$ is entire, so the analyticity hypothesis is automatic and only the boundary identity is imposed.</p>
+<p><strong>Theorem (Gibbs is KMS).</strong> Let
+$$
+\tilde\rho_\beta=\frac{e^{-\beta H}}{Z(\beta)},\qquad Z(\beta)=2\,\mathrm{Sc}(e^{-\beta H}),
+$$
+and let $\omega_\beta(a)=2\,\mathrm{Sc}(\tilde\rho_\beta a)$. Then $\omega_\beta$ satisfies the KMS condition at $\beta$ for $\sigma_t(a)=e^{itH}ae^{-itH}$.</p>
+<p><em>Proof.</em> For $z\in\mathbb C$ put
+$$
+F_{a,b}(z)=Z^{-1}2\,\mathrm{Sc}\bigl(e^{-\beta H}a e^{izH}b e^{-izH}\bigr).
+$$
+This is entire and agrees with $\omega_\beta(a\sigma_t(b))$ for real $t$. At $z=t+i\beta$,
+$$
+e^{izH}=e^{itH}e^{-\beta H},
+\qquad
+e^{-izH}=e^{\beta H}e^{-itH}.
+$$
+Inserting and using the cyclicity of the trace,
+$$
+\begin{aligned}
+F_{a,b}(t+i\beta)
+ &amp;=Z^{-1}2\,\mathrm{Sc}\bigl(e^{-\beta H}a e^{itH}e^{-\beta H}b e^{\beta H}e^{-itH}\bigr)\\
+ &amp;=Z^{-1}2\,\mathrm{Sc}\bigl(e^{-\beta H}e^{itH}b e^{-itH}a\bigr)\\
+ &amp;=2\,\mathrm{Sc}\bigl(\tilde\rho_\beta\sigma_t(b)a\bigr)
+ =\omega_\beta\bigl(\sigma_t(b)a\bigr).
+\end{aligned}
+$$
+The third line is the cyclic move of the factor $e^{-\beta H}e^{itH}$ past $a,b$; since $e^{-\beta H}$ and $e^{itH}$ commute, the spectral projectors give the displayed rearrangement. $\square$</p>
+<p><strong>Theorem (uniqueness in finite dimension).</strong> For $M_n(\mathbb C)$ with self-adjoint $H$ and $\beta&gt;0$, the unique state satisfying the KMS condition at $\beta$ for $\sigma_t(a)=e^{itH}ae^{-itH}$ is $\tilde\rho_\beta$.</p>
+<p><em>Proof sketch.</em> Choose an orthogonal eigen-idempotent family $\{\widetilde\Pi_{\mathrm{id},m}\}$ of $H$ with $H$ diagonal on these idempotents with eigenvalues $E_m$, and write $p_m=\omega(\widetilde\Pi_{\mathrm{id},m})$ and $\tilde\rho_{mn}=\omega(\widetilde\Pi_{\mathrm{id},m}\widetilde\Pi_{\mathrm{id},n})$. For the corner units $E_{nm}=\widetilde\Pi_{\mathrm{id},n}\widetilde\Pi_{\mathrm{id},m}$ and $E_{mn}=\widetilde\Pi_{\mathrm{id},m}\widetilde\Pi_{\mathrm{id},n}$, the boundary relation at $t=0$ gives
+$$
+e^{-\beta(E_m-E_n)}\,\omega(\widetilde\Pi_{\mathrm{id},n})=\omega(\widetilde\Pi_{\mathrm{id},m}),
+$$
+hence $p_m/p_n=e^{-\beta(E_m-E_n)}$ and the diagonal is proportional to $e^{-\beta E_m}$. Taking $a=e_t$ and the off-diagonal corner unit $b=\widetilde\Pi_{\mathrm{id},m}\widetilde\Pi_{\mathrm{id},n}$ in the boundary relation gives $(1-e^{-\beta(E_m-E_n)})\tilde\rho_{mn}=0$, so $\tilde\rho_{mn}=0$ whenever $m\ne n$. Thus $\tilde\rho$ is diagonal in the energy idempotent family with Gibbs weights, and normalization gives $\tilde\rho=\tilde\rho_\beta$. $\square$</p>
+<h2 id="the-modular-flow">The Modular Flow</h2>
+<p><strong>Definition.</strong> Let $\tilde\rho&gt;0$ be a faithful state. Its <strong>modular Hamiltonian</strong> is
+$$
+K=-\log\tilde\rho,
+\qquad
+\tilde\rho=e^{-K}.
+$$
+The <strong>modular flow</strong> of $\tilde\rho$ is the automorphism group
+$$
+\sigma_t^\tilde\rho(a)=e^{itK}a e^{-itK}
+ =\tilde\rho^{-it}a\tilde\rho^{it}.
+$$</p>
+<p><strong>Proposition.</strong> The modular flow satisfies the KMS condition at $\beta=1$ for the state $\omega_\tilde\rho(a)=2\,\mathrm{Sc}(\tilde\rho a)$.</p>
+<p><em>Proof.</em> With $\tilde\rho=e^{-K}$, the same computation as the Gibbs theorem at $\beta=1$ gives
+$$
+\omega_\tilde\rho\bigl(a\sigma_t^\tilde\rho(b)\bigr)
+ =2\,\mathrm{Sc}\bigl(\tilde\rho a \tilde\rho^{-it}b\tilde\rho^{it}\bigr),
+$$
+and at $t+i$,
+$$
+\sigma_{i}^\tilde\rho(b)=\tilde\rho^{1}b\tilde\rho^{-1}=\tilde\rho b\tilde\rho^{-1}.
+$$
+Then
+$$
+\omega_\tilde\rho\bigl(a\sigma_i^\tilde\rho(b)\bigr)
+ =2\,\mathrm{Sc}(\tilde\rho a\tilde\rho b\tilde\rho^{-1})
+ =2\,\mathrm{Sc}(a\tilde\rho b)
+ =2\,\mathrm{Sc}(\tilde\rho b a)
+ =\omega_\tilde\rho(ba). \qquad\square
+$$</p>
+<p><strong>Rescaling to inverse temperature $\beta$.</strong> The flow
+$$
+\sigma_t^{\tilde\rho,\beta}(a)=\sigma_{\beta t}^\tilde\rho(a)
+ =\tilde\rho^{-i\beta t}a\tilde\rho^{i\beta t}
+$$
+satisfies the KMS condition at $\beta$. For the Gibbs state $\tilde\rho_\beta=e^{-\beta H}/Z$, the constant $\log Z$ in $K=\beta H+\log Z\,e_t$ is central, so
+$$
+\sigma_t^{\tilde\rho_\beta,\beta}(a)
+ =e^{it\beta H}ae^{-it\beta H},
+$$
+which is the flow of the Gibbs theorem with parameter $t\mapsto \beta t$. Thus the modular flow of a Gibbs state is the thermal flow, and its KMS parameter is the inverse-temperature parameter $\beta$.</p>
+<p><strong>Proposition (periodicity is in imaginary time).</strong> For the Gibbs state, the analytically continued two-point function
+$$
+G_{a,b}(\tau)=2\,\mathrm{Sc}\bigl(\tilde\rho_\beta\,a(\tau)b\bigr),
+\qquad a(\tau)=e^{\tau H}ae^{-\tau H},
+$$
+is periodic with period $\beta$:
+$$
+G_{a,b}(\tau+\beta)=G_{a,b}(\tau).
+$$
+The boundary relation is the reflection law
+$$
+G_{a,b}(\tau)=G_{b,a}(\beta-\tau)
+\qquad(0\le\tau\le\beta).
+$$</p>
+<p><em>Proof.</em> Insert $\tilde\rho_\beta=e^{-\beta H}/Z$ and use the commutation of $e^{\tau H}$ with $H$. For the first identity, cyclicity gives $G(\tau+\beta)=G(\tau)$. For the second, insert the trace and change variables. $\square$</p>
+<h2 id="the-qubit-example">The Qubit Example</h2>
+<p>Take
+$$
+H=\omega\widetilde\Pi_{\mathrm{id},-},\qquad \widetilde\Pi_{\mathrm{id},-}=\frac12(e_t-i\vec e_z),\qquad \omega&gt;0,
+$$
+and let $x=e^{-\beta\omega}$. The Gibbs state is
+$$
+\tilde\rho_\beta=\frac{\widetilde\Pi_{\mathrm{id},+} +x\widetilde\Pi_{\mathrm{id},-}}{1+x},
+\qquad
+p_0=\frac1{1+x},\quad p_1=\frac{x}{1+x}.
+$$
+The flow is
+$$
+\sigma_t(a)=e^{it\omega\widetilde\Pi_{\mathrm{id},-}}ae^{-it\omega\widetilde\Pi_{\mathrm{id},-}}
+ =\widetilde\Pi_{\mathrm{id},+}a\widetilde\Pi_{\mathrm{id},+} +\widetilde\Pi_{\mathrm{id},-}a\widetilde\Pi_{\mathrm{id},-} +e^{it\omega}\widetilde\Pi_{\mathrm{id},-}a\widetilde\Pi_{\mathrm{id},+} +e^{-it\omega}\widetilde\Pi_{\mathrm{id},+}a\widetilde\Pi_{\mathrm{id},-}.
+$$
+The only time-dependent terms multiply the off-diagonal Peirce blocks by $e^{\pm it\omega}$.</p>
+<p><strong>Boundary check, $a=b=\widetilde\Pi_{\mathrm{id},-}$.</strong> Since $\sigma_{i\beta}(\widetilde\Pi_{\mathrm{id},-})=e^{-\beta\omega\widetilde\Pi_{\mathrm{id},-}}\widetilde\Pi_{\mathrm{id},-}e^{\beta\omega\widetilde\Pi_{\mathrm{id},-}}=\widetilde\Pi_{\mathrm{id},-}$ (because $\widetilde\Pi_{\mathrm{id},-}$ commutes with $H$),
+$$
+\omega_\beta(\widetilde\Pi_{\mathrm{id},-}\sigma_{i\beta}(\widetilde\Pi_{\mathrm{id},-}))=\omega_\beta(\widetilde\Pi_{\mathrm{id},-})=p_1
+ =\omega_\beta(\widetilde\Pi_{\mathrm{id},-}\widetilde\Pi_{\mathrm{id},-}). \qquad\checkmark
+$$</p>
+<p><strong>Boundary check, off-diagonal.</strong> In the Peirce-basis matrix units, let $L$ be a nonzero corner unit; thus $L\in\widetilde\Pi_{\mathrm{id},+}\mathbb B\widetilde\Pi_{\mathrm{id},-}$, and $L^*$ belongs to the opposite corner, with
+$$
+L^*L=\widetilde\Pi_{\mathrm{id},-},\qquad LL^*=\widetilde\Pi_{\mathrm{id},+}.
+$$
+Because $E_+=0$ and $E_-=\omega$,
+$$
+\sigma_{i\beta}(L)=e^{-\beta H}Le^{\beta H}=e^{\beta\omega}L.
+$$
+The boundary relation at $t=0$ for $a=L^*$, $b=L$ reads
+$$
+\omega_\beta\bigl(L^*\sigma_{i\beta}(L)\bigr)
+ =e^{\beta\omega}\omega_\beta(L^*L)
+ =e^{\beta\omega}p_1,
+$$
+while the opposite ordering is
+$$
+\omega_\beta\bigl(LL^*\bigr)=\omega_\beta(\widetilde\Pi_{\mathrm{id},+})=p_0.
+$$
+Since $p_1/p_0=e^{-\beta\omega}$, the two sides agree. This is the off-diagonal content of the KMS condition.</p>
+<h2 id="summary">Summary</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>object</th>
+<th>definition</th>
+<th>property</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>flow</td>
+<td>$\sigma_t(a)=e^{itH}ae^{-itH}$</td>
+<td>automorphism group</td>
+</tr>
+<tr>
+<td>KMS condition</td>
+<td>$F_{a,b}(t+i\beta)=\omega(\sigma_t(b)a)$</td>
+<td>characterizes Gibbs state</td>
+</tr>
+<tr>
+<td>Gibbs state</td>
+<td>$\tilde\rho_\beta=e^{-\beta H}/Z$</td>
+<td>KMS at $\beta$</td>
+</tr>
+<tr>
+<td>modular Hamiltonian</td>
+<td>$K=-\log\tilde\rho$</td>
+<td>$\tilde\rho=e^{-K}$</td>
+</tr>
+<tr>
+<td>modular flow</td>
+<td>$\sigma_t^\tilde\rho(a)=\tilde\rho^{-it}a\tilde\rho^{it}$</td>
+<td>KMS at $1$</td>
+</tr>
+<tr>
+<td>rescaled flow</td>
+<td>$\sigma_{\beta t}^\tilde\rho$</td>
+<td>KMS at $\beta$</td>
+</tr>
+<tr>
+<td>Euclidean period</td>
+<td>$G_{a,b}(\tau+\beta)=G_{a,b}(\tau)$</td>
+<td>thermal circle of circumference $\beta$</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="biquaternion-gibbs-states-and-the-modular-hamiltonian.html">Biquaternion Gibbs States and the Modular Hamiltonian</a>. The variational principle and the explicit Gibbs state.</li>
+<li><a href="biquaternion-temperature-as-a-period-and-thermal-time.html">Biquaternion Temperature as a Period and Thermal Time</a>. The period $\beta$ and the Matsubara frequencies.</li>
+<li><a href="thermality-the-kms-condition-and-the-modular-flow.html">Thermality: The KMS Condition and the Modular Flow</a>. The general Part III article.</li>
+<li><a href="the-tomita-operator-and-the-j-modular-pair-for-the-biquaternion-algebra.html">The Tomita Operator and the J-Modular Pair for the Biquaternion Algebra</a>. The operator origin of the modular flow.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

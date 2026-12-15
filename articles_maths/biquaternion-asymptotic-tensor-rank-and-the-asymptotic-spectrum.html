@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Biquaternion Asymptotic Tensor Rank and the Asymptotic Spectrum — Biquaternion Universe</title>
+  <meta name="description" content="A tensor written in a tensor product of biquaternion vector spaces can be decomposed into a sum of simple tensors. The least number of terms is its rank.…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="biquaternion-asymptotic-tensor-rank-and-the-asymptotic-spectrum"><strong>Biquaternion Asymptotic Tensor Rank and the Asymptotic Spectrum</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>A tensor written in a tensor product of biquaternion vector spaces can be decomposed into a sum of simple tensors. The least number of terms is its <strong>rank</strong>. The rank is not multiplicative under tensor powers; its exponential growth rate is the <strong>asymptotic rank</strong>, and the collection of monotone multiplicative functions that bound it is the <strong>asymptotic spectrum</strong> of Strassen. This article defines rank and restriction, proves the existence of the asymptotic rank by submultiplicativity, gives the flattening lower bounds and the standard examples, and states Strassen's spectral theorem. The spectral points themselves are treated in <em>Biquaternion Spectral Points and the Restriction Order</em>.</p>
+<p>The algebra is $\mathbb B$, but the rank is a notion of the underlying complex vector space. Since $\mathbb B\cong\mathbb C^4$ as a complex vector space, tensors in $\mathbb B^{\otimes k}$ are tensors in $(\mathbb C^4)^{\otimes k}$; at the level of the module $S=\mathbb C^2$, tensors in $S^{\otimes m}$ are tensors in $(\mathbb C^2)^{\otimes m}$. Both readings are used below and are identified by the degree-two matrix model.</p>
+<h2 id="tensor-rank-and-restriction">Tensor Rank and Restriction</h2>
+<p><strong>Definition.</strong> Let $V_1,\dots,V_k$ be finite-dimensional complex vector spaces. A <strong>simple tensor</strong> is an element of the form
+$$
+v_1\otimes\cdots\otimes v_k.
+$$
+The <strong>rank</strong> of a nonzero tensor $T\in V_1\otimes\cdots\otimes V_k$ is the least integer $r$ such that
+$$
+T=\sum_{i=1}^r v_{1i}\otimes\cdots\otimes v_{ki}.
+$$
+It is written $R(T)$; the zero tensor has rank $0$.</p>
+<p><strong>Definition (restriction).</strong> For tensors $S,T$ of the same format, $S$ is <strong>subordinate</strong> to $T$, written $S\le T$, if there are linear maps $A_j:V_j\to V_j$ such that
+$$
+S=(A_1\otimes\cdots\otimes A_k)T.
+$$
+The relation $\le$ is a preorder: reflexive and transitive, not necessarily antisymmetric.</p>
+<p><strong>Proposition.</strong> If $S\le T$ then $R(S)\le R(T)$. In particular rank is monotone for the restriction order.</p>
+<p><em>Proof.</em> Apply the linear maps to each term in a rank decomposition of $T$; a simple tensor is sent to a simple tensor, possibly zero. $\square$</p>
+<p><strong>Proposition (submultiplicativity).</strong> For tensors $S$ and $T$,
+$$
+R(S\otimes T)\le R(S)\,R(T).
+$$
+For the direct sum in disjoint tensor factors, rank is subadditive:
+$$
+R(S\oplus T)\le R(S)+R(T).
+$$</p>
+<p><em>Proof.</em> The tensor product of two decompositions gives $R(S)R(T)$ simple terms; the union of two decompositions gives the sum. $\square$</p>
+<h2 id="the-asymptotic-rank">The Asymptotic Rank</h2>
+<p>For a tensor $T$, put
+$$
+a_n=R(T^{\otimes n}).
+$$
+By submultiplicativity, $a_{m+n}\le a_ma_n$.</p>
+<p><strong>Theorem (existence).</strong> The limit
+$$
+R_\infty(T)=\lim_{n\to\infty}R(T^{\otimes n})^{1/n}
+$$
+exists and equals
+$$
+R_\infty(T)=\inf_{n\ge1}R(T^{\otimes n})^{1/n}.
+$$
+It is the <strong>asymptotic rank</strong> of $T$.</p>
+<p><em>Proof.</em> $\ln a_n$ is subadditive: $\ln a_{m+n}\le\ln a_m+\ln a_n$. Fekete's lemma gives $\lim(\ln a_n)/n=\inf(\ln a_n)/n$, hence the displayed equality. $\square$</p>
+<p><strong>Immediate bounds.</strong>
+1. $R_\infty(T)\le R(T)$, taking $n=1$.
+2. For every linear map $L$ that is a restriction, $R_\infty(LT)\le R_\infty(T)$, because $R((LT)^{\otimes n})\le R(T^{\otimes n})$.
+3. $R_\infty(T\otimes S)\le R_\infty(T)R_\infty(S)$ (submultiplicativity passes to the limit).</p>
+<h2 id="flattenings">Flattenings</h2>
+<p><strong>Definition.</strong> A <strong>flattening</strong> of $T\in V_1\otimes\cdots\otimes V_k$ is the image of $T$ under regrouping the factors into two groups, giving a linear map (a matrix)
+$$
+T_{A:B}:V_A^*\longrightarrow V_B.
+$$
+The <strong>flattening rank</strong> is the matrix rank of $T_{A:B}$.</p>
+<p><strong>Proposition.</strong> For every bipartition $A:B$,
+$$
+\tilde\rho_{A:B}(T)\le R(T).
+$$
+Consequently
+$$
+\tilde\rho_{A:B}(T^{\otimes n})=\tilde\rho_{A:B}(T)^n\le R(T^{\otimes n}),
+$$
+and taking $n$-th roots gives
+$$
+\tilde\rho_{A:B}(T)\le R_\infty(T).
+$$</p>
+<p><em>Proof.</em> A simple tensor is sent by the flattening to a rank-one matrix, so a decomposition into $r$ simple tensors gives a matrix of rank at most $r$. The matrix rank is multiplicative under tensor products, $\tilde\rho(T^{\otimes n})=\tilde\rho(T)^n$. $\square$</p>
+<p><strong>The flattening bound is not always tight.</strong> For $k\ge3$ the maximum of the flattening ranks can be strictly smaller than the tensor rank; the asymptotic spectrum supplies sharper multiplicative monotones.</p>
+<h2 id="examples">Examples</h2>
+<h3 id="simple-and-matrix-tensors">Simple and Matrix Tensors</h3>
+<ol>
+<li>A nonzero simple tensor has rank $1$ and $R_\infty=1$.</li>
+<li>The identity tensor in $\mathbb C^2\otimes\mathbb C^2$,
+   $$
+   I_2=e_0\otimes e_0+e_1\otimes e_1,
+   $$
+   has rank $2$: the flattening is the identity matrix of rank $2$, and the display is a decomposition into two simple tensors. Hence $R(I_2)=R_\infty(I_2)=2$.</li>
+<li>The $n$-fold identity tensor $\sum_{x\in\{0,1\}^n}e_x\otimes e_x$, with $e_x$ the computational basis vector, has rank $2^n$ and asymptotic rank $2$.</li>
+</ol>
+<h3 id="diagonal-two-term-and-three-term-one-excitation-tensors">Diagonal Two-Term and Three-Term One-Excitation Tensors</h3>
+<p>Let the computational basis of each factor be $e_0,e_1$.</p>
+<p><strong>Diagonal two-term tensor.</strong> Put
+$$
+D_3=e_0\otimes e_0\otimes e_0+e_1\otimes e_1\otimes e_1.
+$$
+It is a sum of two simple tensors. Its flattening across any single factor is the identity $I_2$, of rank $2$, so $R(D_3)=2$. Its tensor powers are the identity-type tensors with rank $2^n$, so
+$$
+R_\infty(D_3)=2.
+$$</p>
+<p><strong>Three-term one-excitation tensor.</strong> Put
+$$
+T_3=e_0\otimes e_0\otimes e_1+e_0\otimes e_1\otimes e_0+e_1\otimes e_0\otimes e_0.
+$$
+It has rank $3$. The upper bound is the display. For the lower bound, suppose $T_3$ were a sum of two simple tensors. Group the first factor against the other two. The slice of $T_3$ with first index $1$ is the rank-one matrix $e_0\otimes e_0$ (up to position), while the slice with first index $0$ is the swap matrix $e_0\otimes e_1+e_1\otimes e_0$, of rank $2$. A two-term sum $u_1\otimes R_1+u_2\otimes R_2$ of rank-one matrices $R_1,R_2$ has a rank-one slice at a nonzero linear combination only when $R_1,R_2$ share a left or right factor (or one coefficient vanishes); in that case every linear combination of $R_1,R_2$ has rank at most one. That contradicts the rank-two slice. Hence $R(T_3)\ge3$, so $R(T_3)=3$. Its asymptotic rank is at least the maximal flattening rank $2$ and at most $3$:
+$$
+2\le R_\infty(T_3)\le3.
+$$
+The exact value of the asymptotic rank of the three-term one-excitation tensor is a separate nontrivial question and is not asserted here.</p>
+<h2 id="the-asymptotic-spectrum">The Asymptotic Spectrum</h2>
+<p><strong>Definition.</strong> The <strong>asymptotic spectrum</strong> $\Delta$ of tensors (in a fixed format or in all formats) is the set of functions
+$$
+\varphi:\{\text{nonzero tensors}\}\longrightarrow\mathbb R_{&gt;0}
+$$
+such that:</p>
+<ol>
+<li><strong>Normalization:</strong> $\varphi(v_1\otimes\cdots\otimes v_k)=1$ for every nonzero simple tensor.</li>
+<li><strong>Monotonicity:</strong> if $S\le T$ then $\varphi(S)\le\varphi(T)$.</li>
+<li><strong>Multiplicativity:</strong> $\varphi(S\otimes T)=\varphi(S)\varphi(T)$.</li>
+<li><strong>Additivity under direct sum:</strong> $\varphi(S\oplus T)=\varphi(S)+\varphi(T)$ for tensors in direct-sum formats.</li>
+</ol>
+<p><strong>Theorem (Strassen).</strong> For every tensor $T$,
+$$
+R_\infty(T)=\min_{\varphi\in\Delta}\varphi(T).
+$$
+The minimum is attained, and the spectrum is a compact Hausdorff space in the topology of pointwise convergence. For a scale $a&gt;0$, the associated spectral functional is $H=a\log_2\varphi$; its sum bound and monotonicity properties are proved in <em>Biquaternion Spectral Points and the Restriction Order</em>.</p>
+<p><em>Proof sketch.</em> Every $\varphi\in\Delta$ satisfies $\varphi(T)\le R_\infty(T)$: monotonicity and normalization give $\varphi(T)\le R(T)$, multiplicativity gives $\varphi(T)^n=\varphi(T^{\otimes n})\le R(T^{\otimes n})$, and taking $n$-th roots gives the bound. The hard direction is the separation theorem: the set of functions defined by the tensor powers and their duals separates the spectral values, and a compactness argument produces a spectral point attaining the infimum. Strassen's original proof uses the theory of compact convex sets and the asymptotic rank as a support function. The theorem is stated here and used in <em>Biquaternion Spectral Points and the Restriction Order</em>; the finite-dimensional examples above are consistent with it. $\square$</p>
+<p><strong>What the spectrum contains.</strong>
+- The flattening ranks $\tilde\rho_{A:B}$ (suitably normalized on simple tensors) are spectral points; they give the lower bounds of the previous section.
+- The <strong>quantum functionals</strong> built from the entropy of the reduced slices of a tensor, and the <strong>support functionals</strong>, are further spectral points; they are multiplicative and monotone.
+- The minimum over the spectrum is the asymptotic rank; it can be strictly smaller than the ordinary rank, which is the content of Strassen's asymptotic rank problem.</p>
+<h2 id="warnings-and-scope">Warnings and Scope</h2>
+<ol>
+<li><strong>Rank is not entropy.</strong> The flattening rank is a dimension count; the entropy of a reduced state is a different function. The spectral points relevant to the biquaternion information theory are not identified with the von Neumann entropy of a single state except in the pure bipartite case.</li>
+<li><strong>The asymptotic rank is not additive in general.</strong> It is submultiplicative and monotone, and the spectral theorem represents it as a minimum of multiplicative functions, not as an additive function of the whole tensor.</li>
+<li><strong>Border rank is not treated.</strong> The rank defined here is the exact rank; border rank and its asymptotic theory are a different invariant.</li>
+<li><strong>No equality with entanglement measures is asserted.</strong> The examples show that flattening ranks and asymptotic ranks are algebraic invariants; a claim that one of them equals an entropic quantity requires a separate theorem.</li>
+</ol>
+<h2 id="summary">Summary</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>notion</th>
+<th>definition</th>
+<th>property</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>rank $R(T)$</td>
+<td>least number of simple tensors</td>
+<td>monotone under restriction</td>
+</tr>
+<tr>
+<td>asymptotic rank</td>
+<td>$\lim R(T^{\otimes n})^{1/n}$</td>
+<td>exists by submultiplicativity</td>
+</tr>
+<tr>
+<td>flattening rank</td>
+<td>rank of regrouped matrix</td>
+<td>$\le R_\infty(T)$</td>
+</tr>
+<tr>
+<td>simple tensor</td>
+<td>one product term</td>
+<td>$R=R_\infty=1$</td>
+</tr>
+<tr>
+<td>identity $I_2$</td>
+<td>$e_0\otimes e_0+e_1\otimes e_1$</td>
+<td>$R=R_\infty=2$</td>
+</tr>
+<tr>
+<td>diagonal two-term $D_3$</td>
+<td>$e_0^{\otimes3}+e_1^{\otimes3}$</td>
+<td>$R=R_\infty=2$</td>
+</tr>
+<tr>
+<td>three-term one-excitation $T_3$</td>
+<td>$e_0^{\otimes2}\otimes e_1+e_0\otimes e_1\otimes e_0+e_1\otimes e_0^{\otimes2}$</td>
+<td>$R=3$, $2\le R_\infty\le3$</td>
+</tr>
+<tr>
+<td>asymptotic spectrum</td>
+<td>monotone multiplicative normalized functions</td>
+<td>Strassen: $R_\infty=\min_\Delta\varphi$</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="biquaternion-spectral-points-and-the-restriction-order.html">Biquaternion Spectral Points and the Restriction Order</a>. The spectral points and their order.</li>
+<li><a href="asymptotic-tensor-rank-and-the-asymptotic-spectrum.html">Asymptotic Tensor Rank and the Asymptotic Spectrum</a>. The general Part III article on Strassen's theory.</li>
+<li><a href="biquaternion-registers-tensor-products-partial-trace-and-entanglement.html">Biquaternion Registers: Tensor Products, Partial Trace and Entanglement</a>. Tensor products and the diagonal two-term and three-term one-excitation tensors.</li>
+<li><a href="biquaternion-large-deviations-and-the-rate-function.html">Biquaternion Large Deviations and the Rate Function</a>. Exponential rates and entropy.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

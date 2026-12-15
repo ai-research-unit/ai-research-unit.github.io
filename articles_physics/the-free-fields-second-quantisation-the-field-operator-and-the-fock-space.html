@@ -134,10 +134,10 @@ interaction would change the algebra; the free layer has none.</p>
 <p>The algebra is also the statement of the spin-statistics theorem: the bracket is a commutator for integer spin and an
 anticommutator for half-integer spin. The choice is forced by the positivity of the energy.</p>
 <h2 id="the-fock-representation">The Fock Representation</h2>
-<p>The Fock representation is built from a vacuum vector $|0\rangle$ and the creation operators:</p>
+<p>The Fock representation is built from a vacuum module vector $v_0$ and the creation operators:</p>
 <p>$$
-|k_1,\dots,k_n\rangle
-=a_{\mathrm{fop},k_1}^\dagger\cdots\,a_{\mathrm{fop},k_n}^\dagger|0\rangle .
+v_{k_1,\dots,k_n}
+=a_{\mathrm{fop},k_1}^\dagger\cdots\,a_{\mathrm{fop},k_n}^\dagger v_0 .
 $$</p>
 <p>The states are the $n$-particle states. The representation is irreducible, and it is the free field's.</p>
 <p>The representation is the algebra's. The canonical algebra has many representations; the Fock representation is the one
@@ -145,7 +145,7 @@ with a vacuum and a positive energy. The choice is the free layer's, and it is u
 <h2 id="the-vacuum">The Vacuum</h2>
 <p>The vacuum is the no-particle state:</p>
 <p>$$
-a_{\mathrm{fop},k}|0\rangle=0
+a_{\mathrm{fop},k}v_0=0
 $$</p>
 <p>for every $k$. The state is cyclic: every state is a polynomial in the creation operators applied to the vacuum.</p>
 <p>The vacuum is the representation's base point. The normal ordering is the choice of the vacuum as the zero of energy,
@@ -176,7 +176,7 @@ anticommutator's: two fermions cannot occupy the same state. The Bose enhancemen
 the algebra's representation is the Fock space.</p>
 <h2 id="the-classical-limit-is-bosonic">The Classical Limit Is Bosonic</h2>
 <p><strong>The claim.</strong> The classical field is the expectation of the quantised field in a <strong>coherent state</strong>, and for a fermion that construction does not produce a commuting classical field at all. The correspondence principle holds for the photon and the scalar and fails <em>in kind</em> for the electron.</p>
-<p><strong>The bosonic case.</strong> For $a\lvert\alpha\rangle=\alpha\lvert\alpha\rangle$ the expectation of the field is the classical amplitude, the spread is $\sqrt{\frac{1}{2\pi}}$, and the limit $\varepsilon_{\mathrm{cls}}\to0$ is the statement that the mean is $O(1)$ while the spread vanishes. No separate axiom is needed: the coherent state <em>is</em> the bridge between the operator field and the classical one, and the limit reproduces the classical functional from which the quantisation started.</p>
+<p><strong>The bosonic case.</strong> For $a v_\alpha=\alpha v_\alpha$ the expectation of the field is the classical amplitude, the spread is $\sqrt{\frac{1}{2\pi}}$, and the limit $\varepsilon_{\mathrm{cls}}\to0$ is the statement that the mean is $O(1)$ while the spread vanishes. No separate axiom is needed: the coherent state <em>is</em> the bridge between the operator field and the classical one, and the limit reproduces the classical functional from which the quantisation started.</p>
 <p><strong>The fermionic exception.</strong> The annihilation operators anticommute, so a coherent state's eigenvalue must anticommute with the operator that produces it. The eigenvalue is therefore <strong>Grassmann-valued</strong>, and the "classical" fermion field is a nilpotent object with no numerical values.</p>
 <p><strong>What the exception means.</strong> The fermion has no ordinary classical limit. What is usually called the classical Dirac field — a spinor solving the Dirac equation — is a <strong>one-particle</strong> object, not a field's expectation value. The distinction matters because the two are routinely conflated: the one-particle picture is not the field's classical limit, and a limit that takes $\varepsilon_{\mathrm{cls}}\to0$ at fixed particle number is a different operation from the one that takes the occupation numbers to infinity.</p>
 <p><strong>Why it is not a defect.</strong> It is the statistics' consequence. A commuting classical limit for a fermion would violate the anticommutator, so the Grassmann limit is the consistent one; the exception is the theory's consistency rather than its failure.</p>
@@ -193,7 +193,7 @@ and the negative-frequency modes multiply the creation operators. The split is t
 <p>$$
 h_{\mathrm{fop}}(x)=h_{\mathrm{fop},(+)}(x)+h_{\mathrm{fop},(-)}(x),
 \qquad
-h_{\mathrm{fop},(+)}|0\rangle=0 .
+h_{\mathrm{fop},(+)}v_0=0 .
 $$</p>
 <p>The split is the representation's, not the equation's. The equation has both frequencies; the vacuum chooses which is
 annihilation and which is creation.</p>
@@ -231,7 +231,7 @@ and the charge are the free layer's conserved operators, and the statistics is t
 <td>the second annihilation operator, for a complex scalar</td>
 </tr>
 <tr>
-<td>$\lvert0\rangle$</td>
+<td>$v_0$</td>
 <td>the vacuum</td>
 </tr>
 <tr>

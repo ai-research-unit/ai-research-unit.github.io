@@ -126,7 +126,7 @@ $$</p>
 <p>where $\mathrm{Tr}_{2Q}$ is the trace on $\mathbb{B}\otimes\mathbb{B}$ and $\tilde\Pi_{\mathrm{id,asym}}=\tfrac14(e_t\otimes e_t+\sum_{\imath\in\{x,y,z\}}\vec e_{\imath}\otimes \vec e_{\imath})$ is the singlet idempotent. The last condition says that the support of $\tilde{Ϛ}_{\Psi}$ lies in the symmetric subspace; the spin-$1$ state space is therefore <strong>the face of the two-qubit state space orthogonal to the antisymmetric idempotent</strong>. This is the precise sense in which spin-$1$ states are two-qubit states with no singlet component.</p>
 <p>For the geometry it is convenient to work in the three-dimensional matrix realisation that $\mathsf{M}_2\otimes\mathsf{M}_2$ provides on the symmetric sector. There the states are the $3\times3$ Hermitian, positive, unit-trace matrices. The framework's Born rule reduces on the sector to $\mathrm{tr}(\rho P)$ for the projector $P$ of a pure state, and observables are the Hermitian $3\times3$ matrices obtained from the symmetric elements of $\mathbb{B}\otimes\mathbb{B}$.</p>
 <h3 id="the-spin-operators-as-matrices">The spin operators as matrices</h3>
-<p>In the basis $\{|1,1\rangle,|1,0\rangle,|1,-1\rangle\}$ the spin-$1$ operators are the standard matrices</p>
+<p>In the basis $\{e_{1,1},e_{1,0},e_{1,-1}\}$ of the module the spin-$1$ operators are the standard matrices</p>
 <p>$$
 F_1=\tfrac{1}{\sqrt2}\begin{pmatrix}0&amp;1&amp;0\\1&amp;0&amp;1\\0&amp;1&amp;0\end{pmatrix},\quad
 F_2=\tfrac{1}{\sqrt2}\begin{pmatrix}0&amp;-i&amp;0\\ i&amp;0&amp;-i\\0&amp; i&amp;0\end{pmatrix},\quad
@@ -175,7 +175,7 @@ s_1=\sqrt{\tfrac{2}{3}}\left(b_1+b_6\right),\qquad
 s_2=\sqrt{\tfrac{2}{3}}\left(b_2+b_7\right),\qquad
 s_3=\tfrac{1}{\sqrt3}b_3+b_8 .
 $$</p>
-<p>The remaining combinations of the eight coordinates describe the quadrupole (alignment) of the state, which has no counterpart for the qubit. Two three-level states can have the same spin vector and different quadrupole, and the geometry of the state space cannot be reconstructed from the spin vector alone. A concrete illustration: the state $\tfrac{1}{\sqrt2}(|1,1\rangle+|1,-1\rangle)$ is pure, so it lies on the boundary $|\vec b|=1$, yet its spin vector vanishes, $\langle\vec F\rangle=0$; it is a pure state with no polarization along any axis.</p>
+<p>The remaining combinations of the eight coordinates describe the quadrupole (alignment) of the state, which has no counterpart for the qubit. Two three-level states can have the same spin vector and different quadrupole, and the geometry of the state space cannot be reconstructed from the spin vector alone. A concrete illustration: the pure state $\widetilde\Pi_v$ with module vector $v=\tfrac{1}{\sqrt2}(e_{1,1}+e_{1,-1})$ lies on the boundary $|\vec b|=1$, yet its spin vector vanishes, $\langle\vec F\rangle=0$; it is a pure state with no polarization along any axis.</p>
 <h2 id="the-inscribed-ball-the-generalized-bloch-ball">The Inscribed Ball: The Generalized Bloch Ball</h2>
 <p>The unit ball is the smallest ball containing the state space. The natural generalisation of the Bloch ball is the other extreme: the largest ball contained in it.</p>
 <p><strong>Proposition.</strong> <em>Every Hermitian unit-trace $\rho$ with $|\vec b|\le\tfrac12$ is a state, and the radius $\tfrac12$ is sharp.</em></p>
@@ -183,9 +183,9 @@ $$</p>
 <p>$$
 \mu_{\max}\le\sqrt{\tfrac{2}{3}\,\mathrm{Tr}(T^2)}=\tfrac23|\vec b| ,
 $$</p>
-<p>the bound being attained by the spectrum $(\mu_{\max},-\tfrac12\mu_{\max},-\tfrac12\mu_{\max})$. Hence, for any unit vector $|v\rangle$,</p>
+<p>the bound being attained by the spectrum $(\mu_{\max},-\tfrac12\mu_{\max},-\tfrac12\mu_{\max})$. Hence, for any unit module vector $v$,</p>
 <p>$$
-\langle v|\rho|v\rangle=\tfrac13+\langle v|T|v\rangle\ge\tfrac13-\mu_{\max}\ge\tfrac13-\tfrac23|\vec b|\ge0
+v^{*}\rho v=\tfrac13+v^{*}Tv\ge\tfrac13-\mu_{\max}\ge\tfrac13-\tfrac23|\vec b|\ge0
 \quad\text{whenever } |\vec b|\le\tfrac12 ,
 $$</p>
 <p>so every such $\rho$ is positive, and it is a state. Sharpness: for the direction $\vec u=\digamma_{\mathrm{gmn}}{}_8$ the traceless part has the spectrum $\tfrac{t}{3}(1,1,-2)$, so</p>
@@ -198,7 +198,7 @@ $$</p>
 <p>The radius $r=\tfrac12$ is the standard value for a three-level system. In the normalisation in which the pure states have $|\vec b|=1$, the inscribed ball and the pure-state sphere stand in the ratio $\tfrac12$, which is the quantitative statement that the qutrit state space is far from a ball; in the standard normalisation the corresponding radii are $1/\sqrt3$ and $2/\sqrt3$, again in the ratio $\tfrac12$. A numerical search over two thousand random directions in the Bloch space found no boundary closer than $\tfrac12$, consistent with the proposition; the direction that attains it is the $\digamma_{\mathrm{gmn}}{}_8$ direction, whose traceless part has the most eccentric spectrum.</p>
 <p>The <strong>generalized Bloch ball</strong> of the spin-$1$ state space is this inscribed ball of radius $\tfrac12$. It is the correct analogue of the qubit Bloch ball in the only sense that can be maintained: every state on it is a state, it is the largest such ball, and its centre is the maximally mixed state $\tfrac13 I_3$. It is not the state space, and it is not the image of any cone slice.</p>
 <h2 id="pure-states-coherent-states-and-the-two-three-balls">Pure States, Coherent States, and the Two Three-Balls</h2>
-<h3 id="the-pure-states-form-math166">The pure states form $\mathbb{CP}^2$</h3>
+<h3 id="the-pure-states-form-math167">The pure states form $\mathbb{CP}^2$</h3>
 <p>The pure states are the unit-trace states of rank one. For a positive unit-trace matrix the purity invariant is $\mathrm{Tr}(\rho^2)=\tfrac13(1+2|\vec b|^2)$, so $|\vec b|=1$ is equivalent to $\mathrm{Tr}(\rho^2)=1$, which for a positive unit-trace matrix is exactly the rank-one condition. Hence, among states,</p>
 <p>$$
 \boxed{\;\rho^2=\rho\iff|\vec b|=1\iff\det\rho=0\ \text{with}\ |\vec b|=1\;}.
@@ -216,7 +216,7 @@ $$</p>
 <p>$$
 \langle\vec F\rangle=\vec u,\qquad |\vec u|=1 ,
 $$</p>
-<p>and they are obtained from the highest-weight state by the rotation that carries $\vec u_z$ to $\vec u$. In the three-level system they have a closed form in the algebra. With $M=\vec u\cdot\vec F$ and $P_0=|1,1\rangle\langle1,1|$,</p>
+<p>and they are obtained from the highest-weight state by the rotation that carries $\vec u_z$ to $\vec u$. In the three-level system they have a closed form in the algebra. With $M=\vec u\cdot\vec F$ and $P_0=e_{1,1}e_{1,1}^{*}$ the idempotent of the highest-weight module vector,</p>
 <p>$$
 \boxed{\;\rho_{\mathrm{coh}}(\vec u)=\tfrac{1}{2}\left(M^2+M\right)\;},
 $$</p>
@@ -231,7 +231,7 @@ $$
   with $\tilde\Pi_{\mathrm{id}}(\vec u)=\tfrac12(e_t+i\vec u)$ the qubit idempotent of the companion article; the projection has unit trace and was verified to agree with the closed form for arbitrary directions;</li>
 <li>they are the image of the degree-two Veronese embedding of the Bloch sphere in $\mathbb{CP}^2$.</li>
 </ul>
-<p>The last description fixes the topology: the coherent states form a two-sphere $S^2$ inside the four-dimensional pure-state manifold; the map $\vec u\mapsto\rho_{\mathrm{coh}}(\vec u)$ is one-to-one on the Bloch sphere (the phase of the state vector drops out in the projector), and its image is the degree-two Veronese surface in $\mathbb{CP}^2$. The Bloch vector of a coherent state has $|\vec b|=1$, so the coherent states lie on the pure-state sphere; but not every pure state is coherent, the obstruction being the dimension count $4&gt;2$.</p>
+<p>The last description fixes the topology: the coherent states form a two-sphere $S^2$ inside the four-dimensional pure-state manifold; the map $\vec u\mapsto\rho_{\mathrm{coh}}(\vec u)$ is one-to-one on the Bloch sphere (the phase of the module vector drops out in the projector), and its image is the degree-two Veronese surface in $\mathbb{CP}^2$. The Bloch vector of a coherent state has $|\vec b|=1$, so the coherent states lie on the pure-state sphere; but not every pure state is coherent, the obstruction being the dimension count $4&gt;2$.</p>
 <h3 id="the-polarization-ball-is-a-different-three-ball">The polarization ball is a different three-ball</h3>
 <p>The spin vector $\vec s=\langle\vec F\rangle$ has $|\vec s|\le1$ for every state. The proof is one line: for any unit vector $\vec u$ the operator $\vec u\cdot\vec F$ has eigenvalues $+1,0,-1$, hence $\vec u\cdot\vec F\le I$ and</p>
 <p>$$

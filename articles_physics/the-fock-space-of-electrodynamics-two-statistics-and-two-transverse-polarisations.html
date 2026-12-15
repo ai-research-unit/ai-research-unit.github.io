@@ -110,20 +110,20 @@ gives</p>
 \varepsilon=(+1,-1,-1,-1),
 $$</p>
 <p>or, in the corpus's weight notation, the spatial modes are positive and the timelike mode is negative.</p>
-<p><strong>The indefinite metric.</strong> The one-particle states $\lvert\vec k,\lambda\rangle=a^{\dagger}_\lambda\lvert0\rangle$ have
+<p><strong>The indefinite metric.</strong> The one-particle states $v_{\vec k,\lambda}=a^{\dagger}_\lambda(\vec k)v_0$ have
 norms $\varepsilon_\lambda$: the two transverse and the longitudinal are positive, the timelike is negative. The
 inner product is therefore indefinite, and the space is a Krein space and not a Hilbert space. That is not an error of
 the construction; it is the price of manifest covariance, and the quotient is what restores positivity.</p>
 <p><strong>The Gupta–Bleuler condition.</strong> The physical states are those annihilated by the combination</p>
 <p>$$
-\bigl(a_0(\vec k)-a_3(\vec k)\bigr)\lvert\Psi\rangle=0
+\bigl(a_0(\vec k)-a_3(\vec k)\bigr)v_\Psi=0
 \quad\text{for every }\vec k,
 $$</p>
-<p>together with its conjugate. The condition is not $\langle\Psi|\ldots|\Psi\rangle=0$; it is an operator equation, which
+<p>together with its conjugate. The condition is not $\langle\ldots\rangle_{\tilde\Pi_\Psi}=0$; it is an operator equation, which
 is what makes it a condition on the space rather than on a state.</p>
 <p><strong>What the condition does.</strong> It pairs the timelike and longitudinal modes so that their contributions to every matrix
 element cancel. The pair's norm is zero, not negative: for the combination
-$\lvert\chi\rangle=a^{\dagger}_0+a^{\dagger}_3$ the norm is $(-1)+(+1)=0$. The zero-norm states are quotiented out, and
+$v_\chi=(a^{\dagger}_0+a^{\dagger}_3)v_0$ the norm is $(-1)+(+1)=0$. The zero-norm states are quotiented out, and
 on the quotient the inner product is the transverse one and is positive definite.</p>
 <p><strong>Why two.</strong> Four modes, one condition and its conjugate — two conditions — remove the timelike and longitudinal pair,
 leaving two. The count is the constraint count of the Hamiltonian slot, reached by a different route: there, two
@@ -218,12 +218,12 @@ by the gauge symmetry's direction and not chosen for convenience.</p>
 <p>Take two photons with momenta $\vec k$ and $\vec k'$ and polarisations $\lambda,\lambda'$, and form the
 normalised state</p>
 <p>$$
-\lvert\vec k\lambda;\vec k'\lambda'\rangle
-=a^{\dagger}_\lambda(\vec k)a^{\dagger}_{\lambda'}(\vec k')\lvert0\rangle .
+v_{\vec k\lambda;\vec k'\lambda'}
+=a^{\dagger}_\lambda(\vec k)a^{\dagger}_{\lambda'}(\vec k')v_0 .
 $$</p>
 <p>Its norm follows from the commutator and the vacuum's normalisation:</p>
 <p>$$
-\langle\vec k\lambda;\vec k'\lambda'\lvert\vec k\lambda;\vec k'\lambda'\rangle
+v_{\vec k\lambda;\vec k'\lambda'}^{\dagger}v_{\vec k\lambda;\vec k'\lambda'}
 =\varepsilon_\lambda\varepsilon_{\lambda'}\,
 \bigl[(2\pi)^{3}2\omega_k\delta^{3}(0)\bigr]^{2}
 \bigl(1+\delta_{\lambda\lambda'}\delta^{3}(\vec k-\vec k')\bigr),
@@ -238,8 +238,8 @@ physical, and the Gupta–Bleuler condition removes it: neither factor's timelik
 other is transverse, because the condition acts mode by mode.</p>
 <p><strong>The longitudinal-plus-timelike combination.</strong> Two such states can have positive, negative or zero norm depending on
 the combination, and the quotient's statement is that only the zero-norm combinations survive the condition. A reader
-who wants to see the cancellation explicitly can take $\lvert\chi\rangle=(a^{\dagger}_0+a^{\dagger}_3)\lvert0\rangle$
-and compute $\langle\chi\vert\chi\rangle=(-1)+(+1)=0$; the positivity of the quotient is the statement that no
+who wants to see the cancellation explicitly can take $v_\chi=(a^{\dagger}_0+a^{\dagger}_3)v_0$
+and compute $v_\chi^{\dagger}v_\chi=(-1)+(+1)=0$; the positivity of the quotient is the statement that no
 negative-norm combination survives the same computation.</p>
 <h2 id="the-vacuums-energy">The Vacuum's Energy</h2>
 <p>The free Hamiltonian is</p>
@@ -262,7 +262,7 @@ the difference — the same cancellation the quotient performs, now inside an en
 <h2 id="checks">Checks</h2>
 <ol>
 <li>The photon's modes. Four, with norms $(+1,+1,+1,-1)$.</li>
-<li>The condition. $(a_0-a_3)\lvert\Psi\rangle=0$ and its conjugate.</li>
+<li>The condition. $(a_0-a_3)v_\Psi=0$ and its conjugate.</li>
 <li>The pairing. $\lvert a^{\dagger}_0+a^{\dagger}_3\rvert^{2}=0$; zero norm, not negative.</li>
 <li>The quotient. Positive definite; two transverse states.</li>
 <li>The count. $4-2=2$; the constraint count's answer.</li>

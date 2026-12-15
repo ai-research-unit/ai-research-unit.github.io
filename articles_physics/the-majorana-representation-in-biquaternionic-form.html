@@ -115,11 +115,11 @@ $$</p>
 <p>The passage from spinor to star discards the overall phase: $\tilde{Ξ}\mapsto \exp(i\theta_{\mathrm{cen}})\tilde{Ξ}$ leaves $\varkappa_{\mathrm{stg}}$ unchanged, hence leaves $\vec u_x$ and the idempotent unchanged. This is the same loss that the geometric-phase articles record: the idempotent carries no phase. The star is therefore blind to the geometric phase, and a closed loop of the star — a closed curve of the Bloch vector — leaves the state in the same idempotent while the spinor returns with the phase $-\tfrac12\Omega_{\mathrm{sgn}}$. The Majorana star is the shadow of the spinor on the sphere, and the phase is what the shadow does not record.</p>
 <h2 id="the-majorana-polynomial">The Majorana Polynomial</h2>
 <h3 id="the-general-construction">The General Construction</h3>
-<p>For spin $s$ the state $|\tilde{Ξ}\rangle = \sum_{s_z=-s}^{s}c_{s_z}|s,s_z\rangle$ is represented by the degree-$2s$ polynomial</p>
+<p>For spin $s$ the state $v_{\tilde{Ξ}} = \sum_{s_z=-s}^{s}c_{s_z}v_{s,s_z}$ is represented by the degree-$2s$ polynomial</p>
 <p>$$
 \boxed{\;P_{\mathrm{sp}}(z) = \sum_{s_z=-s}^{s}(-1)^{s-s_z}\binom{2s}{s+s_z}^{1/2} c_m\,z^{\,s+s_z}\;},
 $$</p>
-<p>whose $2s$ complex roots are the stereographic coordinates of the $2s$ Majorana stars. A global phase of $|\tilde{Ξ}\rangle$ multiplies $P_{\mathrm{sp}}$ by a constant and does not move the roots; a rotation reparametrises them by a Möbius transformation and rotates the sphere rigidly. The construction is standard, is reviewed in the further reading, and is quoted here because it is the general setting of which the spin-1/2 case is the simplest instance.</p>
+<p>whose $2s$ complex roots are the stereographic coordinates of the $2s$ Majorana stars. A global phase of $v_{\tilde{Ξ}}$ multiplies $P_{\mathrm{sp}}$ by a constant and does not move the roots; a rotation reparametrises them by a Möbius transformation and rotates the sphere rigidly. The construction is standard, is reviewed in the further reading, and is quoted here because it is the general setting of which the spin-1/2 case is the simplest instance.</p>
 <h3 id="the-spin-12-case-a-single-star">The Spin-1/2 Case: a Single Star</h3>
 <p>For $s = \tfrac{1}{2}$ the polynomial is linear,</p>
 <p>$$
@@ -131,7 +131,7 @@ z = \frac{c_{-1/2}}{c_{1/2}} = \frac{\tilde{Ξ}_{2}}{\tilde{Ξ}_{1}} = \varkappa
 $$</p>
 <p>which is exactly the stereographic coordinate of the star. The state is a single point on the sphere. The Majorana representation of a spin-1/2 is therefore the Bloch sphere, and the two are not merely analogous: the star <strong>is</strong> the Bloch vector, and the idempotent $\tilde\Pi_{\mathrm{id},+}(\vec u_x)$ is the state itself.</p>
 <h3 id="coherent-states-and-the-coincidence-limit">Coherent States and the Coincidence Limit</h3>
-<p>A <strong>spin coherent state</strong> is the state obtained by rotating the north-pole state, $|\theta,\theta_{\mathrm{azm}}\rangle = \tilde{u}(\theta,\theta_{\mathrm{azm}})|\!\uparrow\rangle$; its star is the single point $(\theta,\theta_{\mathrm{azm}})$. In the algebra it is the idempotent $\tilde\Pi_{\mathrm{id},+}(\vec u_x(\theta,\theta_{\mathrm{azm}}))$, and the rotor $\tilde{u}$ is the unit real quaternion taking $\vec e_z$ to $\vec u_x$. For spin $s$ the coherent state has all $2s$ stars coincident at that point; the spin-1/2 case is the degenerate instance in which there is only one star to coincide with itself.</p>
+<p>A <strong>spin coherent state</strong> is the state obtained by rotating the north-pole state, $v_{\theta,\theta_{\mathrm{azm}}} = \tilde{u}(\theta,\theta_{\mathrm{azm}})v_{\uparrow}$; its star is the single point $(\theta,\theta_{\mathrm{azm}})$. In the algebra it is the idempotent $\tilde\Pi_{\mathrm{id},+}(\vec u_x(\theta,\theta_{\mathrm{azm}}))$, and the rotor $\tilde{u}$ is the unit real quaternion taking $\vec e_z$ to $\vec u_x$. For spin $s$ the coherent state has all $2s$ stars coincident at that point; the spin-1/2 case is the degenerate instance in which there is only one star to coincide with itself.</p>
 <h2 id="rotational-covariance">Rotational Covariance</h2>
 <h3 id="the-mobius-action">The Möbius Action</h3>
 <p>A rotation of the physical system acts on the spinor by an $SU(2)$ matrix</p>
@@ -158,14 +158,14 @@ $$</p>
 <h3 id="examples">Examples</h3>
 <ul>
 <li><strong>Coherent (product) states.</strong> All $N$ stars coincide at one point; the state is the product of $N$ identical spin-1/2 coherent states. The constellation is a single point of multiplicity $N$.</li>
-<li><strong>The $W$ state.</strong> The symmetric state with a single minority spin, $|W\rangle = \frac{1}{\sqrt{N}}\sum_{\imath}|\!\uparrow\cdots\downarrow_i\cdots\uparrow\rangle$, is the Dicke state $|s_{\mathrm{tot}} = N/2,\,s_{\mathrm{tot},z} = N/2-1\rangle$. Its polynomial is proportional to $z^{N-1}$, so its constellation is $N-1$ stars at the north pole and one star at the south pole.</li>
-<li><strong>The Dicke states.</strong> In general $|s_{\mathrm{tot}} = N/2,\,s_{\mathrm{tot},z}\rangle$ has polynomial proportional to $z^{\,s+s_z}$, so its constellation is $s+s_z$ stars at the north pole and $s-s_z$ stars at the south pole. The equatorial case $m = 0$ has $s$ stars at each pole, not a spread about the equator.</li>
+<li><strong>The $W$ state.</strong> The symmetric state with a single minority spin, $v_W = \frac{1}{\sqrt{N}}\sum_{\imath}v_{\uparrow\cdots\downarrow_i\cdots\uparrow}$, is the Dicke state $v_{s_{\mathrm{tot}}=N/2,\,s_{\mathrm{tot},z}=N/2-1}$. Its polynomial is proportional to $z^{N-1}$, so its constellation is $N-1$ stars at the north pole and one star at the south pole.</li>
+<li><strong>The Dicke states.</strong> In general $v_{s_{\mathrm{tot}}=N/2,\,s_{\mathrm{tot},z}}$ has polynomial proportional to $z^{\,s+s_z}$, so its constellation is $s+s_z$ stars at the north pole and $s-s_z$ stars at the south pole. The equatorial case $m = 0$ has $s$ stars at each pole, not a spread about the equator.</li>
 </ul>
 <p>The point of the constellation for many spins is that a rotationally covariant question about a symmetric state becomes a geometric question about $N$ points. This is the standard use of the Majorana representation in the study of symmetric multi-qubit states, and the algebra supplies the sphere and the rotor on which the picture rests.</p>
 <h3 id="the-singlet-and-the-antisymmetric-sector">The Singlet and the Antisymmetric Sector</h3>
 <p>The Majorana construction applies to the <strong>symmetric</strong> states; the antisymmetric states are a different sector. The two-spin singlet</p>
 <p>$$
-|\mathrm{singlet}\rangle = \frac{1}{\sqrt2}\left(|\!\uparrow\downarrow\rangle - |\!\downarrow\uparrow\rangle\right)
+v_{\mathrm{singlet}} = \frac{1}{\sqrt2}\left(v_{\uparrow\downarrow} - v_{\downarrow\uparrow}\right)
 $$</p>
 <p>has total angular momentum $s_{\mathrm{tot}} = 0$, no symmetric polynomial of positive degree, and no constellation of stars in the sense above; it is annihilated by every component of the total spin. This is why the singlet is rotationally invariant and why it plays its special role in the companion exercise <em>Exercise: Two Spins in the Singlet State</em>; the Majorana picture and the singlet are complementary descriptions of the two-spin-1/2 Hilbert space, the symmetric and antisymmetric sectors.</p>
 <h2 id="the-geometric-phase-of-the-star">The Geometric Phase of the Star</h2>
@@ -192,11 +192,11 @@ $$</p>
 <h3 id="fubinistudy-distance">Fubini–Study Distance</h3>
 <p>The natural metric on the projective state space is the Fubini–Study metric, whose distance between two states is</p>
 <p>$$
-d(\tilde{Ξ},\theta_{\mathrm{azm}}) = \arccos\bigl|\langle\tilde{Ξ}|\theta_{\mathrm{azm}}\rangle\bigr| .
+d(\tilde{Ξ},\theta_{\mathrm{azm}}) = \arccos\bigl|\tilde{Ξ}^{\dagger}v_{\theta_{\mathrm{azm}}}\bigr| .
 $$</p>
 <p>For two spin-1/2 states with stars $\vec u_x$ and $\vec u_y$ at angle $\Theta$ (so $\cos\Theta = \vec u_x\cdot\vec u_y$), the overlap is</p>
 <p>$$
-\bigl|\langle\tilde{Ξ}_{\vec u_x}|\tilde{Ξ}_{\vec u_y}\rangle\bigr| = \left|\cos\frac{\Theta}{2}\right|,
+\bigl|\tilde{Ξ}_{\vec u_x}^{\dagger}\tilde{Ξ}_{\vec u_y}\bigr| = \left|\cos\frac{\Theta}{2}\right|,
 $$</p>
 <p>so the Fubini–Study distance is</p>
 <p>$$
@@ -206,7 +206,7 @@ $$</p>
 <h3 id="transition-probabilities-and-the-sterngerlach-measurement">Transition Probabilities and the Stern–Gerlach Measurement</h3>
 <p>The same overlap is the measurement probability. If a spin is prepared with star $\vec u_x$ and then measured along the direction $\vec u_y$, the probability of the outcome $+$ is</p>
 <p>$$
-P(+|\vec u_x,\vec u_y) = \bigl|\langle\tilde{Ξ}_{\vec u_y}|\tilde{Ξ}_{\vec u_x}\rangle\bigr|^2 = \cos^2\frac{\Theta}{2}
+P(+|\vec u_x,\vec u_y) = \bigl|\tilde{Ξ}_{\vec u_y}^{\dagger}\tilde{Ξ}_{\vec u_x}\bigr|^2 = \cos^2\frac{\Theta}{2}
 = 2\,\mathrm{S}\!\left(\tilde\Pi_{\mathrm{id},+}(\vec u_y)\,\tilde\Pi_{\mathrm{id},+}(\vec u_x)\right),
 $$</p>
 <p>with $\Theta$ the angle between the two stars. The Stern–Gerlach statistics are therefore a statement about the geometry of the sphere of stars: the probability depends only on the angle between the preparation star and the measurement star, and the Hermitian form, read through the trace, recovers it. The companion exercises <em>Exercise: Measuring Spin Along an Arbitrary Direction</em> and <em>Exercise: Successive Measurements of Spin</em> work the same formula; the Majorana picture shows that the standard textbook expression is a geometric overlap, and that the entire one-off computation is a dot product on the star sphere.</p>
@@ -331,7 +331,7 @@ $$</p>
 <td>Geometric phase discarded by the star map</td>
 </tr>
 <tr>
-<td>$\lvert W\rangle$, $\lvert s,s_z\rangle$</td>
+<td>$v_W$, $v_{s,s_z}$</td>
 <td>Symmetric multi-spin-1/2 states and Dicke states</td>
 </tr>
 </tbody>

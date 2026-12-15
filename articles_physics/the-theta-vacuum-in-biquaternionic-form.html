@@ -78,7 +78,7 @@
 <h2 id="introduction">Introduction</h2>
 <p>A connection theory whose configuration space splits into topological sectors does not have a single vacuum. The classical vacua are labelled by an integer, the winding number, and the true vacuum of the quantum theory is a superposition of them,
 $$
-|\theta_{\mathrm{vac}}\rangle = \sum_{Ϙ\in\mathbb{Z}} \exp(\,i\theta_{\mathrm{vac}} Ϙ)\,|Ϙ\rangle ,
+v_{\theta_{\mathrm{vac}}} = \sum_{Ϙ\in\mathbb{Z}} \exp(\,i\theta_{\mathrm{vac}} Ϙ)\,v_Ϙ ,
 $$
 weighted by a phase $\exp(i\theta_{\mathrm{vac}} Ϙ)$ built from the <strong>topological angle</strong> $\theta_{\mathrm{vac}}$. The phase is precisely the exponential of the topological term
 $$
@@ -127,11 +127,11 @@ a total derivative term that does not affect the equations of motion in any sect
 <p>Why the framework's contribution is only the value space. Nothing in the construction of $Ϙ$ or $S_{\mathrm{vac}}$ uses a biquaternion-specific fact: the charge is a standard topological invariant, the dual is the standard Hodge dual, and the trace is the standard symmetry trace. What the framework can supply is (i) the space in which the <em>phase</em> lives, which is its centre, and (ii) the statement that the determinant whose phase the angle is has a phase only when the operator is non-central. Both are taken up in the next two sections.</p>
 <h2 id="the-math52-vacuum-and-the-central-phase">The $\theta_{\mathrm{vac}}$ Vacuum and the Central Phase</h2>
 <p>The construction is transcribed, and the algebra's contribution is identified within it.</p>
-<p><strong>Sectors and the superposition.</strong> Let $|Ϙ\rangle$ denote a state of definite topological charge. The $\theta_{\mathrm{vac}}$ vacuum is the coherent superposition
+<p><strong>Sectors and the superposition.</strong> Let $v_Ϙ$ denote a state of definite topological charge. The $\theta_{\mathrm{vac}}$ vacuum is the coherent superposition
 $$
-|\theta_{\mathrm{vac}}\rangle = \sum_{Ϙ\in\mathbb{Z}} \exp(\,i\theta_{\mathrm{vac}} Ϙ)\,|Ϙ\rangle,
+v_{\theta_{\mathrm{vac}}} = \sum_{Ϙ\in\mathbb{Z}} \exp(\,i\theta_{\mathrm{vac}} Ϙ)\,v_Ϙ,
 $$
-and its defining property is that the topological charge operator acts on it by a phase, $Ϙ_{\mathrm{fop}}|\theta_{\mathrm{vac}}\rangle = -i\frac{\partial}{\partial\theta_{\mathrm{vac}}}|\theta_{\mathrm{vac}}\rangle$; the vacuum is an eigenstate of the large local transformation that shifts $Ϙ$ by one, with eigenvalue $\exp(-i\theta_{\mathrm{vac}})$. This is standard, and it is the statement that the large local transformation is implemented on the vacuum by a phase rather than by the identity.</p>
+and its defining property is that the topological charge operator acts on it by a phase, $Ϙ_{\mathrm{fop}}v_{\theta_{\mathrm{vac}}} = -i\frac{\partial v_{\theta_{\mathrm{vac}}}}{\partial\theta_{\mathrm{vac}}}$; the vacuum is an eigenstate of the large local transformation that shifts $Ϙ$ by one, with eigenvalue $\exp(-i\theta_{\mathrm{vac}})$. This is standard, and it is the statement that the large local transformation is implemented on the vacuum by a phase rather than by the identity.</p>
 <p><strong>The weighting is central.</strong> The phase $\exp(i\theta_{\mathrm{vac}} Ϙ)$ is built from the central $i$, and the central scalars are exactly the centre of the algebra:
 $$
 \boxed{\;\exp(\,i\theta_{\mathrm{vac}} Ϙ)\,e_t \in \mathbb{B}_{C} ,
@@ -185,7 +185,7 @@ $$
 \qquad
 \exp(\,i\theta_{\mathrm{vac}} Ϙ)\in \mathrm{U}(1)\subset\mathbb{B}_{C}\;}.
 $$
-The topological sector label and its weight are central; only the states $|Ϙ\rangle$ are not. This is a clean and exact framework statement, and it is the sharpest form of the article's general point that the $\theta_{\mathrm{vac}}$ vacuum's data live in the centre.</p>
+The topological sector label and its weight are central; only the states $v_Ϙ$ are not. This is a clean and exact framework statement, and it is the sharpest form of the article's general point that the $\theta_{\mathrm{vac}}$ vacuum's data live in the centre.</p>
 <p><strong>The eta invariant.</strong> On a manifold with boundary the index acquires a boundary correction, and the relevant object is the <strong>eta invariant</strong>
 $$
 \varsigma_{\mathrm{aPS}} = \lim_{s\to0^+}\sum_n \frac{\mathrm{sign}(\eta_n)}{|\eta_n|^s},
@@ -220,7 +220,7 @@ at small $\theta_{\mathrm{vac}}$, so that a nonzero $\xi$ is what makes $\theta_
 <li>The central scalars are the centre of $\mathbb{B}$ and are the framework's canonical circle; the $\theta_{\mathrm{vac}}$ parameter's value space is that circle, and the periodicity $\theta_{\mathrm{vac}}\sim\theta_{\mathrm{vac}}+2\pi$ is the circle's period.</li>
 <li>The $\theta_{\mathrm{vac}}$ vacuum does not require a non-central operator; its weighting is central and is therefore invisible to the sector structure.</li>
 <li>A determinant has a phase only for a non-central operator.</li>
-<li>The topological charge is a central integer, $Ϙ\in\mathbb{Z}e_t\subset\mathbb{B}_{C}$, and the weighting is a central phase; both ingredients of the $\theta_{\mathrm{vac}}$ vacuum therefore lie in the centre, and only the states $|Ϙ\rangle$ do not.</li>
+<li>The topological charge is a central integer, $Ϙ\in\mathbb{Z}e_t\subset\mathbb{B}_{C}$, and the weighting is a central phase; both ingredients of the $\theta_{\mathrm{vac}}$ vacuum therefore lie in the centre, and only the states $v_Ϙ$ do not.</li>
 <li>The determinant's sign flips once per crossing of the family; the toy family's $\det\mathcal{D}(\mu)=-\digamma_{\mathrm{mss}}^2+\mu^2$ changes sign exactly once between $\mu=0$ and $\mu=2$ (from $-1$ to $+3$ at $\digamma_{\mathrm{mss}}=1$), one unit of spectral flow consistent with $Ϙ=1$.</li>
 <li>The $\theta_{\mathrm{vac}}$ term's integral is an integer (the topological charge), the abelian density is the invariant $I_2=\vec E\cdot\vec B=\mathrm{Sc}(\tilde F\star\tilde F)$, and $\star^2=-1$; all inherited from the instanton article.</li>
 </ul>
@@ -258,7 +258,7 @@ $$
 S_{\mathrm{vac}} = \frac{\theta_{\mathrm{vac}}}{16\pi^2}\int d^4r\;\mathrm{tr}\big(\sum_{\imath,\jmath}F_{\imath\jmath}\tilde F_{\imath\jmath}\big) = \theta_{\mathrm{vac}}\,Ϙ ,
 \qquad Ϙ\in\mathbb{Z},
 $$
-its abelian density is $\mathrm{Sc}(\tilde F\star\tilde F)=I_2=\vec E\cdot\vec B$, and the dual obeys $\star^2=-1$; the instanton article supplies the configurations and the integrality, inherited here. The vacuum is $|\theta_{\mathrm{vac}}\rangle=\sum_Ϙ \exp(i\theta_{\mathrm{vac}} Ϙ)|Ϙ\rangle$, and the weighting $\exp(i\theta_{\mathrm{vac}} Ϙ)e_t$ is a central $*$-unitary of $\mathbb{B}_{C}$, commuting with every quaternion unit, every Lorentz rotor, every module component, and both sectors. The framework therefore supplies the angle's value space — its centre — and shows that the $\theta_{\mathrm{vac}}$ vacuum does not disturb the sector structure. The angle is the phase of a determinant, and a determinant has a phase only for a non-central operator, as the toy families $\mathcal{D}(\digamma_{\mathrm{mss}})$ (phase $\pi$) and $\mathcal{C}(\digamma_{\mathrm{mss}})$ (phase $0$) exhibit; the conformal anomaly of the previous article is the modulus interpretation of the same object. The topology, the integrality, the periodicity, the strong-CP problem, and the eta invariant are standard and transcribed.</p>
+its abelian density is $\mathrm{Sc}(\tilde F\star\tilde F)=I_2=\vec E\cdot\vec B$, and the dual obeys $\star^2=-1$; the instanton article supplies the configurations and the integrality, inherited here. The vacuum is $v_{\theta_{\mathrm{vac}}}=\sum_Ϙ \exp(i\theta_{\mathrm{vac}} Ϙ)v_Ϙ$, and the weighting $\exp(i\theta_{\mathrm{vac}} Ϙ)e_t$ is a central $*$-unitary of $\mathbb{B}_{C}$, commuting with every quaternion unit, every Lorentz rotor, every module component, and both sectors. The framework therefore supplies the angle's value space — its centre — and shows that the $\theta_{\mathrm{vac}}$ vacuum does not disturb the sector structure. The angle is the phase of a determinant, and a determinant has a phase only for a non-central operator, as the toy families $\mathcal{D}(\digamma_{\mathrm{mss}})$ (phase $\pi$) and $\mathcal{C}(\digamma_{\mathrm{mss}})$ (phase $0$) exhibit; the conformal anomaly of the previous article is the modulus interpretation of the same object. The topology, the integrality, the periodicity, the strong-CP problem, and the eta invariant are standard and transcribed.</p>
 <h2 id="summary-of-notation">Summary of Notation</h2>
 <div class="table-scroll"><table>
 <thead>
@@ -301,7 +301,7 @@ its abelian density is $\mathrm{Sc}(\tilde F\star\tilde F)=I_2=\vec E\cdot\vec B
 <td>Topological term; a total derivative</td>
 </tr>
 <tr>
-<td>$\vert\theta_{\mathrm{vac}}\rangle=\sum_Ϙ \exp(i\theta_{\mathrm{vac}} Ϙ)\vert Ϙ\rangle$</td>
+<td>$v_{\theta_{\mathrm{vac}}}=\sum_Ϙ \exp(i\theta_{\mathrm{vac}} Ϙ)v_Ϙ$</td>
 <td>$\theta_{\mathrm{vac}}$ vacuum; central weighting</td>
 </tr>
 <tr>
