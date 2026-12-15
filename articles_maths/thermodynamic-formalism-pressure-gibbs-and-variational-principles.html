@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Thermodynamic Formalism: Pressure, Gibbs States and Variational Principles — Biquaternion Universe</title>
-  <meta name="description" content="Thermodynamic formalism is the statistical mechanics of a dynamical system. A potential assigns a weight to each orbit segment; the partition sum over…">
+  <meta name="description" content="Thermodynamic formalism is the study, in ergodic theory, of weighted orbit sums. A potential assigns a weight to each orbit segment; the partition sum…">
   <link rel="stylesheet" href="../assets/css/base.css">
   <link rel="stylesheet" href="../assets/css/layout.css">
   <link rel="stylesheet" href="../assets/css/article.css">
@@ -73,7 +73,7 @@
       <div class="article-body">
         <h1 id="thermodynamic-formalism-pressure-gibbs-states-and-variational-principles"><strong>Thermodynamic Formalism: Pressure, Gibbs States and Variational Principles</strong></h1>
 <h2 id="introduction">Introduction</h2>
-<p>Thermodynamic formalism is the statistical mechanics of a dynamical system. A potential assigns a weight to each orbit segment; the partition sum over orbit segments grows at the exponential rate of the topological pressure, the Gibbs state is the invariant measure whose local probabilities reproduce those weights, and the variational principle identifies the pressure with the supremum of entropy plus average potential. This article states the general theory; the hyperbolic specialisation is <em>The Bowen–Ruelle Measure and Equilibrium States</em>, the spectral-radius statement is in <em>Entropy Rates and the Spectrum of the Transfer Operator</em>, and the moment-sum specialisation is <em>Multifractal Analysis and the Legendre Transform</em>.</p>
+<p>Thermodynamic formalism is the study, in ergodic theory, of weighted orbit sums. A potential assigns a weight to each orbit segment; the partition sum over orbit segments grows at the exponential rate of the topological pressure, the Gibbs state is the invariant measure whose local probabilities reproduce those weights, and the variational principle identifies the pressure with the supremum of entropy plus average potential. This article states the general theory; the hyperbolic specialisation is <em>The Bowen–Ruelle Measure and Equilibrium States</em>, the spectral-radius statement is in <em>Entropy Rates and the Spectrum of the Transfer Operator</em>, and the moment-sum specialisation is <em>Multifractal Analysis and the Legendre Transform</em>.</p>
 <h2 id="pressure-and-gibbs-states">Pressure and Gibbs states</h2>
 <p>Let $X$ be a compact metric space, $T:X\to X$ continuous, and $p:X\to\mathbb R$ a continuous potential. For $n\ge1$ let</p>
 <p>$$
@@ -94,14 +94,14 @@ P(p)=h_{\mu_p}(T)+\int p\,d\mu_p
 =\sup_{\mu\in\mathcal M_T}\left(h_\mu(T)+\int p\,d\mu\right).
 $$</p>
 <p><em>Proof (sketch).</em> The pressure is subadditive in $n$, so the limit exists; the Gibbs property follows from the Ruelle transfer operator $\mathcal L_pf(x)=\sum_{Ty=x}e^{p(y)}f(y)$, whose spectral radius is $e^{P(p)}$ and whose positive eigenfunction and eigenmeasure produce the Gibbs state. The variational principle is obtained from the Gibbs property by comparing the local entropy and potential with the normalisation, and the converse inequality from the relative entropy $D(\mu\|\mu_p)\ge0$. The details are the standard theory of Ruelle and Bowen.</p>
-<p><strong>Corollary (pressure as free energy).</strong> In the finite-state case with transfer matrix $A$, $P(p)=\log\rho(A)$; the Legendre transform of the pressure as a function of the potential parameter is the entropy spectrum. The free energy is $F(\beta)=-\beta^{-1}P(-\beta p)$ in the notation of statistical mechanics.</p>
+<p><strong>Corollary (generating function and Legendre transform).</strong> In the finite-state case with transfer matrix $A$, $P(p)=\log\rho(A)$; the Legendre transform of the pressure as a function of the potential parameter is the entropy spectrum. The normalised generating function is $F(\beta)=-\beta^{-1}P(-\beta p)$; it is a purely analytic normalisation of the pressure, with no extra structure assumed.</p>
 <p><strong>Theorem (periodic orbits).</strong> For a topologically mixing hyperbolic system and a Hölder potential,</p>
 <p>$$
 P(p)=\lim_{n\to\infty}\frac1n\log\sum_{T^nx=x}\exp S_np(x),
 $$</p>
 <p>the sum over fixed points of $T^n$. The proof compares the partition sum with the periodic-orbit sum using the Gibbs property and the specification property.</p>
 <h2 id="summary">Summary</h2>
-<p>The topological pressure $P(p)$ is the exponential growth rate of the partition sum of a potential $p$. A Gibbs state has cylinder probabilities comparable to $e^{S_np-nP(p)}$; it is the unique equilibrium state and satisfies the variational principle $P(p)=\sup_\mu(h_\mu+\int p\,d\mu)$. The pressure is the free energy, the Legendre transform of the pressure gives the entropy spectrum, and for hyperbolic systems it is the logarithm of the spectral radius of the weighted transfer operator.</p>
+<p>The topological pressure $P(p)$ is the exponential growth rate of the partition sum of a potential $p$. A Gibbs state has cylinder probabilities comparable to $e^{S_np-nP(p)}$; it is the unique equilibrium state and satisfies the variational principle $P(p)=\sup_\mu(h_\mu+\int p\,d\mu)$. The pressure is the exponential rate of the partition sum; its normalised form $F(\beta)=-\beta^{-1}P(-\beta p)$ is a generating function, its Legendre transform gives the entropy spectrum, and for hyperbolic systems the pressure is the logarithm of the spectral radius of the weighted transfer operator.</p>
 <h2 id="summary-of-notation">Summary of Notation</h2>
 <div class="table-scroll"><table>
 <thead>

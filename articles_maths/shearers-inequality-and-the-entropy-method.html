@@ -80,10 +80,14 @@
 <p>$$
 H(X) \leq \sum_{F\in\mathcal{F}}H(X_F),
 $$</p>
-<p>where $H$ is the Shannon entropy. In particular the number of independent sets of a graph can be bounded by the entropy of a random independent set conditioned on its restriction to the vertices of higher degree, and the bound is asymptotically sharp for regular graphs.</p>
-<p>The entropy method replaces the union bound by an entropy inequality, and it is the quantitative refinement of the first moment method: the logarithm of the number of configurations is bounded by the sum of the entropies of the local restrictions, and the local entropies are computed from the degrees. For a graph on $n$ vertices with maximum degree $d$, applying the inequality to the covering family of the closed neighbourhoods of the vertices bounds the number of independent sets by $2^{n(1+o(1))\log_2(d+1)/d}$; the method was introduced by Kahn to determine the asymptotic number of independent sets and proper colourings of a graph, and it is the discrete form of the counting arguments of statistical mechanics.</p>
+<p>where $H$ is the Shannon entropy. For the independent-set application, $X$ is the indicator vector of a random independent set and $\mathcal F$ is chosen as a covering family of edges or neighbourhoods; for a $d$-regular graph this yields Kahn's upper bound below.</p>
+<p>The entropy method replaces the union bound by an entropy inequality, and it is the quantitative refinement of the first moment method: the logarithm of the number of configurations is bounded by the sum of the entropies of the local restrictions, and the local entropies are computed from the degrees. For a $d$-regular graph on $n$ vertices, the entropy argument gives the upper bound</p>
+<p>$$
+\#\{\text{independent sets}\}\le (2^{d+1}-1)^{n/(2d)}=2^{n(1/2+o_d(1))}
+$$</p>
+<p>as $d\to\infty$, with equality for a disjoint union of copies of $K_{d,d}$. The method was introduced by Kahn to determine the asymptotic number of independent sets and proper colourings of a graph, and it is a discrete counting analogue of the entropy method in combinatorics.</p>
 <h2 id="summary">Summary</h2>
-<p>Shearer's inequality states $H(X)\le\sum_{F\in\mathcal F}H(X_F)$ whenever the sets $F$ cover all coordinates. Choosing the covering family to be the closed neighbourhoods of a graph bounds the entropy of a random independent set by the sum of the local entropies, and hence bounds the number of independent sets. The method is the discrete counterpart of the entropy inequalities used in information theory.</p>
+<p>Shearer's inequality states $H(X)\le\sum_{F\in\mathcal F}H(X_F)$ whenever the sets $F$ cover all coordinates. Choosing a suitable covering family of a $d$-regular graph bounds the entropy of a random independent set by the sum of the local entropies, yielding Kahn's bound $(2^{d+1}-1)^{n/(2d)}$ on the number of independent sets. The method is the discrete counterpart of the entropy inequalities used in information theory.</p>
 <h2 id="summary-of-notation">Summary of Notation</h2>
 <div class="table-scroll"><table>
 <thead>

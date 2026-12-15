@@ -79,7 +79,7 @@
 <p>$$
 T\in\bigotimes_{x\in I}V_x .
 $$</p>
-<p>For two placements $X$ on $I$ and $Y$ on $I$, write $X\le Y$ if there are linear maps $L_x:V_x\to W_x$ with</p>
+<p>For a placement $X$ on spaces $V_x$ and a placement $Y$ on spaces $W_x$ over the same point set $I$, write $X\le Y$ if there are linear maps $L_x:W_x\to V_x$ with</p>
 <p>$$
 X=(L_x)_{x\in I}\cdot Y .
 $$</p>
@@ -91,15 +91,19 @@ $$</p>
 <li>$\varphi(X\otimes Y)=\varphi(X)\varphi(Y)$;</li>
 <li>$\varphi(X\oplus Y)=\varphi(X)+\varphi(Y)$ when the summands use separate blocks.</li>
 </ul>
-<p>The <strong>simple-tensor indicator</strong> $\varphi_S$ is defined by $\varphi_S(X)=1$ if $X$ is a nonzero simple tensor and $0$ if $X=0$; it is monotone under restriction, multiplicative under tensor products, and additive on direct sums with separate blocks. The <strong>scale</strong> is a positive number $a$; the spectral functional is $H=a\log_2\varphi$.</p>
-<p><strong>Proposition (properties of $\varphi_S$).</strong> The simple-tensor indicator satisfies:</p>
+<p>A <strong>simple-tensor indicator</strong> on $S$ is a spectral point $\varphi_S$ normalised by $\varphi_S(X)=1$ on every nonzero simple tensor and $\varphi_S(0)=0$. The <strong>scale</strong> is a positive number $a$; the spectral functional is $H=a\log_2\varphi$.</p>
+<p><strong>Proposition (properties of $\varphi_S$).</strong> For $S$ with $\Delta(S)&gt;0$ the simple-tensor indicator satisfies:</p>
 <ol>
-<li>$\varphi_S(V\otimes 1)=1$ for nonzero $V$, and is unchanged by adjoining or deleting trivial factors;</li>
+<li>for $I\subseteq S$ with $\Delta(I)&gt;0$ and any tensor $V$ on $I$,
+   $$
+   \varphi_S(V\otimes1_{S\setminus I})=\varphi_I(V)^{\Delta(I)/\Delta(S)},
+   $$
+   so adjoining or deleting trivial factors leaves the corresponding functional $H$ unchanged;</li>
 <li>$\varphi_S(V\otimes W)=\varphi_S(V)\varphi_S(W)$;</li>
 <li>if $V\le W$ then $\varphi_S(V)\le\varphi_S(W)$;</li>
 <li>on a direct sum in which each point uses separate blocks, $\varphi_S(V\oplus W)=\varphi_S(V)+\varphi_S(W)$.</li>
 </ol>
-<p><em>Proof.</em> A nonzero pure tensor restricts only to a pure tensor of lower rank; the product of two pure tensors is pure; the zero tensor is the unique tensor with indicator $0$. Additivity follows from the block direct sum.</p>
+<p><em>Proof (sketch).</em> A nonzero pure tensor restricts only to a pure tensor of lower rank; the product of two pure tensors is pure; the zero tensor is the unique tensor with indicator $0$. Additivity follows from the block direct sum. The exponent in (1) is forced by the invariance of $H$ under adjoining the trivial factor: $\Delta(S)\log_2\varphi_S(V\otimes1)=\Delta(I)\log_2\varphi_I(V)$.</p>
 <h2 id="the-half-perimeter-functional">The half-perimeter functional</h2>
 <p><strong>Definition.</strong> For a finite point set $I$ with $\Delta(I)&gt;0$ define the functional</p>
 <p>$$

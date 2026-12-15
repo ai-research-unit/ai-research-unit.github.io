@@ -94,13 +94,20 @@ I(X;Z)\le I(X;Y).
 $$</p>
 <p>In particular, a deterministic or random channel cannot increase distinguishability. The proof writes $I(X;Z)=H(X)-H(X\mid Z)$ and uses the conditional Markov property to compare the conditional laws. The inequality is the operating principle of all converse coding statements below.</p>
 <h2 id="typical-sets-and-source-coding">Typical sets and source coding</h2>
-<p>Fix $n$ and a source distribution $p$ on a finite alphabet. The <strong>type</strong> of a sequence $x^n$ is its empirical distribution $\hat p_n$; the sequence is <strong>$\epsilon$-typical</strong> if $\hat p_n$ is within $\epsilon$ of $p$ and every coordinate has the typical exponential probability.</p>
+<p>Fix $n$ and a source distribution $p$ on a finite alphabet. The <strong>type</strong> of a sequence $x^n$ is its empirical distribution $\hat p_n(a)=N(a)/n$. The sequence is <strong>$\epsilon$-typical</strong> if $\hat p_n$ is within $\epsilon$ of $p$ in total variation and
+$$
+\left|-\frac1n\log_2p(x^n)-H(p)\right|\le\epsilon .
+$$</p>
 <p><strong>Theorem (asymptotic equipartition).</strong> For every $\epsilon&gt;0$ and $n$ large, the set $T_\epsilon^{(n)}$ of $\epsilon$-typical sequences satisfies</p>
 <p>$$
 2^{-n(H(p)+\epsilon)}\le p(x^n)\le 2^{-n(H(p)-\epsilon)}\quad(x^n\in T_\epsilon^{(n)}),
 $$</p>
-<p>and $|T_\epsilon^{(n)}|\le 2^{n(H(p)+\epsilon)}$, with $\mathbb P(X^n\in T_\epsilon^{(n)})\to1$.</p>
-<p><strong>Theorem (source coding).</strong> A memoryless source of entropy $H(p)$ can be prefix-coded at rates $R&gt;H(p)$ with vanishing error, and no prefix code at rate $R&lt;H(p)$ can recover the source with vanishing error. The optimum rate is $H(p)$ bits per source symbol. The converse is the asymptotic equipartition count: at rate $R$, at most $2^{nR}$ codewords are available, while the typical set has $2^{nH(p)}$ members.</p>
+<p>and
+$$
+(1-\epsilon)2^{n(H(p)-\epsilon)}\le |T_\epsilon^{(n)}|\le 2^{n(H(p)+\epsilon)},
+$$
+with $\mathbb P(X^n\in T_\epsilon^{(n)})\to1$.</p>
+<p><strong>Theorem (source coding).</strong> A memoryless source of entropy $H(p)$ can be prefix-coded at rates $R&gt;H(p)$ with vanishing error, and no prefix code at rate $R&lt;H(p)$ can recover the source with vanishing error. The optimum rate is $H(p)$ bits per source symbol. The converse is the asymptotic equipartition count: at rate $R$, at most $2^{nR}$ codewords are available, while the typical set has exponentially $2^{nH(p)}$ members.</p>
 <p>A <strong>rate–distortion</strong> pair $(R,D)$ is achievable if there is a code with rate $R$ whose expected distortion between source and reconstruction is at most $D$; the rate–distortion function $R(D)$ is the infimum of achievable rates. For a source $p$ and a distortion measure $d$, the function is the minimisation of $I(X;Y)$ over conditional laws $p(y\mid x)$ with $\mathbb E[d(X,Y)]\le D$.</p>
 <h2 id="channels-and-capacity">Channels and capacity</h2>
 <p><strong>Definition.</strong> A <strong>discrete memoryless channel</strong> is a conditional distribution $W(y\mid x)$. Its <strong>capacity</strong> is</p>

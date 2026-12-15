@@ -96,7 +96,7 @@ $$</p>
 <p>$$
 p_{\mathrm{NML}}(x^n)=\frac{p_{\hat\theta(x^n)}(x^n)}{\sum_{y^n}p_{\hat\theta(y^n)}(y^n)},
 $$</p>
-<p>and the <strong>Shtarkov sum</strong> in the denominator is the minimax redundancy. The <strong>stochastic complexity</strong> of the data relative to $\mathcal M$ is the shortest description length using $\mathcal M$.</p>
+<p>and the denominator $S=\sum_{y^n}p_{\hat\theta(y^n)}(y^n)$ is the <strong>Shtarkov sum</strong>; the minimax redundancy is $\log_2 S$. The <strong>stochastic complexity</strong> of the data relative to $\mathcal M$ is the shortest description length using $\mathcal M$.</p>
 <p><strong>Theorem (MDL redundancy).</strong> For a regular parametric model of dimension $k$, the redundancy of the NML code relative to the true distribution is $\frac k2\log_2\frac n{2\pi}+O(1)$; the two-part code with a sharp prior has the same asymptotic redundancy. This connects description length with the BIC criterion and with the volume of the model.</p>
 <p><strong>Example (Bernoulli source).</strong> For $n$ trials with $k$ successes, a two-part code describes $k$ in $\log_2n$ bits and the sequence in $\log_2\binom nk$ bits; the total is $\log_2n+\log_2\binom nk$, which for $k\approx np$ is $nH(p)+\frac12\log_2n+O(1)$. The extra $\frac12\log_2n$ is the parameter cost.</p>
 <h2 id="kolmogorov-complexity">Kolmogorov complexity</h2>

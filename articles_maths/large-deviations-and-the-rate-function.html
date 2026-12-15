@@ -87,7 +87,7 @@ $$</p>
 I(x)=\sup_{\theta\in\mathbb R}(\theta x-\Lambda(\theta)).
 $$</p>
 <p><em>Proof (sketch).</em> The upper bound is Chernoff's inequality: for $\theta$ chosen at the minimising point, $\mathbb P(S_n/n\ge x)\le\exp(-n(\theta x-\Lambda(\theta)))$; the lower bound changes measure to the exponentially tilted law $\mu_\theta$ and uses the law of large numbers under $\mu_\theta$. The function $I$ is convex, lower semicontinuous, nonnegative, and vanishes at the mean.</p>
-<p><strong>Theorem (Gärtner–Ellis).</strong> If $\Lambda(\theta)=\lim_{n\to\infty}\frac1n\log\mathbb E[e^{n\theta Y_n}]$ exists and is differentiable in a neighbourhood of $0$, then $Y_n$ satisfies the large-deviation principle with rate function</p>
+<p><strong>Theorem (Gärtner–Ellis).</strong> Suppose the limit $\Lambda(\theta)=\lim_{n\to\infty}\frac1n\log\mathbb E[e^{n\theta Y_n}]$ exists as an extended-real convex function, $0$ belongs to the interior of its effective domain, and $\Lambda$ is differentiable on that interior and steep (equivalently essentially smooth in the standard formulation). Then $Y_n$ satisfies the large-deviation principle with rate function</p>
 <p>$$
 I(y)=\sup_\theta(\theta y-\Lambda(\theta)).
 $$</p>
@@ -137,8 +137,7 @@ $$</p>
 <ul>
 <li>Amir Dembo and Ofer Zeitouni, <em>Large Deviations Techniques and Applications</em> (Springer, 2nd ed. 1998).</li>
 <li>S. R. S. Varadhan, <em>Large Deviations</em> (Courant Lecture Notes, 2004).</li>
-<li>Richard S. Ellis, <em>Entropy, Large Deviations, and Statistical Mechanics</em> (Springer, 1985).</li>
-<li>Hugo Touchette, "The large deviation approach to statistical mechanics", <em>Physics Reports</em> 478 (2009), 1–69.</li>
+<li>Frank den Hollander, <em>Large Deviations</em> (Courant Lecture Notes 14, AMS, 2000), for the probabilistic theory.</li>
 </ul>
       </div>
     </main>
