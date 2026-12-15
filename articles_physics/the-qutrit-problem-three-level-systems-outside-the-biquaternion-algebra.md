@@ -7,6 +7,8 @@
 
 The biquaternion algebra is the algebra of a two-state system. Its defining module is two-dimensional, its observables are the Hermitian elements of $\mathbb{B}$, its states are the positive elements of $\mathbb{B}_{\Psi}$ normalised by $\langle\tilde{Ϛ}_{\Psi},e_t\rangle_{*}=\tfrac12$ (trace one in the $2\times2$ image), and its state space is the Bloch ball, the state slice of the future light cone of the biquaternion norm. Every one of these statements rests on the same number: the module has two levels.
 
+**Relation to Quantum Foundations.** The state, observable, trace and Born-weight definitions used here are those fixed in [States, Observables and the Born Weight](states-observables-and-the-born-weight.html) in this Relativity subsection and used unchanged in [Quantum Foundations in the Biquaternion Framework: The Operational Core and the Frontier](quantum-foundations-in-the-biquaternion-framework-the-operational-core-and-the-frontier.html); the two-level scope and this boundary are recorded in the Quantum Foundations Scope Limits. The article does not redefine the operational objects; it proves the module and obstruction result that the boundary names.
+
 Three-level systems are the next step, and they are physically unavoidable: a spin-one atom, a qutrit, a three-level ladder, the internal states of a nitrogen-vacancy centre. The question this article addresses is whether the biquaternion algebra can describe them, and if not, exactly where the obstruction lies. The answer has two halves, and both are useful.
 
 The obstruction is structural and can be located precisely. The algebra $\mathbb{B}$ is isomorphic to $M_2(\mathbb{C})$, so every unital finite-dimensional module is a direct sum of copies of the two-dimensional defining module, and a three-dimensional unital module does not exist. Three further ceilings point at the same place: a nilpotent element of $\mathbb{B}$ has square zero, so the algebra's own raising operator cannot climb more than one step; the identity of $\mathbb{B}$ splits into at most two orthogonal idempotents, so the algebra cannot host a three-outcome projective measurement; and the three-dimensional space of the adjoint representation carries an action of the *Lie algebra* $\mathrm{SU}(2)$ but not of the algebra $\mathbb{B}$, because the adjoint action is a derivation, not a multiplication. Each of these is a different face of the same fact: **the algebra has two levels, and the third is not inside it.**
@@ -17,7 +19,7 @@ The article is organised as follows. The defining module and its classification 
 
 ## The Defining Module: Two Levels
 
-The classification is stated in the companion article *Modules over the Biquaternion Algebra* and is used here as given.
+The classification is stated in the companion article [The Modules: What the Algebra Acts On](the-modules-what-the-algebra-acts-on.html) and is used here as given.
 
 **Theorem.** *Let $V=\mathbb{C}^2$ be the space of column vectors with the natural action of $\mathbb{B}\cong M_2(\mathbb{C})$. Every finite-dimensional $\mathbb{B}$-module is isomorphic to a direct sum of copies of $V$,*
 

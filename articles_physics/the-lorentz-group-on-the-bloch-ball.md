@@ -19,16 +19,16 @@ The findings are stated in advance.
 4. Two metrics live on the ball and only one belongs to the group. The Klein metric is preserved to $1.7\times10^{-15}$ over a hundred draws; the Bures metric changes under a boost, by $0.224$ on the sample pair given below. The polar split $U=LR$ says why: $R$ is a Bures isometry and $L$ is not.
 5. The Wigner angle is one number read twice. It is the rotational part of a product of two boosts, it is the residual rotation of the ball, and it is relational: no single state registers it.
 
-The notation is that of the foundational articles. A Hermitian element is $\tilde Q_{\Psi}=h_te_t+i\vec h_{\Psi}$, an anti-Hermitian one is $\tilde P_{\Phi}=iE e_t+\vec p_\Phi$, the norm is $N(\tilde Q)=\langle\tilde Q\rangle_{\natural}=\tilde Q\tilde Q^{\natural}$, the star is the anti-involution that fixes $\mathbb{B}_{\Psi}$, and the congruence is $\mathrm{Cg}_{\tilde U}:\tilde Q\mapsto\tilde U\tilde Q\tilde U^{*}$. The state is $\tilde{Ϛ}_{\Psi}=\tfrac12(e_t+i\vec s_{\Psi})$, with $\vec s_{\Psi}$ real and $\lvert\vec s_{\Psi}\rvert<1$. The rapidity is written $\theta_{\mathrm{rap}}$ and the boost rotor is $\tilde U_{\Psi,\mathrm b}=\cosh(\theta_{\mathrm{rap}}/2)e_t+i\sinh(\theta_{\mathrm{rap}}/2)\vec u$, Hermitian of unit norm.
+The notation is that of the foundational Relativity articles [States, Observables and the Born Weight](states-observables-and-the-born-weight.html) for the state, observable, trace and Born weight, and of the Quantum Foundations articles ([Von Neumann Entropy and the Biquaternion Norm](von-neumann-entropy-and-the-biquaternion-norm.html)) for the entropy conventions. A Hermitian element is $\tilde Q_{\Psi}=h_te_t+i\vec h_{\Psi}$, an anti-Hermitian one is $\tilde P_{\Phi}=iE e_t+\vec p_\Phi$, the norm is $N(\tilde Q)=\langle\tilde Q\rangle_{\natural}=\tilde Q\tilde Q^{\natural}$, the star is the anti-involution that fixes $\mathbb{B}_{\Psi}$, and the congruence is $\mathrm{Cg}_{\tilde U}:\tilde Q\mapsto\tilde U\tilde Q\tilde U^{*}$. The state is $\tilde{Ϛ}_{\Psi}=\tfrac12(e_t+i\vec s_{\Psi})$, with $\vec s_{\Psi}$ real and $\lvert\vec s_{\Psi}\rvert<1$; this is the same state that Quantum Foundations writes $\tilde\rho_\Psi$ in density-operator displays. The rapidity is written $\theta_{\mathrm{rap}}$ and the boost rotor is $\tilde U_{\Psi,\mathrm b}=\cosh(\theta_{\mathrm{rap}}/2)e_t+i\sinh(\theta_{\mathrm{rap}}/2)\vec u$, Hermitian of unit norm. The article uses the one-system definitions of the Relativity articles and does not redefine them; it proves the one-system action on the ball.
 
 The companion articles supply the pieces:
 
-- *The Two Actions of One Group: Adjoint and Congruence*, for the congruence, its kernel and what it preserves.
-- *The Lorentz Group as Biquaternion Norm Automorphisms*, for the same group read as the automorphisms of the norm with the real slice taken.
-- *Velocity Space as Hyperbolic Geometry in Biquaternionic Form*, for the material hyperboloid, the rapidity as geodesic distance and the Klein model in the velocity coordinates.
-- *States, Observables and the Born Weight*, for the state slice, its coordinates and the pairing that defines it.
-- *The Wigner Rotation and the Information Content of a Boost in Biquaternionic Form*, for the boost as a controlled rotation and the holonomy of a boost path.
-- *Von Neumann Entropy and the Biquaternion Norm*, for the entropy as a function of the norm alone.
+- [The Two Actions of One Group: Adjoint and Congruence](the-two-actions-of-one-group-adjoint-and-congruence.html), for the congruence, its kernel and what it preserves.
+- [The Lorentz Group as Biquaternion Norm Automorphisms](the-lorentz-group-as-biquaternion-norm-automorphisms.html), for the same group read as the automorphisms of the norm with the real slice taken.
+- [Velocity Space as Hyperbolic Geometry in Biquaternionic Form](velocity-space-as-hyperbolic-geometry-in-biquaternionic-form.html), for the material hyperboloid, the rapidity as geodesic distance and the Klein model in the velocity coordinates.
+- [States, Observables and the Born Weight](states-observables-and-the-born-weight.html), for the state slice, its coordinates and the pairing that defines it.
+- [The Wigner Rotation and the Information Content of a Boost in Biquaternionic Form](the-wigner-rotation-and-the-information-content-of-a-boost-in-biquaternionic-form.html), for the boost as a controlled rotation and the holonomy of a boost path.
+- [Von Neumann Entropy and the Biquaternion Norm](von-neumann-entropy-and-the-biquaternion-norm.html), for the entropy as a function of the norm alone.
 - Maths article *Hyperbolic Geometry*, for the Klein model and its isometry group, used here without re-derivation.
 
 ## The Two Real Four-Planes

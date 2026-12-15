@@ -21,6 +21,8 @@ The article is organised as follows. The next section fixes the qubit result as 
 
 Throughout, the geometric formulae measure the spin in units of $\frac{1}{2\pi}$, so that the spin-$1$ matrices have eigenvalues $+1,0,-1$; the factor $\frac{1}{2\pi}$ multiplies every matrix element.
 
+**Relation to Quantum Foundations.** The tensor-square conventions — the algebra $\mathbb{B}\otimes\mathbb{B}\cong M_4(\mathbb{C})$, its scalar part, the partial scalar parts and the reduction (partial trace), the singlet idempotent, and the normalisation $4\,\mathrm{Sc}=\mathrm{Tr}_{2Q}$ — are those of [Quantum Foundations in the Biquaternion Framework: The Operational Core and the Frontier](quantum-foundations-in-the-biquaternion-framework-the-operational-core-and-the-frontier.html) and its registers articles ([The Informational Sector: Multi-Qubit Composition, Entanglement and Entropy](the-informational-sector-multi-qubit-composition-entanglement-and-entropy.html), [Bipartite Entanglement: Schmidt Decomposition and Reduced States](bipartite-entanglement-schmidt-decomposition-and-reduced-states.html), [The Bell Basis as the Idempotent Basis of $\mathbb{B}\otimes\mathbb{B}$](the-bell-basis-as-the-idempotent-basis-of-b-tensor-b.html)). This article does not redefine the composition or the reduction; it applies them to the symmetric face that carries spin $1$. The single-factor state, observable and Born weight are those of [States, Observables and the Born Weight](states-observables-and-the-born-weight.html) in this Relativity subsection and are used unchanged in Quantum Foundations; the three-level boundary is the one recorded in [The Qutrit Problem: Three-Level Systems Outside the Biquaternion Algebra](the-qutrit-problem-three-level-systems-outside-the-biquaternion-algebra.html).
+
 ## The Qubit Bloch Ball as the Reference Point
 
 It is worth stating the reference result in the form that will be generalised. In $\mathbb{B}_{\Psi}$, an element is written $\tilde Q_\Psi=h_t\,e_t+i\vec h_\Psi$ with $h_t\in\mathbb{R}$ and $\vec h_\Psi\in\mathbb{R}^3$; its biquaternion norm is
@@ -76,10 +78,10 @@ which is the total spin operator of the two-spin problem. On the three-dimension
 A state of spin $1$ is a positive, unit-trace element of the symmetric sector. In the two-qubit language,
 
 $$
-\tilde{Ϛ}_{\Psi}\ge0,\qquad \mathrm{Tr}_{2Q}(\tilde{Ϛ}_{\Psi})=1,\qquad \tilde\Pi_{\mathrm{id,asym}}\,\tilde{Ϛ}_{\Psi}\,\tilde\Pi_{\mathrm{id,asym}}=0 ,
+\tilde{Ϛ}_{\Psi}\ge0,\qquad \mathrm{Tr}_{2Q}(\tilde{Ϛ}_{\Psi})=1,\qquad \tilde\Pi_{\mathrm{id,singlet}}\,\tilde{Ϛ}_{\Psi}\,\tilde\Pi_{\mathrm{id,singlet}}=0 ,
 $$
 
-where $\mathrm{Tr}_{2Q}$ is the trace on $\mathbb{B}\otimes\mathbb{B}$ and $\tilde\Pi_{\mathrm{id,asym}}=\tfrac14(e_t\otimes e_t+\sum_{\imath\in\{x,y,z\}}\vec e_{\imath}\otimes \vec e_{\imath})$ is the singlet idempotent. The last condition says that the support of $\tilde{Ϛ}_{\Psi}$ lies in the symmetric subspace; the spin-$1$ state space is therefore **the face of the two-qubit state space orthogonal to the antisymmetric idempotent**. This is the precise sense in which spin-$1$ states are two-qubit states with no singlet component.
+where $\mathrm{Tr}_{2Q}=4\,\mathrm{Sc}$ is the trace on $\mathbb{B}\otimes\mathbb{B}$ and $\tilde\Pi_{\mathrm{id,singlet}}=\tfrac14(e_t\otimes e_t+\sum_{\imath\in\{x,y,z\}}\vec e_{\imath}\otimes \vec e_{\imath})$ is the singlet idempotent of the Quantum Foundations registers articles. The last condition says that the support of $\tilde{Ϛ}_{\Psi}$ lies in the symmetric subspace; the spin-$1$ state space is therefore **the face of the two-qubit state space orthogonal to the singlet (antisymmetric) idempotent**. This is the precise sense in which spin-$1$ states are two-qubit states with no singlet component.
 
 For the geometry it is convenient to work in the three-dimensional matrix realisation that $\mathsf{M}_2\otimes\mathsf{M}_2$ provides on the symmetric sector. There the states are the $3\times3$ Hermitian, positive, unit-trace matrices. The framework's Born rule reduces on the sector to $\mathrm{tr}(\rho P)$ for the projector $P$ of a pure state, and observables are the Hermitian $3\times3$ matrices obtained from the symmetric elements of $\mathbb{B}\otimes\mathbb{B}$.
 
@@ -294,7 +296,7 @@ The generalized Bloch ball for spin $1$ is the largest ball of states inside the
 The article established the following.
 
 - **Spin-one operators.** The adjoint action on the vector part $\mathbb{B}_V$, $\mathrm{ad}_{\tilde S_{\Psi,k}}(ie_l)=i\,\frac{1}{2\pi}\,\epsilon_{k l\,n_{\mathrm{idx}}}\,ie_{m}$, and the symmetric combination $\tilde F_{\imath}=\tilde S_{\Psi,k}^{(1)}+\tilde S_{\Psi,k}^{(2)}$ of two fundamental factors give the same spin-$1$ operators, with $[F_i,F_j]=i\,\frac{1}{2\pi}\,\epsilon_{\imath\jmath\ell}\,F_{\imath}$ and $\sum_{\imath\in\{x,y,z\}} F_{\imath}^2=2\,\frac{1}{4\pi^{2}}\,I_{3}$.
-- **The state space.** Spin-$1$ states are the positive unit-trace elements of the symmetric sector; in the two-qubit language they are the states whose support lies in the symmetric subspace, $\tilde\Pi_{\mathrm{id,asym}}\tilde{Ϛ}_{\Psi}\tilde\Pi_{\mathrm{id,asym}}=0$, that is, the face of the two-qubit state space orthogonal to the antisymmetric idempotent.
+- **The state space.** Spin-$1$ states are the positive unit-trace elements of the symmetric sector; in the two-qubit language they are the states whose support lies in the symmetric subspace, $\tilde\Pi_{\mathrm{id,singlet}}\tilde{Ϛ}_{\Psi}\tilde\Pi_{\mathrm{id,singlet}}=0$, that is, the face of the two-qubit state space orthogonal to the singlet (antisymmetric) idempotent.
 - **Bloch coordinates.** $\rho=\tfrac13 I_3+\tfrac{1}{\sqrt3}b_a\digamma_{\mathrm{gmn},a}$ with a real eight-vector $\vec b$ normalised so that the pure states have $|\vec b|=1$; the spectrum is determined by $\mathrm{Tr}(\rho^2)=\tfrac13(1+2|\vec b|^2)$ and $\det\rho$ through the characteristic cubic.
 - **The positivity condition.** $\rho$ is a state if and only if $|\vec b|\le1$ and $\det\rho\ge0$; the unit ball is necessary, the cubic inequality is what cuts it down, and positivity is no longer a single quadratic condition.
 - **The spin directions.** $F_1=\tfrac{1}{\sqrt2}(\digamma_{\mathrm{gmn}}{}_1+\digamma_{\mathrm{gmn}}{}_6)$, $F_2=\tfrac{1}{\sqrt2}(\digamma_{\mathrm{gmn}}{}_2+\digamma_{\mathrm{gmn}}{}_7)$, $F_3=\tfrac12\digamma_{\mathrm{gmn}}{}_3+\tfrac{\sqrt3}{2}\digamma_{\mathrm{gmn}}{}_8$, so the spin vector mixes Bloch coordinates: $s_1=\sqrt{2/3}(b_1+b_6)$, $s_2=\sqrt{2/3}(b_2+b_7)$, $s_3=\tfrac{1}{\sqrt3}b_3+b_8$.
@@ -311,7 +313,7 @@ The article established the following.
 | $\mathbb{B}_{\Psi}$ | Hermitian subspace; positive cone $=$ future cone of the biquaternion norm |
 | $\langle\tilde Q_\Psi\rangle_{\natural}=h_t^2-\lvert\vec h_\Psi\rvert^2$ | Biquaternion norm, inertia $(1,3)$ |
 | $\tilde{Ϛ}_{\Psi}=\tfrac12(e_t+i\vec s_{\Psi})$ | Qubit state, Bloch ball $\lvert\vec s_{\Psi}\rvert\le1$ |
-| $\tilde\Pi_{\mathrm{id,sym}},\tilde\Pi_{\mathrm{id,asym}}$ | Triplet and singlet idempotents of $\mathbb{B}\otimes\mathbb{B}$ |
+| $\tilde\Pi_{\mathrm{id,sym}},\tilde\Pi_{\mathrm{id,singlet}}$ | Triplet and singlet idempotents of $\mathbb{B}\otimes\mathbb{B}$ |
 | $F_{\imath}$ | Spin-$1$ operators, $[F_i,F_j]=i\,\frac{1}{2\pi}\,\epsilon_{\imath\jmath\ell}\,F_{\imath}$ |
 | $\mathrm{ad}_{\tilde S_{\Psi,k}}$ | Adjoint action on the traceless part $W$ |
 | $\digamma_{\mathrm{gmn},a}$, $a=1,\dots,8$ | Gell-Mann basis, $\mathrm{Tr}(\digamma_{\mathrm{gmn},a}\digamma_{\mathrm{gmn},b})=2\delta_{ab}$ |

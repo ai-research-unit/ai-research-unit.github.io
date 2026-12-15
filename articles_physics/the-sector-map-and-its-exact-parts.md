@@ -9,6 +9,8 @@ The algebra carries two four-dimensional real slices, and they are the two fixed
 
 The map is multiplication by the scalar imaginary. For $\tilde Q \in \mathbb{B}_\Phi$ put $J(\tilde Q) = i\tilde Q$. Since $i$ is central and $\bar i = -i$, the element $i\tilde Q$ is Hermitian whenever $\tilde Q$ is anti-Hermitian, so $J$ carries one slice onto the other. It is a real-linear bijection, and $J^{2} = -e_t$ on both.
 
+**Relation to Quantum Foundations.** The state, observable, Born-weight and trace definitions used here are those fixed in [States, Observables and the Born Weight](states-observables-and-the-born-weight.html) in this Relativity subsection and used unchanged in [Quantum Foundations in the Biquaternion Framework: The Operational Core and the Frontier](quantum-foundations-in-the-biquaternion-framework-the-operational-core-and-the-frontier.html). This article compares the two slices of the algebra; it does not redefine the states or the weight that the comparison of interpretations refers to.
+
 Three things are exact, and one is not.
 
 1. The action is carried exactly. For every unit-norm biquaternion $\tilde U$, the congruence commutes with $J$, so a Lorentz transformation on one slice becomes the same Lorentz transformation on the other.
@@ -126,7 +128,7 @@ of inertia $(3,1)$ and $(1,3)$. One metric, one tuple of signs, two inertias, an
 
 A four-vector is not a state, and the map does not pretend otherwise. A state is $\tilde{Ϛ}_\Psi=\tfrac12(e_t+i\vec s_\Psi)$, of trace one and radius below one. The image of a four-momentum is $J(\tilde P_\Phi)$, of Hermitian form $H(\tilde P_\Phi)$ and of norm $+m^{2}$; normalising it by its trace gives an element of the informational slice, and that element is not the state of the particle. It is the element whose vector part is the spatial momentum scaled by the energy, and the corpus's conventions call it a generator, not a state.
 
-The Born weight is not the interval. The weight of an observable $\tilde A$ in a state is $\mathrm{Sc}(\tilde{Ϛ}_\Psi\tilde A)$, and it is a probability only after the state and the observable are placed in the same slice. $J$ carries one slice to the other, so it carries the *algebra* of the pairing, and it does not carry the interpretation: a probability and an interval are different functionals of the same elements.
+The Born weight is not the interval. The weight of an observable $\tilde A$ in a state is $2\,\mathrm{Sc}(\tilde{Ϛ}_\Psi\tilde A)$ in the trace-one normalisation fixed by [Quantum Foundations](quantum-foundations-in-the-biquaternion-framework-the-operational-core-and-the-frontier.html) and [States, Observables and the Born Weight](states-observables-and-the-born-weight.html), and it is a probability only after the state and the observable are placed in the same slice. $J$ carries one slice to the other, so it carries the *algebra* of the pairing, and it does not carry the interpretation: a probability and an interval are different functionals of the same elements.
 
 **Composition is the casualty.** Because $J$ reverses the product, it cannot carry a statement of the form "the product of these two elements is the evolution". A reader who composes two maps, one on each side, must insert a sign, and the sign is $(-1)$ per factor. The corpus's rule is therefore: compare invariants across the map, never compose across it.
 
