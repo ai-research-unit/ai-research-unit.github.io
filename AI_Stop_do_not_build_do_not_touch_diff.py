@@ -130,6 +130,14 @@ def main():
     # Sitemaps are rewritten every run: the URL set is cheap to recompute and a
     # new article must never be missing from them.
     AI_Stop_do_not_build_do_not_touch.write_sitemaps()
+    # The category extracts and the site map are derived from the menus the same
+    # way, and are recomputed every run too: a new category, a renamed category
+    # or a menu edit must never be left out of them. write_categories() prunes
+    # extracts/pages whose category is gone and writes only files that changed;
+    # write_site_map() claims site_map.md/html for itself (menu body class and
+    # page-local style), so the root-page loop above does not have to get it right.
+    AI_Stop_do_not_build_do_not_touch.write_categories()
+    AI_Stop_do_not_build_do_not_touch.write_site_map()
     AI_Stop_do_not_build_do_not_touch.run_convention_check()
     AI_Stop_do_not_build_do_not_touch.write_state(started)
 
