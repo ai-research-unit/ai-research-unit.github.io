@@ -34,7 +34,7 @@ So the corners are the Peirce spaces of the two-idempotent decomposition, and th
 
 **Proposition.** $L_A(C_{ij})\subseteq C_{1j}+C_{2j}$, and $L_A$ preserves $M_nE_j$ for each $j$.
 
-*Proof.* $A(EXF)=AXF$, which ends on the right with $F$; a general $A$ sends $EXF$ into $M_nF=C_{12}+C_{22}$. $\square$
+*Proof.* $A(EXF)=AXF$, which ends on the right with $F$; a general $A$ sends $EXF$ into $M_nF=C_{12}+C_{22}$.
 
 **In blocks.** With $A=\begin{pmatrix}A_{11}&A_{12}\\A_{21}&A_{22}\end{pmatrix}$,
 $$
@@ -54,7 +54,7 @@ $$
 
 **Proposition.** $(AXB)_{ij}=\sum_{p,q}A_{ip}X_{pq}B_{qj}$, so every corner of $X$ contributes to every corner of the result.
 
-*Proof.* Block multiplication. $\square$
+*Proof.* Block multiplication.
 
 **The four contributions to one corner.** The $(1,1)$ corner of $AXB$ is
 $$
@@ -97,7 +97,7 @@ The preservation statements were checked by projecting: for random $X\in C_{12}$
 
 **The two-sided action.** $T_{A,B}$ preserves each corner: if $X$ has entries only in the corner $(i,j)$, then $AXB$ has entries only in the same corner.
 
-*Proof.* $A$ acts on the row index and $B$ on the column index, and both preserve the decomposition of the index set into the first $p$ and the last $q$ indices. $\square$
+*Proof.* $A$ acts on the row index and $B$ on the column index, and both preserve the decomposition of the index set into the first $p$ and the last $q$ indices.
 
 **The one-sided action.** $L_A$ does not preserve the corners: the block $A_{12}$ sends the corner $(2,2)$ into the corner $(1,2)$, and the block $A_{21}$ sends $(1,1)$ into $(2,1)$.
 

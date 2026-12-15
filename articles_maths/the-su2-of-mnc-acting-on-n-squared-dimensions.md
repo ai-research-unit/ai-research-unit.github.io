@@ -16,7 +16,7 @@
 
 **Proposition.** The action is faithful up to the centre: the kernel is $\{\pm\mathrm I\}$ for $n$ even and $\{\mathrm I\}$ for $n$ odd.
 
-*Proof.* The principal copy is the representation $\operatorname{Sym}^{n-1}$, whose kernel is $\{\pm\mathrm I\}$ acting by $(-1)^{n-1}$. $\square$
+*Proof.* The principal copy is the representation $\operatorname{Sym}^{n-1}$, whose kernel is $\{\pm\mathrm I\}$ acting by $(-1)^{n-1}$.
 
 **The effective group.** For odd $n$ the copy is isomorphic to $SO(3)$; for even $n$ it is $SU(2)$ acting faithfully. In both cases the group acting effectively is three-dimensional.
 
@@ -36,7 +36,7 @@
 
 **The diagonal orbit.** The stabiliser of $J_z$ is the diagonal torus $U(1)$, so its orbit is $SU(2)/U(1)=S^2$, of dimension two.
 
-*Proof.* $gJ_zg^{-1}=J_z$ if and only if $g$ is diagonal in the weight basis, and the diagonal elements of the principal copy form a circle. $\square$
+*Proof.* $gJ_zg^{-1}=J_z$ if and only if $g$ is diagonal in the weight basis, and the diagonal elements of the principal copy form a circle.
 
 **The generic orbit.** A generic $X$ commutes only with its own polynomials, which meet the principal copy in the scalars, so the stabiliser is $\{\pm\mathrm I\}$ for even $n$ and trivial for odd $n$. The orbit is $SU(2)/\{\pm\mathrm I\}=SO(3)$ or $SU(2)$ itself, of dimension three in both cases.
 

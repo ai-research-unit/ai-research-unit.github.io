@@ -26,7 +26,7 @@
 
 **Proposition.** The module's carrier $V_j$ occurs as a summand of $M_n$ if and only if $j\in\{0,1,\dots,n-1\}$, that is if and only if $n$ is odd.
 
-*Proof.* The summands of $M_n$ are $V_k$ with $0\le k\le n-1$. Since $V_j\cong V_k$ only for $j=k$, the carrier $V_j$ occurs exactly when $j$ is one of those integers. With $j=\tfrac{n-1}{2}$ this is $0\le\tfrac{n-1}{2}\le n-1$, which holds for every $n\ge1$, together with the integrality of $j$, which holds exactly for odd $n$. $\square$
+*Proof.* The summands of $M_n$ are $V_k$ with $0\le k\le n-1$. Since $V_j\cong V_k$ only for $j=k$, the carrier $V_j$ occurs exactly when $j$ is one of those integers. With $j=\tfrac{n-1}{2}$ this is $0\le\tfrac{n-1}{2}\le n-1$, which holds for every $n\ge1$, together with the integrality of $j$, which holds exactly for odd $n$.
 
 **The table.**
 
@@ -50,7 +50,7 @@
 
 **The general-$n$ statement.** For $n\ge3$ no left ideal of $M_n$ is a minimal carrier of the principal copy: the minimal left ideals are the spaces $M_nP$ for a rank-one idempotent $P$, of complex dimension $n$, and their module structure is the defining module, not a subspace of the carrier list.
 
-*Proof.* $M_nP$ consists of the matrices whose image lies in the line $\operatorname{im}P$, so it is the space of all matrices with that image; under left multiplication it is the defining module. Its dimension is $n$, and its isomorphism type as a principal-copy module is $V_j$, which occurs in the carrier list only for odd $n$. $\square$
+*Proof.* $M_nP$ consists of the matrices whose image lies in the line $\operatorname{im}P$, so it is the space of all matrices with that image; under left multiplication it is the defining module. Its dimension is $n$, and its isomorphism type as a principal-copy module is $V_j$, which occurs in the carrier list only for odd $n$.
 
 **The honest conclusion.** The biquaternion spin-half space is a left ideal of a four-dimensional real algebra. The general-$n$ object of the same shape is the left ideal $M_nP$, of complex dimension $n$, and it carries the label $j$ — which is a half-integer exactly when $n$ is even, and then it is not a summand of the algebra. The label lives on the ideal, and the ideal is not a carrier of the algebra.
 

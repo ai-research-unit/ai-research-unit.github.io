@@ -61,7 +61,7 @@ $$
 \|x-X\|_2\le\sqrt{8}\,2^{-b-1}=2^{1/2-b}.
 $$
 
-*Proof.* Each real coordinate is rounded to the nearest element of $2^{-b}\mathbb Z$; the spacing is $2^{-b}$, so the error is at most half the spacing. Summing the squares of eight coordinate errors gives the Euclidean bound. $\square$
+*Proof.* Each real coordinate is rounded to the nearest element of $2^{-b}\mathbb Z$; the spacing is $2^{-b}$, so the error is at most half the spacing. Summing the squares of eight coordinate errors gives the Euclidean bound.
 
 **Density reduction by congruence.** At dyadic resolution $b$, taking a congruence class modulo $2^q$ fixes $q$ bits per real coordinate out of the $b+q$ bits that specify a dyadic value together with its congruence class. Equivalently:
 - per real coordinate, the admissible set is a fraction $2^{-q}$ of the unrestricted congruence choices; the bit count retained is $b$, the bit loss in the congruence sector is $q$;

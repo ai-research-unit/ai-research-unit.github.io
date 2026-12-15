@@ -26,7 +26,7 @@ The relation $\le$ is a preorder: reflexive and transitive, not necessarily anti
 
 **Proposition.** If $S\le T$ then $R(S)\le R(T)$. In particular rank is monotone for the restriction order.
 
-*Proof.* Apply the linear maps to each term in a rank decomposition of $T$; a simple tensor is sent to a simple tensor, possibly zero. $\square$
+*Proof.* Apply the linear maps to each term in a rank decomposition of $T$; a simple tensor is sent to a simple tensor, possibly zero.
 
 **Proposition (submultiplicativity).** For tensors $S$ and $T$,
 $$
@@ -37,7 +37,7 @@ $$
 R(S\oplus T)\le R(S)+R(T).
 $$
 
-*Proof.* The tensor product of two decompositions gives $R(S)R(T)$ simple terms; the union of two decompositions gives the sum. $\square$
+*Proof.* The tensor product of two decompositions gives $R(S)R(T)$ simple terms; the union of two decompositions gives the sum.
 
 ## The Asymptotic Rank
 
@@ -57,7 +57,7 @@ R_\infty(T)=\inf_{n\ge1}R(T^{\otimes n})^{1/n}.
 $$
 It is the **asymptotic rank** of $T$.
 
-*Proof.* $\ln a_n$ is subadditive: $\ln a_{m+n}\le\ln a_m+\ln a_n$. Fekete's lemma gives $\lim(\ln a_n)/n=\inf(\ln a_n)/n$, hence the displayed equality. $\square$
+*Proof.* $\ln a_n$ is subadditive: $\ln a_{m+n}\le\ln a_m+\ln a_n$. Fekete's lemma gives $\lim(\ln a_n)/n=\inf(\ln a_n)/n$, hence the displayed equality.
 
 **Immediate bounds.**
 1. $R_\infty(T)\le R(T)$, taking $n=1$.
@@ -85,7 +85,7 @@ $$
 \tilde\rho_{A:B}(T)\le R_\infty(T).
 $$
 
-*Proof.* A simple tensor is sent by the flattening to a rank-one matrix, so a decomposition into $r$ simple tensors gives a matrix of rank at most $r$. The matrix rank is multiplicative under tensor products, $\tilde\rho(T^{\otimes n})=\tilde\rho(T)^n$. $\square$
+*Proof.* A simple tensor is sent by the flattening to a rank-one matrix, so a decomposition into $r$ simple tensors gives a matrix of rank at most $r$. The matrix rank is multiplicative under tensor products, $\tilde\rho(T^{\otimes n})=\tilde\rho(T)^n$.
 
 **The flattening bound is not always tight.** For $k\ge3$ the maximum of the flattening ranks can be strictly smaller than the tensor rank; the asymptotic spectrum supplies sharper multiplicative monotones.
 
@@ -143,7 +143,7 @@ R_\infty(T)=\min_{\varphi\in\Delta}\varphi(T).
 $$
 The minimum is attained, and the spectrum is a compact Hausdorff space in the topology of pointwise convergence. For a scale $a>0$, the associated spectral functional is $H=a\log_2\varphi$; its sum bound and monotonicity properties are proved in *Biquaternion Spectral Points and the Restriction Order*.
 
-*Proof sketch.* Every $\varphi\in\Delta$ satisfies $\varphi(T)\le R_\infty(T)$: monotonicity and normalization give $\varphi(T)\le R(T)$, multiplicativity gives $\varphi(T)^n=\varphi(T^{\otimes n})\le R(T^{\otimes n})$, and taking $n$-th roots gives the bound. The hard direction is the separation theorem: the set of functions defined by the tensor powers and their duals separates the spectral values, and a compactness argument produces a spectral point attaining the infimum. Strassen's original proof uses the theory of compact convex sets and the asymptotic rank as a support function. The theorem is stated here and used in *Biquaternion Spectral Points and the Restriction Order*; the finite-dimensional examples above are consistent with it. $\square$
+*Proof sketch.* Every $\varphi\in\Delta$ satisfies $\varphi(T)\le R_\infty(T)$: monotonicity and normalization give $\varphi(T)\le R(T)$, multiplicativity gives $\varphi(T)^n=\varphi(T^{\otimes n})\le R(T^{\otimes n})$, and taking $n$-th roots gives the bound. The hard direction is the separation theorem: the set of functions defined by the tensor powers and their duals separates the spectral values, and a compactness argument produces a spectral point attaining the infimum. Strassen's original proof uses the theory of compact convex sets and the asymptotic rank as a support function. The theorem is stated here and used in *Biquaternion Spectral Points and the Restriction Order*; the finite-dimensional examples above are consistent with it.
 
 **What the spectrum contains.**
 - The flattening ranks $\tilde\rho_{A:B}$ (suitably normalized on simple tensors) are spectral points; they give the lower bounds of the previous section.

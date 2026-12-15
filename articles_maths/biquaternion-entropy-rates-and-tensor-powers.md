@@ -43,7 +43,7 @@ $$
  =-\sum_jS(\tilde\rho_j).
 \end{aligned}
 $$
-The normalization of each factor is the sum $\sum_{k_i}p_{ik_i}=1$. $\square$
+The normalization of each factor is the sum $\sum_{k_i}p_{ik_i}=1$.
 
 **Corollary.** For a single state,
 $$
@@ -76,7 +76,7 @@ Then the limit $S(\tilde\rho_n)/n$ exists and equals $\inf_{n\ge1}S(\tilde\rho_n
 $$
 \limsup_{n\to\infty}\frac{a_n}{n}\le\frac{a_k}{k}.
 $$
-Taking the infimum over $k$ gives $\limsup a_n/n\le\inf a_k/k\le\liminf a_n/n$, so all three agree. $\square$
+Taking the infimum over $k$ gives $\limsup a_n/n\le\inf a_k/k\le\liminf a_n/n$, so all three agree.
 
 **Proposition (rates under marginals).** Let $\tilde\rho_{1\dots n}$ be a stationary register state, so that the entropy of a block depends only on its length; write $a_n=S(\tilde\rho_{1\dots n})$. Then subadditivity gives
 $$
@@ -119,7 +119,7 @@ S(\tilde\rho_{1\dots2m})=0
 $$
 for every $m$, and the entropy rate is $0$. Nevertheless, a block of $2k+1$ consecutive sites has entropy $\ln2$ if its boundary cuts one Bell pair, or $0$ if the block is a union of whole pairs.
 
-*Proof.* Each Bell idempotent is a rank-one projection, and a product of rank-one projections is a rank-one projection; its entropy is zero. For the block, each Bell pair contributes $\ln2$ to the entropy of a region containing exactly one of its sites and $0$ if it contains both or neither. In a contiguous block of a chain of disjoint adjacent pairs, at most one pair is split, hence the block entropy is at most $\ln2$; it equals $\ln2$ precisely when the block starts or ends in the middle of a pair. $\square$
+*Proof.* Each Bell idempotent is a rank-one projection, and a product of rank-one projections is a rank-one projection; its entropy is zero. For the block, each Bell pair contributes $\ln2$ to the entropy of a region containing exactly one of its sites and $0$ if it contains both or neither. In a contiguous block of a chain of disjoint adjacent pairs, at most one pair is split, hence the block entropy is at most $\ln2$; it equals $\ln2$ precisely when the block starts or ends in the middle of a pair.
 
 **Reading.** The total entropy rate is zero: the number of independent Bell pairs grows like $n/2$, but they are pure correlations and contribute no total entropy. The cut entropy, in contrast, can equal $\ln2$ at every split boundary, which is the discrete area-law bound of *Biquaternion Entropy Inequalities* with one crossing bond. The two rates are not in conflict: $S(\tilde\rho_{1\dots n})/n$ is the entropy of the whole state per site, while the cut entropy is the entropy of a block. The former is zero and the latter is $\ln2$ at the cut.
 
@@ -152,7 +152,7 @@ $$
 S(X_1,\dots,X_n)=S(X_1)+\sum_{i=1}^{n-1}S(X_{i+1}|X_1,\dots,X_i)
 =\ln2+(n-1)h_{\mathrm{nat}}(\varepsilon),
 $$
-because the chain is stationary and conditionally the next symbol depends only on the previous one with error probability $\varepsilon$. $\square$
+because the chain is stationary and conditionally the next symbol depends only on the previous one with error probability $\varepsilon$.
 
 ## Relative Entropy Rate
 

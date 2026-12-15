@@ -53,7 +53,7 @@ F_{a,b}(t+i\beta)
  =\omega_\beta\bigl(\sigma_t(b)a\bigr).
 \end{aligned}
 $$
-The third line is the cyclic move of the factor $e^{-\beta H}e^{itH}$ past $a,b$; since $e^{-\beta H}$ and $e^{itH}$ commute, the spectral projectors give the displayed rearrangement. $\square$
+The third line is the cyclic move of the factor $e^{-\beta H}e^{itH}$ past $a,b$; since $e^{-\beta H}$ and $e^{itH}$ commute, the spectral projectors give the displayed rearrangement.
 
 **Theorem (uniqueness in finite dimension).** For $M_n(\mathbb C)$ with self-adjoint $H$ and $\beta>0$, the unique state satisfying the KMS condition at $\beta$ for $\sigma_t(a)=e^{itH}ae^{-itH}$ is $\tilde\rho_\beta$.
 
@@ -61,7 +61,7 @@ The third line is the cyclic move of the factor $e^{-\beta H}e^{itH}$ past $a,b$
 $$
 e^{-\beta(E_m-E_n)}\,\omega(\widetilde\Pi_{\mathrm{id},n})=\omega(\widetilde\Pi_{\mathrm{id},m}),
 $$
-hence $p_m/p_n=e^{-\beta(E_m-E_n)}$ and the diagonal is proportional to $e^{-\beta E_m}$. Taking $a=e_t$ and the off-diagonal corner unit $b=\widetilde\Pi_{\mathrm{id},m}\widetilde\Pi_{\mathrm{id},n}$ in the boundary relation gives $(1-e^{-\beta(E_m-E_n)})\tilde\rho_{mn}=0$, so $\tilde\rho_{mn}=0$ whenever $m\ne n$. Thus $\tilde\rho$ is diagonal in the energy idempotent family with Gibbs weights, and normalization gives $\tilde\rho=\tilde\rho_\beta$. $\square$
+hence $p_m/p_n=e^{-\beta(E_m-E_n)}$ and the diagonal is proportional to $e^{-\beta E_m}$. Taking $a=e_t$ and the off-diagonal corner unit $b=\widetilde\Pi_{\mathrm{id},m}\widetilde\Pi_{\mathrm{id},n}$ in the boundary relation gives $(1-e^{-\beta(E_m-E_n)})\tilde\rho_{mn}=0$, so $\tilde\rho_{mn}=0$ whenever $m\ne n$. Thus $\tilde\rho$ is diagonal in the energy idempotent family with Gibbs weights, and normalization gives $\tilde\rho=\tilde\rho_\beta$.
 
 ## The Modular Flow
 
@@ -94,7 +94,7 @@ $$
  =2\,\mathrm{Sc}(\tilde\rho a\tilde\rho b\tilde\rho^{-1})
  =2\,\mathrm{Sc}(a\tilde\rho b)
  =2\,\mathrm{Sc}(\tilde\rho b a)
- =\omega_\tilde\rho(ba). \qquad\square
+ =\omega_\tilde\rho(ba).
 $$
 
 **Rescaling to inverse temperature $\beta$.** The flow
@@ -124,7 +124,7 @@ G_{a,b}(\tau)=G_{b,a}(\beta-\tau)
 \qquad(0\le\tau\le\beta).
 $$
 
-*Proof.* Insert $\tilde\rho_\beta=e^{-\beta H}/Z$ and use the commutation of $e^{\tau H}$ with $H$. For the first identity, cyclicity gives $G(\tau+\beta)=G(\tau)$. For the second, insert the trace and change variables. $\square$
+*Proof.* Insert $\tilde\rho_\beta=e^{-\beta H}/Z$ and use the commutation of $e^{\tau H}$ with $H$. For the first identity, cyclicity gives $G(\tau+\beta)=G(\tau)$. For the second, insert the trace and change variables.
 
 ## The Qubit Example
 

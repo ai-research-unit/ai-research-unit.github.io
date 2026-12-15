@@ -16,7 +16,7 @@
 
 **Proposition.** The left and right copies commute, $[L_X,R_Y]=0$ for all $X,Y$, and $X\mapsto L_X-R_X$ is the adjoint action of $\mathfrak{gl}_n$ on itself.
 
-*Proof.* $L_XR_Y(Z)=XZY=R_YL_X(Z)$, and $L_X-R_X$ sends $Z$ to $XZ-ZX$. $\square$
+*Proof.* $L_XR_Y(Z)=XZY=R_YL_X(Z)$, and $L_X-R_X$ sends $Z$ to $XZ-ZX$.
 
 **The two copies.** $X\mapsto L_X$ is a Lie algebra isomorphism onto its image, and $Y\mapsto-R_Y$ is one too, since $[R_Y,R_Z]=R_{[Z,Y]}$. So the pair spans $\mathfrak{gl}_n\oplus\mathfrak{gl}_n$ of dimension $2n^2$, and the diagonal is the adjoint copy.
 
@@ -28,11 +28,11 @@
 
 **Proposition.** Under the left and right copies of the principal $SU(2)$ the algebra is the external tensor product $M_n\cong V_j\boxtimes V_j$, of dimension $(2j+1)^2=n^2$.
 
-*Proof.* The left copy acts on the first factor of $M_n=\mathbb{C}^n\otimes(\mathbb{C}^n)^{*}$, the right copy on the second, and both factors are $V_j$. $\square$
+*Proof.* The left copy acts on the first factor of $M_n=\mathbb{C}^n\otimes(\mathbb{C}^n)^{*}$, the right copy on the second, and both factors are $V_j$.
 
 **The weights of the pair.** The matrix unit $E_{ab}$ carries the pair of weights $(m_a,-m_b)$: it is raised by $L$ in the first index and lowered by $R$ in the second.
 
-*Proof.* $J_zE_{ab}=m_aE_{ab}$ and $-E_{ab}J_z=-m_bE_{ab}$. $\square$
+*Proof.* $J_zE_{ab}=m_aE_{ab}$ and $-E_{ab}J_z=-m_bE_{ab}$.
 
 **The diagonal weights.** Restricting to the diagonal adds the two labels, giving $d=m_a-m_b$, the difference set of the module's weights.
 

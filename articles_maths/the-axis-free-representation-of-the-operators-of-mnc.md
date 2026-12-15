@@ -20,7 +20,7 @@ and the transpose on $B$ cannot be removed by a change of carrier basis for $n\g
 
 **Proposition.** $\operatorname{vec}(AXB)=(B^{\mathsf T}\otimes A)\operatorname{vec}X$.
 
-*Proof.* Both sides are bilinear in $X$, so it suffices to take $X=E_{kl}$. Then $AE_{kl}B=A_{\cdot k}B_{l\cdot}$ has the entry $A_{ik}B_{lj}$ at $(i,j)$, while $\operatorname{vec}E_{kl}=e_l\otimes e_k$ and $(B^{\mathsf T}\otimes A)(e_l\otimes e_k)=(B^{\mathsf T}e_l)\otimes(Ae_k)$ has the same entry. $\square$
+*Proof.* Both sides are bilinear in $X$, so it suffices to take $X=E_{kl}$. Then $AE_{kl}B=A_{\cdot k}B_{l\cdot}$ has the entry $A_{ik}B_{lj}$ at $(i,j)$, while $\operatorname{vec}E_{kl}=e_l\otimes e_k$ and $(B^{\mathsf T}\otimes A)(e_l\otimes e_k)=(B^{\mathsf T}e_l)\otimes(Ae_k)$ has the same entry.
 
 **The three cases.** $B=\mathrm I$ gives $L_A=\mathrm I\otimes A$; $A=\mathrm I$ gives $R_B=B^{\mathsf T}\otimes\mathrm I$; the general case is the product.
 
@@ -43,7 +43,7 @@ $$
 
 **Proposition.** There is no invertible $S$ with $SBS^{-1}=B^{\mathsf T}$ for all $B\in M_n$ when $n\ge2$.
 
-*Proof.* The map $B\mapsto B^{\mathsf T}$ is an anti-automorphism: $(BC)^{\mathsf T}=C^{\mathsf T}B^{\mathsf T}$, whereas an inner map is an automorphism. An anti-automorphism that is also inner would be an automorphism, and then $BC=CB$ for all $B,C$. $\square$
+*Proof.* The map $B\mapsto B^{\mathsf T}$ is an anti-automorphism: $(BC)^{\mathsf T}=C^{\mathsf T}B^{\mathsf T}$, whereas an inner map is an automorphism. An anti-automorphism that is also inner would be an automorphism, and then $BC=CB$ for all $B,C$.
 
 **The single-operator case.** For a single $B$ the transpose can be avoided exactly when $B$ is symmetric: then $B^{\mathsf T}=B$ and $R_B=\mathrm I\otimes B$. So the transpose is removable operator by operator, on the locus of symmetric parameters, and not uniformly.
 

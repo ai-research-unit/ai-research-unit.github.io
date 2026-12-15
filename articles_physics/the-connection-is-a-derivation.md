@@ -37,7 +37,7 @@ $$
 
 the Leibniz rule of the commutator, so the transport is multiplicative at first order, and since the transport over a finite path is the path-ordered exponential of first-order multiplicative steps, it is multiplicative exactly.
 
-*Proof, the converse.* Let $\phi_{t}$ be a one-parameter family of product-preserving maps with $\phi_{0}=\mathrm{id}$, and write $\phi_{t}(Q)=Q+t\,\delta Q$. Differentiating $\phi_{t}(QQ')=\phi_{t}(Q)\phi_{t}(Q')$ at $t=0$ gives $\delta(QQ')=\delta Q\,Q'+Q\,\delta Q'$, which is the defining relation of a derivation, so $\delta$ is a derivation, and by the previous section it is inner and traceless. $\square$
+*Proof, the converse.* Let $\phi_{t}$ be a one-parameter family of product-preserving maps with $\phi_{0}=\mathrm{id}$, and write $\phi_{t}(Q)=Q+t\,\delta Q$. Differentiating $\phi_{t}(QQ')=\phi_{t}(Q)\phi_{t}(Q')$ at $t=0$ gives $\delta(QQ')=\delta Q\,Q'+Q\,\delta Q'$, which is the defining relation of a derivation, so $\delta$ is a derivation, and by the previous section it is inner and traceless.
 
 **The proposition is the associated-bundle statement read backwards, and that is why it is short.** General theory says a connection on $P\times_{G}F$ is a one-form valued in $\mathfrak{g}$ acting through the representation, and here $\mathfrak{g}=\mathrm{Lie}\,\mathrm{Aut}(\mathbb{B})=\mathrm{Der}(\mathbb{B})$. The proposition's value is not that it is deep but that it is **diagnostic**: it tells you, for any one-form the corpus writes down, whether it is a connection of the algebra bundle, and the answer is a one-line test on which subspace the one-form occupies.
 

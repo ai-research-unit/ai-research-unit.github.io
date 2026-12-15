@@ -36,7 +36,7 @@ G_{a,b}(\tau+\beta)
  =2\,\mathrm{Sc}\bigl(\tilde\rho_\beta b a(\tau)\bigr),
 \end{aligned}
 $$
-where the last equality uses once more the cyclic move of $e^{-\beta H}$. The analytic continuation $\tau=t+i\beta$ gives the displayed boundary form. $\square$
+where the last equality uses once more the cyclic move of $e^{-\beta H}$. The analytic continuation $\tau=t+i\beta$ gives the displayed boundary form.
 
 **Reading.** The shift $\tau\mapsto\tau+\beta$ does not leave the fixed-order function unchanged; it moves $b$ to the opposite side of $a(\tau)$. That is the precise sense in which the correlation function lives on a circle of circumference $\beta$: the circle has a twisted boundary condition, with bosonic operators periodic and fermionic operators antiperiodic under the standard spin-statistics convention. The algebraic KMS relation is the boundary exchange.
 
@@ -90,7 +90,7 @@ Thus thermal time is the modular flow of the Gibbs state, with the dimensionless
 
 **Proposition (analytic width).** The flow $\alpha_t$ satisfies the KMS condition at $\beta$: its analytic continuation has strip width $\beta$ in the imaginary time direction. The modular flow $\sigma_s^\tilde\rho$ has strip width $1$ in $s$; the rescaling $t=\beta s$ multiplies the width by $\beta$.
 
-*Proof.* The rescaling of the strip is immediate from $\operatorname{Im}t=\beta\operatorname{Im}s$. The KMS property of $\sigma_s^\tilde\rho$ at parameter $1$ was proved in *Biquaternion Thermality*; applying $s=t/\beta$ transports it to parameter $\beta$. $\square$
+*Proof.* The rescaling of the strip is immediate from $\operatorname{Im}t=\beta\operatorname{Im}s$. The KMS property of $\sigma_s^\tilde\rho$ at parameter $1$ was proved in *Biquaternion Thermality*; applying $s=t/\beta$ transports it to parameter $\beta$.
 
 **The maximally mixed case.** If $\tilde\rho=e_t/2$, then $K=-\log(e_t/2)=(\ln2)e_t$, which is central. The modular flow is trivial:
 $$

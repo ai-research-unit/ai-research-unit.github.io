@@ -31,7 +31,7 @@ M_n\otimes M_n^{\mathrm{op}}\longrightarrow\operatorname{End}_{\mathbb{C}}(M_n),
 $$
 and both sides have complex dimension $n^4$.
 
-*Proof.* The rule is bilinear and multiplicative: $(L_AR_B)(L_CL_D)=L_{AC}R_{DB}$, and $AC\otimes DB$ is the product in $M_n\otimes M_n^{\mathrm{op}}$. Injectivity: the products $E_{ij}\otimes E_{kl}$ are linearly independent and their images are the matrix units of the index pair $((i,k),(j,l))$, which are independent. Both spaces have dimension $n^4$, so injectivity is bijectivity. $\square$
+*Proof.* The rule is bilinear and multiplicative: $(L_AR_B)(L_CL_D)=L_{AC}R_{DB}$, and $AC\otimes DB$ is the product in $M_n\otimes M_n^{\mathrm{op}}$. Injectivity: the products $E_{ij}\otimes E_{kl}$ are linearly independent and their images are the matrix units of the index pair $((i,k),(j,l))$, which are independent. Both spaces have dimension $n^4$, so injectivity is bijectivity.
 
 **The index pair.** Under the isomorphism an operator is a matrix whose rows are indexed by a pair $(i,k)$ and whose columns by a pair $(j,l)$, and $L_AR_B$ has the single entry $A_{ij}B_{lk}$ in the slot $((i,k),(j,l))$. This is the whole content of the tensor reading, and the rest of the series unpacks it.
 
@@ -47,11 +47,11 @@ are subalgebras of $\operatorname{End}(M_n)$, each of complex dimension $n^2$. T
 
 **Proposition (the intersection).** $L(M_n)\cap R(M_n)=\mathbb{C}\mathrm I$.
 
-*Proof.* If $L_A=R_B$ then $AX=XB$ for all $X$. At $X=\mathrm I$ this gives $A=B$, and then $AX=XA$ for all $X$, so $A$ is central, hence scalar. $\square$
+*Proof.* If $L_A=R_B$ then $AX=XB$ for all $X$. At $X=\mathrm I$ this gives $A=B$, and then $AX=XA$ for all $X$, so $A$ is central, hence scalar.
 
 **Proposition (the two-sided family spans).** The $n^4$ operators $T_{E_{ij},E_{kl}}$ are linearly independent, hence a basis of $\operatorname{End}(M_n)$.
 
-*Proof.* In the index pair of the previous section, $T_{E_{ij},E_{kl}}$ has the single entry $1$ in the slot $((i,k),(j,l))$ and $0$ elsewhere; these are the matrix units of the $n^2\times n^2$ operator matrix. $\square$
+*Proof.* In the index pair of the previous section, $T_{E_{ij},E_{kl}}$ has the single entry $1$ in the slot $((i,k),(j,l))$ and $0$ elsewhere; these are the matrix units of the $n^2\times n^2$ operator matrix.
 
 **The families are not closed under addition.** $L_A+L_B=L_{A+B}$ stays in the left copy, and $R_A+R_B$ in the right one, but $L_A+R_B$ is in neither unless one of the two vanishes. The one-sided families are subspaces; the two-sided family is a spanning set and not a subspace, since $T_{A,B}+T_{C,D}$ need not be a single product.
 
@@ -65,13 +65,13 @@ Then $\dim_{\mathbb{C}}\mathfrak{a}=2n^2-1$, because the two copies have dimensi
 
 **Proposition.** $\mathfrak{a}$ is not a subalgebra of $\operatorname{End}(M_n)$ for $n\ge2$.
 
-*Proof.* Suppose $L_AR_B=L_C+R_D$, that is $AXB=CX+XD$ for all $X$. The $(i,j)$ entry of $AE_{kl}B$ is $A_{ik}B_{lj}$, and that of $CE_{kl}+E_{kl}D$ is $C_{ik}\delta_{lj}+\delta_{ik}D_{lj}$. For $i\neq k$ and $l\neq j$ the second vanishes, so $A_{ik}B_{lj}=0$ for every such quadruple. If $A$ has an off-diagonal entry $A_{ik}\neq0$, then $B_{lj}=0$ for all $l\neq j$, so $B$ is diagonal. Taking $i=k$ and $l\neq j$ then gives $A_{ii}B_{lj}=D_{lj}$ for every $i$, so all $A_{ii}$ with $B_{lj}\neq0$ coincide; if $B$ has an off-diagonal entry this makes $A$ scalar. The symmetric argument with the roles exchanged gives: either $A$ or $B$ is scalar. A scalar parameter stays in $\mathfrak{a}$, since $L_{\lambda\mathrm I}R_B=\lambda R_B$. $\square$
+*Proof.* Suppose $L_AR_B=L_C+R_D$, that is $AXB=CX+XD$ for all $X$. The $(i,j)$ entry of $AE_{kl}B$ is $A_{ik}B_{lj}$, and that of $CE_{kl}+E_{kl}D$ is $C_{ik}\delta_{lj}+\delta_{ik}D_{lj}$. For $i\neq k$ and $l\neq j$ the second vanishes, so $A_{ik}B_{lj}=0$ for every such quadruple. If $A$ has an off-diagonal entry $A_{ik}\neq0$, then $B_{lj}=0$ for all $l\neq j$, so $B$ is diagonal. Taking $i=k$ and $l\neq j$ then gives $A_{ii}B_{lj}=D_{lj}$ for every $i$, so all $A_{ii}$ with $B_{lj}\neq0$ coincide; if $B$ has an off-diagonal entry this makes $A$ scalar. The symmetric argument with the roles exchanged gives: either $A$ or $B$ is scalar. A scalar parameter stays in $\mathfrak{a}$, since $L_{\lambda\mathrm I}R_B=\lambda R_B$.
 
 **The exact statement.** $T_{A,B}\in\mathfrak{a}$ if and only if $A$ or $B$ is a scalar. So the one-sided span contains exactly the degenerate products, and every genuine two-sided product, with both parameters non-scalar, lies outside it.
 
 **Proposition (the generated algebra).** The smallest subalgebra of $\operatorname{End}(M_n)$ containing $L(M_n)\cup R(M_n)$ is the whole algebra.
 
-*Proof.* It contains every product $L_AR_B=T_{A,B}$ and hence, being closed under addition, their span, which is everything by the basis theorem above. $\square$
+*Proof.* It contains every product $L_AR_B=T_{A,B}$ and hence, being closed under addition, their span, which is everything by the basis theorem above.
 
 So the three statements are different and all three are needed: the one-sided families generate the operator algebra, their linear span is a proper subspace, and the two-sided family spans the algebra without being a subspace.
 
@@ -83,7 +83,7 @@ So the three statements are different and all three are needed: the one-sided fa
 
 **Proposition (the centre).** $\operatorname{End}(M_n)$ is a full matrix algebra, so its centre is $\mathbb{C}\mathrm I$.
 
-*Proof.* The operator algebra is $M_{n^2}(\mathbb{C})$, whose centre is the scalars. $\square$
+*Proof.* The operator algebra is $M_{n^2}(\mathbb{C})$, whose centre is the scalars.
 
 **The commutant of one element.** Operators commuting with a single $L_A$ are the maps $X\mapsto CX+XA'$ with $A'$ commuting with $A$; the count is $n^2\dim C(A)$, where $C(A)$ is the centraliser of $A$ in $M_n$. At $A$ nonderogatory this is $n^3$, the value used in *The One-Sided Operators of $M_n(\mathbb{C})$*.
 
@@ -101,11 +101,11 @@ At $n=2$ the carrier $V=\mathbb{C}^2$ has dimension $2$, the algebra $M_2$ has c
 
 **Proposition.** For the Hilbert–Schmidt form, $L_A^{\dagger}=L_{A^{*}}$, $R_B^{\dagger}=R_{B^{*}}$ and $T_{A,B}^{\dagger}=T_{A^{*},B^{*}}$.
 
-*Proof.* $\langle L_AX,Y\rangle=\operatorname{tr}((AX)^{*}Y)=\operatorname{tr}(X^{*}A^{*}Y)=\langle X,L_{A^{*}}Y\rangle$. The right case is the same with the trace cycled, and the product follows from $L_AR_B$ with $L^{\dagger},R^{\dagger}$ applied in reverse order. $\square$
+*Proof.* $\langle L_AX,Y\rangle=\operatorname{tr}((AX)^{*}Y)=\operatorname{tr}(X^{*}A^{*}Y)=\langle X,L_{A^{*}}Y\rangle$. The right case is the same with the trace cycled, and the product follows from $L_AR_B$ with $L^{\dagger},R^{\dagger}$ applied in reverse order.
 
 **Proposition.** For the transposed bilinear form $\langle S,T\rangle_{\mathsf T}=\operatorname{tr}(S^{\mathsf T}T)$, the adjoints are $L_A^{\mathsf T}=L_{A^{\mathsf T}}$ and $R_B^{\mathsf T}=R_{B^{\mathsf T}}$.
 
-*Proof.* The same computation with the transpose in place of the conjugate transpose, using $\operatorname{tr}(S^{\mathsf T}T)=\operatorname{tr}(ST^{\mathsf T})$. $\square$
+*Proof.* The same computation with the transpose in place of the conjugate transpose, using $\operatorname{tr}(S^{\mathsf T}T)=\operatorname{tr}(ST^{\mathsf T})$.
 
 So the two adjoints act on the parameters and never exchange a slot. At $n=2$ the biquaternion conjugation is the transpose of the coefficient frame, and this is where the two stories meet; *The Two-Sided Operator, the Difference Family and the Adjoints of $M_n(\mathbb{C})$* treats the coincidence.
 

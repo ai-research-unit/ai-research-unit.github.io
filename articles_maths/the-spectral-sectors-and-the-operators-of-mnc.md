@@ -20,7 +20,7 @@ where $k$ is the number of parts; the regular stratum $\mu=(1,\dots,1)$ is Zaris
 
 **Proposition.** $\Delta$ is homogeneous of degree $n(n-1)$, invariant under conjugation and under the transpose, and vanishes exactly on the union of the strata with $k<n$.
 
-*Proof.* Each difference $\lambda_i-\lambda_j$ is homogeneous of degree one, and there are $n(n-1)/2$ differences, so $\Delta$ has degree $n(n-1)$. Conjugation does not change the eigenvalues, and the transpose does not either. The vanishing is the definition. $\square$
+*Proof.* Each difference $\lambda_i-\lambda_j$ is homogeneous of degree one, and there are $n(n-1)/2$ differences, so $\Delta$ has degree $n(n-1)$. Conjugation does not change the eigenvalues, and the transpose does not either. The vanishing is the definition.
 
 **The values.** The degree is $2,6,12,20$ for $n=2,3,4,5$.
 
@@ -32,7 +32,7 @@ where $k$ is the number of parts; the regular stratum $\mu=(1,\dots,1)$ is Zaris
 
 **Theorem.** The sets $S_\mu$, over the partitions of $n$, form a partition of $M_n$. Each $S_\mu$ is a locally closed, irreducible, smooth subvariety of dimension $n^2-\sum_i\mu_i^2+k$.
 
-*Proof.* The centraliser of a matrix with multiplicities $\mu$ has dimension $\sum_i\mu_i^2$ when the matrix is generic in its similarity class, so the similarity class has dimension $n^2-\sum_i\mu_i^2$. The eigenvalues are $k$ free parameters, and the stratum is the union of the classes over the eigenvalues, so the dimension is $n^2-\sum_i\mu_i^2+k$. The stratum is the image of the map (eigenvalues, frame, nilpotent part) and is smooth at the points where the frame is chosen generically. $\square$
+*Proof.* The centraliser of a matrix with multiplicities $\mu$ has dimension $\sum_i\mu_i^2$ when the matrix is generic in its similarity class, so the similarity class has dimension $n^2-\sum_i\mu_i^2$. The eigenvalues are $k$ free parameters, and the stratum is the union of the classes over the eigenvalues, so the dimension is $n^2-\sum_i\mu_i^2+k$. The stratum is the image of the map (eigenvalues, frame, nilpotent part) and is smooth at the points where the frame is chosen generically.
 
 **The table at $n=4$.**
 
@@ -54,11 +54,11 @@ where $k$ is the number of parts; the regular stratum $\mu=(1,\dots,1)$ is Zaris
 
 **Proposition.** The regular stratum $S_{(1,\dots,1)}$ is Zariski open and dense, and its complement is the hypersurface $\Delta=0$.
 
-*Proof.* The complement is the zero locus of the single polynomial $\Delta$, which is not identically zero. $\square$
+*Proof.* The complement is the zero locus of the single polynomial $\Delta$, which is not identically zero.
 
 **The frontier condition.** The closure of $S_\mu$ is the union of the strata whose partition refines $\mu$, that is, the strata obtained by splitting the parts of $\mu$.
 
-*Proof.* Coalescing eigenvalues is a closed condition, and splitting them is an open condition within the closure, so the closure contains exactly the coarsenings. $\square$
+*Proof.* Coalescing eigenvalues is a closed condition, and splitting them is an open condition within the closure, so the closure contains exactly the coarsenings.
 
 **The consequence.** The stratification is a stratification in the sense of Whitney: the closures are unions of strata and the frontier condition holds. It is not the stratification by rank, which is a different partition.
 
@@ -70,7 +70,7 @@ where $k$ is the number of parts; the regular stratum $\mu=(1,\dots,1)$ is Zaris
 
 **The one-sided family.** $L_A$ preserves the stratification only when $A$ is a scalar, and otherwise it does not map strata to strata in a controlled way: the multiplicity pattern of $AX$ is not determined by those of $A$ and $X$.
 
-*Proof.* $\operatorname{rank}(AX)\le\operatorname{rank}A$, and the eigenvalues of $AX$ are not functions of those of $A$ and $X$. The example $X=\operatorname{diag}(1,2)$, $A=\operatorname{diag}(1,\tfrac12)$ sends the regular stratum to the scalar stratum. $\square$
+*Proof.* $\operatorname{rank}(AX)\le\operatorname{rank}A$, and the eigenvalues of $AX$ are not functions of those of $A$ and $X$. The example $X=\operatorname{diag}(1,2)$, $A=\operatorname{diag}(1,\tfrac12)$ sends the regular stratum to the scalar stratum.
 
 **The two-sided family.** $T_{A,B}$ has the same freedom, with $\operatorname{rank}(AXB)\le\min(\operatorname{rank}A,\operatorname{rank}B)$ and no control over the multiplicities.
 

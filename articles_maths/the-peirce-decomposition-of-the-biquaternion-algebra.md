@@ -197,7 +197,7 @@ $$
 =\tfrac12\bigl(-i\sin\varphi\,\vec u_{\mathrm r2}+i\cos\varphi\,\vec u_{\mathrm r3}\bigr)=\tfrac12\,i\vec u_{\mathrm r3}',
 $$
 
-and the difference gives $\tfrac14\bigl[2\cos\varphi\,\vec u_{\mathrm r2}+2\sin\varphi\,\vec u_{\mathrm r3}\bigr]=\tfrac12\vec u_{\mathrm r2}'$ in the same way. $\square$
+and the difference gives $\tfrac14\bigl[2\cos\varphi\,\vec u_{\mathrm r2}+2\sin\varphi\,\vec u_{\mathrm r3}\bigr]=\tfrac12\vec u_{\mathrm r2}'$ in the same way.
 
 So the Hermitian half of the corner is canonical up to a sign of the axis $\vec u_{\mathrm r3}$, and its direction is a point of the frame circle of *The Peirce Basis of a Peirce Decomposition of the Biquaternion Algebra*, §*The Indefinite Form*: what the frame adds to the axis is exactly the phase that rotates the two halves in the transverse plane.
 

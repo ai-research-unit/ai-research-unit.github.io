@@ -22,12 +22,12 @@ $$
 
 *Proof.* The von Neumann entropy is concave, so
 $$
-S\!\left(\sum_xp_x\tilde\rho_x\right)\ge\sum_xp_xS(\tilde\rho_x). \qquad\square
+S\!\left(\sum_xp_x\tilde\rho_x\right)\ge\sum_xp_xS(\tilde\rho_x).
 $$
 
 **Proposition (purity case).** If every $\tilde\rho_x$ is pure, then $\chi=S(\tilde\rho_{\mathrm{avg}})$. If, in addition, the states are orthogonal rank-one projections, then $\chi=H(p)=-\sum_xp_x\ln p_x$.
 
-*Proof.* A pure state has $S(\tilde\rho_x)=0$; an orthogonal ensemble has average state diagonal with eigenvalues $p_x$. $\square$
+*Proof.* A pure state has $S(\tilde\rho_x)=0$; an orthogonal ensemble has average state diagonal with eigenvalues $p_x$.
 
 ## Accessible Information
 
@@ -63,7 +63,7 @@ I(X:B)
  =S(\tilde\rho_{\mathrm{avg}})-\sum_xp_xS(\tilde\rho_x)
  =\chi.
 $$
-The equality $S(\tilde\rho_B|X)=\sum_xp_xS(\tilde\rho_x)$ uses the block diagonal form of $\tilde\rho_{XB}$ in the $X$ basis. $\square$
+The equality $S(\tilde\rho_B|X)=\sum_xp_xS(\tilde\rho_x)$ uses the block diagonal form of $\tilde\rho_{XB}$ in the $X$ basis.
 
 **Equality cases.** Equality holds for an ensemble of orthogonal pure states, measured in their eigenbasis: then $p(y|x)=\delta_{xy}$ and $I(X:Y)=H(p)=\chi$. It fails in general for nonorthogonal states; the two-state example below exhibits a strict gap. The asymptotic version, in which many copies of the ensemble are available, is the Holevo–Schumacher–Westmoreland theorem and belongs to *Biquaternion Codes: Rate, Capacity and the Asymptotic Picture*. No single-copy achievability is claimed here.
 
@@ -145,14 +145,14 @@ For the measurement in a family $\{\widetilde\Pi_{\mathrm{id},j}\}$,
 $$
 I(A:Y)=S(\tilde\rho_A)-\sum_jp_jS(\tilde\rho_{A|j}),
 $$
-since the joint state of $A$ and the classical outcome is block diagonal and the entropy of the outcome cancels. Taking the maximum gives $J(A|B)\le I(A:B)$, hence $D(A|B)\ge0$; the upper bound $D\le I$ is immediate from $J\ge0$. $\square$
+since the joint state of $A$ and the classical outcome is block diagonal and the entropy of the outcome cancels. Taking the maximum gives $J(A|B)\le I(A:B)$, hence $D(A|B)\ge0$; the upper bound $D\le I$ is immediate from $J\ge0$.
 
 **Theorem (zero discord).** $D(A|B)=0$ if and only if $\tilde\rho_{AB}$ is **classical on $B$**: there is a complete Peirce family $\{\widetilde\Pi_{\mathrm{id},j}\}$ of $B$ and states $\tilde\rho_A^j$ of $A$ such that
 $$
 \tilde\rho_{AB}=\sum_jp_j\,\tilde\rho_A^j\otimes\widetilde\Pi_{\mathrm{id},j}.
 $$
 
-*Proof.* If the display holds, measuring $B$ in $\{\widetilde\Pi_{\mathrm{id},j}\}$ leaves the conditional states $\tilde\rho_A^j$ with probabilities $p_j$ and attains $J(A:B)=I(A:B)$, so $D=0$. Conversely, equality in data processing for a projective measurement forces $\tilde\rho_{AB}$ to commute with the measured projectors on $B$ and to be block diagonal in them, which is the display. $\square$
+*Proof.* If the display holds, measuring $B$ in $\{\widetilde\Pi_{\mathrm{id},j}\}$ leaves the conditional states $\tilde\rho_A^j$ with probabilities $p_j$ and attains $J(A:B)=I(A:B)$, so $D=0$. Conversely, equality in data processing for a projective measurement forces $\tilde\rho_{AB}$ to commute with the measured projectors on $B$ and to be block diagonal in them, which is the display.
 
 ### Examples
 

@@ -26,7 +26,7 @@ W_{\mathrm{cost}}\ge \frac{1}{\beta}\bigl(S(\tilde\rho)-S(\sigma)\bigr).
 $$
 In particular, erasing a maximally mixed qubit to a pure state requires at least $\beta^{-1}\ln2$.
 
-*Proof.* The free energy at $H=0$ is $F_\beta(\tilde\rho)=-\beta^{-1}S(\tilde\rho)$. The work bound is $F_\beta(\sigma)-F_\beta(\tilde\rho)=\beta^{-1}(S(\tilde\rho)-S(\sigma))$, and for $\tilde\rho=e_t/2$, $S(\tilde\rho)=\ln2$ while $S(\sigma)=0$. $\square$
+*Proof.* The free energy at $H=0$ is $F_\beta(\tilde\rho)=-\beta^{-1}S(\tilde\rho)$. The work bound is $F_\beta(\sigma)-F_\beta(\tilde\rho)=\beta^{-1}(S(\tilde\rho)-S(\sigma))$, and for $\tilde\rho=e_t/2$, $S(\tilde\rho)=\ln2$ while $S(\sigma)=0$.
 
 **Proof of the general work bound.** Model the system plus reservoir by a unitary $U$ on the joint system. The work supplied to the system is the change in total energy. The second law for the reservoir, or equivalently the nonnegativity of the relative entropy of the final reservoir state against its Gibbs state, gives
 $$

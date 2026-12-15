@@ -29,7 +29,7 @@ $$
 $$
 I_w=[0.w,\;0.w+2^{-\ell})\subseteq[0,1),
 $$
-where $0.w$ is the binary real. If $w$ is a prefix of $w'$, then $I_{w'}\subseteq I_w$. For a prefix-free set, the intervals $I_w$ are pairwise disjoint and all lie in $[0,1)$, so their total length $\sum_w2^{-\ell(w)}\le1$. Conversely, given lengths satisfying the bound, order the intervals by their left endpoints and assign the words in lexicographic order; the inequality wraps the intervals inside $[0,1)$ without overlap. $\square$
+where $0.w$ is the binary real. If $w$ is a prefix of $w'$, then $I_{w'}\subseteq I_w$. For a prefix-free set, the intervals $I_w$ are pairwise disjoint and all lie in $[0,1)$, so their total length $\sum_w2^{-\ell(w)}\le1$. Conversely, given lengths satisfying the bound, order the intervals by their left endpoints and assign the words in lexicographic order; the inequality wraps the intervals inside $[0,1)$ without overlap.
 
 ## The Source Coding Theorem
 
@@ -65,7 +65,7 @@ $$
 $$
 Then $2^{-\ell_i}\le p_i$, so $\sum_i2^{-\ell_i}\le\sum_ip_i=1$, and Kraft's converse gives a prefix code with these lengths. Also $\ell_i<\log_2(1/p_i)+1$, so
 $$
-L=\sum_ip_i\ell_i< H(p)+1. \qquad\square
+L=\sum_ip_i\ell_i< H(p)+1.
 $$
 
 **Block coding.** For $n$ i.i.d. symbols, choose the ideal block lengths
@@ -95,7 +95,7 @@ S_{\text{bits}}(\tilde\rho)=-\sum_xp_x\log_2p_x=H(p).
 $$
 For $n$ independent copies, $S_{\text{bits}}(\tilde\rho^{\otimes n})=nH(p)$, and the block coding theorem gives an optimal binary prefix code with expected length between $nH(p)$ and $nH(p)+1$ bits.
 
-*Proof.* In the Peirce basis the eigenvalues are $p_x$, and the entropy formula reduces to the Shannon entropy; additivity of the biquaternion entropy gives the $n$-copy value. Apply the source coding theorem. $\square$
+*Proof.* In the Peirce basis the eigenvalues are $p_x$, and the entropy formula reduces to the Shannon entropy; additivity of the biquaternion entropy gives the $n$-copy value. Apply the source coding theorem.
 
 **Scope warning.** The specialization is for a diagonal state and a chosen Peirce measurement. For a general non-diagonal biquaternion state, there is no unique classical probability distribution and hence no unique classical code; different Peirce bases (or more generally different POVMs) give different outcome distributions. A code for a non-commuting state requires specifying the measurement first.
 
@@ -180,7 +180,7 @@ $$
 $$
 Hence $K$ is defined up to an additive constant.
 
-*Proof.* A universal machine can simulate the other with a fixed interpreter program of constant length; the simulation overhead is constant. $\square$
+*Proof.* A universal machine can simulate the other with a fixed interpreter program of constant length; the simulation overhead is constant.
 
 **Counting bound.** There are fewer than $2^{\ell+1}$ binary programs of length at most $\ell$. Therefore the number of strings $x$ with $K(x)\le\ell$ is at most $2^{\ell+1}$. In particular, for strings of length $n$, at least one string has
 $$

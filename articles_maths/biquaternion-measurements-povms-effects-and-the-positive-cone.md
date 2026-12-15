@@ -22,7 +22,7 @@ $$
 0\le p_E(\tilde\rho)\le1.
 $$
 
-*Proof.* Both $E$ and $e_t-E$ are positive, so $2\,\mathrm{Sc}(E\tilde\rho)\ge0$ and $2\,\mathrm{Sc}((e_t-E)\tilde\rho)=2\,\mathrm{Sc}(\tilde\rho)-2\,\mathrm{Sc}(E\tilde\rho)=1-p_E(\tilde\rho)\ge0$. $\square$
+*Proof.* Both $E$ and $e_t-E$ are positive, so $2\,\mathrm{Sc}(E\tilde\rho)\ge0$ and $2\,\mathrm{Sc}((e_t-E)\tilde\rho)=2\,\mathrm{Sc}(\tilde\rho)-2\,\mathrm{Sc}(E\tilde\rho)=1-p_E(\tilde\rho)\ge0$.
 
 **Definition.** A finite **POVM** is a finite family $\{E_i\}_{i=1}^m\subset\mathbb B_\Psi$ such that
 $$
@@ -38,7 +38,7 @@ $$
 *Proof.* Positivity is the previous proposition. Summation gives
 $$
 \sum_i p_i(\tilde\rho)=2\,\mathrm{Sc}\!\left(\Bigl(\sum_iE_i\Bigr)\tilde\rho\right)
- =2\,\mathrm{Sc}(\tilde\rho)=1. \qquad\square
+ =2\,\mathrm{Sc}(\tilde\rho)=1.
 $$
 
 ## Sharp Measurements and the Rank Obstruction
@@ -58,7 +58,7 @@ $$
 $$
 \sum_{i=1}^m\operatorname{rank}E_i=\operatorname{rank}(e_t)=2.
 $$
-Each nonzero projection has rank at least one, so $m\le2$. $\square$
+Each nonzero projection has rank at least one, so $m\le2$.
 
 **Corollary.** There is no sharp three-outcome measurement in the single-qubit biquaternion algebra. A three-outcome POVM exists, but it is necessarily unsharp. This is a dimension obstruction, not a statement about the positive cone.
 
@@ -101,7 +101,7 @@ $$
 V^*P_iV=\sum_{j,k}E_j^{1/2}E_k^{1/2}\,\delta_{ji}\delta_{ik}
  =E_i^{1/2}E_i^{1/2}=E_i.
 $$
-The trace identity follows by inserting $V^*V=e_t$ on the module $S$. $\square$
+The trace identity follows by inserting $V^*V=e_t$ on the module $S$.
 
 **Dimension of the dilation.** The ancilla has dimension $m$, and the dilated algebra is
 $$
@@ -164,7 +164,7 @@ $$
 
 *Proof.* By the defining adjoint relation,
 $$
-2\,\mathrm{Sc}(\mathcal I_i(\tilde\rho))=2\,\mathrm{Sc}\bigl(\mathcal I_i^* (e_t)\,\tilde\rho\bigr)=2\,\mathrm{Sc}(E_i\tilde\rho). \qquad\square
+2\,\mathrm{Sc}(\mathcal I_i(\tilde\rho))=2\,\mathrm{Sc}\bigl(\mathcal I_i^* (e_t)\,\tilde\rho\bigr)=2\,\mathrm{Sc}(E_i\tilde\rho).
 $$
 
 ## The Effect Structure

@@ -22,7 +22,7 @@ and the identity $4\,\mathrm{Sc}(\tilde\rho_{AB}\log\tilde\rho_A)=2\,\mathrm{Sc}
 $$
 -S(AB)+S(A)+S(B).
 $$
-The left side is nonnegative by the nonnegativity of relative entropy. Therefore $S(A)+S(B)-S(AB)\ge0$. $\square$
+The left side is nonnegative by the nonnegativity of relative entropy. Therefore $S(A)+S(B)-S(AB)\ge0$.
 
 **Definition.** The **mutual information** is
 $$
@@ -43,7 +43,7 @@ Subadditivity applied to $B,C$ gives
 $$
 S(BC)\le S(B)+S(C)\ \Longrightarrow\ S(A)\le S(B)+S(AB).
 $$
-These two inequalities are equivalent to $|S(A)-S(B)|\le S(AB)$. $\square$
+These two inequalities are equivalent to $|S(A)-S(B)|\le S(AB)$.
 
 **Conditional entropy can be negative.** The conditional entropy $S(A|B)=S(AB)-S(B)$ is not nonnegative in general. For a Bell idempotent, $S(AB)=0$ and $S(B)=\ln2$, so
 $$
@@ -83,7 +83,7 @@ Subtracting the two inequalities and cancelling $S(C)$ gives
 $$
 -S(ABC)+S(AB)\ge -S(BC)+S(B),
 $$
-which rearranges to $S(ABC)+S(B)\le S(AB)+S(BC)$. The monotonicity of relative entropy used here is the finite-dimensional Lieb–Ruskai theorem, proved in the general operator-algebra chapter; in the biquaternion register it is the same theorem at $M_{2^n}(\mathbb C)$. $\square$
+which rearranges to $S(ABC)+S(B)\le S(AB)+S(BC)$. The monotonicity of relative entropy used here is the finite-dimensional Lieb–Ruskai theorem, proved in the general operator-algebra chapter; in the biquaternion register it is the same theorem at $M_{2^n}(\mathbb C)$.
 
 **Equivalent forms.**
 1. $I(A:C|B)\ge0$ for all tripartite states.
@@ -156,7 +156,7 @@ S(\tilde\rho_A)\le |\partial A|\ln2,
 $$
 with equality when every crossing bond carries one Bell idempotent.
 
-*Proof.* A Bell idempotent contributes $\ln2$ to the entropy of a block that contains exactly one endpoint, and $0$ if it contains both or neither. Since the state is a product over pairs, entropy is additive. At most $|\partial A|$ pairs cross the boundary, hence the upper bound. $\square$
+*Proof.* A Bell idempotent contributes $\ln2$ to the entropy of a block that contains exactly one endpoint, and $0$ if it contains both or neither. Since the state is a product over pairs, entropy is additive. At most $|\partial A|$ pairs cross the boundary, hence the upper bound.
 
 **The bound is not universal.** For an unrestricted state of $n$ qubits, the trivial dimension bound is
 $$

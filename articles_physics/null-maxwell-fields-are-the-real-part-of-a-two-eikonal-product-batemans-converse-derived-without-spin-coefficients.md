@@ -104,7 +104,7 @@ Everything so far is algebraic and holds pointwise. The one analytic input is th
 
 **Lemma.** If $dC=0$ then $\ker C$ is integrable.
 
-*Proof.* Let $X$, $Y$ be sections of $\ker C$, so that $i_XC=i_YC=0$. Cartan's identity gives $i_{[X,Y]}C=L_Xi_YC-i_YL_XC$, and $L_XC=i_XdC+d\,i_XC=0$ because both terms vanish. Hence $i_{[X,Y]}C=0$ and $[X,Y]$ is again a section. $\square$
+*Proof.* Let $X$, $Y$ be sections of $\ker C$, so that $i_XC=i_YC=0$. Cartan's identity gives $i_{[X,Y]}C=L_Xi_YC-i_YL_XC$, and $L_XC=i_XdC+d\,i_XC=0$ because both terms vanish. Hence $i_{[X,Y]}C=0$ and $[X,Y]$ is again a section.
 
 The lemma uses the closure exactly once, and closure is the Maxwell equation. Nothing else in the proof is analytic.
 

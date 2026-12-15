@@ -77,7 +77,7 @@ On a common eigenvector with eigenvalues $(s_1,s_2,s_3)\in\{\pm1\}^3$, one has $
 $$
 \frac14\bigl(1+t_1+t_2+t_3\bigr).
 $$
-If $\epsilon_1\epsilon_2\epsilon_3=+1$, the four possible $(t_1,t_2,t_3)$ are $(1,1,1)$ and the three permutations of $(1,-1,-1)$; the four eigenvalues are $1,0,0,0$. If $\epsilon_1\epsilon_2\epsilon_3=-1$, they are the three permutations of $(-1,1,1)$ and $(-1,-1,-1)$; the eigenvalues are $-1/2,1/2,1/2,1/2$. $\square$
+If $\epsilon_1\epsilon_2\epsilon_3=+1$, the four possible $(t_1,t_2,t_3)$ are $(1,1,1)$ and the three permutations of $(1,-1,-1)$; the four eigenvalues are $1,0,0,0$. If $\epsilon_1\epsilon_2\epsilon_3=-1$, they are the three permutations of $(-1,1,1)$ and $(-1,-1,-1)$; the eigenvalues are $-1/2,1/2,1/2,1/2$.
 
 **Corollary (the four Bell idempotents).** The four positive sign triples
 $$
@@ -125,7 +125,7 @@ $$
 
 *Proof.* Complete positivity of the partial trace follows from its Kraus form; applying it to the rank-one idempotents of a complete family shows positivity. The normalization is
 $$
-2\,\mathrm{Sc}(\tilde\rho_A)=4\,\mathrm{Sc}(\tilde\rho)=1. \qquad\square
+2\,\mathrm{Sc}(\tilde\rho_A)=4\,\mathrm{Sc}(\tilde\rho)=1.
 $$
 
 **Corner form.** For a product Peirce family $\{\widetilde\Pi_{\mathrm{id},k}\otimes\widetilde\Pi_{\mathrm{id},l}\}$, the reduction is
@@ -154,7 +154,7 @@ S(\tilde\rho_A)=h_{\mathrm{nat}}\!\left(\frac{1+\sqrt{1-C^2}}{2}\right).
 $$
 The same formula holds for $\tilde\rho_B$.
 
-*Proof.* The reduced density matrices have the same nonzero eigenvalues, and the two eigenvalues sum to $1$ with product $\det\tilde\rho_A=|\det c|^2=C^2/4$. Thus $\lambda_\pm$ are the roots of $\lambda^2-\lambda+C^2/4=0$, giving the display. $\square$
+*Proof.* The reduced density matrices have the same nonzero eigenvalues, and the two eigenvalues sum to $1$ with product $\det\tilde\rho_A=|\det c|^2=C^2/4$. Thus $\lambda_\pm$ are the roots of $\lambda^2-\lambda+C^2/4=0$, giving the display.
 
 **Proposition (entanglement is correlation).** For a pure two-qubit state $\tilde\rho_{AB}$,
 $$
@@ -164,7 +164,7 @@ S(\tilde\rho_{AB})=0.
 $$
 The mutual information is therefore twice the entropic entanglement.
 
-*Proof.* The total state is pure, so $S(AB)=0$; hence $I(A:B)=S(A)+S(B)=2S(A)$. $\square$
+*Proof.* The total state is pure, so $S(AB)=0$; hence $I(A:B)=S(A)+S(B)=2S(A)$.
 
 ## Worked Checks
 

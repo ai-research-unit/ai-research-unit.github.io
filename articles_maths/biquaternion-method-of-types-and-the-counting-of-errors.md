@@ -37,7 +37,7 @@ $$
 $$
 for all sufficiently large $n$, with the lower bound absorbing polynomial factors.
 
-*Proof.* Insert $n!$ and each $(nP(a))!$ in Stirling's form $m!=(2\pi m)^{1/2}(m/e)^m(1+O(1/m))$. The powers of $e$ and $n$ give $\exp(n\ln n-\sum nP(a)\ln(nP(a)))=e^{nH_{\mathrm{nat}}(P)}=2^{nH_2(P)}$, and the square-root factors combine into the displayed polynomial denominator. The upper bound uses $(nP(a))!\ge1$ / the elementary bound; the lower bound uses the denominator estimate. $\square$
+*Proof.* Insert $n!$ and each $(nP(a))!$ in Stirling's form $m!=(2\pi m)^{1/2}(m/e)^m(1+O(1/m))$. The powers of $e$ and $n$ give $\exp(n\ln n-\sum nP(a)\ln(nP(a)))=e^{nH_{\mathrm{nat}}(P)}=2^{nH_2(P)}$, and the square-root factors combine into the displayed polynomial denominator. The upper bound uses $(nP(a))!\ge1$ / the elementary bound; the lower bound uses the denominator estimate.
 
 ## Probability of a Type
 
@@ -62,7 +62,7 @@ $$
  =-n\left(-\sum_aP(a)\log_2P(a)+\sum_aP(a)\log_2\frac{P(a)}{Q(a)}\right)
  =-n\bigl(H(P)+D(P\|Q)\bigr).
 $$
-Multiply by the type-class size and substitute the previous theorem. $\square$
+Multiply by the type-class size and substitute the previous theorem.
 
 **Finite-$n$ Sanov bound.** For any subset $E$ of types, the union bound gives
 $$

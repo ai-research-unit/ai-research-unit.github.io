@@ -95,7 +95,7 @@ $$
 
 **The lemma.** Let $M$ be a traceless diagonal $4\times4$ matrix whose three lower entries are equal and whose first entry is different. Then the first entry is minus three times the others.
 
-*Proof.* Write $M=\operatorname{diag}(a,b,b,b)$ and impose $a+3b=0$. Then $a=-3b$, and the ratio is $a/b=-3$ for every $b\neq0$. $\square$
+*Proof.* Write $M=\operatorname{diag}(a,b,b,b)$ and impose $a+3b=0$. Then $a=-3b$, and the ratio is $a/b=-3$ for every $b\neq0$.
 
 **What the lemma explains.** The factor three is not a number imported from the potential, from the coupling, or from the trace direction's normalization. It is what tracelessness does when one line is distinguished and three are not. The case has one fermion quartet, so the mass matrix has four entries; three of them are the quark lines, which the action treats identically; the fourth is the lepton line; and the vanishing trace then fixes the lepton entry at $-3$ times the quark entries.
 

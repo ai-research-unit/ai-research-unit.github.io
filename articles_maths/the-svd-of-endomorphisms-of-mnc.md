@@ -23,14 +23,14 @@ $$
 T_{A,B}=(V_B^{\mathsf T}\otimes U_A)\,(\Sigma_B\otimes\Sigma_A)\,(U_B^{\mathsf T}\otimes V_A)^{*} .
 $$
 
-*Proof.* $B^{\mathsf T}=\overline{V_B}\Sigma_BU_B^{\mathsf T}$, and $(U_B^{\mathsf T})^{-1}=V_B^{\mathsf T}$ because $U_B$ is unitary. The outer factors are unitary, being Kronecker products of unitary matrices, and the middle factor is diagonal because both factors are. $\square$
+*Proof.* $B^{\mathsf T}=\overline{V_B}\Sigma_BU_B^{\mathsf T}$, and $(U_B^{\mathsf T})^{-1}=V_B^{\mathsf T}$ because $U_B$ is unitary. The outer factors are unitary, being Kronecker products of unitary matrices, and the middle factor is diagonal because both factors are.
 
 **Corollary.** The singular values of $T_{A,B}$ are $\sigma_i(A)\sigma_j(B)$ with multiplicity one each, and
 $$
 \operatorname{rank}T_{A,B}=\operatorname{rank}A\operatorname{rank}B,\qquad \lVert T_{A,B}\rVert_2=\lVert A\rVert_2\lVert B\rVert_2 .
 $$
 
-*Proof.* The diagonal of $\Sigma_B\otimes\Sigma_A$ consists of the products, in the order of the Kronecker product. The rank is the number of nonzero products, which is the product of the numbers of nonzero factors. $\square$
+*Proof.* The diagonal of $\Sigma_B\otimes\Sigma_A$ consists of the products, in the order of the Kronecker product. The rank is the number of nonzero products, which is the product of the numbers of nonzero factors.
 
 **The factorisation is rank one in the table.** Arrange the $n^2$ singular values as an $n\times n$ table with entry $\sigma_i(A)\sigma_j(B)$. The table has rank one as a matrix. This is the statement that the biquaternion SVD could not make: four numbers, but four numbers of the form $x_iy_j$.
 
@@ -58,7 +58,7 @@ the modulus of a product is the product of the moduli. The unitary part of the p
 
 **A vanishing factor.** $T_{A,B}=0$ exactly when $A=0$ or $B=0$.
 
-*Proof.* $T_{A,B}(E_{kl})=A_{ik}B_{lj}$ entrywise, so all these vanish for all $i,j,k,l$ only if every product $A_{ik}B_{lj}$ vanishes. If $A\neq0$ some $A_{ik}\neq0$, and then all $B_{lj}=0$. $\square$
+*Proof.* $T_{A,B}(E_{kl})=A_{ik}B_{lj}$ entrywise, so all these vanish for all $i,j,k,l$ only if every product $A_{ik}B_{lj}$ vanishes. If $A\neq0$ some $A_{ik}\neq0$, and then all $B_{lj}=0$.
 
 **The condition number.** For invertible $A,B$,
 $$
@@ -126,7 +126,7 @@ At $n=2$ with $A=B=\operatorname{diag}(2,1)$ the singular values of $T_{A,B}$ ar
 
 **Proposition.** $\operatorname{rank}T_{A,B}=\operatorname{rank}(A)\operatorname{rank}(B)$.
 
-*Proof.* $T_{A,B}=B^{\mathsf T}\otimes A$, and the rank of a Kronecker product is the product of the ranks. $\square$
+*Proof.* $T_{A,B}=B^{\mathsf T}\otimes A$, and the rank of a Kronecker product is the product of the ranks.
 
 **The reading.** The rank is the number of nonzero singular values, and it is multiplicative. A rank-one parameter gives a rank-$n$ operator, not a rank-one operator.
 

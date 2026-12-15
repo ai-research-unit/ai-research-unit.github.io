@@ -28,7 +28,7 @@ $$
 $$
 is the **unital** condition, and a channel need not be unital.
 
-*Proof.* Positivity gives $\mathcal E(\tilde\rho)\ge0$, and trace preservation gives $2\mathrm{Sc}\,\mathcal E(\tilde\rho)=2\mathrm{Sc}\,\tilde\rho=1$. $\square$
+*Proof.* Positivity gives $\mathcal E(\tilde\rho)\ge0$, and trace preservation gives $2\mathrm{Sc}\,\mathcal E(\tilde\rho)=2\mathrm{Sc}\,\tilde\rho=1$.
 
 ## Kraus Representation and the Choi Matrix
 
@@ -44,7 +44,7 @@ with $M_l\in\mathbb B$. The least number $r$ of nonzero terms is the **Kraus ran
 $$
 J(\mathcal E)=\sum_{a,b=0}^{1}\mathcal E(E_{ab})\otimes E_{ab}^{\mathrm{opp}}\in\mathbb B\otimes_{\mathbb C}\mathbb B^{\mathrm{opp}},
 $$
-where $E_{ab}$ is a matrix-unit basis in the declared matrix display of $\mathbb B\cong M_2(\mathbb C)$. Complete positivity is equivalent to $J(\mathcal E)\ge0$. A spectral resolution into mutually orthogonal rank-one Hermitian idempotents, $J(\mathcal E)=\sum_l\lambda_l\tilde P_l$, assembles the corresponding rank-one terms into the Kraus elements $M_l\in\mathbb B$. Trace preservation is the row-sum condition $\sum_l M_l^*M_l=e_t$. The converse is immediate because $\tilde Q\mapsto\sum_lM_l\tilde QM_l^*$ is a sum of conjugations and hence completely positive. $\square$
+where $E_{ab}$ is a matrix-unit basis in the declared matrix display of $\mathbb B\cong M_2(\mathbb C)$. Complete positivity is equivalent to $J(\mathcal E)\ge0$. A spectral resolution into mutually orthogonal rank-one Hermitian idempotents, $J(\mathcal E)=\sum_l\lambda_l\tilde P_l$, assembles the corresponding rank-one terms into the Kraus elements $M_l\in\mathbb B$. Trace preservation is the row-sum condition $\sum_l M_l^*M_l=e_t$. The converse is immediate because $\tilde Q\mapsto\sum_lM_l\tilde QM_l^*$ is a sum of conjugations and hence completely positive.
 
 **Proposition (Choi rank).** The Kraus rank equals $\operatorname{rank}J(\mathcal E)$. Consequently it is an invariant of the map and does not depend on the Kraus presentation.
 
@@ -65,7 +65,7 @@ In operator-algebra form, $\mathcal E$ is the compression of the embedding $\til
 $$
 V^*V=\sum_{k,l}M_k^*M_l\,\langle g_k,g_l\rangle=\sum_lM_l^*M_l=e_t,
 $$
-so $V$ is an isometry. Tracing the environment gives $\sum_lM_l\tilde QM_l^*=\mathcal E(\tilde Q)$. Minimality follows from the equality of $r$ with $\operatorname{rank}J(\mathcal E)$. $\square$
+so $V$ is an isometry. Tracing the environment gives $\sum_lM_l\tilde QM_l^*=\mathcal E(\tilde Q)$. Minimality follows from the equality of $r$ with $\operatorname{rank}J(\mathcal E)$.
 
 ## The Reversible–Irreversible Dichotomy
 
@@ -76,17 +76,17 @@ so $V$ is an isometry. Tracing the environment gives $\sum_lM_l\tilde QM_l^*=\ma
 3. $\mathcal E$ is a $*$-automorphism of $\mathbb B$;
 4. $\mathcal E$ preserves purity, spectrum and entropy for every state.
 
-*Proof.* If the Kraus rank is one, $\mathcal E(\tilde Q)=M\tilde QM^*$ and trace preservation gives $M^*M=e_t$, hence $M$ is unitary. Conversely a conjugation by a unitary has Kraus rank one. In $\mathbb B\cong M_2(\mathbb C)$ every $*$-automorphism is inner, so (2) and (3) are equivalent. The spectral statement (4) follows from the unitary conjugation, and conversely a channel that preserves all spectra must preserve the pure boundary and hence be an isometry on states, forcing a unitary conjugation. $\square$
+*Proof.* If the Kraus rank is one, $\mathcal E(\tilde Q)=M\tilde QM^*$ and trace preservation gives $M^*M=e_t$, hence $M$ is unitary. Conversely a conjugation by a unitary has Kraus rank one. In $\mathbb B\cong M_2(\mathbb C)$ every $*$-automorphism is inner, so (2) and (3) are equivalent. The spectral statement (4) follows from the unitary conjugation, and conversely a channel that preserves all spectra must preserve the pure boundary and hence be an isometry on states, forcing a unitary conjugation.
 
 **Terminology.** A channel of Kraus rank one is **reversible** or **unitary**. A channel of Kraus rank at least two is **non-unitary**. It is important not to confuse non-unitarity with linear non-invertibility: the depolarizing channel with a small parameter is an invertible linear map on the finite-dimensional vector space $\mathbb B$, but its linear inverse is not positive and is not a channel. Reversibility means invertibility by another CPTP map, not merely by a linear map.
 
 **Proposition (no inverse unless unitary).** If $\mathcal E$ has Kraus rank at least two, there is no channel $\mathcal F$ with $\mathcal F\circ\mathcal E=\mathcal E\circ\mathcal F=\mathrm{id}$.
 
-*Proof.* A composition of channels has Kraus rank at most the product of the ranks, and the identity has rank one. If both $\mathcal E$ and its inverse were channels with ranks $r,s$ and $rs=1$, then $r=s=1$, so $\mathcal E$ is unitary. $\square$
+*Proof.* A composition of channels has Kraus rank at most the product of the ranks, and the identity has rank one. If both $\mathcal E$ and its inverse were channels with ranks $r,s$ and $rs=1$, then $r=s=1$, so $\mathcal E$ is unitary.
 
 **Proposition (entropy and purity).** A non-unitary channel need not decrease purity or increase entropy on every individual state; the robust monotone is the relative entropy of *Biquaternion Information Theory*, which is nonincreasing under every channel. If a channel is unital, the von Neumann entropy is nondecreasing on every state. For non-unital channels the entropy can move in either direction.
 
-*Proof.* The relative-entropy statement is the data-processing theorem of the lead article. For unital channels, $S(\mathcal E(\tilde\rho))\ge S(\tilde\rho)$ follows from the data-processing inequality applied to $\tilde\rho$ and the maximally mixed state, since $S(\tilde\rho\|e_t/2)=\ln2-S(\tilde\rho)$. For non-unital channels the reset example below increases the entropy at one state and decreases it at another. $\square$
+*Proof.* The relative-entropy statement is the data-processing theorem of the lead article. For unital channels, $S(\mathcal E(\tilde\rho))\ge S(\tilde\rho)$ follows from the data-processing inequality applied to $\tilde\rho$ and the maximally mixed state, since $S(\tilde\rho\|e_t/2)=\ln2-S(\tilde\rho)$. For non-unital channels the reset example below increases the entropy at one state and decreases it at another.
 
 **Proposition (mixed-unitary channels).** A convex mixture of unitary channels is a channel, called **mixed-unitary**. Not every channel is of this form. In dimension two the general channel may have non-unitary extremal Kraus maps.
 

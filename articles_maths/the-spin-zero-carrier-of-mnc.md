@@ -16,23 +16,23 @@
 
 **Proposition.** $V_0=\mathbb{C}\mathrm I$, and it is the fixed space of the principal copy.
 
-*Proof.* The scalars are fixed by every conjugation. Conversely an element fixed by the whole copy commutes with the generators $J_x,J_y,J_z$, which generate $M_n$ as an algebra, hence is central, hence is a scalar. $\square$
+*Proof.* The scalars are fixed by every conjugation. Conversely an element fixed by the whole copy commutes with the generators $J_x,J_y,J_z$, which generate $M_n$ as an algebra, hence is central, hence is a scalar.
 
 **The dimension.** $\dim V_0=1$ at every $n$.
 
 **The Casimir.** The operator $-\sum_i\operatorname{ad}_{J_i}^2$ (the $J_i$ anti-Hermitian) vanishes on $V_0$ and has the eigenvalue $k(k+1)$ on $V_k$; since $k(k+1)=0$ only for $k=0$, the zero eigenspace is exactly $V_0$.
 
-*Proof.* $\operatorname{ad}_{J_i}$ annihilates the scalars, and $k\mapsto k(k+1)$ is injective on the nonnegative integers. $\square$
+*Proof.* $\operatorname{ad}_{J_i}$ annihilates the scalars, and $k\mapsto k(k+1)$ is injective on the nonnegative integers.
 
 **The projection.** The orthogonal projection onto $V_0$ for the Hilbert–Schmidt form is $X\mapsto\frac{\operatorname{tr}X}{n}\mathrm I$.
 
-*Proof.* $\langle X,\mathrm I\rangle=\operatorname{tr}X$ and $\lVert\mathrm I\rVert^2=n$. $\square$
+*Proof.* $\langle X,\mathrm I\rangle=\operatorname{tr}X$ and $\lVert\mathrm I\rVert^2=n$.
 
 ## Why There Is Exactly One
 
 **Theorem.** The invariant lines of $M_n$ under the principal copy form a single point of the projective space, the line $\mathbb{C}\mathrm I$.
 
-*Proof.* An invariant line lies in some carrier. The carriers are $V_0,\dots,V_{n-1}$, with $V_0$ one-dimensional and the others of dimension $2k+1\ge3$. A line inside $V_k$ with $k\ge1$ would be a one-dimensional submodule of an irreducible module of dimension at least three, which is impossible. So the line is $V_0$. $\square$
+*Proof.* An invariant line lies in some carrier. The carriers are $V_0,\dots,V_{n-1}$, with $V_0$ one-dimensional and the others of dimension $2k+1\ge3$. A line inside $V_k$ with $k\ge1$ would be a one-dimensional submodule of an irreducible module of dimension at least three, which is impossible. So the line is $V_0$.
 
 **The centre argument.** The same conclusion follows from the centre: two invariant lines would give an invariant plane, hence two independent central elements, contradicting $\dim Z(M_n)=1$.
 
@@ -42,7 +42,7 @@
 
 **Proposition.** $\mathfrak{sl}_n=\bigoplus_{k=1}^{n-1}V_k$ and $M_n=\mathfrak{sl}_n\oplus V_0$ as modules.
 
-*Proof.* $\mathfrak{sl}_n$ is the kernel of the trace, the scalars are its orthogonal complement for the Hilbert–Schmidt form, and the traceless part is the sum of the carriers with $k\ge1$. $\square$
+*Proof.* $\mathfrak{sl}_n$ is the kernel of the trace, the scalars are its orthogonal complement for the Hilbert–Schmidt form, and the traceless part is the sum of the carriers with $k\ge1$.
 
 **The dimension check.** $n^2-1=\sum_{k=1}^{n-1}(2k+1)$, both sides equal to $(n-1)(n+1)$.
 

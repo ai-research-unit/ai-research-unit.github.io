@@ -24,7 +24,7 @@ and no norm is needed; the norm enters only when the sectors are read over a rea
 
 **The second predicate.** The discriminant $\Delta$ is a polynomial of degree $n(n-1)$ in the entries, and it vanishes exactly on the matrices with a repeated eigenvalue.
 
-*Proof.* $\Delta$ is a symmetric polynomial in the eigenvalues, hence a polynomial in the coefficients of the characteristic polynomial, hence in the entries. It vanishes exactly when two eigenvalues coincide. $\square$
+*Proof.* $\Delta$ is a symmetric polynomial in the eigenvalues, hence a polynomial in the coefficients of the characteristic polynomial, hence in the entries. It vanishes exactly when two eigenvalues coincide.
 
 **The four sectors.**
 $$
@@ -40,7 +40,7 @@ $$
 
 **Proposition.** $\Sigma_{11}$ is open and dense of complex dimension $n^2$; $\Sigma_{01}$ and $\Sigma_{10}$ have dimension $n^2-1$; $\Sigma_{00}$ has dimension $n^2-2$.
 
-*Proof.* $\Sigma_{11}$ is the complement of the union of the two hypersurfaces $\{\det=0\}$ and $\{\Delta=0\}$, both of which have empty interior, so it is open and dense with the dimension of the ambient space. The two hypersurfaces are distinct, since $\Delta$ vanishes at $\operatorname{diag}(1,1,2,\dots)$ where $\det\neq0$, so each has dimension $n^2-1$ minus its own intersection with the other. Two distinct irreducible hypersurfaces meet in codimension two at a generic point of their intersection, so $\Sigma_{00}$ has dimension $n^2-2$. $\square$
+*Proof.* $\Sigma_{11}$ is the complement of the union of the two hypersurfaces $\{\det=0\}$ and $\{\Delta=0\}$, both of which have empty interior, so it is open and dense with the dimension of the ambient space. The two hypersurfaces are distinct, since $\Delta$ vanishes at $\operatorname{diag}(1,1,2,\dots)$ where $\det\neq0$, so each has dimension $n^2-1$ minus its own intersection with the other. Two distinct irreducible hypersurfaces meet in codimension two at a generic point of their intersection, so $\Sigma_{00}$ has dimension $n^2-2$.
 
 **The table.**
 
@@ -71,13 +71,13 @@ $$
 
 **The closures.** $\overline{\Sigma_{11}}=M_n$; $\overline{\Sigma_{01}}=\Sigma_{01}\cup\Sigma_{00}$; $\overline{\Sigma_{10}}=\Sigma_{10}\cup\Sigma_{00}$; $\overline{\Sigma_{00}}=\Sigma_{00}$.
 
-*Proof.* $\Sigma_{11}$ is dense. The closure of a punctured hypersurface adds the hypersurface itself, hence adds the points where the other predicate also fails. $\Sigma_{00}$ is closed. $\square$
+*Proof.* $\Sigma_{11}$ is dense. The closure of a punctured hypersurface adds the hypersurface itself, hence adds the points where the other predicate also fails. $\Sigma_{00}$ is closed.
 
 ## The Operators on the Sectors
 
 **The inner automorphisms.** $T_{g,g^{-1}}(X)=gXg^{-1}$ preserves $\det$ and $\Delta$ exactly, so it preserves each of the four sectors.
 
-*Proof.* $\det(gXg^{-1})=\det X$ and the eigenvalues, hence $\Delta$, are unchanged by conjugation. $\square$
+*Proof.* $\det(gXg^{-1})=\det X$ and the eigenvalues, hence $\Delta$, are unchanged by conjugation.
 
 **The transpose.** $F(X)=X^{\mathsf T}$ preserves $\det$ and $\Delta$, so it preserves each sector as a set.
 

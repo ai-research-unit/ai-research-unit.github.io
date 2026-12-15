@@ -82,7 +82,7 @@ $$
 \frac{\delta\mathcal E_{\mathrm{gr}}}{\delta\rho}=Q,
 $$
 
-with $Q=-\frac{\Delta_\Phi\varrho}{8\pi^{2}m\varrho}$ and the sign fixed by the minus the term carries in $\mathcal L_{\mathrm{fl}}$. *Proof.* Varying the integrand and integrating by parts once leaves $\int\delta\rho\bigl[-2\Delta_\Phi\rho/\rho+(\vec\nabla_\Phi\rho)^{2}/\rho^{2}\bigr]$, and with $\varrho^{2}=\rho$ that bracket is $-4\Delta_\Phi\varrho/\varrho$, so the variation is $-\frac{4}{32\pi^{2}m}\frac{\Delta_\Phi\varrho}{\varrho}=Q$. $\blacksquare$
+with $Q=-\frac{\Delta_\Phi\varrho}{8\pi^{2}m\varrho}$ and the sign fixed by the minus the term carries in $\mathcal L_{\mathrm{fl}}$. *Proof.* Varying the integrand and integrating by parts once leaves $\int\delta\rho\bigl[-2\Delta_\Phi\rho/\rho+(\vec\nabla_\Phi\rho)^{2}/\rho^{2}\bigr]$, and with $\varrho^{2}=\rho$ that bracket is $-4\Delta_\Phi\varrho/\varrho$, so the variation is $-\frac{4}{32\pi^{2}m}\frac{\Delta_\Phi\varrho}{\varrho}=Q$.
 
 **Three readings follow, and none of them is a restatement.**
 

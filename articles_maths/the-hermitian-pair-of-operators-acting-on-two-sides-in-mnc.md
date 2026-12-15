@@ -20,11 +20,11 @@ and it is positive semidefinite exactly when $A$ and $B$ are both positive semid
 
 **Proposition.** $T_{A,B}^{\dagger}=T_{A^{*},B^{*}}$ and $T_{A,B}^{\mathsf T}=T_{A^{\mathsf T},B^{\mathsf T}}$.
 
-*Proof.* $\langle T_{A,B}X,Y\rangle=\operatorname{tr}((AXB)^{*}Y)=\operatorname{tr}(B^{*}X^{*}A^{*}Y)=\operatorname{tr}(X^{*}A^{*}YB^{*})=\langle X,T_{A^{*},B^{*}}Y\rangle$. The bilinear case is the same computation with the transpose in place of the conjugate transpose. $\square$
+*Proof.* $\langle T_{A,B}X,Y\rangle=\operatorname{tr}((AXB)^{*}Y)=\operatorname{tr}(B^{*}X^{*}A^{*}Y)=\operatorname{tr}(X^{*}A^{*}YB^{*})=\langle X,T_{A^{*},B^{*}}Y\rangle$. The bilinear case is the same computation with the transpose in place of the conjugate transpose.
 
 **The self-adjointness criterion.** $T_{A,B}$ is self-adjoint if and only if there are Hermitian $H,K$ and a nonzero scalar $\mu$ with $A=\mu H$ and $B=\mu^{-1}K$.
 
-*Proof.* $T_{A,B}=T_{A^{*},B^{*}}$ and $T_{C,D}=T_{A,B}$ force $(C,D)=(\lambda A,\lambda^{-1}B)$. So self-adjointness means $A^{*}=\lambda A$ and $B^{*}=\lambda^{-1}B$. Taking adjoints of the first gives $A=\lvert\lambda\rvert^{2}A$, hence $\lvert\lambda\rvert=1$ for $A\neq0$, and then $\lambda=\bar\mu/\mu$ for a unit $\mu$, so $\mu A$ is Hermitian. Conversely a Hermitian pair scaled by reciprocal scalars satisfies both equations. $\square$
+*Proof.* $T_{A,B}=T_{A^{*},B^{*}}$ and $T_{C,D}=T_{A,B}$ force $(C,D)=(\lambda A,\lambda^{-1}B)$. So self-adjointness means $A^{*}=\lambda A$ and $B^{*}=\lambda^{-1}B$. Taking adjoints of the first gives $A=\lvert\lambda\rvert^{2}A$, hence $\lvert\lambda\rvert=1$ for $A\neq0$, and then $\lambda=\bar\mu/\mu$ for a unit $\mu$, so $\mu A$ is Hermitian. Conversely a Hermitian pair scaled by reciprocal scalars satisfies both equations.
 
 **The warning.** "Both parameters Hermitian" is the representative with $\mu=1$ and is not the general condition: $T_{i\mathrm I,iB}$ with $B$ skew-Hermitian is self-adjoint and neither parameter is Hermitian.
 
@@ -34,13 +34,13 @@ and it is positive semidefinite exactly when $A$ and $B$ are both positive semid
 
 **Proposition.** Let $A,B$ be Hermitian. Then $T_{A,B}$ is self-adjoint and its spectrum is $\{\lambda_i(A)\lambda_j(B)\}$.
 
-*Proof.* In the frame, $T_{A,B}=B^{\mathsf T}\otimes A=\bar B\otimes A$, a Kronecker product of Hermitian factors up to the entrywise conjugation, which preserves the spectrum. The spectrum of a Kronecker product is the set of pairwise products. $\square$
+*Proof.* In the frame, $T_{A,B}=B^{\mathsf T}\otimes A=\bar B\otimes A$, a Kronecker product of Hermitian factors up to the entrywise conjugation, which preserves the spectrum. The spectrum of a Kronecker product is the set of pairwise products.
 
 **The consequence for positivity.** $T_{A,B}\ge0$ if and only if all products $\lambda_i(A)\lambda_j(B)$ are nonnegative, that is if and only if $A$ and $B$ are both positive semidefinite or both negative semidefinite.
 
 **The rank.** $\operatorname{rank}T_{A,B}=(\operatorname{rank}A)(\operatorname{rank}B)$ and the kernel has dimension $n^2-(\operatorname{rank}A)(\operatorname{rank}B)$.
 
-*Proof.* The rank of a Kronecker product is the product of the ranks. $\square$
+*Proof.* The rank of a Kronecker product is the product of the ranks.
 
 **The extreme case.** A rank-one Hermitian $A$ gives $\operatorname{rank}T_{A,A}=1$: the operator is $X\mapsto(AXA)$ and its image is spanned by the rank-one matrix $A$ itself.
 
@@ -50,7 +50,7 @@ and it is positive semidefinite exactly when $A$ and $B$ are both positive semid
 
 **The singular values.** The singular values of $T_{A,B}$ are $\sigma_i(A)\sigma_j(B)$, with no assumption on $A$ or $B$.
 
-*Proof.* $T_{A,B}^{*}T_{A,B}=T_{A^{*}A,BB^{*}}$ is a Kronecker product of positive factors, whose eigenvalues are the pairwise products of $\sigma_i(A)^2$ and $\sigma_j(B)^2$. $\square$
+*Proof.* $T_{A,B}^{*}T_{A,B}=T_{A^{*}A,BB^{*}}$ is a Kronecker product of positive factors, whose eigenvalues are the pairwise products of $\sigma_i(A)^2$ and $\sigma_j(B)^2$.
 
 **The comparison.** For a Hermitian pair the singular values are the absolute values of the eigenvalues, which are $\lvert\lambda_i(A)\lambda_j(B)\rvert=\sigma_i(A)\sigma_j(B)$. The two statements agree, as they must.
 
@@ -58,7 +58,7 @@ and it is positive semidefinite exactly when $A$ and $B$ are both positive semid
 
 **The modulus.** $\lvert T_{A,B}\rvert=T_{\lvert A\rvert,\lvert B^{*}\rvert}$.
 
-*Proof.* $T^{*}T=T_{A^{*}A,BB^{*}}$, so $\lvert T\rvert$ is the positive square root of $\lvert A\rvert^{2}\otimes(\lvert B^{*}\rvert^{2})^{\mathsf T}$, which is $\lvert A\rvert\otimes(\lvert B^{*}\rvert)^{\mathsf T}=T_{\lvert A\rvert,\lvert B^{*}\rvert}$. $\square$
+*Proof.* $T^{*}T=T_{A^{*}A,BB^{*}}$, so $\lvert T\rvert$ is the positive square root of $\lvert A\rvert^{2}\otimes(\lvert B^{*}\rvert^{2})^{\mathsf T}$, which is $\lvert A\rvert\otimes(\lvert B^{*}\rvert)^{\mathsf T}=T_{\lvert A\rvert,\lvert B^{*}\rvert}$.
 
 **The polar decomposition.** $T_{A,B}=T_{U_A,V_B}\lvert T_{A,B}\rvert$ with $A=U_A\lvert A\rvert$ and $B=\lvert B\rvert V_B$, and it is unique exactly when both parameters are invertible.
 
@@ -66,7 +66,7 @@ and it is positive semidefinite exactly when $A$ and $B$ are both positive semid
 
 **Proposition.** For nonzero $A,B$ the product $T_{A,B}$ is normal exactly when $A$ and $B$ are normal.
 
-*Proof.* $T^{*}T=T_{A^{*}A,BB^{*}}$ and $TT^{*}=T_{AA^{*},B^{*}B}$; equality forces $A^{*}A=\lambda AA^{*}$ and $BB^{*}=\lambda^{-1}B^{*}B$. Comparing traces gives $\lvert\lambda\rvert=1$, taking adjoints gives $\lambda$ real, so $\lambda=\pm1$; the value $-1$ forces $\operatorname{tr}(A^{*}A)=0$, hence $A=0$. So for nonzero parameters $\lambda=1$, which is normality of both. $\square$
+*Proof.* $T^{*}T=T_{A^{*}A,BB^{*}}$ and $TT^{*}=T_{AA^{*},B^{*}B}$; equality forces $A^{*}A=\lambda AA^{*}$ and $BB^{*}=\lambda^{-1}B^{*}B$. Comparing traces gives $\lvert\lambda\rvert=1$, taking adjoints gives $\lambda$ real, so $\lambda=\pm1$; the value $-1$ forces $\operatorname{tr}(A^{*}A)=0$, hence $A=0$. So for nonzero parameters $\lambda=1$, which is normality of both.
 
 **The unitary products.** $T_{U,V}$ is unitary exactly when $U,V$ are unitary, and then it is an isometry of the carrier.
 
@@ -87,7 +87,7 @@ $$
 \Theta T_{A,B}\Theta=T_{B^{*},A^{*}},\qquad \Theta\lvert T_{A,B}\rvert\Theta=\lvert T_{B,A}\rvert .
 $$
 
-*Proof.* $\Theta T_{A,B}\Theta(X)=(AX^{*}B)^{*}=B^{*}XA^{*}$. $\square$
+*Proof.* $\Theta T_{A,B}\Theta(X)=(AX^{*}B)^{*}=B^{*}XA^{*}$.
 
 **The fixed products.** $T_{A,B}$ is fixed by conjugation with $\Theta$ exactly when $B$ is a scalar multiple of $A^{*}$, which is the self-adjointness locus up to the scalar ambiguity.
 
@@ -113,7 +113,7 @@ For Hermitian $A,B$ the spectrum of $T_{A,B}$ matched the pairwise products of t
 
 **Proposition.** Every positive operator on the Hilbert space $M_n$ is in the two-sided family: it is a sum of rank-one operators $P_X$, where $P_X(Y)=\operatorname{tr}(X^{*}Y)X$ and $P_X=T_{uu^{*},vv^{*}}$ for $X=uv^{*}$.
 
-*Proof.* $T_{uu^{*},vv^{*}}(Y)=uu^{*}Yvv^{*}=u\,(v^{*}Yu)\,v^{*}=\langle uv^{*},Y\rangle\,uv^{*}=P_X(Y)$. A positive operator is a sum of rank-one positive ones, and each is a two-sided product with positive semidefinite parameters. $\square$
+*Proof.* $T_{uu^{*},vv^{*}}(Y)=uu^{*}Yvv^{*}=u\,(v^{*}Yu)\,v^{*}=\langle uv^{*},Y\rangle\,uv^{*}=P_X(Y)$. A positive operator is a sum of rank-one positive ones, and each is a two-sided product with positive semidefinite parameters.
 
 **The extreme rays.** The extreme rays are the $P_X$ with $X$ of rank one, parametrised by pairs of rays $(u,v)$ and realised as $T_{uu^{*},vv^{*}}$. The $n^2$ matrix-unit rays $P_{E_{ij}}=T_{E_{ii},E_{jj}}$ are the coordinate members of the family.
 

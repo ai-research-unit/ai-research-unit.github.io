@@ -1,6 +1,5 @@
 # __The Charge Theorem: The Sextet Cannot Be Recomposed Into the Weak Pair__
 
-
 ----> <a href="../articles_physics_simplified/the-charge-theorem-the-sextet-cannot-be-recomposed-into-the-weak-pair_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
@@ -65,7 +64,7 @@ $$
 **Substituting,**
 
 $$
-Q(\Xi)=\tfrac23\cdot3k=2k\in2\mathbb Z . \qquad\square
+Q(\Xi)=\tfrac23\cdot3k=2k\in2\mathbb Z .
 $$
 
 **Read the theorem.** The smallest non-zero charges available to a singlet built from sextets are $\pm2$, $\pm4$, and so on. The charge $\pm1$ is not merely difficult to reach; it is not in the arithmetic.

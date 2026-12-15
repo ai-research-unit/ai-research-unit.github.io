@@ -16,7 +16,7 @@
 
 **Proposition.** The image of $-\mathrm I$ in the principal copy is $(-1)^{n-1}\mathrm I$. It is $+\mathrm I$ for odd $n$ and $-\mathrm I$ for even $n$.
 
-*Proof.* $-\mathrm I=\exp(2\pi iJ_z)$ in $SU(2)$, and on $\operatorname{Sym}^{n-1}$ the element $J_z$ has eigenvalues $j,j-1,\dots,-j$, so the exponential acts by $\exp(2\pi i m)$ on the weight $m$. Every weight is a half-integer, so each exponential is $\pm1$, and the product of the signs is $(-1)^{2j}=(-1)^{n-1}$. $\square$
+*Proof.* $-\mathrm I=\exp(2\pi iJ_z)$ in $SU(2)$, and on $\operatorname{Sym}^{n-1}$ the element $J_z$ has eigenvalues $j,j-1,\dots,-j$, so the exponential acts by $\exp(2\pi i m)$ on the weight $m$. Every weight is a half-integer, so each exponential is $\pm1$, and the product of the signs is $(-1)^{2j}=(-1)^{n-1}$.
 
 **The consequence for the group.** For odd $n$ the copy is a quotient of $SU(2)$ by $\{\pm\mathrm I\}$, hence is $SO(3)$, and the module is a representation of $SO(3)$: it is tensorial.
 

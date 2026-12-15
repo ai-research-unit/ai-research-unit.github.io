@@ -57,7 +57,7 @@ The qualifiers are not decoration. The origin is nilpotent and idempotent at onc
 
 1. If $(\digamma_{\mathrm{ptc}}\tilde Q)^2=0$ then $p(X)=X^2$, so $2\digamma_{\mathrm{ptc}}Q_t=0$ and $\digamma_{\mathrm{ptc}}^2N=0$. Since $\digamma_{\mathrm{ptc}}\neq0$, $Q_t=0$ and $N=0$, and then $B^2=N-Q_t^2=0$.
 2. If $(\digamma_{\mathrm{ptc}}\tilde Q)^2=\digamma_{\mathrm{ptc}}\tilde Q$ and $\digamma_{\mathrm{ptc}}\tilde Q\neq e_t$ then $p(X)=X(X-1)$, so $2\digamma_{\mathrm{ptc}}Q_t=1$ and $\digamma_{\mathrm{ptc}}^2N=0$. Hence $Q_t=1/(2\digamma_{\mathrm{ptc}})$, $N=0$ and $B^2=-Q_t^2=-1/(4\digamma_{\mathrm{ptc}}^2)$. The excluded case $\digamma_{\mathrm{ptc}}\tilde Q=e_t$ is the scalar one, treated in item 3 with $\digamma_{\mathrm{ptc}}=1$.
-3. If $(\digamma_{\mathrm{ptc}}\tilde Q-e_t)^2=0$ then $p(X)=(X-1)^2$, so $2\digamma_{\mathrm{ptc}}Q_t=2$ and $\digamma_{\mathrm{ptc}}^2N=1$. Hence $Q_t=1/\digamma_{\mathrm{ptc}}$ and $N=1/\digamma_{\mathrm{ptc}}^2=Q_t^2$, so $B^2=N-Q_t^2=0$. The case $\digamma_{\mathrm{ptc}}\tilde Q=e_t$ is included, at $\digamma_{\mathrm{ptc}}=1$. $\square$
+3. If $(\digamma_{\mathrm{ptc}}\tilde Q-e_t)^2=0$ then $p(X)=(X-1)^2$, so $2\digamma_{\mathrm{ptc}}Q_t=2$ and $\digamma_{\mathrm{ptc}}^2N=1$. Hence $Q_t=1/\digamma_{\mathrm{ptc}}$ and $N=1/\digamma_{\mathrm{ptc}}^2=Q_t^2$, so $B^2=N-Q_t^2=0$. The case $\digamma_{\mathrm{ptc}}\tilde Q=e_t$ is included, at $\digamma_{\mathrm{ptc}}=1$.
 
 The lemma is one-directional and that is all the classification needs: a shape at some potency forces the element into one of the two cones. The converse, that every element of the cones reaches a shape, is the normal-form computation of the next section.
 
@@ -94,7 +94,7 @@ $$
 
 because $N=0$. Its scalar part is $\tfrac12$, so it is neither $0$ nor $e_t$: a non-trivial idempotent. Hence $\tilde Q=\digamma_{\mathrm{scl}}\tilde\Pi_{\mathrm{id}}$ with $\digamma_{\mathrm{scl}}=2Q_t$; and it is the only coefficient, because a second one would produce a second potency, against item 2 of the lemma at $\digamma_{\mathrm{ptc}}=1/(2Q_t)$.
 
-**$\Sigma_{11}$.** There $N\neq0$ and $B^2\neq0$. By the lemma no multiple is nilpotent, a non-trivial idempotent or unipotent, so the element has no potency and is apotent. Conversely an apotent element cannot lie in any of the other three sectors, each of which has just been shown to produce a potency; so the apotent set is exactly $\Sigma_{11}$. $\square$
+**$\Sigma_{11}$.** There $N\neq0$ and $B^2\neq0$. By the lemma no multiple is nilpotent, a non-trivial idempotent or unipotent, so the element has no potency and is apotent. Conversely an apotent element cannot lie in any of the other three sectors, each of which has just been shown to produce a potency; so the apotent set is exactly $\Sigma_{11}$.
 
 The theorem is the four-way form of the dichotomy $\mathbb{B}=(\mathcal N\cup\mathcal S)\sqcup\Sigma_{11}$: the union of the two cones is the potent set, and inside it the two conditions separate the three shapes.
 
@@ -123,7 +123,7 @@ $$
 \mathbb{B}=\{\text{apotent}\}\ \sqcup\ \{\text{scaled idempotent}\}\ \sqcup\ \{\text{scaled unipotent}\}\ \sqcup\ \{\text{nilpotent}\}.
 $$
 
-*Proof.* The four sectors are disjoint by definition: each element has one truth value for $N\neq0$ and one for $B^2\neq0$, and the four combinations are the four sectors, so no element is in two of them. The classification identifies each sector with one class, and a bijection between two partitions preserves disjointness and cover; hence the four classes are disjoint and their union is $\mathbb{B}$. The definitions alone would allow a collision only at the trivial shapes, and the identification removes it: the trivial idempotent $e_t$ has $N=1$ and $B^2=0$, so it is in $\Sigma_{10}$, not in the scaled idempotent class; and $\digamma_{\mathrm{scl}}\tilde\Pi_{\mathrm{id}}$ with $\digamma_{\mathrm{scl}}\neq0$ and $\tilde\Pi_{\mathrm{id}}$ non-trivial is never $0$, so the origin stays in the nilpotent class alone. $\square$
+*Proof.* The four sectors are disjoint by definition: each element has one truth value for $N\neq0$ and one for $B^2\neq0$, and the four combinations are the four sectors, so no element is in two of them. The classification identifies each sector with one class, and a bijection between two partitions preserves disjointness and cover; hence the four classes are disjoint and their union is $\mathbb{B}$. The definitions alone would allow a collision only at the trivial shapes, and the identification removes it: the trivial idempotent $e_t$ has $N=1$ and $B^2=0$, so it is in $\Sigma_{10}$, not in the scaled idempotent class; and $\digamma_{\mathrm{scl}}\tilde\Pi_{\mathrm{id}}$ with $\digamma_{\mathrm{scl}}\neq0$ and $\tilde\Pi_{\mathrm{id}}$ non-trivial is never $0$, so the origin stays in the nilpotent class alone.
 
 ## The Overlap of the Raw Shapes
 

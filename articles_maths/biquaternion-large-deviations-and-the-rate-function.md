@@ -69,7 +69,7 @@ $$
 $$
 \frac{n!}{\prod_a(nq(a))!}.
 $$
-By Stirling's formula this is $\exp(nH(q)+o(n))$, where $H(q)=-\sum_aq(a)\ln q(a)$. The probability of any sequence of type $q$ is $\prod_a p(a)^{nq(a)}=\exp(-nD(q\|p)-nH(q))$. Multiplying by the size of the type class gives $\exp(-nD(q\|p)+o(n))$; the general statement follows by summing over the types in $G$ and using the smoothness of $D(\cdot\|p)$ on the simplex. $\square$
+By Stirling's formula this is $\exp(nH(q)+o(n))$, where $H(q)=-\sum_aq(a)\ln q(a)$. The probability of any sequence of type $q$ is $\prod_a p(a)^{nq(a)}=\exp(-nD(q\|p)-nH(q))$. Multiplying by the size of the type class gives $\exp(-nD(q\|p)+o(n))$; the general statement follows by summing over the types in $G$ and using the smoothness of $D(\cdot\|p)$ on the simplex.
 
 **The rate is nonnegative.** By Gibbs' inequality, $D(q\|p)\ge0$ with equality iff $q=p$. Thus the typical type has rate zero and all other types have exponentially small probability.
 
@@ -87,7 +87,7 @@ $$
 D(q\|p)=\sum_aq(a)\ln\frac{q(a)}{2\,\mathrm{Sc}(E_a\tilde\rho)}.
 $$
 
-*Proof.* This is Sanov's theorem applied to the finite alphabet of outcomes. $\square$
+*Proof.* This is Sanov's theorem applied to the finite alphabet of outcomes.
 
 **Proposition (diagonal case and relative entropy).** Suppose $\tilde\rho$ is diagonal in a Peirce basis, $\tilde\rho=\sum_a p_a\widetilde\Pi_{\mathrm{id},a}$ with $p_a=2\,\mathrm{Sc}(\widetilde\Pi_{\mathrm{id},a}\tilde\rho)$, and let
 $$
@@ -99,7 +99,7 @@ S(\sigma_q\|\tilde\rho)=\sum_aq(a)\ln\frac{q(a)}{p_a}=D(q\|p).
 $$
 Thus for a diagonal state and a projective Peirce measurement, the Sanov rate is exactly the biquaternion relative entropy. For a general POVM the rate is the **measured relative entropy** of the candidate diagonal state; it is at most the full biquaternion relative entropy, by data processing.
 
-**Proof of the diagonal identity.** Apply $2\mathrm{Sc}(\sigma_q(\log\sigma_q-\log\tilde\rho))$ to the common Peirce basis. The eigenvalues are $q(a)$ and $p_a$, giving the displayed sum. Data processing for the measurement channel gives the inequality in the general case. $\square$
+**Proof of the diagonal identity.** Apply $2\mathrm{Sc}(\sigma_q(\log\sigma_q-\log\tilde\rho))$ to the common Peirce basis. The eigenvalues are $q(a)$ and $p_a$, giving the displayed sum. Data processing for the measurement channel gives the inequality in the general case.
 
 ## The Bernoulli Example
 

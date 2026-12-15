@@ -432,7 +432,7 @@ This is a theorem about the carriers of $S^3$: the product of two irreducible ca
 *Proof.* By *The Slot* each factor carries $j=\tfrac12$. The addition rule with $j_1=j_2=\tfrac12$ gives
 
 $$
-j_{\mathrm{tot}}\in\{0,\,1\}. \qquad\blacksquare
+j_{\mathrm{tot}}\in\{0,\,1\}.
 $$
 
 **The Casimir check.** The conclusion is confirmed by squaring, and the confirmation is a computation and not a restatement. On a summand of total spin $j$ the total Casimir is the scalar $-j(j+1)$, so the two values are

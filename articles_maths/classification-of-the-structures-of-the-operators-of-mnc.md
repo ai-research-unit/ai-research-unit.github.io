@@ -30,7 +30,7 @@
 
 **Theorem.** $M_N(\mathbb{C})$ has exactly one real form when $N$ is odd, and exactly two when $N$ is even: $M_N(\mathbb{R})$ always, and $M_{N/2}(\mathbb{H})$ when $N$ is even.
 
-*Proof (sketch).* Let $A$ be a real form. Then $A$ is a real central simple algebra of real dimension $N^2$. By Wedderburn every real central simple algebra is $M_k(\mathbb{R})$, $M_k(\mathbb{C})$ or $M_k(\mathbb{H})$, with real dimensions $k^2$, $2k^2$ and $4k^2$. Setting the dimension equal to $N^2$ leaves $k=N$ in the first case, no solution in the second, and $k=N/2$ in the third, which requires $N$ even. $\square$
+*Proof (sketch).* Let $A$ be a real form. Then $A$ is a real central simple algebra of real dimension $N^2$. By Wedderburn every real central simple algebra is $M_k(\mathbb{R})$, $M_k(\mathbb{C})$ or $M_k(\mathbb{H})$, with real dimensions $k^2$, $2k^2$ and $4k^2$. Setting the dimension equal to $N^2$ leaves $k=N$ in the first case, no solution in the second, and $k=N/2$ in the third, which requires $N$ even.
 
 **The count for the operators.** With $N=n^2$: one real form when $n$ is odd, two when $n$ is even. The split is $M_{n^2}(\mathbb{R})$ always, and $M_{n^2/2}(\mathbb{H})$ for even $n$.
 
@@ -64,7 +64,7 @@ $$
 
 **Theorem.** The set of complex structures on $\mathbb{R}^{2N^2}$ is $GL_{2N^2}(\mathbb{R})/GL_{N^2}(\mathbb{C})$, of real dimension $2N^4=2n^8$.
 
-*Proof.* $GL_{2m}(\mathbb{R})$ acts transitively on complex structures on $\mathbb{R}^{2m}$, and the stabiliser of the standard one is $GL_m(\mathbb{C})$. The dimension is $4m^2-2m^2=2m^2$ with $m=N^2=n^4$. $\square$
+*Proof.* $GL_{2m}(\mathbb{R})$ acts transitively on complex structures on $\mathbb{R}^{2m}$, and the stabiliser of the standard one is $GL_m(\mathbb{C})$. The dimension is $4m^2-2m^2=2m^2$ with $m=N^2=n^4$.
 
 **The metric-compatible subclass.** Complex structures that are orthogonal for the Hilbert–Schmidt metric form $O(2m)/U(m)$, of real dimension $m(m-1)=n^4(n^4-1)$.
 

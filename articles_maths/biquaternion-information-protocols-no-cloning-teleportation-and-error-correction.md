@@ -30,7 +30,7 @@ $$
 \langle v_0,v_1\rangle
  =\langle v_0,v_1\rangle^{\,2}\langle e_{v_0},e_{v_1}\rangle,
 $$
-where $e_{v_0},e_{v_1}$ are unit environment representatives. Let $c=\langle v_0,v_1\rangle$. Since the environment representatives are unit vectors, $|c|=|c|^2|\langle e_{v_0},e_{v_1}\rangle|\le|c|^2$. Thus $|c|\in\{0,1\}$: either the states are orthogonal or they are identical. Two distinct nonorthogonal pure states cannot both be cloned. $\square$
+where $e_{v_0},e_{v_1}$ are unit environment representatives. Let $c=\langle v_0,v_1\rangle$. Since the environment representatives are unit vectors, $|c|=|c|^2|\langle e_{v_0},e_{v_1}\rangle|\le|c|^2$. Thus $|c|\in\{0,1\}$: either the states are orthogonal or they are identical. Two distinct nonorthogonal pure states cannot both be cloned.
 
 **Remark (what is not forbidden).** Unknown orthogonal states can be distinguished and copied, and an unknown state can be encoded into a larger entangled register by a linear isometry, as in the bit-flip code below. The theorem forbids a single map that produces two identical factors for every pure state.
 
@@ -83,7 +83,7 @@ Each Bell outcome occurs with probability $1/4$, independent of the coefficients
 
 **Proposition (perfect transmission).** For every pure input state and every Bell outcome, after the correction Bob's state is exactly $\tilde\rho_\psi$. Before correction, each unconditional reduced state of Bob is the maximally mixed state $e_t/2$.
 
-*Proof.* The four Bell effects have equal probability because the maximally mixed reduction of a Bell idempotent is $e_t/2$, and the conditional states are the displayed unitary conjugates; applying the listed unitaries returns $\tilde\rho_\psi$. The pre-correction reduction follows directly from the partial trace of each Bell idempotent over Alice's factors, which is $e_t/2$. $\square$
+*Proof.* The four Bell effects have equal probability because the maximally mixed reduction of a Bell idempotent is $e_t/2$, and the conditional states are the displayed unitary conjugates; applying the listed unitaries returns $\tilde\rho_\psi$. The pre-correction reduction follows directly from the partial trace of each Bell idempotent over Alice's factors, which is $e_t/2$.
 
 **Entanglement and classical communication.** Teleportation consumes one Bell idempotent and uses two classical bits. It does not transmit information faster than light: the outcomes are uniformly random, so Alice's message is required for Bob to know the correction. The classical message is two bits, matching the four outcomes.
 
@@ -97,7 +97,7 @@ to her factor of the Bell idempotent, then sends that factor to Bob. Bob now hol
 
 **Proposition.** The four encoded states are the four orthogonal Bell idempotents, so the Bell measurement identifies $(b_1,b_2)$ with probability one.
 
-*Proof.* Applying $e_t,\widetilde U_{\mathrm{flip}},\widetilde U_{\mathrm{ph}},\widetilde U_{\mathrm{flip}}\widetilde U_{\mathrm{ph}}$ to the first factor of $\widetilde\Pi_{\mathrm{bell}}^{(+)}$ produces, in some order, the four mutually orthogonal Bell idempotents. A projective measurement in that complete family distinguishes them perfectly. $\square$
+*Proof.* Applying $e_t,\widetilde U_{\mathrm{flip}},\widetilde U_{\mathrm{ph}},\widetilde U_{\mathrm{flip}}\widetilde U_{\mathrm{ph}}$ to the first factor of $\widetilde\Pi_{\mathrm{bell}}^{(+)}$ produces, in some order, the four mutually orthogonal Bell idempotents. A projective measurement in that complete family distinguishes them perfectly.
 
 **Accounting.** One factor is sent and two classical bits are received, but the protocol uses one pre-shared Bell idempotent. The two bits are not extracted from a single unassisted factor: the Holevo bound for a single factor without prior entanglement limits accessible classical information to one bit. The extra bit is supplied by the shared entangled element and the prior communication that established it. This is the resource statement behind superdense coding.
 
@@ -137,7 +137,7 @@ The syndrome distinguishes the four cases without revealing $\alpha$ or $\beta$.
 
 **Proposition.** The code corrects any single bit-flip error with unit fidelity.
 
-*Proof.* Each error state is orthogonal to the others under the syndrome measurement, and within each syndrome space the recovery unitary returns the codeword. The encoded state has the correct coefficients after recovery. $\square$
+*Proof.* Each error state is orthogonal to the others under the syndrome measurement, and within each syndrome space the recovery unitary returns the codeword. The encoded state has the correct coefficients after recovery.
 
 **The code does not correct phase errors.** The two pure states with computational-coefficient pairs $(\alpha,\beta)$ and $(\alpha,-\beta)$ on $000,111$ are not distinguished by the bit-flip syndrome, and a phase flip induced by $\widetilde U_{\mathrm{ph}}$ on one factor is not corrected. The five-factor code and the general stabilizer formalism are outside this article; only the bit-flip example is asserted here.
 

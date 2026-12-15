@@ -146,7 +146,7 @@ The quaternionic norm vanishes on the whole family: the projectors are norm-dege
 $$
 \tilde Q=\tilde\Pi_{\mathrm{id},+}\tilde Q\tilde\Pi_{\mathrm{id},-}
 =\tilde\Pi_{\mathrm{id},+}\bigl(\tilde\Pi_{\mathrm{id},-}\tilde Q\tilde\Pi_{\mathrm{id},+}\bigr)\tilde\Pi_{\mathrm{id},-}
-=\bigl(\tilde\Pi_{\mathrm{id},+}\tilde\Pi_{\mathrm{id},-}\bigr)\tilde Q\bigl(\tilde\Pi_{\mathrm{id},+}\tilde\Pi_{\mathrm{id},-}\bigr)=0 .\qquad\square
+=\bigl(\tilde\Pi_{\mathrm{id},+}\tilde\Pi_{\mathrm{id},-}\bigr)\tilde Q\bigl(\tilde\Pi_{\mathrm{id},+}\tilde\Pi_{\mathrm{id},-}\bigr)=0 .
 $$
 
 **Proposition.** Let $\tilde Z^{2}=e_t$ with $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm\tilde Z)$ both Hermitian, and let $\tilde Q\in\mathbb{B}_{+-}$ with $\tilde Q\neq0$. Then $\tilde Q^{*}\in\mathbb{B}_{-+}$ and $\tilde Q\neq\tilde Q^{*}$, $\tilde Q\neq-\tilde Q^{*}$.
@@ -158,7 +158,7 @@ $$
 =\tilde\Pi_{\mathrm{id},-}\tilde Q^{*}\tilde\Pi_{\mathrm{id},+}\ \in\ \mathbb{B}_{-+}.
 $$
 
-If $\tilde Q=\tilde Q^{*}$ then $\tilde Q\in\mathbb{B}_{+-}\cap\mathbb{B}_{-+}$ and the lemma gives $\tilde Q=0$; if $\tilde Q=-\tilde Q^{*}$ then $-\tilde Q\in\mathbb{B}_{+-}\cap\mathbb{B}_{-+}$ and again $\tilde Q=0$. Both contradict $\tilde Q\neq0$. $\square$
+If $\tilde Q=\tilde Q^{*}$ then $\tilde Q\in\mathbb{B}_{+-}\cap\mathbb{B}_{-+}$ and the lemma gives $\tilde Q=0$; if $\tilde Q=-\tilde Q^{*}$ then $-\tilde Q\in\mathbb{B}_{+-}\cap\mathbb{B}_{-+}$ and again $\tilde Q=0$. Both contradict $\tilde Q\neq0$.
 
 **Nothing in the proof depends on the axis.** It uses $\tilde\Pi_{\mathrm{id},+}\tilde\Pi_{\mathrm{id},-}=0$ and $\tilde\Pi_{\mathrm{id},\pm}^{*}=\tilde\Pi_{\mathrm{id},\pm}$ only: the first holds for every complete orthogonal pair, the second is the Hermiticity of the idempotents. So the conclusion holds at every Hermitian root, not only at the purely imaginary ones, and it is the reason the star-stable normalization $\vec\Pi_{\mathrm{nil},-}=\vec\Pi_{\mathrm{nil},+}^{*}$ of a Peirce basis cannot be read as a Hermiticity condition on either element.
 

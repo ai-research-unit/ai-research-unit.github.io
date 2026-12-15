@@ -23,7 +23,7 @@ $$
 L_A=L_H+iL_K,\qquad L_H=L_H^{\dagger},\qquad (iL_K)^{\dagger}=-iL_K .
 $$
 
-*Proof.* $H$ and $K$ are Hermitian by construction, and uniqueness follows from $A^{*}=H-iK$. The adjoint of $L_H$ is $L_{H^{*}}=L_H$, and the adjoint of $iL_K$ is $-iL_K$. $\square$
+*Proof.* $H$ and $K$ are Hermitian by construction, and uniqueness follows from $A^{*}=H-iK$. The adjoint of $L_H$ is $L_{H^{*}}=L_H$, and the adjoint of $iL_K$ is $-iL_K$.
 
 **The real dimensions.** $M_n^{\mathrm{sa}}$ has real dimension $n^2$, and the skew-Hermitian matrices $iM_n^{\mathrm{sa}}$ also have real dimension $n^2$. Together they give the $2n^2$ real dimensions of $M_n$.
 
@@ -33,7 +33,7 @@ $$
 
 **Proposition.** $L_A$ is self-adjoint if and only if $A$ is Hermitian; $L_A$ is anti-self-adjoint if and only if $A$ is skew-Hermitian.
 
-*Proof.* $L_A^{\dagger}=L_{A^{*}}$, and $L$ is injective. $\square$
+*Proof.* $L_A^{\dagger}=L_{A^{*}}$, and $L$ is injective.
 
 **The real space.** The self-adjoint operators of the left copy form the real space $L(M_n^{\mathrm{sa}})$, of real dimension $n^2$. It is a real subspace and not a complex one: $iL_A=L_{iA}$ is anti-self-adjoint for nonzero Hermitian $A$.
 
@@ -43,7 +43,7 @@ $$
 
 **Proposition.** $L_A\ge0$ if and only if $A\ge0$.
 
-*Proof.* $\langle X,L_AX\rangle=\operatorname{tr}(X^{*}AX)$, which is nonnegative for all $X$ exactly when $A$ is positive semidefinite. $\square$
+*Proof.* $\langle X,L_AX\rangle=\operatorname{tr}(X^{*}AX)$, which is nonnegative for all $X$ exactly when $A$ is positive semidefinite.
 
 **The cone.** The positive one-sided operators form a closed convex cone isomorphic to the cone of positive semidefinite matrices. Its interior is the set of $L_A$ with $A>0$, and its extreme rays are the $L_A$ with $A$ of rank one.
 
@@ -100,7 +100,7 @@ The positivity test agrees in both directions: for $A$ sampled as $B^{*}B$, the 
 
 **Proposition.** Every $L_A$ factors as $L_UL_{\lvert A\rvert}$ with $U$ unitary and $\lvert A\rvert$ positive semidefinite, and the factorisation is unique when $A$ is invertible.
 
-*Proof.* $A=U\lvert A\rvert$ and $L$ is multiplicative. $\square$
+*Proof.* $A=U\lvert A\rvert$ and $L$ is multiplicative.
 
 **The consequence.** The one-sided operators decompose into a unitary part and a positive part, and the two parts commute. The positive part carries the singular values, the unitary part the phases.
 
@@ -110,7 +110,7 @@ The positivity test agrees in both directions: for $A$ sampled as $B^{*}B$, the 
 
 **Proposition.** With $\Theta(X)=X^{*}$ one has $\Theta L_A\Theta=R_{A^{*}}$ and $\Theta R_B\Theta=L_{B^{*}}$.
 
-*Proof.* $\Theta L_A\Theta(X)=(AX^{*})^{*}=XA^{*}=R_{A^{*}}(X)$. $\square$
+*Proof.* $\Theta L_A\Theta(X)=(AX^{*})^{*}=XA^{*}=R_{A^{*}}(X)$.
 
 **The consequence.** The conjugation exchanges the two one-sided families, so the real structure pairs a left multiplication with a right one. A one-sided operator is $\Theta$-real only when the two coincide, which requires $A$ central.
 

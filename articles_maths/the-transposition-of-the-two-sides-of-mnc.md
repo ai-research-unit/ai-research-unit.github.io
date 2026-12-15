@@ -31,7 +31,7 @@ $$
 
 **Proposition.** $FT_{A,B}F=T_{B^{\mathsf T},A^{\mathsf T}}$.
 
-*Proof.* $(FT_{A,B}FX)_{ij}$ is the $(i,j)$ entry of $(AX^{\mathsf T}B)^{\mathsf T}$, which is $(B^{\mathsf T}XA^{\mathsf T})_{ij}$. $\square$
+*Proof.* $(FT_{A,B}FX)_{ij}$ is the $(i,j)$ entry of $(AX^{\mathsf T}B)^{\mathsf T}$, which is $(B^{\mathsf T}XA^{\mathsf T})_{ij}$.
 
 **The reading.** The bilinear transpose $T\mapsto T^{\mathsf T}$ never moves a parameter from one slot to the other. Conjugation by $F$ always does. The two agree only when $A$ and $B$ are symmetric and equal, in which case both fix $T_{A,A}$.
 
@@ -41,15 +41,15 @@ $$
 
 **Proposition (the operator does it).** $FL_AF=R_{A^{\mathsf T}}$ and $FR_BF=L_{B^{\mathsf T}}$.
 
-*Proof.* The first is the case $B=\mathrm I$ of the formula above: $FT_{A,\mathrm I}F=T_{\mathrm I,A^{\mathsf T}}=R_{A^{\mathsf T}}$. The second follows by applying the first to $F^2=\mathrm I$. $\square$
+*Proof.* The first is the case $B=\mathrm I$ of the formula above: $FT_{A,\mathrm I}F=T_{\mathrm I,A^{\mathsf T}}=R_{A^{\mathsf T}}$. The second follows by applying the first to $F^2=\mathrm I$.
 
 **Proposition (no element of the algebra does it).** There is no $D\in M_n$ with $DR_AD^{-1}=L_A$ for all $A$, unless $n=1$.
 
-*Proof.* The identity reads $DXA=ADX$ for all $X$. At $X=\mathrm I$ it gives $DA=AD$; substituting back gives $(DX)A=A(DX)$ for every $X$, so $DX$ is central for every $X$, hence $D$ is scalar. A scalar gives $R_A=L_A$, false. $\square$
+*Proof.* The identity reads $DXA=ADX$ for all $X$. At $X=\mathrm I$ it gives $DA=AD$; substituting back gives $(DX)A=A(DX)$ for every $X$, so $DX$ is central for every $X$, hence $D$ is scalar. A scalar gives $R_A=L_A$, false.
 
 **Proposition (no single product does it).** There is no pair $(P,Q)$ with $T_{P,Q}L_AT_{P,Q}^{-1}=L_A$ for all $A$.
 
-*Proof.* $T_{P,Q}L_AT_{Q^{-1},P^{-1}}=T_{PAQ,Q^{-1}P^{-1}}$, which equals $L_A$ only if $Q^{-1}P^{-1}=\mathrm I$ and $PAQ=A$ for all $A$. The first gives $PQ=\mathrm I$; the second then forces $P$ and $Q$ to be scalars, and again $R_A=L_A$. $\square$
+*Proof.* $T_{P,Q}L_AT_{Q^{-1},P^{-1}}=T_{PAQ,Q^{-1}P^{-1}}$, which equals $L_A$ only if $Q^{-1}P^{-1}=\mathrm I$ and $PAQ=A$ for all $A$. The first gives $PQ=\mathrm I$; the second then forces $P$ and $Q$ to be scalars, and again $R_A=L_A$.
 
 **The moral.** The exchange is a genuinely operator-level symmetry. It is not inner, at any $n\ge2$. At $n=2$ it has a familiar matrix because the transpose of the coefficient frame is the quaternion conjugation, which the biquaternion series already wrote down; the existence of that matrix is not an accident of small $n$, but its interpretation as an element of the algebra is.
 
@@ -57,7 +57,7 @@ $$
 
 **Proposition.** $F\notin\operatorname{span}\{L_A,R_B\}$ for $n\ge2$.
 
-*Proof.* Suppose $F=L_A+R_B$, so $X^{\mathsf T}=AX+XB$ for all $X$. At $X=\mathrm I$ this gives $A+B=\mathrm I$. At $X=E_{ij}$ the $(k,l)$ entry is $\delta_{ki}\delta_{lj}$ on the left and $A_{ki}\delta_{lj}+\delta_{ki}B_{lj}$ on the right. Taking $k=i$ and $l=j$ gives $A_{ii}+B_{jj}=1$. Taking $k=i$ and $l\neq j$ gives $B_{lj}=0$, so $B$ is diagonal; taking $k\neq i$ and $l=j$ gives $A_{ki}=0$, so $A$ is diagonal. Then $A_{ii}+B_{jj}=1$ for all $i,j$, so $B_{jj}$ is independent of $j$ and $A_{ii}$ is independent of $i$: both are scalars with $\alpha+\beta=1$. But then $X^{\mathsf T}=\alpha X+\beta X=X$, false for $n\ge2$. $\square$
+*Proof.* Suppose $F=L_A+R_B$, so $X^{\mathsf T}=AX+XB$ for all $X$. At $X=\mathrm I$ this gives $A+B=\mathrm I$. At $X=E_{ij}$ the $(k,l)$ entry is $\delta_{ki}\delta_{lj}$ on the left and $A_{ki}\delta_{lj}+\delta_{ki}B_{lj}$ on the right. Taking $k=i$ and $l=j$ gives $A_{ii}+B_{jj}=1$. Taking $k=i$ and $l\neq j$ gives $B_{lj}=0$, so $B$ is diagonal; taking $k\neq i$ and $l=j$ gives $A_{ki}=0$, so $A$ is diagonal. Then $A_{ii}+B_{jj}=1$ for all $i,j$, so $B_{jj}$ is independent of $j$ and $A_{ii}$ is independent of $i$: both are scalars with $\alpha+\beta=1$. But then $X^{\mathsf T}=\alpha X+\beta X=X$, false for $n\ge2$.
 
 **The length.** $F=\sum_{ij}E_{ij}\otimes E_{ji}$, a sum of $n^2$ products, so $\ell(F)\le n^2$. The value of the length is computed in *The Length and the Two Ranks on $M_n(\mathbb{C})$*; what matters here is that it is at least two, since $F$ is not a product.
 
@@ -69,7 +69,7 @@ $$
 
 **Proposition (the flip normalises).** $F\digamma_{\mathrm{tsd},G,H}F=\digamma_{\mathrm{tsd},H^{-\mathsf T},G^{-\mathsf T}}$.
 
-*Proof.* $FL_GR_{H^{-1}}F=R_{G^{\mathsf T}}L_{H^{-\mathsf T}}=L_{H^{-\mathsf T}}R_{G^{\mathsf T}}$, using that the two copies commute and $FL_GF=R_{G^{\mathsf T}}$. $\square$
+*Proof.* $FL_GR_{H^{-1}}F=R_{G^{\mathsf T}}L_{H^{-\mathsf T}}=L_{H^{-\mathsf T}}R_{G^{\mathsf T}}$, using that the two copies commute and $FL_GF=R_{G^{\mathsf T}}$.
 
 **The group.** The operators $\digamma_{\mathrm{tsd},G,H}$ and $F\digamma_{\mathrm{tsd},G,H}$ form the group
 $$
@@ -101,11 +101,11 @@ so the Hilbert–Schmidt adjoint fixes the product while the flip swaps the two 
 
 **Proposition.** $L\cong R\circ\tau$: the flip intertwines the left representation with the right one composed with the transpose anti-automorphism.
 
-*Proof.* $FL_AF=R_{A^{\mathsf T}}$, which is the defining relation of an intertwiner between $A\mapsto L_A$ and $A\mapsto R_{A^{\mathsf T}}$. $\square$
+*Proof.* $FL_AF=R_{A^{\mathsf T}}$, which is the defining relation of an intertwiner between $A\mapsto L_A$ and $A\mapsto R_{A^{\mathsf T}}$.
 
 **Proposition.** $L$ and $R$ are inequivalent as representations of $M_n$ under the identity map of the algebra.
 
-*Proof.* An intertwiner $S$ satisfies $SAX=SXA$ for all $A,X$. For invertible $S$ this gives $AX=XA$ for all $A,X$, so every $A$ is scalar, false for $n\ge2$. $\square$
+*Proof.* An intertwiner $S$ satisfies $SAX=SXA$ for all $A,X$. For invertible $S$ this gives $AX=XA$ for all $A,X$, so every $A$ is scalar, false for $n\ge2$.
 
 **The consequence.** The two sides are the same representation only after the anti-automorphism $\tau$ is applied. At $n=2$ the coefficient frame makes $\tau$ look like the conjugation of the algebra, so the twist is invisible; at $n\ge3$ it is visible, and it is the reason the side exchange needs an operator rather than an element.
 

@@ -16,7 +16,7 @@
 
 **Proposition.** The operators with real matrix in the column-stacking frame form a real subalgebra isomorphic to $M_{n^2}(\mathbb{R})$, and it is the commutant of the entrywise conjugation $X\mapsto\bar X$ of the carrier.
 
-*Proof.* $B^{\mathsf T}\otimes A$ is real exactly when $A$ and $B$ are real, and the matrices commuting with entrywise conjugation are exactly the real ones. $\square$
+*Proof.* $B^{\mathsf T}\otimes A$ is real exactly when $A$ and $B$ are real, and the matrices commuting with entrywise conjugation are exactly the real ones.
 
 **The consequence for the families.** $L_A$, $R_B$ and $T_{A,B}$ are real in the frame exactly when the parameters are real. So the real form contains the real span of the three families, of real dimension $2n^2-1$, sitting inside $M_{n^2}(\mathbb{R})$ of real dimension $n^4$.
 
@@ -34,7 +34,7 @@
 
 **The span inside.** The two-sided span $\mathfrak{a}=\operatorname{span}\{L_A,R_B\}$ has dimension $2n^2-1$ and is a real Lie algebra. Its compact form is $\mathfrak{u}(n)\oplus\mathfrak{u}(n)$ modulo the diagonal scalars, of dimension $2n^2-1$, and its split form is $\mathfrak{gl}_n(\mathbb{R})\oplus\mathfrak{gl}_n(\mathbb{R})$ modulo the diagonal.
 
-*Proof.* The centraliser of $\mathfrak{a}$ in $\mathfrak{gl}_{n^2}$ is the scalars, so $\mathfrak{a}$ is reductive of dimension $2n^2-1$ with the two summands $\mathfrak{gl}_n$ intersecting in the scalars. $\square$
+*Proof.* The centraliser of $\mathfrak{a}$ in $\mathfrak{gl}_{n^2}$ is the scalars, so $\mathfrak{a}$ is reductive of dimension $2n^2-1$ with the two summands $\mathfrak{gl}_n$ intersecting in the scalars.
 
 **The comparison of dimensions.** $2n^2-1$ against $n^4$: the compact form of the span is a tiny subalgebra of the compact form of the ambient algebra, of dimension $2n^2-1$ inside $n^4$.
 
@@ -46,7 +46,7 @@
 
 **The two-sided subgroup.** The pairs $(L_U,R_V)$ with $U,V\in U(n)$, modulo the diagonal scalars of order $n$, form a group of dimension $2n^2-1$, the compact group of the span. Its Lie algebra is the compact form above.
 
-*Proof.* The map $(U,V)\mapsto(L_U,R_V)$ has kernel the diagonal pairs $(\zeta\mathrm I,\zeta^{-1}\mathrm I)$ with $\zeta^n=1$, of order $n$. $\square$
+*Proof.* The map $(U,V)\mapsto(L_U,R_V)$ has kernel the diagonal pairs $(\zeta\mathrm I,\zeta^{-1}\mathrm I)$ with $\zeta^n=1$, of order $n$.
 
 **The real forms of the group.** $GL_{n^2}(\mathbb{R})$ and, for even $n$, $GL_{n^2/2}(\mathbb{H})$, together with the unitary groups $U(p,q)$ with $p+q=n^2$. The maximal compact of every one of them is a conjugate of $U(n^2)$.
 

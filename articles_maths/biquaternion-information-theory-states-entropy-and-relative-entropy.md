@@ -48,7 +48,7 @@ are orthogonal rank-one Hermitian idempotents. The state is pure exactly when $|
 
 **Carrier level.** The state $\tilde\rho$ is an element of the Hermitian slice $\mathbb B_\Psi$, not a vector in the spinor module $S=\mathbb C^2$. A module vector $v$ is an auxiliary amplitude representative; its rank-one image is $vv^{*}/(v^{*}v)$, and a central phase leaves that element unchanged. No ket or bra is used for the state.
 
-*Proof.* The Hermitian element $t e_t+i\vec s$ has eigenvalues $t\pm|\vec s|$ with the displayed rank-one idempotents. Setting $t=1/2$ and $\vec s=\vec r/2$ gives the result. $\square$
+*Proof.* The Hermitian element $t e_t+i\vec s$ has eigenvalues $t\pm|\vec s|$ with the displayed rank-one idempotents. Setting $t=1/2$ and $\vec s=\vec r/2$ gives the result.
 
 **Proposition (purity and the determinant).** On normalised states,
 $$
@@ -58,7 +58,7 @@ $$
 $$
 The determinant vanishes exactly on the pure boundary.
 
-*Proof.* The characteristic polynomial of the matrix display is $\lambda^2-\lambda+\det\tilde\rho$. Evaluating $\tilde\rho^2-\tilde\rho=-\det\tilde\rho\,e_t$ at $e_t$ and applying $2\mathrm{Sc}$ gives $2\mathrm{Sc}(\tilde\rho^2)-1=-2\det\tilde\rho$; the displayed value of $\det\tilde\rho$ follows from the eigenvalues $p_\pm$. $\square$
+*Proof.* The characteristic polynomial of the matrix display is $\lambda^2-\lambda+\det\tilde\rho$. Evaluating $\tilde\rho^2-\tilde\rho=-\det\tilde\rho\,e_t$ at $e_t$ and applying $2\mathrm{Sc}$ gives $2\mathrm{Sc}(\tilde\rho^2)-1=-2\det\tilde\rho$; the displayed value of $\det\tilde\rho$ follows from the eigenvalues $p_\pm$.
 
 ## Entropy
 
@@ -80,7 +80,7 @@ S(\tilde\rho)=h_{\mathrm{nat}}\!\left(\frac{1+|\vec r|}{2}\right),
 h_{\mathrm{nat}}(p)=-p\ln p-(1-p)\ln(1-p).
 $$
 
-*Proof.* Substitute $p_\pm=(1\pm|\vec r|)/2$ in the definition. $\square$
+*Proof.* Substitute $p_\pm=(1\pm|\vec r|)/2$ in the definition.
 
 **Theorem (normalisation, invariance, concavity).** For every state $\tilde\rho$,
 $$
@@ -95,7 +95,7 @@ $$
 -S(\tilde\rho_t)=2\mathrm{Sc}(\tilde\rho_t\log\tilde\rho_t)
  \le (1-t)2\mathrm{Sc}(\tilde\rho_0\log\tilde\rho_0)+t\,2\mathrm{Sc}(\tilde\rho_1\log\tilde\rho_1),
 $$
-by operator convexity of $x\mapsto x\log x$ on the positive cone; the resulting inequality says precisely that $S$ is concave. Equality in the strict case requires the two states to commute and have the same spectral projectors on the support. $\square$
+by operator convexity of $x\mapsto x\log x$ on the positive cone; the resulting inequality says precisely that $S$ is concave. Equality in the strict case requires the two states to commute and have the same spectral projectors on the support.
 
 **Proposition (diagonal specialization).** If $\tilde\rho=p\widetilde\Pi_{\mathrm{id},+} +(1-p)\widetilde\Pi_{\mathrm{id},-}$ is diagonal in a Peirce basis, then
 $$
@@ -123,7 +123,7 @@ $$
  =\sum_i p_i\ln p_i-\sum_{i,j}p_i\ln q_j\,2\,\mathrm{Sc}(P_iQ_j)
  \ge\sum_i p_i\ln p_i-\sum_i p_i\ln\!\Bigl(\sum_jq_j2\,\mathrm{Sc}(P_iQ_j)\Bigr).
 $$
-The inner sums are the diagonal weights of $\sigma$ in the eigenbasis of $\tilde\rho$, and ordinary relative entropy of probability vectors is nonnegative with equality iff the vectors agree. Equality in the full matrix inequality forces $P_i$ and $Q_j$ to commute on the support, hence $\tilde\rho=\sigma$. $\square$
+The inner sums are the diagonal weights of $\sigma$ in the eigenbasis of $\tilde\rho$, and ordinary relative entropy of probability vectors is nonnegative with equality iff the vectors agree. Equality in the full matrix inequality forces $P_i$ and $Q_j$ to commute on the support, hence $\tilde\rho=\sigma$.
 
 **Theorem (data processing).** Let $\mathcal E:\mathbb B\to\mathbb B$ be a CPTP map. Then for all states $\tilde\rho,\sigma$,
 $$
@@ -134,7 +134,7 @@ $$
 $$
 S(\tilde\rho\|\sigma)=\sup_{H=H^*}\left\{2\,\mathrm{Sc}(\tilde\rho H)-\ln\left(2\,\mathrm{Sc}(e^H\sigma)\right)\right\}
 $$
-(valid for faithful $\sigma$; the general case follows by restriction to supports). For each $H$, apply the cyclic trace and the identity $\sum_lM_l^*M_l=e_t$; the supremum over $H$ is then bounded by the original variational expression for $\tilde\rho,\sigma$. The limiting case is obtained by continuity. A proof using the Stinespring dilation and the monotonicity of relative entropy under partial trace is equivalent and is stated in *Biquaternion Channels: Kraus Operators, Choi Rank and the Reversible–Irreversible Dichotomy*. $\square$
+(valid for faithful $\sigma$; the general case follows by restriction to supports). For each $H$, apply the cyclic trace and the identity $\sum_lM_l^*M_l=e_t$; the supremum over $H$ is then bounded by the original variational expression for $\tilde\rho,\sigma$. The limiting case is obtained by continuity. A proof using the Stinespring dilation and the monotonicity of relative entropy under partial trace is equivalent and is stated in *Biquaternion Channels: Kraus Operators, Choi Rank and the Reversible–Irreversible Dichotomy*.
 
 **Proposition (Bloch-vector form).** Let $\tilde\rho=\frac12(e_t+i\vec r\cdot\mathbf e)$ and let $\sigma$ have spectral weights $q_\pm=(1\pm|\vec s|)/2$ along the unit vector $\hat s$. Then
 $$
@@ -144,7 +144,7 @@ S(\tilde\rho\|\sigma)=-S(\tilde\rho)-\frac{1+|\vec r|\cos\theta}{2}\ln q_+
 $$
 The formula is read continuously at $\vec r=0$ or $\vec s=0$.
 
-*Proof.* Apply $2\mathrm{Sc}(\tilde\rho\log\sigma)$ to the spectral resolution of $\sigma$. $\square$
+*Proof.* Apply $2\mathrm{Sc}(\tilde\rho\log\sigma)$ to the spectral resolution of $\sigma$.
 
 ## Joint States and the Shannon Specialization
 
@@ -160,7 +160,7 @@ where $\tilde\rho_A$ and $\tilde\rho_B$ are the two partial traces.
 
 **Proposition (diagonal reduction).** If $\tilde\rho_{AB}=\sum_{a,b}p(a,b)P_a\otimes Q_b$ is diagonal in a product Peirce basis, then all four quantities equal their classical Shannon counterparts based on $p(a,b)$.
 
-*Proof.* The spectral projectors are tensor products and the eigenvalues are $p(a,b)$; collecting terms by marginal sums gives the classical formulas. $\square$
+*Proof.* The spectral projectors are tensor products and the eigenvalues are $p(a,b)$; collecting terms by marginal sums gives the classical formulas.
 
 This is the sense in which the classical Shannon entropy is a specialization: it is the entropy of a commuting diagonal state, not a separate definition.
 

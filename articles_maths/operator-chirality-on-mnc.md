@@ -16,7 +16,7 @@
 
 **Proposition.** $\tau$ is complex-linear, involutive, and an anti-automorphism: $\tau(XY)=\tau(Y)\tau(X)$.
 
-*Proof.* Linearity and $\tau^2=\mathrm I$ are immediate from the entries, and $(XY)^{\mathsf T}=Y^{\mathsf T}X^{\mathsf T}$ is the entry identity $(XY)_{ij}=\sum_kX_{ik}Y_{kj}$. $\square$
+*Proof.* Linearity and $\tau^2=\mathrm I$ are immediate from the entries, and $(XY)^{\mathsf T}=Y^{\mathsf T}X^{\mathsf T}$ is the entry identity $(XY)_{ij}=\sum_kX_{ik}Y_{kj}$.
 
 **Proposition (the two halves).** $\operatorname{Sym}_n$ and $\operatorname{Anti}_n$ are complex subspaces of dimensions
 $$
@@ -24,7 +24,7 @@ $$
 $$
 and $M_n=\operatorname{Sym}_n\oplus\operatorname{Anti}_n$.
 
-*Proof.* The projections $X\mapsto\tfrac12(X\pm X^{\mathsf T})$ are linear and complementary. A symmetric matrix is free on and above the diagonal, $n(n+1)/2$ entries; an antisymmetric one is free strictly above the diagonal, $n(n-1)/2$ entries, with the diagonal zero. $\square$
+*Proof.* The projections $X\mapsto\tfrac12(X\pm X^{\mathsf T})$ are linear and complementary. A symmetric matrix is free on and above the diagonal, $n(n+1)/2$ entries; an antisymmetric one is free strictly above the diagonal, $n(n-1)/2$ entries, with the diagonal zero.
 
 **The dimensions add up.** $\tfrac12n(n+1)+\tfrac12n(n-1)=n^2$. At $n=2$ the two numbers are $3$ and $1$.
 
@@ -57,7 +57,7 @@ $$
 $$
 so the transpose exchanges the two off-diagonal Peirce corners, each of complex dimension $k(n-k)$.
 
-*Proof.* If $X=EYF$ then $X^{\mathsf T}=F^{\mathsf T}Y^{\mathsf T}E^{\mathsf T}=FY^{\mathsf T}E$, which lies in $F M_nE$. Applying $\tau$ again returns $X$. $\square$
+*Proof.* If $X=EYF$ then $X^{\mathsf T}=F^{\mathsf T}Y^{\mathsf T}E^{\mathsf T}=FY^{\mathsf T}E$, which lies in $F M_nE$. Applying $\tau$ again returns $X$.
 
 **The diagonal corners.** $\tau$ preserves $E M_nE$ and $F M_nF$, and inside each of them it exchanges the symmetric and antisymmetric parts, of dimensions $k(k+1)/2$ and $k(k-1)/2$.
 
@@ -70,7 +70,7 @@ $$
 \operatorname{tr}F=n,\qquad \operatorname{tr}F^2=n^2 .
 $$
 
-*Proof.* $F^2=\mathrm I$, so the eigenvalues are $\pm1$; the multiplicities are the dimensions of the two halves, whose difference is $n$. The trace of $F^2$ is the dimension of the carrier. $\square$
+*Proof.* $F^2=\mathrm I$, so the eigenvalues are $\pm1$; the multiplicities are the dimensions of the two halves, whose difference is $n$. The trace of $F^2$ is the dimension of the carrier.
 
 **Proposition (which commutators reverse the chirality).** For $S\in\operatorname{Sym}_n$ the operator $\operatorname{ad}_S=L_S-R_S$ is odd for the split, and for $K\in\operatorname{Anti}_n$ it is even:
 $$
@@ -79,7 +79,7 @@ $$
 \operatorname{ad}_K(\operatorname{Sym}_n)\subseteq\operatorname{Sym}_n .
 $$
 
-*Proof.* For $S$ symmetric, $(SX-XS)^{\mathsf T}=X^{\mathsf T}S^{\mathsf T}-S^{\mathsf T}X^{\mathsf T}=XS-SX$ when $X$ is symmetric, which is $-\operatorname{ad}_SX$. The other three cases are the same computation. $\square$
+*Proof.* For $S$ symmetric, $(SX-XS)^{\mathsf T}=X^{\mathsf T}S^{\mathsf T}-S^{\mathsf T}X^{\mathsf T}=XS-SX$ when $X$ is symmetric, which is $-\operatorname{ad}_SX$. The other three cases are the same computation.
 
 **The operator is a two-sided one.** $\operatorname{ad}_S=L_S-R_S$ is the difference family of *The Two-Sided Operator, the Difference Family and the Adjoints of $M_n(\mathbb{C})$*, and it is the only member of the three families that reverses the chirality. Neither $L_S$ nor $R_S$ does.
 
@@ -91,7 +91,6 @@ $$
 $$
 \operatorname{tr}(SK)=\sum_{i<j}S_{ij}K_{ji}+\sum_{i<j}S_{ji}K_{ij}=\sum_{i<j}S_{ij}K_{ij}-\sum_{i<j}S_{ij}K_{ij}=0 .
 $$
-$\square$
 
 **The consequence.** The projections $\tfrac12(\mathrm I\pm F)$ are orthogonal projections, and the Hilbert–Schmidt norm obeys the Pythagorean identity
 $$
