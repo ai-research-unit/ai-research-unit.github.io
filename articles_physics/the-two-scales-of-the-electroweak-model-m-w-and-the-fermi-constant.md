@@ -33,7 +33,7 @@ $$
 \frac{G_F}{\sqrt2}=\frac{g^2}{8M_W^2}=\frac{1}{2v^2}.
 $$
 
-Thus $M_W$ and $v$ are related by the gauge coupling $g$; the ratio $M_W/v=g/2\simeq0.326$ is fixed by the $\mathrm{SU}(2)_L$ coupling (using the on-shell value $\sin\theta_W\simeq0.474$, equivalently $\sin^2\theta_W\simeq0.223$, and $e=\sqrt{4\pi\alpha}\simeq0.303$, so $g=e/\sin\theta_W\simeq0.64$ and $g/2\simeq0.32$).
+Thus $M_W$ and $v$ are related by the gauge coupling $g$; the ratio $M_W/v=g/2\simeq0.326$ is fixed by the $\mathrm{SU}(2)_L$ coupling (using the on-shell value $\sin\theta_W\simeq0.474$, equivalently $\sin^2\theta_W\simeq0.223$, and $e=\sqrt{8\pi^{2}\alpha_u}\simeq0.303 (rationalized gauge coupling; the unrationalized corpus charge is $e_{\mathrm{std}}^{2}=\alpha_u$)$, so $g=e/\sin\theta_W\simeq0.64$ and $g/2\simeq0.32$).
 
 In the broken phase the gauge boson masses are $M_W=gv/2$ and $M_Z=\sqrt{g^2+g_{\mathrm Y}^2}v/2$; the photon is massless. The Fermi constant fixes $v$ from muon decay; the $W$ mass fixes the product $gv$; together they determine $g$. In the parameter count, $g,g_{\mathrm Y},v$ (with $\lambda$) are the gauge and scalar parameters; $M_W$, $M_Z$ and $G_F$ are derived quantities (up to loops), not independent parameters. There is no independent colour scale: no $\Lambda_{\mathrm{QCD}}$ and no confinement scale; colour multiplicity three enters quark loops.
 
@@ -69,7 +69,7 @@ The conventions are those fixed at the head of the category: the gauge group is 
 
 **Step 2.** The Fermi constant is defined from the muon decay amplitude in the local limit; in the Electroweak Model it arises from $W$ exchange:
 
-**Step 3.** Thus $M_W$ and $v$ are related by the gauge coupling $g$; the ratio $M_W/v=g/2\simeq0.326$ is fixed by the $\mathrm{SU}(2)_L$ coupling (using the on-shell value $\sin\theta_W\simeq0.474$, equivalently $\sin^2\theta_W\simeq0.223$, and $e=\sqrt{4\pi\alpha}\simeq0.303$, so $g=e/\sin\theta_W\simeq0.64$ and $g/2\simeq0.32$).
+**Step 3.** Thus $M_W$ and $v$ are related by the gauge coupling $g$; the ratio $M_W/v=g/2\simeq0.326$ is fixed by the $\mathrm{SU}(2)_L$ coupling (using the on-shell value $\sin\theta_W\simeq0.474$, equivalently $\sin^2\theta_W\simeq0.223$, and $e=\sqrt{8\pi^{2}\alpha_u}\simeq0.303 (rationalized gauge coupling; the unrationalized corpus charge is $e_{\mathrm{std}}^{2}=\alpha_u$)$, so $g=e/\sin\theta_W\simeq0.64$ and $g/2\simeq0.32$).
 
 **Step 4.** In the broken phase the gauge boson masses are $M_W=gv/2$ and $M_Z=\sqrt{g^2+g_{\mathrm Y}^2}v/2$; the photon is massless. The Fermi constant fixes $v$ from muon decay; the $W$ mass fixes the product $gv$; together they determine $g$.
 

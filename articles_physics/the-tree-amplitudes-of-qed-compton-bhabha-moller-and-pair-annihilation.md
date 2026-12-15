@@ -12,7 +12,7 @@ does each add, and how much of each answer is kinematics rather than dynamics?
 
 **The claim.** Every tree amplitude has the same shape: the coupling squared, a spinor string, and a propagator. The
 five processes are two diagrams each, and crossing makes the pairs one analytic function of the Mandelstam variables.
-The category's tree is exact and contains no loop: every number below is an order-$ϙ^{2}$ number, and the
+The category's tree is exact and contains no loop: every number below is an order-$8\pi^{2}e^{2}$ number, and the
 corrections are the one-loop slot's.
 
 **The answer.**
@@ -27,7 +27,7 @@ corrections are the one-loop slot's.
 
 $$
 \boxed{\;
-i\mathcal M=(-iϙ)^{2}\,(\text{a spinor string})\,(\text{a propagator}),
+i\mathcal M=-8\pi^{2}e^{2}\,(\text{a spinor string})\,(\text{a propagator}),
 \qquad
 \overline{|\mathcal M|^{2}}\ \text{a polynomial in }s,t,u,
 \qquad
@@ -54,7 +54,7 @@ propagator, each vertex the coupling times the algebra's vector, and each closed
 | photon | $\epsilon_\mu(k)$ | vector |
 | fermion propagator | $i(i\sum_{\mu}p_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}+m)/(p^{2}-m^{2}+i\epsilon)$ | $2\times2$ |
 | photon propagator | $-i\delta_{\mu\nu}/(k^{2}+i\epsilon)$ | $4\times4$ |
-| vertex | $ϙ\,L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}$ | vector |
+| vertex | $2\sqrt{2}\,\pi e\,L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}$ | vector |
 | closed fermion loop | $-1$ and a trace | — |
 | exchange of two fermions | $-1$ | — |
 
@@ -71,8 +71,8 @@ photon's numerator is Feynman gauge's; the gauge-dependent part is proportional 
 conserved current, which is the Ward identity of the section below.
 
 **The power of the coupling.** Every amplitude is a product of vertices, so its order is the vertex count. All five
-processes have two vertices and are order $ϙ^{2}$; the Coulomb amplitude is the one exception in appearance, a
-single vertex against an external static source, and its cross section is still order $ϙ^{2}$ because the source
+processes have two vertices and are order $8\pi^{2}e^{2}$; the Coulomb amplitude is the one exception in appearance, a
+single vertex against an external static source, and its cross section is still order $8\pi^{2}e^{2}$ because the source
 current carries one power.
 
 **The two signs.** $-1$ per closed fermion loop and $-1$ per exchange of two fermions. At tree level the second rule is
@@ -119,15 +119,15 @@ is exact to the digits shown: $t=-5.34\times10^{-40}$.
 The cleanest case is $e^{+}e^{-}\to\mu^{+}\mu^{-}$, one $s$-channel photon:
 
 $$
-i\mathcal M=iϙ^{2}\left(i\bar v(p_2)\,\vec e_{\mu}\,u(p_1)\,\vec e_{\mathrm{spt}(\mu)}\right)\;
+i\mathcal M=i8\pi^{2}e^{2}\left(i\bar v(p_2)\,\vec e_{\mu}\,u(p_1)\,\vec e_{\mathrm{spt}(\mu)}\right)\;
 \frac{1}{s}\left(i\bar u(p_3)\,\vec e_{\mu}\,v(p_4)\,\vec e_{\mathrm{spt}(\mu)}\right),
 $$
 
 and its spin-summed, averaged square is
 
 $$
-\overline{|\mathcal M|^{2}}=2ϙ^{4}\frac{t^{2}+u^{2}}{s^{2}}
-=ϙ^{4}\bigl(1+\cos^{2}\theta\bigr)
+\overline{|\mathcal M|^{2}}=128\pi^{4}e^{4}\frac{t^{2}+u^{2}}{s^{2}}
+=64\pi^{4}e^{4}\bigl(1+\cos^{2}\theta\bigr)
 $$
 
 in the massless limit, with $t=-s(1-\cos\theta)/2$ and $u=-s(1+\cos\theta)/2$.
@@ -137,7 +137,7 @@ fermion currents:
 
 $$
 \frac14\sum_{\mathrm{spins}}|\mathcal M|^{2}
-=\frac{ϙ^{4}}{4s^{2}}\,L^{e}_{\mu\nu}L_{e,\mu\nu},
+=\frac{64\pi^{4}e^{4}}{4s^{2}}\,L^{e}_{\mu\nu}L_{e,\mu\nu},
 \qquad
 L_{\mu\nu}=4\bigl[p_\mu q_\nu+p_\nu q_\mu-(p\cdot q)\delta_{\mu\nu}\bigr]
 $$
@@ -154,7 +154,7 @@ The $1/4$ and the $8$ combine to the $2$ of the displayed square. Finally
 $t^{2}+u^{2}=(s^{2}/2)(1+\cos^{2}\theta)$, because $(1-\cos\theta)^{2}+(1+\cos\theta)^{2}=2(1+\cos^{2}\theta)$, which is the second equality.
 
 **The cross section.** With $\mathrm d\sigma/\mathrm d\Omega=\overline{|\mathcal M|^{2}}/(64\pi^{2}s)$ and
-$ϙ^{2}=4\pi2\pi\alpha_u$,
+$8\pi^{2}e^{2}=8\pi^{2}\alpha_u=4\pi\cdot2\pi\alpha_u$,
 
 $$
 \frac{\mathrm d\sigma}{\mathrm d\Omega}
@@ -193,7 +193,7 @@ vanishes as $x\to0$.
 
 $$
 \overline{|\mathcal M|^{2}}
-=2ϙ^{4}\left[\frac{s^{2}+u^{2}}{t^{2}}+\frac{t^{2}+u^{2}}{s^{2}}
+=128\pi^{4}e^{4}\left[\frac{s^{2}+u^{2}}{t^{2}}+\frac{t^{2}+u^{2}}{s^{2}}
 +\frac{2u^{2}}{st}\right],
 $$
 
@@ -378,10 +378,10 @@ non-relativistic regime; the tree cross section is the Born term those correctio
 ## Checks
 
 1. The processes. Five, two diagrams each; the Coulomb limit is one diagram against a static source.
-2. The coupling power. $ϙ^{2}$ for all five, from two vertices.
+2. The coupling power. $8\pi^{2}e^{2}$ for all five, from two vertices.
 3. The constraint. $s+t+u=4m^{2}$; massless, $s+t+u=0$.
 4. Right angles. $t=u=-s/2$; at $\sqrt{s}=3.27\times10^{-20}$, $t=-5.34\times10^{-40}$.
-5. The worked square. $2ϙ^{4}(t^{2}+u^{2})/s^{2}=ϙ^{4}(1+\cos^{2}\theta)$.
+5. The worked square. $128\pi^{4}e^{4}(t^{2}+u^{2})/s^{2}=64\pi^{4}e^{4}(1+\cos^{2}\theta)$.
 6. The differential cross section. $\mathrm d\sigma/\mathrm d\Omega=(2\pi\alpha_u)^{2}(1+\cos^{2}\theta)/(4s)$.
 7. The numbers at $\sqrt{s}=3.27\times10^{-20}$. $3.16\times10^{32}$ per unit solid angle at $90^\circ$; $5.29\times10^{33}$ total.
 8. The scaling. $\sigma\propto1/s$; at $\sqrt{s}=6.54\times10^{-20}$ the total is $1.32\times10^{33}$.
@@ -397,7 +397,7 @@ non-relativistic regime; the tree cross section is the Born term those correctio
 Five tree processes, two diagrams each, one coupling. The amplitude is the coupling squared times a spinor string times
 a propagator; the signs are the exchange's; and the gauge invariance is the Ward identity on the external legs.
 
-The worked $s$-channel example gives $\overline{|\mathcal M|^{2}}=ϙ^{4}(1+\cos^{2}\theta)$ and
+The worked $s$-channel example gives $\overline{|\mathcal M|^{2}}=64\pi^{4}e^{4}(1+\cos^{2}\theta)$ and
 $\mathrm d\sigma/\mathrm d\Omega=(2\pi\alpha_u)^{2}(1+\cos^{2}\theta)/(4s)$, which is $3.16\times10^{32}$ per unit solid angle at $90^\circ$ and
 $\sqrt{s}=3.27\times10^{-20}$. The other four add one diagram, one sign or one polarisation sum, and each has its own article.
 
@@ -412,7 +412,7 @@ singularity, the $Z$ that takes over above $2.98\times10^{-18}$, and the binding
 | $s,t,u$ | the Mandelstam variables, $s+t+u=\sum m_i^{2}$ |
 | $u_s,v_s$ | the spinors; $\bar u,\bar v$ their conjugates |
 | $\epsilon_\mu$ | the photon polarisation |
-| $ϙ$ | the charge, $ϙ^{2}=4\pi2\pi\alpha_u$ |
+| $e$ | the charge, $e^{2}=\alpha_u=1/861.023$; the amplitude carries $8\pi^{2}e^{2}=4\pi(2\pi\alpha_u)$ |
 | $r_e$ | the classical electron radius, $2\pi\alpha_u/m$ |
 | $E_{\mathrm{CM}}$ | $\sqrt{s}$ |
 | $\mathrm d\Phi_n$ | the $n$-body phase space |

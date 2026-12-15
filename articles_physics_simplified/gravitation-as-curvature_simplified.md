@@ -11,7 +11,7 @@
 
 ### 1. A force is what an accelerometer reads
 
-Newtonian mechanics defines a force by its effect on motion, $F=ma$, and the relativistic form is $a_\mu=\sum_\nu\varepsilon_\nu u_\nu\nabla_\nu u_\mu\neq0$; a force, in the only sense mechanics gives the word, is a term in an equation of motion that produces *proper* acceleration, and proper acceleration is what an accelerometer reads. A body in free fall follows a geodesic, and along a geodesic $\sum_\nu\varepsilon_\nu u_\nu\nabla_\nu u_\mu=0$ identically, so an accelerometer released with the apple reads zero. A supported observer at fixed $r$ has $u=f^{-1/2}\partial_t$, and the only non-zero component is $a^{r}=\Gamma_{rtt}(u_t)^{2}=M/r^{2}$, with magnitude $|a|=\sqrt{g_{rr}}\,a^{r}=M/(r^{2}\sqrt f)=M r^{-2}(1-2M/r)^{-1/2}$ — the gravimeter reads the proper acceleration of the observer being held up.
+Newtonian mechanics defines a force by its effect on motion, $F=ma$, and the relativistic form is $a_\mu=\sum_\nu\varepsilon_\nu u_\nu\nabla_\nu u_\mu\neq0$; a force, in the only sense mechanics gives the word, is a term in an equation of motion that produces *proper* acceleration, and proper acceleration is what an accelerometer reads. A body in free fall follows a geodesic, and along a geodesic $\sum_\nu\varepsilon_\nu u_\nu\nabla_\nu u_\mu=0$ identically, so an accelerometer released with the apple reads zero. A supported observer at fixed $r$ has $u=f^{-1/2}\partial_t$, and the only non-zero component is $a_r=\Gamma_{rtt}(u_t)^{2}=M/r^{2}$, with magnitude $|a|=\sqrt{g_{rr}}\,a_r=M/(r^{2}\sqrt f)=M r^{-2}(1-2M/r)^{-1/2}$ — the gravimeter reads the proper acceleration of the observer being held up.
 
 | $r$ | $a_{\mathrm{mag}}$ | $M/r^{2}$ | ratio |
 | --- | --- | --- | --- |

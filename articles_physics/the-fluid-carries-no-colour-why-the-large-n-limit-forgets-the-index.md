@@ -102,7 +102,7 @@ it. The fluid's $n$ is the trace part; the adjoint part is not in the descriptio
 
 **The algebra of the sum.** The order of operations is a statement about traces, and the traces are worth writing once.
 
-**The singlet projector.** A colour-singlet pair is projected by $\delta_{i}^{\ j}\delta_{k}^{\ l}/N$. The $1/N$ is
+**The singlet projector.** A colour-singlet pair is projected by $\delta_{ij}\delta_{kl}/N$. The $1/N$ is
 what makes the projection normalised, and it is the first place the index disappears.
 
 **The quark loop.** A closed quark line contributes $N$ after the trace. The $N$ combines with $g_s^{2}$ to give

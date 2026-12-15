@@ -36,7 +36,7 @@ slots act on, and it computes its value on two configurations so that the functi
 
 **Standing.** The conventions are those of *Frame and Metric Conventions*: the metric is $\delta_{\imath\jmath}$ with
 four $+1$, the weight is $\varepsilon=(1,-1,-1,-1)$, the temporal coordinate of the material frame is the length
-$r'_{t}=t'$, and the charge is $ϙ$ with $ϙ^{2}/(4\pi)=\alpha$.
+$r'_{t}=t'$, and the charge is $e$ with $e^{2}=\alpha_u=1/861.023$ (unrationalized: Coulomb potential $e/r$, force $e_1e_2/r^{2}$).
 
 ## The Expression
 
@@ -145,16 +145,16 @@ not zero — it is $\int(|\vec E|^{2}+|\vec B|^{2})/2$ — and the action is. A 
 result is wrong; the distinction between $\mathcal L$ and the Hamiltonian density is exactly the distinction this
 article's next slot makes.
 
-**A static Coulomb field.** For $\vec E=ϙ\vec u_r/(4\pi r^{2})$ and $\vec B=0$, the density is
+**A static Coulomb field.** For $\vec E=e\vec u_r/r^{2}$ and $\vec B=0$, the density is
 $-\tfrac12|\vec E|^{2}$, and over a time $T$ and a ball of radius $r_0$,
 
 $$
-S=-\frac T2\int_{r<r_0}\mathrm d^{3}r\,|\vec E|^{2}
-=-\frac T2\cdot\frac{ϙ^{2}}{4\pi r_0}
-=-\frac{ϙ^{2}T}{8\pi r_0},
+S=-\frac{T}{8\pi}\int_{r<r_0}\mathrm d^{3}r\,|\vec E|^{2}
+=-\frac{T}{8\pi}\cdot\frac{4\pi e^{2}}{r_0}
+=-\frac{e^{2}T}{2r_0},
 $$
 
-with the energy $E_{\text{field}}=-S/T=ϙ^{2}/(8\pi r_0)$, divergent as $r_0\to0$ and finite for a smeared
+with the energy $E_{\text{field}}=-S/T=e^{2}/(2r_0)$, divergent as $r_0\to0$ and finite for a smeared
 source. The sign is the one a static field must have: the Lagrangian is negative because a static configuration sits
 at the bottom of the potential and its action is minus the energy times the time. The divergence is the classical
 self-energy, and the article records it as a number and not as a defect — the quantum treatment of it is the
@@ -219,7 +219,7 @@ derivative's dependence on $A_{\jmath}$, the current:
 $$
 \delta S_{\text{int}}=-\int\mathrm d^{4}r\,J_{\jmath}\,\delta A_{\jmath} ,
 \qquad
-J_{\jmath}=2\piϙ\sum_f\left(i\bar{\tilde{Ξ}}_f\,\vec e_{\jmath}\,Q_f\,\tilde{Ξ}_f\,\vec e_{\mathrm{spt}(\jmath)}\right) ,
+J_{\jmath}=2\pi e\sum_f\left(i\bar{\tilde{Ξ}}_f\,\vec e_{\jmath}\,Q_f\,\tilde{Ξ}_f\,\vec e_{\mathrm{spt}(\jmath)}\right) ,
 $$
 
 so the total variation gives $\partial_{\imath} F_{\imath\jmath}=J_{\jmath}$. The sign of the right-hand side is fixed by
@@ -318,7 +318,7 @@ argued.
 4. The measure alone. The integral of four lengths and a density is $ML^{3}T^{-2}$, an action times a speed of one.
 5. Linearity. $S=\sum_kS^{(k)}$; no count changed.
 6. The plane wave. $F^{2}=0$ pointwise, $S=0$ over every region.
-7. The Coulomb field. $S=-ϙ^{2}T/(8\pi r_0)$; energy $+ϙ^{2}/(8\pi r_0)$.
+7. The Coulomb field. $S=-e^{2}T/(2r_0)$; energy $+e^{2}/(2r_0)$.
 8. The boundary. The surface term removed by the vanishing variation.
 9. The total derivative. $\theta$ term; no equation of motion.
 10. The variation. Stationarity gives Maxwell and Dirac.

@@ -24,7 +24,7 @@ Each gluon field $G_{a,\mu}$ is a free massless vector (the non-abelian field st
 
 **Parameters.** The nine fermion masses are the only dimensionful parameters; the couplings are zero and $\theta$ drops out because the theta term carries $g_s^2$ and the free gauge field has no instanton sectors. The free layer therefore has nine parameters. The charges and colour representations are discrete data (not continuous parameters) that survive as labels.
 
-**Gauge symmetry.** The free Lagrangian is invariant under arbitrary $\mathrm{SU}(3)$ transformations of the eight gluons and $\mathrm{U}(1)$ phase rotations of the photon. Since the gluons are free, the non-abelian gauge symmetry still holds at $g_s=0$: the transformation of the gluon is $\delta G_{a,\mu}=\partial_\mu2\pi\alpha_{u,a}$, so it consists of eight independent abelian gauge symmetries plus the photon's one. Gauge fixing can be imposed independently on each of the nine fields.
+**Gauge symmetry.** The free Lagrangian is invariant under arbitrary $\mathrm{SU}(3)$ transformations of the eight gluons and $\mathrm{U}(1)$ phase rotations of the photon. Since the gluons are free, the non-abelian gauge symmetry still holds at $g_s=0$: the transformation of the gluon is $\delta G_{a,\mu}=\partial_\mu\Lambda_a$, so it consists of eight independent abelian gauge symmetries plus the photon's one. Gauge fixing can be imposed independently on each of the nine fields.
 
 ## Spectrum and Mode Expansions
 

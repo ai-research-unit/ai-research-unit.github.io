@@ -26,7 +26,7 @@ $$
 \qquad
 F=\tfrac12\bigl(\vec B^{2}-\vec E^{2}\bigr),\quad G=\vec E\cdot\vec B,
 \qquad
-B_{\mathrm c}=\frac{m^{2}}{ϙ}=5.12\times10^{-44}
+B_{\mathrm c}=\frac{m^{2}}{e/(2\pi)}=5.12\times10^{-44}
 \;}
 $$
 
@@ -36,7 +36,7 @@ with $m$ the electron's mass. The charged scalar gives a quarter of the fermion'
 include the hadronic contributions, which are an input. The effective theory is the low-energy corner, not the whole.
 
 **Standing.** The conventions are those of *Algebra and Element Conventions* and *Frame and Metric Conventions*: the
-metric carries four $+1$, the weight is $\varepsilon=(1,-1,-1,-1)$, the charge is $ϙ$ with $ϙ^{2}/(4\pi)=2\pi\alpha_u$, and
+metric carries four $+1$, the weight is $\varepsilon=(1,-1,-1,-1)$, the charge is $e$ with $e^{2}=\alpha_u=1/861.023$ (unrationalized: Coulomb potential $e/r$, force $e_1e_2/r^{2}$), and
 $h$ enters only through the angle $\theta=2\pi S$. The fields are the classical background fields, and the
 effective action is the fermion determinant's logarithm.
 
@@ -113,7 +113,7 @@ In Planck units, $m_e=1.670\times10^{-23}$ and $m_e^{4}=7.775\times10^{-92}$, so
 $3.07\times10^{85}$. The smallness is the statement that the vacuum's nonlinearity is quartic in the fields:
 two powers of $2\pi\alpha_u$ and four inverse powers of the electron mass.
 
-**Why the result is exact at this order.** The expansion is in $F/F_{\mathrm c}$ with $F_{\mathrm c}=m^{2}/ϙ$ the
+**Why the result is exact at this order.** The expansion is in $F/F_{\mathrm c}$ with $F_{\mathrm c}=m^{2}/(e/(2\pi))$ the
 critical field, and the two structures are the only gauge-invariant, Lorentz-invariant, parity-even combinations of
 four field strengths. The completeness is the fields slot's argument applied at dimension eight. There is no third
 structure: $F^{3}$ vanishes in four dimensions because the totally antisymmetric product of three field strengths has
@@ -184,7 +184,7 @@ so at the critical field the difference is $1.5\times10^{-4}$, and at a laborato
 $1.55\times10^{-4}(B/B_{\mathrm c})^{2}=8\times10^{-24}$, which is why the effect has not been seen in the
 laboratory.
 
-**The critical field.** $B_{\mathrm c}=m^{2}/ϙ=5.12\times10^{-44}$ is where the expansion parameter is one and the
+**The critical field.** $B_{\mathrm c}=m^{2}/(e/(2\pi))=5.12\times10^{-44}$ is where the expansion parameter is one and the
 effective theory stops being an expansion. Above it the pair production's imaginary part dominates, and the effective
 theory's real part is no longer the whole story. The number follows from the electron's mass and charge:
 $B_{\mathrm c}=m_e^{2}/(e/(2\pi))=5.12\times10^{-44}$.
@@ -239,7 +239,7 @@ truncation would be used.
 4. The ratio. $4:7$.
 5. The scalar. A quarter of the fermion's.
 6. The prefactor. $2(2\pi\alpha_u)^{2}/45=2.37\times10^{-6}$.
-7. The critical field. $m^{2}/ϙ=5.12\times10^{-44}$.
+7. The critical field. $m^{2}/(e/(2\pi))=5.12\times10^{-44}$.
 8. The birefringence. $\Delta n\simeq1.55\times10^{-4}(B/B_{\mathrm c})^{2}$.
 9. The matching. Three entries; no charge shift.
 10. The operators. $F^{4}$ and $F^{2}G^{2}$ at dimension eight; $F^{6}$ at twelve.
@@ -266,7 +266,7 @@ and the ratio $4:7$ is the part of the answer that the trace computes.
 | $F$ | $\tfrac12(\vec B^{2}-\vec E^{2})$, the Maxwell invariant |
 | $G$ | $\vec E\cdot\vec B$, the pseudoscalar invariant |
 | $m$ | the loop fermion's mass, the electron's |
-| $B_{\mathrm c}$ | $m^{2}/ϙ$, the critical field |
+| $B_{\mathrm c}$ | $m^{2}/(e/(2\pi))$, the critical field |
 | $\Lambda$ | the cut, $m_e$ |
 | $\Delta n$ | the birefringence, the index difference |
 | $Q_f^{4}/m_f^{4}$ | the species weight in the coefficient |

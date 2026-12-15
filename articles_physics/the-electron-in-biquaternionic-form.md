@@ -40,7 +40,7 @@ A second, less comfortable point belongs in the introduction. Almost every state
 | The field | the element $\tilde{Ξ}\in\mathbb{B}$ |
 | Free equation | $\tilde\nabla_\Phi\tilde{Ξ}_{R} = 2\pi\nu_{m_e}\tilde{Ξ}_{L}$, $(\tilde\nabla_\Phi)^{\natural}\tilde{Ξ}_{L} = 2\pi\nu_{m_e}\tilde{Ξ}_{R}$ |
 | Mass | the coefficient $m_e$ of the value-mixing pair |
-| Charge | the coupling $ϙ=-e$ in the covariant derivative (see below) |
+| Charge | the signed coupling $-e$ in the covariant derivative (see below) |
 | Spin state | the state $\tilde{Ϛ}_{\Psi}(\vec u)\in\mathbb{B}_{\Psi}$ along a declared unit direction $\vec u$ |
 | Spin observables | Hermitian elements $\tilde Q_\Psi= i \sum_{\imath\in\{x,y,z\}} h_{\imath}\vec e_{\imath}\in\mathbb{B}_{\Psi}$ |
 | Conserved current | $\tilde{J}_{\Phi} = i\,j_0 e_t + \vec j\in\mathbb{B}_{\Phi}$, with $j_0\ge0$ |
@@ -87,10 +87,10 @@ where the right-hand side uses only $i^2=-1$ and $e_t=1$: expanding the exponent
 The free biquaternion Dirac equation contains no charge. Charge enters only through the coupling of the field to the four-potential $\tilde{A}_{\Phi} = i\,a'_t\,e_t + \vec A\in\mathbb{B}_{\Phi}$. In the intrinsic form this is the minimal substitution
 
 $$
-\tilde P_{\Phi} \to \tilde P_{\Phi} - ϙ\tilde A_{\Phi}, \qquad\text{equivalently}\qquad p_{\imath} \to p_{\imath} - ϙA_{\imath},
+\tilde P_{\Phi} \to \tilde P_{\Phi} - e\tilde A_{\Phi}, \qquad\text{equivalently}\qquad p_{\imath} \to p_{\imath} - eA_{\imath},
 $$
 
-with $ϙ$ the particle's charge; for the electron $ϙ = -e$. The precise biquaternion form of this coupling is set out in the companion article *The Minimal Coupling of the Biquaternion Dirac Field to Electromagnetism*, which replaces $\tilde\nabla_\Phi$ and $(\tilde\nabla_\Phi)^{\natural}$ by the covariant derivative $\tilde\nabla_{\mathrm{gco},\Phi}$ of *Operator and Calculus Conventions* and its conjugate $(\tilde\nabla_{\mathrm{gco},\Phi})^{\natural}$, both carrying $+2\pi i\,ϙ\tilde{A}_{\Phi}$, and derives the coupled equation
+with $e$ the particle's charge; for the electron the signed charge is $-e$. The precise biquaternion form of this coupling is set out in the companion article *The Minimal Coupling of the Biquaternion Dirac Field to Electromagnetism*, which replaces $\tilde\nabla_\Phi$ and $(\tilde\nabla_\Phi)^{\natural}$ by the covariant derivative $\tilde\nabla_{\mathrm{gco},\Phi}$ of *Operator and Calculus Conventions* and its conjugate $(\tilde\nabla_{\mathrm{gco},\Phi})^{\natural}$, both carrying $+2\pi i\,e\tilde{A}_{\Phi}$, and derives the coupled equation
 
 $$
 \tilde\nabla_{\mathrm{gco},\Phi}\tilde{Ξ}_{R} = 2\pi\nu_{m_e}\tilde{Ξ}_{L}, \qquad
@@ -103,12 +103,12 @@ Four statements are worth separating.
 
 **The conservation law is derived.** Given the equation, a four-current is conserved. The current is the material-sector element $\tilde{J}_{\Phi} = i\,j_0 e_t + \vec j$, with $j_0\ge0$, and its conservation is the vanishing of the scalar part of $(\tilde\nabla_\Phi)^{\natural}\tilde{J}_{\Phi}$, that is $\partial j_0/\partial r'_t + \vec\nabla_\Phi\cdot\vec j = 0$. That the electron's conserved current is a material-sector object is a structural consequence of the equation, not an added assumption. What is not derived is the bilinear itself: it is not a product of the field with its own conjugate inside the algebra, because it carries an adjoint read through a form, and a pairing of two elements is not an element. It is displayed, once and in the older formulation, in *Matrix Representations Conventions*, §*The Clifford Structure*, and *The Minimal Coupling of the Biquaternion Dirac Field to Electromagnetism* shows that no bilinear of the field alone takes its place. No step of this article uses it: the conservation law just stated is all that the sections below need.
 
-**The value and sign of the charge are inserted.** Nothing in the algebra fixes $e$, explains why charge is quantised, or explains why the electron and the proton have equal and opposite charge. The equation with $ϙ = -e$ and the equation with $ϙ = +e$ have the same form, related by $\tilde{A}_{\Phi}\to-\tilde{A}_{\Phi}$; the labelling of which branch is the electron is a convention. Charge conjugation makes this explicit: the equation admits a symmetry that exchanges the two frequency branches and reverses the sign of the current, and the operator that realises it is displayed in *Matrix Representations Conventions*, §*The $M_4(\mathbb{C})$ Pauli Representation*, §*The Sixteen Basis Operators in the Idempotent Frame*. The framework represents both signs of charge on the same footing.
+**The value and sign of the charge are inserted.** Nothing in the algebra fixes $e$, explains why charge is quantised, or explains why the electron and the proton have equal and opposite charge. The equation with $-e$ and the equation with $e = +e$ have the same form, related by $\tilde{A}_{\Phi}\to-\tilde{A}_{\Phi}$; the labelling of which branch is the electron is a convention. Charge conjugation makes this explicit: the equation admits a symmetry that exchanges the two frequency branches and reverses the sign of the current, and the operator that realises it is displayed in *Matrix Representations Conventions*, §*The $M_4(\mathbb{C})$ Pauli Representation*, §*The Sixteen Basis Operators in the Idempotent Frame*. The framework represents both signs of charge on the same footing.
 
-**The electron's Coulomb field is an $\mathbb{B}_{\Psi}$ object.** For a point charge $ϙ$ at rest the field-strength biquaternion is, from the companion article on Maxwell's equations,
+**The electron's Coulomb field is an $\mathbb{B}_{\Psi}$ object.** For a point charge $e$ at rest the field-strength biquaternion is, from the companion article on Maxwell's equations,
 
 $$
-\tilde{F}(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z) = \frac{i\,ϙ\,\vec u_x}{\epsilon\,\|(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z)\|^2},
+\tilde{F}(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z) = \frac{i\,e\,\vec u_x}{\epsilon\,\|(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z)\|^2},
 $$
 
 a purely imaginary vector, hence an element of the Hermitian subspace $\mathbb{B}_{\Psi}$, with $\vec u_x = (r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z)/\|(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z)\|$ the radial unit vector. The electron's charge shows itself, in the framework, through a field in the informational sector, while its current lies in the material sector. The two faces of the same charge sit in opposite halves of the algebra.
@@ -160,16 +160,16 @@ with $\vec\nu_\Phi^2$ the Euclidean square $\nu_{x}^2+\nu_{y}^2+\nu_{z}^2$, whic
 The Dirac description yields one celebrated number. Carrying the biquaternion Dirac equation to the non-relativistic regime — the computation is performed in the companion solutions article and its exercise — eliminates the small part and leaves the Pauli equation with the spin term. That term is the Hermitian element
 
 $$
--\frac{ϙ}{4\pi\nu_{m_e}}\,i\,\vec B \in \mathbb{B}_{\Psi} .
+-\frac{e}{4\pi\nu_{m_e}}\,i\,\vec B \in \mathbb{B}_{\Psi} .
 $$
 
-Writing the coupling as $-\vec\mu\cdot\vec B$ identifies $\vec\mu = (ϙ/m_e)\vec S$, with the spin components $\tilde S_{\Psi,k} =\frac{1}{4\pi}i\vec e_{\imath}$, which is $\vec\mu = g\,(ϙ/2m_e)\vec S$ with
+Writing the coupling as $-\vec\mu\cdot\vec B$ identifies $\vec\mu = (e/m_e)\vec S$, with the spin components $\tilde S_{\Psi,k} =\frac{1}{4\pi}i\vec e_{\imath}$, which is $\vec\mu = g\,(e/2m_e)\vec S$ with
 
 $$
 g = 2 .
 $$
 
-The coefficient $1/2m_e$ is produced by the elimination, not put in by hand: this is Dirac's tree-level prediction, here a property of the biquaternionic mass term. For the electron, $ϙ = -e$, so
+The coefficient $1/2m_e$ is produced by the elimination, not put in by hand: this is Dirac's tree-level prediction, here a property of the biquaternionic mass term. For the electron the signed charge is $-e$, so
 
 $$
 \boxed{\;\vec\mu_e = -\frac{e}{m_e}\vec S = -g\,\frac{e}{2m_e}\vec S, \qquad g = 2\;},
@@ -194,7 +194,7 @@ half of one radian of the mass phase, $9.5326\times10^{21}$. These are the stand
 
 The framework's temptation is to read the trembling as the observable face of the complexification — positive- and negative-energy branches being the two sectors. The companion article tests that identification and refutes it. The energy sign is the sign of the eigenvalue of a Hamiltonian whose terms multiply the field on the right, through the action $\tilde Q\mapsto i\tilde Q\vec e_x$, and no element of $\mathbb{B}$ does that by left multiplication, while the sectors are the two signs of the star. The two are also splits of different objects: a family of solutions and the values it takes. What survives is a relation of scale and phase: at rest the trembling frequency is exactly twice the rest-energy sector-rotation frequency $2\pi\nu_{m_e}$, because the trembling phase is the square of the free-evolution phase. For the electron this means that its rest energy sets both the rate at which the sectors rotate into one another and the frequency of the trembling, without the trembling being an informational-sector effect.
 
-**The period, and what it does not settle.** The frequency has a reciprocal, and the corpus does not print it: $\tau_\zeta=2\pi/\omega_Z=1/(2\nu_{m_e})=2.9944\times10^{22}$ Planck times, that is $4.0466\times10^{-21}$ s, the time in which a circulation of radius $\frac{1}{4\pi\nu_{m_e}}$ at the limiting speed closes. That the number is $2\pi/\omega_Z$ is arithmetic. That there is a period, and therefore a motion that returns, is a reading — it is taken up as a hypothesis and not as a result in [The Electron Clock as a Literal Object](the-electron-clock-as-a-literal-object.html), and the result above stands against it unchanged: the trembling is not a sector effect. What that article adds is only that a frequency whose amplitude and frequency multiply to one is the frequency of a path of known radius, and it pays for the addition with the magnetic moment, which a charge loop at that radius reproduces only to a factor of two.
+**The period, and what it does not settle.** The frequency has a reciprocal, and the corpus does not print it: $\tau_\zeta=2\pi/\omega_Z=1/(2\nu_{m_e})=2.9944\times10^{22}$ Planck times (laboratory quotation $4.0466\times10^{-21}$ s), the time in which a circulation of radius $\frac{1}{4\pi\nu_{m_e}}$ at the limiting speed closes. That the number is $2\pi/\omega_Z$ is arithmetic. That there is a period, and therefore a motion that returns, is a reading — it is taken up as a hypothesis and not as a result in [The Electron Clock as a Literal Object](the-electron-clock-as-a-literal-object.html), and the result above stands against it unchanged: the trembling is not a sector effect. What that article adds is only that a frequency whose amplitude and frequency multiply to one is the frequency of a path of known radius, and it pays for the addition with the magnetic moment, which a charge loop at that radius reproduces only to a factor of two.
 
 ## The Two Values of the Chirality
 
@@ -268,7 +268,7 @@ The electron's data are not confined to either sector: state-like and field-stre
 | $\langle\tilde Q\rangle_\natural = \tilde Q\tilde Q^\natural$ | Quaternionic norm |
 | $2\,\mathrm{Sc}(\tilde Q_1\tilde Q_2)$ | Trace pairing, read as $2\,\mathrm{Sc}(\tilde Q_1\tilde Q_2)$ at normalisation |
 | $\tilde{J}_{\Phi} = i\,j_0 e_t + \vec j$ | Conserved four-current, in $\mathbb{B}_{\Phi}$ |
-| $\tilde{F} = iϙ\vec u_x/(\epsilon\|(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z)\|^2)$ | Coulomb field of a point charge, in $\mathbb{B}_{\Psi}$; $\vec u_x$ the radial unit vector |
+| $\tilde{F} = ie\vec u_x/(\epsilon\|(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z)\|^2)$ | Coulomb field of a point charge, in $\mathbb{B}_{\Psi}$; $\vec u_x$ the radial unit vector |
 | $\tilde\Upsilon_{\Phi} = i\,\omega\,e_t + 2\pi\vec\nu_\Phi$ | Four-wavevector |
 | $\varepsilon=(1,-1,-1,-1)$ | Sign weights of the $\mathbb{B}_{\Phi}$ frame |
 | $m_e$, $e$, $\frac{1}{2\pi}$ | Electron mass, elementary charge, the action of one radian of phase |

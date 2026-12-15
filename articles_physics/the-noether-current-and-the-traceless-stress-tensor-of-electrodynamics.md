@@ -34,20 +34,20 @@ not solve the conservation laws. It derives the two currents, performs the impro
 
 ## The Phase Current
 
-**The derivation.** The density is invariant under the global phase $\tilde{Ξ}_f\mapsto e^{2\pi iϙQ_f\theta}\tilde{Ξ}_f$,
-$\Xi\mapsto e^{2\pi iϙ\theta}\Xi$. The Noether current of a symmetry acting on the matter fields, written in terms
+**The derivation.** The density is invariant under the global phase $\tilde{Ξ}_f\mapsto e^{2\pi ieQ_f\theta}\tilde{Ξ}_f$,
+$\Xi\mapsto e^{2\pi ie\theta}\Xi$. The Noether current of a symmetry acting on the matter fields, written in terms
 of the connection it couples to, is
 
 $$
 J_{\imath}=\frac{\partial\mathcal L_{\mathrm{em}}}{\partial(\partial_{\imath}\varsigma)}\,\delta\varsigma
 =-\frac{\partial\mathcal L_{\mathrm{em}}}{\partial A_{\imath}}
-=2\piϙ\sum_f\left(i\bar{\tilde{Ξ}}_f\,\vec e_{\imath}\,Q_f\,\tilde{Ξ}_f\,\vec e_{\mathrm{spt}(\imath)}\right) ,
+=2\pi e\sum_f\left(i\bar{\tilde{Ξ}}_f\,\vec e_{\imath}\,Q_f\,\tilde{Ξ}_f\,\vec e_{\mathrm{spt}(\imath)}\right) ,
 $$
 
-the last equality because $A_{\imath}$ appears only through $D_{\imath}=\partial_{\imath}+2\pi iϙQA_{\imath}$, so
-$\partial\mathcal L_{\mathrm{em}}/\partial A_{\imath}=-2\piϙQ\left(i\bar{\tilde{Ξ}}\,\vec e_{\imath}\,\tilde{Ξ}\,\vec e_{\mathrm{spt}(\imath)}\right)$, the $i$ of the
+the last equality because $A_{\imath}$ appears only through $D_{\imath}=\partial_{\imath}+2\pi ieQA_{\imath}$, so
+$\partial\mathcal L_{\mathrm{em}}/\partial A_{\imath}=-2\pi eQ\left(i\bar{\tilde{Ξ}}\,\vec e_{\imath}\,\tilde{Ξ}\,\vec e_{\mathrm{spt}(\imath)}\right)$, the $i$ of the
 kinetic term cancelling the $i$ inside the covariant derivative. The scalar, when present, adds its own term,
-$ϙ\,\Xi^{\natural}i\overleftrightarrow{\partial} _{\imath}\Xi$.
+$e\,\Xi^{\natural}i\overleftrightarrow{\partial} _{\imath}\Xi$.
 
 **Why it is the source.** The field equation of the connection is $\partial_{\jmath} F_{\jmath\imath}=J_{\imath}$: the
 current the theorem produces is exactly the right-hand side of Maxwell's equation, not a different object that happens
@@ -68,8 +68,7 @@ statements agree on shell, and the second is stronger: it says the current's con
 Maxwell's equation but of the structure that makes Maxwell's equation gauge invariant.
 
 **The charge.** $Q_{\text{tot}}=\int\mathrm d^{3}r\,J_0$ is the total charge, and its conservation is the integrated
-form. In the corpus's units $J_0=2\piϙ\sum_f\tilde{Ξ}_f^{\dagger}Q_f\tilde{Ξ}_f$ is the charge density, and the electron's
-$ϙ=-e$ gives the sign that makes the electron's charge negative and the proton's positive.
+form. In the corpus's units $J_0=2\pi e\sum_f\tilde{Ξ}_f^{\dagger}Q_f\tilde{Ξ}_f$ is the charge density; the electron is $Q=-1$ and the proton is $Q=+1$, which gives the electron a negative charge and the proton a positive one.
 
 ## The Canonical Stress Tensor
 
@@ -179,12 +178,12 @@ classically, and the trace reappears at one loop — that is the anomaly.
 **The quantum trace.** With the vacuum polarisation's coefficient in hand,
 
 $$
-\langle T_{\imath\imath}\rangle=\frac{\beta(ϙ)}{2ϙ}\,F^{2},
+\langle T_{\imath\imath}\rangle=\frac{\beta(e)}{2e}\,F^{2},
 \qquad
-\beta(ϙ)=\frac{ϙ^{3}}{12\pi^{2}}\ \text{per Dirac species},
+\beta(e)=\frac{2e^{3}}{3}\ \text{per Dirac species},
 $$
 
-so the coefficient is $ϙ^{2}/(24\pi^{2})=\alpha/(6\pi)$ per species, weighted by $Q_f^{2}$ and summed. The
+so the coefficient is $e^{2}/3=\alpha_u/3$ per species, weighted by $Q_f^{2}$ and summed. The
 statement is the same coefficient the regulator slot obtains from the renormalisation of the charge, read in the
 trace channel instead of the vertex channel. Two channels, one number: the trace of the stress tensor and the slope of
 the coupling are the same anomaly.
@@ -220,9 +219,9 @@ Noether current of a symmetry, and each fails in a different way.
 | current | symmetry | classical conservation | quantum fate |
 |---|---|---|---|
 | $J_{\imath}$ | local phase | $\partial_{\imath} J_{\imath}=0$, identically | exact |
-| $J^{5}_{\imath}$ | chiral phase, $m_f=0$ | $\partial_{\imath} J^{5}_{\imath}=2m_f\left(\bar{\tilde{Ξ}}\,\tilde{Ξ}\,\vec e_z\right)$ | anomalous: $+ϙ^{2}F\tilde F/(16\pi^{2})$ |
+| $J^{5}_{\imath}$ | chiral phase, $m_f=0$ | $\partial_{\imath} J^{5}_{\imath}=2m_f\left(\bar{\tilde{Ξ}}\,\tilde{Ξ}\,\vec e_z\right)$ | anomalous: $+e^{2}F\tilde F/2$ |
 | $T_{\imath\jmath}$ | translations | $\partial_{\jmath} T_{\imath\jmath}=0$ | exact |
-| $D_{\imath}=x_{\jmath} T_{\jmath\imath}$ | dilations, $m_f=0$ | $\partial_{\imath} D_{\imath}=T_{\mu\mu}=0$ | anomalous: $+\beta F^{2}/(2ϙ)$ |
+| $D_{\imath}=x_{\jmath} T_{\jmath\imath}$ | dilations, $m_f=0$ | $\partial_{\imath} D_{\imath}=T_{\mu\mu}=0$ | anomalous: $+\beta F^{2}/(2e)$ |
 
 **Why the vector current is exact.** Its conservation is the one the field equation gives identically, and no regulator
 can spoil it because no regulator breaks the local phase. The exactness is what the Ward identity states, and
@@ -245,7 +244,7 @@ category would have no charge to call its own.
 
 ## Checks
 
-1. The phase current. $J_{\imath}=-\partial\mathcal L/\partial A_{\imath}=2\piϙ\sum_f\left(i\bar{\tilde{Ξ}}_f\,\vec e_{\imath}\,Q_f\,\tilde{Ξ}_f\,\vec e_{\mathrm{spt}(\imath)}\right)$.
+1. The phase current. $J_{\imath}=-\partial\mathcal L/\partial A_{\imath}=2\pi e\sum_f\left(i\bar{\tilde{Ξ}}_f\,\vec e_{\imath}\,Q_f\,\tilde{Ξ}_f\,\vec e_{\mathrm{spt}(\imath)}\right)$.
 2. The source. $\partial_{\jmath} F_{\jmath\imath}=J_{\imath}$: the theorem's current is Maxwell's right-hand side.
 3. Conservation, two ways. Field equation plus antisymmetry; second Noether off shell.
 4. The canonical tensor. Asymmetric, gauge-dependent; the change is a total derivative plus a field-equation term.
@@ -256,7 +255,7 @@ category would have no charge to call its own.
 9. The momentum. $T_{0i}=(\vec E\times\vec B)_i$, checked on the components.
 10. The trace. $\delta_{\imath\imath}=4$ gives $F^{2}-F^{2}=0$.
 11. The fermion's trace. $m_f\bar{\tilde{Ξ}}_f\tilde{Ξ}_f$; zero for $m_f=0$ classically.
-12. The quantum trace. $\beta/(2ϙ)F^{2}$, coefficient $\alpha/(6\pi)$ per species.
+12. The quantum trace. $\beta/(2e)F^{2}$, coefficient $e^{2}/3=\alpha_u/3$ per species.
 13. The balance. $\partial_{\jmath} T_{\imath\jmath}=-F_{\imath\alpha}J_\alpha$; total conserved.
 14. The freedom. A conformal superpotential survives; for Maxwell none exists.
 
@@ -279,7 +278,7 @@ decomposes, and the quantity whose trace measures the breaking of scale invarian
 | $T_{\imath\jmath}$ | the stress tensor |
 | $T^{\text{can}}$ | the canonical tensor, before improvement |
 | $\Sigma_{\alpha\imath\jmath}$ | the superpotential, antisymmetric in $\alpha\imath$ |
-| $\beta(ϙ)$ | the beta function, $ϙ^{3}/(12\pi^{2})$ per species |
+| $\beta(e)$ | the beta function, $2e^{3}/3$ per species |
 
 ## Further Reading
 

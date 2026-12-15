@@ -118,7 +118,7 @@ What the two results say together is that the pressure of a massive field is int
 | --- | --- | --- |
 | the tensor | $S_{k\imath\jmath}$, antisymmetric in $\mu\jmath$ | 24 |
 | the Frenkel condition | $\sum_{\jmath} S_{k\imath\jmath}v_{\Phi,\jmath}=0$ | 12 |
-| the time slice at an event | $S^{0ij}$ | 3 |
+| the time slice at an event | $S_{0ij}$ | 3 |
 | the polar element | $\rho\tfrac{h}{4\pi}i\vec u_s$ | 3 |
 
 The first cut is the condition and the second is a slice. The Frenkel condition removes, for each $\upsilon$, the one component along the flow, leaving twelve. Of the twelve, the slice at an event with the flow's own time direction is the spin density and has three independent components; the other nine are the spatial current of the spin, and they are not slots of the element that carries the density.

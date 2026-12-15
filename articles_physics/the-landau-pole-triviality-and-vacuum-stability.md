@@ -86,9 +86,9 @@ Where that sits.
 | Comparison | Value |
 |---|---|
 | $\Lambda_{\mathrm{Landau}}$ | $5.882\times10^{21}$ |
-| Planck scale | $0.392$ |
-| Ratio | $1.5\times10^{22}$ |
-| In Planck masses | $1.5\times10^{22}\,M_{\mathrm{Pl}}$ |
+| Planck scale | $1$ |
+| Ratio | $5.882\times10^{21}$ |
+| In Planck masses | $5.882\times10^{21}\,m_P$ |
 
 So the pole is not reached. Whatever replaces the Standard Model does so at or below the Planck scale, and the hypercharge coupling at that scale is still small.
 
@@ -101,7 +101,7 @@ The coupling along the way, which is the more useful table.
 | $3.268\times10^{-16}$ | $0.367$ | — |
 | $3.268\times10^{-9}$ | $0.407$ | $14\%$ above the input |
 | $3.268\times10^{-4}$ | $0.446$ | $25\%$ |
-| $M_{\mathrm{Pl}}$ | $0.476$ | $33\%$, still perturbative |
+| $m_P$ | $0.476$ | $33\%$, still perturbative |
 
 **The physical statement.** $g_{\mathrm Y}$ grows by a third over thirty-eight e-folds. That is not a crisis; it is the mark of an abelian factor with matter that carries hypercharge. The growth is slow because $b_1$ is small and because logarithms are logarithms.
 
@@ -141,7 +141,7 @@ where $N_g=3$. The non-abelian case has a large negative connection term and a s
 
 What this costs the framework's picture. It means that the one coupling the framework supplies most naturally — the central abelian one, whose parameter $ϙ$ [Nineteen and Nineteen](nineteen-and-nineteen-the-parameter-count-before-and-after-the-rotation.html) counts as entry 14 — is precisely the one that cannot be UV-complete on its own. The framework's most native object is its least UV-safe one. That is an honest observation and it has no remedy inside the algebra.
 
-The contrast with QCD, which is the corpus's reference case. [The asymptotic-freedom article](asymptotic-freedom-and-the-running-of-the-strong-coupling.html) records $b_3=-7$ and the resulting screening: $g_s$ falls from $1.221$ at $M_Z$ to $0.49$ at $M_{\mathrm{Pl}}$, a factor of $2.5$. The two couplings move in opposite directions from the same starting magnitude, and the difference is entirely the representative self-interaction.
+The contrast with QCD, which is the corpus's reference case. [The asymptotic-freedom article](asymptotic-freedom-and-the-running-of-the-strong-coupling.html) records $b_3=-7$ and the resulting screening: $g_s$ falls from $1.221$ at $M_Z$ to $0.49$ at $m_P$, a factor of $2.5$. The two couplings move in opposite directions from the same starting magnitude, and the difference is entirely the representative self-interaction.
 
 ## Triviality: a Fundamental Scalar Cannot Be Both Weak and Complete
 
@@ -175,13 +175,13 @@ The bound as a function of cutoff.
 | $3.268\times10^{-16}$ | $1.78$ | $1.516\times10^{-17}$ | $0.270$ |
 | $3.268\times10^{-14}$ | $0.792$ | $1.013\times10^{-17}$ | $0.404$ |
 | $3.268\times10^{-9}$ | $0.332$ | $6.568\times10^{-18}$ | $0.624$ |
-| $M_{\mathrm{Pl}}$ | $0.171$ | $4.705\times10^{-18}$ | $0.868$ |
+| $m_P$ | $0.171$ | $4.705\times10^{-18}$ | $0.868$ |
 
 The direction of the bound, which is the counter-intuitive part. A *larger* cutoff gives a *tighter* bound. At $3.268\times10^{-17}$ a Higgs of $2.464\times10^{-17}$ is allowed; at the Planck scale only $4.705\times10^{-18}$ is. So triviality says: the further the theory is claimed to reach, the lighter the scalar must be.
 
 Why it is called triviality. If $\varpi_{\mathrm{cpl}}(v)$ is held fixed while $\Lambda\to\infty$, then $1/\varpi_{\mathrm{cpl}}(\Lambda)\to-\infty$, which means the theory is not defined. The only way to take the cutoff to infinity is $\varpi_{\mathrm{cpl}}(v)\to0$, that is a free field — a trivial theory. Hence: a $\xi_{\mathrm{pot}}^4$ theory in four dimensions is at best an *effective* theory with a finite cutoff. This is a rigorous lattice result, not a perturbative artefact.
 
-The saturation, and the corpus's refusal. The measured $4.088\times10^{-18}$ is $86.8\%$ of the ceiling at the Planck scale. One can say that the Standard Model is "just barely" a valid effective theory to $M_{\mathrm{Pl}}$. One can also say that any number is some percentage of some bound. The honest statement is the arithmetic: the margin is a factor $1.15$ in mass, and it is not evidence for or against anything. [The naturalness article](the-hierarchy-problem-and-naturalness.html) established the same discipline for tuning; it applies here.
+The saturation, and the corpus's refusal. The measured $4.088\times10^{-18}$ is $86.8\%$ of the ceiling at the Planck scale. One can say that the Standard Model is "just barely" a valid effective theory to $m_P$. One can also say that any number is some percentage of some bound. The honest statement is the arithmetic: the margin is a factor $1.15$ in mass, and it is not evidence for or against anything. [The naturalness article](the-hierarchy-problem-and-naturalness.html) established the same discipline for tuning; it applies here.
 
 **What the bound is not.** It is not a bound on the Higgs mass in the real world. If the Higgs is composite, $\varpi_{\mathrm{cpl}}$ is not a fundamental coupling and the argument does not apply. Triviality constrains a *fundamental* scalar, and whether the Higgs is fundamental is open.
 
@@ -195,7 +195,7 @@ The observation. Run the three connection couplings to the Planck scale with the
 | $3.268\times10^{-16}$ | $0.367$ | $0.627$ | $0.959$ | $0.592$ |
 | $3.268\times10^{-9}$ | $0.407$ | $0.560$ | $0.630$ | $0.223$ |
 | $3.268\times10^{-4}$ | $0.446$ | $0.523$ | $0.532$ | $0.086$ |
-| $M_{\mathrm{Pl}}$ | $0.476$ | $0.504$ | $0.490$ | $0.028$ |
+| $m_P$ | $0.476$ | $0.504$ | $0.490$ | $0.028$ |
 
 The numbers. At the Planck scale the three couplings are $0.476$, $0.504$ and $0.490$ — a spread of $0.028$, which is $5.7\%$ of their mean $0.490$. They do not meet, but they come within $6\%$ of doing so, at the scale where the calculation stops.
 
@@ -223,7 +223,7 @@ The $\beta$ function, term by term, at the weak scale. With $y_t=\sqrt2\,m_t/v=0
 Why that makes the answer a precision question.
 
 - The residual is a large fraction of the largest term. $\lvert-4.18\rvert$ is $72\%$ of $\lvert-6y_t^4\rvert$, and the negative term exceeds the sum of the three positive ones by a factor $3.56$. So the sum is not a near-cancellation in the arithmetic sense — but it is a *difference*, and a $20\%$ correction to any one term changes it by $20$ to $35\%$, while the *scale* at which $\varpi_{\mathrm{cpl}}$ reaches zero depends exponentially on the sum.
-- The running of $\beta$ matters as much as $\beta$. $y_t$ falls from $0.991$ at $M_Z$ to $0.42$ at $M_{\mathrm{Pl}}$, so $-6y_t^4$ falls from $-5.81$ to $-0.19$ — a factor of $30$. $\beta_{\varpi_{\mathrm{cpl}}}$ is therefore not the weak-scale number throughout: it shrinks by an order of magnitude, and once $\varpi_{\mathrm{cpl}}$ is small the $+0.25$ connection term is comparable to what remains of the top term. A one-loop estimate that holds $\beta$ fixed at its weak-scale value gives the wrong crossing scale by many orders of magnitude.
+- The running of $\beta$ matters as much as $\beta$. $y_t$ falls from $0.991$ at $M_Z$ to $0.42$ at $m_P$, so $-6y_t^4$ falls from $-5.81$ to $-0.19$ — a factor of $30$. $\beta_{\varpi_{\mathrm{cpl}}}$ is therefore not the weak-scale number throughout: it shrinks by an order of magnitude, and once $\varpi_{\mathrm{cpl}}$ is small the $+0.25$ connection term is comparable to what remains of the top term. A one-loop estimate that holds $\beta$ fixed at its weak-scale value gives the wrong crossing scale by many orders of magnitude.
 - The scheme matters. $y_t$ is defined from the top mass, and the pole mass and the $\overline{\mathrm{MS}}$ mass differ by $\Delta m_t=2.616\times10^{-19}$, which is a $5\%$ change in $y_t$ and a $20\%$ change in $y_t^4$. The instability scale is exponentially sensitive to precisely that.
 
 So the article quotes the higher-order result and labels it. The three-loop computation with $m_H=4.088\times10^{-18}$ and $m_t=5.644\times10^{-18}$ gives
@@ -280,7 +280,7 @@ The window in the top mass. For $m_H=4.088\times10^{-18}$:
 
 | Top mass | Status |
 |---|---|
-| $m_t<5.598\times10^{-18}$ | Absolute stability: $\varpi_{\mathrm{cpl}}>0$ to $M_{\mathrm{Pl}}$ |
+| $m_t<5.598\times10^{-18}$ | Absolute stability: $\varpi_{\mathrm{cpl}}>0$ to $m_P$ |
 | $5.598\times10^{-18}<m_t<5.816\times10^{-18}$ | Metastable, lifetime exceeding the age |
 | $m_t>5.816\times10^{-18}$ | Lifetime shorter than the age: effectively unstable |
 
@@ -302,7 +302,7 @@ $$
 
 and the triviality ceiling is $4.705\times10^{-18}$. The allowed window for absolute stability to the Planck scale is therefore about $[4.232,\,4.705]\times10^{-18}$, and the measured value sits $1.441\times10^{-19}$ below it.
 
-**The temptation, and the refusal.** The measured Higgs mass sits just below a stability bound and just below a triviality bound, in a window about $4.747\times10^{-19}$ wide out of a range spanning five orders of magnitude. It is tempting to read this as selection or design. The corpus records the numbers and declines the inference, for a reason [the naturalness article](the-hierarchy-problem-and-naturalness.html) already gave: the window is a bound from an *assumption* — that the Standard Model holds to $M_{\mathrm{Pl}}$ — and if new physics enters at $3.268\times10^{-9}$, which is where $\varpi_{\mathrm{cpl}}$ crosses zero, the whole window moves.
+**The temptation, and the refusal.** The measured Higgs mass sits just below a stability bound and just below a triviality bound, in a window about $4.747\times10^{-19}$ wide out of a range spanning five orders of magnitude. It is tempting to read this as selection or design. The corpus records the numbers and declines the inference, for a reason [the naturalness article](the-hierarchy-problem-and-naturalness.html) already gave: the window is a bound from an *assumption* — that the Standard Model holds to $m_P$ — and if new physics enters at $3.268\times10^{-9}$, which is where $\varpi_{\mathrm{cpl}}$ crosses zero, the whole window moves.
 
 The one legitimate inference. The crossing scale $3.268\times10^{-9}$ is below the Planck scale, so the Standard Model *as an effective theory* is self-consistent up to that scale and no further, and new physics between $10^{11}$ and $0.327$ is not merely allowed but required to prevent the vacuum from being the wrong one. That is a real constraint on model building, and it is the same constraint that makes the stability statement interesting.
 
@@ -378,7 +378,7 @@ The ledger.
 | $\Lambda_{\mathrm{pole}}(\varpi_{\mathrm{cpl}})=1.111\times10^{5}$ | **Computed** here from $24\varpi_{\mathrm{cpl}}^2$ alone |
 | The triviality ceiling table, $4.705\times10^{-18}$ at the Planck scale | **Computed** here; the criterion stated |
 | $m_{\mathrm{meas},H}/m_{H,\max}=0.868$ | **Computed** here |
-| The three couplings at $M_{\mathrm{Pl}}$, spread $0.028$ | **Computed** here |
+| The three couplings at $m_P$, spread $0.028$ | **Computed** here |
 | $\beta_{\varpi_{\mathrm{cpl}}}$ decomposition, sum $-4.13$ | **Computed** here at one loop, convention stated |
 | $\varpi_{\mathrm{cpl}}=0$ at $3.268\times10^{-9}$, $\varpi_{\mathrm{cpl}}(M_{\mathrm{Pl}})=-0.014$ | **Imported**, three loops; the one-loop value differs and is not printed |
 | $S_E=1880$, margin $10^{649}$ | **Computed** here from the imported $\varpi_{\mathrm{cpl}}$ |
@@ -398,7 +398,7 @@ The hypercharge coupling grows, because an abelian factor has no self-coupling a
 
 The quartic's growth bounds the Higgs mass from above at every cutoff: $2.464\times10^{-17}$ at $3.268\times10^{-17}$, $1.013\times10^{-17}$ at $3.268\times10^{-14}$, $4.705\times10^{-18}$ at the Planck scale. A larger cutoff gives a tighter bound, and at infinity the theory is free. The measured $4.088\times10^{-18}$ is $86.8\%$ of the Planck-scale ceiling.
 
-The three connection couplings almost meet: $0.476$, $0.504$, $0.490$ at $M_{\mathrm{Pl}}$, a spread of $5.7\%$. They do not meet, and the framework cannot complete them, because the ceiling forbids any algebra above dimension four.
+The three connection couplings almost meet: $0.476$, $0.504$, $0.490$ at $m_P$, a spread of $5.7\%$. They do not meet, and the framework cannot complete them, because the ceiling forbids any algebra above dimension four.
 
 The quartic itself turns negative, because $\beta_{\varpi_{\mathrm{cpl}}}$ is a difference of terms of order one: $-6y_t^4=-5.76$ against $+0.400+0.250+0.98$. That structure makes the answer a precision question, and the three-loop answer is $\varpi_{\mathrm{cpl}}=0$ at $3.268\times10^{-9}$ and $\varpi_{\mathrm{cpl}}(M_{\mathrm{Pl}})=-0.014$. A one-loop estimate gets the sign right and the scale wrong by orders of magnitude, which is why the corpus prints the order with the number.
 
@@ -422,7 +422,7 @@ The framework supplies one structural result — the sign of $b_1$ — one regul
 | $H_0$ | Hubble constant, $4.901\times10^{-62}$ |
 | $m_{\mathrm{crit},t}$ | Top mass at the stability edge, $5.598\times10^{-18}$ |
 | $m_{\mathrm{crit},h}$ | Higgs mass at the stability edge, $4.232\times10^{-18}$ |
-| $M_{\mathrm{Pl}}$ | Planck scale, $0.399$ |
+| $m_P$ | Planck scale, $1$ |
 
 ## Further Reading
 

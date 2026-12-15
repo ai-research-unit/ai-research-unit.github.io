@@ -27,7 +27,7 @@ $$
 [j_0(\vec x),j_k(\vec y)]=i\partial_k\delta^{3}(\vec x-\vec y)
 +\text{the Schwinger term},
 \qquad
-\rho_Q=ϙ\,\tilde{Ξ}^{\natural}\tilde{Ξ}
+\rho_Q=e\,\tilde{Ξ}^{\natural}\tilde{Ξ}
 \;}
 $$
 
@@ -37,7 +37,7 @@ coefficient from first principles; the coefficient is the vacuum polarisation's,
 
 **Standing.** The conventions are those of *Algebra and Element Conventions* and *Frame and Metric Conventions*: the
 metric is $\delta_{\imath\jmath}$ with four $+1$, the weight is $\varepsilon=(1,-1,-1,-1)$, the measure is
-$\mathrm d^4r_\Phi$, the charge is $ϙ$ with $ϙ^{2}/(4\pi)=2\pi\alpha_u$, and the constant of action is $1$, so the angle
+$\mathrm d^4r_\Phi$, the charge is $e$ with $e^{2}=\alpha_u=1/861.023$ (unrationalized: Coulomb potential $e/r$, force $e_1e_2/r^{2}$), and the constant of action is $1$, so the angle
 $\theta=2\pi S$ is the phase and one quantum of action is one unit of the count.
 
 ## The Two Levels
@@ -51,8 +51,8 @@ structure integrates away; at the density level it leaves a contact term.
 | level | the object | its bracket | what fixes the bracket |
 |---|---|---|---|
 | charge | $Q=\int\mathrm d^{3}x\,j_0(\vec x)$ | $[Q,Q']=0$ | the group is abelian, and the contact term is a total divergence |
-| density | $j_0(\vec x)=ϙ\,n(\vec x)$ | $[j_0(\vec x),j_0(\vec y)]=0$ for $(\vec x-\vec y)^{2}>0$ | locality, and the bilinear is neutral |
-| vector current | $j_k(\vec x)=ϙ\,n v_k$ | $[j_0,j_k]=i\partial_k\delta^{3}+S_k\delta^{3}$ | canonical normalisation, and $S_k$ is the Schwinger term |
+| density | $j_0(\vec x)=e\,n(\vec x)$ | $[j_0(\vec x),j_0(\vec y)]=0$ for $(\vec x-\vec y)^{2}>0$ | locality, and the bilinear is neutral |
+| vector current | $j_k(\vec x)=e\,n v_k$ | $[j_0,j_k]=i\partial_k\delta^{3}+S_k\delta^{3}$ | canonical normalisation, and $S_k$ is the Schwinger term |
 | axial current | $j^{5}_k(\vec x)$ | the same form, with $S^{5}_k$ | the triangle, which fixes $S^{5}_k$ and cannot remove it |
 
 **The charges commute, and the proof is an integration.** Write the two charges as integrals and commute them:
@@ -83,17 +83,17 @@ charge's conservation in its strongest form: not a conserved matrix element, but
 **The charge's expression.** Read the density slot as an operator:
 
 $$
-Q=2\piϙ\sum_f Q_f\int\mathrm d^{3}x\,\tilde{Ξ}_f^{\dagger}\tilde{Ξ}_f ,
+Q=2\pie\sum_f Q_f\int\mathrm d^{3}x\,\tilde{Ξ}_f^{\dagger}\tilde{Ξ}_f ,
 $$
 
 the number operator weighted by the charges. The factor $2\pi$ is the one-quantum conversion: the phase
 $\theta=2\pi S$ is a pure number, its conjugate is the number, and one quantum of action is one unit of the count. The
-eigenvalues are therefore integer multiples of $ϙ Q_f$, and the charge is quantised because the number is.
+eigenvalues are therefore integer multiples of $e Q_f$, and the charge is quantised because the number is.
 
 **A worked density.** For copper the conduction-electron density is $n=5.65\times10^{-75}$, so the charge
 density is $\rho_Q=en=3.41\times10^{-2}\times5.65\times10^{-75}=1.93\times10^{-76}$. The number
 density is the amplitude squared, $\tilde{Ξ}^{\natural}\tilde{Ξ}=n$, and the charge density is that number times the one charge
-$ϙ$. Nothing in the multiplication knows about the phase, which is why the density and the current are independent
+$e$. Nothing in the multiplication knows about the phase, which is why the density and the current are independent
 data at this level.
 
 ## The Vector Current
@@ -129,8 +129,8 @@ $$
 $$
 
 and the c-number *is* the charge's commutator with the current. But the current is neutral and gauge invariant: $Q$
-generates the constant phase shift $\varsigma\mapsto\varsigma+ϙ\chi$, and $j_k$ is built from
-$\partial_k\varsigma-ϙ A_k$, which that shift does not move. Hence $[Q,j_k]=0$ and $S_k=0$. The formal contact
+generates the constant phase shift $\varsigma\mapsto\varsigma+e\chi$, and $j_k$ is built from
+$\partial_k\varsigma-e A_k$, which that shift does not move. Hence $[Q,j_k]=0$ and $S_k=0$. The formal contact
 term is removable by a gauge-invariant regulator, and the regulated abelian vector algebra has no central charge.
 
 **What survives.** The derivative term survives: the density and the current do not commute at coincident points, even
@@ -142,12 +142,12 @@ non-trivial at the current level.
 | setting | the c-number $S_k$ | status |
 |---|---|---|
 | $3+1$ vector, regulated | $0$ | a removable contact term; $[Q,j_k]=0$ |
-| $3+1$ axial | $\proptoϙ^{2}\epsilon_{0kji}\partial_jA_i$ | fixed by the triangle; the regulator cannot remove it |
-| $1+1$ vector (Schwinger model) | $ϙ^{2}/\pi$ | a genuine central charge, $c=1$; the photon acquires the mass $ϙ/\sqrt{\pi}$ |
+| $3+1$ axial | $\proptoe^{2}\epsilon_{0kji}\partial_jA_i$ | fixed by the triangle; the regulator cannot remove it |
+| $1+1$ vector (Schwinger model) | $e^{2}/\pi$ | a genuine central charge, $c=1$; the photon acquires the mass $e/\sqrt{\pi}$ |
 
 The $1+1$ entry is the cleanest illustration: there the central charge is one, the bosonised radius is $1/\sqrt{\pi}$,
 and the would-be massless photon is the massive boson. The $3+1$ axial entry is the anomaly's equal-time face, and its
-coefficient is the same $ϙ^{2}/16\pi^{2}$ that the divergence carries. The vector entry is the abelian case's
+coefficient is the same $\alpha_u/2$ that the divergence carries. The vector entry is the abelian case's
 simplification, stated as a number and not as a hope.
 
 ## The Axial Current
@@ -155,14 +155,14 @@ simplification, stated as a number and not as a hope.
 The axial current obeys the same equal-time algebra, with the same Schwinger term, and its divergence is the anomaly:
 
 $$
-\partial_\mu j^{5}_\mu=\frac{ϙ^{2}}{16\pi^{2}}F\tilde F+2m\left(\bar{\tilde{Ξ}}\,\tilde{Ξ}\,\vec e_z\right) .
+\partial_\mu j^{5}_\mu=\frac{\alpha_u}{2}F\tilde F+2m\left(\bar{\tilde{Ξ}}\,\tilde{Ξ}\,\vec e_z\right) .
 $$
 
-**The divergence's coefficient, in numbers.** With $ϙ^{2}=4\pi2\pi\alpha_u$ the anomaly coefficient is
+**The divergence's coefficient, in numbers.** With $e^{2}=\alpha_u$ the anomaly coefficient is
 
 $$
-\frac{ϙ^{2}}{16\pi^{2}}=\frac{4\pi2\pi\alpha_u}{16\pi^{2}}=\alpha_u/2
-=\frac{1}{861.023\times4\pi}=5.81\times10^{-4}.
+\frac{e^{2}}{2}=\frac{\alpha_u}{2}
+=\frac{1}{861.023\times2}=5.81\times10^{-4}.
 $$
 
 It is loop-suppressed and dimensionless, and it is the model's one anomaly: one species, nothing sums against it.
@@ -216,11 +216,11 @@ That is worth stating in an article about current algebra because it is a statem
 ## The Polar Chart
 
 $$
-\rho_Q=ϙ\,\tilde{Ξ}^{\natural}\tilde{Ξ}=ϙ\,n,
+\rho_Q=e\,\tilde{Ξ}^{\natural}\tilde{Ξ}=e\,n,
 \qquad
-\vec j_Q=ϙ\,n\,\vec v,
+\vec j_Q=e\,n\,\vec v,
 \qquad
-\vec v=\frac{\nabla\varsigma-ϙ\vec A}{m}.
+\vec v=\frac{\nabla\varsigma-e\vec A}{m}.
 $$
 
 **The density as an amplitude.** Write the field as $\tilde{Ξ}=\sqrt{n}\,U$ with $U$ a unit element of the group: in the
@@ -238,10 +238,10 @@ factor $2\pi i$, because a $U(1)$ connection is a pure gradient and a pure gradi
 why the abelian fluid has a velocity and the non-abelian matrix fluid has only a balance. The polar chart is the case in
 which the internal object collapses to a base vector, and the collapse is the abelian simplification in its fluid form.
 
-**Gauge invariance, in one line.** Under $\varsigma\mapsto\varsigma+ϙ\chi$ and
-$A_\mu\mapsto A_\mu+\partial_\mu\chi$, the combination moves by $ϙ\partial_\mu\chi-ϙ\partial_\mu\chi=0$. The
+**Gauge invariance, in one line.** Under $\varsigma\mapsto\varsigma+e\chi$ and
+$A_\mu\mapsto A_\mu+\partial_\mu\chi$, the combination moves by $e\partial_\mu\chi-e\partial_\mu\chi=0$. The
 velocity is therefore gauge invariant, and the phase is not; the phase's only gauge-invariant content is its gradient
-modulo the connection. A closed loop in space encloses a phase winding of $2\pi$ per flux quantum $1/ϙ$; for the
+modulo the connection. A closed loop in space encloses a phase winding of $2\pi$ per flux quantum $1/e$; for the
 electron that quantum is $1/e=29.3$.
 
 **The canonical bracket.** The phase and the number are conjugate, $[\varsigma(\vec x),n(\vec y)]=\frac{i}{2\pi}\delta^{3} (\vec x-\vec y)$,
@@ -249,11 +249,11 @@ and the bracket is the chart's definition of the density as the momentum of the 
 against the charge gives
 
 $$
-[Q,\varsigma(\vec y)]=2\piϙ\int\mathrm d^{3}x\,[n(\vec x),\varsigma(\vec y)]
-=-iϙ ,
+[Q,\varsigma(\vec y)]=2\pie\int\mathrm d^{3}x\,[n(\vec x),\varsigma(\vec y)]
+=-ie ,
 $$
 
-so the charge shifts the phase by $ϙ$: $e^{iQ2\pi\alpha_u}\varsigma e^{-iQ2\pi\alpha_u}=\varsigma+ϙ2\pi\alpha_u$. That is the
+so the charge shifts the phase by $e$: $e^{iQ2\pi\alpha_u}\varsigma e^{-iQ2\pi\alpha_u}=\varsigma+e2\pi\alpha_u$. That is the
 canonical statement in its integrated form, and it is exact.
 
 **The chart's check.** The density's commutator with the current follows from the same bracket:
@@ -262,9 +262,9 @@ integrates to zero. The local contact term is present and its integral — the c
 vanishes, which is the abelian algebra's content reproduced by the chart.
 
 **A worked flow.** With $n=5.65\times10^{-75}$ and a drift speed $v=3.34\times10^{-12}$, the current
-is $j=ϙ nv=en v=3.41\times10^{-2}\times5.65\times10^{-75}\times3.34\times10^{-12}=2.60\times10^{-122}$. The
-same numbers give the London scale: with the phase frozen, $\vec j=-(ϙ^{2}n/m)\vec A$, so
-$\nabla^{2}\vec B=(ϙ^{2}n/m)\vec B$ and the penetration depth is $\lambda=1/\omega_p=4.44\times10^{26}$
+is $j=e nv=en v=3.41\times10^{-2}\times5.65\times10^{-75}\times3.34\times10^{-12}=2.60\times10^{-122}$. The
+same numbers give the London scale: with the phase frozen, $\vec j=-(e^{2}n/m)\vec A$, so
+$\nabla^{2}\vec B=(e^{2}n/m)\vec B$ and the penetration depth is $\lambda=1/\omega_p=4.44\times10^{26}$
 at this density.
 
 ## Zitterbewegung, and the Two Frequencies
@@ -300,18 +300,18 @@ non-abelian coefficient to the loop articles.
 
 1. The charges. $[Q,Q']=0$; the double integral collapses to a contact term and the contact term is a total divergence.
 2. The superselection. $\langle q'|\mathcal O|q\rangle\propto\delta_{q',q+q_\mathcal O}$: a local operator carries a fixed charge.
-3. The eigenvalues. $Q=2\piϙ\sum_fQ_fN_f$; integer multiples of $ϙ Q_f$.
+3. The eigenvalues. $Q=2\pie\sum_fQ_fN_f$; integer multiples of $e Q_f$.
 4. The charge density. Copper: $n=5.65\times10^{-75}$, $\rho_Q=1.93\times10^{-76}$.
 5. The commutator's support. $[j_0,j_k]=i\partial_k\delta^{3}+S_k\delta^{3}$; both terms at $\vec x=\vec y$.
 6. The current at the drift speed $3.34\times10^{-12}$. $j=2.60\times10^{-122}$.
 7. The vector Schwinger term. Zero after regulation; $[Q,j_k]=0$ because the current is neutral.
-8. The $1+1$ coefficient. $ϙ^{2}/\pi$; central charge $c=1$; photon mass $ϙ/\sqrt{\pi}$.
-9. The axial coefficient. $ϙ^{2}/16\pi^{2}=\alpha_u/2=5.81\times10^{-4}$.
+8. The $1+1$ coefficient. $e^{2}/\pi$; central charge $c=1$; photon mass $e/\sqrt{\pi}$.
+9. The axial coefficient. $e^{2}/2=\alpha_u/2=5.81\times10^{-4}$.
 10. The mass term. The coefficient is
     $3.34\times10^{-23}$ for the electron, twice its mass.
 11. The vector-axial bracket. $[Q,j^{5}_\mu]=0$ at equal time.
-12. The polar density. $\rho_Q=ϙ n$ with $n=\tilde{Ξ}^{\natural}\tilde{Ξ}$.
-13. The phase bracket. $[\varsigma,n]=\frac{i}{2\pi}\delta^{3}$; $[Q,\varsigma]=-iϙ$.
+12. The polar density. $\rho_Q=e n$ with $n=\tilde{Ξ}^{\natural}\tilde{Ξ}$.
+13. The phase bracket. $[\varsigma,n]=\frac{i}{2\pi}\delta^{3}$; $[Q,\varsigma]=-ie$.
 14. The London depth. $\lambda=1/\omega_p=4.44\times10^{26}$ at $n=5.65\times10^{-75}$.
 
 ## Summary
@@ -323,7 +323,7 @@ neutral and the charge's commutator with it is zero; the derivative term survive
 the density and the current do not commute at coincident points.
 
 The axial current closes on the same algebra with an anomalous divergence, and the polar chart writes the charge density
-as $ϙ n$ and the current as $ϙ n\vec v$. The chart's commutators reproduce the algebra, which is the
+as $e n$ and the current as $e n\vec v$. The chart's commutators reproduce the algebra, which is the
 consistency check. The anomaly's coefficient is $\alpha_u/2$, the mass term's is $2m$, and the $1+1$ central charge
 is one.
 
@@ -337,7 +337,7 @@ is one.
 | $S_k$ | the Schwinger term, the c-number in the equal-time commutator |
 | $n$ | $\tilde{Ξ}^{\natural}\tilde{Ξ}$, the number density |
 | $\varsigma$ | the phase, the velocity's potential |
-| $ϙ$ | the charge, with $ϙ^{2}/(4\pi)=2\pi\alpha_u$ |
+| $e$ | the charge, with $e^{2}=\alpha_u=1/861.023$ (unrationalized: Coulomb potential $e/r$, force $e_1e_2/r^{2}$) |
 
 ## Further Reading
 

@@ -128,6 +128,8 @@ $$
 $$
 g_4^{2}=4\pi\,\alpha_s(M_X),
 $$
+Here $\alpha_s=g_s^{2}/(4\pi)$ is the strong-sector coupling; the $4\pi$ is the strong convention and not an electromagnetic $\alpha$ violation.
+
 
 with $\alpha_s$ run up from the measured $\alpha_s(M_Z)=0.1179$ through Standard Model content. **At $M_X=7.6135\times10^{-15}$ this gives $g_4^{2}=0.730$, hence $\alpha_4(M_X)=0.0581$ and $1/\alpha_4=17.21$.**
 

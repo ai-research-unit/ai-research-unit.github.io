@@ -12,7 +12,7 @@
 3. **$h\to f\bar f$.** Zero at all orders because $h\bar f f$ vanishes.
 4. **Fermion loops.** Still contribute to gauge self-energies and beta functions through gauge vertices.
 5. **No top loop.** No $m_t$-enhanced Higgs–gluon or Higgs–photon effective coupling.
-6. **Widths.** $\Gamma(h\to\gamma\gamma)\propto\alpha^2m_h^3|A_1^W|^2/(256\pi^3v^2)$; $\Gamma(h\to gg)=0$.
+6. **Widths.** $\Gamma(h\to\gamma\gamma)\propto\alpha_u^2m_h^3|A_1^W|^2/(64\pi v^2)$; $\Gamma(h\to gg)=0$.
 
 ## Preserved Numbers and Qualifications
 

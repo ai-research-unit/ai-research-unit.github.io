@@ -1,5 +1,8 @@
 # __The Vector Ward Identity and Why the Charge Is Not Renormalised (simplified)__
 
+**Charge convention.** The corpus charge is $e$ with $e^{2}=\alpha_u=1/861.023$ (unrationalized: Coulomb potential $e/r$); rationalized amplitude factors are written explicitly as $2\sqrt{2}\,\pi e$.
+
+
 ----> <a href="../articles_physics/the-vector-ward-identity-and-why-the-charge-is-not-renormalised.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
@@ -9,7 +12,7 @@ k_\mu\Gamma_\mu(p,p-k)=S^{-1}(p)-S^{-1}(p-k),
 \qquad
 Z_1=Z_2,
 \qquad
-ϙ_{\mathrm R}=Z_1^{-1}Z_2Z_3^{-1/2}ϙ_0=Z_3^{-1/2}ϙ_0,
+e_{\mathrm R}=Z_1^{-1}Z_2Z_3^{-1/2}e_0=Z_3^{-1/2}e_0,
 $$
 so the vertex's renormalisation equals the fermion field's and the charge is renormalised by the photon field alone. The charge does run — the running is the photon field's $Z_3$ — and what does not happen is a separate renormalisation of the vertex: no separate charge counterterm is needed.
 
@@ -17,10 +20,10 @@ so the vertex's renormalisation equals the fermion field's and the charge is ren
 
 ### 1. The identity is the local phase's conservation
 
-The identity has three derivations. The path integral changes variables by a local phase, $\psi\to e^{2\pi iϙ2\pi\alpha_u}\psi$ and $A_\mu\to A_\mu-\partial_\mu2\pi\alpha_u$: the measure and the action are invariant, and the variation of the source terms gives the difference of the two fermion propagators, with a delta function at each fermion position. The Schwinger–Dyson route inserts the conserved current, $\partial_\mu J_\mu=0$, into the fermion propagator's equation, and the insertion is the vertex. The diagrammatic route says the sum of the vertex's and the self-energy's divergences cancels, and the identity is why the cancellation is exact. In position space the identity is the conservation of the current at an insertion,
+The identity has three derivations. The path integral changes variables by a local phase, $\psi\to e^{2\pi i e\,\chi}\psi$ and $A_\mu\to A_\mu-\partial_\mu\chi$: the measure and the action are invariant, and the variation of the source terms gives the difference of the two fermion propagators, with a delta function at each fermion position. The Schwinger–Dyson route inserts the conserved current, $\partial_\mu J_\mu=0$, into the fermion propagator's equation, and the insertion is the vertex. The diagrammatic route says the sum of the vertex's and the self-energy's divergences cancels, and the identity is why the cancellation is exact. In position space the identity is the conservation of the current at an insertion,
 $$
 \partial_\mu^{(x)}\bigl\langle T\,J_\mu(x)\,\psi(x_1)\bar\psi(x_2)\bigr\rangle
-=-iϙ\bigl[\delta^{4}(x-x_1)-\delta^{4}(x-x_2)\bigr]
+=-ie\bigl[\delta^{4}(x-x_1)-\delta^{4}(x-x_2)\bigr]
 \bigl\langle T\,\psi(x_1)\bar\psi(x_2)\bigr\rangle ,
 $$
 and the right-hand side is not zero: the current is conserved except at the points where the fermion fields sit, and the two contact terms are the two external legs. That is why the identity relates $Z_1$ to $Z_2$ and not to $Z_3$: the identity is a statement about the vertex and the two fermion propagators at once, and the photon leg does not appear on either side. The three routes agree because they are the same statement in three languages — the local phase is a symmetry of the measure, of the equations and of the diagrams — and the agreement is what makes the identity exact rather than a one-loop accident.
@@ -50,7 +53,7 @@ The individual constants are gauge-dependent — a change of gauge moves $Z_1$ a
 
 The charge is the vertex's coefficient, and its renormalisation is
 $$
-ϙ_{\mathrm R}=Z_1^{-1}Z_2Z_3^{-1/2}ϙ_0=Z_3^{-1/2}ϙ_0 ,
+e_{\mathrm R}=Z_1^{-1}Z_2Z_3^{-1/2}e_0=Z_3^{-1/2}e_0 ,
 $$
 because $Z_1=Z_2$ exactly: the fermionic constants cancel and the charge's running is the photon field's. In Feynman gauge the constant is $Z_3^{-1/2}=1+2\pi\alpha_u/(6\pi\bar\epsilon)+\cdots$, so the renormalised charge exceeds the bare one by $3.87\times10^{-4}/\bar\epsilon$ at $\alpha_u=1.161410\times10^{-3}$. This is the precise sense in which "the charge is not renormalised": no separate charge counterterm is needed, and the whole running is the photon's self-energy. A theory with $Z_1\neq Z_2$ would need one, and the non-abelian theory is the example where the ratio is not one: its field strength carries a commutator, so the gauge field carries charge and the vertex's renormalisation is not the fermion's, and the Slavnov–Taylor identity ties the fermion-gluon vertex to the ghost-gluon vertex instead.
 
@@ -69,13 +72,13 @@ The running's numbers are $\alpha_u^{-1}(0)=861.023$ and $\alpha_u^{-1}(M_Z)=803
 
 1. The vector Ward identity $k_\mu\Gamma_\mu=S^{-1}(p)-S^{-1}(p-k)$ is exact at every order and makes the vertex and the fermion field share their divergence.
 2. The Ward identity $k_\mu\Gamma_\mu=S^{-1}(p)-S^{-1}(p-k)$ passes its tree check and telescopes at all orders, giving $Z_1=Z_2$.
-3. The charge is $ϙ_{\mathrm R}=Z_1^{-1}Z_2Z_3^{-1/2}ϙ_0=Z_3^{-1/2}ϙ_0$, so only the photon field renormalises it.
+3. The charge is $e_{\mathrm R}=Z_1^{-1}Z_2Z_3^{-1/2}e_0=Z_3^{-1/2}e_0$, so only the photon field renormalises it.
 4. The constants are gauge-dependent but their ratio is not, and $Z_3^{-1/2}=1+2\pi\alpha_u/(6\pi\bar\epsilon)$ gives the $3.87\times10^{-4}$ excess.
 5. The running is $861.023$ to $803.934$, with $\beta=28(2\pi\alpha_u)^{2}/(9\pi)$ and a Landau pole at $10^{280}$ times the reference scale, unreachable.
 
 ## One-Sentence Version
 
-The exact Ward identity $k_\mu\Gamma_\mu=S^{-1}(p)-S^{-1}(p-k)$ makes $Z_1=Z_2$, so the charge is renormalised only by the photon field, $ϙ_{\mathrm R}=Z_3^{-1/2}ϙ_0$, and its running is the photon's self-energy.
+The exact Ward identity $k_\mu\Gamma_\mu=S^{-1}(p)-S^{-1}(p-k)$ makes $Z_1=Z_2$, so the charge is renormalised only by the photon field, $e_{\mathrm R}=Z_3^{-1/2}e_0$, and its running is the photon's self-energy.
 
 ## What This Simplification Omits
 

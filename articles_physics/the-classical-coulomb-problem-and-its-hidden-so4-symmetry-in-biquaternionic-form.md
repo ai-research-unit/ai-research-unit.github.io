@@ -8,10 +8,10 @@
 The classical Coulomb problem is the motion of a charged particle in the inverse-square electrostatic field of a fixed charge. Its force law,
 
 $$
-\vec F = \frac{ϙ_1ϙ_2}{4\pi}\frac{\vec u_r}{r^2},
+\vec F = e_1e_2\frac{\vec u_r}{r^2},
 $$
 
-is the same inverse-square form as the Kepler force, with the coupling $\kappa = -ϙ_1ϙ_2/(4\pi)$ replacing $GMm$; for opposite charges the coupling is attractive and the problem is the Kepler problem with a different constant. The orbits are the conic sections derived in the preceding article of this subcategory, and the present article does not repeat them. Its subject is the symmetry that the $1/r$ potential conceals.
+is the same inverse-square form as the Kepler force, with the coupling $\kappa = -e_1e_2$ replacing $GMm$; for opposite charges the coupling is attractive and the problem is the Kepler problem with a different constant. The orbits are the conic sections derived in the preceding article of this subcategory, and the present article does not repeat them. Its subject is the symmetry that the $1/r$ potential conceals.
 
 The inverse-square force conserves not only the angular momentum $\vec L = \vec r\times\vec p$ but also the **Runge–Lenz vector** $\vec A = \vec p\times\vec L - m\kappa\vec u_r$. Together these six quantities close under the Poisson bracket into a Lie algebra, and for bound orbits the algebra is $\mathrm{SO}(4)$, the six-dimensional rotation algebra of four-dimensional space. The symmetry is **hidden** in the sense that it is not a symmetry of space; it is a symmetry of the phase space that mixes the conserved orbital vectors. It is the classical origin of the $n^2$ degeneracy of the non-relativistic hydrogen spectrum, and the quantization of the same algebra is how Pauli obtained the Balmer formula before the Schrödinger equation existed.
 
@@ -21,13 +21,13 @@ The article develops the symmetry in the framework's notation and states plainly
 
 ### The Force and the Potential
 
-Two point charges at separation $r$ interact with the Coulomb force. For a light charge $ϙ_1$ moving in the field of a fixed heavy charge $ϙ_2$ the force is central and inverse-square,
+Two point charges at separation $r$ interact with the Coulomb force. For a light charge $e_1$ moving in the field of a fixed heavy charge $e_2$ the force is central and inverse-square,
 
 $$
-V(r) = \frac{ϙ_1ϙ_2}{4\pi}\frac{1}{r} , \qquad \vec F = \frac{ϙ_1ϙ_2}{4\pi}\frac{\vec u_r}{r^2} .
+V(r) = e_1e_2\frac{1}{r} , \qquad \vec F = e_1e_2\frac{\vec u_r}{r^2} .
 $$
 
-Writing $\kappa = -ϙ_1ϙ_2/(4\pi)$ puts the force in the Kepler form $\vec F = -\kappa\vec u_r/r^2$: for opposite charges $ϙ_1ϙ_2 < 0$ so $\kappa > 0$ and the force is attractive, while for like charges $\kappa < 0$ and the force is repulsive. The potential $\tilde{Ξ} = V(r)e_t$ is a central scalar in $\mathbb{B}_{\Psi}$, the force is a real vector in $\mathbb{B}_{\Phi}$ commuting with the position, $[\vec r,\vec F] = 0$, and the whole central-scalar machinery of the preceding articles applies without change.
+Writing $\kappa = -e_1e_2$ puts the force in the Kepler form $\vec F = -\kappa\vec u_r/r^2$: for opposite charges $e_1e_2 < 0$ so $\kappa > 0$ and the force is attractive, while for like charges $\kappa < 0$ and the force is repulsive. The potential $\tilde{Ξ} = V(r)e_t$ is a central scalar in $\mathbb{B}_{\Psi}$, the force is a real vector in $\mathbb{B}_{\Phi}$ commuting with the position, $[\vec r,\vec F] = 0$, and the whole central-scalar machinery of the preceding articles applies without change.
 
 The two-body problem reduces to the one-body form by separating the centre of mass, exactly as in the gravitational case, with $m$ the reduced mass and $\vec r$ the relative coordinate. In the atomic case the heavy charge is a nucleus and the reduced mass is close to the electron mass.
 
@@ -42,7 +42,7 @@ This is worth stating because the conserved Runge–Lenz vector is sometimes mis
 The effective potential and the orbit classification are those of the Kepler problem, with $\kappa$ carrying the sign of the interaction:
 
 $$
-V_{\text{eff}}(r) = \frac{ϙ_1ϙ_2}{4\pi}\frac{1}{r} + \frac{L^2}{2mr^2} = -\frac{\kappa}{r} + \frac{L^2}{2mr^2} .
+V_{\text{eff}}(r) = e_1e_2\frac{1}{r} + \frac{L^2}{2mr^2} = -\frac{\kappa}{r} + \frac{L^2}{2mr^2} .
 $$
 
 For the attractive case $\kappa > 0$: the energy is negative for bound orbits and the orbit is an ellipse with the focus at the fixed charge,
@@ -64,7 +64,7 @@ $$
 so that the deflection grows without bound as the impact parameter decreases, and it is toward the force centre for attraction and away from it for repulsion. The classical differential cross section that follows is the Rutherford formula,
 
 $$
-\frac{d\sigma}{d\Omega} = \left(\frac{|\kappa|}{2mv_\infty^2}\right)^2\frac{1}{\sin^4(\Theta/2)} = \left(\frac{|ϙ_1ϙ_2|}{16\pi E}\right)^2\frac{1}{\sin^4(\Theta/2)} ,
+\frac{d\sigma}{d\Omega} = \left(\frac{|\kappa|}{2mv_\infty^2}\right)^2\frac{1}{\sin^4(\Theta/2)} = \left(\frac{|e_1e_2|}{4E}\right)^2\frac{1}{\sin^4(\Theta/2)} ,
 $$
 
 whose agreement with experiment established the nuclear model of the atom. The formula uses only the classical orbit; no spin, no magnetic moment and no quantum state enters. The particle is the structureless charged point of the central-scalar limit, and the scattering is its purely electrostatic response.
@@ -259,7 +259,7 @@ Under this action $\mathbb{B}$ is a single balanced representation. The two Casi
 
 ## Summary
 
-The classical Coulomb problem is the inverse-square force with coupling $\kappa = -ϙ_1ϙ_2/(4\pi)$. Its force is a central real vector in $\mathbb{B}_{\Phi}$, its potential a central scalar in $\mathbb{B}_{\Psi}$, and its orbits the conic sections. For the attractive case $\kappa > 0$, with the mass written $m$ as everywhere else in this subcategory,
+The classical Coulomb problem is the inverse-square force with coupling $\kappa = -e_1e_2$. Its force is a central real vector in $\mathbb{B}_{\Phi}$, its potential a central scalar in $\mathbb{B}_{\Psi}$, and its orbits the conic sections. For the attractive case $\kappa > 0$, with the mass written $m$ as everywhere else in this subcategory,
 
 $$
 p = \frac{L^2}{m\kappa}, \qquad e = \sqrt{1 + \frac{2EL^2}{m\kappa^2}} , \qquad a = -\frac{\kappa}{2E} .
@@ -300,8 +300,8 @@ The framework supplies the real three-space in which all six generators take the
 | $i$ | Central scalar imaginary, $i^2 = -e_t$ |
 | $\mathbb{B}_{\Phi}$, $\mathbb{B}_{\Psi}$ | Material (anti-Hermitian), informational (Hermitian) sectors |
 | $\vec r, \vec p$ | Position, momentum: real vectors in $\operatorname{span}\{\vec e_x,\vec e_y,\vec e_z\}$ |
-| $ϙ_1, ϙ_2$ | Charges; the vacuum permittivity is one |
-| $\kappa = -ϙ_1ϙ_2/(4\pi)$ | Coulomb coupling; $\kappa>0$ attractive |
+| $e_1, e_2$ | Charges; the vacuum permittivity is one |
+| $\kappa = -e_1e_2$ | Coulomb coupling; $\kappa>0$ attractive |
 | $V(r) = -\kappa/r$ | Coulomb potential; central scalar |
 | $H = p^2/(2m) - \kappa/r$ | Hamiltonian |
 | $\vec L = \vec r\times\vec p = \tfrac12[\vec r,\vec p]$ | Angular momentum; vector part of $\vec r\vec p$ |

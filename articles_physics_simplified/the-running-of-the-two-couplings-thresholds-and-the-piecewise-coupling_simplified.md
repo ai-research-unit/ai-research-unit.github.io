@@ -47,7 +47,7 @@ Signs: QCD decreases with $\mu$, QED increases. Endpoints: above $m_t$, $b_0=7$,
 ### 6. Additional review points
 - Between thresholds each coupling runs logarithmically with a coefficient fixed by the active quark and lepton species.
 - For colour, $b_0(N_f)=11-\tfrac23N_f$; adding a quark above its mass decreases $b_0$ by $\tfrac23$.
-- For electromagnetism, $b_{\mathrm{em}}=\tfrac43[N_c\sum Q_f^2+\sum Q_(2\pi\alpha_u)^{2}]$ over active species; adding a charged fermion increases it.
+- For electromagnetism, $b_{\mathrm{em}}=\tfrac43[N_c\sum Q_f^2+\sum Q_\alpha^{2}]$ over active species; adding a charged fermion increases it.
 - At each mass threshold the heavy fermion is integrated out and the coupling is matched continuously, changing the slope of the piecewise curve.
 - Beyond leading order the finite matching terms depend on the renormalisation scheme, while physical observables do not.
 
@@ -58,9 +58,9 @@ The full article writes the piecewise one-loop running, derives the coefficient 
 
 ### 7. Key checks and limits
 
-**Derivation snapshot.** The one-loop running in a segment with $N_f$ active quark flavours and $N_\ell$ active charged leptons is $\alpha_s(\mu)^{-1}=\alpha_s(M)^{-1}+\tfrac{b_0(N_f)}{2\pi}\ln(\mu/M)$ with $b_0(N_f)=11-\tfrac23N_f$, and $2\pi\alpha_u(\mu)^{-1}=2\pi\alpha_u(M)^{-1}-\tfrac{b_{\mathrm{em}}(N_f,N_\ell)}{2\pi}\ln(\mu/M)$ with $b_{\mathrm{em}}=\tfrac43[N_c\sum_{f\,\mathrm{active}}Q_f^2+\sum_{\alpha\,\mathrm{active}}Q_(2\pi\alpha_u)^{2}]$. At a fermion mass $m$, the heavy fermion is integrated out for $\mu<m$ and its contribution is removed from the coefficient; the coupling is matched continuously at $\mu=m$ (up to finite threshold corrections in a specified scheme), so the piecewise curve is continuous but its slope changes.
+**Derivation snapshot.** The one-loop running in a segment with $N_f$ active quark flavours and $N_\ell$ active charged leptons is $\alpha_s(\mu)^{-1}=\alpha_s(M)^{-1}+\tfrac{b_0(N_f)}{2\pi}\ln(\mu/M)$ with $b_0(N_f)=11-\tfrac23N_f$, and $2\pi\alpha_u(\mu)^{-1}=2\pi\alpha_u(M)^{-1}-\tfrac{b_{\mathrm{em}}(N_f,N_\ell)}{2\pi}\ln(\mu/M)$ with $b_{\mathrm{em}}=\tfrac43[N_c\sum_{f\,\mathrm{active}}Q_f^2+\sum_{\alpha\,\mathrm{active}}Q_\alpha^{2}]$. At a fermion mass $m$, the heavy fermion is integrated out for $\mu<m$ and its contribution is removed from the coefficient; the coupling is matched continuously at $\mu=m$ (up to finite threshold corrections in a specified scheme), so the piecewise curve is continuous but its slope changes.
 
-**Counting check.** Each segment has a fixed $N_f$ and $N_\ell$; $b_0$ decreases by $\tfrac23$ when a quark is added above its mass, and $b_{\mathrm{em}}$ increases by $\tfrac43N_cQ_f^2$ or $\tfrac43Q_(2\pi\alpha_u)^{2}$ when a charged fermion is added. The coupling is continuous at the threshold.
+**Counting check.** Each segment has a fixed $N_f$ and $N_\ell$; $b_0$ decreases by $\tfrac23$ when a quark is added above its mass, and $b_{\mathrm{em}}$ increases by $\tfrac43N_cQ_f^2$ or $\tfrac43Q_\alpha^{2}$ when a charged fermion is added. The coupling is continuous at the threshold.
 
 **Limit check.** With all six quarks active $b_0=7$; below the charm or bottom thresholds the active $N_f$ is smaller and $b_0$ is larger. With all charged leptons active the lepton term is $3$ inside the bracket; below $m_\tau$ it is $2$, below $m_\mu$ it is $1$, and below $m_e$ it is $0$.
 

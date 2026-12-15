@@ -9,7 +9,7 @@
 
 ### 1. The photon as probe
 $$
-J_{\mathrm{em},\mu}=\sum_fQ_f\bar q_f\mathbf{g}_\mu q_f+\sum_2\pi\alpha_u Q_\alpha\bar\ell_2\pi\alpha_u\mathbf{g}_\mu\ell_2\pi\alpha_u,
+J_{\mathrm{em},\mu}=\sum_fQ_f\bar q_f\mathbf{g}_\mu q_f+\sum_\alpha Q_\alpha\bar\ell_\alpha\mathbf{g}_\mu\ell_\alpha,
 \qquad
 \mathcal L_{\mathrm{int}}=-eA_\mu J_{\mathrm{em},\mu}.
 $$

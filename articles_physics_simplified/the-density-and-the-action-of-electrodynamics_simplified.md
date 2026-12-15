@@ -5,19 +5,19 @@
 
 We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 
-**Claim.** The density is Maxwell plus the minimally coupled Dirac term plus an optional scalar, with one charge $ϙ$ in the derivative, the current and the vertex; the action is its four-volume integral, $S=\int\mathrm d^{4}r_{\Phi}\,\mathcal L_{\mathrm{em}}$, the object varied, exponentiated and continued.
+**Claim.** The density is Maxwell plus the minimally coupled Dirac term plus an optional scalar, with one charge $e$ in the derivative, the current and the vertex; the action is its four-volume integral, $S=\int\mathrm d^{4}r_{\Phi}\,\mathcal L_{\mathrm{em}}$, the object varied, exponentiated and continued.
 
 ## The Load-Bearing Ideas
 
 ### 1. The density
 
 $$
-\mathcal L_{\mathrm{em}}=-\tfrac14F_{\mu\nu}F_{\mu\nu}+\sum_{f\in\mathrm{ch}}\bar\psi_f \mathbf D_\partial\psi_f-2\piϙ\sum_{f\in\mathrm{ch}}\bar\psi_f\sum_\mu\varepsilon_\mu\mathbf{g}_\mu A_\mu Q_f\psi_f-\sum_{f\in\mathrm{ch}}m_f\bar\psi_f\psi_f+\mathcal L_{\mathrm{scalar}},
+\mathcal L_{\mathrm{em}}=-\tfrac14F_{\mu\nu}F_{\mu\nu}+\sum_{f\in\mathrm{ch}}\bar\psi_f \mathbf D_\partial\psi_f-2\pi e\sum_{f\in\mathrm{ch}}\bar\psi_f\sum_\mu\varepsilon_\mu\mathbf{g}_\mu A_\mu Q_f\psi_f-\sum_{f\in\mathrm{ch}}m_f\bar\psi_f\psi_f+\mathcal L_{\mathrm{scalar}},
 $$
 $$
 \mathcal L_{\mathrm{scalar}}=(D_\mu\Xi)^{\natural}(D_\mu\Xi)-m_0^{2}\Xi^{\natural}\Xi-\tfrac{\varpi_{\mathrm{cpl}}}{4}\bigl(\mathrm{Sc}(\Xi^{\natural}\Xi)\bigr)^{2},
 $$
-with $D_\mu=\partial_\mu+2\pi iϙA_\mu$. Since $F^{2}=2(\vec B^{2}-\vec E^{2})$, the $-\tfrac14$ makes the energy $\tfrac12(\vec E^{2}+\vec B^{2})$ positive; the mass is the only term pairing the chiralities; the scalar's coefficients are $1$, $-m_0^{2}$ and $-\varpi_{\mathrm{cpl}}/4$. No $A_\mu A_\mu$, $F^{3}$, $F^{4}$, four-fermion or magnetic-moment term appears: each absence is the fields slot's theorem. The kinetic and vertex terms are printed separately because the quadratic part and the interaction part must be separated before a propagator and a vertex can be read off; written with the covariant derivative they are one line. That pairing is why the massive theory has no separate chiral conservation law and the massless one does. The scalar line is optional, and when it is present it carries the same charge in the derivative and adds a second vertex, the seagull.
+with $D_\mu=\partial_\mu+2\pi ieA_\mu$. Since $F^{2}=2(\vec B^{2}-\vec E^{2})$, the $-\tfrac14$ makes the energy $\tfrac12(\vec E^{2}+\vec B^{2})$ positive; the mass is the only term pairing the chiralities; the scalar's coefficients are $1$, $-m_0^{2}$ and $-\varpi_{\mathrm{cpl}}/4$. No $A_\mu A_\mu$, $F^{3}$, $F^{4}$, four-fermion or magnetic-moment term appears: each absence is the fields slot's theorem. The kinetic and vertex terms are printed separately because the quadratic part and the interaction part must be separated before a propagator and a vertex can be read off; written with the covariant derivative they are one line. That pairing is why the massive theory has no separate chiral conservation law and the massless one does. The scalar line is optional, and when it is present it carries the same charge in the derivative and adds a second vertex, the seagull.
 
 ### 2. The status of each coefficient
 
@@ -26,7 +26,7 @@ with $D_\mu=\partial_\mu+2\pi iϙA_\mu$. Since $F^{2}=2(\vec B^{2}-\vec E^{2})$,
 | $-\tfrac14$ | fixed | energy positivity |
 | kinetic | fixed | canonical anticommutator |
 | $m_fc$ | measured | nine masses |
-| $ϙ$ | measured | one coupling |
+| $e$ | measured | one coupling |
 | $m_0$, $\varpi_{\mathrm{cpl}}$ | optional | scalar kept |
 | $\theta$ | omitted | total derivative |
 
@@ -38,7 +38,7 @@ With coefficient $a$, $\mathcal L=-\tfrac{a}{4}F^{2}+\cdots$, the momentum is $\
 $$
 \mathcal H=\frac{\Pi_i\Pi_i}{2a}+\frac{a}{2}B_iB_i=\frac{a}{2}\bigl(\vec E^{2}+\vec B^{2}\bigr),
 $$
-so $a=1$ means the energy is $\tfrac12(\vec E^{2}+\vec B^{2})$. Under $A_\mu\mapsto\lambda A_\mu$, $F\mapsto\lambda F$ and the curvature term is $-\tfrac{a\lambda^{2}}{4}F^{2}$; but the covariant derivative contains $\kappa A_\mu$ with $\kappa=2\piϙ$, so
+so $a=1$ means the energy is $\tfrac12(\vec E^{2}+\vec B^{2})$. Under $A_\mu\mapsto\lambda A_\mu$, $F\mapsto\lambda F$ and the curvature term is $-\tfrac{a\lambda^{2}}{4}F^{2}$; but the covariant derivative contains $\kappa A_\mu$ with $\kappa=2\pi e$, so
 $$
 A_\mu\mapsto\lambda A_\mu,\qquad a\mapsto a/\lambda^{2},\qquad \kappa\mapsto\kappa/\lambda,\qquad a^{1/2}\kappa\ \text{invariant}.
 $$
@@ -59,9 +59,9 @@ S=\int\mathrm d^{4}r\,\mathcal L_{\mathrm{em}}=\int\mathrm d^{4}r_{\Phi}\,\mathc
 $$
 with $\theta=2\pi S$ dimensionless; the $\theta$ term is a surface term at every order. Minimal coupling is forced: under $\psi_f\mapsto e^{2\pi iQ_f\Lambda}\psi_f$ the kinetic term shifts by $\partial_\mu\Lambda$, and exactly one shift cancels it,
 $$
-A_\mu\longmapsto A_\mu-\frac{1}{2\piϙ}\partial_\mu\Lambda,
+A_\mu\longmapsto A_\mu-\frac{1}{2\pi e}\partial_\mu\Lambda,
 $$
-with $D_\mu=\partial_\mu+2\pi iϙA_\mu$; a coupling outside the derivative or with another power leaves an uncancelled term. The same $ϙ$ appears in the derivative, the current $J_\mu=-\partial\mathcal L/\partial A_\mu=2\piϙ\sum_f\bar\psi_f\mathbf{g}_\mu Q_f\psi_f$ plus the scalar's piece, and the vertex $-2\piϙ\bar\psi_f\sum_\mu\varepsilon_\mu\mathbf{g}_\mu A_\mu Q_f\psi_f$. Their equality is the tree-level Ward identity, making the charge universal: a particle's coupling to the field, its contribution to the source and its response to the potential are one number and not three. $ϙ=-e$, with $e^{2}=\alpha$, and the sign is the content's, not the algebra's. Minimal coupling is moreover forced: a coupling outside the derivative leaves a term in $\partial_\mu\Lambda$ that no shift of $A_\mu$ absorbs, and a coupling with a different power of $A_\mu$ leaves a mismatch at order $ϙ^{2}$.
+with $D_\mu=\partial_\mu+2\pi ieA_\mu$; a coupling outside the derivative or with another power leaves an uncancelled term. The same $e$ appears in the derivative, the current $J_\mu=-\partial\mathcal L/\partial A_\mu=2\pi e\sum_f\bar\psi_f\mathbf{g}_\mu Q_f\psi_f$ plus the scalar's piece, and the vertex $-2\pi e\bar\psi_f\sum_\mu\varepsilon_\mu\mathbf{g}_\mu A_\mu Q_f\psi_f$. Their equality is the tree-level Ward identity, making the charge universal: a particle's coupling to the field, its contribution to the source and its response to the potential are one number and not three. electron $Q=-1$ with $e^{2}=\alpha_u=1/861.023$, and the sign is the content's, not the algebra's. Minimal coupling is moreover forced: a coupling outside the derivative leaves a term in $\partial_\mu\Lambda$ that no shift of $A_\mu$ absorbs, and a coupling with a different power of $A_\mu$ leaves a mismatch at order $e^{2}$.
 
 ### 6. The current, the stress, and the free layer
 
@@ -72,19 +72,19 @@ The current is conserved identically by the local phase's Noether identity and i
 - It does not vary the density or fix a gauge; those are the field-equation and gauge slots.
 - It does not include gauge-fixing, ghost, counterterm, higher-dimension or gravitational terms.
 - It does not make the free layer the $e\to0$ limit: that deletes the gauge field too.
-- It does not fix the masses or $ϙ$: their values are the measurement's.
+- It does not fix the masses or $e$: their values are the measurement's.
 
 ## Five-Sentence Summary
 
 1. The density is Maxwell plus Dirac plus an optional scalar, one charge in derivative, current and vertex.
-2. The $-\tfrac14$ and kinetic terms are normalisations, the masses and $ϙ$ measured, the scalar's optional, $\theta$ omitted.
+2. The $-\tfrac14$ and kinetic terms are normalisations, the masses and $e$ measured, the scalar's optional, $\theta$ omitted.
 3. The curvature's coefficient is a unit choice, since $a^{1/2}\kappa$ is invariant under $A\mapsto\lambda A$.
 4. The two invariants vanish on a wave, so the density vanishes pointwise while the energy does not.
 5. The action is the four-volume integral, minimal coupling is forced, and the free layer deletes the vertex.
 
 ## One-Sentence Version
 
-Maxwell plus Dirac plus an optional scalar, one charge in derivative, current and vertex, integrates to the action whose $-\tfrac14$ is a normalisation, whose masses and $ϙ$ are measured, and whose free layer is the density with the vertex deleted.
+Maxwell plus Dirac plus an optional scalar, one charge in derivative, current and vertex, integrates to the action whose $-\tfrac14$ is a normalisation, whose masses and $e$ are measured, and whose free layer is the density with the vertex deleted.
 
 ## What This Simplification Omits
 

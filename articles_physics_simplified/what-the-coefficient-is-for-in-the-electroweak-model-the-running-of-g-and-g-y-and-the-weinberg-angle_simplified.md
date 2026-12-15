@@ -26,7 +26,7 @@ The following relations are the exact ones preserved from the full article; they
 | colour | multiplicity $3$ on quark sums only; no colour connection |
 | parameter count | $17=4+9+4$ in the broken basis |
 | $\dot g<0$ and $\dot g_{\mathrm Y}>0$ at one loop; hence $\dot s^2>0$. | preserved relation |
-| $\dot s^2=\alpha(19+22s^2)/(12\pi)$ with $e=g s=g_{\mathrm Y}c$. | preserved relation |
+| $\dot s^{2}=\alpha_u(19+22s^{2})/6$ with $e=g s=g_{\mathrm Y}c$. | preserved relation |
 | In GUT-normalized $g_1$, the coefficients are $\frac{41}{10}$ and $-\frac{19}{6}$; physical running unchanged. | preserved relation |
 
 The qualifications are the same as in the full article: colour is not gauged, the dimension-four cut excludes higher-dimensional operators, the Standard Model parent is not edited, and the numerical values of the parameters are inputs rather than predictions.

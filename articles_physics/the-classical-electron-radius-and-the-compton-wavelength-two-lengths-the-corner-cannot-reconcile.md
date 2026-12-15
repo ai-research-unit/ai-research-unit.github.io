@@ -164,7 +164,7 @@ $r_e$ compared with any laboratory wavelength. At an optical wavelength of $1.23
 $r_e/\lambda=5.6\times10^{-6}$, so the scattering is a small perturbation of the forward beam.
 
 **The bound state.** The hydrogen binding is $\frac12(2\pi\alpha_u)^{2}m_e=4.444\times10^{-28}$, and the radius is
-$a_0=\lambda_{m_e}/(2\pi2\pi\alpha_u)$. The corner has the binding's $2\pi\alpha_u$ and $m_e$ but not the radius's action constant, so it
+$a_0=\lambda_{m_e}/(2\pi\,2\pi\alpha_u)$. The corner has the binding's $2\pi\alpha_u$ and $m_e$ but not the radius's action constant, so it
 can write the energy and not the size. That asymmetry is the ladder's practical content.
 
 **The loop.** The vacuum polarisation's logarithm is $\ln(1/(m_er))$, so at $r=r_e$ it is $\ln(1/(2\pi\alpha_u))=4.92$ and
@@ -212,7 +212,7 @@ and a measurement, and the corner has only the definition.
 2. The Compton wavelength. $\lambda_{m_e}=1/(m_e)=5.988\times10^{22}$.
 3. One radian of it. $\lambda_{m_e}/(2\pi)=9.532\times10^{21}$.
 4. The ratio. $r_e/(\lambda_{m_e}/2\pi)=2\pi\alpha_u$.
-5. The second rung. $a_0=\lambda_{m_e}/(2\pi2\pi\alpha_u)=1.306\times10^{24}$.
+5. The second rung. $a_0=\lambda_{m_e}/(2\pi\,2\pi\alpha_u)=1.306\times10^{24}$.
 6. The ladder. $a_0/r_e=1/(2\pi\alpha_u)^{2}=1.877\times10^{4}$.
 7. The corner's content. $e$, $m_e$; no action constant; $r_e$ built, $\lambda_{m_e}$ not.
 8. The limit. $\varepsilon_{\mathrm{cls}}\to0$ sends $\lambda_{m_e}\to0$ and leaves $r_e$ fixed.

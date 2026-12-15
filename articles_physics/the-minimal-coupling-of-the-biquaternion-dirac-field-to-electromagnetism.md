@@ -14,7 +14,7 @@ $$
 and the covariant derivative is
 
 $$
-\tilde\nabla_{\mathrm{gco},\Phi} = \tilde\nabla_\Phi +2\pi i\,ϙ\tilde{A}_{\Phi} .
+\tilde\nabla_{\mathrm{gco},\Phi} = \tilde\nabla_\Phi +2\pi i\,e\tilde{A}_{\Phi} .
 $$
 
 The minimal coupling article derived $\tilde\nabla_{\mathrm{gco},\Phi}$ from the localization of the algebra's central phase and verified that the covariant derivative of a field transforms homogeneously. It applied the result to a general element, not specifically to the Dirac field. *The Free Dirac Equation in Biquaternionic Form* names the minimal coupling of the Dirac field as the subject of the companion treatment (its open question 7), and the coupled equation is not fixed by the free equation alone. This article supplies that statement, and reports what the recomputation gives. It is the coupled companion of *The Free Dirac Equation in Biquaternionic Form*: that article fixes the free field, and this one fixes what the connection does to the field, and what the field does and does not supply back.
@@ -98,26 +98,26 @@ because each member acquires the product $\varsigma\varsigma^{-1} = 1$. The mass
 
 A mass term that *paired the field with its conjugate* would be a different object: $\flat$ is antilinear, $(\digamma_{\mathrm{cph}}\tilde{Ξ})^\flat = \digamma_{\mathrm{cph}}^{*}\tilde{Ξ}^{\flat}$ for a central phase, so such a term would acquire the factor $\exp(2i\theta_{\mathrm{cph}})$ under a local phase and would be form-invariant only for $\digamma_{\mathrm{cph}} = \pm 1$. That obstruction belongs to the real structure and is treated in the companion articles on the neutrino and on the two kinds of mass; it is not a property of the parent's mass term, which pairs $\tilde{Ξ}_{L}$ with $\tilde{Ξ}_{R}$.
 
-The **charge** $ϙ$ is the coupling constant of the field, introduced by the minimal coupling. It is a parameter: the algebra does not fix its value, its sign, or its quantization. For the electron $ϙ = -e$; the value and the sign are inserted, as *The Electron in Biquaternionic Form* records.
+The **charge** $e$ is the coupling constant of the field, introduced by the minimal coupling. It is a parameter: the algebra does not fix its value, its sign, or its quantization. For the electron $-e$; the value and the sign are inserted, as *The Electron in Biquaternionic Form* records.
 
 ## The Minimal Coupling Prescription
 
 The prescription replaces the gradient in the free equation by the covariant derivative. Written out as an action on the field,
 
 $$
-\tilde{Ξ} \;\longmapsto\; \tilde\nabla_\Phi\tilde{Ξ} +2\pi i\,ϙ\,\tilde{A}_{\Phi}\,\tilde{Ξ},
+\tilde{Ξ} \;\longmapsto\; \tilde\nabla_\Phi\tilde{Ξ} +2\pi i\,e\,\tilde{A}_{\Phi}\,\tilde{Ξ},
 $$
 
-that is, $\tilde\nabla_{\mathrm{gco},\Phi} = \tilde\nabla_\Phi +2\pi i\,ϙ\tilde{A}_{\Phi}$ acting by **left multiplication**. Applied to the free Dirac equation in its linear form, the prescription gives the **minimally coupled biquaternion Dirac equation**  **The sign of the left action.** A left multiplier is an element of the algebra, and the algebra covers the rotation group twice: the rotor that returns a frame after a full turn is $-e_t$ on a field multiplied on the left, $\tilde u(\theta+2\pi)=-\tilde u(\theta)$, so the frame returns after $2\pi$ and the field after $4\pi$. The sign is the double cover, a property of the carrier and not of this equation (*The Classical Origin of $g-2$ in Biquaternionic Form*, §*The Algebraic Factor Two*).
+that is, $\tilde\nabla_{\mathrm{gco},\Phi} = \tilde\nabla_\Phi +2\pi i\,e\tilde{A}_{\Phi}$ acting by **left multiplication**. Applied to the free Dirac equation in its linear form, the prescription gives the **minimally coupled biquaternion Dirac equation**  **The sign of the left action.** A left multiplier is an element of the algebra, and the algebra covers the rotation group twice: the rotor that returns a frame after a full turn is $-e_t$ on a field multiplied on the left, $\tilde u(\theta+2\pi)=-\tilde u(\theta)$, so the frame returns after $2\pi$ and the field after $4\pi$. The sign is the double cover, a property of the carrier and not of this equation (*The Classical Origin of $g-2$ in Biquaternionic Form*, §*The Algebraic Factor Two*).
 
 $$
 \boxed{\ \tilde\nabla_{\mathrm{gco},\Phi}\tilde{Ξ}_{R} = 2\pi\nu_m\,\tilde{Ξ}_{L}, \qquad (\tilde\nabla_{\mathrm{gco},\Phi})^{\natural}\tilde{Ξ}_{L} = 2\pi\nu_m\,\tilde{Ξ}_{R}\ }
 $$
 
-with $(\tilde\nabla_{\mathrm{gco},\Phi})^{\natural} := (\tilde\nabla_\Phi)^{\natural}+2\pi i\,ϙ\tilde{A}_{\Phi}^{\natural}$ — the quaternion conjugate of the operator, not the operator of the opposite charge — that is,
+with $(\tilde\nabla_{\mathrm{gco},\Phi})^{\natural} := (\tilde\nabla_\Phi)^{\natural}+2\pi i\,e\tilde{A}_{\Phi}^{\natural}$ — the quaternion conjugate of the operator, not the operator of the opposite charge — that is,
 
 $$
-\tilde\nabla_\Phi\tilde{Ξ}_{R} +i\,ϙ\,\tilde{A}_{\Phi}\,\tilde{Ξ}_{R} = 2\pi\nu_m\,\tilde{Ξ}_{L}, \qquad (\tilde\nabla_\Phi)^{\natural}\tilde{Ξ}_{L} +i\,ϙ\,\tilde{A}_{\Phi}^{\natural}\,\tilde{Ξ}_{L} = 2\pi\nu_m\,\tilde{Ξ}_{R},
+\tilde\nabla_\Phi\tilde{Ξ}_{R} +i\,e\,\tilde{A}_{\Phi}\,\tilde{Ξ}_{R} = 2\pi\nu_m\,\tilde{Ξ}_{L}, \qquad (\tilde\nabla_\Phi)^{\natural}\tilde{Ξ}_{L} +i\,e\,\tilde{A}_{\Phi}^{\natural}\,\tilde{Ξ}_{L} = 2\pi\nu_m\,\tilde{Ξ}_{R},
 $$
 
 and in the massless case the two members decouple separately,
@@ -126,7 +126,7 @@ $$
 \tilde\nabla_{\mathrm{gco},\Phi}\tilde{Ξ}_{R} = 0, \qquad (\tilde\nabla_{\mathrm{gco},\Phi})^{\natural}\tilde{Ξ}_{L} = 0 .
 $$
 
-The term $2\pi i\,ϙ\tilde{A}_{\Phi}\tilde{Ξ}$ is the **interaction term**. It is exactly the term that the localization of the phase forces, and the connection it forces is the potential biquaternion of the Maxwell article.
+The term $2\pi i\,e\tilde{A}_{\Phi}\tilde{Ξ}$ is the **interaction term**. It is exactly the term that the localization of the phase forces, and the connection it forces is the potential biquaternion of the Maxwell article.
 
 **The conjugate entry is not the negative of the entry.** On the units $\natural$ fixes $e_t$ and negates $\vec e_{\imath}$, so with real coefficients
 
@@ -136,19 +136,19 @@ $$
 
 and three cases follow that are easily read as one. For a **purely electric** potential, $\tilde{A}_{\Phi}^{\natural}=+\tilde{A}_{\Phi}$, and the two members of the pair carry opposite entries. For a **purely magnetic** one, $\tilde{A}_{\Phi}^{\natural}=-\tilde{A}_{\Phi}$, and they carry the same entry. For a general potential it is neither, and the second member is the conjugate of the first, not its negative.
 
-**Why that asymmetry is not a decomposition.** It is tempting to read the electric part and the magnetic part as two couplings that happen to share the coefficient, since each is self-conjugate up to a sign. The local transformation rules this out: the entry absorbs $-\tilde\nabla_\Phi\Gamma$, and $\tilde\nabla_\Phi\Gamma$ has a time part and a space part, so **a purely electric potential does not stay purely electric under a general phase function**. Purity is a property of a representative and not of the entry, and the equal-or-opposite alternative above is correspondingly representative-dependent. Only the whole covector is covariant, which is why the second member of the pair is not the first with $ϙ\to-ϙ$.
+**Why that asymmetry is not a decomposition.** It is tempting to read the electric part and the magnetic part as two couplings that happen to share the coefficient, since each is self-conjugate up to a sign. The local transformation rules this out: the entry absorbs $-\tilde\nabla_\Phi\Gamma$, and $\tilde\nabla_\Phi\Gamma$ has a time part and a space part, so **a purely electric potential does not stay purely electric under a general phase function**. Purity is a property of a representative and not of the entry, and the equal-or-opposite alternative above is correspondingly representative-dependent. Only the whole covector is covariant, which is why the second member of the pair is not the first with $e\to-e$.
 
 **Component form.** Write the potential as $\tilde{A}_{\Phi} = \sum_{\imath} A_{\imath} e_{\imath}$ with complex scalar coefficients $A_{\imath}$ — the abelian case, in which the connection coefficients are central scalars and commute with one another and with the units. Since each $A_{\imath}$ is central, the covariant derivative separates into components:
 
 $$
 \tilde\nabla_{\mathrm{gco},\Phi} = \sum_{\imath\in\{t,x,y,z\}}  e_{\imath}\,\tilde\nabla_{\mathrm{gco},\Phi,\imath},
 \qquad
-\tilde\nabla_{\mathrm{gco},\Phi,\imath} = \partial/\partial R_{\imath} +2\pi i\,ϙA_{\imath},
+\tilde\nabla_{\mathrm{gco},\Phi,\imath} = \partial/\partial R_{\imath} +2\pi i\,eA_{\imath},
 $$
 
-with $\partial/\partial R_t = -i\,\partial/\partial r'_t$ and $\partial/\partial R_{\imath} = \partial/\partial x_{\imath}$. This is the identical component form derived in the minimal coupling article, now read as an operator on the Dirac field. With the action in units of $\frac{1}{2\pi}$ this gives $\tilde\nabla_{\mathrm{gco},\Phi,\imath} = \partial/\partial R_{\imath} + iϙA_{\imath}$, the convention used for the minimal substitution in the companion article on the solutions and the non-relativistic limit.
+with $\partial/\partial R_t = -i\,\partial/\partial r'_t$ and $\partial/\partial R_{\imath} = \partial/\partial x_{\imath}$. This is the identical component form derived in the minimal coupling article, now read as an operator on the Dirac field. With the action in units of $\frac{1}{2\pi}$ this gives $\tilde\nabla_{\mathrm{gco},\Phi,\imath} = \partial/\partial R_{\imath} + ieA_{\imath}$, the convention used for the minimal substitution in the companion article on the solutions and the non-relativistic limit.
 
-**The connection is a material-sector object.** The minimal coupling article shows that a **real** phase function $\Gamma$ keeps $\tilde{A}_{\Phi,2} = \tilde{A}_{\Phi} - \tilde\nabla_\Phi\Gamma$ in $\mathbb{B}_{\Phi}$. The coupling is therefore the coupling of the Dirac field to a material-sector connection, and the ingredient $2\pi i\,ϙ\tilde{A}_{\Phi}$ in $\tilde\nabla_{\mathrm{gco},\Phi}$ is Hermitian:
+**The connection is a material-sector object.** The minimal coupling article shows that a **real** phase function $\Gamma$ keeps $\tilde{A}_{\Phi,2} = \tilde{A}_{\Phi} - \tilde\nabla_\Phi\Gamma$ in $\mathbb{B}_{\Phi}$. The coupling is therefore the coupling of the Dirac field to a material-sector connection, and the ingredient $2\pi i\,e\tilde{A}_{\Phi}$ in $\tilde\nabla_{\mathrm{gco},\Phi}$ is Hermitian:
 
 $$
 \left(i\tilde{A}_{\Phi}\right)^{*} = -i\,\tilde{A}_{\Phi}^{*} = i\tilde{A}_{\Phi},
@@ -156,15 +156,15 @@ $$
 
 since $\tilde{A}_{\Phi}^{*} = -\tilde{A}_{\Phi}$ on $\mathbb{B}_{\Phi}$. The factor $i$ is what converts the anti-Hermitian connection into a Hermitian coupling. This is inherited, not rederived.
 
-**Sign convention.** The minimal coupling article fixes the pair of signs $\tilde{A}_{\Phi,2} = \tilde{A}_{\Phi} - \tilde\nabla_\Phi\Gamma$ and $\tilde\nabla_{\mathrm{gco},\Phi} = \tilde\nabla_\Phi +2\pi i\,ϙ\tilde{A}_{\Phi}$ with the phase $\digamma_{\mathrm{cph}} = \exp(i\theta_{\mathrm{cph}})$, and its companion records that the two must be kept together. The open question in the parent Dirac article writes the standard physics convention $\partial/\partial R_{\imath} \to \partial/\partial R_{\imath} -2\pi iϙA_{\imath}$, with the opposite sign. That is the same coupling with the opposite sign of $ϙ$ (or of $\tilde{A}_{\Phi}$); this article inherits the minimal coupling's sign and does not silently flip it. The covariance checks below use the inherited pair.
+**Sign convention.** The minimal coupling article fixes the pair of signs $\tilde{A}_{\Phi,2} = \tilde{A}_{\Phi} - \tilde\nabla_\Phi\Gamma$ and $\tilde\nabla_{\mathrm{gco},\Phi} = \tilde\nabla_\Phi +2\pi i\,e\tilde{A}_{\Phi}$ with the phase $\digamma_{\mathrm{cph}} = \exp(i\theta_{\mathrm{cph}})$, and its companion records that the two must be kept together. The open question in the parent Dirac article writes the standard physics convention $\partial/\partial R_{\imath} \to \partial/\partial R_{\imath} -2\pi ieA_{\imath}$, with the opposite sign. That is the same coupling with the opposite sign of $e$ (or of $\tilde{A}_{\Phi}$); this article inherits the minimal coupling's sign and does not silently flip it. The covariance checks below use the inherited pair.
 
-Here $\theta_{\mathrm{cph}}:=ϙ\,2\pi \Gamma$ is the connection angle: the charge $ϙ$ and the phase function $\Gamma$ are real, so the exponent is $i$ times a real number and the link is a phase of modulus one. Where the point $\tilde{Q}$ stands beside the angle, it is a real coordinate and the phase keeps modulus one.
+Here $\theta_{\mathrm{cph}}:=e\,2\pi \Gamma$ is the connection angle: the charge $e$ and the phase function $\Gamma$ are real, so the exponent is $i$ times a real number and the link is a phase of modulus one. Where the point $\tilde{Q}$ stands beside the angle, it is a real coordinate and the phase keeps modulus one.
 
 **Left action, and the mirror read through $\natural$.** Every coupling used in this article acts on the left. The mirror construction — derivative and connection both inserted on the right — is not a second prescription: it is the same one applied to the conjugate field. The renaming theorem of *Operator and Calculus Conventions*, §*The Two Sides and the Renaming Theorem*, gives $(\tilde{Ξ}\tilde\nabla_{\mathrm{gco},\Phi})^{\natural} = (\tilde\nabla_{\mathrm{gco},\Phi})^{\natural}\tilde{Ξ}^{\natural}$; the right-action equation on $\tilde{Ξ}$ is the left-action equation on $\tilde{Ξ}^{\natural}$, with the operator $(\tilde\nabla_{\mathrm{gco},\Phi})^{\natural}$ that the second member of the pair already carries. Nothing needs a right arrow: the side is given by position, and $\natural$ is what changes it.
 
 Both constructions are covariant, and they must be, being the same construction seen through $\natural$. What is **not** covariant is the mixed combination — the left gradient with the connection inserted on the right — because there the two $\tilde\nabla_\Phi\Gamma$ terms do not cancel: the chain rule brings $\tilde\nabla_\Phi\Gamma$ in from the left and the phase shift removes it from the right, and the two differ by a commutator. Applying the mixed operator to $\digamma_{\mathrm{cph}}\tilde{Ξ}$ and subtracting $\digamma_{\mathrm{cph}}$ times the mixed operator applied to $\tilde{Ξ}$ leaves
 
-$$2\pi i\,ϙ\,\digamma_{\mathrm{cph}}\left[\tilde\nabla_\Phi\Gamma,\ \tilde{Ξ}\right],
+$$2\pi i\,e\,\digamma_{\mathrm{cph}}\left[\tilde\nabla_\Phi\Gamma,\ \tilde{Ξ}\right],
 $$
 
 which vanishes for every field only when $\tilde\nabla_\Phi\Gamma$ is central, that is, only when the phase function is constant. The two consistent constructions correspond to the two sides on which the algebra can act, and the choice between them is a choice of matter representation: from which side the connection multiplies the field. The minimal coupling article records this as an open question, and this article does not resolve it; it states the left-action form, which is the one the minimal coupling produces, and records the right-action mirror as the alternative.
@@ -228,9 +228,9 @@ $$
 together with $\tilde{A}_{\Phi,2} = \tilde{A}_{\Phi} - \tilde\nabla_\Phi\Gamma$. The covariance is the same computation as in the minimal coupling article, repeated here because it is the justification of the prescription. The pair needs one Leibniz rule per member and one chain rule per member. The chain rules are
 
 $$
-\tilde\nabla_\Phi\digamma_{\mathrm{cph}} =2\pi i\,ϙ\left(\tilde\nabla_\Phi\Gamma\right)\digamma_{\mathrm{cph}} ,
+\tilde\nabla_\Phi\digamma_{\mathrm{cph}} =2\pi i\,e\left(\tilde\nabla_\Phi\Gamma\right)\digamma_{\mathrm{cph}} ,
 \qquad
-(\tilde\nabla_\Phi)^{\natural}\digamma_{\mathrm{cph}} =2\pi i\,ϙ\left((\tilde\nabla_\Phi)^{\natural}\Gamma\right)\digamma_{\mathrm{cph}} ,
+(\tilde\nabla_\Phi)^{\natural}\digamma_{\mathrm{cph}} =2\pi i\,e\left((\tilde\nabla_\Phi)^{\natural}\Gamma\right)\digamma_{\mathrm{cph}} ,
 $$
 
 because $\digamma_{\mathrm{cph}}$ is a central scalar function and each derivative acts on it coefficient by coefficient. The first member then gives
@@ -238,9 +238,9 @@ because $\digamma_{\mathrm{cph}}$ is a central scalar function and each derivati
 $$
 \begin{aligned}
 \tilde\nabla_{\mathrm{gco},\Phi,2}(\digamma_{\mathrm{cph}}\tilde{Ξ}_{R})
-&= \tilde\nabla_\Phi(\digamma_{\mathrm{cph}}\tilde{Ξ}_{R}) +2\pi i\,ϙ\left(\tilde{A}_{\Phi} - \tilde\nabla_\Phi\Gamma\right)(\digamma_{\mathrm{cph}}\tilde{Ξ}_{R}) \\
-&= \digamma_{\mathrm{cph}}\,\tilde\nabla_\Phi\tilde{Ξ}_{R} +2\pi i\,ϙ\left(\tilde\nabla_\Phi\Gamma\right)\digamma_{\mathrm{cph}}\tilde{Ξ}_{R} +2\pi i\,ϙ\digamma_{\mathrm{cph}}\,\tilde{A}_{\Phi}\,\tilde{Ξ}_{R} -2\pi i\,ϙ\left(\tilde\nabla_\Phi\Gamma\right)\digamma_{\mathrm{cph}}\tilde{Ξ}_{R} \\
-&= \digamma_{\mathrm{cph}}\left[\tilde\nabla_\Phi\tilde{Ξ}_{R} +2\pi i\,ϙ\tilde{A}_{\Phi}\tilde{Ξ}_{R}\right] = \digamma_{\mathrm{cph}}\,\tilde\nabla_{\mathrm{gco},\Phi}\tilde{Ξ}_{R} .
+&= \tilde\nabla_\Phi(\digamma_{\mathrm{cph}}\tilde{Ξ}_{R}) +2\pi i\,e\left(\tilde{A}_{\Phi} - \tilde\nabla_\Phi\Gamma\right)(\digamma_{\mathrm{cph}}\tilde{Ξ}_{R}) \\
+&= \digamma_{\mathrm{cph}}\,\tilde\nabla_\Phi\tilde{Ξ}_{R} +2\pi i\,e\left(\tilde\nabla_\Phi\Gamma\right)\digamma_{\mathrm{cph}}\tilde{Ξ}_{R} +2\pi i\,e\digamma_{\mathrm{cph}}\,\tilde{A}_{\Phi}\,\tilde{Ξ}_{R} -2\pi i\,e\left(\tilde\nabla_\Phi\Gamma\right)\digamma_{\mathrm{cph}}\tilde{Ξ}_{R} \\
+&= \digamma_{\mathrm{cph}}\left[\tilde\nabla_\Phi\tilde{Ξ}_{R} +2\pi i\,e\tilde{A}_{\Phi}\tilde{Ξ}_{R}\right] = \digamma_{\mathrm{cph}}\,\tilde\nabla_{\mathrm{gco},\Phi}\tilde{Ξ}_{R} .
 \end{aligned}
 $$
 
@@ -249,8 +249,8 @@ The two $\tilde\nabla_\Phi\Gamma$ terms cancel, and the central $\digamma_{\math
 $$
 \begin{aligned}
 \tilde\nabla_{\mathrm{gco},\Phi,2}^{\natural}(\digamma_{\mathrm{cph}}\tilde{Ξ}_{L})
-&= (\tilde\nabla_\Phi)^{\natural}(\digamma_{\mathrm{cph}}\tilde{Ξ}_{L}) +2\pi i\,ϙ\left(\tilde{A}_{\Phi}^{\natural} - (\tilde\nabla_\Phi)^{\natural}\Gamma\right)(\digamma_{\mathrm{cph}}\tilde{Ξ}_{L}) \\
-&= \digamma_{\mathrm{cph}}\,(\tilde\nabla_\Phi)^{\natural}\tilde{Ξ}_{L} +2\pi i\,ϙ\left((\tilde\nabla_\Phi)^{\natural}\Gamma\right)\digamma_{\mathrm{cph}}\tilde{Ξ}_{L} +2\pi i\,ϙ\digamma_{\mathrm{cph}}\,\tilde{A}_{\Phi}^{\natural}\,\tilde{Ξ}_{L} -2\pi i\,ϙ\left((\tilde\nabla_\Phi)^{\natural}\Gamma\right)\digamma_{\mathrm{cph}}\tilde{Ξ}_{L} \\
+&= (\tilde\nabla_\Phi)^{\natural}(\digamma_{\mathrm{cph}}\tilde{Ξ}_{L}) +2\pi i\,e\left(\tilde{A}_{\Phi}^{\natural} - (\tilde\nabla_\Phi)^{\natural}\Gamma\right)(\digamma_{\mathrm{cph}}\tilde{Ξ}_{L}) \\
+&= \digamma_{\mathrm{cph}}\,(\tilde\nabla_\Phi)^{\natural}\tilde{Ξ}_{L} +2\pi i\,e\left((\tilde\nabla_\Phi)^{\natural}\Gamma\right)\digamma_{\mathrm{cph}}\tilde{Ξ}_{L} +2\pi i\,e\digamma_{\mathrm{cph}}\,\tilde{A}_{\Phi}^{\natural}\,\tilde{Ξ}_{L} -2\pi i\,e\left((\tilde\nabla_\Phi)^{\natural}\Gamma\right)\digamma_{\mathrm{cph}}\tilde{Ξ}_{L} \\
 &= \digamma_{\mathrm{cph}}\,(\tilde\nabla_{\mathrm{gco},\Phi})^{\natural}\tilde{Ξ}_{L} .
 \end{aligned}
 $$
@@ -273,7 +273,7 @@ It holds in every representative when it holds in one, and the phase of the fiel
 **The second-order consequence.** The covariant derivative of the companion article satisfies the operator identity
 
 $$
-(\tilde\nabla_{\mathrm{gco},\Phi})^{\natural}\tilde\nabla_{\mathrm{gco},\Phi} = \sum_{\imath\in\{t,x,y,z\}}  \tilde\nabla_{\mathrm{gco},\Phi,\imath}^{2} +2\pi i\,ϙ\tilde{F}
+(\tilde\nabla_{\mathrm{gco},\Phi})^{\natural}\tilde\nabla_{\mathrm{gco},\Phi} = \sum_{\imath\in\{t,x,y,z\}}  \tilde\nabla_{\mathrm{gco},\Phi,\imath}^{2} +2\pi i\,e\tilde{F}
 $$
 
 (*The Covariant Derivative and Connection in Biquaternionic Form*), the scalar part being the covariant d'Alembertian and the vector part the curvature. Applying $(\tilde\nabla_{\mathrm{gco},\Phi})^{\natural}$ to the first member of the massive pair and using the second gives
@@ -285,18 +285,18 @@ $$
 that is,
 
 $$
-\left(\sum_{\imath\in\{t,x,y,z\}}  \tilde\nabla_{\mathrm{gco},\Phi,\imath}^{2} +2\pi i\,ϙ\tilde{F} - 4\pi^{2}\nu_m^{2}\right)\tilde{Ξ}_{R} = 0 ,
+\left(\sum_{\imath\in\{t,x,y,z\}}  \tilde\nabla_{\mathrm{gco},\Phi,\imath}^{2} +2\pi i\,e\tilde{F} - 4\pi^{2}\nu_m^{2}\right)\tilde{Ξ}_{R} = 0 ,
 $$
 
-a covariant wave equation with a curvature term. The corresponding statement for $\tilde{Ξ}_{L}$ carries $\tilde\nabla_{\mathrm{gco},\Phi}(\tilde\nabla_{\mathrm{gco},\Phi})^{\natural}$ in place of $(\tilde\nabla_{\mathrm{gco},\Phi})^{\natural}\tilde\nabla_{\mathrm{gco},\Phi}$. The curvature term is the algebra element $2\pi i\,ϙ\tilde{F}$ multiplying the field; no further object is introduced, and the comparison of this second-order operator with the one of the older literature is a matter of display and is not made in this article.
+a covariant wave equation with a curvature term. The corresponding statement for $\tilde{Ξ}_{L}$ carries $\tilde\nabla_{\mathrm{gco},\Phi}(\tilde\nabla_{\mathrm{gco},\Phi})^{\natural}$ in place of $(\tilde\nabla_{\mathrm{gco},\Phi})^{\natural}\tilde\nabla_{\mathrm{gco},\Phi}$. The curvature term is the algebra element $2\pi i\,e\tilde{F}$ multiplying the field; no further object is introduced, and the comparison of this second-order operator with the one of the older literature is a matter of display and is not made in this article.
 
 **The constant-potential case, evaluated.** For constant $\tilde{A}_{\Phi}$ the curvature term vanishes, $\tilde{F}=0$, and the second-order operator is the free one with every component shifted at once,
 
 $$
-\tilde\Upsilon_{\Phi}\ \longmapsto\ \tilde\Upsilon_{\Phi}+ϙ\tilde{A}_{\Phi} ,
+\tilde\Upsilon_{\Phi}\ \longmapsto\ \tilde\Upsilon_{\Phi}+e\tilde{A}_{\Phi} ,
 $$
 
-so the mass shell is **translated and not resized**. A uniform scalar potential moves every level by $ϙa'_t$ and leaves every spacing unchanged, and no constant $\tilde{A}_{\Phi}$ opens a gap: **the translation is the potential's, the gap is $\nu_m$'s**, and this is the shortest place to see that the two numbers in the equation do different jobs. Checked on a plane wave with $k=(1.3,\,0.9,\,-0.6,\,0.5)$ and $2\pi ϙA=(0.35,\,0.14,\,-0.21,\,0.28)$: free part $3.11$, cross term $1.694$, quadratic part $0.2646$, total $5.0686$, equal to $\sum_{\imath}\left(\nu_{\Phi,\imath}+ϙA_{\imath}\right)^2$ to machine precision, and the vector part of $(\tilde\nabla_{\mathrm{gco},\Phi})^{\natural}\tilde\nabla_{\mathrm{gco},\Phi}$ vanishes below $10^{-16}$. A gap needs the $\nu_m$ that pairs the two values, which is why the mass is not an addition to the gradient at all.
+so the mass shell is **translated and not resized**. A uniform scalar potential moves every level by $ea'_t$ and leaves every spacing unchanged, and no constant $\tilde{A}_{\Phi}$ opens a gap: **the translation is the potential's, the gap is $\nu_m$'s**, and this is the shortest place to see that the two numbers in the equation do different jobs. Checked on a plane wave with $k=(1.3,\,0.9,\,-0.6,\,0.5)$ and $2\pi eA=(0.35,\,0.14,\,-0.21,\,0.28)$: free part $3.11$, cross term $1.694$, quadratic part $0.2646$, total $5.0686$, equal to $\sum_{\imath}\left(\nu_{\Phi,\imath}+eA_{\imath}\right)^2$ to machine precision, and the vector part of $(\tilde\nabla_{\mathrm{gco},\Phi})^{\natural}\tilde\nabla_{\mathrm{gco},\Phi}$ vanishes below $10^{-16}$. A gap needs the $\nu_m$ that pairs the two values, which is why the mass is not an addition to the gradient at all.
 
 ## The Massive Case: Covariance and the Broken Relative Phase
 
@@ -406,7 +406,7 @@ Written as a residual, with the source's own residual combinations $r_5,\dots,r_
 
 $$
 \vec B_g\cdot\vec B_{\tilde\nabla_{\mathrm{gco}},\Phi}  - \frac{1}{c^2}\vec E_g\cdot\vec E_{\tilde\nabla_{\mathrm{gco}},\Phi}  - \mu_0\left(\vec A_g\cdot\vec J_{\tilde\nabla_{\mathrm{gco}},\Phi}  - \xi_g\rho_{\tilde\nabla_{\mathrm{gco}},\Phi}\right)
-=\frac{1}{2\pi c\,ϙ}\,\vec\nabla_\Phi\cdot\vec r_6 + \vec A_g\cdot\vec r_7 - \frac{\xi_g}{c^2}\,r_5 -\frac{1}{2\pi c\,ϙ}\,\frac{\partial r_8}{\partial r'_t} ,
+=\frac{1}{2\pi c\,e}\,\vec\nabla_\Phi\cdot\vec r_6 + \vec A_g\cdot\vec r_7 - \frac{\xi_g}{c^2}\,r_5 -\frac{1}{2\pi c\,e}\,\frac{\partial r_8}{\partial r'_t} ,
 $$
 
 the identity holds exactly on the solution set of the four equations and not for arbitrary fields: the right-hand side collects the four residuals, each with the weight its own equation carries, and vanishes when all four are imposed.
@@ -420,16 +420,16 @@ What the algebra forces and what it merely rewrites in its own notation are easi
 **What the algebra supplies.**
 
 - *A canonical abelian coupling.* The symmetry group is the $*$-unitary part of the centre, and the centre is the only place a central phase can live. The $\mathrm{U}(1)$ that minimal coupling fixing conditions is attached to the algebra without a choice of representation, as the minimal coupling article establishes.
-- *The covariant derivative as the localization of the phase.* The interaction term $2\pi i\,ϙ\tilde{A}_{\Phi}\tilde{Ξ}$ is not added by hand: it is the term the localized phase forces, and the connection it forces is exactly the potential biquaternion of the Maxwell article.
+- *The covariant derivative as the localization of the phase.* The interaction term $2\pi i\,e\tilde{A}_{\Phi}\tilde{Ξ}$ is not added by hand: it is the term the localized phase forces, and the connection it forces is exactly the potential biquaternion of the Maxwell article.
 - *Exact covariance of the coupled equation*, in the massive case as well as the massless one, with the component operators $\tilde\nabla_{\mathrm{gco},\Phi,\imath}$ and the phase law $\tilde{A}_{\Phi,2} = \tilde{A}_{\Phi} - \tilde\nabla_\Phi\Gamma$ inherited unchanged.
-- *The second-order equation with its curvature term.* The operator identity $(\tilde\nabla_{\mathrm{gco},\Phi})^{\natural}\tilde\nabla_{\mathrm{gco},\Phi} = \sum_{\imath}  \tilde\nabla_{\mathrm{gco},\Phi,\imath}^2 +2\pi i\,ϙ\tilde{F}$ turns the coupled pair into a covariant wave equation carrying $2\pi i\,ϙ\tilde{F}$ as a term, the curvature entering as an element and not as an extra structure.
+- *The second-order equation with its curvature term.* The operator identity $(\tilde\nabla_{\mathrm{gco},\Phi})^{\natural}\tilde\nabla_{\mathrm{gco},\Phi} = \sum_{\imath}  \tilde\nabla_{\mathrm{gco},\Phi,\imath}^2 +2\pi i\,e\tilde{F}$ turns the coupled pair into a covariant wave equation carrying $2\pi i\,e\tilde{F}$ as a term, the curvature entering as an element and not as an extra structure.
 - *A material-sector connection.* For a real phase function the connection stays in $\mathbb{B}_{\Phi}$, so the coupling respects the sector decomposition the framework is built on.
-- *One addition, and it is this one.* Read as an entry of the array rather than as a term in an equation, the coupling is a single element in the diagonal slot, $B_{RR}=2\pi i\,ϙ\tilde{A}_{\Phi}$ and $B_{LL}=2\pi i\,ϙ\tilde{A}_{\Phi}^{\natural}$, with the mass in the value-mixing pair. Of all the elements that can be placed in those slots, this is the only one a measurement requires: the potential is tested by the two Aharonov–Bohm phases, by the Josephson frequency, by the Landau degeneracy and by the Coulomb spectrum, while every other candidate shape is algebra without a measurement. The count is made here rather than cited: the shapes that fail the test — a real scalar in the diagonal slot, an imaginary spatial bivector, an imaginary pseudoscalar and an axial vector — are exact algebra and unmeasured physics, and they are not additions to the gradient in the sense of this article.
+- *One addition, and it is this one.* Read as an entry of the array rather than as a term in an equation, the coupling is a single element in the diagonal slot, $B_{RR}=2\pi i\,e\tilde{A}_{\Phi}$ and $B_{LL}=2\pi i\,e\tilde{A}_{\Phi}^{\natural}$, with the mass in the value-mixing pair. Of all the elements that can be placed in those slots, this is the only one a measurement requires: the potential is tested by the two Aharonov–Bohm phases, by the Josephson frequency, by the Landau degeneracy and by the Coulomb spectrum, while every other candidate shape is algebra without a measurement. The count is made here rather than cited: the shapes that fail the test — a real scalar in the diagonal slot, an imaginary spatial bivector, an imaginary pseudoscalar and an axial vector — are exact algebra and unmeasured physics, and they are not additions to the gradient in the sense of this article.
 
 **What it only transcribes.**
 
 - *The minimal-coupling principle itself.* The derivation is the standard global-to-local argument carried into the biquaternion algebra. The algebra supplies a home for it and makes the component structure transparent; it does not supply a reason for the connection to exist.
-- *The value of the coupling.* The charge $ϙ$ is a parameter; the algebra does not fix it.
+- *The value of the coupling.* The charge $e$ is a parameter; the algebra does not fix it.
 - *The standard results of the Dirac theory.* The conserved current, the non-relativistic limit and the gyromagnetic factor are properties of the equation the framework contains, obtained with a linear mass term; the framework transcribes them, and the companion articles on the electron and on the solutions compute them.
 
 **The commutativity that makes this unambiguous — and the sector where it fails.** The whole prescription rests on a property used above without being named: for an internal symmetry group the substitution of the covariant derivative gives the same equation whether it is applied to the action or to the equation of motion, so it does not matter which of the two is made local. The reason is that the phase is a **central scalar**: it commutes with the gradient and with every element, so the localization and the variation cannot disagree. The property is not universal. When the transformation is not central — when it acts by an element of the algebra multiplying the field, as the Lorentz transformation of the vierbein formulation does — the two orders differ, because the gradient does not pass through a non-central factor, and the difference is the commutator of that factor with the gradient. J. Fredsted (arXiv:1906.12200v3, 2019) proves the mismatch for the gravitationally coupled fermion and constructs a world-index formalism in which it is removed, recorded in *Curved Spacetime and the Biquaternion Framework*. The consequence for this article is a boundary rather than a defect: the minimal-coupling prescription derived here is unambiguous **because** its symmetry group is internal and its phase central, and it must not be transferred to the gravitational sector unchanged, where the same prescription is a different and inequivalent construction.
@@ -457,7 +457,7 @@ What the algebra forces and what it merely rewrites in its own notation are easi
 The minimal coupling of the biquaternion Dirac field to electromagnetism is the replacement of the gradient by the covariant derivative of the minimal coupling,
 
 $$
-\tilde\nabla_{\mathrm{gco},\Phi} = \tilde\nabla_\Phi +2\pi i\,ϙ\tilde{A}_{\Phi}, \qquad \tilde\nabla_{\mathrm{gco},\Phi,\imath} = \frac{\partial}{\partial R_{\imath}} +2\pi i\,ϙA_{\imath},
+\tilde\nabla_{\mathrm{gco},\Phi} = \tilde\nabla_\Phi +2\pi i\,e\tilde{A}_{\Phi}, \qquad \tilde\nabla_{\mathrm{gco},\Phi,\imath} = \frac{\partial}{\partial R_{\imath}} +2\pi i\,eA_{\imath},
 $$
 
 acting by left multiplication on the field. The coupled equation is
@@ -469,11 +469,11 @@ $$
 that is,
 
 $$
-\tilde\nabla_\Phi\tilde{Ξ}_{R} +i\,ϙ\tilde{A}_{\Phi}\tilde{Ξ}_{R} = 2\pi\nu_m\tilde{Ξ}_{L}, \qquad
-(\tilde\nabla_\Phi)^{\natural}\tilde{Ξ}_{L} +i\,ϙ\tilde{A}_{\Phi}^{\natural}\tilde{Ξ}_{L} = 2\pi\nu_m\tilde{Ξ}_{R},
+\tilde\nabla_\Phi\tilde{Ξ}_{R} +i\,e\tilde{A}_{\Phi}\tilde{Ξ}_{R} = 2\pi\nu_m\tilde{Ξ}_{L}, \qquad
+(\tilde\nabla_\Phi)^{\natural}\tilde{Ξ}_{L} +i\,e\tilde{A}_{\Phi}^{\natural}\tilde{Ξ}_{L} = 2\pi\nu_m\tilde{Ξ}_{R},
 $$
 
-with the interaction term $2\pi i\,ϙ\tilde{A}_{\Phi}\tilde{Ξ}$ that the localized central phase forces. In the massless case the two members decouple, $\tilde\nabla_{\mathrm{gco},\Phi}\tilde{Ξ}_{R} = 0$ and $(\tilde\nabla_{\mathrm{gco},\Phi})^{\natural}\tilde{Ξ}_{L} = 0$.
+with the interaction term $2\pi i\,e\tilde{A}_{\Phi}\tilde{Ξ}$ that the localized central phase forces. In the massless case the two members decouple, $\tilde\nabla_{\mathrm{gco},\Phi}\tilde{Ξ}_{R} = 0$ and $(\tilde\nabla_{\mathrm{gco},\Phi})^{\natural}\tilde{Ξ}_{L} = 0$.
 
 The **massless** and the **massive** coupled equations are both exactly covariant: with $\tilde{Ξ}_{2} = \exp(i\theta_{\mathrm{cph}})\tilde{Ξ}$ and $\tilde{A}_{\Phi,2} = \tilde{A}_{\Phi} - \tilde\nabla_\Phi\Gamma$,
 
@@ -484,7 +484,7 @@ $$
 the same factor $\digamma_{\mathrm{cph}}$ for either member, and the parent's linear mass term acquires that same factor, so $\tilde\nabla_{\mathrm{gco},\Phi}\tilde{Ξ}_{R} = 2\pi\nu_m\tilde{Ξ}_{L}$ holds in every representative when it holds in one. The continuous $\mathrm{U}(1)$ of the massless theory survives the mass; what the mass breaks is the relative phase that multiplies the two parts oppositely. Squaring the pair gives the covariant wave equation
 
 $$
-\left(\sum_{\imath\in\{t,x,y,z\}}  \tilde\nabla_{\mathrm{gco},\Phi,\imath}^{2} +2\pi i\,ϙ\tilde{F} - 4\pi^{2}\nu_m^{2}\right)\tilde{Ξ}_{R} = 0 .
+\left(\sum_{\imath\in\{t,x,y,z\}}  \tilde\nabla_{\mathrm{gco},\Phi,\imath}^{2} +2\pi i\,e\tilde{F} - 4\pi^{2}\nu_m^{2}\right)\tilde{Ξ}_{R} = 0 .
 $$
 
 The prescription attaches to the one-sided pair and not to the parent's two-sided form, because the two-sided form's mass term is a conjugation and a right multiplication and carries no continuous central phase to localize.
@@ -514,13 +514,13 @@ One external result is recorded on the source side, and it is not a development 
 | $\tilde{A}_{\Phi,2} = \tilde{A}_{\Phi} - \tilde\nabla_\Phi\Gamma$ | Local transformation of the connection |
 | $\digamma_{\mathrm{cph}} = \exp(i\theta_{\mathrm{cph}})$ | Local central phase; $\Gamma$ real scalar |
 | $\varsigma$ | A second central constant, in the relative phase $\tilde{Ξ}_{R}\mapsto\varsigma\tilde{Ξ}_{R}$, $\tilde{Ξ}_{L}\mapsto\varsigma^{-1}\tilde{Ξ}_{L}$ |
-| $ϙ$ | Charge (coupling constant), not fixed by the algebra |
-| $\tilde\nabla_{\mathrm{gco},\Phi} = \tilde\nabla_\Phi +2\pi i\,ϙ\tilde{A}_{\Phi}$ | Covariant derivative (left action) |
-| $(\tilde\nabla_{\mathrm{gco},\Phi})^{\natural} = (\tilde\nabla_\Phi)^{\natural}+2\pi i\,ϙ\tilde{A}_{\Phi}^{\natural}$ | Its $\natural$-image; the operator of the second member of the pair |
-| $\tilde\nabla_{\mathrm{gco},\Phi,\imath} = \partial/\partial R_{\imath} +2\pi i\,ϙA_{\imath}$ | Components; $\partial/\partial R_t = -i\,\partial/\partial r'_t$ |
-| $\tilde{F}$ | Field-strength biquaternion; $(\tilde\nabla_{\mathrm{gco},\Phi})^{\natural}\tilde\nabla_{\mathrm{gco},\Phi} = \sum_{\imath}  \tilde\nabla_{\mathrm{gco},\Phi,\imath}^2 +2\pi i\,ϙ\tilde{F}$ |
+| $e$ | Charge (coupling constant), not fixed by the algebra |
+| $\tilde\nabla_{\mathrm{gco},\Phi} = \tilde\nabla_\Phi +2\pi i\,e\tilde{A}_{\Phi}$ | Covariant derivative (left action) |
+| $(\tilde\nabla_{\mathrm{gco},\Phi})^{\natural} = (\tilde\nabla_\Phi)^{\natural}+2\pi i\,e\tilde{A}_{\Phi}^{\natural}$ | Its $\natural$-image; the operator of the second member of the pair |
+| $\tilde\nabla_{\mathrm{gco},\Phi,\imath} = \partial/\partial R_{\imath} +2\pi i\,eA_{\imath}$ | Components; $\partial/\partial R_t = -i\,\partial/\partial r'_t$ |
+| $\tilde{F}$ | Field-strength biquaternion; $(\tilde\nabla_{\mathrm{gco},\Phi})^{\natural}\tilde\nabla_{\mathrm{gco},\Phi} = \sum_{\imath}  \tilde\nabla_{\mathrm{gco},\Phi,\imath}^2 +2\pi i\,e\tilde{F}$ |
 | $\tilde\nabla_{\mathrm{gco},\Phi}\tilde{Ξ}_{R} = 2\pi\nu_m\tilde{Ξ}_{L}$, $(\tilde\nabla_{\mathrm{gco},\Phi})^{\natural}\tilde{Ξ}_{L} = 2\pi\nu_m\tilde{Ξ}_{R}$ | Minimally coupled Dirac equation |
-| $2\pi i\,ϙ\tilde{A}_{\Phi}\tilde{Ξ}$ | Interaction term |
+| $2\pi i\,e\tilde{A}_{\Phi}\tilde{Ξ}$ | Interaction term |
 | $\exp(2i\theta_{\mathrm{cph}})$ | Phase that an antilinear mass term would acquire under a local phase; the linear mass term acquires $\digamma_{\mathrm{cph}}$ instead |
 | $\|\tilde{Ξ}\|^2 = \mathrm{Sc}(\tilde{Ξ}\tilde{Ξ}^*)$ | Euclidean modulus squared; real and $\ge 0$, the sum of the four squared coefficient moduli |
 | $\tilde J_{\Phi,\mathrm{sp}} = i\tilde{Ξ}\tilde{Ξ}^*$ | Naive bilinear; invariant, in $\mathbb{B}_{\Phi}$, **not conserved** |

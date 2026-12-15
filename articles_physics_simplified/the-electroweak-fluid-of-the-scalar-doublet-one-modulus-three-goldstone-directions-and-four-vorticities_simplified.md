@@ -5,7 +5,7 @@
 
 **Claim.** The doublet admits the exact polar decomposition $H=\rho U\chi_0$ with $\rho>0$ and $U\in\mathrm{SU}(2)$, so the counting is $4=1+3$ — one modulus and three directions — and because two of those directions are the $\mathrm{SU}(2)/\mathrm{U}(1)$ coset and the third is the phase, the electroweak fluid exists as a chart but is one-dimensional as a physical fluid: its velocity is a gauge direction, and the phase is eaten.
 
-**Symbols:** $H$ the complex doublet of hypercharge $Y=\tfrac12$; $\rho$ the modulus; $\chi_0=(1,0)$; $U\in\mathrm{SU}(2)$ the orientation; $A_{a,\imath}$ ($a=1,2,3$) and $B_{\imath}$ the four connections; $\mathbb{F}^a_{\imath\jmath}$ and $B_{\imath\jmath}$ their field strengths; $g,g_Y$ the couplings; $V(\rho)=-\mu^2\rho^2+\lambda\rho^4$ the potential; $w$ the equation-of-state ratio; $M_{\mathrm{VR}}$ the scale below which the chart is drawn.
+**Symbols:** $H$ the complex doublet of hypercharge $Y=\tfrac12$; $\rho$ the modulus; $\chi_0=(1,0)$; $U\in\mathrm{SU}(2)$ the orientation; $A_{a,\imath}$ ($a=1,2,3$) and $B_{\imath}$ the four connections; $\mathbb{F}_{a,\imath\jmath}$ and $B_{\imath\jmath}$ their field strengths; $g,g_Y$ the couplings; $V(\rho)=-\mu^2\rho^2+\lambda\rho^4$ the potential; $w$ the equation-of-state ratio; $M_{\mathrm{VR}}$ the scale below which the chart is drawn.
 
 ## The Load-Bearing Ideas
 
@@ -26,7 +26,7 @@ $D_{\imath} H=(\partial_{\imath}-igA_{a,\imath}\frac{\tau_a}{2}-ig_YYB_{\imath})
 | density | $\rho^2=H^{\dagger}H$ | $1$ |
 | flow | the phase gradient, a direction in $\mathfrak{su}(2)\oplus\mathfrak{u}(1)_Y$ | $1$, pure gauge |
 | orientation | $U\in\mathrm{SU}(2)$ modulo the phase | $2$ |
-| vorticity | $\mathbb{F}^a_{\imath\jmath}$ and $B_{\imath\jmath}$ | $4$ connections |
+| vorticity | $\mathbb{F}_{a,\imath\jmath}$ and $B_{\imath\jmath}$ | $4$ connections |
 | equation of state | $V(\rho)=-\mu^2\rho^2+\lambda\rho^4$ | $1$ variable |
 
 The density and the equation of state are physical; the vorticity is the gauge sector's; the flow and the orientation are the Goldstone directions and are pure gauge once the symmetry is broken. The equation of state is the single scalar's: $\varepsilon=\tfrac12\dot\rho^2+V(\rho)$, $p=\tfrac12\dot\rho^2-V(\rho)$ and $w=\frac{\frac12\dot\rho^2-V}{\frac12\dot\rho^2+V}\in[-1,+1]$ — the sector adds no second density, because the potential has one invariant.
@@ -35,7 +35,7 @@ The density and the equation of state are physical; the vorticity is the gauge s
 
 The doublet's equation is $D_{\imath} D_{\imath} H+\frac{\partial V}{\partial H^{\dagger}}=0$. Split along $H$ and orthogonal to it: the along-$H$ equation is $\Box_\Phi\rho+\rho\mathcal{A}^2+\frac{\partial V}{\partial\rho}=0$, with $\mathcal{A}^2=\frac{g^2}{4}A_{a,\imath} A_{a,\imath}+\frac{g_Y^2}{4}B_{\imath} B_{\imath}$ — the Higgs equation with the gauge fields' contribution; the three orthogonal equations are the Goldstone equations, which in unitary gauge are the longitudinal modes.
 
-The four Yang–Mills equations are the vorticity's: $\sum_{\imath}\varepsilon_{\imath} D_{\imath}\mathbb{F}^a_{\imath\jmath}=gj_{a,\jmath}$ and $\sum_{\imath}\varepsilon_{\imath}\partial_{\imath} B_{\imath\jmath}=g_Yj_{Y,\jmath}$, with the doublet's current $j_{a,\jmath}=i(H^{\dagger}\tau_{a}D_{\jmath} H-(D_{\jmath} H)^{\dagger}\tau_{a}H)/2$ and its hypercharge partner. The $B$ equation is abelian with vanishing ordinary divergence; the three $\mathrm{SU}(2)$ ones are non-abelian and their ordinary divergences fail to vanish. The Gauss law is the temporal constraint: no $\partial_t^2$ of $A_{a,0},B_0$ appears because the connections have no tree-level mass, so the potentials are fixed by the charges; after breaking, one combination is the photon's Gauss law and the other the weak bosons'. Continuity is the phase's equation: the phase direction's current is the hypercharge current, whose ordinary divergence vanishes because the abelian field strength's divergence is identically zero, and whose covariant divergence states the doublet's charge conservation.
+The four Yang–Mills equations are the vorticity's: $\sum_{\imath}\varepsilon_{\imath} D_{\imath}\mathbb{F}_{a,\imath\jmath}=gj_{a,\jmath}$ and $\sum_{\imath}\varepsilon_{\imath}\partial_{\imath} B_{\imath\jmath}=g_Yj_{Y,\jmath}$, with the doublet's current $j_{a,\jmath}=i(H^{\dagger}\tau_{a}D_{\jmath} H-(D_{\jmath} H)^{\dagger}\tau_{a}H)/2$ and its hypercharge partner. The $B$ equation is abelian with vanishing ordinary divergence; the three $\mathrm{SU}(2)$ ones are non-abelian and their ordinary divergences fail to vanish. The Gauss law is the temporal constraint: no $\partial_t^2$ of $A_{a,0},B_0$ appears because the connections have no tree-level mass, so the potentials are fixed by the charges; after breaking, one combination is the photon's Gauss law and the other the weak bosons'. Continuity is the phase's equation: the phase direction's current is the hypercharge current, whose ordinary divergence vanishes because the abelian field strength's divergence is identically zero, and whose covariant divergence states the doublet's charge conservation.
 
 ### 5. The flow is not gauge invariant, and that is the sector's mark
 

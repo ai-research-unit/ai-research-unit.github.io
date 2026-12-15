@@ -10,7 +10,7 @@ This article writes the axion as the extremum of an action whose interaction ter
 The equation. The parent's equation is
 
 $$
-\Box_\Phi a+\frac{\partial V}{\partial a}=\frac{g_s^2}{32\pi^2 f_a}\sum_{\imath,\jmath,a'}F_{a'\imath\jmath}F^{a'}_{\mathrm{dual},\imath\jmath} ,
+\Box_\Phi a+\frac{\partial V}{\partial a}=\frac{g_s^2}{32\pi^2 f_a}\sum_{\imath,\jmath,a'}F_{a'\imath\jmath}F_{\mathrm{dual},a',\imath\jmath} ,
 $$
 
 the massive wave equation with a source that is itself a total derivative. The article asks what action has this equation and what the periodicity of $a$ requires of it.
@@ -20,7 +20,7 @@ Three things are established.
 *First, the action.* With $a$ the axion field and $V$ its periodic potential,
 
 $$
-S[a]=\int d^4r\;\Bigl[\frac12\sum_{\imath}\frac{\partial a}{\partial R_{\imath}}\frac{\partial a}{\partial R_{\imath}}-V(a)+\frac{a}{f_a}\frac{g_s^2}{32\pi^2}\sum_{\imath,\jmath,a'}F_{a'\imath\jmath}F^{a'}_{\mathrm{dual},\imath\jmath}\Bigr],
+S[a]=\int d^4r\;\Bigl[\frac12\sum_{\imath}\frac{\partial a}{\partial R_{\imath}}\frac{\partial a}{\partial R_{\imath}}-V(a)+\frac{a}{f_a}\frac{g_s^2}{32\pi^2}\sum_{\imath,\jmath,a'}F_{a'\imath\jmath}F_{\mathrm{dual},a',\imath\jmath}\Bigr],
 $$
 
 the stationarity condition is the parent's equation, and the interaction term is a total derivative because $F\tilde F$ is one.

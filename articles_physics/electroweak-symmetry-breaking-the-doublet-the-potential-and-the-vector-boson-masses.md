@@ -360,7 +360,7 @@ g=\frac{e}{\sin\theta_W}=0.65174 ,
 \qquad
 g_{\mathrm Y}=\frac{e}{\cos\theta_W}=0.35742 ,
 \qquad
-e=\sqrt{4\pi2\pi\alpha_u}=0.31339 .
+e=\sqrt{8\pi^{2}\alpha_u}=0.31339 .
 $$
 
 Then

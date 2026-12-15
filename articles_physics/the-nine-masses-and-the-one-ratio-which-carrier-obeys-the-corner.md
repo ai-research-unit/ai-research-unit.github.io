@@ -140,7 +140,7 @@ whose lifetime is shortest — a fact the free layer cannot see, because there i
 $3.38\times10^{5}$. The case is a different process, not a different carrier.
 
 **The comparison with the display.** In the display the same nine masses exist, but a binding energy usually fixes
-$v$: the hydrogen electron's speed is $\alpha$, not $\sqrt{2T/m}$. The free layer has no binding, so the process is
+$v$: the hydrogen electron's speed is $2\pi\alpha_u$, not $\sqrt{2T/m}$. The free layer has no binding, so the process is
 the only thing that can set $v$. That is the sense in which the free layer is the only place this can be said
 cleanly: there is nothing else to set it.
 

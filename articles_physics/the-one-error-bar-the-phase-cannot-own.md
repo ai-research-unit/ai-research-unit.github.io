@@ -110,7 +110,7 @@ Step 4 is the only step that is the phase's own, and it is exact arithmetic give
 measured at $M_X$; nothing has been measured at $M_X$. It is $\alpha_s(M_Z)$ transported and renamed.
 
 **What is computed.** Everything else in the article that quotes a number. The coefficient $b_0=34/3$ comes from the
-content and the group. The slope $b_0/2\pi=1.804$ follows. The Planck-scale value $0.0135$ is one logarithm from the
+content and the group. The slope $b_0/(2\pi)=1.804$ follows. The Planck-scale value $0.0135$ is one logarithm from the
 import. The remainder $1.85\%$ is $\alpha_4/\pi$ evaluated at the import. None of these is data, and none of them is
 a prediction of the phase either: they are the consequences of one borrowed number plus one hypothesis.
 

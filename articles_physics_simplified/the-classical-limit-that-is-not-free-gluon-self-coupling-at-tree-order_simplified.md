@@ -9,7 +9,7 @@ $$
 \boxed{\;\mathcal L_{\text{tree}}
 =-\tfrac14(\partial_\mu A_{a,\nu}-\partial_\nu A_{a,\mu})^2
 -g_sf_{abc}(\partial_\mu A_{a,\nu})A_{b,\mu}A_{c,\nu}
--\tfrac14g_s^2f_{abc}f^{ade}A_{b,\mu} A_{c,\nu} A_{d,\mu}A_{e,\nu},
+-\tfrac14g_s^2f_{abc}f_{ade}A_{b,\mu} A_{c,\nu} A_{d,\mu}A_{e,\nu},
 \qquad \frac{C_A}{C_F}=\frac94\;}
 $$
 
@@ -19,7 +19,7 @@ $$
 |---|---|
 | corner | 1, the classical limit |
 | coordinate | $\varepsilon_{\mathrm{cls}}\to0$ |
-| term exploited | the $g_sf_{abc}$ and $g_s^2f_{abc}f^{ade}$ pieces of $\tfrac14G_{a,\mu\nu}G_{a,\mu\nu}$ |
+| term exploited | the $g_sf_{abc}$ and $g_s^2f_{abc}f_{ade}$ pieces of $\tfrac14G_{a,\mu\nu}G_{a,\mu\nu}$ |
 | number printed | $C_A/C_F=9/4=2.25$, and $\alpha_s=g_s^2/4\pi=0.1179$ |
 | refused | Maxwell, superposition, a free Fock space, the chargeless field |
 
@@ -52,7 +52,7 @@ Pure Yang–Mills at $N_f=0$ is the corner's clean statement: the curvature squa
 
 ### 9. Two tree vertices, no loop
 The density's expansion carries a three-gluon vertex of weight $g_sf_{abc}$ and a four-gluon vertex of weight
-$g_s^2f^{abe}f^{cde}$. Both are tree, neither is deleted by $\varepsilon_{\mathrm{cls}}\to0$, and the contact vertex's colour weight is
+$g_s^2f_{abe}f_{cde}$. Both are tree, neither is deleted by $\varepsilon_{\mathrm{cls}}\to0$, and the contact vertex's colour weight is
 $C_A=3$, so the four-gluon interaction is not suppressed against exchange.
 
 ### 10. The tree amplitude that is not small

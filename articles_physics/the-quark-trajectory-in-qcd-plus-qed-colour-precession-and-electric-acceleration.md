@@ -49,7 +49,7 @@ $$
 \frac{\mathrm dQ_{a}}{\mathrm dt}
 =-g_s f_{abc}\phi_{b}Q_{c}.
 $$
-This is a rotation of the adjoint vector $Q_{a}$ with generator $(T_{\mathrm{adj},b})^{ac}=-if_{abc}$ (in the convention where the adjoint generators satisfy $[T_{\mathrm{adj},b},T_{\mathrm{adj},c}]=if_{bcd}T^d_{\mathrm{adj}}$): the colour charge rotates in colour space under the colour-electric potential. The angular frequency is of order $g_s|\phi|$, and the rotation axis is the direction $\phi_{b}$ in adjoint space.
+This is a rotation of the adjoint vector $Q_{a}$ with generator $(T_{\mathrm{adj},b})_{ac}=-if_{abc}$ (in the convention where the adjoint generators satisfy $[T_{\mathrm{adj},b},T_{\mathrm{adj},c}]=if_{bcd}T_{\mathrm{adj},d}$): the colour charge rotates in colour space under the colour-electric potential. The angular frequency is of order $g_s|\phi|$, and the rotation axis is the direction $\phi_{b}$ in adjoint space.
 
 **Norm conservation.** The norm $\sum_aQ_{a}Q_{a}$ is constant because $f_{abc}$ is antisymmetric in $a,c$. The precession does not shrink the colour charge; it changes its orientation. A colour-singlet combination $\sum_aQ_{a}Q_{a}=0$ would not precess (classically), consistent with its zero net colour.
 

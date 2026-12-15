@@ -26,7 +26,7 @@ $$
 \;}
 $$
 
-with $D_\mu=\partial_\mu+2\pi iϙA_\mu$ the one covariant derivative and $ϙ$ the one charge.
+with $D_\mu=\partial_\mu+2\pi ieA_\mu$ the one covariant derivative and $e$ the one charge.
 
 **What it does not do.** It does not write the coefficients into an action, and it does not vary anything. The
 density slot does both. This article states what may appear and why nothing else may.
@@ -36,8 +36,8 @@ density slot does both. This article states what may appear and why nothing else
 | field | spin | mass | charge | on-shell states |
 |---|---|---|---|---|
 | photon $A_\mu$ | $1$ | $0$ | $0$ | two, transverse |
-| fermion $\tilde{Ξ}_f$ | $\tfrac12$ | $m_f$ | $ϙQ_f$ | two, the two helicities |
-| scalar $\Xi$ (optional) | $0$ | $m_0$ | $ϙ$ | two, particle and antiparticle |
+| fermion $\tilde{Ξ}_f$ | $\tfrac12$ | $m_f$ | $eQ_f$ | two, the two helicities |
+| scalar $\Xi$ (optional) | $0$ | $m_0$ | $e$ | two, particle and antiparticle |
 
 The photon is the Maxwell field and not the Proca field: no $A_\mu A_\mu$ term is admitted, so the masslessness is the
 absence of a row and not the tuning of a coefficient. The fermions are Dirac fields, one per charged species. The
@@ -84,7 +84,7 @@ the free kinetic term from the vertex,
 $$
 -\sum_{\mu}\varepsilon_{\mu}\bar{\tilde{Ξ}}_f\,\vec e_{\mu}\,(D_{\mu}\tilde{Ξ}_f)\,\vec e_{\mathrm{spt}(\mu)}
 =-\sum_{\mu}\varepsilon_{\mu}\bar{\tilde{Ξ}}_f\,\vec e_{\mu}\,(\partial_{\mu}\tilde{Ξ}_f)\,\vec e_{\mathrm{spt}(\mu)}
--2\pi ϙi\sum_{\mu}\varepsilon_{\mu}\bar{\tilde{Ξ}}_f\,\vec e_{\mu}\,A_\mu Q_f\tilde{Ξ}_f\,\vec e_{\mathrm{spt}(\mu)} ,
+-2\pi ei\sum_{\mu}\varepsilon_{\mu}\bar{\tilde{Ξ}}_f\,\vec e_{\mu}\,A_\mu Q_f\tilde{Ξ}_f\,\vec e_{\mathrm{spt}(\mu)} ,
 $$
 and the second term is the whole interaction of the category. The equality of the charge in the derivative and the
 charge in the vertex is not an assumption: it is what one derivative with one coefficient means, and
@@ -101,7 +101,7 @@ singlet's only invariant quartic is the square of its norm. Two parameters, $m_0
 
 **The count.** Six structures for one fermion species, and $2N_f+4$ structures for $N_f$ species with the scalar
 kept: one curvature, $N_f$ kinetic terms, $N_f$ masses, three scalar terms. The parameters are $N_f$ masses, $m_0$,
-$\varpi_{\mathrm{cpl}}$ and the charge $ϙ$: $N_f+3$ numbers, twelve when $N_f=9$ and the scalar is kept, of which ten
+$\varpi_{\mathrm{cpl}}$ and the charge $e$: $N_f+3$ numbers, twelve when $N_f=9$ and the scalar is kept, of which ten
 survive the projection's rotation. [The Complete Action of Electrodynamics](the-complete-action-of-electrodynamics-the-integral-of-the-density.html)
 integrates the list.
 
@@ -121,7 +121,7 @@ $udd$, so $\tfrac23-\tfrac13-\tfrac13=0$; the hydrogen atom is neutral because $
 charges are sums of three entries, and the neutrality of matter is the same table read twice.
 
 **What the table does not fix.** It does not fix the masses: the entry depends on the charge class and not on the
-flavour, so $u$, $c$ and $t$ share $+\tfrac23$ and differ only in $m_f$. It does not fix $ϙ$'s value, which is the
+flavour, so $u$, $c$ and $t$ share $+\tfrac23$ and differ only in $m_f$. It does not fix $e$'s value, which is the
 measurement's, and it does not admit a flavour-changing coupling, because $Q$ is diagonal and the photon is neutral.
 [The QED Piece](the-qed-piece-one-charge-matrix-and-the-charge-table-it-fixes.html) reads the same table from the
 Standard Model's side.
@@ -200,7 +200,7 @@ operators sit at dimension six rather than four.
 contracted with another index, and the only objects carrying one are $\partial_{\imath}$ and $A_{\imath}$. The first
 gives $A^{2}$ at dimension two (a mass) and $A\partial A$ at dimension three (gauge dependent); the second derivative
 gives $F^{2}$ at four. Since $A_{\imath}$ enters the matter sector only through the product
-$2\piϙA_{\imath}$, whose dimension is one, the same count applies to the interaction: one curvature squared
+$2\pi eA_{\imath}$, whose dimension is one, the same count applies to the interaction: one curvature squared
 and nothing else.
 
 **What the count forecloses before any symmetry argument.** $A^{3}$ is dimension three, $A^{5}$ is five, and there
@@ -213,15 +213,15 @@ except through $F$ or $\partial\cdot A$. The group argument then removes what th
 The one interaction of the category is the derivative's expansion, and expanding it twice is worth doing because the
 second expansion is the seagull and the seagull is where a naive count goes wrong.
 
-**The first expansion.** With $D_{\imath}=\partial_{\imath}+2\pi iϙA_{\imath}$ and the charge matrix inserted,
+**The first expansion.** With $D_{\imath}=\partial_{\imath}+2\pi ieA_{\imath}$ and the charge matrix inserted,
 
 $$
 -\sum_{\imath}\varepsilon_{\imath}\bar{\tilde{Ξ}}_f\,\vec e_{\imath}\,(D_{\imath}\tilde{Ξ}_f)\,\vec e_{\mathrm{spt}(\imath)}
 =-\sum_{\imath}\varepsilon_{\imath}\bar{\tilde{Ξ}}_f\,\vec e_{\imath}\,(\partial_{\imath}\tilde{Ξ}_f)\,\vec e_{\mathrm{spt}(\imath)}
--2\piϙi\sum_{\imath}\varepsilon_{\imath}\bar{\tilde{Ξ}}_f\,\vec e_{\imath}\,A_{\imath} Q_f\tilde{Ξ}_f\,\vec e_{\mathrm{spt}(\imath)} ,
+-2\pi ei\sum_{\imath}\varepsilon_{\imath}\bar{\tilde{Ξ}}_f\,\vec e_{\imath}\,A_{\imath} Q_f\tilde{Ξ}_f\,\vec e_{\mathrm{spt}(\imath)} ,
 $$
 
-so the vertex's coefficient is $2\piϙQ_f$, and its sign is fixed by the sign inside the derivative. The
+so the vertex's coefficient is $2\pi eQ_f$, and its sign is fixed by the sign inside the derivative. The
 vertex is a three-point structure: one photon, one fermion, one antifermion.
 
 **The second expansion: the scalar.** For the scalar the derivative is the same, but its square contributes two
@@ -230,8 +230,8 @@ structures rather than one:
 $$
 (D_{\imath}\Xi)^{\natural}(D_{\imath}\Xi)
 =(\partial_{\imath}\Xi)^{\natural}(\partial_{\imath}\Xi)
-+2\piϙA_{\imath}\bigl[\Xi^{\natural}i\overleftrightarrow{\partial}_{\imath}\Xi\bigr]
-+\Bigl(2\piϙ\Bigr)^{2}A_{\imath} A_{\imath}\,\Xi^{\natural}\Xi ,
++2\pi eA_{\imath}\bigl[\Xi^{\natural}i\overleftrightarrow{\partial}_{\imath}\Xi\bigr]
++\Bigl(2\pi e\Bigr)^{2}A_{\imath} A_{\imath}\,\Xi^{\natural}\Xi ,
 $$
 
 with $\Xi^{\natural}i\overleftrightarrow{\partial}_{\imath}\Xi=\Xi^{\natural}i\partial_{\imath}\Xi-(\partial_{\imath} \Xi^{\natural})i\Xi$.
@@ -302,7 +302,7 @@ parameter the projection does not, and a count that gave nine would have lost a 
 The free layer is the same content with the charge set to zero, and the deletion is worth stating because it fixes what
 the category is.
 
-**One number.** Setting $ϙ=0$ removes the vertex, the current and the covariant derivative's second term, and leaves
+**One number.** Setting $e=0$ removes the vertex, the current and the covariant derivative's second term, and leaves
 the Maxwell and Dirac kinetic terms, the masses and the scalar's three. The rows that remain are the same rows; the
 coefficients are the same coefficients; the only thing that changes is that $A_{\imath}$ no longer appears anywhere
 except in its own curvature.
@@ -313,12 +313,12 @@ and not neutral: a neutral particle would be one the photon does not see, and a 
 sees nothing at all.
 
 **What does not survive.** The vertex, the source, the running, the anomalous magnetic moment, the vacuum polarisation,
-the Euler–Heisenberg term and every cross section. All of them are proportional to a positive power of $ϙ$, so all of
-them vanish exactly at $ϙ=0$.
+the Euler–Heisenberg term and every cross section. All of them are proportional to a positive power of $e$, so all of
+them vanish exactly at $e=0$.
 
 **Why the deletion is not a limit.** The projection's charge is bounded by the couplings it is made of,
-$ϙ=g g_{\mathrm Y}/\sqrt{g^{2}+g_{\mathrm Y}^{2}}\le\min(g,g_{\mathrm Y})$, so a limit that sends the couplings to
-zero sends $ϙ$ to zero with them and deletes the gauge sector as well. The free layer is reached by deleting the vertex
+$e=g g_{\mathrm Y}/\sqrt{g^{2}+g_{\mathrm Y}^{2}}\le\min(g,g_{\mathrm Y})$, so a limit that sends the couplings to
+zero sends $e$ to zero with them and deletes the gauge sector as well. The free layer is reached by deleting the vertex
 and not by taking a limit, and [De-Gauging](the-de-gauging-nineteen-parameters-to-ten-and-the-free-layer-as-a-particular-case.html)
 states the complementarity: the two layers' row sets are disjoint in content and equal in cardinality.
 
@@ -337,9 +337,9 @@ states the complementarity: the two layers' row sets are disjoint in content and
 11. $F\tilde F$. Dimension four, a total derivative, coefficient $\theta$ omitted.
 12. The ledger. Twenty rows, $1+9+1+9$.
 13. The dimensions. $[A]=1$, $[\tilde{Ξ}]=\tfrac32$, $[\Xi]=1$, $[F]=2$; every row totals four.
-14. The seagull. Coefficient $(2\piϙ)^{2}$, fixed by the vertex's; no independent parameter.
+14. The seagull. Coefficient $(2\pi e)^{2}$, fixed by the vertex's; no independent parameter.
 15. The composites. $uud\to+1$, $udd\to0$, $\Delta^{++}\to+2$, $u\bar d\to+1$.
-16. The free layer. $ϙ=0$ deletes every $ϙ$-odd row and keeps the twenty-row skeleton's free half.
+16. The free layer. $e=0$ deletes every $e$-odd row and keeps the twenty-row skeleton's free half.
 
 ## Summary
 
@@ -363,9 +363,9 @@ belong to the effective theory. Twenty rows of the display survive, and every ab
 | $F_{\mu\nu}$ | $\partial_\mu A_\nu-\partial_\nu A_\mu$, the abelian curvature |
 | $\tilde{Ξ}_f$ | the Dirac field of charged species $f$ |
 | $\Xi$ | the optional charged complex scalar |
-| $Q_f$ | the charge of species $f$ in units of $ϙ$ |
-| $ϙ$ | the one charge; $ϙ=-e$ for the electron |
-| $D_\mu$ | $\partial_\mu+2\pi iϙA_\mu$ |
+| $Q_f$ | the charge of species $f$ in units of the elementary charge $e$ |
+| $e$ | the one charge; the electron is $Q=-1$ |
+| $D_\mu$ | $\partial_\mu+2\pi ieA_\mu$ |
 | $N_f$ | the number of charged fermion species, nine in the projection |
 | $\varpi_{\mathrm{cpl}}$ | the scalar quartic coupling |
 | $\theta$ | the coefficient of $F\tilde F$, omitted by the projection |

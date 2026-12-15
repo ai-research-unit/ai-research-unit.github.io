@@ -34,8 +34,8 @@ dimension four — the effective theory's truncation is a choice of order, not a
 values of the coefficients it counts. A census counts citizens; it does not weigh them.
 
 **Standing.** The conventions are those of *Algebra and Element Conventions* and *Frame and Metric Conventions*: the
-metric is $\delta_{\imath\jmath}$ with four $+1$, the weight is $\varepsilon=(1,-1,-1,-1)$, the charge is $ϙ$
-with $ϙ^{2}/(4\pi)=\alpha$, and $h$ enters only through the angle $\theta=2\pi S$.
+metric is $\delta_{\imath\jmath}$ with four $+1$, the weight is $\varepsilon=(1,-1,-1,-1)$, the charge is $e$
+with $e^{2}=\alpha_u=1/861.023$, and $h$ enters only through the angle $\theta=2\pi S$.
 
 ## The Rule in Four Steps
 
@@ -91,7 +91,7 @@ indices contracted give a scalar, and the other contraction, $\epsilon_{\imath\j
 is the total derivative the completeness article removes.
 
 **The fermion's kinetic term.** $+\sum_{\imath}i\bar{\tilde{Ξ}}\,\vec e_{\imath}\,(D_{\imath}\tilde{Ξ})\,\vec e_{\mathrm{spt}(\imath)}$ with
-$D_{\imath}=\partial_{\imath}+2\pi iϙQA_{\imath}$. The charge enters here, once per species, as an eigenvalue of $Q$ —
+$D_{\imath}=\partial_{\imath}+i e QA_{\imath}$. The charge enters here, once per species, as an eigenvalue of $Q$ —
 the only place in the list where the matrix is read as a matrix.
 
 **The fermion's mass.** $\bar{\tilde{Ξ}}\tilde{Ξ}$, coefficient $m_fc$. There is one such structure per species, because the other
@@ -106,7 +106,7 @@ structure by the algebra's composition: the second is the first with the trace w
 total derivative of a singlet.
 
 **The vertex.** The vertex is not a fifth kind. It is the kinetic term's expansion: writing
-$D_{\imath}=\partial_{\imath}+2\pi iϙQA_{\imath}$ and multiplying out gives the free kinetic term plus one term linear in
+$D_{\imath}=\partial_{\imath}+i e QA_{\imath}$ and multiplying out gives the free kinetic term plus one term linear in
 $A$. The rule counts the vertex separately because the diagram slot needs it separately, and the count of *structures*
 does not change: the vertex's coefficient is the charge the kinetic term already carries.
 
@@ -117,7 +117,7 @@ fixed by the normalisation of $A$, which is fixed in turn by the statement that 
 electric field. That leaves
 
 $$
-N_{\mathrm{par}}=\underbrace{1}_{ϙ}+\underbrace{N_f}_{\text{masses}}+\underbrace{2}_{\mu^{2},\lambda},
+N_{\mathrm{par}}=\underbrace{1}_{e}+\underbrace{N_f}_{\text{masses}}+\underbrace{2}_{\mu^{2},\lambda},
 $$
 
 and for $N_f=9$ the number is twelve.
@@ -150,7 +150,7 @@ category's flavour structure: no mixing matrix, no phase, no flavour-changing ph
 entry that a loop could generate — a diagonal matrix commutes with itself, and the photon couples to the diagonal
 combination only.
 
-**Why the entries are what they are.** They are the electric charges in units of $ϙ$, read off the display's
+**Why the entries are what they are.** They are the electric charges in units of $e$, read off the display's
 charge table: the up-type quarks at $+\tfrac23$, the down-type at $-\tfrac13$, the charged leptons at $-1$. The three
 copies of each entry are the three families, and the repetition is the statement that the photon cannot tell the
 families apart.
@@ -189,13 +189,13 @@ tadpole's one does.
 
 **What the matrix fixes and what it does not.** It fixes the vertex's relative strengths — the up-type quark couples
 at twice the down-type's magnitude and opposite sign, the electron at three times — and it fixes the two sums above.
-It does not fix the masses, which are the other block of parameters, and it does not fix $ϙ$ itself, which the
+It does not fix the masses, which are the other block of parameters, and it does not fix $e$ itself, which the
 projection promotes from derived to primitive.
 
 **Why a diagonal matrix is still a matrix.** A reader may ask why the corpus carries a matrix when one number would
 do. One number does not do: the vertex's strength depends on the species, and the dependence is what the sums above
 compute. A single charge multiplies the matrix; the matrix says which species feels what fraction of it. Writing the
-vertex as $ϙiL_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}$ alone would be writing the electron's coupling and calling it the photon's.
+vertex as $eiL_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}$ alone would be writing the electron's coupling and calling it the photon's.
 
 ## The Four Kinds
 
@@ -273,11 +273,11 @@ what the display prints.
 | symbol | meaning |
 |---|---|
 | $N_f$ | the number of charged fermion species; nine here |
-| $Q$ | the diagonal charge matrix, entries in units of $ϙ$ |
+| $Q$ | the diagonal charge matrix, entries in units of $e$ |
 | $N_{\mathrm{rows}}$ | the number of dimension-four structures |
 | $N_{\mathrm{par}}$ | the number of parameters |
 | $\sum Q^{2}$, $\sum Q^{4}$ | the two charge sums, $\tfrac{14}{3}$ and $\tfrac{98}{27}$ |
-| $D_{\imath}$ | $\partial_{\imath}+2\pi iϙQA_{\imath}$ |
+| $D_{\imath}$ | $\partial_{\imath}+2\pi ieQA_{\imath}$ |
 
 ## Further Reading
 

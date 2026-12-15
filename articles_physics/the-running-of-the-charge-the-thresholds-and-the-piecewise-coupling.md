@@ -30,7 +30,7 @@ $$
 loop. It integrates the coefficient the regulator slot fixed.
 
 **Standing.** The conventions are those of *Algebra and Element Conventions* and *Frame and Metric Conventions*: the
-metric carries four $+1$, the weight is $\varepsilon=(1,-1,-1,-1)$, the charge is $ϙ$ with $ϙ^{2}/(4\pi)=2\pi\alpha_u$, and
+metric carries four $+1$, the weight is $\varepsilon=(1,-1,-1,-1)$, the charge is $e$ with $e^{2}=\alpha_u=1/861.023$ (unrationalized: Coulomb potential $e/r$, force $e_1e_2/r^{2}$), and
 $h$ enters only through the angle $\theta=2\pi\,S$. The coupling is defined at zero momentum and run in a
 mass-independent scheme, with decoupling at each threshold.
 
@@ -148,7 +148,7 @@ electroweak fit. The difference is about nine, a seven-per-cent change over four
 **The steps, worked.** The shift is conventionally split by species, and the split is worth writing because it is the
 article's one arithmetic check:
 
-| source | $\Delta2\pi\alpha_u$ | contribution to $\alpha_u^{-1}$ |
+| source | $\Delta(2\pi\alpha_u)$ | contribution to $\alpha_u^{-1}$ |
 |---|---|---|
 | leptons | $0.03142$ | $4.31$ |
 | hadrons | $0.02766$ | $3.79$ |
@@ -312,7 +312,7 @@ whole difference between a Landau pole and asymptotic freedom.
 | $m_f$ | the threshold masses |
 | $\mu$ | the scale |
 | $\sum Q_f^{2}$ | the active charge sum, $\tfrac{14}{3}$ when all nine are active |
-| $\Delta2\pi\alpha_u$ | a species' fractional contribution to the shift |
+| $\Delta(2\pi\alpha_u)$ | a species' fractional contribution to the shift |
 | $\delta_f$ | the matching constant at a threshold |
 | $\mu_{\text{pole}}$ | the Landau pole, $\mu_0 e^{3\pi/(4\pi\alpha_u\sum Q^{2})}$ |
 

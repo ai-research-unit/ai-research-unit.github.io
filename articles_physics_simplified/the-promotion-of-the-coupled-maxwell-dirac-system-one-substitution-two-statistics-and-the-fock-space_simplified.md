@@ -17,7 +17,7 @@ $$
 \qquad
 |A|=\begin{cases}0,&\text{Bose},\\1,&\text{Fermi},\end{cases}
 $$
-so two even fields give $AB-BA$ and two odd fields give $AB+BA$. A fermion bilinear is even, so the two sectors commute and the Fock space is their tensor product. The coupling is not promoted: the interaction term is $-(2\piϙ)\bar\psi\tilde A_\Phi\psi$, the promotion changes the fields in it and not its coefficient, and the $2\pi$ in the coupling and in the bracket are the same constant and are not multiplied, because a vertex is an insertion and a bracket a commutator. The promoted vertex is therefore the classical one, $-iϙ\mathbf{g}_\mu$; the promotion adds no vertex, and normal ordering is its only change to a product. The map is not an algebra homomorphism — the ordering is the ambiguity — and it preserves the relations up to terms of second order in the deformation.
+so two even fields give $AB-BA$ and two odd fields give $AB+BA$. A fermion bilinear is even, so the two sectors commute and the Fock space is their tensor product. The coupling is not promoted: the interaction term is $-(2\pie)\bar\psi\tilde A_\Phi\psi$, the promotion changes the fields in it and not its coefficient, and the $2\pi$ in the coupling and in the bracket are the same constant and are not multiplied, because a vertex is an insertion and a bracket a commutator. The promoted vertex is therefore the classical one, $-ie\mathbf{g}_\mu$; the promotion adds no vertex, and normal ordering is its only change to a product. The map is not an algebra homomorphism — the ordering is the ambiguity — and it preserves the relations up to terms of second order in the deformation.
 
 ### 2. What the promotion changes
 
@@ -28,7 +28,7 @@ so two even fields give $AB-BA$ and two odd fields give $AB+BA$. A fermion bilin
 | state space | the solution space | the Fock space on $\lvert 0\rangle$ | yes |
 | vacuum energy | zero or arbitrary | the zero-point sum, subtracted | yes, by the subtraction |
 | ordering | irrelevant | normal ordering, a sign per transposition | yes, new |
-| parameters and vertex | $2\piϙ$, $m$ | the same | no |
+| parameters and vertex | $2\pie$, $m$ | the same | no |
 | statistics | not defined | Bose–Einstein or Fermi–Dirac | yes, new |
 
 Two rows are unchanged and five change, and the five are one change: the fields become operators, so their algebra is graded, their state space is built on a vacuum, and their ordering is a subtraction.
@@ -57,13 +57,13 @@ The vacuum is annihilated by every annihilation operator, $a_r(\vec k)|0\rangle=
 
 ### 6. The numbers the promotion leaves alone, counted
 
-The "no" in the parameters row hides a question: how many numbers are there, and how would you know? **Two**, and only one of them is a coupling. The coupling $ϙ$ appears **three times** — in the covariant derivative $\tilde\nabla_\Phi+2\pi iϙ\tilde A_\Phi$, in the current $J^{t}=ϙ\rho_{\mathrm{chg}}$, and in the local transformation $\tilde A_\Phi\mapsto\tilde A_\Phi-\tfrac{1}{2\pi ϙ}\tilde\nabla_\Phi\Gamma$.
+The "no" in the parameters row hides a question: how many numbers are there, and how would you know? **Two**, and only one of them is a coupling. The coupling $e$ appears **three times** — in the covariant derivative $\tilde\nabla_\Phi+2\pi ie\tilde A_\Phi$, in the current $J_{t}=e\rho_{\mathrm{chg}}$, and in the local transformation $\tilde A_\Phi\mapsto\tilde A_\Phi-\tfrac{1}{2\pi e}\tilde\nabla_\Phi\Gamma$.
 
-**Of those three, two are algebra and one is physics.** The derivative carries $ϙ$ upward and the transformation carries it downward with the reciprocal power, because the transformation must undo the derivative's shift — the product of the two is $-i\tilde\nabla_\Phi\Gamma$ with no $ϙ$ left. So the transformation's appearance is the derivative's read backwards, and only the **current's** appearance is independent: nothing in the phase symmetry forces the connection to multiply $\varrho^{2}\cosh\theta_{\mathrm{rap}}$. **That is why "one constant" is falsifiable and not tautological** — the two algebraic appearances and the one physical appearance must turn out to be the same symbol.
+**Of those three, two are algebra and one is physics.** The derivative carries $e$ upward and the transformation carries it downward with the reciprocal power, because the transformation must undo the derivative's shift — the product of the two is $-i\tilde\nabla_\Phi\Gamma$ with no $e$ left. So the transformation's appearance is the derivative's read backwards, and only the **current's** appearance is independent: nothing in the phase symmetry forces the connection to multiply $\varrho^{2}\cosh\theta_{\mathrm{rap}}$. **That is why "one constant" is falsifiable and not tautological** — the two algebraic appearances and the one physical appearance must turn out to be the same symbol.
 
-**The mass is the contrast.** It appears **once**, in the mass term, because no symmetry protects it. So $ϙ$ appears three times because it must and $m$ once because it must: **a constant's multiplicity is the fingerprint of what it is.**
+**The mass is the contrast.** It appears **once**, in the mass term, because no symmetry protects it. So $e$ appears three times because it must and $m$ once because it must: **a constant's multiplicity is the fingerprint of what it is.**
 
-**Each forbidden addition is a second symbol, named by the appearance it breaks.** A second coupling $ϙ'$ takes the count to two; an axial admixture $ϙ_A$ gives a piece that is conserved at $\nu_m=0$ and not for $\nu_m\neq0$, so one $ϙ$ no longer sources the field; a contact term has no appearance in the local phase at all; a Pauli term is not produced by localising the phase, so its coefficient is free. **The slogan, corrected: one gauge coupling with three appearances, one mass with one — and two parameters, not one.**
+**Each forbidden addition is a second symbol, named by the appearance it breaks.** A second coupling $e'$ takes the count to two; an axial admixture $e_A$ gives a piece that is conserved at $\nu_m=0$ and not for $\nu_m\neq0$, so one $e$ no longer sources the field; a contact term has no appearance in the local phase at all; a Pauli term is not produced by localising the phase, so its coefficient is free. **The slogan, corrected: one gauge coupling with three appearances, one mass with one — and two parameters, not one.**
 
 ## What the Article Does Not Claim
 

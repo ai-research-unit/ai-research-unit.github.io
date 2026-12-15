@@ -51,7 +51,7 @@ For electron–positron ($Q_1=Q_2=-1$ in magnitude, opposite signs) the potentia
 $$
 E_n=-\frac{\mu(2\pi\alpha_u)^{2}}{2n^2}=-\frac{m_e(2\pi\alpha_u)^{2}}{4n^2},
 $$
-so the ground state is $E_1=-\tfrac14m_e(2\pi\alpha_u)^{2}\simeq-2.222\times10^{-28}$. The Bohr radius is $a_0=1/(\mu2\pi\alpha_u)=2/(m_e2\pi\alpha_u)\simeq2.6164\times10^{24}$, twice the hydrogen radius because of the reduced mass. The fine and hyperfine splittings are of order $m_e(2\pi\alpha_u)^{4}$; the hyperfine splitting between ortho- and para-positronium is $\Delta E_{\mathrm{hfs}}\simeq\tfrac{7}{12}m_e(2\pi\alpha_u)^{4}$.
+so the ground state is $E_1=-\tfrac14m_e(2\pi\alpha_u)^{2}\simeq-2.222\times10^{-28}$. The Bohr radius is $a_0=1/(\mu(2\pi\alpha_u))=2/(m_e(2\pi\alpha_u))\simeq2.6164\times10^{24}$, twice the hydrogen radius because of the reduced mass. The fine and hyperfine splittings are of order $m_e(2\pi\alpha_u)^{4}$; the hyperfine splitting between ortho- and para-positronium is $\Delta E_{\mathrm{hfs}}\simeq\tfrac{7}{12}m_e(2\pi\alpha_u)^{4}$.
 
 **Annihilation.** Positronium annihilates electromagnetically: para-positronium (spin singlet, $^1S_0$) into two photons, ortho-positronium (spin triplet, $^3S_1$) into three photons (the two-photon channel is forbidden by charge conjugation for the triplet). The decay widths scale as $\Gamma_{2\gamma}\simeq\tfrac12m_e(2\pi\alpha_u)^{5}$ and $\Gamma_{3\gamma}\simeq\tfrac{2(\pi^2-9)}{9\pi}m_e(2\pi\alpha_u)^{6}$. There are no weak annihilation channels (no $W/Z$) and no neutrino channels (no neutrinos); only photons (with annihilation into other charged pairs suppressed by thresholds at higher order).
 
@@ -85,7 +85,7 @@ The positron is no longer a dynamical degree of freedom; its effects are encoded
 
 **Colour coefficients.** Singlet $q\bar q$: $-C_F\alpha_s/r=-\tfrac43\alpha_s/r$; octet: $+\tfrac{1}{2N_c}\alpha_s/r=+\tfrac16\alpha_s/r$. Quark–quark: $\bar{\mathbf3}$: $-\tfrac23\alpha_s/r$; $\mathbf6$: $+\tfrac13\alpha_s/r$. These follow from the colour Casimirs and are consistent with the colour–Coulomb article.
 
-**Positronium energy.** $\mu=m_e/2$, $E_1=-\mu(2\pi\alpha_u)^{2}/2=-m_e(2\pi\alpha_u)^{2}/4\simeq-2.222\times10^{-28}$; Bohr radius $2/(m_e2\pi\alpha_u)$.
+**Positronium energy.** $\mu=m_e/2$, $E_1=-\mu(2\pi\alpha_u)^{2}/2=-m_e(2\pi\alpha_u)^{2}/4\simeq-2.222\times10^{-28}$; Bohr radius $2/(m_e(2\pi\alpha_u))$.
 
 **Decay channels.** Para-positronium $2\gamma$, ortho-positronium $3\gamma$; no weak, scalar or neutrino channel.
 

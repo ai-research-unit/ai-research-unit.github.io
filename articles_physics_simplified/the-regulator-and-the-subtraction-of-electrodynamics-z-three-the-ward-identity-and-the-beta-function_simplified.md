@@ -5,11 +5,11 @@
 
 **Claim.** The abelian sector has one divergent object, the photon's transverse vacuum polarisation, and one counterterm, $Z_3$; the Ward identity makes the vertex and the fermion self-energy diverge together, so the charge's renormalisation is $Z_3$ alone. The $\beta$ function is $Z_3$'s residue, and the residue is scheme-independent at one loop:
 $$
-Z_3=1-\frac{ϙ^{2}}{12\pi^{2}}\frac{1}{\bar\epsilon},
+Z_3=1-\frac{2e^{2}}{3}\frac{1}{\bar\epsilon},
 \qquad
-ϙ_{\mathrm R}=Z_3^{-1/2}ϙ_0,
+e_{\mathrm R}=Z_3^{-1/2}e_0,
 \qquad
-\beta(ϙ)=\mu\frac{\mathrm dϙ}{\mathrm d\mu}=\frac{ϙ^{3}}{12\pi^{2}},
+\beta(e)=\mu\frac{\mathrm de}{\mathrm d\mu}=\frac{2e^{3}}{3},
 $$
 per unit-charge Dirac fermion, with $\bar\epsilon$ the dimensional-regularisation pole; a scalar adds a quarter.
 
@@ -19,19 +19,19 @@ per unit-charge Dirac fermion, with $\bar\epsilon$ the dimensional-regularisatio
 
 The photon's self-energy is transverse, $\Pi_{\mu\nu}(k)=\bigl(k^{2}\delta_{\mu\nu}-k_\mu k_\nu\bigr)\Pi(k^{2})$, the transversality being the Ward identity, which forbids the mass term $m_\gamma^{2}\delta_{\mu\nu}$. The one-loop diagram is a fermion loop with two photon legs,
 $$
-i\Pi_{\mu\nu}(k)=-(-iϙ)^{2}\int\frac{\mathrm d^{4}q}{(2\pi)^{4}}
+i\Pi_{\mu\nu}(k)=+8\pi^{2}e^{2}\int\frac{\mathrm d^{4}q}{(2\pi)^{4}}
 \operatorname{tr}\left[\mathbf{g}_\mu\frac{i(\mathbf{g}_\mu(q_\mu+k_\mu)+m)}{(q+k)^{2}-m^{2}}
 \mathbf{g}_\nu\frac{i(\mathbf{g}_\mu q_\mu+m)}{q^{2}-m^{2}}\right],
 $$
 and it is finite except for one pole:
 $$
-\Pi(k^{2})=\frac{ϙ^{2}}{2\pi^{2}}\int_0^1\mathrm dx\,x(1-x)
+\Pi(k^{2})=4e^{2}\int_0^1\mathrm dx\,x(1-x)
 \left[\frac{1}{\bar\epsilon}
 +\ln\frac{m^{2}-x(1-x)k^{2}}{\mu^{2}}\right]+\text{finite},
 \qquad
 \int_0^1\mathrm dx\,x(1-x)=\frac16 .
 $$
-The integral of $x(1-x)$ is the whole coefficient: $1/6$ times $ϙ^{2}/(2\pi^{2})$ gives $ϙ^{2}/(12\pi^{2})$, the $Z_3$ of the box, and in units of $2\pi\alpha_u=ϙ^{2}/(4\pi)$ the same number is $ϙ^{2}/(12\pi^{2})=4\pi2\pi\alpha_u/(12\pi^{2})=2\pi\alpha_u/(3\pi)$. The divergence has a quadratic piece, a photon mass forbidden by gauge invariance, and a logarithmic one, the field renormalisation; the regulator preserves the gauge symmetry, so only the logarithm survives as the pole $1/\bar\epsilon$. Power counting confirms it: $D=2$, since four loop powers meet two propagators, so a quadratic divergence would need a dimension-two counterterm — only a photon mass, removed by gauge invariance — and the $D=0$ logarithm is $Z_3$. The fermion self-energy has $D=1$ with no linear divergence in the gauge-invariant regulator, its logarithm splitting between $Z_2$ and $\delta m$; the vertex has $D=0$, and the Ward identity makes the two logarithms equal. At large $k^{2}$ the finite part is $\Pi\to(2\pi\alpha_u/3\pi)(\ln(k^{2}/m^{2})-5/3)$, the $5/3$ from $\int_0^1x(1-x)\ln(x(1-x))\mathrm dx=-5/18$.
+The integral of $x(1-x)$ is the whole coefficient: $1/6$ times $4e^{2}$ gives $2e^{2}/3$, the $Z_3$ of the box, and with $e^{2}=\alpha_u=1/861.023$ the same number is $2e^{2}/3=4\pi2\pi\alpha_u/(12\pi^{2})=2\pi\alpha_u/(3\pi)$. The divergence has a quadratic piece, a photon mass forbidden by gauge invariance, and a logarithmic one, the field renormalisation; the regulator preserves the gauge symmetry, so only the logarithm survives as the pole $1/\bar\epsilon$. Power counting confirms it: $D=2$, since four loop powers meet two propagators, so a quadratic divergence would need a dimension-two counterterm — only a photon mass, removed by gauge invariance — and the $D=0$ logarithm is $Z_3$. The fermion self-energy has $D=1$ with no linear divergence in the gauge-invariant regulator, its logarithm splitting between $Z_2$ and $\delta m$; the vertex has $D=0$, and the Ward identity makes the two logarithms equal. At large $k^{2}$ the finite part is $\Pi\to(2\pi\alpha_u/3\pi)(\ln(k^{2}/m^{2})-5/3)$, the $5/3$ from $\int_0^1x(1-x)\ln(x(1-x))\mathrm dx=-5/18$.
 
 ### 2. The Ward identity and $Z_1=Z_2$
 
@@ -45,7 +45,7 @@ The identity is $k_\mu\Gamma_\mu(p,p-k)=S^{-1}(p)-S^{-1}(p-k)$, with $\Gamma_\mu
 | $Z_1/Z_2$ | $1$ exactly | none | no |
 
 $$
-ϙ_{\mathrm R}=Z_1^{-1}Z_2Z_3^{-1/2}ϙ_0=Z_3^{-1/2}ϙ_0 .
+e_{\mathrm R}=Z_1^{-1}Z_2Z_3^{-1/2}e_0=Z_3^{-1/2}e_0 .
 $$
 The individual constants are gauge-dependent, but a change of gauge moves $Z_1$ and $Z_2$ together, so the ratio is the physical statement and it is exact. Expanding $Z_3^{-1/2}$ gives $1+2\pi\alpha_u/(6\pi\bar\epsilon)$, so the renormalised charge is the bare one times $1+3.87\times10^{-4}/\bar\epsilon$ at $\alpha_u=1.161410\times10^{-3}$; the size is the one-loop coefficient, not a free parameter.
 
@@ -58,22 +58,22 @@ $$
 +\delta Z_2\,\bar\psi \mathbf D_\partial\psi
 -\delta m\,\bar\psi\psi ,
 $$
-with $\delta Z_3=-ϙ^{2}/(12\pi^{2}\bar\epsilon)$, $\delta Z_2=\delta Z_1$ and $\delta m$ proportional to $m$ at one loop. The counterterm is local, dimension four, and of the same shape as the terms the fields slot admitted, so the subtraction never introduces a structure the list does not contain — the renormalisability of the category in one sentence. The shape is forced: the divergent part of every Green's function is a polynomial in the external momenta of the same degree as the term that produced it — the photon self-energy's is $k^{2}\delta_{\mu\nu}-k_\mu k_\nu$, the $F^{2}$ vertex; the fermion self-energy's is $\mathbf{g}_\mu p_\mu-m$; the vertex's is $\mathbf{g}_\mu$ — and there is no fourth shape, because the abelian list has no fourth structure. The subtraction is the list read backwards.
+with $\delta Z_3=-2e^{2}/(3\bar\epsilon)$, $\delta Z_2=\delta Z_1$ and $\delta m$ proportional to $m$ at one loop. The counterterm is local, dimension four, and of the same shape as the terms the fields slot admitted, so the subtraction never introduces a structure the list does not contain — the renormalisability of the category in one sentence. The shape is forced: the divergent part of every Green's function is a polynomial in the external momenta of the same degree as the term that produced it — the photon self-energy's is $k^{2}\delta_{\mu\nu}-k_\mu k_\nu$, the $F^{2}$ vertex; the fermion self-energy's is $\mathbf{g}_\mu p_\mu-m$; the vertex's is $\mathbf{g}_\mu$ — and there is no fourth shape, because the abelian list has no fourth structure. The subtraction is the list read backwards.
 
 ### 4. The beta function
 
 The $\beta$ function is the residue of $Z_3$:
 $$
-\beta(ϙ)=-\frac{ϙ}{2}\,\mu\frac{\mathrm d\ln Z_3}{\mathrm d\mu}
-=\frac{ϙ^{3}}{12\pi^{2}} .
+\beta(e)=-\frac{e}{2}\,\mu\frac{\mathrm d\ln Z_3}{\mathrm d\mu}
+=\frac{2e^{3}}{3} .
 $$
-Write $\ln Z_3=\delta Z_3$ at one loop and use $1/\bar\epsilon=2/(4-d)-\gamma_E+\ln4\pi+\ln(\mu^{2}/m^{2})$, so that $\mu\,\mathrm d(1/\bar\epsilon)/\mathrm d\mu=2$; then $\mu\,\mathrm d\delta Z_3/\mathrm d\mu=-ϙ^{2}/(6\pi^{2})$ and $\beta=-\frac{ϙ}{2}(-ϙ^{2}/(6\pi^{2}))=ϙ^{3}/(12\pi^{2})$. The factor $2$ is the two logarithms in $\ln\mu^{2}$ and the $1/2$ is $Z_3^{-1/2}$'s; their product is the $1/12$ of the box. One Dirac fermion of unit charge gives $1/(12\pi^{2})$, $N_f$ fermions with charges $Q_f$ give $\sum_fQ_f^{2}/(12\pi^{2})$, and one charged scalar gives a quarter of a fermion's, $1/(48\pi^{2})$. With the nine species of the charge matrix, $\sum_fQ_f^{2}=14/3$, so
+Write $\ln Z_3=\delta Z_3$ at one loop and use $1/\bar\epsilon=2/(4-d)-\gamma_E+\ln4\pi+\ln(\mu^{2}/m^{2})$, so that $\mu\,\mathrm d(1/\bar\epsilon)/\mathrm d\mu=2$; then $\mu\,\mathrm d\delta Z_3/\mathrm d\mu=-4e^{2}/3$ and $\beta=-\frac{e}{2}(-4e^{2}/3)=\frac{2e^{3}}{3}$. The factor $2$ is the two logarithms in $\ln\mu^{2}$ and the $1/2$ is $Z_3^{-1/2}$'s; their product is the $1/12$ of the box. One Dirac fermion of unit charge gives $1/(12\pi^{2})$, $N_f$ fermions with charges $Q_f$ give $\sum_fQ_f^{2}/(12\pi^{2})$, and one charged scalar gives a quarter of a fermion's, $1/(48\pi^{2})$. With the nine species of the charge matrix, $\sum_fQ_f^{2}=14/3$, so
 $$
-\beta(ϙ)=\frac{14}{3}\frac{ϙ^{3}}{12\pi^{2}}=\frac{7ϙ^{3}}{18\pi^{2}},
+\beta(e)=\frac{14}{3}\frac{2e^{3}}{3}=\frac{28e^{3}}{9},
 \qquad
-\beta(\alpha_u)=\frac{2\alpha_u^{2}}{3\pi}\sum_fQ_f^{2}=\frac{28\alpha_u^{2}}{9\pi},
+\beta(\alpha_u)=\frac{4}{3}\alpha_u^{2}\sum_fQ_f^{2}=\frac{56\alpha_u^{2}}{9},
 $$
-and in the $1/\alpha_u$ variable the slope is $-\frac{2}{3\pi}\sum Q^{2}=-0.990$, so the inverse charge falls by one unit per $\Delta\ln\mu=1.01$. The sign is positive — the charge grows with the scale — and it is the sign of the positivity of the spectral density, $\mathrm{Im}\,\Pi(k^{2})>0$, not a choice: the vacuum polarisation screens. The one-loop coefficient is scheme-independent: $ϙ'=ϙ(1+aϙ^{2}+\cdots)$ changes only the two-loop term. The pole is where $1/ϙ^{2}(\mu)=1/ϙ^{2}(\mu_0)-\frac{1}{6\pi^{2}}\ln(\mu/\mu_0)$ vanishes, at $\mu=\mu_0\exp(6\pi^{2}/ϙ^{2})$ with $6\pi^{2}/ϙ^{2}=3\pi/(4\pi\alpha_u)=645.7$, so $\mu\approx10^{280}\mu_0$; the $280$ is $645.7/\ln10$, and the number is "unreachable", not a scale.
+and in the $1/(2\pi\alpha_u)$ variable the slope is $-\frac{2}{3\pi}\sum Q^{2}=-0.990$, so the inverse fine-structure constant falls by one unit per $\Delta\ln\mu=1.01$. The sign is positive — the charge grows with the scale — and it is the sign of the positivity of the spectral density, $\mathrm{Im}\,\Pi(k^{2})>0$, not a choice: the vacuum polarisation screens. The one-loop coefficient is scheme-independent: $e'=e(1+ae^{2}+\cdots)$ changes only the two-loop term. The pole is where $1/e^{2}(\mu)=1/e^{2}(\mu_0)-\frac{4}{3}\ln(\mu/\mu_0)$ vanishes, at $\mu=\mu_0\exp(3/(4e^{2}))$ with $3/(4e^{2})=3/(4\alpha_u)=645.7$, so $\mu\approx10^{280}\mu_0$; the $280$ is $645.7/\ln10$, and the number is "unreachable", not a scale.
 
 ### 5. Which regulator
 
@@ -109,10 +109,10 @@ the counterterm that would cancel it. So $\delta m_A^{2}=0$ at every order, and 
 
 ## Five-Sentence Summary
 
-1. The abelian sector has one divergence, the transverse vacuum polarisation, and one counterterm, $Z_3=1-ϙ^{2}/(12\pi^{2}\bar\epsilon)=1-2\pi\alpha_u/(3\pi\bar\epsilon)$.
-2. The integral $\int_0^1x(1-x)\mathrm dx=1/6$ times $ϙ^{2}/(2\pi^{2})$ is the whole coefficient, the quadratic divergence cancelling and the logarithm becoming the pole.
-3. The exact Ward identity makes $Z_1=Z_2$, so $ϙ_{\mathrm R}=Z_3^{-1/2}ϙ_0$ and the charge is renormalised by the photon field alone.
-4. The $\beta$ function is $Z_3$'s residue, $ϙ^{3}/(12\pi^{2})$ per unit-charge fermion, $7ϙ^{3}/(18\pi^{2})$ for the nine species, positive and therefore screening.
+1. The abelian sector has one divergence, the transverse vacuum polarisation, and one counterterm, $Z_3=1-2e^{2}/(3\bar\epsilon)=1-2\pi\alpha_u/(3\pi\bar\epsilon)$.
+2. The integral $\int_0^1x(1-x)\mathrm dx=1/6$ times $4e^{2}$ is the whole coefficient, the quadratic divergence cancelling and the logarithm becoming the pole.
+3. The exact Ward identity makes $Z_1=Z_2$, so $e_{\mathrm R}=Z_3^{-1/2}e_0$ and the charge is renormalised by the photon field alone.
+4. The $\beta$ function is $Z_3$'s residue, $2e^{3}/3$ per unit-charge fermion, $28e^{3}/9$ for the nine species, positive and therefore screening.
 5. Nothing is subtracted that the fields slot did not admit, and the numbers that survive are $861.023$, $803.934$ and the constants of the table.
 
 ## One-Sentence Version

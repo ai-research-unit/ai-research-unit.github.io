@@ -25,7 +25,7 @@ The following relations are the exact ones preserved from the full article; they
 | gauge content | four connections $W_{1},W_{2},W_{3},B$; twelve species; one doublet |
 | colour | multiplicity $3$ on quark sums only; no colour connection |
 | parameter count | $17=4+9+4$ in the broken basis |
-| Here $(D_\mu W_{\mu\nu})^a=\partial_\mu W_{a,\mu\nu}+g\epsilon_{abc}W_{b,\mu} W_{c,\mu\nu}$ is the gauge-covariant divergence, and $D_\mu$ on the scalar includes the electroweak connection. | preserved relation |
+| Here $(D_\mu W_{\mu\nu})_a=\partial_\mu W_{a,\mu\nu}+g\epsilon_{abc}W_{b,\mu} W_{c,\mu\nu}$ is the gauge-covariant divergence, and $D_\mu$ on the scalar includes the electroweak connection. | preserved relation |
 | The left-hand sides are the covariant divergences of the curvatures. The right-hand sides contain the matter and scalar currents, which are conserved by the equations of motion and by gauge invariance. The non-abelian terms in the $W$ equation are the source of the nonlinear gauge self-interactions. | preserved relation |
 | In the unbroken phase the fermion mass $m_f$ is zero, and the Dirac equation is chiral; the mass terms arise only after replacing $H$ by its vacuum expectation value through the Yukawa couplings. | preserved relation |
 

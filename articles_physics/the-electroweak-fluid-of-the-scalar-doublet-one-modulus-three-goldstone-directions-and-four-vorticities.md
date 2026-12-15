@@ -57,7 +57,7 @@ Five objects, and one of them is not independent.
 | density | $\rho^{2}=H^{\dagger}H$ | $1$ |
 | flow | the phase gradient, a direction in $\mathfrak{su}(2)\oplus\mathfrak{u}(1)_{Y}$ | $1$, pure gauge |
 | orientation | $U\in\mathrm{SU}(2)$ modulo the phase | $2$ |
-| vorticity | $\mathbb{F}^{a}_{\imath\jmath}$ and $B_{\imath\jmath}$ | $4$ connections |
+| vorticity | $\mathbb{F}_{a,\imath\jmath}$ and $B_{\imath\jmath}$ | $4$ connections |
 | equation of state | $V(\rho)=-\mu^{2}\rho^{2}+\lambda\rho^{4}$ | $1$ variable |
 
 The table is the article's first result. The density and the equation of state are physical; the vorticity is the gauge sector's; the flow and the orientation are the Goldstone directions and are pure gauge after the symmetry is broken.
@@ -91,7 +91,7 @@ with $\mathcal{A}^{2}=\frac{g^{2}}{4}A_{a,\imath}A_{a,\imath}+\frac{g_{Y}^{2}}{4
 The four Yang–Mills equations are the vorticity's.
 
 $$
-\sum_{\imath}\varepsilon_{\imath}D_{\imath}\mathbb{F}^{a}_{\imath\jmath}=g\,j_{a,\jmath},
+\sum_{\imath}\varepsilon_{\imath}D_{\imath}\mathbb{F}_{a,\imath\jmath}=g\,j_{a,\jmath},
 \qquad
 \sum_{\imath}\varepsilon_{\imath}\partial_{\imath}B_{\imath\jmath}=g_{Y}\,j_{Y,\jmath},
 $$
@@ -159,7 +159,7 @@ The chart's flow is the Goldstone direction. After gauge fixing the flow vanishe
 | $\rho$ | the modulus, $H^{\dagger}H=\rho^{2}$ |
 | $U$ | the $\mathrm{SU}(2)$ orientation of the doublet |
 | $A_{a,\imath},B_{\imath}$ | the three $\mathrm{SU}(2)$ connections and the hypercharge connection |
-| $\mathbb{F}^{a}_{\imath\jmath}$ | the $\mathrm{SU}(2)$ curvature |
+| $\mathbb{F}_{a,\imath\jmath}$ | the $\mathrm{SU}(2)$ curvature |
 | $V(\rho)$ | $-\mu^{2}\rho^{2}+\lambda\rho^{4}$ |
 | $w$ | $p/\varepsilon$ |
 

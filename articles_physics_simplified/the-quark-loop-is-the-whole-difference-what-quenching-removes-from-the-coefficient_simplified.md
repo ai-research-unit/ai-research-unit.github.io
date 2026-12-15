@@ -41,7 +41,7 @@ $\Lambda=\mu\exp(-2\pi/b_0\alpha_s)$ with $b_0=9$ against $b_0=7$ gives
 $\exp(2\pi(1/7-1/9)/0.1179)=\exp(1.693)=5.4$. Quenching misplaces the scale by a factor five, which is the coefficient's error read at the scale.
 
 ### 6. Two slopes
-$9/2\pi=1.432$ against $11/2\pi=1.751$ at three flavours; $7/2\pi=1.114$ against $1.751$ at six. Over a decade the difference in $1/\alpha_s$ is $0.32$, an error of $0.32\alpha_s^2=0.029$ at $\alpha_s=0.3$, nearly ten per cent.
+$9/(2\pi)=1.432$ against $11/(2\pi)=1.751$ at three flavours; $7/(2\pi)=1.114$ against $1.751$ at six. Over a decade the difference in $1/\alpha_s$ is $0.32$, an error of $0.32\alpha_s^2=0.029$ at $\alpha_s=0.3$, nearly ten per cent.
 
 ### 7. Why the case is not the corner
 The corner deletes an order, the case deletes a row of the loop content. Their errors are different objects: a weight $\alpha_s/\pi=3.75\%$ against a rational fraction of $b_0$, eighteen to thirty-six per cent. They agree only at tree order.

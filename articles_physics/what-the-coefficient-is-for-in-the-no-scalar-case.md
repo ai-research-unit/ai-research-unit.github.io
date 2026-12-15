@@ -41,7 +41,7 @@ $$
 \alpha_{4}(\mu)=\frac{g_{4}^{2}(\mu)}{4\pi},
 $$
 
-so $1/\alpha_{4}$ rises with $\ln\mu$ at the slope $b_{0}/2\pi=1.9099$ and $1/g_{4}^{2}$ at the slope
+so $1/\alpha_{4}$ rises with $\ln\mu$ at the slope $b_{0}/(2\pi)=1.9099$ and $1/g_{4}^{2}$ at the slope
 $b_{0}/8\pi^{2}=0.1520$.
 
 **The imported start.** $1/g_{4}^{2}(M_{X})=1.370$ at $M_{X}=7.6136\times10^{-15}$, the corpus's imported value.
@@ -147,7 +147,7 @@ the cleanest illustration in the category of a number that is small in one readi
 ## What a Measurement Would See
 
 **The observable.** A cross section at a scale $\sqrt{s}$ carries $\alpha_{4}(s)$ computed from the line. Two
-measurements an e-fold apart give two values, and the slope between them is $b_{0}/2\pi$ in $1/\alpha_{4}$.
+measurements an e-fold apart give two values, and the slope between them is $b_{0}/(2\pi)$ in $1/\alpha_{4}$.
 
 **The size.** $1/\alpha_{4}(M_{\mathrm{VR}})=17.36$; one e-fold down the line is $15.45$, so
 $\alpha_{4}=0.0647$ against $0.0576$. An e-fold changes the coupling by about twelve per cent, and the change is
@@ -210,7 +210,7 @@ the Cross Section*'s.
 ## Checks
 
 1. $1/g_{4}^{2}(\mu)=1/g_{4}^{2}(M_{X})+(12/8\pi^{2})\ln(\mu/M_{X})$.
-2. $b_{0}/8\pi^{2}=0.1520$; $b_{0}/2\pi=1.9099$.
+2. $b_{0}/8\pi^{2}=0.1520$; $b_{0}/(2\pi)=1.9099$.
 3. $1/g_{4}^{2}(M_{\mathrm{VR}})=1.3807$; $g_{4}=0.8511$; $\alpha_{4}=0.0576$.
 4. $M_{\mathrm{pole}}=9.2801\times10^{-19}$; the parent's $5.4570\times10^{-19}$.
 5. The pole is $3.9$ decades below $M_{\mathrm{VR}}$; the parent's $4.2$.
@@ -237,7 +237,7 @@ meter — a ratio of counts and not a mass.
 | --- | --- |
 | $b_{0}=12$ | the slope's numerator |
 | $0.1520$ | $b_{0}/8\pi^{2}$, the slope in $1/g^{2}$ |
-| $1.9099$ | $b_{0}/2\pi$, the slope in $1/\alpha$ |
+| $1.9099$ | $b_{0}/(2\pi)$, the slope in $1/\alpha$ |
 | $9.2801\times10^{-19}$ | the one-loop Landau pole |
 | $3.9$ | the decades between the pole and $M_{\mathrm{VR}}$ |
 | $18/17$ | the content meter |

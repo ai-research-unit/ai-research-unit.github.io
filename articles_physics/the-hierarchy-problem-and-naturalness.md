@@ -20,7 +20,7 @@ Three claims are refused at the outset.
 Four claims are then established, each with a number.
 
 - The sensitivity is real and it is quadratic. The one-loop shift is $\delta m_H^2=\frac{\Lambda^2}{16\pi^2}(2.49)$, the coefficient being the sum of a representative part $0.239$, a top part $1.476$ and a quartic part $0.774$. The top dominates, as it does everywhere in the scalar sector.
-- The tuning is $\Lambda^2$-scaled and the stable window is narrow. $\Lambda=3.27\times10^{-17}$ costs nothing; $\Lambda=3.27\times10^{-16}$ costs a factor $10^2$; $\Lambda=M_{\mathrm{Pl}}=0.3987$ costs $10^{32}$. Radiative stability requires new physics within about $8$ Higgs masses, that is around $3.3\times10^{-17}$.
+- The tuning is $\Lambda^2$-scaled and the stable window is narrow. $\Lambda=3.27\times10^{-17}$ costs nothing; $\Lambda=3.27\times10^{-16}$ costs a factor $10^2$; $\Lambda=m_P=1$ costs $9.4\times10^{32}$. Radiative stability requires new physics within about $8$ Higgs masses, that is around $3.3\times10^{-17}$.
 - Three standard responses exist, and each has a measured cost. Supersymmetry needs stops below about $3.3\times10^{-17}$ to keep the tuning under $10\%$, and the LHC has not found them. Compositeness needs $f\lesssim3.3\times10^{-17}$ for the same, and has not been found either. The landscape needs no new physics and cannot be tested by the same means.
 - The framework's answer is that it has no cutoff, and therefore no quadratic sensitivity, and therefore nothing to say. That is not a solution; it is a statement that the problem is imported whole. But it comes with one structural observation that is worth the section: a dimensionless algebra cannot generate a dimensionful parameter by itself, which is exactly the statement [the hadron article](hadron-structure-from-qcd-the-bound-state-problem.html) made about $\Lambda_{\mathrm{QCD}}$ — and there, the mechanism exists and is non-perturbative, while here it does not exist at all.
 
@@ -68,15 +68,15 @@ So what is the problem? Two things, and neither is the divergence.
 
 The distinction matters here because the divergent form of the problem is refuted by a dim-reg calculation. The divergence is a convention, the sensitivity is a fact about heavy states, and that fact generates the tuning numbers below.
 
-The cutoff reappears in one place. If gravity is included, the Planck scale is a physical cutoff, and the quadratic term becomes physical because Planck-scale states couple to the Higgs with gravitational strength. Then $\Lambda=M_{\mathrm{Pl}}$ is not a convention. This is why the problem is usually stated with the Planck scale rather than with an arbitrary $\Lambda$, and it is the version this article quotes.
+The cutoff reappears in one place. If gravity is included, the Planck scale is a physical cutoff, and the quadratic term becomes physical because Planck-scale states couple to the Higgs with gravitational strength. Then $\Lambda=m_P$ is not a convention. This is why the problem is usually stated with the Planck scale rather than with an arbitrary $\Lambda$, and it is the version this article quotes.
 
 With the total coefficient $2.489$,
 
 $$
-\delta m_H^2=\frac{2.489}{16\pi^2}\left(0.3987\right)^2=2.50\times10^{-3} ,
+\delta m_H^2=\frac{2.489}{16\pi^2}\left(1\right)^2=1.58\times10^{-2} ,
 $$
 
-against $m_H^2/2=8.36\times10^{-36}$. The ratio is $3.0\times10^{32}$.
+against $m_H^2/2=8.36\times10^{-36}$. The ratio is $1.9\times10^{33}$.
 
 ## The Fine Tuning, Stated Exactly
 
@@ -98,9 +98,9 @@ The tuning scales with $\Lambda^2$.
 | $3.27\times10^{-16}$ | $1.07\times10^{-31}$ | $1.69\times10^{-33}$ | $101$ | $9.9\times10^{-3}$ |
 | $3.27\times10^{-15}$ | $1.07\times10^{-29}$ | $1.69\times10^{-31}$ | $1.01\times10^{4}$ | $9.9\times10^{-5}$ |
 | $3.27\times10^{-9}$ | $1.07\times10^{-17}$ | $1.69\times10^{-19}$ | $1.01\times10^{16}$ | $9.9\times10^{-17}$ |
-| $0.3987$ | $1.59\times10^{-1}$ | $2.50\times10^{-3}$ | $1.50\times10^{32}$ | $6.7\times10^{-33}$ |
+| $1$ | $1$ | $1.58\times10^{-2}$ | $9.43\times10^{32}$ | $1.06\times10^{-33}$ |
 
-The first row is the statement that new physics at $3.27\times10^{-17}$ costs nothing: the shift is the same size as the mass. The fourth row is the statement that new physics at $3.27\times10^{-16}$ costs one part in a hundred. The seventh is one part in $3\times10^{32}$.
+The first row is the statement that new physics at $3.27\times10^{-17}$ costs nothing: the shift is the same size as the mass. The fourth row is the statement that new physics at $3.27\times10^{-16}$ costs one part in a hundred. The seventh is one part in $1.1\times10^{33}$.
 
 The tuning is not a probability. A small $\mathcal{T}_{\mathrm{tune}}$ does not mean the value is unlikely; it means that a small change in the input produces a large change in the output, and that a theory which produces $m_H$ from a cancellation is one whose parameters must be tuned. The distinction matters for the landscape discussion below, where the same number is read as a selection effect.
 
@@ -121,7 +121,7 @@ $$
 \mathrm{FT}=\frac{\partial\ln m_H^2}{\partial\ln M^2}=\frac{c}{16\pi^2}\,\frac{M^2}{m_H^2}=\frac{\delta m_H^2}{m_H^2},
 $$
 
-and the last equality holds when the heavy scale is the cutoff, $\Lambda=M$. **Every row of the table of §*The Fine Tuning, Stated Exactly* is therefore the value of this derivative at the corresponding scale**, and the column headed $\delta m_H^2/m_H^2$ has been the naturalness measure all along: it is $4.03$ at $3.27\times10^{-17}$, $101$ at $3.27\times10^{-16}$, and $1.50\times10^{32}$ at $M_{\mathrm{Pl}}$. The number the article calls a tuning is a derivative, and that is a better thing to call it.
+and the last equality holds when the heavy scale is the cutoff, $\Lambda=M$. **Every row of the table of §*The Fine Tuning, Stated Exactly* is therefore the value of this derivative at the corresponding scale**, and the column headed $\delta m_H^2/m_H^2$ has been the naturalness measure all along: it is $4.03$ at $3.27\times10^{-17}$, $101$ at $3.27\times10^{-16}$, and $9.43\times10^{32}$ at $m_P$. The number the article calls a tuning is a derivative, and that is a better thing to call it.
 
 **Why a derivative is the right kind of object, and what it answers.** A ratio of magnitudes depends on what one thinks a coupling "should" be, and a judgement of that kind has no place in a computation. A derivative of a matching function does not: it is a property of the relation between the two theories, it is computable before any measurement, and it is invariant under a reparametrisation of the high-scale coupling in the usual way, because a logarithmic derivative of a function is unchanged when the function is reparametrised. That is the precise sense in which the tuning is a fact and not a convention.
 
@@ -315,7 +315,7 @@ One failure is equally clear. Supersymmetry at the weak scale was the prediction
 It could be wrong in two ways.
 
 - Selection. If there are many vacua, a small ratio is not tuned, it is selected. The heuristic then has no force because the ensemble is not the one it assumes.
-- Structure. The criterion assumes that the parameters are independent inputs. If the underlying theory relates them — if $m_H$ is a function of the same quantity that sets $M_{\mathrm{Pl}}$ — then the ratio is not tuned but computed, and the heuristic is measuring the wrong thing.
+- Structure. The criterion assumes that the parameters are independent inputs. If the underlying theory relates them — if $m_H$ is a function of the same quantity that sets $m_P$ — then the ratio is not tuned but computed, and the heuristic is measuring the wrong thing.
 
 The corpus's position is to record the tension, to state the criterion's status, and not to use naturalness as evidence for or against anything. [Nineteen and Nineteen](nineteen-and-nineteen-the-parameter-count-before-and-after-the-rotation.html) already established that the framework's defence is geometric rather than numerical; a naturalness argument would be a numerical defence, and the framework cannot mount one.
 
@@ -358,8 +358,8 @@ The table gives each item and its provenance.
 | $\delta m_H^2=\frac{c}{16\pi^2}\Lambda^2$ | Imported one-loop result |
 | The coefficients $0.239$, $1.476$, $0.774$, sum $2.489$ | Computed here |
 | The divergence-against-sensitivity distinction | This article's argument; the dim-reg statement imported |
-| $\delta m_H^2=2.50\times10^{-3}$ at $M_{\mathrm{Pl}}$ | Computed here |
-| The tuning table, $10^{32}$ at $M_{\mathrm{Pl}}$ | Computed here |
+| $\delta m_H^2=1.58\times10^{-2}$ at $m_P$ | Computed here |
+| The tuning table, $9.43\times10^{32}$ at $m_P$ | Computed here |
 | $\Lambda_{\mathrm{stable}}=3.26\times10^{-17}=8.0\,m_H$ | Computed here |
 | Chiral and representative protection of fermion and vector masses | Imported |
 | The MSSM bound $m_h\le M_Z$ | Imported; the number $2.98\times10^{-18}$ quoted |
@@ -375,7 +375,7 @@ The table gives each item and its provenance.
 
 The Higgs mass is the only dimensionful parameter with no symmetry to protect it. Every heavy state coupled to the Higgs shifts it by $\frac{c}{16\pi^2}\Lambda^2$, with coefficients $0.239$ from connections, $1.476$ from the top and $0.774$ from the quartic, summing to $2.489$.
 
-The divergence is a convention — dimensional regularisation gives no quadratic term at all — but the sensitivity is not. It is a statement about heavy states, and it produces the tuning: $\Lambda=3.27\times10^{-17}$ costs nothing, $3.27\times10^{-16}$ costs one part in a hundred, $M_{\mathrm{Pl}}$ costs one part in $3.0\times10^{32}$.
+The divergence is a convention — dimensional regularisation gives no quadratic term at all — but the sensitivity is not. It is a statement about heavy states, and it produces the tuning: $\Lambda=3.27\times10^{-17}$ costs nothing, $3.27\times10^{-16}$ costs one part in a hundred, $m_P$ costs one part in $9.4\times10^{32}$.
 
 Radiative stability requires new physics within $8.0$ Higgs masses, that is $\Lambda_{\mathrm{stable}}=3.26\times10^{-17}$ or $\Lambda_{\mathrm{stable}}=4.05\,v$, and the LHC's null results have closed that window for states with Standard-Model-like couplings.
 
@@ -400,7 +400,7 @@ Naturalness is a heuristic with one success (GIM) and one failure (weak-scale su
 | $v$ | Higgs expectation value, $8.046\times10^{-18}$ |
 | $f$ | Compositeness scale |
 | $M_{\mathrm{SUSY}}$, $m_{\tilde t}$ | Supersymmetry breaking scale, stop mass |
-| $M_{\mathrm{Pl}}$ | Planck scale, $0.3987$ |
+| $m_P$ | Planck scale, $1$ |
 | $\Lambda_{\mathrm{QCD}}$ | Strong-interaction scale, $\approx6.37\times10^{-21}$ |
 
 ## Further Reading

@@ -15,18 +15,18 @@ $$
 8-2-3=3 .
 $$
 
-Four self-energy functions, each with a value and a slope at zero momentum, give eight numbers. Electromagnetic local invariance sets two of the values to zero. The three measured inputs $\alpha$, $G_F$ and $M_Z$ absorb three more. Three combinations survive, and they are called $S$, $T$ and $U$.
+Four self-energy functions, each with a value and a slope at zero momentum, give eight numbers. Electromagnetic local invariance sets two of the values to zero. The three measured inputs $\alpha_u$, $G_F$ and $M_Z$ absorb three more. Three combinations survive, and they are called $S$, $T$ and $U$.
 
 The definitions are these.
 
 $$
-S=\frac{4s_W^2c_W^2}{\alpha}\left[\Pi'_{ZZ}(0)-\frac{c_W^2-s_W^2}{s_Wc_W}\Pi'_{Z\gamma}(0)-\Pi'_{\gamma\gamma}(0)\right] ,
+S=\frac{4s_W^2c_W^2}{2\pi\alpha_u}\left[\Pi'_{ZZ}(0)-\frac{c_W^2-s_W^2}{s_Wc_W}\Pi'_{Z\gamma}(0)-\Pi'_{\gamma\gamma}(0)\right] ,
 $$
 
 $$
-T=\frac{1}{\alpha}\left[\frac{\Pi_{WW}(0)}{M_W^2}-\frac{\Pi_{ZZ}(0)}{M_Z^2}\right] ,
+T=\frac{1}{2\pi\alpha_u}\left[\frac{\Pi_{WW}(0)}{M_W^2}-\frac{\Pi_{ZZ}(0)}{M_Z^2}\right] ,
 \qquad
-U=\frac{4s_W^2}{\alpha}\left[\Pi'_{WW}(0)-c_W^2\Pi'_{ZZ}(0)-2s_Wc_W\Pi'_{Z\gamma}(0)-s_W^2\Pi'_{\gamma\gamma}(0)\right] ,
+U=\frac{4s_W^2}{2\pi\alpha_u}\left[\Pi'_{WW}(0)-c_W^2\Pi'_{ZZ}(0)-2s_Wc_W\Pi'_{Z\gamma}(0)-s_W^2\Pi'_{\gamma\gamma}(0)\right] ,
 $$
 
 with $\Pi_{VV'}(q^2)$ the transverse part of the self-energy and the prime the derivative in $q^2$. All three are shifts: they are defined with the Standard Model of some reference top mass and reference Higgs mass subtracted, and that subtraction is the subject of §*The Scheme, Stated Once*.
@@ -43,7 +43,7 @@ The measured values say what a non-zero value would mean.
 
 The three are consistent with zero, and that is the sharpest statement in the sector: no new sector that couples obliquely to the connections sits at the electroweak scale. The sentence is weaker than it sounds, and §*What the Parameters Cannot See* says why.
 
-$\rho$ appears elsewhere as the tree-level number $1$ and as the custodial invariant, and the statement "$\rho-1\approx\alpha T$" is used without the definition of $T$. Here are the definition, the count that produces it, and the numbers.
+$\rho$ appears elsewhere as the tree-level number $1$ and as the custodial invariant, and the statement "$\rho-1\approx(2\pi\alpha_u)T$" is used without the definition of $T$. Here are the definition, the count that produces it, and the numbers.
 
 ## The Self-Energy Functions
 
@@ -102,12 +102,12 @@ Eight numbers, less two, less three.
 |---|---|---|
 | four functions, value and slope | $8$ remain | definition |
 | $\Pi_{\gamma\gamma}(0)=0$ and $\Pi_{Z\gamma}(0)=0$ | $6$ remain | electromagnetic local invariance |
-| $\alpha$, $G_F$, $M_Z$ as inputs | $3$ remain | they fix three normalisations |
+| $\alpha_u$, $G_F$, $M_Z$ as inputs | $3$ remain | they fix three normalisations |
 | the survivors | $S$, $T$, $U$ | by definition |
 
-The three inputs are three measurements of three combinations of the same eight numbers: $\alpha$ is the residue of the photon propagator, $G_F$ is the charged-current normalisation at zero momentum transfer, and $M_Z$ is the position of the neutral pole. Which combination each one removes depends on the basis in which the eight are written, so the assignment of inputs to numbers is not one-to-one; the dimension of what is left is.
+The three inputs are three measurements of three combinations of the same eight numbers: $2\pi\alpha_u$ is the residue of the photon propagator, $G_F$ is the charged-current normalisation at zero momentum transfer, and $M_Z$ is the position of the neutral pole. Which combination each one removes depends on the basis in which the eight are written, so the assignment of inputs to numbers is not one-to-one; the dimension of what is left is.
 
-$\alpha$ and $G_F$ together predict $M_W$ in the reference theory, and $M_Z$ is measured. What the three inputs cannot fix is the *relative* normalisation of the charged and neutral sectors, which is the combination appearing in $T$. The three inputs are three measurements against four normalisations, and the mismatch is one number; the derivatives supply two more.
+$2\pi\alpha_u$ and $G_F$ together predict $M_W$ in the reference theory, and $M_Z$ is measured. What the three inputs cannot fix is the *relative* normalisation of the charged and neutral sectors, which is the combination appearing in $T$. The three inputs are three measurements against four normalisations, and the mismatch is one number; the derivatives supply two more.
 
 The count is not a convention. A different set of three inputs would give a different basis for the same three-dimensional space, in the way that a different choice of axes gives different coordinates for the same vector. The dimension is invariant, and the invariance is the content of the statement "three parameters". A reader who doubts the count should try to construct a fourth: any addition would have to be a combination of the eight already counted, so it cannot be independent.
 
@@ -142,10 +142,10 @@ The three parameters are three ways of breaking it.
 With the definitions above, and at leading order in the deviations,
 
 $$
-\alpha T=\frac{M_W^2}{M_Z^2c_W^2}-1=\rho-1 .
+(2\pi\alpha_u) T=\frac{M_W^2}{M_Z^2c_W^2}-1=\rho-1 .
 $$
 
-The verification is direct: $\rho-1$ is the mismatch of the two normalisations, and $T$ is that mismatch divided by $\alpha$ so as to be dimensionless and of order one for a typical heavy sector. $T$ is the oblique parameter of $\rho$, and $\rho$ is the tree-level value of $T$'s numerator. For the measured $T=0.05$, $\rho-1=3.6\times10^{-4}$: the custodial relation holds to four parts in ten thousand.
+The verification is direct: $\rho-1$ is the mismatch of the two normalisations, and $T$ is that mismatch divided by $2\pi\alpha_u$ so as to be dimensionless and of order one for a typical heavy sector. $T$ is the oblique parameter of $\rho$, and $\rho$ is the tree-level value of $T$'s numerator. For the measured $T=0.05$, $\rho-1=3.6\times10^{-4}$: the custodial relation holds to four parts in ten thousand.
 
 Written in the neutral self-energies the combination is a difference of slopes, and the subtraction is what removes the piece a pure isospin sector would contribute; what is left is the $W_3$–$B$ mixing. But $S$ is not the $W_3$–$B$ function alone. In the definition it appears with the coefficient $-(c_W^2-s_W^2)/(s_Wc_W)$ against $\Pi'_{Z\gamma}$ and with $-1$ against $\Pi'_{\gamma\gamma}$, so a sector whose $\Pi_{3Y}$ vanishes still contributes through $\Pi'_{ZZ}-\Pi'_{\gamma\gamma}$, which is proportional to $\Pi'_{33}-\Pi'_{YY}$. A vector-like singlet or doublet has equal left and right couplings, so those weights cancel and $S=0$; a chiral doublet does not, and it keeps $S=N_c/(6\pi)$ even when its two members are exactly degenerate. That number, $0.053$ for a lepton doublet and $0.16$ for a quark one, is the whole reason a fourth chiral generation is excluded, and it is the value at degeneracy, not away from it. What degeneracy removes is $\Pi_{3Y}$ — the trace $\sum_iT_{3,i}Y_i$ vanishes for any doublet with a common hypercharge — and with it the $Z\gamma$ mixing, not $S$.
 
@@ -170,12 +170,12 @@ Five kinds of sector sit in this classification, and only one silence in it come
 | Sector | $S$ | $T$ | $U$ |
 |---|---|---|---|
 | strictly degenerate chiral doublet, custodial | $N_c/(6\pi)$ | $0$ | $0$ |
-| chiral doublet with a mass splitting | $N_c/(6\pi)$ at degeneracy, smaller as the splitting grows | $\delta\rho/\alpha$ | small |
+| chiral doublet with a mass splitting | $N_c/(6\pi)$ at degeneracy, smaller as the splitting grows | $\delta\rho/(2\pi\alpha_u)$ | small |
 | vector-like doublet, degenerate (left and right couplings equal) | $0$ | $0$ | $0$ |
 | vector-like singlet | $0$ | $0$ | $0$ |
 | state with hypercharge and no isospin | $0$ | $0$ | $0$ |
 
-The rows are ordered by what survives. A vector-like singlet has no isospin, so it cannot break a relation about isospin, and it is invisible to all three parameters at leading order: it only renormalises the three inputs, which is to say it is absorbed into $\alpha$, $G_F$ and $M_Z$ and leaves no trace. The last row says the same about hypercharge alone: with no isospin there is nothing for the hypercharge to mix with. A vector-like doublet is invisible for the other reason — its left and right couplings are equal, so the weights that make $S$ cancel — and that is the row the word "degenerate" used to be attached to. Degeneracy is not silence. An exactly degenerate *chiral* doublet has $T=U=0$ by custodial symmetry and $S=N_c/(6\pi)$ at its full value, which is why a degenerate fourth generation is excluded by $S$ alone. $S$, $T$ and $U$ measure the vector-like or chiral character of a multiplet and the breaking of its custodial relation, not merely the existence of new particles. A sector can be heavy, chiral, present, and still consistent with $(0,0,0)$ only if it is vector-like, which is the sharpest thing that can be said about them.
+The rows are ordered by what survives. A vector-like singlet has no isospin, so it cannot break a relation about isospin, and it is invisible to all three parameters at leading order: it only renormalises the three inputs, which is to say it is absorbed into $2\pi\alpha_u$, $G_F$ and $M_Z$ and leaves no trace. The last row says the same about hypercharge alone: with no isospin there is nothing for the hypercharge to mix with. A vector-like doublet is invisible for the other reason — its left and right couplings are equal, so the weights that make $S$ cancel — and that is the row the word "degenerate" used to be attached to. Degeneracy is not silence. An exactly degenerate *chiral* doublet has $T=U=0$ by custodial symmetry and $S=N_c/(6\pi)$ at its full value, which is why a degenerate fourth generation is excluded by $S$ alone. $S$, $T$ and $U$ measure the vector-like or chiral character of a multiplet and the breaking of its custodial relation, not merely the existence of new particles. A sector can be heavy, chiral, present, and still consistent with $(0,0,0)$ only if it is vector-like, which is the sharpest thing that can be said about them.
 
 ## What a Heavy Sector Would Shift
 
@@ -275,19 +275,19 @@ Three choices change the numbers.
 
 | Choice | Options | Size of the effect |
 |---|---|---|
-| which $\alpha$ | $\alpha(M_Z)=1/803.934$ or $\alpha(0)=1/861.023.04$ | $7$ per cent on $S$ |
+| which $\alpha_u$ | $\alpha_u(M_Z)=1/803.934$ or $\alpha_u(0)=1/861.023$ | $7$ per cent on $S$ |
 | reference $m_t$ | $5.6429\times10^{-18}$, or the fitted value | shifts $T$ by the top contribution |
 | reference $M_H$ | $4.0876\times10^{-18}$, or free | shifts $S$ by $1/(6\pi)$ per unit $\ln$ |
 
-The prefactor of $S$ is $4s_W^2c_W^2/\alpha$, which is $91.0$ with $\alpha(M_Z)$ and $97.4$ with $\alpha(0)$. The same physical self-energy therefore gives two different values of $S$, differing by $7$ per cent — about one standard deviation. $S$ without a statement of $\alpha$ is not a number, which is the lesson the Weinberg-angle article states about $\sin^2\theta_W$.
+The prefactor of $S$ is $4s_W^2c_W^2/(2\pi\alpha_u)$, which is $91.0$ with $\alpha_u(M_Z)$ and $97.4$ with $\alpha_u(0)$. The same physical self-energy therefore gives two different values of $S$, differing by $7$ per cent — about one standard deviation. $S$ without a statement of $\alpha_u$ is not a number, which is the lesson the Weinberg-angle article states about $\sin^2\theta_W$.
 
 Moving the reference top mass by $3.2994\times10^{-20}$ moves $T$ by $0.0148$, since $\partial T/\partial m_t$ is the top's contribution to $\delta\rho$ differentiated. That is a quarter of the uncertainty, so the reference mass must be quoted to four figures.
 
 What does not depend on the scheme is the physical prediction: $M_W$, the $Z$-pole asymmetries and the cross sections. The parameters are coordinates on the space of heavy sectors, and coordinates move when the axes do, which is why the content article carries a scheme column.
 
-Every number here is normalised with $\alpha(0)=1/861.023$, not $\alpha(M_Z)$. That is the convention the definitions were written in, and it is visible in two of the numbers above. $T=\delta\rho/\alpha$ at the top row gives $1.27$ with $\alpha(0)$ and $1.19$ with $\alpha(M_Z)$. And $\alpha T=\rho-1$ at $T=0.05$ gives $3.6\times10^{-4}$ with $\alpha(0)$ and $3.9\times10^{-4}$ with $\alpha(M_Z)$. Using $\alpha(M_Z)$ throughout would rescale $S$ and $T$ by $0.934$ — the $7$ per cent of the table, and nothing else changes.
+Every number here is normalised with $\alpha_u(0)=1/861.023$, not $\alpha_u(M_Z)$. That is the convention the definitions were written in, and it is visible in two of the numbers above. $T=\delta\rho/(2\pi\alpha_u)$ at the top row gives $1.27$ with $\alpha_u(0)$ and $1.19$ with $\alpha_u(M_Z)$. And $(2\pi\alpha_u)T=\rho-1$ at $T=0.05$ gives $3.6\times10^{-4}$ with $\alpha_u(0)$ and $3.9\times10^{-4}$ with $\alpha_u(M_Z)$. Using $\alpha_u(M_Z)$ throughout would rescale $S$ and $T$ by $0.934$ — the $7$ per cent of the table, and nothing else changes.
 
-The rest of the corpus uses $\alpha(M_Z)$: the Weinberg angle is stated at $M_Z$ in the $\overline{\mathrm{MS}}$ scheme, and the couplings are taken at $M_Z$. The oblique parameters are the exception, because their normalisation is inherited from Peskin and Takeuchi and is a statement about the reference theory rather than about the $Z$ pole. So the normalisation inside $S$, $T$ and $U$ is $\alpha(0)$ throughout, and a reader comparing with a table that used $\alpha(M_Z)$ must accept the $7$ per cent before comparing digits. A statement of the form "$S=0.00$" without an $\alpha$ is not a number, and neither is "$T=1.27$".
+The rest of the corpus uses $\alpha_u(M_Z)$: the Weinberg angle is stated at $M_Z$ in the $\overline{\mathrm{MS}}$ scheme, and the couplings are taken at $M_Z$. The oblique parameters are the exception, because their normalisation is inherited from Peskin and Takeuchi and is a statement about the reference theory rather than about the $Z$ pole. So the normalisation inside $S$, $T$ and $U$ is $\alpha_u(0)$ throughout, and a reader comparing with a table that used $\alpha_u(M_Z)$ must accept the $7$ per cent before comparing digits. A statement of the form "$S=0.00$" without an $\alpha_u$ is not a number, and neither is "$T=1.27$".
 
 ## What the Framework Supplies
 
@@ -317,9 +317,9 @@ The oblique parameters are a *summary* of heavy physics, not a theory of it. Not
 
 ## Summary
 
-Three numbers summarise heavy new physics in the sector, and their number is forced: four self-energy functions with value and slope give eight numbers, two vanish by electromagnetic local invariance, three are absorbed by the measured inputs $\alpha$, $G_F$ and $M_Z$, and three survive. The count is $8-2-3=3$ and it is a dimension, not a convention.
+Three numbers summarise heavy new physics in the sector, and their number is forced: four self-energy functions with value and slope give eight numbers, two vanish by electromagnetic local invariance, three are absorbed by the measured inputs $2\pi\alpha_u$, $G_F$ and $M_Z$, and three survive. The count is $8-2-3=3$ and it is a dimension, not a convention.
 
-$T$ is the $\rho$ parameter written as a deviation, $\alpha T=\rho-1$; with $T=0.05$ the custodial relation holds to $3.6\times10^{-4}$. $S$ is what survives the subtraction in the neutral sector — the $W_3$–$B$ mixing together with the difference $\Pi'_{ZZ}-\Pi'_{\gamma\gamma}$ — and it is largest for a degenerate chiral doublet, at $N_c/(6\pi)$; $U$ is the same kind of difference taken in the derivative, which is why $U$ is the smallest and the least measured. A custodially invariant sector has $T=U=0$ exactly, and the statement is the value and the derivative of one relation, $\Pi_{WW}(q^2)=\Pi_{W_3W_3}(q^2)$, whose $q^2=0$ case is $M_W=M_Zc_W$.
+$T$ is the $\rho$ parameter written as a deviation, $(2\pi\alpha_u)T=\rho-1$; with $T=0.05$ the custodial relation holds to $3.6\times10^{-4}$. $S$ is what survives the subtraction in the neutral sector — the $W_3$–$B$ mixing together with the difference $\Pi'_{ZZ}-\Pi'_{\gamma\gamma}$ — and it is largest for a degenerate chiral doublet, at $N_c/(6\pi)$; $U$ is the same kind of difference taken in the derivative, which is why $U$ is the smallest and the least measured. A custodially invariant sector has $T=U=0$ exactly, and the statement is the value and the derivative of one relation, $\Pi_{WW}(q^2)=\Pi_{W_3W_3}(q^2)$, whose $q^2=0$ case is $M_W=M_Zc_W$.
 
 The measured values are $S=0.00\pm0.07$, $T=0.05\pm0.06$ and $U=0.02\pm0.06$, with an $S$–$T$ correlation near $+0.9$. The strong correlation is not a detail: it means the two uncertainties cannot be combined in quadrature and that a sector moving along the ellipse is less constrained than either bound suggests.
 
@@ -338,16 +338,16 @@ The framework supplies the transversality of the self-energy through the fixing 
 | $P_{\imath\jmath}$, $L_{\imath\jmath}$ | The transverse and longitudinal projectors |
 | $\Pi$ | $-\sum_{\imath} q_{\imath} q_{\imath}$, the positive momentum invariant |
 | $s_W$, $c_W$ | $\sin\theta_W$, $\cos\theta_W$ |
-| $\alpha$ | $1/861.023$ inside $S$, $T$ and $U$ — the definitions' normalisation; $\alpha(M_Z)=1/803.934$ elsewhere in the corpus |
-| $\rho$ | $M_W^2/(M_Z^2c_W^2)$, equal to $1+\alpha T$ at leading order |
+| $\alpha_u$ | $\alpha_u(0)=1/861.023$ inside $S$, $T$ and $U$ — the definitions' normalisation; $\alpha_u(M_Z)=1/803.934$ elsewhere in the corpus |
+| $\rho$ | $M_W^2/(M_Z^2c_W^2)$, equal to $1+(2\pi\alpha_u)T$ at leading order |
 | $\Pi_{33}$, $\Pi_{3Y}$, $\Pi_{YY}$ | The $W_3W_3$, $W_3B$ and $BB$ self-energies, in terms of which $\Pi_{ZZ}$, $\Pi_{Z\gamma}$ and $\Pi_{\gamma\gamma}$ are written |
 | $q^2$ | The momentum transfer squared of the self-energy |
 | $M_W$, $M_Z$ | $2.6264\times10^{-18}$ and $2.9797\times10^{-18}$ |
 | $G_F$ | $1.0924\times10^{34}$ |
 | $S$ | The $W_3$–$B$ mixing parameter |
-| $T$ | The custodial-breaking value parameter, $\alpha T=\rho-1$ |
+| $T$ | The custodial-breaking value parameter, $(2\pi\alpha_u)T=\rho-1$ |
 | $U$ | The custodial-breaking slope parameter |
-| $\delta\rho$ | The shift of $\rho$, equal to $\alpha T$ at leading order |
+| $\delta\rho$ | The shift of $\rho$, equal to $(2\pi\alpha_u)T$ at leading order |
 | $f(m_1,m_2)$ | The Veltman bracket, vanishing at $m_1=m_2$ |
 | $N_c$ | Triplet multiplicity: $1$ for leptons, $3$ for quarks |
 | $m_t$, $M_H$ | Reference top and Higgs masses of the subtraction |
@@ -357,7 +357,7 @@ The framework supplies the transversality of the self-energy through the fixing 
 - [Electroweak Symmetry Breaking: the Doublet, the Potential and the Vector-Boson Masses](electroweak-symmetry-breaking-the-doublet-the-potential-and-the-vector-boson-masses.html). The tree-level masses and $\rho=1$ that the subtraction of this article refers to.
 - [The Weinberg Angle and the Three Neutral States: $\tfrac38$ Conditional on $g_R=g_L$](the-weinberg-angle-and-the-three-neutral-states.html). The three angles and the scheme discipline that §*The Scheme, Stated Once* repeats.
 - [Fixing the Representative in the Electroweak Theory: $R_\xi$ Conditions, Ghosts and the Goldstone Equivalence Theorem](fixing-the-representative-in-the-electroweak-theory-r-xi-conditions-ghosts-and-the-goldstone-equivalence-theorem.html). The projectors $P$ and $L$ and the Ward identity that force the self-energy to be transverse.
-- [Custodial Symmetry and the Rho Parameter: From Accidental to Local](custodial-symmetry-and-the-rho-parameter.html). The group-theoretic content of the custodial relation, and the earlier use of $\alpha T\approx\rho-1$.
+- [Custodial Symmetry and the Rho Parameter: From Accidental to Local](custodial-symmetry-and-the-rho-parameter.html). The group-theoretic content of the custodial relation, and the earlier use of $(2\pi\alpha_u)T\approx\rho-1$.
 - [The Standard Model: Content, Quantum Numbers and the Nineteen Parameters](the-standard-model-content-quantum-numbers-and-the-nineteen-parameters.html). The parameter table and the scheme column that $S$, $T$ and $U$ are not in.
 
 - [The Lagrangian and Quantum Chromodynamics: The Triplet, the Octet and the Feynman Rules](the-lagrangian-and-quantum-chromodynamics-the-triplet-the-octet-and-the-feynman-rules.html). The strong sector that fixes $N_c$ in the bracket of §*What a Heavy Sector Would Shift*, and the group factor that makes a quark doublet three times a leptonic one.

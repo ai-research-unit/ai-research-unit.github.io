@@ -81,7 +81,7 @@ The marker density is unchanged, and the conserved density is now invariant. The
 $$
 \,\rho_{\mathrm{chg}}=\frac{\rho_{\mathrm{num}}}{m}\bigl(E+ϙ\,a'_t\bigr),
 \qquad
-\gamma=-1 \,V^{t},
+\gamma=-1 \,V_{t},
 $$
 
 and the bracket is invariant under $\theta_{\mathrm{pha}}\mapsto\theta_{\mathrm{pha}}+2\pi ϙ\Lambda$, $\tilde A_\Phi\mapsto\tilde A_\Phi-\tilde\nabla_\Phi\Lambda$, because the two shifts cancel inside the sum. The free current was not invariant and the coupling repairs that; the repair is a cancellation inside one bracket, where the element form's is a cancellation between two terms of a bilinear.

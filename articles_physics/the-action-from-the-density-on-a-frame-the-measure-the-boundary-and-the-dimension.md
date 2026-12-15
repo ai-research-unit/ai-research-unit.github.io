@@ -149,7 +149,7 @@ so the integration adds no coefficient, removes no row and reorders nothing. The
 **The fact.** Every term of a frame action carries $\sqrt{|g|}$ except the topological one, and the exception is not an oversight. The $\theta$ term is a density of weight one already:
 
 $$
-\mathcal L_{\theta}=\theta_{4}\,\frac{g_{4}^{2}}{32\pi^{2}}\sum_{\imath\jmath mn}\varepsilon^{\imath\jmath mn}\operatorname{tr}\bigl(F_{\imath\jmath}F_{mn}\bigr),
+\mathcal L_{\theta}=\theta_{4}\,\frac{g_{4}^{2}}{32\pi^{2}}\sum_{\imath\jmath mn}\varepsilon_{\imath\jmath mn}\operatorname{tr}\bigl(F_{\imath\jmath}F_{mn}\bigr),
 $$
 
 with $\varepsilon$ the alternating symbol. Under a change of coordinates $d^{4}r_{\Phi}$ carries the Jacobian and $\varepsilon$ carries its inverse, so their product is invariant and no $\sqrt{|g|}$ is wanted; inserting one would make the term coordinate-dependent. In the same way the fermion's measure is not a second factor, because $\det E=\sqrt{|g|}$ — the two statements are the same statement, that the frame's bookkeeping supplies one weight per term and that a term which already has a weight must not be given another.
@@ -245,7 +245,7 @@ And the last result is the one that could not be stated flat: the freedom to add
 | $S_{\mathrm{GHY}}$ | $\frac{1}{8\pi G}\int_{\partial\Omega}d^{3}r_{\Phi}\sqrt{\lvert h\rvert}K$ |
 | $\Lambda$ | a constant of dimension energy density; the shift of the density, on a frame |
 | $\theta_{4}$, $\theta_{\mathrm{QCD}}$ | the $\theta$ coefficients; weight one without $\sqrt{\lvert g\rvert}$ |
-| $\varepsilon^{\imath\jmath mn}$ | the alternating symbol; supplies the $\theta$ term's weight |
+| $\varepsilon_{\imath\jmath mn}$ | the alternating symbol; supplies the $\theta$ term's weight |
 | $\Theta_{\imath\jmath}$ | the source, $G_{\imath\jmath}\mathcal L+2\partial\mathcal L/\partial g_{\imath\jmath}$ |
 | $\mathcal G_{\imath\jmath}$ | the Einstein tensor of the Gram metric |
 

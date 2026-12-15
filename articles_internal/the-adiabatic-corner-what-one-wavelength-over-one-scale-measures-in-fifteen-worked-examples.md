@@ -348,8 +348,8 @@ $$
 $$
 
 with $\ell$ the loop order and $k$ the order in the adiabatic ratio. The axes are independent because their
-parameters come from different places: $\alpha$ from the couplings, $\varepsilon_{\mathrm{ad}}$ from the state. Neither smallness
-implies the other, and no manipulation of $\alpha$ produces an $\varepsilon_{\mathrm{ad}}$.
+parameters come from different places: $2\pi\alpha_u$ from the couplings, $\varepsilon_{\mathrm{ad}}$ from the state. Neither smallness
+implies the other, and no manipulation of $2\pi\alpha_u$ produces an $\varepsilon_{\mathrm{ad}}$.
 
 | corner | the cut | what remains | the parameter's origin |
 |---|---|---|---|
@@ -358,7 +358,7 @@ implies the other, and no manipulation of $\alpha$ produces an $\varepsilon_{\ma
 | both | $\ell=0$, $k\le1$ | classical geometric optics at tree level | both |
 
 **The two cuts are orthogonal.** A tree-level amplitude keeps every order in $\varepsilon_{\mathrm{ad}}$; the eikonal keeps every order
-in $\alpha$. That single sentence is the answer to the question, and the rest of this section is its warrant.
+in $2\pi\alpha_u$. That single sentence is the answer to the question, and the rest of this section is its warrant.
 
 ### 5.2 What row 1 keeps that row 4 drops
 
@@ -397,7 +397,7 @@ $$
 
 **The exponential is the point.** Expanding $e^{i\chi}-1$ in $\chi$ gives the Born series, so the eikonal contains
 *every order in the coupling at once*, resummed. It is the leading term of the $\varepsilon_{\mathrm{ad}}$ expansion and it is exact in
-$\alpha$ to all orders. The same statement in one line is a Wilson line,
+$2\pi\alpha_u$ to all orders. The same statement in one line is a Wilson line,
 
 $$
 W=\exp\left(i\,g\oint A_{\mu}\,dx_{\mu}\right),
@@ -409,8 +409,8 @@ which is the eikonal of a straight path: all orders in $g$, zero orders in the t
 that build the phase do not resolve the transverse structure of the state, and that is exactly why they exponentiate
 while the loop expansion, which does resolve it, does not.
 
-**Row 1's own number is a truncation in $\ell$.** At $\ell=0$ the amplitude is exact in $\alpha$ only to first order,
-by construction. Row 4's amplitude is exact in $\alpha$ to all orders, and approximate in $\varepsilon_{\mathrm{ad}}$ to first order.
+**Row 1's own number is a truncation in $\ell$.** At $\ell=0$ the amplitude is exact in $2\pi\alpha_u$ only to first order,
+by construction. Row 4's amplitude is exact in $2\pi\alpha_u$ to all orders, and approximate in $\varepsilon_{\mathrm{ad}}$ to first order.
 The two statements are not comparable, and that is the whole point.
 
 ### 5.4 The intersection is not one of the seven
@@ -497,11 +497,11 @@ inventory article computes $\varepsilon_{\mathrm{ad}}=0.73$: borderline, and tha
 around the orbit is one quantum, so the phase advances $2\pi$ over the orbit and there is no "many radians" anywhere.
 The semiclassical hydrogen atom is the Rydberg atom, not the ground state.
 
-**One correction to the archived article.** It states "for a hydrogenic orbit $\varepsilon_{\mathrm{ad}}\sim Z\alpha$". That is not the
-bound-orbit value; the bound-orbit value is $1/n$, and it equals $Z\alpha$ only at $n=1/Z\alpha$, which is the
+**One correction to the archived article.** It states "for a hydrogenic orbit $\varepsilon_{\mathrm{ad}}\sim 2\pi Z\alpha_u$". That is not the
+bound-orbit value; the bound-orbit value is $1/n$, and it equals $2\pi Z\alpha_u$ only at $n=1/2\pi Z\alpha_u$, which is the
 relativistic edge of the window. The correct statement, and the one the numbers support, is: $\varepsilon_{\mathrm{ad}}=1/n$ for the
-orbit, and $Z\alpha$ is the size of the *relativistic corrections to the corner*, which are a separate expansion. A
-reader who uses $Z\alpha=7.3\times10^{-3}$ as the corner's error in the hydrogen ground state is quoting an error
+orbit, and $2\pi Z\alpha_u$ is the size of the *relativistic corrections to the corner*, which are a separate expansion. A
+reader who uses $2\pi Z\alpha_u=7.3\times10^{-3}$ as the corner's error in the hydrogen ground state is quoting an error
 bar for a limit that is not available there.
 
 ### 7.4 The harmonic oscillator: $\varepsilon_{\mathrm{ad}}=1/(2n+1)$, and the spectrum is exact
@@ -614,7 +614,7 @@ formula is the corner plus one extension, and the extension is the whole number.
 For $V=-Z_{1}Z_{2}e^{2}/r$ the eikonal phase is
 
 $$
-\chi\left(\mathbf b\right)=2\eta\ln\frac{\Lambda}{b},\qquad \eta=\frac{Z_{1}Z_{2}\alpha}{\beta},
+\chi\left(\mathbf b\right)=2\eta\ln\frac{\Lambda}{b},\qquad \eta=\frac{2\pi Z_{1}Z_{2}\alpha_u}{\beta},
 $$
 
 and the deflection follows from the stationary phase of the Fourier transform:
@@ -623,7 +623,7 @@ $$
 \theta=\frac{\varsigma}{p}\left\lvert\frac{d\chi}{db}\right\rvert=\frac{2\eta\varsigma}{p\,b}.
 $$
 
-With $\eta=Z_{1}Z_{2}\alpha/\beta$ and $\alpha=2\pi e^{2}$ this is the Rutherford angle
+With $\eta=2\pi Z_{1}Z_{2}\alpha_u/\beta$ and $e^{2}=\alpha_u$ this is the Rutherford angle
 $2Z_{1}Z_{2}e^{2}/\left(4\pi m v^{2}b\right)$, which is the check that the stationary phase of the eikonal
 reproduces the classical orbit.
 
@@ -651,7 +651,7 @@ $$
 \exp\left(i\chi\right)=\exp\left(\frac{i\,e}{\varsigma}\int A_{\mu}\,dx_{\mu}\right),
 $$
 
-which is the exponentiation of the eikonal. Every order in $\alpha$ is present, and no transverse derivative is.
+which is the exponentiation of the eikonal. Every order in $2\pi\alpha_u$ is present, and no transverse derivative is.
 
 **This is the cleanest demonstration that the two corners are orthogonal.** The eikonal is *all* orders in the
 coupling and *leading* order in the adiabatic ratio. The tree level is *leading* order in the coupling and *all*
@@ -783,7 +783,7 @@ row 1 in the coupling, and *less* quantum in the state.
 10. The two examples that prove orthogonality. Tree-level Compton interference, §5.2; the Wilson line, §7.11.
 11. The exact islands. Free particle ($\varepsilon_{\mathrm{ad}}=0$), oscillator (all $n$), Coulomb (all $\eta$), linear potential
     after the Airy repair. §7.1, §7.4, §7.5, §7.10.
-12. The hydrogen value. $\varepsilon_{\mathrm{ad}}=1/n$, not $Z\alpha$; $0.73$ at the ground state. §7.3.
+12. The hydrogen value. $\varepsilon_{\mathrm{ad}}=1/n$, not $2\pi Z\alpha_u$; $0.73$ at the ground state. §7.3.
 13. The order-one verdicts. Hydrogen ground state, $n=1$ oscillator level, two comparable plane waves. §8.
 14. The naming consequence. Row 1 and row 4 cannot both be "the classical limit". §9.
 
@@ -820,7 +820,7 @@ distinction is LIGO, where the light is a ray to three parts in a million and th
 | $\theta_{\mathrm{pha}}=2\pi S$ | the phase in radians |
 | $\chi$ | the amplitude in scaled units, $A_{\mathrm{mhv}}$; and, in §5.3 and §7.10, the eikonal phase |
 | $Q$ | the quantum potential, $-\frac{1}{8\pi^{2}m}\Delta A_{\mathrm{mhv}}/A_{\mathrm{mhv}}$ |
-| $\chi\left(\mathbf b\right)$, $\eta=Z\alpha/\beta$ | the eikonal phase at impact parameter $\mathbf b$, and the Coulomb parameter |
+| $\chi\left(\mathbf b\right)$, $\eta=2\pi Z\alpha_u/\beta$ | the eikonal phase at impact parameter $\mathbf b$, and the Coulomb parameter |
 | $r_{F}\sim\sqrt{\lambda L}$ | the Fresnel zone |
 | $\ell$, $k$ | loop order and adiabatic order in the double series |
 

@@ -35,7 +35,7 @@ $\frac74\varepsilon_\gamma$ and the mixture's energy is $(1+\frac74)aT^{4}=\frac
 background. It states the two ideal gases and their mixture.
 
 **Standing.** The conventions are those of *Algebra and Element Conventions*: the metric is $\delta_{\imath\jmath}$
-with four $+1$, the weight is $\varepsilon=(1,-1,-1,-1)$, the measure is $\mathrm d^4r_\Phi$, and the charge is $ϙ$ with $ϙ^{2}/(4\pi)=\alpha$. The mode count uses the action quantum: one state occupies
+with four $+1$, the weight is $\varepsilon=(1,-1,-1,-1)$, the measure is $\mathrm d^4r_\Phi$, and the charge is $e$ with $e^{2}=\alpha_u=1/861.023$ (unrationalized: Coulomb potential $e/r$, force $e_1e_2/r^{2}$). The mode count uses the action quantum: one state occupies
 one cell of phase space, and Boltzmann\'s constant is one, so the thermal factors carry only the temperature.
 
 ## The Photon Gas
@@ -289,10 +289,10 @@ number this article can state without computing the decoupling in detail.
 
 ## The Trace Anomaly's Residue
 
-The pressure's deviation from $\varepsilon/3$ has a piece of order $\alpha^{2}(T)^{4}/m^{4}$ at low temperature, and
+The pressure's deviation from $\varepsilon/3$ has a piece of order $(2\pi\alpha_u)^{2}(T)^{4}/m^{4}$ at low temperature, and
 the piece is the thermal Euler–Heisenberg term. It is the trace anomaly's finite-temperature residue, and the
 effective theory's article computes the coefficient. At $T=m_e$ the relative size is
-$\alpha^{2}=(1/861.023)^{2}=5.3\times10^{-5}$, and it falls as $(T/m_e)^{4}$.
+$(2\pi\alpha_u)^{2}=(2\pi/861.023)^{2}=5.325\times10^{-5}$, and it falls as $(T/m_e)^{4}$.
 
 **Why it is small.** The deviation is a loop effect and a power suppression, and it matters only where the temperature
 is comparable to the mass. The article states its origin and leaves the coefficient to the effective theory. The
@@ -314,7 +314,7 @@ available, and the fourth power is the dimension of the energy density.
 11. The mixture. $g_*=2+\frac78\times4=5.5$; $\varepsilon=2.75\,aT^{4}$.
 12. The threshold. Both temperatures in the body, now: $2m_e=3.340\times10^{-23}$; $3.351\times10^{-23}$, with suppression from $1.670\times10^{-23}$.
 13. The freeze-out, at a twentieth of the electron mass: $T\sim8.17\times10^{-25}$; $e^{-20}=2.06\times10^{-9}$.
-14. The residue. $\alpha^{2}(T)^{4}/m^{4}$; $5.3\times10^{-5}$ relative at $T=m_e$.
+14. The residue. $(2\pi\alpha_u)^{2}(T)^{4}/m^{4}$; $5.325\times10^{-5}$ relative at $T=m_e$.
 
 ## Summary
 
@@ -323,7 +323,7 @@ opposite potentials, neutrality giving $\mu=0$, and $\frac34$ and $\frac78$ of t
 species in the massless limit.
 
 The mixture has $g_{*}=5.5$, $\varepsilon=2.75\,aT^{4}$ and one temperature in equilibrium. The trace anomaly's residue
-is the pressure's deviation from $\varepsilon/3$, of order $\alpha^{2}(T)^{4}/m^{4}$, and the entropy count fixes the
+is the pressure's deviation from $\varepsilon/3$, of order $(2\pi\alpha_u)^{2}(T)^{4}/m^{4}$, and the entropy count fixes the
 temperature's history through $T\propto1/(a g_{*s}^{1/3})$.
 
 ## Summary of Notation

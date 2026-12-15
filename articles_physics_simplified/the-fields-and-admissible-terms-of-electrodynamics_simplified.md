@@ -3,7 +3,7 @@
 ----> <a href="../articles_physics/the-fields-and-admissible-terms-of-electrodynamics.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** Electrodynamics has one massless photon — the connection of $U(1)_{\mathrm{em}}$ — one Dirac field per charged fermion and an optional charged complex singlet, and at dimension four its density is the boxed $\mathcal L^{(4)}=-\tfrac14 F_{\mu\nu}F_{\mu\nu}+\sum_{f\in\mathrm{ch}}\bar\psi_f\,\mathbf D\psi_f-\sum_{f\in\mathrm{ch}}m_f\bar\psi_f\psi_f+\bigl[(D_\mu\Xi)^{\natural}(D_\mu\Xi)-m_0^{2}\Xi^{\natural}\Xi-\tfrac{\varpi_{\mathrm{cpl}}}{4}\bigl(\mathrm{Sc}(\Xi^{\natural}\Xi)\bigr)^{2}\bigr]$, with $D_\mu=\partial_\mu+2\pi iϙA_\mu$ the one covariant derivative and $ϙ$ the one charge: six structures, $2N_f+4$ with the scalar, carrying $N_f+3$ parameters — twelve for $N_f=9$ with the scalar, ten after the projection's rotation.
+**Claim.** Electrodynamics has one massless photon — the connection of $U(1)_{\mathrm{em}}$ — one Dirac field per charged fermion and an optional charged complex singlet, and at dimension four its density is the boxed $\mathcal L^{(4)}=-\tfrac14 F_{\mu\nu}F_{\mu\nu}+\sum_{f\in\mathrm{ch}}\bar\psi_f\,\mathbf D\psi_f-\sum_{f\in\mathrm{ch}}m_f\bar\psi_f\psi_f+\bigl[(D_\mu\Xi)^{\natural}(D_\mu\Xi)-m_0^{2}\Xi^{\natural}\Xi-\tfrac{\varpi_{\mathrm{cpl}}}{4}\bigl(\mathrm{Sc}(\Xi^{\natural}\Xi)\bigr)^{2}\bigr]$, with $D_\mu=\partial_\mu+2\pi ieA_\mu$ the one covariant derivative and $e$ the one charge: six structures, $2N_f+4$ with the scalar, carrying $N_f+3$ parameters — twelve for $N_f=9$ with the scalar, ten after the projection's rotation.
 
 ## The Load-Bearing Ideas
 
@@ -12,8 +12,8 @@
 | field | spin | mass | charge | on-shell states |
 |---|---|---|---|---|
 | photon $A_\mu$ | $1$ | $0$ | $0$ | two, transverse |
-| fermion $\psi_f$ | $\tfrac12$ | $m_f$ | $ϙQ_f$ | two, the two helicities |
-| scalar $\Xi$ (optional) | $0$ | $m_0$ | $ϙ$ | two, particle and antiparticle |
+| fermion $\psi_f$ | $\tfrac12$ | $m_f$ | $eQ_f$ | two, the two helicities |
+| scalar $\Xi$ (optional) | $0$ | $m_0$ | $e$ | two, particle and antiparticle |
 
 The photon is the Maxwell field and not the Proca field: no $A_\mu A_\mu$ term is admitted, so its masslessness is the absence of a row and not the tuning of a coefficient. The fermions are Dirac fields, one per charged species. The scalar is a complex singlet, kept because the abelian sector can carry it and because the projection of the Standard Model's scalar doublet onto its charged component is a singlet. There is no $\mathrm{SU}(2)$ doublet, no colour triplet, no generation matrix, no Yukawa coupling and no right-handed neutrino: the content is the projection's survivors.
 
@@ -23,7 +23,7 @@ The group is $U(1)_{\mathrm{em}}$, its irreducible representations are one-dimen
 
 ### 3. The dimension-four list and its count
 
-Six structures are counted once each. The curvature $F_{\mu\nu}F_{\mu\nu}$ is one, its coefficient fixed by the normalisation of $A_\mu$ so it carries no parameter: the residue of the field rescaling is the charge, counted at the vertex, and the $-$ sign makes the energy positive. The kinetic term $\bar\psi_f \mathbf D\psi_f$ is one per species, its coefficient fixed by the normalisation of $\psi_f$, and its derivative contains the charge. The mass $\bar\psi_f\psi_f$ is one per species with coefficient $m_f$, so nine charged species give nine masses; it is the only term pairing the values, and the reason the free fermion's helicities are not separately conserved. Three scalar structures follow: the kinetic $(D_\mu\Xi)^{\natural}(D_\mu\Xi)$, the mass $\Xi^{\natural}\Xi$ and the quartic $\bigl(\mathrm{Sc}(\Xi^{\natural}\Xi)\bigr)^{2}$, written with the scalar part because the singlet's only invariant quartic is the square of its norm, carrying $m_0$ and $\varpi_{\mathrm{cpl}}$. The count is thus one curvature, $N_f$ kinetic terms, $N_f$ masses and three scalar terms — $2N_f+4$ structures — with $N_f$ masses, $m_0$, $\varpi_{\mathrm{cpl}}$ and $ϙ$ as parameters, $N_f+3$ numbers, twelve for $N_f=9$ with the scalar and ten after the rotation.
+Six structures are counted once each. The curvature $F_{\mu\nu}F_{\mu\nu}$ is one, its coefficient fixed by the normalisation of $A_\mu$ so it carries no parameter: the residue of the field rescaling is the charge, counted at the vertex, and the $-$ sign makes the energy positive. The kinetic term $\bar\psi_f \mathbf D\psi_f$ is one per species, its coefficient fixed by the normalisation of $\psi_f$, and its derivative contains the charge. The mass $\bar\psi_f\psi_f$ is one per species with coefficient $m_f$, so nine charged species give nine masses; it is the only term pairing the values, and the reason the free fermion's helicities are not separately conserved. Three scalar structures follow: the kinetic $(D_\mu\Xi)^{\natural}(D_\mu\Xi)$, the mass $\Xi^{\natural}\Xi$ and the quartic $\bigl(\mathrm{Sc}(\Xi^{\natural}\Xi)\bigr)^{2}$, written with the scalar part because the singlet's only invariant quartic is the square of its norm, carrying $m_0$ and $\varpi_{\mathrm{cpl}}$. The count is thus one curvature, $N_f$ kinetic terms, $N_f$ masses and three scalar terms — $2N_f+4$ structures — with $N_f$ masses, $m_0$, $\varpi_{\mathrm{cpl}}$ and $e$ as parameters, $N_f+3$ numbers, twelve for $N_f=9$ with the scalar and ten after the rotation.
 
 ### 4. The vertex is the derivative expanded
 
@@ -31,14 +31,14 @@ With the charge matrix inserted, the one derivative separates the free kinetic t
 $$
 \bar\psi_f\,\mathbf D\psi_f
 =\bar\psi_f\,\mathbf D_\partial\psi_f
--2\pi ϙ\bar\psi_f\sum_\mu\varepsilon_\mu\mathbf{g}_\mu A_\mu Q_f\psi_f ,
+-2\pi e\bar\psi_f\sum_\mu\varepsilon_\mu\mathbf{g}_\mu A_\mu Q_f\psi_f ,
 $$
-so the vertex's coefficient is $2\piϙQ_f$, its sign fixed by the sign inside the derivative, a three-point structure. The scalar's derivative is the same, but its square contributes two structures:
+so the vertex's coefficient is $2\pi eQ_f$, its sign fixed by the sign inside the derivative, a three-point structure. The scalar's derivative is the same, but its square contributes two structures:
 $$
 (D_\mu\Xi)^{\natural}(D_\mu\Xi)
 =(\partial_\mu\Xi)^{\natural}(\partial_\mu\Xi)
-+2\piϙA_\mu\bigl[\Xi^{\natural}i\overleftrightarrow{\partial}_\mu\Xi\bigr]
-+\Bigl(2\piϙ\Bigr)^{2}A_\mu A_\mu\,\Xi^{\natural}\Xi ,
++2\pi eA_\mu\bigl[\Xi^{\natural}i\overleftrightarrow{\partial}_\mu\Xi\bigr]
++\Bigl(2\pi e\Bigr)^{2}A_\mu A_\mu\,\Xi^{\natural}\Xi ,
 $$
 with $\Xi^{\natural}i\overleftrightarrow{\partial}_\mu\Xi=\Xi^{\natural}i\partial_\mu\Xi-(\partial_\mu\Xi^{\natural})i\Xi$; the middle term is the scalar's three-point vertex, with a momentum factor where the fermion's has none, and the last is the seagull, a four-point structure with two photons and no derivative. The seagull is not a new row: it is the second-order term of one expansion, its coefficient fixed by the vertex's and carrying no independent parameter — counting it separately is counting the Taylor series' second term as a new function. The fermion has no seagull because its vertex carries no momentum factor, so $\sum_\mu\varepsilon_\mu\bar\psi\mathbf{g}_\mu A_\mu\sum_\nu\varepsilon_\nu\mathbf{g}_\nu A_\nu\psi$ is dimension six and outside the list.
 
@@ -51,7 +51,7 @@ The group forbids the $AA$ vertex (the structure constants vanish), $F^{3}$ (thr
 - It does not write the coefficients into an action or vary anything; the density slot does both.
 - It does not derive the content from the Standard Model: the projection deletes row by row, and this article takes the survivors.
 - It does not compute a loop coefficient or an effective operator; those belong to the effective theory.
-- It does not fix $ϙ$'s value, nor admit a flavour-changing coupling, because $Q$ is diagonal and the photon neutral.
+- It does not fix $e$'s value, nor admit a flavour-changing coupling, because $Q$ is diagonal and the photon neutral.
 - It does not establish that the bound states exist: with no confining dynamics, the composite table is a consistency check on the charges.
 
 ## Five-Sentence Summary
@@ -59,7 +59,7 @@ The group forbids the $AA$ vertex (the structure constants vanish), $F^{3}$ (thr
 1. The content is one massless photon, one Dirac field per charged fermion and an optional charged singlet, with no $A_\mu A_\mu$ row.
 2. The group is $U(1)_{\mathrm{em}}$, every representation is one-dimensional, and the vanishing structure constants remove the adjoint, the self-coupling and the $AA$ vertex at once.
 3. The dimension-four list is the curvature, one kinetic term and one mass per species and three scalar terms: $2N_f+4$ structures carrying $N_f+3$ parameters, twelve before the rotation and ten after.
-4. The vertex is the one derivative expanded, with coefficient $2\piϙQ_f$, and the scalar's seagull follows with coefficient $(2\piϙ)^{2}$ and no independent parameter.
+4. The vertex is the one derivative expanded, with coefficient $2\pi eQ_f$, and the scalar's seagull follows with coefficient $(2\pi e)^{2}$ and no independent parameter.
 5. $F\tilde F$ is a total derivative with an omitted $\theta$, and twenty display rows survive with every absence named.
 
 ## One-Sentence Version

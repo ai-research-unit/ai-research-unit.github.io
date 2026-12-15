@@ -58,8 +58,8 @@ not a statement about this note's subject.
 | # | coordinate | small when | what vanishes with it | this Lagrangian's value |
 |---|---|---|---|---|
 | 1 | $\varepsilon_{\mathrm{cls}}$ | the loop is off | vacuum polarisation, the vertex correction, the running, the anomaly, every width | $2\alpha_u=2.32\times10^{-3}$ |
-| 2 | $v$, or $p^2/m^2$ | the fermion is slow | pairs, antiparticles, the small component; the positron into coefficients | $(Z\alpha)^2=5.3\times10^{-5}$ |
-| 3 | $\varepsilon_{\mathrm{ad}}=\lambda_m/(2\pi L)$ | the wavelength is short | interference, the wave-optical correction; the amplitude's second derivative | $Z\alpha=7.3\times10^{-3}$ |
+| 2 | $v$, or $p^2/m^2$ | the fermion is slow | pairs, antiparticles, the small component; the positron into coefficients | $(2\pi Z\alpha_u)^2=5.3\times10^{-5}$ |
+| 3 | $\varepsilon_{\mathrm{ad}}=\lambda_m/(2\pi L)$ | the wavelength is short | interference, the wave-optical correction; the amplitude's second derivative | $2\pi Z\alpha_u=7.3\times10^{-3}$ |
 | 4 | $p/\Lambda$ | the momentum is low | every operator above dimension four | $(p/m_e)^4$, with $\Lambda=m_e$ named |
 
 **Why four and not six.** $N=1$ makes $1/N$ the number one, and a ratio at one is the diagnostic of a void, not a
@@ -72,12 +72,12 @@ coordinate, and corner 3 moves it after the loop coordinate. The order is the co
 | # | corner | coordinates moved | endpoint | the number it prints |
 |---|---|---|---|---|
 | 1 | classical limit | $\varepsilon_{\mathrm{cls}}\to0$ | 0 | $2\alpha_u=2.32\times10^{-3}$, a remainder |
-| 2 | non-relativistic QED | $v\to0$ | 0 | $(Z\alpha)^2=5.3\times10^{-5}$, a remainder |
-| 3 | classical non-relativistic | $\varepsilon_{\mathrm{cls}}\to0$ then $v\to0$ | $(0,0)$ | the exact $\tfrac12$, plus $(Z\alpha)^4=2.8\times10^{-9}$ |
-| 4 | short wavelength | $\varepsilon_{\mathrm{ad}}\to0$ | 0 | $Z\alpha=7.3\times10^{-3}$, a remainder |
+| 2 | non-relativistic QED | $v\to0$ | 0 | $(2\pi Z\alpha_u)^2=5.3\times10^{-5}$, a remainder |
+| 3 | classical non-relativistic | $\varepsilon_{\mathrm{cls}}\to0$ then $v\to0$ | $(0,0)$ | the exact $\tfrac12$, plus $(2\pi Z\alpha_u)^4=2.8\times10^{-9}$ |
+| 4 | short wavelength | $\varepsilon_{\mathrm{ad}}\to0$ | 0 | $2\pi Z\alpha_u=7.3\times10^{-3}$, a remainder |
 | 5 | low energy | $p/\Lambda\to0$ | 0 | $(p/m_e)^4$, the one bar with a named cut |
 
-**The sign of the first error.** $\beta(\alpha)=\frac{2}{3\pi}\sum_fQ_f^2\alpha^2$ is positive, so $\alpha$ grows
+**The sign of the first error.** $\beta(2\pi\alpha_u)=\frac{2}{3\pi}\sum_fQ_f^2(2\pi\alpha_u)^2$ is positive, so $2\pi\alpha_u$ grows
 with the scale and the classical limit's remainder grows with it: $2.32\times10^{-3}$ at $m_e$,
 $2.49\times10^{-3}$ at $M_Z$. The primordial phase's corner runs the other way. Same coordinate, opposite sign of
 the remainder, and the reason is the sign of $b$.
@@ -112,11 +112,11 @@ correction to each coefficient. Seven articles, each priced.
 |---|---|---|---|
 | Origin of the Model | *The Direction the Remainder Grows: $2\alpha_u$ at the Electron Mass and at $M_Z$* | `the-direction-the-remainder-grows-alpha-over-pi-at-the-electron-mass-and-at-m-z` | $2.32\times10^{-3}\to2.49\times10^{-3}$ across five decades of scale, growing because $b>0$; the primordial corner's remainder shrinks toward the UV and this one's grows, so “the classical limit” means opposite things on the two sides of $M_{\mathrm{VR}}$ |
 | Fields, Representations and Admissible Terms | *The Four-Component Spinor Without Pair Production: What $\varepsilon_{\mathrm{cls}}\to0$ Keeps and What It Only Deletes* | `the-four-component-spinor-without-pair-production-what-the-classical-cut-keeps-and-what-it-only-deletes` | the negative-energy solutions are kept and their production is deleted, which is the difference from corner 2, where the states themselves go; the corner is not the Dirac theory with the loop off, it is the Dirac theory with no pair channel |
-| The Density and the Action from the Force | *The Deleted $F^4$ Tower: Euler–Heisenberg as the Only Piece the Classical Limit Removes* | `the-deleted-f-four-tower-euler-heisenberg-as-the-only-piece-the-classical-limit-removes` | the corner's sole deletion is loop-induced, of size $\alpha^2(F/F_{\mathrm c})^4$; at one tesla the deleted piece is $10^{-48}$ of the Maxwell term, so the corner is exact for every field a laboratory has made |
+| The Density and the Action from the Force | *The Deleted $F^4$ Tower: Euler–Heisenberg as the Only Piece the Classical Limit Removes* | `the-deleted-f-four-tower-euler-heisenberg-as-the-only-piece-the-classical-limit-removes` | the corner's sole deletion is loop-induced, of size $(2\pi\alpha_u)^2(F/F_{\mathrm c})^4$; at one tesla the deleted piece is $10^{-48}$ of the Maxwell term, so the corner is exact for every field a laboratory has made |
 | The One-Loop Coefficient | *The Empty Coefficients: No Beta, No Anomaly and a Charge That Does Not Run* | `the-empty-coefficients-no-beta-no-anomaly-and-a-charge-that-does-not-run` | three slots hold zero, and their emptiness is the corner's fingerprint: the $\beta$ slot, the anomaly's, the width's; $e$ is the Lagrangian's $e$ at every scale, which is why the corner needs no renormalisation group |
 | From the Fluid Equations to the Thermodynamic Equations | *The Rayleigh–Jeans Failure: Equipartition, Unbounded Modes and the Photon Gas the Corner Cannot Have* | `the-rayleigh-jeans-failure-equipartition-unbounded-modes-and-the-photon-gas-the-corner-cannot-have` | $u=8\pi\nu^2kT$ integrated over all $\nu$ diverges; the corner's thermodynamics fails by a mechanism and not by a correction, and the mechanism locates $h$ in the mode count rather than in the dynamics |
 | The Force on a Trajectory from the Guidance Equation | *Radiation Reaction Without $h$: The Runaway and Pre-Acceleration the Quantisation Does Not Cure* | `radiation-reaction-without-h-the-runaway-and-pre-acceleration-the-quantisation-does-not-cure` | the ALD pathology is $\mathcal O(e^2)$ and survives $\varepsilon_{\mathrm{cls}}\to0$ *and* survives the return of $h$; the cure is the extended charge, not the quantum, which is the sharpest statement the corpus can make about the difference between quantisation and regularisation |
-| Neighbouring Objects, Deformations and Branches Not Taken | *The Classical Electron Radius and the Compton Wavelength: Two Lengths the Corner Cannot Reconcile* | `the-classical-electron-radius-and-the-compton-wavelength-two-lengths-the-corner-cannot-reconcile` | $r_e=6.9557\times10^{19}$ is the corner's only length and $\lambda_{m_e}/(2\pi)=9.5276\times10^{21}$ the one it cannot build; their ratio is $\alpha$, so the corner's missing length and its remainder are the same number |
+| Neighbouring Objects, Deformations and Branches Not Taken | *The Classical Electron Radius and the Compton Wavelength: Two Lengths the Corner Cannot Reconcile* | `the-classical-electron-radius-and-the-compton-wavelength-two-lengths-the-corner-cannot-reconcile` | $r_e=6.9557\times10^{19}$ is the corner's only length and $\lambda_{m_e}/(2\pi)=9.5276\times10^{21}$ the one it cannot build; their ratio is $2\pi\alpha_u$, so the corner's missing length and its remainder are the same number |
 
 **What this corner no longer needs.** *The Chain*, *The Regulator and the Subtraction* and *The Diagram and the Cross
 Section* are covered by the archived origin: the corner has one propagator and one divergence, and both are stated
@@ -132,17 +132,17 @@ anywhere in the shelf.
 
 | slot | article | slug | the claim, and why it is only here |
 |---|---|---|---|
-| Fields, Representations and Admissible Terms | *Four Coefficients at the Electron Mass: $c_F$, $c_D$, $c_S$ and the Contact Term* | `four-coefficients-at-the-electron-mass-c-f-c-d-c-s-and-the-contact-term` | the table with its values, $c_F=1+2\alpha_u$, and the remainder $(Z\alpha)^2$; the corner's content *is* these four numbers, and no other corner has a coefficient that is a measured quantity |
+| Fields, Representations and Admissible Terms | *Four Coefficients at the Electron Mass: $c_F$, $c_D$, $c_S$ and the Contact Term* | `four-coefficients-at-the-electron-mass-c-f-c-d-c-s-and-the-contact-term` | the table with its values, $c_F=1+2\alpha_u$, and the remainder $(2\pi Z\alpha_u)^2$; the corner's content *is* these four numbers, and no other corner has a coefficient that is a measured quantity |
 | The Density and the Action from the Force | *The Positron Returned as a Coefficient: What the Antiparticle Costs When It Is Integrated Out* | `the-positron-returned-as-a-coefficient-what-the-antiparticle-costs-when-it-is-integrated-out` | the pair is deleted and its trace survives in $c_F$'s $2\alpha_u$ and in the contact term; the corner buys a two-component field at the price of a coefficient only a loop could have produced – the commerce corner 3 cannot make |
 | The Density and the Action from the Force | *Three Orders of One Expansion: Darwin, Spin–Orbit and the Magnetic Moment* | `three-orders-of-one-expansion-darwin-spin-orbit-and-the-magnetic-moment` | $\mathbf p^4/8m^3$, $\nabla\!\cdot\!\mathbf E$ and $\boldsymbol\sigma\!\cdot\!\mathbf B$ are one series in three orders, each tested by a different measurement – fine structure, the Lamb shift and $a_e$; the article separates what one experiment can and cannot fix |
 | The Applications | *The Lamb Shift in Three Terms: Uehling $-1.9981\times10^{38}$, Vertex $+7.5262\times10^{39}$ and the Sign of the Total* | `the-lamb-shift-in-three-terms-uehling-minus-three-point-six-four-eight-seven-times-ten-to-the-minus-thirty-six-vertex-plus-one-point-three-seven-four-four-times-ten-to-the-minus-thirty-four-and-the-sign-of-the-total` | the total is $+7.6964\times10^{39}$ and its sign is the vertex's; the vacuum polarisation screens and the vertex anti-screens at the same order, which is the one place in QED where the sign of a correction had to be measured rather than guessed |
-| The One-Loop Coefficient | *The Lamb Log: $\alpha\log(m/\Delta E)$, the Scaling $(Z\alpha)^5$ and the Beta Inherited Unchanged* | `the-lamb-log-the-scaling-z-alpha-to-the-fifth-and-the-beta-inherited-unchanged` | the corner's one-loop number runs with $b=\frac{2}{3\pi}\sum Q^2$, the coefficient the relativistic theory has; the reduction changes the log's argument and not the log's slope |
+| The One-Loop Coefficient | *The Lamb Log: $2\pi\alpha_u\log(m/\Delta E)$, the Scaling $(2\pi Z\alpha_u)^5$ and the Beta Inherited Unchanged* | `the-lamb-log-the-scaling-z-alpha-to-the-fifth-and-the-beta-inherited-unchanged` | the corner's one-loop number runs with $b=\frac{2}{3\pi}\sum Q^2$, the coefficient the relativistic theory has; the reduction changes the log's argument and not the log's slope |
 | The Gauge Promotion, the Anomaly and the Axioms | *The Anomaly the Corner Cannot Compute: A Triangle That Needs the Deleted Antiparticle* | `the-anomaly-the-corner-cannot-compute-a-triangle-that-needs-the-deleted-antiparticle` | the corner can carry the anomaly coefficient and cannot produce it; the triangle's fermion line is closed by the antiparticle the corner integrated out, so the corner *matches* $a_e$'s $\alpha_u$ from below and derives none of it |
-| Neighbouring Objects, Deformations and Branches Not Taken | *Positronium: The Bound State of the Pair the Corner Integrated Out* | `positronium-the-bound-state-of-the-pair-the-corner-integrated-out` | $2.222\times10^{-28}$ of binding between a particle and the antiparticle the corner deleted; the corner's error on such a state is not $(Z\alpha)^2$ but of order one, the sharpest statement of the corner's boundary |
-| Neighbouring Objects, Deformations and Branches Not Taken | *The Proton Radius: A Length the Corner Cannot Supply and the Precision It Caps* | `the-proton-radius-a-length-the-corner-cannot-supply-and-the-precision-it-caps` | $2.0734\times10^{19}$ enters every bound-state number and is not in this Lagrangian; the article books the corner's stated precision to a hadronic input and shows where the $(Z\alpha)^2$ bar is not the limiting error |
+| Neighbouring Objects, Deformations and Branches Not Taken | *Positronium: The Bound State of the Pair the Corner Integrated Out* | `positronium-the-bound-state-of-the-pair-the-corner-integrated-out` | $2.222\times10^{-28}$ of binding between a particle and the antiparticle the corner deleted; the corner's error on such a state is not $(2\pi Z\alpha_u)^2$ but of order one, the sharpest statement of the corner's boundary |
+| Neighbouring Objects, Deformations and Branches Not Taken | *The Proton Radius: A Length the Corner Cannot Supply and the Precision It Caps* | `the-proton-radius-a-length-the-corner-cannot-supply-and-the-precision-it-caps` | $2.0734\times10^{19}$ enters every bound-state number and is not in this Lagrangian; the article books the corner's stated precision to a hadronic input and shows where the $(2\pi Z\alpha_u)^2$ bar is not the limiting error |
 | The Effective Theory | *The Cutoff at $m_e$: The Positron Threshold as the Corner's Own Error Bar* | `the-cutoff-at-m-e-the-positron-threshold-as-the-corners-own-error-bar` | the expansion's cutoff is the mass it integrated out, so the corner's error is its own coordinate and no new scale enters; the contact divergences are absorbed by the matching at $m_e$ and add no counterterm |
 
-**What this corner no longer needs.** Hydrogen at $(Z\alpha)^2$ is *The Hydrogen Atom in Biquaternionic Form: The
+**What this corner no longer needs.** Hydrogen at $(2\pi Z\alpha_u)^2$ is *The Hydrogen Atom in Biquaternionic Form: The
 Non-Relativistic Case*; the Foldy–Wouthuysen transformation is *The Lagrangian and the Pauli Equation*; Stern–Gerlach,
 Landau levels, Compton at order $1/m$ and the fixed-$N$ Fock space are written.
 
@@ -155,7 +155,7 @@ its ledger is arithmetic rather than expansion.
 | slot | article | slug | the claim, and why it is only here |
 |---|---|---|---|
 | Origin of the Model | *The Ledger of Two Collapses: Which Two of the Four Terms Survive* | `the-ledger-of-two-collapses-which-two-of-the-four-terms-survive` | $\tfrac12(\nabla A_0)^2+\tfrac12(\nabla\times\mathbf A)^2$ loses its magnetic half to the velocity cut and its magnetic *dynamics* to the loop cut; the two losses are at different orders and the ledger says which is which – a distinction no other corner can draw, because elsewhere a deletion is either exact or approximate and never both |
-| The Density and the Action from the Force | *The Darwin Lagrangian: The Exact $1$ Current–Current Term and Its $(Z\alpha)^2$ Error* | `the-darwin-lagrangian-the-exact-inverse-c-squared-current-current-term-and-its-z-alpha-squared-error` | the $1$ interaction is exact at its order and *is* the classical face of the Darwin term in corner 2's tower; the two corners reach the same operator by two routes, and this is where the corpus can show it |
+| The Density and the Action from the Force | *The Darwin Lagrangian: The Exact $1$ Current–Current Term and Its $(2\pi Z\alpha_u)^2$ Error* | `the-darwin-lagrangian-the-exact-inverse-c-squared-current-current-term-and-its-z-alpha-squared-error` | the $1$ interaction is exact at its order and *is* the classical face of the Darwin term in corner 2's tower; the two corners reach the same operator by two routes, and this is where the corpus can show it |
 | The Field Equation | *Ampère Without Maxwell's Addition: Infinite Signal Speed and the Equation It Changes* | `ampere-without-maxwells-addition-infinite-signal-speed-and-the-equation-it-changes` | the corner keeps $\nabla\times\mathbf B=\mu_0\mathbf j$ and drops $\partial\mathbf E/\partial t$; the consequence is that the corner's electrodynamics has no light and no retardation, so its field is a force law and not a field – the one place in the corpus where a deletion removes a *degree of freedom* rather than a term |
 | From the Element to the Fluid Equations | *The Plasma Frequency: The Corner's One Collective Mode and the Radiation It Cannot Have* | `the-plasma-frequency-the-corners-one-collective-mode-and-the-radiation-it-cannot-have` | $\omega_p=\sqrt{ne^2/\epsilon_0m}$ is the corner's only oscillation and it cannot decay, because the corner deleted the mode it would decay into; the undamped plasmon is a signature of the corner and not of a plasma |
 | From the Fluid Equations to the Thermodynamic Equations | *Debye Screening: $\lambda_D$ and Where $h$ Re-enters a Classical Length* | `debye-screening-the-debye-length-and-where-h-re-enters-a-classical-length` | $\lambda_D=\sqrt{\epsilon_0kT/ne^2}$ is built from $k$ and $e$ and not from $h$, so the corner's one thermodynamic length is fully classical; the article shows where $h$ returns – the degeneracy pressure at high density – and why the corner's thermodynamics stops at the ideal gas |
@@ -168,12 +168,12 @@ Relativistic Non Quantum Approximation*, which states the double cut, the order 
 
 The archived origin states the phase, the trajectory and the precessing spin. What it does not do is separate the two
 ratios, and that separation is the corner's content in QED: the photon's length and the electron's are different
-numbers, and only the electron's is $Z\alpha$.
+numbers, and only the electron's is $2\pi Z\alpha_u$.
 
 | slot | article | slug | the claim, and why it is only here |
 |---|---|---|---|
-| Origin of the Model | *Two Ratios That Are Not One: $\lambda/L$ for the Photon and $\lambda_m/(2\pi L)=Z\alpha$ for the Electron* | `two-ratios-that-are-not-one-the-wavelength-ratio-of-the-photon-and-the-compton-wavelength-of-the-electron` | the corner's coordinate is $\varepsilon_{\mathrm{ad}}$, but the photon's is $\lambda/L$ and the electron's is $\lambda_m/(2\pi L)$; in hydrogen the second is $7.3\times10^{-3}$ and the first is not, and no other category can state the difference because no other has a massive carrier and a massless one in the same density |
-| The Solutions | *The Coulomb Phase Exact in $Z\alpha$: The Eikonal That Reproduces Rutherford* | `the-coulomb-phase-exact-in-z-alpha-the-eikonal-that-reproduces-rutherford` | $\chi=-2\eta\ln b$ with $\eta=Z\alpha/v$ gives the exact Coulomb cross section at every $Z\alpha$, so the corner's expansion in $\varepsilon_{\mathrm{ad}}$ is exact in the coupling; that accident belongs to $1/r$ alone, and the article says what fails when the potential is not Coulombic |
+| Origin of the Model | *Two Ratios That Are Not One: $\lambda/L$ for the Photon and $\lambda_m/(2\pi L)=2\pi Z\alpha_u$ for the Electron* | `two-ratios-that-are-not-one-the-wavelength-ratio-of-the-photon-and-the-compton-wavelength-of-the-electron` | the corner's coordinate is $\varepsilon_{\mathrm{ad}}$, but the photon's is $\lambda/L$ and the electron's is $\lambda_m/(2\pi L)$; in hydrogen the second is $7.3\times10^{-3}$ and the first is not, and no other category can state the difference because no other has a massive carrier and a massless one in the same density |
+| The Solutions | *The Coulomb Phase Exact in $2\pi Z\alpha_u$: The Eikonal That Reproduces Rutherford* | `the-coulomb-phase-exact-in-z-alpha-the-eikonal-that-reproduces-rutherford` | $\chi=-2\eta\ln b$ with $\eta=2\pi Z\alpha_u/v$ gives the exact Coulomb cross section at every $2\pi Z\alpha_u$, so the corner's expansion in $\varepsilon_{\mathrm{ad}}$ is exact in the coupling; that accident belongs to $1/r$ alone, and the article says what fails when the potential is not Coulombic |
 | The Chain | *The Ladder and the Cancelling Log: The Eikonal as Exponentiated Exchange* | `the-ladder-and-the-cancelling-log-the-eikonal-as-exponentiated-exchange` | the eikonal is the sum of ladder exchanges in the impact-parameter representation, and its infrared log cancels between the real and the virtual contributions; the corner carries its own exponentiation, which no finite-order diagram article can show |
 | The Force on a Trajectory from the Guidance Equation | *The Spin Along the Ray: BMT and the Coincidence $\varepsilon_{\mathrm{ad}}=v$ on a Massive Carrier* | `the-spin-along-the-ray-bmt-and-the-coincidence-of-the-two-ratios-on-a-massive-carrier` | on a massive carrier the short-wavelength ratio and the velocity ratio are the same number, which is why the primordial note's spin refusal becomes usable here; the coincidence is the bridge between the two notes and exists in no other corner |
 | The One-Loop Coefficient | *Bloch–Nordsieck at One Loop: The Double Log the Corner Produces* | `bloch-nordsieck-at-one-loop-the-double-log-the-corner-produces` | the soft double log $-2\alpha_u\ln^2$ falls out of the eikonal at one loop without a diagram being drawn, which is the corner's own route to a loop coefficient and the reason its exponentiation is not an assumption |
@@ -191,10 +191,10 @@ advantage: $\Lambda=m_e$ is a parameter of this Lagrangian, so the remainder is 
 |---|---|---|---|
 | Origin of the Model | *$\Lambda=m_e$ Against the Projection's $M_W$: Two Cuts That Must Not Be Confused* | `lambda-equals-the-electron-mass-against-the-projections-m-w-two-cuts-that-must-not-be-confused` | the category has two cuts and only one is a corner; the projection's decoupling at $M_W$ is how the density was reached, the electron's threshold is where its tower is truncated, and conflating them books the same number twice – the error this article exists to prevent |
 | The Promotion | *The Two Cuts' Order: $p/\Lambda$ Before $1/(2\pi)$ and the Anomaly It Buys* | `the-two-cuts-order-the-derivative-cut-before-epsilon-and-the-anomaly-it-buys` | cutting the tower first gives $a_e=\alpha_u$; sending $\varepsilon_{\mathrm{cls}}\to0$ first gives zero and no anomaly to return to; the difference between the two answers is the whole anomalous moment |
-| The Chain | *Matching the Electron Out: The Wilson Coefficients at $1/m$* | `matching-the-electron-out-the-wilson-coefficients-at-inverse-m` | the matching produces two coefficient sets, $2\alpha^2/45m_e^4$ and the four-fermion one, and the article states which diagrams feed which; the corner's chain is one step long, which is why its coefficient is exact |
+| The Chain | *Matching the Electron Out: The Wilson Coefficients at $1/m$* | `matching-the-electron-out-the-wilson-coefficients-at-inverse-m` | the matching produces two coefficient sets, $2(2\pi\alpha_u)^2/45m_e^4$ and the four-fermion one, and the article states which diagrams feed which; the corner's chain is one step long, which is why its coefficient is exact |
 | The Diagram and the Cross Section | *The Box Behind the Four-Photon Vertex: Six Diagrams Contracted to One* | `the-box-behind-the-four-photon-vertex-six-diagrams-contracted-to-one` | the dimension-eight vertex *is* the one-loop box with the electron line shrunk to a point; the article shows the contraction and why the contact term has no imaginary part below the pair threshold |
 | The Effective Theory | *Dimension Six: Four-Fermion Operators Allowed, $F^3$ Forbidden* | `dimension-six-four-fermion-operators-allowed-f-cubed-forbidden` | the abelian selection rule admits $(\bar\psi\psi)^2/m^2$ and forbids $\operatorname{tr}F^3$; the corner's truncation deletes operators that *exist*, which is a different statement from a symmetry forbidding them, and the article keeps the two apart |
-| From the Fluid Equations to the Thermodynamic Equations | *The Photon Gas at Dimension Eight: $\alpha^2(T/m_e)^4$ and the Casimir Coefficient* | `the-photon-gas-at-dimension-eight-alpha-squared-t-over-m-e-to-the-fourth-and-the-casimir-coefficient` | Stefan–Boltzmann acquires a relative correction of order $\alpha^2(T/m_e)^4$, and the Casimir free energy is the same coefficient at $T\to0$; the corner's thermodynamics is the free photon gas plus one number, and that number is the corner's |
+| From the Fluid Equations to the Thermodynamic Equations | *The Photon Gas at Dimension Eight: $(2\pi\alpha_u)^2(T/m_e)^4$ and the Casimir Coefficient* | `the-photon-gas-at-dimension-eight-alpha-squared-t-over-m-e-to-the-fourth-and-the-casimir-coefficient` | Stefan–Boltzmann acquires a relative correction of order $(2\pi\alpha_u)^2(T/m_e)^4$, and the Casimir free energy is the same coefficient at $T\to0$; the corner's thermodynamics is the free photon gas plus one number, and that number is the corner's |
 
 **What this corner no longer needs.** The four-term list, the EH coefficient, birefringence, light-by-light, the
 Casimir effect and the vacuum-as-medium are *The Electrodynamic Effective Theory: Euler–Heisenberg, the Derivative
@@ -205,7 +205,7 @@ Cut and the Media Background*, one article covering all six.
 **$1/N\to0$.** $\mathrm{U}(1)$ has $N=1$. The ratio is one, and one is the diagnostic of a void. No QED article may
 quote $1/N$ as an error.
 
-**$1/\alpha\to0$.** There is no non-perturbative sector to reach. $\pi_3(\mathrm{U}(1))=0$, so no winding, no
+**$1/(2\pi\alpha_u)\to0$.** There is no non-perturbative sector to reach. $\pi_3(\mathrm{U}(1))=0$, so no winding, no
 instanton weight, no monopole and no confinement. The endpoint exists and it is a breakdown: the one-loop pole sits
 at $4.9014\times10^{70}$ with the three charged leptons, seventy-one orders above the Planck mass, so gravity closes
 the theory long before the corner is reached.
@@ -232,9 +232,9 @@ way, as above $M_{\mathrm{VR}}$.
 | # | corner | coordinate | endpoint | deleted or corrected | the number | articles |
 |---|---|---|---|---|---|---|
 | 1 | classical limit | $\varepsilon_{\mathrm{cls}}$ | 0 | every loop correction; the $F^4$ tower | $2\alpha_u=2.32\times10^{-3}$ | 7 |
-| 2 | non-relativistic QED | $v$ | 0 | the small component, the pair; the positron into four coefficients | $(Z\alpha)^2=5.3\times10^{-5}$ | 9 |
-| 3 | classical non-relativistic | $1/(2\pi)$ then $v$ | $(0,0)$ | radiation, induction, the dynamical magnetic field | $\tfrac12$ exact, $(Z\alpha)^4=2.8\times10^{-9}$ | 5 |
-| 4 | short wavelength | $\varepsilon_{\mathrm{ad}}$ | 0 | interference and the amplitude's second derivative | $Z\alpha=7.3\times10^{-3}$ | 5 |
+| 2 | non-relativistic QED | $v$ | 0 | the small component, the pair; the positron into four coefficients | $(2\pi Z\alpha_u)^2=5.3\times10^{-5}$ | 9 |
+| 3 | classical non-relativistic | $1/(2\pi)$ then $v$ | $(0,0)$ | radiation, induction, the dynamical magnetic field | $\tfrac12$ exact, $(2\pi Z\alpha_u)^4=2.8\times10^{-9}$ | 5 |
+| 4 | short wavelength | $\varepsilon_{\mathrm{ad}}$ | 0 | interference and the amplitude's second derivative | $2\pi Z\alpha_u=7.3\times10^{-3}$ | 5 |
 | 5 | low energy | $p/\Lambda$ | 0 | every operator above dimension four | $(p/m_e)^4$, $\Lambda$ named | 6 |
 
 Thirty-two articles against the seventy-three of the first draft. The forty-one dropped were duplicates of written
@@ -262,7 +262,7 @@ It does not claim the five corners exhaust the approximations of the category: �
 
 It does not claim the articles are written. §4 to §8 are a plan, thirty-two rows, one claim each.
 
-It does not claim the numbers are new. $\alpha$, $r_e$, $\sigma_T$, $B_{\mathrm c}$, $m_e$ and the Lamb shift's three
+It does not claim the numbers are new. $2\pi\alpha_u$, $r_e$, $\sigma_T$, $B_{\mathrm c}$, $m_e$ and the Lamb shift's three
 terms are the corpus's own, quoted so that each row's remainder is fixed before the row is written.
 
 It does not claim the Landau-pole figure is a prediction. It is content-dependent — $3.2676\times10^{257}$ for one charged
@@ -273,7 +273,7 @@ mass.
 
 A **coordinate** is one of four expansion ratios, each a process quantity over a theory quantity. A **corner** is a
 region of the four-dimensional lattice. A **case** assigns a value to a coefficient and deletes the row it owns when
-the value is zero. $\mathcal L_{\mathrm{em}}$ is the fixed density. $Z\alpha=7.3\times10^{-3}$ is the bound-state
+the value is zero. $\mathcal L_{\mathrm{em}}$ is the fixed density. $2\pi Z\alpha_u=7.3\times10^{-3}$ is the bound-state
 velocity ratio in hydrogen. $B_{\mathrm c}=m^2/e=5.1\times10^{-44}$ in Planck field units (the SI value $4.4\times10^{9}\,\mathrm{T}$ is quoted for comparison). The **other axis** is the projection onto
 $\mathrm{U}(1)_{\mathrm{em}}$, the decoupling at $M_W$ and the de-gauging to the free layer.
 

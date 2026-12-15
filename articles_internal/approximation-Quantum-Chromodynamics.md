@@ -91,7 +91,7 @@ corner of *this* density, and what it costs.
 | 1 | classical limit | $\varepsilon_{\mathrm{cls}}\to0$ | **survives, and becomes the corpus's worst** | $\alpha_s/\pi=3.75\times10^{-2}$ against QED's $2.32\times10^{-3}$, a factor $16.2$; and the series is asymptotic, so the first neglected term is not a bound |
 | 2 | non-relativistic limit | $v\to0$ | **survives on two of six flavours** | $v^2\approx0.25$ for charm and $0.1$ for bottom; the top decays before it binds; and $v\sim\alpha_s$, so the coordinate is not independent |
 | 3 | classical non-relativistic | $\varepsilon_{\mathrm{cls}}$ then $v$ | **survives and gains** | the survivor is a colour vector that precesses (Wong), which no abelian composite can hold |
-| 4 | short-wavelength limit | $\varepsilon_{\mathrm{ad}}\to0$ | **survives, re-valued** | there is no $Z$ in this density, so the value cannot be $Z\alpha$: the remainder is $\alpha_s\ln(1/x)$ |
+| 4 | short-wavelength limit | $\varepsilon_{\mathrm{ad}}\to0$ | **survives, re-valued** | there is no $Z$ in this density, so the value cannot be $2\pi Z\alpha_u$: the remainder is $\alpha_s\ln(1/x)$ |
 | 5 | decoupling limit | $p/\Lambda\to0$ | **loses its independence** | $\Lambda$ is computed from $\alpha_s$, so $p/\Lambda\to0$ and $1/\alpha_s\to0$ are one move; the tower's content moves to the matching at $m_Q$, which is refused as a parameter limit |
 | 6 | mean-field limit | $1/N\to0$ | **survives, with a job** | planar dominance, OZI, meson narrowness, baryon mass $\mathcal O(N)$ — the corner explains structure rather than truncating a series |
 | 7 | strong-coupling limit | $1/\alpha_s\to0$ | **survives, and stops being empty** | in QED $\pi_3(\mathrm{U}(1))=0$ and the corner is empty; here it is where every hadron lives |
@@ -123,7 +123,7 @@ The Standard Model's note refuses twelve candidates for reasons it can print. Ea
 | 7 | Planck expansion, $E/M_P\to0$ | **stands** | there is no quantum gravity in the corpus, hence no expression to expand |
 | 8 | narrow width, $\Gamma/M\to0$ | **stands, and gains both extremes** | $\Gamma_\rho/M_\rho\approx0.19$ and $\Gamma_{J/\psi}/M_{J/\psi}\approx3\times10^{-5}$: one theory, six orders apart, zero knobs |
 | 9 | thermal, $T/E\to0$ | **stands** | a state and not a limit of the vacuum density; the quark–gluon plasma is that state |
-| 10 | coupling ratio, $\alpha/\alpha_s\to0$ | **stands** | a ratio of two categories' couplings, independent of neither |
+| 10 | coupling ratio, $2\pi\alpha_u/\alpha_s\to0$ | **stands** | a ratio of two categories' couplings, independent of neither |
 | 11 | weak mixing, $\sin\theta_W\to0$ | **falls for want of content** | the projection removed the mixing; there is no angle here to send anywhere |
 | 12 | mass ratio as a coordinate, $m_e/m_t\to0$ | **falls for want of content** | no lepton |
 
@@ -229,7 +229,7 @@ $Z$ is a knob and the quark's mass is not.
 
 | slot | article | slug | the claim, and why it is only here |
 |---|---|---|---|
-| Origin of the Model | *The Corner Whose Expansion Parameter Is Another Corner's: $v$ Against $\alpha_s$* | `the-corner-whose-expansion-parameter-is-another-corner-s-v-against-alpha-s` | for a Coulombic bound state $v\sim\alpha_s(m_Qv)$, so on the only content where the velocity corner is available its two coordinates are one: QED's $(Z\alpha)^2$ and $2\alpha_u$ are independent because $Z$ is a knob, and QCD's are not because the knob is the coupling itself |
+| Origin of the Model | *The Corner Whose Expansion Parameter Is Another Corner's: $v$ Against $\alpha_s$* | `the-corner-whose-expansion-parameter-is-another-corner-s-v-against-alpha-s` | for a Coulombic bound state $v\sim\alpha_s(m_Qv)$, so on the only content where the velocity corner is available its two coordinates are one: QED's $(2\pi Z\alpha_u)^2$ and $2\alpha_u$ are independent because $Z$ is a knob, and QCD's are not because the knob is the coupling itself |
 | The Density and the Action from the Force | *Colour–Coulomb: $C_F=\tfrac43$ and the Potential That Sets the Tower* | `colour-coulomb-c-f-equals-four-thirds-and-the-potential-that-sets-the-tower` | every coefficient of the non-relativistic tower is the abelian one multiplied by $C_F=\tfrac43$, so the corner's whole content is one number: the strong charge of a triplet is four thirds of a unit colour charge, not one |
 | Fields, Representations and Admissible Terms | *Four Coefficients and One Casimir: The NRQCD Table for a Coloured Carrier* | `four-coefficients-and-one-casimir-the-nrqcd-table-for-a-coloured-carrier` | the four matched coefficients keep their QED values and acquire colour factors, so the corner buys its precision at the price of a Casimir per coefficient rather than a charge per coefficient |
 | Neighbouring Objects, Deformations and Branches Not Taken | *Why the Top Quark Has No Velocity Limit: A Lifetime Against a Binding Energy* | `why-the-top-quark-has-no-velocity-limit-a-lifetime-against-a-binding-energy` | $\Gamma_t=4.5746\times10^{-20}$ against a level spacing of order $\Lambda$, so the top decays before it can be bound and the coordinate has no content to act on: the corner is available on two of the six flavours and refused on the third heavy one |
@@ -262,13 +262,13 @@ articles. The six here start from Wong and ask what the double cut leaves of it.
 
 ## 9. Corner 4: the short-wavelength corner, $\varepsilon_{\mathrm{ad}}\to0$ — five articles
 
-The corner keeps the phase and one history and deletes interference. In QED its value is $Z\alpha$; here there is no
+The corner keeps the phase and one history and deletes interference. In QED its value is $2\pi Z\alpha_u$; here there is no
 $Z$, so the value has to come from somewhere else, and where it comes from is the corner's subject: from $\alpha_s$
 and a logarithm, which means the remainder grows as the coordinate shrinks.
 
 | slot | article | slug | the claim, and why it is only here |
 |---|---|---|---|
-| Origin of the Model | *Two Ratios and Neither Is $Z\alpha$: The Photon and the Parton in One Corner* | `two-ratios-and-neither-is-z-alpha-the-photon-and-the-parton-in-one-corner` | there is no $Z$ in this density, so the corner's value cannot be $Z\alpha$: the photon's ratio is $\lambda/L$ and the parton's is $\lambda_m/(2\pi L)$, and the parton's is set by $\alpha_s$ and a logarithm rather than by a nuclear charge — the one place where QED's sharpest number has no analogue |
+| Origin of the Model | *Two Ratios and Neither Is $2\pi Z\alpha_u$: The Photon and the Parton in One Corner* | `two-ratios-and-neither-is-z-alpha-the-photon-and-the-parton-in-one-corner` | there is no $Z$ in this density, so the corner's value cannot be $2\pi Z\alpha_u$: the photon's ratio is $\lambda/L$ and the parton's is $\lambda_m/(2\pi L)$, and the parton's is set by $\alpha_s$ and a logarithm rather than by a nuclear charge — the one place where QED's sharpest number has no analogue |
 | The One-Loop Coefficient | *$\alpha_s\ln(1/x)$: The Remainder That Grows With the Energy* | `alpha-s-log-one-over-x-the-remainder-that-grows-with-the-energy` | the corner's neglected term grows as the phase space does, so raising the energy improves the ratio and worsens the remainder: this is the only corner in the corpus whose error grows while its coordinate shrinks, and it defines where the corner stops |
 | The Chain | *The Wilson Line as the Eikonal: A Phase That Is an Element of $\mathrm{SU}(3)$* | `the-wilson-line-as-the-eikonal-a-phase-that-is-an-element-of-su-three` | the eikonal phase is path-ordered rather than a number, so two trajectories do not commute and the exponentiation is a matrix statement: the corner carries a non-abelian object that no QED eikonal can hold |
 | The Solutions | *The Glauber Gluon: The Mode the Corner Keeps and the Coulomb One It Drops* | `the-glauber-gluon-the-mode-the-corner-keeps-and-the-coulomb-one-it-drops` | the corner keeps the transverse-momentum exchange and drops the longitudinal one, which in a non-abelian theory splits the exchanged gluon into two modes with different scaling: the mode classification is the corner's content and it does not exist for a photon |
@@ -338,7 +338,7 @@ one theory.
 
 **$E/M_P\to0$.** No quantum gravity, hence no expression to expand.
 
-**$\alpha/\alpha_s\to0$.** A ratio of two categories' couplings.
+**$2\pi\alpha_u/\alpha_s\to0$.** A ratio of two categories' couplings.
 
 **$\sin\theta_W\to0$, $m_e/m_t\to0$, $m_\nu/E\to0$.** No content: the projection removed each.
 

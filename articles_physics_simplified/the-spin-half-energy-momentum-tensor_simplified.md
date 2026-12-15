@@ -33,7 +33,7 @@ The symmetric part of a single plane wave is a pressureless dust: $T_{\imath\jma
 
 ### 4. The spin tensor: twenty-four, twelve, three
 
-The spin current has twenty-four components and the polar word can hold three of them at a point: $S_{k\imath\jmath}$ has $24$; the Frenkel condition $\sum_{\jmath} S_{k\imath\jmath}v_{\Phi,\jmath}=0$ removes, for each $\upsilon$, the one component along the flow, leaving $12$; the time slice at an event, $S^{0ij}$, is an antisymmetric pair with $6$, which the condition cuts to $3$; and the polar element $\rho\frac{1}{4\pi}i\vec u_s$ has $3$.
+The spin current has twenty-four components and the polar word can hold three of them at a point: $S_{k\imath\jmath}$ has $24$; the Frenkel condition $\sum_{\jmath} S_{k\imath\jmath}v_{\Phi,\jmath}=0$ removes, for each $\upsilon$, the one component along the flow, leaving $12$; the time slice at an event, $S_{0ij}$, is an antisymmetric pair with $6$, which the condition cuts to $3$; and the polar element $\rho\frac{1}{4\pi}i\vec u_s$ has $3$.
 
 So one element per event holds the spin density exactly, and the spin current needs three more. The spatial current of the spin is not a slot of the density's element and there is no second slot to borrow: the element is the density at a point, a current needs a direction as well, and the direction would have to be an index, not a slot. Writing the spin current as one element with a vector index fails on the count — with $\upsilon$ free there are four elements of three slots, which is twelve, the count of the second row. The algebra holds the density, the velocity, the spin direction and the phase at a point, and the spin current as a family of four elements; it does not hold the stress, and no single element is the stress.
 

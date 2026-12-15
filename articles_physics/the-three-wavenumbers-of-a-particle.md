@@ -176,7 +176,7 @@ The two objects are one number in two dresses. $\tilde P_{\Phi}$ is the momentum
 
 ## What a Wave Number Is
 
-The wave number is $\nu=k/2\pi=1/\lambda$, the number of wavelengths per unit length, the spectroscopic wave number; the angular form $k=2\pi\nu$ enters phases and derivatives, and is written only where those appear.
+The wave number is $\nu=k/(2\pi)=1/\lambda$, the number of wavelengths per unit length, the spectroscopic wave number; the angular form $k=2\pi\nu$ enters phases and derivatives, and is written only where those appear.
 
 It is the gradient of the phase. Write a plane wave as $e^{-i\theta_{\mathrm{pwp}}}$. The spatial entry is the gradient of the phase, $\vec\nu_{\Phi}=(1/2\pi)\vec\nabla_\Phi\xi_{\mathrm{pot}}$, and the temporal entry is the rate of the phase, $\nu_t^{\prime}=-(1/2\pi)\,\partial\xi_{\mathrm{pot}}/\partial t$. The two are the same derivative read in space and in time, which is why the single element $\tilde\Upsilon_{\Phi}=i\nu_t^{\prime}e_t+\vec\nu_{\Phi}$ carries both and why neither entry needs a constant inside the equation.
 
@@ -496,20 +496,20 @@ The cross-section falls at the same wave number. Below $\lambda_C$ the Klein–N
 A hydrogen atom is $21.8$ mass wavelengths across. The Bohr radius is $a_0=\frac{1}{\pi\,e^{2}\,\nu_{m_e}}$ and the mass wave number of the electron is $\nu_{m_e}=m_e$. Their product needs no numerical input:
 
 $$
-a_0\,\nu_{m_e} =\frac{1}{\pi e^{2}} = \frac{1}{2\pi\alpha} = 21.81,
+a_0\,\nu_{m_e} =\frac{1}{4\pi^{2}\alpha_u} = 21.81,
 $$
 
-with the fine-structure constant $\alpha=e^{2}/2$. The agreement with the directly computed $1.3057\times10^{24}\times1.6698\times10^{-23}=21.80$ is the check.
+with the fine-structure constant $2\pi\alpha_u$. The agreement with the directly computed $1.3057\times10^{24}\times1.6698\times10^{-23}=21.80$ is the check.
 
-**That ratio is the whole of the non-relativistic approximation.** The electron's speed in the ground state is $\alpha$, so $v=\alpha$ and $\gamma-1\simeq\tfrac12\alpha^{2}$. Every relativistic correction to a hydrogen level is smaller than the level itself by a power of $\alpha$, and the power is set by $a_0\nu_{m_e}$.
+**That ratio is the whole of the non-relativistic approximation.** The electron's speed in the ground state is $2\pi\alpha_u$, so $v=2\pi\alpha_u$ and $\gamma-1\simeq\tfrac12(2\pi\alpha_u)^{2}$. Every relativistic correction to a hydrogen level is smaller than the level itself by a power of $2\pi\alpha_u$, and the power is set by $a_0\nu_{m_e}$.
 
-The atom's own three wave numbers. In the ground state the momentum is $m_e\alpha$, so the momentum wave number is
+The atom's own three wave numbers. In the ground state the momentum is $m_e(2\pi\alpha_u)$, so the momentum wave number is
 
 $$
-\nu_{\Phi} =m_e\alpha = \alpha\,\nu_{m_e} = \frac{1}{2\pi a_0} = 1.2182\times10^{-25} .
+\nu_{\Phi} =m_e(2\pi\alpha_u) = (2\pi\alpha_u)\,\nu_{m_e} = \frac{1}{2\pi a_0} = 1.2182\times10^{-25} .
 $$
 
-The total energy is the rest energy less the binding energy, so the energy wave number is the mass wave number reduced by the binding term $\nu_m\alpha^{2}/2$:
+The total energy is the rest energy less the binding energy, so the energy wave number is the mass wave number reduced by the binding term $\nu_m(2\pi\alpha_u)^{2}/2$:
 
 $$
 \nu_{m_e} = 1.6698\times10^{-23},
@@ -519,11 +519,11 @@ $$
 \nu_t^{\prime} = 1.6697\times10^{-23},
 $$
 
-to five figures, the two differing only in the fifth because the binding energy is $2.7\times10^{-5}$ of the rest energy; and the ordering $\nu_m\simeq \nu_t^{\prime}\gg \nu_{\Phi}$ is the statement that the electron is slow. Only one ratio is large: $\nu_{m_e}/\nu_{\Phi}=\nu_t^{\prime}/\nu_{\Phi}=1/v\simeq1/\alpha$, so the momentum wave number is $1/(2\pi a_0)$ while the other two stay at the mass wave number.
+to five figures, the two differing only in the fifth because the binding energy is $2.7\times10^{-5}$ of the rest energy; and the ordering $\nu_m\simeq \nu_t^{\prime}\gg \nu_{\Phi}$ is the statement that the electron is slow. Only one ratio is large: $\nu_{m_e}/\nu_{\Phi}=\nu_t^{\prime}/\nu_{\Phi}=1/v\simeq1/(2\pi\alpha_u)$, so the momentum wave number is $1/(2\pi a_0)$ while the other two stay at the mass wave number.
 
 The binding has a wave number of its own, and it is not one of the three. The energy that moves inside the atom is the binding energy, and $\frac{1}{4.4440\times10^{-28}}$ is the wavelength at the ionization threshold, that is $\nu_{\gamma}=4.4443\times10^{-28}$. That number is not $\nu_t^{\prime}$ of the state, because $\nu_t^{\prime}$ is built from the total energy and the total energy carries the rest energy. It is the energy wave number of an energy difference, of the kind read in §*The Uncertainty in Time*, and it is two hundred and seventy times smaller than the momentum wave number of the ground state: the photon that ionizes hydrogen has a wave number far below the inverse radius of the atom it ionizes, which is why the photo-ionization cross-section is so small.
 
-What the ratio buys. Because the ratio is the inverse fine-structure constant divided by $2\pi$, a relativistic correction is smaller than the non-relativistic energy by a factor $\alpha^{2}$. The binding energy itself is $\tfrac12\alpha^{2}m_e=4.4443\times10^{-28}$, and the corrections to it are of order $\alpha^{4}m_e=4.5747\times10^{-32}$, a relative size of $2\alpha^{2}=1.1\times10^{-4}$. The scale $\alpha^{2}m_e=8.8880\times10^{-28}$ is the binding scale and not the size of a correction; confusing the two overstates the corrections by the factor $1/\alpha^{2}=1.9\times10^{4}$. That the corrections sit four powers of $\alpha$ down follows from the same small parameter that makes $\nu_{\Phi}\ll \nu_m$, and it is why the Schrödinger equation with a Coulomb potential works as well as it does.
+What the ratio buys. Because the ratio is the inverse fine-structure constant divided by $2\pi$, a relativistic correction is smaller than the non-relativistic energy by a factor $(2\pi\alpha_u)^{2}$. The binding energy itself is $\tfrac12(2\pi\alpha_u)^{2}m_e=4.4443\times10^{-28}$, and the corrections to it are of order $(2\pi\alpha_u)^{4}m_e=4.5747\times10^{-32}$, a relative size of $2(2\pi\alpha_u)^{2}=1.1\times10^{-4}$. The scale $(2\pi\alpha_u)^{2}m_e=8.8880\times10^{-28}$ is the binding scale and not the size of a correction; confusing the two overstates the corrections by the factor $1/(2\pi\alpha_u)^{2}=1.9\times10^{4}$. That the corrections sit four powers of $2\pi\alpha_u$ down follows from the same small parameter that makes $\nu_{\Phi}\ll \nu_m$, and it is why the Schrödinger equation with a Coulomb potential works as well as it does.
 
 ## The Momentum Wave Number
 
@@ -826,7 +826,7 @@ $$
 
 The three ways of writing the same condition are $p\ll m$, $\nu_{\Phi}\ll \nu_m$ and $\nu_t^{\prime}\simeq \nu_m$. The last is the easiest to apply, since $\nu_t^{\prime}=\gamma \nu_m$ and the criterion is $\gamma\simeq1$.
 
-The hydrogen atom is the case in point. The ratio $a_0\nu_{m_e}=1/(2\pi\alpha)=21.81$ derived in §*The Atomic Comparison* is the criterion satisfied with room to spare, and the room is the inverse fine-structure constant divided by $2\pi$.
+The hydrogen atom is the case in point. The ratio $a_0\nu_{m_e}=1/(4\pi^{2}\alpha_u)=21.81$ derived in §*The Atomic Comparison* is the criterion satisfied with room to spare, and the room is the inverse fine-structure constant divided by $2\pi$.
 
 Light and heavy. At fixed $L$, a light particle has the smaller $\nu_m$ and reaches the relativistic regime first; a heavy particle stays non-relativistic in a smaller box. That is why the electron in a light atom is relativistic to a few parts in $10^{5}$ and the nucleons in the same atom are not.
 
@@ -1053,7 +1053,7 @@ The history is two relations and one measurement. Compton's shift, $\Delta\lambd
 | $2\omega_C=4\pi\nu_m$ | The trembling angular frequency; its amplitude $1/(4\pi\nu_m)$ times it is one |
 | $\lambda_C = \frac{1}{\nu_m}$ | The ordinary Compton wavelength, the shift in Compton scattering |
 | $E_c =\frac{2\pi m^{2}}{e}$ | The pair-creation field, $5.1276\times10^{-44}$ for the electron |
-| $a_0\,\nu_{m_e} = \frac{1}{2\pi\alpha}=21.81$ | The Bohr radius in wave numbers, and the inverse fine-structure constant over $2\pi$ |
+| $a_0\,\nu_{m_e} = \frac{1}{4\pi^{2}\alpha_u}=21.81$ | The Bohr radius in wave numbers, and the inverse fine-structure constant over $2\pi$ |
 | $\nu_T =p_T$ | The thermal wave number, whose cube sets the degeneracy criterion $n/\nu_T^{3}\sim1$ |
 | the identity | An energy, a temperature, a mass and a wave number are one number, because the constants are one |
 | $\Omega = \nu_t^{\prime}-\nu_m$ | The excess wave number; the part of the energy wave number above the mass side, $\Omega=\sqrt{\nu_{\Phi}^{2}+\nu_m^{2}}-\nu_m=\nu_{\Phi}^{2}/2\nu_m-\cdots$ |

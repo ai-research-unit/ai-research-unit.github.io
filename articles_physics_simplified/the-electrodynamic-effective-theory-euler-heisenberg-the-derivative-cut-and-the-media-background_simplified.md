@@ -13,7 +13,7 @@ $$
 \qquad
 F=\tfrac12\bigl(\vec B^{2}-\vec E^{2}\bigr),\quad G=\vec E\cdot\vec B,
 \qquad
-B_{\mathrm c}=\frac{m^{2}}{ϙ}=5.12\times10^{-44}
+B_{\mathrm c}=\frac{m^{2}}{e/(2\pi)}=5.12\times10^{-44}
 \;}
 $$
 
@@ -106,6 +106,6 @@ Below the electron mass the category is Maxwell plus $\frac{2(2\pi\alpha_u)^{2}}
 
 ## What This Simplification Omits
 
-- The conventions preamble (metric with four $+1$, weight $\varepsilon=(1,-1,-1,-1)$, $ϙ^{2}/(4\pi)=2\pi\alpha_u$, the angle $2\pi S$, background fields and the determinant's logarithm), the checks list, the summary, the notation table and the further reading.
+- The conventions preamble (metric with four $+1$, weight $\varepsilon=(1,-1,-1,-1)$, $e^{2}=\alpha_u=1/861.023$, the angle $2\pi S$, background fields and the determinant's logarithm), the checks list, the summary, the notation table and the further reading.
 
 Kept: the cut's counting and the operator table, the species weighting and the muon's $5.5\times10^{-10}$; the Euler–Heisenberg display in both forms, the proper-time formula, the $2/m^{6}$ integral and the $4:7$ trace origin with the scalar quarter; the prefactor and Planck-unit magnitudes; the completeness argument; the dictionary's three entries and the no-charge-shift point; the $D_i$, $H_i$ relations, the birefringence $1.55\times10^{-4}$ and $8\times10^{-24}$ numbers, and the critical field with its cyclotron-energy reading and boundary.

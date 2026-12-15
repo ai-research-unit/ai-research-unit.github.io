@@ -235,7 +235,7 @@ R = r^2 = \left(\frac{\alpha\beta - 1}{\alpha\beta + 1}\right)^2,
 T = 1 - R = \frac{4\alpha\beta}{(\alpha\beta + 1)^2}\;}.
 $$
 
-The current of the reduced equation is $j^x \propto \mathrm{Re}(\tilde{Ξ}_{1}^*\tilde{Ξ}_{2})$, so the incident flux is $2\alpha$, the reflected flux $2\alpha r^2$ and the transmitted flux $2t^2/\beta$. The matching conditions make current conservation an identity,
+The current of the reduced equation is $j_x \propto \mathrm{Re}(\tilde{Ξ}_{1}^*\tilde{Ξ}_{2})$, so the incident flux is $2\alpha$, the reflected flux $2\alpha r^2$ and the transmitted flux $2t^2/\beta$. The matching conditions make current conservation an identity,
 
 $$
 2\alpha\left(1 - r^2\right) = \frac{2}{\beta}\,t^2 ,

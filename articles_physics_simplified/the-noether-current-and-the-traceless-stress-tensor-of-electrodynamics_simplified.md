@@ -3,7 +3,7 @@
 ----> <a href="../articles_physics/the-noether-current-and-the-traceless-stress-tensor-of-electrodynamics.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** The phase current is $J_{\imath}=-\partial\mathcal L_{\mathrm{em}}/\partial A_{\imath}=2\piϙ\sum_f\bar\psi_f\mathbf{g}_{\imath} Q_f\psi_f$ and is Maxwell's source, conserved by the second Noether theorem; the canonical translation current is neither symmetric nor gauge invariant, and one Belinfante superpotential fixes both without changing the charges; the improved Maxwell tensor $F_{\imath\alpha}F_{\jmath\alpha}-\tfrac14\delta_{\imath\jmath}F^{2}$ is symmetric, gauge invariant and exactly traceless, the fermion's trace is $m_f\bar\psi_f\psi_f$, and the quantum trace is the beta function.
+**Claim.** The phase current is $J_{\imath}=-\partial\mathcal L_{\mathrm{em}}/\partial A_{\imath}=2\pi e\sum_f\bar\psi_f\mathbf{g}_{\imath} Q_f\psi_f$ and is Maxwell's source, conserved by the second Noether theorem; the canonical translation current is neither symmetric nor gauge invariant, and one Belinfante superpotential fixes both without changing the charges; the improved Maxwell tensor $F_{\imath\alpha}F_{\jmath\alpha}-\tfrac14\delta_{\imath\jmath}F^{2}$ is symmetric, gauge invariant and exactly traceless, the fermion's trace is $m_f\bar\psi_f\psi_f$, and the quantum trace is the beta function.
 
 ## The Load-Bearing Ideas
 
@@ -11,9 +11,9 @@
 
 The density is invariant under the global phase; the Noether current through the connection is
 $$
-J_{\imath}=-\frac{\partial\mathcal L_{\mathrm{em}}}{\partial A_{\imath}}=2\piϙ\sum_f\bar\psi_f\mathbf{g}_{\imath} Q_f\psi_f,
+J_{\imath}=-\frac{\partial\mathcal L_{\mathrm{em}}}{\partial A_{\imath}}=2\pi e\sum_f\bar\psi_f\mathbf{g}_{\imath} Q_f\psi_f,
 $$
-because $A_{\imath}$ appears only through $D_{\imath}=\partial_{\imath}+2\pi iϙQA_{\imath}$, and the $i$ of the kinetic term cancels the $i$ inside the derivative; a charged scalar adds its own term. The sign is worth reading twice: the derivative is minus the density's derivative with respect to the connection, so the current is the object the connection couples to rather than an independent quantity. It is the source, $\partial_{\jmath} F_{\jmath\imath}=J_{\imath}$: the theorem's current is exactly Maxwell's right-hand side, not a different object that happens to be conserved. That equality is what it means for the gauge field to couple to the Noether current of the symmetry the gauge field exists to make local. Conservation has two proofs: the divergence of the field equation gives $\partial_{\imath} J_{\imath}=\partial_{\imath}\partial_{\jmath} F_{\jmath\imath}=0$, since $\partial\partial$ is symmetric and $F$ antisymmetric; and the second Noether theorem gives the off-shell identity $\partial_{\imath}(\partial\mathcal L/\partial A_{\imath})\equiv0$, because the local phase is a redundancy — conservation follows from gauge invariance, not from the equation. The total charge $\int\mathrm d^{3}r\,J_0$ has density $J_0=2\piϙ\sum_f\psi_f^{\dagger}Q_f\psi_f$, with $ϙ=-e$ for the electron, the sign that makes the electron's charge negative and the proton's positive.
+because $A_{\imath}$ appears only through $D_{\imath}=\partial_{\imath}+2\pi ieQA_{\imath}$, and the $i$ of the kinetic term cancels the $i$ inside the derivative; a charged scalar adds its own term. The sign is worth reading twice: the derivative is minus the density's derivative with respect to the connection, so the current is the object the connection couples to rather than an independent quantity. It is the source, $\partial_{\jmath} F_{\jmath\imath}=J_{\imath}$: the theorem's current is exactly Maxwell's right-hand side, not a different object that happens to be conserved. That equality is what it means for the gauge field to couple to the Noether current of the symmetry the gauge field exists to make local. Conservation has two proofs: the divergence of the field equation gives $\partial_{\imath} J_{\imath}=\partial_{\imath}\partial_{\jmath} F_{\jmath\imath}=0$, since $\partial\partial$ is symmetric and $F$ antisymmetric; and the second Noether theorem gives the off-shell identity $\partial_{\imath}(\partial\mathcal L/\partial A_{\imath})\equiv0$, because the local phase is a redundancy — conservation follows from gauge invariance, not from the equation. The total charge $\int\mathrm d^{3}r\,J_0$ has density $J_0=2\pi e\sum_f\psi_f^{\dagger}Q_f\psi_f$, with the electron is $Q=-1$, the sign that makes the electron's charge negative and the proton's positive.
 
 ### 2. The canonical tensor and its two defects
 
@@ -43,9 +43,9 @@ T_{\imath\imath}=F_{\imath\alpha}F_{\imath\alpha}-\tfrac14\cdot4\,F^{2}=F^{2}-F^
 $$
 The vanishing is exact, from the dimension and the $\tfrac14$ that makes the energy positive: the coefficient that gives a positive energy and the coefficient that makes the trace vanish are the same coefficient, so the two facts are one fact. For a free Dirac field it is $m_f\bar\psi_f\psi_f$: the mass is the only dimensionful parameter, and the trace is its response to a rescaling; a massless fermion is traceless classically, and the trace reappears at one loop as the anomaly. With the vacuum-polarisation coefficient,
 $$
-\langle T_{\imath\imath}\rangle=\frac{\beta(ϙ)}{2ϙ}F^{2},\qquad \beta(ϙ)=\frac{ϙ^{3}}{12\pi^{2}}\ \text{per species},
+\langle T_{\imath\imath}\rangle=\frac{\beta(e)}{2e}F^{2},\qquad \beta(e)=\frac{2e^{3}}{3}\ \text{per species},
 $$
-the coefficient is $ϙ^{2}/(24\pi^{2})=\alpha/(6\pi)$ per species, weighted by $Q_f^{2}$ and summed — the same coefficient the running carries, read in the trace channel: a running coupling means a nonzero trace. The two channels must agree because the trace is the response to a change of scale and the running coupling is the statement of how the theory changes under a change of scale; a theory whose coupling does not run, the free Maxwell field, has no trace. The agreement is a consistency condition and not a coincidence, and it is checked by computing both.
+the coefficient is $e^{2}/3=\alpha_u/3$ per species, weighted by $Q_f^{2}$ and summed — the same coefficient the running carries, read in the trace channel: a running coupling means a nonzero trace. The two channels must agree because the trace is the response to a change of scale and the running coupling is the statement of how the theory changes under a change of scale; a theory whose coupling does not run, the free Maxwell field, has no trace. The agreement is a consistency condition and not a coincidence, and it is checked by computing both.
 
 ### 5. The matter's stress and the balance
 
@@ -78,4 +78,4 @@ The phase current is Maxwell's source and is conserved identically, while one Be
 
 - The fuller derivations, the second-Noether discussion, the component checks, the conformal case, the fluid and Frenkel detail, the fourteen checks, the notation summary, the summary, and the further reading.
 
-Kept: the phase current with its source and two conservation proofs; the canonical tensor, its defects and the single-defect identity; the improvement and the component table; the trace zero from $\delta_{\imath\imath}=4$; the Dirac trace and the quantum beta with $\alpha/(6\pi)$ per species; and the matter balance.
+Kept: the phase current with its source and two conservation proofs; the canonical tensor, its defects and the single-defect identity; the improvement and the component table; the trace zero from $\delta_{\imath\imath}=4$; the Dirac trace and the quantum beta with $e^{2}/3=\alpha_u/3$ per species; and the matter balance.

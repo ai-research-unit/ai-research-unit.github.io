@@ -13,25 +13,25 @@ The material is standard theory written in the corpus's language: no number in i
 
 ### 1. The count, and why three and not more
 
-Four self-energy functions, each with a value and a slope at zero momentum, give eight numbers; electromagnetic local invariance sets two of the values to zero; and the three measured inputs $\alpha$ (the fine-structure constant), $G_F$ (the Fermi constant) and $M_Z$ (the neutral boson mass) absorb three more.
+Four self-energy functions, each with a value and a slope at zero momentum, give eight numbers; electromagnetic local invariance sets two of the values to zero; and the three measured inputs $2\pi\alpha_u$ (the fine-structure constant), $G_F$ (the Fermi constant) and $M_Z$ (the neutral boson mass) absorb three more.
 
 | Step | Removed | Reason |
 |---|---|---|
 | four functions, value and slope | $8$ remain | definition |
 | $\Pi_{\gamma\gamma}(0)=0$ and $\Pi_{Z\gamma}(0)=0$ | $6$ remain | electromagnetic local invariance |
-| $\alpha$, $G_F$, $M_Z$ as inputs | $3$ remain | they fix three normalisations |
+| $\alpha_u$, $G_F$, $M_Z$ as inputs | $3$ remain | they fix three normalisations |
 | the survivors | $S$, $T$, $U$ | by definition |
 
-The three inputs are measurements of three combinations of the same eight numbers — $\alpha$ the residue of the photon propagator, $G_F$ the charged-current normalisation at zero momentum transfer, $M_Z$ the position of the neutral pole — so which input removes which number depends on the basis, but the dimension of what is left is invariant. What the inputs cannot fix is the *relative* normalisation of the charged and neutral sectors, which is the combination in $T$; the derivatives supply two more. $\Pi_{WW}$ enters with both value and slope, the value in $T$ and the slope in $U$, and the $W$ enters two parameters while the $Z$ enters three because the $Z$ mixes with the photon and the $W$ does not.
+The three inputs are measurements of three combinations of the same eight numbers — $2\pi\alpha_u$ the residue of the photon propagator, $G_F$ the charged-current normalisation at zero momentum transfer, $M_Z$ the position of the neutral pole — so which input removes which number depends on the basis, but the dimension of what is left is invariant. What the inputs cannot fix is the *relative* normalisation of the charged and neutral sectors, which is the combination in $T$; the derivatives supply two more. $\Pi_{WW}$ enters with both value and slope, the value in $T$ and the slope in $U$, and the $W$ enters two parameters while the $Z$ enters three because the $Z$ mixes with the photon and the $W$ does not.
 
 ### 2. The definitions
 
 $$
-S=\frac{4s_W^2c_W^2}{\alpha}\Bigl[\Pi'_{ZZ}(0)-\frac{c_W^2-s_W^2}{s_Wc_W}\Pi'_{Z\gamma}(0)-\Pi'_{\gamma\gamma}(0)\Bigr],
+S=\frac{4s_W^2c_W^2}{2\pi\alpha_u}\Bigl[\Pi'_{ZZ}(0)-\frac{c_W^2-s_W^2}{s_Wc_W}\Pi'_{Z\gamma}(0)-\Pi'_{\gamma\gamma}(0)\Bigr],
 $$
 
 $$
-T=\frac{1}{\alpha}\Bigl[\frac{\Pi_{WW}(0)}{M_W^2}-\frac{\Pi_{ZZ}(0)}{M_Z^2}\Bigr],\qquad U=\frac{4s_W^2}{\alpha}\Bigl[\Pi'_{WW}(0)-c_W^2\Pi'_{ZZ}(0)-2s_Wc_W\Pi'_{Z\gamma}(0)-s_W^2\Pi'_{\gamma\gamma}(0)\Bigr],
+T=\frac{1}{2\pi\alpha_u}\Bigl[\frac{\Pi_{WW}(0)}{M_W^2}-\frac{\Pi_{ZZ}(0)}{M_Z^2}\Bigr],\qquad U=\frac{4s_W^2}{2\pi\alpha_u}\Bigl[\Pi'_{WW}(0)-c_W^2\Pi'_{ZZ}(0)-2s_Wc_W\Pi'_{Z\gamma}(0)-s_W^2\Pi'_{\gamma\gamma}(0)\Bigr],
 $$
 
 with $\Pi_{VV'}(q^2)$ the transverse part of the self-energy, the prime a derivative in $q^2$, and $s_W$, $c_W$ the sine and cosine of the Weinberg angle. All three are shifts, defined with a reference Standard Model of some reference top and Higgs mass subtracted. The transverse part is the only physical one: the longitudinal projector never contributes to a physical amplitude, since a conserved external current annihilates it — "the photon self-energy is transverse" and "the longitudinal projector is invisible to a conserved current" are the same statement, and both are the Ward identity. The two values that vanish do so because a massless photon cannot mix with anything at zero momentum, since a mixing would give it a mass; the two that do not are the masses themselves, $\Pi_{ZZ}(0)=M_Z^2$ and $\Pi_{WW}(0)=M_W^2$. The truncation to value and first derivative is the definition of "oblique": the new physics is assumed heavy compared with $M_Z$, so its contribution is a low-order polynomial in $q^2/M^2$.
@@ -40,7 +40,7 @@ with $\Pi_{VV'}(q^2)$ the transverse part of the self-energy, the prime a deriva
 
 A custodial-respecting sector has the same two-point function in the charged direction and in the neutral direction of the same isospin multiplet, $\Pi_{WW}(q^2)=\Pi_{W_3W_3}(q^2)$ for all $q^2$; at $q^2=0$ this reads $\Pi_{WW}(0)=c_W^2\Pi_{ZZ}(0)$, which is $M_W^2=M_Z^2c_W^2$ — one relation, evaluated and differentiated, produces the zeros of $T$ and $U$.
 
-- $T$ measures the relation at $q^2=0$: the two masses not being in the custodial ratio — it is the $\rho$ parameter written as a deviation, and at leading order $\alpha T=M_W^2/(M_Z^2c_W^2)-1=\rho-1$, so for the measured $T=0.05$, $\rho-1=3.6\times10^{-4}$, the custodial relation holding to four parts in ten thousand.
+- $T$ measures the relation at $q^2=0$: the two masses not being in the custodial ratio — it is the $\rho$ parameter written as a deviation, and at leading order $(2\pi\alpha_u)T=M_W^2/(M_Z^2c_W^2)-1=\rho-1$, so for the measured $T=0.05$, $\rho-1=3.6\times10^{-4}$, the custodial relation holding to four parts in ten thousand.
 - $U$ measures the relation in its $q^2$ derivative: the two slopes not being in the custodial ratio; for a heavy sector it is suppressed relative to $S$ by $M_Z^2/M^2$.
 - $S$ measures neither: it is the overall size of the isospin-breaking sector the relation does not constrain — not the $W_3$–$B$ function alone, since in the definition it appears with coefficient $-(c_W^2-s_W^2)/(s_Wc_W)$ against $\Pi'_{Z\gamma}$ and $-1$ against $\Pi'_{\gamma\gamma}$, so a sector whose $\Pi_{3Y}$ vanishes still contributes.
 
@@ -74,8 +74,8 @@ The multiplet structure behind the custodial relation is the display of the comp
 
 ## Five-Sentence Summary
 
-1. Four self-energy functions with value and slope give eight numbers, two values vanish by electromagnetic local invariance, and three are absorbed by $\alpha$, $G_F$ and $M_Z$, leaving the three-dimensional space of $S$, $T$ and $U$ — a count, not a convention.
-2. $T$ is the value mismatch of the custodial relation and equals $\rho-1$ over $\alpha$, $U$ is the slope mismatch, suppressed by $M_Z^2/M^2$, and $S$ is the overall size of isospin breaking not constrained by that relation.
+1. Four self-energy functions with value and slope give eight numbers, two values vanish by electromagnetic local invariance, and three are absorbed by $\alpha_u$, $G_F$ and $M_Z$, leaving the three-dimensional space of $S$, $T$ and $U$ — a count, not a convention.
+2. $T$ is the value mismatch of the custodial relation and equals $\rho-1$ over $2\pi\alpha_u$, $U$ is the slope mismatch, suppressed by $M_Z^2/M^2$, and $S$ is the overall size of isospin breaking not constrained by that relation.
 3. The measured values are $S=0.00\pm0.07$, $T=0.05\pm0.06$, $U=0.02\pm0.06$, with $S$–$T$ correlation near $+0.9$, so $S-1.2T$ is measured to $\pm0.020$ and $S+0.84T$ only to $\pm0.090$.
 4. The Higgs slope $dS/d\ln M_H=1/(6\pi)=0.053$ produced a 95 per cent upper bound of $5.2241\times10^{-18}$, and the Higgs was found at $4.0876\times10^{-18}$.
 5. The parameters see only oblique new physics — not $Z'$ couplings, leptoquark flavour, light states, Higgs-only sectors or broad resonances — and the framework names the carriers whose symmetry failure they measure without computing any number.
@@ -88,4 +88,4 @@ Three parameters exist because eight self-energy numbers minus two Ward identiti
 
 - The summary, notation table, further reading, the self-energy projector algebra in full, the section "The Custodial Limit as the Zero of Two Parameters" beyond its results, "What a Heavy Sector Would Shift", and the scheme section.
 
-Kept: the claim; the standard-theory standing; the $8-2-3=3$ count with the full four-step table; the three input identifications; the relative-normalisation argument; the $W$-versus-$Z$ remark; all three definitions with $\Pi'$ notation; the shift convention and reference masses; the transverse/Ward statement; the two vanishing values and the two mass values; the truncation as the definition of oblique; the custodial relation $\Pi_{WW}=\Pi_{W_3W_3}$ and $M_W^2=M_Z^2c_W^2$; the three bullets with $\alpha T=\rho-1$, $3.6\times10^{-4}$, the suppression, and the $-(c_W^2-s_W^2)/(s_Wc_W)$ coefficient; the measured values with the $4.0876\times10^{-18}$ reference; the $N_c/(6\pi)$ comparison; the $+0.9$ correlation with $\pm0.020$, $\pm0.090$ and the factor of four and a half; the heavy-doublet axis; the twenty-observable list and the residual argument; $1/(6\pi)=0.053$ with $0.037$ and $0.11$; the $2.9328\times10^{-18}$ central value and $5.2241\times10^{-18}$ bound; the found mass and the three assumptions; the allowed-region statement; the $1/(6\pi)$ versus $N_c/(6\pi)$ warning; the full five-row blindness table in prose; and the framework's carrier reading with the three zero statements.
+Kept: the claim; the standard-theory standing; the $8-2-3=3$ count with the full four-step table; the three input identifications; the relative-normalisation argument; the $W$-versus-$Z$ remark; all three definitions with $\Pi'$ notation; the shift convention and reference masses; the transverse/Ward statement; the two vanishing values and the two mass values; the truncation as the definition of oblique; the custodial relation $\Pi_{WW}=\Pi_{W_3W_3}$ and $M_W^2=M_Z^2c_W^2$; the three bullets with $(2\pi\alpha_u)T=\rho-1$, $3.6\times10^{-4}$, the suppression, and the $-(c_W^2-s_W^2)/(s_Wc_W)$ coefficient; the measured values with the $4.0876\times10^{-18}$ reference; the $N_c/(6\pi)$ comparison; the $+0.9$ correlation with $\pm0.020$, $\pm0.090$ and the factor of four and a half; the heavy-doublet axis; the twenty-observable list and the residual argument; $1/(6\pi)=0.053$ with $0.037$ and $0.11$; the $2.9328\times10^{-18}$ central value and $5.2241\times10^{-18}$ bound; the found mass and the three assumptions; the allowed-region statement; the $1/(6\pi)$ versus $N_c/(6\pi)$ warning; the full five-row blindness table in prose; and the framework's carrier reading with the three zero statements.

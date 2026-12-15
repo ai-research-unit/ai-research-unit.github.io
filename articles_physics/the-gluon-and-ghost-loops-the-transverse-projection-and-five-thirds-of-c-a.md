@@ -13,7 +13,7 @@
 
 ## The Three Diagrams and Their Numerators
 
-**The vertices.** Three-gluon: $-gf_{abc}\left[(g^{-1})_{\mu\nu}(p-q)_{\rho}+(g^{-1})_{\nu\rho}(q-r)_{\mu}+(g^{-1})_{\rho\mu}(r-p)_{\nu}\right]$. Seagull: $-ig^{2}\left[f^{abe}f^{cde}((g^{-1})_{\mu\rho}(g^{-1})_{\nu\sigma}-(g^{-1})_{\mu\sigma}(g^{-1})_{\nu\rho})+\text{two permutations}\right]$. Ghost-gluon: $gf_{abc}k_{\mu}$, one momentum rather than two. Gluon propagator $-ig_{\mu\nu}/k^{2}$ in Feynman gauge; ghost propagator $i/k^{2}$; closed ghost loop $-1$; $f_{acd}f_{bcd}=C_A\delta_{ab}$.
+**The vertices.** Three-gluon: $-gf_{abc}\left[(g^{-1})_{\mu\nu}(p-q)_{\rho}+(g^{-1})_{\nu\rho}(q-r)_{\mu}+(g^{-1})_{\rho\mu}(r-p)_{\nu}\right]$. Seagull: $-ig^{2}\left[f_{abe}f_{cde}((g^{-1})_{\mu\rho}(g^{-1})_{\nu\sigma}-(g^{-1})_{\mu\sigma}(g^{-1})_{\nu\rho})+\text{two permutations}\right]$. Ghost-gluon: $gf_{abc}k_{\mu}$, one momentum rather than two. Gluon propagator $-ig_{\mu\nu}/k^{2}$ in Feynman gauge; ghost propagator $i/k^{2}$; closed ghost loop $-1$; $f_{acd}f_{bcd}=C_A\delta_{ab}$.
 
 **What each becomes after the shift.** Write $k=\ell-xq$ and $\Delta=x(1-x)q^{2}$ as in [the fermion article](the-fermion-loop-a-dirac-trace-one-parameter-integral-and-the-four-thirds.html). The three numerators reduce to
 

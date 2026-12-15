@@ -43,7 +43,7 @@ $$
 =\frac{e^2}{3}\left(19+22s^2\right),
 $$
 
-since $g_{\mathrm Y}^2=e^2/c^2$ and $g^2=e^2/s^2$: $2s^2c^2[\frac{41}{6}e^2/c^2+\frac{19}{6}e^2/s^2]=\frac{e^2}{3}[41s^2+19c^2]=\frac{e^2}{3}(19+22s^2)$. Converting $e^2=4\pi\alpha$ yields $\dot s^2=\alpha(19+22s^2)/(12\pi)$.
+since $g_{\mathrm Y}^2=e^2/c^2$ and $g^2=e^2/s^2$: $2s^2c^2[\frac{41}{6}e^2/c^2+\frac{19}{6}e^2/s^2]=\frac{e^2}{3}[41s^2+19c^2]=\frac{e^2}{3}(19+22s^2)$. Converting $e^{2}=8\pi^{2}\alpha_u=4\pi(2\pi\alpha_u)$ yields $\dot s^{2}=\alpha_u(19+22s^{2})/6$.
 
 Because the right-hand side is positive, $s^2$ increases logarithmically with $\mu$. If one instead uses the GUT-normalized coupling $g_1=\sqrt{5/3}\,g_{\mathrm Y}$, the coefficients become $\frac{41}{10}$ and $-\frac{19}{6}$; the physical running of $s^2$ is unchanged.
 
@@ -74,7 +74,7 @@ The conventions are those fixed at the head of the category: the gauge group is 
 
 **Step 3.** Using $16\pi^2\dot g_{\mathrm Y}/g_{\mathrm Y}=\frac{41}{6}g_{\mathrm Y}^2$ and $16\pi^2\dot g/g=-\frac{19}{6}g^2$ gives
 
-**Step 4.** since $g_{\mathrm Y}^2=e^2/c^2$ and $g^2=e^2/s^2$: $2s^2c^2[\frac{41}{6}e^2/c^2+\frac{19}{6}e^2/s^2]=\frac{e^2}{3}[41s^2+19c^2]=\frac{e^2}{3}(19+22s^2)$. Converting $e^2=4\pi\alpha$ yields $\dot s^2=\alpha(19+22s^2)/(12\pi)$.
+**Step 4.** since $g_{\mathrm Y}^2=e^2/c^2$ and $g^2=e^2/s^2$: $2s^2c^2[\frac{41}{6}e^2/c^2+\frac{19}{6}e^2/s^2]=\frac{e^2}{3}[41s^2+19c^2]=\frac{e^2}{3}(19+22s^2)$. Converting $e^{2}=8\pi^{2}\alpha_u=4\pi(2\pi\alpha_u)$ yields $\dot s^{2}=\alpha_u(19+22s^{2})/6$.
 
 **What the derivation fixes.** It fixes the coefficient structure, the signs and the counting of rows. It does not fix the numerical values of the seventeen parameters; those are inputs of the model, and the separate parameter articles record their measured values and scheme dependence. The derivation also does not introduce any colour-charged object: the deleted gluon fields, QCD vertex and $\theta_{\mathrm{QCD}}$ term are absent throughout, and the word colour in this article always means the multiplicity factor three.
 
@@ -149,7 +149,7 @@ The parent Standard Model Lagrangian remains intact. This category deletes the g
 ## Checks
 
 1. $\dot g<0$ and $\dot g_{\mathrm Y}>0$ at one loop; hence $\dot s^2>0$.
-2. $\dot s^2=\alpha(19+22s^2)/(12\pi)$ with $e=g s=g_{\mathrm Y}c$.
+2. $\dot s^{2}=\alpha_u(19+22s^{2})/6$ with $e=g s=g_{\mathrm Y}c$ and $e^{2}=8\pi^{2}\alpha_u$.
 3. In GUT-normalized $g_1$, the coefficients are $\frac{41}{10}$ and $-\frac{19}{6}$; physical running unchanged.
 4. $\sin^2\theta_W(M_Z)\approx0.23122$ in $\overline{\mathrm{MS}}$; on-shell value $\approx0.223$.
 5. No colour coupling or colour threshold contributes.

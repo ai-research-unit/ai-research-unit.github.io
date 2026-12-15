@@ -39,7 +39,7 @@ measurement's. The coefficient's business is the *relation* between the values a
 itself.
 
 **Standing.** The conventions are those of *Algebra and Element Conventions* and *Frame and Metric Conventions*: the
-metric carries four $+1$, the weight is $\varepsilon=(1,-1,-1,-1)$, the charge is $ϙ$ with $ϙ^{2}/(4\pi)=2\pi\alpha_u$, and
+metric carries four $+1$, the weight is $\varepsilon=(1,-1,-1,-1)$, the charge is $e$ with $e^{2}=\alpha_u=1/861.023$ (unrationalized: Coulomb potential $e/r$, force $e_1e_2/r^{2}$), and
 $h$ enters only through the angle $\theta=2\pi S$.
 
 ## The Input
@@ -58,7 +58,7 @@ number. The category has no second charge to fix, and the one charge's value is 
 ignorance.
 
 **What one number replaces.** A reader may ask how a single number can carry the electron's coupling, the proton's and
-the muon's. It does not carry them separately: the charge matrix multiplies the one $ϙ$ by each species'
+the muon's. It does not carry them separately: the charge matrix multiplies the one $e$ by each species'
 eigenvalue, so the electron's $-1$, the up quark's $+\tfrac23$ and the down quark's $-\tfrac13$ are ratios fixed by the
 matrix, and only the overall scale is measured. The input is one number because the content is one abelian generator;
 a second generator would need a second input, and the projection deletes it.
@@ -109,7 +109,7 @@ formula is accurate to the per-mille level over the range.
 **The steps as fractions.** The shift is conventionally divided into three pieces, and the arithmetic is worth writing
 because it is the article's one worked number:
 
-| source | $\Delta2\pi\alpha_u$ | contribution to $\alpha_u^{-1}$ |
+| source | $\Delta(2\pi\alpha_u)$ | contribution to $\alpha_u^{-1}$ |
 |---|---|---|
 | leptons | $0.03142$ | $4.31$ |
 | hadrons | $0.02766$ | $3.79$ |
@@ -172,7 +172,7 @@ non-logarithmic part the estimate omits.
 **Where the logarithm comes from.** The Uehling potential's correction is a Fourier transform whose argument is
 $m_er$; the atomic wavefunction samples $r\sim1/(2\pi\alpha_u m_e)$, so the logarithm is $\ln(1/(2\pi\alpha_u))$ up to the
 $\pi$ inside the coupling's definition. The $\pi$ in $\ln\frac{1}{\pi2\pi\alpha_u}$ is the convention's: $\pi2\pi\alpha_u$ is the
-squared coupling in the normalisation where the Coulomb potential carries $ϙ^{2}/(4\pi r)$, and the logarithm measures
+squared coupling in the normalisation where the Coulomb potential carries $e^{2}/r$, and the logarithm measures
 the ratio of the electron's Compton wavelength to the Bohr radius.
 
 **Why the estimate is the coefficient's.** The logarithm is $\ln(m_e/\mu)$ with $\mu$ the atomic scale, so the
@@ -280,13 +280,13 @@ the two.
 
 | symbol | meaning |
 |---|---|
-| $2\pi\alpha_u$ | $ϙ^{2}/(4\pi)$, the fine-structure constant |
+| $2\pi\alpha_u$ | the rationalized fine-structure constant, $2\pi e^{2}$ |
 | $2\pi\alpha_u(0)$ | the value at zero momentum, the input |
 | $2\pi\alpha_u(m_Z)$ | the value at the $Z$ scale, the prediction |
 | $a_e$ | $(g-2)/2$ of the electron |
 | $\Delta E_{2S-2P}$ | the Lamb splitting |
 | $m_Z$ | the $Z$ boson's mass, the high scale |
-| $\Delta2\pi\alpha_u$ | a species' fractional contribution to the shift |
+| $\Delta(2\pi\alpha_u)$ | a species' fractional contribution to the shift |
 | $\beta(2\pi\alpha_u)$ | the one-loop beta function |
 
 ## Further Reading

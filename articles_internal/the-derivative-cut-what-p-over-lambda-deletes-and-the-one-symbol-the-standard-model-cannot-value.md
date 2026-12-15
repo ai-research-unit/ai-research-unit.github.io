@@ -279,7 +279,7 @@ parameters. It is absent. Look for it in the fifty-three vertices. It is absent.
 for the cut.
 
 **The comparison with the other coordinates.** Five of the six coordinates print a theory-side value: $\alpha_s$,
-$\alpha$, $Z\alpha$, $N=3$, and the loop weight $\alpha_s/\pi$. The sixth, $p/\Lambda$, prints a symbol. That is the
+$2\pi\alpha_u$, $2\pi Z\alpha_u$, $N=3$, and the loop weight $\alpha_s/\pi$. The sixth, $p/\Lambda$, prints a symbol. That is the
 one structural asymmetry of the table.
 
 ### 5.2 What the blank costs

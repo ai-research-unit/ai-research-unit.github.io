@@ -18,7 +18,7 @@ with $\mathcal{V}$ a function of the boost, of the rotor and of the fixed direct
 
 In the Klein–Gordon and Proca families the limit is the deletion of one term — the scale's kinetic term — and the deletion changes one Euler–Lagrange equation and leaves the other. **In this family no such term exists**, so the limit cannot be a deletion, and the variational statement of it must be something else. What it is: the action's constraint structure.
 
-Every velocity enters linearly, so $\mathcal{L}=A_x(q)\dot q^{x}-U(q)$ with the eight coordinates $q=(\varrho,\theta_{\mathrm{pha}},\theta_{\mathrm{rap}},\text{two angles of }\vec u_{\mathrm b},\text{three of }\tilde u_{\mathrm r})$. The eight momenta are the components of $A$, so three of them vanish identically and the Hessian vanishes identically: no velocity is recoverable from a momentum. The Euler–Lagrange equations are $\Omega_{xy}\dot q^{y}=\partial_x U$ with $\Omega=\mathrm{d}A$, a closed and degenerate two-form.
+Every velocity enters linearly, so $\mathcal{L}=A_x(q)\dot q_{x}-U(q)$ with the eight coordinates $q=(\varrho,\theta_{\mathrm{pha}},\theta_{\mathrm{rap}},\text{two angles of }\vec u_{\mathrm b},\text{three of }\tilde u_{\mathrm r})$. The eight momenta are the components of $A$, so three of them vanish identically and the Hessian vanishes identically: no velocity is recoverable from a momentum. The Euler–Lagrange equations are $\Omega_{xy}\dot q_{y}=\partial_x U$ with $\Omega=\mathrm{d}A$, a closed and degenerate two-form.
 
 The vanishing momenta are the primary constraints, and their equations are the algebraic conditions — the mass shell and the polarisation of the frame. The flow $\Omega\dot q=\mathrm{d}U$ is first order in the coordinates and it transports the density, the velocity and the spin. The limit is therefore the split of one first-order system into constraints and flow, and the parameter $\epsilon$ is what separates them.
 
@@ -55,7 +55,7 @@ $$
 
 Three momenta vanish and the Hessian vanishes for all eight. The first statement is the constraint content; the second is why the equations are first order in the coordinates and not in their rates.
 
-$\Omega_{xy}\dot q^{y}=\partial_x U$ with $\Omega=\mathrm{d}A$ closed because $\mathrm{d}^{2}=0$ and degenerate for the same reason the Hessian is. Eight first-order equations, and the parent prints three of them at once.
+$\Omega_{xy}\dot q_{y}=\partial_x U$ with $\Omega=\mathrm{d}A$ closed because $\mathrm{d}^{2}=0$ and degenerate for the same reason the Hessian is. Eight first-order equations, and the parent prints three of them at once.
 
 The parent pairs with $\mathrm{Sc}(\cdot^{*}\cdot)$, and the two chiral densities carry $\tilde\nabla_\Phi$ and $(\tilde\nabla_\Phi)^{\natural}$ so that their sum is real. The limit's action keeps the density and the phase gradients and drops the block that carries the spin's second derivatives. Each kept term is real, and the deletion removes real terms, so the pair is untouched.
 
@@ -92,10 +92,10 @@ The flow is first order and it carries the density, the velocity and the spin, b
 The products of two flow equations are what the iteration produces, and they are the amplitude's curvature combined with the frame's. **A variational principle on a first-order action cannot produce a second-derivative term**, and that is the structural reason this family has no quantum potential of the Klein–Gordon type.
 
 ## The Variation: The Momenta and the Flow
-The action is $\int\mathrm{d}t'\,\bigl\{A_x(q)\dot q^{x}-U(q)\bigr\}$ with $A$ the one-form of the previous section. Varying it gives
+The action is $\int\mathrm{d}t'\,\bigl\{A_x(q)\dot q_{x}-U(q)\bigr\}$ with $A$ the one-form of the previous section. Varying it gives
 
 $$
-\delta S=\int\mathrm{d}t'\;\Bigl[\bigl(A_x\dot q^{x}-U\bigr)_{,y}\delta q^{y}-\frac{\mathrm{d}}{\mathrm{d}t'}\bigl(A_y\delta q^{y}\bigr)\Bigr],
+\delta S=\int\mathrm{d}t'\;\Bigl[\bigl(A_x\dot q_{x}-U\bigr)_{,y}\delta q_{y}-\frac{\mathrm{d}}{\mathrm{d}t'}\bigl(A_y\delta q_{y}\bigr)\Bigr],
 $$
 
 and the second term is a total derivative, so it contributes a boundary term at the endpoints and nothing else. Setting the first bracket to zero and using $\Omega=\mathrm{d}A$ gives
@@ -103,12 +103,12 @@ and the second term is a total derivative, so it contributes a boundary term at 
 $$
 p_y=A_y(q),
 \qquad
-\Omega_{yx}\dot q^{x}=\partial_y U ,
+\Omega_{yx}\dot q_{x}=\partial_y U ,
 $$
 
 which are the momenta and the eight first-order equations of the previous section. The two displays of the parent's are read here as one variation, and the reading is exact.
 
-The action is linear in every rate, so $\partial^{2}S/\partial\dot q^{x}\partial\dot q^{y}=0$ identically and the Legendre transform is not invertible. That is the same fact as the vanishing of the three momenta, and it is the reason the equation is first order rather than second.
+The action is linear in every rate, so $\partial^{2}S/\partial\dot q_{x}\partial\dot q_{y}=0$ identically and the Legendre transform is not invertible. That is the same fact as the vanishing of the three momenta, and it is the reason the equation is first order rather than second.
 
 The mass term is inside $U$, so its variation contributes to $\partial_yU$ and to nothing else: the mass fixes the direction and does not enter the one-form. That is the content of the following section, and the variation is what makes the separation visible.
 
@@ -171,10 +171,10 @@ $$
 \Omega=\mathrm{d}A\ \longmapsto\ \mathrm{d}A-2\pi\,ϙ\,\mathrm{d}\tilde A_\Phi=\Omega-2\pi\,ϙ\,\tilde F ,
 $$
 
-with $\tilde F$ the field strength of *Maxwell's Equations in the Biquaternionic Formulation*. **The coupling therefore enters the equations as a curvature and not as a potential**: the flow equation $\Omega_{yx}\dot q^{x}=\partial_yU$ becomes
+with $\tilde F$ the field strength of *Maxwell's Equations in the Biquaternionic Formulation*. **The coupling therefore enters the equations as a curvature and not as a potential**: the flow equation $\Omega_{yx}\dot q_{x}=\partial_yU$ becomes
 
 $$
-\Omega_{yx}\dot q^{x}-2\pi\,ϙ\,\tilde F_{yx}\dot q^{x}=\partial_{y}U ,
+\Omega_{yx}\dot q_{x}-2\pi\,ϙ\,\tilde F_{yx}\dot q_{x}=\partial_{y}U ,
 $$
 
 and the added term is the contraction of the flow with the field strength.

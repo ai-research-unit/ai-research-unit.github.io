@@ -122,7 +122,7 @@ part that is universal. The rest is the case's own business and the corpus's lat
 ## What the Coefficient Is For
 
 **The running, with and without the quark loop.** At three flavours the slope of $1/\alpha_s$ against $\ln\mu$ is
-$b_0/2\pi=9/6.283=1.43$; quenched it would be $11/6.283=1.75$. The two lines cross where they are matched, and
+$b_0/(2\pi)=9/6.283=1.43$; quenched it would be $11/6.283=1.75$. The two lines cross where they are matched, and
 diverge from there: over one decade the difference in $1/\alpha_s$ is $0.32$, which at $\alpha_s=0.3$ is an error of
 $0.32\alpha_s^2=0.029$ in the coupling, ten per cent.
 
@@ -167,7 +167,7 @@ calculations quote their scale separately rather than borrowing the physical one
    against $4/7=0.5714$ of the quenched value.
 4. **The scale's ratio.** $2\pi(1/7-1/9)=6.283\times0.03175=0.1995$, and $0.1995/0.1179=1.692$, so
    $e^{1.692}=5.43$.
-5. **The slopes.** $9/2\pi=1.432$ and $11/2\pi=1.751$, a ratio of $1.22$; at six flavours $7/2\pi=1.114$ against
+5. **The slopes.** $9/(2\pi)=1.432$ and $11/(2\pi)=1.751$, a ratio of $1.22$; at six flavours $7/(2\pi)=1.114$ against
    $1.751$, a ratio of $1.57$.
 6. **The coupling's error over a decade.** $0.32\times0.3^2=0.029$ at $\alpha_s=0.3$, which is $9.6$ per cent of the
    coupling.

@@ -150,13 +150,13 @@ and the decay length of the asymptotic tail $1/(2\pi\kappa)$ cannot be shorter t
 
 This is the strongest statement the position makes, and it is not a statement about a potential. No well, however deep, can push a bound position off the circle, and no well can push it past $\kappa=\nu_m$ without the frequency ceasing to be real. A would-be state that needs $\kappa>\nu_m$ does not become a tighter bound state; it leaves the real-frequency slice altogether and lands in the third row of the table, where nothing is stationary. The ceiling is therefore a statement about the equation, not about the well.
 
-Hydrogen realises the ceiling exactly. For the Dirac ground state the decay constant of the upper component is $\kappa=\nu_m\mathfrak Z\alpha$, and the corpus's exact spectrum gives $E=m\sqrt{1-(\mathfrak Z\alpha)^{2}}$; the two satisfy
+Hydrogen realises the ceiling exactly. For the Dirac ground state the decay constant of the upper component is $\kappa=\nu_m2\pi\mathfrak Z\alpha_u$, and the corpus's exact spectrum gives $E=m\sqrt{1-(2\pi\mathfrak Z\alpha_u)^{2}}$; the two satisfy
 
 $$
 E^{2}+\frac{1}{4\pi^{2}}\kappa^{2}=m^{2}
 $$
 
-identically, which is the circle with the factors restored. The ceiling $\kappa=\nu_m$ is then $\mathfrak Z\alpha=1$, and that is exactly the endpoint at which the corpus's hydrogen formula returns $E=0$ and loses its branch. The dive that article describes and the ceiling this one describes are one statement, and the circle is what makes them one.
+identically, which is the circle with the factors restored. The ceiling $\kappa=\nu_m$ is then $2\pi\mathfrak Z\alpha_u=1$, and that is exactly the endpoint at which the corpus's hydrogen formula returns $E=0$ and loses its branch. The dive that article describes and the ceiling this one describes are one statement, and the circle is what makes them one.
 
 ### The non-relativistic line has no ceiling
 
@@ -342,7 +342,7 @@ One zero, three positions. The zero set of the symbol is the graph $\nu_{\Phi}^{
 
 Two questions, and one combination that cannot occur. A real frequency forces a real momentum squared, so no mode oscillates in time while being neither a plane wave nor an exponential in space. The consequence is the theorem about decay: with real parameters the zero is real or purely imaginary and never genuinely complex, so a decaying position needs a medium or a continuum. A purely imaginary frequency is reachable and holds nothing stationary; it is where the second position goes when its localisation would need $\kappa>\nu_m$.
 
-The bound positions lie on a circle of radius $\nu_m$. Verified to $2.2\times10^{-16}$ over twelve depths of a Klein–Gordon well, the circle says that the decay constant is bounded by the mass wave number and that the bound is saturated at zero frequency. So the tail of a bound state cannot fall off faster than one radian of the mass phase, which is a statement about the equation and not about the well. The Galilean symbol replaces the circle by a parabola and destroys the ceiling, and hydrogen realises the ceiling exactly at $\mathfrak Z\alpha=1$, the endpoint of the corpus's exact spectrum.
+The bound positions lie on a circle of radius $\nu_m$. Verified to $2.2\times10^{-16}$ over twelve depths of a Klein–Gordon well, the circle says that the decay constant is bounded by the mass wave number and that the bound is saturated at zero frequency. So the tail of a bound state cannot fall off faster than one radian of the mass phase, which is a statement about the equation and not about the well. The Galilean symbol replaces the circle by a parabola and destroys the ceiling, and hydrogen realises the ceiling exactly at $2\pi\mathfrak Z\alpha_u=1$, the endpoint of the corpus's exact spectrum.
 
 The resonance is the same zero off the axis. A determinant with the reflection symmetry $D(-\overline{\nu_{\Phi}})=\overline{D(\nu_{\Phi})}$ has its bound zeros on the fixed locus and its resonance zeros in pairs across it; one well of $\digamma_{\mathrm{wll}}=10$ has four of the first and a ladder of the second, all zeros of one analytic function. The retarded condition selects the decaying member, and that selection is the choice of sheet the corpus's unstable-state article describes, seen here as a choice between two positions of one zero rather than between two sheets of one pole.
 

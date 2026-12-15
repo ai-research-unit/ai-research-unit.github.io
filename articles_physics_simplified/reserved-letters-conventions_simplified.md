@@ -17,7 +17,7 @@ A convention is not a description. Nothing in the algebra forces $\theta$ rather
 |---|---|---|
 | $\theta$ | an angle, real | $\theta_{\mathrm{cen}}$ the central phase, $\theta_{\mathrm{rat}}$ the rotation angle of an evolution, $\theta_{\mathrm{rot}}$ the rotor's rotation angle about $\vec u_{\mathrm r}$, $\theta_{\mathrm{rap}}$ the rapidity of a boost, half of it in the rotor's exponent and the whole on the four-vector |
 | $\varrho$ | a scale, $\varrho\ge0$ in $\tilde\Xi=\varrho\,\tilde u$ with $\lVert\tilde u\rVert=1$ | $\varrho_{\mathrm{num}}$ number density, $\varrho_{\mathrm{chg}}$ charge density, $\varrho_{\mathrm{ifm}}$ coefficient of an indefinite form |
-| $\nu$ | a wave number, $\nu=k/2\pi=1/\lambda$ | $\nu_m$, $\nu_\Phi$, $\nu'_t$ |
+| $\nu$ | a wave number, $\nu=k/(2\pi)=1/\lambda$ | $\nu_m$, $\nu_\Phi$, $\nu'_t$ |
 | $\lambda$ | a wavelength, $\lambda=1/\nu$ | $\lambda_m$, $\lambda_\Phi$, $\lambda_t$ |
 | $\eta$ | an eigenvalue | $\eta$, $\eta_\pm$, $\eta_{1,2}$, $\eta_1\dots\eta_N$, $\eta_i$, $\eta_n$, conjugate $\bar\eta$ |
 | $i$ | the scalar imaginary, $i^{2}=-1$ | — |
@@ -72,4 +72,4 @@ Eleven scalar letters and four element families are each spent once with no seco
 
 - The Summary of Notation, the Further Reading, the per-letter historical notes (which roles once shared $\theta$, why the three sector confusions matter), and the remaining layer spellings of the root and potent families.
 
-Kept: all eleven letters with their roles, examples and exclusions; the fallback $\digamma$; the real-angle and imaginary-angle rules with the half-angle caution; the $\varrho$ scale, $\nu=k/2\pi=1/\lambda$, $\lambda=1/\nu$ and $\eta^{2}-2Q_t\eta+N=0$; $i^{2}=-1$, its centrality, the dotless indices, $J=L_{ie_t}$ and $j^{2}=+1$; the two sector positions and the ban on $\phi$, $\varphi$, $\psi$; the $m$ exception; and the four element families with $Ξ$ as U+039E, the layer cases, and $\pi=3.14159\ldots$ as the one bare use of $\Pi$'s shape.
+Kept: all eleven letters with their roles, examples and exclusions; the fallback $\digamma$; the real-angle and imaginary-angle rules with the half-angle caution; the $\varrho$ scale, $\nu=k/(2\pi)=1/\lambda$, $\lambda=1/\nu$ and $\eta^{2}-2Q_t\eta+N=0$; $i^{2}=-1$, its centrality, the dotless indices, $J=L_{ie_t}$ and $j^{2}=+1$; the two sector positions and the ban on $\phi$, $\varphi$, $\psi$; the $m$ exception; and the four element families with $Ξ$ as U+039E, the layer cases, and $\pi=3.14159\ldots$ as the one bare use of $\Pi$'s shape.

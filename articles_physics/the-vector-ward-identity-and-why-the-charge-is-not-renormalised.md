@@ -1,5 +1,8 @@
 # __The Vector Ward Identity and Why the Charge Is Not Renormalised__
 
+**Charge convention.** The corpus charge is $e$ with $e^{2}=\alpha_u=1/861.023$ (unrationalized: Coulomb potential $e/r$); rationalized amplitude factors are written explicitly as $2\sqrt{2}\,\pi e$.
+
+
 ----> <a href="../articles_physics_simplified/the-vector-ward-identity-and-why-the-charge-is-not-renormalised_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
@@ -9,7 +12,7 @@
 run, or that the running has one source rather than two? The vector Ward identity decides between them.
 
 **The claim.** The vector Ward identity is exact. It makes the vertex's renormalisation equal the fermion field's, so
-the charge is renormalised by the photon field alone: $ϙ_{\mathrm R}=Z_3^{-1/2}ϙ_0$. The charge does run —
+the charge is renormalised by the photon field alone: $e_{\mathrm R}=Z_3^{-1/2}e_0$. The charge does run —
 the running is the photon field's — and what does not happen is a separate renormalisation of the vertex.
 
 **The answer.**
@@ -20,7 +23,7 @@ k_\mu\Gamma_\mu(p,p-k)=S^{-1}(p)-S^{-1}(p-k),
 \qquad
 Z_1=Z_2,
 \qquad
-ϙ_{\mathrm R}=Z_1^{-1}Z_2Z_3^{-1/2}ϙ_0=Z_3^{-1/2}ϙ_0
+e_{\mathrm R}=Z_1^{-1}Z_2Z_3^{-1/2}e_0=Z_3^{-1/2}e_0
 \;}
 $$
 
@@ -33,7 +36,7 @@ The identity is the local phase's conservation written between two fermion state
 and the article states the shortest.
 
 **The path integral's route.** Change the integration variables by a local phase,
-$\tilde{Ξ}\to e^{2\pi iϙ2\pi\alpha_u}\tilde{Ξ}$, $A_\mu\to A_\mu-\partial_\mu2\pi\alpha_u$. The measure is invariant, the action is
+$\tilde{Ξ}\to e^{2\pi i e\,\chi}\tilde{Ξ}$, $A_\mu\to A_\mu-\partial_\mu\chi$. The measure is invariant, the action is
 invariant, and the identity follows from the invariance of the integral and the variation of the source terms. The
 variation of the source terms gives the difference of the two fermion propagators, with the delta functions at the two
 fermion positions.
@@ -52,7 +55,7 @@ measure, of the equations and of the diagrams.
 
 $$
 \partial_\mu^{(x)}\bigl\langle T\,J_\mu(x)\,\tilde{Ξ}(x_1)\bar{\tilde{Ξ}}(x_2)\bigr\rangle
-=-iϙ\bigl[\delta^{4}(x-x_1)-\delta^{4}(x-x_2)\bigr]
+=-ie\bigl[\delta^{4}(x-x_1)-\delta^{4}(x-x_2)\bigr]
 \bigl\langle T\,\tilde{Ξ}(x_1)\bar{\tilde{Ξ}}(x_2)\bigr\rangle ,
 $$
 
@@ -104,10 +107,10 @@ and the bare identity makes the two sides equal, so $Z_1=Z_2$.
 **The charge.** The charge is the vertex's coefficient, and its renormalisation is
 
 $$
-ϙ_{\mathrm R}=Z_1^{-1}Z_2Z_3^{-1/2}ϙ_0 .
+e_{\mathrm R}=Z_1^{-1}Z_2Z_3^{-1/2}e_0 .
 $$
 
-With $Z_1=Z_2$ the two fermionic constants cancel and $ϙ_{\mathrm R}=Z_3^{-1/2}ϙ_0$.
+With $Z_1=Z_2$ the two fermionic constants cancel and $e_{\mathrm R}=Z_3^{-1/2}e_0$.
 
 **The reading.** The charge's running is the photon field's. The fermion's field renormalisation and the vertex's
 cancel exactly, and the cancellation is the identity's content.
@@ -115,7 +118,7 @@ cancel exactly, and the cancellation is the identity's content.
 **The bookkeeping.** The three constants enter the three-point function with fixed exponents, and the exponents are what
 the identity acts on:
 
-| object | constant | exponent in $ϙ_{\mathrm R}$ | gauge dependence |
+| object | constant | exponent in $e_{\mathrm R}$ | gauge dependence |
 |---|---|---|---|
 | the vertex | $Z_1$ | $-1$ | yes |
 | the two fermion legs | $Z_2$ | $+1$ | yes |
@@ -127,8 +130,8 @@ $Z_2$ together, and the ratio $Z_1/Z_2$ is one. In Feynman gauge the values are
 $Z_1=Z_2=1-\alpha_u/2\bar\epsilon)$ and $Z_3=1-2\pi\alpha_u/(3\pi\bar\epsilon)$, so
 
 $$
-ϙ_{\mathrm R}=Z_3^{-1/2}ϙ_0
-=\left(1+\frac{2\pi\alpha_u}{6\pi}\frac{1}{\bar\epsilon}+\cdots\right)ϙ_0 ,
+e_{\mathrm R}=Z_3^{-1/2}e_0
+=\left(1+\frac{2\pi\alpha_u}{6\pi}\frac{1}{\bar\epsilon}+\cdots\right)e_0 ,
 $$
 
 a factor $1+3.87\times10^{-4}/\bar\epsilon$ at $\alpha_u=1.161410\times10^{-3}$. The number is the one-loop coefficient; the identity is
@@ -146,9 +149,9 @@ is the same and the fermion self-energy's is the same, so the cancellation does 
 photon field is common, so $Z_3$ is common, and the charge of every species is renormalised by the same factor:
 
 $$
-\frac{ϙ_{f,\mathrm R}}{ϙ_{g,\mathrm R}}
-=\frac{Z_3^{-1/2}ϙ_{f,0}}{Z_3^{-1/2}ϙ_{g,0}}
-=\frac{ϙ_{f,0}}{ϙ_{g,0}} .
+\frac{e_{f,\mathrm R}}{e_{g,\mathrm R}}
+=\frac{Z_3^{-1/2}e_{f,0}}{Z_3^{-1/2}e_{g,0}}
+=\frac{e_{f,0}}{e_{g,0}} .
 $$
 
 **The consequence.** Charge ratios are renormalisation-group invariants. The proton's charge and the electron's stay
@@ -160,7 +163,7 @@ each species its own running coupling and the single $2\pi\alpha_u$ would fail.
 zero momentum to $M_Z$,
 
 $$
-\frac{ϙ(M_Z)}{ϙ(0)}
+\frac{e(M_Z)}{e(0)}
 =\sqrt{\frac{2\pi\alpha_u(M_Z)}{2\pi\alpha_u(0)}}
 =\sqrt{\frac{861.023}{803.934}}
 =\sqrt{1.0710}=1.0349,
@@ -169,7 +172,7 @@ $$
 so every charge is $3.5\%$ larger at the $Z$ scale, and no ratio moves. The statement is exact for the ratios at one
 loop and beyond; the $3.5\%$ is the common factor.
 
-**The measurement.** The same $ϙ$ appears in the Thomson cross section, in the annihilation residue and in the
+**The measurement.** The same $e$ appears in the Thomson cross section, in the annihilation residue and in the
 Bhabha forward peak, because all three are the same vertex at different momenta. The identity is what makes the
 comparison of the three a measurement of one number rather than of three.
 
@@ -228,7 +231,7 @@ The same $Z_3$ then multiplies every species, which is the universality of the p
 The identity does not freeze the charge; it routes the running through $Z_3$. The one-loop result is
 
 $$
-\beta(ϙ)=\frac{ϙ^{3}}{12\pi^{2}},
+\beta(e)=\frac{2e^{3}}{3},
 \qquad
 \beta(2\pi\alpha_u)=\frac{2(2\pi\alpha_u)^{2}}{3\pi}\sum_fQ_f^{2},
 \qquad
@@ -271,14 +274,14 @@ pole is absent.
 1. The identity. $k_\mu\Gamma_\mu(p,p-k)=S^{-1}(p)-S^{-1}(p-k)$; exact, all orders.
 2. The tree check. $i\sum_{\mu}k_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}=(i\sum_{\mu}p_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}-m)-(i\sum_{\mu}(p-k)_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}-m)$.
 3. The constants. $Z_1=Z_2$; the fermionic pair cancels in the charge.
-4. The charge. $ϙ_{\mathrm R}=Z_1^{-1}Z_2Z_3^{-1/2}ϙ_0=Z_3^{-1/2}ϙ_0$.
+4. The charge. $e_{\mathrm R}=Z_1^{-1}Z_2Z_3^{-1/2}e_0=Z_3^{-1/2}e_0$.
 5. The Feynman-gauge values. $Z_1=Z_2=1-\alpha_u/2\bar\epsilon)$; $Z_3=1-2\pi\alpha_u/(3\pi\bar\epsilon)$.
 6. The ratio. $Z_1/Z_2=1$ in every gauge; the individual constants are gauge-dependent.
 7. The universality. Flavour ratios fixed; every charge grows by the common $Z_3^{-1/2}$.
 8. The common factor. $\sqrt{861.023/803.934}=1.0349$: a $3.5\%$ growth from zero to $M_Z$.
 9. The axial anomaly. $\alpha_u/2=5.81\times10^{-4}$ per unit charge squared; no conserved axial charge.
-10. The running. $\beta(ϙ)=ϙ^{3}/(12\pi^{2})$; $b=2/3$ per species.
-11. The slope. $-b/\pi=-0.990$; $\Delta\alpha_u^{-1}=1$ per $\Delta\ln\mu=1.01$.
+10. The running. $\beta(e)=2e^{3}/3$; $b=2/3$ per species.
+11. The slope. $-b/\pi=-0.990$; $\Delt\alpha_u^{-1}=1$ per $\Delta\ln\mu=1.01$.
 12. The values. $\alpha_u^{-1}(0)=861.023$; $\alpha_u^{-1}(M_Z)=803.934$; $\Delta=9.09$.
 13. The threshold bookkeeping. All-massless $11.97$ against the measured $9.09$; the $2.88$ is the heavy species.
 14. The contrast. One abelian identity against the non-abelian conspiracy of four constants.
@@ -287,9 +290,9 @@ pole is absent.
 
 The vector Ward identity is exact and follows from the local phase's invariance of the measure, the equations or the
 diagrams. It makes $Z_1=Z_2$, so the charge is renormalised by the photon field alone,
-$ϙ_{\mathrm R}=Z_3^{-1/2}ϙ_0$.
+$e_{\mathrm R}=Z_3^{-1/2}e_0$.
 
-The charge does run; the running is $Z_3$'s residue, $ϙ^{3}/(12\pi^{2})$ per unit-charge species, and it carries
+The charge does run; the running is $Z_3$'s residue, $2e^{3}/3$ per unit-charge species, and it carries
 $\alpha_u^{-1}$ from $861.023$ to $803.934$. What does not happen is a separate vertex renormalisation. The axial identity
 is anomalous, and the gauge slot carries the difference.
 
@@ -304,10 +307,10 @@ is not renormalised" means that, and only that.
 | $\Gamma_\mu$ | the vertex |
 | $S(p)$ | the fermion propagator |
 | $Z_1,Z_2,Z_3$ | vertex, fermion and photon constants |
-| $ϙ_{\mathrm R}$ | the renormalised charge, $Z_3^{-1/2}ϙ_0$ |
+| $e_{\mathrm R}$ | the renormalised charge, $Z_3^{-1/2}e_0$ |
 | $\bar\epsilon$ | the dimensional-regularisation pole |
 | $J^{5}_\mu$ | the axial current, anomalous |
-| $2\pi\alpha_u$ | $ϙ^{2}/(4\pi)$ |
+| $2\pi\alpha_u$ | the rationalized fine-structure constant |
 
 ## Further Reading
 

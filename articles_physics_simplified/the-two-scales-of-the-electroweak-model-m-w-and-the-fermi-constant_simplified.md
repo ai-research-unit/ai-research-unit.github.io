@@ -27,7 +27,7 @@ The following relations are the exact ones preserved from the full article; they
 | parameter count | $17=4+9+4$ in the broken basis |
 | with the loop relation $M_W^2=\rho M_Z^2\cos^2\theta_W$ and $G_F$ receiving the $\Delta r$ correction; no colour scale. | preserved relation |
 | The Fermi constant is defined from the muon decay amplitude in the local limit; in the Electroweak Model it arises from $W$ exchange: | preserved relation |
-| Thus $M_W$ and $v$ are related by the gauge coupling $g$; the ratio $M_W/v=g/2\simeq0.326$ is fixed by the $\mathrm{SU}(2)_L$ coupling (using the on-shell value $\sin\theta_W\simeq0.474$, equivalently $\sin^2\theta_W\simeq0.223$, and $e=\sqrt{4\pi\alpha}\simeq0.303$, so $g=e/\sin\theta_W\simeq0.64$ and $g/2\simeq0.32$). | preserved relation |
+| Thus $M_W$ and $v$ are related by the gauge coupling $g$; the ratio $M_W/v=g/2\simeq0.326$ is fixed by the $\mathrm{SU}(2)_L$ coupling (using the on-shell value $\sin\theta_W\simeq0.474$, equivalently $\sin^2\theta_W\simeq0.223$, and $e=\sqrt{8\pi^{2}\alpha_u}\simeq0.303 (rationalized gauge coupling; the unrationalized corpus charge is $e_{\mathrm{std}}^{2}=\alpha_u$)$, so $g=e/\sin\theta_W\simeq0.64$ and $g/2\simeq0.32$). | preserved relation |
 
 The qualifications are the same as in the full article: colour is not gauged, the dimension-four cut excludes higher-dimensional operators, the Standard Model parent is not edited, and the numerical values of the parameters are inputs rather than predictions.
 

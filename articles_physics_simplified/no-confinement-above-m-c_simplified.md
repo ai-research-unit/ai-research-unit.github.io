@@ -30,7 +30,7 @@ Because $b_0>0$, $\alpha_4$ increases as $\mu$ decreases, exactly as $\alpha_s$ 
 The third row is computed and not fitted:
 
 $$
-\ln\frac{\mu_1}{\mu_0}=-\frac{1/\alpha_4(\mu_0)-1}{b_0/2\pi}=-\frac{17.21-1}{1.804}=-8.99,\qquad \mu_1=7.61\times10^{-15}\times e^{-8.99}=9.44\times10^{-19}.
+\ln\frac{\mu_1}{\mu_0}=-\frac{1/\alpha_4(\mu_0)-1}{b_0/(2\pi)}=-\frac{17.21-1}{1.804}=-8.99,\qquad \mu_1=7.61\times10^{-15}\times e^{-8.99}=9.44\times10^{-19}.
 $$
 
 Nine e-folds, or a factor $8.6\times10^{3}$ in scale, separate the restructuring from the scale at which the coupling would be strong — the restructuring at $8.17\times10^{-15}$ against $9.48\times10^{-19}$. And below the restructuring the line is not the theory's line: the coefficient becomes the Standard Model's, the group becomes $\mathrm{SU}(3)\times\mathrm{U}(1)$, and the running that would produce a strong $\mathrm{SU}(4)$ coupling is not the running the world follows — inside the phase, $\alpha_4$ never exceeds $0.058$.
@@ -59,7 +59,7 @@ It is a one-loop statement: $\alpha_4(M_{\mathrm{VR}})=0.058$ is a one-loop valu
 
 ## Five-Sentence Summary
 
-1. With $b_0=\tfrac{34}{3}$ and $b_0/2\pi=1.804$, $\alpha_4$ grows downward, so asymptotic freedom is the premise of confinement rather than an argument against it.
+1. With $b_0=\tfrac{34}{3}$ and $b_0/(2\pi)=1.804$, $\alpha_4$ grows downward, so asymptotic freedom is the premise of confinement rather than an argument against it.
 2. The coupling is $0.058$ at $M_{\mathrm{VR}}$ and would reach $1$ only at $9.48\times10^{-19}$, $8.99$ e-folds and a factor $8.6\times10^{3}$ below the restructuring.
 3. QCD's own version of the same computation gives $3.63\times10^{-21}$ in $6.71$ e-folds, so the extra e-folds come mostly from the weaker starting value, the ratio being $1.8$.
 4. Confinement would need a string tension, a bound-state spectrum and a phase transition at a scale inside the phase, and instead the phase ends in a weakly coupled plasma with $\alpha_4/\pi=0.018$.

@@ -27,7 +27,7 @@ $$
 
 ### 1. The input
 
-$\alpha_u^{-1}=861.022\,576$ at zero momentum, the category's one input besides the masses, measured and not computed: the electron's anomalous moment and atomic recoil interferometry give the two most precise determinations. The condition is at $q^{2}=0$ because the charge is defined by the static Coulomb force, and every other value is the running's prediction; the choice of condition is a convention, while the relation between two scales is scheme-independent at one loop. The vertex's strength, the current's normalisation and the Coulomb force's strength are one number. A single number carries the electron's, proton's and muon's couplings because the charge matrix multiplies the one $ϙ$ by each species' eigenvalue — the electron's $-1$, the up quark's $+\tfrac23$, the down quark's $-\tfrac13$ — so only the overall scale is measured, and the input is one number because the content is one abelian generator; a second would need a second input, and the projection deletes it.
+$\alpha_u^{-1}=861.022\,576$ at zero momentum, the category's one input besides the masses, measured and not computed: the electron's anomalous moment and atomic recoil interferometry give the two most precise determinations. The condition is at $q^{2}=0$ because the charge is defined by the static Coulomb force, and every other value is the running's prediction; the choice of condition is a convention, while the relation between two scales is scheme-independent at one loop. The vertex's strength, the current's normalisation and the Coulomb force's strength are one number. A single number carries the electron's, proton's and muon's couplings because the charge matrix multiplies the one $e$ by each species' eigenvalue — the electron's $-1$, the up quark's $+\tfrac23$, the down quark's $-\tfrac13$ — so only the overall scale is measured, and the input is one number because the content is one abelian generator; a second would need a second input, and the projection deletes it.
 
 ### 2. The running across thresholds
 
@@ -52,7 +52,7 @@ piecewise, the sum running over fermions lighter than the scale. Since the right
 
 Each species adds its $Q_f^{2}$ and never subtracts, so the line steepens; the light quarks are lumped because their thresholds lie where perturbation theory fails, and the hadronic piece is an input. The value at the $Z$ is $\alpha_u^{-1}(m_Z)=803.946(9)$, a fall of about nine over fourteen orders of magnitude. The conventional split is the article's one worked number:
 
-| source | $\Delta2\pi\alpha_u$ | contribution to $\alpha_u^{-1}$ |
+| source | $\Delta(2\pi\alpha_u)$ | contribution to $\alpha_u^{-1}$ |
 |---|---|---|
 | leptons | $0.03142$ | $4.31$ |
 | hadrons | $0.02766$ | $3.79$ |
@@ -118,6 +118,6 @@ The coefficient turns one measured charge into the scale dependence, the twelve-
 
 ## What This Simplification Omits
 
-- The conventions preamble (metric with four $+1$, weight $\varepsilon=(1,-1,-1,-1)$, $ϙ^{2}/(4\pi)=2\pi\alpha_u$, the angle $2\pi S$), the checks list, the summary, the notation table and the further reading.
+- The conventions preamble (metric with four $+1$, weight $\varepsilon=(1,-1,-1,-1)$, the charge is $e$ with $e^{2}=\alpha_u=1/861.023$ (unrationalized: Coulomb potential $e/r$, force $e_1e_2/r^{2}$); the legacy rationalized symbol $ϙ$ in the displays below is $ϙ=2\sqrt{2}\,\pi e$, the angle $2\pi S$), the checks list, the summary, the notation table and the further reading.
 
 Kept: the four numbers and their table; the input's zero-momentum condition, one-generator argument and the charge-matrix eigenvalues; the $\beta$ function, the integrated piecewise formula, the four-row staircase and the step table with the $0.05902$ fractions, the $4.84+4.25=9.09$ logarithms and the $803.934$ endpoint; the moment series with its one-, two- and three-loop sizes and what it tests; the Bethe estimate, the logarithm's origin and the stub's $7.216\times10^{-34}$ error; the four uses as one calculation and the input/prediction ledger.

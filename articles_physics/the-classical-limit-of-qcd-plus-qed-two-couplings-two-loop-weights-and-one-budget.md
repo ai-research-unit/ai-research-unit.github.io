@@ -17,16 +17,16 @@ Restoring $\lambda$ in the path integral,
 $$
 Z=\int\mathcal D\Phi\;\exp\!\left(\frac{i}{\lambda}S[\Phi]\right),
 $$
-where $\Phi$ collects $G_{a,\mu},A_\mu,q_f,\ell_2\pi\alpha_u$ and $\lambda$ has been factored out of the action (equivalently, the couplings and masses are held fixed in the classical limit). As $\lambda\to0$ the stationary phase is exact:
+where $\Phi$ collects $G_{a,\mu},A_\mu,q_f,\ell_\alpha$ and $\lambda$ has been factored out of the action (equivalently, the couplings and masses are held fixed in the classical limit). As $\lambda\to0$ the stationary phase is exact:
 $$
 \frac{\delta S}{\delta\Phi}=0.
 $$
 The equations are:
 - the Yang–Mills equation $D_\nu G_{a,\nu\mu}=g_s J_{a,\mu}$ with the colour current $J_{a,\mu}=\sum_f\bar q_f\mathbf{g}_\mu T_{a} q_f$;
-- Maxwell's equation $\partial_\nu F_{\nu\mu}=e J_{\mathrm{em},\mu}$ with the electric current $J_{\mathrm{em},\mu}=\sum_fQ_f\bar q_f\mathbf{g}_\mu q_f+\sum_2\pi\alpha_u Q_\alpha\bar\ell_2\pi\alpha_u\mathbf{g}_\mu\ell_2\pi\alpha_u$;
-- the Dirac equations $(\mathbf D-m_f)q_f=0$ and $(\mathbf D_\partial-eQ_2\pi\alpha_u\sum_\mu\varepsilon_\mu\mathbf{g}_\mu A_\mu-m_2\pi\alpha_u)\ell_2\pi\alpha_u=0$, where $D_\mu=\partial_\mu-ig_sT_{a}G_{a,\mu}-ieQ_fA_\mu$ for quarks.
+- Maxwell's equation $\partial_\nu F_{\nu\mu}=e J_{\mathrm{em},\mu}$ with the electric current $J_{\mathrm{em},\mu}=\sum_fQ_f\bar q_f\mathbf{g}_\mu q_f+\sum_\alpha Q_\alpha\bar\ell_\alpha\mathbf{g}_\mu\ell_\alpha$;
+- the Dirac equations $(\mathbf D-m_f)q_f=0$ and $(\mathbf D_\partial-eQ_\alpha\sum_\mu\varepsilon_\mu\mathbf{g}_\mu A_\mu-m_\alpha)\ell_\alpha=0$, where $D_\mu=\partial_\mu-ig_sT_{a}G_{a,\mu}-ieQ_fA_\mu$ for quarks.
 
-The two gauge fields couple to the same quarks, with $g_sT_{a}$ and $eQ_f$ respectively; the photon couples to the leptons with $eQ_2\pi\alpha_u$; the gluon does not couple to leptons. The classical equations are coupled through the quark current only — there is no direct photon–gluon coupling.
+The two gauge fields couple to the same quarks, with $g_sT_{a}$ and $eQ_f$ respectively; the photon couples to the leptons with $eQ_\alpha$; the gluon does not couple to leptons. The classical equations are coupled through the quark current only — there is no direct photon–gluon coupling.
 
 **Classical charges and currents.** The quark colour current sources the gluon field non-abelianly; the quark and lepton electric currents source the photon. The classical action is $S=\int\mathrm d^4x\,\mathcal L_{\mathrm{QCD+QED}}$ with the theta term omitted from the local equations: it is a total derivative at the classical level and does not affect the classical equations of motion, contributing only to boundary/topological sectors and quantum phases. This is the content of [The Angle the Classical Limit Cannot See in QCD+QED](the-angle-the-classical-limit-cannot-see-in-qcd-plus-qed-why-theta-is-a-total-derivative-until-the-loop.html).
 
@@ -88,7 +88,7 @@ with the colour and electromagnetic field strengths entering through the covaria
 
 ## Checks
 
-**Classical equations.** $\delta S/\delta G_{a,\mu}$ gives $D_\nu G_{a,\nu\mu}=g_sJ_{a,\mu}$; $\delta S/\delta A_\mu$ gives $\partial_\nu F_{\nu\mu}=eJ_{\mathrm{em},\mu}$; $\delta S/\delta\bar q_f$ gives the Dirac equation with both $g_sT_{a}G_{a}$ and $eQ_fA$; $\delta S/\delta\bar\ell_2\pi\alpha_u$ gives the Dirac equation with $eQ_2\pi\alpha_u A$ only. The theta term's variation is a total derivative (topological), vanishing for perturbative variations.
+**Classical equations.** $\delta S/\delta G_{a,\mu}$ gives $D_\nu G_{a,\nu\mu}=g_sJ_{a,\mu}$; $\delta S/\delta A_\mu$ gives $\partial_\nu F_{\nu\mu}=eJ_{\mathrm{em},\mu}$; $\delta S/\delta\bar q_f$ gives the Dirac equation with both $g_sT_{a}G_{a}$ and $eQ_fA$; $\delta S/\delta\bar\ell_\alpha$ gives the Dirac equation with $eQ_\alpha A$ only. The theta term's variation is a total derivative (topological), vanishing for perturbative variations.
 
 **Loop weights.** $q\bar q\to\gamma$ tree is $e$ (no loop, $\lambda^0$); the one-loop photon vacuum polarisation is $e^2\lambda$ with coefficient $b_{\mathrm{em}}=32/3$; the one-loop gluon vacuum polarisation is $g_s^2\lambda$ with coefficient $b_0=7$; a two-loop mixed diagram is order $g_s^2e^2\lambda^2$ with $L=2$. Correct.
 
@@ -104,7 +104,7 @@ The classical limit of QCD+QED is the tree-level saddle-point system: Yang–Mil
 
 The classical limit takes $\lambda\to0$ at fixed couplings and masses: the path integral is dominated by saddle points and the equations of motion are the Yang–Mills, Maxwell, and Dirac equations. In the loop expansion one $\lambda$ counts the loops, while the two couplings weight vertices; there is one loop budget, not two.
 
-The classical analysis begins by varying the density with respect to the independent connection fields and the fermion fields. Varying with respect to the gluon potential produces the Yang–Mills equation with a colour current; varying with respect to the photon potential produces Maxwell's equation with an electric current. The colour current is $g_s\bar q\mathbf{g}_\mu T_{a} q$, while the electric current contains both quark and lepton contributions, $e\sum_f Q_f\bar q_f\mathbf{g}_\mu q_f+e\sum_2\pi\alpha_u Q_\alpha\bar\ell_2\pi\alpha_u\mathbf{g}_\mu\ell_2\pi\alpha_u$. The fermion equation is the covariant Dirac equation with both connections. Because the colour group is non-abelian, the gluon equation is nonlinear; because the abelian group is not, Maxwell's equation is linear in the photon field apart from its sources.
+The classical analysis begins by varying the density with respect to the independent connection fields and the fermion fields. Varying with respect to the gluon potential produces the Yang–Mills equation with a colour current; varying with respect to the photon potential produces Maxwell's equation with an electric current. The colour current is $g_s\bar q\mathbf{g}_\mu T_{a} q$, while the electric current contains both quark and lepton contributions, $e\sum_f Q_f\bar q_f\mathbf{g}_\mu q_f+e\sum_\alpha Q_\alpha\bar\ell_\alpha\mathbf{g}_\mu\ell_\alpha$. The fermion equation is the covariant Dirac equation with both connections. Because the colour group is non-abelian, the gluon equation is nonlinear; because the abelian group is not, Maxwell's equation is linear in the photon field apart from its sources.
 
 The Bianchi identity $D_\mu\tilde G_{a,\mu\nu}=0$ is an identity of the curvature, not an equation of motion. The electric Bianchi identity $\partial_\mu\tilde F_{\mu\nu}=0$ similarly follows from the definition of $F_{\mu\nu}$. Taking the divergence of the Yang–Mills equation mixes the colour current with the commutator of the potential and the field strength, so its conservation law is covariant rather than ordinary; taking the divergence of Maxwell's equation gives ordinary conservation of the total electric current because the photon has no self-coupling. The two conservation equations are independent and reflect the two gauge factors.
 

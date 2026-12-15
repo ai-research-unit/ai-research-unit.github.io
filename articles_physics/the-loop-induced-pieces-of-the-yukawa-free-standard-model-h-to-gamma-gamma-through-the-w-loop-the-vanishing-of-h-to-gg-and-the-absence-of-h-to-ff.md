@@ -23,10 +23,10 @@ $$
 The effective coupling comes from the $W$-boson loop with the Standard Model $hWW$ vertex. The amplitude is given by the standard one-loop form factor; in the limit $m_h\ll 2M_W$ the $W$-loop function approaches a constant of order unity (in the usual normalisation $A_1^W\to -\frac{7}{4}$). With $\tau_W=4M_W^2/m_h^2$, the amplitude is
 
 $$
-\mathcal M=-\frac{\alpha}{8\pi v}\Bigl[\sum_f N_cQ_f^2 A_{1/2}(\tau_f)+A_1(\tau_W)\Bigr](k_1\cdot k_2\,\epsilon_1\cdot\epsilon_2-k_1\cdot\epsilon_2\,k_2\cdot\epsilon_1).
+\mathcal M=-\frac{\alpha_u}{4\pi v}\Bigl[\sum_f N_cQ_f^2 A_{1/2}(\tau_f)+A_1(\tau_W)\Bigr](k_1\cdot k_2\,\epsilon_1\cdot\epsilon_2-k_1\cdot\epsilon_2\,k_2\cdot\epsilon_1).
 $$
 
-The fermion sum is absent because $Y^f=0$, so only the $W$ term survives. There is no top-quark loop enhancement. The width is proportional to $\alpha^2m_h^3/(256\pi^3v^2)|A_1(\tau_W)|^2$.
+The fermion sum is absent because $Y^f=0$, so only the $W$ term survives. There is no top-quark loop enhancement. The width is proportional to $\alpha_u^2m_h^3/(64\pi v^2)|A_1(\tau_W)|^2$.
 
 ## Vanishing $hgg$ and $hff$
 

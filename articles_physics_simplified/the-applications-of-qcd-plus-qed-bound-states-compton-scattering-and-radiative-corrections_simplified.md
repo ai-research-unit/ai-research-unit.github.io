@@ -21,7 +21,7 @@ at short distance plus confinement. The colour-octet channel is repulsive; only 
 ### 2. Compton scattering
 Electron–photon scattering follows the Klein–Nishina formula
 $$
-\frac{d\sigma}{d\Omega}=\frac{(2\pi\alpha_u)^{2}}{2m_e^2}\left(\frac{\omega'}{\omega}\right)^2
+\frac{d\sigma}{d\Omega}=\frac{\alpha_u^{2}}{2m_e^2}\left(\frac{\omega'}{\omega}\right)^2
 \left(\frac{\omega'}{\omega}+\frac{\omega}{\omega'}-\sin^2\theta\right),
 \quad
 \frac{\omega'}{\omega}=\frac{1}{1+(\omega/m_e)(1-\cos\theta)}.

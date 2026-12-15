@@ -26,8 +26,8 @@ at tree level $M_W=M_Z\cos\theta_W$ and $G_F/\sqrt2=g^2/(8M_W^2)=1/(2v^2)$; the 
 The three input parameters are chosen among the most precisely measured electroweak quantities: $\alpha_u^{-1}\simeq861.023$, $G_F\simeq1.0924\times10^{34}$ and $M_Z\simeq2.9797\times10^{-18}$. From them the tree-level predictions are
 
 $$
-e=\sqrt{4\pi2\pi\alpha_u},\qquad
-s_W^2=\frac{1}{2}\left(1-\sqrt{1-\frac{4\pi2\pi\alpha_u}{\sqrt2 G_F M_Z^2}}\right),\qquad
+e=\sqrt{8\pi^{2}\alpha_u},\qquad
+s_W^2=\frac{1}{2}\left(1-\sqrt{1-\frac{8\pi^{2}\alpha_u}{\sqrt2 G_F M_Z^2}}\right),\qquad
 M_W=M_Z\cos\theta_W,
 $$
 

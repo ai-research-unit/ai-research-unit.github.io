@@ -130,7 +130,7 @@ Four parameters, four coefficients, four running lines. A grand unified embeddin
 3. **The loop factor.** $1/(4\pi)^{2}=1/16\pi^{2}$ per loop ✓.
 4. **The slope.** $\frac{34/3}{8\pi^{2}}=0.14354$ ✓.
 5. **The expansion parameter.** $g_4^{2}/16\pi^{2}=0.0046$ at $M_X$, $0.0011$ at $M_P$ ✓.
-6. **The values.** $g_4(M_X)=\sqrt{0.730}=0.854$; $g_s(3.27\times10^{-20})=\sqrt{5.906}=2.43$; $e=\sqrt{4\pi/861.023}=0.303$ ✓.
+6. **The values.** $g_4(M_X)=\sqrt{0.730}=0.854$; $g_s(3.27\times10^{-20})=\sqrt{5.906}=2.43$; $e=\sqrt{8\pi^{2}/861.023}=0.303$ ✓ (rationalized coupling; the unrationalized corpus charge is $e^{2}=\alpha_u=1/861.023$).
 7. **The bare coupling.** $\mu\,dg_0/d\mu=0$ by construction; $g_0=\mu^{\epsilon}Z_gg$ ✓.
 8. **Four forces, four coefficients.** $7$, $\frac{19}{6}$, $-\frac{41}{10}$, $\frac{34}{3}$ ✓.
 

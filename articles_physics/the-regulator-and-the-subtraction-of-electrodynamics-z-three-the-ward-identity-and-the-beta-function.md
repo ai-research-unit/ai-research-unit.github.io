@@ -16,11 +16,11 @@ is $Z_3$ alone. The $\beta$ function is $Z_3$'s residue, and the residue is sche
 
 $$
 \boxed{\;
-Z_3=1-\frac{ϙ^{2}}{12\pi^{2}}\frac{1}{\bar\epsilon},
+Z_3=1-\frac{2e^{2}}{3}\frac{1}{\bar\epsilon},
 \qquad
-ϙ_{\mathrm R}=Z_3^{-1/2}ϙ_0,
+e_{\mathrm R}=Z_3^{-1/2}e_0,
 \qquad
-\beta(ϙ)=\mu\frac{\mathrm dϙ}{\mathrm d\mu}=\frac{ϙ^{3}}{12\pi^{2}}
+\beta(e)=\mu\frac{\mathrm de}{\mathrm d\mu}=\frac{2e^{3}}{3}
 \;}
 $$
 
@@ -44,11 +44,11 @@ and its divergent part is a constant times the transverse projector. The transve
 calculation: it is the Ward identity, and it is what forbids the mass term $m_\gamma^{2}\delta_{\mu\nu}$ that a
 non-transverse polarisation would generate.
 
-**The integral.** The one-loop diagram is a fermion loop with two photon legs. With the vertex $ϙ\,L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}$
+**The integral.** The one-loop diagram is a fermion loop with two photon legs. With the vertex $2\sqrt{2}\,\pi e\,L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}$
 and the fermion propagator of the rules article,
 
 $$
-i\Pi_{\mu\nu}(k)=-(-iϙ)^{2}\int\frac{\mathrm d^{4}q}{(2\pi)^{4}}
+i\Pi_{\mu\nu}(k)=+8\pi^{2}e^{2}\int\frac{\mathrm d^{4}q}{(2\pi)^{4}}
 \operatorname{tr}\left[iL_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}\frac{i(i\sum_{\imath}(q+k)_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}+m)}{(q+k)^{2}-m^{2}}
 iL_{e_{\nu}}R_{\vec e_{\mathrm{spt}(\nu)}}\frac{i(i\sum_{\imath}q_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}+m)}{q^{2}-m^{2}}\right].
 $$
@@ -57,18 +57,18 @@ The two propagators are combined with Feynman parameters, the loop momentum is s
 four-vector identities of the tree article. The result is finite except for one pole:
 
 $$
-\Pi(k^{2})=\frac{ϙ^{2}}{2\pi^{2}}\int_0^1\mathrm dx\,x(1-x)
+\Pi(k^{2})=4e^{2}\int_0^1\mathrm dx\,x(1-x)
 \left[\frac{1}{\bar\epsilon}
 +\ln\frac{m^{2}-x(1-x)k^{2}}{\mu^{2}}\right]+\text{finite},
 \qquad
 \int_0^1\mathrm dx\,x(1-x)=\frac16 .
 $$
 
-The integral of $x(1-x)$ is the whole coefficient. Multiplying $1/6$ by $ϙ^{2}/(2\pi^{2})$ gives
-$ϙ^{2}/(12\pi^{2})$, which is the $Z_3$ of the box. In units of $2\pi\alpha_u=ϙ^{2}/(4\pi)$ the same number is
+The integral of $x(1-x)$ is the whole coefficient. Multiplying $1/6$ by $4e^{2}$ gives
+$2e^{2}/3$, which is the $Z_3$ of the box. In units of $2\pi\alpha_u$ (with $e^{2}=\alpha_u=1/861.023$) the same number is
 
 $$
-\frac{ϙ^{2}}{12\pi^{2}}=\frac{4\pi2\pi\alpha_u}{12\pi^{2}}=\frac{2\pi\alpha_u}{3\pi},
+\frac{2e^{2}}{3}=\frac{4\pi2\pi\alpha_u}{12\pi^{2}}=\frac{2\pi\alpha_u}{3\pi},
 \qquad
 Z_3=1-\frac{2\pi\alpha_u}{3\pi}\frac{1}{\bar\epsilon}.
 $$
@@ -183,7 +183,7 @@ $$
 The charge's renormalisation is then
 
 $$
-ϙ_{\mathrm R}=Z_1^{-1}Z_2Z_3^{-1/2}ϙ_0=Z_3^{-1/2}ϙ_0 ,
+e_{\mathrm R}=Z_1^{-1}Z_2Z_3^{-1/2}e_0=Z_3^{-1/2}e_0 ,
 $$
 
 and the two fermionic constants cancel. The charge is renormalised by the photon field alone, which is the precise
@@ -218,7 +218,7 @@ $$
 -\delta m\,\bar{\tilde{Ξ}}\tilde{Ξ} ,
 $$
 
-with $\delta Z_3=-ϙ^{2}/(12\pi^{2}\bar\epsilon)$, $\delta Z_2=\delta Z_1$ and $\delta m$ proportional to $m$ at one
+with $\delta Z_3=-2e^{2}/(3\bar\epsilon)$, $\delta Z_2=\delta Z_1$ and $\delta m$ proportional to $m$ at one
 loop. The counterterm is local, of dimension four, and of the same shape as the terms the fields slot admitted: the
 subtraction never introduces a structure the list does not contain, which is the renormalisability of the category in
 one sentence.
@@ -238,9 +238,9 @@ states the group the subtraction belongs to.
 The $\beta$ function is the residue of $Z_3$:
 
 $$
-\beta(ϙ)=\mu\frac{\mathrm dϙ}{\mathrm d\mu}
-=-\frac{ϙ}{2}\,\mu\frac{\mathrm d\ln Z_3}{\mathrm d\mu}
-=\frac{ϙ^{3}}{12\pi^{2}} .
+\beta(e)=\mu\frac{\mathrm de}{\mathrm d\mu}
+=-\frac{2\sqrt{2}\,\pi e}{2}\,\mu\frac{\mathrm d\ln Z_3}{\mathrm d\mu}
+=\frac{2e^{3}}{3} .
 $$
 
 **The derivation of the middle step.** Write $\ln Z_3=\delta Z_3$ at one loop and use the pole's scale dependence,
@@ -249,10 +249,10 @@ $\mu\,\mathrm d(1/\bar\epsilon)/\mathrm d\mu=2$. Then
 
 $$
 \mu\frac{\mathrm d\delta Z_3}{\mathrm d\mu}
-=-\frac{ϙ^{2}}{12\pi^{2}}\times2=-\frac{ϙ^{2}}{6\pi^{2}},
+=-\frac{2e^{2}}{3}\times2=-\frac{4e^{2}}{3},
 \qquad
-\beta(ϙ)=-\frac{ϙ}{2}\left(-\frac{ϙ^{2}}{6\pi^{2}}\right)
-=\frac{ϙ^{3}}{12\pi^{2}} .
+\beta(2\sqrt{2}\,\pi e)=-\frac{e}{2}\left(-\frac{4e^{2}}{3}\right)
+=\frac{2e^{3}}{3} .
 $$
 
 The factor $2$ is the two logarithms in $\ln\mu^{2}$, and the factor $1/2$ is $Z_3^{-1/2}$'s. Their product is the
@@ -264,14 +264,12 @@ category's whole dependence on its content, and the content is the charge table'
 matrix, $\sum_fQ_f^{2}=14/3$, so
 
 $$
-\beta(ϙ)=\frac{14}{3}\frac{ϙ^{3}}{12\pi^{2}}=\frac{7ϙ^{3}}{18\pi^{2}},
+\beta(e)=\frac{14}{3}\frac{2e^{3}}{3}=\frac{28e^{3}}{9},
 \qquad
-\beta(\alpha_u)=\frac{2\alpha_u^{2}}{3\pi}\sum_fQ_f^{2}=\frac{28\alpha_u^{2}}{9\pi},
+\beta(\alpha_u)=\frac{4}{3}\alpha_u^{2}\sum_fQ_f^{2}=\frac{56\alpha_u^{2}}{9},
 $$
 
-where the second form uses $2\pi\alpha_u=ϙ^{2}/(4\pi)$ and $\beta(\alpha_u)=(ϙ/2\pi)\beta(ϙ)$. In the
-$1/\alpha_u$ variable the slope is $-\frac{2}{3\pi}\sum Q^{2}=-0.990$: the inverse charge falls by one unit per
-$\Delta\ln\mu=1.01$.
+where the second form uses $2\pi\alpha_u$: $\beta(2\pi\alpha_u)=\frac{2(2\pi\alpha_u)^{2}}{3\pi}\sum_fQ_f^{2}$, while $\beta(\alpha_u)=2e\beta(e)=\frac{4}{3}\alpha_u^{2}\sum_fQ_f^{2}$. In the $1/(2\pi\alpha_u)$ variable the slope is $-\frac{2}{3\pi}\sum Q^{2}=-0.990$: the inverse fine-structure constant falls by one unit per $\Delta\ln\mu=1.01$.
 
 **The sign.** Positive: the charge grows with the scale. The physical picture is screening: the vacuum polarisation
 puts virtual pairs between the probe and the charge, and at short distance the screening is incomplete, so the
@@ -285,12 +283,12 @@ $$
 and it is not a choice.
 
 **What is scheme-independent.** The one-loop coefficient. Two schemes differ by a redefinition of the coupling,
-$ϙ'=ϙ(1+aϙ^{2}+\cdots)$, and
+$e'=e(1+ae^{2}+\cdots)$, and
 
 $$
-\beta'(ϙ')=\beta(ϙ)\frac{\mathrm dϙ'}{\mathrm dϙ}
-=\frac{ϙ^{3}}{12\pi^{2}}\bigl(1+3aϙ^{2}\bigr)+\cdots
-=\frac{ϙ'^{3}}{12\pi^{2}}+\cdots,
+\beta'(e')=\beta(e)\frac{\mathrm de'}{\mathrm de}
+=\frac{2e^{3}}{3}\bigl(1+3ae^{2}\bigr)+\cdots
+=\frac{2e'^{3}}{3}+\cdots,
 $$
 
 so the difference changes the two-loop coefficient and not the one-loop one.
@@ -298,11 +296,11 @@ so the difference changes the two-loop coefficient and not the one-loop one.
 statement precisely, with the caveat that "scheme-independent" is the coefficient of the first two terms in a
 mass-independent scheme.
 
-**The pole.** $1/ϙ^{2}(\mu)=1/ϙ^{2}(\mu_0)-\frac{1}{6\pi^{2}}\ln(\mu/\mu_0)$ vanishes at
-$\mu=\mu_0\exp(6\pi^{2}/ϙ^{2})$, the Landau pole. The exponent is
+**The pole.** $1/e^{2}(\mu)=1/e^{2}(\mu_0)-\frac{4}{3}\ln(\mu/\mu_0)$ vanishes at
+$\mu=\mu_0\exp(3/(4e^{2}))$, the Landau pole. The exponent is
 
 $$
-\frac{6\pi^{2}}{ϙ^{2}}=\frac{3\pi}{4\pi\alpha_u}=645.7
+\frac{3}{4e^{2}}=\frac{3}{4\alpha_u}=645.7
 \quad(\alpha_u^{-1}=861.023),
 $$
 
@@ -316,7 +314,7 @@ $10^{280}$ should read it as "unreachable", not as a scale.
 |---|---|---|
 | $\alpha_u^{-1}(0)$ | $861.023$ | the atomic measurements |
 | $\alpha_u^{-1}(M_Z)$ | $803.934$ | the $Z$ scale |
-| $\Delta\alpha_u^{-1}$ | $9.09$ | the difference |
+| $\Delt\alpha_u^{-1}$ | $9.09$ | the difference |
 | leptons: $e,\mu,\tau$ | $2.57+1.43+0.84=4.84$ | the $\ln(M_Z^{2}/m_l^{2})$ terms |
 | hadrons | $4.25$ | an input, not a calculation |
 | all nine species massless | $11.97$ | $0.990\times\ln(91188/0.511)$ |
@@ -362,18 +360,18 @@ difference, $1.7\times10^{-6}$, is the two-loop and hadronic series, and it is f
 ## Checks
 
 1. The divergent object. The photon self-energy, transverse; one $Z_3$.
-2. The pole's coefficient. $\int_0^1x(1-x)\mathrm dx=1/6$; $1/6\times1/(2\pi^{2})=1/(12\pi^{2})$.
-3. The $2\pi\alpha_u$ form. $Z_3=1-2\pi\alpha_u/(3\pi\bar\epsilon)$; $ϙ^{2}/(12\pi^{2})=2\pi\alpha_u/(3\pi)$.
+2. The pole's coefficient. $\int_0^1x(1-x)\mathrm dx=1/6$; $1/6\times4e^{2}=2e^{2}/3$.
+3. The $2\pi\alpha_u$ form. $Z_3=1-2\pi\alpha_u/(3\pi\bar\epsilon)$; $2e^{2}/3=2\pi\alpha_u/(3\pi)$.
 4. The large-$k^{2}$ part. $\Pi\to(2\pi\alpha_u/3\pi)(\ln(k^{2}/m^{2})-5/3)$.
 5. The constants. $Z_1=Z_2=1-\alpha_u/2\bar\epsilon)$ in Feynman gauge; ratio $1$ exactly.
-6. The beta. $\beta(ϙ)=ϙ^{3}/(12\pi^{2})$; $\beta(\alpha_u)=2\alpha_u^{2}/(3\pi)$ per species.
+6. The beta. $\beta(e)=2e^{3}/3$; $\beta(\alpha_u)=4\alpha_u^{2}/3$ per species.
 7. The weight. $b=2/3$ per species in $\mathrm d(2\pi\alpha_u)/\mathrm d\ln\mu=b\alpha_u^{2}/\pi$.
-8. The content. $\sum Q^{2}=14/3$; $b=28/9=3.111$; $\beta(ϙ)=7ϙ^{3}/(18\pi^{2})$.
-9. The slope. $-b/\pi=-0.990$; $\Delta\alpha_u^{-1}=1$ per $\Delta\ln\mu=1.01$.
+8. The content. $\sum Q^{2}=14/3$; $b=28/9=3.111$; $\beta(e)=28e^{3}/9$.
+9. The slope. $-b/\pi=-0.990$; $\Delta(2\pi\alpha_u)^{-1}=1$ per $\Delta\ln\mu=1.01$.
 10. The massless run. $0.990\times12.09=11.97$, against the observed $9.09$.
 11. The split. Leptons $4.84$ (2.57, 1.43, 0.84) plus hadrons $4.25$.
 12. The values. $\alpha_u^{-1}(0)=861.023$; $\alpha_u^{-1}(M_Z)=803.934$.
-13. The Landau pole. $6\pi^{2}/ϙ^{2}=645.7$; $\mu=10^{280}\mu_0$.
+13. The Landau pole. $3/(4e^{2})=645.7$; $\mu=10^{280}\mu_0$.
 14. The magnetic moment. $a=\alpha_u=1.1614\times10^{-3}$; measured $0.00115965$, $g=2.00231930$.
 15. The three regulators. Cutoff $\ln(\Lambda^{2}/m^{2})$, Pauli–Villars $\ln(M^{2}/m^{2})$, dimensional
 $\bar\epsilon^{-1}$: one coefficient $2\pi\alpha_u/3\pi$ in all three.
@@ -388,7 +386,7 @@ identity, and the same value generated spuriously by one that does not.
 The abelian sector has one divergence, the transverse vacuum polarisation, and one counterterm, $Z_3$, with the
 fermionic pair cancelling by the Ward identity. The charge is renormalised by the photon field alone.
 
-The $\beta$ function is $Z_3$'s residue, $ϙ^{3}/(12\pi^{2})$ per unit-charge fermion, positive and therefore
+The $\beta$ function is $Z_3$'s residue, $2e^{3}/3$ per unit-charge fermion, positive and therefore
 screening. The one-loop coefficient is scheme-independent; the two-loop one is not. The Landau pole exists and is
 unreachable: the exponent is $645.7$ and the scale is $10^{280}$ times the reference.
 
@@ -410,8 +408,8 @@ twice.
 | $Z_1,Z_2$ | the vertex and fermion field constants, equal by the Ward identity |
 | $\bar\epsilon$ | the dimensional-regularisation pole |
 | $\Pi_{\mu\nu}(k)$ | the vacuum polarisation, transverse |
-| $\beta(ϙ)$ | $\mu\,\mathrm dϙ/\mathrm d\mu$ |
-| $\delta Z_3$ | the counterterm coefficient, $-ϙ^{2}/(12\pi^{2}\bar\epsilon)$ |
+| $\beta(e)$ | $\mu\,\mathrm de/\mathrm d\mu$ |
+| $\delta Z_3$ | the counterterm coefficient, $-2e^{2}/(3\bar\epsilon)$ |
 | $\mu$ | the subtraction scale |
 | $b$ | $2/3$ per species in $\mathrm d(2\pi\alpha_u)/\mathrm d\ln\mu=b\alpha_u^{2}/\pi$ |
 | $\Lambda$, $M$ | the cutoff and the Pauli–Villars mass |

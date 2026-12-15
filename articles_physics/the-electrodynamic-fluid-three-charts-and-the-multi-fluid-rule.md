@@ -23,13 +23,13 @@ one common field, one neutrality constraint.
 
 $$
 \boxed{\;
-v_\mu=\frac{1}{m}\bigl(\partial_\mu\varsigma-ϙ A_\mu\bigr),
+v_\mu=\frac{1}{m}\bigl(\partial_\mu\varsigma-e A_\mu\bigr),
 \qquad
-j_\mu=ϙ\,\tilde{Ξ}^{\natural}\tilde{Ξ}\,v_\mu,
+j_\mu=e\,\tilde{Ξ}^{\natural}\tilde{Ξ}\,v_\mu,
 \qquad
 \partial_\mu j_\mu=0,
 \qquad
-m v_\nu\partial_\nu v_\mu=ϙ F_{\mu\nu}v_\nu-\partial_\mu\Pi
+m v_\nu\partial_\nu v_\mu=e F_{\mu\nu}v_\nu-\partial_\mu\Pi
 \;}
 $$
 
@@ -41,7 +41,7 @@ does — and it does not take the non-relativistic limit, which is another categ
 its rule.
 
 **Standing.** The conventions are those of *Algebra and Element Conventions*: the metric is $\delta_{\imath\jmath}$
-with four $+1$, the weight is $\varepsilon=(1,-1,-1,-1)$, the measure is $\mathrm d^4r_\Phi$ with the time slot carrying no factor, the charge is $ϙ$ with $ϙ^{2}/(4\pi)=\alpha$, and $h$ enters only through the phase
+with four $+1$, the weight is $\varepsilon=(1,-1,-1,-1)$, the measure is $\mathrm d^4r_\Phi$ with the time slot carrying no factor, the charge is $e$ with $e^{2}=\alpha_u=1/861.023$ (unrationalized: Coulomb potential $e/r$, force $e_1e_2/r^{2}$), and $h$ enters only through the phase
 $\varsigma$ counted in units of $h$. The velocity is dimensionless, so $v_\mu v_\mu=1$ on shell for the
 scalar's central class.
 
@@ -69,7 +69,7 @@ $$
 
 so the amplitude is $\sqrt{n}$ and the density is a modulus, not a signed quantity. The Eulerian velocity is the polar
 phase's gradient shifted by the connection,
-$\vec v=(\nabla\varsigma-ϙ\vec A)/m$; and the Lagrangian labels are the integral curves of the velocity,
+$\vec v=(\nabla\varsigma-e\vec A)/m$; and the Lagrangian labels are the integral curves of the velocity,
 $\mathrm dX_{i}/\mathrm dt=v_{i}$. The map is a change of variables and not a physical statement, and the article uses
 whichever chart makes the identity visible.
 
@@ -95,35 +95,35 @@ and the covariant derivative becomes
 
 $$
 D_\mu\tilde{Ξ}=e^{2\pi i\varsigma}\Bigl(\partial_\mu\sqrt{n}
-+2\pi i\bigl(\partial_\mu\varsigma-ϙ A_\mu\bigr)\sqrt{n}\Bigr).
++2\pi i\bigl(\partial_\mu\varsigma-e A_\mu\bigr)\sqrt{n}\Bigr).
 $$
 
-The combination $\partial_\mu\varsigma-ϙ A_\mu$ is the gauge-invariant momentum, and the velocity is it divided by
+The combination $\partial_\mu\varsigma-e A_\mu$ is the gauge-invariant momentum, and the velocity is it divided by
 the mass. The connection is what makes the velocity gauge invariant: a gauge transformation shifts $\varsigma$ and
 $A_\mu$ by the same amount, and the difference does not move.
 
-**The gauge transformation, written out.** Take $\varsigma\mapsto\varsigma+ϙ\chi$ and
+**The gauge transformation, written out.** Take $\varsigma\mapsto\varsigma+e\chi$ and
 $A_\mu\mapsto A_\mu+\partial_\mu\chi$. Then
 
 $$
-\partial_\mu(\varsigma+ϙ\chi)-ϙ(A_\mu+\partial_\mu\chi)
-=\partial_\mu\varsigma-ϙ A_\mu ,
+\partial_\mu(\varsigma+e\chi)-e(A_\mu+\partial_\mu\chi)
+=\partial_\mu\varsigma-e A_\mu ,
 $$
 
 so the mechanical momentum is invariant and the phase alone is not. The phase's gauge-invariant content is its gradient
-modulo the connection; a closed loop encloses a winding of $2\pi$ per flux quantum $h/ϙ$, which is
-the flux quantum $1/ϙ$ for the electron.
+modulo the connection; a closed loop encloses a winding of $2\pi$ per flux quantum $h/e$, which is
+the flux quantum $1/e$ for the electron.
 
 **Why the phase is the potential.** The phase's gradient is the velocity's potential, and the connection's presence is
 the statement that the velocity is a *mechanical* momentum and not a canonical one. The distinction is the whole
 content of the minimal coupling in the fluid language: the canonical momentum is $\partial\varsigma$, the mechanical
-momentum is $\partial\varsigma-ϙ A$, and only the second is the velocity.
+momentum is $\partial\varsigma-e A$, and only the second is the velocity.
 
 **The stationary states.** A stationary state has $\partial_0\varsigma=\mu$, the chemical potential, and the velocity
-is $\vec v=(\nabla\varsigma-ϙ\vec A)/m$. The London equation is this line with the phase frozen,
-$\vec j=-(ϙ^{2}n/m)\vec A$, and the Meissner effect is the resulting screening. Taking the curl gives
-$\nabla\times\vec j=-(ϙ^{2}n/m)\vec B$, and Ampere's law turns that into
-$\nabla^{2}\vec B=(ϙ^{2}n/m)\vec B$, whose decay length is $\lambda=1/\omega_p$. At the copper density
+is $\vec v=(\nabla\varsigma-e\vec A)/m$. The London equation is this line with the phase frozen,
+$\vec j=-(e^{2}n/m)\vec A$, and the Meissner effect is the resulting screening. Taking the curl gives
+$\nabla\times\vec j=-(e^{2}n/m)\vec B$, and Ampere's law turns that into
+$\nabla^{2}\vec B=(4\pi e^{2}n/m)\vec B$, whose decay length is $\lambda=1/\omega_p$. At the copper density
 $n=5.652\times10^{-75}$ the plasma frequency is $\omega_p=2.216\times10^{-27}$, so
 $\lambda=4.443\times10^{26}$.
 
@@ -148,7 +148,7 @@ $$
 +\underbrace{\tilde u_{\mathrm r}^{-1}\partial_{\imath}\tilde u_{\mathrm r}}_{\text{real vector part}} .
 $$
 
-**The four types are irreducible, and central multiplication preserves type.** The four brackets are the four types of an element: real central scalar, central imaginary, Hermitian, real vector part. Minimal coupling adds $2\pi iϙ\tilde A_\Phi$ — central imaginary in the temporal slot, Hermitian in the spatial ones — and a central element is a combination of the first two types. Multiplication by it maps each bracket into a bracket of the **same** type. So:
+**The four types are irreducible, and central multiplication preserves type.** The four brackets are the four types of an element: real central scalar, central imaginary, Hermitian, real vector part. Minimal coupling adds $2\pi ie\tilde A_\Phi$ — central imaginary in the temporal slot, Hermitian in the spatial ones — and a central element is a combination of the first two types. Multiplication by it maps each bracket into a bracket of the **same** type. So:
 
 | bracket | type | can the connection reach it? | what it carries |
 |---|---|---|---|
@@ -161,7 +161,7 @@ $$
 
 **The spin-half reading, which is the row's content.** Because the rotor's bracket is closed to a central connection:
 
-- **The charge adds a force and no direct torque.** The momentum balance gains $-ϙF_{\imath\jmath}J_{\jmath}$; a torque would have to be a term in the rotor bracket, and there is none. In the polar chart the magnetic moment is **not** a rotor rotation.
+- **The charge adds a force and no direct torque.** The momentum balance gains $-eF_{\imath\jmath}J_{\jmath}$; a torque would have to be a term in the rotor bracket, and there is none. In the polar chart the magnetic moment is **not** a rotor rotation.
 - **The spin direction is coupling-blind.** A central multiplication cannot reach inside $\tilde U_{\Psi,\mathrm b}\tilde u_{\mathrm r}$ to change one factor and not the other, so the spin's kinematics — its direction as a function of the rotor alone — survives the coupling intact. This is stronger than "the coupling is small": it holds at every order and every field strength.
 - **Every observed precession is a composition.** The field curves the boost and the spin is transported by the boost; what the laboratory calls precession is the rotor's own rate composed with the frame's transport — Thomas precession — and not a torque applied to the spin.
 - **No abelian coupling closes the spin-half chart.** If the missing closure were about the brackets the connection reaches, a longer equation might supply it; it is about the rotor's transport, and **a longer equation in the reachable brackets cannot constrain the unreachable ones.** The coupling adds no fifth bracket.
@@ -172,42 +172,39 @@ $$
 
 ## The Equations
 
-**The continuity equation.** $\partial_\mu j_\mu=0$ with $j_\mu=ϙ n v_\mu$. It is the current conservation, and
+**The continuity equation.** $\partial_\mu j_\mu=0$ with $j_\mu=e n v_\mu$. It is the current conservation, and
 it is the Noether identity of the local phase. Varying the polar Lagrangian
-$\mathcal L=-(1/(2\pi))n(\partial_0\varsigma-ϙ A_0)-n(\nabla\varsigma-ϙ\vec A)^{2}/(2m)-nV(n)$ with respect to
+$\mathcal L=-(1/(2\pi))n(\partial_0\varsigma-e A_0)-n(\nabla\varsigma-e\vec A)^{2}/(2m)-nV(n)$ with respect to
 $\varsigma$ gives $\partial_0 n+\nabla\cdot(n\vec v)=0$; the covariant form is the display.
 
 **The Euler equation.** The material derivative of the velocity is the Lorentz force plus the pressure's gradient:
 
 $$
-m v_\nu\partial_\nu v_\mu=ϙ F_{\mu\nu}v_\nu-\frac{1}{n}\partial_\mu p .
+m v_\nu\partial_\nu v_\mu=e F_{\mu\nu}v_\nu-\frac{1}{n}\partial_\mu p .
 $$
 
 The first term is the Lorentz force density per charge, and the second is the pressure's. The equation is the
 conservation of the stress tensor's projection along the flow. Write the perfect fluid's stress as
 $T_{\mu\nu}=(\epsilon+p)v_\mu v_\nu-p\,\delta_{\mu\nu}$ and impose
-$\partial_\mu T_{\mu\nu}=ϙ F_{\nu\rho}j_\rho$; projecting transverse to $v$,
+$\partial_\mu T_{\mu\nu}=e F_{\nu\rho}j_\rho$; projecting transverse to $v$,
 
 $$
 (\epsilon+p)v_\mu\partial_\mu v_\nu
-=\bigl(\delta_{\nu\rho}-v_\nu v_\rho\bigr)\bigl(ϙ nF_{\rho\sigma}v_\sigma-\partial_\rho p\bigr),
+=\bigl(\delta_{\nu\rho}-v_\nu v_\rho\bigr)\bigl(e nF_{\rho\sigma}v_\sigma-\partial_\rho p\bigr),
 $$
 
 and for cold matter $\epsilon=mn$, $p=0$, the division by $n$ returns the display. The projector is why only the
 transverse pressure gradient accelerates: the longitudinal part is absorbed into the enthalpy, and that absorption is
 the definition of $\Pi$.
 
-**The Maxwell equation.** $\partial_\mu F_{\mu\nu}=j_\nu$ with the fluid's current as the source. The fluid and the
-field are one system: the field moves the fluid and the fluid sources the field. In the category's units there is no
-$4\pi$ in this equation; the charge $ϙ$ carries it, which is why $ϙ^{2}=4\pi\alpha$ and why the plasma
-frequency below has no stray $4\pi$.
+**The Maxwell equation.** $\partial_\mu F_{\mu\nu}=4\pi j_\nu$ with the fluid's current as the source, in the unrationalized convention $\epsilon_0=1$ where $e^{2}=\alpha_u=1/861.023$ and the Coulomb potential is $e/r$. The fluid and the field are one system: the field moves the fluid and the fluid sources the field. The plasma frequency below therefore carries the explicit $4\pi$.
 
 **The four equations, side by side.**
 
 | equation | the display | what it states | the limit that flattens it |
 |---|---|---|---|
 | continuity | $\partial_\mu j_\mu=0$ | number conservation | incompressible: $\nabla\cdot\vec v=0$ |
-| Euler | $m v\cdot\partial v=ϙ F\cdot v-\partial\Pi$ | momentum balance along the flow | neutral: $q=0$, Bernoulli |
+| Euler | $m v\cdot\partial v=e F\cdot v-\partial\Pi$ | momentum balance along the flow | neutral: $q=0$, Bernoulli |
 | Maxwell | $\partial_\mu F_{\mu\nu}=j_\nu$ | the field is sourced by the fluid | vacuum: $j=0$, free waves |
 | state | $p=p(n,\epsilon)$ | the closure | dust: $p=0$ |
 
@@ -215,7 +212,7 @@ frequency below has no stray $4\pi$.
 
 $$
 \partial_0\vec\omega-\nabla\times(\vec v\times\vec\omega)
-=-\frac{ϙ}{m}\partial_0\vec B+\frac{ϙ}{m}\nabla\times(\vec v\times\vec B)
+=-\frac{e}{m}\partial_0\vec B+\frac{e}{m}\nabla\times(\vec v\times\vec B)
 +\frac{\nabla n\times\nabla p}{mn^{2}},
 $$
 
@@ -226,7 +223,7 @@ $$
 \partial_0\vec\omega_c-\nabla\times(\vec v\times\vec\omega_c)
 =\frac{\nabla n\times\nabla p}{mn^{2}},
 \qquad
-\vec\omega_c=\vec\omega+\frac{ϙ}{m}\vec B .
+\vec\omega_c=\vec\omega+\frac{e}{m}\vec B .
 $$
 
 For barotropic flow the right side vanishes, and $\vec\omega_c$ is frozen into the flow: its flux through a material
@@ -249,7 +246,7 @@ articles are a different object — two *fields*, not two phases of one — and 
 The category's content is several charged species, so the fluid is several fluids.
 
 **One flow each.** Each species $f$ has its density $n_f$ and its velocity $v_{f\mu}$, and its current is
-$j_{f\mu}=ϙ Q_fn_fv_{f\mu}$. The species do not share a velocity: an electron and an ion at the same point have
+$j_{f\mu}=e Q_fn_fv_{f\mu}$. The species do not share a velocity: an electron and an ion at the same point have
 different velocities, and the difference is a current even when the total charge density vanishes.
 
 **One common field.** Every species couples to the same $A_\mu$ with its own charge, so the field's source is the sum
@@ -264,14 +261,14 @@ longitudinal mode gapped and the photon massive inside the medium.
 the category's fluid is a multi-fluid and not a single one.
 
 **The plasma frequency, derived from the rule.** Displace species $f$ by $\xi_f$; its equation is
-$m_f\ddot\xi_f=Q_fϙ\vec E$, and its charge density changes by $\delta\rho_f=-ϙ Q_fn_f\nabla\cdot\xi_f$.
+$m_f\ddot\xi_f=Q_fe\vec E$, and its charge density changes by $\delta\rho_f=-e Q_fn_f\nabla\cdot\xi_f$.
 Poisson's law $\nabla\cdot\vec E=\sum_f\delta\rho_f$, differentiated twice in time, gives
 
 $$
 \nabla\cdot\ddot{\vec E}
-=-\sum_f\frac{ϙ^{2}Q_f^{2}n_f}{m_f}\nabla\cdot\vec E
+=-\sum_f\frac{e^{2}Q_f^{2}n_f}{m_f}\nabla\cdot\vec E
 \qquad\Longrightarrow\qquad
-\omega_p^{2}=\sum_f\frac{ϙ^{2}Q_f^{2}n_f}{m_f},
+\omega_p^{2}=\sum_f\frac{4\pi e^{2}Q_f^{2}n_f}{m_f},
 $$
 
 which is the rule's quantitative content: the frequencies add in quadrature, one term per flow. For copper with
@@ -285,7 +282,7 @@ $5.135\times10^{-29}$.
 | proton | $5.652\times10^{-75}$ | $+1$ | $1836\,m_e$ | $1.312\times10^{-30}$ |
 
 **The neutrality and the screening length.** The constraint $\sum_fQ_fn_f=0$ is exact on scales longer than the Debye
-length, $\lambda_D=\sqrt{T/(nϙ^{2})}$, which for $T=2.816\times10^{-29}$ and
+length, $\lambda_D=\sqrt{T/(4\pi ne^{2})}$, which for $T=2.816\times10^{-29}$ and
 $n=6.650\times10^{-84}$ is $1.703\times10^{28}$. Below that scale the constraint is violated by thermal
 fluctuations and the multi-fluid description must keep the field's longitudinal mode.
 
@@ -313,14 +310,14 @@ two phases of one field, and the corpus's two-fluid model is two fields.
 
 1. The charts. Three, one fluid: Eulerian, Lagrangian, polar.
 2. The density. $n=\tilde{Ξ}^{\natural}\tilde{Ξ}$; the amplitude is $\sqrt{n}$.
-3. The velocity. $(\partial\varsigma-ϙ A)/m$, gauge invariant under $\varsigma\mapsto\varsigma+ϙ\chi$.
-4. The current. $j_\mu=ϙ nv_\mu$, conserved by the phase's Noether identity.
-5. The copper density. $n=5.652\times10^{-75}$, $ϙ n=1.924\times10^{-76}$.
+3. The velocity. $(\partial\varsigma-e A)/m$, gauge invariant under $\varsigma\mapsto\varsigma+e\chi$.
+4. The current. $j_\mu=e nv_\mu$, conserved by the phase's Noether identity.
+5. The copper density. $n=5.652\times10^{-75}$, $e n=1.924\times10^{-76}$.
 6. The copper current. $v=3.336\times10^{-12}$ gives $j=6.417\times10^{-88}$.
 7. The Euler equation. Lorentz force plus $(1/n)\partial p$; the transverse projector supplies the acceleration.
-8. The vorticity. $\vec\omega+(ϙ/m)\vec B$ is frozen; Faraday's law cancels the field's curl.
+8. The vorticity. $\vec\omega+(e/m)\vec B$ is frozen; Faraday's law cancels the field's curl.
 9. The sound speed. $c_s=v_F/\sqrt{3}=3.035\times10^{-3}$ at copper density.
-10. The plasma frequency. $\omega_p^{2}=\sumϙ^{2}Q_f^{2}n_f/m_f$; copper gives $2.216\times10^{-27}$.
+10. The plasma frequency. $\omega_p^{2}=\sum 4\pi e^{2}Q_f^{2}n_f/m_f$; copper gives $2.216\times10^{-27}$.
 11. The photon energy. $\omega_p=2.216\times10^{-27}$ is $3.529\times10^{-28}$ as a frequency.
 12. The London depth. $\lambda=1/\omega_p=4.443\times10^{26}$.
 13. The Debye length. $1.703\times10^{28}$ at $T=2.816\times10^{-29}$, $n=6.650\times10^{-84}$.
@@ -345,7 +342,7 @@ two-field model.
 | $n$ | the number density, $\tilde{Ξ}^{\natural}\tilde{Ξ}$ |
 | $v_\mu$ | the fluid velocity, dimensionless in these units |
 | $\varsigma$ | the phase, the velocity's potential |
-| $j_\mu$ | the current, $ϙ nv_\mu$ |
+| $j_\mu$ | the current, $e nv_\mu$ |
 | $\Pi$ | the pressure per unit number density, $\partial_\mu\Pi=(1/n)\partial_\mu p$ |
 | $F_{\mu\nu}$ | the field strength |
 | $\omega_p$ | the plasma frequency |

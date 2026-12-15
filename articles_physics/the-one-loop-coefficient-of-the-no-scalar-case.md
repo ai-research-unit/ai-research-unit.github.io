@@ -247,7 +247,7 @@ the neighbouring-objects article's.
 5. The three block-branch leaves: $12$, $14$, $44/3$; the parent $34/3$.
 6. The ordering $12<34/3<14<44/3$ matches the screening each content carries.
 7. Three routes — formula, parent-plus-deletion, trace computation — give the same number.
-8. $b_{0}/2\pi=1.9099$; $8\pi^{2}/b_{0}=6.5797$.
+8. $b_{0}/(2\pi)=1.9099$; $8\pi^{2}/b_{0}=6.5797$.
 9. $12/(34/3)=18/17\approx1.0588$; a ratio of counts, not a mass.
 10. The two-loop coefficient is not computed; the one-loop value is exact.
 

@@ -290,9 +290,9 @@ and it satisfies $\sum_{\imath}\varepsilon_{\imath} p_{\imath}\epsilon_{L,\imath
 $$
 \epsilon_{L,\imath}=\frac{p_{\imath}}{M}+\digamma_{\mathrm{gfx,\imath}} ,
 \qquad
-\digamma_{\mathrm{gfx}}^0=-\frac{E-\lvert\vec p\rvert}{M} ,
+\digamma_{\mathrm{gfx},0}=-\frac{E-\lvert\vec p\rvert}{M} ,
 \qquad
-\digamma_{\mathrm{gfx}}^3=+\frac{E-\lvert\vec p\rvert}{M} ,
+\digamma_{\mathrm{gfx},3}=+\frac{E-\lvert\vec p\rvert}{M} ,
 \qquad
 \frac{E-\lvert\vec p\rvert}{E}=\frac{M^2}{E\left(E+\lvert\vec p\rvert\right)}\to\frac{M^2}{2E^2} .
 $$

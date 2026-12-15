@@ -141,9 +141,9 @@ dynamical form of the article's headline.
 
 ## The Particular Cases
 
-**The QED case, where the tie is exact.** In positronium $v=\alpha$ exactly, and the expansion parameter is the same
+**The QED case, where the tie is exact.** In positronium $v=2\pi\alpha_u$ exactly, and the expansion parameter is the same
 number as the coupling. So the abelian case has the same tie, and the corpus's electromagnetic articles inherit it.
-The difference is only the colour factor: $C_F\alpha_s$ replaces $\alpha$.
+The difference is only the colour factor: $C_F\alpha_s$ replaces $2\pi\alpha_u$.
 
 **The pure-gauge case, where the tie has no content.** Without quarks there is no velocity to expand in, so corner 2
 has nothing to say and the tie is empty. The case is the boundary at which the corner's parameter disappears.
@@ -163,7 +163,7 @@ comfortable; the corner fails there for the width and not for the velocity.
 4. **The bound-state coupling.** At $\alpha_s=0.539$, $v^2=(0.719)^2=0.517$ for $n=1$; the observed $0.25$ sits
    between the two values, which is the confinement's share interpolating them.
 5. **The top's value.** $\alpha_s(m_t)=0.129$ gives $C_F\alpha_s=0.172$ and $v^2=0.0296$.
-6. **The QED comparison.** $v=\alpha=7.297\times10^{-3}$ and $v^2=5.3\times10^{-5}$, which is $2.4\times10^{3}$ times
+6. **The QED comparison.** $v=2\pi\alpha_u=7.297\times10^{-3}$ and $v^2=(2\pi\alpha_u)^2=5.325\times10^{-5}$, which is $2.4\times10^{3}$ times
    smaller than charm's Coulombic $0.127$.
 
 ## Summary
@@ -173,7 +173,7 @@ At $6.5353\times10^{-20}$ that gives $v^2=0.127$; charm's measured $0.25$ is twi
 
 The consequence is that $v$ and $\alpha_s$ are not independent knobs, so a $v\to0$ limit at fixed $\alpha_s$ does
 not exist and a fit that treats them separately is a one-parameter fit with a systematic. The QED case has the same
-tie with $\alpha$ in place of $C_F\alpha_s$.
+tie with $2\pi\alpha_u$ in place of $C_F\alpha_s$.
 
 The corner refuses the independence, refuses the fixed-coupling limit, and refuses to book the measured $v^2$ to the
 velocity alone. The number belongs to the coupling, at the scale of the state, and the article on the hyperfine

@@ -119,7 +119,7 @@ confinement.
 **The gluon.**
 
 $$
-\Delta^{ab}_{\imath\jmath}(k)=\frac{-i\delta_{ab}}{k^2+i\epsilon}\left[\eta_{\imath\jmath}-(1-\zeta)\frac{k_{\imath} k_{\jmath}}{k^2+i\epsilon}\right],
+\Delta_{ab,\imath\jmath}(k)=\frac{-i\delta_{ab}}{k^2+i\epsilon}\left[\eta_{\imath\jmath}-(1-\zeta)\frac{k_{\imath} k_{\jmath}}{k^2+i\epsilon}\right],
 $$
 
 with $\zeta=1$ Feynman gauge and $\zeta=0$ Landau gauge. The colour factor is $\delta_{ab}$: the propagator does not mix
@@ -161,7 +161,7 @@ inconsistent results at one loop.
 **The full vertex.** With legs $(a,\imath)$, $(b,\jmath)$, $(c,\rho)$, $(d,\sigma)$ and all momenta incoming,
 
 $$
-V^{abcd}_{\imath\jmath\rho\sigma}=-ig_s^2\Bigl[f_{abe}f_{cde}\bigl(\eta_{\imath\rho}\eta_{\jmath\sigma}
+V_{abcd,\imath\jmath\rho\sigma}=-ig_s^2\Bigl[f_{abe}f_{cde}\bigl(\eta_{\imath\rho}\eta_{\jmath\sigma}
 -\eta_{\imath\sigma}\eta_{\jmath\rho}\bigr)+\text{two permutations}\Bigr].
 $$
 
@@ -306,11 +306,11 @@ coefficient agree, and the agreement is exact at one loop.
 
 | Symbol | Meaning |
 |---|---|
-| $\Delta^{ab}_{\imath\jmath}$ | gluon propagator |
+| $\Delta_{ab,\imath\jmath}$ | gluon propagator |
 | $S_{ij,f}$ | quark propagator |
 | $D_{ab}$ | ghost propagator |
 | $\zeta$ | gauge parameter |
-| $V^{abcd}$ | four-gluon vertex |
+| $V_{abcd}$ | four-gluon vertex |
 | $f_{abc}$, $d_{abc}$ | structure constants and symmetric tensor |
 | $C_F$, $C_A$, $T_R$ | Casimirs and trace normalisation |
 | $s$, $t$, $u$ | Mandelstam variables |

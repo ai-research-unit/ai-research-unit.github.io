@@ -24,7 +24,7 @@ $$
 \qquad
 F_2(0)=\alpha_u,
 \qquad
-V_{\mathrm{Uehling}}(r)=-\frac{ϙ^{2}}{4\pi r}\Bigl(1+\frac{2\pi\alpha_u}{4\sqrt{\pi}}\,\frac{e^{-2mr}}{(mr)^{3/2}}+\cdots\Bigr)
+V_{\mathrm{Uehling}}(r)=-\frac{e^{2}}{r}\Bigl(1+\frac{2\pi\alpha_u}{4\sqrt{\pi}}\,\frac{e^{-2mr}}{(mr)^{3/2}}+\cdots\Bigr)
 \;}
 $$
 
@@ -33,7 +33,7 @@ first is a longer calculation of the same kind; the second is outside the catego
 content is the fermion list and not the bound states of QCD.
 
 **Standing.** The conventions are those of *Algebra and Element Conventions* and *Frame and Metric Conventions*: the
-metric carries four $+1$, the weight is $\varepsilon=(1,-1,-1,-1)$, the charge is $ϙ$ with $ϙ^{2}/(4\pi)=2\pi\alpha_u$, and
+metric carries four $+1$, the weight is $\varepsilon=(1,-1,-1,-1)$, the charge is $e$ with $e^{2}=\alpha_u=1/861.023$ (unrationalized: Coulomb potential $e/r$, force $e_1e_2/r^{2}$), and
 $h$ enters only through the angle $\theta=2\pi S$. The loop is the one the regulator slot subtracts, and the
 subtraction is dimensional regularisation's.
 
@@ -69,7 +69,7 @@ and the three divergent objects to two constants — which is why the loop is ca
 The one-loop photon self-energy is the fermion bubble,
 
 $$
-\Pi_{\mu\nu}(k)=-ϙ^{2}\int\!\frac{\mathrm d^{4}p}{(2\pi)^{4}}\;
+\Pi_{\mu\nu}(k)=-8\pi^{2}e^{2}\int\!\frac{\mathrm d^{4}p}{(2\pi)^{4}}\;
 \mathrm{tr}\bigl[iL_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}\,S(p)\,iL_{e_{\nu}}R_{\vec e_{\mathrm{spt}(\nu)}}\,S(p-k)\bigr],
 $$
 
@@ -307,7 +307,7 @@ as outside.
 | $\mathbb{B}_{\Psi}$, $\mathbb{B}_{\Phi}$ | the informational and material sectors; Hermitian and anti-Hermitian insertions |
 | $i\vec e_m$, $i\vec e_{\imath}(\cdot)\vec e_z$ | the rotation (single-element) and boost (two-sided) bivector actions |
 | $\Sigma(p)$ | the fermion self-energy |
-| $2\pi\alpha_u$ | $ϙ^{2}/(4\pi)$ |
+| $2\pi\alpha_u$ | the rationalized fine-structure constant, $2\pi e^{2}$ |
 | $m$ | the loop fermion's mass |
 | $V_{\mathrm{Uehling}}$ | the corrected Coulomb potential |
 | $\mu_{\mathrm{IR}}$ | the infrared regulator |

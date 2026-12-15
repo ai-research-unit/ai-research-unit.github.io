@@ -39,12 +39,12 @@ at short distance plus a confining linear term $\sigma$ at large distance. In a 
 **Electron–photon.** The tree-level QED amplitude for $\gamma e^-\to\gamma e^-$ has $s$- and $u$-channel electron exchange. Its polarised squared amplitude is the Klein–Nishina formula
 $$
 \frac{\mathrm d\sigma}{\mathrm d\Omega}
-=\frac{(2\pi\alpha_u)^{2}}{2m_e^2}\left(\frac{\omega'}{\omega}\right)^2
+=\frac{\alpha_u^{2}}{2m_e^2}\left(\frac{\omega'}{\omega}\right)^2
 \left(\frac{\omega'}{\omega}+\frac{\omega}{\omega'}-\sin^2\theta\right),
 \qquad
 \frac{\omega'}{\omega}=\frac{1}{1+(\omega/m_e)(1-\cos\theta)}.
 $$
-In the low-energy limit $\omega\ll m_e$ it reduces to the Thomson cross-section $\sigma_T=8\pi(2\pi\alpha_u)^{2}/(3m_e^2)$; in the high-energy limit it falls as $\ln\omega/\omega$.
+In the low-energy limit $\omega\ll m_e$ it reduces to the Thomson cross-section $\sigma_T=8\pi\alpha_u^{2}/(3m_e^2)$; in the high-energy limit it falls as $\ln\omega/\omega$.
 
 **Quark–photon.** The same diagrams for a quark give $\gamma q\to\gamma q$, with the quark–photon vertex carrying $eQ_f$ and the intermediate propagator the quark mass $m_f$. The kinematic formula is the same with $m_e\to m_f$, $Q_e^2\to Q_f^2$. Because the quark carries colour, the amplitude is a colour-singlet amplitude for each quark leg; the final coloured quark fragments into a jet. There is no $s$-channel photon self-coupling and no scalar exchange.
 
@@ -80,7 +80,7 @@ in the one-loop leading-log form, with thresholds when a fermion mass is crossed
 
 **Positronium ground-state energy.** $E_1=-m_e(2\pi\alpha_u)^{2}/4\simeq-2.222\times10^{-28}$, using $\alpha_u\simeq1/861.023$ and $m_e\simeq1.6698\times10^{-23}$.
 
-**Thomson limit.** $\sigma_T=8\pi(2\pi\alpha_u)^{2}/(3m_e^2)\simeq0.665\times10^{-24}\ \mathrm{cm}^2$, the standard value.
+**Thomson limit.** $\sigma_T=8\pi\alpha_u^{2}/(3m_e^2)\simeq4.054\times10^{40}$ in Planck areas (laboratory value $0.665\times10^{-24}\ \mathrm{cm}^2$), the standard value.
 
 **Anomalous moment.** $a_e=\alpha_u\simeq1.161\times10^{-3}$ at one loop, with $\alpha_u=e^2/(\epsilon_0hc_0)=1/861.023$.
 

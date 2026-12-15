@@ -5,7 +5,7 @@
 
 We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 
-**Claim.** The corner builds exactly one length, $r_e=e^{2} m)=6.956\times10^{19}$, and cannot build the Compton length because it needs the action constant. One radian of it is $9.532\times10^{21}$, and the ratio of the two is $2\pi\alpha_u$ — the same small number as the loop's remainder, up to its $\pi$.
+**Claim.** The corner builds exactly one length, $r_e=e^{2}/m=6.956\times10^{19}$, and cannot build the Compton length because it needs the action constant. One radian of it is $9.532\times10^{21}$, and the ratio of the two is $2\pi\alpha_u$ — the same small number as the loop's remainder, up to its $\pi$.
 
 $$
 \boxed{\;
@@ -58,14 +58,14 @@ The vacuum polarisation's logarithm is $\ln(1/(m_er))$: it is $\ln(1/(2\pi\alpha
 ### 6. What the ladder does in the corpus
 
 - Thomson: $\sigma_T=8\pi r_e^{2}/3=4.054\times10^{40}$, a power of $r_e$; at $r_e$ compared with $1.234\times10^{28}$ the ratio is $5.6\times10^{-6}$.
-- The bound state: binding $\frac12(2\pi\alpha_u)^{2}m=4.444\times10^{-28}$ and radius $a_0=\lambda_{m_e}/(2\pi2\pi\alpha_u)$; the corner can write the energy and not the size.
+- The bound state: binding $\frac12(2\pi\alpha_u)^{2}m=4.444\times10^{-28}$ and radius $a_0=\lambda_{m_e}/(2\pi\,2\pi\alpha_u)$; the corner can write the energy and not the size.
 - The loop: the ramp of the polarisation's logarithm between the two ends.
 
 The coincidence does not say the two lengths are one object. It says the theory has one dimensionless number, and every pair of lengths is a power of it — a weaker and more accurate statement.
 
 ### 7. Two marks, two failures
 
-$r_e$ marks where the classical self-energy's accounting breaks, $\lambda_{m_e}$ where the classical trajectory's notion of position breaks: the first a failure of renormalisation, the second of kinematics, $2\pi\alpha_u$ apart. And $r_e/(\lambda_{m_e}/2\pi)=1/861.023$ is an identity from the definitions, not a coincidence — the corner can measure the import but cannot compute it.
+$r_e$ marks where the classical self-energy's accounting breaks, $\lambda_{m_e}$ where the classical trajectory's notion of position breaks: the first a failure of renormalisation, the second of kinematics, $2\pi\alpha_u$ apart. And $r_e/(\lambda_{m_e}/2\pi)=2\pi\alpha_u=1/137.036$ is an identity from the definitions, not a coincidence — the corner can measure the import but cannot compute it.
 
 ## The Ladder
 

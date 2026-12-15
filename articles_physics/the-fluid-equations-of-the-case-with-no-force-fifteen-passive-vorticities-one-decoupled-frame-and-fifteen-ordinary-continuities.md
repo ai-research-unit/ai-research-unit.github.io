@@ -110,7 +110,7 @@ The four readings, and what each establishes:
 The definition, and it is operational rather than verbal. A charge is a density that can be integrated over a spacelike slice and returns a constant, so a charge is an *ordinarily* conserved combination of the fifteen currents:
 
 $$
-Q[c]=\int_{\Sigma}\sum_{a}c_{a}\,j_{a}^{t}\,d^{3}r,
+Q[c]=\int_{\Sigma}\sum_{a}c_{a}\,j_{a,t}\,d^{3}r,
 \qquad
 \frac{dQ[c]}{dt}=0
 \iff
@@ -551,7 +551,7 @@ The frame leaves the connection and keeps everything else. $\Omega$ becomes the 
 | $m^{2}_{(k,l)}$ | $g_{4}^{2}(\rho_{k}-\rho_{l})^{2}$, the stratification stiffness; identically zero here |
 | $\rho_{k}$ | the four eigenvalue labels of $\Xi$, $\rho_{1}\ge\dots\ge\rho_{4}$ |
 | $\theta_{4}$ | coefficient of the helicity term; one constant, fifteen abelian invariants at $g_{4}=0$ |
-| $Q[c]$ | $\int_{\Sigma}\sum_{a}c_{a}j_{a}^{t}$; a charge, and conserved exactly when $\partial\!\cdot\!(\sum_{a}c_{a}j_{a})=0$ ordinarily |
+| $Q[c]$ | $\int_{\Sigma}\sum_{a}c_{a}j_{a,t}$; a charge, and conserved exactly when $\partial\!\cdot\!(\sum_{a}c_{a}j_{a})=0$ ordinarily |
 | $\mathrm{PU}(4)$ | the faithful symmetry of the scalar sector; $U(4)$ modulo its centre, which acts trivially on Hermitian $\Xi$ |
 | $F_{a,\imath\jmath}$ | $\partial_{\imath}A_{a,\jmath}-\partial_{\jmath}A_{a,\imath}$; at $g_{4}=0$ the whole curvature |
 

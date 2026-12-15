@@ -77,7 +77,7 @@ the eighty nonzero brackets are the whole of its colour content.
 **The four-gauge vertex.**
 
 $$
-V^{abcd}_{\imath\jmath\kappa\lambda}
+V_{abcd,\imath\jmath\kappa\lambda}
 =-ig_{4}^{2}\Bigl[f_{abe}f_{cde}\bigl(g_{\imath\kappa}g_{\jmath\lambda}-g_{\imath\lambda}g_{\jmath\kappa}\bigr)
 +\text{two permutations}\Bigr],
 $$
@@ -272,7 +272,7 @@ literature.
 | symbol | meaning |
 | --- | --- |
 | $V_{abc,\imath\jmath\kappa}$ | the three-gauge vertex, $g_{4}f_{abc}$ times momenta |
-| $V^{abcd}_{\imath\jmath\kappa\lambda}$ | the four-gauge vertex, $g_{4}^{2}$ times two brackets |
+| $V_{abcd,\imath\jmath\kappa\lambda}$ | the four-gauge vertex, $g_{4}^{2}$ times two brackets |
 | $V_{a,\imath}$ | $g_{4}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}t_{a}$, the fermion–gauge vertex |
 | $C_{A}=4$, $C_{F}=15/8$ | the two Casimirs the amplitudes use |
 | $32/15$ | $C_{A}/C_{F}$, the self-coupling's excess |

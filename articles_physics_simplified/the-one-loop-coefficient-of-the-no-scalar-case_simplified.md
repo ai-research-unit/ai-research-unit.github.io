@@ -38,7 +38,7 @@ The formula; the parent with the deletion restored ($34/3+2/3$); the three trace
 
 ### 5. The units the running uses
 
-$b_{0}/2\pi=1.9099$; $8\pi^{2}/b_{0}=6.5797$. Quoted once so that later articles need not repeat the arithmetic.
+$b_{0}/(2\pi)=1.9099$; $8\pi^{2}/b_{0}=6.5797$. Quoted once so that later articles need not repeat the arithmetic.
 
 ### 6. The content meter
 

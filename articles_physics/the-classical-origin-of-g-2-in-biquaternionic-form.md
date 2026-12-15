@@ -5,9 +5,9 @@
 
 ## Introduction
 
-The companion articles *Larmor Precession and the Classical Magnetic Moment in Biquaternionic Form* and *The Einstein–de Haas and Barnett Effects in Biquaternionic Form* both work with one number they do not fix: the gyromagnetic ratio $\gamma$, the constant that ties a magnetic moment to its angular momentum, $\vec\mu = \gamma\vec S$. Expressed through the dimensionless gyromagnetic factor $g$ by $\gamma = g\,ϙ/2m$, the number is $g = 1$ for the magnetism of an ordinary current and $g = 2$ for the intrinsic magnetism of a spin. This article asks where the second value comes from, and answers it **classically and algebraically**: the factor two is the **double-cover factor** of the biquaternion rotation rotor, present in the algebra before any quantization, and not a dynamical accident of a particular charge distribution.
+The companion articles *Larmor Precession and the Classical Magnetic Moment in Biquaternionic Form* and *The Einstein–de Haas and Barnett Effects in Biquaternionic Form* both work with one number they do not fix: the gyromagnetic ratio $\gamma$, the constant that ties a magnetic moment to its angular momentum, $\vec\mu = \gamma\vec S$. Expressed through the dimensionless gyromagnetic factor $g$ by $\gamma = g\,e/2m$, the number is $g = 1$ for the magnetism of an ordinary current and $g = 2$ for the intrinsic magnetism of a spin. This article asks where the second value comes from, and answers it **classically and algebraically**: the factor two is the **double-cover factor** of the biquaternion rotation rotor, present in the algebra before any quantization, and not a dynamical accident of a particular charge distribution.
 
-The subject is set up to separate two questions that are easily confused. The first is the *absolute* normalization of the moment, which is fixed by the definition $\vec\mu = \tfrac{1}{2}\int\vec r\times\vec j\,d^3r$ together with the charge and mass of the carrier, and which is the content of the convective theorem below: a rigid rotor whose charge and mass densities are proportional has $\gamma = ϙ/2m$, that is $g = 1$. The second is the *relative* factor between the convective and the intrinsic cases, and it is this factor, equal to two, that the article derives. The derivation is a statement about the representations in which the two couplings of one charged configuration are carried: the electromagnetic coupling is the phase of the central $\mathrm{U}(1)$ and acts with weight one, while the angular momentum couples to the rotation and acts with weight one half on an intrinsic spin and weight one on an orbital vector. The gyromagnetic ratio is the ratio of the two weights, and the ratio is two.
+The subject is set up to separate two questions that are easily confused. The first is the *absolute* normalization of the moment, which is fixed by the definition $\vec\mu = \tfrac{1}{2}\int\vec r\times\vec j\,d^3r$ together with the charge and mass of the carrier, and which is the content of the convective theorem below: a rigid rotor whose charge and mass densities are proportional has $\gamma = e/2m$, that is $g = 1$. The second is the *relative* factor between the convective and the intrinsic cases, and it is this factor, equal to two, that the article derives. The derivation is a statement about the representations in which the two couplings of one charged configuration are carried: the electromagnetic coupling is the phase of the central $\mathrm{U}(1)$ and acts with weight one, while the angular momentum couples to the rotation and acts with weight one half on an intrinsic spin and weight one on an orbital vector. The gyromagnetic ratio is the ratio of the two weights, and the ratio is two.
 
 The article is careful about what is derived and what is imported. The value $g=2$ is **fixed as a ratio** by the algebra, and this is what the two companion articles presuppose. The *magnitude* of the moment — one Bohr magneton $\mu_B = e\dfrac{1}{4\pi\nu_{m_e}}$ for the electron spin — is not fixed by the classical algebra, which has no $\frac{1}{2\pi}$; it is imported from the quantum normalization. The dynamical derivation of the coefficient $1/2m$ from the relativistic Dirac equation is likewise standard and is cited, not reproduced: it is a result of the companion articles *The Dirac Equation in Biquaternionic Form: Solutions and the Non-Relativistic Limit* and *The Electron in Biquaternionic Form*, which obtain $g=2$ by eliminating the small component. The two accounts agree, and they agree because they compute the same double-cover factor: the relativistic one dynamically, the non-relativistic one algebraically.
 
@@ -23,14 +23,14 @@ The gyromagnetic ratio and the gyromagnetic factor are defined by
 
 $$
 \vec\mu = \gamma\,\vec S
-= g\,\frac{ϙ}{2m}\,\vec S,
+= g\,\frac{e}{2m}\,\vec S,
 \qquad
-\gamma = g\,\frac{ϙ}{2m},
+\gamma = g\,\frac{e}{2m},
 \qquad
-g = \frac{2m}{ϙ}\frac{\mu}{S},
+g = \frac{2m}{e}\frac{\mu}{S},
 $$
 
-so that $g$ is dimensionless and is the ratio of the moment to the elementary moment $(ϙ/2m)S$ that a uniformly charged and uniformly massive body would carry. For orbital magnetism $g = 1$; for the intrinsic magnetism of a spin it is $g\approx 2$, and the measured value for the electron is $g/2 = 1.00115965218$. The value of $g$, unlike the magnitude of the moment, is independent of the invertibles and of the particular carrier, and it is the number the two companion articles measure.
+so that $g$ is dimensionless and is the ratio of the moment to the elementary moment $(e/2m)S$ that a uniformly charged and uniformly massive body would carry. For orbital magnetism $g = 1$; for the intrinsic magnetism of a spin it is $g\approx 2$, and the measured value for the electron is $g/2 = 1.00115965218$. The value of $g$, unlike the magnitude of the moment, is independent of the invertibles and of the particular carrier, and it is the number the two companion articles measure.
 
 ### The Moment and the Angular Momentum in the Algebra
 
@@ -46,7 +46,7 @@ $$
 
 with the intrinsic moment's informational-sector representative $\mu_{\imath}\,i\vec e_{\imath}\in\mathbb{B}_{\Psi}$ available when the moment is paired with the spin observable. The gyromagnetic relation is therefore a scalar proportionality between two elements of the *same* vector slot, and in the algebra the question of $g$ is the question of what fixes that scalar.
 
-Two couplings must be compared. The electromagnetic coupling is through the central phase: an element of the algebra of charge $ϙ$ transforms as $\tilde{Ξ}\to \exp(i\theta_{\mathrm{cph}})\tilde{Ξ}$ under a central phase, and the phase lives in the centre of the algebra, shared by both sectors. The rotational coupling is through the rotor: an element transforms by left multiplication by a unit real quaternion,
+Two couplings must be compared. The electromagnetic coupling is through the central phase: an element of the algebra of charge $e$ transforms as $\tilde{Ξ}\to \exp(i\theta_{\mathrm{cph}})\tilde{Ξ}$ under a central phase, and the phase lives in the centre of the algebra, shared by both sectors. The rotational coupling is through the rotor: an element transforms by left multiplication by a unit real quaternion,
 
 $$
 \tilde{Ξ} \;\longmapsto\; \tilde u(\theta,\vec u)\,\tilde{Ξ},
@@ -89,20 +89,20 @@ are the charge and mass inertia tensors. The two tensors are built from the same
 If the charge density is proportional to the mass density,
 
 $$
-\rho_c(\vec r) = \frac{ϙ}{m}\,\rho_m(\vec r),
+\rho_c(\vec r) = \frac{e}{m}\,\rho_m(\vec r),
 $$
 
-then the two tensors are proportional, $\mathcal{M} = (ϙ/m)I$, and the moment is
+then the two tensors are proportional, $\mathcal{M} = (e/m)I$, and the moment is
 
 $$
-\vec\mu = \frac{1}{2}\,\frac{ϙ}{m}\,I\,\vec\omega
-= \frac{ϙ}{2m}\,\vec L.
+\vec\mu = \frac{1}{2}\,\frac{e}{m}\,I\,\vec\omega
+= \frac{e}{2m}\,\vec L.
 $$
 
 The gyromagnetic ratio is the convective value
 
 $$
-\boxed{\;\gamma_{\mathrm{conv}} = \frac{ϙ}{2m},
+\boxed{\;\gamma_{\mathrm{conv}} = \frac{e}{2m},
 \qquad g = 1\;},
 $$
 
@@ -131,12 +131,12 @@ The values are the standard moments of inertia and their charge analogues. The t
 The general condition for the convective value $g=2$ is read off the definition,
 
 $$
-g = \frac{2m}{ϙ}\frac{\mu}{L} = \frac{m}{ϙ}\frac{\mathcal{M}_{zz}}{I_{zz}} = 2
+g = \frac{2m}{e}\frac{\mu}{L} = \frac{m}{e}\frac{\mathcal{M}_{zz}}{I_{zz}} = 2
 \qquad\Longleftrightarrow\qquad
-\mathcal{M}_{zz} = 2\,\frac{ϙ}{m}\,I_{zz},
+\mathcal{M}_{zz} = 2\,\frac{e}{m}\,I_{zz},
 $$
 
-a single scalar condition for rotation about a given axis, and a tensor condition in general. A generic rigid body does not satisfy it. The condition can be met by a deliberate choice: a body whose charge is concentrated on the equator of a sphere, with $\mathcal{M}_{zz} = ϙa^2$, meets it when the mass is distributed as the combination
+a single scalar condition for rotation about a given axis, and a tensor condition in general. A generic rigid body does not satisfy it. The condition can be met by a deliberate choice: a body whose charge is concentrated on the equator of a sphere, with $\mathcal{M}_{zz} = ea^2$, meets it when the mass is distributed as the combination
 
 $$
 I_{zz} = \frac{1}{2}\,ma^2
@@ -196,16 +196,16 @@ The gyromagnetic ratio compares the electromagnetic coupling of a configuration 
 - the **electromagnetic coupling** is the phase of the central $\mathrm{U}(1)$ generated by $i$, and both the material and the intrinsic configuration transform with **weight one** under it, because the phase is central and multiplies every element once;
 - the **rotational coupling** is the phase of the rotor, and a material (orbital) configuration transforms with **weight one** under it while an intrinsic (spin) configuration transforms with **weight one half**.
 
-The moment is the first spatial moment of the electromagnetic current, and the angular momentum is the Noether charge of the rotation. Their ratio, for a configuration of charge $ϙ$ and mass $m$, is fixed up to the common convective normalization by the ratio of the two weights:
+The moment is the first spatial moment of the electromagnetic current, and the angular momentum is the Noether charge of the rotation. Their ratio, for a configuration of charge $e$ and mass $m$, is fixed up to the common convective normalization by the ratio of the two weights:
 
 $$
-\frac{\mu}{L} = \frac{ϙ}{2m}\cdot\frac{w_{\mathrm{U}(1)}}{w_{\mathrm{rot}}} .
+\frac{\mu}{L} = \frac{e}{2m}\cdot\frac{w_{\mathrm{U}(1)}}{w_{\mathrm{rot}}} .
 $$
 
-For a convective (orbital) configuration, $w_{\mathrm{U}(1)} = 1$ and $w_{\mathrm{rot}} = 1$, so $\mu/L = ϙ/2m$ and $g = 1$, which is the convective theorem. For an intrinsic (spin) configuration, $w_{\mathrm{U}(1)} = 1$ and $w_{\mathrm{rot}} = \tfrac{1}{2}$, so
+For a convective (orbital) configuration, $w_{\mathrm{U}(1)} = 1$ and $w_{\mathrm{rot}} = 1$, so $\mu/L = e/2m$ and $g = 1$, which is the convective theorem. For an intrinsic (spin) configuration, $w_{\mathrm{U}(1)} = 1$ and $w_{\mathrm{rot}} = \tfrac{1}{2}$, so
 
 $$
-\frac{\mu}{S} = \frac{ϙ}{2m}\cdot\frac{1}{1/2} = \frac{ϙ}{m},
+\frac{\mu}{S} = \frac{e}{2m}\cdot\frac{1}{1/2} = \frac{e}{m},
 \qquad
 \boxed{\;g = 2\;}
 $$
@@ -220,7 +220,7 @@ $$
 \tilde{S}_{\Psi,k}B_{\imath} =\frac{1}{4\pi}\,i\vec B \in  \mathbb{B}_{\Psi} ,
 $$
 
-the Hermitian element that the companion article on the Dirac non-relativistic limit identifies with the Pauli spin term $-\tfrac{ϙ/\nu_m}{2}\boldsymbol{\sigma}\cdot\vec B$. Writing it as $-\vec\mu\cdot\vec B$ with $\vec\mu = (ϙ/m)\vec S$ gives the intrinsic gyromagnetic ratio $ϙ/m$, and the factor two relative to the convective ratio $ϙ/2m$ is the same half-weight of the spin: the field couples to the full vector slot $i\vec e_{\imath}$ with weight one, while the angular momentum of the spin is generated through the half-unit $g_{\imath} = -\tfrac{1}{2}\vec e_{\imath}$. The mismatch of the whole against the half is the factor two.
+the Hermitian element that the companion article on the Dirac non-relativistic limit identifies with the Pauli spin term $-\tfrac{e/\nu_m}{2}\boldsymbol{\sigma}\cdot\vec B$. Writing it as $-\vec\mu\cdot\vec B$ with $\vec\mu = (e/m)\vec S$ gives the intrinsic gyromagnetic ratio $e/m$, and the factor two relative to the convective ratio $e/2m$ is the same half-weight of the spin: the field couples to the full vector slot $i\vec e_{\imath}$ with weight one, while the angular momentum of the spin is generated through the half-unit $g_{\imath} = -\tfrac{1}{2}\vec e_{\imath}$. The mismatch of the whole against the half is the factor two.
 
 ### Why the Ratio, and Not the Scale
 
@@ -255,14 +255,14 @@ For a pure orbital state, $s=0$ and $s_{\mathrm{tot}}=l$, the fraction vanishes 
 The dynamical derivation of the same number is standard and is the tree-level result of the Dirac equation. Carrying the biquaternion Dirac equation to the non-relativistic regime and eliminating the small component leaves the Pauli equation with the spin term
 
 $$
--\frac{ϙ}{4\pi \,m}\,\boldsymbol{\sigma}\cdot\vec B
+-\frac{e}{4\pi \,m}\,\boldsymbol{\sigma}\cdot\vec B
 \;\longleftrightarrow\;
--\frac{ϙ}{4\pi \,m}\,i\vec B \in \mathbb{B}_{\Psi} ,
+-\frac{e}{4\pi \,m}\,i\vec B \in \mathbb{B}_{\Psi} ,
 $$
 
 Here $\nu_m=m$ is the mass wave number, the inverse of the mass length.
 
-whose comparison with $-\vec\mu\cdot\vec B$ gives $\vec\mu = (ϙ/m)\vec S$ and hence $g=2$. The coefficient $1/2m$ is produced by the elimination and is not inserted. The computation is performed in the companion articles *The Dirac Equation in Biquaternionic Form: Solutions and the Non-Relativistic Limit* and *The Electron in Biquaternionic Form*, and it is the standard Dirac result; it is cited here as the standard dynamical account, not rederived.
+whose comparison with $-\vec\mu\cdot\vec B$ gives $\vec\mu = (e/m)\vec S$ and hence $g=2$. The coefficient $1/2m$ is produced by the elimination and is not inserted. The computation is performed in the companion articles *The Dirac Equation in Biquaternionic Form: Solutions and the Non-Relativistic Limit* and *The Electron in Biquaternionic Form*, and it is the standard Dirac result; it is cited here as the standard dynamical account, not rederived.
 
 The relation between the two accounts is this. The relativistic elimination produces the $1/2m$ coefficient from the two-component structure of the Dirac field, and the two-component structure is the double cover; the non-relativistic account of this article reads the same double cover directly off the rotor, with the half-unit generator and the weight one half. Both compute the factor two, one from the dynamics of the mass term and one from the algebra of the rotation, and the two agree. The advantage of the algebraic account is that it exhibits $g=2$ as a property of the *representation* of the intrinsic angular momentum, and therefore as a classical, non-quantum feature of the framework rather than a consequence of the mass term.
 
@@ -280,15 +280,15 @@ and the anomaly $a=(g-2)/2$ is the one-loop Schwinger value $a\approx\alpha_u = 
 
 ## Summary
 
-The gyromagnetic factor $g$, defined by $\vec\mu = g(ϙ/2m)\vec S$, compares the magnetic moment of a charged configuration to its angular momentum. For a **convective** configuration — a rigid rotor whose charge current is the motion of its charge density — the moment and the angular momentum are the two inertia integrals $\vec\mu = \tfrac{1}{2}\mathcal{M}\vec\omega$ and $\vec L = I\vec\omega$, and proportional charge and mass densities give
+The gyromagnetic factor $g$, defined by $\vec\mu = g(e/2m)\vec S$, compares the magnetic moment of a charged configuration to its angular momentum. For a **convective** configuration — a rigid rotor whose charge current is the motion of its charge density — the moment and the angular momentum are the two inertia integrals $\vec\mu = \tfrac{1}{2}\mathcal{M}\vec\omega$ and $\vec L = I\vec\omega$, and proportional charge and mass densities give
 
 $$
-\vec\mu = \frac{ϙ}{2m}\,\vec L,
+\vec\mu = \frac{e}{2m}\,\vec L,
 \qquad
 g = 1 .
 $$
 
-This is the classical convective theorem. Values other than one are attainable when the densities differ, but $g=2$ requires the fine-tuned condition $\mathcal{M}_{zz} = 2(ϙ/m)I_{zz}$; it holds, for example, for a body whose charge is on the equator and whose mass is $5/8$ uniform and $3/8$ on a shell. Convective magnetism is therefore not pinned to two.
+This is the classical convective theorem. Values other than one are attainable when the densities differ, but $g=2$ requires the fine-tuned condition $\mathcal{M}_{zz} = 2(e/m)I_{zz}$; it holds, for example, for a body whose charge is on the equator and whose mass is $5/8$ uniform and $3/8$ on a shell. Convective magnetism is therefore not pinned to two.
 
 The **intrinsic** magnetic moment is not a convective current, and its gyromagnetic factor is fixed by the representation of its angular momentum. In the biquaternion algebra the intrinsic angular momentum is generated by the half-unit
 
@@ -301,13 +301,13 @@ $$
 with observable $\tilde{S}_{\Psi,k} = -i\,\frac{1}{2\pi}\,g_{\imath}=\frac{1}{4\pi}i\vec e_{\imath}$, and the rotation rotor $\tilde u = \exp(\tfrac{\theta}{2}\sum_{\imath\in\{x,y,z\}} \vec u_{\imath}\vec e_{\imath})$ is a double cover, $\tilde u(\theta+2\pi) = -\tilde u(\theta)$. A material vector transforms with weight one under the rotation and returns after $2\pi$; an intrinsic state transforms with weight one half and returns only after $4\pi$. The electromagnetic coupling is the central $\mathrm{U}(1)$ phase and acts with weight one on both. The gyromagnetic ratio is the ratio of the two weights,
 
 $$
-\frac{\mu}{S} = \frac{ϙ}{2m}\cdot\frac{w_{\mathrm{U}(1)}}{w_{\mathrm{rot}}},
+\frac{\mu}{S} = \frac{e}{2m}\cdot\frac{w_{\mathrm{U}(1)}}{w_{\mathrm{rot}}},
 $$
 
-so that the orbital case ($w_{\mathrm{rot}}=1$) gives $\mu/L = ϙ/2m$ and $g=1$, and the intrinsic case ($w_{\mathrm{rot}}=\tfrac{1}{2}$) gives
+so that the orbital case ($w_{\mathrm{rot}}=1$) gives $\mu/L = e/2m$ and $g=1$, and the intrinsic case ($w_{\mathrm{rot}}=\tfrac{1}{2}$) gives
 
 $$
-\frac{\mu}{S} = \frac{ϙ}{m},
+\frac{\mu}{S} = \frac{e}{m},
 \qquad
 \boxed{\;g = 2\; }.
 $$
@@ -319,8 +319,8 @@ The factor two is thus the double-cover factor of the biquaternion rotor, an alg
 | Symbol | Meaning |
 |---|---|
 | $\vec\mu = \gamma\vec S$ | Magnetic moment; gyromagnetic relation |
-| $\gamma = g\,ϙ/2m$ | Gyromagnetic ratio |
-| $g = 2m\mu/(ϙS)$ | Gyromagnetic factor |
+| $\gamma = g\,e/2m$ | Gyromagnetic ratio |
+| $g = 2m\mu/(eS)$ | Gyromagnetic factor |
 | $\mathcal{M}_{ij} = \int\rho_c(r^2\delta_{ij}-r_ir_j)$ | Charge inertia tensor |
 | $I_{ij} = \int\rho_m(r^2\delta_{ij}-r_ir_j)$ | Mass inertia tensor |
 | $\rho_c$, $\rho_m$ | Charge and mass densities |
@@ -332,7 +332,7 @@ The factor two is thus the double-cover factor of the biquaternion rotor, an alg
 | $\tilde u(\theta,\vec u) = \cos\tfrac{\theta}{2}e_t + \sin\tfrac{\theta}{2}\sum_{\imath\in\{x,y,z\}} \vec u_{\imath}\vec e_{\imath}$ | Rotation rotor (unit real quaternion) |
 | $\tilde u(\theta+2\pi) = -\tilde u(\theta)$ | Double cover |
 | $w_{\mathrm{U}(1)}$, $w_{\mathrm{rot}}$ | Central phase weight (one); rotation weight (one or one half) |
-| $\mu/L = (ϙ/2m)\,w_{\mathrm{U}(1)}/w_{\mathrm{rot}}$ | Ratio of the two weights |
+| $\mu/L = (e/2m)\,w_{\mathrm{U}(1)}/w_{\mathrm{rot}}$ | Ratio of the two weights |
 | $g_{s_{\mathrm{tot}}}$ | Landé factor of the vector model |
 | $\mu_B = e\dfrac{1}{4\pi\nu_{m_e}}$ | Bohr magneton |
 | $a = (g-2)/2$ | Anomalous magnetic moment |

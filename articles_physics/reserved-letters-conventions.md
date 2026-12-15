@@ -37,7 +37,7 @@ The glyph $\varrho$ carries a scale and nothing else. A polar decomposition writ
 
 ### Wavenumbers: $\nu$
 
-The glyph $\nu$ carries a wave number and nothing else. The wave number is the number of turns per unit length, $\nu=k/2\pi=1/\lambda$, and a particle has three of them, $\nu_m$, $\nu_{\Phi}$ and $\nu_t^{\prime}$. The letter is never an index, because the space index is $k$; never a frequency, which is $f$ or $\omega$; never a mass; and never a particle species, the neutrino carrying the field letter and the role subscript, $\xi_{\mathrm{neu}}$.
+The glyph $\nu$ carries a wave number and nothing else. The wave number is the number of turns per unit length, $\nu=k/(2\pi)=1/\lambda$, and a particle has three of them, $\nu_m$, $\nu_{\Phi}$ and $\nu_t^{\prime}$. The letter is never an index, because the space index is $k$; never a frequency, which is $f$ or $\omega$; never a mass; and never a particle species, the neutrino carrying the field letter and the role subscript, $\xi_{\mathrm{neu}}$.
 
 ### Wavelengths: $\lambda$
 
@@ -123,7 +123,7 @@ The pure nilpotent carries the arrow. A pure nilpotent is $\vec\Pi_{\mathrm{nil}
 
 ## Summary
 
-Eleven glyphs carry eleven roles, and each is spent once. An angle is $\theta$, real, with a subscript naming which angle it is, the $i$ of a rotation sitting in the exponential; a scale is $\varrho$, the positive real factor of a polar decomposition and the amplitude of a wave; a wave number is $\nu=k/2\pi=1/\lambda$, with three to a particle; a wavelength is $\lambda=1/\nu$, with three to a particle; and an eigenvalue is $\eta$, a root of $\eta^{2}-2Q_t\eta+N=0$.
+Eleven glyphs carry eleven roles, and each is spent once. An angle is $\theta$, real, with a subscript naming which angle it is, the $i$ of a rotation sitting in the exponential; a scale is $\varrho$, the positive real factor of a polar decomposition and the amplitude of a wave; a wave number is $\nu=k/(2\pi)=1/\lambda$, with three to a particle; a wavelength is $\lambda=1/\nu$, with three to a particle; and an eigenvalue is $\eta$, a root of $\eta^{2}-2Q_t\eta+N=0$.
 
 Six more glyphs carry a role each. The scalar imaginary is $i$, and the space index is the dotless $\imath$; the speed of light is $c$, the conversion $t'=r'_t$; the material and informational sectors are the uppercase $\Phi$ and $\Psi$, and the lowercase $\phi$, $\varphi$ and $\psi$ are forbidden; the proper time is $\tau$; and the mass is $m$, with the inertia pair $n,m$ of $\mathrm{Cl}_{n,m}$ and $O(n,m)$ as the one declared exception.
 
@@ -139,7 +139,7 @@ Four families carry the objects, and each is spent once. The generic element is 
 |---|---|
 | $\theta$ | The angle, real; a purely imaginary angle is written $i\theta$ at the point of use and the $\theta$ inside stays real — the central phase is the real argument and the boost the imaginary one (§*The Reserved Letters*) |
 | $\varrho$ | The scale of a polar decomposition, $\tilde\Xi=\varrho\,\tilde u$ with $\varrho\ge0$, and the amplitude of a wave (§*The Reserved Letters*) |
-| $\nu$; $\nu_m$, $\nu_{\Phi}$, $\nu_t^{\prime}$ | The wave number, $\nu=k/2\pi=1/\lambda$; the three of a particle; never an index, never a frequency, and never a particle species — the neutrino is $\xi_{\mathrm{neu}}$ (§*The Reserved Letters*) |
+| $\nu$; $\nu_m$, $\nu_{\Phi}$, $\nu_t^{\prime}$ | The wave number, $\nu=k/(2\pi)=1/\lambda$; the three of a particle; never an index, never a frequency, and never a particle species — the neutrino is $\xi_{\mathrm{neu}}$ (§*The Reserved Letters*) |
 | $\lambda$; $\lambda_m$, $\lambda_{\Phi}$, $\lambda_t$ | The wavelength, $\lambda=1/\nu$; the three of a particle; never an eigenvalue or a coupling (§*The Reserved Letters*) |
 | $\eta$; $\eta_\pm$, $\eta_{1,2}$, $\eta_i$ | The eigenvalue, a root of $\eta^{2}-2Q_t\eta+N=0$; never an index and never a scale (§*The Reserved Letters*) |
 | $i$ | The scalar imaginary, $i^{2}=-1$, central in $\mathbb{B}$; the space index is the dotless $\imath$ and the second one $\jmath$ (§*Scalar Imaginary*) |

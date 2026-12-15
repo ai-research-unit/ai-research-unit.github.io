@@ -13,7 +13,7 @@ the answer is not the free theory.
 
 **The term it exploits.** The curvature square, $\tfrac14G_{a,\mu\nu}G_{a,\mu\nu}$, contains three pieces when it is
 expanded: the quadratic one that gives the propagator, the three-gluon vertex with coefficient $g_sf_{abc}$, and the
-four-gluon vertex with coefficient $g_s^2f_{abc}f^{ade}$. None of the three carries a power of the action constant. The corner deletes the
+four-gluon vertex with coefficient $g_s^2f_{abc}f_{ade}$. None of the three carries a power of the action constant. The corner deletes the
 loop corrections to their coefficients and keeps the vertices themselves, so the surviving density is interacting.
 
 **The number it prints.** The gluon's own colour charge against the quark's: $C_A/C_F=3/(4/3)=9/4=2.25$. A gluon
@@ -31,7 +31,7 @@ $$
 \boxed{\;\mathcal L_{\text{tree}}=-\tfrac14G_{a,\mu\nu}G_{a,\mu\nu}
 \;=\;-\tfrac14(\partial_\mu A_{a,\nu}-\partial_\nu A_{a,\mu})^2
 -g_sf_{abc}(\partial_\mu A_{a,\nu})A_{b,\mu}A_{c,\nu}
--\tfrac14g_s^2f_{abc}f^{ade}A_{b,\mu} A_{c,\nu} A_{d,\mu}A_{e,\nu},
+-\tfrac14g_s^2f_{abc}f_{ade}A_{b,\mu} A_{c,\nu} A_{d,\mu}A_{e,\nu},
 \qquad \frac{C_A}{C_F}=\frac94\;}
 $$
 
@@ -141,7 +141,7 @@ same cut in both theories; the difference is the size of what the cut leaves beh
 ## The Diagram and the Cross Section
 
 **Two tree vertices, no loop.** The density's expansion carries a three-gluon vertex of weight $g_s f_{abc}$ and a
-four-gluon vertex of weight $g_s^2 f^{abe}f^{cde}$. Both are tree: neither is a loop correction, and neither is deleted
+four-gluon vertex of weight $g_s^2 f_{abe}f_{cde}$. Both are tree: neither is a loop correction, and neither is deleted
 by $\varepsilon_{\mathrm{cls}}\to0$. The four-gluon vertex's colour weight is $C_A=3$, so the contact interaction is not suppressed
 relative to exchange.
 

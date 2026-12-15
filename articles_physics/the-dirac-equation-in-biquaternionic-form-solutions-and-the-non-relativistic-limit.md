@@ -217,17 +217,17 @@ $$
 
 so that $\mathcal{O}$ is odd, $i(\mathcal{O}\tilde Q)\vec e_x=-\mathcal{O}(i\tilde Q\vec e_x)$, and carries the large part onto the small one and back.
 
-**Minimal coupling.** Minimal coupling replaces the four-momentum by $p_{\imath}-ϙA_{\imath}$, with $A_{\imath}=(Ξ,-\vec A)$ and $ϙ$ the charge of the field: $E\to E-ϙΞ$ in the even term and $p_{\imath}\to\pi_{\imath}=p_{\imath}-ϙA_{\imath}$ in $\mathcal{O}$. The equation keeps its shape, and the pair reads, on the two parts,
+**Minimal coupling.** Minimal coupling replaces the four-momentum by $p_{\imath}-eA_{\imath}$, with $A_{\imath}=(Ξ,-\vec A)$ and $e$ the charge of the field: $E\to E-eΞ$ in the even term and $p_{\imath}\to\pi_{\imath}=p_{\imath}-eA_{\imath}$ in $\mathcal{O}$. The equation keeps its shape, and the pair reads, on the two parts,
 
 $$
-(E-ϙΞ-m)\tilde{Ξ}=-\mathcal{O}\tilde{Ξ},\qquad
-(E-ϙΞ+m)\tilde{Ξ}=\mathcal{O}\tilde{Ξ} .
+(E-eΞ-m)\tilde{Ξ}=-\mathcal{O}\tilde{Ξ},\qquad
+(E-eΞ+m)\tilde{Ξ}=\mathcal{O}\tilde{Ξ} .
 $$
 
 The second line is the one multiplied by the large rest energy, so the small part is generated from the large one:
 
 $$
-\tilde{Ξ}=\frac{1}{E-ϙΞ+m}\,\mathcal{O}\tilde{Ξ}\;\approx\;\frac{1}{2m}\,\mathcal{O}\tilde{Ξ} ,
+\tilde{Ξ}=\frac{1}{E-eΞ+m}\,\mathcal{O}\tilde{Ξ}\;\approx\;\frac{1}{2m}\,\mathcal{O}\tilde{Ξ} ,
 $$
 
 the approximation being the one in which the kinetic energy and the potential are small against the rest energy. This is the algebraic statement that the small part is the velocity acting on the large one, and it is the only step of the limit that discards anything.
@@ -235,29 +235,29 @@ the approximation being the one in which the kinetic energy and the potential ar
 **The Pauli equation.** Substituting the small part into the first line eliminates it and leaves an equation on the large part alone:
 
 $$
-(E-ϙΞ-m)\tilde{Ξ}=-\frac{1}{2m}\,\mathcal{O}^2\tilde{Ξ} .
+(E-eΞ-m)\tilde{Ξ}=-\frac{1}{2m}\,\mathcal{O}^2\tilde{Ξ} .
 $$
 
 It remains to evaluate $\mathcal{O}^2$ on a large part. The sum over the two indices symmetrizes, and the symmetric part gives the kinetic square while the antisymmetric part gives the magnetic term:
 
 $$
-\mathcal{O}^2\tilde{Ξ}=-\vec\pi^2\,\tilde{Ξ}+iϙ\,\vec B\,\tilde{Ξ} ,
+\mathcal{O}^2\tilde{Ξ}=-\vec\pi^2\,\tilde{Ξ}+ie\,\vec B\,\tilde{Ξ} ,
 $$
 
-with $\vec B=\vec\nabla_\Phi\times\vec A$. The first term is the symmetrized sum, $\tfrac12\sum_{j,\imath}\{\pi_j,\pi_{\imath}\}\vec e_j\vec e_{\imath}=-\vec\pi^2$, and the second is the commutator, $\sum_{j<k}[\pi_j,\pi_{\imath}]\vec e_j\vec e_{\imath}$, evaluated with $[\pi_j,\pi_{\imath}]=iϙ\epsilon_{j\imath l}B_l$ and $\sum_{j<k}\epsilon_{j\imath l}\vec e_j\vec e_{\imath}=\vec e_l$, which gives $iϙ\vec B$. The operator ordering is kept throughout, since $\vec p$ and $\vec A$ do not commute, and the magnetic term is exactly what survives it.
+with $\vec B=\vec\nabla_\Phi\times\vec A$. The first term is the symmetrized sum, $\tfrac12\sum_{j,\imath}\{\pi_j,\pi_{\imath}\}\vec e_j\vec e_{\imath}=-\vec\pi^2$, and the second is the commutator, $\sum_{j<k}[\pi_j,\pi_{\imath}]\vec e_j\vec e_{\imath}$, evaluated with $[\pi_j,\pi_{\imath}]=ie\epsilon_{j\imath l}B_l$ and $\sum_{j<k}\epsilon_{j\imath l}\vec e_j\vec e_{\imath}=\vec e_l$, which gives $ie\vec B$. The operator ordering is kept throughout, since $\vec p$ and $\vec A$ do not commute, and the magnetic term is exactly what survives it.
 
 With $E\to i\,\frac{1}{2\pi}\partial/\partial r'_t$ and the rest energy factored out by $\tilde{Ξ}=e^{-2\pi i\nu_m r'_t}\tilde{Ξ}'$, the equation becomes the **Pauli equation** for the large part:
 
 $$
-\boxed{\;i\,\frac{1}{2\pi}\,\frac{\partial\tilde{Ξ}'}{\partial  r'_t}=\left[\frac{(\vec p-q\vec A)^{2}}{2\,m}+ϙΞ-\frac{ϙ}{4\pi \,m}\,i\vec B\right]\tilde{Ξ}'\;}
+\boxed{\;i\,\frac{1}{2\pi}\,\frac{\partial\tilde{Ξ}'}{\partial  r'_t}=\left[\frac{(\vec p-e\vec A)^{2}}{2\,m}+eΞ-\frac{e}{4\pi \,m}\,i\vec B\right]\tilde{Ξ}'\;}
 $$
 
 The first two terms are the ordinary non-relativistic Hamiltonian of a charged particle, and the third is the spin–magnetic coupling. The unknown is one element of two complex dimensions.
 
-**The $g$-factor.** The spin term is a magnetic dipole coupling. Writing it as $-\vec\mu\cdot\vec B$ and comparing with $\vec\mu=g\frac{ϙ}{2m}\vec S$, with the spin
+**The $g$-factor.** The spin term is a magnetic dipole coupling. Writing it as $-\vec\mu\cdot\vec B$ and comparing with $\vec\mu=g\frac{e}{2m}\vec S$, with the spin
 
 $$
-\vec S=\frac{1}{4\pi}\,i\vec e_{\imath}\ \text{per component},\qquad  \vec\mu\cdot\vec B=\frac{ϙ}{m}\,\vec S\cdot\vec B=\frac{ϙ}{4\pi \,m}\,i\vec B ,
+\vec S=\frac{1}{4\pi}\,i\vec e_{\imath}\ \text{per component},\qquad  \vec\mu\cdot\vec B=\frac{e}{m}\,\vec S\cdot\vec B=\frac{e}{4\pi \,m}\,i\vec B ,
 $$
 
 identifies
@@ -266,11 +266,11 @@ $$
 \boxed{\;g=2\;}
 $$
 
-The factor is not put in by hand: it is the coefficient $1/2m$ that the elimination produced, and the elimination is the one the mass term of the biquaternionic equation allows. For the electron $ϙ=-e$ and $\vec\mu_e=-\frac{e}{m_e}\vec S=-g\frac{e}{2m_e}\vec S$ with $g=2$, of magnitude one Bohr magneton $\mu_B=e\dfrac{1}{4\pi\nu_{m_e}}$ at $S_z=\frac{1}{4\pi}$. The observed value differs from $2$ by the anomalous part $a=(g-2)/2\approx\alpha_u$, a radiative correction outside the classical equation treated here.
+The factor is not put in by hand: it is the coefficient $1/2m$ that the elimination produced, and the elimination is the one the mass term of the biquaternionic equation allows. For the electron the signed charge is $-e$ and $\vec\mu_e=-\frac{e}{m_e}\vec S=-g\frac{e}{2m_e}\vec S$ with $g=2$, of magnitude one Bohr magneton $\mu_B=e\dfrac{1}{4\pi\nu_{m_e}}$ at $S_z=\frac{1}{4\pi}$. The observed value differs from $2$ by the anomalous part $a=(g-2)/2\approx\alpha_u$, a radiative correction outside the classical equation treated here.
 
 Here $1/(2\pi\nu_{m_e})=\frac{1}{2\pi m_e}$ is the electron mass length.
 
-**The spin coupling and the precession.** The spin term is the Hermitian element $-\frac{ϙ}{4\pi \,m}i\vec B$ of the informational sector $\mathbb{B}_{\Psi}$, and the spin state is the pure state $\tilde\rho=\frac12(e_t+i\vec u)$ of the bilinear section. Under the Pauli Hamiltonian the state evolves by the rotor conjugation generated by that element, and for a uniform magnetic field only the spin term contributes to the motion of $\vec u$: the precession frequency is the Larmor frequency $\omega_L=\frac{g\,ϙ\,B}{2\,\frac{1}{2\pi}}=2\pi ϙ\,B$ at $g=2$, which is the familiar spin precession up to the sign of $ϙ$. The description by one part of two complex dimensions, the Pauli equation and the precession are thus one consequence of the biquaternionic equation, read on one element and one multiplication.
+**The spin coupling and the precession.** The spin term is the Hermitian element $-\frac{e}{4\pi \,m}i\vec B$ of the informational sector $\mathbb{B}_{\Psi}$, and the spin state is the pure state $\tilde\rho=\frac12(e_t+i\vec u)$ of the bilinear section. Under the Pauli Hamiltonian the state evolves by the rotor conjugation generated by that element, and for a uniform magnetic field only the spin term contributes to the motion of $\vec u$: the precession frequency is the Larmor frequency $\omega_L=\frac{g\,e\,B}{2\,\frac{1}{2\pi}}=2\pi e\,B$ at $g=2$, which is the familiar spin precession up to the sign of $e$. The description by one part of two complex dimensions, the Pauli equation and the precession are thus one consequence of the biquaternionic equation, read on one element and one multiplication.
 
 ## Massless case: the Weyl equations and value
 
@@ -307,10 +307,10 @@ The bilinears are traces of products. The scalar and the pseudoscalar are the re
 
 In the non-relativistic limit the split by the timelike unit separates the large and the small part, the elimination of the small part is exact to the order kept, and the square of the odd part of the action produces the Pauli equation
 
-$$i\,\frac{1}{2\pi}\,\frac{\partial\tilde{Ξ}'}{\partial  r'_t}=\left[\frac{(\vec p-q\vec A)^{2}}{2\,m}+ϙΞ-\frac{ϙ}{4\pi \,m}\,i\vec B\right]\tilde{Ξ}'
+$$i\,\frac{1}{2\pi}\,\frac{\partial\tilde{Ξ}'}{\partial  r'_t}=\left[\frac{(\vec p-e\vec A)^{2}}{2\,m}+eΞ-\frac{e}{4\pi \,m}\,i\vec B\right]\tilde{Ξ}'
 $$
 
-on one element. The coefficient $1/2m$ of the spin term is the one that $\vec\mu=g\frac{ϙ}{2m}\vec S$ requires with $g=2$, so the gyromagnetic factor and the spin–magnetic coupling are consequences of the mass term of the equation and not separate postulates. In the massless limit the pair decouples, each value keeps one helicity, and chirality is locked to helicity.
+on one element. The coefficient $1/2m$ of the spin term is the one that $\vec\mu=g\frac{e}{2m}\vec S$ requires with $g=2$, so the gyromagnetic factor and the spin–magnetic coupling are consequences of the mass term of the equation and not separate postulates. In the massless limit the pair decouples, each value keeps one helicity, and chirality is locked to helicity.
 
 ## Summary of Notation
 
@@ -336,8 +336,8 @@ on one element. The coefficient $1/2m$ of the spin term is the one that $\vec\mu
 | $\tilde\rho=\tfrac12(e_t+i\vec u)$ | Pure state of $\mathbb{B}_{\Psi}$; $\vec u$ the Bloch vector |
 | $S,\ P$ | Scalar and pseudoscalar bilinears |
 | $j_0,\ \vec j$, $\tilde J_{\Phi}=i\,j_0e_t+\vec j$ | Vector current and its material-sector form |
-| $\vec S=\frac{1}{4\pi}i\vec e_{\imath}$, $\vec\mu=g\frac{ϙ}{2m}\vec S$ | Spin and magnetic moment |
-| $ϙ$ | Charge of the field under minimal coupling |
+| $\vec S=\frac{1}{4\pi}i\vec e_{\imath}$, $\vec\mu=g\frac{e}{2m}\vec S$ | Spin and magnetic moment |
+| $e$ | Charge of the field under minimal coupling |
 | $\vec\pi=\vec p-q\vec A$, $\vec B=\vec\nabla_\Phi\times\vec A$ | Kinetic momentum and magnetic field |
 | $g=2$ | Gyromagnetic factor in the non-relativistic limit |
 

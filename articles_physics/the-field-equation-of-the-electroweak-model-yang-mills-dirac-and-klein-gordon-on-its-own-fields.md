@@ -13,14 +13,14 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 
 $$
 \boxed{\;
-(D_\mu W_{\mu\nu})^a=g\,J_{a,\nu},\qquad
+(D_\mu W_{\mu\nu})_a=g\,J_{a,\nu},\qquad
 \partial_\mu B_{\mu\nu}=g_{\mathrm Y}J_{Y,\nu},\qquad
 (\mathbf D-m_f)\psi_f=0,\qquad
 (D_\mu D_{\mu} H)+2\mu^2H-4\lambda(H^\dagger H)H=0 .
 \;}
 $$
 
-Here $(D_\mu W_{\mu\nu})^a=\partial_\mu W_{a,\mu\nu}+g\epsilon_{abc}W_{b,\mu} W_{c,\mu\nu}$ is the gauge-covariant divergence, and $D_\mu$ on the scalar includes the electroweak connection.
+Here $(D_\mu W_{\mu\nu})_a=\partial_\mu W_{a,\mu\nu}+g\epsilon_{abc}W_{b,\mu} W_{c,\mu\nu}$ is the gauge-covariant divergence, and $D_\mu$ on the scalar includes the electroweak connection.
 
 ## Yang–Mills Equations
 
@@ -78,7 +78,7 @@ The central relation of the article is
 
 $$
 \boxed{\;
-(D_\mu W_{\mu\nu})^a=g\,J_{a,\nu},\qquad
+(D_\mu W_{\mu\nu})_a=g\,J_{a,\nu},\qquad
 \partial_\mu B_{\mu\nu}=g_{\mathrm Y}J_{Y,\nu},\qquad
 (\mathbf D-m_f)\psi_f=0,\qquad
 (D_\mu D_{\mu} H)+2\mu^2H-4\lambda(H^\dagger H)H=0 .
@@ -87,7 +87,7 @@ $$
 
 The conventions are those fixed at the head of the category: the gauge group is $\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$ with four connections $W_{1},W_{2},W_{3},B$; the fermion list is twelve species with colour entering only as multiplicity three on every quark line; the scalar is one complex doublet $H$ with $Y_H=1/2$; and the truncation is dimension four. No colour connection is present, so no colour generator can be contracted and no colour vertex exists. Every equation below is dimensionless in the Original Planck Units, and every quark sum carries the explicit factor three.
 
-**Step 1.** Here $(D_\mu W_{\mu\nu})^a=\partial_\mu W_{a,\mu\nu}+g\epsilon_{abc}W_{b,\mu} W_{c,\mu\nu}$ is the gauge-covariant divergence, and $D_\mu$ on the scalar includes the electroweak connection.
+**Step 1.** Here $(D_\mu W_{\mu\nu})_a=\partial_\mu W_{a,\mu\nu}+g\epsilon_{abc}W_{b,\mu} W_{c,\mu\nu}$ is the gauge-covariant divergence, and $D_\mu$ on the scalar includes the electroweak connection.
 
 **Step 2.** The left-hand sides are the covariant divergences of the curvatures. The right-hand sides contain the matter and scalar currents, which are conserved by the equations of motion and by gauge invariance. The non-abelian terms in the $W$ equation are the source of the nonlinear gauge self-interactions.
 

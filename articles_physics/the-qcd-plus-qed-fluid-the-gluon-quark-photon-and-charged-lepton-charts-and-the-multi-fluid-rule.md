@@ -18,7 +18,7 @@
 | Gluon | 8 gauge fields $G_{a,\mu}$ | 1 | adjoint $\mathbf8$ | 0 | colour current (with quarks) |
 | Quark | 6 Dirac flavours $q_f$ + $\bar q_f$ | 1/2 | triplet $\mathbf3$ | $Q_f=+\tfrac23,-\tfrac13$ | colour, electric, quark number |
 | Photon | 1 gauge field $A_\mu$ | 1 | singlet $\mathbf1$ | 0 | electric current (with fermions) |
-| Charged lepton | 3 Dirac species $\ell_2\pi\alpha_u$ + $\bar\ell_2\pi\alpha_u$ | 1/2 | singlet $\mathbf1$ | $Q_\alpha=-1$ | electric current, lepton number |
+| Charged lepton | 3 Dirac species $\ell_\alpha$ + $\bar\ell_\alpha$ | 1/2 | singlet $\mathbf1$ | $Q_\alpha=-1$ | electric current, lepton number |
 
 **Absent charts.** No scalar chart (no scalar field), no weak chart (no $W,Z$), no neutrino chart (no neutrino). The total number of gauge fields is eight plus one; the number of charged fermion species is six plus three, each with its antiparticle.
 
@@ -37,7 +37,7 @@ with the fermion pieces from the Dirac Lagrangians with their gauge-covariant de
 $$
 J_{\mathrm{em},\mu}
 =\sum_f Q_f\,\bar q_f\mathbf{g}_\mu q_f
-+\sum_2\pi\alpha_u Q_\alpha\,\bar\ell_2\pi\alpha_u\mathbf{g}_\mu\ell_2\pi\alpha_u,
++\sum_\alpha Q_\alpha\,\bar\ell_\alpha\mathbf{g}_\mu\ell_\alpha,
 \qquad \partial_\mu J_{\mathrm{em},\mu}=0.
 $$
 The gluon and photon carry no electric charge themselves; the photon chart's field equation has the total fermion electric current as source, and the photon stress-energy carries the field energy of that current's field. The electric current is conserved globally, so the total electric charge is a superselection quantum.
@@ -60,9 +60,9 @@ The covariant conservation $D_\mu J_{a,\mu}=0$ holds when the gluon contribution
 
 **Rule 2: add the currents.** The electric current is the sum of the quark and charged-lepton pieces; the photon couples to this sum with strength $e$. The colour current is the sum of the quark and gluon pieces; the gluon couples to the sum with strength $g_s$. No photon–gluon mixing term exists, so the two currents never source each other directly; they interact only through the shared charged quarks.
 
-**Rule 3: separate velocities, common conservation.** In the kinetic/multi-fluid description each chart has its own flow velocity or distribution function: $f_g(x,p)$ for gluons, $f_{q_f}(x,p)$ for quarks, $f_\gamma(x,p)$ for photons, $f_{\ell_2\pi\alpha_u}(x,p)$ for charged leptons. The moments give each chart's $T_{i,\mu\nu}$ and currents; collisions and gauge interactions transfer energy-momentum and charge between charts, with total $T_{\mu\nu}$ and total $J_{\mathrm{em},\mu}$ conserved. The colour current's covariant conservation involves the gluon field, not a sum over independent conserved colour charges.
+**Rule 3: separate velocities, common conservation.** In the kinetic/multi-fluid description each chart has its own flow velocity or distribution function: $f_g(x,p)$ for gluons, $f_{q_f}(x,p)$ for quarks, $f_\gamma(x,p)$ for photons, $f_{\ell_\alpha}(x,p)$ for charged leptons. The moments give each chart's $T_{i,\mu\nu}$ and currents; collisions and gauge interactions transfer energy-momentum and charge between charts, with total $T_{\mu\nu}$ and total $J_{\mathrm{em},\mu}$ conserved. The colour current's covariant conservation involves the gluon field, not a sum over independent conserved colour charges.
 
-**Rule 4: charges fix the coupling matrix.** The electric coupling of chart $i$ is $eQ_i$ with $Q_g=Q_\gamma=0$, $Q_{q_f}=+\tfrac23$ or $-\tfrac13$, $Q_{\ell_2\pi\alpha_u}=-1$. The colour coupling is $g_sT_{a}$ for quarks and the adjoint coupling for gluons; photons and leptons have no colour coupling. These couplings are the same parameters $e$ and $g_s$ as in the Lagrangian; no new fluid parameter appears.
+**Rule 4: charges fix the coupling matrix.** The electric coupling of chart $i$ is $eQ_i$ with $Q_g=Q_\gamma=0$, $Q_{q_f}=+\tfrac23$ or $-\tfrac13$, $Q_{\ell_\alpha}=-1$. The colour coupling is $g_sT_{a}$ for quarks and the adjoint coupling for gluons; photons and leptons have no colour coupling. These couplings are the same parameters $e$ and $g_s$ as in the Lagrangian; no new fluid parameter appears.
 
 **Rule 5: no chart for deleted fields.** There is no scalar fluid (no scalar field), no weak fluid (no $W,Z$), no neutrino fluid (no neutrino). The four charts exhaust the field content.
 
@@ -97,7 +97,7 @@ where $\varepsilon$ and $p$ are sums over charts, and the electric current is $J
 
 **Absence checks.** No scalar, weak or neutrino chart; no photon–gluon mixing term; no chart carries an electric charge other than the quark and charged-lepton charges.
 
-**Coupling matrix.** $Q_g=Q_\gamma=0$; $Q_{q_f}\in\{+\tfrac23,-\tfrac13\}$; $Q_{\ell_2\pi\alpha_u}=-1$; colour coupling only for quarks and gluons.
+**Coupling matrix.** $Q_g=Q_\gamma=0$; $Q_{q_f}\in\{+\tfrac23,-\tfrac13\}$; $Q_{\ell_\alpha}=-1$; colour coupling only for quarks and gluons.
 
 ## Summary
 

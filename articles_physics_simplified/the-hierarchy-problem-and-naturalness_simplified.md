@@ -38,17 +38,17 @@ $$
 
 with no $\Lambda^{2}$ term at all, because the only invariant dimension-two operator that can renormalise the Higgs mass is $\xi_{\mathrm{pot}}^{\dagger}\xi_{\mathrm{pot}}$ itself (the Higgs doublet), so the divergence must be proportional to $\mu^{2}$ (the renormalisation scale). The two schemes describe the same physics, so the divergence is a convention. What is not a convention is the sensitivity: $m_H^{2}=m_{H,0}^{2}+\frac{c}{16\pi^{2}}M^{2}+\dots$ is a scheme-independent statement about the derivative of the Higgs mass with respect to a heavy mass, and that derivative is legitimately large. Naturalness is a criterion on the *spectrum* — $\delta m_H^{2}\lesssim m_H^{2}$ for all states actually integrated out — not on a divergence.
 
-The cutoff reappears in one place: with gravity included, the Planck scale is a physical cutoff, because Planck-scale states couple to the Higgs with gravitational strength. That is why the problem is usually stated with $M_{\mathrm{Pl}}$ rather than an arbitrary $\Lambda$, and it is the version quoted here. With the total coefficient $2.489$,
+The cutoff reappears in one place: with gravity included, the Planck scale is a physical cutoff, because Planck-scale states couple to the Higgs with gravitational strength. That is why the problem is usually stated with $m_P$ rather than an arbitrary $\Lambda$, and it is the version quoted here. With the total coefficient $2.489$,
 
 $$
-\delta m_H^{2}=\frac{2.489}{16\pi^{2}}\left(0.3987\right)^{2}=2.50\times10^{-3},
+\delta m_H^{2}=\frac{2.489}{16\pi^{2}}\left(1\right)^{2}=1.58\times10^{-2},
 $$
 
-against $m_H^{2}/2=8.36\times10^{-36}$: a ratio of $3.0\times10^{32}$.
+against $m_H^{2}/2=8.36\times10^{-36}$: a ratio of $1.9\times10^{33}$.
 
 ### 2. The tuning is $\Lambda^{2}$-scaled, and the stable window is narrow
 
-With $\mathcal{T}_{\mathrm{tune}}=\lvert\delta m_H^{2}\rvert/m_H^{2}$ (the tuning) and tuning fraction $1/\mathcal{T}_{\mathrm{tune}}$, the numbers are: at $\Lambda=3.27\times10^{-17}$, $\Lambda^{2}=1.07\times10^{-33}$, $\delta m_H^{2}=1.69\times10^{-35}$, so $\delta m_H^{2}/m_H^{2}=1.01$ and the tuning fraction is $0.99$ — new physics at that scale costs nothing. At $6.54\times10^{-17}$ the ratio is $4.03$; at $1.63\times10^{-16}$ it is $25.2$; at $3.27\times10^{-16}$ it is $101$ with fraction $9.9\times10^{-3}$ — one part in a hundred; at $3.27\times10^{-15}$ it is $1.01\times10^{4}$; at $3.27\times10^{-9}$ it is $1.01\times10^{16}$; at $M_{\mathrm{Pl}}=0.3987$, with $\Lambda^{2}=1.59\times10^{-1}$ and $\delta m_H^{2}=2.50\times10^{-3}$, it is $1.50\times10^{32}$ with fraction $6.7\times10^{-33}$.
+With $\mathcal{T}_{\mathrm{tune}}=\lvert\delta m_H^{2}\rvert/m_H^{2}$ (the tuning) and tuning fraction $1/\mathcal{T}_{\mathrm{tune}}$, the numbers are: at $\Lambda=3.27\times10^{-17}$, $\Lambda^{2}=1.07\times10^{-33}$, $\delta m_H^{2}=1.69\times10^{-35}$, so $\delta m_H^{2}/m_H^{2}=1.01$ and the tuning fraction is $0.99$ — new physics at that scale costs nothing. At $6.54\times10^{-17}$ the ratio is $4.03$; at $1.63\times10^{-16}$ it is $25.2$; at $3.27\times10^{-16}$ it is $101$ with fraction $9.9\times10^{-3}$ — one part in a hundred; at $3.27\times10^{-15}$ it is $1.01\times10^{4}$; at $3.27\times10^{-9}$ it is $1.01\times10^{16}$; at $m_P=1$, with $\Lambda^{2}=1.59\times10^{-1}$ and $\delta m_H^{2}=2.50\times10^{-3}$, it is $1.50\times10^{32}$ with fraction $6.7\times10^{-33}$.
 
 The tuning is not a probability: a small $\mathcal{T}_{\mathrm{tune}}$ does not mean the value is unlikely, it means a small change of input produces a large change of output, and a theory producing $m_H$ from a cancellation is one whose parameters must be tuned. For comparison, the cosmological constant requires $10^{120}$ where this requires $10^{32}$; the two are recorded as different problems with different orders of magnitude, because the proposed mechanisms are not the same.
 
@@ -70,7 +70,7 @@ $$
 \mathrm{FT}=\frac{\partial\ln m_H^{2}}{\partial\ln M^{2}}=\frac{c}{16\pi^{2}}\frac{M^{2}}{m_H^{2}}=\frac{\delta m_H^{2}}{m_H^{2}},
 $$
 
-so every row of the table in item 2 is that derivative at the corresponding scale: $4.03$ at $3.27\times10^{-17}$, $101$ at $3.27\times10^{-16}$, $1.50\times10^{32}$ at $M_{\mathrm{Pl}}$. A derivative of a matching function is invariant under a reparametrisation of the high-scale coupling, which is what makes it a fact rather than a bookkeeping artefact.
+so every row of the table in item 2 is that derivative at the corresponding scale: $4.03$ at $3.27\times10^{-17}$, $101$ at $3.27\times10^{-16}$, $9.43\times10^{32}$ at $m_P$. A derivative of a matching function is invariant under a reparametrisation of the high-scale coupling, which is what makes it a fact rather than a bookkeeping artefact.
 
 Two cautions. Dimensional regularisation does not remove the tuning: it performs it at the matching step and leaves it uncomputed, since a purely dimensional scheme never compares a mass across a threshold. And no reading escapes the dilemma — if a Wilsonian action has no quadratic sensitivity, either the regulator is not unitary, so the two-point function must oscillate, or the theory contains fields beyond those written down.
 
@@ -101,7 +101,7 @@ Naturalness is a heuristic, not a theorem, not a symmetry, and it does not follo
 ## Five-Sentence Summary
 
 1. The Higgs mass is the only dimensionful parameter with no symmetry to protect it, so heavy states shift it by $\frac{c}{16\pi^{2}}\Lambda^{2}$ with coefficients $0.239$ from connections, $1.476$ from the top and $0.774$ from the quartic, summing to $2.489$.
-2. The quadratic divergence is a convention — dimensional regularisation gives no quadratic term at all — but the sensitivity is not, and the tuning it produces is the logarithmic derivative of the matching condition, $\partial\ln m_H^{2}/\partial\ln M^{2}=\delta m_H^{2}/m_H^{2}$, so the table reads: $3.27\times10^{-17}$ costs nothing, $3.27\times10^{-16}$ costs one part in a hundred, and $M_{\mathrm{Pl}}$ costs one part in $3.0\times10^{32}$.
+2. The quadratic divergence is a convention — dimensional regularisation gives no quadratic term at all — but the sensitivity is not, and the tuning it produces is the logarithmic derivative of the matching condition, $\partial\ln m_H^{2}/\partial\ln M^{2}=\delta m_H^{2}/m_H^{2}$, so the table reads: $3.27\times10^{-17}$ costs nothing, $3.27\times10^{-16}$ costs one part in a hundred, and $m_P$ costs one part in $9.4\times10^{32}$.
 3. Radiative stability requires new physics within $8.0$ Higgs masses, that is $\Lambda_{\mathrm{stable}}=3.26\times10^{-17}$ or $\Lambda_{\mathrm{stable}}=4.05\,v$, and the LHC's null results have closed that window for Standard-Model-like couplings.
 4. Supersymmetry, compositeness, the landscape and the Veltman condition have each been weighed, and only the last is arithmetically refuted, while the framework supplies no cutoff, no second confining sector and no family of vacua.
 5. The framework's one real contribution is the contrast: QCD generates $\Lambda_{\mathrm{QCD}}=6.37\times10^{-21}$ by dimensional transmutation, while the electroweak scale $v=8.04\times10^{-18}$ is a tuned parameter of a potential with no generating mechanism — which is a sharper statement of the problem than the divergence.

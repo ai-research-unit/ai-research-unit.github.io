@@ -15,11 +15,11 @@
 
 Write the colour curvature as two pieces,
 $$
-G_{a,\mu\nu}=G^{a(1)}_{\mu\nu}+G^{a(2)}_{\mu\nu},
+G_{a,\mu\nu}=G_{a,\mu\nu}^{(1)}+G_{a,\mu\nu}^{(2)},
 \qquad
-G^{a(1)}_{\mu\nu}=\partial_\mu G_{a,\nu}-\partial_\nu G_{a,\mu},
+G_{a,\mu\nu}^{(1)}=\partial_\mu G_{a,\nu}-\partial_\nu G_{a,\mu},
 \qquad
-G^{a(2)}_{\mu\nu}=g_s f_{abc}G_{b,\mu} G_{c,\nu}.
+G_{a,\mu\nu}^{(2)}=g_s f_{abc}G_{b,\mu} G_{c,\nu}.
 $$
 Then
 $$
@@ -57,7 +57,7 @@ f_{abe}f_{cde}\big(\delta_{\mu\rho}\delta_{\nu\sigma}-\delta_{\mu\sigma}\delta_{
 $$
 It is even in $g_s$. Its colour structures are the three pairings of the four adjoint legs; the two independent colour tensors are linked by the Jacobi identity, which is why the vertex is often written with two structures and a swapped term.
 
-**Why there is no four-photon vertex.** The photon kinetic term is quadratic in $A$ and contains no $A^4$ term. A term like $(A_\mu A_{\mu})^2$ would have dimension four but is not gauge invariant under $A_\mu\mapsto A_\mu+\partial_\mu2\pi\alpha_u$; its gauge variation cannot be cancelled by any other dimension-four term. Hence the classical photon has no self-interaction.
+**Why there is no four-photon vertex.** The photon kinetic term is quadratic in $A$ and contains no $A^4$ term. A term like $(A_\mu A_{\mu})^2$ would have dimension four but is not gauge invariant under $A_\mu\mapsto A_\mu+\partial_\mu\Lambda$; its gauge variation cannot be cancelled by any other dimension-four term. Hence the classical photon has no self-interaction.
 
 **Why there is no mixed vertex.** A term $A_\mu G_{a,\nu} G_{b,\rho}$ would require a colour tensor carrying a free adjoint index and an electromagnetic field; gauge invariance of the $\mathrm{U}(1)$ factor requires the colour part to be a singlet, and no adjoint singlet exists. Because the two factors commute and $Q$ is the identity in colour, a single photon cannot couple to two gluons through a dimension-four local term.
 

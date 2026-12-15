@@ -35,7 +35,7 @@ $$
 
 ## Positronium
 
-**Leading splitting.** Positronium has $g_e\simeq2$, $Q_1Q_2=-1$ in magnitude (attractive; the magnetic moment signs and the spin–spin matrix element give the standard result), $\mu=m_e/2$, and $|\psi(0)|^2=(\mu2\pi\alpha_u)^3/\pi=(m_e2\pi\alpha_u/2)^3/\pi$. For the spin states, $\langle\mathbf S_1\cdot\mathbf S_2\rangle=\tfrac14$ (triplet) or $-\tfrac34$ (singlet), difference $1$. The leading hyperfine splitting is
+**Leading splitting.** Positronium has $g_e\simeq2$, $Q_1Q_2=-1$ in magnitude (attractive; the magnetic moment signs and the spin–spin matrix element give the standard result), $\mu=m_e/2$, and $|\psi(0)|^2=(\mu(2\pi\alpha_u))^3/\pi=(m_e(2\pi\alpha_u)/2)^3/\pi$. For the spin states, $\langle\mathbf S_1\cdot\mathbf S_2\rangle=\tfrac14$ (triplet) or $-\tfrac34$ (singlet), difference $1$. The leading hyperfine splitting is
 $$
 \Delta E_{\mathrm{hfs}}^{\mathrm{Ps}}
 =\frac{7}{12}m_e(2\pi\alpha_u)^{4}
@@ -89,7 +89,7 @@ This is the leading-order result in the Coulombic approximation; it uses the col
 
 ## Checks
 
-**Positronium coefficient.** $\tfrac{7}{12}m_e(2\pi\alpha_u)^{4}$ with $\langle\mathbf S_1\cdot\mathbf S_2\rangle$ difference $1$ and $|\psi(0)|^2=(m_e2\pi\alpha_u/2)^3/\pi$; numerical $\Delta\nu\,t_P\simeq2.7448\times10^{-32}$. The $7/12$ decomposes as contact $1/2$ plus annihilation $1/12$.
+**Positronium coefficient.** $\tfrac{7}{12}m_e(2\pi\alpha_u)^{4}$ with $\langle\mathbf S_1\cdot\mathbf S_2\rangle$ difference $1$ and $|\psi(0)|^2=(m_e(2\pi\alpha_u)/2)^3/\pi$; numerical $\Delta\nu\,t_P\simeq2.7448\times10^{-32}$. The $7/12$ decomposes as contact $1/2$ plus annihilation $1/12$.
 
 **Quarkonium formula.** Leading $\Delta M=\tfrac{32\pi\alpha_s}{9m_Q^2}|\psi(0)|^2$; with $|\psi(0)|^2=(\mu C_F\alpha_s)^3/\pi$ and $C_F=4/3$, $\mu=m_Q/2$, it becomes $\tfrac{256}{243}m_Q\alpha_s^4\simeq1.05m_Q\alpha_s^4$. This is the colour-singlet contact term; colour factor $\mathbf T_q\cdot\mathbf T_{\bar q}=-C_F=-4/3$ enters via $C_F$.
 

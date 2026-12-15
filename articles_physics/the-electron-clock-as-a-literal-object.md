@@ -117,7 +117,7 @@ $$
 S\cdot\Omega_\zeta=\big\lvert S\big\rvert\,\omega_\zeta=\frac{1}{4\pi}\cdot4\pi\nu_{m_e}=\nu_{m_e}=m_e .
 $$
 
-The rest energy is the component of the clock's rotation along the spin. This is Hestenes's $p_\mu=S\cdot\Omega_\mu-ϙA_\mu$, with the potential absent in the free case, and his comment that the term "has precisely the form of a rotational kinetic energy". It is worth saying plainly that this identity *is* minimal coupling in his formulation: the mechanical momentum is the rotation of the spin, and $-ϙA_\mu$ is the ordinary minimal substitution. The model does not lack minimal coupling; it identifies the mechanical momentum with the rotational term.
+The rest energy is the component of the clock's rotation along the spin. This is Hestenes's $p_\mu=S\cdot\Omega_\mu-eA_\mu$, with the potential absent in the free case, and his comment that the term "has precisely the form of a rotational kinetic energy". It is worth saying plainly that this identity *is* minimal coupling in his formulation: the mechanical momentum is the rotation of the spin, and $-eA_\mu$ is the ordinary minimal substitution. The model does not lack minimal coupling; it identifies the mechanical momentum with the rotational term.
 
 **Half of it is kinetic.** The 1983 model splits the self-energy as $E_0=\frac12m$ kinetic and $U_0=\frac12m$ of self-interaction potential, on the argument that a massless charge on a circle carrying $\hbar/2$ at the unit speed has kinetic energy $\frac12m$ and must have the other half stored in its field if its total is $m$. The split is an assumption, not a consequence: nothing in the geometry says the two halves are equal. It is recorded here as an assumption, and — as §*The Magnetic Moment: Weight One Against Weight One Half* shows — it buys nothing, because the convective moment does not contain the mass at all.
 
@@ -129,7 +129,7 @@ m=m_e+\digamma_{\mathrm{msh}},\qquad
 \digamma_{\mathrm{ztr}}=\frac{1}{4\pi(m_e+\digamma_{\mathrm{msh}})},
 $$
 
-with $\digamma_{\mathrm{msh}}=ϙ\,S\cdot\tilde F/\nu_{m_e}$ the spin–field coupling of the 2008 paper. The mass is a dynamical quantity, not a constant. In the 1991 reading of radiative processes it is not even continuous: the excited state carries $m=m_0+n\hbar\omega$ for integer $n$, is metastable, and transports the extra energy until a collision releases it. Hestenes offers multiphoton and above-threshold ionisation, the Weingartshofer stimulated-bremsstrahlung experiments and the Schwarz–Hora effect as evidence; none is a clean test, and all of it is recorded as a proposal.
+with $\digamma_{\mathrm{msh}}=e\,S\cdot\tilde F/\nu_{m_e}$ the spin–field coupling of the 2008 paper. The mass is a dynamical quantity, not a constant. In the 1991 reading of radiative processes it is not even continuous: the excited state carries $m=m_0+n\hbar\omega$ for integer $n$, is metastable, and transports the extra energy until a collision releases it. Hestenes offers multiphoton and above-threshold ionisation, the Weingartshofer stimulated-bremsstrahlung experiments and the Schwarz–Hora effect as evidence; none is a clean test, and all of it is recorded as a proposal.
 
 ## The Phase Is Half the Clock Angle
 
@@ -176,20 +176,20 @@ The result is bounded for any $\vec s$, since $\lvert\vec s\cdot\vec X\rvert\le\
 
 ## The Magnetic Moment: Weight One Against Weight One Half
 
-**The loop, computed.** A charge $ϙ$ on a circle of radius $\digamma_{\mathrm{ztr}}$ at the unit speed has period $2\pi\digamma_{\mathrm{ztr}}$, current $ϙ/(2\pi\digamma_{\mathrm{ztr}})$, area $\pi\digamma_{\mathrm{ztr}}^{2}$, and moment
+**The loop, computed.** A charge $e$ on a circle of radius $\digamma_{\mathrm{ztr}}$ at the unit speed has period $2\pi\digamma_{\mathrm{ztr}}$, current $e/(2\pi\digamma_{\mathrm{ztr}})$, area $\pi\digamma_{\mathrm{ztr}}^{2}$, and moment
 
 $$
-\mu=\frac{ϙ\,\digamma_{\mathrm{ztr}}}{2}=\frac{ϙ}{8\pi\nu_{m_e}}=\frac12\,\mu_B ,
+\mu=\frac{e\,\digamma_{\mathrm{ztr}}}{2}=\frac{e}{8\pi\nu_{m_e}}=\frac12\,\mu_B ,
 \qquad
-\mu_B=\frac{ϙ}{4\pi\nu_{m_e}} .
+\mu_B=\frac{e}{4\pi\nu_{m_e}} .
 $$
 
-**This is not a defect of the model. It is a theorem the corpus already owns.** *The Classical Origin of $g=2$ in Biquaternionic Form* proves that a convective configuration — a charge with a velocity field, whose moment is the first spatial moment of $\varrho\vec v$ — has $g=1$, and states the general condition as $\mu/L=(ϙ/2m)(w_{\mathrm{U}(1)}/w_{\mathrm{rot}})$, with $w_{\mathrm{U}(1)}=1$ for the central phase and $w_{\mathrm{rot}}=1$ for a material configuration and $\frac12$ for an intrinsic one. A circulating charge is material. Its $g$ is one, necessarily, by the same theorem that gives $g=2$ to the electron — and the electron's moment is $g=2$ *because it is not convective*. "The physical reason is that intrinsic magnetism is not a convective current at all... There is no independent charge density whose motion could be integrated, and the convective theorem therefore does not apply."
+**This is not a defect of the model. It is a theorem the corpus already owns.** *The Classical Origin of $g=2$ in Biquaternionic Form* proves that a convective configuration — a charge with a velocity field, whose moment is the first spatial moment of $\varrho\vec v$ — has $g=1$, and states the general condition as $\mu/L=(e/2m)(w_{\mathrm{U}(1)}/w_{\mathrm{rot}})$, with $w_{\mathrm{U}(1)}=1$ for the central phase and $w_{\mathrm{rot}}=1$ for a material configuration and $\frac12$ for an intrinsic one. A circulating charge is material. Its $g$ is one, necessarily, by the same theorem that gives $g=2$ to the electron — and the electron's moment is $g=2$ *because it is not convective*. "The physical reason is that intrinsic magnetism is not a convective current at all... There is no independent charge density whose motion could be integrated, and the convective theorem therefore does not apply."
 
-**So the factor of two is the corpus's own dividing line, and the clock falls on the wrong side of it.** Stated in lengths, at the unit speed, $g=r_{\mathrm{chg}}/r_{\mathrm{nrg}}$: the moment is $\frac12ϙ\,r_{\mathrm{chg}}$, the angular momentum is $\nu_{m_e}r_{\mathrm{nrg}}$, so
+**So the factor of two is the corpus's own dividing line, and the clock falls on the wrong side of it.** Stated in lengths, at the unit speed, $g=r_{\mathrm{chg}}/r_{\mathrm{nrg}}$: the moment is $\frac12e\,r_{\mathrm{chg}}$, the angular momentum is $\nu_{m_e}r_{\mathrm{nrg}}$, so
 
 $$
-g=\frac{2m_e\mu}{ϙ\lvert S\rvert}=\frac{r_{\mathrm{chg}}}{r_{\mathrm{nrg}}},
+g=\frac{2m_e\mu}{e\lvert S\rvert}=\frac{r_{\mathrm{chg}}}{r_{\mathrm{nrg}}},
 \qquad
 g=2\iff r_{\mathrm{chg}}=2r_{\mathrm{nrg}} .
 $$
@@ -204,12 +204,12 @@ The clock has $r_{\mathrm{chg}}=r_{\mathrm{nrg}}=\digamma_{\mathrm{ztr}}$, one c
 
 ## The Size Objection
 
-**The objection.** A circulating body carrying $\hbar/2$ at the unit speed has radius $1.9308\times10^{-13}$ m, and the bound on any domain in which the electron's momentum is transferred is $2.468\times10^{16}$ — five orders of magnitude smaller. A charge distribution of $10^{-13}$ m is excluded. Hestenes states both numbers in 1983 and concedes that "only the particle interpretation appears to survive".
+**The objection.** A circulating body carrying $\hbar/2$ at the unit speed has radius $4.7658\times10^{21}$ Planck lengths, and the bound on any domain in which the electron's momentum is transferred is $2.468\times10^{16}$ — five orders of magnitude smaller. A charge distribution of $2.468\times10^{21}$ Planck lengths is excluded. Hestenes states both numbers in 1983 and concedes that "only the particle interpretation appears to survive".
 
 **The fork, stated plainly.** The model has two ways to live with the bound, and they are not the same model.
 
 - **Literal charge loop.** The charge is spread on the circle and the loop moment is real. This is what the moment computation assumes. It is excluded by the size bound.
-- **Phase circulation.** The charge is a point on the curve and the curve is a phase, not a charge distribution; nothing is spread over $10^{-13}$ m. This survives the bound, and it voids the loop moment, because there is no loop of charge.
+- **Phase circulation.** The charge is a point on the curve and the curve is a phase, not a charge distribution; nothing is spread over $2.468\times10^{21}$ Planck lengths. This survives the bound, and it voids the loop moment, because there is no loop of charge.
 
 **The fork is not resolved here, and it is the article's central difficulty.** A model that keeps the loop for the moment and the point for the size has used each where it helps. Note that the two sections now agree on the diagnosis: the loop fails the moment test by the corpus's convective theorem *and* the size test by the bound, while the phase reading passes the second and supplies no moment at all. What survives the fork on both counts is a model in which the moment is not the moment of any charge distribution — which is the corpus's position, and is why the corpus can have the frequency without the path.
 
@@ -217,7 +217,7 @@ The clock has $r_{\mathrm{chg}}=r_{\mathrm{nrg}}=\digamma_{\mathrm{ztr}}$, one c
 
 **The condition.** A clock of period $\tau_\zeta$ at speed $v=\tanh\theta_{\mathrm{rap}}$ with Lorentz factor $\gamma=\cosh\theta_{\mathrm{rap}}$ has dilated period $\gamma\tau_\zeta$, but the phase period of the wave function is twice that, $T_{\mathrm{dB}}=2\gamma\tau_\zeta=\gamma/\nu_{m_e}$. If the distance travelled in one de Broglie period equals the lattice spacing $d$ along the beam, the electron's oscillating dipole resonates with the lattice and the transmission dips.
 
-**The number.** With $d=3.84$ Å $=9.478\times10^{24}$ Planck lengths for the $\langle110\rangle$ axis of silicon, $d=T_{\mathrm{dB}}v$ gives
+**The number.** With $d=9.478\times10^{24}$ Planck lengths for the $\langle110\rangle$ axis of silicon (laboratory value $3.84$ Å), $d=T_{\mathrm{dB}}v$ gives
 
 $$
 \nu_\Phi=\frac{p}{h}=d\,\nu_{m_e}^{2}
@@ -229,7 +229,7 @@ $$
 
 that is $158.3$ electron masses, or $2.6435\times10^{-21}$.
 
-**What the experiment gives, and what it does not.** Gouanère and collaborators scanned $54$–$3.5944\times10^{-21}$ and reported an $8\%$ dip centred at $2.6501\times10^{-21}$. The difference is $0.28\%$ and the estimated calibration uncertainty is $\pm0.3\%$: **the prediction and the measurement differ by less than the calibration, which means this experiment does not distinguish them.** That is a fact about the experiment and it cuts both ways — a dip agreeing to within an uncertainty of the same size is not evidence *for* anything either. The model's finer claims, the $7.3849\times10^{-24}$ shift and the $2.454\times10^{-23}$ width, come from a Mathieu reduction whose modulation depth is set by the channel radius $\digamma_{\mathrm{chm}}=0.208$ Å, a property of the crystal and the beam rather than of the clock; they show the package is consistent, not that three independent quantities were predicted.
+**What the experiment gives, and what it does not.** Gouanère and collaborators scanned $54$–$3.5944\times10^{-21}$ and reported an $8\%$ dip centred at $2.6501\times10^{-21}$. The difference is $0.28\%$ and the estimated calibration uncertainty is $\pm0.3\%$: **the prediction and the measurement differ by less than the calibration, which means this experiment does not distinguish them.** That is a fact about the experiment and it cuts both ways — a dip agreeing to within an uncertainty of the same size is not evidence *for* anything either. The model's finer claims, the $7.3849\times10^{-24}$ shift and the $2.454\times10^{-23}$ width, come from a Mathieu reduction whose modulation depth is set by the channel radius $\digamma_{\mathrm{chm}}=0.208$ (that is $5.135\times10^{23}$ Planck lengths; laboratory value $0.208$ Å), a property of the crystal and the beam rather than of the clock; they show the package is consistent, not that three independent quantities were predicted.
 
 **Why the contact is still the only one, and what the real test is.** It is one experiment, one group, one axis, and the author asks for a repeat. But it is the only place where an ontology that agrees with the Dirac equation for a free electron can be caught, because the free electron cannot tell the two readings apart: the Dirac equation has the same period and no reason for a lattice to see it. The decisive test is not the measurement in hand but a second one at a different lattice spacing, where $d\,\nu_{m_e}^{2}$ predicts a different momentum and the de Broglie condition alone does not. That test has not been done.
 
@@ -259,7 +259,7 @@ that is $158.3$ electron masses, or $2.6435\times10^{-21}$.
 3. **A measurement of a trembling amplitude that is not $1/(4\pi\nu_{m_e})$** in a state where the clock predicts the free-path value. The corpus's amplitude is a statement about branch interference, the clock's about a radius; a state in which they differ would separate them.
 4. **An isolation of a convective contribution to the electron's moment at $g=2$**, which the corpus's theorem says is impossible. That would test the weight argument itself, which is a stronger target than this article.
 
-**What would not refute it.** The absence of a charge distribution at $10^{-13}$ m. That refutes the literal loop, which is one branch of the fork, and the phase reading is designed for exactly that.
+**What would not refute it.** The absence of a charge distribution at $2.468\times10^{21}$ Planck lengths. That refutes the literal loop, which is one branch of the fork, and the phase reading is designed for exactly that.
 
 ## How This Article Stands Against the Corpus's Zitterbewegung Result
 
@@ -273,7 +273,7 @@ that is $158.3$ electron masses, or $2.6435\times10^{-21}$.
 
 ## Summary
 
-The corpus has the electron's trembling as a frequency, $2\cdot2\pi\nu_t^{\prime}=2.098\times10^{-22}$, an amplitude $1/(4\pi\nu_{m_e})=4.7660\times10^{21}$, and their product one, and it says of that product that the trembling is a motion and not an extent. This article takes the motion literally, as a hypothesis and not as a result: a massless charge on a null helix of radius $1/(4\pi\nu_{m_e})$, at the unit speed, closing once per $1/(2\nu_{m_e})=2.9944\times10^{22}$ Planck times $=4.0466\times10^{-21}$ s, with the Dirac current as the period average and the spin as the angular momentum about the centreline.
+The corpus has the electron's trembling as a frequency, $2\cdot2\pi\nu_t^{\prime}=2.098\times10^{-22}$, an amplitude $1/(4\pi\nu_{m_e})=4.7660\times10^{21}$, and their product one, and it says of that product that the trembling is a motion and not an extent. This article takes the motion literally, as a hypothesis and not as a result: a massless charge on a null helix of radius $1/(4\pi\nu_{m_e})$, at the unit speed, closing once per $1/(2\nu_{m_e})=2.9944\times10^{22}$ Planck times (laboratory quotation $4.0466\times10^{-21}$ s), with the Dirac current as the period average and the spin as the angular momentum about the centreline.
 
 The arithmetic introduces no parameter. The radius is the amplitude, the frequency is the corpus's $\omega_Z$, the period is its reciprocal, the action per turn is $h/2$, and $S\cdot\Omega_\zeta=\nu_{m_e}$ makes the rest energy the rotation's projection on the spin — which is minimal coupling written with the rotational momentum. The hypothesis is the path, the masslessness on it, the equal split of the self-energy (which buys nothing), and the reading of the phase as half the clock angle, corroborated rather than assumed, though a spinor would give it anyway.
 
@@ -289,7 +289,7 @@ What survives is a hypothesis with exact arithmetic, one corroboration, three ex
 | $\nu_t^{\prime}=E$ | Temporal frequency of a state; numerically its energy |
 | $\digamma_{\mathrm{ztr}}=1/(4\pi\nu_{m_e})=4.7660\times10^{21}$ | Radius of the clock's helix; the Zitterbewegung amplitude |
 | $\omega_\zeta=4\pi\nu_{m_e}=2.0982\times10^{-22}$ | Clock angular frequency; the corpus's $\omega_Z$ |
-| $\tau_\zeta=1/(2\nu_{m_e})=2.9944\times10^{22}$ | Clock period, in Planck times; $4.0466\times10^{-21}$ s |
+| $\tau_\zeta=1/(2\nu_{m_e})=2.9944\times10^{22}$ | Clock period, in Planck times (laboratory quotation $4.0466\times10^{-21}$ s) |
 | $\theta_{\mathrm{clk}}=\omega_\zeta\tau$ | Clock angle; the angle turned by the frame of the circulation |
 | $\tilde X_\Phi(\tau)$, $\tilde V_{\Phi,\mathrm{ztr}}$ | World line of the helix and its tangent; null |
 | $\tilde V_\Phi$, $\tilde P_\Phi$ | Dirac four-velocity and momentum; the period averages, timelike |
@@ -298,12 +298,12 @@ What survives is a hypothesis with exact arithmetic, one corroboration, three ex
 | $\tilde S_{\mathrm{nul}}=i(\vec e_x+i\vec e_y)$ | Null bivector: $\langle\tilde S\rangle_{\natural}=0$, $\tilde S^{2}=-2i\vec e_x\vec e_y$ |
 | $\vec s$ | The complex vector with $S=i\vec s$; isotropic when $S$ is null, real when $S$ has a real dual |
 | $\Omega_\zeta$ | Clock's rotational velocity bivector, $\lvert\Omega_\zeta\rvert=\omega_\zeta$ |
-| $\digamma_{\mathrm{msh}}=ϙ\,S\cdot\tilde F/\nu_{m_e}$ | Spin–field coupling; the mass shift $m=m_e+\digamma_{\mathrm{msh}}$ |
+| $\digamma_{\mathrm{msh}}=e\,S\cdot\tilde F/\nu_{m_e}$ | Spin–field coupling; the mass shift $m=m_e+\digamma_{\mathrm{msh}}$ |
 | $r_{\mathrm{chg}}$, $r_{\mathrm{nrg}}$ | Radii at which charge and angular momentum circulate; $g=r_{\mathrm{chg}}/r_{\mathrm{nrg}}$ at unit speed |
 | $w_{\mathrm{U}(1)}$, $w_{\mathrm{rot}}$ | Coupling weights; $1$ and $1$, or $1$ and $\frac12$, give $g=1$ or $g=2$ |
-| $ϙ$ | Charge of the circulating carrier; $-e$ for the electron |
-| $\digamma_{\mathrm{chm}}=0.208$ | Channel radius of the Mathieu reduction, $0.208$ Å |
-| $d=9.478\times10^{24}$ | Lattice spacing, $\langle110\rangle$ silicon, $3.84$ Å |
+| $e$ | Charge of the circulating carrier; $-e$ for the electron |
+| $\digamma_{\mathrm{chm}}=0.208$ | Channel radius of the Mathieu reduction, $5.135\times10^{23}$ Planck lengths (laboratory value $0.208$ Å) |
+| $d=9.478\times10^{24}$ | Lattice spacing, $\langle110\rangle$ silicon (laboratory value $3.84$ Å) |
 | $\nu_\Phi=d\,\nu_{m_e}^{2}=2.643\times10^{-21}$ | Momentum wave number of the channeling resonance |
 
 ## Further Reading
@@ -311,12 +311,12 @@ What survives is a hypothesis with exact arithmetic, one corroboration, three ex
 - Erwin Schrödinger, "Über die kräftefreie Bewegung in der relativistischen Quantenmechanik," *Sitzungsberichte der Preußischen Akademie der Wissenschaften* (1930) 418–428, for the original Zitterbewegung and the Dirac velocity's eigenvalues $\pm c$.
 - David Hestenes, "Quantum mechanics from self-interaction," *Foundations of Physics* **15** (1983) 63–87, for the massless-charge-on-a-circle model, the $E_0=U_0=\frac12m$ split, the helix, $\Delta x\,\Delta p_x=\hbar/2$ from the zero-point circulation, the remark that the moment agrees "only for $r=\hbar/mc$", and the size conflict against the scattering bound.
 - David Hestenes, "Spin and uncertainty in the interpretation of quantum mechanics," *American Journal of Physics* **47** (1979) 399–415, for the Pauli current, the ground-state circulation and $\langle r\times mv\rangle=2\langle s\rangle$; note that its $\vec u$ is the convective and its $\vec v$ the Dirac velocity, the reverse of the later convention.
-- David Hestenes, "The Zitterbewegung interpretation of quantum mechanics," *Foundations of Physics* **20** (1990) 1213–1232, and "Electron time, mass and zitter" (2008, author's site), for the lightlike path, the null spin $S^{2}=0$, $S\cdot u=0$, and $p_\mu=S\cdot\Omega_\mu-ϙA_\mu$ with $p\cdot u=m_e+\digamma_{\mathrm{msh}}$ (his $\Phi$).
+- David Hestenes, "The Zitterbewegung interpretation of quantum mechanics," *Foundations of Physics* **20** (1990) 1213–1232, and "Electron time, mass and zitter" (2008, author's site), for the lightlike path, the null spin $S^{2}=0$, $S\cdot u=0$, and $p_\mu=S\cdot\Omega_\mu-eA_\mu$ with $p\cdot u=m_e+\digamma_{\mathrm{msh}}$ (his $\Phi$).
 - David Hestenes, "Zitterbewegung in radiative processes," in *The Electron*, D. Hestenes and A. Weingartshofer (eds.), Kluwer (1991) 21–36, for the metastable excited electron of mass $m_0+n\hbar\omega$ and the proposed evidence.
 - David Hestenes, "Quantum mechanics of the electron particle-clock," arXiv:1910.10478 (2019), for the clock period $4.0466\times10^{-21}$ s, the name *zit*, $\oint P\cdot dr=(n+\frac12)h$, and the half-angle relation.
 - David Hestenes, "Reading the electron clock" (2008), for the rotating dipole, the Mathieu reduction of the transverse motion, and the $7.3849\times10^{-24}$ shift and $2.454\times10^{-23}$ width it attributes to the zitter term.
 - M. Gouanère and collaborators, the transverse-electron-channeling experiment on $\langle110\rangle$ silicon, as reported in the paper above: the $8\%$ dip at $2.6501\times10^{-21}$ and the $\pm0.3\%$ calibration uncertainty that does not separate it from the prediction.
-- [The Classical Origin of $g=2$ in Biquaternionic Form](the-classical-origin-of-g-2-in-biquaternionic-form.html), for the convective theorem ($g=1$), the weight ratio $\mu/L=(ϙ/2m)(w_{\mathrm{U}(1)}/w_{\mathrm{rot}})$, the half-weight of the rotor, and the condition $I_{zz}=\frac12ma^2$ for a convective body to reach $g=2$.
+- [The Classical Origin of $g=2$ in Biquaternionic Form](the-classical-origin-of-g-2-in-biquaternionic-form.html), for the convective theorem ($g=1$), the weight ratio $\mu/L=(e/2m)(w_{\mathrm{U}(1)}/w_{\mathrm{rot}})$, the half-weight of the rotor, and the condition $I_{zz}=\frac12ma^2$ for a convective body to reach $g=2$.
 - [The Three Wavenumbers of a Particle](the-three-wavenumbers-of-a-particle.html), §*The Zitterbewegung Amplitude*, for the corpus's frequency, amplitude, product one, and "a motion, not an extent".
 - [The Electron in Biquaternionic Form](the-electron-in-biquaternionic-form.html), §*Zitterbewegung: The Scale of the Mass, Not a Mark of a Sector*, for the two-branch reading, its refutation of the sector identification, and the $\frac{1}{4\pi}$ as a normalisation.
 - [The Complex-Displaced Singularity and the Circle Electron](the-complex-displaced-singularity-and-the-circle-electron.html), for the Kerr ring at $a=J/m$, the ring's $g=2$, the Pauli current's second circle, and the sentence that sets the free radius to the Zitterbewegung amplitude.

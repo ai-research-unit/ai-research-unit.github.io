@@ -22,7 +22,7 @@ The article's claim is about the extent of the description, not about the value 
 
 **The line, in numbers.** The imported boundary value is $1/g_{4}^{2}(M_{X})=1.370$ at $M_{X}=7.6136\times10^{-15}$;
 $0.0704$ e-folds of running take it to $1.3807$ at $M_{\mathrm{VR}}$, where $g_{4}=0.8511$ and $\alpha_{4}=0.0576$.
-The slope is $b_{0}/2\pi=1.9099$ in $1/\alpha_{4}$, and an e-fold moves $\alpha_{4}$ by about twelve per cent. The
+The slope is $b_{0}/(2\pi)=1.9099$ in $1/\alpha_{4}$, and an e-fold moves $\alpha_{4}$ by about twelve per cent. The
 pole is where that line crosses zero, and no value of $g_{4}$ there is quoted.
 
 ## The Load-Bearing Ideas

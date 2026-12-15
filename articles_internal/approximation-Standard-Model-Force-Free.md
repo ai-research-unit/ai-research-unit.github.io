@@ -100,7 +100,7 @@ not a gap, and §10's first two articles are its two halves.
 | 7 | Planck expansion, $E/M_P\to0$ | **stands** | no quantum gravity, hence no expression to expand |
 | 8 | narrow width, $\Gamma/M\to0$ | **stands, and becomes vacuous** | every width is exactly zero: there is no vertex, so no carrier decays and the ratio is an identity rather than an approximation |
 | 9 | thermal, $T/E\to0$ | **stands, and becomes exact** | a state and not a cut; the layer's thermodynamics is an ideal gas exactly, which is why the equation of state is a check and not a prediction |
-| 10 | coupling ratio, $\alpha/\alpha_s\to0$ | **falls by absence** | both couplings are zero, so the ratio is $0/0$: not independent, and not defined |
+| 10 | coupling ratio, $2\pi\alpha_u/\alpha_s\to0$ | **falls by absence** | both couplings are zero, so the ratio is $0/0$: not independent, and not defined |
 | 11 | weak mixing, $\sin\theta_W\to0$ | **stands, and inverts** | $\theta_W$ survives only as the reading $M_W/M_Z=0.881$, a dial and not a knob — the exact failure the refusal names |
 | 12 | mass ratio as a coordinate, $m_e/m_t\to0$ | **stands** | theory over theory: $3.4\times10^5$ from two of the ten, and zero knobs |
 
@@ -130,8 +130,8 @@ fails for a sharper reason than in the Standard Model.
 | 3 | $\varepsilon_{\mathrm{ad}}\to0$ | $6.1\times10^{-12}$ | a bar that carries the length $L$ |
 | 4 | $1/N\to0$ | $0.333$ | a counting |
 
-**Not one of the four is a coupling.** The Standard Model's four bars were $\alpha_s/\pi$, $2\alpha_u$, $(Z\alpha)^2$
-and $Z\alpha$, and the strong sector's were $\alpha_s/\pi$, $v^2$, $\alpha_s\ln(1/x)$ and $1/N$; all of them carried
+**Not one of the four is a coupling.** The Standard Model's four bars were $\alpha_s/\pi$, $2\alpha_u$, $(2\pi Z\alpha_u)^2$
+and $2\pi Z\alpha_u$, and the strong sector's were $\alpha_s/\pi$, $v^2$, $\alpha_s\ln(1/x)$ and $1/N$; all of them carried
 a coupling or a charge. This layer has no coupling to carry, so its budgets must be built from an action, a speed, a mass
 and a count. The substitution is visible in the third row: a bar that depends on $L$ is not a bar on the theory but
 on the apparatus.
@@ -196,7 +196,7 @@ about spin, and no coefficient to attach to any of it.
 |---|---|---|---|
 | The Solutions | *Foldy–Wouthuysen Without a Field: The Four Terms That Survive and the Three That Do Not* | `foldy-wouthuysen-without-a-field-the-four-terms-that-survive-and-the-three-that-do-not` | the free reduction keeps the mass, the kinetic term and the two relativistic corrections $p^4/8m^3$ and $p^6/16m^5$, while the Darwin term, the spin–orbit term and the magnetic-moment term all carry $\mathbf E$ or $\mathbf B$ and vanish identically: the corner keeps the kinetic tower and loses every term through which the reduction would touch the spin |
 | The Force on a Trajectory from the Guidance Equation | *The Spin That Does Not Precess: BMT With No Field* | `the-spin-that-does-not-precess-bmt-with-no-field` | the BMT equation reduces to $dS/d\tau=0$ when the field strength vanishes, so the corner's spin content is one constant vector along the trajectory: helicity is conserved exactly and the precession that the guidance equation's slot is named for has nothing to act on |
-| The Density and the Action from the Force | *The Corner With No Theory-Side Number: $v^2/4$ and Nothing Else* | `the-corner-with-no-theory-side-number-v-squared-over-four-and-nothing-else` | the relative size of the first deleted term is $p^2/4m^2\approx v^2/4$, a formula in the coordinate with no coefficient from the layer: QED's version printed $(Z\alpha)^2$ because a Coulomb problem supplied $Z$, and here the theory supplies only $c$, which sits in the arena and in none of the ten parameters — so the corner cannot print a value: it is the first corner in the corpus whose budget is empty for want of a quantity rather than for want of a symbol |
+| The Density and the Action from the Force | *The Corner With No Theory-Side Number: $v^2/4$ and Nothing Else* | `the-corner-with-no-theory-side-number-v-squared-over-four-and-nothing-else` | the relative size of the first deleted term is $p^2/4m^2\approx v^2/4$, a formula in the coordinate with no coefficient from the layer: QED's version printed $(2\pi Z\alpha_u)^2$ because a Coulomb problem supplied $Z$, and here the theory supplies only $c$, which sits in the arena and in none of the ten parameters — so the corner cannot print a value: it is the first corner in the corpus whose budget is empty for want of a quantity rather than for want of a symbol |
 | Fields, Representations and Admissible Terms | *The Galilean Limit of a Dirac Field Is the Lévy-Leblond Field* | `the-galilean-limit-of-a-dirac-field-is-the-levy-leblond-field` | $v\to0$ of the free Dirac equation gives a four-component equation first order in space and time, and the two-component Schrödinger equation requires the further elimination of the small component: the corner's own content is that the non-relativistic limit of a spin-$\tfrac12$ carrier is not the Schrödinger equation, and the difference is a factor of two in the component count |
 | The Applications | *The Nine Masses and the One Ratio: Which Carrier Obeys the Corner* | `the-nine-masses-and-the-one-ratio-which-carrier-obeys-the-corner` | at a fixed kinetic energy $v\propto 1/\sqrt m$, so $3.2676\times10^{-29}$ gives $2.0\times10^{-3}$ for the electron and $3.4\times10^{-6}$ for the top, a factor $582$: the corner's availability is a property of the process and not of the carrier, and the free layer is the only place this can be said without a binding energy setting $v$ |
 
