@@ -18,7 +18,7 @@ $$
 Y=Z+L+G,\quad Z\in D^{-B}\mathbb Z,\quad G\in D^Q\mathbb Z ,
 $$
 
-with $D\ge2$, and set
+with an even integer $D\ge2$, and set
 
 $$
 \epsilon=\frac{\|L\|_F}{\|Y\|_F},\qquad

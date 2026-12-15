@@ -38,7 +38,10 @@ In particular, a deterministic or random channel cannot increase distinguishabil
 
 ## Typical sets and source coding
 
-Fix $n$ and a source distribution $p$ on a finite alphabet. The **type** of a sequence $x^n$ is its empirical distribution $\hat p_n$; the sequence is **$\epsilon$-typical** if $\hat p_n$ is within $\epsilon$ of $p$ and every coordinate has the typical exponential probability.
+Fix $n$ and a source distribution $p$ on a finite alphabet. The **type** of a sequence $x^n$ is its empirical distribution $\hat p_n(a)=N(a)/n$. The sequence is **$\epsilon$-typical** if $\hat p_n$ is within $\epsilon$ of $p$ in total variation and
+$$
+\left|-\frac1n\log_2p(x^n)-H(p)\right|\le\epsilon .
+$$
 
 **Theorem (asymptotic equipartition).** For every $\epsilon>0$ and $n$ large, the set $T_\epsilon^{(n)}$ of $\epsilon$-typical sequences satisfies
 
@@ -46,9 +49,13 @@ $$
 2^{-n(H(p)+\epsilon)}\le p(x^n)\le 2^{-n(H(p)-\epsilon)}\quad(x^n\in T_\epsilon^{(n)}),
 $$
 
-and $|T_\epsilon^{(n)}|\le 2^{n(H(p)+\epsilon)}$, with $\mathbb P(X^n\in T_\epsilon^{(n)})\to1$.
+and
+$$
+(1-\epsilon)2^{n(H(p)-\epsilon)}\le |T_\epsilon^{(n)}|\le 2^{n(H(p)+\epsilon)},
+$$
+with $\mathbb P(X^n\in T_\epsilon^{(n)})\to1$.
 
-**Theorem (source coding).** A memoryless source of entropy $H(p)$ can be prefix-coded at rates $R>H(p)$ with vanishing error, and no prefix code at rate $R<H(p)$ can recover the source with vanishing error. The optimum rate is $H(p)$ bits per source symbol. The converse is the asymptotic equipartition count: at rate $R$, at most $2^{nR}$ codewords are available, while the typical set has $2^{nH(p)}$ members.
+**Theorem (source coding).** A memoryless source of entropy $H(p)$ can be prefix-coded at rates $R>H(p)$ with vanishing error, and no prefix code at rate $R<H(p)$ can recover the source with vanishing error. The optimum rate is $H(p)$ bits per source symbol. The converse is the asymptotic equipartition count: at rate $R$, at most $2^{nR}$ codewords are available, while the typical set has exponentially $2^{nH(p)}$ members.
 
 A **rate–distortion** pair $(R,D)$ is achievable if there is a code with rate $R$ whose expected distortion between source and reconstruction is at most $D$; the rate–distortion function $R(D)$ is the infimum of achievable rates. For a source $p$ and a distortion measure $d$, the function is the minimisation of $I(X;Y)$ over conditional laws $p(y\mid x)$ with $\mathbb E[d(X,Y)]\le D$.
 

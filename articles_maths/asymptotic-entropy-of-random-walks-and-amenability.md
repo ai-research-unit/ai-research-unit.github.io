@@ -42,9 +42,9 @@ $$
 
 Thus for $\mathbb Z^d$ the return probability decays like $n^{-d/2}$, the same exponent as the local limit theorem.
 
-**Proposition (entropy and spectral radius).** For a symmetric random walk with finite support, $h(\mu)\ge-2\log\rho(\mu)$; for the free group the inequality is an equality when the walk is uniform on the generators, where $\rho=\sqrt{2d-1}/d$ and $h=\log(2d-1)$. The inequality is the entropy analogue of Kesten's theorem: small spectral radius means exponential decay of return probabilities, which forces positive asymptotic entropy.
+**Proposition (entropy and spectral radius).** For a symmetric random walk with finite support, $h(\mu)\ge-2\log\rho(\mu)$. For the simple random walk on the free group $F_d$, $\rho=\sqrt{2d-1}/d$ and $h(\mu)=\frac{d-1}{d}\log(2d-1)$, so the inequality is strict for $d\ge2$. The inequality is the entropy analogue of Kesten's theorem: small spectral radius means exponential decay of return probabilities, which forces positive asymptotic entropy.
 
-**Theorem (amenability and entropy).** A finitely generated group is amenable if and only if the asymptotic entropy of some (equivalently every) finitely supported symmetric generating walk is zero. The proof is the Følner condition: on an amenable group there are Følner sets, and the walk's law spreads over only polynomially many elements; on a nonamenable group the exponential growth and Kesten's theorem force positive entropy.
+**Theorem (amenability and entropy).** A finitely generated group is amenable if and only if the asymptotic entropy of some (equivalently every) finitely supported symmetric generating walk is zero. The proof uses the Følner condition: on an amenable group, almost invariant finite sets and the Furstenberg–Kesten formula force the asymptotic entropy to vanish (Avez–Kaimanovich–Vershik); on a nonamenable group, exponential growth and Kesten's theorem force positive entropy.
 
 ## Summary
 

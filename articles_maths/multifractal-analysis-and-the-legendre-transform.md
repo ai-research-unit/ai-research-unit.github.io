@@ -143,7 +143,7 @@ Take the Sierpiński gasket, the attractor of three maps of ratio $r=\tfrac12$ o
 | $2$ | $1.415037$ | $1.333333$ | $1.251629$ |
 | $3$ | $2.678072$ | $1.200000$ | $0.921928$ |
 
-The spectrum is supported on $[1,2]$, its maximum $1.584963=\log3/\log2$ at $q=0$ is the dimension of the gasket, and the value at $q=1$, $1.5$, is the dimension of the measure; the dimension of the measure is strictly below the dimension of the set, and the spectrum fills the gap. The self-similar measure on the gasket is the measure whose multifractal spectrum the thermodynamic formalism of Part III produces, and it is the input of the Dirichlet form of the next article.
+The spectrum is supported on $[1,2]$, its maximum $1.584963=\log3/\log2$ at $q=0$ is the dimension of the gasket, and the value at $q=1$, $1.5$, is the dimension of the measure; the dimension of the measure is strictly below the dimension of the set, and the spectrum fills the gap. The self-similar measure on the gasket is the measure whose multifractal spectrum the thermodynamic formalism of Part III produces, and it is the input of *Dirichlet Forms and the Hermitian Dirichlet Principle*.
 
 ## The Large-Deviation Interpretation
 
@@ -167,7 +167,7 @@ The **local dimension** $\alpha(x)$ is the exponent of the decay of the mass of 
 | $S_n(q)=\sum_{|w|=n}\mu(S_w\Lambda)^q$ | Moment sum at level $n$ |
 | $\sum_i p_i^q r_i^{-\tau(q)}=1$ | The equation of Bowen for the growth exponent |
 | $\tau(q)$, $\tau(0)=-\dim_H\Lambda$, $\tau(1)=0$ | Growth exponent and its two values |
-| $q_i\propto p_i^q r_i^{-\tau(q)}$ | The Gibbs probability of the exponent |
+| $q_i\propto p_i^q r_i^{-\tau(q)}$ | The exponential-family weight of the exponent |
 | $\tau^*(\alpha)=\inf_q(q\alpha-\tau(q))$ | The Legendre transform |
 | $[\tau'(+\infty),\tau'(-\infty)]$ | The support of the spectrum |
 

@@ -2,45 +2,54 @@
 
 ## Introduction
 
-Inside the compression argument of *Modular Spectral Flats and Cube-Exclusion Acceleration*, a network of gates is shortened by replacing wires and rerouting permutations. A distance test decides which substitutions are allowed: if the local distances fail, a wire substitution decreases the potential that estimates route lengths; if the distances are consistent but too large, adding links forces the distances to change. This article states the metric test and its use in the convergence of potential minimisers (Theorem 12.1 and the probe read-off lemmas). The surrounding compression is in *The Modular Two-Error Bound and Cube-Exclusion Compression*.
+Inside the compression argument of *Modular Spectral Flats and Cube-Exclusion Acceleration*, a network of gates is shortened by replacing wires and rerouting permutations. Probes force changes in the proposed distances when the excess of a convex potential is positive. This article states the probe theorem of Section 12 and its use in the routing and compression estimates. The surrounding compression is in *The Modular Two-Error Bound and Cube-Exclusion Compression*.
 
-## Probes and local distances
+## The probe theorem
 
-Let $G$ be a network with open pins placed at points of a finite metric space, and let the lengths of the wires be read off from a spectral functional: a wire joining $x$ and $y$ with label of size $q$ contributes $\|x-y\|\log_2q$. A **probe** at a vertex $v$ reads the local distances from $v$ to a bounded set of nearby pins.
-
-**Definition.** A network is **metrically consistent** with a placement $x$ if every path from a pin $u$ to a pin $v$ has length at least the labelled distance $\|x_u-x_v\|$. A **distance test** compares the sum of the local distances read at a vertex with the length of the shortest path through the vertex.
-
-**Theorem 12.1 (distance change forced by a probe).** Suppose a probe at $v$ reads local distances $d_v(u)$ and the placement satisfies the triangle inequality. If the read distances fail to satisfy the triangle inequality at the scale of the labels, or if the distances are consistent but strictly exceed the path length, then there is a wire substitution that decreases the potential
+Let a modular $k$-flat exist and a modular $(k+1)$-flat not exist. Work in the box and on the $g^{-2}$ grid of Section 12, with parameters $W,n,N,t,T_0>0$ and $M$ sufficiently large. For a signed tile pair $i$ put $v_i=(x_i-M)_+$, and define the convex potential
 
 $$
-\Phi=\sum_{\text{wires }e}\|x_{\partial e}\|\log_2q_e
--\sum_{\text{labels }u,v}\|x_u-x_v\| .
+f(x)=c_0\|x\|^2+\frac{W^{-4}}{nN}\sum_{i\ \mathrm{signed}}(v_i/T_0)^2,
 $$
 
-Conversely, a substitution that does not decrease $\Phi$ preserves the triangle inequalities at the pins. The proof is the local comparison of the two sides of the triangle inequality: if the read value of one side is larger, replacing the corresponding wire by the shorter path strictly lowers the sum; if the loop distances are too large, adding links through the probe creates a shorter route and forces the distance to change.
+where $c_0>0$ is rational and small enough that the first term is at most $W^{-4}$ throughout the box. For fixed rational $0<s\le1$ put
 
-## The potential and convergence
+$$
+j(s)=W^{-2}\min(s^{-1},t^{-8}),
+$$
 
-The potential $\Phi$ is bounded below (the distances are nonnegative) and decreases at each allowed substitution step. A sequence of substitutions either terminates at a locally minimal network or produces a sequence of placements whose distances converge; in the limit every probe reads the exact distances and the triangle inequalities are equalities on the relevant paths.
+For $0<s\le1$ the excess is $f(x)-j(s)$; at $s=1$ take the larger of $f(x)-j(1)$ and the mean data distance minus one. For a record $x$ and a competing grid array $x'$, the Bregman divergence is
 
-**Lemma (probe read-off).** After at most a bounded number of substitutions, every probe either has read off the exact local distance or the network has been shortened by a fixed fraction. Applying the lemma to the layers of a trivalent program proves Lemma 13.1 (one layer of tagged routing). Repeating over the layers proves Lemma 14.1 (descent to a smaller trivalent stage), which supplies the compressed form in Theorem 9.1.
+$$
+D_f(x',x)=f(x')-f(x)-\langle\nabla f(x),x'-x\rangle .
+$$
 
-**Proposition (monotonicity of the potential).** The potential $\Phi$ is unchanged by adding or deleting trivial factors and is decreased by a wire substitution that strictly shortens a route; summands with sufficiently low spectral value are collected into the term $C$ of the two-error decomposition, while truncation of the distances yields the terms $G$ and $L$.
+**Theorem 12.1 (distance changes forced by probes).** On the $g^{-2}$ grid one can select probes with total padding term $P$ such that, along every core-consistent sequence of grid arrays whose excess has a strictly positive lower limit, and for every sequence $x'$ consistent with those probes,
+
+$$
+\liminf_{g\to\infty}\bigl(2s\,D_f(x',x)-P\bigr)>0 .
+$$
+
+The gradient uses the normalized inner product of the box. Selection takes $O(n\operatorname{polylog} g)$ advised operations on $O(g)$-bit words.
+
+## Use in the compression
+
+The strict inequality says that a positive excess at the proposed distances persists under every consistent array: the probes force a change in the distances rather than merely testing them. Section 13 converts this margin into a decrease of the route-length potential used in the tagged-routing estimate, proving one layer of tagged routing (Lemma 13.1). Iterating the argument gives Lemma 14.1 (descent to a smaller trivalent stage), and hence the compressed description in Theorem 9.1.
 
 ## Summary
 
-A probe reads the local distances of a network. If the local distances fail the triangle inequality or exceed the available path length, a wire substitution lowers the potential $\Phi$. The potential is bounded below, so repeated substitutions terminate or converge; the probe read-off lemma yields one layer of tagged routing and descends to a smaller trivalent stage. This is the metric input to the cube-exclusion compression.
+The probe theorem selects probes with total padding $P$ so that, whenever the excess of the convex potential $f$ has a strictly positive limit, every consistent array $x'$ satisfies $\liminf(2sD_f(x',x)-P)>0$. The Bregman divergence is the change of $f$ beyond its linear approximation. This margin is the metric input to the tagged-routing estimate, its iteration, and the cube-exclusion compression.
 
 ## Summary of Notation
 
 | Symbol | Meaning |
 |---|---|
-| probe | Device reading distances at a vertex |
-| $x_v$ | Placement of pin $v$ |
-| $q_e$ | Label size of wire $e$ |
-| $\Phi$ | Route-length potential |
-| tagged routing | Routing that records address information |
-| Theorem 12.1 | Distance change forced by a probe |
+| $f(x)$ | Convex box potential |
+| $j(s)$ | Excess threshold |
+| $D_f(x',x)$ | Bregman divergence of $f$ |
+| $P$ | Total padding term of selected probes |
+| signed tile pair | Pair $i$ entering the definition of $v_i$ |
+| Theorem 12.1 | Distance changes forced by probes |
 
 ## Further Reading
 

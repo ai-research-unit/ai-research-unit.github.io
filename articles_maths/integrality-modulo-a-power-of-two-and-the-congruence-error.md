@@ -26,13 +26,13 @@ $$
 \theta=1-\alpha-\beta.
 $$
 
-The interpretation of $\beta$ is the fraction of the budget spent on the congruence: if the denominator has $b$ bits and the congruence has $q$ bits, then the reduction of the effective precision is by the fraction $\frac{b}{b+q}$. As $b/q\to0$ the congruence cost disappears relative to the denominator, which is the regime of the per-copy corollary. The term $\Delta(S)\log_2(2+h_m)$ in the high-precision bound is the penalty for $h_m$ denominator bits and shows that the congruence correction cannot be dropped entirely.
+The interpretation of $\beta$ is the fraction of the budget spent on the congruence: if the denominator has $b$ bits and the congruence has $q$ bits, then the reduction of the effective precision is by the fraction $\frac{b}{b+q}$. As $b/q\to0$ the congruence cost disappears relative to the denominator, which is the regime of the per-copy corollary. The term $\Delta(S)\log_2(2+h_m)$ in the high-precision bound is the penalty for denominator exponent $h_m$ (defined by $D^{h_m}N_m$ integral for an even modulus $D\ge2$ and the error tensor $N_m$) and shows that the congruence correction cannot be dropped entirely.
 
-**Proposition (integral modulo two gives the exact bound).** If $Z$ is an integer tensor congruent to $Y$ modulo two, then $Y=Z+G$ with $G\in2\mathbb Z$ and $L=0$; the two-error bound gives $P(Z)\ge w(Y)$ in the limit $b/q\to0$. More precisely, for $q$ large the term $\beta\operatorname{diam}(S)\log_2D_Y$ vanishes and the entropy term is bounded uniformly.
+**Proposition (integral modulo two gives the exact bound).** If $Z$ is an integer tensor congruent to $Y$ modulo two, then $Y=Z+G$ with $G\in2\mathbb Z$ and $L=0$; the displayed planar bound with $b=0$ and $q=1$ retains the $\Delta(S)\log_2 3$ loss, whereas the sharper modular bound of Theorem 8.1 gives $P(Z)\ge w(Y)$ exactly. More precisely, the modular entropy term $h(\theta,\alpha,\beta)$ vanishes in this integral case, while the planar constant term is not available to be dropped by a $b/q\to0$ limit.
 
 ## Summary
 
-Integrality modulo $2^q$ imposes a congruence condition on the entries and costs $q$ bits per entry; rounding to a dyadic denominator $2^{-b}\mathbb Z$ costs $b$ denominator bits, and the parameter $\beta=b/(b+q)$ records the fraction spent on the congruence. The parity condition modulo two yields the determinant argument of the modular comparison. In the limit $b/q\to0$ an integral approximation modulo two satisfies $P(Z)\ge w(Y)$.
+Integrality modulo $2^q$ imposes a congruence condition on the entries and costs $q$ bits per entry; rounding to a dyadic denominator $2^{-b}\mathbb Z$ costs $b$ denominator bits, and the parameter $\beta=b/(b+q)$ records the fraction spent on the congruence. The parity condition modulo two yields the determinant argument of the modular comparison. The exact inequality $P(Z)\ge w(Y)$ for an integral approximation modulo two comes from the modular bound of Theorem 8.1.
 
 ## Summary of Notation
 

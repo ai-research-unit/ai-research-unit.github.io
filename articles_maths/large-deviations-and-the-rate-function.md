@@ -24,7 +24,7 @@ $$
 
 *Proof (sketch).* The upper bound is Chernoff's inequality: for $\theta$ chosen at the minimising point, $\mathbb P(S_n/n\ge x)\le\exp(-n(\theta x-\Lambda(\theta)))$; the lower bound changes measure to the exponentially tilted law $\mu_\theta$ and uses the law of large numbers under $\mu_\theta$. The function $I$ is convex, lower semicontinuous, nonnegative, and vanishes at the mean.
 
-**Theorem (Gärtner–Ellis).** If $\Lambda(\theta)=\lim_{n\to\infty}\frac1n\log\mathbb E[e^{n\theta Y_n}]$ exists and is differentiable in a neighbourhood of $0$, then $Y_n$ satisfies the large-deviation principle with rate function
+**Theorem (Gärtner–Ellis).** Suppose the limit $\Lambda(\theta)=\lim_{n\to\infty}\frac1n\log\mathbb E[e^{n\theta Y_n}]$ exists as an extended-real convex function, $0$ belongs to the interior of its effective domain, and $\Lambda$ is differentiable on that interior and steep (equivalently essentially smooth in the standard formulation). Then $Y_n$ satisfies the large-deviation principle with rate function
 
 $$
 I(y)=\sup_\theta(\theta y-\Lambda(\theta)).
@@ -64,5 +64,4 @@ Cramér's theorem and the Gärtner–Ellis theorem identify the exponential rate
 
 - Amir Dembo and Ofer Zeitouni, *Large Deviations Techniques and Applications* (Springer, 2nd ed. 1998).
 - S. R. S. Varadhan, *Large Deviations* (Courant Lecture Notes, 2004).
-- Richard S. Ellis, *Entropy, Large Deviations, and Statistical Mechanics* (Springer, 1985).
-- Hugo Touchette, "The large deviation approach to statistical mechanics", *Physics Reports* 478 (2009), 1–69.
+- Frank den Hollander, *Large Deviations* (Courant Lecture Notes 14, AMS, 2000), for the probabilistic theory.

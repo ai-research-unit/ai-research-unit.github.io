@@ -2,7 +2,7 @@
 
 ## Introduction
 
-Thermodynamic formalism is the statistical mechanics of a dynamical system. A potential assigns a weight to each orbit segment; the partition sum over orbit segments grows at the exponential rate of the topological pressure, the Gibbs state is the invariant measure whose local probabilities reproduce those weights, and the variational principle identifies the pressure with the supremum of entropy plus average potential. This article states the general theory; the hyperbolic specialisation is *The Bowen–Ruelle Measure and Equilibrium States*, the spectral-radius statement is in *Entropy Rates and the Spectrum of the Transfer Operator*, and the moment-sum specialisation is *Multifractal Analysis and the Legendre Transform*.
+Thermodynamic formalism is the study, in ergodic theory, of weighted orbit sums. A potential assigns a weight to each orbit segment; the partition sum over orbit segments grows at the exponential rate of the topological pressure, the Gibbs state is the invariant measure whose local probabilities reproduce those weights, and the variational principle identifies the pressure with the supremum of entropy plus average potential. This article states the general theory; the hyperbolic specialisation is *The Bowen–Ruelle Measure and Equilibrium States*, the spectral-radius statement is in *Entropy Rates and the Spectrum of the Transfer Operator*, and the moment-sum specialisation is *Multifractal Analysis and the Legendre Transform*.
 
 ## Pressure and Gibbs states
 
@@ -35,7 +35,7 @@ $$
 
 *Proof (sketch).* The pressure is subadditive in $n$, so the limit exists; the Gibbs property follows from the Ruelle transfer operator $\mathcal L_pf(x)=\sum_{Ty=x}e^{p(y)}f(y)$, whose spectral radius is $e^{P(p)}$ and whose positive eigenfunction and eigenmeasure produce the Gibbs state. The variational principle is obtained from the Gibbs property by comparing the local entropy and potential with the normalisation, and the converse inequality from the relative entropy $D(\mu\|\mu_p)\ge0$. The details are the standard theory of Ruelle and Bowen.
 
-**Corollary (pressure as free energy).** In the finite-state case with transfer matrix $A$, $P(p)=\log\rho(A)$; the Legendre transform of the pressure as a function of the potential parameter is the entropy spectrum. The free energy is $F(\beta)=-\beta^{-1}P(-\beta p)$ in the notation of statistical mechanics.
+**Corollary (generating function and Legendre transform).** In the finite-state case with transfer matrix $A$, $P(p)=\log\rho(A)$; the Legendre transform of the pressure as a function of the potential parameter is the entropy spectrum. The normalised generating function is $F(\beta)=-\beta^{-1}P(-\beta p)$; it is a purely analytic normalisation of the pressure, with no extra structure assumed.
 
 **Theorem (periodic orbits).** For a topologically mixing hyperbolic system and a Hölder potential,
 
@@ -47,7 +47,7 @@ the sum over fixed points of $T^n$. The proof compares the partition sum with th
 
 ## Summary
 
-The topological pressure $P(p)$ is the exponential growth rate of the partition sum of a potential $p$. A Gibbs state has cylinder probabilities comparable to $e^{S_np-nP(p)}$; it is the unique equilibrium state and satisfies the variational principle $P(p)=\sup_\mu(h_\mu+\int p\,d\mu)$. The pressure is the free energy, the Legendre transform of the pressure gives the entropy spectrum, and for hyperbolic systems it is the logarithm of the spectral radius of the weighted transfer operator.
+The topological pressure $P(p)$ is the exponential growth rate of the partition sum of a potential $p$. A Gibbs state has cylinder probabilities comparable to $e^{S_np-nP(p)}$; it is the unique equilibrium state and satisfies the variational principle $P(p)=\sup_\mu(h_\mu+\int p\,d\mu)$. The pressure is the exponential rate of the partition sum; its normalised form $F(\beta)=-\beta^{-1}P(-\beta p)$ is a generating function, its Legendre transform gives the entropy spectrum, and for hyperbolic systems the pressure is the logarithm of the spectral radius of the weighted transfer operator.
 
 ## Summary of Notation
 

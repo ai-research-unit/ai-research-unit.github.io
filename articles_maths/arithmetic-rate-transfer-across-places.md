@@ -2,7 +2,7 @@
 
 ## Introduction
 
-The arithmetic input to tensor geometry is a tensor over a number field $K$ whose image at one embedding approximates a product of shared indices, while at other places it has small approximations with a spectral certificate. Taking the entrywise trace of a multiple of the tensor by an element of $K$ produces a single tensor whose entries are divisible by a high power of two, at the cost of small archimedean errors at the other embeddings. The two-error bound controls that sum, and the resulting decomposition contradicts a modular obstruction. This article states the archimedean transfer theorem, its finite-prime analogue, and the polynomial-certificate framework; the geometric bound is in *Asymptotic Entropy and the Two-Error Product Bound*.
+The arithmetic input to tensor geometry is a tensor over a number field $K$ whose image at one embedding approximates a product of shared indices, while at other places it has small approximations with a spectral certificate. Taking the entrywise trace of a multiple of the tensor by an element of $K$ produces a single tensor whose entries are divisible by a high power of two, at the cost of small archimedean errors at the other embeddings. The two-error bound controls that sum, and the resulting decomposition contradicts a modular obstruction. This article states the archimedean transfer theorem, its finite-prime analogue, and the polynomial-certificate framework; the geometric bound is in *The Two-Error Bound for Products of Shared Indices*.
 
 ## Polynomial certificates
 
@@ -70,4 +70,4 @@ A number-field tensor that approximates a shared-index target at one embedding a
 
 - John von Neumann, *Collected Works*, for the analytic background on traces and lattices.
 - Wojciech Banaszczyk, "Inequalities for convex bodies and polar reciprocal lattices in $\mathbb R^n$", *Discrete & Computational Geometry* 13 (1995), 217–231.
-- The corpus article *Convex Geometry: Brunn–Minkowski and the Mahler Volume* for the lattice-covering background.
+- The corpus articles *Algebraic Number Theory* (lattices and discriminants) and *Geometric Measure Theory* (Brunn–Minkowski and convex geometry) for the lattice-covering background.

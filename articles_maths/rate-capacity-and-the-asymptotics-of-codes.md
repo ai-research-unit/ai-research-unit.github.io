@@ -40,7 +40,12 @@ $$
 R\le 1-H(\delta/2),
 $$
 
-and the Plotkin bound gives $R\le 2\delta$ for $\delta\ge1/2$ after the standard normalisations. These are the entropy-type bounds on the rate that the information-theoretic capacity gives in asymptotic form.
+and for $\delta>1/2$ the Plotkin bound gives
+$$
+M\le\frac{2d}{2d-n},\qquad
+R\le\frac1n\log_2\frac{2\delta}{2\delta-1},
+$$
+so a family with limiting relative distance $\delta>1/2$ has rate tending to $0$. These are the entropy-type bounds on the rate that the information-theoretic capacity gives in asymptotic form.
 
 ## Summary
 

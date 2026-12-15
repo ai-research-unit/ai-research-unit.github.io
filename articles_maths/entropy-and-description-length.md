@@ -40,7 +40,7 @@ $$
 p_{\mathrm{NML}}(x^n)=\frac{p_{\hat\theta(x^n)}(x^n)}{\sum_{y^n}p_{\hat\theta(y^n)}(y^n)},
 $$
 
-and the **Shtarkov sum** in the denominator is the minimax redundancy. The **stochastic complexity** of the data relative to $\mathcal M$ is the shortest description length using $\mathcal M$.
+and the denominator $S=\sum_{y^n}p_{\hat\theta(y^n)}(y^n)$ is the **Shtarkov sum**; the minimax redundancy is $\log_2 S$. The **stochastic complexity** of the data relative to $\mathcal M$ is the shortest description length using $\mathcal M$.
 
 **Theorem (MDL redundancy).** For a regular parametric model of dimension $k$, the redundancy of the NML code relative to the true distribution is $\frac k2\log_2\frac n{2\pi}+O(1)$; the two-part code with a sharp prior has the same asymptotic redundancy. This connects description length with the BIC criterion and with the volume of the model.
 

@@ -86,4 +86,4 @@ A matrix-product circuit produces slices of the form $L_{\mathrm{out}}P_r(y_r)M_
 ## Further Reading
 
 - The corpus article *Arithmetic Rate Transfer Across Places*.
-- J. Ignacio Cirac and Frank Verstraete, "Renormalization and tensor product states in spin chains and lattices", *Journal of Physics A* 42 (2009), 504004.
+- Volker Strassen, "The asymptotic spectrum of tensors", *Journal für die reine und angewandte Mathematik* 384 (1988), 102–152, for the algebraic theory of tensor rank and matrix-product flattenings.

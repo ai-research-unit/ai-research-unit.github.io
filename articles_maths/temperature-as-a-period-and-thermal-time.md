@@ -2,56 +2,68 @@
 
 ## Introduction
 
-In the Euclidean formulation of thermal quantum theory, inverse temperature $\beta$ is the circumference of a circle: imaginary time is periodic with period $\beta$, and finite-temperature correlation functions are traces over a thermal circle. In the operator-algebraic language the modular flow of a state plays the role of time, and the KMS condition says that its analytic continuation is periodic in imaginary time with period $\beta$. This article records the mathematical content of that identification: the thermal circle, the continuation to imaginary time, the Matsubara frequencies and the thermal time hypothesis. The physical implementations in the biquaternion framework are cited from the physics corpus and are not developed here.
+Let $H$ be a self-adjoint element with real spectrum and let $\beta>0$ be a real parameter. In the algebraic formulation of Gibbs states, $\beta$ is read as the circumference of a circle: for a finite-dimensional algebra the analytic function $\tau\mapsto\operatorname{Tr}(\rho_\beta e^{\tau H}ae^{-\tau H}b)$ is periodic with period $\beta$, and its Fourier expansion has frequencies $2\pi n/\beta$. This article records the mathematical content of that periodicity: the circle of period $\beta$, the KMS reflection relation, the Fourier frequencies, and the identification of the modular group of a faithful normal state as the flow carrying the KMS parameter $\beta$. The term **thermal time** denotes only this modular flow; no external time enters.
 
-## The thermal circle
+## The circle of period $\beta$
 
-**Definition.** Let $H$ be a Hamiltonian with discrete spectrum and let $\beta>0$. The **thermal circle** is the circle of circumference $\beta$; imaginary time $\tau\in[0,\beta)$ is periodic, and a thermal correlation function is a function on the circle.
-
-**Proposition (KMS and periodicity).** For the Gibbs state $\rho_\beta=e^{-\beta H}/Z(\beta)$, the Euclidean correlation function
+**Definition.** Let $\mathcal A=M_n(\mathbb C)$, let $H$ be self-adjoint, and let $\beta>0$. The **period circle** is $\mathbb R/\beta\mathbb Z$: the analytic parameter $\tau$ is taken modulo $\beta$, and functions of $\tau$ are required to be periodic of period $\beta$. For $a,b\in\mathcal A$ and $\tau\in\mathbb C$ put $a(\tau)=e^{\tau H}ae^{-\tau H}$ and
 
 $$
-G(\tau)=\operatorname{Tr}\bigl(\rho_\beta\, a(\tau)b(0)\bigr),
-\qquad a(\tau)=e^{\tau H}ae^{-\tau H},
+G_{a,b}(\tau)=\operatorname{Tr}\bigl(\rho_\beta\,a(\tau)b\bigr),
+\qquad
+\rho_\beta=\frac{e^{-\beta H}}{Z(\beta)}.
 $$
 
-satisfies $G(\tau+\beta)=G(\tau)$ for $0\le\tau<\beta$.
+**Proposition (KMS reflection relation).** For the Gibbs state $\rho_\beta$ and the analytic operators $a(\tau)=e^{\tau H}ae^{-\tau H}$, the functions $G_{a,b}$ satisfy, for $0\le\tau\le\beta$,
+
+$$
+G_{a,b}(\tau)=G_{b,a}(\beta-\tau).
+$$
 
 *Proof.* Insert $\rho_\beta=e^{-\beta H}/Z$ and use cyclicity of the trace:
 
 $$
-G(\tau+\beta)=\frac1Z\operatorname{Tr}\bigl(e^{-\beta H}e^{(\tau+\beta)H}ae^{-(\tau+\beta)H}b\bigr)
-=\frac1Z\operatorname{Tr}\bigl(e^{-\beta H}e^{\tau H}ae^{-\tau H}b\bigr)=G(\tau).
+\begin{aligned}
+G_{b,a}(\beta-\tau)
+&=\frac1Z\operatorname{Tr}\bigl(e^{-\beta H}e^{(\beta-\tau)H}be^{-(\beta-\tau)H}a\bigr)\\
+&=\frac1Z\operatorname{Tr}\bigl(e^{-\tau H}be^{-(\beta-\tau)H}a\bigr)\\
+&=\frac1Z\operatorname{Tr}\bigl(ae^{-\tau H}be^{-\beta H}e^{\tau H}\bigr)\\
+&=\frac1Z\operatorname{Tr}\bigl(e^{-\beta H}e^{\tau H}ae^{-\tau H}b\bigr)
+=G_{a,b}(\tau).
+\end{aligned}
 $$
 
-**Fourier expansion.** On the thermal circle the frequencies are the **Matsubara frequencies** $\omega_n=2\pi n/\beta$ for bosonic fields (and $(2n+1)\pi/\beta$ for fermionic fields). The Fourier coefficients of $G$ are the thermal Green's functions, and the sum over $n$ is the thermal trace.
+For $a=b$ this gives $G_{a,a}(\tau)=G_{a,a}(\beta-\tau)$; in general the boundary values are exchanged by the trace, not merely shifted. The same computation gives $G_{a,b}(\tau+\beta)=G_{a,b}(\tau)$.
 
-## The modular flow and imaginary time
+**Fourier expansion.** A smooth function on the circle of circumference $\beta$ has Fourier frequencies $2\pi n/\beta$; these are conventionally called the **Matsubara frequencies**. The Fourier coefficients of $G_{a,b}$ are its values against $e^{-2\pi i n\tau/\beta}$, and a half-integer shift of the boundary condition gives the frequencies $(2n+1)\pi/\beta$. The expansion is a statement about functions on $\mathbb R/\beta\mathbb Z$ and uses no further structure.
 
-For a faithful normal state $\omega$ on a von Neumann algebra the modular group $\sigma_t=\operatorname{Ad}\Delta^{it}$ satisfies the KMS condition at $1$; the analytic continuation to imaginary time gives the boundary relation $\omega(a\sigma_{t+i}(b))=\omega(\sigma_t(b)a)$. Rescaling $\sigma_t\mapsto\sigma_{\beta t}$ moves the period to $\beta$. Thus the modular flow is the thermal flow, and the parameter $\beta$ is the inverse temperature read as a period. This is the mathematical content of the statement that inverse temperature is an inverse time.
+## The modular flow and the parameter $\beta$
 
-**Definition (thermal time hypothesis).** For a state $\omega$ on an algebra of observables, the **thermal time** is the one-parameter group generated by the modular Hamiltonian of $\omega$. The hypothesis proposes that, in a generally covariant theory without a preferred time, the physical time of an observer is the thermal time of the state restricted to the observer's algebra.
+For a faithful normal state $\omega$ on a von Neumann algebra the modular group $\sigma_t=\operatorname{Ad}\Delta^{it}$ satisfies the KMS condition at $1$; the analytic continuation to complex parameter gives the boundary relation $\omega(a\sigma_{t+i}(b))=\omega(\sigma_t(b)a)$. Rescaling $\sigma_t\mapsto\sigma_{\beta t}$ moves the KMS parameter to $\beta$. Thus the modular flow is the flow associated with the KMS parameter $\beta$, and $\beta$ is its period in the analytic continuation. This is the mathematical content of the statement that inverse temperature is an inverse analytic period.
 
-**Proposition (Tolman relation).** In a static spacetime the local temperature measured by an observer at a point $x$ is $T(x)=\beta^{-1}/\sqrt{-g_{00}(x)}$ after normalisation at infinity; the product $T(x)\sqrt{-g_{00}(x)}$ is constant. This is the Tolman–Ehrenfest relation; the physical derivation in the biquaternion framework is in *Covariant Local Equilibrium and Tolman Temperature* in the physics corpus.
+**Definition (thermal time).** For a faithful normal state $\omega$ on a von Neumann algebra, the **thermal time** is the one-parameter automorphism group $\sigma_t$ generated by the modular Hamiltonian of $\omega$; equivalently, it is the modular group of the state, with the KMS parameter normalised to $\beta$. It is a purely operator-algebraic object attached to the pair $(\mathcal M,\omega)$.
+
+**Remark (scope).** The construction uses only the algebra, the positive matrix or state, the self-adjoint element $H$, the analytic strip and the modular operator $\Delta$. No metric, manifold or coordinate time is part of the data.
 
 ## Summary
 
-Inverse temperature $\beta$ is the period of the thermal circle; Gibbs correlation functions are periodic in imaginary time, with Matsubara frequencies $2\pi n/\beta$. The modular flow of a KMS state has analytic continuation with the same periodicity, so modular flow and thermal time agree, and $\beta$ is the imaginary-time period. The thermal time hypothesis identifies the modular flow as the physical time of the state. The physical examples are cited from the physics corpus.
+The parameter $\beta$ is the period of the circle $\mathbb R/\beta\mathbb Z$, with Fourier frequencies $2\pi n/\beta$ (the Matsubara frequencies). The Gibbs two-point functions satisfy the KMS reflection relation $G_{a,b}(\tau)=G_{b,a}(\beta-\tau)$ and are periodic of period $\beta$; the modular flow of a KMS state has the same analytic continuation and boundary condition, so the modular flow and the thermal time agree and $\beta$ is the period in the analytic continuation. The construction is entirely operator-algebraic and introduces no external time.
 
 ## Summary of Notation
 
 | Symbol | Meaning |
 |---|---|
-| $\beta$ | Inverse temperature; period of the thermal circle |
-| $\tau$ | Imaginary time |
-| $\omega_n$ | Matsubara frequency |
-| $G(\tau)$ | Euclidean thermal correlation function |
+| $\beta$ | Inverse-temperature parameter; period of the circle |
+| $\tau$ | Analytic continuation parameter |
+| $\omega_n$ | Fourier/Matsubara frequency |
+| $G(\tau)$ | Analytically continued two-point function |
 | $\sigma_t$ | Modular/thermal flow |
-| Tolman | $T(x)\sqrt{-g_{00}(x)}=\text{const}$ |
+| $\rho_\beta$ | Gibbs state |
+| $Z(\beta)$ | Partition function |
 
 ## Further Reading
 
-- Rudolf Haag, *Local Quantum Physics* (Springer, 2nd ed. 1996), for KMS states and thermal time.
-- Alain Connes and Carlo Rovelli, "Von Neumann algebra automorphisms and time-thermodynamics relation in generally covariant quantum theories", *Classical and Quantum Gravity* 11 (1994), 2899–2918.
-- Joseph M. Maldacena, "The large N limit of superconformal field theories and supergravity", *Advances in Theoretical and Mathematical Physics* 2 (1998), 231–252.
-- The physics corpus articles *The KMS Condition and the Biquaternion Framework*, *Thermal Time and the Modular Flow in the Biquaternion Framework*, and *The Thermal Circle: Inverse Temperature Is an Inverse Time*.
+- Tomita–Takesaki theory in *The Modular Operator and Tomita-Takesaki Theory* and *The Modular Group and the KMS Condition*.
+- Masamichi Takesaki, *Theory of Operator Algebras II* (Springer, 2003).
+- Sergiu Stratila, *Modular Theory in Operator Algebras* (Abacus Press, 1981).
+- Alain Connes, *Noncommutative Geometry* (Academic Press, 1994).

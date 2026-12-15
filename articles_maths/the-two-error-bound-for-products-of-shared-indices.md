@@ -33,7 +33,7 @@ $$
 \le(\alpha+\beta)\operatorname{diam}(S)\log_2D_Y+\Delta(S)\log_2 3,
 $$
 
-where $D_Y$ is the number of entries of $Y$ including zeros. In particular $P(Z)$ is a lower bound for the geometric value up to the stated error; and if the product is integral and congruent to $Y$ modulo two, with no norm error, then $P(Z)\ge w(Y)$.
+where $D_Y$ is the number of entries of $Y$ including zeros. In particular $P(Z)$ is a lower bound for the geometric value up to the stated error. The displayed bound keeps the $\Delta(S)\log_2 3$ term even when $L=0$; the sharper modular Theorem 8.1 removes that loss and gives $P(Z)\ge w(Y)$ when $Y$ is integral and congruent modulo two with no norm error.
 
 ## The per-copy corollary
 
@@ -65,13 +65,13 @@ and hence at most $\max_jP(V_j)+\Delta(S)\log_2m$. With $m=2^{o(n)}$ the logarit
 
 ## Arithmetic integrality
 
-**Corollary (integral approximations).** If $Z$ is an integer tensor congruent to $Y$ modulo two and $P(Z)$ is the geometric value, then the theorem with $L=0$ and $q=1$ gives $P(Z)\ge w(Y)$. Thus the geometric lower bound is valid for integral approximations modulo two without a norm error. The finite-dimensional version with the same constants is Theorem 8.1; the identification of $P$ with the planar spectral value is Theorem 1.1.
+**Corollary (integral approximations).** If $Z$ is an integer tensor congruent to $Y$ modulo two and $P(Z)$ is the geometric value, then the displayed planar bound with $L=0$ and $q=1$ retains the $\Delta(S)\log_2 3$ loss. The sharper modular bound of Theorem 8.1, which has the entropy term $h(\theta,\alpha,\beta)$ and no separate constant loss, gives the exact inequality $P(Z)\ge w(Y)$. Thus the geometric lower bound is valid for integral approximations modulo two without a norm error. The identification of $P$ with the planar spectral value is Theorem 1.1.
 
 **Corollary (complex extension).** Over $\mathbb C$ the ordinary rational evaluations of a modular plane extend to complex tensors (Proposition 3.1), so the two-error bound holds for complex approximations with the same constants. The field-trace application is in *Arithmetic Rate Transfer Across Places*.
 
 ## Summary
 
-For a product $Y$ of shared indices with cost $w(Y)$, a decomposition $Y=Z+G+L$ with a small norm error and a congruence error gives a lower bound on $P(Z)$ within the two-error constants. At the $n$-th tensor power, if the norm error and the ratio of denominator to congruence bits vanish, then the per-copy value of $Z_n$ is at least $w(Y)$; if $Z_n$ is a sum of subexponentially many wire products, one wire product carries $n\,w(Y)-o(n)$ bits. Integral approximations modulo two satisfy $P(Z)\ge w(Y)$ directly.
+For a product $Y$ of shared indices with cost $w(Y)$, a decomposition $Y=Z+G+L$ with a small norm error and a congruence error gives a lower bound on $P(Z)$ within the two-error constants. At the $n$-th tensor power, if the norm error and the ratio of denominator to congruence bits vanish, then the per-copy value of $Z_n$ is at least $w(Y)$; if $Z_n$ is a sum of subexponentially many wire products, one wire product carries $n\,w(Y)-o(n)$ bits. Integral approximations modulo two satisfy $P(Z)\ge w(Y)$ by the sharper modular bound of Theorem 8.1.
 
 ## Summary of Notation
 

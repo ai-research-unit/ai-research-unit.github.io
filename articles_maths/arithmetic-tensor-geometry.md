@@ -14,7 +14,11 @@ $$
 
 be the shared index of size $d$ on $I$. Its wire cost is $w(D_I(d))=\Delta(I)\log_2d$, additive over products.
 
-**Theorem (planar two-error bound).** There exist compatible ordinary complex spectral functionals $H$ on tensors placed at finite point sets $S\subset\mathbb R^2$ with $H(D_I(d))=\Delta(I)\log_2d$. On a set with $\Delta(S)>0$ one has $H(T)=\Delta(S)\log_2\varphi_S(T)$, where $\varphi_S\ge0$ is $1$ on nonzero simple tensors, $0$ on the zero tensor, monotone under restriction, multiplicative under tensor products, additive on direct sums of separate blocks, and unchanged by trivial factors. Let $P$ be the pointwise supremum over all such complex systems on the plane. If a product $Y$ of shared indices on $S$ decomposes as
+**Theorem (planar two-error bound).** There exist compatible ordinary complex spectral functionals $H$ on tensors placed at finite point sets $S\subset\mathbb R^2$ with $H(D_I(d))=\Delta(I)\log_2d$. On a set with $\Delta(S)>0$ one has $H(T)=\Delta(S)\log_2\varphi_S(T)$, where $\varphi_S\ge0$ is $1$ on nonzero simple tensors, $0$ on the zero tensor, monotone under restriction, multiplicative under tensor products and additive on direct sums of separate blocks; for $I\subseteq S$ of positive diameter and $V$ on $I$,
+$$
+\varphi_S(V\otimes1_{S\setminus I})=\varphi_I(V)^{\Delta(I)/\Delta(S)},
+$$
+so adjoining or deleting trivial factors leaves $H$ unchanged. Let $P$ be the pointwise supremum over all such complex systems on the plane. If a product $Y$ of shared indices on $S$ decomposes as
 
 $$
 Y=Z+G+L,\qquad Z\in2^{-b}\mathbb Z,\qquad G\in2^q\mathbb Z
@@ -34,7 +38,7 @@ $$
 \le(\alpha+\beta)\operatorname{diam}(S)\log_2D_Y+\Delta(S)\log_2 3,
 $$
 
-with $D_Y$ the number of entries of $Y$ including zeros. For $Y$ integral modulo two with no norm error, $P(Z)\ge w(Y)$.
+with $D_Y$ the number of entries of $Y$ including zeros. The displayed planar bound retains the $\Delta(S)\log_2 3$ term even when $L=0$; the sharper modular bound of Theorem 8.1 removes that loss and gives $P(Z)\ge w(Y)$ for $Y$ integral modulo two with no norm error.
 
 **Per-copy corollary.** If $Y^{\otimes n}=Z_n+G_n+L_n$ with $b_n/q_n\to0$ and $\|L_n\|_F/\|Y\|_F^n\to0$, then
 
@@ -49,14 +53,14 @@ If in addition $Z_n$ is a sum of $2^{o(n)}$ tensor restrictions of products of w
 The half-perimeter is the Gaussian mean width:
 
 $$
-\Delta(I)=\sqrt{\frac{2}{\pi}}\,\mathbb E_g\max_{x\in I}g\cdot x,
+\Delta(I)=\sqrt{2\pi}\,\mathbb E_g\max_{x\in I}g\cdot x,
 $$
 
 and it is the Gaussian average of cut ranks. The Gaussian average alone fails the sum rule, so the proof takes the supremum over spectral functionals additive on direct sums. The diagonal is normalized by the flat diagonal law, which identifies the value of the diagonal with the mean width (the Bryant–Tupper diversity). Translations leave the value unchanged and dilations scale it linearly; complete geodesic spectral spaces are CAT(0). The moving-one-index estimate and the sum bound then let the trace argument control all errors.
 
 ## Why the two errors are natural
 
-A number-field trace produces an entrywise multiple of a power of two (the high error), while archimedean approximation produces a small norm error (the low error). The two-error bound controls both: a small low error of relative size $\epsilon$ costs an $\alpha$-fraction, and a high error with $b$ denominator bits and $q$ congruence bits costs a $\beta$-fraction, with an entropy term $h(\theta,\alpha,\beta)$ counting the ways to place corrections and a denominator term $\Delta(S)\log_2(2+h_m)$ that cannot be dropped. The archimedean transfer theorem then forbids a tensor with a certificate at all places and a close approximation at one place; the finite-prime theorem replaces the archimedean places by $p$-adic ones. Matrix-product circuits are excluded by the spectral bound of Section 17.
+A number-field trace produces an entrywise multiple of a power of two (the high error), while archimedean approximation produces a small norm error (the low error). The two-error bound controls both: a small low error of relative size $\epsilon$ costs an $\alpha$-fraction, and a high error with $b$ denominator bits and $q$ congruence bits costs a $\beta$-fraction, with an entropy term $h(\theta,\alpha,\beta)$ counting the ways to place corrections and a denominator term $\Delta(S)\log_2(2+h_m)$ that cannot be dropped (here $h_m$ is the denominator exponent of the high-precision error, defined by $D^{h_m}N_m$ integral for an even modulus $D\ge2$ and the error tensor $N_m$). The archimedean transfer theorem then forbids a tensor with a certificate at all places and a close approximation at one place; the finite-prime theorem replaces the archimedean places by $p$-adic ones. Matrix-product circuits are excluded by the spectral bound of Section 17.
 
 The architecture in one line: ordinary cut ranks → spectral points and half-perimeter → modular comparison with two errors → existence of modular flats by cube exclusion → number-field transfer. The proofs are in *Spectral Points and the Restriction Order*, *The Modular Two-Error Bound and Cube-Exclusion Compression*, *Modular Spectral Flats and Cube-Exclusion Acceleration*, and *Arithmetic Rate Transfer Across Places*.
 

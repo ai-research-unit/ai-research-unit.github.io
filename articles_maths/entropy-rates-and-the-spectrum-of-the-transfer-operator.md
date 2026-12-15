@@ -22,7 +22,11 @@ and the pressure $P(p)$ is the logarithm of the spectral radius. The leading eig
 
 *Proof (sketch).* The upper bound $\rho\le e^{P(p)}$ is the partition-sum estimate; the lower bound and simplicity are the Perron–Frobenius theorem on the quasi-compact positive operator. The identification with the variational pressure is the Gibbs/variational theorem of *Thermodynamic Formalism: Pressure, Gibbs States and Variational Principles*.
 
-**Corollary (entropy rate).** For the potential $p=0$ the spectral radius is $e^{h_{\mathrm{tpl}}(T)}$, so the topological entropy is $\log\rho(\mathcal P_0)$. For an invariant measure $\mu$ with potential $p=\log\frac{d\mu\circ T}{d\mu}$ the pressure is $h_\mu(T)$ up to normalisation; the derivative $P'(0)$ gives the average of the observable under the equilibrium state, which is the entropy rate in the one-parameter family.
+**Corollary (entropy rate).** For the potential $p=0$ the spectral radius is $e^{h_{\mathrm{tpl}}(T)}$, so the topological entropy is $\log\rho(\mathcal P_0)$. For a potential $p$ with equilibrium state $\mu_p$, the entropy rate is
+$$
+h_{\mu_p}(T)=P(p)-\int p\,d\mu_p,
+$$
+the Legendre transform of the pressure; along a one-parameter family $p_s$, the derivative $P'(s)$ gives the equilibrium average $\int \partial_s p_s\,d\mu_{p_s}$, not the entropy itself.
 
 ## Markov chains and duality
 
@@ -32,7 +36,7 @@ $$
 h=-\sum_{i,j}\pi_iP_{ij}\log P_{ij},
 $$
 
-where $\pi$ is the stationary distribution. The pressure of the potential $p(i,j)=-\log P_{ij}$ is zero, reflecting the normalisation $\sum_jP_{ij}=1$; the spectral radius $1$ of the stochastic matrix is the pressure-zero case.
+where $\pi$ is the stationary distribution. The pressure of the potential $p(i,j)=\log P_{ij}$ is zero, since the associated weighted matrix is the stochastic matrix $P$ with spectral radius $1$; this is the pressure-zero case reflecting the normalisation $\sum_jP_{ij}=1$.
 
 The **Koopman operator** $U_Tf=f\circ T$ and the transfer operator $\mathcal P_T$ are adjoint with respect to an invariant measure:
 
@@ -44,7 +48,7 @@ Thus the spectrum of the transfer operator and the spectrum of the Koopman opera
 
 ## Summary
 
-The weighted transfer operator $\mathcal P_p$ has spectral radius $e^{P(p)}$; its positive eigenfunction and eigenmeasure produce the Gibbs state. The pressure is the logarithm of the spectral radius, and the entropy rate is the pressure at the zero potential or the corresponding derivative along a family of potentials. The transfer operator is the adjoint of the Koopman operator, so the entropy-rate computations are spectral computations.
+The weighted transfer operator $\mathcal P_p$ has spectral radius $e^{P(p)}$; its positive eigenfunction and eigenmeasure produce the Gibbs state. The pressure is the logarithm of the spectral radius, and the entropy rate of the equilibrium state is the Legendre transform $P(p)-\int p\,d\mu_p$; along a family of potentials, the derivative of the pressure gives the equilibrium average of the derivative of the potential. The transfer operator is the adjoint of the Koopman operator, so the entropy-rate computations are spectral computations.
 
 ## Summary of Notation
 
