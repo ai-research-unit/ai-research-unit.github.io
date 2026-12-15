@@ -78,14 +78,14 @@
 <h2 id="bounds">Bounds</h2>
 <p><strong>Theorem (Hamming bound).</strong> If $C$ has minimum distance $d=2t+1$ then the radius-$t$ balls around the codewords are disjoint, so</p>
 <p>$$
-M\sum_{i=0}^{t}\binom ni\le 2^n.
+M\sum_{\imath=0}^{t}\binom{n}{\imath}\le 2^n.
 $$</p>
 <p><strong>Theorem (Singleton bound).</strong> If $|C|=q^k$ and minimum distance $d$, then puncturing $d-1$ coordinates leaves an injective projection, so $k\le n-d+1$; equivalently $M\le q^{n-d+1}$.</p>
 <p><strong>Theorem (Gilbert–Varshamov bound).</strong> There exists a binary code of minimum distance at least $d$ and size</p>
 <p>$$
-M\ge \frac{2^n}{\sum_{i=0}^{d-1}\binom ni}.
+M\ge \frac{2^n}{\sum_{\imath=0}^{d-1}\binom{n}{\imath}}.
 $$</p>
-<p><em>Proof.</em> Choose codewords greedily; each chosen word excludes at most $\sum_{i&lt;d}\binom ni$ words from the ball of radius $d-1$, giving the stated lower bound.</p>
+<p><em>Proof.</em> Choose codewords greedily; each chosen word excludes at most $\sum_{\imath&lt;d}\binom{n}{\imath}$ words from the ball of radius $d-1$, giving the stated lower bound.</p>
 <p>In terms of the relative distance $\delta=d/n$ and the binary entropy $H(\delta)$, the Hamming bound gives $R\le1-H(\delta/2)$ for correction radius $\delta n/2$, the Singleton bound gives $R\le1-\delta$, and the Gilbert–Varshamov bound gives $R\ge1-H(\delta)$ for some code with relative distance $\delta$. The asymptotic rate of a code family is the limit of $k_n/n$; capacity is the largest rate at which reliable transmission is possible in the information-theoretic model.</p>
 <h2 id="capacity-and-the-asymptotic-picture">Capacity and the asymptotic picture</h2>
 <p>For the binary symmetric channel with crossover probability $p$ the capacity is $C=1-H(p)$ bits per channel use. The block-code rate of a sequence of codes correcting a fraction $p$ of errors cannot exceed the sphere-packing bound $1-H(p)$, and the random-coding/Gilbert–Varshamov argument achieves rates approaching $1-H(2p)$; the exact threshold is the subject of the coding theorems of <em>Information Theory: Entropy, Rate and Capacity</em>.</p>

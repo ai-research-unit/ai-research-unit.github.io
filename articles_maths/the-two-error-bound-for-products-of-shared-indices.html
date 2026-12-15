@@ -77,8 +77,8 @@
 <h2 id="products-of-shared-indices">Products of shared indices</h2>
 <p>Let $S\subset\mathbb R^2$ be finite and let $Y$ be a product of shared indices on nonempty subsets of $S$, with the convention that the factors act at the same points and the cost is additive:</p>
 <p>$$
-Y=\bigotimes_{\nu}D_{I_\nu}(d_\nu),\qquad
-w(Y)=\sum_\nu\Delta(I_\nu)\log_2d_\nu .
+Y=\bigotimes_{\kappa}D_{I_\kappa}(d_\kappa),\qquad
+w(Y)=\sum_\kappa\Delta(I_\kappa)\log_2d_\kappa .
 $$</p>
 <p><strong>Theorem (finite two-error bound for products).</strong> Let $Y$ be such a product and let</p>
 <p>$$
@@ -109,12 +109,12 @@ $$</p>
 <p>Moreover, if $Z_n$ is a sum of $2^{o(n)}$ tensor restrictions of products of wires on $S$, then some wire product in the sum has weighted wire length at least $n\,w(Y)-o(n)$.</p>
 <p><em>Proof.</em> The first assertion is the two-error bound with $\alpha_n\to0$, $\beta_n\to0$ and division by $n$; the sum rule of <em>The Half-Perimeter Functional and the Sum Bound</em> gives</p>
 <p>$$
-P\Bigl(\sum_{j=1}^mV_j\Bigr)\le\Delta(S)\log_2\Bigl(\sum_{j=1}^m2^{P(V_j)/\Delta(S)}\Bigr),
+P\Bigl(\sum_{\jmath=1}^mV_\jmath\Bigr)\le\Delta(S)\log_2\Bigl(\sum_{\jmath=1}^m2^{P(V_\jmath)/\Delta(S)}\Bigr),
 $$</p>
-<p>and hence at most $\max_jP(V_j)+\Delta(S)\log_2m$. With $m=2^{o(n)}$ the logarithmic term is $o(n)$, so the maximum summand must carry the bound.</p>
+<p>and hence at most $\max_{\jmath}P(V_\jmath)+\Delta(S)\log_2m$. With $m=2^{o(n)}$ the logarithmic term is $o(n)$, so the maximum summand must carry the bound.</p>
 <p><strong>Interpretation.</strong> A sum of few wire products can reproduce a product of shared indices only if one of its wire products already has nearly the full weighted wire length. This is the tensor-capacity phenomenon of <em>Rate, Capacity and the Asymptotics of Codes</em> transplanted to the geometric cost: the asymptotic rate of the copy is $w(Y)$ per copy and cannot be distributed among a small number of lower-cost summands.</p>
 <h2 id="arithmetic-integrality">Arithmetic integrality</h2>
-<p><strong>Corollary (integral approximations).</strong> If $Z$ is an integer tensor congruent to $Y$ modulo two and $P(Z)$ is the geometric value, then the displayed planar bound with $L=0$ and $q=1$ retains the $\Delta(S)\log_2 3$ loss. The sharper modular bound of Theorem 8.1, which has the entropy term $h(\theta,\alpha,\beta)$ and no separate constant loss, gives the exact inequality $P(Z)\ge w(Y)$. Thus the geometric lower bound is valid for integral approximations modulo two without a norm error. The identification of $P$ with the planar spectral value is Theorem 1.1.</p>
+<p><strong>Corollary (integral approximations).</strong> If $Z$ is an integer tensor congruent to $Y$ modulo two and $P(Z)$ is the geometric value, then the displayed planar bound with $L=0$ and $q=1$ retains the $\Delta(S)\log_2 3$ loss. The sharper modular bound of Theorem 8.1, which has the entropy term $h(\gamma,\alpha,\beta)$ and no separate constant loss, gives the exact inequality $P(Z)\ge w(Y)$. Thus the geometric lower bound is valid for integral approximations modulo two without a norm error. The identification of $P$ with the planar spectral value is Theorem 1.1.</p>
 <p><strong>Corollary (complex extension).</strong> Over $\mathbb C$ the ordinary rational evaluations of a modular plane extend to complex tensors (Proposition 3.1), so the two-error bound holds for complex approximations with the same constants. The field-trace application is in <em>Arithmetic Rate Transfer Across Places</em>.</p>
 <h2 id="summary">Summary</h2>
 <p>For a product $Y$ of shared indices with cost $w(Y)$, a decomposition $Y=Z+G+L$ with a small norm error and a congruence error gives a lower bound on $P(Z)$ within the two-error constants. At the $n$-th tensor power, if the norm error and the ratio of denominator to congruence bits vanish, then the per-copy value of $Z_n$ is at least $w(Y)$; if $Z_n$ is a sum of subexponentially many wire products, one wire product carries $n\,w(Y)-o(n)$ bits. Integral approximations modulo two satisfy $P(Z)\ge w(Y)$ by the sharper modular bound of Theorem 8.1.</p>

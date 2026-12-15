@@ -77,12 +77,12 @@
 <h2 id="the-theorem">The theorem</h2>
 <p>Let $S\subset\mathbb R^2$ be a nonempty finite set of points. For $I\subseteq S$ let $\Delta(I)$ be half the perimeter of the convex hull of $I$, with length for a segment and zero for a point, and let</p>
 <p>$$
-D_I(d)=\sum_{j=1}^d\bigotimes_{x\in I}e_j
+D_I(d)=\sum_{\jmath=1}^d\bigotimes_{x\in I}e_\jmath
 $$</p>
 <p>be the shared index of size $d$ on $I$. Its wire cost is $w(D_I(d))=\Delta(I)\log_2d$, additive over products.</p>
-<p><strong>Theorem (planar two-error bound).</strong> There exist compatible ordinary complex spectral functionals $H$ on tensors placed at finite point sets $S\subset\mathbb R^2$ with $H(D_I(d))=\Delta(I)\log_2d$. On a set with $\Delta(S)&gt;0$ one has $H(T)=\Delta(S)\log_2\varphi_S(T)$, where $\varphi_S\ge0$ is $1$ on nonzero simple tensors, $0$ on the zero tensor, monotone under restriction, multiplicative under tensor products and additive on direct sums of separate blocks; for $I\subseteq S$ of positive diameter and $V$ on $I$,
+<p><strong>Theorem (planar two-error bound).</strong> There exist compatible ordinary complex spectral functionals $H$ on tensors placed at finite point sets $S\subset\mathbb R^2$ with $H(D_I(d))=\Delta(I)\log_2d$. On a set with $\Delta(S)&gt;0$ one has $H(T)=\Delta(S)\log_2\sigma_S(T)$, where $\sigma_S\ge0$ is $1$ on nonzero simple tensors, $0$ on the zero tensor, monotone under restriction, multiplicative under tensor products and additive on direct sums of separate blocks; for $I\subseteq S$ of positive diameter and $V$ on $I$,
 $$
-\varphi_S(V\otimes1_{S\setminus I})=\varphi_I(V)^{\Delta(I)/\Delta(S)},
+\sigma_S(V\otimes1_{S\setminus I})=\sigma_I(V)^{\Delta(I)/\Delta(S)},
 $$
 so adjoining or deleting trivial factors leaves $H$ unchanged. Let $P$ be the pointwise supremum over all such complex systems on the plane. If a product $Y$ of shared indices on $S$ decomposes as</p>
 <p>$$
@@ -107,12 +107,14 @@ $$</p>
 <h2 id="why-the-invariant-is-euclidean">Why the invariant is Euclidean</h2>
 <p>The half-perimeter is the Gaussian mean width:</p>
 <p>$$
-\Delta(I)=\sqrt{2\pi}\,\mathbb E_g\max_{x\in I}g\cdot x,
+\Delta(I)=\sqrt{2/\pi}\,\mathbb E_g\max_{x\in I}g\cdot x,
 $$</p>
-<p>and it is the Gaussian average of cut ranks. The Gaussian average alone fails the sum rule, so the proof takes the supremum over spectral functionals additive on direct sums. The diagonal is normalized by the flat diagonal law, which identifies the value of the diagonal with the mean width (the Bryant–Tupper diversity). Translations leave the value unchanged and dilations scale it linearly; complete geodesic spectral spaces are CAT(0). The moving-one-index estimate and the sum bound then let the trace argument control all errors.</p>
+<p>and it is the Gaussian average of cut ranks. The Gaussian average alone fails the sum rule, so the proof takes the supremum over spectral functionals additive on direct sums. The diagonal is normalized by the flat diagonal law, which identifies the value of the diagonal with the mean width (the Bryant–Tupper diversity). Translations leave the value unchanged and dilations scale it linearly; complete geodesic spectral spaces are CAT(0). The three-point case is controlled by $2\delta(\{a,b,c\})\le d(a,b)+d(b,c)+d(c,a)$, proved by extracting diagonals from wires with Behrend's progression-free sets. The moving-one-index estimate and the sum bound then let the trace argument control all errors.</p>
 <h2 id="why-the-two-errors-are-natural">Why the two errors are natural</h2>
-<p>A number-field trace produces an entrywise multiple of a power of two (the high error), while archimedean approximation produces a small norm error (the low error). The two-error bound controls both: a small low error of relative size $\epsilon$ costs an $\alpha$-fraction, and a high error with $b$ denominator bits and $q$ congruence bits costs a $\beta$-fraction, with an entropy term $h(\theta,\alpha,\beta)$ counting the ways to place corrections and a denominator term $\Delta(S)\log_2(2+h_m)$ that cannot be dropped (here $h_m$ is the denominator exponent of the high-precision error, defined by $D^{h_m}N_m$ integral for an even modulus $D\ge2$ and the error tensor $N_m$). The archimedean transfer theorem then forbids a tensor with a certificate at all places and a close approximation at one place; the finite-prime theorem replaces the archimedean places by $p$-adic ones. Matrix-product circuits are excluded by the spectral bound of Section 17.</p>
+<p>A number-field trace produces an entrywise multiple of a power of two (the high error), while archimedean approximation produces a small norm error (the low error). The two-error bound controls both: a small low error of relative size $\epsilon$ costs an $\alpha$-fraction, and a high error with $b$ denominator bits and $q$ congruence bits costs a $\beta$-fraction, with an entropy term $h(\gamma,\alpha,\beta)$ counting the ways to place corrections and a denominator term $\Delta(S)\log_2(2+h_m)$ that cannot be dropped (here $h_m$ is the denominator exponent of the high-precision error, defined by $D^{h_m}N_m$ integral for an even modulus $D\ge2$ and the error tensor $N_m$). The archimedean transfer theorem then forbids a tensor with a certificate at all places and a close approximation at one place; the finite-prime theorem replaces the archimedean places by $p$-adic ones. Matrix-product circuits are excluded by the spectral bound of Section 17.</p>
 <p>The architecture in one line: ordinary cut ranks → spectral points and half-perimeter → modular comparison with two errors → existence of modular flats by cube exclusion → number-field transfer. The proofs are in <em>Spectral Points and the Restriction Order</em>, <em>The Half-Perimeter Functional and the Sum Bound</em>, <em>The Modular Two-Error Bound and Cube-Exclusion Compression</em>, <em>Modular Spectral Flats and Cube-Exclusion Acceleration</em>, and <em>Arithmetic Rate Transfer Across Places</em>.</p>
+<h2 id="scope-and-limitations">Scope and limitations</h2>
+<p>The theory is a lower-bound theory: it does not compute exact asymptotic spectral values beyond the diagonal law and the Gaussian cut identities, and it does not give a general numerical method. The error conditions are asymmetric: the per-copy corollary requires $b_n/q_n\to0$ and $\|L_n\|_F/\|Y\|_F^n\to0$, while the divisible error $G_n$ may have arbitrarily large entries and only its divisibility is used; the planar inequality requires $\alpha+\beta&lt;1$. The multiplicity of wire products is $2^{o(n)}$. The modular flat theorem is proved, not assumed, and the single-flattening and line versions avoid it.</p>
 <h2 id="summary">Summary</h2>
 <p>Arithmetic tensor geometry replaces bipartite flattening rank by a Euclidean functional on tensor placements: the half-perimeter of the convex hull of the points sharing an index, per bit. The planar two-error bound shows that this lower bound survives a small norm error and an error divisible by a power of two, exactly the two errors produced by a field trace across the places of a number field. Products of shared indices have additive cost, the asymptotic per-copy bound forces a single wire product to carry the full cost, and the arithmetic transfer excludes low-cost approximations at all places.</p>
 <h2 id="summary-of-notation">Summary of Notation</h2>
@@ -149,7 +151,7 @@ $$</p>
 <td>Denominator and divisibility exponents</td>
 </tr>
 <tr>
-<td>$h(\theta,\alpha,\beta)$</td>
+<td>$h(\gamma,\alpha,\beta)$</td>
 <td>Ternary entropy</td>
 </tr>
 </tbody>

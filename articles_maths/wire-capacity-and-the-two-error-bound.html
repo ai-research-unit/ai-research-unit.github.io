@@ -77,12 +77,12 @@
 <h2 id="definitions-and-the-main-theorem">Definitions and the main theorem</h2>
 <p>Let $S\subset\mathbb R^2$ be a nonempty finite set of points. For a nonempty $I\subseteq S$ and $d\ge1$ the shared index is</p>
 <p>$$
-D_I(d)=\sum_{j=1}^d\bigotimes_{x\in I}e_j ,
+D_I(d)=\sum_{\jmath=1}^d\bigotimes_{x\in I}e_\jmath ,
 $$</p>
-<p>with factor $1$ at points outside $I$. Its geometric cost is $w(D_I(d))=\Delta(I)\log_2d$, and for a product $Y$ of shared indices the cost is additive, $w(Y)=\sum_\nu\Delta(I_\nu)\log_2d_\nu$.</p>
-<p><strong>Theorem (Theorem 1.1, planar two-error bound).</strong> There exist compatible ordinary complex spectral functionals $H$ on tensors placed at nonempty finite point sets $S\subset\mathbb R^2$ with $H(D_I(d))=\Delta(I)\log_2d$ for all nonempty $I\subseteq S$. On a set with $\Delta(S)&gt;0$, $H(T)=\Delta(S)\log_2\varphi_S(T)$ for a functional $\varphi_S\ge0$ equal to $1$ on nonzero simple tensors and $0$ on the zero tensor, monotone under restriction, multiplicative under tensor products and additive on direct sums; for $I\subseteq S$ of positive diameter and $V$ on $I$,
+<p>with factor $1$ at points outside $I$. Its geometric cost is $w(D_I(d))=\Delta(I)\log_2d$, and for a product $Y$ of shared indices the cost is additive, $w(Y)=\sum_\kappa\Delta(I_\kappa)\log_2d_\kappa$.</p>
+<p><strong>Theorem (Theorem 1.1, planar two-error bound).</strong> There exist compatible ordinary complex spectral functionals $H$ on tensors placed at nonempty finite point sets $S\subset\mathbb R^2$ with $H(D_I(d))=\Delta(I)\log_2d$ for all nonempty $I\subseteq S$. On a set with $\Delta(S)&gt;0$, $H(T)=\Delta(S)\log_2\sigma_S(T)$ for a functional $\sigma_S\ge0$ equal to $1$ on nonzero simple tensors and $0$ on the zero tensor, monotone under restriction, multiplicative under tensor products and additive on direct sums; for $I\subseteq S$ of positive diameter and $V$ on $I$,
 $$
-\varphi_S(V\otimes1_{S\setminus I})=\varphi_I(V)^{\Delta(I)/\Delta(S)},
+\sigma_S(V\otimes1_{S\setminus I})=\sigma_I(V)^{\Delta(I)/\Delta(S)},
 $$
 so adjoining or deleting trivial factors leaves $H$ unchanged. Let $P=P_2$ be the pointwise supremum of $H$ over all such complex systems on the plane. If</p>
 <p>$$
@@ -93,7 +93,7 @@ $$</p>
 \alpha=\log_2\Bigl(1+3\frac{\|L\|_F}{\|Y\|_F}\Bigr),\qquad
 \beta=\frac{b}{b+q},
 $$</p>
-<p>then whenever $\theta=1-\alpha-\beta&gt;0$, the planar bound is</p>
+<p>then whenever $\gamma=1-\alpha-\beta&gt;0$, the planar bound is</p>
 <p>$$
 (1-\alpha-\beta)\,P(Y)-P(Z)
 \le
@@ -101,23 +101,23 @@ $$</p>
 $$</p>
 <p>Here $D_Y$ counts all entries of $Y$ including zeros. In the finite-dimensional modular version (Theorem 8.1, assuming a modular spectral $k$-flat exists, with an even modulus $D\ge2$),</p>
 <p>$$
-\theta\,w(Y)-P_k(Z)
+\gamma\,w(Y)-P_k(Z)
 \le
-\alpha K_L+\beta K_G+\Delta(S)h(\theta,\alpha,\beta),
+\alpha K_L+\beta K_G+\Delta(S)h(\gamma,\alpha,\beta),
 $$</p>
-<p>where $P_k$ is the supremum over the $k$-flat, $K_A=\max\{0,P_k(A)-w(Y)\}$ for $A=L,G$, and $h(\theta,\alpha,\beta)$ is the ternary entropy term of Section 8. The cardinality of $S$ and the basis are fixed; the constants are explicit.</p>
+<p>where $P_k$ is the supremum over the $k$-flat, $K_A=\max\{0,P_k(A)-w(Y)\}$ for $A=L,G$, and $h(\gamma,\alpha,\beta)$ is the ternary entropy term of Section 8. The cardinality of $S$ and the basis are fixed; the constants are explicit.</p>
 <p><strong>Corollary (unit triangle).</strong> For the unit equilateral triangle and a product $Y$ of shared bits on its three vertices, the two-error bound forces at least $\frac32n-o(n)$ bits of wire capacity in some summand of a decomposition $Y^{\otimes n}=Z_n+G_n+L_n$ with $b_n/q_n\to0$ and $\|L_n\|/\|Y\|^n\to0$. The elementary count is that a pairwise wire has cost $1$ per bit while the three-terminal shared index has half-perimeter $3/2$, giving the excess $3n/2$ over $n$ bits.</p>
 <h2 id="proof-architecture">Proof architecture</h2>
 <ol>
 <li>
 <p><strong>Ordinary spectral functionals and cuts.</strong> The Gaussian cut integral computes the half-perimeter on products of shared indices. It is not multiplicative on sums; the proof passes to spectral points and takes the pointwise supremum over spectral functionals that are additive on direct sums, which gives the sum rule
-   $$P(\sum_jV_j)\le\Delta(S)\log_2(\sum_j2^{P(V_j)/\Delta(S)})\le\max_jP(V_j)+\Delta(S)\log_2m.$$</p>
+   $$P(\sum_{\jmath}V_\jmath)\le\Delta(S)\log_2(\sum_{\jmath}2^{P(V_\jmath)/\Delta(S)})\le\max_{\jmath}P(V_\jmath)+\Delta(S)\log_2m.$$</p>
 </li>
 <li>
 <p><strong>Modular comparison.</strong> For tensors with dyadic entries, $X\preceq_MY$ means that for every $\epsilon,c$ and all large $n$, $X^{\otimes n}=P_n+G_n+L_n$ where $P_n$ is a restriction of at most $2^{\epsilon n}$ copies of $Y^{\otimes n}$, $G_n\in2^{cn}\mathbb Z$, and $|L_n|\le2^{-cn}$. Monotonicity of flattening ranks under $\preceq_M$ is proved by a determinant argument modulo two.</p>
 </li>
 <li>
-<p><strong>Two-error lower bound.</strong> The high-precision lower bound (Theorem 6.1) allows a denominator exponent $h_m$, defined by $D^{h_m}N_m$ integral for the even modulus $D\ge2$ and the error tensor $N_m$, at a cost $\Delta(S)\log_2(2+h_m)$; the logarithmic term cannot be dropped. Boundary flux (Lemma 7.1) and lattice-box replication yield the two-error bound of Theorem 8.1 with the entropy term $h(\theta,\alpha,\beta)$; the opposite-coordinate corollary gives $P_k(Z)\ge2E-O_k(1+\log_2(1+B/E))$ for $E$ binary wires.</p>
+<p><strong>Two-error lower bound.</strong> The high-precision lower bound (Theorem 6.1) allows a denominator exponent $h_m$, defined by $D^{h_m}N_m$ integral for the even modulus $D\ge2$ and the error tensor $N_m$, at a cost $\Delta(S)\log_2(2+h_m)$; the logarithmic term cannot be dropped. Boundary flux (Lemma 7.1) and lattice-box replication yield the two-error bound of Theorem 8.1 with the entropy term $h(\gamma,\alpha,\beta)$; the opposite-coordinate corollary gives $P_k(Z)\ge2E-O_k(1+\log_2(1+B/E))$ for $E$ binary wires.</p>
 </li>
 <li>
 <p><strong>Existence of modular flats.</strong> Section 9–15 prove that modular spectral $k$-flats exist for all $k$ by induction and trivalent-program compression; the derivation is in <em>Modular Spectral Flats and Cube-Exclusion Acceleration</em>. The theorem then yields the public two-error bound for planar point sets and the asymptotic form.</p>
@@ -156,7 +156,7 @@ $$</p>
 <td>Denominator and divisibility exponents</td>
 </tr>
 <tr>
-<td>$\alpha,\beta,\theta$</td>
+<td>$\alpha,\beta,\gamma$</td>
 <td>Norm, congruence and remainder parameters</td>
 </tr>
 <tr>

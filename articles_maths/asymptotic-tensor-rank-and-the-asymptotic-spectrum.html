@@ -75,7 +75,7 @@
 <h2 id="introduction">Introduction</h2>
 <p>Tensor rank is not multiplicative: the rank of $X\otimes Y$ can be much smaller than the product of the ranks. Asymptotic rank and the asymptotic spectrum package the stable multiplicative behaviour of rank and its relatives. Following Strassen, a spectral point is a real-valued function on tensors that is monotone under restriction, multiplicative under tensor products, additive on direct sums and normalised; the asymptotic spectrum is the set of all such points, and it controls asymptotic rank. This article sets up the definitions of asymptotic tensor rank and the asymptotic spectrum.</p>
 <h2 id="tensor-powers-and-rank">Tensor powers and rank</h2>
-<p>Let $F$ be a field and let $V_1,\dots,V_k$ be finite-dimensional $F$-vector spaces. A <strong>tensor</strong> is an element $T\in V_1\otimes\cdots\otimes V_k$, and the <strong>rank</strong> $R(T)$ is the least $r$ such that $T=\sum_{i=1}^r v_{1,i}\otimes\cdots\otimes v_{k,i}$. A <strong>flattening</strong> is the linear map obtained by grouping some factors into a bipartite tensor; its matrix rank gives a lower bound on $R(T)$.</p>
+<p>Let $F$ be a field and let $V_1,\dots,V_k$ be finite-dimensional $F$-vector spaces. A <strong>tensor</strong> is an element $T\in V_1\otimes\cdots\otimes V_k$, and the <strong>rank</strong> $R(T)$ is the least $r$ such that $T=\sum_{\imath=1}^r v_{1,\imath}\otimes\cdots\otimes v_{k,\imath}$. A <strong>flattening</strong> is the linear map obtained by grouping some factors into a bipartite tensor; its matrix rank gives a lower bound on $R(T)$.</p>
 <p><strong>Definition.</strong> The <strong>asymptotic rank</strong> of $T$ is</p>
 <p>$$
 \underline R(T)=\lim_{n\to\infty}R(T^{\otimes n})^{1/n},
@@ -83,14 +83,14 @@ $$</p>
 <p>the limit existing because $R$ is submultiplicative under tensor products. A <strong>restriction</strong> $S\le T$ is a linear map of tensor spaces sending $S$ to $T$ under tensor products of linear maps; restriction is a preorder.</p>
 <p><strong>Example.</strong> For the matrix multiplication tensor and the little Coppersmith–Winograd tensor, the asymptotic rank determines the exponent of matrix multiplication; the rank itself is not multiplicative, which is why the asymptotic version is the invariant of interest.</p>
 <h2 id="the-asymptotic-spectrum">The asymptotic spectrum</h2>
-<p><strong>Definition.</strong> A <strong>spectral point</strong> on a tensor space is a map $\varphi$ from tensors to $\mathbb R_{\ge0}$ such that:</p>
+<p><strong>Definition.</strong> A <strong>spectral point</strong> on a tensor space is a map $\sigma$ from tensors to $\mathbb R_{\ge0}$ such that:</p>
 <ol>
-<li>$\varphi(0)=0$, $\varphi(1)=1$ and $\varphi$ is monotone under restriction;</li>
-<li>$\varphi(S\otimes T)=\varphi(S)\varphi(T)$;</li>
-<li>$\varphi(S\oplus T)=\varphi(S)+\varphi(T)$ for direct sums;</li>
-<li>$\varphi$ is normalised on the unit tensor.</li>
+<li>$\sigma(0)=0$, $\sigma(1)=1$ and $\sigma$ is monotone under restriction;</li>
+<li>$\sigma(S\otimes T)=\sigma(S)\sigma(T)$;</li>
+<li>$\sigma(S\oplus T)=\sigma(S)+\sigma(T)$ for direct sums;</li>
+<li>$\sigma$ is normalised on the unit tensor.</li>
 </ol>
-<p>Equivalently $\varphi$ is a monotone semiring homomorphism into $\mathbb R_{\ge0}$. The <strong>asymptotic spectrum</strong> is the set of all such spectral points; for a scale $a&gt;0$ the <strong>spectral functional</strong> is $H=a\log_2\varphi$. A point is a <strong>spectral point</strong> of the tensor semiring, and Strassen's theorem identifies the asymptotic rank with the supremum of the spectral points.</p>
+<p>Equivalently $\sigma$ is a monotone semiring homomorphism into $\mathbb R_{\ge0}$. The <strong>asymptotic spectrum</strong> is the set of all such spectral points; for a scale $a&gt;0$ the <strong>spectral functional</strong> is $H=a\log_2\sigma$. A point is a <strong>spectral point</strong> of the tensor semiring, and Strassen's theorem identifies the asymptotic rank with the supremum of the spectral points.</p>
 <p><strong>Theorem (Strassen).</strong> For tensors in a finite tensor semiring, the asymptotic rank is the infimum over spectral points of the spectral value, and the asymptotic spectrum is a compact Hausdorff space. The proof uses the prime spectrum of the semiring and the multiplicativity of rank; the details are in the literature.</p>
 <h2 id="why-cut-ranks-do-not-suffice">Why cut ranks do not suffice</h2>
 <p>A single flattening or cut rank is a spectral point in the restricted sense on a bipartite tensor, but the maximum over cuts is not multiplicative and the cut integral need not satisfy the sum rule. The asymptotic spectrum surmounts this by considering all monotone, multiplicative and additively normalised semiring homomorphisms simultaneously; the supremum over the spectrum is the asymptotic rank. This is why the asymptotic spectrum, and not a single cut rank, is the invariant of the tensor-capacity theory.</p>
@@ -114,7 +114,7 @@ $$</p>
 <td>Asymptotic rank</td>
 </tr>
 <tr>
-<td>$\varphi$</td>
+<td>$\sigma$</td>
 <td>Spectral point</td>
 </tr>
 <tr>

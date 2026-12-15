@@ -78,9 +78,9 @@
 <p><strong>Definition.</strong> A <strong>binary prefix code</strong> assigns to each symbol $x$ a finite binary word $c(x)$ such that no codeword is a prefix of another. Its length is $\ell(x)=|c(x)|$.</p>
 <p><strong>Theorem (Kraft inequality).</strong> A set of lengths $\ell_1,\dots,\ell_m$ can be the lengths of a binary prefix code iff</p>
 <p>$$
-\sum_{i=1}^m2^{-\ell_i}\le1.
+\sum_{\imath=1}^m2^{-\ell_\imath}\le1.
 $$</p>
-<p><em>Proof.</em> The intervals of length $2^{-\ell_i}$ in $[0,1)$ assigned by the binary expansion of the codewords are disjoint, giving the inequality; conversely, given the inequality, choose the intervals greedily and read off the binary words.</p>
+<p><em>Proof.</em> The intervals of length $2^{-\ell_\imath}$ in $[0,1)$ assigned by the binary expansion of the codewords are disjoint, giving the inequality; conversely, given the inequality, choose the intervals greedily and read off the binary words.</p>
 <p><strong>Theorem (source coding).</strong> For a source $p$ the minimal expected code length over prefix codes satisfies</p>
 <p>$$
 H(p)\le\mathbb E[\ell]\le H(p)+1.
@@ -88,15 +88,15 @@ $$</p>
 <p><em>Proof.</em> The upper bound takes $\ell(x)=\lceil\log_2(1/p(x))\rceil$, which is a prefix code by Kraft; the lower bound is $H(p)\le\sum p(x)\ell(x)$, which follows from the nonnegativity of $D(p\|q)$ with $q(x)=2^{-\ell(x)}/\sum2^{-\ell}$.</p>
 <p>Thus ordinary entropy is the expected description length up to one bit; a block of $n$ independent symbols has expected description $nH(p)$ plus a constant, and <strong>arithmetic coding</strong> achieves the bound to within a few bits for the whole block by coding into a binary fraction in $[F(x),F(x)+p(x))$.</p>
 <h2 id="minimum-description-length">Minimum description length</h2>
-<p><strong>Definition.</strong> A <strong>model class</strong> $\mathcal M$ is a set of probability distributions $p_\theta$, each with a description length $\ell(\theta)$ of the parameter (the model code). For data $x^n$, the <strong>two-part code</strong> length is</p>
+<p><strong>Definition.</strong> A <strong>model class</strong> $\mathcal M$ is a set of probability distributions $p_\tau$, each with a description length $\ell(\tau)$ of the parameter (the model code). For data $x^n$, the <strong>two-part code</strong> length is</p>
 <p>$$
-L(x^n,\theta)=\ell(\theta)+\log_2\frac1{p_\theta(x^n)}.
+L(x^n,\tau)=\ell(\tau)+\log_2\frac1{p_\tau(x^n)}.
 $$</p>
-<p>The <strong>MDL principle</strong> chooses the pair minimising $L(x^n,\theta)$; the normalised maximum likelihood (NML) distribution is</p>
+<p>The <strong>MDL principle</strong> chooses the pair minimising $L(x^n,\tau)$; the normalised maximum likelihood (NML) distribution is</p>
 <p>$$
-p_{\mathrm{NML}}(x^n)=\frac{p_{\hat\theta(x^n)}(x^n)}{\sum_{y^n}p_{\hat\theta(y^n)}(y^n)},
+p_{\mathrm{nml}}(x^n)=\frac{p_{\hat\tau(x^n)}(x^n)}{\sum_{y^n}p_{\hat\tau(y^n)}(y^n)},
 $$</p>
-<p>and the denominator $S=\sum_{y^n}p_{\hat\theta(y^n)}(y^n)$ is the <strong>Shtarkov sum</strong>; the minimax redundancy is $\log_2 S$. The <strong>stochastic complexity</strong> of the data relative to $\mathcal M$ is the shortest description length using $\mathcal M$.</p>
+<p>and the denominator $S=\sum_{y^n}p_{\hat\tau(y^n)}(y^n)$ is the <strong>Shtarkov sum</strong>; the minimax redundancy is $\log_2 S$. The <strong>stochastic complexity</strong> of the data relative to $\mathcal M$ is the shortest description length using $\mathcal M$.</p>
 <p><strong>Theorem (MDL redundancy).</strong> For a regular parametric model of dimension $k$, the redundancy of the NML code relative to the true distribution is $\frac k2\log_2\frac n{2\pi}+O(1)$; the two-part code with a sharp prior has the same asymptotic redundancy. This connects description length with the BIC criterion and with the volume of the model.</p>
 <p><strong>Example (Bernoulli source).</strong> For $n$ trials with $k$ successes, a two-part code describes $k$ in $\log_2n$ bits and the sequence in $\log_2\binom nk$ bits; the total is $\log_2n+\log_2\binom nk$, which for $k\approx np$ is $nH(p)+\frac12\log_2n+O(1)$. The extra $\frac12\log_2n$ is the parameter cost.</p>
 <h2 id="kolmogorov-complexity">Kolmogorov complexity</h2>
@@ -124,10 +124,10 @@ $$</p>
 </tr>
 <tr>
 <td>Kraft</td>
-<td>$\sum_i2^{-\ell_i}\le1$</td>
+<td>$\sum_{\imath}2^{-\ell_\imath}\le1$</td>
 </tr>
 <tr>
-<td>$L(x^n,\theta)$</td>
+<td>$L(x^n,\tau)$</td>
 <td>Two-part description length</td>
 </tr>
 <tr>

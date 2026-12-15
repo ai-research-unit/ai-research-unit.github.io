@@ -118,14 +118,14 @@ $$</p>
 <p><strong>Theorem (noisy-channel coding theorem).</strong> For a discrete memoryless channel the capacity $C$ is the supremum of achievable rates; every $R&lt;C$ is achievable, and every $R&gt;C$ fails. The achievability uses a random-coding argument with typical decoding; the converse uses the Fano inequality and the data-processing inequality.</p>
 <p><strong>Example.</strong> For the binary symmetric channel with crossover probability $\delta$ the capacity is $1-H(\delta)$ bits per use; for the binary erasure channel with erasure probability $\epsilon$ it is $1-\epsilon$.</p>
 <h2 id="the-ternary-entropy-function">The ternary entropy function</h2>
-<p>For the three-way error split used in the tensor-capacity articles, let $(\theta,\alpha,\beta)$ be a probability vector with $\theta+\alpha+\beta=1$ and $\theta,\alpha,\beta\ge0$. Define</p>
+<p>For the three-way error split used in the tensor-capacity articles, let $(\gamma,\alpha,\beta)$ be a probability vector with $\gamma+\alpha+\beta=1$ and $\gamma,\alpha,\beta\ge0$. Define</p>
 <p>$$
-h(\theta,\alpha,\beta)
-=-\theta\log_2\theta-\alpha\log_2\alpha-\beta\log_2\beta ,
+h(\gamma,\alpha,\beta)
+=-\gamma\log_2\gamma-\alpha\log_2\alpha-\beta\log_2\beta ,
 $$</p>
-<p>the Shannon entropy of the three-way split. When one coordinate is zero it reduces to a binary entropy; the maximum is $\log_2 3$ at $\theta=\alpha=\beta=1/3$. The counting exponent in <em>The Method of Types and the Counting of Errors</em> is this function.</p>
+<p>the Shannon entropy of the three-way split. When one coordinate is zero it reduces to a binary entropy; the maximum is $\log_2 3$ at $\gamma=\alpha=\beta=1/3$. The counting exponent in <em>The Method of Types and the Counting of Errors</em> is this function.</p>
 <h2 id="summary">Summary</h2>
-<p>Shannon entropy $H(X)=-\sum p\log_2p$ measures the bits of a finite random variable. Joint and conditional entropy, relative entropy and mutual information satisfy the chain rule, nonnegativity and the data-processing inequality. Typical sequences have probability $2^{-n(H(p)\pm\epsilon)}$ and there are at most $2^{n(H(p)+\epsilon)}$ of them, which gives the source-coding rate $H(p)$. Channel capacity is $\max_p I(X;Y)$ and is the threshold for reliable communication. The ternary entropy $h(\theta,\alpha,\beta)$ is the three-way specialisation used by the method of types.</p>
+<p>Shannon entropy $H(X)=-\sum p\log_2p$ measures the bits of a finite random variable. Joint and conditional entropy, relative entropy and mutual information satisfy the chain rule, nonnegativity and the data-processing inequality. Typical sequences have probability $2^{-n(H(p)\pm\epsilon)}$ and there are at most $2^{n(H(p)+\epsilon)}$ of them, which gives the source-coding rate $H(p)$. Channel capacity is $\max_p I(X;Y)$ and is the threshold for reliable communication. The ternary entropy $h(\gamma,\alpha,\beta)$ is the three-way specialisation used by the method of types.</p>
 <h2 id="summary-of-notation">Summary of Notation</h2>
 <div class="table-scroll"><table>
 <thead>
@@ -168,7 +168,7 @@ $$</p>
 <td>Rate–distortion function</td>
 </tr>
 <tr>
-<td>$h(\theta,\alpha,\beta)$</td>
+<td>$h(\gamma,\alpha,\beta)$</td>
 <td>Ternary entropy</td>
 </tr>
 </tbody>
