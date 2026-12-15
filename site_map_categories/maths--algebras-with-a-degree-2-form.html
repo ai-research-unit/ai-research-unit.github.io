@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Algebras with a degree-2 form — Biquaternion Universe</title>
+  <meta name="description" content="The Hodge Star and the Real Structure of the Exterior Algebra">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="algebras-with-a-degree-2-form">Algebras with a degree-2 form</h1>
+
+
+<h3 id="theory">Theory</h3>
+<p><a href="../articles_maths/bilinear-forms.html">Bilinear Forms</a></p>
+<p><a href="../articles_maths/quadratic-forms-and-polarisation.html">Quadratic Forms and Polarisation</a></p>
+<p><a href="../articles_maths/symplectic-forms-and-poisson-brackets.html">Symplectic Forms and Poisson Brackets</a></p>
+<p><a href="../articles_maths/symplectic-reflection-algebras.html">Symplectic Reflection Algebras</a></p>
+<p><a href="../articles_maths/rational-cherednik-algebras.html">Rational Cherednik Algebras</a></p>
+<p><a href="../articles_maths/the-orthogonal-lie-algebra.html">The Orthogonal Lie Algebra</a></p>
+<p><a href="../articles_maths/quadratic-forms-over-algebras-and-norms.html">Quadratic Forms over Algebras and Norms</a></p>
+<p><a href="../articles_maths/witts-theorems.html">Witt's Theorems</a></p>
+<p><a href="../articles_maths/isometries-and-orthogonal-transformations.html">Isometries and Orthogonal Transformations</a></p>
+<p><a href="../articles_maths/the-witt-group-and-the-grothendieck-witt-ring.html">The Witt Group and the Grothendieck–Witt Ring</a></p>
+<p><a href="../articles_maths/clifford-algebras.html">Clifford Algebras</a></p>
+<p><a href="../articles_maths/clifford-algebras-in-finite-dimensions.html">Clifford Algebras in Finite Dimensions</a></p>
+<p><a href="../articles_maths/degenerate-clifford-algebras-and-the-radical.html">Degenerate Clifford Algebras and the Radical</a></p>
+<p><a href="../articles_maths/the-geometric-product-and-the-grade-decomposition.html">The Geometric Product and the Grade Decomposition</a></p>
+<p><a href="../articles_maths/the-eigenvalue-decomposition-in-a-clifford-algebra.html">The Eigenvalue Decomposition in a Clifford Algebra</a></p>
+<p><a href="../articles_maths/the-biquaternion-eigenvalue-decomposition.html">The Biquaternion Eigenvalue Decomposition</a></p>
+<p><a href="../articles_maths/the-filtration-and-the-associated-graded-algebra.html">The Filtration and the Associated Graded Algebra</a></p>
+<p><a href="../articles_maths/the-volume-element-duality-and-the-hodge-star.html">The Volume Element, Duality and the Hodge Star</a></p>
+<p><a href="../articles_maths/the-hodge-star-and-the-real-structure-of-the-exterior-algebra.html">The Hodge Star and the Real Structure of the Exterior Algebra</a></p>
+<p><a href="../articles_maths/the-clifford-algebra-as-a-lie-algebra.html">The Clifford Algebra as a Lie Algebra</a></p>
+<p><a href="../articles_maths/the-low-dimensional-classification.html">The Low-Dimensional Classification</a></p>
+<p><a href="../articles_maths/bott-periodicity-and-the-classification.html">Bott Periodicity and the Classification</a></p>
+<p><a href="../articles_maths/the-brauer-wall-group-and-the-eightfold-way.html">The Brauer–Wall Group and the Eightfold Way</a></p>
+<p><a href="../articles_maths/the-family-of-two-sided-operators-on-a-clifford-algebra.html">The Family of Two-Sided Operators on a Clifford Algebra</a></p>
+<p><a href="../articles_maths/one-sided-operators-on-a-clifford-algebra.html">One-Sided Operators on a Clifford Algebra</a></p>
+<h3 id="theory-two-sided-operator-with-inner-conjugation">Theory, Two-Sided Operator with Inner Conjugation</h3>
+<p><a href="../articles_maths/the-two-sided-operator-on-a-clifford-algebra.html">The Two-Sided Operator on a Clifford Algebra</a></p>
+<p><a href="../articles_maths/the-two-sided-operators-and-the-spin-group.html">The Two-Sided Operators and the Spin Group</a></p>
+<p><a href="../articles_maths/the-inner-conjugation-on-the-two-sided-operators.html">The Inner Conjugation on the Two-Sided Operators</a></p>
+<p><a href="../articles_maths/the-spinor-norm-and-the-structure-of-the-orthogonal-group-with-inner-conjugation.html">The Spinor Norm and the Structure of the Orthogonal Group with Inner Conjugation</a></p>
+<p><a href="../articles_maths/the-low-dimensional-spin-groups-and-the-exceptional-isomorphisms-with-inner-conjugation.html">The Low-Dimensional Spin Groups and the Exceptional Isomorphisms with Inner Conjugation</a></p>
+<p><a href="../articles_maths/the-clifford-invariant-and-the-spinor-genus-with-inner-conjugation.html">The Clifford Invariant and the Spinor Genus with Inner Conjugation</a></p>
+<p><a href="../articles_maths/spin-factors-and-the-clifford-envelope-with-inner-conjugation.html">Spin Factors and the Clifford Envelope with Inner Conjugation</a></p>
+<h3 id="theory-one-sided-operator-with-inner-conjugation">Theory, One-Sided Operator with Inner Conjugation</h3>
+<p><a href="../articles_maths/left-multiplication-and-the-clifford-module-structure.html">Left Multiplication and the Clifford Module Structure</a></p>
+<p><a href="../articles_maths/the-one-sided-action-and-the-spin-representation.html">The One-Sided Action and the Spin Representation</a></p>
+<p><a href="../articles_maths/right-multiplication-and-the-opposite-algebra.html">Right Multiplication and the Opposite Algebra</a></p>
+<p><a href="../articles_maths/spin-representations-and-clifford-modules-with-inner-conjugation.html">Spin Representations and Clifford Modules with Inner Conjugation</a></p>
+<p><a href="../articles_maths/peirce-carriers-and-inner-conjugation.html">Peirce Carriers and Inner Conjugation</a></p>
+<p><a href="../articles_maths/spin-representations-of-the-orthogonal-lie-algebra-with-inner-conjugation.html">Spin Representations of the Orthogonal Lie Algebra with Inner Conjugation</a></p>
+<p><a href="../articles_maths/real-spinors-and-reality-conditions-with-inner-conjugation.html">Real Spinors and Reality Conditions with Inner Conjugation</a></p>
+<p><a href="../articles_maths/triality-and-spin8-with-inner-conjugation.html">Triality and Spin(8) with Inner Conjugation</a></p>
+<h3 id="theory-two-sided-operator-with-signed-inner-conjugation">Theory, Two-Sided Operator with Signed Inner Conjugation</h3>
+<p><a href="../articles_maths/the-graded-multiplication-operators.html">The Graded Multiplication Operators</a></p>
+<p><a href="../articles_maths/two-sided-operators-with-the-signed-product.html">Two-Sided Operators with the Signed Product</a></p>
+<p><a href="../articles_maths/the-signed-inner-conjugation-on-a-clifford-algebra.html">The Signed Inner Conjugation on a Clifford Algebra</a></p>
+<p><a href="../articles_maths/two-sided-operators-on-a-clifford-algebra-with-signed-inner-conjugation.html">Two-Sided Operators on a Clifford Algebra with Signed Inner Conjugation</a></p>
+<p><a href="../articles_maths/the-grading-of-the-clifford-algebra-with-signed-inner-conjugation.html">The Grading of the Clifford Algebra with Signed Inner Conjugation</a></p>
+<p><a href="../articles_maths/the-clifford-pin-and-spin-groups-with-signed-inner-conjugation.html">The Clifford, Pin and Spin Groups with Signed Inner Conjugation</a></p>
+<p><a href="../articles_maths/the-two-pin-groups-and-the-double-covers-of-the-orthogonal-group-with-inner-conjugation.html">The Two Pin Groups and the Double Covers of the Orthogonal Group with Inner Conjugation</a></p>
+<p><a href="../articles_maths/versors-rotors-and-the-two-sided-action-with-signed-inner-conjugation.html">Versors, Rotors and the Two-Sided Action with Signed Inner Conjugation</a></p>
+<p><a href="../articles_maths/reflection-groups-and-clifford-algebras-with-signed-inner-conjugation.html">Reflection Groups and Clifford Algebras with Signed Inner Conjugation</a></p>
+<h3 id="theory-one-sided-operator-with-signed-inner-conjugation">Theory, One-Sided Operator with Signed Inner Conjugation</h3>
+<p><a href="../articles_maths/the-signed-action-on-a-clifford-module.html">The Signed Action on a Clifford Module</a></p>
+<p><a href="../articles_maths/one-sided-operators-with-the-signed-product.html">One-Sided Operators with the Signed Product</a></p>
+<p><a href="../articles_maths/one-sided-operators-on-a-clifford-algebra-with-signed-inner-conjugation.html">One-Sided Operators on a Clifford Algebra with Signed Inner Conjugation</a></p>
+<p><a href="../articles_maths/pin-representations-and-clifford-modules-with-signed-inner-conjugation.html">Pin Representations and Clifford Modules with Signed Inner Conjugation</a></p>
+<p><a href="../articles_maths/peirce-carriers-and-signed-inner-conjugation.html">Peirce Carriers and Signed Inner Conjugation</a></p>
+<h3 id="applications">Applications</h3>
+<p><a href="../articles_maths/the-number-systems-as-clifford-algebras.html">The Number Systems as Clifford Algebras</a></p>
+<p><a href="../articles_maths/lattices-and-the-quaternion-lattice.html">Lattices and the Quaternion Lattice</a></p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

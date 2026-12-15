@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Analysis on Linear Spaces — Biquaternion Universe</title>
+  <meta name="description" content="The Gradient as the Riesz Representative of the Differential">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="analysis-on-linear-spaces">Analysis on Linear Spaces</h1>
+
+
+<h3 id="theory">Theory</h3>
+<p><a href="../articles_maths/banach-and-hilbert-spaces.html">Banach and Hilbert Spaces</a></p>
+<p><a href="../articles_maths/interpolation-theory.html">Interpolation Theory</a></p>
+<p><a href="../articles_maths/differential-calculus-on-normed-spaces.html">Differential Calculus on Normed Spaces</a></p>
+<p><a href="../articles_maths/the-gradient-as-the-riesz-representative.html">The Gradient as the Riesz Representative of the Differential</a></p>
+<p><a href="../articles_maths/distributions-and-fundamental-solutions.html">Distributions and Fundamental Solutions</a></p>
+<p><a href="../articles_maths/distributions-on-surfaces-layers-and-jump-conditions.html">Distributions on Surfaces, Layers, and Jump Conditions</a></p>
+<p><a href="../articles_maths/the-schwartz-kernel-theorem.html">The Schwartz Kernel Theorem</a></p>
+<p><a href="../articles_maths/fredholm-theory.html">Fredholm Theory</a></p>
+<p><a href="../articles_maths/unbounded-operators-and-spectral-measures.html">Unbounded Operators and Spectral Measures</a></p>
+<p><a href="../articles_maths/pseudodifferential-operators.html">Pseudodifferential Operators</a></p>
+<p><a href="../articles_maths/microlocal-analysis.html">Microlocal Analysis</a></p>
+<p><a href="../articles_maths/semiclassical-analysis.html">Semiclassical Analysis</a></p>
+<p><a href="../articles_maths/nonlinear-functional-analysis.html">Nonlinear Functional Analysis</a></p>
+<p><a href="../articles_maths/fixed-point-theory-and-degree-theory.html">Fixed Point Theory and Degree Theory</a></p>
+<p><a href="../articles_maths/besov-and-triebel-lizorkin-spaces.html">Besov and Triebel–Lizorkin Spaces</a></p>
+<p><a href="../articles_maths/symmetric-tensors-and-spherical-harmonics.html">Symmetric Tensors and Spherical Harmonics</a></p>
+<h3 id="operator-theory">Operator Theory</h3>
+<p><a href="../articles_maths/bounded-operators-on-a-hilbert-space.html">Bounded Operators on a Hilbert Space</a></p>
+<p><a href="../articles_maths/compact-operators.html">Compact Operators</a></p>
+<p><a href="../articles_maths/the-spectral-operator.html">The Spectral Operator</a></p>
+<p><a href="../articles_maths/operators-on-a-banach-space.html">Operators on a Banach Space</a></p>
+<p><a href="../articles_maths/the-left-and-right-multiplication-operators-on-a-hilbert-space.html">The Left and Right Multiplication Operators on a Hilbert Space</a></p>
+<p><a href="../articles_maths/the-signed-two-sided-operator-on-a-hilbert-space.html">The Signed Two-Sided Operator on a Hilbert Space</a></p>
+<p><a href="../articles_maths/reflections-as-signed-two-sided-operators-on-a-hilbert-space.html">Reflections as Signed Two-Sided Operators on a Hilbert Space</a></p>
+<p><a href="../articles_maths/the-signed-left-multiplication-on-a-hilbert-space.html">The Signed Left Multiplication on a Hilbert Space</a></p>
+<p><a href="../articles_maths/the-graded-action-on-a-module-over-a-hilbert-space.html">The Graded Action on a Module over a Hilbert Space</a></p>
+<h3 id="theory_1">* Theory</h3>
+<p><a href="../articles_maths/hilbert-spaces.html">Hilbert Spaces</a></p>
+<p><a href="../articles_maths/sesquilinear-forms-and-the-lax-milgram-theorem.html">Sesquilinear Forms and the Lax–Milgram Theorem</a></p>
+<p><a href="../articles_maths/dirichlet-forms-and-the-hermitian-dirichlet-principle.html">Dirichlet Forms and the Hermitian Dirichlet Principle</a></p>
+<p><a href="../articles_maths/self-adjoint-operators-and-the-spectral-theorem.html">Self-Adjoint Operators and the Spectral Theorem</a></p>
+<p><a href="../articles_maths/unitary-operators-and-the-spectral-measure.html">Unitary Operators and the Spectral Measure</a></p>
+<p><a href="../articles_maths/hermitian-operators-and-the-numerical-range.html">Hermitian Operators and the Numerical Range</a></p>
+<p><a href="../articles_maths/the-adjoint-of-an-unbounded-operator.html">The Adjoint of an Unbounded Operator</a></p>
+<p><a href="../articles_maths/positive-operators-and-the-square-root.html">Positive Operators and the Square Root</a></p>
+<p><a href="../articles_maths/the-friedrichs-extension-of-a-hermitian-form.html">The Friedrichs Extension of a Hermitian Form</a></p>
+<p><a href="../articles_maths/the-general-spectral-theorem-on-a-krein-space.html">The General Spectral Theorem on a Krein Space</a></p>
+<p><a href="../articles_maths/the-resolvent-of-a-j-self-adjoint-operator.html">The Resolvent of a J-Self-Adjoint Operator</a></p>
+<p><a href="../articles_maths/spectral-measures-and-the-krein-naimark-dilation.html">Spectral Measures and the Krein–Naimark Dilation</a></p>
+<h3 id="operator-theory_1">* Operator Theory</h3>
+<p><a href="../articles_maths/self-adjoint-operators.html">Self-Adjoint Operators</a></p>
+<p><a href="../articles_maths/unitary-operators.html">Unitary Operators</a></p>
+<p><a href="../articles_maths/the-adjoint-of-the-left-multiplication-on-a-hilbert-space.html">The Adjoint of the Left Multiplication on a Hilbert Space</a></p>
+<p><a href="../articles_maths/the-signed-adjoint-two-sided-operator-on-a-hilbert-space.html">The Signed Adjoint Two-Sided Operator on a Hilbert Space</a></p>
+<p><a href="../articles_maths/the-signed-adjoint-of-the-reflection-on-a-hilbert-space.html">The Signed Adjoint of the Reflection on a Hilbert Space</a></p>
+<p><a href="../articles_maths/the-signed-adjoint-of-the-left-multiplication-on-a-hilbert-space.html">The Signed Adjoint of the Left Multiplication on a Hilbert Space</a></p>
+<p><a href="../articles_maths/the-graded-adjoint-action-on-a-module-over-a-hilbert-space.html">The Graded Adjoint Action on a Module over a Hilbert Space</a></p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

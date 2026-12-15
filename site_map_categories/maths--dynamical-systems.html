@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dynamical Systems — Biquaternion Universe</title>
+  <meta name="description" content="">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="dynamical-systems">Dynamical Systems</h1>
+
+
+<h3 id="theory">Theory</h3>
+<p><a href="../articles_maths/topological-dynamics.html">Topological Dynamics</a></p>
+<p><a href="../articles_maths/smooth-dynamical-systems.html">Smooth Dynamical Systems</a></p>
+<p><a href="../articles_maths/hyperbolic-dynamics-and-anosov-systems.html">Hyperbolic Dynamics and Anosov Systems</a></p>
+<p><a href="../articles_maths/random-dynamical-systems.html">Random Dynamical Systems</a></p>
+<p><a href="../articles_maths/bifurcation-theory.html">Bifurcation Theory</a></p>
+<p><a href="../articles_maths/chaos-and-strange-attractors.html">Chaos and Strange Attractors</a></p>
+<p><a href="../articles_maths/symbolic-dynamics.html">Symbolic Dynamics</a></p>
+<p><a href="../articles_maths/dynamics-and-number-theory.html">Dynamics and Number Theory</a></p>
+<h3 id="operator-theory">Operator Theory</h3>
+<p><a href="../articles_maths/the-evolution-operator.html">The Evolution Operator</a></p>
+<p><a href="../articles_maths/the-koopman-operator.html">The Koopman Operator</a></p>
+<p><a href="../articles_maths/the-transfer-operator.html">The Transfer Operator</a></p>
+<p><a href="../articles_maths/the-flow-operator.html">The Flow Operator</a></p>
+<p><a href="../articles_maths/the-poincare-map.html">The Poincaré Map</a></p>
+<h3 id="theory_1">* Theory</h3>
+<p><a href="../articles_maths/reversible-dynamical-systems-and-time-reversal-symmetry.html">Reversible Dynamical Systems and Time-Reversal Symmetry</a></p>
+<p><a href="../articles_maths/equivariant-dynamics-under-an-involution.html">Equivariant Dynamics under an Involution</a></p>
+<p><a href="../articles_maths/symmetric-periodic-orbits-and-the-involution.html">Symmetric Periodic Orbits and the Involution</a></p>
+<p><a href="../articles_maths/reversible-systems-and-the-kam-theorem.html">Reversible Systems and the KAM Theorem</a></p>
+<p><a href="../articles_maths/equivariant-bifurcation-theory.html">Equivariant Bifurcation Theory</a></p>
+<p><a href="../articles_maths/invariant-tori-under-an-involution.html">Invariant Tori under an Involution</a></p>
+<h3 id="operator-theory_1">* Operator Theory</h3>
+<p><a href="../articles_maths/the-adjoint-of-the-koopman-operator.html">The Adjoint of the Koopman Operator</a></p>
+<p><a href="../articles_maths/reversible-operators-and-the-involution.html">Reversible Operators and the Involution</a></p>
+<p><a href="../articles_maths/time-reversal-and-the-transfer-operator.html">Time Reversal and the Transfer Operator</a></p>
+<p><a href="../articles_maths/the-involution-on-the-flow-operator.html">The Involution on the Flow Operator</a></p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Topology on Algebras — Biquaternion Universe</title>
+  <meta name="description" content="The Left and Right Multiplication Operators on a Banach Algebra">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="topology-on-algebras">Topology on Algebras</h1>
+
+
+<h3 id="theory">Theory</h3>
+<p><a href="../articles_maths/topological-algebras-and-banach-algebras.html">Topological Algebras and Banach Algebras</a></p>
+<p><a href="../articles_maths/locally-convex-and-frechet-algebras.html">Locally Convex and Fréchet Algebras</a></p>
+<p><a href="../articles_maths/type-i-groups.html">Type I Groups</a></p>
+<p><a href="../articles_maths/topological-k-theory.html">Topological K-Theory</a></p>
+<p><a href="../articles_maths/locally-compact-quantum-groups.html">Locally Compact Quantum Groups</a></p>
+<p><a href="../articles_maths/normed-division-algebras-and-the-hurwitz-theorem.html">Normed Division Algebras and the Hurwitz Theorem</a></p>
+<h3 id="operator-theory">Operator Theory</h3>
+<p><a href="../articles_maths/operators-on-a-banach-algebra.html">Operators on a Banach Algebra</a></p>
+<p><a href="../articles_maths/left-and-right-multiplication-in-a-banach-algebra.html">Left and Right Multiplication in a Banach Algebra</a></p>
+<p><a href="../articles_maths/the-operator-algebra-of-a-banach-space.html">The Operator Algebra of a Banach Space</a></p>
+<p><a href="../articles_maths/the-gelfand-transform-as-an-operator.html">The Gelfand Transform as an Operator</a></p>
+<p><a href="../articles_maths/operators-on-a-c-star-algebra.html">Operators on a C*-Algebra</a></p>
+<p><a href="../articles_maths/multipliers-of-a-banach-algebra.html">Multipliers of a Banach Algebra</a></p>
+<p><a href="../articles_maths/the-left-and-right-multiplication-operators-on-a-banach-algebra.html">The Left and Right Multiplication Operators on a Banach Algebra</a></p>
+<p><a href="../articles_maths/the-signed-two-sided-operator-on-a-banach-algebra.html">The Signed Two-Sided Operator on a Banach Algebra</a></p>
+<p><a href="../articles_maths/reflections-as-signed-two-sided-operators-on-a-banach-algebra.html">Reflections as Signed Two-Sided Operators on a Banach Algebra</a></p>
+<p><a href="../articles_maths/the-signed-left-multiplication-on-an-involutive-banach-algebra.html">The Signed Left Multiplication on an Involutive Banach Algebra</a></p>
+<p><a href="../articles_maths/the-graded-action-on-a-module-over-an-involutive-banach-algebra.html">The Graded Action on a Module over an Involutive Banach Algebra</a></p>
+<h3 id="theory_1">* Theory</h3>
+<p><a href="../articles_maths/involutive-topological-algebras.html">Involutive Topological Algebras</a></p>
+<p><a href="../articles_maths/operator-algebras.html">Operator Algebras</a></p>
+<p><a href="../articles_maths/toeplitz-algebras.html">Toeplitz Algebras</a></p>
+<p><a href="../articles_maths/graph-c-star-algebras.html">Graph C*-Algebras</a></p>
+<p><a href="../articles_maths/crossed-products-of-c-star-algebras.html">Crossed Products of C*-Algebras</a></p>
+<p><a href="../articles_maths/groupoid-c-star-algebras.html">Groupoid C*-Algebras</a></p>
+<p><a href="../articles_maths/k-theory-of-operator-algebras.html">K-Theory of Operator Algebras</a></p>
+<p><a href="../articles_maths/kk-theory.html">KK-Theory</a></p>
+<p><a href="../articles_maths/involutive-banach-algebras-and-the-gelfand-naimark-theorem.html">Involutive Banach Algebras and the Gelfand–Naimark Theorem</a></p>
+<p><a href="../articles_maths/states-and-positive-functionals-on-an-involutive-algebra.html">States and Positive Functionals on an Involutive Algebra</a></p>
+<p><a href="../articles_maths/the-spectrum-of-a-self-adjoint-element.html">The Spectrum of a Self-Adjoint Element</a></p>
+<p><a href="../articles_maths/hermitian-and-self-adjoint-elements-of-a-banach-algebra.html">Hermitian and Self-Adjoint Elements of a Banach Algebra</a></p>
+<p><a href="../articles_maths/the-functional-calculus-of-a-self-adjoint-element.html">The Functional Calculus of a Self-Adjoint Element</a></p>
+<p><a href="../articles_maths/involutive-operator-algebras-and-the-commutant.html">Involutive Operator Algebras and the Commutant</a></p>
+<p><a href="../articles_maths/the-involution-and-the-spectral-radius.html">The Involution and the Spectral Radius</a></p>
+<p><a href="../articles_maths/involutive-frechet-algebras.html">Involutive Fréchet Algebras</a></p>
+<h3 id="operator-theory_1">* Operator Theory</h3>
+<p><a href="../articles_maths/adjoints-in-a-banach-algebra.html">Adjoints in a Banach Algebra</a></p>
+<p><a href="../articles_maths/the-involution-on-the-operator-algebra.html">The Involution on the Operator Algebra</a></p>
+<p><a href="../articles_maths/self-adjoint-operators-of-a-banach-algebra.html">Self-Adjoint Operators of a Banach Algebra</a></p>
+<p><a href="../articles_maths/the-adjoint-of-the-left-multiplication-on-an-involutive-banach-algebra.html">The Adjoint of the Left Multiplication on an Involutive Banach Algebra</a></p>
+<p><a href="../articles_maths/the-signed-adjoint-two-sided-operator-on-a-banach-algebra.html">The Signed Adjoint Two-Sided Operator on a Banach Algebra</a></p>
+<p><a href="../articles_maths/the-signed-adjoint-of-the-reflection-on-a-banach-algebra.html">The Signed Adjoint of the Reflection on a Banach Algebra</a></p>
+<p><a href="../articles_maths/the-signed-adjoint-of-the-left-multiplication-on-an-involutive-banach-algebra.html">The Signed Adjoint of the Left Multiplication on an Involutive Banach Algebra</a></p>
+<p><a href="../articles_maths/the-graded-adjoint-action-on-a-module-over-an-involutive-banach-algebra.html">The Graded Adjoint Action on a Module over an Involutive Banach Algebra</a></p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

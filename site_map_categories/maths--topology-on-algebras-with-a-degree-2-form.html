@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Topology on Algebras with a degree-2 form — Biquaternion Universe</title>
+  <meta name="description" content="Infinite-Dimensional Clifford Algebras and CAR with Inner Conjugation">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="topology-on-algebras-with-a-degree-2-form">Topology on Algebras with a degree-2 form</h1>
+
+
+<h3 id="theory">Theory</h3>
+<p><a href="../articles_maths/topological-clifford-algebras.html">Topological Clifford Algebras</a></p>
+<p><a href="../articles_maths/the-cartan-involution-and-the-cartan-decomposition.html">The Cartan Involution and the Cartan Decomposition</a></p>
+<p><a href="../articles_maths/the-continuous-quadratic-form-and-the-polar-form.html">The Continuous Quadratic Form and the Polar Form</a></p>
+<p><a href="../articles_maths/the-continuous-symplectic-form-and-the-poisson-bracket.html">The Continuous Symplectic Form and the Poisson Bracket</a></p>
+<p><a href="../articles_maths/the-continuous-grade-decomposition-and-the-filtration.html">The Continuous Grade Decomposition and the Filtration</a></p>
+<p><a href="../articles_maths/the-continuous-volume-element-duality-and-the-hodge-star.html">The Continuous Volume Element, Duality and the Hodge Star</a></p>
+<p><a href="../articles_maths/the-completion-of-a-clifford-algebra.html">The Completion of a Clifford Algebra</a></p>
+<p><a href="../articles_maths/the-topological-orthogonal-group-and-the-spin-group.html">The Topological Orthogonal Group and the Spin Group</a></p>
+<p><a href="../articles_maths/the-topological-witt-group-and-the-brauer-wall-group.html">The Topological Witt Group and the Brauer–Wall Group</a></p>
+<h3 id="operator-theory">Operator Theory</h3>
+<p><a href="../articles_maths/infinite-dimensional-clifford-algebras-and-car-with-inner-conjugation.html">Infinite-Dimensional Clifford Algebras and CAR with Inner Conjugation</a></p>
+<p><a href="../articles_maths/operators-on-a-topological-clifford-algebra.html">Operators on a Topological Clifford Algebra</a></p>
+<p><a href="../articles_maths/the-bounded-left-and-right-multiplication-on-a-clifford-algebra.html">The Bounded Left and Right Multiplication on a Clifford Algebra</a></p>
+<p><a href="../articles_maths/the-bounded-two-sided-operator-and-the-continuous-inner-conjugation.html">The Bounded Two-Sided Operator and the Continuous Inner Conjugation</a></p>
+<p><a href="../articles_maths/bounded-clifford-modules-and-the-continuous-spin-representation.html">Bounded Clifford Modules and the Continuous Spin Representation</a></p>
+<h3 id="theory_1">* Theory</h3>
+<p><a href="../articles_maths/hilbert-algebras.html">Hilbert Algebras</a></p>
+<p><a href="../articles_maths/indefinite-inner-product-spaces.html">Indefinite Inner Product Spaces</a></p>
+<p><a href="../articles_maths/krein-spaces.html">Krein Spaces</a></p>
+<p><a href="../articles_maths/pontryagin-spaces.html">Pontryagin Spaces</a></p>
+<p><a href="../articles_maths/the-fundamental-symmetry.html">The Fundamental Symmetry</a></p>
+<p><a href="../articles_maths/krein-algebras.html">Krein Algebras</a></p>
+<p><a href="../articles_maths/the-indefinite-gns-construction.html">The Indefinite GNS Construction</a></p>
+<p><a href="../articles_maths/krein-von-neumann-algebras.html">Krein–von Neumann Algebras</a></p>
+<p><a href="../articles_maths/the-indefinite-modular-operator.html">The Indefinite Modular Operator</a></p>
+<p><a href="../articles_maths/krein-tomita-takesaki-theory.html">Krein–Tomita–Takesaki Theory</a></p>
+<p><a href="../articles_maths/the-completion-of-a-hilbert-algebra.html">The Completion of a Hilbert Algebra</a></p>
+<p><a href="../articles_maths/the-left-and-the-right-regular-representation.html">The Left and the Right Regular Representation</a></p>
+<p><a href="../articles_maths/the-gns-construction.html">The GNS Construction</a></p>
+<p><a href="../articles_maths/self-adjoint-elements-and-the-positive-cone.html">Self-Adjoint Elements and the Positive Cone</a></p>
+<p><a href="../articles_maths/the-modular-operator-and-tomita-takesaki-theory.html">The Modular Operator and Tomita-Takesaki Theory</a></p>
+<p><a href="../articles_maths/the-modular-group-and-the-kms-condition.html">The Modular Group and the KMS Condition</a></p>
+<p><a href="../articles_maths/von-neumann-algebras-and-the-hilbert-algebra-completeness.html">Von Neumann Algebras and the Hilbert Algebra Completeness</a></p>
+<h3 id="operator-theory_1">* Operator Theory</h3>
+<p><a href="../articles_maths/j-self-adjoint-and-j-unitary-operators.html">J-Self-Adjoint and J-Unitary Operators</a></p>
+<p><a href="../articles_maths/spectral-theory-on-krein-spaces.html">Spectral Theory on Krein Spaces</a></p>
+<p><a href="../articles_maths/definitizable-operators-and-the-krein-naimark-theorem.html">Definitizable Operators and the Krein–Naĭmark Theorem</a></p>
+<p><a href="../articles_maths/the-hermitian-pair-of-operators-on-a-krein-space.html">The Hermitian Pair of Operators on a Krein Space</a></p>
+<p><a href="../articles_maths/infinite-dimensional-hermitian-operators-and-car-with-hermitian-adjoint.html">Infinite-Dimensional Hermitian Operators and CAR with Hermitian Adjoint</a></p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

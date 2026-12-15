@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Topology on Linear Spaces — Biquaternion Universe</title>
+  <meta name="description" content="The Left and Right Multiplication Operators on a Topological Vector Space">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="topology-on-linear-spaces">Topology on Linear Spaces</h1>
+
+
+<h3 id="theory">Theory</h3>
+<p><a href="../articles_maths/topological-modules-and-vector-spaces.html">Topological Modules and Vector Spaces</a></p>
+<p><a href="../articles_maths/normed-and-banach-spaces.html">Normed and Banach Spaces</a></p>
+<p><a href="../articles_maths/locally-convex-spaces.html">Locally Convex Spaces</a></p>
+<p><a href="../articles_maths/frechet-spaces.html">Fréchet Spaces</a></p>
+<p><a href="../articles_maths/duality-theory.html">Duality Theory</a></p>
+<p><a href="../articles_maths/nuclear-spaces.html">Nuclear Spaces</a></p>
+<p><a href="../articles_maths/nuclear-lf-spaces-and-hardy-sobolev-topologies.html">Nuclear LF-Spaces and Hardy–Sobolev Topologies</a></p>
+<p><a href="../articles_maths/periodic-schauder-bases-on-modulated-groups.html">Periodic Schauder Bases on Modulated Groups</a></p>
+<p><a href="../articles_maths/topological-tensor-products.html">Topological Tensor Products</a></p>
+<h3 id="operator-theory">Operator Theory</h3>
+<p><a href="../articles_maths/bounded-operators-on-a-topological-vector-space.html">Bounded Operators on a Topological Vector Space</a></p>
+<p><a href="../articles_maths/the-dual-operator.html">The Dual Operator</a></p>
+<p><a href="../articles_maths/operators-on-a-locally-convex-space.html">Operators on a Locally Convex Space</a></p>
+<p><a href="../articles_maths/bounded-operators-and-the-operator-norm.html">Bounded Operators and the Operator Norm</a></p>
+<p><a href="../articles_maths/the-dual-operator-and-the-weak-topology.html">The Dual Operator and the Weak Topology</a></p>
+<p><a href="../articles_maths/the-projection-operator-on-a-locally-convex-space.html">The Projection Operator on a Locally Convex Space</a></p>
+<p><a href="../articles_maths/the-left-and-right-multiplication-operators-on-a-topological-vector-space.html">The Left and Right Multiplication Operators on a Topological Vector Space</a></p>
+<p><a href="../articles_maths/the-signed-two-sided-operator-on-a-topological-vector-space.html">The Signed Two-Sided Operator on a Topological Vector Space</a></p>
+<p><a href="../articles_maths/reflections-as-signed-two-sided-operators-on-a-topological-vector-space.html">Reflections as Signed Two-Sided Operators on a Topological Vector Space</a></p>
+<p><a href="../articles_maths/the-signed-left-multiplication-on-a-topological-vector-space.html">The Signed Left Multiplication on a Topological Vector Space</a></p>
+<p><a href="../articles_maths/the-graded-action-on-a-module-over-a-topological-vector-space.html">The Graded Action on a Module over a Topological Vector Space</a></p>
+<h3 id="theory_1">* Theory</h3>
+<p><a href="../articles_maths/involutive-topological-linear-spaces.html">Involutive Topological Linear Spaces</a></p>
+<p><a href="../articles_maths/locally-convex-spaces-with-an-involution.html">Locally Convex Spaces with an Involution</a></p>
+<p><a href="../articles_maths/the-involution-and-the-dual-pairing.html">The Involution and the Dual Pairing</a></p>
+<p><a href="../articles_maths/involutive-normed-spaces.html">Involutive Normed Spaces</a></p>
+<p><a href="../articles_maths/involutive-banach-spaces.html">Involutive Banach Spaces</a></p>
+<p><a href="../articles_maths/involutive-frechet-spaces.html">Involutive Fréchet Spaces</a></p>
+<p><a href="../articles_maths/involutive-nuclear-spaces.html">Involutive Nuclear Spaces</a></p>
+<p><a href="../articles_maths/the-involution-on-a-topological-tensor-product.html">The Involution on a Topological Tensor Product</a></p>
+<h3 id="operator-theory_1">* Operator Theory</h3>
+<p><a href="../articles_maths/the-adjoint-of-a-bounded-operator.html">The Adjoint of a Bounded Operator</a></p>
+<p><a href="../articles_maths/involutions-of-the-bounded-operators.html">Involutions of the Bounded Operators</a></p>
+<p><a href="../articles_maths/the-dual-pairing-and-the-adjoint.html">The Dual Pairing and the Adjoint</a></p>
+<p><a href="../articles_maths/the-adjoint-of-the-left-multiplication-on-a-topological-vector-space.html">The Adjoint of the Left Multiplication on a Topological Vector Space</a></p>
+<p><a href="../articles_maths/the-signed-adjoint-two-sided-operator-on-a-topological-vector-space.html">The Signed Adjoint Two-Sided Operator on a Topological Vector Space</a></p>
+<p><a href="../articles_maths/the-signed-adjoint-of-the-reflection-on-a-topological-vector-space.html">The Signed Adjoint of the Reflection on a Topological Vector Space</a></p>
+<p><a href="../articles_maths/the-signed-adjoint-of-the-left-multiplication-on-a-topological-vector-space.html">The Signed Adjoint of the Left Multiplication on a Topological Vector Space</a></p>
+<p><a href="../articles_maths/the-graded-adjoint-action-on-a-module-over-a-topological-vector-space.html">The Graded Adjoint Action on a Module over a Topological Vector Space</a></p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

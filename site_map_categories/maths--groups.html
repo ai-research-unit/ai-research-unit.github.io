@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Groups — Biquaternion Universe</title>
+  <meta name="description" content="">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="groups">Groups</h1>
+
+
+<h3 id="theory">Theory</h3>
+<p><a href="../articles_maths/groups.html">Groups</a></p>
+<p><a href="../articles_maths/infinite-abelian-groups.html">Infinite Abelian Groups</a></p>
+<p><a href="../articles_maths/transformation-groups.html">Transformation Groups</a></p>
+<p><a href="../articles_maths/group-actions-and-structure.html">Group Actions and Structure</a></p>
+<p><a href="../articles_maths/solvable-and-nilpotent-groups.html">Solvable and Nilpotent Groups</a></p>
+<p><a href="../articles_maths/generators-presentations-and-free-products.html">Generators, Presentations and Free Products</a></p>
+<p><a href="../articles_maths/combinatorial-group-theory.html">Combinatorial Group Theory</a></p>
+<p><a href="../articles_maths/infinite-groups.html">Infinite Groups</a></p>
+<p><a href="../articles_maths/coxeter-groups.html">Coxeter Groups</a></p>
+<p><a href="../articles_maths/braid-groups.html">Braid Groups</a></p>
+<p><a href="../articles_maths/group-cohomology.html">Group Cohomology</a></p>
+<p><a href="../articles_maths/the-classification-of-finite-simple-groups.html">The Classification of Finite Simple Groups</a></p>
+<p><a href="../articles_maths/finite-simple-groups-of-lie-type.html">Finite Simple Groups of Lie Type</a></p>
+<h3 id="operator-theory">Operator Theory</h3>
+<p><a href="../articles_maths/inner-conjugation-and-the-class-operator.html">Inner Conjugation and the Class Operator</a></p>
+<p><a href="../articles_maths/the-action-of-a-group-on-itself.html">The Action of a Group on Itself</a></p>
+<p><a href="../articles_maths/the-conjugation-representation.html">The Conjugation Representation</a></p>
+<p><a href="../articles_maths/left-and-right-multiplication-in-a-group.html">Left and Right Multiplication in a Group</a></p>
+<p><a href="../articles_maths/the-cayley-action.html">The Cayley Action</a></p>
+<p><a href="../articles_maths/the-signed-two-sided-operator-on-a-group.html">The Signed Two-Sided Operator on a Group</a></p>
+<p><a href="../articles_maths/reflections-as-signed-two-sided-operators-on-a-group.html">Reflections as Signed Two-Sided Operators on a Group</a></p>
+<p><a href="../articles_maths/the-signed-left-multiplication-on-a-group.html">The Signed Left Multiplication on a Group</a></p>
+<p><a href="../articles_maths/the-graded-action-on-a-module-over-a-group.html">The Graded Action on a Module over a Group</a></p>
+<h3 id="theory_1">* Theory</h3>
+<p><a href="../articles_maths/involutive-groups.html">Involutive Groups</a></p>
+<p><a href="../articles_maths/involutions-and-the-fixed-point-subgroup.html">Involutions and the Fixed-Point Subgroup</a></p>
+<p><a href="../articles_maths/involutive-group-actions.html">Involutive Group Actions</a></p>
+<p><a href="../articles_maths/free-involutions-and-the-quotient.html">Free Involutions and the Quotient</a></p>
+<p><a href="../articles_maths/the-commuting-algebra-of-an-involution.html">The Commuting Algebra of an Involution</a></p>
+<p><a href="../articles_maths/the-centre-of-an-involutive-group.html">The Centre of an Involutive Group</a></p>
+<p><a href="../articles_maths/involutions-and-the-word-problem.html">Involutions and the Word Problem</a></p>
+<h3 id="operator-theory_1">* Operator Theory</h3>
+<p><a href="../articles_maths/involutions-on-the-operator-layer.html">Involutions on the Operator Layer</a></p>
+<p><a href="../articles_maths/the-group-inversion-as-an-adjoint.html">The Group Inversion as an Adjoint</a></p>
+<p><a href="../articles_maths/the-adjoint-of-the-left-multiplication-on-a-group.html">The Adjoint of the Left Multiplication on a Group</a></p>
+<p><a href="../articles_maths/the-signed-adjoint-two-sided-operator-on-a-group.html">The Signed Adjoint Two-Sided Operator on a Group</a></p>
+<p><a href="../articles_maths/the-signed-adjoint-of-the-reflection-on-a-group.html">The Signed Adjoint of the Reflection on a Group</a></p>
+<p><a href="../articles_maths/the-signed-adjoint-of-the-left-multiplication-on-a-group.html">The Signed Adjoint of the Left Multiplication on a Group</a></p>
+<p><a href="../articles_maths/the-graded-adjoint-action-on-a-module-over-a-group.html">The Graded Adjoint Action on a Module over a Group</a></p>
+<h3 id="applications">Applications</h3>
+<p><a href="../articles_maths/finite-groups-and-symmetry.html">Finite Groups and Symmetry</a></p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

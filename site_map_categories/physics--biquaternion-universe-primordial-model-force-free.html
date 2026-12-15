@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Biquaternion Universe Primordial Model Force-Free — Biquaternion Universe</title>
+  <meta name="description" content="The Primordial Model at Universe Creation: as a Minimal Biquaternion-Compatible Symmetry">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="biquaternion-universe-primordial-model-force-free">Biquaternion Universe Primordial Model Force-Free</h1>
+
+
+<h3 id="origin-of-the-model">Origin of the Model</h3>
+<p><a href="../articles_physics/the-primordial-model-at-universe-creation-su4-as-a-minimal-biquaternion-compatible-symmetry.html">The Primordial Model at Universe Creation: $\mathrm{SU}(4)$ as a Minimal Biquaternion-Compatible Symmetry</a></p>
+<p><a href="../articles_physics/origin-of-the-model-the-force-free-value.html">Origin of the Model: The Force-Free Value</a></p>
+<h3 id="fields-representations-and-admissible-terms">Fields, Representations and Admissible Terms</h3>
+<p><a href="../articles_physics/the-content-above-m-c-fifteen-connections-eight-weyl-fields-and-one-hermitian-scalar.html">The Content Above $M_{\mathrm{VR}}$: Fifteen Connections, Eight Weyl Fields and One Hermitian Scalar</a></p>
+<p><a href="../articles_physics/the-census-above-m-c-nineteen-structures-eighteen-admissible-eleven-written.html">The Census Above $M_{\mathrm{VR}}$: Nineteen Structures, Eighteen Admissible and Eleven Written</a></p>
+<p><a href="../articles_physics/the-fields-and-admissible-terms-of-the-case-with-no-force.html">The Fields and Admissible Terms of the Case With No Force: Fifteen Connections, Eight Weyl Fields and One Scalar</a></p>
+<h3 id="the-density-and-the-action-from-the-force">The Density and the Action from the Force</h3>
+<p><a href="../articles_physics/the-particular-case-with-no-force-above-vr-fifteen-constants-to-fourteen-and-no-proca-equation.html">The Particular Case With No Force: $g_{4}\to0$ Above VR, Ten Constants to Nine and No Proca Equation</a></p>
+<p><a href="../articles_physics/the-complete-lagrangian-above-m-c-eleven-structures-seven-vertex-types-and-fifteen-constants.html">The Complete Lagrangian Density of the Primordial Model Above $M_{\mathrm{VR}}$</a></p>
+<h3 id="the-field-equation">The Field Equation</h3>
+<p><a href="../articles_physics/the-field-equations-of-the-case-with-no-force-fifteen-free-connections-one-matrix-wave-equation-and-sixteen-massless-weyl-systems.html">The Field Equations of the Case With No Force: Fifteen Free Connection Equations, One Matrix Wave Equation and Sixteen Massless Weyl Systems</a></p>
+<h3 id="the-solutions">The Solutions</h3>
+<p><a href="../articles_physics/the-solutions-of-the-case-with-no-force.html">The Solutions of the Case With No Force: Three Dispersions, Thirty Modes and the Elliptic Cosine</a></p>
+<h3 id="the-applications">The Applications</h3>
+<p><a href="../articles_physics/the-applications-of-the-case-with-no-force.html">The Applications of the Case With No Force: No Gauge Process, and the Scalar--Yukawa Ones That Remain</a></p>
+<h3 id="the-force-on-a-trajectory-from-the-guidance-equation">The Force on a Trajectory from the Guidance Equation</h3>
+<p><a href="../articles_physics/the-primordial-force-law-and-the-two-wong-terms.html">The Primordial Force Law: Differentiating the Guidance Equation, and the Two Wong Terms</a></p>
+<p><a href="../articles_physics/the-force-on-a-trajectory-in-the-case-with-no-force.html">The Force on a Trajectory in the Case With No Force: The Two Wong Terms Vanish</a></p>
+<h3 id="the-promotion">The Promotion</h3>
+<p><a href="../articles_physics/the-promotion-of-the-case-with-no-force.html">The Promotion of the Case With No Force: Fifteen Free Ghosts and the Free Fock Space</a></p>
+<h3 id="the-chain">The Chain</h3>
+<p><a href="../articles_physics/the-generating-functional-of-the-primordial-model-sources-for-the-quartet-the-eight-and-the-fifteen.html">The Generating Functional of the Primordial Model: Sources for the Quartet, the Eight and the Fifteen</a></p>
+<p><a href="../articles_physics/the-chain-of-the-case-with-no-force.html">The Chain of the Case With No Force: Three Gaussians and One Yukawa Determinant</a></p>
+<h3 id="the-diagram-and-the-cross-section">The Diagram and the Cross Section</h3>
+<p><a href="../articles_physics/the-feynman-rules-at-g-four-zero-two-vertex-types-fifteen-free-ghosts-and-no-ward-identity.html">The Feynman Rules at $g_4=0$: Two Vertex Types, Fifteen Free Ghosts and No Ward Identity to Satisfy</a></p>
+<h3 id="the-regulator-and-the-subtraction">The Regulator and the Subtraction</h3>
+<p><a href="../articles_physics/the-effective-action-of-the-primordial-model-1pi-the-one-loop-potential-and-the-derivative-expansion.html">The Effective Action of the Primordial Model: 1PI, the One-Loop Potential and the Derivative Expansion</a></p>
+<p><a href="../articles_physics/the-regulator-and-the-subtraction-of-the-case-with-no-force.html">The Regulator and the Subtraction of the Case With No Force: The Vacuum Energy and the Yukawa Determinant</a></p>
+<h3 id="the-one-loop-coefficient">The One-Loop Coefficient</h3>
+<p><a href="../articles_physics/the-primordial-coupling.html">The Primordial Coupling: $b_0=\tfrac{34}{3}$, Asymptotic Freedom, and $\alpha_4$ Falling to $0.0135$</a></p>
+<p><a href="../articles_physics/the-one-loop-coefficient-of-the-case-with-no-force.html">The One-Loop Coefficient of the Case With No Force: A Gauge Coefficient That Multiplies Zero</a></p>
+<h3 id="what-the-coefficient-is-for">What the Coefficient Is For</h3>
+<p><a href="../articles_physics/no-confinement-above-m-c.html">No Confinement Above $M_{\mathrm{VR}}$: Nine E-Folds of Perturbative Coupling</a></p>
+<p><a href="../articles_physics/what-the-coefficient-is-for-in-the-case-with-no-force.html">What the Coefficient Is for in the Case With No Force: Nothing to Run</a></p>
+<h3 id="the-effective-theory">The Effective Theory</h3>
+<p><a href="../articles_physics/the-one-loop-effective-potential-of-the-scalar-matrix-at-sixteen-real-components.html">The One-Loop Effective Potential of the Scalar Matrix at Sixteen Real Components: $0.0570\lambda_1^{2}$</a></p>
+<p><a href="../articles_physics/the-effective-theory-of-the-case-with-no-force.html">The Effective Theory of the Case With No Force: The Legendre Transform and the Yukawa Determinant</a></p>
+<h3 id="the-gauge-promotion-the-anomaly-and-the-axioms">The Gauge Promotion, the Anomaly and the Axioms</h3>
+<p><a href="../articles_physics/brst-symmetry-in-biquaternionic-form.html">BRST Symmetry in Biquaternionic Form</a></p>
+<p><a href="../articles_physics/anomalies-and-anomaly-cancellation.html">Anomalies and Anomaly Cancellation: Four Conditions Become None</a></p>
+<p><a href="../articles_physics/the-gauge-identity-the-anomaly-and-the-axioms-of-the-case-with-no-force.html">The Gauge Identity, the Anomaly and the Axioms of the Case With No Force: Fifteen Abelian Ward Identities</a></p>
+<h3 id="from-the-element-to-the-fluid-equations">From the Element to the Fluid Equations</h3>
+<p><a href="../articles_physics/the-fluid-equations-of-the-case-with-no-force-fifteen-passive-vorticities-one-decoupled-frame-and-fifteen-ordinary-continuities.html">The Fluid Equations of the Case With No Force: Fifteen Passive Vorticities, One Decoupled Frame and Fifteen Ordinary Continuities</a></p>
+<h3 id="from-the-fluid-equations-to-the-thermodynamic-equations">From the Fluid Equations to the Thermodynamic Equations</h3>
+<p><a href="../articles_physics/the-case-with-no-force-thermodynamics-two-decoupled-baths-and-a-trace-the-coupling-never-entered.html">The Thermodynamics of the Case With No Force: Two Decoupled Baths and a Trace the Coupling Never Entered</a></p>
+<h3 id="the-informational-sector-multi-qubit-composition-entanglement-and-entropy">The Informational Sector: Multi-Qubit Composition, Entanglement and Entropy</h3>
+<p><a href="../articles_physics/the-informational-sector-in-the-primordial-model-the-grading-the-gelfand-route-and-the-three-densities.html">The Informational Sector in the Primordial Model: The Grading, the Gelfand Route, and the Three Densities</a></p>
+<p><a href="../articles_physics/the-informational-sector-in-the-case-with-no-force.html">The Informational Sector in the Case With No Force: Two Decoupled Sectors and Additive Entropy</a></p>
+<h3 id="neighbouring-objects-deformations-and-branches-not-taken">Neighbouring Objects, Deformations and Branches Not Taken</h3>
+<p><a href="../articles_physics/origin-of-the-model-the-de-gauging.html">The De-Gauging of the Standard Model Display: The Ray, the Counts, and the Four Free Types</a></p>
+<p><a href="../articles_physics/the-neighbouring-objects-of-the-case-with-no-force.html">The Neighbouring Objects of the Case With No Force: The Massive Vector, the Pair-Free Truncation and the Topological Mass</a></p>
+<h3 id="the-particular-cases">The Particular Cases</h3>
+<p><a href="../articles_physics/the-particular-cases-above-m-c-one-constant-inside-a-row-fourteen-rows-and-the-difference-from-a-regime.html">The Particular Cases Above $M_{\mathrm{VR}}$: One Constant Inside a Row, Fourteen Rows, and the Difference From a Regime</a></p>
+<p><a href="../articles_physics/the-particular-cases-of-the-case-with-no-force-the-coupling-branch-and-its-four-leaves.html">The Particular Cases of the Case With No Force: The Coupling Branch and Its Four Leaves</a></p>
+<h3 id="approximations">Approximations</h3>
+<h4 id="the-classical-limit-_cls0">The classical limit: ε_cls→0</h4>
+<p><a href="../articles_physics/the-improvement-was-on-the-wrong-background.html">The Improvement Was on the Wrong Background: A Thirty-Fold Gain That Reverses on the Vacuum</a></p>
+<p><a href="../articles_physics/the-gauge-loop-is-absent-not-small.html">The Gauge Loop Is Absent, Not Small</a></p>
+<h4 id="the-high-temperature-limit-muxit-goes-to-0">The high-temperature limit: muXi/T goes to 0</h4>
+<p><a href="../articles_physics/the-corner-that-was-made-of-the-coupling.html">The Corner That Was Made of the Coupling: No Debye Length and Fourteen Charges Nothing Carries</a></p>
+<p><a href="../articles_physics/the-fugacity-that-varies-nothing.html">The Fugacity That Varies Nothing</a></p>
+<h4 id="the-strong-coupling-limit-140">The strong-coupling limit: 1/α₄→0</h4>
+<p><a href="../articles_physics/the-bound-that-becomes-zero.html">The Bound That Becomes Zero</a></p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

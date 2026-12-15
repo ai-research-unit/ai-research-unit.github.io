@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Biquaternion Universe Primordial Model — Biquaternion Universe</title>
+  <meta name="description" content="The Primordial Model at Universe Creation: as a Minimal Biquaternion-Compatible Symmetry (simplified)">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="biquaternion-universe-primordial-model">Biquaternion Universe Primordial Model</h1>
+
+
+<h3 id="origin-of-the-model">Origin of the Model</h3>
+<p><a href="../articles_physics_simplified/the-primordial-model-at-universe-creation-su4-as-a-minimal-biquaternion-compatible-symmetry_simplified.html">The Primordial Model at Universe Creation: $\mathrm{SU}(4)$ as a Minimal Biquaternion-Compatible Symmetry (simplified)</a></p>
+<h3 id="fields-representations-and-admissible-terms">Fields, Representations and Admissible Terms</h3>
+<h4 id="the-group-and-the-frame">The Group and the Frame</h4>
+<p><a href="../articles_physics_simplified/the-symmetry-group-su4-of-the-primordial-model_simplified.html">The Symmetry Group SU(4) of the Primordial Model (simplified)</a></p>
+<p><a href="../articles_physics_simplified/the-primordial-model-four-lines-fifteen-generators-one-declaration_simplified.html">The Primordial Model: Four Lines, Fifteen Generators, One Declaration (simplified)</a></p>
+<p><a href="../articles_physics_simplified/the-three-lines-in-su4-a-coordinate-label-on-the-fifteen-not-a-charge_simplified.html">The Three Lines in $\mathrm{SU}(4)$: A Coordinate Label on the Fifteen, Not a Charge (simplified)</a></p>
+<p><a href="../articles_physics_simplified/spin-content-of-m4c-under-its-two-su2-copies-and-su4_simplified.html">Spin Content of $M_4(\mathbb{C})$ Under Its Two $\mathrm{SU}(2)$ Copies and $\mathrm{SU}(4)$: Label $2$ Names a Composite, Label $\tfrac32$ Names a Module (simplified)</a></p>
+<h4 id="spin-1-the-fifteen">Spin 1: The Fifteen</h4>
+<p><a href="../articles_physics_simplified/su4-adjoint-under-the-spatial-permutation-five-triplet-orbits-and-the-multiple-of-three-rule_simplified.html">$\mathrm{SU}(4)$ Adjoint Under the Spatial Permutation: Five Triplet Orbits and the Multiple-of-Three Rule for Boson Decompositions (simplified)</a></p>
+<p><a href="../articles_physics_simplified/the-counts-of-the-fifteen-sixteen-cells-six-pairs-twelve-arrays-fifteen-generators_simplified.html">The Counts of the Fifteen: Sixteen Cells, Six Pairs, Twelve Arrays, Fifteen Generators (simplified)</a></p>
+<p><a href="../articles_physics_simplified/construction-of-the-axf-matrices-of-the-fifteen-generators_simplified.html">Construction of the AXF Matrices of the Fifteen Generators: Fifteen Arrays and Six $\mathfrak{so}(4)$ Halves (simplified)</a></p>
+<p><a href="../articles_physics_simplified/the-commutation-table-of-the-fifteen-generators-225-entries-105-independent-80-nonzero-and-five-rules_simplified.html">The Commutation Table of the Fifteen Generators: 225 Entries, 105 Independent, 80 Nonzero, and Five Rules That Produce Them All (simplified)</a></p>
+<p><a href="../articles_physics_simplified/the-rotors-of-the-fifteen-generators_simplified.html">The Rotors of the Fifteen Generators: Three in Space, Three in the Quartet, Nine Complex, with No Boost (simplified)</a></p>
+<p><a href="../articles_physics_simplified/construction-of-the-axf-matrices-of-the-rotors_simplified.html">Construction of the AXF Matrices of the Rotors: One Closed Form per Array, Half Angles That Add (simplified)</a></p>
+<p><a href="../articles_physics_simplified/the-15-axf-matrices-of-the-boson-rotors-in-detail-every-matrix-every-boson-its-entries-its-role_simplified.html">The Fifteen AXF Matrices of the Boson Rotors in Detail: Every Matrix, Every Boson, Its Entries, Its Role (simplified)</a></p>
+<p><a href="../articles_physics_simplified/classification-of-the-bosons-in-the-primordial-model-one-grid-fifteen-generators-nine-massless-six-heavy_simplified.html">Classification of the Bosons in the Primordial Model: One Grid, Fifteen Generators, Nine Massless and Six Heavy (simplified)</a></p>
+<p><a href="../articles_physics_simplified/the-15-axf-matrices-of-the-bosons-in-detail_simplified.html">The Fifteen AXF Matrices of the Bosons in Detail: Every Matrix, Every Boson, Its Entries, Its Spectrum and Its Fate (simplified)</a></p>
+<h4 id="spin-12-the-eight">Spin 1/2: The Eight</h4>
+<p><a href="../articles_physics_simplified/classification-of-the-fermions-in-the-primordial-model-eight-weyl-fields-closed-under-c-and-cp_simplified.html">Classification of the Fermions in the Primordial Model: Eight Weyl Fields, Four Dirac Fermions, Closed Under $C$ and $CP$ (simplified)</a></p>
+<p><a href="../articles_physics_simplified/the-eight-weyl-fields-above-m-c_simplified.html">The Eight Weyl Fields Above $M_{\mathrm{VR}}$: Vector-Like by Pairing, Massless by Assumption, Anomaly-Free by Counting (simplified)</a></p>
+<h4 id="spin-0-the-sixteen">Spin 0: The Sixteen</h4>
+<p><a href="../articles_physics_simplified/the-scalars-two-indices-and-the-count-sixteen_simplified.html">The Scalar's Two Indices: One Trace and the Count Sixteen (simplified)</a></p>
+<h4 id="flavour-and-the-generation-index">Flavour and the Generation Index</h4>
+<p><a href="../articles_physics_simplified/an-introduction-to-flavour_simplified.html">An Introduction to Flavour: Mass, Lifetime, Decay Pattern, the Three Handles (simplified)</a></p>
+<p><a href="../articles_physics_simplified/the-excitation-ladder-theory-of-flavour_simplified.html">The Excitation Ladder Theory of Flavour (simplified)</a></p>
+<p><a href="../articles_physics_simplified/the-number-of-generations-and-the-biquaternion-algebra_simplified.html">The Number of Generations and the Biquaternion Algebra (simplified)</a></p>
+<p><a href="../articles_physics_simplified/lepton-flavour-in-the-primordial-model_simplified.html">Lepton Flavour in the Primordial Model: No Generator Joins Two Lines (simplified)</a></p>
+<h4 id="the-content-and-the-census">The Content and the Census</h4>
+<p><a href="../articles_physics_simplified/the-content-above-m-c-fifteen-connections-eight-weyl-fields-and-one-hermitian-scalar_simplified.html">The Content Above $M_{\mathrm{VR}}$: Fifteen Connections, Eight Weyl Fields and One Hermitian Scalar (simplified)</a></p>
+<p><a href="../articles_physics_simplified/the-census-rule-above-m-c-four-conditions-two-counting-conventions-and-the-eighteen-candidates_simplified.html">The Census Rule Above $M_{\mathrm{VR}}$: Four Conditions, Two Counting Conventions and the Eighteen Candidates (simplified)</a></p>
+<p><a href="../articles_physics_simplified/the-census-above-m-c-nineteen-structures-eighteen-admissible-eleven-written_simplified.html">The Census Above $M_{\mathrm{VR}}$: Nineteen Structures, Eighteen Admissible and Eleven Written (simplified)</a></p>
+<p><a href="../articles_physics_simplified/universal-constants-of-the-primordial-model-structural-theorems-the-removable-angle-theta-four-and-fifteen-undetermined-parameters_simplified.html">Universal Constants of the Primordial Model: Structural Theorems, the Removable Angle $\theta_4$, and Fifteen Undetermined Parameters (simplified)</a></p>
+<p><a href="../articles_physics_simplified/the-boundary-of-the-list-above-m-c-the-bare-mass-the-cubics-and-theta-four_simplified.html">The Boundary of the List Above $M_{\mathrm{VR}}$: The Bare Mass, the Cubics and $\theta_4$ (simplified)</a></p>
+<p><a href="../articles_physics_simplified/the-force-content-of-the-primordial-model-one-connection-a-nine-dimensional-kernel-and-rank-five_simplified.html">The Force Content of the Primordial Model: One Connection, a Nine-Dimensional Kernel, and Rank Five (simplified)</a></p>
+<h4 id="discrete-symmetries-and-the-real-structure">Discrete Symmetries and the Real Structure</h4>
+<h3 id="the-density-and-the-action-from-the-force">The Density and the Action from the Force</h3>
+<h4 id="the-general-pieces">The General Pieces</h4>
+<p><a href="../articles_physics_simplified/the-mass-content-above-m-c-fifteen-zeros-by-theorem-two-by-choice-and-two-masses-by-parameter_simplified.html">The Mass Content Above $M_{\mathrm{VR}}$: Fifteen Zeros by Theorem, Two by Choice, and Two Masses by Parameter (simplified)</a></p>
+<p><a href="../articles_physics_simplified/the-canonical-basis-above-m-c-one-rescaling-three-costs-and-the-numbers-that-are-not-invariants_simplified.html">The Canonical Basis Above $M_{\mathrm{VR}}$: One Rescaling, Three Costs and the Numbers That Are Not Invariants (simplified)</a></p>
+<p><a href="../articles_physics_simplified/the-coefficients-above-m-c-fifteen-constants-one-gauge-parameter-and-one-angle-without-a-row_simplified.html">The Coefficients Above $M_{\mathrm{VR}}$: Ten Constants, One Gauge Parameter and One Angle Without a Row (simplified)</a></p>
+<p><a href="../articles_physics_simplified/the-free-parts-above-m-c-three-kinetic-terms-one-derivative-and-one-coupling_simplified.html">The Free Parts Above $M_{\mathrm{VR}}$: Three Kinetic Terms, One Derivative and One Coupling (simplified)</a></p>
+<h4 id="spin-1-the-gauge-pieces">Spin 1: The Gauge Pieces</h4>
+<p><a href="../articles_physics_simplified/the-covariant-derivative-pieces-above-m-c-fifteen-a-xi-xi-and-one-hundred-and-twenty-aa-xi-xi_simplified.html">The Covariant Derivative Pieces Above $M_{\mathrm{VR}}$: Fifteen $A\Xi\Xi$ and One Hundred and Twenty $AA\Xi\Xi$ (simplified)</a></p>
+<p><a href="../articles_physics_simplified/the-gauge-self-couplings-above-m-c-aaa-aaaa-and-the-eighty-brackets_simplified.html">The Gauge Self-Couplings Above $M_{\mathrm{VR}}$: $AAA$, $AAAA$ and the Eighty Brackets (simplified)</a></p>
+<h4 id="spin-12-the-fermion-pieces">Spin 1/2: The Fermion Pieces</h4>
+<p><a href="../articles_physics_simplified/fermion-masslessness-above-m-vr-one-coefficient-set-to-zero-four-dirac-masses-and-one-ratio-preserved_simplified.html">Fermion Masslessness Above $M_{\mathrm{VR}}$: One Coefficient Set to Zero, Four Dirac Masses, and One Ratio Preserved (simplified)</a></p>
+<p><a href="../articles_physics_simplified/the-fermion-connection-pieces-above-m-c-one-lorentz-structure-two-blocks-and-one-untouched-index_simplified.html">The Fermion–Connection Pieces Above $M_{\mathrm{VR}}$: One Lorentz Structure, Two Blocks and No Extra Index (simplified)</a></p>
+<p><a href="../articles_physics_simplified/the-yukawa-block-above-m-c-two-matrices-eight-numbers-and-no-phase_simplified.html">The Yukawa Block Above $M_{\mathrm{VR}}$: Two Structures, Three Numbers and No Phase (simplified)</a></p>
+<p><a href="../articles_physics_simplified/the-yukawa-sector-of-the-primordial-model-one-number-and-its-modulus_simplified.html">The Yukawa Sector of the Primordial Model: One Number and Its Modulus (simplified)</a></p>
+<h4 id="spin-0-the-scalar-and-the-vacuum">Spin 0: The Scalar and the Vacuum</h4>
+<p><a href="../articles_physics_simplified/the-primordial-potential-one-symmetric-minimum-above-m-c_simplified.html">The Primordial Potential: One Symmetric Minimum Above $M_{\mathrm{VR}}$ (simplified)</a></p>
+<p><a href="../articles_physics_simplified/the-primordial-vacuum-zero-classical-trace-zero-stress-and-a-purely-quantum-source_simplified.html">The Primordial Vacuum: Zero Classical Trace, Zero Stress and a Purely Quantum Source (simplified)</a></p>
+<p><a href="../articles_physics_simplified/the-two-masses-above-m-c-one-traceless-block-one-trace-and-no-third_simplified.html">The Two Masses Above $M_{\mathrm{VR}}$: One Traceless Block, One Trace and No Third (simplified)</a></p>
+<p><a href="../articles_physics_simplified/five-quartics-and-three-cubics-above-m-c-what-a-four-by-four-matrix-admits_simplified.html">Five Quartics and Three Cubics Above $M_{\mathrm{VR}}$: What a $4\times4$ Matrix Admits and a Doublet Does Not (simplified)</a></p>
+<p><a href="../articles_physics_simplified/the-trace-direction-of-the-condensate-above-m-vr-kappa-and-why-the-factor-three-is-not-exact_simplified.html">The Trace Direction of the Condensate Above $M_{\mathrm{VR}}$: $\kappa$, and Why the Factor Three Is Not Exact (simplified)</a></p>
+<h4 id="the-density-read-whole">The Density Read Whole</h4>
+<p><a href="../articles_physics_simplified/the-complete-lagrangian-above-m-c-eleven-structures-seven-vertex-types-and-fifteen-constants_simplified.html">The Complete Lagrangian Density of the Primordial Model Above $M_{\mathrm{VR}}$ (simplified)</a></p>
+<p><a href="../articles_physics_simplified/the-audit-above-m-c-every-constant-against-every-piece_simplified.html">The Audit Above $M_{\mathrm{VR}}$: Every Constant Against Every Piece (simplified)</a></p>
+<p><a href="../articles_physics_simplified/the-complete-action-of-the-primordial-model-the-integral-of-the-density_simplified.html">The Complete Action of the Primordial Model: The Integral of the Density (simplified)</a></p>
+<p><a href="../articles_physics_simplified/the-lagrangian-and-the-primordial-model_simplified.html">The Lagrangian and the Primordial Model: The $\mathrm{SU}(4)$ Action, One Coupling on Fifteen Generators (simplified)</a></p>
+<p><a href="../articles_physics_simplified/the-lagrangian-and-the-sixteen-kinetic-term-and-yukawa-coupling_simplified.html">The Lagrangian and the Eight: The Kinetic Term and the Yukawa Coupling (simplified)</a></p>
+<p><a href="../articles_physics_simplified/the-lagrangian-and-the-scalar-matrix-one-field-one-commutator-four-quartics_simplified.html">The Lagrangian and the Scalar Matrix: One Field, One Commutator, Four Quartics (simplified)</a></p>
+<p><a href="../articles_physics_simplified/the-su4-action-of-the-relativistic-quantum-case-eleven-pmeft-rows-at-the-traceless-vacuum-and-three-scalar-masses_simplified.html">The $\mathrm{SU}(4)$ Action of the Relativistic Quantum Case: Eleven PMEFT Rows at the Traceless Vacuum and Three Scalar Masses (simplified)</a></p>
+<h3 id="the-field-equation">The Field Equation</h3>
+<p><a href="../articles_physics_simplified/the-machinery-under-the-primordial-action-trace-curvature-ghosts-and-one-loop_simplified.html">The Machinery Under the Primordial Action: The Trace, the Curvature, the Ghosts and the One-Loop Determinant (simplified)</a></p>
+<p><a href="../articles_physics_simplified/the-truncated-field-equations-above-m-c-two-second-order-systems-one-first-order-pair-and-the-ghost-the-tower-would-add_simplified.html">The Truncated Field Equations Above $M_{\mathrm{VR}}$: Two Second-Order Systems, One First-Order Pair and the Ghost the Tower Would Add (simplified)</a></p>
+<p><a href="../articles_physics_simplified/the-tree-level-field-equations-above-m-c-one-sourced-system-and-four-families-that-are-exact_simplified.html">The Tree-Level Field Equations Above $M_{\mathrm{VR}}$: One Sourced Yang–Mills System, One Matrix Wave Equation and Four Families That Are Exact (simplified)</a></p>
+<h3 id="the-solutions">The Solutions</h3>
+<h3 id="the-applications">The Applications</h3>
+<h3 id="the-force-on-a-trajectory-from-the-guidance-equation">The Force on a Trajectory from the Guidance Equation</h3>
+<p><a href="../articles_physics_simplified/the-primordial-force-law-and-the-two-wong-terms_simplified.html">The Primordial Force Law: Differentiating the Guidance Equation, and the Two Wong Terms (simplified)</a></p>
+<h3 id="the-promotion">The Promotion</h3>
+<h4 id="the-bracket">The Bracket</h4>
+<h4 id="the-postulate-and-the-ledger">The Postulate and the Ledger</h4>
+<h3 id="the-chain">The Chain</h3>
+<p><a href="../articles_physics_simplified/the-generating-functional-of-the-primordial-model-sources-for-the-quartet-the-eight-and-the-fifteen_simplified.html">The Generating Functional of the Primordial Model: Sources for the Quartet, the Eight and the Fifteen (simplified)</a></p>
+<p><a href="../articles_physics_simplified/the-connected-functional-of-the-primordial-model-the-free-gaussian-and-the-classical-limit_simplified.html">The Connected Functional of the Primordial Model: The Free Gaussian and the Classical Limit (simplified)</a></p>
+<h3 id="the-diagram-and-the-cross-section">The Diagram and the Cross Section</h3>
+<p><a href="../articles_physics_simplified/the-feynman-rules-of-the-primordial-model-the-vertices-of-the-fifteen-and-the-sixteen_simplified.html">The Feynman Rules of the Primordial Model: The Vertices of the Fifteen and the Eight (simplified)</a></p>
+<p><a href="../articles_physics_simplified/the-fermion-connection-vertex-in-the-quartet-basis-the-fifteen-read-on-the-sixteen_simplified.html">The Fermion–Connection Vertex in the Quartet Basis: The Fifteen Read on the Eight (simplified)</a></p>
+<p><a href="../articles_physics_simplified/lsz-at-the-matrix-rung-fifteen-constraints-and-why-amputation-and-the-mass-shell-do-not-commute_simplified.html">LSZ at the Matrix Rung: Fifteen Constraints and Why Amputation and the Mass Shell Do Not Commute (simplified)</a></p>
+<p><a href="../articles_physics_simplified/three-diagrams-of-the-primordial-model-the-kaon-the-proton-chain-and-a-gluon-exchange_simplified.html">Three Diagrams of the Primordial Model: The Kaon, the Proton Chain, and a Gluon Exchange (simplified)</a></p>
+<p><a href="../articles_physics_simplified/the-tree-level-quantum-apparatus-above-m-vr-seven-vertices-sixteen-scalar-propagators-and-no-loop-to-use-them-in_simplified.html">The Tree-Level Quantum Apparatus Above $M_{\mathrm{VR}}$: Seven Vertices, Sixteen Scalar Propagators and No Loop to Use Them In (simplified)</a></p>
+<p><a href="../articles_physics_simplified/the-adiabatic-quantum-apparatus-above-m-vr-the-semiclassical-propagator-and-the-eikonal-phase-shift_simplified.html">The Adiabatic Quantum Apparatus Above $M_{\mathrm{VR}}$: The Semiclassical Propagator and the Eikonal Phase Shift (simplified)</a></p>
+<p><a href="../articles_physics_simplified/the-quantum-apparatus-of-the-mean-field-one-saddle-one-fluctuation-operator-and-the-propagator-at-shifted-masses_simplified.html">The Quantum Apparatus of the Mean Field: One Saddle, One Fluctuation Operator and the Propagator at Shifted Masses (simplified)</a></p>
+<p><a href="../articles_physics_simplified/the-quantum-apparatus-of-the-large-coupling-a-gas-with-no-running-and-no-sixteen-leg-vertex-at-dimension-four_simplified.html">The Quantum Apparatus of the Large-Coupling Corner: A Gas With No Running and No Sixteen-Leg Vertex at Dimension Four (simplified)</a></p>
+<h3 id="the-regulator-and-the-subtraction">The Regulator and the Subtraction</h3>
+<h3 id="the-one-loop-coefficient">The One-Loop Coefficient</h3>
+<p><a href="../articles_physics_simplified/the-primordial-coupling_simplified.html">The Primordial Coupling: $b_0=\tfrac{34}{3}$, Asymptotic Freedom, and $\alpha_4$ Falling to $0.0135$ (One Loop, One Imported Number) (simplified)</a></p>
+<h3 id="what-the-coefficient-is-for">What the Coefficient Is For</h3>
+<p><a href="../articles_physics_simplified/no-confinement-above-m-c_simplified.html">No Confinement Above $M_{\mathrm{VR}}$: Nine E-Folds of Perturbative Coupling (simplified)</a></p>
+<h3 id="the-effective-theory">The Effective Theory</h3>
+<p><a href="../articles_physics_simplified/the-effective-action-of-the-primordial-model-1pi-the-one-loop-potential-and-the-derivative-expansion_simplified.html">The Effective Action of the Primordial Model: 1PI, the One-Loop Potential and the Derivative Expansion (simplified)</a></p>
+<p><a href="../articles_physics_simplified/the-one-loop-effective-potential-of-the-scalar-matrix-at-sixteen-real-components_simplified.html">The One-Loop Effective Potential of the Scalar Matrix at Sixteen Real Components: $0.0570\lambda_1^{2}$ (simplified)</a></p>
+<h3 id="the-gauge-promotion-the-anomaly-and-the-axioms">The Gauge Promotion, the Anomaly and the Axioms</h3>
+<p><a href="../articles_physics_simplified/the-su4-instanton-a-matrix-transcription-outside-the-algebra_simplified.html">The $\mathrm{SU}(4)$ Instanton: A Matrix Transcription Outside the Algebra (simplified)</a></p>
+<p><a href="../articles_physics_simplified/the-self-dual-field-equations-above-m-c-the-bpst-transcription-and-the-sixteen-collective-coordinates_simplified.html">The Self-Dual Field Equations Above $M_{\mathrm{VR}}$: The BPST Transcription and the Sixteen Collective Coordinates (simplified)</a></p>
+<h3 id="from-the-element-to-the-fluid-equations">From the Element to the Fluid Equations</h3>
+<p><a href="../articles_physics_simplified/su4-fluid-equations-from-the-primordial-action_simplified.html">The $\mathrm{SU}(4)$ Fluid Equations from the Primordial Action: Fifteen Vorticities, a Four-Component Condensate and One Covariant Continuity (simplified)</a></p>
+<p><a href="../articles_physics_simplified/the-tree-level-fluid-above-m-c-vorticity-without-velocity-two-pressures-and-the-exchange-that-stays_simplified.html">The Tree-Level Fluid Above $M_{\mathrm{VR}}$: Vorticity Without Velocity, Two Pressures and the Exchange That Stays (simplified)</a></p>
+<p><a href="../articles_physics_simplified/the-adiabatic-fluid-above-m-c-potential-flow-one-vorticity-and-the-sound-speed-of-the-quartic_simplified.html">The Adiabatic Fluid Above $M_{\mathrm{VR}}$: Potential Flow, One Vorticity and the Sound Speed of the Quartic (simplified)</a></p>
+<p><a href="../articles_physics_simplified/the-truncated-fluid-above-m-c-the-second-order-flow-and-the-korteweg-stress-the-tower-would-add_simplified.html">The Truncated Fluid Above $M_{\mathrm{VR}}$: The Second-Order Flow and the Korteweg Stress the Tower Would Add (simplified)</a></p>
+<p><a href="../articles_physics_simplified/the-dilute-instanton-gas-above-m-c-no-condensate-a-quantised-helicity-and-a-trace-that-stays-zero_simplified.html">The Dilute Instanton Gas Above $M_{\mathrm{VR}}$: No Condensate, a Quantised Helicity and a Trace That Stays Zero (simplified)</a></p>
+<h3 id="from-the-fluid-equations-to-the-thermodynamic-equations">From the Fluid Equations to the Thermodynamic Equations</h3>
+<p><a href="../articles_physics_simplified/the-primordial-fluid-thermodynamics-above-m-c-four-label-pressures-one-trace-and-the-temperature-the-action-does-not-supply_simplified.html">The Thermodynamics of the Primordial Fluid Above $M_{\mathrm{VR}}$: Four Label Potentials, One Trace and the Temperature the Action Does Not Supply (simplified)</a></p>
+<p><a href="../articles_physics_simplified/the-duration-of-the-primordial-phase-a-clock-the-action-does-not-supply-thirty-one-e-folds-and-why-the-duration-is-not-the-description_simplified.html">The Duration of the Primordial Phase: A Clock the Action Does Not Supply, Thirty-One E-Folds, and Why the Duration Is Not the Description (simplified)</a></p>
+<p><a href="../articles_physics_simplified/the-tree-level-thermodynamics-above-m-c-a-gas-that-is-exact-and-four-corrections-that-are-not-rows_simplified.html">The Tree-Level Thermodynamics Above $M_{\mathrm{VR}}$: A Gas That Is Exact and Four Corrections That Are Not Rows (simplified)</a></p>
+<p><a href="../articles_physics_simplified/the-adiabatic-thermodynamics-above-m-c-a-phase-that-supplies-the-chemical-potential-and-a-transport-that-is-not-entropy_simplified.html">The Adiabatic Thermodynamics Above $M_{\mathrm{VR}}$: A Phase That Supplies the Chemical Potential and a Transport That Is Not Entropy (simplified)</a></p>
+<p><a href="../articles_physics_simplified/the-truncated-thermodynamics-above-m-c-an-equation-of-state-that-stops-and-a-surface-tension-the-ledger-declares-and-does-not-compute_simplified.html">The Truncated Thermodynamics Above $M_{\mathrm{VR}}$: An Equation of State That Stops and a Surface Tension the Ledger Declares and Does Not Compute (simplified)</a></p>
+<p><a href="../articles_physics_simplified/the-mean-field-fluid-above-m-c-a-gas-of-quanta-two-invariants-and-the-trace-only-the-scalars-fill_simplified.html">The Mean-Field Fluid Above $M_{\mathrm{VR}}$: A Gas of Quanta, Two Invariants and the Trace Only the Scalars Fill (simplified)</a></p>
+<p><a href="../articles_physics_simplified/the-mean-field-thermodynamics-above-m-c-two-densities-one-surface-and-a-determinacy-that-fails-at-one-quarter_simplified.html">The Mean-Field Thermodynamics Above $M_{\mathrm{VR}}$: Two Densities, One Surface and a Determinacy That Fails at One Quarter (simplified)</a></p>
+<p><a href="../articles_physics_simplified/the-large-coupling-thermodynamics-above-m-c-a-dust-of-units-and-why-the-pressure-is-zero-and-not-negative_simplified.html">The Large-Coupling Thermodynamics Above $M_{\mathrm{VR}}$: A Dust of Units, and Why the Pressure Is Zero and Not Negative (simplified)</a></p>
+<h3 id="the-informational-sector-multi-qubit-composition-entanglement-and-entropy">The Informational Sector: Multi-Qubit Composition, Entanglement and Entropy</h3>
+<p><a href="../articles_physics_simplified/the-informational-sector-in-the-primordial-model-the-grading-the-gelfand-route-and-the-three-densities_simplified.html">The Informational Sector in the Primordial Model: The Grading, the Gelfand Route, and the Three Densities (simplified)</a></p>
+<h3 id="neighbouring-objects-deformations-and-branches-not-taken">Neighbouring Objects, Deformations and Branches Not Taken</h3>
+<h4 id="neighbouring-objects">Neighbouring Objects</h4>
+<h4 id="deformations-speculative-sectors-and-external-programmes">Deformations, Speculative Sectors and External Programmes</h4>
+<h4 id="branches-not-taken">Branches Not Taken</h4>
+<h3 id="the-particular-cases">The Particular Cases</h3>
+<p><a href="../articles_physics_simplified/the-particular-cases-above-m-c-one-constant-inside-a-row-fourteen-rows-and-the-difference-from-a-regime_simplified.html">The Particular Cases Above $M_{\mathrm{VR}}$: One Constant Inside a Row, Fourteen Rows, and the Difference From a Regime (simplified)</a></p>
+<h3 id="approximations">Approximations</h3>
+<h4 id="the-classical-limit-_cls0">The classical limit: ε_cls→0</h4>
+<p><a href="../articles_physics_simplified/the-one-error-bar-the-phase-cannot-own_simplified.html">The One Error Bar the Phase Cannot Own: $\alpha_4/\pi$ and the Number It Was Matched To (simplified)</a></p>
+<p><a href="../articles_physics_simplified/the-tree-level-action-above-m-c-eleven-rows-at-loop-order-zero-and-the-sixteen-tree-masses_simplified.html">The Tree-Level Action Above $M_{\mathrm{VR}}$: Eleven Rows at Loop Order Zero, the Sixteen Tree Masses and the Ratio a Loop Would Spoil (simplified)</a></p>
+<h4 id="the-short-wavelength-limit-_ad0">The short-wavelength limit: ε_ad→0</h4>
+<p><a href="../articles_physics_simplified/epsilon-is-one-over-gamma-beta-the-corner-that-prints-another-corner-s-number_simplified.html">$\varepsilon_{\mathrm{ad}}$ Is $1/(\gamma\beta)$: The Corner That Prints Another Corner's Number (simplified)</a></p>
+<p><a href="../articles_physics_simplified/the-adiabatic-action-above-m-c-the-eikonal-functional-the-amplitude-transport-and-the-potential-that-enters-the-phase_simplified.html">The Adiabatic Action Above $M_{\mathrm{VR}}$: The Eikonal Functional, the Amplitude Transport and the Potential That Enters the Phase (simplified)</a></p>
+<p><a href="../articles_physics_simplified/the-adiabatic-field-equations-above-m-c-hamilton-jacobi-the-transport-equation-and-the-commuting-wave-that-is-exact_simplified.html">The Adiabatic Field Equations Above $M_{\mathrm{VR}}$: Hamilton–Jacobi, the Transport Equation and the Commuting Wave That Is Exact (simplified)</a></p>
+<h4 id="the-low-energy-limit-p0">The low-energy limit: p/Λ→0</h4>
+<p><a href="../articles_physics_simplified/the-truncated-action-above-m-c-eleven-rows-as-a-ceiling-four-operators-above-it-and-three-kinds-of-absence_simplified.html">The Truncated Action Above $M_{\mathrm{VR}}$: Eleven Rows as a Ceiling, Four Operators Above It and Three Kinds of Absence (simplified)</a></p>
+<p><a href="../articles_physics_simplified/the-quantum-apparatus-of-the-truncated-theory-the-bands-vertices-and-the-towers-missing-inverse-lambda_simplified.html">The Quantum Apparatus of the Truncated Theory: The Band's Vertices and the Tower's Missing $1/\Lambda$ (simplified)</a></p>
+<h4 id="the-mean-field-limit-1n0">The mean-field limit: 1/N→0</h4>
+<p><a href="../articles_physics_simplified/the-mean-field-action-above-m-c-one-quarter-two-invariants-and-the-effective-potential-at-large-n_simplified.html">The Mean-Field Action Above $M_{\mathrm{VR}}$: One Quarter, Two Invariants and the Effective Potential at Large $N$ (simplified)</a></p>
+<p><a href="../articles_physics_simplified/the-mean-field-gap-equation-above-m-c-a-trivial-saddle-by-symmetry-and-two-self-energies-at-order-one-over-n_simplified.html">The Mean-Field Gap Equation Above $M_{\mathrm{VR}}$: A Trivial Saddle by Symmetry and Two Self-Energies at Order $1/N$ (simplified)</a></p>
+<h4 id="the-strong-coupling-limit-140">The strong-coupling limit: 1/α₄→0</h4>
+<p><a href="../articles_physics_simplified/a-bound-is-not-an-error-bar-the-weight-above-strong-coupling_simplified.html">A Bound Is Not an Error Bar: The Weight at $1/\alpha_4\to0$ (simplified)</a></p>
+<p><a href="../articles_physics_simplified/the-large-coupling-action-above-m-c-the-euclidean-weight-sixteen-moduli-and-an-angle-that-rotates-away_simplified.html">The Large-Coupling Action Above $M_{\mathrm{VR}}$: The Euclidean Weight, Sixteen Moduli and an Angle That Rotates Away (simplified)</a></p>
+<h4 id="the-decoupling-limit-e0">The decoupling limit: E/μΞ→0</h4>
+<p><a href="../articles_physics_simplified/two-thresholds-in-one-row-the-decoupling-limit-above-m-vr_simplified.html">Two Thresholds in One Row: The Decoupling Limit Above $M_{\mathrm{VR}}$ (simplified)</a></p>
+<h4 id="the-trace-mode-limit-4_s0">The trace-mode limit: μΞ/(μΞ+4μ_s)→0</h4>
+<p><a href="../articles_physics_simplified/the-only-ratio-the-phase-owns_simplified.html">The Only Ratio the Phase Owns (simplified)</a></p>
+<h4 id="the-high-temperature-limit-t0">The high-temperature limit: μΞ/T→0</h4>
+<p><a href="../articles_physics_simplified/the-phase-has-a-screening-length-after-all_simplified.html">The Phase Has a Screening Length After All (simplified)</a></p>
+<h4 id="the-homogeneous-limit-2m20">The homogeneous limit: ∂²/m²→0</h4>
+<p><a href="../articles_physics_simplified/the-limit-the-one-computed-number-lives-in_simplified.html">The Limit the One Computed Number Lives In (simplified)</a></p>
+<h4 id="the-nine-refused-and-unnamed">The nine, refused and unnamed</h4>
+<p><a href="../articles_physics_simplified/forty-six-of-sixty-two-why-v-to-zero-has-nothing-to-slow-down_simplified.html">Forty-Six of Sixty-Two: Why $v/c\to0$ Has Nothing to Slow Down (simplified)</a></p>
+<p><a href="../articles_physics_simplified/thirteen-refusals-thirteen-counts_simplified.html">Thirteen Refusals, Thirteen Counts (simplified)</a></p>
+<p><a href="../articles_physics_simplified/the-static-corner-used-and-never-named_simplified.html">The Static Corner, Used and Never Named (simplified)</a></p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

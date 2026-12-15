@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Real Numbers — Biquaternion Universe</title>
+  <meta name="description" content="">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="real-numbers">Real Numbers</h1>
+
+
+<h3 id="algebra">Algebra</h3>
+<p><a href="../articles_maths/the-real-numbers.html">The Real Numbers ($\mathbb{R}$)</a></p>
+<p><a href="../articles_maths/real-algebra.html">Real Algebra</a></p>
+<p><a href="../articles_maths/worked-examples-in-the-real-algebra.html">Worked Examples in the Real Algebra</a></p>
+<h4 id="element-representations">Element Representations</h4>
+<p><a href="../articles_maths/real-element-representations.html">Real Element Representations</a></p>
+<p><a href="../articles_maths/real-polar-decomposition.html">Real Polar Decomposition</a></p>
+<p><a href="../articles_maths/real-regular-element-representation.html">Real Regular Element Representation</a></p>
+<h3 id="topology">Topology</h3>
+<p><a href="../articles_maths/real-norm-and-invertibility.html">Real Norm and Invertibility</a></p>
+<p><a href="../articles_maths/real-topology.html">Real Topology</a></p>
+<h3 id="analysis">Analysis</h3>
+<p><a href="../articles_maths/real-analysis.html">Real Analysis</a></p>
+<p><a href="../articles_maths/o-minimality.html">O-Minimality</a></p>
+<p><a href="../articles_maths/real-integration.html">Real Integration</a></p>
+<p><a href="../articles_maths/real-special-functions.html">Real Special Functions</a></p>
+<p><a href="../articles_maths/real-harmonic-analysis.html">Real Harmonic Analysis</a></p>
+<p><a href="../articles_maths/real-exponential-and-lie-group-structure.html">Real Exponential and Lie Group Structure</a></p>
+<h3 id="geometry">Geometry</h3>
+<p><a href="../articles_maths/real-line-geometry-and-isometries.html">Real Line Geometry and Isometries</a></p>
+<p><a href="../articles_maths/real-automorphisms-and-derivations.html">Real Automorphisms and Derivations</a></p>
+<h4 id="fractal-geometry">Fractal Geometry</h4>
+<p><a href="../articles_maths/self-similar-subsets-of-the-real-line.html">Self-Similar Subsets of the Real Line</a></p>
+<p><a href="../articles_maths/iterated-function-systems-on-the-real-line.html">Iterated Function Systems on the Real Line</a></p>
+<p><a href="../articles_maths/the-real-quadratic-family-and-its-bifurcations.html">The Real Quadratic Family and Its Bifurcations</a></p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

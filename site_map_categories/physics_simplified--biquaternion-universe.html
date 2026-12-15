@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Biquaternion Universe — Biquaternion Universe</title>
+  <meta name="description" content="The Quantum–Relativity Tension and the Biquaternion Framework (simplified)">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="biquaternion-universe">Biquaternion Universe</h1>
+
+
+<h3 id="programme-motivation">Programme &amp; Motivation</h3>
+<p><a href="../articles_physics_simplified/introduction-to-the-biquaternion-universe_simplified.html">Introduction to the Biquaternion Universe (simplified)</a></p>
+<p><a href="../articles_physics_simplified/ai-physics-review_simplified.html">AI Physics Review (simplified)</a></p>
+<p><a href="../articles_physics_simplified/why-biquaternions_simplified.html">Why Biquaternions? (simplified)</a></p>
+<p><a href="../articles_physics_simplified/why-complexify-spacetime_simplified.html">Why Complexify Spacetime? (simplified)</a></p>
+<p><a href="../articles_physics_simplified/the-quantum-relativity-tension-and-the-biquaternion-framework_simplified.html">The Quantum–Relativity Tension and the Biquaternion Framework (simplified)</a></p>
+<p><a href="../articles_physics_simplified/quantum-physics-in-biquaternionic-form_simplified.html">Quantum Physics in Biquaternionic Form (simplified)</a></p>
+<p><a href="../articles_physics_simplified/relativity-in-biquaternionic-form_simplified.html">Relativity in Biquaternionic Form (simplified)</a></p>
+<p><a href="../articles_physics_simplified/the-biquaternion-universe-as-an-improvement-of-the-quaternionic-quantum-theory_simplified.html">The Biquaternion Universe as an Improvement of the Quaternionic Quantum Theory (simplified)</a></p>
+<p><a href="../articles_physics_simplified/a-brief-history-of-biquaternions-in-physics_simplified.html">A Brief History of Biquaternions in Physics (simplified)</a></p>
+<h3 id="structural-algebraic-results">Structural &amp; Algebraic Results</h3>
+<p><a href="../articles_physics_simplified/the-unit-metric-in-the-biquaternion-universe_simplified.html">The Unit Metric in the Biquaternion Universe (simplified)</a></p>
+<p><a href="../articles_physics_simplified/the-temporal-dimension-why-the-temporal-unit-is-the-identity_simplified.html">The Temporal Dimension: Why the Temporal Unit Is the Identity (simplified)</a></p>
+<p><a href="../articles_physics_simplified/the-local-complex-structure-and-the-speed-of-light_simplified.html">The Local Complex Structure and the Speed of Light (simplified)</a></p>
+<h3 id="limits-cost-empirical-status">Limits, Cost &amp; Empirical Status</h3>
+<p><a href="../articles_physics_simplified/the-biquaternion-framework-and-the-canonical-commutation-relation-an-independent-axiom_simplified.html">The Biquaternion Framework and the Canonical Commutation Relation: An Independent Axiom (simplified)</a></p>
+<p><a href="../articles_physics_simplified/what-the-biquaternion-algebra-cannot-do-a-catalogue-of-algebraic-obstructions_simplified.html">What the Biquaternion Algebra Cannot Do: A Catalogue of Algebraic Obstructions (simplified)</a></p>
+<p><a href="../articles_physics_simplified/the-spectral-triple-obstruction-why-the-natural-candidate-fails_simplified.html">The Spectral-Triple Obstruction: Why the Natural Candidate Fails (simplified)</a></p>
+<p><a href="../articles_physics_simplified/the-computational-cost-of-biquaternion-arithmetic_simplified.html">The Computational Cost of Biquaternion Arithmetic (simplified)</a></p>
+<p><a href="../articles_physics_simplified/reading-an-extra-component-the-gursey-default-the-reversion-test-and-the-prior-art-warning_simplified.html">Reading an Extra Component: The Gürsey Default, the Reversion Test, and the Prior-Art Warning (simplified)</a></p>
+<p><a href="../articles_physics_simplified/what-would-count-as-a-test-the-four-conditions-and-the-barrier-of-empirical-equivalence_simplified.html">What Would Count as a Test: The Four Conditions and the Barrier of Empirical Equivalence (simplified)</a></p>
+<h3 id="conventions-notations">Conventions &amp; Notations</h3>
+<p><a href="../articles_physics_simplified/algebra-and-element-conventions_simplified.html">Algebra and Element Conventions (simplified)</a></p>
+<p><a href="../articles_physics_simplified/product-and-form-conventions_simplified.html">Product and Form Conventions (simplified)</a></p>
+<p><a href="../articles_physics_simplified/norm-and-pairing-conventions_simplified.html">Norm and Pairing Conventions (simplified)</a></p>
+<p><a href="../articles_physics_simplified/special-element-conventions_simplified.html">Special Element Conventions (simplified)</a></p>
+<p><a href="../articles_physics_simplified/frame-and-metric-conventions_simplified.html">Frame and Metric Conventions (simplified)</a></p>
+<p><a href="../articles_physics_simplified/matrix-representations-conventions_simplified.html">Matrix Representations Conventions (simplified)</a></p>
+<p><a href="../articles_physics_simplified/operator-and-calculus-conventions_simplified.html">Operator and Calculus Conventions (simplified)</a></p>
+<p><a href="../articles_physics_simplified/index-and-notation-conventions_simplified.html">Index and Notation Conventions (simplified)</a></p>
+<p><a href="../articles_physics_simplified/physics-units-and-the-original-planck-units_simplified.html">Physics Units and the Original Planck Units (simplified)</a></p>
+<p><a href="../articles_physics_simplified/common-elements-conventions_simplified.html">Common Elements Conventions (simplified)</a></p>
+<p><a href="../articles_physics_simplified/reserved-letters-conventions_simplified.html">Reserved Letters Conventions (simplified)</a></p>
+<p><a href="../articles_physics_simplified/conceptual-conventions_simplified.html">Conceptual Conventions (simplified)</a></p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Complex Numbers — Biquaternion Universe</title>
+  <meta name="description" content="The Group of Involutions and the Two Subspaces of the Complex Space">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="complex-numbers">Complex Numbers</h1>
+
+
+<h3 id="algebra">Algebra</h3>
+<h4 id="the-algebra-and-its-vector-spaces">The Algebra and Its Vector Spaces</h4>
+<p><a href="../articles_maths/the-complex-numbers.html">The Complex Numbers ($\mathbb{C}$)</a></p>
+<p><a href="../articles_maths/galois-theory-of-c-over-r.html">Galois Theory of ℂ/ℝ</a></p>
+<p><a href="../articles_maths/worked-examples-in-the-complex-algebra.html">Worked Examples in the Complex Algebra</a></p>
+<p><a href="../articles_maths/the-group-of-involutions-and-the-two-subspaces-of-the-complex-space.html">The Group of Involutions and the Two Subspaces of the Complex Space</a></p>
+<h4 id="the-products-and-the-classes">The Products and the Classes</h4>
+<p><a href="../articles_maths/complex-algebra.html">Complex Algebra</a></p>
+<p><a href="../articles_maths/the-two-products-of-the-complex-space.html">The Two Products of the Complex Space</a></p>
+<p><a href="../articles_maths/the-ternary-product-and-the-associator-of-the-complex-space.html">The Ternary Product and the Associator of the Complex Space</a></p>
+<p><a href="../articles_maths/the-classes-of-element-of-the-complex-algebra.html">The Classes of Element of the Complex Algebra</a></p>
+<p><a href="../articles_maths/the-specificities-of-the-complex-algebra.html">The Specificities of the Complex Algebra</a></p>
+<p><a href="../articles_maths/the-scalar-extension-of-the-complex-numbers-and-its-two-idempotents.html">The Scalar Extension of the Complex Numbers and Its Two Idempotents</a></p>
+<p><a href="../articles_maths/the-two-forms-and-the-two-algebraic-norms-of-the-complex-space.html">The Two Forms and the Two Algebraic Norms of the Complex Space</a></p>
+<p><a href="../articles_maths/the-positivity-and-the-ray-of-squares-of-the-complex-space.html">The Positivity and the Ray of Squares of the Complex Space</a></p>
+<h4 id="the-forms-and-the-modulus">The Forms and the Modulus</h4>
+<p><a href="../articles_maths/complex-norm-and-invertibility.html">Complex Norm and Invertibility</a></p>
+<h4 id="algebra-with-the-modulus">Algebra with the Modulus</h4>
+<p><a href="../articles_maths/modulus-unit-polar-decomposition-of-complex-numbers.html">Modulus–Unit Polar Decomposition of Complex Numbers</a></p>
+<p><a href="../articles_maths/rational-chart-polar-decomposition-of-complex-numbers.html">Rational-Chart Polar Decomposition of Complex Numbers</a></p>
+<h4 id="spectral-algebra-with-the-modulus">Spectral Algebra with the Modulus</h4>
+<p><a href="../articles_maths/spectral-regularity-and-degeneracy-in-the-complex-algebra.html">Spectral Regularity and Degeneracy in the Complex Algebra</a></p>
+<p><a href="../articles_maths/eigenvalue-decomposition-and-eigenbasis-of-a-complex-number.html">Eigenvalue Decomposition and Eigenbasis of a Complex Number</a></p>
+<p><a href="../articles_maths/relations-between-the-modulus-and-spectral-regularity-and-degeneracy.html">Relations between the Modulus and Spectral Regularity and Degeneracy</a></p>
+<p><a href="../articles_maths/the-three-sectors-of-the-complex-algebra.html">The Three Sectors of the Complex Algebra</a></p>
+<h4 id="element-representations">Element Representations</h4>
+<p><a href="../articles_maths/complex-linear-representations.html">Complex Linear Representations</a></p>
+<p><a href="../articles_maths/complex-two-component-element-representation.html">Complex Two-Component Element Representation</a></p>
+<h4 id="matrix-representations">Matrix Representations</h4>
+<p><a href="../articles_maths/m2r-cayley-representation.html">$M_2(\mathbb{R})$ Cayley Representation</a></p>
+<p><a href="../articles_maths/m2r-cayley-representation-operators.html">$M_2(\mathbb{R})$ Cayley Representation : Operators</a></p>
+<h4 id="the-modules">The Modules</h4>
+<p><a href="../articles_maths/the-hermitian-modules-and-the-unitary-witt-group-over-the-complex-algebra.html">The Hermitian Modules and the Unitary Witt Group over the Complex Algebra</a></p>
+<h4 id="operators">Operators</h4>
+<p><a href="../articles_maths/the-enveloping-operator-algebra-and-the-collapse-of-the-two-sided-action-on-the-complex-algebra.html">The Enveloping Operator Algebra and the Collapse of the Two-Sided Action on the Complex Algebra</a></p>
+<h3 id="topology">Topology</h3>
+<h4 id="topology-of-the-complex-numbers">Topology of the Complex Numbers</h4>
+<p><a href="../articles_maths/complex-topology.html">Complex Topology</a></p>
+<h4 id="metrics-of-the-complex-numbers">Metrics of the Complex Numbers</h4>
+<p><a href="../articles_maths/the-two-metrics-of-the-complex-numbers.html">The Two Metrics of the Complex Numbers</a></p>
+<h3 id="analysis">Analysis</h3>
+<h4 id="analysis-of-the-complex-numbers">Analysis of the Complex Numbers</h4>
+<p><a href="../articles_maths/complex-analysis.html">Complex Analysis</a></p>
+<p><a href="../articles_maths/several-complex-variables.html">Several Complex Variables</a></p>
+<p><a href="../articles_maths/complex-integration.html">Complex Integration</a></p>
+<p><a href="../articles_maths/complex-special-functions.html">Complex Special Functions</a></p>
+<p><a href="../articles_maths/complex-harmonic-analysis.html">Complex Harmonic Analysis</a></p>
+<p><a href="../articles_maths/complex-exponential-and-lie-group-structure.html">Complex Exponential and Lie Group Structure</a></p>
+<h4 id="polar-decomposition-of-complex-numbers">Polar Decomposition of Complex Numbers</h4>
+<p><a href="../articles_maths/polar-decomposition-of-complex-numbers.html">Polar Decomposition of Complex Numbers</a></p>
+<h3 id="geometry">Geometry</h3>
+<p><a href="../articles_maths/rotations-and-reflections-in-the-complex-plane.html">Rotations and Reflections in the Complex Plane</a></p>
+<p><a href="../articles_maths/complex-automorphisms-and-derivations.html">Complex Automorphisms and Derivations</a></p>
+<p><a href="../articles_maths/the-versors-and-the-orthogonal-group-of-the-complex-numbers.html">The Versors and the Orthogonal Group of the Complex Numbers</a></p>
+<h4 id="fractal-geometry">Fractal Geometry</h4>
+<p><a href="../articles_maths/the-julia-sets-of-a-complex-polynomial.html">The Julia Sets of a Complex Polynomial</a></p>
+<p><a href="../articles_maths/the-mandelbrot-set-and-the-quadratic-family.html">The Mandelbrot Set and the Quadratic Family</a></p>
+<p><a href="../articles_maths/the-fatou-components-and-the-classification-of-the-dynamics.html">The Fatou Components and the Classification of the Dynamics</a></p>
+<p><a href="../articles_maths/the-escape-radius-and-the-greens-function.html">The Escape Radius and the Green's Function</a></p>
+<p><a href="../articles_maths/the-hausdorff-dimension-of-the-julia-sets.html">The Hausdorff Dimension of the Julia Sets</a></p>
+<p><a href="../articles_maths/iterated-function-systems-in-the-complex-plane.html">Iterated Function Systems in the Complex Plane</a></p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

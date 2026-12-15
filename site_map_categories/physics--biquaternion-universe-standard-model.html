@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Biquaternion Universe Standard Model — Biquaternion Universe</title>
+  <meta name="description" content="The Centraliser, the Complement, and the Index: Dimension Falls at a Breaking, Rank Rises at an Arrival">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="biquaternion-universe-standard-model">Biquaternion Universe Standard Model</h1>
+
+
+<h3 id="origin-of-the-model">Origin of the Model</h3>
+<h4 id="the-restructuring-of-the-vacuum">The Restructuring of the Vacuum</h4>
+<p><a href="../articles_physics/the-centraliser-the-complement-and-the-index-dimension-and-rank.html">The Centraliser, the Complement, and the Index: Dimension Falls at a Breaking, Rank Rises at an Arrival</a></p>
+<p><a href="../articles_physics/the-symmetric-diagonal-frame-of-the-fifteen.html">The Symmetric Diagonal Frame of the Fifteen: Rank Three, and the Fourth Line the Eight Lacks</a></p>
+<p><a href="../articles_physics/the-restructuring-of-the-primordial-model-and-the-mass-of-the-six-leptoquarks.html">The Restructuring of the Primordial Model: $\mathrm{SU}(4)\to\mathrm{SU}(3)_c\times\mathrm{U}(1)_{B-L}$ and the Mass of the Six Leptoquarks</a></p>
+<p><a href="../articles_physics/the-scalar-content-one-matrix-and-ten-survivors.html">The Scalar Content: One Matrix, Sixteen Components, Six Eaten and Ten Survivors</a></p>
+<p><a href="../articles_physics/the-charge-theorem-the-sextet-cannot-be-recomposed-into-the-weak-pair.html">The Charge Theorem: The Sextet Cannot Be Recomposed Into the Weak Pair</a></p>
+<p><a href="../articles_physics/charge-quantisation-from-the-fourth-line-one-trace-one-third.html">Charge Quantisation from the Fourth Line: One Trace, One Third</a></p>
+<p><a href="../articles_physics/six-leptoquarks-above-m-c-quantum-numbers-mass-and-the-bound.html">Six Leptoquarks Above $M_{\mathrm{VR}}$: Quantum Numbers, the Mass Ratio, and the Bound From $K_L\to\mu e$</a></p>
+<p><a href="../articles_physics/rank-five-from-three-the-weak-factors-as-a-condensate-index.html">Rank Five From Three: The Weak Factors as a Condensate Index, and Two Theorems Against the Composite Route</a></p>
+<p><a href="../articles_physics/the-rank-five-stage-the-left-right-group-at-m-vr-its-zero-width-and-the-scalar-census-it-costs.html">The Rank-Five Stage: The Left–Right Group at $M_{\mathrm{VR}}$, Its Zero Width, and the Scalar Census It Costs</a></p>
+<p><a href="../articles_physics/matching-at-m-c.html">Matching at $M_{\mathrm{VR}}$: Four Quantities Cross, and Every Mass Comes from the Vacuum That Made It</a></p>
+<h4 id="the-matching-and-the-ladder">The Matching and the Ladder</h4>
+<p><a href="../articles_physics/the-one-coupling-that-returns-the-standard-model.html">The One Coupling That Returns the Standard Model: One Equation, One Scale, One Content Statement</a></p>
+<p><a href="../articles_physics/gauge-groups-at-each-energy-interval-of-the-biquaternion-model.html">Gauge Groups at Each Energy Interval of the Biquaternion Model</a></p>
+<p><a href="../articles_physics/the-hierarchy-problem-and-naturalness.html">The Hierarchy Problem and Naturalness</a></p>
+<h3 id="fields-representations-and-admissible-terms">Fields, Representations and Admissible Terms</h3>
+<h4 id="the-strong-force">The Strong Force</h4>
+<h5 id="generalities">Generalities</h5>
+<p><a href="../articles_physics/the-symmetry-group-su3-of-the-strong-force.html">The Symmetry Group SU(3) of the Strong Force</a></p>
+<p><a href="../articles_physics/instantons-and-solitons-in-biquaternionic-form.html">Instantons and Solitons in Biquaternionic Form</a></p>
+<p><a href="../articles_physics/the-adhm-construction-and-biquaternion-instanton-data.html">The ADHM Construction and Biquaternion Instanton Data</a></p>
+<p><a href="../articles_physics/the-semiclassical-expansion-and-the-instanton-gas-in-biquaternionic-form.html">The Semiclassical Expansion and the Instanton Gas in Biquaternionic Form</a></p>
+<p><a href="../articles_physics/the-theta-parameter-and-strong-cp-in-biquaternionic-form.html">The Theta Parameter and Strong CP in Biquaternionic Form</a></p>
+<p><a href="../articles_physics/electric-magnetic-duality-and-the-modular-group-in-biquaternionic-form.html">Electric–Magnetic Duality and the Modular Group in Biquaternionic Form</a></p>
+<p><a href="../articles_physics/quantum-chromodynamics-as-the-residual-of-su4.html">Quantum Chromodynamics as the Residual of $\mathrm{SU}(4)$: The $\mathrm{SU}(3)$ Wall, Restated</a></p>
+<p><a href="../articles_physics/the-theta-vacuum-in-biquaternionic-form.html">The Theta Vacuum in Biquaternionic Form</a></p>
+<h5 id="spin-1-the-content">Spin 1: The Content</h5>
+<p><a href="../articles_physics/the-gluon-an-octet-outside-the-biquaternion-algebra.html">The Gluon: An Octet Outside the Biquaternion Algebra</a></p>
+<p><a href="../articles_physics/the-eight-axf-matrices-of-the-gluons-in-detail-every-matrix-every-gluon-its-entries-its-spectrum-and-its-fate.html">The Eight AXF Matrices of the Gluons in Detail: Every Matrix, Every Gluon, Its Entries, Its Spectrum and Its Fate</a></p>
+<p><a href="../articles_physics/the-three-lines-in-su3-a-coordinate-label-on-the-eight-not-a-charge.html">The Three Lines in $\mathrm{SU}(3)$: A Coordinate Label on the Eight, Not a Charge</a></p>
+<h5 id="spin-12-the-content">Spin 1/2: The Content</h5>
+<p><a href="../articles_physics/the-spin-charge-hilbert-space-and-the-su3-supermultiplets-in-biquaternionic-form.html">The Spin–Charge Hilbert Space and the SU(3) Supermultiplets in Biquaternionic Form</a></p>
+<p><a href="../articles_physics/su3-representations-and-the-gell-mann-okubo-mass-formula-in-biquaternionic-form.html">SU(3) Representations and the Gell-Mann–Okubo Mass Formula in Biquaternionic Form</a></p>
+<h5 id="focus-on-informational-aspects">Focus on informational aspects</h5>
+<p><a href="../articles_physics/confinement-and-the-loss-of-partonic-information-in-biquaternionic-form.html">Confinement and the Loss of Partonic Information in Biquaternionic Form</a></p>
+<h4 id="the-electroweak-force">The Electroweak Force</h4>
+<h5 id="generalities_1">Generalities</h5>
+<p><a href="../articles_physics/the-symmetry-group-su2l-times-u1y-of-the-electroweak-force.html">The Symmetry Group SU(2)_L × U(1)_Y of the Electroweak Force</a></p>
+<p><a href="../articles_physics/the-fourth-generator-the-abelian-factor-on-the-ladder.html">The Fourth Generator: The Abelian Factor on the Ladder, and Why the Chain Is Not Broken</a></p>
+<p><a href="../articles_physics/the-electroweak-symmetry-group-and-the-hypercharge-assignment.html">The Electroweak Symmetry Group and the Hypercharge Assignment: The Group and the Derived $Y$</a></p>
+<p><a href="../articles_physics/the-weinberg-angle-and-the-three-neutral-states.html">The Weinberg Angle and the Three Neutral States: One Mixture, Three Denominators</a></p>
+<p><a href="../articles_physics/the-electroweak-pair-in-the-biquaternion-framework-the-quotient-and-the-parity-lock.html">The Electroweak Pair in the Biquaternion Framework: The Quotient and the Parity Lock</a></p>
+<p><a href="../articles_physics/su2l-times-su2r-two-sides-six-generators-one-group.html">$\mathrm{SU}(2)_L\times\mathrm{SU}(2)_R$: Two Sides, Six Generators, One Group</a></p>
+<p><a href="../articles_physics/electroweak-theory-in-the-biquaternion-framework-the-u2-reach-and-the-chiral-wall.html">Electroweak Theory in the Biquaternion Framework: The U(2) Reach and the Chiral Wall</a></p>
+<p><a href="../articles_physics/the-extension-of-the-central-phase-the-centre-bounds-the-symmetry-group.html">The Extension of the Central Phase: The Centre Bounds the Symmetry Group</a></p>
+<p><a href="../articles_physics/representation-is-a-function-of-spin.html">Representation Is a Function of Spin</a></p>
+<p><a href="../articles_physics/the-connection-carrier-of-the-material-sector-why-the-action-is-one-sided.html">The Connection Carrier of the Material Sector: Why the Action Is One-Sided</a></p>
+<p><a href="../articles_physics/electroweak-precision-observables-the-oblique-parameters-s-t-u.html">Electroweak Precision Observables: the Oblique Parameters $S$, $T$, $U$</a></p>
+<p><a href="../articles_physics/custodial-symmetry-and-the-rho-parameter.html">Custodial Symmetry and the Rho Parameter: From Accidental to Local</a></p>
+<h5 id="spin-1-the-content_1">Spin 1: The Content</h5>
+<p><a href="../articles_physics/fixing-the-representative-in-the-electroweak-theory-r-xi-conditions-ghosts-and-the-goldstone-equivalence-theorem.html">Fixing the Representative in the Electroweak Theory: $R_\xi$ Conditions, Ghosts and the Goldstone Equivalence Theorem</a></p>
+<p><a href="../articles_physics/the-weak-sector-below-m-c-three-neutrals-of-rank-two-a-charged-pair-and-rho-equals-one.html">The Weak Sector Below $M_{\mathrm{VR}}$: Three Neutrals of Rank Two, a Charged Pair, and $\rho=1$ at Tree Level</a></p>
+<h5 id="spin-12-the-content_1">Spin 1/2: The Content</h5>
+<p><a href="../articles_physics/the-chirality-of-a-rotor-in-biquaternionic-form.html">The Chirality of a Rotor in Biquaternionic Form</a></p>
+<p><a href="../articles_physics/chiral-fermions-in-the-biquaternion-framework.html">Chiral Fermions in the Biquaternion Framework</a></p>
+<p><a href="../articles_physics/the-neutrino-and-majorana-fermions-in-biquaternionic-form.html">The Neutrino and Majorana Fermions in Biquaternionic Form</a></p>
+<h5 id="focus-on-informational-aspects_1">Focus on informational aspects</h5>
+<p><a href="../articles_physics/the-higgs-mechanism-as-an-erasure-of-information-in-biquaternionic-form.html">The Higgs Mechanism as an Erasure of Information in Biquaternionic Form</a></p>
+<h4 id="the-boundary-and-the-register">The Boundary and the Register</h4>
+<p><a href="../articles_physics/the-data-boundary.html">The Data Boundary: Two Claims, Sixteen Measured Strengths, and a Deletion Test</a></p>
+<p><a href="../articles_physics/the-standard-model-content-quantum-numbers-and-the-nineteen-parameters.html">The Standard Model: Content, Quantum Numbers and the Nineteen Parameters</a></p>
+<h4 id="the-census">The Census</h4>
+<p><a href="../articles_physics/the-census-rule-dimension-four-residual-invariance-and-one-canonical-term-per-field.html">The Census Rule: Dimension Four, Residual Invariance, and One Canonical Term per Field</a></p>
+<p><a href="../articles_physics/the-completeness-of-the-list-why-no-other-dimension-four-piece-exists.html">The Completeness of the List: Why No Other Dimension-Four Piece Exists</a></p>
+<p><a href="../articles_physics/the-broken-phase-content-twelve-gauge-fields-one-scalar-twelve-species-in-twenty-four-fields.html">The Broken-Phase Content: Twelve Gauge Fields, One Scalar, Twelve Species in Twenty-Four Fields</a></p>
+<p><a href="../articles_physics/the-coefficients-the-list-carries-eighteen-constants-and-the-one-that-multiplies-no-piece.html">The Coefficients the List Carries: Eighteen Constants and the One That Multiplies No Piece</a></p>
+<p><a href="../articles_physics/nineteen-and-nineteen-the-parameter-count-before-and-after-the-rotation.html">Nineteen and Nineteen: The Parameter Count Before and After the Rotation</a></p>
+<p><a href="../articles_physics/the-unitary-gauge-image-the-lineage-of-every-piece-and-where-the-three-goldstones-went.html">The Unitary-Gauge Image: The Lineage of Every Piece and Where the Three Goldstones Went</a></p>
+<h4 id="the-inherited-content">The Inherited Content</h4>
+<p><a href="../articles_physics/the-quantum-numbers-below-the-restructuring-the-strong-group-b-l-weak-isospin-and-the-electric-charge.html">The Quantum Numbers Below the Restructuring: The Strong Group, $B-L$, Weak Isospin and the Electric Charge</a></p>
+<p><a href="../articles_physics/the-algebras-of-the-two-sectors-the-strong-group-on-three-dimensions-weak-isospin-on-two-the-photon-on-one.html">The Algebras of the Two Sectors: The Strong Group on Three Dimensions, Weak Isospin on Two, the Photon on One</a></p>
+<h4 id="discrete-symmetries-and-the-real-structure">Discrete Symmetries and the Real Structure</h4>
+<p><a href="../articles_physics/addition-of-angular-momenta-and-clebsch-gordan-coefficients-in-biquaternionic-form.html">Addition of Angular Momenta and Clebsch–Gordan Coefficients in Biquaternionic Form</a></p>
+<p><a href="../articles_physics/the-wigner-eckart-theorem-and-tensor-operators-in-biquaternionic-form.html">The Wigner–Eckart Theorem and Tensor Operators in Biquaternionic Form</a></p>
+<p><a href="../articles_physics/the-jordan-wigner-transformation-in-biquaternionic-form.html">The Jordan–Wigner Transformation in Biquaternionic Form</a></p>
+<h3 id="the-density-and-the-action-from-the-force">The Density and the Action from the Force</h3>
+<h4 id="the-vacuum-and-the-mass-matrix">The Vacuum and the Mass Matrix</h4>
+<p><a href="../articles_physics/the-broken-vacuum-the-matrix-direction-id-the-negative-minimum-and-the-classical-source.html">The Broken Vacuum: The Matrix Direction $iD$, the Negative Minimum and the Classical Source</a></p>
+<p><a href="../articles_physics/the-mass-matrix-of-the-fifteen-connections.html">The Mass Matrix of the Fifteen Connections: A Nine-Dimensional Kernel and Six Leptoquarks at $32v^{2}$</a></p>
+<h4 id="the-free-parts">The Free Parts</h4>
+<p><a href="../articles_physics/the-four-field-strengths-one-kinetic-piece-per-gauge-field.html">The Four Field Strengths: One Kinetic Piece per Gauge Field</a></p>
+<p><a href="../articles_physics/the-gauge-self-interactions-two-triple-vertices-and-four-quartic-vertices.html">The Gauge Self-Interactions: Two Triple Vertices and Four Quartic Vertices Inside Four Field Strengths</a></p>
+<p><a href="../articles_physics/the-two-vector-masses-proca-as-the-representative-of-the-condensate.html">The Two Vector Masses: Proca as the Representative of the Condensate</a></p>
+<p><a href="../articles_physics/the-twelve-fermion-kinetic-pieces-nine-massive-species-three-neutrinos-and-their-currents.html">The Twelve Fermion Kinetic Pieces: Nine Massive Species, Three Neutrinos and Their Currents</a></p>
+<p><a href="../articles_physics/the-nine-dirac-masses-and-the-tenth-the-minimal-model-omits.html">The Nine Dirac Masses and the Tenth the Minimal Model Omits</a></p>
+<p><a href="../articles_physics/the-higgs-kinetic-and-mass-pieces-and-the-tadpole-condition-that-fixes-v.html">The Higgs Kinetic and Mass Pieces, and the Tadpole Condition That Fixes $v$</a></p>
+<h4 id="the-pieces-the-covariant-derivative-produces">The Pieces the Covariant Derivative Produces</h4>
+<p><a href="../articles_physics/the-replacement-of-the-derivative-five-blocks-and-nothing-else.html">The Replacement $\partial\to D$: Five Blocks and Nothing Else</a></p>
+<p><a href="../articles_physics/the-qcd-piece-eight-generators-three-colours-one-coupling.html">The QCD Piece: Eight Generators, Three Colours, One Coupling</a></p>
+<p><a href="../articles_physics/the-qed-piece-one-charge-matrix-and-the-charge-table-it-fixes.html">The QED Piece: One Charge Matrix and the Charge Table It Fixes</a></p>
+<p><a href="../articles_physics/the-charged-current-piece-two-terms-one-ckm-matrix-one-purely-left-vertex.html">The Charged-Current Piece: Two Terms, One CKM Matrix, One Purely Left Vertex</a></p>
+<p><a href="../articles_physics/the-neutral-current-piece-two-coefficient-tables-and-the-two-zeros-that-are-not-the-same.html">The Neutral-Current Piece: Two Coefficient Tables and the Two Zeros That Are Not the Same</a></p>
+<p><a href="../articles_physics/the-connection-below-the-restructuring.html">The Connection Below the Restructuring: Three Pieces, Three Couplings, and One Relation from Orthogonality</a></p>
+<h4 id="the-scalar-sector">The Scalar Sector</h4>
+<p><a href="../articles_physics/the-hvv-pieces-two-mass-term-normalisations-two-couplings-and-the-photon-that-does-not-appear.html">The $hVV$ Pieces: Two Mass-Term Normalisations, Two Couplings, and the Photon That Does Not Appear</a></p>
+<p><a href="../articles_physics/the-higgs-self-pieces-two-couplings-and-one-quartic.html">The Higgs Self-Pieces: Two Couplings and One Quartic</a></p>
+<h4 id="the-yukawa-block">The Yukawa Block</h4>
+<p><a href="../articles_physics/the-hff-pieces-nine-couplings-fixed-by-nine-masses.html">The $h\bar ff$ Pieces: Nine Couplings Fixed by Nine Masses</a></p>
+<h4 id="the-complete-lagrangian-density">The Complete Lagrangian Density</h4>
+<p><a href="../articles_physics/the-complete-lagrangian-density-of-the-standard-model.html">The Complete Lagrangian Density of the Standard Model</a></p>
+<h4 id="the-complete-action">The Complete Action</h4>
+<p><a href="../articles_physics/the-complete-action-of-the-standard-model-the-integral-of-the-density.html">The Complete Action of the Standard Model: The Integral of the Density</a></p>
+<p><a href="../articles_physics/the-lagrangian-and-the-central-scalar-field.html">The Lagrangian and the Central Scalar Field</a></p>
+<h3 id="the-field-equation">The Field Equation</h3>
+<p><a href="../articles_physics/the-field-equations-of-the-standard-model-yang-mills-dirac-and-klein-gordon-on-its-own-fields.html">The Field Equations of the Standard Model: Yang–Mills, Dirac and Klein–Gordon on Its Own Fields</a></p>
+<h3 id="the-solutions">The Solutions</h3>
+<h4 id="the-strong-force-the-solutions">The Strong Force: The Solutions</h4>
+<p><a href="../articles_physics/the-nonlinear-sigma-model-in-biquaternionic-form.html">The Nonlinear Sigma Model in Biquaternionic Form</a></p>
+<p><a href="../articles_physics/the-skyrme-model-and-the-topological-baryon-in-biquaternionic-form.html">The Skyrme Model and the Topological Baryon in Biquaternionic Form</a></p>
+<p><a href="../articles_physics/the-axion-and-the-peccei-quinn-mechanism-in-biquaternionic-form.html">The Axion and the Peccei–Quinn Mechanism in Biquaternionic Form</a></p>
+<h4 id="the-electroweak-force-the-solutions">The Electroweak Force: The Solutions</h4>
+<p><a href="../articles_physics/the-w-and-z-bosons-in-biquaternionic-form.html">The $W$, $Z$ and $W_R$ Bosons in Biquaternionic Form</a></p>
+<p><a href="../articles_physics/the-stueckelberg-mechanism-in-biquaternionic-form.html">The Stueckelberg Mechanism in Biquaternionic Form</a></p>
+<p><a href="../articles_physics/the-majorana-equation-in-biquaternionic-form.html">The Majorana Equation in Biquaternionic Form</a></p>
+<p><a href="../articles_physics/the-higgs-mechanism-in-biquaternionic-form.html">The Higgs Mechanism in Biquaternionic Form</a></p>
+<p><a href="../articles_physics/electroweak-symmetry-breaking-the-doublet-the-potential-and-the-vector-boson-masses.html">Electroweak Symmetry Breaking: the Doublet, the Potential and the Vector-Boson Masses</a></p>
+<p><a href="../articles_physics/goldstones-theorem-in-biquaternionic-form.html">Goldstone's Theorem in Biquaternionic Form</a></p>
+<h3 id="the-applications">The Applications</h3>
+<h3 id="the-force-on-a-trajectory-from-the-guidance-equation">The Force on a Trajectory from the Guidance Equation</h3>
+<p><a href="../articles_physics/the-strong-force-on-a-trajectory-the-chromatic-wong-equation-and-the-precession-of-colour.html">The Strong Force on a Trajectory: The Chromatic Wong Equation and the Precession of Colour</a></p>
+<p><a href="../articles_physics/the-weak-force-in-biquaternionic-form.html">The Weak Force in Biquaternionic Form</a></p>
+<h3 id="the-promotion">The Promotion</h3>
+<h4 id="the-bracket">The Bracket</h4>
+<h4 id="the-postulate-and-the-ledger">The Postulate and the Ledger</h4>
+<h4 id="the-generating-functional">The Generating Functional</h4>
+<p><a href="../articles_physics/the-generating-functional-of-the-standard-model-sources-fixing-the-ghosts-and-the-angle.html">The Generating Functional of the Standard Model: Sources, Fixing, the Ghosts and the Angle</a></p>
+<h3 id="the-chain">The Chain</h3>
+<h4 id="the-connected-functional">The Connected Functional</h4>
+<p><a href="../articles_physics/the-connected-functional-of-the-standard-model-the-propagator-table-and-the-tree-level-amplitude.html">The Connected Functional of the Standard Model: The Propagator Table and the Tree-Level Amplitude</a></p>
+<h3 id="the-diagram-and-the-cross-section">The Diagram and the Cross Section</h3>
+<h4 id="the-quantum-apparatus">The Quantum Apparatus</h4>
+<p><a href="../articles_physics/the-yang-mills-path-integral-and-the-faddeev-popov-procedure-in-biquaternionic-form.html">The Yang–Mills Path Integral and the Faddeev–Popov Procedure in Biquaternionic Form</a></p>
+<p><a href="../articles_physics/lattice-connection-theory-and-the-biquaternion-path-integral.html">Lattice Connection Theory and the Biquaternion Path Integral</a></p>
+<p><a href="../articles_physics/continuum-yang-mills-without-a-measure-correlations-reconstruction-and-the-subsequential-limit.html">Continuum Yang–Mills Without a Measure: Correlation Functions, Reconstruction, and the Subsequential Limit</a></p>
+<p><a href="../articles_physics/wilson-loops-in-biquaternionic-form.html">Wilson Loops in Biquaternionic Form</a></p>
+<p><a href="../articles_physics/the-quantum-apparatus-of-the-electroweak-particular-cases-five-propagators-four-ghost-pairs-and-one-parameter.html">The Quantum Apparatus of the Electroweak Particular Cases: Five Propagators, Four Ghost Pairs and One Parameter</a></p>
+<h4 id="the-process-and-flavour-applications">The Process and Flavour Applications</h4>
+<p><a href="../articles_physics/the-parton-model-and-deep-inelastic-scattering.html">The Parton Model and Deep Inelastic Scattering</a></p>
+<p><a href="../articles_physics/jets-the-qcd-cross-section-and-the-infrared-structure.html">Jets, the QCD Cross Section and the Infrared Structure</a></p>
+<p><a href="../articles_physics/the-chiral-condensate-and-dynamical-symmetry-breaking-in-biquaternionic-form.html">The Chiral Condensate and Dynamical Symmetry Breaking in Biquaternionic Form</a></p>
+<p><a href="../articles_physics/the-neutron-in-biquaternionic-form.html">The Neutron in Biquaternionic Form</a></p>
+<p><a href="../articles_physics/the-electron-in-biquaternionic-form.html">The Electron in Biquaternionic Form</a></p>
+<p><a href="../articles_physics/the-electron-clock-as-a-literal-object.html">The Electron Clock as a Literal Object: What the Path Supplies and What It Cannot</a></p>
+<p><a href="../articles_physics/the-dirac-equation-what-the-algebra-supplies-and-what-it-imports.html">The Dirac Equation: What the Algebra Supplies and What It Imports</a></p>
+<p><a href="../articles_physics/hadron-structure-from-qcd-the-bound-state-problem.html">Hadron Structure from QCD: the Bound-State Problem</a></p>
+<p><a href="../articles_physics/the-proton-in-biquaternionic-form.html">The Proton in Biquaternionic Form</a></p>
+<p><a href="../articles_physics/the-seesaw-mechanism-and-majorana-mass-in-biquaternionic-form.html">The Seesaw Mechanism and Majorana Mass in Biquaternionic Form</a></p>
+<p><a href="../articles_physics/the-electric-dipole-moment-and-the-biquaternion-anti-hermitian-structure.html">The Electric Dipole Moment and the Biquaternion Anti-Hermitian Structure</a></p>
+<p><a href="../articles_physics/the-ckm-matrix-and-cp-violation-in-biquaternionic-form.html">The CKM Matrix and CP Violation in Biquaternionic Form</a></p>
+<p><a href="../articles_physics/the-pmns-matrix-and-lepton-mixing.html">The PMNS Matrix and Lepton Mixing</a></p>
+<p><a href="../articles_physics/meson-mixing-rare-decays-and-the-unitarity-triangle-as-a-closure-test.html">Meson Mixing, Rare Decays and the Unitarity Triangle as a Closure Test</a></p>
+<h3 id="the-regulator-and-the-subtraction">The Regulator and the Subtraction</h3>
+<h4 id="the-subtraction">The Subtraction</h4>
+<p><a href="../articles_physics/the-subtraction-and-the-nineteen-parameters-what-the-counterterms-do-not-add.html">The Subtraction and the Nineteen Parameters: What the Counterterms Do Not Add</a></p>
+<h3 id="the-one-loop-coefficient">The One-Loop Coefficient</h3>
+<h4 id="the-coefficient">The Coefficient</h4>
+<p><a href="../articles_physics/asymptotic-freedom-and-the-running-of-the-strong-coupling.html">Asymptotic Freedom and the Running of the Strong Coupling: One Coefficient, One Line, One Scale</a></p>
+<h3 id="what-the-coefficient-is-for">What the Coefficient Is For</h3>
+<p><a href="../articles_physics/the-coefficient-at-work-the-strong-running-the-landau-pole-and-the-content-meter.html">The Coefficient at Work: The Strong Running, the Landau Pole and the Content Meter</a></p>
+<p><a href="../articles_physics/the-landau-pole-triviality-and-vacuum-stability.html">The Landau Pole, Triviality and Vacuum Stability</a></p>
+<h3 id="the-effective-theory">The Effective Theory</h3>
+<h4 id="the-effective-action">The Effective Action</h4>
+<p><a href="../articles_physics/the-effective-action-of-the-standard-model-1pi-the-smeft-tower-and-the-quantum-equation-of-motion.html">The Effective Action of the Standard Model: 1PI, the SMEFT Tower and the Quantum Equation of Motion</a></p>
+<h4 id="the-effective-potential">The Effective Potential</h4>
+<p><a href="../articles_physics/the-effective-potential-and-the-coleman-weinberg-mechanism-in-biquaternionic-form.html">The Effective Potential and the Coleman–Weinberg Mechanism in Biquaternionic Form</a></p>
+<h4 id="the-boundary-of-the-list">The Boundary of the List</h4>
+<p><a href="../articles_physics/the-loop-induced-pieces-the-tree-level-census-omits.html">The Loop-Induced Pieces the Tree-Level Census Omits: $h\gamma\gamma$, $hgg$, $hZ\gamma$</a></p>
+<p><a href="../articles_physics/what-the-list-omits-ghosts-the-theta-term-neutrino-mass-and-gravity.html">What the List Omits: Ghosts, the Theta Term, Neutrino Mass and Gravity</a></p>
+<p><a href="../articles_physics/three-gaps-in-the-standard-model.html">Three Gaps in the Standard Model: Dark Matter, Baryogenesis and the Sphaleron</a></p>
+<h4 id="the-matching-and-the-decoupling">The Matching and the Decoupling</h4>
+<p><a href="../articles_physics/the-threshold-scales.html">The Threshold Scales: One Restructuring, the Bound from $K_L\to\mu e$, and Four Routes to a Value</a></p>
+<p><a href="../articles_physics/the-heavy-sector-below-its-threshold-decoupling-matching-and-the-one-loop.html">The Heavy Sector Below Its Threshold: Decoupling, Matching, and the One Loop</a></p>
+<h3 id="the-gauge-promotion-the-anomaly-and-the-axioms">The Gauge Promotion, the Anomaly and the Axioms</h3>
+<h4 id="the-nielsen-identity">The Nielsen Identity</h4>
+<p><a href="../articles_physics/the-nielsen-identity-and-the-gauge-dependence-of-the-effective-action-of-the-standard-model.html">The Nielsen Identity and the Gauge Dependence of the Effective Action of the Standard Model</a></p>
+<h4 id="the-anomaly">The Anomaly</h4>
+<p><a href="../articles_physics/anomalies-and-anomaly-cancellation.html">Anomalies and Anomaly Cancellation: Four Conditions Become None</a></p>
+<p><a href="../articles_physics/the-fujikawa-method-and-the-path-integral-anomaly-in-biquaternionic-form.html">The Fujikawa Method and the Path-Integral Anomaly in Biquaternionic Form</a></p>
+<h3 id="from-the-element-to-the-fluid-equations">From the Element to the Fluid Equations</h3>
+<h4 id="the-strong-force-the-fluid">The Strong Force: The Fluid</h4>
+<p><a href="../articles_physics/the-su3-block-fluid-of-the-chiral-condensate-three-densities-eight-vorticities-and-six-constraints.html">The $\mathrm{SU}(3)$ Block Fluid of the Chiral Condensate: Three Densities, Eight Vorticities and Six Constraints</a></p>
+<h4 id="the-electroweak-force-the-fluid">The Electroweak Force: The Fluid</h4>
+<p><a href="../articles_physics/the-electroweak-fluid-of-the-scalar-doublet-one-modulus-three-goldstone-directions-and-four-vorticities.html">The Electroweak Fluid of the Scalar Doublet: One Modulus, Three Goldstone Directions and Four Vorticities</a></p>
+<h3 id="from-the-fluid-equations-to-the-thermodynamic-equations">From the Fluid Equations to the Thermodynamic Equations</h3>
+<h4 id="the-strong-force-the-thermodynamics">The Strong Force: The Thermodynamics</h4>
+<p><a href="../articles_physics/the-strong-sector-thermodynamics-the-block-chart-the-trace-anomaly-and-the-free-energy-that-waits.html">The Strong Sector's Thermodynamics: The Block Chart, the Trace Anomaly and the Free Energy That Waits</a></p>
+<h4 id="the-electroweak-force-the-thermodynamics">The Electroweak Force: The Thermodynamics</h4>
+<p><a href="../articles_physics/the-electroweak-sector-thermodynamics-the-doublet-chart-the-two-charges-and-the-free-energy-the-sector-does-not-write.html">The Electroweak Sector's Thermodynamics: The Doublet Chart, the Two Charges and the Free Energy the Sector Does Not Write</a></p>
+<h3 id="the-informational-sector-multi-qubit-composition-entanglement-and-entropy">The Informational Sector: Multi-Qubit Composition, Entanglement and Entropy</h3>
+<h3 id="neighbouring-objects-deformations-and-branches-not-taken">Neighbouring Objects, Deformations and Branches Not Taken</h3>
+<h4 id="neighbouring-objects">Neighbouring Objects</h4>
+<h4 id="deformations-speculative-sectors-and-external-programmes">Deformations, Speculative Sectors and External Programmes</h4>
+<h4 id="branches-not-taken">Branches Not Taken</h4>
+<h3 id="the-particular-cases">The Particular Cases</h3>
+<p><a href="../articles_physics/the-particular-cases-in-the-primordial-phase-and-what-the-standard-model-adds.html">The Particular Cases in the Primordial Phase, and What the Standard Model Adds</a></p>
+<p><a href="../articles_physics/the-de-gauging-nineteen-parameters-to-ten-and-the-free-layer-as-a-particular-case.html">De-Gauging: Nineteen Parameters to Ten, and the Free Layer as a Particular Case</a></p>
+<p><a href="../articles_physics/the-electromagnetic-projection-nineteen-parameters-to-ten-and-why-no-coupling-limit-reaches-the-photon.html">The Electromagnetic Projection: Nineteen Parameters to Ten, and Why No Coupling Limit Reaches the Photon</a></p>
+<h4 id="the-strong-force-the-action">The Strong Force: The Action</h4>
+<p><a href="../articles_physics/the-lagrangian-and-quantum-chromodynamics-the-triplet-the-octet-and-the-feynman-rules.html">The Lagrangian and Quantum Chromodynamics: The Triplet, the Octet and the Feynman Rules</a></p>
+<p><a href="../articles_physics/the-lagrangian-and-the-nonlinear-sigma-model.html">The Lagrangian and the Nonlinear Sigma Model</a></p>
+<p><a href="../articles_physics/the-chiral-theory-and-the-lagrangian-the-pion-and-the-decay-constant.html">The Chiral Theory and the Lagrangian: The Pion and the Decay Constant</a></p>
+<p><a href="../articles_physics/the-lagrangian-and-the-skyrme-model.html">The Lagrangian and the Skyrme Model</a></p>
+<p><a href="../articles_physics/the-lagrangian-and-the-axion.html">The Lagrangian and the Axion</a></p>
+<h4 id="the-electroweak-force-the-action">The Electroweak Force: The Action</h4>
+<p><a href="../articles_physics/the-lagrangian-and-the-w-and-z-bosons.html">The Lagrangian and the W and Z Bosons</a></p>
+<p><a href="../articles_physics/the-lagrangian-and-the-weak-force.html">The Lagrangian and the Weak Force</a></p>
+<p><a href="../articles_physics/the-lagrangian-and-the-stueckelberg-mechanism.html">The Lagrangian and the Stueckelberg Mechanism</a></p>
+<p><a href="../articles_physics/the-lagrangian-and-the-electroweak-theory.html">The Lagrangian and the Electroweak Theory</a></p>
+<p><a href="../articles_physics/the-lagrangian-and-the-higgs-field.html">The Lagrangian and the Higgs Field</a></p>
+<h3 id="approximations">Approximations</h3>
+<h4 id="the-classical-limit-_cls0">The classical limit: ε_cls→0</h4>
+<p><a href="../articles_physics/two-couplings-one-corner-alpha-s-over-pi-sets-every-mixed-budget.html">Two Couplings, One Corner: $\alpha_s/\pi$ Sets Every Mixed Budget</a></p>
+<p><a href="../articles_physics/the-corner-s-error-bar-is-its-best-measurement-a-e-equals-alpha-over-two-pi.html">The Corner's Error Bar Is Its Best Measurement: $a_e=\alpha/2\pi$ at $99.85\%$</a></p>
+<p><a href="../articles_physics/every-resonance-is-infinitely-narrow-the-width-the-corner-deletes.html">Every Resonance Is Infinitely Narrow: The Width the Corner Deletes</a></p>
+<p><a href="../articles_physics/relativistic-non-quantum-approximation-as-a-particular-case-of-the-smeft-lagrangian-the-loop-cut-alone-the-amplitude-that-varies-slowly-and-the-ledger-that-does-not-move.html">Relativistic Non Quantum Approximation as a Particular Case of the SMEFT Lagrangian: The Loop Cut Alone, the Amplitude That Varies Slowly, and the Ledger That Does Not Move</a></p>
+<p><a href="../articles_physics/relativistic-mechanics-from-the-dirac-wave.html">Relativistic Mechanics from the Dirac Wave: The Non-Quantum Limit in Biquaternionic Form</a></p>
+<p><a href="../articles_physics/the-null-four-momentum.html">The Null Four-Momentum: The Cone Derives $c$, the Mass Term Is Added</a></p>
+<p><a href="../articles_physics/the-non-quantum-limit-of-the-biquaternion-model.html">The Non-Quantum Limit of the Biquaternion Model</a></p>
+<p><a href="../articles_physics/the-quantum-apparatus-of-a-non-quantum-vector-field-the-greens-function-without-a-loop.html">The Quantum Apparatus of a Non-Quantum Vector Field: The Green's Function Without a Loop</a></p>
+<p><a href="../articles_physics/the-classical-spin-one-fluid-the-proca-current-the-stiff-equation-of-state-and-the-constraint.html">The Classical Spin-One Fluid: The Proca Current, the Stiff Equation of State and the Constraint</a></p>
+<p><a href="../articles_physics/the-classical-spin-one-thermodynamics-a-stress-without-a-state.html">The Classical Spin-One Thermodynamics: A Stress Without a State</a></p>
+<p><a href="../articles_physics/the-lagrangian-and-the-dirac-equation-in-the-non-quantum-limit.html">The Lagrangian and the Dirac Equation in the Non-Quantum Limit</a></p>
+<p><a href="../articles_physics/the-dirac-equation-in-the-non-quantum-limit.html">The Dirac Equation in the Non-Quantum Limit</a></p>
+<p><a href="../articles_physics/the-quantum-apparatus-of-a-non-quantum-spinor-a-classical-propagator-and-no-fermi-sea.html">The Quantum Apparatus of a Non-Quantum Spinor: A Classical Propagator and No Fermi Sea</a></p>
+<p><a href="../articles_physics/the-classical-spin-half-fluid-continuity-the-lorentz-force-and-the-bmt-spin-transport.html">The Classical Spin-Half Fluid: Continuity, the Lorentz Force and the BMT Spin Transport</a></p>
+<p><a href="../articles_physics/the-klein-gordon-equation-in-the-non-quantum-limit.html">The Klein–Gordon Equation in the Non-Quantum Limit</a></p>
+<p><a href="../articles_physics/the-quantum-apparatus-of-a-non-quantum-scalar-the-greens-function-of-irrotational-dust.html">The Quantum Apparatus of a Non-Quantum Scalar: The Green's Function of Irrotational Dust</a></p>
+<h4 id="the-non-relativistic-limit-vc0">The non-relativistic limit: v/c→0</h4>
+<p><a href="../articles_physics/the-corner-the-parameters-cannot-price-z-alpha-squared-is-hydrogen-s.html">The Corner the Parameters Cannot Price: $(Z\alpha)^2$ Is Hydrogen's, and Hydrogen Is Not in the Density</a></p>
+<p><a href="../articles_physics/the-threshold-at-three-point-three-four-times-ten-to-the-minus-twenty-three-the-corner-s-edge-is-a-particle-threshold.html">The Threshold at $3.34\times10^{-23}$: The Corner's Edge Is a Particle Threshold</a></p>
+<p><a href="../articles_physics/the-muon-at-gamma-equals-twenty-nine-point-three-one-coordinate-two-verdicts.html">The Muon at $\gamma=29.3$: One Coordinate, Two Verdicts</a></p>
+<p><a href="../articles_physics/spin-1-2-quantum-physics-in-biquaternionic-form.html">Spin-1/2 Quantum Physics in Biquaternionic Form</a></p>
+<p><a href="../articles_physics/exercise-spin-precession-in-a-magnetic-field.html">Exercise: Spin Precession in a Magnetic Field</a></p>
+<p><a href="../articles_physics/the-stern-gerlach-experiment-in-biquaternionic-form.html">The Stern–Gerlach Experiment in Biquaternionic Form</a></p>
+<p><a href="../articles_physics/magnetic-resonance-and-rabi-oscillations-in-biquaternionic-form.html">Magnetic Resonance and Rabi Oscillations in Biquaternionic Form</a></p>
+<p><a href="../articles_physics/spin-squeezing-and-the-tavis-cummings-model-in-biquaternionic-form.html">Spin Squeezing and the Tavis–Cummings Model in Biquaternionic Form</a></p>
+<p><a href="../articles_physics/squeezing-beyond-the-biquaternion-algebra.html">Squeezing Beyond the Biquaternion Algebra</a></p>
+<p><a href="../articles_physics/the-lagrangian-and-the-schrodinger-equation.html">The Lagrangian and the Schrödinger Equation</a></p>
+<p><a href="../articles_physics/the-schrodinger-equation-in-biquaternionic-form.html">The Schrödinger Equation in Biquaternionic Form</a></p>
+<p><a href="../articles_physics/the-schrodinger-equation-in-biquaternionic-polar-variables.html">The Schrödinger Equation in Biquaternionic Polar Variables</a></p>
+<p><a href="../articles_physics/the-fourier-transform-and-the-schrodinger-equation-in-biquaternionic-form.html">The Fourier Transform and the Schrödinger Equation in Biquaternionic Form</a></p>
+<p><a href="../articles_physics/the-path-integral-and-the-schrodinger-equation-in-biquaternionic-form.html">The Path Integral and the Schrödinger Equation in Biquaternionic Form</a></p>
+<p><a href="../articles_physics/the-free-particle-and-wave-packets-in-biquaternionic-form.html">The Free Particle and Wave Packets in Biquaternionic Form</a></p>
+<p><a href="../articles_physics/the-harmonic-oscillator-in-biquaternionic-form.html">The Harmonic Oscillator in Biquaternionic Form</a></p>
+<p><a href="../articles_physics/one-dimensional-scattering-in-biquaternionic-form.html">One-Dimensional Scattering in Biquaternionic Form</a></p>
+<p><a href="../articles_physics/the-unstable-state-and-the-complex-energy-pole-in-biquaternionic-form.html">The Unstable State and the Complex Energy Pole in Biquaternionic Form</a></p>
+<p><a href="../articles_physics/the-coulomb-path-integral-and-the-duru-kleinert-transformation-in-biquaternionic-form.html">The Coulomb Path Integral and the Duru–Kleinert Transformation in Biquaternionic Form</a></p>
+<p><a href="../articles_physics/the-lagrangian-and-the-pauli-equation.html">The Lagrangian and the Pauli Equation</a></p>
+<h4 id="the-composite-_cls0-then-v0">The composite: ε_cls→0 then v→0</h4>
+<p><a href="../articles_physics/the-term-nobody-adds-alpha-over-pi-times-z-alpha-squared-is-the-size-of-the-lamb-shift.html">The Term Nobody Adds: $\alpha/\pi\cdot(Z\alpha)^2=1.2\times10^{-7}$ Is the Size of the Lamb Shift</a></p>
+<p><a href="../articles_physics/two-second-order-forms-from-one-dirac-equation-where-the-half-comes-from.html">Two Second-Order Forms From One Dirac Equation: Where the Half Comes From</a></p>
+<p><a href="../articles_physics/nine-carriers-have-a-thomas-half-and-three-do-not-the-corner-that-needs-a-rest-frame.html">Nine Carriers Have a Thomas Half and Three Do Not: The Corner That Needs a Rest Frame</a></p>
+<p><a href="../articles_physics/non-relativistic-non-quantum-approximation-as-a-particular-case-of-the-smeft-lagrangian-the-double-cut-the-thomas-half-and-the-corner-everything-falls-into.html">Non Relativistic Non Quantum Approximation as a Particular Case of the SMEFT Lagrangian: The Double Cut, the Thomas Half, and the Corner Everything Falls Into</a></p>
+<p><a href="../articles_physics/the-schrodinger-equation-in-the-non-quantum-limit.html">The Schrödinger Equation in the Non-Quantum Limit</a></p>
+<p><a href="../articles_physics/the-non-quantum-limit-of-the-action-principle-and-the-lagrangian.html">The Non-Quantum Limit of the Action Principle and the Lagrangian</a></p>
+<p><a href="../articles_physics/similitudes-between-the-poisson-bracket-and-the-quantum-commutator.html">Similitudes Between the Poisson Bracket and the Quantum Commutator</a></p>
+<p><a href="../articles_physics/hannays-angles-and-the-classical-geometric-phase-in-biquaternionic-form.html">Hannay's Angles and the Classical Geometric Phase in Biquaternionic Form</a></p>
+<p><a href="../articles_physics/the-quantum-apparatus-of-a-classical-elastic-solid-normal-modes-without-quanta.html">The Quantum Apparatus of a Classical Elastic Solid: Normal Modes Without Quanta</a></p>
+<p><a href="../articles_physics/the-elastic-displacement-field-in-a-classical-solid-three-polarizations-at-two-speeds.html">The Elastic Displacement Field in a Classical Solid: Three Polarizations at Two Speeds</a></p>
+<p><a href="../articles_physics/the-galilean-vector-fluid-the-displacement-rate-as-a-velocity-the-strain-as-a-stress-and-the-two-speeds.html">The Galilean Vector Fluid: The Displacement Rate as a Velocity, the Strain as a Stress and the Two Speeds</a></p>
+<p><a href="../articles_physics/the-galilean-spin-one-thermodynamics-kinematics-that-enters-no-gibbs-relation.html">The Galilean Spin-One Thermodynamics: Kinematics That Enters No Gibbs Relation</a></p>
+<p><a href="../articles_physics/the-quantum-apparatus-of-a-classical-magnetic-moment-precession-without-a-path-integral.html">The Quantum Apparatus of a Classical Magnetic Moment: Precession Without a Path Integral</a></p>
+<p><a href="../articles_physics/larmor-precession-and-the-classical-magnetic-moment-in-biquaternionic-form.html">Larmor Precession and the Classical Magnetic Moment in Biquaternionic Form</a></p>
+<p><a href="../articles_physics/the-einstein-de-haas-and-barnett-effects-in-biquaternionic-form.html">The Einstein–de Haas and Barnett Effects in Biquaternionic Form</a></p>
+<p><a href="../articles_physics/the-galilean-spin-half-thermodynamics-the-intrinsic-moment-and-the-only-thermal-law-the-band-owns.html">The Galilean Spin-Half Thermodynamics: The Intrinsic Moment and the Only Thermal Law the Band Owns</a></p>
+<p><a href="../articles_physics/the-quantum-apparatus-of-classical-mechanics-the-action-without-an-amplitude.html">The Quantum Apparatus of Classical Mechanics: The Action Without an Amplitude</a></p>
+<p><a href="../articles_physics/the-classical-free-particle-and-inertial-frames-in-biquaternionic-form.html">The Classical Free Particle and Inertial Frames in Biquaternionic Form</a></p>
+<p><a href="../articles_physics/the-classical-harmonic-oscillator-and-the-two-sector-structure-in-biquaternionic-form.html">The Classical Harmonic Oscillator and the Two-Sector Structure in Biquaternionic Form</a></p>
+<p><a href="../articles_physics/the-central-scalar-limit-of-classical-mechanics-in-biquaternionic-form.html">The Central-Scalar Limit of Classical Mechanics in Biquaternionic Form</a></p>
+<p><a href="../articles_physics/central-forces-and-the-classical-kepler-problem-in-biquaternionic-form.html">Central Forces and the Classical Kepler Problem in Biquaternionic Form</a></p>
+<p><a href="../articles_physics/the-classical-coulomb-problem-and-its-hidden-so4-symmetry-in-biquaternionic-form.html">The Classical Coulomb Problem and Its Hidden SO(4) Symmetry in Biquaternionic Form</a></p>
+<p><a href="../articles_physics/the-foucault-pendulum-and-classical-holonomy-in-biquaternionic-form.html">The Foucault Pendulum and Classical Holonomy in Biquaternionic Form</a></p>
+<h4 id="the-short-wavelength-limit-_ad0">The short-wavelength limit: ε_ad→0</h4>
+<p><a href="../articles_physics/z-alpha-is-two-things-at-once-curvature-and-velocity-equal-only-in-a-coulomb-problem.html">$Z\alpha$ Is Two Things at Once: Curvature and Velocity, Equal Only in a Coulomb Problem</a></p>
+<p><a href="../articles_physics/the-eikonal-of-four-carriers-one-phase-and-three-transport-rules.html">The Eikonal of Four Carriers: One Phase and Three Transport Rules</a></p>
+<p><a href="../articles_physics/the-fringe-spacing-is-epsilon-read-on-a-bench-lambda-l-over-d-and-the-corner-s-edge.html">The Fringe Spacing Is $\varepsilon_{\mathrm{ad}}$ Read on a Bench: $\lambda L/d$ and the Corner's Edge</a></p>
+<p><a href="../articles_physics/bohr-sommerfeld-survives-twice-the-two-actions-whose-expansion-terminates.html">Bohr–Sommerfeld Survives Twice: The Two Actions Whose Expansion Terminates</a></p>
+<h4 id="the-decoupling-limit-p0">The decoupling limit: p/Λ→0</h4>
+<p><a href="../articles_physics/fifty-nine-and-one-what-the-cut-removes-and-what-it-cannot-bound.html">Fifty-Nine and One: What the Cut Removes and What It Cannot Bound</a></p>
+<p><a href="../articles_physics/matching-is-one-computation-read-twice-why-the-tower-adds-no-parameter.html">Matching Is One Computation Read Twice: Why the Tower Adds No Parameter</a></p>
+<p><a href="../articles_physics/fermi-s-constant-the-dimension-six-coefficient-that-became-a-parameter.html">Fermi's Constant: The Dimension-Six Coefficient That Became a Parameter</a></p>
+<h4 id="the-mean-field-limit-1n0">The mean-field limit: 1/N→0</h4>
+<p><a href="../articles_physics/entanglement-at-one-over-n-to-zero-what-the-fluid-keeps-and-the-field-loses.html">Entanglement at $1/N\to0$: What the Fluid Keeps and the Field Loses</a></p>
+<p><a href="../articles_physics/the-fluid-carries-no-colour-why-the-large-n-limit-forgets-the-index.html">The Fluid Carries No Colour: Why the Large-$N$ Limit Forgets the Index</a></p>
+<p><a href="../articles_physics/three-is-not-an-approximation-the-only-count-no-experiment-can-move.html">Three Is Not an Approximation: The Only Count No Experiment Can Move</a></p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Biquaternion Universe Quantum Electrodynamics (QED) — Biquaternion Universe</title>
+  <meta name="description" content="Electromagnetism as a Particular Case of the SMEFT Lagrangian: The Projection, the Decoupling, and the Boundary of the Category (simplified)">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="biquaternion-universe-quantum-electrodynamics-qed">Biquaternion Universe Quantum Electrodynamics (QED)</h1>
+
+
+<h3 id="origin-of-the-model">Origin of the Model</h3>
+<p><a href="../articles_physics_simplified/electromagnetism-as-a-particular-case-of-the-smeft-lagrangian-the-projection-the-decoupling-and-the-boundary-of-the-category_simplified.html">Electromagnetism as a Particular Case of the SMEFT Lagrangian: The Projection, the Decoupling, and the Boundary of the Category (simplified)</a></p>
+<h3 id="fields-representations-and-admissible-terms">Fields, Representations and Admissible Terms</h3>
+<p><a href="../articles_physics_simplified/the-fields-and-admissible-terms-of-electrodynamics_simplified.html">The Fields and Admissible Terms of Electrodynamics: The Photon, the Charged Fermions, and the Dimension-Four List (simplified)</a></p>
+<p><a href="../articles_physics_simplified/the-photon-as-the-unbroken-mixture_simplified.html">The Photon as the Unbroken Mixture: One Null Direction, Three Parents (simplified)</a></p>
+<p><a href="../articles_physics_simplified/the-field-strength-biquaternion-and-its-invariants_simplified.html">The Field-Strength Biquaternion and Its Invariants (simplified)</a></p>
+<p><a href="../articles_physics_simplified/exercise-duality-rotation-and-the-riemann-silberstein-vector_simplified.html">Exercise: Duality Rotation and the Riemann–Silberstein Vector (simplified)</a></p>
+<p><a href="../articles_physics_simplified/the-census-rule-of-electrodynamics-one-charge-matrix-and-the-four-term-list_simplified.html">The Census Rule of Electrodynamics: One Charge Matrix and the Four-Term List (simplified)</a></p>
+<p><a href="../articles_physics_simplified/the-completeness-of-the-abelian-list-why-no-other-dimension-four-piece-exists_simplified.html">The Completeness of the Abelian List: Why No Other Dimension-Four Piece Exists (simplified)</a></p>
+<h4 id="discrete-symmetries-and-the-real-structure">Discrete Symmetries and the Real Structure</h4>
+<h3 id="the-density-and-the-action-from-the-force">The Density and the Action from the Force</h3>
+<p><a href="../articles_physics_simplified/the-density-and-the-action-of-electrodynamics_simplified.html">The Density and the Action of Electrodynamics: Maxwell, Dirac, and the One Charge (simplified)</a></p>
+<p><a href="../articles_physics_simplified/exercise-the-electromagnetic-energy-momentum-tensor_simplified.html">Exercise: The Electromagnetic Energy–Momentum Tensor (simplified)</a></p>
+<p><a href="../articles_physics_simplified/the-complete-action-of-electrodynamics-the-integral-of-the-density_simplified.html">The Complete Action of Electrodynamics: The Integral of the Density (simplified)</a></p>
+<p><a href="../articles_physics_simplified/the-noether-current-and-the-traceless-stress-tensor-of-electrodynamics_simplified.html">The Noether Current and the Traceless Stress Tensor of Electrodynamics (simplified)</a></p>
+<p><a href="../articles_physics_simplified/the-hamiltonian-and-the-constraints-of-electrodynamics-gauss-law-as-a-first-class-constraint_simplified.html">The Hamiltonian and the Constraints of Electrodynamics: Gauss's Law as a First-Class Constraint (simplified)</a></p>
+<h3 id="the-field-equation">The Field Equation</h3>
+<p><a href="../articles_physics_simplified/maxwells-equations-in-the-biquaternionic-formulation_simplified.html">Maxwell's Equations in the Biquaternionic Formulation (simplified)</a></p>
+<p><a href="../articles_physics_simplified/the-time-harmonic-maxwell-operator-and-the-quaternionic-cauchy-integral_simplified.html">The Time-Harmonic Maxwell Operator and the Quaternionic Cauchy Integral (simplified)</a></p>
+<p><a href="../articles_physics_simplified/the-parabolic-dirac-operator-and-the-fourier-reformulation-of-maxwells-equations_simplified.html">The Parabolic Dirac Operator and the Fourier Reformulation of Maxwell's Equations (simplified)</a></p>
+<p><a href="../articles_physics_simplified/the-cokernel-of-maxwells-symbol-charge-conservation-and-the-second-condition-on-the-cone_simplified.html">The Cokernel of Maxwell's Symbol: Charge Conservation and the Second Condition on the Cone (simplified)</a></p>
+<h3 id="the-solutions">The Solutions</h3>
+<p><a href="../articles_physics_simplified/the-coupled-dirac-equation-in-a-constant-potential_simplified.html">The Coupled Dirac Equation in a Constant Potential: The Translated Hyperboloid, the Absent Gap and the Covariant Charges (simplified)</a></p>
+<h3 id="the-applications">The Applications</h3>
+<p><a href="../articles_physics_simplified/the-classical-origin-of-g-2-in-biquaternionic-form_simplified.html">The Classical Origin of $g=2$ in Biquaternionic Form (simplified)</a></p>
+<h3 id="the-force-on-a-trajectory-from-the-guidance-equation">The Force on a Trajectory from the Guidance Equation</h3>
+<p><a href="../articles_physics_simplified/the-lorentz-force-in-biquaternion-form_simplified.html">The Lorentz Force in Biquaternion Form (simplified)</a></p>
+<p><a href="../articles_physics_simplified/exercise-the-electromagnetic-field-of-a-moving-charge_simplified.html">Exercise: The Electromagnetic Field of a Moving Charge (simplified)</a></p>
+<p><a href="../articles_physics_simplified/exercise-the-electromagnetic-field-of-a-uniformly-moving-charge_simplified.html">Exercise: The Electromagnetic Field of a Uniformly Moving Charge (simplified)</a></p>
+<h3 id="the-promotion">The Promotion</h3>
+<h4 id="the-bracket">The Bracket</h4>
+<h4 id="the-postulate-and-the-ledger">The Postulate and the Ledger</h4>
+<p><a href="../articles_physics_simplified/the-promotion-of-the-coupled-maxwell-dirac-system-one-substitution-two-statistics-and-the-fock-space_simplified.html">The Promotion of the Coupled Maxwell–Dirac System: One Substitution, Two Statistics, and the Fock Space (simplified)</a></p>
+<p><a href="../articles_physics_simplified/the-photon-in-biquaternionic-form_simplified.html">The Photon in Biquaternionic Form (simplified)</a></p>
+<p><a href="../articles_physics_simplified/the-fock-space-of-electrodynamics-two-statistics-and-two-transverse-polarisations_simplified.html">The Fock Space of Electrodynamics: Two Statistics and Two Transverse Polarisations (simplified)</a></p>
+<h3 id="the-chain">The Chain</h3>
+<p><a href="../articles_physics_simplified/the-chain-of-electrodynamics-the-propagators-the-generating-functional-and-the-cross-section_simplified.html">The Chain of Electrodynamics: The Propagators, the Generating Functional, and the Cross Section (simplified)</a></p>
+<p><a href="../articles_physics_simplified/the-generating-functional-of-electrodynamics-the-source-the-vacuum-subtraction-and-the-taylor-expansion_simplified.html">The Generating Functional of Electrodynamics: The Source, the Vacuum Subtraction, and the Taylor Expansion (simplified)</a></p>
+<p><a href="../articles_physics_simplified/the-two-propagators-of-electrodynamics-the-photon-gauge-parameter-and-the-dirac-inverse_simplified.html">The Two Propagators of Electrodynamics: The Photon, the Gauge Parameter, and the Dirac Inverse (simplified)</a></p>
+<h3 id="the-diagram-and-the-cross-section">The Diagram and the Cross Section</h3>
+<p><a href="../articles_physics_simplified/the-qed-feynman-rules-two-propagators-the-vertex-and-the-tree-amplitudes_simplified.html">The QED Feynman Rules: Two Propagators, the Vertex, and the Tree Amplitudes (simplified)</a></p>
+<p><a href="../articles_physics_simplified/the-tree-amplitudes-of-qed-compton-bhabha-moller-and-pair-annihilation_simplified.html">The Tree Amplitudes of QED: Compton, Bhabha, Møller, and Pair Annihilation (simplified)</a></p>
+<p><a href="../articles_physics_simplified/crossing-in-electrodynamics-one-amplitude-four-processes_simplified.html">Crossing in Electrodynamics: One Amplitude, Four Processes (simplified)</a></p>
+<h3 id="the-regulator-and-the-subtraction">The Regulator and the Subtraction</h3>
+<p><a href="../articles_physics_simplified/the-regulator-and-the-subtraction-of-electrodynamics-z-three-the-ward-identity-and-the-beta-function_simplified.html">The Regulator and the Subtraction of Electrodynamics: Z_3, the Ward Identity, and the Beta Function (simplified)</a></p>
+<p><a href="../articles_physics_simplified/the-vector-ward-identity-and-why-the-charge-is-not-renormalised_simplified.html">The Vector Ward Identity and Why the Charge Is Not Renormalised (simplified)</a></p>
+<h3 id="the-one-loop-coefficient">The One-Loop Coefficient</h3>
+<p><a href="../articles_physics_simplified/the-one-loop-coefficient-of-electrodynamics-vacuum-polarisation-the-vertex-and-the-running_simplified.html">The One-Loop Coefficient of Electrodynamics: Vacuum Polarisation, the Vertex, and the Running (simplified)</a></p>
+<p><a href="../articles_physics_simplified/the-running-of-the-charge-the-thresholds-and-the-piecewise-coupling_simplified.html">The Running of the Charge: The Thresholds and the Piecewise Coupling (simplified)</a></p>
+<h3 id="what-the-coefficient-is-for">What the Coefficient Is For</h3>
+<p><a href="../articles_physics_simplified/what-the-one-loop-coefficient-is-for-in-electrodynamics_simplified.html">What the One-Loop Coefficient Is For in Electrodynamics: The Input, the Running, and the Two Measurements (simplified)</a></p>
+<h3 id="the-effective-theory">The Effective Theory</h3>
+<p><a href="../articles_physics_simplified/the-electrodynamic-effective-theory-euler-heisenberg-the-derivative-cut-and-the-media-background_simplified.html">The Electrodynamic Effective Theory: Euler–Heisenberg, the Derivative Cut, and the Media Background (simplified)</a></p>
+<p><a href="../articles_physics_simplified/electromagnetism-in-media-the-local-complex-structure-at-work_simplified.html">Electromagnetism in Media: The Local Complex Structure at Work (simplified)</a></p>
+<p><a href="../articles_physics_simplified/the-effective-optical-metric-of-the-local-complex-structure_simplified.html">The Effective Optical Metric of the Local Complex Structure (simplified)</a></p>
+<p><a href="../articles_physics_simplified/exercise-plane-wave-propagation-in-a-medium_simplified.html">Exercise: Plane-Wave Propagation in a Medium (simplified)</a></p>
+<p><a href="../articles_physics_simplified/maxwells-equations-in-chiral-media-the-quaternionic-reformulation_simplified.html">Maxwell's Equations in Chiral Media: The Quaternionic Reformulation (simplified)</a></p>
+<p><a href="../articles_physics_simplified/scattering-for-the-quaternionic-dirac-operator-the-lippmann-schwinger-equation-the-radiation-condition-and-faddeevs-greens-function_simplified.html">Scattering for the Quaternionic Dirac Operator: The Lippmann–Schwinger Equation, the Radiation Condition and Faddeev's Green's Function (simplified)</a></p>
+<h3 id="the-gauge-promotion-the-anomaly-and-the-axioms">The Gauge Promotion, the Anomaly and the Axioms</h3>
+<p><a href="../articles_physics_simplified/the-gauge-identity-the-anomaly-and-the-axioms-of-electrodynamics_simplified.html">The Gauge Identity, the Anomaly, and the Axioms of Electrodynamics (simplified)</a></p>
+<p><a href="../articles_physics_simplified/local-transformations-of-the-first-and-second-kind-in-biquaternionic-form_simplified.html">Local Transformations of the First and Second Kind in Biquaternionic Form (simplified)</a></p>
+<p><a href="../articles_physics_simplified/the-current-algebra-of-electrodynamics-the-vector-the-axial-and-the-charge-in-the-polar-chart_simplified.html">The Current Algebra of Electrodynamics: The Vector, the Axial, and the Charge in the Polar Chart (simplified)</a></p>
+<h3 id="from-the-element-to-the-fluid-equations">From the Element to the Fluid Equations</h3>
+<p><a href="../articles_physics_simplified/the-electrodynamic-fluid-three-charts-and-the-multi-fluid-rule_simplified.html">The Electrodynamic Fluid: Three Carrier Charts, the Common Connection, and the Multi-Fluid Rule (simplified)</a></p>
+<h3 id="from-the-fluid-equations-to-the-thermodynamic-equations">From the Fluid Equations to the Thermodynamic Equations</h3>
+<p><a href="../articles_physics_simplified/the-electrodynamic-thermodynamics-the-photon-gas-the-pair-plasma-and-the-fock-space-trace_simplified.html">The Electrodynamic Thermodynamics: The Photon Gas, the Pair Plasma, and the Fock-Space Trace (simplified)</a></p>
+<p><a href="../articles_physics_simplified/the-photon-gas-and-the-pair-plasma-two-statistics-and-one-temperature_simplified.html">The Photon Gas and the Pair Plasma: Two Statistics and One Temperature (simplified)</a></p>
+<h3 id="the-informational-sector-multi-qubit-composition-entanglement-and-entropy">The Informational Sector: Multi-Qubit Composition, Entanglement and Entropy</h3>
+<p><a href="../articles_physics_simplified/the-informational-sector-in-electrodynamics-the-relativistic-qubit-the-non-copy-reduction-and-frame-dependence_simplified.html">The Informational Sector in Electrodynamics: The Relativistic Qubit, the Non-Copy Reduction, and Frame Dependence (simplified)</a></p>
+<h3 id="neighbouring-objects-deformations-and-branches-not-taken">Neighbouring Objects, Deformations and Branches Not Taken</h3>
+<h4 id="neighbouring-objects">Neighbouring Objects</h4>
+<h4 id="deformations-speculative-sectors-and-external-programmes">Deformations, Speculative Sectors and External Programmes</h4>
+<p><a href="../articles_physics_simplified/maxwells-theory-on-non-commutative-spaces-and-quaternions_simplified.html">Maxwell's Theory on Non-Commutative Spaces and Quaternions (simplified)</a></p>
+<p><a href="../articles_physics_simplified/nonlinear-maxwell-equations-in-biquaternionic-form_simplified.html">Nonlinear Maxwell Equations in Biquaternionic Form (simplified)</a></p>
+<p><a href="../articles_physics_simplified/the-electro-gravimagnetic-field-and-the-magnetic-charge-mass-hypothesis_simplified.html">The Electro-Gravimagnetic Field and the Magnetic-Charge–Mass Hypothesis (simplified)</a></p>
+<p><a href="../articles_physics_simplified/harmonic-elementary-particles-and-the-periodic-system-of-atoms_simplified.html">Harmonic Elementary Particles and the Periodic System of Atoms (simplified)</a></p>
+<p><a href="../articles_physics_simplified/the-ether-and-photons-in-the-electro-gravimagnetic-programme_simplified.html">The Ether and Photons in the Electro-Gravimagnetic Programme (simplified)</a></p>
+<p><a href="../articles_physics_simplified/subluminal-and-superluminal-electromagnetic-waves-in-biquaternionic-form_simplified.html">Subluminal and Superluminal Electromagnetic Waves in Biquaternionic Form (simplified)</a></p>
+<h4 id="branches-not-taken">Branches Not Taken</h4>
+<h3 id="the-particular-cases">The Particular Cases</h3>
+<p><a href="../articles_physics_simplified/the-complex-potential-of-a-self-dual-maxwell-field_simplified.html">The Complex Potential of a Self-Dual Maxwell Field (simplified)</a></p>
+<p><a href="../articles_physics_simplified/the-particular-null-direction-one-declared-axis-its-idempotent-and-the-light-ray-it-names_simplified.html">The Particular Null Direction: One Declared Axis, Its Idempotent and the Light Ray It Names (simplified)</a></p>
+<p><a href="../articles_physics_simplified/null-electromagnetic-fields-two-eikonals-force-the-principal-direction-to-be-geodesic-and-shear-free_simplified.html">Null Electromagnetic Fields: Two Eikonals Force the Principal Direction to Be Geodesic and Shear-Free (simplified)</a></p>
+<p><a href="../articles_physics_simplified/null-maxwell-fields-are-the-real-part-of-a-two-eikonal-product-batemans-converse-derived-without-spin-coefficients_simplified.html">Null Maxwell Fields Are the Real Part of a Two-Eikonal Product: Bateman's Converse Derived Without Spin Coefficients (simplified)</a></p>
+<p><a href="../articles_physics_simplified/the-mariot-robinson-theorem-in-spin-coefficient-form-the-four-maxwell-equations-and-the-two-that-force-geodesy-and-shear-freeness_simplified.html">The Mariot–Robinson Theorem in Spin-Coefficient Form: The Four Maxwell Equations, and the Two That Force Geodesy and Shear-Freeness (simplified)</a></p>
+<p><a href="../articles_physics_simplified/the-profile-freedom-of-a-null-field-one-function-of-one-characteristic-and-the-three-conditions-it-leaves-intact_simplified.html">The Profile Freedom of a Null Field: One Function of One Characteristic, and the Three Conditions It Leaves Intact (simplified)</a></p>
+<p><a href="../articles_physics_simplified/the-optical-scalars-of-the-radial-null-congruence-zero-shear-zero-twist-and-the-expansion-that-follows-the-ray_simplified.html">The Optical Scalars of the Radial Null Congruence: Zero Shear, Zero Twist, and the Expansion That Follows the Ray (simplified)</a></p>
+<p><a href="../articles_physics_simplified/the-string-is-the-chart-two-stereographic-charts-the-spinor-pair-and-the-locus-that-does-not-move_simplified.html">The String Is the Chart: Two Stereographic Charts, the Spinor Pair and the Locus That Does Not Move (simplified)</a></p>
+<p><a href="../articles_physics_simplified/nullness-is-not-radiation-a-static-null-field-its-divergence-free-flux-and-the-source-radiation-needs_simplified.html">Nullness Is Not Radiation: A Static Null Field, Its Divergence-Free Flux, and the Source Radiation Needs (simplified)</a></p>
+<p><a href="../articles_physics_simplified/the-boost-of-an-electromagnetic-plane-wave-as-a-rotation-and-a-dilation_simplified.html">The Boost of an Electromagnetic Plane Wave as a Rotation and a Dilation (simplified)</a></p>
+<p><a href="../articles_physics_simplified/shock-electromagnetic-waves_simplified.html">Shock Electromagnetic Waves (simplified)</a></p>
+<p><a href="../articles_physics_simplified/radiation-from-accelerated-charges-in-biquaternionic-form_simplified.html">Radiation from Accelerated Charges in Biquaternionic Form (simplified)</a></p>
+<p><a href="../articles_physics_simplified/exercise-the-retarded-potentials-and-the-greens-function_simplified.html">Exercise: The Retarded Potentials and the Green's Function (simplified)</a></p>
+<p><a href="../articles_physics_simplified/the-complex-displaced-singularity-and-the-circle-electron_simplified.html">The Complex-Displaced Singularity and the Circle Electron (simplified)</a></p>
+<p><a href="../articles_physics_simplified/the-electron-clock-as-a-literal-object_simplified.html">The Electron Clock as a Literal Object: What the Path Supplies and What It Cannot (simplified)</a></p>
+<h3 id="approximations">Approximations</h3>
+<h4 id="the-classical-limit-_cls0">The classical limit: ε_cls→0</h4>
+<p><a href="../articles_physics_simplified/the-direction-the-remainder-grows-alpha-over-pi-at-the-electron-mass-and-at-m-z_simplified.html">The Direction the Remainder Grows: $\alpha/\pi$ at the Electron Mass and at $M_Z$ (simplified)</a></p>
+<p><a href="../articles_physics_simplified/the-four-component-spinor-without-pair-production-what-the-classical-cut-keeps-and-what-it-only-deletes_simplified.html">The Four-Component Spinor Without Pair Production: What $\varepsilon_{\mathrm{cls}}\to0$ Keeps and What It Only Deletes (simplified)</a></p>
+<p><a href="../articles_physics_simplified/the-deleted-f-four-tower-euler-heisenberg-as-the-only-piece-the-classical-limit-removes_simplified.html">The Deleted $F^4$ Tower: Euler–Heisenberg as the Only Piece the Classical Limit Removes (simplified)</a></p>
+<p><a href="../articles_physics_simplified/the-empty-coefficients-no-beta-no-anomaly-and-a-charge-that-does-not-run_simplified.html">The Empty Coefficients: No Beta, No Anomaly and a Charge That Does Not Run (simplified)</a></p>
+<p><a href="../articles_physics_simplified/the-rayleigh-jeans-failure-equipartition-unbounded-modes-and-the-photon-gas-the-corner-cannot-have_simplified.html">The Rayleigh–Jeans Failure: Equipartition, Unbounded Modes and the Photon Gas the Corner Cannot Have (simplified)</a></p>
+<p><a href="../articles_physics_simplified/radiation-reaction-without-h-the-runaway-and-pre-acceleration-the-quantisation-does-not-cure_simplified.html">Radiation Reaction Without $h$: The Runaway and Pre-Acceleration the Quantisation Does Not Cure (simplified)</a></p>
+<p><a href="../articles_physics_simplified/the-classical-electron-radius-and-the-compton-wavelength-two-lengths-the-corner-cannot-reconcile_simplified.html">The Classical Electron Radius and the Compton Wavelength: Two Lengths the Corner Cannot Reconcile (simplified)</a></p>
+<p><a href="../articles_physics_simplified/the-lagrangian-and-the-proca-equation-in-the-non-quantum-limit_simplified.html">The Lagrangian and the Proca Equation in the Non-Quantum Limit (simplified)</a></p>
+<h4 id="the-non-relativistic-corner-vc0">The non-relativistic corner: v/c→0</h4>
+<p><a href="../articles_physics_simplified/four-coefficients-at-the-electron-mass-c-f-c-d-c-s-and-the-contact-term_simplified.html">Four Coefficients at the Electron Mass: $c_F$, $c_D$, $c_S$ and the Contact Term (simplified)</a></p>
+<p><a href="../articles_physics_simplified/the-positron-returned-as-a-coefficient-what-the-antiparticle-costs-when-it-is-integrated-out_simplified.html">The Positron Returned as a Coefficient: What the Antiparticle Costs When It Is Integrated Out (simplified)</a></p>
+<p><a href="../articles_physics_simplified/three-orders-of-one-expansion-darwin-spin-orbit-and-the-magnetic-moment_simplified.html">Three Orders of One Expansion: Darwin, Spin–Orbit and the Magnetic Moment (simplified)</a></p>
+<p><a href="../articles_physics_simplified/the-lamb-shift-in-three-terms-uehling-minus-three-point-six-four-eight-seven-times-ten-to-the-minus-thirty-six-vertex-plus-one-point-three-seven-four-four-times-ten-to-the-minus-thirty-four-and-the-sign-of-the-total_simplified.html">The Lamb Shift in Three Terms: Uehling $-3.6487\times10^{-36}$, Vertex $+1.3744\times10^{-34}$ and the Sign of the Total (simplified)</a></p>
+<p><a href="../articles_physics_simplified/the-lamb-log-the-scaling-z-alpha-to-the-fifth-and-the-beta-inherited-unchanged_simplified.html">The Lamb Log: $\alpha\log(m/\Delta E)$, the Scaling $(Z\alpha)^5$ and the Beta Inherited Unchanged (simplified)</a></p>
+<p><a href="../articles_physics_simplified/the-anomaly-the-corner-cannot-compute-a-triangle-that-needs-the-deleted-antiparticle_simplified.html">The Anomaly the Corner Cannot Compute: A Triangle That Needs the Deleted Antiparticle (simplified)</a></p>
+<p><a href="../articles_physics_simplified/positronium-the-bound-state-of-the-pair-the-corner-integrated-out_simplified.html">Positronium: The Bound State of the Pair the Corner Integrated Out (simplified)</a></p>
+<p><a href="../articles_physics_simplified/the-proton-radius-a-length-the-corner-cannot-supply-and-the-precision-it-caps_simplified.html">The Proton Radius: A Length the Corner Cannot Supply and the Precision It Caps (simplified)</a></p>
+<p><a href="../articles_physics_simplified/the-cutoff-at-m-e-the-positron-threshold-as-the-corners-own-error-bar_simplified.html">The Cutoff at $m_e$: The Positron Threshold as the Corner's Own Error Bar (simplified)</a></p>
+<p><a href="../articles_physics_simplified/the-zeeman-and-stark-effects-in-biquaternionic-form_simplified.html">The Zeeman and Stark Effects in Biquaternionic Form (simplified)</a></p>
+<p><a href="../articles_physics_simplified/the-aharonov-casher-effect-in-biquaternionic-form_simplified.html">The Aharonov–Casher Effect in Biquaternionic Form (simplified)</a></p>
+<p><a href="../articles_physics_simplified/the-hydrogen-atom-in-biquaternionic-form-the-non-relativistic-case_simplified.html">The Hydrogen Atom in Biquaternionic Form: The Non-Relativistic Case (simplified)</a></p>
+<p><a href="../articles_physics_simplified/landau-levels-in-biquaternionic-form_simplified.html">Landau Levels in Biquaternionic Form (simplified)</a></p>
+<h4 id="the-composite-corner-_cls0-then-v0">The composite corner: ε_cls→0 then v→0</h4>
+<p><a href="../articles_physics_simplified/the-ledger-of-two-collapses-which-two-of-the-four-terms-survive_simplified.html">The Ledger of Two Collapses: Which Two of the Four Terms Survive (simplified)</a></p>
+<p><a href="../articles_physics_simplified/the-darwin-lagrangian-the-exact-v-squared-current-current-term-and-its-z-alpha-squared-error_simplified.html">The Darwin Lagrangian: The Exact $c^{-2}$ Current–Current Term and Its $(Z\alpha)^2$ Error (simplified)</a></p>
+<p><a href="../articles_physics_simplified/ampere-without-maxwells-addition-infinite-signal-speed-and-the-equation-it-changes_simplified.html">Ampère Without Maxwell's Addition: Infinite Signal Speed and the Equation It Changes (simplified)</a></p>
+<p><a href="../articles_physics_simplified/the-plasma-frequency-the-corners-one-collective-mode-and-the-radiation-it-cannot-have_simplified.html">The Plasma Frequency: The Corner's One Collective Mode and the Radiation It Cannot Have (simplified)</a></p>
+<p><a href="../articles_physics_simplified/debye-screening-the-debye-length-and-where-h-re-enters-a-classical-length_simplified.html">Debye Screening: $\lambda_D$ and Where $h$ Re-enters a Classical Length (simplified)</a></p>
+<h4 id="the-short-wavelength-corner-_ad0">The short-wavelength corner: ε_ad→0</h4>
+<p><a href="../articles_physics_simplified/two-ratios-that-are-not-one-the-wavelength-ratio-of-the-photon-and-the-compton-wavelength-of-the-electron_simplified.html">Two Ratios That Are Not One: $\lambda/L$ for the Photon and $\lambda_m/(2\pi L)=Z\alpha$ for the Electron (simplified)</a></p>
+<p><a href="../articles_physics_simplified/the-coulomb-phase-exact-in-z-alpha-the-eikonal-that-reproduces-rutherford_simplified.html">The Coulomb Phase Exact in $Z\alpha$: The Eikonal That Reproduces Rutherford (simplified)</a></p>
+<p><a href="../articles_physics_simplified/the-ladder-and-the-cancelling-log-the-eikonal-as-exponentiated-exchange_simplified.html">The Ladder and the Cancelling Log: The Eikonal as Exponentiated Exchange (simplified)</a></p>
+<p><a href="../articles_physics_simplified/the-spin-along-the-ray-bmt-and-the-coincidence-of-the-two-ratios-on-a-massive-carrier_simplified.html">The Spin Along the Ray: BMT and the Coincidence $\varepsilon_{\mathrm{ad}}=v/c$ on a Massive Carrier (simplified)</a></p>
+<p><a href="../articles_physics_simplified/bloch-nordsieck-at-one-loop-the-double-log-the-corner-produces_simplified.html">Bloch–Nordsieck at One Loop: The Double Log the Corner Produces (simplified)</a></p>
+<h4 id="the-low-energy-corner-p0">The low-energy corner: p/Λ→0</h4>
+<p><a href="../articles_physics_simplified/lambda-equals-the-electron-mass-against-the-projections-m-w-two-cuts-that-must-not-be-confused_simplified.html">$\Lambda=m_e$ Against the Projection's $M_W$: Two Cuts That Must Not Be Confused (simplified)</a></p>
+<p><a href="../articles_physics_simplified/the-two-cuts-order-the-derivative-cut-before-the-loop-cut-and-the-anomaly-it-buys_simplified.html">The Two Cuts' Order: $p/\Lambda$ Before $h/2\pi$ and the Anomaly It Buys (simplified)</a></p>
+<p><a href="../articles_physics_simplified/matching-the-electron-out-the-wilson-coefficients-at-inverse-m_simplified.html">Matching the Electron Out: The Wilson Coefficients at $1/m$ (simplified)</a></p>
+<p><a href="../articles_physics_simplified/the-box-behind-the-four-photon-vertex-six-diagrams-contracted-to-one_simplified.html">The Box Behind the Four-Photon Vertex: Six Diagrams Contracted to One (simplified)</a></p>
+<p><a href="../articles_physics_simplified/dimension-six-four-fermion-operators-allowed-f-cubed-forbidden_simplified.html">Dimension Six: Four-Fermion Operators Allowed, $F^3$ Forbidden (simplified)</a></p>
+<p><a href="../articles_physics_simplified/the-photon-gas-at-dimension-eight-alpha-squared-t-over-m-e-to-the-fourth-and-the-casimir-coefficient_simplified.html">The Photon Gas at Dimension Eight: $\alpha^2(T/m_e)^4$ and the Casimir Coefficient (simplified)</a></p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

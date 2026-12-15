@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Analysis on Rings and Fields — Biquaternion Universe</title>
+  <meta name="description" content="Maximal Curves and the Simplicity Hypothesis over Function Fields">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="analysis-on-rings-and-fields">Analysis on Rings and Fields</h1>
+
+
+<h3 id="theory">Theory</h3>
+<p><a href="../articles_maths/analytic-functions-and-power-series.html">Analytic Functions and Power Series</a></p>
+<p><a href="../articles_maths/elliptic-functions-and-integrals.html">Elliptic Functions and Integrals</a></p>
+<p><a href="../articles_maths/non-archimedean-analysis.html">Non-Archimedean Analysis</a></p>
+<p><a href="../articles_maths/p-adic-analysis.html">p-adic Analysis</a></p>
+<p><a href="../articles_maths/p-adic-integration.html">p-adic Integration</a></p>
+<p><a href="../articles_maths/p-adic-differential-equations.html">p-adic Differential Equations</a></p>
+<p><a href="../articles_maths/rigid-analytic-functions.html">Rigid Analytic Functions</a></p>
+<p><a href="../articles_maths/non-archimedean-functional-analysis.html">Non-Archimedean Functional Analysis</a></p>
+<p><a href="../articles_maths/adelic-analysis.html">Adelic Analysis</a></p>
+<p><a href="../articles_maths/adelic-theta-functions-and-their-functional-equation.html">Adelic Theta Functions and Their Functional Equation</a></p>
+<p><a href="../articles_maths/idelic-zeta-functions-and-the-mellin-transform.html">Idelic Zeta Functions and the Mellin Transform</a></p>
+<p><a href="../articles_maths/zeta-functions.html">Zeta Functions</a></p>
+<p><a href="../articles_maths/l-functions.html">L-Functions</a></p>
+<p><a href="../articles_maths/divisor-exact-sequences-of-l-functions.html">Divisor Exact Sequences of L-Functions</a></p>
+<p><a href="../articles_maths/analytic-number-theory.html">Analytic Number Theory</a></p>
+<p><a href="../articles_maths/the-prime-number-theorem.html">The Prime Number Theorem</a></p>
+<p><a href="../articles_maths/the-riemann-hypothesis.html">The Riemann Hypothesis</a></p>
+<p><a href="../articles_maths/maximal-curves-and-the-simplicity-hypothesis-over-function-fields.html">Maximal Curves and the Simplicity Hypothesis over Function Fields</a></p>
+<p><a href="../articles_maths/modular-forms.html">Modular Forms</a></p>
+<h3 id="operator-theory">Operator Theory</h3>
+<p><a href="../articles_maths/the-hecke-operator.html">The Hecke Operator</a></p>
+<p><a href="../articles_maths/multiplication-operators-on-an-l-function.html">Multiplication Operators on an L-Function</a></p>
+<p><a href="../articles_maths/orbital-integrals-and-the-geometric-side-of-a-trace-formula.html">Orbital Integrals and the Geometric Side of a Trace Formula</a></p>
+<p><a href="../articles_maths/the-euler-product-operator.html">The Euler Product Operator</a></p>
+<p><a href="../articles_maths/the-shift-operator-on-the-coefficients.html">The Shift Operator on the Coefficients</a></p>
+<p><a href="../articles_maths/shift-operator-on-a-dirichlet-series.html">The Shift Operator on a Dirichlet Series</a></p>
+<p><a href="../articles_maths/the-signed-two-sided-operator-on-the-algebra-of-arithmetic-functions.html">The Signed Two-Sided Operator on the Algebra of Arithmetic Functions</a></p>
+<p><a href="../articles_maths/reflections-as-signed-two-sided-operators-on-the-algebra-of-arithmetic-functions.html">Reflections as Signed Two-Sided Operators on the Algebra of Arithmetic Functions</a></p>
+<p><a href="../articles_maths/the-signed-left-multiplication-on-the-algebra-of-arithmetic-functions.html">The Signed Left Multiplication on the Algebra of Arithmetic Functions</a></p>
+<p><a href="../articles_maths/the-graded-action-on-a-module-over-the-algebra-of-arithmetic-functions.html">The Graded Action on a Module over the Algebra of Arithmetic Functions</a></p>
+<h3 id="theory_1">* Theory</h3>
+<p><a href="../articles_maths/the-functional-equation-and-the-conjugate-symmetry-of-an-l-function.html">The Functional Equation and the Conjugate Symmetry of an L-Function</a></p>
+<p><a href="../articles_maths/hermitian-forms-over-a-local-field.html">Hermitian Forms over a Local Field</a></p>
+<p><a href="../articles_maths/the-conjugate-symmetry-and-the-critical-line.html">The Conjugate Symmetry and the Critical Line</a></p>
+<p><a href="../articles_maths/positivity-and-the-explicit-formula.html">Positivity and the Explicit Formula</a></p>
+<p><a href="../articles_maths/conjugate-orthogonality-and-the-hecke-characters.html">Conjugate Orthogonality and the Hecke Characters</a></p>
+<p><a href="../articles_maths/hermitian-forms-and-the-zeta-function.html">Hermitian Forms and the Zeta Function</a></p>
+<p><a href="../articles_maths/involutions-of-a-rigid-analytic-space.html">Involutions of a Rigid Analytic Space</a></p>
+<h3 id="operator-theory_1">* Operator Theory</h3>
+<p><a href="../articles_maths/the-adjoint-of-the-hecke-operator.html">The Adjoint of the Hecke Operator</a></p>
+<p><a href="../articles_maths/hermitian-pairings-of-an-l-function.html">Hermitian Pairings of an L-Function</a></p>
+<p><a href="../articles_maths/the-conjugate-symmetry-of-the-hecke-operator.html">The Conjugate Symmetry of the Hecke Operator</a></p>
+<p><a href="../articles_maths/the-adjoint-of-the-left-multiplication-on-the-algebra-of-arithmetic-functions.html">The Adjoint of the Left Multiplication on the Algebra of Arithmetic Functions</a></p>
+<p><a href="../articles_maths/the-signed-adjoint-two-sided-operator-on-the-algebra-of-arithmetic-functions.html">The Signed Adjoint Two-Sided Operator on the Algebra of Arithmetic Functions</a></p>
+<p><a href="../articles_maths/the-signed-adjoint-of-the-reflection-on-the-algebra-of-arithmetic-functions.html">The Signed Adjoint of the Reflection on the Algebra of Arithmetic Functions</a></p>
+<p><a href="../articles_maths/the-signed-adjoint-of-the-left-multiplication-on-the-algebra-of-arithmetic-functions.html">The Signed Adjoint of the Left Multiplication on the Algebra of Arithmetic Functions</a></p>
+<p><a href="../articles_maths/the-graded-adjoint-action-on-a-module-over-the-algebra-of-arithmetic-functions.html">The Graded Adjoint Action on a Module over the Algebra of Arithmetic Functions</a></p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

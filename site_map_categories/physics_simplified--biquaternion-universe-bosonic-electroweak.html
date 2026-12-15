@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Biquaternion Universe Bosonic Electroweak — Biquaternion Universe</title>
+  <meta name="description" content="Origin of the Model: The Bosonic Projection, the Deletion of the Spin-Half Block and the Boundary of the Category (simplified)">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="biquaternion-universe-bosonic-electroweak">Biquaternion Universe Bosonic Electroweak</h1>
+
+
+<h3 id="origin-of-the-model">Origin of the Model</h3>
+<p><a href="../articles_physics_simplified/origin-of-the-model-the-bosonic-projection-the-deletion-of-the-spin-half-block-and-the-boundary-of-the-category_simplified.html">Origin of the Model: The Bosonic Projection, the Deletion of the Spin-Half Block and the Boundary of the Category (simplified)</a></p>
+<h3 id="fields-representations-and-admissible-terms">Fields, Representations and Admissible Terms</h3>
+<p><a href="../articles_physics_simplified/the-fields-and-admissible-terms-of-the-bosonic-electroweak-model-four-vectors-one-doublet-and-the-dimension-four-list_simplified.html">The Fields and Admissible Terms of the Bosonic Electroweak Model: Four Vectors, One Doublet and the Dimension-Four List (simplified)</a></p>
+<p><a href="../articles_physics_simplified/the-symmetry-group-su-2-l-x-u-1-y-of-the-bosonic-electroweak-model-gauge-fields-and-one-scalar-doublet_simplified.html">The Symmetry Group SU(2)_L × U(1)_Y of the Bosonic Electroweak Model: Gauge Fields and One Scalar Doublet (simplified)</a></p>
+<p><a href="../articles_physics_simplified/the-census-rule-of-the-bosonic-electroweak-model-three-curvatures-one-scalar-kinetic-and-the-potential_simplified.html">The Census Rule of the Bosonic Electroweak Model: Three Curvatures, One Scalar Kinetic and the Potential (simplified)</a></p>
+<p><a href="../articles_physics_simplified/the-broken-phase-content-of-the-bosonic-electroweak-model-four-vectors-three-goldstones-and-one-higgs_simplified.html">The Broken-Phase Content of the Bosonic Electroweak Model: Four Vectors, Three Goldstones and One Higgs (simplified)</a></p>
+<h3 id="the-density-and-the-action-from-the-force">The Density and the Action from the Force</h3>
+<p><a href="../articles_physics_simplified/the-density-and-the-action-of-the-bosonic-electroweak-model-three-curvatures-the-scalar-kinetic-and-the-potential_simplified.html">The Density and the Action of the Bosonic Electroweak Model: Three Curvatures, the Scalar Kinetic and the Potential (simplified)</a></p>
+<p><a href="../articles_physics_simplified/the-gauge-self-interactions-of-the-bosonic-electroweak-model-two-triple-vertices-and-four-quartic-vertices_simplified.html">The Gauge Self-Interactions of the Bosonic Electroweak Model: Two Triple Vertices and Four Quartic Vertices (simplified)</a></p>
+<p><a href="../articles_physics_simplified/the-two-vector-masses-and-the-higgs-potential-one-doublet-four-parameters-and-the-tadpole-condition_simplified.html">The Two Vector Masses and the Higgs Potential: One Doublet, Four Parameters and the Tadpole Condition (simplified)</a></p>
+<p><a href="../articles_physics_simplified/the-complete-lagrangian-density-of-the-bosonic-electroweak-model_simplified.html">The Complete Lagrangian Density of the Bosonic Electroweak Model (simplified)</a></p>
+<h3 id="the-field-equation">The Field Equation</h3>
+<p><a href="../articles_physics_simplified/the-field-equations-of-the-bosonic-electroweak-model-yang-mills-and-the-scalar-doublet_simplified.html">The Field Equations of the Bosonic Electroweak Model: Yang–Mills and the Scalar Doublet (simplified)</a></p>
+<h3 id="the-solutions">The Solutions</h3>
+<p><a href="../articles_physics_simplified/the-solutions-of-the-bosonic-electroweak-model-the-w-and-z-bosons-the-doublet-and-the-three-goldstones_simplified.html">The Solutions of the Bosonic Electroweak Model: The $W$ and $Z$ Bosons, the Doublet and the Three Goldstones (simplified)</a></p>
+<p><a href="../articles_physics_simplified/bosonic-electroweak-symmetry-breaking-the-doublet-the-potential-and-the-vector-boson-masses_simplified.html">Bosonic Electroweak Symmetry Breaking: The Doublet, the Potential and the Vector-Boson Masses (simplified)</a></p>
+<p><a href="../articles_physics_simplified/the-sphaleron-in-the-bosonic-electroweak-model-the-barrier-without-fermions_simplified.html">The Sphaleron in the Bosonic Electroweak Model: The Barrier Without Fermions (simplified)</a></p>
+<h3 id="the-applications">The Applications</h3>
+<p><a href="../articles_physics_simplified/the-applications-of-the-bosonic-electroweak-model-diboson-scattering-triple-gauge-couplings-and-the-electroweak-phase-transition_simplified.html">The Applications of the Bosonic Electroweak Model: Diboson Scattering, Triple Gauge Couplings and the Electroweak Phase Transition (simplified)</a></p>
+<h3 id="the-force-on-a-trajectory-from-the-guidance-equation">The Force on a Trajectory from the Guidance Equation</h3>
+<p><a href="../articles_physics_simplified/the-force-on-a-trajectory-in-the-bosonic-electroweak-model-the-gauge-field-and-the-scalar-gradient_simplified.html">The Force on a Trajectory in the Bosonic Electroweak Model: The Gauge Field and the Scalar Gradient (simplified)</a></p>
+<h3 id="the-promotion">The Promotion</h3>
+<p><a href="../articles_physics_simplified/the-promotion-of-the-bosonic-electroweak-system-the-gauge-fixed-action-the-ghosts-and-the-five-propagators_simplified.html">The Promotion of the Bosonic Electroweak System: The Gauge-Fixed Action, the Ghosts and the Five Propagators (simplified)</a></p>
+<p><a href="../articles_physics_simplified/the-quantum-apparatus-of-the-bosonic-electroweak-model-five-propagators-four-ghost-pairs-and-one-parameter_simplified.html">The Quantum Apparatus of the Bosonic Electroweak Model: Five Propagators, Four Ghost Pairs and One Parameter (simplified)</a></p>
+<h3 id="the-chain">The Chain</h3>
+<p><a href="../articles_physics_simplified/the-chain-of-the-bosonic-electroweak-model-the-generating-functional-the-propagators-and-the-tree-level-amplitudes_simplified.html">The Chain of the Bosonic Electroweak Model: The Generating Functional, the Propagators and the Tree-Level Amplitudes (simplified)</a></p>
+<h3 id="the-diagram-and-the-cross-section">The Diagram and the Cross Section</h3>
+<p><a href="../articles_physics_simplified/the-bosonic-electroweak-feynman-rules-five-propagators-the-gauge-vertices-and-the-tree-amplitudes_simplified.html">The Bosonic Electroweak Feynman Rules: Five Propagators, the Gauge Vertices and the Tree Amplitudes (simplified)</a></p>
+<h3 id="the-regulator-and-the-subtraction">The Regulator and the Subtraction</h3>
+<p><a href="../articles_physics_simplified/the-regulator-and-the-subtraction-of-the-bosonic-electroweak-model-gauge-fixing-the-slavnov-taylor-identity-and-the-counterterms_simplified.html">The Regulator and the Subtraction of the Bosonic Electroweak Model: Gauge Fixing, the Slavnov–Taylor Identity and the Counterterms (simplified)</a></p>
+<h3 id="the-one-loop-coefficient">The One-Loop Coefficient</h3>
+<p><a href="../articles_physics_simplified/the-one-loop-coefficient-of-the-bosonic-electroweak-model-the-beta-functions-of-g-and-g-y-and-the-higgs-quartic_simplified.html">The One-Loop Coefficient of the Bosonic Electroweak Model: The Beta Functions of $g$ and $g_{\mathrm Y}$ and the Higgs Quartic (simplified)</a></p>
+<h3 id="what-the-coefficient-is-for">What the Coefficient Is For</h3>
+<p><a href="../articles_physics_simplified/what-the-coefficient-is-for-in-the-bosonic-electroweak-model-the-running-of-g-and-g-y-and-the-stability-of-the-potential_simplified.html">What the Coefficient Is For in the Bosonic Electroweak Model: The Running of $g$ and $g_{\mathrm Y}$ and the Stability of the Potential (simplified)</a></p>
+<h3 id="the-effective-theory">The Effective Theory</h3>
+<p><a href="../articles_physics_simplified/the-effective-theory-of-the-bosonic-electroweak-model-the-derivative-cut-the-electroweak-chiral-lagrangian-and-the-matching-at-m-w_simplified.html">The Effective Theory of the Bosonic Electroweak Model: The Derivative Cut, the Electroweak Chiral Lagrangian and the Matching at $M_W$ (simplified)</a></p>
+<h3 id="the-gauge-promotion-the-anomaly-and-the-axioms">The Gauge Promotion, the Anomaly and the Axioms</h3>
+<p><a href="../articles_physics_simplified/the-gauge-identity-the-anomaly-and-the-axioms-of-the-bosonic-electroweak-model_simplified.html">The Gauge Identity, the Anomaly and the Axioms of the Bosonic Electroweak Model (simplified)</a></p>
+<h3 id="from-the-element-to-the-fluid-equations">From the Element to the Fluid Equations</h3>
+<p><a href="../articles_physics_simplified/the-bosonic-electroweak-fluid-the-gauge-and-scalar-charts-and-the-multi-fluid-rule_simplified.html">The Bosonic Electroweak Fluid: The Gauge and Scalar Charts and the Multi-Fluid Rule (simplified)</a></p>
+<h3 id="from-the-fluid-equations-to-the-thermodynamic-equations">From the Fluid Equations to the Thermodynamic Equations</h3>
+<p><a href="../articles_physics_simplified/the-bosonic-electroweak-thermodynamics-the-gauge-higgs-plasma-and-the-electroweak-phase-transition_simplified.html">The Bosonic Electroweak Thermodynamics: The Gauge-Higgs Plasma and the Electroweak Phase Transition (simplified)</a></p>
+<h3 id="the-informational-sector-multi-qubit-composition-entanglement-and-entropy">The Informational Sector: Multi-Qubit Composition, Entanglement and Entropy</h3>
+<p><a href="../articles_physics_simplified/the-informational-sector-in-the-bosonic-electroweak-model-the-real-doublet-the-gauge-redundancy-and-the-absence-of-entanglement-carriers_simplified.html">The Informational Sector in the Bosonic Electroweak Model: The Real Doublet, the Gauge Redundancy and the Absence of Entanglement Carriers (simplified)</a></p>
+<h3 id="neighbouring-objects-deformations-and-branches-not-taken">Neighbouring Objects, Deformations and Branches Not Taken</h3>
+<p><a href="../articles_physics_simplified/the-neighbouring-objects-of-the-bosonic-electroweak-model-electroweak-model-charged-proca-and-the-higgs-sector_simplified.html">The Neighbouring Objects of the Bosonic Electroweak Model: Electroweak Model, Charged Proca and the Higgs Sector (simplified)</a></p>
+<p><a href="../articles_physics_simplified/branches-not-taken-in-the-bosonic-electroweak-model-fermions-yukawa-couplings-and-the-chiral-wall_simplified.html">Branches Not Taken in the Bosonic Electroweak Model: Fermions, Yukawa Couplings and the Chiral Wall (simplified)</a></p>
+<h3 id="the-particular-cases">The Particular Cases</h3>
+<p><a href="../articles_physics_simplified/the-particular-cases-of-the-bosonic-electroweak-model-charged-proca-the-higgs-sector-and-the-free-bosonic-layer_simplified.html">The Particular Cases of the Bosonic Electroweak Model: Charged Proca, the Higgs Sector and the Free Bosonic Layer (simplified)</a></p>
+<p><a href="../articles_physics_simplified/the-charged-proca-case-in-the-bosonic-electroweak-model-w-coupled-to-a-without-z-and-the-higgs_simplified.html">The Charged Proca Case in the Bosonic Electroweak Model: $W^\pm$ Coupled to $A$ Without $Z$ and the Higgs (simplified)</a></p>
+<p><a href="../articles_physics_simplified/the-higgs-sector-one-real-scalar-without-gauge-fields_simplified.html">The Higgs Sector: One Real Scalar Without Gauge Fields (simplified)</a></p>
+<p><a href="../articles_physics_simplified/the-free-bosonic-layer-maxwell-proca-and-klein-gordon_simplified.html">The Free Bosonic Layer: Maxwell, Proca and Klein–Gordon (simplified)</a></p>
+<h3 id="approximations">Approximations</h3>
+<p><a href="../articles_physics_simplified/the-classical-limit-of-the-bosonic-electroweak-model-alpha-pi-and-the-loop-expansion_simplified.html">The Classical Limit of the Bosonic Electroweak Model: $\alpha/\pi$ and the Loop Expansion (simplified)</a></p>
+<p><a href="../articles_physics_simplified/the-non-relativistic-corner-of-the-bosonic-electroweak-model-the-scalar-and-the-longitudinal-w_simplified.html">The Non-Relativistic Corner of the Bosonic Electroweak Model: The Scalar and the Longitudinal $W$ (simplified)</a></p>
+<p><a href="../articles_physics_simplified/the-composite-corner-of-the-bosonic-electroweak-model-thomas-precession-is-absent-without-spin-half-carriers_simplified.html">The Composite Corner of the Bosonic Electroweak Model: Thomas Precession Is Absent Without Spin-Half Carriers (simplified)</a></p>
+<p><a href="../articles_physics_simplified/the-short-wavelength-corner-of-the-bosonic-electroweak-model-the-scalar-the-longitudinal-mode-and-the-equivalence-theorem_simplified.html">The Short-Wavelength Corner of the Bosonic Electroweak Model: The Scalar, the Longitudinal Mode and the Equivalence Theorem (simplified)</a></p>
+<p><a href="../articles_physics_simplified/the-decoupling-corner-of-the-bosonic-electroweak-model-lambda-at-m-w-and-the-bosonic-effective-theory_simplified.html">The Decoupling Corner of the Bosonic Electroweak Model: $\Lambda$ at $M_W$ and the Bosonic Effective Theory (simplified)</a></p>
+<p><a href="../articles_physics_simplified/the-mean-field-corner-of-the-bosonic-electroweak-model-n-2-and-the-doublet-gradient_simplified.html">The Mean-Field Corner of the Bosonic Electroweak Model: $N=2$ and the Doublet Gradient (simplified)</a></p>
+<p><a href="../articles_physics_simplified/the-strong-coupling-corner-of-the-bosonic-electroweak-model-the-higgs-quartic-and-the-unitarity-bound_simplified.html">The Strong-Coupling Corner of the Bosonic Electroweak Model: The Higgs Quartic and the Unitarity Bound (simplified)</a></p>
+<p><a href="../articles_physics_simplified/the-electroweak-phase-transition-at-finite-temperature-the-higgs-potential-without-fermions_simplified.html">The Electroweak Phase Transition at Finite Temperature: The Higgs Potential Without Fermions (simplified)</a></p>
+<p><a href="../articles_physics_simplified/the-running-of-the-higgs-quartic-the-gauge-and-scalar-contributions-without-a-top-loop_simplified.html">The Running of the Higgs Quartic: The Gauge and Scalar Contributions Without a Top Loop (simplified)</a></p>
+<p><a href="../articles_physics_simplified/the-stability-of-the-potential-the-bosonic-one-loop-effective-potential_simplified.html">The Stability of the Potential: The Bosonic One-Loop Effective Potential (simplified)</a></p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

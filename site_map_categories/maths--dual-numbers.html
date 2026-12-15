@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dual Numbers — Biquaternion Universe</title>
+  <meta name="description" content="Spectral Regularity and Degeneracy in the Dual-Number Algebra">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="dual-numbers">Dual Numbers</h1>
+
+
+<h3 id="algebra">Algebra</h3>
+<h4 id="the-algebra-and-its-vector-spaces">The Algebra and Its Vector Spaces</h4>
+<p><a href="../articles_maths/dual-numbers-algebra.html">Dual-Numbers Algebra</a></p>
+<p><a href="../articles_maths/worked-examples-in-the-dual-number-algebra.html">Worked Examples in the Dual-Number Algebra</a></p>
+<p><a href="../articles_maths/dual-number-subspaces.html">Dual-Number Subspaces</a></p>
+<h4 id="the-products-and-the-classes">The Products and the Classes</h4>
+<p><a href="../articles_maths/dual-numbers-ideals-and-the-maximal-ideal.html">Dual-Numbers Ideals and the Maximal Ideal</a></p>
+<p><a href="../articles_maths/dual-numbers-zero-divisors.html">Dual-Numbers Zero Divisors</a></p>
+<h4 id="the-forms-and-the-dual-norm">The Forms and the Dual Norm</h4>
+<p><a href="../articles_maths/dual-numbers-norm-and-invertibility.html">Dual-Numbers Norm and Invertibility</a></p>
+<h4 id="algebra-with-the-dual-norm">Algebra with the Dual Norm</h4>
+<p><a href="../articles_maths/dual-numbers-polar-decomposition.html">Dual-Numbers Polar Decomposition</a></p>
+<h4 id="spectral-algebra-with-the-dual-norm">Spectral Algebra with the Dual Norm</h4>
+<p><a href="../articles_maths/spectral-regularity-and-degeneracy-in-the-dual-number-algebra.html">Spectral Regularity and Degeneracy in the Dual-Number Algebra</a></p>
+<p><a href="../articles_maths/the-defective-sector-of-the-dual-number-algebra.html">The Defective Sector of the Dual-Number Algebra</a></p>
+<p><a href="../articles_maths/relations-between-the-dual-norm-and-spectral-degeneracy.html">Relations between the Dual Norm and Spectral Degeneracy</a></p>
+<h4 id="element-representations">Element Representations</h4>
+<p><a href="../articles_maths/dual-numbers-linear-representations.html">Dual-Numbers Linear Representations</a></p>
+<h4 id="matrix-representations">Matrix Representations</h4>
+<p><a href="../articles_maths/m2r-triangular-representation.html">$M_2(R)$ Triangular Representation</a></p>
+<p><a href="../articles_maths/m2r-triangular-representation-operators.html">$M_2(R)$ Triangular Representation : Operators</a></p>
+<h3 id="topology">Topology</h3>
+<p><a href="../articles_maths/dual-numbers-topology.html">Dual-Numbers Topology</a></p>
+<h3 id="analysis">Analysis</h3>
+<p><a href="../articles_maths/dual-numbers-analysis.html">Dual-Numbers Analysis</a></p>
+<p><a href="../articles_maths/dual-numbers-integration.html">Dual-Numbers Integration</a></p>
+<p><a href="../articles_maths/dual-numbers-special-functions.html">Dual-Numbers Special Functions</a></p>
+<p><a href="../articles_maths/dual-numbers-harmonic-analysis.html">Dual-Numbers Harmonic Analysis</a></p>
+<p><a href="../articles_maths/dual-numbers-exponential-and-lie-group-structure.html">Dual-Numbers Exponential and Lie Group Structure</a></p>
+<h3 id="geometry">Geometry</h3>
+<p><a href="../articles_maths/dual-numbers-null-quadric-and-projective-geometry.html">Dual-Numbers Null Quadric and Projective Geometry</a></p>
+<p><a href="../articles_maths/shears-and-parabolic-rotations.html">Shears and Parabolic Rotations</a></p>
+<p><a href="../articles_maths/dual-numbers-automorphisms-and-derivations.html">Dual-Numbers Automorphisms and Derivations</a></p>
+<h4 id="fractal-geometry">Fractal Geometry</h4>
+<p><a href="../articles_maths/the-dual-number-quadratic-family.html">The Dual-Number Quadratic Family</a></p>
+<p><a href="../articles_maths/the-infinitesimal-dynamics-of-the-dual-numbers.html">The Infinitesimal Dynamics of the Dual Numbers</a></p>
+<p><a href="../articles_maths/the-dual-number-iterated-function-systems.html">The Dual-Number Iterated Function Systems</a></p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

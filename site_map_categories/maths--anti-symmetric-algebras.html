@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Anti-symmetric Algebras — Biquaternion Universe</title>
+  <meta name="description" content="Reflections as Signed Two-Sided Operators on a Graded Algebra">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="anti-symmetric-algebras">Anti-symmetric Algebras</h1>
+
+
+<h3 id="theory">Theory</h3>
+<p><a href="../articles_maths/exterior-powers.html">Exterior Powers</a></p>
+<p><a href="../articles_maths/the-exterior-algebra.html">The Exterior Algebra</a></p>
+<p><a href="../articles_maths/the-determinant-and-alternating-forms.html">The Determinant and Alternating Forms</a></p>
+<p><a href="../articles_maths/lie-algebras-a-general-introduction.html">Lie Algebras: A General Introduction</a></p>
+<p><a href="../articles_maths/universal-enveloping-algebras.html">Universal Enveloping Algebras</a></p>
+<p><a href="../articles_maths/structure-of-lie-algebras.html">Structure of Lie Algebras</a></p>
+<p><a href="../articles_maths/root-systems-and-classification.html">Root Systems and Classification</a></p>
+<p><a href="../articles_maths/representations-of-lie-algebras.html">Representations of Lie Algebras</a></p>
+<p><a href="../articles_maths/lie-algebra-cohomology.html">Lie Algebra Cohomology</a></p>
+<p><a href="../articles_maths/vertex-algebras.html">Vertex Algebras</a></p>
+<p><a href="../articles_maths/superalgebras-and-graded-structures.html">Superalgebras and Graded Structures</a></p>
+<p><a href="../articles_maths/graded-lie-algebras-and-lie-superalgebras.html">Graded Lie Algebras and Lie Superalgebras</a></p>
+<p><a href="../articles_maths/poisson-and-gerstenhaber-algebras.html">Poisson and Gerstenhaber Algebras</a></p>
+<h3 id="operator-theory">Operator Theory</h3>
+<p><a href="../articles_maths/derivations-of-a-lie-algebra.html">Derivations of a Lie Algebra</a></p>
+<p><a href="../articles_maths/the-casimir-operator.html">The Casimir Operator</a></p>
+<p><a href="../articles_maths/the-cartan-operator.html">The Cartan Operator</a></p>
+<p><a href="../articles_maths/the-exterior-derivative-on-the-lie-algebra.html">The Exterior Derivative on the Lie Algebra</a></p>
+<p><a href="../articles_maths/the-killing-form-operator.html">The Killing Form Operator</a></p>
+<p><a href="../articles_maths/the-adjoint-action-of-a-lie-algebra.html">The Adjoint Action of a Lie Algebra</a></p>
+<p><a href="../articles_maths/the-commutator-operator.html">The Commutator Operator</a></p>
+<p><a href="../articles_maths/the-signed-two-sided-operator-on-a-graded-algebra.html">The Signed Two-Sided Operator on a Graded Algebra</a></p>
+<p><a href="../articles_maths/reflections-as-signed-two-sided-operators-on-a-graded-algebra.html">Reflections as Signed Two-Sided Operators on a Graded Algebra</a></p>
+<p><a href="../articles_maths/the-signed-left-multiplication-on-a-graded-algebra.html">The Signed Left Multiplication on a Graded Algebra</a></p>
+<p><a href="../articles_maths/the-graded-action-on-a-module-over-a-graded-algebra.html">The Graded Action on a Module over a Graded Algebra</a></p>
+<h3 id="theory_1">* Theory</h3>
+<p><a href="../articles_maths/the-anti-hermitian-part-of-an-algebra.html">The Anti-Hermitian Part of an Algebra</a></p>
+<p><a href="../articles_maths/real-forms-of-a-complex-lie-algebra.html">Real Forms of a Complex Lie Algebra</a></p>
+<p><a href="../articles_maths/involutive-lie-superalgebras.html">Involutive Lie Superalgebras</a></p>
+<p><a href="../articles_maths/involutions-of-the-exterior-algebra.html">Involutions of the Exterior Algebra</a></p>
+<p><a href="../articles_maths/involutions-of-the-universal-enveloping-algebra.html">Involutions of the Universal Enveloping Algebra</a></p>
+<p><a href="../articles_maths/graded-lie-algebras-with-an-involution.html">Graded Lie Algebras with an Involution</a></p>
+<p><a href="../articles_maths/symmetric-pairs-of-a-lie-algebra.html">Symmetric Pairs of a Lie Algebra</a></p>
+<h3 id="operator-theory_1">* Operator Theory</h3>
+<p><a href="../articles_maths/the-casimir-operator-and-the-involution.html">The Casimir Operator and the Involution</a></p>
+<p><a href="../articles_maths/involutions-of-the-enveloping-algebra.html">Involutions of the Enveloping Algebra</a></p>
+<p><a href="../articles_maths/the-involution-on-the-exterior-derivative.html">The Involution on the Exterior Derivative</a></p>
+<p><a href="../articles_maths/the-adjoint-representation-and-the-involution.html">The Adjoint Representation and the Involution</a></p>
+<p><a href="../articles_maths/the-signed-adjoint-two-sided-operator-on-a-graded-algebra.html">The Signed Adjoint Two-Sided Operator on a Graded Algebra</a></p>
+<p><a href="../articles_maths/the-signed-adjoint-of-the-reflection-on-a-graded-algebra.html">The Signed Adjoint of the Reflection on a Graded Algebra</a></p>
+<p><a href="../articles_maths/the-signed-adjoint-of-the-left-multiplication-on-a-graded-algebra.html">The Signed Adjoint of the Left Multiplication on a Graded Algebra</a></p>
+<p><a href="../articles_maths/the-graded-adjoint-action-on-a-module-over-a-graded-algebra.html">The Graded Adjoint Action on a Module over a Graded Algebra</a></p>
+<h3 id="applications">Applications</h3>
+<p><a href="../articles_maths/grassmann-variables-and-berezin-integration.html">Grassmann Variables and Berezin Integration</a></p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

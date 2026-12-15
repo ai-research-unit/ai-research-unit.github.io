@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Topology on Rings and Fields — Biquaternion Universe</title>
+  <meta name="description" content="The Left and Right Multiplication Operators on a Topological Ring">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="topology-on-rings-and-fields">Topology on Rings and Fields</h1>
+
+
+<h3 id="theory">Theory</h3>
+<p><a href="../articles_maths/topological-rings-and-fields.html">Topological Rings and Fields</a></p>
+<p><a href="../articles_maths/absolute-values-valuations-and-completions.html">Absolute Values, Valuations and Completions</a></p>
+<p><a href="../articles_maths/local-fields.html">Local Fields</a></p>
+<p><a href="../articles_maths/adeles-and-ideles.html">Adeles and Ideles</a></p>
+<p><a href="../articles_maths/rigid-analytic-geometry.html">Rigid Analytic Geometry</a></p>
+<p><a href="../articles_maths/berkovich-spaces.html">Berkovich Spaces</a></p>
+<p><a href="../articles_maths/formal-schemes.html">Formal Schemes</a></p>
+<p><a href="../articles_maths/adic-spaces.html">Adic Spaces</a></p>
+<p><a href="../articles_maths/perfectoid-spaces.html">Perfectoid Spaces</a></p>
+<h3 id="operator-theory">Operator Theory</h3>
+<p><a href="../articles_maths/operators-on-a-topological-ring.html">Operators on a Topological Ring</a></p>
+<p><a href="../articles_maths/the-completion-operator.html">The Completion Operator</a></p>
+<p><a href="../articles_maths/the-residue-operator-of-a-valued-field.html">The Residue Operator of a Valued Field</a></p>
+<p><a href="../articles_maths/the-frobenius-automorphism-of-a-finite-field.html">The Frobenius Automorphism of a Finite Field</a></p>
+<p><a href="../articles_maths/the-valuation-operator.html">The Valuation Operator</a></p>
+<p><a href="../articles_maths/operators-on-a-non-archimedean-field.html">Operators on a Non-Archimedean Field</a></p>
+<p><a href="../articles_maths/the-left-and-right-multiplication-operators-on-a-topological-ring.html">The Left and Right Multiplication Operators on a Topological Ring</a></p>
+<p><a href="../articles_maths/the-signed-two-sided-operator-on-a-topological-ring.html">The Signed Two-Sided Operator on a Topological Ring</a></p>
+<p><a href="../articles_maths/reflections-as-signed-two-sided-operators-on-a-topological-ring.html">Reflections as Signed Two-Sided Operators on a Topological Ring</a></p>
+<p><a href="../articles_maths/the-signed-left-multiplication-on-a-topological-ring.html">The Signed Left Multiplication on a Topological Ring</a></p>
+<p><a href="../articles_maths/the-graded-action-on-a-module-over-a-topological-ring.html">The Graded Action on a Module over a Topological Ring</a></p>
+<h3 id="theory_1">* Theory</h3>
+<p><a href="../articles_maths/involutive-topological-rings-and-fields.html">Involutive Topological Rings and Fields</a></p>
+<p><a href="../articles_maths/the-involution-and-the-completion-of-a-ring.html">The Involution and the Completion of a Ring</a></p>
+<p><a href="../articles_maths/involutive-valued-fields.html">Involutive Valued Fields</a></p>
+<p><a href="../articles_maths/involutive-local-fields.html">Involutive Local Fields</a></p>
+<p><a href="../articles_maths/involutions-of-a-non-archimedean-field.html">Involutions of a Non-Archimedean Field</a></p>
+<p><a href="../articles_maths/involutive-topological-division-rings.html">Involutive Topological Division Rings</a></p>
+<h3 id="operator-theory_1">* Operator Theory</h3>
+<p><a href="../articles_maths/the-involution-on-bounded-operators-of-a-ring.html">The Involution on Bounded Operators of a Ring</a></p>
+<p><a href="../articles_maths/adjoints-under-the-residue-pairing.html">Adjoints under the Residue Pairing</a></p>
+<p><a href="../articles_maths/the-adjoint-under-a-hermitian-valuation.html">The Adjoint under a Hermitian Valuation</a></p>
+<p><a href="../articles_maths/the-adjoint-of-the-left-multiplication-on-a-topological-ring.html">The Adjoint of the Left Multiplication on a Topological Ring</a></p>
+<p><a href="../articles_maths/the-signed-adjoint-two-sided-operator-on-a-topological-ring.html">The Signed Adjoint Two-Sided Operator on a Topological Ring</a></p>
+<p><a href="../articles_maths/the-signed-adjoint-of-the-reflection-on-a-topological-ring.html">The Signed Adjoint of the Reflection on a Topological Ring</a></p>
+<p><a href="../articles_maths/the-signed-adjoint-of-the-left-multiplication-on-a-topological-ring.html">The Signed Adjoint of the Left Multiplication on a Topological Ring</a></p>
+<p><a href="../articles_maths/the-graded-adjoint-action-on-a-module-over-a-topological-ring.html">The Graded Adjoint Action on a Module over a Topological Ring</a></p>
+<h3 id="applications">Applications</h3>
+<p><a href="../articles_maths/the-p-adic-numbers.html">The $p$-adic Numbers</a></p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

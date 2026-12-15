@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Symmetric Algebras — Biquaternion Universe</title>
+  <meta name="description" content="The Lie–Jordan Decomposition of a Bilinear Product and the Jordan Triple System">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="symmetric-algebras">Symmetric Algebras</h1>
+
+
+<h3 id="theory">Theory</h3>
+<p><a href="../articles_maths/symmetric-powers.html">Symmetric Powers</a></p>
+<p><a href="../articles_maths/the-symmetric-algebra-of-a-module.html">The Symmetric Algebra of a Module</a></p>
+<p><a href="../articles_maths/divided-powers.html">Divided Powers</a></p>
+<p><a href="../articles_maths/jordan-algebras.html">Jordan Algebras</a></p>
+<p><a href="../articles_maths/the-eigenvalue-decomposition-in-a-jordan-algebra.html">The Eigenvalue Decomposition in a Jordan Algebra</a></p>
+<p><a href="../articles_maths/special-and-exceptional-jordan-algebras.html">Special and Exceptional Jordan Algebras</a></p>
+<p><a href="../articles_maths/determinants-in-jordan-matrix-algebras.html">Determinants in Jordan Matrix Algebras</a></p>
+<p><a href="../articles_maths/the-lie-jordan-decomposition-of-a-bilinear-product-and-the-jordan-triple-system.html">The Lie–Jordan Decomposition of a Bilinear Product and the Jordan Triple System</a></p>
+<p><a href="../articles_maths/commutative-algebras.html">Commutative Algebras</a></p>
+<p><a href="../articles_maths/formal-power-series-and-completion.html">Formal Power Series and Completion</a></p>
+<p><a href="../articles_maths/hecke-algebras.html">Hecke Algebras</a></p>
+<p><a href="../articles_maths/macdonald-and-hall-littlewood-polynomials.html">Macdonald and Hall–Littlewood Polynomials</a></p>
+<h3 id="operator-theory">Operator Theory</h3>
+<p><a href="../articles_maths/multiplication-operators-on-a-commutative-algebra.html">Multiplication Operators on a Commutative Algebra</a></p>
+<p><a href="../articles_maths/the-jordan-multiplication-operators.html">The Jordan Multiplication Operators</a></p>
+<p><a href="../articles_maths/operators-on-the-symmetric-algebra.html">Operators on the Symmetric Algebra</a></p>
+<p><a href="../articles_maths/the-derivations-of-a-commutative-algebra.html">The Derivations of a Commutative Algebra</a></p>
+<p><a href="../articles_maths/the-polarisation-operator.html">The Polarisation Operator</a></p>
+<p><a href="../articles_maths/the-left-and-right-multiplication-operators-on-a-jordan-algebra.html">The Left and Right Multiplication Operators on a Jordan Algebra</a></p>
+<p><a href="../articles_maths/the-signed-two-sided-operator-on-a-jordan-algebra.html">The Signed Two-Sided Operator on a Jordan Algebra</a></p>
+<p><a href="../articles_maths/reflections-as-signed-two-sided-operators-on-a-jordan-algebra.html">Reflections as Signed Two-Sided Operators on a Jordan Algebra</a></p>
+<p><a href="../articles_maths/the-signed-left-multiplication-on-a-jordan-algebra.html">The Signed Left Multiplication on a Jordan Algebra</a></p>
+<p><a href="../articles_maths/the-graded-action-on-a-module-over-a-jordan-algebra.html">The Graded Action on a Module over a Jordan Algebra</a></p>
+<h3 id="theory_1">* Theory</h3>
+<p><a href="../articles_maths/the-self-adjoint-part-of-an-algebra.html">The Self-Adjoint Part of an Algebra</a></p>
+<p><a href="../articles_maths/jordan-algebras-with-an-involution.html">Jordan Algebras with an Involution</a></p>
+<p><a href="../articles_maths/the-symmetric-algebra-of-a-module-with-an-involution.html">The Symmetric Algebra of a Module with an Involution</a></p>
+<p><a href="../articles_maths/commutative-algebras-with-an-involution.html">Commutative Algebras with an Involution</a></p>
+<p><a href="../articles_maths/real-forms-and-the-descent-of-an-algebra.html">Real Forms and the Descent of an Algebra</a></p>
+<p><a href="../articles_maths/formally-real-algebras-and-the-sum-of-squares.html">Formally Real Algebras and the Sum of Squares</a></p>
+<p><a href="../articles_maths/the-symmetric-powers-of-an-involutive-module.html">The Symmetric Powers of an Involutive Module</a></p>
+<p><a href="../articles_maths/jordan-triples-with-an-involution.html">Jordan Triples with an Involution</a></p>
+<p><a href="../articles_maths/involution-invariant-ideals-of-the-symmetric-algebra.html">Involution-Invariant Ideals of the Symmetric Algebra</a></p>
+<h3 id="operator-theory_1">* Operator Theory</h3>
+<p><a href="../articles_maths/involutions-of-the-multiplication-operators.html">Involutions of the Multiplication Operators</a></p>
+<p><a href="../articles_maths/adjoints-in-a-commutative-involutive-algebra.html">Adjoints in a Commutative Involutive Algebra</a></p>
+<p><a href="../articles_maths/the-involution-on-the-multiplication-operators.html">The Involution on the Multiplication Operators</a></p>
+<p><a href="../articles_maths/the-adjoint-in-the-symmetric-algebra.html">The Adjoint in the Symmetric Algebra</a></p>
+<p><a href="../articles_maths/the-adjoint-of-the-left-multiplication-on-a-jordan-algebra.html">The Adjoint of the Left Multiplication on a Jordan Algebra</a></p>
+<p><a href="../articles_maths/the-signed-adjoint-two-sided-operator-on-a-jordan-algebra.html">The Signed Adjoint Two-Sided Operator on a Jordan Algebra</a></p>
+<p><a href="../articles_maths/the-signed-adjoint-of-the-reflection-on-a-jordan-algebra.html">The Signed Adjoint of the Reflection on a Jordan Algebra</a></p>
+<p><a href="../articles_maths/the-signed-adjoint-of-the-left-multiplication-on-a-jordan-algebra.html">The Signed Adjoint of the Left Multiplication on a Jordan Algebra</a></p>
+<p><a href="../articles_maths/the-graded-adjoint-action-on-a-module-over-a-jordan-algebra.html">The Graded Adjoint Action on a Module over a Jordan Algebra</a></p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Algebraic Topology — Biquaternion Universe</title>
+  <meta name="description" content="">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="algebraic-topology">Algebraic Topology</h1>
+
+
+<h3 id="theory">Theory</h3>
+<p><a href="../articles_maths/the-fundamental-group-and-covering-spaces.html">The Fundamental Group and Covering Spaces</a></p>
+<p><a href="../articles_maths/cw-complexes-and-cellular-approximation.html">CW Complexes and Cellular Approximation</a></p>
+<p><a href="../articles_maths/simplicial-and-singular-homology.html">Simplicial and Singular Homology</a></p>
+<p><a href="../articles_maths/cohomology-and-the-universal-coefficient-theorem.html">Cohomology and the Universal Coefficient Theorem</a></p>
+<p><a href="../articles_maths/cup-and-cap-products.html">Cup and Cap Products</a></p>
+<p><a href="../articles_maths/poincare-duality.html">Poincaré Duality</a></p>
+<p><a href="../articles_maths/homotopy-groups-and-fibrations.html">Homotopy Groups and Fibrations</a></p>
+<p><a href="../articles_maths/classifying-spaces-and-cohomology-operations.html">Classifying Spaces and Cohomology Operations</a></p>
+<p><a href="../articles_maths/the-leray-serre-spectral-sequence.html">The Leray–Serre Spectral Sequence</a></p>
+<p><a href="../articles_maths/model-categories-and-homotopy-theory.html">Model Categories and Homotopy Theory</a></p>
+<p><a href="../articles_maths/higher-algebra-and-higher-categories.html">Higher Algebra and Higher Categories</a></p>
+<p><a href="../articles_maths/stable-homotopy-theory.html">Stable Homotopy Theory</a></p>
+<p><a href="../articles_maths/higher-algebraic-k-theory.html">Higher Algebraic K-Theory</a></p>
+<p><a href="../articles_maths/ramification-sequences-and-bezoutian-forms.html">Ramification Sequences and Bezoutian Forms</a></p>
+<p><a href="../articles_maths/degree-theory-and-the-brouwer-fixed-point-theorem.html">Degree Theory and the Brouwer Fixed Point Theorem</a></p>
+<h3 id="operator-theory">Operator Theory</h3>
+<p><a href="../articles_maths/the-transfer-map.html">The Transfer Map</a></p>
+<p><a href="../articles_maths/equivariant-maps-as-operators.html">Equivariant Maps as Operators</a></p>
+<p><a href="../articles_maths/the-boundary-operator.html">The Boundary Operator</a></p>
+<p><a href="../articles_maths/the-cup-product-as-an-operator.html">The Cup Product as an Operator</a></p>
+<p><a href="../articles_maths/the-suspension-operator.html">The Suspension Operator</a></p>
+<p><a href="../articles_maths/the-boundary-operator-of-a-simplicial-complex.html">The Boundary Operator of a Simplicial Complex</a></p>
+<h3 id="theory_1">* Theory</h3>
+<p><a href="../articles_maths/equivariant-cohomology.html">Equivariant Cohomology</a></p>
+<p><a href="../articles_maths/equivariant-homotopy-theory.html">Equivariant Homotopy Theory</a></p>
+<p><a href="../articles_maths/equivariant-k-theory.html">Equivariant K-Theory</a></p>
+<p><a href="../articles_maths/the-mod-2-cohomology-of-an-involution.html">The Mod 2 Cohomology of an Involution</a></p>
+<p><a href="../articles_maths/smith-theory-and-the-fixed-sets-of-periodic-maps.html">Smith Theory and the Fixed Sets of Periodic Maps</a></p>
+<p><a href="../articles_maths/the-transfer-and-the-involution.html">The Transfer and the Involution</a></p>
+<p><a href="../articles_maths/the-gysin-sequence-of-a-two-fold-covering.html">The Gysin Sequence of a Two-Fold Covering</a></p>
+<p><a href="../articles_maths/the-cohomology-of-an-orbit-space.html">The Cohomology of an Orbit Space</a></p>
+<p><a href="../articles_maths/equivariant-obstruction-theory.html">Equivariant Obstruction Theory</a></p>
+<h3 id="operator-theory_1">* Operator Theory</h3>
+<p><a href="../articles_maths/equivariant-operators-and-the-transfer.html">Equivariant Operators and the Transfer</a></p>
+<p><a href="../articles_maths/the-borel-construction-on-operators.html">The Borel Construction on Operators</a></p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

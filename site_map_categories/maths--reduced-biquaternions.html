@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reduced Biquaternions — Biquaternion Universe</title>
+  <meta name="description" content="The Non-Negative Cone and the Coordinatewise Order of the Reduced Biquaternions">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="reduced-biquaternions">Reduced Biquaternions</h1>
+
+
+<h3 id="algebra">Algebra</h3>
+<h4 id="the-algebra-and-its-vector-spaces">The Algebra and Its Vector Spaces</h4>
+<p><a href="../articles_maths/reduced-biquaternion-space.html">Reduced Biquaternion Space</a></p>
+<p><a href="../articles_maths/reduced-biquaternions-as-a-vector-space-over-r-and-c.html">Reduced Biquaternions as a Vector Space over $\mathbb{R}$ and $\mathbb{C}$</a></p>
+<p><a href="../articles_maths/the-two-involutions-and-the-group-of-involutions.html">The Two Involutions and the Group of Involutions</a></p>
+<p><a href="../articles_maths/the-four-products-their-forms-and-their-algebraic-norms.html">The Four Products, Their Forms and Their Algebraic Norms</a></p>
+<p><a href="../articles_maths/the-non-negative-cone-and-the-coordinatewise-order-of-the-reduced-biquaternions.html">The Non-Negative Cone and the Coordinatewise Order of the Reduced Biquaternions</a></p>
+<h4 id="the-products-and-the-classes">The Products and the Classes</h4>
+<p><a href="../articles_maths/introduction-to-the-algebra-of-the-reduced-biquaternions.html">Introduction to the Algebra of the Reduced Biquaternions</a></p>
+<p><a href="../articles_maths/the-specificities-of-the-algebra-of-the-reduced-biquaternions.html">The Specificities of the Algebra of the Reduced Biquaternions</a></p>
+<p><a href="../articles_maths/square-roots-of-one-and-the-idempotents-of-the-algebra-of-the-reduced-biquaternions.html">Square Roots of One and the Idempotents of the Algebra of the Reduced Biquaternions</a></p>
+<p><a href="../articles_maths/square-roots-of-zero-and-the-nilpotents-of-the-algebra-of-the-reduced-biquaternions.html">Square Roots of Zero and the Nilpotents of the Algebra of the Reduced Biquaternions</a></p>
+<p><a href="../articles_maths/square-roots-of-a-general-element-in-the-algebra-of-the-reduced-biquaternions.html">Square Roots of a General Element in the Algebra of the Reduced Biquaternions</a></p>
+<p><a href="../articles_maths/ideals-and-peirce-decomposition-of-the-algebra-of-the-reduced-biquaternions.html">Ideals and Peirce Decomposition of the Algebra of the Reduced Biquaternions</a></p>
+<p><a href="../articles_maths/the-peirce-decomposition-of-the-reduced-biquaternion-algebra.html">The Peirce Decomposition of the Reduced Biquaternion Algebra</a></p>
+<p><a href="../articles_maths/the-peirce-basis-of-the-reduced-biquaternion-algebra.html">The Peirce Basis of the Reduced Biquaternion Algebra</a></p>
+<p><a href="../articles_maths/spinors-as-peirce-coordinates-in-the-reduced-biquaternion-algebra.html">Spinors as Peirce Coordinates in the Reduced Biquaternion Algebra</a></p>
+<h4 id="the-forms-and-the-reduced-norm">The Forms and the Reduced Norm</h4>
+<p><a href="../articles_maths/the-forms-of-the-algebra-of-the-reduced-biquaternions.html">The Forms of the Algebra of the Reduced Biquaternions</a></p>
+<p><a href="../articles_maths/norm-and-invertibility-in-the-algebra-of-the-reduced-biquaternions.html">Norm and Invertibility in the Algebra of the Reduced Biquaternions</a></p>
+<p><a href="../articles_maths/the-group-of-invertibles-of-the-algebra-of-the-reduced-biquaternions.html">The Group of Invertibles of the Algebra of the Reduced Biquaternions</a></p>
+<p><a href="../articles_maths/zero-divisors-of-the-algebra-of-the-reduced-biquaternions.html">Zero Divisors of the Algebra of the Reduced Biquaternions</a></p>
+<p><a href="../articles_maths/annihilators-of-the-algebra-of-the-reduced-biquaternions.html">Annihilators of the Algebra of the Reduced Biquaternions</a></p>
+<h4 id="algebra-with-the-reduced-norm">Algebra with the Reduced Norm</h4>
+<p><a href="../articles_maths/modulus-unit-polar-decomposition-of-reduced-biquaternions.html">Modulus–Unit Polar Decomposition of Reduced Biquaternions</a></p>
+<p><a href="../articles_maths/rational-chart-polar-decomposition-of-reduced-biquaternions.html">Rational-Chart Polar Decomposition of Reduced Biquaternions</a></p>
+<h4 id="spectral-algebra-with-the-reduced-norm">Spectral Algebra with the Reduced Norm</h4>
+<p><a href="../articles_maths/spectral-regularity-and-degeneracy-in-the-reduced-biquaternion-algebra.html">Spectral Regularity and Degeneracy in the Reduced Biquaternion Algebra</a></p>
+<p><a href="../articles_maths/eigenvalue-decomposition-and-eigenbasis-of-a-reduced-biquaternion.html">Eigenvalue Decomposition and Eigenbasis of a Reduced Biquaternion</a></p>
+<p><a href="../articles_maths/worked-examples-of-eigenbasis-of-a-reduced-biquaternion.html">Worked Examples of Eigenbasis of a Reduced Biquaternion</a></p>
+<p><a href="../articles_maths/relations-between-the-reduced-norm-and-spectral-regularity-and-degeneracy.html">Relations between the Reduced Norm and Spectral Regularity and Degeneracy</a></p>
+<p><a href="../articles_maths/the-four-sectors-of-the-reduced-biquaternion-algebra.html">The Four Sectors of the Reduced Biquaternion Algebra</a></p>
+<h4 id="remarkable-subspaces">Remarkable Subspaces</h4>
+<p><a href="../articles_maths/introduction-to-the-remarkable-subspaces.html">Introduction to the Remarkable Subspaces</a></p>
+<p><a href="../articles_maths/decompositions-along-the-remarkable-subspaces.html">Decompositions Along the Remarkable Subspaces</a></p>
+<p><a href="../articles_maths/comparison-of-the-remarkable-subspaces.html">Comparison of the Remarkable Subspaces</a></p>
+<h4 id="element-representations">Element Representations</h4>
+<p><a href="../articles_maths/introduction-to-reduced-biquaternion-linear-representations.html">Introduction to Reduced Biquaternion Linear Representations</a></p>
+<p><a href="../articles_maths/the-four-vector-element-representation-of-the-reduced-biquaternions.html">The Four-Vector Element Representation of the Reduced Biquaternions</a></p>
+<p><a href="../articles_maths/reduced-biquaternion-algebraic-presentations.html">Reduced Biquaternion Algebraic Presentations</a></p>
+<h4 id="matrix-representations">Matrix Representations</h4>
+<p><a href="../articles_maths/m2c-reduced-representation.html">$M_2(\mathbb{C})$ Reduced Representation</a></p>
+<p><a href="../articles_maths/m2c-reduced-representation-operators.html">$M_2(\mathbb{C})$ Reduced Representation : Operators</a></p>
+<h3 id="topology">Topology</h3>
+<h4 id="introduction-to-topology-on-the-reduced-biquaternions">Introduction to Topology on the Reduced Biquaternions</h4>
+<p><a href="../articles_maths/topology-in-the-space-of-reduced-biquaternions.html">Topology in the Space of Reduced Biquaternions</a></p>
+<h4 id="topology-of-the-reduced-biquaternion-algebra">Topology of the Reduced Biquaternion Algebra</h4>
+<p><a href="../articles_maths/the-euclidean-topology-of-the-reduced-biquaternion-algebra.html">The Euclidean Topology of the Reduced Biquaternion Algebra</a></p>
+<h4 id="metrics-of-the-reduced-biquaternion-algebra">Metrics of the Reduced Biquaternion Algebra</h4>
+<p><a href="../articles_maths/topology-and-metric-for-each-of-the-operations.html">Topology and Metric for Each of the Operations</a></p>
+<h3 id="analysis">Analysis</h3>
+<p><a href="../articles_maths/reduced-biquaternion-analysis.html">Reduced Biquaternion Analysis</a></p>
+<p><a href="../articles_maths/reduced-biquaternion-regular-functions.html">Reduced Biquaternion Regular Functions</a></p>
+<p><a href="../articles_maths/reduced-biquaternion-spectral-theory.html">Reduced Biquaternion Spectral Theory</a></p>
+<p><a href="../articles_maths/reduced-biquaternion-integration.html">Reduced Biquaternion Integration</a></p>
+<p><a href="../articles_maths/reduced-biquaternion-elementary-functions.html">Reduced Biquaternion Elementary Functions</a></p>
+<p><a href="../articles_maths/reduced-biquaternion-higher-special-functions.html">Reduced Biquaternion Higher Special Functions</a></p>
+<p><a href="../articles_maths/reduced-biquaternion-lie-group-and-exponential-structure.html">Reduced Biquaternion Lie Group and Exponential Structure</a></p>
+<p><a href="../articles_maths/reduced-biquaternion-discrete-harmonic-analysis.html">Reduced Biquaternion Discrete Harmonic Analysis</a></p>
+<p><a href="../articles_maths/reduced-biquaternion-continuous-harmonic-analysis.html">Reduced Biquaternion Continuous Harmonic Analysis</a></p>
+<p><a href="../articles_maths/fueter-theory-for-reduced-biquaternions.html">Fueter Theory for Reduced Biquaternions</a></p>
+<h4 id="polar-decomposition-of-reduced-biquaternions">Polar Decomposition of Reduced Biquaternions</h4>
+<p><a href="../articles_maths/polar-decomposition-of-reduced-biquaternions.html">Polar Decomposition of Reduced Biquaternions</a></p>
+<p><a href="../articles_maths/worked-examples-of-polar-decomposition-of-reduced-biquaternions.html">Worked Examples of Polar Decomposition of Reduced Biquaternions</a></p>
+<p><a href="../articles_maths/relations-between-polar-decomposition-and-eigenbasis-of-a-reduced-biquaternion.html">Relations between Polar Decomposition and Eigenbasis of a Reduced Biquaternion</a></p>
+<p><a href="../articles_maths/worked-examples-of-polar-decomposition-with-eigenbasis-of-reduced-biquaternions.html">Worked Examples of Polar Decomposition with Eigenbasis of Reduced Biquaternions</a></p>
+<h3 id="geometry">Geometry</h3>
+<p><a href="../articles_maths/reduced-biquaternion-rotations-and-lorentz-transformations.html">Reduced Biquaternion Rotations and Lorentz Transformations</a></p>
+<p><a href="../articles_maths/reduced-biquaternion-automorphisms-and-derivations.html">Reduced Biquaternion Automorphisms and Derivations</a></p>
+<p><a href="../articles_maths/the-null-quadric-and-its-projective-geometry.html">The Null Quadric and Its Projective Geometry</a></p>
+<p><a href="../articles_maths/reduced-biquaternion-versors-and-the-orthogonal-group.html">Reduced Biquaternion Versors and the Orthogonal Group</a></p>
+<p><a href="../articles_maths/the-unitary-group-of-the-reduced-biquaternion-algebra.html">The Unitary Group of the Reduced Biquaternion Algebra</a></p>
+<p><a href="../articles_maths/reduced-biquaternions-and-hyperbolic-geometry.html">Reduced Biquaternions and Hyperbolic Geometry</a></p>
+<p><a href="../articles_maths/reduced-biquaternion-objects-and-their-matrix-correspondences.html">Reduced Biquaternion Objects and Their Matrix Correspondences</a></p>
+<p><a href="../articles_maths/reduced-biquaternion-spin-geometry.html">Reduced Biquaternion Spin Geometry</a></p>
+<h4 id="fractal-geometry">Fractal Geometry</h4>
+<p><a href="../articles_maths/the-reduced-biquaternion-quadratic-map-and-its-julia-sets.html">The Reduced Biquaternion Quadratic Map and Its Julia Sets</a></p>
+<p><a href="../articles_maths/the-idempotent-decomposition-and-the-split-fractal-of-the-reduced-biquaternions.html">The Idempotent Decomposition and the Split Fractal of the Reduced Biquaternions</a></p>
+<p><a href="../articles_maths/the-slices-of-the-reduced-biquaternion-julia-sets.html">The Slices of the Reduced Biquaternion Julia Sets</a></p>
+<p><a href="../articles_maths/the-reduced-biquaternion-iterated-function-systems.html">The Reduced Biquaternion Iterated Function Systems</a></p>
+<p><a href="../articles_maths/the-reduced-biquaternion-mandelbrot-set-and-the-connectedness-locus.html">The Reduced Biquaternion Mandelbrot Set and the Connectedness Locus</a></p>
+<p><a href="../articles_maths/the-hausdorff-dimension-of-the-reduced-biquaternion-julia-sets.html">The Hausdorff Dimension of the Reduced Biquaternion Julia Sets</a></p>
+<h3 id="applications">Applications</h3>
+<p><a href="../articles_maths/least-squares-and-total-least-squares-over-the-reduced-biquaternions.html">Least Squares and Total Least Squares over the Reduced Biquaternions</a></p>
+<p><a href="../articles_maths/matrix-equations-and-structured-solutions-over-the-reduced-biquaternions.html">Matrix Equations and Structured Solutions over the Reduced Biquaternions</a></p>
+<p><a href="../articles_maths/hermitian-solutions-of-the-pair-matrix-equation-over-the-reduced-biquaternions.html">Hermitian Solutions of the Pair Matrix Equation over the Reduced Biquaternions</a></p>
+<p><a href="../articles_maths/non-negative-matrix-factorization-over-the-reduced-biquaternions.html">Non-Negative Matrix Factorization over the Reduced Biquaternions</a></p>
+<h4 id="tensors">Tensors</h4>
+<p><a href="../articles_maths/reduced-biquaternion-tensors-as-a-vector-space.html">Reduced Biquaternion Tensors as a Vector Space</a></p>
+<p><a href="../articles_maths/the-einstein-product-of-reduced-biquaternion-tensors.html">The Einstein Product of Reduced Biquaternion Tensors</a></p>
+<p><a href="../articles_maths/the-t-product-of-reduced-biquaternion-tensors.html">The t-Product of Reduced Biquaternion Tensors</a></p>
+<p><a href="../articles_maths/the-singular-value-decomposition-of-a-reduced-biquaternion-tensor.html">The Singular Value Decomposition of a Reduced Biquaternion Tensor</a></p>
+<p><a href="../articles_maths/eigenvalues-and-eigentensors-of-a-reduced-biquaternion-tensor-and-the-gershgorin-theorem.html">Eigenvalues and Eigentensors of a Reduced Biquaternion Tensor and the Gershgorin Theorem</a></p>
+<p><a href="../articles_maths/the-moore-penrose-inverse-of-a-reduced-biquaternion-tensor.html">The Moore-Penrose Inverse of a Reduced Biquaternion Tensor</a></p>
+<p><a href="../articles_maths/tensor-equations-over-the-reduced-biquaternions.html">Tensor Equations over the Reduced Biquaternions</a></p>
+<p><a href="../articles_maths/the-rank-of-a-reduced-biquaternion-tensor-and-its-low-rank-approximation.html">The Rank of a Reduced Biquaternion Tensor and its Low-Rank Approximation</a></p>
+<p><a href="../articles_maths/zero-divisors-of-the-reduced-biquaternion-tensor-algebra.html">Zero Divisors of the Reduced Biquaternion Tensor Algebra</a></p>
+<p><a href="../articles_maths/color-video-compression-and-deblurring-with-reduced-biquaternion-tensors.html">Color Video Compression and Deblurring with Reduced Biquaternion Tensors</a></p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

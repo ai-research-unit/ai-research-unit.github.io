@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Synthesis of Geometry and Analysis — Biquaternion Universe</title>
+  <meta name="description" content="">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="synthesis-of-geometry-and-analysis">Synthesis of Geometry and Analysis</h1>
+
+
+<h3 id="theory">Theory</h3>
+<p><a href="../articles_maths/geometric-measure-theory.html">Geometric Measure Theory</a></p>
+<p><a href="../articles_maths/harmonic-maps.html">Harmonic Maps</a></p>
+<p><a href="../articles_maths/the-geodesic-flow.html">The Geodesic Flow</a></p>
+<p><a href="../articles_maths/ricci-flow.html">Ricci Flow</a></p>
+<p><a href="../articles_maths/mean-curvature-flow.html">Mean Curvature Flow</a></p>
+<p><a href="../articles_maths/the-atiyah-singer-index-theorem-and-k-theory.html">The Atiyah–Singer Index Theorem and K-Theory</a></p>
+<p><a href="../articles_maths/spectral-triples-and-noncommutative-geometry.html">Spectral Triples and Noncommutative Geometry</a></p>
+<h3 id="operator-theory">Operator Theory</h3>
+<p><a href="../articles_maths/the-signature-operator.html">The Signature Operator</a></p>
+<p><a href="../articles_maths/the-hodge-laplacian.html">The Hodge Laplacian</a></p>
+<p><a href="../articles_maths/the-dirac-operator-on-a-manifold.html">The Dirac Operator on a Manifold</a></p>
+<h3 id="theory_1">* Theory</h3>
+<p><a href="../articles_maths/polarised-hodge-structures-and-the-hodge-riemann-relations.html">Polarised Hodge Structures and the Hodge–Riemann Relations</a></p>
+<p><a href="../articles_maths/the-hermitian-index-theorem-and-the-signature-operator.html">The Hermitian Index Theorem and the Signature Operator</a></p>
+<p><a href="../articles_maths/hermitian-metrics-and-the-hodge-theory.html">Hermitian Metrics and the Hodge Theory</a></p>
+<p><a href="../articles_maths/the-signature-operator-and-the-involution.html">The Signature Operator and the Involution</a></p>
+<p><a href="../articles_maths/the-involution-on-the-space-of-connections.html">The Involution on the Space of Connections</a></p>
+<h3 id="operator-theory_1">* Operator Theory</h3>
+<p><a href="../articles_maths/the-adjoint-of-the-signature-operator.html">The Adjoint of the Signature Operator</a></p>
+<p><a href="../articles_maths/the-dirac-operator-and-its-adjoint.html">The Dirac Operator and Its Adjoint</a></p>
+<p><a href="../articles_maths/hermitian-pairings-and-the-index.html">Hermitian Pairings and the Index</a></p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

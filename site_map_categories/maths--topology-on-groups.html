@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Topology on Groups — Biquaternion Universe</title>
+  <meta name="description" content="Reflections as Signed Two-Sided Operators on a Topological Group">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="topology-on-groups">Topology on Groups</h1>
+
+
+<h3 id="theory">Theory</h3>
+<p><a href="../articles_maths/topological-groups.html">Topological Groups</a></p>
+<p><a href="../articles_maths/abelian-topological-groups.html">Abelian Topological Groups</a></p>
+<p><a href="../articles_maths/pontryagin-duality.html">Pontryagin Duality</a></p>
+<p><a href="../articles_maths/profinite-groups-and-the-krull-topology.html">Profinite Groups and the Krull Topology</a></p>
+<p><a href="../articles_maths/representation-theory-of-locally-compact-groups.html">Representation Theory of Locally Compact Groups</a></p>
+<p><a href="../articles_maths/induced-representations-of-locally-compact-groups.html">Induced Representations of Locally Compact Groups</a></p>
+<p><a href="../articles_maths/mackey-theory.html">Mackey Theory</a></p>
+<p><a href="../articles_maths/linear-algebraic-groups.html">Linear Algebraic Groups</a></p>
+<p><a href="../articles_maths/property-t.html">Property (T)</a></p>
+<p><a href="../articles_maths/geometric-group-theory.html">Geometric Group Theory</a></p>
+<p><a href="../articles_maths/hyperbolic-groups.html">Hyperbolic Groups</a></p>
+<p><a href="../articles_maths/amenable-groups.html">Amenable Groups</a></p>
+<p><a href="../articles_maths/self-similar-groups.html">Self-Similar Groups</a></p>
+<p><a href="../articles_maths/automaton-and-contracting-groups.html">Automaton and Contracting Groups</a></p>
+<p><a href="../articles_maths/limit-spaces-and-schreier-graphs.html">Limit Spaces and Schreier Graphs</a></p>
+<p><a href="../articles_maths/bass-serre-theory.html">Bass–Serre Theory</a></p>
+<p><a href="../articles_maths/buildings-and-tits-systems.html">Buildings and Tits Systems</a></p>
+<p><a href="../articles_maths/bruhat-tits-theory.html">Bruhat–Tits Theory</a></p>
+<h3 id="operator-theory">Operator Theory</h3>
+<p><a href="../articles_maths/operators-on-a-topological-group.html">Operators on a Topological Group</a></p>
+<p><a href="../articles_maths/convolution-on-a-topological-group.html">Convolution on a Topological Group</a></p>
+<p><a href="../articles_maths/the-signed-two-sided-operator-on-a-topological-group.html">The Signed Two-Sided Operator on a Topological Group</a></p>
+<p><a href="../articles_maths/reflections-as-signed-two-sided-operators-on-a-topological-group.html">Reflections as Signed Two-Sided Operators on a Topological Group</a></p>
+<p><a href="../articles_maths/the-signed-left-multiplication-on-a-topological-group.html">The Signed Left Multiplication on a Topological Group</a></p>
+<p><a href="../articles_maths/the-graded-action-on-a-module-over-a-topological-group.html">The Graded Action on a Module over a Topological Group</a></p>
+<h3 id="theory_1">* Theory</h3>
+<p><a href="../articles_maths/involutive-topological-groups.html">Involutive Topological Groups</a></p>
+<p><a href="../articles_maths/the-fixed-point-subgroup-of-a-continuous-involution.html">The Fixed-Point Subgroup of a Continuous Involution</a></p>
+<p><a href="../articles_maths/involutive-compact-groups.html">Involutive Compact Groups</a></p>
+<p><a href="../articles_maths/involutive-profinite-groups.html">Involutive Profinite Groups</a></p>
+<p><a href="../articles_maths/involutions-and-pontryagin-duality.html">Involutions and Pontryagin Duality</a></p>
+<p><a href="../articles_maths/involutive-group-actions-on-a-space.html">Involutive Group Actions on a Space</a></p>
+<h3 id="operator-theory_1">* Operator Theory</h3>
+<p><a href="../articles_maths/the-adjoint-of-the-left-multiplication-on-a-topological-group.html">The Adjoint of the Left Multiplication on a Topological Group</a></p>
+<p><a href="../articles_maths/the-signed-adjoint-two-sided-operator-on-a-topological-group.html">The Signed Adjoint Two-Sided Operator on a Topological Group</a></p>
+<p><a href="../articles_maths/the-signed-adjoint-of-the-reflection-on-a-topological-group.html">The Signed Adjoint of the Reflection on a Topological Group</a></p>
+<p><a href="../articles_maths/the-signed-adjoint-of-the-left-multiplication-on-a-topological-group.html">The Signed Adjoint of the Left Multiplication on a Topological Group</a></p>
+<p><a href="../articles_maths/the-graded-adjoint-action-on-a-module-over-a-topological-group.html">The Graded Adjoint Action on a Module over a Topological Group</a></p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

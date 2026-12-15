@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Matrix Algebras $M_n(\mathbb{R})$ — Biquaternion Universe</title>
+  <meta name="description" content="The Element: Rank, Trace, Determinant, Characteristic Polynomial over">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-matrix-algebras-math0">The Matrix Algebras $M_n(\mathbb{R})$</h1>
+
+
+<h3 id="algebra">Algebra</h3>
+<h4 id="the-algebra">The Algebra</h4>
+<p><a href="../articles_maths/the-matrix-algebra-mnr.html">The Matrix Algebra $M_n(\mathbb{R})$</a></p>
+<p><a href="../articles_maths/the-split-real-form-mnr-inside-mnc.html">The Split Real Form: $M_n(\mathbb{R})$ inside $M_n(\mathbb{C})$</a></p>
+<p><a href="../articles_maths/the-element-rank-trace-determinant-characteristic-polynomial-over-r.html">The Element: Rank, Trace, Determinant, Characteristic Polynomial over $\mathbb{R}$</a></p>
+<p><a href="../articles_maths/the-elementary-symmetric-functions-and-the-real-characteristic-polynomial.html">The Elementary Symmetric Functions and the Real Characteristic Polynomial</a></p>
+<p><a href="../articles_maths/the-minimal-polynomial-over-r-and-the-real-jordan-form.html">The Minimal Polynomial over $\mathbb{R}$ and the Real Jordan Form</a></p>
+<p><a href="../articles_maths/the-ideals-the-centre-and-the-simplicity-of-mnr.html">The Ideals, the Centre and the Simplicity of $M_n(\mathbb{R})$</a></p>
+<h4 id="involutions-flags-and-the-decompositions">Involutions, Flags, and the Decompositions</h4>
+<p><a href="../articles_maths/the-involutions-of-the-first-kind-transpose-and-symplectic.html">The Involutions of the First Kind: Transpose and Symplectic</a></p>
+<p><a href="../articles_maths/the-two-halves-symmetric-and-antisymmetric.html">The Two Halves: Symmetric and Antisymmetric</a></p>
+<p><a href="../articles_maths/the-two-classes-compared-sym-n-and-sp-n-have-the-same-dimension.html">The Two Classes Compared: $\operatorname{Sym}_n$ and $\mathfrak{sp}_n$ Have the Same Dimension</a></p>
+<p><a href="../articles_maths/the-fine-decomposition-against-the-diagonal-over-r.html">The Fine Decomposition against the Diagonal over $\mathbb{R}$</a></p>
+<p><a href="../articles_maths/the-two-halves-as-orthogonal-complements-for-the-trace-form.html">The Two Halves as Orthogonal Complements for the Trace Form</a></p>
+<p><a href="../articles_maths/the-triangular-decomposition-h-n-plus-n-minus-of-mnr.html">The Triangular Decomposition $h\oplus n_+\oplus n_-$ of $M_n(\mathbb{R})$</a></p>
+<p><a href="../articles_maths/utn-as-the-complement-of-the-antisymmetric-part.html">$UT_n$ as the Complement of the Antisymmetric Part</a></p>
+<p><a href="../articles_maths/symmetric-pairs-and-cartan-pairs-the-reductivity-criterion-over-r.html">Symmetric Pairs and Cartan Pairs: the Reductivity Criterion over $\mathbb{R}$</a></p>
+<h4 id="the-product-on-the-two-halves">The Product on the Two Halves</h4>
+<p><a href="../articles_maths/the-symmetric-and-antisymmetric-parts-of-a-product.html">The Symmetric and Antisymmetric Parts of a Product</a></p>
+<p><a href="../articles_maths/the-four-multiplication-tables-ss-sk-ks-kk-over-r.html">The Four Multiplication Tables over $\mathbb{R}$: $SS$, $SK$, $KS$, $KK$</a></p>
+<p><a href="../articles_maths/the-jordan-algebra-sym-n-r.html">The Jordan Algebra $\operatorname{Sym}_n(\mathbb{R})$</a></p>
+<p><a href="../articles_maths/the-lie-algebra-skew-n-and-so-n-over-r.html">The Lie Algebra $\operatorname{Skew}_n\cong\mathfrak{so}(n)$ over $\mathbb{R}$</a></p>
+<p><a href="../articles_maths/the-derivation-commutator-and-its-anti-self-adjointness-for-the-trace-form-over-r.html">The Derivation $X\mapsto[A,X]$ and Its Anti-Self-Adjointness for the Trace Form over $\mathbb{R}$</a></p>
+<p><a href="../articles_maths/the-antisymmetric-part-inside-utn-the-radical-as-the-commutator-over-r.html">The Antisymmetric Part inside $UT_n$: the Radical as the Commutator over $\mathbb{R}$</a></p>
+<p><a href="../articles_maths/utn-as-a-linear-model-of-sym-n-same-space-wrong-product-over-r.html">$UT_n$ as a Linear Model of $\operatorname{Sym}_n$ over $\mathbb{R}$: Same Space, Wrong Product</a></p>
+<h4 id="the-forms">The Forms</h4>
+<p><a href="../articles_maths/the-trace-form-and-its-indefinite-inertia.html">The Trace Form and Its Indefinite Inertia</a></p>
+<p><a href="../articles_maths/the-hilbert-schmidt-form-definite-but-not-invariant.html">The Hilbert–Schmidt Form: Definite but Not Invariant</a></p>
+<p><a href="../articles_maths/the-killing-form-its-radical-and-the-centre-of-gl-n-r.html">The Killing Form, Its Radical and the Centre of $\mathfrak{gl}_n(\mathbb{R})$</a></p>
+<p><a href="../articles_maths/the-four-forms-and-their-algebraic-norms-over-r.html">The Four Forms and Their Algebraic Norms over $\mathbb{R}$</a></p>
+<h4 id="the-idempotents-and-the-peirce-decomposition">The Idempotents and the Peirce Decomposition</h4>
+<p><a href="../articles_maths/lagrange-idempotents-of-a-real-matrix-with-simple-real-spectrum.html">Lagrange Idempotents of a Real Matrix with Simple Real Spectrum</a></p>
+<p><a href="../articles_maths/the-peirce-decomposition-in-n-dimensions-over-r.html">The Peirce Decomposition in $n$ Dimensions over $\mathbb{R}$</a></p>
+<p><a href="../articles_maths/the-peirce-basis-and-the-corners-over-r.html">The Peirce Basis and the Corners over $\mathbb{R}$</a></p>
+<p><a href="../articles_maths/the-peirce-decomposition-of-sym-n-r-as-a-jordan-algebra.html">The Peirce Decomposition of $\operatorname{Sym}_n(\mathbb{R})$ as a Jordan Algebra</a></p>
+<p><a href="../articles_maths/the-peirce-decomposition-and-the-two-halves-over-r.html">The Peirce Decomposition and the Two Halves over $\mathbb{R}$</a></p>
+<p><a href="../articles_maths/spinors-as-peirce-coordinates-over-the-reals.html">Spinors as Peirce Coordinates over the Reals</a></p>
+<p><a href="../articles_maths/the-peirce-decomposition-and-the-corner-recursion-of-mnr.html">The Peirce Decomposition and the Corner Recursion of $M_n(\mathbb{R})$</a></p>
+<p><a href="../articles_maths/the-frame-the-simple-nilpotents-and-the-real-frame-group-of-mnr.html">The Frame, the Simple Nilpotents and the Real Frame Group of $M_n(\mathbb{R})$</a></p>
+<h4 id="the-spectrum">The Spectrum</h4>
+<p><a href="../articles_maths/the-real-spectrum-real-roots-and-conjugate-pairs.html">The Real Spectrum: Real Roots and Conjugate Pairs</a></p>
+<p><a href="../articles_maths/the-discriminant-and-the-spectral-strata-of-a-real-matrix.html">The Discriminant and the Spectral Strata of a Real Matrix</a></p>
+<p><a href="../articles_maths/the-real-jordan-form-and-the-rotation-blocks.html">The Real Jordan Form and the Rotation Blocks</a></p>
+<p><a href="../articles_maths/normal-matrices-over-r-and-the-orthogonal-spectral-theorem.html">Normal Matrices over $\mathbb{R}$ and the Orthogonal Spectral Theorem</a></p>
+<p><a href="../articles_maths/the-spectral-theorem-the-symmetric-case.html">The Spectral Theorem: the Symmetric Case</a></p>
+<p><a href="../articles_maths/the-spectral-theorem-the-antisymmetric-case-and-the-purely-imaginary-spectrum.html">The Spectral Theorem: the Antisymmetric Case and the Purely Imaginary Spectrum</a></p>
+<h4 id="the-exponential-the-rotor-and-the-polar-decomposition">The Exponential, the Rotor and the Polar Decomposition</h4>
+<p><a href="../articles_maths/the-exponential-of-a-real-matrix-and-its-image.html">The Exponential of a Real Matrix and Its Image</a></p>
+<p><a href="../articles_maths/the-two-components-of-glnr-and-the-failure-of-the-exponential.html">The Two Components of $\mathrm{GL}_n(\mathbb{R})$ and the Failure of the Exponential</a></p>
+<p><a href="../articles_maths/the-exponential-of-the-antisymmetric-part-one-parameter-rotations.html">The Exponential of the Antisymmetric Part: One-Parameter Rotations</a></p>
+<p><a href="../articles_maths/the-rotor-as-a-square-root-of-a-rotation-spin-n-to-so-n.html">The Rotor as a Square Root of a Rotation: $\mathrm{Spin}(n)\to\mathrm{SO}(n)$</a></p>
+<p><a href="../articles_maths/rotors-acting-on-the-bivector-space-the-adjoint-action.html">Rotors Acting on the Bivector Space: the Adjoint Action</a></p>
+<p><a href="../articles_maths/simple-and-non-simple-rotations-one-angle-at-n-le-3-floor-n-2-planes-at-n-ge-4.html">Simple and Non-Simple Rotations: One Angle at $n\le3$, $\lfloor n/2\rfloor$ Planes at $n\ge4$</a></p>
+<p><a href="../articles_maths/the-rotor-leaves-mnr-for-cl-n.html">The Rotor Leaves $M_n(\mathbb{R})$ for $Cl(n)$: The Even Subalgebra at Dimension $2^{n-1}$</a></p>
+<p><a href="../articles_maths/the-exponential-of-the-symmetric-part-stretches-and-the-positive-cone.html">The Exponential of the Symmetric Part: Stretches and the Positive Cone</a></p>
+<p><a href="../articles_maths/the-polar-decomposition-from-the-two-halves-and-the-sign-of-the-determinant.html">The Polar Decomposition from the Two Halves and the Sign of the Determinant</a></p>
+<p><a href="../articles_maths/the-cartan-decomposition-of-glnr.html">The Cartan Decomposition of $\mathrm{GL}_n(\mathbb{R})$</a></p>
+<h4 id="the-operators-on-the-matrix-space">The Operators on the Matrix Space</h4>
+<p><a href="../articles_maths/end-mnr-as-an-algebra-the-regular-representation.html">$\operatorname{End}(M_n(\mathbb{R}))$ as an Algebra: the Regular Representation</a></p>
+<p><a href="../articles_maths/the-one-sided-operators-over-r.html">The One-Sided Operators over $\mathbb{R}$</a></p>
+<p><a href="../articles_maths/the-two-sided-operators-and-the-real-segre-cone.html">The Two-Sided Operators and the Real Segre Cone</a></p>
+<p><a href="../articles_maths/the-length-and-the-two-ranks-over-r.html">The Length and the Two Ranks over $\mathbb{R}$</a></p>
+<p><a href="../articles_maths/the-adjoints-and-the-polar-decomposition-of-an-operator-over-r.html">The Adjoints and the Polar Decomposition of an Operator over $\mathbb{R}$</a></p>
+<p><a href="../articles_maths/the-symmetric-and-antisymmetric-parts-of-the-operator-space-over-r.html">The Symmetric and Antisymmetric Parts of the Operator Space over $\mathbb{R}$</a></p>
+<h3 id="topology">Topology</h3>
+<p><a href="../articles_maths/the-topology-of-mnr-and-the-sign-of-the-determinant.html">The Topology of $M_n(\mathbb{R})$ and the Sign of the Determinant</a></p>
+<p><a href="../articles_maths/the-two-halves-and-their-topology-over-r.html">The Two Halves and Their Topology over $\mathbb{R}$</a></p>
+<p><a href="../articles_maths/the-space-of-idempotents-and-the-real-flag-varieties.html">The Space of Idempotents and the Real Flag Varieties</a></p>
+<p><a href="../articles_maths/the-homotopy-of-glnr-and-of-so-n.html">The Homotopy of $\mathrm{GL}_n(\mathbb{R})$ and of $\mathrm{SO}(n)$</a></p>
+<h3 id="analysis">Analysis</h3>
+<p><a href="../articles_maths/the-analysis-on-mnr.html">The Analysis on $M_n(\mathbb{R})$</a></p>
+<p><a href="../articles_maths/the-exponential-and-the-lie-group-structure-of-glnr.html">The Exponential and the Lie Group Structure of $\mathrm{GL}_n(\mathbb{R})$</a></p>
+<p><a href="../articles_maths/the-positive-cone-and-its-boundary-over-r.html">The Positive Cone and Its Boundary over $\mathbb{R}$</a></p>
+<p><a href="../articles_maths/the-two-halves-and-the-analysis-smooth-structures-and-the-exponential-over-r.html">The Two Halves and the Analysis over $\mathbb{R}$: Smooth Structures and the Exponential</a></p>
+<h3 id="geometry">Geometry</h3>
+<p><a href="../articles_maths/the-geometry-of-the-two-halves-and-the-riemannian-reading.html">The Geometry of the Two Halves and the Riemannian Reading</a></p>
+<p><a href="../articles_maths/the-symmetric-space-glnr-on-and-its-complex-twin.html">The Symmetric Space $\mathrm{GL}_n(\mathbb{R})/\mathrm{O}(n)$ and Its Complex Twin</a></p>
+<p><a href="../articles_maths/the-cone-of-positive-semidefinite-matrices-over-r.html">The Cone of Positive Semidefinite Matrices over $\mathbb{R}$</a></p>
+<p><a href="../articles_maths/coda-mnr-the-split-form-and-the-passage-to-mnc.html">Coda: $M_n(\mathbb{R})$, the Split Form, and the Passage to $M_n(\mathbb{C})$</a></p>
+<div id="matrix-algebras-c"></div>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

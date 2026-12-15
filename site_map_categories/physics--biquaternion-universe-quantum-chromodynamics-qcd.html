@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Biquaternion Universe Quantum Chromodynamics (QCD) — Biquaternion Universe</title>
+  <meta name="description" content="Origin of the Model: The Strong Projection and the Colour Wall">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="biquaternion-universe-quantum-chromodynamics-qcd">Biquaternion Universe Quantum Chromodynamics (QCD)</h1>
+
+
+<h3 id="origin-of-the-model">Origin of the Model</h3>
+<p><a href="../articles_physics/origin-of-the-model-the-strong-projection-and-the-colour-wall.html">Origin of the Model: The Strong Projection and the Colour Wall</a></p>
+<h3 id="fields-representations-and-admissible-terms">Fields, Representations and Admissible Terms</h3>
+<p><a href="../articles_physics/the-fields-and-admissible-terms-of-qcd-the-octet-the-triplet-and-the-dimension-four-list.html">The Fields and Admissible Terms of QCD: The Octet, the Triplet, and the Dimension-Four List</a></p>
+<h3 id="the-density-and-the-action-from-the-force">The Density and the Action from the Force</h3>
+<p><a href="../articles_physics/the-density-and-the-action-of-qcd-the-gauge-invariant-terms-and-the-theta-term.html">The Density and the Action of QCD: The Gauge-Invariant Terms and the Theta Term</a></p>
+<h3 id="the-field-equation">The Field Equation</h3>
+<p><a href="../articles_physics/the-field-equation-of-qcd-the-yang-mills-equation-with-a-colour-current.html">The Field Equation of QCD: The Yang–Mills Equation with a Colour Current</a></p>
+<h3 id="the-solutions">The Solutions</h3>
+<p><a href="../articles_physics/the-solutions-of-qcd-instantons-the-theta-vacuum-and-the-solitons.html">The Solutions of QCD: Instantons, the Theta Vacuum, and the Solitons</a></p>
+<h3 id="the-applications">The Applications</h3>
+<p><a href="../articles_physics/the-applications-of-qcd-the-parton-model-jets-and-hadron-structure.html">The Applications of QCD: The Parton Model, Jets, and Hadron Structure</a></p>
+<h3 id="the-force-on-a-trajectory-from-the-guidance-equation">The Force on a Trajectory from the Guidance Equation</h3>
+<p><a href="../articles_physics/the-force-on-a-trajectory-in-qcd-the-wong-equation-and-the-limit-of-the-probe.html">The Force on a Trajectory in QCD: The Wong Equation and the Limit of the Probe</a></p>
+<h3 id="the-promotion">The Promotion</h3>
+<p><a href="../articles_physics/the-promotion-of-the-gluon-quark-system-mode-expansions-the-gauge-fixed-action-and-the-ghost.html">The Promotion of the Gluon-Quark System: Mode Expansions, the Gauge-Fixed Action, and the Ghost</a></p>
+<h3 id="the-chain">The Chain</h3>
+<p><a href="../articles_physics/the-chain-of-qcd-the-generating-functional-the-colour-trace-and-the-cross-section.html">The Chain of QCD: The Generating Functional, the Colour Trace, and the Cross Section</a></p>
+<h3 id="the-diagram-and-the-cross-section">The Diagram and the Cross Section</h3>
+<p><a href="../articles_physics/the-qcd-feynman-rules-four-vertices-three-propagators-and-the-tree-amplitudes.html">The QCD Feynman Rules: Four Vertices, Three Propagators, and the Tree Amplitudes</a></p>
+<h3 id="the-regulator-and-the-subtraction">The Regulator and the Subtraction</h3>
+<p><a href="../articles_physics/the-regulator-and-the-subtraction-of-qcd-the-lattice-the-slavnov-taylor-identity-and-the-gribov-question.html">The Regulator and the Subtraction of QCD: The Lattice, the Slavnov–Taylor Identity, and the Gribov Question</a></p>
+<h3 id="the-one-loop-coefficient">The One-Loop Coefficient</h3>
+<p><a href="../articles_physics/the-one-loop-coefficient-of-qcd-the-gluon-self-energy-the-ghost-and-the-sign-of-the-beta-coefficient.html">The One-Loop Coefficient of QCD: The Gluon Self-Energy, the Ghost, and the Sign of the Beta Coefficient</a></p>
+<h3 id="what-the-coefficient-is-for">What the Coefficient Is For</h3>
+<p><a href="../articles_physics/what-the-coefficient-is-for-in-qcd-the-running-the-scale-and-the-content-meter.html">What the Coefficient Is For in QCD: The Running, the Scale, and the Content Meter</a></p>
+<h3 id="the-effective-theory">The Effective Theory</h3>
+<p><a href="../articles_physics/the-effective-theory-of-qcd-chiral-perturbation-theory-the-derivative-cut-and-the-matching-at-the-qcd-scale.html">The Effective Theory of QCD: Chiral Perturbation Theory, the Derivative Cut, and the Matching at the QCD Scale</a></p>
+<h3 id="the-gauge-promotion-the-anomaly-and-the-axioms">The Gauge Promotion, the Anomaly and the Axioms</h3>
+<p><a href="../articles_physics/the-gauge-identity-the-anomaly-and-the-axioms-of-qcd.html">The Gauge Identity, the Anomaly, and the Axioms of QCD</a></p>
+<h3 id="from-the-element-to-the-fluid-equations">From the Element to the Fluid Equations</h3>
+<p><a href="../articles_physics/the-qcd-fluid-the-gluon-quark-and-condensate-charts-and-the-multi-fluid-rule.html">The QCD Fluid: The Gluon, Quark and Condensate Charts, and the Multi-Fluid Rule</a></p>
+<h3 id="from-the-fluid-equations-to-the-thermodynamic-equations">From the Fluid Equations to the Thermodynamic Equations</h3>
+<p><a href="../articles_physics/the-qcd-thermodynamics-the-quark-gluon-plasma-the-confinement-transition-and-the-equation-of-state.html">The QCD Thermodynamics: The Quark-Gluon Plasma, the Confinement Transition, and the Equation of State</a></p>
+<h3 id="the-informational-sector-multi-qubit-composition-entanglement-and-entropy">The Informational Sector: Multi-Qubit Composition, Entanglement and Entropy</h3>
+<p><a href="../articles_physics/the-informational-sector-in-qcd-confinement-the-loss-of-partonic-information-and-the-singlet-algebra.html">The Informational Sector in QCD: Confinement, the Loss of Partonic Information, and the Singlet Algebra</a></p>
+<h3 id="neighbouring-objects-deformations-and-branches-not-taken">Neighbouring Objects, Deformations and Branches Not Taken</h3>
+<p><a href="../articles_physics/the-neighbouring-objects-of-qcd-the-enlarged-carrier-the-octonions-and-the-primordial-su-4.html">The Neighbouring Objects of QCD: The Enlarged Carrier, the Octonions, and the Primordial SU(4)</a></p>
+<h4 id="neighbouring-objects">Neighbouring Objects</h4>
+<h4 id="deformations-speculative-sectors-and-external-programmes">Deformations, Speculative Sectors and External Programmes</h4>
+<h4 id="branches-not-taken">Branches Not Taken</h4>
+<p><a href="../articles_physics/fermion-doubling-and-the-nielsen-ninomiya-theorem-in-biquaternionic-form.html">Fermion Doubling and the Nielsen–Ninomiya Theorem in Biquaternionic Form</a></p>
+<p><a href="../articles_physics/dirac-matter-graphene-dirac-cones-and-topological-insulators-in-biquaternionic-form.html">Dirac Matter: Graphene, Dirac Cones and Topological Insulators in Biquaternionic Form</a></p>
+<p><a href="../articles_physics/anyons-and-braid-statistics-in-biquaternionic-form.html">Anyons and Braid Statistics in Biquaternionic Form</a></p>
+<p><a href="../articles_physics/the-gauss-linking-number-is-parity-odd-a-nonzero-link-cannot-be-cp-invariant.html">The Gauss Linking Number Is Parity-Odd: A Nonzero Link Cannot Be CP-Invariant</a></p>
+<h3 id="the-particular-cases">The Particular Cases</h3>
+<p><a href="../articles_physics/the-particular-cases-of-qcd-pure-yang-mills-the-chiral-limit-and-heavy-quarks.html">The Particular Cases of QCD: Pure Yang–Mills, the Chiral Limit and Heavy Quarks</a></p>
+<h3 id="approximations">Approximations</h3>
+<h4 id="the-classical-limit-_cls0">The classical limit: ε_cls→0</h4>
+<p><a href="../articles_physics/the-sixteenfold-weight-alpha-s-over-pi-and-the-worst-classical-limit-in-the-corpus.html">The Sixteenfold Weight: $\alpha_s/\pi=3.75\times10^{-2}$ and the Worst Classical Limit in the Corpus</a></p>
+<p><a href="../articles_physics/asymptotic-but-not-convergent-why-alpha-s-over-pi-is-a-weight-and-not-a-remainder.html">Asymptotic But Not Convergent: Why $\alpha_s/\pi$ Is a Weight and Not a Remainder</a></p>
+<p><a href="../articles_physics/the-classical-limit-that-is-not-free-gluon-self-coupling-at-tree-order.html">The Classical Limit That Is Not Free: Gluon Self-Coupling at Tree Order</a></p>
+<p><a href="../articles_physics/the-angle-the-classical-limit-cannot-see-why-theta-is-a-total-derivative-until-the-loop.html">The Angle the Classical Limit Cannot See: Why $\theta$ Is a Total Derivative Until the Loop</a></p>
+<p><a href="../articles_physics/the-dimension-six-operator-count-tr-f-cubed-and-its-siblings.html">The Dimension-Six Operator Count: $\operatorname{tr}F^3$ and Its Siblings</a></p>
+<p><a href="../articles_physics/the-quark-loop-is-the-whole-difference-what-quenching-removes-from-the-coefficient.html">The Quark Loop Is the Whole Difference: What Quenching Removes From the Coefficient</a></p>
+<h4 id="the-non-relativistic-corner-vc0">The non-relativistic corner: v/c→0</h4>
+<p><a href="../articles_physics/the-corner-whose-expansion-parameter-is-another-corner-s-v-against-alpha-s.html">The Corner Whose Expansion Parameter Is Another Corner's: $v$ Against $\alpha_s$</a></p>
+<p><a href="../articles_physics/colour-coulomb-c-f-equals-four-thirds-and-the-potential-that-sets-the-tower.html">Colour–Coulomb: $C_F=\tfrac43$ and the Potential That Sets the Tower</a></p>
+<p><a href="../articles_physics/four-coefficients-and-one-casimir-the-nrqcd-table-for-a-coloured-carrier.html">Four Coefficients and One Casimir: The NRQCD Table for a Coloured Carrier</a></p>
+<p><a href="../articles_physics/why-the-top-quark-has-no-velocity-limit-a-lifetime-against-a-binding-energy.html">Why the Top Quark Has No Velocity Limit: A Lifetime Against a Binding Energy</a></p>
+<p><a href="../articles_physics/the-hyperfine-splitting-as-a-corner-only-number-three-point-six-nine-two-times-ten-to-the-minus-twenty-one-and-the-scaling-that-fails.html">The Hyperfine Splitting as a Corner-Only Number: $3.6924\times10^{-21}$ and the Scaling That Fails</a></p>
+<p><a href="../articles_physics/the-octet-is-repulsive-plus-one-sixth-against-minus-four-thirds.html">The Octet Is Repulsive: $+\tfrac16$ Against $-\tfrac43$</a></p>
+<h4 id="the-composite-corner-_cls0-then-v0">The composite corner: ε_cls→0 then v→0</h4>
+<p><a href="../articles_physics/the-ledger-of-two-collapses-in-a-non-abelian-theory-terms-that-survive-and-charges-that-precess.html">The Ledger of Two Collapses in a Non-Abelian Theory: Terms That Survive and Charges That Precess</a></p>
+<p><a href="../articles_physics/wong-s-equation-as-the-thomas-half-s-non-abelian-twin.html">Wong's Equation as the Thomas Half's Non-Abelian Twin</a></p>
+<p><a href="../articles_physics/static-chromo-coulomb-exact-at-zeroth-order-and-wrong-at-first.html">Static Chromo–Coulomb: Exact at Zeroth Order and Wrong at First</a></p>
+<p><a href="../articles_physics/the-factor-of-two-survives-and-the-coefficient-does-not.html">The Factor of Two Survives and the Coefficient Does Not</a></p>
+<p><a href="../articles_physics/the-undamped-colour-plasmon-and-the-eight-directions-it-oscillates-in.html">The Undamped Colour Plasmon and the Eight Directions It Oscillates In</a></p>
+<p><a href="../articles_physics/electric-screening-without-magnetic-screening-the-corner-s-one-classical-length.html">Electric Screening Without Magnetic Screening: The Corner's One Classical Length</a></p>
+<h4 id="the-short-wavelength-corner-_ad0">The short-wavelength corner: ε_ad→0</h4>
+<p><a href="../articles_physics/two-ratios-and-neither-is-z-alpha-the-photon-and-the-parton-in-one-corner.html">Two Ratios and Neither Is $Z\alpha$: The Photon and the Parton in One Corner</a></p>
+<p><a href="../articles_physics/alpha-s-log-one-over-x-the-remainder-that-grows-with-the-energy.html">$\alpha_s\ln(1/x)$: The Remainder That Grows With the Energy</a></p>
+<p><a href="../articles_physics/the-wilson-line-as-the-eikonal-a-phase-that-is-an-element-of-su-three.html">The Wilson Line as the Eikonal: A Phase That Is an Element of $\mathrm{SU}(3)$</a></p>
+<p><a href="../articles_physics/the-glauber-gluon-the-mode-the-corner-keeps-and-the-coulomb-one-it-drops.html">The Glauber Gluon: The Mode the Corner Keeps and the Coulomb One It Drops</a></p>
+<p><a href="../articles_physics/colour-transparency-why-the-singlet-exponentiates-and-the-octet-does-not.html">Colour Transparency: Why the Singlet Exponentiates and the Octet Does Not</a></p>
+<h4 id="the-planar-corner-1n0">The planar corner: 1/N→0</h4>
+<p><a href="../articles_physics/the-planar-limit-and-the-two-small-parameters-at-n-equals-three.html">'t Hooft's Planar Limit: The Two Small Parameters at $N=3$</a></p>
+<p><a href="../articles_physics/the-ozi-rule-a-theorem-at-n-equals-infinity-and-a-rule-at-n-equals-three.html">The OZI Rule: A Theorem at $N=\infty$ and a Rule at $N=3$</a></p>
+<p><a href="../articles_physics/the-baryon-as-n-quarks-why-only-one-mass-grows.html">The Baryon as $N$ Quarks: Why Only One Mass Grows</a></p>
+<p><a href="../articles_physics/the-eta-prime-and-the-anomaly-s-one-over-n-the-ninth-goldstone-that-is-heavy.html">The $\eta'$ and the Anomaly's $1/N$: The Ninth Goldstone That Is Heavy</a></p>
+<p><a href="../articles_physics/what-the-planar-limit-does-not-do-confinement-at-n-equals-three.html">What the Planar Limit Does Not Do: Confinement at $N=3$</a></p>
+<h4 id="the-strong-coupling-corner-1s0">The strong-coupling corner: 1/αₛ→0</h4>
+<p><a href="../articles_physics/dimensional-transmutation-makes-two-coordinates-one.html">Dimensional Transmutation Makes Two Coordinates One</a></p>
+<p><a href="../articles_physics/the-weight-and-the-ambiguity-the-instanton-against-the-renormalon.html">The Weight and the Ambiguity: The Instanton Against the Renormalon</a></p>
+<p><a href="../articles_physics/the-three-substitutes-and-none-general-symmetry-lattice-and-large-n.html">The Three Substitutes and None General: Symmetry, Lattice Spacing and Large $N$</a></p>
+<p><a href="../articles_physics/confinement-is-a-statement-about-the-spectrum-not-a-term-of-the-density.html">Confinement Is a Statement About the Spectrum, Not a Term of the Density</a></p>
+<p><a href="../articles_physics/the-chiral-condensate-an-order-parameter-the-corner-produces-and-cannot-compute.html">The Chiral Condensate: An Order Parameter the Corner Produces and Cannot Compute</a></p>
+<p><a href="../articles_physics/why-the-angle-is-a-parameter-and-not-a-corner.html">Why the Angle Is a Parameter and Not a Corner</a></p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

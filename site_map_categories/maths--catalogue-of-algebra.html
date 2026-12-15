@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Catalogue of Algebra — Biquaternion Universe</title>
+  <meta name="description" content="">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="catalogue-of-algebra">Catalogue of Algebra</h1>
+
+
+<p><a href="../articles_maths/list-of-algebraic-structures.html">List of Algebraic Structures</a></p>
+<p><a href="../articles_maths/list-of-universal-properties.html">List of Universal Properties</a></p>
+<p><a href="../articles_maths/list-of-categories.html">List of Categories</a></p>
+<p><a href="../articles_maths/list-of-groups.html">List of Groups</a></p>
+<p><a href="../articles_maths/list-of-finite-simple-groups.html">List of Finite Simple Groups</a></p>
+<p><a href="../articles_maths/list-of-abelian-groups.html">List of Abelian Groups</a></p>
+<p><a href="../articles_maths/list-of-group-constructions.html">List of Group Constructions</a></p>
+<p><a href="../articles_maths/list-of-group-actions.html">List of Group Actions</a></p>
+<p><a href="../articles_maths/list-of-automorphism-groups.html">List of Automorphism Groups</a></p>
+<p><a href="../articles_maths/list-of-representations.html">List of Representations</a></p>
+<p><a href="../articles_maths/list-of-rings.html">List of Rings</a></p>
+<p><a href="../articles_maths/list-of-structures-from-rings-to-fields.html">List of Structures from Rings to Fields</a></p>
+<p><a href="../articles_maths/list-of-structures-from-rings-to-division-rings.html">List of Structures from Rings to Division Rings</a></p>
+<p><a href="../articles_maths/list-of-maximal-structures-before-failure.html">List of Maximal Structures Before Failure</a></p>
+<p><a href="../articles_maths/list-of-commutative-rings.html">List of Commutative Rings</a></p>
+<p><a href="../articles_maths/list-of-reduced-local-and-product-rings.html">List of Reduced, Local and Product Rings</a></p>
+<p><a href="../articles_maths/list-of-local-rings-and-valuations.html">List of Local Rings and Valuations</a></p>
+<p><a href="../articles_maths/list-of-commutative-integral-domains.html">List of Commutative Integral Domains</a></p>
+<p><a href="../articles_maths/list-of-non-commutative-domains.html">List of Non-Commutative Domains</a></p>
+<p><a href="../articles_maths/list-of-unique-factorisation-domains.html">List of Unique Factorisation Domains</a></p>
+<p><a href="../articles_maths/list-of-principal-ideal-and-euclidean-domains.html">List of Principal Ideal and Euclidean Domains</a></p>
+<p><a href="../articles_maths/list-of-commutative-fields.html">List of Commutative Fields</a></p>
+<p><a href="../articles_maths/list-of-finite-fields.html">List of Finite Fields</a></p>
+<p><a href="../articles_maths/list-of-non-commutative-division-rings.html">List of Non-Commutative Division Rings</a></p>
+<p><a href="../articles_maths/list-of-non-commutative-rings.html">List of Non-Commutative Rings</a></p>
+<p><a href="../articles_maths/list-of-zero-divisors-and-nilpotents.html">List of Zero Divisors and Nilpotents</a></p>
+<p><a href="../articles_maths/list-of-zero-divisors-and-prime-ideals.html">List of Zero Divisors and Prime Ideals</a></p>
+<p><a href="../articles_maths/list-of-rings-by-their-idempotents.html">List of Rings by Their Idempotents</a></p>
+<p><a href="../articles_maths/list-of-artinian-and-noetherian-rings.html">List of Artinian and Noetherian Rings</a></p>
+<p><a href="../articles_maths/list-of-homological-algebra-constructions.html">List of Homological Algebra Constructions</a></p>
+<p><a href="../articles_maths/list-of-modules.html">List of Modules</a></p>
+<p><a href="../articles_maths/list-of-algebras.html">List of Algebras</a></p>
+<p><a href="../articles_maths/list-of-associative-algebras.html">List of Associative Algebras</a></p>
+<p><a href="../articles_maths/list-of-unital-algebras.html">List of Unital Algebras</a></p>
+<p><a href="../articles_maths/list-of-central-simple-algebras.html">List of Central Simple Algebras</a></p>
+<p><a href="../articles_maths/list-of-matrix-rings.html">List of Matrix Rings</a></p>
+<p><a href="../articles_maths/list-of-algebras-by-dimension.html">List of Algebras by Dimension</a></p>
+<p><a href="../articles_maths/list-of-number-systems-by-property.html">List of Number Systems by Property</a></p>
+<p><a href="../articles_maths/list-of-division-algebras.html">List of Division Algebras</a></p>
+<p><a href="../articles_maths/list-of-non-examples-and-counter-examples-in-algebra.html">List of Non-Examples and Counter-Examples in Algebra</a></p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

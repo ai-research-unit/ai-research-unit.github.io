@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Linear Spaces — Biquaternion Universe</title>
+  <meta name="description" content="The Signed Adjoint of the Left Multiplication on a Linear Space">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="linear-spaces">Linear Spaces</h1>
+
+
+<h3 id="theory">Theory</h3>
+<p><a href="../articles_maths/modules.html">Modules</a></p>
+<p><a href="../articles_maths/direct-sums-free-modules-and-rank.html">Direct Sums, Free Modules and Rank</a></p>
+<p><a href="../articles_maths/exact-sequences.html">Exact Sequences</a></p>
+<p><a href="../articles_maths/modules-over-a-pid.html">Modules over a PID</a></p>
+<p><a href="../articles_maths/projective-and-injective-modules.html">Projective and Injective Modules</a></p>
+<p><a href="../articles_maths/vector-spaces-a-general-introduction.html">Vector Spaces: A General Introduction</a></p>
+<p><a href="../articles_maths/linear-maps-and-matrices.html">Linear Maps and Matrices</a></p>
+<p><a href="../articles_maths/eigenvalues-and-diagonalisation.html">Eigenvalues and Diagonalisation</a></p>
+<p><a href="../articles_maths/the-general-linear-group.html">The General Linear Group</a></p>
+<p><a href="../articles_maths/the-special-linear-group-and-the-determinant.html">The Special Linear Group and the Determinant</a></p>
+<p><a href="../articles_maths/transvections-and-elementary-transformations.html">Transvections and Elementary Transformations</a></p>
+<p><a href="../articles_maths/affine-spaces-and-translations.html">Affine Spaces and Translations</a></p>
+<p><a href="../articles_maths/multilinear-spaces.html">Multilinear Spaces</a></p>
+<p><a href="../articles_maths/the-balanced-product.html">The Balanced Product</a></p>
+<p><a href="../articles_maths/the-regular-module-and-the-regular-bimodule.html">The Regular Module and the Regular Bimodule</a></p>
+<p><a href="../articles_maths/flatness-and-exactness.html">Flatness and Exactness</a></p>
+<p><a href="../articles_maths/extension-of-scalars.html">Extension of Scalars</a></p>
+<p><a href="../articles_maths/localization-and-completion-of-modules.html">Localization and Completion of Modules</a></p>
+<h3 id="operator-theory">Operator Theory</h3>
+<p><a href="../articles_maths/endomorphisms-of-a-linear-space.html">Endomorphisms of a Linear Space</a></p>
+<p><a href="../articles_maths/the-transpose-of-a-linear-map.html">The Transpose of a Linear Map</a></p>
+<p><a href="../articles_maths/algebras-of-endomorphisms.html">Algebras of Endomorphisms</a></p>
+<p><a href="../articles_maths/the-regular-representation-as-an-algebra-of-operators.html">The Regular Representation as an Algebra of Operators</a></p>
+<p><a href="../articles_maths/the-signed-two-sided-operator-on-a-linear-space.html">The Signed Two-Sided Operator on a Linear Space</a></p>
+<p><a href="../articles_maths/reflections-as-signed-two-sided-operators-on-a-linear-space.html">Reflections as Signed Two-Sided Operators on a Linear Space</a></p>
+<p><a href="../articles_maths/the-signed-left-multiplication-on-a-linear-space.html">The Signed Left Multiplication on a Linear Space</a></p>
+<p><a href="../articles_maths/the-graded-action-on-a-module-over-a-linear-space.html">The Graded Action on a Module over a Linear Space</a></p>
+<h3 id="theory_1">* Theory</h3>
+<p><a href="../articles_maths/involutive-linear-spaces.html">Involutive Linear Spaces</a></p>
+<p><a href="../articles_maths/involutions-of-the-dual-space.html">Involutions of the Dual Space</a></p>
+<p><a href="../articles_maths/involutions-of-the-endomorphism-algebra.html">Involutions of the Endomorphism Algebra</a></p>
+<p><a href="../articles_maths/involutions-of-a-graded-linear-space.html">Involutions of a Graded Linear Space</a></p>
+<p><a href="../articles_maths/modules-over-an-involutive-ring.html">Modules over an Involutive Ring</a></p>
+<p><a href="../articles_maths/the-regular-bimodule-over-an-involutive-ring.html">The Regular Bimodule over an Involutive Ring</a></p>
+<p><a href="../articles_maths/involutions-of-a-tensor-power.html">Involutions of a Tensor Power</a></p>
+<p><a href="../articles_maths/involutive-subspaces-and-the-decomposition.html">Involutive Subspaces and the Decomposition</a></p>
+<h3 id="operator-theory_1">* Operator Theory</h3>
+<p><a href="../articles_maths/the-adjoint-of-an-endomorphism.html">The Adjoint of an Endomorphism</a></p>
+<p><a href="../articles_maths/unitary-endomorphisms.html">Unitary Endomorphisms</a></p>
+<p><a href="../articles_maths/the-involution-on-the-dual-operator.html">The Involution on the Dual Operator</a></p>
+<p><a href="../articles_maths/the-adjoint-of-the-left-multiplication-on-a-linear-space.html">The Adjoint of the Left Multiplication on a Linear Space</a></p>
+<p><a href="../articles_maths/the-adjoints-of-the-regular-operators.html">The Adjoints of the Regular Operators</a></p>
+<p><a href="../articles_maths/the-signed-adjoint-two-sided-operator-on-a-linear-space.html">The Signed Adjoint Two-Sided Operator on a Linear Space</a></p>
+<p><a href="../articles_maths/the-signed-adjoint-of-the-reflection-on-a-linear-space.html">The Signed Adjoint of the Reflection on a Linear Space</a></p>
+<p><a href="../articles_maths/the-signed-adjoint-of-the-left-multiplication-on-a-linear-space.html">The Signed Adjoint of the Left Multiplication on a Linear Space</a></p>
+<p><a href="../articles_maths/the-graded-adjoint-action-on-a-module-over-a-linear-space.html">The Graded Adjoint Action on a Module over a Linear Space</a></p>
+<h3 id="applications">Applications</h3>
+<p><a href="../articles_maths/finitely-generated-abelian-groups.html">Finitely Generated Abelian Groups</a></p>
+<p><a href="../articles_maths/modules-over-kx-and-the-jordan-form.html">Modules over $k[x]$ and the Jordan Form</a></p>
+<p><a href="../articles_maths/vector-spaces-over-finite-fields.html">Vector Spaces over Finite Fields</a></p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fractal Geometry — Biquaternion Universe</title>
+  <meta name="description" content="The Involution on the Space of Compact Sets and the Symmetric Attractor">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="fractal-geometry">Fractal Geometry</h1>
+
+
+<h3 id="theory">Theory</h3>
+<p><a href="../articles_maths/fractal-geometry.html">Fractal Geometry</a></p>
+<p><a href="../articles_maths/rectifiability-and-the-geometry-of-fractal-curves.html">Rectifiability and the Geometry of Fractal Curves</a></p>
+<p><a href="../articles_maths/fractal-trees-and-dendrites.html">Fractal Trees and Dendrites</a></p>
+<p><a href="../articles_maths/the-geometry-of-the-julia-sets.html">The Geometry of the Julia Sets</a></p>
+<p><a href="../articles_maths/the-dimension-of-the-boundary-of-a-hyperbolic-group.html">The Dimension of the Boundary of a Hyperbolic Group</a></p>
+<h3 id="operator-theory">Operator Theory</h3>
+<p><a href="../articles_maths/projections-of-a-fractal-and-the-dimension.html">Projections of a Fractal and the Dimension</a></p>
+<p><a href="../articles_maths/the-distance-set-of-a-fractal.html">The Distance Set of a Fractal</a></p>
+<p><a href="../articles_maths/the-hutchinson-operator-and-its-adjoint.html">The Hutchinson Operator and Its Adjoint</a></p>
+<h3 id="theory_1">* Theory</h3>
+<p><a href="../articles_maths/symmetric-fractals-and-the-involution.html">Symmetric Fractals and the Involution</a></p>
+<h3 id="operator-theory_1">* Operator Theory</h3>
+<p><a href="../articles_maths/the-involution-on-the-space-of-compact-sets-and-the-symmetric-attractor.html">The Involution on the Space of Compact Sets and the Symmetric Attractor</a></p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

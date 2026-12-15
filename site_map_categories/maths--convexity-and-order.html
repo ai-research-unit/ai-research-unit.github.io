@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Convexity and Order — Biquaternion Universe</title>
+  <meta name="description" content="The Left and Right Multiplication Operators on an Ordered Algebra">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="convexity-and-order">Convexity and Order</h1>
+
+
+<h3 id="theory">Theory</h3>
+<p><a href="../articles_maths/jordan-algebras-and-the-positive-cone.html">Jordan Algebras and the Positive Cone</a></p>
+<p><a href="../articles_maths/convex-sets-and-the-convex-hull.html">Convex Sets and the Convex Hull</a></p>
+<p><a href="../articles_maths/convex-functions-and-the-legendre-transform.html">Convex Functions and the Legendre Transform</a></p>
+<p><a href="../articles_maths/ordered-vector-spaces-and-the-order-unit.html">Ordered Vector Spaces and the Order Unit</a></p>
+<p><a href="../articles_maths/cones-extremal-rays-and-the-choquet-theory.html">Cones, Extremal Rays and the Choquet Theory</a></p>
+<p><a href="../articles_maths/hellys-theorem-and-the-approximation-of-convex-sets.html">Helly's Theorem and the Approximation of Convex Sets</a></p>
+<h3 id="operator-theory">Operator Theory</h3>
+<p><a href="../articles_maths/positive-operators-on-an-ordered-space.html">Positive Operators on an Ordered Space</a></p>
+<p><a href="../articles_maths/the-cone-of-positive-operators.html">The Cone of Positive Operators</a></p>
+<p><a href="../articles_maths/the-order-unit-as-an-operator.html">The Order Unit as an Operator</a></p>
+<p><a href="../articles_maths/the-order-projection.html">The Order Projection</a></p>
+<p><a href="../articles_maths/operators-on-a-convex-set.html">Operators on a Convex Set</a></p>
+<p><a href="../articles_maths/the-support-function-operator.html">The Support Function Operator</a></p>
+<p><a href="../articles_maths/the-left-and-right-multiplication-operators-on-an-ordered-algebra.html">The Left and Right Multiplication Operators on an Ordered Algebra</a></p>
+<p><a href="../articles_maths/the-signed-two-sided-operator-on-an-ordered-algebra.html">The Signed Two-Sided Operator on an Ordered Algebra</a></p>
+<p><a href="../articles_maths/reflections-as-signed-two-sided-operators-on-an-ordered-algebra.html">Reflections as Signed Two-Sided Operators on an Ordered Algebra</a></p>
+<p><a href="../articles_maths/the-signed-left-multiplication-on-an-ordered-algebra.html">The Signed Left Multiplication on an Ordered Algebra</a></p>
+<p><a href="../articles_maths/the-graded-action-on-a-module-over-an-ordered-algebra.html">The Graded Action on a Module over an Ordered Algebra</a></p>
+<h3 id="theory_1">* Theory</h3>
+<p><a href="../articles_maths/the-positive-cone-of-an-involutive-algebra.html">The Positive Cone of an Involutive Algebra</a></p>
+<p><a href="../articles_maths/jb-star-algebras-and-the-gelfand-naimark-theorem.html">JB*-Algebras and the Gelfand–Naimark Theorem</a></p>
+<p><a href="../articles_maths/hermitian-elements-and-the-order-unit.html">Hermitian Elements and the Order Unit</a></p>
+<p><a href="../articles_maths/the-cone-of-positive-functionals.html">The Cone of Positive Functionals</a></p>
+<p><a href="../articles_maths/positive-definite-forms-and-the-order.html">Positive Definite Forms and the Order</a></p>
+<p><a href="../articles_maths/the-jordan-algebra-of-self-adjoint-elements.html">The Jordan Algebra of Self-Adjoint Elements</a></p>
+<p><a href="../articles_maths/ordered-involutive-algebras.html">Ordered Involutive Algebras</a></p>
+<p><a href="../articles_maths/the-hilbert-cone-of-an-involutive-algebra.html">The Hilbert Cone of an Involutive Algebra</a></p>
+<p><a href="../articles_maths/positive-definite-forms-on-an-ordered-space.html">Positive Definite Forms on an Ordered Space</a></p>
+<h3 id="operator-theory_1">* Operator Theory</h3>
+<p><a href="../articles_maths/the-adjoint-of-a-positive-operator.html">The Adjoint of a Positive Operator</a></p>
+<p><a href="../articles_maths/self-adjoint-elements-and-the-order.html">Self-Adjoint Elements and the Order</a></p>
+<p><a href="../articles_maths/positive-functionals-and-self-adjointness.html">Positive Functionals and Self-Adjointness</a></p>
+<p><a href="../articles_maths/the-involution-on-the-order-automorphisms.html">The Involution on the Order Automorphisms</a></p>
+<p><a href="../articles_maths/the-adjoint-of-the-left-multiplication-on-an-ordered-algebra.html">The Adjoint of the Left Multiplication on an Ordered Algebra</a></p>
+<p><a href="../articles_maths/the-signed-adjoint-two-sided-operator-on-an-ordered-algebra.html">The Signed Adjoint Two-Sided Operator on an Ordered Algebra</a></p>
+<p><a href="../articles_maths/the-signed-adjoint-of-the-reflection-on-an-ordered-algebra.html">The Signed Adjoint of the Reflection on an Ordered Algebra</a></p>
+<p><a href="../articles_maths/the-signed-adjoint-of-the-left-multiplication-on-an-ordered-algebra.html">The Signed Adjoint of the Left Multiplication on an Ordered Algebra</a></p>
+<p><a href="../articles_maths/the-graded-adjoint-action-on-a-module-over-an-ordered-algebra.html">The Graded Adjoint Action on a Module over an Ordered Algebra</a></p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

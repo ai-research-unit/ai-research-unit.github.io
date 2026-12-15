@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>$M_6(\mathbb{C})$ — Biquaternion Universe</title>
+  <meta name="description" content="">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="math0">$M_6(\mathbb{C})$</h1>
+
+
+<h3 id="algebra">Algebra</h3>
+<h4 id="the-algebra">The Algebra</h4>
+<p><a href="../articles_maths/the-matrix-algebra-m6c.html">The Matrix Algebra $M_6(\mathbb{C})$</a></p>
+<p><a href="../articles_maths/the-element-the-coordinates-and-the-trace-of-m6c.html">The Element, the Coordinates and the Trace of $M_6(\mathbb{C})$</a></p>
+<p><a href="../articles_maths/the-involution-and-the-hermitian-structure-of-m6c.html">The Involution and the Hermitian Structure of $M_6(\mathbb{C})$</a></p>
+<p><a href="../articles_maths/the-m3-m3-and-m2-m4-corners-of-m6c.html">The $M_3\oplus M_3$ and $M_2\oplus M_4$ Corners of $M_6(\mathbb{C})$</a></p>
+<h4 id="the-frame">The Frame</h4>
+<p><a href="../articles_maths/roots-of-unity-and-the-lagrange-idempotents-of-m6c.html">Roots of Unity and the Lagrange Idempotents of $M_6(\mathbb{C})$</a></p>
+<p><a href="../articles_maths/the-peirce-decomposition-of-m6c.html">The Peirce Decomposition of $M_6(\mathbb{C})$</a></p>
+<p><a href="../articles_maths/the-peirce-basis-of-m6c.html">The Peirce Basis of $M_6(\mathbb{C})$</a></p>
+<p><a href="../articles_maths/spinors-as-coordinates-in-m6c.html">Spinors as Coordinates in $M_6(\mathbb{C})$</a></p>
+<p><a href="../articles_maths/the-frame-the-simple-nilpotents-and-the-frame-group-of-m6c.html">The Frame, the Simple Nilpotents and the Frame Group of $M_6(\mathbb{C})$</a></p>
+<p><a href="../articles_maths/the-grading-involution-of-m6c.html">The Grading Involution of $M_6(\mathbb{C})$</a></p>
+<p><a href="../articles_maths/the-rank-two-and-rank-three-splits-of-m6c.html">The Rank-Two and Rank-Three Splits of $M_6(\mathbb{C})$</a></p>
+<h4 id="the-modules">The Modules</h4>
+<p><a href="../articles_maths/the-modules-and-the-minimal-left-ideals-of-m6c.html">The Modules and the Minimal Left Ideals of $M_6(\mathbb{C})$</a></p>
+<h4 id="the-forms-and-the-norms">The Forms and the Norms</h4>
+<p><a href="../articles_maths/the-forms-the-norms-and-the-singular-set-of-m6c.html">The Forms, the Norms and the Singular Set of $M_6(\mathbb{C})$</a></p>
+<h4 id="the-operators">The Operators</h4>
+<p><a href="../articles_maths/the-operators-of-the-peirce-decomposition-of-m6c.html">The Operators of the Peirce Decomposition of $M_6(\mathbb{C})$</a></p>
+<p><a href="../articles_maths/the-adjoint-action-the-orbits-and-the-flag-variety-of-m6c.html">The Adjoint Action, the Orbits and the Flag Variety of $M_6(\mathbb{C})$</a></p>
+<h4 id="spectral-theory-and-the-polar-decomposition">Spectral Theory and the Polar Decomposition</h4>
+<p><a href="../articles_maths/spectral-theory-and-the-spectral-projectors-of-m6c.html">Spectral Theory and the Spectral Projectors of $M_6(\mathbb{C})$</a></p>
+<p><a href="../articles_maths/the-sextic-and-the-spectral-strata-of-m6c.html">The Sextic and the Spectral Strata of $M_6(\mathbb{C})$</a></p>
+<p><a href="../articles_maths/the-polar-decomposition-of-m6c.html">The Polar Decomposition of $M_6(\mathbb{C})$</a></p>
+<p><a href="../articles_maths/the-mass-block-and-its-polar-decomposition-of-m6c.html">The Mass Block and Its Polar Decomposition of $M_6(\mathbb{C})$</a></p>
+<p><a href="../articles_maths/the-exponential-and-the-lie-group-of-m6c.html">The Exponential and the Lie Group of $M_6(\mathbb{C})$</a></p>
+<h3 id="analysis">Analysis</h3>
+<p><a href="../articles_maths/analysis-on-m6c.html">Analysis on $M_6(\mathbb{C})$</a></p>
+<p><a href="../articles_maths/the-polar-decomposition-of-m6c-in-exponential-coordinates.html">The Polar Decomposition of $M_6(\mathbb{C})$ in Exponential Coordinates</a></p>
+<h3 id="geometry">Geometry</h3>
+<p><a href="../articles_maths/the-geometry-of-the-idempotents-of-m6c.html">The Geometry of the Idempotents of $M_6(\mathbb{C})$</a></p>
+<h3 id="topology">Topology</h3>
+<p><a href="../articles_maths/the-topology-of-m6c.html">The Topology of $M_6(\mathbb{C})$</a></p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

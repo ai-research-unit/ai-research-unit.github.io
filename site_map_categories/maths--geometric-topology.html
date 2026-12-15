@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Geometric Topology — Biquaternion Universe</title>
+  <meta name="description" content="">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="geometric-topology">Geometric Topology</h1>
+
+
+<h3 id="theory">Theory</h3>
+<p><a href="../articles_maths/low-dimensional-topology.html">Low-Dimensional Topology</a></p>
+<p><a href="../articles_maths/knot-theory.html">Knot Theory</a></p>
+<p><a href="../articles_maths/mapping-class-groups.html">Mapping Class Groups</a></p>
+<p><a href="../articles_maths/lens-spaces.html">Lens Spaces</a></p>
+<p><a href="../articles_maths/wild-and-exotic-manifolds.html">Wild and Exotic Manifolds</a></p>
+<p><a href="../articles_maths/cobordism-and-surgery-theory.html">Cobordism and Surgery Theory</a></p>
+<p><a href="../articles_maths/thompson-groups-and-the-cantor-set.html">Thompson Groups and the Cantor Set</a></p>
+<p><a href="../articles_maths/symplectic-and-contact-topology.html">Symplectic and Contact Topology</a></p>
+<p><a href="../articles_maths/floer-homology.html">Floer Homology</a></p>
+<h3 id="operator-theory">Operator Theory</h3>
+<p><a href="../articles_maths/the-involution-as-an-operator-on-the-homology.html">The Involution as an Operator on the Homology</a></p>
+<p><a href="../articles_maths/the-surgery-operator.html">The Surgery Operator</a></p>
+<p><a href="../articles_maths/the-involution-on-the-homology.html">The Involution on the Homology</a></p>
+<p><a href="../articles_maths/the-dehn-twist-as-an-operator.html">The Dehn Twist as an Operator</a></p>
+<p><a href="../articles_maths/the-mapping-class-group-action.html">The Mapping Class Group Action</a></p>
+<p><a href="../articles_maths/the-handle-operator.html">The Handle Operator</a></p>
+<h3 id="theory_1">* Theory</h3>
+<p><a href="../articles_maths/involutions-on-manifolds-and-equivariant-surgery.html">Involutions on Manifolds and Equivariant Surgery</a></p>
+<p><a href="../articles_maths/the-classification-of-involutions-on-surfaces.html">The Classification of Involutions on Surfaces</a></p>
+<p><a href="../articles_maths/amphichiral-knots-and-the-orientation-reversing-involution.html">Amphichiral Knots and the Orientation-Reversing Involution</a></p>
+<p><a href="../articles_maths/equivariant-knot-theory.html">Equivariant Knot Theory</a></p>
+<p><a href="../articles_maths/free-involutions-and-lens-spaces.html">Free Involutions and Lens Spaces</a></p>
+<p><a href="../articles_maths/periodic-maps-and-the-smith-theory.html">Periodic Maps and the Smith Theory</a></p>
+<p><a href="../articles_maths/involutions-and-the-cobordism-of-group-actions.html">Involutions and the Cobordism of Group Actions</a></p>
+<h3 id="operator-theory_1">* Operator Theory</h3>
+<p><a href="../articles_maths/the-involution-on-the-homology-operators.html">The Involution on the Homology Operators</a></p>
+<p><a href="../articles_maths/hermitian-pairings-and-the-signature.html">Hermitian Pairings and the Signature</a></p>
+<p><a href="../articles_maths/hermitian-pairings-and-the-equivariant-signature.html">Hermitian Pairings and the Equivariant Signature</a></p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

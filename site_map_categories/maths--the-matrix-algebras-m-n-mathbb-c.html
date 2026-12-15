@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Matrix Algebras $M_n(\mathbb{C})$ — Biquaternion Universe</title>
+  <meta name="description" content="The Element: Rank, Trace, Determinant, Characteristic Polynomial">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-matrix-algebras-math0">The Matrix Algebras $M_n(\mathbb{C})$</h1>
+
+
+<h3 id="algebra">Algebra</h3>
+<h4 id="the-algebra">The Algebra</h4>
+<p><a href="../articles_maths/the-matrix-algebra-mnc.html">The Matrix Algebra $M_n(\mathbb{C})$</a></p>
+<p><a href="../articles_maths/the-two-base-fields-mnr-inside-mnc.html">The Two Base Fields: $M_n(\mathbb{R})$ inside $M_n(\mathbb{C})$</a></p>
+<p><a href="../articles_maths/the-element-rank-trace-determinant-characteristic-polynomial.html">The Element: Rank, Trace, Determinant, Characteristic Polynomial</a></p>
+<p><a href="../articles_maths/the-elementary-symmetric-functions-and-det-i-plus-ta.html">The Elementary Symmetric Functions and $\det(\mathrm{I}+tA)$</a></p>
+<p><a href="../articles_maths/the-minimal-polynomial-and-the-jordan-form.html">The Minimal Polynomial and the Jordan Form</a></p>
+<p><a href="../articles_maths/the-ideals-the-centre-and-the-simplicity-of-mnc.html">The Ideals, the Centre and the Simplicity of $M_n(\mathbb{C})$</a></p>
+<h4 id="involutions-flags-and-the-decompositions">Involutions, Flags, and the Decompositions</h4>
+<p><a href="../articles_maths/the-involutions-over-r-and-over-c.html">The Involutions over $\mathbb{R}$ and over $\mathbb{C}$</a></p>
+<p><a href="../articles_maths/the-two-halves-over-r-symmetric-and-antisymmetric.html">The Two Halves over $\mathbb{R}$: Symmetric and Antisymmetric</a></p>
+<p><a href="../articles_maths/the-two-halves-over-c-hermitian-and-anti-hermitian.html">The Two Halves over $\mathbb{C}$: Hermitian and Anti-Hermitian</a></p>
+<p><a href="../articles_maths/the-fine-decomposition-against-the-diagonal.html">The Fine Decomposition against the Diagonal</a></p>
+<p><a href="../articles_maths/the-two-halves-as-orthogonal-complements.html">The Two Halves as Orthogonal Complements</a></p>
+<p><a href="../articles_maths/the-triangular-decomposition-h-n-plus-n-minus.html">The Triangular Decomposition $h\oplus n_+\oplus n_-$</a></p>
+<p><a href="../articles_maths/utn-as-the-complement-of-the-antisymmetric-part-transpose-case.html">$UT_n$ as the Complement of the Antisymmetric Part (Transpose Case)</a></p>
+<p><a href="../articles_maths/symmetric-pairs-and-cartan-pairs-the-reductivity-criterion.html">Symmetric Pairs and Cartan Pairs: the Reductivity Criterion</a></p>
+<h4 id="the-product-on-the-two-halves">The Product on the Two Halves</h4>
+<p><a href="../articles_maths/the-symmetric-and-antisymmetric-parts-of-a-product.html">The Symmetric and Antisymmetric Parts of a Product</a></p>
+<p><a href="../articles_maths/the-four-multiplication-tables-ss-sk-ks-kk.html">The Four Multiplication Tables: $SS$, $SK$, $KS$, $KK$</a></p>
+<p><a href="../articles_maths/the-jordan-algebra-sym-n.html">The Jordan Algebra $\operatorname{Sym}_n$</a></p>
+<p><a href="../articles_maths/the-lie-algebra-skew-n-and-so-n.html">The Lie Algebra $\operatorname{Skew}_n\cong\mathfrak{so}(n)$</a></p>
+<p><a href="../articles_maths/the-derivation-commutator-and-its-anti-self-adjointness-for-the-trace-form.html">The Derivation $X\mapsto[A,X]$ and Its Anti-Self-Adjointness for the Trace Form</a></p>
+<p><a href="../articles_maths/the-antisymmetric-part-inside-utn-the-radical-as-the-commutator.html">The Antisymmetric Part inside $UT_n$: the Radical as the Commutator</a></p>
+<p><a href="../articles_maths/utn-as-a-linear-model-of-sym-n-same-space-wrong-product.html">$UT_n$ as a Linear Model of $\operatorname{Sym}_n$: Same Space, Wrong Product</a></p>
+<h4 id="the-forms">The Forms</h4>
+<p><a href="../articles_maths/the-trace-form-and-its-inertia-on-the-two-halves.html">The Trace Form and Its Inertia on the Two Halves</a></p>
+<p><a href="../articles_maths/the-killing-form-its-radical-and-the-triangular-case.html">The Killing Form, Its Radical and the Triangular Case</a></p>
+<p><a href="../articles_maths/the-hilbert-schmidt-form.html">The Hilbert–Schmidt Form</a></p>
+<p><a href="../articles_maths/the-four-forms-and-their-algebraic-norms.html">The Four Forms and Their Algebraic Norms</a></p>
+<h4 id="the-idempotents-and-the-peirce-decomposition">The Idempotents and the Peirce Decomposition</h4>
+<p><a href="../articles_maths/roots-of-unity-and-the-lagrange-idempotents-of-mnc.html">Roots of Unity and the Lagrange Idempotents of $M_n(\mathbb{C})$</a></p>
+<p><a href="../articles_maths/the-peirce-decomposition-in-n-dimensions.html">The Peirce Decomposition in $n$ Dimensions</a></p>
+<p><a href="../articles_maths/the-peirce-basis-in-n-dimensions.html">The Peirce Basis in $n$ Dimensions</a></p>
+<p><a href="../articles_maths/the-peirce-decomposition-of-sym-n-as-a-jordan-algebra.html">The Peirce Decomposition of $\operatorname{Sym}_n$ as a Jordan Algebra</a></p>
+<p><a href="../articles_maths/the-peirce-decomposition-and-the-two-halves.html">The Peirce Decomposition and the Two Halves</a></p>
+<p><a href="../articles_maths/spinors-as-peirce-coordinates-in-n-dimensions.html">Spinors as Peirce Coordinates in $n$ Dimensions</a></p>
+<p><a href="../articles_maths/the-peirce-decomposition-and-the-corner-recursion-of-mnc.html">The Peirce Decomposition and the Corner Recursion of $M_n(\mathbb{C})$</a></p>
+<p><a href="../articles_maths/the-frame-the-simple-nilpotents-and-the-frame-group-of-mnc.html">The Frame, the Simple Nilpotents and the Frame Group of $M_n(\mathbb{C})$</a></p>
+<h4 id="the-spectrum">The Spectrum</h4>
+<p><a href="../articles_maths/the-spectrum-of-a-matrix.html">The Spectrum of a Matrix</a></p>
+<p><a href="../articles_maths/normal-matrices-and-the-common-spectral-theorem.html">Normal Matrices and the Common Spectral Theorem</a></p>
+<p><a href="../articles_maths/the-spectral-theorem-the-hermitian-case.html">The Spectral Theorem: the Hermitian Case</a></p>
+<p><a href="../articles_maths/the-spectral-theorem-the-anti-hermitian-case-and-the-reality-of-the-spectrum.html">The Spectral Theorem: the Anti-Hermitian Case and the Reality of the Spectrum</a></p>
+<h4 id="the-exponential-the-rotor-and-the-polar-decomposition">The Exponential, the Rotor and the Polar Decomposition</h4>
+<p><a href="../articles_maths/the-exponential-of-a-matrix-and-its-image.html">The Exponential of a Matrix and Its Image</a></p>
+<p><a href="../articles_maths/the-exponential-of-the-antisymmetric-part-one-parameter-rotations.html">The Exponential of the Antisymmetric Part: One-Parameter Rotations</a></p>
+<p><a href="../articles_maths/the-rotor-as-a-square-root-of-a-rotation-the-two-signs-and-the-double-cover.html">The Rotor as a Square Root of a Rotation: the Two Signs and the Double Cover</a></p>
+<p><a href="../articles_maths/rotors-acting-on-the-bivector-space-the-adjoint-action.html">Rotors Acting on the Bivector Space: the Adjoint Action</a></p>
+<p><a href="../articles_maths/simple-and-non-simple-rotations-one-angle-at-n-le-3-two-angles-at-n-ge-4.html">Simple and Non-Simple Rotations: One Angle at $n\le3$, Two Angles at $n\ge4$</a></p>
+<p><a href="../articles_maths/the-rotor-leaves-mn-for-the-even-clifford-algebra.html">The Rotor Leaves $M_n$ for the Even Clifford Algebra: Dimension $2^{n-1}$ Against $n$</a></p>
+<p><a href="../articles_maths/the-exponential-of-the-symmetric-part-stretches-and-the-positive-cone.html">The Exponential of the Symmetric Part: Stretches and the Positive Cone</a></p>
+<p><a href="../articles_maths/the-polar-decomposition-from-the-two-halves.html">The Polar Decomposition from the Two Halves</a></p>
+<p><a href="../articles_maths/the-cartan-decomposition-of-glnc.html">The Cartan Decomposition of $\mathrm{GL}_n(\mathbb{C})$</a></p>
+<h4 id="the-operators-on-the-matrix-space">The Operators on the Matrix Space</h4>
+<p><a href="../articles_maths/the-regular-representation-in-dimension-n.html">The Regular Representation in Dimension $n$</a></p>
+<p><a href="../articles_maths/the-one-sided-operators-of-mnc.html">The One-Sided Operators of $M_n(\mathbb{C})$</a></p>
+<p><a href="../articles_maths/the-two-sided-operators-and-the-segre-cone-of-mnc.html">The Two-Sided Operators and the Segre Cone of $M_n(\mathbb{C})$</a></p>
+<p><a href="../articles_maths/the-length-and-the-two-ranks-on-mnc.html">The Length and the Two Ranks on $M_n(\mathbb{C})$</a></p>
+<p><a href="../articles_maths/the-two-sided-operator-the-difference-family-and-the-adjoints-of-mnc.html">The Two-Sided Operator, the Difference Family and the Adjoints of $M_n(\mathbb{C})$</a></p>
+<p><a href="../articles_maths/the-symmetric-and-antisymmetric-parts-of-the-operator-space.html">The Symmetric and Antisymmetric Parts of the Operator Space</a></p>
+<h4 id="the-endomorphisms">The Endomorphisms</h4>
+<p><a href="../articles_maths/the-endomorphisms-of-mnc.html">The Endomorphisms of $M_n(\mathbb{C})$</a></p>
+<p><a href="../articles_maths/introduction-to-the-operators-of-mnc.html">Introduction to the Operators of $M_n(\mathbb{C})$</a></p>
+<p><a href="../articles_maths/operator-chirality-on-mnc.html">Operator Chirality on $M_n(\mathbb{C})$</a></p>
+<p><a href="../articles_maths/the-svd-of-endomorphisms-of-mnc.html">The SVD of Endomorphisms of $M_n(\mathbb{C})$</a></p>
+<p><a href="../articles_maths/the-transposition-of-the-two-sides-of-mnc.html">The Transposition of the Two Sides of $M_n(\mathbb{C})$</a></p>
+<p><a href="../articles_maths/the-enveloping-operator-algebra-of-mnc.html">The Enveloping Operator Algebra of $M_n(\mathbb{C})$ and the Bi-module Structure</a></p>
+<p><a href="../articles_maths/the-adjoint-pair-of-l-and-r-operators-on-mnc.html">The Adjoint Pair of $L$ and $R$ Operators on $M_n(\mathbb{C})$</a></p>
+<p><a href="../articles_maths/the-hermitian-pair-of-operators-acting-on-one-side-in-mnc.html">The Hermitian Pair of Operators Acting on One Side in $M_n(\mathbb{C})$</a></p>
+<p><a href="../articles_maths/the-hermitian-pair-of-operators-acting-on-two-sides-in-mnc.html">The Hermitian Pair of Operators Acting on Two Sides in $M_n(\mathbb{C})$</a></p>
+<p><a href="../articles_maths/the-axis-free-representation-of-the-operators-of-mnc.html">The Axis-Free $M_{n^2}(\mathbb{C})$ Representation of the Operators of $M_n(\mathbb{C})$</a></p>
+<p><a href="../articles_maths/the-generalized-pauli-representation-of-the-operators-of-mnc.html">The Generalized Pauli Representation of the Operators of $M_n(\mathbb{C})$</a></p>
+<p><a href="../articles_maths/the-block-reading-of-the-operators-of-mnc.html">The Block Reading of the Operators of $M_n(\mathbb{C})$</a></p>
+<h4 id="the-structures-and-the-sectors">The Structures and the Sectors</h4>
+<p><a href="../articles_maths/classification-of-the-structures-of-the-operators-of-mnc.html">The Classification of the Structures of the Operators of $M_n(\mathbb{C})$</a></p>
+<p><a href="../articles_maths/the-real-structures-of-the-operators-of-mnc.html">The Real Structures of the Operators of $M_n(\mathbb{C})$, including Lie Algebras and Lie Groups</a></p>
+<p><a href="../articles_maths/the-complex-structures-of-the-operators-of-mnc.html">The Complex Structures of the Operators of $M_n(\mathbb{C})$, including Lie Algebras and Lie Groups</a></p>
+<p><a href="../articles_maths/the-operators-on-the-four-sectors-of-mnc.html">The Operators on the Four Sectors of $M_n(\mathbb{C})$</a></p>
+<p><a href="../articles_maths/the-spectral-sectors-and-the-operators-of-mnc.html">The Spectral Sectors and the Operators of $M_n(\mathbb{C})$</a></p>
+<h4 id="the-representations-and-the-spin-content">The Representations and the Spin Content</h4>
+<p><a href="../articles_maths/the-spin-decomposition-of-mnc.html">The Spin Decomposition of $M_n(\mathbb{C})$: $n$ Carriers, One for Each Spin from $0$ to $n-1$</a></p>
+<p><a href="../articles_maths/from-the-spin-of-a-pair-of-operators-to-the-spin-of-mnc.html">From the Spin of a Pair of Operators to the Spin of $M_n(\mathbb{C})$</a></p>
+<p><a href="../articles_maths/the-spin-zero-carrier-of-mnc.html">The Spin-Zero Carrier of $M_n(\mathbb{C})$: the Scalars</a></p>
+<p><a href="../articles_maths/integer-labels-on-the-algebra-a-half-integer-on-the-module.html">Integer Labels on the Algebra, a Half-Integer on the Module: The Carrier Condition</a></p>
+<p><a href="../articles_maths/the-spin-one-carrier-of-mnc.html">The Spin-One Carrier of $M_n(\mathbb{C})$: the Three-Dimensional $V_1$</a></p>
+<p><a href="../articles_maths/the-carriers-the-closures-and-the-spin-of-mnc.html">The Carriers, the Closures and the Spin of $M_n(\mathbb{C})$</a></p>
+<p><a href="../articles_maths/the-su2-of-mnc-acting-on-n-squared-dimensions.html">The $SU(2)$ of $M_n(\mathbb{C})$ Acting on $n^2$ Dimensions</a></p>
+<p><a href="../articles_maths/the-odd-rows-m3-and-m5.html">The Odd Rows: $M_3(\mathbb{C})$ and $M_5(\mathbb{C})$</a></p>
+<h3 id="topology">Topology</h3>
+<p><a href="../articles_maths/the-topology-of-mnc.html">The Topology of $M_n(\mathbb{C})$</a></p>
+<p><a href="../articles_maths/the-two-halves-and-their-topology.html">The Two Halves and Their Topology</a></p>
+<p><a href="../articles_maths/the-space-of-idempotents-and-the-flag-varieties.html">The Space of Idempotents and the Flag Varieties</a></p>
+<p><a href="../articles_maths/the-homotopy-of-glnc-and-of-the-two-halves.html">The Homotopy of $\mathrm{GL}_n(\mathbb{C})$ and of the Two Halves</a></p>
+<h3 id="analysis">Analysis</h3>
+<p><a href="../articles_maths/the-analysis-on-mnc.html">The Analysis on $M_n(\mathbb{C})$</a></p>
+<p><a href="../articles_maths/the-exponential-and-the-lie-group-structure.html">The Exponential and the Lie Group Structure</a></p>
+<p><a href="../articles_maths/the-positive-cone-and-its-boundary.html">The Positive Cone and Its Boundary</a></p>
+<p><a href="../articles_maths/the-two-halves-and-the-analysis-smooth-structures-and-the-exponential.html">The Two Halves and the Analysis: Smooth Structures and the Exponential</a></p>
+<h3 id="geometry">Geometry</h3>
+<p><a href="../articles_maths/the-geometry-of-the-two-halves-and-the-return-of-the-two-sided-operators.html">The Geometry of the Two Halves, and the Return of the Two-Sided Operators</a></p>
+<p><a href="../articles_maths/the-symmetric-space-gln-on-and-its-complex-twin.html">The Symmetric Space $\mathrm{GL}_n/O(n)$ and Its Complex Twin</a></p>
+<p><a href="../articles_maths/the-cone-of-positive-semidefinite-matrices.html">The Cone of Positive Semidefinite Matrices</a></p>
+<p><a href="../articles_maths/coda-n-2-and-the-biquaternion-algebra.html">Coda: $n=2$ and the Biquaternion Algebra</a></p>
+<h3 id="the-five-categories">The Five Categories</h3>
+<div id="m2c"></div>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

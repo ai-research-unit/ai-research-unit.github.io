@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lie Groups — Biquaternion Universe</title>
+  <meta name="description" content="The Signed Adjoint of the Left Multiplication on a Lie Algebra">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="lie-groups">Lie Groups</h1>
+
+
+<h3 id="theory">Theory</h3>
+<p><a href="../articles_maths/lie-groups.html">Lie Groups</a></p>
+<p><a href="../articles_maths/the-lie-algebra-and-the-exponential-map.html">The Lie Algebra and the Exponential Map</a></p>
+<p><a href="../articles_maths/the-lie-correspondence-and-the-adjoint-representation.html">The Lie Correspondence and the Adjoint Representation</a></p>
+<p><a href="../articles_maths/the-fundamental-group-of-a-lie-group.html">The Fundamental Group of a Lie Group</a></p>
+<p><a href="../articles_maths/homology-of-classical-groups-and-homogeneous-spaces.html">Homology of Classical Groups and Homogeneous Spaces</a></p>
+<p><a href="../articles_maths/hilberts-fifth-problem-and-infinite-dimensional-lie-theory.html">Hilbert's Fifth Problem and Infinite-Dimensional Lie Theory</a></p>
+<p><a href="../articles_maths/diffeomorphism-groups.html">Diffeomorphism Groups</a></p>
+<p><a href="../articles_maths/loop-groups.html">Loop Groups</a></p>
+<p><a href="../articles_maths/kac-moody-groups.html">Kac–Moody Groups</a></p>
+<p><a href="../articles_maths/p-adic-lie-groups.html">p-adic Lie Groups</a></p>
+<p><a href="../articles_maths/lattices-in-lie-groups.html">Lattices in Lie Groups</a></p>
+<p><a href="../articles_maths/arithmetic-groups.html">Arithmetic Groups</a></p>
+<h3 id="operator-theory">Operator Theory</h3>
+<p><a href="../articles_maths/operators-on-a-lie-group.html">Operators on a Lie Group</a></p>
+<p><a href="../articles_maths/the-casimir-operator-of-a-lie-group.html">The Casimir Operator of a Lie Group</a></p>
+<p><a href="../articles_maths/the-exponential-map-as-an-operator.html">The Exponential Map as an Operator</a></p>
+<p><a href="../articles_maths/the-regular-representation-of-a-lie-group.html">The Regular Representation of a Lie Group</a></p>
+<p><a href="../articles_maths/the-signed-two-sided-operator-on-a-lie-algebra.html">The Signed Two-Sided Operator on a Lie Algebra</a></p>
+<p><a href="../articles_maths/reflections-as-signed-two-sided-operators-on-a-lie-algebra.html">Reflections as Signed Two-Sided Operators on a Lie Algebra</a></p>
+<p><a href="../articles_maths/the-signed-left-multiplication-on-a-lie-algebra.html">The Signed Left Multiplication on a Lie Algebra</a></p>
+<p><a href="../articles_maths/the-graded-action-on-a-module-over-a-lie-algebra.html">The Graded Action on a Module over a Lie Algebra</a></p>
+<h3 id="theory_1">* Theory</h3>
+<p><a href="../articles_maths/real-forms-of-a-complex-lie-group-and-the-cartan-involution.html">Real Forms of a Complex Lie Group and the Cartan Involution</a></p>
+<p><a href="../articles_maths/unitary-representations-of-a-lie-group.html">Unitary Representations of a Lie Group</a></p>
+<p><a href="../articles_maths/the-cartan-decomposition-and-the-cartan-involution.html">The Cartan Decomposition and the Cartan Involution</a></p>
+<p><a href="../articles_maths/hermitian-lie-groups-and-the-bounded-domain.html">Hermitian Lie Groups and the Bounded Domain</a></p>
+<p><a href="../articles_maths/the-involution-on-the-enveloping-algebra-of-a-lie-group.html">The Involution on the Enveloping Algebra of a Lie Group</a></p>
+<p><a href="../articles_maths/unitary-representations-and-the-orbit-method.html">Unitary Representations and the Orbit Method</a></p>
+<h3 id="operator-theory_1">* Operator Theory</h3>
+<p><a href="../articles_maths/hermitian-forms-on-a-lie-algebra.html">Hermitian Forms on a Lie Algebra</a></p>
+<p><a href="../articles_maths/unitary-representations-and-the-adjoint-operator.html">Unitary Representations and the Adjoint Operator</a></p>
+<p><a href="../articles_maths/the-signed-adjoint-two-sided-operator-on-a-lie-algebra.html">The Signed Adjoint Two-Sided Operator on a Lie Algebra</a></p>
+<p><a href="../articles_maths/the-signed-adjoint-of-the-reflection-on-a-lie-algebra.html">The Signed Adjoint of the Reflection on a Lie Algebra</a></p>
+<p><a href="../articles_maths/the-signed-adjoint-of-the-left-multiplication-on-a-lie-algebra.html">The Signed Adjoint of the Left Multiplication on a Lie Algebra</a></p>
+<p><a href="../articles_maths/the-graded-adjoint-action-on-a-module-over-a-lie-algebra.html">The Graded Adjoint Action on a Module over a Lie Algebra</a></p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

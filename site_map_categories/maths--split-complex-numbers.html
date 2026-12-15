@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Split-Complex Numbers — Biquaternion Universe</title>
+  <meta name="description" content="The Involutions, the Subspaces and the Idempotent Lines of the Split-Complex Space">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="split-complex-numbers">Split-Complex Numbers</h1>
+
+
+<h3 id="algebra">Algebra</h3>
+<h4 id="the-algebra-and-its-vector-spaces">The Algebra and Its Vector Spaces</h4>
+<p><a href="../articles_maths/split-complex-algebra.html">Split-Complex Algebra</a></p>
+<p><a href="../articles_maths/worked-examples-in-the-split-complex-algebra.html">Worked Examples in the Split-Complex Algebra</a></p>
+<p><a href="../articles_maths/the-involutions-the-subspaces-and-the-idempotent-lines-of-the-split-complex-space.html">The Involutions, the Subspaces and the Idempotent Lines of the Split-Complex Space</a></p>
+<p><a href="../articles_maths/the-spectrum-and-the-two-point-structure-of-the-split-complex-numbers-over-r.html">The Spectrum and the Two-Point Structure of $\mathbb{C}^{\mathrm{spl}}$ over $\mathbb{R}$</a></p>
+<h4 id="the-products-and-the-classes">The Products and the Classes</h4>
+<p><a href="../articles_maths/the-specificities-of-the-split-complex-algebra.html">The Specificities of the Split-Complex Algebra</a></p>
+<p><a href="../articles_maths/the-two-products-of-the-split-complex-space.html">The Two Products of the Split-Complex Space</a></p>
+<p><a href="../articles_maths/the-ternary-product-and-the-associator-of-the-split-complex-space.html">The Ternary Product and the Associator of the Split-Complex Space</a></p>
+<p><a href="../articles_maths/the-classes-of-element-of-the-split-complex-algebra.html">The Classes of Element of the Split-Complex Algebra</a></p>
+<p><a href="../articles_maths/square-roots-of-one-and-the-idempotents-of-the-split-complex-algebra.html">Square Roots of One and the Idempotents of the Split-Complex Algebra</a></p>
+<p><a href="../articles_maths/square-roots-of-zero-and-the-nilpotents-of-the-split-complex-algebra.html">Square Roots of Zero and the Nilpotents of the Split-Complex Algebra</a></p>
+<p><a href="../articles_maths/square-roots-of-a-general-element-in-the-split-complex-algebra.html">Square Roots of a General Element in the Split-Complex Algebra</a></p>
+<p><a href="../articles_maths/the-square-map-of-the-split-complex-space.html">The Square Map of the Split-Complex Space</a></p>
+<p><a href="../articles_maths/ideals-and-peirce-decomposition-of-the-split-complex-algebra.html">Ideals and Peirce Decomposition of the Split-Complex Algebra</a></p>
+<p><a href="../articles_maths/the-peirce-decomposition-of-the-split-complex-algebra.html">The Peirce Decomposition of the Split-Complex Algebra</a></p>
+<p><a href="../articles_maths/the-peirce-basis-of-the-split-complex-algebra.html">The Peirce Basis of the Split-Complex Algebra</a></p>
+<p><a href="../articles_maths/spinors-as-peirce-coordinates-in-the-split-complex-algebra.html">Spinors as Peirce Coordinates in the Split-Complex Algebra</a></p>
+<p><a href="../articles_maths/the-two-forms-and-the-two-algebraic-norms-of-the-split-complex-space.html">The Two Forms and the Two Algebraic Norms of the Split-Complex Space</a></p>
+<p><a href="../articles_maths/the-hermitian-form-the-double-cone-and-the-reversed-cauchy-schwarz-inequality.html">The Hermitian Form, the Double Cone and the Reversed Cauchy-Schwarz Inequality</a></p>
+<h4 id="the-forms-and-the-split-norm">The Forms and the Split Norm</h4>
+<p><a href="../articles_maths/norm-and-invertibility-in-the-general-split-complex-algebra.html">Norm and Invertibility in the General Split-Complex Algebra</a></p>
+<p><a href="../articles_maths/zero-divisors-of-the-split-complex-algebra.html">Zero Divisors of the Split-Complex Algebra</a></p>
+<p><a href="../articles_maths/annihilators-of-the-split-complex-algebra.html">Annihilators of the Split-Complex Algebra</a></p>
+<p><a href="../articles_maths/the-level-sets-of-the-split-norm-and-the-hyperbolic-structure.html">The Level Sets of the Split Norm and the Hyperbolic Structure</a></p>
+<h4 id="algebra-with-the-split-norm">Algebra with the Split Norm</h4>
+<p><a href="../articles_maths/modulus-unit-polar-decomposition-of-split-complex-numbers.html">Modulus–Unit Polar Decomposition of Split-Complex Numbers</a></p>
+<p><a href="../articles_maths/rational-chart-polar-decomposition-of-split-complex-numbers.html">Rational-Chart Polar Decomposition of Split-Complex Numbers</a></p>
+<h4 id="spectral-algebra-with-the-split-norm">Spectral Algebra with the Split Norm</h4>
+<p><a href="../articles_maths/spectral-regularity-and-degeneracy-in-the-split-complex-algebra.html">Spectral Regularity and Degeneracy in the Split-Complex Algebra</a></p>
+<p><a href="../articles_maths/eigenvalue-decomposition-and-eigenbasis-of-a-split-complex-number.html">Eigenvalue Decomposition and Eigenbasis of a Split-Complex Number</a></p>
+<p><a href="../articles_maths/worked-examples-of-eigenbasis-of-a-split-complex-number.html">Worked Examples of Eigenbasis of a Split-Complex Number</a></p>
+<p><a href="../articles_maths/relations-between-the-split-norm-and-spectral-regularity-and-degeneracy.html">Relations between the Split Norm and Spectral Regularity and Degeneracy</a></p>
+<p><a href="../articles_maths/the-four-sectors-of-the-split-complex-algebra.html">The Four Sectors of the Split-Complex Algebra</a></p>
+<h4 id="element-representations">Element Representations</h4>
+<p><a href="../articles_maths/split-complex-linear-representations.html">Split-Complex Linear Representations</a></p>
+<p><a href="../articles_maths/split-complex-two-component-element-representation.html">Split-Complex Two-Component Element Representation</a></p>
+<h4 id="matrix-representations">Matrix Representations</h4>
+<p><a href="../articles_maths/m2r-hyperbolic-representation.html">$M_2(\mathbb{R})$ Hyperbolic Representation</a></p>
+<p><a href="../articles_maths/m2r-hyperbolic-representation-operators.html">$M_2(\mathbb{R})$ Hyperbolic Representation : Operators</a></p>
+<h4 id="the-plain-algebraic-norm-a-contrast">The Plain Algebraic Norm, a Contrast</h4>
+<p><a href="../articles_maths/norm-and-invertibility-in-the-split-complex-algebra.html">Norm and Invertibility in the Split-Complex Algebra</a></p>
+<h4 id="the-modules">The Modules</h4>
+<p><a href="../articles_maths/modules-over-the-split-complex-ring.html">Modules over the Split-Complex Ring</a></p>
+<p><a href="../articles_maths/the-hermitian-modules-and-the-hyperbolic-witt-group-over-the-split-complex-ring.html">The Hermitian Modules and the Hyperbolic Witt Group over the Split-Complex Ring</a></p>
+<h4 id="operators">Operators</h4>
+<p><a href="../articles_maths/the-enveloping-operator-algebra-and-the-collapse-of-the-two-sided-action-on-the-split-complex-ring.html">The Enveloping Operator Algebra and the Collapse of the Two-Sided Action on the Split-Complex Ring</a></p>
+<h3 id="topology">Topology</h3>
+<h4 id="topology-of-the-split-complex-numbers">Topology of the Split-Complex Numbers</h4>
+<p><a href="../articles_maths/split-complex-topology.html">Split-Complex Topology</a></p>
+<h4 id="metrics-of-the-split-complex-numbers">Metrics of the Split-Complex Numbers</h4>
+<p><a href="../articles_maths/the-two-metrics-of-the-split-complex-numbers.html">The Two Metrics of the Split-Complex Numbers</a></p>
+<h3 id="analysis">Analysis</h3>
+<h4 id="analysis-of-the-split-complex-numbers">Analysis of the Split-Complex Numbers</h4>
+<p><a href="../articles_maths/split-complex-analysis.html">Split-Complex Analysis</a></p>
+<p><a href="../articles_maths/split-complex-integration.html">Split-Complex Integration</a></p>
+<p><a href="../articles_maths/split-complex-elementary-functions.html">Split-Complex Elementary Functions</a></p>
+<p><a href="../articles_maths/split-complex-higher-special-functions.html">Split-Complex Higher Special Functions</a></p>
+<p><a href="../articles_maths/split-complex-harmonic-analysis.html">Split-Complex Harmonic Analysis</a></p>
+<p><a href="../articles_maths/split-complex-exponential-and-lie-group-structure.html">Split-Complex Exponential and Lie Group Structure</a></p>
+<h4 id="polar-decomposition-of-split-complex-numbers">Polar Decomposition of Split-Complex Numbers</h4>
+<p><a href="../articles_maths/polar-decomposition-of-split-complex-numbers.html">Polar Decomposition of Split-Complex Numbers</a></p>
+<p><a href="../articles_maths/worked-examples-of-polar-decomposition-of-split-complex-numbers.html">Worked Examples of Polar Decomposition of Split-Complex Numbers</a></p>
+<p><a href="../articles_maths/relations-between-polar-decomposition-and-eigenbasis-of-a-split-complex-number.html">Relations between Polar Decomposition and Eigenbasis of a Split-Complex Number</a></p>
+<p><a href="../articles_maths/worked-examples-of-polar-decomposition-with-eigenbasis-of-split-complex-numbers.html">Worked Examples of Polar Decomposition with Eigenbasis of Split-Complex Numbers</a></p>
+<h3 id="geometry">Geometry</h3>
+<p><a href="../articles_maths/split-complex-null-quadric-and-projective-geometry.html">Split-Complex Null Quadric and Projective Geometry</a></p>
+<p><a href="../articles_maths/hyperbolic-rotations.html">Hyperbolic Rotations</a></p>
+<p><a href="../articles_maths/split-complex-automorphisms-and-derivations.html">Split-Complex Automorphisms and Derivations</a></p>
+<p><a href="../articles_maths/the-versors-and-the-orthogonal-group-of-the-split-complex-numbers.html">The Versors and the Orthogonal Group of the Split-Complex Numbers</a></p>
+<h4 id="fractal-geometry">Fractal Geometry</h4>
+<p><a href="../articles_maths/the-split-complex-quadratic-family.html">The Split-Complex Quadratic Family</a></p>
+<p><a href="../articles_maths/the-split-complex-julia-sets.html">The Split-Complex Julia Sets</a></p>
+<p><a href="../articles_maths/the-hyperbolic-geometry-of-the-split-complex-julia-sets.html">The Hyperbolic Geometry of the Split-Complex Julia Sets</a></p>
+<p><a href="../articles_maths/the-split-complex-iterated-function-systems.html">The Split-Complex Iterated Function Systems</a></p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

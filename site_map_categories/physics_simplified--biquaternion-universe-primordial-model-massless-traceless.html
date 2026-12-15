@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Biquaternion Universe Primordial Model Massless-Traceless — Biquaternion Universe</title>
+  <meta name="description" content="Origin of the Model: The Massless-Traceless Value (simplified)">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="biquaternion-universe-primordial-model-massless-traceless">Biquaternion Universe Primordial Model Massless-Traceless</h1>
+
+
+<h3 id="origin-of-the-model">Origin of the Model</h3>
+<p><a href="../articles_physics_simplified/origin-of-the-model-the-massless-traceless-value_simplified.html">Origin of the Model: The Massless-Traceless Value (simplified)</a></p>
+<h3 id="fields-representations-and-admissible-terms">Fields, Representations and Admissible Terms</h3>
+<p><a href="../articles_physics_simplified/the-fields-and-admissible-terms-of-the-massless-traceless-case_simplified.html">The Fields and Admissible Terms of the Massless-Traceless Case: Fifteen Connections, Eight Weyl Fields and a Ten-Row Display (simplified)</a></p>
+<h3 id="the-density-and-the-action-from-the-force">The Density and the Action from the Force</h3>
+<p><a href="../articles_physics_simplified/the-density-and-the-action-of-the-massless-traceless-case_simplified.html">The Density and the Action of the Massless-Traceless Case: The Ten-Row Display at $\mu_{\Xi}=0$ and the Trace Spectator (simplified)</a></p>
+<h3 id="the-field-equation">The Field Equation</h3>
+<p><a href="../articles_physics_simplified/the-field-equation-of-the-massless-traceless-case_simplified.html">The Field Equation of the Massless-Traceless Case: A Massless Traceless Block and a Massive Trace (simplified)</a></p>
+<h3 id="the-solutions">The Solutions</h3>
+<p><a href="../articles_physics_simplified/the-solutions-of-the-massless-traceless-case_simplified.html">The Solutions of the Massless-Traceless Case: Fifteen Zero Modes, One $4\mu_{s}$ Mode and the Flat Directions (simplified)</a></p>
+<h3 id="the-applications">The Applications</h3>
+<p><a href="../articles_physics_simplified/the-applications-of-the-massless-traceless-case_simplified.html">The Applications of the Massless-Traceless Case: The Gauge and Yukawa Processes and a Scalar Sector With No Tree-Level Mass (simplified)</a></p>
+<h3 id="the-force-on-a-trajectory-from-the-guidance-equation">The Force on a Trajectory from the Guidance Equation</h3>
+<p><a href="../articles_physics_simplified/the-force-on-a-trajectory-in-the-massless-traceless-case_simplified.html">The Force on a Trajectory in the Massless-Traceless Case: The Parent's Wong Terms and a Massless Traceless Block (simplified)</a></p>
+<h3 id="the-promotion">The Promotion</h3>
+<p><a href="../articles_physics_simplified/the-promotion-of-the-massless-traceless-case_simplified.html">The Promotion of the Massless-Traceless Case: Fifteen Massless Scalars and the Fock Space (simplified)</a></p>
+<h3 id="the-chain">The Chain</h3>
+<p><a href="../articles_physics_simplified/the-chain-of-the-massless-traceless-case_simplified.html">The Chain of the Massless-Traceless Case: A Gaussian With Zero Modes and the Determinant That Needs the Loop (simplified)</a></p>
+<h3 id="the-diagram-and-the-cross-section">The Diagram and the Cross Section</h3>
+<p><a href="../articles_physics_simplified/the-diagram-and-the-cross-section-of-the-massless-traceless-case_simplified.html">The Diagram and the Cross Section of the Massless-Traceless Case: Massless Scalar Propagators and the Infrared (simplified)</a></p>
+<h3 id="the-regulator-and-the-subtraction">The Regulator and the Subtraction</h3>
+<p><a href="../articles_physics_simplified/the-regulator-and-the-subtraction-of-the-massless-traceless-case_simplified.html">The Regulator and the Subtraction of the Massless-Traceless Case: The Missing Mass Counterterm and the Infrared Regulator (simplified)</a></p>
+<h3 id="the-one-loop-coefficient">The One-Loop Coefficient</h3>
+<p><a href="../articles_physics_simplified/the-one-loop-coefficient-of-the-massless-traceless-case_simplified.html">The One-Loop Coefficient of the Massless-Traceless Case: $A(\hat U)$ and the Three Computations It Is Confused With (simplified)</a></p>
+<h3 id="what-the-coefficient-is-for">What the Coefficient Is For</h3>
+<p><a href="../articles_physics_simplified/what-the-coefficient-is-for-in-the-massless-traceless-case_simplified.html">What the Coefficient Is For in the Massless-Traceless Case: Dimensional Transmutation and the Only Scale in the Phase (simplified)</a></p>
+<h3 id="the-effective-theory">The Effective Theory</h3>
+<p><a href="../articles_physics_simplified/the-effective-theory-of-the-massless-traceless-case_simplified.html">The Effective Theory of the Massless-Traceless Case: What Chooses the Condensate Direction (simplified)</a></p>
+<h3 id="the-gauge-promotion-the-anomaly-and-the-axioms">The Gauge Promotion, the Anomaly and the Axioms</h3>
+<p><a href="../articles_physics_simplified/the-gauge-identity-the-anomaly-and-the-axioms-of-the-massless-traceless-case_simplified.html">The Gauge Identity, the Anomaly and the Axioms of the Massless-Traceless Case: A Classical Trace That Vanishes (simplified)</a></p>
+<h3 id="from-the-element-to-the-fluid-equations">From the Element to the Fluid Equations</h3>
+<p><a href="../articles_physics_simplified/the-fluid-equations-of-the-massless-traceless-case_simplified.html">The Fluid Equations of the Massless-Traceless Case: Four Densities Without a Mass Term (simplified)</a></p>
+<h3 id="from-the-fluid-equations-to-the-thermodynamic-equations">From the Fluid Equations to the Thermodynamic Equations</h3>
+<p><a href="../articles_physics_simplified/the-thermodynamics-of-the-massless-traceless-case_simplified.html">The Thermodynamics of the Massless-Traceless Case: A Radiation-Like Fifteen and a Boltzmann-Suppressed Trace (simplified)</a></p>
+<h3 id="the-informational-sector-multi-qubit-composition-entanglement-and-entropy">The Informational Sector: Multi-Qubit Composition, Entanglement and Entropy</h3>
+<p><a href="../articles_physics_simplified/the-informational-sector-in-the-massless-traceless-case_simplified.html">The Informational Sector in the Massless-Traceless Case: The Same Grading and a Degenerate Ground State (simplified)</a></p>
+<h3 id="neighbouring-objects-deformations-and-branches-not-taken">Neighbouring Objects, Deformations and Branches Not Taken</h3>
+<p><a href="../articles_physics_simplified/the-neighbouring-objects-of-the-massless-traceless-case_simplified.html">The Neighbouring Objects of the Massless-Traceless Case: Eleven Things It Is Not (simplified)</a></p>
+<h3 id="the-particular-cases">The Particular Cases</h3>
+<p><a href="../articles_physics_simplified/the-particular-cases-of-the-massless-traceless-case-the-deletion-lattice-and-the-point-not-limit-rule_simplified.html">The Particular Cases of the Massless-Traceless Case: The Deletion Lattice and the Point-Not-Limit Rule (simplified)</a></p>
+<h3 id="approximations">Approximations</h3>
+<h4 id="the-classical-limit-_cls0">The classical limit: ε_cls→0</h4>
+<p><a href="../articles_physics_simplified/the-classical-limit-keeps-the-spectrum-and-loses-the-condensate_simplified.html">The Classical Limit Keeps the Spectrum and Loses the Condensate (simplified)</a></p>
+<h4 id="the-classical-limit-what-the-case-owes">The classical limit: what the case owes</h4>
+<p><a href="../articles_physics_simplified/the-error-bar-is-the-loops-not-the-deletions_simplified.html">The Error Bar Is the Loop's, Not the Deletion's (simplified)</a></p>
+<h4 id="the-classical-limit-the-remainder-becomes-the-effect">The classical limit: the remainder becomes the effect</h4>
+<p><a href="../articles_physics_simplified/a-remainder-becomes-a-cause_simplified.html">A Remainder Becomes a Cause: α₄/π at ε_cls→0 (simplified)</a></p>
+<h4 id="the-short-wavelength-limit-_ad0">The short-wavelength limit: ε_ad→0</h4>
+<p><a href="../articles_physics_simplified/the-corner-that-lost-its-length_simplified.html">The Corner That Lost Its Length (simplified)</a></p>
+<h4 id="the-low-energy-limit-p0">The low-energy limit: p/Λ→0</h4>
+<p><a href="../articles_physics_simplified/nine-marginal-and-one-relevant_simplified.html">Nine Marginal and One Relevant (simplified)</a></p>
+<h4 id="the-decoupling-limit-e_0">The decoupling limit: E/μ_Ξ→0</h4>
+<p><a href="../articles_physics_simplified/two-thresholds-become-one_simplified.html">Two Thresholds Become One (simplified)</a></p>
+<h4 id="the-trace-mode-limit-__4_s0">The trace-mode limit: μ_Ξ/(μ_Ξ+4μ_s)→0</h4>
+<p><a href="../articles_physics_simplified/the-corner-the-case-already-is_simplified.html">The Corner the Case Already Is (simplified)</a></p>
+<h4 id="the-high-temperature-limit-_t0">The high-temperature limit: μ_Ξ/T→0</h4>
+<p><a href="../articles_physics_simplified/the-screening-length-without-the-regime_simplified.html">The Screening Length Without the Regime (simplified)</a></p>
+<h4 id="the-homogeneous-limit-2m20">The homogeneous limit: ∂²/m²→0</h4>
+<p><a href="../articles_physics_simplified/the-limit-with-no-small-parameter-at-the-vacuum_simplified.html">The Limit With No Small Parameter at the Vacuum (simplified)</a></p>
+<h4 id="the-count-the-phase-supplies">The count the phase supplies</h4>
+<p><a href="../articles_physics_simplified/sixty-one-of-sixty-two_simplified.html">Sixty-One of Sixty-Two (simplified)</a></p>
+<h4 id="the-six-that-carry-a-mass">The six that carry a mass</h4>
+<p><a href="../articles_physics_simplified/six-corners-carry-a-mass-and-no-two-die-alike_simplified.html">Six Corners Carry a Mass and No Two of Them Die Alike (simplified)</a></p>
+<h4 id="the-three-that-never-mention-a-mass">The three that never mention a mass</h4>
+<p><a href="../articles_physics_simplified/three-corners-never-mention-a-mass_simplified.html">Three Corners Never Mention a Mass (simplified)</a></p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

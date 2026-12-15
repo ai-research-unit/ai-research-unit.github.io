@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Algebraic Geometry — Biquaternion Universe</title>
+  <meta name="description" content="">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="algebraic-geometry">Algebraic Geometry</h1>
+
+
+<h3 id="theory">Theory</h3>
+<p><a href="../articles_maths/algebraic-geometry.html">Algebraic Geometry</a></p>
+<p><a href="../articles_maths/schemes.html">Schemes</a></p>
+<p><a href="../articles_maths/coherent-sheaves.html">Coherent Sheaves</a></p>
+<p><a href="../articles_maths/moduli-spaces.html">Moduli Spaces</a></p>
+<p><a href="../articles_maths/stacks.html">Stacks</a></p>
+<h3 id="operator-theory">Operator Theory</h3>
+<p><a href="../articles_maths/operators-on-a-variety.html">Operators on a Variety</a></p>
+<p><a href="../articles_maths/the-galois-action-as-an-operator.html">The Galois Action as an Operator</a></p>
+<p><a href="../articles_maths/the-frobenius-operator.html">The Frobenius Operator</a></p>
+<p><a href="../articles_maths/the-pullback-operator-of-a-morphism.html">The Pullback Operator of a Morphism</a></p>
+<p><a href="../articles_maths/the-divisor-operator.html">The Divisor Operator</a></p>
+<p><a href="../articles_maths/the-sheaf-of-differential-operators.html">The Sheaf of Differential Operators</a></p>
+<h3 id="theory_1">* Theory</h3>
+<p><a href="../articles_maths/real-structures-on-varieties-and-galois-descent.html">Real Structures on Varieties and Galois Descent</a></p>
+<p><a href="../articles_maths/the-weil-restriction-and-the-trace-form.html">The Weil Restriction and the Trace Form</a></p>
+<p><a href="../articles_maths/real-algebraic-varieties.html">Real Algebraic Varieties</a></p>
+<p><a href="../articles_maths/the-galois-action-on-the-cohomology.html">The Galois Action on the Cohomology</a></p>
+<p><a href="../articles_maths/involutions-on-a-scheme-and-the-quotient.html">Involutions on a Scheme and the Quotient</a></p>
+<p><a href="../articles_maths/real-structures-on-a-curve.html">Real Structures on a Curve</a></p>
+<h3 id="operator-theory_1">* Operator Theory</h3>
+<p><a href="../articles_maths/real-structures-on-the-operator-layer.html">Real Structures on the Operator Layer</a></p>
+<p><a href="../articles_maths/galois-descent-for-the-operator-layer.html">Galois Descent for the Operator Layer</a></p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

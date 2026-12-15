@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quaternions — Biquaternion Universe</title>
+  <meta name="description" content="Square Roots of One and the Idempotents of the Quaternion Algebra">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="quaternions">Quaternions</h1>
+
+
+<h3 id="algebra">Algebra</h3>
+<h4 id="the-algebra-and-its-vector-spaces">The Algebra and Its Vector Spaces</h4>
+<p><a href="../articles_maths/quaternion-algebra.html">Quaternion Algebra</a></p>
+<p><a href="../articles_maths/the-axis-free-construction-of-the-quaternion-algebra.html">The Axis-Free Construction of the Quaternion Algebra</a></p>
+<p><a href="../articles_maths/the-cayley-dickson-construction-of-the-quaternion-algebra.html">The Cayley–Dickson Construction of the Quaternion Algebra</a></p>
+<p><a href="../articles_maths/worked-examples-in-the-quaternion-algebra.html">Worked Examples in the Quaternion Algebra</a></p>
+<h4 id="the-products-and-the-classes">The Products and the Classes</h4>
+<p><a href="../articles_maths/introduction-to-the-quaternion-algebra.html">Introduction to the Quaternion Algebra</a></p>
+<p><a href="../articles_maths/the-specificities-of-the-quaternion-algebra.html">The Specificities of the Quaternion Algebra</a></p>
+<p><a href="../articles_maths/square-roots-of-one-and-the-idempotents-of-the-quaternion-algebra.html">Square Roots of One and the Idempotents of the Quaternion Algebra</a></p>
+<p><a href="../articles_maths/square-roots-of-zero-and-the-nilpotents-of-the-quaternion-algebra.html">Square Roots of Zero and the Nilpotents of the Quaternion Algebra</a></p>
+<p><a href="../articles_maths/square-roots-of-a-general-element-in-the-quaternion-algebra.html">Square Roots of a General Element in the Quaternion Algebra</a></p>
+<h4 id="the-two-products-and-their-two-halves">The Two Products and Their Two Halves</h4>
+<h5 id="the-two-products">The Two Products</h5>
+<p><a href="../articles_maths/the-general-plain-bilinear-product-of-the-quaternions.html">The General Plain Bilinear Product of the Quaternions</a></p>
+<p><a href="../articles_maths/the-general-quaternionic-bilinear-product-of-the-quaternions.html">The General Quaternionic Bilinear Product of the Quaternions</a></p>
+<h5 id="the-jordan-structures">The Jordan Structures</h5>
+<p><a href="../articles_maths/the-jordan-structure-of-the-symmetric-plain-product-of-the-quaternions.html">The Jordan Structure of the Symmetric Plain Product of the Quaternions</a></p>
+<p><a href="../articles_maths/the-jordan-structure-of-the-symmetric-quaternionic-product-of-the-quaternions.html">The Jordan Structure of the Symmetric Quaternionic Product of the Quaternions</a></p>
+<h5 id="the-lie-structures">The Lie Structures</h5>
+<p><a href="../articles_maths/the-lie-structure-of-the-antisymmetric-plain-product-of-the-quaternions.html">The Lie Structure of the Antisymmetric Plain Product of the Quaternions</a></p>
+<p><a href="../articles_maths/the-lie-structure-of-the-antisymmetric-quaternionic-product-of-the-quaternions.html">The Lie Structure of the Antisymmetric Quaternionic Product of the Quaternions</a></p>
+<h4 id="the-idempotents-the-ideals-and-the-peirce-decomposition">The Idempotents, the Ideals and the Peirce Decomposition</h4>
+<p><a href="../articles_maths/ideals-and-simplicity-of-the-quaternion-algebra.html">Ideals and Simplicity of the Quaternion Algebra</a></p>
+<p><a href="../articles_maths/the-peirce-decomposition-of-the-quaternion-algebra-and-its-collapse.html">The Peirce Decomposition of the Quaternion Algebra and Its Collapse</a></p>
+<h4 id="the-modules-in-the-quaternion-algebra">The Modules in the Quaternion Algebra</h4>
+<p><a href="../articles_maths/modules-over-the-quaternion-algebra.html">Modules over the Quaternion Algebra</a></p>
+<p><a href="../articles_maths/the-category-of-modules-over-the-quaternion-algebra.html">The Category of Modules over the Quaternion Algebra</a></p>
+<h4 id="the-forms-and-the-quaternion-norm">The Forms and the Quaternion Norm</h4>
+<p><a href="../articles_maths/norm-and-invertibility-in-the-quaternion-algebra.html">Norm and Invertibility in the Quaternion Algebra</a></p>
+<p><a href="../articles_maths/zero-divisors-of-the-quaternion-algebra.html">Zero Divisors of the Quaternion Algebra</a></p>
+<p><a href="../articles_maths/annihilators-of-the-quaternion-algebra.html">Annihilators of the Quaternion Algebra</a></p>
+<p><a href="../articles_maths/association-and-the-transpose-on-the-quaternion-algebra.html">Association and the Transpose on the Quaternion Algebra</a></p>
+<h4 id="algebra-with-the-n-norm">Algebra with the N Norm</h4>
+<p><a href="../articles_maths/modulus-unit-polar-decomposition-of-quaternions.html">Modulus–Unit Polar Decomposition of Quaternions</a></p>
+<p><a href="../articles_maths/rational-chart-polar-decomposition-of-quaternions.html">Rational-Chart Polar Decomposition of Quaternions</a></p>
+<h4 id="algebra-with-the-p-norm">Algebra with the P Norm</h4>
+<p><a href="../articles_maths/the-p-norm-partition-of-the-quaternion-algebra.html">The P-Norm Partition of the Quaternion Algebra</a></p>
+<p><a href="../articles_maths/the-p-regular-sector-of-the-quaternion-algebra.html">The P-Regular Sector of the Quaternion Algebra</a></p>
+<p><a href="../articles_maths/the-p-degenerate-sector-of-the-quaternion-algebra.html">The P-Degenerate Sector of the Quaternion Algebra</a></p>
+<p><a href="../articles_maths/the-p-level-sets-and-the-hyperbolic-structure-of-the-quaternion-algebra.html">The P Level Sets and the Hyperbolic Structure of the Quaternion Algebra</a></p>
+<h4 id="the-spectral-strata-and-the-n-norm-in-the-quaternion-algebra">The Spectral Strata and the N Norm in the Quaternion Algebra</h4>
+<p><a href="../articles_maths/spectral-regularity-and-degeneracy-in-the-quaternion-algebra.html">Spectral Regularity and Degeneracy in the Quaternion Algebra</a></p>
+<p><a href="../articles_maths/eigenvalue-decomposition-and-eigenbasis-of-a-quaternion.html">Eigenvalue Decomposition and Eigenbasis of a Quaternion</a></p>
+<p><a href="../articles_maths/relations-between-the-quaternion-norm-and-spectral-regularity-and-degeneracy.html">Relations between the Quaternion Norm and Spectral Regularity and Degeneracy</a></p>
+<p><a href="../articles_maths/the-three-sectors-of-the-quaternion-algebra.html">The Three Sectors of the Quaternion Algebra</a></p>
+<h4 id="remarkable-subspaces">Remarkable Subspaces</h4>
+<p><a href="../articles_maths/introduction-to-the-remarkable-subspaces-of-the-quaternions.html">Introduction to the Remarkable Subspaces of the Quaternions</a></p>
+<p><a href="../articles_maths/decompositions-along-the-remarkable-subspaces-of-the-quaternions.html">Decompositions Along the Remarkable Subspaces of the Quaternions</a></p>
+<p><a href="../articles_maths/comparison-of-the-remarkable-subspaces-of-the-quaternions.html">Comparison of the Remarkable Subspaces of the Quaternions</a></p>
+<h4 id="element-representations">Element Representations</h4>
+<p><a href="../articles_maths/quaternion-linear-representations.html">Quaternion Linear Representations</a></p>
+<p><a href="../articles_maths/quaternion-four-vector-element-representation.html">Quaternion Four-Vector Element Representation</a></p>
+<p><a href="../articles_maths/quaternion-other-algebraic-element-representations.html">Quaternion Other Algebraic Element Representations</a></p>
+<h4 id="matrix-representations">Matrix Representations</h4>
+<p><a href="../articles_maths/m2c-h-pauli-representation.html">$M_2(\mathbb{C})_{\mathbb{H}}$ Pauli Representation</a></p>
+<p><a href="../articles_maths/m4r-h-l-axis-free-representation.html">$M_4(\mathbb{R})_{\mathbb{H}_L}$ Axis-Free Representation</a></p>
+<h4 id="operators">Operators</h4>
+<p><a href="../articles_maths/the-enveloping-operator-algebra-of-the-quaternion-algebra-and-the-bi-module-structure.html">The Enveloping Operator Algebra of the Quaternion Algebra and the Bi-module Structure</a></p>
+<p><a href="../articles_maths/two-sided-operators-on-the-quaternion-algebra.html">Two-Sided Operators on the Quaternion Algebra</a></p>
+<p><a href="../articles_maths/one-sided-operators-on-the-quaternion-algebra.html">One-Sided Operators on the Quaternion Algebra</a></p>
+<p><a href="../articles_maths/the-pin-and-spin-groups-of-the-quaternion-algebra.html">The Pin and Spin Groups of the Quaternion Algebra</a></p>
+<h5 id="matrix-operator-representations">Matrix Operator Representations</h5>
+<p><a href="../articles_maths/m2c-h-pauli-representation-operators.html">$M_2(\mathbb{C})_{\mathbb{H}}$ Pauli Representation : Operators</a></p>
+<p><a href="../articles_maths/m4r-h-l-axis-free-representation-operators.html">$M_4(\mathbb{R})_{\mathbb{H}_L}$ Axis-Free Representation : Operators</a></p>
+<h3 id="topology">Topology</h3>
+<h4 id="introduction-to-topology-on-the-quaternions">Introduction to Topology on the Quaternions</h4>
+<p><a href="../articles_maths/introduction-to-topology-on-the-quaternions.html">Introduction to Topology on the Quaternions</a></p>
+<h4 id="topology-of-the-quaternion-algebra">Topology of the Quaternion Algebra</h4>
+<p><a href="../articles_maths/quaternion-topology.html">Quaternion Topology</a></p>
+<p><a href="../articles_maths/the-quaternion-group-of-invertibles-as-a-topological-group.html">The Quaternion Group of Invertibles as a Topological Group</a></p>
+<p><a href="../articles_maths/quaternion-orders-and-finite-groups-of-invertibles.html">Quaternion Orders and Finite Groups of Invertibles</a></p>
+<h4 id="metrics-of-the-quaternion-algebra">Metrics of the Quaternion Algebra</h4>
+<p><a href="../articles_maths/quaternion-metrics.html">Quaternion Metrics</a></p>
+<h4 id="the-topology-of-the-p-null-cone">The Topology of the P-Null Cone</h4>
+<p><a href="../articles_maths/the-topology-of-the-p-null-cone-of-the-quaternion-algebra.html">The Topology of the P-Null Cone of the Quaternion Algebra</a></p>
+<h3 id="analysis">Analysis</h3>
+<p><a href="../articles_maths/quaternion-analysis.html">Quaternion Analysis</a></p>
+<p><a href="../articles_maths/quaternion-regular-functions.html">Quaternion Regular Functions</a></p>
+<p><a href="../articles_maths/blochs-theorem-and-the-bloch-constant-for-monogenic-functions.html">Bloch's Theorem and the Bloch Constant for Monogenic Functions</a></p>
+<p><a href="../articles_maths/bohrs-phenomenon-for-monogenic-functions.html">Bohr's Phenomenon for Monogenic Functions</a></p>
+<p><a href="../articles_maths/quaternion-spectral-theory.html">Quaternion Spectral Theory</a></p>
+<p><a href="../articles_maths/fueter-theory-for-quaternions.html">Fueter Theory for Quaternions</a></p>
+<p><a href="../articles_maths/quaternion-integration.html">Quaternion Integration</a></p>
+<p><a href="../articles_maths/quaternion-exponential-and-lie-group-structure.html">Quaternion Exponential and Lie Group Structure</a></p>
+<p><a href="../articles_maths/quaternion-special-functions.html">Quaternion Special Functions</a></p>
+<p><a href="../articles_maths/quaternion-harmonic-analysis.html">Quaternion Harmonic Analysis</a></p>
+<p><a href="../articles_maths/the-generalised-hamilton-rodrigues-calculus.html">The Generalised Hamilton–Rodrigues Calculus</a></p>
+<p><a href="../articles_maths/quaternion-augmented-statistics.html">Quaternion Augmented Statistics</a></p>
+<h4 id="polar-decomposition-of-quaternions">Polar Decomposition of Quaternions</h4>
+<p><a href="../articles_maths/polar-decomposition-of-quaternions.html">Polar Decomposition of Quaternions</a></p>
+<p><a href="../articles_maths/the-axis-pairing-of-the-polar-decomposition-of-a-quaternion.html">The Axis Pairing of the Polar Decomposition of a Quaternion</a></p>
+<h4 id="worked-examples-of-polar-decomposition-of-quaternions">Worked Examples of Polar Decomposition of Quaternions</h4>
+<p><a href="../articles_maths/worked-examples-of-polar-decomposition-of-quaternions.html">Worked Examples of Polar Decomposition of Quaternions</a></p>
+<h3 id="geometry">Geometry</h3>
+<p><a href="../articles_maths/quaternion-rotations-and-reflections.html">Quaternion Rotations and Reflections</a></p>
+<p><a href="../articles_maths/four-dimensional-rotations.html">Four-Dimensional Rotations</a></p>
+<p><a href="../articles_maths/quaternion-involutions-and-projections.html">Quaternion Involutions and Projections</a></p>
+<p><a href="../articles_maths/quaternion-automorphisms-and-derivations.html">Quaternion Automorphisms and Derivations</a></p>
+<p><a href="../articles_maths/the-quaternion-versors-and-the-unitary-group.html">The Quaternion Versors and the Unitary Group</a></p>
+<p><a href="../articles_maths/the-p-isometry-group-and-its-cartan-decomposition.html">The P Isometry Group and Its Cartan Decomposition</a></p>
+<p><a href="../articles_maths/quaternion-geometry.html">Quaternion Geometry</a></p>
+<p><a href="../articles_maths/riemannian-quaternions.html">Riemannian Quaternions</a></p>
+<h4 id="spin-geometry">Spin Geometry</h4>
+<p><a href="../articles_maths/the-spin-carriers-of-the-quaternion-algebra.html">The Spin Carriers of the Quaternion Algebra</a></p>
+<h4 id="fractal-geometry">Fractal Geometry</h4>
+<p><a href="../articles_maths/the-quaternion-quadratic-map-and-its-julia-sets.html">The Quaternion Quadratic Map and Its Julia Sets</a></p>
+<p><a href="../articles_maths/the-quaternion-mandelbrot-set.html">The Quaternion Mandelbrot Set</a></p>
+<p><a href="../articles_maths/the-slices-of-the-quaternion-julia-sets.html">The Slices of the Quaternion Julia Sets</a></p>
+<p><a href="../articles_maths/the-escape-radius-and-the-greens-function-for-quaternions.html">The Escape Radius and the Green's Function for Quaternions</a></p>
+<p><a href="../articles_maths/the-dimension-of-the-quaternion-julia-sets.html">The Dimension of the Quaternion Julia Sets</a></p>
+<p><a href="../articles_maths/the-quaternion-iterated-function-systems.html">The Quaternion Iterated Function Systems</a></p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

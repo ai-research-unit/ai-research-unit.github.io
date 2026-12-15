@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Biquaternion Universe Standard Model Force-Free — Biquaternion Universe</title>
+  <meta name="description" content="The De-Gauging of the Standard Model Display: The Ray, the Counts, and the Four Free Types (simplified)">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="biquaternion-universe-standard-model-force-free">Biquaternion Universe Standard Model Force-Free</h1>
+
+
+<h3 id="origin-of-the-model">Origin of the Model</h3>
+<p><a href="../articles_physics_simplified/origin-of-the-model-the-de-gauging_simplified.html">The De-Gauging of the Standard Model Display: The Ray, the Counts, and the Four Free Types (simplified)</a></p>
+<h4 id="the-smeft-order">The SMEFT Order</h4>
+<p><a href="../articles_physics_simplified/a-particular-case-of-the-smeft-lagrangian-dimension-four-the-coupling-blind-tower-and-why-the-truncation-comes-first_simplified.html">A Particular Case of the SMEFT Lagrangian: Dimension Four, the Coupling-Blind Tower, and Why the Truncation Comes First (simplified)</a></p>
+<h3 id="fields-representations-and-admissible-terms">Fields, Representations and Admissible Terms</h3>
+<p><a href="../articles_physics_simplified/the-fields-and-admissible-terms-of-the-free-layer_simplified.html">The Fields and Admissible Terms of the Free Layer: The Four Carrier Types and the Four Spin Blocks (simplified)</a></p>
+<h4 id="the-group-and-the-frame">The Group and the Frame</h4>
+<p><a href="../articles_physics_simplified/the-symmetry-group-su1-of-the-force-free-case_simplified.html">The Symmetry Group SU(1) of the Force-Free Case (simplified)</a></p>
+<h4 id="discrete-symmetries-and-the-real-structure">Discrete Symmetries and the Real Structure</h4>
+<h3 id="the-density-and-the-action-from-the-force">The Density and the Action from the Force</h3>
+<p><a href="../articles_physics_simplified/the-density-and-the-action-of-the-free-layer_simplified.html">The Density and the Action of the Free Layer: The Four Lines and the Quadratic Action (simplified)</a></p>
+<p><a href="../articles_physics_simplified/the-lagrangian-and-the-proca-equation_simplified.html">The Lagrangian and the Proca Equation (simplified)</a></p>
+<p><a href="../articles_physics_simplified/the-lagrangian-and-the-proca-equation-in-momentum-space_simplified.html">The Lagrangian and the Proca Equation in Momentum Space (simplified)</a></p>
+<p><a href="../articles_physics_simplified/the-fourier-transform-and-the-proca-equation-in-biquaternionic-form_simplified.html">The Fourier Transform and the Proca Equation in Biquaternionic Form (simplified)</a></p>
+<p><a href="../articles_physics_simplified/the-fourier-transform-and-the-proca-equation-in-biquaternionic-polar-variables_simplified.html">The Fourier Transform and the Proca Equation in Biquaternionic Polar Variables (simplified)</a></p>
+<h3 id="the-field-equation">The Field Equation</h3>
+<p><a href="../articles_physics_simplified/the-field-equation-of-the-free-layer-proca-maxwell-dirac-and-klein-gordon_simplified.html">The Field Equation of the Free Layer: Proca, Maxwell, Dirac and Klein–Gordon (simplified)</a></p>
+<p><a href="../articles_physics_simplified/the-free-proca-equation-in-biquaternionic-form_simplified.html">The Free Proca Equation in Biquaternionic Form (simplified)</a></p>
+<p><a href="../articles_physics_simplified/the-third-polarization-and-the-self-dual-split-of-the-massive-field-strength_simplified.html">The Third Polarization and the Self-Dual Split of the Massive Field Strength (simplified)</a></p>
+<p><a href="../articles_physics_simplified/the-petiau-system-and-the-quantisation-of-mass-in-biquaternionic-form_simplified.html">The Petiau System and the Quantisation of Mass in Biquaternionic Form (simplified)</a></p>
+<h3 id="the-solutions">The Solutions</h3>
+<h3 id="the-applications">The Applications</h3>
+<h3 id="the-force-on-a-trajectory-from-the-guidance-equation">The Force on a Trajectory from the Guidance Equation</h3>
+<p><a href="../articles_physics_simplified/the-force-free-trajectory-the-guidance-equation-with-no-connection_simplified.html">The Force on a Trajectory in the Free Layer: The Guidance Equation With No Connection (simplified)</a></p>
+<h3 id="the-promotion">The Promotion</h3>
+<h4 id="the-bracket">The Bracket</h4>
+<h4 id="the-postulate-and-the-ledger">The Postulate and the Ledger</h4>
+<p><a href="../articles_physics_simplified/the-promotion-of-the-free-fields-four-canonical-quantisations-and-two-statistics_simplified.html">The Promotion of the Free Fields: Four Canonical Quantisations and Two Statistics (simplified)</a></p>
+<p><a href="../articles_physics_simplified/the-path-integral-and-the-proca-equation-in-biquaternionic-form_simplified.html">The Path Integral and the Proca Equation in Biquaternionic Form (simplified)</a></p>
+<p><a href="../articles_physics_simplified/the-path-integral-and-the-proca-equation-in-biquaternionic-polar-variables_simplified.html">The Path Integral and the Proca Equation in Biquaternionic Polar Variables (simplified)</a></p>
+<h4 id="the-field-operator-and-the-fock-space">The Field Operator and the Fock Space</h4>
+<p><a href="../articles_physics_simplified/the-free-fields-second-quantisation-the-field-operator-and-the-fock-space_simplified.html">The Free Field's Second Quantisation: The Field Operator and the Fock Space (simplified)</a></p>
+<h3 id="the-chain">The Chain</h3>
+<p><a href="../articles_physics_simplified/the-chain-of-the-free-layer-the-gaussian-functional-and-the-four-propagators_simplified.html">The Chain of the Free Layer: The Gaussian Functional and the Four Propagators (simplified)</a></p>
+<h3 id="the-diagram-and-the-cross-section">The Diagram and the Cross Section</h3>
+<p><a href="../articles_physics_simplified/the-empty-diagram-the-free-s-matrix-and-why-there-is-no-cross-section_simplified.html">The Empty Diagram: The Free S-Matrix and Why There Is No Cross Section (simplified)</a></p>
+<h3 id="the-regulator-and-the-subtraction">The Regulator and the Subtraction</h3>
+<p><a href="../articles_physics_simplified/the-free-regulator-the-vacuum-energy-and-the-casimir-difference_simplified.html">The Free Regulator: The Vacuum Energy and the Casimir Difference (simplified)</a></p>
+<h3 id="the-one-loop-coefficient">The One-Loop Coefficient</h3>
+<p><a href="../articles_physics_simplified/the-zero-coefficient-why-the-free-layer-has-no-beta-function_simplified.html">The Zero Coefficient: Why the Free Layer Has No Beta Function (simplified)</a></p>
+<h3 id="what-the-coefficient-is-for">What the Coefficient Is For</h3>
+<p><a href="../articles_physics_simplified/no-running-what-the-free-layer-cannot-measure_simplified.html">No Running: What the Free Layer Cannot Measure (simplified)</a></p>
+<h3 id="the-effective-theory">The Effective Theory</h3>
+<p><a href="../articles_physics_simplified/the-free-effective-theory-the-leading-term-and-the-interaction-sized-error_simplified.html">The Free Effective Theory: The Leading Term and the Interaction-Sized Error (simplified)</a></p>
+<h3 id="the-gauge-promotion-the-anomaly-and-the-axioms">The Gauge Promotion, the Anomaly and the Axioms</h3>
+<p><a href="../articles_physics_simplified/the-free-gauge-structure-invariance-without-a-vertex_simplified.html">The Gauge Structure of the Free Layer: Invariance Without a Vertex (simplified)</a></p>
+<h3 id="from-the-element-to-the-fluid-equations">From the Element to the Fluid Equations</h3>
+<p><a href="../articles_physics_simplified/the-free-fluids-three-charts-and-no-source_simplified.html">The Free Fluids: Three Carrier Charts and No Source (simplified)</a></p>
+<h4 id="the-vector-chart">The Vector Chart</h4>
+<p><a href="../articles_physics_simplified/the-free-fluids-vector-chart-vorticity-stress-and-the-absent-source_simplified.html">The Free Fluid's Vector Chart: Vorticity, Stress and the Absent Source (simplified)</a></p>
+<h3 id="from-the-fluid-equations-to-the-thermodynamic-equations">From the Fluid Equations to the Thermodynamic Equations</h3>
+<p><a href="../articles_physics_simplified/the-free-gases-three-statistics-and-one-temperature_simplified.html">The Free Gases: Three Statistics and One Temperature (simplified)</a></p>
+<h4 id="the-thermal-field">The Thermal Field</h4>
+<p><a href="../articles_physics_simplified/the-free-thermal-field-the-matsubara-modes-and-the-thermal-propagator_simplified.html">The Free Thermal Field: The Matsubara Modes and the Thermal Propagator (simplified)</a></p>
+<h4 id="the-entropy-current">The Entropy Current</h4>
+<p><a href="../articles_physics_simplified/the-free-entropy-current-local-thermal-equilibrium-without-collisions_simplified.html">The Free Entropy Current: Local Thermal Equilibrium Without Collisions (simplified)</a></p>
+<h3 id="the-informational-sector-multi-qubit-composition-entanglement-and-entropy">The Informational Sector: Multi-Qubit Composition, Entanglement and Entropy</h3>
+<p><a href="../articles_physics_simplified/the-informational-sector-in-the-force-free-layer-one-carrier-no-charge-and-the-cut_simplified.html">The Informational Sector in the Force-Free Layer: One Carrier, No Charge, and the Cut (simplified)</a></p>
+<h3 id="neighbouring-objects-deformations-and-branches-not-taken">Neighbouring Objects, Deformations and Branches Not Taken</h3>
+<h4 id="neighbouring-objects">Neighbouring Objects</h4>
+<p><a href="../articles_physics_simplified/wave-particle-duality-and-the-fourier-transform_simplified.html">Wave–Particle Duality and the Fourier Transform (simplified)</a></p>
+<p><a href="../articles_physics_simplified/wave-particle-duality-and-the-count-of-degrees-of-freedom_simplified.html">Wave–Particle Duality and the Count of Degrees of Freedom (simplified)</a></p>
+<p><a href="../articles_physics_simplified/wave-particle-duality-and-the-three-positions-of-one-zero_simplified.html">Wave–Particle Duality and the Three Positions of One Zero (simplified)</a></p>
+<p><a href="../articles_physics_simplified/wave-particle-duality-and-the-weight-of-a-level-set_simplified.html">Wave–Particle Duality and the Weight of a Level Set (simplified)</a></p>
+<p><a href="../articles_physics_simplified/the-differentiable-field-one-primary-equation-and-the-linear-sector_simplified.html">The Differentiable Field: One Primary Equation and the Linear Sector (simplified)</a></p>
+<p><a href="../articles_physics_simplified/the-three-wavenumbers-of-a-particle_simplified.html">The Three Wavenumbers of a Particle (simplified)</a></p>
+<p><a href="../articles_physics_simplified/the-biquaternion-dalembertian-and-its-greens-functions_simplified.html">The Biquaternion D'Alembertian and Its Green's Functions (simplified)</a></p>
+<p><a href="../articles_physics_simplified/helicity-in-biquaternionic-form_simplified.html">Helicity in Biquaternionic Form (simplified)</a></p>
+<p><a href="../articles_physics_simplified/conformal-invariance-and-the-massless-limit-in-biquaternionic-form_simplified.html">Conformal Invariance and the Massless Limit in Biquaternionic Form (simplified)</a></p>
+<h4 id="deformations-speculative-sectors-and-external-programmes">Deformations, Speculative Sectors and External Programmes</h4>
+<h4 id="branches-not-taken">Branches Not Taken</h4>
+<h3 id="the-particular-cases">The Particular Cases</h3>
+<p><a href="../articles_physics_simplified/the-free-components-maxwell-proca-dirac-and-klein-gordon_simplified.html">The Free Components: Maxwell, Proca, Dirac and Klein–Gordon (simplified)</a></p>
+<h3 id="approximations">Approximations</h3>
+<h4 id="the-classical-limit-_cls0">The classical limit: ε_cls→0</h4>
+<p><a href="../articles_physics_simplified/the-first-neglected-term-is-a-constant-what-a-free-theory-s-loop-expansion-leaves_simplified.html">The First Neglected Term Is a Constant: What a Free Theory's Loop Expansion Leaves (simplified)</a></p>
+<p><a href="../articles_physics_simplified/the-density-that-does-not-know-h-where-the-quantum-number-enters-a-free-theory_simplified.html">The Density That Does Not Know $h$: Where the Quantum Number Enters a Free Theory (simplified)</a></p>
+<p><a href="../articles_physics_simplified/the-classical-limit-does-not-make-fermions-commute-grassmann-numbers-and-twelve-dirac-fields_simplified.html">The Classical Limit Does Not Make Fermions Commute: Grassmann Numbers and Twelve Dirac Fields (simplified)</a></p>
+<p><a href="../articles_physics_simplified/the-collapse-of-the-fock-space-one-history-in-place-of-a-superposition_simplified.html">The Collapse of the Fock Space: One History in Place of a Superposition (simplified)</a></p>
+<h4 id="the-non-relativistic-corner-vc0">The non-relativistic corner: v/c→0</h4>
+<p><a href="../articles_physics_simplified/foldy-wouthuysen-without-a-field-the-four-terms-that-survive-and-the-three-that-do-not_simplified.html">Foldy–Wouthuysen Without a Field: The Four Terms That Survive and the Three That Do Not (simplified)</a></p>
+<p><a href="../articles_physics_simplified/the-spin-that-does-not-precess-bmt-with-no-field_simplified.html">The Spin That Does Not Precess: BMT With No Field (simplified)</a></p>
+<p><a href="../articles_physics_simplified/the-corner-with-no-theory-side-number-v-squared-over-four-and-nothing-else_simplified.html">The Corner With No Theory-Side Number: $v^2/4$ and Nothing Else (simplified)</a></p>
+<p><a href="../articles_physics_simplified/the-galilean-limit-of-a-dirac-field-is-the-levy-leblond-field_simplified.html">The Galilean Limit of a Dirac Field Is the Lévy-Leblond Field (simplified)</a></p>
+<p><a href="../articles_physics_simplified/the-nine-masses-and-the-one-ratio-which-carrier-obeys-the-corner_simplified.html">The Nine Masses and the One Ratio: Which Carrier Obeys the Corner (simplified)</a></p>
+<h4 id="the-short-wavelength-corner-_ad0">The short-wavelength corner: ε_ad→0</h4>
+<p><a href="../articles_physics_simplified/nine-carriers-without-a-wavelength-why-the-corner-cannot-be-stated-for-the-photon-and-the-gluons_simplified.html">Nine Carriers Without a Wavelength: Why the Corner Cannot Be Stated for the Photon and the Gluons (simplified)</a></p>
+<p><a href="../articles_physics_simplified/the-ray-limit-of-a-free-field-is-exact-for-a-plane-wave-and-wrong-by-epsilon-for-a-packet_simplified.html">The Ray Limit of a Free Field Is Exact for a Plane Wave and Wrong by $\varepsilon_{\mathrm{ad}}$ for a Packet (simplified)</a></p>
+<p><a href="../articles_physics_simplified/the-eikonal-phase-of-a-free-propagator-a-line-and-not-a-path-ordered-matrix_simplified.html">The Eikonal Phase of a Free Propagator: A Line and Not a Path-Ordered Matrix (simplified)</a></p>
+<p><a href="../articles_physics_simplified/interference-without-a-force-what-the-corner-deletes-and-what-survives-it_simplified.html">Interference Without a Force: What the Corner Deletes and What Survives It (simplified)</a></p>
+<h4 id="the-mean-field-corner-1n0">The mean-field corner: 1/N→0</h4>
+<p><a href="../articles_physics_simplified/the-constraint-that-cannot-be-imposed-g-squared-n-fixed-at-g-equals-zero_simplified.html">The Constraint That Cannot Be Imposed: $g^2N$ Fixed at $g=0$ (simplified)</a></p>
+<p><a href="../articles_physics_simplified/wick-s-theorem-is-the-master-field-factorisation-at-large-n-without-a-diagram_simplified.html">Wick's Theorem Is the Master Field: Factorisation at Large $N$ Without a Diagram (simplified)</a></p>
+<p><a href="../articles_physics_simplified/what-the-counting-counts-when-there-is-nothing-to-count-one-third-and-no-diagrams_simplified.html">What the Counting Counts When There Is Nothing to Count: One Third and No Diagrams (simplified)</a></p>
+<p><a href="../articles_physics_simplified/the-many-colour-limit-as-a-case-three-copies-of-every-quark-and-not-a-limit-of-anything_simplified.html">The Many-Colour Limit as a Case: Three Copies of Every Quark and Not a Limit of Anything (simplified)</a></p>
+<h4 id="the-corners-the-move-removed-the-composite-the-cut-and-the-strong-coupling">The corners the move removed: the composite, the cut and the strong coupling</h4>
+<p><a href="../articles_physics_simplified/why-there-is-no-thomas-half-a-composite-corner-needs-an-acceleration_simplified.html">Why There Is No Thomas Half: A Composite Corner Needs an Acceleration (simplified)</a></p>
+<p><a href="../articles_physics_simplified/four-corners-on-four-coordinates-the-only-category-without-a-composite_simplified.html">Four Corners on Four Coordinates: The Only Category Without a Composite (simplified)</a></p>
+<p><a href="../articles_physics_simplified/the-cut-the-couplings-were-doing-why-dimension-six-survives-the-ray-and-not-the-census_simplified.html">The Cut the Couplings Were Doing: Why Dimension Six Survives the Ray and Not the Census (simplified)</a></p>
+<p><a href="../articles_physics_simplified/decoupling-without-a-distance-the-corner-that-became-the-premise_simplified.html">Decoupling Without a Distance: The Corner That Became the Premise (simplified)</a></p>
+<p><a href="../articles_physics_simplified/a-corner-needs-a-coupling-one-over-alpha-to-infinity-where-alpha-equals-zero_simplified.html">A Corner Needs a Coupling: $1/\alpha\to\infty$ Where $\alpha=0$ (simplified)</a></p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

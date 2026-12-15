@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Linear Spaces over Algebras — Biquaternion Universe</title>
+  <meta name="description" content="Reflections as Signed Two-Sided Operators on a Bimodule over an Algebra">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="linear-spaces-over-algebras">Linear Spaces over Algebras</h1>
+
+
+<h3 id="theory">Theory</h3>
+<p><a href="../articles_maths/modules-over-an-algebra.html">Modules over an Algebra</a></p>
+<p><a href="../articles_maths/automorphisms-of-modules-over-an-algebra.html">Automorphisms of Modules over an Algebra</a></p>
+<p><a href="../articles_maths/simple-and-semisimple-modules.html">Simple and Semisimple Modules</a></p>
+<p><a href="../articles_maths/character-theory.html">Character Theory</a></p>
+<p><a href="../articles_maths/morita-equivalence.html">Morita Equivalence</a></p>
+<p><a href="../articles_maths/the-balanced-product-over-an-algebra.html">The Balanced Product over an Algebra</a></p>
+<p><a href="../articles_maths/change-of-rings.html">Change of Rings</a></p>
+<p><a href="../articles_maths/induced-representations.html">Induced Representations</a></p>
+<p><a href="../articles_maths/projective-representations.html">Projective Representations</a></p>
+<p><a href="../articles_maths/modular-representation-theory.html">Modular Representation Theory</a></p>
+<p><a href="../articles_maths/blocks-and-defect-groups.html">Blocks and Defect Groups</a></p>
+<p><a href="../articles_maths/integral-representations.html">Integral Representations</a></p>
+<p><a href="../articles_maths/quiver-representations-and-representation-type.html">Quiver Representations and Representation Type</a></p>
+<p><a href="../articles_maths/auslander-reiten-theory.html">Auslander–Reiten Theory</a></p>
+<p><a href="../articles_maths/tilting-theory.html">Tilting Theory</a></p>
+<p><a href="../articles_maths/cluster-algebras.html">Cluster Algebras</a></p>
+<p><a href="../articles_maths/module-categories.html">Module Categories</a></p>
+<p><a href="../articles_maths/abelian-and-grothendieck-categories.html">Abelian and Grothendieck Categories</a></p>
+<p><a href="../articles_maths/homological-algebra.html">Homological Algebra</a></p>
+<p><a href="../articles_maths/derived-functors.html">Derived Functors</a></p>
+<p><a href="../articles_maths/ext-and-tor.html">Ext and Tor</a></p>
+<p><a href="../articles_maths/spectral-sequences.html">Spectral Sequences</a></p>
+<p><a href="../articles_maths/derived-categories.html">Derived Categories</a></p>
+<p><a href="../articles_maths/k-theory-of-rings.html">K-Theory of Rings</a></p>
+<p><a href="../articles_maths/hochschild-homology.html">Hochschild Homology</a></p>
+<p><a href="../articles_maths/cyclic-homology.html">Cyclic Homology</a></p>
+<p><a href="../articles_maths/deformation-theory.html">Deformation Theory</a></p>
+<h3 id="operator-theory">Operator Theory</h3>
+<p><a href="../articles_maths/left-and-right-multiplication-of-a-module.html">Left and Right Multiplication of a Module</a></p>
+<p><a href="../articles_maths/module-endomorphisms.html">Module Endomorphisms</a></p>
+<p><a href="../articles_maths/the-endomorphism-algebra-of-a-module.html">The Endomorphism Algebra of a Module</a></p>
+<p><a href="../articles_maths/the-signed-two-sided-operator-on-a-bimodule-over-an-algebra.html">The Signed Two-Sided Operator on a Bimodule over an Algebra</a></p>
+<p><a href="../articles_maths/reflections-as-signed-two-sided-operators-on-a-bimodule-over-an-algebra.html">Reflections as Signed Two-Sided Operators on a Bimodule over an Algebra</a></p>
+<p><a href="../articles_maths/the-signed-left-multiplication-on-a-module-over-an-algebra.html">The Signed Left Multiplication on a Module over an Algebra</a></p>
+<p><a href="../articles_maths/the-graded-action-on-a-module-over-a-bimodule-over-an-algebra.html">The Graded Action on a Module over a Bimodule over an Algebra</a></p>
+<p><a href="../articles_maths/the-hochschild-differential-as-an-operator.html">The Hochschild Differential as an Operator</a></p>
+<h3 id="theory_1">* Theory</h3>
+<p><a href="../articles_maths/modules-over-an-involutive-algebra.html">Modules over an Involutive Algebra</a></p>
+<p><a href="../articles_maths/the-adjoint-of-a-module-homomorphism.html">The Adjoint of a Module Homomorphism</a></p>
+<p><a href="../articles_maths/the-involution-on-the-endomorphism-ring-of-a-module.html">The Involution on the Endomorphism Ring of a Module</a></p>
+<h3 id="operator-theory_1">* Operator Theory</h3>
+<p><a href="../articles_maths/the-adjoint-of-the-two-sided-operator-on-a-bimodule-over-an-algebra.html">The Adjoint of the Two-Sided Operator on a Bimodule over an Algebra</a></p>
+<p><a href="../articles_maths/module-operators-with-an-involution.html">Module Operators with an Involution</a></p>
+<p><a href="../articles_maths/involutions-of-the-module-endomorphism-ring.html">Involutions of the Module Endomorphism Ring</a></p>
+<p><a href="../articles_maths/the-signed-adjoint-two-sided-operator-on-a-bimodule-over-an-algebra.html">The Signed Adjoint Two-Sided Operator on a Bimodule over an Algebra</a></p>
+<p><a href="../articles_maths/the-signed-adjoint-of-the-reflection-on-a-bimodule-over-an-algebra.html">The Signed Adjoint of the Reflection on a Bimodule over an Algebra</a></p>
+<p><a href="../articles_maths/the-signed-adjoint-of-the-left-multiplication-on-a-module-over-an-algebra.html">The Signed Adjoint of the Left Multiplication on a Module over an Algebra</a></p>
+<p><a href="../articles_maths/the-graded-adjoint-action-on-a-module-over-a-bimodule-over-an-algebra.html">The Graded Adjoint Action on a Module over a Bimodule over an Algebra</a></p>
+<h3 id="applications">Applications</h3>
+<p><a href="../articles_maths/representations-of-groups.html">Representations of Groups</a></p>
+<p><a href="../articles_maths/representations-of-algebras.html">Representations of Algebras</a></p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

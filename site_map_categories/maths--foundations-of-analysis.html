@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Foundations of Analysis — Biquaternion Universe</title>
+  <meta name="description" content="">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="foundations-of-analysis">Foundations of Analysis</h1>
+
+
+<h3 id="theory">Theory</h3>
+<p><a href="../articles_maths/measure-theory-and-integration.html">Measure Theory and Integration</a></p>
+<p><a href="../articles_maths/algorithmic-randomness-and-chaitins-omega.html">Algorithmic Randomness and Chaitin's $\Omega$</a></p>
+<p><a href="../articles_maths/modes-of-convergence.html">Modes of Convergence</a></p>
+<p><a href="../articles_maths/descriptive-set-theory.html">Descriptive Set Theory</a></p>
+<p><a href="../articles_maths/fourier-analysis-on-euclidean-spaces.html">Fourier Analysis on Euclidean Spaces</a></p>
+<p><a href="../articles_maths/convex-analysis.html">Convex Analysis</a></p>
+<p><a href="../articles_maths/nonsmooth-and-variational-analysis.html">Nonsmooth and Variational Analysis</a></p>
+<p><a href="../articles_maths/potential-theory.html">Potential Theory</a></p>
+<h3 id="operator-theory">Operator Theory</h3>
+<p><a href="../articles_maths/the-integral-operator.html">The Integral Operator</a></p>
+<p><a href="../articles_maths/convolution-operators.html">Convolution Operators</a></p>
+<p><a href="../articles_maths/the-fourier-operator.html">The Fourier Operator</a></p>
+<p><a href="../articles_maths/the-translation-operator.html">The Translation Operator</a></p>
+<p><a href="../articles_maths/the-difference-operator.html">The Difference Operator</a></p>
+<h3 id="theory_1">* Theory</h3>
+<p><a href="../articles_maths/positive-definite-functions-and-hermitian-kernels.html">Positive Definite Functions and Hermitian Kernels</a></p>
+<p><a href="../articles_maths/reproducing-kernel-hilbert-spaces.html">Reproducing Kernel Hilbert Spaces</a></p>
+<p><a href="../articles_maths/hermitian-measures-and-complex-measures.html">Hermitian Measures and Complex Measures</a></p>
+<p><a href="../articles_maths/the-fourier-transform-and-conjugate-symmetry.html">The Fourier Transform and Conjugate Symmetry</a></p>
+<p><a href="../articles_maths/positive-definite-distributions.html">Positive Definite Distributions</a></p>
+<p><a href="../articles_maths/hermitian-kernels-and-the-integral-operator.html">Hermitian Kernels and the Integral Operator</a></p>
+<h3 id="operator-theory_1">* Operator Theory</h3>
+<p><a href="../articles_maths/the-adjoint-of-an-integral-operator.html">The Adjoint of an Integral Operator</a></p>
+<p><a href="../articles_maths/hermitian-integral-kernels.html">Hermitian Integral Kernels</a></p>
+<p><a href="../articles_maths/involutions-of-the-convolution-operators.html">Involutions of the Convolution Operators</a></p>
+<p><a href="../articles_maths/the-adjoint-of-the-fourier-operator.html">The Adjoint of the Fourier Operator</a></p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

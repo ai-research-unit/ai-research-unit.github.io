@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Foundations of Topology — Biquaternion Universe</title>
+  <meta name="description" content="">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="foundations-of-topology">Foundations of Topology</h1>
+
+
+<h3 id="theory">Theory</h3>
+<p><a href="../articles_maths/metric-uniform-and-complete-spaces.html">Metric, Uniform and Complete Spaces</a></p>
+<p><a href="../articles_maths/topological-spaces.html">Topological Spaces</a></p>
+<p><a href="../articles_maths/nets-filters-and-convergence.html">Nets, Filters and Convergence</a></p>
+<p><a href="../articles_maths/metrisation-and-separation-axioms.html">Metrisation and Separation Axioms</a></p>
+<p><a href="../articles_maths/paracompactness-and-partitions-of-unity.html">Paracompactness and Partitions of Unity</a></p>
+<p><a href="../articles_maths/baire-spaces-and-category.html">Baire Spaces and Category</a></p>
+<p><a href="../articles_maths/dimension-theory.html">Dimension Theory</a></p>
+<p><a href="../articles_maths/proximity-spaces.html">Proximity Spaces</a></p>
+<p><a href="../articles_maths/bornology.html">Bornology</a></p>
+<p><a href="../articles_maths/continuum-theory.html">Continuum Theory</a></p>
+<p><a href="../articles_maths/graph-theory.html">Graph Theory</a></p>
+<h3 id="operator-theory">Operator Theory</h3>
+<p><a href="../articles_maths/continuous-maps-as-operators.html">Continuous Maps as Operators</a></p>
+<p><a href="../articles_maths/the-orbit-map.html">The Orbit Map</a></p>
+<p><a href="../articles_maths/operators-on-a-fixed-set.html">Operators on a Fixed Set</a></p>
+<p><a href="../articles_maths/continuous-maps-and-the-orbit-map.html">Continuous Maps and the Orbit Map</a></p>
+<p><a href="../articles_maths/operators-on-a-boolean-algebra.html">Operators on a Boolean Algebra</a></p>
+<p><a href="../articles_maths/the-boundary-operator-of-a-simplex.html">The Boundary Operator of a Simplex</a></p>
+<h3 id="theory_1">* Theory</h3>
+<p><a href="../articles_maths/involutions-on-a-topological-space-and-the-fixed-set.html">Involutions on a Topological Space and the Fixed Set</a></p>
+<p><a href="../articles_maths/spaces-with-an-involution-and-the-orbit-space.html">Spaces with an Involution and the Orbit Space</a></p>
+<p><a href="../articles_maths/the-orbit-space-of-a-free-involution.html">The Orbit Space of a Free Involution</a></p>
+<p><a href="../articles_maths/equivariant-maps-and-equivariant-homotopy.html">Equivariant Maps and Equivariant Homotopy</a></p>
+<p><a href="../articles_maths/two-fold-coverings-and-the-borel-construction.html">Two-Fold Coverings and the Borel Construction</a></p>
+<p><a href="../articles_maths/involutive-uniform-spaces.html">Involutive Uniform Spaces</a></p>
+<p><a href="../articles_maths/involutive-proximity-spaces.html">Involutive Proximity Spaces</a></p>
+<p><a href="../articles_maths/borsuks-theorem-and-the-antipodal-involution.html">Borsuk's Theorem and the Antipodal Involution</a></p>
+<h3 id="operator-theory_1">* Operator Theory</h3>
+<p><a href="../articles_maths/equivariant-operators-under-a-continuous-involution.html">Equivariant Operators under a Continuous Involution</a></p>
+<p><a href="../articles_maths/the-involution-on-the-cohomology-operators.html">The Involution on the Cohomology Operators</a></p>
+<p><a href="../articles_maths/the-antipodal-map-and-the-adjoint.html">The Antipodal Map and the Adjoint</a></p>
+<p><a href="../articles_maths/hermitian-pairings-on-a-topological-space.html">Hermitian Pairings on a Topological Space</a></p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

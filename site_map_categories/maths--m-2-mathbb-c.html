@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>$M_2(\mathbb{C})$ — Biquaternion Universe</title>
+  <meta name="description" content="The Element: Rank, Trace, Determinant, Characteristic Polynomial at">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="math0">$M_2(\mathbb{C})$</h1>
+
+
+<h3 id="algebra">Algebra</h3>
+<h4 id="the-algebra">The Algebra</h4>
+<p><a href="../articles_maths/the-matrix-algebra-m2c.html">The Matrix Algebra $M_2(\mathbb{C})$</a></p>
+<p><a href="../articles_maths/the-two-base-fields-m2r-inside-m2c.html">The Two Base Fields: $M_2(\mathbb{R})$ inside $M_2(\mathbb{C})$</a></p>
+<p><a href="../articles_maths/the-element-rank-trace-determinant-characteristic-polynomial-at-n-2.html">The Element: Rank, Trace, Determinant, Characteristic Polynomial at $n=2$</a></p>
+<p><a href="../articles_maths/the-elementary-symmetric-functions-trace-and-determinant-in-dimension-two.html">The Elementary Symmetric Functions: $\operatorname{tr}$ and $\det$ in Dimension Two</a></p>
+<p><a href="../articles_maths/the-minimal-polynomial-and-the-two-jordan-regimes-of-m2c.html">The Minimal Polynomial and the Two Jordan Regimes of $M_2(\mathbb{C})$</a></p>
+<p><a href="../articles_maths/the-ideals-the-centre-and-the-simplicity-of-m2c.html">The Ideals, the Centre and the Simplicity of $M_2(\mathbb{C})$</a></p>
+<h4 id="involutions-flags-and-the-decompositions">Involutions, Flags, and the Decompositions</h4>
+<p><a href="../articles_maths/the-involutions-of-m2c-over-r-and-over-c.html">The Involutions of $M_2(\mathbb{C})$ over $\mathbb{R}$ and over $\mathbb{C}$</a></p>
+<p><a href="../articles_maths/the-two-halves-over-r-symmetric-and-antisymmetric-at-n-2.html">The Two Halves over $\mathbb{R}$: Symmetric and Antisymmetric at $n=2$</a></p>
+<p><a href="../articles_maths/the-two-halves-over-c-hermitian-and-anti-hermitian-at-n-2.html">The Two Halves over $\mathbb{C}$: Hermitian and Anti-Hermitian at $n=2$</a></p>
+<p><a href="../articles_maths/the-fine-decomposition-against-the-diagonal-at-n-2.html">The Fine Decomposition against the Diagonal at $n=2$</a></p>
+<p><a href="../articles_maths/the-two-halves-as-orthogonal-complements-at-n-2.html">The Two Halves as Orthogonal Complements at $n=2$</a></p>
+<p><a href="../articles_maths/the-triangular-decomposition-h-n-plus-n-minus-of-m2c.html">The Triangular Decomposition $h\oplus n_+\oplus n_-$ of $M_2(\mathbb{C})$</a></p>
+<p><a href="../articles_maths/ut2-as-the-complement-of-the-antisymmetric-part.html">$UT_2$ as the Complement of the Antisymmetric Part</a></p>
+<p><a href="../articles_maths/symmetric-pairs-and-cartan-pairs-the-reductivity-criterion-at-n-2.html">Symmetric Pairs and Cartan Pairs: the Reductivity Criterion at $n=2$</a></p>
+<h4 id="the-product-on-the-two-halves">The Product on the Two Halves</h4>
+<p><a href="../articles_maths/the-symmetric-and-antisymmetric-parts-of-a-product-at-n-2.html">The Symmetric and Antisymmetric Parts of a Product at $n=2$</a></p>
+<p><a href="../articles_maths/the-four-multiplication-tables-ss-sk-ks-kk-at-n-2.html">The Four Multiplication Tables: $SS$, $SK$, $KS$, $KK$ at $n=2$</a></p>
+<p><a href="../articles_maths/the-jordan-algebra-sym-2.html">The Jordan Algebra $\operatorname{Sym}_2$</a></p>
+<p><a href="../articles_maths/the-lie-algebra-skew-2-one-dimension-hence-abelian.html">The Lie Algebra $\operatorname{Skew}_2$: One Dimension, Hence Abelian</a></p>
+<p><a href="../articles_maths/the-derivation-commutator-and-its-anti-self-adjointness-for-the-trace-form.html">The Derivation $X\mapsto[A,X]$ and Its Anti-Self-Adjointness for the Trace Form</a></p>
+<p><a href="../articles_maths/the-antisymmetric-part-inside-ut2-the-radical-as-the-commutator.html">The Antisymmetric Part inside $UT_2$: the Radical as the Commutator</a></p>
+<p><a href="../articles_maths/ut2-as-a-linear-model-of-sym-2-same-space-wrong-product.html">$UT_2$ as a Linear Model of $\operatorname{Sym}_2$: Same Space, Wrong Product</a></p>
+<h4 id="the-forms">The Forms</h4>
+<p><a href="../articles_maths/the-trace-form-and-its-inertia-on-the-two-halves-of-m2r.html">The Trace Form and Its Inertia on the Two Halves of $M_2(\mathbb{R})$</a></p>
+<p><a href="../articles_maths/the-killing-form-of-sl-2-and-its-three-inertias.html">The Killing Form of $\mathfrak{sl}_2$ and Its Three Inertias</a></p>
+<p><a href="../articles_maths/the-hilbert-schmidt-form-at-n-2.html">The Hilbert–Schmidt Form at $n=2$</a></p>
+<p><a href="../articles_maths/the-four-forms-and-their-algebraic-norms-at-n-2.html">The Four Forms and Their Algebraic Norms at $n=2$</a></p>
+<h4 id="the-idempotents-and-the-peirce-decomposition">The Idempotents and the Peirce Decomposition</h4>
+<p><a href="../articles_maths/lagrange-idempotents-of-a-2x2-matrix-with-simple-spectrum.html">Lagrange Idempotents of a $2\times2$ Matrix with Simple Spectrum</a></p>
+<p><a href="../articles_maths/the-peirce-decomposition-in-two-dimensions.html">The Peirce Decomposition in Two Dimensions</a></p>
+<p><a href="../articles_maths/the-peirce-basis-and-the-corners-at-n-2.html">The Peirce Basis and the Corners at $n=2$</a></p>
+<p><a href="../articles_maths/the-peirce-decomposition-of-sym-2-as-a-jordan-algebra.html">The Peirce Decomposition of $\operatorname{Sym}_2$ as a Jordan Algebra</a></p>
+<p><a href="../articles_maths/the-peirce-decomposition-and-the-two-halves-at-n-2.html">The Peirce Decomposition and the Two Halves at $n=2$</a></p>
+<p><a href="../articles_maths/spinors-as-peirce-coordinates-in-two-dimensions.html">Spinors as Peirce Coordinates in Two Dimensions</a></p>
+<p><a href="../articles_maths/the-peirce-decomposition-and-the-corner-recursion-of-m2c.html">The Peirce Decomposition and the Corner Recursion of $M_2(\mathbb{C})$</a></p>
+<p><a href="../articles_maths/the-frame-the-simple-nilpotent-and-the-frame-group-of-m2c.html">The Frame, the Simple Nilpotent and the Frame Group of $M_2(\mathbb{C})$</a></p>
+<h4 id="the-spectrum">The Spectrum</h4>
+<p><a href="../articles_maths/the-spectrum-of-a-2x2-matrix.html">The Spectrum of a $2\times2$ Matrix</a></p>
+<p><a href="../articles_maths/normal-2x2-matrices-and-the-common-spectral-theorem.html">Normal $2\times2$ Matrices and the Common Spectral Theorem</a></p>
+<p><a href="../articles_maths/the-spectral-theorem-the-hermitian-case-and-the-sphere-of-idempotents.html">The Spectral Theorem: the Hermitian Case and the Sphere of Idempotents</a></p>
+<p><a href="../articles_maths/the-spectral-theorem-the-anti-hermitian-case-and-the-two-imaginary-eigenvalues.html">The Spectral Theorem: the Anti-Hermitian Case and the Two Imaginary Eigenvalues</a></p>
+<h4 id="the-exponential-the-rotor-and-the-polar-decomposition">The Exponential, the Rotor and the Polar Decomposition</h4>
+<p><a href="../articles_maths/the-exponential-of-a-2x2-matrix-and-its-image.html">The Exponential of a $2\times2$ Matrix and Its Image</a></p>
+<p><a href="../articles_maths/the-exponential-of-skew-2-the-single-rotation-plane.html">The Exponential of $\operatorname{Skew}_2$: the Single Rotation Plane</a></p>
+<p><a href="../articles_maths/the-exponential-of-the-traceless-anti-hermitian-part-determinant-one-unitarity-and-the-rotation.html">The Exponential of the Traceless Anti-Hermitian Part: Determinant One, Unitarity and the Rotation</a></p>
+<p><a href="../articles_maths/the-rotor-as-a-square-root-of-a-rotation-the-two-signs-and-the-double-cover.html">The Rotor as a Square Root of a Rotation: the Two Signs and the Double Cover</a></p>
+<p><a href="../articles_maths/rotors-acting-on-the-bivector-space-at-n-2-the-adjoint-action.html">Rotors Acting on the Bivector Space at $n=2$: the Adjoint Action</a></p>
+<p><a href="../articles_maths/simple-rotations-at-n-2-why-there-is-only-one-angle.html">Simple Rotations at $n=2$: Why There Is Only One Angle</a></p>
+<p><a href="../articles_maths/plane-rotors-are-unit-complex-numbers.html">Plane Rotors Are Unit Complex Numbers: The Space Rotor Leaves $M_2(\mathbb{R})$</a></p>
+<p><a href="../articles_maths/the-exponential-of-sym-2-stretches-and-the-positive-cone.html">The Exponential of $\operatorname{Sym}_2$: Stretches and the Positive Cone</a></p>
+<p><a href="../articles_maths/the-polar-decomposition-from-the-two-halves-at-n-2.html">The Polar Decomposition from the Two Halves at $n=2$</a></p>
+<p><a href="../articles_maths/the-cartan-decomposition-of-gl2c.html">The Cartan Decomposition of $\mathrm{GL}_2(\mathbb{C})$</a></p>
+<h4 id="the-operators-on-the-matrix-space">The Operators on the Matrix Space</h4>
+<h5 id="the-endomorphism-algebra">The Endomorphism Algebra</h5>
+<p><a href="../articles_maths/end-m2c-as-an-algebra-the-regular-representation.html">$\operatorname{End}(M_2(\mathbb{C}))$ as an Algebra: the Regular Representation</a></p>
+<h5 id="the-matrix-operators-at-math55">The Matrix Operators at $n=2$</h5>
+<p><a href="../articles_maths/the-one-sided-operators-at-n-2.html">The One-Sided Operators at $n=2$</a></p>
+<p><a href="../articles_maths/the-two-sided-operators-and-the-segre-cone-at-n-2.html">The Two-Sided Operators and the Segre Cone at $n=2$</a></p>
+<p><a href="../articles_maths/the-length-and-the-two-ranks-at-n-2.html">The Length and the Two Ranks at $n=2$</a></p>
+<p><a href="../articles_maths/the-adjoints-and-the-polar-decomposition-of-an-operator-at-n-2.html">The Adjoints and the Polar Decomposition of an Operator at $n=2$</a></p>
+<p><a href="../articles_maths/the-symmetric-and-antisymmetric-parts-of-the-operator-space-at-n-2.html">The Symmetric and Antisymmetric Parts of the Operator Space at $n=2$</a></p>
+<h5 id="operators-of-the-biquaternion-algebra">Operators of the Biquaternion Algebra</h5>
+<p><a href="../articles_maths/introduction-to-the-operators-of-the-biquaternion-algebra-in-m2c.html">Introduction to the Operators of the Biquaternion Algebra in $M_2(\mathbb{C})$</a></p>
+<p><a href="../articles_maths/operator-chirality-on-the-biquaternion-algebra-in-m2c.html">Operator Chirality on the Biquaternion Algebra in $M_2(\mathbb{C})$</a></p>
+<p><a href="../articles_maths/the-svd-decomposition-of-endomorphisms-of-the-biquaternion-algebra-in-m2c.html">The SVD Decomposition of Endomorphisms of the Biquaternion Algebra in $M_2(\mathbb{C})$</a></p>
+<p><a href="../articles_maths/operators-acting-on-one-side-in-m2c.html">Operators Acting on One Side in $M_2(\mathbb{C})$</a></p>
+<p><a href="../articles_maths/the-transposition-of-the-two-sides-in-m2c.html">The Transposition of the Two Sides in $M_2(\mathbb{C})$</a></p>
+<p><a href="../articles_maths/operators-acting-on-two-sides-in-m2c.html">Operators Acting on Two Sides in $M_2(\mathbb{C})$</a></p>
+<p><a href="../articles_maths/the-enveloping-operator-algebra-of-the-biquaternion-algebra-and-the-bi-module-structure-in-m2c.html">The Enveloping Operator Algebra of the Biquaternion Algebra and the Bi-module Structure in $M_2(\mathbb{C})$</a></p>
+<h5 id="adjoint-pairs-of-operators">Adjoint pairs of operators</h5>
+<p><a href="../articles_maths/adjoint-pair-of-l-and-r-operators-in-m2c.html">Adjoint Pair of $L$ and $R$ Operators in $M_2(\mathbb{C})$</a></p>
+<p><a href="../articles_maths/the-hermitian-pair-of-operators-acting-on-one-side-in-m2c.html">The Hermitian Pair of Operators Acting on One Side in $M_2(\mathbb{C})$</a></p>
+<p><a href="../articles_maths/the-hermitian-pair-of-operators-acting-on-two-sides-in-m2c.html">The Hermitian Pair of Operators Acting on Two Sides in $M_2(\mathbb{C})$</a></p>
+<h5 id="the-exponential-of-the-anti-hermitian-derivations">The Exponential of the Anti-Hermitian Derivations</h5>
+<p><a href="../articles_maths/the-anti-hermitian-derivations-of-m2c-as-su2.html">The Anti-Hermitian Derivations of $M_2(\mathbb{C})$ as $\mathfrak{su}(2)$</a></p>
+<h5 id="the-length-of-the-endomorphisms">The Length of the Endomorphisms</h5>
+<p><a href="../articles_maths/the-length-of-an-endomorphism-of-the-biquaternion-algebra-in-m2c.html">The Length of an Endomorphism of the Biquaternion Algebra: Four Two-Sided Products in $M_2(\mathbb{C})$</a></p>
+<p><a href="../articles_maths/the-lengths-of-the-standard-endomorphisms-of-the-biquaternion-algebra-in-m2c.html">The Lengths of the Standard Endomorphisms of the Biquaternion Algebra: One, Two, Three and Four in $M_2(\mathbb{C})$</a></p>
+<h5 id="the-structures-of-operators-of-the-biquaternion-algebra">The Structures of Operators of the Biquaternion Algebra</h5>
+<p><a href="../articles_maths/classification-of-the-structures-of-the-operators-of-the-biquaternion-algebra-in-m2c.html">Classification of the Structures of the Operators of the Biquaternion Algebra in $M_2(\mathbb{C})$</a></p>
+<p><a href="../articles_maths/classification-of-the-real-structures-of-the-operators-of-the-biquaternion-algebra-in-m2c.html">Classification of the Real Structures of the Operators of the Biquaternion Algebra, including Lie Algebras and Lie Groups in $M_2(\mathbb{C})$</a></p>
+<p><a href="../articles_maths/classification-of-the-complex-structures-of-the-operators-of-the-biquaternion-algebra-in-m2c.html">Classification of the Complex Structures of the Operators of the Biquaternion Algebra, including Lie Algebras and Lie Groups in $M_2(\mathbb{C})$</a></p>
+<h5 id="operators-on-the-four-sectors">Operators on the Four Sectors</h5>
+<p><a href="../articles_maths/introduction-to-the-operators-on-the-four-sectors-in-m2c.html">Introduction to the Operators on the Four Sectors in $M_2(\mathbb{C})$</a></p>
+<p><a href="../articles_maths/one-sided-operators-on-the-n-regular-sector-in-m2c.html">One-Sided Operators on the N-Regular Sector in $M_2(\mathbb{C})$</a></p>
+<p><a href="../articles_maths/two-sided-operators-on-the-n-regular-sector-in-m2c.html">Two-Sided Operators on the N-Regular Sector in $M_2(\mathbb{C})$</a></p>
+<p><a href="../articles_maths/one-sided-operators-on-the-n-degenerate-sector-in-m2c.html">One-Sided Operators on the N-Degenerate Sector in $M_2(\mathbb{C})$</a></p>
+<p><a href="../articles_maths/two-sided-operators-on-the-n-degenerate-sector-in-m2c.html">Two-Sided Operators on the N-Degenerate Sector in $M_2(\mathbb{C})$</a></p>
+<h5 id="rotors-spins-carriers-and-closures">Rotors, Spins, Carriers and Closures</h5>
+<p><a href="../articles_maths/the-spin-group-via-4x4-real-matrices-in-m2c.html">The Spin Group via $4\times4$ Real Matrices in $M_2(\mathbb{C})$</a></p>
+<p><a href="../articles_maths/from-the-spin-group-to-the-spin-of-a-single-rotor-in-m2c.html">From the Spin Group to the Spin of a Single Rotor in $M_2(\mathbb{C})$</a></p>
+<p><a href="../articles_maths/the-clebsch-gordan-decomposition-of-the-biquaternion-algebra-in-m2c.html">The Clebsch–Gordan Decomposition of the Biquaternion Algebra in $M_2(\mathbb{C})$</a></p>
+<p><a href="../articles_maths/from-the-spin-to-the-carriers-and-the-closures-in-m2c.html">From the Spin to the Carriers and the Closures in $M_2(\mathbb{C})$</a></p>
+<h6 id="the-spin-zero-centre-subspace">The Spin-Zero Centre Subspace</h6>
+<p><a href="../articles_maths/the-spin-zero-centre-subspace-in-m2c.html">Introduction to the Spin-Zero Centre Subspace in $M_2(\mathbb{C})$</a></p>
+<p><a href="../articles_maths/the-spin-zero-centre-subspace-and-n-norm-regularity-in-m2c.html">The Spin-Zero Centre Subspace and N Norm Regularity in $M_2(\mathbb{C})$</a></p>
+<p><a href="../articles_maths/the-spin-zero-centre-subspace-and-spectral-regularity-in-m2c.html">The Spin-Zero Centre Subspace and Spectral Regularity in $M_2(\mathbb{C})$</a></p>
+<p><a href="../articles_maths/the-spin-zero-centre-subspace-and-the-sectors-of-n-and-spectral-regularity-in-m2c.html">The Spin-Zero Centre Subspace and the Sectors of N and Spectral Regularity in $M_2(\mathbb{C})$</a></p>
+<h6 id="the-spin-half-biquaternion-space">The Spin-Half Biquaternion Space</h6>
+<p><a href="../articles_maths/the-spin-half-biquaternion-space-in-m2c.html">Introduction to the Spin-Half Biquaternion Space in $M_2(\mathbb{C})$</a></p>
+<p><a href="../articles_maths/the-three-levels-of-the-spin-half-carrier-in-m2c.html">The Three Levels of the Spin-Half Carrier in $M_2(\mathbb{C})$</a></p>
+<p><a href="../articles_maths/the-fierz-kofink-identities-and-the-classification-by-the-bilinear-covariants-in-m2c.html">The Fierz–Kofink Identities and the Classification by the Bilinear Covariants in $M_2(\mathbb{C})$</a></p>
+<p><a href="../articles_maths/the-spin-half-biquaternion-space-and-n-norm-regularity-in-m2c.html">The Spin-Half Biquaternion Space and N Norm Regularity in $M_2(\mathbb{C})$</a></p>
+<p><a href="../articles_maths/the-spin-half-biquaternion-space-and-spectral-regularity-in-m2c.html">The Spin-Half Biquaternion Space and Spectral Regularity in $M_2(\mathbb{C})$</a></p>
+<p><a href="../articles_maths/the-spin-half-biquaternion-space-and-the-sectors-of-n-and-spectral-regularity-in-m2c.html">The Spin-Half Biquaternion Space and the Sectors of N and Spectral Regularity in $M_2(\mathbb{C})$</a></p>
+<h6 id="the-spin-one-anti-hermitian-subspace">The Spin-One Anti-Hermitian Subspace</h6>
+<p><a href="../articles_maths/the-spin-one-anti-hermitian-subspace-in-m2c.html">Introduction to the Spin-One Anti-Hermitian Subspace in $M_2(\mathbb{C})$</a></p>
+<p><a href="../articles_maths/the-spin-one-anti-hermitian-subspace-and-n-norm-regularity-in-m2c.html">The Spin-One Anti-Hermitian Subspace and N Norm Regularity in $M_2(\mathbb{C})$</a></p>
+<p><a href="../articles_maths/the-spin-one-anti-hermitian-subspace-and-spectral-regularity-in-m2c.html">The Spin-One Anti-Hermitian Subspace and Spectral Regularity in $M_2(\mathbb{C})$</a></p>
+<p><a href="../articles_maths/the-spin-one-anti-hermitian-subspace-and-the-sectors-of-n-and-spectral-regularity-in-m2c.html">The Spin-One Anti-Hermitian Subspace and the Sectors of N and Spectral Regularity in $M_2(\mathbb{C})$</a></p>
+<h3 id="topology">Topology</h3>
+<p><a href="../articles_maths/the-topology-of-m2c.html">The Topology of $M_2(\mathbb{C})$</a></p>
+<p><a href="../articles_maths/the-two-halves-and-their-topology-at-n-2.html">The Two Halves and Their Topology at $n=2$</a></p>
+<p><a href="../articles_maths/the-space-of-idempotents-and-the-flag-variety-p1.html">The Space of Idempotents and the Flag Variety $\mathbb{P}^1$</a></p>
+<p><a href="../articles_maths/the-homotopy-of-gl2c-and-of-the-two-halves.html">The Homotopy of $\mathrm{GL}_2(\mathbb{C})$ and of the Two Halves</a></p>
+<h3 id="analysis">Analysis</h3>
+<p><a href="../articles_maths/the-analysis-on-m2c.html">The Analysis on $M_2(\mathbb{C})$</a></p>
+<p><a href="../articles_maths/the-exponential-and-the-lie-group-structure-of-gl2c.html">The Exponential and the Lie Group Structure of $\mathrm{GL}_2(\mathbb{C})$</a></p>
+<p><a href="../articles_maths/the-positive-cone-in-herm-2-and-its-boundary.html">The Positive Cone in $\mathrm{Herm}_2$ and Its Boundary</a></p>
+<p><a href="../articles_maths/the-two-halves-and-the-analysis-smooth-structures-at-n-2.html">The Two Halves and the Analysis: Smooth Structures at $n=2$</a></p>
+<h3 id="geometry">Geometry</h3>
+<p><a href="../articles_maths/the-geometry-of-the-two-halves-at-n-2-and-the-return-of-the-two-sided-operators.html">The Geometry of the Two Halves at $n=2$, and the Return of the Two-Sided Operators</a></p>
+<p><a href="../articles_maths/the-symmetric-space-gl2-o2-and-its-complex-twin.html">The Symmetric Space $\mathrm{GL}_2/O(2)$ and Its Complex Twin</a></p>
+<p><a href="../articles_maths/the-cone-of-positive-semidefinite-2x2-matrices.html">The Cone of Positive Semidefinite $2\times2$ Matrices</a></p>
+<p><a href="../articles_maths/coda-the-base-case-and-the-passage-to-m3c.html">Coda: the Base Case and the Passage to $M_3(\mathbb{C})$</a></p>
+<div id="m3c"></div>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

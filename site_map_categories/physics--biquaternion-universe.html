@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Biquaternion Universe — Biquaternion Universe</title>
+  <meta name="description" content="The Quantum–Relativity Tension and the Biquaternion Framework">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="biquaternion-universe">Biquaternion Universe</h1>
+
+
+<h3 id="programme-motivation">Programme &amp; Motivation</h3>
+<p><a href="../articles_physics/introduction-to-the-biquaternion-universe.html">Introduction to the Biquaternion Universe</a></p>
+<p><a href="../articles_physics/ai-physics-review.html">AI Physics Review</a></p>
+<p><a href="../articles_physics/why-biquaternions.html">Why Biquaternions?</a></p>
+<p><a href="../articles_physics/why-complexify-spacetime.html">Why Complexify Spacetime?</a></p>
+<p><a href="../articles_physics/the-quantum-relativity-tension-and-the-biquaternion-framework.html">The Quantum–Relativity Tension and the Biquaternion Framework</a></p>
+<p><a href="../articles_physics/quantum-physics-in-biquaternionic-form.html">Quantum Physics in Biquaternionic Form</a></p>
+<p><a href="../articles_physics/relativity-in-biquaternionic-form.html">Relativity in Biquaternionic Form</a></p>
+<p><a href="../articles_physics/the-biquaternion-universe-as-an-improvement-of-the-quaternionic-quantum-theory.html">The Biquaternion Universe as an Improvement of the Quaternionic Quantum Theory</a></p>
+<p><a href="../articles_physics/a-brief-history-of-biquaternions-in-physics.html">A Brief History of Biquaternions in Physics</a></p>
+<h3 id="structural-algebraic-results">Structural &amp; Algebraic Results</h3>
+<p><a href="../articles_physics/the-unit-metric-in-the-biquaternion-universe.html">The Unit Metric in the Biquaternion Universe</a></p>
+<p><a href="../articles_physics/the-temporal-dimension-why-the-temporal-unit-is-the-identity.html">The Temporal Dimension: Why the Temporal Unit Is the Identity</a></p>
+<p><a href="../articles_physics/the-local-complex-structure-and-the-speed-of-light.html">The Local Complex Structure and the Speed of Light</a></p>
+<h3 id="limits-cost-empirical-status">Limits, Cost &amp; Empirical Status</h3>
+<p><a href="../articles_physics/empirical-equivalence-with-relativity-and-quantum-theory-through-three-isomorphisms.html">The Biquaternion Framework, Relativity and Quantum Theory: Empirical Equivalence Through Three Isomorphisms on the Developed Domains</a></p>
+<p><a href="../articles_physics/the-biquaternion-framework-and-the-canonical-commutation-relation-an-independent-axiom.html">The Biquaternion Framework and the Canonical Commutation Relation: An Independent Axiom</a></p>
+<p><a href="../articles_physics/what-the-biquaternion-algebra-cannot-do-a-catalogue-of-algebraic-obstructions.html">What the Biquaternion Algebra Cannot Do: A Catalogue of Algebraic Obstructions</a></p>
+<p><a href="../articles_physics/the-spectral-triple-obstruction-why-the-natural-candidate-fails.html">The Spectral-Triple Obstruction: Why the Natural Candidate Fails</a></p>
+<p><a href="../articles_physics/the-computational-cost-of-biquaternion-arithmetic.html">The Computational Cost of Biquaternion Arithmetic</a></p>
+<p><a href="../articles_physics/reading-an-extra-component-the-gursey-default-the-reversion-test-and-the-prior-art-warning.html">Reading an Extra Component: The Gürsey Default, the Reversion Test, and the Prior-Art Warning</a></p>
+<p><a href="../articles_physics/what-would-count-as-a-test-the-four-conditions-and-the-barrier-of-empirical-equivalence.html">What Would Count as a Test: The Four Conditions and the Barrier of Empirical Equivalence</a></p>
+<h3 id="conventions-notations">Conventions &amp; Notations</h3>
+<p><a href="../articles_physics/algebra-and-element-conventions.html">Algebra and Element Conventions</a></p>
+<p><a href="../articles_physics/product-and-form-conventions.html">Product and Form Conventions</a></p>
+<p><a href="../articles_physics/norm-and-pairing-conventions.html">Norm and Pairing Conventions</a></p>
+<p><a href="../articles_physics/special-element-conventions.html">Special Element Conventions</a></p>
+<p><a href="../articles_physics/frame-and-metric-conventions.html">Frame and Metric Conventions</a></p>
+<p><a href="../articles_physics/matrix-representations-conventions.html">Matrix Representations Conventions</a></p>
+<p><a href="../articles_physics/operator-and-calculus-conventions.html">Operator and Calculus Conventions</a></p>
+<p><a href="../articles_physics/index-and-notation-conventions.html">Index and Notation Conventions</a></p>
+<p><a href="../articles_physics/physics-units-and-the-original-planck-units.html">Physics Units and the Original Planck Units</a></p>
+<p><a href="../articles_physics/common-elements-conventions.html">Common Elements Conventions</a></p>
+<p><a href="../articles_physics/reserved-letters-conventions.html">Reserved Letters Conventions</a></p>
+<p><a href="../articles_physics/conceptual-conventions.html">Conceptual Conventions</a></p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

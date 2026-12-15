@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sesqualgebras with a degree-2 form — Biquaternion Universe</title>
+  <meta name="description" content="The Form on the Biquaternion Algebra as a General Plain Sesquilinear Form">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="sesqualgebras-with-a-degree-2-form">Sesqualgebras with a degree-2 form</h1>
+
+
+<h3 id="theory">Theory</h3>
+<p><a href="../articles_maths/the-sesquilinear-form-and-the-conjugation.html">The Sesquilinear Form and the Conjugation</a></p>
+<p><a href="../articles_maths/hermitian-forms-on-a-sesqualgebra.html">Hermitian Forms on a Sesqualgebra</a></p>
+<p><a href="../articles_maths/hermitian-algebras.html">Hermitian Algebras</a></p>
+<p><a href="../articles_maths/sesqualgebras-with-a-form.html">Sesqualgebras with a Form</a></p>
+<p><a href="../articles_maths/polarisation-and-the-hermitian-square.html">Polarisation and the Hermitian Square</a></p>
+<p><a href="../articles_maths/orthogonality-isotropy-and-the-radical.html">Orthogonality, Isotropy and the Radical</a></p>
+<p><a href="../articles_maths/isometries-and-the-unitary-group-of-a-form.html">Isometries and the Unitary Group of a Form</a></p>
+<p><a href="../articles_maths/hermitian-forms-over-algebras-and-norms.html">Hermitian Forms over Algebras and Norms</a></p>
+<p><a href="../articles_maths/hermitian-clifford-algebras.html">Hermitian Clifford Algebras</a></p>
+<h3 id="operator-theory">Operator Theory</h3>
+<p><a href="../articles_maths/the-form-adjoint-of-an-operator.html">The Form-Adjoint of an Operator</a></p>
+<p><a href="../articles_maths/isometries-and-unitary-operators-of-a-form.html">Isometries and Unitary Operators of a Form</a></p>
+<p><a href="../articles_maths/self-adjoint-and-anti-self-adjoint-operators-of-a-form.html">Self-Adjoint and Anti-Self-Adjoint Operators of a Form</a></p>
+<p><a href="../articles_maths/the-form-adjoint-of-the-multiplications.html">The Form-Adjoint of the Multiplications</a></p>
+<p><a href="../articles_maths/congruence-and-the-stabiliser-of-a-form.html">Congruence and the Stabiliser of a Form</a></p>
+<h3 id="theory_1">* Theory</h3>
+<p><a href="../articles_maths/the-indefinite-case-and-the-signature.html">The Indefinite Case and the Signature</a></p>
+<p><a href="../articles_maths/the-form-on-the-biquaternion-algebra-as-a-general-plain-sesquilinear-form.html">The Form on the Biquaternion Algebra as a General Plain Sesquilinear Form</a></p>
+<p><a href="../articles_maths/the-unitary-group-of-a-form-and-its-lie-algebra.html">The Unitary Group of a Form and Its Lie Algebra</a></p>
+<p><a href="../articles_maths/the-hermitian-jordan-algebra-of-a-form.html">The Hermitian Jordan Algebra of a Form</a></p>
+<p><a href="../articles_maths/the-eigenvalue-decomposition-with-respect-to-a-degree-2-form.html">The Eigenvalue Decomposition with respect to a Degree-2 Form</a></p>
+<p><a href="../articles_maths/real-forms-and-the-signature.html">Real Forms and the Signature</a></p>
+<p><a href="../articles_maths/the-hyperbolic-form-and-the-witt-index.html">The Hyperbolic Form and the Witt Index</a></p>
+<h3 id="theory-two-sided-operator-with-hermitian-adjoint">* Theory, Two-Sided Operator with Hermitian Adjoint</h3>
+<p><a href="../articles_maths/hermitian-adjoints-on-a-hermitian-algebra.html">Hermitian Adjoints on a Hermitian Algebra</a></p>
+<p><a href="../articles_maths/the-blade-form-and-the-hermitian-structure-with-hermitian-adjoint.html">The Blade Form and the Hermitian Structure with Hermitian Adjoint</a></p>
+<p><a href="../articles_maths/hermitian-forms-on-a-hermitian-algebra-with-hermitian-adjoint.html">Hermitian Forms on a Hermitian Algebra with Hermitian Adjoint</a></p>
+<p><a href="../articles_maths/hermitian-forms-over-an-involution-ring-and-the-unitary-witt-group-with-hermitian-adjoint.html">Hermitian Forms over an Involution Ring and the Unitary Witt Group with Hermitian Adjoint</a></p>
+<p><a href="../articles_maths/the-hermitian-pair-of-operators-on-a-hermitian-algebra-with-hermitian-adjoint.html">The Hermitian Pair of Operators on a Hermitian Algebra with Hermitian Adjoint</a></p>
+<p><a href="../articles_maths/the-hermitian-pair-in-the-biquaternion-algebra-with-hermitian-adjoint.html">The Hermitian Pair in the Biquaternion Algebra with Hermitian Adjoint</a></p>
+<p><a href="../articles_maths/the-unitary-slice-and-the-compact-real-form-with-hermitian-adjoint.html">The Unitary Slice and the Compact Real Form with Hermitian Adjoint</a></p>
+<p><a href="../articles_maths/positivity-and-the-hermitian-cone-of-a-hermitian-algebra-with-hermitian-adjoint.html">Positivity and the Hermitian Cone of a Hermitian Algebra with Hermitian Adjoint</a></p>
+<p><a href="../articles_maths/self-adjoint-and-anti-self-adjoint-operators-with-hermitian-adjoint.html">Self-Adjoint and Anti-Self-Adjoint Operators with Hermitian Adjoint</a></p>
+<p><a href="../articles_maths/the-spectra-of-self-adjoint-operators-with-hermitian-adjoint.html">The Spectra of Self-Adjoint Operators with Hermitian Adjoint</a></p>
+<p><a href="../articles_maths/unitary-equivalence-and-congruence-of-operators-with-hermitian-adjoint.html">Unitary Equivalence and Congruence of Operators with Hermitian Adjoint</a></p>
+<p><a href="../articles_maths/the-hermitian-sylvester-equation-with-hermitian-adjoint.html">The Hermitian Sylvester Equation with Hermitian Adjoint</a></p>
+<p><a href="../articles_maths/mixed-inner-conjugation-and-hermitian-adjoint.html">Mixed Inner Conjugation and Hermitian Adjoint</a></p>
+<p><a href="../articles_maths/completely-positive-maps-of-a-hermitian-algebra-with-hermitian-adjoint.html">Completely Positive Maps of a Hermitian Algebra with Hermitian Adjoint</a></p>
+<h3 id="theory-one-sided-operator-with-hermitian-adjoint">* Theory, One-Sided Operator with Hermitian Adjoint</h3>
+<p><a href="../articles_maths/one-sided-operators-on-a-hermitian-algebra-with-hermitian-adjoint.html">One-Sided Operators on a Hermitian Algebra with Hermitian Adjoint</a></p>
+<p><a href="../articles_maths/hermitian-modules-over-a-hermitian-algebra-with-hermitian-adjoint.html">Hermitian Modules over a Hermitian Algebra with Hermitian Adjoint</a></p>
+<p><a href="../articles_maths/the-adjoint-of-the-one-sided-action-with-hermitian-adjoint.html">The Adjoint of the One-Sided Action with Hermitian Adjoint</a></p>
+<p><a href="../articles_maths/bilinear-operators-on-a-hermitian-module-with-hermitian-adjoint.html">Bilinear Operators on a Hermitian Module with Hermitian Adjoint</a></p>
+<p><a href="../articles_maths/invariant-operators-and-intertwiners-with-hermitian-adjoint.html">Invariant Operators and Intertwiners with Hermitian Adjoint</a></p>
+<p><a href="../articles_maths/dirac-operators-with-hermitian-adjoint.html">Dirac Operators with Hermitian Adjoint</a></p>
+<p><a href="../articles_maths/spinor-adjoints-and-the-dirac-adjoint-with-hermitian-adjoint.html">Spinor Adjoints and the Dirac Adjoint with Hermitian Adjoint</a></p>
+<h3 id="theory-two-sided-operator-with-signed-hermitian-adjoint">* Theory, Two-Sided Operator with Signed Hermitian Adjoint</h3>
+<p><a href="../articles_maths/two-sided-operators-on-a-hermitian-algebra-with-signed-hermitian-adjoint.html">Two-Sided Operators on a Hermitian Algebra with Signed Hermitian Adjoint</a></p>
+<p><a href="../articles_maths/the-grading-of-a-hermitian-algebra-with-signed-hermitian-adjoint.html">The Grading of a Hermitian Algebra with Signed Hermitian Adjoint</a></p>
+<p><a href="../articles_maths/the-pin-and-spin-groups-with-signed-hermitian-adjoint.html">The Pin and Spin Groups with Signed Hermitian Adjoint</a></p>
+<p><a href="../articles_maths/versors-rotors-and-the-two-sided-action-with-signed-hermitian-adjoint.html">Versors, Rotors and the Two-Sided Action with Signed Hermitian Adjoint</a></p>
+<p><a href="../articles_maths/reflection-groups-and-the-pin-lift-with-signed-hermitian-adjoint.html">Reflection Groups and the Pin Lift with Signed Hermitian Adjoint</a></p>
+<h3 id="theory-one-sided-operator-with-signed-hermitian-adjoint">* Theory, One-Sided Operator with Signed Hermitian Adjoint</h3>
+<p><a href="../articles_maths/one-sided-operators-on-a-hermitian-algebra-with-signed-hermitian-adjoint.html">One-Sided Operators on a Hermitian Algebra with Signed Hermitian Adjoint</a></p>
+<p><a href="../articles_maths/pin-representations-and-hermitian-modules-with-signed-hermitian-adjoint.html">Pin Representations and Hermitian Modules with Signed Hermitian Adjoint</a></p>
+<p><a href="../articles_maths/peirce-carriers-and-signed-hermitian-adjoint.html">Peirce Carriers and Signed Hermitian Adjoint</a></p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

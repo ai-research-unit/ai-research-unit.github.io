@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Probability and Ergodic Theory — Biquaternion Universe</title>
+  <meta name="description" content="The Signed Two-Sided Operator on the Algebra of Random Variables">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="probability-and-ergodic-theory">Probability and Ergodic Theory</h1>
+
+
+<h3 id="theory">Theory</h3>
+<p><a href="../articles_maths/measure-theoretic-probability.html">Measure-Theoretic Probability</a></p>
+<p><a href="../articles_maths/independence-and-conditional-expectation.html">Independence and Conditional Expectation</a></p>
+<p><a href="../articles_maths/laws-of-large-numbers-and-the-central-limit-theorem.html">Laws of Large Numbers and the Central Limit Theorem</a></p>
+<p><a href="../articles_maths/martingales.html">Martingales</a></p>
+<p><a href="../articles_maths/markov-chains-and-processes.html">Markov Chains and Processes</a></p>
+<p><a href="../articles_maths/brownian-motion-and-stochastic-calculus.html">Brownian Motion and Stochastic Calculus</a></p>
+<p><a href="../articles_maths/functional-integration-and-the-rigorous-path-integral.html">Functional Integration and the Rigorous Path Integral</a></p>
+<p><a href="../articles_maths/ergodic-theory.html">Ergodic Theory</a></p>
+<p><a href="../articles_maths/the-probabilistic-method.html">The Probabilistic Method</a></p>
+<p><a href="../articles_maths/probabilistic-number-theory.html">Probabilistic Number Theory</a></p>
+<p><a href="../articles_maths/random-walks-on-groups.html">Random Walks on Groups</a></p>
+<h3 id="operator-theory">Operator Theory</h3>
+<p><a href="../articles_maths/the-markov-operator.html">The Markov Operator</a></p>
+<p><a href="../articles_maths/the-transition-operator.html">The Transition Operator</a></p>
+<p><a href="../articles_maths/the-ergodic-operator.html">The Ergodic Operator</a></p>
+<p><a href="../articles_maths/the-conditional-expectation-operator.html">The Conditional Expectation Operator</a></p>
+<p><a href="../articles_maths/the-shift-operator-of-a-process.html">The Shift Operator of a Process</a></p>
+<p><a href="../articles_maths/the-signed-two-sided-operator-on-the-algebra-of-random-variables.html">The Signed Two-Sided Operator on the Algebra of Random Variables</a></p>
+<p><a href="../articles_maths/reflections-as-signed-two-sided-operators-on-the-algebra-of-random-variables.html">Reflections as Signed Two-Sided Operators on the Algebra of Random Variables</a></p>
+<p><a href="../articles_maths/the-signed-left-multiplication-on-the-algebra-of-random-variables.html">The Signed Left Multiplication on the Algebra of Random Variables</a></p>
+<p><a href="../articles_maths/the-graded-action-on-a-module-over-the-algebra-of-random-variables.html">The Graded Action on a Module over the Algebra of Random Variables</a></p>
+<h3 id="theory_1">* Theory</h3>
+<p><a href="../articles_maths/reversible-markov-chains-and-time-reversal.html">Reversible Markov Chains and Time Reversal</a></p>
+<p><a href="../articles_maths/non-commutative-probability-and-the-involutive-algebra-of-random-variables.html">Non-Commutative Probability and the Involutive Algebra of Random Variables</a></p>
+<p><a href="../articles_maths/the-reversibility-of-a-stationary-process.html">The Reversibility of a Stationary Process</a></p>
+<p><a href="../articles_maths/the-involution-on-the-algebra-of-random-variables.html">The Involution on the Algebra of Random Variables</a></p>
+<p><a href="../articles_maths/the-covariance-function-and-hermitian-positivity.html">The Covariance Function and Hermitian Positivity</a></p>
+<p><a href="../articles_maths/the-characteristic-function-and-conjugate-symmetry.html">The Characteristic Function and Conjugate Symmetry</a></p>
+<h3 id="operator-theory_1">* Operator Theory</h3>
+<p><a href="../articles_maths/the-adjoint-of-the-markov-operator.html">The Adjoint of the Markov Operator</a></p>
+<p><a href="../articles_maths/the-involution-on-the-operator-algebra-of-a-process.html">The Involution on the Operator Algebra of a Process</a></p>
+<p><a href="../articles_maths/the-adjoint-of-the-transition-operator.html">The Adjoint of the Transition Operator</a></p>
+<p><a href="../articles_maths/the-adjoint-of-the-left-multiplication-on-the-algebra-of-random-variables.html">The Adjoint of the Left Multiplication on the Algebra of Random Variables</a></p>
+<p><a href="../articles_maths/reversible-operators-and-self-adjointness.html">Reversible Operators and Self-Adjointness</a></p>
+<p><a href="../articles_maths/the-signed-adjoint-two-sided-operator-on-the-algebra-of-random-variables.html">The Signed Adjoint Two-Sided Operator on the Algebra of Random Variables</a></p>
+<p><a href="../articles_maths/the-signed-adjoint-of-the-reflection-on-the-algebra-of-random-variables.html">The Signed Adjoint of the Reflection on the Algebra of Random Variables</a></p>
+<p><a href="../articles_maths/the-signed-adjoint-of-the-left-multiplication-on-the-algebra-of-random-variables.html">The Signed Adjoint of the Left Multiplication on the Algebra of Random Variables</a></p>
+<p><a href="../articles_maths/the-graded-adjoint-action-on-a-module-over-the-algebra-of-random-variables.html">The Graded Adjoint Action on a Module over the Algebra of Random Variables</a></p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

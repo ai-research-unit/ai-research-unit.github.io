@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Biquaternion Universe Gravity and Cosmology — Biquaternion Universe</title>
+  <meta name="description" content="Torsion, Contorsion and the Spin Connection in Biquaternionic Form">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="biquaternion-universe-gravity-and-cosmology">Biquaternion Universe Gravity and Cosmology</h1>
+
+
+<h3 id="the-frame-the-metric-and-the-connection">The Frame, the Metric and the Connection</h3>
+<p><a href="../articles_physics/curved-spacetime-and-the-biquaternion-framework.html">Curved Spacetime and the Biquaternion Framework</a></p>
+<p><a href="../articles_physics/the-gram-matrix-as-the-only-metric.html">The Gram Matrix as the Only Metric</a></p>
+<p><a href="../articles_physics/the-two-sided-derivative-and-the-star-eigenvalue.html">The Two-Sided Derivative and the Star Eigenvalue</a></p>
+<p><a href="../articles_physics/the-curved-dirac-operator-and-its-square.html">The Curved Dirac Operator and Its Square</a></p>
+<p><a href="../articles_physics/torsion-contorsion-and-the-spin-connection-in-biquaternionic-form.html">Torsion, Contorsion and the Spin Connection in Biquaternionic Form</a></p>
+<p><a href="../articles_physics/the-algebra-bundle-over-a-curved-base.html">The Algebra Bundle over a Curved Base</a></p>
+<p><a href="../articles_physics/the-fibres-are-not-the-multi-qubit-register.html">The Fibres Are Not the Qubits: Why a Bundle of Algebras Carries No Multi-Qubit Register</a></p>
+<p><a href="../articles_physics/the-connection-is-a-derivation.html">The Connection Is a Derivation</a></p>
+<h3 id="the-linearised-field-the-waves-and-the-exact-sub-class">The Linearised Field, the Waves and the Exact Sub-class</h3>
+<p><a href="../articles_physics/linearized-gravity-in-biquaternionic-form.html">Linearized Gravity in Biquaternionic Form</a></p>
+<p><a href="../articles_physics/the-lagrangian-and-linearised-gravity.html">The Lagrangian and Linearised Gravity</a></p>
+<p><a href="../articles_physics/gravitational-waves-in-biquaternionic-form.html">Gravitational Waves in Biquaternionic Form</a></p>
+<p><a href="../articles_physics/the-kerr-schild-sub-class-and-the-vacuum-wave.html">The Kerr–Schild Sub-class and the Vacuum Wave</a></p>
+<h3 id="the-newmanpenrose-formalism">The Newman–Penrose Formalism</h3>
+<p><a href="../articles_physics/newman-penrose-and-general-relativity-the-equivalence-that-is-a-change-of-basis.html">Newman–Penrose and General Relativity: The Equivalence That Is a Change of Basis</a></p>
+<p><a href="../articles_physics/the-newman-penrose-formalism-in-biquaternionic-form.html">The Newman–Penrose Formalism in Biquaternionic Form</a></p>
+<p><a href="../articles_physics/the-twelve-spin-coefficients-in-the-null-tetrad.html">The Twelve Spin Coefficients in the Null Tetrad</a></p>
+<p><a href="../articles_physics/the-gap.html">The Gap: Three Native Objects and Three Transcribed</a></p>
+<h3 id="the-field-equations-the-action-and-the-quantisation">The Field Equations, the Action and the Quantisation</h3>
+<p><a href="../articles_physics/the-einstein-field-equations-in-the-biquaternion-framework-the-linearised-dictionary-and-the-non-linear-gap.html">The Einstein Field Equations in the Biquaternion Framework: The Linearised Dictionary and the Non-Linear Gap</a></p>
+<p><a href="../articles_physics/the-exact-gravitational-action-the-functional-the-boundary-term-and-the-variation.html">The Exact Gravitational Action: The Functional, the Boundary Term and the Variation</a></p>
+<p><a href="../articles_physics/extrinsic-curvature-on-a-frame.html">Extrinsic Curvature on a Frame</a></p>
+<p><a href="../articles_physics/power-counting-on-a-frame.html">Power Counting on a Frame</a></p>
+<p><a href="../articles_physics/the-variation-in-frame-letters.html">The Variation in Frame Letters</a></p>
+<p><a href="../articles_physics/gravitation-as-curvature.html">Gravitation as Curvature: The Tidal Tensor Survives the Equivalence Principle</a></p>
+<p><a href="../articles_physics/quantum-gravity-in-the-biquaternion-framework-the-two-sided-obstruction-and-the-modular-temperature.html">Quantum Gravity in the Biquaternion Framework: The Two-Sided Obstruction and the Modular Temperature</a></p>
+<h3 id="the-source-matter-into-the-frame">The Source: Matter Into the Frame</h3>
+<p><a href="../articles_physics/matter-into-the-frame-the-variation-that-defines-the-source.html">Matter Into the Frame: The Variation That Defines the Source</a></p>
+<p><a href="../articles_physics/the-scalar-sector-on-a-frame.html">The Scalar Sector on a Frame</a></p>
+<p><a href="../articles_physics/the-maxwell-sector-on-a-frame.html">The Maxwell Sector on a Frame</a></p>
+<p><a href="../articles_physics/the-dirac-sector-on-a-frame.html">The Dirac Sector on a Frame</a></p>
+<p><a href="../articles_physics/minimal-coupling-and-the-total-action-with-the-primordial-model.html">Minimal Coupling and the Total Action with the Primordial Model</a></p>
+<p><a href="../articles_physics/minimal-coupling-and-the-total-action-with-the-standard-model.html">Minimal Coupling and the Total Action with the Standard Model</a></p>
+<p><a href="../articles_physics/minimal-coupling-at-one-loop-the-primordial-model-on-a-frame-the-curvature-potential-and-the-vacuum-energy.html">Minimal Coupling at One Loop: The Primordial Model on a Frame, the Curvature Potential and the Vacuum Energy</a></p>
+<p><a href="../articles_physics/minimal-coupling-at-one-loop-the-standard-model-on-a-frame-the-running-vacuum-and-the-trace.html">Minimal Coupling at One Loop: The Standard Model on a Frame, the Running Vacuum and the Trace</a></p>
+<p><a href="../articles_physics/conservation-as-a-consequence.html">Conservation as a Consequence</a></p>
+<p><a href="../articles_physics/the-newtonian-limit-closing-the-chain.html">The Newtonian Limit: Closing the Chain</a></p>
+<h3 id="horizons-and-their-thermodynamics">Horizons and Their Thermodynamics</h3>
+<p><a href="../articles_physics/horizons-without-a-global-structure.html">Horizons Without a Global Structure</a></p>
+<p><a href="../articles_physics/two-obstructions-the-spin-structure-and-the-idempotent.html">Two Obstructions: the Spin Structure and the Idempotent</a></p>
+<p><a href="../articles_physics/black-hole-thermodynamics-in-biquaternionic-form.html">Black Hole Thermodynamics in Biquaternionic Form</a></p>
+<p><a href="../articles_physics/hawking-radiation-in-biquaternionic-form.html">Hawking Radiation in Biquaternionic Form</a></p>
+<p><a href="../articles_physics/curved-spacetime-kms-and-modular-flow.html">Curved-Spacetime KMS and Modular Flow</a></p>
+<p><a href="../articles_physics/the-unruh-effect-in-biquaternionic-form.html">The Unruh Effect in Biquaternionic Form</a></p>
+<p><a href="../articles_physics/the-bisognano-wichmann-theorem-under-the-biquaternion-framework.html">The Bisognano–Wichmann Theorem under the Biquaternion Framework</a></p>
+<p><a href="../articles_physics/the-modular-hamiltonian-and-the-first-law-of-entanglement-in-biquaternionic-form.html">The Modular Hamiltonian and the First Law of Entanglement in Biquaternionic Form</a></p>
+<h3 id="cosmology">Cosmology</h3>
+<p><a href="../articles_physics/cosmology-in-the-biquaternion-framework-the-carried-metric-and-the-missing-source.html">Cosmology in the Biquaternion Framework: The Carried Metric and the Missing Source</a></p>
+<p><a href="../articles_physics/flrw-in-the-frame-route.html">FLRW in the Frame Route</a></p>
+<h3 id="external-constructions">External Constructions</h3>
+<p><a href="../articles_physics/an-external-construction-of-space-from-quaternionic-spinors.html">An External Construction of Space from Quaternionic Spinors</a></p>
+<p><a href="../articles_physics/the-biquaternion-basis-of-a-unified-field-fibre-bundle.html">The Biquaternion Basis of a Unified-Field Fibre Bundle</a></p>
+<h3 id="null-congruences-and-the-fields-they-generate">Null Congruences and the Fields They Generate</h3>
+<p><a href="../articles_physics/the-null-congruences-generated-by-a-complex-eikonal-and-the-fields-they-carry.html">The Null Congruences Generated by a Complex Eikonal, and the Fields They Carry</a></p>
+<p><a href="../articles_physics/the-algebrodynamical-programme-nonlinear-cauchy-riemann-conditions-self-quantized-charge-and-induced-causal-geometry.html">The Algebrodynamical Programme: Nonlinear Cauchy–Riemann Conditions, Self-Quantized Charge, and Induced Causal Geometry</a></p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

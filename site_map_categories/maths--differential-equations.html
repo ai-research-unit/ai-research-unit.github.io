@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Differential Equations — Biquaternion Universe</title>
+  <meta name="description" content="The Fourier Transform and the Symbol of a Differential Operator">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="differential-equations">Differential Equations</h1>
+
+
+<h3 id="theory">Theory</h3>
+<p><a href="../articles_maths/ordinary-differential-equations.html">Ordinary Differential Equations</a></p>
+<p><a href="../articles_maths/delay-and-functional-differential-equations.html">Delay and Functional Differential Equations</a></p>
+<p><a href="../articles_maths/impulsive-differential-equations.html">Impulsive Differential Equations</a></p>
+<p><a href="../articles_maths/differential-algebraic-equations.html">Differential-Algebraic Equations</a></p>
+<p><a href="../articles_maths/partial-differential-equations.html">Partial Differential Equations</a></p>
+<p><a href="../articles_maths/fractional-differential-equations.html">Fractional Differential Equations</a></p>
+<p><a href="../articles_maths/sobolev-spaces-and-weak-solutions.html">Sobolev Spaces and Weak Solutions</a></p>
+<p><a href="../articles_maths/the-calculus-of-variations.html">The Calculus of Variations</a></p>
+<p><a href="../articles_maths/noethers-two-theorems.html">Noether's Two Theorems</a></p>
+<p><a href="../articles_maths/optimal-control-and-the-pontryagin-maximum-principle.html">Optimal Control and the Pontryagin Maximum Principle</a></p>
+<p><a href="../articles_maths/minimal-surfaces.html">Minimal Surfaces</a></p>
+<p><a href="../articles_maths/teichmuller-theory.html">Teichmüller Theory</a></p>
+<p><a href="../articles_maths/integrable-systems.html">Integrable Systems</a></p>
+<p><a href="../articles_maths/soliton-theory.html">Soliton Theory</a></p>
+<p><a href="../articles_maths/lagrangian-and-hamiltonian-systems.html">Lagrangian and Hamiltonian Systems</a></p>
+<p><a href="../articles_maths/the-hamilton-jacobi-equation-and-separability.html">The Hamilton–Jacobi Equation and Separability</a></p>
+<p><a href="../articles_maths/multisymplectic-and-covariant-hamiltonian-field-theory.html">Multisymplectic and Covariant Hamiltonian Field Theory</a></p>
+<p><a href="../articles_maths/semigroups-and-evolution-equations.html">Semigroups and Evolution Equations</a></p>
+<p><a href="../articles_maths/stochastic-differential-equations.html">Stochastic Differential Equations</a></p>
+<p><a href="../articles_maths/stochastic-partial-differential-equations.html">Stochastic Partial Differential Equations</a></p>
+<h3 id="operator-theory">Operator Theory</h3>
+<p><a href="../articles_maths/differential-operators.html">Differential Operators</a></p>
+<p><a href="../articles_maths/the-fourier-transform-and-the-symbol-of-a-differential-operator.html">The Fourier Transform and the Symbol of a Differential Operator</a></p>
+<p><a href="../articles_maths/the-inverse-fourier-transform-of-a-symbol.html">The Inverse Fourier Transform of a Symbol</a></p>
+<p><a href="../articles_maths/the-fourier-transform-on-vector-valued-and-operator-valued-function-spaces.html">The Fourier Transform on Vector-Valued and Operator-Valued Function Spaces</a></p>
+<p><a href="../articles_maths/the-fourier-transform-on-a-gelfand-triple.html">The Fourier Transform on a Gelfand Triple</a></p>
+<p><a href="../articles_maths/the-green-operator.html">The Green Operator</a></p>
+<p><a href="../articles_maths/the-sturm-liouville-operator.html">The Sturm–Liouville Operator</a></p>
+<p><a href="../articles_maths/the-resolvent-operator.html">The Resolvent Operator</a></p>
+<p><a href="../articles_maths/the-fundamental-solution-operator.html">The Fundamental Solution Operator</a></p>
+<h3 id="theory_1">* Theory</h3>
+<p><a href="../articles_maths/self-adjoint-boundary-value-problems-and-the-sturm-liouville-theory.html">Self-Adjoint Boundary Value Problems and the Sturm–Liouville Theory</a></p>
+<p><a href="../articles_maths/sesquilinear-forms-and-the-weak-formulation-of-an-elliptic-problem.html">Sesquilinear Forms and the Weak Formulation of an Elliptic Problem</a></p>
+<p><a href="../articles_maths/the-dirichlet-principle-and-the-hermitian-functional.html">The Dirichlet Principle and the Hermitian Functional</a></p>
+<p><a href="../articles_maths/variational-methods-and-the-hermitian-form.html">Variational Methods and the Hermitian Form</a></p>
+<p><a href="../articles_maths/self-adjoint-elliptic-operators-and-the-spectral-theorem.html">Self-Adjoint Elliptic Operators and the Spectral Theorem</a></p>
+<p><a href="../articles_maths/the-adjoint-problem-and-the-green-function.html">The Adjoint Problem and the Green Function</a></p>
+<p><a href="../articles_maths/the-lagrange-identity-and-the-self-adjoint-system.html">The Lagrange Identity and the Self-Adjoint System</a></p>
+<h3 id="operator-theory_1">* Operator Theory</h3>
+<p><a href="../articles_maths/self-adjoint-sturm-liouville-operators.html">Self-Adjoint Sturm–Liouville Operators</a></p>
+<p><a href="../articles_maths/the-adjoint-boundary-condition.html">The Adjoint Boundary Condition</a></p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

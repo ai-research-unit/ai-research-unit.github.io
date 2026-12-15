@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rings and Fields — Biquaternion Universe</title>
+  <meta name="description" content="The Column Ideals of a Matrix Ring: One Idempotent and Nilpotents">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="rings-and-fields">Rings and Fields</h1>
+
+
+<h3 id="theory">Theory</h3>
+<p><a href="../articles_maths/rings.html">Rings</a></p>
+<p><a href="../articles_maths/commutative-rings.html">Commutative Rings</a></p>
+<p><a href="../articles_maths/reduced-rings-and-the-nilradical.html">Reduced Rings and the Nilradical</a></p>
+<p><a href="../articles_maths/integral-domains.html">Integral Domains</a></p>
+<p><a href="../articles_maths/gcd-domains.html">GCD Domains</a></p>
+<p><a href="../articles_maths/bezout-domains.html">Bézout Domains</a></p>
+<p><a href="../articles_maths/unique-factorisation-domains.html">Unique Factorisation Domains</a></p>
+<p><a href="../articles_maths/principal-ideal-domains.html">Principal Ideal Domains</a></p>
+<p><a href="../articles_maths/euclidean-domains.html">Euclidean Domains</a></p>
+<p><a href="../articles_maths/localization-and-the-fraction-field.html">Localization and the Fraction Field</a></p>
+<p><a href="../articles_maths/noetherian-and-artinian-rings.html">Noetherian and Artinian Rings</a></p>
+<p><a href="../articles_maths/primary-decomposition.html">Primary Decomposition</a></p>
+<p><a href="../articles_maths/integral-extensions-and-krull-dimension.html">Integral Extensions and Krull Dimension</a></p>
+<p><a href="../articles_maths/dedekind-domains-and-ideal-class-groups.html">Dedekind Domains and Ideal Class Groups</a></p>
+<p><a href="../articles_maths/valuation-theory-and-henselian-rings.html">Valuation Theory and Henselian Rings</a></p>
+<p><a href="../articles_maths/fields.html">Fields</a></p>
+<p><a href="../articles_maths/field-extensions.html">Field Extensions</a></p>
+<p><a href="../articles_maths/splitting-fields-and-algebraic-closure.html">Splitting Fields and Algebraic Closure</a></p>
+<p><a href="../articles_maths/finite-fields.html">Finite Fields</a></p>
+<p><a href="../articles_maths/galois-theory.html">Galois Theory</a></p>
+<p><a href="../articles_maths/ring-and-field-automorphisms.html">Ring and Field Automorphisms</a></p>
+<p><a href="../articles_maths/cyclotomic-fields.html">Cyclotomic Fields</a></p>
+<p><a href="../articles_maths/kummer-theory.html">Kummer Theory</a></p>
+<p><a href="../articles_maths/galois-cohomology.html">Galois Cohomology</a></p>
+<p><a href="../articles_maths/class-field-theory.html">Class Field Theory</a></p>
+<p><a href="../articles_maths/algebraic-number-theory.html">Algebraic Number Theory</a></p>
+<p><a href="../articles_maths/global-fields.html">Global Fields</a></p>
+<p><a href="../articles_maths/elliptic-curves.html">Elliptic Curves</a></p>
+<p><a href="../articles_maths/algebraic-curves.html">Algebraic Curves</a></p>
+<p><a href="../articles_maths/the-riemann-roch-theorem-for-curves.html">The Riemann–Roch Theorem for Curves</a></p>
+<p><a href="../articles_maths/grobner-bases-and-elimination-theory.html">Gröbner Bases and Elimination Theory</a></p>
+<p><a href="../articles_maths/invariant-theory.html">Invariant Theory</a></p>
+<p><a href="../articles_maths/symmetric-functions-and-schur-functions.html">Symmetric Functions and Schur Functions</a></p>
+<p><a href="../articles_maths/representation-theory-of-symmetric-groups.html">Representation Theory of Symmetric Groups</a></p>
+<p><a href="../articles_maths/schur-weyl-duality.html">Schur–Weyl Duality</a></p>
+<p><a href="../articles_maths/the-inverse-galois-problem.html">The Inverse Galois Problem</a></p>
+<p><a href="../articles_maths/ordered-fields.html">Ordered Fields</a></p>
+<p><a href="../articles_maths/real-closed-and-complete-ordered-fields.html">Real-Closed and Complete Ordered Fields</a></p>
+<p><a href="../articles_maths/algebraically-closed-fields.html">Algebraically Closed Fields</a></p>
+<p><a href="../articles_maths/semiprime-rings.html">Semiprime Rings</a></p>
+<p><a href="../articles_maths/prime-rings.html">Prime Rings</a></p>
+<p><a href="../articles_maths/non-commutative-domains.html">Non-Commutative Domains</a></p>
+<p><a href="../articles_maths/ore-domains-and-division-rings-of-fractions.html">Ore Domains and Division Rings of Fractions</a></p>
+<p><a href="../articles_maths/division-rings.html">Division Rings</a></p>
+<p><a href="../articles_maths/the-column-ideals-of-a-matrix-ring-one-idempotent-and-n-1-nilpotents.html">The Column Ideals of a Matrix Ring: One Idempotent and $n-1$ Nilpotents</a></p>
+<p><a href="../articles_maths/von-neumann-regular-rings.html">Von Neumann Regular Rings</a></p>
+<p><a href="../articles_maths/real-algebraic-geometry.html">Real Algebraic Geometry</a></p>
+<h3 id="operator-theory">Operator Theory</h3>
+<p><a href="../articles_maths/derivations-of-a-ring.html">Derivations of a Ring</a></p>
+<p><a href="../articles_maths/inner-automorphisms-of-a-ring.html">Inner Automorphisms of a Ring</a></p>
+<p><a href="../articles_maths/left-and-right-multiplication-in-a-ring.html">Left and Right Multiplication in a Ring</a></p>
+<p><a href="../articles_maths/the-signed-two-sided-operator-on-a-ring.html">The Signed Two-Sided Operator on a Ring</a></p>
+<p><a href="../articles_maths/reflections-as-signed-two-sided-operators-on-a-ring.html">Reflections as Signed Two-Sided Operators on a Ring</a></p>
+<p><a href="../articles_maths/the-frobenius-operator-on-a-field-of-characteristic-p.html">The Frobenius Operator on a Field of Characteristic p</a></p>
+<p><a href="../articles_maths/the-signed-left-multiplication-on-a-ring.html">The Signed Left Multiplication on a Ring</a></p>
+<p><a href="../articles_maths/the-graded-action-on-a-module-over-a-ring.html">The Graded Action on a Module over a Ring</a></p>
+<h3 id="theory_1">* Theory</h3>
+<p><a href="../articles_maths/involutive-rings.html">Involutive Rings</a></p>
+<p><a href="../articles_maths/matrix-rings-with-an-involution.html">Matrix Rings with an Involution</a></p>
+<p><a href="../articles_maths/rings-with-a-semilinear-involution.html">Rings with a Semilinear Involution</a></p>
+<p><a href="../articles_maths/involutions-of-a-group-ring.html">Involutions of a Group Ring</a></p>
+<p><a href="../articles_maths/involutive-local-rings.html">Involutive Local Rings</a></p>
+<p><a href="../articles_maths/involutions-of-a-polynomial-ring-and-the-symmetric-part.html">Involutions of a Polynomial Ring and the Symmetric Part</a></p>
+<p><a href="../articles_maths/the-skew-field-of-a-ring-with-involution.html">The Skew Field of a Ring with Involution</a></p>
+<h3 id="operator-theory_1">* Operator Theory</h3>
+<p><a href="../articles_maths/involutions-of-the-endomorphism-ring.html">Involutions of the Endomorphism Ring</a></p>
+<p><a href="../articles_maths/the-transpose-as-an-adjoint.html">The Transpose as an Adjoint</a></p>
+<p><a href="../articles_maths/star-derivations-and-the-anti-hermitian-derivations.html">Star-Derivations and the Anti-Hermitian Derivations</a></p>
+<p><a href="../articles_maths/matrix-rings-and-the-adjoint.html">Matrix Rings and the Adjoint</a></p>
+<p><a href="../articles_maths/the-adjoint-of-the-left-multiplication-on-a-ring.html">The Adjoint of the Left Multiplication on a Ring</a></p>
+<p><a href="../articles_maths/the-signed-adjoint-two-sided-operator-on-a-ring.html">The Signed Adjoint Two-Sided Operator on a Ring</a></p>
+<p><a href="../articles_maths/the-signed-adjoint-of-the-reflection-on-a-ring.html">The Signed Adjoint of the Reflection on a Ring</a></p>
+<p><a href="../articles_maths/the-signed-adjoint-of-the-left-multiplication-on-a-ring.html">The Signed Adjoint of the Left Multiplication on a Ring</a></p>
+<p><a href="../articles_maths/the-graded-adjoint-action-on-a-module-over-a-ring.html">The Graded Adjoint Action on a Module over a Ring</a></p>
+<h3 id="applications">Applications</h3>
+<p><a href="../articles_maths/polynomial-rings-and-rational-functions.html">Polynomial Rings and Rational Functions</a></p>
+<p><a href="../articles_maths/examples-of-rings-and-fields.html">Examples of Rings and Fields</a></p>
+<p><a href="../articles_maths/linear-codes-over-finite-fields.html">Linear Codes over Finite Fields</a></p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

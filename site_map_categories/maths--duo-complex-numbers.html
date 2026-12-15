@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Duo-Complex Numbers — Biquaternion Universe</title>
+  <meta name="description" content="The Three Forms on the Square: Nine Pairings, Two Invariants, and the Multi-Qubit Concurrence">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="duo-complex-numbers">Duo-Complex Numbers</h1>
+
+
+<h3 id="algebra">Algebra</h3>
+<h4 id="the-space-and-its-structures">The Space and Its Structures</h4>
+<p><a href="../articles_maths/duo-complex-numbers.html">Duo-Complex Numbers</a></p>
+<p><a href="../articles_maths/the-realification-of-c2.html">The Realification of $\mathbb{C}^2$</a></p>
+<p><a href="../articles_maths/the-three-canonical-forms-on-c2.html">The Three Canonical Forms on $\mathbb{C}^2$</a></p>
+<p><a href="../articles_maths/the-subspaces-of-c2.html">The Subspaces of $\mathbb{C}^2$</a></p>
+<h4 id="linear-maps-and-the-endomorphism-algebra">Linear Maps and the Endomorphism Algebra</h4>
+<p><a href="../articles_maths/the-endomorphisms-of-c2.html">The Endomorphisms of $\mathbb{C}^2$</a></p>
+<p><a href="../articles_maths/the-singular-value-decomposition-of-the-operators-on-c2.html">The Singular Value Decomposition of the Operators on $\mathbb{C}^2$</a></p>
+<p><a href="../articles_maths/the-tensor-square-of-c2.html">The Tensor Square of $\mathbb{C}^2$</a></p>
+<p><a href="../articles_maths/the-three-forms-on-the-square-of-two-qubits.html">The Three Forms on the Square: Nine Pairings, Two Invariants, and the Multi-Qubit Concurrence</a></p>
+<h4 id="matrix-representations">Matrix Representations</h4>
+<p><a href="../articles_maths/m2c-defining-representation.html">$M_2(\mathbb{C})$ Defining Representation</a></p>
+<p><a href="../articles_maths/m2c-defining-representation-products-forms-norms.html">$M_2(\mathbb{C})$ Defining Representation : Products, Forms and Norms</a></p>
+<p><a href="../articles_maths/m2c-defining-representation-operators.html">$M_2(\mathbb{C})$ Defining Representation : Operators</a></p>
+<h3 id="topology">Topology</h3>
+<p><a href="../articles_maths/the-topology-of-c2.html">The Topology of $\mathbb{C}^2$</a></p>
+<p><a href="../articles_maths/the-compactifications-of-c2.html">The Compactifications of $\mathbb{C}^2$</a></p>
+<p><a href="../articles_maths/the-unit-sphere-and-the-hopf-fibration.html">The Unit Sphere and the Hopf Fibration</a></p>
+<h3 id="analysis">Analysis</h3>
+<p><a href="../articles_maths/analysis-on-c2.html">Analysis on $\mathbb{C}^2$</a></p>
+<p><a href="../articles_maths/the-ball-and-the-bicylinder-in-c2.html">The Ball and the Bicylinder in $\mathbb{C}^2$</a></p>
+<p><a href="../articles_maths/the-dbar-problem-and-the-bochner-martinelli-integral-on-c2.html">The $\bar\partial$-Problem and the Bochner–Martinelli Integral on $\mathbb{C}^2$</a></p>
+<p><a href="../articles_maths/harmonic-analysis-on-c2.html">Harmonic Analysis on $\mathbb{C}^2$</a></p>
+<h3 id="geometry">Geometry</h3>
+<p><a href="../articles_maths/the-flat-kahler-structure-of-c2.html">The Flat Kähler Structure of $\mathbb{C}^2$</a></p>
+<p><a href="../articles_maths/the-isotropic-cone-of-the-bilinear-form-on-c2.html">The Isotropic Cone of the Bilinear Form on $\mathbb{C}^2$</a></p>
+<p><a href="../articles_maths/the-classical-groups-of-c2.html">The Classical Groups of $\mathbb{C}^2$</a></p>
+<p><a href="../articles_maths/the-affine-and-polynomial-automorphisms-of-c2.html">The Affine and Polynomial Automorphisms of $\mathbb{C}^2$</a></p>
+<h3 id="fractal-geometry">Fractal Geometry</h3>
+<p><a href="../articles_maths/the-henon-maps.html">The Hénon Maps</a></p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

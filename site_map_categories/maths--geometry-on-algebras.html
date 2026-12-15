@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Geometry on Algebras — Biquaternion Universe</title>
+  <meta name="description" content="The Left and Right Multiplication Operators on a Clifford Algebra">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="geometry-on-algebras">Geometry on Algebras</h1>
+
+
+<h3 id="theory">Theory</h3>
+<p><a href="../articles_maths/quaternionic-geometry.html">Quaternionic Geometry</a></p>
+<p><a href="../articles_maths/hyperkahler-geometry.html">Hyperkähler Geometry</a></p>
+<p><a href="../articles_maths/g2-and-spin7-manifolds.html">G2 and Spin(7) Manifolds</a></p>
+<p><a href="../articles_maths/spin-geometry.html">Spin Geometry</a></p>
+<p><a href="../articles_maths/supergeometry.html">Supergeometry</a></p>
+<p><a href="../articles_maths/the-conformal-model-of-euclidean-space.html">The Conformal Model of Euclidean Space</a></p>
+<p><a href="../articles_maths/projective-geometry.html">Projective Geometry</a></p>
+<p><a href="../articles_maths/projective-geometric-algebra-and-dual-quaternions.html">Projective Geometric Algebra and Dual Quaternions</a></p>
+<p><a href="../articles_maths/curves-and-surfaces-in-the-biquaternion-moving-frame.html">Curves and Surfaces in the Biquaternion Moving Frame</a></p>
+<h3 id="operator-theory">Operator Theory</h3>
+<p><a href="../articles_maths/the-spinor-operator.html">The Spinor Operator</a></p>
+<p><a href="../articles_maths/the-twistor-operator.html">The Twistor Operator</a></p>
+<p><a href="../articles_maths/the-clifford-multiplication-operator.html">The Clifford Multiplication Operator</a></p>
+<p><a href="../articles_maths/the-codifferential-on-a-spinor-bundle.html">The Codifferential on a Spinor Bundle</a></p>
+<p><a href="../articles_maths/the-penrose-operator.html">The Penrose Operator</a></p>
+<p><a href="../articles_maths/the-left-and-right-multiplication-operators-on-a-clifford-algebra.html">The Left and Right Multiplication Operators on a Clifford Algebra</a></p>
+<p><a href="../articles_maths/the-signed-two-sided-operator-on-a-clifford-algebra.html">The Signed Two-Sided Operator on a Clifford Algebra</a></p>
+<p><a href="../articles_maths/reflections-as-signed-two-sided-operators-on-a-clifford-algebra.html">Reflections as Signed Two-Sided Operators on a Clifford Algebra</a></p>
+<p><a href="../articles_maths/the-signed-left-multiplication-on-a-clifford-algebra.html">The Signed Left Multiplication on a Clifford Algebra</a></p>
+<p><a href="../articles_maths/the-graded-action-on-a-module-over-a-clifford-algebra.html">The Graded Action on a Module over a Clifford Algebra</a></p>
+<h3 id="theory_1">* Theory</h3>
+<p><a href="../articles_maths/twistor-spaces-and-the-hermitian-structure-of-a-conformal-manifold.html">Twistor Spaces and the Hermitian Structure of a Conformal Manifold</a></p>
+<p><a href="../articles_maths/hermitian-spin-geometry-and-the-twistor-correspondence.html">Hermitian Spin Geometry and the Twistor Correspondence</a></p>
+<p><a href="../articles_maths/quaternionic-geometry-and-the-conjugate-structure.html">Quaternionic Geometry and the Conjugate Structure</a></p>
+<p><a href="../articles_maths/hyperkahler-manifolds-and-the-twistor-space.html">Hyperkähler Manifolds and the Twistor Space</a></p>
+<p><a href="../articles_maths/hermitian-clifford-structures.html">Hermitian Clifford Structures</a></p>
+<h3 id="operator-theory_1">* Operator Theory</h3>
+<p><a href="../articles_maths/the-adjoint-of-the-clifford-multiplication.html">The Adjoint of the Clifford Multiplication</a></p>
+<p><a href="../articles_maths/involutions-of-the-twistor-operator.html">Involutions of the Twistor Operator</a></p>
+<p><a href="../articles_maths/the-adjoint-of-the-twistor-operator.html">The Adjoint of the Twistor Operator</a></p>
+<p><a href="../articles_maths/the-adjoint-of-the-left-multiplication-on-a-clifford-algebra.html">The Adjoint of the Left Multiplication on a Clifford Algebra</a></p>
+<p><a href="../articles_maths/the-signed-adjoint-two-sided-operator-on-a-clifford-algebra.html">The Signed Adjoint Two-Sided Operator on a Clifford Algebra</a></p>
+<p><a href="../articles_maths/the-signed-adjoint-of-the-reflection-on-a-clifford-algebra.html">The Signed Adjoint of the Reflection on a Clifford Algebra</a></p>
+<p><a href="../articles_maths/the-signed-adjoint-of-the-left-multiplication-on-a-clifford-algebra.html">The Signed Adjoint of the Left Multiplication on a Clifford Algebra</a></p>
+<p><a href="../articles_maths/the-graded-adjoint-action-on-a-module-over-a-clifford-algebra.html">The Graded Adjoint Action on a Module over a Clifford Algebra</a></p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
