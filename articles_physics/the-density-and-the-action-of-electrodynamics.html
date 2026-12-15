@@ -89,14 +89,14 @@ continued.</p>
 \mathcal L_{\mathrm{em}}
 =-\tfrac14 F_{\mu\nu}F_{\mu\nu}
 +\sum_{f\in\mathrm{ch}}-\sum_{\mu}\bar{\tilde{Ξ}}_f\,\vec e_{\mu}\,(\partial_{\mu}\tilde{Ξ}_f)\,\vec e_{\mathrm{spt}(\mu)}
--2\pi ϙ\sum_{f\in\mathrm{ch}}\left(i\bar{\tilde{Ξ}}_f\,\vec e_{\mu}\,A_\mu Q_f\tilde{Ξ}_f\,\vec e_{\mathrm{spt}(\mu)}\right)
+-2\pi e\sum_{f\in\mathrm{ch}}\left(i\bar{\tilde{Ξ}}_f\,\vec e_{\mu}\,A_\mu Q_f\tilde{Ξ}_f\,\vec e_{\mathrm{spt}(\mu)}\right)
 -\sum_{f\in\mathrm{ch}}m_f\bar{\tilde{Ξ}}_f\tilde{Ξ}_f
 +\mathcal L_{\mathrm{scalar}}\;,\qquad
 \mathcal L_{\mathrm{scalar}}=(D_\mu\Xi)^{\natural}(D_\mu\Xi)-m_0^{2}\Xi^{\natural}\Xi
 -\tfrac{\varpi_{\mathrm{cpl}}}{4}\bigl(\mathrm{Sc}(\Xi^{\natural}\Xi)\bigr)^{2}
 \;}
 $$</p>
-<p>with $D_\mu=\partial_\mu+2\pi iϙA_\mu$.</p>
+<p>with $D_\mu=\partial_\mu+2\pi ieA_\mu$.</p>
 <p><strong>What it does not do.</strong> It does not vary the density and it does not fix a gauge. The field-equation slot varies, and
 the gauge slot fixes. This article states the object those two slots act on.</p>
 <h2 id="the-density">The Density</h2>
@@ -183,7 +183,7 @@ most useful single object, because most confusions about the category come from 
 <td>nine numbers, one per charged species</td>
 </tr>
 <tr>
-<td>$ϙ$</td>
+<td>$e$</td>
 <td>measured</td>
 <td>parameter</td>
 <td>one number; primitive in this category, derived in the display</td>
@@ -222,7 +222,7 @@ $$</p>
 <p>so $a=1$ is exactly the statement that the field's energy is $\tfrac12(\vec E^{2}+\vec B^{2})$ with no leftover factor.</p>
 <p><strong>The rescaling that moves $a$.</strong> Send $A_{\imath}\mapsto\lambda A_{\imath}$. Then $F\mapsto\lambda F$ and the curvature
 term becomes $-\tfrac{a\lambda^{2}}{4}F^{2}$; to restore $a=1$ one sends $a\mapsto a/\lambda^{2}$. But the covariant
-derivative contains $\kappa A_{\imath}$ with $\kappa=2\piϙ$, and $A_{\imath}$ appearing only in that product means the
+derivative contains $\kappa A_{\imath}$ with $\kappa=2\pi e$, and $A_{\imath}$ appearing only in that product means the
 same rescaling sends $\kappa\mapsto\kappa/\lambda$. So</p>
 <p>$$
 A_{\imath}\mapsto\lambda A_{\imath},\qquad
@@ -277,37 +277,37 @@ the total derivatives live.</p>
 <p>Replace the phase of the field by a local one, $\tilde{Ξ}_f\mapsto e^{2\pi iQ_f\Lambda}\tilde{Ξ}_f$. The kinetic term shifts
 by a term in $\partial_\mu\Lambda$, and the shift is cancelled exactly by</p>
 <p>$$
-A_\mu\longmapsto A_\mu-\frac{1}{2\pi ϙ}\partial_\mu\Lambda ,
+A_\mu\longmapsto A_\mu-\frac{1}{2\pi e}\partial_\mu\Lambda ,
 $$</p>
-<p>because the derivative $\partial_\mu+2\pi iϙA_\mu$ acting on the rotated field reproduces the rotation of
+<p>because the derivative $\partial_\mu+2\pi ieA_\mu$ acting on the rotated field reproduces the rotation of
 the unrotated derivative. No other placement works: a coupling outside the derivative leaves a term in
 $\partial_\mu\Lambda$ that no shift of $A_\mu$ absorbs, and a coupling with a different power of $A_\mu$ leaves a
-mismatch at order $ϙ^{2}$.</p>
+mismatch at order $e^{2}$.</p>
 <p><strong>The theorem, in one line.</strong> Minimal coupling is the unique local coupling of a Dirac field to an abelian connection,
 and the constant it introduces is the charge that appears in the shift of the connection. The derivation is
 <a href="the-minimal-coupling-in-biquaternionic-form.html">The Minimal Coupling of the Biquaternion Dirac Field</a>'s,
 and it is repeated here only to fix the sign convention: this article uses
-$A\mapsto A-\frac{1}{2\pi ϙ}\partial\Lambda$ with $D=\partial+2\pi iϙA$, and the pair is kept together.</p>
+$A\mapsto A-\frac{1}{2\pi e}\partial\Lambda$ with $D=\partial+2\pi ieA$, and the pair is kept together.</p>
 <h2 id="the-one-charge">The One Charge</h2>
-<p>The same $ϙ$ appears three times.</p>
-<p><strong>In the derivative.</strong> $D_\mu=\partial_\mu+2\pi iϙA_\mu$ fixes the coupling of the field to the connection.</p>
+<p>The same $e$ appears three times.</p>
+<p><strong>In the derivative.</strong> $D_\mu=\partial_\mu+2\pi ieA_\mu$ fixes the coupling of the field to the connection.</p>
 <p><strong>In the current.</strong> Varying the density with respect to $A_\mu$,</p>
 <p>$$
 J_\mu=-\frac{\partial\mathcal L_{\mathrm{em}}}{\partial A_\mu}
-=2\pi ϙ\sum_{f\in\mathrm{ch}}\left(i\bar{\tilde{Ξ}}_f\,\vec e_{\mu}\,Q_f\,\tilde{Ξ}_f\,\vec e_{\mathrm{spt}(\mu)}\right)
+=2\pi e\sum_{f\in\mathrm{ch}}\left(i\bar{\tilde{Ξ}}_f\,\vec e_{\mu}\,Q_f\,\tilde{Ξ}_f\,\vec e_{\mathrm{spt}(\mu)}\right)
 +\text{the scalar's two-derivative piece},
 $$</p>
 <p>and in the units where the action is measured in units of $1/(2\pi)$ the prefactor is one and $J_\mu$ takes the form
-$ϙ\sum_f\left(i\bar{\tilde{Ξ}}_f\,\vec e_{\mu}\,Q_f\,\tilde{Ξ}_f\,\vec e_{\mathrm{spt}(\mu)}\right)$ that the rest of the category prints.</p>
-<p><strong>In the vertex.</strong> Expanding the derivative gives $-2\pi ϙi\bar{\tilde{Ξ}}_f\,\vec e_{\mu}\,A_\mu Q_f\tilde{Ξ}_f\,\vec e_{\mathrm{spt}(\mu)}$, whose
+$e\sum_f\left(i\bar{\tilde{Ξ}}_f\,\vec e_{\mu}\,Q_f\,\tilde{Ξ}_f\,\vec e_{\mathrm{spt}(\mu)}\right)$ that the rest of the category prints.</p>
+<p><strong>In the vertex.</strong> Expanding the derivative gives $-2\pi ei\bar{\tilde{Ξ}}_f\,\vec e_{\mu}\,A_\mu Q_f\tilde{Ξ}_f\,\vec e_{\mathrm{spt}(\mu)}$, whose
 coefficient is the same number.</p>
 <p><strong>Why the three are one.</strong> The equality is the Ward identity at tree level, and the identity is exact in the abelian
 sector. It is what makes the charge universal: a particle's coupling to the field, its contribution to the source and
 its response to the potential are one number and not three. <a href="the-vector-ward-identity-and-why-the-charge-is-not-renormalised.html">The Vector Ward Identity</a>
 carries the quantum statement.</p>
 <p><strong>The value.</strong> In the Standard Model $e=g g_{\mathrm Y}/\sqrt{g^{2}+g_{\mathrm Y}^{2}}$, so the charge is derived from
-two couplings. The projection promotes it to primitive: in this category $ϙ$ is the one coupling and its value is
-the measurement's. For the electron $ϙ=-e$ with $e^{2}=\alpha$, and the sign is the content's, not the
+two couplings. The projection promotes it to primitive: in this category $e$ is the one coupling and its value is
+the measurement's. For the electron $Q=-1$, with $e^{2}=\alpha_u=1/861.023$, and the sign is the content's, not the
 algebra's.</p>
 <h2 id="the-current-and-the-stress">The Current and the Stress</h2>
 <p><strong>The current is conserved identically.</strong> Varying the density under a local phase gives
@@ -333,9 +333,9 @@ states the complementarity: the two layers are not nested, and the crossing is a
 <h2 id="checks">Checks</h2>
 <ol>
 <li>The Maxwell coefficient. $-\tfrac14$, with the energy $\tfrac12(\vec E^2+\vec B^2)$ positive.</li>
-<li>The vertex. $-2\pi ϙ$, from expanding the one derivative.</li>
+<li>The vertex. $-2\pi e$, from expanding the one derivative.</li>
 <li>The three appearances. Derivative, current, vertex, one symbol.</li>
-<li>The covariant derivative. $\partial_\mu+2\pi iϙA_\mu$ covariant under the stated shift.</li>
+<li>The covariant derivative. $\partial_\mu+2\pi ieA_\mu$ covariant under the stated shift.</li>
 <li>The action. Four-volume integral; $\theta=2\pi S$ dimensionless.</li>
 <li>The measure. The material frame's time is a length.</li>
 <li>The current. Conserved identically; the Maxwell source is the same object.</li>
@@ -350,7 +350,7 @@ states the complementarity: the two layers are not nested, and the crossing is a
 <h2 id="summary">Summary</h2>
 <p>The density is Maxwell plus Dirac plus the optional scalar, with one charge in the derivative, the current and the
 vertex. The action is its four-volume integral, and it is the object varied, exponentiated and continued.</p>
-<p>Minimal coupling is forced by the local phase and fixes the placement; the value of $ϙ$ is the measurement's. The
+<p>Minimal coupling is forced by the local phase and fixes the placement; the value of $e$ is the measurement's. The
 current is conserved identically and is the Maxwell source. The stress is the sum of three positive terms, the
 Maxwell one traceless.</p>
 <p>The free layer is the same density with the vertex deleted. The category differs from it by one number, and the
@@ -373,16 +373,16 @@ number is the whole of the interaction.</p>
 <td>the action, the four-volume integral of the density</td>
 </tr>
 <tr>
-<td>$ϙ$</td>
-<td>the one charge; $ϙ=-e$ for the electron</td>
+<td>$e$</td>
+<td>the one charge; the electron is $Q=-1$</td>
 </tr>
 <tr>
 <td>$D_\mu$</td>
-<td>$\partial_\mu+2\pi iϙA_\mu$</td>
+<td>$\partial_\mu+2\pi ieA_\mu$</td>
 </tr>
 <tr>
 <td>$Q_f$</td>
-<td>the charge of species $f$ in units of $ϙ$</td>
+<td>the charge of species $f$ in units of the elementary charge $e$</td>
 </tr>
 <tr>
 <td>$J_\mu$</td>
@@ -394,7 +394,7 @@ number is the whole of the interaction.</p>
 </tr>
 <tr>
 <td>$\kappa$</td>
-<td>$2\piϙ$, the coupling in the derivative</td>
+<td>$2\pi e$, the coupling in the derivative</td>
 </tr>
 <tr>
 <td>$\theta$</td>

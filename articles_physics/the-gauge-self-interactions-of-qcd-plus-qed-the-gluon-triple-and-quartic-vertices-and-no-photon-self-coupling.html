@@ -82,11 +82,11 @@
 <h2 id="the-curvature-square-expanded">The Curvature Square Expanded</h2>
 <p>Write the colour curvature as two pieces,
 $$
-G_{a,\mu\nu}=G^{a(1)}_{\mu\nu}+G^{a(2)}_{\mu\nu},
+G_{a,\mu\nu}=G_{a,\mu\nu}^{(1)}+G_{a,\mu\nu}^{(2)},
 \qquad
-G^{a(1)}_{\mu\nu}=\partial_\mu G_{a,\nu}-\partial_\nu G_{a,\mu},
+G_{a,\mu\nu}^{(1)}=\partial_\mu G_{a,\nu}-\partial_\nu G_{a,\mu},
 \qquad
-G^{a(2)}_{\mu\nu}=g_s f_{abc}G_{b,\mu} G_{c,\nu}.
+G_{a,\mu\nu}^{(2)}=g_s f_{abc}G_{b,\mu} G_{c,\nu}.
 $$
 Then
 $$
@@ -114,7 +114,7 @@ f_{abe}f_{cde}\big(\delta_{\mu\rho}\delta_{\nu\sigma}-\delta_{\mu\sigma}\delta_{
 \Big].
 $$
 It is even in $g_s$. Its colour structures are the three pairings of the four adjoint legs; the two independent colour tensors are linked by the Jacobi identity, which is why the vertex is often written with two structures and a swapped term.</p>
-<p><strong>Why there is no four-photon vertex.</strong> The photon kinetic term is quadratic in $A$ and contains no $A^4$ term. A term like $(A_\mu A_{\mu})^2$ would have dimension four but is not gauge invariant under $A_\mu\mapsto A_\mu+\partial_\mu2\pi\alpha_u$; its gauge variation cannot be cancelled by any other dimension-four term. Hence the classical photon has no self-interaction.</p>
+<p><strong>Why there is no four-photon vertex.</strong> The photon kinetic term is quadratic in $A$ and contains no $A^4$ term. A term like $(A_\mu A_{\mu})^2$ would have dimension four but is not gauge invariant under $A_\mu\mapsto A_\mu+\partial_\mu\Lambda$; its gauge variation cannot be cancelled by any other dimension-four term. Hence the classical photon has no self-interaction.</p>
 <p><strong>Why there is no mixed vertex.</strong> A term $A_\mu G_{a,\nu} G_{b,\rho}$ would require a colour tensor carrying a free adjoint index and an electromagnetic field; gauge invariance of the $\mathrm{U}(1)$ factor requires the colour part to be a singlet, and no adjoint singlet exists. Because the two factors commute and $Q$ is the identity in colour, a single photon cannot couple to two gluons through a dimension-four local term.</p>
 <h2 id="loop-induced-photon-self-interactions-and-the-boundary">Loop-Induced Photon Self-Interactions and the Boundary</h2>
 <p>The absence of a photon self-coupling is a statement about the <strong>dimension-four classical density</strong>. At higher order the photon does self-interact through a closed charged-fermion loop: the Euler–Heisenberg effective Lagrangian contains terms quartic in $F$ with coefficient proportional to $(2\pi\alpha_u)^{2}/m^4$, suppressed by four powers of a fermion mass. This is an effective-theory operator, not a missing term of the dimension-four density. Its structure and coefficient are treated in <a href="the-effective-theory-of-qcd-plus-qed-chiral-perturbation-theory-euler-heisenberg-and-the-matching-at-the-decoupling-scale.html">The Effective Theory of QCD+QED</a>. Likewise, loop-induced mixed photon–gluon couplings exist in the effective theory, suppressed by the scale of the heavy fermions integrated out.</p>

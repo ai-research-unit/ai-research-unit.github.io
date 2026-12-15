@@ -89,24 +89,24 @@ and the category satisfies them at the level of its perturbative expansion.</p>
 \boxed{\;
 k_\mu\Gamma_\mu(p,p-k)=S^{-1}(p)-S^{-1}(p-k);
 \qquad
-\partial_\mu j^{5}_{\mu}=\frac{ϙ^{2}}{16\pi^{2}}F_{\mu\nu}\tilde F_{\mu\nu};
+\partial_\mu j^{5}_{\mu}=\frac{\alpha_u}{2}F_{\mu\nu}\tilde F_{\mu\nu};
 \qquad
-T_{\mu\mu}=\frac{\beta(ϙ)}{2ϙ}F_{\mu\nu}F_{\mu\nu}
+T_{\mu\mu}=\frac{\beta(e)}{2e}F_{\mu\nu}F_{\mu\nu}
 \;}
 $$</p>
 <p><strong>What it does not do.</strong> It does not prove the axioms for the interacting theory, which is an open problem for every
 four-dimensional gauge theory. It states which axiom each construction uses and where the perturbative expansion
 stands.</p>
 <p><strong>Standing.</strong> The conventions are those of <em>Algebra and Element Conventions</em>: the metric is $\delta_{\mu\nu}$ with
-four $+1$, the weight is $(1,-1,-1,-1)$, the charge is $ϙ$ with $ϙ^{2}/(4\pi)=2\pi\alpha_u$ and $\alpha_u^{-1}=861.023$,
-the quantum is $2\pi$, the gauge coupling $2\piϙ$; the vertex below is $iL_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}$.</p>
+four $+1$, the weight is $(1,-1,-1,-1)$, the charge is $e$ with $e^{2}=\alpha_u=1/861.023$ (unrationalized: Coulomb potential $e/r$, force $e_1e_2/r^{2}$) and $\alpha_u^{-1}=861.023$,
+the quantum is $2\pi$, the gauge coupling $2\pie$; the vertex below is $iL_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}$.</p>
 <h2 id="the-ward-identity">The Ward Identity</h2>
 <p>The identity is the local phase's conservation written between two fermion states:</p>
 <p>$$
 k_\mu\Gamma_\mu(p,p-k)=S^{-1}(p)-S^{-1}(p-k).
 $$</p>
 <p>It is exact, it holds at every order, and it is not an anomaly: the right-hand side is the difference of two
-propagators, and the left-hand side is the vertex's divergence. The identity is a statement about the same $ϙ$ in the
+propagators, and the left-hand side is the vertex's divergence. The identity is a statement about the same $e$ in the
 three places the density slot counted.</p>
 <p><strong>The identity between two momenta.</strong> The contraction above is the on-shell special case of the uncontracted
 Ward–Takahashi identity. For a proper vertex with an incoming fermion of momentum $p$ and an outgoing fermion of
@@ -118,8 +118,8 @@ $$</p>
 <p>$$
 i\sum_{\mu}(p'-p)_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}=i\sum_{\mu}p'_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}-i\sum_{\mu}p_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}=\bigl(i\sum_{\mu}p'_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}-m\bigr)-\bigl(i\sum_{\mu}p_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}-m\bigr)=S^{-1}(p')-S^{-1}(p),
 $$</p>
-<p>with no remainder. The check fixes the normalisation: the vertex carries no charge here, since a $ϙ$ in
-$\Gamma_\mu$ would need $ϙ$ on the right as well.</p>
+<p>with no remainder. The check fixes the normalisation: the vertex carries no charge here, since a $e$ in
+$\Gamma_\mu$ would need $e$ on the right as well.</p>
 <p><strong>The momentum transfer.</strong> Put $p'=p-k$, so that $(p'-p)_\mu=-k_\mu$. The identity becomes
 $-k_\mu\Gamma_\mu(p-k,p)=S^{-1}(p-k)-S^{-1}(p)$, which is the boxed form with the labels reversed. The $k$ is the
 photon's momentum, and the longitudinal part is the two propagators' difference across the vertex.</p>
@@ -150,9 +150,9 @@ identity's content. <a href="the-vector-ward-identity-and-why-the-charge-is-not-
 expands the proof.</p>
 <p><strong>The charge in the corpus's convention.</strong> The physical charge is the zero-momentum value of the amputated vertex
 with the external legs' residues included,
-$ϙ_{\mathrm R}=Z_1^{-1}Z_2Z_3^{-1/2}ϙ_0$. With $Z_1=Z_2$ the two fermionic factors cancel and</p>
+$e_{\mathrm R}=Z_1^{-1}Z_2Z_3^{-1/2}e_0$. With $Z_1=Z_2$ the two fermionic factors cancel and</p>
 <p>$$
-ϙ_{\mathrm R}=Z_3^{-1/2}ϙ_0 .
+e_{\mathrm R}=Z_3^{-1/2}e_0 .
 $$</p>
 <p>That is the precise content of "renormalised by $Z_3$ alone": the vertex and the fermion field renormalise by one
 number and it divides out. The charge still runs; the running is $Z_3$'s residue.</p>
@@ -170,13 +170,13 @@ one of "the three anomalies".</p>
 <h2 id="brst">BRST</h2>
 <p>The abelian BRST operator is</p>
 <p>$$
-sA_\mu=\partial_\mu c,\qquad s\tilde{Ξ}=-iϙ c\,\tilde{Ξ},\qquad s\bar c=B,\qquad sB=0,
+sA_\mu=\partial_\mu c,\qquad s\tilde{Ξ}=-ie c\,\tilde{Ξ},\qquad s\bar c=B,\qquad sB=0,
 $$</p>
 <p>with $c$ the ghost, $\bar c$ the antighost and $B$ the auxiliary field. The operator is nilpotent, $s^{2}=0$, and the
 physical states are its cohomology at ghost number zero.</p>
 <p><strong>Nilpotency, checked.</strong> Applying $s$ twice, $s^{2}A_\mu=\partial_\mu(sc)=0$, and
-$s^{2}\bar c=sB=0=s^{2}B$. On the fermion, $s(c\tilde{Ξ})=(sc)\tilde{Ξ}-c(s\tilde{Ξ})=iϙc^{2}\tilde{Ξ}=0$ because $c$ is Grassmann and
-$c^{2}=0$, so $s^{2}\tilde{Ξ}=-iϙ\,s(c\tilde{Ξ})=0$. Nilpotency is what makes $\ker s/\operatorname{im}s$ a complex.</p>
+$s^{2}\bar c=sB=0=s^{2}B$. On the fermion, $s(c\tilde{Ξ})=(sc)\tilde{Ξ}-c(s\tilde{Ξ})=iec^{2}\tilde{Ξ}=0$ because $c$ is Grassmann and
+$c^{2}=0$, so $s^{2}\tilde{Ξ}=-ie\,s(c\tilde{Ξ})=0$. Nilpotency is what makes $\ker s/\operatorname{im}s$ a complex.</p>
 <p><strong>What the abelian case simplifies.</strong> The ghost is free: it has no self-interaction and no coupling to the gauge field
 beyond the derivative, because the structure constants vanish. The BRST cohomology is therefore the same as the
 Gupta–Bleuler quotient, and the two constructions agree. In the non-abelian case the ghost circulates in loops and the
@@ -195,7 +195,7 @@ $s[(\xi'-\xi)\bar cB/2]$, and an $s$-exact insertion has no physical matrix elem
 <p>The axial current is $j^{5}_\mu=\bar{\tilde{Ξ}}\,\vec e_{\mu}\,\tilde{Ξ}\,\vec e_z\vec e_{\mathrm{spt}(\mu)}$. Classically it is conserved when $m=0$; quantum
 mechanically it is not:</p>
 <p>$$
-\partial_\mu j^{5}_\mu=\frac{ϙ^{2}}{16\pi^{2}}F_{\mu\nu}\tilde F_{\mu\nu}
+\partial_\mu j^{5}_\mu=\frac{\alpha_u}{2}F_{\mu\nu}\tilde F_{\mu\nu}
 +2m\left(\bar{\tilde{Ξ}}\,\tilde{Ξ}\,\vec e_z\right) .
 $$</p>
 <p><strong>The triangle.</strong> The divergence is the triangle diagram's, and the diagram is the only one that contributes. The
@@ -241,7 +241,7 @@ $f_\pi$ is measured the rate is not free.</p>
 <h2 id="the-theta-term-is-this-anomaly-read-backwards">The Theta Term Is This Anomaly Read Backwards</h2>
 <p><strong>Two names for one coefficient.</strong> A term</p>
 <p>$$
-\theta\,\frac{ϙ^{2}}{16\pi^{2}}\,\epsilon_{\mu\nu\rho\sigma}F_{\mu\nu}F_{\rho\sigma}
+\theta\,\frac{\alpha_u}{2}\,\epsilon_{\mu\nu\rho\sigma}F_{\mu\nu}F_{\rho\sigma}
 $$</p>
 <p>in the functional, with $\theta$ a parameter, and the axial anomaly above carry the <strong>same coefficient</strong>, and the reason is not a coincidence of normalisation: an axial rotation $\tilde{Ξ}\mapsto\tilde{Ξ}\,e^{2\pi\alpha_u\vec e_z}$ <strong>shifts</strong> $\theta$ by $4\pi\alpha_u$. The anomaly is the statement that the axial rotation is not a symmetry because it <strong>moves a parameter</strong>; the $\theta$ term is the statement that the parameter it moves is <strong>observable</strong>. <strong>One structure, seen from its two sides</strong> — from the transformation, and from the functional.</p>
 <p><strong>Why a total derivative is not invisible.</strong> The anomaly density is a total derivative, so it cannot appear in the local equations of motion; a reader who concludes that it therefore does nothing is half right. It is invisible in the <strong>equations</strong> and visible in the <strong>measure</strong> — that is exactly what Fujikawa's Jacobian says — so the physics it changes is the physics of boundary data: the transported axial charge, the instanton number, the vacuum's $\theta$ dependence. <strong>A total derivative can be a parameter and not an effect</strong>, and the anomaly is the proof.</p>
@@ -250,26 +250,26 @@ $$</p>
 <h2 id="the-trace-anomaly">The Trace Anomaly</h2>
 <p>The classical stress tensor is traceless in four dimensions when the masses vanish. Quantum mechanically,</p>
 <p>$$
-T_{\mu\mu}=\frac{\beta(ϙ)}{2ϙ}F_{\mu\nu}F_{\mu\nu}
-=\frac{ϙ^{2}}{24\pi^{2}}F_{\mu\nu}F_{\mu\nu}
+T_{\mu\mu}=\frac{\beta(e)}{2e}F_{\mu\nu}F_{\mu\nu}
+=\frac{e^{2}}{3}F_{\mu\nu}F_{\mu\nu}
 $$</p>
 <p>for one charged fermion. The coefficient is the $\beta$ function's, and the identity is the statement that the
 anomaly's coefficient and the running's coefficient are one number.</p>
 <p><strong>The algebra of the coefficient.</strong> For one Dirac species
-$\beta(ϙ)=\mathrm dϙ/\mathrm d\ln\mu=-b_0ϙ^{3}/(16\pi^{2})$ with $b_0=-\tfrac43$, so</p>
+$\beta(e)=\mathrm d e/\mathrm d\ln\mu=-b_0e^{3}/2$ with $b_0=-\tfrac43$, so</p>
 <p>$$
-\beta(ϙ)=\frac{ϙ^{3}}{12\pi^{2}},
+\beta(e)=\frac{2e^{3}}{3},
 \qquad
-\frac{\beta(ϙ)}{2ϙ}
-=\frac{1}{2ϙ}\cdot\frac{ϙ^{3}}{12\pi^{2}}
-=\frac{ϙ^{2}}{24\pi^{2}},
+\frac{\beta(e)}{2e}
+=\frac{1}{2e}\cdot\frac{2e^{3}}{3}
+=\frac{e^{2}}{3},
 $$</p>
 <p>which is the coefficient displayed: the $\beta$ that runs the coupling and the coefficient of $F^{2}$ are one
 number.</p>
 <p><strong>The content's coefficient.</strong> The species sum multiplies both, $b_0=-\tfrac43\sum_fQ_f^{2}$ with
 $\sum_fQ_f^{2}=\tfrac{14}{3}$, so $b_0=-\tfrac{56}{9}$ and the electromagnetic trace for the full content is</p>
 <p>$$
-\frac{\beta(ϙ)}{2ϙ}=\frac{7ϙ^{2}}{36\pi^{2}} .
+\frac{\beta(e)}{2e}=\frac{14e^{2}}{9} .
 $$</p>
 <p>It is the electromagnetic block; the gluons add their own $\beta$.</p>
 <p><strong>Why the two anomalies are one.</strong> Both are the fermion determinant's response to a background: the axial anomaly is
@@ -289,7 +289,7 @@ anomalies" after the Ward identity and BRST. The correction is:</p>
 <p><strong>Why the confusion is worth recording.</strong> The three are often listed together because they are the three places a
 classical symmetry can fail. Only two of them are failures of a symmetry; the third is the identity that survives.</p>
 <p><strong>What the abelian case does not need.</strong> The Standard Model's cancellation sums charge cubes over species; the abelian
-coefficient is not that sum — it carries $ϙ^{2}$, one power per vector leg. For this content the cubic sum is</p>
+coefficient is not that sum — it carries $e^{2}$, one power per vector leg. For this content the cubic sum is</p>
 <p>$$
 \sum_f Q_f^{3}
 =3\Bigl(\frac23\Bigr)^{3}+3\Bigl(-\frac13\Bigr)^{3}+3(-1)^{3}
@@ -343,7 +343,7 @@ choice of sector, not a theorem.</p>
 <td>a classical symmetry the quantum theory fails to preserve</td>
 <td>the coefficient is one-loop exact</td>
 <td>the divergence of a current; the pion rate</td>
-<td>$\partial_\mu j^{5}_\mu=\frac{ϙ^{2}}{16\pi^{2}}F\tilde F$</td>
+<td>$\partial_\mu j^{5}_\mu=\frac{\alpha_u}{2}F\tilde F$</td>
 </tr>
 <tr>
 <td>axiom</td>
@@ -363,30 +363,30 @@ anomalies and counted the trace and the conformal as two objects; the table is t
 <li>The tree level. $i\sum_{\mu}(p'-p)_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}=i\sum_{\mu}p'_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}-i\sum_{\mu}p_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}=S^{-1}(p')-S^{-1}(p)$.</li>
 <li>The Ward identity. $k_\mu\Gamma_\mu=S^{-1}(p)-S^{-1}(p-k)$; exact.</li>
 <li>$Z_1=Z_2$. From $\Gamma_\nu(p,p)=\partial S^{-1}/\partial p_\nu$; the charge renormalised by $Z_3$,
-   $ϙ_{\mathrm R}=Z_3^{-1/2}ϙ_0$.</li>
+   $e_{\mathrm R}=Z_3^{-1/2}e_0$.</li>
 <li>BRST. Nilpotent; free ghost in the abelian case.</li>
 <li>The cohomology. Physical states at ghost number zero.</li>
-<li>The axial anomaly. $ϙ^{2}/(16\pi^{2})$ times $F\tilde F$; one-loop exact.</li>
+<li>The axial anomaly. $\alpha_u/2$ times $F\tilde F$; one-loop exact.</li>
 <li>The vector Ward identity. Exact; the axial one anomalous.</li>
 <li>The pion decay. The anomaly's rate agrees with the measured lifetime.</li>
 <li>The pion bracket. $N_c(Q_u^{2}-Q_d^{2})=3(\tfrac49-\tfrac19)=1$; $\Gamma=2.52\times10^{-28}$, $\tau=6.29\times10^{26}$.</li>
-<li>The trace anomaly. $ϙ^{2}/(24\pi^{2})$ times $F^{2}$.</li>
-<li>The trace algebra. $\beta(ϙ)=ϙ^{3}/(12\pi^{2})$, $\beta/(2ϙ)=ϙ^{2}/(24\pi^{2})$.</li>
+<li>The trace anomaly. $e^{2}/3$ times $F^{2}$.</li>
+<li>The trace algebra. $\beta(e)=2e^{3}/3$, $\beta/(2e)=e^{2}/3$.</li>
 <li>The anomaly count. Two, not three.</li>
-<li>The cubic sum. $-\tfrac{20}{9}$ for this content, not zero; the abelian coefficient is $ϙ^{2}$.</li>
+<li>The cubic sum. $-\tfrac{20}{9}$ for this content, not zero; the abelian coefficient is $e^{2}$.</li>
 <li>The axioms. Satisfied perturbatively; the non-perturbative statement open.</li>
 </ol>
 <h2 id="summary">Summary</h2>
 <p>The Ward identity is exact and makes the charge universal. BRST is nilpotent and its cohomology is the physical
 space; the abelian ghost is free, so the cohomology and the Gupta–Bleuler quotient agree.</p>
-<p>The anomalies are two: the axial, $ϙ^{2}F\tilde F/(16\pi^{2})$, which makes $\pi^{0}\to\gamma\gamma$ possible; and
-the trace, $\beta F^{2}/(2ϙ)$, which is the running read as a quantum trace. The conformal anomaly is the trace
+<p>The anomalies are two: the axial, $\alpha_u F\tilde F/2$, which makes $\pi^{0}\to\gamma\gamma$ possible; and
+the trace, $\beta F^{2}/(2e)$, which is the running read as a quantum trace. The conformal anomaly is the trace
 anomaly's other name.</p>
 <p>The axioms are Wightman's and Osterwalder–Schrader's, satisfied perturbatively and open non-perturbatively. Gauge
 invariance is a redundancy, not an axiom, and the stub's "three anomalies" is a miscount.</p>
 <p><strong>The derivation in one line.</strong> The identity contracts $(p'-p)_\mu\Gamma_\mu=S^{-1}(p')-S^{-1}(p)$; differentiating
-gives $Z_1=Z_2$ and leaves $Z_3$. The pion's $2.52\times10^{-28}$ and the trace's $\beta/(2ϙ)=ϙ^{2}/(24\pi^{2})$, or
-$7ϙ^{2}/(36\pi^{2})$ for $\sum Q^{2}=\tfrac{14}{3}$, are the numbers it fixes.</p>
+gives $Z_1=Z_2$ and leaves $Z_3$. The pion's $2.52\times10^{-28}$ and the trace's $\beta/(2e)=e^{2}/3$, or
+$14e^{2}/9$ for $\sum Q^{2}=\tfrac{14}{3}$, are the numbers it fixes.</p>
 <h2 id="summary-of-notation">Summary of Notation</h2>
 <div class="table-scroll"><table>
 <thead>
@@ -441,7 +441,7 @@ $7ϙ^{2}/(36\pi^{2})$ for $\sum Q^{2}=\tfrac{14}{3}$, are the numbers it fixes.<
 <td>pion decay constant, $3.02\times10^{-21}$</td>
 </tr>
 <tr>
-<td>$\beta(ϙ)$</td>
+<td>$\beta(e)$</td>
 <td>the beta function</td>
 </tr>
 </tbody>

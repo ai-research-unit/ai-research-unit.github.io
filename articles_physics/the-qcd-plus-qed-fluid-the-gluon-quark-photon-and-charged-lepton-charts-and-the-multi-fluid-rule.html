@@ -118,7 +118,7 @@
 </tr>
 <tr>
 <td>Charged lepton</td>
-<td>3 Dirac species $\ell_2\pi\alpha_u$ + $\bar\ell_2\pi\alpha_u$</td>
+<td>3 Dirac species $\ell_\alpha$ + $\bar\ell_\alpha$</td>
 <td>1/2</td>
 <td>singlet $\mathbf1$</td>
 <td>$Q_\alpha=-1$</td>
@@ -140,7 +140,7 @@ with the fermion pieces from the Dirac Lagrangians with their gauge-covariant de
 $$
 J_{\mathrm{em},\mu}
 =\sum_f Q_f\,\bar q_f\mathbf{g}_\mu q_f
-+\sum_2\pi\alpha_u Q_\alpha\,\bar\ell_2\pi\alpha_u\mathbf{g}_\mu\ell_2\pi\alpha_u,
++\sum_\alpha Q_\alpha\,\bar\ell_\alpha\mathbf{g}_\mu\ell_\alpha,
 \qquad \partial_\mu J_{\mathrm{em},\mu}=0.
 $$
 The gluon and photon carry no electric charge themselves; the photon chart's field equation has the total fermion electric current as source, and the photon stress-energy carries the field energy of that current's field. The electric current is conserved globally, so the total electric charge is a superselection quantum.</p>
@@ -157,8 +157,8 @@ The covariant conservation $D_\mu J_{a,\mu}=0$ holds when the gluon contribution
 <h2 id="the-multi-fluid-rule">The Multi-Fluid Rule</h2>
 <p><strong>Rule 1: add the stress-energy.</strong> The total stress-energy is the sum of the gluon, quark, photon and charged-lepton parts; the equations of motion of each part contain source terms from the others such that the divergence of the sum vanishes.</p>
 <p><strong>Rule 2: add the currents.</strong> The electric current is the sum of the quark and charged-lepton pieces; the photon couples to this sum with strength $e$. The colour current is the sum of the quark and gluon pieces; the gluon couples to the sum with strength $g_s$. No photon–gluon mixing term exists, so the two currents never source each other directly; they interact only through the shared charged quarks.</p>
-<p><strong>Rule 3: separate velocities, common conservation.</strong> In the kinetic/multi-fluid description each chart has its own flow velocity or distribution function: $f_g(x,p)$ for gluons, $f_{q_f}(x,p)$ for quarks, $f_\gamma(x,p)$ for photons, $f_{\ell_2\pi\alpha_u}(x,p)$ for charged leptons. The moments give each chart's $T_{i,\mu\nu}$ and currents; collisions and gauge interactions transfer energy-momentum and charge between charts, with total $T_{\mu\nu}$ and total $J_{\mathrm{em},\mu}$ conserved. The colour current's covariant conservation involves the gluon field, not a sum over independent conserved colour charges.</p>
-<p><strong>Rule 4: charges fix the coupling matrix.</strong> The electric coupling of chart $i$ is $eQ_i$ with $Q_g=Q_\gamma=0$, $Q_{q_f}=+\tfrac23$ or $-\tfrac13$, $Q_{\ell_2\pi\alpha_u}=-1$. The colour coupling is $g_sT_{a}$ for quarks and the adjoint coupling for gluons; photons and leptons have no colour coupling. These couplings are the same parameters $e$ and $g_s$ as in the Lagrangian; no new fluid parameter appears.</p>
+<p><strong>Rule 3: separate velocities, common conservation.</strong> In the kinetic/multi-fluid description each chart has its own flow velocity or distribution function: $f_g(x,p)$ for gluons, $f_{q_f}(x,p)$ for quarks, $f_\gamma(x,p)$ for photons, $f_{\ell_\alpha}(x,p)$ for charged leptons. The moments give each chart's $T_{i,\mu\nu}$ and currents; collisions and gauge interactions transfer energy-momentum and charge between charts, with total $T_{\mu\nu}$ and total $J_{\mathrm{em},\mu}$ conserved. The colour current's covariant conservation involves the gluon field, not a sum over independent conserved colour charges.</p>
+<p><strong>Rule 4: charges fix the coupling matrix.</strong> The electric coupling of chart $i$ is $eQ_i$ with $Q_g=Q_\gamma=0$, $Q_{q_f}=+\tfrac23$ or $-\tfrac13$, $Q_{\ell_\alpha}=-1$. The colour coupling is $g_sT_{a}$ for quarks and the adjoint coupling for gluons; photons and leptons have no colour coupling. These couplings are the same parameters $e$ and $g_s$ as in the Lagrangian; no new fluid parameter appears.</p>
 <p><strong>Rule 5: no chart for deleted fields.</strong> There is no scalar fluid (no scalar field), no weak fluid (no $W,Z$), no neutrino fluid (no neutrino). The four charts exhaust the field content.</p>
 <h2 id="fluid-equations-in-terms-of-the-distribution-functions">Fluid Equations in Terms of the Distribution Functions</h2>
 <p>For each species, the Boltzmann equation in the presence of the fields is
@@ -182,7 +182,7 @@ where $\varepsilon$ and $p$ are sums over charts, and the electric current is $J
 <p><strong>Total energy-momentum.</strong> Conserved because the Lagrangian is invariant under spacetime translations; the sum over all four charts is necessary, individual charts exchange stress-energy.</p>
 <p><strong>Colour conservation.</strong> $D_\mu J_{a,\mu}=0$ involves the gluon field; the colour current is not globally conserved as a total because gluons carry colour and only colour-singlet asymptotic states exist.</p>
 <p><strong>Absence checks.</strong> No scalar, weak or neutrino chart; no photon–gluon mixing term; no chart carries an electric charge other than the quark and charged-lepton charges.</p>
-<p><strong>Coupling matrix.</strong> $Q_g=Q_\gamma=0$; $Q_{q_f}\in\{+\tfrac23,-\tfrac13\}$; $Q_{\ell_2\pi\alpha_u}=-1$; colour coupling only for quarks and gluons.</p>
+<p><strong>Coupling matrix.</strong> $Q_g=Q_\gamma=0$; $Q_{q_f}\in\{+\tfrac23,-\tfrac13\}$; $Q_{\ell_\alpha}=-1$; colour coupling only for quarks and gluons.</p>
 <h2 id="summary">Summary</h2>
 <p>The QCD+QED fluid has four charts — gluon, quark, photon and charged lepton — each with its stress-energy tensor and currents. The total stress-energy and the total electric current are sums of the chart contributions and are conserved; the colour current is covariantly conserved together with the gluon field. The multi-fluid rule adds the stress-energy and currents, allows separate flow velocities and interactions that redistribute energy and charge, and uses only the two couplings $g_s$ and $e$ and the fixed charges. No scalar, weak or neutrino chart exists.</p>
 <h2 id="extended-review-derivation-limits-and-consistency">Extended Review: Derivation, Limits, and Consistency</h2>

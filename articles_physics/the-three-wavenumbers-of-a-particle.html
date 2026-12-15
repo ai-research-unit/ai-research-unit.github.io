@@ -191,7 +191,7 @@ $$</p>
 <p>The angle is $\theta_{\mathrm{pwp}}=2\pi p\cdot x=2\pi\left(\vec\nu_{\Phi}\cdot\vec r_{\Phi}-\nu_t^{\prime}r'_t\right)$: a real four-momentum paired with a real position, so the angle is real.</p>
 <p>The two objects are one number in two dresses. $\tilde P_{\Phi}$ is the momentum, in the dimension of a momentum; $\tilde\Upsilon_{\Phi}$ is the same element in inverse lengths. Every statement in one is a statement in the other after multiplication by $h$, and both are kept because the dynamics is written in the first and the derivative returns the second.</p>
 <h2 id="what-a-wave-number-is">What a Wave Number Is</h2>
-<p>The wave number is $\nu=k/2\pi=1/\lambda$, the number of wavelengths per unit length, the spectroscopic wave number; the angular form $k=2\pi\nu$ enters phases and derivatives, and is written only where those appear.</p>
+<p>The wave number is $\nu=k/(2\pi)=1/\lambda$, the number of wavelengths per unit length, the spectroscopic wave number; the angular form $k=2\pi\nu$ enters phases and derivatives, and is written only where those appear.</p>
 <p>It is the gradient of the phase. Write a plane wave as $e^{-i\theta_{\mathrm{pwp}}}$. The spatial entry is the gradient of the phase, $\vec\nu_{\Phi}=(1/2\pi)\vec\nabla_\Phi\xi_{\mathrm{pot}}$, and the temporal entry is the rate of the phase, $\nu_t^{\prime}=-(1/2\pi)\,\partial\xi_{\mathrm{pot}}/\partial t$. The two are the same derivative read in space and in time, which is why the single element $\tilde\Upsilon_{\Phi}=i\nu_t^{\prime}e_t+\vec\nu_{\Phi}$ carries both and why neither entry needs a constant inside the equation.</p>
 <p>It counts wavelengths per unit length. The phase turns by a full turn over a distance $1/\nu_{\Phi}$ and by one radian over $1/(2\pi\nu_{\Phi})$. So a wave number is a count of waves per unit length, and the angular wave number, the count of radians per Planck length, is $2\pi\nu_{\Phi}$. The same counting gives the nodes: consecutive nodal surfaces are $1/(2\nu_{\Phi})$ apart, so $2\nu_{\Phi}$ of them fit in a Planck length, and a wave of wave number $\nu_{\Phi}$ crossing a chamber of length $L$ puts $2\nu_{\Phi}L$ nodes in it.</p>
 <p>It is a momentum measured in quanta of action. Since $\vec p_{\Phi}=\vec\nu_{\Phi}$ and $E=\nu_t^{\prime}$, a wave number is the momentum, or the energy, with the unit of action divided out. The information is the same and the arithmetic is easier: a sum of momenta becomes a sum of inverse lengths, and no conversion stands between the derivative and its eigenvalue. That is what makes the wave number the natural variable of a quantum field, and the energy the natural variable of a classical one.</p>
@@ -572,15 +572,15 @@ $$</p>
 <h3 id="the-atomic-comparison">The Atomic Comparison</h3>
 <p>A hydrogen atom is $21.8$ mass wavelengths across. The Bohr radius is $a_0=\frac{1}{\pi\,e^{2}\,\nu_{m_e}}$ and the mass wave number of the electron is $\nu_{m_e}=m_e$. Their product needs no numerical input:</p>
 <p>$$
-a_0\,\nu_{m_e} =\frac{1}{\pi e^{2}} = \frac{1}{2\pi\alpha} = 21.81,
+a_0\,\nu_{m_e} =\frac{1}{4\pi^{2}\alpha_u} = 21.81,
 $$</p>
-<p>with the fine-structure constant $\alpha=e^{2}/2$. The agreement with the directly computed $1.3057\times10^{24}\times1.6698\times10^{-23}=21.80$ is the check.</p>
-<p><strong>That ratio is the whole of the non-relativistic approximation.</strong> The electron's speed in the ground state is $\alpha$, so $v=\alpha$ and $\gamma-1\simeq\tfrac12\alpha^{2}$. Every relativistic correction to a hydrogen level is smaller than the level itself by a power of $\alpha$, and the power is set by $a_0\nu_{m_e}$.</p>
-<p>The atom's own three wave numbers. In the ground state the momentum is $m_e\alpha$, so the momentum wave number is</p>
+<p>with the fine-structure constant $2\pi\alpha_u$. The agreement with the directly computed $1.3057\times10^{24}\times1.6698\times10^{-23}=21.80$ is the check.</p>
+<p><strong>That ratio is the whole of the non-relativistic approximation.</strong> The electron's speed in the ground state is $2\pi\alpha_u$, so $v=2\pi\alpha_u$ and $\gamma-1\simeq\tfrac12(2\pi\alpha_u)^{2}$. Every relativistic correction to a hydrogen level is smaller than the level itself by a power of $2\pi\alpha_u$, and the power is set by $a_0\nu_{m_e}$.</p>
+<p>The atom's own three wave numbers. In the ground state the momentum is $m_e(2\pi\alpha_u)$, so the momentum wave number is</p>
 <p>$$
-\nu_{\Phi} =m_e\alpha = \alpha\,\nu_{m_e} = \frac{1}{2\pi a_0} = 1.2182\times10^{-25} .
+\nu_{\Phi} =m_e(2\pi\alpha_u) = (2\pi\alpha_u)\,\nu_{m_e} = \frac{1}{2\pi a_0} = 1.2182\times10^{-25} .
 $$</p>
-<p>The total energy is the rest energy less the binding energy, so the energy wave number is the mass wave number reduced by the binding term $\nu_m\alpha^{2}/2$:</p>
+<p>The total energy is the rest energy less the binding energy, so the energy wave number is the mass wave number reduced by the binding term $\nu_m(2\pi\alpha_u)^{2}/2$:</p>
 <p>$$
 \nu_{m_e} = 1.6698\times10^{-23},
 \qquad
@@ -588,9 +588,9 @@ $$</p>
 \qquad
 \nu_t^{\prime} = 1.6697\times10^{-23},
 $$</p>
-<p>to five figures, the two differing only in the fifth because the binding energy is $2.7\times10^{-5}$ of the rest energy; and the ordering $\nu_m\simeq \nu_t^{\prime}\gg \nu_{\Phi}$ is the statement that the electron is slow. Only one ratio is large: $\nu_{m_e}/\nu_{\Phi}=\nu_t^{\prime}/\nu_{\Phi}=1/v\simeq1/\alpha$, so the momentum wave number is $1/(2\pi a_0)$ while the other two stay at the mass wave number.</p>
+<p>to five figures, the two differing only in the fifth because the binding energy is $2.7\times10^{-5}$ of the rest energy; and the ordering $\nu_m\simeq \nu_t^{\prime}\gg \nu_{\Phi}$ is the statement that the electron is slow. Only one ratio is large: $\nu_{m_e}/\nu_{\Phi}=\nu_t^{\prime}/\nu_{\Phi}=1/v\simeq1/(2\pi\alpha_u)$, so the momentum wave number is $1/(2\pi a_0)$ while the other two stay at the mass wave number.</p>
 <p>The binding has a wave number of its own, and it is not one of the three. The energy that moves inside the atom is the binding energy, and $\frac{1}{4.4440\times10^{-28}}$ is the wavelength at the ionization threshold, that is $\nu_{\gamma}=4.4443\times10^{-28}$. That number is not $\nu_t^{\prime}$ of the state, because $\nu_t^{\prime}$ is built from the total energy and the total energy carries the rest energy. It is the energy wave number of an energy difference, of the kind read in §<em>The Uncertainty in Time</em>, and it is two hundred and seventy times smaller than the momentum wave number of the ground state: the photon that ionizes hydrogen has a wave number far below the inverse radius of the atom it ionizes, which is why the photo-ionization cross-section is so small.</p>
-<p>What the ratio buys. Because the ratio is the inverse fine-structure constant divided by $2\pi$, a relativistic correction is smaller than the non-relativistic energy by a factor $\alpha^{2}$. The binding energy itself is $\tfrac12\alpha^{2}m_e=4.4443\times10^{-28}$, and the corrections to it are of order $\alpha^{4}m_e=4.5747\times10^{-32}$, a relative size of $2\alpha^{2}=1.1\times10^{-4}$. The scale $\alpha^{2}m_e=8.8880\times10^{-28}$ is the binding scale and not the size of a correction; confusing the two overstates the corrections by the factor $1/\alpha^{2}=1.9\times10^{4}$. That the corrections sit four powers of $\alpha$ down follows from the same small parameter that makes $\nu_{\Phi}\ll \nu_m$, and it is why the Schrödinger equation with a Coulomb potential works as well as it does.</p>
+<p>What the ratio buys. Because the ratio is the inverse fine-structure constant divided by $2\pi$, a relativistic correction is smaller than the non-relativistic energy by a factor $(2\pi\alpha_u)^{2}$. The binding energy itself is $\tfrac12(2\pi\alpha_u)^{2}m_e=4.4443\times10^{-28}$, and the corrections to it are of order $(2\pi\alpha_u)^{4}m_e=4.5747\times10^{-32}$, a relative size of $2(2\pi\alpha_u)^{2}=1.1\times10^{-4}$. The scale $(2\pi\alpha_u)^{2}m_e=8.8880\times10^{-28}$ is the binding scale and not the size of a correction; confusing the two overstates the corrections by the factor $1/(2\pi\alpha_u)^{2}=1.9\times10^{4}$. That the corrections sit four powers of $2\pi\alpha_u$ down follows from the same small parameter that makes $\nu_{\Phi}\ll \nu_m$, and it is why the Schrödinger equation with a Coulomb potential works as well as it does.</p>
 <h2 id="the-momentum-wave-number">The Momentum Wave Number</h2>
 <h3 id="it-belongs-to-the-state">It Belongs to the State</h3>
 <p><strong>It is the wave number of the preparation.</strong> Two electrons of the same mass, one at $3.2676\times10^{-23}$ and one at $3.2676\times10^{-17}$, have the same $\nu_m$ and momentum wave numbers that differ by six orders of magnitude. Nothing about $\nu_{\Phi}$ can be tabulated for a species. It is quoted for a beam, a trap, a thermal ensemble or a bound orbit, and it changes when any of those changes.</p>
@@ -794,7 +794,7 @@ $$</p>
 \nu_{\Phi} \ll \nu_m .
 $$</p>
 <p>The three ways of writing the same condition are $p\ll m$, $\nu_{\Phi}\ll \nu_m$ and $\nu_t^{\prime}\simeq \nu_m$. The last is the easiest to apply, since $\nu_t^{\prime}=\gamma \nu_m$ and the criterion is $\gamma\simeq1$.</p>
-<p>The hydrogen atom is the case in point. The ratio $a_0\nu_{m_e}=1/(2\pi\alpha)=21.81$ derived in §<em>The Atomic Comparison</em> is the criterion satisfied with room to spare, and the room is the inverse fine-structure constant divided by $2\pi$.</p>
+<p>The hydrogen atom is the case in point. The ratio $a_0\nu_{m_e}=1/(4\pi^{2}\alpha_u)=21.81$ derived in §<em>The Atomic Comparison</em> is the criterion satisfied with room to spare, and the room is the inverse fine-structure constant divided by $2\pi$.</p>
 <p>Light and heavy. At fixed $L$, a light particle has the smaller $\nu_m$ and reaches the relativistic regime first; a heavy particle stays non-relativistic in a smaller box. That is why the electron in a light atom is relativistic to a few parts in $10^{5}$ and the nucleons in the same atom are not.</p>
 <h2 id="the-non-relativistic-limit">The Non-Relativistic Limit</h2>
 <p>The condition, read on the three numbers. Non-relativistic means that the excess of the energy wave number over the mass wave number is small, $\Omega:=\nu_t^{\prime}-\nu_m\ll \nu_m$, which is the same as $\nu_{\Phi}\ll \nu_m$. In that regime the mass wave number is a fixed constant, the momentum wave number is the dynamical variable, and the energy wave number is forced by the box of §<em>The Relation Between the Three</em>.</p>
@@ -978,7 +978,7 @@ $$</p>
 <td>The pair-creation field, $5.1276\times10^{-44}$ for the electron</td>
 </tr>
 <tr>
-<td>$a_0\,\nu_{m_e} = \frac{1}{2\pi\alpha}=21.81$</td>
+<td>$a_0\,\nu_{m_e} = \frac{1}{4\pi^{2}\alpha_u}=21.81$</td>
 <td>The Bohr radius in wave numbers, and the inverse fine-structure constant over $2\pi$</td>
 </tr>
 <tr>
