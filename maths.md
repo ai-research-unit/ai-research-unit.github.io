@@ -4106,6 +4106,8 @@
 
 ## Information Theory
 
+<p><strong>Biquaternion lifts.</strong> The finite-dimensional algebraic forms of the statements of this category are in Part VI: <a href="articles_maths/biquaternion-information-theory-states-entropy-and-relative-entropy.html">Biquaternion Information Theory: States, Entropy and Relative Entropy</a>, with the channels, measurements, registers, entropy inequalities, protocols, Gibbs/KMS and rate entries of that section. They are pure-maths counterparts; the physics corpus is downstream of both.</p>
+
 ### Theory
 
 <a href="articles_maths/information-theory-entropy-rate-and-capacity.html">Information Theory: Entropy, Rate and Capacity</a>
@@ -4148,6 +4150,20 @@
 
 <a href="articles_maths/asymptotic-entropy-of-random-walks-and-amenability.html">Asymptotic Entropy of Random Walks and Amenability</a>
 <!-- the asymptotic entropy of a random walk; Avez's formula; Kesten's, Guivarc'h's and Varopoulos's theorems; amenability and return probabilities. -->
+
+### Quantum Foundations
+
+<a href="articles_maths/mutually-unbiased-bases-and-the-kochen-specker-obstruction.html">Mutually Unbiased Bases and the Kochen–Specker Obstruction</a>
+<!-- mutually unbiased bases in $\mathbb C^d$; the $d+1$ bound; complete sets for prime power dimensions; sharp states on the projection lattice; the dimension-2 existence and the dimension-$\ge3$ obstruction via Gleason's theorem. -->
+
+<a href="articles_maths/operator-correlation-bounds-and-the-bell-inequality.html">Operator Correlation Bounds and the Bell Inequality</a>
+<!-- the CHSH operator; the commutative bound 2; the operator bound $2\sqrt2$ for self-adjoint unitaries; attainment by Pauli matrices; bounded functions of continuous-variable canonical operators on $L^2(\mathbb R^2)$ as the same operator inequality. -->
+
+<a href="articles_maths/bipartite-entanglement-schmidt-decomposition-and-reduced-states.html">Bipartite Entanglement: Schmidt Decomposition, Reduced States and the Cut Bound</a>
+<!-- the partial trace in arbitrary finite dimension; the Schmidt decomposition via singular values; product vectors and Schmidt rank; separability of pure states; pure-state entropy equality and the cut bound $S(\rho_A)=S(\rho_B)\le\log\min(d_A,d_B)$; the two-qubit concurrence; mixed-state subadditivity and the Araki–Lieb triangle inequality. -->
+
+<a href="articles_maths/no-cloning-no-deleting-and-quantum-teleportation.html">No-Cloning, No-Deleting and Quantum Teleportation in Finite Dimensions</a>
+<!-- no linear cloning map on unit vectors; no isometric cloning; no deleting isometry; the Weyl basis $T_{a,b}=X_aZ_b$ and its trace orthogonality; the maximally entangled vector and the orthonormal basis $(T_{a,b}\otimes I)\Phi$; the teleportation tensor identity with $d^2$ equally weighted unitary images. -->
 
 ### Applications
 

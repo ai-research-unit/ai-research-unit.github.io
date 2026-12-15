@@ -4,6 +4,8 @@
 
 Information theory counts the number of bits needed to describe, transmit or recover a finite object. Its central quantity is the Shannon entropy, the average surprise of a finite random variable; its central asymptotic statements are the source-coding theorem, which identifies the entropy as the compressed rate of a source, and the noisy-channel coding theorem, which identifies the capacity as the largest rate of reliable transmission. This article is the lead of the category: it fixes the definitions, the inequalities and the coding statements used by the other articles, and it is the public statement of the Shannon entropy cited by *The Probabilistic Method* and the rate and capacity deferred by *Linear Codes over Finite Fields*.
 
+**Scope and division of labour.** This article is the general classical Shannon/asymptotic home. The [biquaternion information-theory series](biquaternion-information-theory-states-entropy-and-relative-entropy.html) is the particular-case lift of these classical/asymptotic statements only; its finite-dimensional quantum-information core (channels, measurements, registers, protocols, Holevo/discord) has no upstream in this category and is owned by Part VI.
+
 Logarithms in this article are base $2$ unless stated otherwise; the unit is the **bit**. The probabilistic background is *Measure-Theoretic Probability*, and the ergodic form of entropy is *Entropy Rates and the Shannon–McMillan–Breiman Theorem*.
 
 ## Entropy

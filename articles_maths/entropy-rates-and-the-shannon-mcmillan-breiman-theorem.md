@@ -20,7 +20,7 @@ the limit existing because the sequence is subadditive. The **Kolmogorov–Sinai
 
 **Theorem (Kolmogorov–Sinai).** If $\zeta$ is a **generator** — that is, the partitions $T^{-k}\zeta$, $k \geq 0$, generate the $\sigma$-algebra $\mathcal{B}$ up to null sets — then $h_\mu(T) = h_\mu(T,\zeta)$.
 
-The entropy is an isomorphism invariant: conjugate systems have the same entropy, so the entropy separates systems that are not isomorphic, and it is the principal computable invariant of ergodic theory. The Kolmogorov–Sinai theorem reduces its computation to a single partition for the standard examples: the binary partition generates the doubling map and gives $\log 2$; the digit partition generates the Bernoulli shift and gives $H(p)$; the continued fraction partition together with the Gauss measure gives $\pi^2/(6\log2)$; and a toral automorphism has entropy $\log|\eta|$ by the Adler–Weiss computation.
+The entropy is an isomorphism invariant: conjugate systems have the same entropy, so the entropy separates systems that are not isomorphic, and it is the principal computable invariant of ergodic theory. The Kolmogorov–Sinai theorem reduces its computation to a single partition for the standard examples: the binary partition generates the doubling map and gives $\ln 2$; the digit partition generates the Bernoulli shift and gives $H(p)$; the continued fraction partition together with the Gauss measure gives $\pi^2/(6\ln2)$; and a toral automorphism has entropy $\log|\eta|$ by the Adler–Weiss computation.
 
 ### The Shannon–McMillan–Breiman Theorem
 

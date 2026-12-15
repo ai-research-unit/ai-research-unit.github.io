@@ -690,7 +690,7 @@ is an isomorphism of complex algebras. The sixteen elementary tensors $e_\mu\oti
 
 - The classification of Clifford frames in $M_4(\mathbb{C})$: is every frame of the normal form above, and what is the stabiliser of the basis operator frame?
 - The choice of frame as a choice of Clifford structure: which gradings the algebra admits, and how they are related.
-- A dictionary, frame by frame, between the explicit matrix frames of the physics articles and the tensor basis. The corpus has many explicit representations, and they need not use the same pair $(\beta,\delta)$.
+- A dictionary, frame by frame, between the explicit matrix frames of the companion articles and the tensor basis. The corpus has many explicit representations, and they need not use the same pair $(\beta,\delta)$.
 - Which physical statements are frame-independent, and which are artefacts of a table. The mass bilinear, the axial current and the grading projectors are the first candidates.
 - The sign of the pseudoscalar basis operator and the choice of the second central root of $-1$; the two conventions must not be mixed inside one computation.
 - The Peirce image of a general frame, and the spinor-basis change that relates two frames.
@@ -750,7 +750,6 @@ In one line: every two-sided operator is a single product of one left and one ri
 
 ## Further Reading
 
-- [Why AXF Matrices instead of Pauli and Gamma Matrices](../articles_physics/the-axf-matrices-axis-free-integer-entries.html#why-the-pauli-and-the-gamma-displays-are-refused), for the reasons the AXF matrices replace the Pauli and gamma matrices.
 - [$M_4(\mathbb{C})$ Pauli Representation](m4c-pauli-representation.html), for the frame, the left and right matrices and the six subspaces.
 - [$M_2(\mathbb{C})$ Pauli Representation](m2c-pauli-representation.html), for the compression of the two one-sided actions.
 - [$M_2(\mathbb{C})$ Pauli Representation : Operators](m2c-pauli-representation-operators.html), for the same operators compressed to one matrix per side and a pair for the product.
@@ -763,4 +762,3 @@ In one line: every two-sided operator is a single product of one left and one ri
 - [Adjoint Pair of $L$ and $R$ Operators](adjoint-pair-of-l-and-r-operators.html), for the plain adjoint and its comparison with the other adjoints.
 - [The Hermitian Pair of Operators Acting on Two Sides](the-hermitian-pair-of-operators-acting-on-two-sides.html), for the real subcone $\tilde Q_2=\tilde Q^{*}$.
 - [Matrix Representations Conventions](matrix-representations-conventions.html), for the $2\times2$ unit images, the four left and four right matrices, the exchange $\mathsf P$ and the sixteen basis operators entry by entry.
-- [Conventions of the Matrix Models](../articles_physics/matrix-representations-conventions.html), for the explicit chiral matrices of one frame, the Peirce match and the chirality.

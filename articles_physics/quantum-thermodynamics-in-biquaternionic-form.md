@@ -88,13 +88,13 @@ $$
 The eigenvalues of $\tilde{Ϛ}_{\Psi}$ are the level populations, $\eta_{\pm}=\tfrac12(1\pm\tanh x)$ with $\eta_{+}$ the ground-state population, and the entropy is the binary entropy of the pair:
 
 $$
-\boxed{\;S=-\eta_{+}\log\eta_{+}-\eta_{-}\log\eta_{-}=\log 2+\log\cosh x-x\tanh x\;}.
+\boxed{\;S=-\eta_{+}\log\eta_{+}-\eta_{-}\log\eta_{-}=\ln 2+\log\cosh x-x\tanh x\;}.
 $$
 
 The free energy is $F=E-S/\beta$, which also equals $-\beta^{-1}\log Z$:
 
 $$
-F=h_t-\frac{\log 2+\log\cosh x}{\beta}.
+F=h_t-\frac{\ln 2+\log\cosh x}{\beta}.
 $$
 
 The **heat capacity** is a fluctuation. Differentiating $E$ at fixed spectrum,
@@ -185,7 +185,7 @@ In the framework each of $A$, $E$, $S$, $F$ is a scalar obtained by the Hermitia
 
 The limits test the signs and the normalizations of the preceding sections, and they display where the convergence condition bites.
 
-**Low temperature, $\beta\to\infty$ ($T\to0$).** Since $\tanh x\to1$ and $\log\cosh x-x\tanh x\to-\log2$,
+**Low temperature, $\beta\to\infty$ ($T\to0$).** Since $\tanh x\to1$ and $\log\cosh x-x\tanh x\to-\ln2$,
 
 $$
 \vec s_{\Psi}\to-\vec u_\Psi,\qquad
@@ -209,20 +209,20 @@ $$
 the maximally mixed state, and
 
 $$
-E\to h_t,\qquad S\to\log 2,\qquad C\to0,\qquad F=-\frac{\log Z}{\beta}\to-\infty .
+E\to h_t,\qquad S\to\ln 2,\qquad C\to0,\qquad F=-\frac{\log Z}{\beta}\to-\infty .
 $$
 
-The internal energy tends to the arithmetic mean $h_t$ of the two levels, which are equally populated; the entropy tends to $\log2$, the maximum for a two-state system — and $\log d$ with $d$ the module's dimension in general, so that this ceiling is the $d=2$ case and not a claim about the matrix rung; and the heat capacity vanishes because the populations are already equal and further heating changes nothing. The free energy diverges as $-(\log2)/\beta$: when $Z$ tends to the finite degeneracy $2$, $-T\log Z$ diverges in $T$, not in the state.
+The internal energy tends to the arithmetic mean $h_t$ of the two levels, which are equally populated; the entropy tends to $\ln2$, the maximum for a two-state system — and $\log d$ with $d$ the module's dimension in general, so that this ceiling is the $d=2$ case and not a claim about the matrix rung; and the heat capacity vanishes because the populations are already equal and further heating changes nothing. The free energy diverges as $-(\ln2)/\beta$: when $Z$ tends to the finite degeneracy $2$, $-T\log Z$ diverges in $T$, not in the state.
 
 | Quantity | $\beta\to\infty$ ($T\to0$) | $\beta\to0$ ($T\to\infty$) |
 |---|---|---|
 | $\tilde{Ϛ}_{\Psi}$ | $\tilde\Pi_{\mathrm{id}}(-\vec u_\Psi)$ (pure) | $\tfrac12 e_t$ (maximally mixed) |
 | $E$ | $h_t-\lvert\vec h_\Psi\rvert$ | $h_t$ |
-| $S$ | $0$ | $\log 2$ |
+| $S$ | $0$ | $\ln 2$ |
 | $F$ | $h_t-\lvert\vec h_\Psi\rvert$ | $-\infty$ |
 | $C$ | $0$ | $0$ |
 
-The high-temperature limit is exactly where the convergence condition of the second section acts. The qubit's $Z\to2$ is finite, so the limit exists and gives $S\to\log2$. For the harmonic oscillator, $Z\to\infty$ as $\beta\to0^+$, so no state at $\beta=0$ exists and the entropy has no finite high-temperature limit. That difference is invisible in the finite-level formulas alone; it is a property of the spectrum, and it is why the convergence of $Z$ was treated above as content.
+The high-temperature limit is exactly where the convergence condition of the second section acts. The qubit's $Z\to2$ is finite, so the limit exists and gives $S\to\ln2$. For the harmonic oscillator, $Z\to\infty$ as $\beta\to0^+$, so no state at $\beta=0$ exists and the entropy has no finite high-temperature limit. That difference is invisible in the finite-level formulas alone; it is a property of the spectrum, and it is why the convergence of $Z$ was treated above as content.
 
 ## The KMS Condition as the Characterisation of the Same State
 
@@ -249,11 +249,11 @@ Three statements travel under the name. The **Nernst heat theorem** says $S\to S
 **The Nernst form is a substitution, and it is best written in $N$.** Write $N$ for the quaternionic norm of the state, $N=\tfrac14(1-|\vec s_\Psi|^{2})=\tfrac14\operatorname{sech}^{2}x$ with $x=\beta|\vec h_\Psi|$; it is the quantity that vanishes at the pure states and reaches $\tfrac14$ at the centre. Inverting gives $\cosh x=1/(2\sqrt N)$ and $\tanh x=\sqrt{1-4N}$, so the entropy of the preceding sections becomes a function of one variable,
 
 $$
-S=\log 2+\log\cosh x-x\tanh x
-=\log 2-\tfrac12\log(4N)-\sqrt{1-4N}\;\operatorname{artanh}\sqrt{1-4N}.
+S=\ln 2+\log\cosh x-x\tanh x
+=\ln 2-\tfrac12\log(4N)-\sqrt{1-4N}\;\operatorname{artanh}\sqrt{1-4N}.
 $$
 
-**The two infinities cancel, and the cancellation is the theorem.** As $N\to0$ the term $-\tfrac12\log(4N)$ diverges to $+\infty$ and $\operatorname{artanh}\sqrt{1-4N}$ diverges with it; their difference tends to $-\log2$, which cancels the $\log2$ and leaves zero. Verified from $N=\tfrac14$ down to $N=4.5\times10^{-5}$: the two expressions for $S$ agree to $1.3\times10^{-13}$.
+**The two infinities cancel, and the cancellation is the theorem.** As $N\to0$ the term $-\tfrac12\log(4N)$ diverges to $+\infty$ and $\operatorname{artanh}\sqrt{1-4N}$ diverges with it; their difference tends to $-\ln2$, which cancels the $\ln2$ and leaves zero. Verified from $N=\tfrac14$ down to $N=4.5\times10^{-5}$: the two expressions for $S$ agree to $1.3\times10^{-13}$.
 
 **The approach is logarithmic in $N$, and that is the quantitative content of the law here.** Expanding the same expression at small $N$,
 
@@ -261,7 +261,7 @@ $$
 S=-N\log N+N+O\bigl(N^{2}\log N\bigr),\qquad \frac{dS}{dN}=\log\frac1N+O(1),
 $$
 
-with the remainder confirmed to the stated order across seven decades of $N$. So the derivative diverges: **the entropy is infinitely sensitive to the last of the distance to the boundary, while the distance itself is exponentially small in $x$.** Since $N\propto e^{-2x}$, every halving of $N$ costs the same increment of $x$, tending to $\tfrac12\log 2=0.346573590$ — measured as $0.347814$ at $x=3$ and $0.346574$ at $x=8$. Reaching $N=0$ takes infinitely many halvings of a quantity that never reaches zero, which is Nernst's unattainability restated as a statement about one function.
+with the remainder confirmed to the stated order across seven decades of $N$. So the derivative diverges: **the entropy is infinitely sensitive to the last of the distance to the boundary, while the distance itself is exponentially small in $x$.** Since $N\propto e^{-2x}$, every halving of $N$ costs the same increment of $x$, tending to $\tfrac12\ln 2=0.346573590$ — measured as $0.347814$ at $x=3$ and $0.346574$ at $x=8$. Reaching $N=0$ takes infinitely many halvings of a quantity that never reaches zero, which is Nernst's unattainability restated as a statement about one function.
 
 **Unattainability itself is imported, and honestly so.** "In a finite number of operations" quantifies over operations, and no algebraic identity constrains how many are allowed or what they cost. What the algebra supplies is the geometric half. The boundary $N=0$ is a level set of $N$, every reversible motion preserves $N$, so no reversible process moves along the thermal curve at all — the result of *What the Biquaternion Algebra Cannot Do*, where the Gibbs path is shown to lie on no orbit of the reversible group. In this setting the unattainability formulation is therefore **equivalent to "the thermal path is not an orbit"**, and the resource bound that turns it into a law about engines is added from outside.
 
@@ -270,7 +270,7 @@ with the remainder confirmed to the stated order across seven decades of $N$. So
 $$
 Z=2e^{-\beta h_t},\qquad
 \tilde{Ϛ}_{\Psi,\beta}=\tfrac12 e_t,\qquad
-\vec s_{\Psi}=0,\qquad r=0,\qquad N=\tfrac14,\qquad S=\log 2
+\vec s_{\Psi}=0,\qquad r=0,\qquad N=\tfrac14,\qquad S=\ln 2
 $$
 
 at **every** $\beta$: the curve has collapsed to a point, the centre of the ball. Verified for $h_t$ of both signs and $\beta$ from $0$ to $10^{6}$: $S=0.693147180560$, $N=0.250000000000$, unchanged, with $C=0$ throughout and $E=h_t$ independent of temperature.
@@ -322,9 +322,9 @@ Quantum thermodynamics in biquaternionic form is the thermodynamics of the Gibbs
 
 The Gibbs state exists only when $Z$ converges: always for a finite-level system, and in the half-plane $\mathrm{Re}\,\beta>0$ for a spectrum unbounded above. The infinite-temperature boundary $\beta\to0$ is where the condition matters, and it separates the qubit ($Z\to2$) from the oscillator ($Z\to\infty$).
 
-The thermodynamic functionals of the state are the internal energy $E=2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}\tilde H_\Psi^{*})$, the entropy $S=-2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}\log\tilde{Ϛ}_{\Psi})$, the free energy $F=E-S/\beta$, and the heat capacity $C=\partial E/\partial T$. For a qubit they are $E=h_t-|\vec h_\Psi|\tanh r_x$, $S=\log2+\log\cosh x-x\tanh x$, $F=h_t-(\log2+\log\cosh x)/\beta$, and $C=x^2\mathrm{sech}^2x$ with $r_x=\beta|\vec h_\Psi|$, the Schottky form with maximum $0.439229$ at $x=1.199679$.
+The thermodynamic functionals of the state are the internal energy $E=2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}\tilde H_\Psi^{*})$, the entropy $S=-2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}\log\tilde{Ϛ}_{\Psi})$, the free energy $F=E-S/\beta$, and the heat capacity $C=\partial E/\partial T$. For a qubit they are $E=h_t-|\vec h_\Psi|\tanh r_x$, $S=\ln2+\log\cosh x-x\tanh x$, $F=h_t-(\ln2+\log\cosh x)/\beta$, and $C=x^2\mathrm{sech}^2x$ with $r_x=\beta|\vec h_\Psi|$, the Schottky form with maximum $0.439229$ at $x=1.199679$.
 
-The Gibbs state is the minimiser of $\mathcal F[\tilde{Ϛ}_{\Psi}]=2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}\tilde H_\Psi^{*})-\beta^{-1}S[\tilde{Ϛ}_{\Psi}]$, equivalently the maximiser of the entropy at fixed energy. The potentials are Legendre transforms: $S=\log Z+\beta E$ with $\partial S/\partial E=\beta$, and $F=E-TS$ with $\partial F/\partial T=-S$. The low-temperature limits are the pure ground state, $E=F=h_t-|\vec h_\Psi|$, $S=C=0$; the high-temperature limits are $\tilde{Ϛ}_{\Psi}=\tfrac12e_t$, $E=h_t$, $S=\log2$, $C=0$. The KMS condition $F_{\tilde Q_2\tilde Q_1}(t'+i\beta)=F_{\tilde Q_1\tilde Q_2}(-t')$ is the operator-algebraic characterisation of the same state, and its modular Hamiltonian $H_{\mathrm{modular}}=-\log\tilde{Ϛ}_{\Psi}=\beta(\tilde H_\Psi-Fe_t)$ lies in $\mathbb{B}_{\Psi}$. The third law is read in its three formulations: the Nernst form is a substitution, $S=\log2-\tfrac12\log(4N)-\sqrt{1-4N}\operatorname{artanh}\sqrt{1-4N}\to0$ as $N\to0$ with $S=-N\log N+N+O(N^{2}\log N)$; the unattainability form is not a theorem of the algebra but is equivalent in this setting to the Gibbs path being on no orbit of the reversible group; and the absolute-entropy form is false, since a Hamiltonian with $\vec h_\Psi=0$ gives $\tilde{Ϛ}_{\Psi,\beta}=\tfrac12e_t$, $N=\tfrac14$ and $S=\log2$ at every $\beta$.
+The Gibbs state is the minimiser of $\mathcal F[\tilde{Ϛ}_{\Psi}]=2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}\tilde H_\Psi^{*})-\beta^{-1}S[\tilde{Ϛ}_{\Psi}]$, equivalently the maximiser of the entropy at fixed energy. The potentials are Legendre transforms: $S=\log Z+\beta E$ with $\partial S/\partial E=\beta$, and $F=E-TS$ with $\partial F/\partial T=-S$. The low-temperature limits are the pure ground state, $E=F=h_t-|\vec h_\Psi|$, $S=C=0$; the high-temperature limits are $\tilde{Ϛ}_{\Psi}=\tfrac12e_t$, $E=h_t$, $S=\ln2$, $C=0$. The KMS condition $F_{\tilde Q_2\tilde Q_1}(t'+i\beta)=F_{\tilde Q_1\tilde Q_2}(-t')$ is the operator-algebraic characterisation of the same state, and its modular Hamiltonian $H_{\mathrm{modular}}=-\log\tilde{Ϛ}_{\Psi}=\beta(\tilde H_\Psi-Fe_t)$ lies in $\mathbb{B}_{\Psi}$. The third law is read in its three formulations: the Nernst form is a substitution, $S=\ln2-\tfrac12\log(4N)-\sqrt{1-4N}\operatorname{artanh}\sqrt{1-4N}\to0$ as $N\to0$ with $S=-N\log N+N+O(N^{2}\log N)$; the unattainability form is not a theorem of the algebra but is equivalent in this setting to the Gibbs path being on no orbit of the reversible group; and the absolute-entropy form is false, since a Hamiltonian with $\vec h_\Psi=0$ gives $\tilde{Ϛ}_{\Psi,\beta}=\tfrac12e_t$, $N=\tfrac14$ and $S=\ln2$ at every $\beta$.
 
 The framework reproduces standard thermodynamics and claims no new law. Its addition is the interpretation: the potentials are scalar parts of $\mathbb{B}_{\Psi}$ elements, the state is a path in the Bloch ball, and the temperature is a displacement along the imaginary-time axis of $\mathbb{B}_{\Phi}$.
 
@@ -347,8 +347,8 @@ The framework reproduces standard thermodynamics and claims no new law. Its addi
 | $r_x=\beta\lvert\vec h_\Psi\rvert$ | Thermal parameter |
 | $N=\tfrac14(1-\lvert\vec s_{\Psi}\rvert^{2})=\tfrac14\operatorname{sech}^{2}x$ | Quaternionic norm of the state; $N=0$ at the pure states, $N=\tfrac14$ at the centre |
 | $E=2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}\tilde H_\Psi^{*})=h_t-\lvert\vec h_\Psi\rvert\tanh r_x$ | Internal energy |
-| $S=-2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}\log\tilde{Ϛ}_{\Psi})=\log2+\log\cosh x-x\tanh x$ | Entropy |
-| $F=E-S/\beta=h_t-(\log2+\log\cosh x)/\beta$ | Free energy |
+| $S=-2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}\log\tilde{Ϛ}_{\Psi})=\ln2+\log\cosh x-x\tanh x$ | Entropy |
+| $F=E-S/\beta=h_t-(\ln2+\log\cosh x)/\beta$ | Free energy |
 | $C=\partial E/\partial T=\beta^2\mathrm{Var}(\tilde H_\Psi)=r_x^2\mathrm{sech}^2x$ | Heat capacity (Schottky form) |
 | $A(\beta)=\log Z$, $S=A+\beta E$, $F=E-TS$ | Legendre structure |
 | $H_{\mathrm{modular}}=-\log\tilde{Ϛ}_{\Psi,\beta}=\beta(\tilde H_\Psi-Fe_t)$ | Modular Hamiltonian (in $\mathbb{B}_{\Psi}$) |

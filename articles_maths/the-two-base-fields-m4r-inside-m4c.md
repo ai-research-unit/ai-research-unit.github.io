@@ -105,7 +105,7 @@ On the real slice this is a real identity: the transpose of a real matrix is rea
 
 ## What Fails over $\mathbb{R}$
 
-**The exponential is not onto.** Over $\mathbb{C}$ the exponential is surjective onto $\mathrm{GL}_4(\mathbb{C})$, by the Jordan form and a logarithm chosen on each eigenvalue. Over $\mathbb{R}$ it is not. If $e^{X}=A$ with $X$ real, the eigenvalues of $X$ are logarithms of those of $A$; at a one-dimensional block with the eigenvalue $-2$ the only logarithm is $\log2+i\pi$, and a real $X$ would need $\log2-i\pi$ as well, which is a logarithm of no eigenvalue of $A$. Hence $\operatorname{diag}(-1,-1,-2,-3)$ has no real logarithm.
+**The exponential is not onto.** Over $\mathbb{C}$ the exponential is surjective onto $\mathrm{GL}_4(\mathbb{C})$, by the Jordan form and a logarithm chosen on each eigenvalue. Over $\mathbb{R}$ it is not. If $e^{X}=A$ with $X$ real, the eigenvalues of $X$ are logarithms of those of $A$; at a one-dimensional block with the eigenvalue $-2$ the only logarithm is $\ln2+i\pi$, and a real $X$ would need $\ln2-i\pi$ as well, which is a logarithm of no eigenvalue of $A$. Hence $\operatorname{diag}(-1,-1,-2,-3)$ has no real logarithm.
 
 **The group has two components.** $\mathrm{GL}_4(\mathbb{R})$ has two connected components, separated by the sign of the determinant, while $\mathrm{GL}_4(\mathbb{C})$ is connected. The exponential lands in the component of positive determinant, and even there not onto it.
 

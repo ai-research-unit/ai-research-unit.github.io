@@ -112,7 +112,7 @@ $$
 
 ## Worked Examples
 
-**Example (the Bernoulli shift).** With $E=\{0,1\}$ and $p=\frac12,\frac12$ the shift is the symbolic form of the doubling map; it is ergodic and mixing and its entropy is $\log2$, the digit partition being a generator. The mixing excludes every eigenvalue of $S$ other than $1$, so the orthogonal complement of the constants carries no point spectrum, in contrast with the rotation.
+**Example (the Bernoulli shift).** With $E=\{0,1\}$ and $p=\frac12,\frac12$ the shift is the symbolic form of the doubling map; it is ergodic and mixing and its entropy is $\ln2$, the digit partition being a generator. The mixing excludes every eigenvalue of $S$ other than $1$, so the orthogonal complement of the constants carries no point spectrum, in contrast with the rotation.
 
 **Example (the rotation).** Let $E=\mathbb R/\mathbb Z$, let $\mu$ be the Lebesgue measure and let the process be $X_n=x_0+n\alpha$ modulo one with $\alpha$ irrational, so that the shift acts as the rotation by $\alpha$. The shift operator has the eigenvalues $\exp(2\pi im\alpha)$, $m\in\mathbb Z$, on the characters, hence the full circle of eigenvalues; the process is ergodic and not weakly mixing, and it is rigid. This is the boundary of the hierarchy at which the shift fails to be mixing.
 

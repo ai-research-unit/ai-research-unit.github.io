@@ -60,7 +60,7 @@ since $L(\tilde a)=R(\tilde a)$ says $\tilde a\tilde X=\tilde X\tilde a$ for eve
 
 ## Consequences
 
-**For a gauge group.** A left-acting group applies $L(g)$ to the state, and $L(g)$ has one slot only: there is no second side for it to distinguish. A chiral gauge action would need the group to act differently according to a side, and the left slot carries no side to act on. The wall is a corollary of the commutation identity and not an accident of a particular group; the physics is in [Chiral Fermions in the Biquaternion Framework](../articles_physics/chiral-fermions-in-the-biquaternion-framework.html).
+**For a gauge group.** A left-acting group applies $L(g)$ to the state, and $L(g)$ has one slot only: there is no second side for it to distinguish. A chiral gauge action would need the group to act differently according to a side, and the left slot carries no side to act on. The wall is a corollary of the commutation identity and not an accident of a particular group.
 
 **For the mass.** A term that distinguishes sides must contain a right multiplication; a central number has none, so a mass coefficient that is a number acts alike on the two sides of the equation. The algebra's own side distinction is a right multiplication.
 
@@ -105,6 +105,4 @@ Chirality is the side on which the rotor multiplies: $L(\tilde\Lambda)$ on the l
 - [From the Spin Group to the Spin of a Single Rotor](from-the-spin-group-to-the-spin-of-a-single-rotor.html), for the reason one-sided multiplication is not multiplicative and the two-sided action is forced on space.
 - [The Complete Polar Decomposition of an $n$-Regular Biquaternion](the-complete-polar-decomposition-of-an-n-regular-biquaternion.html), for the word and its four factors.
 - [Biquaternion Rotations and Lorentz Transformations](biquaternion-rotations-and-lorentz-transformations.html), for the rotor as the unit element and the compact part.
-- [Biquaternion Physical Interpretation of Operator Chirality](../articles_physics/biquaternion-physical-interpretation-of-operator-chirality.html), for the sides read into a field equation.
-- [Chiral Fermions in the Biquaternion Framework](../articles_physics/chiral-fermions-in-the-biquaternion-framework.html), for the two-component notation, the commutation identity as the obstruction to a chiral gauge action, and the charge element.
 - David Hestenes, *Space-Time Algebra* (Gordon and Breach, 1966), for multiplication on one side as the action on a field.

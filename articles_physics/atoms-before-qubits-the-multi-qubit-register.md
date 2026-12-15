@@ -89,3 +89,4 @@ of which there are $2^{n}$ and which are linearly independent. The sector is the
 - [The Register Is a Peirce Family](../articles_maths/the-register-is-a-peirce-family.html), for the same values read in an idempotent basis.
 - [The Index Is the Tensor Factor](../articles_maths/the-index-is-the-tensor-factor.html), for the register that the sector is isomorphic to.
 - [Quantum Gates and Circuits in Biquaternionic Form](quantum-gates-and-circuits-in-biquaternionic-form.html), for the gate action once the sector is identified.
+- [Biquaternion Registers: Tensor Products, Partial Trace and Entanglement](../articles_maths/biquaternion-registers-tensor-products-partial-trace-and-entanglement.html). The proof-level algebraic statement in Part VI; this physics article is its adaptation and numerical check.

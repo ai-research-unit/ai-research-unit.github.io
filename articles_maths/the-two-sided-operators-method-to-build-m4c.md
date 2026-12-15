@@ -2,7 +2,7 @@
 
 ## Introduction
 
-**The problem.** The algebra $M_4(\mathbb{C})$ is usually introduced as the algebra of $4\times4$ matrices, with the sixteen matrix units $E_{ij}$ as its basis. That presentation starts from matrices. The physics of the corpus starts from the biquaternion algebra $\mathbb{B}$, and the matrices that appear there are left multiplications, right multiplications and the Clifford generators. The matrix units are not the objects the physics uses.
+**The problem.** The algebra $M_4(\mathbb{C})$ is usually introduced as the algebra of $4\times4$ matrices, with the sixteen matrix units $E_{ij}$ as its basis. That presentation starts from matrices. The companion corpus starts from the biquaternion algebra $\mathbb{B}$, and the matrices that appear there are left multiplications, right multiplications and the Clifford generators. The matrix units are not the objects the companion reading uses.
 
 **The method.** Start from $\mathbb{B}$ and its carrier $\mathbb{B}\cong\mathbb{C}^4$. For $a,b\in\mathbb{B}$ define the two one-sided operators $L_a(x)=ax$ and $R_b(x)=xb$. The products $L_{a}R_{b}$, and their sums, form an algebra of operators on a four-dimensional space. That algebra is the whole of $\operatorname{End}_{\mathbb{C}}(\mathbb{B})$. Choosing the coefficient basis of $\mathbb{B}$ turns the operators into $4\times4$ matrices, and the method produces sixteen explicit matrices $L_{\mathrm{axf},e_\mu}R_{\mathrm{axf},e_\nu}$. This article builds the algebra that way, displays the sixteen matrices, and proves the properties that make them the matrices to use.
 
@@ -441,7 +441,7 @@ $$
 
 **Proof.** The length is the rank of the coefficient matrix (Theorem of §*The Coefficient Matrix and the Length*). The expansion has four nonzero coefficients in a permutation pattern, so the coefficient matrix has rank four.
 
-**The meaning.** The matrix units are the worst possible basis for the product: each of them needs four two-sided operators. A physics table written in matrix units hides a factor of four in every entry. A table written in the method's basis shows one product per entry.
+**The meaning.** The matrix units are the worst possible basis for the product: each of them needs four two-sided operators. A companion table written in matrix units hides a factor of four in every entry. A table written in the method's basis shows one product per entry.
 
 ## The Peirce Dictionary
 
@@ -513,12 +513,12 @@ $$
 2. **The product is closed up to sign.** The thirty-two matrices $\pm L_{\mathrm{axf},e_\mu}R_{\mathrm{axf},e_\nu}$ form a group. Products, inverses and powers stay in a finite set. In the matrix-unit basis the product of two basis elements is either zero or a third, but the coefficients of a general product spread over sixteen terms.
 3. **The coefficients are traces.** Orthogonality gives $c_{\mu\nu}=\tfrac14\operatorname{tr}(L_{\mathrm{axf},e_\mu}{R_{\mathrm{axf},e_\nu}}^{*}A)$ with norm $2$. There is no linear system to solve.
 4. **The coefficient rank is the length.** The least number of products is the rank of a $4\times4$ matrix. This is the natural measure of complexity of an operator, and it is basis-independent.
-5. **The physics matrices are sparse in this basis.** The grading projectors, the mass bilinear and the Lorentz generators are linear combinations of a few basis operators with coefficients in $\{1,-1,i,-i\}$.
+5. **The companion matrices are sparse in this basis.** The grading projectors, the mass bilinear and the Lorentz generators are linear combinations of a few basis operators with coefficients in $\{1,-1,i,-i\}$.
 6. **The matrix units are the wrong default.** Every $E_{ij}$ has length four. A table in matrix units overstates the number of products by a factor of four in every entry.
 
 **The caveat.** The matrix units remain the canonical basis of the abstract algebra: they are the definition of the product, and the theorems of the category are stated in them. The eigenbasis remains canonical for spectral theory. The Peirce basis remains canonical for the chiral blocks. The sixteen matrices are the default for the operator question, not a replacement for the others.
 
-**A test.** Take a matrix from a physics table. If it is a projector, a field strength or a mass term, it has a short expression in the method's basis. Compute the sixteen traces and the rank. If the rank is small, the matrix is a short product, and the table is hiding a product structure. If the rank is four, the matrix is a genuinely complicated operator.
+**A test.** Take a matrix from a companion table. If it is a projector, a field strength or a mass term, it has a short expression in the method's basis. Compute the sixteen traces and the rank. If the rank is small, the matrix is a short product, and the table is hiding a product structure. If the rank is four, the matrix is a genuinely complicated operator.
 
 ## A Worked Example
 
@@ -575,7 +575,6 @@ $$
 
 ## Further Reading
 
-- [Why AXF Matrices instead of Pauli and Gamma Matrices](../articles_physics/the-axf-matrices-axis-free-integer-entries.html#why-the-pauli-and-the-gamma-displays-are-refused), for the reasons the AXF matrices replace the Pauli and gamma matrices.
 - [Operators Acting on Two Sides](operators-acting-on-two-sides.html), for the construction and the product question.
 - [The $M_4(\mathbb{C})$ Axis-Free Representation](m4c-axis-free-representation.html), for the left regular model and its trace and determinant.
 - [The Polarized Module of the Biquaternion Algebra](the-polarized-module-of-the-biquaternion-algebra.html), for the Peirce basis, the chiral blocks and the matrix units $L_{\mathrm{pau},P_i}R_{\mathrm{pau},P_j}$.
@@ -583,5 +582,4 @@ $$
 - [The Operators of the Peirce Decomposition of $M_4(\mathbb{C})$](the-operators-of-the-peirce-decomposition-of-m4c.html), for the operators $L_a,R_a,L_{a}R_{b}$ on the sixteen-dimensional algebra.
 - [The Coefficient Matrix of a Two-Sided Operator: A Worked Computation](the-coefficient-matrix-of-a-two-sided-operator-a-worked-computation.html), for the sixteen traces, the rank and the factorisation of one matrix.
 - [The Numerical Range of the Two-Sided Operators of $M_4(\mathbb{C})$](the-numerical-range-of-the-two-sided-operators-of-m4c.html), for the field of values of the two-sided operator on the sixteen-dimensional algebra.
-- [Conventions of the Matrix Models](../articles_physics/matrix-representations-conventions.html), for the explicit chiral matrices of one frame, §*The Clifford Structure and the Frame*.
 - [The Enveloping Operator Algebra of the Biquaternion Algebra and the Bi-module Structure](the-enveloping-operator-algebra-of-the-biquaternion-algebra-and-the-bi-module-structure.html), for the abstract theorem $\mathbb{B}\otimes\mathbb{B}_{\mathrm{opp}}\cong\operatorname{End}_{\mathbb{C}}(\mathbb{B})$.

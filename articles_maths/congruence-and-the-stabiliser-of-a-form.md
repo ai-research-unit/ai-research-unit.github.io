@@ -94,7 +94,7 @@ so the same congruence carries the definite form to the first Gram matrix, of de
 
 ### The Indefinite Form
 
-On $\mathbb{R}^{4}$ with the form of signature $(1,3)$ the congruence class is the Lorentz class, its stabiliser is $\operatorname{O}(1,3)$, and the transport $C^{-1}TC$ is the change of the Lorentz frame of the physics articles.
+On $\mathbb{R}^{4}$ with the form of signature $(1,3)$ the congruence class is the Lorentz class, its stabiliser is $\operatorname{O}(1,3)$, and the transport $C^{-1}TC$ is the change of the Lorentz frame of the companion articles.
 
 ### The Biquaternion Algebra
 

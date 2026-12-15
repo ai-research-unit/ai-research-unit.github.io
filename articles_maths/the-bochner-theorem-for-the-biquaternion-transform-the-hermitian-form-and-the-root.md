@@ -92,7 +92,7 @@ The roots of $-1$ fall into three families (*Square Roots of Minus One, Zero and
 | real | $\pm\mu$, $\mu$ unit real | $-\mu$ | $-\mu$ |
 | genuinely complex | $b\mu+d\nu i$, $\mu\perp\nu$, $b^{2}-d^{2}=1$ | $-b\mu-d\nu i$ | $-b\mu+d\nu i$ |
 
-The distinction of the columns is the point of the table: the quaternion conjugation acts on the quaternion factor alone, while the Hermitian conjugation conjugates the complex coefficients as well, and for the genuinely complex roots the two disagree on the sign of the $d\nu i$ term. The first two families are the **degenerate** roots of the physics companion, and the criterion below singles them out.
+The distinction of the columns is the point of the table: the quaternion conjugation acts on the quaternion factor alone, while the Hermitian conjugation conjugates the complex coefficients as well, and for the genuinely complex roots the two disagree on the sign of the $d\nu i$ term. The first two families are the **degenerate** roots of the companion article, and the criterion below singles them out.
 
 ### The Character Is $*$-Unitary Exactly for a Anti-Self-Adjoint Root
 
@@ -303,6 +303,5 @@ Bochner's theorem for the biquaternion transform is a theorem about the general 
 - [Quaternion Harmonic Analysis](quaternion-harmonic-analysis.html), for the quaternion case that does hold, the positivity theorem of the real roots.
 - [Positive Definite Functions and Hermitian Kernels](positive-definite-functions-and-hermitian-kernels.html), [Reproducing Kernel Hilbert Spaces](reproducing-kernel-hilbert-spaces.html) and [Positive Definite Distributions](positive-definite-distributions.html), for Bochner's theorem, the Aronszajn theorem and the Bochner–Schwartz theorem in the classical setting.
 - [Conventions in Mathematics](algebra-and-element-conventions.html), for the symbols of the roots, the conjugations and the pairings.
-- [The Four Products: Composition, Probability, Causality and the Indefinite Form](../articles_physics/the-four-products-composition-probability-causality-and-the-indefinite-form.html), the physics counterpart, for the physical reading of the same theorem.
 - S. Bochner, "Monotone Funktionen, Stieltjessche Integrale und harmonische Analyse", *Mathematische Annalen* **108** (1933) 378–410, for the classical theorem that a normalised positive-definite function is the Fourier transform of a measure.
 - S. Georgiev, J. Morais, K. I. Kou, and W. Sprößig, "Bochner–Minlos theorem and quaternion Fourier transform", in *Quaternion and Clifford–Fourier Transforms and Wavelets*, Trends in Mathematics (Springer, 2013), 105–120, for the quaternion theorem whose biquaternionic counterpart fails at the genuinely complex roots.

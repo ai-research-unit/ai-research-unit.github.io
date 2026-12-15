@@ -153,7 +153,7 @@ and in the scalar one-variable case it is $\partial L/\partial w - \frac{d}{dx}\
 
 *Proof.* The first variation is $\int(\partial/\partial w Lv + \partial L/\partial p\cdot\nabla v)$; integrating the second term by parts, the boundary contribution vanishing for compactly supported $v$, gives $\int(\partial L/\partial w-\nabla\cdot \partial L/\partial p)v$. The identification of the density is then unique by the fundamental lemma.
 
-The functional derivative is the object whose vanishing is the stationarity condition: a differentiable functional has an extremum only where $\delta J/\delta w=0$, and the Euler–Lagrange equation is that condition written out. It is the object that the physics articles of the corpus write when they vary an action with respect to a field.
+The functional derivative is the object whose vanishing is the stationarity condition: a differentiable functional has an extremum only where $\delta J/\delta w=0$, and the Euler–Lagrange equation is that condition written out. It is the object that the companion articles of the corpus write when they vary an action with respect to a field.
 
 **Remark (the discrete approximation).** The equation may also be obtained by discretising the functional rather than by differentiating it. Divide $[a,b]$ into $N$ segments of length $h$ with nodes $x_m$, interpolate $w$ at the nodes by the values $y_m=w(x_m)$ with $y_0,y_N$ fixed, and replace the functional by
 $$

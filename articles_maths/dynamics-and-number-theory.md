@@ -3,7 +3,7 @@
 
 ## Introduction
 
-The dynamical systems of arithmetic origin are those whose orbits encode the arithmetic of a number: the **Gauss map** $x\mapsto\{1/x\}$ produces the continued fraction expansion of $x$ and is ergodic with respect to the Gauss measure $\frac{dx}{(1+x)\log2}$, so that the arithmetic statistics of almost every real number become an instance of the Birkhoff ergodic theorem; the **$\beta$-transformation** $x\mapsto\beta x\bmod1$ produces the expansions in a non-integer base and has entropy $\log\beta$; the rotations of the circle produce the Sturmian codings and the three-distance structure; and the whole continued fraction theory reappears as the symbolic dynamics of the **geodesic flow on the modular surface**, whose return map to a cross-section is the Gauss map. The subject is therefore the meeting point of three theories: the ergodic theory of *Ergodic Theory*, the symbolic dynamics of *Symbolic Dynamics*, and the homogeneous dynamics of *Homogeneous Dynamics*, *Ratner's Theorems* and *Equidistribution*. What is specific to the subject is that the invariant measure, the entropy and the recurrence rates carry arithmetic information — the mean rate of growth of the continued fraction denominators is $\frac{\pi^2}{12\log2}$, the entropy of the Gauss map is $\frac{\pi^2}{6\log2}$, the almost-sure geometric mean of the partial quotients is the Khinchin constant — so that the dynamics computes arithmetic constants.
+The dynamical systems of arithmetic origin are those whose orbits encode the arithmetic of a number: the **Gauss map** $x\mapsto\{1/x\}$ produces the continued fraction expansion of $x$ and is ergodic with respect to the Gauss measure $\frac{dx}{(1+x)\ln2}$, so that the arithmetic statistics of almost every real number become an instance of the Birkhoff ergodic theorem; the **$\beta$-transformation** $x\mapsto\beta x\bmod1$ produces the expansions in a non-integer base and has entropy $\log\beta$; the rotations of the circle produce the Sturmian codings and the three-distance structure; and the whole continued fraction theory reappears as the symbolic dynamics of the **geodesic flow on the modular surface**, whose return map to a cross-section is the Gauss map. The subject is therefore the meeting point of three theories: the ergodic theory of *Ergodic Theory*, the symbolic dynamics of *Symbolic Dynamics*, and the homogeneous dynamics of *Homogeneous Dynamics*, *Ratner's Theorems* and *Equidistribution*. What is specific to the subject is that the invariant measure, the entropy and the recurrence rates carry arithmetic information — the mean rate of growth of the continued fraction denominators is $\frac{\pi^2}{12\ln2}$, the entropy of the Gauss map is $\frac{\pi^2}{6\ln2}$, the almost-sure geometric mean of the partial quotients is the Khinchin constant — so that the dynamics computes arithmetic constants.
 
 The article begins with the Gauss map: the continued fraction algorithm, the expansion $x=[0;a_1,a_2,\dots]$, the Gauss measure and its invariance, the **Gauss–Kuzmin theorem** on the distribution of the iterates and its rate, and the **Gauss–Kuzmin–Wirsing operator** with its spectral gap. The statistics follow: the law of the partial quotients, the infinite mean, the law of large numbers and the constant of Lévy, the theorem of Khinchin on the geometric mean, the central limit theorem for the digits, and the relation of the expansion to the Diophantine approximation, with the Khinchin and Jarník theorems and the dimension of the badly approximable numbers. The article then turns to the **homogeneous dynamics** of the modular group: the modular surface, the geodesic flow, the cross-section whose return map is the Gauss map, the ergodicity and mixing of the flow, and the equidistribution results that put the continued fraction statistics into the framework of *Homogeneous Dynamics* and *Ratner's Theorems*. It closes with the further arithmetic systems: the $\beta$-shifts, the rotations and the three-distance theorem, the theorem of Furstenberg on the $\times2$ and $\times3$ orbits, and the open problems of the arithmetic dynamics, the Collatz map among them.
 
@@ -32,13 +32,13 @@ $$
 **Theorem (the Gauss measure).** The measure
 
 $$
-\boxed{\;\mu(A)=\frac1{\log2}\int_A\frac{dx}{1+x} \qquad (A \subseteq(0,1] \text{ measurable})\;}
+\boxed{\;\mu(A)=\frac1{\ln2}\int_A\frac{dx}{1+x} \qquad (A \subseteq(0,1] \text{ measurable})\;}
 $$
 
-is $T$-invariant and ergodic; it is the unique absolutely continuous invariant probability measure of the Gauss map. Its density $\frac{1}{(1+x)\log2}$ is the **Gauss density**, and the invariance is the identity
+is $T$-invariant and ergodic; it is the unique absolutely continuous invariant probability measure of the Gauss map. Its density $\frac{1}{(1+x)\ln2}$ is the **Gauss density**, and the invariance is the identity
 
 $$
-\frac1{\log2}\int_0^1\frac{f(Tx)}{1+x}\,dx=\frac1{\log2}\int_0^1\frac{f(x)}{1+x}\,dx ,
+\frac1{\ln2}\int_0^1\frac{f(Tx)}{1+x}\,dx=\frac1{\ln2}\int_0^1\frac{f(x)}{1+x}\,dx ,
 $$
 
 which for the branches $T|_{(\frac{1}{k+1},\frac1k]}(x)=\frac1x-k$ reduces to a telescoping sum.
@@ -67,7 +67,7 @@ $$
 (\mathcal Pf)(x)=\sum_{k\ge1}\frac{1}{(x+k)^2}f\Bigl(\frac1{x+k}\Bigr),
 $$
 
-acting on the functions on $[0,1]$; the Gauss density $h(x)=\frac{1}{(1+x)\log2}$ satisfies $\mathcal Ph=h$, and more generally $\mathcal P$ is the adjoint of the Koopman operator $f\mapsto f\circ T$ with respect to the Lebesgue measure, so that $\mu$ is invariant exactly when $h$ is a fixed point.
+acting on the functions on $[0,1]$; the Gauss density $h(x)=\frac{1}{(1+x)\ln2}$ satisfies $\mathcal Ph=h$, and more generally $\mathcal P$ is the adjoint of the Koopman operator $f\mapsto f\circ T$ with respect to the Lebesgue measure, so that $\mu$ is invariant exactly when $h$ is a fixed point.
 
 **Theorem (spectral gap; Wirsing, Babenko, Mayer).** The operator $\mathcal P$ acting on a suitable Banach space of holomorphic functions on the disc $|z-1|<r$ with $r>\frac12$, or on the functions of bounded variation on $[0,1]$, has the eigenvalue $1$ with a simple eigenfunction the Gauss density, its remaining spectrum inside a disc of radius strictly less than $1$, and in particular an isolated second eigenvalue $\lambda_2=-0.303663\ldots$, the **Gauss–Kuzmin–Wirsing constant**; consequently the convergence in the Gauss–Kuzmin theorem is exponentially fast with rate $|\lambda_2|$ up to the logarithmic factor of the variation norm.
 
@@ -84,12 +84,12 @@ $$
 with $\mathcal T(0,y)=(0,y)$ and $\mathcal T(x,0)$ defined by continuity; it preserves the probability measure
 
 $$
-d\bar\mu=\frac{1}{\log2}\,\frac{dx\,dy}{(1+xy)^2},
+d\bar\mu=\frac{1}{\ln2}\,\frac{dx\,dy}{(1+xy)^2},
 $$
 
 projects onto the Gauss map in the first coordinate and onto the backward continued fraction map in the second, and is the two-dimensional system whose return map is the cross-section of the modular flow of the next section.
 
-**Remark (normalisation and invariance).** The density $\frac{1}{\log2}(1+xy)^{-2}$ is a probability density on the square: the inner integral is $\int_0^1\frac{dx}{(1+xy)^2}=\frac{1}{1+y}$, and $\frac1{\log2}\int_0^1\frac{dy}{1+y}=1$. The invariance of $\bar\mu$ under $\mathcal T$ is the two-dimensional form of the telescoping identity that gives the invariance of the Gauss measure, and it is proved by the same change of variables in each of the branches.
+**Remark (normalisation and invariance).** The density $\frac{1}{\ln2}(1+xy)^{-2}$ is a probability density on the square: the inner integral is $\int_0^1\frac{dx}{(1+xy)^2}=\frac{1}{1+y}$, and $\frac1{\ln2}\int_0^1\frac{dy}{1+y}=1$. The invariance of $\bar\mu$ under $\mathcal T$ is the two-dimensional form of the telescoping identity that gives the invariance of the Gauss measure, and it is proved by the same change of variables in each of the branches.
 
 **Theorem (exactness and decorrelation).** The Gauss map is exact: the tail $\sigma$-algebra $\bigcap_{n\ge0}T^{-n}\mathcal B$ is trivial, and consequently it is ergodic and mixing for the Gauss measure. The decay of correlations of Hölder functions is exponential, with the rate given by the spectral radius of the Gauss–Kuzmin–Wirsing operator on the complement of the eigenvalue $1$; the natural extension inherits the exponential mixing, and it is Bernoulli, so the continued fraction process is Bernoulli up to the natural extension. The mixing is the dynamical statement behind the convergence of the distributions in the Gauss–Kuzmin theorem and behind the limit theorems of the next section.
 
@@ -102,28 +102,28 @@ projects onto the Gauss map in the first coordinate and onto the backward contin
 **Theorem (law of the partial quotients).** The partial quotient $a_1$ has the distribution
 
 $$
-\mu(a_1=k)=\frac1{\log2}\log\Bigl(1+\frac1{k(k+2)}\Bigr)=\log_2\frac{(k+1)^2}{k(k+2)}, \qquad k \ge1,
+\mu(a_1=k)=\frac1{\ln2}\log\Bigl(1+\frac1{k(k+2)}\Bigr)=\log_2\frac{(k+1)^2}{k(k+2)}, \qquad k \ge1,
 $$
 
-so that $\mu(a_1=1)=\log_2\frac43=0.41504\ldots$ and the distribution of $a_n$ converges to the same law; the mean of $a_1$ is infinite, $\int a_1\,d\mu=\infty$, because the tail is $\mu(a_1=k)\sim\frac1{k^2\log2}$.
+so that $\mu(a_1=1)=\log_2\frac43=0.41504\ldots$ and the distribution of $a_n$ converges to the same law; the mean of $a_1$ is infinite, $\int a_1\,d\mu=\infty$, because the tail is $\mu(a_1=k)\sim\frac1{k^2\ln2}$.
 
-*Proof.* The set $\{a_1=k\}$ is the interval $(\frac{1}{k+1},\frac1k]$, whose Gauss measure is $\frac{1}{\log2}\log\frac{1+1/k}{1+1/(k+1)}=\frac1{\log2}\log\frac{(k+1)^2}{k(k+2)}$; the distribution of $a_n$ converges to the law of $a_1$ by the Gauss–Kuzmin theorem, and the divergence of the mean is the divergence of the harmonic tail.
+*Proof.* The set $\{a_1=k\}$ is the interval $(\frac{1}{k+1},\frac1k]$, whose Gauss measure is $\frac{1}{\ln2}\log\frac{1+1/k}{1+1/(k+1)}=\frac1{\ln2}\log\frac{(k+1)^2}{k(k+2)}$; the distribution of $a_n$ converges to the law of $a_1$ by the Gauss–Kuzmin theorem, and the divergence of the mean is the divergence of the harmonic tail.
 
 **Theorem (law of large numbers and Lévy's constant).** For Lebesgue-almost every $x$,
 
 $$
-\boxed{\;\frac1n\log q_n\to\frac{\pi^2}{12\log2}=1.186569\ldots\;},
+\boxed{\;\frac1n\log q_n\to\frac{\pi^2}{12\ln2}=1.186569\ldots\;},
 $$
 
-the **Lévy constant**, and in particular the denominators of the convergents grow like $\exp(n\pi^2/(12\log2))$.
+the **Lévy constant**, and in particular the denominators of the convergents grow like $\exp(n\pi^2/(12\ln2))$.
 
-*Proof.* The recursion for the denominators gives $\log q_n=\log q_0+\sum_{k=1}^n\log\frac{q_k}{q_{k-1}}$, and the ratios $\frac{q_{k}}{q_{k-1}}=a_k+\frac{q_{k-2}}{q_{k-1}}$ converge to the corresponding function of $T^{k}x$; since $\frac{q_{k-2}}{q_{k-1}}\in(0,1)$, the summand is $\log(a_k+\theta_k)$ and is not $\log a_k$, and the Birkhoff ergodic theorem applied to the natural extension, whose second coordinate carries the backward digits, gives the limit as the mean of $\log(1/T^{k}x)$ along the orbit, that is $\frac1{\log2}\int_0^1\frac{-\log x}{1+x}\,dx$, since the ratios $q_k/q_{k-1}$ and $1/T^kx$ differ by a bounded factor. The value is
+*Proof.* The recursion for the denominators gives $\log q_n=\log q_0+\sum_{k=1}^n\log\frac{q_k}{q_{k-1}}$, and the ratios $\frac{q_{k}}{q_{k-1}}=a_k+\frac{q_{k-2}}{q_{k-1}}$ converge to the corresponding function of $T^{k}x$; since $\frac{q_{k-2}}{q_{k-1}}\in(0,1)$, the summand is $\log(a_k+\theta_k)$ and is not $\log a_k$, and the Birkhoff ergodic theorem applied to the natural extension, whose second coordinate carries the backward digits, gives the limit as the mean of $\log(1/T^{k}x)$ along the orbit, that is $\frac1{\ln2}\int_0^1\frac{-\log x}{1+x}\,dx$, since the ratios $q_k/q_{k-1}$ and $1/T^kx$ differ by a bounded factor. The value is
 
 $$
-\frac{\pi^2}{12\log2}=1.186569\ldots,
+\frac{\pi^2}{12\ln2}=1.186569\ldots,
 $$
 
-which is exactly half the measure-theoretic entropy $h(T)=\frac{\pi^2}{6\log2}=2.373138\ldots$ of the Gauss map; the identity $L=\frac12h(T)$ between the Lévy constant and the entropy is the arithmetic form of the relation between the entropy and the mean return time of the modular flow, established in the next section.
+which is exactly half the measure-theoretic entropy $h(T)=\frac{\pi^2}{6\ln2}=2.373138\ldots$ of the Gauss map; the identity $L=\frac12h(T)$ between the Lévy constant and the entropy is the arithmetic form of the relation between the entropy and the mean return time of the modular flow, established in the next section.
 
 **Theorem (Khinchin's theorem; the geometric mean).** For Lebesgue-almost every $x$,
 
@@ -159,7 +159,7 @@ has finitely many solutions in the rationals $\frac pq$ when $\sum_q\frac{Ξ_{\m
 
 **Definition.** The **modular surface** is the quotient $M=\mathbb{H}/SL(2,\mathbb{Z})$ of the hyperbolic plane by the modular group, a finite-volume noncompact hyperbolic surface with a cusp; the **modular flow** is the geodesic flow of the hyperbolic metric on $M$, acting on the unit tangent bundle $SM$, and the **continued fraction map** arises as the return map of the flow to a suitable cross-section: the geodesics that return to the cross-section are coded by the continued fraction expansion of their endpoint, and the successive return times of the flow to the cross-section are $2\log q_n$, so that the partial quotients are the itinerary of the geodesic and the denominators $q_n$ carry its return times.
 
-**Theorem (Artin; Series).** The geodesic flow on the modular surface is a cross-section-suspension of the Gauss map: the return map of the flow to the cross-section is conjugate to the Gauss map, the return time function is $2\log(1/x)$ up to an additive constant, and the natural extension of the Gauss map is the return map to the cross-section of the two-dimensional extension of the flow. Consequently the ergodicity of the modular flow, the mixing, and the equidistribution of its periodic orbits, are equivalent to the corresponding properties of the Gauss map. Since the mean of $\log(1/x)$ under $\mu$ is the Lévy constant $\frac{\pi^2}{12\log2}$, the mean return time is twice it, namely the entropy $\frac{\pi^2}{6\log2}$ of the Gauss map, and Abramov's formula $h_{\mathrm{flow}}=h(T)/\bar\tau$ shows that the entropy of the flow is $1$ in this normalisation.
+**Theorem (Artin; Series).** The geodesic flow on the modular surface is a cross-section-suspension of the Gauss map: the return map of the flow to the cross-section is conjugate to the Gauss map, the return time function is $2\log(1/x)$ up to an additive constant, and the natural extension of the Gauss map is the return map to the cross-section of the two-dimensional extension of the flow. Consequently the ergodicity of the modular flow, the mixing, and the equidistribution of its periodic orbits, are equivalent to the corresponding properties of the Gauss map. Since the mean of $\log(1/x)$ under $\mu$ is the Lévy constant $\frac{\pi^2}{12\ln2}$, the mean return time is twice it, namely the entropy $\frac{\pi^2}{6\ln2}$ of the Gauss map, and Abramov's formula $h_{\mathrm{flow}}=h(T)/\bar\tau$ shows that the entropy of the flow is $1$ in this normalisation.
 
 *Proof (sketch).* The strongly stable and strongly unstable manifolds of the modular flow are the horocycles; the cross-section is a set of horocycle arcs, and the return map is computed by the action of the modular group on the endpoints, which reproduces the recursion of the continued fraction algorithm.
 
@@ -181,7 +181,7 @@ has finitely many solutions in the rationals $\frac pq$ when $\sum_q\frac{Ξ_{\m
 
 ## Summary
 
-The **Gauss map** $T(x)=\{1/x\}$ generates the continued fraction expansion $x=[0;a_1,a_2,\dots]$; it preserves the **Gauss measure** $d\mu=\frac{dx}{(1+x)\log2}$, which is ergodic and is the unique absolutely continuous invariant measure, and the **Gauss–Kuzmin theorem** states that $\mu(T^{-n}A)\to\mu(A)$ exponentially, with the **Gauss–Kuzmin–Wirsing operator** $\mathcal Pf(x)=\sum_k\frac{1}{(x+k)^2}f(\frac1{x+k})$ supplying the spectral gap and the second eigenvalue $\lambda_2=-0.303663\ldots$; the natural extension $\mathcal T(x,y)=(Tx,\frac{1}{a(x)+y})$ on $[0,1]^2$ with density $\frac{1}{\log2}(1+xy)^{-2}$ makes the map invertible and Bernoulli, and gives the exponential decay of correlations. The partial quotients obey the law $\mu(a_1=k)=\log_2\frac{(k+1)^2}{k(k+2)}$ with $\mu(a_1=1)=0.41504\ldots$ and infinite mean; the **Lévy constant** $\frac1n\log q_n\to\frac{\pi^2}{12\log2}=1.186569\ldots$ gives the growth of the denominators, the **Khinchin constant** $K_0=2.6854520\ldots$ is the almost-sure geometric mean of the digits, and a **central limit theorem** holds for the logarithms of the digits. **Khinchin's approximation theorem** decides the divergence and convergence of the approximations $|x-\frac pq|<\frac{Ξ_{\mathrm{wfn}}(q)}{q}$, and the **badly approximable** numbers are exactly those with bounded partial quotients, with Hausdorff dimension $1$ by the theorem of **Jarník**.
+The **Gauss map** $T(x)=\{1/x\}$ generates the continued fraction expansion $x=[0;a_1,a_2,\dots]$; it preserves the **Gauss measure** $d\mu=\frac{dx}{(1+x)\ln2}$, which is ergodic and is the unique absolutely continuous invariant measure, and the **Gauss–Kuzmin theorem** states that $\mu(T^{-n}A)\to\mu(A)$ exponentially, with the **Gauss–Kuzmin–Wirsing operator** $\mathcal Pf(x)=\sum_k\frac{1}{(x+k)^2}f(\frac1{x+k})$ supplying the spectral gap and the second eigenvalue $\lambda_2=-0.303663\ldots$; the natural extension $\mathcal T(x,y)=(Tx,\frac{1}{a(x)+y})$ on $[0,1]^2$ with density $\frac{1}{\ln2}(1+xy)^{-2}$ makes the map invertible and Bernoulli, and gives the exponential decay of correlations. The partial quotients obey the law $\mu(a_1=k)=\log_2\frac{(k+1)^2}{k(k+2)}$ with $\mu(a_1=1)=0.41504\ldots$ and infinite mean; the **Lévy constant** $\frac1n\log q_n\to\frac{\pi^2}{12\ln2}=1.186569\ldots$ gives the growth of the denominators, the **Khinchin constant** $K_0=2.6854520\ldots$ is the almost-sure geometric mean of the digits, and a **central limit theorem** holds for the logarithms of the digits. **Khinchin's approximation theorem** decides the divergence and convergence of the approximations $|x-\frac pq|<\frac{Ξ_{\mathrm{wfn}}(q)}{q}$, and the **badly approximable** numbers are exactly those with bounded partial quotients, with Hausdorff dimension $1$ by the theorem of **Jarník**.
 
 The **modular surface** $\mathbb{H}/SL(2,\mathbb{Z})$ and its geodesic flow place the continued fractions in homogeneous dynamics: by the theorems of **Artin** and **Series** the return map of the modular flow to a cross-section is the Gauss map, so the ergodicity, the mixing and the equidistribution of the flow are equivalent to the properties of the arithmetic map, and the mean return time of the flow to the cross-section is twice the Lévy constant, namely the entropy of the Gauss map; the closed geodesics correspond to the periodic continued fractions. The **three-distance theorem** of Steinhaus describes the combinatorial structure of the rotations, **Furstenberg's theorem** gives the rigidity of the closed sets invariant under $x\mapsto2x$ and $x\mapsto3x$, and the **$\beta$-shifts** realise the non-integer expansions with entropy $\log\beta$. The **Collatz map** is the standard open problem of the arithmetic dynamics. Throughout, the ergodic theory is that of *Ergodic Theory*, the symbolic models that of *Symbolic Dynamics*, the homogeneous dynamics that of *Homogeneous Dynamics* and *Ratner's Theorems*, and the arithmetic of the continued fractions of the rationals that of Part V .
 
@@ -192,11 +192,11 @@ The **modular surface** $\mathbb{H}/SL(2,\mathbb{Z})$ and its geodesic flow plac
 | $T(x)=\{1/x\}$ | Gauss map |
 | $a_n$, $[0;a_1,a_2,\dots]$ | partial quotients and continued fraction expansion |
 | $p_n/q_n$, $q_n$ | convergents and their denominators |
-| $\mu$, $\frac{1}{(1+x)\log2}$ | Gauss measure and Gauss density |
+| $\mu$, $\frac{1}{(1+x)\ln2}$ | Gauss measure and Gauss density |
 | $\mathcal P$ | Gauss–Kuzmin–Wirsing operator |
 | $\mathcal T$, $\bar\mu$ | natural extension of the Gauss map and its invariant measure |
 | $\lambda_2$ | Gauss–Kuzmin–Wirsing constant $-0.303663\ldots$ |
-| $\frac{\pi^2}{12\log2}$ | Lévy constant $1.186569\ldots$ |
+| $\frac{\pi^2}{12\ln2}$ | Lévy constant $1.186569\ldots$ |
 | $K_0$ | Khinchin constant $2.6854520\ldots$ |
 | $\mathbb{H}$, $SL(2,\mathbb{Z})$ | hyperbolic plane, modular group |
 | $M=\mathbb{H}/SL(2,\mathbb{Z})$ | modular surface |

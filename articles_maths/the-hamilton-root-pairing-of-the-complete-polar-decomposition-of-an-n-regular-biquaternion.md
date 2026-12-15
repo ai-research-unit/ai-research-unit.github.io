@@ -129,7 +129,7 @@ $$
 \qquad \tilde U_{\mathrm{lor}}\,\tilde U_{\mathrm{lor}}{}^{\natural} = e_t .
 $$
 
-It is a boost of rapidity $\theta_{\mathrm{bst}}$ about $\vec u_{\mathrm b}$ times a rotation of angle $\theta_{\mathrm{rot}}$ about $\vec u_{\mathrm r}$; the boost alone is the Hermitian case $\tilde u_{\mathrm r}=e_t$. In the physical interpretation $\tilde U_{\mathrm{lor}}$ is the **Lorentz rotor**, whose congruence is the Lorentz transformation: the modulus $\varrho\,e^{i\theta_{\mathrm{pha}}}$ carries the scale and the phase, so every element of the domain is a complex scalar times a Lorentz rotor. The rotor of the bilinear two-sided operator of the physics articles is this factor, written $\tilde U$ there.
+It is a boost of rapidity $\theta_{\mathrm{bst}}$ about $\vec u_{\mathrm b}$ times a rotation of angle $\theta_{\mathrm{rot}}$ about $\vec u_{\mathrm r}$; the boost alone is the Hermitian case $\tilde u_{\mathrm r}=e_t$. In the physical interpretation $\tilde U_{\mathrm{lor}}$ is the **Lorentz rotor**, whose congruence is the Lorentz transformation: the modulus $\varrho\,e^{i\theta_{\mathrm{pha}}}$ carries the scale and the phase, so every element of the domain is a complex scalar times a Lorentz rotor. The rotor of the bilinear two-sided operator of the companion articles is this factor, written $\tilde U$ there.
 
 | aspect | value |
 |---|---|

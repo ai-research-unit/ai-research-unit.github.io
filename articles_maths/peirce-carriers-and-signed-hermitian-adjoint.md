@@ -116,7 +116,7 @@ The volume element $\omega=e_1e_2e_3$ of the odd-dimensional algebra is odd, cen
 
 ### The Biquaternion Ideal
 
-For $\mathrm{Cl}_{1,3}(\mathbb{R})\cong M_2(\mathbb{H})$ the same construction gives an ideal whose elements are the biquaternion spinors, with the two summands playing the role of the two graded halves and the odd elements of the pin group exchanging them. In the physics corpus the two-sided operator is written $\tilde Q\,x\,\tilde{Q}^{*}$, which is the Hermitian pair of this article read in the biquaternion algebra, and it is an isometry on the slice, the Lorentz group there; the compatibility of the ideal with the Lorentz action is the subject of the applications layer and nothing of it is used here.
+For $\mathrm{Cl}_{1,3}(\mathbb{R})\cong M_2(\mathbb{H})$ the same construction gives an ideal whose elements are the biquaternion spinors, with the two summands playing the role of the two graded halves and the odd elements of the pin group exchanging them. In the broader corpus the two-sided operator is written $\tilde Q\,x\,\tilde{Q}^{*}$, which is the Hermitian pair of this article read in the biquaternion algebra, and it is an isometry on the slice, the Lorentz group there; the compatibility of the ideal with the Lorentz action is the subject of the applications layer and nothing of it is used here.
 
 ## Summary
 

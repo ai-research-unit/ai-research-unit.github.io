@@ -113,7 +113,7 @@ $$
 
 *Proof.* Positivity of $f$ on $C$ is positivity of the representing element in the dual cone, which is $C$ by self-duality; the normalisation $f(e_t)=1$ is $2\mathrm{Sc}\tilde\rho=1$, since $f_{\tilde\rho}(e_t)=2\mathrm{Sc}\tilde\rho$ and $2\mathrm{Sc}e_t=2$ makes the two conditions consistent. The pairing $2\mathrm{Sc}(\tilde\rho\,\tilde Q)$ was checked non-negative on one hundred pairs of a normalised element of $C$ and an element of $C$, with no failure.
 
-**The state space is the base of the cone**, $\{\tilde\rho\in C : 2\mathrm{Sc}\tilde\rho=1\}$, which is the set of elements $\tfrac12 e_t+i\vec w$ with $\lvert\vec w\rvert\leq\tfrac12$. This is the set the physics corpus calls the state space, and the biquaternion norm of a state is a function of $\lvert\vec w\rvert$ alone, as *Von Neumann Entropy and the Biquaternion Norm* computes.
+**The state space is the base of the cone**, $\{\tilde\rho\in C : 2\mathrm{Sc}\tilde\rho=1\}$, which is the set of elements $\tfrac12 e_t+i\vec w$ with $\lvert\vec w\rvert\leq\tfrac12$. This is the state space of the algebra, and the biquaternion norm of a state is a function of $\lvert\vec w\rvert$ alone, as *Von Neumann Entropy and the Biquaternion Norm* computes.
 
 **Theorem (the pure states are the idempotents).** The extreme points of the state space are the rank-one idempotents, $\tfrac12\bigl(e_t+i\vec u\bigr)$ with $\lvert\vec u\rvert=1$.
 
@@ -247,11 +247,11 @@ The other three symmetrisations fail the Jordan identity, with defects of dimens
 
 **The classification, without a new check.** A finite-dimensional JB-algebra is a formally real Jordan algebra, and the classification of those is a theorem. The biquaternion block occupies one entry of it, of dimension four and degree two, and nothing else of that dimension and degree exists. The consequence is that a question about the cone, the order or the states of $\mathbb{B}_{\Psi}$ is a question about $H_2(\mathbb{C})$, and the answer is in the literature.
 
-**The order.** The three objects of the order — the cone, the order unit, the order-unit norm — are one object read three ways, and the corpus already uses two of the three without naming them, in the effect interval and the trace-one slice of the physics corpus.
+**The order.** The three objects of the order — the cone, the order unit, the order-unit norm — are one object read three ways; the effect interval and the trace-one slice are two of the three in explicit form.
 
-**The rigidity of the causal maps.** The result of *Causality and the Light Cone as an Information Barrier in Biquaternionic Form*, that a causal bijection of Minkowski space is a Lorentz map composed with a translation and a positive dilation, is the automorphism theorem for a symmetric cone. The cone's structure group is the congruence group of the previous section, and the theorem that a cone-preserving bijection is in that group is the Koecher–Vinberg statement. The physics article proves the result directly; the Jordan reading supplies the reason it holds and the classification of the maps.
+**The rigidity of the causal maps.** A bijection of a symmetric cone preserving its order is in the structure group of the cone. The cone's structure group is the congruence group of the previous section, and the theorem that a cone-preserving bijection is in that group is the Koecher–Vinberg statement; the Jordan reading supplies the classification of these maps.
 
-**The states and the Born weight.** A state is a positive functional normalised at the order unit, and a pure state is an extreme point. Both sentences are theorems here and definitions in the physics corpus, and the identification of the two vocabularies is the content of the two sections above.
+**The states and the Born weight.** A state is a positive functional normalised at the order unit, and a pure state is an extreme point. Both sentences are theorems here, and their identification with the representing elements is the content of the two sections above.
 
 **The step of the quadratic map.** *The Quadratic Map and the Singular Sets* observes that the differential of the square is an anticommutator and that no one-parameter group has it as a time-one map. The Jordan identity gives the positive statement beside the negative one: $[L(\tilde Q),L(\tilde Q^{2})]=0$, so the linearisations of all iterates at a fixed element commute and are simultaneously diagonalisable. The step has no generator, and it has a family of commuting operators, which is what stands in place of a generator.
 
@@ -302,5 +302,3 @@ The light cone is the zero set of the determinant on the material sector, and it
 - [Spin Factors and the Clifford Envelope with Inner Conjugation](spin-factors-and-the-clifford-envelope-with-inner-conjugation.html), for $H_2(D)\cong JSpin_{1+\dim_{\mathbb{R}}D}$ and the envelope $M_2(\mathbb{C})=\mathbb{B}$.
 - [The Four Forms and the Four Algebraic Norms over the Biquaternion Algebra](the-four-forms-and-the-four-algebraic-norms-over-the-biquaternion-algebra.html), for the four forms, which are not the order-unit norm.
 - [The Hermitian Jordan Algebra](the-hermitian-jordan-algebra.html), for the symmetrisation of a sesqualgebra, which is the general construction behind the closure of $\mathbb{B}_{\Psi}$.
-- [The Light Cone as the Biquaternion Zero-Divisor Cone](../articles_physics/the-light-cone-as-the-biquaternion-zero-divisor-cone.html), for the identification of the null set with the zero divisors, which the determinant reproduces.
-- [States, Observables and the Born Weight](../articles_physics/states-observables-and-the-born-weight.html), for the state space, the effect interval and the Born pairing read physically.

@@ -118,7 +118,7 @@ $$
 \Gamma_{A_3}=\langle a_\alpha\rangle\subseteq\mathrm{Pin}
 $$
 
-has order $48$, the binary octahedral group, and its even part has order $24$, the binary tetrahedral group, the group of Hurwitz units up to sign. The signed Hermitian pair of the product of two normalised roots is the rotation by twice the angle between them, and the Cayley graph of the lift is the 24-cell, as recorded for the inverse formulation. The dictionary with the biquaternion algebra, where the same units appear in the physics corpus, is *Quaternion Orders and Finite Groups of Invertibles*.
+has order $48$, the binary octahedral group, and its even part has order $24$, the binary tetrahedral group, the group of Hurwitz units up to sign. The signed Hermitian pair of the product of two normalised roots is the rotation by twice the angle between them, and the Cayley graph of the lift is the 24-cell, as recorded for the inverse formulation. The dictionary with the biquaternion algebra, where the same units appear in the broader corpus, is *Quaternion Orders and Finite Groups of Invertibles*.
 
 ### The Other Polyhedral Cases
 

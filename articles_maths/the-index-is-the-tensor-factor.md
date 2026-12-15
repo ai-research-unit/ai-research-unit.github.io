@@ -55,7 +55,7 @@ one basis vector for each binary string of length $n$. There are $2^{n}$ strings
 
 **This is not an obstruction.** Composition is carried on the module and on the endomorphism algebra, and $M_{d}(\mathbb{C})$ is the object the whole informational sector uses. The sentence to keep is: *the composition of $n$ systems is $M_{2^{n}}(\mathbb{C})$, and the biquaternion reading stops at $n=1$.* An article that concludes from this that two systems cannot be composed has confused the failure of one *description* with the failure of the *object*.
 
-**The one thing that does survive.** The real structure survives as a real form: $\mathbb{B}^{\otimes n}$ is a real algebra of dimension $8^{n}$, and $M_{2^{n}}(\mathbb{C})$ is its complexification. The star, the Hermitian part, and the material/informational split of the one-system case are properties of that real form. What does not survive is the *splitting* of the star into a part per factor; that is [The Multi-Qubit Split, I](../articles_physics/the-informational-sector-multi-qubit-composition-entanglement-and-entropy.html).
+**The one thing that does survive.** The real structure survives as a real form: $\mathbb{B}^{\otimes n}$ is a real algebra of dimension $8^{n}$, and $M_{2^{n}}(\mathbb{C})$ is its complexification. The star, the Hermitian part, and the material/informational split of the one-system case are properties of that real form. What does not survive is the *splitting* of the star into a part per factor.
 
 ## A Subsystem Is a Cut of the Index Set
 
@@ -92,8 +92,8 @@ The two factors are the two subsystems; the algebra of each is a full matrix alg
 
 ## What the Article Does Not Do
 
-- It does not introduce states, weights, or the trace-one condition; those are [States, Observables and the Born Weight](../articles_physics/states-observables-and-the-born-weight.html).
-- It does not prove that the partial trace is blind to correlations, which is [Entangled Subsystems in the Biquaternion Framework](../articles_physics/the-informational-sector-multi-qubit-composition-entanglement-and-entropy.html).
+- It does not introduce states, weights, or the trace-one condition.
+- It does not prove that the partial trace is blind to correlations.
 - It does not choose a basis; the Peirce reading of the same structure is [The Register Is a Peirce Family](the-register-is-a-peirce-family.html).
 - It does not assert that the tensor decomposition is canonical. It asserts the opposite, and states what has to be added to fix one.
 
@@ -115,5 +115,3 @@ The two factors are the two subsystems; the algebra of each is a full matrix alg
 - [The Tensor Product of Two Biquaternion Algebras](the-tensor-product-of-two-biquaternion-algebras.html), for the case $n=2$ with both ground fields.
 - [The Register Is a Peirce Family](the-register-is-a-peirce-family.html), for the same structure read in an idempotent basis.
 - [Spinors as Peirce Coordinates in $n$ Dimensions](spinors-as-peirce-coordinates-in-n-dimensions.html), for the coordinates of a vector in the register.
-- [Quantum Gates and Circuits in Biquaternionic Form](../articles_physics/quantum-gates-and-circuits-in-biquaternionic-form.html), for the same box and the gate action on it.
-- [The Informational Sector: Multi-Qubit Composition, Entanglement and Entropy](../articles_physics/the-informational-sector-multi-qubit-composition-entanglement-and-entropy.html), for the two-system counts $3$, $15$, $9$.

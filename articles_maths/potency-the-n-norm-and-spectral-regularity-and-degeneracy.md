@@ -41,7 +41,7 @@ The qualifiers are not decoration. The origin is nilpotent and idempotent at onc
 
 **Definition (potency).** A **potency** of $\tilde Q$ is a non-zero scalar $\digamma_{\mathrm{ptc}}$ such that $\digamma_{\mathrm{ptc}}\tilde Q$ is one of the shapes; the element is **potent** when it has one and **apotent** when it has none. The potency and the coefficient of the shape in the element are reciprocal, and the next two sections keep them apart: the coefficient $\digamma_{\mathrm{scl}}$ writes the element, $\tilde Q=\digamma_{\mathrm{scl}}\cdot(\text{shape})$, and the potency $\digamma_{\mathrm{ptc}}$ rescales it, $\digamma_{\mathrm{ptc}}\tilde Q=\text{shape}$, with $\digamma_{\mathrm{ptc}}=1/\digamma_{\mathrm{scl}}$.
 
-**The two glyphs.** Both are the fallback of *Reserved Letters Conventions*, which gives every scalar outside the eight reserved letters the form $\digamma$ with a label that names its sense: $\mathrm{scl}$ for the scale factor and $\mathrm{ptc}$ for the potency. The letter $c$ is not used. The mathematical corpus leaves it free as a generic constant, the physics corpus spends it on the speed of light, and a glyph that carries a third sense in an article read beside the physics is a collision; the fallback costs a subscript and carries one sense.
+**The two glyphs.** Both are the fallback of *Reserved Letters Conventions*, which gives every scalar outside the eight reserved letters the form $\digamma$ with a label that names its sense: $\mathrm{scl}$ for the scale factor and $\mathrm{ptc}$ for the potency. The letter $c$ is not used. The mathematical corpus leaves it free as a generic constant, the broader corpus spends it on the speed of light, and a glyph that carries a third sense in an article read beside the companion corpus is a collision; the fallback costs a subscript and carries one sense.
 
 **Remark (why three shapes and not four).** The characteristic polynomial is quadratic, so an element has at most two eigenvalues, and the three shapes are the three possible coincidences: both eigenvalues zero at a repeated root, the pair $\{1,0\}$, and the pair $\{1,1\}$. The fourth case, two distinct eigenvalues neither of which is zero, is the absence of a shape, and it is the one that names the remaining sector.
 
@@ -202,7 +202,7 @@ The name is read from the two quadratic conditions $\langle\tilde Q\rangle_{\nat
 
 The qualifiers are part of the theorem. The origin is the trivial nilpotent of $\Sigma_{00}$ and $e_t$ is a unipotent of $\Sigma_{10}$, so the four names are disjoint and cover; without the qualifiers the trivial shapes would be in two classes at once.
 
-On a real slice the four names collapse to three strata and an apex, and the two names that do not survive — the non-trivial unipotent and the non-zero nilpotent — are the two complex objects of the physics.
+On a real slice the four names collapse to three strata and an apex, and the two names that do not survive — the non-trivial unipotent and the non-zero nilpotent — are the two complex objects of the companion reading.
 
 ## Summary of Notation
 

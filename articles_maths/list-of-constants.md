@@ -13,7 +13,7 @@ This article lists the mathematical constants the corpus names and computes. A c
 | the golden ratio $\digamma_{\mathrm{map}} = (1+\sqrt5)/2$ | the positive root of $x^2 = x+1$; irrational, and the worst approximable irrational, with continued fraction $[1;1,1,\dots]$ | *Diophantine Approximation and Continued Fractions* |
 | $e = \exp(1)$ | the sum $\sum_{n\geq0} 1/n!$; transcendental over $\mathbb Q$, by Hermite's theorem | *Real Special Functions*; *Fields*; *Field Extensions* |
 | $\pi$ | twice the smallest positive zero of $\cos$; transcendental over $\mathbb Q$, by Lindemann's theorem, hence so is $\sqrt\pi$ | *Real Special Functions*; *Fields*; *Field Extensions* |
-| $\log 2$ | the logarithm of $2$, the normalising constant of the Gauss measure $d\mu = dx/((1+x)\log2)$ and the entropy of the doubling map | *Diophantine Approximation and Continued Fractions*; *Ergodic Theory* |
+| $\ln 2$ | the logarithm of $2$, the normalising constant of the Gauss measure $d\mu = dx/((1+x)\ln2)$ and the entropy of the doubling map | *Diophantine Approximation and Continued Fractions*; *Ergodic Theory* |
 | the Liouville number $\sum_{k\geq1}10^{-k!}$ | an explicit real number; transcendental, because its rational truncations beat every polynomial approximation bound | *Diophantine Approximation and Continued Fractions* |
 
 ## The Constants of Analysis and Number Theory
@@ -37,8 +37,8 @@ This article lists the mathematical constants the corpus names and computes. A c
 |---|---|---|
 | the Feigenbaum constant $\delta = 4.669201609\dots$ | the limit of the ratios of successive period-doubling parameter intervals of a unimodal family; computed, and no irrationality or transcendence is proved | *Bifurcation Theory* |
 | the Feigenbaum scaling factor $\alpha = -2.502907875\dots$ | the scaling factor of the renormalisation fixed point of the doubling operator; computed, with no arithmetic proved | *Bifurcation Theory* |
-| the Lévy constant $\pi^2/(12\log2) = 3.2758229187\dots$ | the almost-sure exponential growth rate of the continued-fraction denominators; it is half the entropy of the Gauss map | *Dynamics and Number Theory* |
-| the entropy $h(T) = \pi^2/(6\log2) = 2.373138\dots$ of the Gauss map | the Kolmogorov–Sinai entropy of the continued-fraction map, twice the Lévy constant | *Dynamics and Number Theory* |
+| the Lévy constant $\pi^2/(12\ln2) = 3.2758229187\dots$ | the almost-sure exponential growth rate of the continued-fraction denominators; it is half the entropy of the Gauss map | *Dynamics and Number Theory* |
+| the entropy $h(T) = \pi^2/(6\ln2) = 2.373138\dots$ of the Gauss map | the Kolmogorov–Sinai entropy of the continued-fraction map, twice the Lévy constant | *Dynamics and Number Theory* |
 | the Gauss–Kuzmin–Wirsing constant $\lambda_2 = -0.303663\dots$ | the second eigenvalue of the Gauss–Kuzmin–Wirsing operator, the rate of the exponential error in the Gauss–Kuzmin theorem; no arithmetic is proved | *Dynamics and Number Theory* |
 | Chaitin's $\Omega$ | the halting probability $\sum_{U(p)\downarrow}2^{-\lvert p\rvert}$ of a universal machine; not computable, and its binary expansion is algorithmically random, so it is not an algebraic number that a machine can decide | *Computability Theory*; *Algorithmic Randomness and Chaitin's $\Omega$* (planned) |
 
@@ -54,7 +54,7 @@ This article lists the mathematical constants the corpus names and computes. A c
 
 ## Summary
 
-This list gathers the constants of the corpus: the elementary constants $\sqrt2$, $\digamma_{\mathrm{map}}$, $e$, $\pi$ and $\log2$ with the Liouville number; the constants of analysis and number theory, $\gamma$, the zeta values $\zeta(2)$, $\zeta(3)$, $\zeta(4)$ and $\zeta(6)$, the de Bruijn–Newman constant $\Lambda$, the Catalan, Khinchin, Mertens, Lagrange and Grothendieck constants; and the constants of dynamics and information, the Feigenbaum constants, the Lévy constant, the entropy of the Gauss map, the Gauss–Kuzmin–Wirsing constant and Chaitin's $\Omega$. Each row records the definition and the arithmetic fact proved for the constant, and the closing table records which constants are irrational but not transcendental and which carry no arithmetic proof at all.
+This list gathers the constants of the corpus: the elementary constants $\sqrt2$, $\digamma_{\mathrm{map}}$, $e$, $\pi$ and $\ln2$ with the Liouville number; the constants of analysis and number theory, $\gamma$, the zeta values $\zeta(2)$, $\zeta(3)$, $\zeta(4)$ and $\zeta(6)$, the de Bruijn–Newman constant $\Lambda$, the Catalan, Khinchin, Mertens, Lagrange and Grothendieck constants; and the constants of dynamics and information, the Feigenbaum constants, the Lévy constant, the entropy of the Gauss map, the Gauss–Kuzmin–Wirsing constant and Chaitin's $\Omega$. Each row records the definition and the arithmetic fact proved for the constant, and the closing table records which constants are irrational but not transcendental and which carry no arithmetic proof at all.
 
 ## Summary of Notation
 

@@ -261,7 +261,7 @@ $$
 the block at $2$ has $N=E_{12}$, $N^{2}=0$, so
 
 $$
-\log A=\begin{pmatrix}\log2&\tfrac12&0\\0&\log2&0\\0&0&\log3\end{pmatrix}.
+\log A=\begin{pmatrix}\ln2&\tfrac12&0\\0&\ln2&0\\0&0&\log3\end{pmatrix}.
 $$
 
 Then
@@ -270,7 +270,7 @@ $$
 \exp(\log A)=\begin{pmatrix}2&1&0\\0&2&0\\0&0&3\end{pmatrix}=A,
 $$
 
-because $e^{\log2 I+\frac12E_{12}}=2(I+\frac12E_{12})=2I+E_{12}$ on the block.
+because $e^{\ln2 I+\frac12E_{12}}=2(I+\frac12E_{12})=2I+E_{12}$ on the block.
 
 **The root.** For the diagonal root $H=\operatorname{diag}(1,\omega,\omega^{2})$,
 

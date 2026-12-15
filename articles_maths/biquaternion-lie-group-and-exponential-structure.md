@@ -59,7 +59,7 @@ $$
 
 ## The Enlarged Carrier and the Closed Forms for SU(3) and SU(4)
 
-The groups the algebra reaches directly are $S^3=\mathrm{Spin}(3)$, whose standard display is $SU(2)$, and the compact $\mathrm{U}(2)$ above, and the ceiling recorded in the physics article *The Compact Sector of the Biquaternions Is $\mathfrak{u}(2)$: No $\mathfrak{su}(3)$ Among the Operators* is the statement that no octet of generators with an $\mathfrak{su}(3)$ bracket sits **inside** $\mathbb{B}$. Classical closed forms for $SU(3)$ and $SU(4)$ in terms of biquaternions nevertheless exist, and they cost exactly one enlargement of the carrier: not the algebra but the matrices over the algebra.
+The groups the algebra reaches directly are $S^3=\mathrm{Spin}(3)$, whose standard display is $SU(2)$, and the compact $\mathrm{U}(2)$ above, and the ceiling recorded in the companion article *The Compact Sector of the Biquaternions Is $\mathfrak{u}(2)$: No $\mathfrak{su}(3)$ Among the Operators* is the statement that no octet of generators with an $\mathfrak{su}(3)$ bracket sits **inside** $\mathbb{B}$. Classical closed forms for $SU(3)$ and $SU(4)$ in terms of biquaternions nevertheless exist, and they cost exactly one enlargement of the carrier: not the algebra but the matrices over the algebra.
 
 **Definition (matrices over the algebra).** Let $M_n(\mathbb{B})$ be the $\mathbb{C}$-algebra of $n\times n$ matrices with entries in $\mathbb{B}$, acting on $\mathbb{B}^n$. The identification $\mathbb{B}\cong M_2(\mathbb{C})$ extends entrywise, so
 
@@ -126,7 +126,7 @@ the source's rule, which is the statement of *Adjoint Pair of $L$ and $R$ Operat
 
 **Remark (the elements are block-diagonal).** Every element above fixes $e_t$ and preserves the span of $\vec e_x,\vec e_y,\vec e_z$: in the coordinate order $(\vec e_x,\vec e_y,\vec e_z,e_t)$ its matrix is $\operatorname{diag}(\tilde U_3,1)$ with $\tilde U_3\in\mathrm{SU}(3)$ the $3\times3$ block. This is the structural reason the enlargement is needed and the ceiling is honest: the octet acts on a three-dimensional **complex** space, whereas the algebra's own action on $\mathbb{B}$ is four-dimensional over $\mathbb{C}$ with the scalar direction inert, so the eight generators have no home in $\mathbb{B}$ itself.
 
-**Remark (where the method ends).** The construction does not generalise directly to $n>4$: the diagonal and antisymmetric functions have bounded room, and the source records that the quaternion expression of the general diagonal-less symmetric matrix of the required size becomes cumbersome and loses its use, which is the same observation as the *Limit of the Method* remark of the enveloping-algebra article. The endpoint is the pair $3,4$, which is also the endpoint of the physics programme's need.
+**Remark (where the method ends).** The construction does not generalise directly to $n>4$: the diagonal and antisymmetric functions have bounded room, and the source records that the quaternion expression of the general diagonal-less symmetric matrix of the required size becomes cumbersome and loses its use, which is the same observation as the *Limit of the Method* remark of the enveloping-algebra article. The endpoint is the pair $3,4$, which is also the endpoint of the companion programme's need.
 
 ## Surjectivity and Its Failure for the Subgroups
 
@@ -323,4 +323,4 @@ The larger $*$-unitary groups are reached by enlarging the carrier and not the a
 - Brian C. Hall, *Lie Groups, Lie Algebras, and Representations: An Elementary Introduction* (Springer, 2nd ed. 2015).
 - John Stillwell, *Naive Lie Theory* (Springer, 2008).
 - J. P. Ward, *Quaternions and Cayley Numbers: Algebra and Applications* (Kluwer, Dordrecht, 1997).
-- Companion articles: [The Enveloping Operator Algebra of the Biquaternion Algebra and the Bi-module Structure](the-enveloping-operator-algebra-of-the-biquaternion-algebra-and-the-bi-module-structure.html) (the Conway operator basis) and [Adjoint Pair of $L$ and $R$ Operators](adjoint-pair-of-l-and-r-operators.html) (function association); [The Compact Sector of the Biquaternions Is $\mathfrak{u}(2)$: No $\mathfrak{su}(3)$ Among the Operators](../articles_physics/the-compact-sector-of-the-biquaternions-is-u2.html) (the ceiling the enlarged carrier answers); [The Gluon: An Octet Inside the Carrier's Group](../articles_physics/the-gluon-an-octet-outside-the-biquaternion-algebra.html).
+- Companion articles: [The Enveloping Operator Algebra of the Biquaternion Algebra and the Bi-module Structure](the-enveloping-operator-algebra-of-the-biquaternion-algebra-and-the-bi-module-structure.html) (the Conway operator basis) and [Adjoint Pair of $L$ and $R$ Operators](adjoint-pair-of-l-and-r-operators.html) (function association).

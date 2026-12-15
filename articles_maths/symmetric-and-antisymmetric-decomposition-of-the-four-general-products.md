@@ -283,7 +283,7 @@ distinction between the two members of a coincident pair has simply been erased 
 condition. The twelve are the objects of the complex space; a real form carries ten of them, and every
 statement of this article is a statement about the complex space unless it says otherwise. The fall
 itself is proved here; its physical reading — that a classical, real description cannot separate the member
-of a coincident pair that satisfies an identity from the member that fails it — belongs to the physics
+of a coincident pair that satisfies an identity from the member that fails it — belongs to the broader
 corpus and not to this catalogue.
 
 ### The Counts of the Failures

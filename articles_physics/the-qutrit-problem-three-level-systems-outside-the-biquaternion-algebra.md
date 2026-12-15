@@ -287,6 +287,7 @@ Three-level systems are outside the biquaternion algebra as modules, and inside 
 
 ## Further Reading
 
+- [Biquaternion Registers: Tensor Products, Partial Trace and Entanglement](../articles_maths/biquaternion-registers-tensor-products-partial-trace-and-entanglement.html). The proof-level algebraic statement of the qutrit obstruction in Part VI; this physics article is its adaptation and numerical check.
 - T. Y. Lam, *A First Course in Noncommutative Rings* (Springer, 2001), for the classification of modules over a full matrix algebra, Schur's lemma, and the density theorem.
 - Richard V. Kadison and John R. Ringrose, *Fundamentals of the Theory of Operator Algebras* (Academic Press, 1983), for the density theorem, irreducible representations, and the structure of finite-dimensional operator algebras.
 - F. R. Gantmacher, *The Theory of Matrices* (Chelsea, 1959), for the Jordan form, the nilpotency index, and the idempotent decompositions used here.

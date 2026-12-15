@@ -75,7 +75,7 @@ real parameters. The formula is exact and it is the one the corpus quotes case b
 **Two consequences, each used in the corpus.**
 
 1. **Composition without elements.** Because the reduction is a sum of corners, it is defined by the algebra and the families alone: no vector, no inner product, no choice of representative. This is what allows the parent article to state the reduction inside $\mathbb{B}^{\otimes n}$ and to read it as a Peirce operation.
-2. **The chain.** For a chain of $N$ sites the discarded part is a block of sites and the reduction is the sum of the corners of that block's family. The count of the discarded parameters is $d_A^{2}(d_B^{2}-1)$ with $d_A=2^{m}$ and $d_B=2^{N-m}$ for a block of $m$ sites in a chain of $N$. This is a count of the *partition*: it depends on the dimensions of both sides, and it grows like $4^{N}$ while the boundary is fixed. It is not the area law, whose object is the entropy and whose bound is $S_A\le\lvert\partial A\rvert\log2$; the two counts must not be conflated.
+2. **The chain.** For a chain of $N$ sites the discarded part is a block of sites and the reduction is the sum of the corners of that block's family. The count of the discarded parameters is $d_A^{2}(d_B^{2}-1)$ with $d_A=2^{m}$ and $d_B=2^{N-m}$ for a block of $m$ sites in a chain of $N$. This is a count of the *partition*: it depends on the dimensions of both sides, and it grows like $4^{N}$ while the boundary is fixed. It is not the area law, whose object is the entropy and whose bound is $S_A\le\lvert\partial A\rvert\ln2$; the two counts must not be conflated.
 
 ## Limits
 
@@ -96,4 +96,4 @@ The article is an identity and a count. It does not treat the conditional states
 - [The Register Is a Peirce Family](the-register-is-a-peirce-family.html). The family, its values and its lines.
 - [The Index Is the Tensor Factor](the-index-is-the-tensor-factor.html). Why the joint algebra has degree $d_Ad_B$.
 - [The Peirce Decomposition in $n$ Dimensions](the-peirce-decomposition-in-n-dimensions.html). The corners and their multiplication.
-- [The Informational Sector: Multi-Qubit Composition, Entanglement and Entropy](../articles_physics/the-informational-sector-multi-qubit-composition-entanglement-and-entropy.html). The reduction in its physical setting, and the blindness of the sector.
+- [Bipartite Entanglement: Schmidt Decomposition, Reduced States and the Cut Bound](bipartite-entanglement-schmidt-decomposition-and-reduced-states.html). The arbitrary-dimension partial trace, the Schmidt decomposition and the spectra of the two reductions.

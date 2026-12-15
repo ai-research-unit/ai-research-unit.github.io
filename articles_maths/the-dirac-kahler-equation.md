@@ -173,7 +173,6 @@ In four-dimensional flat space the basis change $Z_{ab}=\sum_H(-1)^{h(h-1)/2}(c_
 
 ## Further Reading
 
-- [Why AXF Matrices instead of Pauli and Gamma Matrices](../articles_physics/the-axf-matrices-axis-free-integer-entries.html#why-the-pauli-and-the-gamma-displays-are-refused), for the reasons the AXF matrices replace the Pauli and gamma matrices.
 - D. Iwanenko and L. Landau, "Zur Theorie des magnetischen Elektrons I," *Zeitschrift für Physik* **48** (1928) 340–348, for the original equation.
 - E. Kähler, "Der innere Differentialkalkül," *Abhandlungen aus dem Mathematischen Seminar der Universität Hamburg* **25** (1962) 192–205, for the rediscovery and the inner calculus.
 - W. Graf, "Differential forms as spinors," *Annales de l'Institut Henri Poincaré A* **29** (1978) 85–109, for the Clifford module and the bundle structure.
@@ -182,4 +181,4 @@ In four-dimensional flat space the basis change $Z_{ab}=\sum_H(-1)^{h(h-1)/2}(c_
 - Y. N. Obukhov and S. N. Solodukhin, "Dirac equation and the Ivanenko–Landau–Kähler equation," *International Journal of Theoretical Physics* **33** (1994) 225–245, for the comparison with the Dirac equation.
 - S. I. Kruglov, "Dirac–Kähler equation," *International Journal of Theoretical Physics* **41** (2002) 653–687, for a review of the algebraic structure and the Lorentz mixing.
 - I. Montvay and G. Münster, *Quantum Fields on a Lattice* (Cambridge University Press, 1994), chapter 4, for the lattice construction in the standard notation.
-- The companion articles of this series: [Dirac Differential Operators](dirac-differential-operators.html), [Geometric Calculus and the Vector Derivative](geometric-calculus-and-the-vector-derivative.html), [The Volume Element, Duality and the Hodge Star](the-volume-element-duality-and-the-hodge-star.html), *Peirce Carriers and Inner Conjugation*, and [Fermion Doubling and the Nielsen–Ninomiya Theorem in Biquaternionic Form](../articles_physics/fermion-doubling-and-the-nielsen-ninomiya-theorem-in-biquaternionic-form.html).
+- The companion articles of this series: [Dirac Differential Operators](dirac-differential-operators.html), [Geometric Calculus and the Vector Derivative](geometric-calculus-and-the-vector-derivative.html), [The Volume Element, Duality and the Hodge Star](the-volume-element-duality-and-the-hodge-star.html), and *Peirce Carriers and Inner Conjugation*.

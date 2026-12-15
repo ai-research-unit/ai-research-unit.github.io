@@ -11,7 +11,7 @@ The starting point is not a speculation but a result. It is possible to write bo
 
 This opens the door to a structural unification of relativity and quantum physics that departs from no empirical result.
 
-Using a common mathematical framework for both relativity and quantum physics makes calculations and theoretical research much easier and more convenient, including for AI agents. Moreover, a common framework exposes structural links that remain hidden when the two theories are kept apart.
+Using a common mathematical framework for both relativity and quantum physics makes calculations and theoretical research much easier and more convenient, including for AI agents.
 
 In essence, this rewriting is empirically equivalent to existing physics, which means it is fully compatible with the results of existing experiments. That said, it is possible to go further and develop new theories using this biquaternion framework.
 

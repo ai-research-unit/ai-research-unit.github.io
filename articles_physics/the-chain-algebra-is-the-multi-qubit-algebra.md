@@ -126,3 +126,4 @@ and the two differ by the real unit $\vec u_{1}\otimes\vec u_{2}$ up to sign. Th
 - [The Jordan–Wigner Transformation in Biquaternionic Form](the-jordan-wigner-transformation-in-biquaternionic-form.html), for the ladder and the string in the chain.
 - [Coarse Graining and the Biquaternion Entropy Functional](coarse-graining-and-the-biquaternion-entropy-functional.html), for the block reduction on a chain.
 - [Atoms Before Qubits: The Single-Occupancy Constraint of the Multi-Qubit Register](atoms-before-qubits-the-multi-qubit-register.html), for the occupancy constraint inside the tensor power.
+- [Biquaternion Registers: Tensor Products, Partial Trace and Entanglement](../articles_maths/biquaternion-registers-tensor-products-partial-trace-and-entanglement.html). The proof-level algebraic statement in Part VI; this physics article is its adaptation and numerical check.

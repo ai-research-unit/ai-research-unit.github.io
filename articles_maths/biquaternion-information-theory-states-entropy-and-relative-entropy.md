@@ -4,6 +4,8 @@
 
 This is the lead article of the Biquaternion Information Theory sub-subcategory. It fixes the objects that every later article uses: the Hermitian slice of the biquaternion algebra, the positive cone, the normalised states, the von Neumann entropy, and the relative entropy. All definitions are given inside the biquaternion algebra, so no result of the general information-theory category is assumed.
 
+**Scope and division of labour.** This series is a purely mathematical treatment of finite-dimensional quantum information in the biquaternion algebra and the lift of the Part III classical/asymptotic results. Every definition and proof is stated inside the algebra; no physical model or interpretation is used as a hypothesis. Part III is upstream only for the classical/asymptotic statements, not for the quantum-information core.
+
 The convention of the algebra is that of *Introduction to the Algebra of Biquaternions* and *The Biquaternion Algebra as a JB-Algebra*. Thus
 $$
 \mathbb B=\mathbb C\otimes_{\mathbb R}\mathbb H,\qquad
@@ -81,6 +83,22 @@ h_{\mathrm{nat}}(p)=-p\ln p-(1-p)\ln(1-p).
 $$
 
 *Proof.* Substitute $p_\pm=(1\pm|\vec r|)/2$ in the definition.
+
+**Proposition (norm form).** Let $N(\tilde\rho)=\langle\tilde\rho\rangle_{\natural}=\det\tilde\rho$ be the biquaternion norm of *The Four Forms and the Four Algebraic Norms over the Biquaternion Algebra*. On a normalised state $\tilde\rho=\frac12(e_t+i\vec r\cdot\mathbf e)$,
+$$
+N(\tilde\rho)=\frac{1-|\vec r|^2}{4}=\frac14(1-|\vec r|^2)\in\left[0,\frac14\right],
+$$
+and the eigenvalues are
+$$
+p_\pm=\frac{1\pm\sqrt{1-4N(\tilde\rho)}}{2}.
+$$
+Therefore
+$$
+S(\tilde\rho)=h_{\mathrm{nat}}\!\left(\frac{1+\sqrt{1-4N(\tilde\rho)}}{2}\right),
+$$
+so the von Neumann entropy is a function of the biquaternion norm alone, decreasing from $\ln2$ at $N=0$ to $0$ at $N=\frac14$.
+
+*Proof.* The determinant of $t e_t+i\vec s$ is $t^2-|\vec s|^2$; setting $t=\frac12$ and $\vec s=\vec r/2$ gives the expression for $N$. The eigenvalues are $\frac{1\pm|\vec r|}{2}$ and $|\vec r|=\sqrt{1-4N}$; substitution in the Bloch-vector formula gives the entropy.
 
 **Theorem (normalisation, invariance, concavity).** For every state $\tilde\rho$,
 $$
@@ -220,5 +238,4 @@ $$
 - [The Biquaternion Eigenvalue Decomposition](the-biquaternion-eigenvalue-decomposition.html). The spectral projectors used above.
 - [Gibbs States and the Modular Hamiltonian](gibbs-states-and-the-modular-hamiltonian.html). The same relative entropy in the general Part III setting.
 - [Information Theory: Entropy, Rate and Capacity](information-theory-entropy-rate-and-capacity.html). The general classical lead, in bits.
-- [The Informational Sector: Multi-Qubit Composition, Entanglement and Entropy](../articles_physics/the-informational-sector-multi-qubit-composition-entanglement-and-entropy.html). The physical adaptation: model reading, numerical checks and the status ledger.
-- [Von Neumann Entropy and the Biquaternion Norm](../articles_physics/von-neumann-entropy-and-the-biquaternion-norm.html). The entropy read as a function of the biquaternion norm.
+- [The Four Forms and the Four Algebraic Norms over the Biquaternion Algebra](the-four-forms-and-the-four-algebraic-norms-over-the-biquaternion-algebra.html). The biquaternion norm used in the norm-form entropy.

@@ -154,9 +154,65 @@ $$
 $$
 where $\vec n$ is the direction of the Peirce basis: the transverse components are erased.
 
+### Partial Dephasing and the Loss of Idempotency
+
+Let $\widetilde\Pi_+,\widetilde\Pi_-$ be an orthogonal pair of rank-one Hermitian idempotents with $\widetilde\Pi_++\widetilde\Pi_-=e_t$, and let $\Delta$ be the pinching of the preceding subsection. For $0\le p\le1$ define
+$$
+\Xi_p=(1-p)\,\mathrm{id}+p\,\Delta.
+$$
+It is a channel, being a convex combination of channels, with Kraus operators $\sqrt{1-p}\,e_t$, $\sqrt p\,\widetilde\Pi_+$ and $\sqrt p\,\widetilde\Pi_-$. In Bloch coordinates along the axis of the pair it keeps the longitudinal component and multiplies the transverse component by $1-p$:
+$$
+\frac12(e_t+i\vec r\cdot\mathbf e)\longmapsto
+\frac12\bigl(e_t+i((1-p)\vec r_\perp+\vec r_\parallel)\cdot\mathbf e\bigr).
+$$
+Composition gives
+$$
+\Xi_p\circ\Xi_p=\Xi_{2p-p^2},
+$$
+because $(1-p)^2=1-(2p-p^2)$ and $\Delta^2=\Delta$. Hence $\Xi_p$ is idempotent exactly when $p=0$ or $p=1$. At $p=0$ it is the identity; at $p=1$ it is the pinching; for $0<p<1$ it is a non-idempotent channel. On a pure state with nonzero transverse component, $0<p<1$ decreases the Bloch radius and makes the state non-idempotent, so purity is lost and entropy is gained. This is the exact form of the statement that decoherence destroys the idempotency of a state and is itself an idempotent projection only in the fully decohered limit.
+
+### Covariant Channels and the Mixture Family
+
+A channel $\mathcal E$ is **covariant** under $*$-unitary conjugation when
+$$
+\mathcal E(U\tilde QU^*)=U\mathcal E(\tilde Q)U^*
+\qquad(U^*U=UU^*=e_t).
+$$
+For real $f$ define
+$$
+\mathcal E_f(\tilde Q)=(1-f)\tilde Q+f\,\operatorname{Sc}(\tilde Q)e_t.
+$$
+It is trace preserving, unital, and covariant, because $\operatorname{Sc}(U\tilde QU^*)=\operatorname{Sc}(\tilde Q)$. On a normalised state it is the mixture with the maximally mixed state:
+$$
+\mathcal E_f(\tilde\rho)=(1-f)\tilde\rho+f\,\frac{e_t}{2}.
+$$
+With $c=1-f$, its Choi eigenvalues in the convention of the depolarising calculation above are
+$$
+\frac{1+3c}{2}\quad\text{(once)},\qquad \frac{1-c}{2}\quad\text{(three times)}.
+$$
+Therefore:
+- complete positivity holds for $c\ge-\tfrac13$, that is $f\le\tfrac43$;
+- positivity holds for $|c|\le1$, that is $0\le f\le2$;
+- the mixture reading holds for $0\le f\le1$.
+
+The Choi rank is $1$ at $f=0$ and $4$ for every $0<f\le1$; at the complete-positivity boundary $f=\tfrac43$ it is $3$. The channel leaves the reversible class at the first step and does not interpolate in rank. The covariance argument selects the family; complete positivity, positivity and the mixture reading cut it to the three nested segments above.
+
+### What Is Conserved
+
+A unitary channel $\mathcal U(\tilde\rho)=U\tilde\rho U^*$ preserves the spectrum, hence purity, the biquaternion norm and the von Neumann entropy of every state. An arbitrary CPTP channel preserves neither purity nor entropy: the reset channel sends every state to a pure state and the pinching can raise entropy on some states and leave it unchanged on others. The monotone quantity under every channel is the relative entropy of *Biquaternion Information Theory: States, Entropy and Relative Entropy*, not the Shannon or von Neumann entropy. Thus "conservation of information" in the biquaternion setting means invariance of the spectrum and norm under $*$-unitary conjugation; it is not conservation of entropy under general channels.
+
 ### Reset Channel
 
 For $P_0$ as above, $\mathcal R_{P_0}$ has Kraus rank two and Choi eigenvalues $1$ and $1$ (its Kraus operators are two corner matrix units in a declared Peirce basis). It is non-unital and sends every state to $P_0$.
+
+## The Operational Quantum–Classical Divide
+
+For a bipartite state on $\mathbb B\otimes\mathbb B$, the algebra supplies two kinds of operation on the two factors: an idempotent projective measurement and a $*$-unitary filtering. In the algebra the operational distinction between entanglement and classical non-separability is read as follows:
+
+- **quantum entanglement:** both factors support projective measurements, and the correlations are statistical over an ensemble;
+- **classical non-separability:** one factor supports a projective measurement and the other only a $*$-unitary filtering or sorting operation, and the correlation between the filter setting and the outcome is deterministic.
+
+This is a statement about the operations, not about the non-separability of the state alone. The algebra contains both operations — the two-sided idempotent action and the conjugation by a $*$-unitary — and the criterion uses only that dictionary. It is a kinematic criterion and does not select a dynamics.
 
 ## Capacity: What the Channel Gives and What It Does Not
 
@@ -179,6 +235,3 @@ All ranks follow from $\operatorname{rank}J(\mathcal E)$, and the trace-preserva
 - [Completely Positive Maps of a Hermitian Algebra with Hermitian Adjoint](completely-positive-maps-of-a-hermitian-algebra-with-hermitian-adjoint.html). The general CP-map theory behind Kraus and Choi.
 - [The Conditional Expectation Operator](the-conditional-expectation-operator.html). Unital idempotent maps.
 - [The Biquaternion Algebra as a JB-Algebra](the-biquaternion-algebra-as-a-jb-algebra.html). Positive cone and spectral normal form.
-- [Quantum Channels and the Reversible/Irreversible Dichotomy](../articles_physics/quantum-channels-and-the-reversible-irreversible-dichotomy.html). The physical adaptation of the channel dichotomy.
-- [Covariant Qubit Channels: The Mixture Family, Unitality and Choi Rank](../articles_physics/covariant-qubit-channels.html). The covariant family, its admissible segment and its Choi rank.
-- [Decoherence as Idempotent Projection](../articles_physics/decoherence-as-idempotent-projection.html). Dephasing, loss of state idempotency and the partial-strength boundary.

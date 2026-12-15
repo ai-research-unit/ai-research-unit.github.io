@@ -2,7 +2,7 @@
 
 ## Introduction
 
-For a biquaternion Gibbs state the inverse-temperature parameter $\beta$ is the width of the analytic strip of the KMS condition, and the modular flow is the group whose KMS parameter is $\beta$. This article reads $\beta$ as a period: the Euclidean thermal-circle language, the Matsubara frequencies $2\pi n/\beta$, and the rescaling between modular time and physical time for a Gibbs Hamiltonian. The analytic periodicity is the twisted periodicity of the KMS strip, with the boundary exchange of operator order.
+For a biquaternion Gibbs state the inverse-temperature parameter $\beta$ is the width of the analytic strip of the KMS condition, and the modular flow is the group whose KMS parameter is $\beta$. This article reads $\beta$ as a period: the Euclidean thermal-circle language, the Matsubara frequencies $2\pi n/\beta$, and the rescaling between the modular parameter and rescaled time for a Gibbs Hamiltonian. The analytic periodicity is the twisted periodicity of the KMS strip, with the boundary exchange of operator order.
 
 The conventions are those of *Biquaternion Thermality: KMS States and the Modular Flow* and *Temperature as a Period and Thermal Time*. The algebra is $\mathbb B^{\otimes n}\cong M_{2^n}(\mathbb C)$; $H$ is a self-adjoint Hamiltonian; $\tilde\rho_\beta=e^{-\beta H}/Z$.
 
@@ -80,7 +80,7 @@ $$
 \sigma_s^{\tilde\rho_\beta}(a)=e^{is\beta H}ae^{-is\beta H}.
 $$
 
-**Definition.** The **thermal time** of the Gibbs state is the physical-time flow
+**Definition.** The **thermal time** of the Gibbs state is the rescaled flow
 $$
 t=\beta s,
 \qquad
@@ -134,4 +134,3 @@ This is the infinite-temperature limit $\beta\to0$: the Hamiltonian contribution
 - [Biquaternion Gibbs States and the Modular Hamiltonian](biquaternion-gibbs-states-and-the-modular-hamiltonian.html). Gibbs states and the variational principle.
 - [Temperature as a Period and Thermal Time](temperature-as-a-period-and-thermal-time.html). The general Part III treatment.
 - [The Tomita Operator and the J-Modular Pair for the Biquaternion Algebra](the-tomita-operator-and-the-j-modular-pair-for-the-biquaternion-algebra.html). The operator-algebraic modular pair.
-- [Thermal Time and the Modular Flow in the Biquaternion Framework](../articles_physics/thermal-time-and-the-modular-flow-in-the-biquaternion-framework.html). The physical adaptation of temperature as a period.

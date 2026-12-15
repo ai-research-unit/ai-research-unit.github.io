@@ -108,7 +108,7 @@ for every $\alpha$ in that interval.
 
 ### The Bernoulli Measures on the Cantor Set
 
-Take the middle-thirds Cantor set, $S_0(x)=\tfrac13x$, $S_1(x)=\tfrac13x+\tfrac23$, so $r_1=r_2=\tfrac13$ and $\dim_H\Lambda=\log2/\log3=0.630930$. For the weights $p=(p_0,p_1)$ the exponent is $\tau(q)=-\log_3(p_0^q+p_1^q)$ and the spectrum is parametrised by
+Take the middle-thirds Cantor set, $S_0(x)=\tfrac13x$, $S_1(x)=\tfrac13x+\tfrac23$, so $r_1=r_2=\tfrac13$ and $\dim_H\Lambda=\ln2/\log3=0.630930$. For the weights $p=(p_0,p_1)$ the exponent is $\tau(q)=-\log_3(p_0^q+p_1^q)$ and the spectrum is parametrised by
 
 $$
 \alpha(q)=\frac{p_0^q\log(1/p_0)+p_1^q\log(1/p_1)}{(p_0^q+p_1^q)\log3},
@@ -116,7 +116,7 @@ $$
 f(\alpha(q))=q\alpha(q)-\tau(q).
 $$
 
-The uniform weights $p=(\tfrac12,\tfrac12)$ give $\alpha=\log2/\log3$ for every $q$, so the spectrum is the single point $f(\log2/\log3)=\log2/\log3$: the measure is dimension-regular and multifractal analysis returns the dimension of the measure. The biased weights $p=(\tfrac13,\tfrac23)$ give a genuine spectrum, computed at the integers below.
+The uniform weights $p=(\tfrac12,\tfrac12)$ give $\alpha=\ln2/\log3$ for every $q$, so the spectrum is the single point $f(\ln2/\log3)=\ln2/\log3$: the measure is dimension-regular and multifractal analysis returns the dimension of the measure. The biased weights $p=(\tfrac13,\tfrac23)$ give a genuine spectrum, computed at the integers below.
 
 | $q$ | $\tau(q)$ | $\alpha(q)$ | $f(\alpha(q))$ |
 |---|---|---|---|
@@ -128,11 +128,11 @@ The uniform weights $p=(\tfrac12,\tfrac12)$ give $\alpha=\log2/\log3$ for every 
 | $2$ | $0.535026$ | $0.495256$ | $0.455486$ |
 | $3$ | $1.000000$ | $0.439174$ | $0.317521$ |
 
-The spectrum is supported on the exponents $[\alpha({\to}+\infty),\alpha({\to}-\infty)]=[-\log_3\tfrac23,-\log_3\tfrac13]=[0.369070,1]$, it vanishes at both ends, and its maximum $0.630930=\log2/\log3$ at $q=0$ is the dimension of the **support**; the value at $q=1$, $0.579380=H(p)/\log3$, is the dimension of the **measure** of *The Self-Similar Measure and the Invariant Measure*. The two are different, which is the phenomenon the spectrum records; the values were recomputed from the equation $\sum_i p_i^q r_i^{-\tau}=1$ on the grid above.
+The spectrum is supported on the exponents $[\alpha({\to}+\infty),\alpha({\to}-\infty)]=[-\log_3\tfrac23,-\log_3\tfrac13]=[0.369070,1]$, it vanishes at both ends, and its maximum $0.630930=\ln2/\log3$ at $q=0$ is the dimension of the **support**; the value at $q=1$, $0.579380=H(p)/\log3$, is the dimension of the **measure** of *The Self-Similar Measure and the Invariant Measure*. The two are different, which is the phenomenon the spectrum records; the values were recomputed from the equation $\sum_i p_i^q r_i^{-\tau}=1$ on the grid above.
 
 ### The Self-Similar Measures on the Sierpiński Gasket
 
-Take the Sierpiński gasket, the attractor of three maps of ratio $r=\tfrac12$ on the ternary tree of *Fractal Geometry*, of dimension $\log3/\log2=1.584963$. The exponent solves $\sum_i p_i^q2^{\tau(q)}=1$, so $\tau(q)=-\log_2\sum_i p_i^q$. The uniform weights $p_i=\tfrac13$ give the constant $\alpha=\log3/\log2$ and the single-point spectrum $f=1.584963$; the biased weights $p=(\tfrac12,\tfrac14,\tfrac14)$ give the values:
+Take the Sierpiński gasket, the attractor of three maps of ratio $r=\tfrac12$ on the ternary tree of *Fractal Geometry*, of dimension $\log3/\ln2=1.584963$. The exponent solves $\sum_i p_i^q2^{\tau(q)}=1$, so $\tau(q)=-\log_2\sum_i p_i^q$. The uniform weights $p_i=\tfrac13$ give the constant $\alpha=\log3/\ln2$ and the single-point spectrum $f=1.584963$; the biased weights $p=(\tfrac12,\tfrac14,\tfrac14)$ give the values:
 
 | $q$ | $\tau(q)$ | $\alpha(q)$ | $f(\alpha(q))$ |
 |---|---|---|---|
@@ -143,7 +143,7 @@ Take the Sierpiński gasket, the attractor of three maps of ratio $r=\tfrac12$ o
 | $2$ | $1.415037$ | $1.333333$ | $1.251629$ |
 | $3$ | $2.678072$ | $1.200000$ | $0.921928$ |
 
-The spectrum is supported on $[1,2]$, its maximum $1.584963=\log3/\log2$ at $q=0$ is the dimension of the gasket, and the value at $q=1$, $1.5$, is the dimension of the measure; the dimension of the measure is strictly below the dimension of the set, and the spectrum fills the gap. The self-similar measure on the gasket is the measure whose multifractal spectrum the thermodynamic formalism of Part III produces, and it is the input of *Dirichlet Forms and the Hermitian Dirichlet Principle*.
+The spectrum is supported on $[1,2]$, its maximum $1.584963=\log3/\ln2$ at $q=0$ is the dimension of the gasket, and the value at $q=1$, $1.5$, is the dimension of the measure; the dimension of the measure is strictly below the dimension of the set, and the spectrum fills the gap. The self-similar measure on the gasket is the measure whose multifractal spectrum the thermodynamic formalism of Part III produces, and it is the input of *Dirichlet Forms and the Hermitian Dirichlet Principle*.
 
 ## The Large-Deviation Interpretation
 
@@ -155,7 +155,7 @@ and the growth exponent $\tau$ is its Legendre dual; the multifractal spectrum i
 
 ## Summary
 
-The **local dimension** $\alpha(x)$ is the exponent of the decay of the mass of the ball $\mu(B(x,\rho))$; the **level set** $K_\alpha$ collects the points of dimension $\alpha$, and the **multifractal spectrum** $f(\alpha)=\dim_H K_\alpha$ measures the level sets. The **moment sums** $S_n(q)=\sum_{|w|=n}\mu(S_w\Lambda)^q$ have the growth exponent $\tau(q)$ determined by the equation of Bowen $\sum_i p_i^q r_i^{-\tau(q)}=1$; $\tau$ is convex and decreasing, with $\tau(0)=-\dim_H\Lambda$ and $\tau(1)=0$. The **multifractal formalism** is the identity $f(\alpha)=\tau^*(\alpha)=\inf_q(q\alpha-\tau(q))$ on the range of the exponents; it is a theorem for the self-similar measures under the open set condition together with the separation of the pieces, and it can fail when the pieces overlap, the transform then being only an upper bound. For the Cantor set with $r_i=\tfrac13$ the exponent is $\tau(q)=-\log_3(p_0^q+p_1^q)$ and the spectrum is supported on $[0.369070,1]$ for $p=(\tfrac13,\tfrac23)$, with the maximum $0.630930=\log2/\log3$ at $q=0$ and the value $0.579380=H(p)/\log3$ at $q=1$; for the Sierpiński gasket with $r=\tfrac12$ the spectrum of $p=(\tfrac12,\tfrac14,\tfrac14)$ is supported on $[1,2]$, runs from $1.392147$ through $1.584963=\log3/\log2$ to $0.921928$, and separates the dimension of the measure from the dimension of the set. The tables were recomputed from the equation of Bowen on a grid of $q$; the theorems of validity and of failure are quoted from the multifractal literature, and the dimension of the sets is that of *Fractal Geometry*.
+The **local dimension** $\alpha(x)$ is the exponent of the decay of the mass of the ball $\mu(B(x,\rho))$; the **level set** $K_\alpha$ collects the points of dimension $\alpha$, and the **multifractal spectrum** $f(\alpha)=\dim_H K_\alpha$ measures the level sets. The **moment sums** $S_n(q)=\sum_{|w|=n}\mu(S_w\Lambda)^q$ have the growth exponent $\tau(q)$ determined by the equation of Bowen $\sum_i p_i^q r_i^{-\tau(q)}=1$; $\tau$ is convex and decreasing, with $\tau(0)=-\dim_H\Lambda$ and $\tau(1)=0$. The **multifractal formalism** is the identity $f(\alpha)=\tau^*(\alpha)=\inf_q(q\alpha-\tau(q))$ on the range of the exponents; it is a theorem for the self-similar measures under the open set condition together with the separation of the pieces, and it can fail when the pieces overlap, the transform then being only an upper bound. For the Cantor set with $r_i=\tfrac13$ the exponent is $\tau(q)=-\log_3(p_0^q+p_1^q)$ and the spectrum is supported on $[0.369070,1]$ for $p=(\tfrac13,\tfrac23)$, with the maximum $0.630930=\ln2/\log3$ at $q=0$ and the value $0.579380=H(p)/\log3$ at $q=1$; for the Sierpiński gasket with $r=\tfrac12$ the spectrum of $p=(\tfrac12,\tfrac14,\tfrac14)$ is supported on $[1,2]$, runs from $1.392147$ through $1.584963=\log3/\ln2$ to $0.921928$, and separates the dimension of the measure from the dimension of the set. The tables were recomputed from the equation of Bowen on a grid of $q$; the theorems of validity and of failure are quoted from the multifractal literature, and the dimension of the sets is that of *Fractal Geometry*.
 
 ## Summary of Notation
 

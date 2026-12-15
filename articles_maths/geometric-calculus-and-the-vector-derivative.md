@@ -7,7 +7,7 @@ The geometric product of a vector with a multivector splits the product into a p
 
 This article develops the vector derivative and its fundamental theorem. The operator is not merely a notational economy: the fact that the derivative of a product obeys the Leibniz rule in the Clifford sense, and that the integral of the derivative over a region equals the integral of the function over its boundary, are the two properties from which the calculus is built, and both are proved here. The article closes with the relation to the exterior derivative and the codifferential, and with the two equations of mathematical physics that the calculus writes in a single line.
 
-The Clifford algebra, the geometric product, the grade decomposition, the grade projection and the contraction are from *Clifford Algebras* and *The Geometric Product and the Grade Decomposition*; the reciprocal basis, the volume element and the multivectors are from *Clifford Algebras in Finite Dimensions*; the exterior algebra, the exterior derivative and the codifferential are from *The Exterior Algebra* and *Differential Forms and Stokes' Theorem*; the Clifford module, the monogenic functions and the Cauchy–Riemann operator are from *Clifford Analysis* and *Clifford Modules and the Twisted Cauchy–Riemann Operator*; the Lorentzian signature and the Dirac-type equation are from *Dirac Differential Operators* and *Peirce Carriers and Inner Conjugation*, and the physics of the corresponding equation is in the physics menu. Nothing owned by those entries is re-derived. The space is $\mathbb{R}^n$ with the positive definite form unless a signature is named, $M$ is a compact region with smooth boundary, and $F$ is a smooth multivector-valued function on a neighbourhood of $M$.
+The Clifford algebra, the geometric product, the grade decomposition, the grade projection and the contraction are from *Clifford Algebras* and *The Geometric Product and the Grade Decomposition*; the reciprocal basis, the volume element and the multivectors are from *Clifford Algebras in Finite Dimensions*; the exterior algebra, the exterior derivative and the codifferential are from *The Exterior Algebra* and *Differential Forms and Stokes' Theorem*; the Clifford module, the monogenic functions and the Cauchy–Riemann operator are from *Clifford Analysis* and *Clifford Modules and the Twisted Cauchy–Riemann Operator*; the Lorentzian signature and the Dirac-type equation are from *Dirac Differential Operators* and *Peirce Carriers and Inner Conjugation*, and the companion discussion of the corresponding equation is in the companion menu. Nothing owned by those entries is re-derived. The space is $\mathbb{R}^n$ with the positive definite form unless a signature is named, $M$ is a compact region with smooth boundary, and $F$ is a smooth multivector-valued function on a neighbourhood of $M$.
 
 ## The Vector Derivative
 
@@ -155,7 +155,7 @@ $$
 (\partial+m)Ξ_{\mathrm{wfn}}=0
 $$
 
-is the Dirac equation, the object $Ξ_{\mathrm{wfn}}$ being a spinor of the algebra and $\partial$ the vector derivative of the space. The identification of the differential operator with the Clifford multiplication, the spinor module on which it acts and the physical normalisation are the subject of *Dirac Differential Operators* and of the physics articles of the menu.
+is the Dirac equation, the object $Ξ_{\mathrm{wfn}}$ being a spinor of the algebra and $\partial$ the vector derivative of the space. The identification of the differential operator with the Clifford multiplication, the spinor module on which it acts and the physical normalisation are the subject of *Dirac Differential Operators* and of the companion articles of the menu.
 
 **Example (the Maxwell equation).** In the same signature, the equation
 
@@ -163,7 +163,7 @@ $$
 \partial F=J
 $$
 
-with $F$ a bivector-valued field and $J$ a vector-valued current encodes the four equations of the electromagnetic field, the scalar and vector parts of the two sides being the two divergences and the two curls; the remark is that the four equations are the four grades of one equation. The details of the identification are in the physics menu, and the algebraic machinery is that of the present article and of *The Geometric Product and the Grade Decomposition*.
+with $F$ a bivector-valued field and $J$ a vector-valued current encodes the four equations of the electromagnetic field, the scalar and vector parts of the two sides being the two divergences and the two curls; the remark is that the four equations are the four grades of one equation. The details of the identification are in the companion menu, and the algebraic machinery is that of the present article and of *The Geometric Product and the Grade Decomposition*.
 
 **Remark (why a single operator suffices).** The classical differential operators of vector analysis are three, the gradient, the divergence and the curl, and their unification in one operator is possible precisely because the geometric product of the vector $\partial$ with a multivector contains all the grades that the three operators produce. Nothing is lost in the unification: the grades of $\partial F$ can be separated, and each of the classical theorems is the corresponding grade of the single fundamental theorem, as the three theorems above show.
 

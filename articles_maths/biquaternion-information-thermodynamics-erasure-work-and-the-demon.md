@@ -82,7 +82,7 @@ $$
 $$
 W_{\mathrm{ext}}\le \frac{1}{\beta}I(X:S).
 $$
-The record is a physical system with its own entropy; the mutual information counts the correlation that the feedback can convert into work. Erasing the record removes that correlation and pays the corresponding entropy cost. The demon is not a violation of the second law; it is a bookkeeping of the memory.
+The record is an auxiliary register with its own entropy; the mutual information counts the correlation that the feedback can convert into work. Erasing the record removes that correlation and pays the corresponding entropy cost. The demon is not a violation of the second law; it is a bookkeeping of the memory.
 
 **A biased state.** For $\tilde\rho=\frac12(e_t+i r\vec e_z)$ the outcome probabilities are $p_\pm=(1\pm r)/2$ and
 $$
@@ -112,6 +112,3 @@ Landauer erasure of a biquaternion state $\tilde\rho$ to a pure state at degener
 - [Biquaternion Thermality: KMS States and the Modular Flow](biquaternion-thermality-kms-states-and-the-modular-flow.html). The thermal state and its KMS characterization.
 - [Biquaternion Measurements: POVMs, Effects and the Positive Cone](biquaternion-measurements-povms-effects-and-the-positive-cone.html). The measurement that produces the demon's record.
 - [Gibbs States and the Modular Hamiltonian](gibbs-states-and-the-modular-hamiltonian.html). The general Part III treatment of the free-energy identity.
-- [Landauer's Principle and the Material–Informational Exchange in Biquaternionic Form](../articles_physics/landauers-principle-and-the-material-informational-exchange-in-biquaternionic-form.html). The physical adaptation of erasure and the exchange rate.
-- [Maxwell's Demon and the Informational Sector in Biquaternionic Form](../articles_physics/maxwells-demon-and-the-informational-sector-in-biquaternionic-form.html). The demon, the record and the two-sector ledger.
-- [Energy and Information: Four Conservation Laws from One Identity](../articles_physics/energy-and-information-four-conservation-laws-from-one-identity.html). The ledger reading of energy and information.

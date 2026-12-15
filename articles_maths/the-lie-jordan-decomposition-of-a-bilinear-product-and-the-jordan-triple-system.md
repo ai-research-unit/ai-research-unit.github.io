@@ -10,7 +10,7 @@ $$
 c_{\mu\nu\lambda} = \sum_\rho\bigl(t_{\mu\nu\lambda\rho} - i\varepsilon_{\mu\nu\lambda\rho}\bigr)k_\rho,
 $$
 
-where $L_{a}R_{b}Ξ_{\mathrm{wfn}}=aΞ_{\mathrm{wfn}} b$ are the basis operators, $L_{e_\mu}R_{\vec e_{\nu(\mu)}}$ is the reference basis operator of the $\mu$-th coordinate, with $\nu(t)=x$ and $\nu(k)=y$ for $k=1,2,3$, and $L_{e_t}R_{\vec e_z}$ is the chirality operator, so that $t_{\mu\nu\lambda\rho} = \tfrac14\mathrm{tr}(L_{e_\mu}R_{\vec e_{\nu(\mu)}}L_{e_\nu}R_{\vec e_{\nu(\nu)}}L_{e_\lambda}R_{\vec e_{\nu(\lambda)}}L_{e_\rho}R_{\vec e_{\nu(\rho)}})$ and $\varepsilon_{\mu\nu\lambda\rho} = \tfrac14\mathrm{tr}(L_{e_t}R_{\vec e_z}L_{e_\mu}R_{\vec e_{\nu(\mu)}}L_{e_\nu}R_{\vec e_{\nu(\nu)}}L_{e_\lambda}R_{\vec e_{\nu(\lambda)}})$ are the traces of four and five reference basis operators, the unit phases of the basis operators cancelling in the trace, and $k_\mu$ is a neutral vector. The reference basis operators are the bare basis operators, of square $\pm1$; the physics articles of the relativistic quantum series use the scaled basis operators $iL_{e_\mu}R_{\vec e_{\nu(\mu)}}$ and $-iL_{e_t}R_{\vec e_z}$, and every statement below is a statement about the bare basis operators, in which the $i$'s are absent by construction. No single letter stands for a reference basis operator: it is written as its two multipliers. The composition
+where $L_{a}R_{b}Ξ_{\mathrm{wfn}}=aΞ_{\mathrm{wfn}} b$ are the basis operators, $L_{e_\mu}R_{\vec e_{\nu(\mu)}}$ is the reference basis operator of the $\mu$-th coordinate, with $\nu(t)=x$ and $\nu(k)=y$ for $k=1,2,3$, and $L_{e_t}R_{\vec e_z}$ is the chirality operator, so that $t_{\mu\nu\lambda\rho} = \tfrac14\mathrm{tr}(L_{e_\mu}R_{\vec e_{\nu(\mu)}}L_{e_\nu}R_{\vec e_{\nu(\nu)}}L_{e_\lambda}R_{\vec e_{\nu(\lambda)}}L_{e_\rho}R_{\vec e_{\nu(\rho)}})$ and $\varepsilon_{\mu\nu\lambda\rho} = \tfrac14\mathrm{tr}(L_{e_t}R_{\vec e_z}L_{e_\mu}R_{\vec e_{\nu(\mu)}}L_{e_\nu}R_{\vec e_{\nu(\nu)}}L_{e_\lambda}R_{\vec e_{\nu(\lambda)}})$ are the traces of four and five reference basis operators, the unit phases of the basis operators cancelling in the trace, and $k_\mu$ is a neutral vector. The reference basis operators are the bare basis operators, of square $\pm1$; the companion articles of the relativistic quantum series use the scaled basis operators $iL_{e_\mu}R_{\vec e_{\nu(\mu)}}$ and $-iL_{e_t}R_{\vec e_z}$, and every statement below is a statement about the bare basis operators, in which the $i$'s are absent by construction. No single letter stands for a reference basis operator: it is written as its two multipliers. The composition
 
 $$
 (G \star H)_\lambda = \sum_{\mu,\nu}G_\mu\, c_{\mu\lambda\nu} H_\nu
@@ -95,7 +95,7 @@ $$
 = \{\{x,y,u\}, v, w\} - \{u, \{y,x,v\}, w\} + \{u, v, \{x,y,w\}\}\;}.
 $$
 
-Both ternary products above satisfy this identity. A Jordan triple system need not come from a Jordan algebra — the triple identity is weaker than the Jordan identity — so the ternary structure is the more general object, and the source's construction lands on it: the cubic form of the triality construction ($iA_\mu\Xi^{\dagger}iR_{\mathrm{axf},\vec e_x}\,iL_{e_\mu}R_{\vec e_{\nu(\mu)}}\Xi$, in the companion physics articles) is the ternary product read with the vector space as the third factor. This is why the source presents its algebra as an order-$\ell$ *ding*, of which the order-three part is the Jordan triple system.
+Both ternary products above satisfy this identity. A Jordan triple system need not come from a Jordan algebra — the triple identity is weaker than the Jordan identity — so the ternary structure is the more general object, and the source's construction lands on it: the cubic form of the triality construction ($iA_\mu\Xi^{\dagger}iR_{\mathrm{axf},\vec e_x}\,iL_{e_\mu}R_{\vec e_{\nu(\mu)}}\Xi$, in the companion companion articles) is the ternary product read with the vector space as the third factor. This is why the source presents its algebra as an order-$\ell$ *ding*, of which the order-three part is the Jordan triple system.
 
 ### The Block Structure
 
@@ -118,7 +118,7 @@ The four-dimensional carrier has one more piece of visible structure. In the tri
 
 1. **The Kantor–Koecher construction.** A Lie–Jordan algebra with a compatibility condition is the input to the Kantor–Koecher construction, which builds a Lie algebra (and hence a graded Lie algebra) from a Jordan algebra. Is the source's algebra a Kantor pair, and is the resulting Lie algebra $\mathfrak{sl}(2,\mathbb{C})$ itself, or a larger one?
 
-2. **The order-three structure.** The algebra carries an order-three automorphism (the triality of the companion physics articles). Does that automorphism act on the Lie half, the Jordan half and the triple system in the way the $S_3$ outer automorphism acts on the three representations of $\mathrm{Spin}(8)$? The triple structure — one Lie algebra, one Jordan algebra, one Jordan triple — is suggestive, and the question is whether the suggestion is a theorem.
+2. **The order-three structure.** The algebra carries an order-three automorphism (the triality of the companion companion articles). Does that automorphism act on the Lie half, the Jordan half and the triple system in the way the $S_3$ outer automorphism acts on the three representations of $\mathrm{Spin}(8)$? The triple structure — one Lie algebra, one Jordan algebra, one Jordan triple — is suggestive, and the question is whether the suggestion is a theorem.
 
 3. **The exceptional case.** The biquaternion algebra is 4-dimensional, and its Jordan half is special. The first exceptional Jordan algebra, the Albert algebra, needs 27 dimensions and the octonions. Does the order-$\ell$ ding construction have an octonionic lifting, and does the lifting land on the exceptional structures of *Special and Exceptional Jordan Algebras*?
 
@@ -152,7 +152,6 @@ The identities Jacobi, Jordan, the derivation identity, the fundamental identity
 
 ## Further Reading
 
-- [Why AXF Matrices instead of Pauli and Gamma Matrices](../articles_physics/the-axf-matrices-axis-free-integer-entries.html#why-the-pauli-and-the-gamma-displays-are-refused), for the reasons the AXF matrices replace the Pauli and gamma matrices.
 - Liu Yu-Fen, "Triality, Biquaternion and Vector Representation of the Dirac Equation," arXiv:math-ph/0109008 (2001), §1 and §2, for the structure constants $c_{\mu\nu\lambda}$, the normed condition, the Lie and Jordan halves, the fundamental identity, the Jordan triple system, and the four $2\times2$ periodic matrices.
 - Liu Yu-Fen, "Triality and Dual Equivalence Between Dirac Field and Topologically Massive Gauge Field," arXiv:hep-th/0602275 (2006), for the order-$\ell$ ding and the ternary structure.
 - N. Jacobson, *Structure and Representations of Jordan Algebras* (American Mathematical Society Colloquium Publications 39, Providence, 1968), for Jordan algebras, their triple systems, and the quadratic representation.

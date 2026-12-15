@@ -36,6 +36,8 @@
 
 The first reading is physical and needs a Hamiltonian and a vacuum. The second is combinatorial and needs only locality. **The de-gauged layer supports the second and not the first**: with no vertex there is no dynamics to single out a vacuum, and the free layer's state is fixed by its mass and its mode content, so the entropy per bond is a property of the module — $\ln2$ for a $\mathbb{C}^2$ bond — and not of an interaction.
 
+**The precise hypothesis.** The combinatorial reading is the cut bound of *Biquaternion Entropy Inequalities* under the **cut-factorized** hypothesis: each crossing bond supports at most one maximally entangled pair and all other correlations are absent. Without that hypothesis the only universal bound is the volume bound, and the linear-in-boundary bound is not a theorem about arbitrary local states.
+
 **Why that is the honest statement rather than a retreat.** The bond dimension is the one quantity the framework supplies exactly: the one-particle module is $\mathbb{C}^2$, so each cut carries at most one bit. A layer that claims more than that is claiming a coefficient, and the coefficient is the field theory's, not the algebra's. **The slot says what the layer can prove and names what it cannot.**
 
 **The one thing the layer does add.** Because the carrier is free, the reduction is exact and closed-form: the reduced state across a cut of a Gaussian state is Gaussian, its entropy is a function of the two-point function restricted to the cut, and the count of bonds is therefore not a bound but an equality on a product of Bell pairs. That equality is the layer's own content, and it is the reason the slot exists in this category at all.
@@ -60,3 +62,4 @@ The first reading is physical and needs a Hamiltonian and a vacuum. The second i
 - [The Area Law of Entanglement Entropy in Biquaternionic Form](the-informational-sector-multi-qubit-composition-entanglement-and-entropy.html). The bound, its attainment and the imported coefficient.
 - [The Informational Sector: Multi-Qubit Composition, Entanglement and Entropy](the-informational-sector-multi-qubit-composition-entanglement-and-entropy.html). The construction this layer cites and cannot apply.
 - [The Schrodinger Fluid](schrodinger-fluid-equations-from-the-polar-action.html). The free carrier's own fluid, from which the layer's thermodynamics is built.
+- [Biquaternion Entropy Inequalities: Subadditivity, Monogamy and the Cut Bound](../articles_maths/biquaternion-entropy-inequalities-subadditivity-monogamy-and-the-cut-bound.html). The proof-level algebraic statement in Part VI; this physics article is its adaptation and numerical check.

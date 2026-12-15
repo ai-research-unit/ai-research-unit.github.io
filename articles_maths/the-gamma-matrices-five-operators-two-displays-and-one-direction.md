@@ -2,7 +2,7 @@
 
 ## Introduction
 
-**What this article is.** The corpus writes the Dirac gamma matrices in the physics pages and in the Clifford pages of the maths category, and it writes them in two different arrays. It never collected them in one place, and the two pages that own them state opposite-sounding things about them: one calls the fifth an operator fixed by the other four, the other calls the set of five a frame tied to a labelling of the three spatial units. Both sentences are true, and the gap between them is the subject of this article. The five are elements of $M_4(\mathbb{C})=\operatorname{End}_{\mathbb{C}}(\mathbb{B})$, each a two-sided word up to a phase; the article prints them, prints both displays, and separates what the operators say from what the arrays say.
+**What this article is.** The corpus writes the Dirac gamma matrices in the companion pages and in the Clifford pages of the maths category, and it writes them in two different arrays. It never collected them in one place, and the two pages that own them state opposite-sounding things about them: one calls the fifth an operator fixed by the other four, the other calls the set of five a frame tied to a labelling of the three spatial units. Both sentences are true, and the gap between them is the subject of this article. The five are elements of $M_4(\mathbb{C})=\operatorname{End}_{\mathbb{C}}(\mathbb{B})$, each a two-sided word up to a phase; the article prints them, prints both displays, and separates what the operators say from what the arrays say.
 
 **Why the inventory is needed.** The article adds no structure. Every identity below is either printed in a published article or recomputed from the multiplication table of $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$, and every recomputation is recorded in §*Verification*. It is a reading of the gamma layer, a layer the corpus treats as a borrowed dictionary and not as an object of its own; the article collects it once, in place, rather than leaving it scattered across the pages that use it.
 
@@ -207,7 +207,7 @@ and it was checked entry by entry on the five: the deviation between $C_{\Pi}^{-
 
 **The diagonal is not the invariant.** In the corner display the diagonal operator is the chirality; in the axis-free display it is one of the three spatial gammas, and the chirality has no diagonal at all. A reader who took "the diagonal entry" as the definition of the chiral split would be right in one display and wrong in the other. What is true in both is the operator identity $\gamma_5=-iR_{\vec e_z}$ and its square.
 
-**The frame label.** A page that writes the five with the label in brackets, as in $\gamma_\mu[\mathbb{B}_{\Phi}]$, is naming the coordinate frame of the physics sector, in which $Q_t=ix_0$. The bracket names a frame and not a second operator: the five arrays are one set, and the substitution of the time coordinate leaves them alone. The two displays of this section are a second and different distinction, that of the element basis, and the two must not be conflated.
+**The frame label.** A page that writes the five with the label in brackets, as in $\gamma_\mu[\mathbb{B}_{\Phi}]$, is naming the coordinate frame of the companion sector, in which $Q_t=ix_0$. The bracket names a frame and not a second operator: the five arrays are one set, and the substitution of the time coordinate leaves them alone. The two displays of this section are a second and different distinction, that of the element basis, and the two must not be conflated.
 
 ### 2.5 The Dictionary in Both Directions
 
@@ -347,7 +347,7 @@ $$
 $$
 The other five produce frames related to the first by a similarity, satisfying the same relations with the same weight and holding a different five-element subset of the sixteen words.
 
-**What the test shows and what it does not.** It shows that the set of five is tied to the labelling, and that the relations are not: the relabelled set is a Clifford frame, and it is a different frame. It does not show that the relabelling is wrong. A rotation of the algebra carries one labelling to another, and it is an automorphism; the physics is form-invariant, and the set of five is not.
+**What the test shows and what it does not.** It shows that the set of five is tied to the labelling, and that the relations are not: the relabelled set is a Clifford frame, and it is a different frame. It does not show that the relabelling is wrong. A rotation of the algebra carries one labelling to another, and it is an automorphism; the companion form is invariant, and the set of five is not.
 
 ### 3.3 The One Allowance
 
@@ -386,7 +386,7 @@ $$
 D(p)=\sum_\mu p_\mu\gamma_\mu
 =i\bigl(p_tR_{\vec e_x}+p_xL_{\vec e_x}R_{\vec e_y}+p_yL_{\vec e_y}R_{\vec e_y}+p_zL_{\vec e_z}R_{\vec e_y}\bigr),
 $$
-four of the sixteen words with the momentum components as coefficients. It is two-sided: each term multiplies on the left and on the right at once, and no element of the left family is a sum of that shape. In the physics pages the same object is written with a derivative in place of $p$; here only the constant-coefficient symbol is used, and no dynamics is asserted.
+four of the sixteen words with the momentum components as coefficients. It is two-sided: each term multiplies on the left and on the right at once, and no element of the left family is a sum of that shape. In the companion pages the same object is written with a derivative in place of $p$; here only the constant-coefficient symbol is used, and no dynamics is asserted.
 
 **Why it is the symbol of a first-order operator.** The square of the symbol is the interval:
 $$
@@ -402,7 +402,7 @@ $$
 $$
 The deviation is below $2\times10^{-15}$ over fifty random momenta and masses.
 
-**The sign is not an invariant.** The operator pages write the mass term as $-m\,L_{\mathrm{pau},e_t}R_{\mathrm{pau},e_t}=-m\,\mathrm I_4$, and the physics dictionary writes $+m\,L_{e_t}R_{e_t}$. The two differ by the sign of the shift $\lambda$ in $D-\lambda$, and changing that sign swaps the two lines of the chiral pair. No identity distinguishes the two conventions, because the square is even in $\lambda$; the sign becomes meaningful only when a page states which value carries which equation, and then it must be stated.
+**The sign is not an invariant.** The operator pages write the mass term as $-m\,L_{\mathrm{pau},e_t}R_{\mathrm{pau},e_t}=-m\,\mathrm I_4$, and the companion dictionary writes $+m\,L_{e_t}R_{e_t}$. The two differ by the sign of the shift $\lambda$ in $D-\lambda$, and changing that sign swaps the two lines of the chiral pair. No identity distinguishes the two conventions, because the square is even in $\lambda$; the sign becomes meaningful only when a page states which value carries which equation, and then it must be stated.
 
 **The factorisation is a pair, not a root.** Each factor is first order, and neither is itself a square root of the interval: the square of $D(p)+m$ carries the first-order remainder $2mD(p)$. No element of $\mathbb{B}$ has the d'Alembertian as its square, which is §*No Single Square* of *The First-Order Root of the Biquaternion D'Alembertian*; the first-order object is the operator $D(p)$ on the four-dimensional carrier, and it is not an element.
 
@@ -618,4 +618,3 @@ A second frame exists and is the one the comment describes: $\gamma^t=R_{i\vec e
 - [$M_4(\mathbb{C})$ Axis-Free Representation: Operators](m4c-axis-free-representation-operators.html). The cone of products, the coefficient matrix and the plain adjoint.
 - [$M_4(\mathbb{C})$ Pauli Representation](m4c-pauli-representation.html). The idempotent frame, the two families and the switch $C_{\Pi}$ entry by entry.
 - [Frame and Metric Conventions](frame-and-metric-conventions.html). The low index, the frame label and the Clifford map as a dictionary.
-- [The AXF Matrices: Axis-Free, Integer Entries](../articles_physics/the-axf-matrices-axis-free-integer-entries.html). §*Why the Pauli and the Gamma Displays Are Refused*, with the direction argument and the three jobs of the units.

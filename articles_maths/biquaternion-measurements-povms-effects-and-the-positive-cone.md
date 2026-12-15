@@ -167,6 +167,74 @@ $$
 2\,\mathrm{Sc}(\mathcal I_i(\tilde\rho))=2\,\mathrm{Sc}\bigl(\mathcal I_i^* (e_t)\,\tilde\rho\bigr)=2\,\mathrm{Sc}(E_i\tilde\rho).
 $$
 
+## The Polar Form of a Kraus Operator
+
+**Proposition (polar form).** For every $\tilde M\in\mathbb B$ there are a positive Hermitian factor $\tilde M_H$ and a partial isometry $\tilde M_0$ such that
+$$
+\tilde M=\tilde M_H\tilde M_0,\qquad
+\tilde M_H=\sqrt{\tilde M\tilde M^*},\qquad
+\tilde M_0=\tilde M_H^{+}\tilde M,
+$$
+where $\tilde M_H^{+}$ is the Moore–Penrose inverse. The factor $\tilde M_H$ is the **strength** and $\tilde M_0$ the **backaction**. For an effect written as $\tilde E=\tilde M^*\tilde M$,
+$$
+\tilde E=\tilde M_0^*\tilde M_H^2\tilde M_0.
+$$
+This is the generalized polar decomposition of the biquaternion algebra; existence, uniqueness and the projection conditions are proved in *The Polar Decomposition of a Biquaternion* and *The Cartan Hermitian Pairing of the Complete Polar Decomposition of an N-Regular Biquaternion*.
+
+The Born probability sees only the effect, hence the squares of the strengths. The post-measurement state sees the backaction as well: two amplitudes with the same singular values but different $\tilde M_0$ have the same probability and different aftermath. For a one-Kraus trace-preserving channel $\tilde M^*\tilde M=e_t$, one has $\tilde M\tilde M^*=e_t$ and $\tilde M_H=e_t$, so $\tilde M$ is $*$-unitary. A sharp rank-one outcome has a rank-one amplitude on the null cone, with $\tilde M=\widetilde\Pi_{\mathrm{id}}$ and $\tilde M_H=\tilde M_0=\widetilde\Pi_{\mathrm{id}}$. The reversibility of a channel is its Kraus rank, not the strength or backaction of any single term; a sum of scalar strengths with unitary backactions can still be irreversible.
+
+## Contextuality and the Kochen–Specker Obstruction
+
+A **context** is a maximal set of pairwise commuting Hermitian elements, together with its joint spectral resolution. A **noncontextual value assignment** is a map $v$ on the Hermitian elements such that
+$$
+v(e_t)=1,\qquad
+v(\tilde A+\tilde B)=v(\tilde A)+v(\tilde B),\qquad
+v(\tilde A\tilde B)=v(\tilde A)v(\tilde B)
+$$
+whenever $\tilde A,\tilde B$ commute, and $v(\widetilde\Pi_{\mathrm{id}})\in\{0,1\}$ on idempotents.
+
+In $\mathbb B\cong M_2(\mathbb C)$ the defining module has complex dimension two, and the obstruction is empty. A rank-one idempotent has a unique orthogonal complement, so the rank-one idempotents split into orthogonal pairs; choosing one member of each pair with value $1$ and the other with value $0$ gives a consistent noncontextual assignment.
+
+The smallest arena for the obstruction inside the biquaternion framework is the two-qubit algebra $\mathbb B\otimes_{\mathbb C}\mathbb B\cong M_4(\mathbb C)$. Put
+$$
+X=i\vec e_x,\qquad Y=i\vec e_y,\qquad Z=i\vec e_z,
+$$
+so $X^2=Y^2=Z^2=e_t$ and $XY=iZ$, $XZ=-iY$. Consider the square of nine observables
+$$
+\begin{array}{ccc}
+X\otimes e_t & e_t\otimes X & X\otimes X\\
+e_t\otimes Z & Z\otimes e_t & Z\otimes Z\\
+X\otimes Z & Z\otimes X & Y\otimes Y
+\end{array}
+$$
+with the tensor product over $\mathbb C$. Each row and each column is a context of three pairwise commuting observables. Direct multiplication gives
+$$
+\text{row products}=(e_t\otimes e_t,e_t\otimes e_t,e_t\otimes e_t),
+$$
+$$
+\text{column products}=(e_t\otimes e_t,e_t\otimes e_t,-e_t\otimes e_t).
+$$
+A noncontextual $\pm1$ assignment would multiply the three row products to $+1$ and the three column products to $-1$, while both products are the product of the same nine values. This is impossible. The square is the Mermin–Peres contradiction in biquaternion form.
+
+## Mutually Unbiased Bases
+
+Two orthonormal idempotent bases $\{P_i\}$ and $\{Q_j\}$ of a module of dimension $d$ are **mutually unbiased** when
+$$
+\operatorname{Tr}(P_iQ_j)=\frac1d\qquad\text{for all }i,j.
+$$
+In $\mathbb B$ the trace is $2\,\mathrm{Sc}$ and $d=2$. For the three coordinate axes $\vec u\in\{\vec e_x,\vec e_y,\vec e_z\}$, the pairs
+$$
+\left\{\frac12(e_t+i\vec u),\ \frac12(e_t-i\vec u)\right\}
+$$
+are idempotent bases. For two orthogonal unit vectors $\vec u,\vec v$,
+$$
+2\,\mathrm{Sc}\!\left(\frac12(e_t+i\vec u)\frac12(e_t+i\vec v)\right)
+ =\frac{1+\vec u\cdot\vec v}{2}=\frac12,
+$$
+so the three bases are pairwise mutually unbiased. The probabilities in the three bases are $p_{\pm}(\vec e_k)=\frac12(1\pm r_k)$ for a state $\tilde\rho=\frac12(e_t+i\vec r\cdot\mathbf e)$, hence $r_k=p_+(\vec e_k)-p_-(\vec e_k)$: the three coordinate measurements determine the state.
+
+For two factors the register algebra is $\mathbb B^{\otimes2}\cong M_4(\mathbb C)$, whose module has $d=4$. A complete set has $d+1=5$ mutually unbiased bases. The tensor products of the three qubit bases give three mutually unbiased product bases, with overlaps $\frac12\cdot\frac12=\frac14$, but not five. The four Bell idempotents form another idempotent basis, and their overlap with any product idempotent is $\frac12$, not $\frac14$; thus the Bell basis is maximally entangled and maximally biased relative to the product basis, and cannot belong to the same complete MUB set. The general finite-dimensional facts are: at most $d+1$ mutually unbiased bases exist, and a complete set of $d+1$ exists when $d$ is a prime power; for $d=4$ the complete set has $5$ bases. The theorem belongs to finite-dimensional linear algebra and is not reproved here.
+
 ## The Effect Structure
 
 Effects are partially ordered by $E\le F$ iff $F-E$ is positive. They form the [0,1] interval of the ordered vector space $\mathbb B_\Psi$. The **orthogonality** relation is $E\perp F$ when $E+F\le e_t$ and $EF=FE=0$. For projections this is the usual orthogonality. A POVM that is commutative, $E_iE_j=E_jE_i$ for all $i,j$, generates a commutative subalgebra and hence a classical Boolean outcome algebra. A general POVM is noncommutative and its effects form an orthomodular effect algebra rather than a Boolean algebra. The finite effect structure is treated in *Effect Algebras and Orthomodular Lattices*; here only the finite POVM formulas are used.
@@ -188,6 +256,7 @@ Effects are partially ordered by $E\le F$ iff $F-E$ is positive. They form the [
 - [The Biquaternion Algebra as a JB-Algebra](the-biquaternion-algebra-as-a-jb-algebra.html). Positive cone, projections and the spectral resolution.
 - [Effect Algebras and Orthomodular Lattices](effect-algebras-and-orthomodular-lattices.html). The abstract effect structure.
 - [Completely Positive Maps of a Hermitian Algebra with Hermitian Adjoint](completely-positive-maps-of-a-hermitian-algebra-with-hermitian-adjoint.html). Instruments and CP maps in general.
-- [POVMs and the Positive Cone in Biquaternionic Form](../articles_physics/povms-and-the-positive-cone-in-biquaternionic-form.html). Effects, POVMs and the positive cone in the physical adaptation.
-- [Contextuality and the Kochen–Specker Theorem in Biquaternionic Form](../articles_physics/contextuality-and-the-kochen-specker-theorem-in-biquaternionic-form.html). Contexts, value assignments and the two-qubit Mermin–Peres square.
-- [Mutually Unbiased Bases and the Biquaternion Algebra](../articles_physics/mutually-unbiased-bases-and-the-biquaternion-algebra.html). The three qubit MUBs and the two-qubit tensor-product obstruction.
+- [The Polar Decomposition of a Biquaternion](the-polar-decomposition-of-a-biquaternion.html). Existence and uniqueness of the generalized polar factors.
+- [The Cartan Hermitian Pairing of the Complete Polar Decomposition of an N-Regular Biquaternion](the-cartan-hermitian-pairing-of-the-complete-polar-decomposition-of-an-n-regular-biquaternion.html). The pairing used in the polar form.
+- [Mutually Unbiased Bases and the Kochen–Specker Obstruction](mutually-unbiased-bases-and-the-kochen-specker-obstruction.html). The general finite-dimensional MUB bound and the projection-lattice obstruction in arbitrary dimension; the Part VI sections are its biquaternion specialisation.
+- [Operator Correlation Bounds and the Bell Inequality](operator-correlation-bounds-and-the-bell-inequality.html). The CHSH operator bound $2\sqrt2$ in arbitrary Hilbert dimension, including bounded functions of continuous-variable canonical operators.

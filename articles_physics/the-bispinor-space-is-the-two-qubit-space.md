@@ -91,3 +91,4 @@ The triplet is three-dimensional and the singlet one-dimensional. The singlet is
 - [The Two Commuting Complex Triples](the-two-commuting-complex-triples.html), for two commuting families in the Lorentz algebra.
 - [The Informational Sector: Multi-Qubit Composition, Entanglement and Entropy](the-informational-sector-multi-qubit-composition-entanglement-and-entropy.html), for the counts $3$, $15$, $9$ of the two-system state.
 - [The Index Is the Tensor Factor](../articles_maths/the-index-is-the-tensor-factor.html), for the general count of factors.
+- [Biquaternion Registers: Tensor Products, Partial Trace and Entanglement](../articles_maths/biquaternion-registers-tensor-products-partial-trace-and-entanglement.html). The proof-level algebraic statement in Part VI; this physics article is its adaptation and numerical check.

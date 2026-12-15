@@ -314,7 +314,7 @@ $$
 \boxed{\ \Sigma_{10}\cap\mathbb{B}_{\Phi}=i\mathbb{R}^\times e_t,\qquad \Sigma_{10}\cap\mathbb{B}_{\Psi}=\mathbb{R}^\times e_t,\ }
 $$
 
-the punctured time axis, with norm $N=-a^2$ on the first and $N=a^2$ on the second; it is non-zero either way, so every point of the intersection is in the sector. This is the rest frame of the physics reading. The defective part $n\neq0$ is a genuinely complex object, exactly as the non-zero nilpotents are: it needs one real and one imaginary vector component, of equal norm and perpendicular.
+the punctured time axis, with norm $N=-a^2$ on the first and $N=a^2$ on the second; it is non-zero either way, so every point of the intersection is in the sector. This is the rest frame of the companion reading. The defective part $n\neq0$ is a genuinely complex object, exactly as the non-zero nilpotents are: it needs one real and one imaginary vector component, of equal norm and perpendicular.
 
 ## Comparison with the Other Three Sectors
 
@@ -432,7 +432,7 @@ $$
 \boxed{\ \Sigma_{10}=\{Q_te_t+n:\ Q_t\in\mathbb{C}^\times,\ n^2=0\}=\mathbb{C}^\times\times\mathcal N_{\mathrm{nil}}=\{Q_te_t+r(\vec u+i\vec u_\perp)\}\ }
 $$
 
-A scaled unipotent is an **invertible** element whose spectrum is a single repeated value $Q_t\neq0$; its vector part is an arbitrary nilpotent, and its coefficient is its scalar part, $\digamma_{\mathrm{scl}}=Q_t$. On a real slice only the punctured time axis survives, $\mathbb{R}^\times e_t$ on $\mathbb{B}_{\Psi}$ and $i\mathbb{R}^\times e_t$ on $\mathbb{B}_{\Phi}$, which is the rest frame of the physics reading.
+A scaled unipotent is an **invertible** element whose spectrum is a single repeated value $Q_t\neq0$; its vector part is an arbitrary nilpotent, and its coefficient is its scalar part, $\digamma_{\mathrm{scl}}=Q_t$. On a real slice only the punctured time axis survives, $\mathbb{R}^\times e_t$ on $\mathbb{B}_{\Psi}$ and $i\mathbb{R}^\times e_t$ on $\mathbb{B}_{\Phi}$, which is the rest frame of the companion reading.
 
 ## Summary of Notation
 

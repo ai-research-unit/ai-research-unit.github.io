@@ -104,7 +104,7 @@ Over $\mathbb{R}$ with the definite negative form, $e_j^{2}=-1$ and $\sigma=\mat
 - $n=2$: $\mathrm{Cl}_{0,2}\cong\mathbb{H}$, $\mathrm{Pin}$ is the group of $24$ Hurwitz units up to sign, equal to $\{\pm1,\pm e_1,\pm e_2,\pm e_3\}$ with $e_3=e_1e_2$; the even part $\mathrm{Spin}=\{\pm1,\pm e_3\}$ is the circle group of the plane, and $\mathrm{Sd}^{\alpha}_{e_3}$ is the rotation through $\pi$.
 - $n=3$: $\mathrm{Cl}_{0,3}\cong\mathbb{H}\oplus\mathbb{H}$, $\mathrm{Pin}$ is the binary octahedral group of order $48$, $\mathrm{Spin}$ is the binary tetrahedral group of order $24$; the odd elements give the reflections and the even ones the rotations of $\mathbb{R}^{3}$, and the unit vectors $e_1,e_2,e_3$ give $\rho_{e_1},\rho_{e_2},\rho_{e_3}$.
 
-In each case $\mathrm{Pin}$ is compact because the form is definite, the norm $N(x)=x x^{\natural}$ is a nonzero real, and the Hermitian pair of a unit vector is the reflection with no rescaling. The dictionary with the biquaternion algebra, where the Hermitian pair is the corpus two-sided operator $\tilde Q\,x\,\bar{\tilde{Q}}$ and the slice is the Lorentz group, is *Biquaternion Versors and the Orthogonal Group* in the physics corpus.
+In each case $\mathrm{Pin}$ is compact because the form is definite, the norm $N(x)=x x^{\natural}$ is a nonzero real, and the Hermitian pair of a unit vector is the reflection with no rescaling. The dictionary with the biquaternion algebra, where the Hermitian pair is the corpus two-sided operator $\tilde Q\,x\,\bar{\tilde{Q}}$ and the slice is the Lorentz group, is *Biquaternion Versors and the Orthogonal Group* in the broader corpus.
 
 ## The Indefinite and Degenerate Cases
 

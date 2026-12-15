@@ -170,7 +170,7 @@ The dictionary is a correspondence of parameters, and it stops where the analogy
 
 Every thermodynamic quantity of the two-level system is a function of $\Theta$ alone. The partition function is $Z=2\cosh\Theta$ up to the shift $e^{\beta h_t}$, the entropy is
 $$
-S=\log2+\log\cosh\Theta-\Theta\tanh\Theta ,
+S=\ln2+\log\cosh\Theta-\Theta\tanh\Theta ,
 $$
 and the heat capacity is
 $$
@@ -180,7 +180,7 @@ The dependence on $\beta$ and on $\lvert\vec h_\Psi\rvert$ has collapsed into th
 
 The check is a substitution. At $\beta=1$ and $\lvert\vec h_\Psi\rvert=1.7$ the two-level formula $(\beta\Delta)^{2}e^{\beta\Delta}/(1+e^{\beta\Delta})^{2}$ with $\Delta=2\lvert\vec h_\Psi\rvert$ returns $0.361278526$, and $\Theta^{2}\operatorname{sech}^{2}\Theta$ returns $0.361278526$; the entropy in bits is $0.205775994$, and the linear entropy is $\tfrac14\operatorname{sech}^{2}1.7=0.031252468$.
 
-The limits are the ends of the segment. As $\Theta\to0$, $S\to\log2$ and $C\to0$; as $\Theta\to\infty$, $S\to0$ and $C\to0$. The entropy is monotone in $\lvert\Theta\rvert$ and the heat capacity is not.
+The limits are the ends of the segment. As $\Theta\to0$, $S\to\ln2$ and $C\to0$; as $\Theta\to\infty$, $S\to0$ and $C\to0$. The entropy is monotone in $\lvert\Theta\rvert$ and the heat capacity is not.
 
 ### The universal Schottky peak
 

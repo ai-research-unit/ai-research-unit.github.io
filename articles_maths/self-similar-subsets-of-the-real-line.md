@@ -76,7 +76,7 @@ For the first levels this gives: $C_0 = [0,1]$; $C_1 = [0,\tfrac13]\cup[\tfrac23
 
 *Proof.* As an intersection of nested nonempty compact sets, $C$ is compact and nonempty. It has no isolated point, because a point of $C$ has a neighbourhood in the construction refined at every level, and the two pieces of a level fall one on each side; no point is separated from all the others. It is totally disconnected because any two distinct points of $C$ are separated by some removed middle third, and the gaps are dense in $[0,1]$ in the sense that every interval of positive length contains one. An interval of positive length cannot be contained in $C$, since its length exceeds $3^{-k}$ for large $k$ while the components of $C_k$ have length $3^{-k}$. A nonempty compact perfect totally disconnected metric space is homeomorphic to the Cantor discontinuum by the standard characterisation, and it is uncountable because it is perfect and compact. The invariance $C = f_1(C)\cup f_2(C)$ is the definition of the levels, and the attractor property is the uniqueness of *Fractal Geometry*.
 
-**Remark (the dimension, cited).** The system has two maps of ratio $1/3$, so its similarity dimension solves $2\cdot3^{-s}=1$, namely $s = \log 2/\log 3 = 0.6309\ldots$; the open set condition holds with $V=(0,1)$, so by the Moran–Hutchinson theorem of *Fractal Geometry* the Hausdorff and box dimensions of $C$ are both this number. The value is recomputed here and the theorem is cited, not proved: the dimension of the Cantor set as a general statement is the lead article's.
+**Remark (the dimension, cited).** The system has two maps of ratio $1/3$, so its similarity dimension solves $2\cdot3^{-s}=1$, namely $s = \ln 2/\log 3 = 0.6309\ldots$; the open set condition holds with $V=(0,1)$, so by the Moran–Hutchinson theorem of *Fractal Geometry* the Hausdorff and box dimensions of $C$ are both this number. The value is recomputed here and the theorem is cited, not proved: the dimension of the Cantor set as a general statement is the lead article's.
 
 ### The Digit Coding
 
@@ -91,7 +91,7 @@ and the map $\{0,2\}^{\mathbb{N}} \to C$, $(d_n) \mapsto \sum_n d_n3^{-n}$, is a
 
 **Example.** The left endpoint $0$ has the expansion $0.000\ldots$ and the right endpoint $1$ the expansion $0.222\ldots$; the point $1/4$ has the expansion $0.020202\ldots$, since $\sum_{k\geq0}2\cdot3^{-(2k+1)} = (2/3)/(1-1/9) = 3/4$, which is $1/4$ in the interval; and $1/3 = 0.0222\ldots$ with digits $0,2,2,2,\ldots$, the point being the right endpoint of the first piece and the left endpoint of the first gap. All three are in $C$.
 
-**Remark (the shift).** The digit sequence transforms under the map $x\mapsto 3x \bmod 1$ carried by $C$ into the one-sided shift $(d_1,d_2,\dots)\mapsto(d_2,d_3,\dots)$; the shift of $C$ is the full two-shift, whose topological entropy is $\log 2$. The reading of the dynamics through the shift belongs to *Symbolic Dynamics* and to Part III, and is recorded here only to identify the coding as the dynamical one.
+**Remark (the shift).** The digit sequence transforms under the map $x\mapsto 3x \bmod 1$ carried by $C$ into the one-sided shift $(d_1,d_2,\dots)\mapsto(d_2,d_3,\dots)$; the shift of $C$ is the full two-shift, whose topological entropy is $\ln 2$. The reading of the dynamics through the shift belongs to *Symbolic Dynamics* and to Part III, and is recorded here only to identify the coding as the dynamical one.
 
 ## The Cantor Set as the Boundary of the Binary Tree
 
@@ -146,7 +146,7 @@ the three pieces arising from the three ways of adding a left or a right third t
 
 ## Other Self-Similar Subsets of the Line
 
-**Example (the $r$-Cantor set).** Fix $0<r<1/2$ and let $f_1(x)=rx$, $f_2(x)=rx+(1-r)$. The open set condition holds with $V=(0,1)$, and the attractor $C_r$ is a Cantor set of two equal pieces of ratio $r$; its dimension is the similarity dimension solving $2r^s=1$, namely $s = \log2/\log(1/r)$, by the quoted theorem of *Fractal Geometry*. The case $r=1/3$ is the middle-third set; as $r \to 1/2$ the two pieces fill the interval and the set degenerates to $[0,1]$ with dimension $1$; and for every $r<1/2$ the total length of the level-$k$ set is $(2r)^k \to 0$, so the set has measure zero.
+**Example (the $r$-Cantor set).** Fix $0<r<1/2$ and let $f_1(x)=rx$, $f_2(x)=rx+(1-r)$. The open set condition holds with $V=(0,1)$, and the attractor $C_r$ is a Cantor set of two equal pieces of ratio $r$; its dimension is the similarity dimension solving $2r^s=1$, namely $s = \ln2/\log(1/r)$, by the quoted theorem of *Fractal Geometry*. The case $r=1/3$ is the middle-third set; as $r \to 1/2$ the two pieces fill the interval and the set degenerates to $[0,1]$ with dimension $1$; and for every $r<1/2$ the total length of the level-$k$ set is $(2r)^k \to 0$, so the set has measure zero.
 
 **Example (unequal ratios).** Let $f_1(x)=x/2$ and $f_2(x)=x/4+3/4$, so that the pieces $[0,1/2]$ and $[3/4,1]$ are disjoint and the open set condition holds with $V=(0,1)$. The similarity dimension solves
 
@@ -156,7 +156,7 @@ $$
 
 and writing $t=2^{-s}$ gives $t+t^2=1$, so $t=(\sqrt5-1)/2$ and
 
-$$ \boxed{\;s = \frac{\log\digamma_{\mathrm{map}}}{\log 2} = 0.6942\ldots, \qquad \digamma_{\mathrm{map}} = \frac{1+\sqrt5}{2}\;},
+$$ \boxed{\;s = \frac{\log\digamma_{\mathrm{map}}}{\ln 2} = 0.6942\ldots, \qquad \digamma_{\mathrm{map}} = \frac{1+\sqrt5}{2}\;},
 $$
 
 by the quoted Moran–Hutchinson theorem. The attractor is a Cantor set of unequal pieces, no two scales equal; it shows that the similarity dimension is not restricted to equal ratios and that the level-$k$ pieces need not have the same length.
@@ -169,7 +169,7 @@ by the quoted Moran–Hutchinson theorem. The attractor is a Cantor set of unequ
 
 The self-similar subsets of the real line are the attractors of finitely many contractions $f_1,\dots,f_m$, each a similarity $x\mapsto rx+t$ or $x\mapsto -rx+t$, and the prototype is the middle-third Cantor set, the attractor of $x\mapsto x/3$ and $x\mapsto x/3+2/3$. The levels of the middle-third construction are disjoint unions of $2^k$ closed intervals of length $3^{-k}$, of total length $(2/3)^k$, and the limit has measure zero; it is compact, perfect, totally disconnected and uncountable, homeomorphic to the Cantor discontinuum and to the boundary of the binary tree. Every point of the set has a unique base-three expansion with digits in $\{0,2\}$, the map from the digit space to the set is a homeomorphism, and the shift on the digits is the tripling map $x\mapsto 3x\bmod1$. The set tiles the interval additively, $C+C=[0,2]$ and $C-C=[-1,1]$, and it is invariant under the reflection $x\mapsto1-x$, its reversible structure being the one-dimensional model of the symmetric constructions of Part III.
 
-The dimension of the middle-third set is $\log2/\log3$, that of the Sierpiński triangle $\log3/\log2$, and the general self-similar set with the open set condition has the similarity dimension solving $\sum_i r_i^s=1$; these are quoted from the lead article *Fractal Geometry* of Part IV, which owns the Hausdorff and box dimensions, the open set condition and the Moran–Hutchinson theorem, and the present article recomputes only the numbers. The iterated function systems on the line, together with the Hutchinson operator, the address map and the examples as systems, are the subject of *Iterated Function Systems on the Real Line*; the real quadratic family and its bifurcations are the subject of *The Real Quadratic Family and Its Bifurcations*; and the measures carried by these sets are the subject of the category `## Fractal Analysis` of Part III.
+The dimension of the middle-third set is $\ln2/\log3$, that of the Sierpiński triangle $\log3/\ln2$, and the general self-similar set with the open set condition has the similarity dimension solving $\sum_i r_i^s=1$; these are quoted from the lead article *Fractal Geometry* of Part IV, which owns the Hausdorff and box dimensions, the open set condition and the Moran–Hutchinson theorem, and the present article recomputes only the numbers. The iterated function systems on the line, together with the Hutchinson operator, the address map and the examples as systems, are the subject of *Iterated Function Systems on the Real Line*; the real quadratic family and its bifurcations are the subject of *The Real Quadratic Family and Its Bifurcations*; and the measures carried by these sets are the subject of the category `## Fractal Analysis` of Part III.
 
 ## Summary of Notation
 
@@ -184,7 +184,7 @@ The dimension of the middle-third set is $\log2/\log3$, that of the Sierpiński 
 | $T_2$, $\partial T_2$ | The full binary tree; its boundary, homeomorphic to $C$ |
 | $C+C=[0,2]$, $C-C=[-1,1]$ | The additive tiling by the Cantor set |
 | $C_r$, $C_{\mathrm{fat}}$ | The $r$-Cantor set; the positive-measure Smith–Volterra–Cantor set |
-| $\log2/\log3$, $\log\digamma_{\mathrm{map}}/\log2$ | Dimensions, quoted from *Fractal Geometry* |
+| $\ln2/\log3$, $\log\digamma_{\mathrm{map}}/\ln2$ | Dimensions, quoted from *Fractal Geometry* |
 
 ## Further Reading
 

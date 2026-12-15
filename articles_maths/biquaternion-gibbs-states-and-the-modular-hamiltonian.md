@@ -196,5 +196,3 @@ in agreement with the direct relative entropy, as the variational identity requi
 - [Biquaternion Thermality: KMS States and the Modular Flow](biquaternion-thermality-kms-states-and-the-modular-flow.html). The modular flow and the KMS condition.
 - [Gibbs States and the Modular Hamiltonian](gibbs-states-and-the-modular-hamiltonian.html). The general Part III treatment.
 - [The Tomita Operator and the J-Modular Pair for the Biquaternion Algebra](the-tomita-operator-and-the-j-modular-pair-for-the-biquaternion-algebra.html). The operator-theoretic origin of the modular Hamiltonian.
-- [The Modular Hamiltonian in Biquaternionic Form](../articles_physics/the-modular-hamiltonian-in-biquaternionic-form.html). The physical adaptation of the modular Hamiltonian.
-- [The Modular Hamiltonian and the First Law of Entanglement in Biquaternionic Form](../articles_physics/the-modular-hamiltonian-and-the-first-law-of-entanglement-in-biquaternionic-form.html). The modular Hamiltonian and the first law of entanglement.

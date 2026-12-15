@@ -46,7 +46,7 @@ $$
 
 *Proof sketch.* Writing $\zeta=\zeta_1\zeta_2\cdots$, the mass is the product $\prod_{i\le n}p_{\zeta_i}$ and the logarithm is the sum $\sum_{i\le n}\log p_{\zeta_i}$, a sum of independent identically distributed terms; the strong law of large numbers gives the limit $-\sum_x p_x\log p_x$, which is the theorem of *Ergodic Theory* in the independent case.
 
-The verification on a sampled word of length $10\,000$ gives $-\tfrac1n\log\nu_p[\zeta_1\cdots\zeta_n]=0.636075$ for $p=(\tfrac13,\tfrac23)$, against the exact $h(p)=0.636514$, and $0.693147$ for the uniform $p=(\tfrac12,\tfrac12)$, against $h(p)=\log 2$ exactly.
+The verification on a sampled word of length $10\,000$ gives $-\tfrac1n\log\nu_p[\zeta_1\cdots\zeta_n]=0.636075$ for $p=(\tfrac13,\tfrac23)$, against the exact $h(p)=0.636514$, and $0.693147$ for the uniform $p=(\tfrac12,\tfrac12)$, against $h(p)=\ln 2$ exactly.
 
 ## The Self-Similar Measure
 
@@ -92,7 +92,7 @@ $$
 
 **Remark (the dimension of the measure and the dimension of the set).** Always $\dim_H\mu_p\le\dim_H\Lambda$, with equality exactly for the maximal measure $p_i=r_i^s$; a biased measure is supported on a set of dimension $\dim_H\Lambda$ but has a smaller dimension of its own, and its multifractal refinement is the subject of the next article. The dimension of the **set** $\Lambda$ — the similarity dimension $\sum r_i^s=1$, the box-counting dimension and the Hausdorff dimension — is defined and computed in *Fractal Geometry*; only the dimension of the measure is defined here.
 
-The verification for the middle-thirds Cantor set, $r_1=r_2=\tfrac13$, gives $\dim_H\mu_p=H(p)/\log 3$; the uniform weights give $\log 2/\log 3=0.630930$, the biased weights $p=(\tfrac13,\tfrac23)$ give $H(p)=0.636514$ and the dimension $0.579380$, and the maximal weights $p_i=r_i^s=(\tfrac12,\tfrac12)$ return the dimension of the set.
+The verification for the middle-thirds Cantor set, $r_1=r_2=\tfrac13$, gives $\dim_H\mu_p=H(p)/\log 3$; the uniform weights give $\ln 2/\log 3=0.630930$, the biased weights $p=(\tfrac13,\tfrac23)$ give $H(p)=0.636514$ and the dimension $0.579380$, and the maximal weights $p_i=r_i^s=(\tfrac12,\tfrac12)$ return the dimension of the set.
 
 ## The Invariant Measure of the Limit Dynamical System
 

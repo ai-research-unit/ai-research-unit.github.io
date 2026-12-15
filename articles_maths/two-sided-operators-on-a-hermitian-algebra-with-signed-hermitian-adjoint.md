@@ -251,7 +251,7 @@ an ordinary Hermitian pair, and it sends $e_1\mapsto-e_1$, $e_2\mapsto-e_2$, $e_
 
 ### The Biquaternion Two-Sided Operator
 
-Let $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ with the Hermitian dagger of the physics corpus, $\bar{\tilde{Q}}=\sigma(\alpha(\tilde Q^{r}))$, complex conjugation composed with the Clifford conjugation. The corpus two-sided operator $\tilde Q\mapsto \tilde Q\,x\,\bar{\tilde{Q}}$ is the Hermitian pair $\mathrm{Sd}_{\tilde Q}$, and the signed member is the parity-signed version, $\mathrm{Sd}^{\alpha}_{\tilde Q}=\varepsilon_{\tilde Q}\mathrm{Sd}_{\tilde Q}$. On the unitary slice, where $\bar{\tilde{Q}}=\tilde Q^{-1}$, the signed member is the signed inner conjugation and produces the Lorentz transformations of the biquaternion algebra; off the slice it is a similarity of the biquaternion norm. The dictionary is *Biquaternion Versors and the Orthogonal Group* in the physics corpus.
+Let $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ with the Hermitian dagger of the broader corpus, $\bar{\tilde{Q}}=\sigma(\alpha(\tilde Q^{r}))$, complex conjugation composed with the Clifford conjugation. The corpus two-sided operator $\tilde Q\mapsto \tilde Q\,x\,\bar{\tilde{Q}}$ is the Hermitian pair $\mathrm{Sd}_{\tilde Q}$, and the signed member is the parity-signed version, $\mathrm{Sd}^{\alpha}_{\tilde Q}=\varepsilon_{\tilde Q}\mathrm{Sd}_{\tilde Q}$. On the unitary slice, where $\bar{\tilde{Q}}=\tilde Q^{-1}$, the signed member is the signed inner conjugation and produces the Lorentz transformations of the biquaternion algebra; off the slice it is a similarity of the biquaternion norm. The dictionary is *Biquaternion Versors and the Orthogonal Group* in the broader corpus.
 
 ## Summary
 

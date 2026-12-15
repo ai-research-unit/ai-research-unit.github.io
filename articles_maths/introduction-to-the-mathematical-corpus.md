@@ -376,7 +376,7 @@ The exclusion of physics, stated in the next section, is the sharpest case of th
 
 ## No Physics in the Mathematical Corpus
 
-The mathematical corpus contains no article about a physical theory. There is no time in it, no measurement, no experimental input, no observable, and no interpretation. The physics corpus is a separate body of articles with its own menu, and the two are not mixed.
+The mathematical corpus contains no article about a physical theory. There is no time in it, no measurement, no experimental input, no observable, and no interpretation. The broader corpus is a separate body of articles with its own menu, and the two are not mixed.
 
 The rule is not that mathematical concepts with a physical origin are forbidden. It is that the **mathematical content must be autonomous**. Where a concept was named first in physics and is by now an ordinary mathematical object, the name may be kept, provided everything physical about it is dropped.
 
@@ -384,7 +384,7 @@ The clearest case is the **Lorentz group**. The Lorentz group is the group of li
 
 The same discipline applies to vocabulary that carries a physical flavour more strongly than its mathematical content. Where a mathematical synonym exists it is preferred: a **hyperbolic rotation** rather than a *boost*, the **null cone of a quadratic form** rather than a *null cone*, and **signature** rather than any metrical vocabulary from relativity. A reader coming from physics will recognise these objects; the corpus describes them as the algebra and the geometry that they are.
 
-Where a physical interpretation exists and is worth stating, it belongs to the physics corpus. The mathematical article says so with a forward reference and stops.
+Where a physical interpretation exists and is worth stating, it belongs to the broader corpus. The mathematical article says so with a forward reference and stops.
 
 ## Summary
 

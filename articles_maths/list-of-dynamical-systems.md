@@ -12,8 +12,8 @@ This article lists the dynamical systems the corpus introduces. A dynamical syst
 | the irrational rotation $x \mapsto x+\alpha$ | entropy $0$; ergodic, and not weakly mixing: the Koopman operator has the full circle of eigenvalues | *Ergodic Theory*; *Equidistribution* |
 | the rational rotation $x \mapsto x+p/q$ | entropy $0$; not ergodic, its orbits being the cosets of $\frac1q\mathbb{Z}/\mathbb{Z}$ | *Ergodic Theory* |
 | the rotation on a torus, and the Kronecker flow | entropy $0$; ergodic for independent irrational frequencies, and not mixing | *Ergodic Theory of Group Actions*; *Equidistribution* |
-| the doubling map $x \mapsto 2x \bmod 1$ | entropy $\log2$; ergodic and mixing; the one-sided binary shift | *Ergodic Theory* |
-| the Gauss map $x \mapsto 1/x \bmod 1$ | entropy $\pi^2/(6\log2)$; ergodic and mixing for the Gauss measure; the generator of the continued fraction | *Ergodic Theory*; *Diophantine Approximation and Continued Fractions* |
+| the doubling map $x \mapsto 2x \bmod 1$ | entropy $\ln2$; ergodic and mixing; the one-sided binary shift | *Ergodic Theory* |
+| the Gauss map $x \mapsto 1/x \bmod 1$ | entropy $\pi^2/(6\ln2)$; ergodic and mixing for the Gauss measure; the generator of the continued fraction | *Ergodic Theory*; *Diophantine Approximation and Continued Fractions* |
 | a general expanding map of the circle and of an interval | entropy $\int\log\lvert T'\rvert\,d\mu$; ergodic and mixing for an absolutely continuous invariant measure | *Smooth Dynamical Systems* |
 
 ## Symbolic and Markov Systems
@@ -35,7 +35,7 @@ This article lists the dynamical systems the corpus introduces. A dynamical syst
 | an Anosov diffeomorphism | topological entropy as the maximum and metric entropy given by Pesin's formula; ergodic and mixing in the volume case | *Hyperbolic Dynamics and Anosov Systems* |
 | an Anosov flow | entropy from the Lyapunov exponent; the Bowen–Ruelle measure is the equilibrium state | *Hyperbolic Dynamics and Anosov Systems* |
 | an Axiom A diffeomorphism and its spectral decomposition | the decomposition into finitely many topologically transitive basic sets, each with a Markov partition | *Hyperbolic Dynamics and Anosov Systems*; *Smooth Dynamical Systems* |
-| the Smale horseshoe | topological entropy $\log2$ on the invariant Cantor set; the model of chaotic behaviour | *Chaos and Strange Attractors*; *Bifurcation Theory* |
+| the Smale horseshoe | topological entropy $\ln2$ on the invariant Cantor set; the model of chaotic behaviour | *Chaos and Strange Attractors*; *Bifurcation Theory* |
 | a hyperbolic set with the shadowing and specification properties | the pseudo-orbit is shadowed by a true orbit; specification gives the entropy and the periodic-point statistics | *Hyperbolic Dynamics and Anosov Systems* |
 
 ## The Systems of Geometry and Physics

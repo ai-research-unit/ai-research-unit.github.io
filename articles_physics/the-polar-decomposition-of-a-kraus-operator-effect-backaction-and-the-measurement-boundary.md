@@ -438,3 +438,4 @@ The channel-level statement is the correction that the polar programme makes to 
 - [The Exponential and Its Three Pairings](the-exponential-and-its-three-pairings.html), for the input-free operator-to-state map and the purity table that the three outcome strata follow.
 - M.-D. Choi, "Completely positive linear maps on complex matrices," *Linear Algebra and its Applications* **10** (1975) 285–290, for the Choi matrix and the minimal Kraus rank.
 - Michael A. Nielsen and Isaac L. Chuang, *Quantum Computation and Quantum Information* (Cambridge, 2000), for the Kraus representation, the polar decomposition of operators, and generalized measurements.
+- [Biquaternion Measurements: POVMs, Effects and the Positive Cone](../articles_maths/biquaternion-measurements-povms-effects-and-the-positive-cone.html). The proof-level algebraic statement in Part VI; this physics article is its adaptation and numerical check.

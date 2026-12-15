@@ -242,7 +242,7 @@ Its GNS space is the whole algebra with the Hilbert–Schmidt inner product, and
 $$
 \pi_\tau(\tilde Q_3)\tilde Q_1 = \tilde Q_3\tilde Q_1 ,
 $$
-so every element of the algebra appears as a "state" in the reconstruction. The trace state is maximally mixed, and its modular Hamiltonian is the central element $H_{\mathrm{modular},\tau}=(\log 2)e_t$: the implementing $*$-unitary is a central phase, so the flow is trivial, $\sigma_t=\mathrm{id}$, with $\mathcal{M}_\tau=1$, and $J_\tau$ is the involution $[\tilde Q_3]\mapsto[\tilde Q_3^{*}]$.
+so every element of the algebra appears as a "state" in the reconstruction. The trace state is maximally mixed, and its modular Hamiltonian is the central element $H_{\mathrm{modular},\tau}=(\ln 2)e_t$: the implementing $*$-unitary is a central phase, so the flow is trivial, $\sigma_t=\mathrm{id}$, with $\mathcal{M}_\tau=1$, and $J_\tau$ is the involution $[\tilde Q_3]\mapsto[\tilde Q_3^{*}]$.
 
 The trace state plays for $\mathbb{B}$ the role that the vacuum plays for a field algebra: it is the reference state relative to which the algebra's own structure is displayed. Its two differences from the vacuum are worth naming. It is **mixed**, so its representation is reducible, and it is **not null**, so its modular structure exists. The two reference states are thus at opposite ends of the state space:
 $$

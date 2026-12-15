@@ -72,7 +72,7 @@ $$
 d(\mathrm{I},P)=\Bigl(\sum_k(\log\lambda_k)^{2}\Bigr)^{1/2},
 $$
 
-since $\log P$ has eigenvalues $\log\lambda_k$ and the metric at the origin is the trace form. Measured for $\operatorname{diag}(2,3)$: $\sqrt{(\log2)^{2}+(\log3)^{2}}=1.299$, matching the norm of $\log\operatorname{diag}(2,3)$.
+since $\log P$ has eigenvalues $\log\lambda_k$ and the metric at the origin is the trace form. Measured for $\operatorname{diag}(2,3)$: $\sqrt{(\ln2)^{2}+(\log3)^{2}}=1.299$, matching the norm of $\log\operatorname{diag}(2,3)$.
 
 **Consequence: the space is complete and its closed balls are compact.** This is the Hopf–Rinow theorem applied to a complete Riemannian manifold, and completeness follows from the diffeomorphism with the vector space of symmetric matrices.
 

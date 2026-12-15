@@ -128,7 +128,7 @@ which is the second equality.
 
 ## Worked Example and Numerics
 
-**Example (the Gaussian and the vanishing).** Take $\gamma=2$, $L=\log2=0.693147\ldots$, and $f(t)=e^{-(\log t)^{2}}$, whose Mellin transform is $M(f)(s)=\sqrt{\pi}e^{s^{2}/4}$. On the dual lattice $s=2\pi i m/L$ this is $\sqrt{\pi}e^{-\pi^{2}m^{2}/L^{2}}$, which decays like $e^{-20.5m^{2}}$.
+**Example (the Gaussian and the vanishing).** Take $\gamma=2$, $L=\ln2=0.693147\ldots$, and $f(t)=e^{-(\log t)^{2}}$, whose Mellin transform is $M(f)(s)=\sqrt{\pi}e^{s^{2}/4}$. On the dual lattice $s=2\pi i m/L$ this is $\sqrt{\pi}e^{-\pi^{2}m^{2}/L^{2}}$, which decays like $e^{-20.5m^{2}}$.
 
 | check | value |
 |---|---|

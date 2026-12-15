@@ -189,5 +189,3 @@ Since $p_1/p_0=e^{-\beta\omega}$, the two sides agree. This is the off-diagonal 
 - [Biquaternion Temperature as a Period and Thermal Time](biquaternion-temperature-as-a-period-and-thermal-time.html). The period $\beta$ and the Matsubara frequencies.
 - [Thermality: The KMS Condition and the Modular Flow](thermality-the-kms-condition-and-the-modular-flow.html). The general Part III article.
 - [The Tomita Operator and the J-Modular Pair for the Biquaternion Algebra](the-tomita-operator-and-the-j-modular-pair-for-the-biquaternion-algebra.html). The operator origin of the modular flow.
-- [Thermal Time and the Modular Flow in the Biquaternion Framework](../articles_physics/thermal-time-and-the-modular-flow-in-the-biquaternion-framework.html). The physical adaptation of the modular flow.
-- [The Modular Hamiltonian in Biquaternionic Form](../articles_physics/the-modular-hamiltonian-in-biquaternionic-form.html). The modular Hamiltonian in its physical setting.

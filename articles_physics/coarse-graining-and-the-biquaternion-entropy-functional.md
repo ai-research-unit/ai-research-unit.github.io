@@ -136,7 +136,7 @@ $$
 h(r_x) = -\frac{1+r_x}{2}\log\frac{1+r_x}{2} - \frac{1-r_x}{2}\log\frac{1-r_x}{2}\;},
 $$
 
-with the boundary values $h(0) = \log 2$ and $h(1) = 0$.
+with the boundary values $h(0) = \ln 2$ and $h(1) = 0$.
 
 The evaluation is stable under the same computation in the full algebra. For the interior state obtained by superposing two orthogonal pure states with equal weight, $\tilde{Ϛ}_{\Psi} = \tfrac{1}{2}\left(\tilde\Pi_{\mathrm{id},+}(\vec e_x) + \tilde\Pi_{\mathrm{id},+}(\vec e_y)\right)$, one has $\vec s_{\Psi} = \tfrac{1}{2}(\vec e_x + \vec e_y)$, $|\vec s_{\Psi}| = 1/\sqrt{2}$, and the two routes agree:
 
@@ -153,7 +153,7 @@ Three properties follow immediately and are worth recording, because they are th
 **Range.** Since $0 \le \eta_{\pm} \le 1$ with $\eta_{+} + \eta_{-} = 1$, the functional is non-negative and bounded above:
 
 $$
-0 \le \mathcal{S}(\tilde{Ϛ}_{\Psi}) \le \log 2 ,
+0 \le \mathcal{S}(\tilde{Ϛ}_{\Psi}) \le \ln 2 ,
 $$
 
 with the lower bound attained exactly on the pure states, $|\vec s_{\Psi}| = 1$, and the upper bound exactly at the maximally mixed state, $\vec s_{\Psi} = 0$, where $\tilde{Ϛ}_{\Psi} = \tfrac{1}{2}e_t$ and $\eta_{+} = \eta_{-} = \tfrac{1}{2}$.
@@ -167,7 +167,7 @@ $$
 \;\ge\; p\,\mathcal{S}\!\left(\tilde{Ϛ}_{\Psi,1}\right) + (1-p)\,\mathcal{S}\!\left(\tilde{Ϛ}_{\Psi,2}\right),
 $$
 
-A mixture is never less entropic than the average of its constituents. This is the elementary form of the second law for the sector. The comparison is against the **average** and not against each constituent separately: mixing the maximally mixed state with a pure state in equal parts gives $\mathcal{S} = h(\tfrac{1}{2}) = 0.5623351$, which is below the $\log 2 = 0.6931472$ of the maximally mixed state alone, so the mixture can have lower entropy than a particular constituent even though it can never have lower entropy than the mean.
+A mixture is never less entropic than the average of its constituents. This is the elementary form of the second law for the sector. The comparison is against the **average** and not against each constituent separately: mixing the maximally mixed state with a pure state in equal parts gives $\mathcal{S} = h(\tfrac{1}{2}) = 0.5623351$, which is below the $\ln 2 = 0.6931472$ of the maximally mixed state alone, so the mixture can have lower entropy than a particular constituent even though it can never have lower entropy than the mean.
 
 The functional is measured in nats. The thermodynamic entropy is the same number, $\mathcal{S}_{\mathrm{th}} = \mathcal{S}$; the algebra supplies the dimensionless information content, and the unit is a convention of thermodynamics rather than of the algebra.
 
@@ -191,7 +191,7 @@ The identity says that **the entropy of a state of the informational sector is a
 
 First, the entropy vanishes exactly where the biquaternion norm vanishes. The condition $\mathcal{S}(\tilde{Ϛ}_{\Psi}) = 0$ is $|\vec s_{\Psi}| = 1$, which is $\langle\tilde{Ϛ}_{\Psi}\rangle_{\natural} = 0$, which is the statement that $\tilde{Ϛ}_{\Psi}$ is a zero divisor. **Zero entropy and the zero-divisor cone are the same locus.** The pure states are the informationless states, and the algebraic reason is that they are the non-invertible ones.
 
-Second, the entropy is a strictly increasing function of the biquaternion norm on the positive cone. As the state moves inward from the boundary, $|\vec s_{\Psi}|$ falls, $\langle\cdot\rangle_{\natural}$ rises from zero to its maximum $\tfrac{1}{4}e_t$ at the centre, and the entropy rises from zero to $\log 2$. Differentiating the boxed identity confirms the direction, $\partial\mathcal{S}/\partial\,\mathrm{Sc}\,\langle\tilde{Ϛ}_{\Psi}\rangle_{\natural} = 2\,\mathrm{artanh}\,|\vec s_{\Psi}|/|\vec s_{\Psi}| > 0$. The biquaternion norm is therefore a measure of **depth inside the cone**, and the entropy is that depth expressed in information units.
+Second, the entropy is a strictly increasing function of the biquaternion norm on the positive cone. As the state moves inward from the boundary, $|\vec s_{\Psi}|$ falls, $\langle\cdot\rangle_{\natural}$ rises from zero to its maximum $\tfrac{1}{4}e_t$ at the centre, and the entropy rises from zero to $\ln 2$. Differentiating the boxed identity confirms the direction, $\partial\mathcal{S}/\partial\,\mathrm{Sc}\,\langle\tilde{Ϛ}_{\Psi}\rangle_{\natural} = 2\,\mathrm{artanh}\,|\vec s_{\Psi}|/|\vec s_{\Psi}| > 0$. The biquaternion norm is therefore a measure of **depth inside the cone**, and the entropy is that depth expressed in information units.
 
 Third, the entropy is invariant under every operation that preserves the biquaternion norm. In particular, it is invariant under the rotor conjugation of a reversible flow, which is the subject of a later section.
 
@@ -260,8 +260,8 @@ Four properties separate the two, and the reduction fails three of them.
 
 | state | $\mathcal{S}$ of the whole | state after the reduction | $\mathcal{S}$ of the part |
 |---|---:|---|---:|
-| the singlet pure idempotent $\tilde\Pi_{\mathrm{id,sng}}$ | $0$ | $\tfrac12\mathrm{I}$ | $\log 2 = 0.6931$ |
-| $\tilde\Pi_{\mathrm{id,0}}\otimes\tfrac12\mathrm{I}$ | $\log 2 = 0.6931$ | $\tilde\Pi_{\mathrm{id,0}}$ | $0$ |
+| the singlet pure idempotent $\tilde\Pi_{\mathrm{id,sng}}$ | $0$ | $\tfrac12\mathrm{I}$ | $\ln 2 = 0.6931$ |
+| $\tilde\Pi_{\mathrm{id,0}}\otimes\tfrac12\mathrm{I}$ | $\ln 2 = 0.6931$ | $\tilde\Pi_{\mathrm{id,0}}$ | $0$ |
 
 The two rows are the same number read in opposite directions, and together they are the whole of the matter: a reduction is not an operation that can only lose information, because what it discards may itself be carrying the information.
 
@@ -339,7 +339,7 @@ $$
 |\vec s_{\Psi,\mathrm{cg}}|^2 = \left(\vec u\cdot\vec s_{\Psi}\right)^2 + (1-p)^2\left(|\vec s_{\Psi}|^2 - \left(\vec u\cdot\vec s_{\Psi}\right)^2\right) \le |\vec s_{\Psi}|^2 ,
 $$
 
-with equality only at $p=0$, or for states already on the axis. The entropy therefore increases monotonically with $p$ from $\mathcal{S}(\tilde{Ϛ}_{\Psi})$ to $h(|\vec u\cdot\vec s_{\Psi}|)$, and it is maximised over the axis by the choice $\vec u \perp \vec s_{\Psi}$, which discards the state entirely and returns $\log 2$.
+with equality only at $p=0$, or for states already on the axis. The entropy therefore increases monotonically with $p$ from $\mathcal{S}(\tilde{Ϛ}_{\Psi})$ to $h(|\vec u\cdot\vec s_{\Psi}|)$, and it is maximised over the axis by the choice $\vec u \perp \vec s_{\Psi}$, which discards the state entirely and returns $\ln 2$.
 
 In continuous time, with the transverse component decaying as $\exp(-\Gamma r'_t)$ and the axial component fixed, the Bloch radius is, in steps of the material length $r'_t=t'$ — so $\Gamma$ is a decay per unit length and the per-second decay is $\Gamma$ — and the derivative below is taken in that same parameter on both sides:
 
@@ -451,7 +451,7 @@ $$
 \qquad \eta_{\pm} = \tfrac{1}{2}\left(1\pm|\vec s_{\Psi}|\right)\;},
 $$
 
-with $0 \le \mathcal{S} \le \log 2$. It is computed from the algebra's logarithm, which exists exactly on the group of invertibles, that is, on the interior of the Bloch ball: the pure states are the zero divisors, and the entropy is singular there and vanishes there.
+with $0 \le \mathcal{S} \le \ln 2$. It is computed from the algebra's logarithm, which exists exactly on the group of invertibles, that is, on the interior of the Bloch ball: the pure states are the zero divisors, and the entropy is singular there and vanishes there.
 
 The functional depends on the state only through its biquaternion norm. With $\langle\tilde{Ϛ}_{\Psi}\rangle_{\natural} = \tfrac{1}{4}(1-|\vec s_{\Psi}|^2)e_t$,
 

@@ -365,7 +365,7 @@ because $\vec u^2=-e_t$ and $i^2=-e_t$, so both factors are nonzero and both are
 
 **The check.** The idempotent, Hermitian and null properties held on one hundred random real unit vectors, largest residual $1.1\times10^{-16}$.
 
-**The sphere of idempotents.** The idempotents of this form are indexed by the unit sphere of the real vector part, and the rotations of that sphere are automorphisms of the algebra, so no one of them is distinguished. The corpus writes one pair, $\tfrac12(e_t\pm i\vec e_z)$, because a frame is needed for the physics; the algebra supplies a sphere. The full classification of the idempotents, which is wider than this family, is *The Square of an Element in the Biquaternion Algebra*.
+**The sphere of idempotents.** The idempotents of this form are indexed by the unit sphere of the real vector part, and the rotations of that sphere are automorphisms of the algebra, so no one of them is distinguished. The corpus writes one pair, $\tfrac12(e_t\pm i\vec e_z)$, because a frame is needed for the companion reading; the algebra supplies a sphere. The full classification of the idempotents, which is wider than this family, is *The Square of an Element in the Biquaternion Algebra*.
 
 ### The Classes of Element
 

@@ -17,7 +17,7 @@ $$
 \tilde\nabla_\Phi = \sum_{\mu\in\{t,x,y,z\}} e_\mu\,\partial/\partial Q_\mu = \partial/\partial Q_t + \vec D , \qquad \vec D = \vec e_x\partial/\partial Q_x + \vec e_y\partial/\partial Q_y + \vec e_z\partial/\partial Q_z ,
 $$
 
-acting on the left. Its **conjugate** is obtained by negating the vector part, $(\tilde\nabla_\Phi)^{\natural} = \partial/\partial Q_t - \vec D$. This is the split biquaternion case of the Cauchy–Riemann operator; the older name for it in the physics literature is not used here.
+acting on the left. Its **conjugate** is obtained by negating the vector part, $(\tilde\nabla_\Phi)^{\natural} = \partial/\partial Q_t - \vec D$. This is the split biquaternion case of the Cauchy–Riemann operator; the older name for it in the earlier literature is not used here.
 
 ### Factorization of the Laplacian
 

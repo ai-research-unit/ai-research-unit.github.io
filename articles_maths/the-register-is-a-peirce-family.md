@@ -109,7 +109,7 @@ The table is the exact statement of what a local basis change is: one parameter 
 
 **The same counts over $\mathbb{R}$.** When the family is required to be Hermitian, $P_{k}=P_{k}^{*}$, the frame group is replaced by its compact real form $(S^{1})^{d-1}$, the local subgroup by $(S^{1})^{n-1}$, and the dimensions in the table are unchanged as real dimensions. The lines $A_{kl}$ are then paired by the star, $A_{kl}^{*}=A_{lk}$, which halves the number of independent off-diagonal parameters: $d(d-1)/2$ complex parameters in place of $d(d-1)$. At $d=4$ that is six in place of twelve.
 
-**The count at $n=2$.** Four values, two pairs, sixteen lines, six Hermitian off-diagonal parameters, one local phase, two non-local parameters. These are the numbers the two-qubit state space inherits: three real parameters per factor from the Bloch ball, and the rest from the correlations. The full count for the state, $15$, is in [The Informational Sector](../articles_physics/the-informational-sector-multi-qubit-composition-entanglement-and-entropy.html); the count here is for the *basis*, not the state, and the two must not be added.
+**The count at $n=2$.** Four values, two pairs, sixteen lines, six Hermitian off-diagonal parameters, one local phase, two non-local parameters. These are the numbers the two-qubit state space inherits: three real parameters per factor from the Bloch ball, and the rest from the correlations. The full count for the state is $15$; the count here is for the *basis*, not the state, and the two must not be added.
 
 ## What the Article Does Not Do
 

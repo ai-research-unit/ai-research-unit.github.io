@@ -87,11 +87,11 @@ the integral taken over the vertical line and interpreted as the limit of the in
 
 **Theorem (von Mangoldt's explicit formula).** For $x>1$ not a prime power,
 $$
-\boxed{\;Ξ_{\mathrm{wfn}}(x) = x - \sum_{\rho}\frac{x^{\rho}}{\rho} - \log 2\pi - \frac12\log\bigl(1-x^{-2}\bigr)\;},
+\boxed{\;Ξ_{\mathrm{wfn}}(x) = x - \sum_{\rho}\frac{x^{\rho}}{\rho} - \ln 2\pi - \frac12\log\bigl(1-x^{-2}\bigr)\;},
 $$
 the sum being taken over the nontrivial zeros of $\zeta$ in the sense of the symmetric limit $\lim_{T\to\infty}\sum_{\lvert\gamma\rvert\leq T}$, which converges.
 
-**Proof sketch.** Apply Perron's formula to $-\zeta'/\zeta$ for $c>1$, and shift the contour to the line $\Re s = -\tfrac12$, picking up the residue at the pole $s=1$ (giving $x$), the residues at the nontrivial zeros $\rho$ (giving $-x^\rho/\rho$), the pole at $s=0$ from the factor $1/s$ together with the value of $\zeta'/\zeta$ there (giving $-\log2\pi$), and the trivial zeros at the negative even integers (giving the logarithmic term). The shift is justified by the standard bounds for $\zeta'/\zeta$ in the critical strip.
+**Proof sketch.** Apply Perron's formula to $-\zeta'/\zeta$ for $c>1$, and shift the contour to the line $\Re s = -\tfrac12$, picking up the residue at the pole $s=1$ (giving $x$), the residues at the nontrivial zeros $\rho$ (giving $-x^\rho/\rho$), the pole at $s=0$ from the factor $1/s$ together with the value of $\zeta'/\zeta$ there (giving $-\ln2\pi$), and the trivial zeros at the negative even integers (giving the logarithmic term). The shift is justified by the standard bounds for $\zeta'/\zeta$ in the critical strip.
 
 **Theorem (Riemann–von Mangoldt).** The number of nontrivial zeros with $0<\gamma\leq T$ satisfies
 $$

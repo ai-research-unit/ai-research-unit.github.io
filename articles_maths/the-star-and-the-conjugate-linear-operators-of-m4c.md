@@ -332,7 +332,7 @@ of complex dimension eight, not the four-dimensional left factor $L(\mathbb{B})$
 | odd part | $\bar{\cdot}L(\mathbb{B})$ | the off-diagonal block |
 | carrier | $\mathbb{B}$ as a real $8$-module | $\mathbb{B}$ as a complex $4$-module |
 
-**The choice.** The two dictionaries are two realizations of $\mathrm{Cl}(1,3)$ on the same eight-real-dimensional carrier. The real one uses the coefficient conjugation as the odd generator; the complex one uses the right and left multiplications. They are not equal as operators, and neither is a relabelling of the other: the first is antilinear, the second is linear. The choice between them is the choice of which complex structure is declared to be the scalar $i$ of the module. The real dictionary declares the central $i$ of $\mathbb{B}$ to be the volume element $iI$, which is central in the image. The complex dictionary declares the chirality generator $G_5$ to be a separate operator, and the product of the four is $-iG_5$, which is not central. The physics uses the complex dictionary for the $4\times4$ matrices and the real dictionary for the operation-level statement that the odd sector is the bar and a left multiplication.
+**The choice.** The two dictionaries are two realizations of $\mathrm{Cl}(1,3)$ on the same eight-real-dimensional carrier. The real one uses the coefficient conjugation as the odd generator; the complex one uses the right and left multiplications. They are not equal as operators, and neither is a relabelling of the other: the first is antilinear, the second is linear. The choice between them is the choice of which complex structure is declared to be the scalar $i$ of the module. The real dictionary declares the central $i$ of $\mathbb{B}$ to be the volume element $iI$, which is central in the image. The complex dictionary declares the chirality generator $G_5$ to be a separate operator, and the product of the four is $-iG_5$, which is not central. The companion reading uses the complex dictionary for the $4\times4$ matrices and the real dictionary for the operation-level statement that the odd sector is the bar and a left multiplication.
 
 ## The Star and the Adjoint
 
@@ -410,12 +410,10 @@ with $G_5=iG_0G_1G_2G_3$, and the complexified even algebra $M_2\oplus M_2$. The
 
 - [$M_4(\mathbb{C})$ Axis-Free Representation](m4c-axis-free-representation.html), for the coefficient basis and the four left matrices that the conjugate-linear operators act on.
 - [$M_4(\mathbb{C})$ Axis-Free Representation: Operators](m4c-axis-free-representation-operators.html), for the sixteen two-sided operators in the coefficient frame.
-- [Why AXF Matrices instead of Pauli and Gamma Matrices](../articles_physics/the-axf-matrices-axis-free-integer-entries.html#why-the-pauli-and-the-gamma-displays-are-refused), for the reasons the AXF matrices replace the Pauli and gamma matrices.
 - [The Involution and the Hermitian Structure of $M_4(\mathbb{C})$](the-involution-and-the-hermitian-structure-of-m4c.html), for the conjugate transpose, the Hermitian subspaces and the trace form.
 - [The Gamma Frame and the Complexified Dirac Algebra of $M_4(\mathbb{C})$](the-gamma-frame-and-the-complexified-dirac-algebra-of-m4c.html), for the five gammas, the Clifford basis and the frame.
 - [The Two-Sided Operators Method to Build $M_4(\mathbb{C})$](the-two-sided-operators-method-to-build-m4c.html), for the sixteen $L_{\mathrm{axf},e_\mu} R_{\mathrm{axf},e_\nu}$ and their multiplication table.
 - [The Operators of the Peirce Decomposition of $M_4(\mathbb{C})$](the-operators-of-the-peirce-decomposition-of-m4c.html), for $L_a$, $R_a$ and $L_{a}R_{b}$ on the sixteen-dimensional algebra.
 - [The Quaternionic Structure and the Real Forms of $M_4(\mathbb{C})$](the-quaternionic-structure-and-the-real-forms-of-m4c.html), for the antilinear involutions and the real forms.
-- [Conventions of the Matrix Models](../articles_physics/matrix-representations-conventions.html), for the explicit matrices and the even-part identification, §*The Clifford Structure and the Frame*.
 - [Conventions in Mathematics](algebra-and-element-conventions.html), for the bar, the quaternion conjugation and the star.
 - [The Pin and the Spin Groups with Signed Hermitian Adjoint](the-pin-and-spin-groups-with-signed-hermitian-adjoint.html), for the group of the antilinear operations.

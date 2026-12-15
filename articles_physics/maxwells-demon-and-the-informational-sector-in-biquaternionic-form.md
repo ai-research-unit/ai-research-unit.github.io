@@ -334,3 +334,4 @@ with equality for the perfect demon, which breaks even at $T\ln2$ extracted and 
 - K. Maruyama, F. Nori, and V. Vedral, "Colloquium: The physics of Maxwell's demon and information," *Reviews of Modern Physics* **81** (2009) 1–23, for the modern synthesis of measurement, feedback and erasure.
 - J. M. R. Parrondo, J. M. Horowitz, and T. Sagawa, "Thermodynamics of information," *Nature Physics* **11** (2015) 131–139, for the unified account of information-to-work conversion.
 - H. S. Leff and A. F. Rex (eds.), *Maxwell's Demon: Entropy, Information, Computing* (Princeton, 1990), for the collected literature on the paradox.
+- [Biquaternion Information Thermodynamics: Erasure, Work and the Demon](../articles_maths/biquaternion-information-thermodynamics-erasure-work-and-the-demon.html). The proof-level algebraic statement in Part VI; this physics article is its adaptation and numerical check.

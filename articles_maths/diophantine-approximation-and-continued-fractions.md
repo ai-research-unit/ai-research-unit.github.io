@@ -207,7 +207,7 @@ The continued fraction digits of $b \in (0,1)$ are the successive integer parts 
 **Theorem (Gauss measure).** The measure
 
 $$
-d\mu = \frac{1}{\log 2}\,\frac{db}{1+b}
+d\mu = \frac{1}{\ln 2}\,\frac{db}{1+b}
 $$
 
 is $T$-invariant, $\mu(T^{-1}A) = \mu(A)$ for every measurable $A$, and it is ergodic with respect to $T$.
@@ -217,10 +217,10 @@ is $T$-invariant, $\mu(T^{-1}A) = \mu(A)$ for every measurable $A$, and it is er
 **Theorem (equidistribution and the Gauss–Kuzmin law).** For almost every $b \in (0,1)$ with respect to Lebesgue measure, and for every interval $A$, the visit frequencies of the orbit of $b$ under the Gauss map tend to $\mu(A)$. In particular the digit distribution converges: for each $k \geq 1$,
 
 $$
-\lim_{n\to\infty} \frac{1}{n}\#\{i \leq n : a_i = k\} = \mu\left(\left[\frac{1}{k+1}, \frac{1}{k}\right]\right) = \frac{1}{\log 2}\log\left(1 + \frac{1}{k(k+2)}\right),
+\lim_{n\to\infty} \frac{1}{n}\#\{i \leq n : a_i = k\} = \mu\left(\left[\frac{1}{k+1}, \frac{1}{k}\right]\right) = \frac{1}{\ln 2}\log\left(1 + \frac{1}{k(k+2)}\right),
 $$
 
-with the error in the approximation $\mu(T^{-n}([0,t])) = \log(1+t)/\log 2 + O(\lambda^n)$ for some $\lambda < 1$.
+with the error in the approximation $\mu(T^{-n}([0,t])) = \log(1+t)/\ln 2 + O(\lambda^n)$ for some $\lambda < 1$.
 
 **Proof.** The limit of the frequencies is the Birkhoff ergodic theorem applied to the indicator of the interval, and the identification of the limit with the Gauss measure is the invariance; the exponential error is the Gauss–Kuzmin theorem, proved by the bounded distortion of the inverse branches of $T$ and a contraction argument on the space of densities. The details are in *Measure Theory and Integration* and in the references.
 
@@ -234,7 +234,7 @@ $$
 **Theorem (Lévy's constant).** For almost every $b$ the denominators of the convergents grow exponentially:
 
 $$
-\lim_{n\to\infty} s_n^{1/n} = \exp(\pi^2/(12\log 2)) = 3.2758229187\dots .
+\lim_{n\to\infty} s_n^{1/n} = \exp(\pi^2/(12\ln 2)) = 3.2758229187\dots .
 $$
 
 **Proof.** Both statements are the ergodic theorem applied to the functions $\log a_1$ and $\log s_1$, whose almost-everywhere constancy is the ergodicity of the Gauss map; the evaluation of the integrals gives the constants. The results are Khinchin's and Lévy's and are in the references.
@@ -275,7 +275,7 @@ Continued fractions are the extremal instrument of the theory: finite continued 
 | $\alpha_n$ | Complete quotients $[a_n; a_{n+1}, \dots]$ |
 | $c$, $\varepsilon$ | Approximation constants and exponent |
 | $T(b)$ | Gauss map, $T(b) = 1/b - \lfloor 1/b\rfloor$ on $(0,1]$ |
-| $\mu$ | Gauss measure, $d\mu = \frac{1}{\log 2}\frac{db}{1+b}$ |
+| $\mu$ | Gauss measure, $d\mu = \frac{1}{\ln 2}\frac{db}{1+b}$ |
 | $K_0$ | Khinchin's constant, $2.6854520010\dots$ |
 | $D$ | Positive nonsquare integer in Pell's equation |
 

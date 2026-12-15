@@ -103,7 +103,7 @@ $$
 d_H(C_n, C) = \frac{1}{2}\cdot 3^{-(n+1)} ,
 $$
 
-which is $\frac16$ for $n=0$, $\frac1{18}$ for $n=1$ and $\frac1{54}$ for $n=2$, decreasing by the factor $\frac13$ at each step, the ratio $r$ of the contraction (checked numerically at the levels $n=0,1,2$ against the approximations $C_6$ and $C_8$). The measure of each of the $2^n$ cylinders of the level $n$ is $2^{-n}$, so the Cantor measure of a cylinder of side $3^{-n}$ is comparable to $(3^{-n})^{\log2/\log3}$, the Ahlfors-regular form with exponent the dimension of the set.
+which is $\frac16$ for $n=0$, $\frac1{18}$ for $n=1$ and $\frac1{54}$ for $n=2$, decreasing by the factor $\frac13$ at each step, the ratio $r$ of the contraction (checked numerically at the levels $n=0,1,2$ against the approximations $C_6$ and $C_8$). The measure of each of the $2^n$ cylinders of the level $n$ is $2^{-n}$, so the Cantor measure of a cylinder of side $3^{-n}$ is comparable to $(3^{-n})^{\ln2/\log3}$, the Ahlfors-regular form with exponent the dimension of the set.
 
 ## The Duality and Its Consequences
 

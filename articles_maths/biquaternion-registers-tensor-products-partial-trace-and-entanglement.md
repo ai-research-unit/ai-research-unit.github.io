@@ -31,6 +31,8 @@ $$
 $$
 It descends to the complex tensor product and is the Hermitian adjoint of the matrix model. A **partial star**, for example ${}^{*}\otimes\mathrm{id}\otimes\cdots\otimes\mathrm{id}$, does not descend: the quotient relation $i\otimes e_t-e_t\otimes i=0$ is sent to $-2i\otimes e_t\ne0$. Hence there is no per-factor sector label on the complex tensor product; only the global Hermitian/anti-Hermitian grading survives.
 
+**Factors, subsystems and copy index.** The algebra tensor product $\mathbb B\otimes_{\mathbb C}\mathbb B\cong M_4(\mathbb C)$ acts on the register module $S\otimes_{\mathbb C}S\cong\mathbb C^4$; its two tensor factors are the two subsystems of the register. The phrase *copy index* names this factor label on the module, not a decomposition of $\mathbb B$ into two algebras and not a surviving central sector label. The complex quotient has no per-factor sector label; the real tensor product below has two summands carrying the central bit.
+
 **The real tensor product and the central bit.** Over the real numbers,
 $$
 \mathbb B\otimes_{\mathbb R}\mathbb B\cong M_4(\mathbb C)\oplus M_4(\mathbb C).
@@ -45,6 +47,12 @@ u=\frac12(e_t\otimes e_t+\mathsf J),\qquad
 v=\frac12(e_t\otimes e_t-\mathsf J)
 $$
 cut the real algebra into two summands. On the complex tensor product $\mathsf J=-e_t\otimes e_t$, because $i\otimes e_t=e_t\otimes i$ makes $i\otimes i=(i\otimes e_t)(e_t\otimes i)=i^2=-1$. Thus the complex quotient freezes the central bit at the value $-1$.
+
+### The Qutrit Obstruction
+
+The algebra $\mathbb B\cong M_2(\mathbb C)$ is simple and has a unique irreducible module, the two-dimensional complex module $S\cong\mathbb C^2$. Every finite-dimensional $\mathbb B$-module is a direct sum of copies of $S$, so its complex dimension is even. Hence no three-dimensional complex module exists: a qutrit cannot be the defining carrier of a single biquaternion algebra.
+
+A three-level system can appear only inside a larger matrix algebra or as a subalgebra or projected sector of a tensor power, such as $\mathbb B\otimes_{\mathbb C}\mathbb B\cong M_4(\mathbb C)$, and not as a fundamental module of $\mathbb B$ itself. This is the finite-dimensional boundary of the framework, and it is why the finite-dimensional information theory of $\mathbb B$ is a qubit theory with multi-qubit registers rather than a theory of arbitrary $d$-level carriers.
 
 ## Two-Qubit States and Bell Idempotents
 
@@ -184,8 +192,4 @@ The mutual information is therefore twice the entropic entanglement.
 - [The Three Forms on the Square](the-three-forms-on-the-square-of-two-qubits.html). Concurrence and the alternating form.
 - [Biquaternion Information Theory: States, Entropy and Relative Entropy](biquaternion-information-theory-states-entropy-and-relative-entropy.html). Entropy and relative entropy for the reductions.
 - [Biquaternion Entropy Inequalities: Subadditivity, Monogamy and the Cut Bound](biquaternion-entropy-inequalities-subadditivity-monogamy-and-the-cut-bound.html). The inequalities that use the mutual information defined here.
-- [The Informational Sector: Multi-Qubit Composition, Entanglement and Entropy](../articles_physics/the-informational-sector-multi-qubit-composition-entanglement-and-entropy.html). The model reading of the same antilinear obstruction, corner collapse and frozen central involution.
-- [The Bispinor Space Is the Two-Qubit Space: Two Subsystems, Two Values, Two Indices](../articles_physics/the-bispinor-space-is-the-two-qubit-space.html). The two indices of the bispinor read as the two factors.
-- [The Chain Algebra Is the Multi-Qubit Algebra](../articles_physics/the-chain-algebra-is-the-multi-qubit-algebra.html). The site index, blocks and the discrete area-law count.
-- [Atoms Before Qubits: The Single-Occupancy Constraint of the Multi-Qubit Register](../articles_physics/atoms-before-qubits-the-multi-qubit-register.html). The register as a sector of the exterior algebra.
-- [The Modes Are the Factors: A Fermion Field as a Multi-Qubit Register](../articles_physics/the-modes-are-the-factors-of-a-multi-qubit-register.html). A fermion field as a multi-qubit register.
+- [Bipartite Entanglement: Schmidt Decomposition, Reduced States and the Cut Bound](bipartite-entanglement-schmidt-decomposition-and-reduced-states.html). The arbitrary-dimension Schmidt decomposition, pure-state entropy equality and the cut bound that this article specialises to the biquaternion dimension two.

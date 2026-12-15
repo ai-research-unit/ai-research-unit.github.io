@@ -313,7 +313,6 @@ The spectrum and the similarity classification are *The Spectrum of a Biquaterni
 
 ## Further Reading
 
-- [Why AXF Matrices instead of Pauli and Gamma Matrices](../articles_physics/the-axf-matrices-axis-free-integer-entries.html#why-the-pauli-and-the-gamma-displays-are-refused), for the reasons the AXF matrices replace the Pauli and gamma matrices.
 - Ian R. Porteous, *Clifford Algebras and the Classical Groups* (Cambridge University Press, 1995), for the identification of the biquaternions with $\mathrm{Cl}_{3,0}$ and the volume element.
 - Pertti Lounesto, *Clifford Algebras and Spinors* (Cambridge University Press, 2001), for the bivectors, the volume element and the spinor ideals.
 - The biquaternion articles of this corpus: *Introduction to the Algebra of Biquaternions*, *The Spectrum of a Biquaternion*, *The Square Roots of One and the Idempotents of the Biquaternion Algebra*, and *Peirce Decompositions of the Biquaternion Algebra*.

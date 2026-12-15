@@ -26,7 +26,7 @@ Throughout, $\langle\cdot\rangle_{\natural}$ is the indefinite norm of inertia $
 
 ## The Elementary Systems
 
-**Example (the Cantor set in a complex plane).** The two maps $S_0(\tilde q)=\tfrac13\tilde q$ and $S_1(\tilde q)=\tfrac13\tilde q+\tfrac23\vec e_x$ form a system of ratio $\tfrac13$; the open set condition holds with the open unit ball; the attractor is a Cantor set of dimension $\log2/\log3$, lying in the plane $\mathbb{C}_{\vec e_x}=\operatorname{span}\{e_t,\vec e_x\}$ because the maps preserve it. The system is the split-quaternion reading of the system of *The Quaternion Iterated Function Systems*, and it is the complex, positive-definite elementary case.
+**Example (the Cantor set in a complex plane).** The two maps $S_0(\tilde q)=\tfrac13\tilde q$ and $S_1(\tilde q)=\tfrac13\tilde q+\tfrac23\vec e_x$ form a system of ratio $\tfrac13$; the open set condition holds with the open unit ball; the attractor is a Cantor set of dimension $\ln2/\log3$, lying in the plane $\mathbb{C}_{\vec e_x}=\operatorname{span}\{e_t,\vec e_x\}$ because the maps preserve it. The system is the split-quaternion reading of the system of *The Quaternion Iterated Function Systems*, and it is the complex, positive-definite elementary case.
 
 **Example (the null segment and the degeneracy of the metric).** Let $n$ be a null vector of $V$, for instance $n=\vec e_x+\vec e_y$, and let $S_0(\tilde q)=\tfrac12\tilde q$, $S_1(\tilde q)=\tfrac12\tilde q+\tfrac12n$. The attractor is the Euclidean segment $[0,n]$ with the address map $\omega\mapsto\sum_k\epsilon_k2^{-k}n$, and every point of it is null, because $tn$ is null for every real $t$. The Euclidean dimension of the attractor is $1$, the similarity dimension of the two maps of ratio $\tfrac12$; the **indefinite length is zero**, because the form vanishes on every point of it, and the hyperbolic metric of the sheet sees the whole segment as one ideal boundary point. The fixed point of $S_1$ is the endpoint $n$, which is null, and it lies on the cone; the two pieces $S_0(\Lambda)=[0,n/2]$ and $S_1(\Lambda)=[n/2,n]$ meet at the point $n/2$, which is itself null. **This is the null-cone phenomenon of the systems**: the pieces of the attractor touch along the cone, the indefinite metric degenerates on the whole attractor, and a dimension computed with the indefinite form is not the Euclidean one.
 
@@ -58,7 +58,7 @@ where $S_\omega$ is the composition of the branches of the word $\omega$ and $DS
 
 **Example (three systems).**
 
-**(a) The Cantor set of ratio $\tfrac13$.** Two maps: $2(1/3)^s=1$ gives $s=\log2/\log3=0.6309\ldots$; the attractor lies in the plane $\mathbb{C}_{\vec e_x}$ and the open set condition holds.
+**(a) The Cantor set of ratio $\tfrac13$.** Two maps: $2(1/3)^s=1$ gives $s=\ln2/\log3=0.6309\ldots$; the attractor lies in the plane $\mathbb{C}_{\vec e_x}$ and the open set condition holds.
 
 **(b) The null segment.** Two maps of ratio $\tfrac12$ with the null displacement $\tfrac12(\vec e_x+\vec e_y)$: the similarity dimension is the solution of $2(1/2)^s=1$, that is $s=1$, and it is the Euclidean dimension of the segment $[0,\vec e_x+\vec e_y]$; every point is null, so the indefinite length is zero and the hyperbolic dimension of the attractor as a hyperbolic set is zero. The two pieces meet at the null midpoint $n/2$.
 

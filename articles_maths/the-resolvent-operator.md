@@ -158,7 +158,7 @@ The continuation of the reduced equation across the cut therefore acquires a zer
 
 *Proof.* For self-adjoint $D$ the Sokhotski–Plemelj formula gives $(D-E-i0^{+})^{-1}=P(D-E)^{-1}+i\pi\delta(D-E)$, and the difference of the two boundary values is the displayed jump; the invertibility off the axis is that of $L-\lambda$, and the zero of the continued equation and its identification as the resonance pole follow from the corollary above applied on the second sheet.
 
-**Remark (why the reduction is used).** The block identity is the algebraic content of the projection methods of scattering theory: it is how a degree of freedom that is coupled to a subspace and then removed reappears in that subspace as an energy-dependent addition, real where the removed spectrum is discrete and complex where it is continuous. It is the general form of the elimination of the second slot in the physics article cited above, and of the Feshbach and Schur complements in the reading below.
+**Remark (why the reduction is used).** The block identity is the algebraic content of the projection methods of scattering theory: it is how a degree of freedom that is coupled to a subspace and then removed reappears in that subspace as an energy-dependent addition, real where the removed spectrum is discrete and complex where it is continuous. It is the general form of the elimination of the second slot in the companion article cited above, and of the Feshbach and Schur complements in the reading below.
 
 ## The Self-Adjoint Case
 

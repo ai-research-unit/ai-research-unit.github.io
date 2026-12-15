@@ -81,7 +81,7 @@ On $M_n(\mathbb{C})$ with $h(X,Y) = \tau(XY^{*})$ the operator group is $\mathrm
 
 ### The Lorentz Group
 
-On $\mathbb{R}^{4}$ with the form of signature $(1,3)$ the group of the isometries is $\operatorname{O}(1,3)$, the Lorentz group, and its connected identity component is the group of the special relativity of the physics articles; the transvections of the layer are the null rotations and the reflections are the discrete symmetries.
+On $\mathbb{R}^{4}$ with the form of signature $(1,3)$ the group of the isometries is $\operatorname{O}(1,3)$, the Lorentz group, and its connected identity component is the group of the special relativity of the companion articles; the transvections of the layer are the null rotations and the reflections are the discrete symmetries.
 
 ### The Biquaternion Slice
 

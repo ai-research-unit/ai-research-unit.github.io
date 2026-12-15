@@ -68,7 +68,7 @@ $$
 \boxed{\;\dim_H E(T_r) = \frac{\log(r-1)}{\log r}\;} .
 $$
 
-For $r = 3$ this is $\log 2/\log 3 = 0.6309\ldots$; for $r = 4$ it is $\log 3/\log 4 = 0.7924\ldots$. Since the dimension is less than one, the dendrite $\overline{T_r}$ itself has
+For $r = 3$ this is $\ln 2/\log 3 = 0.6309\ldots$; for $r = 4$ it is $\log 3/\log 4 = 0.7924\ldots$. Since the dimension is less than one, the dendrite $\overline{T_r}$ itself has
 
 $$
 \boxed{\;\dim_H \overline{T_r} = 1\;} ,

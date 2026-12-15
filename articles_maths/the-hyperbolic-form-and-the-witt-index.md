@@ -66,7 +66,7 @@ with $m = \operatorname{ind}(h)$; the decomposition is unique in the sense that 
 
 ### The Plane and the Lorentz Form
 
-The hyperbolic plane is the form of signature $(1,1)$ over $\mathbb{R}$; the Lorentz form of signature $(1,n-1)$ has index $1$ and anisotropic part of dimension $n-2$, its unique hyperbolic plane being the light plane of the two null directions of the physics articles.
+The hyperbolic plane is the form of signature $(1,1)$ over $\mathbb{R}$; the Lorentz form of signature $(1,n-1)$ has index $1$ and anisotropic part of dimension $n-2$, its unique hyperbolic plane being the light plane of the two null directions of the companion articles.
 
 ### The Split Form
 

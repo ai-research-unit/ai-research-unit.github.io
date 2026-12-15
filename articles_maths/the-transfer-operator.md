@@ -72,7 +72,7 @@ $$
 \mathcal{P}_T h(x)=\sum_{k\ge1}\frac{1}{(x+k)^2}\,h\Bigl(\frac{1}{x+k}\Bigr),
 $$
 
-the **Gauss–Kuzmin–Wirsing operator**. Its fixed point is the Gauss density $h(x)=1/((1+x)\log2)$, and on a suitable space it has a spectral gap with second eigenvalue $\lambda_2=-0.303663\ldots$, the Gauss–Kuzmin–Wirsing constant of *Dynamics and Number Theory*; the operator and its gap are computed there and are cited here.
+the **Gauss–Kuzmin–Wirsing operator**. Its fixed point is the Gauss density $h(x)=1/((1+x)\ln2)$, and on a suitable space it has a spectral gap with second eigenvalue $\lambda_2=-0.303663\ldots$, the Gauss–Kuzmin–Wirsing constant of *Dynamics and Number Theory*; the operator and its gap are computed there and are cited here.
 
 ## The Spectrum and the Invariant Density
 

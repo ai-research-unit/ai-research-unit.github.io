@@ -160,7 +160,7 @@ D_3f+f\vec\alpha = 0,
 \vec\alpha = \alpha_x\vec e_x+\alpha_y\vec e_y+\alpha_z\vec e_z,
 $$
 
-with an arbitrary vector-valued coefficient on the **right**. The side is not a convention: the identity below is a right-multiplication statement, and the left-hand equation $D_3f+\vec\alpha f = 0$ is the regular equation conjugated by division by a scalar, by the carrier identity of *Electromagnetism in Media*, so only the right-hand form carries the Schrödinger connection. The equation is not artificial — several first-order systems of the physics corpus reduce to it, and that reading, with the dictionary of coefficients, is in the physics articles. Only the static Maxwell member forces $\vec\alpha$ to be a gradient, so the Riccati theory of the previous section covers that member and not the others.
+with an arbitrary vector-valued coefficient on the **right**. The side is not a convention: the identity below is a right-multiplication statement, and the left-hand equation $D_3f+\vec\alpha f = 0$ is the regular equation conjugated by division by a scalar, by the carrier identity of *Electromagnetism in Media*, so only the right-hand form carries the Schrödinger connection. The equation is not artificial — several first-order systems of the broader corpus reduce to it, and that reading, with the dictionary of coefficients, is in the companion articles. Only the static Maxwell member forces $\vec\alpha$ to be a gradient, so the Riccati theory of the previous section covers that member and not the others.
 
 **The scalar-carrier identity, without the gradient hypothesis.** The identity behind the Riccati section needs only the right factor to be **scalar**, not the coefficient to be a gradient: for any vector-valued $\vec\beta$ and any scalar $u$,
 

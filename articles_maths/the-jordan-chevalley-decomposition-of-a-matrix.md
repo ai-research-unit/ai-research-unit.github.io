@@ -310,11 +310,11 @@ $$
 The multiplicative version is $J=2I_3\cdot(I_3+\frac12J_n)$, with the unipotent factor $I_3+\frac12J_n$. The logarithm is
 
 $$
-\log J=(\log2)I_3+\log\left(I_3+\frac12J_n\right)
-=(\log2)I_3+\frac12J_n-\frac18J_n^2,
+\log J=(\ln2)I_3+\log\left(I_3+\frac12J_n\right)
+=(\ln2)I_3+\frac12J_n-\frac18J_n^2,
 $$
 
-which is the sum of the semisimple part $(\log2)I_3$ and the nilpotent part $\frac12J_n-\frac18J_n^2$. The example is the model computation for the logarithm of a non-diagonalisable matrix.
+which is the sum of the semisimple part $(\ln2)I_3$ and the nilpotent part $\frac12J_n-\frac18J_n^2$. The example is the model computation for the logarithm of a non-diagonalisable matrix.
 
 ### The exponential of a nilpotent matrix
 

@@ -136,5 +136,4 @@ The three forms on $S$ give nine pairings on $S\otimes S$; the diagonal invarian
 - [The Three Canonical Forms on $\mathbb{C}^2$](the-three-canonical-forms-on-c2.html). The three forms before squaring.
 - [The Tensor Square of $\mathbb{C}^2$](the-tensor-square-of-c2.html). The decomposition $4=3+1$ and the twisted product.
 - [The Index Is the Tensor Factor](the-index-is-the-tensor-factor.html). Why a second index is a second subsystem.
-- [The Informational Sector: Multi-Qubit Composition, Entanglement and Entropy](../articles_physics/the-informational-sector-multi-qubit-composition-entanglement-and-entropy.html). The concurrence in its physical setting, and the mixed-state extension.
 - [The Register Is a Peirce Family](the-register-is-a-peirce-family.html). The basis in which the coefficient matrix is written.

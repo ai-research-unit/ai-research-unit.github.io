@@ -354,7 +354,7 @@ $$
 
 the first term anti-Hermitian and the second Hermitian, so the two subspaces span $\mathbb{B}$ over $\mathbb{R}$. The pair $(\mathbb{B}_{\Phi},\mathbb{B}_{\Psi})$ is the biquaternion form of the classical pair (anti-Hermitian, Hermitian) of a matrix algebra, and it splits the two layers between them: $\mathbb{B}_{\Phi}$ is closed under the bracket and is the ambient algebra of the compact form, $\mathbb{B}_{\Psi}$ is closed under the Jordan product and is the space of Hermitian observables, and neither is closed under the associative product.
 
-**Remark (why the physics generators carry the factor $i$).** The Pauli matrices are Hermitian, so the units $\vec e_k=-i\sigma_k$ are anti-Hermitian, and the factor $-i$ is the whole content of the dictionary. Two readings of one matrix follow:
+**Remark (why the companion generators carry the factor $i$).** The Pauli matrices are Hermitian, so the units $\vec e_k=-i\sigma_k$ are anti-Hermitian, and the factor $-i$ is the whole content of the dictionary. Two readings of one matrix follow:
 
 $$
 x\sigma_1+y\sigma_2+z\sigma_3=i\bigl(x\vec e_x+y\vec e_y+z\vec e_z\bigr),\qquad \tfrac i2\bigl(x\sigma_1+y\sigma_2+z\sigma_3\bigr)=-\tfrac12\bigl(x\vec e_x+y\vec e_y+z\vec e_z\bigr).

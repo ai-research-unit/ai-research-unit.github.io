@@ -6,7 +6,7 @@ A fibre bundle whose fibres are vector spaces is assembled from local products b
 
 This article develops that object in general, with the matrix algebras $\mathsf{M}_{n}(\mathbb{C})$ as the worked case. It gives the associated-bundle construction and verifies that the fibre product descends; it computes the automorphism group and the derivation algebra of $\mathsf{M}_{n}(\mathbb{C})$ and states the Skolem–Noether theorem that makes both inner; it separates the automorphism action, which glues a bundle of algebras, from the regular action, which glues something else and needs a lift of the structure group; it states the triviality criterion and the fact that it is one-directional; and it treats subalgebra and subspace bundles — the second the case where the subspace is *chosen* pointwise — where the obstruction becomes an Euler class in the degree of the fibre's dimension.
 
-The article exists so that the physics series can cite a construction instead of reproducing one. Its applications are to the biquaternion algebra, where $n=2$ and the automorphism group is $\mathrm{PSL}(2,\mathbb{C})\cong\mathrm{SO}^{+}(1,3)$, but nothing in the mathematics depends on that case.
+The construction is stated so that the companion series can cite it instead of reproducing it. Its applications are to the biquaternion algebra, where $n=2$ and the automorphism group is $\mathrm{PSL}(2,\mathbb{C})\cong\mathrm{SO}^{+}(1,3)$, but nothing in the mathematics depends on that case.
 
 ## The Associated Bundle of an Algebra
 
@@ -56,7 +56,7 @@ $$
 
 with universal cover $\mathrm{SL}(n,\mathbb{C})\to\mathrm{PGL}(n,\mathbb{C})$ of degree $n$. For $n=2$ this is the familiar $\mathrm{SL}(2,\mathbb{C})\to\mathrm{PSL}(2,\mathbb{C})$ double cover.
 
-**The general statement of the lifting problem, which is the article's main technical point. [Theorem]** A principal $\mathrm{PGL}(n,\mathbb{C})$-bundle lifts to $\mathrm{SL}(n,\mathbb{C})$ if and only if a certain class in $H^{2}(M;\mathbb{Z}/n)$ vanishes, the image of the bundle under the connecting map of $1\to\mathbb{Z}/n\to\mathrm{SL}(n,\mathbb{C})\to\mathrm{PGL}(n,\mathbb{C})\to1$. For $n=2$ the coefficient group is $\mathbb{Z}/2$ and the class is the second Stiefel–Whitney class of the underlying oriented bundle. This is the single statement behind both obstructions in the physics application: the *algebra* bundle uses the automorphism action and needs no lift, while any bundle glued by a representation that does not descend needs one, and pays this class.
+**The general statement of the lifting problem, which is the article's main technical point. [Theorem]** A principal $\mathrm{PGL}(n,\mathbb{C})$-bundle lifts to $\mathrm{SL}(n,\mathbb{C})$ if and only if a certain class in $H^{2}(M;\mathbb{Z}/n)$ vanishes, the image of the bundle under the connecting map of $1\to\mathbb{Z}/n\to\mathrm{SL}(n,\mathbb{C})\to\mathrm{PGL}(n,\mathbb{C})\to1$. For $n=2$ the coefficient group is $\mathbb{Z}/2$ and the class is the second Stiefel–Whitney class of the underlying oriented bundle. This is the single statement behind both obstructions: the *algebra* bundle uses the automorphism action and needs no lift, while any bundle glued by a representation that does not descend needs one, and pays this class.
 
 ## Which Actions Descend
 
@@ -102,7 +102,7 @@ whose mod-two reduction is $w_{n}(E)$. For an oriented bundle of rank $n\ge2$ th
 
 ## What This Does Not Give
 
-**Four things.** It gives no selected connection, since every connection on $P$ induces one and the construction does not rank them. It gives no metric, because the gluing group acts on the algebra and not on a metric on the base. It gives no dynamics: a bundle of algebras is a kinematic object and has no preferred section. And it gives no statement about which bases occur, which is a question about the physics and not the topology.
+**Four things.** It gives no selected connection, since every connection on $P$ induces one and the construction does not rank them. It gives no metric, because the gluing group acts on the algebra and not on a metric on the base. It gives no dynamics: a bundle of algebras is a kinematic object and has no preferred section. And it gives no statement about which bases occur, which is a question about the companion model and not the topology.
 
 ## Summary
 
@@ -118,5 +118,3 @@ Two actions of the same group differ by one sign. Conjugation is multiplicative 
 - [Automorphisms and Derivations of Algebras](automorphisms-and-derivations-of-algebras.html), for the inner-ness of automorphisms and derivations and the identification of $\mathrm{Der}(A)$ with $A$ modulo its centre.
 - [Central Simple Algebras and the Brauer Group](central-simple-algebras-and-the-brauer-group.html), for the class in $H^{2}(M;\mathbb{Z}/n)$ that measures the failure of a projective bundle to lift.
 - [The Minimal Left Ideals of the Biquaternion Algebra](the-minimal-left-ideals-of-the-biquaternion-algebra.html), for the algebra's own subspaces whose parameter dependence gives the sphere bundle.
-- [The Algebra Bundle over a Curved Base](../articles_physics/the-algebra-bundle-over-a-curved-base.html), for the application to the biquaternion algebra, $n=2$, and the frame bundle of a Lorentzian metric.
-- [Two Obstructions: the Spin Structure and the Idempotent](../articles_physics/two-obstructions-the-spin-structure-and-the-idempotent.html), for the application of the lifting obstruction and the Euler class.

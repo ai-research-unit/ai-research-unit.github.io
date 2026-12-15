@@ -55,6 +55,8 @@ The induced map on rank-one idempotents is conjugation by the corresponding $*$-
 
 **Proposition.** Every gate is reversible: its inverse is $\widetilde U^*$.
 
+**Circuits.** A circuit on $n$ factors is a finite product of gates in $\mathbb B^{\otimes n}$, each a $*$-unitary conjugation. Since the product of $*$-unitary elements is $*$-unitary, a circuit containing gates alone is again a single reversible gate, of Kraus rank one. A circuit containing a measurement is an instrument rather than a gate: the measurement outcomes apply CP maps, and classical feed-forward composes channels. The one-factor gates generate $\mathrm U(2)$; on several factors the local gates are tensor products, while an entangling gate is a $*$-unitary element that is not a product of one-factor gates. This is the algebraic content of gates and circuits on the register.
+
 ## Teleportation
 
 **Protocol.** Alice holds an unknown pure state $\tilde\rho_\psi$ of the first factor and shares a Bell idempotent on factors two and three, for instance $\widetilde\Pi_{\mathrm{id},(+,-,-)}$ in a chosen sign ordering. The initial three-factor state is
@@ -154,7 +156,4 @@ The syndrome distinguishes the four cases without revealing $\alpha$ or $\beta$.
 - [Biquaternion Channels: Kraus Operators, Choi Rank and the Reversible–Irreversible Dichotomy](biquaternion-channels-kraus-choi-and-the-reversible-irreversible-dichotomy.html). Channels and Stinespring dilation.
 - [Biquaternion Measurements: POVMs, Effects and the Positive Cone](biquaternion-measurements-povms-effects-and-the-positive-cone.html). Bell measurements and projective families.
 - [Biquaternion Accessible Information: The Holevo Bound and Discord](biquaternion-accessible-information-the-holevo-bound-and-discord.html). The Holevo accounting for superdense coding.
-- [No-Cloning and the Algebraic Obstruction in Biquaternionic Form](../articles_physics/no-cloning-and-the-algebraic-obstruction-in-biquaternionic-form.html). The overlap-squaring obstruction and approximate cloning.
-- [Superdense Coding in Biquaternionic Form](../articles_physics/superdense-coding-in-biquaternionic-form.html). Superdense coding as a two-qubit protocol.
-- [Quantum Error Correction and the Stabilizer Formalism in Biquaternionic Form](../articles_physics/quantum-error-correction-and-the-stabilizer-formalism-in-biquaternionic-form.html). The stabilizer formalism and error correction.
-- [Quantum Gates and Circuits in Biquaternionic Form](../articles_physics/quantum-gates-and-circuits-in-biquaternionic-form.html). Gates as inner unitaries and circuits on registers.
+- [No-Cloning, No-Deleting and Quantum Teleportation in Finite Dimensions](no-cloning-no-deleting-and-quantum-teleportation.html). The arbitrary-dimension linear-algebraic proofs and the Weyl-basis teleportation identity that this article specialises to the biquaternion dimension two.

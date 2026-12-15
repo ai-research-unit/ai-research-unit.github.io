@@ -191,7 +191,7 @@ and its kernel is $\{\pm I\}$. Every element has determinant $1$, so $G\subset S
 
 ## The Physical Reading
 
-**The frame is a choice.** The anticommutation relations are the invariant object; the five frame operators are a section. A change of frame is a conjugation by $GL_4(\mathbb{C})$, and the physics that depends only on the anticommutation relations is invariant under the Clifford group. The five-element subset is invariant only under the scalars.
+**The frame is a choice.** The anticommutation relations are the invariant object; the five frame operators are a section. A change of frame is a conjugation by $GL_4(\mathbb{C})$, and the companion reading that depends only on the anticommutation relations is invariant under the Clifford group. The five-element subset is invariant only under the scalars.
 
 **The symmetry groups.** The Clifford group is the symmetry of the anticommutation relations; the spin group is the Lorentz symmetry of the spinor; the scalars are the phase freedom of the frame. The three have different dimensions and different actions, and conflating them is the common error.
 
@@ -240,7 +240,6 @@ has dimension seven, and has Lie algebra $\mathbb{C}I\oplus\Lambda^{2}V$. Its ev
 
 ## Further Reading
 
-- [Why AXF Matrices instead of Pauli and Gamma Matrices](../articles_physics/the-axf-matrices-axis-free-integer-entries.html#why-the-pauli-and-the-gamma-displays-are-refused), for the reasons the AXF matrices replace the Pauli and gamma matrices.
 - [The Two-Sided Operators Method to Build $M_4(\mathbb{C})$](the-two-sided-operators-method-to-build-m4c.html), for the sixteen two-sided operators, the bivectors among them and the group of order $32$.
 - [$M_4(\mathbb{C})$ Axis-Free Representation](m4c-axis-free-representation.html), for the coefficient basis and the four left matrices.
 - [$M_4(\mathbb{C})$ Axis-Free Representation: Operators](m4c-axis-free-representation-operators.html), for the sixteen matrices of the operators in the coefficient frame.
