@@ -54,3 +54,4 @@ Tensor rank is submultiplicative and its asymptotic version is captured by spect
 - Volker Strassen, "The asymptotic spectrum of tensors", *Journal für die reine und angewandte Mathematik* 384 (1988), 102–152.
 - Volker Strassen, "Degeneration and complexity of bilinear maps", *Journal of the American Mathematical Society* 1 (1988), 413–432.
 - J. M. Landsberg, *Tensors: Geometry and Applications* (American Mathematical Society, 2012).
+- [Biquaternion Asymptotic Tensor Rank and the Asymptotic Spectrum](biquaternion-asymptotic-tensor-rank-and-the-asymptotic-spectrum.html). The lift to tensor powers of the biquaternion algebra; rank and spectral points are not entanglement entropies.

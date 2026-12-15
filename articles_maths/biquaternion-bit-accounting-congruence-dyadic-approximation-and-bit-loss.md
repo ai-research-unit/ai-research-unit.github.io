@@ -47,7 +47,7 @@ The congruence is in the quaternion coordinate basis. If a congruence is imposed
 
 Equivalently, the number of residue classes in $\Lambda_0/2^q\Lambda_0$ is
 $$
-2^{2q}\,^4=2^{8q}.
+(2^{2q})^4=2^{8q}.
 $$
 
 ## Packing and Rounding

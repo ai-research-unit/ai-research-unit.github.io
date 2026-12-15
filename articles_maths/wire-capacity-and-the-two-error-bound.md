@@ -9,7 +9,7 @@ A tensor placed at points of a Euclidean plane can copy a shared index between t
 Let $S\subset\mathbb R^2$ be a nonempty finite set of points. For a nonempty $I\subseteq S$ and $d\ge1$ the shared index is
 
 $$
-D_I(d)=\sum_{\jmath=1}^d\bigotimes_{x\in I}e_\jmath ,
+D_I(d)=\sum_{\jmath=1}^d\bigotimes_{x\in I}e_{\jmath} ,
 $$
 
 with factor $1$ at points outside $I$. Its geometric cost is $w(D_I(d))=\Delta(I)\log_2d$, and for a product $Y$ of shared indices the cost is additive, $w(Y)=\sum_\kappa\Delta(I_\kappa)\log_2d_\kappa$.
@@ -54,7 +54,7 @@ where $P_k$ is the supremum over the $k$-flat, $K_A=\max\{0,P_k(A)-w(Y)\}$ for $
 ## Proof architecture
 
 1. **Ordinary spectral functionals and cuts.** The Gaussian cut integral computes the half-perimeter on products of shared indices. It is not multiplicative on sums; the proof passes to spectral points and takes the pointwise supremum over spectral functionals that are additive on direct sums, which gives the sum rule
-   $$P(\sum_{\jmath}V_\jmath)\le\Delta(S)\log_2(\sum_{\jmath}2^{P(V_\jmath)/\Delta(S)})\le\max_{\jmath}P(V_\jmath)+\Delta(S)\log_2m.$$
+   $$P(\sum_{\jmath}V_{\jmath})\le\Delta(S)\log_2(\sum_{\jmath}2^{P(V_{\jmath})/\Delta(S)})\le\max_{\jmath}P(V_{\jmath})+\Delta(S)\log_2m.$$
 
 2. **Modular comparison.** For tensors with dyadic entries, $X\preceq_MY$ means that for every $\epsilon,c$ and all large $n$, $X^{\otimes n}=P_n+G_n+L_n$ where $P_n$ is a restriction of at most $2^{\epsilon n}$ copies of $Y^{\otimes n}$, $G_n\in2^{cn}\mathbb Z$, and $|L_n|\le2^{-cn}$. Monotonicity of flattening ranks under $\preceq_M$ is proved by a determinant argument modulo two.
 

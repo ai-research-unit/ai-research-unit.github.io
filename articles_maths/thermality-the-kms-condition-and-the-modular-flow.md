@@ -72,3 +72,4 @@ The Gibbs state $\rho_\beta=e^{-\beta H}/Z$ is the normalised exponential of a s
 - Sergiu Stratila, *Modular Theory in Operator Algebras* (Abacus Press, 1981).
 - Masamichi Takesaki, *Theory of Operator Algebras II* (Springer, 2003).
 - Alain Connes, *Noncommutative Geometry* (Academic Press, 1994), for the modular and KMS formalism.
+- [Biquaternion Thermality: KMS States and the Modular Flow](biquaternion-thermality-kms-states-and-the-modular-flow.html). The finite-dimensional lift on the biquaternion algebra and its tensor powers, with natural logarithms.

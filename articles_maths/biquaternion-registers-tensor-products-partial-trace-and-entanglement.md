@@ -184,3 +184,8 @@ The mutual information is therefore twice the entropic entanglement.
 - [The Three Forms on the Square](the-three-forms-on-the-square-of-two-qubits.html). Concurrence and the alternating form.
 - [Biquaternion Information Theory: States, Entropy and Relative Entropy](biquaternion-information-theory-states-entropy-and-relative-entropy.html). Entropy and relative entropy for the reductions.
 - [Biquaternion Entropy Inequalities: Subadditivity, Monogamy and the Cut Bound](biquaternion-entropy-inequalities-subadditivity-monogamy-and-the-cut-bound.html). The inequalities that use the mutual information defined here.
+- [The Informational Sector: Multi-Qubit Composition, Entanglement and Entropy](../articles_physics/the-informational-sector-multi-qubit-composition-entanglement-and-entropy.html). The model reading of the same antilinear obstruction, corner collapse and frozen central involution.
+- [The Bispinor Space Is the Two-Qubit Space: Two Subsystems, Two Values, Two Indices](../articles_physics/the-bispinor-space-is-the-two-qubit-space.html). The two indices of the bispinor read as the two factors.
+- [The Chain Algebra Is the Multi-Qubit Algebra](../articles_physics/the-chain-algebra-is-the-multi-qubit-algebra.html). The site index, blocks and the discrete area-law count.
+- [Atoms Before Qubits: The Single-Occupancy Constraint of the Multi-Qubit Register](../articles_physics/atoms-before-qubits-the-multi-qubit-register.html). The register as a sector of the exterior algebra.
+- [The Modes Are the Factors: A Fermion Field as a Multi-Qubit Register](../articles_physics/the-modes-are-the-factors-of-a-multi-qubit-register.html). A fermion field as a multi-qubit register.

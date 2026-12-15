@@ -220,3 +220,5 @@ $$
 - [The Biquaternion Eigenvalue Decomposition](the-biquaternion-eigenvalue-decomposition.html). The spectral projectors used above.
 - [Gibbs States and the Modular Hamiltonian](gibbs-states-and-the-modular-hamiltonian.html). The same relative entropy in the general Part III setting.
 - [Information Theory: Entropy, Rate and Capacity](information-theory-entropy-rate-and-capacity.html). The general classical lead, in bits.
+- [The Informational Sector: Multi-Qubit Composition, Entanglement and Entropy](../articles_physics/the-informational-sector-multi-qubit-composition-entanglement-and-entropy.html). The physical adaptation: model reading, numerical checks and the status ledger.
+- [Von Neumann Entropy and the Biquaternion Norm](../articles_physics/von-neumann-entropy-and-the-biquaternion-norm.html). The entropy read as a function of the biquaternion norm.

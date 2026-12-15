@@ -6,7 +6,7 @@ The Gibbs state of the preceding article is characterised by an analytic boundar
 
 The convention is the finite-dimensional one of *Thermality: The KMS Condition and the Modular Flow*. The algebra is $\mathbb B\cong M_2(\mathbb C)$ or a tensor power $\mathbb B^{\otimes n}\cong M_{2^n}(\mathbb C)$; the state functional is
 $$
-\omega_\tilde\rho(a)=2\,\mathrm{Sc}(\tilde\rho a),
+\omega_{\tilde\rho}(a)=2\,\mathrm{Sc}(\tilde\rho a),
 $$
 with the normalisation $2\,\mathrm{Sc}(a e_t)=2\,\mathrm{Sc}(a)$; the matrix trace belongs to the named matrix image.
 
@@ -73,33 +73,33 @@ K=-\log\tilde\rho,
 $$
 The **modular flow** of $\tilde\rho$ is the automorphism group
 $$
-\sigma_t^\tilde\rho(a)=e^{itK}a e^{-itK}
+\sigma_t^{\tilde\rho}(a)=e^{itK}a e^{-itK}
  =\tilde\rho^{-it}a\tilde\rho^{it}.
 $$
 
-**Proposition.** The modular flow satisfies the KMS condition at $\beta=1$ for the state $\omega_\tilde\rho(a)=2\,\mathrm{Sc}(\tilde\rho a)$.
+**Proposition.** The modular flow satisfies the KMS condition at $\beta=1$ for the state $\omega_{\tilde\rho}(a)=2\,\mathrm{Sc}(\tilde\rho a)$.
 
 *Proof.* With $\tilde\rho=e^{-K}$, the same computation as the Gibbs theorem at $\beta=1$ gives
 $$
-\omega_\tilde\rho\bigl(a\sigma_t^\tilde\rho(b)\bigr)
+\omega_{\tilde\rho}\bigl(a\sigma_t^{\tilde\rho}(b)\bigr)
  =2\,\mathrm{Sc}\bigl(\tilde\rho a \tilde\rho^{-it}b\tilde\rho^{it}\bigr),
 $$
 and at $t+i$,
 $$
-\sigma_{i}^\tilde\rho(b)=\tilde\rho^{1}b\tilde\rho^{-1}=\tilde\rho b\tilde\rho^{-1}.
+\sigma_{i}^{\tilde\rho}(b)=\tilde\rho^{1}b\tilde\rho^{-1}=\tilde\rho b\tilde\rho^{-1}.
 $$
 Then
 $$
-\omega_\tilde\rho\bigl(a\sigma_i^\tilde\rho(b)\bigr)
+\omega_{\tilde\rho}\bigl(a\sigma_i^{\tilde\rho}(b)\bigr)
  =2\,\mathrm{Sc}(\tilde\rho a\tilde\rho b\tilde\rho^{-1})
  =2\,\mathrm{Sc}(a\tilde\rho b)
  =2\,\mathrm{Sc}(\tilde\rho b a)
- =\omega_\tilde\rho(ba).
+ =\omega_{\tilde\rho}(ba).
 $$
 
 **Rescaling to inverse temperature $\beta$.** The flow
 $$
-\sigma_t^{\tilde\rho,\beta}(a)=\sigma_{\beta t}^\tilde\rho(a)
+\sigma_t^{\tilde\rho,\beta}(a)=\sigma_{\beta t}^{\tilde\rho}(a)
  =\tilde\rho^{-i\beta t}a\tilde\rho^{i\beta t}
 $$
 satisfies the KMS condition at $\beta$. For the Gibbs state $\tilde\rho_\beta=e^{-\beta H}/Z$, the constant $\log Z$ in $K=\beta H+\log Z\,e_t$ is central, so
@@ -179,8 +179,8 @@ Since $p_1/p_0=e^{-\beta\omega}$, the two sides agree. This is the off-diagonal 
 | KMS condition | $F_{a,b}(t+i\beta)=\omega(\sigma_t(b)a)$ | characterizes Gibbs state |
 | Gibbs state | $\tilde\rho_\beta=e^{-\beta H}/Z$ | KMS at $\beta$ |
 | modular Hamiltonian | $K=-\log\tilde\rho$ | $\tilde\rho=e^{-K}$ |
-| modular flow | $\sigma_t^\tilde\rho(a)=\tilde\rho^{-it}a\tilde\rho^{it}$ | KMS at $1$ |
-| rescaled flow | $\sigma_{\beta t}^\tilde\rho$ | KMS at $\beta$ |
+| modular flow | $\sigma_t^{\tilde\rho}(a)=\tilde\rho^{-it}a\tilde\rho^{it}$ | KMS at $1$ |
+| rescaled flow | $\sigma_{\beta t}^{\tilde\rho}$ | KMS at $\beta$ |
 | Euclidean period | $G_{a,b}(\tau+\beta)=G_{a,b}(\tau)$ | thermal circle of circumference $\beta$ |
 
 ## Further Reading
@@ -189,3 +189,5 @@ Since $p_1/p_0=e^{-\beta\omega}$, the two sides agree. This is the off-diagonal 
 - [Biquaternion Temperature as a Period and Thermal Time](biquaternion-temperature-as-a-period-and-thermal-time.html). The period $\beta$ and the Matsubara frequencies.
 - [Thermality: The KMS Condition and the Modular Flow](thermality-the-kms-condition-and-the-modular-flow.html). The general Part III article.
 - [The Tomita Operator and the J-Modular Pair for the Biquaternion Algebra](the-tomita-operator-and-the-j-modular-pair-for-the-biquaternion-algebra.html). The operator origin of the modular flow.
+- [Thermal Time and the Modular Flow in the Biquaternion Framework](../articles_physics/thermal-time-and-the-modular-flow-in-the-biquaternion-framework.html). The physical adaptation of the modular flow.
+- [The Modular Hamiltonian in Biquaternionic Form](../articles_physics/the-modular-hamiltonian-in-biquaternionic-form.html). The modular Hamiltonian in its physical setting.

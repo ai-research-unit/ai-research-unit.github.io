@@ -67,3 +67,4 @@ The parameter $\beta$ is the period of the circle $\mathbb R/\beta\mathbb Z$, wi
 - Masamichi Takesaki, *Theory of Operator Algebras II* (Springer, 2003).
 - Sergiu Stratila, *Modular Theory in Operator Algebras* (Abacus Press, 1981).
 - Alain Connes, *Noncommutative Geometry* (Academic Press, 1994).
+- [Biquaternion Temperature as a Period and Thermal Time](biquaternion-temperature-as-a-period-and-thermal-time.html). The lift to the finite-dimensional biquaternion modular flow, where the period parameter is the inverse temperature.

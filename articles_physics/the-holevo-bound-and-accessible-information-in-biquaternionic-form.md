@@ -129,13 +129,13 @@ This identity is the conceptual core: **the Holevo quantity is the mutual inform
 
 ### Bounds
 
-Because the register entropy is at most $\log|\mathcal{X}|$ and the quantum entropy at most $\log\dim_{\mathbb{C}}S = \log 2$, the Holevo quantity obeys
+Because the register entropy is at most $\log|\mathcal{X}|$ and the quantum entropy at most $\log\dim_{\mathbb{C}}S = \ln 2$, the Holevo quantity obeys
 
 $$
-\boxed{\;0 \;\leq\; \xi \;\leq\; \min\bigl\{H(X),\ \log 2\bigr\}\;}.
+\boxed{\;0 \;\leq\; \xi \;\leq\; \min\bigl\{H(X),\ \ln 2\bigr\}\;}.
 $$
 
-The lower bound is attained when the average state equals a pure state, so that the ensemble is trivial; the upper bound $\log2$ is the qubit's one-bit ceiling and is attained by an ensemble of two orthogonal pure states with equal weights, as the examples below show. The bound $\xi\leq H(X)$ is the statement that the source index's own entropy limits the information carried, and it is an instance of $I(X:Q)\leq H(X)$.
+The lower bound is attained when the average state equals a pure state, so that the ensemble is trivial; the upper bound $\ln2$ is the qubit's one-bit ceiling and is attained by an ensemble of two orthogonal pure states with equal weights, as the examples below show. The bound $\xi\leq H(X)$ is the statement that the source index's own entropy limits the information carried, and it is an instance of $I(X:Q)\leq H(X)$.
 
 ## The Holevo Bound
 
@@ -202,10 +202,10 @@ $$
 The average state is $\tilde{Ϛ}_{\Psi}^{\natural} = \tfrac12 e_t$, with Bloch vector $\bar{\vec s_{\Psi}} = 0$ and biquaternion norm $\tfrac14 e_t$, so
 
 $$
-\xi = S(\tfrac12 e_t) = \log 2 .
+\xi = S(\tfrac12 e_t) = \ln 2 .
 $$
 
-The projective measurement in the basis $\{\tilde\Pi_{\mathrm{id},\pm}(\vec u_z)\}$ gives $p(y|x) = \delta_{xy}$, a noiseless channel, so $I(X:Y) = \log 2 = H(X)$. The bound is saturated: $I_{\mathrm{acc}} = \xi = \log2$. This is the maximal value for a qubit, and it is attained exactly when the ensemble is an orthogonal decomposition with weights equal to the probabilities of a projective measurement.
+The projective measurement in the basis $\{\tilde\Pi_{\mathrm{id},\pm}(\vec u_z)\}$ gives $p(y|x) = \delta_{xy}$, a noiseless channel, so $I(X:Y) = \ln 2 = H(X)$. The bound is saturated: $I_{\mathrm{acc}} = \xi = \ln2$. This is the maximal value for a qubit, and it is attained exactly when the ensemble is an orthogonal decomposition with weights equal to the probabilities of a projective measurement.
 
 ### Two non-orthogonal pure states
 
@@ -224,12 +224,12 @@ $$
 The accessible information of this ensemble is known: for two pure states with equal priors the optimal measurement is the square-root measurement, which here coincides in value with the Helstrom minimum-error measurement, and it gives
 
 $$
-I_{\mathrm{acc}} = \log 2 - h\!\left(\frac{1-\sqrt{1-c^2}}{2}\right) .
+I_{\mathrm{acc}} = \ln 2 - h\!\left(\frac{1-\sqrt{1-c^2}}{2}\right) .
 $$
 
-The bound is not saturated for $0<c<1$. The following values were obtained by explicit computation of the two expressions; they use the natural logarithm, so the ceiling is $\log 2 = 0.693147$.
+The bound is not saturated for $0<c<1$. The following values were obtained by explicit computation of the two expressions; they use the natural logarithm, so the ceiling is $\ln 2 = 0.693147$.
 
-| $c$ | $\xi = h\!\left(\frac{1+c}{2}\right)$ | $I_{\mathrm{acc}} = \log2 - h\!\left(\frac{1-\sqrt{1-c^2}}{2}\right)$ |
+| $c$ | $\xi = h\!\left(\frac{1+c}{2}\right)$ | $I_{\mathrm{acc}} = \ln2 - h\!\left(\frac{1-\sqrt{1-c^2}}{2}\right)$ |
 |---|---|---|
 | $0.0$ | $0.693147$ | $0.693147$ |
 | $0.3$ | $0.647447$ | $0.583538$ |
@@ -246,13 +246,13 @@ $$
 \tilde{Ϛ}_{\Psi,\pm} = \tfrac12\bigl(e_t \pm i\,r\,\vec u_z\bigr), \qquad p_\pm = \tfrac12 .
 $$
 
-The average is $\tfrac12 e_t$, so $S(\tilde{Ϛ}_{\Psi}^{\natural}) = \log2$, while each state has entropy $h\!\left(\tfrac{1+r}{2}\right)$. Hence
+The average is $\tfrac12 e_t$, so $S(\tilde{Ϛ}_{\Psi}^{\natural}) = \ln2$, while each state has entropy $h\!\left(\tfrac{1+r}{2}\right)$. Hence
 
 $$
-\xi = \log 2 - h\!\left(\frac{1+r}{2}\right),
+\xi = \ln 2 - h\!\left(\frac{1+r}{2}\right),
 $$
 
-which is smaller than $\log2$ for $r<1$, rises to the saturated value $\log2$ at $r=1$, where the members are pure and orthogonal, and vanishes at $r=0$, where both members are maximally mixed and the ensemble carries no information about the index at all. This shows the two contributions to $\xi$ explicitly: the biquaternion norm of the average state supplies the first term, and the biquaternion norms of the members supply the subtracted second term.
+which is smaller than $\ln2$ for $r<1$, rises to the saturated value $\ln2$ at $r=1$, where the members are pure and orthogonal, and vanishes at $r=0$, where both members are maximally mixed and the ensemble carries no information about the index at all. This shows the two contributions to $\xi$ explicitly: the biquaternion norm of the average state supplies the first term, and the biquaternion norms of the members supply the subtracted second term.
 
 ## What Is Algebraic and What Is Standard
 
@@ -261,7 +261,7 @@ which is smaller than $\log2$ for $r<1$, rises to the saturated value $\log2$ at
 - The ensemble and the measurement are both families of positive elements of $\mathbb{B}_{\Psi}$, paired by the pairing formula; the outcome probabilities are the Born rule.
 - The average state is an element of $\mathbb{B}_{\Psi}$, and for a qubit its entropy is a function of its biquaternion norm, so the Holevo quantity of a pure-state ensemble is a biquaternion-norm function.
 - The Holevo quantity is the quantum mutual information of the classical-quantum state, $I(X:Q)=\xi$; the measurement is a channel onto a commutative subalgebra, and the bound is data processing.
-- The maximal Holevo quantity of a qubit is $\log2$, attained by an orthogonal pure-state ensemble of maximal entropy average.
+- The maximal Holevo quantity of a qubit is $\ln2$, attained by an orthogonal pure-state ensemble of maximal entropy average.
 
 **Standard, and imported.**
 
@@ -293,10 +293,10 @@ $$
 non-negative by concavity, equal to the quantum mutual information $I(X:Q)$ of the classical-quantum state, and equal for a pure-state ensemble to the entropy of the average state, which for a qubit is the biquaternion-norm function $H(\langle\tilde{Ϛ}_{\Psi}^{\natural}\rangle_{\natural})$. The **Holevo bound** is
 
 $$
-I_{\mathrm{acc}}(\mathcal{E}) \;\leq\; \xi(\mathcal{E}) \;\leq\; \log 2 ,
+I_{\mathrm{acc}}(\mathcal{E}) \;\leq\; \xi(\mathcal{E}) \;\leq\; \ln 2 ,
 $$
 
-its proof being the data-processing inequality applied to the measurement channel. The bound is saturated by an orthogonal pure-state ensemble, where $\xi = I_{\mathrm{acc}} = \log2$; for two non-orthogonal pure states with overlap $c$ it is not saturated, with $\xi = h\!\left(\tfrac{1+c}{2}\right)$ and $I_{\mathrm{acc}} = \log2 - h\!\left(\tfrac{1-\sqrt{1-c^2}}{2}\right)$. The framework locates the ensemble, the measurement, and the bound in the algebra of $\mathbb{B}_{\Psi}$; the numerical content is the standard quantum information theory.
+its proof being the data-processing inequality applied to the measurement channel. The bound is saturated by an orthogonal pure-state ensemble, where $\xi = I_{\mathrm{acc}} = \ln2$; for two non-orthogonal pure states with overlap $c$ it is not saturated, with $\xi = h\!\left(\tfrac{1+c}{2}\right)$ and $I_{\mathrm{acc}} = \ln2 - h\!\left(\tfrac{1-\sqrt{1-c^2}}{2}\right)$. The framework locates the ensemble, the measurement, and the bound in the algebra of $\mathbb{B}_{\Psi}$; the numerical content is the standard quantum information theory.
 
 ## Summary of Notation
 
@@ -316,7 +316,7 @@ its proof being the data-processing inequality applied to the measurement channe
 | $\langle\tilde{Ϛ}_{\Psi}^{\natural}\rangle_{\natural} = \tfrac14(1-\lvert\bar{\vec s}_{\Psi}\rvert^2)e_t$ | Biquaternion norm of the average state |
 | $\xi = H(\langle\tilde{Ϛ}_{\Psi}^{\natural}\rangle_{\natural})$ (pure ensemble) | Holevo quantity as a biquaternion-norm function |
 | $\rho_{XQ} = \sum_x p_x\,\tilde\Pi_{\mathrm{id},x}\otimes\tilde{Ϛ}_{\Psi,x}$ | Classical-quantum state, $I(X:Q)=\xi$ |
-| $I(X:Y)\leq\xi\leq\log2$ | Holevo bound and qubit ceiling |
+| $I(X:Y)\leq\xi\leq\ln2$ | Holevo bound and qubit ceiling |
 | $c = \lvert\tilde{Ξ}_{0}^{\dagger}\tilde{Ξ}_{1}\lvert$ | Overlap of two pure states |
 | $\langle\tilde{Q}_1,\tilde{Q}_2\rangle_{\natural}$ | the general quaternionic bilinear form, $\mathrm{Sc}(\tilde{Q}_1^{\natural}\tilde{Q}_2)$; on the diagonal $\langle\tilde{Q}_2,\tilde{Q}_2\rangle_{\natural}=\langle\tilde{Q}_2\rangle_{\natural}$ |
 

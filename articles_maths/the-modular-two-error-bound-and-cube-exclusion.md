@@ -43,7 +43,7 @@ In particular, $P_k(Z)\ge w(Y)$ for every integer tensor $Z$ congruent to $Y$ mo
 
 *Proof architecture.* Arrange many copies of the decomposition in a lattice box and contract to the boundary. Terms with many error factors gain precision in proportion to the volume, whereas only a surface layer contributes boundary bits; the entropy term bounds the logarithm of the number of ways to place the corrections, normalised by the number of copies. The geometric quantities $K_L,K_G$ are bounded by the distance sum $\chi$; Corollary 8.4 averages the bound over all tests into one functional, and Corollary 8.5 packs it into the opposite-coordinate frame.
 
-**Corollary 8.5 (opposite-coordinate terminals).** Assume a modular $k$-flat exists and let $E\ge1$, $B\ge0$. Take a product $W$ of $E$ binary wires joining $-e_\jmath$ to $e_\jmath$ for standard basis vectors in $\mathbb R^k$. If a dyadic tensor $Z$ with denominator dividing $2^B$ agrees with $W$ entrywise up to multiples of $2^{4E}$ and absolute errors at most $2^{-4E}$, then for fixed $k$ and $\log_2(B+1)=o(E)$,
+**Corollary 8.5 (opposite-coordinate terminals).** Assume a modular $k$-flat exists and let $E\ge1$, $B\ge0$. Take a product $W$ of $E$ binary wires joining $-e_{\jmath}$ to $e_{\jmath}$ for standard basis vectors in $\mathbb R^k$. If a dyadic tensor $Z$ with denominator dividing $2^B$ agrees with $W$ entrywise up to multiples of $2^{4E}$ and absolute errors at most $2^{-4E}$, then for fixed $k$ and $\log_2(B+1)=o(E)$,
 
 $$
 P_k(Z)\ge2E-O_k\bigl(1+\log_2(1+B/E)\bigr).

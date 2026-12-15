@@ -34,7 +34,7 @@ The same statement holds for vector-valued random variables with $\tau\in\mathbb
 
 ## Sanov's theorem and entropy as a rate
 
-**Theorem (Sanov).** Let $X_\imath$ be i.i.d. with law $Q$ on a finite alphabet, and let $L_n=\frac1n\sum_{\imath=1}^n\delta_{X_\imath}$ be the empirical measure. Then $L_n$ satisfies the large-deviation principle on the simplex of probability vectors with rate function
+**Theorem (Sanov).** Let $X_{\imath}$ be i.i.d. with law $Q$ on a finite alphabet, and let $L_n=\frac1n\sum_{\imath=1}^n\delta_{X_{\imath}}$ be the empirical measure. Then $L_n$ satisfies the large-deviation principle on the simplex of probability vectors with rate function
 
 $$
 I(P)=D(P\|Q)=\sum_a P(a)\log\frac{P(a)}{Q(a)}.
@@ -65,3 +65,4 @@ Cramér's theorem and the Gärtner–Ellis theorem identify the exponential rate
 - Amir Dembo and Ofer Zeitouni, *Large Deviations Techniques and Applications* (Springer, 2nd ed. 1998).
 - S. R. S. Varadhan, *Large Deviations* (Courant Lecture Notes, 2004).
 - Frank den Hollander, *Large Deviations* (Courant Lecture Notes 14, AMS, 2000), for the probabilistic theory.
+- [Biquaternion Large Deviations and the Rate Function](biquaternion-large-deviations-and-the-rate-function.html). The lift to biquaternion states, with the rate function expressed in natural logarithms.

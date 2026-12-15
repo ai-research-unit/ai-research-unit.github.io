@@ -109,3 +109,4 @@ A positive functional on an involutive Banach algebra is self-adjoint, obeys the
 - Gérard J. Murphy, *$\mathrm{C}^*$-Algebras and Operator Theory* (Academic Press, 1990), for the positivity and the order detected by the states.
 - Theodore W. Palmer, *Banach Algebras and the General Theory of ${}^*$-Algebras, Volume II* (Cambridge University Press, 2001), for the positive functionals on an involutive Banach algebra.
 - Masamichi Takesaki, *Theory of Operator Algebras I* (Springer, 1979), for the cyclic representations and the GNS construction.
+- [Biquaternion Information Theory: States, Entropy and Relative Entropy](biquaternion-information-theory-states-entropy-and-relative-entropy.html). The state cone and positive functionals on the Hermitian slice of the biquaternion algebra.

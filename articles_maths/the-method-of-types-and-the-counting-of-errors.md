@@ -6,7 +6,7 @@ The method of types replaces a sum over exponentially many sequences by a sum ov
 
 ## Types and type classes
 
-**Definition.** Let $\mathcal X$ be finite and let $x^n=(x_1,\dots,x_n)\in\mathcal X^n$. Its **type** is the empirical probability vector $P_{x^n}(a)=\frac1n\#\{\imath:x_\imath=a\}$. The **type class** $T(P)$ is the set of all $x^n$ with type $P$. A type $P$ is **$n$-rational** if $nP(a)\in\mathbb Z$ for every $a$.
+**Definition.** Let $\mathcal X$ be finite and let $x^n=(x_1,\dots,x_n)\in\mathcal X^n$. Its **type** is the empirical probability vector $P_{x^n}(a)=\frac1n\#\{\imath:x_{\imath}=a\}$. The **type class** $T(P)$ is the set of all $x^n$ with type $P$. A type $P$ is **$n$-rational** if $nP(a)\in\mathbb Z$ for every $a$.
 
 **Proposition (size of a type class).** If $P$ is $n$-rational then
 
@@ -80,3 +80,4 @@ A type class of empirical distribution $P$ has size $2^{nH(P)}$ up to a polynomi
 - Imre Csiszár and János Körner, *Information Theory: Coding Theorems for Discrete Memoryless Systems* (Academic Press, 1981), chapter on the method of types.
 - Thomas M. Cover and Joy A. Thomas, *Elements of Information Theory* (Wiley, 2nd ed. 2006).
 - Neri Merhav, "The method of types", *IEEE Transactions on Information Theory* 44 (1998), 2471–2489.
+- [Biquaternion Method of Types and the Counting of Errors](biquaternion-method-of-types-and-the-counting-of-errors.html). The lift to the diagonal Peirce specialization of finite biquaternion registers.

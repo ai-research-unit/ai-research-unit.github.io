@@ -108,3 +108,4 @@ Shannon entropy $H(X)=-\sum p\log_2p$ measures the bits of a finite random varia
 - Thomas M. Cover and Joy A. Thomas, *Elements of Information Theory* (Wiley, 2nd ed. 2006).
 - Imre Csiszár and János Körner, *Information Theory: Coding Theorems for Discrete Memoryless Systems* (Academic Press, 1981).
 - David J. C. MacKay, *Information Theory, Inference, and Learning Algorithms* (Cambridge University Press, 2003).
+- [Biquaternion Information Theory: States, Entropy and Relative Entropy](biquaternion-information-theory-states-entropy-and-relative-entropy.html). The biquaternion lift of the classical Shannon specialization only; the quantum von Neumann and relative-entropy parts have no Part III Information Theory upstream.

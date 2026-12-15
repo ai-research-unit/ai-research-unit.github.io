@@ -69,7 +69,7 @@ in agreement with the twisted periodicity. The exponential $e^{\tau\omega}$ is t
 
 **Definition.** Let $\tilde\rho$ be a faithful biquaternion state with modular Hamiltonian $K=-\log\tilde\rho$. The **modular time** parameter $s\in\mathbb R$ is the parameter of
 $$
-\sigma_s^\tilde\rho(a)=e^{isK}ae^{-isK}.
+\sigma_s^{\tilde\rho}(a)=e^{isK}ae^{-isK}.
 $$
 The modular flow satisfies the KMS condition at parameter $1$. For a Gibbs state at inverse temperature $\beta$, the modular Hamiltonian is
 $$
@@ -88,9 +88,9 @@ t=\beta s,
 $$
 Thus thermal time is the modular flow of the Gibbs state, with the dimensionless modular parameter rescaled by $\beta$.
 
-**Proposition (analytic width).** The flow $\alpha_t$ satisfies the KMS condition at $\beta$: its analytic continuation has strip width $\beta$ in the imaginary time direction. The modular flow $\sigma_s^\tilde\rho$ has strip width $1$ in $s$; the rescaling $t=\beta s$ multiplies the width by $\beta$.
+**Proposition (analytic width).** The flow $\alpha_t$ satisfies the KMS condition at $\beta$: its analytic continuation has strip width $\beta$ in the imaginary time direction. The modular flow $\sigma_s^{\tilde\rho}$ has strip width $1$ in $s$; the rescaling $t=\beta s$ multiplies the width by $\beta$.
 
-*Proof.* The rescaling of the strip is immediate from $\operatorname{Im}t=\beta\operatorname{Im}s$. The KMS property of $\sigma_s^\tilde\rho$ at parameter $1$ was proved in *Biquaternion Thermality*; applying $s=t/\beta$ transports it to parameter $\beta$.
+*Proof.* The rescaling of the strip is immediate from $\operatorname{Im}t=\beta\operatorname{Im}s$. The KMS property of $\sigma_s^{\tilde\rho}$ at parameter $1$ was proved in *Biquaternion Thermality*; applying $s=t/\beta$ transports it to parameter $\beta$.
 
 **The maximally mixed case.** If $\tilde\rho=e_t/2$, then $K=-\log(e_t/2)=(\ln2)e_t$, which is central. The modular flow is trivial:
 $$
@@ -124,7 +124,7 @@ This is the infinite-temperature limit $\beta\to0$: the Hamiltonian contribution
 | Euclidean correlator | $G_{a,b}(\tau)=2\,\mathrm{Sc}(\tilde\rho_\beta a(\tau)b)$ | entire in $\tau$ |
 | twisted periodicity | $G_{a,b}(\tau+\beta)=2\,\mathrm{Sc}(\tilde\rho_\beta b a(\tau))$ | boundary exchange of order |
 | Matsubara frequencies | $2\pi n/\beta$ (bosonic), $(2n+1)\pi/\beta$ (fermionic) | Fourier modes on the thermal circle |
-| modular time | $\sigma_s^\tilde\rho(a)=e^{isK}ae^{-isK}$ | KMS at parameter $1$ |
+| modular time | $\sigma_s^{\tilde\rho}(a)=e^{isK}ae^{-isK}$ | KMS at parameter $1$ |
 | thermal time | $t=\beta s$, $\alpha_t(a)=e^{itH}ae^{-itH}$ | KMS at parameter $\beta$ |
 | maximally mixed state | $K=(\ln2)e_t$ | trivial modular flow |
 
@@ -134,3 +134,4 @@ This is the infinite-temperature limit $\beta\to0$: the Hamiltonian contribution
 - [Biquaternion Gibbs States and the Modular Hamiltonian](biquaternion-gibbs-states-and-the-modular-hamiltonian.html). Gibbs states and the variational principle.
 - [Temperature as a Period and Thermal Time](temperature-as-a-period-and-thermal-time.html). The general Part III treatment.
 - [The Tomita Operator and the J-Modular Pair for the Biquaternion Algebra](the-tomita-operator-and-the-j-modular-pair-for-the-biquaternion-algebra.html). The operator-algebraic modular pair.
+- [Thermal Time and the Modular Flow in the Biquaternion Framework](../articles_physics/thermal-time-and-the-modular-flow-in-the-biquaternion-framework.html). The physical adaptation of temperature as a period.

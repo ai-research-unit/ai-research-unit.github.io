@@ -8,7 +8,7 @@
 Landauer's principle is the exchange rate between information and thermodynamics: the erasure of one bit of information requires the dissipation of at least
 
 $$
-\boxed{\;Q_{\min} = T\log 2\;}
+\boxed{\;Q_{\min} = T\ln 2\;}
 $$
 
 of heat into an environment at temperature $T$. It is the bridge between the informational and the material descriptions of a physical process. It is also the reason the two descriptions cannot be kept apart: a memory is a physical system, its logical states are physical states, and the reset of those states has a thermodynamic price.
@@ -19,9 +19,9 @@ $$
 \mathcal{S}(\tilde{Ϛ}_{\Psi}) = -2\,\mathrm{Sc}\!\left(\tilde{Ϛ}_{\Psi}\log\tilde{Ϛ}_{\Psi}\right) = h(|\vec s_{\Psi}|),
 $$
 
-which is a function of the sector's biquaternion norm. Erasure is the reset of a state to a fixed pointer value; it is a completely positive trace-preserving map of **rank two** in the algebra, and it lowers $\mathcal{S}$ by exactly $\log 2$ for a full bit. The second law, applied to the memory together with its environment, then forces the environment's entropy upward by the same amount, and the heat that carries that entropy is the material cost. The exchange rate is the temperature $T$, and the price is $T\log 2$ per bit.
+which is a function of the sector's biquaternion norm. Erasure is the reset of a state to a fixed pointer value; it is a completely positive trace-preserving map of **rank two** in the algebra, and it lowers $\mathcal{S}$ by exactly $\ln 2$ for a full bit. The second law, applied to the memory together with its environment, then forces the environment's entropy upward by the same amount, and the heat that carries that entropy is the material cost. The exchange rate is the temperature $T$, and the price is $T\ln 2$ per bit.
 
-The biquaternion content of the article is structural. The two ledgers of the exchange are the biquaternion norms of the two sectors, and the two biquaternion norms are exchanged by the central factor $i$: for every element, $\langle i\tilde{Q}\rangle_{\natural} = -\langle\tilde{Q}\rangle_{\natural}$, so multiplication by $i$ maps the material sector to the informational sector and reverses the sign of the quadratic form. The material ledger and the informational ledger are thus mirror images under the algebra's imaginary unit, and the temperature is the thermodynamic rate at which one is converted into the other. What the framework does **not** supply is the numerical rate itself: $T\log 2$ is a theorem of thermodynamics and statistical mechanics, transcribed here as standard, and the framework's role is to exhibit the two sectors, their entropies, and the exchange of their quadratic forms.
+The biquaternion content of the article is structural. The two ledgers of the exchange are the biquaternion norms of the two sectors, and the two biquaternion norms are exchanged by the central factor $i$: for every element, $\langle i\tilde{Q}\rangle_{\natural} = -\langle\tilde{Q}\rangle_{\natural}$, so multiplication by $i$ maps the material sector to the informational sector and reverses the sign of the quadratic form. The material ledger and the informational ledger are thus mirror images under the algebra's imaginary unit, and the temperature is the thermodynamic rate at which one is converted into the other. What the framework does **not** supply is the numerical rate itself: $T\ln 2$ is a theorem of thermodynamics and statistical mechanics, transcribed here as standard, and the framework's role is to exhibit the two sectors, their entropies, and the exchange of their quadratic forms.
 
 The treatment is classical. The memory is a classical bit: a state diagonal in a pointer basis, with no coherences, and its entropy is the Shannon entropy of its pointer distribution. The erasure map is the classical reset. Nothing quantum is used, and the standard results of quantum thermodynamics — the entropy of a thermal state, the free-energy balance of a quantum channel — are not developed; where they are cited, they are cited as the standard context.
 
@@ -34,29 +34,29 @@ The conventions are those of the companion articles. The algebra is $\mathbb{B} 
 Let a memory have two distinguishable logical states, and let it be in thermal contact with an environment at temperature $T$. If the memory is **erased** — reset to a single standard logical state, whatever its prior logical state — then the heat delivered to the environment satisfies
 
 $$
-Q \ge T\log 2 .
+Q \ge T\ln 2 .
 $$
 
-The bound is tight: it is approached by a quasistatic erasure, and the deficit $Q - T\log2$ is the entropy produced by the irreversibility of the protocol. The statement is the modern form of the observation of Landauer, made quantitative by Bennett, and placed on an axiomatic footing more recently; the references are standard.
+The bound is tight: it is approached by a quasistatic erasure, and the deficit $Q - T\ln2$ is the entropy produced by the irreversibility of the protocol. The statement is the modern form of the observation of Landauer, made quantitative by Bennett, and placed on an axiomatic footing more recently; the references are standard.
 
 ### The Standard Derivation
 
-The derivation uses only the second law. Before erasure the memory is maximally ignorant of its bit, so its entropy is $\log 2$ in nats; after erasure the bit is known, so the entropy is zero. The information lost by the memory is
+The derivation uses only the second law. Before erasure the memory is maximally ignorant of its bit, so its entropy is $\ln 2$ in nats; after erasure the bit is known, so the entropy is zero. The information lost by the memory is
 
 $$
-\delta S_{\mathrm{info}} = -\log 2 .
+\delta S_{\mathrm{info}} = -\ln 2 .
 $$
 
 The memory and the environment together form a closed system, whose entropy cannot decrease:
 
 $$
-\delta S_{\mathrm{info}} + \delta S_{\mathrm{env}} \ge 0 \qquad\Longrightarrow\qquad \delta S_{\mathrm{env}} \ge \log 2 .
+\delta S_{\mathrm{info}} + \delta S_{\mathrm{env}} \ge 0 \qquad\Longrightarrow\qquad \delta S_{\mathrm{env}} \ge \ln 2 .
 $$
 
 If the environment is a heat bath at temperature $T$ and the process is reversible for the bath itself, then the heat delivered to it is $Q = T\,\delta S_{\mathrm{th},env}$ with $\delta S_{\mathrm{th},env} = \delta S_{\mathrm{env}}$ — the material and the thermodynamic entropy are the same number — so
 
 $$
-Q \ge T\log 2 .
+Q \ge T\ln 2 .
 $$
 
 The argument isolates the three elements that any model must supply: the initial entropy of the memory, the entropy of the erased state, and a thermal environment whose entropy is tied to the heat it receives. The framework supplies the first two from the algebra; the environment is standard thermodynamics.
@@ -81,7 +81,7 @@ $$
 \mathcal{S}(\tilde{Ϛ}_{\Psi}) = -2\,\mathrm{Sc}\!\left(\tilde{Ϛ}_{\Psi}\log\tilde{Ϛ}_{\Psi}\right) = -p_+\log p_+ - p_-\log p_- = h(|p_+ - p_-|).
 $$
 
-The state is genuinely **classical**: it is a mixture of two orthogonal idempotents with no coherence between them, so its information content is the Shannon entropy of its pointer distribution and nothing else. The maximally ignorant bit has $p_\pm = \tfrac{1}{2}$, $\vec s_{\Psi} = 0$, and $\mathcal{S} = \log 2$; a definite bit has $|p_+ - p_-| = 1$, $\vec s_{\Psi}$ on the sphere, and $\mathcal{S} = 0$.
+The state is genuinely **classical**: it is a mixture of two orthogonal idempotents with no coherence between them, so its information content is the Shannon entropy of its pointer distribution and nothing else. The maximally ignorant bit has $p_\pm = \tfrac{1}{2}$, $\vec s_{\Psi} = 0$, and $\mathcal{S} = \ln 2$; a definite bit has $|p_+ - p_-| = 1$, $\vec s_{\Psi}$ on the sphere, and $\mathcal{S} = 0$.
 
 ### The Material Ledger
 
@@ -118,7 +118,7 @@ $$
 
 That is, multiplication by $i$ maps $\mathbb{B}_{\Phi}$ to $\mathbb{B}_{\Psi}$ and reverses the sign of the biquaternion norm. The energy-momentum vector of a material body, whose biquaternion norm is non-positive, is carried by $i$ to an element of the informational sector whose biquaternion norm is non-negative — the same sign convention that makes the state space of $\mathbb{B}_{\Psi}$ the future cone of $\langle\cdot\rangle_{\natural}$. The two ledgers of the exchange are mirror images under the algebra's imaginary unit.
 
-This is a structural statement and it should not be over-read. The factor $i$ exchanges the sectors and their quadratic forms; it does not by itself produce the conversion factor $T$, and it does not produce the value $\log 2$ per bit. Those are thermodynamic facts about the memory and its environment, and the framework expresses them rather than deriving them. What the factor $i$ does supply is the reason the exchange is natural in this algebra: the quantity that carries the entropy and the quantity that carries the heat are the two real forms of the same complexified object.
+This is a structural statement and it should not be over-read. The factor $i$ exchanges the sectors and their quadratic forms; it does not by itself produce the conversion factor $T$, and it does not produce the value $\ln 2$ per bit. Those are thermodynamic facts about the memory and its environment, and the framework expresses them rather than deriving them. What the factor $i$ does supply is the reason the exchange is natural in this algebra: the quantity that carries the entropy and the quantity that carries the heat are the two real forms of the same complexified object.
 
 ## Erasure in Biquaternionic Form
 
@@ -163,10 +163,10 @@ because the erased state is pure, hence a zero divisor, hence of zero entropy. E
 **A full bit.** For the maximally ignorant pointer state, $p_\pm = \tfrac{1}{2}$,
 
 $$
-\delta\mathcal{S} = -\log 2 = -0.6931471806 ,
+\delta\mathcal{S} = -\ln 2 = -0.6931471806 ,
 $$
 
-using $h(0) = \log 2$.
+using $h(0) = \ln 2$.
 
 **A biased bit.** For a classical bit with $|\vec s_{\Psi}| = |p_+ - p_-| \ne 0$, the removal is $\delta\mathcal{S} = -h(|\vec s_{\Psi}|)$, less than a full bit.
 
@@ -192,19 +192,19 @@ $$
 \delta\mathcal{S}_{\mathrm{info}} + \delta\mathcal{S}_{\mathrm{env}} \ge 0 ,
 $$
 
-both entropies measured in nats. For erasure of a full bit, $\delta\mathcal{S}_{\mathrm{info}} = -\log 2$, so
+both entropies measured in nats. For erasure of a full bit, $\delta\mathcal{S}_{\mathrm{info}} = -\ln 2$, so
 
 $$
-\delta\mathcal{S}_{\mathrm{env}} \ge \log 2 .
+\delta\mathcal{S}_{\mathrm{env}} \ge \ln 2 .
 $$
 
 Using the Clausius relation $\delta S_{\mathrm{th},env} = Q/T$, the two entropies being the same number, gives the heat delivered to the bath,
 
 $$
-Q = T\,\delta\mathcal{S}_{\mathrm{env}} \ge T\log 2 ,
+Q = T\,\delta\mathcal{S}_{\mathrm{env}} \ge T\ln 2 ,
 $$
 
-which is Landauer's principle. The **exchange rate** is therefore $T$ per nat of erased information, or $T\log 2$ per bit; the heat is the material ledger's entry corresponding to the informational ledger's debit.
+which is Landauer's principle. The **exchange rate** is therefore $T$ per nat of erased information, or $T\ln 2$ per bit; the heat is the material ledger's entry corresponding to the informational ledger's debit.
 
 For a general state the same argument gives
 
@@ -212,25 +212,25 @@ $$
 \boxed{\;Q \ge T\,\mathcal{S}(\tilde{Ϛ}_{\Psi})\;},
 $$
 
-so the cost is the entropy functional of the erased state, read in units of $T$. The material cost is thus controlled by the biquaternion norm that controls the entropy: a state near the null cone is cheap to erase, and the maximally mixed state is the most expensive, at $T\log 2$.
+so the cost is the entropy functional of the erased state, read in units of $T$. The material cost is thus controlled by the biquaternion norm that controls the entropy: a state near the null cone is cheap to erase, and the maximally mixed state is the most expensive, at $T\ln 2$.
 
 ### A Worked Model
 
 The standard model makes the exchange explicit. Take a single particle in a box of volume $V$, and let the memory record which half of the box it occupies. Erasure resets the record to one half; the implementation is an isothermal compression of the particle from volume $V$ to volume $V/2$ in contact with a bath at temperature $T$. The work done on the gas is
 
 $$
-W = -\int_{V}^{V/2} P\,dV = -T\int_V^{V/2}\frac{dV}{V} = T\log 2 ,
+W = -\int_{V}^{V/2} P\,dV = -T\int_V^{V/2}\frac{dV}{V} = T\ln 2 ,
 $$
 
 using the ideal-gas equation of state $P = T/V$ for a single particle and the isothermal condition. Since the internal energy of an ideal gas at fixed temperature is unchanged, the work is delivered to the bath as heat,
 
 $$
-Q = W = T\log 2 ,
+Q = W = T\ln 2 ,
 $$
 
-and the entropy of the gas falls by $\log 2$ while that of the bath rises by $\log 2$. The ledger balances exactly. The integral was checked numerically: $T\log 2 = 0.6931471806$ and the isothermal work is the same.
+and the entropy of the gas falls by $\ln 2$ while that of the bath rises by $\ln 2$. The ledger balances exactly. The integral was checked numerically: $T\ln 2 = 0.6931471806$ and the isothermal work is the same.
 
-The exactness is special to the **degenerate** memory, and the qualification matters. The two states of the box are degenerate, so the free-energy cost of the compression is exactly $\delta F = T\log 2$. Give the two logical states an energy separation $\epsilon$ and start the memory in maximal ignorance, and the free-energy argument shows that the *work* falls to $T\log 2 - \epsilon/2$ — the second term being the energy the memory releases as it settles into its lower state — while the *heat* delivered to the bath is unchanged at $T\log 2$. If the memory is instead in thermal equilibrium at temperature $T$, its entropy is no longer a full bit, and both quantities fall; the minimum **work** is then the free-energy difference, $T\log(1 + \exp(-\beta\epsilon))$, while the **heat** is $T$ times the smaller entropy, $T\left(\log(1 + \exp(-\beta\epsilon)) + \beta\epsilon\,\exp(-\beta\epsilon)/(1 + \exp(-\beta\epsilon))\right)$. The two coincide only in the degenerate limit, where both return $T\log2$ as $\epsilon\to0$. The universal statement, and the one the framework's ledger expresses, is that the cost is $T$ per nat of entropy erased; the number of nats is the memory's own entropy, and a gap reduces it. The ideal-gas compression is used above because it is the degenerate case in which the work and the heat coincide, and it exposes the mechanical work directly.
+The exactness is special to the **degenerate** memory, and the qualification matters. The two states of the box are degenerate, so the free-energy cost of the compression is exactly $\delta F = T\ln 2$. Give the two logical states an energy separation $\epsilon$ and start the memory in maximal ignorance, and the free-energy argument shows that the *work* falls to $T\ln 2 - \epsilon/2$ — the second term being the energy the memory releases as it settles into its lower state — while the *heat* delivered to the bath is unchanged at $T\ln 2$. If the memory is instead in thermal equilibrium at temperature $T$, its entropy is no longer a full bit, and both quantities fall; the minimum **work** is then the free-energy difference, $T\log(1 + \exp(-\beta\epsilon))$, while the **heat** is $T$ times the smaller entropy, $T\left(\log(1 + \exp(-\beta\epsilon)) + \beta\epsilon\,\exp(-\beta\epsilon)/(1 + \exp(-\beta\epsilon))\right)$. The two coincide only in the degenerate limit, where both return $T\ln2$ as $\epsilon\to0$. The universal statement, and the one the framework's ledger expresses, is that the cost is $T$ per nat of entropy erased; the number of nats is the memory's own entropy, and a gap reduces it. The ideal-gas compression is used above because it is the degenerate case in which the work and the heat coincide, and it exposes the mechanical work directly.
 
 The model also shows what the framework's sectors are doing. The gas and the bath are material, carrying energy in $\mathbb{B}_{\Phi}$; the record is informational, carrying its entropy in $\mathbb{B}_{\Psi}$; and the compression converts the informational debit into a material credit at the rate $T$.
 
@@ -250,11 +250,11 @@ It is worth stating what is not claimed. The framework does not derive the Landa
 
 ## What Is Derived and What Is Imported
 
-**Derived from the algebra.** The representation of a classical bit as a diagonal state $\tilde{Ϛ}_{\Psi} = p_+\tilde\Pi_{\mathrm{id},+} + p_-\tilde\Pi_{\mathrm{id},-}$ and the identification of its entropy with the Shannon entropy of the pointer distribution; the erasure map, its idempotent and non-unital character, and its minimal Kraus rank two, with the completeness and reset identities checked in the $2\times2$ representation; the entropy debit $\delta\mathcal{S} = -\mathcal{S}(\tilde{Ϛ}_{\Psi})$ and its contrast with the monotonicity of a unital coarse-graining; the value $-\log 2$ for a full bit and the superposition value $-0.4164955307$ for the interior state $\tfrac{1}{2}(\tilde\Pi_{\mathrm{id},+}(\vec e_x)+\tilde\Pi_{\mathrm{id},+}(\vec e_y))$; the energy-carrying role of the material sector; and the sector exchange $\langle i\tilde{Q}\rangle_{\natural} = -\langle\tilde{Q}\rangle_{\natural}$.
+**Derived from the algebra.** The representation of a classical bit as a diagonal state $\tilde{Ϛ}_{\Psi} = p_+\tilde\Pi_{\mathrm{id},+} + p_-\tilde\Pi_{\mathrm{id},-}$ and the identification of its entropy with the Shannon entropy of the pointer distribution; the erasure map, its idempotent and non-unital character, and its minimal Kraus rank two, with the completeness and reset identities checked in the $2\times2$ representation; the entropy debit $\delta\mathcal{S} = -\mathcal{S}(\tilde{Ϛ}_{\Psi})$ and its contrast with the monotonicity of a unital coarse-graining; the value $-\ln 2$ for a full bit and the superposition value $-0.4164955307$ for the interior state $\tfrac{1}{2}(\tilde\Pi_{\mathrm{id},+}(\vec e_x)+\tilde\Pi_{\mathrm{id},+}(\vec e_y))$; the energy-carrying role of the material sector; and the sector exchange $\langle i\tilde{Q}\rangle_{\natural} = -\langle\tilde{Q}\rangle_{\natural}$.
 
 **Imported from standard thermodynamics.** Landauer's principle and its derivation from the second law; the tightness of the bound and the refinements for correlated memories; the Clausius relation and the ideal-gas isothermal work; and the ideal-gas equation of state. These are copied from the standard literature.
 
-**Not supplied.** The framework does not produce the value $T\log2$, does not select a physical implementation of erasure, and does not derive the temperature of the environment. It predicts no departure from the standard Landauer accounting; it reorganises that accounting into the two sectors of the algebra.
+**Not supplied.** The framework does not produce the value $T\ln2$, does not select a physical implementation of erasure, and does not derive the temperature of the environment. It predicts no departure from the standard Landauer accounting; it reorganises that accounting into the two sectors of the algebra.
 
 ## Situation in Case of a Particular Spatial Direction
 
@@ -279,13 +279,13 @@ The informational and material sectors of the framework are the two ledgers of L
 **Erasure** is the reset $\tilde{Ϛ}_{\Psi}\mapsto\tilde\Pi_{\mathrm{id},+}(\vec u)$, a rank-two completely positive trace-preserving map and the extreme case of the irreversible class. Its entropy debit is
 
 $$
-\delta\mathcal{S} = -\mathcal{S}(\tilde{Ϛ}_{\Psi}) \qquad (\text{a full bit: } -\log 2),
+\delta\mathcal{S} = -\mathcal{S}(\tilde{Ϛ}_{\Psi}) \qquad (\text{a full bit: } -\ln 2),
 $$
 
 and the second law forces a compensating environment entropy $\delta\mathcal{S}_{\mathrm{env}}\ge\mathcal{S}(\tilde{Ϛ}_{\Psi})$, hence a heat
 
 $$
-\boxed{\;Q \ge T\,\mathcal{S}(\tilde{Ϛ}_{\Psi}) \qquad (\text{a full bit: } T\log 2)\;}.
+\boxed{\;Q \ge T\,\mathcal{S}(\tilde{Ϛ}_{\Psi}) \qquad (\text{a full bit: } T\ln 2)\;}.
 $$
 
 The exchange rate between the sectors is $T$ per nat. The two ledgers are related by the central factor $i$, which exchanges the sectors and reverses the sign of the biquaternion norm, $\langle i\tilde{Q}\rangle_{\natural} = -\langle\tilde{Q}\rangle_{\natural}$.
@@ -307,7 +307,7 @@ Reversible operations — rotor conjugations — preserve the biquaternion norm,
 | $\langle\tilde{Q}\rangle_{\natural} = \langle\tilde{Q},\tilde{Q}\rangle_{\natural} = \tilde{Q}\tilde{Q}^{\natural} = \sum_{\imath} Q_{\imath}^2$ | Biquaternion norm |
 | $\langle i\tilde{Q}\rangle_{\natural} = -\langle\tilde{Q}\rangle_{\natural}$ | Sector exchange of the quadratic form |
 | $\mathcal{S}(\tilde{Ϛ}_{\Psi}) = -2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}\log\tilde{Ϛ}_{\Psi}) = h(\lvert\vec s_{\Psi}\rvert)$ | Entropy functional (nats) |
-| $h(x) = -\tfrac{1+x}{2}\log\tfrac{1+x}{2} - \tfrac{1-x}{2}\log\tfrac{1-x}{2}$ | Binary entropy, bias argument: $h(0)=\log 2$, $h(1)=0$ |
+| $h(x) = -\tfrac{1+x}{2}\log\tfrac{1+x}{2} - \tfrac{1-x}{2}\log\tfrac{1-x}{2}$ | Binary entropy, bias argument: $h(0)=\ln 2$, $h(1)=0$ |
 | $\mathcal{E}_{\vec u}(\tilde{Ϛ}_{\Psi}) = \tilde\Pi_{\mathrm{id},+}(\vec u)\,2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi})$ | Erasure map (non-unital reset) |
 | $M_{\mathrm{kraus},1}, M_{\mathrm{kraus},2}$ | Kraus operators of erasure, $\sum_a K_a^\dagger K_a = e_t$ |
 | $\delta\mathcal{S} = -\mathcal{S}(\tilde{Ϛ}_{\Psi})$ | Entropy debit of erasure |
@@ -315,7 +315,7 @@ Reversible operations — rotor conjugations — preserve the biquaternion norm,
 | $E = -i\,\mathrm{Sc}(\tilde{P}_{\Phi})$ | Energy (timelike component) |
 | $Q$, $T$ | Heat and temperature; the Boltzmann constant is one |
 | $\delta S_{\mathrm{th},env} = Q/T$ | Clausius relation |
-| $Q_{\min} = T\log 2$ | Landauer cost of erasing one bit |
+| $Q_{\min} = T\ln 2$ | Landauer cost of erasing one bit |
 | $Q \ge T\,\mathcal{S}(\tilde{Ϛ}_{\Psi})$ | Landauer bound for a general state |
 | $\langle\tilde{Q}_1,\tilde{Q}_2\rangle_{*}$ | the general plain sesquilinear form, $\mathrm{Sc}(\tilde{Q}_1\tilde{Q}_2^{*})$; on the diagonal $\langle\tilde{Q}_2,\tilde{Q}_2\rangle_{*}=\sum_{\imath}\lvert Q_{2\imath}\rvert^{2}$ |
 | $\langle\tilde{Q}_1,\tilde{Q}_2\rangle_{*}$ | the general plain bilinear form, the scalar part of the general plain bilinear product, $\mathrm{Sc}(\tilde{Q}_1\tilde{Q}_2)$ |

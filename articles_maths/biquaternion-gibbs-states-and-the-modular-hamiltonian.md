@@ -22,7 +22,7 @@ It is a state: $e^{-\beta H}>0$ and its normalising scalar is $Z>0$.
 $$
 F_\beta(H)=-\frac{1}{\beta}\ln Z(\beta).
 $$
-The **mean energy** of a state $\tilde\rho$ is $\langle H\rangle_\tilde\rho=2\,\mathrm{Sc}(H\tilde\rho)$.
+The **mean energy** of a state $\tilde\rho$ is $\langle H\rangle_{\tilde\rho}=2\,\mathrm{Sc}(H\tilde\rho)$.
 
 **Proposition.** The Gibbs state has mean energy
 $$
@@ -57,7 +57,7 @@ S(\tilde\rho\|\tilde\rho_\beta)\ge0,
 $$
 with equality if and only if $\tilde\rho=\tilde\rho_\beta$. Equivalently,
 $$
-S(\tilde\rho)\le\beta\bigl(\langle H\rangle_\tilde\rho-F_\beta\bigr),
+S(\tilde\rho)\le\beta\bigl(\langle H\rangle_{\tilde\rho}-F_\beta\bigr),
 $$
 and the right side is the entropy of the Gibbs state when $\tilde\rho=\tilde\rho_\beta$.
 
@@ -70,13 +70,13 @@ $$
 Since $-\ln Z=\beta F_\beta$,
 $$
 S(\tilde\rho\|\tilde\rho_\beta)
- =\beta\bigl(\langle H\rangle_\tilde\rho-F_\beta\bigr)-S(\tilde\rho).
+ =\beta\bigl(\langle H\rangle_{\tilde\rho}-F_\beta\bigr)-S(\tilde\rho).
 $$
 The left side is nonnegative and vanishes only at $\tilde\rho=\tilde\rho_\beta$. Rearranging gives the entropy bound.
 
 **Corollary (free-energy minimum).** The functional
 $$
-\mathcal F_\beta(\tilde\rho)=\langle H\rangle_\tilde\rho-\frac1\beta S(\tilde\rho)
+\mathcal F_\beta(\tilde\rho)=\langle H\rangle_{\tilde\rho}-\frac1\beta S(\tilde\rho)
 $$
 is minimized uniquely at $\tilde\rho=\tilde\rho_\beta$, with minimum $F_\beta(H)$.
 
@@ -97,7 +97,7 @@ The constant term is central and drops out of every inner automorphism.
 **Proposition.** For any state $\tilde\rho$ and faithful state $\sigma=e^{-K_\sigma}$,
 $$
 S(\tilde\rho\|\sigma)=2\,\mathrm{Sc}\bigl(\tilde\rho(K_\sigma+\log\tilde\rho)\bigr)
- =\langle K_\sigma\rangle_\tilde\rho-S(\tilde\rho).
+ =\langle K_\sigma\rangle_{\tilde\rho}-S(\tilde\rho).
 $$
 
 *Proof.* Substitute $\log\sigma=-K_\sigma$ in the definition of relative entropy.
@@ -196,3 +196,5 @@ in agreement with the direct relative entropy, as the variational identity requi
 - [Biquaternion Thermality: KMS States and the Modular Flow](biquaternion-thermality-kms-states-and-the-modular-flow.html). The modular flow and the KMS condition.
 - [Gibbs States and the Modular Hamiltonian](gibbs-states-and-the-modular-hamiltonian.html). The general Part III treatment.
 - [The Tomita Operator and the J-Modular Pair for the Biquaternion Algebra](the-tomita-operator-and-the-j-modular-pair-for-the-biquaternion-algebra.html). The operator-theoretic origin of the modular Hamiltonian.
+- [The Modular Hamiltonian in Biquaternionic Form](../articles_physics/the-modular-hamiltonian-in-biquaternionic-form.html). The physical adaptation of the modular Hamiltonian.
+- [The Modular Hamiltonian and the First Law of Entanglement in Biquaternionic Form](../articles_physics/the-modular-hamiltonian-and-the-first-law-of-entanglement-in-biquaternionic-form.html). The modular Hamiltonian and the first law of entanglement.

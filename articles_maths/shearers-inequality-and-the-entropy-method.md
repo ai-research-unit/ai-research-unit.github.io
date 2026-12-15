@@ -46,3 +46,4 @@ Shearer's inequality states $H(X)\le\sum_{F\in\mathcal F}H(X_F)$ whenever the se
 - Jeff Kahn, "An entropy approach to the hard-core model on bipartite graphs", *Combinatorics, Probability and Computing* 10 (2001), 219–237.
 - Imre Leader and Eoin Long, "Shearer's inequality and the entropy method", in *Recent Trends in Combinatorics* (Springer, 2016).
 - J. Balogh, R. Morris and W. Samotij, "The method of containers for the enumeration of independent sets", *Annals of Mathematics* 181 (2015), 1–74.
+- [Biquaternion Shearer's Inequality and the Entropy Method](biquaternion-shearers-inequality-and-the-entropy-method.html). The lift to register states over the biquaternion tensor powers.

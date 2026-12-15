@@ -9,7 +9,7 @@ This article is the public statement of the arithmetic tensor geometry theorem: 
 Let $S\subset\mathbb R^2$ be a nonempty finite set of points. For $I\subseteq S$ let $\Delta(I)$ be half the perimeter of the convex hull of $I$, with length for a segment and zero for a point, and let
 
 $$
-D_I(d)=\sum_{\jmath=1}^d\bigotimes_{x\in I}e_\jmath
+D_I(d)=\sum_{\jmath=1}^d\bigotimes_{x\in I}e_{\jmath}
 $$
 
 be the shared index of size $d$ on $I$. Its wire cost is $w(D_I(d))=\Delta(I)\log_2d$, additive over products.

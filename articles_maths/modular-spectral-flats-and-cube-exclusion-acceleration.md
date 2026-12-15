@@ -9,10 +9,10 @@ A modular spectral $k$-flat is the $k$-dimensional Euclidean space of modular sp
 A **trivalent program** is a tensor network with binary indices whose local tables have at most three indices and entries in $\{0,1,-1\}$. A bounded number of gates implements Boolean operations, bit copies, tests and signs. The target identity on the coordinate frame
 
 $$
-S_k=\{-e_\imath,e_\imath:1\le\imath\le k\}\subset\mathbb R^k
+S_k=\{-e_{\imath},e_{\imath}:1\le\imath\le k\}\subset\mathbb R^k
 $$
 
-is approximated by $E$ disjoint **rails**, each with one index at $-e_\imath$ and one at $e_\imath$. Each pair is at distance $2$, so the identity on $E$ rails has value $2E$ under any ordinary flat functional. The lower bound of Corollary 8.5 says this value cannot drop much.
+is approximated by $E$ disjoint **rails**, each with one index at $-e_{\imath}$ and one at $e_{\imath}$. Each pair is at distance $2$, so the identity on $E$ rails has value $2E$ under any ordinary flat functional. The lower bound of Corollary 8.5 says this value cannot drop much.
 
 **Theorem (9.1, acceleration under cube exclusion).** If a modular $k$-flat exists and a modular $(k+1)$-flat does not, then for each $\epsilon>0$, all sufficiently large $K$, and each fixed integer $A\ge1$, a tensor $R$ made of many copies of any elementary trivalent program has a dyadic sum of shorter programs $\widehat R$ on the same pins with:
 
@@ -41,7 +41,7 @@ Modular spectral flats exist in every dimension. The proof is an induction whose
 
 | Symbol | Meaning |
 |---|---|
-| $S_k=\{\pm e_\imath\}$ | Coordinate frame |
+| $S_k=\{\pm e_{\imath}\}$ | Coordinate frame |
 | rail | Disjoint pair at distance $2$ |
 | trivalent program | Binary tensor network with at most three indices per table |
 | $C,G,L$ | Low-value, divisible and small error terms |

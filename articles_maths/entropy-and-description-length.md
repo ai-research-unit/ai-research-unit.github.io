@@ -11,10 +11,10 @@ The entropy of a distribution is the average length of the shortest description 
 **Theorem (Kraft inequality).** A set of lengths $\ell_1,\dots,\ell_m$ can be the lengths of a binary prefix code iff
 
 $$
-\sum_{\imath=1}^m2^{-\ell_\imath}\le1.
+\sum_{\imath=1}^m2^{-\ell_{\imath}}\le1.
 $$
 
-*Proof.* The intervals of length $2^{-\ell_\imath}$ in $[0,1)$ assigned by the binary expansion of the codewords are disjoint, giving the inequality; conversely, given the inequality, choose the intervals greedily and read off the binary words.
+*Proof.* The intervals of length $2^{-\ell_{\imath}}$ in $[0,1)$ assigned by the binary expansion of the codewords are disjoint, giving the inequality; conversely, given the inequality, choose the intervals greedily and read off the binary words.
 
 **Theorem (source coding).** For a source $p$ the minimal expected code length over prefix codes satisfies
 
@@ -69,7 +69,7 @@ Prefix codes obey the Kraft inequality; the optimal expected length of a prefix 
 | Symbol | Meaning |
 |---|---|
 | $c(x)$ | Codeword, length $\ell(x)$ |
-| Kraft | $\sum_{\imath}2^{-\ell_\imath}\le1$ |
+| Kraft | $\sum_{\imath}2^{-\ell_{\imath}}\le1$ |
 | $L(x^n,\tau)$ | Two-part description length |
 | NML | Normalised maximum likelihood |
 | $R_n$ | Minimax redundancy |
@@ -82,3 +82,4 @@ Prefix codes obey the Kraft inequality; the optimal expected length of a prefix 
 - Peter D. Grünwald, *The Minimum Description Length Principle* (MIT Press, 2007).
 - Ming Li and Paul Vitányi, *An Introduction to Kolmogorov Complexity and Its Applications* (Springer, 3rd ed. 2008).
 - Jorma Rissanen, "Modeling by shortest data description", *Automatica* 14 (1978), 465–471.
+- [Biquaternion Description Length and Prefix Codes](biquaternion-description-length-and-prefix-codes.html). The lift to finite biquaternion state spaces, with natural logarithms and explicit bit conversion.

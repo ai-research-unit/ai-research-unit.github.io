@@ -62,3 +62,4 @@ The modular Hamiltonian is $K=-\log\rho$ for the positive definite matrix $\rho$
 - Sergiu Stratila, *Modular Theory in Operator Algebras* (Abacus Press, 1981).
 - Alain Connes, *Noncommutative Geometry* (Academic Press, 1994).
 - Tomita–Takesaki theory in *The Modular Operator and Tomita-Takesaki Theory* and *The Modular Group and the KMS Condition*.
+- [Biquaternion Gibbs States and the Modular Hamiltonian](biquaternion-gibbs-states-and-the-modular-hamiltonian.html). The lift of Gibbs states and the modular Hamiltonian to the Hermitian slice of the biquaternion algebra.

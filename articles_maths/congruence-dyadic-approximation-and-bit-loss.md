@@ -46,3 +46,4 @@ Integrality modulo $2^q$ imposes $q$ bits per entry, and rounding to a dyadic de
 - Jean-Pierre Serre, *A Course in Arithmetic* (Springer, 1973), for modular arithmetic and $p$-adic numbers.
 - T. M. Cover and J. A. Thomas, *Elements of Information Theory* (Wiley, 2006), for bits, entropy and the counting of admissible sequences.
 - The corpus article *Information Theory: Entropy, Rate and Capacity*.
+- [Biquaternion Bit Accounting: Congruence, Dyadic Approximation and Bit Loss](biquaternion-bit-accounting-congruence-dyadic-approximation-and-bit-loss.html). The lift to the coordinate lattice of the biquaternion algebra; coordinate bits are distinct from state entropy.

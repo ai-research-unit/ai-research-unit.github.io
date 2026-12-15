@@ -183,3 +183,5 @@ which grows with the volume of the smaller side, not with the boundary. States s
 - [The Partial Trace Is a Sum of Corners](the-partial-trace-of-a-multi-qubit-register.html). The reduction and the parameter count.
 - [Biquaternion Channels: Kraus Operators, Choi Rank and the Reversible–Irreversible Dichotomy](biquaternion-channels-kraus-choi-and-the-reversible-irreversible-dichotomy.html). Data processing in channel form.
 - [Shearer's Inequality and the Entropy Method](shearers-inequality-and-the-entropy-method.html). Another entropy inequality, in the classical setting.
+- [The Informational Sector: Multi-Qubit Composition, Entanglement and Entropy](../articles_physics/the-informational-sector-multi-qubit-composition-entanglement-and-entropy.html). The model reading of strong subadditivity, monogamy and the cut bound.
+- [The Informational Sector in the Force-Free Layer: One Carrier, No Charge and the Cut](../articles_physics/the-informational-sector-in-the-force-free-layer-one-carrier-no-charge-and-the-cut.html). The cut bound read in the force-free layer.

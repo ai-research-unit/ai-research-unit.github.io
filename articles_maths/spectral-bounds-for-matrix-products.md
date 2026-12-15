@@ -6,7 +6,7 @@ A matrix-product circuit computes a tensor by contracting a sequence of local ma
 
 ## Slices of a matrix-product circuit
 
-Let the memory have a product basis indexed by bits, and let $L_{\mathrm{in}}, L_{\mathrm{out}}, M_1,\dots,M_r$ be local linear maps, with $P_\jmath(y)$ projecting a designated coordinate factor according to the output bit $y_\jmath$. For an output string $y=(y_1,\dots,y_r)$ the **slice** of the circuit tensor is
+Let the memory have a product basis indexed by bits, and let $L_{\mathrm{in}}, L_{\mathrm{out}}, M_1,\dots,M_r$ be local linear maps, with $P_{\jmath}(y)$ projecting a designated coordinate factor according to the output bit $y_{\jmath}$. For an output string $y=(y_1,\dots,y_r)$ the **slice** of the circuit tensor is
 
 $$
 V_y=L_{\mathrm{out}}P_r(y_r)M_r\cdots P_1(y_1)M_1L_{\mathrm{in}} .

@@ -154,3 +154,7 @@ The syndrome distinguishes the four cases without revealing $\alpha$ or $\beta$.
 - [Biquaternion Channels: Kraus Operators, Choi Rank and the Reversible–Irreversible Dichotomy](biquaternion-channels-kraus-choi-and-the-reversible-irreversible-dichotomy.html). Channels and Stinespring dilation.
 - [Biquaternion Measurements: POVMs, Effects and the Positive Cone](biquaternion-measurements-povms-effects-and-the-positive-cone.html). Bell measurements and projective families.
 - [Biquaternion Accessible Information: The Holevo Bound and Discord](biquaternion-accessible-information-the-holevo-bound-and-discord.html). The Holevo accounting for superdense coding.
+- [No-Cloning and the Algebraic Obstruction in Biquaternionic Form](../articles_physics/no-cloning-and-the-algebraic-obstruction-in-biquaternionic-form.html). The overlap-squaring obstruction and approximate cloning.
+- [Superdense Coding in Biquaternionic Form](../articles_physics/superdense-coding-in-biquaternionic-form.html). Superdense coding as a two-qubit protocol.
+- [Quantum Error Correction and the Stabilizer Formalism in Biquaternionic Form](../articles_physics/quantum-error-correction-and-the-stabilizer-formalism-in-biquaternionic-form.html). The stabilizer formalism and error correction.
+- [Quantum Gates and Circuits in Biquaternionic Form](../articles_physics/quantum-gates-and-circuits-in-biquaternionic-form.html). Gates as inner unitaries and circuits on registers.

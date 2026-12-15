@@ -155,3 +155,5 @@ The conditional expectation $\mathbb E[\cdot\mid\mathcal G]$ is the orthogonal p
 - Paul Halmos, *A Hilbert Space Problem Book* (Springer, 1982), for the orthogonal projections and the strong convergence of monotone families.
 - John B. Conway, *A Course in Functional Analysis* (Springer, 2nd edition, 1990), for the projection operators and the conditional expectation on a von Neumann algebra.
 - Patrick Billingsley, *Probability and Measure* (Wiley, 3rd edition, 1995), for the construction of the conditional expectation by the Radon–Nikodym theorem.
+- [Biquaternion Channels: Kraus Operators, Choi Rank and the Reversible–Irreversible Dichotomy](biquaternion-channels-kraus-choi-and-the-reversible-irreversible-dichotomy.html). Unital idempotent maps as conditional expectations in the biquaternion channel theory.
+- [Biquaternion Gibbs States and the Modular Hamiltonian](biquaternion-gibbs-states-and-the-modular-hamiltonian.html). The conditional expectation and the modular Hamiltonian in the finite-dimensional algebra.

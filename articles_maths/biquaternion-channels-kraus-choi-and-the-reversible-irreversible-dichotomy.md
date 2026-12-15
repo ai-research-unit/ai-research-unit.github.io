@@ -179,3 +179,6 @@ All ranks follow from $\operatorname{rank}J(\mathcal E)$, and the trace-preserva
 - [Completely Positive Maps of a Hermitian Algebra with Hermitian Adjoint](completely-positive-maps-of-a-hermitian-algebra-with-hermitian-adjoint.html). The general CP-map theory behind Kraus and Choi.
 - [The Conditional Expectation Operator](the-conditional-expectation-operator.html). Unital idempotent maps.
 - [The Biquaternion Algebra as a JB-Algebra](the-biquaternion-algebra-as-a-jb-algebra.html). Positive cone and spectral normal form.
+- [Quantum Channels and the Reversible/Irreversible Dichotomy](../articles_physics/quantum-channels-and-the-reversible-irreversible-dichotomy.html). The physical adaptation of the channel dichotomy.
+- [Covariant Qubit Channels: The Mixture Family, Unitality and Choi Rank](../articles_physics/covariant-qubit-channels.html). The covariant family, its admissible segment and its Choi rank.
+- [Decoherence as Idempotent Projection](../articles_physics/decoherence-as-idempotent-projection.html). Dephasing, loss of state idempotency and the partial-strength boundary.

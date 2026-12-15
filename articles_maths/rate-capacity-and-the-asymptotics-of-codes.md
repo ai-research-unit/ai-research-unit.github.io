@@ -68,3 +68,4 @@ The Hamming, Singleton and Gilbert–Varshamov bounds relate the size, length an
 - Michael A. Tsfasman and Serge G. Vlăduţ, *Algebraic-Geometric Codes* (Kluwer, 1991).
 - Thomas M. Cover and Joy A. Thomas, *Elements of Information Theory* (Wiley, 2nd ed. 2006).
 - J. H. van Lint, *Introduction to Coding Theory* (Springer, 3rd ed. 1999).
+- [Biquaternion Codes: Rate, Capacity and the Asymptotic Picture](biquaternion-codes-rate-capacity-and-the-asymptotic-picture.html). The lift of the coding asymptotics to biquaternion registers, with natural logarithms and explicit bit conversion.

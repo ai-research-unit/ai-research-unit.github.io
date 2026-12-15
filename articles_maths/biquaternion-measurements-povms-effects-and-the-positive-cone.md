@@ -188,3 +188,6 @@ Effects are partially ordered by $E\le F$ iff $F-E$ is positive. They form the [
 - [The Biquaternion Algebra as a JB-Algebra](the-biquaternion-algebra-as-a-jb-algebra.html). Positive cone, projections and the spectral resolution.
 - [Effect Algebras and Orthomodular Lattices](effect-algebras-and-orthomodular-lattices.html). The abstract effect structure.
 - [Completely Positive Maps of a Hermitian Algebra with Hermitian Adjoint](completely-positive-maps-of-a-hermitian-algebra-with-hermitian-adjoint.html). Instruments and CP maps in general.
+- [POVMs and the Positive Cone in Biquaternionic Form](../articles_physics/povms-and-the-positive-cone-in-biquaternionic-form.html). Effects, POVMs and the positive cone in the physical adaptation.
+- [Contextuality and the Kochen–Specker Theorem in Biquaternionic Form](../articles_physics/contextuality-and-the-kochen-specker-theorem-in-biquaternionic-form.html). Contexts, value assignments and the two-qubit Mermin–Peres square.
+- [Mutually Unbiased Bases and the Biquaternion Algebra](../articles_physics/mutually-unbiased-bases-and-the-biquaternion-algebra.html). The three qubit MUBs and the two-qubit tensor-product obstruction.

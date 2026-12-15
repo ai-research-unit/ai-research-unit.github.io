@@ -56,10 +56,10 @@ Moreover, if $Z_n$ is a sum of $2^{o(n)}$ tensor restrictions of products of wir
 *Proof.* The first assertion is the two-error bound with $\alpha_n\to0$, $\beta_n\to0$ and division by $n$; the sum rule of *The Half-Perimeter Functional and the Sum Bound* gives
 
 $$
-P\Bigl(\sum_{\jmath=1}^mV_\jmath\Bigr)\le\Delta(S)\log_2\Bigl(\sum_{\jmath=1}^m2^{P(V_\jmath)/\Delta(S)}\Bigr),
+P\Bigl(\sum_{\jmath=1}^mV_{\jmath}\Bigr)\le\Delta(S)\log_2\Bigl(\sum_{\jmath=1}^m2^{P(V_{\jmath})/\Delta(S)}\Bigr),
 $$
 
-and hence at most $\max_{\jmath}P(V_\jmath)+\Delta(S)\log_2m$. With $m=2^{o(n)}$ the logarithmic term is $o(n)$, so the maximum summand must carry the bound.
+and hence at most $\max_{\jmath}P(V_{\jmath})+\Delta(S)\log_2m$. With $m=2^{o(n)}$ the logarithmic term is $o(n)$, so the maximum summand must carry the bound.
 
 **Interpretation.** A sum of few wire products can reproduce a product of shared indices only if one of its wire products already has nearly the full weighted wire length. This is the tensor-capacity phenomenon of *Rate, Capacity and the Asymptotics of Codes* transplanted to the geometric cost: the asymptotic rate of the copy is $w(Y)$ per copy and cannot be distributed among a small number of lower-cost summands.
 

@@ -225,13 +225,13 @@ The coefficient is finite throughout the interior and **diverges as the pure bou
 
 **The inequality is inherited, not improved.** $S(\rho_{ABC})+S(\rho_B)\le S(\rho_{AB})+S(\rho_{BC})$ holds for biquaternion states because they are density matrices; the framework neither strengthens nor weakens it. What the framework does is make the derivation explicit — from monotonicity of the relative entropy above, on the tensor power — and compute the three distinguishing cases exactly.
 
-**GHZ is strict by one bit.** $\rho_{ABC}$ is pure, so $S(\rho_{ABC})=0$; the three one-subsystem marginals are $\tfrac12\mathrm I$ with entropy $\log2=0.693147$; the pair marginals are classically correlated, so $S(\rho_{AB})=S(\rho_{BC})=\log2$. Then
+**GHZ is strict by one bit.** $\rho_{ABC}$ is pure, so $S(\rho_{ABC})=0$; the three one-subsystem marginals are $\tfrac12\mathrm I$ with entropy $\ln2=0.693147$; the pair marginals are classically correlated, so $S(\rho_{AB})=S(\rho_{BC})=\ln2$. Then
 
 $$
 S(\rho_{ABC})+S(\rho_B)=0.693147,\qquad S(\rho_{AB})+S(\rho_{BC})=1.386294,
 $$
 
-and the deficit is $\log2$: **strong subadditivity is strict by a full bit on GHZ**, which is the same statement as "GHZ is not a Markov chain". On W it is strict by less, and on a Markov state it is saturated, because a Markov state is exactly one that saturates the inequality with the middle system carrying the whole correlation.
+and the deficit is $\ln2$: **strong subadditivity is strict by a full bit on GHZ**, which is the same statement as "GHZ is not a Markov chain". On W it is strict by less, and on a Markov state it is saturated, because a Markov state is exactly one that saturates the inequality with the middle system carrying the whole correlation.
 
 ## Entanglement Entropy and the Replica
 
@@ -245,19 +245,19 @@ $$
 
 with $\mathsf C_n$ the cyclic shift of the $n$ replicas. **The check.** On the two-qubit state $\rho_{AB}=\tilde\Pi_{\mathrm{id}}(\tilde\Xi_\theta)$ at $\theta=0.4$, both sides of the $n=2$ identity equal $0.7427001194$, which is $\cos^4\theta+\sin^4\theta$ to twelve digits; the purity is the swap expectation and $S_2=-\log Z_2$.
 
-**The one-parameter family is exact.** $Z_n=\cos^{2n}\theta+\sin^{2n}\theta$, and $S_A=h(\cos^2\theta)$: at $\theta=0.2$, $0.1662545197$; at $\theta=0.4$, $0.4255547593$; at $\theta=\pi/4$, $\log2=0.6931471806$, where every Rényi entropy coincides because the marginal is maximally mixed. The continuation was checked directly, $S_{1.001}=0.4253642$ and $S_{0.999}=0.4257455$ bracketing $S_1=0.4255548$. **The replica geometry is the tensor power and its shift**: the $n$-sheeted cover is replaced by $\mathbb{B}^{\otimes n}$ and the cyclic permutation, and every step is closed-form.
+**The one-parameter family is exact.** $Z_n=\cos^{2n}\theta+\sin^{2n}\theta$, and $S_A=h(\cos^2\theta)$: at $\theta=0.2$, $0.1662545197$; at $\theta=0.4$, $0.4255547593$; at $\theta=\pi/4$, $\ln2=0.6931471806$, where every Rényi entropy coincides because the marginal is maximally mixed. The continuation was checked directly, $S_{1.001}=0.4253642$ and $S_{0.999}=0.4257455$ bracketing $S_1=0.4255548$. **The replica geometry is the tensor power and its shift**: the $n$-sheeted cover is replaced by $\mathbb{B}^{\otimes n}$ and the cyclic permutation, and every step is closed-form.
 
 ## The Area Law
 
 **The bound.** For a region $A$ of a chain of modes whose state is built by local operations,
 
 $$
-S_A\le|\partial A|\,\log2 ,
+S_A\le|\partial A|\,\ln2 ,
 $$
 
 because each bond crossing the boundary carries at most one bit of correlation when the one-particle module is $\mathbb{C}^2$. This is the discrete area law, and it is a locality statement, not a geometric one.
 
-**The bound is attained.** Take four modes in a product of nearest-neighbour Bell pairs, $(1,2)$ and $(3,4)$. The entropy of a region is the number of cut pairs times $\log2$: one site at an end gives $\log2$; sites $\{2,3\}$ gives $2\log2$; the region $\{1,2\}$ gives $\log2$; the whole chain gives $0$. Each value was checked by partial trace. **The entropy is proportional to the boundary and independent of the volume**, and the transition is visible: a region that grows without new cuts does not grow its entropy.
+**The bound is attained.** Take four modes in a product of nearest-neighbour Bell pairs, $(1,2)$ and $(3,4)$. The entropy of a region is the number of cut pairs times $\ln2$: one site at an end gives $\ln2$; sites $\{2,3\}$ gives $2\ln2$; the region $\{1,2\}$ gives $\ln2$; the whole chain gives $0$. Each value was checked by partial trace. **The entropy is proportional to the boundary and independent of the volume**, and the transition is visible: a region that grows without new cuts does not grow its entropy.
 
 **What is imported.** The coefficient $\kappa$ and its $\epsilon^{-(d-1)}$ divergence, the universal subleading constants, the logarithmic violation at a Fermi surface, Ryu–Takayanagi and the Bekenstein–Hawking quarter are field-theoretic and gravitational results. The framework supplies the finite boundary-proportional structure on which they rest, and nothing of their coefficient. The volume law is suppressed here for the same reason it is suppressed in a gapped system: local operations cannot build long-range correlation faster than the cuts allow.
 
@@ -310,7 +310,7 @@ $$\mathbb{C}e_t=\{Q:[Q,X]=0\ \forall X\}=\{Q:\text{fixed by every inner automorp
 - The partial trace is blind; the concurrence is a determinant with inertia $(2,2)$ and is not an expectation.
 - Degree two cannot separate three-qubit classes; the first invariant is quartic and the tangle is its modulus.
 - Monogamy is the statement $C_{AB}^2+C_{AC}^2+|\vec s_A|^2\le1$: one marginal's entanglements plus its mixedness fill its own ball.
-- Relative entropy is closed-form in the Bloch vectors, strong subadditivity is strict by $\log2$ on GHZ, the replica moments are power sums, and the area law is the bound $S_A\le\lvert\partial A\rvert\log2$, attained on cut Bell pairs.
+- Relative entropy is closed-form in the Bloch vectors, strong subadditivity is strict by $\ln2$ on GHZ, the replica moments are power sums, and the area law is the bound $S_A\le\lvert\partial A\rvert\ln2$, attained on cut Bell pairs.
 - The three canonical forms share two Gram matrices and are still three forms; the discriminator is $Q=(1,i)$, and $\omega\otimes\omega$ is the only one that measures entanglement.
 - Teleportation is the slot's test case: the resource is a state and not a channel, no-signalling is the blindness of the partial trace, and no-cloning is the non-invertibility of the branch-mixture map.
 

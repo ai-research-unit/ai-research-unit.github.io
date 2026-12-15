@@ -10,7 +10,7 @@ Throughout, $(X,\mathcal{B},\mu,T)$ is an invertible measure-preserving system, 
 
 ### Kolmogorov–Sinai Entropy
 
-**Definition.** Let $\zeta = \{A_1,\dots,A_k\}$ be a finite partition of $X$. Its **entropy** is $H(\zeta) = -\sum_{\imath}\mu(A_\imath)\log\mu(A_\imath)$, and the entropy of $T$ with respect to $\zeta$ is
+**Definition.** Let $\zeta = \{A_1,\dots,A_k\}$ be a finite partition of $X$. Its **entropy** is $H(\zeta) = -\sum_{\imath}\mu(A_{\imath})\log\mu(A_{\imath})$, and the entropy of $T$ with respect to $\zeta$ is
 
 $$
 h_\mu(T,\zeta) = \lim_{n\to\infty}\frac{1}{n}H\!\left(\bigvee_{k=0}^{n-1}T^{-k}\zeta\right),
@@ -45,13 +45,13 @@ The theorem is the classification of the Bernoulli shifts, and it is the deepest
 **Theorem (Ruelle's inequality and Pesin's formula).** Let $T$ be a $C^{1+\alpha}$ diffeomorphism of a compact smooth manifold preserving an ergodic measure $\mu$. Then Ruelle's inequality holds:
 
 $$
-h_\mu(T) \leq \int \sum_{\eta_\imath(x) > 0}\eta_\imath(x)\,d\mu(x),
+h_\mu(T) \leq \int \sum_{\eta_{\imath}(x) > 0}\eta_{\imath}(x)\,d\mu(x),
 $$
 
-where the $\eta_\imath(x)$ are the Lyapunov exponents of $T$ at $x$ and the sum is over the positive ones; and if in addition $\mu$ has no zero Lyapunov exponents, then the **Pesin entropy formula**
+where the $\eta_{\imath}(x)$ are the Lyapunov exponents of $T$ at $x$ and the sum is over the positive ones; and if in addition $\mu$ has no zero Lyapunov exponents, then the **Pesin entropy formula**
 
 $$
-\boxed{\;h_\mu(T) = \int \sum_{\eta_\imath(x) > 0}\eta_\imath(x)\,d\mu(x)\;}
+\boxed{\;h_\mu(T) = \int \sum_{\eta_{\imath}(x) > 0}\eta_{\imath}(x)\,d\mu(x)\;}
 $$
 
 holds.
@@ -74,7 +74,7 @@ The Kolmogorov–Sinai entropy is the supremum over finite partitions of the asy
 | $\zeta^{(n)}$ | Join $\bigvee_{k=0}^{n-1}T^{-k}\zeta$ |
 | generator | Partition whose translates generate $\mathcal B$ up to null sets |
 | SMB | Shannon–McMillan–Breiman theorem |
-| Pesin | $h_\mu(T)=\int\sum_{\eta_\imath>0}\eta_\imath\,d\mu$ |
+| Pesin | $h_\mu(T)=\int\sum_{\eta_{\imath}>0}\eta_{\imath}\,d\mu$ |
 
 ## Further Reading
 
@@ -82,3 +82,4 @@ The Kolmogorov–Sinai entropy is the supremum over finite partitions of the asy
 - I. P. Cornfeld, S. V. Fomin and Ya. G. Sinai, *Ergodic Theory* (Springer, 1982), for the entropy theory and Ornstein's theorem.
 - Donald S. Ornstein, *Ergodic Theory, Randomness, and Dynamical Systems* (Yale University Press, 1974), for the very weak Bernoulli property.
 - Ya. B. Pesin, "Characteristic Lyapunov exponents and smooth ergodic theory", *Russian Mathematical Surveys* 32 (1977), 55–114.
+- [Biquaternion Entropy Rates and Tensor Powers](biquaternion-entropy-rates-and-tensor-powers.html). The lift to register states and tensor powers; the classical rate theorem is the diagonal Peirce specialization.

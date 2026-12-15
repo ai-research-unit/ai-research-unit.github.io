@@ -6,7 +6,7 @@ This article connects three quantities inside the biquaternion algebra: the entr
 $$
 W_{\mathrm{cost}}\ \ge\ F_\beta(\sigma)-F_\beta(\tilde\rho),
 \qquad
-F_\beta(\tilde\rho)=\langle H\rangle_\tilde\rho-\frac1\beta S(\tilde\rho),
+F_\beta(\tilde\rho)=\langle H\rangle_{\tilde\rho}-\frac1\beta S(\tilde\rho),
 $$
 for a state $\tilde\rho$ carried to $\sigma$ while in contact with a reservoir at inverse temperature $\beta$. When the Hamiltonian is degenerate and $\tilde\rho$ is erased to a pure state, the bound reduces to $W_{\mathrm{cost}}\ge\beta^{-1}S(\tilde\rho)$, which is $k_BT\ln2$ for one bit.
 
@@ -112,3 +112,6 @@ Landauer erasure of a biquaternion state $\tilde\rho$ to a pure state at degener
 - [Biquaternion Thermality: KMS States and the Modular Flow](biquaternion-thermality-kms-states-and-the-modular-flow.html). The thermal state and its KMS characterization.
 - [Biquaternion Measurements: POVMs, Effects and the Positive Cone](biquaternion-measurements-povms-effects-and-the-positive-cone.html). The measurement that produces the demon's record.
 - [Gibbs States and the Modular Hamiltonian](gibbs-states-and-the-modular-hamiltonian.html). The general Part III treatment of the free-energy identity.
+- [Landauer's Principle and the Material–Informational Exchange in Biquaternionic Form](../articles_physics/landauers-principle-and-the-material-informational-exchange-in-biquaternionic-form.html). The physical adaptation of erasure and the exchange rate.
+- [Maxwell's Demon and the Informational Sector in Biquaternionic Form](../articles_physics/maxwells-demon-and-the-informational-sector-in-biquaternionic-form.html). The demon, the record and the two-sector ledger.
+- [Energy and Information: Four Conservation Laws from One Identity](../articles_physics/energy-and-information-four-conservation-laws-from-one-identity.html). The ledger reading of energy and information.

@@ -139,13 +139,13 @@ $$
 H(N) = h\!\left(\frac{1+\sqrt{1-4N}}{2}\right)\;}.
 $$
 
-The function $H$ is defined on the interval $N\in[0,\tfrac14]$ that the biquaternion norm takes on the state space. At the pure-state end $N=0$ it gives $H(0) = h(1) = 0$; at the maximally mixed end $N=\tfrac14$ it gives $H(\tfrac14) = h(\tfrac12) = \log 2$. On the interior it is smooth and strictly increasing, because $h$ is decreasing on $[\tfrac12,1]$ and $\sqrt{1-4N}$ is decreasing. Its derivative,
+The function $H$ is defined on the interval $N\in[0,\tfrac14]$ that the biquaternion norm takes on the state space. At the pure-state end $N=0$ it gives $H(0) = h(1) = 0$; at the maximally mixed end $N=\tfrac14$ it gives $H(\tfrac14) = h(\tfrac12) = \ln 2$. On the interior it is smooth and strictly increasing, because $h$ is decreasing on $[\tfrac12,1]$ and $\sqrt{1-4N}$ is decreasing. Its derivative,
 
 $$
 \frac{dS}{dN} = -\frac{1}{\sqrt{1-4N}}\log\!\left(\frac{1-\sqrt{1-4N}}{1+\sqrt{1-4N}}\right) > 0 .
 $$
 
-As $N\to0$ this derivative diverges to $+\infty$: the entropy leaves the pure states — the zero-divisor cone — with infinite slope in the biquaternion-norm coordinate. As $N\to\tfrac14$ it tends to the finite value $2$, matching the expansion $S\approx\log2-\tfrac12+2N$ near the maximally mixed state. The entropy is thus a monotone function of the biquaternion norm, and the biquaternion norm is its argument.
+As $N\to0$ this derivative diverges to $+\infty$: the entropy leaves the pure states — the zero-divisor cone — with infinite slope in the biquaternion-norm coordinate. As $N\to\tfrac14$ it tends to the finite value $2$, matching the expansion $S\approx\ln2-\tfrac12+2N$ near the maximally mixed state. The entropy is thus a monotone function of the biquaternion norm, and the biquaternion norm is its argument.
 
 ### The logarithm as an element of the algebra
 
@@ -165,7 +165,7 @@ $$
 
 because the idempotents are orthogonal and each has scalar part $\tfrac12$. This is the ordinary matrix formula with the trace replaced by twice the scalar part. The derivation uses only the normalisation $\langle\tilde{Ϛ}_{\Psi},e_t\rangle_{*}=\tfrac12$ and the spectral decomposition; no property of the module beyond the spectral theorem is required.
 
-Two caveats belong here. First, the expression requires the logarithm, whose value on the rank-one idempotents is unbounded below; the convention $0\log 0 = 0$ removes the boundary points and assigns the pure states entropy zero as a limit. In the interior the formula is exact; at the boundary it is a limiting statement. Second, the base of the logarithm is conventional; with the natural logarithm the maximal entropy is $\log 2$, and with base two it is one bit. The article uses the natural logarithm and states when a base-two value is quoted.
+Two caveats belong here. First, the expression requires the logarithm, whose value on the rank-one idempotents is unbounded below; the convention $0\log 0 = 0$ removes the boundary points and assigns the pure states entropy zero as a limit. In the interior the formula is exact; at the boundary it is a limiting statement. Second, the base of the logarithm is conventional; with the natural logarithm the maximal entropy is $\ln 2$, and with base two it is one bit. The article uses the natural logarithm and states when a base-two value is quoted.
 
 ### The entropy of a state as a function of its purity
 
@@ -185,10 +185,10 @@ On the state space the purity ranges over $[\tfrac12,1]$ and the biquaternion no
 Since $\langle\tilde{Ϛ}_{\Psi}\rangle_{\natural}\in[0,\tfrac14]$ and $H$ is increasing,
 
 $$
-\boxed{\;0 \;\leq\; S(\tilde{Ϛ}_{\Psi}) \;\leq\; \log 2\;},
+\boxed{\;0 \;\leq\; S(\tilde{Ϛ}_{\Psi}) \;\leq\; \ln 2\;},
 $$
 
-with $S=0$ exactly on the pure states (the zero divisors of the biquaternion norm) and $S=\log 2$ exactly at the maximally mixed state, the unique maximizer. The upper bound is the dimension of the module in nats, $\log\dim_{\mathbb{C}}S = \log2$, and it is attained at the centre of the Bloch ball, which is also the point where the biquaternion norm takes its maximal value $\tfrac14$ on the normalised hyperplane.
+with $S=0$ exactly on the pure states (the zero divisors of the biquaternion norm) and $S=\ln 2$ exactly at the maximally mixed state, the unique maximizer. The upper bound is the dimension of the module in nats, $\log\dim_{\mathbb{C}}S = \ln2$, and it is attained at the centre of the Bloch ball, which is also the point where the biquaternion norm takes its maximal value $\tfrac14$ on the normalised hyperplane.
 
 ### Monotonicity and the cone
 
@@ -227,7 +227,7 @@ None of this is available in the same form for a general $d$-level system, where
 - It exhibits the entropy as a function of the biquaternion norm, $S = H(N)$, on the whole state space, with $H$ explicit.
 - It identifies the pure states as the zero divisors of the biquaternion norm and the maximally mixed state as its maximum on the normalised hyperplane.
 - It gives the algebraic identity $\tilde{Ϛ}_{\Psi}^2-\tilde{Ϛ}_{\Psi} = -\langle\tilde{Ϛ}_{\Psi}\rangle_{\natural}e_t$ relating mixedness to the biquaternion norm.
-- It reproduces the standard qubit entropy and its bounds $0\leq S\leq\log2$.
+- It reproduces the standard qubit entropy and its bounds $0\leq S\leq\ln2$.
 
 **What it does not.**
 
@@ -280,7 +280,7 @@ S(\tilde{Ϛ}_{\Psi}) = h\!\left(\frac{1+\sqrt{1-4\langle\tilde{Ϛ}_{\Psi}\rangle
 = -2\,\langle\tilde{Ϛ}_{\Psi},\log\tilde{Ϛ}_{\Psi}\rangle_{*} ,
 $$
 
-with $S=0$ exactly on the pure states (the zero divisors of the biquaternion norm) and $S=\log2$ exactly at the maximally mixed state (the maximum of the biquaternion norm on the slice). Entropy is monotone in the biquaternion norm, concave, and invariant under the $*$-unitary inner automorphisms that preserve the biquaternion norm.
+with $S=0$ exactly on the pure states (the zero divisors of the biquaternion norm) and $S=\ln2$ exactly at the maximally mixed state (the maximum of the biquaternion norm on the slice). Entropy is monotone in the biquaternion norm, concave, and invariant under the $*$-unitary inner automorphisms that preserve the biquaternion norm.
 
 The description is the standard qubit entropy, and it predicts nothing new. What it makes precise is which invariant the entropy measures: not the Hermitian form of the Born rule but the biquaternion norm whose cone is the state space, and, on that cone slice, the departure of the state from the zero-divisor boundary.
 
@@ -304,7 +304,7 @@ The description is the standard qubit entropy, and it predicts nothing new. What
 | $h(p) = -p\log p-(1-p)\log(1-p)$ | Binary entropy |
 | $S(\tilde{Ϛ}_{\Psi}) = -2\langle\tilde{Ϛ}_{\Psi},\log\tilde{Ϛ}_{\Psi}\rangle_{*}$ | Von Neumann entropy |
 | $S = H(N) = h\!\left(\tfrac{1+\sqrt{1-4N}}{2}\right)$ | Entropy as a function of the biquaternion norm |
-| $0 \le S \le \log 2$ | Entropy bounds |
+| $0 \le S \le \ln 2$ | Entropy bounds |
 | $\langle\tilde{Q}_1,\tilde{Q}_2\rangle_{*}$ | the general plain sesquilinear form, $\mathrm{Sc}(\tilde{Q}_1\tilde{Q}_2^{*})$; on the diagonal $\langle\tilde{Q}_2,\tilde{Q}_2\rangle_{*}=\sum_{\imath}\lvert Q_{2\imath}\rvert^{2}$ |
 | $\langle\tilde{Q}_1,\tilde{Q}_2\rangle$ | the general plain bilinear form, the scalar part of the general plain bilinear product, $\mathrm{Sc}(\tilde{Q}_1\tilde{Q}_2)$ |
 
@@ -312,7 +312,7 @@ The description is the standard qubit entropy, and it predicts nothing new. What
 
 - J. von Neumann, *Mathematical Foundations of Quantum Mechanics* (Princeton, 1955), for the original definition of the entropy of a density operator.
 - A. Wehrl, "General properties of entropy," *Reviews of Modern Physics* **50** (1978) 221–260, for concavity, monotonicity, and the standard properties of the von Neumann entropy.
-- Michael A. Nielsen and Isaac L. Chuang, *Quantum Computation and Quantum Information* (Cambridge, 2000), for the entropy of a qubit, the Bloch-ball parametrization, and the bounds $0\leq S\leq\log2$.
+- Michael A. Nielsen and Isaac L. Chuang, *Quantum Computation and Quantum Information* (Cambridge, 2000), for the entropy of a qubit, the Bloch-ball parametrization, and the bounds $0\leq S\leq\ln2$.
 - A. Peres, *Quantum Theory: Concepts and Methods* (Kluwer, 1995), for the spectral decomposition of a qubit state and the geometry of the Bloch ball.
 - I. Bengtsson and K. Życzkowski, *Geometry of Quantum States* (Cambridge, 2006), for the state space as a cone slice and for the geometric meaning of positivity and purity.
 - M. Ohya and D. Petz, *Quantum Entropy and Its Use* (Springer, 1993), for the axiomatic characterization of entropy and the relative entropy.

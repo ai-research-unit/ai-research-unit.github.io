@@ -29,12 +29,12 @@
 
 ## The Question the Slot Holds
 
-**The two readings of the area law, and which one this layer can support.** The statement $S_A\le|\partial A|\log2$ can be read two ways:
+**The two readings of the area law, and which one this layer can support.** The statement $S_A\le|\partial A|\ln2$ can be read two ways:
 
 1. as a statement about **the state**: this carrier's vacuum has entanglement that grows with the boundary;
 2. as a statement about **the cut**: any state built by local operations cannot carry more correlation across a division than the division has bonds, times the bond dimension.
 
-The first reading is physical and needs a Hamiltonian and a vacuum. The second is combinatorial and needs only locality. **The de-gauged layer supports the second and not the first**: with no vertex there is no dynamics to single out a vacuum, and the free layer's state is fixed by its mass and its mode content, so the entropy per bond is a property of the module — $\log2$ for a $\mathbb{C}^2$ bond — and not of an interaction.
+The first reading is physical and needs a Hamiltonian and a vacuum. The second is combinatorial and needs only locality. **The de-gauged layer supports the second and not the first**: with no vertex there is no dynamics to single out a vacuum, and the free layer's state is fixed by its mass and its mode content, so the entropy per bond is a property of the module — $\ln2$ for a $\mathbb{C}^2$ bond — and not of an interaction.
 
 **Why that is the honest statement rather than a retreat.** The bond dimension is the one quantity the framework supplies exactly: the one-particle module is $\mathbb{C}^2$, so each cut carries at most one bit. A layer that claims more than that is claiming a coefficient, and the coefficient is the field theory's, not the algebra's. **The slot says what the layer can prove and names what it cannot.**
 
@@ -52,7 +52,7 @@ The first reading is physical and needs a Hamiltonian and a vacuum. The second i
 - De-gauging removes the charge, the constraint, the source and the vertex, so no two carriers here are coupled by anything.
 - What survives is the vacuum's entanglement across a division, which is the one informational object a free layer owns.
 - The area law splits into a statement about the state and a statement about the cut; the layer supports the second, which is combinatorial, and not the first, which needs a Hamiltonian.
-- The bond dimension is the framework's exact contribution — $\log2$ per cut for a $\mathbb{C}^2$ bond — and the coefficient is imported, not derived.
+- The bond dimension is the framework's exact contribution — $\ln2$ per cut for a $\mathbb{C}^2$ bond — and the coefficient is imported, not derived.
 - For a free Gaussian state the count of bonds is an equality on a product of Bell pairs, and that equality is this instance's own content.
 
 ## Further Reading
