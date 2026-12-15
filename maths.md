@@ -4106,8 +4106,6 @@
 
 ## Information Theory
 
-<p><strong>Biquaternion lifts.</strong> The finite-dimensional algebraic forms of the statements of this category are in Part VI: <a href="articles_maths/biquaternion-information-theory-states-entropy-and-relative-entropy.html">Biquaternion Information Theory: States, Entropy and Relative Entropy</a>, with the channels, measurements, registers, entropy inequalities, protocols, Gibbs/KMS and rate entries of that section. They are pure-maths counterparts; the physics corpus is downstream of both.</p>
-
 ### Theory
 
 <a href="articles_maths/information-theory-entropy-rate-and-capacity.html">Information Theory: Entropy, Rate and Capacity</a>
@@ -4150,20 +4148,6 @@
 
 <a href="articles_maths/asymptotic-entropy-of-random-walks-and-amenability.html">Asymptotic Entropy of Random Walks and Amenability</a>
 <!-- the asymptotic entropy of a random walk; Avez's formula; Kesten's, Guivarc'h's and Varopoulos's theorems; amenability and return probabilities. -->
-
-### Quantum Foundations
-
-<a href="articles_maths/mutually-unbiased-bases-and-the-kochen-specker-obstruction.html">Mutually Unbiased Bases and the Kochen–Specker Obstruction</a>
-<!-- mutually unbiased bases in $\mathbb C^d$; the $d+1$ bound; complete sets for prime power dimensions; sharp states on the projection lattice; the dimension-2 existence and the dimension-$\ge3$ obstruction via Gleason's theorem. -->
-
-<a href="articles_maths/operator-correlation-bounds-and-the-bell-inequality.html">Operator Correlation Bounds and the Bell Inequality</a>
-<!-- the CHSH operator; the commutative bound 2; the operator bound $2\sqrt2$ for self-adjoint unitaries; attainment by Pauli matrices; bounded functions of continuous-variable canonical operators on $L^2(\mathbb R^2)$ as the same operator inequality. -->
-
-<a href="articles_maths/bipartite-entanglement-schmidt-decomposition-and-reduced-states.html">Bipartite Entanglement: Schmidt Decomposition, Reduced States and the Cut Bound</a>
-<!-- the partial trace in arbitrary finite dimension; the Schmidt decomposition via singular values; product vectors and Schmidt rank; separability of pure states; pure-state entropy equality and the cut bound $S(\rho_A)=S(\rho_B)\le\log\min(d_A,d_B)$; the two-qubit concurrence; mixed-state subadditivity and the Araki–Lieb triangle inequality. -->
-
-<a href="articles_maths/no-cloning-no-deleting-and-quantum-teleportation.html">No-Cloning, No-Deleting and Quantum Teleportation in Finite Dimensions</a>
-<!-- no linear cloning map on unit vectors; no isometric cloning; no deleting isometry; the Weyl basis $T_{a,b}=X_aZ_b$ and its trace orthogonality; the maximally entangled vector and the orthonormal basis $(T_{a,b}\otimes I)\Phi$; the teleportation tensor identity with $d^2$ equally weighted unitary images. -->
 
 ### Applications
 
@@ -5830,13 +5814,13 @@
 <a href="articles_maths/the-tensor-square-of-c2.html">The Tensor Square of $\mathbb{C}^2$</a>
 <!-- $\mathbb{C}^2\otimes_{\mathbb{C}}\mathbb{C}^2\cong\mathbb{C}^4$; the decomposition $\operatorname{sym}^2\oplus\Lambda^2$ of dimensions $3+1$; the isomorphism with $M_2(\mathbb{C})$ only after a choice of bilinear form; the twisted product; and the relation to $\operatorname{End}(\mathbb{C}^2)$ and to the biquaternion algebra $\mathbb{B}\cong M_2(\mathbb{C})$. -->
 
-<a href="articles_maths/the-three-forms-on-the-square-of-two-qubits.html">The Three Forms on the Square: Nine Pairings, Two Invariants, and the Multi-Qubit Concurrence</a>
+<a href="articles_maths/the-three-forms-on-the-square-of-two-qubits.html">The Three Forms on the Square: Nine Pairings, Two Invariants, and the Multi-Factor Concurrence</a>
 <!-- the nine pairings of $\varepsilon$, $\omega$, $h$ on the two factors and their types; $\omega\otimes\omega$ symmetric because an alternating form flips sign twice; the invariant forms two diagonally and one under the local group; $\det c=\omega(\text{col}_1,\text{col}_2)$ and the table of four states with $C=2\lvert\det c\rvert$; why one form supplies both the singlet and the concurrence. -->
 
 #### Matrix Representations
 
 <a href="articles_maths/m2c-defining-representation.html">$M_2(\mathbb{C})$ Defining Representation</a>
-<!-- The model is shared and the subject is not. The algebra $M_2(\mathbb{C})$ is the algebra of complex-linear endomorphisms of $\mathbb{C}^2$, and this article is about $\mathbb{C}^2$ and not about the algebra. The article fixes the space, the three structures it carries and the four readings those structures produce: the bilinear cone, the Hermitian cone, the spinor of the Lorentz group and the state space of the qubit. -->
+<!-- The model is shared and the subject is not. The algebra $M_2(\mathbb{C})$ is the algebra of complex-linear endomorphisms of $\mathbb{C}^2$, and this article is about $\mathbb{C}^2$ and not about the algebra. The article fixes the space, the three structures it carries and the four readings those structures produce: the bilinear cone, the Hermitian cone, the spinor of the Lorentz group and the state space of the two-level carrier. -->
 
 <a href="articles_maths/m2c-defining-representation-products-forms-norms.html">$M_2(\mathbb{C})$ Defining Representation : Products, Forms and Norms</a>
 <!-- The subject. Every quantity of the pair that involves two objects, and every one of them is a matrix of size two: the three pairings of two columns, the two pairings of two operators, the determinant as a quadratic form and the four norms of an operator. *$M_2(\mathbb{C})$ Defining Representation* writes the carrier, its basis and the five bases of the operator space; this article writes the pair; the third article, *$M_2(\mathbb{C})$ Defining Representation : Operators*, writes the two-sided family. -->
@@ -6658,13 +6642,13 @@
 <!-- The tensor product of two copies of $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ is not a biquaternion algebra, and there are two tensor products to compute. This article computes both: the complex one, $\mathbb{B}\otimes_{\mathbb{C}}\mathbb{B}\cong M_4(\mathbb{C})$, of complex dimension sixteen, and the real one, $\mathbb{B}\otimes_{\mathbb{R}}\mathbb{B}\cong M_4(\mathbb{C})\oplus M_4(\mathbb{C})$, of real dimension sixty-four. -->
 
 <a href="articles_maths/the-index-is-the-tensor-factor.html">The Index Is the Tensor Factor</a>
-<!-- A subsystem of a register is a factor of a tensor decomposition of its state space, and the number of qubits is the number of factors. The algebra alone does not fix that number. What fixes it is the pair of spaces -->
+<!-- A subsystem of a register is a factor of a tensor decomposition of its state space, and the number of two-level factors is the number of factors. The algebra alone does not fix that number. What fixes it is the pair of spaces -->
 
 <a href="articles_maths/the-register-is-a-peirce-family.html">The Register Is a Peirce Family</a>
 <!-- the complete family $\{P_k\}$ with $d=2^n$ values, $d^2$ lines and the rule $A_{kl}A_{mn}\subseteq\delta_{lm}A_{kn}$; the coarse idempotents $\Pi_b$ of rank $d/2$ and the recursion $M_{2^n}=M_2\otimes\cdots\otimes M_2$ as a maximal chain of coarse splits; the $(2d-3)!!$ binary arrangements, $1$, $15$, $135135$ at $d=2,4,8$; the frame group $t_kt_l^{-1}$ of dimension $d-1$, the local subgroup $n-1$ and the non-local remainder $d-n$; the Hermitian case with $d(d-1)/2$ off-diagonal parameters; the warning that value, line and subsystem are three different objects. -->
 
-<a href="articles_maths/the-partial-trace-of-a-multi-qubit-register.html">The Partial Trace Is a Sum of Corners: What a Multi-Qubit Reduction Discards</a>
-<!-- the reduction as $\sum_l(1\otimes Q_l)\rho(1\otimes Q_l)$ over one family; the discarded count $d_A^{2}(d_B^{2}-1)$, twelve at two qubits; the permutation and unitary invariances of the sum, and why they are the blindness of the sector; the first family not summed. -->
+<a href="articles_maths/the-partial-trace-of-a-multi-qubit-register.html">The Partial Trace Is a Sum of Corners: What a Multi-Factor Reduction Discards</a>
+<!-- the reduction as $\sum_l(1\otimes Q_l)\rho(1\otimes Q_l)$ over one family; the discarded count $d_A^{2}(d_B^{2}-1)$, twelve at two factors; the permutation and unitary invariances of the sum, and why they are the blindness of the sector; the first family not summed. -->
 
 
 #### Matrix Representations
@@ -7432,13 +7416,13 @@ Rows: I.1 the ambient algebra, II.1 the two regular families, IV.1 the two-sided
 <!-- effects and finite POVMs; the scalar probability rule; projective measurements and the rank-two obstruction; Naimark dilation with an ancilla of dimension equal to the outcome count; instruments and measurement channels. -->
 
 <a href="articles_maths/biquaternion-registers-tensor-products-partial-trace-and-entanglement.html">Biquaternion Registers: Tensor Products, Partial Trace and Entanglement</a>
-<!-- algebra and module tensor products; $\mathbb{B}^{\otimes n}\cong M_{2^n}(\mathbb{C})$; partial trace; Bell idempotents and the central involution; pure two-qubit entanglement and concurrence; copy-index and sector-label distinctions. -->
+<!-- algebra and module tensor products; $\mathbb{B}^{\otimes n}\cong M_{2^n}(\mathbb{C})$; partial trace; Bell idempotents and the central involution; pure two-factor entanglement and concurrence; copy-index and sector-label distinctions. -->
 
 <a href="articles_maths/biquaternion-entropy-inequalities-subadditivity-monogamy-and-the-cut-bound.html">Biquaternion Entropy Inequalities: Subadditivity, Monogamy and the Cut Bound</a>
-<!-- subadditivity and strong subadditivity; the balanced two-term and three-term one-excitation three-qubit examples; monogamy of concurrence and tangle; replica moments; the area/cut bound for a chain of qubits. -->
+<!-- subadditivity and strong subadditivity; the balanced two-term and three-term one-excitation three-factor examples; monogamy of concurrence and tangle; replica moments; the area/cut bound for a chain of two-level factors. -->
 
 <a href="articles_maths/biquaternion-accessible-information-the-holevo-bound-and-discord.html">Biquaternion Accessible Information: The Holevo Bound and Discord</a>
-<!-- ensembles, average states and the Holevo quantity; accessible information; the Holevo bound via relative-entropy data processing; the qubit ceiling in nats and bits; quantum mutual information and discord. -->
+<!-- ensembles, average states and the Holevo quantity; accessible information; the Holevo bound via relative-entropy data processing; the two-level ceiling in nats and bits; mutual information and discord. -->
 
 <a href="articles_maths/biquaternion-information-protocols-no-cloning-teleportation-and-error-correction.html">Biquaternion Information Protocols: No-Cloning, Teleportation and Error Correction</a>
 <!-- the no-cloning argument; Bell-idempotent resources; teleportation and superdense coding; unitary conjugation gates and circuits; Bell idempotents and a worked small error-correcting code. -->
@@ -7471,13 +7455,13 @@ Rows: I.1 the ambient algebra, II.1 the two regular families, IV.1 the two-sided
 <!-- the Peirce binary alphabet; Kraft's inequality and the source-coding theorem; diagonal-state coding; finite-model MDL and redundancy; Kolmogorov complexity as a general invariant. -->
 
 <a href="articles_maths/biquaternion-codes-rate-capacity-and-the-asymptotic-picture.html">Biquaternion Codes: Rate, Capacity and the Asymptotic Picture</a>
-<!-- binary Peirce block codes; Hamming, Singleton and Gilbert–Varshamov bounds; asymptotic rate; the binary symmetric channel capacity; classical-quantum channels and the Holevo capacity bound. -->
+<!-- binary Peirce block codes; Hamming, Singleton and Gilbert–Varshamov bounds; asymptotic rate; the binary symmetric channel capacity; state-valued channels and the Holevo capacity bound. -->
 
 <a href="articles_maths/biquaternion-method-of-types-and-the-counting-of-errors.html">Biquaternion Method of Types and the Counting of Errors</a>
 <!-- type classes and their binomial/multinomial counts; exponential type probabilities; finite-$n$ Sanov form; multiple error classes and the ternary entropy; the commuting-measurement scope. -->
 
 <a href="articles_maths/biquaternion-shearers-inequality-and-the-entropy-method.html">Biquaternion Shearer’s Inequality and the Entropy Method</a>
-<!-- Shearer's inequality for covering families; the Peirce measurement-record realization; Kahn's independent-set bound via the entropy method; comparison with quantum strong subadditivity. -->
+<!-- Shearer's inequality for covering families; the Peirce measurement-record realization; Kahn's independent-set bound via the entropy method; comparison with strong subadditivity. -->
 
 <a href="articles_maths/biquaternion-bit-accounting-congruence-dyadic-approximation-and-bit-loss.html">Biquaternion Bit Accounting: Congruence, Dyadic Approximation and Bit Loss</a>
 <!-- coordinate lattices for $\mathbb{B}\cong\mathbb{C}^4$; congruence modulo $2^q$; dyadic rounding and packing estimates; bit loss and the congruence fraction $\beta=b/(b+q)$; scope as coordinate accounting, not entanglement entropy. -->
@@ -8058,7 +8042,7 @@ Rows: I.1 the ambient algebra, II.1 the two regular families, IV.1 the two-sided
 <!-- the unitarity $(e^{tK})^{*}=e^{tK^{*}}=e^{-tK}$ of the exponential of an antisymmetric matrix and the subgroup law $e^{(s+t)K}=e^{sK}e^{tK}$; the differential equation $R'=KR$ with generator $R'(0)=K$, and $\det e^{tK}=1$; the conservation of the norm, the inner product and the Hilbert–Schmidt norm under conjugation; the spectrum $e^{it\theta_j}$ on the unit circle and the periodicity from commensurable angles; the planar formula $\cos(t\theta)\mathrm{I}+\sin(t\theta)J$ and the blockwise rotation; the tangent space $T_{\mathrm{I}}\mathrm{U}(n)=\{K:K^{*}=-K\}$ as the kernel of $H\mapsto H^{*}+H$; the case $n=2$ with one angle and the double cover. -->
 
 <a href="articles_maths/the-rotor-as-a-square-root-of-a-rotation-the-two-signs-and-the-double-cover.html">The Rotor as a Square Root of a Rotation: the Two Signs and the Double Cover</a>
-<!-- the square root $R=U\operatorname{diag}(e^{i\alpha_j/2})U^{*}$ of a rotation with $R^{2}=Q$, real and unitary; the two global signs $\pm R$, the determinant $\det(-R)=(-1)^{n}\det R$ and the quotient by $\{\pm\mathrm{I}\}$; the count of roots $2^{n}$ in the unitary case and $2^{m+\epsilon}$ in the real case; the double cover $\mathrm{Spin}(n)\to\mathrm{SO}(n)$, the doubling $\alpha\mapsto2\alpha$ at $n=2$ and $\mathrm{SU}(2)\to\mathrm{SO}(3)$ through $R_{jk}=\tfrac12\operatorname{tr}(\sigma_jU\sigma_kU^{*})$; the case $n=2$ with the qubit and the two corners of the biquaternion frame. -->
+<!-- the square root $R=U\operatorname{diag}(e^{i\alpha_j/2})U^{*}$ of a rotation with $R^{2}=Q$, real and unitary; the two global signs $\pm R$, the determinant $\det(-R)=(-1)^{n}\det R$ and the quotient by $\{\pm\mathrm{I}\}$; the count of roots $2^{n}$ in the unitary case and $2^{m+\epsilon}$ in the real case; the double cover $\mathrm{Spin}(n)\to\mathrm{SO}(n)$, the doubling $\alpha\mapsto2\alpha$ at $n=2$ and $\mathrm{SU}(2)\to\mathrm{SO}(3)$ through $R_{jk}=\tfrac12\operatorname{tr}(\sigma_jU\sigma_kU^{*})$; the case $n=2$ with the two-level state and the two corners of the biquaternion frame. -->
 
 <a href="articles_maths/rotors-acting-on-the-bivector-space-the-adjoint-action.html">Rotors Acting on the Bivector Space: the Adjoint Action</a>
 <!-- A rotation acts on the bivectors by $K\mapsto QKQ^{\mathsf T}$, that action preserves the Killing form, so it is an orthogonal map of the space of bivectors, and at $n=3$ it is nothing but the rotation itself acting on $\mathbb{R}^{3}$. -->

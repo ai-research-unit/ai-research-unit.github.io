@@ -2,7 +2,7 @@
 
 ## Introduction
 
-A binary Peirce alphabet is the classical shadow of the two primitive idempotents of a biquaternion Peirce basis. Block codes over that alphabet have a rate, a minimum distance and the classical Hamming, Singleton and Gilbert–Varshamov bounds. Passing to noisy transmission gives the classical capacity of a discrete memoryless channel and, in the biquaternion layer, the Holevo quantity and Holevo capacity of a classical-quantum channel. This article proves the coding bounds, states the noisy-channel coding theorem for the binary symmetric channel, defines the Holevo bound and its biquaternion specialization, and distinguishes code rate, classical capacity, quantum capacity and entanglement-assisted capacity.
+A binary Peirce alphabet is the classical shadow of the two primitive idempotents of a biquaternion Peirce basis. Block codes over that alphabet have a rate, a minimum distance and the classical Hamming, Singleton and Gilbert–Varshamov bounds. Passing to noisy transmission gives the classical capacity of a discrete memoryless channel and, in the biquaternion layer, the Holevo quantity and Holevo capacity of a state-valued channel indexed by a classical input. This article proves the coding bounds, states the noisy-channel coding theorem for the binary symmetric channel, defines the Holevo bound and its biquaternion specialization, and distinguishes code rate, classical capacity and the state-transmission capacities.
 
 The measurement and accessible-information conventions are those of *Biquaternion Measurements* and *Biquaternion Accessible Information*. Entropies are in bits when logarithms are base $2$, and in nats when they are natural.
 
@@ -120,9 +120,9 @@ At $p=0$, $C=1$; at $p=1/2$, $C=0$; at $p=1$, $C=1$ (the channel is deterministi
 
 **Proof of the BSC formula.** For uniform input, $H(X)=1$ and $H(Y|X)=H_2(p)$ because given $X$ the output is $X$ with probability $1-p$ and $1-X$ with probability $p$; hence $I(X:Y)=1-H_2(p)$. For nonuniform input the output is a binary channel whose conditional entropies are still $H_2(p)$ (each row is a permutation of $(1-p,p)$), so $H(Y|X)=H_2(p)$ and $I(X:Y)=H(Y)-H_2(p)\le1-H_2(p)$, with equality at uniform input.
 
-## The Biquaternion Classical-Quantum Layer
+## The Biquaternion State-Valued Layer
 
-**Definition (classical-quantum channel).** A **classical-quantum (cq) channel** with classical input $x\in\mathcal X$ is a map
+**Definition (state-valued channel).** A **state-valued channel** with input $x\in\mathcal X$ is a map
 $$
 x\longmapsto\tilde\rho_x\in\mathbb B_\Psi,\qquad \tilde\rho_x\ge0,\quad 2\,\mathrm{Sc}(\tilde\rho_x)=1.
 $$
@@ -170,14 +170,14 @@ The accessible information is strictly smaller than $\chi$; the Holevo bound is 
 | code rate | $R=(\log_2M)/n$ | defined; classical bounds proved |
 | classical capacity | max achievable rate of a classical channel | BSC formula proved; general coding theorem stated |
 | classical capacity of a cq channel | $C_H=\max_p\chi$ | Holevo upper bound proved; HSW achievability stated |
-| quantum capacity | max rate of reliable quantum state transmission | not treated; no assertion |
+| state-transmission capacity | max rate of reliable state transmission | not treated; no assertion |
 | entanglement-assisted capacity | max classical rate with shared entanglement | not treated; no assertion |
 
-A code rate is a property of a fixed block code; a capacity is an asymptotic optimisation over all codes and input distributions. The Holevo quantity bounds accessible information for a single ensemble, while $C_H$ is its maximum over ensembles. The quantum capacity and entanglement-assisted capacity require further theorems (coherent information, teleportation-assisted coding) and are outside the scope of this article.
+A code rate is a property of a fixed block code; a capacity is an asymptotic optimisation over all codes and input distributions. The Holevo quantity bounds accessible information for a single ensemble, while $C_H$ is its maximum over ensembles. The state-transmission capacities require further theorems (coherent information, shared-resource coding) and are outside the scope of this article.
 
 ## Summary
 
-The binary Peirce alphabet supports block codes with rate $R=(\log_2M)/n$ and minimum distance $d$. Hamming, Singleton and Gilbert–Varshamov give the classical bounds $R\le1-H_2(\delta/2)+o(1)$, $R\le1-\delta+1/n$ and $R\ge1-H_2(\delta)-o(1)$. The binary symmetric channel has capacity $1-H_2(p)$ bits per use. For a biquaternion classical-quantum channel $x\mapsto\tilde\rho_x$, the Holevo quantity $\chi=S(\tilde\rho_{\mathrm{avg}})-\sum p_xS(\tilde\rho_x)$ upper bounds accessible information and its maximum $C_H$ bounds the classical capacity; orthogonal ensembles attain one bit with orthogonal pure states. Code rate, classical capacity, Holevo capacity, quantum capacity and entanglement-assisted capacity are distinct notions.
+The binary Peirce alphabet supports block codes with rate $R=(\log_2M)/n$ and minimum distance $d$. Hamming, Singleton and Gilbert–Varshamov give the classical bounds $R\le1-H_2(\delta/2)+o(1)$, $R\le1-\delta+1/n$ and $R\ge1-H_2(\delta)-o(1)$. The binary symmetric channel has capacity $1-H_2(p)$ bits per use. For a biquaternion state-valued channel $x\mapsto\tilde\rho_x$, the Holevo quantity $\chi=S(\tilde\rho_{\mathrm{avg}})-\sum p_xS(\tilde\rho_x)$ upper bounds accessible information and its maximum $C_H$ bounds the classical capacity; orthogonal ensembles attain one bit with orthogonal pure states. Code rate, classical capacity and the state-transmission capacities are distinct notions.
 
 ## Further Reading
 

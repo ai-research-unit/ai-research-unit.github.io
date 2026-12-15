@@ -2,7 +2,7 @@
 
 ## Introduction
 
-A **Gibbs state** is the state of maximal entropy at fixed mean energy, or equivalently the state that minimizes the free energy. In the biquaternion algebra the Hamiltonian is a Hermitian element $H\in\mathbb B_\Psi$, the exponential is the spectral exponential of the two-point spectrum, and the normalising factor is the partition function. This article defines the Gibbs state, proves the variational principle, introduces the modular Hamiltonian $K=-\log\tilde\rho$, and computes the qubit example explicitly.
+A **Gibbs state** is the state of maximal entropy at fixed mean energy, or equivalently the state that minimizes the free energy. In the biquaternion algebra the Hamiltonian is a Hermitian element $H\in\mathbb B_\Psi$, the exponential is the spectral exponential of the two-point spectrum, and the normalising factor is the partition function. This article defines the Gibbs state, proves the variational principle, introduces the modular Hamiltonian $K=-\log\tilde\rho$, and computes the two-level example explicitly.
 
 The state, entropy and relative-entropy conventions are those of *Biquaternion Information Theory: States, Entropy and Relative Entropy*. At the element level the scalar convention is $2\,\mathrm{Sc}$ (the trace belongs to the named matrix image) and the algebra is $\mathbb B\cong M_2(\mathbb C)$.
 
@@ -119,7 +119,7 @@ e^{-\beta(H_1\otimes e+e\otimes H_2)}
 $$
 and the multiplicative partition function $Z_{12}=Z_1Z_2$.
 
-## The Qubit Example
+## The Two-Level Example
 
 Let the Hamiltonian be
 $$
@@ -182,7 +182,7 @@ in agreement with the direct relative entropy, as the variational identity requi
 
 ## Summary
 
-| object | formula | qubit value at $x=e^{-\beta\omega}$ |
+| object | formula | two-level value at $x=e^{-\beta\omega}$ |
 | --- | --- | --- |
 | partition function | $Z=2\,\mathrm{Sc}(e^{-\beta H})$ | $1+x$ |
 | Gibbs state | $\tilde\rho_\beta=e^{-\beta H}/Z$ | $(p_0,p_1)=(1/(1+x),x/(1+x))$ |

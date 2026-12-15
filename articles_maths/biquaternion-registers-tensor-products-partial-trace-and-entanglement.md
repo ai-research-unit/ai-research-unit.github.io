@@ -2,7 +2,7 @@
 
 ## Introduction
 
-Two biquaternion systems compose over the complex scalars, not as another biquaternion algebra. This article fixes the register algebra, the auxiliary module on which its matrix image acts, the four Bell idempotents and the sign condition that selects them, the partial trace, and the pure-state entanglement measures. States are elements of the Hermitian slice of the register algebra; module vectors are used only as auxiliary amplitude representatives. It is the algebraic source of the two-qubit calculations used in the later articles on entropy inequalities, protocols and channels.
+Two biquaternion systems compose over the complex scalars, not as another biquaternion algebra. This article fixes the register algebra, the auxiliary module on which its matrix image acts, the four Bell idempotents and the sign condition that selects them, the partial trace, and the pure-state entanglement measures. States are elements of the Hermitian slice of the register algebra; module vectors are used only as auxiliary amplitude representatives. It is the algebraic source of the two-factor calculations used in the later articles on entropy inequalities, protocols and channels.
 
 The convention is that of *The Tensor Product of Two Biquaternion Algebras*. The complex tensor product is written
 $$
@@ -52,11 +52,11 @@ cut the real algebra into two summands. On the complex tensor product $\mathsf J
 
 The algebra $\mathbb B\cong M_2(\mathbb C)$ is simple and has a unique irreducible module, the two-dimensional complex module $S\cong\mathbb C^2$. Every finite-dimensional $\mathbb B$-module is a direct sum of copies of $S$, so its complex dimension is even. Hence no three-dimensional complex module exists: a qutrit cannot be the defining carrier of a single biquaternion algebra.
 
-A three-level system can appear only inside a larger matrix algebra or as a subalgebra or projected sector of a tensor power, such as $\mathbb B\otimes_{\mathbb C}\mathbb B\cong M_4(\mathbb C)$, and not as a fundamental module of $\mathbb B$ itself. This is the finite-dimensional boundary of the framework, and it is why the finite-dimensional information theory of $\mathbb B$ is a qubit theory with multi-qubit registers rather than a theory of arbitrary $d$-level carriers.
+A three-level system can appear only inside a larger matrix algebra or as a subalgebra or projected sector of a tensor power, such as $\mathbb B\otimes_{\mathbb C}\mathbb B\cong M_4(\mathbb C)$, and not as a fundamental module of $\mathbb B$ itself. This is the finite-dimensional boundary of the framework, and it is why the finite-dimensional information theory of $\mathbb B$ is a two-level theory with multi-factor registers rather than a theory of arbitrary $d$-level carriers.
 
-## Two-Qubit States and Bell Idempotents
+## Two-Factor States and Bell Idempotents
 
-**Definition.** A **two-qubit state** is an element $\tilde\rho\in(\mathbb B\otimes_{\mathbb C}\mathbb B)_\Psi$ that is positive and satisfies
+**Definition.** A **two-factor state** is an element $\tilde\rho\in(\mathbb B\otimes_{\mathbb C}\mathbb B)_\Psi$ that is positive and satisfies
 $$
 4\,\mathrm{Sc}(\tilde\rho)=1.
 $$
@@ -100,7 +100,7 @@ $$
 $$
 for every $\epsilon$. Indeed only the term $e_t\otimes e_t$ survives the partial trace, because the scalar convention $2\,\mathrm{Sc}(\vec e_k)=0$; hence $\frac14\cdot 2e_t=\frac12e_t$.
 
-**Sign blindness.** All four Bell idempotents reduce to the same maximally mixed single-qubit state $e_t/2$. The sign $\epsilon$ lives entirely in the correlated terms and is invisible to the partial trace.
+**Sign blindness.** All four Bell idempotents reduce to the same maximally mixed single-factor state $e_t/2$. The sign $\epsilon$ lives entirely in the correlated terms and is invisible to the partial trace.
 
 ## Partial Trace and Its Conventions
 
@@ -126,7 +126,7 @@ $$
 $$
 The partial trace over $A$ is defined symmetrically.
 
-**Proposition (reduction of a state).** If $\tilde\rho$ is a two-qubit state, then $\tilde\rho_A=\operatorname{Tr}_B\tilde\rho$ is a single-qubit state:
+**Proposition (reduction of a state).** If $\tilde\rho$ is a two-factor state, then $\tilde\rho_A=\operatorname{Tr}_B\tilde\rho$ is a single-factor state:
 $$
 \tilde\rho_A\ge0,\qquad 2\,\mathrm{Sc}(\tilde\rho_A)=1.
 $$
@@ -146,7 +146,7 @@ which is the sum of the diagonal corners with the second index forgotten. This i
 
 Let a pure state of the register be a rank-one Hermitian idempotent $\tilde\rho_{AB}$ in the two-factor Hermitian slice. In the declared computational matrix display, represent it by a coefficient matrix $c=(c_{ab})$ of unit Frobenius norm; the idempotent and its reductions depend only on the associated rank-one element, not on the phase of an amplitude representative.
 
-**Definition.** The **concurrence** of the pure two-qubit state is
+**Definition.** The **concurrence** of the pure two-factor state is
 $$
 C=2\,|\det c|.
 $$
@@ -164,7 +164,7 @@ The same formula holds for $\tilde\rho_B$.
 
 *Proof.* The reduced density matrices have the same nonzero eigenvalues, and the two eigenvalues sum to $1$ with product $\det\tilde\rho_A=|\det c|^2=C^2/4$. Thus $\lambda_\pm$ are the roots of $\lambda^2-\lambda+C^2/4=0$, giving the display.
 
-**Proposition (entanglement is correlation).** For a pure two-qubit state $\tilde\rho_{AB}$,
+**Proposition (entanglement is correlation).** For a pure two-factor state $\tilde\rho_{AB}$,
 $$
 S(\tilde\rho_A)=S(\tilde\rho_B)=\frac12 I(A:B),
 \qquad
@@ -192,4 +192,3 @@ The mutual information is therefore twice the entropic entanglement.
 - [The Three Forms on the Square](the-three-forms-on-the-square-of-two-qubits.html). Concurrence and the alternating form.
 - [Biquaternion Information Theory: States, Entropy and Relative Entropy](biquaternion-information-theory-states-entropy-and-relative-entropy.html). Entropy and relative entropy for the reductions.
 - [Biquaternion Entropy Inequalities: Subadditivity, Monogamy and the Cut Bound](biquaternion-entropy-inequalities-subadditivity-monogamy-and-the-cut-bound.html). The inequalities that use the mutual information defined here.
-- [Bipartite Entanglement: Schmidt Decomposition, Reduced States and the Cut Bound](bipartite-entanglement-schmidt-decomposition-and-reduced-states.html). The arbitrary-dimension Schmidt decomposition, pure-state entropy equality and the cut bound that this article specialises to the biquaternion dimension two.

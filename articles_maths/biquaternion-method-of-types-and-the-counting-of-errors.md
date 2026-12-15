@@ -185,7 +185,7 @@ The type calculus above is a statement about a finite classical alphabet. In the
 
 1. **Fixed Peirce measurement.** Choose a Peirce basis $\{\widetilde\Pi_{\mathrm{id},a}\}$ and consider the outcome probabilities $p_a=2\,\mathrm{Sc}(\widetilde\Pi_{\mathrm{id},a}\tilde\rho)$ of a diagonal state $\tilde\rho=\sum p_a\widetilde\Pi_{\mathrm{id},a}$. Then the $n$-copy outcome string has the product law $p^{\otimes n}$, and all type statements apply exactly.
 2. **General diagonal state and POVM.** For a diagonal state and a general POVM, the outcome probabilities are still a finite probability vector, but the correspondence between the outcome alphabet and orthogonal Peirce projectors is replaced by the POVM effects; the type calculus still applies to the outcomes, with source $p_a=2\,\mathrm{Sc}(E_a\tilde\rho)$.
-3. **Noncommuting states.** For a general noncommuting state, a measurement still produces a classical outcome sequence with a product law for fixed POVM, so the type calculus applies to the *measured* distribution. It does not give type classes of the quantum state itself, and no assertion is made about a noncommuting quantum method of types.
+3. **Noncommuting states.** For a general noncommuting state, a measurement still produces a classical outcome sequence with a product law for fixed POVM, so the type calculus applies to the *measured* distribution. It does not give type classes of the state itself, and no assertion is made about a noncommuting method of types.
 
 The distinction is the same as in *Biquaternion Measurements*: probabilities are defined by effects and states; sequences of outcomes are classical once the measurement is fixed.
 

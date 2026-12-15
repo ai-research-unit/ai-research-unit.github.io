@@ -205,18 +205,18 @@ A unitary channel $\mathcal U(\tilde\rho)=U\tilde\rho U^*$ preserves the spectru
 
 For $P_0$ as above, $\mathcal R_{P_0}$ has Kraus rank two and Choi eigenvalues $1$ and $1$ (its Kraus operators are two corner matrix units in a declared Peirce basis). It is non-unital and sends every state to $P_0$.
 
-## The Operational Quantum–Classical Divide
+## The Operational State–Record Divide
 
 For a bipartite state on $\mathbb B\otimes\mathbb B$, the algebra supplies two kinds of operation on the two factors: an idempotent projective measurement and a $*$-unitary filtering. In the algebra the operational distinction between entanglement and classical non-separability is read as follows:
 
-- **quantum entanglement:** both factors support projective measurements, and the correlations are statistical over an ensemble;
+- **non-separability:** both factors support projective measurements, and the correlations are statistical over an ensemble;
 - **classical non-separability:** one factor supports a projective measurement and the other only a $*$-unitary filtering or sorting operation, and the correlation between the filter setting and the outcome is deterministic.
 
 This is a statement about the operations, not about the non-separability of the state alone. The algebra contains both operations — the two-sided idempotent action and the conjugation by a $*$-unitary — and the criterion uses only that dictionary. It is a kinematic criterion and does not select a dynamics.
 
 ## Capacity: What the Channel Gives and What It Does Not
 
-The **classical capacity** of a channel is the supremum of achievable classical transmission rates; the **Holevo quantity** is the upper bound for ensembles of states in the Hermitian slice; the **quantum capacity** concerns transmission of those states. These are three different quantities. This article uses the channel only to define the object and to state the entropy monotonicity. Precise coding asymptotics for the binary Peirce alphabet are in *Biquaternion Codes: Rate, Capacity and the Asymptotic Picture*, and the Holevo bound is in *Biquaternion Accessible Information: The Holevo Bound and Discord*. No general quantum capacity theorem is asserted here.
+The **classical capacity** of a channel is the supremum of achievable classical transmission rates; the **Holevo quantity** is the upper bound for ensembles of states in the Hermitian slice; the **state-transmission capacity** concerns transmission of those states. These are three different quantities. This article uses the channel only to define the object and to state the entropy monotonicity. Precise coding asymptotics for the binary Peirce alphabet are in *Biquaternion Codes: Rate, Capacity and the Asymptotic Picture*, and the Holevo bound is in *Biquaternion Accessible Information: The Holevo Bound and Discord*. No general state-transmission capacity theorem is asserted here.
 
 ## Worked Summary
 

@@ -68,7 +68,7 @@ directories, `git status` is clean, and the per-shard report is written.
 - `ai-physics-review`
 - `why-biquaternions`
 - `why-complexify-spacetime`
-- `the-quantum-relativity-tension-and-the-biquaternion-framework`
+- `the-relativity-quantum-tension-and-the-biquaternion-framework`
 - `the-biquaternion-universe-as-an-improvement-of-the-quaternionic-quantum-theory`
 - `a-brief-history-of-biquaternions-in-physics`
 - `the-unit-metric-in-the-biquaternion-universe`

@@ -1,8 +1,8 @@
-# __The Partial Trace Is a Sum of Corners: What a Multi-Qubit Reduction Discards__
+# __The Partial Trace Is a Sum of Corners: What a Multi-Factor Reduction Discards__
 
 ## Introduction
 
-**What this article is.** One identity, its count, and the reason it is blind. *The Register Is a Peirce Family* reads a complete family of idempotents as a register; *The Informational Sector: Multi-Qubit Composition, Entanglement and Entropy* uses the partial trace as the reduction and states that it forgets the sign of a sector. This article states the reduction *in the language of the family*, which is where the blindness becomes visible as a property of a sum and not as a property of an operator.
+**What this article is.** One identity, its count, and the reason it is blind. *The Register Is a Peirce Family* reads a complete family of idempotents as a register; the reduction over one factor is the partial trace, and it forgets the sign of a sector. This article states the reduction *in the language of the family*, which is where the blindness becomes visible as a property of a sum and not as a property of an operator.
 
 **The claim, in three parts.**
 
@@ -11,7 +11,7 @@ $$
 \operatorname{Tr}_B(\rho)=\sum_l (1\otimes Q_l)\,\rho\,(1\otimes Q_l),
 $$
 with the labels $l$ discarded after the sum.
-2. **The count is $d_A^{2}(d_B^{2}-1)$.** A joint state carries $d_A^{2}d_B^{2}-1$ real parameters and its reduction $d_A^{2}-1$; the difference is what the sum throws away, and at two qubits it is twelve.
+2. **The count is $d_A^{2}(d_B^{2}-1)$.** A joint state carries $d_A^{2}d_B^{2}-1$ real parameters and its reduction $d_A^{2}-1$; the difference is what the sum throws away, and at two factors it is twelve.
 3. **The blindness is the reason the sum has no inverse.** The sum over $l$ is invariant under $Q_l\mapsto -Q_l$ and under any permutation of the labels, so no information about *which* corner was which survives. That is the algebraic content of the corpus's statement that a reduction carries no record of the sector.
 
 **What is used and what is new.** The families are the corpus's; the partial trace is the corpus's. New here: the identity as a sum of corners, the parameter count, and the observation that the blindness is a permutation invariance of a finite sum rather than an analytic fact about a linear map.
@@ -54,7 +54,7 @@ real parameters. The formula is exact and it is the one the corpus quotes case b
 | $2$ | $4$ | $8$ | $3$ | $30$ |
 | $4$ | $4$ | $16$ | $15$ | $240$ |
 
-**The reading.** At two qubits the reduction keeps three numbers and discards twelve: three for the marginal of $B$ and nine correlations, which is the decomposition of the parent article. The count says that the discarded part is not "noise" but a structured object of dimension $d_A^{2}(d_B^{2}-1)$, and at $d_A=d_B=4$ it is larger than the kept part by a factor of sixteen.
+**The reading.** At two factors the reduction keeps three numbers and discards twelve: three for the marginal of $B$ and nine correlations, which is the decomposition of the parent article. The count says that the discarded part is not "noise" but a structured object of dimension $d_A^{2}(d_B^{2}-1)$, and at $d_A=d_B=4$ it is larger than the kept part by a factor of sixteen.
 
 **The limiting case.** At $d_B=1$ the formula gives zero, and correctly: a reduction over a one-dimensional factor is the identity.
 
@@ -96,4 +96,3 @@ The article is an identity and a count. It does not treat the conditional states
 - [The Register Is a Peirce Family](the-register-is-a-peirce-family.html). The family, its values and its lines.
 - [The Index Is the Tensor Factor](the-index-is-the-tensor-factor.html). Why the joint algebra has degree $d_Ad_B$.
 - [The Peirce Decomposition in $n$ Dimensions](the-peirce-decomposition-in-n-dimensions.html). The corners and their multiplication.
-- [Bipartite Entanglement: Schmidt Decomposition, Reduced States and the Cut Bound](bipartite-entanglement-schmidt-decomposition-and-reduced-states.html). The arbitrary-dimension partial trace, the Schmidt decomposition and the spectra of the two reductions.

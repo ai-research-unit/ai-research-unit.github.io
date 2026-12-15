@@ -2,7 +2,7 @@
 
 ## Introduction
 
-**A register of $n$ qubits is a complete family of $d=2^{n}$ rank-one idempotents, together with a grouping of the family into $n$ binary digits.** The family is what the Peirce decomposition of $M_{d}(\mathbb{C})$ is built from: it gives $d$ values and $d^{2}$ lines. The grouping is what turns those values into a tensor decomposition. The first is algebra; the second is a choice among $\left(2d-3\right)!!$ hierarchical arrangements, and the choice is the register.
+**A register of $n$ two-level factors is a complete family of $d=2^{n}$ rank-one idempotents, together with a grouping of the family into $n$ binary digits.** The family is what the Peirce decomposition of $M_{d}(\mathbb{C})$ is built from: it gives $d$ values and $d^{2}$ lines. The grouping is what turns those values into a tensor decomposition. The first is algebra; the second is a choice among $\left(2d-3\right)!!$ hierarchical arrangements, and the choice is the register.
 
 The article states the decomposition and its counts, then shows how a binary refinement of the family produces the factors of [The Index Is the Tensor Factor](the-index-is-the-tensor-factor.html). Nothing here is a new construction: the lines are [The Peirce Decomposition in $n$ Dimensions](the-peirce-decomposition-in-n-dimensions.html), the coordinates are [Spinors as Peirce Coordinates in $n$ Dimensions](spinors-as-peirce-coordinates-in-n-dimensions.html), and the freedom of the basis is [The Frame, the Simple Nilpotents and the Frame Group of $M_{n}(\mathbb{C})$](the-frame-the-simple-nilpotents-and-the-frame-group-of-mnc.html). What is new is the reading: the register is the family plus the refinement.
 
@@ -37,7 +37,7 @@ with the mixed products square-zero. The diagonal lines $A_{kk}=\mathbb{C}P_{k}$
 | $3$ | $8$ | $8$ | $64$ | $56$ |
 | $4$ | $16$ | $16$ | $256$ | $240$ |
 
-**The distinction that the table enforces.** *Value* is a label on an idempotent: one system, one value per line. *Line* is a transition: an operator, not a label. *Subsystem* is a factor of the tensor decomposition, and it is none of the two. Conflating the three is the commonest error in reading the multi-qubit literature, and the counts above are separated so that they cannot be conflated silently.
+**The distinction that the table enforces.** *Value* is a label on an idempotent: one system, one value per line. *Line* is a transition: an operator, not a label. *Subsystem* is a factor of the tensor decomposition, and it is none of the two. Conflating the three is the commonest error in reading the multi-factor literature, and the counts above are separated so that they cannot be conflated silently.
 
 ## The Binary Refinement
 
@@ -109,7 +109,7 @@ The table is the exact statement of what a local basis change is: one parameter 
 
 **The same counts over $\mathbb{R}$.** When the family is required to be Hermitian, $P_{k}=P_{k}^{*}$, the frame group is replaced by its compact real form $(S^{1})^{d-1}$, the local subgroup by $(S^{1})^{n-1}$, and the dimensions in the table are unchanged as real dimensions. The lines $A_{kl}$ are then paired by the star, $A_{kl}^{*}=A_{lk}$, which halves the number of independent off-diagonal parameters: $d(d-1)/2$ complex parameters in place of $d(d-1)$. At $d=4$ that is six in place of twelve.
 
-**The count at $n=2$.** Four values, two pairs, sixteen lines, six Hermitian off-diagonal parameters, one local phase, two non-local parameters. These are the numbers the two-qubit state space inherits: three real parameters per factor from the Bloch ball, and the rest from the correlations. The full count for the state is $15$; the count here is for the *basis*, not the state, and the two must not be added.
+**The count at $n=2$.** Four values, two pairs, sixteen lines, six Hermitian off-diagonal parameters, one local phase, two non-local parameters. These are the numbers the two-factor state space inherits: three real parameters per factor from the Bloch ball, and the rest from the correlations. The full count for the state is $15$; the count here is for the *basis*, not the state, and the two must not be added.
 
 ## What the Article Does Not Do
 

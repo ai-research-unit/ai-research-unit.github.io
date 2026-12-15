@@ -87,7 +87,7 @@ $$
 
 *Proof.* Entrywise, $B(\bar u,v)=\sum_j\bar u_jv_j=\overline{H(u,v)}$ because $H(u,v)=\sum_j u_j\overline{v_j}$; $H(\bar u,v)=\sum_j\bar u_j\overline{v_j}=\overline{B(u,v)}$; conjugating $B(u,v)=\sum_j u_jv_j$ gives $\sum_j\bar u_j\bar v_j=B(\bar u,\bar v)$, and the same line gives the fourth identity; the fifth is the fourth read on $\omega$, whose coefficients are the same products in the other order. ∎
 
-**Remark (why the two readings of the pair use two forms).** The conjugation is an anti-linear map of the carrier, and it carries $B$ to the conjugate of $H$ and back. **The bilinear cone of the pair uses $B$ and the qubit reading uses $H$, and the two are exchanged by the conjugation**, at the price of conjugating the value.
+**Remark (why the two readings of the pair use two forms).** The conjugation is an anti-linear map of the carrier, and it carries $B$ to the conjugate of $H$ and back. **The bilinear cone of the pair uses $B$ and the state reading uses $H$, and the two are exchanged by the conjugation**, at the price of conjugating the value.
 
 **Remark (the pairs of arguments).** The three pairings and the two choices of conjugated argument give six bilinear objects; the proposition shows that they are the three and their three conjugates. **There is no seventh object, and no pairing of the carrier is missing from the list.**
 
@@ -97,7 +97,7 @@ $$
 
 | Form | Isometry group | Isotropic set | The reading |
 |---|---|---|---|
-| $H$ | $\mathrm{U}(2)$ | $\{0\}$ | the qubit, with the pure states as the rank-one projectors |
+| $H$ | $\mathrm{U}(2)$ | $\{0\}$ | the two-level state model, with the pure states as the rank-one projectors |
 | $B$ | $\mathrm{O}(2,\mathbb{C})$ | two complex lines | the bilinear cone $u\digamma_{\mathrm{map}}^{\mathsf T}$ |
 | $\omega$ | $\mathrm{SL}_2(\mathbb{C})$ | every complex line | the spinor and the Lorentz group |
 

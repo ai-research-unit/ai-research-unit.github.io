@@ -2,7 +2,7 @@
 
 ## Introduction
 
-The Gibbs state of the preceding article is characterised by an analytic boundary condition on its correlation functions: the **KMS condition**. In the finite-dimensional biquaternion algebra the condition is an exact identity, not an asymptotic statement, because every matrix element of $e^{itH}$ is an entire function of $t$. This article states the condition, proves that the Gibbs state satisfies it and is the unique state that does, constructs the modular flow attached to a faithful state, and verifies the boundary condition on the qubit example.
+The Gibbs state of the preceding article is characterised by an analytic boundary condition on its correlation functions: the **KMS condition**. In the finite-dimensional biquaternion algebra the condition is an exact identity, not an asymptotic statement, because every matrix element of $e^{itH}$ is an entire function of $t$. This article states the condition, proves that the Gibbs state satisfies it and is the unique state that does, constructs the modular flow attached to a faithful state, and verifies the boundary condition on the two-level example.
 
 The convention is the finite-dimensional one of *Thermality: The KMS Condition and the Modular Flow*. The algebra is $\mathbb B\cong M_2(\mathbb C)$ or a tensor power $\mathbb B^{\otimes n}\cong M_{2^n}(\mathbb C)$; the state functional is
 $$
@@ -126,7 +126,7 @@ $$
 
 *Proof.* Insert $\tilde\rho_\beta=e^{-\beta H}/Z$ and use the commutation of $e^{\tau H}$ with $H$. For the first identity, cyclicity gives $G(\tau+\beta)=G(\tau)$. For the second, insert the trace and change variables.
 
-## The Qubit Example
+## The Two-Level Example
 
 Take
 $$

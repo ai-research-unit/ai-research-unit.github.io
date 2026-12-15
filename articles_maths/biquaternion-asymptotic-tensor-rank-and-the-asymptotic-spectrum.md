@@ -147,7 +147,7 @@ The minimum is attained, and the spectrum is a compact Hausdorff space in the to
 
 **What the spectrum contains.**
 - The flattening ranks $\tilde\rho_{A:B}$ (suitably normalized on simple tensors) are spectral points; they give the lower bounds of the previous section.
-- The **quantum functionals** built from the entropy of the reduced slices of a tensor, and the **support functionals**, are further spectral points; they are multiplicative and monotone.
+- The **entropy functionals** built from the entropy of the reduced slices of a tensor, and the **support functionals**, are further spectral points; they are multiplicative and monotone.
 - The minimum over the spectrum is the asymptotic rank; it can be strictly smaller than the ordinary rank, which is the content of Strassen's asymptotic rank problem.
 
 ## Warnings and Scope

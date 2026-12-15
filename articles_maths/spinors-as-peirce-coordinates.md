@@ -97,7 +97,7 @@ for a declared unit imaginary direction $\vec u$, and each part is an elementary
 
 **Remark ($N=4$).** The same two definitions cover the four-dimensional case. There the Peirce carrier is of dimension four and of spin $\tfrac32$ under the chain, while the volume element splits it $2+2$ into two half-spin modules of spin $\tfrac12$ (*Spinors as Coordinates in $M_4(\mathbb{C})$*, §*The Clifford reading*). The elementary spinor is the half-spin module of dimension two; the Dirac spinor is the module that splits into the two halves.
 
-## The Two Corners as a Qubit
+## The Two Corners as a Two-Level State
 
 **The two Peirce components of a Dirac spinor are the two corners of a two-level system.** With the declared direction $\vec u_{\mathrm r}$ and the oriented pair $\vec u_{\mathrm r2},\vec u_{\mathrm r3}$, the four Peirce elements act on the two components as the four matrix units act on a column; the two diagonal corners carry the weights and the two mixed corners carry the coherences.
 
@@ -129,7 +129,7 @@ $$
 h_k^{2}=\tfrac14e_t,\qquad \{h_j,h_k\}=0\ (j\neq k),\qquad [h_1,h_2]=i\,h_3,\quad [h_2,h_3]=i\,h_1,\quad [h_3,h_1]=i\,h_2 ,
 $$
 
-the relations of $\mathfrak{su}(2)$ with Hermitian generators; the commutator of two Hermitian elements is anti-Hermitian, which is why the right-hand side carries the $i$. The triple is the qubit's three spin directions, and the frame is a choice of all three.
+the relations of $\mathfrak{su}(2)$ with Hermitian generators; the commutator of two Hermitian elements is anti-Hermitian, which is why the right-hand side carries the $i$. The triple is the three spin directions of a two-level state, and the frame is a choice of all three.
 
 **The ladder moves the label and leaves the state set.** With the value read as the column, left multiplication raises and lowers:
 

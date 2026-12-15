@@ -10,7 +10,7 @@ $$
 
 and the common scalar of the three $t_{i}$ acts trivially, so the effective group is $(\mathbb{C}^{\times})^{2}$. Its two parameters are $\lambda_{1}=t_{1}/t_{2}$ and $\lambda_{2}=t_{2}/t_{3}$; the third ratio is the product $\lambda_{1}\lambda_{2}$, and there is no third independent scalar. The idempotents do not depend on $\lambda_{1},\lambda_{2}$.
 
-This article reads the frame group on the Peirce coordinates, identifies the frame invariant combinations of the off-diagonal entries, proves that the Peirce table is unchanged, compares the two-parameter frame group with the single $\lambda$ of the biquaternion algebra, and separates the frame group from the global phase of a quantum state. The frame and the simple nilpotents are *The Frame, the Simple Nilpotents and the Frame Group of $M_3(\mathbb{C})$*; the Peirce decomposition is *The Peirce Decomposition of $M_{3}(\mathbb{C})$*; the corner is *The $M_{2}$ Corner of $M_{3}(\mathbb{C})$*.
+This article reads the frame group on the Peirce coordinates, identifies the frame invariant combinations of the off-diagonal entries, proves that the Peirce table is unchanged, compares the two-parameter frame group with the single $\lambda$ of the biquaternion algebra, and separates the frame group from the global phase of a state. The frame and the simple nilpotents are *The Frame, the Simple Nilpotents and the Frame Group of $M_3(\mathbb{C})$*; the Peirce decomposition is *The Peirce Decomposition of $M_{3}(\mathbb{C})$*; the corner is *The $M_{2}$ Corner of $M_{3}(\mathbb{C})$*.
 
 ## The Frame Group on the Peirce Coordinates
 
@@ -269,7 +269,7 @@ It fixes the idempotents, the root, the trace, the determinant and the spectrum.
 | Frame group dimension | $2$ |
 | Biquaternion frame group | one parameter $\mu$ |
 
-The single $\lambda$ of the biquaternion algebra is the $n=2$ case of the pattern $(\mathbb{C}^{\times})^{n-1}$; the $M_{3}$ case has two parameters because the root system $A_{2}$ has two simple roots. The frame group is not the global phase of a quantum state: it is a complex two-parameter redundancy of the frame, whose compact form is $U(1)^{2}$.
+The single $\lambda$ of the biquaternion algebra is the $n=2$ case of the pattern $(\mathbb{C}^{\times})^{n-1}$; the $M_{3}$ case has two parameters because the root system $A_{2}$ has two simple roots. The frame group is not the global phase of a state: it is a complex two-parameter redundancy of the frame, whose compact form is $U(1)^{2}$.
 
 ## Summary of Notation
 

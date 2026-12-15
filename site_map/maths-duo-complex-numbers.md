@@ -22,7 +22,7 @@
 
 <a href="../articles_maths/the-tensor-square-of-c2.html">The Tensor Square of $\mathbb{C}^2$</a>
 
-<a href="../articles_maths/the-three-forms-on-the-square-of-two-qubits.html">The Three Forms on the Square: Nine Pairings, Two Invariants, and the Multi-Qubit Concurrence</a>
+<a href="../articles_maths/the-three-forms-on-the-square-of-two-qubits.html">The Three Forms on the Square: Nine Pairings, Two Invariants, and the Multi-Factor Concurrence</a>
 
 #### Matrix Representations
 

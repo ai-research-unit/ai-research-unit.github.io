@@ -16,7 +16,7 @@ $$
 
 the left multiplications giving one $Q_8$ and the right multiplications the other. It is an **extraspecial** group of order $2^{1+4}$: its centre is $\{\pm I\}$, its quotient $G/\{\pm I\}$ is the four-dimensional space $(\mathbb{Z}/2)^{4}$, and the commutator induces a nondegenerate alternating form on that space. The group has nineteen elements of order two, twelve of order four, seventeen conjugacy classes, and seventeen irreducible representations: sixteen of degree one and one of degree four, the defining representation on $\mathbb{C}^{4}$.
 
-This article states the group, the two quaternion subgroups, the centre and the exponent, the extraspecial structure, the commutator form, the abelian subgroups, the conjugacy classes and the character count, and the comparison with the two-qubit Pauli group. The operators themselves are *The Operators of the Peirce Decomposition of $M_4(\mathbb{C})$* and *The Coefficient Matrix of a Two-Sided Operator: A Worked Computation*; the algebra they generate is *The Two-Sided Operators Method to Build $M_4(\mathbb{C})$*.
+This article states the group, the two quaternion subgroups, the centre and the exponent, the extraspecial structure, the commutator form, the abelian subgroups, the conjugacy classes and the character count, and the comparison with the two-factor Pauli group. The operators themselves are *The Operators of the Peirce Decomposition of $M_4(\mathbb{C})$* and *The Coefficient Matrix of a Two-Sided Operator: A Worked Computation*; the algebra they generate is *The Two-Sided Operators Method to Build $M_4(\mathbb{C})$*.
 
 ## The Group
 
@@ -152,7 +152,7 @@ $$
 
 ## The Pauli Comparison
 
-**The two-qubit Pauli group.** The Pauli group of two qubits is
+**The two-factor Pauli group.** The Pauli group of two two-level factors is
 
 $$
 P_2=\{i^{k}P_1\otimes P_2:k\in\mathbb{Z}/4,\ P_j\in\{I,X,Y,Z\}\},
@@ -160,13 +160,13 @@ $$
 
 of order $64$, with centre $\{\pm I,\pm iI\}\cong\mathbb{Z}/4$ of order four. The quotient by the centre is $(\mathbb{Z}/2)^{4}$. The commutator pairing takes values in $\{\pm I\}\subset Z(P_2)$ and is nondegenerate on $P_2/Z(P_2)$; the quotient by the smaller subgroup $\{\pm I\}$ is elementary abelian of order $32$.
 
-**The difference.** $G$ and $P_2$ are not isomorphic, although both are built on the same symplectic space. $G$ has order $32$, centre of order $2$ and $G'=\{\pm I\}$; it is extraspecial and nonabelian. $P_2$ has order $64$ and centre $\mathbb{Z}/4$; its quotient by $\{\pm I\}$ is elementary abelian of order $32$, so $P_2$ is not extraspecial. The two share the symplectic space $(\mathbb{Z}/2)^{4}$ of the quotient by the centre, but the kernels of the central extensions differ: $\mathbb{Z}/2$ for $G$ and $\mathbb{Z}/4$ for $P_2$. The group of the two-sided matrices is therefore not the two-qubit Pauli group; it is the extraspecial double cover of the four-dimensional symplectic space over $\mathbb{F}_2$.
+**The difference.** $G$ and $P_2$ are not isomorphic, although both are built on the same symplectic space. $G$ has order $32$, centre of order $2$ and $G'=\{\pm I\}$; it is extraspecial and nonabelian. $P_2$ has order $64$ and centre $\mathbb{Z}/4$; its quotient by $\{\pm I\}$ is elementary abelian of order $32$, so $P_2$ is not extraspecial. The two share the symplectic space $(\mathbb{Z}/2)^{4}$ of the quotient by the centre, but the kernels of the central extensions differ: $\mathbb{Z}/2$ for $G$ and $\mathbb{Z}/4$ for $P_2$. The group of the two-sided matrices is therefore not the two-factor Pauli group; it is the extraspecial double cover of the four-dimensional symplectic space over $\mathbb{F}_2$.
 
 **The physical interpretation.** The nineteen elements of order two are the reflections of the two-sided frame; the twelve elements of order four are the quarter turns; the unique four-dimensional representation is the carrier of the algebra. The gamma set — five of the sixteen basis operators, up to $i$ — of *The Gamma Frame and the Complexified Dirac Algebra of $M_4(\mathbb{C})$* is a different set of generators of the same algebra, and the comparison of $G$ with the Pauli group is the discrete side of the comparison of the two generating sets.
 
 ## Summary
 
-The thirty-two matrices $\pm L_{e_\mu} R_{e_\nu}$ form a group $G$ of order $32$, the central product $Q_8\circ Q_8$ of the left and right quaternion subgroups. Its centre is $\{\pm I\}$, its exponent is $4$, it has nineteen elements of order two and twelve of order four, seventeen conjugacy classes, and seventeen irreducible representations: sixteen of degree one and one of degree four. The quotient $G/\{\pm I\}$ is $(\mathbb{Z}/2)^{4}$ with a nondegenerate alternating commutator form, so $G$ is extraspecial of order $2^{1+4}$; its maximal abelian subgroups have order $8$ and are fifteen in number. The group is not the two-qubit Pauli group: $G$ is nonabelian extraspecial of order $32$ with $G'=\{\pm I\}$, while the two-qubit Pauli group modulo $\{\pm I\}$ is elementary abelian of order $32$.
+The thirty-two matrices $\pm L_{e_\mu} R_{e_\nu}$ form a group $G$ of order $32$, the central product $Q_8\circ Q_8$ of the left and right quaternion subgroups. Its centre is $\{\pm I\}$, its exponent is $4$, it has nineteen elements of order two and twelve of order four, seventeen conjugacy classes, and seventeen irreducible representations: sixteen of degree one and one of degree four. The quotient $G/\{\pm I\}$ is $(\mathbb{Z}/2)^{4}$ with a nondegenerate alternating commutator form, so $G$ is extraspecial of order $2^{1+4}$; its maximal abelian subgroups have order $8$ and are fifteen in number. The group is not the two-factor Pauli group: $G$ is nonabelian extraspecial of order $32$ with $G'=\{\pm I\}$, while the two-factor Pauli group modulo $\{\pm I\}$ is elementary abelian of order $32$.
 
 | Quantity | Value |
 |---|---|
@@ -190,7 +190,7 @@ The thirty-two matrices $\pm L_{e_\mu} R_{e_\nu}$ form a group $G$ of order $32$
 | $G$ | the group $\{\pm L_{e_\mu} R_{e_\nu}\}$ |
 | $Q_L,Q_R$ | the quaternion subgroups $\{\pm L_{e_\mu}\}$ and $\{\pm R_{e_\nu}\}$ |
 | $b$ | the commutator form on $G/\{\pm I\}$ |
-| $P_2$ | the two-qubit Pauli group |
+| $P_2$ | the two-factor Pauli group |
 | $Q_8\circ Q_8$ | the central product of two quaternion groups |
 
 ## Further Reading

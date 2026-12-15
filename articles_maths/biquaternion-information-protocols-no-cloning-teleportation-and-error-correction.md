@@ -2,7 +2,7 @@
 
 ## Introduction
 
-This article treats four protocols in the biquaternion register: the no-cloning theorem, teleportation, superdense coding and the three-qubit bit-flip code. They use only the objects fixed in the preceding articles: states in $\mathbb B_\Psi$, channels in Kraus form, projective and POVM measurements, the four Bell idempotents of $\mathbb B\otimes_{\mathbb C}\mathbb B$, and the partial trace.
+This article treats four protocols in the biquaternion register: the no-cloning theorem, teleportation, superdense coding and the three-factor bit-flip code. They use only the objects fixed in the preceding articles: states in $\mathbb B_\Psi$, channels in Kraus form, projective and POVM measurements, the four Bell idempotents of $\mathbb B\otimes_{\mathbb C}\mathbb B$, and the partial trace.
 
 All registers are complex tensor powers $\mathbb B^{\otimes_{\mathbb C}n}\cong M_{2^n}(\mathbb C)$. States are elements of the Hermitian slice of the register algebra, not vectors in an auxiliary module. The module $S=\mathbb C^2$ appears only through a basis $(f_0,f_1)$ and coefficient matrices; its vectors are auxiliary amplitude representatives, and the state itself is the rank-one Hermitian idempotent $vv^*/(v^*v)$ in the algebra, unchanged by a central phase. The two computational idempotents are written $\widetilde\Pi_{\mathrm{id},0},\widetilde\Pi_{\mathrm{id},1}$; the Bell idempotents are the four positive sign elements $\widetilde\Pi_{\mathrm{id},\epsilon}$ of *Biquaternion Registers: Tensor Products, Partial Trace and Entanglement*. For readability, the four Bell members are abbreviated $\widetilde\Pi_{\mathrm{bell}}^{(+)}$, $\widetilde\Pi_{\mathrm{bell}}^{(-)}$, $\widetilde\Pi_{\mathrm{bell}}^{(\mathrm{flip})}$ and $\widetilde\Pi_{\mathrm{bell}}^{(\mathrm{flip\,ph})}$ according to the correction they require: explicitly,
 $$
@@ -103,7 +103,7 @@ to her factor of the Bell idempotent, then sends that factor to Bob. Bob now hol
 
 **Accounting.** One factor is sent and two classical bits are received, but the protocol uses one pre-shared Bell idempotent. The two bits are not extracted from a single unassisted factor: the Holevo bound for a single factor without prior entanglement limits accessible classical information to one bit. The extra bit is supplied by the shared entangled element and the prior communication that established it. This is the resource statement behind superdense coding.
 
-## The Three-Qubit Bit-Flip Code
+## The Three-Factor Bit-Flip Code
 
 **Encoding.** The code maps a single-factor pure state with coefficients $(\alpha,\beta)$ to a pure state of three factors by the isometry
 $$
@@ -156,4 +156,3 @@ The syndrome distinguishes the four cases without revealing $\alpha$ or $\beta$.
 - [Biquaternion Channels: Kraus Operators, Choi Rank and the Reversible–Irreversible Dichotomy](biquaternion-channels-kraus-choi-and-the-reversible-irreversible-dichotomy.html). Channels and Stinespring dilation.
 - [Biquaternion Measurements: POVMs, Effects and the Positive Cone](biquaternion-measurements-povms-effects-and-the-positive-cone.html). Bell measurements and projective families.
 - [Biquaternion Accessible Information: The Holevo Bound and Discord](biquaternion-accessible-information-the-holevo-bound-and-discord.html). The Holevo accounting for superdense coding.
-- [No-Cloning, No-Deleting and Quantum Teleportation in Finite Dimensions](no-cloning-no-deleting-and-quantum-teleportation.html). The arbitrary-dimension linear-algebraic proofs and the Weyl-basis teleportation identity that this article specialises to the biquaternion dimension two.

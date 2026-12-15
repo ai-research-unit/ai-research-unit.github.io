@@ -139,7 +139,7 @@ It is the shortest code that is optimization-complete for the model (minimizes t
 $$
 \log_2C_n=\frac k2\log_2n+O(1).
 $$
-For the Bernoulli model $k=1$, so $\log_2C_n=\frac12\log_2n+O(1)$; for a qubit with a real $3$-parameter Bloch model, $k=3$ and the redundancy is $\frac32\log_2n+O(1)$. The two-part code has the same $\frac12\log_2n$ leading term for Bernoulli after optimizing the count code.
+For the Bernoulli model $k=1$, so $\log_2C_n=\frac12\log_2n+O(1)$; for a two-level state with a real $3$-parameter Bloch model, $k=3$ and the redundancy is $\frac32\log_2n+O(1)$. The two-part code has the same $\frac12\log_2n$ leading term for Bernoulli after optimizing the count code.
 
 **Bernoulli worked check.** Let $n=2$ and let $m$ be the number of ones. The Shtarkov sum is
 $$
@@ -188,7 +188,7 @@ K(x)\ge n-1,
 $$
 and for every $\ell<n$, the fraction with $K(x)\le\ell$ is at most $2^{\ell+1-n}$. This is the counting proof that incompressible strings exist.
 
-**Scope.** $K(x)$ is a general computability-theoretic invariant of finite binary strings, not a biquaternion-specific quantity. It can be applied to the classical outcome strings of a biquaternion measurement, but the property “the description is short” depends only on the string and the universal machine, not on the biquaternion algebra. A quantum generalization (quantum Kolmogorov complexity) is not asserted here.
+**Scope.** $K(x)$ is a general computability-theoretic invariant of finite binary strings, not a biquaternion-specific quantity. It can be applied to the classical outcome strings of a biquaternion measurement, but the property “the description is short” depends only on the string and the universal machine, not on the biquaternion algebra. A generalization to complex-state models is not asserted here.
 
 ## Summary of Checks
 

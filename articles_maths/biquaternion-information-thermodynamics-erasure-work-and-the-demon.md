@@ -24,7 +24,7 @@ where $P$ is a rank-one projection. More generally, an erasure to a state $\sigm
 $$
 W_{\mathrm{cost}}\ge \frac{1}{\beta}\bigl(S(\tilde\rho)-S(\sigma)\bigr).
 $$
-In particular, erasing a maximally mixed qubit to a pure state requires at least $\beta^{-1}\ln2$.
+In particular, erasing a maximally mixed two-level state to a pure state requires at least $\beta^{-1}\ln2$.
 
 *Proof.* The free energy at $H=0$ is $F_\beta(\tilde\rho)=-\beta^{-1}S(\tilde\rho)$. The work bound is $F_\beta(\sigma)-F_\beta(\tilde\rho)=\beta^{-1}(S(\tilde\rho)-S(\sigma))$, and for $\tilde\rho=e_t/2$, $S(\tilde\rho)=\ln2$ while $S(\sigma)=0$.
 
@@ -37,7 +37,7 @@ Equality is approached by a quasistatic protocol. This is the finite-dimensional
 
 **Work versus heat.** The bound is on work supplied to the system. A protocol may release heat to the reservoir; if the system entropy decreases, the reservoir entropy increases by at least the same amount, and the heat is at least $T\Delta S$.
 
-## The Qubit Example
+## The Two-Level Example
 
 Let
 $$
@@ -67,7 +67,7 @@ The state has $0.811278$ bits of entropy, and the cost is correspondingly $0.811
 
 ## The Szilard Engine and the Demon
 
-**The cycle.** A single maximally mixed qubit represents a particle in a two-cell box, one cell per Peirce projection $\widetilde\Pi_{\mathrm{id},+},\widetilde\Pi_{\mathrm{id},-}$, with the two cells of equal volume. A measurement in the Peirce basis gives one classical bit $X$ telling which cell contains the particle. The feedback protocol then couples the occupied half-box to the reservoir at temperature $T=\beta^{-1}$ and lets it expand isothermally to the full box, extracting
+**The cycle.** A single maximally mixed two-level state represents a particle in a two-cell box, one cell per Peirce projection $\widetilde\Pi_{\mathrm{id},+},\widetilde\Pi_{\mathrm{id},-}$, with the two cells of equal volume. A measurement in the Peirce basis gives one classical bit $X$ telling which cell contains the particle. The feedback protocol then couples the occupied half-box to the reservoir at temperature $T=\beta^{-1}$ and lets it expand isothermally to the full box, extracting
 $$
 W_{\mathrm{ext}}=\int_{V/2}^{V}\frac{T}{V'}\,dV'=T\ln2=\beta^{-1}\ln2.
 $$

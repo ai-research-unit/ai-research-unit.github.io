@@ -61,21 +61,20 @@
 <a href="articles_physics_simplified/why-complexify-spacetime_simplified.html">Why Complexify Spacetime? (simplified)</a>
 <!-- the question; what Minkowski knew; what $ict$ does; what was lost and why the loss is technical; the external debate on $ict$ and what is not new in it; what we forgot; the complex structure should be local; additional motivations, including the sharpest form of the derivation claim, that the algebrodynamical null-divisor fields exist only on manifolds of indefinite inertia, so the Lorentzian signs are a necessary condition of non-trivial dynamics; what the programme does not claim. physical readings. -->
 
-<a href="articles_physics_simplified/the-quantum-relativity-tension-and-the-biquaternion-framework_simplified.html">The Quantum–Relativity Tension and the Biquaternion Framework (simplified)</a>
+<a href="articles_physics_simplified/the-relativity-quantum-tension-and-the-biquaternion-framework_simplified.html">The Relativity–Quantum Tension and the Biquaternion Framework (simplified)</a>
 <!-- The biquaternion algebra $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ (the complexification of the quaternions over the reals) offers one common language for quantum mechanics and relativity, in which several of the structural difficulties between them turn from compromises between two formalisms into properties of a single biquaternion space — a smaller claim than a solution, and a larger one than a restatement. -->
-
-<a href="articles_physics_simplified/quantum-physics-in-biquaternionic-form_simplified.html">Quantum Physics in Biquaternionic Form (simplified)</a>
-<!-- Quantum physics is already in the biquaternion algebra: the states and observables of a qubit are exactly the Hermitian elements of $\mathbb{B}_{\Psi}$, the Born rule is the normalised Hermitian form rather than a separate postulate, and the Bloch ball is the slice of the future light cone of the biquaternion norm — so the cut of the star, not an added structure, is what separates quantum physics from its symmetry generators. -->
 
 <a href="articles_physics_simplified/relativity-in-biquaternionic-form_simplified.html">Relativity in Biquaternionic Form (simplified)</a>
 <!-- Relativity is already in the biquaternion algebra: a point of spacetime is an anti-Hermitian element $\tilde R_\Phi=i r'_t e_t+\vec r_\Phi$, the interval is its biquaternion norm, a change of frame is one rotor acting by conjugation $\tilde R_\Phi\mapsto\tilde U\tilde R_\Phi\tilde U^{*}$, and the Lorentz group is the group of unit-norm elements — so the minus sign of the Minkowski metric is the square of the scalar imaginary, and every invariant of a four-vector is a norm. -->
+
+<a href="articles_physics_simplified/quantum-physics-in-biquaternionic-form_simplified.html">Quantum Physics in Biquaternionic Form (simplified)</a>
+<!-- Quantum physics is already in the biquaternion algebra: the states and observables of a qubit are exactly the Hermitian elements of $\mathbb{B}_{\Psi}$, the Born rule is the normalised Hermitian form rather than a separate postulate, and the Bloch ball is the slice of the future light cone of the biquaternion norm — so the cut of the star, not an added structure, is what separates quantum physics from its symmetry generators. -->
 
 <a href="articles_physics_simplified/the-biquaternion-universe-as-an-improvement-of-the-quaternionic-quantum-theory_simplified.html">The Biquaternion Universe as an Improvement of the Quaternionic Quantum Theory (simplified)</a>
 <!-- Quaternionic quantum theory placed the quaternion algebra $\mathbb{H}$ where the scalar field of a quantum theory goes, and every one of its five limits is a limit of that placement; the biquaternion theory takes the complex numbers as its scalars and keeps the quaternion units as elements of its algebra, which removes the first three limits outright, repairs the fourth in its scalar form, and adopts the fifth as a theorem — an improvement in the sense of a successor that repairs and continues, not a refutation. -->
 
 <a href="articles_physics_simplified/a-brief-history-of-biquaternions-in-physics_simplified.html">A Brief History of Biquaternions in Physics (simplified)</a>
 <!-- The biquaternion algebra $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ (the complexification of Hamilton's quaternions) is older than special relativity and older by three quarters of a century than the quantum physics of spin, and it is the algebra in which the Pauli matrices, the two-component spinors and the double cover of the Lorentz group are written — but the history shows only that the algebra was old, rich and structurally sufficient, not that it is nature's, nor that the biquaternion tradition anticipated the physics that later used it. -->
-
 ### Structural & Algebraic Results
 
 <a href="articles_physics_simplified/the-unit-metric-in-the-biquaternion-universe_simplified.html">The Unit Metric in the Biquaternion Universe (simplified)</a>
@@ -86,7 +85,6 @@
 
 <a href="articles_physics_simplified/the-local-complex-structure-and-the-speed-of-light_simplified.html">The Local Complex Structure and the Speed of Light (simplified)</a>
 <!-- two senses of complex structure; why the global structure is not available; the local structure that is; the scale $c$ and the Minkowski metric; two routes by which $c$ is fixed; the limits of the local reading. physical readings. -->
-
 ### Limits, Cost & Empirical Status
 
 <a href="articles_physics_simplified/the-biquaternion-framework-and-the-canonical-commutation-relation-an-independent-axiom_simplified.html">The Biquaternion Framework and the Canonical Commutation Relation: An Independent Axiom (simplified)</a>
@@ -111,7 +109,6 @@
 
 <a href="articles_physics_simplified/what-would-count-as-a-test-the-four-conditions-and-the-barrier-of-empirical-equivalence_simplified.html">What Would Count as a Test: The Four Conditions and the Barrier of Empirical Equivalence (simplified)</a>
 <!-- The framework makes no prediction that distinguishes it from standard physics, and the reason is structural rather than temporary: it is a reformulation of $(M_2(\mathbb{C}),\ \text{Minkowski space})$ that adds nothing to the pair, so anything it fixes by its algebra alone the standard theory fixes identically. -->
-
 ### Conventions & Notations
 
 <a href="articles_physics_simplified/algebra-and-element-conventions_simplified.html">Algebra and Element Conventions (simplified)</a>
@@ -148,7 +145,6 @@
 
 <a href="articles_physics_simplified/conceptual-conventions_simplified.html">Conceptual Conventions (simplified)</a>
 <!-- A concept is used in this corpus only when two conditions hold together — it must be consistent with mathematics, and no result of experiment may contradict it — and a concept that passes is then used either as preferred, when the algebra already contains it or when one declared direction and one orientation bit are all it needs, or as unpreferred, when it is a working tool that brings something the algebra does not contain and is admitted only where the article declares the missing piece. -->
-
 ## Biquaternion Universe Relativity
 
 ### The Biquaternion Universe and Its Objects
@@ -166,7 +162,6 @@
 
 <a href="articles_physics_simplified/the-pauli-pair-and-the-gamma-frame-which-statements-survive-conjugation_simplified.html">The Pauli Pair and the Gamma Frame: Which Statements Survive Conjugation (simplified)</a>
 <!-- A root of the unit fixes a Peirce frame whose $4\times4$ display is the $2\times2$ Pauli image written twice, so every fact about the bigger picture is the smaller one doubled or squared, and the two familiar displays — Pauli and gamma — carry an unmarked spatial direction that a relabelling test exposes: a statement that does not return itself under the exchange of two spatial units is a statement about the page and not about the algebra. -->
-
 #### The idempotents, the modules and the spectra
 
 <a href="articles_physics_simplified/idempotents-ideals-and-observables_simplified.html">Idempotents, Ideals and Observables (simplified)</a>
@@ -180,7 +175,6 @@
 
 <a href="articles_physics_simplified/biorthogonal-quantum-mechanics-and-the-biquaternion-spectrum_simplified.html">Biorthogonal Quantum Mechanics and the Biquaternion Spectrum (simplified)</a>
 <!-- For $B\ne0$ a biquaternion has distinct eigenvalues $\eta_\pm=Q_t\pm iB$ and a spectral decomposition whose idempotents need not be Hermitian — so the right and left eigenvectors form two dual bases rather than one orthonormal basis, the Petermann factor $\kappa=2\mathrm{Sc}(\tilde\Pi_{\mathrm{id},\pm}^{*}\tilde\Pi_{\mathrm{id},\pm})$ measures the failure and equals one exactly for a normal element, and the Born rule is the orthogonal case of a biorthogonal probability rule. -->
-
 #### The products and the forms
 
 <a href="articles_physics_simplified/the-four-products-composition-probability-causality-and-the-indefinite-form_simplified.html">The Four Products: Composition, Probability, Causality and the Indefinite Form (simplified)</a>
@@ -200,7 +194,6 @@
 
 <a href="articles_physics_simplified/the-light-cone-as-the-biquaternion-zero-divisor-cone_simplified.html">The Light Cone as the Biquaternion Zero-Divisor Cone (simplified)</a>
 <!-- the biquaternion norm and its vanishing set; zero divisors, the criterion and the two families; the cone in the remarkable subspaces; the cone and the wave operator; invariance of the cone; the cone as the boundary of invertibility. -->
-
 #### The two ledgers and the partition
 
 <a href="articles_physics_simplified/energy-and-information-four-conservation-laws-from-one-identity_simplified.html">Energy and Information: Four Conservation Laws from One Identity (simplified)</a>
@@ -222,7 +215,6 @@
 
 <a href="articles_physics_simplified/the-group-of-invertibles-the-cone-and-the-orders_simplified.html">The Group of Invertibles, the Cone and the Orders (simplified)</a>
 <!-- The algebra is the disjoint union of its group of invertibles $\mathbb{B}^{\times}=\{\langle\tilde Q\rangle_{\natural}\neq0\}$ and its zero-divisor cone $\mathcal{N}=\{\langle\tilde Q\rangle_{\natural}=0\}$, so that invertibility is the algebraic form of reversibility, the cone is the wall at which a multiplication stops being reversible, and the orders are the discrete skeletons on which the continuous group is replaced by a finite one. -->
-
 #### The sectors and the carriers
 
 <a href="articles_physics_simplified/the-two-sectors-the-hermitian-split-and-the-four-bridges_simplified.html">The Two Sectors: The Hermitian Split and the Four Bridges (simplified)</a>
@@ -242,7 +234,6 @@
 
 <a href="articles_physics_simplified/rotor-spin-pair-and-carrier-a-survey-of-the-closure-block_simplified.html">Rotor, Spin, Pair and Carrier: A Survey of the Closure Block (simplified)</a>
 <!-- the rotor and the pair that give the three spins, then the carriers and the closures: the fixed line, the spinor plane and the vector part under the trivial action, left multiplication and the conjugation, the four closure rules, the criterion of the weight string, three and no more; read as the three numbers 1, 2 and 3 with the identity $2s+1=\dim$, the two repairs of the passage from a carrier to a subspace, and the factor of two between the two spectra. -->
-
 #### The operators
 
 <a href="articles_physics_simplified/the-operators-of-the-algebra_simplified.html">The Operators of the Algebra (simplified)</a>
@@ -250,7 +241,6 @@
 
 <a href="articles_physics_simplified/biquaternion-physical-interpretation-of-operator-chirality_simplified.html">Biquaternion Physical Interpretation of Operator Chirality (simplified)</a>
 <!-- Chirality is a side: a pure left multiplier carries the left slot, a pure right multiplier the right slot, a scalar both slots at once, and the remaining operators no single side — physics uses one basis operator $-iR_u$ (for a scalar-free $u$ with $u^2=-e_t$) which is an example of the right slot and never the definition of it, the Dirac operator is a pure left multiplier, the two therefore commute, and what carries a field from one value to the other is not the mass of the pair but a right multiplication by an element that anticommutes with $u$. -->
-
 #### The analysis, the transform and the singular sets
 
 <a href="articles_physics_simplified/the-derivative-the-field-and-the-transform_simplified.html">The Derivative, the Field and the Transform (simplified)</a>
@@ -267,7 +257,6 @@
 
 <a href="articles_physics_simplified/the-symplectic-form-and-the-biquaternion-norm-cone_simplified.html">The Symplectic Form and the Biquaternion Norm Cone (simplified)</a>
 <!-- the standard symplectic structure; the Hermitian pairing of the phase-space biquaternion; the symplectic potential and the biquaternion two-form; the biquaternion norm and its cone; the coadjoint orbit and the biquaternion-norm level sets; Darboux coordinates and the canonical frame. -->
-
 ### The Lorentz Transformation
 
 #### The transformation and the group
@@ -298,7 +287,6 @@
 
 <a href="articles_physics_simplified/the-lorentz-group-as-biquaternion-norm-automorphisms_simplified.html">The Lorentz Group as Biquaternion Norm Automorphisms (simplified)</a>
 <!-- The biquaternion norm $\langle\tilde Q\rangle_{\natural}=\tilde Q\tilde Q^{\natural}=\sum_{\imath}Q_{\imath}^{2}$ is the algebra's own multiplicative quadratic form, and the Lorentz group is what the algebra forces when that form is the structure to be preserved — the complex automorphisms give $O(4,\mathbb{C})$, the automorphisms that also preserve the real material slice give $O(1,3)$, and the product-preserving automorphisms give the adjoint-inverse subfamily $SO(3,\mathbb{C})\cong PGL(2,\mathbb{C})$ which is, as a real group, the restricted Lorentz group itself. -->
-
 #### The generators
 
 <a href="articles_physics_simplified/the-six-generators-and-their-commutators_simplified.html">The Six Generators and Their Commutators (simplified)</a>
@@ -318,7 +306,6 @@
 
 <a href="articles_physics_simplified/similitudes-between-biquaternion-rotors-and-hamiltonian-flow_simplified.html">Similitudes Between Biquaternion Rotors and Hamiltonian Flow (simplified)</a>
 <!-- the rotor as a group action on the algebra; the Hamiltonian flow; the resemblance at the level of generators; exact agreement on the coadjoint orbit; the rotor normalisation and its counterpart; four places where the resemblance breaks; what the similitude does and does not say. -->
-
 #### The decompositions and the kinds of transformation
 
 <a href="articles_physics_simplified/the-cartan-decomposition-every-lorentz-transformation-as-a-boost-and-a-rotation_simplified.html">The Cartan Decomposition: Every Lorentz Transformation as a Boost and a Rotation (simplified)</a>
@@ -338,7 +325,6 @@
 
 <a href="articles_physics_simplified/the-four-kinds-of-frame-transformation_simplified.html">The Four Kinds of Frame Transformation (simplified)</a>
 <!-- the elliptic, hyperbolic, parabolic and loxodromic kinds; the class table against $(N,B^{2})$ and against the two angles; the fixed set of each, computed: a boost with $\beta=0.6$ has eigenvalues $2$ and $1/2$ on the two null rays and $1$ on the transverse plane, a quarter turn fixes the time axis and one spatial axis, a parabolic element fixes a null hyperplane pointwise and is one Jordan block. **And a frozen frame restricts the description and not the data — two parameters go to the frame and return when it is released, and a central field takes no constraint at all.** -->
-
 #### The representations
 
 <a href="articles_physics_simplified/the-spinor-representation-of-the-lorentz-group-in-biquaternionic-form_simplified.html">The Spinor Representation of the Lorentz Group in Biquaternionic Form (simplified)</a>
@@ -361,7 +347,6 @@
 
 <a href="articles_physics_simplified/the-principal-series-and-the-complementary-series_simplified.html">The Principal Series and the Complementary Series (simplified)</a>
 <!-- the Borel subgroup $MAN$; the induced representation and its two parameters, one discrete and one continuous; the principal, complementary and discrete series; temperedness; why the physical modules are infinite-dimensional; where the finite carriers of the algebra sit relative to these. -->
-
 #### The larger groups
 
 <a href="articles_physics_simplified/the-conformal-group-in-biquaternionic-form_simplified.html">The Conformal Group in Biquaternionic Form (simplified)</a>
@@ -369,7 +354,6 @@
 
 <a href="articles_physics_simplified/the-so4-route-to-the-euclidean-frame-an-alternative-to-the-imaginary-time-coordinate_simplified.html">The SO(4) Route to the Euclidean Frame: An Alternative to the Imaginary Time Coordinate (simplified)</a>
 <!-- The Euclidean form of the biquaternion frame can be bought either with a complex coordinate, $Q_t=iq'_t$, whose $i$ is the algebra's centre, or with a real group $\mathrm{SO}(4)$ in which no $i$ appears and the Lorentzian sign is produced by breaking the group with a field — the two routes agree on exactly two things, a two-sphere and the $\mathrm{u}(2)$ that one of its points stabilises, and on nothing else. -->
-
 ### The Lorentz Transformation on the Material Sector
 
 #### The arena and its shell
@@ -397,7 +381,6 @@
 
 <a href="articles_physics_simplified/the-rest-frame-and-the-exceptional-point_simplified.html">The Rest Frame and the Exceptional Point (simplified)</a>
 <!-- the N-regular, spectrally degenerate sector, the scaled unipotent sector; read as the frame in which the clock is the mass, the coincidence of the two eigenvalues as the boundary of the two-mode picture, the exceptional point as a parity of the spectrum and not a condition on the mass, and the frame in which no simultaneous basis exists. -->
-
 #### The objects on the arena
 
 <a href="articles_physics_simplified/the-field-strength-as-the-sum-of-two-self-dual-halves_simplified.html">The Field Strength as the Sum of Two Self-Dual Halves: $(1,0)\oplus(0,1)$ (simplified)</a>
@@ -405,7 +388,6 @@
 
 <a href="articles_physics_simplified/the-dirac-pair-and-the-mass-term_simplified.html">The Dirac Pair and the Mass Term (simplified)</a>
 <!-- the Dirac field as $(\tfrac12,0)\oplus(0,\tfrac12)$; the mass term as the only term that couples the two halves; why parity forces the pair and forbids a single massive Weyl field; the gamma matrices as the intertwiners between the $(\tfrac12,\tfrac12)$ momentum carrier and the spinor carrier; the equation itself handed to *The Dirac Equation in Biquaternionic Form: Solutions and the Non-Relativistic Limit*. -->
-
 #### The observer's frame
 
 <a href="articles_physics_simplified/velocity-space-as-hyperbolic-geometry-in-biquaternionic-form_simplified.html">Velocity Space as Hyperbolic Geometry in Biquaternionic Form (simplified)</a>
@@ -416,7 +398,6 @@
 
 <a href="articles_physics_simplified/the-celestial-sphere-of-the-null-cone-null-directions-chirality-and-the-phase_simplified.html">The Celestial Sphere of the Null Cone: Null Directions, Chirality and the Phase (simplified)</a>
 <!-- A massless element is a point of the celestial sphere together with a phase — the point is its direction, the phase is the little-group $\mathrm{U}(1)$ (the rotation about the propagation direction) that the helicity weights, and the norm, being zero, has removed only the scale. -->
-
 #### The observer's measurements
 
 <a href="articles_physics_simplified/the-relativistic-exchange-of-information-and-clock-synchronisation-in-biquaternionic-form_simplified.html">The Relativistic Exchange of Information and Clock Synchronisation in Biquaternionic Form (simplified)</a>
@@ -427,7 +408,6 @@
 
 <a href="articles_physics_simplified/length-contraction-and-time-dilation-projections-not-deformations_simplified.html">Length Contraction and Time Dilation: Projections, Not Deformations (simplified)</a>
 <!-- a rod as a pair of worldlines and a clock as a pair of events; the congruence carrying them; the contraction as the ratio of two cross-sections and not a change of the object; the two measurements that must not be conflated, the simultaneous endpoints and the passing endpoints; the table for $\beta=0.6$ and $\beta=0.8$. -->
-
 #### What the group classifies
 
 <a href="articles_physics_simplified/the-poincare-group-and-the-biquaternion-frame_simplified.html">The Poincaré Group and the Biquaternion Frame (simplified)</a>
@@ -441,7 +421,6 @@
 
 <a href="articles_physics_simplified/the-little-group-of-a-null-momentum-e2_simplified.html">The Little Group of a Null Momentum: $E(2)$ (simplified)</a>
 <!-- the stabiliser $ISO(2)$ of a null momentum and its $\mathrm{U}(1)$ part; the two null translations and the proof that they act trivially on a finite-helicity state; the helicity as the weight; the continuous-spin case and what it would require; the boundary with *Helicity in Biquaternionic Form*, which treats the label and not the group. -->
-
 #### The motion
 
 <a href="articles_physics_simplified/relativistic-mechanics-in-biquaternionic-form_simplified.html">Relativistic Mechanics in Biquaternionic Form (simplified)</a>
@@ -460,7 +439,6 @@
 
 <a href="articles_physics_simplified/the-relativistic-central-force-problem-in-biquaternionic-form_simplified.html">The Relativistic Central Force Problem in Biquaternionic Form (simplified)</a>
 <!-- the relativistic central force; the relativistic Binet equation; the inverse-square force and the precessing conic; the non-relativistic limit and consistency; the hidden symmetry and what becomes of the Runge–Lenz vector. -->
-
 #### The exercises
 
 <a href="articles_physics_simplified/exercise-boosting-a-four-velocity-and-rapidity-composition_simplified.html">Exercise: Boosting a Four-Velocity and Rapidity Composition (simplified)</a>
@@ -477,7 +455,6 @@
 
 <a href="articles_physics_simplified/exercise-the-relativistic-kinematics-of-a-two-body-decay_simplified.html">Exercise: The Relativistic Kinematics of a Two-Body Decay (simplified)</a>
 <!-- six problems: daughter energies and momenta in the centre-of-momentum frame; the moving parent and the boost biquaternion; the invariant mass of each pair in a three-body decay; threshold and the opening angle; a numerical instance; the non-relativistic limit. -->
-
 ### The Lorentz Transformation on the Informational Sector
 
 #### Observables, states and forms
@@ -508,7 +485,6 @@
 
 <a href="articles_physics_simplified/pancharatnams-phase-and-the-polarization-sphere-in-biquaternionic-form_simplified.html">Pancharatnam's Phase and the Polarization Sphere in Biquaternionic Form (simplified)</a>
 <!-- polarization of a plane wave and the Stokes parameters; the coherence biquaternion and the Poincaré sphere; Pancharatnam's in-phase criterion; the Pancharatnam connection and its curvature; the three-polarizer experiment; the biquaternion-norm reading of the phase. -->
-
 #### The action on the ball
 
 <a href="articles_physics_simplified/the-wigner-rotation-in-a-single-state-and-in-a-traced-pair_simplified.html">The Wigner Rotation in a Single State and in a Traced Pair (simplified)</a>
@@ -519,7 +495,6 @@
 
 <a href="articles_physics_simplified/the-informational-reading-of-the-wigner-angle_simplified.html">The Informational Reading of the Wigner Angle (simplified)</a>
 <!-- the gyration as the one piece of a frame change that is a unitary channel; the boost as a congruence by a Hermitian element, its doubled scalar part $\cosh\theta+s_\parallel\sinh\theta$ and its failure on the slice; the gyration rotor real and therefore $*$-unitary, preserving $2\,\mathrm{Sc}$, the ball, both metrics and the Bures distance; the same matrix on the velocity ball and on the Bloch ball, and the coincidence theorem that makes the two actions one; what a measurement can see of a frame change, and what the reading does not give. -->
-
 #### The comparison and the open programme
 
 <a href="articles_physics_simplified/two-readings-of-one-transformation-a-comparison_simplified.html">Two Readings of One Transformation: A Comparison (simplified)</a>
@@ -527,6 +502,140 @@
 
 <a href="articles_physics_simplified/the-sector-map-and-its-exact-parts_simplified.html">The Sector Map and Its Exact Parts (simplified)</a>
 <!-- the two projections onto the Hermitian and anti-Hermitian slices, and the non-additivity of the product; the map $J(\tilde Q)=i\tilde Q$, its square $-e_t$, its commutation with the congruence, its reversal of the product and the proof that no rescaling makes it a homomorphism; the sign flip of the natural norm and the preservation of the Hermitian form; the coordinate dictionary $i r'_t e_t+\vec r\mapsto-r'_t e_t+i\vec r$ and the two inertias; what the map does not carry, a four-vector not being a state and a composition needing a sign. -->
+## Biquaternion Universe Quantum Foundations
+
+<!-- **The layer between the arena and the model.** The category states the quantum formalism on the arena
+     *Biquaternion Universe Relativity* defines: states, effects, the Born weight, state maps, composition,
+     entanglement, entropy, information, no-go theorems, contextuality, Bell inequalities and computation.
+     It is interpretation-neutral and model-neutral: no action is written here, no carrier is chosen and no
+     field is promoted. *Biquaternion Universe Generic Model* assumes this layer throughout and restates
+     none of it; the promotion of a bracket to a commutator, the Fock space and spin-statistics belong to
+     that category and stay there. The single-system state space, the Born weight and the Lorentz action on
+     the ball stay in *Biquaternion Universe Relativity*. The generic model's own instance of the
+     informational sector — the multi-qubit composition lead, the field registers and the information
+     thermodynamics — stays in *Biquaternion Universe Generic Model*. **The proof-level primaries are in
+     mathematics:** Part VI biquaternion Information Theory for the finite-dimensional quantum-information
+     core and Part III `## Information Theory` for the classical/asymptotic/thermodynamic background; the
+     articles here adapt and interpret them. **No mathematics article depends on this category.** -->
+
+### The Operational Core
+
+<!-- the layer named once: the state space, observables, the structural form of the Born weight, evolution, measurement and composition, each read off the algebra; the frontier table axiom → algebra object → theorem / correspondence / postulate; the frontier with Relativity and the Generic Model; the detailed one-system statements are in Relativity and are cited. -->
+
+<a href="articles_physics_simplified/quantum-foundations-in-the-biquaternion-framework-the-operational-core-and-the-frontier_simplified.html">Quantum Foundations in the Biquaternion Framework: The Operational Core and the Frontier (simplified)</a>
+<!-- the layer between the arena and the model: the state space, observables, the structural form of the Born weight, evolution by the $*$-unitary congruence, measurement and composition, each read off the algebra; the frontier table axiom → algebra object → theorem / correspondence / postulate; the frontier with Relativity and with the Generic Model; the detailed one-system derivation is in Relativity and is cited, not repeated. -->
+
+### States, Effects and Measurement
+
+<!-- every statement here is about one state and one apparatus: effects, the positive cone, POVMs, instruments, backaction and decoherence. -->
+
+<a href="articles_physics_simplified/povms-and-the-positive-cone-in-biquaternionic-form_simplified.html">POVMs and the Positive Cone in Biquaternionic Form (simplified)</a>
+<!-- the positive cone; effects; POVMs; two worked examples; the positive cone and the meaning of a measurement; what the framework does and does not claim. -->
+
+<a href="articles_physics_simplified/decoherence-as-idempotent-projection_simplified.html">Decoherence as Idempotent Projection (simplified)</a>
+<!-- the idempotent and the state; the dephasing channel; from the Bloch sphere into the ball; whether decoherence is a projection; pointer basis and einselection; the relation to the quantum–classical divide; the decoherence-free singlet under collective noise. **And the measurement problem as an element count: two conditions — diagonal in the pointer basis, correct weights — select the mixture, an interior point of the pointer diameter, never an endpoint unless the state is an eigenstate; the algebra carries no index $\pm$, so the rewriting relocates the problem instead of solving it** -->
+
+<a href="articles_physics_simplified/the-polar-decomposition-of-a-kraus-operator-effect-backaction-and-the-measurement-boundary_simplified.html">The Polar Decomposition of a Kraus Operator: Effect, Backaction and the Measurement Boundary (simplified)</a>
+<!-- Every Kraus operator factors as $\tilde M_{\mathrm{kraus}}=\tilde M_{\mathrm{kraus},H}\tilde M_{\mathrm{kraus},0}$ with $\tilde M_{\mathrm{kraus},H}$ Hermitian positive semidefinite and $\tilde M_{\mathrm{kraus},0}$ a partial isometry — the strength and the backaction — and the strength alone is what the outcome probability sees, while the backaction is what the probability discards. -->
+
+<a href="articles_physics_simplified/effect-algebras-orthomodular-lattices-and-glesons-theorem-in-biquaternionic-form_simplified.html">Effect Algebras, Orthomodular Lattices and Gleason's Theorem in Biquaternionic Form (simplified)</a>
+<!-- the effect algebra of $\mathbb{B}_{\Psi}$; the orthomodular lattice of projections; states and sharp states; Gleason's theorem for $d\ge3$ and the $d=2$ exception; the Peres–Mermin magic-square set on the two-factor $d=4$ algebra; why contextuality begins with two factors. -->
+
+### Channels and State Maps
+
+<!-- the maps between state spaces: linearity, complete positivity, normalisation, Kraus and Choi data, Stinespring dilation, unitality and the reversible/irreversible dichotomy. -->
+
+<a href="articles_physics_simplified/quantum-channels-and-the-reversible-irreversible-dichotomy_simplified.html">Quantum Channels and the Reversible/Irreversible Dichotomy (simplified)</a>
+<!-- the state space and the Hermitian form, whose $2\times2$ reading is the trace pairing; state maps on $\mathbb{B}_{\Psi}$; the reversible case as unitary rotor conjugation; the irreversible case as general completely positive maps; dephasing in $\mathbb{B}_{\Psi}$; the dichotomy and the informational sector.  The Kraus-rank dichotomy is kept apart from the monoid's unit/zero-divisor cut and read as a map-level arrow distinct from the absent temporal arrow. -->
+
+<a href="articles_physics_simplified/covariant-qubit-channels_simplified.html">Covariant Qubit Channels: The Mixture Family, Unitality and Choi Rank (simplified)</a>
+<!-- Covariance under conjugation by every unit rotor cuts the qubit channels down to the one-parameter mixture family $\mathcal E_{\imath}(\tilde Q)=(1-\digamma_{\mathrm{mix}})\tilde Q+\digamma_{\mathrm{mix}}\mathrm{Sc}(\tilde Q)e_t$, unitality gives that family its arrow of time, and the abandoning of multiplicativity is counted by the Choi rank, which for the mixture is $4$ for every $\digamma_{\mathrm{mix}}$ greater than $0$ up to $1$. -->
+
+### Composite Systems and Entanglement
+
+<!-- what happens when the system is two: tensor product, partial trace, Schmidt, register, Bell basis, concurrence, entropy of a part and the exercises on them. -->
+
+<a href="articles_physics_simplified/the-bispinor-space-is-the-two-qubit-space_simplified.html">The Bispinor Space Is the Two-Qubit Space (simplified)</a>
+<!-- two values $4=2+2$ against two indices $4=2\times2$; the commutant test; the exchange and $4=3+1$; the form that detects the singlet. -->
+
+<a href="articles_physics_simplified/the-chain-algebra-is-the-multi-qubit-algebra_simplified.html">The Chain Algebra Is the Multi-Qubit Algebra (simplified)</a>
+<!-- $\mathbb{B}^{\otimes N}\cong M_{2^N}(\mathbb{C})$; the centre $\mathbb{C}^{2^{N-1}}$ and its $N-1$ bits; the string is not the central bit; what a chain adds. -->
+
+<a href="articles_physics_simplified/the-bell-basis-as-the-idempotent-basis-of-b-tensor-b_simplified.html">The Bell Basis as the Idempotent Basis of $\mathbb{B}\otimes\mathbb{B}$ (simplified)</a>
+<!-- the four Bell idempotents as pairwise orthogonal minimal idempotents of $\mathbb{B}\otimes_{\mathbb{C}}\mathbb{B}\cong M_4(\mathbb{C})$ summing to the identity, a basis of a maximal commutative (Bell-diagonal) subalgebra and not a vector-space basis of $M_4(\mathbb{C})$; the explicit forms; the character condition $\epsilon_1\epsilon_2\epsilon_3=+1$; the singlet/triplet split; mutual unbiasedness with the product basis. -->
+
+<a href="articles_physics_simplified/entangled-subsystems-in-the-biquaternion-framework_simplified.html">Entangled Subsystems in the Biquaternion Framework (simplified)</a>
+<!-- the two-factor states; the partial trace as the corner sum and its blindness; the singlet; pure-state entropy and concurrence; the biquaternion reading of a subsystem and what the marginal discards; the general Schmidt statement is in the finite-dimensional bipartite article and is cited. -->
+
+### Entropy, Information and Correlations
+
+<!-- entropy, relative entropy, Holevo, accessible information and discord on the biquaternion state space. -->
+
+<a href="articles_physics_simplified/von-neumann-entropy-and-the-biquaternion-norm_simplified.html">Von Neumann Entropy and the Biquaternion Norm (simplified)</a>
+<!-- the state, its purity and the biquaternion norm; the spectral decomposition and the entropy; consequences of the biquaternion-norm dependence; the relation to the standard formula. -->
+
+<a href="articles_physics_simplified/the-holevo-bound-and-accessible-information-in-biquaternionic-form_simplified.html">The Holevo Bound and Accessible Information in Biquaternionic Form (simplified)</a>
+<!-- ensembles and measurements in $\mathbb{B}_{\Psi}$; the Holevo quantity; the Holevo bound; worked examples; what is algebraic and what is standard. -->
+
+<a href="articles_physics_simplified/quantum-discord-and-correlations-beyond-entanglement-in-biquaternionic-form_simplified.html">Quantum Discord and Correlations Beyond Entanglement in Biquaternionic Form (simplified)</a>
+<!-- bipartite states and their mutual information; classical mutual information and discord; worked examples; discord without entanglement. -->
+
+<a href="articles_physics_simplified/quantum-relative-entropy-and-data-processing-in-the-biquaternion-framework_simplified.html">Quantum Relative Entropy and Data Processing in the Biquaternion Framework (simplified)</a>
+<!-- the Umegaki relative entropy on $\mathbb{B}_{\Psi}$ and its tensor powers; nonnegativity; monotonicity under CPTP maps; conditional entropy and mutual information; the diagonal Shannon specialization; the mutual information as the upper term of the discord. -->
+
+### Contextuality, Bell Inequalities and No-Go Theorems
+
+<!-- no-cloning and no-deleting, contextuality and the Kochen–Specker obstruction, mutually unbiased bases, Bell inequalities and operator correlation bounds, and no-signalling. -->
+
+<a href="articles_physics_simplified/contextuality-and-the-kochen-specker-theorem-in-biquaternionic-form_simplified.html">Contextuality and the Kochen–Specker Theorem in Biquaternionic Form (simplified)</a>
+<!-- contexts and value assignments; the Kochen–Specker theorem; the Mermin–Peres magic square in biquaternion form; value assignments as characters; state-dependent and state-independent contextuality. -->
+
+<a href="articles_physics_simplified/mutually-unbiased-bases-and-the-biquaternion-algebra_simplified.html">Mutually Unbiased Bases and the Biquaternion Algebra (simplified)</a>
+<!-- idempotent bases of the algebra; mutual unbiasedness of the coordinate bases; reconstruction from mutually unbiased measurements; the two-qubit case. -->
+
+<a href="articles_physics_simplified/the-bell-inequality-for-continuous-variables-in-biquaternionic-form_simplified.html">The Bell Inequality for Continuous Variables in Biquaternionic Form (simplified)</a>
+<!-- two inequalities, not one; the continuous-variable arena; the correlation function and the sign check; the violation and the value of its maximum; what the framework supplies and what it does not. -->
+
+<a href="articles_physics_simplified/no-cloning-and-the-algebraic-obstruction-in-biquaternionic-form_simplified.html">No-Cloning and the Algebraic Obstruction in Biquaternionic Form (simplified)</a>
+<!-- the cloning requirement; the algebraic obstruction; the obstruction is linearity; approximate cloning; no-cloning and no-signalling; related no-go theorems. -->
+
+<a href="articles_physics_simplified/no-signalling-and-the-no-communication-theorem-in-biquaternionic-form_simplified.html">No-Signalling and the No-Communication Theorem in Biquaternionic Form (simplified)</a>
+<!-- the operational no-signalling condition; marginal invariance of the partial trace under local operations; the contrast with no-cloning, which is the linearity/inner-product obstruction; the relation to no-deleting and to the channel article. -->
+
+### The Quantum–Classical Divide
+
+<!-- the operational criterion in the framework's language: the four subsets, what the framework adds and what remains open. -->
+
+<a href="articles_physics_simplified/the-quantum-classical-divide-in-the-biquaternion-framework_simplified.html">The Quantum–Classical Divide in the Biquaternion Framework (simplified)</a>
+<!-- the operational criterion and its five consequences (wave phenomena and metrology among them); the criterion in the biquaternion language; the four subsets mapped to the framework; fundamental versus derived; what the framework adds and what remains open. -->
+
+### Quantum Information and Computation
+
+<!-- gates, circuits, error correction, the stabilizer formalism and superdense coding. -->
+
+<a href="articles_physics_simplified/superdense-coding-in-biquaternionic-form_simplified.html">Superdense Coding in Biquaternionic Form (simplified)</a>
+<!-- the resource; encoding by local conjugation; decoding; why entanglement helps; explicit verification; the duality with teleportation. -->
+
+<a href="articles_physics_simplified/quantum-gates-and-circuits-in-biquaternionic-form_simplified.html">Quantum Gates and Circuits in Biquaternionic Form (simplified)</a>
+<!-- the gate group; the standard single-qubit gate set; composition of gates as algebraic product; multi-qubit gates and the tensor arena; preparing a Bell state; gates and the irreversible channels. -->
+<!-- the two routes; the complex and real tensor products; the biquaternion reading at one factor; the counts $3$, $15$, $9$. -->
+
+<!-- the partial star does not descend and the total star does; the corner identity; the parity rule; the Bell basis read through the collapse. -->
+
+<!-- the sign condition; the concurrence form; the central bit; the blindness of the reduction. -->
+
+<!-- product and non-product elements; the singlet as one whole; the partial trace and its blindness; the concurrence; no-signalling. -->
+
+<!-- the four Bell states as idempotents; the basis and the product basis; the singlet; measurement and preparation. -->
+
+<!-- two inequivalent kinds; the table of $\rho_A$, the concurrences, $\tau$ and the hyperdeterminant; the saturation of $C_{AB}^2+C_{AC}^2\le4\det\rho_A$. -->
+
+<!-- $S_A\le\lvert\partial A\rvert\log2$; bond cutting; matrix-product states; the discrete law as one bit per cut. -->
+
+<!-- what the tensor product would have to supply; what it supplies instead; the boundary left open. -->
+
+<a href="articles_physics_simplified/quantum-error-correction-and-the-stabilizer-formalism-in-biquaternionic-form_simplified.html">Quantum Error Correction and the Stabilizer Formalism in Biquaternionic Form (simplified)</a>
+<!-- the Pauli group and stabilizers; the Knill–Laflamme condition; the three-qubit bit-flip code; the five-qubit perfect code; what the framework adds and what it does not. -->
 
 ## Biquaternion Universe Generic Model
 
@@ -632,22 +741,18 @@
 
 <a href="articles_physics_simplified/the-carrier-roster-three-spins-and-no-fourth_simplified.html">The Carrier Roster: Three Spins and No Fourth, Fixed Before Any Group Acts (simplified)</a>
 <!-- The biquaternion algebra carries exactly three carriers — the line $\mathbb{R}e_t$, the plane $\Sigma(\vec u)$, and the vector part $\mathfrak{k}$ — of representation-space dimensions $1$, $2$ and $3$, and that roster is complete: it is fixed by the algebra alone, no force is named in its derivation, and no group can extend it — a sector may decline to use a carrier or fail to reach one, but it cannot add a fourth. -->
-
 #### Spin 1: The Vector Carrier
 
 <a href="articles_physics_simplified/spin-1-the-vector-carrier-its-action-and-its-three-states_simplified.html">Spin 1: The Vector Carrier, Its Action and Its Three States (simplified)</a>
 <!-- the vector carrier $\mathfrak{k}$, dimension three, conjugation, closure the material sector $\mathbb{B}_{\Phi}$ dimension four; the non-commutativity, the adjoint weights $+1$, $0$, $-1$ and the three states; what the generic model fixes and what the sector fills. -->
-
 #### Spin 1/2: The Plane Carrier
 
 <a href="articles_physics_simplified/spin-half-the-plane-carrier-the-idempotent-and-the-ideal_simplified.html">Spin 1/2: The Plane Carrier, the Idempotent and the Ideal (simplified)</a>
 <!-- the plane $\Sigma(\vec u)$, dimension two, left multiplication by the circle, closure $S_+$ dimension four and bispinor dimension eight; the idempotent and the axis, the irreducible ideal, the two states, and the state/operator distinction. -->
-
 #### Spin 0: The Line Carrier
 
 <a href="articles_physics_simplified/spin-zero-the-line-carrier-the-centre-and-the-scalar_simplified.html">Spin 0: The Line Carrier, the Centre and the Scalar (simplified)</a>
 <!-- the line $\mathbb{R}e_t$, dimension one, trivial action, closure the centre $\mathbb{C}e_t$ dimension two; the commutant, the fixed pointwise property, the one state, and the scalar reading. -->
-
 #### The General Filters
 
 <a href="articles_physics_simplified/the-invariant-density-which-pairing-the-action-can-integrate_simplified.html">The Invariant Density: Which Pairing the Action Can Integrate (simplified)</a>
@@ -670,7 +775,6 @@
 
 <a href="articles_physics_simplified/two-filters-that-never-meet-invariance-and-helmholtz_simplified.html">Two Filters That Never Meet: Invariance and Helmholtz's Conditions (simplified)</a>
 <!-- the two questions side by side, a term in a density against an equation, and the row that says the second filter has no group in it; the blindness shown twice, by the viscous term that has no group at all and by a verdict that no change of group can move; the one interaction there is and its asymmetry, invariance selecting a subspace of densities and Helmholtz characterising their image, so narrowing the domain cannot enlarge it; passing Helmholtz read as something other than carrying an admitted term, with the four grades kept apart and gauge degeneracy named as the second and not the fourth; the composition of the section in order and why existence is asked last. -->
-
 #### Discrete Symmetries and the Real Structure
 
 <!-- the operations that are not continuous: charge conjugation as a real structure on the spinor module,
@@ -686,7 +790,6 @@
 
 <a href="articles_physics_simplified/kramers-degeneracy-and-antiunitary-symmetry-in-biquaternionic-form_simplified.html">Kramers Degeneracy and Antiunitary Symmetry in Biquaternionic Form (simplified)</a>
 <!-- antiunitary maps, time reversal with T^2=-1, the forced degeneracy and the three symmetry classes. -->
-
 ### The Density and the Action from the Force
 
 <!-- the object and its integral, stated after the section that says what may be an integrand and before the arrows that
@@ -748,7 +851,6 @@
 
 <a href="articles_physics_simplified/the-dirac-bergmann-algorithm-first-and-second-class-constraints_simplified.html">The Dirac–Bergmann Algorithm: First- and Second-Class Constraints (simplified)</a>
 <!-- the singular Hessian and where each field's primary constraint comes from; the consistency condition, its three outcomes and the stopping rule; first class as redundancy and second class as restriction, in one bracket; the Dirac bracket as the Poisson bracket projected on the constraint surface, and what it buys and costs; the count $N_{\mathrm{dof}}=(N_{\mathrm{phase}}-2f-s)/2$ with the corpus's five rungs as its values, the Proca mass converting a first-class pair into a second-class one; what the fluid calls these — the closure test as the count, the family of fluids as the orbit, the state slot as the secondary constraint solved, the frame–gauge split as the class split. -->
-
 ### The Field Equation
 
 <!-- the first arrow, run from the Lagrangian rather than from nothing: Noether's theorem, so that the
@@ -811,7 +913,6 @@
 
 <a href="articles_physics_simplified/the-free-dirac-equation-in-biquaternionic-form_simplified.html">The Free Dirac Equation in Biquaternionic Form (simplified)</a>
 <!-- the free equation without matrices, with the potentials left to their own articles: the gradient, the pair, the mass as the one right multiplier, the two readings of the letters, and the older display kept apart. -->
-
 ### The Solutions
 
 <!-- the equation above solved. A solution is the equation on a stated background, not a case: a case is
@@ -831,7 +932,6 @@
 
 <a href="articles_physics_simplified/degenerate-solutions-of-the-biquaternionic-dirac-equation_simplified.html">Degenerate Solutions of the Biquaternionic Dirac Equation (simplified)</a>
 <!-- the two degenerate sectors and the massless case: what the solutions look like where the frame is not generic. -->
-
 ### The Applications
 
 <!-- what the solutions are for: the bound-state spectra, the non-relativistic reduction, zitterbewegung,
@@ -913,7 +1013,6 @@
 
 <a href="articles_physics_simplified/the-mode-expansion-peter-weyl-the-fourier-transform-and-the-character-expansion_simplified.html">The Mode Expansion: Peter–Weyl, the Fourier Transform and the Character Expansion (simplified)</a>
 <!-- The Fourier transform and the character expansion are one operation — expansion in the characters of the group the field is a function on, whose general form is the Peter–Weyl theorem — with the Fourier transform the case where every irreducible representation is one-dimensional and the character expansion the case where the function depends on the group element only through its conjugacy class; neither is a special case of the other, and both are special cases of the theorem. -->
-
 #### The Bracket
 
 <!-- the bracket the postulate promotes: the Peierls bracket from the retarded-minus-advanced Green
@@ -943,7 +1042,6 @@
 
 <a href="articles_physics_simplified/the-quantisation-hub-the-sixteen-articles-that-import-the-promotion_simplified.html">The Quantisation Hub: The Sixteen Articles That Import the Promotion (simplified)</a>
 <!-- the sixteen articles that turn the classical actions into a quantum field theory, in the order the operation is performed; the six canonical quantisations carry the postulate and the other ten use it; no native ladder, no native vertex, no derivation of the Standard Model. -->
-
 #### The Integral the Postulate Admits
 
 <!-- the object that gives the promotion a representation: the functional integral over field configurations, its
@@ -954,7 +1052,6 @@
 
 <a href="articles_physics_simplified/the-functional-integral-in-biquaternionic-form_simplified.html">The Functional Integral in Biquaternionic Form (simplified)</a>
 <!-- the functional integral and the path integral; the field and the central-scalar action; the Gaussian functional integral; sector factorization; the free scalar field; the Euclidean rotation; localisation to a causally complete region; the measure and the gap. -->
-
 #### The Ladder and the State Space
 
 <!-- the ladder the promotion needs and the algebra does not have: no pair in $\mathbb{B}$ closes on $e_t$,
@@ -988,7 +1085,6 @@
 
 <a href="articles_physics_simplified/the-reeh-schlieder-theorem-under-the-biquaternion-framework_simplified.html">The Reeh–Schlieder Theorem under the Biquaternion Framework (simplified)</a>
 <!-- the Reeh–Schlieder theorem; cyclicity and separating in the Hermitian GNS construction; the biquaternion vacuum; a finite model of the hypothesis; the Reeh–Schlieder lemma; from the single mode to the field algebra. -->
-
 #### Spin and Statistics
 
 <!-- which bracket each carrier takes, and the one place in the section where the choice of bracket is itself the
@@ -999,7 +1095,6 @@
 
 <a href="articles_physics_simplified/the-spin-statistics-theorem-in-biquaternionic-form_simplified.html">The Spin–Statistics Theorem in Biquaternionic Form (simplified)</a>
 <!-- the theorem and its ingredients; spin as a representation of $SU(2)$; the sign of the two-pi rotation; the algebra's own one fermionic mode; microcausality and the equal-time brackets; the energy and the norm; the four quantizations. -->
-
 ### The Chain
 
 <!-- the objects the promotion exists to build, in the order a computation uses them: the vacuum and its amplitude,
@@ -1034,7 +1129,6 @@
 
 <a href="articles_physics_simplified/the-feynman-propagator-in-biquaternionic-form_simplified.html">The Feynman Propagator in Biquaternionic Form (simplified)</a>
 <!-- the two-point function of the quantized Dirac field; the pole structure and the contour; Feynman, retarded and advanced, and what selects the contour; the biquaternion form of the prescription; the propagator as a distribution; the relation to the thermal two-point function; what the algebra adds and what it does not. -->
-
 ### The Diagram and the Cross Section
 
 <!-- the method, stated once and stage by stage: take the truncated density, define the generating functional, invert
@@ -1071,7 +1165,6 @@
 
 <a href="articles_physics_simplified/crossing-one-amplitude-four-processes-and-the-continuation-that-relates-them_simplified.html">Crossing: One Amplitude, Four Processes and the Continuation That Relates Them (simplified)</a>
 <!-- One amplitude is one analytic function of the Mandelstam variables $s,t,u$; the antiparticle is the mode expansion's negative-energy leg; and crossing is the continuation that moves a leg from the initial to the final state, reversing its momentum. The corpus's three scattering articles are therefore not three functions: they are one object in three regions — Møller and Bhabha differing by $s\leftrightarrow u$, Compton crossing to pair annihilation — so the section holds two amplitudes and four processes. -->
-
 ### The Regulator and the Subtraction
 
 <!-- the two steps between a computed coefficient and a finite prediction, and the place where *What May Be an
@@ -1105,7 +1198,6 @@
 
 <a href="articles_physics_simplified/scheme-dependence-as-a-field-redefinition-which-running-couplings-survive_simplified.html">Scheme Dependence as a Field Redefinition: Which Running Couplings Survive a Change of Regulator (simplified)</a>
 <!-- A scheme is a choice of variables. A change of regulator is a scale-dependent field redefinition, $\xi\to\xi+\epsilon F[\xi]$, and it is a change of description and not of physics. So a computed number has a testable status: if it moves under the redefinition it is a property of the calculation, and if it does not move it is a property of the theory. -->
-
 ### The One-Loop Coefficient
 
 <!-- twelve articles, and the section's subject is one formula read at any group: b_0 = (11/3)C_A - (4/3)T_R N_f
@@ -1264,7 +1356,6 @@
 
 <a href="articles_physics_simplified/the-background-field-method-the-split-the-background-covariant-derivative-and-the-gauge-invariant-effective-action_simplified.html">The Background-Field Method: The Split, the Background Covariant Derivative and the Gauge-Invariant Effective Action (simplified)</a>
 <!-- The ordinary effective action $\Gamma[\tilde A]$ is not gauge invariant — it depends on $\xi$ — so a number extracted from it must be shown gauge-independent afterwards. The background-field method computes a different functional, $\Gamma[\tilde B]$, invariant under background transformations by construction, in which the coupling's renormalisation is the background field's wavefunction renormalisation: one self-energy gives the coefficient whole. -->
-
 ### The Gauge Promotion, the Anomaly and the Axioms
 
 <!-- what the promotion does when the symmetry is local, and what it cannot preserve. Three subsections: the gauge
@@ -1293,7 +1384,6 @@
 
 <a href="articles_physics_simplified/redundancy-and-the-information-in-the-orbit-in-biquaternionic-form_simplified.html">Redundancy and the Information in the Orbit in Biquaternionic Form (simplified)</a>
 <!-- the orbit as a torsor; the orbit as the fibre of the curvature map; what the orbit carries, redundancy not state; information-theoretic invariance of the orbit; the global information of the orbit, holonomy; redundancy and loss, three operations compared. -->
-
 #### The Euclidean Reading
 
 <!-- the two results read off the positivity of the reflection, and the coefficient map that produces the first of
@@ -1311,7 +1401,6 @@
 
 <a href="articles_physics_simplified/the-wightman-axioms-fields-as-distributions-the-spectrum-condition-and-the-reconstruction_simplified.html">The Wightman Axioms: Fields as Distributions, the Spectrum Condition and the Reconstruction (simplified)</a>
 <!-- The corpus states its axioms on the Euclidean side only. The Lorentzian axioms — the Wightman axioms — are five conditions on the unordered vacuum expectations, and only the last has content: positivity is what makes a Hilbert space, and the reconstruction is the quotient by the null space that positivity permits. On the Euclidean side the same five become the Osterwalder–Schrader five, with the pair (spectrum, positivity) collapsing into one inequality — reflection positivity. -->
-
 #### The Anomaly and the Index
 
 <!-- the measure's failure to keep a classical symmetry, and the count that records it. The conformal anomaly as the
@@ -1428,7 +1517,6 @@
 
 <a href="articles_physics_simplified/the-spin-half-energy-momentum-tensor_simplified.html">The Spin-Half Energy-Momentum Tensor (simplified)</a>
 <!-- the sixteen components in two parts, the trace as the mass term, the spin tensor as one element, and the Frenkel condition as the vanishing of the scalar part. -->
-
 #### The Skeleton: Five Steps from the Lagrangian to the Fluid Equations
 
 <!-- the skeleton itself, stated once at no particular group and then taken apart step by step. It begins at the action and
@@ -1507,7 +1595,6 @@
 
 <a href="articles_physics_simplified/superfluids-and-becs-the-gross-pitaevskii-equation-as-the-nonlinear-reverse-map_simplified.html">Superfluids and BECs: The Gross–Pitaevskii Equation as the Nonlinear Reverse Map (simplified)</a>
 <!-- A dilute Bose gas at zero temperature has an order parameter $Ξ_{\mathrm{wfn}}=n_{\mathrm{num}}e^{2\pi iS}$ as its fundamental object, and its Madelung pair — continuity plus Hamilton–Jacobi with the quantum potential — is exactly the reverse map's pair with the quadratic pressure $p_{\mathrm{th}}=\frac12g\rho_{\mathrm{num}}^{2}$, so the linear Schrödinger equation is the $g=0$ idealisation and not the law. -->
-
 ### From the Fluid Equations to the Thermodynamic Equations
 
 <!-- the closure of a fluid into a substance, stated once and applied in each band's fluid slot. The input is
@@ -1577,7 +1664,6 @@
 
 <a href="articles_physics_simplified/thermal-time-and-the-modular-flow-in-the-biquaternion-framework_simplified.html">Thermal Time and the Modular Flow in the Biquaternion Framework (simplified)</a>
 <!-- the modular flow; the thermal time hypothesis; the modular flow of a biquaternion state; thermal time in the framework; the field case. -->
-
 #### The State and Its Functionals
 
 <!-- the thermal state as an object, before it is a fluid: the partition function as a trace on the rung's module and what that
@@ -1621,7 +1707,6 @@
 
 <a href="articles_physics_simplified/the-discrete-lattice-and-the-thermal-circle_simplified.html">The Discrete Lattice and the Thermal Circle (simplified)</a>
 <!-- Every discreteness in the corpus comes from a compactness — a discrete abelian group is the character group of a compact abelian group, and conversely — so the corpus's algebraic lattice of orders and finite groups of invertibles and its analytic lattice of Matsubara frequencies are two dual faces of one principle, not one lattice, meeting in the compact central phase which is the thermal circle at finite temperature. -->
-
 #### The Kinetic Bridge
 
 <!-- the two articles that turn a state into something a fluid can be read from: the Wigner object, whose
@@ -1639,7 +1724,6 @@
 
 <a href="articles_physics_simplified/relativistic-wigner-function-and-quantum-kinetics_simplified.html">The $\frac{h}{2\pi}$ Expansion of the Wigner Function: The Kinetic Equation and Its Relativistic Bookkeeping (simplified)</a>
 <!-- The Wigner element of the scalar field satisfies the exact Moyal-bracket equation $\partial_tW=4\pi\sin\!\bigl(\frac{\Lambda}{4\pi}\bigr)(HW)$ ($\Lambda$ the antisymmetric bidifferential operator below, $H$ the Hamiltonian symbol, $W$ the Wigner element), whose expansion has exactly two load-bearing terms:… -->
-
 #### The Local Thermal State and the Three Tests
 
 <!-- the closure itself: the local state as a triple with the temperature that selects it, and the count
@@ -1666,7 +1750,6 @@
 
 <a href="articles_physics_simplified/covariant-local-equilibrium-and-tolman-temperature_simplified.html">Covariant Local Equilibrium and Tolman Temperature (simplified)</a>
 <!-- the rigidity condition on the velocity components, $\partial_\mu v_{\Phi,\nu}+\partial_\nu v_{\Phi,\mu}=0$; the pointwise temperature of the local-thermal-structure article shown to satisfy it; Tolman's law quoted, not re-derived. -->
-
 #### The Departures from Equilibrium
 
 <!-- what the closure costs when its assumptions are dropped: the Israel–Stewart corrections and the
@@ -1692,7 +1775,6 @@
 
 <a href="articles_physics_simplified/the-two-fluid-model-in-biquaternionic-form_simplified.html">The Two-Fluid Model in Biquaternionic Form (simplified)</a>
 <!-- $\tilde V_{\digamma_{\mathrm{vis}},\mathrm{sup}}$ and $\tilde V_{\digamma_{\mathrm{vis}},\mathrm{nrm}}$; the condensate that carries no entropy and the normal component that does; mutual friction; the zero-temperature limit as the pure-state fluid. The scalar column, stated as such: one amplitude split into two densities, no internal index, and the spin axis that a rung with an index would add named as the spin-fluid articles' and not this one's. -->
-
 #### The Ledger
 
 <!-- what the section derives and what it assumes: which identities are theorems here and which are
@@ -1723,129 +1805,32 @@
 
 <a href="articles_physics_simplified/the-classical-fluid-thermodynamics-a-barotropic-fluid-is-isentropic-and-the-heat-it-cannot-convert_simplified.html">The Classical Fluid's Thermodynamics: A Barotropic Fluid Is Isentropic, and the Heat It Cannot Convert (simplified)</a>
 <!-- For the barotropic fluid the thermodynamic closure is already one of the fluid's own equations — $p=p(\rho)$ forces $\sigma=\sigma(\rho)$ and an isentropic flow — and the one thing the band cannot do is convert mechanical dissipation into entropy, because $T\dot\sigma=\digamma_{\mathrm{dis}}$ has a known left side and an unknown factor $T$. -->
+### The Informational Sector: The Generic-Model Instance, Field Registers and Information Thermodynamics
 
-### The Informational Sector: Multi-Qubit Composition, Entanglement and Entropy
-
-<!-- **The section states the construction once, and the other four categories state their own instance.**
-     The one-qubit objects are above: the state, the Born weight and the two slices in *Fields,
-     Representations and Admissible Terms*, the state space in *The Promotion*, §*The Ladder and the State
-     Space*, the entropy in the slot above. What this section adds is what happens when the system is two.
-     **The count first**: one qubit has three parameters, two have fifteen, and the nine correlations are
-     the ones no element, product or trace of the algebra carries — so what composes is the module and not
-     the element. **The quotient second**: $\mathbb{B}\otimes_\mathbb{C}\mathbb{B}\cong M_4(\mathbb{C})$,
-     real dimension thirty-two, and the one relation $i\otimes e_t-e_t\otimes i$ does not merely allow the
-     two central scalars to be identified, it forces every element carrying one to carry the other.
-     **The three obstructions third**: the partial star moves the relation to $-2i\mathrm I_4$, so no
-     per-subsystem sector label exists; the corners collapse by
-     $(i\vec e_\mu)\otimes(i\vec e_\mu)=-\vec e_\mu\otimes\vec e_\mu$, four onto two and $2^{n-1}$ in
-     general; and the central involution $\mathsf J=i\otimes i$ splits the real product into a physical and
-     a frozen summand while it is the number $-1$ in the complex quotient. **The positivity condition**:
-     of the eight diagonal candidates exactly four are states, selected by the character condition
-     $\epsilon_1\epsilon_2\epsilon_3=+1$, and those four are the Bell projectors. **The reduction**: every
-     candidate, state or not, reduces to $\tfrac12e_t$, so a marginal is blind to the sign and to the
-     entanglement; and the concurrence is $\lvert\det c\rvert$ from
-     $\omega\otimes\omega(\tilde\Xi,\tilde\Xi)=2\det c$, a form of inertia $(2,2)$ that scales by
-     $e^{2i\theta}$ under a global phase and is therefore not an expectation. **The entropy chain**, each
-     step closed-form: monogamy as $C_{AB}^2+C_{AC}^2+\lvert\vec s_A\rvert^2\le1$ on one marginal's ball,
-     verified on three hundred random states and saturated exactly at GHZ and W; relative entropy in the
-     Bloch vectors ($0.6046559092$ against $0.7233102495$ on the generic pair), forced rather than
-     chosen — the von Neumann entropy is its value at $\mathrm I/\dim$, is not monotone, and does not exist
-     on a type III local algebra — and not a function of the Bloch distance alone but of $r$, $r'$ and the
-     angle, manifestly asymmetric, with a near-coincidence coefficient $1/\bigl(2(1-r^{2})\bigr)$ that
-     diverges at purity, the same gap as the logarithm and the zero-divisor cone; strong subadditivity strict
-     by $\log2=0.693147$ on GHZ; the replica moments as power sums, $Z_n=\cos^{2n}\theta+\sin^{2n}\theta$
-     and $S_A=h(\cos^2\theta)$ ($0.4255547593$ at $\theta=0.4$); and the area law as a bound, one bit per cut,
-     $S_A\le\lvert\partial A\rvert\log2$, attained by a chain of Bell pairs and independent of volume.
-     **What it does not do**: it does not re-derive the state space or the entropy of the slot above, it
-     does not import the area-law coefficient, it does not claim a new inequality, and it does not settle
-     whether a family label is a tensor factor — that is the Standard Model's instance. **Two uses**: the three
-     canonical forms with the $(1,i)$ discriminator fix which form is the entanglement pairing, and
-     teleportation shows the three facts together — the resource is a state and not a channel, no-signalling is
-     the blindness of the partial trace, and no-cloning is that identity read backwards. -->
+<!-- **The model's own instance, not the general formalism.** The general quantum formalism — states,
+     effects, measurement, channels, composition, entanglement, entropy, no-go theorems, contextuality,
+     Bell inequalities and computation — is stated once in *Biquaternion Universe Quantum Foundations*.
+     This section keeps the generic model's instance of the informational sector: the multi-qubit
+     composition lead and its three obstructions, the field registers, and the information-thermodynamic
+     bridges. **The six articles** are the construction's own instance, its two-qubit exercise, the
+     single-occupancy and mode readings of a fermion field as a register, and Landauer and Maxwell's
+     demon. The band instances in
+     the categories below state their own instance of this same construction. **What it does not do**: it
+     does not restate the measurement, channel, entropy or computation articles, which are in
+     *Biquaternion Universe Quantum Foundations*. -->
 
 <a href="articles_physics_simplified/the-informational-sector-multi-qubit-composition-entanglement-and-entropy_simplified.html">The Informational Sector: Multi-Qubit Composition, Entanglement and Entropy (simplified)</a>
 <!-- What composes is the module, not the element: one qubit has three parameters, two have fifteen, and nine of them are correlations no biquaternion element can carry. The tensor product is $M_4(\mathbb{C})$, the sector label dies there, four corners collapse to two, and the resulting entropy chain is closed-form. -->
 
-
 <a href="articles_physics_simplified/exercise-the-four-corners-of-a-two-qubit-state_simplified.html">Exercise: The Four Corners of a Two-Qubit State (simplified)</a>
 <!-- the corners hand you the marginals; the phase of the off-diagonal corner is the entanglement; the nuclear norm is not the concurrence. -->
 <!-- the informational block of the non-relativistic band, carried here whole: the von Neumann entropy, the positive cone and POVMs, contextuality, the unbiased bases, Bell, the discord, no-cloning, decoherence, the channels and gates, the code, and the two ledgers of Landauer and Maxwell's demon. -->
-
-<a href="articles_physics_simplified/von-neumann-entropy-and-the-biquaternion-norm_simplified.html">Von Neumann Entropy and the Biquaternion Norm (simplified)</a>
-<!-- the state, its purity and the biquaternion norm; the spectral decomposition and the entropy; consequences of the biquaternion-norm dependence; the relation to the standard formula. -->
-
-<a href="articles_physics_simplified/the-holevo-bound-and-accessible-information-in-biquaternionic-form_simplified.html">The Holevo Bound and Accessible Information in Biquaternionic Form (simplified)</a>
-<!-- ensembles and measurements in $\mathbb{B}_{\Psi}$; the Holevo quantity; the Holevo bound; worked examples; what is algebraic and what is standard. -->
-
-<a href="articles_physics_simplified/povms-and-the-positive-cone-in-biquaternionic-form_simplified.html">POVMs and the Positive Cone in Biquaternionic Form (simplified)</a>
-<!-- the positive cone; effects; POVMs; two worked examples; the positive cone and the meaning of a measurement; what the framework does and does not claim. -->
-
-<a href="articles_physics_simplified/contextuality-and-the-kochen-specker-theorem-in-biquaternionic-form_simplified.html">Contextuality and the Kochen–Specker Theorem in Biquaternionic Form (simplified)</a>
-<!-- contexts and value assignments; the Kochen–Specker theorem; the Mermin–Peres magic square in biquaternion form; value assignments as characters; state-dependent and state-independent contextuality. -->
-
-<a href="articles_physics_simplified/mutually-unbiased-bases-and-the-biquaternion-algebra_simplified.html">Mutually Unbiased Bases and the Biquaternion Algebra (simplified)</a>
-<!-- idempotent bases of the algebra; mutual unbiasedness of the coordinate bases; reconstruction from mutually unbiased measurements; the two-qubit case. -->
-
-<a href="articles_physics_simplified/the-bell-inequality-for-continuous-variables-in-biquaternionic-form_simplified.html">The Bell Inequality for Continuous Variables in Biquaternionic Form (simplified)</a>
-<!-- two inequalities, not one; the continuous-variable arena; the correlation function and the sign check; the violation and the value of its maximum; what the framework supplies and what it does not. -->
-
-<a href="articles_physics_simplified/quantum-discord-and-correlations-beyond-entanglement-in-biquaternionic-form_simplified.html">Quantum Discord and Correlations Beyond Entanglement in Biquaternionic Form (simplified)</a>
-<!-- bipartite states and their mutual information; classical mutual information and discord; worked examples; discord without entanglement. -->
-
-<a href="articles_physics_simplified/the-quantum-classical-divide-in-the-biquaternion-framework_simplified.html">The Quantum–Classical Divide in the Biquaternion Framework (simplified)</a>
-<!-- the operational criterion and its five consequences (wave phenomena and metrology among them); the criterion in the biquaternion language; the four subsets mapped to the framework; fundamental versus derived; what the framework adds and what remains open. -->
-
-<a href="articles_physics_simplified/no-cloning-and-the-algebraic-obstruction-in-biquaternionic-form_simplified.html">No-Cloning and the Algebraic Obstruction in Biquaternionic Form (simplified)</a>
-<!-- the cloning requirement; the algebraic obstruction; the obstruction is linearity; approximate cloning; no-cloning and no-signalling; related no-go theorems. -->
-
-<a href="articles_physics_simplified/decoherence-as-idempotent-projection_simplified.html">Decoherence as Idempotent Projection (simplified)</a>
-<!-- the idempotent and the state; the dephasing channel; from the Bloch sphere into the ball; whether decoherence is a projection; pointer basis and einselection; the relation to the quantum–classical divide; the decoherence-free singlet under collective noise. **And the measurement problem as an element count: two conditions — diagonal in the pointer basis, correct weights — select the mixture, an interior point of the pointer diameter, never an endpoint unless the state is an eigenstate; the algebra carries no index $\pm$, so the rewriting relocates the problem instead of solving it** -->
-
-<a href="articles_physics_simplified/quantum-channels-and-the-reversible-irreversible-dichotomy_simplified.html">Quantum Channels and the Reversible/Irreversible Dichotomy (simplified)</a>
-<!-- the state space and the Hermitian form, whose $2\times2$ reading is the trace pairing; state maps on $\mathbb{B}_{\Psi}$; the reversible case as unitary rotor conjugation; the irreversible case as general completely positive maps; dephasing in $\mathbb{B}_{\Psi}$; the dichotomy and the informational sector.  The Kraus-rank dichotomy is kept apart from the monoid's unit/zero-divisor cut and read as a map-level arrow distinct from the absent temporal arrow. -->
-
-<a href="articles_physics_simplified/covariant-qubit-channels_simplified.html">Covariant Qubit Channels: The Mixture Family, Unitality and Choi Rank (simplified)</a>
-<!-- Covariance under conjugation by every unit rotor cuts the qubit channels down to the one-parameter mixture family $\mathcal E_{\imath}(\tilde Q)=(1-\digamma_{\mathrm{mix}})\tilde Q+\digamma_{\mathrm{mix}}\mathrm{Sc}(\tilde Q)e_t$, unitality gives that family its arrow of time, and the abandoning of multiplicativity is counted by the Choi rank, which for the mixture is $4$ for every $\digamma_{\mathrm{mix}}$ greater than $0$ up to $1$. -->
-
-<a href="articles_physics_simplified/the-polar-decomposition-of-a-kraus-operator-effect-backaction-and-the-measurement-boundary_simplified.html">The Polar Decomposition of a Kraus Operator: Effect, Backaction and the Measurement Boundary (simplified)</a>
-<!-- Every Kraus operator factors as $\tilde M_{\mathrm{kraus}}=\tilde M_{\mathrm{kraus},H}\tilde M_{\mathrm{kraus},0}$ with $\tilde M_{\mathrm{kraus},H}$ Hermitian positive semidefinite and $\tilde M_{\mathrm{kraus},0}$ a partial isometry — the strength and the backaction — and the strength alone is what the outcome probability sees, while the backaction is what the probability discards. -->
-
-<a href="articles_physics_simplified/superdense-coding-in-biquaternionic-form_simplified.html">Superdense Coding in Biquaternionic Form (simplified)</a>
-<!-- the resource; encoding by local conjugation; decoding; why entanglement helps; explicit verification; the duality with teleportation. -->
-
-<a href="articles_physics_simplified/quantum-gates-and-circuits-in-biquaternionic-form_simplified.html">Quantum Gates and Circuits in Biquaternionic Form (simplified)</a>
-<!-- the gate group; the standard single-qubit gate set; composition of gates as algebraic product; multi-qubit gates and the tensor arena; preparing a Bell state; gates and the irreversible channels. -->
-<!-- the two routes; the complex and real tensor products; the biquaternion reading at one factor; the counts $3$, $15$, $9$. -->
-
-<!-- the partial star does not descend and the total star does; the corner identity; the parity rule; the Bell basis read through the collapse. -->
-
-<!-- the sign condition; the concurrence form; the central bit; the blindness of the reduction. -->
-
-<!-- product and non-product elements; the singlet as one whole; the partial trace and its blindness; the concurrence; no-signalling. -->
-
-<!-- the four Bell states as idempotents; the basis and the product basis; the singlet; measurement and preparation. -->
-
-<!-- two inequivalent kinds; the table of $\rho_A$, the concurrences, $\tau$ and the hyperdeterminant; the saturation of $C_{AB}^2+C_{AC}^2\le4\det\rho_A$. -->
-
-<!-- $S_A\le\lvert\partial A\rvert\log2$; bond cutting; matrix-product states; the discrete law as one bit per cut. -->
-
-<!-- what the tensor product would have to supply; what it supplies instead; the boundary left open. -->
-
-<a href="articles_physics_simplified/the-bispinor-space-is-the-two-qubit-space_simplified.html">The Bispinor Space Is the Two-Qubit Space (simplified)</a>
-<!-- two values $4=2+2$ against two indices $4=2\times2$; the commutant test; the exchange and $4=3+1$; the form that detects the singlet. -->
-
-<a href="articles_physics_simplified/the-chain-algebra-is-the-multi-qubit-algebra_simplified.html">The Chain Algebra Is the Multi-Qubit Algebra (simplified)</a>
-<!-- $\mathbb{B}^{\otimes N}\cong M_{2^N}(\mathbb{C})$; the centre $\mathbb{C}^{2^{N-1}}$ and its $N-1$ bits; the string is not the central bit; what a chain adds. -->
 
 <a href="articles_physics_simplified/atoms-before-qubits-the-multi-qubit-register_simplified.html">Atoms Before Qubits: The Multi-Qubit Register (simplified)</a>
 <!-- $\Lambda W$ of dimension $4^n$ against the sector $2^n$; the projector $\prod_iN_i(2-N_i)$; the fermionic sign; the algebra on the sector. -->
 
 <a href="articles_physics_simplified/the-modes-are-the-factors-of-a-multi-qubit-register_simplified.html">The Modes Are the Factors: A Fermion Field as a Multi-Qubit Register (simplified)</a>
 <!-- points supply sites, modes supply factors, and the single-occupancy projector — not exclusion — selects the sector; a thousand fermions give $2^{1000}$; curvature adds gluing and no count; the continuum needs a cutoff. -->
-
-
-<a href="articles_physics_simplified/quantum-error-correction-and-the-stabilizer-formalism-in-biquaternionic-form_simplified.html">Quantum Error Correction and the Stabilizer Formalism in Biquaternionic Form (simplified)</a>
-<!-- the Pauli group and stabilizers; the Knill–Laflamme condition; the three-qubit bit-flip code; the five-qubit perfect code; what the framework adds and what it does not. -->
 
 <a href="articles_physics_simplified/landauers-principle-and-the-material-informational-exchange-in-biquaternionic-form_simplified.html">Landauer's Principle and the Material–Informational Exchange in Biquaternionic Form (simplified)</a>
 <!-- Landauer's principle; the two ledgers; erasure in biquaternionic form; the material cost and the exchange rate; reversible and irreversible operations. -->
@@ -1985,7 +1970,6 @@ ledger plus a fifth column, the error. -->
 
 <a href="articles_physics_simplified/spin-content-of-m4c-under-its-two-su2-copies-and-su4_simplified.html">Spin Content of $M_4(\mathbb{C})$ Under Its Two $\mathrm{SU}(2)$ Copies and $\mathrm{SU}(4)$: Label $2$ Names a Composite, Label $\tfrac32$ Names a Module (simplified)</a>
 <!-- The spins $0,1,2,3$ and the module label $\tfrac32$ reported on $M_4(\mathbb{C})$ belong to the principal copy of $\mathrm{SU}(2)$ — a subalgebra of $\mathfrak{su}(4)$ that this corpus does not gauge — so no field of this corpus carries spin $\tfrac32$; the carriers of $\mathbb{B}$ come only from the two actions the unit quaternions exert on the algebra itself, and their spins are $0$, $\tfrac12$ and $1$. -->
-
 #### Spin 1: The Fifteen
 
 <a href="articles_physics_simplified/su4-adjoint-under-the-spatial-permutation-five-triplet-orbits-and-the-multiple-of-three-rule_simplified.html">$\mathrm{SU}(4)$ Adjoint Under the Spatial Permutation: Five Triplet Orbits and the Multiple-of-Three Rule for Boson Decompositions (simplified)</a>
@@ -2014,7 +1998,6 @@ ledger plus a fifth column, the error. -->
 
 <a href="articles_physics_simplified/the-15-axf-matrices-of-the-bosons-in-detail_simplified.html">The Fifteen AXF Matrices of the Bosons in Detail: Every Matrix, Every Boson, Its Entries, Its Spectrum and Its Fate (simplified)</a>
 <!-- the fifteen arrays one at a time, fifteen subsections, every title naming the boson before the array: its display, its cells, its spectrum and its fate; the twelve plane arrays and the two spatial diagonals of two cells at norm $2$ and spectrum $0,0,\pm i$, the corner $iD=\operatorname{diag}(-3i,i,i,i)$ at norm $12$; the exponentials, a real rotation of the quartet or a unitary with unit-modulus eigenvalues; the mass form $m^{2}(X)=v^{2}\operatorname{tr}(X^{\dagger}[D,[D,X]])$ and its two values $32v^{2}$ and $0$; sixteen checks. -->
-
 #### Spin 1/2: The Eight
 
 <a href="articles_physics_simplified/classification-of-the-fermions-in-the-primordial-model-eight-weyl-fields-closed-under-c-and-cp_simplified.html">Classification of the Fermions in the Primordial Model: Eight Weyl Fields, Four Dirac Fermions, Closed Under $C$ and $CP$ (simplified)</a>
@@ -2022,12 +2005,10 @@ ledger plus a fifth column, the error. -->
 
 <a href="articles_physics_simplified/the-eight-weyl-fields-above-m-c_simplified.html">The Eight Weyl Fields Above $M_{\mathrm{VR}}$: Vector-Like by Pairing, Massless by Assumption, Anomaly-Free by Counting (simplified)</a>
 <!-- Above $M_{\mathrm{VR}}$ the eight Weyl fields are massless, vector-like in pairs and parity-symmetric, and the three properties have three different grounds — vector-like is a theorem of the content, parity symmetry is a consequence of vector-likeness, and masslessness is an assumption, since the local symmetry permits an invariant mass and the model sets it to zero. -->
-
 #### Spin 0: The Sixteen
 
 <a href="articles_physics_simplified/the-scalars-two-indices-and-the-count-sixteen_simplified.html">The Scalar's Two Indices: One Trace and the Count Sixteen (simplified)</a>
 <!-- The scalar $\Xi$ is a Hermitian $4\times4$ matrix with $4\times4=16$ real components, split as $\mathbf{4}\otimes\bar{\mathbf{4}}=\mathbf{15}\oplus\mathbf{1}$ — fifteen traceless, matching $\dim\mathrm{SU}(4)=15$ because the Hermitian matrices are $i\mathfrak{su}(4)$, and one trace — a structure forced by the existence of the mass operator and by nothing else. -->
-
 #### Flavour and the Generation Index
 
 <a href="articles_physics_simplified/an-introduction-to-flavour_simplified.html">An Introduction to Flavour: Mass, Lifetime, Decay Pattern, the Three Handles (simplified)</a>
@@ -2041,7 +2022,6 @@ ledger plus a fifth column, the error. -->
 
 <a href="articles_physics_simplified/lepton-flavour-in-the-primordial-model_simplified.html">Lepton Flavour in the Primordial Model: No Generator Joins Two Lines (simplified)</a>
 <!-- No connection vertex changes a lepton's line — the fifteen act as $X\otimes\mathbb{1}_2$, and every array either annihilates the temporal line $\mathbb{C}e_t$, multiplies it by a phase, or sends it into the three spatial lines and never back to itself with a different label — so the model fixes the leptoquark operator exactly and leaves lepton-flavour change undecided, because it has no generation to change. -->
-
 #### The Content and the Census
 
 <a href="articles_physics_simplified/the-content-above-m-c-fifteen-connections-eight-weyl-fields-and-one-hermitian-scalar_simplified.html">The Content Above $M_{\mathrm{VR}}$: Fifteen Connections, Eight Weyl Fields and One Hermitian Scalar (simplified)</a>
@@ -2068,7 +2048,6 @@ edge of a census that stops at four. -->
 <a href="articles_physics_simplified/the-force-content-of-the-primordial-model-one-connection-a-nine-dimensional-kernel-and-rank-five_simplified.html">The Force Content of the Primordial Model: One Connection, a Nine-Dimensional Kernel, and Rank Five (simplified)</a>
 <!-- The model writes exactly one connection — fifteen generators, one bracket, one coupling $g_4$, the same $g_4$ multiplying the representative, the fermion and the scalar — and of the interactions physics calls forces, the strong group is what the vacuum commutes with, the weak pair arrives with the breaking on a doublet index, and gravity was never in the connection at all. -->
 <!-- the two entries that use the six heavy directions as propagating states: both need the vacuum $iD$ and the mass $M_X^{2}=8g_4^{2}v^{2}$, so both sit below $M_{\mathrm{VR}}$ and neither is a statement about the unbroken phase. -->
-
 #### Discrete Symmetries and the Real Structure
 
 <!-- the operations that are not continuous: charge conjugation as a real structure on the spinor module,
@@ -2106,7 +2085,6 @@ share one flavour group. -->
 
 <a href="articles_physics_simplified/the-free-parts-above-m-c-three-kinetic-terms-one-derivative-and-one-coupling_simplified.html">The Free Parts Above $M_{\mathrm{VR}}$: Three Kinetic Terms, One Derivative and One Coupling (simplified)</a>
 <!-- Rows $1$, $2$ and $3$ are the only rows of the eleven that carry no parameter, and their coefficients $\tfrac14$, $1$ and $1$ are not choices: each is fixed by the demand that one real component of one field propagate canonically, and the three differ because the three fields carry different multiplicities of the trace — the curvature two generators, the fermion none, the scalar one index of each kind. -->
-
 #### Spin 1: The Gauge Pieces
 
 <a href="articles_physics_simplified/the-covariant-derivative-pieces-above-m-c-fifteen-a-xi-xi-and-one-hundred-and-twenty-aa-xi-xi_simplified.html">The Covariant Derivative Pieces Above $M_{\mathrm{VR}}$: Fifteen $A\Xi\Xi$ and One Hundred and Twenty $AA\Xi\Xi$ (simplified)</a>
@@ -2132,7 +2110,6 @@ flavour in the one matrix. -->
 
 <a href="articles_physics_simplified/the-yukawa-sector-of-the-primordial-model-one-number-and-its-modulus_simplified.html">The Yukawa Sector of the Primordial Model: One Number and Its Modulus (simplified)</a>
 <!-- The Yukawa sector is one operator with one complex number $y$ — one physical parameter, no phase, and the ratio $m_\ell=3m_q$ — so its sharpest statement, $m_e/m_d=3$ against the measured $0.109$, is wrong by $27$, and that is the model's boundary rather than an error to be patched. -->
-
 #### Spin 0: The Scalar and the Vacuum
 
 <a href="articles_physics_simplified/the-primordial-potential-one-symmetric-minimum-above-m-c_simplified.html">The Primordial Potential: One Symmetric Minimum Above $M_{\mathrm{VR}}$ (simplified)</a>
@@ -2152,7 +2129,6 @@ $\mu_{\Xi}=0$. -->
 
 <a href="articles_physics_simplified/the-trace-direction-of-the-condensate-above-m-vr-kappa-and-why-the-factor-three-is-not-exact_simplified.html">The Trace Direction of the Condensate Above $M_{\mathrm{VR}}$: $\kappa$, and Why the Factor Three Is Not Exact (simplified)</a>
 <!-- the plane, the one ratio $\kappa=\ell/q$, the tadpole $-96(\lambda_{1}+\lambda_{5})v^{3}$ that makes the traceless vacuum conditional, the evenness correction to the fifth quartic, the stability floor $\mu_{s}\ge\mu_{\Xi}T$ and the band of $\mu_{s}$ that reaches the measured ratio. -->
-
 #### The Density Read Whole
 
 <a href="articles_physics_simplified/the-complete-lagrangian-above-m-c-eleven-structures-seven-vertex-types-and-fifteen-constants_simplified.html">The Complete Lagrangian Density of the Primordial Model Above $M_{\mathrm{VR}}$ (simplified)</a>
@@ -2175,7 +2151,6 @@ $\mu_{\Xi}=0$. -->
 
 <a href="articles_physics_simplified/the-su4-action-of-the-relativistic-quantum-case-eleven-pmeft-rows-at-the-traceless-vacuum-and-three-scalar-masses_simplified.html">The $\mathrm{SU}(4)$ Action of the Relativistic Quantum Case: Eleven PMEFT Rows at the Traceless Vacuum and Three Scalar Masses (simplified)</a>
 <!-- This case uses the PMEFT Lagrangian unchanged — the same eleven rows, six scalar coefficients, six monomials and one $g_4$ — and what differs is not the Lagrangian but three things around it: the vacuum $\langle\Xi\rangle=\operatorname{diag}(v,v,v,-3v)$, the Yukawa tie $y'=\tfrac14y$, and the polar chart, so nothing at dimension four is dropped and no coefficient is set to zero. -->
-
 ### The Field Equation
 
 <!-- **The section carries the action to its equation.** One article, the machinery: the cyclic
@@ -2192,7 +2167,6 @@ $\mu_{\Xi}=0$. -->
 
 <a href="articles_physics_simplified/the-tree-level-field-equations-above-m-c-one-sourced-system-and-four-families-that-are-exact_simplified.html">The Tree-Level Field Equations Above $M_{\mathrm{VR}}$: One Sourced Yang–Mills System, One Matrix Wave Equation and Four Families That Are Exact (simplified)</a>
 <!-- With the coupling restored, the tree-level Euler–Lagrange system is three equations — a sourced, nonlinear Yang–Mills equation for the fifteen connections, one covariant matrix wave equation for the sixteen real scalars, and a first-order equation for the fermions whose mass matrix vanishes at the vacuum — and only four families of solution can be written down, because the system is coupled where the force-free case decoupled. -->
-
 ### The Solutions
 
 <!-- the equations above solved. A solution is the equation on a stated background, not a case: a case is
@@ -2214,7 +2188,6 @@ $\mu_{\Xi}=0$. -->
 
 <a href="articles_physics_simplified/the-primordial-force-law-and-the-two-wong-terms_simplified.html">The Primordial Force Law: Differentiating the Guidance Equation, and the Two Wong Terms (simplified)</a>
 <!-- The primordial rung takes the step every charged rung takes — differentiate the first-order statement and read the force — and the result is an exact identity, checked numerically to $5\times10^{-8}$ on $O(1)$ data, whose verdict splits: the fluid's force slot has the shape of Wong's force term with four named differences, the deepest being that the object acted on is a matrix; its precession lives on the frame in the fundamental and on the vorticity in the adjoint; and neither lives on the densities, where it cannot. -->
-
 ### The Promotion
 
 #### The Bracket
@@ -2284,7 +2257,6 @@ $\mu_{\Xi}=0$. -->
 
 <a href="articles_physics_simplified/the-quantum-apparatus-of-the-large-coupling-a-gas-with-no-running-and-no-sixteen-leg-vertex-at-dimension-four_simplified.html">The Quantum Apparatus of the Large-Coupling Corner: A Gas With No Running and No Sixteen-Leg Vertex at Dimension Four (simplified)</a>
 <!-- none, and the reasons are a measure and a missing vertex: **a gas of instantons needs $\int d\rho/\rho^{5}$ with the running at $1/\rho$**, which the loop cut refuses, and there is no sixteen-leg vertex at dimension four. The weight, the sixteen moduli and the angle that rotates away are not Feynman rules. -->
-
 ### The Regulator and the Subtraction
 
 <!-- **The regulator is the generic one and the model's counterterm is the effective action's.**
@@ -2302,7 +2274,6 @@ $\mu_{\Xi}=0$. -->
 
 <a href="articles_physics_simplified/the-primordial-coupling_simplified.html">The Primordial Coupling: $b_0=\tfrac{34}{3}$, Asymptotic Freedom, and $\alpha_4$ Falling to $0.0135$ (One Loop, One Imported Number) (simplified)</a>
 <!-- Above $M_{\mathrm{VR}}$ the one coupling of the model runs with coefficient $b_0=\tfrac{34}{3}=11.333$ — positive, so the primordial phase is asymptotically free and the coupling falls as the scale rises, from $\alpha_4(M_X)=0.058$ to $\alpha_4(M_P)=0.0135$ — and this is the first place in the corpus where the same coupling is integrated upward instead of fixed from below. -->
-
 ### What the Coefficient Is For
 
 <!-- **The section reads the coefficient as a statement about the phase.** One article: no
@@ -2312,7 +2283,6 @@ $\mu_{\Xi}=0$. -->
 
 <a href="articles_physics_simplified/no-confinement-above-m-c_simplified.html">No Confinement Above $M_{\mathrm{VR}}$: Nine E-Folds of Perturbative Coupling (simplified)</a>
 <!-- $\mathrm{SU}(4)$ above $M_{\mathrm{VR}}$ is asymptotically free and does not confine, because confinement needs the coupling to reach order one *inside a phase that exists*, and the primordial phase ends long before its coupling gets there: at $M_{\mathrm{VR}}$ the coupling is $0.058$ and it would reach order one only at about $9.48\times10^{-19}$, four decades below the restructuring. -->
-
 ### The Effective Theory
 
 <!-- **The section is the Legendre transform and the tower.** Two articles: the effective
@@ -2325,7 +2295,6 @@ $\mu_{\Xi}=0$. -->
 
 <a href="articles_physics_simplified/the-one-loop-effective-potential-of-the-scalar-matrix-at-sixteen-real-components_simplified.html">The One-Loop Effective Potential of the Scalar Matrix at Sixteen Real Components: $0.0570\lambda_1^{2}$ (simplified)</a>
 <!-- the constant-field reduction applied to the matrix rather than to a doublet, where the two existing effective-potential articles stop: the functional determinant over the sixteen entries and the fifteen generators, the multiplicity sixteen and the trace over the adjoint, the coefficient of $\rho^{2}\ln\rho$, the sign that decides whether the symmetric minimum survives the correction, and the comparison with the doublet's coefficient; the renormalisation scale, the stability bound it produces and the reading of that bound as a statement about $M_{\mathrm{VR}}$; the honest boundary, a one-loop number for a phase the corpus only describes at tree level, with no two-loop and no resummation. -->
-
 ### The Gauge Promotion, the Anomaly and the Axioms
 
 <!-- **The section is the topological and anomalous content.** One article: the $\mathrm{SU}(4)$
@@ -2338,7 +2307,6 @@ $\mu_{\Xi}=0$. -->
 
 <a href="articles_physics_simplified/the-self-dual-field-equations-above-m-c-the-bpst-transcription-and-the-sixteen-collective-coordinates_simplified.html">The Self-Dual Field Equations Above $M_{\mathrm{VR}}$: The BPST Transcription and the Sixteen Collective Coordinates (simplified)</a>
 <!-- Self-duality is a first-order equation whose solutions solve the second-order one by the Bianchi identity; the BPST configuration is transcribed into the fifteen connections through an $\mathrm{SU}(2)$ subgroup, where it is exact — but the transcription is not a derivation, because the biquaternion norm is of rank two and a topological charge needs a cubic invariant, so the charge is imported from the fundamental trace of $\mathrm{SU}(4)$. -->
-
 ### From the Element to the Fluid Equations
 
 <!-- **The section reads the equation as a fluid.** One article: the $\mathrm{SU}(4)$ fluid
@@ -2359,7 +2327,6 @@ $\mu_{\Xi}=0$. -->
 
 <a href="articles_physics_simplified/the-dilute-instanton-gas-above-m-c-no-condensate-a-quantised-helicity-and-a-trace-that-stays-zero_simplified.html">The Dilute Instanton Gas Above $M_{\mathrm{VR}}$: No Condensate, a Quantised Helicity and a Trace That Stays Zero (simplified)</a>
 <!-- The large-coupling corner offers a fluid exactly one variable — the helicity — because self-duality makes the vorticity equal its own dual, which is the state of maximal linkage; its integral is quantised, so an instanton is a unit of helicity; and everything else a fluid needs is absent, while the stress of a single instanton vanishes identically. -->
-
 ### From the Fluid Equations to the Thermodynamic Equations
 
 <!-- **The section puts a state on the fluid.** One article: the thermodynamics of the primordial
@@ -2391,7 +2358,6 @@ $\mu_{\Xi}=0$. -->
 
 <a href="articles_physics_simplified/the-large-coupling-thermodynamics-above-m-c-a-dust-of-units-and-why-the-pressure-is-zero-and-not-negative_simplified.html">The Large-Coupling Thermodynamics Above $M_{\mathrm{VR}}$: A Dust of Units, and Why the Pressure Is Zero and Not Negative (simplified)</a>
 <!-- A self-dual configuration's stress vanishes pointwise, so its energy is not the integral of a $T^{00}$ but the integral of a topological density fixed by the unit count and independent of the box — and that independence is why the pressure is zero: the gas is a dust with $w=0$, not a cosmological constant with $w=-1$. -->
-
 ### The Informational Sector: Multi-Qubit Composition, Entanglement and Entropy
 
 <!-- **The instance, and the one place in the series where the split is not a free choice.** The construction
@@ -2412,7 +2378,6 @@ $\mu_{\Xi}=0$. -->
 
 <a href="articles_physics_simplified/the-informational-sector-in-the-primordial-model-the-grading-the-gelfand-route-and-the-three-densities_simplified.html">The Informational Sector in the Primordial Model: The Grading, the Gelfand Route, and the Three Densities (simplified)</a>
 <!-- The material/informational split is a grading and not a superselection structure — the centre is $\mathbb{C}\mathrm I$, so no central projection exists — and what replaces the missing sector structure is a phase structure, whose labels are characters and whose smallest demonstration is $\pm0.7104118$ at $T=0.8$. Between the two summands there is therefore no reduced state at all. -->
-
 ### Neighbouring Objects, Deformations and Branches Not Taken
 
 <!-- the shelf for what the model inherits, deforms or declines: objects stated here but not owned by the
@@ -2443,7 +2408,6 @@ $\mu_{\Xi}=0$. -->
 
 <a href="articles_physics_simplified/the-particular-cases-above-m-c-one-constant-inside-a-row-fourteen-rows-and-the-difference-from-a-regime_simplified.html">The Particular Cases Above $M_{\mathrm{VR}}$: One Constant Inside a Row, Fourteen Rows, and the Difference From a Regime (simplified)</a>
 <!-- Of the ten constants exactly one — $g_4$ — multiplies a piece inside rows $1$, $2$ and $3$ rather than being the coefficient of a row, the other fourteen are the coefficients of eight rows, and that single fact decides which particular cases exist, which shorten the expression, and why the force-free case is the only one that leaves the eleven rows standing. -->
-
 ### Approximations
 
 <!-- the primordial phase's nine limits, each with its statement and its companions. The five
@@ -2460,7 +2424,6 @@ $\mu_{\Xi}=0$. -->
 
 <a href="articles_physics_simplified/the-tree-level-action-above-m-c-eleven-rows-at-loop-order-zero-and-the-sixteen-tree-masses_simplified.html">The Tree-Level Action Above $M_{\mathrm{VR}}$: Eleven Rows at Loop Order Zero, the Sixteen Tree Masses and the Ratio a Loop Would Spoil (simplified)</a>
 <!-- "Tree level" above $M_{\mathrm{VR}}$ is not a shorter expression but the same expression read as a classical functional, and it fixes three things exactly — eleven rows at their tree values, sixteen masses from two numbers, and the ratio $g_{AAAA}=g_{AAA}^2$ — while one coupling is matched and fourteen constants stay free. -->
-
 #### The short-wavelength limit: ε_ad→0
 
 <a href="articles_physics_simplified/epsilon-is-one-over-gamma-beta-the-corner-that-prints-another-corner-s-number_simplified.html">$\varepsilon_{\mathrm{ad}}$ Is $1/(\gamma\beta)$: The Corner That Prints Another Corner's Number (simplified)</a>
@@ -2471,7 +2434,6 @@ $\mu_{\Xi}=0$. -->
 
 <a href="articles_physics_simplified/the-adiabatic-field-equations-above-m-c-hamilton-jacobi-the-transport-equation-and-the-commuting-wave-that-is-exact_simplified.html">The Adiabatic Field Equations Above $M_{\mathrm{VR}}$: Hamilton–Jacobi, the Transport Equation and the Commuting Wave That Is Exact (simplified)</a>
 <!-- In the corner's variables each of the three sectors gives a Hamilton–Jacobi equation, a transport equation and a statement about exactness — and the corner is exact where the field is free and approximate where it is not, with the dividing line being the commutator. -->
-
 #### The low-energy limit: p/Λ→0
 
 <a href="articles_physics_simplified/the-truncated-action-above-m-c-eleven-rows-as-a-ceiling-four-operators-above-it-and-three-kinds-of-absence_simplified.html">The Truncated Action Above $M_{\mathrm{VR}}$: Eleven Rows as a Ceiling, Four Operators Above It and Three Kinds of Absence (simplified)</a>
@@ -2479,7 +2441,6 @@ $\mu_{\Xi}=0$. -->
 
 <a href="articles_physics_simplified/the-quantum-apparatus-of-the-truncated-theory-the-bands-vertices-and-the-towers-missing-inverse-lambda_simplified.html">The Quantum Apparatus of the Truncated Theory: The Band's Vertices and the Tower's Missing $1/\Lambda$ (simplified)</a>
 <!-- the cut removes no vertex at dimension four, so the apparatus is the band's unchanged; **the operators above the ceiling would be vertices with a $1/\Lambda$ each**, and the tower's rules are not the truncated theory's. The one number the section cannot carry is $(E/\Lambda)^{2}$, because $\Lambda$ is not a parameter of the phase. -->
-
 #### The mean-field limit: 1/N→0
 
 <a href="articles_physics_simplified/the-mean-field-action-above-m-c-one-quarter-two-invariants-and-the-effective-potential-at-large-n_simplified.html">The Mean-Field Action Above $M_{\mathrm{VR}}$: One Quarter, Two Invariants and the Effective Potential at Large $N$ (simplified)</a>
@@ -2487,7 +2448,6 @@ $\mu_{\Xi}=0$. -->
 
 <a href="articles_physics_simplified/the-mean-field-gap-equation-above-m-c-a-trivial-saddle-by-symmetry-and-two-self-energies-at-order-one-over-n_simplified.html">The Mean-Field Gap Equation Above $M_{\mathrm{VR}}$: A Trivial Saddle by Symmetry and Two Self-Energies at Order $1/N$ (simplified)</a>
 <!-- The saddle is exactly trivial at every order in $1/N$ because $V(-\Xi)=V(\Xi)$, so a gap equation trivial by symmetry cannot be made non-trivial by a correction; and the fluctuations about that saddle carry two self-energies and not sixteen, because the saddle is $\mathrm{U}(4)$-invariant. -->
-
 #### The strong-coupling limit: 1/α₄→0
 
 <a href="articles_physics_simplified/a-bound-is-not-an-error-bar-the-weight-above-strong-coupling_simplified.html">A Bound Is Not an Error Bar: The Weight at $1/\alpha_4\to0$ (simplified)</a>
@@ -2495,27 +2455,22 @@ $\mu_{\Xi}=0$. -->
 
 <a href="articles_physics_simplified/the-large-coupling-action-above-m-c-the-euclidean-weight-sixteen-moduli-and-an-angle-that-rotates-away_simplified.html">The Large-Coupling Action Above $M_{\mathrm{VR}}$: The Euclidean Weight, Sixteen Moduli and an Angle That Rotates Away (simplified)</a>
 <!-- The large-coupling corner's action is the phase's action continued to Euclidean signature and restricted to a topological sector, whose weight spans a hundred and fifty-five orders of magnitude across the phase's window; but the sector's contribution is not the small exponential alone, because the one-instanton measure carries a large power $(2\pi/\alpha_4)^8$; and the angle $\theta_4$ carries no physics, because the eight Weyl fields are massless and a chiral rotation removes it. -->
-
 #### The decoupling limit: E/μΞ→0
 
 <a href="articles_physics_simplified/two-thresholds-in-one-row-the-decoupling-limit-above-m-vr_simplified.html">Two Thresholds in One Row: The Decoupling Limit Above $M_{\mathrm{VR}}$ (simplified)</a>
 <!-- The sixteen scalars sit at two eigenvalues, $\mu_\Xi$ fifteen times and $\mu_\Xi+4\mu_s$ once, so the limit $E/\mu_\Xi\to0$ decouples in two steps. Which step comes first is the sign of $\mu_s$, a number the phase does not have, so the order is unknown while the two thresholds are exact. The endpoint is the no-scalar case plus the dimension-six tower the matching induces: two rows, three vertex types and one constant at leading order. It is the only one of the nine limits whose effective content differs from the density's. -->
-
 #### The trace-mode limit: μΞ/(μΞ+4μ_s)→0
 
 <a href="articles_physics_simplified/the-only-ratio-the-phase-owns_simplified.html">The Only Ratio the Phase Owns (simplified)</a>
 <!-- Eight of the nine limits are run by a quantity a process supplies. The ninth, $\mu_\Xi/(\mu_\Xi+4\mu_s)\to0$, is run by the phase's own two masses. It is the only internal mass ratio the density has, and it freezes the trace direction of the matrix while letting fifteen components fluctuate: a Born–Oppenheimer split inside a single row, not a deletion of the row. Its other end, at ratio one, is $\mu_s=0$, where all sixteen scalars are degenerate and the quadratic sector has an accidental $\mathrm{O}(16)$. -->
-
 #### The high-temperature limit: μΞ/T→0
 
 <a href="articles_physics_simplified/the-phase-has-a-screening-length-after-all_simplified.html">The Phase Has a Screening Length After All (simplified)</a>
 <!-- The corpus's "no Debye length above $M_{\mathrm{VR}}$" is a statement about $g_4=0$, where a free field cannot polarise anything. At the phase's actual coupling and $T\gg\mu_\Xi$, the static temporal component of the connection acquires a Debye mass $m_D^{2}\propto g_4^{2}T^{2}$, and with it a length $\lambda_D\sim1/(g_4T)$: the only length the phase has besides the Compton wavelength. The endpoint is a three-dimensional effective theory with the fermions integrated out. -->
-
 #### The homogeneous limit: ∂²/m²→0
 
 <a href="articles_physics_simplified/the-limit-the-one-computed-number-lives-in_simplified.html">The Limit the One Computed Number Lives In (simplified)</a>
 <!-- The phase's single computed quantum number, $0.0570\lambda_1^{2}$ on $\rho^{4}\ln\rho^{2}$, lives in the homogeneous limit $\partial^{2}/m^{2}\to0$. That limit keeps $V(\rho)$ to all orders and drops only $Z(\rho)$, the field-dependence of the kinetic normalisation. It is not the derivative cut: the cut counts dimension and so keeps $Z(\rho)$, while the homogeneous limit counts derivatives per field and so drops it. Inside the limit the coefficient is exact, because a constant background is exactly the assumption of the Hessian. The limit's error on the coefficient is nowhere stated. -->
-
 #### The nine, refused and unnamed
 
 <a href="articles_physics_simplified/forty-six-of-sixty-two-why-v-to-zero-has-nothing-to-slow-down_simplified.html">Forty-Six of Sixty-Two: Why $v/c\to0$ Has Nothing to Slow Down (simplified)</a>
@@ -2526,7 +2481,6 @@ $\mu_{\Xi}=0$. -->
 
 <a href="articles_physics_simplified/the-static-corner-used-and-never-named_simplified.html">The Static Corner, Used and Never Named (simplified)</a>
 <!-- $v\to0$ on a configuration is exact above $M_{\mathrm{VR}}$, because the phase's backgrounds are static, and it is already inside the mean-field trace identity $\rho-3p=2\sum_i m_i^{2}\Xi_i^{2}$. No article counts it as a corner, and the reason is not a missing formula: a static configuration has an isotropic stress, so it has no shear, no transport coefficient and no response function, and Thomas precession — the obvious probe — needs a spin the phase's massless fermions do not have. The corner is exact, owes nothing, and a ledger of debts does not list an entry with no debt. -->
-
 ## Biquaternion Universe Primordial Model Force-Free
 
 <!-- **Above VR only**, like the parent category it serves: every article here is a value taken inside the primordial
@@ -2573,7 +2527,6 @@ $\mu_{\Xi}=0$. -->
 
 <a href="articles_physics_simplified/origin-of-the-model-the-force-free-value_simplified.html">Origin of the Model: The Force-Free Value (simplified)</a>
 <!-- The force-free case is the primordial density read at $g_{4}=0$. Because the coupling is the only constant that multiplies a piece inside a row rather than being a row's coefficient, the value empties three rows' interiors and deletes nothing: eleven rows become four terms plus two auxiliary rows, seven interaction types become two, ten constants become nine, and four blocks become three. The local algebra becomes $[\mathrm{U}(1)]^{15}$ while global $\mathrm{SU}(4)$ survives, and no vector mass exists at any value of the coupling. -->
-
 ### Fields, Representations and Admissible Terms
 
 <!-- **The section fixes the roster without re-deriving it, because a value changes no field.** Fifteen connections
@@ -2602,7 +2555,6 @@ $\mu_{\Xi}=0$. -->
 
 <a href="articles_physics_simplified/the-fields-and-admissible-terms-of-the-case-with-no-force_simplified.html">The Fields and Admissible Terms of the Case With No Force: Fifteen Connections, Eight Weyl Fields and One Scalar (simplified)</a>
 <!-- Setting the coupling to zero changes no field and no admissible term. The case carries fifteen connections in the adjoint, eight Weyl fields in $\mathbf4\oplus\bar{\mathbf4}$ with sixteen states, and one Hermitian $4\times4$ scalar with sixteen real components, and its census is the parent's ladder: nineteen structures admitted, eighteen admissible, seventeen canonical, eleven written. -->
-
 ### The Density and the Action from the Force
 
 <!-- **The section turns the roster and the value into one object, and the object collapses.** One article: with the
@@ -2652,7 +2604,6 @@ $\mu_{\Xi}=0$. -->
 
 <a href="articles_physics_simplified/the-field-equations-of-the-case-with-no-force-fifteen-free-connections-one-matrix-wave-equation-and-sixteen-massless-weyl-systems_simplified.html">The Field Equations of the Case With No Force: Fifteen Free Connection Equations, One Matrix Wave Equation and Sixteen Massless Weyl Systems (simplified)</a>
 <!-- At $g_4=0$ the collapsed Lagrangian generates three equations of three different kinds — one linear and decoupled, one nonlinear and matrix-valued, one first-order and linear in $\xi$ for a prescribed $\Xi$ — so the equations collapse exactly as the Lagrangian did: the connection's equation is one prototype repeated fifteen times, the scalar's is one matrix equation and not sixteen, and the fermion's mass matrix vanishes in the vacuum, leaving sixteen massless Weyl systems above VR. -->
-
 ### The Solutions
 
 <!-- **The section is a shelf and not a stage: a solution is not a case.** A case is a value or a deletion and stands
@@ -2667,7 +2618,6 @@ $\mu_{\Xi}=0$. -->
 
 <a href="articles_physics_simplified/the-solutions-of-the-case-with-no-force_simplified.html">The Solutions of the Case With No Force: Three Dispersions, Thirty Modes and the Elliptic Cosine (simplified)</a>
 <!-- The case has one background — the vacuum $\Xi=0$, $A=0$, $\xi=0$ — and on it three dispersions: $k^{2}=0$ for the fifteen connections and the eight Weyl fields, $k^{2}+\mu_{\Xi}=0$ for the fifteen traceless scalars, and $k^{2}+m_{t}^{2}=0$ with $m_{t}^{2}=\mu_{\Xi}+4\mu_{s}$ for the trace. The connection sector has thirty physical modes, because the longitudinal part is a gauge orbit, and the one exact nonlinear solution is an elliptic cosine of the trace direction whose frequency rises with amplitude. -->
-
 ### The Applications
 
 <!-- **The section is a shelf, and its subject is a split rather than an absence.** What the connection supplied is
@@ -2682,7 +2632,6 @@ $\mu_{\Xi}=0$. -->
 
 <a href="articles_physics_simplified/the-applications-of-the-case-with-no-force_simplified.html">The Applications of the Case With No Force: No Gauge Process, and the Scalar--Yukawa Ones That Remain (simplified)</a>
 <!-- A process is absent identically if any external leg or internal line carries a connection, because every vertex containing one is proportional to $g_{4}$ or to $f_{abc}$. Everything built from the quartic and the Yukawa is present: $\Xi\Xi\to\Xi\Xi$, $\xi\xi\to\xi\xi$, $\Xi\Xi\to\xi\xi$, and the decay of a massive scalar into a massless fermion pair. -->
-
 ### The Force on a Trajectory from the Guidance Equation
 
 <!-- **The section differentiates the field equation once and finds no force.** The parent's guidance equation
@@ -2768,7 +2717,6 @@ $\mu_{\Xi}=0$. -->
 
 <a href="articles_physics_simplified/the-feynman-rules-at-g-four-zero-two-vertex-types-fifteen-free-ghosts-and-no-ward-identity_simplified.html">The Feynman Rules at $g_4=0$: Two Vertex Types, Fifteen Free Ghosts and No Ward Identity to Satisfy (simplified)</a>
 <!-- When the coupling is set to zero, two vertex types survive, five propagator types remain, fifteen ghosts are free, and the Slavnov–Taylor identities collapse to fifteen abelian Ward identities — and the vertex list is not the general list with $g_4$ erased from each entry, because five of the seven types disappear identically rather than approximately. -->
-
 ### The Regulator and the Subtraction
 
 <!-- **The section names which determinants must be regulated and which may be dropped.** The gauge sector adds no
@@ -2904,7 +2852,6 @@ $\mu_{\Xi}=0$. -->
 
 <a href="articles_physics_simplified/the-fluid-equations-of-the-case-with-no-force-fifteen-passive-vorticities-one-decoupled-frame-and-fifteen-ordinary-continuities_simplified.html">The Fluid Equations of the Case With No Force: Fifteen Passive Vorticities, One Decoupled Frame and Fifteen Ordinary Continuities (simplified)</a>
 <!-- In the fluid chart the case with no force is the case with no charge — and *charge* there means one specific thing, the connection's charge under itself, the single object that made continuity covariant, Helmholtz fail, the vorticity's transport non-trivial and the Gauss law sourced — so setting $g_4=0$ deletes it by a factor, four ordinary statements recover at once, and fifteen conservations appear where the parent proved none could exist. -->
-
 ### From the Fluid Equations to the Thermodynamic Equations
 
 <!-- **The section puts a state on the fluid, and the substitution forces a split.** Two sectors, two gases, and no
@@ -2921,7 +2868,6 @@ $\mu_{\Xi}=0$. -->
 
 <a href="articles_physics_simplified/the-case-with-no-force-thermodynamics-two-decoupled-baths-and-a-trace-the-coupling-never-entered_simplified.html">The Thermodynamics of the Case With No Force: Two Decoupled Baths and a Trace the Coupling Never Entered (simplified)</a>
 <!-- At $g_4=0$ the entropy becomes additive, the trace identity does not move, and the fifteen currents become fifteen chemical potentials — fourteen independent — so the parent has fewer thermal parameters than its limiting case, which is the opposite of what a reader expects; the reason is that a gauge symmetry's charges are constraints and a global symmetry's charges are numbers. -->
-
 ### The Informational Sector: Multi-Qubit Composition, Entanglement and Entropy
 
 <!-- **The section is the category's instance of the informational construction, and the instance is a degenerate
@@ -3016,7 +2962,6 @@ $\mu_{\Xi}=0$. -->
 
 <a href="articles_physics_simplified/the-gauge-loop-is-absent-not-small_simplified.html">The Gauge Loop Is Absent, Not Small (simplified)</a>
 <!-- at $g_{4}=0$ the gauge determinant is field-independent, so $\alpha_{4}/\pi$ is undefined as a remainder rather than small, and the surviving coefficient $0.0570\lambda_{1}^{2}$ is the scalar's alone. -->
-
 #### The high-temperature limit: muXi/T goes to 0
 
 <a href="articles_physics_simplified/the-corner-that-was-made-of-the-coupling_simplified.html">The Corner That Was Made of the Coupling: No Debye Length and Fourteen Charges Nothing Carries (simplified)</a>
@@ -3024,12 +2969,10 @@ $\mu_{\Xi}=0$. -->
 
 <a href="articles_physics_simplified/the-fugacity-that-varies-nothing_simplified.html">The Fugacity That Varies Nothing (simplified)</a>
 <!-- the value adds fifteen currents and fourteen independent chemical potentials, and no state carries a charge: $z\to0$ is available in form and empty in content. -->
-
 #### The strong-coupling limit: 1/α₄→0
 
 <a href="articles_physics_simplified/the-bound-that-becomes-zero_simplified.html">The Bound That Becomes Zero (simplified)</a>
 <!-- $e^{-8\pi^{2}/g_{4}^{2}}=0$ at the value: a bound of zero, not a small bound, and the corner empty at both ends of its ratio for opposite reasons. -->
-
 ## Biquaternion Universe Primordial Model Traceless-Yukawa
 
 <!-- **Above VR only**, like the parent category it serves: every article here is a reading of the primordial action
@@ -3247,34 +3190,26 @@ display with no remainder and no error bar. -->
 
 <a href="articles_physics_simplified/the-deleted-row-is-invisible-where-the-numbers-are-taken_simplified.html">The Deleted Row Is Invisible Where the Numbers Are Taken (simplified)</a>
 <!-- Row $11$ enters the fermion mass matrix only as $4y't\,\mathbb 1$, so it vanishes at $\operatorname{tr}\Xi=0$, where every fermion number of the category is evaluated. The case prints the parent's numbers unchanged, and the one number it moves does so for a reason that is not a deletion: the threshold's fermion side has one summand where the parent's has two, and $2.449=\sqrt{6}$ holds. -->
-
-
 #### The limits that leave the origin: where the deletion is a term, not a correction
 
 <a href="articles_physics_simplified/not-a-correction-a-term_simplified.html">Not a Correction, a Term: The Trace Direction and the Bath (simplified)</a>
 <!-- Six of the nine limits never see the deleted row; the three that leave $\operatorname{tr}\Xi=0$ find a difference of kind, not of size. The trace-mode limit lands on a potential without $y'$ and finds the spectrum rigid where the parent's translates; the decoupling limit keeps the same thresholds and the ratio $9$ but loses the parent's drifting radius of validity; and the bath's fermionic pressure is missing the trace structure's contribution whole. So the trace identity keeps its form while the function it relates loses a piece, and no error bar transfers between the models. -->
-
-
 #### Corner 6: the radius that moves with the trace
 
 <a href="articles_physics_simplified/the-radius-that-moves-with-the-trace_simplified.html">The Radius That Moves With the Trace (simplified)</a>
 <!-- corner 6's heavy mass is $-3yv$ in the case against $y(t-3v)+4y't$ in the parent, so the expansion radius stops moving with the trace coordinate and the corner is reachable only off the origin. -->
-
 #### Corner 7: the potential the row never entered
 
 <a href="articles_physics_simplified/the-potential-the-row-never-entered_simplified.html">The Potential the Row Never Entered (simplified)</a>
 <!-- corner 7 freezes the trace direction and finds a potential built from a kept quartic and from $y\Xi_{0}$; neither term contains $y'$, so the deletion cannot enter the corner's answer. -->
-
 #### Corner 7: the spectrum that does not translate
 
 <a href="articles_physics_simplified/the-spectrum-that-does-not-translate_simplified.html">The Spectrum That Does Not Translate (simplified)</a>
 <!-- the splitting $4yv$ is unchanged because every change the deletion makes is a common shift; what it removes is the common part, so the four masses stop translating together as $t$ varies. -->
-
 #### The six corners the deletion cannot reach
 
 <a href="articles_physics_simplified/independent-at-every-order_simplified.html">Independent at Every Order (simplified)</a>
 <!-- corner 9 is the strongest of the six unchanged corners: the fermion functional depends on $\Xi_{0}$ and the gauge field only, so its derivative in the trace coordinate vanishes at every loop order and not by truncation. -->
-
 ## Biquaternion Universe Primordial Model Massless-Traceless
 
 <!-- **Above VR only**, like the parent category it serves: the group is $\mathrm{SU}(4)$, the vacuum is
@@ -3317,7 +3252,6 @@ display with no remainder and no error bar. -->
 
 <a href="articles_physics_simplified/the-fields-and-admissible-terms-of-the-massless-traceless-case_simplified.html">The Fields and Admissible Terms of the Massless-Traceless Case: Fifteen Connections, Eight Weyl Fields and a Ten-Row Display (simplified)</a>
 <!-- the roster unchanged, the ten rows with a gap at four, the $15+1$ split, and the two quartics that survive. -->
-
 ### The Density and the Action from the Force
 
 <!-- a **carry**: the action is printed once, at $\mu_{\Xi}=0$, with the row gap visible. The quartic is written
@@ -3326,7 +3260,6 @@ display with no remainder and no error bar. -->
 
 <a href="articles_physics_simplified/the-density-and-the-action-of-the-massless-traceless-case_simplified.html">The Density and the Action of the Massless-Traceless Case: The Ten-Row Display at $\mu_{\Xi}=0$ and the Trace Spectator (simplified)</a>
 <!-- the ten-row action, the quartic on the traceless hyperplane, and the trace as a spectator with a mass. -->
-
 ### The Field Equation
 
 <!-- a **carry**: the connection's equation is the parent's, the fermion's is the parent's, and the scalar's
@@ -3336,7 +3269,6 @@ display with no remainder and no error bar. -->
 
 <a href="articles_physics_simplified/the-field-equation-of-the-massless-traceless-case_simplified.html">The Field Equation of the Massless-Traceless Case: A Massless Traceless Block and a Massive Trace (simplified)</a>
 <!-- the parent's three equations, the fifteen zero modes, and the trace at $4\mu_{s}$. -->
-
 ### The Solutions
 
 <!-- a **carry**, and the category's first statement of its own problem: the tree potential has a manifold of
@@ -3347,7 +3279,6 @@ display with no remainder and no error bar. -->
 
 <a href="articles_physics_simplified/the-solutions-of-the-massless-traceless-case_simplified.html">The Solutions of the Massless-Traceless Case: Fifteen Zero Modes, One $4\mu_{s}$ Mode and the Flat Directions (simplified)</a>
 <!-- the tree spectrum, the flat manifolds, and the word Goldstone refused. -->
-
 ### The Applications
 
 <!-- a **connector**: the gauge and Yukawa applications are the parent's, and the scalar's are the ones whose
@@ -3356,7 +3287,6 @@ display with no remainder and no error bar. -->
 
 <a href="articles_physics_simplified/the-applications-of-the-massless-traceless-case_simplified.html">The Applications of the Massless-Traceless Case: The Gauge and Yukawa Processes and a Scalar Sector With No Tree-Level Mass (simplified)</a>
 <!-- the parent's processes, and the scalar mass insertions that move to one loop. -->
-
 ### The Force on a Trajectory from the Guidance Equation
 
 <!-- a **connector**: the guidance equation's Wong terms are the parent's and contain no scalar mass. What the
@@ -3365,7 +3295,6 @@ display with no remainder and no error bar. -->
 
 <a href="articles_physics_simplified/the-force-on-a-trajectory-in-the-massless-traceless-case_simplified.html">The Force on a Trajectory in the Massless-Traceless Case: The Parent's Wong Terms and a Massless Traceless Block (simplified)</a>
 <!-- both Wong terms survive, and the trace's $4\mu_{s}$ supplies the one gradient. -->
-
 ### The Promotion
 
 <!-- a **connector**: the Fock space is built from the same oscillators, the fifteen's frequencies vanish, and
@@ -3374,7 +3303,6 @@ display with no remainder and no error bar. -->
 
 <a href="articles_physics_simplified/the-promotion-of-the-massless-traceless-case_simplified.html">The Promotion of the Massless-Traceless Case: Fifteen Massless Scalars and the Fock Space (simplified)</a>
 <!-- the parent's ghosts, the massless fifteen, and the infrared problem the promotion inherits. -->
-
 ### The Chain
 
 <!-- a **carry**: the links are the parent's and the Gaussian is a Gaussian with zero modes, so its determinant
@@ -3383,7 +3311,6 @@ display with no remainder and no error bar. -->
 
 <a href="articles_physics_simplified/the-chain-of-the-massless-traceless-case_simplified.html">The Chain of the Massless-Traceless Case: A Gaussian With Zero Modes and the Determinant That Needs the Loop (simplified)</a>
 <!-- the zero-mode determinant, its divergence, and the one-loop potential as the first nontrivial term. -->
-
 ### The Diagram and the Cross Section
 
 <!-- a **connector**: the vertices are the parent's and the scalar's propagators are $1/k^{2}$, so a scalar leg
@@ -3392,7 +3319,6 @@ display with no remainder and no error bar. -->
 
 <a href="articles_physics_simplified/the-diagram-and-the-cross-section-of-the-massless-traceless-case_simplified.html">The Diagram and the Cross Section of the Massless-Traceless Case: Massless Scalar Propagators and the Infrared (simplified)</a>
 <!-- the parent's vertices, massless scalar propagators, and the infrared that the diagram's legs bring. -->
-
 ### The Regulator and the Subtraction
 
 <!-- a **carry**: the counterterm list is the parent's minus the mass counterterm, and the missing entry is the
@@ -3401,7 +3327,6 @@ display with no remainder and no error bar. -->
 
 <a href="articles_physics_simplified/the-regulator-and-the-subtraction-of-the-massless-traceless-case_simplified.html">The Regulator and the Subtraction of the Massless-Traceless Case: The Missing Mass Counterterm and the Infrared Regulator (simplified)</a>
 <!-- the absent $\delta\mu_{\Xi}$ counterterm, the infrared regulator, and the trace's decoupling. -->
-
 ### The One-Loop Coefficient
 
 <!-- a **carry**, and the article that keeps three computations apart: $A(\hat U)$ itself, the
@@ -3411,7 +3336,6 @@ display with no remainder and no error bar. -->
 
 <a href="articles_physics_simplified/the-one-loop-coefficient-of-the-massless-traceless-case_simplified.html">The One-Loop Coefficient of the Massless-Traceless Case: $A(\hat U)$ and the Three Computations It Is Confused With (simplified)</a>
 <!-- the coefficient as three sectors, its values at $D$ and $E$, and the identity-background ceiling. -->
-
 ### What the Coefficient Is For
 
 <!-- a **connector**: the coefficient is the denominator of the exponent that turns a ratio of couplings into a
@@ -3420,7 +3344,6 @@ display with no remainder and no error bar. -->
 
 <a href="articles_physics_simplified/what-the-coefficient-is-for-in-the-massless-traceless-case_simplified.html">What the Coefficient Is For in the Massless-Traceless Case: Dimensional Transmutation and the Only Scale in the Phase (simplified)</a>
 <!-- the transmutation formula, the depth $-\tfrac12A\phi_{*}^{4}$, and the running's other face. -->
-
 ### The Effective Theory
 
 <!-- a **carry**, and the category's centre: the one-loop potential, the rule, the comparison of the two orbits,
@@ -3429,7 +3352,6 @@ display with no remainder and no error bar. -->
 
 <a href="articles_physics_simplified/the-effective-theory-of-the-massless-traceless-case_simplified.html">The Effective Theory of the Massless-Traceless Case: What Chooses the Condensate Direction (simplified)</a>
 <!-- the four determinants, the rule that maximises $A e^{-2(f+B)/A}$, the two orbits, and orbit versus point. -->
-
 ### The Gauge Promotion, the Anomaly and the Axioms
 
 <!-- a **connector** with one sharpening: the gauge identity and the gauge anomaly are the parent's unchanged,
@@ -3438,7 +3360,6 @@ display with no remainder and no error bar. -->
 
 <a href="articles_physics_simplified/the-gauge-identity-the-anomaly-and-the-axioms-of-the-massless-traceless-case_simplified.html">The Gauge Identity, the Anomaly and the Axioms of the Massless-Traceless Case: A Classical Trace That Vanishes (simplified)</a>
 <!-- the inherited BRST complex, the inherited anomaly, and the vanishing classical trace. -->
-
 ### From the Element to the Fluid Equations
 
 <!-- a **connector**: the chart, the vorticities and the continuity identity are the parent's; the densities'
@@ -3447,7 +3368,6 @@ display with no remainder and no error bar. -->
 
 <a href="articles_physics_simplified/the-fluid-equations-of-the-massless-traceless-case_simplified.html">The Fluid Equations of the Massless-Traceless Case: Four Densities Without a Mass Term (simplified)</a>
 <!-- the chart unchanged, the linear term gone, and the trace's gap. -->
-
 ### From the Fluid Equations to the Thermodynamic Equations
 
 <!-- a **connector**: the species list is unchanged and the roles of massive and massless are exchanged — the
@@ -3456,7 +3376,6 @@ display with no remainder and no error bar. -->
 
 <a href="articles_physics_simplified/the-thermodynamics-of-the-massless-traceless-case_simplified.html">The Thermodynamics of the Massless-Traceless Case: A Radiation-Like Fifteen and a Boltzmann-Suppressed Trace (simplified)</a>
 <!-- the count $60$ and $59$, the two baths, and the loop-generated vacuum energy. -->
-
 ### The Informational Sector: Multi-Qubit Composition, Entanglement and Entropy
 
 <!-- a **connector**: no generator and no invariant moved, so the three constructions are the parent's; what
@@ -3464,7 +3383,6 @@ display with no remainder and no error bar. -->
 
 <a href="articles_physics_simplified/the-informational-sector-in-the-massless-traceless-case_simplified.html">The Informational Sector in the Massless-Traceless Case: The Same Grading and a Degenerate Ground State (simplified)</a>
 <!-- the grading and the Gelfand space unchanged, and the state's support grown. -->
-
 ### Neighbouring Objects, Deformations and Branches Not Taken
 
 <!-- a **carry**: the boundary article. Each neighbour is separated by one row, one scale, one field or one
@@ -3473,7 +3391,6 @@ display with no remainder and no error bar. -->
 
 <a href="articles_physics_simplified/the-neighbouring-objects-of-the-massless-traceless-case_simplified.html">The Neighbouring Objects of the Massless-Traceless Case: Eleven Things It Is Not (simplified)</a>
 <!-- seven corpus neighbours, three literature neighbours, and the tuned-versus-protected distinction. -->
-
 ### The Particular Cases
 
 <!-- a **carry**: five scalar leaves, four corners, six approximations and six bars. The rule is the one the
@@ -3482,7 +3399,6 @@ display with no remainder and no error bar. -->
 
 <a href="articles_physics_simplified/the-particular-cases-of-the-massless-traceless-case-the-deletion-lattice-and-the-point-not-limit-rule_simplified.html">The Particular Cases of the Massless-Traceless Case: The Deletion Lattice and the Point-Not-Limit Rule (simplified)</a>
 <!-- the lattice, the incomparability of the two single deletions, and each approximation's own bar. -->
-
 ### Approximations
 <!-- archived: the approximation articles of this section are moved to
      articles_internal/archives/Approximations/ and stand outside the menu.
@@ -3513,7 +3429,6 @@ remainder is a few per cent. -->
 
 <a href="articles_physics_simplified/a-remainder-becomes-a-cause_simplified.html">A Remainder Becomes a Cause: α₄/π at ε_cls→0 (simplified)</a>
 <!-- **alpha4/pi = 1.85% stops being a correction** and becomes the size of the effect that produces the answer. -->
-
 #### The short-wavelength limit: ε_ad→0
 
 <a href="articles_physics_simplified/the-corner-that-lost-its-length_simplified.html">The Corner That Lost Its Length (simplified)</a>
@@ -3524,12 +3439,10 @@ printed another corner's number prints nothing for them. -->
 
 <a href="articles_physics_simplified/nine-marginal-and-one-relevant_simplified.html">Nine Marginal and One Relevant (simplified)</a>
 <!-- **The phase's two relevant parameters become one**: rows 4 and 5 are the only rows of operator dimension two. -->
-
 #### The decoupling limit: E/μ_Ξ→0
 
 <a href="articles_physics_simplified/two-thresholds-become-one_simplified.html">Two Thresholds Become One (simplified)</a>
 <!-- **A two-step decoupling becomes one step**: the second threshold is at zero energy and never happens. -->
-
 #### The trace-mode limit: μ_Ξ/(μ_Ξ+4μ_s)→0
 
 <a href="articles_physics_simplified/the-corner-the-case-already-is_simplified.html">The Corner the Case Already Is (simplified)</a>
@@ -3558,12 +3471,10 @@ to slow down. -->
 
 <a href="articles_physics_simplified/six-corners-carry-a-mass-and-no-two-die-alike_simplified.html">Six Corners Carry a Mass and No Two of Them Die Alike (simplified)</a>
 <!-- six corners contain a mass and fail in five ways, and the way is fixed by the syntactic position in which $\mu_{\Xi}$ sits: an endpoint, a comparison, a difference, a parameter, and the mass it is divided by. -->
-
 #### The three that never mention a mass
 
 <a href="articles_physics_simplified/three-corners-never-mention-a-mass_simplified.html">Three Corners Never Mention a Mass (simplified)</a>
 <!-- a deleted constant reaches a corner only if it occurs in the corner's parameter or in the object the corner evaluates: corners 3, 4 and 5 hold no mass and are immune by occurrence, and corner 1 is the one split. -->
-
 ## Biquaternion Universe Primordial Model Massless-Scalar
 
 <!-- **Above VR only**, like the parent category it serves: the group is $\mathrm{SU}(4)$, the vacuum is
@@ -3585,97 +3496,78 @@ to slow down. -->
 
 <a href="articles_physics_simplified/origin-of-the-model-the-massless-scalar-value_simplified.html">Origin of the Model: The Massless-Scalar Value (simplified)</a>
 <!-- the two deletions, the four counts, the ledger $15\to13=8+5$, the sixteen zero modes, and the dilatation. -->
-
 ### Fields, Representations and Admissible Terms
 
 <a href="articles_physics_simplified/the-fields-and-admissible-terms-of-the-massless-scalar-case_simplified.html">The Fields and Admissible Terms of the Massless-Scalar Case: Fifteen Connections, Eight Weyl Fields and a Nine-Row Display (simplified)</a>
 <!-- the roster and the census unchanged, the nine rows with gaps at four and five, and both blocks massless. -->
-
 ### The Density and the Action from the Force
 
 <a href="articles_physics_simplified/the-density-and-the-action-of-the-massless-scalar-case_simplified.html">The Density and the Action of the Massless-Scalar Case: The Nine-Row Display at $\mu_{\Xi}=\mu_{s}=0$ (simplified)</a>
 <!-- the nine-row action, the quartic on the full sixteen, the four reference values and the dilatation. -->
-
 ### The Field Equation
 
 <a href="articles_physics_simplified/the-field-equation-of-the-massless-scalar-case_simplified.html">The Field Equation of the Massless-Scalar Case: Sixteen Zero Modes and a Quartic Only (simplified)</a>
 <!-- the parent's three equations, the sixteen zero modes, and no mass term. -->
-
 ### The Solutions
 
 <a href="articles_physics_simplified/the-solutions-of-the-massless-scalar-case_simplified.html">The Solutions of the Massless-Scalar Case: Sixteen Zero Modes and the Flat Directions (simplified)</a>
 <!-- the tree spectrum, the flat directions, and the word Goldstone refused. -->
-
 ### The Applications
 
 <a href="articles_physics_simplified/the-applications-of-the-massless-scalar-case_simplified.html">The Applications of the Massless-Scalar Case: The Parent's Processes and a Scalar Sector With No Mass Anywhere (simplified)</a>
 <!-- the parent's processes, and the scalar mass insertions that move to one loop. -->
-
 ### The Force on a Trajectory from the Guidance Equation
 
 <a href="articles_physics_simplified/the-force-on-a-trajectory-in-the-massless-scalar-case_simplified.html">The Force on a Trajectory in the Massless-Scalar Case: Both Wong Terms and a Scale-Free Scalar Force (simplified)</a>
 <!-- both Wong terms survive, and the quartic's force acts on all sixteen directions. -->
-
 ### The Promotion
 
 <a href="articles_physics_simplified/the-promotion-of-the-massless-scalar-case_simplified.html">The Promotion of the Massless-Scalar Case: Sixteen Massless Scalars, Sixteen Zero Modes and the Fock Space That Is Not Yet Physical (simplified)</a>
 <!-- the parent's ghosts, the massless sixteen, and the infrared problem. -->
-
 ### The Chain
 
 <a href="articles_physics_simplified/the-chain-of-the-massless-scalar-case_simplified.html">The Chain of the Massless-Scalar Case: A Gaussian With Sixteen Zero Modes and the Determinant That Needs the Loop (simplified)</a>
 <!-- the zero-mode determinant and the one-loop potential as the first nontrivial term. -->
-
 ### The Diagram and the Cross Section
 
 <a href="articles_physics_simplified/the-diagram-and-the-cross-section-of-the-massless-scalar-case_simplified.html">The Diagram and the Cross Section of the Massless-Scalar Case: Sixteen Massless Propagators and a Sixteen-Channel Infrared (simplified)</a>
 <!-- the parent's vertices, massless propagators, and the sixteen-channel infrared. -->
-
 ### The Regulator and the Subtraction
 
 <a href="articles_physics_simplified/the-regulator-and-the-subtraction-of-the-massless-scalar-case_simplified.html">The Regulator and the Subtraction of the Massless-Scalar Case: No Mass Counterterm and the Infrared Regulator (simplified)</a>
 <!-- the absent mass counterterm, the infrared regulator, and the quartic counterterms. -->
-
 ### The One-Loop Coefficient
 
 <a href="articles_physics_simplified/the-one-loop-coefficient-of-the-massless-scalar-case_simplified.html">The One-Loop Coefficient of the Massless-Scalar Case: The Gauge Coefficient Inherited and the Sixteen-Component Coefficient (simplified)</a>
 <!-- $b_{0}=34/3$, the quartic running, the sixteen-component coefficient, and no mass at the origin. -->
-
 ### What the Coefficient Is For
 
 <a href="articles_physics_simplified/what-the-coefficient-is-for-in-the-massless-scalar-case_simplified.html">What the Coefficient Is For in the Massless-Scalar Case: Dimensional Transmutation Without an Input Scale (simplified)</a>
 <!-- the transmutation formula, the generated scale, and why the coefficient is not a mass. -->
-
 ### The Effective Theory
 
 <a href="articles_physics_simplified/the-effective-theory-of-the-massless-scalar-case_simplified.html">The Effective Theory of the Massless-Scalar Case: The One-Loop Potential, the Direction and the Condensate's Sole Scale (simplified)</a>
 <!-- the one-loop potential, the selection rule, the candidate directions, the spectrum and the dilaton. -->
-
 ### The Gauge Promotion, the Anomaly and the Axioms
 
 <a href="articles_physics_simplified/the-gauge-identity-the-anomaly-and-the-axioms-of-the-massless-scalar-case_simplified.html">The Gauge Identity, the Anomaly and the Axioms of the Massless-Scalar Case: The Scale Anomaly and the Dilaton (simplified)</a>
 <!-- the inherited BRST complex and anomaly, and the scale anomaly. -->
-
 ### From the Element to the Fluid Equations
 
 <a href="articles_physics_simplified/the-fluid-equations-of-the-massless-scalar-case_simplified.html">The Fluid Equations of the Massless-Scalar Case: Sixteen Massless Directions and the Dilaton (simplified)</a>
 <!-- the chart unchanged, the massless sixteen, and the dilaton. -->
-
 ### From the Fluid Equations to the Thermodynamic Equations
 
 <a href="articles_physics_simplified/the-thermodynamics-of-the-massless-scalar-case_simplified.html">The Thermodynamics of the Massless-Scalar Case: A Radiation-Like Sixteen and No Trace Bath (simplified)</a>
 <!-- the count $60$, the radiation-like sixteen, and the condensate's crossing. -->
-
 ### The Informational Sector: Multi-Qubit Composition, Entanglement and Entropy
 
 <a href="articles_physics_simplified/the-informational-sector-in-the-massless-scalar-case_simplified.html">The Informational Sector in the Massless-Scalar Case: The Same Grading and a Fully Degenerate Ground State (simplified)</a>
 <!-- the grading unchanged, and a fully degenerate ground state. -->
-
 ### Neighbouring Objects, Deformations and Branches Not Taken
 
 <a href="articles_physics_simplified/the-neighbouring-objects-of-the-massless-scalar-case_simplified.html">The Neighbouring Objects of the Massless-Scalar Case: The Massless-Traceless Leaf, the No-Potential Leaf and the Broken Vacuum (simplified)</a>
 <!-- the eleven neighbours, and the tuned-versus-protected distinction. -->
-
 ### The Particular Cases
 
 <!-- the exact half: a coefficient set to its value takes the row it owns with it, and what remains is a smaller
@@ -3683,7 +3575,6 @@ display with no remainder and no error bar. -->
 
 <a href="articles_physics_simplified/the-particular-cases-of-the-massless-scalar-case-the-scalar-branch-the-corners-and-the-scale-invariant-points_simplified.html">The Particular Cases of the Massless-Scalar Case: The Scalar Branch, the Corners and the Scale-Invariant Points (simplified)</a>
 <!-- the five scalar leaves, the corner compositions, and each approximation's own bar. -->
-
 ### Approximations
 
 <!-- **The nine articles of the nine limits.** The case is $\mu_{\Xi}=\mu_{s}=0$:
@@ -3705,42 +3596,34 @@ display with no remainder and no error bar. -->
 
 <a href="articles_physics_simplified/one-point-eight-five-per-cent-of-nothing_simplified.html">One Point Eight Five Per Cent of Nothing: $\alpha_{4}/\pi$ at $\varepsilon_{\mathrm{cls}}\to0$ (simplified)</a>
 <!-- $\alpha_{4}/\pi$ is a remainder only where a classical term exists, and here the tree condensate is flat and the spectrum degenerate. -->
-
 #### The short-wavelength limit: ε_ad→0
 
 <a href="articles_physics_simplified/the-length-that-exists-only-because-of-the-loop_simplified.html">The Length That Exists Only Because of the Loop (simplified)</a>
 <!-- sixteen of sixteen have no Compton wavelength at tree level, and at the minimum the numerator is generated by the loop. -->
-
 #### The low-energy limit: p/Λ→0
 
 <a href="articles_physics_simplified/nine-marginal-and-no-relevant_simplified.html">Nine Marginal and No Relevant (simplified)</a>
 <!-- both dimension-two rows are deleted, so the cut's second reading and the classical dilatation become one statement. -->
-
 #### The strong-coupling limit: 1/α₄→0
 
 <a href="articles_physics_simplified/the-transmutation-that-is-not-the-instanton_simplified.html">The Transmutation That Is Not the Instanton (simplified)</a>
 <!-- the instanton weight is untouched because it is a function of $g_{4}$ alone; the case's scale is $e^{-2(f/A+c)}$, same shape and different argument. -->
-
 #### The trace-mode limit: μΞ/(μΞ+4μs)→0
 
 <a href="articles_physics_simplified/zero-over-zero_simplified.html">Zero Over Zero (simplified)</a>
 <!-- the ratio is indeterminate, not small: the sixteen are exactly degenerate and the Born-Oppenheimer split has no separation. -->
-
 #### The high-temperature limit: μΞ/T→0
 
 <a href="articles_physics_simplified/no-temperature-can-fail-the-inequality_simplified.html">No Temperature Can Fail the Inequality (simplified)</a>
 <!-- the bath is one radiation-like sixteen at $g_{*}=60$ with no gap, and the only scale that could fail the inequality is the one the corner never names. -->
-
 #### The homogeneous limit: ∂²/m²→0
 
 <a href="articles_physics_simplified/the-limit-that-fails-where-the-answer-is-least-determined_simplified.html">The Limit That Fails Where the Answer Is Least Determined (simplified)</a>
 <!-- $\partial^{2}/m^{2}$ exists at the minimum and is undefined on the flat directions, where fifteen modes stay massless. -->
-
 #### The nine, refused and unnamed
 
 <a href="articles_physics_simplified/sixty-two-of-sixty-two_simplified.html">Sixty-Two of Sixty-Two (simplified)</a>
 <!-- the phase's forty-six of sixty-two becomes sixty-two of sixty-two, and the non-relativistic corner loses its last subject. -->
-
 ## Biquaternion Universe Primordial Model Degenerate-Scalar
 
 <!-- **Above VR only**, like the parent category it serves: the group is $\mathrm{SU}(4)$, the vacuum is
@@ -3768,97 +3651,78 @@ display with no remainder and no error bar. -->
 
 <a href="articles_physics_simplified/origin-of-the-model-the-degenerate-scalar-value_simplified.html">Origin of the Model: The Degenerate-Scalar Value (simplified)</a>
 <!-- the one deletion, the four counts, the sixteen at $\mu_{\Xi}$, and the value-not-limit rule. -->
-
 ### Fields, Representations and Admissible Terms
 
 <a href="articles_physics_simplified/the-fields-and-admissible-terms-of-the-degenerate-scalar-case_simplified.html">The Fields and Admissible Terms of the Degenerate-Scalar Case: Fifteen Connections, Eight Weyl Fields and a Ten-Row Display (simplified)</a>
 <!-- the roster unchanged, the ten rows with a gap at five, and the term inventory. -->
-
 ### The Density and the Action from the Force
 
 <a href="articles_physics_simplified/the-density-and-the-action-of-the-degenerate-scalar-case_simplified.html">The Density and the Action of the Degenerate-Scalar Case: The Ten-Row Display at $\mu_{s}=0$ and the Accidental $\mathrm{O}(16)$ (simplified)</a>
 <!-- the ten-row action, the two invariants, and no $(\operatorname{tr}\Xi)^{2}$ term. -->
-
 ### The Field Equation
 
 <a href="articles_physics_simplified/the-field-equation-of-the-degenerate-scalar-case_simplified.html">The Field Equation of the Degenerate-Scalar Case: Sixteen Degenerate Modes and a Trace Without a Trace Mass (simplified)</a>
 <!-- the parent's three equations and one quadratic coefficient. -->
-
 ### The Solutions
 
 <a href="articles_physics_simplified/the-solutions-of-the-degenerate-scalar-case_simplified.html">The Solutions of the Degenerate-Scalar Case: Sixteen Modes at $\mu_{\Xi}$ and the Deformation Toward $\mathbf{15}\oplus\mathbf{1}$ (simplified)</a>
 <!-- the tree spectrum, the single sphere, and the deformation parameter. -->
-
 ### The Applications
 
 <a href="articles_physics_simplified/the-applications-of-the-degenerate-scalar-case_simplified.html">The Applications of the Degenerate-Scalar Case: The Parent's Gauge and Yukawa Processes and a Scalar Sector With One Mass (simplified)</a>
 <!-- seven types unchanged, one mass on every scalar line, and two absences that are predictions. -->
-
 ### The Force on a Trajectory from the Guidance Equation
 
 <a href="articles_physics_simplified/the-force-on-a-trajectory-in-the-degenerate-scalar-case_simplified.html">The Force on a Trajectory in the Degenerate-Scalar Case: The Parent's Wong Terms and Sixteen Equal Masses (simplified)</a>
 <!-- the two Wong terms surviving and one quadratic coefficient. -->
-
 ### The Promotion
 
 <a href="articles_physics_simplified/the-promotion-of-the-degenerate-scalar-case_simplified.html">The Promotion of the Degenerate-Scalar Case: Sixteen Massive Scalars and the Fock Space (simplified)</a>
 <!-- sixteen species at one mass, one propagator, a unique vacuum and no infrared problem. -->
-
 ### The Chain
 
 <a href="articles_physics_simplified/the-chain-of-the-degenerate-scalar-case_simplified.html">The Chain of the Degenerate-Scalar Case: A Gaussian Without Zero Modes and a Determinant That Splits at One Loop (simplified)</a>
 <!-- the sixteenth power of one scalar Gaussian and the factorisation of scalar loops. -->
-
 ### The Diagram and the Cross Section
 
 <a href="articles_physics_simplified/the-diagram-and-the-cross-section-of-the-degenerate-scalar-case_simplified.html">The Diagram and the Cross Section of the Degenerate-Scalar Case: Equal Scalar Propagators and the $\mathrm{O}(16)$ Limit (simplified)</a>
 <!-- the parent's rules with one mass and the species traces $15$ and $1$. -->
-
 ### The Regulator and the Subtraction
 
 <a href="articles_physics_simplified/the-regulator-and-the-subtraction-of-the-degenerate-scalar-case_simplified.html">The Regulator and the Subtraction of the Degenerate-Scalar Case: The Trace Counterterm That Is Absent by Hand (simplified)</a>
 <!-- $\delta\mu_{s}$ absent by hand and not by symmetry, and the three sources that write it back. -->
-
 ### The One-Loop Coefficient
 
 <a href="articles_physics_simplified/the-one-loop-coefficient-of-the-degenerate-scalar-case_simplified.html">The One-Loop Coefficient of the Degenerate-Scalar Case: The Parent's $b_{0}$ and the Two Mass Anomalous Dimensions (simplified)</a>
 <!-- $b_{0}=34/3$, the mixing of the masses and the inhomogeneous flow of the ratio. -->
-
 ### What the Coefficient Is For
 
 <a href="articles_physics_simplified/what-the-coefficient-is-for-in-the-degenerate-scalar-case_simplified.html">What the Coefficient Is For in the Degenerate-Scalar Case: The Scale $\mu_{\Xi}$ and the Deformation It Measures (simplified)</a>
 <!-- no transmutation, and the ratio read at $\mu_{\Xi}$ as an instrument. -->
-
 ### The Effective Theory
 
 <a href="articles_physics_simplified/the-effective-theory-of-the-degenerate-scalar-case_simplified.html">The Effective Theory of the Degenerate-Scalar Case: The One-Loop Lifting of the Sixteen and the Trace Mass It Generates (simplified)</a>
 <!-- the tadpole's two coefficients, the split, the generated trace mass and the tuning surface. -->
-
 ### The Gauge Promotion, the Anomaly and the Axioms
 
 <a href="articles_physics_simplified/the-gauge-identity-the-anomaly-and-the-axioms-of-the-degenerate-scalar-case_simplified.html">The Gauge Identity, the Anomaly and the Axioms of the Degenerate-Scalar Case: An Accidental $\mathrm{O}(16)$ That Is Not Gauged (simplified)</a>
 <!-- the identities and anomaly inherited, and the symmetry of one term only. -->
-
 ### From the Element to the Fluid Equations
 
 <a href="articles_physics_simplified/the-fluid-equations-of-the-degenerate-scalar-case_simplified.html">The Fluid Equations of the Degenerate-Scalar Case: Sixteen Equal Masses and One Equation of State (simplified)</a>
 <!-- one species, one equation of state, no suppressed trace. -->
-
 ### From the Fluid Equations to the Thermodynamic Equations
 
 <a href="articles_physics_simplified/the-thermodynamics-of-the-degenerate-scalar-case_simplified.html">The Thermodynamics of the Degenerate-Scalar Case: A Single Scalar Mass and No Trace Bath (simplified)</a>
 <!-- $g_{*}=60$ inherited and a single step at $\mu_{\Xi}$. -->
-
 ### The Informational Sector: Multi-Qubit Composition, Entanglement and Entropy
 
 <a href="articles_physics_simplified/the-informational-sector-in-the-degenerate-scalar-case_simplified.html">The Informational Sector in the Degenerate-Scalar Case: The Sixteen-Fold Degenerate Ground State (simplified)</a>
 <!-- no preferred basis from the masses, and the basis the loop supplies. -->
-
 ### Neighbouring Objects, Deformations and Branches Not Taken
 
 <a href="articles_physics_simplified/the-neighbouring-objects-of-the-degenerate-scalar-case_simplified.html">The Neighbouring Objects of the Degenerate-Scalar Case: The Full Model, the Two Massless Leaves and the Deformation (simplified)</a>
 <!-- the neighbours with their separating numbers, the refusals and the open pole-mass question. -->
-
 ### The Particular Cases
 
 <!-- the exact half: a coefficient set to its value takes the row it owns with it, and what remains is a smaller
@@ -3866,7 +3730,6 @@ display with no remainder and no error bar. -->
 
 <a href="articles_physics_simplified/the-particular-cases-of-the-degenerate-scalar-case-the-scalar-branch-the-corners-and-the-point-not-limit-rule_simplified.html">The Particular Cases of the Degenerate-Scalar Case: The Scalar Branch, the Corners and the Point-Not-Limit Rule (simplified)</a>
 <!-- the five leaves, the corners, and the value-not-limit rule. -->
-
 ### Approximations
 
 <!-- **The nine articles of the nine limits.** The case is $\mu_{s}=0$ with
@@ -3886,42 +3749,34 @@ display with no remainder and no error bar. -->
 
 <a href="articles_physics_simplified/one-number-two-objects_simplified.html">One Number, Two Objects (simplified)</a>
 <!-- $\alpha_{4}/\pi$ is a genuine remainder on the spectrum, whose classical value is $\mu_{\Xi}$, and the entirety of the split, which has none. -->
-
 #### The short-wavelength limit: ε_ad→0
 
 <a href="articles_physics_simplified/the-corner-that-prints-one-number-sixteen-times_simplified.html">The Corner That Prints One Number Sixteen Times (simplified)</a>
 <!-- the sixteen share one mass, so $\varepsilon_{\mathrm{ad}}$'s two-valued output collapses to a constant with nothing absent: the deletion shows as a degeneracy, not an absence. -->
-
 #### The low-energy limit: p/Λ→0
 
 <a href="articles_physics_simplified/the-relevant-operator-the-ceiling-left-standing_simplified.html">The Relevant Operator the Ceiling Left Standing (simplified)</a>
 <!-- the surviving dimension-two row is the $\mathrm{O}(16)$-invariant one, so the accidental symmetry is a property of the cut and not of the algebra. -->
-
 #### The strong-coupling limit: 1/α₄→0
 
 <a href="articles_physics_simplified/the-source-that-is-largest-where-the-formula-fails_simplified.html">The Source That Is Largest Where the Formula Fails (simplified)</a>
 <!-- the gauge contribution is $\propto g_{4}^{2}$, so the corner's size and its validity pull apart: the source is largest exactly where the expansion that computes it has failed. -->
-
 #### The decoupling limit: E/μΞ→0
 
 <a href="articles_physics_simplified/the-sign-the-loop-supplies_simplified.html">The Sign the Loop Supplies (simplified)</a>
 <!-- the two thresholds merge and the parent's two-step order, fixed by $\operatorname{sign}\mu_{s}$, is lost; the regenerated $\mu_{s}^{\lambda}$ supplies a new sign from the quartics. -->
-
 #### The trace-mode limit: μΞ/(μΞ+4μs)→0
 
 <a href="articles_physics_simplified/the-corner-that-is-exactly-one_simplified.html">The Corner That Is Exactly One (simplified)</a>
 <!-- the ratio is $1$ at the value, the opposite end from its endpoint, and the loop moves it to $1-2.4\times10^{-3}$: the distance from validity is computed, and the corner is never approached. -->
-
 #### The homogeneous limit: ∂²/m²→0
 
 <a href="articles_physics_simplified/the-parameter-the-answer-splits_simplified.html">The Parameter the Answer Splits (simplified)</a>
 <!-- $\partial^{2}/m^{2}$ is one number at tree and two at loop, differing by exactly the split, so the corner's own parameter is split by the object the corner organises. -->
-
 #### The nine, refused and unnamed
 
 <a href="articles_physics_simplified/the-count-that-answers-to-one-row_simplified.html">The Count That Answers to One Row (simplified)</a>
 <!-- the massless count is $46+15\cdot[\mu_{\Xi}=0]$ across four categories, so the parent's forty-six of sixty-two measures one coefficient and not the phase's content. -->
-
 ## Biquaternion Universe Primordial Model No-Scalar
 
 <!-- **Above VR only**, like the parent category it serves: the group is $\mathrm{SU}(4)$, the vacuum is
@@ -3950,97 +3805,78 @@ display with no remainder and no error bar. -->
 
 <a href="articles_physics_simplified/origin-of-the-model-the-no-scalar-value_simplified.html">Origin of the Model: The No-Scalar Value (simplified)</a>
 <!-- The nine-row deletion, the four counts, the forty-six states and $b_{0}=12$. -->
-
 ### Fields, Representations and Admissible Terms
 
 <a href="articles_physics_simplified/the-fields-and-admissible-terms-of-the-no-scalar-case_simplified.html">The Fields and Admissible Terms of the No-Scalar Case: Fifteen Connections, Eight Weyl Fields and a Two-Row Display (simplified)</a>
 <!-- Fifteen connections, eight Weyl fields, the scalar-free census and the declared-zero bare mass. -->
-
 ### The Density and the Action from the Force
 
 <a href="articles_physics_simplified/the-density-and-the-action-of-the-no-scalar-case_simplified.html">The Density and the Action of the No-Scalar Case: The Two-Row Display, One Coupling and No Scalar (simplified)</a>
 <!-- Two rows, one coupling, the theta term removed by a total derivative. -->
-
 ### The Field Equation
 
 <a href="articles_physics_simplified/the-field-equation-of-the-no-scalar-case_simplified.html">The Field Equation of the No-Scalar Case: The Yang–Mills Equation With a Fermion Current and the Massless Dirac Equation (simplified)</a>
 <!-- The sourced Yang--Mills equation, the massless Dirac equation and no scalar equation. -->
-
 ### The Solutions
 
 <a href="articles_physics_simplified/the-solutions-of-the-no-scalar-case_simplified.html">The Solutions of the No-Scalar Case: Fifteen Plane Waves, Eight Weyl Fields and the Instanton (simplified)</a>
 <!-- Fifteen plane waves, eight Weyl fields, the parent's instanton and the removable theta. -->
-
 ### The Applications
 
 <a href="articles_physics_simplified/the-applications-of-the-no-scalar-case_simplified.html">The Applications of the No-Scalar Case: The Gauge and Fermion Processes and the Lattice Comparison (simplified)</a>
 <!-- The gauge and fermion processes and the four external comparisons. -->
-
 ### The Force on a Trajectory from the Guidance Equation
 
 <a href="articles_physics_simplified/the-force-on-a-trajectory-in-the-no-scalar-case_simplified.html">The Force on a Trajectory in the No-Scalar Case: The Two Wong Terms and No Scalar Force (simplified)</a>
 <!-- The two Wong terms and no scalar force. -->
-
 ### The Promotion
 
 <a href="articles_physics_simplified/the-promotion-of-the-no-scalar-case_simplified.html">The Promotion of the No-Scalar Case: Fifteen Vectors, Eight Weyl Fields and the Ghost–Fermion Determinant (simplified)</a>
 <!-- Fifteen vectors, eight Weyl fields, the ghost and fermion determinants and no scalar determinant. -->
-
 ### The Chain
 
 <a href="articles_physics_simplified/the-chain-of-the-no-scalar-case_simplified.html">The Chain of the No-Scalar Case: The Generating Functional, the Fermion Determinant and the Cross Section (simplified)</a>
 <!-- The generating functional and the single Dirac determinant. -->
-
 ### The Diagram and the Cross Section
 
 <a href="articles_physics_simplified/the-diagram-and-the-cross-section-of-the-no-scalar-case_simplified.html">The Diagram and the Cross Section of the No-Scalar Case: Three Vertices, Three Propagators and the Tree Amplitudes (simplified)</a>
 <!-- Three vertices, three propagators and the tree amplitudes. -->
-
 ### The Regulator and the Subtraction
 
 <a href="articles_physics_simplified/the-regulator-and-the-subtraction-of-the-no-scalar-case_simplified.html">The Regulator and the Subtraction of the No-Scalar Case: The Gauge and Fermion Counterterms (simplified)</a>
 <!-- The gauge and fermion counterterms and no scalar counterterm. -->
-
 ### The One-Loop Coefficient
 
 <a href="articles_physics_simplified/the-one-loop-coefficient-of-the-no-scalar-case_simplified.html">The One-Loop Coefficient of the No-Scalar Case: $b_{0}=12$, the Scalar's Missing $-2/3$, and the Content Meter (simplified)</a>
 <!-- $b_{0}=12=44/3-8/3$, the missing scalar term and the content meter. -->
-
 ### What the Coefficient Is For
 
 <a href="articles_physics_simplified/what-the-coefficient-is-for-in-the-no-scalar-case_simplified.html">What the Coefficient Is for in the No-Scalar Case: The Running, the Pole at $9.2801\times10^{-19}$ and No Confinement Above $M_{\mathrm{VR}}$ (simplified)</a>
 <!-- The running, the pole at $9.28\times10^{-19}$ and no confinement above $M_{\mathrm{VR}}$. -->
-
 ### The Effective Theory
 
 <a href="articles_physics_simplified/the-effective-theory-of-the-no-scalar-case_simplified.html">The Effective Theory of the No-Scalar Case: No Scalar, No Potential, and the Chiral Theory Below the Condensation Scale (simplified)</a>
 <!-- No scalar, no potential, and the chiral theory below the condensation scale. -->
-
 ### The Gauge Promotion, the Anomaly and the Axioms
 
 <a href="articles_physics_simplified/the-gauge-identity-the-anomaly-and-the-axioms-of-the-no-scalar-case_simplified.html">The Gauge Identity, the Anomaly and the Axioms of the No-Scalar Case: A Vector-Like Theory, an Axial Anomaly and a Removable Theta (simplified)</a>
 <!-- A vector-like theory, an axial anomaly and a removable theta. -->
-
 ### From the Element to the Fluid Equations
 
 <a href="articles_physics_simplified/the-fluid-equations-of-the-no-scalar-case_simplified.html">The Fluid Equations of the No-Scalar Case: Fifteen Vorticities, a Fermion Current and No Condensate (simplified)</a>
 <!-- Fifteen vorticities, a fermion current and no condensate. -->
-
 ### From the Fluid Equations to the Thermodynamic Equations
 
 <a href="articles_physics_simplified/the-thermodynamics-of-the-no-scalar-case_simplified.html">The Thermodynamics of the No-Scalar Case: Forty-Six Degrees of Freedom, a Radiation Equation of State and a Trace That Is Purely Quantum (simplified)</a>
 <!-- $g_{*}=44$, a radiation equation of state and a purely quantum trace. -->
-
 ### The Informational Sector: Multi-Qubit Composition, Entanglement and Entropy
 
 <a href="articles_physics_simplified/the-informational-sector-in-the-no-scalar-case_simplified.html">The Informational Sector in the No-Scalar Case: The Gauge–Fermion Fock Space and the Missing Sixteen (simplified)</a>
 <!-- The gauge--fermion Fock space and the missing sixteen. -->
-
 ### Neighbouring Objects, Deformations and Branches Not Taken
 
 <a href="articles_physics_simplified/the-neighbouring-objects-of-the-no-scalar-case_simplified.html">The Neighbouring Objects of the No-Scalar Case: Pure Yang–Mills, the Full Model, QCD, Technicolour and the Lattice $\mathrm{SU}(4)$ (simplified)</a>
 <!-- The neighbours, the four external contacts and the refusals. -->
-
 ### The Particular Cases
 
 <!-- the exact half: a coefficient set to its value takes the row it owns with it, and what remains is a smaller
@@ -4048,7 +3884,6 @@ display with no remainder and no error bar. -->
 
 <a href="articles_physics_simplified/the-particular-cases-of-the-no-scalar-case-pure-yang-mills-the-free-layer-the-chiral-limit-and-the-theta-zero-case_simplified.html">The Particular Cases of the No-Scalar Case: Pure Yang–Mills, the Free Layer, the Chiral Limit and the Theta-Zero Case (simplified)</a>
 <!-- Pure Yang--Mills, the free layer, the chiral limit and the lattice. -->
-
 ### Approximations
 
 <!-- **The nine articles of the nine limits.** The case deletes rows $3$ to $11$: there
@@ -4069,42 +3904,34 @@ display with no remainder and no error bar. -->
 
 <a href="articles_physics_simplified/the-instanton-that-survives-as-a-solution-and-not-as-a-weight_simplified.html">The Instanton That Survives as a Solution and Not as a Weight (simplified)</a>
 <!-- a saddle's weight is $e^{-S/\hbar}$, so the corner keeps the configuration and deletes every contribution to it; the two removals are of different kinds. -->
-
 #### The short-wavelength limit: ε_ad→0
 
 <a href="articles_physics_simplified/the-denominator-is-imported_simplified.html">The Denominator Is Imported (simplified)</a>
 <!-- the forty-six states have no Compton wavelength and the case has no scale of its own, so both halves of $\varepsilon_{\mathrm{ad}}$ are external. -->
-
 #### The low-energy limit: p/Λ→0
 
 <a href="articles_physics_simplified/the-ceiling-that-coincides-with-the-lagrangian_simplified.html">The Ceiling That Coincides With the Lagrangian (simplified)</a>
 <!-- two marginal and zero relevant operators: the truncation has nothing above row $2$, and scale invariance at tree is the operator list itself. -->
-
 #### The mean-field limit: 1/N→0
 
 <a href="articles_physics_simplified/the-three-expansions-the-case-does-not-have_simplified.html">The Three Expansions the Case Does Not Have (simplified)</a>
 <!-- the corpus denies the derivative, large-$N$ and mass expansions and leaves only $g_{4}$'s, which fails in the infrared; the external $1/4$ is the price of importing one. -->
-
 #### The strong-coupling limit: 1/α₄→0
 
 <a href="articles_physics_simplified/the-scale-generated-outside-the-case_simplified.html">The Scale Generated Outside the Case (simplified)</a>
 <!-- the only dimensionful quantity the theory generates appears across 3.9 decades, at a coupling the case never reaches while it is still the case. -->
-
 #### The decoupling limit: E/μΞ→0
 
 <a href="articles_physics_simplified/the-case-that-decouples-and-cannot-name-it_simplified.html">The Case That Decouples and Cannot Name It (simplified)</a>
 <!-- $E/\mu_{\Xi}$ is undefined and the subject is abundant: two real thresholds, at $M_{\mathrm{VR}}$ and at condensation, and neither is a scalar mass. -->
-
 #### The trace-mode limit: μΞ/(μΞ+4μs)→0
 
 <a href="articles_physics_simplified/the-ratio-with-no-operands_simplified.html">The Ratio With No Operands (simplified)</a>
 <!-- the ratio is not $0/0$ but operandless: the trace component and $\mu_{s}$ left with the block, so the corner separates a truncated theory from a degenerate one. -->
-
 #### The nine, refused and unnamed
 
 <a href="articles_physics_simplified/the-count-that-the-loop-cannot-change_simplified.html">The Count That the Loop Cannot Change (simplified)</a>
 <!-- forty-six of sixty-two becomes forty-six of forty-six, and unlike the massless-scalar case the masslessness is protected by gauge invariance and chiral symmetry. -->
-
 ## Biquaternion Universe Standard Model
 
 <!-- **The Standard Model is one category, below VR.** Its first section is the vacuum restructuring,
@@ -4182,7 +4009,6 @@ display with no remainder and no error bar. -->
 
 <a href="articles_physics_simplified/matching-at-m-c_simplified.html">Matching at $M_{\mathrm{VR}}$: Four Quantities Cross, and Every Mass Comes from the Vacuum That Made It (simplified)</a>
 <!-- The vacuum is the same vacuum on both sides of the matching, so no eigenvalue moves: what crosses $M_{\mathrm{VR}}$ is a group and a spectrum — $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{B-L}\times\mathrm{SU}(2)_L\times\mathrm{SU}(2)_R$, rank $5$, twelve massless vectors — and every energy level in the final spectrum sits at the scale of the vacuum that produced it. The group has no width: the same vacuum makes the right triplet heavy, leaving $\mathrm{SU}(3)_c\times\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$ of rank $4$ in the interval. -->
-
 #### The Matching and the Ladder
 
 <!-- the vacuum the breaking leaves, the eight mass and threshold articles that follow it, and
@@ -4261,7 +4087,6 @@ display with no remainder and no error bar. -->
 
 <a href="articles_physics_simplified/the-theta-vacuum-in-biquaternionic-form_simplified.html">The Theta Vacuum in Biquaternionic Form (simplified)</a>
 <!-- the topological charge and the $\theta$ term; the $\theta$ vacuum and the central phase; the angle as the phase of a determinant; periodicity and the parity reading; the index, the eta invariant and the central integer; the partition function and the topological susceptibility. -->
-
 ##### Spin 1: The Content
 
 <a href="articles_physics_simplified/the-gluon-an-octet-outside-the-biquaternion-algebra_simplified.html">The Gluon: An Octet Outside the Biquaternion Algebra (simplified)</a>
@@ -4272,7 +4097,6 @@ display with no remainder and no error bar. -->
 
 <a href="articles_physics_simplified/the-three-lines-in-su3-a-coordinate-label-on-the-eight-not-a-charge_simplified.html">The Three Lines in $\mathrm{SU}(3)$: A Coordinate Label on the Eight, Not a Charge (simplified)</a>
 <!-- Below $M_{\mathrm{VR}}$ the labels $r\bar g$ on the eight gluons are still coordinates — now coordinates of a group that is made local — and eight is $3^2-1$ with rank two, the ninth triplet–antitriplet slot being not a missing gluon but the $B-L$ vector the model already contains. -->
-
 ##### Spin 1/2: The Content
 
 <a href="articles_physics_simplified/the-spin-charge-hilbert-space-and-the-su3-supermultiplets-in-biquaternionic-form_simplified.html">The Spin–Charge Hilbert Space and the SU(3) Supermultiplets in Biquaternionic Form (simplified)</a>
@@ -4280,12 +4104,10 @@ display with no remainder and no error bar. -->
 
 <a href="articles_physics_simplified/su3-representations-and-the-gell-mann-okubo-mass-formula-in-biquaternionic-form_simplified.html">SU(3) Representations and the Gell-Mann–Okubo Mass Formula in Biquaternionic Form (simplified)</a>
 <!-- the irreducible representations as traceless bisymmetric tensors of degree $N(p,q)=\frac12(p+1)(q+1)(p+q+2)$; the Okubo basis and the three $\mathfrak{su}(2)$ subalgebras I, U, V; the admissibility condition $p-q\equiv0\pmod3$; the octet reduction $\Xi_3\oplus\Xi_2\oplus\Xi_2^{*}\oplus\Xi_0$; the Zeeman analogy and the Gell-Mann–Okubo formula with its hypercharge and charge splittings; the baryon-octet relation checked against the PDG at $0.58\%$; $m_0$ identified with the spin–mass formula — recorded as external to the biquaternion algebra, which the localisation ceiling keeps at $\mathrm{SU}(2)$. -->
-
 ##### Focus on informational aspects
 
 <a href="articles_physics_simplified/confinement-and-the-loss-of-partonic-information-in-biquaternionic-form_simplified.html">Confinement and the Loss of Partonic Information in Biquaternionic Form (simplified)</a>
 <!-- confinement and the order parameter; the parton labels and their loss; the parton picture as an ultraviolet description; confinement as an effectively idempotent channel; the mass gap and the correlation length; what the framework can and cannot state; the bag as a linear boundary condition, the one-sided and two-sided Dirac equations, and the reduction to a boundary equation. -->
-
 #### The Electroweak Force
 
 <!-- the electroweak sector built from the group that survives the restructuring: the algebra
@@ -4342,7 +4164,6 @@ display with no remainder and no error bar. -->
 <!-- Three numbers summarise what any heavy new sector does to the electroweak connections — $S$, $T$ and $U$ — and they exist because the vacuum polarisation of those bosons has more freedom than the theory's three inputs can fix: the freedom is three-dimensional, $8-2-3=3$, and that dimension is a count, not a convention. -->
 <a href="articles_physics_simplified/custodial-symmetry-and-the-rho-parameter_simplified.html">Custodial Symmetry and the Rho Parameter: From Accidental to Local (simplified)</a>
 <!-- the custodial symmetry of a scalar sector; the custodial action in the biquaternion algebra; the mass matrices and the value of $\rho$; custodial symmetry and the chiral Lagrangian; empirical status. -->
-
 ##### Spin 1: The Content
 
 <a href="articles_physics_simplified/fixing-the-representative-in-the-electroweak-theory-r-xi-conditions-ghosts-and-the-goldstone-equivalence-theorem_simplified.html">Fixing the Representative in the Electroweak Theory: $R_\xi$ Conditions, Ghosts and the Goldstone Equivalence Theorem (simplified)</a>
@@ -4350,7 +4171,6 @@ display with no remainder and no error bar. -->
 
 <a href="articles_physics_simplified/the-weak-sector-below-m-c-three-neutrals-of-rank-two-a-charged-pair-and-rho-equals-one_simplified.html">The Weak Sector Below $M_{\mathrm{VR}}$: Three Neutrals of Rank Two, a Charged Pair, and $\rho=1$ at Tree Level (simplified)</a>
 <!-- Below the restructuring, seven weak vector fields — three neutral and two charged pairs — are acted on by two vacua, and the answer is one line per half: the neutral half is a $3\times3$ matrix of rank two, leaving one null direction (the photon) and two masses, $\tfrac25g^2v^2$ and $\tfrac58g^2v_C^2$, while the charged half is diagonal because each vacuum carries one weak index and no field carries both, giving $M_W^2=\tfrac14g_L^2v^2$ and $M_{W_R}^2=\tfrac14g_R^2v_C^2$;… -->
-
 ##### Spin 1/2: The Content
 
 <a href="articles_physics_simplified/the-chirality-of-a-rotor-in-biquaternionic-form_simplified.html">The Chirality of a Rotor in Biquaternionic Form (simplified)</a>
@@ -4361,12 +4181,10 @@ display with no remainder and no error bar. -->
 
 <a href="articles_physics_simplified/the-neutrino-and-majorana-fermions-in-biquaternionic-form_simplified.html">The Neutrino and Majorana Fermions in Biquaternionic Form (simplified)</a>
 <!-- Three words name three fermions, and in this framework the difference between them is a difference between three conditions on one element $\tilde\Xi$ of $\mathbb{B}$: an arbitrary element is Dirac, an element of one value is Weyl, and an element fixed by one antilinear involution is Majorana — so no second carrier is needed, and the involution is the coefficient conjugation multiplied by the central $i$. -->
-
 ##### Focus on informational aspects
 
 <a href="articles_physics_simplified/the-higgs-mechanism-as-an-erasure-of-information-in-biquaternionic-form_simplified.html">The Higgs Mechanism as an Erasure of Information in Biquaternionic Form (simplified)</a>
 <!-- the symmetric phase and the information in its vacuum; the flat directions of the potential; the erasure as the elimination of a representative direction; where the information goes, the longitudinal mode and the mass; the symmetry-breaking map as a channel; the vacuum as a stable record. -->
-
 #### The Boundary and the Register
 
 <a href="articles_physics_simplified/the-data-boundary_simplified.html">The Data Boundary: Two Claims, Sixteen Measured Strengths, and a Deletion Test (simplified)</a>
@@ -4431,7 +4249,6 @@ field space adds and loses nothing, and where the three Goldstones went. -->
 
 <a href="articles_physics_simplified/the-algebras-of-the-two-sectors-the-strong-group-on-three-dimensions-weak-isospin-on-two-the-photon-on-one_simplified.html">The Algebras of the Two Sectors: The Strong Group on Three Dimensions, Weak Isospin on Two, the Photon on One (simplified)</a>
 <!-- which algebra and which module each sector is built in once the chain has run, the strong group in $\mathrm{End}(\mathbb C^3)$ and the weak factor on the doublet lines, the address each residual algebra has in $\mathrm{End}_{\mathbb C}(\mathbb B)$, and what the reduction loses, so that the two sector sections open with the algebra they need already named. -->
-
 #### Discrete Symmetries and the Real Structure
 
 <!-- the operations that are not continuous: charge conjugation as a real structure on the spinor module,
@@ -4450,7 +4267,6 @@ field space adds and loses nothing, and where the three Goldstones went. -->
 
 <a href="articles_physics_simplified/the-jordan-wigner-transformation-in-biquaternionic-form_simplified.html">The Jordan–Wigner Transformation in Biquaternionic Form (simplified)</a>
 <!-- the one-site case; the many-site map; the map as an algebra isomorphism and its grading; consequences for the chain. -->
-
 ### The Density and the Action from the Force
 
 <!-- the density block: the free parts, the strong and electroweak pieces, the scalar and Yukawa
@@ -4463,7 +4279,6 @@ field space adds and loses nothing, and where the three Goldstones went. -->
 
 <a href="articles_physics_simplified/the-mass-matrix-of-the-fifteen-connections_simplified.html">The Mass Matrix of the Fifteen Connections: A Nine-Dimensional Kernel and Six Leptoquarks at $32v^{2}$ (simplified)</a>
 <!-- the fifteen sorted by the quantum numbers of the vacuum into nine the vacuum does not move and six leptoquark, $9+6=15$, a split that is exact because every vacuum is a singlet of definite charge; the spatial block zero, a stabiliser statement; the $B-L$ row zero for the second reason, the vacuum being its own direction, so the kernel is the nine of $\mathfrak{u}(3)$; the leptoquark block $32v_C^2$ six times, $2\cdot4^2$ with $4=1-(-3)$; $\operatorname{ad}(iD)=0^9\oplus(-4i)^3\oplus(+4i)^3$; why the weak directions have no row, $W$, $Z$, $Z_R$ and the photon arriving at $M_{\mathrm{VR}}$ with the doublet index; what the article does not do; eight checks. -->
-
 #### The Free Parts
 
 <a href="articles_physics_simplified/the-four-field-strengths-one-kinetic-piece-per-gauge-field_simplified.html">The Four Field Strengths: One Kinetic Piece per Gauge Field (simplified)</a>
@@ -4523,7 +4338,6 @@ the electron's $-0.038$ as a near-zero and not a zero. -->
 
 <a href="articles_physics_simplified/the-connection-below-the-restructuring_simplified.html">The Connection Below the Restructuring: Three Pieces, Three Couplings, and One Relation from Orthogonality (simplified)</a>
 <!-- the frame's one covariant derivative rewritten after each step, the fifteen, the three and the three separating into the pieces the residual groups keep, with every coupling left symbolic and no value printed; the one exact relation $1/g_{\mathrm Y}^2=1/g_R^2+1/(2g_{B-L})^2$, whose factor of two is the $\tfrac12$ of $Y=T_{3R}+\tfrac12(B-L)$ read through the orthogonality of the fields; the coupling count $1\to4\to3\to2$ and the single step at $M_{\mathrm{VR}}$; and what each piece multiplies stated, so that the strong and electroweak sections inherit their notation instead of inventing it. -->
-
 #### The Scalar Sector
 
 <a href="articles_physics_simplified/the-hvv-pieces-two-mass-term-normalisations-two-couplings-and-the-photon-that-does-not-appear_simplified.html">The $hVV$ Pieces: Two Mass-Term Normalisations, Two Couplings, and the Photon That Does Not Appear (simplified)</a>
@@ -4557,12 +4371,10 @@ each writing shows and hides; the invariant content; what is not a rewriting; an
 
 <a href="articles_physics_simplified/the-lagrangian-and-the-central-scalar-field_simplified.html">The Lagrangian and the Central Scalar Field (simplified)</a>
 <!-- The real central scalar field is the extremum of $S[\xi]=\int d^4r[-\frac12\sum_{\imath}\frac{\partial\xi}{\partial R_{\imath}}\frac{\partial\xi}{\partial R_{\imath}}-\frac12 4\pi^{2}\nu_m^{2}\xi^{2}+g\rho\xi]$, whose Euler–Lagrange equation is the parent's $(\Box_\Phi-4\pi^{2}\nu_m^{2})\xi=-g\rho$; the action is the standard real scalar action, and the corpus's contribution is the identification of $\Box_\Phi$ with the norm of the gradient, the componentwise reading of the central operator, and the statement of the boundary. -->
-
 ### The Field Equation
 
 <a href="articles_physics_simplified/the-field-equations-of-the-standard-model-yang-mills-dirac-and-klein-gordon-on-its-own-fields_simplified.html">The Field Equations of the Standard Model: Yang–Mills, Dirac and Klein–Gordon on Its Own Fields (simplified)</a>
 <!-- the section-level statement: the Standard Model adds no new equation. Twelve connections obey the Yang–Mills equation with the fermion and scalar currents; twelve fermions obey the Dirac equation with the Yukawa mass matrix; one Higgs doublet obeys the Klein–Gordon equation with the potential. The strong and electroweak articles below are the instances, not new equations. -->
-
 ### The Solutions
 
 <!-- the equations above solved. The section-level article states the equations; the two subsections
@@ -4585,7 +4397,6 @@ each writing shows and hides; the invariant content; what is not a rewriting; an
 
 <a href="articles_physics_simplified/the-axion-and-the-peccei-quinn-mechanism-in-biquaternionic-form_simplified.html">The Axion and the Peccei–Quinn Mechanism in Biquaternionic Form (simplified)</a>
 <!-- the strong CP problem and the theta parameter; the Peccei–Quinn symmetry as the central phase; the axion potential and its mass; the anomalous coupling and the shift symmetry. -->
-
 #### The Electroweak Force: The Solutions
 
 <!-- five, in three blocks: two at spin one — the $W$, $Z$ and $W_R$, and the Stueckelberg field; one at
@@ -4610,7 +4421,6 @@ each writing shows and hides; the invariant content; what is not a rewriting; an
 
 <a href="articles_physics_simplified/goldstones-theorem-in-biquaternionic-form_simplified.html">Goldstone's Theorem in Biquaternionic Form (simplified)</a>
 <!-- the symmetry and its spontaneous breaking; the potential, the vacuum manifold and the order parameter; the Goldstone mode and the mass matrix; the Goldstone current and the decay constant; the theorem and its proof; counting the Goldstone bosons and the coset; the effective Lagrangian and the soft limit. -->
-
 ### The Applications
 
 <!-- what the solutions are for: the bound-state spectra, the external-field solutions and the
@@ -4625,7 +4435,6 @@ each writing shows and hides; the invariant content; what is not a rewriting; an
 
 <a href="articles_physics_simplified/the-weak-force-in-biquaternionic-form_simplified.html">The Weak Force in Biquaternionic Form (simplified)</a>
 <!-- The $V-A$ vertex is a single basis operator in the algebra — $\Gamma_{\imath}(g_V-g_A\xi)$, whose right multiplier is a sum — and its square is $\varepsilon_{\imath}(g_V^2-g_A^2)I_4$, so the vertex is nilpotent exactly when $|g_A|=|g_V|$, which is where maximal parity violation sits, while the neutral current at the measured mixing angle is far from null. -->
-
 ### The Promotion
 
 #### The Bracket
@@ -4706,7 +4515,6 @@ each writing shows and hides; the invariant content; what is not a rewriting; an
 
 <a href="articles_physics_simplified/the-quantum-apparatus-of-the-electroweak-particular-cases-five-propagators-four-ghost-pairs-and-one-parameter_simplified.html">The Quantum Apparatus of the Electroweak Particular Cases: Five Propagators, Four Ghost Pairs and One Parameter (simplified)</a>
 <!-- the loop apparatus of a broken phase, counted once: **five propagator types** (massive vector, photon, Goldstone, ghost, physical scalar), **four ghost pairs**, four gauge parameters or one common $\zeta$, and the Goldstone equivalence theorem. The fixing and the $R_\xi$ conditions are [*Fixing the Representative*](articles_physics/fixing-the-representative-in-the-electroweak-theory-r-xi-conditions-ghosts-and-the-goldstone-equivalence-theorem.html)'s; this section is the inventory, not a second derivation. -->
-
 #### The Process and Flavour Applications
 
 <!-- the remaining applications: the parton model and jets at spin one; the chiral condensate, the neutron, hadron structure and the proton at spin one half; and the flavour observables — the seesaw, the electric dipole moment, the CKM matrix, the PMNS matrix and meson mixing. **The running, the anomalies, the effective potential and custodial symmetry now stand at their own rungs**: *The One-Loop Coefficient*, *The Gauge Promotion, the Anomaly and the Axioms*, and *The Effective Theory*. -->
@@ -4748,7 +4556,6 @@ each writing shows and hides; the invariant content; what is not a rewriting; an
 
 <a href="articles_physics_simplified/meson-mixing-rare-decays-and-the-unitarity-triangle-as-a-closure-test_simplified.html">Meson Mixing, Rare Decays and the Unitarity Triangle as a Closure Test (simplified)</a>
 <!-- Five quantities measured by five different kinds of physics — a ratio of tree-level semileptonic rates $R_b$, a ratio of loop-induced oscillation frequencies $R_t$, and the three angles $\alpha,\beta,\gamma$ measured in decays — satisfy the unitarity relations of a $3\times3$ matrix to the accuracy of their inputs, and that closure is the corpus's one genuine consistency test; but $\varepsilon'/\varepsilon$, measured at $1.66\times10^{-3}$ against a lattice $1.4\times10^{-4}$, is the number that does not close. -->
-
 ### The Regulator and the Subtraction
 
 #### The Subtraction
@@ -4767,14 +4574,12 @@ each writing shows and hides; the invariant content; what is not a rewriting; an
 
 <a href="articles_physics_simplified/asymptotic-freedom-and-the-running-of-the-strong-coupling_simplified.html">Asymptotic Freedom and the Running of the Strong Coupling: One Coefficient, One Line, One Scale (simplified)</a>
 <!-- The strong coupling is not a constant, and its dependence on scale has a sign that makes the theory calculable: one coefficient $b_0=\frac{11}{3}C_A-\frac{4}{3}T_RN_f=11-\frac23N_f$ decides everything, the running is a straight line in $1/\alpha_s$ against $\ln\mu$ with slope $b_0/2\pi$, and the coupling is traded for a scale $\Lambda$. -->
-
 ### What the Coefficient Is For
 <a href="articles_physics_simplified/the-coefficient-at-work-the-strong-running-the-landau-pole-and-the-content-meter_simplified.html">The Coefficient at Work: The Strong Running, the Landau Pole and the Content Meter (simplified)</a>
 <!-- the coefficient's use rather than its value: one line in $1/\alpha$ turns a measurement into every scale; the sign decides asymptotic freedom versus a Landau pole; the value counts the light content. The strong coefficient is $b_0=11-\tfrac23N_f$, positive for $N_f\le16$ and $7$ at six flavours. **The coefficient is data, not a prediction**: the framework supplies the group factors, the sign rule and the count; the measurement supplies the value. -->
 
 <a href="articles_physics_simplified/the-landau-pole-triviality-and-vacuum-stability_simplified.html">The Landau Pole, Triviality and Vacuum Stability (simplified)</a>
 <!-- Three questions about the Standard Model's validity at high energy — whether it is defined at arbitrarily high energy, whether a fundamental scalar can be both weakly coupled and UV-complete, and what is the fate of the vacuum — have one common source, the running of the hypercharge coupling $g_{\mathrm Y}$ and of the Higgs quartic $\varpi_{\mathrm{cpl}}$, and one common calculation, whose three answers are a scale, a bound and a lifetime: $M_{\text{pole}}=5.882\times10^{21}$, $m_H\le4.705\times10^{-18}$, and $\tau_{\text{vac}}=10^{649}\,t_{U}$ (with $t_U$ the age of the universe). -->
-
 ### The Effective Theory
 
 #### The Effective Action
@@ -4791,7 +4596,6 @@ each writing shows and hides; the invariant content; what is not a rewriting; an
 
 <a href="articles_physics_simplified/the-effective-potential-and-the-coleman-weinberg-mechanism-in-biquaternionic-form_simplified.html">The Effective Potential and the Coleman–Weinberg Mechanism in Biquaternionic Form (simplified)</a>
 <!-- the invariant potential and its symmetry; the effective action, the constant field and the effective potential; the one-loop correction; the Coleman–Weinberg mechanism; renormalization-scale dependence. -->
-
 #### The Boundary of the List
 
 <a href="articles_physics_simplified/the-loop-induced-pieces-the-tree-level-census-omits_simplified.html">The Loop-Induced Pieces the Tree-Level Census Omits: $h\gamma\gamma$, $hgg$, $hZ\gamma$ (simplified)</a>
@@ -4805,7 +4609,6 @@ angle, the Majorana mass, and gravity. Absent as pieces, and in one case present
 
 <a href="articles_physics_simplified/three-gaps-in-the-standard-model_simplified.html">Three Gaps in the Standard Model: Dark Matter, Baryogenesis and the Sphaleron (simplified)</a>
 <!-- Two of the Standard Model's failures are exact and quantitative and a third is neither: dark matter is a missing *object* (nothing in the spectrum can be it), baryogenesis is a missing *mechanism* (every ingredient is present but each in the wrong amount, and $B-L$ is conserved exactly), and the sphaleron is the calculation that connects them — $B$ really is violated, at a rate that is zero today. -->
-
 #### The Matching and the Decoupling
 
 <a href="articles_physics_simplified/the-threshold-scales_simplified.html">The Threshold Scales: One Restructuring, the Bound from $K_L\to\mu e$, and Four Routes to a Value (simplified)</a>
@@ -4813,7 +4616,6 @@ angle, the Majorana mass, and gravity. Absent as pieces, and in one case present
 
 <a href="articles_physics_simplified/the-heavy-sector-below-its-threshold-decoupling-matching-and-the-one-loop_simplified.html">The Heavy Sector Below Its Threshold: Decoupling, Matching, and the One Loop (simplified)</a>
 <!-- breaking exact and non-perturbative, decoupling truncated in powers of $E/M$, matching computed to finite loop order; which of the three is an approximation and which is not; the single restructuring at $M_{\mathrm{VR}}$ with one measured weak scale below it; and the failure of the minimal content to run correctly, reported here and computed in *The One Coupling That Returns the Standard Model*. -->
-
 ### The Gauge Promotion, the Anomaly and the Axioms
 
 #### The Nielsen Identity
@@ -4832,19 +4634,16 @@ angle, the Majorana mass, and gravity. Absent as pieces, and in one case present
 
 <a href="articles_physics_simplified/the-fujikawa-method-and-the-path-integral-anomaly-in-biquaternionic-form_simplified.html">The Fujikawa Method and the Path-Integral Anomaly in Biquaternionic Form (simplified)</a>
 <!-- the measure and the chiral rotation; the Jacobian and the heat-kernel regulator; the regulator and the symmetry it preserves; comparison with the diagrammatic derivation; the coefficient, the density and the framework; the integrated form and the index. -->
-
 ### From the Element to the Fluid Equations
 
 #### The Strong Force: The Fluid
 
 <a href="articles_physics_simplified/the-su3-block-fluid-of-the-chiral-condensate-three-densities-eight-vorticities-and-six-constraints_simplified.html">The $\mathrm{SU}(3)$ Block Fluid of the Chiral Condensate: Three Densities, Eight Vorticities and Six Constraints (simplified)</a>
 <!-- the block restriction of the primordial fluid: $4=\mathbf1\oplus\mathbf3$, three density labels from $\Xi_{3}$, a $\mathrm{U}(3)$ frame, eight vorticities, and the six constraints the frozen off-block costs. The chiral condensate is the block's trace; the equation of state is the restricted potential. -->
-
 #### The Electroweak Force: The Fluid
 
 <a href="articles_physics_simplified/the-electroweak-fluid-of-the-scalar-doublet-one-modulus-three-goldstone-directions-and-four-vorticities_simplified.html">The Electroweak Fluid of the Scalar Doublet: One Modulus, Three Goldstone Directions and Four Vorticities (simplified)</a>
 <!-- the doublet's exact polar chart: $4=1+3$, one modulus and three Goldstone directions; the four connections are the vorticities; the flow is the phase and is pure gauge, so the physical fluid is one density with no independent velocity. -->
-
 ### From the Fluid Equations to the Thermodynamic Equations
 
 #### The Strong Force: The Thermodynamics
@@ -4909,7 +4708,6 @@ projected leaves a smaller exact display, and neither move owes an error bar. --
 
 <a href="articles_physics_simplified/the-electromagnetic-projection-nineteen-parameters-to-ten-and-why-no-coupling-limit-reaches-the-photon_simplified.html">The Electromagnetic Projection: Nineteen Parameters to Ten, and Why No Coupling Limit Reaches the Photon (simplified)</a>
 <!-- Electromagnetism is a particular case of the display, and it is reached by a move that de-gauging cannot make — a projection of the gauge group onto its unbroken abelian factor followed by a decoupling of every carrier that is not the photon — because the electric charge is bounded above by the couplings: -->
-
 #### The Strong Force: The Action
 
 <!-- five: the QCD Lagrangian at spin one, which is the transcribed standard input the whole sector rests
@@ -4931,7 +4729,6 @@ projected leaves a smaller exact display, and neither move owes an error bar. --
 
 <a href="articles_physics_simplified/the-lagrangian-and-the-axion_simplified.html">The Lagrangian and the Axion (simplified)</a>
 <!-- kinetic term, periodic potential and the anomalous coupling $aF\tilde F/f_a$, which is a total derivative; the variation giving $\Box_\Phi a+V'(a)=g_s^2F\tilde F/(32\pi^2f_a)$; the shift consistent because the topological charge is an integer, so $\delta S=2\pi\varrho$ and the path integral is unchanged; the potential periodic by the same argument, hence a cosine and not a parabola, and generated by the instantons the coupling counts; the mass $m_a=\Lambda^2/f_a$ tied to the coupling $1/f_a$; the Peccei–Quinn current's divergence as the source of the equation; and the boundary, the periodic central field the algebra's and $f_a$, $\Lambda^4$ imported. -->
-
 #### The Electroweak Force: The Action
 
 <!-- five: four at spin one — the $W$ and $Z$ with their two curvatures, the weak force's charged current,
@@ -4954,7 +4751,6 @@ projected leaves a smaller exact display, and neither move owes an error bar. --
 
 <a href="articles_physics_simplified/the-lagrangian-and-the-higgs-field_simplified.html">The Lagrangian and the Higgs Field (simplified)</a>
 <!-- The scalar's potential is a function of one variable, $r=\sqrt{2\omicron_{\mathrm{hgs}}^{\dagger}\omicron_{\mathrm{hgs}}}$, so one number — the quartic coupling $\varpi_{\mathrm{cpl}}$ — fixes the mass as its curvature and both self-couplings as its third and fourth derivatives, and three measurements are therefore one parameter with no freedom left in their ratios. -->
-
 ### Approximations
 
 <!-- archived: the approximation articles of this section are moved to
@@ -5032,8 +4828,6 @@ projected leaves a smaller exact display, and neither move owes an error bar. --
 
 <a href="articles_physics_simplified/the-quantum-apparatus-of-a-non-quantum-scalar-the-greens-function-of-irrotational-dust_simplified.html">The Quantum Apparatus of a Non-Quantum Scalar: The Green's Function of Irrotational Dust (simplified)</a>
 <!-- none in the quantum sense: the Klein–Gordon operator is invertible and its classical Green's function is the apparatus-shaped object, while the non-quantum limit leaves a constrained eikonal flow whose content is irrotational dust. The word keeps a classical phase and an exact current; **there is no quantum phase, no Feynman propagator, no vacuum bubble and no loop.** -->
-
-
 #### The non-relativistic limit: v/c→0
 
 <a href="articles_physics_simplified/the-corner-the-parameters-cannot-price-z-alpha-squared-is-hydrogen-s_simplified.html">The Corner the Parameters Cannot Price: $(Z\alpha)^2$ Is Hydrogen's, and Hydrogen Is Not in the Density (simplified)</a>
@@ -5096,8 +4890,6 @@ projected leaves a smaller exact display, and neither move owes an error bar. --
 
 <a href="articles_physics_simplified/the-lagrangian-and-the-pauli-equation_simplified.html">The Lagrangian and the Pauli Equation (simplified)</a>
 <!-- the Dirac action in the rest frame to first order in $1/m$; the Schrödinger action plus $\frac{q}{m}\vec S\cdot\vec B$; $g=2$ as the ratio of two currents and not a parameter; the error term displayed; the three losses of the limit. **And Foldy–Wouthuysen is the odd part divided by the mass: the generator is $-iO/2m$ and the split is the algebra's parity grading, not a matrix arrangement.** -->
-
-
 #### The composite: ε_cls→0 then v→0
 
 <a href="articles_physics_simplified/the-term-nobody-adds-alpha-over-pi-times-z-alpha-squared-is-the-size-of-the-lamb-shift_simplified.html">The Term Nobody Adds: $\alpha/\pi\cdot(Z\alpha)^2=1.2\times10^{-7}$ Is the Size of the Lamb Shift (simplified)</a>
@@ -5115,7 +4907,6 @@ projected leaves a smaller exact display, and neither move owes an error bar. --
 
 <a href="articles_physics_simplified/the-schrodinger-equation-in-the-non-quantum-limit_simplified.html">The Schrödinger Equation in the Non-Quantum Limit (simplified)</a>
 <!-- the limit as a deletion from the polar action: one term $-\frac{h^{2}}{8\pi^{2}m}\lvert\vec\nabla_\Phi r\rvert^{2}$ and no other carrying a scale derivative, so the order count is the term count and no sensitivity argument is needed; the phase's variation unchanged by the deletion and the scale's variation gone with the term; the truncated action as that of an irrotational pressureless fluid, its two variations the continuity equation and the Hamilton–Jacobi equation, the deleted term being the only one that would give the fluid a pressure -->
-
 
 <a href="articles_physics_simplified/the-non-quantum-limit-of-the-action-principle-and-the-lagrangian_simplified.html">The Non-Quantum Limit of the Action Principle and the Lagrangian (simplified)</a>
 <!-- The Lagrangian and Hamiltonian formalism transcribes exactly into the biquaternion algebra — the kinetic energy is the biquaternion norm $\frac12 m\langle d\tilde q/dt'\rangle_{\natural}$, the phase-space coordinate is one biquaternion $\tilde Q_3=\tilde q+i\tilde p$, the action is central-valued so its phase is unambiguous, and the classical limit is the stationary-phase evaluation of an oscillatory sum, all without a commutator or an $\frac{1}{2\pi}$. -->
@@ -5174,8 +4965,6 @@ projected leaves a smaller exact display, and neither move owes an error bar. --
 
 <a href="articles_physics_simplified/the-foucault-pendulum-and-classical-holonomy-in-biquaternionic-form_simplified.html">The Foucault Pendulum and Classical Holonomy in Biquaternionic Form (simplified)</a>
 <!-- inertial and rotating frames; the pendulum in the rotating frame; the geometric meaning, geodesic turning and holonomy; the rotor and the double cover; the relation to other geometric phases. Spin 0 in origin by its carrier, but the content is a holonomy statement: the article continues the geometric-phase chain that runs through Hannay's angles. -->
-
-
 #### The short-wavelength limit: ε_ad→0
 
 <a href="articles_physics_simplified/z-alpha-is-two-things-at-once-curvature-and-velocity-equal-only-in-a-coulomb-problem_simplified.html">$Z\alpha$ Is Two Things at Once: Curvature and Velocity, Equal Only in a Coulomb Problem (simplified)</a>
@@ -5189,7 +4978,6 @@ projected leaves a smaller exact display, and neither move owes an error bar. --
 
 <a href="articles_physics_simplified/bohr-sommerfeld-survives-twice-the-two-actions-whose-expansion-terminates_simplified.html">Bohr–Sommerfeld Survives Twice: The Two Actions Whose Expansion Terminates (simplified)</a>
 <!-- The corner's quantisation condition is exact for the Coulomb problem and the harmonic oscillator and for nothing else, because those are the two actions whose expansion stops. It is not approximately right in general and exactly right in two cases; it is exact wherever the neglected term is absent, so the boundary of its exactness is a statement about the potential. -->
-
 #### The decoupling limit: p/Λ→0
 
 <a href="articles_physics_simplified/fifty-nine-and-one-what-the-cut-removes-and-what-it-cannot-bound_simplified.html">Fifty-Nine and One: What the Cut Removes and What It Cannot Bound (simplified)</a>
@@ -5200,7 +4988,6 @@ projected leaves a smaller exact display, and neither move owes an error bar. --
 
 <a href="articles_physics_simplified/fermi-s-constant-the-dimension-six-coefficient-that-became-a-parameter_simplified.html">Fermi's Constant: The Dimension-Six Coefficient That Became a Parameter (simplified)</a>
 <!-- $G_F=1.74\times10^{33}$ is a dimension-six coefficient, and $G_F=1/(\sqrt2\,v^{2})$ makes it a function of $v$ rather than an independent number. The tower's leading entry became, by the matching, the most accurately measured parameter of the weak sector; the cut's first casualty is a parameter of the display. -->
-
 #### The mean-field limit: 1/N→0
 
 <a href="articles_physics_simplified/entanglement-at-one-over-n-to-zero-what-the-fluid-keeps-and-the-field-loses_simplified.html">Entanglement at $1/N\to0$: What the Fluid Keeps and the Field Loses (simplified)</a>
@@ -5211,7 +4998,6 @@ projected leaves a smaller exact display, and neither move owes an error bar. --
 
 <a href="articles_physics_simplified/three-is-not-an-approximation-the-only-count-no-experiment-can-move_simplified.html">Three Is Not an Approximation: The Only Count No Experiment Can Move (simplified)</a>
 <!-- Changing $N_c$ changes the group and therefore the theory, not a parameter of it. The corner is a case of the content in disguise, and $1/N=0.333$ is the corpus's only expansion parameter fixed by definition: a coordinate no measurement can turn and no matching can renormalise, which is what makes its $33\%$ a warning and not an error bar. -->
-
 ## Biquaternion Universe Standard Model Force-Free
 
 <!-- the free layer of the series: the Standard Model's dimension-four display with every vertex deleted. The move
@@ -5237,12 +5023,10 @@ projected leaves a smaller exact display, and neither move owes an error bar. --
 
 <a href="articles_physics_simplified/origin-of-the-model-the-de-gauging_simplified.html">The De-Gauging of the Standard Model Display: The Ray, the Counts, and the Four Free Types (simplified)</a>
 <!-- The free layer is a case of the Standard Model density obtained by the row surgery of *Reducing the Complete Standard Model Density to Its Cases*: every vertex and every scalar self-coupling is deleted, the kinetic terms and the masses are kept, and the vector masses are kept as Proca masses. The move changes the parameter count from nineteen to ten. -->
-
 #### The SMEFT Order
 
 <a href="articles_physics_simplified/a-particular-case-of-the-smeft-lagrangian-dimension-four-the-coupling-blind-tower-and-why-the-truncation-comes-first_simplified.html">A Particular Case of the SMEFT Lagrangian: Dimension Four, the Coupling-Blind Tower, and Why the Truncation Comes First (simplified)</a>
 <!-- where the display sits in the SMEFT series: the four conditions of the census and the dimension cut that ends the enumeration at $\mathcal L^{(4)}$, so that the truncation is a condition and not a choice; the one operator at dimension five and the fifty-nine at dimension six, with no last row; and the two opposite misreadings the article closes, that the display is the Standard Model tout court and that the free layer is a limit of the tower rather than the tower's leading term. -->
-
 ### Fields, Representations and Admissible Terms
 
 <!-- **The slot fixes the roster without re-deriving it.** De-gauging changes parameter values and not field
@@ -5258,12 +5042,10 @@ projected leaves a smaller exact display, and neither move owes an error bar. --
 
 <a href="articles_physics_simplified/the-fields-and-admissible-terms-of-the-free-layer_simplified.html">The Fields and Admissible Terms of the Free Layer: The Four Carrier Types and the Four Spin Blocks (simplified)</a>
 <!-- the free layer's roster and term list: the four carrier types (massless vectors, massive vectors, Dirac fermions, real scalar) and the four spin blocks; the 49 rows and the 29 that survive; the admissible terms, which are exactly the kinetic and mass terms, and the absent terms, each with the parameter or block that removes it; the ten parameters, the two vector masses as Proca masses and the gauge labels as bookkeeping; and the ledger $49\to29$ rows, $53\to0$ vertices, $20\to10$ folded rows, $5\to4$ blocks and $19\to10$ parameters. -->
-
 #### The Group and the Frame
 
 <a href="articles_physics_simplified/the-symmetry-group-su1-of-the-force-free-case_simplified.html">The Symmetry Group SU(1) of the Force-Free Case (simplified)</a>
 <!-- the group the category carries, answered before the term list as the Primordial Model's group is: $\mathrm{SU}(1)$ with no generator, the bottom rung of the nested ladder $\mathrm{SU}(1)\subset\mathrm{SU}(2)\subset\mathrm{SU}(3)\subset\mathrm{SU}(4)$ with $\dim\mathfrak{su}(n)=n^2-1$; the rung separated from the arena, since the norm's unit group $\mathrm{U}(1)\cdot\mathrm{SL}(2,\mathbb{C})$ is the same in every category and so indexes none of them; and what the trivial rung still asserts, the free layer gauging no generator because its coupling is zero at every vertex. -->
-
 #### Discrete Symmetries and the Real Structure
 
 <!-- the operations that are not continuous: charge conjugation as a real structure on the spinor module,
@@ -5297,7 +5079,6 @@ projected leaves a smaller exact display, and neither move owes an error bar. --
 
 <a href="articles_physics_simplified/the-fourier-transform-and-the-proca-equation-in-biquaternionic-polar-variables_simplified.html">The Fourier Transform and the Proca Equation in Biquaternionic Polar Variables (simplified)</a>
 <!-- the same symbol read in the chart: the four-wave number; the kernel's three-dimensionality on the shell; and the count three in the polar letters. -->
-
 ### The Field Equation
 
 <!-- **The slot puts the four equations side by side and says what the comparison gives.** One gradient, one
@@ -5322,7 +5103,6 @@ projected leaves a smaller exact display, and neither move owes an error bar. --
 
 <a href="articles_physics_simplified/the-petiau-system-and-the-quantisation-of-mass-in-biquaternionic-form_simplified.html">The Petiau System and the Quantisation of Mass in Biquaternionic Form (simplified)</a>
 <!-- the mass term as a field and the Petiau closure: the mass as a coefficient of the algebra; the double-periodic waves interpolating between de Broglie waves and solitons; the Hamiltonian and the fourth power; and the fine-structure value read inside an empirical leptonic formula. -->
-
 ### The Solutions
 
 <!-- the four free equations are solved in the article above — Proca, Maxwell, Dirac and Klein–Gordon,
@@ -5348,7 +5128,6 @@ projected leaves a smaller exact display, and neither move owes an error bar. --
 
 <a href="articles_physics_simplified/the-force-free-trajectory-the-guidance-equation-with-no-connection_simplified.html">The Force on a Trajectory in the Free Layer: The Guidance Equation With No Connection (simplified)</a>
 <!-- the free trajectory as the integral curve of the polar velocity: the polar form of the scalar, Dirac and vector equations; the three velocities $A_\mu/\varrho$, $ic\,U^{-2}$ and $\partial_\mu S/m$; the absence of the connection, which is the absence of the force; the trivial spin transport and the absent precession; and the non-relativistic, massless and static limits. -->
-
 ### The Promotion
 
 #### The Bracket
@@ -5377,12 +5156,10 @@ projected leaves a smaller exact display, and neither move owes an error bar. --
 
 <a href="articles_physics_simplified/the-path-integral-and-the-proca-equation-in-biquaternionic-polar-variables_simplified.html">The Path Integral and the Proca Equation in Biquaternionic Polar Variables (simplified)</a>
 <!-- the chart's reading of the same integral: the two saddles; the rapidity's convergence; the missing continuity equation and what it would have carried. -->
-
 #### The Field Operator and the Fock Space
 
 <a href="articles_physics_simplified/the-free-fields-second-quantisation-the-field-operator-and-the-fock-space_simplified.html">The Free Field's Second Quantisation: The Field Operator and the Fock Space (simplified)</a>
 <!-- the free field as an operator: the smeared field, the canonical algebra, the Fock representation, the vacuum, the normal-ordered Hamiltonian and charge, and the statistics; the field is a distribution, not a function, and the Fock space is the algebra's irreducible representation. -->
-
 ### The Chain
 
 <!-- **The slot builds the generating functional and inverts it.** With a source, the free functional is the
@@ -5395,7 +5172,6 @@ projected leaves a smaller exact display, and neither move owes an error bar. --
 
 <a href="articles_physics_simplified/the-chain-of-the-free-layer-the-gaussian-functional-and-the-four-propagators_simplified.html">The Chain of the Free Layer: The Gaussian Functional and the Four Propagators (simplified)</a>
 <!-- the free chain: the Gaussian generating functional with a source; the four inverses, Klein–Gordon, Dirac, Maxwell and Proca; the correlators as the Gaussian moments and Wick's theorem; and the absence of the vertex, which stops the chain at the propagator. -->
-
 ### The Diagram and the Cross Section
 
 <!-- **The slot is the scattering statement of a layer that cannot scatter.** The $S$-matrix is the identity,
@@ -5408,7 +5184,6 @@ projected leaves a smaller exact display, and neither move owes an error bar. --
 
 <a href="articles_physics_simplified/the-empty-diagram-the-free-s-matrix-and-why-there-is-no-cross-section_simplified.html">The Empty Diagram: The Free S-Matrix and Why There Is No Cross Section (simplified)</a>
 <!-- the free S-matrix and the empty diagram: the S-matrix is the identity, the scattering amplitude is zero, the cross section is zero for a process with external particles and undefined for the case as a whole, and the decay rate is zero; the LSZ reduction gives the identity as the residue; the optical theorem is satisfied trivially; the diagram set is empty because there is no vertex; and the four leaves have the identity S-matrix with their own propagators. -->
-
 ### The Regulator and the Subtraction
 
 <!-- **The slot states the layer's one divergence.** No loop exists, so the only ultraviolet object is the
@@ -5421,7 +5196,6 @@ projected leaves a smaller exact display, and neither move owes an error bar. --
 
 <a href="articles_physics_simplified/the-free-regulator-the-vacuum-energy-and-the-casimir-difference_simplified.html">The Free Regulator: The Vacuum Energy and the Casimir Difference (simplified)</a>
 <!-- the free layer's one divergence: the zero-point sum is quartically divergent; the cutoff, dimensional and Pauli–Villars regulators agree on the divergent part and differ on the finite part; normal ordering subtracts the divergence as a choice of the zero of energy; the Casimir difference is finite, negative and measurable, with the $-1/d^3$ energy and the $-1/d^4$ force; and the absolute value matters only for gravity, which the flat free layer does not couple to. -->
-
 ### The One-Loop Coefficient
 
 <!-- **The slot evaluates the coefficient and finds it structural.** The formula
@@ -5434,7 +5208,6 @@ projected leaves a smaller exact display, and neither move owes an error bar. --
 
 <a href="articles_physics_simplified/the-zero-coefficient-why-the-free-layer-has-no-beta-function_simplified.html">The Zero Coefficient: Why the Free Layer Has No Beta Function (simplified)</a>
 <!-- the free layer's one-loop coefficient: the formula $b_0=-(11/3)C_A+(2/3)\sum T_F+(1/3)\sum T_S$ has three contributions, gauge, fermion and scalar, and each needs a vertex; the free layer has no vertex, so each contribution is zero and $b_0=0$; the zero is structural, not a cancellation; the beta function, the counterterm and the anomalous dimension are all zero; and the case's couplings do not run. -->
-
 ### What the Coefficient Is For
 
 <!-- **The slot turns the zero into a statement about measurement.** A coupling that does not run still has to
@@ -5447,7 +5220,6 @@ projected leaves a smaller exact display, and neither move owes an error bar. --
 
 <a href="articles_physics_simplified/no-running-what-the-free-layer-cannot-measure_simplified.html">No Running: What the Free Layer Cannot Measure (simplified)</a>
 <!-- the free layer's observable face of the zero coefficient: the running coupling is undefined because there is no coupling, not constant; the beta function is zero; the four observables that would measure the running (the $R$ ratio, the jet rate, the scaling violations and the $\alpha_s$ extraction) all need a vertex and are outside; the masses do not run either, because the anomalous dimension is zero; and the display's asymptotic freedom, Landau pole and dimensional transmutation have no counterpart. -->
-
 ### The Effective Theory
 
 <!-- **The slot places the free layer inside an expansion.** $\mathcal L_{\mathrm{free}}$ is the
@@ -5461,7 +5233,6 @@ projected leaves a smaller exact display, and neither move owes an error bar. --
 
 <a href="articles_physics_simplified/the-free-effective-theory-the-leading-term-and-the-interaction-sized-error_simplified.html">The Free Effective Theory: The Leading Term and the Interaction-Sized Error (simplified)</a>
 <!-- the free layer as the dimension-four leading term of the effective expansion: $\mathcal L_{\mathrm{eff}}=\mathcal L_{\mathrm{free}}+\sum_{n>4}c_n\mathcal O_n/M^{n-4}$; the matching at the heavy scale; the power counting of the tower; the two kinds of error, truncation and deletion, and why the free layer's is the second; the decoupling of the heavy fields; and the free layer's place as the SMEFT's dimension-four term. -->
-
 ### The Gauge Promotion, the Anomaly and the Axioms
 
 <!-- **The slot states the symmetry that survives and the one that does not.** The massless sector keeps its
@@ -5474,7 +5245,6 @@ projected leaves a smaller exact display, and neither move owes an error bar. --
 
 <a href="articles_physics_simplified/the-free-gauge-structure-invariance-without-a-vertex_simplified.html">The Gauge Structure of the Free Layer: Invariance Without a Vertex (simplified)</a>
 <!-- the free layer's symmetry content: the massless sector keeps the gauge invariance and has no vertex to produce, so the invariance is present and unused; the massive sector loses the invariance to the Proca mass, and the longitudinal polarisation is the mass's direction; the Stueckelberg form rewrites the massive vector as a gauge theory with an extra scalar; the BRST is trivial; and the anomaly is zero because the triangle diagram needs a vertex. -->
-
 ### From the Element to the Fluid Equations
 
 <!-- **The slot reads the field as a fluid, and the reading is exact.** Three charts, one per carrier: the
@@ -5487,12 +5257,10 @@ projected leaves a smaller exact display, and neither move owes an error bar. --
 
 <a href="articles_physics_simplified/the-free-fluids-three-charts-and-no-source_simplified.html">The Free Fluids: Three Carrier Charts and No Source (simplified)</a>
 <!-- three free charts, one per carrier: the spin-1 direction, the spin-1/2 frame and the spin-0 momentum; no source, so the three fluids are independent and not a multi-fluid; the free chart is the exact kinetic chart. -->
-
 #### The Vector Chart
 
 <a href="articles_physics_simplified/the-free-fluids-vector-chart-vorticity-stress-and-the-absent-source_simplified.html">The Free Fluid's Vector Chart: Vorticity, Stress and the Absent Source (simplified)</a>
 <!-- the Proca field as a fluid: the density–velocity decomposition, the vorticity as the field strength, the Clebsch representation, the stress decomposition, the free Euler and vorticity equations, and the no-source theorem; the massless limit fails at the null field, and the source is zero because the charge is zero. -->
-
 ### From the Fluid Equations to the Thermodynamic Equations
 
 <!-- **The slot makes the fluid a substance.** The partition function factorises over the modes, $\ln
@@ -5505,17 +5273,14 @@ projected leaves a smaller exact display, and neither move owes an error bar. --
 
 <a href="articles_physics_simplified/the-free-gases-three-statistics-and-one-temperature_simplified.html">The Free Gases: Three Statistics and One Temperature (simplified)</a>
 <!-- the free layer's thermodynamic face: the partition function $\ln Z=\mp\sum_k\ln(1\mp e^{-\beta\omega_k})$ factorises over the modes; the three statistics are Bose–Einstein, Fermi–Dirac and Maxwell–Boltzmann; the one temperature is the statement that the free Hamiltonian is a sum and the thermal state is one exponential; the KMS condition defines the state; and the equation of state and the entropy are exact, with no collision term. -->
-
 #### The Thermal Field
 
 <a href="articles_physics_simplified/the-free-thermal-field-the-matsubara-modes-and-the-thermal-propagator_simplified.html">The Free Thermal Field: The Matsubara Modes and the Thermal Propagator (simplified)</a>
 <!-- the imaginary-time computation of the free gas: the compact time, the Matsubara modes, the thermal propagator, the free energy, the KMS periodicity and the continuation; the free layer's thermal state computed mode by mode, with no self-energy. -->
-
 #### The Entropy Current
 
 <a href="articles_physics_simplified/the-free-entropy-current-local-thermal-equilibrium-without-collisions_simplified.html">The Free Entropy Current: Local Thermal Equilibrium Without Collisions (simplified)</a>
 <!-- the entropy current as the density times the velocity; its conservation from the continuity and Euler equations; the zero collision term and the zero H-theorem production; the local thermal state and the local KMS condition; and the absence of viscosity and heat conduction. -->
-
 ### The Informational Sector: Multi-Qubit Composition, Entanglement and Entropy
 
 <!-- **The instance with no counterpart.** De-gauging takes the couplings to zero along the ray that holds the
@@ -5532,7 +5297,6 @@ projected leaves a smaller exact display, and neither move owes an error bar. --
 
 <a href="articles_physics_simplified/the-informational-sector-in-the-force-free-layer-one-carrier-no-charge-and-the-cut_simplified.html">The Informational Sector in the Force-Free Layer: One Carrier, No Charge, and the Cut (simplified)</a>
 <!-- With the vertex deleted there is no second carrier to be entangled with, so what this slot holds is not a composition but a cut: the free carrier's vacuum is entangled across every division, and the only content of the area law available is that the entropy counts the bonds and not the sites. -->
-
 ### Neighbouring Objects, Deformations and Branches Not Taken
 
 <!-- **The shelf holds the statements the layer inherits and does not own.** Four are the free kinematics the
@@ -5608,7 +5372,6 @@ projected leaves a smaller exact display, and neither move owes an error bar. --
 
 <a href="articles_physics_simplified/the-free-components-maxwell-proca-dirac-and-klein-gordon_simplified.html">The Free Components: Maxwell, Proca, Dirac and Klein–Gordon (simplified)</a>
 <!-- the four leaves of the free layer: Maxwell (massless vector, one row, no parameter), Proca (massive vector, two rows, one parameter), Dirac (fermion, two rows, one parameter) and Klein–Gordon (scalar, two rows, one parameter); each leaf's density, equation, propagator and ledger; the case tree display → free layer → leaf; and the check that the four leaves' rows and parameters are the free ledger restricted to the leaf. **And Parra's four readings are one orbit of $D=\Gamma_{1,3}/\Gamma^0_{1,3}$, the Klein four of the conjugations, and two of the three maps between them are anti-linear — so a component list must mix them.** -->
-
 ### Approximations
 
 <!-- archived: the approximation articles of this section are moved to
@@ -5639,7 +5402,6 @@ projected leaves a smaller exact display, and neither move owes an error bar. --
 
 <a href="articles_physics_simplified/the-collapse-of-the-fock-space-one-history-in-place-of-a-superposition_simplified.html">The Collapse of the Fock Space: One History in Place of a Superposition (simplified)</a>
 <!-- the promotion: the mode amplitudes become $c$-numbers and the number operator's commutator goes to zero: the antisymmetric part of the two-point function, which is the transition amplitude, vanishes with it, and what survives is the symmetric part, a Green's function of the classical equation — which is why the free propagator can be read on both sides of the corner and the cross section cannot. -->
-
 #### The non-relativistic corner: v/c→0
 
 <a href="articles_physics_simplified/foldy-wouthuysen-without-a-field-the-four-terms-that-survive-and-the-three-that-do-not_simplified.html">Foldy–Wouthuysen Without a Field: The Four Terms That Survive and the Three That Do Not (simplified)</a>
@@ -5656,7 +5418,6 @@ projected leaves a smaller exact display, and neither move owes an error bar. --
 
 <a href="articles_physics_simplified/the-nine-masses-and-the-one-ratio-which-carrier-obeys-the-corner_simplified.html">The Nine Masses and the One Ratio: Which Carrier Obeys the Corner (simplified)</a>
 <!-- the applications: at a fixed kinetic energy $v/c\propto 1/\sqrt m$, so $3.2676\times10^{-29}$ gives $2.0\times10^{-3}$ for the electron and $3.4\times10^{-6}$ for the top, a factor $582$: the corner's availability is a property of the process and not of the carrier, and the free layer is the only place this can be said without a binding energy setting $v$. -->
-
 #### The short-wavelength corner: ε_ad→0
 
 <a href="articles_physics_simplified/nine-carriers-without-a-wavelength-why-the-corner-cannot-be-stated-for-the-photon-and-the-gluons_simplified.html">Nine Carriers Without a Wavelength: Why the Corner Cannot Be Stated for the Photon and the Gluons (simplified)</a>
@@ -5670,7 +5431,6 @@ projected leaves a smaller exact display, and neither move owes an error bar. --
 
 <a href="articles_physics_simplified/interference-without-a-force-what-the-corner-deletes-and-what-survives-it_simplified.html">Interference Without a Force: What the Corner Deletes and What Survives It (simplified)</a>
 <!-- neighbouring objects: two paths in the layer are two straight lines and the corner deletes the term between them; what survives is the intensity transport, and the fringe spacing $\lambda L/d$ is $\varepsilon_{\mathrm{ad}}$ measured in the apparatus, so the corner is exact precisely when the fringes are unresolved — which locates its edge in the detector and not in the density. -->
-
 #### The mean-field corner: 1/N→0
 
 <a href="articles_physics_simplified/the-constraint-that-cannot-be-imposed-g-squared-n-fixed-at-g-equals-zero_simplified.html">The Constraint That Cannot Be Imposed: $g^2N$ Fixed at $g=0$ (simplified)</a>
@@ -5684,7 +5444,6 @@ projected leaves a smaller exact display, and neither move owes an error bar. --
 
 <a href="articles_physics_simplified/the-many-colour-limit-as-a-case-three-copies-of-every-quark-and-not-a-limit-of-anything_simplified.html">The Many-Colour Limit as a Case: Three Copies of Every Quark and Not a Limit of Anything (simplified)</a>
 <!-- the particular cases: in the layer colour is a multiplicity of three on each quark field and multiplies no vertex, so $N_c=3$ is content and $N_c\to\infty$ is a case of the content: it is the sharpest form of the refusal, because with no vertex nothing depends on $N$ except the degeneracy of print. -->
-
 #### The corners the move removed: the composite, the cut and the strong coupling
 
 <a href="articles_physics_simplified/why-there-is-no-thomas-half-a-composite-corner-needs-an-acceleration_simplified.html">Why There Is No Thomas Half: A Composite Corner Needs an Acceleration (simplified)</a>
@@ -5701,7 +5460,6 @@ projected leaves a smaller exact display, and neither move owes an error bar. --
 
 <a href="articles_physics_simplified/a-corner-needs-a-coupling-one-over-alpha-to-infinity-where-alpha-equals-zero_simplified.html">A Corner Needs a Coupling: $1/\alpha\to\infty$ Where $\alpha=0$ (simplified)</a>
 <!-- the gauge promotion, the anomaly and the axioms: the strong-coupling corner is reached by making a coupling large; here all five couplings are zero, and $1/0$ is not a limit: the corner is absent from the definition rather than empty of content, which gives the corpus three verdicts on one corner — void in its first form above $M_{\mathrm{VR}}$, full in the strong sector, and undefinable here. -->
-
 ## Biquaternion Universe Standard Model Yukawa-Free
 
 <!-- particular case of the Standard Model: all Yukawa matrices set to zero, $Y^u=Y^d=Y^e=0$. -->
@@ -5710,7 +5468,6 @@ projected leaves a smaller exact display, and neither move owes an error bar. --
 
 <a href="articles_physics_simplified/origin-of-the-model-the-yukawa-projection-the-nine-masses-set-to-zero-and-the-boundary-of-the-category_simplified.html">Origin of the Model: The Yukawa Projection, the Nine Masses Set to Zero and the Boundary of the Category (simplified)</a>
 <!-- The Standard Model with all Yukawa matrices set to zero; fermions remain as 45 massless chiral Weyl components, with twelve gauge bosons, one scalar doublet and five parameters. 1. Parameter specialisation. $Y^u=Y^d=Y^e=0$; fermion fields are not deleted. 2. Content. $12$ gauge bosons, one doublet, $3$ chiral generations ($45$ Weyl components with colour). 3. Masses. $W$, $Z$ and Higgs massive; photon and gluons massless; every fermion mass zero. 4. Anomalies. Cancel generation by generation because the chiral content is unchanged. 5. Unphysical parameters. -->
-
 ### Fields, Representations and Admissible Terms
 
 <a href="articles_physics_simplified/the-fields-and-admissible-terms-of-the-yukawa-free-standard-model-twelve-gauge-bosons-forty-five-weyl-fermions-and-one-doublet_simplified.html">The Fields and Admissible Terms of the Yukawa-Free Standard Model: Twelve Gauge Bosons, Forty-Five Weyl Fermions and One Doublet (simplified)</a>
@@ -5727,7 +5484,6 @@ projected leaves a smaller exact display, and neither move owes an error bar. --
 
 <a href="articles_physics_simplified/the-broken-phase-content-of-the-yukawa-free-standard-model-three-massive-vectors-one-higgs-and-massless-fermions_simplified.html">The Broken-Phase Content of the Yukawa-Free Standard Model: Three Massive Vectors, One Higgs and Massless Fermions (simplified)</a>
 <!-- After symmetry breaking, $W^\pm$, $Z$ and the Higgs are massive; the photon, gluons and all fermions are massless; three Goldstones are eaten and five parameters remain. 1. Masses. $M_W=gv/2$, $M_Z=\sqrt{g^2+g_{\mathrm Y}^2}v/2$, $m_h=\sqrt{2\lambda}v$; photon, gluons and fermions massless. 2. Goldstones. Three broken generators supply the longitudinal $W^\pm$ and $Z$ modes. 3. Fermions. All $45$ Weyl components stay massless; no $h\bar f f$ coupling exists. 4. Degrees of freedom. $118$ before and after breaking. 5. ρ parameter. $\rho=M_W^2/(M_Z^2\cos^2\theta_W)=1$ at tree level. 6. Parameters. -->
-
 ### The Density and the Action from the Force
 
 <a href="articles_physics_simplified/the-density-and-the-action-of-the-yukawa-free-standard-model-gauge-kinetic-fermion-kinetic-and-the-scalar-potential_simplified.html">The Density and the Action of the Yukawa-Free Standard Model: Gauge Kinetic, Fermion Kinetic and the Scalar Potential (simplified)</a>
@@ -5738,12 +5494,10 @@ projected leaves a smaller exact display, and neither move owes an error bar. --
 
 <a href="articles_physics_simplified/the-complete-lagrangian-density-of-the-yukawa-free-standard-model_simplified.html">The Complete Lagrangian Density of the Yukawa-Free Standard Model (simplified)</a>
 <!-- The complete density is the gauge, massless fermion and scalar density with all Yukawa matrices zero and theta removed; broken bosonic masses and couplings are Standard Model-like while all fermions stay massless. -->
-
 ### The Field Equation
 
 <a href="articles_physics_simplified/the-field-equations-of-the-yukawa-free-standard-model-yang-mills-massless-dirac-and-klein-gordon_simplified.html">The Field Equations of the Yukawa-Free Standard Model: Yang-Mills, Massless Dirac and Klein-Gordon (simplified)</a>
 <!-- The equations are Yang–Mills for gluons and weak bosons, Maxwell/Proca for neutral vectors, massless Dirac for all fermions and gauged Klein–Gordon for the doublet, with no Yukawa source. 1. Gauge equations. $D_\mu G^{A\mu\nu}=g_sj^{A\nu}$, $D_\mu W^{a\mu\nu}=gj^{a\nu}$, $\partial_\mu B^{\mu\nu}=g_{\mathrm Y}j_Y^\nu$. 2. Fermion equation. $\mathbf D\psi_f=0$ for every Weyl component; no mass term. 3. Scalar equation. $D_\mu D^\mu H-\mu^2H+2\lambda(H^\dagger H)H=0$; around vacuum $(\partial^2+m_h^2)h=0$. 4. Broken vectors. Proca equations with $M_W,M_Z$; photon obeys Maxwell. 5. Currents. -->
-
 ### The Solutions
 
 <a href="articles_physics_simplified/the-solutions-of-the-yukawa-free-standard-model-w-and-z-bosons-the-doublet-and-massless-chiral-fermions_simplified.html">The Solutions of the Yukawa-Free Standard Model: W and Z Bosons, the Doublet and Massless Chiral Fermions (simplified)</a>
@@ -5757,17 +5511,14 @@ projected leaves a smaller exact display, and neither move owes an error bar. --
 
 <a href="articles_physics_simplified/the-ckm-matrix-in-the-yukawa-free-standard-model-a-basis-artefact-and-no-cp-phase_simplified.html">The CKM Matrix in the Yukawa-Free Standard Model: A Basis Artefact and No CP Phase (simplified)</a>
 <!-- With $Y^u=Y^d=0$ there is no quark mass matrix or mass basis, so the CKM matrix is a basis artefact, no physical quark CP phase exists and $\theta_{\mathrm{QCD}}$ is removable. 1. No mass basis. $M_u=M_d=0$; left-doublet flavour rotations are unobservable. 2. Basis artefact. Any $V_{\mathrm{CKM}}$ can be removed by a common unitary redefinition. 3. CP. Jarlskog invariant vanishes identically; no physical quark CP phase. 4. Theta. Total derivative removed by chiral rephasing; strong CP absent. 5. Weak current. Purely left-handed and flavour-diagonal in a suitable basis. 6. Leptons. -->
-
 ### The Applications
 
 <a href="articles_physics_simplified/the-applications-of-the-yukawa-free-standard-model-diboson-scattering-massless-fermion-scattering-and-electroweak-precision-without-mass-thresholds_simplified.html">The Applications of the Yukawa-Free Standard Model: Diboson Scattering, Massless-Fermion Scattering and Electroweak Precision Without Mass Thresholds (simplified)</a>
 <!-- Applications are diboson scattering with Higgs unitarity, massless-fermion scattering without Yukawa channels and electroweak precision observables with no fermion mass thresholds. 1. Diboson scattering. Longitudinal $W^\pm$ unitarity is restored by Higgs exchange with Standard Model couplings. 2. Fermion scattering. Photon, $Z$, $W^\pm$ and gluon exchange only; no $h\bar f f$ or Yukawa channel. 3. No mixing factors. Charged-current amplitudes have no CKM matrix. 4. Legs. All fermion external states are massless; collinear divergences resummed as in massless QED/QCD. 5. Precision. -->
-
 ### The Force on a Trajectory from the Guidance Equation
 
 <a href="articles_physics_simplified/the-force-on-a-trajectory-in-the-yukawa-free-standard-model-charged-and-neutral-currents-without-flavour-mixing_simplified.html">The Force on a Trajectory in the Yukawa-Free Standard Model: Charged and Neutral Currents Without Flavour Mixing (simplified)</a>
 <!-- A fermion trajectory feels colour, electromagnetic, neutral-weak and charged-weak gauge forces with no CKM factor, no flavour-changing neutral current and no Higgs/Yukawa force, while remaining massless. -->
-
 ### The Promotion
 
 <a href="articles_physics_simplified/the-promotion-of-the-yukawa-free-standard-model-gauge-fixing-ghosts-and-massless-fermion-propagators_simplified.html">The Promotion of the Yukawa-Free Standard Model: Gauge Fixing, Ghosts and Massless Fermion Propagators (simplified)</a>
@@ -5775,12 +5526,10 @@ projected leaves a smaller exact display, and neither move owes an error bar. --
 
 <a href="articles_physics_simplified/the-quantum-apparatus-of-the-yukawa-free-standard-model-propagators-vertices-and-the-absence-of-yukawa-couplings_simplified.html">The Quantum Apparatus of the Yukawa-Free Standard Model: Propagators, Vertices and the Absence of Yukawa Couplings (simplified)</a>
 <!-- The quantum apparatus contains gauge, ghost, Higgs and massless-fermion propagators plus gauge, scalar and gauge–Higgs vertices; the Yukawa vertex block is identically zero. 1. Propagators. Massless gauge and fermion propagators; massive $W,Z,h$ propagators in the broken phase; ghosts and Goldstones. 2. Fermion propagator. $i k\!\!/(k^2+i\epsilon)$ for each of $45$ Weyl components. 3. Bosonic vertices. Gauge self-vertices, ghost–gauge, $hVV$, $hhVV$, $h^3$, $h^4$, Goldstone–vector. 4. Fermion–gauge vertices. Colour, electromagnetic, neutral weak and left-handed charged weak. 5. Absent vertices. -->
-
 ### The Chain
 
 <a href="articles_physics_simplified/the-chain-of-the-yukawa-free-standard-model-the-generating-functional-propagators-and-amplitudes_simplified.html">The Chain of the Yukawa-Free Standard Model: The Generating Functional, Propagators and Amplitudes (simplified)</a>
 <!-- The generating functional is the gauge-fixed path integral over gauge fields, ghosts, the doublet and 45 massless Weyl components; its expansion yields propagators and vertices with no Yukawa insertion. -->
-
 ### The Diagram and the Cross Section
 
 <a href="articles_physics_simplified/the-yukawa-free-standard-model-feynman-rules-gauge-and-higgs-vertices-without-a-yukawa-block_simplified.html">The Yukawa-Free Standard Model Feynman Rules: Gauge and Higgs Vertices Without a Yukawa Block (simplified)</a>
@@ -5791,22 +5540,18 @@ projected leaves a smaller exact display, and neither move owes an error bar. --
 
 <a href="articles_physics_simplified/the-loop-induced-pieces-of-the-yukawa-free-standard-model-h-to-gamma-gamma-through-the-w-loop-the-vanishing-of-h-to-gg-and-the-absence-of-h-to-ff_simplified.html">The Loop-Induced Pieces of the Yukawa-Free Standard Model: h to gamma gamma Through the W Loop, the Vanishing of h to gg and the Absence of h to ff (simplified)</a>
 <!-- The loop-induced $h\to\gamma\gamma$ comes only from the $W$ loop; $h\to gg$ and $h\to f\bar f$ vanish because all Yukawa couplings are zero, while fermions still contribute to gauge loops. 1. $h\to\gamma\gamma$. Generated by the $W$ loop; no charged-fermion loop. 2. $h\to gg$. Zero identically: the Higgs couples to gluons only through a quark loop requiring a Yukawa vertex. 3. $h\to f\bar f$. Zero at all orders because $h\bar f f$ vanishes. 4. Fermion loops. Still contribute to gauge self-energies and beta functions through gauge vertices. 5. No top loop. -->
-
 ### The Regulator and the Subtraction
 
 <a href="articles_physics_simplified/the-regulator-and-the-subtraction-of-the-yukawa-free-standard-model-gauge-fixing-slavnov-taylor-identities-and-counterterms_simplified.html">The Regulator and the Subtraction of the Yukawa-Free Standard Model: Gauge Fixing, Slavnov-Taylor Identities and Counterterms (simplified)</a>
 <!-- Dimensional regularisation and Faddeev–Popov gauge fixing preserve Slavnov–Taylor identities; counterterms cover the five parameters and wavefunctions with no fermion mass or Yukawa counterterm. 1. Gauge fixing. Faddeev–Popov ghosts and BRST symmetry; Slavnov–Taylor identities ensure gauge independence. 2. Regularisation. Dimensional regularisation with $d=4-\epsilon$; anomalies cancel generation by generation. 3. Counterterms. $\delta Z$ for gauge, fermion and scalar fields; $\delta g_s,\delta g,\delta g_{\mathrm Y},\delta\mu^2,\delta\lambda$. 4. No Yukawa terms. -->
-
 ### The One-Loop Coefficient
 
 <a href="articles_physics_simplified/the-one-loop-coefficient-of-the-yukawa-free-standard-model-beta-functions-of-g-s-g-g-y-and-the-higgs-quartic-without-yukawa-terms_simplified.html">The One-Loop Coefficient of the Yukawa-Free Standard Model: Beta Functions of g_s, g, g_Y and the Higgs Quartic Without Yukawa Terms (simplified)</a>
 <!-- One-loop beta functions give $b_3=-7$, $b_2=-19/6$ and $b_Y=41/6$ with all fermion loops retained, while the Higgs quartic beta has no Yukawa terms. 1. Gauge couplings. $16\pi^2\dot g_s=-7g_s^3$, $16\pi^2\dot g=-\frac{19}{6}g^3$, $16\pi^2\dot g_{\mathrm Y}=\frac{41}{6}g_{\mathrm Y}^3$. 2. Fermion loops. Present because the $45$ Weyl components remain; six massless quarks give $b_3=-7$. 3. Higgs quartic. $16\pi^2\dot\lambda=24\lambda^2-(9g^2+3g_{\mathrm Y}^2)\lambda+\frac38[2g^4+(g^2+g_{\mathrm Y}^2)^2]$. 4. Absent Yukawa terms. No $+12\lambda y_t^2$, no $-6y_t^4$, no Yukawa beta functions. 5. -->
-
 ### What the Coefficient Is For
 
 <a href="articles_physics_simplified/what-the-coefficient-is-for-in-the-yukawa-free-standard-model-running-couplings-the-higgs-potential-and-the-removable-theta-angle_simplified.html">What the Coefficient Is For in the Yukawa-Free Standard Model: Running Couplings, the Higgs Potential and the Removable Theta Angle (simplified)</a>
 <!-- The one-loop coefficient gives running of $g_s,g,g_{\mathrm Y},v,m_h$, controls the Higgs potential without the top-Yukawa instability term, and shows $\theta_{\mathrm{QCD}}$ is removable. 1. Running. $b_3=-7$, $b_2=-19/6$, $b_Y=41/6$; gauge and scalar parameters run with $\mu$. 2. Higgs quartic. No $-6y_t^4$ or $+12\lambda y_t^2$; gauge terms and $24\lambda^2$ remain. 3. Stability. No top-Yukawa-driven sign change; triviality from $24\lambda^2$ growth. 4. Masses and mixing. $M_W,M_Z$ and $\theta_W$ run through $g,g_{\mathrm Y},v$. 5. Theta. -->
-
 ### The Effective Theory
 
 <a href="articles_physics_simplified/the-effective-theory-of-the-yukawa-free-standard-model-the-fermi-theory-the-derivative-cut-and-the-matching-at-m-w_simplified.html">The Effective Theory of the Yukawa-Free Standard Model: The Fermi Theory, the Derivative Cut and the Matching at M_W (simplified)</a>
@@ -5814,27 +5559,22 @@ projected leaves a smaller exact display, and neither move owes an error bar. --
 
 <a href="articles_physics_simplified/the-low-energy-limit-of-the-yukawa-free-standard-model-qcd-qed-with-massless-quarks-and-the-chiral-lagrangian_simplified.html">The Low-Energy Limit of the Yukawa-Free Standard Model: QCD+QED with Massless Quarks and the Chiral Lagrangian (simplified)</a>
 <!-- The low-energy limit is massless QCD+QED with six massless quarks, three charged leptons, 35 massless chiral Goldstones and a WZW anomaly term, with theta removed and no axion. 1. QCD+QED. Massless quarks and leptons; photon massless; QCD confining at low scales. 2. Chiral breaking. $\mathrm{SU}(6)_L\times\mathrm{SU}(6)_R\to\mathrm{SU}(6)_V$; $35$ massless Goldstones. 3. Goldstone masses. Zero; no quark-mass term; $\chi=0$ in the chiral Lagrangian. 4. WZW term. Encodes the axial anomaly and $\pi^0\to\gamma\gamma$. 5. Theta. Removed by chiral rephasing; no axion. 6. IR. -->
-
 ### The Gauge Promotion, the Anomaly and the Axioms
 
 <a href="articles_physics_simplified/the-gauge-identity-the-anomaly-and-the-axioms-of-the-yukawa-free-standard-model-anomaly-cancellation-without-fermion-masses_simplified.html">The Gauge Identity, the Anomaly and the Axioms of the Yukawa-Free Standard Model: Anomaly Cancellation Without Fermion Masses (simplified)</a>
 <!-- Gauge anomalies cancel generation by generation without fermion masses, the Witten anomaly is absent, BRST/Slavnov–Taylor identities hold and theta is removable; no axion appears. 1. Local anomalies. The sums $\sum\mathrm{Tr}(T^2Y)$, $\sum\mathrm{Tr}(\tau^2Y)$, $\sum Y^3$ and $\sum Y$ vanish per generation. 2. Witten anomaly. Absent because there are $12$ electroweak doublets, an even number. 3. Gauge identity. BRST Slavnov–Taylor $s_{\mathrm{BRST}}\Gamma=0$ ensures gauge independence. 4. Axial anomaly. -->
-
 ### From the Element to the Fluid Equations
 
 <a href="articles_physics_simplified/the-yukawa-free-fluid-the-gauge-scalar-and-massless-fermion-charts-and-the-multi-fluid-rule_simplified.html">The Yukawa-Free Fluid: The Gauge, Scalar and Massless-Fermion Charts and the Multi-Fluid Rule (simplified)</a>
 <!-- The fluid description uses gauge, scalar and massless-fermion charts whose stresses sum to the conserved total stress; exchange is through gauge and scalar couplings and the fermion chart is radiation-like with no rest frame. -->
-
 ### From the Fluid Equations to the Thermodynamic Equations
 
 <a href="articles_physics_simplified/the-thermodynamics-of-the-yukawa-free-standard-model-the-gauge-higgs-massless-fermion-plasma-and-the-electroweak-phase-transition_simplified.html">The Thermodynamics of the Yukawa-Free Standard Model: The Gauge-Higgs-Massless-Fermion Plasma and the Electroweak Phase Transition (simplified)</a>
 <!-- The gauge-Higgs-massless-fermion plasma has $g_*=106.75$ relativistic degrees of freedom at high temperature and $g_*^{\mathrm{low}}=96.75$ below the electroweak scale; the transition lacks top-Yukawa effects and is a crossover for Standard Model-like parameters. -->
-
 ### The Informational Sector: Multi-Qubit Composition, Entanglement and Entropy
 
 <a href="articles_physics_simplified/the-informational-sector-in-the-yukawa-free-standard-model-massless-chiral-fermions-generations-and-the-absence-of-flavour-entanglement_simplified.html">The Informational Sector in the Yukawa-Free Standard Model: Massless Chiral Fermions, Generations and the Absence of Flavour Entanglement (simplified)</a>
 <!-- Massless chiral fermions carry gauge charges and arbitrary generation labels; flavour rotations are symmetries, so there is no flavour–mass entanglement and generation labels are not physical qubits. 1. Species. $45$ Weyl components, two helicities each, gauge colour and weak indices. 2. Generations. Three identical copies; $U(3)^5$ rephasing symmetry in the Yukawa-free kinetic term. 3. No mass basis. No Yukawa matrix, so no mass eigenstates and no flavour–mass entanglement. 4. Entropy. Free massless fermion entropy density $s_f=\frac{7\pi^2}{2}T^3$ ($90$ helicities). 5. Gauge entanglement. -->
-
 ### Neighbouring Objects, Deformations and Branches Not Taken
 
 <a href="articles_physics_simplified/the-neighbouring-objects-of-the-yukawa-free-standard-model-standard-model-bosonic-electroweak-qcd-qed-and-the-free-layer_simplified.html">The Neighbouring Objects of the Yukawa-Free Standard Model: Standard Model, Bosonic Electroweak, QCD+QED and the Free Layer (simplified)</a>
@@ -5845,7 +5585,6 @@ projected leaves a smaller exact display, and neither move owes an error bar. --
 
 <a href="articles_physics_simplified/branches-not-taken-in-the-yukawa-free-standard-model-composite-higgs-non-zero-theta-and-the-massive-fermion-route_simplified.html">Branches Not Taken in the Yukawa-Free Standard Model: Composite Higgs, Non-Zero Theta and the Massive-Fermion Route (simplified)</a>
 <!-- Not-taken branches include a composite Higgs, a physical theta angle or axion, right-handed neutrinos and the massive-fermion route obtained by restoring Yukawa couplings. 1. Composite Higgs. Scalar assumed elementary; no compositeness cutoff or extra resonances. 2. Theta/axion. Theta removed by chiral rephasing; a physical theta or axion branch is not included. 3. Massive fermions. Restoring Yukawas is a deformation to the Standard Model, not a point in this category. 4. Extra fields. No right-handed neutrinos, leptoquarks, extra generations or dark sector. 5. Gauge group. -->
-
 ### The Particular Cases
 
 <a href="articles_physics_simplified/the-particular-cases-of-the-yukawa-free-standard-model-massless-qcd-qed-bosonic-electroweak-and-the-free-layer_simplified.html">The Particular Cases of the Yukawa-Free Standard Model: Massless QCD+QED, Bosonic Electroweak and the Free Layer (simplified)</a>
@@ -5859,7 +5598,6 @@ projected leaves a smaller exact display, and neither move owes an error bar. --
 
 <a href="articles_physics_simplified/the-free-layer-of-the-yukawa-free-standard-model-four-free-types-with-massless-fermions_simplified.html">The Free Layer of the Yukawa-Free Standard Model: Four Free Types with Massless Fermions (simplified)</a>
 <!-- The Free Layer keeps four carrier types—massless vectors, massive Proca vectors, 45 massless Weyl fermions and one scalar—with all couplings, vertices and Yukawa terms deleted. 1. Massless vectors. Photon and eight gluons with Maxwell terms; $9$ fields, two polarisations each. 2. Massive vectors. $W^\pm,Z$ with free Proca masses; no relation to gauge couplings. 3. Massless fermions. $45$ Weyl components with free kinetic terms; no Yukawa or Fermi interaction; colour is a degeneracy. 4. Scalar. One real radial $h$ with free Klein–Gordon mass $m_h$; no potential or Yukawa coupling. 5. Vertices. -->
-
 ### Approximations
 
 <a href="articles_physics_simplified/the-classical-limit-of-the-yukawa-free-standard-model-no-fermion-mass-thresholds-and-the-loop-expansion_simplified.html">The Classical Limit of the Yukawa-Free Standard Model: No Fermion Mass Thresholds and the Loop Expansion (simplified)</a>
@@ -5882,7 +5620,6 @@ projected leaves a smaller exact display, and neither move owes an error bar. --
 
 <a href="articles_physics_simplified/the-stability-and-triviality-corner-of-the-yukawa-free-standard-model-the-higgs-quartic-without-the-top-loop_simplified.html">The Stability and Triviality Corner of the Yukawa-Free Standard Model: The Higgs Quartic Without the Top Loop (simplified)</a>
 <!-- Without the top-Yukawa loop the Higgs quartic beta has only scalar and gauge terms, is positive at the electroweak scale, keeps the potential stable for positive lambda and gives a triviality upper bound on m_h without top thresholds. -->
-
 ## Biquaternion Universe Electroweak Model
 
 <!-- particular case of the Standard Model: the electroweak sector on its own. Deletes the eight gluons, the QCD vertex and the theta term; keeps four gauge fields, twelve fermion species with colour multiplicity three, the scalar doublet and the Yukawa block; seventeen parameters. Twenty-one sections in the common order, with one synthesis article per section and extra articles where the particular case has its own content. -->
@@ -5891,7 +5628,6 @@ projected leaves a smaller exact display, and neither move owes an error bar. --
 
 <a href="articles_physics_simplified/origin-of-the-model-the-electroweak-projection-the-colour-multiplicity-and-the-boundary-of-the-category_simplified.html">Origin of the Model: The Electroweak Projection, the Colour Multiplicity, and the Boundary of the Category (simplified)</a>
 <!-- The Electroweak Model is the Standard Model with the colour gauge sector deleted and with colour kept as a multiplicity three on the quark rows: four gauge fields, twelve fermion species, one scalar doublet, the Yukawa block, and seventeen parameters. -->
-
 ### Fields, Representations and Admissible Terms
 
 <a href="articles_physics_simplified/the-fields-and-admissible-terms-of-the-electroweak-model-four-gauge-fields-twelve-species-and-the-dimension-four-list_simplified.html">The Fields and Admissible Terms of the Electroweak Model: Four Gauge Fields, Twelve Species and the Dimension-Four List (simplified)</a>
@@ -5908,7 +5644,6 @@ projected leaves a smaller exact display, and neither move owes an error bar. --
 
 <a href="articles_physics_simplified/the-broken-phase-content-of-the-electroweak-model-four-vectors-one-scalar-and-twelve-species_simplified.html">The Broken-Phase Content of the Electroweak Model: Four Vectors, One Scalar and Twelve Species (simplified)</a>
 <!-- After symmetry breaking the Electroweak Model has four vectors ($W^\pm,Z,A$), one physical scalar $h$, three eaten Goldstones, and twelve fermion species with colour multiplicity three; there are nine massive fermions and three massless neutrinos, and the photon is massless. -->
-
 ### The Density and the Action from the Force
 
 <a href="articles_physics_simplified/the-density-and-the-action-of-the-electroweak-model-four-field-strengths-the-fermion-kinetic-and-the-scalar-potential_simplified.html">The Density and the Action of the Electroweak Model: Four Field Strengths, the Fermion Kinetic and the Scalar Potential (simplified)</a>
@@ -5925,12 +5660,10 @@ projected leaves a smaller exact display, and neither move owes an error bar. --
 
 <a href="articles_physics_simplified/the-complete-lagrangian-density-of-the-electroweak-model_simplified.html">The Complete Lagrangian Density of the Electroweak Model (simplified)</a>
 <!-- The complete Electroweak Model Lagrangian is the Standard Model density with the colour connection, colour vertices and strong topological term deleted, keeping four electroweak gauge fields, twelve fermion species with colour multiplicity three, one scalar doublet, and three Yukawa matrices, with seventeen parameters. -->
-
 ### The Field Equation
 
 <a href="articles_physics_simplified/the-field-equation-of-the-electroweak-model-yang-mills-dirac-and-klein-gordon-on-its-own-fields_simplified.html">The Field Equation of the Electroweak Model: Yang–Mills, Dirac and Klein–Gordon on Its Own Fields (simplified)</a>
 <!-- The field equations are the Yang–Mills equations for $W^1,W^2,W^3$ and $B$, the Dirac equation for twelve fermion species with colour multiplicity three on quarks, and the Klein–Gordon doublet equation, with no colour equations. -->
-
 ### The Solutions
 
 <a href="articles_physics_simplified/the-solutions-of-the-electroweak-model-the-w-and-z-bosons-the-doublet-and-the-three-goldstones_simplified.html">The Solutions of the Electroweak Model: The $W$ and $Z$ Bosons, the Doublet and the Three Goldstones (simplified)</a>
@@ -5941,27 +5674,22 @@ projected leaves a smaller exact display, and neither move owes an error bar. --
 
 <a href="articles_physics_simplified/the-majorana-equation-in-the-electroweak-model-the-neutral-fermion-and-its-mass_simplified.html">The Majorana Equation in the Electroweak Model: The Neutral Fermion and Its Mass (simplified)</a>
 <!-- In the minimal Electroweak Model the neutral fermions are three left-handed neutrinos with no right-handed partner; there is no renormalisable Majorana or Dirac mass, so the minimal equation is massless, and a nonzero Majorana mass requires the dimension-five Weinberg operator or new content. -->
-
 ### The Applications
 
 <a href="articles_physics_simplified/the-applications-of-the-electroweak-model-muon-decay-neutrino-scattering-and-electroweak-precision_simplified.html">The Applications of the Electroweak Model: Muon Decay, Neutrino Scattering and Electroweak Precision (simplified)</a>
 <!-- Muon decay fixes $G_F/\sqrt2=g^2/(8M_W^2)=1/(2v^2)$ and $\Gamma_\mu=G_F^2m_\mu^5/(192\pi^3)$; neutrino scattering measures $\sin^2\theta_W$ through $Z$ and $W$ exchange; precision observables test $M_W=gv/2$, $M_Z=M_W/\cos\theta_W$ and $\rho=1$, with colour factor three on quarks and no colour exchange. -->
-
 ### The Force on a Trajectory from the Guidance Equation
 
 <a href="articles_physics_simplified/the-force-on-a-trajectory-in-the-electroweak-model-the-charged-and-neutral-currents_simplified.html">The Force on a Trajectory in the Electroweak Model: The Charged and Neutral Currents (simplified)</a>
 <!-- Along a trajectory $v^\mu=j^\mu/\rho$, a charged particle obeys the Lorentz force with $eQ$, a neutral particle feels the $Z$ current suppressed by $1/M_Z^2$, and no particle feels a colour force because there is no colour connection or colour current. -->
-
 ### The Promotion
 
 <a href="articles_physics_simplified/the-promotion-of-the-electroweak-system-mode-expansions-gauge-fixing-and-the-ghosts_simplified.html">The Promotion of the Electroweak System: Mode Expansions, Gauge Fixing and the Ghosts (simplified)</a>
 <!-- Quantizing the Electroweak Model requires mode expansions for four gauge connections, one doublet and twelve species, plus $R_\xi$ gauge fixing and three $\mathrm{SU}(2)_L$ Faddeev–Popov ghosts; the abelian hypercharge ghost decouples, and there are no colour ghosts or colour modes. -->
-
 ### The Chain
 
 <a href="articles_physics_simplified/the-chain-of-the-electroweak-model-the-propagators-the-generating-functional-and-the-amplitudes_simplified.html">The Chain of the Electroweak Model: The Propagators, the Generating Functional and the Amplitudes (simplified)</a>
 <!-- The path integral over four gauge connections, one doublet and twelve species (colour multiplicity three on quarks) gives the photon, $Z$, $W^\pm$, fermion, Higgs and ghost propagators, with no colour propagator; amputated connected Green's functions give the amplitudes. -->
-
 ### The Diagram and the Cross Section
 
 <a href="articles_physics_simplified/the-electroweak-feynman-rules-three-propagators-the-charged-and-neutral-vertices-and-the-tree-amplitudes_simplified.html">The Electroweak Feynman Rules: Three Propagators, the Charged and Neutral Vertices and the Tree Amplitudes (simplified)</a>
@@ -5972,47 +5700,38 @@ projected leaves a smaller exact display, and neither move owes an error bar. --
 
 <a href="articles_physics_simplified/the-ckm-matrix-cp-violation-and-the-pmns-matrix-in-the-electroweak-model_simplified.html">The CKM Matrix, CP Violation and the PMNS Matrix in the Electroweak Model (simplified)</a>
 <!-- The quark charged current contains the unitary CKM matrix with three angles and one CP-violating phase, the only CP violation at dimension four; the leptonic PMNS matrix is unphysical in the minimal model because neutrinos are massless and becomes physical only with neutrino masses. -->
-
 ### The Regulator and the Subtraction
 
 <a href="articles_physics_simplified/the-regulator-and-the-subtraction-of-the-electroweak-model-gauge-fixing-the-slavnov-taylor-identity-and-the-counterterms_simplified.html">The Regulator and the Subtraction of the Electroweak Model: Gauge Fixing, the Slavnov–Taylor Identity and the Counterterms (simplified)</a>
 <!-- The Electroweak Model is renormalizable: after gauge fixing and ghosts the Slavnov–Taylor identities restrict divergences to gauge-invariant dimension-four counterterms, renormalizing the seventeen physical parameters with no colour counterterm. -->
-
 ### The One-Loop Coefficient
 
 <a href="articles_physics_simplified/the-one-loop-coefficient-of-the-electroweak-model-the-beta-functions-of-g-and-g-y-the-top-yukawa-and-the-higgs-quartic_simplified.html">The One-Loop Coefficient of the Electroweak Model: The Beta Functions of $g$ and $g_{\mathrm Y}$, the Top Yukawa and the Higgs Quartic (simplified)</a>
 <!-- At one loop the electroweak couplings run as $16\pi^2\beta_g=-\frac{19}{6}g^3$ and $16\pi^2\beta_{g_{\mathrm Y}}=+\frac{41}{6}g_{\mathrm Y}^3$, the top Yukawa runs without the QCD $-8g_s^2$ term, and the Higgs quartic runs with $24\lambda^2+12\lambda y_t^2-6y_t^4$ plus gauge terms; no colour coupling runs. -->
-
 ### What the Coefficient Is For
 
 <a href="articles_physics_simplified/what-the-coefficient-is-for-in-the-electroweak-model-the-running-of-g-and-g-y-and-the-weinberg-angle_simplified.html">What the Coefficient Is For in the Electroweak Model: The Running of $g$ and $g_{\mathrm Y}$ and the Weinberg Angle (simplified)</a>
 <!-- The one-loop beta functions of $g$ and $g_{\mathrm Y}$ make $\sin^2\theta_W$ grow with scale as $d\sin^2\theta_W/d\ln\mu=\alpha(19+22\sin^2\theta_W)/(12\pi)$; there is no colour threshold, and the angle is an input evolved between electroweak thresholds. -->
-
 ### The Effective Theory
 
 <a href="articles_physics_simplified/the-effective-theory-of-the-electroweak-model-the-fermi-theory-the-derivative-cut-and-the-matching-at-m-w_simplified.html">The Effective Theory of the Electroweak Model: The Fermi Theory, the Derivative Cut and the Matching at $M_W$ (simplified)</a>
 <!-- Below $M_W$ the Electroweak Model reduces to the Fermi effective theory with four-fermion contact operators, derivative cut $\Lambda=M_W$, matching $G_F/\sqrt2=g^2/(8M_W^2)$, and no QCD running or colour mixing. -->
-
 ### The Gauge Promotion, the Anomaly and the Axioms
 
 <a href="articles_physics_simplified/the-gauge-identity-the-anomaly-and-the-axioms-of-the-electroweak-model_simplified.html">The Gauge Identity, the Anomaly and the Axioms of the Electroweak Model (simplified)</a>
 <!-- The Electroweak Model axioms are $\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$, four gauge connections, one doublet, twelve species with colour multiplicity three on quarks, dimension-four terms and seventeen parameters; the gauge identity holds because the three perturbative anomaly sums vanish, while deleting quarks makes them fail. -->
-
 ### From the Element to the Fluid Equations
 
 <a href="articles_physics_simplified/the-electroweak-fluid-the-four-carrier-chart-the-doublet-chart-and-the-multi-fluid-rule_simplified.html">The Electroweak Fluid: The Four-Carrier Chart, the Doublet Chart and the Multi-Fluid Rule (simplified)</a>
 <!-- The electroweak fluid has a four-carrier chart ($W^\pm,Z,A$) and a doublet chart (modulus plus three Goldstone directions), and a multi-fluid rule with one fluid per fermion species, weight three on the six quark families and weight one on the six lepton families, with no colour fluid. -->
-
 ### From the Fluid Equations to the Thermodynamic Equations
 
 <a href="articles_physics_simplified/the-electroweak-thermodynamics-the-w-z-bath-the-doublet-and-the-equation-of-state_simplified.html">The Electroweak Thermodynamics: The $W/Z$ Bath, the Doublet and the Equation of State (simplified)</a>
 <!-- Above the electroweak scale the model is a plasma with $g_*=90.75$ ($12$ bosonic degrees of freedom from four gauge fields and one doublet, plus $90$ fermionic degrees with colour multiplicity three on quarks), radiation equation of state $p=\rho/3$, and a smooth crossover around $160$ GeV with no colour plasma. -->
-
 ### The Informational Sector: Multi-Qubit Composition, Entanglement and Entropy
 
 <a href="articles_physics_simplified/the-informational-sector-in-the-electroweak-model-chiral-fermions-hypercharge-and-the-singlet-reduction_simplified.html">The Informational Sector in the Electroweak Model: Chiral Fermions, Hypercharge and the Singlet Reduction (simplified)</a>
 <!-- The informational sector is the gauge-singlet subspace of the chiral fermion, scalar and gauge tensor product; hypercharge and isospin constraints perform the singlet reduction, and colour multiplicity three contributes only a degeneracy factor $3$ and possible $\ln3$ entropy, with no colour entanglement. -->
-
 ### Neighbouring Objects, Deformations and Branches Not Taken
 
 <a href="articles_physics_simplified/the-neighbouring-objects-of-the-electroweak-model-qcd-plus-qed-bosonic-electroweak-and-the-free-layer_simplified.html">The Neighbouring Objects of the Electroweak Model: QCD+QED, Bosonic Electroweak and the Free Layer (simplified)</a>
@@ -6023,7 +5742,6 @@ projected leaves a smaller exact display, and neither move owes an error bar. --
 
 <a href="articles_physics_simplified/deformations-of-the-electroweak-model-right-handed-neutrinos-and-a-second-doublet_simplified.html">Deformations of the Electroweak Model: Right-Handed Neutrinos and a Second Doublet (simplified)</a>
 <!-- Two minimal deformations are adding right-handed neutrinos — giving Dirac or Majorana neutrino masses and making PMNS physical — and adding a second scalar doublet — adding charged, CP-odd and a second neutral scalar plus more quartic couplings and mixing — while retaining four gauge fields, twelve species, colour multiplicity three and no colour gauge sector. -->
-
 ### The Particular Cases
 
 <a href="articles_physics_simplified/the-particular-cases-of-the-electroweak-model-bosonic-electroweak-lepton-only-and-the-free-layer_simplified.html">The Particular Cases of the Electroweak Model: Bosonic Electroweak, Lepton-Only and the Free Layer (simplified)</a>
@@ -6043,7 +5761,6 @@ projected leaves a smaller exact display, and neither move owes an error bar. --
 
 <a href="articles_physics_simplified/the-yukawa-sector-of-the-electroweak-model-fermions-one-doublet-and-no-gauge-fields_simplified.html">The Yukawa Sector of the Electroweak Model: Fermions, One Doublet and No Gauge Fields (simplified)</a>
 <!-- The Yukawa sector of the Electroweak Model deletes the four gauge connections while keeping the twelve fermion species, one complex scalar doublet and the three Yukawa matrices. It retains nine fermion masses and the Higgs–fermion couplings, but the CKM matrix becomes removable and no CP-violating phase survives. -->
-
 ### Approximations
 
 <a href="articles_physics_simplified/the-classical-limit-of-the-electroweak-model-alpha-pi-and-the-width-it-deletes_simplified.html">The Classical Limit of the Electroweak Model: $\alpha/\pi$ and the Width It Deletes (simplified)</a>
@@ -6090,8 +5807,6 @@ projected leaves a smaller exact display, and neither move owes an error bar. --
 
 <a href="articles_physics_simplified/the-two-scales-of-the-electroweak-model-m-w-and-the-fermi-constant_simplified.html">The Two Scales of the Electroweak Model: $M_W$ and the Fermi Constant (simplified)</a>
 <!-- The two electroweak scales $M_W\simeq80.4$ GeV and $v=(\sqrt2G_F)^{-1/2}\simeq246$ GeV are related at tree level by $M_W/v=g/2$ and $G_F/\sqrt2=g^2/(8M_W^2)=1/(2v^2)$, with loop corrections $\Delta r$ distinguishing them and no colour scale. -->
-
-
 ## Biquaternion Universe Bosonic Electroweak
 
 <!-- particular case of the Standard Model: the electroweak gauge and scalar sector without fermions. Deletes the eight gluons, all spin-half fields, the Yukawa block, the theta term and the mixing parameters; keeps four gauge fields and the scalar doublet; four parameters. Twenty-one sections in the common order, with one synthesis article per section. -->
@@ -6100,7 +5815,6 @@ projected leaves a smaller exact display, and neither move owes an error bar. --
 
 <a href="articles_physics_simplified/origin-of-the-model-the-bosonic-projection-the-deletion-of-the-spin-half-block-and-the-boundary-of-the-category_simplified.html">Origin of the Model: The Bosonic Projection, the Deletion of the Spin-Half Block and the Boundary of the Category (simplified)</a>
 <!-- The bosonic electroweak model is the Standard Model with the four electroweak gauge fields and one scalar doublet retained, and with all spin-half fields, colour terms, Yukawa couplings, the fermion masses, $\theta_{\mathrm{QCD}}$ and the four mixing parameters deleted; it has four parameters. -->
-
 ### Fields, Representations and Admissible Terms
 
 <a href="articles_physics_simplified/the-fields-and-admissible-terms-of-the-bosonic-electroweak-model-four-vectors-one-doublet-and-the-dimension-four-list_simplified.html">The Fields and Admissible Terms of the Bosonic Electroweak Model: Four Vectors, One Doublet and the Dimension-Four List (simplified)</a>
@@ -6114,7 +5828,6 @@ projected leaves a smaller exact display, and neither move owes an error bar. --
 
 <a href="articles_physics_simplified/the-broken-phase-content-of-the-bosonic-electroweak-model-four-vectors-three-goldstones-and-one-higgs_simplified.html">The Broken-Phase Content of the Bosonic Electroweak Model: Four Vectors, Three Goldstones and One Higgs (simplified)</a>
 <!-- The broken-phase bosonic electroweak content is four vector fields ($A,Z,W^+,W^-$), three Goldstones and one physical Higgs, with the degree-of-freedom count $12$ before and $12$ after symmetry breaking. -->
-
 ### The Density and the Action from the Force
 
 <a href="articles_physics_simplified/the-density-and-the-action-of-the-bosonic-electroweak-model-three-curvatures-the-scalar-kinetic-and-the-potential_simplified.html">The Density and the Action of the Bosonic Electroweak Model: Three Curvatures, the Scalar Kinetic and the Potential (simplified)</a>
@@ -6128,12 +5841,10 @@ projected leaves a smaller exact display, and neither move owes an error bar. --
 
 <a href="articles_physics_simplified/the-complete-lagrangian-density-of-the-bosonic-electroweak-model_simplified.html">The Complete Lagrangian Density of the Bosonic Electroweak Model (simplified)</a>
 <!-- The complete bosonic electroweak density is the five-operator symmetric expression — two curvature squares, one scalar kinetic term and the scalar potential — or equivalently the broken-basis list of three curvatures, two vector masses, the Higgs kinetic and mass terms, four Higgs–vector couplings and two Higgs self-couplings. -->
-
 ### The Field Equation
 
 <a href="articles_physics_simplified/the-field-equations-of-the-bosonic-electroweak-model-yang-mills-and-the-scalar-doublet_simplified.html">The Field Equations of the Bosonic Electroweak Model: Yang–Mills and the Scalar Doublet (simplified)</a>
 <!-- The bosonic electroweak field equations are the Yang–Mills equations for $W^a_\mu$, the abelian hypercharge equation for $B_\mu$, and the gauged Klein–Gordon equation for the doublet, with the scalar doublet as the only source current. -->
-
 ### The Solutions
 
 <a href="articles_physics_simplified/the-solutions-of-the-bosonic-electroweak-model-the-w-and-z-bosons-the-doublet-and-the-three-goldstones_simplified.html">The Solutions of the Bosonic Electroweak Model: The $W$ and $Z$ Bosons, the Doublet and the Three Goldstones (simplified)</a>
@@ -6144,17 +5855,14 @@ projected leaves a smaller exact display, and neither move owes an error bar. --
 
 <a href="articles_physics_simplified/the-sphaleron-in-the-bosonic-electroweak-model-the-barrier-without-fermions_simplified.html">The Sphaleron in the Bosonic Electroweak Model: The Barrier Without Fermions (simplified)</a>
 <!-- The bosonic electroweak model has a static sphaleron saddle with energy $E_{\mathrm{sph}}=(4\pi v/g)B\approx2.938\times10^{-16}$ ($B\approx1.9$); it changes $\mathrm{SU}(2)_L$ Chern–Simons number by one but violates no baryon or lepton number because the model has no spin-half fields or fermionic number currents. -->
-
 ### The Applications
 
 <a href="articles_physics_simplified/the-applications-of-the-bosonic-electroweak-model-diboson-scattering-triple-gauge-couplings-and-the-electroweak-phase-transition_simplified.html">The Applications of the Bosonic Electroweak Model: Diboson Scattering, Triple Gauge Couplings and the Electroweak Phase Transition (simplified)</a>
 <!-- The bosonic electroweak model gives definite tree-level predictions for diboson scattering, the two triple gauge couplings and the finite-temperature electroweak phase transition, using only its four parameters and no spin-half input. -->
-
 ### The Force on a Trajectory from the Guidance Equation
 
 <a href="articles_physics_simplified/the-force-on-a-trajectory-in-the-bosonic-electroweak-model-the-gauge-field-and-the-scalar-gradient_simplified.html">The Force on a Trajectory in the Bosonic Electroweak Model: The Gauge Field and the Scalar Gradient (simplified)</a>
 <!-- A trajectory in the bosonic electroweak model follows the scalar doublet's conserved current and feels exactly two forces: the electroweak Lorentz force from the four connections and the gradient of the scalar potential; there is no spin, colour or flavour-changing force. -->
-
 ### The Promotion
 
 <a href="articles_physics_simplified/the-promotion-of-the-bosonic-electroweak-system-the-gauge-fixed-action-the-ghosts-and-the-five-propagators_simplified.html">The Promotion of the Bosonic Electroweak System: The Gauge-Fixed Action, the Ghosts and the Five Propagators (simplified)</a>
@@ -6162,57 +5870,46 @@ projected leaves a smaller exact display, and neither move owes an error bar. --
 
 <a href="articles_physics_simplified/the-quantum-apparatus-of-the-bosonic-electroweak-model-five-propagators-four-ghost-pairs-and-one-parameter_simplified.html">The Quantum Apparatus of the Bosonic Electroweak Model: Five Propagators, Four Ghost Pairs and One Parameter (simplified)</a>
 <!-- The quantum apparatus of the bosonic electroweak model consists of five propagator types, four ghost pairs and one $R_\xi$ parameter $\zeta$, with $12$ physical states and no spin-half or colour line. -->
-
 ### The Chain
 
 <a href="articles_physics_simplified/the-chain-of-the-bosonic-electroweak-model-the-generating-functional-the-propagators-and-the-tree-level-amplitudes_simplified.html">The Chain of the Bosonic Electroweak Model: The Generating Functional, the Propagators and the Tree-Level Amplitudes (simplified)</a>
 <!-- The bosonic electroweak path integral over four gauge connections, one doublet and ghosts yields five propagator types and, after amputation and LSZ, the bosonic tree-level amplitudes; there is no spin-half or colour line. -->
-
 ### The Diagram and the Cross Section
 
 <a href="articles_physics_simplified/the-bosonic-electroweak-feynman-rules-five-propagators-the-gauge-vertices-and-the-tree-amplitudes_simplified.html">The Bosonic Electroweak Feynman Rules: Five Propagators, the Gauge Vertices and the Tree Amplitudes (simplified)</a>
 <!-- The bosonic electroweak Feynman rules are five propagator types plus the vertices of the gauge curvatures, scalar kinetic term and scalar potential, all fixed by four parameters, with no Yukawa, colour or mixing vertex. -->
-
 ### The Regulator and the Subtraction
 
 <a href="articles_physics_simplified/the-regulator-and-the-subtraction-of-the-bosonic-electroweak-model-gauge-fixing-the-slavnov-taylor-identity-and-the-counterterms_simplified.html">The Regulator and the Subtraction of the Bosonic Electroweak Model: Gauge Fixing, the Slavnov–Taylor Identity and the Counterterms (simplified)</a>
 <!-- The bosonic electroweak model is renormalisable; after gauge fixing and ghosts the Slavnov–Taylor identity constrains the divergences to dimension-four gauge-invariant counterterms, and the four physical combinations renormalise $g$, $g_{\mathrm Y}$, $v$ and $m_h$, with no Yukawa, fermion or colour counterterm. -->
-
 ### The One-Loop Coefficient
 
 <a href="articles_physics_simplified/the-one-loop-coefficient-of-the-bosonic-electroweak-model-the-beta-functions-of-g-and-g-y-and-the-higgs-quartic_simplified.html">The One-Loop Coefficient of the Bosonic Electroweak Model: The Beta Functions of $g$ and $g_{\mathrm Y}$ and the Higgs Quartic (simplified)</a>
 <!-- At one loop the bosonic electroweak beta functions are $\beta_g=-\frac{43}{6}g^3/(16\pi^2)$, $\beta_{g_{\mathrm Y}}=+\frac16g_{\mathrm Y}^3/(16\pi^2)$, and the bosonic Higgs-quartic beta with no Yukawa or colour terms. -->
-
 ### What the Coefficient Is For
 
 <a href="articles_physics_simplified/what-the-coefficient-is-for-in-the-bosonic-electroweak-model-the-running-of-g-and-g-y-and-the-stability-of-the-potential_simplified.html">What the Coefficient Is For in the Bosonic Electroweak Model: The Running of $g$ and $g_{\mathrm Y}$ and the Stability of the Potential (simplified)</a>
 <!-- The bosonic electroweak beta functions make $g$ decrease and $g_{\mathrm Y}$ increase weakly toward the ultraviolet, so $\sin^2\theta_W$ grows; the positive Higgs quartic beta, with no top-Yukawa term, keeps the potential stable, leaving only a far-away triviality Landau pole. -->
-
 ### The Effective Theory
 
 <a href="articles_physics_simplified/the-effective-theory-of-the-bosonic-electroweak-model-the-derivative-cut-the-electroweak-chiral-lagrangian-and-the-matching-at-m-w_simplified.html">The Effective Theory of the Bosonic Electroweak Model: The Derivative Cut, the Electroweak Chiral Lagrangian and the Matching at $M_W$ (simplified)</a>
 <!-- Below $M_W$ the bosonic electroweak model reduces by a derivative cut to the photon effective theory plus the electroweak chiral Lagrangian for the Goldstone directions, with matching fixed by $g$, $g_{\mathrm Y}$ and $v$ and no spin-half, colour or Fermi operator. -->
-
 ### The Gauge Promotion, the Anomaly and the Axioms
 
 <a href="articles_physics_simplified/the-gauge-identity-the-anomaly-and-the-axioms-of-the-bosonic-electroweak-model_simplified.html">The Gauge Identity, the Anomaly and the Axioms of the Bosonic Electroweak Model (simplified)</a>
 <!-- The bosonic electroweak model is defined by four $\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$ connections, one scalar doublet, dimension-four locality and four parameters; the Slavnov–Taylor identity holds and the perturbative gauge anomaly vanishes identically because there are no chiral spin-half fields. -->
-
 ### From the Element to the Fluid Equations
 
 <a href="articles_physics_simplified/the-bosonic-electroweak-fluid-the-gauge-and-scalar-charts-and-the-multi-fluid-rule_simplified.html">The Bosonic Electroweak Fluid: The Gauge and Scalar Charts and the Multi-Fluid Rule (simplified)</a>
 <!-- The bosonic electroweak fluid has a gauge chart of four connections with four vorticities and a scalar chart of one modulus plus three eaten Goldstone directions; the multi-fluid rule gives four gauge-carrier fluids plus one scalar modulus fluid, with no spin-half or colour fluid. -->
-
 ### From the Fluid Equations to the Thermodynamic Equations
 
 <a href="articles_physics_simplified/the-bosonic-electroweak-thermodynamics-the-gauge-higgs-plasma-and-the-electroweak-phase-transition_simplified.html">The Bosonic Electroweak Thermodynamics: The Gauge-Higgs Plasma and the Electroweak Phase Transition (simplified)</a>
 <!-- The bosonic electroweak plasma has $12$ degrees of freedom in both phases and no spin-half or colour species; its one-loop finite-temperature potential has a Debye mass and a gauge-boson cubic barrier, giving a first-order critical temperature without any top-Yukawa term. -->
-
 ### The Informational Sector: Multi-Qubit Composition, Entanglement and Entropy
 
 <a href="articles_physics_simplified/the-informational-sector-in-the-bosonic-electroweak-model-the-real-doublet-the-gauge-redundancy-and-the-absence-of-entanglement-carriers_simplified.html">The Informational Sector in the Bosonic Electroweak Model: The Real Doublet, the Gauge Redundancy and the Absence of Entanglement Carriers (simplified)</a>
 <!-- The informational sector of the bosonic electroweak model is the gauge-singlet BRST cohomology of the gauge and scalar fields; the real doublet has one physical modulus plus three gauge Goldstones, and with no spin-half fields there are no qubit or colour entanglement carriers. -->
-
 ### Neighbouring Objects, Deformations and Branches Not Taken
 
 <a href="articles_physics_simplified/the-neighbouring-objects-of-the-bosonic-electroweak-model-electroweak-model-charged-proca-and-the-higgs-sector_simplified.html">The Neighbouring Objects of the Bosonic Electroweak Model: Electroweak Model, Charged Proca and the Higgs Sector (simplified)</a>
@@ -6220,7 +5917,6 @@ projected leaves a smaller exact display, and neither move owes an error bar. --
 
 <a href="articles_physics_simplified/branches-not-taken-in-the-bosonic-electroweak-model-fermions-yukawa-couplings-and-the-chiral-wall_simplified.html">Branches Not Taken in the Bosonic Electroweak Model: Fermions, Yukawa Couplings and the Chiral Wall (simplified)</a>
 <!-- The bosonic electroweak category does not take the fermion or Yukawa branches; crossing the chiral wall would add chiral spin-half fields, anomaly conditions, Yukawa matrices and mixing, raising the parameter count from four to seventeen, while the parent Standard Model keeps all of them intact. -->
-
 ### The Particular Cases
 
 <a href="articles_physics_simplified/the-particular-cases-of-the-bosonic-electroweak-model-charged-proca-the-higgs-sector-and-the-free-bosonic-layer_simplified.html">The Particular Cases of the Bosonic Electroweak Model: Charged Proca, the Higgs Sector and the Free Bosonic Layer (simplified)</a>
@@ -6234,7 +5930,6 @@ projected leaves a smaller exact display, and neither move owes an error bar. --
 
 <a href="articles_physics_simplified/the-free-bosonic-layer-maxwell-proca-and-klein-gordon_simplified.html">The Free Bosonic Layer: Maxwell, Proca and Klein–Gordon (simplified)</a>
 <!-- The free bosonic layer is the zero-coupling boundary of the bosonic electroweak model: free Maxwell ($A$, massless), free Proca ($W^\pm,Z$, masses $M_W,M_Z$) and free Klein–Gordon ($h$, mass $m_h$), with all vertices deleted and twelve physical states. -->
-
 ### Approximations
 
 <a href="articles_physics_simplified/the-classical-limit-of-the-bosonic-electroweak-model-alpha-pi-and-the-loop-expansion_simplified.html">The Classical Limit of the Bosonic Electroweak Model: $\alpha/\pi$ and the Loop Expansion (simplified)</a>
@@ -6266,8 +5961,6 @@ projected leaves a smaller exact display, and neither move owes an error bar. --
 
 <a href="articles_physics_simplified/the-stability-of-the-potential-the-bosonic-one-loop-effective-potential_simplified.html">The Stability of the Potential: The Bosonic One-Loop Effective Potential (simplified)</a>
 <!-- The bosonic electroweak potential is stable at one loop: gauge and scalar loops give positive contributions and the negative top-quark term that can destabilise the Standard Model vacuum is absent; the only UV issue is the Landau pole. -->
-
-
 ## Biquaternion Universe Quantum Chromodynamics (QCD)
 
 <!-- the strong sector written as a model of its own: one simple non-abelian group, the octet and the triplet
@@ -6524,7 +6217,6 @@ projected leaves a smaller exact display, and neither move owes an error bar. --
 
 <a href="articles_physics_simplified/the-neighbouring-objects-of-qcd-the-enlarged-carrier-the-octonions-and-the-primordial-su-4_simplified.html">The Neighbouring Objects of QCD: The Enlarged Carrier, the Octonions, and the Primordial SU(4) (simplified)</a>
 <!-- the enlarged carrier and its fourth direction as a leptoquark and not a colour; the octonions, whose automorphism group contains the colour group and costs associativity; the primordial SU(4) as this category's ultraviolet completion, which is why N_c=3 is imported; and holography and technicolour named as external analogies. -->
-
 #### Neighbouring Objects
 
 <!-- the objects the category cites and does not derive: the primordial SU(4) instanton as a matrix
@@ -6555,7 +6247,6 @@ projected leaves a smaller exact display, and neither move owes an error bar. --
 
 <a href="articles_physics_simplified/the-gauss-linking-number-is-parity-odd-a-nonzero-link-cannot-be-cp-invariant_simplified.html">The Gauss Linking Number Is Parity-Odd: A Nonzero Link Cannot Be CP-Invariant (simplified)</a>
 <!-- The Gauss linking number $Q_{\mathrm{link}}(\gamma_1,\gamma_2)=\frac{1}{4\pi}\oint_{\gamma_1}\oint_{\gamma_2}\frac{(\vec r_1-\vec r_2)\cdot(d\vec r_1\times d\vec r_2)}{\lvert\vec r_1-\vec r_2\rvert^{3}}$ is a pseudoscalar — odd under spatial inversion and under reversal of one component, even under charge conjugation — so $CP$ acts on it by a sign and any $CP$-invariant configuration must have $Q_{\mathrm{link}}=0$: the $CP$-even sector of the theory of links is the unlink. -->
-
 ### The Particular Cases
 
 <!-- the deletions with the ledger and the error bar: nine cases - pure Yang-Mills without quarks, quenched QCD, the
@@ -6606,7 +6297,6 @@ projected leaves a smaller exact display, and neither move owes an error bar. --
 
 <a href="articles_physics_simplified/the-quark-loop-is-the-whole-difference-what-quenching-removes-from-the-coefficient_simplified.html">The Quark Loop Is the Whole Difference: What Quenching Removes From the Coefficient (simplified)</a>
 <!-- the particular cases: quenching sets the fermion determinant to one, which at one loop deletes exactly $-\tfrac23N_f$ of $b_0=11-\tfrac23N_f$: the corner's error and the case's error are one number, $2$ of $11$ at three flavours and $4$ of $11$ at six, and the case is the corner read at one loop with a row removed. -->
-
 #### The non-relativistic corner: v/c→0
 
 <a href="articles_physics_simplified/the-corner-whose-expansion-parameter-is-another-corner-s-v-against-alpha-s_simplified.html">The Corner Whose Expansion Parameter Is Another Corner's: $v$ Against $\alpha_s$ (simplified)</a>
@@ -6626,7 +6316,6 @@ projected leaves a smaller exact display, and neither move owes an error bar. --
 
 <a href="articles_physics_simplified/the-octet-is-repulsive-plus-one-sixth-against-minus-four-thirds_simplified.html">The Octet Is Repulsive: $+\tfrac16$ Against $-\tfrac43$ (simplified)</a>
 <!-- the field equation: the same corner that binds the singlet at $-\tfrac43\alpha_s/r$ repels the octet at $+\tfrac16\alpha_s/r$, and no abelian theory can produce a sign flip from the same exchange because a $\mathrm{U}(1)$ charge has no second channel. -->
-
 #### The composite corner: ε_cls→0 then v→0
 
 <a href="articles_physics_simplified/the-ledger-of-two-collapses-in-a-non-abelian-theory-terms-that-survive-and-charges-that-precess_simplified.html">The Ledger of Two Collapses in a Non-Abelian Theory: Terms That Survive and Charges That Precess (simplified)</a>
@@ -6646,7 +6335,6 @@ projected leaves a smaller exact display, and neither move owes an error bar. --
 
 <a href="articles_physics_simplified/electric-screening-without-magnetic-screening-the-corner-s-one-classical-length_simplified.html">Electric Screening Without Magnetic Screening: The Corner's One Classical Length (simplified)</a>
 <!-- from the fluid equations to the thermodynamic equations: $\lambda_D$ is built from $kT$, $n$ and $g_s$ and is fully classical, while the magnetic screening length is not classical at all: it is generated at one loop and vanishes at the corner, so the corner has one screening length where QED's plasma is usually credited with two. -->
-
 #### The short-wavelength corner: ε_ad→0
 
 <a href="articles_physics_simplified/two-ratios-and-neither-is-z-alpha-the-photon-and-the-parton-in-one-corner_simplified.html">Two Ratios and Neither Is $Z\alpha$: The Photon and the Parton in One Corner (simplified)</a>
@@ -6663,7 +6351,6 @@ projected leaves a smaller exact display, and neither move owes an error bar. --
 
 <a href="articles_physics_simplified/colour-transparency-why-the-singlet-exponentiates-and-the-octet-does-not_simplified.html">Colour Transparency: Why the Singlet Exponentiates and the Octet Does Not (simplified)</a>
 <!-- the diagram and the cross section: the exponentiation survives only in the colour-singlet channel, so the corner's own resummation carries a selection rule: the same eikonal that sums for a colour-neutral pair fails for a coloured one, a refusal no abelian theory can state. -->
-
 #### The planar corner: 1/N→0
 
 <a href="articles_physics_simplified/the-planar-limit-and-the-two-small-parameters-at-n-equals-three_simplified.html">'t Hooft's Planar Limit: The Two Small Parameters at $N=3$ (simplified)</a>
@@ -6680,7 +6367,6 @@ projected leaves a smaller exact display, and neither move owes an error bar. --
 
 <a href="articles_physics_simplified/what-the-planar-limit-does-not-do-confinement-at-n-equals-three_simplified.html">What the Planar Limit Does Not Do: Confinement at $N=3$ (simplified)</a>
 <!-- neighbouring objects, deformations and branches not taken: the planar limit reorganises the series and confines nothing: it makes the meson narrow and the baryon heavy and leaves the string unexplained, which is why the corpus keeps the lattice beside it and why the corner's failure is a statement about what a counting can and cannot buy. -->
-
 #### The strong-coupling corner: 1/αₛ→0
 
 <a href="articles_physics_simplified/dimensional-transmutation-makes-two-coordinates-one_simplified.html">Dimensional Transmutation Makes Two Coordinates One (simplified)</a>
@@ -6700,7 +6386,6 @@ projected leaves a smaller exact display, and neither move owes an error bar. --
 
 <a href="articles_physics_simplified/why-the-angle-is-a-parameter-and-not-a-corner_simplified.html">Why the Angle Is a Parameter and Not a Corner (simplified)</a>
 <!-- the density and the action from the force: $\theta$ is bounded below $10^{-10}$ by the neutron's electric dipole moment and is still not a coordinate: an angle with a bound is a value, and its smallness is a fact about the vacuum rather than a knob a process turns. -->
-
 ## Biquaternion Universe Quantum Electrodynamics (QED)
 
 <!-- the electromagnetic sector written as a model of its own: one abelian group, one massless vector, the
@@ -6721,7 +6406,6 @@ projected leaves a smaller exact display, and neither move owes an error bar. --
 
 <a href="articles_physics_simplified/electromagnetism-as-a-particular-case-of-the-smeft-lagrangian-the-projection-the-decoupling-and-the-boundary-of-the-category_simplified.html">Electromagnetism as a Particular Case of the SMEFT Lagrangian: The Projection, the Decoupling, and the Boundary of the Category (simplified)</a>
 <!-- This category is the electromagnetic sector of the display, the display is the dimension-four term of the SMEFT Lagrangian, and the chain between them is four arrows long — remove the tower, project, decouple, transcribe — of which only the first two change a count. -->
-
 ### Fields, Representations and Admissible Terms
 
 <!-- one massless vector, one Dirac field per charged fermion, and an optional charged scalar; the group is
@@ -6747,7 +6431,6 @@ projected leaves a smaller exact display, and neither move owes an error bar. --
 
 <a href="articles_physics_simplified/the-completeness-of-the-abelian-list-why-no-other-dimension-four-piece-exists_simplified.html">The Completeness of the Abelian List: Why No Other Dimension-Four Piece Exists (simplified)</a>
 <!-- Every local, gauge-invariant, Lorentz-invariant dimension-four structure of the abelian content is one of seven — $F^{2}$, $F\tilde F$, $\bar\psi i\mathbf{g}_{\imath} D_{\imath}\psi$, $\bar\psi\psi$, $(D_{\imath}\Xi)^{\natural}(D_{\imath}\Xi)$, $\Xi^{\natural}\Xi$, $(\mathrm{Sc}\,\Xi^{\natural}\Xi)^{2}$ — and six are the list, the seventh a total derivative whose coefficient is the omitted $\theta$; no eighth exists because charge, dimension and Lorentz character exhaust the blocks and the redundancies remove only duplicates. -->
-
 #### Discrete Symmetries and the Real Structure
 
 <!-- the operations that are not continuous: charge conjugation as a real structure on the spinor module,
@@ -6777,7 +6460,6 @@ projected leaves a smaller exact display, and neither move owes an error bar. --
 
 <a href="articles_physics_simplified/the-hamiltonian-and-the-constraints-of-electrodynamics-gauss-law-as-a-first-class-constraint_simplified.html">The Hamiltonian and the Constraints of Electrodynamics: Gauss's Law as a First-Class Constraint (simplified)</a>
 <!-- $A_0$ has no canonical momentum, so $\Pi_0\approx0$ is primary; Gauss's law $G\equiv\partial_i\Pi_i-j_0\approx0$ is secondary, forced by preserving $\Pi_0$; both are first class, so each removes two phase-space directions and $\mathrm{DOF}=\tfrac12(2\cdot4-2\cdot2)=2$ — the two transverse polarisations. -->
-
 ### The Field Equation
 
 <!-- the four Maxwell equations as one biquaternion equation, the Dirac equation for the charged fermion,
@@ -6795,7 +6477,6 @@ projected leaves a smaller exact display, and neither move owes an error bar. --
 
 <a href="articles_physics_simplified/the-cokernel-of-maxwells-symbol-charge-conservation-and-the-second-condition-on-the-cone_simplified.html">The Cokernel of Maxwell's Symbol: Charge Conservation and the Second Condition on the Cone (simplified)</a>
 <!-- Charge conservation is the cokernel of Maxwell's symbol, and on the light cone it is only half of it: the second member is a selection rule that no conservation law supplies. Maxwell's equation $\tilde\nabla_\Phi\tilde F=-Z\tilde J_\Phi$ has a pure-vector unknown, so the symbol $L_{2\pi i\tilde\Upsilon_\Phi}$ maps three complex dimensions into four. The cokernel is the fourth dimension's cost: the conditions the equation places on its source. Off the cone, where the symbol is invertible in the algebra, the rank is three and the cokernel is one line. -->
-
 ### The Solutions
 
 <!-- the equations above solved. The exact solutions already stated in *The Particular Cases and
@@ -6805,7 +6486,6 @@ projected leaves a smaller exact display, and neither move owes an error bar. --
 
 <a href="articles_physics_simplified/the-coupled-dirac-equation-in-a-constant-potential_simplified.html">The Coupled Dirac Equation in a Constant Potential: The Translated Hyperboloid, the Absent Gap and the Covariant Charges (simplified)</a>
 <!-- the pure gradient and why constant coefficients are the only exact case; one addition to the wavevector and the pair at the shifted argument; the mass shell translated and not resized, with the guard that the norm of the sum is not the sum of the norms; the second-order reading at zero field strength; the conserved energy, momentum and the covariant orbital generator, the covariant energy exceeding the canonical one by $ϙA_tc$; and the formal status of the charges. -->
-
 ### The Applications
 
 <!-- what the solutions are for: the hydrogen atom, the external-field solutions, the Foldy–Wouthuysen
@@ -6814,7 +6494,6 @@ projected leaves a smaller exact display, and neither move owes an error bar. --
 
 <a href="articles_physics_simplified/the-classical-origin-of-g-2-in-biquaternionic-form_simplified.html">The Classical Origin of $g=2$ in Biquaternionic Form (simplified)</a>
 <!-- the convective theorem g=1, why convection cannot give 2, the algebraic factor two, and the anomaly. -->
-
 ### The Force on a Trajectory from the Guidance Equation
 
 <!-- the Lorentz four-force on a worldline, its biquaternion form and the power-force density; the charge
@@ -6829,7 +6508,6 @@ projected leaves a smaller exact display, and neither move owes an error bar. --
 
 <a href="articles_physics_simplified/exercise-the-electromagnetic-field-of-a-uniformly-moving-charge_simplified.html">Exercise: The Electromagnetic Field of a Uniformly Moving Charge (simplified)</a>
 <!-- For a charge in uniform motion the retarded position is available in closed form and gives the field about the present position, $\vec E=\frac{ϙ}{4\pi\epsilon}\frac{(\operatorname{sech}^{2}\theta_{\mathrm{rap}})\vec d}{D^3}$ with $D=\sqrt{d_\parallel^2+(\operatorname{sech}^{2}\theta_{\mathrm{rap}})d_\perp^2}$ and $\vec B=\vec v\times\vec E$ — a field of electric type, not null, with no radiation. -->
-
 ### The Promotion
 
 #### The Bracket
@@ -6855,7 +6533,6 @@ projected leaves a smaller exact display, and neither move owes an error bar. --
 
 <a href="articles_physics_simplified/the-fock-space-of-electrodynamics-two-statistics-and-two-transverse-polarisations_simplified.html">The Fock Space of Electrodynamics: Two Statistics and Two Transverse Polarisations (simplified)</a>
 <!-- The photon's covariant space is indefinite, and the Gupta–Bleuler condition leaves a positive-definite quotient with two transverse polarisations; the fermion's space is the antisymmetric wedge of its modes, with two spins per species and the antiparticle in the same algebra; the category's space is their tensor product with one vacuum. -->
-
 ### The Chain
 
 <!-- the vacuum and its amplitude, the correlators, the generating functional, the connected and 1PI
@@ -6871,7 +6548,6 @@ projected leaves a smaller exact display, and neither move owes an error bar. --
 
 <a href="articles_physics_simplified/the-two-propagators-of-electrodynamics-the-photon-gauge-parameter-and-the-dirac-inverse_simplified.html">The Two Propagators of Electrodynamics: The Photon, the Gauge Parameter, and the Dirac Inverse (simplified)</a>
 <!-- A propagator is the inverse of the quadratic operator, and electrodynamics has two of them: The photon's inverse exists for every $\xi$ because the operator is transverse, and only the transverse part is fixed by the action; the longitudinal part is the gauge choice, and amplitudes are independent of it. The fermion's inverse is the Dirac operator's, not the Klein–Gordon one's, and the difference is the spin structure that makes the trace table and the magnetic moment. -->
-
 ### The Diagram and the Cross Section
 
 <!-- two propagators and the vertex -ie gamma Q; the seagull only if the charged scalar is kept; the tree
@@ -6886,7 +6562,6 @@ projected leaves a smaller exact display, and neither move owes an error bar. --
 
 <a href="articles_physics_simplified/crossing-in-electrodynamics-one-amplitude-four-processes_simplified.html">Crossing in Electrodynamics: One Amplitude, Four Processes (simplified)</a>
 <!-- An amplitude is one analytic function of the Mandelstam variables, and moving a particle from the initial to the final state while reversing its quantum numbers is a continuation in one of them: $\mathcal M_{12\to34}(s,t,u)\to\mathcal M_{1\bar3\to\bar24}(s,t,u)$ with $s\to s$, $t\to t$, $u\to u$ continued and $s+t+u=\sum_i m_i^2$, so the coupling, the vertex and the diagrams are untouched, only the region changes, and the cross section does not cross. -->
-
 ### The Regulator and the Subtraction
 
 <!-- the divergence as a property of the counting; the regulator that preserves the Ward identity; the
@@ -6899,7 +6574,6 @@ projected leaves a smaller exact display, and neither move owes an error bar. --
 
 <a href="articles_physics_simplified/the-vector-ward-identity-and-why-the-charge-is-not-renormalised_simplified.html">The Vector Ward Identity and Why the Charge Is Not Renormalised (simplified)</a>
 <!-- The identity has three derivations. The path integral changes variables by a local phase, $\psi\to e^{2\pi iϙ\alpha}\psi$ and $A_\mu\to A_\mu-\partial_\mu\alpha$: the measure and the action are invariant, and the variation of the source terms gives the difference of the two fermion propagators, with a delta function at each fermion position. The Schwinger–Dyson route inserts the conserved current, $\partial_\mu J_\mu=0$, into the fermion propagator's equation, and the insertion is the vertex. -->
-
 ### The One-Loop Coefficient
 
 <!-- the fermion bubble and the transversality; the vertex correction and g-2=alpha/pi; the Uehling
@@ -6911,7 +6585,6 @@ projected leaves a smaller exact display, and neither move owes an error bar. --
 
 <a href="articles_physics_simplified/the-running-of-the-charge-the-thresholds-and-the-piecewise-coupling_simplified.html">The Running of the Charge: The Thresholds and the Piecewise Coupling (simplified)</a>
 <!-- The $\beta$ function integrates to $1/\alpha$ linear in $\ln\mu$, with slope $-\frac{2}{3\pi}\sum_fQ_f^{2}$ over the species lighter than the scale; each threshold bends the line and the coupling is piecewise, running from $\alpha^{-1}(0)=137.036$ to $\alpha^{-1}(m_Z)=127.952$: -->
-
 ### What the Coefficient Is For
 
 <!-- the running of alpha and the two thresholds; the anomalous magnetic moment; the Lamb shift; the
@@ -6920,7 +6593,6 @@ projected leaves a smaller exact display, and neither move owes an error bar. --
 
 <a href="articles_physics_simplified/what-the-one-loop-coefficient-is-for-in-electrodynamics_simplified.html">What the One-Loop Coefficient Is For in Electrodynamics: The Input, the Running, and the Two Measurements (simplified)</a>
 <!-- the input $\alpha^{-1}(0)$, the running to the $Z$ across nine thresholds, the moment and the Lamb shift as the two precision tests; **the shift is three one-loop terms — Uehling $-3.6487\times10^{-36}$, vertex $+1.3744\times10^{-34}$, magnetic the remainder — and the total's sign is the vertex's, not the vacuum polarisation's; the Uehling term is radius-free and coefficient-fixed, so it is the instrument; the scalar's addition is a quarter and the measurement bounds its mass rather than confirming it; steeper-at-short-range, larger-at-short-distance and $b>0$ are one fact in three variables** -->
-
 ### The Effective Theory
 
 <!-- the derivative cut p/Lambda and the dimension-four truncation; Euler-Heisenberg as the first
@@ -6944,7 +6616,6 @@ projected leaves a smaller exact display, and neither move owes an error bar. --
 
 <a href="articles_physics_simplified/scattering-for-the-quaternionic-dirac-operator-the-lippmann-schwinger-equation-the-radiation-condition-and-faddeevs-greens-function_simplified.html">Scattering for the Quaternionic Dirac Operator: The Lippmann–Schwinger Equation, the Radiation Condition and Faddeev's Green's Function (simplified)</a>
 <!-- The three-dimensional scattering problem for the quaternionic Dirac operator $D_3$ — incident wave, compactly supported quaternion potential, outgoing radiation condition — is equivalent to a Lippmann–Schwinger integral equation that has exactly one solution, and Faddeev's plane-wave conjugation turns the non-invertible symbol into an invertible one on the complex domain $\operatorname{Im}z>0$. -->
-
 ### The Gauge Promotion, the Anomaly and the Axioms
 
 <!-- the Ward-Takahashi identity and the transversality of the photon self-energy; the one charge in the
@@ -6960,7 +6631,6 @@ projected leaves a smaller exact display, and neither move owes an error bar. --
 
 <a href="articles_physics_simplified/the-current-algebra-of-electrodynamics-the-vector-the-axial-and-the-charge-in-the-polar-chart_simplified.html">The Current Algebra of Electrodynamics: The Vector, the Axial, and the Charge in the Polar Chart (simplified)</a>
 <!-- the two levels; superselection; the vector Schwinger term and the three-setting table; the axial anomaly with its coefficient and Goldberger–Treiman; **the axial Gordon companion with the two slots exchanged**, the vector putting the average in convection and the transfer in spin, and the axial reversing it because the axial vertex is real and the value exchange flips the weight part only; the polar chart; what is not claimed -->
-
 ### From the Element to the Fluid Equations
 
 <!-- three charts, one per charged carrier: the scalar density and momentum, the spin-half frame with no
@@ -6971,7 +6641,6 @@ projected leaves a smaller exact display, and neither move owes an error bar. --
 
 <a href="articles_physics_simplified/the-electrodynamic-fluid-three-charts-and-the-multi-fluid-rule_simplified.html">The Electrodynamic Fluid: Three Carrier Charts, the Common Connection, and the Multi-Fluid Rule (simplified)</a>
 <!-- One charged fluid has three equivalent descriptions, and the gauge field enters the polar one as a shift of the phase gradient: $v_\mu=(1/m)(\partial_\mu\varsigma-ϙ A_\mu)$, $j_\mu=ϙ\,\psi^{\natural}\psi\,v_\mu$, $\partial_\mu j_\mu=0$, and $m v_\nu\partial_\nu v_\mu=ϙ F_{\mu\nu}v_\nu-\partial_\mu\Pi$ with $\Pi$ the pressure's contribution, $\partial_\mu\Pi=(1/n)\partial_\mu p$. Several species obey one rule: one flow each, one common field, one neutrality constraint. -->
-
 ### From the Fluid Equations to the Thermodynamic Equations
 
 <!-- the classical coherent mode has p=epsilon; the quantised closure is a trace over the Fock space, with
@@ -6985,7 +6654,6 @@ projected leaves a smaller exact display, and neither move owes an error bar. --
 
 <a href="articles_physics_simplified/the-photon-gas-and-the-pair-plasma-two-statistics-and-one-temperature_simplified.html">The Photon Gas and the Pair Plasma: Two Statistics and One Temperature (simplified)</a>
 <!-- The photon gas contributes two polarisations and $aT^4$; the pair plasma contributes two species with opposite chemical potentials, and neutrality gives $\mu=0$: $\varepsilon_\gamma=aT^{4}$, $n_\gamma=16\pi\zeta(3)(T)^{3}$, $\varepsilon_{e^{+}e^{-}}=\frac78\varepsilon_\gamma$ and $n_{e^{-}}=\frac34 n_\gamma$ per species, so the mixture has $g_{*}=2+\frac78\times4=5.5$. The pair's total energy is $\frac74\varepsilon_\gamma$ and the mixture's is $(1+\frac74)aT^4=\frac{11}{4}aT^4=g_*\,aT^4/2$. -->
-
 ### The Informational Sector: Multi-Qubit Composition, Entanglement and Entropy
 
 <!-- **The instance whose two sides are different carriers**, and the only one where the reduction is over a
@@ -7008,7 +6676,6 @@ projected leaves a smaller exact display, and neither move owes an error bar. --
 
 <a href="articles_physics_simplified/the-informational-sector-in-electrodynamics-the-relativistic-qubit-the-non-copy-reduction-and-frame-dependence_simplified.html">The Informational Sector in Electrodynamics: The Relativistic Qubit, the Non-Copy Reduction, and Frame Dependence (simplified)</a>
 <!-- This is the only instance whose two sides are different carriers — a spin index and a helicity index — so the reduction is over a factor that is not a copy; and the frame dependence of entanglement is exactly the little group, invariant at sharp momentum and moving only through a momentum average. -->
-
 ### Neighbouring Objects, Deformations and Branches Not Taken
 
 #### Neighbouring Objects
@@ -7039,7 +6706,6 @@ projected leaves a smaller exact display, and neither move owes an error bar. --
 
 <a href="articles_physics_simplified/subluminal-and-superluminal-electromagnetic-waves-in-biquaternionic-form_simplified.html">Subluminal and Superluminal Electromagnetic Waves in Biquaternionic Form (simplified)</a>
 <!-- The free Maxwell equation has undistorted progressive solutions with non-null invariants — a subluminal family obeying a massive dispersion relation and a superluminal X-wave — and, written as the spinor bilinear $F=-\tilde\Xi\vec e_z\tilde\Xi^\natural$, it is a non-linear Dirac–Hestenes equation whose two constraints collapse to one real coefficient, from which the programme extracts a lepton mass spectrum that is a proposal rather than a derivation. -->
-
 #### Branches Not Taken
 
 <!-- to write: the Proca massive vector, the pair-free truncation, the topological mass and the other
@@ -7097,7 +6763,6 @@ projected leaves a smaller exact display, and neither move owes an error bar. --
 
 <a href="articles_physics_simplified/the-electron-clock-as-a-literal-object_simplified.html">The Electron Clock as a Literal Object: What the Path Supplies and What It Cannot (simplified)</a>
 <!-- The electron's trembling is taken literally as a path — and only as a path, since every coupling it has goes through the period averages, as a hypothesis and not as a result: a massless charge circulating at the unit speed on a null helix of radius $1/(4\pi\nu_{m_e})$ about a timelike centreline, with angular frequency $4\pi\nu_{m_e}$ and period $1/(2\nu_{m_e})=4.0466\times10^{-21}$ s, whose Dirac current is the period average, whose spin is the helix's orbital angular momentum $\hbar/2=1/(4\pi)$, and whose rest energy is the rotation's projection on the spin. -->
-
 ### Approximations
 
 <!-- archived: the approximation articles of this section are moved to
@@ -7142,7 +6807,6 @@ projected leaves a smaller exact display, and neither move owes an error bar. --
 
 <a href="articles_physics_simplified/the-lagrangian-and-the-proca-equation-in-the-non-quantum-limit_simplified.html">The Lagrangian and the Proca Equation in the Non-Quantum Limit (simplified)</a>
 <!-- In the Proca action the amplitude's kinetic term and the mass term carry the same derivative count and are both of order $\nu_m^{2}$ for every solution, so deleting one is not an approximation but a change of theory: in this chart no non-quantum limit exists, and the obstruction is visible in two coefficients of one display. -->
-
 #### The non-relativistic corner: v/c→0
 
 <a href="articles_physics_simplified/four-coefficients-at-the-electron-mass-c-f-c-d-c-s-and-the-contact-term_simplified.html">Four Coefficients at the Electron Mass: $c_F$, $c_D$, $c_S$ and the Contact Term (simplified)</a>
@@ -7185,7 +6849,6 @@ projected leaves a smaller exact display, and neither move owes an error bar. --
 
 <a href="articles_physics_simplified/landau-levels-in-biquaternionic-form_simplified.html">Landau Levels in Biquaternionic Form (simplified)</a>
 <!-- the charged particle in the framework; the Landau condition; the symmetric representative and the guiding centre; degeneracy and the flux quantum; spin, and what is not here. -->
-
 #### The composite corner: ε_cls→0 then v→0
 
 <a href="articles_physics_simplified/the-ledger-of-two-collapses-which-two-of-the-four-terms-survive_simplified.html">The Ledger of Two Collapses: Which Two of the Four Terms Survive (simplified)</a>
@@ -7202,7 +6865,6 @@ projected leaves a smaller exact display, and neither move owes an error bar. --
 
 <a href="articles_physics_simplified/debye-screening-the-debye-length-and-where-h-re-enters-a-classical-length_simplified.html">Debye Screening: $\lambda_D$ and Where $h$ Re-enters a Classical Length (simplified)</a>
 <!-- from the fluid equations to the thermodynamic equations: $\lambda_D=\sqrt{\epsilon_0kT/ne^2}$ is built from $k$ and $e$ and not from $h$, so the corner's one thermodynamic length is fully classical; the article shows where $h$ returns – the degeneracy pressure at high density – and why the corner's thermodynamics stops at the ideal gas. -->
-
 #### The short-wavelength corner: ε_ad→0
 
 <a href="articles_physics_simplified/two-ratios-that-are-not-one-the-wavelength-ratio-of-the-photon-and-the-compton-wavelength-of-the-electron_simplified.html">Two Ratios That Are Not One: $\lambda/L$ for the Photon and $\lambda_m/(2\pi L)=Z\alpha$ for the Electron (simplified)</a>
@@ -7219,7 +6881,6 @@ projected leaves a smaller exact display, and neither move owes an error bar. --
 
 <a href="articles_physics_simplified/bloch-nordsieck-at-one-loop-the-double-log-the-corner-produces_simplified.html">Bloch–Nordsieck at One Loop: The Double Log the Corner Produces (simplified)</a>
 <!-- the one-loop coefficient: the soft double log $-\frac{\alpha}{\pi}\ln^2$ falls out of the eikonal at one loop without a diagram being drawn, which is the corner's own route to a loop coefficient and the reason its exponentiation is not an assumption. -->
-
 #### The low-energy corner: p/Λ→0
 
 <a href="articles_physics_simplified/lambda-equals-the-electron-mass-against-the-projections-m-w-two-cuts-that-must-not-be-confused_simplified.html">$\Lambda=m_e$ Against the Projection's $M_W$: Two Cuts That Must Not Be Confused (simplified)</a>
@@ -7239,7 +6900,6 @@ projected leaves a smaller exact display, and neither move owes an error bar. --
 
 <a href="articles_physics_simplified/the-photon-gas-at-dimension-eight-alpha-squared-t-over-m-e-to-the-fourth-and-the-casimir-coefficient_simplified.html">The Photon Gas at Dimension Eight: $\alpha^2(T/m_e)^4$ and the Casimir Coefficient (simplified)</a>
 <!-- from the fluid equations to the thermodynamic equations: Stefan--Boltzmann acquires a relative correction of order $\alpha^2(T/m_e)^4$, and the Casimir free energy is the same coefficient at $T\to0$; the corner's thermodynamics is the free photon gas plus one number, and that number is the corner's. -->
-
 ## Biquaternion Universe Quantum Chromodynamics with Electrodynamics (QCD+QED)
 
 <!-- particular case of the Standard Model: the strong and electromagnetic sectors together, with the weak sector deleted. Keeps the gluon octet, the photon, nine charged fermions with colour, the six quark masses, three charged-lepton masses and the theta term; no scalar; twelve parameters. Twenty-one sections in the common order, with one synthesis article per section. -->
@@ -7248,7 +6908,6 @@ projected leaves a smaller exact display, and neither move owes an error bar. --
 
 <a href="articles_physics_simplified/origin-of-the-model-the-strong-electromagnetic-projection-and-the-deletion-of-the-weak-sector_simplified.html">Origin of the Model: The Strong-Electromagnetic Projection and the Deletion of the Weak Sector (simplified)</a>
 <!-- QCD+QED is the Standard Model restricted to $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{\mathrm{em}}$ by deleting the weak sector: it keeps the gluon octet, the photon, nine charged fermion species, nine masses, two couplings and $\theta_{\mathrm{QCD}}$, with no scalar, giving twelve parameters. -->
-
 ### Fields, Representations and Admissible Terms
 
 <a href="articles_physics_simplified/the-fields-and-admissible-terms-of-qcd-plus-qed-the-octet-the-photon-the-triplet-and-the-dimension-four-list_simplified.html">The Fields and Admissible Terms of QCD+QED: The Octet, the Photon, the Triplet and the Dimension-Four List (simplified)</a>
@@ -7259,7 +6918,6 @@ projected leaves a smaller exact display, and neither move owes an error bar. --
 
 <a href="articles_physics_simplified/the-content-and-coefficients-of-qcd-plus-qed-nine-vectors-nine-charged-fermions-and-twelve-parameters_simplified.html">The Content and Coefficients of QCD+QED: Nine Vectors, Nine Charged Fermions and Twelve Parameters (simplified)</a>
 <!-- QCD+QED has nine gauge fields, nine charged fermion species and twelve parameters: eight gluons plus one photon, six coloured quarks plus three charged leptons, and two couplings plus nine masses plus $\theta_{\mathrm{QCD}}$. -->
-
 ### The Density and the Action from the Force
 
 <a href="articles_physics_simplified/the-density-and-the-action-of-qcd-plus-qed-two-curvatures-one-dirac-term-and-the-theta-term_simplified.html">The Density and the Action of QCD+QED: Two Curvatures, One Dirac Term and the Theta Term (simplified)</a>
@@ -7270,12 +6928,10 @@ projected leaves a smaller exact display, and neither move owes an error bar. --
 
 <a href="articles_physics_simplified/the-complete-lagrangian-density-of-qcd-plus-qed_simplified.html">The Complete Lagrangian Density of QCD+QED (simplified)</a>
 <!-- The complete QCD+QED density is two curvature squares, one covariant Dirac term for six coloured quarks and three charged leptons with nine Dirac masses, and the theta term, with twelve parameters and no scalar or weak sector. -->
-
 ### The Field Equation
 
 <a href="articles_physics_simplified/the-field-equation-of-qcd-plus-qed-yang-mills-with-a-colour-current-and-maxwell-with-an-electric-current_simplified.html">The Field Equation of QCD+QED: Yang–Mills with a Colour Current and Maxwell with an Electric Current (simplified)</a>
 <!-- Varying the QCD+QED action gives Yang–Mills sourced by the quark colour current, Maxwell sourced by the electric current of all nine charged species, and the Dirac equation for each of them. $D_\mu$ is the covariant derivative with both $g_sT^aG^a_\mu$ (quarks) and $eQ_\psi A_\mu$ (all charged fermions). There is no scalar equation. -->
-
 ### The Solutions
 
 <a href="articles_physics_simplified/the-solutions-of-qcd-plus-qed-instantons-the-theta-vacuum-and-the-coulomb-field_simplified.html">The Solutions of QCD+QED: Instantons, the Theta Vacuum and the Coulomb Field (simplified)</a>
@@ -7283,7 +6939,6 @@ projected leaves a smaller exact display, and neither move owes an error bar. --
 
 <a href="articles_physics_simplified/the-classical-solutions-of-qcd-plus-qed-plane-waves-coulomb-fields-and-the-non-abelian-vacuum_simplified.html">The Classical Solutions of QCD+QED: Plane Waves, Coulomb Fields and the Non-Abelian Vacuum (simplified)</a>
 <!-- The classical solutions are plane waves for photon and gluon, Coulomb fields for electric charge, a perturbative colour-Coulomb potential, and a winding-numbered non-abelian vacuum that the photon does not have. -->
-
 ### The Applications
 
 <a href="articles_physics_simplified/the-applications-of-qcd-plus-qed-the-parton-model-jets-and-hadron-structure_simplified.html">The Applications of QCD+QED: The Parton Model, Jets and Hadron Structure (simplified)</a>
@@ -7291,7 +6946,6 @@ projected leaves a smaller exact display, and neither move owes an error bar. --
 
 <a href="articles_physics_simplified/the-applications-of-qcd-plus-qed-bound-states-compton-scattering-and-radiative-corrections_simplified.html">The Applications of QCD+QED: Bound States, Compton Scattering and Radiative Corrections (simplified)</a>
 <!-- At low energy QCD+QED binds $e^+e^-$ and $q\bar q$ via Coulombic potentials, scatters photons through Klein–Nishina-type amplitudes, and corrects precision observables through one-loop diagrams of the nine charged species. -->
-
 ### The Force on a Trajectory from the Guidance Equation
 
 <a href="articles_physics_simplified/the-force-on-a-trajectory-in-qcd-plus-qed-the-wong-equation-and-the-lorentz-force-together_simplified.html">The Force on a Trajectory in QCD+QED: The Wong Equation and the Lorentz Force Together (simplified)</a>
@@ -7299,17 +6953,14 @@ projected leaves a smaller exact display, and neither move owes an error bar. --
 
 <a href="articles_physics_simplified/the-quark-trajectory-in-qcd-plus-qed-colour-precession-and-electric-acceleration_simplified.html">The Quark Trajectory in QCD+QED: Colour Precession and Electric Acceleration (simplified)</a>
 <!-- A quark accelerates electrically under the Lorentz force with constant charge $Q_f$, while its colour charge precesses in the adjoint under the gluon potential with conserved norm; the photon never rotates colour. -->
-
 ### The Promotion
 
 <a href="articles_physics_simplified/the-promotion-of-the-quark-gluon-photon-system-mode-expansions-gauge-fixing-and-the-ghosts_simplified.html">The Promotion of the Quark-Gluon-Photon System: Mode Expansions, Gauge Fixing and the Ghosts (simplified)</a>
 <!-- Quantising QCD+QED needs gauge fixing for both factors and Faddeev–Popov ghosts only for the colour factor; the physical content is eighteen massless gauge-boson states and eighty-four massive fermionic states. -->
-
 ### The Chain
 
 <a href="articles_physics_simplified/the-chain-of-qcd-plus-qed-the-generating-functional-the-colour-and-electric-traces-and-the-cross-section_simplified.html">The Chain of QCD+QED: The Generating Functional, the Colour and Electric Traces and the Cross Section (simplified)</a>
 <!-- The route from the QCD+QED action to a cross-section goes through the generating functional with sources for the nine gauge fields and nine charged species, LSZ reduction to amplitudes, factorisation of colour and electric traces, and the averaged squared-amplitude cross-section formula. -->
-
 ### The Diagram and the Cross Section
 
 <a href="articles_physics_simplified/the-qcd-plus-qed-feynman-rules-three-propagators-the-quark-gluon-and-quark-photon-vertices-and-the-tree-amplitudes_simplified.html">The QCD+QED Feynman Rules: Three Propagators, the Quark-Gluon and Quark-Photon Vertices and the Tree Amplitudes (simplified)</a>
@@ -7317,7 +6968,6 @@ projected leaves a smaller exact display, and neither move owes an error bar. --
 
 <a href="articles_physics_simplified/the-tree-amplitudes-of-qcd-plus-qed-quark-scattering-compton-scattering-and-pair-annihilation_simplified.html">The Tree Amplitudes of QCD+QED: Quark Scattering, Compton Scattering and Pair Annihilation (simplified)</a>
 <!-- Tree amplitudes in QCD+QED are sums of exchange or annihilation diagrams whose colour factor from $T^a,f^{abc}$ and charge factor from $Q_\psi,e$ factorise; there is no photon self-vertex, no mixed vertex, and no weak or scalar diagram. -->
-
 ### The Regulator and the Subtraction
 
 <a href="articles_physics_simplified/the-regulator-and-the-subtraction-of-qcd-plus-qed-the-lattice-the-ward-identity-and-the-slavnov-taylor-identity_simplified.html">The Regulator and the Subtraction of QCD+QED: The Lattice, the Ward Identity and the Slavnov–Taylor Identity (simplified)</a>
@@ -7325,7 +6975,6 @@ projected leaves a smaller exact display, and neither move owes an error bar. --
 
 <a href="articles_physics_simplified/the-counterterms-of-qcd-plus-qed-two-couplings-nine-masses-and-the-theta-term_simplified.html">The Counterterms of QCD+QED: Two Couplings, Nine Masses and the Theta Term (simplified)</a>
 <!-- QCD+QED counterterms renormalise two couplings, nine masses and the fields (including colour ghosts); the theta term needs no perturbative counterterm, and no gluon mass, photon mass, mixed photon–gluon, scalar, weak, neutrino or CKM counterterm exists. -->
-
 ### The One-Loop Coefficient
 
 <a href="articles_physics_simplified/the-one-loop-coefficient-of-qcd-plus-qed-the-two-beta-functions-the-sign-of-b-0-and-the-screening-of-alpha_simplified.html">The One-Loop Coefficient of QCD+QED: The Two Beta Functions, the Sign of $b_0$ and the Screening of $\alpha$ (simplified)</a>
@@ -7333,12 +6982,10 @@ projected leaves a smaller exact display, and neither move owes an error bar. --
 
 <a href="articles_physics_simplified/the-mixed-one-loop-contributions-quark-loops-in-the-photon-self-energy-and-charged-loop-corrections-to-the-gluon_simplified.html">The Mixed One-Loop Contributions: Quark Loops in the Photon Self-Energy and Charged-Loop Corrections to the Gluon (simplified)</a>
 <!-- The two gauge sectors meet through the charged quark loop: it screens the photon with weight $N_cQ_f^2$ and contributes to the gluon self-energy with weight $T_R=\tfrac12$ independent of charge. Gluon–photon two-point mixing vanishes because $\mathrm{Tr}(T^a)=0$. -->
-
 ### What the Coefficient Is For
 
 <a href="articles_physics_simplified/what-the-coefficient-is-for-in-qcd-plus-qed-asymptotic-freedom-the-running-of-alpha-and-the-scale_simplified.html">What the Coefficient Is For in QCD+QED: Asymptotic Freedom, the Running of $\alpha$ and the Scale (simplified)</a>
 <!-- $b_0=7>0$ makes the colour coupling decrease at short distances (asymptotic freedom) and generates $\Lambda_{\mathrm{QCD}}$, while $b_{\mathrm{em}}=32/3>0$ makes the electric coupling increase logarithmically (screening), leaving the photon long-ranged. -->
-
 ### The Effective Theory
 
 <a href="articles_physics_simplified/the-effective-theory-of-qcd-plus-qed-chiral-perturbation-theory-euler-heisenberg-and-the-matching-at-the-decoupling-scale_simplified.html">The Effective Theory of QCD+QED: Chiral Perturbation Theory, Euler–Heisenberg and the Matching at the Decoupling Scale (simplified)</a>
@@ -7346,27 +6993,22 @@ projected leaves a smaller exact display, and neither move owes an error bar. --
 
 <a href="articles_physics_simplified/the-threshold-scales-of-qcd-plus-qed-the-electron-threshold-and-the-qcd-scale_simplified.html">The Threshold Scales of QCD+QED: The Electron Threshold and the QCD Scale (simplified)</a>
 <!-- The two principal thresholds of QCD+QED are the electron mass $m_e\simeq0.511\ \mathrm{MeV}$ and the generated QCD scale $\Lambda_{\mathrm{QCD}}\sim200\text{--}300\ \mathrm{MeV}$; together with the other fermion masses they are the only thresholds, with no weak or scalar scale. -->
-
 ### The Gauge Promotion, the Anomaly and the Axioms
 
 <a href="articles_physics_simplified/the-gauge-identity-the-anomaly-and-the-axioms-of-qcd-plus-qed_simplified.html">The Gauge Identity, the Anomaly and the Axioms of QCD+QED (simplified)</a>
 <!-- Vector-like fermions make QCD+QED gauge-anomaly-free and conserve both gauge currents; the axial anomaly remains and is the origin of the theta term and the $\pi^0\gamma\gamma$ coupling. Because the fermions are vector-like (left and right in the same representation with the same charge), left and right cancel pairwise for every diagram: colour–colour–colour, colour–colour–photon, photon–photon–photon, and gravitational. No new fields, scalars or Green–Schwarz mechanism are required. -->
-
 ### From the Element to the Fluid Equations
 
 <a href="articles_physics_simplified/the-qcd-plus-qed-fluid-the-gluon-quark-photon-and-charged-lepton-charts-and-the-multi-fluid-rule_simplified.html">The QCD+QED Fluid: The Gluon, Quark, Photon and Charged-Lepton Charts and the Multi-Fluid Rule (simplified)</a>
 <!-- The QCD+QED fluid is a multi-fluid system with four charts — gluon, quark, photon and charged lepton — whose summed stress-energy and summed electric current are conserved, whose colour current is covariantly conserved with the gluon field, and with no scalar, weak or neutrino chart. -->
-
 ### From the Fluid Equations to the Thermodynamic Equations
 
 <a href="articles_physics_simplified/the-qcd-plus-qed-thermodynamics-the-quark-gluon-plasma-the-pair-plasma-and-the-equation-of-state_simplified.html">The QCD+QED Thermodynamics: The Quark-Gluon Plasma, the Pair Plasma and the Equation of State (simplified)</a>
 <!-- At high temperature QCD+QED is a quark–gluon plasma with the photon and charged leptons and $g_*=18+\tfrac78\cdot84=91.5$; at $T\sim m_e$ it is an electron–positron–photon pair plasma with $g_*=5.5$; below $m_e$ only the photon gas remains. There is no weak, scalar or neutrino transition. -->
-
 ### The Informational Sector: Multi-Qubit Composition, Entanglement and Entropy
 
 <a href="articles_physics_simplified/the-informational-sector-in-qcd-plus-qed-colour-confinement-charge-superselection-and-the-loss-of-partonic-information_simplified.html">The Informational Sector in QCD+QED: Colour Confinement, Charge Superselection and the Loss of Partonic Information (simplified)</a>
 <!-- Physical states are colour singlets with definite electric charge, quark number and lepton number; hadronization erases partonic colour, spin and flavour correlations, and no weak or neutrino channel exists to carry them away. -->
-
 ### Neighbouring Objects, Deformations and Branches Not Taken
 
 <a href="articles_physics_simplified/the-neighbouring-objects-of-qcd-plus-qed-pure-qcd-pure-quantum-electrodynamics-and-the-standard-model_simplified.html">The Neighbouring Objects of QCD+QED: Pure QCD, Pure Quantum Electrodynamics and the Standard Model (simplified)</a>
@@ -7377,7 +7019,6 @@ projected leaves a smaller exact display, and neither move owes an error bar. --
 
 <a href="articles_physics_simplified/deformations-of-qcd-plus-qed-adding-a-scalar-adding-a-weak-boson-and-the-return-to-the-standard-model_simplified.html">Deformations of QCD+QED: Adding a Scalar, Adding a Weak Boson and the Return to the Standard Model (simplified)</a>
 <!-- Adding a scalar or a weak boson deforms QCD+QED in definite ways; adding the chiral weak group together with the scalar doublet, neutrinos and CKM returns the Standard Model, and deleting those returns QCD+QED. -->
-
 ### The Particular Cases
 
 <a href="articles_physics_simplified/the-particular-cases-of-qcd-plus-qed-pure-yang-mills-quantum-electrodynamics-and-the-free-layer_simplified.html">The Particular Cases of QCD+QED: Pure Yang–Mills, Quantum Electrodynamics and the Free Layer (simplified)</a>
@@ -7394,7 +7035,6 @@ projected leaves a smaller exact display, and neither move owes an error bar. --
 
 <a href="articles_physics_simplified/the-quenched-and-theta-zero-cases-one-fermion-loop-removed-and-cp-conserving-qcd-plus-qed_simplified.html">The Quenched and Theta-Zero Cases: One Fermion Loop Removed and CP-Conserving QCD+QED (simplified)</a>
 <!-- The quenched case removes closed fermion loops (giving $b_0=11$ and losing unitarity); the theta-zero case sets $\theta_{\mathrm{QCD}}=0$ (giving CP-conserving QCD+QED with eleven parameters and no axion). -->
-
 ### Approximations
 
 <a href="articles_physics_simplified/the-classical-limit-of-qcd-plus-qed-two-couplings-two-loop-weights-and-one-budget_simplified.html">The Classical Limit of QCD+QED: Two Couplings, Two Loop Weights and One Budget (simplified)</a>
@@ -7435,7 +7075,6 @@ projected leaves a smaller exact display, and neither move owes an error bar. --
 
 <a href="articles_physics_simplified/the-angle-the-classical-limit-cannot-see-in-qcd-plus-qed-why-theta-is-a-total-derivative-until-the-loop_simplified.html">The Angle the Classical Limit Cannot See in QCD+QED: Why $\theta$ Is a Total Derivative Until the Loop (simplified)</a>
 <!-- The QCD theta term $\theta_{\mathrm{QCD}}g_s^2G\tilde G/(32\pi^2)$ is a total derivative $\theta\partial_\mu K^\mu$ and integrates to $\theta Q_{\mathrm{top}}\in 2\pi\mathbb Z$-valued topological charge; it is invisible classically and perturbatively in the trivial sector, becoming physical through instantons and the one-loop axial anomaly, while there is no electromagnetic theta angle and no weak CKM phase. -->
-
 ## Biquaternion Universe Gravity and Cosmology
 
 ### The Frame, the Metric and the Connection
@@ -7463,7 +7102,6 @@ projected leaves a smaller exact display, and neither move owes an error bar. --
 
 <a href="articles_physics_simplified/the-connection-is-a-derivation_simplified.html">The Connection Is a Derivation (simplified)</a>
 <!-- derivations inner and six-dimensional; product-preserving iff derivation-valued; the corpus's connection already qualifies; the scalar direction is a dilation; the contorsion is the residual -->
-
 ### The Linearised Field, the Waves and the Exact Sub-class
 
 <a href="articles_physics_simplified/linearized-gravity-in-biquaternionic-form_simplified.html">Linearized Gravity in Biquaternionic Form (simplified)</a>
@@ -7477,7 +7115,6 @@ projected leaves a smaller exact display, and neither move owes an error bar. --
 
 <a href="articles_physics_simplified/the-kerr-schild-sub-class-and-the-vacuum-wave_simplified.html">The Kerr–Schild Sub-class and the Vacuum Wave (simplified)</a>
 <!-- The Kerr–Schild family $g_{\imath\jmath}=\delta_{\imath\jmath}+2h\ell_{\imath}\ell_{\jmath}$ with $\sum_{\imath}\ell_{\imath}^{2}=0$ is the orbit of the flat form under a shear along a null direction, whose generator $N$ is square-zero because the null direction is a zero divisor; that one vanishing produces, in four places, the properties usually listed separately — affineness in $h$, unimodularity, the closed-form inverse, and the fixed null direction — and with $\ell$ constant and $h$ harmonic it yields a vacuum gravitational wave that the local-scale route provably cannot produce. -->
-
 ### The Newman–Penrose Formalism
 
 <a href="articles_physics_simplified/newman-penrose-and-general-relativity-the-equivalence-that-is-a-change-of-basis_simplified.html">Newman–Penrose and General Relativity: The Equivalence That Is a Change of Basis (simplified)</a>
@@ -7491,7 +7128,6 @@ projected leaves a smaller exact display, and neither move owes an error bar. --
 
 <a href="articles_physics_simplified/the-gap_simplified.html">The Gap: Three Native Objects and Three Transcribed (simplified)</a>
 <!-- the ledger once, itemised: native, the four legs as zero divisors and rank-one matrices, the identity with the matrix-unit basis, the multiplication table, the block-antidiagonal pairing, the trace criterion, the sphere of idempotents and the link, the dyad and its normalization, the inner products and the interval, the bivector for the connection's values, and the spinor module $S$; not native, the connection, the curvature and the dynamics with the global structure, in increasing order of severity; and the notation of the section in one table. -->
-
 ### The Field Equations, the Action and the Quantisation
 
 <a href="articles_physics_simplified/the-einstein-field-equations-in-the-biquaternion-framework-the-linearised-dictionary-and-the-non-linear-gap_simplified.html">The Einstein Field Equations in the Biquaternion Framework: The Linearised Dictionary and the Non-Linear Gap (simplified)</a>
@@ -7516,7 +7152,6 @@ projected leaves a smaller exact display, and neither move owes an error bar. --
 
 <a href="articles_physics_simplified/quantum-gravity-in-the-biquaternion-framework-the-two-sided-obstruction-and-the-modular-temperature_simplified.html">Quantum Gravity in the Biquaternion Framework: The Two-Sided Obstruction and the Modular Temperature (simplified)</a>
 <!-- what quantisation of the gravitational sector would require; why the representative quantisation does not transfer, one-sided against two-sided; established, what the quantisation programme can build on; obstacles with a known route; obstacles with no route yet; the modular route to a horizon temperature; the ledger; the gaps in order. -->
-
 ### The Source: Matter Into the Frame
 
 <a href="articles_physics_simplified/matter-into-the-frame-the-variation-that-defines-the-source_simplified.html">Matter Into the Frame: The Variation That Defines the Source (simplified)</a>
@@ -7548,7 +7183,6 @@ projected leaves a smaller exact display, and neither move owes an error bar. --
 
 <a href="articles_physics_simplified/the-newtonian-limit-closing-the-chain_simplified.html">The Newtonian Limit: Closing the Chain (simplified)</a>
 <!-- The chain from a static density to Newton's potential closes — $\rho\to\bar h_{00}=4M/r\to g_{00}=-(1-r_{s}/r)\to\xi_{\mathrm{grv}}=-M/r$ — with one constant calibrated rather than chosen and $\gamma=1$ produced for free, but the head of the chain, the equation $\Box_\Phi\bar h_{\imath\jmath}=-16\pi T_{\imath\jmath}$, is transcribed and not derived. -->
-
 ### Horizons and Their Thermodynamics
 
 <a href="articles_physics_simplified/horizons-without-a-global-structure_simplified.html">Horizons Without a Global Structure (simplified)</a>
@@ -7574,7 +7208,6 @@ projected leaves a smaller exact display, and neither move owes an error bar. --
 
 <a href="articles_physics_simplified/the-modular-hamiltonian-and-the-first-law-of-entanglement-in-biquaternionic-form_simplified.html">The Modular Hamiltonian and the First Law of Entanglement in Biquaternionic Form (simplified)</a>
 <!-- the modular Hamiltonian; the first law of entanglement; the relative modular Hamiltonian; the entanglement Hamiltonian of a qubit; why the law is exact to first order; the entanglement Hamiltonian of a subsystem; applications. -->
-
 ### Cosmology
 
 <a href="articles_physics_simplified/cosmology-in-the-biquaternion-framework-the-carried-metric-and-the-missing-source_simplified.html">Cosmology in the Biquaternion Framework: The Carried Metric and the Missing Source (simplified)</a>
@@ -7582,7 +7215,6 @@ projected leaves a smaller exact display, and neither move owes an error bar. --
 
 <a href="articles_physics_simplified/flrw-in-the-frame-route_simplified.html">FLRW in the Frame Route (simplified)</a>
 <!-- The FLRW metric is the Gram matrix of a frame written in one line — $\tilde E_{\Phi,0}=iN(r'_t)e_t$, $\tilde E_{\Phi,i}=a(r'_t)\vec e_i$, giving $\mathrm{diag}(-N^{2},a^{2},a^{2},a^{2})$ — and the curved slices cost only a Cholesky factor, so the carrier obstructs nothing about the scale factor while deriving no equation for it, whereas the local-scale reading of the same diagonal form produces a coordinate reparametrisation and no expansion. -->
-
 ### External Constructions
 
 <a href="articles_physics_simplified/an-external-construction-of-space-from-quaternionic-spinors_simplified.html">An External Construction of Space from Quaternionic Spinors (simplified)</a>
@@ -7590,7 +7222,6 @@ projected leaves a smaller exact display, and neither move owes an error bar. --
 
 <a href="articles_physics_simplified/the-biquaternion-basis-of-a-unified-field-fibre-bundle_simplified.html">The Biquaternion Basis of a Unified-Field Fibre Bundle (simplified)</a>
 <!-- The structural group of a mainstream unified-field paper's principal bundle is assembled from the two halves of one biquaternion $\tilde Q$ built from a four-momentum, $G=A\,I_4+B\,J$ with $J=L_{e_t}R_{\vec e_y}$ and $J^{2}=-I_4$, so that the source's fermionic displays are the corpus's own objects — but the source's claim of a Lorentzian metric invariant under $G$ does not reproduce: every invariant symmetric form has inertia $(4,0)$, $(0,4)$ or $(2,2)$, never $(1,3)$ or $(3,1)$. -->
-
 ### Null Congruences and the Fields They Generate
 
 <a href="articles_physics_simplified/the-null-congruences-generated-by-a-complex-eikonal-and-the-fields-they-carry_simplified.html">The Null Congruences Generated by a Complex Eikonal, and the Fields They Carry (simplified)</a>

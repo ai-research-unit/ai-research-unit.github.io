@@ -6,7 +6,7 @@ For a single biquaternion state $\tilde\rho$, the **entropy rate** of the tensor
 $$
 \lim_{n\to\infty}\frac1nS(\tilde\rho^{\otimes n})=S(\tilde\rho).
 $$
-For a more general sequence of register states $\tilde\rho_n$ on $\mathbb B^{\otimes n}$, the entropy rate is the asymptotic entropy per site. This article proves additivity of the biquaternion entropy under tensor products, identifies the product-state rate, proves the existence of the limit for subadditive sequences, and computes two contrasting examples: a product of maximally mixed qubits and a chain of disjoint Bell pairs, whose total entropy rate is zero even though each cut has entropy $\ln2$.
+For a more general sequence of register states $\tilde\rho_n$ on $\mathbb B^{\otimes n}$, the entropy rate is the asymptotic entropy per site. This article proves additivity of the biquaternion entropy under tensor products, identifies the product-state rate, proves the existence of the limit for subadditive sequences, and computes two contrasting examples: a product of maximally mixed two-level states and a chain of disjoint Bell pairs, whose total entropy rate is zero even though each cut has entropy $\ln2$.
 
 The conventions are those of *Biquaternion Information Theory* and *Biquaternion Registers*. The trace on $\mathbb B^{\otimes n}$ is $2^n\mathrm{Sc}$; the entropy is $S(\tilde\rho)=-2^n\mathrm{Sc}(\tilde\rho\log\tilde\rho)$ in nats. Entropies in bits are divided by $\ln2$.
 
@@ -53,7 +53,7 @@ so the tensor-power entropy rate is
 $$
 \lim_{n\to\infty}\frac1nS(\tilde\rho^{\otimes n})=S(\tilde\rho).
 $$
-In particular, the maximally mixed qubit has rate $\ln2$ nats per site, and a pure state has rate $0$.
+In particular, the maximally mixed two-level state has rate $\ln2$ nats per site, and a pure state has rate $0$.
 
 ## General Sequences and Subadditivity
 
@@ -173,7 +173,7 @@ The finite-n relative entropy is the exponent in the likelihood ratio test and i
 | --- | --- | --- |
 | tensor-power entropy | $S(\tilde\rho^{\otimes n})$ | $nS(\tilde\rho)$ |
 | product entropy rate | $\lim S(\tilde\rho^{\otimes n})/n$ | $S(\tilde\rho)$ |
-| maximally mixed qubit rate | $\tilde\rho=e_t/2$ | $\ln2$ per site |
+| maximally mixed two-level rate | $\tilde\rho=e_t/2$ | $\ln2$ per site |
 | pure product rate | $\tilde\rho$ pure | $0$ |
 | Bell-pair chain total rate | disjoint Bell pairs | $0$ |
 | Bell-pair cut entropy | one Bell pair split | $\ln2$ |

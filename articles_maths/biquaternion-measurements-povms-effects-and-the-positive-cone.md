@@ -60,7 +60,7 @@ $$
 $$
 Each nonzero projection has rank at least one, so $m\le2$.
 
-**Corollary.** There is no sharp three-outcome measurement in the single-qubit biquaternion algebra. A three-outcome POVM exists, but it is necessarily unsharp. This is a dimension obstruction, not a statement about the positive cone.
+**Corollary.** There is no sharp three-outcome measurement in the single-factor biquaternion algebra. A three-outcome POVM exists, but it is necessarily unsharp. This is a dimension obstruction, not a statement about the positive cone.
 
 **Example (Peirce-basis projective measurement).** Let $\widetilde\Pi_{\mathrm{id},+},\widetilde\Pi_{\mathrm{id},-}$ be the two orthogonal rank-one Hermitian idempotents of a Peirce basis, for instance
 $$
@@ -143,7 +143,7 @@ $$
 $$
 so the trace is preserved. It is unital exactly when all the effects commute with $e_t$ and $\sum_iE_i^2=e_t$, which for a projective measurement means $\sum_iE_i=e_t$ and each $E_i^2=E_i$. The last condition says that a projective measurement's Lüders channel is the pinching onto the measured projectors.
 
-**Definition.** A **quantum instrument** is a finite family $\{\mathcal I_i\}$ of completely positive maps $\mathbb B\to\mathbb B$ such that
+**Definition.** An **instrument** is a finite family $\{\mathcal I_i\}$ of completely positive maps $\mathbb B\to\mathbb B$ such that
 $$
 \sum_i\mathcal I_i
 $$
@@ -195,7 +195,7 @@ whenever $\tilde A,\tilde B$ commute, and $v(\widetilde\Pi_{\mathrm{id}})\in\{0,
 
 In $\mathbb B\cong M_2(\mathbb C)$ the defining module has complex dimension two, and the obstruction is empty. A rank-one idempotent has a unique orthogonal complement, so the rank-one idempotents split into orthogonal pairs; choosing one member of each pair with value $1$ and the other with value $0$ gives a consistent noncontextual assignment.
 
-The smallest arena for the obstruction inside the biquaternion framework is the two-qubit algebra $\mathbb B\otimes_{\mathbb C}\mathbb B\cong M_4(\mathbb C)$. Put
+The smallest arena for the obstruction inside the biquaternion framework is the two-factor algebra $\mathbb B\otimes_{\mathbb C}\mathbb B\cong M_4(\mathbb C)$. Put
 $$
 X=i\vec e_x,\qquad Y=i\vec e_y,\qquad Z=i\vec e_z,
 $$
@@ -233,7 +233,7 @@ $$
 $$
 so the three bases are pairwise mutually unbiased. The probabilities in the three bases are $p_{\pm}(\vec e_k)=\frac12(1\pm r_k)$ for a state $\tilde\rho=\frac12(e_t+i\vec r\cdot\mathbf e)$, hence $r_k=p_+(\vec e_k)-p_-(\vec e_k)$: the three coordinate measurements determine the state.
 
-For two factors the register algebra is $\mathbb B^{\otimes2}\cong M_4(\mathbb C)$, whose module has $d=4$. A complete set has $d+1=5$ mutually unbiased bases. The tensor products of the three qubit bases give three mutually unbiased product bases, with overlaps $\frac12\cdot\frac12=\frac14$, but not five. The four Bell idempotents form another idempotent basis, and their overlap with any product idempotent is $\frac12$, not $\frac14$; thus the Bell basis is maximally entangled and maximally biased relative to the product basis, and cannot belong to the same complete MUB set. The general finite-dimensional facts are: at most $d+1$ mutually unbiased bases exist, and a complete set of $d+1$ exists when $d$ is a prime power; for $d=4$ the complete set has $5$ bases. The theorem belongs to finite-dimensional linear algebra and is not reproved here.
+For two factors the register algebra is $\mathbb B^{\otimes2}\cong M_4(\mathbb C)$, whose module has $d=4$. A complete set has $d+1=5$ mutually unbiased bases. The tensor products of the three single-factor bases give three mutually unbiased product bases, with overlaps $\frac12\cdot\frac12=\frac14$, but not five. The four Bell idempotents form another idempotent basis, and their overlap with any product idempotent is $\frac12$, not $\frac14$; thus the Bell basis is maximally entangled and maximally biased relative to the product basis, and cannot belong to the same complete MUB set. The general finite-dimensional facts are: at most $d+1$ mutually unbiased bases exist, and a complete set of $d+1$ exists when $d$ is a prime power; for $d=4$ the complete set has $5$ bases. The theorem belongs to finite-dimensional linear algebra and is not reproved here.
 
 ## The Effect Structure
 
@@ -258,5 +258,3 @@ Effects are partially ordered by $E\le F$ iff $F-E$ is positive. They form the [
 - [Completely Positive Maps of a Hermitian Algebra with Hermitian Adjoint](completely-positive-maps-of-a-hermitian-algebra-with-hermitian-adjoint.html). Instruments and CP maps in general.
 - [The Polar Decomposition of a Biquaternion](the-polar-decomposition-of-a-biquaternion.html). Existence and uniqueness of the generalized polar factors.
 - [The Cartan Hermitian Pairing of the Complete Polar Decomposition of an N-Regular Biquaternion](the-cartan-hermitian-pairing-of-the-complete-polar-decomposition-of-an-n-regular-biquaternion.html). The pairing used in the polar form.
-- [Mutually Unbiased Bases and the Kochen–Specker Obstruction](mutually-unbiased-bases-and-the-kochen-specker-obstruction.html). The general finite-dimensional MUB bound and the projection-lattice obstruction in arbitrary dimension; the Part VI sections are its biquaternion specialisation.
-- [Operator Correlation Bounds and the Bell Inequality](operator-correlation-bounds-and-the-bell-inequality.html). The CHSH operator bound $2\sqrt2$ in arbitrary Hilbert dimension, including bounded functions of continuous-variable canonical operators.

@@ -4,7 +4,7 @@
 
 This article is linear algebra on a finite-dimensional tensor product. Let $H_A$ and $H_B$ be complex Hilbert spaces of dimensions $d_A$ and $d_B$, and let $H_A\otimes H_B$ be their tensor product. A **unit vector** $\psi\in H_A\otimes H_B$ defines a **pure state** $\rho=\lvert\psi\rangle\langle\psi\rvert$ on $H_A\otimes H_B$. Nothing in the article is an interpretation: the objects are vectors, operators, traces and ranks.
 
-The central result is the **Schmidt decomposition**: every unit vector of $H_A\otimes H_B$ is a sum $\sum_i s_i\,u_i\otimes v_i$ over orthonormal families in the two factors, with nonnegative coefficients whose squares sum to one. The number of nonzero coefficients is the **Schmidt rank**. It separates product vectors (rank one) from entangled vectors (rank at least two) and gives the spectra of the two reduced operators at once. The **cut bound** $S(\rho_A)=S(\rho_B)\le\log\min(d_A,d_B)$ is then a statement about the length of that list. The biquaternion case $d_A=d_B=2$ is worked in the Part VI article *Biquaternion Registers: Tensor Products, Partial Trace and Entanglement*; the multi-qubit trace convention is *The Partial Trace Is a Sum of Corners: What a Multi-Qubit Reduction Discards*.
+The central result is the **Schmidt decomposition**: every unit vector of $H_A\otimes H_B$ is a sum $\sum_i s_i\,u_i\otimes v_i$ over orthonormal families in the two factors, with nonnegative coefficients whose squares sum to one. The number of nonzero coefficients is the **Schmidt rank**. It separates product vectors (rank one) from entangled vectors (rank at least two) and gives the spectra of the two reduced operators at once. The **cut bound** $S(\rho_A)=S(\rho_B)\le\log\min(d_A,d_B)$ is then a statement about the length of that list. The biquaternion case $d_A=d_B=2$ is worked in the Part VI article *Biquaternion Registers: Tensor Products, Partial Trace and Entanglement*; the multi-factor trace convention is *The Partial Trace Is a Sum of Corners: What a Multi-Factor Reduction Discards*.
 
 ## Partial Trace and Reduced Operators
 
@@ -119,8 +119,8 @@ The pure-state identity $S(\rho_A)=S(\rho_B)$ is the sharpest form of the cut bo
 
 ## Relation with the Other Articles
 
-- The general partial trace is *The Partial Trace Is a Sum of Corners: What a Multi-Qubit Reduction Discards*, where the trace is computed as a sum of corners on a $2+2$ decomposition.
-- The biquaternion register case is *Biquaternion Registers: Tensor Products, Partial Trace and Entanglement* in Part VI; the two-qubit concurrence and its forms are *The Three Forms on the Square: Nine Pairings, Two Invariants, and the Multi-Qubit Concurrence*.
+- The general partial trace is *The Partial Trace Is a Sum of Corners: What a Multi-Factor Reduction Discards*, where the trace is computed as a sum of corners on a $2+2$ decomposition.
+- The biquaternion register case is *Biquaternion Registers: Tensor Products, Partial Trace and Entanglement* in Part VI; the two-factor concurrence and its forms are *The Three Forms on the Square: Nine Pairings, Two Invariants, and the Multi-Factor Concurrence*.
 - The entropy inequalities used in the last proposition are *Biquaternion Entropy Inequalities: Subadditivity, Monogamy and the Cut Bound* in Part VI.
 - The measurement side of the same tensor product is *Mutually Unbiased Bases and the Kochen–Specker Obstruction* in this subsection.
 

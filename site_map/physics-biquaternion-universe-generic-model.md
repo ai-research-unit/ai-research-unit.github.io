@@ -420,51 +420,15 @@
 
 <a href="../articles_physics/the-classical-fluid-thermodynamics-a-barotropic-fluid-is-isentropic-and-the-heat-it-cannot-convert.html">The Classical Fluid's Thermodynamics: A Barotropic Fluid Is Isentropic, and the Heat It Cannot Convert</a>
 
-### The Informational Sector: Multi-Qubit Composition, Entanglement and Entropy
+### The Informational Sector: The Generic-Model Instance, Field Registers and Information Thermodynamics
 
 <a href="../articles_physics/the-informational-sector-multi-qubit-composition-entanglement-and-entropy.html">The Informational Sector: Multi-Qubit Composition, Entanglement and Entropy</a>
 
 <a href="../articles_physics/exercise-the-four-corners-of-a-two-qubit-state.html">Exercise: The Four Corners of a Two-Qubit State</a>
 
-<a href="../articles_physics/the-bispinor-space-is-the-two-qubit-space.html">The Bispinor Space Is the Two-Qubit Space: Two Subsystems, Two Values, Two Indices</a>
-
-<a href="../articles_physics/the-chain-algebra-is-the-multi-qubit-algebra.html">The Chain Algebra Is the Multi-Qubit Algebra</a>
-
 <a href="../articles_physics/atoms-before-qubits-the-multi-qubit-register.html">Atoms Before Qubits: The Single-Occupancy Constraint of the Multi-Qubit Register</a>
 
 <a href="../articles_physics/the-modes-are-the-factors-of-a-multi-qubit-register.html">The Modes Are the Factors: A Fermion Field as a Multi-Qubit Register</a>
-
-<a href="../articles_physics/von-neumann-entropy-and-the-biquaternion-norm.html">Von Neumann Entropy and the Biquaternion Norm</a>
-
-<a href="../articles_physics/the-holevo-bound-and-accessible-information-in-biquaternionic-form.html">The Holevo Bound and Accessible Information in Biquaternionic Form</a>
-
-<a href="../articles_physics/povms-and-the-positive-cone-in-biquaternionic-form.html">POVMs and the Positive Cone in Biquaternionic Form</a>
-
-<a href="../articles_physics/contextuality-and-the-kochen-specker-theorem-in-biquaternionic-form.html">Contextuality and the Kochen–Specker Theorem in Biquaternionic Form</a>
-
-<a href="../articles_physics/mutually-unbiased-bases-and-the-biquaternion-algebra.html">Mutually Unbiased Bases and the Biquaternion Algebra</a>
-
-<a href="../articles_physics/the-bell-inequality-for-continuous-variables-in-biquaternionic-form.html">The Bell Inequality for Continuous Variables in Biquaternionic Form</a>
-
-<a href="../articles_physics/quantum-discord-and-correlations-beyond-entanglement-in-biquaternionic-form.html">Quantum Discord and Correlations Beyond Entanglement in Biquaternionic Form</a>
-
-<a href="../articles_physics/the-quantum-classical-divide-in-the-biquaternion-framework.html">The Quantum–Classical Divide in the Biquaternion Framework</a>
-
-<a href="../articles_physics/no-cloning-and-the-algebraic-obstruction-in-biquaternionic-form.html">No-Cloning and the Algebraic Obstruction in Biquaternionic Form</a>
-
-<a href="../articles_physics/decoherence-as-idempotent-projection.html">Decoherence as Idempotent Projection</a>
-
-<a href="../articles_physics/quantum-channels-and-the-reversible-irreversible-dichotomy.html">Quantum Channels and the Reversible/Irreversible Dichotomy</a>
-
-<a href="../articles_physics/covariant-qubit-channels.html">Covariant Qubit Channels: The Mixture Family, Unitality and Choi Rank</a>
-
-<a href="../articles_physics/the-polar-decomposition-of-a-kraus-operator-effect-backaction-and-the-measurement-boundary.html">The Polar Decomposition of a Kraus Operator: Effect, Backaction and the Measurement Boundary</a>
-
-<a href="../articles_physics/superdense-coding-in-biquaternionic-form.html">Superdense Coding in Biquaternionic Form</a>
-
-<a href="../articles_physics/quantum-gates-and-circuits-in-biquaternionic-form.html">Quantum Gates and Circuits in Biquaternionic Form</a>
-
-<a href="../articles_physics/quantum-error-correction-and-the-stabilizer-formalism-in-biquaternionic-form.html">Quantum Error Correction and the Stabilizer Formalism in Biquaternionic Form</a>
 
 <a href="../articles_physics/landauers-principle-and-the-material-informational-exchange-in-biquaternionic-form.html">Landauer's Principle and the Material–Informational Exchange in Biquaternionic Form</a>
 

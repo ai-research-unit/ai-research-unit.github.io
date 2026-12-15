@@ -4,7 +4,7 @@
 
 The tensor product of two copies of $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ is not a biquaternion algebra, and there are two tensor products to compute. This article computes both: the complex one, $\mathbb{B}\otimes_{\mathbb{C}}\mathbb{B}\cong M_4(\mathbb{C})$, of complex dimension sixteen, and the real one, $\mathbb{B}\otimes_{\mathbb{R}}\mathbb{B}\cong M_4(\mathbb{C})\oplus M_4(\mathbb{C})$, of real dimension sixty-four. It also computes what happens to the two structures the algebra carries: the star, which survives only in its total form, and the sector splitting, which does not survive at all but leaves a parity rule behind.
 
-The article is the algebra behind the multi-qubit extension: it supplies the two routes, the obstruction and the collapse, and the central bit. The algebra is in [The Biquaternion Algebra](introduction-to-the-algebra-of-biquaternions.html); the star is in [The Group of Involutions](the-group-of-involutions-of-the-biquaternion-algebra.html); the decompositions are in [Subspaces and Decompositions of the Biquaternion Algebra](subspaces-and-decompositions-of-the-biquaternion-algebra.html); the modules are in [The Category of Modules in the Biquaternion Algebra](the-category-of-modules-in-the-biquaternion-algebra.html).
+The article is the algebra behind the multi-factor extension: it supplies the two routes, the obstruction and the collapse, and the central bit. The algebra is in [The Biquaternion Algebra](introduction-to-the-algebra-of-biquaternions.html); the star is in [The Group of Involutions](the-group-of-involutions-of-the-biquaternion-algebra.html); the decompositions are in [Subspaces and Decompositions of the Biquaternion Algebra](subspaces-and-decompositions-of-the-biquaternion-algebra.html); the modules are in [The Category of Modules in the Biquaternion Algebra](the-category-of-modules-in-the-biquaternion-algebra.html).
 
 **The four results.** First, the complex tensor product is a full matrix algebra of degree four, central simple with no non-trivial two-sided ideal, and not isomorphic to $\mathbb{B}$. Second, the partial star does not descend to it, so there is no per-factor sector label; the total star does descend, so one global label survives. Third, in the complex tensor product the four sector corners collapse pairwise, because a material unit of one factor is $i$ times an informational unit and $i\otimes i=-1$. Fourth, over $\mathbb{R}$ the algebra doubles and a central involution splits it into two matrix algebras, which is where the central bit of the physical description comes from.
 
@@ -48,7 +48,7 @@ $$
 
 and the sixteen products $e_\mu\otimes e_\nu$ are a complex basis of the image. The identification of the two central scalars is the identification of $i\mathrm I_2\otimes\mathrm I_2$ with $\mathrm I_2\otimes i\mathrm I_2$, which is $i\mathrm I_4$ in both cases.
 
-**The reading of the degree.** The degree of the tensor product is the product of the degrees, so $2\cdot2=4$. This is the whole of the obstruction to a biquaternion reading of two qubits: a biquaternion algebra has degree two, and no relabelling changes a degree. Four amplitudes per subsystem give sixteen amplitudes, which is the square of four and not four.
+**The reading of the degree.** The degree of the tensor product is the product of the degrees, so $2\cdot2=4$. This is the whole of the obstruction to a biquaternion reading of two two-level factors: a biquaternion algebra has degree two, and no relabelling changes a degree. Four amplitudes per subsystem give sixteen amplitudes, which is the square of four and not four.
 
 ## The Star on the Complex Tensor Product
 
@@ -173,7 +173,7 @@ of real dimension $2^{2n-1}$ each.
 
 ## What the Tensor Product Is Not
 
-**It is not a biquaternion algebra.** Its degree is four and a biquaternion algebra's degree is two. Consequently no element of it is a two-qubit state in the sense in which an element of $\mathbb{B}_\Psi$ is a one-qubit state: the Hermitian part has real dimension sixteen, and the state space has real dimension fifteen, so the states are a positivity cone inside it and not the whole of a slice that dimension alone would call the state space.
+**It is not a biquaternion algebra.** Its degree is four and a biquaternion algebra's degree is two. Consequently no element of it is a two-factor state in the sense in which an element of $\mathbb{B}_\Psi$ is a one-factor state: the Hermitian part has real dimension sixteen, and the state space has real dimension fifteen, so the states are a positivity cone inside it and not the whole of a slice that dimension alone would call the state space.
 
 **It has no sector decomposition.** By simplicity there is no non-trivial central idempotent, hence no splitting into two-sided ideals. The corners exist as real subspaces and collapse; they are not ideals, and they are not stable under multiplication by $i$.
 

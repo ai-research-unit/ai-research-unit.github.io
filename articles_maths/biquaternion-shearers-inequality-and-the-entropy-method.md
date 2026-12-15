@@ -2,7 +2,7 @@
 
 ## Introduction
 
-Shearer's inequality bounds the entropy of a random vector by the sum of the entropies of its coordinates on members of a covering family of subsets. On a biquaternion register the random vector is obtained by choosing a finite Peirce or POVM measurement on each tensor factor and recording the outcomes. The entropy in Shearer's inequality is then the classical Shannon entropy of that joint outcome distribution. The entropy method applies this inequality to count combinatorial objects such as independent sets; Kahn's bound for a $d$-regular graph is the standard example. This article states and proves Shearer's inequality, makes the biquaternion measurement realization precise, derives the sum/cover bound, and states Kahn's bound with its hypotheses and equality cases. It also distinguishes Shearer's classical inequality from the quantum strong subadditivity of *Biquaternion Entropy Inequalities*.
+Shearer's inequality bounds the entropy of a random vector by the sum of the entropies of its coordinates on members of a covering family of subsets. On a biquaternion register the random vector is obtained by choosing a finite Peirce or POVM measurement on each tensor factor and recording the outcomes. The entropy in Shearer's inequality is then the classical Shannon entropy of that joint outcome distribution. The entropy method applies this inequality to count combinatorial objects such as independent sets; Kahn's bound for a $d$-regular graph is the standard example. This article states and proves Shearer's inequality, makes the biquaternion measurement realization precise, derives the sum/cover bound, and states Kahn's bound with its hypotheses and equality cases. It also distinguishes Shearer's classical inequality from the strong subadditivity of *Biquaternion Entropy Inequalities*.
 
 All entropies in this article are classical Shannon entropies of measured outcomes. The biquaternion state enters only through the probabilities $2\,\mathrm{Sc}(E_{x|x'}\tilde\rho)$ of the measurement.
 
@@ -69,7 +69,7 @@ $$
 \tilde\rho_n=\sum_{x_1,\dots,x_n}p(x_1,\dots,x_n)\,
  \widetilde\Pi_{\mathrm{id},x_1}\otimes\cdots\otimes\widetilde\Pi_{\mathrm{id},x_n}.
 $$
-For a noncommuting state and a fixed measurement, Shearer's inequality applies to $H(X)$ and gives a bound on measured information, not directly on $S(\tilde\rho_n)$. A quantum Shearer inequality for von Neumann entropies requires an additional argument (typically strong subadditivity) and is not the same statement.
+For a noncommuting state and a fixed measurement, Shearer's inequality applies to $H(X)$ and gives a bound on measured information, not directly on $S(\tilde\rho_n)$. An inequality of Shearer type for von Neumann entropies requires an additional argument (typically strong subadditivity) and is not the same statement.
 
 **A local example.** Suppose the state is diagonal in a product Peirce basis with classical distribution $p(x_1,\dots,x_n)$. Then the measurement outcomes reproduce $p$ exactly, and Shearer's inequality becomes a classical inequality for the register's diagonal distribution. In particular, for a Markov chain on the register, the entropy rate bound $H(X_1,\dots,X_n)\le H(X_1)+H(X_2|X_1)+\cdots$ is an instance of the chain rule rather than Shearer.
 
@@ -145,10 +145,10 @@ on a covering family. Strong subadditivity for a biquaternion (or matrix) state 
 $$
 S(AB)+S(BC)\ge S(ABC)+S(B),
 $$
-where $S$ is the von Neumann entropy. For a diagonal state and a Peirce measurement, the two reduce to the same classical inequality; for a noncommuting state, strong subadditivity is the quantum statement and Shearer's measured inequality is weaker. Neither is a substitute for the other:
+where $S$ is the von Neumann entropy. For a diagonal state and a Peirce measurement, the two reduce to the same classical inequality; for a noncommuting state, strong subadditivity is the state statement and Shearer's measured inequality is weaker. Neither is a substitute for the other:
 - Shearer controls classical measured entropies on overlapping coordinate families.
-- Strong subadditivity controls quantum von Neumann entropies and implies monotonicity under partial trace and strong subadditivity of conditional entropies.
-A quantum analogue of Shearer can be derived for commuting or selected measurements, but a general quantum Shearer inequality is not automatically implied by the classical one and is not asserted here.
+- Strong subadditivity controls von Neumann entropies and implies monotonicity under partial trace and strong subadditivity of conditional entropies.
+An analogue of Shearer can be derived for commuting or selected measurements, but a general Shearer-type inequality for entropies is not automatically implied by the classical one and is not asserted here.
 
 ## Summary
 
@@ -160,7 +160,7 @@ A quantum analogue of Shearer can be derived for commuting or selected measureme
 | biquaternion realization | outcome vector $X$ from fixed local measurements | classical $H(X)$, not $S(\tilde\rho_n)$ in general |
 | Kahn bound | $i(G)\le(2^{d+1}-1)^{n/(2d)}$ | $d$-regular graph, $d\ge1$ |
 | equality | disjoint unions of $K_{d,d}$ | $i(K_{d,d})=2^{d+1}-1$ |
-| quantum comparison | strong subadditivity $S(AB)+S(BC)\ge S(ABC)+S(B)$ | different inequality |
+| entropy comparison | strong subadditivity $S(AB)+S(BC)\ge S(ABC)+S(B)$ | different inequality |
 
 ## Further Reading
 

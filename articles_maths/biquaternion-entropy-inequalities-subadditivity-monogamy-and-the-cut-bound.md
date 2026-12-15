@@ -2,7 +2,7 @@
 
 ## Introduction
 
-This article collects the inequalities that govern the entropy of biquaternion registers. The first three are the standard quantum entropy inequalities, here proved from the relative-entropy monotonicity of *Biquaternion Information Theory* together with the partial-trace map of *Biquaternion Registers*. The fourth is the monogamy of two-qubit concurrence, read on the three-qubit register $\mathbb B^{\otimes_{\mathbb C}3}$. The fifth is the cut bound, stated with its precise hypothesis so that it is not confused with a dimension count or with a universal area law.
+This article collects the inequalities that govern the entropy of biquaternion registers. The first three are the standard entropy inequalities, here proved from the relative-entropy monotonicity of *Biquaternion Information Theory* together with the partial-trace map of *Biquaternion Registers*. The fourth is the monogamy of two-factor concurrence, read on the three-factor register $\mathbb B^{\otimes_{\mathbb C}3}$. The fifth is the cut bound, stated with its precise hypothesis so that it is not confused with a dimension count or with a universal area law.
 
 All normalization conventions are those of *Biquaternion Registers*: on $\mathbb B^{\otimes n}$ the element-level scalar convention is $2^n\,\mathrm{Sc}$, which matches the trace of the named $M_{2^n}(\mathbb C)$ matrix image. Entropies are in nats unless a bit value is displayed.
 
@@ -92,11 +92,11 @@ which rearranges to $S(ABC)+S(B)\le S(AB)+S(BC)$. The monotonicity of relative e
 
 **Consequence (data processing).** Stinespring dilation of the partial trace gives a CPTP map, which is the form in which strong subadditivity was used in *Biquaternion Channels*.
 
-## Worked Three-Qubit Examples
+## Worked Three-Factor Examples
 
 ### Balanced Two-Term Idempotent
 
-Let $\widetilde\Pi_{\mathrm{bal},3}$ be the pure rank-one Hermitian idempotent whose computational coefficient representative has equal amplitudes on $000$ and $111$. Then $S(ABC)=0$, and each single-factor reduction is $e_t/2$ with $S=\ln2$. Each two-qubit reduction has eigenvalues $(1/2,1/2,0,0)$, so $S(AB)=S(BC)=\ln2$. Hence
+Let $\widetilde\Pi_{\mathrm{bal},3}$ be the pure rank-one Hermitian idempotent whose computational coefficient representative has equal amplitudes on $000$ and $111$. Then $S(ABC)=0$, and each single-factor reduction is $e_t/2$ with $S=\ln2$. Each two-factor reduction has eigenvalues $(1/2,1/2,0,0)$, so $S(AB)=S(BC)=\ln2$. Hence
 $$
 I(A:C|B)=\ln2+\ln2-0-\ln2=\ln2\ \text{nats}.
 $$
@@ -112,7 +112,7 @@ and $S(ABC)=0$, $S(B)=h_{\mathrm{nat}}(2/3)$. Therefore
 $$
 I(A:C|B)=h_{\mathrm{nat}}(2/3)\approx0.636514\ \text{nats},
 $$
-which is strictly positive but smaller than the balanced two-term value $\ln2\approx0.693147$. The inequality is strict for both states; the balanced two-term idempotent maximizes the tripartite deficit for a pure three-qubit state.
+which is strictly positive but smaller than the balanced two-term value $\ln2\approx0.693147$. The inequality is strict for both states; the balanced two-term idempotent maximizes the tripartite deficit for a pure three-factor state.
 
 ## Monogamy of Concurrence
 
@@ -138,11 +138,11 @@ C_{A|BC}^{\,2}=\frac89
 $$
 so the inequality is saturated. The three-term one-excitation idempotent has no residual tripartite entanglement in this measure; it has only its pairwise concurrences.
 
-**Consequence.** For a pure three-qubit state the pairwise squared concurrences satisfy
+**Consequence.** For a pure three-factor state the pairwise squared concurrences satisfy
 $$
 C_{AB}^{\,2}+C_{AC}^{\,2}\le C_{A|BC}^{\,2}\le1.
 $$
-If a fourth partner is added, the same argument applied to the bipartition $A$ versus the rest bounds $C_{AB}^{\,2}+C_{AC}^{\,2}+C_{AD}^{\,2}\le C_{A|BCD}^{\,2}$, and so on. The inequality is a theorem about qubit reductions, not a general statement about arbitrary dimensions; for higher-dimensional systems the corresponding monogamy relation requires a different measure.
+If a fourth partner is added, the same argument applied to the bipartition $A$ versus the rest bounds $C_{AB}^{\,2}+C_{AC}^{\,2}+C_{AD}^{\,2}\le C_{A|BCD}^{\,2}$, and so on. The inequality is a theorem about two-level reductions, not a general statement about arbitrary dimensions; for higher-dimensional systems the corresponding monogamy relation requires a different measure.
 
 ## The Cut Bound
 
@@ -158,13 +158,13 @@ with equality when every crossing bond carries one Bell idempotent.
 
 *Proof.* A Bell idempotent contributes $\ln2$ to the entropy of a block that contains exactly one endpoint, and $0$ if it contains both or neither. Since the state is a product over pairs, entropy is additive. At most $|\partial A|$ pairs cross the boundary, hence the upper bound.
 
-**The bound is not universal.** For an unrestricted state of $n$ qubits, the trivial dimension bound is
+**The bound is not universal.** For an unrestricted state of $n$ two-level factors, the trivial dimension bound is
 $$
 S(\tilde\rho_A)\le \min\{|A|,|A^c|\}\ln2,
 $$
 which grows with the volume of the smaller side, not with the boundary. States saturating the volume bound are the volume-law states built from arbitrary superpositions in the smaller subsystem. Thus the linear-in-boundary bound is a consequence of the assumed cut-factorization (and the finite-dimensional analogue of the gapped area law), not of the biquaternion algebra alone.
 
-**The bound is not a parameter count.** The number of real parameters of a block of $m$ sites in an $n$-site register is $4^{\min(m,n-m)}-1$ times a factor from the discarded side, in the two-qubit convention; the entropy bound $|\partial A|\ln2$ counts bits across the boundary and is linear in $n$ for a chain, while the parameter count is exponential in the block size. The two numbers answer different questions: one counts degrees of freedom, the other bounds the information that crosses a cut. This distinction is stated in *The Partial Trace Is a Sum of Corners*, where the parameter count is computed explicitly.
+**The bound is not a parameter count.** The number of real parameters of a block of $m$ sites in an $n$-site register is $4^{\min(m,n-m)}-1$ times a factor from the discarded side, in the two-factor convention; the entropy bound $|\partial A|\ln2$ counts bits across the boundary and is linear in $n$ for a chain, while the parameter count is exponential in the block size. The two numbers answer different questions: one counts degrees of freedom, the other bounds the information that crosses a cut. This distinction is stated in *The Partial Trace Is a Sum of Corners*, where the parameter count is computed explicitly.
 
 ## Summary of Inequalities
 
@@ -183,4 +183,3 @@ which grows with the volume of the smaller side, not with the boundary. States s
 - [The Partial Trace Is a Sum of Corners](the-partial-trace-of-a-multi-qubit-register.html). The reduction and the parameter count.
 - [Biquaternion Channels: Kraus Operators, Choi Rank and the Reversible–Irreversible Dichotomy](biquaternion-channels-kraus-choi-and-the-reversible-irreversible-dichotomy.html). Data processing in channel form.
 - [Shearer's Inequality and the Entropy Method](shearers-inequality-and-the-entropy-method.html). Another entropy inequality, in the classical setting.
-- [Bipartite Entanglement: Schmidt Decomposition, Reduced States and the Cut Bound](bipartite-entanglement-schmidt-decomposition-and-reduced-states.html). The general-dimension pure-state entropy equality, subadditivity and Araki–Lieb that this article specialises to the biquaternion dimension two.

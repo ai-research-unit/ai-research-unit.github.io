@@ -48,7 +48,7 @@ I(X:Y)\le\chi(\{p_x,\tilde\rho_x\}),
 $$
 and therefore $I_{\mathrm{acc}}\le\chi$.
 
-*Proof.* Construct the classical-quantum state on a classical register $X$ and the biquaternion system:
+*Proof.* Construct the joint state on the classical register $X$ and the biquaternion system:
 $$
 \tilde\rho_{XB}=\sum_xp_x\,\widetilde\Pi_{X,x}\otimes\tilde\rho_x,
 $$
@@ -193,10 +193,10 @@ $$
 
 | quantity | formula | example value |
 | --- | --- | --- |
-| Holevo quantity | $\chi=S(\tilde\rho_{\mathrm{avg}})-\sum_xp_xS(\tilde\rho_x)$ | $\ln2$ for equiprobable orthogonal pure qubit states |
+| Holevo quantity | $\chi=S(\tilde\rho_{\mathrm{avg}})-\sum_xp_xS(\tilde\rho_x)$ | $\ln2$ for equiprobable orthogonal pure two-level states |
 | accessible information | maximum $I(X:Y)$ over POVMs | $\ln2$ for that orthogonal ensemble |
-| mutual information | $I(A:B)=S(A)+S(B)-S(AB)$ | $2\ln2$ for a two-qubit Bell idempotent |
-| discord | $D(A|B)=I(A:B)-J(A|B)$ | $\ln2$ for a two-qubit Bell idempotent |
+| mutual information | $I(A:B)=S(A)+S(B)-S(AB)$ | $2\ln2$ for a two-factor Bell idempotent |
+| discord | $D(A|B)=I(A:B)-J(A|B)$ | $\ln2$ for a two-factor Bell idempotent |
 
 ## Further Reading
 

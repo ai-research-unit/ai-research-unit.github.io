@@ -4,7 +4,7 @@
 
 This is the lead article of the Biquaternion Information Theory sub-subcategory. It fixes the objects that every later article uses: the Hermitian slice of the biquaternion algebra, the positive cone, the normalised states, the von Neumann entropy, and the relative entropy. All definitions are given inside the biquaternion algebra, so no result of the general information-theory category is assumed.
 
-**Scope and division of labour.** This series is a purely mathematical treatment of finite-dimensional quantum information in the biquaternion algebra and the lift of the Part III classical/asymptotic results. Every definition and proof is stated inside the algebra; no physical model or interpretation is used as a hypothesis. Part III is upstream only for the classical/asymptotic statements, not for the quantum-information core.
+**Scope and division of labour.** This series is a purely mathematical treatment of finite-dimensional information theory in the biquaternion algebra and the lift of the Part III classical/asymptotic results. Every definition and proof is stated inside the algebra; no physical model or interpretation is used as a hypothesis. Part III is upstream only for the classical/asymptotic statements, not for the finite-dimensional core.
 
 The convention of the algebra is that of *Introduction to the Algebra of Biquaternions* and *The Biquaternion Algebra as a JB-Algebra*. Thus
 $$
@@ -194,11 +194,11 @@ $$
 **Checks.**
 
 1. **Pure state.** $|\vec r|=1$ gives $p_+=1,p_-=0$, hence $S=0$ in both nats and bits. The purity is $1$.
-2. **Maximally mixed qubit.** $\vec r=0$ gives $p_+=p_-=1/2$, hence
+2. **Maximally mixed two-level state.** $\vec r=0$ gives $p_+=p_-=1/2$, hence
    $$
    S=\ln2\ \text{nats}=1\ \text{bit}.
    $$
-   This is the qubit ceiling.
+   This is the two-level ceiling.
 3. **Diagonal mixed state.** For $p_+=3/4,p_-=1/4$ (so $|\vec r|=1/2$),
    $$
    S=h_{\mathrm{nat}}\!\left(\tfrac34\right)

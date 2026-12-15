@@ -117,5 +117,5 @@ In $\mathbb C^d$ there are at most $d+1$ pairwise mutually unbiased orthonormal 
 
 - Andrew M. Gleason, "Measures on the closed subspaces of a Hilbert space", *Journal of Mathematics and Mechanics* **6** (1957), for the classification of states on projection lattices.
 - Simon Kochen and Ernst P. Specker, "The problem of hidden variables in quantum mechanics", *Journal of Mathematics and Mechanics* **17** (1967), for the original dimension-three obstruction.
-- [Effect Algebras and Orthomodular Lattices](effect-algebras-and-orthomodular-lattices.html), for the algebraic setting of states on projection lattices and the statement of Gleason's theorem.
-- [Biquaternion Measurements: POVMs, Effects and the Positive Cone](biquaternion-measurements-povms-effects-and-the-positive-cone.html), for the finite-dimensional biquaternion analogue of the qubit and higher-dimensional measurement statements.
+- [Effect Algebras and Orthomodular Lattices](../articles_maths/effect-algebras-and-orthomodular-lattices.html), for the algebraic setting of states on projection lattices and the statement of Gleason's theorem.
+- [Biquaternion Measurements: POVMs, Effects and the Positive Cone](../articles_maths/biquaternion-measurements-povms-effects-and-the-positive-cone.html), for the finite-dimensional biquaternion analogue of the qubit and higher-dimensional measurement statements.

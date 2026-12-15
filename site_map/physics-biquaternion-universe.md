@@ -12,11 +12,11 @@
 
 <a href="../articles_physics/why-complexify-spacetime.html">Why Complexify Spacetime?</a>
 
-<a href="../articles_physics/the-quantum-relativity-tension-and-the-biquaternion-framework.html">The Quantum–Relativity Tension and the Biquaternion Framework</a>
-
-<a href="../articles_physics/quantum-physics-in-biquaternionic-form.html">Quantum Physics in Biquaternionic Form</a>
+<a href="../articles_physics/the-relativity-quantum-tension-and-the-biquaternion-framework.html">The Relativity–Quantum Tension and the Biquaternion Framework</a>
 
 <a href="../articles_physics/relativity-in-biquaternionic-form.html">Relativity in Biquaternionic Form</a>
+
+<a href="../articles_physics/quantum-physics-in-biquaternionic-form.html">Quantum Physics in Biquaternionic Form</a>
 
 <a href="../articles_physics/the-biquaternion-universe-as-an-improvement-of-the-quaternionic-quantum-theory.html">The Biquaternion Universe as an Improvement of the Quaternionic Quantum Theory</a>
 

@@ -166,5 +166,5 @@ For self-adjoint unitaries $A_0,A_1$ on $H_A$ and $B_0,B_1$ on $H_B$, the CHSH o
 
 - Boris S. Tsirelson, "Quantum generalisations of Bell's inequality", *Letters in Mathematical Physics* **4** (1980), 93–100, for the operator bound $2\sqrt2$.
 - John S. Bell, "On the Einstein Podolsky Rosen paradox", *Physics Physique Fizika* **1** (1964), 195–200, for the original inequality.
-- [Effect Algebras and Orthomodular Lattices](effect-algebras-and-orthomodular-lattices.html), for the projection-lattice formulation of states and effects.
+- [Effect Algebras and Orthomodular Lattices](../articles_maths/effect-algebras-and-orthomodular-lattices.html), for the projection-lattice formulation of states and effects.
 - [Mutually Unbiased Bases and the Kochen–Specker Obstruction](mutually-unbiased-bases-and-the-kochen-specker-obstruction.html), for the complementary finite-dimensional linear-algebraic obstruction in the projection lattice.

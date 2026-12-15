@@ -30,7 +30,7 @@
 
 <a href="../articles_maths/the-register-is-a-peirce-family.html">The Register Is a Peirce Family</a>
 
-<a href="../articles_maths/the-partial-trace-of-a-multi-qubit-register.html">The Partial Trace Is a Sum of Corners: What a Multi-Qubit Reduction Discards</a>
+<a href="../articles_maths/the-partial-trace-of-a-multi-qubit-register.html">The Partial Trace Is a Sum of Corners: What a Multi-Factor Reduction Discards</a>
 
 #### Matrix Representations
 
