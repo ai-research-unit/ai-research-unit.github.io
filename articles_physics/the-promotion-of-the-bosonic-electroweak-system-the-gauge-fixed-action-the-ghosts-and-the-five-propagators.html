@@ -82,7 +82,7 @@
 <p>$$
 \boxed{\;
 \mathcal L_{\mathrm{gf}}
-=-\frac{1}{2\xi_W}\bigl|\partial_{\mu} W^\pm_\mu\bigr|^2
+=-\frac{1}{2\xi_W}\bigl|\partial_{\mu} W_{\pm,\mu}\bigr|^2
 -\frac{1}{2\xi_Z}(\partial_{\mu} Z_\mu)^2
 -\frac{1}{2\xi_A}(\partial_{\mu} A_\mu)^2,
 \qquad
@@ -92,11 +92,11 @@ $$</p>
 <h2 id="mode-expansions">Mode Expansions</h2>
 <p>After symmetry breaking the free fields expand as:</p>
 <ul>
-<li>$W^\pm_\mu$: $p^2=M_W^2$, three polarisations, expansion with polarisation vectors $\epsilon_{\lambda,\mu}(p)$, $p_{\mu}\epsilon_{\mu,\lambda}=0$;</li>
+<li>$W_{\pm,\mu}$: $p^2=M_W^2$, three polarisations, expansion with polarisation vectors $\epsilon_{\lambda,\mu}(p)$, $p_{\mu}\epsilon_{\mu,\lambda}=0$;</li>
 <li>$Z_\mu$: $p^2=M_Z^2$, three polarisations;</li>
 <li>$A_\mu$: $p^2=0$, two transverse polarisations;</li>
 <li>$h$: $p^2=m_h^2$, one real scalar mode;</li>
-<li>the three Goldstones $G^\pm,G^0$: $p^2=\zeta M_{W,Z}^2$ in an $R_\xi$ gauge, unphysical.</li>
+<li>the three Goldstones $G_{\pm},G_{0}$: $p^2=\zeta M_{W,Z}^2$ in an $R_\xi$ gauge, unphysical.</li>
 </ul>
 <p>There is no Dirac field and no spinor plane-wave expansion. The physical degrees of freedom count is $3+3+3+2+1=12$.</p>
 <h2 id="gauge-fixing">Gauge Fixing</h2>
@@ -108,7 +108,7 @@ $$</p>
 $$</p>
 <p>After the rotation to $(Z,A)$ they become the three terms displayed above, with parameters $\xi_W,\xi_Z,\xi_A$. The Goldstone masses are</p>
 <p>$$
-m_{G^\pm}^2=\xi_W M_W^2,\qquad m_{G^0}^2=\xi_Z M_Z^2,
+m_{G_{\pm}}^2=\xi_W M_W^2,\qquad m_{G_{0}}^2=\xi_Z M_Z^2,
 $$</p>
 <p>and the longitudinal poles of the massive vector propagators sit at the same values. The physical pole at $p^2=M_{W,Z}^2$ is independent of $\zeta$.</p>
 <h2 id="the-five-propagator-types">The Five Propagator Types</h2>
@@ -130,7 +130,7 @@ $$</p>
 <td>massive vector</td>
 <td>$P/(\Pi-M^2)+\zeta L/(\Pi-\zeta M^2)$</td>
 <td>$M^2,\ \zeta M^2$</td>
-<td>$W^+,W^-,Z$</td>
+<td>$W_{+},W_{-},Z$</td>
 </tr>
 <tr>
 <td>photon</td>
@@ -142,7 +142,7 @@ $$</p>
 <td>Goldstone</td>
 <td>$1/(\Pi-\zeta M^2)$</td>
 <td>$\zeta M^2$</td>
-<td>$G^\pm,G^0$</td>
+<td>$G_{\pm},G_{0}$</td>
 </tr>
 <tr>
 <td>ghost</td>
@@ -163,12 +163,12 @@ $$</p>
 <p>The four ghost pairs come from the four gauge-fixing functionals:</p>
 <p>$$
 G_a=\partial\cdot W_a-\zeta M_W\xi_a\ (a=1,2),\qquad
-G^Z=\partial\cdot Z-\zeta M_Z\xi_0,\qquad
+G_{Z}=\partial\cdot Z-\zeta M_Z\xi_0,\qquad
 G_{A}=\partial\cdot A .
 $$</p>
 <p>The charged ghost pair has multiplicity two, the neutral ghost one, the photon ghost one. Their masses follow the Goldstones:</p>
 <p>$$
-m_{c^\pm}^2=\zeta M_W^2,\qquad m_{c^Z}^2=\zeta M_Z^2,\qquad m_{c_{A}}^2=0.
+m_{c_{\pm}}^2=\zeta M_W^2,\qquad m_{c_{Z}}^2=\zeta M_Z^2,\qquad m_{c_{A}}^2=0.
 $$</p>
 <p>The photon ghost is massless because $\mathrm{U}(1)_{\mathrm{em}}$ is unbroken. The BRST charge is nilpotent, $Q_{\mathrm{BRST}}^2=0$, and the physical Hilbert space is its cohomology; the Slavnov–Taylor identities ensure that physical amplitudes are independent of $\zeta$.</p>
 <h2 id="the-three-limits">The Three Limits</h2>
@@ -212,10 +212,10 @@ Z[J]=\int \mathcal D W\,\mathcal D B\,\mathcal D H\,\mathcal D H^\dagger\,
 e^{iS_{\mathrm{BE}}[W,B,H]+i\int J\phi},
 $$</p>
 <p>where $S_{\mathrm{BE}}$ is the action of the symmetric density. The integral over the four connections is divergent because of the gauge redundancy: configurations related by a local $\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$ transformation are the same physical configuration and are counted infinitely many times. Gauge fixing selects one representative per orbit; the Faddeev–Popov determinant, represented by Grassmann ghost fields, compensates the Jacobian of the change of variables. The resulting gauge-fixed action is the sum of the classical action, the gauge-fixing term, the ghost term and the source terms.</p>
-<p>The gauge-fixing is performed first in the symmetric basis with functions $G_{a}=\partial\cdot W_{a}$ and $G_{B}=\partial\cdot B$, or in the broken basis with separate conditions for $W^\pm$, $Z$ and $A$. In the $R_\xi$ family the gauge-fixing terms are quadratic in the connections and include a parameter $\xi$ (or $\zeta$) that interpolates between Feynman–'t Hooft, Landau and unitary gauges. In the broken basis the gauge-fixing terms for the massive vectors contain the Goldstone fields, so that the mixed propagator between the longitudinal vector and the Goldstone cancels and the quadratic action is diagonal. The gauge parameter is unphysical; physical amplitudes are independent of it by the Slavnov–Taylor identity.</p>
-<p>The ghost fields are Grassmann-valued Lorentz scalars in the adjoint representation of the gauge group. For the four connections there are four ghost pairs: two charged ghosts $c^\pm,\bar c^\pm$ from the $W^\pm$ gauge fixing, one neutral ghost $c^Z,\bar c^Z$ from the $Z$ gauge fixing, and one photon ghost $c_{A},\bar c_{A}$ from the photon gauge fixing. The photon ghost is massless and decouples from the physical $S$-matrix because the unbroken $\mathrm{U}(1)_{\mathrm{em}}$ is abelian; the massive ghosts have masses $\xi M_W^2$ and $\xi M_Z^2$. There are no spin-half ghosts, no Yukawa ghosts and no colour ghosts.</p>
+<p>The gauge-fixing is performed first in the symmetric basis with functions $G_{a}=\partial\cdot W_{a}$ and $G_{B}=\partial\cdot B$, or in the broken basis with separate conditions for $W_{\pm}$, $Z$ and $A$. In the $R_\xi$ family the gauge-fixing terms are quadratic in the connections and include a parameter $\xi$ (or $\zeta$) that interpolates between Feynman–'t Hooft, Landau and unitary gauges. In the broken basis the gauge-fixing terms for the massive vectors contain the Goldstone fields, so that the mixed propagator between the longitudinal vector and the Goldstone cancels and the quadratic action is diagonal. The gauge parameter is unphysical; physical amplitudes are independent of it by the Slavnov–Taylor identity.</p>
+<p>The ghost fields are Grassmann-valued Lorentz scalars in the adjoint representation of the gauge group. For the four connections there are four ghost pairs: two charged ghosts $c_{\pm},\bar c_{\pm}$ from the $W_{\pm}$ gauge fixing, one neutral ghost $c_{Z},\bar c_{Z}$ from the $Z$ gauge fixing, and one photon ghost $c_{A},\bar c_{A}$ from the photon gauge fixing. The photon ghost is massless and decouples from the physical $S$-matrix because the unbroken $\mathrm{U}(1)_{\mathrm{em}}$ is abelian; the massive ghosts have masses $\xi M_W^2$ and $\xi M_Z^2$. There are no spin-half ghosts, no Yukawa ghosts and no colour ghosts.</p>
 <h2 id="mode-expansion-and-the-five-propagator-types">Mode Expansion and the Five Propagator Types</h2>
-<p>After symmetry breaking the free fields are expanded in plane waves with the appropriate polarisation vectors. The massive vectors $W^\pm$ and $Z$ have three polarisations each, the photon has two transverse polarisations, and the Higgs has one real scalar mode. The Goldstone fields $G^\pm,G^0$ are kept in a general $R_\xi$ gauge and have masses $\xi M_W^2$ and $\xi M_Z^2$; they are unphysical because they are the would-be Nambu–Goldstone modes of the broken gauge symmetry. The total number of physical polarisations is $3+3+3+2+1=12$, matching the symmetric-phase count.</p>
+<p>After symmetry breaking the free fields are expanded in plane waves with the appropriate polarisation vectors. The massive vectors $W_{\pm}$ and $Z$ have three polarisations each, the photon has two transverse polarisations, and the Higgs has one real scalar mode. The Goldstone fields $G_{\pm},G_{0}$ are kept in a general $R_\xi$ gauge and have masses $\xi M_W^2$ and $\xi M_Z^2$; they are unphysical because they are the would-be Nambu–Goldstone modes of the broken gauge symmetry. The total number of physical polarisations is $3+3+3+2+1=12$, matching the symmetric-phase count.</p>
 <p>The quadratic action in the broken basis gives five propagator types. Writing $\Pi=-p^2=-p_0^2+\mathbf p^2$ for the positive momentum invariant and the projectors</p>
 <p>$$
 P_{ij}=\delta_{ij}+\frac{p_ip_j}{\Pi},
@@ -239,20 +239,20 @@ $$</p>
 D_{AA,\mu\nu}(p)=\frac{-i}{p^2+i\varepsilon}
 \left(g_{\mu\nu}-(1-\zeta_A)\frac{p_\mu p_\nu}{p^2}\right),
 $$</p>
-<p>with the physical pole at $p^2=0$ and the gauge-dependent longitudinal part. The Goldstone propagator is $i/(p^2-\zeta M^2+i\varepsilon)$ for the charged and neutral Goldstones; the ghost propagator is $i/(p^2-\zeta M^2+i\varepsilon)$ with the opposite sign for Grassmann loops; the Higgs propagator is $i/(p^2-m_h^2+i\varepsilon)$. These are the five types: massive vector, photon, Goldstone, ghost and physical scalar. The massive vector type is realised by $W^+,W^-,Z$; the Goldstone type by $G^\pm,G^0$; the ghost type by the four ghost pairs; the photon type by $A$; the scalar type by $h$.</p>
+<p>with the physical pole at $p^2=0$ and the gauge-dependent longitudinal part. The Goldstone propagator is $i/(p^2-\zeta M^2+i\varepsilon)$ for the charged and neutral Goldstones; the ghost propagator is $i/(p^2-\zeta M^2+i\varepsilon)$ with the opposite sign for Grassmann loops; the Higgs propagator is $i/(p^2-m_h^2+i\varepsilon)$. These are the five types: massive vector, photon, Goldstone, ghost and physical scalar. The massive vector type is realised by $W_{+},W_{-},Z$; the Goldstone type by $G_{\pm},G_{0}$; the ghost type by the four ghost pairs; the photon type by $A$; the scalar type by $h$.</p>
 <h2 id="gauge-fixing-brst-and-independence-of-the-gauge-parameter">Gauge Fixing, BRST and Independence of the Gauge Parameter</h2>
 <p>The gauge-fixed action is invariant under BRST transformations, which replace the gauge parameters by Grassmann ghost fields. The BRST charge $Q_{\mathrm{BRST}}$ is nilpotent, $Q_{\mathrm{BRST}}^2=0$, and acts on the gauge fields as a gauge transformation with parameter $\epsilon c$, on the ghost fields as the adjoint action plus the gauge-fixing term, and on the antighosts as the gauge-fixing function. The physical Hilbert space is the cohomology of $Q_{\mathrm{BRST}}$ at ghost number zero; the ghosts and the unphysical longitudinal and temporal polarisations are not in the cohomology. The Slavnov–Taylor identities are the Ward identities associated with the BRST symmetry; they imply that physical $S$-matrix elements are independent of the gauge parameters $\xi_W,\xi_Z,\xi_A$ and of the choice of gauge.</p>
 <p>The four ghost pairs are associated with the four gauge-fixing conditions. In the symmetric basis the ghost fields are in the adjoint of $\mathrm{SU}(2)_L$ for the three $W_{a}$ and a singlet for $B$; after the neutral rotation they mix in the same way as the gauge fields, giving the charged, neutral and photon ghost pairs. The ghost–ghost–gauge vertices and the ghost–Goldstone vertices are part of the gauge-fixing sector and are required for the cancellation of gauge-dependent terms in loops. The photon ghost has no interaction with the photon because $\mathrm{U}(1)_{\mathrm{em}}$ is abelian; it is a free massless Grassmann field and decouples from physical amplitudes. The massive ghosts have interactions with the massive vectors and with the Goldstones; their masses are $\xi M_W^2$ and $\xi M_Z^2$ in the $R_\xi$ gauge.</p>
 <p>The gauge-fixing terms for the massive vectors contain the Goldstone fields. In the broken basis a convenient choice is</p>
 <p>$$
 \mathcal L_{\mathrm{gf}}
-=-\frac{1}{2\xi_W}\left|\partial_{\mu} W^\pm_\mu-\xi_W M_W G^\pm\right|^2
--\frac{1}{2\xi_Z}\left(\partial_{\mu} Z_\mu-\xi_Z M_Z G^0\right)^2
+=-\frac{1}{2\xi_W}\left|\partial_{\mu} W_{\pm,\mu}-\xi_W M_W G_{\pm}\right|^2
+-\frac{1}{2\xi_Z}\left(\partial_{\mu} Z_\mu-\xi_Z M_Z G_{0}\right)^2
 -\frac{1}{2\xi_A}(\partial_{\mu} A_\mu)^2.
 $$</p>
 <p>The cross terms between $\partial\cdot W$ and $G$ cancel the mixed kinetic term between the longitudinal vector and the Goldstone in the quadratic action. The Goldstone masses become $\xi_W M_W^2$ and $\xi_Z M_Z^2$, and the vector propagators have the second pole at the same values. In the unitary gauge $\xi\to\infty$ the Goldstones and ghosts decouple and the vector propagator becomes the Proca form; in the Feynman–'t Hooft gauge $\xi=1$ the propagators are diagonal and the Goldstone masses equal the vector masses.</p>
 <h2 id="what-is-absent-and-what-the-promotion-does-not-add">What Is Absent and What the Promotion Does Not Add</h2>
-<p>There is no spin-half propagator, no spinor mode expansion, no fermion ghost and no Yukawa ghost. There is no colour ghost, no colour gauge-fixing term and no colour BRST quartet. The only ghosts are the four electroweak pairs from the gauge fixing of the four connections; the only gauge parameters are the electroweak $\xi_W,\xi_Z,\xi_A$ (often collected into one parameter $\zeta$ in the symmetric $R_\xi$ family). The promotion does not add new physical particles: the spectrum is still $W^\pm,Z,A,h$, with twelve physical polarisations. The ghosts and Goldstones are unphysical and cancel in the cohomology.</p>
+<p>There is no spin-half propagator, no spinor mode expansion, no fermion ghost and no Yukawa ghost. There is no colour ghost, no colour gauge-fixing term and no colour BRST quartet. The only ghosts are the four electroweak pairs from the gauge fixing of the four connections; the only gauge parameters are the electroweak $\xi_W,\xi_Z,\xi_A$ (often collected into one parameter $\zeta$ in the symmetric $R_\xi$ family). The promotion does not add new physical particles: the spectrum is still $W_{\pm},Z,A,h$, with twelve physical polarisations. The ghosts and Goldstones are unphysical and cancel in the cohomology.</p>
 <p>The promotion also does not add a theta term, a fermion mass or a colour interaction. The gauge-fixing and ghost sector is a technical necessity of the path integral, not a new sector of the classical model. In the parent Standard Model the promotion includes the same electroweak gauge-fixing and ghosts plus the QCD gauge-fixing and ghosts, the spin-half mode expansions and the Yukawa ghost vertices; here only the electroweak bosonic part is retained.</p>
 <h2 id="checks-on-the-promotion">Checks on the Promotion</h2>
 <p>First, the mode expansion has four connections and one doublet, with twelve physical polarisations and no spin-half modes. Second, there are five propagator types: massive vector, photon, Goldstone, ghost and physical scalar. Third, there are four ghost pairs: two charged, one neutral and one photon; the photon ghost is massless and decouples. Fourth, the Goldstone and massive ghost masses are $\xi M_W^2$ and $\xi M_Z^2$; the physical pole at $p^2=M^2$ is independent of $\xi$. Fifth, the BRST charge is nilpotent and the physical cohomology contains the twelve physical states. Sixth, the three limits $\xi=1$, $\xi=0$ and $\xi\to\infty$ reproduce the Feynman–'t Hooft, Landau and unitary forms. Seventh, there is no colour ghost, no spin-half propagator and no Yukawa ghost. These checks verify that the promoted theory is the standard gauge-fixed electroweak bosonic sector, with the spin-half and colour sectors absent.</p>
@@ -285,11 +285,11 @@ $$</p>
 <td>$R_\xi$ gauge parameter</td>
 </tr>
 <tr>
-<td>$G^\pm,G^0$</td>
+<td>$G_{\pm},G_{0}$</td>
 <td>Goldstone fields</td>
 </tr>
 <tr>
-<td>$c^\pm,c^Z,c_{A}$</td>
+<td>$c_{\pm},c_{Z},c_{A}$</td>
 <td>Ghost fields</td>
 </tr>
 <tr>

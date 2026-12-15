@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>The Lagrangian and the Scalar Matrix: One Field, One Commutator, Four Quartics — Biquaternion Universe</title>
-  <meta name="description" content="The question. What is the scalar piece of the action, written once, and what does it imply?">
+  <meta name="description" content="Model coupling normalization. The primordial and left–right model couplings, and are rationalized amplitude gauge couplings, with (the same convention as…">
   <link rel="stylesheet" href="../assets/css/base.css">
   <link rel="stylesheet" href="../assets/css/layout.css">
   <link rel="stylesheet" href="../assets/css/article.css">
@@ -75,6 +75,7 @@
 <p>----&gt; <a href="../articles_physics_simplified/the-lagrangian-and-the-scalar-matrix-one-field-one-commutator-four-quartics_simplified.html">Simplified version of this article</a></p>
 
 
+<p><strong>Model coupling normalization.</strong> The primordial and left–right model couplings $g_4$, $g_L$ and $g_R$ are rationalized amplitude gauge couplings, with $\alpha_i=g_i^{2}/(4\pi)$ (the same convention as QCD's $\alpha_s=g_s^{2}/(4\pi)$). They are distinct from the corpus unrationalized electromagnetic charge symbols $e,g,g_{\mathrm Y}$ and therefore do not take the hat used in the Standard Model amplitude conversion; every mass display using $g_4$, $g_L$ or $g_R$ is already in this model amplitude normalization.</p>
 <h2 id="introduction">Introduction</h2>
 <p><strong>The question.</strong> What is the scalar piece of the $\mathrm{SU}(4)$ action, written once, and what does it imply?</p>
 <p><strong>The answer.</strong></p>
@@ -162,9 +163,9 @@ $$</p>
 <h2 id="the-constraint">The Constraint</h2>
 <p>The temporal component of the connection equation is a Gauss law, and the scalar contributes to its charge.</p>
 <p>$$
-\sum_{\imath}\varepsilon_{\imath}D_{\imath}F_{a,t\imath}=j^{Ξ}_{a,t},
+\sum_{\imath}\varepsilon_{\imath}D_{\imath}F_{a,t\imath}=j_{Ξ,a,t},
 \qquad
-j^{Ξ}_{a,t}=-2ig_4\operatorname{tr}\Bigl(\bigl(D_{t}Ξ\bigr)\bigl[t_{a},Ξ\bigr]\Bigr).
+j_{Ξ,a,t}=-2ig_4\operatorname{tr}\Bigl(\bigl(D_{t}Ξ\bigr)\bigl[t_{a},Ξ\bigr]\Bigr).
 $$</p>
 <p>The current here carries its own power of $g_4$, so the equation has none on the left; <a href="the-lagrangian-and-the-primordial-model.html">The Lagrangian and the Primordial Model</a> factors the same $g_4$ out and writes $\sum_{\imath}\varepsilon_{\imath}D_{\imath}F_{a,\imath t}=+g_4j_{a,t}$ with the $g_4$ removed from $j$. One convention or the other, and never both — and the two displays disagree in sign only because they disagree in index order, since $F_{a,t\imath}=-F_{a,\imath t}$. Moving the index across the equation flips the left side and the current together, so a reader comparing the two without the order will find a sign that is not there.</p>
 <p>The factor $2$ is the commutator's two orderings and the $i$ is the one in the covariant derivative. The derivative of the kinetic term with respect to $A_{a,t}$ is $-2ig_4\operatorname{tr}((D_{t}Ξ)[t_{a},Ξ])$: the two cross terms are equal and add rather than cancel, because $(D_{t}Ξ)^{\dagger}=D_{t}Ξ$: the dagger flips the sign of the anti-Hermitian factor $[t_{a},Ξ]$ and leaves the Hermitian one alone, so both terms read $-ig_4\operatorname{tr}((D_{t}Ξ)[t_{a},Ξ])$. The product is purely imaginary, since $(D_{t}Ξ)$ is Hermitian and $[t_{a},Ξ]$ is anti-Hermitian, so the current is real and the $i$ is not a sign error. A current written with one $i$, one power of $g_4$ and no $2$ is off by a factor two on every emission.</p>
@@ -299,7 +300,7 @@ $$</p>
 <td>$\mu_{\Xi}\operatorname{tr}Ξ^{2}+\mu_{s}(\operatorname{tr}Ξ)^{2}+\lambda_{1}\operatorname{tr}Ξ^{4}+\lambda_{2}(\operatorname{tr}Ξ^{2})^{2}+\lambda_{3}(\operatorname{tr}Ξ)^{2}\operatorname{tr}Ξ^{2}+\lambda_{4}(\operatorname{tr}Ξ)^{4}$</td>
 </tr>
 <tr>
-<td>$j^{Ξ}_{a,\imath}$</td>
+<td>$j_{Ξ,a,\imath}$</td>
 <td>the scalar current, $-2ig_4\operatorname{tr}((D_{\imath}Ξ)[t_{a},Ξ])$</td>
 </tr>
 <tr>

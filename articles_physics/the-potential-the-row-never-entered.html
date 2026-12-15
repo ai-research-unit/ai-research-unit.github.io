@@ -83,7 +83,7 @@ answer usually inherits the change. Does corner 7? What exactly does it evaluate
 inside what it evaluates?</p>
 <p><strong>The answer.</strong></p>
 <p>$$
-\boxed{\;\partial_{t}V_{1}^{\xi}=0,\qquad \partial_{t}V_{\mathrm{tree}}(t=0)=4\lambda_{1}\operatorname{tr}\Xi_{0}^{3}=-96\lambda_{1}v^{3}\ \text{on }D,\qquad\text{neither term contains }y':\ \text{the corner lands on a potential the deletion never entered.}\;}
+\boxed{\;\partial_{t}V_{\xi,1}=0,\qquad \partial_{t}V_{\mathrm{tree}}(t=0)=4\lambda_{1}\operatorname{tr}\Xi_{0}^{3}=-96\lambda_{1}v^{3}\ \text{on }D,\qquad\text{neither term contains }y':\ \text{the corner lands on a potential the deletion never entered.}\;}
 $$</p>
 <p><strong>The claim.</strong> Corner 7 is not an approximation applied to a changed potential. It freezes the trace direction and
 evaluates the potential along it; the tree tilt is a kept quartic's and is the parent's, and the one-loop fermion term
@@ -166,13 +166,13 @@ the deletion does not act on the rows that make the potential.</p>
 $\Xi_{0}$ and nothing else; the trace coordinate $t$ is not in it, because $\Xi_{0}$ is the projector's image and the
 projector removes exactly the direction $t$ points along. So the one-loop fermion term,</p>
 <p>$$
-V_{1}^{\xi}=-\frac{1}{16\pi^{2}}\sum_{\imath=1}^{4}m_{i}^{4}\Bigl(\ln\frac{m_{i}^{2}}{\mu^{2}}-\frac32\Bigr),
+V_{\xi,1}=-\frac{1}{16\pi^{2}}\sum_{\imath=1}^{4}m_{i}^{4}\Bigl(\ln\frac{m_{i}^{2}}{\mu^{2}}-\frac32\Bigr),
 \qquad
 m_{i}\in\{-3yv,\,yv,\,yv,\,yv\},
 $$</p>
 <p>is a function of $v$ and not of $t$, and on the frozen trace direction it contributes a constant:</p>
 <p>$$
-\partial_{t}V_{1}^{\xi}=0 .
+\partial_{t}V_{\xi,1}=0 .
 $$</p>
 <p><strong>What a constant does to a tilt.</strong> Nothing. It shifts the level of the potential along the frozen direction and leaves
 every derivative in $t$ alone: no tilt, no curvature, no displacement. Where the trace direction sits and how stiff it is
@@ -199,19 +199,19 @@ consequence is narrow — in the case the loop is not merely small in its $t$-de
 <td>no: a quartic holds no Yukawa</td>
 </tr>
 <tr>
-<td>the scalar loop $V_{1}^{\Xi}$</td>
+<td>the scalar loop $V_{\Xi,1}$</td>
 <td>the Hessian of the quartics</td>
 <td>no</td>
 <td>no: the Hessian holds no Yukawa</td>
 </tr>
 <tr>
-<td>the gauge loop $V_{1}^{A}$</td>
+<td>the gauge loop $V_{1,A}$</td>
 <td>$\operatorname{tr}\Xi^{2}$ and $g_{4}$</td>
 <td>no</td>
 <td>no: no fermion in the object</td>
 </tr>
 <tr>
-<td>the fermion loop $V_{1}^{\xi}$</td>
+<td>the fermion loop $V_{\xi,1}$</td>
 <td>$\det(\mathbf{D}+y\Xi_{0})$</td>
 <td>yes</td>
 <td>no: the argument is $\Xi_{0}$, which has no $t$</td>
@@ -230,13 +230,13 @@ kept. To see how much that is worth, ask what the same corner would owe if the d
 $y\Xi+y'(\operatorname{tr}\Xi)\mathbb 1$. Then the four masses would be $m_{H}(t)$ and $m_{L}(t)$ and the fermion term
 would be a function of $t$:</p>
 <p>$$
-V_{1}^{\xi,\mathrm{parent}}(t)=-\frac{1}{16\pi^{2}}\Bigl[m_{H}^{4}\Bigl(\ln\frac{m_{H}^{2}}{\mu^{2}}-\frac32\Bigr)
+V_{\xi,\mathrm{parent},1}(t)=-\frac{1}{16\pi^{2}}\Bigl[m_{H}^{4}\Bigl(\ln\frac{m_{H}^{2}}{\mu^{2}}-\frac32\Bigr)
 +3m_{L}^{4}\Bigl(\ln\frac{m_{L}^{2}}{\mu^{2}}-\frac32\Bigr)\Bigr].
 $$</p>
 <p><strong>The derivative it would carry.</strong> Because both entries shift by the same slope, $\partial_{t}m_{H}=\partial_{t}m_{L}=y+4y'$,
 the chain rule collapses the sum:</p>
 <p>$$
-\partial_{t}V_{1}^{\xi,\mathrm{parent}}=(y+4y')\sum_{\imath}\frac{\partial V_{1}}{\partial m_{i}}
+\partial_{t}V_{\xi,\mathrm{parent},1}=(y+4y')\sum_{\imath}\frac{\partial V_{1}}{\partial m_{i}}
 =(y+4y')\sum_{\imath}\frac{m_{i}^{3}}{4\pi^{2}}\Bigl(1-\ln\frac{m_{i}^{2}}{\mu^{2}}\Bigr),
 $$</p>
 <p>which does not vanish: it is a sum of four terms of the same order as the loop itself, and its overall factor is the
@@ -373,7 +373,7 @@ needs the trace direction's stiffness may quote the corner; a reader who needs i
 <td>$\operatorname{diag}(-3,1,1,1)$, a direction in field space, not a vacuum expectation value</td>
 </tr>
 <tr>
-<td>$V_{1}^{\xi}$, $V_{1}^{\Xi}$, $V_{1}^{A}$</td>
+<td>$V_{\xi,1}$, $V_{\Xi,1}$, $V_{1,A}$</td>
 <td>the fermion, scalar and gauge one-loop terms</td>
 </tr>
 <tr>
@@ -390,7 +390,7 @@ needs the trace direction's stiffness may quote the corner; a reader who needs i
 <ul>
 <li><a href="the-spectrum-that-does-not-translate.html">The Spectrum That Does Not Translate</a>. What the corner finds while it finds this: the rigidity of the four masses.</li>
 <li><a href="the-radius-that-moves-with-the-trace.html">The Radius That Moves With the Trace</a>. The same derivative at corner 6, where the object is moved and the corner owes the movement.</li>
-<li><a href="the-effective-theory-of-the-traceless-yukawa-case.html">The Effective Theory of the Traceless-Yukawa Case</a>. $V_{1}^{\xi}$, the $81:3$ split, $\partial_{t}V_{1}^{\xi}=0$ and the fork left open.</li>
+<li><a href="the-effective-theory-of-the-traceless-yukawa-case.html">The Effective Theory of the Traceless-Yukawa Case</a>. $V_{\xi,1}$, the $81:3$ split, $\partial_{t}V_{\xi,1}=0$ and the fork left open.</li>
 <li><a href="the-trace-direction-of-the-condensate-above-m-vr-kappa-and-why-the-factor-three-is-not-exact.html">The Trace Direction of the Condensate Above $M_{\mathrm{VR}}$</a>. The tilt $-96(\lambda_{1}+\lambda_{5})v^{3}$ and the plane it lives on.</li>
 <li><a href="the-chain-of-the-traceless-yukawa-case.html">The Chain of the Traceless-Yukawa Case</a>. Why the determinant's argument is $\Xi_{0}$, and the second derivative that gives the trace mass no fermionic correction at one loop.</li>
 <li><a href="not-a-correction-a-term.html">Not a Correction, a Term</a>. The three corners that leave the origin, by what the deletion does to their objects.</li>

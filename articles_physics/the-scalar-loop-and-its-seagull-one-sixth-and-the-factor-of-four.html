@@ -83,8 +83,8 @@
 <p><strong>The rules.</strong> For a complex scalar with $D_{\mu}=\partial_{\mu}-igA_{\mu,a}t_{a}$: the three-point vertex is $ig(2k+q)_{\mu}t_{a}$, the four-point (seagull) vertex is $2ig^{2}(g^{-1})_{\mu\nu}t_{a}t_{b}$, the propagator is $i/k^{2}$, and a closed scalar loop carries no minus sign. The index trace is $\operatorname{tr}(t_{a}t_{b})=T_R\delta_{ab}$.</p>
 <p><strong>The amplitude, both diagrams.</strong></p>
 <p>$$
-i\Pi_{\mu\nu,ab}(q)=\underbrace{\int\frac{d^{d}k}{(2\pi)^{d}}\frac{\left[ig(2k+q)_{\mu}t_{a}\right]\left[ig(2k+q)_{\nu}t_{b}\right]}{k^{2}(k+q)^{2}}}_{\text{loop}}
-+\underbrace{\int\frac{d^{d}k}{(2\pi)^{d}}\frac{2ig^{2}(g^{-1})_{\mu\nu}\,T_R\delta_{ab}}{k^{2}}}_{\text{seagull}} .
+i\Pi_{\mu\nu,ab}(q)=\underbrace{\int d^{d}k\,\frac{\left[ig(2k+q)_{\mu}t_{a}\right]\left[ig(2k+q)_{\nu}t_{b}\right]}{k^{2}(k+q)^{2}}}_{\text{loop}}
++\underbrace{\int d^{d}k\,\frac{2ig^{2}(g^{-1})_{\mu\nu}\,T_R\delta_{ab}}{k^{2}}}_{\text{seagull}} .
 $$</p>
 <p>The loop's two vertices give $(ig)^{2}=-g^{2}$ and there is no loop minus to cancel it, so the loop enters with $-g^{2}T_R$ — the same prefactor as the fermion's, which is the reason the two coefficients differ only by the numerator.</p>
 <p><strong>The seagull is zero, and must be kept anyway.</strong> $\int d^{d}k/k^{2}=0$ in dimensional regularisation: the integral has no scale, so it vanishes. It is not zero in a cutoff, where it is quadratic in the cutoff and cancels the longitudinal part of the loop. Keeping it costs nothing in $\overline{\mathrm{MS}}$ and is the reason the computation is gauge invariant there; dropping it from a cutoff computation gives a result that depends on $\xi$. This is the same statement <a href="the-vacuum-polarization-transversality-and-the-four-diagrams.html">the vacuum-polarization article</a> makes for the gluon's seagull, and the two are the same diagram with different colour factors.</p>
@@ -107,7 +107,7 @@ $$</p>
 $$</p>
 <p>and at $d=4$</p>
 <p>$$
-\boxed{\;\Pi^{\text{complex scalar}}\Big|_{\text{pole}}=+\frac{1}{3}\,T_R\,\frac{g^{2}}{16\pi^{2}}\frac{1}{\bar\epsilon}
+\boxed{\;\Pi_{\text{complex scalar}}\Big|_{\text{pole}}=+\frac{1}{3}\,T_R\,\frac{g^{2}}{16\pi^{2}}\frac{1}{\bar\epsilon}
 \qquad\text{that is}\qquad
 \frac{1}{6}\ \text{per real scalar}\;}
 $$</p>

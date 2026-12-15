@@ -96,7 +96,7 @@
 <tr>
 <td>the generalized Cartan pairing on all of $\mathbb{B}$</td>
 <td><a href="../articles_maths/the-polar-decomposition-of-a-biquaternion.html"><em>The Polar Decomposition of a Biquaternion</em></a>, §<em>The Isometry Factor</em></td>
-<td>$\tilde M_{\mathrm{kraus}}=\tilde M_{\mathrm{kraus},H}\tilde M_{\mathrm{kraus},0}$, $\tilde M_{\mathrm{kraus},H}=\sqrt{\tilde M_{\mathrm{kraus}}\tilde M_{\mathrm{kraus}}^{*}}$, $\tilde M_{\mathrm{kraus},0}=\tilde M_{\mathrm{kraus},H}^{+}\tilde M_{\mathrm{kraus}}$</td>
+<td>$\tilde M_{\mathrm{kraus}}=\tilde M_{\mathrm{kraus},H}\tilde M_{\mathrm{kraus},0}$, $\tilde M_{\mathrm{kraus},H}=\sqrt{\tilde M_{\mathrm{kraus}}\tilde M_{\mathrm{kraus}}^{*}}$, $\tilde M_{\mathrm{kraus},0}=\tilde M_{\mathrm{kraus},+,H}\tilde M_{\mathrm{kraus}}$</td>
 </tr>
 <tr>
 <td>the Cartan pairing off the null cone</td>
@@ -179,9 +179,9 @@ $$</p>
 </ol>
 <p>It is</p>
 <p>$$
-\boxed{\;\tilde M_{\mathrm{kraus},H}=\sqrt{\tilde M_{\mathrm{kraus}}\tilde M_{\mathrm{kraus}}^{*}},\qquad \tilde M_{\mathrm{kraus},0}=\tilde M_{\mathrm{kraus},H}^{+}\tilde M_{\mathrm{kraus}}\;},
+\boxed{\;\tilde M_{\mathrm{kraus},H}=\sqrt{\tilde M_{\mathrm{kraus}}\tilde M_{\mathrm{kraus}}^{*}},\qquad \tilde M_{\mathrm{kraus},0}=\tilde M_{\mathrm{kraus},+,H}\tilde M_{\mathrm{kraus}}\;},
 $$</p>
-<p>with $\tilde M_{\mathrm{kraus},H}^{+}$ the Moore–Penrose inverse. This is the generalized polar decomposition of the mathematical article; it is cited, not re-proved.</p>
+<p>with $\tilde M_{\mathrm{kraus},+,H}$ the Moore–Penrose inverse. This is the generalized polar decomposition of the mathematical article; it is cited, not re-proved.</p>
 <h3 id="strength-and-backaction">Strength and Backaction</h3>
 <p>In the singular value form, with at most two terms because $\mathbb{B}\cong M_2(\mathbb{C})$,</p>
 <p>$$
@@ -421,7 +421,7 @@ $$</p>
 <p>$$
 \tilde M_{\mathrm{kraus}}=\tilde\Pi_{\mathrm{id}}=\tfrac12\left(e_t+i\vec u\right),\qquad \vec u^{2}=-e_t.
 $$</p>
-<p>It satisfies $\tilde\Pi_{\mathrm{id}}^{2}=\tilde\Pi_{\mathrm{id}}=\tilde\Pi_{\mathrm{id}}^{*}$ and $\langle\tilde\Pi_{\mathrm{id}}\rangle_{\natural}=0$, so it is a zero divisor. Its polar factors are $\tilde M_{\mathrm{kraus},H}=\tilde M_{\mathrm{kraus},0}=\tilde\Pi_{\mathrm{id}}$, because $\tilde\Pi_{\mathrm{id}}\tilde\Pi_{\mathrm{id}}^{*}=\tilde\Pi_{\mathrm{id}}$ and $\tilde\Pi_{\mathrm{id}}^{+}=\tilde\Pi_{\mathrm{id}}$. The effect is $\tilde{\mathcal E}_{\Psi}=\tilde\Pi_{\mathrm{id}}$, and the two projections of the partial isometry are both $\tilde\Pi_{\mathrm{id}}$. The outcome probability for a state $\tilde{Ϛ}_{\Psi}$ is $p=2\,\mathrm{S}(\tilde{Ϛ}_{\Psi}\tilde\Pi_{\mathrm{id}})$, and the post-measurement state is $\tilde\Pi_{\mathrm{id}}$.</p>
+<p>It satisfies $\tilde\Pi_{\mathrm{id}}^{2}=\tilde\Pi_{\mathrm{id}}=\tilde\Pi_{\mathrm{id}}^{*}$ and $\langle\tilde\Pi_{\mathrm{id}}\rangle_{\natural}=0$, so it is a zero divisor. Its polar factors are $\tilde M_{\mathrm{kraus},H}=\tilde M_{\mathrm{kraus},0}=\tilde\Pi_{\mathrm{id}}$, because $\tilde\Pi_{\mathrm{id}}\tilde\Pi_{\mathrm{id}}^{*}=\tilde\Pi_{\mathrm{id}}$ and $\tilde\Pi_{\mathrm{id},+}=\tilde\Pi_{\mathrm{id}}$. The effect is $\tilde{\mathcal E}_{\Psi}=\tilde\Pi_{\mathrm{id}}$, and the two projections of the partial isometry are both $\tilde\Pi_{\mathrm{id}}$. The outcome probability for a state $\tilde{Ϛ}_{\Psi}$ is $p=2\,\mathrm{S}(\tilde{Ϛ}_{\Psi}\tilde\Pi_{\mathrm{id}})$, and the post-measurement state is $\tilde\Pi_{\mathrm{id}}$.</p>
 <p>The sharp outcome therefore sits exactly on the null cone, and its amplitude is a partial isometry, not a $*$-unitary. The "collapse" is the rank drop: the amplitude has rank one, the effect has rank one, and the post-measurement state is a pure state. The mathematical pairing that covers it is the generalized Cartan pairing; the Cartan pairing on $\langle\tilde M_{\mathrm{kraus}}\rangle_{\natural}\neq0$ does not.</p>
 <p>A projective measurement of a two-level system is the pair $\tilde\Pi_{\mathrm{id},+},\tilde\Pi_{\mathrm{id},-}$ with $\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-}=e_t$. Both Kraus operators are null; both effects are idempotent; the instrument is sharp. The resolution of the identity is the statement $\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-}=e_t$, not a statement about either factor alone.</p>
 <h2 id="weak-measurement-and-backaction">Weak Measurement and Backaction</h2>
@@ -495,7 +495,7 @@ $$</p>
 <tbody>
 <tr>
 <td>polar form</td>
-<td>$\tilde M_{\mathrm{kraus}}=\tilde M_{\mathrm{kraus},H}\tilde M_{\mathrm{kraus},0}$, $\tilde M_{\mathrm{kraus},H}=\sqrt{\tilde M_{\mathrm{kraus}}\tilde M_{\mathrm{kraus}}^{*}}$, $\tilde M_{\mathrm{kraus},0}=\tilde M_{\mathrm{kraus},H}^{+}\tilde M_{\mathrm{kraus}}$</td>
+<td>$\tilde M_{\mathrm{kraus}}=\tilde M_{\mathrm{kraus},H}\tilde M_{\mathrm{kraus},0}$, $\tilde M_{\mathrm{kraus},H}=\sqrt{\tilde M_{\mathrm{kraus}}\tilde M_{\mathrm{kraus}}^{*}}$, $\tilde M_{\mathrm{kraus},0}=\tilde M_{\mathrm{kraus},+,H}\tilde M_{\mathrm{kraus}}$</td>
 </tr>
 <tr>
 <td>strength</td>
@@ -573,11 +573,11 @@ $$</p>
 <td>positive (strength) factor of the Kraus operator</td>
 </tr>
 <tr>
-<td>$\tilde M_{\mathrm{kraus},0}=\tilde M_{\mathrm{kraus},H}^{+}\tilde M_{\mathrm{kraus}}$</td>
+<td>$\tilde M_{\mathrm{kraus},0}=\tilde M_{\mathrm{kraus},+,H}\tilde M_{\mathrm{kraus}}$</td>
 <td>partial-isometry (backaction) factor</td>
 </tr>
 <tr>
-<td>$\tilde M_{\mathrm{kraus},H}^{+}$</td>
+<td>$\tilde M_{\mathrm{kraus},+,H}$</td>
 <td>Moore–Penrose inverse</td>
 </tr>
 <tr>

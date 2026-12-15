@@ -112,8 +112,8 @@
 <h2 id="the-ghost-loop-computed">The Ghost Loop, Computed</h2>
 <p><strong>The amplitude.</strong> With the ghost-gluon vertex carrying one momentum, the loop is</p>
 <p>$$
-i\Pi_{\mu\nu,ab}(q)=(-1)\int\frac{d^{d}k}{(2\pi)^{d}}\frac{\left[gf_{acd}k_{\mu}\right]\left[gf_{bdc}(k+q)_{\nu}\right]}{k^{2}(k+q)^{2}}
-=-g^{2}C_A\delta_{ab}\int\frac{d^{d}k}{(2\pi)^{d}}\frac{k_{\mu}(k+q)_{\nu}}{k^{2}(k+q)^{2}},
+i\Pi_{\mu\nu,ab}(q)=(-1)\int d^{d}k\,\frac{\left[gf_{acd}k_{\mu}\right]\left[gf_{bdc}(k+q)_{\nu}\right]}{k^{2}(k+q)^{2}}
+=-g^{2}C_A\delta_{ab}\int d^{d}k\,\frac{k_{\mu}(k+q)_{\nu}}{k^{2}(k+q)^{2}},
 $$</p>
 <p>where the two structure constants give $-C_A\delta_{ab}$ and the closed loop's $-1$ restores the overall minus. Symmetrising and shifting,</p>
 <p>$$
@@ -125,12 +125,12 @@ P_{\mu\nu}i\Pi_{\mu\nu}=i\Pi(d-1)q^{4}=-g^{2}C_A\int_{0}^{1}dx\left[\frac{2}{d}\
 $$</p>
 <p>which with $\ell^{2}\to-2\Delta$ gives</p>
 <p>$$
-\Pi^{\text{ghost}}\Big|_{\text{pole}}=-\frac{2}{3d}\,C_A\,\frac{g^{2}}{16\pi^{2}}\frac{1}{\bar\epsilon}
+\Pi_{\text{ghost}}\Big|_{\text{pole}}=-\frac{2}{3d}\,C_A\,\frac{g^{2}}{16\pi^{2}}\frac{1}{\bar\epsilon}
 \;\xrightarrow{d=4}\;-\frac{1}{6}\,C_A\,\frac{g^{2}}{16\pi^{2}}\frac{1}{\bar\epsilon}.
 $$</p>
 <p><strong>Two comparisons that check it.</strong> Against the <em>complex adjoint scalar</em> of <a href="the-scalar-loop-and-its-seagull-one-sixth-and-the-factor-of-four.html">the scalar article</a>, which gives $+\frac13C_A$: the ghost's numerator has one momentum per vertex instead of two, so its $\ell^{2}$ coefficient is $\frac{2}{d}$ rather than $\frac{4}{d}$ — exactly half — and its statistics flip the sign. Half of $\frac13$ with the sign reversed is $-\frac16$ ✓. Against the corpus's rule that a closed loop carries $(-1)^{2s}$ with the complex-scalar factor of two: a complex adjoint scalar contributes $+2\cdot\frac16C_A$ per real component pair, the ghost contributes $-1\cdot2\cdot\frac16\cdot\frac12$... the arithmetic is the same count and the same answer.</p>
 <h2 id="the-sum-and-what-is-computed">The Sum, and What Is Computed</h2>
-<p><strong>The total.</strong> $\pi^{\text{gauge+ghost}}=-\frac53C_A$. Of this, the ghost's share computed above is $-\frac16C_A$, and the three-gluon loop's share is therefore $-\frac32C_A$ in this bookkeeping — $-\frac32-\frac16=-\frac53$ ✓. The three-gluon loop's own projection is the one step this article does not carry out algebraically: it is the standard evaluated result, and it can be checked three ways, all of which agree.</p>
+<p><strong>The total.</strong> $\pi_{\text{gauge+ghost}}=-\frac53C_A$. Of this, the ghost's share computed above is $-\frac16C_A$, and the three-gluon loop's share is therefore $-\frac32C_A$ in this bookkeeping — $-\frac32-\frac16=-\frac53$ ✓. The three-gluon loop's own projection is the one step this article does not carry out algebraically: it is the standard evaluated result, and it can be checked three ways, all of which agree.</p>
 <p><strong>The three checks of $\frac53$.</strong> First, additivity against the exact supersymmetric result: <a href="the-gauge-coefficient-from-nsvz-eleven-thirds-of-c-a-from-an-exact-theorem.html">the NSVZ article</a> derives $\frac{11}{3}C_A$ for the full gauge sector from the exact $\mathcal{N}=1$ beta function and the computed fermion term; $\frac{11}{3}-\frac{5}{3}=2$ is then the gap, and the gap is the subject of <a href="the-background-field-gauge-eleven-thirds-of-c-a-in-one-self-energy.html">the background-field article</a>. Second, the sign: the gauge sector antiscreens, and $\pi&lt;0$ is the statement that $b_0=2C_A-\pi$ exceeds $2C_A$. Third, the QED limit: $C_A\to0$ removes the sector entirely, and the matter terms alone reproduce $-\frac43$ and $-\frac13$.</p>
 <p><strong>What this article computes and what it quotes.</strong> The ghost loop is computed here, in full. The seagull's vanishing is computed here. The three-gluon loop's coefficient is quoted from the standard evaluation, and the total $\frac53$ is used as the sum of the three. The reason for the asymmetry is not laziness: the three-gluon loop's projection is thirty pages of index algebra whose result is not in doubt, while the ghost's is four lines and is where the sign errors live. An article that says which is which is worth more than one that performs both and hides the boundary.</p>
 <p><strong>Why the split is bookkeeping and the total is not.</strong> The attribution of $-\frac16C_A$ to the ghost and $-\frac32C_A$ to the three-gluon loop is scheme- and gauge-dependent, as <a href="the-vacuum-polarization-transversality-and-the-four-diagrams.html">the vacuum-polarization article</a> states. The total $-\frac53C_A$ in Feynman gauge, and the coefficient $\frac{11}{3}C_A$ in any gauge, are not. The corpus quotes the total, and the ghost's share is the one piece of the split that the corpus computes — because it is the piece with the sign errors in it.</p>

@@ -171,7 +171,7 @@ $\epsilon$. The continuation is a prescription and not a limit: the theory at $d
 that the poles' coefficients are the physical ones.</p>
 <p><strong>The integrals that appear.</strong> Two are enough for the whole one-loop article:</p>
 <p>$$
-\int\frac{\mathrm d^dk}{(2\pi)^d}\frac{1}{(k^2-\Delta)^2}=\frac{i}{(4\pi)^{d/2}}\frac{\Gamma(2-d/2)}{\Gamma(2)}
+\int \mathrm d^{d}k\,\frac{1}{(k^2-\Delta)^2}=\frac{i}{(4\pi)^{d/2}}\frac{\Gamma(2-d/2)}{\Gamma(2)}
 \Delta^{d/2-2},
 \qquad
 \int\frac{\mathrm d^dk\,k_{\imath} k_{\jmath}}{(k^2-\Delta)^2}=\frac{i\,g_{\imath\jmath}}{d}\frac{\Delta^{d/2-1}}
@@ -194,10 +194,10 @@ scheme. The category's predictions are scheme-independent only when expressed in
 article's ending states that.</p>
 <h2 id="the-counterterms-enumerated">The Counterterms, Enumerated</h2>
 <p><strong>The four renormalisations.</strong> The gluon's wavefunction $Z_3$, the quark's $Z_2$, the quark's mass $Z_m$, and the
-coupling $Z_{g_s}$. The ghost's $Z_{3,c}$ and the vertex renormalisations $Z_1$ (quark–gluon), $Z_{1}^{3g}$
-(three-gluon) and $Z_{1}^{4g}$ (four-gluon) complete the list.</p>
+coupling $Z_{g_s}$. The ghost's $Z_{3,c}$ and the vertex renormalisations $Z_1$ (quark–gluon), $Z_{3g,1}$
+(three-gluon) and $Z_{4g,1}$ (four-gluon) complete the list.</p>
 <p><strong>The identities that reduce the list.</strong> The Slavnov–Taylor identities force
-$\dfrac{Z_1}{Z_3}=\dfrac{Z_{1}^{3g}}{Z_3}=\dfrac{Z_{1}^{4g}}{Z_3}$ and $\dfrac{Z_1}{Z_2}=\dfrac{\tilde Z_1}{\tilde Z_3}$,
+$\dfrac{Z_1}{Z_3}=\dfrac{Z_{3g,1}}{Z_3}=\dfrac{Z_{4g,1}}{Z_3}$ and $\dfrac{Z_1}{Z_2}=\dfrac{\tilde Z_1}{\tilde Z_3}$,
 so the coupling's renormalisation is fixed by the wavefunction ones. This is the non-abelian version of the Ward
 identity's $Z_1=Z_2$, and it is why the coupling runs at all orders with a single $Z_{g_s}$.</p>
 <p><strong>What the identities buy.</strong> The statement that $g_s$ renormalises the same way in every vertex, which is the
@@ -221,7 +221,7 @@ extra ghost term.</p>
 carries it, and the identity is the statement that the ghost's contribution restores what the non-abelian structure
 would otherwise break. In the abelian limit the ghost decouples and the identity reduces to the Ward identity.</p>
 <p><strong>The identity for the three-gluon vertex.</strong>
-$k_{\imath}\Gamma^{3g}_{\imath\jmath\rho}=g_sf_{abc}\bigl[\Pi_{\jmath\rho} (k_2)-\Pi_{\jmath\rho}(k_3)\bigr]$ with
+$k_{\imath}\Gamma_{3g,\imath\jmath\rho}=g_sf_{abc}\bigl[\Pi_{\jmath\rho} (k_2)-\Pi_{\jmath\rho}(k_3)\bigr]$ with
 $\Pi$ the gluon's inverse propagator. The longitudinal part of the vertex is the
 difference of the transverse projections, which is why the vacuum polarisation's longitudinal part cancels.</p>
 <p><strong>What the identities protect.</strong> The transversality of the vacuum polarisation, hence the gauge-independence of the
@@ -247,11 +247,11 @@ the statement that the scheme's arbitrariness cancels.</p>
 on the number of flavours. Quoting $\Lambda$ without both is meaningless, and the article's convention is to quote
 $\Lambda_{\overline{\mathrm{MS}}}$ with the flavour number as a subscript.</p>
 <p><strong>The lattice's contribution.</strong> The lattice computes a short-distance quantity and converts it to
-$\alpha_s^{\overline{\mathrm{MS}}}$ through a perturbative matching. The conversion's truncation is the dominant
+$\alpha_{\overline{\mathrm{MS}},s}$ through a perturbative matching. The conversion's truncation is the dominant
 uncertainty in the lattice's determination, and the category states the fact rather than hiding it.</p>
 <p><strong>Why the scheme business is not a defect.</strong> Because the theory's predictions are relations among measured quantities,
 and those relations are scheme-independent. A reader who wants a number with a scheme attached should read
-$\alpha_s^{\overline{\mathrm{MS}}}(M_Z)=0.1179$, which is the number the category quotes and the one the world
+$\alpha_{\overline{\mathrm{MS}},s}(M_Z)=0.1179$, which is the number the category quotes and the one the world
 averages.</p>
 <h2 id="the-regulator-and-the-axioms">The Regulator and the Axioms</h2>
 <p><strong>What the axioms require.</strong> A Euclidean measure that is reflection positive, invariant under the symmetries, and
@@ -305,7 +305,7 @@ and that the changes are visible in the measured $\alpha_s$'s slope.</p>
 <td>renormalisation constants</td>
 </tr>
 <tr>
-<td>$Z_1$, $Z_1^{3g}$, $Z_1^{4g}$</td>
+<td>$Z_1$, $Z_{3g,1}$, $Z_{4g,1}$</td>
 <td>vertex renormalisations</td>
 </tr>
 <tr>

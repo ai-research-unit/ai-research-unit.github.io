@@ -79,7 +79,7 @@
 <p><strong>What this article is.</strong> The physical reading of the composition theorem. <em>The Algebra Bundle over a Curved Base</em> puts one copy of $\mathbb{B}$ at each point. <em>Atoms Before Qubits</em> states that the register is the single-occupancy sector of the exterior algebra of the mode space. <em>The Fibres Are Not the Qubits</em> shows that a register is a choice inside a fibre and not the fibre. This article puts the three together and answers one question: <strong>a field of many fermions — does it supply a multi-qubit register, and what does curvature do to the count?</strong></p>
 <p><strong>The claim, in four parts.</strong></p>
 <ol>
-<li><strong>One copy per point, yes; and the copy is not the tangent space.</strong> The fibre is the associated algebra bundle $\mathcal{B}=P\times_{\mathrm{SO}^{+}(1,3)}\mathbb{B}$, not $TM$. A <em>tangent</em> reading of the fibre is recovered through the frame, and that recovery is the frame field; the natural decomposition of the fibre is $(M\times\mathbb{R}^{2})\oplus\Lambda^{2}TM$, not $T_xM\oplus T_xM$.</li>
+<li><strong>One copy per point, yes; and the copy is not the tangent space.</strong> The fibre is the associated algebra bundle $\mathcal{B}=P\times_{\mathrm{SO}_{+}(1,3)}\mathbb{B}$, not $TM$. A <em>tangent</em> reading of the fibre is recovered through the frame, and that recovery is the frame field; the natural decomposition of the fibre is $(M\times\mathbb{R}^{2})\oplus\Lambda^{2}TM$, not $T_xM\oplus T_xM$.</li>
 <li><strong>The point label is not a tensor factor.</strong> One site per point, two modes per site (one mode per value), gives a <em>direct sum</em> $W=\bigoplus_i W_i$ of one-particle spaces. A direct sum is not a tensor product: the site label indexes a sum, and no factor of a tensor product is attached to it.</li>
 <li><strong>The factors appear only in the occupation sector.</strong> The antisymmetric algebra $\Lambda W$ has dimension $4^{N}$, and its single-occupancy sector — one occupied mode per site — is isomorphic <strong>as a vector space</strong> to $\bigotimes_i\mathbb{C}^{2}$, of dimension $2^{N}$; the operator algebra carries a fermionic sign, treated below. <strong>That sector is the register, and its factors are the sites.</strong></li>
 <li><strong>Exclusion and the occupancy constraint are two different things, and only the second selects the sector.</strong> In $\Lambda W$ exclusion is already built in: each <em>mode</em> is occupied $0$ or $1$. A site has two modes, so the site occupation $N_i=n_{i,0}+n_{i,1}$ may be $0$, $1$ or $2$, and $N_i=2$ is allowed by exclusion — it is two fermions in <em>different</em> modes of one site. The projector $N_i(2-N_i)$ is a further constraint, that the site be <em>singly</em> occupied. <strong>It is the pair — antisymmetry from $\Lambda$, and the projector — that gives the register</strong>, and it is the projector, not exclusion, that does the selecting.</li>
@@ -91,7 +91,7 @@
 <h2 id="one-copy-per-point">One Copy per Point</h2>
 <p><strong>The fibre.</strong> Let $P\to M$ be the oriented orthonormal frame bundle of a Lorentzian metric. The algebra bundle is</p>
 <p>$$
-\mathcal{B}=P\times_{\mathrm{SO}^{+}(1,3)}\mathbb{B},
+\mathcal{B}=P\times_{\mathrm{SO}_{+}(1,3)}\mathbb{B},
 \qquad
 \mathcal{B}\cong\bigl(M\times\mathbb{R}^{2}\bigr)\oplus\Lambda^{2}TM ,
 $$</p>
@@ -246,7 +246,7 @@ $$</p>
 </ul>
 <p><strong>The three numbers answer three questions.</strong> "How many many-body states are there?" is the first. "How many states does the register have?" is the second. "How many states have exactly a thousand particles?" is the third. The proposal asks the second question, and the second question is answered by $2^{N}$, not by $\binom{2N}{N}$: <strong>the register is smaller than the fixed-particle-number space by a factor of about $10^{299}$ at $N=1000$, and that factor is exactly the states in which some site is doubly occupied or empty.</strong></p>
 <h2 id="what-curvature-adds-and-what-it-does-not">What Curvature Adds, and What It Does Not</h2>
-<p><strong>The gluing, and its group.</strong> The transition functions of $\mathcal{B}$ are inner automorphisms, $Q\mapsto g_{\alpha\beta}Qg_{\alpha\beta}^{-1}$, by <em>The Algebra Bundle over a Curved Base</em>, and the group they generate is $\mathrm{PSL}(2,\mathbb{C})\cong\mathrm{SO}^{+}(1,3)$.</p>
+<p><strong>The gluing, and its group.</strong> The transition functions of $\mathcal{B}$ are inner automorphisms, $Q\mapsto g_{\alpha\beta}Qg_{\alpha\beta}^{-1}$, by <em>The Algebra Bundle over a Curved Base</em>, and the group they generate is $\mathrm{PSL}(2,\mathbb{C})\cong\mathrm{SO}_{+}(1,3)$.</p>
 <p><strong>What this does to a register.</strong> A register <em>at one point</em> is a family of idempotents in one fibre, and the holonomy of a loop acts on that family by a Möbius transformation, by <em>The Fibres Are Not the Qubits</em>. For $N$ sites the gluing is applied at each point separately — the sites are distinct points of the base, each with its own fibre — so the holonomy acts on the register by the <em>tensor product</em> of $N$ Möbius maps, one per factor. The register comes back to itself only if every factor does; the phase it acquires when it does is the sum of the per-site geometric phases.</p>
 <p><strong>The count is unchanged.</strong> $\dim\Lambda W=4^{N}$ and $\dim\Pi_{\mathrm{occ}}\Lambda W=2^{N}$ are dimensions of complex vector spaces attached to the <em>occupied modes</em>, and the gluing does not act on them. Curvature changes which register is <em>called</em> the register; it does not change how many factors there are, nor their dimensions.</p>
 <p><strong>The physical form of that sentence.</strong> Two nearby copies of the algebra differ by a frame transformation. So the statement "there are a thousand copies of $\mathbb{B}$ close together" is true, and the statement "therefore there are a thousand distinct qubits" needs one more step: the thousand modes must be distinct <em>modes</em>, and distinctness of modes is a statement about the one-particle space, not about the points. Points supply a lattice of sites; the modes supply the factors; curvature supplies the gluing between the fibres at those sites.</p>
@@ -274,7 +274,7 @@ $$</p>
 </thead>
 <tbody>
 <tr>
-<td>$\mathcal{B}=P\times_{\mathrm{SO}^{+}(1,3)}\mathbb{B}$</td>
+<td>$\mathcal{B}=P\times_{\mathrm{SO}_{+}(1,3)}\mathbb{B}$</td>
 <td>the algebra bundle, one copy of $\mathbb{B}$ per point</td>
 </tr>
 <tr>
