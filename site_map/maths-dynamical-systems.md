@@ -20,6 +20,12 @@
 
 <a href="../articles_maths/dynamics-and-number-theory.html">Dynamics and Number Theory</a>
 
+<a href="../articles_maths/topological-entropy-and-the-variational-principle.html">Topological Entropy and the Variational Principle</a>
+
+<a href="../articles_maths/thermodynamic-formalism-pressure-gibbs-and-variational-principles.html">Thermodynamic Formalism: Pressure, Gibbs States and Variational Principles</a>
+
+<a href="../articles_maths/the-bowen-ruelle-measure-and-equilibrium-states.html">The Bowen–Ruelle Measure and Equilibrium States</a>
+
 ### Operator Theory
 
 <a href="../articles_maths/the-evolution-operator.html">The Evolution Operator</a>
@@ -29,6 +35,10 @@
 <a href="../articles_maths/the-flow-operator.html">The Flow Operator</a>
 
 <a href="../articles_maths/the-poincare-map.html">The Poincaré Map</a>
+
+<a href="../articles_maths/the-transfer-operator.html">The Transfer Operator</a>
+
+<a href="../articles_maths/entropy-rates-and-the-spectrum-of-the-transfer-operator.html">Entropy Rates and the Spectrum of the Transfer Operator</a>
 
 ### * Theory
 

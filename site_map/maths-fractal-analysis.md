@@ -8,6 +8,8 @@
 
 <a href="../articles_maths/the-laplacian-on-a-self-similar-set.html">The Laplacian on a Self-Similar Set</a>
 
+<a href="../articles_maths/multifractal-analysis-and-the-legendre-transform.html">Multifractal Analysis and the Legendre Transform</a>
+
 ### Operator Theory
 
 <a href="../articles_maths/the-spectrum-of-the-schreier-graphs.html">The Spectrum of the Schreier Graphs</a>

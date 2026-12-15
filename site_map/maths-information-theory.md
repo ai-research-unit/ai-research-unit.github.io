@@ -8,12 +8,6 @@
 
 <a href="../articles_maths/entropy-rates-and-the-shannon-mcmillan-breiman-theorem.html">Entropy Rates and the Shannon–McMillan–Breiman Theorem</a>
 
-<a href="../articles_maths/topological-entropy-and-the-variational-principle.html">Topological Entropy and the Variational Principle</a>
-
-<a href="../articles_maths/the-bowen-ruelle-measure-and-equilibrium-states.html">The Bowen–Ruelle Measure and Equilibrium States</a>
-
-<a href="../articles_maths/thermodynamic-formalism-pressure-gibbs-and-variational-principles.html">Thermodynamic Formalism: Pressure, Gibbs States and Variational Principles</a>
-
 <a href="../articles_maths/large-deviations-and-the-rate-function.html">Large Deviations and the Rate Function</a>
 
 <a href="../articles_maths/thermality-the-kms-condition-and-the-modular-flow.html">Thermality: The KMS Condition and the Modular Flow</a>
@@ -21,8 +15,6 @@
 <a href="../articles_maths/gibbs-states-and-the-modular-hamiltonian.html">Gibbs States and the Modular Hamiltonian</a>
 
 <a href="../articles_maths/temperature-as-a-period-and-thermal-time.html">Temperature as a Period and Thermal Time</a>
-
-<a href="../articles_maths/multifractal-analysis-and-the-legendre-transform.html">Multifractal Analysis and the Legendre Transform</a>
 
 <a href="../articles_maths/asymptotic-tensor-rank-and-the-asymptotic-spectrum.html">Asymptotic Tensor Rank and the Asymptotic Spectrum</a>
 
@@ -35,12 +27,6 @@
 <a href="../articles_maths/arithmetic-tensor-geometry.html">Arithmetic Tensor Geometry: The Two-Error Bound for Shared Indices</a>
 
 <a href="../articles_maths/entropy-and-description-length.html">Entropy and Description Length</a>
-
-### Operator Theory
-
-<a href="../articles_maths/the-transfer-operator.html">The Transfer Operator</a>
-
-<a href="../articles_maths/entropy-rates-and-the-spectrum-of-the-transfer-operator.html">Entropy Rates and the Spectrum of the Transfer Operator</a>
 
 ### * Theory
 

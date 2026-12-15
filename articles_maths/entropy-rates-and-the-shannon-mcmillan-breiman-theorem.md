@@ -56,7 +56,7 @@ $$
 
 holds.
 
-Pesin's formula is the smooth ergodic theorem: the entropy, which is a measure-theoretic invariant, equals the total exponential expansion of the tangent map. It is the reason the entropy of a toral automorphism is $\log|\lambda|$ — the single Lyapunov exponent of the hyperbolic matrix — and it is the point of contact of ergodic theory with the hyperbolic dynamics of *Homogeneous Dynamics* and the geodesic flows of *Ergodic Theory of Group Actions*. The theorem is stated here as standard mathematics for the use of the entropy theory, with the citation to Pesin in the Further Reading; the general theory of Lyapunov exponents, the Oseledets theorem and the smooth ergodic theory built on it are the subject of the dynamical-systems block of the menu written in parallel, and are not developed here.
+Pesin's formula is the smooth ergodic theorem: the entropy, which is a measure-theoretic invariant, equals the total exponential expansion of the tangent map. It is the reason the entropy of a toral automorphism is $\log|\lambda|$ — the single Lyapunov exponent of the hyperbolic matrix — and it is the point of contact of ergodic theory with the hyperbolic dynamics of *Homogeneous Dynamics* and the geodesic flows of *Ergodic Theory of Group Actions*. The theorem is stated here as standard mathematics for the use of the entropy theory, with the citation to Pesin in the Further Reading; the general theory of Lyapunov exponents and the Oseledets theorem are not developed here.
 
 
 ## Summary

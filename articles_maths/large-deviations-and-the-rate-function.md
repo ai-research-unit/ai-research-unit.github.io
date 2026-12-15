@@ -2,7 +2,7 @@
 
 ## Introduction
 
-Large deviations studies the exponential probability of a rare event. For a sequence of random variables the probability of a set far from the typical value decays as $e^{-nI(x)}$, where the rate function $I$ is convex and, under the Legendre–Fenchel transform, is the dual of the limiting log-moment generating function. Entropy is the rate function for empirical measures (Sanov's theorem), and the method of types gives the finite combinatorial form of the same statement. This article states the general theorem; the moment-sum/Bowen-equation specialisation belongs to *Multifractal Analysis and the Legendre Transform*.
+Large deviations studies the exponential probability of a rare event. For a sequence of random variables the probability of a set far from the typical value decays as $e^{-nI(x)}$, where the rate function $I$ is convex and, under the Legendre–Fenchel transform, is the dual of the limiting log-moment generating function. Entropy is the rate function for empirical measures (Sanov's theorem), and the method of types gives the finite combinatorial form of the same statement. This article states the general theorem; the convex analysis of the transform is *Convex Functions and the Legendre Transform*.
 
 ## The Cramér and Gärtner–Ellis theorems
 

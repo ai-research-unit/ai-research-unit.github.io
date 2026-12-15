@@ -162,11 +162,11 @@
 
 #### [Probability and Ergodic Theory](site_map/maths-probability-and-ergodic-theory.html)
 
+#### [Information Theory](site_map/maths-information-theory.html)
+
 #### [Dynamical Systems](site_map/maths-dynamical-systems.html)
 
 #### [Fractal Analysis](site_map/maths-fractal-analysis.html)
-
-#### [Information Theory](site_map/maths-information-theory.html)
 
 ### [PART IV : GEOMETRY](maths.html#part-iv-geometry)
 
