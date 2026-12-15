@@ -92,6 +92,293 @@ $$</p>
 <p><strong>The inner flow.</strong> In finite dimension every automorphism of $M_n$ is inner; the modular flow is conjugation by the unitary $\tilde\rho^{it}$. The modular Hamiltonian $K=-\log\tilde\rho$ generates it, $\sigma_t(\tilde X)=e^{itK}\tilde X e^{-itK}$.</p>
 <p><strong>Tomita operators.</strong> The standard form of the algebra has a modular conjugation and a modular operator: the Tomita operator $S$ maps the vector representative of $\tilde A\tilde\rho^{1/2}$ to that of $\tilde A^{*}\tilde\rho^{1/2}$, and $S=J\Delta^{1/2}$. In finite dimension $\Delta^{it}$ implements $\sigma_t$, and the modular conjugation $J$ is the transposition in the standard basis of the Hilbert–Schmidt space. The article states the finite-dimensional operators and cites the field-level Tomita–Takesaki theory rather than reproducing it.</p>
 <p><strong>Bloch coordinates.</strong> For a qubit state $\tilde\rho=\tfrac12(e_t+i\vec s\cdot\vec e)$ the modular flow rotates the Bloch vector's off-diagonal parts with angular frequency $\log(p_+/p_-)$ about the eigenaxis. The KMS condition is the statement that the two-point function is periodic in imaginary modular time with period $2\pi$ in units of $\tilde K$; in thermal units this is the period $\beta$.</p>
+<h2 id="the-spectral-content-of-the-kms-condition">The Spectral Content of the KMS Condition</h2>
+<p>Let $\tilde H_{\Psi}=\sum_a E_a\widetilde\Pi_{\mathrm{id},a}$ be the spectral resolution and let $\widetilde\Pi_{\mathrm{id},m}\widetilde\Pi_{\mathrm{id},n}$ denote the Peirce matrix units between energy sectors. For the thermal flow $\sigma_t(\tilde X)=e^{it\tilde H_{\Psi}}\tilde Xe^{-it\tilde H_{\Psi}}$ and a state $\omega_{\tilde\rho}(\tilde X)=2\,\mathrm{Sc}(\tilde\rho\tilde X)$, write the matrix elements
+$$
+\omega_{\tilde\rho,mn}=2\,\mathrm{Sc}(\tilde\rho\,\widetilde\Pi_{\mathrm{id},m}\widetilde\Pi_{\mathrm{id},n}).
+$$
+The boundary relation at $t=0$ applied to the corner units $a=\widetilde\Pi_{\mathrm{id},n}\widetilde\Pi_{\mathrm{id},m}$ and $b=\widetilde\Pi_{\mathrm{id},m}\widetilde\Pi_{\mathrm{id},n}$ gives
+$$
+e^{-\beta(E_m-E_n)}\,\omega_{\tilde\rho}(\widetilde\Pi_{\mathrm{id},n})
+=\omega_{\tilde\rho}(\widetilde\Pi_{\mathrm{id},m}).
+$$
+With $p_m=\omega_{\tilde\rho}(\widetilde\Pi_{\mathrm{id},m})$, this is
+$$
+\frac{p_m}{p_n}=e^{-\beta(E_m-E_n)}
+$$
+for every pair of energy sectors with nonzero weight. Choosing the ground energy as the reference, $p_m^{\vphantom{1}}=Z^{-1}e^{-\beta E_m}$ with the same $Z$ for all $m$, so the diagonal is fixed up to normalisation. Applying the boundary relation to an off-diagonal pair with $a=e_t$ and $b=\widetilde\Pi_{\mathrm{id},m}\widetilde\Pi_{\mathrm{id},n}$ gives
+$$
+\bigl(1-e^{-\beta(E_m-E_n)}\bigr)\,\omega_{\tilde\rho,mn}=0.
+$$
+At finite $\beta$ and for distinct energies $E_m\ne E_n$, the prefactor is nonzero, so every off-diagonal matrix element vanishes. Thus the density operator is diagonal in the energy family with the Gibbs weights. Degenerate energies require a separate statement: the KMS condition does not constrain the matrix elements inside one degenerate eigenspace, while the Gibbs state assigns the same weight to every idempotent in that eigenspace. The conventional Gibbs state is therefore the unique KMS state for the given flow when one chooses the state to be invariant under the commutant of the Hamiltonian; the purely algebraic KMS condition alone leaves a degenerate sector free. This qualification is usually suppressed in the nondegenerate qubit examples, but it matters when the Hamiltonian has symmetries.</p>
+<p><strong>The detailed-balance reading.</strong> In a basis of energy idempotents, the transition amplitude from $n$ to $m$ and its reverse differ by the Boltzmann factor. The KMS condition is the exact finite-dimensional statement of this detailed balance. It is stronger than the equality of diagonal probabilities: the analytic continuation links the two orderings of any pair of operators, so it controls the phases and matrix elements, not only the populations. In the qubit case below, the off-diagonal corner check is the simplest place where this strength is visible.</p>
+<p><strong>Why a state and a flow are paired.</strong> The formula $e^{-\beta H}/Z$ presupposes a Hamiltonian and a trace. The KMS condition presupposes a state and a one-parameter automorphism group; the Hamiltonian is recovered from the generator of the group only after a choice of normalisation. The distinction is immaterial in the finite-dimensional nondegenerate case, where the two descriptions determine each other, but it is the more general formulation: a state can be KMS for a flow without there being a preferred Hamiltonian, and the modular flow of a faithful state is always KMS at parameter $1$ for that state. The finite-dimensional algebra therefore contains both the Gibbs theorem and its modular generalisation, and the second is the form that survives in the field-level limit.</p>
+<h2 id="finite-dimensional-tomita-operators">Finite-Dimensional Tomita Operators</h2>
+<p>Let $\tilde\rho$ be a faithful state and let $\mathcal H$ be the Hilbert space of the Hilbert–Schmidt inner product on the algebra. In the finite-dimensional standard form, the modular conjugation $J$ and the modular operator $\Delta$ satisfy
+$$
+S=J\Delta^{1/2},
+\qquad
+S(\tilde A\tilde\rho^{1/2})=\tilde A^{*}\tilde\rho^{1/2},
+$$
+where $S$ is the Tomita involution. Writing $S$ as an antilinear operator on $\mathcal H$, its polar decomposition is unique up to a phase and gives
+$$
+J^2=1,\qquad J\Delta J=\Delta^{-1},\qquad \Delta^{it}\tilde A\,\Delta^{-it}=\sigma_t^{\tilde\rho}(\tilde A),
+$$
+with $\sigma_t^{\tilde\rho}(\tilde A)=\tilde\rho^{it}\tilde A\tilde\rho^{-it}$. The last identity is the modular theorem in this finite-dimensional form: the modular flow is the conjugation by the unitary $\tilde\rho^{it}$, and it is an inner automorphism of the algebra.</p>
+<p>For a qubit state $\tilde\rho=\tfrac12(e_t+i\vec s\cdot\vec e)$ with spectral decomposition $p_+\widetilde\Pi_{\mathrm{id},+}+p_-\widetilde\Pi_{\mathrm{id},-}$, the Hilbert–Schmidt space is four-dimensional over $\mathbb C$, and $S$ acts on matrix units by sending the $\widetilde\Pi_{\mathrm{id},m}\widetilde\Pi_{\mathrm{id},n}$ block to its adjoint with the weight $\sqrt{p_m/p_n}$. The modular operator has eigenvalues $p_m/p_n$ on the corresponding off-diagonal blocks; $\Delta^{it}$ multiplies the $(m,n)$ block by $(p_m/p_n)^{it}$. Thus the modular flow rotates the matrix units by the log population ratio, which is the statement made in Bloch coordinates in the main text. The modular conjugation $J$ exchanges the two factors of the matrix algebra in the standard basis and leaves the diagonal block structure invariant; it depends on the choice of standard form, while the product $J\Delta^{1/2}=S$ and the automorphism group $\Delta^{it}(\cdot)\Delta^{-it}$ are intrinsic.</p>
+<p><strong>Comparison with the field-level theorem.</strong> In a local von Neumann algebra the Tomita–Takesaki theorem is the assertion that the modular conjugation and modular operator attached to a cyclic separating vector generate the modular automorphism group. The finite-dimensional algebra is a type-I factor with a finite trace; every faithful state is represented by a positive invertible matrix, and the theorem reduces to the polar decomposition of the matrix involution. The field-level article owns the infinite-dimensional statement, the domain issues, the relation to local regions and the geometric modular Hamiltonian of special states. The finite-dimensional version is useful as a check: any proposed field-level identity must reduce to the matrix identity above on a finite mode truncation.</p>
+<h2 id="periodicity-tensor-products-and-limits">Periodicity, Tensor Products and Limits</h2>
+<p><strong>Imaginary-time period.</strong> The analytic continuation of the thermal two-point function
+$$
+G_{\tilde A,\tilde B}(\tau)=2\,\mathrm{Sc}\!\left(\tilde\rho_\beta\,\tilde A(\tau)\tilde B\right),
+\qquad
+\tilde A(\tau)=e^{\tau\tilde H_{\Psi}}\tilde A e^{-\tau\tilde H_{\Psi}},
+$$
+obeys
+$$
+G_{\tilde A,\tilde B}(\tau+\beta)=2\,\mathrm{Sc}\!\left(\tilde\rho_\beta\,\tilde B\tilde A(\tau)\right).
+$$
+The shift reverses the operator order; it is not ordinary periodicity of the fixed-order function. For operators that commute with each other the two orderings coincide and the function is periodic with period $\beta$; for noncommuting operators the boundary condition is the twisted one. The KMS strip has width $\beta$ in imaginary time, and the modular flow has strip width $1$ in the rescaled variable $s=t/\beta$. The rescaling is exact and is the origin of the statement that inverse temperature is a period rather than an independent coupling.</p>
+<p><strong>Tensor products.</strong> For two uncoupled systems with Hamiltonians $\tilde H_1,\tilde H_2$, the joint flow is the product flow and the joint Gibbs state is $\tilde\rho_{\beta,1}\otimes\tilde\rho_{\beta,2}$. If $\omega_1$ is KMS at $\beta$ for $\sigma^{(1)}$ and $\omega_2$ is KMS at $\beta$ for $\sigma^{(2)}$, then $\omega_1\otimes\omega_2$ is KMS at $\beta$ for the product flow: the two analytic continuations act in their respective factors and the boundary relation factorises. The converse is more delicate when the two systems interact; the KMS state of the interacting algebra is not the product of the two marginals, and the modular Hamiltonian is not the sum of the local modular Hamiltonians. This is the operator-algebraic counterpart of the failure of the product rule for Gibbs states with interactions.</p>
+<p><strong>The two limits.</strong> At $\beta\to0$ the Gibbs state tends to $e_t/2$ for a single qubit. Its modular Hamiltonian $K=-\log(e_t/2)=(\log2)e_t$ is central, so the modular flow is trivial; the KMS condition at parameter $0$ degenerates to the statement that the state is tracial. At $\beta\to\infty$ the Gibbs state tends to the ground projector, which is not faithful. The modular Hamiltonian $K=\beta H+\log Z$ diverges as the ground projection is approached, and the finite-dimensional KMS theorem does not apply at the endpoint because the state has support only on the ground sector. The thermal state for every finite $\beta$ is faithful, and the modular flow is well defined; the limits are boundaries of the family, not members of it.</p>
+<h2 id="worked-two-level-check">Worked Two-Level Check</h2>
+<p>Take the shifted Hamiltonian
+$$
+\tilde H_{\Psi}=\omega\,\widetilde\Pi_{\mathrm{id},-},\qquad
+\widetilde\Pi_{\mathrm{id},-}=\frac12(e_t-i\vec e_z),\qquad \omega&gt;0,
+$$
+with ground energy $0$ and excited energy $\omega$. Let $x=e^{-\beta\omega}$. Then
+$$
+\tilde\rho_\beta=\frac{\widetilde\Pi_{\mathrm{id},+}+x\widetilde\Pi_{\mathrm{id},-}}{1+x},
+\qquad
+p_0=\frac{1}{1+x},\qquad p_1=\frac{x}{1+x},
+$$
+and the thermal flow multiplies the corner unit $L\in\widetilde\Pi_{\mathrm{id},+}\mathbb B\widetilde\Pi_{\mathrm{id},-}$ by $e^{-it\omega}$ and the opposite corner $L^*$ by $e^{it\omega}$. In the Peirce matrix units,
+$$
+\sigma_t(L)=e^{-it\omega}L,\qquad \sigma_t(L^*)=e^{it\omega}L^*.
+$$
+The KMS boundary at $t=0$ for $a=L^*$, $b=L$ reads
+$$
+\omega_\beta\!\left(L^*\,\sigma_{i\beta}(L)\right)
+=e^{\beta\omega}\omega_\beta(L^*L)
+=e^{\beta\omega}p_1=p_0
+=\omega_\beta(LL^*),
+$$
+where $L^*L=\widetilde\Pi_{\mathrm{id},-}$ and $LL^*=\widetilde\Pi_{\mathrm{id},+}$. The identity is exact and uses only $p_0/p_1=e^{\beta\omega}$.</p>
+<p>At $\beta\omega=\log3$ we have $x=1/3$, $p_0=3/4$, $p_1=1/4$. The diagonal boundary check gives
+$$
+\omega_\beta(\widetilde\Pi_{\mathrm{id},-})=p_1=\frac14,
+\qquad
+\omega_\beta(\widetilde\Pi_{\mathrm{id},-}\sigma_{i\beta}(\widetilde\Pi_{\mathrm{id},-}))=\frac14,
+$$
+and the off-diagonal check gives $e^{\beta\omega}p_1=3\cdot\frac14=\frac34=p_0$. The ratio $p_0/p_1=3$ is the Boltzmann factor for the gap. For the maximally mixed reference state at the same $\beta$, the modular flow would be generated by a central operator and no nontrivial KMS boundary survives; the thermal state is the nontrivial KMS state precisely because its weights are not equal.</p>
+<p><strong>A second check with an off-diagonal observable.</strong> Let $\tilde A=L+L^*$, with $L$ the same corner unit; then $\tilde A^2=e_t$ and $\tilde A$ has eigenvalues $\pm1$. Since $\sigma_t(\tilde A)=e^{-it\omega}L+e^{it\omega}L^*$ and $LL^*=\widetilde\Pi_{\mathrm{id},+}$, $L^*L=\widetilde\Pi_{\mathrm{id},-}$, the two-point function is
+$$
+F_{\tilde A,\tilde A}(t)
+=\omega_\beta\!\left(\tilde A\,\sigma_t(\tilde A)\right)
+=p_0e^{it\omega}+p_1e^{-it\omega}.
+$$
+The boundary continuation to $t+i\beta$ gives
+$$
+p_0e^{it\omega}e^{-\beta\omega}+p_1e^{-it\omega}e^{\beta\omega}.
+$$
+At $t=0$ this is $p_0x+p_1x^{-1}=p_0x+p_0=1$, because $p_0x=p_1$ and $p_0+p_1=1$; and $1=\omega_\beta(\tilde A^2)=\omega_\beta(\tilde A\tilde A)$, which is the KMS boundary at $t=0$. The time dependence is entirely through $e^{\pm it\omega}$, so the analytic continuation produces the population ratio. The KMS condition is therefore visible in every correlation function, not only in the population basis.</p>
+<h2 id="what-is-and-is-not-claimed">What Is and Is Not Claimed</h2>
+<p>The finite-dimensional theorem is a theorem of linear algebra and statistical mechanics. The biquaternion formulation adds no new algebraic axiom: $\mathbb B_{\Psi}\cong M_2(\mathbb C)$ as a real algebra with the Hermitian slice, the state functional is the trace $2\,\mathrm{Sc}$, and the modular flow is inner. The framework's role is to exhibit the same structure in the same letters that carry the rest of the corpus, and to make the trace convention and the Peirce idempotent basis explicit.</p>
+<p>The article does not claim that every faithful state is Gibbs. A faithful state has a modular Hamiltonian $K=-\log\tilde\rho$ and a modular flow, and it is KMS at parameter $1$ for that modular flow; it is Gibbs for a Hamiltonian with a state-independent $\beta$ only when its modular Hamiltonian is affine in that Hamiltonian. The thermal flow and the modular flow coincide for Gibbs states; for general states they are different one-parameter groups. The finite-dimensional KMS theorem also does not produce a phase transition, a thermodynamic limit or a geometric interpretation; those belong to the field-level and gravitational discussions and are cited rather than derived.</p>
+<p>The status ledger of the article separates the standard statements from the framework reading. The KMS condition, its equivalence with the Gibbs state in the nondegenerate case, the uniqueness statement, the inner modular flow and the finite-dimensional Tomita operators are standard. The qubit numerical checks verify the normalisation and the trace convention. The field-level KMS theorem and the thermal-time hypothesis are owned by the Generic Model's thermodynamic section; no claim is made here about local regions, black-hole entropy or the origin of the arrow of time.</p>
+<h2 id="passivity-and-the-thermodynamic-meaning-of-kms">Passivity and the Thermodynamic Meaning of KMS</h2>
+<p>The KMS state is not only a correlation condition; it is the passive state of the energy spectrum. A state $\tilde\rho$ is passive if no unitary operation on the isolated system can lower its mean energy: for every unitary $\tilde U$,
+$$
+2\,\mathrm{Sc}\!\left(\tilde U\tilde\rho\tilde U^{*}\tilde H_{\Psi}\right)
+\ge 2\,\mathrm{Sc}\!\left(\tilde\rho\tilde H_{\Psi}\right).
+$$
+The Gibbs state, with probabilities ordered so that larger weights sit on lower energies, is passive. To see this, let the eigenvalues of $\tilde\rho$ be $r_1\ge r_2\ge\cdots$ and let the energy eigenvalues be $E_1\le E_2\le\cdots$. A unitary conjugation preserves the eigenvalues of $\tilde\rho$ and therefore produces a probability vector that is a permutation of the $r_i$ in the energy eigenbasis (more generally, a convex combination of such permutations). The rearrangement inequality says that the sum $\sum_i q_iE_i$ over a permutation is minimised when the largest $q_i$ is paired with the smallest $E_i$. The Gibbs weights $p_i=Z^{-1}e^{-\beta E_i}$ are strictly decreasing in $E_i$ at $\beta&gt;0$, so they are exactly that minimising pairing; any other unitary orbit has energy at least as large. Equality occurs for unitaries that permute only within degenerate energy sectors.</p>
+<p><strong>Cyclic work extraction.</strong> A cyclic unitary process is one for which the Hamiltonian is returned to its original form and the state is returned to its original spectrum. By passivity, the mean energy cannot decrease, so the extracted work $W_{\mathrm{ext}}=-\Delta\langle H\rangle$ satisfies $W_{\mathrm{ext}}\le0$ for the Gibbs state. The Gibbs state is therefore the finite-dimensional reference of a system from which no work can be extracted by a cyclic unitary alone. Work can be extracted if a second system or a bath is included, or if the state is not Gibbs; the KMS condition supplies the equilibrium reference against which such deviations are measured.</p>
+<p><strong>Why the KMS state minimises free energy.</strong> The free-energy identity of the Gibbs article,
+$$
+D(\tilde\rho\|\tilde\rho_\beta)=\beta\bigl(F(\tilde\rho)-F(\tilde\rho_\beta)\bigr),
+$$
+is the quantitative form of the same statement. A non-Gibbs state has a positive relative entropy and therefore a larger free energy; its excess free energy is the maximum reversible work that could be obtained by bringing it to equilibrium with the bath. Passivity is the special case in which the available work is zero, and the KMS condition is the analytic correlation statement that characterises the equilibrium state in the presence of the flow.</p>
+<p><strong>KMS and time-translation invariance.</strong> The Gibbs state is invariant under its thermal flow, $\sigma_t(\tilde\rho_\beta)=\tilde\rho_\beta$, because $e^{it\tilde H}$ commutes with $\tilde\rho_\beta$. In the Heisenberg picture the two-point functions are stationary in $t$; in the Euclidean formulation the stationarity is the statement that the correlation depends on $\tau$ through the energy differences and obeys the twisted period. The KMS condition is thus the equilibrium condition that pairs stationarity in real time with the thermal periodicity in imaginary time. A non-Gibbs state can be stationary under its own modular flow (every faithful state is), but its KMS parameter and its Hamiltonian flow are not aligned in the same way.</p>
+<h2 id="numerical-table-of-the-two-level-kms-checks">Numerical Table of the Two-Level KMS Checks</h2>
+<p>For the shifted Hamiltonian $\tilde H_{\Psi}=\omega\widetilde\Pi_{\mathrm{id},-}$ and $x=e^{-\beta\omega}$, the weights and the detailed-balance ratio are:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th style="text-align: right;">$t=\beta\omega$</th>
+<th style="text-align: right;">$p_0$</th>
+<th style="text-align: right;">$p_1$</th>
+<th style="text-align: right;">$p_0/p_1=e^t$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: right;">$0.1$</td>
+<td style="text-align: right;">$0.524979$</td>
+<td style="text-align: right;">$0.475021$</td>
+<td style="text-align: right;">$1.105171$</td>
+</tr>
+<tr>
+<td style="text-align: right;">$0.5$</td>
+<td style="text-align: right;">$0.622459$</td>
+<td style="text-align: right;">$0.377541$</td>
+<td style="text-align: right;">$1.648721$</td>
+</tr>
+<tr>
+<td style="text-align: right;">$1$</td>
+<td style="text-align: right;">$0.731059$</td>
+<td style="text-align: right;">$0.268941$</td>
+<td style="text-align: right;">$2.718282$</td>
+</tr>
+<tr>
+<td style="text-align: right;">$\log3=1.098612$</td>
+<td style="text-align: right;">$0.750000$</td>
+<td style="text-align: right;">$0.250000$</td>
+<td style="text-align: right;">$3.000000$</td>
+</tr>
+<tr>
+<td style="text-align: right;">$2$</td>
+<td style="text-align: right;">$0.880797$</td>
+<td style="text-align: right;">$0.119203$</td>
+<td style="text-align: right;">$7.389056$</td>
+</tr>
+<tr>
+<td style="text-align: right;">$5$</td>
+<td style="text-align: right;">$0.993307$</td>
+<td style="text-align: right;">$0.006693$</td>
+<td style="text-align: right;">$148.413159$</td>
+</tr>
+<tr>
+<td style="text-align: right;">$10$</td>
+<td style="text-align: right;">$0.999955$</td>
+<td style="text-align: right;">$0.000045$</td>
+<td style="text-align: right;">$22026.465795$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The exact entries at $t=\log3$ are $p_0=3/4$ and $p_1=1/4$. The table can be read as a check of the boundary relation in three ways. First, the diagonal boundary at $t=0$ gives $\omega_\beta(\widetilde\Pi_{\mathrm{id},-})=\omega_\beta(\widetilde\Pi_{\mathrm{id},-}\sigma_{i\beta}(\widetilde\Pi_{\mathrm{id},-}))=p_1$; the column $p_1$ is that value. Second, the off-diagonal boundary with the corner unit gives $e^tp_1=p_0$; the last column is exactly the ratio of the first two columns. Third, the two-point function $F_{\tilde A,\tilde A}(t)=p_0e^{it\omega}+p_1e^{-it\omega}$ for $\tilde A=L+L^*$ has at $t+i\beta$ the value
+$$
+p_0e^{-\beta\omega}+p_1e^{\beta\omega}=1,
+$$
+which is independent of the row and equals $\omega_\beta(\tilde A^2)$. The equality is a simple arithmetic identity, but it tests the sign of the KMS continuation: flipping the sign of $\beta$ in the exponential would make the sum $p_0e^{\beta\omega}+p_1e^{-\beta\omega}=e^{2\beta\omega}$ instead of $1$.</p>
+<p>At $t=10$ the weight of the excited state is $4.5\times10^{-5}$, and the ratio is $2.2\times10^4$. A numerical evaluation of the boundary relation in double precision still has ample accuracy at this value; at much larger $t$ the ratio overflows while the normalised probabilities become numerically pure, so the sensible numerical check is to evaluate the ratio algebraically rather than by exponentiating the difference. This is the finite-dimensional analogue of the numerical instability of low-temperature KMS correlators; the exact spectral formula avoids it.</p>
+<h2 id="the-modular-flow-in-bloch-coordinates">The Modular Flow in Bloch Coordinates</h2>
+<p>Write a general qubit state as
+$$
+\tilde\rho=\frac12\bigl(e_t+i\vec s\cdot\vec e\bigr),
+\qquad |\vec s|\le1.
+$$
+Choose the Hamiltonian axis as the third axis, $\tilde H_{\Psi}=\omega\widetilde\Pi_{\mathrm{id},-}$, and write the Gibbs state as $\tilde\rho_\beta=\tfrac12(e_t+i s_0\vec e_z)$ with
+$$
+s_0=\frac{p_0-p_1}{p_0+p_1}=\tanh\frac{\beta\omega}{2}\in(-1,1).
+$$
+The thermal flow acts on an observable by $\sigma_t(\tilde A)=e^{itH}\tilde A e^{-itH}$. On the Bloch coordinates, conjugation by $e^{-itH}$ rotates the equatorial components $(s_x,s_y)$ by the angle $t\omega$ about $\vec e_z$, while leaving $s_z$ invariant; the distinguished Gibbs state is fixed. The modular flow is the same group with parameter $s$, where $t=\beta s$, and the angle per modular unit is $\beta\omega=\log(p_0/p_1)$. At $t=\log3$, $\tanh(\log3/2)=1/2$, and the Bloch vector of the Gibbs state has length $1/2$ along the axis. The flow rotates the equatorial plane by $\log3$ per modular unit; in thermal time the angular frequency is $\omega$.</p>
+<p><strong>The non-Gibbs case.</strong> For a general faithful state $\tilde\rho$ with Bloch vector $\vec s$, the modular Hamiltonian is
+$$
+\tilde K=-\log\tilde\rho
+=-\log\!\left(\frac{1+|\vec s|}{2}\right)\widetilde\Pi_{\mathrm{id},+}(\vec n)
+-\log\!\left(\frac{1-|\vec s|}{2}\right)\widetilde\Pi_{\mathrm{id},-}(\vec n),
+$$
+where $\vec n=\vec s/|\vec s|$ and the projectors are along $\vec n$. The modular flow rotates about $\vec n$ with angular frequency
+$$
+\Delta K=\log\frac{1+|\vec s|}{1-|\vec s|}=2\operatorname{artanh}|\vec s|,
+$$
+per unit modular parameter. It fixes $\tilde\rho$ by construction, because $\tilde\rho$ commutes with $\tilde K$, and it is KMS at parameter $1$ for $\tilde\rho$. It is a Hamiltonian flow only if $\tilde K$ is affine in a fixed $\tilde H_{\Psi}$ with a state-independent coefficient; this happens for the Gibbs family along a fixed axis, where $\vec n$ is the Hamiltonian axis and $\Delta K=\beta\omega$. The distinction between a general modular flow and a thermal flow is thus visible already in the two-dimensional Bloch ball: every state has a rotation axis through its Bloch vector, but only the Gibbs state's rotation is the Hamiltonian flow in thermal units.</p>
+<p><strong>Finite-dimensional purity of the flow.</strong> For the maximally mixed state $\vec s=0$, both projectors have weight $1/2$ and $\tilde K=(\log2)e_t$ is central; the rotation frequency vanishes and the modular flow is the identity. For a pure state $|\vec s|=1$, one of the projectors has weight zero; $\tilde K$ diverges, the state is not faithful, and the modular flow is not defined by the finite-dimensional formula. For $|\vec s|\in(0,1)$ the flow is a non-trivial rotation of the Bloch ball, and its KMS condition can be checked by the same corner-unit computation as for the Gibbs state, with the weights $p_\pm=(1\pm|\vec s|)/2$ and the energy difference $\Delta K$ replacing $\beta\omega$.</p>
+<h2 id="tensor-products-and-the-commutant">Tensor Products and the Commutant</h2>
+<p>For a product state $\omega=\omega_1\otimes\omega_2$ on $\mathbb B^{\otimes2}$ with product flow $\sigma_t=\sigma_t^{(1)}\otimes\sigma_t^{(2)}$, the KMS condition factorises:
+$$
+\omega\bigl((a_1\otimes a_2)\sigma_t(b_1\otimes b_2)\bigr)
+=\omega_1(a_1\sigma_t^{(1)}b_1)\omega_2(a_2\sigma_t^{(2)}b_2),
+$$
+and the analytic continuation to $t+i\beta$ acts in each factor, giving
+$$
+\omega\bigl(\sigma_t(b_1\otimes b_2)(a_1\otimes a_2)\bigr).
+$$
+If each factor is KMS at the same $\beta$, the product is KMS at $\beta$. If the two factors are at different inverse temperatures, the product is not KMS for the product flow at a single $\beta$; it is a nonequilibrium product state with two modular flows. The biquaternion tensor product has the same factorisation because the trace $2\,\mathrm{Sc}$ factorises over the factors and the tensor product of the two idempotent bases is an idempotent basis of the joint algebra.</p>
+<p><strong>The commutant and the degeneracy question.</strong> In the finite-dimensional algebra the commutant of the Hamiltonian is the algebra of operators that commute with $\tilde H_{\Psi}$. The KMS condition fixes the state on the diagonal of the energy basis but leaves the matrix elements inside a degenerate eigenspace unconstrained, as noted in the spectral section. If the state is required to be invariant under the commutant, those matrix elements are forced to be scalar on each degenerate sector, and the state is the usual Gibbs state. In the generic nondegenerate case the commutant is generated by the projectors themselves and the condition is automatic. The field-level KMS theorem uses the same distinction: the state is KMS for the flow, and the choice of physical representation or the requirement of invariance under a larger algebra can select the Gibbs representative. The finite-dimensional article states the theorem in the nondegenerate form and records the degenerate caveat rather than hiding it.</p>
+<p><strong>Relative modular flow.</strong> If two faithful states $\tilde\rho$ and $\tilde\sigma$ are compared, the relative modular operator is $\Delta_{\tilde\rho,\tilde\sigma}$ and its flow is implemented by $\tilde\rho^{it}(\cdot)\tilde\sigma^{-it}$; the relative entropy is the expectation of the relative modular Hamiltonian. In the finite-dimensional algebra this is an immediate consequence of the matrix logarithm: $D(\tilde\rho\|\tilde\sigma)=2\,\mathrm{Sc}(\tilde\rho(\log\tilde\rho-\log\tilde\sigma))$. The relative modular flow reduces to the modular flow of $\tilde\rho$ when $\tilde\sigma=\tilde\rho$ and to the thermal flow when $\tilde\sigma$ is the Gibbs reference. This is the operator-algebraic language behind the variational principle of the Gibbs article; the finite-dimensional formula is the exact matrix identity, and the field-level relative modular theory belongs to the generic-model section.</p>
+<h2 id="explicit-two-by-two-check-of-the-kms-conditions">Explicit Two-by-Two Check of the KMS Conditions</h2>
+<p>In the energy idempotent basis $(\widetilde\Pi_{\mathrm{id},+},\widetilde\Pi_{\mathrm{id},-})$, the shifted qubit data are
+$$
+\tilde H_{\Psi}=\begin{pmatrix}0&amp;0\\0&amp;\omega\end{pmatrix},
+\qquad
+\tilde\rho_\beta=\begin{pmatrix}p_0&amp;0\\0&amp;p_1\end{pmatrix},
+\qquad
+p_0=\frac{1}{1+e^{-\beta\omega}},\quad
+p_1=\frac{e^{-\beta\omega}}{1+e^{-\beta\omega}}.
+$$
+The corner units are
+$$
+L=\widetilde\Pi_{\mathrm{id},+}L\widetilde\Pi_{\mathrm{id},-}
+=\begin{pmatrix}0&amp;1\\0&amp;0\end{pmatrix},
+\qquad
+L^*=\begin{pmatrix}0&amp;0\\1&amp;0\end{pmatrix}.
+$$
+The thermal flow acts by matrix conjugation:
+$$
+e^{it\tilde H_{\Psi}}=\begin{pmatrix}1&amp;0\\0&amp;e^{it\omega}\end{pmatrix},
+\qquad
+\sigma_t(L)=\begin{pmatrix}0&amp;e^{-it\omega}\\0&amp;0\end{pmatrix},
+\qquad
+\sigma_t(L^*)=\begin{pmatrix}0&amp;0\\e^{it\omega}&amp;0\end{pmatrix}.
+$$
+The two diagonal products are $L^*L=\operatorname{diag}(0,1)=\widetilde\Pi_{\mathrm{id},-}$ and $LL^*=\operatorname{diag}(1,0)=\widetilde\Pi_{\mathrm{id},+}$. At $t=0$ the KMS boundary for $a=L^*$, $b=L$ reads
+$$
+2\,\mathrm{Sc}\!\left(\tilde\rho_\beta L^*\sigma_{i\beta}(L)\right)
+=2\,\mathrm{Sc}\!\left(\tilde\rho_\beta L^*e^{\beta\omega}L\right)
+=e^{\beta\omega}p_1=p_0
+=2\,\mathrm{Sc}(\tilde\rho_\beta L L^*).
+$$
+In matrix entries the left side is $e^{\beta\omega}\cdot p_1$ and the right side is $p_0$; the identity follows directly from $p_0/p_1=e^{\beta\omega}$. The off-diagonal boundary check is equally transparent: for $a=\widetilde\Pi_{\mathrm{id},+}$, $b=L$,
+$$
+2\,\mathrm{Sc}\!\left(\tilde\rho_\beta\widetilde\Pi_{\mathrm{id},+}\sigma_{i\beta}(L)\right)
+=2\,\mathrm{Sc}\!\left(\tilde\rho_\beta\widetilde\Pi_{\mathrm{id},+}e^{\beta\omega}L\right)=0,
+$$
+because the product $\widetilde\Pi_{\mathrm{id},+}L$ has a zero column; and on the other side $2\,\mathrm{Sc}(\tilde\rho_\beta L\widetilde\Pi_{\mathrm{id},+})=0$. The zero off-diagonal components of the Gibbs state are exactly the statement that the boundary condition has no inhomogeneous solution at finite $\beta$.</p>
+<p><strong>The general matrix element.</strong> For arbitrary $2\times2$ matrices $A,B$, the two-point function is
+$$
+F_{A,B}(t)=2\,\mathrm{Sc}\!\left(\tilde\rho_\beta A\sigma_t(B)\right)
+=\sum_{m,n}p_m e^{it(E_n-E_m)}A_{mn}B_{nm}.
+$$
+Continuing $t$ to $t+i\beta$ gives
+$$
+F_{A,B}(t+i\beta)
+=\sum_{m,n}p_m e^{-\beta(E_n-E_m)}e^{it(E_n-E_m)}A_{mn}B_{nm}.
+$$
+Using $p_m e^{-\beta(E_n-E_m)}=p_n$, this becomes
+$$
+\sum_{m,n}p_n e^{it(E_n-E_m)}A_{mn}B_{nm}
+=\sum_{m,n}p_n e^{it(E_n-E_m)}B_{nm}A_{mn}
+=2\,\mathrm{Sc}\!\left(\tilde\rho_\beta\,\sigma_t(B)A\right),
+$$
+which is the opposite-order boundary. The finite-dimensional proof is the relabeling of the double sum; the only input is the Gibbs weight relation. The corner-unit checks above are the special cases in which the double sum has a single nonzero term, which is why they are convenient numerical tests.</p>
+<p><strong>What the matrix check does not show.</strong> The two-by-two computation verifies the finite-dimensional KMS theorem for a nondegenerate Hamiltonian. It does not address the field-level analyticity domains, the convergence of the thermodynamic limit, or the existence of a KMS state for a noncommuting interacting Hamiltonian in infinite volume. Those are operator-algebraic statements and belong to the generic-model discussion. The finite-dimensional calculation is the exact shadow on a qubit; if a proposed field-level formula fails this shadow it cannot be correct, but passing the shadow does not by itself establish the field-level statement.</p>
+<h2 id="classical-detailed-balance-and-the-kms-inner-product">Classical Detailed Balance and the KMS Inner Product</h2>
+<p>For observables diagonal in the energy basis, the quantum KMS relation reduces to the classical detailed-balance condition of a Markov chain. Let $P_t$ be a classical transition matrix on energy states with stationary distribution $p_m$. Detailed balance is
+$$
+p_m P_t(m,n)=p_n P_t(n,m).
+$$
+If $P_t$ is generated by rates satisfying $p_m\Gamma_{m\to n}=p_n\Gamma_{n\to m}$, then the stationary distribution is invariant and the chain is reversible. For the Gibbs distribution $p_m=Z^{-1}e^{-\beta E_m}$ the rate ratio is
+$$
+\frac{\Gamma_{m\to n}}{\Gamma_{n\to m}}=\frac{p_n}{p_m}=e^{-\beta(E_n-E_m)},
+$$
+which is the classical Boltzmann detailed balance. Setting $A=P_m$ and $B$ diagonal in the Peirce basis in the KMS boundary gives exactly this relation in the $t\to0$ limit; the quantum condition is the operator-valued extension in which off-diagonal matrix elements and phases are included.</p>
+<p><strong>The KMS inner product.</strong> For a faithful state $\tilde\rho$, define the inner product on the algebra by
+$$
+\langle \tilde A,\tilde B\rangle_{\tilde\rho}
+=2\,\mathrm{Sc}\!\left(\tilde A^{*}\,\tilde\rho\,\tilde B\right).
+$$
+The modular flow is unitary for this inner product: $\langle\sigma_t(\tilde A),\sigma_t(\tilde B)\rangle_{\tilde\rho}=\langle\tilde A,\tilde B\rangle_{\tilde\rho}$, because the unitary $e^{it\tilde H}$ cancels. The KMS condition is equivalent to the statement that the shift by $i\beta$ is the adjoint operation in this inner product, and a Gibbs-preserving semigroup that commutes with the flow is self-adjoint for it. In the classical diagonal case this is the usual reversibility of the Markov chain with respect to the stationary measure; the inner product becomes the weighted $\ell^2$ inner product $\sum_m p_m a_mb_m$. The finite-dimensional algebra therefore contains the classical detailed-balance theory as the commutative subalgebra of diagonal observables, and the quantum KMS theorem as the noncommutative extension.</p>
+<p><strong>Mixing and the gap.</strong> The relaxation of a reversible Markov chain or a detailed-balance quantum semigroup is governed by the spectral gap of the generator in the KMS inner product. In the qubit model with rates $\Gamma_\uparrow,\Gamma_\downarrow$, the population mode decays at rate $\gamma_z=\Gamma_\uparrow+\Gamma_\downarrow$, while the coherence modes decay at rates determined by the off-diagonal coupling. The stationary distribution is the Gibbs state, and the approach to it is monotone in relative entropy: the KMS inner product makes the generator dissipative. This finite-dimensional spectral picture is the prototype for the thermalisation discussions in the field-level articles; it does not require a thermodynamic limit to define the gap, though the gap of a local interacting system in the thermodynamic limit is a separate and much harder question.</p>
+<p><strong>Why detailed balance is not enough for thermal equilibrium.</strong> A reversible Markov chain can have any stationary distribution; detailed balance with respect to a Gibbs measure is the additional condition that the stationary weights are the Boltzmann weights of the Hamiltonian. In the quantum case, a Gibbs-preserving channel can still fail to be a thermal operation (the resource-theory distinction), and a channel that is KMS-symmetric for one state can fail for another. The finite-dimensional KMS condition is the precise statement that the state, the flow and the weights are tied together; it is stronger than stationarity alone and weaker than a full dynamical derivation of the bath.</p>
+<h2 id="placement-among-the-thermal-articles">Placement Among the Thermal Articles</h2>
+<p>The finite-dimensional KMS theorem is a hinge between three groups of articles. The Gibbs-state article supplies the density operator, the partition function and the variational principle; the present article supplies the equivalent flow condition and the modular operator; the temperature-as-period article supplies the Euclidean circle and the Matsubara interpretation. The three statements coincide on a finite-dimensional nondegenerate system: the Gibbs state is the unique faithful state satisfying the KMS condition for the Hamiltonian flow, its modular Hamiltonian is $\beta\tilde H_{\Psi}$ plus a central constant, and the KMS period is the inverse temperature. Keeping the three formulations separate is useful because they generalise differently: the Gibbs formula requires a Hamiltonian and a trace, the KMS condition requires only a state and a flow, and the thermal circle requires the analytic continuation of a correlator.</p>
+<p><strong>What the field-level articles add.</strong> The local thermal structure and the curved-spacetime KMS articles extend the condition to local algebras and to modular flow associated with geometric regions. In those settings the modular Hamiltonian is generally not a simple multiple of a local Hamiltonian; it is an operator-valued distribution with a geometric piece in special cases (for example the Rindler wedge or a conformal vacuum on a ball). The finite-dimensional theorem is the mode-truncated shadow: every finite collection of modes gives a matrix algebra, the state restricts to a faithful density matrix, and the modular operator is the matrix $\tilde\rho^{it}$ up to the heat-kernel normalisation. The field-level analytic continuation and the renormalisation of the modular Hamiltonian are not visible in the finite-dimensional shadow; conversely, the finite-dimensional formula fixes the sign and normalisation conventions that the field expressions must reproduce.</p>
+<p><strong>What the generic-model articles add.</strong> The thermal-time and quantum-gravity discussions use the identification of modular flow with a physical time parameter, and the two-sided modular temperature in black-hole-type settings. The finite-dimensional article does not assume that identification. It proves only that the modular flow of a Gibbs state is the Hamiltonian flow in rescaled units; the physical interpretation of the modular parameter as time is a hypothesis stated in those articles. Similarly, the Unruh-type comparison uses a restriction of a global state to a subalgebra; the finite-dimensional bipartite reduction supplies the algebraic mechanism (a mixed reduced state with a nontrivial modular flow), but the geometric temperature and the acceleration relation belong to the field-level discussion.</p>
+<p><strong>What the companion information articles add.</strong> The relative entropy, data processing and information-thermodynamics articles use the same trace and the same Gibbs reference. Their inequalities are applications of the KMS inner product and the modular Hamiltonian: the relative entropy is the expectation of the relative modular Hamiltonian, the free-energy difference is $\beta^{-1}$ times that relative entropy, and the detailed-balance condition is the integral form of the KMS boundary. The numerical checks in the present article at $t=\log3$ use the same two-level data as those articles, so a convention error would be visible simultaneously in the partition function, the KMS ratio and the Landauer cost. The cross-article consistency is therefore a practical test, not only a stylistic preference.</p>
+<p><strong>The logical ordering.</strong> If one begins with the Gibbs density operator, one proves the KMS condition by the finite double-sum identity above. If one begins with the KMS condition, one proves the Gibbs form by the spectral corner-unit argument. If one begins with the modular operator of a faithful state, one recovers the KMS condition at parameter $1$ and the Gibbs form only after identifying the modular Hamiltonian as an affine function of a Hamiltonian. The three routes are equivalent only under that identification; the logical ordering matters when discussing non-Gibbs states, because the first route presupposes Gibbs and the third does not. The finite-dimensional algebra makes all three routes explicit and shows exactly where the extra assumption enters.</p>
 <h2 id="the-boundary-with-the-thermodynamic-section">The Boundary with the Thermodynamic Section</h2>
 <p>The Generic Model's thermodynamic section owns the field-level KMS state, the Tomita–Takesaki theorem, the modular Hamiltonian of a region and the thermal time of a local observer. This article owns the finite-dimensional adaptation on $\mathbb{B}_{\Psi}$: the KMS condition, its equivalence with the Gibbs state and the inner modular flow. The relation between the two is the same relation as between the finite-dimensional register and the field: the finite-dimensional algebra is the qubit-level shadow of the field's local algebra.</p>
 <h2 id="status-ledger">Status Ledger</h2>

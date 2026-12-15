@@ -254,6 +254,79 @@ $$</p>
 <p>The work extracted in the feedback is exactly returned in the erasure, and the heat absorbed during the expansion is exactly released during the reset, so the bath returns to its initial state. The correlation step is thermodynamically free: the joint state of gas and record is unchanged in entropy by the measurement, because the record's marginal entropy is paid for by the correlation rather than by the bath. For the noisy demon the feedback row delivers only $T(\ln2 - H_2(e))$ while the erasure row still costs $T\ln2$, so the total work is $-T\,H_2(e)$ and the deficit is released as extra heat. The two-sector ledger is the bookkeeping that the demon cannot evade.</p>
 <h3 id="the-alternative-accounting">The Alternative Accounting</h3>
 <p>If the registration of the record is charged instead of the erasure — that is, if the idempotent projection of the measurement is treated as the irreversible step — then the cost appears at the projection rather than at the reset. The projection is a coarse-graining and produces at least the entropy that separates the record's coherence from the classical bookkeeping, and the demon's net work is again non-positive. The two accounts are bookkeeping conventions for the same physical cycle, and the framework's reversible/irreversible dichotomy locates the irreversible step in both cases: a rotor cannot produce entropy, and one of the two non-rotor steps must pay.</p>
+<h2 id="numerical-ledger-and-the-full-second-law-bound">Numerical Ledger and the Full Second-Law Bound</h2>
+<p>The cycle can be tabulated in the finite-dimensional model with the same two-level data used in the thermal and quantum-information articles. Take a single bit of memory with $\beta^{-1}\log2$ available per perfect bit of correlation, and a gas whose ideal feedback extracts that amount. The ledger for the ideal cycle is:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>step</th>
+<th style="text-align: right;">memory entropy</th>
+<th style="text-align: right;">gas entropy</th>
+<th style="text-align: right;">mutual information</th>
+<th style="text-align: right;">work</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>initial</td>
+<td style="text-align: right;">$\log2$ (unknown bit)</td>
+<td style="text-align: right;">$S_G$</td>
+<td style="text-align: right;">$0$</td>
+<td style="text-align: right;">$0$</td>
+</tr>
+<tr>
+<td>measurement</td>
+<td style="text-align: right;">$\log2$</td>
+<td style="text-align: right;">$S_G$</td>
+<td style="text-align: right;">$\log2$</td>
+<td style="text-align: right;">$0$</td>
+</tr>
+<tr>
+<td>feedback (ideal)</td>
+<td style="text-align: right;">$\log2$</td>
+<td style="text-align: right;">$S_G$</td>
+<td style="text-align: right;">$0$</td>
+<td style="text-align: right;">$+\beta^{-1}\log2$</td>
+</tr>
+<tr>
+<td>erasure</td>
+<td style="text-align: right;">$0$</td>
+<td style="text-align: right;">$S_G$</td>
+<td style="text-align: right;">$0$</td>
+<td style="text-align: right;">$-\beta^{-1}\log2$</td>
+</tr>
+<tr>
+<td>net</td>
+<td style="text-align: right;">$0$</td>
+<td style="text-align: right;">$S_G$</td>
+<td style="text-align: right;">$0$</td>
+<td style="text-align: right;">$0$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The feedback step uses the correlation and leaves the gas in its initial macrostate; the memory remains with its one bit of entropy until it is reset. The erasure step exports that entropy to the bath at cost $\beta^{-1}\log2$, closing the ledger. The net work is zero, and no entropy is created in the ideal reversible limit. A finite-rate implementation adds positive entropy production in each step, so the net work is negative.</p>
+<p><strong>The general inequality.</strong> For a classical memory $M$ correlated with the gas $G$, the total net work of a cycle that returns the gas to its initial macrostate satisfies
+$$
+W_{\mathrm{net}}
+\le \beta^{-1}I(G:M)-\beta^{-1}S(\tilde\rho_M)
+\le 0.
+$$
+The first inequality combines the feedback bound $W_{\mathrm{ext}}\le\beta^{-1}I(G:M)$ with the erasure cost $W_{\mathrm{erase}}\ge\beta^{-1}S(\tilde\rho_M)$ (the second inequality is the degenerate memory case; with a nondegenerate Hamiltonian the free-energy difference replaces the entropy). The second inequality is the data-processing bound $I(G:M)\le S(M)$, with equality when the gas observable is a function of the memory and the memory is classical. The equality case is the ideal demon: the memory is a perfect copy of one bit, $I=S(M)=\log2$, and the net work is zero. Any imperfection reduces $I$ relative to $S(M)$ and makes the net work strictly negative.</p>
+<p><strong>Noisy records.</strong> If the memory agrees with the cell with error probability $e$, then
+$$
+I(G:M)=\log2-H_2(e),\qquad S(M)=\log2
+$$
+for a uniform cell and a symmetric error channel. The net work bound is
+$$
+W_{\mathrm{net}}\le \beta^{-1}\bigl(\log2-H_2(e)-\log2\bigr)
+=-\beta^{-1}H_2(e)\le0.
+$$
+At $e=0.1$, $H_2(0.1)=0.325083$ nats, so the noisy cycle loses at least $0.325083\,\beta^{-1}$ per attempt relative to the ideal cycle; at $e=0.5$, $H_2(0.5)=\log2$ and the bound is $-\beta^{-1}\log2$, meaning the attempt is no better than no demon at all. These numbers are the finite-dimensional version of the second-law cost of measurement error; they are not an additional assumption but a consequence of the feedback and erasure inequalities.</p>
+<p><strong>Correlated and retained memories.</strong> If the correlation is not consumed by the feedback, or if the memory is retained instead of erased, the ledger is open. Retaining the memory leaves its entropy in the record; the accounting of the full system then includes that entropy and the apparent work gain is balanced by an entropy increase elsewhere. If two memories share the same correlation, the erasure cost of the pair is the joint entropy, not the sum of the marginals; the bound becomes
+$$
+W_{\mathrm{net}}\le\beta^{-1}\bigl(I(G:M_1M_2)-S(M_1M_2)\bigr)\le0,
+$$
+which is the same statement with the joint memory. The finite-dimensional algebra supplies all the entropies in this expression; the Second Law bound is the subadditivity of the joint state, not a new thermodynamic postulate.</p>
 <h2 id="where-the-demon-fails">Where the Demon Fails</h2>
 <p>The cycle fails for a structural reason, and the framework states it exactly. The demon's operations divide into the framework's two dynamical classes.</p>
 <div class="table-scroll"><table>
