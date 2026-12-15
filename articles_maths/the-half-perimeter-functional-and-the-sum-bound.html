@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Half-Perimeter Functional and the Sum Bound — Biquaternion Universe</title>
+  <meta name="description" content="For a finite set of points in the Euclidean plane, let be half the perimeter of the convex hull of, with length for a segment and zero for a point.…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-half-perimeter-functional-and-the-sum-bound"><strong>The Half-Perimeter Functional and the Sum Bound</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>For a finite set $I$ of points in the Euclidean plane, let $\Delta(I)$ be half the perimeter of the convex hull of $I$, with length for a segment and zero for a point. Placing the shared index $D_I(d)$ on $I$ gives the functional $H(D_I(d))=\Delta(I)\log_2 d$. This article defines the half-perimeter functional on placements, records its dilation law and its moving-one-index estimate, and states the sum bound at the geometric scale. The general spectral points and the restriction order are in <em>Spectral Points and the Restriction Order</em>; the diversity and mean-width properties of $\Delta$ are in <em>Submodular Spectral Functionals and the Half-Perimeter</em>.</p>
+<h2 id="the-half-perimeter-functional">The half-perimeter functional</h2>
+<p>Let $I\subset\mathbb R^2$ be a finite point set with $\Delta(I)&gt;0$, and let $D_I(d)$ be the shared index on $I$ of size $d$. Define</p>
+<p>$$
+H(D_I(d))=\Delta(I)\log_2 d,
+$$</p>
+<p>and extend $H$ to placements on $I$ by multiplicativity under tensor products, additivity under direct sums on separate blocks, and invariance under adjoining or deleting a trivial factor on $I\setminus J$. On $I$ with $\Delta(I)&gt;0$ one writes</p>
+<p>$$
+H(T)=\Delta(I)\log_2\varphi_I(T),
+$$</p>
+<p>where $\varphi_I$ is a normalised spectral point with $\varphi_I(D_I(d))=d$ and $\varphi_I(X)=1$ on each nonzero simple tensor. The <strong>half-perimeter functional</strong> is the pointwise supremum of such $H$ over all spectral systems on a set.</p>
+<p><strong>Proposition (monotonicity and dilation).</strong> If $J\subseteq I$ and $T$ is supported on $J$ with trivial factors on $I\setminus J$, then $H(T)\le H(T\otimes1_{I\setminus J})$, and for $t&gt;0$ the dilated placement $tI$ satisfies $H(tI)=\Delta(tI)\log_2 d=t\Delta(I)\log_2 d$. The moving-one-index estimate is</p>
+<p>$$
+\bigl|H(T)-H(T')\bigr|\le\sum_i d(x_i,y_i)\log_2 q_i
+$$</p>
+<p>when the index of size $q_i$ is moved from $x_i$ to $y_i$.</p>
+<h2 id="the-sum-bound">The sum bound</h2>
+<p>The general sum rule of <em>Spectral Points and the Restriction Order</em> with scale $a=\Delta(I)$ gives the following geometric form. For $m$ tensors with the same output placement,</p>
+<p>$$
+H\Bigl(\sum_{j=1}^mT_j\Bigr)\le\max_jH(T_j)+\Delta(I)\log_2m .
+$$</p>
+<p>The bound follows from additivity of the spectral point on the direct sum of the summands and monotonicity under the restriction that maps the blocks to the common output. It is the sum rule used by the trace argument.</p>
+<h2 id="summary">Summary</h2>
+<p>On a finite planar point set $I$, half the perimeter of $\operatorname{conv}(I)$ normalises the functional $H(D_I(d))=\Delta(I)\log_2 d$. The functional is monotone under restriction, homogeneous under dilation, satisfies the moving-one-index estimate, and obeys the geometric sum bound $H(\sum_jT_j)\le\max_jH(T_j)+\Delta(I)\log_2m$.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$I$</td>
+<td>Finite planar point set</td>
+</tr>
+<tr>
+<td>$\Delta(I)$</td>
+<td>Half-perimeter of $\operatorname{conv}(I)$</td>
+</tr>
+<tr>
+<td>$D_I(d)$</td>
+<td>Shared index on $I$</td>
+</tr>
+<tr>
+<td>$\varphi_I$</td>
+<td>Normalised spectral point</td>
+</tr>
+<tr>
+<td>$H$</td>
+<td>Half-perimeter functional $\Delta(I)\log_2\varphi_I$</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li>R. Tyrrell Rockafellar, <em>Convex Analysis</em> (Princeton University Press, 1970), for convex hulls and convex functions.</li>
+<li>Keith Ball, "An elementary introduction to modern convex geometry", in <em>Flavors of Geometry</em> (MSRI Publications, 1997).</li>
+<li>The corpus articles <em>Spectral Points and the Restriction Order</em> and <em>Submodular Spectral Functionals and the Half-Perimeter</em>.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

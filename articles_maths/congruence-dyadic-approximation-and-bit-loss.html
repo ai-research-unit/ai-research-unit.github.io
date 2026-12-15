@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Congruence, Dyadic Approximation and Bit Loss — Biquaternion Universe</title>
+  <meta name="description" content="An integer modulo carries bits, and a dyadic number with denominator carries denominator bits. When one value is constrained modulo and another is rounded…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="congruence-dyadic-approximation-and-bit-loss"><strong>Congruence, Dyadic Approximation and Bit Loss</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>An integer modulo $2^q$ carries $q$ bits, and a dyadic number with denominator $2^b$ carries $b$ denominator bits. When one value is constrained modulo $2^q$ and another is rounded to a dyadic denominator $2^{-b}$, the two bit costs combine into the fraction $\beta=b/(b+q)$. This article records the bit accounting of congruence and dyadic rounding: residue classes, packing, the cost of the congruence condition and the entropy loss of admissible lifts. It is a statement about bits and finite residue classes, with no geometric placement.</p>
+<h2 id="integrality-and-congruence">Integrality and congruence</h2>
+<p>Let $2^q$ be a power of two. An <strong>integer modulo $2^q$</strong> is an element of $\mathbb Z/2^q\mathbb Z$; its $q$ bits are the coefficients in the standard representation $0,1,\dots,2^q-1$. The ring $\mathbb Z/2^q\mathbb Z$ has $2^q$ elements and is not a field, but every odd element is invertible.</p>
+<p><strong>Definition.</strong> A tensor $Y$ with dyadic entries is <strong>congruent to $Z$ modulo $2^q$</strong> if $Y-Z\in2^q\mathbb Z$ entrywise. The difference $G=Y-Z$ is the <strong>congruence error</strong>; its entries are divisible by $2^q$. A tensor with entries in $2^{-b}\mathbb Z$ has <strong>denominator exponent</strong> $b$.</p>
+<h2 id="packing">Packing</h2>
+<p><strong>Proposition (packing).</strong> A set of $m$ binary strings of length $q$ modulo $2^q$ can be encoded in $mq$ bits; the number of residue classes is $2^q$. If a target is specified only modulo $2^q$, the number of lifts to integers is infinite, but the first $q$ bits distinguish the residue classes. The congruence condition therefore costs $q$ bits per entry.</p>
+<h2 id="rounding-and-bit-loss">Rounding and bit loss</h2>
+<p><strong>Proposition (rounding and bit loss).</strong> Given a real number $x$, the nearest dyadic with denominator $2^b$ has error at most $2^{-b-1}$; to get error at most $2^{-p}$ one needs $b\ge p$ denominator bits. If one also imposes congruence modulo $2^q$, the admissible values lie in the lattice $2^{-b}\mathbb Z\cap2^q\mathbb Z$ on the integer part, and the density of admissible points is reduced by $2^{-q}$. The entropy loss is the $\log_2$ of the number of allowed lifts.</p>
+<h2 id="the-congruence-fraction">The congruence fraction</h2>
+<p>Let $b$ be the denominator exponent and $q$ the congruence exponent. Then</p>
+<p>$$
+\beta=\frac{b}{b+q}
+$$</p>
+<p>is the fraction of the total bit budget spent on the congruence, while $q/(b+q)$ is the fraction contributed by the congruence condition itself. As $b/q\to0$ the congruence cost disappears relative to the denominator cost, and as $q/b\to0$ the denominator cost disappears relative to the congruence cost.</p>
+<h2 id="summary">Summary</h2>
+<p>Integrality modulo $2^q$ imposes $q$ bits per entry, and rounding to a dyadic denominator $2^{-b}\mathbb Z$ costs $b$ denominator bits. The admissible lifts under both conditions have density $2^{-q}$ in the dyadic lattice, with entropy loss equal to $\log_2$ of the number of allowed lifts. The fraction $\beta=b/(b+q)$ records the share of the bit budget spent on the congruence.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$q$</td>
+<td>Congruence exponent, modulus $2^q$</td>
+</tr>
+<tr>
+<td>$b$</td>
+<td>Denominator exponent, lattice $2^{-b}\mathbb Z$</td>
+</tr>
+<tr>
+<td>$G\in2^q\mathbb Z$</td>
+<td>Congruence error</td>
+</tr>
+<tr>
+<td>$\beta=b/(b+q)$</td>
+<td>Congruence fraction of the bit budget</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li>Jean-Pierre Serre, <em>A Course in Arithmetic</em> (Springer, 1973), for modular arithmetic and $p$-adic numbers.</li>
+<li>T. M. Cover and J. A. Thomas, <em>Elements of Information Theory</em> (Wiley, 2006), for bits, entropy and the counting of admissible sequences.</li>
+<li>The corpus article <em>Information Theory: Entropy, Rate and Capacity</em>.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
