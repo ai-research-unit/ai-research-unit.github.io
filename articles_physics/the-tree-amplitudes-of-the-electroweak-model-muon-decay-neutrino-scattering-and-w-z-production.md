@@ -56,7 +56,7 @@ In $f\bar f\to W_{+}\to f'\bar f''$ the $s$-channel $W$ amplitude is
 
 $$
 \mathcal M(q\bar q\to W_{+}\to\ell_{+}\nu)
-=\frac{\hat g^2}{2}V_{qq\'}\sum_\mu\varepsilon_\mu\big(\bar v_q\mathbf{g}_\mu P_L u_{q'}\big)\frac{1}{s-M_W^2}\big(\bar u_\ell\mathbf{g}_\mu P_L v_\nu\big)
+=\frac{\hat g^2}{2}V_{qq'}\sum_\mu\varepsilon_\mu\big(\bar v_q\mathbf{g}_\mu P_L u_{q'}\big)\frac{1}{s-M_W^2}\big(\bar u_\ell\mathbf{g}_\mu P_L v_\nu\big)
 $$
 
 with the propagator's numerator $-i(g_{\mu\nu}-q_\mu q_\nu/M_W^2)$; the longitudinal term vanishes when contracted with the conserved massless fermion currents. The quark colour sum multiplies the cross section by three. In $f\bar f\to Z\to f'\bar f'$ the $Z$ amplitude uses $g_V,g_A$ for both currents and the same colour factor for quarks.

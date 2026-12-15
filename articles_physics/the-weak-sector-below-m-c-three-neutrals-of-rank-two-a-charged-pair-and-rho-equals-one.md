@@ -212,7 +212,7 @@ $$
 The sign of the off-diagonal is a convention and no eigenvalue depends on it. It is the relative phase of $W_{+,L}$ and $W_{+,R}$, which a
 redefinition removes.
 
-The determinant, and why alignment is a bound. For a $2\times2$ block $\begin{pmatrix}A&C\C&B\end{pmatrix}$,
+The determinant, and why alignment is a bound. For a $2\times2$ block $\begin{pmatrix}A&C\\C&B\end{pmatrix}$,
 
 $$
 \det\mathcal M^{2}_{\pm}=\frac{g_L^{2}g_R^{2}}{16}\bigl[(v^{2})^{2}-4\kappa^{2}\kappa'^{2}\bigr]
@@ -286,7 +286,7 @@ Eighteen recomputations, at tree level, with $v_C=10\,v$ where a numerical value
 | the extension's determinant | $\det$ of the $2\times2$ | $(\tfrac14g_Lg_R)^{2}(\kappa^{2}-\kappa'^{2})^{2}$ |
 | the extension's null direction | $\kappa=\kappa'$ | rank one, $(g_R,-g_L)$, eigenvalue $0$ |
 | the extension's eigenvalues | $\beta=0.3$, equal couplings | $0.1088$, $0.3912$, against $\tfrac14(1\mp\sin0.6)$ |
-| the extension's mixing and $\rho$ | eigenvector of $\begin{pmatrix}1&s\s&1\end{pmatrix}$, $\beta=0.1$ | $\pi/4$ for every $s$; $\rho=0.8013$ |
+| the extension's mixing and $\rho$ | eigenvector of $\begin{pmatrix}1&s\\s&1\end{pmatrix}$, $\beta=0.1$ | $\pi/4$ for every $s$; $\rho=0.8013$ |
 
 ## Summary
 

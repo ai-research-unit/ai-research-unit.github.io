@@ -52,7 +52,9 @@ $$
 \text{Standard Model (QCD+QED)} & 12\ \text{gauge fields},\ 12\ \text{species}\times3,\ 1\ \text{doublet},\ \text{QCD vertex},\ \theta_{\mathrm{QCD}} & 19\\
 \text{Electroweak Model} & 4\ \text{gauge fields},\ 12\ \text{species}\times3,\ 1\ \text{doublet} & 17\\
 \text{Bosonic Electroweak} & 4\ \text{gauge fields},\ 1\ \text{doublet} & 5\\
-\text{Electroweak Free Layer} & 4\ \text{vectors},\ 12\ ...
+\text{Electroweak Free Layer} & 4\ \text{vectors},\ 12\ \text{species},\ 1\ \text{scalar},\ \text{no vertices} & \text{masses only}
+\end{array}
+\;}
 $$
 
 The conventions are those fixed at the head of the category: the gauge group is $\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$ with four connections $W_{1},W_{2},W_{3},B$; the fermion list is twelve species with colour entering only as multiplicity three on every quark line; the scalar is one complex doublet $H$ with $Y_H=1/2$; and the truncation is dimension four. No colour connection is present, so no colour generator can be contracted and no colour vertex exists. Every equation below is dimensionless in the Original Planck Units, and every quark sum carries the explicit factor three.

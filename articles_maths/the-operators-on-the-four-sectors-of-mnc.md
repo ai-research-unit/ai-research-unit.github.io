@@ -112,7 +112,7 @@ The nilpotent witness was checked: for a random rank-one nilpotent $X$ at $n=2,3
 
 ## The Operators and the Square
 
-**The left multiplication.** For invertible $A$, $L_A$ preserves $\\Sigma_{11}$ and $\\Sigma_{10}$ and preserves $\\Sigma_{01}$, $\\Sigma_{00}$; it never maps a singular matrix to an invertible one.
+**The left multiplication.** For invertible $A$, $L_A$ preserves $\Sigma_{11}$ and $\Sigma_{10}$ and preserves $\Sigma_{01}$, $\Sigma_{00}$; it never maps a singular matrix to an invertible one.
 
 **The inner automorphisms.** They preserve all four sectors, since they preserve both the determinant and the characteristic polynomial.
 

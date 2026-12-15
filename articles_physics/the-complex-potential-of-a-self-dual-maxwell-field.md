@@ -294,7 +294,7 @@ The Coulomb member of the family is $G=\bar w/(z+r)$, giving $\vec E=-i\vec H=\v
 | $\partial G/\partial w=G\,\partial G/\partial u$, $\partial G/\partial v=G\,\partial G/\partial\bar w$ | First-order constraints; they make $G$ come from the generating function |
 | $E_{+},E_{3},E_{-}$ | $E_{1}+iE_{2}$, $E_{3}$, $E_{1}-iE_{2}$; the spinor of the field strength |
 | $q_{\mathrm{alg}}$ | Electric charge; the Coulomb family has $\mathrm{q_{\mathrm{alg}}}=4q_{\mathrm{alg}}$ |
-| $G_{\mathrm{q_{\mathrm{alg}}}}=\mathrm{q_{\mathrm{alg}}}\bar w/(z+r)$ | The Coulomb family; $\mathrm{q_{\mathrm{alg}}}=1$ gives the elementary charge $\lvertq_{\mathrm{alg}}\rvert=\tfrac14$ |
+| $G_{\mathrm{q_{\mathrm{alg}}}}=\mathrm{q_{\mathrm{alg}}}\bar w/(z+r)$ | The Coulomb family; $\mathrm{q_{\mathrm{alg}}}=1$ gives the elementary charge $\lvert q_{\mathrm{alg}}\rvert=\tfrac14$ |
 | $r=\sqrt{r_x^2+r_y^2+r_z^2}$ | Radial coordinate |
 | $\vec E_r,\vec E_i$ | Real and imaginary parts of $\vec E$; each is a real Maxwell field carrying its own energy |
 | $\vec E\cdot\vec E+\vec H\cdot\vec H$ | The bilinear density, without conjugation; it is the invariant combination and vanishes on a duality-pure field |

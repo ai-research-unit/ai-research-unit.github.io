@@ -475,7 +475,7 @@ so each is a combination of two units and the switch is two $2\times2$ blocks, a
 **The Pauli matrices.** The $4\times4$ arrays of this frame are built from three $2\times2$ matrices, and they are fixed here once:
 $$
 \sigma_1=\begin{pmatrix}0&1\\1&0\end{pmatrix},\qquad
-\sigma_2=\begin{pmatrix}0&-i\i&0\end{pmatrix},\qquad
+\sigma_2=\begin{pmatrix}0&-i\\i&0\end{pmatrix},\qquad
 \sigma_3=\begin{pmatrix}1&0\\0&-1\end{pmatrix}.
 $$
 They are Hermitian, traceless, of determinant $-1$ and of square $I_2$, and they multiply by
@@ -649,7 +649,7 @@ L_{\mathrm{pau},\vec e_x}R_{\mathrm{pau},\vec e_x}=\begin{pmatrix}0&0&0&-1\\0&0&
 $$
 
 $$
-L_{\mathrm{pau},\vec e_x}R_{\mathrm{pau},\vec e_y}=\begin{pmatrix}0&0&0&-i\\0&0&-i&0\\0&i&0&0\i&0&0&0\end{pmatrix},\qquad
+L_{\mathrm{pau},\vec e_x}R_{\mathrm{pau},\vec e_y}=\begin{pmatrix}0&0&0&-i\\0&0&-i&0\\0&i&0&0\\i&0&0&0\end{pmatrix},\qquad
 L_{\mathrm{pau},\vec e_x}R_{\mathrm{pau},\vec e_z}=\begin{pmatrix}0&-1&0&0\\-1&0&0&0\\0&0&0&1\\0&0&1&0\end{pmatrix}
 $$
 
@@ -669,7 +669,7 @@ L_{\mathrm{pau},\vec e_z}R_{\mathrm{pau},\vec e_x}=\begin{pmatrix}0&0&-1&0\\0&0&
 $$
 
 $$
-L_{\mathrm{pau},\vec e_z}R_{\mathrm{pau},\vec e_y}=\begin{pmatrix}0&0&-i&0\\0&0&0&i\i&0&0&0\\0&-i&0&0\end{pmatrix},\qquad
+L_{\mathrm{pau},\vec e_z}R_{\mathrm{pau},\vec e_y}=\begin{pmatrix}0&0&-i&0\\0&0&0&i\\i&0&0&0\\0&-i&0&0\end{pmatrix},\qquad
 L_{\mathrm{pau},\vec e_z}R_{\mathrm{pau},\vec e_z}=\begin{pmatrix}-1&0&0&0\\0&1&0&0\\0&0&1&0\\0&0&0&-1\end{pmatrix}
 $$
 
@@ -690,7 +690,7 @@ The five frame basis operators of this display, their products and their Cliffor
 
 **One matrix, and its inverse.** The two frames are two bases of the same four-dimensional vector space, so the two displays of one operator are related by one change of matrix. Write $C_{\Pi}$ for the matrix whose columns are the coordinates of the frame vectors in the coefficient basis,
 $$
-C_{\Pi}=\tfrac12\begin{pmatrix}1&0&0&1\\0&i&i&0\\0&1&-1&0\i&0&0&-i\end{pmatrix},
+C_{\Pi}=\tfrac12\begin{pmatrix}1&0&0&1\\0&i&i&0\\0&1&-1&0\\i&0&0&-i\end{pmatrix},
 $$
 the columns being $\tilde\Pi_{\mathrm{id},+}$, $\vec\Pi_{\mathrm{nil},+}$, $\vec\Pi_{\mathrm{nil},-}$, $\tilde\Pi_{\mathrm{id},-}$ in the order $(e_t,\vec e_x,\vec e_y,\vec e_z)$. Then for every element and every side,
 $$
@@ -708,8 +708,8 @@ so $C_{\Pi}^{\dagger}C_{\Pi}=\tfrac12\mathrm I_4$ and the change is a scaled uni
 **Two $2\times2$ blocks.** In $2\times2$ blocks over the splitting $(1,2)\mid(3,4)$,
 $$
 C_{\Pi}=\tfrac12\begin{pmatrix}
-\begin{pmatrix}1&0\\0&i\end{pmatrix}&\begin{pmatrix}0&1\i&0\end{pmatrix}\\[2pt]
-\begin{pmatrix}0&1\i&0\end{pmatrix}&\begin{pmatrix}-1&0\\0&-i\end{pmatrix}
+\begin{pmatrix}1&0\\0&i\end{pmatrix}&\begin{pmatrix}0&1\\i&0\end{pmatrix}\\[2pt]
+\begin{pmatrix}0&1\\i&0\end{pmatrix}&\begin{pmatrix}-1&0\\0&-i\end{pmatrix}
 \end{pmatrix},
 \qquad
 C_{\Pi}^{-1}=\begin{pmatrix}
@@ -760,7 +760,7 @@ L_{\mathrm{pau},\vec e_x}R_{\mathrm{pau},\vec e_x}=C_{\Pi}^{-1}\,L_{\mathrm{axf}
 $$
 
 $$
-L_{\mathrm{pau},\vec e_x}R_{\mathrm{pau},\vec e_y}=C_{\Pi}^{-1}\,L_{\mathrm{axf},\vec e_x}R_{\mathrm{axf},\vec e_y}\,C_{\Pi}=\begin{pmatrix}0&0&0&-i\\0&0&-i&0\\0&i&0&0\i&0&0&0\end{pmatrix}
+L_{\mathrm{pau},\vec e_x}R_{\mathrm{pau},\vec e_y}=C_{\Pi}^{-1}\,L_{\mathrm{axf},\vec e_x}R_{\mathrm{axf},\vec e_y}\,C_{\Pi}=\begin{pmatrix}0&0&0&-i\\0&0&-i&0\\0&i&0&0\\i&0&0&0\end{pmatrix}
 $$
 
 $$
@@ -792,7 +792,7 @@ L_{\mathrm{pau},\vec e_z}R_{\mathrm{pau},\vec e_x}=C_{\Pi}^{-1}\,L_{\mathrm{axf}
 $$
 
 $$
-L_{\mathrm{pau},\vec e_z}R_{\mathrm{pau},\vec e_y}=C_{\Pi}^{-1}\,L_{\mathrm{axf},\vec e_z}R_{\mathrm{axf},\vec e_y}\,C_{\Pi}=\begin{pmatrix}0&0&-i&0\\0&0&0&i\i&0&0&0\\0&-i&0&0\end{pmatrix}
+L_{\mathrm{pau},\vec e_z}R_{\mathrm{pau},\vec e_y}=C_{\Pi}^{-1}\,L_{\mathrm{axf},\vec e_z}R_{\mathrm{axf},\vec e_y}\,C_{\Pi}=\begin{pmatrix}0&0&-i&0\\0&0&0&i\\i&0&0&0\\0&-i&0&0\end{pmatrix}
 $$
 
 $$

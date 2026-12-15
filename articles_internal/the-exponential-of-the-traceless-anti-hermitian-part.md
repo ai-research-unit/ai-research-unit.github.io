@@ -141,7 +141,7 @@ $$
 **The second exterior power.** On the six-dimensional space $\Lambda^{2}\mathbb{C}^{4}$ with basis $e_i\wedge e_j$, $i<j$, a matrix $U$ acts by
 
 $$
-\Lambda^{2}U\,(e_i\wedge e_j)=\sum_{k<l}\det U\!\begin{pmatrix}i&j\k&l\end{pmatrix}e_k\wedge e_l,
+\Lambda^{2}U\,(e_i\wedge e_j)=\sum_{k<l}\det U\!\begin{pmatrix}i&j\\k&l\end{pmatrix}e_k\wedge e_l,
 $$
 
 the six by six matrix of the two by two minors, the Plücker matrix.

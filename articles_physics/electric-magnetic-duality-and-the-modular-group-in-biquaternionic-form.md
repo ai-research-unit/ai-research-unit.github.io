@@ -31,7 +31,7 @@ $$
 lives in the upper half-plane, and the group
 
 $$
-\Gamma=SL(2,\mathbb Z)=\Bigl\{\begin{pmatrix}a&b\c&d\end{pmatrix}:a,b,c,d\in\mathbb Z,\ ad-bc=1\Bigr\}
+\Gamma=SL(2,\mathbb Z)=\Bigl\{\begin{pmatrix}a&b\\c&d\end{pmatrix}:a,b,c,d\in\mathbb Z,\ ad-bc=1\Bigr\}
 $$
 
 acts on it by fractional linear transformations,
@@ -153,7 +153,7 @@ $$
 q_{\mathbb C} \;=\; q_e+\frac{i\,4\pi}{e^2}\,q_m ,
 $$
 
-for which the transformation $g=\begin{pmatrix}a&b\c&d\end{pmatrix}$ acts by
+for which the transformation $g=\begin{pmatrix}a&b\\c&d\end{pmatrix}$ acts by
 
 $$
 q_{\mathbb C} \;\longmapsto\; \frac{q_{\mathbb C}}{c\tau+d},
@@ -179,7 +179,7 @@ $$
 \langle v,v_2\rangle=mn_2-nm_2=\det\begin{pmatrix}m&m_2\\ n&n_2\end{pmatrix},
 $$
 
-is the symplectic form of the lattice, and the quantisation condition is the statement that it takes integer values on integer vectors: the physical pairing $q_e q_{\mathbb C}_{m,2}-q_{\mathbb C}_{e,2}q_m$ equals $4\pi\langle v,v_2\rangle$, which lies in $2\pi\mathbb Z$ precisely when $\langle v,v_2\rangle$ is an integer. For the minimal dyons $v=(1,0)$ and $v_2=(0,1)$ the pairing is $1$, corresponding to the physical product $e\cdot\frac{4\pi}{e}=4\pi$ of an invertible element electric and an invertible element magnetic charge — two Dirac quanta, the factor of two being the one that fixes $g_m=4\pi/e$. A matrix
+is the symplectic form of the lattice, and the quantisation condition is the statement that it takes integer values on integer vectors: the physical pairing $q_e q_{m,2}-q_{e,2}q_m$ equals $4\pi\langle v,v_2\rangle$, which lies in $2\pi\mathbb Z$ precisely when $\langle v,v_2\rangle$ is an integer. For the minimal dyons $v=(1,0)$ and $v_2=(0,1)$ the pairing is $1$, corresponding to the physical product $e\cdot\frac{4\pi}{e}=4\pi$ of an invertible element electric and an invertible element magnetic charge — two Dirac quanta, the factor of two being the one that fixes $g_m=4\pi/e$. A matrix
 
 $$
 \mathsf{T}=\begin{pmatrix}a&b\\ c&d\end{pmatrix}\in SL(2,\mathbb Z)

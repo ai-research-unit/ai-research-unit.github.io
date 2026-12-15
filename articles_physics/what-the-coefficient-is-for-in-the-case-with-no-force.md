@@ -69,7 +69,7 @@ The parent's article quotes three numbers, and the case's answer to each is the 
 | the Planck scale | $0.0132$ | 4.4 times weaker, nine e-folds later | $0$ |
 | $5.56\times10^{-19}$ | the Landau pole | below the theory's claim | no object |
 
-**The ratio $0.058/0.0132pprox4.4$ is the parent's sharpest running statement**, and it is a ratio. At the value the numerator and the denominator are both zero, so the ratio is neither $1$ nor infinite: both of its terms have become scale-independent, and the comparison they encoded no longer exists. A ratio of equals is not a blow-up, and it is not a pass either.
+**The ratio $0.058/0.0132\approx4.4$ is the parent's sharpest running statement**, and it is a ratio. At the value the numerator and the denominator are both zero, so the ratio is neither $1$ nor infinite: both of its terms have become scale-independent, and the comparison they encoded no longer exists. A ratio of equals is not a blow-up, and it is not a pass either.
 
 **Why the table is worth printing.** Because the three numbers are three *different kinds* of statement — a value, a comparison and a pole — and the case's answer to each is the same zero for three different reasons. A reader who thinks "all the numbers become zero" has missed that the pole's disappearance is structural (no running to have a pole), the value's is algebraic (the coupling is zero), and the comparison's is logical (a ratio of equals).
 

@@ -27,7 +27,7 @@ The commutativity is an integration: $[Q,Q']=\int\mathrm d^3x\int\mathrm d^3y\,[
 If a local operator shifts the charge by $q_\mathcal O$, then $\langle q'|[Q,\mathcal O]|q\rangle=(q'-q)\langle q'|\mathcal O|q\rangle=q_\mathcal O\langle q'|\mathcal O|q\rangle$, so $\langle q'|\mathcal O|q\rangle$ vanishes unless $q'=q+q_\mathcal O$: the Hilbert space splits into sectors no local operator connects. As an operator the charge is the number weighted by the charges,
 
 $$
-Q=2\pie\sum_f Q_f\int\mathrm d^{3}x\,\psi_f^{\dagger}\psi_f ,
+Q=2\pi e\sum_f Q_f\int\mathrm d^{3}x\,\psi_f^{\dagger}\psi_f ,
 $$
 
 with the $2\pi$ the one-quantum conversion, so the eigenvalues are integer multiples of $e Q_f$. For copper $n=5.65\times10^{-75}$ gives $\rho_Q=en=3.41\times10^{-2}\times5.65\times10^{-75}=1.93\times10^{-76}$, the number density being $\psi^{\natural}\psi=n$.
@@ -39,7 +39,7 @@ The equal-time commutator is $[j_0(\vec x),j_k(\vec y)]=i\partial_k\delta^3(\vec
 | setting | the c-number $S_k$ | status |
 |---|---|---|
 | $3+1$ vector, regulated | $0$ | a removable contact term; $[Q,j_k]=0$ |
-| $3+1$ axial | $\proptoe^{2}\epsilon_{0kji}\partial_jA_i$ | fixed by the triangle; the regulator cannot remove it |
+| $3+1$ axial | $\propto e^{2}\epsilon_{0kji}\partial_jA_i$ | fixed by the triangle; the regulator cannot remove it |
 | $1+1$ vector (Schwinger model) | $e^{2}/\pi$ | a genuine central charge, $c=1$; the photon acquires the mass $e/\sqrt{\pi}$ |
 
 ### 4. The axial current and its anomaly

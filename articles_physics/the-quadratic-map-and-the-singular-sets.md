@@ -250,7 +250,7 @@ The physics of the locus is the physics of a source. The parameter $\tilde C$ is
 
 ## The Two Halves and the Coupling
 
-Proposition (the entries of the square). With $\mathsf{M}(\tilde Q)=\begin{pmatrix}a&b\c&d\end{pmatrix}$,
+Proposition (the entries of the square). With $\mathsf{M}(\tilde Q)=\begin{pmatrix}a&b\\c&d\end{pmatrix}$,
 
 $$
 \mathsf{M}(\tilde Q^{2})=\begin{pmatrix}a^{2}+bc & b(a+d)\\ c(a+d) & cb+d^{2}\end{pmatrix},

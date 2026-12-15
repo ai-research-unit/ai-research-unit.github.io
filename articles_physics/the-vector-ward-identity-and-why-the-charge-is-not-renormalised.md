@@ -282,7 +282,7 @@ pole is absent.
 8. The common factor. $\sqrt{861.023/803.934}=1.0349$: a $3.5\%$ growth from zero to $M_Z$.
 9. The axial anomaly. $\alpha_u/2=5.81\times10^{-4}$ per unit charge squared; no conserved axial charge.
 10. The running. $\beta(e)=2e^{3}/3$; $b=2/3$ per species.
-11. The slope. $-b/\pi=-0.990$; $\Delt\alpha_u^{-1}=1$ per $\Delta\ln\mu=1.01$.
+11. The slope. $-b/\pi=-0.990$; $\Delta\alpha_u^{-1}=1$ per $\Delta\ln\mu=1.01$.
 12. The values. $\alpha_u^{-1}(0)=861.023$; $\alpha_u^{-1}(M_Z)=803.934$; $\Delta=9.09$.
 13. The threshold bookkeeping. All-massless $11.97$ against the measured $9.09$; the $2.88$ is the heavy species.
 14. The contrast. One abelian identity against the non-abelian conspiracy of four constants.

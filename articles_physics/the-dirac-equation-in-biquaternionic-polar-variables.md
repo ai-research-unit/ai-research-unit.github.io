@@ -463,7 +463,7 @@ a central imaginary temporal part and a real vector spatial part — the same tw
 **What that buys, stated sharply.** The density is not rescaled and the spin direction is not rotated by the coupling, because a term that is added to a bracket cannot multiply the bracket's share; the density and the spin change only through the frame, and the frame changes only because the boost is the kinetic one (§*The Boost Is the Kinetic One* below). The distinction is of type and not of size, which is why no choice of the potential's strength can turn a coupling to the density into a coupling to the spin or the other way round.
 
 **The reparameterisation, in the chart.** A pure gradient potential is absorbed by a shift of the angle,
-$\theta_{\mathrm{pha}}\mapsto\theta_{\mathrm{pha}}+2\piq\Lambda$ with $\tilde A_\Phi\mapsto\tilde A_\Phi-\tilde\nabla_\Phi\Lambda$,
+$\theta_{\mathrm{pha}}\mapsto\theta_{\mathrm{pha}}+2\pi q\Lambda$ with $\tilde A_\Phi\mapsto\tilde A_\Phi-\tilde\nabla_\Phi\Lambda$,
 and $\varrho$, $\tilde U_{\Psi,\mathrm b}$, $\tilde u_{\mathrm r}$ are fixed. The covariant wavevector
 $\tilde\Upsilon_{\Phi,\mathrm{gco}}=\tilde\Upsilon_\Phi+q\tilde A_\Phi$ is invariant, and so is the curvature
 $\tilde F$ of *Maxwell's Equations in the Biquaternionic Formulation*. The angle is a coordinate; the frame factors are the invariant part of the word, and a **gauge** reparameterisation does not touch them. The physical effect of the coupling is a different statement and it is not a gauge one: the frame the equation names becomes the kinetic one, which is the next subsection's subject.

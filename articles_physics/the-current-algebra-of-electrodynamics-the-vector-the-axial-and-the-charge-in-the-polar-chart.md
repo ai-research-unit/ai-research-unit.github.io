@@ -83,7 +83,7 @@ charge's conservation in its strongest form: not a conserved matrix element, but
 **The charge's expression.** Read the density slot as an operator:
 
 $$
-Q=2\pie\sum_f Q_f\int\mathrm d^{3}x\,\tilde{Ξ}_f^{\dagger}\tilde{Ξ}_f ,
+Q=2\pi e\sum_f Q_f\int\mathrm d^{3}x\,\tilde{Ξ}_f^{\dagger}\tilde{Ξ}_f ,
 $$
 
 the number operator weighted by the charges. The factor $2\pi$ is the one-quantum conversion: the phase
@@ -142,7 +142,7 @@ non-trivial at the current level.
 | setting | the c-number $S_k$ | status |
 |---|---|---|
 | $3+1$ vector, regulated | $0$ | a removable contact term; $[Q,j_k]=0$ |
-| $3+1$ axial | $\proptoe^{2}\epsilon_{0kji}\partial_jA_i$ | fixed by the triangle; the regulator cannot remove it |
+| $3+1$ axial | $\propto e^{2}\epsilon_{0kji}\partial_jA_i$ | fixed by the triangle; the regulator cannot remove it |
 | $1+1$ vector (Schwinger model) | $e^{2}/\pi$ | a genuine central charge, $c=1$; the photon acquires the mass $e/\sqrt{\pi}$ |
 
 The $1+1$ entry is the cleanest illustration: there the central charge is one, the bosonised radius is $1/\sqrt{\pi}$,
@@ -249,7 +249,7 @@ and the bracket is the chart's definition of the density as the momentum of the 
 against the charge gives
 
 $$
-[Q,\varsigma(\vec y)]=2\pie\int\mathrm d^{3}x\,[n(\vec x),\varsigma(\vec y)]
+[Q,\varsigma(\vec y)]=2\pi e\int\mathrm d^{3}x\,[n(\vec x),\varsigma(\vec y)]
 =-ie ,
 $$
 
@@ -300,7 +300,7 @@ non-abelian coefficient to the loop articles.
 
 1. The charges. $[Q,Q']=0$; the double integral collapses to a contact term and the contact term is a total divergence.
 2. The superselection. $\langle q'|\mathcal O|q\rangle\propto\delta_{q',q+q_\mathcal O}$: a local operator carries a fixed charge.
-3. The eigenvalues. $Q=2\pie\sum_fQ_fN_f$; integer multiples of $e Q_f$.
+3. The eigenvalues. $Q=2\pi e\sum_fQ_fN_f$; integer multiples of $e Q_f$.
 4. The charge density. Copper: $n=5.65\times10^{-75}$, $\rho_Q=1.93\times10^{-76}$.
 5. The commutator's support. $[j_0,j_k]=i\partial_k\delta^{3}+S_k\delta^{3}$; both terms at $\vec x=\vec y$.
 6. The current at the drift speed $3.34\times10^{-12}$. $j=2.60\times10^{-122}$.

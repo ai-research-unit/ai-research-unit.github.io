@@ -121,17 +121,17 @@ The left array is the generator and is anti-Hermitian; the right is the charge a
 **One lepton slot and one colour slot.** The six are $i\bigl(E_{tj}+E_{jt}\bigr)$ and $E_{tj}-E_{jt}$ for $j=x,y,z$: three complex directions and three real ones, each with a single pair of nonzero entries.
 
 $$
-i\bigl(E_{tx}+E_{xt}\bigr)=\begin{pmatrix}0&i&0&0\i&0&0&0\\0&0&0&0\\0&0&0&0\end{pmatrix},\qquad
+i\bigl(E_{tx}+E_{xt}\bigr)=\begin{pmatrix}0&i&0&0\\i&0&0&0\\0&0&0&0\\0&0&0&0\end{pmatrix},\qquad
 E_{tx}-E_{xt}=\begin{pmatrix}0&1&0&0\\-1&0&0&0\\0&0&0&0\\0&0&0&0\end{pmatrix},
 $$
 
 $$
-i\bigl(E_{ty}+E_{yt}\bigr)=\begin{pmatrix}0&0&i&0\\0&0&0&0\i&0&0&0\\0&0&0&0\end{pmatrix},\qquad
+i\bigl(E_{ty}+E_{yt}\bigr)=\begin{pmatrix}0&0&i&0\\0&0&0&0\\i&0&0&0\\0&0&0&0\end{pmatrix},\qquad
 E_{ty}-E_{yt}=\begin{pmatrix}0&0&1&0\\0&0&0&0\\-1&0&0&0\\0&0&0&0\end{pmatrix},
 $$
 
 $$
-i\bigl(E_{tz}+E_{zt}\bigr)=\begin{pmatrix}0&0&0&i\\0&0&0&0\\0&0&0&0\i&0&0&0\end{pmatrix},\qquad
+i\bigl(E_{tz}+E_{zt}\bigr)=\begin{pmatrix}0&0&0&i\\0&0&0&0\\0&0&0&0\\i&0&0&0\end{pmatrix},\qquad
 E_{tz}-E_{zt}=\begin{pmatrix}0&0&0&1\\0&0&0&0\\0&0&0&0\\-1&0&0&0\end{pmatrix}.
 $$
 

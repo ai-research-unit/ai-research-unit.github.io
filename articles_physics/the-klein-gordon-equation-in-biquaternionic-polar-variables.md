@@ -476,7 +476,7 @@ $$
 with $a'_{t}$ and $\vec A$ real, and the added term is central, so it cannot produce a Hermitian vector or a real vector part: the boost and the rotor are closed to it. Which of the two central brackets it joins is fixed by the slot, not by the field, because the potential's temporal coefficient is imaginary:
 
 $$
-2\pi i\,qA_{t}=2\pi i\,q\,(i a'_{t})=-2\piq\,a'_{t}
+2\pi i\,qA_{t}=2\pi i\,q\,(i a'_{t})=-2\pi q\,a'_{t}
 \qquad\text{(real central)},
 \qquad
 2\pi i\,qA_{\imath}=2\pi i\,qA_{\imath}
@@ -485,7 +485,7 @@ $$
 
 | slot | the share | its type | the bracket it joins |
 |---|---|---|---|
-| temporal | $-2\piq\,a'_{t}$ | real central | the scale bracket |
+| temporal | $-2\pi q\,a'_{t}$ | real central | the scale bracket |
 | three spatial | $2\pi iqA_{\imath}$ | central imaginary | the phase bracket |
 
 **The type is a property of the potential and not of the equation.** The share's type is fixed by the reality of the coefficients: an imaginary temporal coefficient makes a real shift, and only the three spatial slots carry the imaginary one, so the two rows above are a statement about the connection; the physical reading of them is a statement about the field, and it is one substitution:
@@ -510,7 +510,7 @@ $$
 \tilde\nabla_{\mathrm{gco},\Phi,\imath}\bigl(\varrho\,e^{i\theta_{\mathrm{pha}}}\varepsilon e_{t}\bigr)
 =\varepsilon\,e^{i\theta_{\mathrm{pha}}}\bigl(\partial_{\imath}\varrho+i\varrho\,\kappa_{\mathrm{kin},\imath}\bigr)e_{t},
 \qquad
-\kappa_{\mathrm{kin},\imath}=\partial_{\imath}\theta_{\mathrm{pha}}+2\piqA_{\imath},
+\kappa_{\mathrm{kin},\imath}=\partial_{\imath}\theta_{\mathrm{pha}}+2\pi qA_{\imath},
 $$
 
 and the parenthesis is central, so the derivation is a computation among scalars and the algebra's order of operations is not used. Separating the square into its real and imaginary parts,
@@ -549,7 +549,7 @@ $$
 +2\pi iq\,\tilde\Xi^{-1}\tilde F\,\tilde\Xi ,
 $$
 
-the added coefficient $2\pi iq$ being the connection article's $i\kappa$ at $\kappa=2\piq$.
+the added coefficient $2\pi iq$ being the connection article's $i\kappa$ at $\kappa=2\pi q$.
 
 **The added term has no scalar part, and that is an identity.** $\mathrm{Sc}$ is the trace, $\mathrm{Sc}(XY)=\mathrm{Sc}(YX)$, so $\mathrm{Sc}(\tilde\Xi^{-1}\tilde F\tilde\Xi)=\mathrm{Sc}(\tilde F\tilde\Xi\tilde\Xi^{-1})=\mathrm{Sc}(\tilde F)=0$ for every field and every connection: conjugating a pure vector cannot give it a scalar part. The curvature term is a pure complex vector, so it lands in the two frame brackets — the real vector part from $\vec B$ and the imaginary one from $\vec E$ — and in neither of the pair's two central brackets.
 
@@ -620,7 +620,7 @@ The algebra's polar word degenerates on a central field: the scale is the amplit
 | $\tilde\nabla_{\mathrm{gco},\Phi,\imath}=\partial_{\imath}+2\pi iqA_{\imath}$ | Covariant derivative; $q$ the coupling, $-q$ the electric charge |
 | $\tilde A_\Phi=i a'_{t}e_{t}+\vec A$ | Four-potential; $a'_{t}$ and $\vec A$ real |
 | $\vec\pi=\vec\nabla_\Phi S_{\tilde\Xi}+q\vec A,\ \mathcal E=-(\partial_{r'_{t}}S_{\tilde\Xi}-qa'_{t})$ | Mechanical momentum and energy |
-| $\kappa_{\mathrm{kin},\imath}=\partial_{\imath}\theta_{\mathrm{pha}}+2\piqA_{\imath}$ | The bracket's coefficient in the coupled case |
+| $\kappa_{\mathrm{kin},\imath}=\partial_{\imath}\theta_{\mathrm{pha}}+2\pi qA_{\imath}$ | The bracket's coefficient in the coupled case |
 | $\digamma_{\mathrm{flx}}=\oint\vec A\cdot\mathrm{d}\vec l$ | Magnetic flux through a loop |
 | $\tilde F,\ \vec B$ | Field strength; $\vec B=\vec\nabla_\Phi\times\vec A$ |
 | $Q_{\mathrm{qnt}}=-\frac{1}{8\pi^{2}\nu_m}\frac{\Box_\Phi \varrho}{\varrho}$ | Relativistic quantum potential; central and real |

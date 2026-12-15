@@ -92,7 +92,7 @@ Three statements, and each is a warrant.
 
 *The continuity equation survives the coupling.* The connection enters the phase's coefficients and the equation is a divergence of those coefficients, so the coupling cannot destroy it. This is exact and it is the reason the charged Schrödinger fluid keeps its density.
 
-*The velocity is the mechanical momentum and not the canonical one.* The action decides this: the phase's gradient appears only in the combination $\vec\nabla_\Phi\theta_{\mathrm{pha}}+2\piq\vec A$, so the conjugate momentum is the mechanical momentum. The split of the momentum into a canonical and a kinetic half, which the fluid article states, is therefore a statement about the chart's gradient basis and not a dynamical fact.
+*The velocity is the mechanical momentum and not the canonical one.* The action decides this: the phase's gradient appears only in the combination $\vec\nabla_\Phi\theta_{\mathrm{pha}}+2\pi q\vec A$, so the conjugate momentum is the mechanical momentum. The split of the momentum into a canonical and a kinetic half, which the fluid article states, is therefore a statement about the chart's gradient basis and not a dynamical fact.
 
 *The continuity equation is chargeless.* Nothing in it refers to $q$ except through $\vec v$, and $\vec v$ is what the flow is. A reader who expects the coupling to appear as a source term in continuity will not find one, and the reason is the type of the addition: a central scalar cannot source a real divergence.
 

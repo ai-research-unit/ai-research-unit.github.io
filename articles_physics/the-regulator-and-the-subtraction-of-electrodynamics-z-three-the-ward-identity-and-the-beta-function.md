@@ -315,7 +315,7 @@ $10^{280}$ should read it as "unreachable", not as a scale.
 |---|---|---|
 | $\alpha_u^{-1}(0)$ | $861.023$ | the atomic measurements |
 | $\alpha_u^{-1}(M_Z)$ | $803.934$ | the $Z$ scale |
-| $\Delt\alpha_u^{-1}$ | $9.09$ | the difference |
+| $\Delta\alpha_u^{-1}$ | $9.09$ | the difference |
 | leptons: $e,\mu,\tau$ | $2.57+1.43+0.84=4.84$ | the $\ln(M_Z^{2}/m_l^{2})$ terms |
 | hadrons | $4.25$ | an input, not a calculation |
 | all nine species massless | $11.97$ | $0.990\times\ln(91188/0.511)$ |

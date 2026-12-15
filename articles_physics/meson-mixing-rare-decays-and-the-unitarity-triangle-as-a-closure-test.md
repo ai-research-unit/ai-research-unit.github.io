@@ -28,7 +28,7 @@ The states. A neutral meson that can turn into its antiparticle — $K_{0}$–$\
 
 $$
 i\frac{d}{dt}\begin{pmatrix}\lvert P_{0}\rangle\\ \lvert\bar P_{0}\rangle\end{pmatrix}
-=\left[\begin{pmatrix}M&M_{12}\M_{12}^{*}&M\end{pmatrix}-\frac{i}{2}\begin{pmatrix}\Gamma&\Gamma_{12}\Gamma_{12}^{*}&\Gamma\end{pmatrix}\right]
+=\left[\begin{pmatrix}M&M_{12}\\M_{12}^{*}&M\end{pmatrix}-\frac{i}{2}\begin{pmatrix}\Gamma&\Gamma_{12}\\\Gamma_{12}^{*}&\Gamma\end{pmatrix}\right]
 \begin{pmatrix}\lvert P_{0}\rangle\\ \lvert\bar P_{0}\rangle\end{pmatrix},
 $$
 

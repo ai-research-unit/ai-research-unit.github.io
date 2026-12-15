@@ -34,7 +34,7 @@ stands.
 
 **Standing.** The conventions are those of *Algebra and Element Conventions*: the metric is $\delta_{\mu\nu}$ with
 four $+1$, the weight is $(1,-1,-1,-1)$, the charge is $e$ with $e^{2}=\alpha_u=1/861.023$ (unrationalized: Coulomb potential $e/r$, force $e_1e_2/r^{2}$) and $\alpha_u^{-1}=861.023$,
-the quantum is $2\pi$, the gauge coupling $2\pie$; the vertex below is $iL_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}$.
+the quantum is $2\pi$, the gauge coupling $2\pi e$; the vertex below is $iL_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}$.
 
 ## The Ward Identity
 

@@ -177,7 +177,7 @@ $$
 \tilde\nabla_{\mathrm{gco},\Phi,\imath}\bigl(\varrho\,e^{i\theta_{\mathrm{pha}}}\varepsilon e_{t}\bigr)
 =\varepsilon\,e^{i\theta_{\mathrm{pha}}}\bigl(\partial_{\imath}\varrho+i\varrho\,\kappa_{\mathrm{kin},\imath}\bigr)e_{t},
 \qquad
-\kappa_{\mathrm{kin},\imath}=\partial_{\imath}\theta_{\mathrm{pha}}+2\piqA_{\imath},
+\kappa_{\mathrm{kin},\imath}=\partial_{\imath}\theta_{\mathrm{pha}}+2\pi qA_{\imath},
 $$
 
 so the connection is one central scalar per slot, and the pair is the free pair read on the two mechanical variables $\mathcal E=-(\partial S_{\tilde\Xi}/\partial r'_{t}-q\,a'_{t})$ and $\vec\pi=\vec\nabla_\Phi S_{\tilde\Xi}+q\vec A$:
@@ -200,7 +200,7 @@ $$
 L^{-1}=\lvert\vec\nabla_\Phi\ln \varrho\rvert .
 $$
 
-The reason is one line. Under $\theta_{\mathrm{pha}}\mapsto\theta_{\mathrm{pha}}+2\piq\Gamma$ and $\tilde A_\Phi\mapsto\tilde A_\Phi-\tilde\nabla_\Phi\Gamma$ the canonical gradient shifts by $q\vec\nabla_\Phi\Gamma$ and $\vec\pi$ does not, so a smallness defined on $\vec\nabla_\Phi S_{\tilde\Xi}$ changes value under a local transformation and the limit would be a statement about the chart. **The second parameter does not move at all**: $\delta=1/(2\pi\nu_mL)$ is built from the mass wave number, the Compton wavelength is the field's and not the potential's, and $\delta=\epsilon\sinh\theta_{\mathrm{rap}}$ survives with the same $\sinh\theta_{\mathrm{rap}}$.
+The reason is one line. Under $\theta_{\mathrm{pha}}\mapsto\theta_{\mathrm{pha}}+2\pi q\Gamma$ and $\tilde A_\Phi\mapsto\tilde A_\Phi-\tilde\nabla_\Phi\Gamma$ the canonical gradient shifts by $q\vec\nabla_\Phi\Gamma$ and $\vec\pi$ does not, so a smallness defined on $\vec\nabla_\Phi S_{\tilde\Xi}$ changes value under a local transformation and the limit would be a statement about the chart. **The second parameter does not move at all**: $\delta=1/(2\pi\nu_mL)$ is built from the mass wave number, the Compton wavelength is the field's and not the potential's, and $\delta=\epsilon\sinh\theta_{\mathrm{rap}}$ survives with the same $\sinh\theta_{\mathrm{rap}}$.
 
 The potential can sharpen the first parameter and cannot touch the second. A large potential raises $\lvert\vec\pi\rvert$ and lowers $\epsilon$, so the coupling costs no accuracy and can buy some, and the price is a hypothesis the article names and does not check: the potential must vary slowly on the length $L$. A potential varying as fast as the phase would make the leading term vary as fast as the scale, and the expansion would be in the wrong quantity.
 

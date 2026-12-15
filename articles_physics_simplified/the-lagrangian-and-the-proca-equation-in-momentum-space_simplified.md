@@ -11,7 +11,7 @@
 
 ### 1. The licence, and the one identity the transform adds
 
-Replacing every derivative by its multiplier and every field by its transform, the density's transform is supported on the difference of the two wave numbers, so at a mode $S=\intd^4k\mathcal{Q}(A)$ with $\mathcal{Q}$ as above.
+Replacing every derivative by its multiplier and every field by its transform, the density's transform is supported on the difference of the two wave numbers, so at a mode $S=\int d^4k\mathcal{Q}(A)$ with $\mathcal{Q}$ as above.
 
 The identity worth having: the action at a fixed frequency is the quadratic form whose kernel is the symbol, which turns the variational principle into linear algebra and the equation into a null space. The licence is constant coefficients: a mode is defined only where the coefficients are constant, so no statement here can see a boundary condition, a topological charge or a spatially varying coefficient.
 

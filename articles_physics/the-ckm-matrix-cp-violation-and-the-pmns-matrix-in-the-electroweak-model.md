@@ -17,7 +17,7 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 $$
 \boxed{\;
 V_{\mathrm{CKM}}=
-\begin{pmatrix}V_{ud}&V_{us}&V_{ub}\V_{cd}&V_{cs}&V_{cb}\V_{td}&V_{ts}&V_{tb}\end{pmatrix}
+\begin{pmatrix}V_{ud}&V_{us}&V_{ub}\\V_{cd}&V_{cs}&V_{cb}\\V_{td}&V_{ts}&V_{tb}\end{pmatrix}
 =
 \begin{pmatrix}c_{12}c_{13}&s_{12}c_{13}&s_{13}e^{-i\delta}\\ -s_{12}c_{23}-c_{12}s_{23}s_{13}e^{i\delta}&c_{12}c_{23}-s_{12}s_{23}s_{13}e^{i\delta}&s_{23}c_{13}\\ s_{12}s_{23}-c_{12}c_{23}s_{13}e^{i\delta}&-c_{12}s_{23}-s_{12}c_{23}s_{13}e^{i\delta}&c_{23}c_{13}\end{pmatrix};
 \;}
@@ -48,7 +48,7 @@ The phase $\delta$ (or $\eta$) is the sole CP-odd invariant at dimension four. A
 For leptons the analogous mixing matrix is the PMNS matrix
 
 $$
-U_{\mathrm{PMNS}}=\begin{pmatrix}U_{e1}&U_{e2}&U_{e3}\U_{\mu1}&U_{\mu2}&U_{\mu3}\U_{\tau1}&U_{\tau2}&U_{\tau3}\end{pmatrix},
+U_{\mathrm{PMNS}}=\begin{pmatrix}U_{e1}&U_{e2}&U_{e3}\\U_{\mu1}&U_{\mu2}&U_{\mu3}\\U_{\tau1}&U_{\tau2}&U_{\tau3}\end{pmatrix},
 \qquad
 \mathcal L_{\mathrm{lep},CC}=\frac{\hat g}{\sqrt2}\sum_\mu\varepsilon_\mu W_{+,\mu}\bar\nu_{Li}\mathbf{g}_\mu (U_{\mathrm{PMNS}})_{ij}e_{Lj}+\mathrm{h.c.}
 $$
@@ -65,7 +65,7 @@ The central relation of the article is
 $$
 \boxed{\;
 V_{\mathrm{CKM}}=
-\begin{pmatrix}V_{ud}&V_{us}&V_{ub}\V_{cd}&V_{cs}&V_{cb}\V_{td}&V_{ts}&V_{tb}\end{pmatrix}
+\begin{pmatrix}V_{ud}&V_{us}&V_{ub}\\V_{cd}&V_{cs}&V_{cb}\\V_{td}&V_{ts}&V_{tb}\end{pmatrix}
 =
 \begin{pmatrix}c_{12}c_{13}&s_{12}c_{13}&s_{13}e^{-i\delta}\\ -s_{12}c_{23}-c_{12}s_{23}s_{13}e^{i\delta}&c_{12}c_{23}-s_{12}s_{23}s_{13}e^{i\delta}&s_{23}c_{13}\\ s_{12}s_{23}-c_{12}c_{23}s_{13}e^{i\delta}&-c_{12}s_{23}-s_{12}c_{23}s_{13}e^{i\delta}&c_{23}c_{13}\end{pmatrix};
 \;}

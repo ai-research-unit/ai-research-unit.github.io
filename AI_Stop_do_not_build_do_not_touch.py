@@ -936,7 +936,7 @@ def run_convention_check():
 
 
 # ── Site map and per-category extracts ──────────────────────────────────────
-CATEGORY_DIR = "site_map_categories"
+CATEGORY_DIR = "site_map"
 SITE_MENUS = ("maths", "physics", "physics_simplified")
 SITE_MAP_SECTIONS = (
     ("Physics", "physics"),
@@ -1049,7 +1049,7 @@ def write_categories():
         for title, lines in parse_categories(menu_path):
             if not lines:
                 continue
-            stem = f"{menu_name}--{slugify(title)}"
+            stem = f"{menu_name}-{slugify(title)}"
             text = category_text(menu_name, title, lines)
             write_if_changed(src_dir / f"{stem}.md", text)
             written_md.add(Path(f"{stem}.md"))
@@ -1094,7 +1094,7 @@ def site_map_text():
                 out.append("")
             elif lines:
                 level = "####" if in_part else "###"
-                fname = f"{menu_name}--{slugify(title)}.html"
+                fname = f"{menu_name}-{slugify(title)}.html"
                 out.append(f"{level} [{title}]({CATEGORY_DIR}/{fname})")
                 out.append("")
         out.append("")

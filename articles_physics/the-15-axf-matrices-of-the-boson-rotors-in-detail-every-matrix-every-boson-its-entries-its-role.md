@@ -129,7 +129,7 @@ $$
 ### $X_{r}$: $iS_{tx}$, the same plane with a phase on the moved amplitude
 
 $$
-iS_{tx}=\begin{pmatrix}0&i&0&0\i&0&0&0\\0&0&0&0\\0&0&0&0\end{pmatrix},
+iS_{tx}=\begin{pmatrix}0&i&0&0\\i&0&0&0\\0&0&0&0\\0&0&0&0\end{pmatrix},
 \qquad
 \exp\bigl(\theta\,iS_{tx}\bigr)=
 \begin{pmatrix}
@@ -169,7 +169,7 @@ $$
 ### $X_{g}$: $iS_{ty}$, the same plane with the phase
 
 $$
-iS_{ty}=\begin{pmatrix}0&0&i&0\\0&0&0&0\i&0&0&0\\0&0&0&0\end{pmatrix},
+iS_{ty}=\begin{pmatrix}0&0&i&0\\0&0&0&0\\i&0&0&0\\0&0&0&0\end{pmatrix},
 \qquad
 \exp\bigl(\theta\,iS_{ty}\bigr)=
 \begin{pmatrix}
@@ -209,7 +209,7 @@ $$
 ### $X_{b}$: $iS_{tz}$, the last of the six
 
 $$
-iS_{tz}=\begin{pmatrix}0&0&0&i\\0&0&0&0\\0&0&0&0\i&0&0&0\end{pmatrix},
+iS_{tz}=\begin{pmatrix}0&0&0&i\\0&0&0&0\\0&0&0&0\\i&0&0&0\end{pmatrix},
 \qquad
 \exp\bigl(\theta\,iS_{tz}\bigr)=
 \begin{pmatrix}

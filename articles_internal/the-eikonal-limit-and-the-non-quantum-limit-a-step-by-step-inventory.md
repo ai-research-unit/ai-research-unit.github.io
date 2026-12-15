@@ -974,7 +974,7 @@ The amplitude equation, coupled, is §5.4: $\frac{\partial}{\partial t}\left(\rh
 | convention | $S\mapsto$ | $\digamma_{\mathrm{pot}}\mapsto$ | $\vec A\mapsto$ | invariant pair |
 |---|---|---|---|---|
 | as computed | $S-q\chi$ | $\digamma_{\mathrm{pot}}-\partial\chi/\partial t$ | $\vec A+\nabla\chi$ | $\left(\partial S/\partial t-q\digamma_{\mathrm{pot}}\right)$, $\left(\nabla S+q\vec A\right)$ |
-| after $-q\toq$ | $S-q\chi$ | $\digamma_{\mathrm{pot}}+\partial\chi/\partial t$ | $\vec A-\nabla\chi$ | $\left(\partial S/\partial t+q\digamma_{\mathrm{pot}}\right)$, $\left(\nabla S-q\vec A\right)$ |
+| after $-q\to q$ | $S-q\chi$ | $\digamma_{\mathrm{pot}}+\partial\chi/\partial t$ | $\vec A-\nabla\chi$ | $\left(\partial S/\partial t+q\digamma_{\mathrm{pot}}\right)$, $\left(\nabla S-q\vec A\right)$ |
 
 The relative sign is not free. In either row the two shifts must have opposite signs so that one representative function cancels both. The alternative, with both shifts the same sign, fails by $-2q\,\partial\chi/\partial R_{{\imath}}$ and is not a symmetry. Which row is used is free, and it is the sign convention for the charge.
 

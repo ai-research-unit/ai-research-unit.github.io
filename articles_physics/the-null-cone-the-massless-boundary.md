@@ -171,7 +171,7 @@ The Lorentz group acts on the sky, and its action is by Möbius transformations:
 $$
 \xi\mapsto\frac{a\xi+b}{\xi+d},
 \qquad
-\begin{pmatrix}a&b\c&d\end{pmatrix}\in SL_2(\mathbb{C}).
+\begin{pmatrix}a&b\\c&d\end{pmatrix}\in SL_2(\mathbb{C}).
 $$
 
 So the group of the sky is $SL_2(\mathbb{C})$ acting on $\mathbb{CP}^{1}$, and this is the same $SL_2(\mathbb{C})$ that the block has been studying as the group of unit-norm elements of the biquaternion algebra.

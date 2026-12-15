@@ -44,14 +44,14 @@ and the reverse products negated. An element is $\tilde Q=Q_te_t+Q_x\vec e_x+Q_y
 **The left matrix.** The $\jmath$-th column is the coordinate column of $\tilde Qe_{\jmath}$:
 
 $$
-\begin{pmatrix}Q_t&-Q_x&-Q_y&-Q_z\Q_x&Q_t&-Q_z&Q_y\Q_y&Q_z&Q_t&-Q_x\Q_z&-Q_y&Q_x&Q_t\end{pmatrix}
+\begin{pmatrix}Q_t&-Q_x&-Q_y&-Q_z\\Q_x&Q_t&-Q_z&Q_y\\Q_y&Q_z&Q_t&-Q_x\\Q_z&-Q_y&Q_x&Q_t\end{pmatrix}
 \tag{1}
 $$
 
 **The right matrix.** The $\jmath$-th column is the coordinate column of $e_{\jmath}\tilde Q$:
 
 $$
-\begin{pmatrix}Q_t&-Q_x&-Q_y&-Q_z\Q_x&Q_t&Q_z&-Q_y\Q_y&-Q_z&Q_t&Q_x\Q_z&Q_y&-Q_x&Q_t\end{pmatrix}
+\begin{pmatrix}Q_t&-Q_x&-Q_y&-Q_z\\Q_x&Q_t&Q_z&-Q_y\\Q_y&-Q_z&Q_t&Q_x\\Q_z&Q_y&-Q_x&Q_t\end{pmatrix}
 \tag{2}
 $$
 
@@ -231,7 +231,7 @@ $$
 \underbrace{\begin{pmatrix}1&0&0&0\\0&-1&0&0\\0&0&-1&0\\0&0&0&-1\end{pmatrix}}_{\text{(3)}}
 \;\underbrace{\begin{pmatrix}Q_t&Q_x&Q_y&Q_z\\-Q_x&Q_t&Q_z&-Q_y\\-Q_y&-Q_z&Q_t&Q_x\\-Q_z&Q_y&-Q_x&Q_t\end{pmatrix}}_{\text{(8)}}
 \;=\;
-\begin{pmatrix}Q_t&Q_x&Q_y&Q_z\Q_x&-Q_t&-Q_z&Q_y\Q_y&Q_z&-Q_t&-Q_x\Q_z&-Q_y&Q_x&-Q_t\end{pmatrix}
+\begin{pmatrix}Q_t&Q_x&Q_y&Q_z\\Q_x&-Q_t&-Q_z&Q_y\\Q_y&Q_z&-Q_t&-Q_x\\Q_z&-Q_y&Q_x&-Q_t\end{pmatrix}
 \tag{14}
 $$
 
@@ -248,10 +248,10 @@ $$
 **Both multiplications.** Multiply (14) by (3) on the right, which restores the two mixed entries and negates the two entries of the spatial block:
 
 $$
-\underbrace{\begin{pmatrix}Q_t&Q_x&Q_y&Q_z\Q_x&-Q_t&-Q_z&Q_y\Q_y&Q_z&-Q_t&-Q_x\Q_z&-Q_y&Q_x&-Q_t\end{pmatrix}}_{\text{(14)}}
+\underbrace{\begin{pmatrix}Q_t&Q_x&Q_y&Q_z\\Q_x&-Q_t&-Q_z&Q_y\\Q_y&Q_z&-Q_t&-Q_x\\Q_z&-Q_y&Q_x&-Q_t\end{pmatrix}}_{\text{(14)}}
 \;\underbrace{\begin{pmatrix}1&0&0&0\\0&-1&0&0\\0&0&-1&0\\0&0&0&-1\end{pmatrix}}_{\text{(3)}}
 \;=\;
-\begin{pmatrix}Q_t&-Q_x&-Q_y&-Q_z\Q_x&Q_t&Q_z&-Q_y\Q_y&-Q_z&Q_t&Q_x\Q_z&Q_y&-Q_x&Q_t\end{pmatrix}
+\begin{pmatrix}Q_t&-Q_x&-Q_y&-Q_z\\Q_x&Q_t&Q_z&-Q_y\\Q_y&-Q_z&Q_t&Q_x\\Q_z&Q_y&-Q_x&Q_t\end{pmatrix}
 \tag{16}
 $$
 
@@ -273,7 +273,7 @@ $$
 \;\underbrace{\begin{pmatrix}Q_t&Q_x&Q_y&Q_z\\-Q_x&Q_t&Q_z&-Q_y\\-Q_y&-Q_z&Q_t&Q_x\\-Q_z&Q_y&-Q_x&Q_t\end{pmatrix}}_{L(\tilde Q^{\natural})}
 \;\underbrace{\begin{pmatrix}1&0&0&0\\0&-1&0&0\\0&0&-1&0\\0&0&0&-1\end{pmatrix}}_{\natural}
 \;=\;
-\begin{pmatrix}Q_t&-Q_x&-Q_y&-Q_z\Q_x&Q_t&Q_z&-Q_y\Q_y&-Q_z&Q_t&Q_x\Q_z&Q_y&-Q_x&Q_t\end{pmatrix}
+\begin{pmatrix}Q_t&-Q_x&-Q_y&-Q_z\\Q_x&Q_t&Q_z&-Q_y\\Q_y&-Q_z&Q_t&Q_x\\Q_z&Q_y&-Q_x&Q_t\end{pmatrix}
 \tag{18}
 $$
 
@@ -304,7 +304,7 @@ that is $\natural L_{\tilde Q}\natural=R_{\tilde Q^{\natural}}$, which is C1 for
 
 $$
 \underbrace{\begin{pmatrix}1&0&0&0\\0&-1&0&0\\0&0&-1&0\\0&0&0&-1\end{pmatrix}}_{\natural}
-\;\underbrace{\begin{pmatrix}Q_t&-Q_x&-Q_y&-Q_z\Q_x&Q_t&-Q_z&Q_y\Q_y&Q_z&Q_t&-Q_x\Q_z&-Q_y&Q_x&Q_t\end{pmatrix}}_{L(\tilde Q)}
+\;\underbrace{\begin{pmatrix}Q_t&-Q_x&-Q_y&-Q_z\\Q_x&Q_t&-Q_z&Q_y\\Q_y&Q_z&Q_t&-Q_x\\Q_z&-Q_y&Q_x&Q_t\end{pmatrix}}_{L(\tilde Q)}
 \;=\;
 \begin{pmatrix}Q_t&-Q_x&-Q_y&-Q_z\\-Q_x&-Q_t&Q_z&-Q_y\\-Q_y&-Q_z&-Q_t&Q_x\\-Q_z&Q_y&-Q_x&-Q_t\end{pmatrix}
 \tag{19}
@@ -313,10 +313,10 @@ $$
 **The multiplication on the right.**
 
 $$
-\underbrace{\begin{pmatrix}Q_t&-Q_x&-Q_y&-Q_z\Q_x&Q_t&-Q_z&Q_y\Q_y&Q_z&Q_t&-Q_x\Q_z&-Q_y&Q_x&Q_t\end{pmatrix}}_{L(\tilde Q)}
+\underbrace{\begin{pmatrix}Q_t&-Q_x&-Q_y&-Q_z\\Q_x&Q_t&-Q_z&Q_y\\Q_y&Q_z&Q_t&-Q_x\\Q_z&-Q_y&Q_x&Q_t\end{pmatrix}}_{L(\tilde Q)}
 \;\underbrace{\begin{pmatrix}1&0&0&0\\0&-1&0&0\\0&0&-1&0\\0&0&0&-1\end{pmatrix}}_{\natural}
 \;=\;
-\begin{pmatrix}Q_t&Q_x&Q_y&Q_z\Q_x&-Q_t&Q_z&-Q_y\Q_y&-Q_z&-Q_t&Q_x\Q_z&Q_y&-Q_x&-Q_t\end{pmatrix}
+\begin{pmatrix}Q_t&Q_x&Q_y&Q_z\\Q_x&-Q_t&Q_z&-Q_y\\Q_y&-Q_z&-Q_t&Q_x\\Q_z&Q_y&-Q_x&-Q_t\end{pmatrix}
 \tag{20}
 $$
 
@@ -341,17 +341,17 @@ $$
 
 $$
 \underbrace{\begin{pmatrix}1&0&0&0\\0&-1&0&0\\0&0&-1&0\\0&0&0&-1\end{pmatrix}}_{\natural}
-\;\underbrace{\begin{pmatrix}Q_t&-Q_x&-Q_y&-Q_z\Q_x&Q_t&Q_z&-Q_y\Q_y&-Q_z&Q_t&Q_x\Q_z&Q_y&-Q_x&Q_t\end{pmatrix}}_{R(\tilde Q)}
+\;\underbrace{\begin{pmatrix}Q_t&-Q_x&-Q_y&-Q_z\\Q_x&Q_t&Q_z&-Q_y\\Q_y&-Q_z&Q_t&Q_x\\Q_z&Q_y&-Q_x&Q_t\end{pmatrix}}_{R(\tilde Q)}
 \;=\;
 \begin{pmatrix}Q_t&-Q_x&-Q_y&-Q_z\\-Q_x&-Q_t&-Q_z&Q_y\\-Q_y&Q_z&-Q_t&-Q_x\\-Q_z&-Q_y&Q_x&-Q_t\end{pmatrix}
 \tag{23}
 $$
 
 $$
-\underbrace{\begin{pmatrix}Q_t&-Q_x&-Q_y&-Q_z\Q_x&Q_t&Q_z&-Q_y\Q_y&-Q_z&Q_t&Q_x\Q_z&Q_y&-Q_x&Q_t\end{pmatrix}}_{R(\tilde Q)}
+\underbrace{\begin{pmatrix}Q_t&-Q_x&-Q_y&-Q_z\\Q_x&Q_t&Q_z&-Q_y\\Q_y&-Q_z&Q_t&Q_x\\Q_z&Q_y&-Q_x&Q_t\end{pmatrix}}_{R(\tilde Q)}
 \;\underbrace{\begin{pmatrix}1&0&0&0\\0&-1&0&0\\0&0&-1&0\\0&0&0&-1\end{pmatrix}}_{\natural}
 \;=\;
-\begin{pmatrix}Q_t&Q_x&Q_y&Q_z\Q_x&-Q_t&-Q_z&Q_y\Q_y&Q_z&-Q_t&-Q_x\Q_z&-Q_y&Q_x&-Q_t\end{pmatrix}
+\begin{pmatrix}Q_t&Q_x&Q_y&Q_z\\Q_x&-Q_t&-Q_z&Q_y\\Q_y&Q_z&-Q_t&-Q_x\\Q_z&-Q_y&Q_x&-Q_t\end{pmatrix}
 \tag{24}
 $$
 
@@ -482,10 +482,10 @@ $$
 **The two-sided operator with one parameter, written out.** Both sides at the same element:
 
 $$
-\underbrace{\begin{pmatrix}Q_t&-Q_x&-Q_y&-Q_z\Q_x&Q_t&-Q_z&Q_y\Q_y&Q_z&Q_t&-Q_x\Q_z&-Q_y&Q_x&Q_t\end{pmatrix}}_{L(\tilde Q)}
-\;\underbrace{\begin{pmatrix}Q_t&-Q_x&-Q_y&-Q_z\Q_x&Q_t&Q_z&-Q_y\Q_y&-Q_z&Q_t&Q_x\Q_z&Q_y&-Q_x&Q_t\end{pmatrix}}_{R(\tilde Q)}
+\underbrace{\begin{pmatrix}Q_t&-Q_x&-Q_y&-Q_z\\Q_x&Q_t&-Q_z&Q_y\\Q_y&Q_z&Q_t&-Q_x\\Q_z&-Q_y&Q_x&Q_t\end{pmatrix}}_{L(\tilde Q)}
+\;\underbrace{\begin{pmatrix}Q_t&-Q_x&-Q_y&-Q_z\\Q_x&Q_t&Q_z&-Q_y\\Q_y&-Q_z&Q_t&Q_x\\Q_z&Q_y&-Q_x&Q_t\end{pmatrix}}_{R(\tilde Q)}
 \;=\;
-\begin{pmatrix}Q_t^{2}-Q_x^{2}-Q_y^{2}-Q_z^{2}&-Q_tQ_x&-Q_tQ_y&-Q_tQ_z\Q_tQ_x&Q_t^{2}-Q_x^{2}+Q_y^{2}+Q_z^{2}&-Q_xQ_y&-Q_xQ_z\Q_tQ_y&-Q_xQ_y&Q_t^{2}+Q_x^{2}-Q_y^{2}+Q_z^{2}&-Q_yQ_z\Q_tQ_z&-Q_xQ_z&-Q_yQ_z&Q_t^{2}+Q_x^{2}+Q_y^{2}-Q_z^{2}\end{pmatrix}
+\begin{pmatrix}Q_t^{2}-Q_x^{2}-Q_y^{2}-Q_z^{2}&-Q_tQ_x&-Q_tQ_y&-Q_tQ_z\\Q_tQ_x&Q_t^{2}-Q_x^{2}+Q_y^{2}+Q_z^{2}&-Q_xQ_y&-Q_xQ_z\\Q_tQ_y&-Q_xQ_y&Q_t^{2}+Q_x^{2}-Q_y^{2}+Q_z^{2}&-Q_yQ_z\\Q_tQ_z&-Q_xQ_z&-Q_yQ_z&Q_t^{2}+Q_x^{2}+Q_y^{2}-Q_z^{2}\end{pmatrix}
 \tag{33}
 $$
 
@@ -494,20 +494,20 @@ which is the array of $x\mapsto\tilde Qx\tilde Q$, the two-sided operator of one
 **The product written out.** With two parameters $\tilde P$ and $\tilde Q$,
 
 $$
-\underbrace{\begin{pmatrix}P_t&-P_x&-P_y&-P_z\P_x&P_t&-P_z&P_y\P_y&P_z&P_t&-P_x\P_z&-P_y&P_x&P_t\end{pmatrix}}_{L(\tilde P)}
-\;\underbrace{\begin{pmatrix}Q_t&-Q_x&-Q_y&-Q_z\Q_x&Q_t&Q_z&-Q_y\Q_y&-Q_z&Q_t&Q_x\Q_z&Q_y&-Q_x&Q_t\end{pmatrix}}_{R(\tilde Q)}
+\underbrace{\begin{pmatrix}P_t&-P_x&-P_y&-P_z\\P_x&P_t&-P_z&P_y\\P_y&P_z&P_t&-P_x\\P_z&-P_y&P_x&P_t\end{pmatrix}}_{L(\tilde P)}
+\;\underbrace{\begin{pmatrix}Q_t&-Q_x&-Q_y&-Q_z\\Q_x&Q_t&Q_z&-Q_y\\Q_y&-Q_z&Q_t&Q_x\\Q_z&Q_y&-Q_x&Q_t\end{pmatrix}}_{R(\tilde Q)}
 \;=\;
-\begin{pmatrix}P_tQ_t-P_xQ_x-P_yQ_y-P_zQ_z&-P_tQ_x-P_xQ_t+P_yQ_z-P_zQ_y&-P_tQ_y-P_xQ_z-P_yQ_t+P_zQ_x&-P_tQ_z+P_xQ_y-P_yQ_x-P_zQ_t\P_tQ_x+P_xQ_t+P_yQ_z-P_zQ_y&P_tQ_t-P_xQ_x+P_yQ_y+P_zQ_z&P_tQ_z-P_xQ_y-P_yQ_x-P_zQ_t&-P_tQ_y-P_xQ_z+P_yQ_t-P_zQ_x\P_tQ_y-P_xQ_z+P_yQ_t+P_zQ_x&-P_tQ_z-P_xQ_y-P_yQ_x+P_zQ_t&P_tQ_t+P_xQ_x-P_yQ_y+P_zQ_z&P_tQ_x-P_xQ_t-P_yQ_z-P_zQ_y\P_tQ_z+P_xQ_y-P_yQ_x+P_zQ_t&P_tQ_y-P_xQ_z-P_yQ_t-P_zQ_x&-P_tQ_x+P_xQ_t-P_yQ_z-P_zQ_y&P_tQ_t+P_xQ_x+P_yQ_y-P_zQ_z\end{pmatrix}
+\begin{pmatrix}P_tQ_t-P_xQ_x-P_yQ_y-P_zQ_z&-P_tQ_x-P_xQ_t+P_yQ_z-P_zQ_y&-P_tQ_y-P_xQ_z-P_yQ_t+P_zQ_x&-P_tQ_z+P_xQ_y-P_yQ_x-P_zQ_t\\P_tQ_x+P_xQ_t+P_yQ_z-P_zQ_y&P_tQ_t-P_xQ_x+P_yQ_y+P_zQ_z&P_tQ_z-P_xQ_y-P_yQ_x-P_zQ_t&-P_tQ_y-P_xQ_z+P_yQ_t-P_zQ_x\\P_tQ_y-P_xQ_z+P_yQ_t+P_zQ_x&-P_tQ_z-P_xQ_y-P_yQ_x+P_zQ_t&P_tQ_t+P_xQ_x-P_yQ_y+P_zQ_z&P_tQ_x-P_xQ_t-P_yQ_z-P_zQ_y\\P_tQ_z+P_xQ_y-P_yQ_x+P_zQ_t&P_tQ_y-P_xQ_z-P_yQ_t-P_zQ_x&-P_tQ_x+P_xQ_t-P_yQ_z-P_zQ_y&P_tQ_t+P_xQ_x+P_yQ_y-P_zQ_z\end{pmatrix}
 \tag{34}
 $$
 
 and the first column of (34) is $[\tilde P\tilde Q]$, the first column of $L_{\mathrm{axf}}(\tilde P\tilde Q)$; the other columns follow by reading the same computation at $\tilde Qe_{\jmath}$ in place of $\tilde Q$. Faithfulness then gives the whole identity: **the product of the two arrays is the left matrix of the product of the two elements.** The same statement inside one family, two left factors:
 
 $$
-\underbrace{\begin{pmatrix}P_t&-P_x&-P_y&-P_z\P_x&P_t&-P_z&P_y\P_y&P_z&P_t&-P_x\P_z&-P_y&P_x&P_t\end{pmatrix}}_{L(\tilde P)}
-\;\underbrace{\begin{pmatrix}Q_t&-Q_x&-Q_y&-Q_z\Q_x&Q_t&-Q_z&Q_y\Q_y&Q_z&Q_t&-Q_x\Q_z&-Q_y&Q_x&Q_t\end{pmatrix}}_{L(\tilde Q)}
+\underbrace{\begin{pmatrix}P_t&-P_x&-P_y&-P_z\\P_x&P_t&-P_z&P_y\\P_y&P_z&P_t&-P_x\\P_z&-P_y&P_x&P_t\end{pmatrix}}_{L(\tilde P)}
+\;\underbrace{\begin{pmatrix}Q_t&-Q_x&-Q_y&-Q_z\\Q_x&Q_t&-Q_z&Q_y\\Q_y&Q_z&Q_t&-Q_x\\Q_z&-Q_y&Q_x&Q_t\end{pmatrix}}_{L(\tilde Q)}
 \;=\;
-\begin{pmatrix}P_tQ_t-P_xQ_x-P_yQ_y-P_zQ_z&-P_tQ_x-P_xQ_t-P_yQ_z+P_zQ_y&-P_tQ_y+P_xQ_z-P_yQ_t-P_zQ_x&-P_tQ_z-P_xQ_y+P_yQ_x-P_zQ_t\P_tQ_x+P_xQ_t+P_yQ_z-P_zQ_y&P_tQ_t-P_xQ_x-P_yQ_y-P_zQ_z&-P_tQ_z-P_xQ_y+P_yQ_x-P_zQ_t&P_tQ_y-P_xQ_z+P_yQ_t+P_zQ_x\P_tQ_y-P_xQ_z+P_yQ_t+P_zQ_x&P_tQ_z+P_xQ_y-P_yQ_x+P_zQ_t&P_tQ_t-P_xQ_x-P_yQ_y-P_zQ_z&-P_tQ_x-P_xQ_t-P_yQ_z+P_zQ_y\P_tQ_z+P_xQ_y-P_yQ_x+P_zQ_t&-P_tQ_y+P_xQ_z-P_yQ_t-P_zQ_x&P_tQ_x+P_xQ_t+P_yQ_z-P_zQ_y&P_tQ_t-P_xQ_x-P_yQ_y-P_zQ_z\end{pmatrix}
+\begin{pmatrix}P_tQ_t-P_xQ_x-P_yQ_y-P_zQ_z&-P_tQ_x-P_xQ_t-P_yQ_z+P_zQ_y&-P_tQ_y+P_xQ_z-P_yQ_t-P_zQ_x&-P_tQ_z-P_xQ_y+P_yQ_x-P_zQ_t\\P_tQ_x+P_xQ_t+P_yQ_z-P_zQ_y&P_tQ_t-P_xQ_x-P_yQ_y-P_zQ_z&-P_tQ_z-P_xQ_y+P_yQ_x-P_zQ_t&P_tQ_y-P_xQ_z+P_yQ_t+P_zQ_x\\P_tQ_y-P_xQ_z+P_yQ_t+P_zQ_x&P_tQ_z+P_xQ_y-P_yQ_x+P_zQ_t&P_tQ_t-P_xQ_x-P_yQ_y-P_zQ_z&-P_tQ_x-P_xQ_t-P_yQ_z+P_zQ_y\\P_tQ_z+P_xQ_y-P_yQ_x+P_zQ_t&-P_tQ_y+P_xQ_z-P_yQ_t-P_zQ_x&P_tQ_x+P_xQ_t+P_yQ_z-P_zQ_y&P_tQ_t-P_xQ_x-P_yQ_y-P_zQ_z\end{pmatrix}
 \tag{35}
 $$
 
@@ -527,15 +527,15 @@ Now $\natural$ is a reversal, so $\tilde Q_1^{\natural}\tilde Q_2^{\natural}=(\t
 **The same statement in one display of matrices.** Two right factors, then the right matrix of the reversed product:
 
 $$
-\underbrace{\begin{pmatrix}P_t&-P_x&-P_y&-P_z\P_x&P_t&P_z&-P_y\P_y&-P_z&P_t&P_x\P_z&P_y&-P_x&P_t\end{pmatrix}}_{R(\tilde P)}
-\;\underbrace{\begin{pmatrix}Q_t&-Q_x&-Q_y&-Q_z\Q_x&Q_t&Q_z&-Q_y\Q_y&-Q_z&Q_t&Q_x\Q_z&Q_y&-Q_x&Q_t\end{pmatrix}}_{R(\tilde Q)}
+\underbrace{\begin{pmatrix}P_t&-P_x&-P_y&-P_z\\P_x&P_t&P_z&-P_y\\P_y&-P_z&P_t&P_x\\P_z&P_y&-P_x&P_t\end{pmatrix}}_{R(\tilde P)}
+\;\underbrace{\begin{pmatrix}Q_t&-Q_x&-Q_y&-Q_z\\Q_x&Q_t&Q_z&-Q_y\\Q_y&-Q_z&Q_t&Q_x\\Q_z&Q_y&-Q_x&Q_t\end{pmatrix}}_{R(\tilde Q)}
 \;=\;
-\begin{pmatrix}P_tQ_t-P_xQ_x-P_yQ_y-P_zQ_z&-P_tQ_x-P_xQ_t+P_yQ_z-P_zQ_y&-P_tQ_y-P_xQ_z-P_yQ_t+P_zQ_x&-P_tQ_z+P_xQ_y-P_yQ_x-P_zQ_t\P_tQ_x+P_xQ_t-P_yQ_z+P_zQ_y&P_tQ_t-P_xQ_x-P_yQ_y-P_zQ_z&P_tQ_z-P_xQ_y+P_yQ_x+P_zQ_t&-P_tQ_y-P_xQ_z-P_yQ_t+P_zQ_x\P_tQ_y+P_xQ_z+P_yQ_t-P_zQ_x&-P_tQ_z+P_xQ_y-P_yQ_x-P_zQ_t&P_tQ_t-P_xQ_x-P_yQ_y-P_zQ_z&P_tQ_x+P_xQ_t-P_yQ_z+P_zQ_y\P_tQ_z-P_xQ_y+P_yQ_x+P_zQ_t&P_tQ_y+P_xQ_z+P_yQ_t-P_zQ_x&-P_tQ_x-P_xQ_t+P_yQ_z-P_zQ_y&P_tQ_t-P_xQ_x-P_yQ_y-P_zQ_z\end{pmatrix}
+\begin{pmatrix}P_tQ_t-P_xQ_x-P_yQ_y-P_zQ_z&-P_tQ_x-P_xQ_t+P_yQ_z-P_zQ_y&-P_tQ_y-P_xQ_z-P_yQ_t+P_zQ_x&-P_tQ_z+P_xQ_y-P_yQ_x-P_zQ_t\\P_tQ_x+P_xQ_t-P_yQ_z+P_zQ_y&P_tQ_t-P_xQ_x-P_yQ_y-P_zQ_z&P_tQ_z-P_xQ_y+P_yQ_x+P_zQ_t&-P_tQ_y-P_xQ_z-P_yQ_t+P_zQ_x\\P_tQ_y+P_xQ_z+P_yQ_t-P_zQ_x&-P_tQ_z+P_xQ_y-P_yQ_x-P_zQ_t&P_tQ_t-P_xQ_x-P_yQ_y-P_zQ_z&P_tQ_x+P_xQ_t-P_yQ_z+P_zQ_y\\P_tQ_z-P_xQ_y+P_yQ_x+P_zQ_t&P_tQ_y+P_xQ_z+P_yQ_t-P_zQ_x&-P_tQ_x-P_xQ_t+P_yQ_z-P_zQ_y&P_tQ_t-P_xQ_x-P_yQ_y-P_zQ_z\end{pmatrix}
 \tag{36}
 $$
 
 $$
-\begin{pmatrix}P_tQ_t-P_xQ_x-P_yQ_y-P_zQ_z&-P_tQ_x-P_xQ_t+P_yQ_z-P_zQ_y&-P_tQ_y-P_xQ_z-P_yQ_t+P_zQ_x&-P_tQ_z+P_xQ_y-P_yQ_x-P_zQ_t\P_tQ_x+P_xQ_t-P_yQ_z+P_zQ_y&P_tQ_t-P_xQ_x-P_yQ_y-P_zQ_z&P_tQ_z-P_xQ_y+P_yQ_x+P_zQ_t&-P_tQ_y-P_xQ_z-P_yQ_t+P_zQ_x\P_tQ_y+P_xQ_z+P_yQ_t-P_zQ_x&-P_tQ_z+P_xQ_y-P_yQ_x-P_zQ_t&P_tQ_t-P_xQ_x-P_yQ_y-P_zQ_z&P_tQ_x+P_xQ_t-P_yQ_z+P_zQ_y\P_tQ_z-P_xQ_y+P_yQ_x+P_zQ_t&P_tQ_y+P_xQ_z+P_yQ_t-P_zQ_x&-P_tQ_x-P_xQ_t+P_yQ_z-P_zQ_y&P_tQ_t-P_xQ_x-P_yQ_y-P_zQ_z\end{pmatrix}
+\begin{pmatrix}P_tQ_t-P_xQ_x-P_yQ_y-P_zQ_z&-P_tQ_x-P_xQ_t+P_yQ_z-P_zQ_y&-P_tQ_y-P_xQ_z-P_yQ_t+P_zQ_x&-P_tQ_z+P_xQ_y-P_yQ_x-P_zQ_t\\P_tQ_x+P_xQ_t-P_yQ_z+P_zQ_y&P_tQ_t-P_xQ_x-P_yQ_y-P_zQ_z&P_tQ_z-P_xQ_y+P_yQ_x+P_zQ_t&-P_tQ_y-P_xQ_z-P_yQ_t+P_zQ_x\\P_tQ_y+P_xQ_z+P_yQ_t-P_zQ_x&-P_tQ_z+P_xQ_y-P_yQ_x-P_zQ_t&P_tQ_t-P_xQ_x-P_yQ_y-P_zQ_z&P_tQ_x+P_xQ_t-P_yQ_z+P_zQ_y\\P_tQ_z-P_xQ_y+P_yQ_x+P_zQ_t&P_tQ_y+P_xQ_z+P_yQ_t-P_zQ_x&-P_tQ_x-P_xQ_t+P_yQ_z-P_zQ_y&P_tQ_t-P_xQ_x-P_yQ_y-P_zQ_z\end{pmatrix}
 \tag{37}
 $$
 

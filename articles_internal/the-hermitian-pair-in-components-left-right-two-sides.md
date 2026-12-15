@@ -27,7 +27,7 @@ the matrix whose $\jmath$-th column is the coordinate column $[\tilde Qe_{\jmath
 **The display.** Reading the four columns off the multiplication table,
 
 $$
-\begin{pmatrix}Q_t&-Q_x&-Q_y&-Q_z\Q_x&Q_t&-Q_z&Q_y\Q_y&Q_z&Q_t&-Q_x\Q_z&-Q_y&Q_x&Q_t\end{pmatrix}
+\begin{pmatrix}Q_t&-Q_x&-Q_y&-Q_z\\Q_x&Q_t&-Q_z&Q_y\\Q_y&Q_z&Q_t&-Q_x\\Q_z&-Q_y&Q_x&Q_t\end{pmatrix}
 \tag{1}
 $$
 
@@ -106,17 +106,17 @@ $$
 by multiplicativity. The second factor is
 
 $$
-\begin{pmatrix}X_t&-X_x&-X_y&-X_z\X_x&X_t&-X_z&X_y\X_y&X_z&X_t&-X_x\X_z&-X_y&X_x&X_t\end{pmatrix}
+\begin{pmatrix}X_t&-X_x&-X_y&-X_z\\X_x&X_t&-X_z&X_y\\X_y&X_z&X_t&-X_x\\X_z&-X_y&X_x&X_t\end{pmatrix}
 \tag{5}
 $$
 
 and the product is
 
 $$
-\underbrace{\begin{pmatrix}Q_t&-Q_x&-Q_y&-Q_z\Q_x&Q_t&-Q_z&Q_y\Q_y&Q_z&Q_t&-Q_x\Q_z&-Q_y&Q_x&Q_t\end{pmatrix}}_{L(\tilde Q)}
-\;\underbrace{\begin{pmatrix}X_t&-X_x&-X_y&-X_z\X_x&X_t&-X_z&X_y\X_y&X_z&X_t&-X_x\X_z&-X_y&X_x&X_t\end{pmatrix}}_{L(\tilde X)}
+\underbrace{\begin{pmatrix}Q_t&-Q_x&-Q_y&-Q_z\\Q_x&Q_t&-Q_z&Q_y\\Q_y&Q_z&Q_t&-Q_x\\Q_z&-Q_y&Q_x&Q_t\end{pmatrix}}_{L(\tilde Q)}
+\;\underbrace{\begin{pmatrix}X_t&-X_x&-X_y&-X_z\\X_x&X_t&-X_z&X_y\\X_y&X_z&X_t&-X_x\\X_z&-X_y&X_x&X_t\end{pmatrix}}_{L(\tilde X)}
 \;=\;
-\begin{pmatrix}Q_tX_t-Q_xX_x-Q_yX_y-Q_zX_z&-Q_tX_x-Q_xX_t-Q_yX_z+Q_zX_y&-Q_tX_y+Q_xX_z-Q_yX_t-Q_zX_x&-Q_tX_z-Q_xX_y+Q_yX_x-Q_zX_t\Q_tX_x+Q_xX_t+Q_yX_z-Q_zX_y&Q_tX_t-Q_xX_x-Q_yX_y-Q_zX_z&-Q_tX_z-Q_xX_y+Q_yX_x-Q_zX_t&Q_tX_y-Q_xX_z+Q_yX_t+Q_zX_x\Q_tX_y-Q_xX_z+Q_yX_t+Q_zX_x&Q_tX_z+Q_xX_y-Q_yX_x+Q_zX_t&Q_tX_t-Q_xX_x-Q_yX_y-Q_zX_z&-Q_tX_x-Q_xX_t-Q_yX_z+Q_zX_y\Q_tX_z+Q_xX_y-Q_yX_x+Q_zX_t&-Q_tX_y+Q_xX_z-Q_yX_t-Q_zX_x&Q_tX_x+Q_xX_t+Q_yX_z-Q_zX_y&Q_tX_t-Q_xX_x-Q_yX_y-Q_zX_z\end{pmatrix}
+\begin{pmatrix}Q_tX_t-Q_xX_x-Q_yX_y-Q_zX_z&-Q_tX_x-Q_xX_t-Q_yX_z+Q_zX_y&-Q_tX_y+Q_xX_z-Q_yX_t-Q_zX_x&-Q_tX_z-Q_xX_y+Q_yX_x-Q_zX_t\\Q_tX_x+Q_xX_t+Q_yX_z-Q_zX_y&Q_tX_t-Q_xX_x-Q_yX_y-Q_zX_z&-Q_tX_z-Q_xX_y+Q_yX_x-Q_zX_t&Q_tX_y-Q_xX_z+Q_yX_t+Q_zX_x\\Q_tX_y-Q_xX_z+Q_yX_t+Q_zX_x&Q_tX_z+Q_xX_y-Q_yX_x+Q_zX_t&Q_tX_t-Q_xX_x-Q_yX_y-Q_zX_z&-Q_tX_x-Q_xX_t-Q_yX_z+Q_zX_y\\Q_tX_z+Q_xX_y-Q_yX_x+Q_zX_t&-Q_tX_y+Q_xX_z-Q_yX_t-Q_zX_x&Q_tX_x+Q_xX_t+Q_yX_z-Q_zX_y&Q_tX_t-Q_xX_x-Q_yX_y-Q_zX_z\end{pmatrix}
 \tag{6}
 $$
 
@@ -125,10 +125,10 @@ which is $L(\tilde Q\tilde X)$ read on the entries. **The left multiplication is
 **Two left factors at the same parameter.** Multiplying (1) by itself:
 
 $$
-\underbrace{\begin{pmatrix}Q_t&-Q_x&-Q_y&-Q_z\Q_x&Q_t&-Q_z&Q_y\Q_y&Q_z&Q_t&-Q_x\Q_z&-Q_y&Q_x&Q_t\end{pmatrix}}_{L(\tilde Q)}
-\;\underbrace{\begin{pmatrix}Q_t&-Q_x&-Q_y&-Q_z\Q_x&Q_t&-Q_z&Q_y\Q_y&Q_z&Q_t&-Q_x\Q_z&-Q_y&Q_x&Q_t\end{pmatrix}}_{L(\tilde Q)}
+\underbrace{\begin{pmatrix}Q_t&-Q_x&-Q_y&-Q_z\\Q_x&Q_t&-Q_z&Q_y\\Q_y&Q_z&Q_t&-Q_x\\Q_z&-Q_y&Q_x&Q_t\end{pmatrix}}_{L(\tilde Q)}
+\;\underbrace{\begin{pmatrix}Q_t&-Q_x&-Q_y&-Q_z\\Q_x&Q_t&-Q_z&Q_y\\Q_y&Q_z&Q_t&-Q_x\\Q_z&-Q_y&Q_x&Q_t\end{pmatrix}}_{L(\tilde Q)}
 \;=\;
-\begin{pmatrix}Q_t^{2}-Q_x^{2}-Q_y^{2}-Q_z^{2}&-Q_tQ_x&-Q_tQ_y&-Q_tQ_z\Q_tQ_x&Q_t^{2}-Q_x^{2}-Q_y^{2}-Q_z^{2}&-Q_tQ_z&Q_tQ_y\Q_tQ_y&Q_tQ_z&Q_t^{2}-Q_x^{2}-Q_y^{2}-Q_z^{2}&-Q_tQ_x\Q_tQ_z&-Q_tQ_y&Q_tQ_x&Q_t^{2}-Q_x^{2}-Q_y^{2}-Q_z^{2}\end{pmatrix}
+\begin{pmatrix}Q_t^{2}-Q_x^{2}-Q_y^{2}-Q_z^{2}&-Q_tQ_x&-Q_tQ_y&-Q_tQ_z\\Q_tQ_x&Q_t^{2}-Q_x^{2}-Q_y^{2}-Q_z^{2}&-Q_tQ_z&Q_tQ_y\\Q_tQ_y&Q_tQ_z&Q_t^{2}-Q_x^{2}-Q_y^{2}-Q_z^{2}&-Q_tQ_x\\Q_tQ_z&-Q_tQ_y&Q_tQ_x&Q_t^{2}-Q_x^{2}-Q_y^{2}-Q_z^{2}\end{pmatrix}
 \tag{7}
 $$
 
@@ -137,7 +137,7 @@ and the diagonal entry at the scalar slot is $Q_t^{2}-Q_x^{2}-Q_y^{2}-Q_z^{2}$, 
 **The array against its transpose.**
 
 $$
-\underbrace{\begin{pmatrix}Q_t&-Q_x&-Q_y&-Q_z\Q_x&Q_t&-Q_z&Q_y\Q_y&Q_z&Q_t&-Q_x\Q_z&-Q_y&Q_x&Q_t\end{pmatrix}}_{L(\tilde Q)}
+\underbrace{\begin{pmatrix}Q_t&-Q_x&-Q_y&-Q_z\\Q_x&Q_t&-Q_z&Q_y\\Q_y&Q_z&Q_t&-Q_x\\Q_z&-Q_y&Q_x&Q_t\end{pmatrix}}_{L(\tilde Q)}
 \;\underbrace{\begin{pmatrix}Q_t&Q_x&Q_y&Q_z\\-Q_x&Q_t&Q_z&-Q_y\\-Q_y&-Q_z&Q_t&Q_x\\-Q_z&Q_y&-Q_x&Q_t\end{pmatrix}}_{L(\tilde Q)^{\mathsf T}}
 \;=\;
 \begin{pmatrix}Q_t^{2}+Q_x^{2}+Q_y^{2}+Q_z^{2}&0&0&0\\0&Q_t^{2}+Q_x^{2}+Q_y^{2}+Q_z^{2}&0&0\\0&0&Q_t^{2}+Q_x^{2}+Q_y^{2}+Q_z^{2}&0\\0&0&0&Q_t^{2}+Q_x^{2}+Q_y^{2}+Q_z^{2}\end{pmatrix}
@@ -169,27 +169,27 @@ $$
 The transpose alone, preceded and followed by the sign matrix, is
 
 $$
-\underbrace{\begin{pmatrix}Q_t&Q_x&Q_y&Q_z\Q_x&-Q_t&-Q_z&Q_y\Q_y&Q_z&-Q_t&-Q_x\Q_z&-Q_y&Q_x&-Q_t\end{pmatrix}}_{D\,L(\tilde Q)^{\mathsf T}}
+\underbrace{\begin{pmatrix}Q_t&Q_x&Q_y&Q_z\\Q_x&-Q_t&-Q_z&Q_y\\Q_y&Q_z&-Q_t&-Q_x\\Q_z&-Q_y&Q_x&-Q_t\end{pmatrix}}_{D\,L(\tilde Q)^{\mathsf T}}
 \;\underbrace{\begin{pmatrix}1&0&0&0\\0&-1&0&0\\0&0&-1&0\\0&0&0&-1\end{pmatrix}}_{\natural}
 \;=\;
-\begin{pmatrix}Q_t&-Q_x&-Q_y&-Q_z\Q_x&Q_t&Q_z&-Q_y\Q_y&-Q_z&Q_t&Q_x\Q_z&Q_y&-Q_x&Q_t\end{pmatrix}
+\begin{pmatrix}Q_t&-Q_x&-Q_y&-Q_z\\Q_x&Q_t&Q_z&-Q_y\\Q_y&-Q_z&Q_t&Q_x\\Q_z&Q_y&-Q_x&Q_t\end{pmatrix}
 \tag{9}
 $$
 
 Written with the transported parameter standing still, the same computation is
 
 $$
-\underbrace{\begin{pmatrix}Q_t&Q_x&Q_y&Q_z\Q_x&-Q_t&-Q_z&Q_y\Q_y&Q_z&-Q_t&-Q_x\Q_z&-Q_y&Q_x&-Q_t\end{pmatrix}}_{D\,L(\tilde Q^{\natural})}
+\underbrace{\begin{pmatrix}Q_t&Q_x&Q_y&Q_z\\Q_x&-Q_t&-Q_z&Q_y\\Q_y&Q_z&-Q_t&-Q_x\\Q_z&-Q_y&Q_x&-Q_t\end{pmatrix}}_{D\,L(\tilde Q^{\natural})}
 \;\underbrace{\begin{pmatrix}1&0&0&0\\0&-1&0&0\\0&0&-1&0\\0&0&0&-1\end{pmatrix}}_{\natural}
 \;=\;
-\begin{pmatrix}Q_t&-Q_x&-Q_y&-Q_z\Q_x&Q_t&Q_z&-Q_y\Q_y&-Q_z&Q_t&Q_x\Q_z&Q_y&-Q_x&Q_t\end{pmatrix}
+\begin{pmatrix}Q_t&-Q_x&-Q_y&-Q_z\\Q_x&Q_t&Q_z&-Q_y\\Q_y&-Q_z&Q_t&Q_x\\Q_z&Q_y&-Q_x&Q_t\end{pmatrix}
 \tag{10}
 $$
 
 and (10) is the right matrix of the same parameter,
 
 $$
-\begin{pmatrix}Q_t&-Q_x&-Q_y&-Q_z\Q_x&Q_t&Q_z&-Q_y\Q_y&-Q_z&Q_t&Q_x\Q_z&Q_y&-Q_x&Q_t\end{pmatrix}
+\begin{pmatrix}Q_t&-Q_x&-Q_y&-Q_z\\Q_x&Q_t&Q_z&-Q_y\\Q_y&-Q_z&Q_t&Q_x\\Q_z&Q_y&-Q_x&Q_t\end{pmatrix}
 \tag{11}
 $$
 
@@ -198,16 +198,16 @@ entry by entry. So the right multiplication carries two arrays — right multipl
 **The two one-sided products, in one display each.**
 
 $$
-\underbrace{\begin{pmatrix}Q_t&-Q_x&-Q_y&-Q_z\Q_x&Q_t&-Q_z&Q_y\Q_y&Q_z&Q_t&-Q_x\Q_z&-Q_y&Q_x&Q_t\end{pmatrix}}_{L(\tilde Q)}
+\underbrace{\begin{pmatrix}Q_t&-Q_x&-Q_y&-Q_z\\Q_x&Q_t&-Q_z&Q_y\\Q_y&Q_z&Q_t&-Q_x\\Q_z&-Q_y&Q_x&Q_t\end{pmatrix}}_{L(\tilde Q)}
 \;\underbrace{\begin{pmatrix}1&0&0&0\\0&-1&0&0\\0&0&-1&0\\0&0&0&-1\end{pmatrix}}_{\natural}
 \;=\;
-\begin{pmatrix}Q_t&Q_x&Q_y&Q_z\Q_x&-Q_t&Q_z&-Q_y\Q_y&-Q_z&-Q_t&Q_x\Q_z&Q_y&-Q_x&-Q_t\end{pmatrix}
+\begin{pmatrix}Q_t&Q_x&Q_y&Q_z\\Q_x&-Q_t&Q_z&-Q_y\\Q_y&-Q_z&-Q_t&Q_x\\Q_z&Q_y&-Q_x&-Q_t\end{pmatrix}
 \tag{12}
 $$
 
 $$
 \underbrace{\begin{pmatrix}1&0&0&0\\0&-1&0&0\\0&0&-1&0\\0&0&0&-1\end{pmatrix}}_{\natural}
-\;\underbrace{\begin{pmatrix}Q_t&-Q_x&-Q_y&-Q_z\Q_x&Q_t&-Q_z&Q_y\Q_y&Q_z&Q_t&-Q_x\Q_z&-Q_y&Q_x&Q_t\end{pmatrix}}_{L(\tilde Q)}
+\;\underbrace{\begin{pmatrix}Q_t&-Q_x&-Q_y&-Q_z\\Q_x&Q_t&-Q_z&Q_y\\Q_y&Q_z&Q_t&-Q_x\\Q_z&-Q_y&Q_x&Q_t\end{pmatrix}}_{L(\tilde Q)}
 \;=\;
 \begin{pmatrix}Q_t&-Q_x&-Q_y&-Q_z\\-Q_x&-Q_t&Q_z&-Q_y\\-Q_y&-Q_z&-Q_t&Q_x\\-Q_z&Q_y&-Q_x&-Q_t\end{pmatrix}
 \tag{13}
@@ -240,8 +240,8 @@ $$
 so with $L(\tilde X)$ written out in (5), the whole map is the product
 
 $$
-\underbrace{\begin{pmatrix}Q_t&-Q_x&-Q_y&-Q_z\Q_x&Q_t&-Q_z&Q_y\Q_y&Q_z&Q_t&-Q_x\Q_z&-Q_y&Q_x&Q_t\end{pmatrix}}_{L(\tilde Q)}
-\;\underbrace{\begin{pmatrix}X_t&-X_x&-X_y&-X_z\X_x&X_t&-X_z&X_y\X_y&X_z&X_t&-X_x\X_z&-X_y&X_x&X_t\end{pmatrix}}_{L(\tilde X)}
+\underbrace{\begin{pmatrix}Q_t&-Q_x&-Q_y&-Q_z\\Q_x&Q_t&-Q_z&Q_y\\Q_y&Q_z&Q_t&-Q_x\\Q_z&-Q_y&Q_x&Q_t\end{pmatrix}}_{L(\tilde Q)}
+\;\underbrace{\begin{pmatrix}X_t&-X_x&-X_y&-X_z\\X_x&X_t&-X_z&X_y\\X_y&X_z&X_t&-X_x\\X_z&-X_y&X_x&X_t\end{pmatrix}}_{L(\tilde X)}
 \;\underbrace{\begin{pmatrix}\bar Q_t&\bar Q_x&\bar Q_y&\bar Q_z\\-\bar Q_x&\bar Q_t&\bar Q_z&-\bar Q_y\\-\bar Q_y&-\bar Q_z&\bar Q_t&\bar Q_x\\-\bar Q_z&\bar Q_y&-\bar Q_x&\bar Q_t\end{pmatrix}}_{L(\tilde Q)^{\dagger}}
 \;=\;
 \begin{pmatrix}Q_tX_t\bar Q_t+Q_tX_x\bar Q_x+Q_tX_y\bar Q_y+Q_tX_z\bar Q_z+Q_xX_t\bar Q_x-Q_xX_x\bar Q_t+Q_xX_y\bar Q_z-Q_xX_z\bar Q_y+Q_yX_t\bar Q_y-Q_yX_x\bar Q_z-Q_yX_y\bar Q_t+Q_yX_z\bar Q_x+Q_zX_t\bar Q_z+Q_zX_x\bar Q_y-Q_zX_y\bar Q_x-Q_zX_z\bar Q_t&Q_tX_t\bar Q_x-Q_tX_x\bar Q_t+Q_tX_y\bar Q_z-Q_tX_z\bar Q_y-Q_xX_t\bar Q_t-Q_xX_x\bar Q_x-Q_xX_y\bar Q_y-Q_xX_z\bar Q_z+Q_yX_t\bar Q_z+Q_yX_x\bar Q_y-Q_yX_y\bar Q_x-Q_yX_z\bar Q_t-Q_zX_t\bar Q_y+Q_zX_x\bar Q_z+Q_zX_y\bar Q_t-Q_zX_z\bar Q_x&Q_tX_t\bar Q_y-Q_tX_x\bar Q_z-Q_tX_y\bar Q_t+Q_tX_z\bar Q_x-Q_xX_t\bar Q_z-Q_xX_x\bar Q_y+Q_xX_y\bar Q_x+Q_xX_z\bar Q_t-Q_yX_t\bar Q_t-Q_yX_x\bar Q_x-Q_yX_y\bar Q_y-Q_yX_z\bar Q_z+Q_zX_t\bar Q_x-Q_zX_x\bar Q_t+Q_zX_y\bar Q_z-Q_zX_z\bar Q_y&Q_tX_t\bar Q_z+Q_tX_x\bar Q_y-Q_tX_y\bar Q_x-Q_tX_z\bar Q_t+Q_xX_t\bar Q_y-Q_xX_x\bar Q_z-Q_xX_y\bar Q_t+Q_xX_z\bar Q_x-Q_yX_t\bar Q_x+Q_yX_x\bar Q_t-Q_yX_y\bar Q_z+Q_yX_z\bar Q_y-Q_zX_t\bar Q_t-Q_zX_x\bar Q_x-Q_zX_y\bar Q_y-Q_zX_z\bar Q_z\\-Q_tX_t\bar Q_x+Q_tX_x\bar Q_t-Q_tX_y\bar Q_z+Q_tX_z\bar Q_y+Q_xX_t\bar Q_t+Q_xX_x\bar Q_x+Q_xX_y\bar Q_y+Q_xX_z\bar Q_z-Q_yX_t\bar Q_z-Q_yX_x\bar Q_y+Q_yX_y\bar Q_x+Q_yX_z\bar Q_t+Q_zX_t\bar Q_y-Q_zX_x\bar Q_z-Q_zX_y\bar Q_t+Q_zX_z\bar Q_x&Q_tX_t\bar Q_t+Q_tX_x\bar Q_x+Q_tX_y\bar Q_y+Q_tX_z\bar Q_z+Q_xX_t\bar Q_x-Q_xX_x\bar Q_t+Q_xX_y\bar Q_z-Q_xX_z\bar Q_y+Q_yX_t\bar Q_y-Q_yX_x\bar Q_z-Q_yX_y\bar Q_t+Q_yX_z\bar Q_x+Q_zX_t\bar Q_z+Q_zX_x\bar Q_y-Q_zX_y\bar Q_x-Q_zX_z\bar Q_t&Q_tX_t\bar Q_z+Q_tX_x\bar Q_y-Q_tX_y\bar Q_x-Q_tX_z\bar Q_t+Q_xX_t\bar Q_y-Q_xX_x\bar Q_z-Q_xX_y\bar Q_t+Q_xX_z\bar Q_x-Q_yX_t\bar Q_x+Q_yX_x\bar Q_t-Q_yX_y\bar Q_z+Q_yX_z\bar Q_y-Q_zX_t\bar Q_t-Q_zX_x\bar Q_x-Q_zX_y\bar Q_y-Q_zX_z\bar Q_z&-Q_tX_t\bar Q_y+Q_tX_x\bar Q_z+Q_tX_y\bar Q_t-Q_tX_z\bar Q_x+Q_xX_t\bar Q_z+Q_xX_x\bar Q_y-Q_xX_y\bar Q_x-Q_xX_z\bar Q_t+Q_yX_t\bar Q_t+Q_yX_x\bar Q_x+Q_yX_y\bar Q_y+Q_yX_z\bar Q_z-Q_zX_t\bar Q_x+Q_zX_x\bar Q_t-Q_zX_y\bar Q_z+Q_zX_z\bar Q_y\\-Q_tX_t\bar Q_y+Q_tX_x\bar Q_z+Q_tX_y\bar Q_t-Q_tX_z\bar Q_x+Q_xX_t\bar Q_z+Q_xX_x\bar Q_y-Q_xX_y\bar Q_x-Q_xX_z\bar Q_t+Q_yX_t\bar Q_t+Q_yX_x\bar Q_x+Q_yX_y\bar Q_y+Q_yX_z\bar Q_z-Q_zX_t\bar Q_x+Q_zX_x\bar Q_t-Q_zX_y\bar Q_z+Q_zX_z\bar Q_y&-Q_tX_t\bar Q_z-Q_tX_x\bar Q_y+Q_tX_y\bar Q_x+Q_tX_z\bar Q_t-Q_xX_t\bar Q_y+Q_xX_x\bar Q_z+Q_xX_y\bar Q_t-Q_xX_z\bar Q_x+Q_yX_t\bar Q_x-Q_yX_x\bar Q_t+Q_yX_y\bar Q_z-Q_yX_z\bar Q_y+Q_zX_t\bar Q_t+Q_zX_x\bar Q_x+Q_zX_y\bar Q_y+Q_zX_z\bar Q_z&Q_tX_t\bar Q_t+Q_tX_x\bar Q_x+Q_tX_y\bar Q_y+Q_tX_z\bar Q_z+Q_xX_t\bar Q_x-Q_xX_x\bar Q_t+Q_xX_y\bar Q_z-Q_xX_z\bar Q_y+Q_yX_t\bar Q_y-Q_yX_x\bar Q_z-Q_yX_y\bar Q_t+Q_yX_z\bar Q_x+Q_zX_t\bar Q_z+Q_zX_x\bar Q_y-Q_zX_y\bar Q_x-Q_zX_z\bar Q_t&Q_tX_t\bar Q_x-Q_tX_x\bar Q_t+Q_tX_y\bar Q_z-Q_tX_z\bar Q_y-Q_xX_t\bar Q_t-Q_xX_x\bar Q_x-Q_xX_y\bar Q_y-Q_xX_z\bar Q_z+Q_yX_t\bar Q_z+Q_yX_x\bar Q_y-Q_yX_y\bar Q_x-Q_yX_z\bar Q_t-Q_zX_t\bar Q_y+Q_zX_x\bar Q_z+Q_zX_y\bar Q_t-Q_zX_z\bar Q_x\\-Q_tX_t\bar Q_z-Q_tX_x\bar Q_y+Q_tX_y\bar Q_x+Q_tX_z\bar Q_t-Q_xX_t\bar Q_y+Q_xX_x\bar Q_z+Q_xX_y\bar Q_t-Q_xX_z\bar Q_x+Q_yX_t\bar Q_x-Q_yX_x\bar Q_t+Q_yX_y\bar Q_z-Q_yX_z\bar Q_y+Q_zX_t\bar Q_t+Q_zX_x\bar Q_x+Q_zX_y\bar Q_y+Q_zX_z\bar Q_z&Q_tX_t\bar Q_y-Q_tX_x\bar Q_z-Q_tX_y\bar Q_t+Q_tX_z\bar Q_x-Q_xX_t\bar Q_z-Q_xX_x\bar Q_y+Q_xX_y\bar Q_x+Q_xX_z\bar Q_t-Q_yX_t\bar Q_t-Q_yX_x\bar Q_x-Q_yX_y\bar Q_y-Q_yX_z\bar Q_z+Q_zX_t\bar Q_x-Q_zX_x\bar Q_t+Q_zX_y\bar Q_z-Q_zX_z\bar Q_y&-Q_tX_t\bar Q_x+Q_tX_x\bar Q_t-Q_tX_y\bar Q_z+Q_tX_z\bar Q_y+Q_xX_t\bar Q_t+Q_xX_x\bar Q_x+Q_xX_y\bar Q_y+Q_xX_z\bar Q_z-Q_yX_t\bar Q_z-Q_yX_x\bar Q_y+Q_yX_y\bar Q_x+Q_yX_z\bar Q_t+Q_zX_t\bar Q_y-Q_zX_x\bar Q_z-Q_zX_y\bar Q_t+Q_zX_z\bar Q_x&Q_tX_t\bar Q_t+Q_tX_x\bar Q_x+Q_tX_y\bar Q_y+Q_tX_z\bar Q_z+Q_xX_t\bar Q_x-Q_xX_x\bar Q_t+Q_xX_y\bar Q_z-Q_xX_z\bar Q_y+Q_yX_t\bar Q_y-Q_yX_x\bar Q_z-Q_yX_y\bar Q_t+Q_yX_z\bar Q_x+Q_zX_t\bar Q_z+Q_zX_x\bar Q_y-Q_zX_y\bar Q_x-Q_zX_z\bar Q_t\end{pmatrix}
@@ -251,7 +251,7 @@ $$
 **The pair's own array.** On coefficient columns the same map is a product of three factors, the middle one being the entrywise conjugate of (1) preceded by the sign matrix:
 
 $$
-\underbrace{\begin{pmatrix}Q_t&-Q_x&-Q_y&-Q_z\Q_x&Q_t&-Q_z&Q_y\Q_y&Q_z&Q_t&-Q_x\Q_z&-Q_y&Q_x&Q_t\end{pmatrix}}_{L(\tilde Q)}
+\underbrace{\begin{pmatrix}Q_t&-Q_x&-Q_y&-Q_z\\Q_x&Q_t&-Q_z&Q_y\\Q_y&Q_z&Q_t&-Q_x\\Q_z&-Q_y&Q_x&Q_t\end{pmatrix}}_{L(\tilde Q)}
 \;\underbrace{\begin{pmatrix}\bar Q_t&-\bar Q_x&-\bar Q_y&-\bar Q_z\\-\bar Q_x&-\bar Q_t&\bar Q_z&-\bar Q_y\\-\bar Q_y&-\bar Q_z&-\bar Q_t&\bar Q_x\\-\bar Q_z&\bar Q_y&-\bar Q_x&-\bar Q_t\end{pmatrix}}_{D\,\overline{L(\tilde Q)}}
 \;\underbrace{\begin{pmatrix}1&0&0&0\\0&-1&0&0\\0&0&-1&0\\0&0&0&-1\end{pmatrix}}_{\natural}
 \;=\;
@@ -342,7 +342,7 @@ The two families therefore differ by a matrix supported on the vector block alon
 **What the one-sided multiplication would have been.** The product of the array with its dagger,
 
 $$
-\underbrace{\begin{pmatrix}Q_t&-Q_x&-Q_y&-Q_z\Q_x&Q_t&-Q_z&Q_y\Q_y&Q_z&Q_t&-Q_x\Q_z&-Q_y&Q_x&Q_t\end{pmatrix}}_{L(\tilde Q)}
+\underbrace{\begin{pmatrix}Q_t&-Q_x&-Q_y&-Q_z\\Q_x&Q_t&-Q_z&Q_y\\Q_y&Q_z&Q_t&-Q_x\\Q_z&-Q_y&Q_x&Q_t\end{pmatrix}}_{L(\tilde Q)}
 \;\underbrace{\begin{pmatrix}\bar Q_t&\bar Q_x&\bar Q_y&\bar Q_z\\-\bar Q_x&\bar Q_t&\bar Q_z&-\bar Q_y\\-\bar Q_y&-\bar Q_z&\bar Q_t&\bar Q_x\\-\bar Q_z&\bar Q_y&-\bar Q_x&\bar Q_t\end{pmatrix}}_{L(\tilde Q)^{\dagger}}
 \;=\;
 \begin{pmatrix}Q_t\bar Q_t+Q_x\bar Q_x+Q_y\bar Q_y+Q_z\bar Q_z&Q_t\bar Q_x-Q_x\bar Q_t+Q_y\bar Q_z-Q_z\bar Q_y&Q_t\bar Q_y-Q_x\bar Q_z-Q_y\bar Q_t+Q_z\bar Q_x&Q_t\bar Q_z+Q_x\bar Q_y-Q_y\bar Q_x-Q_z\bar Q_t\\-Q_t\bar Q_x+Q_x\bar Q_t-Q_y\bar Q_z+Q_z\bar Q_y&Q_t\bar Q_t+Q_x\bar Q_x+Q_y\bar Q_y+Q_z\bar Q_z&Q_t\bar Q_z+Q_x\bar Q_y-Q_y\bar Q_x-Q_z\bar Q_t&-Q_t\bar Q_y+Q_x\bar Q_z+Q_y\bar Q_t-Q_z\bar Q_x\\-Q_t\bar Q_y+Q_x\bar Q_z+Q_y\bar Q_t-Q_z\bar Q_x&-Q_t\bar Q_z-Q_x\bar Q_y+Q_y\bar Q_x+Q_z\bar Q_t&Q_t\bar Q_t+Q_x\bar Q_x+Q_y\bar Q_y+Q_z\bar Q_z&Q_t\bar Q_x-Q_x\bar Q_t+Q_y\bar Q_z-Q_z\bar Q_y\\-Q_t\bar Q_z-Q_x\bar Q_y+Q_y\bar Q_x+Q_z\bar Q_t&Q_t\bar Q_y-Q_x\bar Q_z-Q_y\bar Q_t+Q_z\bar Q_x&-Q_t\bar Q_x+Q_x\bar Q_t-Q_y\bar Q_z+Q_z\bar Q_y&Q_t\bar Q_t+Q_x\bar Q_x+Q_y\bar Q_y+Q_z\bar Q_z\end{pmatrix}
@@ -353,7 +353,7 @@ and in the other order
 
 $$
 \underbrace{\begin{pmatrix}\bar Q_t&\bar Q_x&\bar Q_y&\bar Q_z\\-\bar Q_x&\bar Q_t&\bar Q_z&-\bar Q_y\\-\bar Q_y&-\bar Q_z&\bar Q_t&\bar Q_x\\-\bar Q_z&\bar Q_y&-\bar Q_x&\bar Q_t\end{pmatrix}}_{L(\tilde Q)^{\dagger}}
-\;\underbrace{\begin{pmatrix}Q_t&-Q_x&-Q_y&-Q_z\Q_x&Q_t&-Q_z&Q_y\Q_y&Q_z&Q_t&-Q_x\Q_z&-Q_y&Q_x&Q_t\end{pmatrix}}_{L(\tilde Q)}
+\;\underbrace{\begin{pmatrix}Q_t&-Q_x&-Q_y&-Q_z\\Q_x&Q_t&-Q_z&Q_y\\Q_y&Q_z&Q_t&-Q_x\\Q_z&-Q_y&Q_x&Q_t\end{pmatrix}}_{L(\tilde Q)}
 \;=\;
 \begin{pmatrix}Q_t\bar Q_t+Q_x\bar Q_x+Q_y\bar Q_y+Q_z\bar Q_z&Q_t\bar Q_x-Q_x\bar Q_t-Q_y\bar Q_z+Q_z\bar Q_y&Q_t\bar Q_y+Q_x\bar Q_z-Q_y\bar Q_t-Q_z\bar Q_x&Q_t\bar Q_z-Q_x\bar Q_y+Q_y\bar Q_x-Q_z\bar Q_t\\-Q_t\bar Q_x+Q_x\bar Q_t+Q_y\bar Q_z-Q_z\bar Q_y&Q_t\bar Q_t+Q_x\bar Q_x+Q_y\bar Q_y+Q_z\bar Q_z&Q_t\bar Q_z-Q_x\bar Q_y+Q_y\bar Q_x-Q_z\bar Q_t&-Q_t\bar Q_y-Q_x\bar Q_z+Q_y\bar Q_t+Q_z\bar Q_x\\-Q_t\bar Q_y-Q_x\bar Q_z+Q_y\bar Q_t+Q_z\bar Q_x&-Q_t\bar Q_z+Q_x\bar Q_y-Q_y\bar Q_x+Q_z\bar Q_t&Q_t\bar Q_t+Q_x\bar Q_x+Q_y\bar Q_y+Q_z\bar Q_z&Q_t\bar Q_x-Q_x\bar Q_t-Q_y\bar Q_z+Q_z\bar Q_y\\-Q_t\bar Q_z+Q_x\bar Q_y-Q_y\bar Q_x+Q_z\bar Q_t&Q_t\bar Q_y+Q_x\bar Q_z-Q_y\bar Q_t-Q_z\bar Q_x&-Q_t\bar Q_x+Q_x\bar Q_t+Q_y\bar Q_z-Q_z\bar Q_y&Q_t\bar Q_t+Q_x\bar Q_x+Q_y\bar Q_y+Q_z\bar Q_z\end{pmatrix}
 \tag{18}
@@ -395,10 +395,10 @@ two arrays, tied entry by entry, the second read from the first by conjugation a
 **The product of the two members, with one parameter.** Both sides at the same element:
 
 $$
-\underbrace{\begin{pmatrix}Q_t&-Q_x&-Q_y&-Q_z\Q_x&Q_t&-Q_z&Q_y\Q_y&Q_z&Q_t&-Q_x\Q_z&-Q_y&Q_x&Q_t\end{pmatrix}}_{L(\tilde Q)}
-\;\underbrace{\begin{pmatrix}Q_t&-Q_x&-Q_y&-Q_z\Q_x&Q_t&Q_z&-Q_y\Q_y&-Q_z&Q_t&Q_x\Q_z&Q_y&-Q_x&Q_t\end{pmatrix}}_{R(\tilde Q)}
+\underbrace{\begin{pmatrix}Q_t&-Q_x&-Q_y&-Q_z\\Q_x&Q_t&-Q_z&Q_y\\Q_y&Q_z&Q_t&-Q_x\\Q_z&-Q_y&Q_x&Q_t\end{pmatrix}}_{L(\tilde Q)}
+\;\underbrace{\begin{pmatrix}Q_t&-Q_x&-Q_y&-Q_z\\Q_x&Q_t&Q_z&-Q_y\\Q_y&-Q_z&Q_t&Q_x\\Q_z&Q_y&-Q_x&Q_t\end{pmatrix}}_{R(\tilde Q)}
 \;=\;
-\begin{pmatrix}Q_t^{2}-Q_x^{2}-Q_y^{2}-Q_z^{2}&-Q_tQ_x&-Q_tQ_y&-Q_tQ_z\Q_tQ_x&Q_t^{2}-Q_x^{2}+Q_y^{2}+Q_z^{2}&-Q_xQ_y&-Q_xQ_z\Q_tQ_y&-Q_xQ_y&Q_t^{2}+Q_x^{2}-Q_y^{2}+Q_z^{2}&-Q_yQ_z\Q_tQ_z&-Q_xQ_z&-Q_yQ_z&Q_t^{2}+Q_x^{2}+Q_y^{2}-Q_z^{2}\end{pmatrix}
+\begin{pmatrix}Q_t^{2}-Q_x^{2}-Q_y^{2}-Q_z^{2}&-Q_tQ_x&-Q_tQ_y&-Q_tQ_z\\Q_tQ_x&Q_t^{2}-Q_x^{2}+Q_y^{2}+Q_z^{2}&-Q_xQ_y&-Q_xQ_z\\Q_tQ_y&-Q_xQ_y&Q_t^{2}+Q_x^{2}-Q_y^{2}+Q_z^{2}&-Q_yQ_z\\Q_tQ_z&-Q_xQ_z&-Q_yQ_z&Q_t^{2}+Q_x^{2}+Q_y^{2}-Q_z^{2}\end{pmatrix}
 \tag{20}
 $$
 

@@ -38,7 +38,7 @@ protects.
 
 **Standing.** The conventions are those of *Algebra and Element Conventions*: the metric is $\delta_{\mu\nu}$ with four
 $+1$, the weight is $(1,-1,-1,-1)$, the charge is $e$ with $e^{2}=\alpha_u=1/861.023$ (unrationalized: Coulomb potential $e/r$, force $e_1e_2/r^{2}$), and the quantum is $2\pi$
-throughout. The coupling is $2\pie$, so the interaction term is $-(2\pie)\bar{\tilde{Ξ}}_{\mathrm{sp}}\tilde A_\Phi\tilde{Ξ}_{\mathrm{sp}}$ and the vertex
+throughout. The coupling is $2\pi e$, so the interaction term is $-(2\pi e)\bar{\tilde{Ξ}}_{\mathrm{sp}}\tilde A_\Phi\tilde{Ξ}_{\mathrm{sp}}$ and the vertex
 is $eL_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}$ once the $2\pi$ is absorbed into the charge's definition.
 
 ## The Substitution
@@ -64,7 +64,7 @@ Two even fields give $AB-BA$, the commutator; two odd fields give $AB+BA$, the a
 field give the commutator again. A fermion bilinear is even, so the two sectors commute and the Fock space is their
 tensor product. The statistics is the parity's, and the bracket is one bracket with the sign the parity supplies.
 
-**The coupling is not promoted.** The interaction term is $-(2\pie)\bar{\tilde{Ξ}}_{\mathrm{sp}}\tilde A_\Phi\tilde{Ξ}_{\mathrm{sp}}$, and the promotion
+**The coupling is not promoted.** The interaction term is $-(2\pi e)\bar{\tilde{Ξ}}_{\mathrm{sp}}\tilde A_\Phi\tilde{Ξ}_{\mathrm{sp}}$, and the promotion
 changes the fields in it, not its coefficient. The $2\pi$ in the coupling and the $2\pi$ in the bracket are the
 same constant in two places, and they are not multiplied: a vertex is an operator insertion and a bracket is a
 commutator. This is why the promoted vertex is the classical one, $eL_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}$: the promotion adds no vertex of
@@ -86,7 +86,7 @@ ordering: the Hamiltonian is normal-ordered, and the ordering is where the vacuu
 | state space | the solution space | the Fock space on $\lvert 0\rangle$ | yes |
 | vacuum energy | zero, or an arbitrary constant | the zero-point sum, subtracted | yes, by the subtraction |
 | ordering | irrelevant | normal ordering, a sign per fermion transposition | yes, new |
-| parameters and vertex | $2\pie$, $m$ | the same | no |
+| parameters and vertex | $2\pi e$, $m$ | the same | no |
 | statistics | not defined | Bose–Einstein or Fermi–Dirac | yes, new |
 
 **Reading the table.** Two rows are unchanged and five change, and the five are one change: the fields become

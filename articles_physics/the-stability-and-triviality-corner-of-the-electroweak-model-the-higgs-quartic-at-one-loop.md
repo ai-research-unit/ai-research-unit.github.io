@@ -42,7 +42,7 @@ The positive $24\lambda^2$ term makes $\lambda$ grow with scale if it is large; 
 $$
 \lambda(\Lambda)\lesssim\frac{16\pi^2}{24\ln(\Lambda/m_h)}\ \Longleftrightarrow\
 m_h^2\lesssim\frac{8\pi^2 v^2}{3\ln(\Lambda/m_h)}
-\]
+$$
 
 (up to matching and two-loop corrections). Combined with stability, the allowed region in $(m_h,m_t)$ for a given cutoff is a band; the measured values lie near the lower (stability) edge for large cutoff. Because the model has no colour gauge sector, there is no gluon contribution to $\beta_\lambda$; the top colour multiplicity three enters the $\beta_\lambda$ through the top Yukawa coefficient. No colour Landau pole or colour threshold enters.
 

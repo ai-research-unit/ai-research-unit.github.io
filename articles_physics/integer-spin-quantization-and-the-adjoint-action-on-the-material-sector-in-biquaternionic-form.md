@@ -93,7 +93,7 @@ $$
 \qquad
 \tilde S_{\Psi,\mathrm{adj},2}=\begin{pmatrix}0&0&i\\0&0&0\\-i&0&0\end{pmatrix},
 \qquad
-\tilde S_{\Psi,\mathrm{adj},3}=\begin{pmatrix}0&-i&0\i&0&0\\0&0&0\end{pmatrix}.
+\tilde S_{\Psi,\mathrm{adj},3}=\begin{pmatrix}0&-i&0\\i&0&0\\0&0&0\end{pmatrix}.
 $$
 
 Each was obtained by applying $\tfrac12\mathrm{ad}_{i\vec e_k}a$ to the basis units and reading the coefficients of $\vec e_x,\vec e_y,\vec e_z$, and the matrices agree with the standard spin-one representation in the Cartesian basis. They are Hermitian and traceless, and the trace vanishing is the statement that the weights of the triplet sum to zero. The deeper distinction between integer and half-integer spin is visible in the weight set itself: for integer $s$ the weights are $-s,\dots,0,\dots,s$ and include $s_z=0$, so the multiplet dimension $2s+1$ is odd and the minimal polynomial of $\tilde S_{\Psi,\mathrm{adj},3}$ has odd degree; for half-integer $s$ the weights are $\pm\tfrac12,\pm\tfrac32,\dots$, no weight vanishes, and the dimension is even. The adjoint action produces only the first case, because its representation space is a subspace of the algebra and the algebra is built from integer weights.

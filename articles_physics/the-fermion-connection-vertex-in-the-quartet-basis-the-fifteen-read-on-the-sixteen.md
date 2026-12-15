@@ -81,7 +81,7 @@ iD=\begin{pmatrix}-3i&0&0&0\\0&i&0&0\\0&0&i&0\\0&0&0&i\end{pmatrix},
 \qquad
 A_{tx}=\begin{pmatrix}0&1&0&0\\-1&0&0&0\\0&0&0&0\\0&0&0&0\end{pmatrix},
 \qquad
-iS_{tx}=\begin{pmatrix}0&i&0&0\i&0&0&0\\0&0&0&0\\0&0&0&0\end{pmatrix}.
+iS_{tx}=\begin{pmatrix}0&i&0&0\\i&0&0&0\\0&0&0&0\\0&0&0&0\end{pmatrix}.
 $$
 
 The shape of one of them, printed once. $A_{tx}$ has its two entries in the $t$ row and the $x$ column and their negatives in the transpose positions,

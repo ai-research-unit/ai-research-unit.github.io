@@ -111,7 +111,7 @@ with matrix norm $K_{\mathrm F}(M)=K_{\mathrm F}(M,M)$. Its real part is a real 
 **Theorem (the metric splits).** Let $M=M_{0}+M_{1}i+M_{2}j+M_{3}ij$. Then
 
 $$
-K_{\mathrm F}(M)=\sum_{t=0}^{3}\langle M_{t}\rangle_*=\tfrac12\Bigl(\bigl\langle M^{+}\\bigr\rangle_*+\bigl\langle M^{-}\\bigr\rangle_*\Bigr),
+K_{\mathrm F}(M)=\sum_{t=0}^{3}\langle M_{t}\rangle_*=\tfrac12\Bigl(\bigl\langle M^{+}\bigr\rangle_*+\bigl\langle M^{-}\bigr\rangle_*\Bigr),
 $$
 
 and likewise $K_{\mathrm F}(M,N)=\sum_{t}\langle M_{t},N_{t}\rangle_{F}=\tfrac12\bigl(\langle M^{+},N^{+}\rangle_{F}+\langle M^{-},N^{-}\rangle_{F}\bigr)$, the real inner product of the coefficients being the Euclidean one in each reading.
@@ -128,7 +128,7 @@ and likewise $K_{\mathrm F}(M,N)=\sum_{t}\langle M_{t},N_{t}\rangle_{F}=\tfrac12
 
 $$
 \boxed{\;
-\min_{X}K_{\mathrm F}(AX-B)=\tfrac12\Bigl(\min_{X^{+}}\bigl\langle A^{+}X^{+}-B^{+}\\bigr\rangle_*+\min_{X^{-}}\bigl\langle A^{-}X^{-}-B^{-}\\bigr\rangle_*\Bigr)
+\min_{X}K_{\mathrm F}(AX-B)=\tfrac12\Bigl(\min_{X^{+}}\bigl\langle A^{+}X^{+}-B^{+}\bigr\rangle_*+\min_{X^{-}}\bigl\langle A^{-}X^{-}-B^{-}\bigr\rangle_*\Bigr)
 \;}.
 $$
 
@@ -243,7 +243,7 @@ and the stack of $B$ is written $C_{B}$, of size $4m\times d$.
 **Theorem (the stack carries the problem).** For a real unknown $X\in\mathbb{R}^{n\times d}$,
 
 $$
-K_{\mathrm F}(AX-B)=\bigl\langle C_{A}X-C_{B}\\bigr\rangle_*.
+K_{\mathrm F}(AX-B)=\bigl\langle C_{A}X-C_{B}\bigr\rangle_*.
 $$
 
 *Proof.* The stack identity is the identity $\sum_{t}\langle M_{t}\rangle_*=\langle C_{M}\rangle_*$ of the metric theorem, applied to the three residuals, the residual of the stack being the stack of the residual coefficientwise.
@@ -293,7 +293,7 @@ It is the repeated-block form of *Reduced Biquaternion Other Algebraic Element R
 **Corollary (the complex norm).**
 
 $$
-\langle M\rangle_*^{1/2}=\tfrac{1}{\sqrt2}\bigl\langle M^{C}\\bigr\rangle_*^{1/2},\qquad \bigl\langle M^{C}\\bigr\rangle_*=\bigl\langle M^{+}\\bigr\rangle_*+\bigl\langle M^{-}\\bigr\rangle_*.
+\langle M\rangle_*^{1/2}=\tfrac{1}{\sqrt2}\bigl\langle M^{C}\bigr\rangle_*^{1/2},\qquad \bigl\langle M^{C}\bigr\rangle_*=\bigl\langle M^{+}\bigr\rangle_*+\bigl\langle M^{-}\bigr\rangle_*.
 $$
 
 *Proof.* Each homogeneous component occurs in two blocks of $M^{C}$, so $\langle M^{C}\rangle_*=2(\langle M^{(0)}\rangle_*+\langle M^{(1)}\rangle_*)$. The four real coefficient matrices split into these two complex pairs, so $\langle M^{(0)}\rangle_*+\langle M^{(1)}\rangle_*=\sum_{t}\langle M_{t}\rangle_*=K_{\mathrm F}(M)=\langle M\rangle_*$ by §*The Metric Splits*, and $\langle M^{+}\rangle_*+\langle M^{-}\rangle_*=2(\langle M^{(0)}\rangle_*+\langle M^{(1)}\rangle_*)$ by the parallelogram identity for the entrywise squared modulus. The two displays follow.

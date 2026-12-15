@@ -320,7 +320,7 @@ A potential built from $n$ piecewise-constant regions therefore has a **transfer
 
 The value of the transfer matrix is that a composite potential is a matrix product: the transfer matrix of a sequence of regions is the ordered product of the step matrices (inverted, as above) and the propagation matrices, taken from left to right. This is why a potential built from many weak barriers can be solved by multiplying two-by-two matrices rather than by matching many boundary conditions at once.
 
-A single delta potential is a convenient worked element. Its transfer matrix in the local frame of the delta, relating the coefficients $\xi_{\mathrm{scl}}=A\exp(ikx)+B\exp(-ikx)$ on the two sides by $\begin{pmatrix}A\B\end{pmatrix} = M_\delta\begin{pmatrix}A_2\B_2\end{pmatrix}$, is obtained from the continuity and jump conditions and is
+A single delta potential is a convenient worked element. Its transfer matrix in the local frame of the delta, relating the coefficients $\xi_{\mathrm{scl}}=A\exp(ikx)+B\exp(-ikx)$ on the two sides by $\begin{pmatrix}A\\B\end{pmatrix} = M_\delta\begin{pmatrix}A_2\\B_2\end{pmatrix}$, is obtained from the continuity and jump conditions and is
 
 $$
 M_\delta(\beta) =

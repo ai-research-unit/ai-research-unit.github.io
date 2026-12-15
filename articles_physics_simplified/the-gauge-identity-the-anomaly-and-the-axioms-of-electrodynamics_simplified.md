@@ -103,6 +103,6 @@ The Ward identity is exact and makes the charge universal, BRST's cohomology is 
 
 ## What This Simplification Omits
 
-- The conventions preamble (metric $\delta_{\mu\nu}$, weight $(1,-1,-1,-1)$, the charge is $e$ with $e^{2}=\alpha_u=1/861.023$ (unrationalized: Coulomb potential $e/r$, force $e_1e_2/r^{2}$), $\alpha_u^{-1}=861.023$, quantum $2\pi$, gauge coupling $2\pie$), the checks list, the summary, the notation table and the further reading.
+- The conventions preamble (metric $\delta_{\mu\nu}$, weight $(1,-1,-1,-1)$, the charge is $e$ with $e^{2}=\alpha_u=1/861.023$ (unrationalized: Coulomb potential $e/r$, force $e_1e_2/r^{2}$), $\alpha_u^{-1}=861.023$, quantum $2\pi$, gauge coupling $2\pi e$), the checks list, the summary, the notation table and the further reading.
 
 Kept: the tree check, momentum transfer, vertex split and differentiation, $Z_1=Z_2$ with $e_{\mathrm R}=Z_3^{-1/2}e_0$, and the $F_1/F_2$ split; the BRST transformations, nilpotency, free ghost, gauge-fixing fermion and $\xi$-exactness; the axial display, contraction argument, one-loop exactness, pion bracket and the $2.52\times10^{-28}$/$6.29\times10^{26}$ numbers; the trace algebra with $\tfrac{14}{3}$, $-\tfrac{56}{9}$ and $14e^{2}/9$; the two-not-three correction, four-category table, axioms and $-\tfrac{20}{9}$ cubic sum.

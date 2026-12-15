@@ -16,7 +16,7 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 
 $$
 \boxed{\;
-H=\begin{pmatrix}H_{+}\H_{0}\end{pmatrix},\ Y=\tfrac12;\quad
+H=\begin{pmatrix}H_{+}\\H_{0}\end{pmatrix},\ Y=\tfrac12;\quad
 V(H)=-\mu^2H^\dagger H+\lambda(H^\dagger H)^2;
 \quad
 m_q=\frac{y_qv}{\sqrt2},\ m_\ell=\frac{y_\ell v}{\sqrt2};
@@ -96,7 +96,7 @@ The central relation of the article is
 
 $$
 \boxed{\;
-H=\begin{pmatrix}H_{+}\H_{0}\end{pmatrix},\ Y=\tfrac12;\quad
+H=\begin{pmatrix}H_{+}\\H_{0}\end{pmatrix},\ Y=\tfrac12;\quad
 V(H)=-\mu^2H^\dagger H+\lambda(H^\dagger H)^2;
 \quad
 m_q=\frac{y_qv}{\sqrt2},\ m_\ell=\frac{y_\ell v}{\sqrt2};

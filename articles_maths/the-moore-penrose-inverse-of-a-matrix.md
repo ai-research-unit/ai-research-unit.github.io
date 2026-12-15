@@ -136,7 +136,7 @@ $$
 
 $$
 \bigl\lVert A^{+}\bigr\rVert_{2}=\frac{1}{\mu_{r}},\qquad
-\bigl\langle A^{+}\\bigr\rangle_*=\sum_{i=1}^{r}\frac{1}{\mu_{i}^{2}},
+\bigl\langle A^{+}\bigr\rangle_*=\sum_{i=1}^{r}\frac{1}{\mu_{i}^{2}},
 $$
 
 with $\mu_{r}$ the smallest nonzero singular value; for $A=0$ both norms vanish.
