@@ -164,7 +164,7 @@ $$</p>
 <p>with matrix norm $K_{\mathrm F}(M)=K_{\mathrm F}(M,M)$. Its real part is a real inner product on ${\mathbb{B}_{\mathrm{red}}}^{m\times n}$, read on the $4mn$ real coefficients.</p>
 <p><strong>Theorem (the metric splits).</strong> Let $M=M_{0}+M_{1}i+M_{2}j+M_{3}ij$. Then</p>
 <p>$$
-K_{\mathrm F}(M)=\sum_{t=0}^{3}\langle M_{t}\rangle_*=\tfrac12\Bigl(\bigl\langle M^{+}\\bigr\rangle_*+\bigl\langle M^{-}\\bigr\rangle_*\Bigr),
+K_{\mathrm F}(M)=\sum_{t=0}^{3}\langle M_{t}\rangle_*=\tfrac12\Bigl(\bigl\langle M^{+}\bigr\rangle_*+\bigl\langle M^{-}\bigr\rangle_*\Bigr),
 $$</p>
 <p>and likewise $K_{\mathrm F}(M,N)=\sum_{t}\langle M_{t},N_{t}\rangle_{F}=\tfrac12\bigl(\langle M^{+},N^{+}\rangle_{F}+\langle M^{-},N^{-}\rangle_{F}\bigr)$, the real inner product of the coefficients being the Euclidean one in each reading.</p>
 <p><em>Proof.</em> The norm $\langle \breve Q\rangle_{\mathrm{ts}*}=|Q_{\blacktriangle}|^{2}+|Q_{\blacktriangledown}|^{2}=q_{\blacktriangle}^{2}+q'{}^{2}_{\blacktriangle}+q_{\blacktriangledown}^{2}+q'{}^{2}_{\blacktriangledown}$ is the sum of the four squares of the real coordinates, whence the first equality on summing over the entries. For the second, $|Q_{+}|^{2}+|Q_{-}|^{2}=2(|Q_{\blacktriangle}|^{2}+|Q_{\blacktriangledown}|^{2})$ by the identity $|Q_{\blacktriangle}+Q_{\blacktriangledown}|^{2}+|Q_{\blacktriangle}-Q_{\blacktriangledown}|^{2}=2|Q_{\blacktriangle}|^{2}+2|Q_{\blacktriangledown}|^{2}$, and $K=\tfrac12(|Q_{+}|^{2}+|Q_{-}|^{2})$; summing the two coordinatewise Frobenius norms gives the result. The form case is the polarisation of the norm case.</p>
@@ -174,7 +174,7 @@ $$</p>
 <p><strong>Theorem (least squares factorises).</strong> Let $X$ be an arbitrary reduced biquaternion matrix, and let $X^{+}$ and $X^{-}$ range independently over the complex matrices. Then $X$ is a least squares solution of $AX\approx B$ if and only if $X^{+}$ is a least squares solution of $A^{+}X^{+}\approx B^{+}$ and $X^{-}$ is a least squares solution of $A^{-}X^{-}\approx B^{-}$. In that case</p>
 <p>$$
 \boxed{\;
-\min_{X}K_{\mathrm F}(AX-B)=\tfrac12\Bigl(\min_{X^{+}}\bigl\langle A^{+}X^{+}-B^{+}\\bigr\rangle_*+\min_{X^{-}}\bigl\langle A^{-}X^{-}-B^{-}\\bigr\rangle_*\Bigr)
+\min_{X}K_{\mathrm F}(AX-B)=\tfrac12\Bigl(\min_{X^{+}}\bigl\langle A^{+}X^{+}-B^{+}\bigr\rangle_*+\min_{X^{-}}\bigl\langle A^{-}X^{-}-B^{-}\bigr\rangle_*\Bigr)
 \;}.
 $$</p>
 <p><em>Proof.</em> By the decoupling theorem $AX-B$ has components $A^{+}X^{+}-B^{+}$ and $A^{-}X^{-}-B^{-}$, and by the metric theorem its norm is half the sum of the two squared Frobenius norms. The two components of $X$ are independent variables, so the minimum of the sum is the sum of the minima.</p>
@@ -265,7 +265,7 @@ $$</p>
 <p>and the stack of $B$ is written $C_{B}$, of size $4m\times d$.</p>
 <p><strong>Theorem (the stack carries the problem).</strong> For a real unknown $X\in\mathbb{R}^{n\times d}$,</p>
 <p>$$
-K_{\mathrm F}(AX-B)=\bigl\langle C_{A}X-C_{B}\\bigr\rangle_*.
+K_{\mathrm F}(AX-B)=\bigl\langle C_{A}X-C_{B}\bigr\rangle_*.
 $$</p>
 <p><em>Proof.</em> The stack identity is the identity $\sum_{t}\langle M_{t}\rangle_*=\langle C_{M}\rangle_*$ of the metric theorem, applied to the three residuals, the residual of the stack being the stack of the residual coefficientwise.</p>
 <p>The theorem is the reason the real unknown is a classical real problem, and its minimiser is the real least squares solution of $C_{A}X\approx C_{B}$.</p>
@@ -294,7 +294,7 @@ $$</p>
 <p><em>Proof.</em> Writing $M=M^{(0)}+jM^{(1)}$ and $N=N^{(0)}+jN^{(1)}$, the centrality of $j$ and $j^{2}=1$ give $MN=(M^{(0)}N^{(0)}+M^{(1)}N^{(1)})+j(M^{(0)}N^{(1)}+M^{(1)}N^{(0)})$, so the diagonal blocks of $M^{C}N^{C}$ are $M^{(0)}N^{(0)}+M^{(1)}N^{(1)}$ and the off-diagonal blocks are $M^{(0)}N^{(1)}+M^{(1)}N^{(0)}$, which are the blocks of $(MN)^{C}$. Equivalently these are $(MN)^{\pm}=M^{\pm}N^{\pm}$ read on the two signs.</p>
 <p><strong>Corollary (the complex norm).</strong></p>
 <p>$$
-\langle M\rangle_*^{1/2}=\tfrac{1}{\sqrt2}\bigl\langle M^{C}\\bigr\rangle_*^{1/2},\qquad \bigl\langle M^{C}\\bigr\rangle_*=\bigl\langle M^{+}\\bigr\rangle_*+\bigl\langle M^{-}\\bigr\rangle_*.
+\langle M\rangle_*^{1/2}=\tfrac{1}{\sqrt2}\bigl\langle M^{C}\bigr\rangle_*^{1/2},\qquad \bigl\langle M^{C}\bigr\rangle_*=\bigl\langle M^{+}\bigr\rangle_*+\bigl\langle M^{-}\bigr\rangle_*.
 $$</p>
 <p><em>Proof.</em> Each homogeneous component occurs in two blocks of $M^{C}$, so $\langle M^{C}\rangle_*=2(\langle M^{(0)}\rangle_*+\langle M^{(1)}\rangle_*)$. The four real coefficient matrices split into these two complex pairs, so $\langle M^{(0)}\rangle_*+\langle M^{(1)}\rangle_*=\sum_{t}\langle M_{t}\rangle_*=K_{\mathrm F}(M)=\langle M\rangle_*$ by §<em>The Metric Splits</em>, and $\langle M^{+}\rangle_*+\langle M^{-}\rangle_*=2(\langle M^{(0)}\rangle_*+\langle M^{(1)}\rangle_*)$ by the parallelogram identity for the entrywise squared modulus. The two displays follow.</p>
 <h3 id="the-equivalence">The Equivalence</h3>

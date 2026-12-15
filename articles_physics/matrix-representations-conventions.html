@@ -642,7 +642,7 @@ so each is a combination of two units and the switch is two $2\times2$ blocks, a
 <p><strong>The Pauli matrices.</strong> The $4\times4$ arrays of this frame are built from three $2\times2$ matrices, and they are fixed here once:
 $$
 \sigma_1=\begin{pmatrix}0&amp;1\\1&amp;0\end{pmatrix},\qquad
-\sigma_2=\begin{pmatrix}0&amp;-i\i&amp;0\end{pmatrix},\qquad
+\sigma_2=\begin{pmatrix}0&amp;-i\\i&amp;0\end{pmatrix},\qquad
 \sigma_3=\begin{pmatrix}1&amp;0\\0&amp;-1\end{pmatrix}.
 $$
 They are Hermitian, traceless, of determinant $-1$ and of square $I_2$, and they multiply by
@@ -848,7 +848,7 @@ L_{\mathrm{pau},\vec e_x}R_{\mathrm{pau},e_t}=\begin{pmatrix}0&amp;-i&amp;0&amp;
 L_{\mathrm{pau},\vec e_x}R_{\mathrm{pau},\vec e_x}=\begin{pmatrix}0&amp;0&amp;0&amp;-1\\0&amp;0&amp;-1&amp;0\\0&amp;-1&amp;0&amp;0\\-1&amp;0&amp;0&amp;0\end{pmatrix}
 $$</p>
 <p>$$
-L_{\mathrm{pau},\vec e_x}R_{\mathrm{pau},\vec e_y}=\begin{pmatrix}0&amp;0&amp;0&amp;-i\\0&amp;0&amp;-i&amp;0\\0&amp;i&amp;0&amp;0\i&amp;0&amp;0&amp;0\end{pmatrix},\qquad
+L_{\mathrm{pau},\vec e_x}R_{\mathrm{pau},\vec e_y}=\begin{pmatrix}0&amp;0&amp;0&amp;-i\\0&amp;0&amp;-i&amp;0\\0&amp;i&amp;0&amp;0\\i&amp;0&amp;0&amp;0\end{pmatrix},\qquad
 L_{\mathrm{pau},\vec e_x}R_{\mathrm{pau},\vec e_z}=\begin{pmatrix}0&amp;-1&amp;0&amp;0\\-1&amp;0&amp;0&amp;0\\0&amp;0&amp;0&amp;1\\0&amp;0&amp;1&amp;0\end{pmatrix}
 $$</p>
 <p>$$
@@ -864,7 +864,7 @@ L_{\mathrm{pau},\vec e_z}R_{\mathrm{pau},e_t}=\begin{pmatrix}-i&amp;0&amp;0&amp;
 L_{\mathrm{pau},\vec e_z}R_{\mathrm{pau},\vec e_x}=\begin{pmatrix}0&amp;0&amp;-1&amp;0\\0&amp;0&amp;0&amp;1\\-1&amp;0&amp;0&amp;0\\0&amp;1&amp;0&amp;0\end{pmatrix}
 $$</p>
 <p>$$
-L_{\mathrm{pau},\vec e_z}R_{\mathrm{pau},\vec e_y}=\begin{pmatrix}0&amp;0&amp;-i&amp;0\\0&amp;0&amp;0&amp;i\i&amp;0&amp;0&amp;0\\0&amp;-i&amp;0&amp;0\end{pmatrix},\qquad
+L_{\mathrm{pau},\vec e_z}R_{\mathrm{pau},\vec e_y}=\begin{pmatrix}0&amp;0&amp;-i&amp;0\\0&amp;0&amp;0&amp;i\\i&amp;0&amp;0&amp;0\\0&amp;-i&amp;0&amp;0\end{pmatrix},\qquad
 L_{\mathrm{pau},\vec e_z}R_{\mathrm{pau},\vec e_z}=\begin{pmatrix}-1&amp;0&amp;0&amp;0\\0&amp;1&amp;0&amp;0\\0&amp;0&amp;1&amp;0\\0&amp;0&amp;0&amp;-1\end{pmatrix}
 $$</p>
 <p>Each has four nonzero entries, one in each row and each column, and in this display the nonzero entries are $\pm1$ or $\pm i$; each is invertible, of determinant $1$, of Hilbert–Schmidt norm $2$, and the sixteen are mutually orthogonal. In the axis-free display the same sixteen are real signed permutations, which is the plainest statement about them: the complex entries are a property of this display alone.</p>
@@ -879,7 +879,7 @@ The five frame basis operators of this display, their products and their Cliffor
 <h2 id="the-switch-between-the-two-frames">The Switch Between the Two Frames</h2>
 <p><strong>One matrix, and its inverse.</strong> The two frames are two bases of the same four-dimensional vector space, so the two displays of one operator are related by one change of matrix. Write $C_{\Pi}$ for the matrix whose columns are the coordinates of the frame vectors in the coefficient basis,
 $$
-C_{\Pi}=\tfrac12\begin{pmatrix}1&amp;0&amp;0&amp;1\\0&amp;i&amp;i&amp;0\\0&amp;1&amp;-1&amp;0\i&amp;0&amp;0&amp;-i\end{pmatrix},
+C_{\Pi}=\tfrac12\begin{pmatrix}1&amp;0&amp;0&amp;1\\0&amp;i&amp;i&amp;0\\0&amp;1&amp;-1&amp;0\\i&amp;0&amp;0&amp;-i\end{pmatrix},
 $$
 the columns being $\tilde\Pi_{\mathrm{id},+}$, $\vec\Pi_{\mathrm{nil},+}$, $\vec\Pi_{\mathrm{nil},-}$, $\tilde\Pi_{\mathrm{id},-}$ in the order $(e_t,\vec e_x,\vec e_y,\vec e_z)$. Then for every element and every side,
 $$
@@ -895,8 +895,8 @@ so $C_{\Pi}^{\dagger}C_{\Pi}=\tfrac12\mathrm I_4$ and the change is a scaled uni
 <p><strong>Two $2\times2$ blocks.</strong> In $2\times2$ blocks over the splitting $(1,2)\mid(3,4)$,
 $$
 C_{\Pi}=\tfrac12\begin{pmatrix}
-\begin{pmatrix}1&amp;0\\0&amp;i\end{pmatrix}&amp;\begin{pmatrix}0&amp;1\i&amp;0\end{pmatrix}\\[2pt]
-\begin{pmatrix}0&amp;1\i&amp;0\end{pmatrix}&amp;\begin{pmatrix}-1&amp;0\\0&amp;-i\end{pmatrix}
+\begin{pmatrix}1&amp;0\\0&amp;i\end{pmatrix}&amp;\begin{pmatrix}0&amp;1\\i&amp;0\end{pmatrix}\\[2pt]
+\begin{pmatrix}0&amp;1\\i&amp;0\end{pmatrix}&amp;\begin{pmatrix}-1&amp;0\\0&amp;-i\end{pmatrix}
 \end{pmatrix},
 \qquad
 C_{\Pi}^{-1}=\begin{pmatrix}
@@ -939,7 +939,7 @@ $$</p>
 L_{\mathrm{pau},\vec e_x}R_{\mathrm{pau},\vec e_x}=C_{\Pi}^{-1}\,L_{\mathrm{axf},\vec e_x}R_{\mathrm{axf},\vec e_x}\,C_{\Pi}=\begin{pmatrix}0&amp;0&amp;0&amp;-1\\0&amp;0&amp;-1&amp;0\\0&amp;-1&amp;0&amp;0\\-1&amp;0&amp;0&amp;0\end{pmatrix}
 $$</p>
 <p>$$
-L_{\mathrm{pau},\vec e_x}R_{\mathrm{pau},\vec e_y}=C_{\Pi}^{-1}\,L_{\mathrm{axf},\vec e_x}R_{\mathrm{axf},\vec e_y}\,C_{\Pi}=\begin{pmatrix}0&amp;0&amp;0&amp;-i\\0&amp;0&amp;-i&amp;0\\0&amp;i&amp;0&amp;0\i&amp;0&amp;0&amp;0\end{pmatrix}
+L_{\mathrm{pau},\vec e_x}R_{\mathrm{pau},\vec e_y}=C_{\Pi}^{-1}\,L_{\mathrm{axf},\vec e_x}R_{\mathrm{axf},\vec e_y}\,C_{\Pi}=\begin{pmatrix}0&amp;0&amp;0&amp;-i\\0&amp;0&amp;-i&amp;0\\0&amp;i&amp;0&amp;0\\i&amp;0&amp;0&amp;0\end{pmatrix}
 $$</p>
 <p>$$
 L_{\mathrm{pau},\vec e_x}R_{\mathrm{pau},\vec e_z}=C_{\Pi}^{-1}\,L_{\mathrm{axf},\vec e_x}R_{\mathrm{axf},\vec e_z}\,C_{\Pi}=\begin{pmatrix}0&amp;-1&amp;0&amp;0\\-1&amp;0&amp;0&amp;0\\0&amp;0&amp;0&amp;1\\0&amp;0&amp;1&amp;0\end{pmatrix}
@@ -963,7 +963,7 @@ $$</p>
 L_{\mathrm{pau},\vec e_z}R_{\mathrm{pau},\vec e_x}=C_{\Pi}^{-1}\,L_{\mathrm{axf},\vec e_z}R_{\mathrm{axf},\vec e_x}\,C_{\Pi}=\begin{pmatrix}0&amp;0&amp;-1&amp;0\\0&amp;0&amp;0&amp;1\\-1&amp;0&amp;0&amp;0\\0&amp;1&amp;0&amp;0\end{pmatrix}
 $$</p>
 <p>$$
-L_{\mathrm{pau},\vec e_z}R_{\mathrm{pau},\vec e_y}=C_{\Pi}^{-1}\,L_{\mathrm{axf},\vec e_z}R_{\mathrm{axf},\vec e_y}\,C_{\Pi}=\begin{pmatrix}0&amp;0&amp;-i&amp;0\\0&amp;0&amp;0&amp;i\i&amp;0&amp;0&amp;0\\0&amp;-i&amp;0&amp;0\end{pmatrix}
+L_{\mathrm{pau},\vec e_z}R_{\mathrm{pau},\vec e_y}=C_{\Pi}^{-1}\,L_{\mathrm{axf},\vec e_z}R_{\mathrm{axf},\vec e_y}\,C_{\Pi}=\begin{pmatrix}0&amp;0&amp;-i&amp;0\\0&amp;0&amp;0&amp;i\\i&amp;0&amp;0&amp;0\\0&amp;-i&amp;0&amp;0\end{pmatrix}
 $$</p>
 <p>$$
 L_{\mathrm{pau},\vec e_z}R_{\mathrm{pau},\vec e_z}=C_{\Pi}^{-1}\,L_{\mathrm{axf},\vec e_z}R_{\mathrm{axf},\vec e_z}\,C_{\Pi}=\begin{pmatrix}-1&amp;0&amp;0&amp;0\\0&amp;1&amp;0&amp;0\\0&amp;0&amp;1&amp;0\\0&amp;0&amp;0&amp;-1\end{pmatrix}
