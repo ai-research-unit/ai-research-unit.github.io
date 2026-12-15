@@ -24,26 +24,26 @@ $$
 \epsilon=\frac{\|L\|_F}{\|Y\|_F},\qquad
 \alpha=\log_2(1+3\epsilon),\qquad
 \beta=\frac{B}{B+Q},\qquad
-\theta=1-\alpha-\beta .
+\gamma=1-\alpha-\beta .
 $$
 
-For $F=\mathbb R$ or $\mathbb C$ and $P_k$ the supremum of ordinary values over $F$ on the whole $k$-flat, if $\theta>0$ then
+For $F=\mathbb R$ or $\mathbb C$ and $P_k$ the supremum of ordinary values over $F$ on the whole $k$-flat, if $\gamma>0$ then
 
 $$
-\theta\,w(Y)-P_k(Z)\le\alpha K_L+\beta K_G+\Delta(S)\,h(\theta,\alpha,\beta),
+\gamma\,w(Y)-P_k(Z)\le\alpha K_L+\beta K_G+\Delta(S)\,h(\gamma,\alpha,\beta),
 $$
 
 where $h$ is the ternary entropy in bits and $K_A=\max\{0,P_k(A)-w(Y)\}$. A common geometric upper bound for $K_L,K_G$ is
 
 $$
-\chi=\min_{o\in\mathbb R^k}\sum_{\nu=1}^{h}(\log_2q_\nu)\sum_{x\in P_\nu}\|x-o\|-w(Y).
+\chi=\min_{o\in\mathbb R^k}\sum_{\kappa=1}^{h}(\log_2q_\kappa)\sum_{x\in P_\kappa}\|x-o\|-w(Y).
 $$
 
 In particular, $P_k(Z)\ge w(Y)$ for every integer tensor $Z$ congruent to $Y$ modulo two. With $G=0$ the same bound holds for arbitrary $Z,L$ over $F$, taking $\beta=0$ and requiring $1-\alpha>0$.
 
 *Proof architecture.* Arrange many copies of the decomposition in a lattice box and contract to the boundary. Terms with many error factors gain precision in proportion to the volume, whereas only a surface layer contributes boundary bits; the entropy term bounds the logarithm of the number of ways to place the corrections, normalised by the number of copies. The geometric quantities $K_L,K_G$ are bounded by the distance sum $\chi$; Corollary 8.4 averages the bound over all tests into one functional, and Corollary 8.5 packs it into the opposite-coordinate frame.
 
-**Corollary 8.5 (opposite-coordinate terminals).** Assume a modular $k$-flat exists and let $E\ge1$, $B\ge0$. Take a product $W$ of $E$ binary wires joining $-e_j$ to $e_j$ for standard basis vectors in $\mathbb R^k$. If a dyadic tensor $Z$ with denominator dividing $2^B$ agrees with $W$ entrywise up to multiples of $2^{4E}$ and absolute errors at most $2^{-4E}$, then for fixed $k$ and $\log_2(B+1)=o(E)$,
+**Corollary 8.5 (opposite-coordinate terminals).** Assume a modular $k$-flat exists and let $E\ge1$, $B\ge0$. Take a product $W$ of $E$ binary wires joining $-e_\jmath$ to $e_\jmath$ for standard basis vectors in $\mathbb R^k$. If a dyadic tensor $Z$ with denominator dividing $2^B$ agrees with $W$ entrywise up to multiples of $2^{4E}$ and absolute errors at most $2^{-4E}$, then for fixed $k$ and $\log_2(B+1)=o(E)$,
 
 $$
 P_k(Z)\ge2E-O_k\bigl(1+\log_2(1+B/E)\bigr).
@@ -70,8 +70,8 @@ The boundary-flux lemma and the lattice-box replication give the two-error bound
 |---|---|
 | $B$, $Q$ | Denominator and divisibility exponents |
 | $\epsilon$ | Relative low error |
-| $\alpha,\beta,\theta$ | Error fractions |
-| $h(\theta,\alpha,\beta)$ | Ternary entropy |
+| $\alpha,\beta,\gamma$ | Error fractions |
+| $h(\gamma,\alpha,\beta)$ | Ternary entropy |
 | $\chi$ | Geometric bound |
 | $E$ | Number of rails |
 | $C,G,L$ | Low-value, divisible, small errors |

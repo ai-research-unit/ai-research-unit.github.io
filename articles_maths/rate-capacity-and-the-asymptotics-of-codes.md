@@ -11,7 +11,7 @@ Throughout, $C\subseteq\{0,1\}^n$ is a binary code of size $M$ and minimum dista
 **Theorem (Hamming bound).** If $C$ has minimum distance $d=2t+1$ then the radius-$t$ balls around the codewords are disjoint, so
 
 $$
-M\sum_{i=0}^{t}\binom ni\le 2^n.
+M\sum_{\imath=0}^{t}\binom{n}{\imath}\le 2^n.
 $$
 
 **Theorem (Singleton bound).** If $|C|=q^k$ and minimum distance $d$, then puncturing $d-1$ coordinates leaves an injective projection, so $k\le n-d+1$; equivalently $M\le q^{n-d+1}$.
@@ -19,10 +19,10 @@ $$
 **Theorem (Gilbert–Varshamov bound).** There exists a binary code of minimum distance at least $d$ and size
 
 $$
-M\ge \frac{2^n}{\sum_{i=0}^{d-1}\binom ni}.
+M\ge \frac{2^n}{\sum_{\imath=0}^{d-1}\binom{n}{\imath}}.
 $$
 
-*Proof.* Choose codewords greedily; each chosen word excludes at most $\sum_{i<d}\binom ni$ words from the ball of radius $d-1$, giving the stated lower bound.
+*Proof.* Choose codewords greedily; each chosen word excludes at most $\sum_{\imath<d}\binom{n}{\imath}$ words from the ball of radius $d-1$, giving the stated lower bound.
 
 In terms of the relative distance $\delta=d/n$ and the binary entropy $H(\delta)$, the Hamming bound gives $R\le1-H(\delta/2)$ for correction radius $\delta n/2$, the Singleton bound gives $R\le1-\delta$, and the Gilbert–Varshamov bound gives $R\ge1-H(\delta)$ for some code with relative distance $\delta$. The asymptotic rate of a code family is the limit of $k_n/n$; capacity is the largest rate at which reliable transmission is possible in the information-theoretic model.
 

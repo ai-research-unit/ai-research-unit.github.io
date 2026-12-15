@@ -6,7 +6,7 @@ For a random walk on a countable group or a graph, the asymptotic entropy measur
 
 ## Entropy and the asymptotic entropy
 
-Let $\mu$ be a probability measure on a countable group $\Gamma$, and let $(S_n)$ be the random walk with increments distributed as $\mu$, so that $S_n=g_1\cdots g_n$ for i.i.d. $g_i\sim\mu$. Denote by $p_n$ the law of $S_n$.
+Let $\mu$ be a probability measure on a countable group $\Gamma$, and let $(S_n)$ be the random walk with increments distributed as $\mu$, so that $S_n=g_1\cdots g_n$ for i.i.d. $g_\imath\sim\mu$. Denote by $p_n$ the law of $S_n$.
 
 **Definition.** The **Shannon entropy** of the walk at time $n$ is $H(p_n)=-\sum_gp_n(g)\log p_n(g)$. The **asymptotic entropy** is
 

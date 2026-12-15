@@ -6,7 +6,7 @@ Tensor rank is not multiplicative: the rank of $X\otimes Y$ can be much smaller 
 
 ## Tensor powers and rank
 
-Let $F$ be a field and let $V_1,\dots,V_k$ be finite-dimensional $F$-vector spaces. A **tensor** is an element $T\in V_1\otimes\cdots\otimes V_k$, and the **rank** $R(T)$ is the least $r$ such that $T=\sum_{i=1}^r v_{1,i}\otimes\cdots\otimes v_{k,i}$. A **flattening** is the linear map obtained by grouping some factors into a bipartite tensor; its matrix rank gives a lower bound on $R(T)$.
+Let $F$ be a field and let $V_1,\dots,V_k$ be finite-dimensional $F$-vector spaces. A **tensor** is an element $T\in V_1\otimes\cdots\otimes V_k$, and the **rank** $R(T)$ is the least $r$ such that $T=\sum_{\imath=1}^r v_{1,\imath}\otimes\cdots\otimes v_{k,\imath}$. A **flattening** is the linear map obtained by grouping some factors into a bipartite tensor; its matrix rank gives a lower bound on $R(T)$.
 
 **Definition.** The **asymptotic rank** of $T$ is
 
@@ -20,14 +20,14 @@ the limit existing because $R$ is submultiplicative under tensor products. A **r
 
 ## The asymptotic spectrum
 
-**Definition.** A **spectral point** on a tensor space is a map $\varphi$ from tensors to $\mathbb R_{\ge0}$ such that:
+**Definition.** A **spectral point** on a tensor space is a map $\sigma$ from tensors to $\mathbb R_{\ge0}$ such that:
 
-1. $\varphi(0)=0$, $\varphi(1)=1$ and $\varphi$ is monotone under restriction;
-2. $\varphi(S\otimes T)=\varphi(S)\varphi(T)$;
-3. $\varphi(S\oplus T)=\varphi(S)+\varphi(T)$ for direct sums;
-4. $\varphi$ is normalised on the unit tensor.
+1. $\sigma(0)=0$, $\sigma(1)=1$ and $\sigma$ is monotone under restriction;
+2. $\sigma(S\otimes T)=\sigma(S)\sigma(T)$;
+3. $\sigma(S\oplus T)=\sigma(S)+\sigma(T)$ for direct sums;
+4. $\sigma$ is normalised on the unit tensor.
 
-Equivalently $\varphi$ is a monotone semiring homomorphism into $\mathbb R_{\ge0}$. The **asymptotic spectrum** is the set of all such spectral points; for a scale $a>0$ the **spectral functional** is $H=a\log_2\varphi$. A point is a **spectral point** of the tensor semiring, and Strassen's theorem identifies the asymptotic rank with the supremum of the spectral points.
+Equivalently $\sigma$ is a monotone semiring homomorphism into $\mathbb R_{\ge0}$. The **asymptotic spectrum** is the set of all such spectral points; for a scale $a>0$ the **spectral functional** is $H=a\log_2\sigma$. A point is a **spectral point** of the tensor semiring, and Strassen's theorem identifies the asymptotic rank with the supremum of the spectral points.
 
 **Theorem (Strassen).** For tensors in a finite tensor semiring, the asymptotic rank is the infimum over spectral points of the spectral value, and the asymptotic spectrum is a compact Hausdorff space. The proof uses the prime spectrum of the semiring and the multiplicativity of rank; the details are in the literature.
 
@@ -45,7 +45,7 @@ Tensor rank is submultiplicative and its asymptotic version is captured by spect
 |---|---|
 | $R(T)$ | Tensor rank |
 | $\underline R(T)$ | Asymptotic rank |
-| $\varphi$ | Spectral point |
+| $\sigma$ | Spectral point |
 | $a$ | Scale of a spectral functional |
 | $S\le T$ | Restriction order |
 

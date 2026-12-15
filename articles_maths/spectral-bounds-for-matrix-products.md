@@ -6,7 +6,7 @@ A matrix-product circuit computes a tensor by contracting a sequence of local ma
 
 ## Slices of a matrix-product circuit
 
-Let the memory have a product basis indexed by bits, and let $L_{\mathrm{in}}, L_{\mathrm{out}}, M_1,\dots,M_r$ be local linear maps, with $P_j(y)$ projecting a designated coordinate factor according to the output bit $y_j$. For an output string $y=(y_1,\dots,y_r)$ the **slice** of the circuit tensor is
+Let the memory have a product basis indexed by bits, and let $L_{\mathrm{in}}, L_{\mathrm{out}}, M_1,\dots,M_r$ be local linear maps, with $P_\jmath(y)$ projecting a designated coordinate factor according to the output bit $y_\jmath$. For an output string $y=(y_1,\dots,y_r)$ the **slice** of the circuit tensor is
 
 $$
 V_y=L_{\mathrm{out}}P_r(y_r)M_r\cdots P_1(y_1)M_1L_{\mathrm{in}} .
@@ -25,10 +25,10 @@ indexed by an endpoint label $h$ and output strings $x$.
 The endpoints are placed at $O=(0,0)$ and $T=(1,0)$, and the output points are placed in time order on the line
 
 $$
-y=\eta(1-x),\qquad \eta^2=\frac{s^{-50}}{N},\qquad s=J^\epsilon,
+y=\delta(1-x),\qquad \delta^2=\frac{s^{-50}}{N},\qquad s=J^\epsilon,
 $$
 
-where $N$ is the memory size in bits. Sending the whole memory through the output points has weighted wire length at most $N(1+O(\eta^2))$, while
+where $N$ is the memory size in bits. Sending the whole memory through the output points has weighted wire length at most $N(1+O(\delta^2))$, while
 
 $$
 w=P(X)\ge N-s^{-60}.
@@ -38,7 +38,7 @@ All matrix entries as independent variables therefore give a certificate with bo
 
 ## Structured reads and the gap
 
-The memory splits into two controllers $C,D$, two followers $E,F$ (lists of scalars in finite cyclic groups), and an auxiliary factor with a slot coordinate. In **phase A** the read preserves the slot and its action may depend only on $(k,E+\mu(k,C),F+\nu(k,C,D))$; in **phase B** it may depend only on $(C,E)$ and may mix slots.
+The memory splits into two controllers $C,D$, two followers $E,F$ (lists of scalars in finite cyclic groups), and an auxiliary factor with a slot coordinate. In **phase A** the read preserves the slot and its action may depend only on $(k,E+\mu(k,C),F+\tau(k,C,D))$; in **phase B** it may depend only on $(C,E)$ and may mix slots.
 
 **Lemma 17.1 (spectral bound for structured matrix products).** Suppose the circuit parameters satisfy
 
@@ -78,7 +78,7 @@ A matrix-product circuit produces slices of the form $L_{\mathrm{out}}P_r(y_r)M_
 | $X_y$ | Target slice |
 | $N$ | Memory size in bits |
 | $s=J^\epsilon$ | Scaling parameter |
-| $\eta$ | Output-line displacement |
+| $\delta$ | Output-line displacement |
 | $g=s^{-52}$ | Certified gap |
 | $C,D,E,F$ | Controllers, followers |
 | $b_A,b_B$ | Phase budgets |

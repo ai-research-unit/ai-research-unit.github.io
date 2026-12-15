@@ -6,10 +6,10 @@ Inside the compression argument of *Modular Spectral Flats and Cube-Exclusion Ac
 
 ## The probe theorem
 
-Let a modular $k$-flat exist and a modular $(k+1)$-flat not exist. Work in the box and on the $g^{-2}$ grid of Section 12, with parameters $W,n,N,t,T_0>0$ and $M$ sufficiently large. For a signed tile pair $i$ put $v_i=(x_i-M)_+$, and define the convex potential
+Let a modular $k$-flat exist and a modular $(k+1)$-flat not exist. Work in the box and on the $g^{-2}$ grid of Section 12, with parameters $W,n,N,t,T_0>0$ and $M$ sufficiently large. For a signed tile pair $\imath$ put $v_\imath=(x_\imath-M)_+$, and define the convex potential
 
 $$
-f(x)=c_0\|x\|^2+\frac{W^{-4}}{nN}\sum_{i\ \mathrm{signed}}(v_i/T_0)^2,
+f(x)=c_0\|x\|^2+\frac{W^{-4}}{nN}\sum_{\imath\ \mathrm{signed}}(v_\imath/T_0)^2,
 $$
 
 where $c_0>0$ is rational and small enough that the first term is at most $W^{-4}$ throughout the box. For fixed rational $0<s\le1$ put
@@ -48,7 +48,7 @@ The probe theorem selects probes with total padding $P$ so that, whenever the ex
 | $j(s)$ | Excess threshold |
 | $D_f(x',x)$ | Bregman divergence of $f$ |
 | $P$ | Total padding term of selected probes |
-| signed tile pair | Pair $i$ entering the definition of $v_i$ |
+| signed tile pair | Pair $\imath$ entering the definition of $v_\imath$ |
 | Theorem 12.1 | Distance changes forced by probes |
 
 ## Further Reading

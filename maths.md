@@ -4860,7 +4860,7 @@
 <!-- the trace pairing and the dual lattice; the different and the discriminant; the covering radius and the covering lemma; the number-field covering input. -->
 
 <a href="articles_maths/integrality-modulo-a-power-of-two-and-the-congruence-error.html">Integrality Modulo a Power of Two and the Congruence Error</a>
-<!-- the two-error parameters $\alpha,\beta,\theta$; the modulo-two parity condition; the determinant argument; the exact bound for integral approximations modulo two. -->
+<!-- the two-error parameters $\alpha,\beta,\gamma$; the modulo-two parity condition; the determinant argument; the exact bound for integral approximations modulo two. -->
 
 ### Operator Theory
 

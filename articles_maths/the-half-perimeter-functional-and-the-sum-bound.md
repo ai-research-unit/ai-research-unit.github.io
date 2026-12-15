@@ -15,32 +15,46 @@ $$
 and extend $H$ to placements on $I$ by multiplicativity under tensor products, additivity under direct sums on separate blocks, and invariance under adjoining or deleting a trivial factor on $I\setminus J$. On $I$ with $\Delta(I)>0$ one writes
 
 $$
-H(T)=\Delta(I)\log_2\varphi_I(T),
+H(T)=\Delta(I)\log_2\sigma_I(T),
 $$
 
-where $\varphi_I$ is a normalised spectral point with $\varphi_I(D_I(d))=d$ and $\varphi_I(X)=1$ on each nonzero simple tensor. The **half-perimeter functional** is the pointwise supremum of such $H$ over all spectral systems on a set.
+where $\sigma_I$ is a normalised spectral point with $\sigma_I(D_I(d))=d$ and $\sigma_I(X)=1$ on each nonzero simple tensor. The **half-perimeter functional** is the pointwise supremum of such $H$ over all spectral systems on a set.
 
 **Proposition (monotonicity and dilation).** If $J\subseteq I$ and $T$ is supported on $J$ with trivial factors on $I\setminus J$, then $H(T)\le H(T\otimes1_{I\setminus J})$, and for $t>0$ the dilated placement $tI$ satisfies $H(tI)=\Delta(tI)\log_2 d=t\Delta(I)\log_2 d$. The moving-one-index estimate is
 
 $$
-\bigl|H(T)-H(T')\bigr|\le\sum_i d(x_i,y_i)\log_2 q_i
+\bigl|H(T)-H(T')\bigr|\le\sum_{\imath} d(x_\imath,y_\imath)\log_2 q_\imath
 $$
 
-when the index of size $q_i$ is moved from $x_i$ to $y_i$.
+when the index of size $q_\imath$ is moved from $x_\imath$ to $y_\imath$.
+
+## Readable labels and copying
+
+A tensor on $A\cup B$ has a **readable label** on $A$ if the local spaces at each point of $A$ split into blocks indexed by $\jmath=1,\dots,q$ and the tensor has support only where block indices agree. Copying a readable label from $A$ to $A\cup B$ increases $H$ by at most
+$$
+(\Delta(A\cup B)-\Delta(A))\log_2q .
+$$
+For the blocks of a readable label, with weights $p_\jmath$ and conditional tensors $T_\jmath$,
+$$
+H(T)\ge\Delta(A)h(p)+\sum_{\jmath}p_\jmath H(T_\jmath),
+\qquad
+h(p)=-\sum_{\jmath}p_\jmath\log_2p_\jmath .
+$$
+Translations leave $H$ unchanged on a flat and dilations give homogeneity; the flat diagonal law identifies the diagonal value with the Gaussian mean width $\Delta$ (the Bryant–Tupper diversity).
 
 ## The sum bound
 
 The general sum rule of *Spectral Points and the Restriction Order* with scale $a=\Delta(I)$ gives the following geometric form. For $m$ tensors with the same output placement,
 
 $$
-H\Bigl(\sum_{j=1}^mT_j\Bigr)\le\max_jH(T_j)+\Delta(I)\log_2m .
+H\Bigl(\sum_{\jmath=1}^mT_\jmath\Bigr)\le\max_{\jmath}H(T_\jmath)+\Delta(I)\log_2m .
 $$
 
 The bound follows from additivity of the spectral point on the direct sum of the summands and monotonicity under the restriction that maps the blocks to the common output. It is the sum rule used by the trace argument.
 
 ## Summary
 
-On a finite planar point set $I$, half the perimeter of $\operatorname{conv}(I)$ normalises the functional $H(D_I(d))=\Delta(I)\log_2 d$. The functional is monotone under restriction, homogeneous under dilation, satisfies the moving-one-index estimate, and obeys the geometric sum bound $H(\sum_jT_j)\le\max_jH(T_j)+\Delta(I)\log_2m$.
+On a finite planar point set $I$, half the perimeter of $\operatorname{conv}(I)$ normalises the functional $H(D_I(d))=\Delta(I)\log_2 d$. The functional is monotone under restriction, homogeneous under dilation, satisfies the moving-one-index estimate, and obeys the geometric sum bound $H(\sum_{\jmath}T_\jmath)\le\max_{\jmath}H(T_\jmath)+\Delta(I)\log_2m$.
 
 ## Summary of Notation
 
@@ -49,8 +63,8 @@ On a finite planar point set $I$, half the perimeter of $\operatorname{conv}(I)$
 | $I$ | Finite planar point set |
 | $\Delta(I)$ | Half-perimeter of $\operatorname{conv}(I)$ |
 | $D_I(d)$ | Shared index on $I$ |
-| $\varphi_I$ | Normalised spectral point |
-| $H$ | Half-perimeter functional $\Delta(I)\log_2\varphi_I$ |
+| $\sigma_I$ | Normalised spectral point |
+| $H$ | Half-perimeter functional $\Delta(I)\log_2\sigma_I$ |
 
 ## Further Reading
 

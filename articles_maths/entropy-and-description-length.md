@@ -11,10 +11,10 @@ The entropy of a distribution is the average length of the shortest description 
 **Theorem (Kraft inequality).** A set of lengths $\ell_1,\dots,\ell_m$ can be the lengths of a binary prefix code iff
 
 $$
-\sum_{i=1}^m2^{-\ell_i}\le1.
+\sum_{\imath=1}^m2^{-\ell_\imath}\le1.
 $$
 
-*Proof.* The intervals of length $2^{-\ell_i}$ in $[0,1)$ assigned by the binary expansion of the codewords are disjoint, giving the inequality; conversely, given the inequality, choose the intervals greedily and read off the binary words.
+*Proof.* The intervals of length $2^{-\ell_\imath}$ in $[0,1)$ assigned by the binary expansion of the codewords are disjoint, giving the inequality; conversely, given the inequality, choose the intervals greedily and read off the binary words.
 
 **Theorem (source coding).** For a source $p$ the minimal expected code length over prefix codes satisfies
 
@@ -28,19 +28,19 @@ Thus ordinary entropy is the expected description length up to one bit; a block 
 
 ## Minimum description length
 
-**Definition.** A **model class** $\mathcal M$ is a set of probability distributions $p_\theta$, each with a description length $\ell(\theta)$ of the parameter (the model code). For data $x^n$, the **two-part code** length is
+**Definition.** A **model class** $\mathcal M$ is a set of probability distributions $p_\tau$, each with a description length $\ell(\tau)$ of the parameter (the model code). For data $x^n$, the **two-part code** length is
 
 $$
-L(x^n,\theta)=\ell(\theta)+\log_2\frac1{p_\theta(x^n)}.
+L(x^n,\tau)=\ell(\tau)+\log_2\frac1{p_\tau(x^n)}.
 $$
 
-The **MDL principle** chooses the pair minimising $L(x^n,\theta)$; the normalised maximum likelihood (NML) distribution is
+The **MDL principle** chooses the pair minimising $L(x^n,\tau)$; the normalised maximum likelihood (NML) distribution is
 
 $$
-p_{\mathrm{NML}}(x^n)=\frac{p_{\hat\theta(x^n)}(x^n)}{\sum_{y^n}p_{\hat\theta(y^n)}(y^n)},
+p_{\mathrm{nml}}(x^n)=\frac{p_{\hat\tau(x^n)}(x^n)}{\sum_{y^n}p_{\hat\tau(y^n)}(y^n)},
 $$
 
-and the denominator $S=\sum_{y^n}p_{\hat\theta(y^n)}(y^n)$ is the **Shtarkov sum**; the minimax redundancy is $\log_2 S$. The **stochastic complexity** of the data relative to $\mathcal M$ is the shortest description length using $\mathcal M$.
+and the denominator $S=\sum_{y^n}p_{\hat\tau(y^n)}(y^n)$ is the **Shtarkov sum**; the minimax redundancy is $\log_2 S$. The **stochastic complexity** of the data relative to $\mathcal M$ is the shortest description length using $\mathcal M$.
 
 **Theorem (MDL redundancy).** For a regular parametric model of dimension $k$, the redundancy of the NML code relative to the true distribution is $\frac k2\log_2\frac n{2\pi}+O(1)$; the two-part code with a sharp prior has the same asymptotic redundancy. This connects description length with the BIC criterion and with the volume of the model.
 
@@ -69,8 +69,8 @@ Prefix codes obey the Kraft inequality; the optimal expected length of a prefix 
 | Symbol | Meaning |
 |---|---|
 | $c(x)$ | Codeword, length $\ell(x)$ |
-| Kraft | $\sum_i2^{-\ell_i}\le1$ |
-| $L(x^n,\theta)$ | Two-part description length |
+| Kraft | $\sum_{\imath}2^{-\ell_\imath}\le1$ |
+| $L(x^n,\tau)$ | Two-part description length |
 | NML | Normalised maximum likelihood |
 | $R_n$ | Minimax redundancy |
 | $K_U(x)$ | Kolmogorov complexity |

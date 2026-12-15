@@ -27,20 +27,20 @@ Thus the submodular inequality fails. The submodular function naturally attached
 **Theorem (Gaussian mean width).** For a finite set $I\subset\mathbb R^2$ and a standard Gaussian vector $g\in N(0,I_2)$,
 
 $$
-\Delta(I)=\sqrt{2\pi}\,\mathbb E_g\max_{x\in I} g\cdot x.
+\Delta(I)=\sqrt{2/\pi}\,\mathbb E_g\max_{x\in I} g\cdot x.
 $$
 
 For two points this is the Euclidean distance, because the projection of the difference is Gaussian with standard deviation $\|x-y\|$; for three points the range of three projected values is half the sum of the pairwise absolute differences, whose expectation is half the perimeter.
 
-**Interpretation as a cut average.** For a direction $g$ and threshold $t$, the hyperplane $\{x:g\cdot x=t\}$ cuts $I$ into two parts; the rank of the associated flattening of a shared index is the number of shared labels crossing the cut. Integrating the base-two logarithm of this rank over $t$ and averaging over $g$ gives exactly $\Delta(I)$ per shared index. Thus $\Delta$ is the Gaussian average of the cut ranks. The average is not itself multiplicative, which is why the spectral-functionals framework is needed.
+**Interpretation as a cut average.** For a direction $g$ and threshold $t$, the hyperplane $\{x:g\cdot x=t\}$ cuts $I$ into two parts; the rank of the associated flattening of a shared index is the number of shared labels crossing the cut. Integrating the base-two logarithm of this rank over $t$ and averaging over $g$ gives exactly $\Delta(I)$ per shared index. Thus $\Delta$ is the Gaussian average of the cut ranks. The average is not itself multiplicative, which is why the spectral-functionals framework is needed. Two further instances of the cut identity are the Gaussian cut formula for abelian code tensors and the spectral values of scored exterior powers.
 
 ## Monotonicity and direct sums
 
 **Proposition (restriction and products).** If $J\subseteq I$ then $\Delta(J)\le\Delta(I)$. The half-perimeter is not additive over disjoint convex hulls: for two collinear unit segments with a gap $L>0$ between their nearest endpoints, the sum of the half-perimeters is $2$ while the half-perimeter of the convex hull of their union is $L+2$. Additivity holds instead at the level of the weighted cost of a product of shared indices:
 $$
-w\Bigl(\bigotimes_\nu D_{I_\nu}(d_\nu)\Bigr)=\sum_\nu\Delta(I_\nu)\log_2 d_\nu .
+w\Bigl(\bigotimes_\kappa D_{I_\kappa}(d_\kappa)\Bigr)=\sum_\kappa\Delta(I_\kappa)\log_2 d_\kappa .
 $$
-This is the definition of $w$ for a product of shared indices; it is not the assertion $\Delta(\bigcup_\nu I_\nu)=\sum_\nu\Delta(I_\nu)$.
+This is the definition of $w$ for a product of shared indices; it is not the assertion $\Delta(\bigcup_\kappa I_\kappa)=\sum_\kappa\Delta(I_\kappa)$.
 
 **Remark (cut capacity).** For a fixed finite graph, the cut capacity $c(S)=\sum_{e\in\partial S}w_e$ is a submodular function of $S$, and the greedy and polymatroid theorems of Edmonds apply to it. On a geometric placement the cut capacity is the quantity integrated over thresholds in the cut formula below; the half-perimeter is its Gaussian average over directions.
 
@@ -48,7 +48,7 @@ This is the definition of $w$ for a product of shared indices; it is not the ass
 
 ## Summary
 
-The half-perimeter $\Delta(I)$ is monotone, translation invariant and homogeneous of degree one; it is a diversity, not a submodular polymatroid rank function, and equals the Gaussian mean width $\sqrt{2\pi}\,\mathbb E\max_{x\in I}g\cdot x$. It is the Gaussian average of cut ranks. The cost is additive for products of shared indices through $w(\bigotimes_\nu D_{I_\nu}(d_\nu))=\sum_\nu\Delta(I_\nu)\log_2d_\nu$, not through additivity of $\Delta$ on unions of convex hulls.
+The half-perimeter $\Delta(I)$ is monotone, translation invariant and homogeneous of degree one; it is a diversity, not a submodular polymatroid rank function, and equals the Gaussian mean width $\sqrt{2/\pi}\,\mathbb E\max_{x\in I}g\cdot x$. It is the Gaussian average of cut ranks. The cost is additive for products of shared indices through $w(\bigotimes_\kappa D_{I_\kappa}(d_\kappa))=\sum_\kappa\Delta(I_\kappa)\log_2d_\kappa$, not through additivity of $\Delta$ on unions of convex hulls.
 
 ## Summary of Notation
 

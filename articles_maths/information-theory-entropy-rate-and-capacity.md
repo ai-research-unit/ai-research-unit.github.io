@@ -75,18 +75,18 @@ where $X\sim p$ and $Y$ is the output through $W$. A rate $R$ is **achievable** 
 
 ## The ternary entropy function
 
-For the three-way error split used in the tensor-capacity articles, let $(\theta,\alpha,\beta)$ be a probability vector with $\theta+\alpha+\beta=1$ and $\theta,\alpha,\beta\ge0$. Define
+For the three-way error split used in the tensor-capacity articles, let $(\gamma,\alpha,\beta)$ be a probability vector with $\gamma+\alpha+\beta=1$ and $\gamma,\alpha,\beta\ge0$. Define
 
 $$
-h(\theta,\alpha,\beta)
-=-\theta\log_2\theta-\alpha\log_2\alpha-\beta\log_2\beta ,
+h(\gamma,\alpha,\beta)
+=-\gamma\log_2\gamma-\alpha\log_2\alpha-\beta\log_2\beta ,
 $$
 
-the Shannon entropy of the three-way split. When one coordinate is zero it reduces to a binary entropy; the maximum is $\log_2 3$ at $\theta=\alpha=\beta=1/3$. The counting exponent in *The Method of Types and the Counting of Errors* is this function.
+the Shannon entropy of the three-way split. When one coordinate is zero it reduces to a binary entropy; the maximum is $\log_2 3$ at $\gamma=\alpha=\beta=1/3$. The counting exponent in *The Method of Types and the Counting of Errors* is this function.
 
 ## Summary
 
-Shannon entropy $H(X)=-\sum p\log_2p$ measures the bits of a finite random variable. Joint and conditional entropy, relative entropy and mutual information satisfy the chain rule, nonnegativity and the data-processing inequality. Typical sequences have probability $2^{-n(H(p)\pm\epsilon)}$ and there are at most $2^{n(H(p)+\epsilon)}$ of them, which gives the source-coding rate $H(p)$. Channel capacity is $\max_p I(X;Y)$ and is the threshold for reliable communication. The ternary entropy $h(\theta,\alpha,\beta)$ is the three-way specialisation used by the method of types.
+Shannon entropy $H(X)=-\sum p\log_2p$ measures the bits of a finite random variable. Joint and conditional entropy, relative entropy and mutual information satisfy the chain rule, nonnegativity and the data-processing inequality. Typical sequences have probability $2^{-n(H(p)\pm\epsilon)}$ and there are at most $2^{n(H(p)+\epsilon)}$ of them, which gives the source-coding rate $H(p)$. Channel capacity is $\max_p I(X;Y)$ and is the threshold for reliable communication. The ternary entropy $h(\gamma,\alpha,\beta)$ is the three-way specialisation used by the method of types.
 
 ## Summary of Notation
 
@@ -100,7 +100,7 @@ Shannon entropy $H(X)=-\sum p\log_2p$ measures the bits of a finite random varia
 | $T_\epsilon^{(n)}$ | Typical set |
 | $C$ | Channel capacity |
 | $R(D)$ | Rate–distortion function |
-| $h(\theta,\alpha,\beta)$ | Ternary entropy |
+| $h(\gamma,\alpha,\beta)$ | Ternary entropy |
 
 ## Further Reading
 

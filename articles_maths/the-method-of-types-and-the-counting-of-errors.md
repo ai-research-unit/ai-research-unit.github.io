@@ -2,11 +2,11 @@
 
 ## Introduction
 
-The method of types replaces a sum over exponentially many sequences by a sum over polynomially many empirical distributions. A type class has size exponentially close to $2^{nH(p)}$, and the probability of a sequence depends only on its type; this gives sharp finite-$n$ counts and the large-deviation exponents of the method of types. This article derives the counting statements, including the three-way error count whose exponent is $h(\theta,\alpha,\beta)$ defined in *Information Theory: Entropy, Rate and Capacity*.
+The method of types replaces a sum over exponentially many sequences by a sum over polynomially many empirical distributions. A type class has size exponentially close to $2^{nH(p)}$, and the probability of a sequence depends only on its type; this gives sharp finite-$n$ counts and the large-deviation exponents of the method of types. This article derives the counting statements, including the three-way error count whose exponent is $h(\gamma,\alpha,\beta)$ defined in *Information Theory: Entropy, Rate and Capacity*.
 
 ## Types and type classes
 
-**Definition.** Let $\mathcal X$ be finite and let $x^n=(x_1,\dots,x_n)\in\mathcal X^n$. Its **type** is the empirical probability vector $P_{x^n}(a)=\frac1n\#\{i:x_i=a\}$. The **type class** $T(P)$ is the set of all $x^n$ with type $P$. A type $P$ is **$n$-rational** if $nP(a)\in\mathbb Z$ for every $a$.
+**Definition.** Let $\mathcal X$ be finite and let $x^n=(x_1,\dots,x_n)\in\mathcal X^n$. Its **type** is the empirical probability vector $P_{x^n}(a)=\frac1n\#\{\imath:x_\imath=a\}$. The **type class** $T(P)$ is the set of all $x^n$ with type $P$. A type $P$ is **$n$-rational** if $nP(a)\in\mathbb Z$ for every $a$.
 
 **Proposition (size of a type class).** If $P$ is $n$-rational then
 
@@ -27,30 +27,30 @@ This is the finite-$n$ form of Sanov's theorem; the number of types is polynomia
 
 ## Counting several error classes
 
-Suppose an experiment produces $n$ independent coordinates, each in one of three classes: good ($\theta n$), first error ($\alpha n$), second error ($\beta n$), with $\theta+\alpha+\beta=1$. The number of sequences with these counts is the multinomial coefficient
+Suppose an experiment produces $n$ independent coordinates, each in one of three classes: good ($\gamma n$), first error ($\alpha n$), second error ($\beta n$), with $\gamma+\alpha+\beta=1$. The number of sequences with these counts is the multinomial coefficient
 
 $$
-N_n(\theta,\alpha,\beta)=\binom{n}{\theta n,\alpha n,\beta n}
-=\frac{n!}{(\theta n)!(\alpha n)!(\beta n)!}.
+N_n(\gamma,\alpha,\beta)=\binom{n}{\gamma n,\alpha n,\beta n}
+=\frac{n!}{(\gamma n)!(\alpha n)!(\beta n)!}.
 $$
 
 Stirling's formula gives
 
 $$
-N_n(\theta,\alpha,\beta)=2^{n h(\theta,\alpha,\beta)+o(n)},
+N_n(\gamma,\alpha,\beta)=2^{n h(\gamma,\alpha,\beta)+o(n)},
 \qquad
-h(\theta,\alpha,\beta)=-\theta\log_2\theta-\alpha\log_2\alpha-\beta\log_2\beta .
+h(\gamma,\alpha,\beta)=-\gamma\log_2\gamma-\alpha\log_2\alpha-\beta\log_2\beta .
 $$
 
 If the three classes have individual multiplicities $a,b,c$ (for example a fixed finite alphabet of error patterns), the count is
 
 $$
-N_n=\sum_{\theta+\alpha+\beta=1}\binom{n}{\theta n,\alpha n,\beta n}a^{\theta n}b^{\alpha n}c^{\beta n},
+N_n=\sum_{\gamma+\alpha+\beta=1}\binom{n}{\gamma n,\alpha n,\beta n}a^{\gamma n}b^{\alpha n}c^{\beta n},
 $$
 
-and the exponential rate is the maximum over the simplex of $h(\theta,\alpha,\beta)+\theta\log_2a+\alpha\log_2b+\beta\log_2c$. The maximum is attained at the corresponding Gibbs distribution. This is the exact finite-$n$ counting input.
+and the exponential rate is the maximum over the simplex of $h(\gamma,\alpha,\beta)+\gamma\log_2a+\alpha\log_2b+\beta\log_2c$. The maximum is attained at the corresponding Gibbs distribution. This is the exact finite-$n$ counting input.
 
-**Proposition (finite-$n$ error count).** For fixed integers $a,b,c$ and $n$, the number of words with the prescribed numbers of symbols from the three classes is exactly the multinomial sum above; for the special case $a=b=c=1$ the sum over all three-way counts is $3^n$, because it is the value at $x=y=z=1$ of $(x+y+z)^n$. More generally the number with counts $(\theta n,\alpha n,\beta n)$ is the coefficient of $x^{\theta n}y^{\alpha n}z^{\beta n}$ in $(x+y+z)^n$. The exact count has no asymptotic error; the exponential form $2^{nh+o(n)}$ is obtained by Stirling.
+**Proposition (finite-$n$ error count).** For fixed integers $a,b,c$ and $n$, the number of words with the prescribed numbers of symbols from the three classes is exactly the multinomial sum above; for the special case $a=b=c=1$ the sum over all three-way counts is $3^n$, because it is the value at $x=y=z=1$ of $(x+y+z)^n$. More generally the number with counts $(\gamma n,\alpha n,\beta n)$ is the coefficient of $x^{\gamma n}y^{\alpha n}z^{\beta n}$ in $(x+y+z)^n$. The exact count has no asymptotic error; the exponential form $2^{nh+o(n)}$ is obtained by Stirling.
 
 **Corollary (method-of-types bound).** If $A\subseteq\mathcal X^n$ is a set of sequences whose types lie in a set $\mathcal P$ of $n$-rational distributions, then
 
@@ -62,7 +62,7 @@ This is the standard method-of-types bound: the polynomial factor is negligible 
 
 ## Summary
 
-A type class of empirical distribution $P$ has size $2^{nH(P)}$ up to a polynomial factor, and under a source $Q$ its probability is $2^{-nD(P\|Q)}$ up to a polynomial factor. Summing over types costs only polynomially many terms. For a three-way split, the count is the multinomial coefficient with exponential rate $h(\theta,\alpha,\beta)$; the exact finite-$n$ count is the multinomial sum.
+A type class of empirical distribution $P$ has size $2^{nH(P)}$ up to a polynomial factor, and under a source $Q$ its probability is $2^{-nD(P\|Q)}$ up to a polynomial factor. Summing over types costs only polynomially many terms. For a three-way split, the count is the multinomial coefficient with exponential rate $h(\gamma,\alpha,\beta)$; the exact finite-$n$ count is the multinomial sum.
 
 ## Summary of Notation
 
@@ -72,8 +72,8 @@ A type class of empirical distribution $P$ has size $2^{nH(P)}$ up to a polynomi
 | $T(P)$ | Type class |
 | $H(P)$ | Shannon entropy of the type |
 | $D(P\|Q)$ | Relative entropy |
-| $N_n(\theta,\alpha,\beta)$ | Multinomial count |
-| $h(\theta,\alpha,\beta)$ | Ternary entropy exponent |
+| $N_n(\gamma,\alpha,\beta)$ | Multinomial count |
+| $h(\gamma,\alpha,\beta)$ | Ternary entropy exponent |
 
 ## Further Reading
 

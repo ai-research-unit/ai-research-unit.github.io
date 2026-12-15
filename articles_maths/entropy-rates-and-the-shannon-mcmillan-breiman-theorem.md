@@ -10,7 +10,7 @@ Throughout, $(X,\mathcal{B},\mu,T)$ is an invertible measure-preserving system, 
 
 ### Kolmogorov–Sinai Entropy
 
-**Definition.** Let $\zeta = \{A_1,\dots,A_k\}$ be a finite partition of $X$. Its **entropy** is $H(\zeta) = -\sum_i\mu(A_i)\log\mu(A_i)$, and the entropy of $T$ with respect to $\zeta$ is
+**Definition.** Let $\zeta = \{A_1,\dots,A_k\}$ be a finite partition of $X$. Its **entropy** is $H(\zeta) = -\sum_{\imath}\mu(A_\imath)\log\mu(A_\imath)$, and the entropy of $T$ with respect to $\zeta$ is
 
 $$
 h_\mu(T,\zeta) = \lim_{n\to\infty}\frac{1}{n}H\!\left(\bigvee_{k=0}^{n-1}T^{-k}\zeta\right),
@@ -20,7 +20,7 @@ the limit existing because the sequence is subadditive. The **Kolmogorov–Sinai
 
 **Theorem (Kolmogorov–Sinai).** If $\zeta$ is a **generator** — that is, the partitions $T^{-k}\zeta$, $k \geq 0$, generate the $\sigma$-algebra $\mathcal{B}$ up to null sets — then $h_\mu(T) = h_\mu(T,\zeta)$.
 
-The entropy is an isomorphism invariant: conjugate systems have the same entropy, so the entropy separates systems that are not isomorphic, and it is the principal computable invariant of ergodic theory. The Kolmogorov–Sinai theorem reduces its computation to a single partition for the standard examples: the binary partition generates the doubling map and gives $\log 2$; the digit partition generates the Bernoulli shift and gives $H(p)$; the continued fraction partition together with the Gauss measure gives $\pi^2/(6\log2)$; and a toral automorphism has entropy $\log|\lambda|$ by the Adler–Weiss computation.
+The entropy is an isomorphism invariant: conjugate systems have the same entropy, so the entropy separates systems that are not isomorphic, and it is the principal computable invariant of ergodic theory. The Kolmogorov–Sinai theorem reduces its computation to a single partition for the standard examples: the binary partition generates the doubling map and gives $\log 2$; the digit partition generates the Bernoulli shift and gives $H(p)$; the continued fraction partition together with the Gauss measure gives $\pi^2/(6\log2)$; and a toral automorphism has entropy $\log|\eta|$ by the Adler–Weiss computation.
 
 ### The Shannon–McMillan–Breiman Theorem
 
@@ -45,18 +45,18 @@ The theorem is the classification of the Bernoulli shifts, and it is the deepest
 **Theorem (Ruelle's inequality and Pesin's formula).** Let $T$ be a $C^{1+\alpha}$ diffeomorphism of a compact smooth manifold preserving an ergodic measure $\mu$. Then Ruelle's inequality holds:
 
 $$
-h_\mu(T) \leq \int \sum_{\lambda_i(x) > 0}\lambda_i(x)\,d\mu(x),
+h_\mu(T) \leq \int \sum_{\eta_\imath(x) > 0}\eta_\imath(x)\,d\mu(x),
 $$
 
-where the $\lambda_i(x)$ are the Lyapunov exponents of $T$ at $x$ and the sum is over the positive ones; and if in addition $\mu$ has no zero Lyapunov exponents, then the **Pesin entropy formula**
+where the $\eta_\imath(x)$ are the Lyapunov exponents of $T$ at $x$ and the sum is over the positive ones; and if in addition $\mu$ has no zero Lyapunov exponents, then the **Pesin entropy formula**
 
 $$
-\boxed{\;h_\mu(T) = \int \sum_{\lambda_i(x) > 0}\lambda_i(x)\,d\mu(x)\;}
+\boxed{\;h_\mu(T) = \int \sum_{\eta_\imath(x) > 0}\eta_\imath(x)\,d\mu(x)\;}
 $$
 
 holds.
 
-Pesin's formula is the smooth ergodic theorem: the entropy, which is a measure-theoretic invariant, equals the total exponential expansion of the tangent map. It is the reason the entropy of a toral automorphism is $\log|\lambda|$ — the single Lyapunov exponent of the hyperbolic matrix — and it is the point of contact of ergodic theory with the hyperbolic dynamics of *Homogeneous Dynamics* and the geodesic flows of *Ergodic Theory of Group Actions*. The theorem is stated here as standard mathematics for the use of the entropy theory, with the citation to Pesin in the Further Reading; the general theory of Lyapunov exponents and the Oseledets theorem are not developed here.
+Pesin's formula is the smooth ergodic theorem: the entropy, which is a measure-theoretic invariant, equals the total exponential expansion of the tangent map. It is the reason the entropy of a toral automorphism is $\log|\eta|$ — the single Lyapunov exponent of the hyperbolic matrix — and it is the point of contact of ergodic theory with the hyperbolic dynamics of *Homogeneous Dynamics* and the geodesic flows of *Ergodic Theory of Group Actions*. The theorem is stated here as standard mathematics for the use of the entropy theory, with the citation to Pesin in the Further Reading; the general theory of Lyapunov exponents and the Oseledets theorem are not developed here.
 
 
 ## Summary
@@ -74,7 +74,7 @@ The Kolmogorov–Sinai entropy is the supremum over finite partitions of the asy
 | $\zeta^{(n)}$ | Join $\bigvee_{k=0}^{n-1}T^{-k}\zeta$ |
 | generator | Partition whose translates generate $\mathcal B$ up to null sets |
 | SMB | Shannon–McMillan–Breiman theorem |
-| Pesin | $h_\mu(T)=\int\sum_{\lambda_i>0}\lambda_i\,d\mu$ |
+| Pesin | $h_\mu(T)=\int\sum_{\eta_\imath>0}\eta_\imath\,d\mu$ |
 
 ## Further Reading
 

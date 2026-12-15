@@ -6,9 +6,9 @@ Large deviations studies the exponential probability of a rare event. For a sequ
 
 ## The Cramér and Gärtner–Ellis theorems
 
-Let $X_1,X_2,\dots$ be i.i.d. real random variables with law $\mu$ and log-moment generating function $\Lambda(\theta)=\log\mathbb E[e^{\theta X_1}]$.
+Let $X_1,X_2,\dots$ be i.i.d. real random variables with law $\mu$ and log-moment generating function $\Lambda(\tau)=\log\mathbb E[e^{\tau X_1}]$.
 
-**Theorem (Cramér).** If $\Lambda(\theta)<\infty$ in a neighbourhood of $0$ and $S_n=X_1+\dots+X_n$, then for every closed set $F$ and open set $G$,
+**Theorem (Cramér).** If $\Lambda(\tau)<\infty$ in a neighbourhood of $0$ and $S_n=X_1+\dots+X_n$, then for every closed set $F$ and open set $G$,
 
 $$
 \limsup_{n\to\infty}\frac1n\log\mathbb P(S_n/n\in F)\le-\inf_{x\in F}I(x),
@@ -19,22 +19,22 @@ $$
 where
 
 $$
-I(x)=\sup_{\theta\in\mathbb R}(\theta x-\Lambda(\theta)).
+I(x)=\sup_{\tau\in\mathbb R}(\tau x-\Lambda(\tau)).
 $$
 
-*Proof (sketch).* The upper bound is Chernoff's inequality: for $\theta$ chosen at the minimising point, $\mathbb P(S_n/n\ge x)\le\exp(-n(\theta x-\Lambda(\theta)))$; the lower bound changes measure to the exponentially tilted law $\mu_\theta$ and uses the law of large numbers under $\mu_\theta$. The function $I$ is convex, lower semicontinuous, nonnegative, and vanishes at the mean.
+*Proof (sketch).* The upper bound is Chernoff's inequality: for $\tau$ chosen at the minimising point, $\mathbb P(S_n/n\ge x)\le\exp(-n(\tau x-\Lambda(\tau)))$; the lower bound changes measure to the exponentially tilted law $\mu_\tau$ and uses the law of large numbers under $\mu_\tau$. The function $I$ is convex, lower semicontinuous, nonnegative, and vanishes at the mean.
 
-**Theorem (Gärtner–Ellis).** Suppose the limit $\Lambda(\theta)=\lim_{n\to\infty}\frac1n\log\mathbb E[e^{n\theta Y_n}]$ exists as an extended-real convex function, $0$ belongs to the interior of its effective domain, and $\Lambda$ is differentiable on that interior and steep (equivalently essentially smooth in the standard formulation). Then $Y_n$ satisfies the large-deviation principle with rate function
+**Theorem (Gärtner–Ellis).** Suppose the limit $\Lambda(\tau)=\lim_{n\to\infty}\frac1n\log\mathbb E[e^{n\tau Y_n}]$ exists as an extended-real convex function, $0$ belongs to the interior of its effective domain, and $\Lambda$ is differentiable on that interior and steep (equivalently essentially smooth in the standard formulation). Then $Y_n$ satisfies the large-deviation principle with rate function
 
 $$
-I(y)=\sup_\theta(\theta y-\Lambda(\theta)).
+I(y)=\sup_\tau(\tau y-\Lambda(\tau)).
 $$
 
-The same statement holds for vector-valued random variables with $\theta\in\mathbb R^d$ and the Legendre–Fenchel transform.
+The same statement holds for vector-valued random variables with $\tau\in\mathbb R^d$ and the Legendre–Fenchel transform.
 
 ## Sanov's theorem and entropy as a rate
 
-**Theorem (Sanov).** Let $X_i$ be i.i.d. with law $Q$ on a finite alphabet, and let $L_n=\frac1n\sum_{i=1}^n\delta_{X_i}$ be the empirical measure. Then $L_n$ satisfies the large-deviation principle on the simplex of probability vectors with rate function
+**Theorem (Sanov).** Let $X_\imath$ be i.i.d. with law $Q$ on a finite alphabet, and let $L_n=\frac1n\sum_{\imath=1}^n\delta_{X_\imath}$ be the empirical measure. Then $L_n$ satisfies the large-deviation principle on the simplex of probability vectors with rate function
 
 $$
 I(P)=D(P\|Q)=\sum_a P(a)\log\frac{P(a)}{Q(a)}.
@@ -54,7 +54,7 @@ Cramér's theorem and the Gärtner–Ellis theorem identify the exponential rate
 
 | Symbol | Meaning |
 |---|---|
-| $\Lambda(\theta)$ | Log-moment generating function |
+| $\Lambda(\tau)$ | Log-moment generating function |
 | $I(x)$ | Rate function |
 | $D(P\|Q)$ | Relative entropy |
 | $L_n$ | Empirical measure |

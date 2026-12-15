@@ -14,7 +14,7 @@ $$
 \mathcal O_K^\vee=\{x\in K:\operatorname{Tr}(x\mathcal O_K)\subseteq\mathbb Z\}=\mathcal D_K^{-1}.
 $$
 
-The **discriminant** is $d_K=N(\mathcal D_K)$, the discriminant of the ring of integers; it equals $\det(\operatorname{Tr}(b_ib_j))$ for an integral basis $b_1,\dots,b_r$.
+The **discriminant** is $d_K=N(\mathcal D_K)$, the discriminant of the ring of integers; it equals $\det(\operatorname{Tr}(b_\imath b_\jmath))$ for an integral basis $b_1,\dots,b_r$.
 
 **Proposition (trace pairing and dual lattice).** For fractional ideals $I,J$, the dual of $I$ is $\mathcal D_K^{-1}I^{-1}$, and $\operatorname{Tr}$ induces a perfect pairing between $I$ and $J$ when $IJ=\mathcal D_K^{-1}$. In particular $\mathcal O_K$ is self-dual up to the different.
 
