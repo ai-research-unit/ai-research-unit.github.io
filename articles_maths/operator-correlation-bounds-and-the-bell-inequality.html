@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Operator Correlation Bounds and the Bell Inequality — Biquaternion Universe</title>
+  <meta name="description" content="This article is an exercise in operator algebra. Let be complex Hilbert spaces (finite-dimensional or not), let and be the algebras of bounded operators…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="operator-correlation-bounds-and-the-bell-inequality"><strong>Operator Correlation Bounds and the Bell Inequality</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>This article is an exercise in operator algebra. Let $H_A,H_B$ be complex Hilbert spaces (finite-dimensional or not), let $B(H_A)$ and $B(H_B)$ be the algebras of bounded operators, and let $\omega$ be a state on the algebra of operators on $H_A\otimes H_B$: a linear functional with $\omega(I)=1$ and $\omega(X^*X)\ge0$ for every $X$. For self-adjoint operators $A\in B(H_A)$ and $B\in B(H_B)$, the number $\omega(A\otimes B)$ is the <strong>correlation</strong> of $A$ and $B$ in the state $\omega$.</p>
+<p>The CHSH expression is the linear combination</p>
+<p>$$
+S=A_0\otimes(B_0+B_1)+A_1\otimes(B_0-B_1),
+$$</p>
+<p>with two self-adjoint operators on each factor. Two bounds are proved: the <strong>commutative bound</strong> $2$, for a correlation functional that factorises through a probability space (equivalently a state on a commutative algebra), and the <strong>operator bound</strong> $2\sqrt2$, for arbitrary self-adjoint unitaries on $H_A$ and $H_B$. The second bound uses only the Hilbert-space involution and the norm identity $\|X^*X\|=\|X\|^2$; it holds in every dimension, finite or infinite. The article then records the operator-algebraic form of the continuous-variable case: bounded functions of canonical position and momentum operators on $L^2(\mathbb R)$, which are unbounded but whose bounded functions satisfy the same hypotheses. No physical interpretation, no model of an experiment and no hidden-variable theory is assumed; the commutative bound is simply the bound for states on a commutative algebra.</p>
+<h2 id="the-chsh-expression-and-the-commutative-bound">The CHSH Expression and the Commutative Bound</h2>
+<p><strong>Definition.</strong> Let $H_A,H_B$ be complex Hilbert spaces and let $A_0,A_1\in B(H_A)$ and $B_0,B_1\in B(H_B)$ be self-adjoint contractions, $\|A_i\|\le1$, $\|B_j\|\le1$. The <strong>CHSH operator</strong> is</p>
+<p>$$
+S=A_0\otimes(B_0+B_1)+A_1\otimes(B_0-B_1)\in B(H_A\otimes H_B),
+$$</p>
+<p>and for a state $\omega$ on $B(H_A\otimes H_B)$ the <strong>CHSH value</strong> is $\omega(S)$.</p>
+<p><strong>Theorem (commutative bound).</strong> Suppose the four operators are elements of a commutative unital $C^*$-algebra and let $\omega$ be a state on it. Then</p>
+<p>$$
+\lvert\omega\bigl(A_0(B_0+B_1)+A_1(B_0-B_1)\bigr)\rvert\le2.
+$$</p>
+<p><em>Proof.</em> A state on a commutative unital $C^*$-algebra is integration against a probability measure on its character space (the Gelfand representation), so it is enough to prove the pointwise inequality</p>
+<p>$$
+\lvert a_0(b_0+b_1)+a_1(b_0-b_1)\rvert\le2
+$$</p>
+<p>for real numbers $a_0,a_1,b_0,b_1\in[-1,1]$. For fixed $b_0,b_1$,</p>
+<p>$$
+\lvert a_0(b_0+b_1)+a_1(b_0-b_1)\rvert
+\le\lvert b_0+b_1\rvert+\lvert b_0-b_1\rvert
+=2\max\{\lvert b_0\rvert,\lvert b_1\rvert\}\le2,
+$$</p>
+<p>using the identity $\lvert x+y\rvert+\lvert x-y\rvert=2\max\{\lvert x\rvert,\lvert y\rvert\}$. Integration preserves the inequality. $\square$</p>
+<p>The commutative bound is attained: take $a_0=b_0=1$ and $a_1=b_1=1$, when the expression equals $a_0(b_0+b_1)+a_1(b_0-b_1)=2+0=2$. In the noncommutative setting the bound is not the same, as the next theorem shows.</p>
+<h2 id="the-operator-bound">The Operator Bound</h2>
+<p><strong>Theorem (operator bound, Tsirelson).</strong> Let $A_0,A_1\in B(H_A)$ and $B_0,B_1\in B(H_B)$ be self-adjoint unitaries,</p>
+<p>$$
+A_i^*=A_i,\quad A_i^2=I_{H_A},\qquad B_j^*=B_j,\quad B_j^2=I_{H_B}.
+$$</p>
+<p>Then the CHSH operator satisfies</p>
+<p>$$
+\|S\|\le2\sqrt2,
+$$</p>
+<p>where $\|S\|$ is the operator norm on $B(H_A\otimes H_B)$. Consequently $\lvert\omega(S)\rvert\le2\sqrt2$ for every state $\omega$.</p>
+<p><em>Proof.</em> Put $C=B_0+B_1$ and $D=B_0-B_1$. Since $B_0B_1+B_1B_0$ cancels in the squares and $B_j^2=I$,</p>
+<p>$$
+C^2+D^2=2(B_0^2+B_1^2)=4I_{H_B},
+$$</p>
+<p>and</p>
+<p>$$
+CD=B_1B_0-B_0B_1=-[B_0,B_1],\qquad DC=[B_0,B_1].
+$$</p>
+<p>Using $A_i^2=I_{H_A}$ and $A_i=A_i^*$,</p>
+<p>$$
+S^2=I_{H_A}\otimes(C^2+D^2)-[A_0,A_1]\otimes[B_0,B_1]
+=4I_{H_A}\otimes I_{H_B}-[A_0,A_1]\otimes[B_0,B_1].
+$$</p>
+<p>The commutator of two self-adjoint contractions has norm at most $2$: $\|[A_0,A_1]\|\le\|A_0A_1\|+\|A_1A_0\|\le2$, and similarly $\|[B_0,B_1]\|\le2$. The norm on a tensor product of operator algebras is the spatial (minimal) norm and satisfies $\|X\otimes Y\|=\|X\|\|Y\|$. Therefore</p>
+<p>$$
+\|S^2\|\le4+\|[A_0,A_1]\|\,\|[B_0,B_1]\|\le4+2\cdot2=8.
+$$</p>
+<p>Since $S$ is self-adjoint, $\|S\|^2=\|S^*S\|=\|S^2\|\le8$, hence $\|S\|\le2\sqrt2$. For a state $\omega$ on a unital $C^*$-algebra, $\lvert\omega(X)\rvert\le\|X\|$, so $\lvert\omega(S)\rvert\le2\sqrt2$. $\square$</p>
+<p><strong>Corollary (self-adjoint contractions).</strong> In finite dimension the same bound $\|S\|\le2\sqrt2$ holds when $A_i,B_j$ are merely self-adjoint contractions ($\|A_i\|\le1$, $\|B_j\|\le1$).</p>
+<p><em>Proof.</em> For fixed $A_1,B_0,B_1$, the function $A_0\mapsto\|S(A_0)\|$ is convex on the compact convex set of self-adjoint contractions on $H_A$, and its maximum is attained at an extreme point, which is a self-adjoint unitary. Applying the same extreme-point argument to $A_1,B_0,B_1$ in turn reduces the maximum to the unitary case covered by the theorem. $\square$</p>
+<p><strong>Theorem (attainment of $2\sqrt2$).</strong> Let $H_A=H_B=\mathbb C^2$ and let $\Phi=(\lvert00\rangle+\lvert11\rangle)/\sqrt2$. With the Pauli matrices</p>
+<p>$$
+A_0=\sigma_z,\qquad A_1=\sigma_x,\qquad
+B_0=\frac{\sigma_z+\sigma_x}{\sqrt2},\qquad
+B_1=\frac{\sigma_z-\sigma_x}{\sqrt2},
+$$</p>
+<p>the operators are self-adjoint unitaries and the state $\omega(X)=\langle\Phi,X\Phi\rangle$ satisfies</p>
+<p>$$
+\omega(S)=2\sqrt2.
+$$</p>
+<p><em>Proof.</em> For real symmetric $2\times2$ matrices $A,B$, $\langle\Phi,A\otimes B\Phi\rangle=\frac12\operatorname{tr}(AB)$. Since $A_0,A_1,B_0,B_1$ are real symmetric,</p>
+<p>$$
+\langle A_0\otimes B_0\rangle=\frac12\operatorname{tr}\!\left(\frac{I+\sigma_z\sigma_x}{\sqrt2}\right)=\frac{1}{\sqrt2},
+\qquad
+\langle A_0\otimes B_1\rangle=\frac12\operatorname{tr}\!\left(\frac{I-\sigma_z\sigma_x}{\sqrt2}\right)=\frac{1}{\sqrt2},
+$$</p>
+<p>and, using $\operatorname{tr}(\sigma_x\sigma_z)=0$,</p>
+<p>$$
+\langle A_1\otimes B_0\rangle=\frac{1}{\sqrt2},\qquad
+\langle A_1\otimes B_1\rangle=-\frac{1}{\sqrt2}.
+$$</p>
+<p>Therefore</p>
+<p>$$
+\omega(S)=\langle A_0\otimes B_0\rangle+\langle A_0\otimes B_1\rangle
++\langle A_1\otimes B_0\rangle-\langle A_1\otimes B_1\rangle
+=\frac4{\sqrt2}=2\sqrt2.
+$$</p>
+<p>$\square$</p>
+<h2 id="continuous-variable-operators">Continuous-Variable Operators</h2>
+<p>The operator bound used no finite-dimensional assumption. It applies to bounded self-adjoint unitaries on any Hilbert space, including $H=L^2(\mathbb R^2)$, the Hilbert space of square-integrable functions of two real variables. On this space the position and momentum operators $Q_k,P_k$ ($k=1,2$) are defined on the Schwartz space by</p>
+<p>$$
+(Q_kf)(x)=x_kf(x),\qquad (P_kf)(x)=-i\frac{\partial f}{\partial x_k},
+$$</p>
+<p>and satisfy the canonical commutation relation $[Q_k,P_\ell]=i\delta_{k\ell}I$ on their common domain. These operators are unbounded, so the hypothesis of the theorem does not apply to them directly. It applies to every bounded function of them: for a bounded Borel function $f:\mathbb R\to[-1,1]$, the spectral theorem gives a self-adjoint contraction $f(Q_k)$ or $f(P_k)$, and if $\lvert f\rvert=1$ almost everywhere with respect to the spectral measure, it is a self-adjoint unitary. The sign function $\operatorname{sgn}$, or the spectral projections of a quadrant, provide such unitaries.</p>
+<p>Thus the <strong>continuous-variable dichotomic CHSH expression</strong> is the same operator $S$ built from bounded self-adjoint unitaries $A_0,A_1$ in the algebra generated by the two-mode canonical pair on $H=L^2(\mathbb R^2)$ and $B_0,B_1$ in another copy of it, evaluated in a state on the tensor product. The bound $2\sqrt2$ is an upper bound for dichotomic observables (two outcomes); it is not a bound for arbitrary many-outcome continuous-variable Bell functionals, whose classical and operator bounds depend on the observables chosen. Its operator norm is at most $2\sqrt2$ by the theorem above, and its commutative bound is $2$ by the commutative theorem. Whether a given state violates $2$ is a computation of four correlations; the state space of the continuous-variable model is the space of states on the Weyl algebra generated by the canonical pair, and the operator-algebraic bound on $S$ is independent of the choice of state and of the dimension of the Hilbert space.</p>
+<p><strong>Remark (dimension independence).</strong> The proof of the operator bound uses only the algebraic identities $A_i^2=B_j^2=I$, the $C^*$-identity and the tensor-product norm. It therefore holds for finite-dimensional matrices, for bounded operators on separable Hilbert spaces and for the bounded functions of the canonical pair on $L^2(\mathbb R^2)$. The continuous-variable case is not a different inequality; it is the same inequality with an infinite-dimensional Hilbert space and bounded functions used in place of the unbounded quadratures.</p>
+<h2 id="summary">Summary</h2>
+<p>For self-adjoint unitaries $A_0,A_1$ on $H_A$ and $B_0,B_1$ on $H_B$, the CHSH operator $S=A_0\otimes(B_0+B_1)+A_1\otimes(B_0-B_1)$ satisfies $\|S\|\le2\sqrt2$; in a commutative algebra the corresponding expression is bounded by $2$. The bound $2\sqrt2$ is attained by the Pauli matrices and the two-qubit vector $\Phi$, and the identical proof applies to bounded functions of the continuous-variable canonical operators on $L^2(\mathbb R^2)$. All statements are operator-algebraic and hold without any physical interpretation.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$H_A,H_B$</td>
+<td>Complex Hilbert spaces</td>
+</tr>
+<tr>
+<td>$B(H)$</td>
+<td>Bounded operators on $H$</td>
+</tr>
+<tr>
+<td>$\omega$</td>
+<td>State (positive normalised linear functional)</td>
+</tr>
+<tr>
+<td>$A_0,A_1,B_0,B_1$</td>
+<td>Self-adjoint unitaries/contractions</td>
+</tr>
+<tr>
+<td>$S$</td>
+<td>CHSH operator</td>
+</tr>
+<tr>
+<td>$\sigma_x,\sigma_y,\sigma_z$</td>
+<td>Pauli matrices</td>
+</tr>
+<tr>
+<td>$Q_k,P_k$</td>
+<td>Position and momentum operators on $L^2(\mathbb R^2)$</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li>Boris S. Tsirelson, "Quantum generalisations of Bell's inequality", <em>Letters in Mathematical Physics</em> <strong>4</strong> (1980), 93–100, for the operator bound $2\sqrt2$.</li>
+<li>John S. Bell, "On the Einstein Podolsky Rosen paradox", <em>Physics Physique Fizika</em> <strong>1</strong> (1964), 195–200, for the original inequality.</li>
+<li><a href="effect-algebras-and-orthomodular-lattices.html">Effect Algebras and Orthomodular Lattices</a>, for the projection-lattice formulation of states and effects.</li>
+<li><a href="mutually-unbiased-bases-and-the-kochen-specker-obstruction.html">Mutually Unbiased Bases and the Kochen–Specker Obstruction</a>, for the complementary finite-dimensional linear-algebraic obstruction in the projection lattice.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

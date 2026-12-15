@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bipartite Entanglement: Schmidt Decomposition, Reduced States and the Cut Bound — Biquaternion Universe</title>
+  <meta name="description" content="This article is linear algebra on a finite-dimensional tensor product. Let and be complex Hilbert spaces of dimensions and, and let be their tensor…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="bipartite-entanglement-schmidt-decomposition-reduced-states-and-the-cut-bound"><strong>Bipartite Entanglement: Schmidt Decomposition, Reduced States and the Cut Bound</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>This article is linear algebra on a finite-dimensional tensor product. Let $H_A$ and $H_B$ be complex Hilbert spaces of dimensions $d_A$ and $d_B$, and let $H_A\otimes H_B$ be their tensor product. A <strong>unit vector</strong> $\psi\in H_A\otimes H_B$ defines a <strong>pure state</strong> $\rho=\lvert\psi\rangle\langle\psi\rvert$ on $H_A\otimes H_B$. Nothing in the article is an interpretation: the objects are vectors, operators, traces and ranks.</p>
+<p>The central result is the <strong>Schmidt decomposition</strong>: every unit vector of $H_A\otimes H_B$ is a sum $\sum_i s_i\,u_i\otimes v_i$ over orthonormal families in the two factors, with nonnegative coefficients whose squares sum to one. The number of nonzero coefficients is the <strong>Schmidt rank</strong>. It separates product vectors (rank one) from entangled vectors (rank at least two) and gives the spectra of the two reduced operators at once. The <strong>cut bound</strong> $S(\rho_A)=S(\rho_B)\le\log\min(d_A,d_B)$ is then a statement about the length of that list. The biquaternion case $d_A=d_B=2$ is worked in the Part VI article <em>Biquaternion Registers: Tensor Products, Partial Trace and Entanglement</em>; the multi-qubit trace convention is <em>The Partial Trace Is a Sum of Corners: What a Multi-Qubit Reduction Discards</em>.</p>
+<h2 id="partial-trace-and-reduced-operators">Partial Trace and Reduced Operators</h2>
+<p><strong>Definition.</strong> Let $\operatorname{tr}$ be the trace on $L(H_A\otimes H_B)$. For a linear operator $X\in L(H_A\otimes H_B)$, its <strong>partial trace over $H_B$</strong> is the unique operator $\operatorname{tr}_B(X)\in L(H_A)$ such that</p>
+<p>$$
+\operatorname{tr}\bigl(\operatorname{tr}_B(X)\,A\bigr)=\operatorname{tr}\bigl(X\,(A\otimes I_{H_B})\bigr)
+\qquad\text{for every }A\in L(H_A).
+$$</p>
+<p>Similarly $\operatorname{tr}_A(X)\in L(H_B)$ is characterised by $\operatorname{tr}(\operatorname{tr}_A(X)\,B)=\operatorname{tr}(X\,(I_{H_A}\otimes B))$ for every $B\in L(H_B)$. The operators $\rho_A=\operatorname{tr}_B(\rho)$ and $\rho_B=\operatorname{tr}_A(\rho)$ are the <strong>reduced operators</strong> of $\rho$. They are density operators: $\rho_A\ge0$, $\operatorname{tr}\rho_A=1$, and likewise for $\rho_B$.</p>
+<p><strong>Proposition (existence and matrix form).</strong> The partial trace exists and is unique. On a product operator $X_A\otimes X_B$ it is $\operatorname{tr}_B(X_A\otimes X_B)=(\operatorname{tr}X_B)\,X_A$, and on a matrix unit $E_{ij}\otimes F_{kl}$ it sends $E_{ij}\otimes F_{kl}$ to $\operatorname{tr}(F_{kl})\,E_{ij}$.</p>
+<p><em>Proof.</em> Expand operators in an orthonormal product basis $\{e_i\otimes f_j\}$ of $H_A\otimes H_B$. The linear functional $X\mapsto\operatorname{tr}(X(A\otimes I))$ is represented by the matrix with entries $\operatorname{tr}(X\,(E_{ij}\otimes I))$; comparing the two pairings and using the non-degeneracy of the trace pairing $(A,B)\mapsto\operatorname{tr}(AB)$ on $L(H_A)$ gives existence and uniqueness. The product and matrix-unit formulas follow by evaluating the defining identity on a basis. $\square$</p>
+<p><strong>Example ($d_A=d_B=2$).</strong> For $X=\lvert e_i\rangle\langle e_j\rvert\otimes\lvert f_k\rangle\langle f_l\rvert$ one has $\operatorname{tr}_B(X)=\delta_{kl}\,\lvert e_i\rangle\langle e_j\rvert$. In particular the identity $\operatorname{tr}_B(I_{H_A}\otimes I_{H_B})=d_B\,I_{H_A}$ contains the factor $d_B$, which is the source of the $d$ factors in the Bell-state calculations below.</p>
+<h2 id="the-schmidt-decomposition">The Schmidt Decomposition</h2>
+<p><strong>Theorem (Schmidt).</strong> Let $\psi\in H_A\otimes H_B$ have $\lVert\psi\rVert=1$. Then there exist orthonormal families $u_1,\dots,u_r\in H_A$ and $v_1,\dots,v_r\in H_B$ and positive numbers $s_1,\dots,s_r$ with $\sum_{i=1}^r s_i^2=1$ such that</p>
+<p>$$
+\psi=\sum_{i=1}^r s_i\,u_i\otimes v_i .
+$$</p>
+<p>The integer $r$ satisfies $1\le r\le\min(d_A,d_B)$ and is the rank of every coefficient matrix of $\psi$ in product bases. The numbers $s_i$ (the <strong>Schmidt coefficients</strong>) are unique up to order and are the square roots of the eigenvalues of $\rho_A$ and of $\rho_B$; the vectors $u_i$ are a corresponding orthonormal eigenfamily of $\rho_A$, and $v_i$ of $\rho_B$.</p>
+<p><em>Proof.</em> Choose orthonormal bases $\{a_p\}$ of $H_A$ and $\{b_q\}$ of $H_B$, and write $\psi=\sum_{p,q}M_{pq}\,a_p\otimes b_q$ with $M\in M_{d_A\times d_B}(\mathbb C)$. By the singular-value decomposition there are unitary matrices $U,V$ and a diagonal rectangular matrix $\Sigma$ with positive diagonal entries $s_1,\dots,s_r$ such that $M=U\Sigma V^{*}$. The columns of $U$ give $u_i$ and the columns of $V$ give $v_i$, and $r$ is the number of nonzero singular values, hence the rank of $M$. The unique-up-to-order statement is the uniqueness of singular values. $\square$</p>
+<p><strong>Corollary (reduced spectra and entropy).</strong> For $\psi=\sum_{i=1}^r s_i u_i\otimes v_i$,</p>
+<p>$$
+\rho_A=\sum_{i=1}^r s_i^2\,\lvert u_i\rangle\langle u_i\rvert,
+\qquad
+\rho_B=\sum_{i=1}^r s_i^2\,\lvert v_i\rangle\langle v_i\rvert.
+$$</p>
+<p>Hence $\rho_A$ and $\rho_B$ have the same nonzero spectrum $\{s_i^2\}$, the same rank $r$, and the same <strong>von Neumann entropy</strong></p>
+<p>$$
+S(\rho_A)=S(\rho_B)=-\sum_{i=1}^r s_i^2\log s_i^2\le\log r\le\log\min(d_A,d_B),
+$$</p>
+<p>where $S(X)=-\operatorname{tr}(X\log X)$ with $0\log0=0$ and the logarithm is natural. Equality in the first inequality holds exactly when all $s_i^2=1/r$, that is, when $\rho_A=I_{H_A}/d_A$ and $r=d_A$ (after restricting to the support), the <strong>maximally entangled</strong> case.</p>
+<p><em>Proof.</em> Substituting the Schmidt form in $\rho=\lvert\psi\rangle\langle\psi\rvert$ and tracing the second factor gives $\rho_A=\sum_{i,j}s_is_j\langle v_j\vert v_i\rangle\,\lvert u_i\rangle\langle u_j\rvert=\sum_i s_i^2\lvert u_i\rangle\langle u_i\rvert$, and similarly for $\rho_B$. The remaining assertions are the spectral theorem and the concavity of the logarithm on the probability vector $(s_i^2)$. $\square$</p>
+<p><strong>Proposition (product vectors).</strong> A unit vector $\psi\in H_A\otimes H_B$ has Schmidt rank $1$ if and only if $\psi=u\otimes v$ for unit vectors $u\in H_A$, $v\in H_B$. Equivalently, $\rho_A$ is a rank-one projection if and only if $\rho_B$ is a rank-one projection; equivalently $\operatorname{tr}(\rho_A^2)=1$ (and then $\operatorname{tr}(\rho_B^2)=1$).</p>
+<p><em>Proof.</em> Rank one gives $\psi=s_1u_1\otimes v_1$ in the theorem, and normalization makes $s_1=1$. Conversely a product vector has coefficient matrix of rank one. The reduced operator of a product vector is $u\mapsto\lvert u\rangle\langle u\rvert$, and a density operator has $\operatorname{tr}(X^2)=1$ exactly when it is a rank-one projection because its eigenvalues are nonnegative and sum to one. $\square$</p>
+<h2 id="entanglement">Entanglement</h2>
+<p><strong>Definition.</strong> A unit vector $\psi\in H_A\otimes H_B$ is <strong>entangled</strong> if its Schmidt rank is at least $2$, and <strong>separable</strong> if it is a product vector. More generally a density operator $\rho$ on $H_A\otimes H_B$ is <strong>separable</strong> if it is a finite convex combination of product density operators,</p>
+<p>$$
+\rho=\sum_{k}p_k\,\sigma_k\otimes\tau_k,\qquad p_k&gt;0,\quad\sum_k p_k=1,
+$$</p>
+<p>with density operators $\sigma_k$ on $H_A$ and $\tau_k$ on $H_B$; it is <strong>entangled</strong> if it is not separable.</p>
+<p><strong>Proposition (pure-state criterion).</strong> A pure density operator $\rho=\lvert\psi\rangle\langle\psi\rvert$ is separable if and only if it is a product density operator. It is entangled if and only if the Schmidt rank of $\psi$ is at least $2$, equivalently if and only if the reduced operator $\rho_A$ has rank at least $2$.</p>
+<p><em>Proof.</em> A product density operator is a convex combination of itself, so a product pure state is separable. If a pure state is a convex combination $\sum_k p_k\sigma_k\otimes\tau_k$, then the support of $\rho$ is contained in the sum of the supports of the product operators; since $\rho$ has rank one, all product operators with $p_k&gt;0$ must have rank one and the same ray, so the state is product. The rank statements are the Schmidt decomposition. $\square$</p>
+<p><strong>Example (two-qubit maximally entangled states).</strong> Let $d_A=d_B=2$ and let $\{e_0,e_1\}$ be an orthonormal basis of $H_A$ and $\{f_0,f_1\}$ of $H_B$. The four <strong>Bell vectors</strong></p>
+<p>$$
+\Phi^{\pm}=\frac{e_0\otimes f_0\pm e_1\otimes f_1}{\sqrt2},
+\qquad
+\Psi^{\pm}=\frac{e_0\otimes f_1\pm e_1\otimes f_0}{\sqrt2}
+$$</p>
+<p>are orthonormal and satisfy $\rho_A=\rho_B=I_2/2$, $S(\rho_A)=\log2$, and $\operatorname{tr}(\rho_A^2)=1/2$. Every one of them has Schmidt rank $2$ and equal coefficients $s_1=s_2=1/\sqrt2$.</p>
+<p><strong>The concurrence in dimension two.</strong> For a unit vector $\psi\in\mathbb C^2\otimes\mathbb C^2$ with Schmidt coefficients $s_1\ge s_2\ge0$, $s_1^2+s_2^2=1$, the number</p>
+<p>$$
+C(\psi)=2s_1s_2=2\sqrt{\det\rho_A}
+$$</p>
+<p>is the <strong>concurrence</strong>. It vanishes exactly for product vectors, equals $1$ exactly for the maximally entangled vectors $s_1=s_2=1/\sqrt2$, and satisfies $C(\psi)^2=4\det\rho_A=2(1-\operatorname{tr}\rho_A^2)$. In a general dimension there is no single scalar with these properties; the full invariant is the Schmidt list.</p>
+<p><em>Proof.</em> The reduced operator has eigenvalues $s_1^2,s_2^2$, so $\det\rho_A=s_1^2s_2^2$ and $\operatorname{tr}(\rho_A^2)=s_1^4+s_2^4=1-2s_1^2s_2^2$; the three identities follow, and $C=0$ iff $s_2=0$, while $C=1$ iff $s_1=s_2=1/\sqrt2$ because $2s_1s_2\le s_1^2+s_2^2=1$ with equality exactly at $s_1=s_2$. $\square$</p>
+<h2 id="the-cut-bound">The Cut Bound</h2>
+<p><strong>Theorem (pure-state cut bound).</strong> Let $\psi\in H_A\otimes H_B$ be a unit vector with reduced operators $\rho_A,\rho_B$. Then</p>
+<p>$$
+S(\rho_A)=S(\rho_B)\le\log\min(d_A,d_B).
+$$</p>
+<p>Equality holds if and only if $\psi$ is maximally entangled with Schmidt rank $\min(d_A,d_B)$ and all its Schmidt coefficients equal to $\min(d_A,d_B)^{-1/2}$.</p>
+<p><em>Proof.</em> The equality and the bound are in the corollary to the Schmidt theorem: there are $r\le\min(d_A,d_B)$ nonzero coefficients, and $S(\rho_A)=-\sum_i s_i^2\log s_i^2\le\log r$ by concavity of $\log$ with equality iff all $s_i^2=1/r$; then $\log r\le\log\min(d_A,d_B)$. $\square$</p>
+<p><strong>Proposition (mixed-state subadditivity and the triangle inequality).</strong> For every density operator $\rho$ on $H_A\otimes H_B$,</p>
+<p>$$
+S(\rho)\le S(\rho_A)+S(\rho_B),
+\qquad
+\bigl\lvert S(\rho_A)-S(\rho_B)\bigr\rvert\le S(\rho),
+$$</p>
+<p>with equality in the first inequality if and only if $\rho=\rho_A\otimes\rho_B$.</p>
+<p><em>Proof.</em> For subadditivity, apply Klein's inequality $\operatorname{tr}\rho(\log\rho-\log\sigma)\ge0$ with $\sigma=\rho_A\otimes\rho_B$. Since $\log\sigma=\log\rho_A\otimes I+I\otimes\log\rho_B$ and $\operatorname{tr}\rho(\log\rho_A\otimes I)=\operatorname{tr}(\rho_A\log\rho_A)$, the inequality becomes $-S(\rho)+S(\rho_A)+S(\rho_B)\ge0$. Equality in Klein's inequality holds exactly when $\rho=\sigma$ in finite dimension. For the triangle inequality, let $\rho$ on $H_A\otimes H_B$ have a purification $\psi$ on $H_A\otimes H_B\otimes H_C$ with $\dim H_C=\dim H_A\dim H_B$; then $\rho_C$ has the same nonzero spectrum as $\rho$, so $S(\rho_C)=S(\rho)$, and $\rho_{AC}$ has the same nonzero spectrum as $\rho_B$, so $S(\rho_{AC})=S(\rho_B)$. Subadditivity on $H_A\otimes H_C$ gives $S(\rho_{AC})\le S(\rho_A)+S(\rho_C)$, that is, $S(\rho_B)\le S(\rho_A)+S(\rho)$; exchanging $A$ and $B$ gives the other inequality. $\square$</p>
+<p>The pure-state identity $S(\rho_A)=S(\rho_B)$ is the sharpest form of the cut bound: the entropy of one side of a bipartite pure state is a function of the Schmidt list alone and does not depend on which side is traced out.</p>
+<h2 id="relation-with-the-other-articles">Relation with the Other Articles</h2>
+<ul>
+<li>The general partial trace is <em>The Partial Trace Is a Sum of Corners: What a Multi-Qubit Reduction Discards</em>, where the trace is computed as a sum of corners on a $2+2$ decomposition.</li>
+<li>The biquaternion register case is <em>Biquaternion Registers: Tensor Products, Partial Trace and Entanglement</em> in Part VI; the two-qubit concurrence and its forms are <em>The Three Forms on the Square: Nine Pairings, Two Invariants, and the Multi-Qubit Concurrence</em>.</li>
+<li>The entropy inequalities used in the last proposition are <em>Biquaternion Entropy Inequalities: Subadditivity, Monogamy and the Cut Bound</em> in Part VI.</li>
+<li>The measurement side of the same tensor product is <em>Mutually Unbiased Bases and the Kochen–Specker Obstruction</em> in this subsection.</li>
+</ul>
+<h2 id="summary">Summary</h2>
+<ul>
+<li>Every unit vector of $H_A\otimes H_B$ has a Schmidt decomposition $\sum_{i=1}^r s_i u_i\otimes v_i$ with $1\le r\le\min(d_A,d_B)$ and $\sum s_i^2=1$; the singular values $s_i$ are the square roots of the eigenvalues of both reduced operators.</li>
+<li>Product vectors are exactly the vectors of Schmidt rank one, and pure states are separable exactly when they are product vectors.</li>
+<li>A bipartite pure state satisfies $S(\rho_A)=S(\rho_B)\le\log\min(d_A,d_B)$, with equality exactly for the maximally entangled state of the smaller dimension.</li>
+<li>In dimension $2+2$ the concurrence $C=2s_1s_2=2\sqrt{\det\rho_A}$ vanishes exactly on product vectors and equals $1$ exactly on the maximally entangled ones.</li>
+<li>For a mixed state the entropy satisfies subadditivity and the Araki–Lieb triangle inequality, as stated in the last proposition.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

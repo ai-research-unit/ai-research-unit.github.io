@@ -83,7 +83,7 @@ H_{a,c}^{-1}(Q_{\blacktriangle},Q_{\blacktriangledown})=\left(Q_{\blacktriangled
 $$
 <strong>The family is the $\mathbb{C}^2$ analogue of the quadratic family $Q_{\blacktriangle}\mapsto Q_{\blacktriangle}^2+c$</strong>: the second coordinate stores the previous value of the first, and the parameter $a$ couples the two coordinates. For $a=0$ the map degenerates to $(Q_{\blacktriangle}^2+c,Q_{\blacktriangle})$, whose dynamics is that of the quadratic map; for $a\neq0$ the coupling makes the map invertible and produces the horseshoe, the fractal Julia sets and the connectedness locus.</p>
 <p>This article treats the family and its inverse, the Jacobian and the two regimes of contraction and expansion, the horseshoe for large $\lvert a\rvert$, the degree growth and the entropy, the Julia sets, the connectedness locus, and the quadratic family as the limit $a\to0$. The polynomial automorphisms are <em>The Affine and Polynomial Automorphisms of $\mathbb{C}^2$</em>; the degree and the dynamical degree are the ones of that article; the topology of $\mathbb{C}^2$ is <em>The Topology of $\mathbb{C}^2$</em>.</p>
-<p><strong>The Hénon map is the degree-two polynomial automorphism, and its iteration is the model of a nonuniformly hyperbolic holomorphic dynamical system in two variables.</strong> The degree doubles at each iteration, the entropy is $\log 2$, and the Julia set is a fractal subset of $\mathbb{C}^2$ whose structure depends on the parameter $a$ and on the connectedness of the orbits.</p>
+<p><strong>The Hénon map is the degree-two polynomial automorphism, and its iteration is the model of a nonuniformly hyperbolic holomorphic dynamical system in two variables.</strong> The degree doubles at each iteration, the entropy is $\ln 2$, and the Julia set is a fractal subset of $\mathbb{C}^2$ whose structure depends on the parameter $a$ and on the connectedness of the orbits.</p>
 <h2 id="the-family-and-its-inverse">The Family and Its Inverse</h2>
 <p><strong>The Hénon map is a polynomial automorphism of degree two with inverse of degree two; its second coordinate is the previous first coordinate, and the parameter $a$ is the Jacobian.</strong></p>
 <p><strong>Definition.</strong> The <strong>Hénon map</strong> with parameters $a\in\mathbb{C}^{\times}$ and $c\in\mathbb{C}$ is
@@ -123,7 +123,7 @@ The real Jacobian determinant is $\lvert a\rvert^2$.</p>
 <p><strong>Remark (the real picture).</strong> For the real Hénon map the horseshoe is visible in the plane; the two arms of the horseshoe are the two branches of the unstable manifold. <strong>In $\mathbb{C}^2$ the horseshoe sits in a real four-dimensional ambient space</strong>, and its intersection with $\mathbb{R}^2$ is the real horseshoe.</p>
 <p><strong>Remark (the Julia set in the horseshoe regime).</strong> For large $\lvert a\rvert$ the Julia set is a Cantor set, and the map is uniformly hyperbolic on it. <strong>The entropy is concentrated on the horseshoe</strong>, and the rest of the dynamics is the basin of infinity.</p>
 <h2 id="degree-growth-and-entropy">Degree Growth and Entropy</h2>
-<p><strong>The degree of $H^n$ is $2^n$; the dynamical degree is $2$, and the topological entropy is $\log 2$.</strong></p>
+<p><strong>The degree of $H^n$ is $2^n$; the dynamical degree is $2$, and the topological entropy is $\ln 2$.</strong></p>
 <p><strong>Theorem (the degree growth).</strong> For every $a\neq0$ and $c$,
 $$
 \deg H_{a,c}^n=2^n.
@@ -136,11 +136,11 @@ $$
 For the Hénon map, $\lambda(H_{a,c})=2$.</p>
 <p><strong>Theorem (the entropy).</strong> The topological entropy of $H_{a,c}$ is
 $$
-h_{\mathrm{tpl}}(H_{a,c})=\log 2.
+h_{\mathrm{tpl}}(H_{a,c})=\ln 2.
 $$</p>
 <p><em>Proof.</em> For a polynomial automorphism of $\mathbb{C}^2$ the topological entropy is the logarithm of the dynamical degree, by the theorem of Bedford–Lyubich–Smillie; the dynamical degree is $2$ by the degree growth. The entropy is independent of $a$ and $c$.</p>
-<p><strong>Remark (the entropy and the horseshoe).</strong> The entropy $\log 2$ is the entropy of the full shift on two symbols, and it is realised on the horseshoe of the large-$\lvert a\rvert$ regime. <strong>The degree growth is the algebraic shadow of the horseshoe</strong>: the two branches of the horseshoe are the two preimages counted by the degree.</p>
-<p><strong>Remark (the entropy and the parameters).</strong> The topological entropy is constant in the family, but the <strong>measure-theoretic</strong> entropy and the Lyapunov exponents depend on the parameter and on the invariant measure. <strong>The equilibrium measure</strong> of the Hénon map has entropy $\log 2$ and Lyapunov exponents $\chi^+&gt;0$ and $\chi^-&lt;0$ with $\chi^++\chi^-=\log\lvert a\rvert$, the sum being the logarithm of the Jacobian.</p>
+<p><strong>Remark (the entropy and the horseshoe).</strong> The entropy $\ln 2$ is the entropy of the full shift on two symbols, and it is realised on the horseshoe of the large-$\lvert a\rvert$ regime. <strong>The degree growth is the algebraic shadow of the horseshoe</strong>: the two branches of the horseshoe are the two preimages counted by the degree.</p>
+<p><strong>Remark (the entropy and the parameters).</strong> The topological entropy is constant in the family, but the <strong>measure-theoretic</strong> entropy and the Lyapunov exponents depend on the parameter and on the invariant measure. <strong>The equilibrium measure</strong> of the Hénon map has entropy $\ln 2$ and Lyapunov exponents $\chi^+&gt;0$ and $\chi^-&lt;0$ with $\chi^++\chi^-=\log\lvert a\rvert$, the sum being the logarithm of the Jacobian.</p>
 <h2 id="the-julia-sets">The Julia Sets</h2>
 <p><strong>The filled Julia sets $K^\pm$ are the sets of points with bounded forward and backward orbits; their boundaries are $J^\pm$, and the Julia set is $J=J^+\cap J^-$.</strong></p>
 <p><strong>Definition.</strong> The <strong>filled Julia sets</strong> are
@@ -161,7 +161,7 @@ $$</p>
 $$
 G^\pm(Q)=\lim_{n\to\infty}\frac{1}{2^n}\log^+\lVert H^{\pm n}(Q)\rVert
 $$
-are plurisubharmonic, and their currents $T^\pm=\frac{i}{\pi}\partial\bar\partial G^\pm$ are the <strong>Green currents</strong>. <strong>The equilibrium measure is $\mu=T^+\wedge T^-$</strong>, its support is the Julia set $J$, and its entropy is $\log 2$. The currents are the natural invariant objects of the complex dynamics, and the Julia set is the support of their intersection.</p>
+are plurisubharmonic, and their currents $T^\pm=\frac{i}{\pi}\partial\bar\partial G^\pm$ are the <strong>Green currents</strong>. <strong>The equilibrium measure is $\mu=T^+\wedge T^-$</strong>, its support is the Julia set $J$, and its entropy is $\ln 2$. The currents are the natural invariant objects of the complex dynamics, and the Julia set is the support of their intersection.</p>
 <h2 id="the-connectedness-locus">The Connectedness Locus</h2>
 <p><strong>The connectedness locus is the set of parameters $(a,c)$ for which the Julia set is connected; it is the $\mathbb{C}^2$ analogue of the Mandelbrot set.</strong></p>
 <p><strong>Definition.</strong> The <strong>connectedness locus</strong> of the Hénon family is
@@ -188,7 +188,7 @@ is not invertible, and its dynamics is the quadratic dynamics of $Q_{\blacktrian
 <p><strong>Remark (the real Hénon map).</strong> The real Hénon map with the classical parameters has a strange attractor, and the complex Hénon map is its complexification. <strong>The fractal geometry of the real attractor is the shadow of the complex Julia set</strong>, and the complex methods give the rigorous theory of the real phenomena.</p>
 <h2 id="summary">Summary</h2>
 <p>The Hénon map $H_{a,c}(Q_{\blacktriangle},Q_{\blacktriangledown})=(Q_{\blacktriangle}^2+c-aQ_{\blacktriangledown},Q_{\blacktriangle})$ is a polynomial automorphism of degree two with constant Jacobian $a$; its inverse is $(Q_{\blacktriangledown},(Q_{\blacktriangledown}^2+c-Q_{\blacktriangle})/a)$. For $\lvert a\rvert&lt;1$ it is dissipative, for $\lvert a\rvert=1$ it is volume preserving, for $a=1$ it preserves the holomorphic symplectic form, and for $\lvert a\rvert&gt;1$ it expands volume. For large $\lvert a\rvert$ it has a hyperbolic horseshoe on a Cantor set, topologically conjugate to the full shift on two symbols, and its Julia set is a Cantor set.</p>
-<p>The degree of $H^n$ is $2^n$, the dynamical degree is $2$, and the topological entropy is $\log 2$; the entropy is realised on the horseshoe and on the equilibrium measure. The filled Julia sets $K^\pm$ are the sets of bounded forward and backward orbits, the Julia sets are their boundaries, and $J=J^+\cap J^-$ is the support of the equilibrium measure $T^+\wedge T^-$. The connectedness locus is the set of parameters with connected Julia set; it is a real four-dimensional subset of the parameter space, its boundary is the bifurcation locus, and it converges to the Mandelbrot set as $a\to0$, where the Hénon map degenerates to the quadratic family.</p>
+<p>The degree of $H^n$ is $2^n$, the dynamical degree is $2$, and the topological entropy is $\ln 2$; the entropy is realised on the horseshoe and on the equilibrium measure. The filled Julia sets $K^\pm$ are the sets of bounded forward and backward orbits, the Julia sets are their boundaries, and $J=J^+\cap J^-$ is the support of the equilibrium measure $T^+\wedge T^-$. The connectedness locus is the set of parameters with connected Julia set; it is a real four-dimensional subset of the parameter space, its boundary is the bifurcation locus, and it converges to the Mandelbrot set as $a\to0$, where the Hénon map degenerates to the quadratic family.</p>
 <h2 id="summary-of-notation">Summary of Notation</h2>
 <div class="table-scroll"><table>
 <thead>
