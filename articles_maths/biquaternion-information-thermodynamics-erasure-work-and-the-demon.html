@@ -91,7 +91,7 @@ where $P$ is a rank-one projection. More generally, an erasure to a state $\sigm
 $$
 W_{\mathrm{cost}}\ge \frac{1}{\beta}\bigl(S(\tilde\rho)-S(\sigma)\bigr).
 $$
-In particular, erasing a maximally mixed qubit to a pure state requires at least $\beta^{-1}\ln2$.</p>
+In particular, erasing a maximally mixed two-level state to a pure state requires at least $\beta^{-1}\ln2$.</p>
 <p><em>Proof.</em> The free energy at $H=0$ is $F_\beta(\tilde\rho)=-\beta^{-1}S(\tilde\rho)$. The work bound is $F_\beta(\sigma)-F_\beta(\tilde\rho)=\beta^{-1}(S(\tilde\rho)-S(\sigma))$, and for $\tilde\rho=e_t/2$, $S(\tilde\rho)=\ln2$ while $S(\sigma)=0$.</p>
 <p><strong>Proof of the general work bound.</strong> Model the system plus reservoir by a unitary $U$ on the joint system. The work supplied to the system is the change in total energy. The second law for the reservoir, or equivalently the nonnegativity of the relative entropy of the final reservoir state against its Gibbs state, gives
 $$
@@ -100,7 +100,7 @@ W_{\mathrm{cost}}\ge \Delta\langle H\rangle-\frac1\beta\Delta S
 $$
 Equality is approached by a quasistatic protocol. This is the finite-dimensional form of the Landauer principle; it is the same variational inequality as the Gibbs variational principle of <em>Biquaternion Gibbs States</em>.</p>
 <p><strong>Work versus heat.</strong> The bound is on work supplied to the system. A protocol may release heat to the reservoir; if the system entropy decreases, the reservoir entropy increases by at least the same amount, and the heat is at least $T\Delta S$.</p>
-<h2 id="the-qubit-example">The Qubit Example</h2>
+<h2 id="the-two-level-example">The Two-Level Example</h2>
 <p>Let
 $$
 H=\omega\widetilde\Pi_{\mathrm{id},-},\qquad \widetilde\Pi_{\mathrm{id},-}=\frac12(e_t-i\vec e_z),
@@ -125,7 +125,7 @@ W_{\mathrm{cost}}\ge \frac1\beta h_{\mathrm{nat}}\!\left(\frac34\right)
 $$
 The state has $0.811278$ bits of entropy, and the cost is correspondingly $0.811278$ of the one-bit cost. For $p=1$, both entropy and cost vanish.</p>
 <h2 id="the-szilard-engine-and-the-demon">The Szilard Engine and the Demon</h2>
-<p><strong>The cycle.</strong> A single maximally mixed qubit represents a particle in a two-cell box, one cell per Peirce projection $\widetilde\Pi_{\mathrm{id},+},\widetilde\Pi_{\mathrm{id},-}$, with the two cells of equal volume. A measurement in the Peirce basis gives one classical bit $X$ telling which cell contains the particle. The feedback protocol then couples the occupied half-box to the reservoir at temperature $T=\beta^{-1}$ and lets it expand isothermally to the full box, extracting
+<p><strong>The cycle.</strong> A single maximally mixed two-level state represents a particle in a two-cell box, one cell per Peirce projection $\widetilde\Pi_{\mathrm{id},+},\widetilde\Pi_{\mathrm{id},-}$, with the two cells of equal volume. A measurement in the Peirce basis gives one classical bit $X$ telling which cell contains the particle. The feedback protocol then couples the occupied half-box to the reservoir at temperature $T=\beta^{-1}$ and lets it expand isothermally to the full box, extracting
 $$
 W_{\mathrm{ext}}=\int_{V/2}^{V}\frac{T}{V'}\,dV'=T\ln2=\beta^{-1}\ln2.
 $$

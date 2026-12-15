@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Biquaternion Universe Quantum Foundations — Biquaternion Universe</title>
+  <meta name="description" content="Quantum Foundations in the Biquaternion Framework: The Operational Core and the Frontier">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body class="menu">
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="biquaternion-universe-quantum-foundations">Biquaternion Universe Quantum Foundations</h1>
+
+
+<h3 id="the-operational-core">The Operational Core</h3>
+<p><a href="../articles_physics/quantum-foundations-in-the-biquaternion-framework-the-operational-core-and-the-frontier.html">Quantum Foundations in the Biquaternion Framework: The Operational Core and the Frontier</a></p>
+<h3 id="states-effects-and-measurement">States, Effects and Measurement</h3>
+<p><a href="../articles_physics/povms-and-the-positive-cone-in-biquaternionic-form.html">POVMs and the Positive Cone in Biquaternionic Form</a></p>
+<p><a href="../articles_physics/decoherence-as-idempotent-projection.html">Decoherence as Idempotent Projection</a></p>
+<p><a href="../articles_physics/the-polar-decomposition-of-a-kraus-operator-effect-backaction-and-the-measurement-boundary.html">The Polar Decomposition of a Kraus Operator: Effect, Backaction and the Measurement Boundary</a></p>
+<p><a href="../articles_physics/effect-algebras-orthomodular-lattices-and-glesons-theorem-in-biquaternionic-form.html">Effect Algebras, Orthomodular Lattices and Gleason's Theorem in Biquaternionic Form</a></p>
+<h3 id="channels-and-state-maps">Channels and State Maps</h3>
+<p><a href="../articles_physics/quantum-channels-and-the-reversible-irreversible-dichotomy.html">Quantum Channels and the Reversible/Irreversible Dichotomy</a></p>
+<p><a href="../articles_physics/covariant-qubit-channels.html">Covariant Qubit Channels: The Mixture Family, Unitality and Choi Rank</a></p>
+<h3 id="composite-systems-and-entanglement">Composite Systems and Entanglement</h3>
+<p><a href="../articles_physics/the-bispinor-space-is-the-two-qubit-space.html">The Bispinor Space Is the Two-Qubit Space: Two Subsystems, Two Values, Two Indices</a></p>
+<p><a href="../articles_physics/the-chain-algebra-is-the-multi-qubit-algebra.html">The Chain Algebra Is the Multi-Qubit Algebra</a></p>
+<p><a href="../articles_physics/bipartite-entanglement-schmidt-decomposition-and-reduced-states.html">Bipartite Entanglement: Schmidt Decomposition, Reduced States and the Cut Bound</a></p>
+<p><a href="../articles_physics/the-bell-basis-as-the-idempotent-basis-of-b-tensor-b.html">The Bell Basis as the Idempotent Basis of $\mathbb{B}\otimes\mathbb{B}$</a></p>
+<p><a href="../articles_physics/entangled-subsystems-in-the-biquaternion-framework.html">Entangled Subsystems in the Biquaternion Framework</a></p>
+<h3 id="entropy-information-and-correlations">Entropy, Information and Correlations</h3>
+<p><a href="../articles_physics/von-neumann-entropy-and-the-biquaternion-norm.html">Von Neumann Entropy and the Biquaternion Norm</a></p>
+<p><a href="../articles_physics/the-holevo-bound-and-accessible-information-in-biquaternionic-form.html">The Holevo Bound and Accessible Information in Biquaternionic Form</a></p>
+<p><a href="../articles_physics/quantum-discord-and-correlations-beyond-entanglement-in-biquaternionic-form.html">Quantum Discord and Correlations Beyond Entanglement in Biquaternionic Form</a></p>
+<p><a href="../articles_physics/quantum-relative-entropy-and-data-processing-in-the-biquaternion-framework.html">Quantum Relative Entropy and Data Processing in the Biquaternion Framework</a></p>
+<h3 id="contextuality-bell-inequalities-and-no-go-theorems">Contextuality, Bell Inequalities and No-Go Theorems</h3>
+<p><a href="../articles_physics/contextuality-and-the-kochen-specker-theorem-in-biquaternionic-form.html">Contextuality and the Kochen–Specker Theorem in Biquaternionic Form</a></p>
+<p><a href="../articles_physics/mutually-unbiased-bases-and-the-biquaternion-algebra.html">Mutually Unbiased Bases and the Biquaternion Algebra</a></p>
+<p><a href="../articles_physics/the-bell-inequality-for-continuous-variables-in-biquaternionic-form.html">The Bell Inequality for Continuous Variables in Biquaternionic Form</a></p>
+<p><a href="../articles_physics/no-cloning-and-the-algebraic-obstruction-in-biquaternionic-form.html">No-Cloning and the Algebraic Obstruction in Biquaternionic Form</a></p>
+<p><a href="../articles_physics/mutually-unbiased-bases-and-the-kochen-specker-obstruction.html">Mutually Unbiased Bases and the Kochen–Specker Obstruction</a></p>
+<p><a href="../articles_physics/no-cloning-no-deleting-and-quantum-teleportation.html">No-Cloning, No-Deleting and Quantum Teleportation in Finite Dimensions</a></p>
+<p><a href="../articles_physics/operator-correlation-bounds-and-the-bell-inequality.html">Operator Correlation Bounds and the Bell Inequality</a></p>
+<p><a href="../articles_physics/no-signalling-and-the-no-communication-theorem-in-biquaternionic-form.html">No-Signalling and the No-Communication Theorem in Biquaternionic Form</a></p>
+<h3 id="the-quantumclassical-divide">The Quantum–Classical Divide</h3>
+<p><a href="../articles_physics/the-quantum-classical-divide-in-the-biquaternion-framework.html">The Quantum–Classical Divide in the Biquaternion Framework</a></p>
+<h3 id="quantum-information-and-computation">Quantum Information and Computation</h3>
+<p><a href="../articles_physics/superdense-coding-in-biquaternionic-form.html">Superdense Coding in Biquaternionic Form</a></p>
+<p><a href="../articles_physics/quantum-gates-and-circuits-in-biquaternionic-form.html">Quantum Gates and Circuits in Biquaternionic Form</a></p>
+<p><a href="../articles_physics/quantum-error-correction-and-the-stabilizer-formalism-in-biquaternionic-form.html">Quantum Error Correction and the Stabilizer Formalism in Biquaternionic Form</a></p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

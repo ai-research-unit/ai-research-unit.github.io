@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>The Partial Trace Is a Sum of Corners: What a Multi-Qubit Reduction Discards — Biquaternion Universe</title>
+  <title>The Partial Trace Is a Sum of Corners: What a Multi-Factor Reduction Discards — Biquaternion Universe</title>
   <meta name="description" content="What this article is. One identity, its count, and the reason it is blind. The Register Is a Peirce Family reads a complete family of idempotents as a…">
   <link rel="stylesheet" href="../assets/css/base.css">
   <link rel="stylesheet" href="../assets/css/layout.css">
@@ -71,9 +71,9 @@
   <div class="page-wrap">
     <main class="article">
       <div class="article-body">
-        <h1 id="the-partial-trace-is-a-sum-of-corners-what-a-multi-qubit-reduction-discards"><strong>The Partial Trace Is a Sum of Corners: What a Multi-Qubit Reduction Discards</strong></h1>
+        <h1 id="the-partial-trace-is-a-sum-of-corners-what-a-multi-factor-reduction-discards"><strong>The Partial Trace Is a Sum of Corners: What a Multi-Factor Reduction Discards</strong></h1>
 <h2 id="introduction">Introduction</h2>
-<p><strong>What this article is.</strong> One identity, its count, and the reason it is blind. <em>The Register Is a Peirce Family</em> reads a complete family of idempotents as a register; <em>The Informational Sector: Multi-Qubit Composition, Entanglement and Entropy</em> uses the partial trace as the reduction and states that it forgets the sign of a sector. This article states the reduction <em>in the language of the family</em>, which is where the blindness becomes visible as a property of a sum and not as a property of an operator.</p>
+<p><strong>What this article is.</strong> One identity, its count, and the reason it is blind. <em>The Register Is a Peirce Family</em> reads a complete family of idempotents as a register; the reduction over one factor is the partial trace, and it forgets the sign of a sector. This article states the reduction <em>in the language of the family</em>, which is where the blindness becomes visible as a property of a sum and not as a property of an operator.</p>
 <p><strong>The claim, in three parts.</strong></p>
 <ol>
 <li><strong>The reduction is a sum of diagonal corners.</strong> With families $\{P_k\}$ on $A$ and $\{Q_l\}$ on $B$, the joint family is $\{P_k\otimes Q_l\}$ and the corners are $A_{kl,mn}=\delta_{km}\delta_{ln}\mathbb{C}\,P_k\otimes Q_l$. The partial trace over $B$ is the sum of the diagonal corners in the second index,
@@ -81,7 +81,7 @@ $$
 \operatorname{Tr}_B(\rho)=\sum_l (1\otimes Q_l)\,\rho\,(1\otimes Q_l),
 $$
 with the labels $l$ discarded after the sum.</li>
-<li><strong>The count is $d_A^{2}(d_B^{2}-1)$.</strong> A joint state carries $d_A^{2}d_B^{2}-1$ real parameters and its reduction $d_A^{2}-1$; the difference is what the sum throws away, and at two qubits it is twelve.</li>
+<li><strong>The count is $d_A^{2}(d_B^{2}-1)$.</strong> A joint state carries $d_A^{2}d_B^{2}-1$ real parameters and its reduction $d_A^{2}-1$; the difference is what the sum throws away, and at two factors it is twelve.</li>
 <li><strong>The blindness is the reason the sum has no inverse.</strong> The sum over $l$ is invariant under $Q_l\mapsto -Q_l$ and under any permutation of the labels, so no information about <em>which</em> corner was which survives. That is the algebraic content of the corpus's statement that a reduction carries no record of the sector.</li>
 </ol>
 <p><strong>What is used and what is new.</strong> The families are the corpus's; the partial trace is the corpus's. New here: the identity as a sum of corners, the parameter count, and the observation that the blindness is a permutation invariance of a finite sum rather than an analytic fact about a linear map.</p>
@@ -138,7 +138,7 @@ $$</p>
 </tr>
 </tbody>
 </table></div>
-<p><strong>The reading.</strong> At two qubits the reduction keeps three numbers and discards twelve: three for the marginal of $B$ and nine correlations, which is the decomposition of the parent article. The count says that the discarded part is not "noise" but a structured object of dimension $d_A^{2}(d_B^{2}-1)$, and at $d_A=d_B=4$ it is larger than the kept part by a factor of sixteen.</p>
+<p><strong>The reading.</strong> At two factors the reduction keeps three numbers and discards twelve: three for the marginal of $B$ and nine correlations, which is the decomposition of the parent article. The count says that the discarded part is not "noise" but a structured object of dimension $d_A^{2}(d_B^{2}-1)$, and at $d_A=d_B=4$ it is larger than the kept part by a factor of sixteen.</p>
 <p><strong>The limiting case.</strong> At $d_B=1$ the formula gives zero, and correctly: a reduction over a one-dimensional factor is the identity.</p>
 <h2 id="why-the-sum-is-blind">Why the Sum Is Blind</h2>
 <p><strong>Three invariances of the sum.</strong> The map $\rho\mapsto\sum_l(1\otimes Q_l)\rho(1\otimes Q_l)$ is unchanged if</p>
@@ -193,7 +193,6 @@ $$</p>
 <li><a href="the-register-is-a-peirce-family.html">The Register Is a Peirce Family</a>. The family, its values and its lines.</li>
 <li><a href="the-index-is-the-tensor-factor.html">The Index Is the Tensor Factor</a>. Why the joint algebra has degree $d_Ad_B$.</li>
 <li><a href="the-peirce-decomposition-in-n-dimensions.html">The Peirce Decomposition in $n$ Dimensions</a>. The corners and their multiplication.</li>
-<li><a href="bipartite-entanglement-schmidt-decomposition-and-reduced-states.html">Bipartite Entanglement: Schmidt Decomposition, Reduced States and the Cut Bound</a>. The arbitrary-dimension partial trace, the Schmidt decomposition and the spectra of the two reductions.</li>
 </ul>
       </div>
     </main>

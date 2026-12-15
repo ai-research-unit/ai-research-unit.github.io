@@ -73,11 +73,11 @@
       <div class="article-body">
         <h1 id="math0-defining-representation"><strong>$M_2(\mathbb{C})$ Defining Representation</strong></h1>
 <h2 id="introduction">Introduction</h2>
-<p><strong>The model is shared and the subject is not.</strong> The algebra $M_2(\mathbb{C})$ is the algebra of complex-linear endomorphisms of $\mathbb{C}^2$, and this article is about $\mathbb{C}^2$ and not about the algebra. The article fixes the space, the three structures it carries and the four readings those structures produce: the bilinear cone, the Hermitian cone, the spinor of the Lorentz group and the state space of the qubit. Every invariant of the algebra — its trace, its determinant, its Peirce decomposition, its conjugations — belongs to the biquaternion pair <em>$M_2(\mathbb{C})$ Pauli Representation</em>, and is cited here and never recomputed.</p>
+<p><strong>The model is shared and the subject is not.</strong> The algebra $M_2(\mathbb{C})$ is the algebra of complex-linear endomorphisms of $\mathbb{C}^2$, and this article is about $\mathbb{C}^2$ and not about the algebra. The article fixes the space, the three structures it carries and the four readings those structures produce: the bilinear cone, the Hermitian cone, the spinor of the Lorentz group and the state space of the two-level carrier. Every invariant of the algebra — its trace, its determinant, its Peirce decomposition, its conjugations — belongs to the biquaternion pair <em>$M_2(\mathbb{C})$ Pauli Representation</em>, and is cited here and never recomputed.</p>
 <p><strong>The answer in one line.</strong> The carrier is a complex space of dimension two, so its basis is two vectors and every operator on it is a $2\times2$ matrix. With the reduced biquaternion product $j^{2}=1$ its regular representation is the two matrices $L(1)=I_2$ and $L(j)=\sigma_1$, with the generic member $L(z)=\begin{pmatrix}z_{\blacktriangle}&amp;z_{\blacktriangledown}\\ z_{\blacktriangledown}&amp;z_{\blacktriangle}\end{pmatrix}$, and in the bases $(e_+,e_-)$ and $(1,ij)$ the second generator is $\tfrac12(I_2-\sigma_3)$ and $-J_2$. The ambient space of all operators is $M_2(\mathbb{C})$, of complex dimension four, with the four units $E_{jk}$ as its basis. <strong>Two matrices for the algebra, four units for the ambient space, and the two counts answer two different questions.</strong></p>
 <p><strong>Why one algebra carries three articles.</strong> The duo-complex category is the only one whose matrix model is an algebra another category already owns. The collision is at the level of the model and not of the subject. There, the objects are the frame, the product, the trace, the determinant, the projectors and the norms <strong>of the algebra</strong>; here, they are the two basis vectors, the two generators, the ambient four units, the real structure $J$, the three forms, the lines, the flags and the spinor <strong>of the module</strong>. After that division no section and no object is shared: one pair reads $\mathbb{B}\cong M_2(\mathbb{C})$ as a set of matrices, the other reads $\mathbb{C}^2$ as a space acted on. The name of the pair keeps the algebra in the title because the algebra is what provides the language, and the qualifier <em>defining</em> records that the subject is the defining module.</p>
 <p><strong>The three articles of the trio.</strong> This article writes the carriers, the bases and the four readings. Its first companion, <em>$M_2(\mathbb{C})$ Defining Representation : Products, Forms and Norms</em>, writes every quantity that involves two objects: the three pairings of two columns, the two pairings of two operators, the determinant as a quadratic form and the four norms. Its second companion, <em>$M_2(\mathbb{C})$ Defining Representation : Operators</em>, writes the two-sided family $u\digamma_{\mathrm{map}}^{\mathsf T}$ and its semigroup. <strong>The split is the split of the biquaternion triplet</strong>: one article for the object, one for the pair of objects, one for the family.</p>
-<p><strong>Why the space matters.</strong> The broader corpus is written against this carrier: the Weyl spinor of the Lorentz group, the pure state of the qubit and the null direction of a light ray are three readings of the same point set, distinguished only by the form that is used on it. The mathematics corpus had the space, the forms and the endomorphisms, but read none of the three readings. This article supplies the reading, and the operator face is the companion article <em>$M_2(\mathbb{C})$ Defining Representation : Operators</em>.</p>
+<p><strong>Why the space matters.</strong> The broader corpus is written against this carrier: the Weyl spinor of the Lorentz group, the pure state of the two-level carrier and the null direction of a light ray are three readings of the same point set, distinguished only by the form that is used on it. The mathematics corpus had the space, the forms and the endomorphisms, but read none of the three readings. This article supplies the reading, and the operator face is the companion article <em>$M_2(\mathbb{C})$ Defining Representation : Operators</em>.</p>
 <p><strong>The four readings at a glance.</strong> No one of them is the others, and the table is the plan of the article.</p>
 <div class="table-scroll"><table>
 <thead>
@@ -108,7 +108,7 @@
 <td>complex $2$</td>
 </tr>
 <tr>
-<td>the qubit</td>
+<td>the two-level state model</td>
 <td>the definite $H$ and the action of $\mathrm{SU}(2)$</td>
 <td>the state space, the Bloch ball and its sphere</td>
 <td>real $3$</td>
@@ -356,7 +356,7 @@ $$
 <tr>
 <td>the Pauli basis</td>
 <td>$\sigma_0,\sigma_1,\sigma_2,\sigma_3$</td>
-<td>the Hermitian structure and the qubit</td>
+<td>the Hermitian structure and the two-level state model</td>
 </tr>
 <tr>
 <td>the anti-Hermitian basis</td>
@@ -503,7 +503,7 @@ A^{\mathsf T}J_2A=\det(A)\,J_2 ,
 $$
 so $\omega(Au,Av)=\det(A)\,\omega(u,v)$, and $A$ preserves $\omega$ exactly when $\det A=1$.</p>
 <p><em>Proof.</em> Both sides are alternating bilinear forms in two variables, and such a form is a scalar multiple of $J_2$; the scalar is read at the pair $(e_1,e_2)$ and equals $e_1^{\mathsf T}A^{\mathsf T}J_2Ae_2=(Ae_1)^{\mathsf T}J_2(Ae_2)=\omega(Ae_1,Ae_2)=\det(A)$, by the multiplicativity of the determinant in the two columns. The invariance $\omega(Au,Av)=\det(A)\omega(u,v)$ follows by applying the identity to $u$ and $v$, and $\det(A)=1$ is then the condition.</p>
-<p><strong>Remark (the readings and their forms).</strong> The spinor reading uses $\omega$ and the real structure; the qubit reading uses the definite $H$; the two readings put the same matrices on the same carrier and <strong>differ only in the form that is used</strong>. The bilinear cone uses $B$ and the dual, the Hermitian cone uses $H$ and the dagger, and no reading uses two forms at once.</p>
+<p><strong>Remark (the readings and their forms).</strong> The spinor reading uses $\omega$ and the real structure; the state reading uses the definite $H$; the two readings put the same matrices on the same carrier and <strong>differ only in the form that is used</strong>. The bilinear cone uses $B$ and the dual, the Hermitian cone uses $H$ and the dagger, and no reading uses two forms at once.</p>
 <p><strong>Remark (three forms, three groups, three geometries).</strong> The isometry group of $H$ is compact, that of $B$ is the complex orthogonal group of the split plane, and that of $\omega$ is the special linear group, which is the double cover of the Lorentz group developed below. <strong>The same carrier carries a compact geometry, a split orthogonal geometry and a Lorentz geometry, and the choice of the form is the choice of the geometry.</strong> No statement of this article is allowed to leave the form implicit.</p>
 <h2 id="the-lines-the-flags-and-the-projective-line">The Lines, the Flags and the Projective Line</h2>
 <p><strong>A line is a point of the projective line, a rank-one Hermitian projector and a pure state, and the three descriptions are one object.</strong></p>
@@ -515,7 +515,7 @@ $$
 where $u^{\dagger}u=\lvert u_{\blacktriangle}\rvert^{2}+\lvert u_{\blacktriangledown}\rvert^{2}$ is the square of the norm.</p>
 <p><strong>Proposition (the projector characterises the line).</strong> The matrix $\pi_u$ is Hermitian, idempotent, of rank one and of trace one; its image is $\ell$ and its kernel is $\ell^{\perp}$, the orthogonal of $\ell$ for $H$. Conversely every Hermitian idempotent of rank one is $\pi_u$ for a unique line.</p>
 <p><em>Proof.</em> Hermitian: $(uu^{\dagger})^{\dagger}=uu^{\dagger}$. Idempotent: $uu^{\dagger}uu^{\dagger}=u(u^{\dagger}u)u^{\dagger}=(u^{\dagger}u)\,uu^{\dagger}$. Rank and trace: the image is $\ell$, so the rank is one and the trace is the sum of the eigenvalues, $1+0$. The kernel is $\{v:u^{\dagger}v=0\}=\ell^{\perp}$ because $H$ is definite. Conversely, a Hermitian idempotent of rank one has a one-dimensional image $\ell=\mathbb{C}u$ and acts as the identity there, so it is the orthogonal projector onto $\ell$, which is $\pi_u$.</p>
-<p><strong>The projector is a point, a state and a line, and the three names are three readings of one matrix.</strong> In the quantum reading of §<em>The Qubit and the Bloch Vector</em> the same matrix is the density matrix of a pure state; in the geometric reading of §<em>The Phase, the Hopf Fibration and the Flag</em> it is the point of $\mathbb{P}^1$; in the operator reading of the companion article it is the Hermitian member of the bilinear cone. <strong>One matrix, three names, and no fourth object behind them.</strong></p>
+<p><strong>The projector is a point, a state and a line, and the three names are three readings of one matrix.</strong> In the state reading of §<em>The Two-Level State and the Bloch Vector</em> the same matrix is the density matrix of a pure state; in the geometric reading of §<em>The Phase, the Hopf Fibration and the Flag</em> it is the point of $\mathbb{P}^1$; in the operator reading of the companion article it is the Hermitian member of the bilinear cone. <strong>One matrix, three names, and no fourth object behind them.</strong></p>
 <h3 id="the-projective-line">The Projective Line</h3>
 <p><strong>Definition.</strong> The <strong>projective line</strong> is $\mathbb{P}^{1}=(V\setminus\{0\})/\mathbb{C}^{\times}$, the set of lines. A point is written $[u]$, and a line is described in the affine chart $u_{\blacktriangle}\neq0$ by the coordinate
 $$
@@ -529,7 +529,7 @@ with the point at infinity for $u_{\blacktriangle}=0$.</p>
 <p><strong>Definition.</strong> A <strong>flag</strong> is a pair $(\ell,r)$ of a line and a ray $r\subset\ell$, that is a half-line through the origin inside the line.</p>
 <p><strong>Proposition (the flags are the unit sphere).</strong> The set of flags is $S^{3}$, and the map flag $\mapsto$ line is the Hopf fibration, with fibre $S^{1}$.</p>
 <p><em>Proof.</em> A ray in $\ell$ meets the unit circle of $\ell$ in exactly one point, so a flag is the same thing as a unit vector $u$, the ray being $\mathbb{R}_{\ge0}u$. The map $u\mapsto[u]$ is the quotient by the phase, whose fibres are circles.</p>
-<p><strong>The residual phase is the rotation of the half-plane.</strong> Given the line, the flag is the choice of a ray inside it, and the circle of choices is the phase of $u$. <strong>The phase is therefore not a redundancy of the description: it is the half-plane of the flag</strong>, and the two readings of the same quotient — geometric and quantum — differ in what they call the fibre. This is developed in §<em>The Phase, the Hopf Fibration and the Flag</em>.</p>
+<p><strong>The residual phase is the rotation of the half-plane.</strong> Given the line, the flag is the choice of a ray inside it, and the circle of choices is the phase of $u$. <strong>The phase is therefore not a redundancy of the description: it is the half-plane of the flag</strong>, and the two readings of the same quotient — geometric and state-theoretic — differ in what they call the fibre. This is developed in §<em>The Phase, the Hopf Fibration and the Flag</em>.</p>
 <h3 id="the-dictionary">The Dictionary</h3>
 <div class="table-scroll"><table>
 <thead>
@@ -567,7 +567,7 @@ with the point at infinity for $u_{\blacktriangle}=0$.</p>
 </tr>
 </tbody>
 </table></div>
-<p><strong>Every row of the table is a point set, and no row is a vector space.</strong> The cone is a cone, the sphere is a sphere and the ball of the qubit is a ball: <strong>the carrier is a vector space and every one of its readings is not</strong>, which is the structural reason the operator article of this pair has no identity and no inverses.</p>
+<p><strong>Every row of the table is a point set, and no row is a vector space.</strong> The cone is a cone, the sphere is a sphere and the ball of the two-level state space is a ball: <strong>the carrier is a vector space and every one of its readings is not</strong>, which is the structural reason the operator article of this pair has no identity and no inverses.</p>
 <h2 id="the-bilinear-cone-and-the-segre-quadric">The Bilinear Cone and the Segre Quadric</h2>
 <p><strong>The rank-one operators form a cone in the four-dimensional operator space, and its projectivisation is a quadric with two rulings.</strong></p>
 <h3 id="the-cone">The Cone</h3>
@@ -658,7 +658,7 @@ $$
 t^{2}-x^{2}-y^{2}-z^{2}=0,\qquad t\ge0,
 $$
 and it is onto that cone; the trace is $\lVert u\rVert^{2}=2t$.</p>
-<p><em>Proof.</em> The determinant identity gives the equation, and the trace gives $2t=\lVert u\rVert^{2}\ge0$. Surjectivity: a nonzero point of the cone has $t&gt;0$ and $\lvert\vec x\rvert=t$, and a column of norm $\sqrt{2t}$ whose Bloch direction is $\vec x/t$ realizes it, as §<em>The Qubit and the Bloch Vector</em> shows.</p>
+<p><em>Proof.</em> The determinant identity gives the equation, and the trace gives $2t=\lVert u\rVert^{2}\ge0$. Surjectivity: a nonzero point of the cone has $t&gt;0$ and $\lvert\vec x\rvert=t$, and a column of norm $\sqrt{2t}$ whose Bloch direction is $\vec x/t$ realizes it, as §<em>The Two-Level State and the Bloch Vector</em> shows.</p>
 <p><strong>The dimension count.</strong> The cone is a cone over $S^{2}$, of real dimension three, and it sits inside the four-dimensional real space of Hermitian matrices as a hypersurface: the determinant is one real equation. <strong>The bilinear cone is of complex dimension three, that is real dimension six, and the two cones are of different sizes although both are cut by a determinant.</strong></p>
 <h3 id="the-two-cones-compared">The Two Cones Compared</h3>
 <div class="table-scroll"><table>
@@ -789,7 +789,7 @@ so $\Lambda$ preserves the quadratic form $Q(M)=t^{2}-\lvert\vec x\rvert^{2}$ of
 <p><strong>Proposition (the invariance of the two cones).</strong> For $A\in\mathrm{GL}_2(\mathbb{C})$ and $T\in\mathcal{C}$, the conjugate $ATA^{-1}$ is in $\mathcal{C}$; for $B\in\mathrm{GL}_2(\mathbb{C})$ and $M\in\mathcal{C}_{H}$, the matrix $BMB^{\dagger}$ is in $\mathcal{C}_{H}$.</p>
 <p><em>Proof.</em> $Au\digamma_{\mathrm{map}}^{\mathsf T}A^{-1}=(Au)(\digamma_{\mathrm{map}}^{\mathsf T}A^{-1})$ is rank one, and $Buu^{\dagger}B^{\dagger}=(Bu)(Bu)^{\dagger}$ is positive semidefinite of rank one.</p>
 <p><strong>Two invariance statements and two groups.</strong> The bilinear cone is invariant under conjugation, which is an action of the group on the operator space, and the Hermitian cone is invariant under congruence, which is another action of the same group. <strong>The two actions differ, and the difference is again the dagger</strong>: one uses $A^{-1}$ and the other $A^{\dagger}$.</p>
-<h2 id="the-qubit-and-the-bloch-vector">The Qubit and the Bloch Vector</h2>
+<h2 id="the-two-level-state-and-the-bloch-vector">The Two-Level State and the Bloch Vector</h2>
 <p><strong>The trace-one slice of the positive cone is a closed ball, its boundary is the Bloch sphere, and the pure states are the boundary.</strong></p>
 <h3 id="the-states">The States</h3>
 <p><strong>Definition.</strong> A <strong>state</strong> is a Hermitian positive semidefinite matrix $\rho$ of trace one. A state is <strong>pure</strong> when its rank is one and <strong>mixed</strong> otherwise.</p>
@@ -819,7 +819,7 @@ so $\rho$ is pure exactly when $\lvert\vec s\rvert=1$ and maximally mixed exactl
 <thead>
 <tr>
 <th>Mathematics</th>
-<th>Quantum reading</th>
+<th>State reading</th>
 </tr>
 </thead>
 <tbody>

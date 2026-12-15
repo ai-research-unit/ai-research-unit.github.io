@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>The Index Is the Tensor Factor: $S^{\otimes n}$, $\mathbb{B}^{\otimes n}\cong M_{2^n}(\mathbb{C})$, and the Count of Subsystems — Biquaternion Universe</title>
-  <meta name="description" content="A subsystem of a register is a factor of a tensor decomposition of its state space, and the number of qubits is the number of factors. The algebra alone…">
+  <meta name="description" content="A subsystem of a register is a factor of a tensor decomposition of its state space, and the number of two-level factors is the number of factors. The…">
   <link rel="stylesheet" href="../assets/css/base.css">
   <link rel="stylesheet" href="../assets/css/layout.css">
   <link rel="stylesheet" href="../assets/css/article.css">
@@ -73,12 +73,12 @@
       <div class="article-body">
         <h1 id="the-index-is-the-tensor-factor-math0-math1-and-the-count-of-subsystems"><strong>The Index Is the Tensor Factor: $S^{\otimes n}$, $\mathbb{B}^{\otimes n}\cong M_{2^n}(\mathbb{C})$, and the Count of Subsystems</strong></h1>
 <h2 id="introduction">Introduction</h2>
-<p><strong>A subsystem of a register is a factor of a tensor decomposition of its state space, and the number of qubits is the number of factors.</strong> The algebra alone does not fix that number. What fixes it is the pair of spaces</p>
+<p><strong>A subsystem of a register is a factor of a tensor decomposition of its state space, and the number of two-level factors is the number of factors.</strong> The algebra alone does not fix that number. What fixes it is the pair of spaces</p>
 <p>$$
 S^{\otimes n}=\mathbb{C}^{2^{n}},\qquad \operatorname{End}_{\mathbb{C}}\bigl(S^{\otimes n}\bigr)=\mathbb{B}^{\otimes n}\cong M_{2^{n}}(\mathbb{C}),
 $$</p>
 <p>together with the tensor decomposition that is part of the structure and not a consequence of the algebra. The degree is $d=2^{n}$; the number of subsystems is $n$; and the two numbers are related by the exponent, not by an isomorphism.</p>
-<p>The article proves the two identities, gives the degree table, and then states the two facts that make the reading precise: a subsystem is a cut of the index set, and the tensor decomposition of a matrix algebra is finer than its isomorphism type, so that the qubit structure has to be declared. It is the anchor for <a href="the-register-is-a-peirce-family.html">the register as a Peirce family</a>, which reads the same structure in a basis.</p>
+<p>The article proves the two identities, gives the degree table, and then states the two facts that make the reading precise: a subsystem is a cut of the index set, and the tensor decomposition of a matrix algebra is finer than its isomorphism type, so that the two-level factor structure has to be declared. It is the anchor for <a href="the-register-is-a-peirce-family.html">the register as a Peirce family</a>, which reads the same structure in a basis.</p>
 <h2 id="the-two-spaces">The Two Spaces</h2>
 <p><strong>The module.</strong> $S=\mathbb{C}^{2}$ is the defining module of $\mathbb{B}\cong M_{2}(\mathbb{C})$. The tensor power $S^{\otimes n}$ is the $n$-fold tensor product over $\mathbb{C}$, of complex dimension $2^{n}$, with the product basis</p>
 <p>$$
@@ -194,12 +194,12 @@ $$</p>
 </tr>
 </tbody>
 </table></div>
-<p><strong>What the count is for.</strong> Each bipartition is one way of asking for a reduced state, a partial trace, or an entanglement measure. At $n=2$ there is exactly one question, which is why the two-qubit literature never has to say <em>which</em> cut it means. At $n=3$ there are three, and the three reduced states of a three-qubit state are three different objects. Nothing in the algebra chooses among them.</p>
+<p><strong>What the count is for.</strong> Each bipartition is one way of asking for a reduced state, a partial trace, or an entanglement measure. At $n=2$ there is exactly one question, which is why the two-factor literature never has to say <em>which</em> cut it means. At $n=3$ there are three, and the three reduced states of a three-factor state are three different objects. Nothing in the algebra chooses among them.</p>
 <p><strong>Tripartitions.</strong> For three subsystems the count is the number of partitions of $I$ into three nonempty parts, the Stirling number $S(n,3)$: at $n=3$ it is one, at $n=4$ it is six, at $n=5$ it is twenty-five. The growth is the same combinatorial growth that makes the multi-partite classification proliferate, and it has nothing to do with the algebra.</p>
 <h2 id="the-decomposition-is-data-not-a-consequence">The Decomposition Is Data, Not a Consequence</h2>
 <p><strong>The point.</strong> An isomorphism $\mathbb{B}^{\otimes n}\cong M_{2^{n}}(\mathbb{C})$ does not exhibit a tensor decomposition: it exhibits <em>one</em>, and there are others. A tensor decomposition of a matrix algebra is a pair of commuting subalgebras $A,B$ with $A\cong M_{d_{1}}$, $B\cong M_{d_{2}}$, $A\otimes B=M_{d_{1}d_{2}}$ and $d_{1}d_{2}=d$. The algebra $M_{d}(\mathbb{C})$ alone does not name its factors.</p>
-<p><strong>The sharp counterexample.</strong> $M_{6}(\mathbb{C})\cong M_{2}(\mathbb{C})\otimes M_{3}(\mathbb{C})$. The factorization is genuine, and the degree six is not a power of two: there is no number of qubits whose register is a six-dimensional algebra. The factorization is therefore not a qubit decomposition, and no amount of algebra turns it into one. A register of qubits is a decomposition into factors of degree two, and that is an extra condition on the decomposition, not on the algebra.</p>
-<p><strong>The consequence for the reading.</strong> A statement about a multi-qubit system is a statement about a <em>decorated</em> algebra: the algebra together with a decomposition into $n$ factors of degree two. Equivalently, it is a statement about the index set $I$ and the tensor product over it. This is why the present article is written about the index and not only about $M_{2^{n}}(\mathbb{C})$.</p>
+<p><strong>The sharp counterexample.</strong> $M_{6}(\mathbb{C})\cong M_{2}(\mathbb{C})\otimes M_{3}(\mathbb{C})$. The factorization is genuine, and the degree six is not a power of two: there is no number of two-level factors whose register is a six-dimensional algebra. The factorization is therefore not a two-level decomposition, and no amount of algebra turns it into one. A register of two-level factors is a decomposition into factors of degree two, and that is an extra condition on the decomposition, not on the algebra.</p>
+<p><strong>The consequence for the reading.</strong> A statement about a multi-factor system is a statement about a <em>decorated</em> algebra: the algebra together with a decomposition into $n$ factors of degree two. Equivalently, it is a statement about the index set $I$ and the tensor product over it. This is why the present article is written about the index and not only about $M_{2^{n}}(\mathbb{C})$.</p>
 <p><strong>Two decompositions are related by a basis change.</strong> If $\mathbb{B}^{\otimes n}=A\otimes B=A'\otimes B'$ are two decompositions with the same factor degrees, the two are related by a change of basis of $S^{\otimes n}$, and that change is in general not a product of changes in the two factors. The set of decompositions is a homogeneous space under the unitary group, of real dimension $2d^{2}-2(d_{1}^{2}+d_{2}^{2})$ at degree $d=d_{1}d_{2}$; at $d=4$, $d_{1}=d_{2}=2$, the dimension is $32-16=16$. Sixteen real parameters of ambiguity, and no experiment fixes them without a convention. The convention is the declared basis.</p>
 <h2 id="what-the-article-does-not-do">What the Article Does Not Do</h2>
 <ul>
@@ -219,7 +219,7 @@ $$</p>
 <tbody>
 <tr>
 <td>$n$</td>
-<td>number of qubits, of tensor factors, of subsystems</td>
+<td>number of two-level factors, of tensor factors, of subsystems</td>
 </tr>
 <tr>
 <td>$d=2^{n}$</td>
