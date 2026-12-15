@@ -420,19 +420,19 @@
 
 <a href="../articles_physics/the-classical-fluid-thermodynamics-a-barotropic-fluid-is-isentropic-and-the-heat-it-cannot-convert.html">The Classical Fluid's Thermodynamics: A Barotropic Fluid Is Isentropic, and the Heat It Cannot Convert</a>
 
-### The Informational Sector: The Generic-Model Instance, Field Registers and Information Thermodynamics
+### The Informational Sector: The Action, the Lagrangian and the Generic Model's Contribution
 
-<a href="../articles_physics/the-informational-sector-multi-qubit-composition-entanglement-and-entropy.html">The Informational Sector: Multi-Qubit Composition, Entanglement and Entropy</a>
+<a href="../articles_physics/the-action-and-the-informational-sector-what-the-lagrangian-fixes-and-what-the-state-adds.html">The Action and the Informational Sector: What the Lagrangian Fixes and What the State Adds</a>
+
+<a href="../articles_physics/what-the-promotion-adds-to-the-informational-sector-peierls-brackets-commutators-and-the-state.html">What the Promotion Adds to the Informational Sector: Peierls Brackets, Commutators and the State</a>
+
+<a href="../articles_physics/the-field-equation-and-the-informational-sector-the-dynamics-the-state-obeys.html">The Field Equation and the Informational Sector: The Dynamics the State Obeys</a>
+
+<a href="../articles_physics/the-fluid-equations-and-the-informational-sector-the-local-entropy-current.html">The Fluid Equations and the Informational Sector: The Local Entropy Current</a>
+
+<a href="../articles_physics/the-thermodynamic-closure-and-the-informational-sector-coarse-graining-and-kms.html">The Thermodynamic Closure and the Informational Sector: Coarse-Graining and KMS</a>
 
 <a href="../articles_physics/exercise-the-four-corners-of-a-two-qubit-state.html">Exercise: The Four Corners of a Two-Qubit State</a>
-
-<a href="../articles_physics/atoms-before-qubits-the-multi-qubit-register.html">Atoms Before Qubits: The Single-Occupancy Constraint of the Multi-Qubit Register</a>
-
-<a href="../articles_physics/the-modes-are-the-factors-of-a-multi-qubit-register.html">The Modes Are the Factors: A Fermion Field as a Multi-Qubit Register</a>
-
-<a href="../articles_physics/landauers-principle-and-the-material-informational-exchange-in-biquaternionic-form.html">Landauer's Principle and the Material–Informational Exchange in Biquaternionic Form</a>
-
-<a href="../articles_physics/maxwells-demon-and-the-informational-sector-in-biquaternionic-form.html">Maxwell's Demon and the Informational Sector in Biquaternionic Form</a>
 
 ### Neighbouring Objects, Deformations and Branches Not Taken
 

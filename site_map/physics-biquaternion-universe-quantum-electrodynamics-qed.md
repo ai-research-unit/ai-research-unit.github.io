@@ -158,8 +158,6 @@
 
 <a href="../articles_physics/subluminal-and-superluminal-electromagnetic-waves-in-biquaternionic-form.html">Subluminal and Superluminal Electromagnetic Waves in Biquaternionic Form</a>
 
-#### Branches Not Taken
-
 ### The Particular Cases
 
 <a href="../articles_physics/the-complex-potential-of-a-self-dual-maxwell-field.html">The Complex Potential of a Self-Dual Maxwell Field</a>
@@ -189,6 +187,8 @@
 <a href="../articles_physics/exercise-the-retarded-potentials-and-the-greens-function.html">Exercise: The Retarded Potentials and the Green's Function</a>
 
 <a href="../articles_physics/the-complex-displaced-singularity-and-the-circle-electron.html">The Complex-Displaced Singularity and the Circle Electron</a>
+
+#### Branches Not Taken
 
 ### Approximations
 

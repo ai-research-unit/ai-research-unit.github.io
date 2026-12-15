@@ -124,8 +124,8 @@ This is the complete linear-algebraic content of the protocol: the maximally ent
 
 ## Relation with the Other Articles
 
-- The general bipartite background is *Bipartite Entanglement: Schmidt Decomposition, Reduced States and the Cut Bound* in this subsection.
-- The Weyl operators and their commutation relations are the $d$-dimensional case of *Mutually Unbiased Bases and the Kochen–Specker Obstruction* in this subsection.
+- The general bipartite background is *Bipartite Entanglement: Schmidt Decomposition, Reduced States and the Cut Bound* in this category.
+- The Weyl operators and their commutation relations are the $d$-dimensional case of *Mutually Unbiased Bases and the Kochen–Specker Obstruction* in this category.
 - The channel side of the same maps is *Completely Positive Maps of a Hermitian Algebra with Hermitian Adjoint*; the biquaternion protocols are *Biquaternion Information Protocols: No-Cloning, Teleportation and Error Correction* in Part VI; the biquaternion measurement theory is *Biquaternion Measurements: POVMs, Effects and the Positive Cone*.
 
 ## Summary

@@ -4,7 +4,20 @@
 
 Information theory counts the number of bits needed to describe, transmit or recover a finite object. Its central quantity is the Shannon entropy, the average surprise of a finite random variable; its central asymptotic statements are the source-coding theorem, which identifies the entropy as the compressed rate of a source, and the noisy-channel coding theorem, which identifies the capacity as the largest rate of reliable transmission. This article is the lead of the category: it fixes the definitions, the inequalities and the coding statements used by the other articles, and it is the public statement of the Shannon entropy cited by *The Probabilistic Method* and the rate and capacity deferred by *Linear Codes over Finite Fields*.
 
-**Scope and division of labour.** This article is the general classical Shannon/asymptotic home. The [biquaternion information-theory series](biquaternion-information-theory-states-entropy-and-relative-entropy.html) is the particular-case lift of these classical/asymptotic statements only; its finite-dimensional state core (channels, measurements, registers, protocols, Holevo/discord) has no upstream in this category and is owned by Part VI.
+**Scope and division of labour.** This article is the general classical Shannon/asymptotic home. The [biquaternion information-theory series](biquaternion-information-theory-states-entropy-and-relative-entropy.html) is the particular-case lift of these classical/asymptotic statements only; its finite-dimensional state core (channels, measurements, registers, protocols, Holevo/discord) has no upstream in this category and is owned by Part VI. The general-dimension theorem articles (Schmidt decomposition, MUB/Kochen–Specker, no-cloning/no-deleting, Bell operator bounds) are physics-owned and are not lifted from this category.
+
+**Order of the 14.** The category has three wings that the menu's `Theory`, `* Theory` and `Applications` groups do not separate: classical Shannon and the asymptotic theorems (articles 1–3, 9–14), operator-algebra thermality and the modular flow (4–6), and tensor rank and the asymptotic spectrum (7–8). This article is the lead of the first wing and of the category.
+
+**Conventions of the information-theory category.**
+
+| Item | Convention |
+|---|---|
+| Entropy base | Bits in Part III classical and coding statements; nats in the biquaternion series; $1$ bit $=\ln 2$ nats; every display names the base when it is not the article's default |
+| State | A distribution $p$ in Part III; a positive Hermitian element $\tilde\rho\in\mathbb B_\Psi$ with $2\,\mathrm{Sc}\,\tilde\rho=1$ in the biquaternion series and physics (physics also writes $\tilde{Ϛ}_\Psi$ for the same object) |
+| Trace | $2\,\mathrm{Sc}$ on one factor; $2^n\,\mathrm{Sc}$ on $\mathbb B^{\otimes n}$ equals the matrix trace of $M_{2^n}(\mathbb C)$ |
+| Channel | A stochastic channel in Part III; a completely positive trace-preserving map in the biquaternion series and physics |
+| Relative entropy | Shannon $D(p\|q)$ in Part III; the Umegaki form $2\,\mathrm{Sc}\,\tilde\rho(\log\tilde\rho-\log\sigma)$ in the biquaternion series |
+| Informational sector | The Hermitian slice $\mathbb B_\Psi$ when the algebra is meant; the physics construction and menu subsection also use the phrase, and the two uses are distinguished by context |
 
 Logarithms in this article are base $2$ unless stated otherwise; the unit is the **bit**. The probabilistic background is *Measure-Theoretic Probability*, and the ergodic form of entropy is *Entropy Rates and the Shannon–McMillan–Breiman Theorem*.
 

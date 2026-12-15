@@ -7,7 +7,7 @@
 
 Entanglement is not the whole of quantum correlation. There are separable states — states that can be prepared by local operations and classical communication, with no entanglement at all — whose correlations still cannot be reproduced by any classical probability distribution over local measurement outcomes. The quantity that measures this residual quantumness is the **quantum discord**, defined as the difference between two ways of quantifying the mutual information of a bipartite state: the quantum mutual information, which is symmetric, and the classical mutual information, which requires a measurement and is not. Discord is zero exactly for the states that are classically correlated, and it is positive for many separable states.
 
-This article develops discord in the biquaternion framework. The bipartite setting is the tensor-product algebra $\mathbb{B}\otimes\mathbb{B}\cong M_4(\mathbb{C})$, whose states are the normalised positive elements of $\mathbb{B}_{\Psi}^{\otimes2}$; the reduction over one factor, the marginal states, and the bipartite entropy are fixed by the companion articles on entanglement in this subcategory. The mutual information is
+This article develops discord in the biquaternion framework. The bipartite setting is the tensor-product algebra $\mathbb{B}\otimes\mathbb{B}\cong M_4(\mathbb{C})$, whose states are the normalised positive elements of $\mathbb{B}_{\Psi}^{\otimes2}$; the reduction over one factor, the marginal states, and the bipartite entropy are fixed by the companion articles on entanglement in this category. The mutual information is
 
 $$
 I(A:B) = S(\tilde{Ϛ}_{\Psi,A}) + S(\tilde{Ϛ}_{\Psi,B}) - S(\tilde{Ϛ}_{\Psi,AB}),
@@ -36,7 +36,7 @@ $$
 2\,\mathrm{S}_2(a\otimes b) = a\,2\,\mathrm{S}(b), \qquad 2\,\mathrm{S}_1(a\otimes b) = b\,2\,\mathrm{S}(a),
 $$
 
-extended linearly, so that $\tilde{Ϛ}_{\Psi,A} = 2\,\mathrm{S}_B\tilde{Ϛ}_{\Psi,AB}$ and $\tilde{Ϛ}_{\Psi,B} = 2\,\mathrm{S}_A\tilde{Ϛ}_{\Psi,AB}$ are single-qubit states. These are the conventions of the companion article *Entangled Subsystems in the Biquaternion Framework*; the exercise *Exercise: The Reduced State of an Entangled Subsystem* works them explicitly.
+extended linearly, so that $\tilde{Ϛ}_{\Psi,A} = 2\,\mathrm{S}_B\tilde{Ϛ}_{\Psi,AB}$ and $\tilde{Ϛ}_{\Psi,B} = 2\,\mathrm{S}_A\tilde{Ϛ}_{\Psi,AB}$ are single-qubit states. These are the conventions of the companion article *Entangled Subsystems in the Biquaternion Framework*; the exercise [Entangled Subsystems in the Biquaternion Framework](entangled-subsystems-in-the-biquaternion-framework.html) works them explicitly.
 
 ### The quantum mutual information
 
@@ -302,4 +302,5 @@ with marginals $\tilde{Ϛ}_{\Psi,A} = \tilde{Ϛ}_{\Psi,B} = \tfrac12 e_t$ and en
 - K. Modi, A. Brodutch, H. Cable, T. Paterek, and V. Vedral, "The classical-quantum boundary for correlations: discord and related measures," *Reviews of Modern Physics* **84** (2012) 1655–1707, for the review of discord and its operational interpretations.
 - R. Horodecki, P. Horodecki, M. Horodecki, and K. Horodecki, "Quantum entanglement," *Reviews of Modern Physics* **81** (2009) 865–942, for the separability criteria, including the Bell-diagonal case.
 - Michael A. Nielsen and Isaac L. Chuang, *Quantum Computation and Quantum Information* (Cambridge, 2000), for the partial trace, the mutual information, and the data-processing inequality.
-- The companion articles of this series: Entangled Subsystems in the Biquaternion Framework, *The Bell Basis as the Idempotent Basis of $\mathbb{B}\otimes\mathbb{B}$*, Exercise: The Reduced State of an Entangled Subsystem, and Exercise: Entanglement Entropy and the Partial Trace.
+- [Biquaternion Accessible Information: The Holevo Bound and Discord](../articles_maths/biquaternion-accessible-information-the-holevo-bound-and-discord.html), the mathematics primary for the Holevo quantity and the discord upper term.
+- The companion articles of this series: [Entangled Subsystems in the Biquaternion Framework](entangled-subsystems-in-the-biquaternion-framework.html), [The Bell Basis as the Idempotent Basis of $\mathbb{B}\otimes\mathbb{B}$](the-bell-basis-as-the-idempotent-basis-of-b-tensor-b.html), [Entangled Subsystems in the Biquaternion Framework](entangled-subsystems-in-the-biquaternion-framework.html), and [The Informational Sector: Multi-Qubit Composition, Entanglement and Entropy](the-informational-sector-multi-qubit-composition-entanglement-and-entropy.html).

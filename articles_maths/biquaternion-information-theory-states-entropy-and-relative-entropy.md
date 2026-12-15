@@ -4,7 +4,20 @@
 
 This is the lead article of the Biquaternion Information Theory sub-subcategory. It fixes the objects that every later article uses: the Hermitian slice of the biquaternion algebra, the positive cone, the normalised states, the von Neumann entropy, and the relative entropy. All definitions are given inside the biquaternion algebra, so no result of the general information-theory category is assumed.
 
-**Scope and division of labour.** This series is a purely mathematical treatment of finite-dimensional information theory in the biquaternion algebra and the lift of the Part III classical/asymptotic results. Every definition and proof is stated inside the algebra; no physical model or interpretation is used as a hypothesis. Part III is upstream only for the classical/asymptotic statements, not for the finite-dimensional core.
+**Scope and division of labour.** This series is a purely mathematical treatment of finite-dimensional information theory in the biquaternion algebra and the lift of the Part III classical/asymptotic results. Every definition and proof is stated inside the algebra; no physical model or interpretation is used as a hypothesis. Part III is upstream only for the classical/asymptotic statements, not for the finite-dimensional core. The general-dimension theorem articles (Schmidt decomposition, MUB/Kochen–Specker, no-cloning/no-deleting, Bell operator bounds) are physics-owned and are not lifted from this series.
+
+**Order of the 20.** The series has three wings: the seven core articles (states, channels, measurements, registers, entropy inequalities, accessible information, protocols), the four thermal articles (Gibbs, KMS and modular flow, temperature as a period, information thermodynamics) and the nine lifts of Part III (entropy rates and tensor powers, large deviations, tensor rank and spectrum, spectral points, description length and prefix codes, codes and capacity, method of types, Shearer's inequality, bit accounting). Three of the nine lifts are adapted in physics (entropy rates, large deviations, codes); the other six are mathematics-only. Two Part III articles have no biquaternion lift (`information-theory-entropy-rate-and-capacity` and `asymptotic-entropy-of-random-walks-and-amenability`), and the seven core articles plus the information-thermodynamics article have no Part III upstream; these asymmetries are deliberate.
+
+**Conventions of the biquaternion series.**
+
+| Item | Convention |
+|---|---|
+| Entropy base | Nats in the algebra and thermodynamic statements; bits are displayed as $S/\ln 2$; $1$ bit $=\ln 2$ nats; every display names the base when it is not the article's default |
+| State | Positive Hermitian element $\tilde\rho\in\mathbb B_\Psi$ with $2\,\mathrm{Sc}\,\tilde\rho=1$; physics also writes $\tilde{Ϛ}_\Psi$ for the same object |
+| Trace | $2\,\mathrm{Sc}$ on one factor; $2^n\,\mathrm{Sc}$ on $\mathbb B^{\otimes n}$ equals the matrix trace of $M_{2^n}(\mathbb C)$ |
+| Channel | Completely positive trace-preserving map |
+| Relative entropy | Umegaki form $2\,\mathrm{Sc}\,\tilde\rho(\log\tilde\rho-\log\sigma)$ in nats |
+| Informational sector | The Hermitian slice $\mathbb B_\Psi$ when the algebra is meant; the physics construction and menu subsection also use the phrase, and the two uses are distinguished by context |
 
 The convention of the algebra is that of *Introduction to the Algebra of Biquaternions* and *The Biquaternion Algebra as a JB-Algebra*. Thus
 $$

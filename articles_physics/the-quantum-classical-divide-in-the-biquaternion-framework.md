@@ -82,7 +82,7 @@ $$
 p(i,j) = \mathrm{Tr}\!\left(\bigl(\tilde\Pi_{\mathrm{id},A}^{(i)}\otimes \tilde\Pi_{\mathrm{id},B}^{(j)}\bigr)\circ \tilde{Ϛ}_{\Psi}\right),
 $$
 
-where $\tilde\Pi_{\mathrm{id},A}^{(i)}$ and $\tilde\Pi_{\mathrm{id},B}^{(j)}$ are the idempotents corresponding to the measurement outcomes. The joint distribution is the normalised Hermitian form of the state with a **product of two idempotents**, read as the Hermitian pairing. The pattern is exactly the one used in *Exercise: The CHSH Inequality and Tsirelson's Bound*, question 4: the Born rule applied twice, with the joint probability being the tensor-product Hermitian form of the state with the joint idempotent, read as the Hermitian pairing. The result is a **statistical correlation** between the two outcomes.
+where $\tilde\Pi_{\mathrm{id},A}^{(i)}$ and $\tilde\Pi_{\mathrm{id},B}^{(j)}$ are the idempotents corresponding to the measurement outcomes. The joint distribution is the normalised Hermitian form of the state with a **product of two idempotents**, read as the Hermitian pairing. The pattern is exactly the one used in [Operator Correlation Bounds and the Bell Inequality](operator-correlation-bounds-and-the-bell-inequality.html), question 4: the Born rule applied twice, with the joint probability being the tensor-product Hermitian form of the state with the joint idempotent, read as the Hermitian pairing. The result is a **statistical correlation** between the two outcomes.
 
 **Classical non-separability: one idempotent, one $*$-unitary.** A bipartite state $\tilde{Ϛ}_{\Psi}$ on $\mathbb{B}\otimes\mathbb{B}$ undergoes one $*$-unitary filtering operation on partition $A$ and one projective measurement on partition $B$. The conditional probability of outcome $j$ given filter setting $k$ is
 
@@ -122,7 +122,7 @@ $$
 \tilde\Pi_{\mathrm{id,singlet}} = \tfrac{1}{4}\left(e_t\otimes e_t + \vec e_x\otimes \vec e_x + \vec e_y\otimes \vec e_y + \vec e_z\otimes \vec e_z\right),
 $$
 
-and the joint probability is the normalised Hermitian form, read as the normalised Hermitian form with $\tilde\Pi_{\mathrm{id},A}(\vec a)\otimes \tilde\Pi_{\mathrm{id},B}(\vec b)$, read as the Hermitian pairing, where $\vec a$ and $\vec b$ are unit vectors along the two measured directions. This is the case treated in *Exercise: Entanglement Entropy and the Partial Trace*.
+and the joint probability is the normalised Hermitian form, read as the normalised Hermitian form with $\tilde\Pi_{\mathrm{id},A}(\vec a)\otimes \tilde\Pi_{\mathrm{id},B}(\vec b)$, read as the Hermitian pairing, where $\vec a$ and $\vec b$ are unit vectors along the two measured directions. This is the case treated in [The Informational Sector: Multi-Qubit Composition, Entanglement and Entropy](the-informational-sector-multi-qubit-composition-entanglement-and-entropy.html).
 
 ### Subset IIa: Single excitation split by a beam splitter
 

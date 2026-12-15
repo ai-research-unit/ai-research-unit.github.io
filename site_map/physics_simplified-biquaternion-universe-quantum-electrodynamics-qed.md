@@ -158,8 +158,6 @@
 
 <a href="../articles_physics_simplified/subluminal-and-superluminal-electromagnetic-waves-in-biquaternionic-form_simplified.html">Subluminal and Superluminal Electromagnetic Waves in Biquaternionic Form (simplified)</a>
 
-#### Branches Not Taken
-
 ### The Particular Cases
 
 <a href="../articles_physics_simplified/the-complex-potential-of-a-self-dual-maxwell-field_simplified.html">The Complex Potential of a Self-Dual Maxwell Field (simplified)</a>
@@ -191,6 +189,8 @@
 <a href="../articles_physics_simplified/the-complex-displaced-singularity-and-the-circle-electron_simplified.html">The Complex-Displaced Singularity and the Circle Electron (simplified)</a>
 
 <a href="../articles_physics_simplified/the-electron-clock-as-a-literal-object_simplified.html">The Electron Clock as a Literal Object: What the Path Supplies and What It Cannot (simplified)</a>
+
+#### Branches Not Taken
 
 ### Approximations
 

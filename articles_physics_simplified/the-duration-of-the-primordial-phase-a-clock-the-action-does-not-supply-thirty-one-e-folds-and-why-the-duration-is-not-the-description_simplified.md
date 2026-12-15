@@ -1,6 +1,6 @@
 # __The Duration of the Primordial Phase: A Clock the Action Does Not Supply, Thirty-One E-Folds, and Why the Duration Is Not the Description (simplified)__
 
-----> <a href="../articles_physics/the-duration-of-the-primordial-phase-a-clock-the-action-does-not-supply-thirty-two-e-folds-and-why-the-duration-is-not-the-description.html">Full version of this article</a>
+----> <a href="../articles_physics/the-duration-of-the-primordial-phase-a-clock-the-action-does-not-supply-thirty-one-e-folds-and-why-the-duration-is-not-the-description.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
 We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.

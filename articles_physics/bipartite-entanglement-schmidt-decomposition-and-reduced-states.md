@@ -122,7 +122,7 @@ The pure-state identity $S(\rho_A)=S(\rho_B)$ is the sharpest form of the cut bo
 - The general partial trace is *The Partial Trace Is a Sum of Corners: What a Multi-Factor Reduction Discards*, where the trace is computed as a sum of corners on a $2+2$ decomposition.
 - The biquaternion register case is *Biquaternion Registers: Tensor Products, Partial Trace and Entanglement* in Part VI; the two-factor concurrence and its forms are *The Three Forms on the Square: Nine Pairings, Two Invariants, and the Multi-Factor Concurrence*.
 - The entropy inequalities used in the last proposition are *Biquaternion Entropy Inequalities: Subadditivity, Monogamy and the Cut Bound* in Part VI.
-- The measurement side of the same tensor product is *Mutually Unbiased Bases and the Kochen–Specker Obstruction* in this subsection.
+- The measurement side of the same tensor product is *Mutually Unbiased Bases and the Kochen–Specker Obstruction* in this category.
 
 ## Summary
 

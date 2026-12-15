@@ -175,7 +175,7 @@ $$
 
 the **data-processing inequality** for the quantum mutual information: processing the quantum system cannot increase the information it shares with the register. Applying it to the state of the previous section and using $I(X:Q)=\xi$ gives the bound.
 
-Both steps are standard. The first is the Stinespring form of a measurement, developed in this subcategory in the article on quantum channels; the second is a theorem about the relative entropy, whose standard form is that $S(Ξ(\rho)\|Ξ(\sigma))\leq S(\rho\|\sigma)$ for a trace-preserving completely positive map, together with the identity $I(X:Q) = S(\rho_{XQ}\|\rho_X\otimes\rho_Q)$. The biquaternion transcription changes the vocabulary — states and effects are elements of $\mathbb{B}_{\Psi}$, the channel is a completely positive map on $\mathbb{B}\cong M_2(\mathbb{C})$ — but not the content.
+Both steps are standard. The first is the Stinespring form of a measurement, developed in this category in the article on quantum channels; the second is a theorem about the relative entropy, whose standard form is that $S(Ξ(\rho)\|Ξ(\sigma))\leq S(\rho\|\sigma)$ for a trace-preserving completely positive map, together with the identity $I(X:Q) = S(\rho_{XQ}\|\rho_X\otimes\rho_Q)$. The biquaternion transcription changes the vocabulary — states and effects are elements of $\mathbb{B}_{\Psi}$, the channel is a completely positive map on $\mathbb{B}\cong M_2(\mathbb{C})$ — but not the content.
 
 ### The biquaternion reading of the bound
 
