@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Thermality: The KMS Condition and the Modular Flow — Biquaternion Universe</title>
+  <meta name="description" content="Thermality is the condition that a state of a quantum or operator-algebraic system behaves as a Gibbs state at inverse temperature. Its algebraic…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="thermality-the-kms-condition-and-the-modular-flow"><strong>Thermality: The KMS Condition and the Modular Flow</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>Thermality is the condition that a state of a quantum or operator-algebraic system behaves as a Gibbs state at inverse temperature $\beta$. Its algebraic expression is the Kubo–Martin–Schwinger (KMS) condition: the two-point function continues analytically to a strip of width $\beta$, with the boundary values exchanged by the trace. For a general state the modular flow of Tomita–Takesaki gives the canonical one-parameter group of automorphisms, and the KMS condition characterises the states whose modular flow is the thermal flow. This article is the synthesis of the Gibbs, partition-function and thermal-time material; the operator-algebraic KMS and Tomita–Takesaki theory itself belongs to the Part II articles <em>The Modular Operator and Tomita–Takesaki Theory</em> and <em>The Modular Group and the KMS Condition</em> and is cited, not restated.</p>
+<h2 id="gibbs-states-and-the-kms-condition">Gibbs states and the KMS condition</h2>
+<p><strong>Definition.</strong> Let $\mathcal A$ be a finite-dimensional algebra (or a type I factor) and let $H$ be a self-adjoint Hamiltonian with discrete spectrum. The <strong>Gibbs state</strong> at inverse temperature $\beta&gt;0$ is the density matrix</p>
+<p>$$
+\rho_\beta=\frac{e^{-\beta H}}{Z(\beta)},\qquad Z(\beta)=\operatorname{Tr}(e^{-\beta H}).
+$$</p>
+<p>The <strong>partition function</strong> is $Z(\beta)$ and the <strong>free energy</strong> is $F(\beta)=-\beta^{-1}\log Z(\beta)$.</p>
+<p><strong>Definition (KMS condition).</strong> A state $\omega$ on a $C^*$-algebra $\mathcal A$ satisfies the <strong>KMS condition</strong> at $\beta\in\mathbb R$ for a one-parameter group $\sigma_t$ of automorphisms if for all $a,b\in\mathcal A$ the function</p>
+<p>$$
+F_{a,b}(t)=\omega(a\sigma_t(b))
+$$</p>
+<p>has an analytic continuation to the strip $0&lt;\operatorname{Im}z&lt;\beta$ that is continuous and bounded on the closure and satisfies the boundary condition</p>
+<p>$$
+F_{a,b}(t+i\beta)=\omega(\sigma_{t}(b)a).
+$$</p>
+<p>In the finite-dimensional case $\omega=\operatorname{Tr}(\rho_\beta\,\cdot)$ and $\sigma_t(a)=e^{itH}ae^{-itH}$ satisfy the KMS condition at $\beta$, as one checks by inserting the trace and using cyclicity.</p>
+<p><strong>Theorem (KMS as thermality).</strong> For a type I factor with Hamiltonian $H$, the unique KMS state at $\beta$ for the modular group is the Gibbs state $\rho_\beta$. For a general von Neumann algebra with a faithful normal state, the modular group $\sigma_t=\operatorname{Ad}\Delta^{it}$ satisfies the KMS condition at $\beta=1$ for the state itself; rescaling the modular group by $\beta$ gives the KMS condition at $\beta$. Thus the modular flow is the thermal flow with inverse temperature equal to its period.</p>
+<p><em>Proof (sketch).</em> The finite-dimensional statement is the cyclicity of the trace. In general, the modular operator $\Delta$ and the modular conjugation $J$ satisfy $\Delta^{it}a\Delta^{-it}=\sigma_t(a)$, and the KMS condition at $1$ is the boundary-value relation of the modular theory. Rescaling $\sigma_t\mapsto\sigma_{\beta t}$ multiplies the analyticity strip width by $\beta$.</p>
+<p><strong>Proposition (modular Hamiltonian).</strong> If $\rho_\beta$ is faithful, the <strong>modular Hamiltonian</strong> is $K=-\log\rho_\beta$, and the modular flow is $\sigma_t(a)=e^{itK}ae^{-itK}$. On a finite-dimensional space $K=\beta H+\log Z(\beta)\mathbf 1$.</p>
+<h2 id="temperature-as-a-period">Temperature as a period</h2>
+<p>In the imaginary-time formalism the inverse temperature $\beta$ is the circumference of the thermal circle. A thermal two-point function is a periodic function of imaginary time with period $\beta$, and the Matsubara frequencies are $2\pi n/\beta$. In the modular language the generator of the modular flow has a period in imaginary time equal to $\beta$; the KMS condition is precisely the statement that the analytically continued thermal correlation functions are periodic in imaginary time.</p>
+<p><strong>Definition.</strong> The <strong>thermal time hypothesis</strong> states that the physical time of a generally covariant system is the flow generated by the modular Hamiltonian of its state, so that a thermal state defines a time direction. The mathematical content used here is the identification of the modular group with the thermal flow and of $\beta$ with its imaginary-time period.</p>
+<p><strong>Theorem (thermal circle).</strong> For a Gibbs state at inverse temperature $\beta$ the Euclidean (imaginary-time) correlation functions are periodic with period $\beta$; conversely a KMS state at $\beta$ has boundary condition $F(t+i\beta)=$ the opposite ordering, which is the algebraic form of the periodicity.</p>
+<h2 id="summary">Summary</h2>
+<p>The Gibbs state $\rho_\beta=e^{-\beta H}/Z$ is the thermal state at inverse temperature $\beta$, with partition function $Z$ and free energy $F$. The KMS condition is the analytic boundary condition $F(t+i\beta)=\omega(\sigma_t(b)a)$ that characterises thermal equilibrium. The modular operator and modular conjugation of Tomita–Takesaki produce the modular flow, which satisfies KMS at $1$ and, after rescaling, the KMS condition at $\beta$; thus the modular flow is the thermal flow and $\beta$ is its imaginary-time period. The operator-algebraic theory is in Part II; this article records the thermal synthesis.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\beta$</td>
+<td>Inverse temperature</td>
+</tr>
+<tr>
+<td>$H$</td>
+<td>Hamiltonian</td>
+</tr>
+<tr>
+<td>$\rho_\beta$</td>
+<td>Gibbs state</td>
+</tr>
+<tr>
+<td>$Z(\beta)$</td>
+<td>Partition function</td>
+</tr>
+<tr>
+<td>$F(\beta)$</td>
+<td>Free energy</td>
+</tr>
+<tr>
+<td>$\omega$</td>
+<td>State on the algebra</td>
+</tr>
+<tr>
+<td>$\sigma_t$</td>
+<td>Modular/thermal automorphism group</td>
+</tr>
+<tr>
+<td>$\Delta$, $J$</td>
+<td>Modular operator and modular conjugation</td>
+</tr>
+<tr>
+<td>KMS</td>
+<td>Kubo–Martin–Schwinger condition</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li>Rudolf Haag, <em>Local Quantum Physics</em> (Springer, 2nd ed. 1996), for the KMS condition and thermal states.</li>
+<li>Tomita–Takesaki theory in <em>The Modular Operator and Tomita–Takesaki Theory</em> and <em>The Modular Group and the KMS Condition</em>.</li>
+<li>Alain Connes and Carlo Rovelli, "Von Neumann algebra automorphisms and time-thermodynamics relation in generally covariant quantum theories", <em>Classical and Quantum Gravity</em> 11 (1994), 2899–2918.</li>
+<li>Joseph M. Maldacena, "The large N limit of superconformal field theories and supergravity", <em>Advances in Theoretical and Mathematical Physics</em> 2 (1998), 231–252, for the thermal circle and modular flow in the AdS/CFT context.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

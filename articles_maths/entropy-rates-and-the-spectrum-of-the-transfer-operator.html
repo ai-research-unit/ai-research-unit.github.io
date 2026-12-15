@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Entropy Rates and the Spectrum of the Transfer Operator — Biquaternion Universe</title>
+  <meta name="description" content="For an expanding map the Ruelle–Perron–Frobenius operator acts on densities, its spectral radius is the exponential of the topological pressure, and the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="entropy-rates-and-the-spectrum-of-the-transfer-operator"><strong>Entropy Rates and the Spectrum of the Transfer Operator</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>For an expanding map the Ruelle–Perron–Frobenius operator acts on densities, its spectral radius is the exponential of the topological pressure, and the derivative of the pressure gives the entropy rate. This article states the spectral-radius theorem for the weighted transfer operator and its entropy-rate reading, and connects the transfer, Koopman and Markov operators. The elementary facts about the transfer operator are in <em>The Transfer Operator</em>; the general variational theory is in <em>Thermodynamic Formalism: Pressure, Gibbs States and Variational Principles</em>.</p>
+<h2 id="the-weighted-transfer-operator">The weighted transfer operator</h2>
+<p>Let $T:X\to X$ be a piecewise monotone expanding map of a compact interval or a hyperbolic map with a finite Markov partition, and let $p:X\to\mathbb R$ be a Hölder potential. The <strong>weighted transfer operator</strong> (Ruelle operator) is</p>
+<p>$$
+\mathcal P_p f(x)=\sum_{Ty=x}e^{p(y)}f(y).
+$$</p>
+<p><strong>Theorem (spectral radius and pressure).</strong> The operator $\mathcal P_p$ is quasi-compact on a suitable space of Hölder or bounded-variation functions, its spectral radius is</p>
+<p>$$
+\rho(\mathcal P_p)=e^{P(p)},
+$$</p>
+<p>and the pressure $P(p)$ is the logarithm of the spectral radius. The leading eigenvalue is simple and positive, with a positive eigenfunction $h$ and an eigenmeasure $\nu$; the Gibbs state is $d\mu_p=h\,d\nu$.</p>
+<p><em>Proof (sketch).</em> The upper bound $\rho\le e^{P(p)}$ is the partition-sum estimate; the lower bound and simplicity are the Perron–Frobenius theorem on the quasi-compact positive operator. The identification with the variational pressure is the Gibbs/variational theorem of <em>Thermodynamic Formalism: Pressure, Gibbs States and Variational Principles</em>.</p>
+<p><strong>Corollary (entropy rate).</strong> For the potential $p=0$ the spectral radius is $e^{h_{\mathrm{tpl}}(T)}$, so the topological entropy is $\log\rho(\mathcal P_0)$. For an invariant measure $\mu$ with potential $p=\log\frac{d\mu\circ T}{d\mu}$ the pressure is $h_\mu(T)$ up to normalisation; the derivative $P'(0)$ gives the average of the observable under the equilibrium state, which is the entropy rate in the one-parameter family.</p>
+<h2 id="markov-chains-and-duality">Markov chains and duality</h2>
+<p>For a finite-state Markov chain with transition matrix $P$ the transfer operator on densities is the Markov operator $f\mapsto Pf$; the entropy rate of the chain is</p>
+<p>$$
+h=-\sum_{i,j}\pi_iP_{ij}\log P_{ij},
+$$</p>
+<p>where $\pi$ is the stationary distribution. The pressure of the potential $p(i,j)=-\log P_{ij}$ is zero, reflecting the normalisation $\sum_jP_{ij}=1$; the spectral radius $1$ of the stochastic matrix is the pressure-zero case.</p>
+<p>The <strong>Koopman operator</strong> $U_Tf=f\circ T$ and the transfer operator $\mathcal P_T$ are adjoint with respect to an invariant measure:</p>
+<p>$$
+\int \mathcal P_Tf\cdot g\,d\mu=\int f\cdot g\circ T\,d\mu=\int f\cdot U_Tg\,d\mu.
+$$</p>
+<p>Thus the spectrum of the transfer operator and the spectrum of the Koopman operator are dual, and the decay of correlations is the decay of the matrix coefficients of the Koopman representation. The detailed operator-theoretic statements are in <em>The Transfer Operator</em>.</p>
+<h2 id="summary">Summary</h2>
+<p>The weighted transfer operator $\mathcal P_p$ has spectral radius $e^{P(p)}$; its positive eigenfunction and eigenmeasure produce the Gibbs state. The pressure is the logarithm of the spectral radius, and the entropy rate is the pressure at the zero potential or the corresponding derivative along a family of potentials. The transfer operator is the adjoint of the Koopman operator, so the entropy-rate computations are spectral computations.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathcal P_p$</td>
+<td>Weighted transfer (Ruelle) operator</td>
+</tr>
+<tr>
+<td>$P(p)$</td>
+<td>Topological pressure</td>
+</tr>
+<tr>
+<td>$\rho(\mathcal P_p)$</td>
+<td>Spectral radius</td>
+</tr>
+<tr>
+<td>$h$</td>
+<td>Positive eigenfunction</td>
+</tr>
+<tr>
+<td>$\nu$</td>
+<td>Eigenmeasure</td>
+</tr>
+<tr>
+<td>$\mu_p$</td>
+<td>Gibbs state</td>
+</tr>
+<tr>
+<td>$U_T$</td>
+<td>Koopman operator</td>
+</tr>
+<tr>
+<td>$h_{\mathrm{tpl}}$</td>
+<td>Topological entropy</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li>David Ruelle, <em>Thermodynamic Formalism</em> (Addison-Wesley, 1978).</li>
+<li>Andrzej Lasota and Michael C. Mackey, <em>Chaos, Fractals, and Noise</em> (Springer, 2nd ed. 1994).</li>
+<li>Mark Pollicott and Michiko Yuri, <em>Dynamical Systems and Ergodic Theory</em> (Cambridge University Press, 1998).</li>
+<li>The corpus article <em>The Transfer Operator</em>.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Entropy and Description Length — Biquaternion Universe</title>
+  <meta name="description" content="The entropy of a distribution is the average length of the shortest description of a sample drawn from it, in the sense made precise by source coding. The…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="entropy-and-description-length"><strong>Entropy and Description Length</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>The entropy of a distribution is the average length of the shortest description of a sample drawn from it, in the sense made precise by source coding. The minimum description length (MDL) principle and Kolmogorov complexity turn this identity into a method of inference: the best explanation of data is the one that compresses it most, the description length being the sum of the model description and the data-to-model code. This article develops the coding interpretation of entropy, the Kraft inequality, the MDL principle and the relation to Kolmogorov complexity. The Shannon definitions are in <em>Information Theory: Entropy, Rate and Capacity</em>; arithmetic coding and universal codes are described here.</p>
+<h2 id="codes-and-the-kraft-inequality">Codes and the Kraft inequality</h2>
+<p><strong>Definition.</strong> A <strong>binary prefix code</strong> assigns to each symbol $x$ a finite binary word $c(x)$ such that no codeword is a prefix of another. Its length is $\ell(x)=|c(x)|$.</p>
+<p><strong>Theorem (Kraft inequality).</strong> A set of lengths $\ell_1,\dots,\ell_m$ can be the lengths of a binary prefix code iff</p>
+<p>$$
+\sum_{i=1}^m2^{-\ell_i}\le1.
+$$</p>
+<p><em>Proof.</em> The intervals of length $2^{-\ell_i}$ in $[0,1)$ assigned by the binary expansion of the codewords are disjoint, giving the inequality; conversely, given the inequality, choose the intervals greedily and read off the binary words.</p>
+<p><strong>Theorem (source coding).</strong> For a source $p$ the minimal expected code length over prefix codes satisfies</p>
+<p>$$
+H(p)\le\mathbb E[\ell]\le H(p)+1.
+$$</p>
+<p><em>Proof.</em> The upper bound takes $\ell(x)=\lceil\log_2(1/p(x))\rceil$, which is a prefix code by Kraft; the lower bound is $H(p)\le\sum p(x)\ell(x)$, which follows from the nonnegativity of $D(p\|q)$ with $q(x)=2^{-\ell(x)}/\sum2^{-\ell}$.</p>
+<p>Thus ordinary entropy is the expected description length up to one bit; a block of $n$ independent symbols has expected description $nH(p)$ plus a constant, and <strong>arithmetic coding</strong> achieves the bound to within a few bits for the whole block by coding into a binary fraction in $[F(x),F(x)+p(x))$.</p>
+<h2 id="minimum-description-length">Minimum description length</h2>
+<p><strong>Definition.</strong> A <strong>model class</strong> $\mathcal M$ is a set of probability distributions $p_\theta$, each with a description length $\ell(\theta)$ of the parameter (the model code). For data $x^n$, the <strong>two-part code</strong> length is</p>
+<p>$$
+L(x^n,\theta)=\ell(\theta)+\log_2\frac1{p_\theta(x^n)}.
+$$</p>
+<p>The <strong>MDL principle</strong> chooses the pair minimising $L(x^n,\theta)$; the normalised maximum likelihood (NML) distribution is</p>
+<p>$$
+p_{\mathrm{NML}}(x^n)=\frac{p_{\hat\theta(x^n)}(x^n)}{\sum_{y^n}p_{\hat\theta(y^n)}(y^n)},
+$$</p>
+<p>and the <strong>Shtarkov sum</strong> in the denominator is the minimax redundancy. The <strong>stochastic complexity</strong> of the data relative to $\mathcal M$ is the shortest description length using $\mathcal M$.</p>
+<p><strong>Theorem (MDL redundancy).</strong> For a regular parametric model of dimension $k$, the redundancy of the NML code relative to the true distribution is $\frac k2\log_2\frac n{2\pi}+O(1)$; the two-part code with a sharp prior has the same asymptotic redundancy. This connects description length with the BIC criterion and with the volume of the model.</p>
+<p><strong>Example (Bernoulli source).</strong> For $n$ trials with $k$ successes, a two-part code describes $k$ in $\log_2n$ bits and the sequence in $\log_2\binom nk$ bits; the total is $\log_2n+\log_2\binom nk$, which for $k\approx np$ is $nH(p)+\frac12\log_2n+O(1)$. The extra $\frac12\log_2n$ is the parameter cost.</p>
+<h2 id="kolmogorov-complexity">Kolmogorov complexity</h2>
+<p><strong>Definition.</strong> Fix a universal prefix-free Turing machine $U$. The <strong>Kolmogorov complexity</strong> of a finite binary string $x$ is</p>
+<p>$$
+K_U(x)=\min\{|p|:U(p)=x\},
+$$</p>
+<p>and the conditional complexity $K(x\mid y)$ is defined by machines with oracle $y$. Changing the universal machine changes $K$ by at most an additive constant.</p>
+<p><strong>Theorem (counting and randomness).</strong> For every $n$, at most $2^k$ strings of length $n$ have $K(x)\le k$, so a fraction at least $1-2^{-c}$ of length-$n$ strings have $K(x)\ge n-c$. Such strings are incompressible (random); $K(x)$ is not computable, but it is upper semicomputable.</p>
+<p><strong>Theorem (entropy as expected complexity).</strong> For an i.i.d. sequence $X^n$ with law $p$, the expected value of $K(X^n\mid p)$ is $H(X^n)+O(\log n)$ up to machine-dependent constants; more precisely, the coding theorem gives $\mathbb E K(X^n\mid p)\ge H(X^n)-O(1)$ and the Shannon–Fano code gives $\mathbb E K(X^n\mid p)\le H(X^n)+2\log_2n+O(1)$. Thus Shannon entropy is the expected Kolmogorov complexity for the source.</p>
+<h2 id="summary">Summary</h2>
+<p>Prefix codes obey the Kraft inequality; the optimal expected length of a prefix code for a source of entropy $H(p)$ lies between $H(p)$ and $H(p)+1$, and arithmetic coding approaches $nH(p)$ on blocks. Minimum description length chooses the model and parameter minimising the two-part code; its redundancy is $\frac k2\log_2n$ in regular models. Kolmogorov complexity is the length of the shortest program for a string, it is not computable, and its expected value under an i.i.d. source is the Shannon entropy up to logarithmic terms.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$c(x)$</td>
+<td>Codeword, length $\ell(x)$</td>
+</tr>
+<tr>
+<td>Kraft</td>
+<td>$\sum_i2^{-\ell_i}\le1$</td>
+</tr>
+<tr>
+<td>$L(x^n,\theta)$</td>
+<td>Two-part description length</td>
+</tr>
+<tr>
+<td>NML</td>
+<td>Normalised maximum likelihood</td>
+</tr>
+<tr>
+<td>$R_n$</td>
+<td>Minimax redundancy</td>
+</tr>
+<tr>
+<td>$K_U(x)$</td>
+<td>Kolmogorov complexity</td>
+</tr>
+<tr>
+<td>$U$</td>
+<td>Universal prefix-free machine</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li>Thomas M. Cover and Joy A. Thomas, <em>Elements of Information Theory</em> (Wiley, 2nd ed. 2006).</li>
+<li>Peter D. Grünwald, <em>The Minimum Description Length Principle</em> (MIT Press, 2007).</li>
+<li>Ming Li and Paul Vitányi, <em>An Introduction to Kolmogorov Complexity and Its Applications</em> (Springer, 3rd ed. 2008).</li>
+<li>Jorma Rissanen, "Modeling by shortest data description", <em>Automatica</em> 14 (1978), 465–471.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Temperature as a Period and Thermal Time — Biquaternion Universe</title>
+  <meta name="description" content="In the Euclidean formulation of thermal quantum theory, inverse temperature is the circumference of a circle: imaginary time is periodic with period, and…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="temperature-as-a-period-and-thermal-time"><strong>Temperature as a Period and Thermal Time</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>In the Euclidean formulation of thermal quantum theory, inverse temperature $\beta$ is the circumference of a circle: imaginary time is periodic with period $\beta$, and finite-temperature correlation functions are traces over a thermal circle. In the operator-algebraic language the modular flow of a state plays the role of time, and the KMS condition says that its analytic continuation is periodic in imaginary time with period $\beta$. This article records the mathematical content of that identification: the thermal circle, the continuation to imaginary time, the Matsubara frequencies and the thermal time hypothesis. The physical implementations in the biquaternion framework are cited from the physics corpus and are not developed here.</p>
+<h2 id="the-thermal-circle">The thermal circle</h2>
+<p><strong>Definition.</strong> Let $H$ be a Hamiltonian with discrete spectrum and let $\beta&gt;0$. The <strong>thermal circle</strong> is the circle of circumference $\beta$; imaginary time $\tau\in[0,\beta)$ is periodic, and a thermal correlation function is a function on the circle.</p>
+<p><strong>Proposition (KMS and periodicity).</strong> For the Gibbs state $\rho_\beta=e^{-\beta H}/Z(\beta)$, the Euclidean correlation function</p>
+<p>$$
+G(\tau)=\operatorname{Tr}\bigl(\rho_\beta\, a(\tau)b(0)\bigr),
+\qquad a(\tau)=e^{\tau H}ae^{-\tau H},
+$$</p>
+<p>satisfies $G(\tau+\beta)=G(\tau)$ for $0\le\tau&lt;\beta$.</p>
+<p><em>Proof.</em> Insert $\rho_\beta=e^{-\beta H}/Z$ and use cyclicity of the trace:</p>
+<p>$$
+G(\tau+\beta)=\frac1Z\operatorname{Tr}\bigl(e^{-\beta H}e^{(\tau+\beta)H}ae^{-(\tau+\beta)H}b\bigr)
+=\frac1Z\operatorname{Tr}\bigl(e^{-\beta H}e^{\tau H}ae^{-\tau H}b\bigr)=G(\tau).
+$$</p>
+<p><strong>Fourier expansion.</strong> On the thermal circle the frequencies are the <strong>Matsubara frequencies</strong> $\omega_n=2\pi n/\beta$ for bosonic fields (and $(2n+1)\pi/\beta$ for fermionic fields). The Fourier coefficients of $G$ are the thermal Green's functions, and the sum over $n$ is the thermal trace.</p>
+<h2 id="the-modular-flow-and-imaginary-time">The modular flow and imaginary time</h2>
+<p>For a faithful normal state $\omega$ on a von Neumann algebra the modular group $\sigma_t=\operatorname{Ad}\Delta^{it}$ satisfies the KMS condition at $1$; the analytic continuation to imaginary time gives the boundary relation $\omega(a\sigma_{t+i}(b))=\omega(\sigma_t(b)a)$. Rescaling $\sigma_t\mapsto\sigma_{\beta t}$ moves the period to $\beta$. Thus the modular flow is the thermal flow, and the parameter $\beta$ is the inverse temperature read as a period. This is the mathematical content of the statement that inverse temperature is an inverse time.</p>
+<p><strong>Definition (thermal time hypothesis).</strong> For a state $\omega$ on an algebra of observables, the <strong>thermal time</strong> is the one-parameter group generated by the modular Hamiltonian of $\omega$. The hypothesis proposes that, in a generally covariant theory without a preferred time, the physical time of an observer is the thermal time of the state restricted to the observer's algebra.</p>
+<p><strong>Proposition (Tolman relation).</strong> In a static spacetime the local temperature measured by an observer at a point $x$ is $T(x)=\beta^{-1}/\sqrt{-g_{00}(x)}$ after normalisation at infinity; the product $T(x)\sqrt{-g_{00}(x)}$ is constant. This is the Tolman–Ehrenfest relation; the physical derivation in the biquaternion framework is in <em>Covariant Local Equilibrium and Tolman Temperature</em> in the physics corpus.</p>
+<h2 id="summary">Summary</h2>
+<p>Inverse temperature $\beta$ is the period of the thermal circle; Gibbs correlation functions are periodic in imaginary time, with Matsubara frequencies $2\pi n/\beta$. The modular flow of a KMS state has analytic continuation with the same periodicity, so modular flow and thermal time agree, and $\beta$ is the imaginary-time period. The thermal time hypothesis identifies the modular flow as the physical time of the state. The physical examples are cited from the physics corpus.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\beta$</td>
+<td>Inverse temperature; period of the thermal circle</td>
+</tr>
+<tr>
+<td>$\tau$</td>
+<td>Imaginary time</td>
+</tr>
+<tr>
+<td>$\omega_n$</td>
+<td>Matsubara frequency</td>
+</tr>
+<tr>
+<td>$G(\tau)$</td>
+<td>Euclidean thermal correlation function</td>
+</tr>
+<tr>
+<td>$\sigma_t$</td>
+<td>Modular/thermal flow</td>
+</tr>
+<tr>
+<td>Tolman</td>
+<td>$T(x)\sqrt{-g_{00}(x)}=\text{const}$</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li>Rudolf Haag, <em>Local Quantum Physics</em> (Springer, 2nd ed. 1996), for KMS states and thermal time.</li>
+<li>Alain Connes and Carlo Rovelli, "Von Neumann algebra automorphisms and time-thermodynamics relation in generally covariant quantum theories", <em>Classical and Quantum Gravity</em> 11 (1994), 2899–2918.</li>
+<li>Joseph M. Maldacena, "The large N limit of superconformal field theories and supergravity", <em>Advances in Theoretical and Mathematical Physics</em> 2 (1998), 231–252.</li>
+<li>The physics corpus articles <em>The KMS Condition and the Biquaternion Framework</em>, <em>Thermal Time and the Modular Flow in the Biquaternion Framework</em>, and <em>The Thermal Circle: Inverse Temperature Is an Inverse Time</em>.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

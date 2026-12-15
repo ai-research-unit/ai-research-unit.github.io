@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rate, Capacity and the Asymptotics of Codes — Biquaternion Universe</title>
+  <meta name="description" content="A block code of length over an alphabet of size encodes messages into words of length; its rate is, or when the code has codewords. The minimum distance…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="rate-capacity-and-the-asymptotics-of-codes"><strong>Rate, Capacity and the Asymptotics of Codes</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>A block code of length $n$ over an alphabet of size $q$ encodes messages into words of length $n$; its rate is $R=(\log_q M)/n$, or $R=k/n$ when the code has $q^k$ codewords. The minimum distance governs error correction, and the asymptotic comparison of the classical bounds — Hamming, Singleton and Gilbert–Varshamov — leads to the notion of capacity. This article supplies the asymptotic rate and capacity statements deferred by <em>Linear Codes over Finite Fields</em>; the algebraic constructions of codes remain in Part I.</p>
+<p>Throughout, $C\subseteq\{0,1\}^n$ is a binary code of size $M$ and minimum distance $d$, and $q$ is the alphabet size when the alphabet is not binary.</p>
+<h2 id="bounds">Bounds</h2>
+<p><strong>Theorem (Hamming bound).</strong> If $C$ has minimum distance $d=2t+1$ then the radius-$t$ balls around the codewords are disjoint, so</p>
+<p>$$
+M\sum_{i=0}^{t}\binom ni\le 2^n.
+$$</p>
+<p><strong>Theorem (Singleton bound).</strong> If $|C|=q^k$ and minimum distance $d$, then puncturing $d-1$ coordinates leaves an injective projection, so $k\le n-d+1$; equivalently $M\le q^{n-d+1}$.</p>
+<p><strong>Theorem (Gilbert–Varshamov bound).</strong> There exists a binary code of minimum distance at least $d$ and size</p>
+<p>$$
+M\ge \frac{2^n}{\sum_{i=0}^{d-1}\binom ni}.
+$$</p>
+<p><em>Proof.</em> Choose codewords greedily; each chosen word excludes at most $\sum_{i&lt;d}\binom ni$ words from the ball of radius $d-1$, giving the stated lower bound.</p>
+<p>In terms of the relative distance $\delta=d/n$ and the binary entropy $H(\delta)$, the Hamming bound gives $R\le1-H(\delta/2)$ for correction radius $\delta n/2$, the Singleton bound gives $R\le1-\delta$, and the Gilbert–Varshamov bound gives $R\ge1-H(\delta)$ for some code with relative distance $\delta$. The asymptotic rate of a code family is the limit of $k_n/n$; capacity is the largest rate at which reliable transmission is possible in the information-theoretic model.</p>
+<h2 id="capacity-and-the-asymptotic-picture">Capacity and the asymptotic picture</h2>
+<p>For the binary symmetric channel with crossover probability $p$ the capacity is $C=1-H(p)$ bits per channel use. The block-code rate of a sequence of codes correcting a fraction $p$ of errors cannot exceed the sphere-packing bound $1-H(p)$, and the random-coding/Gilbert–Varshamov argument achieves rates approaching $1-H(2p)$; the exact threshold is the subject of the coding theorems of <em>Information Theory: Entropy, Rate and Capacity</em>.</p>
+<p><strong>Definition.</strong> A rate $R$ is <strong>achievable</strong> for a channel if for every $\epsilon&gt;0$ there are codes of length $n$ with $2^{nR}$ codewords and average error probability at most $\epsilon$. The <strong>capacity</strong> is the supremum of achievable rates.</p>
+<p>For algebraic geometry codes the asymptotic comparison with the Gilbert–Varshamov bound — the statement deferred by <em>Linear Codes over Finite Fields</em> — is that the Tsfasman–Vladut–Zink bound can exceed the Gilbert–Varshamov bound for suitable alphabets and function fields. The algebraic construction and the parameters are in Part I; here the bound is recorded as the comparison of rates.</p>
+<p><strong>Proposition (entropy-type bound).</strong> For a binary code of rate $R$ and relative distance $\delta$, the sphere-packing argument gives</p>
+<p>$$
+R\le 1-H(\delta/2),
+$$</p>
+<p>and the Plotkin bound gives $R\le 2\delta$ for $\delta\ge1/2$ after the standard normalisations. These are the entropy-type bounds on the rate that the information-theoretic capacity gives in asymptotic form.</p>
+<h2 id="summary">Summary</h2>
+<p>The Hamming, Singleton and Gilbert–Varshamov bounds relate the size, length and minimum distance of a code. Writing $R=k/n$ and $\delta=d/n$, the Hamming and Singleton bounds are upper bounds on the rate, while Gilbert–Varshamov is a lower bound and leads to the asymptotic rate picture. Capacity is the largest reliable rate of a channel, and the coding theorems identify it with $\max I(X;Y)$ from <em>Information Theory: Entropy, Rate and Capacity</em>.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$n$, $M$, $d$</td>
+<td>Length, size, minimum distance</td>
+</tr>
+<tr>
+<td>$R=k/n$</td>
+<td>Rate</td>
+</tr>
+<tr>
+<td>$\delta=d/n$</td>
+<td>Relative distance</td>
+</tr>
+<tr>
+<td>$H(\delta)$</td>
+<td>Binary entropy</td>
+</tr>
+<tr>
+<td>$q$</td>
+<td>Alphabet size</td>
+</tr>
+<tr>
+<td>$C$</td>
+<td>Capacity</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li>F. J. MacWilliams and N. J. A. Sloane, <em>The Theory of Error-Correcting Codes</em> (North-Holland, 1977).</li>
+<li>Michael A. Tsfasman and Serge G. Vlăduţ, <em>Algebraic-Geometric Codes</em> (Kluwer, 1991).</li>
+<li>Thomas M. Cover and Joy A. Thomas, <em>Elements of Information Theory</em> (Wiley, 2nd ed. 2006).</li>
+<li>J. H. van Lint, <em>Introduction to Coding Theory</em> (Springer, 3rd ed. 1999).</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

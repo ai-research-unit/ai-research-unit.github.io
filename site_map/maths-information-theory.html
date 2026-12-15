@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Information Theory — Biquaternion Universe</title>
+  <meta name="description" content="Thermodynamic Formalism: Pressure, Gibbs States and Variational Principles">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body class="menu">
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="information-theory">Information Theory</h1>
+
+
+<h3 id="theory">Theory</h3>
+<p><a href="../articles_maths/information-theory-entropy-rate-and-capacity.html">Information Theory: Entropy, Rate and Capacity</a></p>
+<p><a href="../articles_maths/entropy-rates-and-the-shannon-mcmillan-breiman-theorem.html">Entropy Rates and the Shannon–McMillan–Breiman Theorem</a></p>
+<p><a href="../articles_maths/topological-entropy-and-the-variational-principle.html">Topological Entropy and the Variational Principle</a></p>
+<p><a href="../articles_maths/the-bowen-ruelle-measure-and-equilibrium-states.html">The Bowen–Ruelle Measure and Equilibrium States</a></p>
+<p><a href="../articles_maths/thermodynamic-formalism-pressure-gibbs-and-variational-principles.html">Thermodynamic Formalism: Pressure, Gibbs States and Variational Principles</a></p>
+<p><a href="../articles_maths/large-deviations-and-the-rate-function.html">Large Deviations and the Rate Function</a></p>
+<p><a href="../articles_maths/thermality-the-kms-condition-and-the-modular-flow.html">Thermality: The KMS Condition and the Modular Flow</a></p>
+<p><a href="../articles_maths/gibbs-states-and-the-modular-hamiltonian.html">Gibbs States and the Modular Hamiltonian</a></p>
+<p><a href="../articles_maths/temperature-as-a-period-and-thermal-time.html">Temperature as a Period and Thermal Time</a></p>
+<p><a href="../articles_maths/multifractal-analysis-and-the-legendre-transform.html">Multifractal Analysis and the Legendre Transform</a></p>
+<p><a href="../articles_maths/asymptotic-tensor-rank-and-the-asymptotic-spectrum.html">Asymptotic Tensor Rank and the Asymptotic Spectrum</a></p>
+<p><a href="../articles_maths/submodular-spectral-functionals-and-the-half-perimeter.html">Submodular Spectral Functionals and the Half-Perimeter</a></p>
+<p><a href="../articles_maths/wire-capacity-and-the-two-error-bound.html">Wire Capacity and the Two-Error Bound</a></p>
+<p><a href="../articles_maths/arithmetic-rate-transfer-across-places.html">Arithmetic Rate Transfer Across Places</a></p>
+<p><a href="../articles_maths/arithmetic-tensor-geometry.html">Arithmetic Tensor Geometry: The Two-Error Bound for Shared Indices</a></p>
+<p><a href="../articles_maths/entropy-and-description-length.html">Entropy and Description Length</a></p>
+<h3 id="operator-theory">Operator Theory</h3>
+<p><a href="../articles_maths/the-transfer-operator.html">The Transfer Operator</a></p>
+<p><a href="../articles_maths/entropy-rates-and-the-spectrum-of-the-transfer-operator.html">Entropy Rates and the Spectrum of the Transfer Operator</a></p>
+<h3 id="theory_1">* Theory</h3>
+<p><a href="../articles_maths/shearers-inequality-and-the-entropy-method.html">Shearer's Inequality and the Entropy Method</a></p>
+<p><a href="../articles_maths/the-method-of-types-and-the-counting-of-errors.html">The Method of Types and the Counting of Errors</a></p>
+<p><a href="../articles_maths/spectral-points-and-the-restriction-order.html">Spectral Points and the Restriction Order</a></p>
+<p><a href="../articles_maths/modular-spectral-flats-and-cube-exclusion-acceleration.html">Modular Spectral Flats and Cube-Exclusion Acceleration</a></p>
+<p><a href="../articles_maths/distance-changes-forced-by-probes.html">Distance Changes Forced by Probes</a></p>
+<p><a href="../articles_maths/the-modular-two-error-bound-and-cube-exclusion.html">The Modular Two-Error Bound and Cube-Exclusion Compression</a></p>
+<p><a href="../articles_maths/the-two-error-bound-for-products-of-shared-indices.html">The Two-Error Bound for Products of Shared Indices</a></p>
+<p><a href="../articles_maths/the-field-trace-the-discriminant-and-the-covering-lemma.html">The Field Trace, the Discriminant and the Covering Lemma</a></p>
+<p><a href="../articles_maths/integrality-modulo-a-power-of-two-and-the-congruence-error.html">Integrality Modulo a Power of Two and the Congruence Error</a></p>
+<p><a href="../articles_maths/asymptotic-entropy-of-random-walks-and-amenability.html">Asymptotic Entropy of Random Walks and Amenability</a></p>
+<h3 id="applications">Applications</h3>
+<p><a href="../articles_maths/rate-capacity-and-the-asymptotics-of-codes.html">Rate, Capacity and the Asymptotics of Codes</a></p>
+<p><a href="../articles_maths/spectral-bounds-for-matrix-products.html">Spectral Bounds for Matrix Products</a></p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

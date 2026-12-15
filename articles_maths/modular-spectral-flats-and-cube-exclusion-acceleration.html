@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Modular Spectral Flats and Cube-Exclusion Acceleration — Biquaternion Universe</title>
+  <meta name="description" content="A modular spectral -flat is the -dimensional Euclidean space of modular spectral points on which the labelled distances behave as ordinary Euclidean…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="modular-spectral-flats-and-cube-exclusion-acceleration"><strong>Modular Spectral Flats and Cube-Exclusion Acceleration</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>A modular spectral $k$-flat is the $k$-dimensional Euclidean space of modular spectral points on which the labelled distances behave as ordinary Euclidean distances. The main theorem of this part is that modular spectral flats exist for every dimension $k$. The proof is by induction on $k$: a modular line exists, and if a modular $k$-flat exists but a modular $(k+1)$-flat does not, the absence of the next flat gives a uniform obstruction to realizing the corner distances of a unit $(k+1)$-cube. Cube exclusion then compresses trivalent tensor networks, and the compression contradicts the quantitative lower bound of the $k$-flat. This article gives the full proof architecture and the acceleration theorem; the probe theorem used inside Section 12 is in <em>Distance Changes Forced by Probes</em>.</p>
+<h2 id="trivalent-programs-and-rails">Trivalent programs and rails</h2>
+<p>A <strong>trivalent program</strong> is a tensor network with binary indices whose local tables have at most three indices and entries in $\{0,1,-1\}$. A bounded number of gates implements Boolean operations, bit copies, tests and signs. The target identity on the coordinate frame</p>
+<p>$$
+S_k=\{-e_i,e_i:1\le i\le k\}\subset\mathbb R^k
+$$</p>
+<p>is approximated by $E$ disjoint <strong>rails</strong>, each with one index at $-e_i$ and one at $e_i$. Each pair is at distance $2$, so the identity on $E$ rails has value $2E$ under any ordinary flat functional. The lower bound of Corollary 8.5 says this value cannot drop much.</p>
+<p><strong>Theorem (9.1, acceleration under cube exclusion).</strong> If a modular $k$-flat exists and a modular $(k+1)$-flat does not, then for each $\epsilon&gt;0$, all sufficiently large $K$, and each fixed integer $A\ge1$, a tensor $R$ made of many copies of any elementary trivalent program has a dyadic sum of shorter programs $\widehat R$ on the same pins with:</p>
+<ol>
+<li>$R-\widehat R=C+G+L$, where $C$ has low spectral value under every ordinary real $k$-flat functional (value at most $(2-d^*)E$ for fixed $d^*&gt;0$), $G$ is divisible by $2^{1000E}$, $L$ has entries at most $2^{-1000E}$ in absolute value, and the denominators of $C$ are at most $2^{e^{h^{O(1)}}}$;</li>
+<li>the sum ranges over valid descriptors whose total length is $V^{o(1)}$ and whose SIMD replication allows the program to be described in a compressed way.</li>
+</ol>
+<h2 id="the-compression-proof">The compression proof</h2>
+<p>The proof of Theorem 9.1 occupies Sections 10–15 and follows the exact theory with the two-error bookkeeping.</p>
+<ul>
+<li><strong>Section 10.</strong> Cube exclusion replaces groups of internal wires by wires of smaller total width (compression); the resulting signed contraction is a computation with bounded integer storage and communication. Since the dimension-$k$ distances cannot be realized by a $(k+1)$-cube, a hypothetical compression of the network is available and forces a reduction in total wire width.</li>
+<li><strong>Section 11.</strong> Computation traces are divided into word records and memory accesses are verified with tagged permutation gates; this yields a smaller program on the same open indices (Lemma 11.1).</li>
+<li><strong>Sections 12–13.</strong> Permutations are replaced by tagged permutations with shorter addresses. The distance test (Theorem 12.1, in <em>Distance Changes Forced by Probes</em>) says that if local distances fail, a wire substitution decreases a potential; if distances are consistent but too large, one adds links that force the distances to change. Section 13 proves one layer of tagged routing (Lemma 13.1).</li>
+<li><strong>Section 14.</strong> The argument is iterated (Lemma 14.1 descends to a smaller trivalent stage). Terms with sufficiently low spectral value contribute to $C$; numerical truncations contribute to $G$ and $L$.</li>
+<li><strong>Section 15.</strong> The controller programs the original network to execute a further compression of the shortened network and add the identity. The further compression introduces only numerical errors; subtraction isolates the identity and contradicts Corollary 8.5.</li>
+</ul>
+<p><strong>Theorem (5.8, existence of modular spectral flats).</strong> For every positive integer $d$ there is a modular spectral $d$-flat. The proof is the induction above, using Corollary 8.5 in dimension $k$ as the quantitative refutation of a missing $(k+1)$-flat.</p>
+<p><strong>Corollary (Theorem 1.1 from Theorem 5.8).</strong> A modular plane supplies ordinary rational evaluations, which extend to complex tensors by Proposition 3.1. The flat diagonal law fixes the normalisation; the two-error bound is obtained from the finite-dimensional bound by enlarging the point set with trivial points and taking the supremum. Thus the planar two-error bound of <em>Wire Capacity and the Two-Error Bound</em> follows.</p>
+<h2 id="summary">Summary</h2>
+<p>Modular spectral flats exist in every dimension. The proof is an induction whose key engine is acceleration under cube exclusion: absence of a $(k+1)$-flat gives a compression of trivalent programs with controlled small and divisible errors, and the compression contradicts the lower bound in the $k$-flat. The probe theorem supplies the distance test inside the compression, and the planar two-error bound follows from the existence of a modular plane.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$S_k=\{\pm e_i\}$</td>
+<td>Coordinate frame</td>
+</tr>
+<tr>
+<td>rail</td>
+<td>Disjoint pair at distance $2$</td>
+</tr>
+<tr>
+<td>trivalent program</td>
+<td>Binary tensor network with at most three indices per table</td>
+</tr>
+<tr>
+<td>$C,G,L$</td>
+<td>Low-value, divisible and small error terms</td>
+</tr>
+<tr>
+<td>$E$</td>
+<td>Number of rails</td>
+</tr>
+<tr>
+<td>Theorem 9.1</td>
+<td>Acceleration under cube exclusion</td>
+</tr>
+<tr>
+<td>Theorem 5.8</td>
+<td>Existence of modular spectral $k$-flats</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li>Volker Strassen, "The asymptotic spectrum of tensors", <em>Journal für die reine und angewandte Mathematik</em> 384 (1988), 102–152.</li>
+<li>The corpus articles <em>The Modular Two-Error Bound and Cube-Exclusion Compression</em> and <em>Distance Changes Forced by Probes</em>.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

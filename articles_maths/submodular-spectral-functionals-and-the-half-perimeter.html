@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Submodular Spectral Functionals and the Half-Perimeter — Biquaternion Universe</title>
+  <meta name="description" content="The geometric cost of sharing an index on a set of points is the half-perimeter of the convex hull of. As a set function, is monotone and submodular…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="submodular-spectral-functionals-and-the-half-perimeter"><strong>Submodular Spectral Functionals and the Half-Perimeter</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>The geometric cost of sharing an index on a set $I$ of points is the half-perimeter $\Delta(I)$ of the convex hull of $I$. As a set function, $\Delta$ is monotone and submodular: adding a point to a larger set costs no more than adding it to a smaller one. This article develops the submodular and matroid/polymatroid reading of $\Delta$, its Gaussian mean-width formula, and its monotonicity under restriction and direct sums. The tensor-functional context is <em>Asymptotic Tensor Rank and the Asymptotic Spectrum</em>; the metric background is <em>Metric Geometry</em>.</p>
+<h2 id="the-half-perimeter-as-a-submodular-function">The half-perimeter as a submodular function</h2>
+<p><strong>Definition.</strong> For a nonempty finite set $I\subset\mathbb R^2$ let</p>
+<p>$$
+\Delta(I)=\tfrac12\operatorname{perim}\bigl(\operatorname{conv}I\bigr),
+$$</p>
+<p>with $\Delta(\{x\})=0$ and $\Delta(\{x,y\})=\|x-y\|$ for two points.</p>
+<p><strong>Proposition (submodularity).</strong> The function $\Delta$ is monotone and submodular:</p>
+<p>$$
+\Delta(A)+\Delta(B)\ge\Delta(A\cup B)+\Delta(A\cap B)
+$$</p>
+<p>for finite subsets $A,B$ of the plane. It is also positively homogeneous of degree one: $\Delta(tI)=t\Delta(I)$.</p>
+<p><em>Proof.</em> The perimeter of the convex hull of a union of two planar sets is bounded by the sum of perimeters minus the perimeter of the intersection of the convex hulls; the planar convex geometry gives the inequality. Alternatively, write $\Delta(I)$ as the supremum over directions $u$ of the projection width, integrate over the circle, and use the submodularity of the max/min representation. Homogeneity is immediate.</p>
+<p>Thus $\Delta$ is a <strong>polymatroid rank function</strong> on a finite point set, with the normalized monotonicity and submodularity axioms. For a matroid the rank function satisfies the same axioms with integer values; $\Delta$ is the continuous (polymatroid) analogue.</p>
+<h2 id="gaussian-mean-width-and-cut-formula">Gaussian mean width and cut formula</h2>
+<p><strong>Theorem (Gaussian mean width).</strong> For a finite set $I\subset\mathbb R^2$ and a standard Gaussian vector $g\in N(0,I_2)$,</p>
+<p>$$
+\Delta(I)=\sqrt{\frac{2}{\pi}}\,\mathbb E_g\max_{x\in I} g\cdot x.
+$$</p>
+<p>For two points this is the Euclidean distance, because the projection of the difference is Gaussian with standard deviation $\|x-y\|$; for three points the range of three projected values is half the sum of the pairwise absolute differences, whose expectation is half the perimeter.</p>
+<p><strong>Interpretation as a cut average.</strong> For a direction $g$ and threshold $t$, the hyperplane $\{x:g\cdot x=t\}$ cuts $I$ into two parts; the rank of the associated flattening of a shared index is the number of shared labels crossing the cut. Integrating the base-two logarithm of this rank over $t$ and averaging over $g$ gives exactly $\Delta(I)$ per shared index. Thus $\Delta$ is the Gaussian average of the cut ranks. The average is not itself multiplicative, which is why the spectral-functionals framework is needed.</p>
+<h2 id="monotonicity-and-direct-sums">Monotonicity and direct sums</h2>
+<p><strong>Proposition (restriction).</strong> If $J\subseteq I$ then $\Delta(J)\le\Delta(I)$. More generally, if $I_1,\dots,I_m$ are disjoint and placed in separated blocks with no interaction, then</p>
+<p>$$
+\Delta(I_1\cup\cdots\cup I_m)=\sum_{i=1}^m\Delta(I_i)
+$$</p>
+<p>when the convex hulls are disjoint and separated by a line; for direct sums of tensors supported on independent blocks the half-perimeters add.</p>
+<p><strong>Proposition (greedy/Edmonds).</strong> For a polymatroid function $\Delta$, the greedy algorithm maximises a linear functional over the polymatroid polytope; for $\Delta$ the polytope is the set of fractional matchings of the point configuration, and the greedy point of view identifies the supporting hyperplanes used in the dual bounds.</p>
+<p><strong>Example (triangle).</strong> For the unit equilateral triangle, $\Delta=3/2$ while each pair has distance $1$. A shared bit on all three vertices therefore costs $3/2$ bits per copy, against $1$ bit for a single wire; this is the elementary excess used in <em>Wire Capacity and the Two-Error Bound</em>.</p>
+<h2 id="summary">Summary</h2>
+<p>The half-perimeter $\Delta(I)$ is monotone, submodular and homogeneous of degree one; it is a polymatroid rank function and equals the Gaussian mean width $\sqrt{2/\pi}\,\mathbb E\max_{x\in I}g\cdot x$. It is the Gaussian average of cut ranks, and it is monotone under restriction and additive on separated direct sums.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\Delta(I)$</td>
+<td>Half-perimeter of $\operatorname{conv}I$</td>
+</tr>
+<tr>
+<td>$g$</td>
+<td>Standard Gaussian vector in $\mathbb R^2$</td>
+</tr>
+<tr>
+<td>$\operatorname{conv}I$</td>
+<td>Convex hull</td>
+</tr>
+<tr>
+<td>polymatroid</td>
+<td>Normalised monotone submodular set function</td>
+</tr>
+<tr>
+<td>$D_I(d)$</td>
+<td>Shared index on $I$ of size $d$</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li>R. Tyrrell Rockafellar, <em>Convex Analysis</em> (Princeton University Press, 1970), for submodular and convex functions.</li>
+<li>Jack Edmonds, "Submodular functions, matroids, and certain polyhedra", in <em>Combinatorial Structures and their Applications</em> (1970), 69–87.</li>
+<li>Keith Ball, "An elementary introduction to modern convex geometry", in <em>Flavors of Geometry</em> (MSRI Publications, 1997).</li>
+<li>The corpus article <em>Spectral Points and the Restriction Order</em>.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

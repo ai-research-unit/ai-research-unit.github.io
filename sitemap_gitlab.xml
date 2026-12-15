@@ -15222,11 +15222,11 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_maths/ergodic-theory.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-15</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_maths/the-probabilistic-method.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-15</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_maths/probabilistic-number-theory.html</loc>
@@ -15334,7 +15334,7 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_maths/topological-dynamics.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-15</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_maths/smooth-dynamical-systems.html</loc>
@@ -15342,7 +15342,7 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_maths/hyperbolic-dynamics-and-anosov-systems.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-15</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_maths/random-dynamical-systems.html</loc>
@@ -15371,10 +15371,6 @@
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_maths/the-koopman-operator.html</loc>
     <lastmod>2026-11-29</lastmod>
-  </url>
-  <url>
-    <loc>https://a-i-research-unit.gitlab.io/articles_maths/the-transfer-operator.html</loc>
-    <lastmod>2026-11-26</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_maths/the-flow-operator.html</loc>
@@ -15429,10 +15425,6 @@
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
-    <loc>https://a-i-research-unit.gitlab.io/articles_maths/multifractal-analysis-and-the-legendre-transform.html</loc>
-    <lastmod>2026-11-26</lastmod>
-  </url>
-  <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_maths/the-laplacian-on-a-self-similar-set.html</loc>
     <lastmod>2026-11-26</lastmod>
   </url>
@@ -15463,6 +15455,126 @@
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_maths/the-self-adjointness-of-the-laplacian-on-a-fractal.html</loc>
     <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
+    <loc>https://a-i-research-unit.gitlab.io/articles_maths/information-theory-entropy-rate-and-capacity.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://a-i-research-unit.gitlab.io/articles_maths/entropy-rates-and-the-shannon-mcmillan-breiman-theorem.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://a-i-research-unit.gitlab.io/articles_maths/topological-entropy-and-the-variational-principle.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://a-i-research-unit.gitlab.io/articles_maths/the-bowen-ruelle-measure-and-equilibrium-states.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://a-i-research-unit.gitlab.io/articles_maths/thermodynamic-formalism-pressure-gibbs-and-variational-principles.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://a-i-research-unit.gitlab.io/articles_maths/large-deviations-and-the-rate-function.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://a-i-research-unit.gitlab.io/articles_maths/thermality-the-kms-condition-and-the-modular-flow.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://a-i-research-unit.gitlab.io/articles_maths/gibbs-states-and-the-modular-hamiltonian.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://a-i-research-unit.gitlab.io/articles_maths/temperature-as-a-period-and-thermal-time.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://a-i-research-unit.gitlab.io/articles_maths/multifractal-analysis-and-the-legendre-transform.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://a-i-research-unit.gitlab.io/articles_maths/asymptotic-tensor-rank-and-the-asymptotic-spectrum.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://a-i-research-unit.gitlab.io/articles_maths/submodular-spectral-functionals-and-the-half-perimeter.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://a-i-research-unit.gitlab.io/articles_maths/wire-capacity-and-the-two-error-bound.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://a-i-research-unit.gitlab.io/articles_maths/arithmetic-rate-transfer-across-places.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://a-i-research-unit.gitlab.io/articles_maths/arithmetic-tensor-geometry.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://a-i-research-unit.gitlab.io/articles_maths/entropy-and-description-length.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://a-i-research-unit.gitlab.io/articles_maths/the-transfer-operator.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://a-i-research-unit.gitlab.io/articles_maths/entropy-rates-and-the-spectrum-of-the-transfer-operator.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://a-i-research-unit.gitlab.io/articles_maths/shearers-inequality-and-the-entropy-method.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://a-i-research-unit.gitlab.io/articles_maths/the-method-of-types-and-the-counting-of-errors.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://a-i-research-unit.gitlab.io/articles_maths/spectral-points-and-the-restriction-order.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://a-i-research-unit.gitlab.io/articles_maths/modular-spectral-flats-and-cube-exclusion-acceleration.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://a-i-research-unit.gitlab.io/articles_maths/distance-changes-forced-by-probes.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://a-i-research-unit.gitlab.io/articles_maths/the-modular-two-error-bound-and-cube-exclusion.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://a-i-research-unit.gitlab.io/articles_maths/the-two-error-bound-for-products-of-shared-indices.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://a-i-research-unit.gitlab.io/articles_maths/the-field-trace-the-discriminant-and-the-covering-lemma.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://a-i-research-unit.gitlab.io/articles_maths/integrality-modulo-a-power-of-two-and-the-congruence-error.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://a-i-research-unit.gitlab.io/articles_maths/asymptotic-entropy-of-random-walks-and-amenability.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://a-i-research-unit.gitlab.io/articles_maths/rate-capacity-and-the-asymptotics-of-codes.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://a-i-research-unit.gitlab.io/articles_maths/spectral-bounds-for-matrix-products.html</loc>
+    <lastmod>2026-12-15</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_maths/curvature-and-geodesics.html</loc>
@@ -21014,7 +21126,7 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/maths.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/physics.html</loc>

@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Asymptotic Tensor Rank and the Asymptotic Spectrum — Biquaternion Universe</title>
+  <meta name="description" content="Tensor rank is not multiplicative: the rank of can be much smaller than the product of the ranks. Asymptotic rank and the asymptotic spectrum package the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="asymptotic-tensor-rank-and-the-asymptotic-spectrum"><strong>Asymptotic Tensor Rank and the Asymptotic Spectrum</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>Tensor rank is not multiplicative: the rank of $X\otimes Y$ can be much smaller than the product of the ranks. Asymptotic rank and the asymptotic spectrum package the stable multiplicative behaviour of rank and its relatives. Following Strassen, a spectral point is a real-valued function on tensors that is monotone under restriction, multiplicative under tensor products, additive on direct sums and normalised; the asymptotic spectrum is the set of all such points, and it controls asymptotic rank. This article sets up the definitions used by the shared-index and arithmetic tensor-geometry articles.</p>
+<h2 id="tensor-powers-and-rank">Tensor powers and rank</h2>
+<p>Let $F$ be a field and let $V_1,\dots,V_k$ be finite-dimensional $F$-vector spaces. A <strong>tensor</strong> is an element $T\in V_1\otimes\cdots\otimes V_k$, and the <strong>rank</strong> $R(T)$ is the least $r$ such that $T=\sum_{i=1}^r v_{1,i}\otimes\cdots\otimes v_{k,i}$. A <strong>flattening</strong> is the linear map obtained by grouping some factors into a bipartite tensor; its matrix rank gives a lower bound on $R(T)$.</p>
+<p><strong>Definition.</strong> The <strong>asymptotic rank</strong> of $T$ is</p>
+<p>$$
+\underline R(T)=\lim_{n\to\infty}R(T^{\otimes n})^{1/n},
+$$</p>
+<p>the limit existing because $R$ is submultiplicative under tensor products. A <strong>restriction</strong> $S\le T$ is a linear map of tensor spaces sending $S$ to $T$ under tensor products of linear maps; restriction is a preorder.</p>
+<p><strong>Example.</strong> For the matrix multiplication tensor and the little Coppersmith–Winograd tensor, the asymptotic rank determines the exponent of matrix multiplication; the rank itself is not multiplicative, which is why the asymptotic version is the invariant of interest.</p>
+<h2 id="the-asymptotic-spectrum">The asymptotic spectrum</h2>
+<p><strong>Definition.</strong> A <strong>spectral point</strong> on the tensor space at a finite point set is a map $\varphi$ from tensors to $\mathbb R_{\ge0}$ such that:</p>
+<ol>
+<li>$\varphi(0)=0$, $\varphi(1)=1$ and $\varphi$ is monotone under restriction;</li>
+<li>$\varphi(S\otimes T)=\varphi(S)\varphi(T)$;</li>
+<li>$\varphi(S\oplus T)=\varphi(S)+\varphi(T)$ for direct sums;</li>
+<li>$\varphi$ is normalised on the unit tensor.</li>
+</ol>
+<p>Equivalently $\varphi$ is a monotone semiring homomorphism into $\mathbb R_{\ge0}$. The <strong>asymptotic spectrum</strong> is the set of all such spectral points; the <strong>spectral functional</strong> of scale $\Delta&gt;0$ is $H=\Delta\log_2\varphi$. A point is a <strong>spectral point</strong> of the tensor semiring, and Strassen's theorem identifies the asymptotic rank with the supremum of the spectral points.</p>
+<p><strong>Theorem (Strassen).</strong> For tensors in a finite tensor semiring, the asymptotic rank is the infimum over spectral points of the spectral value, and the asymptotic spectrum is a compact Hausdorff space. The proof uses the prime spectrum of the semiring and the multiplicativity of rank; the details are in the literature.</p>
+<h2 id="why-cut-ranks-do-not-suffice">Why cut ranks do not suffice</h2>
+<p>A single flattening or cut rank is a spectral point in the restricted sense on a bipartite tensor, but the maximum over cuts is not multiplicative and the cut integral need not satisfy the sum rule. On the unit equilateral triangle, the diagonal $Y=D_{\{x,w,y\}}(d)$ and the little Coppersmith–Winograd tensor have equal rank across every cut, while their geometric half-perimeter values differ linearly in $\log d$; the construction is in <em>Wire Capacity and the Two-Error Bound</em>. The resolution is to take the supremum over all spectral functionals that are additive on direct sums, which gives the sum rule</p>
+<p>$$
+P\Bigl(\sum_{j=1}^mV_j\Bigr)\le\Delta(S)\log_2\Bigl(\sum_{j=1}^m2^{P(V_j)/\Delta(S)}\Bigr)
+\le\max_jP(V_j)+\Delta(S)\log_2m
+$$</p>
+<p>used by the field-trace argument.</p>
+<h2 id="summary">Summary</h2>
+<p>Tensor rank is submultiplicative and its asymptotic version is captured by spectral points: monotone, multiplicative, additively normalised semiring homomorphisms. The asymptotic spectrum controls asymptotic rank. Cut ranks alone are not enough because they fail the sum rule; the spectral functionals used in arithmetic tensor geometry are chosen to satisfy additivity and multiplicativity and give the geometric half-perimeter on shared indices.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$R(T)$</td>
+<td>Tensor rank</td>
+</tr>
+<tr>
+<td>$\underline R(T)$</td>
+<td>Asymptotic rank</td>
+</tr>
+<tr>
+<td>$\varphi$</td>
+<td>Spectral point</td>
+</tr>
+<tr>
+<td>$\Delta(S)$</td>
+<td>Half-perimeter of the convex hull</td>
+</tr>
+<tr>
+<td>$P$</td>
+<td>Pointwise supremum of spectral functionals</td>
+</tr>
+<tr>
+<td>$D_I(d)$</td>
+<td>Shared index/diagonal on $I$</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li>Volker Strassen, "The asymptotic spectrum of tensors", <em>Journal für die reine und angewandte Mathematik</em> 384 (1988), 102–152.</li>
+<li>Volker Strassen, "Degeneration and complexity of bilinear maps", <em>Journal of the American Mathematical Society</em> 1 (1988), 413–432.</li>
+<li>J. M. Landsberg, <em>Tensors: Geometry and Applications</em> (American Mathematical Society, 2012).</li>
+<li>The corpus article <em>Spectral Points and the Restriction Order</em>.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

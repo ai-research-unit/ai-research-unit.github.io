@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Distance Changes Forced by Probes — Biquaternion Universe</title>
+  <meta name="description" content="Inside the compression argument of Modular Spectral Flats and Cube-Exclusion Acceleration, a network of gates is shortened by replacing wires and…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="distance-changes-forced-by-probes"><strong>Distance Changes Forced by Probes</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>Inside the compression argument of <em>Modular Spectral Flats and Cube-Exclusion Acceleration</em>, a network of gates is shortened by replacing wires and rerouting permutations. A distance test decides which substitutions are allowed: if the local distances fail, a wire substitution decreases the potential that estimates route lengths; if the distances are consistent but too large, adding links forces the distances to change. This article states the metric test and its use in the convergence of potential minimisers (Theorem 12.1 and the probe read-off lemmas). The surrounding compression is in <em>The Modular Two-Error Bound and Cube-Exclusion Compression</em>.</p>
+<h2 id="probes-and-local-distances">Probes and local distances</h2>
+<p>Let $G$ be a network with open pins placed at points of a finite metric space, and let the lengths of the wires be read off from a spectral functional: a wire joining $x$ and $y$ with label of size $q$ contributes $\|x-y\|\log_2q$. A <strong>probe</strong> at a vertex $v$ reads the local distances from $v$ to a bounded set of nearby pins.</p>
+<p><strong>Definition.</strong> A network is <strong>metrically consistent</strong> with a placement $x$ if every path from a pin $u$ to a pin $v$ has length at least the labelled distance $\|x_u-x_v\|$. A <strong>distance test</strong> compares the sum of the local distances read at a vertex with the length of the shortest path through the vertex.</p>
+<p><strong>Theorem 12.1 (distance change forced by a probe).</strong> Suppose a probe at $v$ reads local distances $d_v(u)$ and the placement satisfies the triangle inequality. If the read distances fail to satisfy the triangle inequality at the scale of the labels, or if the distances are consistent but strictly exceed the path length, then there is a wire substitution that decreases the potential</p>
+<p>$$
+\Phi=\sum_{\text{wires }e}\|x_{\partial e}\|\log_2q_e
+-\sum_{\text{labels }u,v}\|x_u-x_v\| .
+$$</p>
+<p>Conversely, a substitution that does not decrease $\Phi$ preserves the triangle inequalities at the pins. The proof is the local comparison of the two sides of the triangle inequality: if the read value of one side is larger, replacing the corresponding wire by the shorter path strictly lowers the sum; if the loop distances are too large, adding links through the probe creates a shorter route and forces the distance to change.</p>
+<h2 id="the-potential-and-convergence">The potential and convergence</h2>
+<p>The potential $\Phi$ is bounded below (the distances are nonnegative) and decreases at each allowed substitution step. A sequence of substitutions either terminates at a locally minimal network or produces a sequence of placements whose distances converge; in the limit every probe reads the exact distances and the triangle inequalities are equalities on the relevant paths.</p>
+<p><strong>Lemma (probe read-off).</strong> After at most a bounded number of substitutions, every probe either has read off the exact local distance or the network has been shortened by a fixed fraction. Applying the lemma to the layers of a trivalent program proves Lemma 13.1 (one layer of tagged routing). Repeating over the layers proves Lemma 14.1 (descent to a smaller trivalent stage), which supplies the compressed form in Theorem 9.1.</p>
+<p><strong>Proposition (monotonicity of the potential).</strong> The potential $\Phi$ is unchanged by adding or deleting trivial factors and is decreased by a wire substitution that strictly shortens a route; summands with sufficiently low spectral value are collected into the term $C$ of the two-error decomposition, while truncation of the distances yields the terms $G$ and $L$.</p>
+<h2 id="summary">Summary</h2>
+<p>A probe reads the local distances of a network. If the local distances fail the triangle inequality or exceed the available path length, a wire substitution lowers the potential $\Phi$. The potential is bounded below, so repeated substitutions terminate or converge; the probe read-off lemma yields one layer of tagged routing and descends to a smaller trivalent stage. This is the metric input to the cube-exclusion compression.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>probe</td>
+<td>Device reading distances at a vertex</td>
+</tr>
+<tr>
+<td>$x_v$</td>
+<td>Placement of pin $v$</td>
+</tr>
+<tr>
+<td>$q_e$</td>
+<td>Label size of wire $e$</td>
+</tr>
+<tr>
+<td>$\Phi$</td>
+<td>Route-length potential</td>
+</tr>
+<tr>
+<td>tagged routing</td>
+<td>Routing that records address information</td>
+</tr>
+<tr>
+<td>Theorem 12.1</td>
+<td>Distance change forced by a probe</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li>The corpus articles <em>Modular Spectral Flats and Cube-Exclusion Acceleration</em> and <em>The Modular Two-Error Bound and Cube-Exclusion Compression</em>.</li>
+<li>Volker Strassen, "The asymptotic spectrum of tensors", <em>Journal für die reine und angewandte Mathematik</em> 384 (1988), 102–152.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Two-Error Bound for Products of Shared Indices — Biquaternion Universe</title>
+  <meta name="description" content="This article is the public synthesis of the tensor-geometry estimates for products of shared indices and the asymptotic per-copy form. It states the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-two-error-bound-for-products-of-shared-indices"><strong>The Two-Error Bound for Products of Shared Indices</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>This article is the public synthesis of the tensor-geometry estimates for products of shared indices and the asymptotic per-copy form. It states the finite two-error bound for products of shared indices, its per-copy corollary, and the arithmetic integrality consequence used over number fields. The elementary half-perimeter and spectral points are in <em>Submodular Spectral Functionals and the Half-Perimeter</em> and <em>Spectral Points and the Restriction Order</em>; the proof architecture is in <em>Wire Capacity and the Two-Error Bound</em> and <em>The Modular Two-Error Bound and Cube-Exclusion Compression</em>.</p>
+<h2 id="products-of-shared-indices">Products of shared indices</h2>
+<p>Let $S\subset\mathbb R^2$ be finite and let $Y$ be a product of shared indices on nonempty subsets of $S$, with the convention that the factors act at the same points and the cost is additive:</p>
+<p>$$
+Y=\bigotimes_{\nu}D_{I_\nu}(d_\nu),\qquad
+w(Y)=\sum_\nu\Delta(I_\nu)\log_2d_\nu .
+$$</p>
+<p><strong>Theorem (finite two-error bound for products).</strong> Let $Y$ be such a product and let</p>
+<p>$$
+Y=Z+G+L,\qquad Z\in2^{-b}\mathbb Z,\qquad G\in2^q\mathbb Z
+$$</p>
+<p>entrywise with $b\ge0$, $q\ge1$. Put</p>
+<p>$$
+\alpha=\log_2\Bigl(1+3\frac{\|L\|_F}{\|Y\|_F}\Bigr),\qquad
+\beta=\frac{b}{b+q}.
+$$</p>
+<p>If $\alpha+\beta&lt;1$ then</p>
+<p>$$
+(1-\alpha-\beta)\,P(Y)-P(Z)
+\le(\alpha+\beta)\operatorname{diam}(S)\log_2D_Y+\Delta(S)\log_2 3,
+$$</p>
+<p>where $D_Y$ is the number of entries of $Y$ including zeros. In particular $P(Z)$ is a lower bound for the geometric value up to the stated error; and if the product is integral and congruent to $Y$ modulo two, with no norm error, then $P(Z)\ge w(Y)$.</p>
+<h2 id="the-per-copy-corollary">The per-copy corollary</h2>
+<p><strong>Corollary (per-copy form).</strong> Fix a product $Y$ of shared indices and suppose</p>
+<p>$$
+Y^{\otimes n}=Z_n+G_n+L_n,\qquad
+\frac{b_n}{q_n}\to0,\qquad
+\frac{\|L_n\|_F}{\|Y\|_F^n}\to0,
+$$</p>
+<p>where $Z_n\in2^{-b_n}\mathbb Z$ and $G_n\in2^{q_n}\mathbb Z$ entrywise. Then</p>
+<p>$$
+\liminf_{n\to\infty}\frac1nP(Z_n)\ge w(Y).
+$$</p>
+<p>Moreover, if $Z_n$ is a sum of $2^{o(n)}$ tensor restrictions of products of wires on $S$, then some wire product in the sum has weighted wire length at least $n\,w(Y)-o(n)$.</p>
+<p><em>Proof.</em> The first assertion is the two-error bound with $\alpha_n\to0$, $\beta_n\to0$ and division by $n$; the sum rule of <em>Spectral Points and the Restriction Order</em> gives</p>
+<p>$$
+P\Bigl(\sum_{j=1}^mV_j\Bigr)\le\Delta(S)\log_2\Bigl(\sum_{j=1}^m2^{P(V_j)/\Delta(S)}\Bigr),
+$$</p>
+<p>and hence at most $\max_jP(V_j)+\Delta(S)\log_2m$. With $m=2^{o(n)}$ the logarithmic term is $o(n)$, so the maximum summand must carry the bound.</p>
+<p><strong>Interpretation.</strong> A sum of few wire products can reproduce a product of shared indices only if one of its wire products already has nearly the full weighted wire length. This is the tensor-capacity phenomenon of <em>Rate, Capacity and the Asymptotics of Codes</em> transplanted to the geometric cost: the asymptotic rate of the copy is $w(Y)$ per copy and cannot be distributed among a small number of lower-cost summands.</p>
+<h2 id="arithmetic-integrality">Arithmetic integrality</h2>
+<p><strong>Corollary (integral approximations).</strong> If $Z$ is an integer tensor congruent to $Y$ modulo two and $P(Z)$ is the geometric value, then the theorem with $L=0$ and $q=1$ gives $P(Z)\ge w(Y)$. Thus the geometric lower bound is valid for integral approximations modulo two without a norm error. The finite-dimensional version with the same constants is Theorem 8.1; the identification of $P$ with the planar spectral value is Theorem 1.1.</p>
+<p><strong>Corollary (complex extension).</strong> Over $\mathbb C$ the ordinary rational evaluations of a modular plane extend to complex tensors (Proposition 3.1), so the two-error bound holds for complex approximations with the same constants. The field-trace application is in <em>Arithmetic Rate Transfer Across Places</em>.</p>
+<h2 id="summary">Summary</h2>
+<p>For a product $Y$ of shared indices with cost $w(Y)$, a decomposition $Y=Z+G+L$ with a small norm error and a congruence error gives a lower bound on $P(Z)$ within the two-error constants. At the $n$-th tensor power, if the norm error and the ratio of denominator to congruence bits vanish, then the per-copy value of $Z_n$ is at least $w(Y)$; if $Z_n$ is a sum of subexponentially many wire products, one wire product carries $n\,w(Y)-o(n)$ bits. Integral approximations modulo two satisfy $P(Z)\ge w(Y)$ directly.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$Y$</td>
+<td>Product of shared indices</td>
+</tr>
+<tr>
+<td>$w(Y)$</td>
+<td>Weighted wire cost</td>
+</tr>
+<tr>
+<td>$b,q$</td>
+<td>Denominator and congruence exponents</td>
+</tr>
+<tr>
+<td>$D_Y$</td>
+<td>Number of entries</td>
+</tr>
+<tr>
+<td>$\alpha,\beta$</td>
+<td>Error and denominator fractions</td>
+</tr>
+<tr>
+<td>$P$</td>
+<td>Supremum spectral functional</td>
+</tr>
+<tr>
+<td>$Z_n,G_n,L_n$</td>
+<td>Approximating, divisible and small parts</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li>Volker Strassen, "The asymptotic spectrum of tensors", <em>Journal für die reine und angewandte Mathematik</em> 384 (1988), 102–152.</li>
+<li>The corpus articles <em>Wire Capacity and the Two-Error Bound</em> and <em>The Modular Two-Error Bound and Cube-Exclusion Compression</em>.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

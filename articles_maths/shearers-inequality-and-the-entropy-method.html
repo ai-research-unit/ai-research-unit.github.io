@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shearer&#x27;s Inequality and the Entropy Method — Biquaternion Universe</title>
+  <meta name="description" content="Shearer&#x27;s inequality bounds the entropy of a random vector by the sum of the entropies of its restrictions to a covering family of coordinate subsets.…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="shearers-inequality-and-the-entropy-method"><strong>Shearer's Inequality and the Entropy Method</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>Shearer's inequality bounds the entropy of a random vector by the sum of the entropies of its restrictions to a covering family of coordinate subsets. Applied to a random independent set or colouring, it turns local degree estimates into global counting bounds, and it replaces the union bound by an entropy inequality. The container method, which iterates the entropy estimate, remains in <em>The Probabilistic Method</em>; this article isolates the entropy method itself.</p>
+<p>Throughout, $X=(X_1,\dots,X_n)$ is a random vector with values in a finite product, $H$ is Shannon entropy in bits unless stated otherwise, and $\mathcal F$ is a family of subsets of $\{1,\dots,n\}$ covering every coordinate.</p>
+<h2 id="the-entropy-method">The Entropy Method</h2>
+<p><strong>Theorem (Shearer's inequality; Kahn).</strong> Let $X = (X_1,\dots,X_n)$ be a random vector with values in a finite product and, for a family $\mathcal{F}$ of subsets of $\{1,\dots,n\}$ covering every coordinate, let $X_F$ be the restriction to $F$. Then</p>
+<p>$$
+H(X) \leq \sum_{F\in\mathcal{F}}H(X_F),
+$$</p>
+<p>where $H$ is the Shannon entropy. In particular the number of independent sets of a graph can be bounded by the entropy of a random independent set conditioned on its restriction to the vertices of higher degree, and the bound is asymptotically sharp for regular graphs.</p>
+<p>The entropy method replaces the union bound by an entropy inequality, and it is the quantitative refinement of the first moment method: the logarithm of the number of configurations is bounded by the sum of the entropies of the local restrictions, and the local entropies are computed from the degrees. For a graph on $n$ vertices with maximum degree $d$, applying the inequality to the covering family of the closed neighbourhoods of the vertices bounds the number of independent sets by $2^{n(1+o(1))\log_2(d+1)/d}$; the method was introduced by Kahn to determine the asymptotic number of independent sets and proper colourings of a graph, and it is the discrete form of the counting arguments of statistical mechanics.</p>
+<h2 id="summary">Summary</h2>
+<p>Shearer's inequality states $H(X)\le\sum_{F\in\mathcal F}H(X_F)$ whenever the sets $F$ cover all coordinates. Choosing the covering family to be the closed neighbourhoods of a graph bounds the entropy of a random independent set by the sum of the local entropies, and hence bounds the number of independent sets. The method is the discrete counterpart of the entropy inequalities used in information theory.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$X=(X_1,\dots,X_n)$</td>
+<td>Random vector with finite coordinate alphabet</td>
+</tr>
+<tr>
+<td>$X_F$</td>
+<td>Restriction of $X$ to $F$</td>
+</tr>
+<tr>
+<td>$\mathcal F$</td>
+<td>Covering family of coordinate subsets</td>
+</tr>
+<tr>
+<td>$H(X)$</td>
+<td>Shannon entropy in bits</td>
+</tr>
+<tr>
+<td>$H(X\mid Y)$</td>
+<td>Conditional entropy</td>
+</tr>
+<tr>
+<td>closed neighbourhood</td>
+<td>A vertex together with its neighbours</td>
+</tr>
+<tr>
+<td>independent set</td>
+<td>A set containing no edge</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li>Jeff Kahn, "An entropy approach to the hard-core model on bipartite graphs", <em>Combinatorics, Probability and Computing</em> 10 (2001), 219–237.</li>
+<li>Imre Leader and Eoin Long, "Shearer's inequality and the entropy method", in <em>Recent Trends in Combinatorics</em> (Springer, 2016).</li>
+<li>J. Balogh, R. Morris and W. Samotij, "The method of containers for the enumeration of independent sets", <em>Annals of Mathematics</em> 181 (2015), 1–74.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

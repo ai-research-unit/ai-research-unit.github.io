@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Integrality Modulo a Power of Two and the Congruence Error — Biquaternion Universe</title>
+  <meta name="description" content="The two-error bound controls a decomposition of a target tensor into a dyadic part, a part divisible by, and a small error. The arithmetic origin of the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="integrality-modulo-a-power-of-two-and-the-congruence-error"><strong>Integrality Modulo a Power of Two and the Congruence Error</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>The two-error bound controls a decomposition of a target tensor into a dyadic part, a part divisible by $2^q$, and a small error. The arithmetic origin of the divisible part is integrality modulo a power of two: the field trace produces an integer multiple of $2^q$, while the archimedean approximation produces the small error. This article records the elementary arithmetic of integrality modulo $2^q$—packing, rounding, the cost of congruence and the bit loss—and explains how it feeds the two error parameters. The analytic theorem is in <em>The Modular Two-Error Bound and Cube-Exclusion Compression</em>; the field-trace origin is in <em>Arithmetic Rate Transfer Across Places</em>.</p>
+<h2 id="integrality-and-congruence">Integrality and congruence</h2>
+<p>Let $n$ be a positive integer and let $2^q$ be a power of two. An <strong>integer modulo $2^q$</strong> is an element of $\mathbb Z/2^q\mathbb Z$; its $q$ bits are the coefficients in the standard representation $0,1,\dots,2^q-1$. The ring $\mathbb Z/2^q\mathbb Z$ has $2^q$ elements and is not a field, but every odd element is invertible.</p>
+<p><strong>Definition.</strong> A tensor $Y$ with dyadic entries is <strong>congruent to $Z$ modulo $2^q$</strong> if $Y-Z\in2^q\mathbb Z$ entrywise. The difference $G=Y-Z$ is the <strong>congruence error</strong> (the high error); its entries are divisible by $2^q$. A tensor with entries in $2^{-b}\mathbb Z$ has <strong>denominator exponent</strong> $b$.</p>
+<p><strong>Proposition (packing).</strong> A set of $m$ binary strings of length $q$ modulo $2^q$ can be encoded in $mq$ bits; the number of residue classes is $2^q$. If a target is specified only modulo $2^q$, the number of lifts to integers is infinite, but the first $q$ bits distinguish the residue classes. The congruence condition therefore costs $q$ bits per entry, the quantity that appears as the numerator of $\beta=\frac{b}{b+q}$.</p>
+<p><strong>Proposition (rounding and bit loss).</strong> Given a real number $x$, the nearest dyadic with denominator $2^b$ has error at most $2^{-b-1}$; to get error at most $2^{-p}$ one needs $b\ge p$ denominator bits. If one also imposes congruence modulo $2^q$, the lattice of admissible values is $2^{-b}\mathbb Z\cap2^q\mathbb Z$ on the integer part, and the density of admissible points is reduced by $2^{-q}$; the entropy loss is the $\log_2$ of the number of allowed lifts, which is the entropy term $h(\theta,\alpha,\beta)$ in the lattice-box argument.</p>
+<p><strong>Example (integer matrices modulo two).</strong> For a matrix with entries in $\{0,1\}$ modulo $2$, the congruence condition says that the difference $G$ has even entries; the number of even-entry matrices in a box is $2^{-n^2}$ of all matrices. The modular comparison in Section 5 uses exactly this parity condition: a nonzero minor of an integer matrix mod $2$ yields a determinant that is a nonzero integer, while the approximation error drives the determinant below $1$, a contradiction.</p>
+<h2 id="the-loss-of-bits-and-the-parameter-math44">The loss of bits and the parameter $\beta$</h2>
+<p>In the two-error bound the high error is $G\in2^q\mathbb Z$ and the low error has relative size $\epsilon$. The parameters are</p>
+<p>$$
+\alpha=\log_2(1+3\epsilon),\qquad
+\beta=\frac{b}{b+q},\qquad
+\theta=1-\alpha-\beta.
+$$</p>
+<p>The interpretation of $\beta$ is the fraction of the budget spent on the congruence: if the denominator has $b$ bits and the congruence has $q$ bits, then the reduction of the effective precision is by the fraction $\frac{b}{b+q}$. As $b/q\to0$ the congruence cost disappears relative to the denominator, which is the regime of the per-copy corollary. The term $\Delta(S)\log_2(2+h_m)$ in the high-precision bound is the penalty for $h_m$ denominator bits and shows that the congruence correction cannot be dropped entirely.</p>
+<p><strong>Proposition (integral modulo two gives the exact bound).</strong> If $Z$ is an integer tensor congruent to $Y$ modulo two, then $Y=Z+G$ with $G\in2\mathbb Z$ and $L=0$; the two-error bound gives $P(Z)\ge w(Y)$ in the limit $b/q\to0$. More precisely, for $q$ large the term $\beta\operatorname{diam}(S)\log_2D_Y$ vanishes and the entropy term is bounded uniformly.</p>
+<h2 id="summary">Summary</h2>
+<p>Integrality modulo $2^q$ imposes a congruence condition on the entries and costs $q$ bits per entry; rounding to a dyadic denominator $2^{-b}\mathbb Z$ costs $b$ denominator bits, and the parameter $\beta=b/(b+q)$ records the fraction spent on the congruence. The parity condition modulo two yields the determinant argument of the modular comparison. In the limit $b/q\to0$ an integral approximation modulo two satisfies $P(Z)\ge w(Y)$.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$q$</td>
+<td>Congruence exponent, $2^q$</td>
+</tr>
+<tr>
+<td>$b$</td>
+<td>Denominator exponent, $2^{-b}$</td>
+</tr>
+<tr>
+<td>$G\in2^q\mathbb Z$</td>
+<td>Congruence (high) error</td>
+</tr>
+<tr>
+<td>$L$</td>
+<td>Norm (low) error</td>
+</tr>
+<tr>
+<td>$\beta=b/(b+q)$</td>
+<td>Congruence fraction</td>
+</tr>
+<tr>
+<td>$\theta$</td>
+<td>Remaining fraction $1-\alpha-\beta$</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li>The corpus articles <em>The Modular Two-Error Bound and Cube-Exclusion Compression</em> and <em>The Two-Error Bound for Products of Shared Indices</em>.</li>
+<li>Jean-Pierre Serre, <em>A Course in Arithmetic</em> (Springer, 1973), for modular arithmetic and $p$-adic numbers.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

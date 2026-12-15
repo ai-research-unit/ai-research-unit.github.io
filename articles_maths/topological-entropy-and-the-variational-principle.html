@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Topological Entropy and the Variational Principle — Biquaternion Universe</title>
+  <meta name="description" content="Topological entropy measures the exponential growth rate of the number of orbit segments distinguishable at a fixed resolution. It is the dynamical…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="topological-entropy-and-the-variational-principle"><strong>Topological Entropy and the Variational Principle</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>Topological entropy measures the exponential growth rate of the number of orbit segments distinguishable at a fixed resolution. It is the dynamical invariant of a continuous map of a compact space, defined by open covers and equivalently by Bowen's separated and spanning sets, and it is related to measure-theoretic entropy by the variational principle. The orbit, recurrence and minimality theory of the map remains in <em>Topological Dynamics</em>; this article isolates the topological entropy section for use in thermodynamic formalism and information theory.</p>
+<p>Throughout, $X$ is a compact metric space and $T:X\to X$ is continuous; logarithms are natural.</p>
+<h2 id="topological-entropy">Topological Entropy</h2>
+<h3 id="the-definition-by-covers">The Definition by Covers</h3>
+<p><strong>Definition.</strong> Let $X$ be compact and $T:X\to X$ continuous. For a finite open cover $\mathcal U$ of $X$ let $N(\mathcal U)$ be the least cardinality of a subcover, put $H(\mathcal U)=\log N(\mathcal U)$, and for $\mathcal U,\mathcal V$ let $\mathcal U\vee\mathcal V=\{Ζ\cap V:Ζ \in\mathcal U,\ V \in\mathcal V\}$; define $\mathcal U^n=\bigvee_{i=0}^{n-1}T^{-i}\mathcal U$. Then</p>
+<p>$$
+\boxed{\;h(T,\mathcal U)=\lim_{n\to\infty}\frac1nH(\mathcal U^n)=\inf_{n\ge1}\frac1nH(\mathcal U^n),
+\qquad
+h_{\mathrm{tpl}}(T)=\sup_{\mathcal U}h(T,\mathcal U)\;},
+$$</p>
+<p>the <strong>topological entropy</strong> of $T$; the limit exists because $H(\mathcal U^{m+n})\le H(\mathcal U^m)+H(\mathcal U^n)$, so the sequence is subadditive.</p>
+<p><strong>Theorem (Bowen's definition).</strong> Let $X$ be a compact metric space and $T:X\to X$ continuous. For $n \in \mathbb{N}$ and $\epsilon&gt;0$ call a set $E \subseteq X$ <strong>$(n,\epsilon)$-separated</strong> if for all distinct $x,y \in E$ there is $0\le k&lt;n$ with $d(T^kx,T^ky)&gt;\epsilon$, and let $s_n(\epsilon)$ be the largest cardinality of such a set; call $F$ <strong>$(n,\epsilon)$-spanning</strong> if the balls $B_{n,\epsilon}(x)=\{y:\max_{0\le k&lt;n}d(T^kx,T^ky)&lt;\epsilon\}$ with $x \in F$ cover $X$, and let $r_n(\epsilon)$ be the least cardinality of such a set. Then</p>
+<p>$$
+\boxed{\;h_{\mathrm{tpl}}(T)=\lim_{\epsilon\to0}\limsup_{n\to\infty}\frac1n\log s_n(\epsilon)=\lim_{\epsilon\to0}\limsup_{n\to\infty}\frac1n\log r_n(\epsilon)\;},
+$$</p>
+<p>and the two limits agree with the definition by covers.</p>
+<p><em>Proof (sketch).</em> The Bowen balls are the atoms of the cover $\mathcal U^n$ for a cover by $\epsilon$-balls, so a subcover of the latter of least cardinality is an $(n,\epsilon)$-spanning set and a separated set injects into a subcover; this gives the comparison of $N(\mathcal U^n)$ with $r_n(\epsilon)$ and $s_n(\epsilon)$ up to the constants that disappear under $\frac1n\log$ and the limit $\epsilon\to0$.</p>
+<h3 id="properties-and-computations">Properties and Computations</h3>
+<p><strong>Theorem (properties of entropy).</strong> Let $X,Y$ be compact metric spaces and $T,S$ continuous maps.</p>
+<p>(i) If $(X,T)$ and $(Y,S)$ are topologically conjugate, then $h_{\mathrm{tpl}}(T)=h_{\mathrm{tpl}}(S)$; the entropy is a conjugacy invariant.</p>
+<p>(ii) $h_{\mathrm{tpl}}(T^k)=k\,h_{\mathrm{tpl}}(T)$ for $k \ge1$, and $h_{\mathrm{tpl}}(T^{-1})=h_{\mathrm{tpl}}(T)$ for a homeomorphism.</p>
+<p>(iii) $h_{\mathrm{tpl}}(T\times S)=h_{\mathrm{tpl}}(T)+h_{\mathrm{tpl}}(S)$ for the product system; for a factor map the entropy does not increase, $h_{\mathrm{tpl}}(S)\le h_{\mathrm{tpl}}(T)$.</p>
+<p>(iv) $h_{\mathrm{tpl}}$ is neither continuous nor upper semicontinuous in the $C^0$ topology: a horseshoe supported in a disc of radius $\epsilon$ and extended by the identity outside that disc is a homeomorphism whose entropy is at least $\log2$, and as $\epsilon\to0$ these converge uniformly to the identity, whose entropy is $0$. Upper semicontinuity does hold on the space of $C^\infty$ maps, by the theorems of Yomdin and Newhouse. An expansive system has finite entropy: a finite cover by balls of radius less than the expansivity constant is a generator, the atoms of its unlimited refinement are single points, and $h_{\mathrm{tpl}}(T)=h(T,\mathcal U)\le\log N(\mathcal U)$.</p>
+<p><em>Proof (sketch).</em> (i) and (ii) are immediate from the definition by covers, using $T^{k}$ and the natural covers; (iii) follows from the multiplicativity of the number of subcovers in the product, with the logarithm converting the product into a sum; (iv) the failure of upper semicontinuity is exhibited by the horseshoe in a disc of radius $\epsilon$, whose entropy $\log2$ does not depend on $\epsilon$, while the limit is the identity of entropy $0$; the finiteness for an expansive system is the generator argument above.</p>
+<p><strong>Example (rotation and shift).</strong> (i) If $T$ is an isometry of a compact metric space, then $h_{\mathrm{tpl}}(T)=0$: a cover by balls of radius $\epsilon/2$ is carried to covers by balls of the same radius, and $H(\mathcal U^n)\le H(\mathcal U)$, so the entropy vanishes. In particular every rotation of the circle and every translation of the torus has entropy zero.</p>
+<p>(ii) The full shift on $d$ symbols has $h_{\mathrm{tpl}}(\sigma)=\log d$; the counting of the $n$-blocks gives $d^n$ and the logarithm divided by $n$ tends to $\log d$. The entropy of a subshift is computed by the growth of its language, and the entropy of a subshift of finite type is the logarithm of the spectral radius of its transition matrix; these computations belong to <em>Symbolic Dynamics</em>.</p>
+<p>(iii) The doubling map $x\mapsto2x\bmod1$ has entropy $\log2$, by the conjugacy with the full two-shift modulo the countable set of dyadic rationals; the entropy is finite and positive, and it is the topological measure of the exponential growth of the number of orbits distinguishable at resolution $\epsilon$.</p>
+<p><strong>Theorem (variational principle).</strong> Let $X$ be a compact metric space and $T:X\to X$ continuous. Then</p>
+<p>$$
+\boxed{\;h_{\mathrm{tpl}}(T)=\sup_{\mu}h_\mu(T)\;},
+$$</p>
+<p>the supremum being over the $T$-invariant Borel probability measures and $h_\mu$ the measure-theoretic entropy; the supremum is attained for every expansive system. The measure-theoretic entropy, the ergodic decomposition and the existence of measures of maximal entropy are the subject of <em>Ergodic Theory</em>, and the variational principle is quoted there from the standard theory.</p>
+<h2 id="summary">Summary</h2>
+<p>Topological entropy is the asymptotic growth rate of the number of distinguishable orbit segments; it is a conjugacy invariant, is additive under products and vanishes for isometries. Bowen's formulation by $(n,\epsilon)$-separated and spanning sets agrees with the cover definition. The variational principle identifies the topological entropy with the supremum of the measure-theoretic entropies of invariant measures.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathcal U$</td>
+<td>Finite open cover</td>
+</tr>
+<tr>
+<td>$N(\mathcal U)$</td>
+<td>Least cardinality of a subcover</td>
+</tr>
+<tr>
+<td>$\mathcal U^n$</td>
+<td>Join $\bigvee_{i=0}^{n-1}T^{-i}\mathcal U$</td>
+</tr>
+<tr>
+<td>$h(T,\mathcal U)$</td>
+<td>Entropy with respect to the cover</td>
+</tr>
+<tr>
+<td>$h_{\mathrm{tpl}}(T)$</td>
+<td>Topological entropy</td>
+</tr>
+<tr>
+<td>$s_n(\epsilon)$, $r_n(\epsilon)$</td>
+<td>$(n,\epsilon)$-separated and spanning numbers</td>
+</tr>
+<tr>
+<td>variational principle</td>
+<td>$h_{\mathrm{tpl}}(T)=\sup_\mu h_\mu(T)$</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li>Peter Walters, <em>An Introduction to Ergodic Theory</em> (Springer, 1982), for topological entropy and the variational principle.</li>
+<li>Rufus Bowen, "Entropy for group endomorphisms and homogeneous spaces", <em>Transactions of the American Mathematical Society</em> 153 (1971), 401–414.</li>
+<li>Mike Hurley, "Variational principles for topological entropies", <em>Ergodic Theory and Dynamical Systems</em> 15 (1995), 617–642.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

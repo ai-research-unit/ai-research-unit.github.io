@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Arithmetic Tensor Geometry: The Two-Error Bound for Shared Indices — Biquaternion Universe</title>
+  <meta name="description" content="This article is the public statement of the arithmetic tensor geometry theorem: a product of shared indices placed at points of a Euclidean plane has a…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="arithmetic-tensor-geometry-the-two-error-bound-for-shared-indices"><strong>Arithmetic Tensor Geometry: The Two-Error Bound for Shared Indices</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>This article is the public statement of the arithmetic tensor geometry theorem: a product of shared indices placed at points of a Euclidean plane has a geometric wire cost equal to the half-perimeter of the convex hull of the points times the number of bits, and this cost survives an approximation by a tensor with a small norm error and a congruence error. The theorem is the reason the category of arithmetic information theory exists: it converts the combinatorial bit accounting of entropy into a Euclidean invariant of tensor placements, and the invariant transfers across the places of a number field. The detailed proofs are in the companion articles; this article gives the statement, the architecture and the arithmetic consequences.</p>
+<h2 id="the-theorem">The theorem</h2>
+<p>Let $S\subset\mathbb R^2$ be a nonempty finite set of points. For $I\subseteq S$ let $\Delta(I)$ be half the perimeter of the convex hull of $I$, with length for a segment and zero for a point, and let</p>
+<p>$$
+D_I(d)=\sum_{j=1}^d\bigotimes_{x\in I}e_j
+$$</p>
+<p>be the shared index of size $d$ on $I$. Its wire cost is $w(D_I(d))=\Delta(I)\log_2d$, additive over products.</p>
+<p><strong>Theorem (planar two-error bound).</strong> There exist compatible ordinary complex spectral functionals $H$ on tensors placed at finite point sets $S\subset\mathbb R^2$ with $H(D_I(d))=\Delta(I)\log_2d$. On a set with $\Delta(S)&gt;0$ one has $H(T)=\Delta(S)\log_2\varphi_S(T)$, where $\varphi_S\ge0$ is $1$ on nonzero simple tensors, $0$ on the zero tensor, monotone under restriction, multiplicative under tensor products, additive on direct sums of separate blocks, and unchanged by trivial factors. Let $P$ be the pointwise supremum over all such complex systems on the plane. If a product $Y$ of shared indices on $S$ decomposes as</p>
+<p>$$
+Y=Z+G+L,\qquad Z\in2^{-b}\mathbb Z,\qquad G\in2^q\mathbb Z
+$$</p>
+<p>entrywise with $b\ge0$, $q\ge1$, and</p>
+<p>$$
+\alpha=\log_2\Bigl(1+3\frac{\|L\|_F}{\|Y\|_F}\Bigr),\qquad
+\beta=\frac{b}{b+q},
+$$</p>
+<p>then whenever $\alpha+\beta&lt;1$,</p>
+<p>$$
+(1-\alpha-\beta)\,P(Y)-P(Z)
+\le(\alpha+\beta)\operatorname{diam}(S)\log_2D_Y+\Delta(S)\log_2 3,
+$$</p>
+<p>with $D_Y$ the number of entries of $Y$ including zeros. For $Y$ integral modulo two with no norm error, $P(Z)\ge w(Y)$.</p>
+<p><strong>Per-copy corollary.</strong> If $Y^{\otimes n}=Z_n+G_n+L_n$ with $b_n/q_n\to0$ and $\|L_n\|_F/\|Y\|_F^n\to0$, then</p>
+<p>$$
+\liminf_{n\to\infty}\frac1nP(Z_n)\ge w(Y).
+$$</p>
+<p>If in addition $Z_n$ is a sum of $2^{o(n)}$ tensor restrictions of products of wires on $S$, then some wire product in the sum has weighted wire length at least $n\,w(Y)-o(n)$. On the unit equilateral triangle this says that sharing $n$ bits among all three vertices costs at least $3n/2-o(n)$ bits of wire capacity in some summand.</p>
+<h2 id="why-the-invariant-is-euclidean">Why the invariant is Euclidean</h2>
+<p>The half-perimeter is the Gaussian mean width:</p>
+<p>$$
+\Delta(I)=\sqrt{\frac{2}{\pi}}\,\mathbb E_g\max_{x\in I}g\cdot x,
+$$</p>
+<p>and it is the Gaussian average of cut ranks. The Gaussian average alone fails the sum rule, so the proof takes the supremum over spectral functionals additive on direct sums. The diagonal is normalized by the flat diagonal law, which identifies the value of the diagonal with the mean width (the Bryant–Tupper diversity). Translations leave the value unchanged and dilations scale it linearly; complete geodesic spectral spaces are CAT(0). The moving-one-index estimate and the sum bound then let the trace argument control all errors.</p>
+<h2 id="why-the-two-errors-are-natural">Why the two errors are natural</h2>
+<p>A number-field trace produces an entrywise multiple of a power of two (the high error), while archimedean approximation produces a small norm error (the low error). The two-error bound controls both: a small low error of relative size $\epsilon$ costs an $\alpha$-fraction, and a high error with $b$ denominator bits and $q$ congruence bits costs a $\beta$-fraction, with an entropy term $h(\theta,\alpha,\beta)$ counting the ways to place corrections and a denominator term $\Delta(S)\log_2(2+h_m)$ that cannot be dropped. The archimedean transfer theorem then forbids a tensor with a certificate at all places and a close approximation at one place; the finite-prime theorem replaces the archimedean places by $p$-adic ones. Matrix-product circuits are excluded by the spectral bound of Section 17.</p>
+<p>The architecture in one line: ordinary cut ranks → spectral points and half-perimeter → modular comparison with two errors → existence of modular flats by cube exclusion → number-field transfer. The proofs are in <em>Spectral Points and the Restriction Order</em>, <em>The Modular Two-Error Bound and Cube-Exclusion Compression</em>, <em>Modular Spectral Flats and Cube-Exclusion Acceleration</em>, and <em>Arithmetic Rate Transfer Across Places</em>.</p>
+<h2 id="summary">Summary</h2>
+<p>Arithmetic tensor geometry replaces bipartite flattening rank by a Euclidean functional on tensor placements: the half-perimeter of the convex hull of the points sharing an index, per bit. The planar two-error bound shows that this lower bound survives a small norm error and an error divisible by a power of two, exactly the two errors produced by a field trace across the places of a number field. Products of shared indices have additive cost, the asymptotic per-copy bound forces a single wire product to carry the full cost, and the arithmetic transfer excludes low-cost approximations at all places.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$S$</td>
+<td>Finite set of points in the plane</td>
+</tr>
+<tr>
+<td>$\Delta(I)$</td>
+<td>Half-perimeter of $\operatorname{conv}(I)$</td>
+</tr>
+<tr>
+<td>$D_I(d)$</td>
+<td>Shared index on $I$</td>
+</tr>
+<tr>
+<td>$w(Y)$</td>
+<td>Weighted wire cost</td>
+</tr>
+<tr>
+<td>$P$</td>
+<td>Supremum spectral functional</td>
+</tr>
+<tr>
+<td>$b,q$</td>
+<td>Denominator and divisibility exponents</td>
+</tr>
+<tr>
+<td>$h(\theta,\alpha,\beta)$</td>
+<td>Ternary entropy</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li>Volker Strassen, "The asymptotic spectrum of tensors", <em>Journal für die reine und angewandte Mathematik</em> 384 (1988), 102–152.</li>
+<li>The corpus articles of the Arithmetic Information Theory category: <em>Wire Capacity and the Two-Error Bound</em>, <em>The Modular Two-Error Bound and Cube-Exclusion Compression</em>, <em>Arithmetic Rate Transfer Across Places</em>.</li>
+<li>Claude E. Shannon, "A mathematical theory of communication", <em>Bell System Technical Journal</em> 27 (1948), 379–423 and 623–656, for the bit-counting origin of the entropy terms.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

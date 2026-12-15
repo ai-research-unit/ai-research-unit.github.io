@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Bowen–Ruelle Measure and Equilibrium States — Biquaternion Universe</title>
+  <meta name="description" content="For a hyperbolic diffeomorphism the unstable directions expand and the stable directions contract, and there is a distinguished invariant measure whose…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-bowenruelle-measure-and-equilibrium-states"><strong>The Bowen–Ruelle Measure and Equilibrium States</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>For a hyperbolic diffeomorphism the unstable directions expand and the stable directions contract, and there is a distinguished invariant measure whose conditional measures along the unstable manifolds are absolutely continuous: the Bowen–Ruelle or SRB measure. It is the equilibrium state of the geometric potential $-\log|\det(Df|_{E^u})|$, the limit of periodic-orbit measures and the measure satisfying Pesin's entropy formula. The hyperbolic and symbolic structure remains in <em>Hyperbolic Dynamics and Anosov Systems</em>; this article isolates the Bowen–Ruelle subsection as the hyperbolic specialisation of thermodynamic formalism.</p>
+<p>Throughout, $f$ is a $C^{1+\alpha}$ topologically transitive Anosov diffeomorphism of a compact manifold, or its restriction to a basic set of an Axiom A diffeomorphism.</p>
+<h2 id="the-bowenruelle-measure">The Bowen–Ruelle Measure</h2>
+<p><strong>Theorem (Bowen–Ruelle; Sinai, Ruelle, Bowen).</strong> Let $f$ be a $C^{1+\alpha}$ topologically transitive Anosov diffeomorphism of a compact manifold, or the restriction to a basic set of an Axiom A diffeomorphism. Then $f$ has a unique <strong>SRB measure</strong> (the Bowen–Ruelle measure): an $f$-invariant probability measure $\mu$ whose conditional measures on the unstable manifolds are absolutely continuous with respect to the Riemannian volume. The measure $\mu$ is ergodic, and it is mixing when $f|_\Lambda$ is topologically mixing; it satisfies Pesin's formula $h_\mu(f)=\int\lambda^+\,d\mu$, it is the limit of the periodic orbit measures, and it is the measure of maximal entropy exactly when the potential $-\log|\det(Df|_{E^u})|$ is cohomologous to a constant, in which case $h_\mu(f)=h_{\mathrm{tpl}}(f)=\log\rho(A)$ for the transition matrix $A$ of a Markov partition; for a general Anosov system the measure of maximal entropy is a different equilibrium state. Moreover the measure is the equilibrium state of the potential $-\log|\det(Df|_{E^u})|$, that is, the unique Gibbs state of the topological pressure of that potential, which is the content of the <strong>thermodynamic formalism</strong> of Bowen and Ruelle.</p>
+<p><em>Proof (sketch).</em> The measure is constructed in the thermodynamic formalism from the Ruelle transfer operator $\mathcal L u(x)=\sum_{y \in f^{-1}(x)}\exp(\digamma_{\mathrm{map}}(y))u(y)$ with the potential $\digamma_{\mathrm{map}}=-\log|\det(Df|_{E^u})|$; the Gibbs property is the pair of equations $\mathcal L u^*=\exp(P(\digamma_{\mathrm{map}}))u^*$ for a positive Hölder eigenfunction and $\mathcal L^*\mu=\exp(P(\digamma_{\mathrm{map}}))\mu$ for the eigenmeasure, and the existence and uniqueness are obtained from the Perron–Frobenius theory of $\mathcal L$ on the space of Hölder functions, where $\mathcal L$ is quasi-compact because the inverse branches are uniform contractions. The ergodicity and mixing are those of the Gibbs measure for a Hölder potential on a hyperbolic set, and Pesin's formula is the identification of the entropy with the pressure. The details are the standard theory of Sinai, Ruelle and Bowen, cited below.</p>
+<p><strong>Corollary (equidistribution and periodic orbits).</strong> For a topologically mixing Anosov diffeomorphism, the measures equidistributed on the periodic orbits converge to the Bowen–Ruelle measure, and</p>
+<p>$$
+h_{\mathrm{tpl}}(f)=\lim_{n\to\infty}\frac1n\log\#\operatorname{Fix}(f^n)=\log\rho(A), \qquad h_\mu(f)=\int\lambda^+\,d\mu ,
+$$</p>
+<p>with $\rho(A)$ the spectral radius of the transition matrix of a Markov partition; the two displayed numbers agree exactly when the Bowen–Ruelle measure is the measure of maximal entropy, which is the case for the linear automorphisms of the torus but not for a general Anosov diffeomorphism. In the transitive case the same statements hold for the iterate on each mixing piece of the spectral decomposition. The corresponding statements for Anosov flows hold with the Liouville-type measure replaced by the Bowen–Ruelle measure of the flow, normalised so that the entropy of the time-one map is the sum of the positive exponents per unit time; the geodesic flow of a negatively curved manifold is the classical case, and its ergodicity, mixing and entropy are treated and <em>Ergodic Theory</em>.</p>
+<p><strong>Example (the linear Anosov diffeomorphism).</strong> For the torus automorphism induced by $A=\begin{pmatrix}2&amp;1\\1&amp;1\end{pmatrix}$ the Bowen–Ruelle measure, the measure of maximal entropy and the normalised area are the same measure — the Haar measure of the torus — because the map is an affine automorphism; the entropy is $\log\frac{3+\sqrt5}{2}$, the sum of the positive Lyapunov exponents is the logarithm of the larger eigenvalue, and Pesin's formula reduces to the identity between them. This is the exceptional case in which the three measures coincide; for a general Anosov diffeomorphism the Bowen–Ruelle measure is the smooth measure only in this homogeneous situation.</p>
+<h2 id="summary">Summary</h2>
+<p>The Bowen–Ruelle measure is the unique invariant measure whose conditional measures on unstable manifolds are absolutely continuous. It is ergodic, is mixing when the system is topologically mixing, satisfies Pesin's formula $h_\mu(f)=\int\lambda^+\,d\mu$, is the equilibrium state of $-\log|\det(Df|_{E^u})|$, and is obtained as the limit of periodic-orbit measures. It is the measure of maximal entropy only when the geometric potential is cohomologous to a constant.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$f$</td>
+<td>$C^{1+\alpha}$ hyperbolic diffeomorphism</td>
+</tr>
+<tr>
+<td>$E^s$, $E^u$</td>
+<td>Stable and unstable subbundles</td>
+</tr>
+<tr>
+<td>$\mu$</td>
+<td>Bowen–Ruelle measure</td>
+</tr>
+<tr>
+<td>$\lambda^+(x)$</td>
+<td>Sum of positive Lyapunov exponents</td>
+</tr>
+<tr>
+<td>$\digamma_{\mathrm{map}}$</td>
+<td>Potential $-\log|\det(Df|_{E^u})|$</td>
+</tr>
+<tr>
+<td>$P(\digamma_{\mathrm{map}})$</td>
+<td>Topological pressure</td>
+</tr>
+<tr>
+<td>$\mathcal L$</td>
+<td>Ruelle transfer operator</td>
+</tr>
+<tr>
+<td>SRB</td>
+<td>Sinai–Ruelle–Bowen measure</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li>Rufus Bowen, <em>Equilibrium States and the Ergodic Theory of Anosov Diffeomorphisms</em> (Springer, 1975).</li>
+<li>David Ruelle, <em>Thermodynamic Formalism</em> (Addison-Wesley, 1978).</li>
+<li>Ya. G. Sinai, "Gibbs measures in ergodic theory", <em>Russian Mathematical Surveys</em> 27 (1972), 21–69.</li>
+<li>Lai-Sang Young, "What are SRB measures, and which dynamical systems have them?", <em>Journal of Statistical Physics</em> 108 (2002), 733–754.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

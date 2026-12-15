@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Information Theory: Entropy, Rate and Capacity — Biquaternion Universe</title>
+  <meta name="description" content="Information theory counts the number of bits needed to describe, transmit or recover a finite object. Its central quantity is the Shannon entropy, the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="information-theory-entropy-rate-and-capacity"><strong>Information Theory: Entropy, Rate and Capacity</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>Information theory counts the number of bits needed to describe, transmit or recover a finite object. Its central quantity is the Shannon entropy, the average surprise of a finite random variable; its central asymptotic statements are the source-coding theorem, which identifies the entropy as the compressed rate of a source, and the noisy-channel coding theorem, which identifies the capacity as the largest rate of reliable transmission. This article is the lead of the category: it fixes the definitions, the inequalities and the coding statements used by the other articles, and it is the public statement of the Shannon entropy cited by <em>The Probabilistic Method</em> and the rate and capacity deferred by <em>Linear Codes over Finite Fields</em>.</p>
+<p>Logarithms in this article are base $2$ unless stated otherwise; the unit is the <strong>bit</strong>. The probabilistic background is <em>Measure-Theoretic Probability</em>, and the ergodic form of entropy is <em>Entropy Rates and the Shannon–McMillan–Breiman Theorem</em>.</p>
+<h2 id="entropy">Entropy</h2>
+<p><strong>Definition.</strong> For a finite random variable $X$ with distribution $p(x)$ the <strong>Shannon entropy</strong> is</p>
+<p>$$
+H(X)=-\sum_x p(x)\log_2 p(x),
+$$</p>
+<p>with the convention $0\log_2 0=0$. For a probability vector $p$ we write $H(p)$ for the same sum. The <strong>binary entropy</strong> is $H(\delta)=-\delta\log_2\delta-(1-\delta)\log_2(1-\delta)$ for $0\le\delta\le1$.</p>
+<p><strong>Definition.</strong> The <strong>joint entropy</strong> of $X,Y$ is $H(X,Y)=-\sum_{x,y}p(x,y)\log_2 p(x,y)$; the <strong>conditional entropy</strong> is $H(X\mid Y)=H(X,Y)-H(Y)$; the <strong>relative entropy</strong> of $p$ with respect to $q$ is</p>
+<p>$$
+D(p\|q)=\sum_x p(x)\log_2\frac{p(x)}{q(x)};
+$$</p>
+<p>and the <strong>mutual information</strong> is $I(X;Y)=H(X)-H(X\mid Y)=D(p_{X,Y}\|p_Xp_Y)$.</p>
+<p><strong>Proposition (basic identities).</strong> $H(X\mid Y)\ge0$, $H(X,Y)=H(X)+H(Y\mid X)=H(Y)+H(X\mid Y)$, and $I(X;Y)=H(X)+H(Y)-H(X,Y)\ge0$. Equivalently $H(X\mid Y)=H(X)$ iff $X,Y$ are independent, and $I(X;Y)=D(p_{X,Y}\|p_Xp_Y)$.</p>
+<p><em>Proof.</em> Nonnegativity of conditional entropy is the inequality $\log_2 t\le t-1$ applied to the conditional distributions; the chain rule is algebraic; $I(X;Y)=D(p_{X,Y}\|p_Xp_Y)$ is the definition after expanding logarithms. The inequality $D(p\|q)\ge0$ follows from the same inequality, with equality iff $p=q$.</p>
+<p><strong>Theorem (data-processing inequality).</strong> If $X-Y-Z$ is a Markov chain then</p>
+<p>$$
+I(X;Z)\le I(X;Y).
+$$</p>
+<p>In particular, a deterministic or random channel cannot increase distinguishability. The proof writes $I(X;Z)=H(X)-H(X\mid Z)$ and uses the conditional Markov property to compare the conditional laws. The inequality is the operating principle of all converse coding statements below.</p>
+<h2 id="typical-sets-and-source-coding">Typical sets and source coding</h2>
+<p>Fix $n$ and a source distribution $p$ on a finite alphabet. The <strong>type</strong> of a sequence $x^n$ is its empirical distribution $\hat p_n$; the sequence is <strong>$\epsilon$-typical</strong> if $\hat p_n$ is within $\epsilon$ of $p$ and every coordinate has the typical exponential probability.</p>
+<p><strong>Theorem (asymptotic equipartition).</strong> For every $\epsilon&gt;0$ and $n$ large, the set $T_\epsilon^{(n)}$ of $\epsilon$-typical sequences satisfies</p>
+<p>$$
+2^{-n(H(p)+\epsilon)}\le p(x^n)\le 2^{-n(H(p)-\epsilon)}\quad(x^n\in T_\epsilon^{(n)}),
+$$</p>
+<p>and $|T_\epsilon^{(n)}|\le 2^{n(H(p)+\epsilon)}$, with $\mathbb P(X^n\in T_\epsilon^{(n)})\to1$.</p>
+<p><strong>Theorem (source coding).</strong> A memoryless source of entropy $H(p)$ can be prefix-coded at rates $R&gt;H(p)$ with vanishing error, and no prefix code at rate $R&lt;H(p)$ can recover the source with vanishing error. The optimum rate is $H(p)$ bits per source symbol. The converse is the asymptotic equipartition count: at rate $R$, at most $2^{nR}$ codewords are available, while the typical set has $2^{nH(p)}$ members.</p>
+<p>A <strong>rate–distortion</strong> pair $(R,D)$ is achievable if there is a code with rate $R$ whose expected distortion between source and reconstruction is at most $D$; the rate–distortion function $R(D)$ is the infimum of achievable rates. For a source $p$ and a distortion measure $d$, the function is the minimisation of $I(X;Y)$ over conditional laws $p(y\mid x)$ with $\mathbb E[d(X,Y)]\le D$.</p>
+<h2 id="channels-and-capacity">Channels and capacity</h2>
+<p><strong>Definition.</strong> A <strong>discrete memoryless channel</strong> is a conditional distribution $W(y\mid x)$. Its <strong>capacity</strong> is</p>
+<p>$$
+C=\max_{p\in\mathcal P(\mathcal X)} I(X;Y),
+$$</p>
+<p>where $X\sim p$ and $Y$ is the output through $W$. A rate $R$ is <strong>achievable</strong> if there are codes of length $n$ with $M_n\ge2^{nR}$ messages and maximal error probability tending to zero.</p>
+<p><strong>Theorem (noisy-channel coding theorem).</strong> For a discrete memoryless channel the capacity $C$ is the supremum of achievable rates; every $R&lt;C$ is achievable, and every $R&gt;C$ fails. The achievability uses a random-coding argument with typical decoding; the converse uses the Fano inequality and the data-processing inequality.</p>
+<p><strong>Example.</strong> For the binary symmetric channel with crossover probability $\delta$ the capacity is $1-H(\delta)$ bits per use; for the binary erasure channel with erasure probability $\epsilon$ it is $1-\epsilon$.</p>
+<h2 id="the-ternary-entropy-function">The ternary entropy function</h2>
+<p>For the three-way error split used in the tensor-capacity articles, let $(\theta,\alpha,\beta)$ be a probability vector with $\theta+\alpha+\beta=1$ and $\theta,\alpha,\beta\ge0$. Define</p>
+<p>$$
+h(\theta,\alpha,\beta)
+=-\theta\log_2\theta-\alpha\log_2\alpha-\beta\log_2\beta ,
+$$</p>
+<p>the Shannon entropy of the three-way split. When one coordinate is zero it reduces to a binary entropy; the maximum is $\log_2 3$ at $\theta=\alpha=\beta=1/3$. The counting exponent in <em>The Method of Types and the Counting of Errors</em> is this function, and the tensor-geometry estimates use its concavity.</p>
+<h2 id="summary">Summary</h2>
+<p>Shannon entropy $H(X)=-\sum p\log_2p$ measures the bits of a finite random variable. Joint and conditional entropy, relative entropy and mutual information satisfy the chain rule, nonnegativity and the data-processing inequality. Typical sequences have probability $2^{-n(H(p)\pm\epsilon)}$ and there are at most $2^{n(H(p)+\epsilon)}$ of them, which gives the source-coding rate $H(p)$. Channel capacity is $\max_p I(X;Y)$ and is the threshold for reliable communication. The ternary entropy $h(\theta,\alpha,\beta)$ is the three-way specialisation used by the method of types.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$H(X)$, $H(p)$</td>
+<td>Shannon entropy in bits</td>
+</tr>
+<tr>
+<td>$H(\delta)$</td>
+<td>Binary entropy</td>
+</tr>
+<tr>
+<td>$H(X,Y)$, $H(X\mid Y)$</td>
+<td>Joint and conditional entropy</td>
+</tr>
+<tr>
+<td>$D(p\|q)$</td>
+<td>Relative entropy</td>
+</tr>
+<tr>
+<td>$I(X;Y)$</td>
+<td>Mutual information</td>
+</tr>
+<tr>
+<td>$T_\epsilon^{(n)}$</td>
+<td>Typical set</td>
+</tr>
+<tr>
+<td>$C$</td>
+<td>Channel capacity</td>
+</tr>
+<tr>
+<td>$R(D)$</td>
+<td>Rate–distortion function</td>
+</tr>
+<tr>
+<td>$h(\theta,\alpha,\beta)$</td>
+<td>Ternary entropy</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li>Claude E. Shannon, "A mathematical theory of communication", <em>Bell System Technical Journal</em> 27 (1948), 379–423 and 623–656.</li>
+<li>Thomas M. Cover and Joy A. Thomas, <em>Elements of Information Theory</em> (Wiley, 2nd ed. 2006).</li>
+<li>Imre Csiszár and János Körner, <em>Information Theory: Coding Theorems for Discrete Memoryless Systems</em> (Academic Press, 1981).</li>
+<li>David J. C. MacKay, <em>Information Theory, Inference, and Learning Algorithms</em> (Cambridge University Press, 2003).</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Large Deviations and the Rate Function — Biquaternion Universe</title>
+  <meta name="description" content="Large deviations studies the exponential probability of a rare event. For a sequence of random variables the probability of a set far from the typical…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="large-deviations-and-the-rate-function"><strong>Large Deviations and the Rate Function</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>Large deviations studies the exponential probability of a rare event. For a sequence of random variables the probability of a set far from the typical value decays as $e^{-nI(x)}$, where the rate function $I$ is convex and, under the Legendre–Fenchel transform, is the dual of the limiting log-moment generating function. Entropy is the rate function for empirical measures (Sanov's theorem), and the method of types gives the finite combinatorial form of the same statement. This article states the general theorem; the moment-sum/Bowen-equation specialisation belongs to <em>Multifractal Analysis and the Legendre Transform</em>.</p>
+<h2 id="the-cramer-and-gartnerellis-theorems">The Cramér and Gärtner–Ellis theorems</h2>
+<p>Let $X_1,X_2,\dots$ be i.i.d. real random variables with law $\mu$ and log-moment generating function $\Lambda(\theta)=\log\mathbb E[e^{\theta X_1}]$.</p>
+<p><strong>Theorem (Cramér).</strong> If $\Lambda(\theta)&lt;\infty$ in a neighbourhood of $0$ and $S_n=X_1+\dots+X_n$, then for every closed set $F$ and open set $G$,</p>
+<p>$$
+\limsup_{n\to\infty}\frac1n\log\mathbb P(S_n/n\in F)\le-\inf_{x\in F}I(x),
+\qquad
+\liminf_{n\to\infty}\frac1n\log\mathbb P(S_n/n\in G)\ge-\inf_{x\in G}I(x),
+$$</p>
+<p>where</p>
+<p>$$
+I(x)=\sup_{\theta\in\mathbb R}(\theta x-\Lambda(\theta)).
+$$</p>
+<p><em>Proof (sketch).</em> The upper bound is Chernoff's inequality: for $\theta$ chosen at the minimising point, $\mathbb P(S_n/n\ge x)\le\exp(-n(\theta x-\Lambda(\theta)))$; the lower bound changes measure to the exponentially tilted law $\mu_\theta$ and uses the law of large numbers under $\mu_\theta$. The function $I$ is convex, lower semicontinuous, nonnegative, and vanishes at the mean.</p>
+<p><strong>Theorem (Gärtner–Ellis).</strong> If $\Lambda(\theta)=\lim_{n\to\infty}\frac1n\log\mathbb E[e^{n\theta Y_n}]$ exists and is differentiable in a neighbourhood of $0$, then $Y_n$ satisfies the large-deviation principle with rate function</p>
+<p>$$
+I(y)=\sup_\theta(\theta y-\Lambda(\theta)).
+$$</p>
+<p>The same statement holds for vector-valued random variables with $\theta\in\mathbb R^d$ and the Legendre–Fenchel transform.</p>
+<h2 id="sanovs-theorem-and-entropy-as-a-rate">Sanov's theorem and entropy as a rate</h2>
+<p><strong>Theorem (Sanov).</strong> Let $X_i$ be i.i.d. with law $Q$ on a finite alphabet, and let $L_n=\frac1n\sum_{i=1}^n\delta_{X_i}$ be the empirical measure. Then $L_n$ satisfies the large-deviation principle on the simplex of probability vectors with rate function</p>
+<p>$$
+I(P)=D(P\|Q)=\sum_a P(a)\log\frac{P(a)}{Q(a)}.
+$$</p>
+<p>The proof is the method of types: the number of sequences of type $P$ is $2^{nH(P)}$, and each has probability $2^{-n(H(P)+D(P\|Q))}$, so the probability of the type class is $2^{-nD(P\|Q)}$ up to a polynomial factor; summing over types and using the lower bound on the maximum gives the full large-deviation principle.</p>
+<p><strong>Corollary (entropy as a rate).</strong> Taking $Q$ uniform on an alphabet of size $2$ gives $D(P\|Q)=1-H(P)$; the probability that the empirical distribution is $P$ decays at rate $1-H(P)$, and the number of typical sequences grows at rate $H(P)$. Thus entropy is the exponential rate of the counting measure of types.</p>
+<p><strong>Theorem (contraction principle).</strong> If $L_n$ satisfies the large-deviation principle with rate $I$ and $F$ is continuous, then $F(L_n)$ satisfies the large-deviation principle with rate $J(y)=\inf\{I(x):F(x)=y\}$. The contraction principle is the mechanism by which the rate function of a statistic is obtained from the rate function of the empirical measure.</p>
+<h2 id="summary">Summary</h2>
+<p>Cramér's theorem and the Gärtner–Ellis theorem identify the exponential rate of a rare event as the Legendre–Fenchel dual of the limiting log-moment generating function. Sanov's theorem identifies the rate function of the empirical measure with relative entropy; the method of types proves it. Entropy is the rate of the counting measure, and contraction gives the rate function of a continuous image.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\Lambda(\theta)$</td>
+<td>Log-moment generating function</td>
+</tr>
+<tr>
+<td>$I(x)$</td>
+<td>Rate function</td>
+</tr>
+<tr>
+<td>$D(P\|Q)$</td>
+<td>Relative entropy</td>
+</tr>
+<tr>
+<td>$L_n$</td>
+<td>Empirical measure</td>
+</tr>
+<tr>
+<td>LDP</td>
+<td>Large-deviation principle</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li>Amir Dembo and Ofer Zeitouni, <em>Large Deviations Techniques and Applications</em> (Springer, 2nd ed. 1998).</li>
+<li>S. R. S. Varadhan, <em>Large Deviations</em> (Courant Lecture Notes, 2004).</li>
+<li>Richard S. Ellis, <em>Entropy, Large Deviations, and Statistical Mechanics</em> (Springer, 1985).</li>
+<li>Hugo Touchette, "The large deviation approach to statistical mechanics", <em>Physics Reports</em> 478 (2009), 1–69.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

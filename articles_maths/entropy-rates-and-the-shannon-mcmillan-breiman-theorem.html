@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Entropy Rates and the Shannon–McMillan–Breiman Theorem — Biquaternion Universe</title>
+  <meta name="description" content="This article is the entropy chapter of ergodic theory. It defines the Kolmogorov–Sinai entropy of a measure-preserving transformation, proves the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="entropy-rates-and-the-shannonmcmillanbreiman-theorem"><strong>Entropy Rates and the Shannon–McMillan–Breiman Theorem</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>This article is the entropy chapter of ergodic theory. It defines the Kolmogorov–Sinai entropy of a measure-preserving transformation, proves the Shannon–McMillan–Breiman theorem, and records the classification of Bernoulli shifts by Ornstein and Pesin's formula for smooth systems. The general theory of measure-preserving transformations, the ergodic theorems and the ergodic decomposition remain in <em>Ergodic Theory</em>; this article isolates the entropy results for use in information theory, where the entropy rate is the asymptotic number of bits emitted per symbol.</p>
+<p>Throughout, $(X,\mathcal{B},\mu,T)$ is an invertible measure-preserving system, $\zeta$ is a finite measurable partition, and logarithms are natural unless base $2$ is stated.</p>
+<h2 id="entropy-rates">Entropy Rates</h2>
+<h3 id="kolmogorovsinai-entropy">Kolmogorov–Sinai Entropy</h3>
+<p><strong>Definition.</strong> Let $\zeta = \{A_1,\dots,A_k\}$ be a finite partition of $X$. Its <strong>entropy</strong> is $H(\zeta) = -\sum_i\mu(A_i)\log\mu(A_i)$, and the entropy of $T$ with respect to $\zeta$ is</p>
+<p>$$
+h_\mu(T,\zeta) = \lim_{n\to\infty}\frac{1}{n}H\!\left(\bigvee_{k=0}^{n-1}T^{-k}\zeta\right),
+$$</p>
+<p>the limit existing because the sequence is subadditive. The <strong>Kolmogorov–Sinai entropy</strong> is $h_\mu(T) = \sup_\zeta h_\mu(T,\zeta)$, the supremum over finite partitions.</p>
+<p><strong>Theorem (Kolmogorov–Sinai).</strong> If $\zeta$ is a <strong>generator</strong> — that is, the partitions $T^{-k}\zeta$, $k \geq 0$, generate the $\sigma$-algebra $\mathcal{B}$ up to null sets — then $h_\mu(T) = h_\mu(T,\zeta)$.</p>
+<p>The entropy is an isomorphism invariant: conjugate systems have the same entropy, so the entropy separates systems that are not isomorphic, and it is the principal computable invariant of ergodic theory. The Kolmogorov–Sinai theorem reduces its computation to a single partition for the standard examples: the binary partition generates the doubling map and gives $\log 2$; the digit partition generates the Bernoulli shift and gives $H(p)$; the continued fraction partition together with the Gauss measure gives $\pi^2/(6\log2)$; and a toral automorphism has entropy $\log|\lambda|$ by the Adler–Weiss computation.</p>
+<h3 id="the-shannonmcmillanbreiman-theorem">The Shannon–McMillan–Breiman Theorem</h3>
+<p><strong>Theorem (Shannon–McMillan–Breiman).</strong> Let $T$ be ergodic and measure-preserving and let $\zeta$ be a finite partition. Then</p>
+<p>$$
+-\frac{1}{n}\log\mu\bigl(\zeta^{(n)}(x)\bigr) \longrightarrow h_\mu(T,\zeta) \qquad \text{a.e. and in } L^1,
+$$</p>
+<p>where $\zeta^{(n)} = \bigvee_{k=0}^{n-1}T^{-k}\zeta$ and $\zeta^{(n)}(x)$ is the atom of $\zeta^{(n)}$ containing $x$.</p>
+<p>The theorem is the ergodic theorem for the information function, and it is the reason the entropy is the exponential rate of decay of the measure of the atom: the typical atom of the $n$-fold refinement has measure $\exp(-nh_\mu(T,\zeta))$. Its proof applies the martingale convergence theorem of <em>Martingales</em> to the conditional information functions — which form a reverse martingale as the conditioning $\sigma$-algebra shrinks — together with the ergodic theorem for the limiting term, and it is the bridge between entropy and the pointwise ergodic theory.</p>
+<h3 id="bernoulli-shifts-and-ornsteins-theorem">Bernoulli Shifts and Ornstein's Theorem</h3>
+<p><strong>Theorem (Ornstein isomorphism theorem).</strong> Two invertible Bernoulli shifts with probability vectors $p$ and $q$ are isomorphic — there is a measure-preserving invertible map intertwining the two shifts — if and only if $H(p) = H(q)$. More generally, the entropy is a complete invariant for the invertible Bernoulli shifts.</p>
+<p>The theorem is the classification of the Bernoulli shifts, and it is the deepest result of the classical theory: entropy, which is only an invariant, is also sufficient to distinguish the Bernoulli systems. The proof uses the <strong>very weak Bernoulli</strong> property and the machinery of joinings; the same methods classify the Kolmogorov automorphisms and the Bernoulli flows. The result is the reason the entropy is the central numeric invariant of ergodic theory, and it is the model for the classification results of smooth ergodic theory.</p>
+<h3 id="pesins-formula">Pesin's Formula</h3>
+<p><strong>Theorem (Ruelle's inequality and Pesin's formula).</strong> Let $T$ be a $C^{1+\alpha}$ diffeomorphism of a compact smooth manifold preserving an ergodic measure $\mu$. Then Ruelle's inequality holds:</p>
+<p>$$
+h_\mu(T) \leq \int \sum_{\lambda_i(x) &gt; 0}\lambda_i(x)\,d\mu(x),
+$$</p>
+<p>where the $\lambda_i(x)$ are the Lyapunov exponents of $T$ at $x$ and the sum is over the positive ones; and if in addition $\mu$ has no zero Lyapunov exponents, then the <strong>Pesin entropy formula</strong></p>
+<p>$$
+\boxed{\;h_\mu(T) = \int \sum_{\lambda_i(x) &gt; 0}\lambda_i(x)\,d\mu(x)\;}
+$$</p>
+<p>holds.</p>
+<p>Pesin's formula is the smooth ergodic theorem: the entropy, which is a measure-theoretic invariant, equals the total exponential expansion of the tangent map. It is the reason the entropy of a toral automorphism is $\log|\lambda|$ — the single Lyapunov exponent of the hyperbolic matrix — and it is the point of contact of ergodic theory with the hyperbolic dynamics of <em>Homogeneous Dynamics</em> and the geodesic flows of <em>Ergodic Theory of Group Actions</em>. The theorem is stated here as standard mathematics for the use of the entropy theory, with the citation to Pesin in the Further Reading; the general theory of Lyapunov exponents, the Oseledets theorem and the smooth ergodic theory built on it are the subject of the dynamical-systems block of the menu written in parallel, and are not developed here.</p>
+<h2 id="summary">Summary</h2>
+<p>The Kolmogorov–Sinai entropy is the supremum over finite partitions of the asymptotic entropy of the refinements; a generator computes it. The Shannon–McMillan–Breiman theorem identifies the entropy with the almost-sure exponential decay rate of the measure of the typical atom. Ornstein's theorem classifies Bernoulli shifts by entropy, and Pesin's formula identifies the entropy of a smooth system with the sum of its positive Lyapunov exponents.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\zeta$</td>
+<td>Finite measurable partition</td>
+</tr>
+<tr>
+<td>$H(\zeta)$</td>
+<td>Shannon entropy of a partition</td>
+</tr>
+<tr>
+<td>$h_\mu(T,\zeta)$</td>
+<td>Entropy of $T$ with respect to $\zeta$</td>
+</tr>
+<tr>
+<td>$h_\mu(T)$</td>
+<td>Kolmogorov–Sinai entropy</td>
+</tr>
+<tr>
+<td>$\zeta^{(n)}$</td>
+<td>Join $\bigvee_{k=0}^{n-1}T^{-k}\zeta$</td>
+</tr>
+<tr>
+<td>generator</td>
+<td>Partition whose translates generate $\mathcal B$ up to null sets</td>
+</tr>
+<tr>
+<td>SMB</td>
+<td>Shannon–McMillan–Breiman theorem</td>
+</tr>
+<tr>
+<td>Pesin</td>
+<td>$h_\mu(T)=\int\sum_{\lambda_i&gt;0}\lambda_i\,d\mu$</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li>Peter Walters, <em>An Introduction to Ergodic Theory</em> (Springer, 1982), for Kolmogorov–Sinai entropy and the Shannon–McMillan–Breiman theorem.</li>
+<li>I. P. Cornfeld, S. V. Fomin and Ya. G. Sinai, <em>Ergodic Theory</em> (Springer, 1982), for the entropy theory and Ornstein's theorem.</li>
+<li>Donald S. Ornstein, <em>Ergodic Theory, Randomness, and Dynamical Systems</em> (Yale University Press, 1974), for the very weak Bernoulli property.</li>
+<li>Ya. B. Pesin, "Characteristic Lyapunov exponents and smooth ergodic theory", <em>Russian Mathematical Surveys</em> 32 (1977), 55–114.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

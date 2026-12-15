@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Spectral Bounds for Matrix Products — Biquaternion Universe</title>
+  <meta name="description" content="A matrix-product circuit computes a tensor by contracting a sequence of local matrices acting on a product-basis memory. To apply the arithmetic transfer…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="spectral-bounds-for-matrix-products"><strong>Spectral Bounds for Matrix Products</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>A matrix-product circuit computes a tensor by contracting a sequence of local matrices acting on a product-basis memory. To apply the arithmetic transfer theorem to a proposed approximant produced by such a circuit, one needs a certificate bound strictly below the geometric value of the target shared-index tensor. This article states the matrix-product criterion of Section 17: a circuit whose reads have a stated structure yields a certificate of bound $w-g$ with a polynomial gap $g$, so the transfer theorem excludes it. The arithmetic transfer is in <em>Arithmetic Rate Transfer Across Places</em>; the circuit constructions belong to the tensor-network material of Part I.</p>
+<h2 id="slices-of-a-matrix-product-circuit">Slices of a matrix-product circuit</h2>
+<p>Let the memory have a product basis indexed by bits, and let $L_{\mathrm{in}}, L_{\mathrm{out}}, M_1,\dots,M_r$ be local linear maps, with $P_j(y)$ projecting a designated coordinate factor according to the output bit $y_j$. For an output string $y=(y_1,\dots,y_r)$ the <strong>slice</strong> of the circuit tensor is</p>
+<p>$$
+V_y=L_{\mathrm{out}}P_r(y_r)M_r\cdots P_1(y_1)M_1L_{\mathrm{in}} .
+$$</p>
+<p>The target tensor $X$ copies preassigned output values, with slices</p>
+<p>$$
+X_y e_{h,x}=1_{x=y}e_{h,x}
+$$</p>
+<p>indexed by an endpoint label $h$ and output strings $x$.</p>
+<h2 id="the-geometric-placement-and-the-naive-certificate">The geometric placement and the naive certificate</h2>
+<p>The endpoints are placed at $O=(0,0)$ and $T=(1,0)$, and the output points are placed in time order on the line</p>
+<p>$$
+y=\eta(1-x),\qquad \eta^2=\frac{s^{-50}}{N},\qquad s=J^\epsilon,
+$$</p>
+<p>where $N$ is the memory size in bits. Sending the whole memory through the output points has weighted wire length at most $N(1+O(\eta^2))$, while</p>
+<p>$$
+w=P(X)\ge N-s^{-60}.
+$$</p>
+<p>All matrix entries as independent variables therefore give a certificate with bound $w+1$. To obtain a bound strictly below $w$, the reads must satisfy a structural constraint.</p>
+<h2 id="structured-reads-and-the-gap">Structured reads and the gap</h2>
+<p>The memory splits into two controllers $C,D$, two followers $E,F$ (lists of scalars in finite cyclic groups), and an auxiliary factor with a slot coordinate. In <strong>phase A</strong> the read preserves the slot and its action may depend only on $(k,E+\mu(k,C),F+\nu(k,C,D))$; in <strong>phase B</strong> it may depend only on $(C,E)$ and may mix slots.</p>
+<p><strong>Lemma 17.1 (spectral bound for structured matrix products).</strong> Suppose the circuit parameters satisfy</p>
+<p>$$
+n_{\mathrm{aux}}\le\frac{N}{s^2},\qquad
+n_D\ge\frac{N}{s},\qquad
+n_F\le Mn_D,\qquad
+(1+m)\log J=o(n_D),
+$$</p>
+<p>together with the budget inequalities</p>
+<p>$$
+b_A\ge n_E+n_F-cn_D,\qquad
+b_A+b_B\ge N-cn_D,
+$$</p>
+<p>polynomially bounded prime divisors, and each step is a read followed by a correction of relative rank at most $s^{-3000}$. Then the circuit tensor has a certificate with bound</p>
+<p>$$
+w-g,\qquad g=s^{-52}.
+$$</p>
+<p>The proof compares the number of distinct read functions allowed by the two phases with the total number of memory states, and bounds the tensor entries by the rank of the correction at each step; the parameter budgets ensure that the omitted patterns have total measure at most $s^{-50}$, while the slack $s^{-52}$ is the geometric gap between the target cost and the cost of the memory routing. The details are in Section 17 of the paper.</p>
+<p><strong>Consequence.</strong> A fast matrix-multiplication circuit whose reads meet the Lemma 17.1 hypotheses would supply certificates of bound $w-g$ at every place; the arithmetic transfer theorem of <em>Arithmetic Rate Transfer Across Places</em> forbids such a sequence. Thus the two-error geometry gives a lower-bound criterion for matrix-product approximants, independent of the algebraic rank of the tensor.</p>
+<h2 id="summary">Summary</h2>
+<p>A matrix-product circuit produces slices of the form $L_{\mathrm{out}}P_r(y_r)M_r\cdots P_1(y_1)M_1L_{\mathrm{in}}$. On the standard placement the naive certificate has bound $w+1$; if the reads split into two controllers, two followers and an auxiliary factor with the stated budgets and small correction rank, the circuit has a certificate with bound $w-g$, $g=s^{-52}$. This strict gap is what the transfer theorem excludes and is the matrix-product input to the arithmetic obstruction.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$V_y$</td>
+<td>Circuit slice for output $y$</td>
+</tr>
+<tr>
+<td>$X_y$</td>
+<td>Target slice</td>
+</tr>
+<tr>
+<td>$N$</td>
+<td>Memory size in bits</td>
+</tr>
+<tr>
+<td>$s=J^\epsilon$</td>
+<td>Scaling parameter</td>
+</tr>
+<tr>
+<td>$\eta$</td>
+<td>Output-line displacement</td>
+</tr>
+<tr>
+<td>$g=s^{-52}$</td>
+<td>Certified gap</td>
+</tr>
+<tr>
+<td>$C,D,E,F$</td>
+<td>Controllers, followers</td>
+</tr>
+<tr>
+<td>$b_A,b_B$</td>
+<td>Phase budgets</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li>The corpus article <em>Arithmetic Rate Transfer Across Places</em>.</li>
+<li>J. Ignacio Cirac and Frank Verstraete, "Renormalization and tensor product states in spin chains and lattices", <em>Journal of Physics A</em> 42 (2009), 504004.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

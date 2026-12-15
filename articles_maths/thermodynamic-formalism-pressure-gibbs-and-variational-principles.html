@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Thermodynamic Formalism: Pressure, Gibbs States and Variational Principles — Biquaternion Universe</title>
+  <meta name="description" content="Thermodynamic formalism is the statistical mechanics of a dynamical system. A potential assigns a weight to each orbit segment; the partition sum over…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="thermodynamic-formalism-pressure-gibbs-states-and-variational-principles"><strong>Thermodynamic Formalism: Pressure, Gibbs States and Variational Principles</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>Thermodynamic formalism is the statistical mechanics of a dynamical system. A potential assigns a weight to each orbit segment; the partition sum over orbit segments grows at the exponential rate of the topological pressure, the Gibbs state is the invariant measure whose local probabilities reproduce those weights, and the variational principle identifies the pressure with the supremum of entropy plus average potential. This article states the general theory; the hyperbolic specialisation is <em>The Bowen–Ruelle Measure and Equilibrium States</em>, the spectral-radius statement is in <em>Entropy Rates and the Spectrum of the Transfer Operator</em>, and the moment-sum specialisation is <em>Multifractal Analysis and the Legendre Transform</em>.</p>
+<h2 id="pressure-and-gibbs-states">Pressure and Gibbs states</h2>
+<p>Let $X$ be a compact metric space, $T:X\to X$ continuous, and $p:X\to\mathbb R$ a continuous potential. For $n\ge1$ let</p>
+<p>$$
+S_np(x)=\sum_{k=0}^{n-1}p(T^kx).
+$$</p>
+<p><strong>Definition.</strong> The <strong>topological pressure</strong> is</p>
+<p>$$
+P(p)=\lim_{n\to\infty}\frac1n\log\sum_{x\in E_n}\exp\bigl(\sup_{y\in B_{n,\epsilon}(x)}S_np(y)\bigr),
+$$</p>
+<p>where $E_n$ is a maximal $(n,\epsilon)$-separated set; the limit exists and is independent of $\epsilon$ for a continuous potential. Equivalently, for an expanding map with a finite Markov partition, $P(p)$ is the logarithm of the spectral radius of the weighted transfer matrix.</p>
+<p><strong>Definition.</strong> A $T$-invariant probability measure $\mu$ is a <strong>Gibbs state</strong> for $p$ if there is a constant $C&gt;0$ such that for every $n$ and every $n$-cylinder $[x_1\dots x_n]$,</p>
+<p>$$
+C^{-1}\exp\bigl(S_np(x)-nP(p)\bigr)\le\mu([x_1\dots x_n])\le C\exp\bigl(S_np(x)-nP(p)\bigr).
+$$</p>
+<p><strong>Theorem (Gibbs and equilibrium).</strong> For a Hölder potential on a topologically mixing hyperbolic set there is a unique Gibbs state $\mu_p$; it is ergodic, is the unique equilibrium state for $p$, and satisfies the variational principle</p>
+<p>$$
+P(p)=h_{\mu_p}(T)+\int p\,d\mu_p
+=\sup_{\mu\in\mathcal M_T}\left(h_\mu(T)+\int p\,d\mu\right).
+$$</p>
+<p><em>Proof (sketch).</em> The pressure is subadditive in $n$, so the limit exists; the Gibbs property follows from the Ruelle transfer operator $\mathcal L_pf(x)=\sum_{Ty=x}e^{p(y)}f(y)$, whose spectral radius is $e^{P(p)}$ and whose positive eigenfunction and eigenmeasure produce the Gibbs state. The variational principle is obtained from the Gibbs property by comparing the local entropy and potential with the normalisation, and the converse inequality from the relative entropy $D(\mu\|\mu_p)\ge0$. The details are the standard theory of Ruelle and Bowen.</p>
+<p><strong>Corollary (pressure as free energy).</strong> In the finite-state case with transfer matrix $A$, $P(p)=\log\rho(A)$; the Legendre transform of the pressure as a function of the potential parameter is the entropy spectrum. The free energy is $F(\beta)=-\beta^{-1}P(-\beta p)$ in the notation of statistical mechanics.</p>
+<p><strong>Theorem (periodic orbits).</strong> For a topologically mixing hyperbolic system and a Hölder potential,</p>
+<p>$$
+P(p)=\lim_{n\to\infty}\frac1n\log\sum_{T^nx=x}\exp S_np(x),
+$$</p>
+<p>the sum over fixed points of $T^n$. The proof compares the partition sum with the periodic-orbit sum using the Gibbs property and the specification property.</p>
+<h2 id="summary">Summary</h2>
+<p>The topological pressure $P(p)$ is the exponential growth rate of the partition sum of a potential $p$. A Gibbs state has cylinder probabilities comparable to $e^{S_np-nP(p)}$; it is the unique equilibrium state and satisfies the variational principle $P(p)=\sup_\mu(h_\mu+\int p\,d\mu)$. The pressure is the free energy, the Legendre transform of the pressure gives the entropy spectrum, and for hyperbolic systems it is the logarithm of the spectral radius of the weighted transfer operator.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$p$</td>
+<td>Continuous potential</td>
+</tr>
+<tr>
+<td>$S_np$</td>
+<td>Birkhoff sum of $p$</td>
+</tr>
+<tr>
+<td>$P(p)$</td>
+<td>Topological pressure</td>
+</tr>
+<tr>
+<td>$\mathcal M_T$</td>
+<td>$T$-invariant probability measures</td>
+</tr>
+<tr>
+<td>$\mu_p$</td>
+<td>Gibbs/equilibrium state</td>
+</tr>
+<tr>
+<td>$h_\mu$</td>
+<td>Measure-theoretic entropy</td>
+</tr>
+<tr>
+<td>$\mathcal L_p$</td>
+<td>Weighted transfer operator</td>
+</tr>
+<tr>
+<td>$\rho(A)$</td>
+<td>Spectral radius of the transfer matrix</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li>David Ruelle, <em>Thermodynamic Formalism</em> (Addison-Wesley, 1978).</li>
+<li>Rufus Bowen, <em>Equilibrium States and the Ergodic Theory of Anosov Diffeomorphisms</em> (Springer, 1975).</li>
+<li>Peter Walters, <em>An Introduction to Ergodic Theory</em> (Springer, 1982).</li>
+<li>Gerhard Keller, <em>Equilibrium States in Ergodic Theory</em> (Cambridge University Press, 1998).</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
