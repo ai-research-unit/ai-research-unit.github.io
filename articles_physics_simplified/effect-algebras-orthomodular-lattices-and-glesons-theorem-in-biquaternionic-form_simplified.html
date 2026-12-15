@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Effect Algebras, Orthomodular Lattices and Gleason&#x27;s Theorem in Biquaternionic Form (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The effects of form an effect algebra; its projections form an orthomodular lattice; for every additive probability on the projections is the Born…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="effect-algebras-orthomodular-lattices-and-gleasons-theorem-in-biquaternionic-form-simplified"><strong>Effect Algebras, Orthomodular Lattices and Gleason's Theorem in Biquaternionic Form (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/effect-algebras-orthomodular-lattices-and-glesons-theorem-in-biquaternionic-form.html">Full version of this article</a></p>
+
+
+<p><strong>Claim.</strong> The effects $0\le\tilde E\le e_t$ of $\mathbb{B}_\Psi$ form an effect algebra; its projections form an orthomodular lattice; for $d\ge3$ every additive probability on the projections is the Born weight of a unique state (Gleason), while in $d=2$ it is not; the two-qubit algebra $M_4$ contains the magic square that forbids a dispersion-free value assignment.</p>
+<p><strong>Symbols:</strong> $\tilde E$ effect, $0\le\tilde E\le e_t$; $\tilde\Pi$ projection, $\tilde\Pi^2=\tilde\Pi$; $\oplus$ partial sum; $\mu$ additive weight; $\tilde\rho_\Psi$ state.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-effect-algebra-and-the-sharp-effects">1. The effect algebra and the sharp effects</h3>
+<p>Effects are the elements between $0$ and $e_t$; the probability of an effect is $2\mathrm{Sc}(\tilde\rho_\Psi\tilde E)$; the sharp effects are the idempotents. Their order is the cone order and the complement is $e_t-\tilde\Pi$: an orthomodular lattice.</p>
+<h3 id="2-gleason-for-math16-and-the-math17-exception">2. Gleason for $d\ge3$ and the $d=2$ exception</h3>
+<p>For $d\ge3$, every finitely additive probability on the projections is $\mu(\tilde\Pi)=2\mathrm{Sc}(\tilde\rho_\Psi\tilde\Pi)$ for a unique state. The qubit $d=2$ is the exception: the sphere's rank-one projections leave finitely additive weights not of Born form. The two-factor algebra $M_4(\mathbb{C})$ is the first case where the theorem applies.</p>
+<h3 id="3-two-distinct-obstructions">3. Two distinct obstructions</h3>
+<p>Gleason is about additivity of the state; Kochen–Specker is about the impossibility of a value assignment. The magic square ($3\times3$, rows $+1$, columns $-1$) is the finite witness on $M_4$; this article owns the effect-algebra statement and points to the contextuality article for the rest.</p>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<p>It does not prove Gleason's theorem or the $d=2$ exception (both standard) and does not claim the framework derives the Hilbert-space lattice; the lattice is the Hermitian sector of the algebra.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>Effects form an effect algebra with the scalar-part probability.</li>
+<li>Sharp effects are the projections, forming an orthomodular lattice.</li>
+<li>Gleason holds in $d\ge3$ and fails in $d=2$.</li>
+<li>The two-factor algebra $M_4$ is in the $d\ge3$ regime.</li>
+<li>Gleason and Kochen–Specker are distinct obstructions.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The biquaternion measurement structure is an effect algebra whose projection lattice is orthomodular, with Gleason's theorem for $d\ge3$ and the $d=2$ exception, and the magic-square obstruction living in the two-factor algebra.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The details of the $d=2$ failure; the full orthomodular lattice axioms; the notation table.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

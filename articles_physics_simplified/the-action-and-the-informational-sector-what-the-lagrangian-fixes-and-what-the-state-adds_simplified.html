@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Action and the Informational Sector: What the Lagrangian Fixes and What the State Adds (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The action and variational principle fix the carrier, wave operator, interactions and conservation laws; they do not fix the state. The state is a…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-action-and-the-informational-sector-what-the-lagrangian-fixes-and-what-the-state-adds-simplified"><strong>The Action and the Informational Sector: What the Lagrangian Fixes and What the State Adds (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-action-and-the-informational-sector-what-the-lagrangian-fixes-and-what-the-state-adds.html">Full version of this article</a></p>
+
+
+<p><strong>Claim.</strong> The action and variational principle fix the carrier, wave operator, interactions and conservation laws; they do not fix the state. The state is a positive functional on the observable algebra, supplied by the informational sector; entropy, relative entropy, mutual information and the Gibbs state are state functionals, not terms in the Lagrangian.</p>
+<p><strong>Symbols:</strong> $S[\Phi]=\int d^4x\,\mathcal L$ action; $\Phi$ carrier; $\tilde\rho_\Psi$ state; $H$ Hamiltonian from the promoted action; $F=U-\beta^{-1}S$ free energy.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-lagrangian-fixes-dynamics-not-occupation">1. The Lagrangian fixes dynamics, not occupation</h3>
+<p>The carrier, derivative structure, wave operator, interaction terms, field equations and Noether currents come from the action. The state — which element of the density cone the system occupies — is not a solution of the field equation.</p>
+<h3 id="2-the-state-adds-the-information-measures">2. The state adds the information measures</h3>
+<p>The finite-dimensional state is a positive Hermitian element of trace one; entropy, relative entropy, mutual information and discord are functionals of it. They are not action terms.</p>
+<h3 id="3-the-thermal-state-is-selected-by-the-variational-principle">3. The thermal state is selected by the variational principle</h3>
+<p>The action supplies the Hamiltonian; the Gibbs state is selected by the free-energy minimisation. The thermal law is informational/thermodynamic, not a term of $\mathcal L$.</p>
+<h3 id="4-the-layering-with-promotion">4. The layering with promotion</h3>
+<p>Action → promotion (commutator and Hamiltonian operator) → state on the algebra. The three objects are distinct layers.</p>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<p>It does not claim the action determines the state, nor that information measures require a modification of the Lagrangian; it records the boundary between the Generic Model's action and its informational sector.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The action fixes the carrier and its classical dynamics.</li>
+<li>It does not fix a state.</li>
+<li>The state is a positive functional supplied by the informational sector.</li>
+<li>Entropy and its relatives are properties of the state.</li>
+<li>Promotion supplies the Hamiltonian; the free-energy principle selects the thermal state.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The action fixes what evolves, and the informational sector supplies the state whose entropy, relative entropy and thermal form are measured.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The explicit density-on-a-frame action construction; the full boundary discussion with promotion; the notation table.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

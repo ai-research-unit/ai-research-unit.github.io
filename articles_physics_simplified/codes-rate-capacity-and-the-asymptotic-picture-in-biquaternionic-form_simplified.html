@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Codes: Rate, Capacity and the Asymptotic Picture in Biquaternionic Form (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. A block code is a subset of Peirce words of length, with rate; the BSC capacity is; a quantum channel&#x27;s classical capacity is bounded by the Holevo…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="codes-rate-capacity-and-the-asymptotic-picture-in-biquaternionic-form-simplified"><strong>Codes: Rate, Capacity and the Asymptotic Picture in Biquaternionic Form (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/codes-rate-capacity-and-the-asymptotic-picture-in-biquaternionic-form.html">Full version of this article</a></p>
+
+
+<p><strong>Claim.</strong> A block code is a subset of Peirce words of length $n$, with rate $R=\frac1n\log M$; the BSC capacity is $1-h(p)$; a quantum channel's classical capacity is bounded by the Holevo capacity and equals the regularised Holevo capacity (HSW). Schumacher compression compresses a source at rate $S(\rho)$.</p>
+<p><strong>Symbols:</strong> $\mathcal C$ code; $R$ rate; $C$ capacity; $\chi(\Phi)$ Holevo capacity; $h(p)$ binary entropy.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-codes-in-the-peirce-basis">1. Codes in the Peirce basis</h3>
+<p>Hamming distance counts differing outcomes; Hamming, Singleton and Gilbert–Varshamov bounds give finite-rate estimates; the repetition and parity codes are exact checks.</p>
+<h3 id="2-the-capacity-theorem">2. The capacity theorem</h3>
+<p>For the BSC, $C=1-h(p)$ and the Shannon theorem closes the rate interval: reliable below $C$, impossible above. For a quantum channel, $\chi$ is the accessible-information bound and HSW gives the regularised classical capacity; the four capacities are cited from the mathematics article.</p>
+<h3 id="3-schumacher-and-the-asymptotic-limit">3. Schumacher and the asymptotic limit</h3>
+<p>A source with average state $\rho$ compresses at rate $S(\rho)$, using the typical subspace. The rate, the entropy rate and the large-deviation exponent are the same asymptotic limit on the register.</p>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<p>It does not predict a new capacity and does not prove the capacity theorems; it transcribes them to the algebra.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>Block codes live in the Peirce outcomes.</li>
+<li>Their rate is $\log M/n$.</li>
+<li>The BSC capacity is $1-h(p)$.</li>
+<li>The Holevo bound and HSW govern the quantum channel.</li>
+<li>Schumacher compression uses the entropy rate.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The third asymptotic lift is standard coding and channel capacity theory transcribed to the Peirce outcome register, with the Holevo capacity and Schumacher compression as the quantum statements.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The finite-code bounds; the HSW regularisation details; the notation table.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

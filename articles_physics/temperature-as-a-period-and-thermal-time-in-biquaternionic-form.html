@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Temperature as a Period and Thermal Time in Biquaternionic Form — Biquaternion Universe</title>
+  <meta name="description" content="In ordinary quantum mechanics the inverse temperature is a parameter. In the Euclidean formulation it is a period: time is imaginary and periodic with…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="temperature-as-a-period-and-thermal-time-in-biquaternionic-form"><strong>Temperature as a Period and Thermal Time in Biquaternionic Form</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/temperature-as-a-period-and-thermal-time-in-biquaternionic-form_simplified.html">Simplified version of this article</a></p>
+
+
+<h2 id="introduction">Introduction</h2>
+<p>In ordinary quantum mechanics the inverse temperature is a parameter. In the Euclidean formulation it is a period: time is imaginary and periodic with circumference $\beta$, and finite-temperature correlation functions are the periodic ones on a circle. The modular theory identifies the same circle as the flow of the modular Hamiltonian. This article states the identification on $\mathbb{B}_{\Psi}$: the thermal circle, the Matsubara frequencies, and thermal time as modular time. The field-level thermal circle and local thermal structure belong to the Generic Model's thermodynamic section and are cited.</p>
+<p><strong>Statement.</strong> At inverse temperature $\beta$ the Euclidean time coordinate $\tau$ is periodic, $\tau\sim\tau+\beta$. The Matsubara frequencies are $\omega_n=2\pi n/\beta$ for bosonic operators and $\omega_n=(2n+1)\pi/\beta$ for fermionic ones; the Matsubara sum is the Fourier decomposition of a periodic function on the circle. In the modular formulation the flow $\sigma_t(\tilde X)=\tilde\rho^{it}\tilde X\tilde\rho^{-it}$ has generator $\tilde K=-\log\tilde\rho$, and the thermal time parameter is modular time; the thermal circle is the imaginary-time period of the flow.</p>
+<p><strong>Status.</strong> Standard finite-temperature quantum theory and modular theory, transcribed. The thermal time hypothesis is a statement of interpretation, not a theorem of the algebra, and is marked as such.</p>
+<h2 id="the-thermal-circle-and-matsubara-frequencies">The Thermal Circle and Matsubara Frequencies</h2>
+<p><strong>The identification.</strong> The Euclidean action of a system at inverse temperature $\beta$ is obtained by compactifying imaginary time on a circle of circumference $\beta$. A field propagator on the circle has Fourier modes labelled by $\omega_n$, the Matsubara frequencies; the boundary condition — periodic for bosons, antiperiodic for fermions — is the choice of periodicity. The two cases are the two periodicities of the thermal circle.</p>
+<p><strong>The finite-dimensional example.</strong> For a two-level system with Hamiltonian $\tilde H_{\Psi}=\tfrac{\omega}{2}i\vec e_z$ and Gibbs state $\tilde\rho_\beta$, the Euclidean two-point function of an operator $\tilde A$ is</p>
+<p>$$
+G_A(\tau)=2\,\mathrm{Sc}\bigl(\tilde\rho_\beta\,\tilde A(\tau)\tilde A(0)\bigr),
+\qquad \tilde A(\tau)=e^{-\tau \tilde H_{\Psi}}\tilde A e^{\tau \tilde H_{\Psi}},
+$$</p>
+<p>and $G_A(\tau)=G_A(\tau+\beta)$. Its Fourier decomposition has the Matsubara frequencies above; the finite-dimensional check is the periodicity of the two-point function.</p>
+<h2 id="thermal-time-and-modular-time">Thermal Time and Modular Time</h2>
+<p><strong>The modular identification.</strong> The modular Hamiltonian $\tilde K=-\log\tilde\rho_\beta$ generates the same one-parameter automorphism group as $\beta\tilde H_{\Psi}$ up to an additive scalar; in the state $\tilde\rho_\beta$ the modular flow is the thermal flow. Thermal time is therefore modular time, and the temperature is the normalisation between the two generators: $\beta$ is the inverse of the period of the imaginary modular flow in thermal units.</p>
+<p><strong>The thermal time hypothesis.</strong> The hypothesis of Connes and Rovelli states that for a generally covariant system the physical time is the modular flow of the state, not an external parameter. The algebra supplies the modular flow; whether it is physical time is a hypothesis, not a theorem of $\mathbb{B}$. The article states the hypothesis and does not adopt it as a premise.</p>
+<p><strong>Nonequilibrium.</strong> For a state that is not Gibbs, $\tilde\rho$ still has a modular Hamiltonian and a modular flow, but no temperature. The modular flow of a general state is the natural generalisation of the thermal flow; the KMS condition fails and the flow is not the flow of a Hamiltonian with a state-independent $\beta$.</p>
+<h2 id="the-boundary-with-the-thermodynamic-section">The Boundary with the Thermodynamic Section</h2>
+<p>The Generic Model's thermodynamic section owns the field-level thermal circle, the local thermal state of a fluid, the Matsubara formalism in the biquaternion field and the thermal-time hypothesis in the presence of a metric. This article owns the finite-dimensional statement on $\mathbb{B}_{\Psi}$: the circle, the frequencies, the finite-dimensional two-point check and the identification of thermal with modular time.</p>
+<h2 id="status-ledger">Status Ledger</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Statement</th>
+<th>Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Euclidean periodicity with circumference $\beta$</td>
+<td>standard finite-temperature theory</td>
+</tr>
+<tr>
+<td>Matsubara frequencies; boson/fermion boundary conditions</td>
+<td>standard</td>
+</tr>
+<tr>
+<td>Modular flow equals thermal flow up to normalisation</td>
+<td>standard finite-dimensional modular theory</td>
+</tr>
+<tr>
+<td>Thermal time hypothesis</td>
+<td>interpretation; not an algebraic theorem</td>
+</tr>
+<tr>
+<td>Two-level periodicity check</td>
+<td>standard; numerical check</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\beta$</td>
+<td>inverse temperature, circumference of the thermal circle</td>
+</tr>
+<tr>
+<td>$\tau$</td>
+<td>Euclidean time coordinate</td>
+</tr>
+<tr>
+<td>$\omega_n$</td>
+<td>Matsubara frequencies</td>
+</tr>
+<tr>
+<td>$\tilde H_{\Psi}$</td>
+<td>finite-dimensional Hamiltonian</td>
+</tr>
+<tr>
+<td>$\tilde K=-\log\tilde\rho$</td>
+<td>modular Hamiltonian, thermal-time generator</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="../articles_maths/biquaternion-temperature-as-a-period-and-thermal-time.html">Biquaternion Temperature as a Period and Thermal Time</a>, the proof primary.</li>
+<li><a href="../articles_maths/temperature-as-a-period-and-thermal-time.html">Temperature as a Period and Thermal Time</a>, the Part III primary.</li>
+<li><a href="thermality-kms-states-and-the-modular-flow-in-biquaternionic-form.html">Thermality: KMS States and the Modular Flow in Biquaternionic Form</a>, the KMS condition.</li>
+<li><a href="gibbs-states-and-the-modular-hamiltonian-in-biquaternionic-form.html">Gibbs States and the Modular Hamiltonian in Biquaternionic Form</a>, the Gibbs state.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

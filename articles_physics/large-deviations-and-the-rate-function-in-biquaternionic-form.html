@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Large Deviations and the Rate Function in Biquaternionic Form — Biquaternion Universe</title>
+  <meta name="description" content="The entropy rate gives the typical behaviour of a register. Large deviations give the probability of the atypical ones: for a sum or an empirical…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="large-deviations-and-the-rate-function-in-biquaternionic-form"><strong>Large Deviations and the Rate Function in Biquaternionic Form</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/large-deviations-and-the-rate-function-in-biquaternionic-form_simplified.html">Simplified version of this article</a></p>
+
+
+<h2 id="introduction">Introduction</h2>
+<p>The entropy rate gives the typical behaviour of a register. Large deviations give the probability of the atypical ones: for a sum or an empirical distribution, the probability is exponentially small in $n$ with an exponent given by the rate function. This is the second asymptotic lift. In the biquaternion framework the commuting case is a classical finite-alphabet theory read in the diagonal Peirce basis; the noncommuting matrix case is stated only where it is proved and not claimed beyond it.</p>
+<p><strong>Statement.</strong> Let $X_1,\dots,X_n$ be a stationary sequence of classical variables taking values in a finite alphabet (the diagonal Peirce outcomes), and let $S_n=\sum_{i=1}^n X_i$. The log-moment generating function is $\Lambda(\lambda)=\log\operatorname{E}[e^{\lambda X_1}]$, and the rate function is its Legendre–Fenchel transform</p>
+<p>$$
+I(x)=\sup_{\lambda\in\mathbb{R}}\bigl(\lambda x-\Lambda(\lambda)\bigr).
+$$</p>
+<p>Cramér's theorem (under the moment hypothesis) states $\operatorname{P}(S_n/n\in dx)\asymp e^{-nI(x)}$. Gärtner–Ellis gives the same conclusion when $\Lambda_n(\lambda)=\frac1n\log\operatorname{E}[e^{\lambda S_n}]$ converges to a differentiable limit. Sanov's theorem states that the empirical distribution $\mu_n$ has rate $D(q\|\mu)$ for the empirical measure $q$.</p>
+<p><strong>Status.</strong> Standard classical large-deviation theory. The biquaternion adaptation is the identification of the diagonal Peirce basis with the alphabet and of the relative entropy $D$ with the biquaternion relative entropy. The noncommuting case is not claimed.</p>
+<h2 id="the-commuting-setting-and-the-biquaternion-reading">The Commuting Setting and the Biquaternion Reading</h2>
+<p><strong>The diagonal Peirce alphabet.</strong> A commuting family of states of $\mathbb{B}^{\otimes n}$ is simultaneously diagonal in a Peirce basis; its spectrum is a probability distribution on the $2^n$ outcomes. The entropy, the relative entropy and the empirical measure of the diagonal article become the classical quantities.</p>
+<p><strong>The biquaternion variables.</strong> A biquaternion-valued random variable with commuting values has a log-moment generating function computed with the scalar part, $2\,\mathrm{Sc}(\cdot)$, and the rate function is the Legendre–Fenchel transform in the scalar parameter. The article uses this reading for the finite checks and states the classical theorems as the proofs.</p>
+<h2 id="cramer-gartnerellis-and-sanov">Cramér, Gärtner–Ellis and Sanov</h2>
+<p><strong>Cramér.</strong> For i.i.d. variables with all exponential moments, the Chernoff bound gives the upper bound and a tilting argument gives the lower bound; the rate at the mean is zero, and the rate is convex. The Bernoulli example $X\in\{0,1\}$ with parameter $p$ gives $\Lambda(\lambda)=\log(1-p+pe^{\lambda})$ and</p>
+<p>$$
+I(x)=x\log\frac{x}{p}+(1-x)\log\frac{1-x}{1-p},
+$$</p>
+<p>the relative entropy of the empirical frequency from $p$.</p>
+<p><strong>Gärtner–Ellis.</strong> When the scaled cumulant generating function $\Lambda(\lambda)=\lim_n \frac1n\log\operatorname{E}[e^{\lambda S_n}]$ exists and is differentiable, the rate is its Legendre–Fenchel transform; the theorem is the Markov-chain generalisation of Cramér. It is used for correlated registers, where the cumulant generating function is the top eigenvalue of a deformed transfer matrix in the classical chain.</p>
+<p><strong>Sanov.</strong> For the empirical distribution of i.i.d. samples from $\mu$, the rate is the relative entropy $D(q\|\mu)$; combined with the contraction principle it recovers Cramér. In the biquaternion diagonal case the relative entropy is the biquaternion one; the finite-alphabet check is the two-outcome case.</p>
+<h2 id="the-relative-entropy-rate-and-the-noncommuting-caveat">The Relative-Entropy Rate and the Noncommuting Caveat</h2>
+<p><strong>Relative-entropy rate.</strong> For two stationary processes the relative entropy per site converges to the relative-entropy rate; in the classical case it is $D(q\|p)$ for ergodic measures. The article states the classical version and the finite-dimensional register version where the states commute.</p>
+<p><strong>The caveat.</strong> For noncommuting states the standard large-deviation statements require the noncommutative theory of $C^*$-algebras; a naïve replacement of the log-moment generating function by a matrix exponential does not respect the order of products. The article states the classical/diagonal theorems, not a noncommutative Gärtner–Ellis, and points to the mathematics article for the scope.</p>
+<h2 id="status-ledger">Status Ledger</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Statement</th>
+<th>Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Cramér and Gärtner–Ellis</td>
+<td>standard classical theorems</td>
+</tr>
+<tr>
+<td>Sanov; contraction</td>
+<td>standard classical theorem</td>
+</tr>
+<tr>
+<td>Bernoulli and finite-alphabet checks</td>
+<td>standard; numerical checks</td>
+</tr>
+<tr>
+<td>Biquaternion reading in the diagonal Peirce basis</td>
+<td>transcription</td>
+</tr>
+<tr>
+<td>Noncommuting large deviations</td>
+<td>outside this adaptation</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$X_i$</td>
+<td>classical variable, diagonal Peirce outcome</td>
+</tr>
+<tr>
+<td>$\Lambda(\lambda)$</td>
+<td>log-moment generating function</td>
+</tr>
+<tr>
+<td>$I(x)$</td>
+<td>rate function, Legendre–Fenchel transform</td>
+</tr>
+<tr>
+<td>$D(q\|p)$</td>
+<td>relative entropy rate / Sanov rate</td>
+</tr>
+<tr>
+<td>$\mu_n$</td>
+<td>empirical distribution</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="../articles_maths/biquaternion-large-deviations-and-the-rate-function.html">Biquaternion Large Deviations and the Rate Function</a>, the proof primary.</li>
+<li><a href="../articles_maths/large-deviations-and-the-rate-function.html">Large Deviations and the Rate Function</a>, the Part III primary.</li>
+<li><a href="entropy-rates-and-tensor-powers-in-biquaternionic-form.html">Entropy Rates and Tensor Powers in Biquaternionic Form</a>, the first asymptotic lift.</li>
+<li><a href="codes-rate-capacity-and-the-asymptotic-picture-in-biquaternionic-form.html">Codes: Rate, Capacity and the Asymptotic Picture in Biquaternionic Form</a>, the third lift.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

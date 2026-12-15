@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>No-Signalling and the No-Communication Theorem in Biquaternionic Form (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. A local CPTP map on one factor of leaves the other factor&#x27;s marginal unchanged,; this is the no-signalling condition and gives the no-communication…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="no-signalling-and-the-no-communication-theorem-in-biquaternionic-form-simplified"><strong>No-Signalling and the No-Communication Theorem in Biquaternionic Form (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/no-signalling-and-the-no-communication-theorem-in-biquaternionic-form.html">Full version of this article</a></p>
+
+
+<p><strong>Claim.</strong> A local CPTP map on one factor of $\mathbb{B}\otimes\mathbb{B}$ leaves the other factor's marginal unchanged, $\operatorname{Tr}_A((\Phi_A\otimes I)(\tilde\rho_{AB}))=\tilde\rho_B$; this is the no-signalling condition and gives the no-communication theorem. It is marginal blindness of the partial trace, not the linearity obstruction of no-cloning.</p>
+<p><strong>Symbols:</strong> $\tilde\rho_{AB}$ state; $\Phi_A$ local CPTP; $\tilde\rho_A,\tilde\rho_B$ marginals; $\mathrm{Sc}_A$ partial scalar part.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-identity-is-trace-preservation">1. The identity is trace preservation</h3>
+<p>With the corner decomposition, a local channel acts on the first factor and $\mathrm{Sc}_A\circ\Phi_A=\mathrm{Sc}_A$ because $\Phi_A$ preserves the trace. The reduction of the output equals that of the input.</p>
+<h3 id="2-entanglement-changes-correlations-not-marginals">2. Entanglement changes correlations, not marginals</h3>
+<p>A Bell pair has both marginals $\frac12e_t$ whatever local operation is done. The correlation lives in the tensor terms that the partial trace discards.</p>
+<h3 id="3-three-independent-no-go-statements">3. Three independent no-go statements</h3>
+<p>No-cloning and no-deleting are the linearity (inner-product) obstruction; no-signalling is the partial-trace/CPTP invariance. None implies the others.</p>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<p>It does not claim that local operations cannot alter correlations, nor that the framework predicts any signalling; it does not prove the general no-cloning theorem.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>Local trace-preserving operations preserve the marginal.</li>
+<li>So the other party's statistics cannot change.</li>
+<li>The partial trace's corner sum is the mechanism.</li>
+<li>Entanglement affects correlations only.</li>
+<li>No-signalling is distinct from no-cloning and no-deleting.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>No-signalling in the biquaternion register is the invariance of the partial trace under local trace-preserving maps, and it is independent of the linearity obstructions.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The dynamical no-communication theorem's derivation; the full corner computation; the notation table.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

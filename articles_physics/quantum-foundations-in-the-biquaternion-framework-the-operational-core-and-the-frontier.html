@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quantum Foundations in the Biquaternion Framework: The Operational Core and the Frontier — Biquaternion Universe</title>
+  <meta name="description" content="What this category is. Biquaternion Universe Quantum Foundations states the quantum formalism on the arena that Biquaternion Universe Relativity defines.…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="quantum-foundations-in-the-biquaternion-framework-the-operational-core-and-the-frontier"><strong>Quantum Foundations in the Biquaternion Framework: The Operational Core and the Frontier</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/quantum-foundations-in-the-biquaternion-framework-the-operational-core-and-the-frontier_simplified.html">Simplified version of this article</a></p>
+
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>What this category is.</strong> <em>Biquaternion Universe Quantum Foundations</em> states the quantum formalism on the arena that <em>Biquaternion Universe Relativity</em> defines. It is the physical adaptation of the mathematics series <em>Biquaternion Information Theory</em> (Part VI): the seven core articles on states, channels, measurements, registers, entropy inequalities, accessible information and protocols; the four thermal articles; and the three adapted asymptotic lifts. It writes no action, chooses no carrier, promotes no field: those belong to <em>Biquaternion Universe Generic Model</em>, which assumes this layer and restates none of it.</p>
+<p><strong>What is proved elsewhere and what is adapted here.</strong> Every finite-dimensional statement has its proof in the mathematics corpus. The Part VI biquaternion series owns the finite-dimensional core; Part III <code>## Information Theory</code> owns the classical, asymptotic and operator-algebraic background. This category states the physical reading of those results, adds the numerical checks, and records which of its statements are the framework's and which are standard quantum information transcribed. No mathematics article depends on this category.</p>
+<p><strong>The object of the category.</strong> The state space of a qubit is the normalised hyperplane of the positive cone of $\mathbb{B}_{\Psi}$, the Hermitian sector of $\mathbb{B} = \mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}\cong M_2(\mathbb{C})$. A state is</p>
+<p>$$
+\tilde{Ϛ}_{\Psi} = \tfrac{1}{2}\bigl(e_t + i\vec s_{\Psi}\bigr), \qquad \vec s_{\Psi}\in\mathbb{R}^3,\quad \lvert\vec s_{\Psi}\rvert \leq 1,
+$$</p>
+<p>normalised by $2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi})=1$; positivity is the biquaternion-norm cone, $\langle\tilde{Ϛ}_{\Psi}\rangle_{\natural}=\tfrac14(1-\lvert\vec s_{\Psi}\rvert^2)e_t\ge0$. An observable is a Hermitian element $\tilde Q_{\Psi}$, its Born weight is $2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}\tilde Q_{\Psi})$, and a $*$-unitary rotor $\tilde U\tilde U^{*}=e_t$ acts by congruence $\tilde{Ϛ}_{\Psi}\mapsto\tilde U\tilde{Ϛ}_{\Psi}\tilde U^{*}$.</p>
+<h2 id="the-operational-core">The Operational Core</h2>
+<p>The core of the category is five statements, each read off one algebraic object.</p>
+<ol>
+<li><strong>State.</strong> A positive Hermitian element of $\mathbb{B}_{\Psi}$ of weight one. The cone is the biquaternion-norm cone; the state space is its slice. Pure states are the zero divisors of the norm, the idempotents of unit weight.</li>
+<li><strong>Observable and effect.</strong> A Hermitian element; an effect is an element $0\le \tilde E\le e_t$; the probability rule is the scalar part of the product, $p(\tilde E)=2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}\tilde E)$.</li>
+<li><strong>Evolution.</strong> The $*$-unitary congruence; the reversible maps form the group $\mathrm{SU}(2)$ modulo phase acting on the Bloch ball. The reversible/irreversible dichotomy is the dichotomy of unitary congruences and general completely positive trace-preserving maps.</li>
+<li><strong>Measurement.</strong> A POVM is a resolution of $e_t$ by effects; its probabilities are the scalar-part pairing; a sharp measurement projects by an idempotent, which is the irreversible element of the algebra.</li>
+<li><strong>Composition.</strong> The state of two systems lives in $\mathbb{B}\otimes_{\mathbb{C}}\mathbb{B}\cong M_4(\mathbb{C})$, not in a larger copy of $\mathbb{B}$; the tensor product is the composition operation, the partial trace is the reduction, and entanglement is the failure of the composite to be a product.</li>
+</ol>
+<p>The detailed one-system geometry — the Bloch ball, the Bures and Fubini–Study metrics, the exceptional point, the Berry phase, the qutrit boundary — is stated in <em>Biquaternion Universe Relativity</em> and is cited here, not repeated.</p>
+<h2 id="the-frontier-table">The Frontier Table</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Axiom of the operational core</th>
+<th>Algebra object</th>
+<th>Theorem / correspondence / postulate</th>
+<th>Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>States form a convex set</td>
+<td>positive cone of $\mathbb{B}_{\Psi}$, normalised slice</td>
+<td>the cone slice is the Bloch ball</td>
+<td>correspondence (standard)</td>
+</tr>
+<tr>
+<td>Observables generate probabilities</td>
+<td>Hermitian subspace</td>
+<td>Born weight $2\,\mathrm{Sc}(\tilde\rho\tilde Q)$</td>
+<td>correspondence (standard Born rule)</td>
+</tr>
+<tr>
+<td>Evolution is reversible and continuous</td>
+<td>$*$-unitary congruence</td>
+<td>$S_t=\tilde U\tilde U^*$, generated by a Hermitian Hamiltonian</td>
+<td>correspondence (standard)</td>
+</tr>
+<tr>
+<td>Measurements are effects</td>
+<td>effect algebra of $\mathbb{B}_{\Psi}$</td>
+<td>Naimark dilation, the scalar probability rule</td>
+<td>correspondence (standard POVM theory)</td>
+</tr>
+<tr>
+<td>Systems compose</td>
+<td>tensor product of algebras</td>
+<td>$\mathbb{B}^{\otimes n}\cong M_{2^n}(\mathbb{C})$</td>
+<td>correspondence (standard)</td>
+</tr>
+<tr>
+<td>No superluminal signalling</td>
+<td>partial trace</td>
+<td>local maps leave the other marginal unchanged</td>
+<td>theorem (standard)</td>
+</tr>
+<tr>
+<td>Entropy measures ignorance</td>
+<td>spectral idempotents</td>
+<td>$S=-2\,\mathrm{Sc}(\tilde\rho\log\tilde\rho)$</td>
+<td>adaptation (Part VI)</td>
+</tr>
+<tr>
+<td>The qubit is the biquaternion</td>
+<td>$\mathbb{B}\cong M_2(\mathbb{C})$</td>
+<td>the algebra is the qubit</td>
+<td>framework identification</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>What the table does not claim.</strong> It does not derive the Hilbert-space structure from the algebra: $\mathbb{B}\cong M_2(\mathbb{C})$ is an isomorphism of associative algebras, and the whole finite-dimensional quantum formalism is imported through it. The framework content is the identification of the algebra's sectors and norm with the arena's state cone, and the statement of the frontier.</p>
+<h2 id="the-master-map">The Master Map</h2>
+<p>$$
+\text{mathematics primary}\;\longrightarrow\;\text{lift}\;\longrightarrow\;\text{adaptation}\;\longrightarrow\;\text{instance}.
+$$</p>
+<p>The primary statements are in Part III (classical Shannon, asymptotic and modular theory) and in the Part VI biquaternion series (the finite-dimensional case). The biquaternion series is the lift of the finite-dimensional case; its asymptotic articles are lifts of the Part III statements. This category is the physical adaptation: it interprets the states, the maps and the inequalities and checks them numerically. The Generic Model and the bands supply instances: a carrier, an action, a fluid and its thermal state. The category names this chain in one sentence and then uses it throughout.</p>
+<h2 id="conventions">Conventions</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Item</th>
+<th>Convention</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Entropy base</td>
+<td>Nats for algebra and thermodynamic statements, bits for coding and communication; every display names the base when it is not the article's default; $1$ bit $=\ln 2$ nats</td>
+</tr>
+<tr>
+<td>State</td>
+<td>Positive Hermitian element of $\mathbb B_\Psi$ with $2\,\mathrm{Sc}\,\tilde{Ϛ}_\Psi=1$; the mathematics series writes the same object $\tilde\rho$</td>
+</tr>
+<tr>
+<td>Trace</td>
+<td>$2\,\mathrm{Sc}$ on one factor; $2^n\,\mathrm{Sc}$ on the $n$-factor register equals the matrix trace of $M_{2^n}(\mathbb C)$</td>
+</tr>
+<tr>
+<td>Channel</td>
+<td>Completely positive trace-preserving map</td>
+</tr>
+<tr>
+<td>Informational sector</td>
+<td>The Hermitian slice $\mathbb B_\Psi$ when the algebra is meant; the category and its menu subsection also use the phrase for the physics construction</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="the-frontier-with-relativity-and-with-the-generic-model">The Frontier with Relativity and with the Generic Model</h2>
+<ul>
+<li><strong>Relativity.</strong> The arena, the state space, the Born weight, the Bloch geometry and the Lorentz action on the ball are stated there and cited here. Quantum Foundations starts from them.</li>
+<li><strong>Generic Model.</strong> The action, the Lagrangian, the promotion of a bracket to a commutator, the field equation, the fluid equations and the thermodynamic closure belong there. The five articles restored to its informational section state what the Generic Model adds to this layer: a source and a dynamics for the state, which the finite-dimensional formalism treats as kinematic.</li>
+<li><strong>Mathematics.</strong> Part III and Part VI are the proof primaries; this category links to them and never the reverse. The six mathematics-only lifts of the Part VI series (asymptotic tensor rank, spectral points, description length, method of types, Shearer's inequality, bit accounting) are not adapted here and are named as mathematics-only in the category comment.</li>
+</ul>
+<h2 id="scope-limits">Scope Limits</h2>
+<p>The biquaternion series covers the qubit ($d=2$) and registers of qubits ($d=2^n$). General-$d$ theorems — Schmidt decomposition in arbitrary dimension, the MUB/Kochen–Specker obstruction, no-cloning, the Bell operator bounds — belong to the general-dimension articles absorbed into the category, which are physics-owned and carry their own proofs in the general algebra of $M_n(\mathbb C)$; they have no mathematics primary in the information-theory categories. The qutrit boundary is stated in the Relativity article <em>The Qutrit Problem</em>: three-level systems lie outside the algebra.</p>
+<h2 id="status-ledger">Status Ledger</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Statement</th>
+<th>Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathbb{B}_{\Psi}$ is the qubit state space; $\mathbb{B}^{\otimes n}\cong M_{2^n}(\mathbb{C})$</td>
+<td>standard algebra</td>
+</tr>
+<tr>
+<td>The Bloch ball, the Born weight, the $*$-unitary flow</td>
+<td>standard quantum mechanics, transcribed</td>
+</tr>
+<tr>
+<td>The Kochen–Specker, Bell and no-cloning bounds stated in the category</td>
+<td>standard finite-dimensional results</td>
+</tr>
+<tr>
+<td>The sector reading, the biquaternion norm as the state cone's defining form</td>
+<td>framework identification</td>
+</tr>
+<tr>
+<td>No statement here is derived from the algebra alone</td>
+<td>boundary statement</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$</td>
+<td>biquaternion algebra, $\cong M_2(\mathbb{C})$</td>
+</tr>
+<tr>
+<td>$\mathbb{B}_{\Psi}$</td>
+<td>Hermitian sector, states and observables</td>
+</tr>
+<tr>
+<td>$\tilde{Ϛ}_{\Psi}=\tfrac12(e_t+i\vec s_{\Psi})$</td>
+<td>qubit state, $\lvert\vec s_{\Psi}\rvert\le1$</td>
+</tr>
+<tr>
+<td>$2\,\mathrm{Sc}(\cdot)$</td>
+<td>the normalised trace of the matrix image</td>
+</tr>
+<tr>
+<td>$\langle\tilde Q\rangle_{\natural}$</td>
+<td>biquaternion norm, $\det M(\tilde Q)$ on $\mathbb{B}_{\Psi}$</td>
+</tr>
+<tr>
+<td>$\tilde U\tilde U^{*}=e_t$</td>
+<td>$*$-unitary rotor, the reversible evolution</td>
+</tr>
+<tr>
+<td>$\mathbb{B}^{\otimes n}$</td>
+<td>$n$-qubit register, $\cong M_{2^n}(\mathbb{C})$</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="../articles_maths/biquaternion-information-theory-states-entropy-and-relative-entropy.html">Biquaternion Information Theory: States, Entropy and Relative Entropy</a>, the proof primary of the finite-dimensional core.</li>
+<li><a href="../articles_maths/information-theory-entropy-rate-and-capacity.html">Information Theory: Entropy, Rate and Capacity</a>, the Part III general lead.</li>
+<li><strong>Composition algebra primaries</strong> (outside the information-theory series; they prove the framework statements used throughout the composition body): <a href="../articles_maths/the-tensor-product-of-two-biquaternion-algebras.html">The Tensor Product of Two Biquaternion Algebras</a>; <a href="../articles_maths/the-partial-trace-of-a-multi-qubit-register.html">The Partial Trace Is a Sum of Corners: What a Multi-Factor Reduction Discards</a>; <a href="../articles_maths/the-three-forms-on-the-square-of-two-qubits.html">The Three Forms on the Square: Nine Pairings, Two Invariants, and the Multi-Factor Concurrence</a>; <a href="../articles_maths/the-register-is-a-peirce-family.html">The Register Is a Peirce Family: $2^{n}$ Idempotents, $2^{n}$ Values, and the Binary Refinement</a>; <a href="../articles_maths/the-index-is-the-tensor-factor.html">The Index Is the Tensor Factor: $S^{\otimes n}$, $\mathbb{B}^{\otimes n}\cong M_{2^n}(\mathbb{C})$, and the Count of Subsystems</a>.</li>
+<li><a href="states-observables-and-the-born-weight.html">States, Observables and the Born Weight</a>, the one-system arena in Relativity.</li>
+<li><a href="the-promotion-of-the-free-fields-four-canonical-quantisations-and-two-statistics.html">The Promotion</a>, the Generic Model's quantisation postulate.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

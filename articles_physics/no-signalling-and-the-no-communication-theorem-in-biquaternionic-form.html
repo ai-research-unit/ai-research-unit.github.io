@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>No-Signalling and the No-Communication Theorem in Biquaternionic Form — Biquaternion Universe</title>
+  <meta name="description" content="Two subsystems of a composite state may be correlated; a local operation on one of them must nevertheless leave the statistics of the other unchanged.…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="no-signalling-and-the-no-communication-theorem-in-biquaternionic-form"><strong>No-Signalling and the No-Communication Theorem in Biquaternionic Form</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/no-signalling-and-the-no-communication-theorem-in-biquaternionic-form_simplified.html">Simplified version of this article</a></p>
+
+
+<h2 id="introduction">Introduction</h2>
+<p>Two subsystems of a composite state may be correlated; a local operation on one of them must nevertheless leave the statistics of the other unchanged. This is the operational no-signalling condition, and it is the statement that the partial trace is blind to what is done to the traced factor. In the biquaternion framework the condition is a consequence of the reduction being a sum over the corners of one factor: any trace-preserving local operation redistributes the corners but preserves their sum.</p>
+<p><strong>Statement.</strong> Let $\tilde\rho_{AB}$ be a state on $\mathbb{B}\otimes\mathbb{B}$ and let $\Phi_A$ be a completely positive trace-preserving map on the first factor. Then</p>
+<p>$$
+\operatorname{Tr}_A\bigl((\Phi_A\otimes I_B)(\tilde\rho_{AB})\bigr) = \operatorname{Tr}_A(\tilde\rho_{AB}) = \tilde\rho_B .
+$$</p>
+<p>The second marginal does not depend on $\Phi_A$; no local operation on $A$ alone can change the statistics of any observable on $B$. The same holds with the factors exchanged.</p>
+<p><strong>Status.</strong> Standard finite-dimensional quantum information. The biquaternion content is the explicit reading of $\operatorname{Tr}_A$ as the corner sum and of trace preservation as weight preservation; no new prediction is made.</p>
+<h2 id="the-operational-condition">The Operational Condition</h2>
+<p><strong>What an experimenter can do.</strong> Choose a measurement on $B$, perform an operation on $A$, compare the distribution. The no-signalling condition says the distribution on $B$ is the same whether or not the operation on $A$ was performed. An entangled state does not change this: it changes the <em>correlations</em>, not the marginal.</p>
+<p><strong>The proof in one line.</strong> Write the state in the corner decomposition over the two factors. A local channel $\Phi_A\otimes I_B$ with $\Phi_A$ trace-preserving acts on the first factor only; the partial scalar part over that factor satisfies $\mathrm{Sc}_A\circ\Phi_A=\mathrm{Sc}_A$ on $\mathbb{B}$, so the reduction of the output equals the reduction of the input term by term. Trace preservation is exactly this identity.</p>
+<h2 id="partial-trace-blindness">Partial-Trace Blindness</h2>
+<p>The reduction $\tilde\rho_A=\operatorname{Tr}_B\tilde\rho_{AB}$ is a sum over the four Peirce corners of the traced factor. The corners of $B$ include the correlation terms; their sum is the marginal and is fixed by the state's normalisation, while their distribution carries the correlations. A local operation on $B$ acts inside the corner sum and does not change the sum over $A$. This is the biquaternion form of "the marginal is blind": the reduction discards the correlation data, and the discarded data are exactly what a local operation can alter.</p>
+<p><strong>Entanglement is not signalling.</strong> A Bell pair has $\tilde\rho_A=\tilde\rho_B=\tfrac12 e_t$ whatever local operation is done on either side; a measurement on one side conditions the other only after the outcome is communicated. The correlation is carried by the tensor terms, not by the marginals.</p>
+<h2 id="the-no-communication-theorem">The No-Communication Theorem</h2>
+<p>The no-communication theorem is the dynamical statement of the same fact: a local CPTP evolution on one factor, generated by any local Hamiltonian or channel, cannot change the reduced state of the other factor. Its quantum-information content is the factorization of local operations and the trace-preserving condition. It is not the no-cloning theorem: no-cloning is the linearity obstruction to copying an unknown state, while no-signalling is a statement about the partial trace and the localization of operations. The two are logically independent; the corpus's no-cloning article states the linearity argument, and this article owns the marginal-invariance statement.</p>
+<h2 id="relation-to-no-cloning-and-no-deleting">Relation to No-Cloning and No-Deleting</h2>
+<ul>
+<li><strong>No-cloning.</strong> The cloning map would have to satisfy $U(|\psi\rangle|0\rangle)=|\psi\rangle|\psi\rangle$ for all $|\psi\rangle$; linearity forbids it for non-orthogonal states. The obstruction is the inner product, not the partial trace.</li>
+<li><strong>No-deleting.</strong> The same linearity obstruction for the deletion of one of two identical copies.</li>
+<li><strong>No-signalling.</strong> The invariance of the marginal under local operations. It holds for every state, entangled or not, and does not use the inner-product argument.</li>
+</ul>
+<h2 id="status-ledger">Status Ledger</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Statement</th>
+<th>Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Invariance of the marginal under local CPTP operations</td>
+<td>standard; trace preservation</td>
+</tr>
+<tr>
+<td>The no-communication theorem</td>
+<td>standard</td>
+</tr>
+<tr>
+<td>Partial trace as corner sum; blindness to correlations</td>
+<td>framework transcription</td>
+</tr>
+<tr>
+<td>Independence from no-cloning and no-deleting</td>
+<td>standard distinction</td>
+</tr>
+<tr>
+<td>Framework claim</td>
+<td>none; adaptation and check</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\tilde\rho_{AB}$</td>
+<td>state on $\mathbb{B}\otimes\mathbb{B}$</td>
+</tr>
+<tr>
+<td>$\Phi_A$</td>
+<td>local CPTP map on the first factor</td>
+</tr>
+<tr>
+<td>$\tilde\rho_A,\tilde\rho_B$</td>
+<td>reductions, partial traces over the other factor</td>
+</tr>
+<tr>
+<td>$\mathrm{Sc}_A$</td>
+<td>partial scalar part over the first factor</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="../articles_maths/biquaternion-information-protocols-no-cloning-teleportation-and-error-correction.html">Biquaternion Information Protocols: No-Cloning, Teleportation and Error Correction</a>, the proof primary.</li>
+<li><a href="../articles_maths/biquaternion-registers-tensor-products-partial-trace-and-entanglement.html">Biquaternion Registers: Tensor Products, Partial Trace and Entanglement</a>, the reduction primary.</li>
+<li><a href="no-cloning-and-the-algebraic-obstruction-in-biquaternionic-form.html">No-Cloning and the Algebraic Obstruction in Biquaternionic Form</a>, the linearity obstruction.</li>
+<li><a href="no-cloning-no-deleting-and-quantum-teleportation.html">No-Cloning, No-Deleting and Quantum Teleportation in Finite Dimensions</a>, the general finite-dimensional statements.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

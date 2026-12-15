@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quantum Relative Entropy and Data Processing in the Biquaternion Framework (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. On the relative entropy is; it is non-negative, vanishes iff the states coincide, and is non-increasing under CPTP maps; the mutual information is…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="quantum-relative-entropy-and-data-processing-in-the-biquaternion-framework-simplified"><strong>Quantum Relative Entropy and Data Processing in the Biquaternion Framework (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/quantum-relative-entropy-and-data-processing-in-the-biquaternion-framework.html">Full version of this article</a></p>
+
+
+<p><strong>Claim.</strong> On $\mathbb{B}_{\Psi}$ the relative entropy is $D(\tilde\rho_\Psi\|\tilde\sigma_\Psi)=2\mathrm{Sc}(\tilde\rho_\Psi(\log\tilde\rho_\Psi-\log\tilde\sigma_\Psi))$; it is non-negative, vanishes iff the states coincide, and is non-increasing under CPTP maps; the mutual information is the relative entropy of a composite from its product of marginals.</p>
+<p><strong>Symbols:</strong> $\tilde\rho_\Psi,\tilde\sigma_\Psi$ states in $\mathbb{B}_\Psi$ with $2\mathrm{Sc}=1$; $\mathrm{Sc}$ the scalar part; $S$ the von Neumann entropy; $D$ the relative entropy.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-definition-is-the-standard-one-with-twice-the-scalar-part">1. The definition is the standard one with twice the scalar part</h3>
+<p>The logarithms are spectral in the algebra and $2\mathrm{Sc}$ is the matrix trace: $D$ is the Umegaki relative entropy, $\operatorname{Tr}\rho(\log\rho-\log\sigma)$, transcribed to the biquaternion letters.</p>
+<h3 id="2-non-negativity-and-equality">2. Non-negativity and equality</h3>
+<p>Klein's inequality gives $D\ge0$ with equality iff $\tilde\rho_\Psi=\tilde\sigma_\Psi$. In the two-level example $\tilde\rho_\Psi=\frac12(e_t+\epsilon i e_z)$, $\tilde\sigma_\Psi=\frac12 e_t$, $D=\frac{1+\epsilon}{2}\log(1+\epsilon)+\frac{1-\epsilon}{2}\log(1-\epsilon)$ in nats, equal to $\log2$ at $\epsilon=1$ (one bit).</p>
+<h3 id="3-data-processing-and-its-applications">3. Data processing and its applications</h3>
+<p>For every CPTP $\Phi$, $D(\Phi\rho\|\Phi\sigma)\le D(\rho\|\sigma)$; a measurement cannot increase distinguishability. The Holevo bound and the mutual information of two subsystems are its applications.</p>
+<h3 id="4-conditional-entropy-and-mutual-information">4. Conditional entropy and mutual information</h3>
+<p>$S(A|B)=S(AB)-S(B)$ and $I(A:B)=D(\tilde\rho_{AB}\|\tilde\rho_A\otimes\tilde\rho_B)=S(A)+S(B)-S(AB)$. In the diagonal Peirce basis these are the Shannon quantities; the mutual information splits as $I=J+\delta$ with $\delta$ the discord.</p>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<p>It does not prove the theorems (they are standard finite-dimensional quantum information) and makes no new prediction. It does not treat infinite dimension, where the definition needs a support condition.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The relative entropy is the Umegaki one with $2\mathrm{Sc}$ replacing the trace.</li>
+<li>It is non-negative and vanishes only on equal states.</li>
+<li>It is non-increasing under CPTP maps.</li>
+<li>Conditional entropy and mutual information follow as specialisations.</li>
+<li>The diagonal case is Shannon's; the mutual information is the discord's upper term.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The biquaternion relative entropy is the standard Umegaki expression transcribed with the scalar part, with the standard non-negativity, equality and data-processing theorems.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The full derivation of Klein's inequality and of data processing; the complete two-level computation; the notation table.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

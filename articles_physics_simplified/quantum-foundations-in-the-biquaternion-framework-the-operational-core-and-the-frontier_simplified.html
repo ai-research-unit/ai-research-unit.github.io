@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quantum Foundations in the Biquaternion Framework: The Operational Core and the Frontier (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The category states the quantum formalism on the arena Relativity defines: the qubit&#x27;s state space is the normalised slice of the positive cone of…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="quantum-foundations-in-the-biquaternion-framework-the-operational-core-and-the-frontier-simplified"><strong>Quantum Foundations in the Biquaternion Framework: The Operational Core and the Frontier (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/quantum-foundations-in-the-biquaternion-framework-the-operational-core-and-the-frontier.html">Full version of this article</a></p>
+
+
+<p><strong>Claim.</strong> The category states the quantum formalism on the arena Relativity defines: the qubit's state space is the normalised slice of the positive cone of $\mathbb{B}_{\Psi}$, observables are Hermitian elements, probabilities are twice the scalar part, evolution is the $*$-unitary congruence, measurement is an effect resolution, composition is the tensor product; the proofs are in Part VI mathematics and the category adapts them.</p>
+<p><strong>Symbols:</strong> $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}\cong M_2(\mathbb{C})$; $\mathbb{B}_{\Psi}$ the Hermitian sector; $\tilde Ϛ_\Psi=\frac12(e_t+i\vec s_\Psi)$ the state; $\mathrm{Sc}$ the scalar part; $\langle\cdot\rangle_{\natural}$ the biquaternion norm; $\tilde U\tilde U^{*}=e_t$ the $*$-unitary rotor.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-state-space-is-the-cone-slice">1. The state space is the cone slice</h3>
+<p>A state is $\tilde Ϛ_\Psi=\frac12(e_t+i\vec s_\Psi)$ with $2\mathrm{Sc}(\tilde Ϛ_\Psi)=1$ and positivity equivalent to $\lvert\vec s_\Psi\rvert\le1$, because the biquaternion norm is $\langle\tilde Ϛ_\Psi\rangle_{\natural}=\frac14(1-\lvert\vec s_\Psi\rvert^2)e_t$. Pure states are the unit sphere, the zero divisors of the norm.</p>
+<h3 id="2-the-five-operations-are-five-algebraic-objects">2. The five operations are five algebraic objects</h3>
+<p>State: a positive Hermitian element of weight one. Observable/effect: Hermitian element with $0\le\tilde E\le e_t$, probability $2\mathrm{Sc}(\tilde Ϛ_\Psi\tilde E)$. Evolution: congruence by a $*$-unitary rotor. Measurement: a POVM resolving $e_t$, sharp case an idempotent projection. Composition: $\mathbb{B}\otimes_{\mathbb{C}}\mathbb{B}\cong M_4(\mathbb{C})$.</p>
+<h3 id="3-the-frontier-table-and-the-master-map">3. The frontier table and the master map</h3>
+<p>Each axiom of the operational core is paired with its algebra object and its theorem, correspondence or postulate; the framework's own content is the identification of the sector and the norm with the state cone. The master map is mathematics primary $\to$ lift $\to$ adaptation $\to$ instance: Part III and Part VI prove, this category adapts, the Generic Model and the bands instantiate.</p>
+<h3 id="4-scope">4. Scope</h3>
+<p>The algebra covers the qubit and qubit registers ($d=2,2^n$). General-dimension theorems are physics-owned articles; the qutrit boundary is in Relativity. An action, a carrier and a field are not written here.</p>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<p>It does not derive Hilbert-space structure from the biquaternion algebra: $\mathbb{B}\cong M_2(\mathbb{C})$ is assumed and standard quantum mechanics is imported through it. It does not prove the finite-dimensional theorems, which are proved in mathematics, and it does not predict anything beyond standard quantum theory.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The state space is the normalised slice of the positive cone of $\mathbb{B}_\Psi$.</li>
+<li>Observables, effects, probabilities and evolution are read off the Hermitian form and the $*$-unitary congruence.</li>
+<li>Measurement is a POVM, composition is the tensor product.</li>
+<li>The frontier table states which statements are standard correspondences and which are the framework's identifications.</li>
+<li>The proofs are in Part III and Part VI mathematics; the Generic Model supplies the dynamics.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The category is the physical adaptation of the mathematics Part VI biquaternion information-theory series, stating the five operations of the formalism on the cone slice of $\mathbb{B}_{\Psi}$ and marking the frontier with Relativity, the Generic Model and mathematics.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The full frontier table's rows beyond the summary; the notation table; the longer statement of the frontier with Relativity and with the Generic Model.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

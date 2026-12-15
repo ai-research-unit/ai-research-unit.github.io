@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Information Thermodynamics: Erasure, Work and the Demon in Biquaternionic Form — Biquaternion Universe</title>
+  <meta name="description" content="Information thermodynamics is the finite-dimensional accounting between entropy, work and measurement. Its two laws are Landauer&#x27;s principle — erasing one…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="information-thermodynamics-erasure-work-and-the-demon-in-biquaternionic-form"><strong>Information Thermodynamics: Erasure, Work and the Demon in Biquaternionic Form</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/information-thermodynamics-erasure-work-and-the-demon-in-biquaternionic-form_simplified.html">Simplified version of this article</a></p>
+
+
+<h2 id="introduction">Introduction</h2>
+<p>Information thermodynamics is the finite-dimensional accounting between entropy, work and measurement. Its two laws are Landauer's principle — erasing one bit costs at least $\beta^{-1}\ln2$ of work — and the Szilard/demon ledger, in which the work extracted by a feedback protocol is bounded by the information the record holds about the system. This article states the finite-dimensional quantum-information version on $\mathbb{B}_{\Psi}$; the absorbed Landauer and Maxwell articles state the material bridge in the biquaternion framework, and the Generic Model's thermodynamic section owns the field-level closure.</p>
+<p><strong>Statement.</strong> Let $\tilde H_{\Psi}$ be a finite-dimensional Hamiltonian and $\tilde\rho_\beta$ its Gibbs state. For a state $\tilde\rho$ with free energy $F(\tilde\rho)=2\,\mathrm{Sc}(\tilde\rho\tilde H_{\Psi})-\beta^{-1}S(\tilde\rho)$, the work extracted in a process ending in the Gibbs state is bounded by $W\le F(\tilde\rho)-F(\tilde\rho_\beta)$. Erasing a qubit in the maximally mixed state to a pure state costs $W_{\mathrm{erase}}\ge \beta^{-1}S(\tfrac12 e_t)=\beta^{-1}\ln2$. For a measurement record $X$ correlated with the system $S$, the work extractable by feedback is bounded by $W\le \beta^{-1}I(X:S)+\Delta F$.</p>
+<p><strong>Status.</strong> Standard finite-dimensional quantum thermodynamics (Landauer, Szilard, Sagawa–Ueda information–work relation), transcribed. The biquaternion reading is the transcription of the trace and of the Gibbs state; the absorbed Landauer and Maxwell articles provide the material-bridge reading.</p>
+<h2 id="erasure-and-landauers-principle">Erasure and Landauer's Principle</h2>
+<p><strong>The finite-dimensional erasure map.</strong> Erasure resets a qubit to a fixed pure state, a CPTP map $\tilde\rho\mapsto\tfrac12(e_t\pm i\vec u)$. The map is not unitary on the system alone: the entropy $S(\tilde\rho)$ must go somewhere. Coupling to a bath at inverse temperature $\beta$ and demanding the total process be unitary and the bath return to Gibbs makes the work cost at least the free-energy difference, $W\ge \beta^{-1}S(\tilde\rho)-\beta^{-1}S(\text{final})$.</p>
+<p><strong>The one-bit value.</strong> For the maximally mixed qubit $\tilde\rho=\tfrac12 e_t$, $S=\ln2$ in nats, and $W_{\mathrm{erase}}\ge \beta^{-1}\ln2$ (in units $k_B=1$). This is Landauer's bound; it is saturated by an optimal coupling to the bath. The numerical check is the qubit case; the general-d version is the standard Landauer bound.</p>
+<p><strong>What the statement does not say.</strong> It does not say that erasure is impossible without a bath; it says the entropy must be transferred and the work cost is accounted by the total entropy increase. The "information is physical" reading is a statement about the ledger, not a new force.</p>
+<h2 id="work-extraction-and-the-szilard-engine">Work Extraction and the Szilard Engine</h2>
+<p><strong>Work from a single bit.</strong> A Szilard engine holds one particle in a box with one bit of information about its side. An isothermal expansion, conditioned on the bit, extracts $\beta^{-1}\ln2$ per cycle. In the finite-dimensional model the bit is a qubit register $X$ correlated with the system $S$; the feedback protocol is a conditional operation on $S$ controlled by $X$.</p>
+<p><strong>The ledger.</strong> The information–work relation of Sagawa–Ueda reads</p>
+<p>$$
+W_{\mathrm{ext}}\le \beta^{-1}I(X:S) - \Delta F,
+$$</p>
+<p>with $I(X:S)$ the mutual information of the record and the system. If the record is erased and not reset, its own entropy cost balances the extracted work; if the record is retained, the memory's entropy is the price. The demon is an accountant, not an exception to the second law.</p>
+<p><strong>The demon in the framework.</strong> The absorbed <em>Maxwell's Demon and the Informational Sector</em> states the material reading: the demon's action is a measurement and a feedback operation, both channels in the sense of the channel article; the ledger is the mutual information between the record and the system. The absorbed <em>Landauer's Principle and the Material Informational Exchange</em> states the erasure side in biquaternionic form.</p>
+<h2 id="finite-dimensional-checks">Finite-Dimensional Checks</h2>
+<ul>
+<li>Two-level system: $\tilde\rho_\beta$ populations $(1+e^{-\beta\omega})^{-1}$ and $e^{-\beta\omega}(1+e^{-\beta\omega})^{-1}$; the erasure cost from $\tilde\rho_\beta$ to the ground state is $\beta^{-1}S(\tilde\rho_\beta)$.</li>
+<li>Maximally mixed qubit: $W_{\mathrm{erase}}=\beta^{-1}\ln2$.</li>
+<li>Szilard with a maximally correlated bit: $I(X:S)=\ln2$ and the extractable work is $\beta^{-1}\ln2$, saturated by the ideal protocol.</li>
+</ul>
+<h2 id="status-ledger">Status Ledger</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Statement</th>
+<th>Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Landauer erasure bound $\beta^{-1}\ln2$</td>
+<td>standard</td>
+</tr>
+<tr>
+<td>Work extraction bounded by free-energy difference</td>
+<td>standard</td>
+</tr>
+<tr>
+<td>Szilard engine and information–work relation</td>
+<td>standard (Sagawa–Ueda)</td>
+</tr>
+<tr>
+<td>Absorbed Landauer and Maxwell articles</td>
+<td>material-bridge readings, cited</td>
+</tr>
+<tr>
+<td>Framework claim</td>
+<td>transcription and check</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\tilde H_{\Psi}$</td>
+<td>finite-dimensional Hamiltonian</td>
+</tr>
+<tr>
+<td>$\tilde\rho_\beta$</td>
+<td>Gibbs state</td>
+</tr>
+<tr>
+<td>$F(\tilde\rho)$</td>
+<td>free energy, $U-\beta^{-1}S$</td>
+</tr>
+<tr>
+<td>$W$</td>
+<td>work</td>
+</tr>
+<tr>
+<td>$I(X:S)$</td>
+<td>mutual information of record and system</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="../articles_maths/biquaternion-information-thermodynamics-erasure-work-and-the-demon.html">Biquaternion Information Thermodynamics: Erasure, Work and the Demon</a>, the proof primary.</li>
+<li><a href="landauers-principle-and-the-material-informational-exchange-in-biquaternionic-form.html">Landauer's Principle and the Material Informational Exchange in Biquaternionic Form</a>, the absorbed bridge article.</li>
+<li><a href="maxwells-demon-and-the-informational-sector-in-biquaternionic-form.html">Maxwell's Demon and the Informational Sector in Biquaternionic Form</a>, the absorbed bridge article.</li>
+<li><a href="gibbs-states-and-the-modular-hamiltonian-in-biquaternionic-form.html">Gibbs States and the Modular Hamiltonian in Biquaternionic Form</a>, the finite-dimensional thermal state.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

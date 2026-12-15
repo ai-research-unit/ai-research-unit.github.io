@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Temperature as a Period and Thermal Time in Biquaternionic Form (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. At inverse temperature imaginary time is periodic with circumference; the Matsubara frequencies are (bosons) and (fermions). The modular flow of…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="temperature-as-a-period-and-thermal-time-in-biquaternionic-form-simplified"><strong>Temperature as a Period and Thermal Time in Biquaternionic Form (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/temperature-as-a-period-and-thermal-time-in-biquaternionic-form.html">Full version of this article</a></p>
+
+
+<p><strong>Claim.</strong> At inverse temperature $\beta$ imaginary time is periodic with circumference $\beta$; the Matsubara frequencies are $2\pi n/\beta$ (bosons) and $(2n+1)\pi/\beta$ (fermions). The modular flow of the Gibbs state is the thermal flow, so thermal time is modular time; the thermal time hypothesis is an interpretation, not a theorem.</p>
+<p><strong>Symbols:</strong> $\beta$ inverse temperature; $\tau$ Euclidean time; $\omega_n$ Matsubara frequencies; $\tilde K=-\log\tilde\rho$ modular Hamiltonian.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-thermal-circle">1. The thermal circle</h3>
+<p>Compactifying imaginary time on a circle of circumference $\beta$ gives the Matsubara frequencies and the bosonic/fermionic boundary conditions. The two-level Euclidean correlator $G_A(\tau)=2\mathrm{Sc}(\tilde\rho_\beta\tilde A(\tau)\tilde A(0))$ is $\beta$-periodic.</p>
+<h3 id="2-thermal-time-is-modular-time">2. Thermal time is modular time</h3>
+<p>$\tilde K=-\log\tilde\rho_\beta$ and $\beta\tilde H_\Psi$ generate the same group up to a scalar; the modular flow of the Gibbs state is the thermal flow, and $\beta$ is the normalisation between them.</p>
+<h3 id="3-the-hypothesis-and-the-nonequilibrium-caveat">3. The hypothesis and the nonequilibrium caveat</h3>
+<p>The thermal time hypothesis says physical time is the modular flow; it is interpretation, not algebra. For a non-Gibbs state the modular flow exists but there is no temperature and KMS fails.</p>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<p>It does not derive the thermal time hypothesis and does not claim a temperature for non-equilibrium states; the field-level circle is cited from the Generic Model.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>Inverse temperature is the circumference of the Euclidean time circle.</li>
+<li>Matsubara frequencies are the Fourier modes on that circle.</li>
+<li>The modular flow of the Gibbs state is the thermal flow.</li>
+<li>Thermal time is modular time; $\beta$ normalises the generators.</li>
+<li>The thermal time hypothesis is a hypothesis, not a theorem.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>Temperature is the period of imaginary time and thermal time is the modular flow of the Gibbs state, with the thermal time hypothesis stated as interpretation.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The finite-dimensional two-point computation; the nonequilibrium discussion in full; the notation table.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

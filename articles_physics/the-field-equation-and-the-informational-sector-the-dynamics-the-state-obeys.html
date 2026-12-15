@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Field Equation and the Informational Sector: The Dynamics the State Obeys — Biquaternion Universe</title>
+  <meta name="description" content="The field equation is the classical statement of how a carrier evolves. The informational sector describes the state of a quantum system and how it…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-field-equation-and-the-informational-sector-the-dynamics-the-state-obeys"><strong>The Field Equation and the Informational Sector: The Dynamics the State Obeys</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-field-equation-and-the-informational-sector-the-dynamics-the-state-obeys_simplified.html">Simplified version of this article</a></p>
+
+
+<h2 id="introduction">Introduction</h2>
+<p>The field equation is the classical statement of how a carrier evolves. The informational sector describes the state of a quantum system and how it evolves. The two meet in the promoted Hamiltonian: the field equation's generator, after promotion, is the Hamiltonian that generates the unitary flow of the state. This article states the meeting and separates what the field equation determines from what the state supplies.</p>
+<p><strong>Statement.</strong> From the action $S[\Phi]$, variation gives the field equations $\delta S/\delta\Phi=0$; after promotion the generator of time evolution is the Hamiltonian operator $\hat H$, and the state $\tilde\rho$ obeys the von Neumann equation</p>
+<p>$$
+\partial_t\tilde\rho=-\frac{i}{\hbar}[\hat H,\tilde\rho],
+$$</p>
+<p>equivalently the observables obey $i\hbar\dot{\hat A}=[\hat A,\hat H]$. The field equation fixes $\hat H$ and hence the flow; the state is the initial condition and the information content, supplied by the informational sector. In the fluid picture the same dynamics is written as the Schrödinger fluid equations: continuity for the density and the Hamilton–Jacobi equation for the phase, with the quantum potential.</p>
+<p><strong>Status.</strong> Standard canonical and fluid formulations, at the Generic Model's level. The article states the relation between the promoted field equation and the finite-dimensional state flow; it adds no new equation.</p>
+<h2 id="the-field-equations-role">The Field Equation's Role</h2>
+<p><strong>What it fixes.</strong> The equation of motion of the carrier fields, their wave operator, their interactions and the conservation laws. In the biquaternion corpus the field equation is written for each band's carrier — Yang–Mills with a colour current, Dirac and Klein–Gordon on their own fields, the Proca and scalar cases — and the fluid equations are its polar rewriting.</p>
+<p><strong>What it does not fix.</strong> The state. Two solutions of the same field equation define the same dynamics and different occupations; the field equation does not choose an entropy, a temperature or a density matrix. The classical field configuration is not the quantum state; it is the carrier whose quantised fluctuations are the observables.</p>
+<h2 id="from-the-action-to-the-states-flow">From the Action to the State's Flow</h2>
+<p><strong>The chain.</strong> Action $\to$ Euler–Lagrange equation $\to$ canonical Hamiltonian $\to$ promotion (commutator) $\to$ promoted Hamiltonian $\hat H$ $\to$ unitary flow of the state. The chain is the Generic Model's four declarations; the informational sector lives on the last two links.</p>
+<p><strong>The finite-dimensional form.</strong> For a finite-dimensional factor the state evolves by $\tilde\rho\mapsto\tilde U\tilde\rho\tilde U^{*}$ with $\tilde U=e^{-it\tilde H_{\Psi}}$; the generator $\tilde H_{\Psi}$ is the promoted Hamiltonian. The informational quantities — entropy, relative entropy, mutual information — are computed on $\tilde\rho(t)$ and are conserved or monotone according to the channel; the unitary flow preserves the spectrum and hence the entropy.</p>
+<h2 id="the-fluid-form-and-the-informational-sector">The Fluid Form and the Informational Sector</h2>
+<p><strong>The polar rewriting.</strong> Writing the field in density and phase variables converts the field equation into a continuity equation for the density and a Hamilton–Jacobi equation for the phase, with the quantum potential carrying the $\hbar$ correction. This is the Schrödinger fluid form of the action.</p>
+<p><strong>The entropy current.</strong> The fluid formulation makes the entropy current local: the local state has an entropy density, and its divergence is the production. The finite-dimensional article's entropy is the global specialisation; the fluid article's local current is the field-level refinement. The informational sector supplies the entropy function; the fluid supplies its localisation and its conservation law.</p>
+<p><strong>The quantum potential.</strong> The term that distinguishes the fluid from a classical Euler system is the quantum potential; it is the finite-dimensional noncommutativity written in the polar variables. It is not an entropy term and does not change the informational-thermodynamic ledger.</p>
+<h2 id="the-boundary-with-the-finite-dimensional-theory">The Boundary with the Finite-Dimensional Theory</h2>
+<p>The field equation is a differential equation on the carrier; the state equation is a linear equation on the density cone of the finite-dimensional algebra. The promotion is the bridge, and the finite-dimensional sector is the qubit-level shadow. The article's boundary: the field equation does not select the state; the state does not modify the field equation; the two are joined by the promoted Hamiltonian.</p>
+<h2 id="status-ledger">Status Ledger</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Statement</th>
+<th>Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Field equation from variation of the action</td>
+<td>standard</td>
+</tr>
+<tr>
+<td>Promotion gives $\hat H$; von Neumann/Heisenberg flow</td>
+<td>standard</td>
+</tr>
+<tr>
+<td>Schrödinger fluid form; continuity and Hamilton–Jacobi</td>
+<td>standard</td>
+</tr>
+<tr>
+<td>Entropy is conserved by unitary flow and is a state functional</td>
+<td>standard</td>
+</tr>
+<tr>
+<td>Field equation does not fix state; state does not change field equation</td>
+<td>boundary statement</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\Phi$</td>
+<td>carrier field</td>
+</tr>
+<tr>
+<td>$\delta S/\delta\Phi=0$</td>
+<td>field equation</td>
+</tr>
+<tr>
+<td>$\hat H$</td>
+<td>promoted Hamiltonian</td>
+</tr>
+<tr>
+<td>$\tilde\rho(t)$</td>
+<td>state, von Neumann evolution</td>
+</tr>
+<tr>
+<td>$\tilde H_{\Psi}$</td>
+<td>finite-dimensional Hamiltonian</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="what-the-promotion-adds-to-the-informational-sector-peierls-brackets-commutators-and-the-state.html">What the Promotion Adds to the Informational Sector</a>, the intermediate step.</li>
+<li><a href="schrodinger-fluid-equations-from-the-polar-action.html">Schrödinger Fluid Equations from the Polar Action</a>, the fluid rewriting.</li>
+<li><a href="the-action-and-the-informational-sector-what-the-lagrangian-fixes-and-what-the-state-adds.html">The Action and the Informational Sector</a>, the action's role.</li>
+<li><a href="the-fluid-equations-and-the-informational-sector-the-local-entropy-current.html">The Fluid Equations and the Informational Sector</a>, the local entropy current.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

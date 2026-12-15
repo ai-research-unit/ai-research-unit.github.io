@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Entropy Rates and Tensor Powers in Biquaternionic Form (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. For a consistent family of states on, subadditivity across cuts makes subadditive, so Fekete&#x27;s lemma gives the entropy rate; in the diagonal Peirce…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="entropy-rates-and-tensor-powers-in-biquaternionic-form-simplified"><strong>Entropy Rates and Tensor Powers in Biquaternionic Form (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/entropy-rates-and-tensor-powers-in-biquaternionic-form.html">Full version of this article</a></p>
+
+
+<p><strong>Claim.</strong> For a consistent family of states on $\mathbb{B}^{\otimes n}\cong M_{2^n}(\mathbb{C})$, subadditivity across cuts makes $S(\tilde\rho^{(n)})/n$ subadditive, so Fekete's lemma gives the entropy rate $s=\inf_n S(\tilde\rho^{(n)})/n$; in the diagonal Peirce basis this is the Shannon entropy rate and SMB holds.</p>
+<p><strong>Symbols:</strong> $\tilde\rho^{(n)}$ state on $\mathbb{B}^{\otimes n}$; $S$ von Neumann entropy; $s$ entropy rate.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-tensor-powers-and-consistent-families">1. Tensor powers and consistent families</h3>
+<p>The register is $M_{2^n}(\mathbb{C})$; marginals are partial traces; a stationary family has shift-invariant states, which guarantees a limit per factor.</p>
+<h3 id="2-fekete-and-the-rate">2. Fekete and the rate</h3>
+<p>Subadditivity of $S$ across a cut gives $a_{n+m}\le a_n+a_m$; Fekete gives $\lim a_n/n=\inf a_n/n$. Product states give $s=S(\rho_1)$; $k$ disjoint Bell pairs give $(k/n)\ln2$.</p>
+<h3 id="3-diagonal-smb-and-scope">3. Diagonal SMB and scope</h3>
+<p>In the commuting Peirce case, $-\frac1n\log p$ converges to the rate and typical sets have size $e^{ns}$. The noncommuting SMB needs quantum typicality and is not claimed here.</p>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<p>It does not prove the quantum SMB theorem for noncommuting states and does not adapt the six mathematics-only lifts.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>Tensor powers and consistent marginals define the family.</li>
+<li>Subadditivity gives a subadditive entropy sequence.</li>
+<li>Fekete gives the rate as its infimum.</li>
+<li>Product states and Bell pairs are exact checks.</li>
+<li>SMB holds in the diagonal case only.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The entropy rate of a stationary register is the Fekete limit of $S(\tilde\rho^{(n)})/n$, with the Shannon–McMillan–Breiman theorem in the diagonal case.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The Fekete proof; the full stationary-family discussion; the notation table.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

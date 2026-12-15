@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quantum Relative Entropy and Data Processing in the Biquaternion Framework — Biquaternion Universe</title>
+  <meta name="description" content="The von Neumann entropy measures how mixed a state is. The relative entropy measures how far one state is from another, and it is the quantity from which…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="quantum-relative-entropy-and-data-processing-in-the-biquaternion-framework"><strong>Quantum Relative Entropy and Data Processing in the Biquaternion Framework</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/quantum-relative-entropy-and-data-processing-in-the-biquaternion-framework_simplified.html">Simplified version of this article</a></p>
+
+
+<h2 id="introduction">Introduction</h2>
+<p>The von Neumann entropy measures how mixed a state is. The relative entropy measures how far one state is from another, and it is the quantity from which the information inequalities and the data-processing theorems follow. In the biquaternion framework the Umegaki relative entropy is written with twice the scalar part in place of the trace, and its properties are those of finite-dimensional quantum information transcribed.</p>
+<p><strong>Statement.</strong> For states $\tilde\rho_{\Psi},\tilde\sigma_{\Psi}\in\mathbb{B}_{\Psi}$ with $\tilde\sigma_{\Psi}$ full rank,</p>
+<p>$$
+D(\tilde\rho_{\Psi}\|\tilde\sigma_{\Psi}) = 2\,\mathrm{Sc}\!\left(\tilde\rho_{\Psi}\bigl(\log\tilde\rho_{\Psi}-\log\tilde\sigma_{\Psi}\bigr)\right),
+$$</p>
+<p>extended by $+\infty$ when the support of $\tilde\rho_{\Psi}$ is not contained in that of $\tilde\sigma_{\Psi}$. It is non-negative, vanishes iff the states coincide, and is non-increasing under every completely positive trace-preserving map:</p>
+<p>$$
+D(\Phi(\tilde\rho_{\Psi})\|\Phi(\tilde\sigma_{\Psi})) \le D(\tilde\rho_{\Psi}\|\tilde\sigma_{\Psi}).
+$$</p>
+<p><strong>Status.</strong> Both statements are standard finite-dimensional quantum information, proved by Klein's inequality and by the monotonicity of the relative entropy under CPTP maps. No new prediction is made; the biquaternion article records the transcription and the diagonal specialization.</p>
+<h2 id="the-definition-and-its-interpretation">The Definition and Its Interpretation</h2>
+<p><strong>What is standard.</strong> With $\log$ read spectrally on the finite-dimensional algebra, $D$ is the Umegaki relative entropy. The matrix image of $\mathbb{B}_{\Psi}$ is the qubit density matrix, and $2\,\mathrm{Sc}$ is the matrix trace; hence the formula is the usual $D(\rho\|\sigma)=\operatorname{Tr}\rho(\log\rho-\log\sigma)$.</p>
+<p><strong>What the biquaternion reading adds.</strong> The logarithms live in the algebra, the products are algebra products, and the trace is the scalar part normalized by the state weight. The relative entropy is therefore an element-level expression on $\mathbb{B}_{\Psi}$; the article uses only the spectral decomposition and the normalisation $2\,\mathrm{Sc}(\tilde\rho_{\Psi})=1$, exactly as the mathematics article does.</p>
+<h2 id="non-negativity-and-equality">Non-negativity and Equality</h2>
+<p>Klein's inequality, applied to the Hermitian spectral decompositions of $\tilde\rho_{\Psi}$ and $\tilde\sigma_{\Psi}$, gives $D\ge0$, with equality exactly when the two states have the same spectral idempotents and the same weights, i.e. $\tilde\rho_{\Psi}=\tilde\sigma_{\Psi}$. In the qubit parametrisation, the two-level example with $\tilde\rho_{\Psi}=\tfrac12(e_t+\epsilon\,i\vec e_z)$ and $\tilde\sigma_{\Psi}=\tfrac12 e_t$ gives</p>
+<p>$$
+D(\tilde\rho_{\Psi}\|\tilde\sigma_{\Psi}) = \tfrac{1+\epsilon}{2}\log(1+\epsilon)+\tfrac{1-\epsilon}{2}\log(1-\epsilon),
+$$</p>
+<p>which is $0$ at $\epsilon=0$ and $\log 2$ at the pure state $\epsilon=1$ (in nats; the base-2 value is one bit). The value is the standard one and the qubit check is the numerical check.</p>
+<h2 id="data-processing">Data Processing</h2>
+<p>Monotonicity under CPTP maps is the fundamental theorem. In the biquaternion language, a channel is a completely positive trace-preserving map on $\mathbb{B}_{\Psi}$, its Kraus operators live in $\mathbb{B}$, and the theorem states that the relative entropy of the outputs is never larger than that of the inputs. For a measurement channel (a POVM followed by the corresponding conditional states) the data-processing inequality is the statement that a measurement cannot increase the distinguishability of two states. The Holevo bound is the application to an ensemble, and the mutual information is the application to two subsystems.</p>
+<h2 id="conditional-entropy-and-mutual-information">Conditional Entropy and Mutual Information</h2>
+<p>For a bipartite state $\tilde\rho_{\Psi,AB}$ of $\mathbb{B}\otimes\mathbb{B}$ the conditional entropy and the mutual information are defined by</p>
+<p>$$
+S(A|B)=S(AB)-S(B),\qquad I(A:B)=S(A)+S(B)-S(AB)=D(\tilde\rho_{\Psi,AB}\|\tilde\rho_{\Psi,A}\otimes\tilde\rho_{\Psi,B}).
+$$</p>
+<p>The second equality is the relative entropy of the composite state from the product of its marginals. In the diagonal Peirce specialisation, where the states commute and the eigenvalues are probability vectors, these become the Shannon entropy, the Shannon conditional entropy and the Shannon mutual information. The mutual information is the upper term in the discord: $I(A:B)=J(A:B)+\delta(A|B)$ with $J$ the classical mutual information of the measured ensemble and $\delta\ge0$ the discord.</p>
+<h2 id="status-ledger">Status Ledger</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Statement</th>
+<th>Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Definition of $D$ with twice the scalar part</td>
+<td>transcription of Umegaki relative entropy</td>
+</tr>
+<tr>
+<td>Non-negativity and equality</td>
+<td>standard, Klein's inequality</td>
+</tr>
+<tr>
+<td>Data processing under CPTP</td>
+<td>standard theorem</td>
+</tr>
+<tr>
+<td>Conditional entropy and mutual information</td>
+<td>standard definitions + transcription</td>
+</tr>
+<tr>
+<td>Diagonal Shannon specialization</td>
+<td>standard; the diagonal Peirce basis</td>
+</tr>
+<tr>
+<td>Framework claim</td>
+<td>none; the article is an adaptation and a check</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\tilde\rho_{\Psi},\tilde\sigma_{\Psi}$</td>
+<td>states in $\mathbb{B}_{\Psi}$, $2\,\mathrm{Sc}(\cdot)=1$</td>
+</tr>
+<tr>
+<td>$D(\tilde\rho_{\Psi}\|\tilde\sigma_{\Psi})$</td>
+<td>Umegaki relative entropy, twice the scalar part</td>
+</tr>
+<tr>
+<td>$S(\tilde\rho_{\Psi})$</td>
+<td>von Neumann entropy, $-2\,\mathrm{Sc}(\tilde\rho_{\Psi}\log\tilde\rho_{\Psi})$</td>
+</tr>
+<tr>
+<td>$S(A|B)$, $I(A:B)$</td>
+<td>conditional entropy and mutual information</td>
+</tr>
+<tr>
+<td>$\delta(A|B)$</td>
+<td>quantum discord</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="../articles_maths/biquaternion-information-theory-states-entropy-and-relative-entropy.html">Biquaternion Information Theory: States, Entropy and Relative Entropy</a>, the proof primary.</li>
+<li><a href="../articles_maths/biquaternion-entropy-inequalities-subadditivity-monogamy-and-the-cut-bound.html">Biquaternion Entropy Inequalities: Subadditivity, Monogamy and the Cut Bound</a>, the inequality primary.</li>
+<li><a href="von-neumann-entropy-and-the-biquaternion-norm.html">Von Neumann Entropy and the Biquaternion Norm</a>, the entropy this article presupposes.</li>
+<li><a href="the-holevo-bound-and-accessible-information-in-biquaternionic-form.html">The Holevo Bound and Accessible Information in Biquaternionic Form</a>, data processing applied to ensembles.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

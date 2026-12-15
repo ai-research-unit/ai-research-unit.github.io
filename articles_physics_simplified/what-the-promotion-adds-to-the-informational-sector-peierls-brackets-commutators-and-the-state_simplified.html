@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>What the Promotion Adds to the Informational Sector: Peierls Brackets, Commutators and the State (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. Promotion replaces the Peierls bracket by a commutator, builds the Fock space with two statistics and supplies the Hamiltonian that generates…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="what-the-promotion-adds-to-the-informational-sector-peierls-brackets-commutators-and-the-state-simplified"><strong>What the Promotion Adds to the Informational Sector: Peierls Brackets, Commutators and the State (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/what-the-promotion-adds-to-the-informational-sector-peierls-brackets-commutators-and-the-state.html">Full version of this article</a></p>
+
+
+<p><strong>Claim.</strong> Promotion replaces the Peierls bracket by a commutator, builds the Fock space with two statistics and supplies the Hamiltonian that generates unitary evolution. To the informational sector it adds the noncommutative observable algebra, the flow and the states as positive functionals; it does not fix the state or produce entropy.</p>
+<p><strong>Symbols:</strong> $\{\cdot,\cdot\}_P$ Peierls bracket; $[\hat A,\hat B]=i\hbar\{\hat A,\hat B\}_P+O(\hbar^2)$; $\tilde\rho_\Psi$ state; $\tilde U=e^{-it\tilde H_\Psi}$.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-three-additions">1. Three additions</h3>
+<p>The commutator algebra (ordering, uncertainty), the unitary generator (Heisenberg flow $i\hbar\dot{\hat A}=[\hat A,\hat H]$), and the set of positive normalised functionals. On the finite-dimensional sector these are the Pauli algebra, the $*$-unitary congruence and the density elements of $\mathbb{B}_\Psi$.</p>
+<h3 id="2-three-things-it-does-not-add">2. Three things it does not add</h3>
+<p>It does not select the state (neither the Fock vacuum nor the Gibbs state is forced); it does not produce entropy or relative entropy, which are state functionals; it does not derive the finite-dimensional matrix algebra from the field — the biquaternion sector is the framework identification and is cited.</p>
+<h3 id="3-the-single-qubit-check">3. The single-qubit check</h3>
+<p>The promoted commutator of one qubit is the Pauli algebra; the irreducible two-dimensional representation is $\mathbb{B}_\Psi$. The check verifies the correspondence, not a derivation.</p>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<p>It does not claim the promotion chooses the state or derives the qubit algebra from the field; it states the boundary between the promotion and the informational sector.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>Promotion turns the Peierls bracket into a commutator.</li>
+<li>It supplies the Fock space and the Hamiltonian flow.</li>
+<li>The informational sector receives the algebra and the states.</li>
+<li>The state and the entropy are not produced by the promotion.</li>
+<li>The finite-dimensional sector is identified, not derived.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The promotion adds the noncommutative algebra and the unitary flow to the informational sector, leaving the state and the entropy to the state theory.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The mode-expansion details and the two statistics; the full finite-dimensional check; the notation table.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

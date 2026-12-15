@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Action and the Informational Sector: What the Lagrangian Fixes and What the State Adds — Biquaternion Universe</title>
+  <meta name="description" content="The Generic Model is built by four declarations: a carrier, an action, a promotion and a fluid. This article isolates the first two against the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-action-and-the-informational-sector-what-the-lagrangian-fixes-and-what-the-state-adds"><strong>The Action and the Informational Sector: What the Lagrangian Fixes and What the State Adds</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-action-and-the-informational-sector-what-the-lagrangian-fixes-and-what-the-state-adds_simplified.html">Simplified version of this article</a></p>
+
+
+<h2 id="introduction">Introduction</h2>
+<p>The Generic Model is built by four declarations: a carrier, an action, a promotion and a fluid. This article isolates the first two against the informational sector. The Lagrangian fixes the carrier, the wave operator and the interactions; the state is what carries the information about the system. The question is where the boundary lies: what does the action determine, and what does the state supply that the action alone does not?</p>
+<p><strong>Statement.</strong> An action $S[\Phi]=\int d^4x\,\mathcal L(\Phi,\partial\Phi)$ and a variational principle $\delta S/\delta\Phi=0$ fix the carrier fields, the kinetic and interaction terms, the wave operator and the classical equations of motion. They do not fix a state: the state is a positive functional on the algebra of observables, supplied by the framework's informational sector, evolving under the Hamiltonian that the action's promotion provides. The finite-dimensional information measures — entropy, relative entropy, mutual information, the Gibbs state — are properties of the state, not terms in the action.</p>
+<p><strong>Status.</strong> Framework statement, Generic Model. The action's role is standard classical field theory; the state's role is standard quantum mechanics; the article's content is the boundary between them.</p>
+<h2 id="what-the-lagrangian-fixes">What the Lagrangian Fixes</h2>
+<p><strong>Carrier and derivative structure.</strong> The fields and their derivatives in $\mathcal L$ choose the carrier and the order of the wave operator. In the biquaternion corpus the density $\rho$ is the object on the frame; the action is written from the density on a frame, its measure, boundary and dimension, and the quadratic and interaction parts are fixed by the declaration.</p>
+<p><strong>Equations and conservation.</strong> Variation gives the field equations; Noether's theorem gives the conserved currents associated with the action's symmetries. The action therefore fixes the dynamics and the conservation laws of the carrier, and nothing about which state the system occupies.</p>
+<p><strong>No entropy term.</strong> The classical Lagrangian has no entropy term and no temperature: $S$ and $\beta$ are not functions of $\Phi$ alone. Entropy enters when a density on the carrier's configuration space is chosen; that choice is the informational sector's. A thermodynamic relation such as $F=U-\beta^{-1}S$ is a statement about the state and the Hamiltonian, not about the Lagrangian.</p>
+<h2 id="what-the-state-adds">What the State Adds</h2>
+<p><strong>The state as a positive functional.</strong> On the finite-dimensional biquaternion algebra the state is a positive Hermitian element of trace one; on the field algebra it is a positive normalised functional. The action does not select it. The preparation, the bath and the constraint select it, and the framework's promotion and thermodynamic closure state how.</p>
+<p><strong>The entropy and its relatives.</strong> The von Neumann entropy, the relative entropy, the mutual information and the discord are functionals of the state. Their inequalities are the information-theoretic laws of the register; the generic model uses them in the informational sector without rewriting the action.</p>
+<p><strong>The thermal state.</strong> The Gibbs state is selected by the free-energy variational principle, not by the action. The action supplies the Hamiltonian $H$ whose exponential is the Gibbs state; the principle that selects the exponential is thermodynamic and informational.</p>
+<h2 id="the-boundary-with-the-promotion">The Boundary with the Promotion</h2>
+<p>The action becomes a quantum generator only after promotion: the Peierls bracket is replaced by the commutator and the symplectic space is quantised. The promoted Hamiltonian is the generator of the unitary evolution of the state. The three objects are therefore layered: the action fixes the classical dynamics; the promotion fixes the commutator algebra and the Hamiltonian operator; the informational sector fixes the state on that algebra and its information measures.</p>
+<h2 id="status-ledger">Status Ledger</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Statement</th>
+<th>Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Action fixes carrier, wave operator, interactions, conservation</td>
+<td>standard classical field theory</td>
+</tr>
+<tr>
+<td>State is a positive functional; not fixed by the action</td>
+<td>standard quantum mechanics</td>
+</tr>
+<tr>
+<td>Entropy, relative entropy, mutual information are state functionals</td>
+<td>standard</td>
+</tr>
+<tr>
+<td>Gibbs state selected by the free-energy principle</td>
+<td>standard finite-dimensional thermodynamics</td>
+</tr>
+<tr>
+<td>Boundary statement with promotion and informational sector</td>
+<td>framework statement</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$S[\Phi]=\int d^4x\,\mathcal L$</td>
+<td>action</td>
+</tr>
+<tr>
+<td>$\Phi$</td>
+<td>carrier fields</td>
+</tr>
+<tr>
+<td>$\delta S/\delta\Phi=0$</td>
+<td>field equation</td>
+</tr>
+<tr>
+<td>$\tilde\rho_{\Psi}$</td>
+<td>state, a positive functional</td>
+</tr>
+<tr>
+<td>$H$</td>
+<td>Hamiltonian, generator from the promoted action</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-lagrangian-of-a-model-four-declarations-fix-one-density.html">The Lagrangian of a Model: Four Declarations Fix One Density</a>, the action declaration.</li>
+<li><a href="the-action-as-input-the-quadratic-part-the-interaction-part-and-the-truncation.html">The Action as Input: The Quadratic Part, the Interaction Part and the Truncation</a>, the structure of the action.</li>
+<li><a href="what-the-promotion-adds-to-the-informational-sector-peierls-brackets-commutators-and-the-state.html">What the Promotion Adds to the Informational Sector</a>, the quantisation step.</li>
+<li><a href="five-steps-from-a-lagrangian-to-fluid-equations.html">Five Steps from a Lagrangian to Fluid Equations</a>, the action-to-fluid chain.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

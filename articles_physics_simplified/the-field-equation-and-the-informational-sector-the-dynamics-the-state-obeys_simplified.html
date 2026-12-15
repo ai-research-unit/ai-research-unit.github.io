@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Field Equation and the Informational Sector: The Dynamics the State Obeys (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The field equation fixes the carrier&#x27;s dynamics and, after promotion, the Hamiltonian; the state evolves by. The field equation does not fix the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-field-equation-and-the-informational-sector-the-dynamics-the-state-obeys-simplified"><strong>The Field Equation and the Informational Sector: The Dynamics the State Obeys (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-field-equation-and-the-informational-sector-the-dynamics-the-state-obeys.html">Full version of this article</a></p>
+
+
+<p><strong>Claim.</strong> The field equation fixes the carrier's dynamics and, after promotion, the Hamiltonian $\hat H$; the state evolves by $\partial_t\tilde\rho=-(i/\hbar)[\hat H,\tilde\rho]$. The field equation does not fix the state, and the state does not modify the field equation. In the fluid form the same dynamics is continuity plus Hamilton–Jacobi with the quantum potential.</p>
+<p><strong>Symbols:</strong> $\Phi$ carrier; $\delta S/\delta\Phi=0$ field equation; $\hat H$ promoted Hamiltonian; $\tilde\rho(t)$ state; $\tilde H_\Psi$ finite-dimensional Hamiltonian.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-what-the-field-equation-fixes">1. What the field equation fixes</h3>
+<p>Motor terms, interactions, wave operator and currents. For each band the field equation is the carrier's equation; the fluid equations are its polar rewriting.</p>
+<h3 id="2-the-chain-to-the-states-flow">2. The chain to the state's flow</h3>
+<p>Action $\to$ Euler–Lagrange $\to$ Hamiltonian $\to$ promotion $\to$ $\hat H$ $\to$ unitary flow. The informational sector lives on the last links; unitary flow preserves the spectrum and the entropy.</p>
+<h3 id="3-the-fluid-form-and-the-entropy-current">3. The fluid form and the entropy current</h3>
+<p>Polar variables give continuity and Hamilton–Jacobi with the quantum potential, the finite-dimensional noncommutativity in fluid variables. The entropy current localises the global entropy; it is not a term in the field equation.</p>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<p>It does not claim the field equation determines the state or that the quantum potential is an entropy term; it states the bridge through the promoted Hamiltonian.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>Variation of the action gives the field equation.</li>
+<li>Promotion turns its Hamiltonian into the flow generator.</li>
+<li>The state obeys the von Neumann equation.</li>
+<li>The fluid form adds the local entropy current and quantum potential.</li>
+<li>Field equation and state are joined by the promotion, not by identity.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The field equation fixes the generator, the promotion makes it a Hamiltonian, and the state obeys its unitary flow; the fluid form localises the entropy current.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The explicit band field equations; the polar derivation; the notation table.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

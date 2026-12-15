@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Large Deviations and the Rate Function in Biquaternionic Form (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. In the diagonal Peirce basis the register has the classical large-deviation theory: with the Legendre–Fenchel transform of the log-moment…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="large-deviations-and-the-rate-function-in-biquaternionic-form-simplified"><strong>Large Deviations and the Rate Function in Biquaternionic Form (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/large-deviations-and-the-rate-function-in-biquaternionic-form.html">Full version of this article</a></p>
+
+
+<p><strong>Claim.</strong> In the diagonal Peirce basis the register has the classical large-deviation theory: $\operatorname{P}(S_n/n\in dx)\asymp e^{-nI(x)}$ with $I$ the Legendre–Fenchel transform of the log-moment generating function; Sanov gives rate $D(q\|p)$ for the empirical distribution. The noncommuting case is not claimed.</p>
+<p><strong>Symbols:</strong> $\Lambda(\lambda)$ log-moment generating function; $I(x)$ rate function; $D(q\|p)$ relative entropy; $\mu_n$ empirical distribution.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-diagonal-alphabet">1. The diagonal alphabet</h3>
+<p>A commuting family is diagonal in a Peirce basis; its spectrum is a probability vector, and the biquaternion entropy and relative entropy become Shannon's.</p>
+<h3 id="2-cramer-and-gartnerellis">2. Cramér and Gärtner–Ellis</h3>
+<p>$I(x)=\sup_\lambda(\lambda x-\Lambda(\lambda))$. Bernoulli gives $I(x)=x\log(x/p)+(1-x)\log((1-x)/(1-p))$. Gärtner–Ellis extends to correlated sequences when the scaled cumulant generating function converges and is differentiable.</p>
+<h3 id="3-sanov-and-the-caveat">3. Sanov and the caveat</h3>
+<p>Sanov: empirical distribution has rate $D(q\|p)$; contraction recovers Cramér. Noncommuting products do not commute past the matrix exponential, so no naïve noncommutative Gärtner–Ellis is claimed.</p>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<p>It does not prove the classical theorems and does not state a noncommutative large-deviation principle.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The diagonal Peirce basis is the alphabet.</li>
+<li>The rate function is the Legendre–Fenchel transform of the cumulant generating function.</li>
+<li>Cramér and Gärtner–Ellis are the classical theorems.</li>
+<li>Sanov gives the relative entropy as the empirical rate.</li>
+<li>The noncommuting case is left out.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The second asymptotic lift is the classical large-deviation theory with the rate function on the diagonal Peirce alphabet, read through the biquaternion relative entropy.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The proof sketches of Cramér and Sanov; the correlated-chain cumulant matrix; the notation table.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

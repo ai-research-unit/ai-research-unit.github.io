@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Codes: Rate, Capacity and the Asymptotic Picture in Biquaternionic Form — Biquaternion Universe</title>
+  <meta name="description" content="Coding theory asks how many messages can be sent through a noisy channel with vanishing error. Its finite-dimensional objects are block codes and their…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="codes-rate-capacity-and-the-asymptotic-picture-in-biquaternionic-form"><strong>Codes: Rate, Capacity and the Asymptotic Picture in Biquaternionic Form</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/codes-rate-capacity-and-the-asymptotic-picture-in-biquaternionic-form_simplified.html">Simplified version of this article</a></p>
+
+
+<h2 id="introduction">Introduction</h2>
+<p>Coding theory asks how many messages can be sent through a noisy channel with vanishing error. Its finite-dimensional objects are block codes and their rate; its asymptotic statement is the capacity theorem. In the biquaternion framework the classical code lives in the diagonal Peirce outcomes of the register $\mathbb{B}^{\otimes n}$, while the state-valued channel is a completely positive trace-preserving map with a Holevo capacity. This is the third asymptotic lift; it adapts <em>Biquaternion Codes: Rate, Capacity and the Asymptotic Picture</em> and the Part III rate–capacity article.</p>
+<p><strong>Statement.</strong> A block code of length $n$ is a subset $\mathcal C\subseteq\{0,1\}^n$ (the Peirce outcomes) of size $M$, with rate $R=\frac1n\log M$. For the binary symmetric channel with crossover probability $p$, the capacity is $C=1-h(p)$ in bits; the Shannon coding theorem states that reliable transmission at rate $R&lt;C$ is possible and at $R&gt;C$ impossible. For a quantum channel $\Phi$ the Holevo capacity is</p>
+<p>$$
+\chi(\Phi)=\max_{\{p_x,\tilde\rho_x\}}\Bigl[S\Bigl(\Phi\bigl(\sum_x p_x\tilde\rho_x\bigr)\Bigr)-\sum_x p_x S(\Phi(\tilde\rho_x))\Bigr],
+$$</p>
+<p>an upper bound on the accessible information, saturated by the Holevo–Schumacher–Westmoreland theorem for the classical capacity of a memoryless channel.</p>
+<p><strong>Status.</strong> Standard coding and channel theory, transcribed. The biquaternion adaptation is the identification of the register with $M_{2^n}(\mathbb{C})$ and of the entropy with twice the scalar part; the four capacities are cited from the mathematics article.</p>
+<h2 id="block-codes-in-the-peirce-basis">Block Codes in the Peirce Basis</h2>
+<p><strong>Hamming distance.</strong> Two Peirce words differ in the number of factors whose outcomes differ; a code corrects $t$ errors if minimum distance $\ge 2t+1$. The Hamming bound $M\sum_{j=0}^t\binom nj\le 2^n$, the Singleton bound $M\le 2^{n-d+1}$ and the Gilbert–Varshamov lower bound give the finite-rate estimates; their asymptotic forms give the rate interval that the capacity theorem closes.</p>
+<p><strong>Repetition and parity.</strong> The repetition code of length three corrects one error at rate $1/3$; the parity-check code detects one error at rate $(n-1)/n$. Both are exact finite checks of the distance definitions.</p>
+<h2 id="capacities">Capacities</h2>
+<p><strong>The classical binary symmetric channel.</strong> Capacity $C=1-h(p)$, achieved by the uniform input and random coding with typical sequences; the converse is Fano's inequality. The biquaternion diagonal case is this channel.</p>
+<p><strong>The quantum channel and the Holevo bound.</strong> For an ensemble $\{p_x,\tilde\rho_x\}$ the accessible information is bounded by $\chi$; equality for a single use is not guaranteed, and the HSW theorem gives the regularised classical capacity $\lim_n \frac1n\chi(\Phi^{\otimes n})$. The four rates — classical, quantum, entanglement-assisted and private — are the capacities of the channel in the four information-processing tasks; the mathematics article states them and their relations and this adaptation cites them.</p>
+<p><strong>Schumacher compression.</strong> A source of states with average density $\tilde\rho$ compresses to a qubit register of rate $S(\tilde\rho)$ qubits per signal, with fidelity tending to one. This is the quantum source-coding statement and uses the typical subspace, the object of the entropy-rate article.</p>
+<h2 id="the-asymptotic-picture">The Asymptotic Picture</h2>
+<p>The finite-$n$ statements converge to the asymptotic ones: the rate of a code is the exponent of its size, the capacity is the supremum of achievable rates, and the converse is the statement that above capacity the error cannot vanish. In the biquaternion register the asymptotic limit is the same limit as the entropy rate's Fekete limit; the three lifts share the register and the trace.</p>
+<p><strong>What the framework adds.</strong> Only the transcription: the scalar-part trace, the Peirce alphabet and the identification of the register with $M_{2^n}(\mathbb{C})$. No new capacity is predicted.</p>
+<h2 id="status-ledger">Status Ledger</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Statement</th>
+<th>Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Block codes, distance, Hamming/Singleton/GV bounds</td>
+<td>standard classical coding theory</td>
+</tr>
+<tr>
+<td>BSC capacity $1-h(p)$</td>
+<td>standard</td>
+</tr>
+<tr>
+<td>Holevo capacity and the accessible-information bound</td>
+<td>standard</td>
+</tr>
+<tr>
+<td>HSW theorem; four capacities</td>
+<td>standard; cited from mathematics</td>
+</tr>
+<tr>
+<td>Schumacher compression</td>
+<td>standard</td>
+</tr>
+<tr>
+<td>Framework reading</td>
+<td>transcription and check</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathcal C\subseteq\{0,1\}^n$</td>
+<td>block code in Peirce outcomes</td>
+</tr>
+<tr>
+<td>$R=\frac1n\log M$</td>
+<td>code rate</td>
+</tr>
+<tr>
+<td>$C$</td>
+<td>channel capacity</td>
+</tr>
+<tr>
+<td>$\chi(\Phi)$</td>
+<td>Holevo capacity</td>
+</tr>
+<tr>
+<td>$h(p)$</td>
+<td>binary entropy</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="../articles_maths/biquaternion-codes-rate-capacity-and-the-asymptotic-picture.html">Biquaternion Codes: Rate, Capacity and the Asymptotic Picture</a>, the proof primary.</li>
+<li><a href="../articles_maths/rate-capacity-and-the-asymptotics-of-codes.html">Rate, Capacity and the Asymptotics of Codes</a>, the Part III primary.</li>
+<li><a href="entropy-rates-and-tensor-powers-in-biquaternionic-form.html">Entropy Rates and Tensor Powers in Biquaternionic Form</a>, the source-coding rate.</li>
+<li><a href="the-holevo-bound-and-accessible-information-in-biquaternionic-form.html">The Holevo Bound and Accessible Information in Biquaternionic Form</a>, the accessible-information bound.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

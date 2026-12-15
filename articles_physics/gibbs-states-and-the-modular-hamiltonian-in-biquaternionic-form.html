@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gibbs States and the Modular Hamiltonian in Biquaternionic Form — Biquaternion Universe</title>
+  <meta name="description" content="The thermal state of a finite-dimensional quantum system is the Gibbs state. At fixed it is the state of maximal entropy at fixed mean energy…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="gibbs-states-and-the-modular-hamiltonian-in-biquaternionic-form"><strong>Gibbs States and the Modular Hamiltonian in Biquaternionic Form</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/gibbs-states-and-the-modular-hamiltonian-in-biquaternionic-form_simplified.html">Simplified version of this article</a></p>
+
+
+<h2 id="introduction">Introduction</h2>
+<p>The thermal state of a finite-dimensional quantum system is the Gibbs state $\tilde\rho_\beta = e^{-\beta \tilde H_{\Psi}}/Z$. At fixed $\beta$ it is the state of maximal entropy at fixed mean energy, equivalently the minimiser of the free-energy functional. Its negative logarithm is the modular Hamiltonian $K=-\log\tilde\rho_\beta$, which generates the modular flow. This article states the finite-dimensional objects in the biquaternion algebra; the field-level thermal state and partition function belong to the Generic Model's thermodynamic section and are cited, not repeated.</p>
+<p><strong>Statement.</strong> For a Hermitian $\tilde H_{\Psi}\in\mathbb{B}_{\Psi}$ and $\beta&gt;0$,</p>
+<p>$$
+\tilde\rho_\beta = \frac{e^{-\beta\tilde H_{\Psi}}}{Z},\qquad
+Z=2\,\mathrm{Sc}\!\left(e^{-\beta\tilde H_{\Psi}}\right),\qquad
+F=-\beta^{-1}\log Z,
+$$</p>
+<p>with $\tilde\rho_\beta$ positive of weight one. The free-energy functional $F_{\mathrm{func}}(\tilde\rho)=2\,\mathrm{Sc}(\tilde\rho\tilde H_{\Psi})-\beta^{-1}S(\tilde\rho)$ is minimised by $\tilde\rho_\beta$ and only by it. The modular Hamiltonian is $\tilde K=-\log\tilde\rho_\beta=\beta\tilde H_{\Psi}+\log Z\,e_t$ and its flow is $\sigma_t(\tilde X)=\tilde\rho_\beta^{it}\tilde X\tilde\rho_\beta^{-it}$.</p>
+<p><strong>Status.</strong> Standard finite-dimensional statistical mechanics and quantum information. The framework reading is the identification of the trace with twice the scalar part and of the Hamiltonian with a Hermitian element of $\mathbb{B}_{\Psi}$.</p>
+<h2 id="the-gibbs-state">The Gibbs State</h2>
+<p><strong>Definition and normalisation.</strong> The exponential is spectral: if $\tilde H_{\Psi}=\sum_a \epsilon_a \tilde\Pi_a$ with orthogonal spectral idempotents, then $\tilde\rho_\beta=Z^{-1}\sum_a e^{-\beta\epsilon_a}\tilde\Pi_a$. The weights $p_a=e^{-\beta\epsilon_a}/Z$ are positive and sum to one because $2\,\mathrm{Sc}(\tilde\Pi_a)$ sums to one over a resolution of $e_t$.</p>
+<p><strong>The variational principle.</strong> Differentiating $2\,\mathrm{Sc}(\tilde\rho(\log\tilde\rho-\log\tilde\rho_\beta))$ shows that</p>
+<p>$$
+F_{\mathrm{func}}(\tilde\rho)-F_{\mathrm{Gibbs}}=D(\tilde\rho\|\tilde\rho_\beta)\ge0,
+$$</p>
+<p>so the Gibbs state is the unique minimiser and the free-energy gap is the relative entropy from the Gibbs state. This is the finite-dimensional statement of the second-law inequality.</p>
+<p><strong>The two-level example.</strong> For $\tilde H_{\Psi}=\tfrac{\omega}{2}i\vec e_z$ (or its Hermitian representative) the eigenvalues are $\pm\omega/2$, $Z=2\cosh(\beta\omega/2)$, and the population ratio is $p_-/p_+=e^{-\beta\omega}$. At $\beta\to\infty$ the state tends to the lower idempotent; at $\beta\to0$ it tends to $\tfrac12 e_t$.</p>
+<h2 id="the-modular-hamiltonian-and-the-modular-flow">The Modular Hamiltonian and the Modular Flow</h2>
+<p><strong>Definition.</strong> The modular Hamiltonian is $\tilde K=-\log\tilde\rho_\beta$. It is Hermitian and defined up to an additive multiple of $e_t$; the choice above fixes $\tilde K=\beta\tilde H_{\Psi}+\log Z\,e_t$. The flow is the one-parameter automorphism group</p>
+<p>$$
+\sigma_t(\tilde X)=\tilde\rho_\beta^{it}\tilde X\tilde\rho_\beta^{-it}.
+$$</p>
+<p>The modular flow is inner in the finite-dimensional algebra: it is conjugation by the unitary $\tilde\rho_\beta^{it}$.</p>
+<p><strong>Relation to the thermal flow.</strong> Imaginary time is periodic with period $\beta$. The modular generator $\tilde K$ differs from $\beta\tilde H_{\Psi}$ only by an additive scalar, so $\tilde K$ and $\beta\tilde H_{\Psi}$ generate the same one-parameter group in modular time; the thermal flow and the modular flow are therefore the same flow up to normalisation.</p>
+<p><strong>Bloch coordinates.</strong> For a qubit, $\tilde\rho_\beta$ has a Bloch vector along the Hamiltonian axis; $\tilde K$ is diagonal in the same basis, and $\sigma_t$ rotates the off-diagonal idempotents by the phase $e^{it\log(p_+/p_-)}$. The angle per modular time is the log population ratio.</p>
+<h2 id="boundary-with-the-thermodynamic-section">Boundary with the Thermodynamic Section</h2>
+<p>The Generic Model's thermodynamic section owns the field-level Gibbs state, the partition function of a field, the free-energy functional at finite temperature and the KMS structure of the thermal state on the full algebra. This article owns the finite-dimensional quantum-information statement: the finite-dimensional Gibbs state, the variational principle, the modular Hamiltonian and the modular flow on $\mathbb{B}_{\Psi}$. The two are connected by the level of the carrier: the finite-dimensional article is what a band's state or a qubit register obeys; the field-level article is the closure of the fluid.</p>
+<h2 id="status-ledger">Status Ledger</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Statement</th>
+<th>Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Gibbs state and partition function</td>
+<td>standard finite-dimensional statistical mechanics</td>
+</tr>
+<tr>
+<td>Variational principle; free-energy gap equals relative entropy</td>
+<td>standard</td>
+</tr>
+<tr>
+<td>Modular Hamiltonian $K=-\log\rho$; modular flow</td>
+<td>standard finite-dimensional modular theory</td>
+</tr>
+<tr>
+<td>Two-level population ratio</td>
+<td>standard; the numerical check</td>
+</tr>
+<tr>
+<td>Framework reading</td>
+<td>identification of trace with twice the scalar part</td>
+</tr>
+<tr>
+<td>Field-level thermodynamics</td>
+<td>owned by the Generic Model, cited</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\tilde H_{\Psi}$</td>
+<td>finite-dimensional Hamiltonian, Hermitian</td>
+</tr>
+<tr>
+<td>$\beta$</td>
+<td>inverse temperature</td>
+</tr>
+<tr>
+<td>$Z$</td>
+<td>partition function, $2\,\mathrm{Sc}(e^{-\beta\tilde H_{\Psi}})$</td>
+</tr>
+<tr>
+<td>$\tilde\rho_\beta$</td>
+<td>Gibbs state</td>
+</tr>
+<tr>
+<td>$\tilde K=-\log\tilde\rho_\beta$</td>
+<td>modular Hamiltonian</td>
+</tr>
+<tr>
+<td>$\sigma_t(X)=\tilde\rho_\beta^{it}X\tilde\rho_\beta^{-it}$</td>
+<td>modular flow</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="../articles_maths/biquaternion-gibbs-states-and-the-modular-hamiltonian.html">Biquaternion Gibbs States and the Modular Hamiltonian</a>, the proof primary.</li>
+<li><a href="../articles_maths/gibbs-states-and-the-modular-hamiltonian.html">Gibbs States and the Modular Hamiltonian</a>, the Part III primary.</li>
+<li><a href="thermality-kms-states-and-the-modular-flow-in-biquaternionic-form.html">Thermality: KMS States and the Modular Flow in Biquaternionic Form</a>, the KMS property.</li>
+<li><a href="coarse-graining-and-the-biquaternion-entropy-functional.html">Coarse-Graining and the Biquaternion Entropy Functional</a>, the field-level thermodynamic input.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

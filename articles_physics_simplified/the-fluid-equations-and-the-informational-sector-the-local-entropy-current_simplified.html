@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Fluid Equations and the Informational Sector: The Local Entropy Current (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The polar field equations give continuity for, Euler for the flow and conservation of; the entropy current obeys. The entropy current is not a…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-fluid-equations-and-the-informational-sector-the-local-entropy-current-simplified"><strong>The Fluid Equations and the Informational Sector: The Local Entropy Current (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-fluid-equations-and-the-informational-sector-the-local-entropy-current.html">Full version of this article</a></p>
+
+
+<p><strong>Claim.</strong> The polar field equations give continuity for $j^\mu$, Euler for the flow and conservation of $T^{\mu\nu}$; the entropy current $s^\mu$ obeys $\nabla_\mu s^\mu=\sigma\ge0$. The entropy current is not a Noether current of the action: the action fixes the dynamics, the local state supplies the entropy.</p>
+<p><strong>Symbols:</strong> $j^\mu$ number current; $T^{\mu\nu}$ stress-energy; $s^\mu$ entropy current; $\sigma\ge0$ production; $S(\tilde\rho)$ global finite-dimensional entropy.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-polar-chain">1. The polar chain</h3>
+<p>Action $\to$ field equation $\to$ density and phase $\to$ continuity and Hamilton–Jacobi $\to$ stress-energy conservation. The fluid equations are the polar rewriting, not a new theory.</p>
+<h3 id="2-the-entropy-current">2. The entropy current</h3>
+<p>$s^\mu=s u^\mu$; in local equilibrium the second law has production from viscosity and heat conduction. The perfect-fluid case has $\sigma=0$; the absorbed entropy-current articles give the biquaternionic details.</p>
+<h3 id="3-what-the-informational-sector-adds">3. What the informational sector adds</h3>
+<p>The finite-dimensional entropy is global; the fluid localises it at each point's local algebra, adds covariance and the divergence equation. The fluid alone cannot define entropy without the state theory.</p>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<p>It does not claim entropy is a term of the Lagrangian and does not derive the dissipative coefficients; it states the local current and its informational reading.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The polar field equations are the fluid equations.</li>
+<li>They conserve number, momentum and energy.</li>
+<li>The entropy current has non-negative divergence.</li>
+<li>It is not a Noether current of the action.</li>
+<li>It localises the finite-dimensional entropy.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The fluid equations localise the field dynamics and carry a local entropy current whose production is non-negative, with the entropy supplied by the state theory rather than by the action.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The explicit polar derivation; the dissipative terms; the notation table.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

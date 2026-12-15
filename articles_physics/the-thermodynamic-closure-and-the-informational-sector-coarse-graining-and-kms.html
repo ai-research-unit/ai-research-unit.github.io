@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Thermodynamic Closure and the Informational Sector: Coarse-Graining and KMS — Biquaternion Universe</title>
+  <meta name="description" content="The fluid equations leave the pressure and the temperature undetermined. The thermodynamic closure supplies them: it puts a local thermal state on the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-thermodynamic-closure-and-the-informational-sector-coarse-graining-and-kms"><strong>The Thermodynamic Closure and the Informational Sector: Coarse-Graining and KMS</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-thermodynamic-closure-and-the-informational-sector-coarse-graining-and-kms_simplified.html">Simplified version of this article</a></p>
+
+
+<h2 id="introduction">Introduction</h2>
+<p>The fluid equations leave the pressure and the temperature undetermined. The thermodynamic closure supplies them: it puts a local thermal state on the fluid, fixes the equation of state, and writes the free-energy functional whose stationarity is the local state. In the biquaternion framework the closure's finite-dimensional shadow is the Gibbs state, the KMS condition and the entropy functional of the informational sector. This article states the relation between the closure and that sector.</p>
+<p><strong>Statement.</strong> The closure takes the fluid data — a density, a frame and the pressure supplied by the action — together with the thermal parameter $\Theta=\beta\,\lvert\vec h_{\Psi}\rvert$, and returns a local thermal state: the local Gibbs state on the local algebra, with free-energy functional $F_{\mathrm{loc}}$, equation of state, KMS condition and entropy current. Its three tests are determinacy (exact for rigid flow, to zeroth order in the expansion otherwise), consistency (Euler and Gibbs–Duhem relations) and integrability (one potential per proper volume). The finite-dimensional specialisation is the Gibbs state of the informational sector; the field-level construction is the Generic Model's thermodynamic section.</p>
+<p><strong>Status.</strong> Framework statement, Generic Model, with the thermodynamic section owning the field-level theorems. The article boundaries the closure against the informational sector; no new thermodynamic identity is claimed.</p>
+<h2 id="what-the-closure-supplies">What the Closure Supplies</h2>
+<p><strong>The local state.</strong> At each event the closure selects a density element on the local algebra — the local Gibbs state — from the fluid data and the thermal parameter. The temperature is not a term of the action; it is the parameter of the local state, fixed by the closure's consistency and the fluid's flow.</p>
+<p><strong>The equation of state and the free-energy functional.</strong> The closure's equation of state is the stationarity condition of the free-energy functional $F$, which makes Euler, Gibbs–Duhem and the Maxwell relations one functional's calculus. The closure therefore turns the equation of state from a stipulation into a variation.</p>
+<p><strong>The three tests.</strong> Determinacy fails to a stated order for the quantum part of the pressure; consistency needs the Euler and Gibbs–Duhem relations in the corpus's variable $\beta$; integrability needs one potential per proper volume and fails for a fitted equation of state. These tests are the Generic Model's; the article states them and cites the thermodynamic section.</p>
+<h2 id="the-informational-sectors-contribution">The Informational Sector's Contribution</h2>
+<p><strong>The finite-dimensional laws.</strong> The Gibbs state, the free-energy variational principle, the KMS condition, the modular Hamiltonian and the relative entropy are proved in the informational sector on $\mathbb{B}_{\Psi}$ and its register. They are the finite-dimensional specialisations of the closure's local thermodynamic state: a local algebra is a factor, and a local Gibbs state is its Gibbs density element.</p>
+<p><strong>The entropy functional and coarse-graining.</strong> The entropy is a functional of the local state, not a field in the action. Coarse-graining is the operation that produces the local state from the more detailed quantum state; the entropy of the coarse-grained state is larger, the statement of the data-processing inequality. The closure uses this monotonicity in its consistency tests. The absorbed <em>Coarse-Graining and the Biquaternion Entropy Functional</em> states the construction; this article records the relation.</p>
+<p><strong>What the closure adds to the sector.</strong> Spacetime: the closure is local, covariant and tied to the fluid frame. The informational sector on $\mathbb{B}_{\Psi}$ is the finite-dimensional, non-covariant specialisation. Conversely the closure has no entropy without the sector's state functionals; the two are layered.</p>
+<h2 id="the-boundary-with-the-thermodynamic-section">The Boundary with the Thermodynamic Section</h2>
+<p>The Generic Model's thermodynamic section owns: the definition of thermality, the local thermal state, the free-energy functional at finite temperature, the chemical potential as the phase's frequency, the count of independent local data and the quantum part of the pressure. This article owns the boundary statement: the closure's local Gibbs state is the field-level image of the finite-dimensional Gibbs state; the finite-dimensional KMS is the shadow of the field-level KMS; the informational sector is the finite-dimensional state theory on which the closure's counting rests. The article does not restate the field-level theorems.</p>
+<h2 id="status-ledger">Status Ledger</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Statement</th>
+<th>Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Local Gibbs state from fluid data and $\Theta$</td>
+<td>framework (Generic Model thermodynamic section)</td>
+</tr>
+<tr>
+<td>Free-energy functional and equation of state</td>
+<td>framework (thermodynamic section)</td>
+</tr>
+<tr>
+<td>Three tests: determinacy, consistency, integrability</td>
+<td>framework (thermodynamic section)</td>
+</tr>
+<tr>
+<td>Finite-dimensional Gibbs, KMS, entropy as the shadow</td>
+<td>standard; proved in the informational sector</td>
+</tr>
+<tr>
+<td>Coarse-graining monotonicity</td>
+<td>standard data processing</td>
+</tr>
+<tr>
+<td>No entropy term in the action</td>
+<td>boundary statement</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\Theta=\beta\lvert\vec h_{\Psi}\rvert$</td>
+<td>thermal parameter</td>
+</tr>
+<tr>
+<td>$F_{\mathrm{loc}}$</td>
+<td>local free-energy functional</td>
+</tr>
+<tr>
+<td>$\tilde\rho_\beta$</td>
+<td>local Gibbs state, finite-dimensional shadow</td>
+</tr>
+<tr>
+<td>KMS</td>
+<td>Kubo–Martin–Schwinger condition</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="five-steps-from-a-lagrangian-to-fluid-equations.html">Five Steps from a Lagrangian to Fluid Equations</a>, the closure's place in the chain.</li>
+<li><a href="coarse-graining-and-the-biquaternion-entropy-functional.html">Coarse-Graining and the Biquaternion Entropy Functional</a>, the absorbed coarse-graining article.</li>
+<li><a href="gibbs-states-and-the-modular-hamiltonian-in-biquaternionic-form.html">Gibbs States and the Modular Hamiltonian in Biquaternionic Form</a>, the finite-dimensional state.</li>
+<li><a href="thermality-kms-states-and-the-modular-flow-in-biquaternionic-form.html">Thermality: KMS States and the Modular Flow in Biquaternionic Form</a>, the finite-dimensional KMS condition.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
