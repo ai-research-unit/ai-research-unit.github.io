@@ -1,6 +1,6 @@
 # __AI Physics__
 
-----> <!-- to write: physics_simplified — Simplified physics menu -->
+----> <a href="physics_simplified.html">Simplified physics menu</a>
 <!-- link to the menu of simplified physics articles; each entry there points to a simplified version of the corresponding physics article. -->
 
 ## Biquaternion Universe
@@ -19,14 +19,14 @@
 <a href="articles_physics/why-complexify-spacetime.html">Why Complexify Spacetime?</a>
 <!-- the question; what Minkowski knew; what $ict$ does; what was lost and why the loss is technical; the external debate on $ict$ and what is not new in it; what we forgot; the complex structure should be local; additional motivations, including the sharpest form of the derivation claim, that the algebrodynamical null-divisor fields exist only on manifolds of indefinite inertia, so the Lorentzian signs are a necessary condition of non-trivial dynamics; what the programme does not claim. physical readings. -->
 
-<a href="articles_physics/the-relativity-quantum-tension-and-the-biquaternion-framework.html">The Relativity–Quantum Tension and the Biquaternion Framework</a>
+<a href="articles_physics/the-quantum-relativity-tension-and-the-biquaternion-framework.html">The Quantum–Relativity Tension and the Biquaternion Framework</a>
 <!-- Quantum mechanics and relativity are the two foundational theories of the twentieth century, and they do not sit comfortably together. Each is extraordinarily successful in its own domain. Neither, in its standard formulation, contains the other. The difficulties that appear when the two are combined are not technical details of calculation; they are structural, and they concern what the basic objects of the two theories are. -->
-
-<a href="articles_physics/relativity-in-biquaternionic-form.html">Relativity in Biquaternionic Form</a>
-<!-- The kinematics of a frame change is one conjugation in one algebra. The minus sign of the Minkowski interval is the square of the scalar imaginary. The Lorentz group is the group of unit-norm elements. The four-vectors are the anti-Hermitian elements, and their invariants are norms. Every one of these statements is a reading of the multiplication, not an added structure. -->
 
 <a href="articles_physics/quantum-physics-in-biquaternionic-form.html">Quantum Physics in Biquaternionic Form</a>
 <!-- Standard quantum physics presents its subject in a conventional form: states are density matrices on a complex Hilbert space, observables are Hermitian operators, dynamics is $*$-unitary, and measurement is projective. Its structural requirements, written as ten items a comprehensive quantum theory must satisfy, are the yardstick this article is measured against: a reformulation must reproduce all ten, or explain why one is not needed, or replace it with something structurally better. §*Application of the Ten-Point Checklist* is that accounting. -->
+
+<a href="articles_physics/relativity-in-biquaternionic-form.html">Relativity in Biquaternionic Form</a>
+<!-- The kinematics of a frame change is one conjugation in one algebra. The minus sign of the Minkowski interval is the square of the scalar imaginary. The Lorentz group is the group of unit-norm elements. The four-vectors are the anti-Hermitian elements, and their invariants are norms. Every one of these statements is a reading of the multiplication, not an added structure. -->
 
 <a href="articles_physics/the-biquaternion-universe-as-an-improvement-of-the-quaternionic-quantum-theory.html">The Biquaternion Universe as an Improvement of the Quaternionic Quantum Theory</a>
 <!-- Between 1962 and the end of the twentieth century a sustained attempt was made to build quantum theory on the quaternion algebra. The attempt produced a complete formalism with a name and a literature of its own. It is called quaternionic quantum theory; it was founded by David Finkelstein, Josef Jauch, Samuel Schiminovich and David Speiser in 1962, and it was developed to full length by Stephen Adler in 1995. This article is about that theory, and about what the biquaternion universe of this corpus does with it. -->
@@ -122,6 +122,224 @@
 
 <a href="articles_physics/conceptual-conventions.html">Conceptual Conventions</a>
 <!-- The rule. A concept is used in this corpus only when two conditions hold together. It must be consistent with mathematics. And no result of experiment may contradict it. A concept that fails either condition is left out here. -->
+## Biquaternion Universe Quantum Foundations
+
+<!-- **The informational foundations of the quantum theory.** The category states the quantum
+     formalism on the arena *Biquaternion Universe Relativity* defines. It is the physics adaptation of
+     the mathematics Part VI biquaternion Information Theory series: its seven core articles, its four
+     thermal articles and its three asymptotic lifts (entropy rates, large deviations, codes), together
+     with the additional foundational articles on contextuality, Bell inequalities and the quantum–classical
+     divide. Six further lifts of the series (asymptotic tensor rank, spectral points, description length,
+     method of types, Shearer's inequality, bit accounting) are mathematics-only and are not adapted here.
+     **Scope limit:** the biquaternion series covers $d=2$ and $d=2^n$ registers; the general-dimension
+     theorems (Schmidt, MUB/KS, no-cloning, Bell bounds) and the qutrit boundary sit outside that algebra. It also absorbs the
+     foundations formerly carried by the Generic Model informational sector: the multi-qubit composition
+     lead, the register and field-register articles, and Landauer and Maxwell's demon; the two-qubit
+     exercise sits in the Generic Model informational section. The Generic Model keeps its own informational sector, whose articles state what the action,
+     the Lagrangian, the promotion, the field equation, the fluid equations and the thermodynamic
+     closure add to this layer. It is interpretation-neutral and model-neutral: no action is written here, no carrier is
+     chosen and no field is promoted. *Biquaternion Universe Generic Model* assumes this layer
+     throughout and restates none of it; the promotion of a bracket to a commutator, the Fock space,
+     the action, the Lagrangian, the fluid equations and the thermal state belong to that category and
+     stay there. The single-system state space, the Born weight and the Lorentz action on the ball stay
+     in *Biquaternion Universe Relativity*. **The proof-level primaries are in mathematics:** Part VI
+     biquaternion Information Theory for the finite-dimensional quantum-information core and Part III
+     `## Information Theory` for the classical/asymptotic/thermodynamic background; the articles here
+     adapt and interpret them. **No mathematics article depends on this category.** -->
+
+
+### The Operational Core: States, Channels and Measurements
+
+<!-- the single-system and map-level core: the operational lead, states and relative entropy, channels, and measurements with effects, decoherence and Gleason. -->
+
+<!-- the layer named once: the state space, observables, the structural form of the Born weight, evolution, measurement and composition, each read off the algebra; the frontier table axiom → algebra object → theorem / correspondence / postulate; the frontier with Relativity and with the Generic Model. -->
+
+<a href="articles_physics/quantum-foundations-in-the-biquaternion-framework-the-operational-core-and-the-frontier.html">Quantum Foundations in the Biquaternion Framework: The Operational Core and the Frontier</a>
+<!-- the layer between the arena and the model: the state space, observables, the structural form of the Born weight, evolution by the $*$-unitary congruence, measurement and composition, each read off the algebra; the frontier table axiom → algebra object → theorem / correspondence / postulate; the frontier with Relativity and with the Generic Model; the detailed one-system derivation is in Relativity and is cited, not repeated. -->
+
+
+<!-- adaptation of the mathematics *Biquaternion Information Theory: States, Entropy and Relative Entropy*: states in $\mathbb{B}_\Psi$ normalised by $2\,\mathrm{Sc}(\tilde\rho)=1$, purity and the biquaternion norm, von Neumann entropy, Umegaki relative entropy and data processing. -->
+
+<a href="articles_physics/von-neumann-entropy-and-the-biquaternion-norm.html">Von Neumann Entropy and the Biquaternion Norm</a>
+<!-- the state, its purity and the biquaternion norm; the spectral decomposition and the entropy; consequences of the biquaternion-norm dependence; the relation to the standard formula. -->
+
+<a href="articles_physics/quantum-relative-entropy-and-data-processing-in-the-biquaternion-framework.html">Quantum Relative Entropy and Data Processing in the Biquaternion Framework</a>
+<!-- the Umegaki relative entropy on $\mathbb{B}_{\Psi}$ and its tensor powers; nonnegativity; monotonicity under CPTP maps; conditional entropy and mutual information; the diagonal Shannon specialization; the mutual information as the upper term of the discord. -->
+
+
+<!-- adaptation of the mathematics *Biquaternion Channels: Kraus Operators, Choi Rank and the Reversible–Irreversible Dichotomy*: completely positive trace-preserving maps, Kraus and Choi data, Stinespring dilation, unitality and the dichotomy. -->
+
+<a href="articles_physics/quantum-channels-and-the-reversible-irreversible-dichotomy.html">Quantum Channels and the Reversible/Irreversible Dichotomy</a>
+<!-- the state space and the Hermitian form, whose $2\times2$ reading is the trace pairing; state maps on $\mathbb{B}_{\Psi}$; the reversible case as unitary rotor conjugation; the irreversible case as general completely positive maps; dephasing in $\mathbb{B}_{\Psi}$; the dichotomy and the informational sector.  The Kraus-rank dichotomy is kept apart from the monoid's unit/zero-divisor cut and read as a map-level arrow distinct from the absent temporal arrow. -->
+
+<a href="articles_physics/covariant-qubit-channels.html">Covariant Qubit Channels: The Mixture Family, Unitality and Choi Rank</a>
+<!-- This article closes the structural account. Three of its ingredients are already proved elsewhere in the corpus, and it uses them without re-deriving them. Unitality is the algebraic fixing of the centre, so that a unital map leaves the maximally mixed state where it is. Non-invertibility is the only route across the level sets of the quaternionic norm, so that no reversible motion is a thermal motion. And the semigroup law along the thermal path holds exactly, because its parameter multiplies rather than adds. -->
+
+
+<!-- adaptation of the mathematics *Biquaternion Measurements: POVMs, Effects and the Positive Cone*, with the effect algebra and orthomodular lattice: effects, POVMs, instruments, backaction and decoherence. -->
+
+<a href="articles_physics/povms-and-the-positive-cone-in-biquaternionic-form.html">POVMs and the Positive Cone in Biquaternionic Form</a>
+<!-- the positive cone; effects; POVMs; two worked examples; the positive cone and the meaning of a measurement; what the framework does and does not claim. -->
+
+<a href="articles_physics/the-polar-decomposition-of-a-kraus-operator-effect-backaction-and-the-measurement-boundary.html">The Polar Decomposition of a Kraus Operator: Effect, Backaction and the Measurement Boundary</a>
+<!-- Throughout, the boost factor $\tilde U_{\Psi,\mathrm b}$ is the rotor of the rapidity $\theta_{\mathrm{rap}}$, $\tilde U_{\Psi,\mathrm b}=\cosh\tfrac{\theta_{\mathrm{rap}}}{2}e_t+i\sinh\tfrac{\theta_{\mathrm{rap}}}{2}\vec u_{\mathrm{rap}}$, with $\vec u_{\mathrm{rap}}$ its direction. -->
+
+<a href="articles_physics/decoherence-as-idempotent-projection.html">Decoherence as Idempotent Projection</a>
+<!-- the idempotent and the state; the dephasing channel; from the Bloch sphere into the ball; whether decoherence is a projection; pointer basis and einselection; the relation to the quantum–classical divide; the decoherence-free singlet under collective noise. **And the measurement problem as an element count: two conditions — diagonal in the pointer basis, correct weights — select the mixture, an interior point of the pointer diameter, never an endpoint unless the state is an eigenstate; the algebra carries no index $\pm$, so the rewriting relocates the problem instead of solving it** -->
+
+<a href="articles_physics/effect-algebras-orthomodular-lattices-and-glesons-theorem-in-biquaternionic-form.html">Effect Algebras, Orthomodular Lattices and Gleason's Theorem in Biquaternionic Form</a>
+<!-- the effect algebra of $\mathbb{B}_{\Psi}$; the orthomodular lattice of projections; states and sharp states; Gleason's theorem for $d\ge3$ and the $d=2$ exception; the Peres–Mermin magic-square set on the two-factor $d=4$ algebra; why contextuality begins with two factors. -->
+
+
+### Multi-Qubit Biquaternion Universe Quantum Foundations
+
+<!-- the multi-factor layer: registers and tensor products, entanglement and the Bell basis, entropy inequalities, accessible information and discord, and the information protocols. -->
+
+<!-- adaptation of the mathematics *Biquaternion Registers: Tensor Products, Partial Trace and Entanglement*, with the absorbed multi-qubit lead and the register articles (the two-qubit exercise is in the Generic Model informational section): tensor products, partial trace, Schmidt decomposition, Bell basis, concurrence, and the single-occupancy and mode readings of a fermion field. -->
+
+<a href="articles_physics/the-informational-sector-multi-qubit-composition-entanglement-and-entropy.html">The Informational Sector: Multi-Qubit Composition, Entanglement and Entropy</a>
+<!-- The construction the sector above it presupposes. *The Promotion* builds one carrier's state space out of a bracket; *From the Fluid Equations to the Thermodynamic Equations* builds one carrier's entropy out of a state. Both are statements about one system. This article states what happens when the system is two, and the answer is not a second copy of either: it is a tensor product, a reduction, three obstructions, and an entropy that measures the failure of the product to be a product. -->
+
+<a href="articles_physics/the-bispinor-space-is-the-two-qubit-space.html">The Bispinor Space Is the Two-Qubit Space: Two Subsystems, Two Values, Two Indices</a>
+<!-- the two values $S_+=\mathbb{B}\Pi$, $S_-=\mathbb{B}Q$ against the two indices of the left and right actions; $4=2+2$ as a direct sum with acting algebra $M_2$ and commutant $M_2$, $4=2\times2$ as a tensor product with acting algebra $M_4$ and commutant $\mathbb{C}$; the exchange as the inner flip and $S\otimes S=\operatorname{Sym}^2S\oplus\Lambda^2S$, $4=3+1$; the test $\Lambda^2(S\oplus S)=0$ against $\Lambda^2(S\otimes S)=\mathbb{C}$; $\omega\otimes\omega$ on the singlet and the concurrence $2\det c$. -->
+
+<a href="articles_physics/the-chain-algebra-is-the-multi-qubit-algebra.html">The Chain Algebra Is the Multi-Qubit Algebra</a>
+<!-- the chain $\mathbb{B}^{\otimes N}\cong M_{2^N}(\mathbb{C})$ of complex dimension $4^N$ and real dimension $8^N$; the centre $\mathbb{C}^{\otimes N}\cong\mathbb{C}^{2^{N-1}}$ spanned by the subset products $i_S$ with $i_S^2=(-1)^{|S|}$, its $2^{N-1}$ minimal idempotents and hence $N-1$ central bits; $J_N=i^{\otimes N}$ and the split at $N=2$ into $M_4\oplus M_4$; the one-site parity $p_j=i\vec u_j$ and the string $P=\prod_jp_j$ with $P^2=1$; the correction that $P$ and $J_N$ agree on the sign and are not the same element, differing at $N=2$ by the real unit $\vec u_1\otimes\vec u_2$; the $N-1$ cuts of an ordered chain. -->
+
+<a href="articles_physics/bipartite-entanglement-schmidt-decomposition-and-reduced-states.html">Bipartite Entanglement: Schmidt Decomposition, Reduced States and the Cut Bound</a>
+<!-- the Schmidt decomposition of a unit vector in a finite-dimensional tensor product; Schmidt rank; reduced spectra; the cut bound and entropy inequalities. -->
+
+<a href="articles_physics/the-bell-basis-as-the-idempotent-basis-of-b-tensor-b.html">The Bell Basis as the Idempotent Basis of $\mathbb{B}\otimes\mathbb{B}$</a>
+<!-- the four Bell idempotents as pairwise orthogonal minimal idempotents of $\mathbb{B}\otimes_{\mathbb{C}}\mathbb{B}\cong M_4(\mathbb{C})$ summing to the identity, a basis of a maximal commutative (Bell-diagonal) subalgebra and not a vector-space basis of $M_4(\mathbb{C})$; the explicit forms; the character condition $\epsilon_1\epsilon_2\epsilon_3=+1$; the singlet/triplet split; mutual unbiasedness with the product basis. -->
+
+<a href="articles_physics/entangled-subsystems-in-the-biquaternion-framework.html">Entangled Subsystems in the Biquaternion Framework</a>
+<!-- the two-factor states; the partial trace as the corner sum and its blindness; the singlet; pure-state entropy and concurrence; the biquaternion reading of a subsystem and what the marginal discards; the general Schmidt statement is in the finite-dimensional bipartite article and is cited. -->
+
+<a href="articles_physics/atoms-before-qubits-the-multi-qubit-register.html">Atoms Before Qubits: The Single-Occupancy Constraint of the Multi-Qubit Register</a>
+<!-- the mode space $W=\mathbb{C}^{2n}$ of two modes per site; the four dimensions $\dim\Lambda W=4^n$, the single-occupancy sector $2^n$, $\dim\Lambda^nW=\binom{2n}{n}$ and the mode count $2n$, with the table $16$, $4$, $6$ at $n=2$; the occupation numbers $N_i$ and the projector $\prod_iN_i(2-N_i)$; the isomorphism of the sector to $S^{\otimes n}$ and the fermionic sign; the bilinears generating $M_{2^n}(\mathbb{C})$ on the sector; the precedent of $\operatorname{Sym}^{2s}(S)$ and the Rarita–Schwinger constraints. -->
+
+<a href="articles_physics/the-modes-are-the-factors-of-a-multi-qubit-register.html">The Modes Are the Factors: A Fermion Field as a Multi-Qubit Register</a>
+<!-- one copy of $\mathbb{B}$ per point and the fibre is not $TM$; the site label is a direct-summand label and not a tensor factor; $\dim\Lambda W=4^{N}$ against the single-occupancy sector $2^{N}$; the table at $N=1000$: $2^{2000}$, $2^{1000}$, $\binom{2000}{1000}$; exclusion is the antisymmetry of $\Lambda W$ (each mode $0$ or $1$), and the projector $N_i(2-N_i)$ is the separate constraint that selects the sector; inner-automorphism gluing and holonomy as frame; the type-$\mathrm{III}_{1}$ obstruction and the cutoff. -->
+
+
+<!-- adaptation of the mathematics *Biquaternion Entropy Inequalities: Subadditivity, Monogamy and the Cut Bound*. -->
+
+<a href="articles_physics/entropy-inequalities-subadditivity-monogamy-and-the-cut-bound-in-biquaternionic-form.html">Entropy Inequalities: Subadditivity, Monogamy and the Cut Bound in Biquaternionic Form</a>
+<!-- subadditivity and strong subadditivity; monogamy of concurrence and tangle; replica moments and the area/cut bound for a chain; adaptation of the mathematics *Biquaternion Entropy Inequalities: Subadditivity, Monogamy and the Cut Bound*. -->
+
+
+<!-- adaptation of the mathematics *Biquaternion Accessible Information: The Holevo Bound and Discord*: ensembles, the Holevo quantity, accessible information, mutual information and discord. -->
+
+<a href="articles_physics/the-holevo-bound-and-accessible-information-in-biquaternionic-form.html">The Holevo Bound and Accessible Information in Biquaternionic Form</a>
+<!-- ensembles and measurements in $\mathbb{B}_{\Psi}$; the Holevo quantity; the Holevo bound; worked examples; what is algebraic and what is standard. -->
+
+<a href="articles_physics/quantum-discord-and-correlations-beyond-entanglement-in-biquaternionic-form.html">Quantum Discord and Correlations Beyond Entanglement in Biquaternionic Form</a>
+<!-- bipartite states and their mutual information; classical mutual information and discord; worked examples; discord without entanglement. -->
+
+
+<!-- adaptation of the mathematics *Biquaternion Information Protocols: No-Cloning, Teleportation and Error Correction*: no-cloning and no-deleting, teleportation, no-signalling, superdense coding, gates and circuits, and error correction. -->
+
+<a href="articles_physics/no-cloning-and-the-algebraic-obstruction-in-biquaternionic-form.html">No-Cloning and the Algebraic Obstruction in Biquaternionic Form</a>
+<!-- the cloning requirement; the algebraic obstruction; the obstruction is linearity; approximate cloning; no-cloning and no-signalling; related no-go theorems. -->
+
+<a href="articles_physics/no-cloning-no-deleting-and-quantum-teleportation.html">No-Cloning, No-Deleting and Quantum Teleportation in Finite Dimensions</a>
+<!-- linear no-cloning and no-deleting maps; linearity obstructions; teleportation with a maximally entangled vector and an orthonormal operator basis; finite-dimensional algebraic proofs. -->
+
+<a href="articles_physics/no-signalling-and-the-no-communication-theorem-in-biquaternionic-form.html">No-Signalling and the No-Communication Theorem in Biquaternionic Form</a>
+<!-- the operational no-signalling condition; marginal invariance of the partial trace under local operations; the contrast with no-cloning, which is the linearity/inner-product obstruction; the relation to no-deleting and to the channel article. -->
+
+<a href="articles_physics/superdense-coding-in-biquaternionic-form.html">Superdense Coding in Biquaternionic Form</a>
+<!-- the resource; encoding by local conjugation; decoding; why entanglement helps; explicit verification; the duality with teleportation. -->
+
+<a href="articles_physics/quantum-gates-and-circuits-in-biquaternionic-form.html">Quantum Gates and Circuits in Biquaternionic Form</a>
+<!-- the gate group; the standard single-qubit gate set; composition of gates as algebraic product; multi-qubit gates and the tensor arena; preparing a Bell state; gates and the irreversible channels. -->
+
+<a href="articles_physics/quantum-error-correction-and-the-stabilizer-formalism-in-biquaternionic-form.html">Quantum Error Correction and the Stabilizer Formalism in Biquaternionic Form</a>
+<!-- the Pauli group and stabilizers; the Knill–Laflamme condition; the three-qubit bit-flip code; the five-qubit perfect code; what the framework adds and what it does not. -->
+
+
+### Thermality and Information Thermodynamics
+
+<!-- finite-dimensional Gibbs and KMS states, the modular Hamiltonian, temperature as a period, and the information-thermodynamic ledger: erasure, work and the demon. -->
+
+<!-- adaptation of the mathematics *Biquaternion Gibbs States and the Modular Hamiltonian*. -->
+
+<a href="articles_physics/gibbs-states-and-the-modular-hamiltonian-in-biquaternionic-form.html">Gibbs States and the Modular Hamiltonian in Biquaternionic Form</a>
+<!-- finite-dimensional Gibbs states and free energy; the finite-dimensional KMS boundary relation; the modular Hamiltonian $K=-\log\tilde\rho$; Umegaki relative entropy; adaptation of the mathematics *Biquaternion Gibbs States and the Modular Hamiltonian*. -->
+
+
+<!-- adaptation of the mathematics *Biquaternion Thermality: KMS States and the Modular Flow*. -->
+
+<a href="articles_physics/thermality-kms-states-and-the-modular-flow-in-biquaternionic-form.html">Thermality: KMS States and the Modular Flow in Biquaternionic Form</a>
+<!-- the KMS analytic-continuation condition; uniqueness of the Gibbs KMS state; modular flow and modular conjugation; the Tomita operator; adaptation of the mathematics *Biquaternion Thermality: KMS States and the Modular Flow*. -->
+
+
+<!-- adaptation of the mathematics *Biquaternion Temperature as a Period and Thermal Time*. -->
+
+<a href="articles_physics/temperature-as-a-period-and-thermal-time-in-biquaternionic-form.html">Temperature as a Period and Thermal Time in Biquaternionic Form</a>
+<!-- inverse temperature as the circumference of the thermal circle; periodicity and reflection of analytically continued correlation functions; Matsubara frequencies; the modular flow normalised to the thermal parameter; adaptation of the mathematics *Biquaternion Temperature as a Period and Thermal Time*. -->
+
+
+<!-- adaptation of the mathematics *Biquaternion Information Thermodynamics: Erasure, Work and the Demon*, with the absorbed Landauer and Maxwell-demon articles. -->
+
+<a href="articles_physics/landauers-principle-and-the-material-informational-exchange-in-biquaternionic-form.html">Landauer's Principle and the Material–Informational Exchange in Biquaternionic Form</a>
+<!-- Landauer's principle; the two ledgers; erasure in biquaternionic form; the material cost and the exchange rate; reversible and irreversible operations. -->
+
+<a href="articles_physics/maxwells-demon-and-the-informational-sector-in-biquaternionic-form.html">Maxwell's Demon and the Informational Sector in Biquaternionic Form</a>
+<!-- the demon's cycle in two sectors; measurement, correlation and the idempotent projection; extractable work; erasure and the closing of the cycle; where the demon fails. -->
+<a href="articles_physics/information-thermodynamics-erasure-work-and-the-demon-in-biquaternionic-form.html">Information Thermodynamics: Erasure, Work and the Demon in Biquaternionic Form</a>
+<!-- finite-dimensional Hamiltonians and Gibbs/free energy; erasure and Landauer's $\beta^{-1}\ln 2$; work; the Szilard/demon ledger; adapted from the mathematics *Biquaternion Information Thermodynamics: Erasure, Work and the Demon*. -->
+
+
+### Entropy Rates, Large Deviations and Codes
+
+<!-- the three adapted asymptotic lifts: entropy rates and tensor powers, large deviations and the rate function, and codes, rate and capacity. -->
+
+<!-- adaptation of the mathematics *Biquaternion Entropy Rates and Tensor Powers*. -->
+
+<a href="articles_physics/entropy-rates-and-tensor-powers-in-biquaternionic-form.html">Entropy Rates and Tensor Powers in Biquaternionic Form</a>
+<!-- tensor powers of the algebra and module; consistent translation-invariant state families; subadditivity across a cut and the Fekete entropy-rate limit; the Shannon–McMillan–Breiman diagonal specialization; adaptation of the mathematics *Biquaternion Entropy Rates and Tensor Powers*. -->
+
+
+<!-- adaptation of the mathematics *Biquaternion Large Deviations and the Rate Function*. -->
+
+<a href="articles_physics/large-deviations-and-the-rate-function-in-biquaternionic-form.html">Large Deviations and the Rate Function in Biquaternionic Form</a>
+<!-- biquaternion-valued random variables; log-moment generating functions and the Legendre–Fenchel rate function; Cramér and Gärtner–Ellis; Sanov on a diagonal Peirce alphabet; the noncommuting caveat; adaptation of the mathematics *Biquaternion Large Deviations and the Rate Function*. -->
+
+
+<!-- adaptation of the mathematics *Biquaternion Codes: Rate, Capacity and the Asymptotic Picture*. -->
+
+<a href="articles_physics/codes-rate-capacity-and-the-asymptotic-picture-in-biquaternionic-form.html">Codes: Rate, Capacity and the Asymptotic Picture in Biquaternionic Form</a>
+<!-- binary Peirce block codes; Hamming, Singleton and Gilbert–Varshamov bounds; asymptotic rate; the binary symmetric channel capacity; state-valued channels and the Holevo capacity bound; adaptation of the mathematics *Biquaternion Codes: Rate, Capacity and the Asymptotic Picture*. -->
+
+
+### Contextuality, Bell Inequalities and the Quantum–Classical Divide
+
+<!-- the no-go and interpretive frontier: contextuality and Kochen–Specker, mutually unbiased bases, Bell inequalities and operator correlation bounds, and the quantum–classical divide. -->
+
+<!-- the foundational no-go and Bell articles not in the Information Theory series: contextuality and the Kochen–Specker theorem, mutually unbiased bases, Bell inequalities and operator correlation bounds. -->
+
+<a href="articles_physics/contextuality-and-the-kochen-specker-theorem-in-biquaternionic-form.html">Contextuality and the Kochen–Specker Theorem in Biquaternionic Form</a>
+<!-- contexts and value assignments; the Kochen–Specker theorem; the Mermin–Peres magic square in biquaternion form; value assignments as characters; state-dependent and state-independent contextuality. -->
+
+<a href="articles_physics/mutually-unbiased-bases-and-the-biquaternion-algebra.html">Mutually Unbiased Bases and the Biquaternion Algebra</a>
+<!-- idempotent bases of the algebra; mutual unbiasedness of the coordinate bases; reconstruction from mutually unbiased measurements; the two-qubit case. -->
+
+<a href="articles_physics/mutually-unbiased-bases-and-the-kochen-specker-obstruction.html">Mutually Unbiased Bases and the Kochen–Specker Obstruction</a>
+<!-- mutually unbiased bases in dimension d; the d+1 bound and prime-power construction; sharp states on the projection lattice; Gleason's theorem; the Kochen–Specker obstruction. -->
+
+<a href="articles_physics/the-bell-inequality-for-continuous-variables-in-biquaternionic-form.html">The Bell Inequality for Continuous Variables in Biquaternionic Form</a>
+<!-- two inequalities, not one; the continuous-variable arena; the correlation function and the sign check; the violation and the value of its maximum; what the framework supplies and what it does not. -->
+
+<a href="articles_physics/operator-correlation-bounds-and-the-bell-inequality.html">Operator Correlation Bounds and the Bell Inequality</a>
+<!-- CHSH operator correlation bound 2 sqrt 2; bounded dichotomic observables; commutative versus noncommutative bounds; Bell inequality and Tsirelson bound. -->
+
+
+<!-- the operational criterion in the framework’s language: the four subsets, what the framework adds and what remains open. -->
+
+<a href="articles_physics/the-quantum-classical-divide-in-the-biquaternion-framework.html">The Quantum–Classical Divide in the Biquaternion Framework</a>
+<!-- the operational criterion and its five consequences (wave phenomena and metrology among them); the criterion in the biquaternion language; the four subsets mapped to the framework; fundamental versus derived; what the framework adds and what remains open. -->
+
 ## Biquaternion Universe Relativity
 
 ### The Biquaternion Universe and Its Objects
@@ -485,224 +703,6 @@
 
 <a href="articles_physics/the-null-cone-read-twice-the-speed-limit-and-the-third-law.html">The Null Cone Read Twice: The Speed Limit and the Third Law</a>
 <!-- The material sector has a cone and a limit. Its null cone is the set on which the interval vanishes, the speed of light is the rate at which that set is approached, and the rapidity is the coordinate in which the approach is uniform. The informational sector has a cone too — the boundary of the ball, the locus of pure states. The question this article answers is what, if anything, plays there the part that the speed of light plays in the material sector. -->
-## Biquaternion Universe Quantum Foundations
-
-<!-- **The informational foundations of the quantum theory.** The category states the quantum
-     formalism on the arena *Biquaternion Universe Relativity* defines. It is the physics adaptation of
-     the mathematics Part VI biquaternion Information Theory series: its seven core articles, its four
-     thermal articles and its three asymptotic lifts (entropy rates, large deviations, codes), together
-     with the additional foundational articles on contextuality, Bell inequalities and the quantum–classical
-     divide. Six further lifts of the series (asymptotic tensor rank, spectral points, description length,
-     method of types, Shearer's inequality, bit accounting) are mathematics-only and are not adapted here.
-     **Scope limit:** the biquaternion series covers $d=2$ and $d=2^n$ registers; the general-dimension
-     theorems (Schmidt, MUB/KS, no-cloning, Bell bounds) and the qutrit boundary sit outside that algebra. It also absorbs the
-     foundations formerly carried by the Generic Model informational sector: the multi-qubit composition
-     lead, the register and field-register articles, and Landauer and Maxwell's demon; the two-qubit
-     exercise sits in the Generic Model informational section. The Generic Model keeps its own informational sector, whose articles state what the action,
-     the Lagrangian, the promotion, the field equation, the fluid equations and the thermodynamic
-     closure add to this layer. It is interpretation-neutral and model-neutral: no action is written here, no carrier is
-     chosen and no field is promoted. *Biquaternion Universe Generic Model* assumes this layer
-     throughout and restates none of it; the promotion of a bracket to a commutator, the Fock space,
-     the action, the Lagrangian, the fluid equations and the thermal state belong to that category and
-     stay there. The single-system state space, the Born weight and the Lorentz action on the ball stay
-     in *Biquaternion Universe Relativity*. **The proof-level primaries are in mathematics:** Part VI
-     biquaternion Information Theory for the finite-dimensional quantum-information core and Part III
-     `## Information Theory` for the classical/asymptotic/thermodynamic background; the articles here
-     adapt and interpret them. **No mathematics article depends on this category.** -->
-
-
-### The Operational Core: States, Channels and Measurements
-
-<!-- the single-system and map-level core: the operational lead, states and relative entropy, channels, and measurements with effects, decoherence and Gleason. -->
-
-<!-- the layer named once: the state space, observables, the structural form of the Born weight, evolution, measurement and composition, each read off the algebra; the frontier table axiom → algebra object → theorem / correspondence / postulate; the frontier with Relativity and with the Generic Model. -->
-
-<a href="articles_physics/quantum-foundations-in-the-biquaternion-framework-the-operational-core-and-the-frontier.html">Quantum Foundations in the Biquaternion Framework: The Operational Core and the Frontier</a>
-<!-- the layer between the arena and the model: the state space, observables, the structural form of the Born weight, evolution by the $*$-unitary congruence, measurement and composition, each read off the algebra; the frontier table axiom → algebra object → theorem / correspondence / postulate; the frontier with Relativity and with the Generic Model; the detailed one-system derivation is in Relativity and is cited, not repeated. -->
-
-
-<!-- adaptation of the mathematics *Biquaternion Information Theory: States, Entropy and Relative Entropy*: states in $\mathbb{B}_\Psi$ normalised by $2\,\mathrm{Sc}(\tilde\rho)=1$, purity and the biquaternion norm, von Neumann entropy, Umegaki relative entropy and data processing. -->
-
-<a href="articles_physics/von-neumann-entropy-and-the-biquaternion-norm.html">Von Neumann Entropy and the Biquaternion Norm</a>
-<!-- the state, its purity and the biquaternion norm; the spectral decomposition and the entropy; consequences of the biquaternion-norm dependence; the relation to the standard formula. -->
-
-<a href="articles_physics/quantum-relative-entropy-and-data-processing-in-the-biquaternion-framework.html">Quantum Relative Entropy and Data Processing in the Biquaternion Framework</a>
-<!-- the Umegaki relative entropy on $\mathbb{B}_{\Psi}$ and its tensor powers; nonnegativity; monotonicity under CPTP maps; conditional entropy and mutual information; the diagonal Shannon specialization; the mutual information as the upper term of the discord. -->
-
-
-<!-- adaptation of the mathematics *Biquaternion Channels: Kraus Operators, Choi Rank and the Reversible–Irreversible Dichotomy*: completely positive trace-preserving maps, Kraus and Choi data, Stinespring dilation, unitality and the dichotomy. -->
-
-<a href="articles_physics/quantum-channels-and-the-reversible-irreversible-dichotomy.html">Quantum Channels and the Reversible/Irreversible Dichotomy</a>
-<!-- the state space and the Hermitian form, whose $2\times2$ reading is the trace pairing; state maps on $\mathbb{B}_{\Psi}$; the reversible case as unitary rotor conjugation; the irreversible case as general completely positive maps; dephasing in $\mathbb{B}_{\Psi}$; the dichotomy and the informational sector.  The Kraus-rank dichotomy is kept apart from the monoid's unit/zero-divisor cut and read as a map-level arrow distinct from the absent temporal arrow. -->
-
-<a href="articles_physics/covariant-qubit-channels.html">Covariant Qubit Channels: The Mixture Family, Unitality and Choi Rank</a>
-<!-- This article closes the structural account. Three of its ingredients are already proved elsewhere in the corpus, and it uses them without re-deriving them. Unitality is the algebraic fixing of the centre, so that a unital map leaves the maximally mixed state where it is. Non-invertibility is the only route across the level sets of the quaternionic norm, so that no reversible motion is a thermal motion. And the semigroup law along the thermal path holds exactly, because its parameter multiplies rather than adds. -->
-
-
-<!-- adaptation of the mathematics *Biquaternion Measurements: POVMs, Effects and the Positive Cone*, with the effect algebra and orthomodular lattice: effects, POVMs, instruments, backaction and decoherence. -->
-
-<a href="articles_physics/povms-and-the-positive-cone-in-biquaternionic-form.html">POVMs and the Positive Cone in Biquaternionic Form</a>
-<!-- the positive cone; effects; POVMs; two worked examples; the positive cone and the meaning of a measurement; what the framework does and does not claim. -->
-
-<a href="articles_physics/the-polar-decomposition-of-a-kraus-operator-effect-backaction-and-the-measurement-boundary.html">The Polar Decomposition of a Kraus Operator: Effect, Backaction and the Measurement Boundary</a>
-<!-- Throughout, the boost factor $\tilde U_{\Psi,\mathrm b}$ is the rotor of the rapidity $\theta_{\mathrm{rap}}$, $\tilde U_{\Psi,\mathrm b}=\cosh\tfrac{\theta_{\mathrm{rap}}}{2}e_t+i\sinh\tfrac{\theta_{\mathrm{rap}}}{2}\vec u_{\mathrm{rap}}$, with $\vec u_{\mathrm{rap}}$ its direction. -->
-
-<a href="articles_physics/decoherence-as-idempotent-projection.html">Decoherence as Idempotent Projection</a>
-<!-- the idempotent and the state; the dephasing channel; from the Bloch sphere into the ball; whether decoherence is a projection; pointer basis and einselection; the relation to the quantum–classical divide; the decoherence-free singlet under collective noise. **And the measurement problem as an element count: two conditions — diagonal in the pointer basis, correct weights — select the mixture, an interior point of the pointer diameter, never an endpoint unless the state is an eigenstate; the algebra carries no index $\pm$, so the rewriting relocates the problem instead of solving it** -->
-
-<a href="articles_physics/effect-algebras-orthomodular-lattices-and-glesons-theorem-in-biquaternionic-form.html">Effect Algebras, Orthomodular Lattices and Gleason's Theorem in Biquaternionic Form</a>
-<!-- the effect algebra of $\mathbb{B}_{\Psi}$; the orthomodular lattice of projections; states and sharp states; Gleason's theorem for $d\ge3$ and the $d=2$ exception; the Peres–Mermin magic-square set on the two-factor $d=4$ algebra; why contextuality begins with two factors. -->
-
-
-### Multi-Qubit Biquaternion Universe Quantum Foundations
-
-<!-- the multi-factor layer: registers and tensor products, entanglement and the Bell basis, entropy inequalities, accessible information and discord, and the information protocols. -->
-
-<!-- adaptation of the mathematics *Biquaternion Registers: Tensor Products, Partial Trace and Entanglement*, with the absorbed multi-qubit lead and the register articles (the two-qubit exercise is in the Generic Model informational section): tensor products, partial trace, Schmidt decomposition, Bell basis, concurrence, and the single-occupancy and mode readings of a fermion field. -->
-
-<a href="articles_physics/the-informational-sector-multi-qubit-composition-entanglement-and-entropy.html">The Informational Sector: Multi-Qubit Composition, Entanglement and Entropy</a>
-<!-- The construction the sector above it presupposes. *The Promotion* builds one carrier's state space out of a bracket; *From the Fluid Equations to the Thermodynamic Equations* builds one carrier's entropy out of a state. Both are statements about one system. This article states what happens when the system is two, and the answer is not a second copy of either: it is a tensor product, a reduction, three obstructions, and an entropy that measures the failure of the product to be a product. -->
-
-<a href="articles_physics/the-bispinor-space-is-the-two-qubit-space.html">The Bispinor Space Is the Two-Qubit Space: Two Subsystems, Two Values, Two Indices</a>
-<!-- the two values $S_+=\mathbb{B}\Pi$, $S_-=\mathbb{B}Q$ against the two indices of the left and right actions; $4=2+2$ as a direct sum with acting algebra $M_2$ and commutant $M_2$, $4=2\times2$ as a tensor product with acting algebra $M_4$ and commutant $\mathbb{C}$; the exchange as the inner flip and $S\otimes S=\operatorname{Sym}^2S\oplus\Lambda^2S$, $4=3+1$; the test $\Lambda^2(S\oplus S)=0$ against $\Lambda^2(S\otimes S)=\mathbb{C}$; $\omega\otimes\omega$ on the singlet and the concurrence $2\det c$. -->
-
-<a href="articles_physics/the-chain-algebra-is-the-multi-qubit-algebra.html">The Chain Algebra Is the Multi-Qubit Algebra</a>
-<!-- the chain $\mathbb{B}^{\otimes N}\cong M_{2^N}(\mathbb{C})$ of complex dimension $4^N$ and real dimension $8^N$; the centre $\mathbb{C}^{\otimes N}\cong\mathbb{C}^{2^{N-1}}$ spanned by the subset products $i_S$ with $i_S^2=(-1)^{|S|}$, its $2^{N-1}$ minimal idempotents and hence $N-1$ central bits; $J_N=i^{\otimes N}$ and the split at $N=2$ into $M_4\oplus M_4$; the one-site parity $p_j=i\vec u_j$ and the string $P=\prod_jp_j$ with $P^2=1$; the correction that $P$ and $J_N$ agree on the sign and are not the same element, differing at $N=2$ by the real unit $\vec u_1\otimes\vec u_2$; the $N-1$ cuts of an ordered chain. -->
-
-<a href="articles_physics/bipartite-entanglement-schmidt-decomposition-and-reduced-states.html">Bipartite Entanglement: Schmidt Decomposition, Reduced States and the Cut Bound</a>
-<!-- the Schmidt decomposition of a unit vector in a finite-dimensional tensor product; Schmidt rank; reduced spectra; the cut bound and entropy inequalities. -->
-
-<a href="articles_physics/the-bell-basis-as-the-idempotent-basis-of-b-tensor-b.html">The Bell Basis as the Idempotent Basis of $\mathbb{B}\otimes\mathbb{B}$</a>
-<!-- the four Bell idempotents as pairwise orthogonal minimal idempotents of $\mathbb{B}\otimes_{\mathbb{C}}\mathbb{B}\cong M_4(\mathbb{C})$ summing to the identity, a basis of a maximal commutative (Bell-diagonal) subalgebra and not a vector-space basis of $M_4(\mathbb{C})$; the explicit forms; the character condition $\epsilon_1\epsilon_2\epsilon_3=+1$; the singlet/triplet split; mutual unbiasedness with the product basis. -->
-
-<a href="articles_physics/entangled-subsystems-in-the-biquaternion-framework.html">Entangled Subsystems in the Biquaternion Framework</a>
-<!-- the two-factor states; the partial trace as the corner sum and its blindness; the singlet; pure-state entropy and concurrence; the biquaternion reading of a subsystem and what the marginal discards; the general Schmidt statement is in the finite-dimensional bipartite article and is cited. -->
-
-<a href="articles_physics/atoms-before-qubits-the-multi-qubit-register.html">Atoms Before Qubits: The Single-Occupancy Constraint of the Multi-Qubit Register</a>
-<!-- the mode space $W=\mathbb{C}^{2n}$ of two modes per site; the four dimensions $\dim\Lambda W=4^n$, the single-occupancy sector $2^n$, $\dim\Lambda^nW=\binom{2n}{n}$ and the mode count $2n$, with the table $16$, $4$, $6$ at $n=2$; the occupation numbers $N_i$ and the projector $\prod_iN_i(2-N_i)$; the isomorphism of the sector to $S^{\otimes n}$ and the fermionic sign; the bilinears generating $M_{2^n}(\mathbb{C})$ on the sector; the precedent of $\operatorname{Sym}^{2s}(S)$ and the Rarita–Schwinger constraints. -->
-
-<a href="articles_physics/the-modes-are-the-factors-of-a-multi-qubit-register.html">The Modes Are the Factors: A Fermion Field as a Multi-Qubit Register</a>
-<!-- one copy of $\mathbb{B}$ per point and the fibre is not $TM$; the site label is a direct-summand label and not a tensor factor; $\dim\Lambda W=4^{N}$ against the single-occupancy sector $2^{N}$; the table at $N=1000$: $2^{2000}$, $2^{1000}$, $\binom{2000}{1000}$; exclusion is the antisymmetry of $\Lambda W$ (each mode $0$ or $1$), and the projector $N_i(2-N_i)$ is the separate constraint that selects the sector; inner-automorphism gluing and holonomy as frame; the type-$\mathrm{III}_{1}$ obstruction and the cutoff. -->
-
-
-<!-- adaptation of the mathematics *Biquaternion Entropy Inequalities: Subadditivity, Monogamy and the Cut Bound*. -->
-
-<a href="articles_physics/entropy-inequalities-subadditivity-monogamy-and-the-cut-bound-in-biquaternionic-form.html">Entropy Inequalities: Subadditivity, Monogamy and the Cut Bound in Biquaternionic Form</a>
-<!-- subadditivity and strong subadditivity; monogamy of concurrence and tangle; replica moments and the area/cut bound for a chain; adaptation of the mathematics *Biquaternion Entropy Inequalities: Subadditivity, Monogamy and the Cut Bound*. -->
-
-
-<!-- adaptation of the mathematics *Biquaternion Accessible Information: The Holevo Bound and Discord*: ensembles, the Holevo quantity, accessible information, mutual information and discord. -->
-
-<a href="articles_physics/the-holevo-bound-and-accessible-information-in-biquaternionic-form.html">The Holevo Bound and Accessible Information in Biquaternionic Form</a>
-<!-- ensembles and measurements in $\mathbb{B}_{\Psi}$; the Holevo quantity; the Holevo bound; worked examples; what is algebraic and what is standard. -->
-
-<a href="articles_physics/quantum-discord-and-correlations-beyond-entanglement-in-biquaternionic-form.html">Quantum Discord and Correlations Beyond Entanglement in Biquaternionic Form</a>
-<!-- bipartite states and their mutual information; classical mutual information and discord; worked examples; discord without entanglement. -->
-
-
-<!-- adaptation of the mathematics *Biquaternion Information Protocols: No-Cloning, Teleportation and Error Correction*: no-cloning and no-deleting, teleportation, no-signalling, superdense coding, gates and circuits, and error correction. -->
-
-<a href="articles_physics/no-cloning-and-the-algebraic-obstruction-in-biquaternionic-form.html">No-Cloning and the Algebraic Obstruction in Biquaternionic Form</a>
-<!-- the cloning requirement; the algebraic obstruction; the obstruction is linearity; approximate cloning; no-cloning and no-signalling; related no-go theorems. -->
-
-<a href="articles_physics/no-cloning-no-deleting-and-quantum-teleportation.html">No-Cloning, No-Deleting and Quantum Teleportation in Finite Dimensions</a>
-<!-- linear no-cloning and no-deleting maps; linearity obstructions; teleportation with a maximally entangled vector and an orthonormal operator basis; finite-dimensional algebraic proofs. -->
-
-<a href="articles_physics/no-signalling-and-the-no-communication-theorem-in-biquaternionic-form.html">No-Signalling and the No-Communication Theorem in Biquaternionic Form</a>
-<!-- the operational no-signalling condition; marginal invariance of the partial trace under local operations; the contrast with no-cloning, which is the linearity/inner-product obstruction; the relation to no-deleting and to the channel article. -->
-
-<a href="articles_physics/superdense-coding-in-biquaternionic-form.html">Superdense Coding in Biquaternionic Form</a>
-<!-- the resource; encoding by local conjugation; decoding; why entanglement helps; explicit verification; the duality with teleportation. -->
-
-<a href="articles_physics/quantum-gates-and-circuits-in-biquaternionic-form.html">Quantum Gates and Circuits in Biquaternionic Form</a>
-<!-- the gate group; the standard single-qubit gate set; composition of gates as algebraic product; multi-qubit gates and the tensor arena; preparing a Bell state; gates and the irreversible channels. -->
-
-<a href="articles_physics/quantum-error-correction-and-the-stabilizer-formalism-in-biquaternionic-form.html">Quantum Error Correction and the Stabilizer Formalism in Biquaternionic Form</a>
-<!-- the Pauli group and stabilizers; the Knill–Laflamme condition; the three-qubit bit-flip code; the five-qubit perfect code; what the framework adds and what it does not. -->
-
-
-### Thermality and Information Thermodynamics
-
-<!-- finite-dimensional Gibbs and KMS states, the modular Hamiltonian, temperature as a period, and the information-thermodynamic ledger: erasure, work and the demon. -->
-
-<!-- adaptation of the mathematics *Biquaternion Gibbs States and the Modular Hamiltonian*. -->
-
-<a href="articles_physics/gibbs-states-and-the-modular-hamiltonian-in-biquaternionic-form.html">Gibbs States and the Modular Hamiltonian in Biquaternionic Form</a>
-<!-- finite-dimensional Gibbs states and free energy; the finite-dimensional KMS boundary relation; the modular Hamiltonian $K=-\log\tilde\rho$; Umegaki relative entropy; adaptation of the mathematics *Biquaternion Gibbs States and the Modular Hamiltonian*. -->
-
-
-<!-- adaptation of the mathematics *Biquaternion Thermality: KMS States and the Modular Flow*. -->
-
-<a href="articles_physics/thermality-kms-states-and-the-modular-flow-in-biquaternionic-form.html">Thermality: KMS States and the Modular Flow in Biquaternionic Form</a>
-<!-- the KMS analytic-continuation condition; uniqueness of the Gibbs KMS state; modular flow and modular conjugation; the Tomita operator; adaptation of the mathematics *Biquaternion Thermality: KMS States and the Modular Flow*. -->
-
-
-<!-- adaptation of the mathematics *Biquaternion Temperature as a Period and Thermal Time*. -->
-
-<a href="articles_physics/temperature-as-a-period-and-thermal-time-in-biquaternionic-form.html">Temperature as a Period and Thermal Time in Biquaternionic Form</a>
-<!-- inverse temperature as the circumference of the thermal circle; periodicity and reflection of analytically continued correlation functions; Matsubara frequencies; the modular flow normalised to the thermal parameter; adaptation of the mathematics *Biquaternion Temperature as a Period and Thermal Time*. -->
-
-
-<!-- adaptation of the mathematics *Biquaternion Information Thermodynamics: Erasure, Work and the Demon*, with the absorbed Landauer and Maxwell-demon articles. -->
-
-<a href="articles_physics/landauers-principle-and-the-material-informational-exchange-in-biquaternionic-form.html">Landauer's Principle and the Material–Informational Exchange in Biquaternionic Form</a>
-<!-- Landauer's principle; the two ledgers; erasure in biquaternionic form; the material cost and the exchange rate; reversible and irreversible operations. -->
-
-<a href="articles_physics/maxwells-demon-and-the-informational-sector-in-biquaternionic-form.html">Maxwell's Demon and the Informational Sector in Biquaternionic Form</a>
-<!-- the demon's cycle in two sectors; measurement, correlation and the idempotent projection; extractable work; erasure and the closing of the cycle; where the demon fails. -->
-<a href="articles_physics/information-thermodynamics-erasure-work-and-the-demon-in-biquaternionic-form.html">Information Thermodynamics: Erasure, Work and the Demon in Biquaternionic Form</a>
-<!-- finite-dimensional Hamiltonians and Gibbs/free energy; erasure and Landauer's $\beta^{-1}\ln 2$; work; the Szilard/demon ledger; adapted from the mathematics *Biquaternion Information Thermodynamics: Erasure, Work and the Demon*. -->
-
-
-### Entropy Rates, Large Deviations and Codes
-
-<!-- the three adapted asymptotic lifts: entropy rates and tensor powers, large deviations and the rate function, and codes, rate and capacity. -->
-
-<!-- adaptation of the mathematics *Biquaternion Entropy Rates and Tensor Powers*. -->
-
-<a href="articles_physics/entropy-rates-and-tensor-powers-in-biquaternionic-form.html">Entropy Rates and Tensor Powers in Biquaternionic Form</a>
-<!-- tensor powers of the algebra and module; consistent translation-invariant state families; subadditivity across a cut and the Fekete entropy-rate limit; the Shannon–McMillan–Breiman diagonal specialization; adaptation of the mathematics *Biquaternion Entropy Rates and Tensor Powers*. -->
-
-
-<!-- adaptation of the mathematics *Biquaternion Large Deviations and the Rate Function*. -->
-
-<a href="articles_physics/large-deviations-and-the-rate-function-in-biquaternionic-form.html">Large Deviations and the Rate Function in Biquaternionic Form</a>
-<!-- biquaternion-valued random variables; log-moment generating functions and the Legendre–Fenchel rate function; Cramér and Gärtner–Ellis; Sanov on a diagonal Peirce alphabet; the noncommuting caveat; adaptation of the mathematics *Biquaternion Large Deviations and the Rate Function*. -->
-
-
-<!-- adaptation of the mathematics *Biquaternion Codes: Rate, Capacity and the Asymptotic Picture*. -->
-
-<a href="articles_physics/codes-rate-capacity-and-the-asymptotic-picture-in-biquaternionic-form.html">Codes: Rate, Capacity and the Asymptotic Picture in Biquaternionic Form</a>
-<!-- binary Peirce block codes; Hamming, Singleton and Gilbert–Varshamov bounds; asymptotic rate; the binary symmetric channel capacity; state-valued channels and the Holevo capacity bound; adaptation of the mathematics *Biquaternion Codes: Rate, Capacity and the Asymptotic Picture*. -->
-
-
-### Contextuality, Bell Inequalities and the Quantum–Classical Divide
-
-<!-- the no-go and interpretive frontier: contextuality and Kochen–Specker, mutually unbiased bases, Bell inequalities and operator correlation bounds, and the quantum–classical divide. -->
-
-<!-- the foundational no-go and Bell articles not in the Information Theory series: contextuality and the Kochen–Specker theorem, mutually unbiased bases, Bell inequalities and operator correlation bounds. -->
-
-<a href="articles_physics/contextuality-and-the-kochen-specker-theorem-in-biquaternionic-form.html">Contextuality and the Kochen–Specker Theorem in Biquaternionic Form</a>
-<!-- contexts and value assignments; the Kochen–Specker theorem; the Mermin–Peres magic square in biquaternion form; value assignments as characters; state-dependent and state-independent contextuality. -->
-
-<a href="articles_physics/mutually-unbiased-bases-and-the-biquaternion-algebra.html">Mutually Unbiased Bases and the Biquaternion Algebra</a>
-<!-- idempotent bases of the algebra; mutual unbiasedness of the coordinate bases; reconstruction from mutually unbiased measurements; the two-qubit case. -->
-
-<a href="articles_physics/mutually-unbiased-bases-and-the-kochen-specker-obstruction.html">Mutually Unbiased Bases and the Kochen–Specker Obstruction</a>
-<!-- mutually unbiased bases in dimension d; the d+1 bound and prime-power construction; sharp states on the projection lattice; Gleason's theorem; the Kochen–Specker obstruction. -->
-
-<a href="articles_physics/the-bell-inequality-for-continuous-variables-in-biquaternionic-form.html">The Bell Inequality for Continuous Variables in Biquaternionic Form</a>
-<!-- two inequalities, not one; the continuous-variable arena; the correlation function and the sign check; the violation and the value of its maximum; what the framework supplies and what it does not. -->
-
-<a href="articles_physics/operator-correlation-bounds-and-the-bell-inequality.html">Operator Correlation Bounds and the Bell Inequality</a>
-<!-- CHSH operator correlation bound 2 sqrt 2; bounded dichotomic observables; commutative versus noncommutative bounds; Bell inequality and Tsirelson bound. -->
-
-
-<!-- the operational criterion in the framework’s language: the four subsets, what the framework adds and what remains open. -->
-
-<a href="articles_physics/the-quantum-classical-divide-in-the-biquaternion-framework.html">The Quantum–Classical Divide in the Biquaternion Framework</a>
-<!-- the operational criterion and its five consequences (wave phenomena and metrology among them); the criterion in the biquaternion language; the four subsets mapped to the framework; fundamental versus derived; what the framework adds and what remains open. -->
-
 ## Biquaternion Universe Generic Model
 
 <!-- **The layer that holds at every scale, at no group and at no sector.** The category answers one question — what

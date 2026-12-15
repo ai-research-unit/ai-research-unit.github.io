@@ -6,9 +6,9 @@
 
 ### [Biquaternion Universe](site_map/physics-biquaternion-universe.html)
 
-### [Biquaternion Universe Relativity](site_map/physics-biquaternion-universe-relativity.html)
-
 ### [Biquaternion Universe Quantum Foundations](site_map/physics-biquaternion-universe-quantum-foundations.html)
+
+### [Biquaternion Universe Relativity](site_map/physics-biquaternion-universe-relativity.html)
 
 ### [Biquaternion Universe Generic Model](site_map/physics-biquaternion-universe-generic-model.html)
 
@@ -49,9 +49,9 @@
 
 ### [Biquaternion Universe](site_map/physics_simplified-biquaternion-universe.html)
 
-### [Biquaternion Universe Relativity](site_map/physics_simplified-biquaternion-universe-relativity.html)
-
 ### [Biquaternion Universe Quantum Foundations](site_map/physics_simplified-biquaternion-universe-quantum-foundations.html)
+
+### [Biquaternion Universe Relativity](site_map/physics_simplified-biquaternion-universe-relativity.html)
 
 ### [Biquaternion Universe Generic Model](site_map/physics_simplified-biquaternion-universe-generic-model.html)
 

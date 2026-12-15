@@ -1,6 +1,6 @@
-# __The Relativity–Quantum Tension and the Biquaternion Framework (simplified)__
+# __The Quantum–Relativity Tension and the Biquaternion Framework (simplified)__
 
-----> <a href="../articles_physics/the-relativity-quantum-tension-and-the-biquaternion-framework.html">Full version of this article</a>
+----> <a href="../articles_physics/the-quantum-relativity-tension-and-the-biquaternion-framework.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
 **Claim.** The biquaternion algebra $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ (the complexification of the quaternions over the reals) offers one common language for quantum mechanics and relativity, in which several of the structural difficulties between them turn from compromises between two formalisms into properties of a single biquaternion space — a smaller claim than a solution, and a larger one than a restatement.
