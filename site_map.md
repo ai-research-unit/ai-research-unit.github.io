@@ -182,6 +182,8 @@
 
 #### [Synthesis of Geometry and Analysis](site_map/maths-synthesis-of-geometry-and-analysis.html)
 
+#### [Arithmetic Tensor Geometry](site_map/maths-arithmetic-tensor-geometry.html)
+
 #### [Fractal Geometry](site_map/maths-fractal-geometry.html)
 
 ### [PART V : CATALOGUES](maths.html#part-v-catalogues)

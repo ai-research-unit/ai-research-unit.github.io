@@ -15361,23 +15361,15 @@
     <lastmod>2026-12-15</lastmod>
   </url>
   <url>
-    <loc>https://ai-research-unit.github.io/articles_maths/submodular-spectral-functionals-and-the-half-perimeter.html</loc>
-    <lastmod>2026-12-15</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_maths/wire-capacity-and-the-two-error-bound.html</loc>
-    <lastmod>2026-12-15</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_maths/arithmetic-rate-transfer-across-places.html</loc>
-    <lastmod>2026-12-15</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_maths/arithmetic-tensor-geometry.html</loc>
+    <loc>https://ai-research-unit.github.io/articles_maths/spectral-points-and-the-restriction-order.html</loc>
     <lastmod>2026-12-15</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_maths/entropy-and-description-length.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_maths/congruence-dyadic-approximation-and-bit-loss.html</loc>
     <lastmod>2026-12-15</lastmod>
   </url>
   <url>
@@ -15389,43 +15381,11 @@
     <lastmod>2026-12-15</lastmod>
   </url>
   <url>
-    <loc>https://ai-research-unit.github.io/articles_maths/spectral-points-and-the-restriction-order.html</loc>
-    <lastmod>2026-12-15</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_maths/modular-spectral-flats-and-cube-exclusion-acceleration.html</loc>
-    <lastmod>2026-12-15</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_maths/distance-changes-forced-by-probes.html</loc>
-    <lastmod>2026-12-15</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_maths/the-modular-two-error-bound-and-cube-exclusion.html</loc>
-    <lastmod>2026-12-15</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_maths/the-two-error-bound-for-products-of-shared-indices.html</loc>
-    <lastmod>2026-12-15</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_maths/the-field-trace-the-discriminant-and-the-covering-lemma.html</loc>
-    <lastmod>2026-12-15</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_maths/integrality-modulo-a-power-of-two-and-the-congruence-error.html</loc>
-    <lastmod>2026-12-15</lastmod>
-  </url>
-  <url>
     <loc>https://ai-research-unit.github.io/articles_maths/asymptotic-entropy-of-random-walks-and-amenability.html</loc>
     <lastmod>2026-12-15</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_maths/rate-capacity-and-the-asymptotics-of-codes.html</loc>
-    <lastmod>2026-12-15</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_maths/spectral-bounds-for-matrix-products.html</loc>
     <lastmod>2026-12-15</lastmod>
   </url>
   <url>
@@ -16191,6 +16151,54 @@
   <url>
     <loc>https://ai-research-unit.github.io/articles_maths/hermitian-pairings-and-the-index.html</loc>
     <lastmod>2026-11-26</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_maths/arithmetic-tensor-geometry.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_maths/the-half-perimeter-functional-and-the-sum-bound.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_maths/submodular-spectral-functionals-and-the-half-perimeter.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_maths/wire-capacity-and-the-two-error-bound.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_maths/the-two-error-bound-for-products-of-shared-indices.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_maths/the-modular-two-error-bound-and-cube-exclusion.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_maths/modular-spectral-flats-and-cube-exclusion-acceleration.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_maths/distance-changes-forced-by-probes.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_maths/arithmetic-rate-transfer-across-places.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_maths/the-field-trace-the-discriminant-and-the-covering-lemma.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_maths/integrality-modulo-a-power-of-two-and-the-congruence-error.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_maths/spectral-bounds-for-matrix-products.html</loc>
+    <lastmod>2026-12-15</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_maths/fractal-geometry.html</loc>

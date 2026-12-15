@@ -4129,20 +4129,14 @@
 <a href="articles_maths/asymptotic-tensor-rank-and-the-asymptotic-spectrum.html">Asymptotic Tensor Rank and the Asymptotic Spectrum</a>
 <!-- tensor powers and asymptotic rank; flattenings and restriction maps; the asymptotic spectrum; spectral points and spectral functionals; submultiplicativity under tensor products; why cut ranks alone do not suffice. -->
 
-<a href="articles_maths/submodular-spectral-functionals-and-the-half-perimeter.html">Submodular Spectral Functionals and the Half-Perimeter</a>
-<!-- the half-perimeter as a submodular functional; the matroid and polymatroid readings; mean width and the Gaussian cut formula; monotonicity under restriction; the structure of direct sums. -->
-
-<a href="articles_maths/wire-capacity-and-the-two-error-bound.html">Wire Capacity and the Two-Error Bound</a>
-<!-- planar spectral functionals on tensors placed at finite point sets; the two errors; the weighted wire length; the unit equilateral triangle and its $3n/2-o(n)$ bit lower bound; the proof architecture. -->
-
-<a href="articles_maths/arithmetic-rate-transfer-across-places.html">Arithmetic Rate Transfer Across Places</a>
-<!-- places of a number field; the product formula; the field trace with a multiplier; place-wise budgets; archimedean transfer and transfer through a finite prime; the modular obstruction, the covering lemma and the line versions. -->
-
-<a href="articles_maths/arithmetic-tensor-geometry.html">Arithmetic Tensor Geometry: The Two-Error Bound for Shared Indices</a>
-<!-- the public synthesis: the two-error bound for shared indices; the definitions, the theorem statement, the unit-triangle count and the proof map; citations to the advanced articles of the category. -->
+<a href="articles_maths/spectral-points-and-the-restriction-order.html">Spectral Points and the Restriction Order</a>
+<!-- index sets and tensor placements; the restriction order; spectral points and the simple-tensor indicator; monotonicity, multiplicativity, direct sums and the general sum bound; the general spectral framework beside asymptotic tensor rank. -->
 
 <a href="articles_maths/entropy-and-description-length.html">Entropy and Description Length</a>
 <!-- prefix-free Kolmogorov complexity; Kraft's inequality; counting and typicality against Shannon entropy; algorithmic randomness; description length and the bit budget of a random variable. -->
+
+<a href="articles_maths/congruence-dyadic-approximation-and-bit-loss.html">Congruence, Dyadic Approximation and Bit Loss</a>
+<!-- residue classes modulo $2^q$ and $q$ bits per entry; dyadic rounding and $b$ denominator bits; the density and entropy loss of admissible lifts; the congruence fraction $\beta=b/(b+q)$. -->
 
 ### * Theory
 
@@ -4152,27 +4146,6 @@
 <a href="articles_maths/the-method-of-types-and-the-counting-of-errors.html">The Method of Types and the Counting of Errors</a>
 <!-- type classes and their size; the method-of-types bound; multinomial counts with several error classes; the three-way error count and the exact finite-$n$ error count. -->
 
-<a href="articles_maths/spectral-points-and-the-restriction-order.html">Spectral Points and the Restriction Order</a>
-<!-- point sets and tensor spaces; the restriction order; direct-sum blocks; the half-perimeter functional; simple-tensor indicators and their properties. -->
-
-<a href="articles_maths/modular-spectral-flats-and-cube-exclusion-acceleration.html">Modular Spectral Flats and Cube-Exclusion Acceleration</a>
-<!-- modular spectral lines and flats; trivalent programs; acceleration under cube exclusion; compression, tagged routing and iteration; existence of modular spectral $k$-flats. -->
-
-<a href="articles_maths/distance-changes-forced-by-probes.html">Distance Changes Forced by Probes</a>
-<!-- the probe theorem; modular $k$-flats; path and chain coordinates; the bounded-ball pattern; distance changes forced by probes. -->
-
-<a href="articles_maths/the-modular-two-error-bound-and-cube-exclusion.html">The Modular Two-Error Bound and Cube-Exclusion Compression</a>
-<!-- modular $k$-flats; the pointwise supremum; rational versus real and complex values; cube-exclusion compression; the high-precision lower bound for shared indices. -->
-
-<a href="articles_maths/the-two-error-bound-for-products-of-shared-indices.html">The Two-Error Bound for Products of Shared Indices</a>
-<!-- the boundary estimate; precision growth; the lattice-box expansion; divisible and boundary terms; the two-error bound for products. -->
-
-<a href="articles_maths/the-field-trace-the-discriminant-and-the-covering-lemma.html">The Field Trace, the Discriminant and the Covering Lemma</a>
-<!-- the trace pairing and the dual lattice; the different and the discriminant; the covering radius and the covering lemma; the number-field covering input. -->
-
-<a href="articles_maths/integrality-modulo-a-power-of-two-and-the-congruence-error.html">Integrality Modulo a Power of Two and the Congruence Error</a>
-<!-- integral points modulo $2^q$; the congruence error; its relation to the divisible error; the arithmetic constraint and the loss of bits. -->
-
 <a href="articles_maths/asymptotic-entropy-of-random-walks-and-amenability.html">Asymptotic Entropy of Random Walks and Amenability</a>
 <!-- the asymptotic entropy of a random walk; Avez's formula; Kesten's, Guivarc'h's and Varopoulos's theorems; amenability and return probabilities. -->
 
@@ -4180,9 +4153,6 @@
 
 <a href="articles_maths/rate-capacity-and-the-asymptotics-of-codes.html">Rate, Capacity and the Asymptotics of Codes</a>
 <!-- code rate and capacity; the Hamming, Singleton and Gilbert–Varshamov bounds; asymptotic rates; entropy-type bounds; the comparison of code families. -->
-
-<a href="articles_maths/spectral-bounds-for-matrix-products.html">Spectral Bounds for Matrix Products</a>
-<!-- the strict-inequality criterion; the copy-basis-index-to-output-point construction; the two-phase circuit criterion; the certificate bound below the geometric value. -->
 
 ## Dynamical Systems
 
@@ -4854,6 +4824,48 @@
 
 <a href="articles_maths/hermitian-pairings-and-the-index.html">Hermitian Pairings and the Index</a>
 <!-- Hermitian pairings and the index; the index pairing and the Hermitian structure. -->
+
+## Arithmetic Tensor Geometry
+
+### Theory
+
+<a href="articles_maths/arithmetic-tensor-geometry.html">Arithmetic Tensor Geometry: The Two-Error Bound for Shared Indices</a>
+<!-- the public synthesis: the two-error bound for shared indices; the definitions, the theorem statement, the unit-triangle count and the proof map; citations to the advanced articles of the category. -->
+
+<a href="articles_maths/the-half-perimeter-functional-and-the-sum-bound.html">The Half-Perimeter Functional and the Sum Bound</a>
+<!-- finite planar point sets and the half-perimeter of the convex hull; the functional $H(D_I(d))=\Delta(I)\log_2d$; dilation and the moving-index estimate; the geometric sum bound. -->
+
+<a href="articles_maths/submodular-spectral-functionals-and-the-half-perimeter.html">Submodular Spectral Functionals and the Half-Perimeter</a>
+<!-- the half-perimeter as a submodular functional; the matroid and polymatroid readings; mean width and the Gaussian cut formula; monotonicity under restriction; the structure of direct sums. -->
+
+<a href="articles_maths/wire-capacity-and-the-two-error-bound.html">Wire Capacity and the Two-Error Bound</a>
+<!-- planar spectral functionals on tensors placed at finite point sets; the two errors; the weighted wire length; the unit equilateral triangle and its $3n/2-o(n)$ bit lower bound; the proof architecture. -->
+
+<a href="articles_maths/the-two-error-bound-for-products-of-shared-indices.html">The Two-Error Bound for Products of Shared Indices</a>
+<!-- the boundary estimate; precision growth; the lattice-box expansion; divisible and boundary terms; the two-error bound for products. -->
+
+<a href="articles_maths/the-modular-two-error-bound-and-cube-exclusion.html">The Modular Two-Error Bound and Cube-Exclusion Compression</a>
+<!-- modular $k$-flats; the pointwise supremum; rational versus real and complex values; cube-exclusion compression; the high-precision lower bound for shared indices. -->
+
+<a href="articles_maths/modular-spectral-flats-and-cube-exclusion-acceleration.html">Modular Spectral Flats and Cube-Exclusion Acceleration</a>
+<!-- modular spectral lines and flats; trivalent programs; acceleration under cube exclusion; compression, tagged routing and iteration; existence of modular spectral $k$-flats. -->
+
+<a href="articles_maths/distance-changes-forced-by-probes.html">Distance Changes Forced by Probes</a>
+<!-- the probe theorem; modular $k$-flats; path and chain coordinates; the bounded-ball pattern; distance changes forced by probes. -->
+
+<a href="articles_maths/arithmetic-rate-transfer-across-places.html">Arithmetic Rate Transfer Across Places</a>
+<!-- places of a number field; the product formula; the field trace with a multiplier; place-wise budgets; archimedean transfer and transfer through a finite prime; the modular obstruction, the covering lemma and the line versions. -->
+
+<a href="articles_maths/the-field-trace-the-discriminant-and-the-covering-lemma.html">The Field Trace, the Discriminant and the Covering Lemma</a>
+<!-- the trace pairing and the dual lattice; the different and the discriminant; the covering radius and the covering lemma; the number-field covering input. -->
+
+<a href="articles_maths/integrality-modulo-a-power-of-two-and-the-congruence-error.html">Integrality Modulo a Power of Two and the Congruence Error</a>
+<!-- the two-error parameters $\alpha,\beta,\theta$; the modulo-two parity condition; the determinant argument; the exact bound for integral approximations modulo two. -->
+
+### Operator Theory
+
+<a href="articles_maths/spectral-bounds-for-matrix-products.html">Spectral Bounds for Matrix Products</a>
+<!-- the strict-inequality criterion; the copy-basis-index-to-output-point construction; the two-phase circuit criterion; the certificate bound below the geometric value. -->
 
 ## Fractal Geometry
 

@@ -18,15 +18,11 @@
 
 <a href="../articles_maths/asymptotic-tensor-rank-and-the-asymptotic-spectrum.html">Asymptotic Tensor Rank and the Asymptotic Spectrum</a>
 
-<a href="../articles_maths/submodular-spectral-functionals-and-the-half-perimeter.html">Submodular Spectral Functionals and the Half-Perimeter</a>
-
-<a href="../articles_maths/wire-capacity-and-the-two-error-bound.html">Wire Capacity and the Two-Error Bound</a>
-
-<a href="../articles_maths/arithmetic-rate-transfer-across-places.html">Arithmetic Rate Transfer Across Places</a>
-
-<a href="../articles_maths/arithmetic-tensor-geometry.html">Arithmetic Tensor Geometry: The Two-Error Bound for Shared Indices</a>
+<a href="../articles_maths/spectral-points-and-the-restriction-order.html">Spectral Points and the Restriction Order</a>
 
 <a href="../articles_maths/entropy-and-description-length.html">Entropy and Description Length</a>
+
+<a href="../articles_maths/congruence-dyadic-approximation-and-bit-loss.html">Congruence, Dyadic Approximation and Bit Loss</a>
 
 ### * Theory
 
@@ -34,24 +30,8 @@
 
 <a href="../articles_maths/the-method-of-types-and-the-counting-of-errors.html">The Method of Types and the Counting of Errors</a>
 
-<a href="../articles_maths/spectral-points-and-the-restriction-order.html">Spectral Points and the Restriction Order</a>
-
-<a href="../articles_maths/modular-spectral-flats-and-cube-exclusion-acceleration.html">Modular Spectral Flats and Cube-Exclusion Acceleration</a>
-
-<a href="../articles_maths/distance-changes-forced-by-probes.html">Distance Changes Forced by Probes</a>
-
-<a href="../articles_maths/the-modular-two-error-bound-and-cube-exclusion.html">The Modular Two-Error Bound and Cube-Exclusion Compression</a>
-
-<a href="../articles_maths/the-two-error-bound-for-products-of-shared-indices.html">The Two-Error Bound for Products of Shared Indices</a>
-
-<a href="../articles_maths/the-field-trace-the-discriminant-and-the-covering-lemma.html">The Field Trace, the Discriminant and the Covering Lemma</a>
-
-<a href="../articles_maths/integrality-modulo-a-power-of-two-and-the-congruence-error.html">Integrality Modulo a Power of Two and the Congruence Error</a>
-
 <a href="../articles_maths/asymptotic-entropy-of-random-walks-and-amenability.html">Asymptotic Entropy of Random Walks and Amenability</a>
 
 ### Applications
 
 <a href="../articles_maths/rate-capacity-and-the-asymptotics-of-codes.html">Rate, Capacity and the Asymptotics of Codes</a>
-
-<a href="../articles_maths/spectral-bounds-for-matrix-products.html">Spectral Bounds for Matrix Products</a>

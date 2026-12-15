@@ -48,7 +48,7 @@ $$
 N_n=\sum_{\theta+\alpha+\beta=1}\binom{n}{\theta n,\alpha n,\beta n}a^{\theta n}b^{\alpha n}c^{\beta n},
 $$
 
-and the exponential rate is the maximum over the simplex of $h(\theta,\alpha,\beta)+\theta\log_2a+\alpha\log_2b+\beta\log_2c$. The maximum is attained at the corresponding Gibbs distribution. This is the exact finite-$n$ counting input used in the tensor-geometry boundary estimates.
+and the exponential rate is the maximum over the simplex of $h(\theta,\alpha,\beta)+\theta\log_2a+\alpha\log_2b+\beta\log_2c$. The maximum is attained at the corresponding Gibbs distribution. This is the exact finite-$n$ counting input.
 
 **Proposition (finite-$n$ error count).** For fixed integers $a,b,c$ and $n$, the number of words with the prescribed numbers of symbols from the three classes is exactly the multinomial sum above; for the special case $a=b=c=1$ the sum over all three-way counts is $3^n$, because it is the value at $x=y=z=1$ of $(x+y+z)^n$. More generally the number with counts $(\theta n,\alpha n,\beta n)$ is the coefficient of $x^{\theta n}y^{\alpha n}z^{\beta n}$ in $(x+y+z)^n$. The exact count has no asymptotic error; the exponential form $2^{nh+o(n)}$ is obtained by Stirling.
 

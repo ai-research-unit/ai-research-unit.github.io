@@ -82,7 +82,7 @@ h(\theta,\alpha,\beta)
 =-\theta\log_2\theta-\alpha\log_2\alpha-\beta\log_2\beta ,
 $$
 
-the Shannon entropy of the three-way split. When one coordinate is zero it reduces to a binary entropy; the maximum is $\log_2 3$ at $\theta=\alpha=\beta=1/3$. The counting exponent in *The Method of Types and the Counting of Errors* is this function, and the tensor-geometry estimates use its concavity.
+the Shannon entropy of the three-way split. When one coordinate is zero it reduces to a binary entropy; the maximum is $\log_2 3$ at $\theta=\alpha=\beta=1/3$. The counting exponent in *The Method of Types and the Counting of Errors* is this function.
 
 ## Summary
 

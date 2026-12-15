@@ -65,4 +65,4 @@ The half-perimeter $\Delta(I)$ is monotone, translation invariant and homogeneou
 - R. Tyrrell Rockafellar, *Convex Analysis* (Princeton University Press, 1970), for submodular and convex functions.
 - Jack Edmonds, "Submodular functions, matroids, and certain polyhedra", in *Combinatorial Structures and their Applications* (1970), 69–87.
 - Keith Ball, "An elementary introduction to modern convex geometry", in *Flavors of Geometry* (MSRI Publications, 1997).
-- The corpus article *Spectral Points and the Restriction Order*.
+- The corpus articles *Spectral Points and the Restriction Order* and *The Half-Perimeter Functional and the Sum Bound*.

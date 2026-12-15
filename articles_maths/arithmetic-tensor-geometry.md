@@ -2,7 +2,7 @@
 
 ## Introduction
 
-This article is the public statement of the arithmetic tensor geometry theorem: a product of shared indices placed at points of a Euclidean plane has a geometric wire cost equal to the half-perimeter of the convex hull of the points times the number of bits, and this cost survives an approximation by a tensor with a small norm error and a congruence error. The theorem is the reason the category of arithmetic information theory exists: it converts the combinatorial bit accounting of entropy into a Euclidean invariant of tensor placements, and the invariant transfers across the places of a number field. The detailed proofs are in the companion articles; this article gives the statement, the architecture and the arithmetic consequences.
+This article is the public statement of the arithmetic tensor geometry theorem: a product of shared indices placed at points of a Euclidean plane has a geometric wire cost equal to the half-perimeter of the convex hull of the points times the number of bits, and this cost survives an approximation by a tensor with a small norm error and a congruence error. The theorem is the reason the Arithmetic information theory programme exists: it converts the combinatorial bit accounting of entropy into a Euclidean invariant of tensor placements, and the invariant transfers across the places of a number field. The detailed proofs are in the companion articles; this article gives the statement, the architecture and the arithmetic consequences.
 
 ## The theorem
 
@@ -62,7 +62,7 @@ and it is the Gaussian average of cut ranks. The Gaussian average alone fails th
 
 A number-field trace produces an entrywise multiple of a power of two (the high error), while archimedean approximation produces a small norm error (the low error). The two-error bound controls both: a small low error of relative size $\epsilon$ costs an $\alpha$-fraction, and a high error with $b$ denominator bits and $q$ congruence bits costs a $\beta$-fraction, with an entropy term $h(\theta,\alpha,\beta)$ counting the ways to place corrections and a denominator term $\Delta(S)\log_2(2+h_m)$ that cannot be dropped (here $h_m$ is the denominator exponent of the high-precision error, defined by $D^{h_m}N_m$ integral for an even modulus $D\ge2$ and the error tensor $N_m$). The archimedean transfer theorem then forbids a tensor with a certificate at all places and a close approximation at one place; the finite-prime theorem replaces the archimedean places by $p$-adic ones. Matrix-product circuits are excluded by the spectral bound of Section 17.
 
-The architecture in one line: ordinary cut ranks → spectral points and half-perimeter → modular comparison with two errors → existence of modular flats by cube exclusion → number-field transfer. The proofs are in *Spectral Points and the Restriction Order*, *The Modular Two-Error Bound and Cube-Exclusion Compression*, *Modular Spectral Flats and Cube-Exclusion Acceleration*, and *Arithmetic Rate Transfer Across Places*.
+The architecture in one line: ordinary cut ranks → spectral points and half-perimeter → modular comparison with two errors → existence of modular flats by cube exclusion → number-field transfer. The proofs are in *Spectral Points and the Restriction Order*, *The Half-Perimeter Functional and the Sum Bound*, *The Modular Two-Error Bound and Cube-Exclusion Compression*, *Modular Spectral Flats and Cube-Exclusion Acceleration*, and *Arithmetic Rate Transfer Across Places*.
 
 ## Summary
 
@@ -83,5 +83,5 @@ Arithmetic tensor geometry replaces bipartite flattening rank by a Euclidean fun
 ## Further Reading
 
 - Volker Strassen, "The asymptotic spectrum of tensors", *Journal für die reine und angewandte Mathematik* 384 (1988), 102–152.
-- The corpus articles of the Arithmetic Information Theory category: *Wire Capacity and the Two-Error Bound*, *The Modular Two-Error Bound and Cube-Exclusion Compression*, *Arithmetic Rate Transfer Across Places*.
+- The corpus articles of the Arithmetic Tensor Geometry category: *Wire Capacity and the Two-Error Bound*, *The Modular Two-Error Bound and Cube-Exclusion Compression*, *Arithmetic Rate Transfer Across Places*.
 - Claude E. Shannon, "A mathematical theory of communication", *Bell System Technical Journal* 27 (1948), 379–423 and 623–656, for the bit-counting origin of the entropy terms.

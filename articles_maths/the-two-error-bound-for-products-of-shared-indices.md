@@ -2,7 +2,7 @@
 
 ## Introduction
 
-This article is the public synthesis of the tensor-geometry estimates for products of shared indices and the asymptotic per-copy form. It states the finite two-error bound for products of shared indices, its per-copy corollary, and the arithmetic integrality consequence used over number fields. The elementary half-perimeter and spectral points are in *Submodular Spectral Functionals and the Half-Perimeter* and *Spectral Points and the Restriction Order*; the proof architecture is in *Wire Capacity and the Two-Error Bound* and *The Modular Two-Error Bound and Cube-Exclusion Compression*.
+This article is the public synthesis of the tensor-geometry estimates for products of shared indices and the asymptotic per-copy form. It states the finite two-error bound for products of shared indices, its per-copy corollary, and the arithmetic integrality consequence used over number fields. The elementary half-perimeter and spectral points are in *Submodular Spectral Functionals and the Half-Perimeter* and *Spectral Points and the Restriction Order*; the planar functional and its sum bound are in *The Half-Perimeter Functional and the Sum Bound*; the proof architecture is in *Wire Capacity and the Two-Error Bound* and *The Modular Two-Error Bound and Cube-Exclusion Compression*.
 
 ## Products of shared indices
 
@@ -53,7 +53,7 @@ $$
 
 Moreover, if $Z_n$ is a sum of $2^{o(n)}$ tensor restrictions of products of wires on $S$, then some wire product in the sum has weighted wire length at least $n\,w(Y)-o(n)$.
 
-*Proof.* The first assertion is the two-error bound with $\alpha_n\to0$, $\beta_n\to0$ and division by $n$; the sum rule of *Spectral Points and the Restriction Order* gives
+*Proof.* The first assertion is the two-error bound with $\alpha_n\to0$, $\beta_n\to0$ and division by $n$; the sum rule of *The Half-Perimeter Functional and the Sum Bound* gives
 
 $$
 P\Bigl(\sum_{j=1}^mV_j\Bigr)\le\Delta(S)\log_2\Bigl(\sum_{j=1}^m2^{P(V_j)/\Delta(S)}\Bigr),
