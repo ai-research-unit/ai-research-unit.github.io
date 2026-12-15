@@ -107,13 +107,17 @@ def category_html(title, md_text):
     page_title = meta.get("title") or build.heading_title(body_md) or title
     description = build.plain_summary(body_html)
     articles = build.nav_pool()
-    return (build.TEMPLATE
+    html = (build.TEMPLATE
         .replace("{title}", build.escape(page_title))
         .replace("{description}", build.escape(description))
         .replace("{coordinate}", meta.get("coordinate", ""))
         .replace("{nav}", build.build_nav_article(articles, depth=1))
         .replace("{root}", "../")
         .replace("{body}", body_html))
+    # The banded heading rules in article.css are scoped to body.menu, the class
+    # the main build sets on the menu pages. Without it the category page is
+    # styled as an article, not as a menu.
+    return html.replace("<body>", '<body class="menu">', 1)
 
 
 def write_categories():
@@ -169,13 +173,37 @@ def site_map_text():
         for kind, title, lines in parse_entries(menu_path):
             if kind == "part":
                 in_part = True
-                out.append(f"- [{title}]({menu_name}.html#{anchor(title)})")
+                out.append(f"### [{title}]({menu_name}.html#{anchor(title)})")
+                out.append("")
             elif lines:
-                indent = "    " if in_part and menu_name == "maths" else ""
+                level = "####" if in_part else "###"
                 fname = f"{menu_name}--{slugify(title)}.html"
-                out.append(f"{indent}- [{title}]({CATEGORY_DIR}/{fname})")
+                out.append(f"{level} [{title}]({CATEGORY_DIR}/{fname})")
+                out.append("")
         out.append("")
     return "\n".join(out).rstrip() + "\n"
+
+
+# A category entry on the site map is a heading that is also a link. The menu
+# band rules are too large for a one-line site map, and the linked h3 would
+# fall back to the plain article size; this page-local rule gives them an
+# intermediate size between a plain list entry and a menu band.
+SITE_MAP_STYLE = """<style>
+.menu .article-body > h3:has(a),
+.menu .article-body > h4:has(a) {
+  font-family: var(--font-ui);
+  font-weight: 600;
+  color: #373737;
+  background: #eef1f5;
+  border-left: 3px solid #94a4bf;
+  padding: 0.25rem 0.6rem;
+  margin-top: 0.6rem;
+  margin-bottom: 0.25rem;
+}
+.menu .article-body > h3:has(a) { font-size: 1.15rem; }
+.menu .article-body > h4:has(a) { font-size: 1.05rem; margin-left: 1.25rem; }
+</style>
+"""
 
 
 def write_site_map():
@@ -183,7 +211,13 @@ def write_site_map():
     if changed:
         print("Updated: site_map.md")
     if build.DEPLOY.is_dir():
-        build.build_root_page(build.SRC / "site_map.md", "site_map.html", build.nav_pool(), False)
+        # is_menu=True puts body.menu on the page, so the site map uses the same
+        # banded menu styling as maths.html and physics.html.
+        build.build_root_page(build.SRC / "site_map.md", "site_map.html", build.nav_pool(), True)
+        page = build.DEPLOY / "site_map.html"
+        html = page.read_text(encoding="utf-8")
+        if SITE_MAP_STYLE not in html:
+            page.write_text(html.replace("</head>", SITE_MAP_STYLE + "</head>", 1), encoding="utf-8")
 
 
 def main():
