@@ -77,7 +77,7 @@
 <h2 id="definitions-and-the-main-theorem">Definitions and the main theorem</h2>
 <p>Let $S\subset\mathbb R^2$ be a nonempty finite set of points. For a nonempty $I\subseteq S$ and $d\ge1$ the shared index is</p>
 <p>$$
-D_I(d)=\sum_{\jmath=1}^d\bigotimes_{x\in I}e_\jmath ,
+D_I(d)=\sum_{\jmath=1}^d\bigotimes_{x\in I}e_{\jmath} ,
 $$</p>
 <p>with factor $1$ at points outside $I$. Its geometric cost is $w(D_I(d))=\Delta(I)\log_2d$, and for a product $Y$ of shared indices the cost is additive, $w(Y)=\sum_\kappa\Delta(I_\kappa)\log_2d_\kappa$.</p>
 <p><strong>Theorem (Theorem 1.1, planar two-error bound).</strong> There exist compatible ordinary complex spectral functionals $H$ on tensors placed at nonempty finite point sets $S\subset\mathbb R^2$ with $H(D_I(d))=\Delta(I)\log_2d$ for all nonempty $I\subseteq S$. On a set with $\Delta(S)&gt;0$, $H(T)=\Delta(S)\log_2\sigma_S(T)$ for a functional $\sigma_S\ge0$ equal to $1$ on nonzero simple tensors and $0$ on the zero tensor, monotone under restriction, multiplicative under tensor products and additive on direct sums; for $I\subseteq S$ of positive diameter and $V$ on $I$,
@@ -111,7 +111,7 @@ $$</p>
 <ol>
 <li>
 <p><strong>Ordinary spectral functionals and cuts.</strong> The Gaussian cut integral computes the half-perimeter on products of shared indices. It is not multiplicative on sums; the proof passes to spectral points and takes the pointwise supremum over spectral functionals that are additive on direct sums, which gives the sum rule
-   $$P(\sum_{\jmath}V_\jmath)\le\Delta(S)\log_2(\sum_{\jmath}2^{P(V_\jmath)/\Delta(S)})\le\max_{\jmath}P(V_\jmath)+\Delta(S)\log_2m.$$</p>
+   $$P(\sum_{\jmath}V_{\jmath})\le\Delta(S)\log_2(\sum_{\jmath}2^{P(V_{\jmath})/\Delta(S)})\le\max_{\jmath}P(V_{\jmath})+\Delta(S)\log_2m.$$</p>
 </li>
 <li>
 <p><strong>Modular comparison.</strong> For tensors with dyadic entries, $X\preceq_MY$ means that for every $\epsilon,c$ and all large $n$, $X^{\otimes n}=P_n+G_n+L_n$ where $P_n$ is a restriction of at most $2^{\epsilon n}$ copies of $Y^{\otimes n}$, $G_n\in2^{cn}\mathbb Z$, and $|L_n|\le2^{-cn}$. Monotonicity of flattening ranks under $\preceq_M$ is proved by a determinant argument modulo two.</p>

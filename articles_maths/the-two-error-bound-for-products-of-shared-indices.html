@@ -109,9 +109,9 @@ $$</p>
 <p>Moreover, if $Z_n$ is a sum of $2^{o(n)}$ tensor restrictions of products of wires on $S$, then some wire product in the sum has weighted wire length at least $n\,w(Y)-o(n)$.</p>
 <p><em>Proof.</em> The first assertion is the two-error bound with $\alpha_n\to0$, $\beta_n\to0$ and division by $n$; the sum rule of <em>The Half-Perimeter Functional and the Sum Bound</em> gives</p>
 <p>$$
-P\Bigl(\sum_{\jmath=1}^mV_\jmath\Bigr)\le\Delta(S)\log_2\Bigl(\sum_{\jmath=1}^m2^{P(V_\jmath)/\Delta(S)}\Bigr),
+P\Bigl(\sum_{\jmath=1}^mV_{\jmath}\Bigr)\le\Delta(S)\log_2\Bigl(\sum_{\jmath=1}^m2^{P(V_{\jmath})/\Delta(S)}\Bigr),
 $$</p>
-<p>and hence at most $\max_{\jmath}P(V_\jmath)+\Delta(S)\log_2m$. With $m=2^{o(n)}$ the logarithmic term is $o(n)$, so the maximum summand must carry the bound.</p>
+<p>and hence at most $\max_{\jmath}P(V_{\jmath})+\Delta(S)\log_2m$. With $m=2^{o(n)}$ the logarithmic term is $o(n)$, so the maximum summand must carry the bound.</p>
 <p><strong>Interpretation.</strong> A sum of few wire products can reproduce a product of shared indices only if one of its wire products already has nearly the full weighted wire length. This is the tensor-capacity phenomenon of <em>Rate, Capacity and the Asymptotics of Codes</em> transplanted to the geometric cost: the asymptotic rate of the copy is $w(Y)$ per copy and cannot be distributed among a small number of lower-cost summands.</p>
 <h2 id="arithmetic-integrality">Arithmetic integrality</h2>
 <p><strong>Corollary (integral approximations).</strong> If $Z$ is an integer tensor congruent to $Y$ modulo two and $P(Z)$ is the geometric value, then the displayed planar bound with $L=0$ and $q=1$ retains the $\Delta(S)\log_2 3$ loss. The sharper modular bound of Theorem 8.1, which has the entropy term $h(\gamma,\alpha,\beta)$ and no separate constant loss, gives the exact inequality $P(Z)\ge w(Y)$. Thus the geometric lower bound is valid for integral approximations modulo two without a norm error. The identification of $P$ with the planar spectral value is Theorem 1.1.</p>

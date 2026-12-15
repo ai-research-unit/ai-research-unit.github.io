@@ -77,7 +77,7 @@
 <p>Throughout, $(X,\mathcal{B},\mu,T)$ is an invertible measure-preserving system, $\zeta$ is a finite measurable partition, and logarithms are natural unless base $2$ is stated.</p>
 <h2 id="entropy-rates">Entropy Rates</h2>
 <h3 id="kolmogorovsinai-entropy">Kolmogorov–Sinai Entropy</h3>
-<p><strong>Definition.</strong> Let $\zeta = \{A_1,\dots,A_k\}$ be a finite partition of $X$. Its <strong>entropy</strong> is $H(\zeta) = -\sum_{\imath}\mu(A_\imath)\log\mu(A_\imath)$, and the entropy of $T$ with respect to $\zeta$ is</p>
+<p><strong>Definition.</strong> Let $\zeta = \{A_1,\dots,A_k\}$ be a finite partition of $X$. Its <strong>entropy</strong> is $H(\zeta) = -\sum_{\imath}\mu(A_{\imath})\log\mu(A_{\imath})$, and the entropy of $T$ with respect to $\zeta$ is</p>
 <p>$$
 h_\mu(T,\zeta) = \lim_{n\to\infty}\frac{1}{n}H\!\left(\bigvee_{k=0}^{n-1}T^{-k}\zeta\right),
 $$</p>
@@ -97,11 +97,11 @@ $$</p>
 <h3 id="pesins-formula">Pesin's Formula</h3>
 <p><strong>Theorem (Ruelle's inequality and Pesin's formula).</strong> Let $T$ be a $C^{1+\alpha}$ diffeomorphism of a compact smooth manifold preserving an ergodic measure $\mu$. Then Ruelle's inequality holds:</p>
 <p>$$
-h_\mu(T) \leq \int \sum_{\eta_\imath(x) &gt; 0}\eta_\imath(x)\,d\mu(x),
+h_\mu(T) \leq \int \sum_{\eta_{\imath}(x) &gt; 0}\eta_{\imath}(x)\,d\mu(x),
 $$</p>
-<p>where the $\eta_\imath(x)$ are the Lyapunov exponents of $T$ at $x$ and the sum is over the positive ones; and if in addition $\mu$ has no zero Lyapunov exponents, then the <strong>Pesin entropy formula</strong></p>
+<p>where the $\eta_{\imath}(x)$ are the Lyapunov exponents of $T$ at $x$ and the sum is over the positive ones; and if in addition $\mu$ has no zero Lyapunov exponents, then the <strong>Pesin entropy formula</strong></p>
 <p>$$
-\boxed{\;h_\mu(T) = \int \sum_{\eta_\imath(x) &gt; 0}\eta_\imath(x)\,d\mu(x)\;}
+\boxed{\;h_\mu(T) = \int \sum_{\eta_{\imath}(x) &gt; 0}\eta_{\imath}(x)\,d\mu(x)\;}
 $$</p>
 <p>holds.</p>
 <p>Pesin's formula is the smooth ergodic theorem: the entropy, which is a measure-theoretic invariant, equals the total exponential expansion of the tangent map. It is the reason the entropy of a toral automorphism is $\log|\eta|$ — the single Lyapunov exponent of the hyperbolic matrix — and it is the point of contact of ergodic theory with the hyperbolic dynamics of <em>Homogeneous Dynamics</em> and the geodesic flows of <em>Ergodic Theory of Group Actions</em>. The theorem is stated here as standard mathematics for the use of the entropy theory, with the citation to Pesin in the Further Reading; the general theory of Lyapunov exponents and the Oseledets theorem are not developed here.</p>
@@ -146,7 +146,7 @@ $$</p>
 </tr>
 <tr>
 <td>Pesin</td>
-<td>$h_\mu(T)=\int\sum_{\eta_\imath&gt;0}\eta_\imath\,d\mu$</td>
+<td>$h_\mu(T)=\int\sum_{\eta_{\imath}&gt;0}\eta_{\imath}\,d\mu$</td>
 </tr>
 </tbody>
 </table></div>
@@ -156,6 +156,7 @@ $$</p>
 <li>I. P. Cornfeld, S. V. Fomin and Ya. G. Sinai, <em>Ergodic Theory</em> (Springer, 1982), for the entropy theory and Ornstein's theorem.</li>
 <li>Donald S. Ornstein, <em>Ergodic Theory, Randomness, and Dynamical Systems</em> (Yale University Press, 1974), for the very weak Bernoulli property.</li>
 <li>Ya. B. Pesin, "Characteristic Lyapunov exponents and smooth ergodic theory", <em>Russian Mathematical Surveys</em> 32 (1977), 55–114.</li>
+<li><a href="biquaternion-entropy-rates-and-tensor-powers.html">Biquaternion Entropy Rates and Tensor Powers</a>. The lift to register states and tensor powers; the classical rate theorem is the diagonal Peirce specialization.</li>
 </ul>
       </div>
     </main>

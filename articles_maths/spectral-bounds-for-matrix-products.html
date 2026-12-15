@@ -75,7 +75,7 @@
 <h2 id="introduction">Introduction</h2>
 <p>A matrix-product circuit computes a tensor by contracting a sequence of local matrices acting on a product-basis memory. To apply the arithmetic transfer theorem to a proposed approximant produced by such a circuit, one needs a certificate bound strictly below the geometric value of the target shared-index tensor. This article states the matrix-product criterion of Section 17: a circuit whose reads have a stated structure yields a certificate of bound $w-g$ with a polynomial gap $g$, so the transfer theorem excludes it. The arithmetic transfer is in <em>Arithmetic Rate Transfer Across Places</em>; the circuit constructions belong to the tensor-network material of Part I.</p>
 <h2 id="slices-of-a-matrix-product-circuit">Slices of a matrix-product circuit</h2>
-<p>Let the memory have a product basis indexed by bits, and let $L_{\mathrm{in}}, L_{\mathrm{out}}, M_1,\dots,M_r$ be local linear maps, with $P_\jmath(y)$ projecting a designated coordinate factor according to the output bit $y_\jmath$. For an output string $y=(y_1,\dots,y_r)$ the <strong>slice</strong> of the circuit tensor is</p>
+<p>Let the memory have a product basis indexed by bits, and let $L_{\mathrm{in}}, L_{\mathrm{out}}, M_1,\dots,M_r$ be local linear maps, with $P_{\jmath}(y)$ projecting a designated coordinate factor according to the output bit $y_{\jmath}$. For an output string $y=(y_1,\dots,y_r)$ the <strong>slice</strong> of the circuit tensor is</p>
 <p>$$
 V_y=L_{\mathrm{out}}P_r(y_r)M_r\cdots P_1(y_1)M_1L_{\mathrm{in}} .
 $$</p>

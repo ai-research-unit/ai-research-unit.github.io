@@ -76,7 +76,7 @@
 <p>The Gibbs state of the preceding article is characterised by an analytic boundary condition on its correlation functions: the <strong>KMS condition</strong>. In the finite-dimensional biquaternion algebra the condition is an exact identity, not an asymptotic statement, because every matrix element of $e^{itH}$ is an entire function of $t$. This article states the condition, proves that the Gibbs state satisfies it and is the unique state that does, constructs the modular flow attached to a faithful state, and verifies the boundary condition on the qubit example.</p>
 <p>The convention is the finite-dimensional one of <em>Thermality: The KMS Condition and the Modular Flow</em>. The algebra is $\mathbb B\cong M_2(\mathbb C)$ or a tensor power $\mathbb B^{\otimes n}\cong M_{2^n}(\mathbb C)$; the state functional is
 $$
-\omega_\tilde\rho(a)=2\,\mathrm{Sc}(\tilde\rho a),
+\omega_{\tilde\rho}(a)=2\,\mathrm{Sc}(\tilde\rho a),
 $$
 with the normalisation $2\,\mathrm{Sc}(a e_t)=2\,\mathrm{Sc}(a)$; the matrix trace belongs to the named matrix image.</p>
 <h2 id="the-kms-condition">The KMS Condition</h2>
@@ -135,30 +135,30 @@ K=-\log\tilde\rho,
 $$
 The <strong>modular flow</strong> of $\tilde\rho$ is the automorphism group
 $$
-\sigma_t^\tilde\rho(a)=e^{itK}a e^{-itK}
+\sigma_t^{\tilde\rho}(a)=e^{itK}a e^{-itK}
  =\tilde\rho^{-it}a\tilde\rho^{it}.
 $$</p>
-<p><strong>Proposition.</strong> The modular flow satisfies the KMS condition at $\beta=1$ for the state $\omega_\tilde\rho(a)=2\,\mathrm{Sc}(\tilde\rho a)$.</p>
+<p><strong>Proposition.</strong> The modular flow satisfies the KMS condition at $\beta=1$ for the state $\omega_{\tilde\rho}(a)=2\,\mathrm{Sc}(\tilde\rho a)$.</p>
 <p><em>Proof.</em> With $\tilde\rho=e^{-K}$, the same computation as the Gibbs theorem at $\beta=1$ gives
 $$
-\omega_\tilde\rho\bigl(a\sigma_t^\tilde\rho(b)\bigr)
+\omega_{\tilde\rho}\bigl(a\sigma_t^{\tilde\rho}(b)\bigr)
  =2\,\mathrm{Sc}\bigl(\tilde\rho a \tilde\rho^{-it}b\tilde\rho^{it}\bigr),
 $$
 and at $t+i$,
 $$
-\sigma_{i}^\tilde\rho(b)=\tilde\rho^{1}b\tilde\rho^{-1}=\tilde\rho b\tilde\rho^{-1}.
+\sigma_{i}^{\tilde\rho}(b)=\tilde\rho^{1}b\tilde\rho^{-1}=\tilde\rho b\tilde\rho^{-1}.
 $$
 Then
 $$
-\omega_\tilde\rho\bigl(a\sigma_i^\tilde\rho(b)\bigr)
+\omega_{\tilde\rho}\bigl(a\sigma_i^{\tilde\rho}(b)\bigr)
  =2\,\mathrm{Sc}(\tilde\rho a\tilde\rho b\tilde\rho^{-1})
  =2\,\mathrm{Sc}(a\tilde\rho b)
  =2\,\mathrm{Sc}(\tilde\rho b a)
- =\omega_\tilde\rho(ba).
+ =\omega_{\tilde\rho}(ba).
 $$</p>
 <p><strong>Rescaling to inverse temperature $\beta$.</strong> The flow
 $$
-\sigma_t^{\tilde\rho,\beta}(a)=\sigma_{\beta t}^\tilde\rho(a)
+\sigma_t^{\tilde\rho,\beta}(a)=\sigma_{\beta t}^{\tilde\rho}(a)
  =\tilde\rho^{-i\beta t}a\tilde\rho^{i\beta t}
 $$
 satisfies the KMS condition at $\beta$. For the Gibbs state $\tilde\rho_\beta=e^{-\beta H}/Z$, the constant $\log Z$ in $K=\beta H+\log Z\,e_t$ is central, so
@@ -255,12 +255,12 @@ Since $p_1/p_0=e^{-\beta\omega}$, the two sides agree. This is the off-diagonal 
 </tr>
 <tr>
 <td>modular flow</td>
-<td>$\sigma_t^\tilde\rho(a)=\tilde\rho^{-it}a\tilde\rho^{it}$</td>
+<td>$\sigma_t^{\tilde\rho}(a)=\tilde\rho^{-it}a\tilde\rho^{it}$</td>
 <td>KMS at $1$</td>
 </tr>
 <tr>
 <td>rescaled flow</td>
-<td>$\sigma_{\beta t}^\tilde\rho$</td>
+<td>$\sigma_{\beta t}^{\tilde\rho}$</td>
 <td>KMS at $\beta$</td>
 </tr>
 <tr>
@@ -276,6 +276,8 @@ Since $p_1/p_0=e^{-\beta\omega}$, the two sides agree. This is the off-diagonal 
 <li><a href="biquaternion-temperature-as-a-period-and-thermal-time.html">Biquaternion Temperature as a Period and Thermal Time</a>. The period $\beta$ and the Matsubara frequencies.</li>
 <li><a href="thermality-the-kms-condition-and-the-modular-flow.html">Thermality: The KMS Condition and the Modular Flow</a>. The general Part III article.</li>
 <li><a href="the-tomita-operator-and-the-j-modular-pair-for-the-biquaternion-algebra.html">The Tomita Operator and the J-Modular Pair for the Biquaternion Algebra</a>. The operator origin of the modular flow.</li>
+<li><a href="../articles_physics/thermal-time-and-the-modular-flow-in-the-biquaternion-framework.html">Thermal Time and the Modular Flow in the Biquaternion Framework</a>. The physical adaptation of the modular flow.</li>
+<li><a href="../articles_physics/the-modular-hamiltonian-in-biquaternionic-form.html">The Modular Hamiltonian in Biquaternionic Form</a>. The modular Hamiltonian in its physical setting.</li>
 </ul>
       </div>
     </main>

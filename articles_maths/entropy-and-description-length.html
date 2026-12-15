@@ -78,9 +78,9 @@
 <p><strong>Definition.</strong> A <strong>binary prefix code</strong> assigns to each symbol $x$ a finite binary word $c(x)$ such that no codeword is a prefix of another. Its length is $\ell(x)=|c(x)|$.</p>
 <p><strong>Theorem (Kraft inequality).</strong> A set of lengths $\ell_1,\dots,\ell_m$ can be the lengths of a binary prefix code iff</p>
 <p>$$
-\sum_{\imath=1}^m2^{-\ell_\imath}\le1.
+\sum_{\imath=1}^m2^{-\ell_{\imath}}\le1.
 $$</p>
-<p><em>Proof.</em> The intervals of length $2^{-\ell_\imath}$ in $[0,1)$ assigned by the binary expansion of the codewords are disjoint, giving the inequality; conversely, given the inequality, choose the intervals greedily and read off the binary words.</p>
+<p><em>Proof.</em> The intervals of length $2^{-\ell_{\imath}}$ in $[0,1)$ assigned by the binary expansion of the codewords are disjoint, giving the inequality; conversely, given the inequality, choose the intervals greedily and read off the binary words.</p>
 <p><strong>Theorem (source coding).</strong> For a source $p$ the minimal expected code length over prefix codes satisfies</p>
 <p>$$
 H(p)\le\mathbb E[\ell]\le H(p)+1.
@@ -124,7 +124,7 @@ $$</p>
 </tr>
 <tr>
 <td>Kraft</td>
-<td>$\sum_{\imath}2^{-\ell_\imath}\le1$</td>
+<td>$\sum_{\imath}2^{-\ell_{\imath}}\le1$</td>
 </tr>
 <tr>
 <td>$L(x^n,\tau)$</td>
@@ -154,6 +154,7 @@ $$</p>
 <li>Peter D. Grünwald, <em>The Minimum Description Length Principle</em> (MIT Press, 2007).</li>
 <li>Ming Li and Paul Vitányi, <em>An Introduction to Kolmogorov Complexity and Its Applications</em> (Springer, 3rd ed. 2008).</li>
 <li>Jorma Rissanen, "Modeling by shortest data description", <em>Automatica</em> 14 (1978), 465–471.</li>
+<li><a href="biquaternion-description-length-and-prefix-codes.html">Biquaternion Description Length and Prefix Codes</a>. The lift to finite biquaternion state spaces, with natural logarithms and explicit bit conversion.</li>
 </ul>
       </div>
     </main>
