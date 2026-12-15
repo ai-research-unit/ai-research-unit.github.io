@@ -18,7 +18,7 @@ $$
 ### 1. The phase is the pole's residue
 
 $$
-G(x-y)=\int\frac{\mathrm d^{4}p}{(2\pi)^{4}}\frac{e^{-ip\cdot(x-y)}}{p^{2}-m^{2}+i\epsilon}.
+G(x-y)=\int \mathrm d^{4}p\,\frac{e^{-ip\cdot(x-y)}}{p^{2}-m^{2}+i\epsilon}.
 $$
 
 At short wavelength the integral is dominated by the pole, and the stationary-phase line is straight because the free

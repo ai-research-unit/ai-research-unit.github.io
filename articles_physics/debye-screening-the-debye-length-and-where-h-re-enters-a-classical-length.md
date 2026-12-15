@@ -8,7 +8,7 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 ## Introduction
 
 **The question.** This is the *Solutions* slot of the composite corner, and its question is what length the corner's
-screening produces. The Debye length is a classical length: $\lambda_D=\sqrt{T/ne^{2}}$ contains no
+screening produces. The Debye length is a classical length: $\lambda_D=\sqrt{T/(4\pi n e^{2})}$ contains no
 power of the action constant. The article asks where the constant re-enters, and the answer is the degeneracy.
 
 **The claim.** The Debye length is classical and contains no power of the action constant, but the same screening formula, written
@@ -20,10 +20,10 @@ density of states, and the crossover is at $T\sim E_F$.
 
 $$
 \boxed{\;
-\lambda_D=\sqrt{\frac{T}{ne^{2}}}=1.70\times10^{28}
+\lambda_D=\sqrt{\frac{T}{4\pi n e^{2}}}=1.70\times10^{28}
 \quad(n=6.65\times10^{-84},\ T=2.82\times10^{-29}),
 \qquad
-\lambda_{TF}=\sqrt{\frac{E_F}{ne^{2}}}=2.47\times10^{24}
+\lambda_{TF}=\sqrt{\frac{E_F}{4\pi n e^{2}}}=2.47\times10^{24}
 \quad(n=6.65\times10^{-76})
 \;}
 $$
@@ -43,12 +43,12 @@ The screened potential is the corner's solution, and its length comes from the c
 
 **The mechanism.** Place a test charge in the electron gas. The gas redistributes: electrons are attracted, the
 potential is screened, and the screened potential is
-$\xi_{\mathrm{pot}}=\frac{q}{4\pi r}e^{-r/\lambda_D}$. The length $\lambda_D$ is where the exponential has fallen by
+$\xi_{\mathrm{pot}}=\frac{q}{r}e^{-r/\lambda_D}$. The length $\lambda_D$ is where the exponential has fallen by
 $1/e$.
 
 **The derivation.** Poisson's equation with the linearised Boltzmann response,
 $\delta n=n(e\xi_{\mathrm{pot}}/T)$, gives
-$\nabla^{2}\xi_{\mathrm{pot}}-\lambda_D^{-2}\xi_{\mathrm{pot}}=-q\delta^{3}(\mathbf r)$, and the solution is the screened Coulomb
+$\nabla^{2}\xi_{\mathrm{pot}}-\lambda_D^{-2}\xi_{\mathrm{pot}}=-4\pi q\delta^{3}(\mathbf r)$, and the solution is the screened Coulomb
 potential. The derivation uses the classical distribution, and that is where the classicality enters: the
 Boltzmann factor is the $\varepsilon_{\mathrm{cls}}\to0$ limit of the Fermi distribution.
 
@@ -58,7 +58,7 @@ and the charge, because a denser or more strongly charged gas screens more effec
 
 **The degeneracy.** When $T$ falls below the Fermi energy the Boltzmann response is replaced by the degenerate
 response, $\delta n=\frac32n\,\delta\mu/E_F$, and the screening length becomes
-$\lambda_{TF}=\sqrt{E_F/ne^{2}}$. The two lengths are the same formula with the thermal energy replaced by
+$\lambda_{TF}=\sqrt{E_F/(4\pi n e^{2})}$. The two lengths are the same formula with the thermal energy replaced by
 the Fermi energy.
 
 **Where the action constant enters.** The Fermi energy carries it: $E_F\propto n^{2/3}/m_e$. The Thomas–Fermi length is
@@ -66,7 +66,7 @@ therefore $\lambda_{TF}\propto n^{-1/6}/\sqrt{m_ee^{2}}$, and the constant is ex
 length's classicality is the classicality of the Boltzmann factor, not of the screening formula.
 
 **The unified form.** Both lengths are the inverse square root of the charge's response:
-$k_s^{2}=e^{2}\frac{\partial n}{\partial\mu}$, with $\partial n/\partial\mu=n/T$ classical and
+$k_s^{2}=4\pi e^{2}\frac{\partial n}{\partial\mu}$, with $\partial n/\partial\mu=n/T$ classical and
 $\frac32n/E_F$ degenerate. The formula is the corner's, and the constant enters through $\partial n/\partial\mu$.
 
 ## The Field Equation
@@ -74,7 +74,7 @@ $\frac32n/E_F$ degenerate. The formula is the corner's, and the constant enters 
 The screening is a solution of the corner's field equation with a constitutive response, and the response is where
 the two regimes differ.
 
-**The corner's equation.** $\nabla^{2}\xi_{\mathrm{pot}}=-\rho$ with $\rho=-e\,\delta n$ and $\delta n$ the gas's
+**The corner's equation.** $\nabla^{2}\xi_{\mathrm{pot}}=-4\pi\rho$ with $\rho=-e\,\delta n$ and $\delta n$ the gas's
 response. The equation is the elliptic one of the previous articles, and the screening is its Green function's
 long-distance behaviour.
 
@@ -158,7 +158,7 @@ linearised response is the compressibility. The Boltzmann factor is classical, s
 second link.
 
 **The chain's length.** Poisson's equation with the linear response gives
-$\lambda_D=(T/ne^{2})^{1/2}$, a length built from $e$, $n$ and $T$ with no action constant.
+$\lambda_D=(T/(4\pi n e^{2}))^{1/2}$, a length built from $e$, $n$ and $T$ with no action constant.
 The chain's output is therefore a classical length.
 
 **The chain's re-entry point.** At degeneracy the Boltzmann response is replaced by the Fermi response, and the Fermi
@@ -177,7 +177,7 @@ difference between the last and the first two.
 screening picture to hold, and its inverse is the plasma's coupling. The corner's linearisation is the statement
 $N_D\gg1$, and the condition is the same one that makes the fluid description legitimate.
 
-**The screening's potential.** The screened potential is $\xi_{\mathrm{pot}}=(q/4\pi r)e^{-r/\lambda_D}$, and its range is
+**The screening's potential.** The screened potential is $\xi_{\mathrm{pot}}=(q/r)e^{-r/\lambda_D}$, and its range is
 the length. The exponential is the linearised Boltzmann response's, and its derivation needs the potential's energy
 to be small compared with $T$, which is the linearisation's other half.
 
@@ -194,23 +194,23 @@ concept.
 rearranges. The dynamical screening's time scale is $1/\omega_p$, which is the plasma article's mode, and the two
 articles are the static and dynamic faces of one response.
 
-**The derivation's two lines.** Gauss's law gives $\nabla^{2}\xi_{\mathrm{pot}}=-\rho$, the Boltzmann response gives
+**The derivation's two lines.** Gauss's law gives $\nabla^{2}\xi_{\mathrm{pot}}=-4\pi\rho$, the Boltzmann response gives
 $\rho=-e^{2}n\xi_{\mathrm{pot}}/(T)$, and the two together give $\nabla^{2}\xi_{\mathrm{pot}}=\xi_{\mathrm{pot}}/\lambda_D^{2}$ with
-$\lambda_D^{2}=\frac{T}{ne^{2}}$. The derivation is two lines and neither uses the action constant.
+$\lambda_D^{2}=\frac{T}{4\pi n e^{2}}$. The derivation is two lines and neither uses the action constant.
 
 **The re-entry's precise point.** The Fermi energy's density dependence is the whole quantum content, and it enters through the
 compressibility $\partial n/\partial\mu$ rather than through the field equation. The Debye length is therefore a
 classical length whose quantum replacement shares its structure and differs in one constitutive coefficient.
 ## Checks
 
-1. The Debye length. $\lambda_D=\sqrt{T/ne^{2}}$.
+1. The Debye length. $\lambda_D=\sqrt{T/(4\pi n e^{2})}$.
 2. The value. $1.70\times10^{28}$ at $n=6.65\times10^{-84}$, $T=2.82\times10^{-29}$.
-3. The screened potential. $\frac{q}{4\pi r}e^{-r/\lambda_D}$.
+3. The screened potential. $\frac{q}{r}e^{-r/\lambda_D}$.
 4. The response. $\delta n=n\,e\xi_{\mathrm{pot}}/T$, the Boltzmann limit.
-5. The Thomas–Fermi length. $\sqrt{E_F/ne^{2}}=2.47\times10^{24}$ at $n=6.65\times10^{-76}$.
+5. The Thomas–Fermi length. $\sqrt{E_F/(4\pi n e^{2})}=2.47\times10^{24}$ at $n=6.65\times10^{-76}$.
 6. The Fermi energy. $E_F=(\frac{1}{2m_e})(3n/8\pi)^{2/3}=5.88\times10^{-29}$.
 7. The degenerate response. $\delta n=\frac32n\,\delta\mu/E_F$.
-8. The unified form. $k_s^{2}=e^{2}\partial n/\partial\mu$.
+8. The unified form. $k_s^{2}=4\pi e^{2}\partial n/\partial\mu$.
 9. The action constant's entry. Through $E_F\propto n^{2/3}/m_e$.
 10. The scaling. $\lambda_{TF}\propto n^{-1/6}/\sqrt{m_ee^{2}}$.
 11. The crossover. $T\sim E_F$.
@@ -221,7 +221,7 @@ classical length whose quantum replacement shares its structure and differs in o
 
 ## Summary
 
-The Debye length is the corner's classical screening length, $\sqrt{T/ne^{2}}$, and it contains no
+The Debye length is the corner's classical screening length, $\sqrt{T/(4\pi n e^{2})}$, and it contains no
 power of the action constant. The same formula written through the compressibility gives the Thomas–Fermi length when the gas is
 degenerate, and that length contains the action constant through the Fermi energy. The constant re-enters through the density of
 states, and the crossover is at $T\sim E_F$.

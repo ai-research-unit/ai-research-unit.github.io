@@ -13,7 +13,7 @@
 
 ## Chiral Perturbation Theory with the Photon
 
-**Symmetry breaking pattern.** In the massless quark limit the colour sector has the chiral symmetry $\mathrm{SU}(3)_L\times\mathrm{SU}(3)_R$ for three light flavours (or $\mathrm{SU}(2)_L\times\mathrm{SU}(2)_R$ for two). The QCD condensate breaks it to the diagonal $\mathrm{SU}(3)_V$, producing eight Goldstone bosons: the pions $\pi^\pm,\pi^0$, kaons $K^\pm,K^0,\bar K^0$, and the $\eta$. The photon is coupled to the electric charge matrix
+**Symmetry breaking pattern.** In the massless quark limit the colour sector has the chiral symmetry $\mathrm{SU}(3)_L\times\mathrm{SU}(3)_R$ for three light flavours (or $\mathrm{SU}(2)_L\times\mathrm{SU}(2)_R$ for two). The QCD condensate breaks it to the diagonal $\mathrm{SU}(3)_V$, producing eight Goldstone bosons: the pions $\pi_{\pm},\pi_{0}$, kaons $K_{\pm},K_{0},\bar K_{0}$, and the $\eta$. The photon is coupled to the electric charge matrix
 $$
 Q=\mathrm{diag}\big(+\tfrac23,-\tfrac13,-\tfrac13\big)
 $$
@@ -30,11 +30,11 @@ D_\mu U=\partial_\mu U-i e A_\mu[Q,U],
 $$
 where $U=\exp(2i\Phi/f_\pi)$ collects the pseudoscalar fields, $M_q=\mathrm{diag}(m_u,m_d,m_s)$ is the light quark mass matrix, $f_\pi\simeq3.0062\times10^{-21}$ is the decay constant, and $B_0$ fixes the quark-condensate normalisation. The photon enters only through the covariant derivative $D_\mu U$ with the commutator $[Q,U]$; the neutral pseudoscalars do not couple to the photon at this order except through the two-photon anomaly term.
 
-**Charged and neutral states.** With $Q=\mathrm{diag}(Q_u,Q_d,Q_s)$, the charged combinations $\pi^\pm,K^\pm$ couple to $A_\mu$; the neutral $\pi^0,K^0,\bar K^0,\eta$ do not at leading order but receive two-photon couplings through the Wess–Zumino–Witten term, fixed by the axial anomaly:
+**Charged and neutral states.** With $Q=\mathrm{diag}(Q_u,Q_d,Q_s)$, the charged combinations $\pi_{\pm},K_{\pm}$ couple to $A_\mu$; the neutral $\pi_{0},K_{0},\bar K_{0},\eta$ do not at leading order but receive two-photon couplings through the Wess–Zumino–Witten term, fixed by the axial anomaly:
 $$
-\mathcal L_{\mathrm{WZW}}\supset\frac{N_c e^2}{48\pi^2 f_\pi}\pi^0\varepsilon_{\mu\nu\rho\sigma}F_{\mu\nu}F_{\rho\sigma},
+\mathcal L_{\mathrm{WZW}}\supset\frac{N_c e^2}{48\pi^2 f_\pi}\pi_{0}\varepsilon_{\mu\nu\rho\sigma}F_{\mu\nu}F_{\rho\sigma},
 $$
-which reproduces the $\pi^0\to\gamma\gamma$ amplitude with $N_c=3$. This is the same axial anomaly that gives the theta term its status.
+which reproduces the $\pi_{0}\to\gamma\gamma$ amplitude with $N_c=3$. This is the same axial anomaly that gives the theta term its status.
 
 **Power counting.** Momenta and meson masses count as $O(p)$, the photon field as $O(p)$ through $eA_\mu$, and the chiral Lagrangian is organised in derivatives; loops generate corrections at $O(p^4)$ with the coefficients of the chiral Lagrangian matched to the underlying QCD+QED theory. The expansion parameter is $p^2/(4\pi f_\pi)^2$ and the QED expansion adds $\alpha_u/2$. No scalar doublet or weak boson enters; the $\eta'$ is integrated out or treated separately because the axial anomaly gives it a large mass.
 
@@ -88,9 +88,9 @@ with $E^2=\sum_iF_{0i}F_{0i}$, $B^2=\tfrac12\sum_{ij}F_{ij}F_{ij}$, and $\mathbf
 
 ## Checks
 
-**Chiral counting.** $U$ is dimensionless; $D_\mu U$ has dimension 1, so $f_\pi^2(D U)^2$ has dimension 4; $M_q$ has dimension 1, so $f_\pi^2B_0M_q$ has dimension 4 since $B_0$ has dimension 1. The WZW term has dimension 4 with $\varepsilon F F$ and $\pi^0/f_\pi$.
+**Chiral counting.** $U$ is dimensionless; $D_\mu U$ has dimension 1, so $f_\pi^2(D U)^2$ has dimension 4; $M_q$ has dimension 1, so $f_\pi^2B_0M_q$ has dimension 4 since $B_0$ has dimension 1. The WZW term has dimension 4 with $\varepsilon F F$ and $\pi_{0}/f_\pi$.
 
-**WZW normalisation.** The $\pi^0\to\gamma\gamma$ amplitude is proportional to $N_c\,e^2/(24\pi^2 f_\pi)$ (with the standard factor from the two identical photons and the trace of $Q^2$); the colour factor $N_c=3$ is required.
+**WZW normalisation.** The $\pi_{0}\to\gamma\gamma$ amplitude is proportional to $N_c\,e^2/(24\pi^2 f_\pi)$ (with the standard factor from the two identical photons and the trace of $Q^2$); the colour factor $N_c=3$ is required.
 
 **Euler–Heisenberg dimension.** $E$ and $B$ have dimension 2; the quartic terms have dimension 8, suppressed by $m_e^{-4}$; coefficient $2(2\pi\alpha_u)^{2}/45$ for $(E^2-B^2)^2$ and $14(2\pi\alpha_u)^{2}/45$ for $(\mathbf E\cdot\mathbf B)^2$.
 

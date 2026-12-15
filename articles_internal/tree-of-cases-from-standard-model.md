@@ -1,5 +1,8 @@
 # __Reducing the Complete Standard Model Density to Its Cases: The Full Expression, the Row Surgery, and the Particular Cases__
 
+**Coupling convention.** The corpus unrationalized charges satisfy $e^2=\alpha_u$ and $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$. The rationalized amplitude couplings used in the mass, decay, vertex and gauge-self-interaction displays are $\hat e=2\sqrt2\pi e$, $\hat g=2\sqrt2\pi g$, $\hat g_{\mathrm Y}=2\sqrt2\pi g_{\mathrm Y}$, with $\hat e=\hat g\sin\theta_W=\hat g_{\mathrm Y}\cos\theta_W$. At $M_Z$: $e=0.03527$, $g=0.07335$, $g_{\mathrm Y}=0.04022$ and $\hat e=0.31339$, $\hat g=0.65174$, $\hat g_{\mathrm Y}=0.35742$.
+
+
 > Internal working note. Not an article: no menu links it and no sitemap lists it. The reduction is performed on the
 > five-block decomposition of *Study of the Standard Model Lagrangian: The Five Spin Blocks, Their Alternative
 > Writings, and What Each Writing Shows*. The surgical units are the subcomponents of the five blocks, not numbered
@@ -67,16 +70,16 @@ $$
 &=-\tfrac14\sum_a\sum_{\mu\nu}G_{a,\mu\nu}G_{a,\mu\nu}
 -\tfrac14\sum_{\mu\nu}F_{\mu\nu}F_{\mu\nu}
 -\tfrac14\sum_{\mu\nu}Z_{\mu\nu}Z_{\mu\nu}
--\tfrac12\sum_{\mu\nu}W^+_{\mu\nu}W^-_{\mu\nu},\\
+-\tfrac12\sum_{\mu\nu}W_{+,\mu\nu}W_{-,\mu\nu},\\
 \mathcal L_{1/2}
 &=\sum_i\sum_\mu\bar\psi_i\,i\mathbf{g}_{\mu} D_\mu\psi_i,\\
 \mathcal L_{0}
 &=\sum_\mu\tfrac12\partial_\mu h\,\partial_\mu h
-+\sum_\mu M_W^2W^+_\mu W^-_\mu
++\sum_\mu M_W^2W_{+,\mu} W_{-,\mu}
 +\sum_\mu\tfrac12M_Z^2Z_\mu Z_\mu\\
-&\quad+\sum_\mu\tfrac{2M_W^2}{v}h\,W^+_\mu W^-_\mu
+&\quad+\sum_\mu\tfrac{2M_W^2}{v}h\,W_{+,\mu} W_{-,\mu}
 +\sum_\mu\tfrac{M_Z^2}{v}h\,Z_\mu Z_\mu
-+\sum_\mu\tfrac{M_W^2}{v^2}h^2W^+_\mu W^-_\mu
++\sum_\mu\tfrac{M_W^2}{v^2}h^2W_{+,\mu} W_{-,\mu}
 +\sum_\mu\tfrac{M_Z^2}{2v^2}h^2Z_\mu Z_\mu\\
 &\quad-\tfrac12m_h^2h^2-\tfrac{m_h^2}{2v}h^3-\tfrac{m_h^2}{8v^2}h^4,\\
 \mathcal L_{1/2\otimes0}
@@ -94,27 +97,27 @@ not change the block count.
 
 | Symbol | Subcomponent |
 |---|---|
-| $\mathcal L_{1}^{G}$ | gluon kinetic and gluon self-interactions |
-| $\mathcal L_{1}^{W}$ | $W$ kinetic and $W$ self-interactions |
-| $\mathcal L_{1}^{B}$ | $B$ kinetic |
-| $\mathcal L_{1}^{A}$ | photon kinetic |
-| $\mathcal L_{1}^{Z}$ | $Z$ kinetic |
-| $\mathcal L_{1}^{W_\pm}$ | $W_\pm$ kinetic, including $WW\gamma$ and $WWZ$ |
-| $\mathcal L_{1/2}^{\mathrm{kin}}$ | $\sum_i\bar\psi_i\,i\mathbf{g}_{\mu}\partial_\mu\psi_i$ |
-| $\mathcal L_{1/2}^{\mathrm{QCD}}$ | gluon vertex |
-| $\mathcal L_{1/2}^{\mathrm{QED}}$ | photon vertex |
-| $\mathcal L_{1/2}^{\mathrm{CCq}}$ | quark charged current |
-| $\mathcal L_{1/2}^{\mathrm{CC\ell}}$ | lepton charged current |
-| $\mathcal L_{1/2}^{\mathrm{NC}}$ | neutral current |
-| $\mathcal L_{0}^{h\mathrm{kin}}$ | $\tfrac12\partial_\mu h\,\partial_\mu h$ |
-| $\mathcal L_{0}^{h\mathrm{mass}}$ | $-\tfrac12m_h^2h^2$ |
-| $\mathcal L_{0}^{h^3}$ | $-\tfrac{m_h^2}{2v}h^3$ |
-| $\mathcal L_{0}^{h^4}$ | $-\tfrac{m_h^2}{8v^2}h^4$ |
-| $\mathcal L_{0}^{VV}$ | $W$ and $Z$ masses |
-| $\mathcal L_{0}^{hVV}$ | $hWW$ and $hZZ$ |
-| $\mathcal L_{0}^{hhVV}$ | $hhWW$ and $hhZZ$ |
-| $\mathcal L_{1/2\otimes0}^{\mathrm{mass}}$ | $-\sum_f m_f\bar\psi_f\psi_f$ |
-| $\mathcal L_{1/2\otimes0}^{hff}$ | $-\sum_f\tfrac{m_f}{v}h\bar\psi_f\psi_f$ |
+| $\mathcal L_{1,G}$ | gluon kinetic and gluon self-interactions |
+| $\mathcal L_{W,1}$ | $W$ kinetic and $W$ self-interactions |
+| $\mathcal L_{B,1}$ | $B$ kinetic |
+| $\mathcal L_{1,A}$ | photon kinetic |
+| $\mathcal L_{1,Z}$ | $Z$ kinetic |
+| $\mathcal L_{1,W_\pm}$ | $W_\pm$ kinetic, including $WW\gamma$ and $WWZ$ |
+| $\mathcal L_{1/2,\mathrm{kin}}$ | $\sum_i\bar\psi_i\,i\mathbf{g}_{\mu}\partial_\mu\psi_i$ |
+| $\mathcal L_{1/2,\mathrm{QCD}}$ | gluon vertex |
+| $\mathcal L_{1/2,\mathrm{QED}}$ | photon vertex |
+| $\mathcal L_{1/2,\mathrm{CCq}}$ | quark charged current |
+| $\mathcal L_{1/2,\mathrm{CC\ell}}$ | lepton charged current |
+| $\mathcal L_{1/2,\mathrm{NC}}$ | neutral current |
+| $\mathcal L_{h\mathrm{kin},0}$ | $\tfrac12\partial_\mu h\,\partial_\mu h$ |
+| $\mathcal L_{h\mathrm{mass},0}$ | $-\tfrac12m_h^2h^2$ |
+| $\mathcal L_{0,h^3}$ | $-\tfrac{m_h^2}{2v}h^3$ |
+| $\mathcal L_{0,h^4}$ | $-\tfrac{m_h^2}{8v^2}h^4$ |
+| $\mathcal L_{0,VV}$ | $W$ and $Z$ masses |
+| $\mathcal L_{0,hVV}$ | $hWW$ and $hZZ$ |
+| $\mathcal L_{0,hhVV}$ | $hhWW$ and $hhZZ$ |
+| $\mathcal L_{1/2\otimes0,\mathrm{mass}}$ | $-\sum_f m_f\bar\psi_f\psi_f$ |
+| $\mathcal L_{1/2\otimes0,hff}$ | $-\sum_f\tfrac{m_f}{v}h\bar\psi_f\psi_f$ |
 | $\mathcal L_{1,\mathrm{top}}$ | $\theta_{\mathrm{QCD}}$ term |
 
 The gauge-interaction subcomponents of $\mathcal L_{1/2}$ are not a separate block. They are the gauge-interaction
@@ -205,7 +208,7 @@ Electrodynamics   photon kinetic + all charged fermions + QED vertex + masses
 │  └─ keep the photon kinetic only ....................... Maxwell
 ```
 
-So $\mathrm{Maxwell}\subset\mathrm{QED}\subset\mathrm{Electrodynamics}$ in field content. Maxwell is also the spin-1 component of the free layer; the same subcomponent $\mathcal L_{1}^{A}$ is reached from two directions, and the two ledgers agree.
+So $\mathrm{Maxwell}\subset\mathrm{QED}\subset\mathrm{Electrodynamics}$ in field content. Maxwell is also the spin-1 component of the free layer; the same subcomponent $\mathcal L_{1,A}$ is reached from two directions, and the two ledgers agree.
 
 ### A. Gauge projections
 
@@ -213,8 +216,8 @@ So $\mathrm{Maxwell}\subset\mathrm{QED}\subset\mathrm{Electrodynamics}$ in field
 
 Kept:
 
-- $\mathcal L_{1}$: $\mathcal L_{1}^{A}$ only;
-- $\mathcal L_{1/2}$: charged-fermion kinetic plus $\mathcal L_{1/2}^{\mathrm{QED}}$;
+- $\mathcal L_{1}$: $\mathcal L_{1,A}$ only;
+- $\mathcal L_{1/2}$: charged-fermion kinetic plus $\mathcal L_{1/2,\mathrm{QED}}$;
 - $\mathcal L_{0}$: none;
 - $\mathcal L_{1/2\otimes0}$: charged-fermion masses;
 - $\mathcal L_{1,\mathrm{top}}$: none.
@@ -234,8 +237,8 @@ $$
 
 Kept:
 
-- $\mathcal L_{1}$: $\mathcal L_{1}^{G}$;
-- $\mathcal L_{1/2}$: quark kinetic plus $\mathcal L_{1/2}^{\mathrm{QCD}}$;
+- $\mathcal L_{1}$: $\mathcal L_{1,G}$;
+- $\mathcal L_{1/2}$: quark kinetic plus $\mathcal L_{1/2,\mathrm{QCD}}$;
 - $\mathcal L_{0}$: none;
 - $\mathcal L_{1/2\otimes0}$: quark masses;
 - $\mathcal L_{1,\mathrm{top}}$: $\theta_{\mathrm{QCD}}$.
@@ -257,7 +260,7 @@ The $\theta$ term is a total derivative; the block $\mathcal L_{1,\mathrm{top}}$
 
 Kept:
 
-- $\mathcal L_{1}$: $\mathcal L_{1}^{G}+\mathcal L_{1}^{A}$;
+- $\mathcal L_{1}$: $\mathcal L_{1,G}+\mathcal L_{1,A}$;
 - $\mathcal L_{1/2}$: quark and charged-fermion kinetic plus QCD and QED vertices;
 - $\mathcal L_{0}$: none;
 - $\mathcal L_{1/2\otimes0}$: fermion masses;
@@ -294,7 +297,7 @@ $$
 \mathcal L_{\mathrm{bos}}
 =-\tfrac14\sum_{\mu\nu}F_{\mu\nu}F_{\mu\nu}
 -\tfrac14\sum_{\mu\nu}Z_{\mu\nu}Z_{\mu\nu}
--\tfrac12\sum_{\mu\nu}W^+_{\mu\nu}W^-_{\mu\nu}
+-\tfrac12\sum_{\mu\nu}W_{+,\mu\nu}W_{-,\mu\nu}
 +\mathcal L_{0}.
 $$
 
@@ -302,7 +305,7 @@ $$
 
 Kept:
 
-- $\mathcal L_{1}$: $\mathcal L_{1}^{A}$ and $\mathcal L_{1}^{W_\pm}$;
+- $\mathcal L_{1}$: $\mathcal L_{1,A}$ and $\mathcal L_{1,W_\pm}$;
 - $\mathcal L_{1/2}$: none;
 - $\mathcal L_{0}$: the $W$ mass;
 - $\mathcal L_{1/2\otimes0}$: none;
@@ -314,15 +317,15 @@ fermion kinetic term, gauge vertex and mass; every $h\bar ff$ coupling; the $WWZ
 $$
 \mathcal L_{\mathrm{chProca}}
 =-\tfrac14\sum_{\mu\nu}F_{\mu\nu}F_{\mu\nu}
--\tfrac12\sum_{\mu\nu}W^+_{\mu\nu}W^-_{\mu\nu}
-+M_W^2W^+_\mu W^-_\mu,
+-\tfrac12\sum_{\mu\nu}W_{+,\mu\nu}W_{-,\mu\nu}
++M_W^2W_{+,\mu} W_{-,\mu},
 $$
 
-with $W^\pm_{\mu\nu}=D_\mu W^\pm_\nu-D_\nu W^\pm_\mu$ and $D_\mu=\partial_\mu\mp ieA_\mu$. The $WW\gamma$ vertex is
+with $W_{\pm,\mu\nu}=D_\mu W_{\pm,\nu}-D_\nu W_{\pm,\mu}$ and $D_\mu=\partial_\mu\mp ieA_\mu$. The $WW\gamma$ vertex is
 inside the covariant curl; the $WWZ$ vertex is gone with $Z$.
 
-This is the real-life charged massive vector: the $W^\pm$ with its electromagnetic coupling. It differs from the case
-called *Proca* below in one place: that case keeps $W^\pm$ but deletes $A$, so it is the free charged Proca and has no
+This is the real-life charged massive vector: the $W_{\pm}$ with its electromagnetic coupling. It differs from the case
+called *Proca* below in one place: that case keeps $W_{\pm}$ but deletes $A$, so it is the free charged Proca and has no
 $WW\gamma$. It differs from *Electrodynamics* in the opposite direction: Electrodynamics admits no $A_\mu A_\mu$ row
 and no charged vector.
 
@@ -332,7 +335,7 @@ and no charged vector.
 
 Kept:
 
-- $\mathcal L_{1}$: $\mathcal L_{1}^{A}$;
+- $\mathcal L_{1}$: $\mathcal L_{1,A}$;
 - $\mathcal L_{1/2}$: electron kinetic plus the QED vertex;
 - $\mathcal L_{0}$: none;
 - $\mathcal L_{1/2\otimes0}$: electron mass;
@@ -439,21 +442,21 @@ $$
 =-\tfrac14\sum_{a=1}^{8}\sum_{\mu\nu}G_{a,\mu\nu}G_{a,\mu\nu}
 -\tfrac14\sum_{\mu\nu}F_{\mu\nu}F_{\mu\nu}
 -\tfrac14\sum_{\mu\nu}Z_{\mu\nu}Z_{\mu\nu}
--\tfrac12\sum_{\mu\nu}W^+_{\mu\nu}W^-_{\mu\nu}
+-\tfrac12\sum_{\mu\nu}W_{+,\mu\nu}W_{-,\mu\nu}
 +\tfrac12\partial_\mu h\,\partial_\mu h-\tfrac12m_h^2h^2
 +\sum_f\bar\psi_f\left(i\mathbf{g}_{\mu}\partial_\mu-m_f\right)\psi_f
-+M_W^2W^+_\mu W^-_\mu+\tfrac12M_Z^2Z_\mu Z_\mu.
++M_W^2W_{+,\mu} W_{-,\mu}+\tfrac12M_Z^2Z_\mu Z_\mu.
 $$
 
 The vector masses $M_W,M_Z$ are kept as parameters. This is a de-gauging, not the literal limit
-$g,g_{\mathrm Y}\to0$: in the study's counting $M_W=gv/2$ and $M_Z=\sqrt{g^2+g_{\mathrm Y}^2}\,v/2$, so that limit
+$g,g_{\mathrm Y}\to0$: in the study's counting $M_W=\hat g\,v/2$ and $M_Z=\sqrt{\hat g^2+\hat g_{\mathrm Y}^2}\,v/2$, so that limit
 would remove them. The free layer treats them as independent masses after the vertices are deleted.
 
 #### Maxwell
 
 Kept:
 
-- $\mathcal L_{1}$: $\mathcal L_{1}^{A}$;
+- $\mathcal L_{1}$: $\mathcal L_{1,A}$;
 - $\mathcal L_{1/2}$: none;
 - $\mathcal L_{0}$: none;
 - $\mathcal L_{1/2\otimes0}$: none;
@@ -476,10 +479,10 @@ Kept:
 
 $$
 \mathcal L_{\mathrm{Proca}}
-=-\tfrac12\sum_{\mu\nu}W^+_{\mu\nu}W^-_{\mu\nu}
-+M_W^2W^+_\mu W^-_\mu.
+=-\tfrac12\sum_{\mu\nu}W_{+,\mu\nu}W_{-,\mu\nu}
++M_W^2W_{+,\mu} W_{-,\mu}.
 $$
-Here $W^\pm_{\mu\nu}=\partial_\mu W^\pm_\nu-\partial_\nu W^\pm_\mu$; no $A,Z$ is kept, so there is no $WW\gamma$ or
+Here $W_{\pm,\mu\nu}=\partial_\mu W_{\pm,\nu}-\partial_\nu W_{\pm,\mu}$; no $A,Z$ is kept, so there is no $WW\gamma$ or
 $WWZ$ vertex.
 
 #### Dirac
@@ -542,9 +545,9 @@ Deleted: all gauge kinetic terms, all gauge vertices, the vector masses, $hVV$, 
 
 $$
 \mathcal L_{\mathrm{Yukawa}}
-=\mathcal L_{0}^{h\mathrm{kin}}+\mathcal L_{0}^{h\mathrm{mass}}+\mathcal L_{0}^{h^3}+\mathcal L_{0}^{h^4}
-+\mathcal L_{1/2}^{\mathrm{kin}}
-+\mathcal L_{1/2\otimes0}^{\mathrm{mass}}+\mathcal L_{1/2\otimes0}^{hff}.
+=\mathcal L_{h\mathrm{kin},0}+\mathcal L_{h\mathrm{mass},0}+\mathcal L_{0,h^3}+\mathcal L_{0,h^4}
++\mathcal L_{1/2,\mathrm{kin}}
++\mathcal L_{1/2\otimes0,\mathrm{mass}}+\mathcal L_{1/2\otimes0,hff}.
 $$
 
 ### F. Parameter-only cases

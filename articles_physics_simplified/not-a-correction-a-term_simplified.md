@@ -23,7 +23,7 @@ retained.
 
 ### 2. Corner 7 finds a potential the deletion never entered
 
-The one-loop fermion term is built from $y\Xi_{0}$, so it is $t$-independent: $\partial_{t}V_{1}^{\xi}=0$. The tree tilt is
+The one-loop fermion term is built from $y\Xi_{0}$, so it is $t$-independent: $\partial_{t}V_{\xi,1}=0$. The tree tilt is
 the quartic's, $4\lambda_{1}t\operatorname{tr}\Xi_{0}^{3}=-96\lambda_{1}v^{3}t$, which with $\lambda_{5}=0$ is the
 trace-direction article's $-96(\lambda_{1}+\lambda_{5})v^{3}$. Neither term contains $y'$.
 

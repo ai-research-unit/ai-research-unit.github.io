@@ -1,5 +1,6 @@
 # __The Quantum Apparatus of the Bosonic Electroweak Model: Five Propagators, Four Ghost Pairs and One Parameter__
 
+
 ----> <a href="../articles_physics_simplified/the-quantum-apparatus-of-the-bosonic-electroweak-model-five-propagators-four-ghost-pairs-and-one-parameter_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
@@ -31,9 +32,9 @@ $$
 
 | Type | Realisation | Multiplicity | Pole |
 |---|---|---:|---|
-| massive vector | $W^+,W^-,Z$ | $3$ | $M^2,\zeta M^2$ |
+| massive vector | $W_{+},W_{-},Z$ | $3$ | $M^2,\zeta M^2$ |
 | photon | $A$ | $1$ | $0$ |
-| Goldstone | $G^\pm,G^0$ | $3$ | $\zeta M^2$ |
+| Goldstone | $G_{\pm},G_{0}$ | $3$ | $\zeta M^2$ |
 | ghost | charged pair, neutral, photon | $4$ pairs | $\zeta M^2$ or $0$ |
 | physical scalar | $h$ | $1$ | $m_h^2$ |
 
@@ -45,15 +46,15 @@ The gauge-fixing functionals are
 
 $$
 G_a=\partial\cdot W_a-\zeta M_W\xi_a\ (a=1,2),\qquad
-G^Z=\partial\cdot Z-\zeta M_Z\xi_0,\qquad
+G_{Z}=\partial\cdot Z-\zeta M_Z\xi_0,\qquad
 G_{A}=\partial\cdot A.
 $$
 
-Each functional has its own ghost pair: $c^\pm$ (multiplicity two), $c^Z$ (one) and $c_{A}$ (one). The ghost masses are
+Each functional has its own ghost pair: $c_{\pm}$ (multiplicity two), $c_{Z}$ (one) and $c_{A}$ (one). The ghost masses are
 
 $$
-m_{c^\pm}^2=\zeta M_W^2,\qquad
-m_{c^Z}^2=\zeta M_Z^2,\qquad
+m_{c_{\pm}}^2=\zeta M_W^2,\qquad
+m_{c_{Z}}^2=\zeta M_Z^2,\qquad
 m_{c_{A}}^2=0.
 $$
 
@@ -85,19 +86,19 @@ There is no spin-half propagator, no spinor wave-function expansion, no Yukawa g
 
 ## Counting the Apparatus from the Field Content
 
-The quantum apparatus is determined by the field content and the gauge redundancy. The bosonic electroweak model has four real connections $W_{1},W_{2},W_{3},B$ and one complex scalar doublet $H$. After symmetry breaking the four connections split into the photon $A$, the neutral massive vector $Z$ and the charged pair $W^\pm$; the doublet splits into the physical Higgs $h$ and the three Goldstone modes $G^\pm,G^0$. The gauge redundancy of the four connections requires one gauge-fixing condition and one ghost pair for each of the four components in the unbroken basis, or equivalently one for each of $W^+$, $W^-$, $Z$ and $A$ in the broken basis.
+The quantum apparatus is determined by the field content and the gauge redundancy. The bosonic electroweak model has four real connections $W_{1},W_{2},W_{3},B$ and one complex scalar doublet $H$. After symmetry breaking the four connections split into the photon $A$, the neutral massive vector $Z$ and the charged pair $W_{\pm}$; the doublet splits into the physical Higgs $h$ and the three Goldstone modes $G_{\pm},G_{0}$. The gauge redundancy of the four connections requires one gauge-fixing condition and one ghost pair for each of the four components in the unbroken basis, or equivalently one for each of $W_{+}$, $W_{-}$, $Z$ and $A$ in the broken basis.
 
-The five propagator types are not five independent fields in addition to the classical content; they are the five Lorentz/statistical structures that appear in the quadratic gauge-fixed action. The massive vector type is shared by $W^+$, $W^-$ and $Z$, so it has multiplicity three. The photon type is the massless vector type and has multiplicity one. The Goldstone type is the scalar propagator with mass $\xi M_{W,Z}^2$ and has multiplicity three. The ghost type is the Grassmann scalar propagator with the same $\xi$-dependent masses and has multiplicity four pairs. The physical scalar type is the Higgs propagator with mass $m_h$ and multiplicity one. Counting realisations rather than types gives $3+1+3+4+1=12$ field entries, of which the physical entries are the three massive vectors, the photon and the Higgs, with $3\times3+2+1=12$ polarisations.
+The five propagator types are not five independent fields in addition to the classical content; they are the five Lorentz/statistical structures that appear in the quadratic gauge-fixed action. The massive vector type is shared by $W_{+}$, $W_{-}$ and $Z$, so it has multiplicity three. The photon type is the massless vector type and has multiplicity one. The Goldstone type is the scalar propagator with mass $\xi M_{W,Z}^2$ and has multiplicity three. The ghost type is the Grassmann scalar propagator with the same $\xi$-dependent masses and has multiplicity four pairs. The physical scalar type is the Higgs propagator with mass $m_h$ and multiplicity one. Counting realisations rather than types gives $3+1+3+4+1=12$ field entries, of which the physical entries are the three massive vectors, the photon and the Higgs, with $3\times3+2+1=12$ polarisations.
 
 The ghost count is one pair for each gauge-fixing functional. In the broken basis the functionals are
 
 $$
-G^\pm=\partial\cdot W^\pm-\xi_W M_W G^\pm,\qquad
-G^Z=\partial\cdot Z-\xi_Z M_Z G^0,\qquad
+G_{\pm}=\partial\cdot W_{\pm}-\xi_W M_W G_{\pm},\qquad
+G_{Z}=\partial\cdot Z-\xi_Z M_Z G_{0},\qquad
 G_{A}=\partial\cdot A.
 $$
 
-The charged pair has multiplicity two (the complex conjugate pair $c^+,c^-$ and their antighosts), the neutral one multiplicity one, and the photon one multiplicity one; total four ghost pairs. The photon ghost is massless because the unbroken $\mathrm{U}(1)_{\mathrm{em}}$ is abelian and its gauge-fixing functional is $G_{A}=\partial\cdot A$ with no mass term. The massive ghosts have masses $\xi_W M_W^2$ and $\xi_Z M_Z^2$, the same as the corresponding Goldstones.
+The charged pair has multiplicity two (the complex conjugate pair $c_{+},c_{-}$ and their antighosts), the neutral one multiplicity one, and the photon one multiplicity one; total four ghost pairs. The photon ghost is massless because the unbroken $\mathrm{U}(1)_{\mathrm{em}}$ is abelian and its gauge-fixing functional is $G_{A}=\partial\cdot A$ with no mass term. The massive ghosts have masses $\xi_W M_W^2$ and $\xi_Z M_Z^2$, the same as the corresponding Goldstones.
 
 ## The Propagators and the Gauge Parameter
 
@@ -155,7 +156,7 @@ The physical count $3\times3+2+1=12$ agrees with the classical count $4\times2+4
 
 ## Checks on the Apparatus
 
-First, the five types are massive vector, photon, Goldstone, ghost and physical scalar. Second, their realisations are $W^\pm,Z$; $A$; $G^\pm,G^0$; four ghost pairs; and $h$. Third, there are four ghost pairs: two charged, one neutral and one photonic. Fourth, the Goldstone and massive ghost masses are $\xi M_W^2$ and $\xi M_Z^2$; the photon ghost is massless. Fifth, the physical residue at $p^2=M^2$ is independent of $\xi$; the physical count is $12$. Sixth, the limits $\xi=1$, $\xi=0$ and $\xi\to\infty$ reproduce the Feynman–'t Hooft, Landau and unitary gauges. Seventh, there is no spin-half, colour or theta entry in the apparatus. These checks verify that the apparatus is the minimal gauge-fixed description of the bosonic electroweak model and that its physical content is exactly the twelve broken-phase states.
+First, the five types are massive vector, photon, Goldstone, ghost and physical scalar. Second, their realisations are $W_{\pm},Z$; $A$; $G_{\pm},G_{0}$; four ghost pairs; and $h$. Third, there are four ghost pairs: two charged, one neutral and one photonic. Fourth, the Goldstone and massive ghost masses are $\xi M_W^2$ and $\xi M_Z^2$; the photon ghost is massless. Fifth, the physical residue at $p^2=M^2$ is independent of $\xi$; the physical count is $12$. Sixth, the limits $\xi=1$, $\xi=0$ and $\xi\to\infty$ reproduce the Feynman–'t Hooft, Landau and unitary gauges. Seventh, there is no spin-half, colour or theta entry in the apparatus. These checks verify that the apparatus is the minimal gauge-fixed description of the bosonic electroweak model and that its physical content is exactly the twelve broken-phase states.
 
 ## Standing
 
@@ -183,8 +184,8 @@ The apparatus contains no spin-half propagator, no Yukawa ghost, no colour ghost
 | $\Pi$ | Positive momentum invariant |
 | $P,L$ | Transverse and longitudinal projectors |
 | $\zeta$ | $R_\xi$ gauge parameter |
-| $G^\pm,G^0$ | Goldstones |
-| $c^\pm,c^Z,c_{A}$ | Ghosts |
+| $G_{\pm},G_{0}$ | Goldstones |
+| $c_{\pm},c_{Z},c_{A}$ | Ghosts |
 
 ## Further Reading
 

@@ -52,7 +52,7 @@ $$
 | $3$ | $0$ | the vertex |
 | $4$ | three pairings | three pairings and the first connected scattering |
 
-The Gaussian's $2n$-point function sums over pairings, $(2n-1)!!=1,3,15$ for $n=1,2,3$; At fourth order $G_4=G_2G_2+G_2G_2+G_2G_2+G_4^{\mathrm{c}}$, the three products being the three pairings and the last term the connected part, which vanishes freely — so the free four-point function knows nothing of scattering although it is not zero. A Grassmann variable squares to zero, so the expansion terminates: degree four in each source per Dirac species, $4N_f$ for $N_f$ species, and a correlator with more external fermions vanishes — the Pauli principle read in the source.
+The Gaussian's $2n$-point function sums over pairings, $(2n-1)!!=1,3,15$ for $n=1,2,3$; At fourth order $G_4=G_2G_2+G_2G_2+G_2G_2+G_{\mathrm{c},4}$, the three products being the three pairings and the last term the connected part, which vanishes freely — so the free four-point function knows nothing of scattering although it is not zero. A Grassmann variable squares to zero, so the expansion terminates: degree four in each source per Dirac species, $4N_f$ for $N_f$ species, and a correlator with more external fermions vanishes — the Pauli principle read in the source.
 
 ### 4. The effective action
 

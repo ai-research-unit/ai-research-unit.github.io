@@ -1,5 +1,8 @@
 # __Gauge Groups at Each Energy Interval of the Biquaternion Model__
 
+**Coupling convention.** The corpus unrationalized charges satisfy $e^2=\alpha_u$ and $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$. The rationalized amplitude couplings used in the mass, decay, vertex and gauge-self-interaction displays are $\hat e=2\sqrt2\pi e$, $\hat g=2\sqrt2\pi g$, $\hat g_{\mathrm Y}=2\sqrt2\pi g_{\mathrm Y}$, with $\hat e=\hat g\sin\theta_W=\hat g_{\mathrm Y}\cos\theta_W$. At $M_Z$: $e=0.03527$, $g=0.07335$, $g_{\mathrm Y}=0.04022$ and $\hat e=0.31339$, $\hat g=0.65174$, $\hat g_{\mathrm Y}=0.35742$.
+
+
 ----> <a href="../articles_physics_simplified/gauge-groups-at-each-energy-interval-of-the-biquaternion-model_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
@@ -49,7 +52,7 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 
 **The group.** $\mathrm{SU}(4)$: simple, dimension fifteen, rank three. One coupling, $g_4$, and therefore one force. It is called the primordial force because it is neither the strong nor the electroweak force — neither $\mathrm{SU}(3)_c$ nor $\mathrm{SU}(2)_L$ exists at this energy, and both are assembled at the restructuring below.
 
-**The coupling.** $\alpha_4(M_{\mathrm{VR}})=0.058$, so $g_4=0.854$, fixed by matching to $\alpha_s$ at the boundary. The one-loop coefficient is $b_0=34/3$, positive, so the coupling falls upward and reaches $\alpha_4(M_{\mathrm{P}})=0.0135$ at the Planck energy.
+**The coupling.** $\alpha_4(M_{\mathrm{VR}})=0.058$, so $g_4=0.854$, fixed by matching to $\alpha_s$ at the boundary. The one-loop coefficient is $b_0=34/3$, positive, so the coupling falls upward and reaches $\alpha_4(M_{\mathrm{P}})=0.0132$ at the Planck energy.
 
 **The vectors.** Fifteen, all gapless, all degenerate. Degeneracy is what "one coupling" means: no direction in the fifteen is preferred, and the vacuum at the origin is invariant under the whole group.
 
@@ -109,7 +112,7 @@ The factor $32=2\cdot(1-(-3))^{2}$ is the vacuum's spread of eigenvalues, and $4
 
 **Gapless.** Twelve: eight gluons, three weak vectors, one hypercharge vector.
 
-**Gapped.** Nine: the six leptoquarks at $7.6136\times10^{-15}$, and $W_R^{\pm}$ and $Z_R$ at the restructuring. The three right-handed vectors are heavy at the point's own scale, which is why the band's group is twelve-dimensional and not fifteen.
+**Gapped.** Nine: the six leptoquarks at $7.6136\times10^{-15}$, and $W_{R,\pm}$ and $Z_R$ at the restructuring. The three right-handed vectors are heavy at the point's own scale, which is why the band's group is twelve-dimensional and not fifteen.
 
 **The content is chiral.** Left-handed fields are doublets of $\mathrm{SU}(2)_L$; right-handed fields are singlets. Above the point both values sat in the same multiplets. This is the band in which the word *chiral* first has content. The electric charge is not yet formed: it is $Q_{\mathrm{em}}=T_{3L}+Y$, and $Y$ is still a symmetry.
 
@@ -125,13 +128,13 @@ $$
 
 ## Below the Weak Scale
 
-**The event.** The electroweak vacuum value $v=8.0384\times10^{-18}$ breaks $\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$ to $\mathrm{U}(1)_{\mathrm{em}}$. Three Goldstones are eaten and become the longitudinal modes of $W^{\pm}$ and $Z$.
+**The event.** The electroweak vacuum value $v=8.0384\times10^{-18}$ breaks $\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$ to $\mathrm{U}(1)_{\mathrm{em}}$. Three Goldstones are eaten and become the longitudinal modes of $W_{\pm}$ and $Z$.
 
 **The group.** $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{\mathrm{em}}$: dimension $8+1=9$, rank $2+1=3$. The rank falls by one because two rank-one factors have become one.
 
 **Gapless.** Nine: eight gluons and the photon. The photon is a mixture of the neutral vectors of the band above: the second such mixture in the ladder, after hypercharge, and the first that is the only neutral vector left.
 
-**Gapped.** Twelve: the six leptoquarks, the three right-handed vectors, and $W^{\pm}$ and $Z$.
+**Gapped.** Twelve: the six leptoquarks, the three right-handed vectors, and $W_{\pm}$ and $Z$.
 
 **The charges.** $T_{3L}$ and $Y$ are lost at $v$. The electric charge and the strong charge survive, and they are the only two. Lepton number is broken just below the restructuring, by the right-handed neutrino's Majorana mass.
 
@@ -155,7 +158,7 @@ $$
 | $Q>M_{\mathrm{VR}}$ | $15$ | $15$ | none |
 | the point | $12$ | $21$ | six heavy at $M_X$, three heavy at the point's scale |
 | $M_{\mathrm{VR}}>Q>M_{W}$ | $12$ | $21$ | the same nine |
-| $M_{W}>Q$ | $9$ | $21$ | nine plus $W^{\pm}$ and $Z$ |
+| $M_{W}>Q$ | $9$ | $21$ | nine plus $W_{\pm}$ and $Z$ |
 
 **One sentence for the two tables.** Dimension falls twice and holds once; rank rises once and falls twice; the vector-field total never falls at all, because a heavy field is still a field.
 

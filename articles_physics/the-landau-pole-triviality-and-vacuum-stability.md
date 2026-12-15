@@ -1,4 +1,9 @@
 # __The Landau Pole, Triviality and Vacuum Stability__
+**Charge convention.** Charges are dimensionless Original Planck charges with $\epsilon_0=1$; the elementary charge magnitude is $e^{2}=\alpha_u=1/861.023$, the Coulomb potential is $e/r$, the force is $e_1e_2/r^2$, and the electron carries $-e$. The charge/coupling letter $q$ is signed as stated on the page: $q=Qe$ where the page uses the electric-charge sign, and $q=-Qe$ where it uses the opposite coupling sign.
+
+
+**Coupling convention.** The corpus unrationalized charges satisfy $e^2=\alpha_u$ and $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$. The rationalized amplitude couplings used in the mass, decay, vertex and gauge-self-interaction displays are $\hat e=2\sqrt2\pi e$, $\hat g=2\sqrt2\pi g$, $\hat g_{\mathrm Y}=2\sqrt2\pi g_{\mathrm Y}$, with $\hat e=\hat g\sin\theta_W=\hat g_{\mathrm Y}\cos\theta_W$. At $M_Z$: $e=0.03527$, $g=0.07335$, $g_{\mathrm Y}=0.04022$ and $\hat e=0.31339$, $\hat g=0.65174$, $\hat g_{\mathrm Y}=0.35742$.
+
 
 ----> <a href="../articles_physics_simplified/the-landau-pole-triviality-and-vacuum-stability_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
@@ -111,7 +116,7 @@ What the framework says about it, stated here so it is not repeated. The framewo
 
 **A word used three ways.** "The Landau pole" is three statements, and the number $5.882\times10^{21}$ is the position of the first only.
 
-- **The one-loop zero.** In the one-loop solution $1/\alpha$ reaches zero at a finite scale, and that is where the number comes from. Its position moves when the next order is added, so the position is a property of the truncation and not of the theory; only the sign of the approach is robust.
+- **The one-loop zero.** In the one-loop solution $1/\alpha_{\mathrm Y}$ reaches zero at a finite scale, and that is where the number comes from. Its position moves when the next order is added, so the position is a property of the truncation and not of the theory; only the sign of the approach is robust.
 - **The triviality statement.** If a cutoff is removed at fixed renormalised coupling, the coupling goes to zero, so the theory is trivial. This is the statement that survives the truncation, and it is what the phrase means when it is used as an argument rather than as a number.
 - **The Wilsonian statement.** With all operators allowed there need not be a divergence at all: higher-dimension operators absorb the growth, and what happens instead is that the flow runs to the Gaussian fixed point. The theory is then trivial for a different reason, and a ultraviolet completion still requires new states.
 
@@ -139,7 +144,7 @@ where $N_g=3$. The non-abelian case has a large negative connection term and a s
 
 **Why the framework's abelian factor cannot escape this.** A central element commutes with everything, so the field strength built from a central connection has no commutator term — the curvature is $dA$ and not $dA+A\wedge A$ — and there is no self-coupling. No self-coupling means no antiscreening loop. So the sign of $b_1$ is a theorem about central factors, not a numerical accident.
 
-What this costs the framework's picture. It means that the one coupling the framework supplies most naturally — the central abelian one, whose parameter $ϙ$ [Nineteen and Nineteen](nineteen-and-nineteen-the-parameter-count-before-and-after-the-rotation.html) counts as entry 14 — is precisely the one that cannot be UV-complete on its own. The framework's most native object is its least UV-safe one. That is an honest observation and it has no remedy inside the algebra.
+What this costs the framework's picture. It means that the one coupling the framework supplies most naturally — the central abelian one, whose parameter $q$ [Nineteen and Nineteen](nineteen-and-nineteen-the-parameter-count-before-and-after-the-rotation.html) counts as entry 14 — is precisely the one that cannot be UV-complete on its own. The framework's most native object is its least UV-safe one. That is an honest observation and it has no remedy inside the algebra.
 
 The contrast with QCD, which is the corpus's reference case. [The asymptotic-freedom article](asymptotic-freedom-and-the-running-of-the-strong-coupling.html) records $b_3=-7$ and the resulting screening: $g_s$ falls from $1.221$ at $M_Z$ to $0.49$ at $m_P$, a factor of $2.5$. The two couplings move in opposite directions from the same starting magnitude, and the difference is entirely the representative self-interaction.
 
@@ -231,7 +236,7 @@ So the article quotes the higher-order result and labels it. The three-loop comp
 $$
 \varpi_{\mathrm{cpl}}(\mu)=0\ \text{at}\ \mu\approx3.268\times10^{-9},
 \qquad
-\varpi_{\mathrm{cpl}}(M_{\mathrm{Pl}})\approx-0.014 .
+\varpi_{\mathrm{cpl}}(m_P)\approx-0.014 .
 $$
 
 Both numbers are imported. What this article computes is the structure above and the consequences below; what it does not do is re-derive the running to three loops.
@@ -272,7 +277,7 @@ The comparison with the age of the universe. The decay rate per unit volume is o
 
 **The reading.** The tunnelling exponent exceeds the threshold by a factor of about $4$, and in a quantity that appears in an exponent that factor becomes $649$ orders of magnitude in the rate. So the vacuum is metastable with an enormous margin. "The electroweak vacuum is unstable" is, taken literally, false; "the electroweak vacuum is not the global minimum" is true; and the difference between the two sentences is $10^{649}$.
 
-What would make it short-lived. A lighter Higgs or a heavier top pushes $\lvert\varpi_{\mathrm{cpl}}\rvert$ at the Planck scale up, so $S_E$ falls. At $\lvert\varpi_{\mathrm{cpl}}\rvert\approx0.06$, $S_E=8\pi^2/(3\times0.06)=439$ and the lifetime is the age of the universe. So the margin is a factor $4.3$ in $\lvert\varpi_{\mathrm{cpl}}(M_{\mathrm{Pl}})\rvert$ — a shift of $0.046$. Since the metastability ceiling sits at $m_t\approx5.816\times10^{-18}$ against an edge at $5.598\times10^{-18}$, that shift corresponds to about $2.291\times10^{-19}$ in the top mass, which is why the statement is a measurement and not a theorem.
+What would make it short-lived. A lighter Higgs or a heavier top pushes $\lvert\varpi_{\mathrm{cpl}}\rvert$ at the Planck scale up, so $S_E$ falls. At $\lvert\varpi_{\mathrm{cpl}}\rvert\approx0.06$, $S_E=8\pi^2/(3\times0.06)=439$ and the lifetime is the age of the universe. So the margin is a factor $4.3$ in $\lvert\varpi_{\mathrm{cpl}}(m_P)\rvert$ — a shift of $0.046$. Since the metastability ceiling sits at $m_t\approx5.816\times10^{-18}$ against an edge at $5.598\times10^{-18}$, that shift corresponds to about $2.291\times10^{-19}$ in the top mass, which is why the statement is a measurement and not a theorem.
 
 ## The Metastability Window, and Where We Sit
 
@@ -331,7 +336,7 @@ What is imported whole. The three $\beta$ functions, the coefficients, the two- 
 
 Three statements, one of which is a structural result.
 
-**First, and this is the real one: the Landau pole is structural.** The framework's minimal coupling produces a central abelian factor. A central connection has no self-coupling, therefore no antiscreening, therefore $b_1>0$ for any matter content with the observed quantum numbers. So the hypercharge pole is not a numerical accident that a different model might avoid; it is what a central factor *is*. The consequence is uncomfortable: the framework's most native object, the abelian connection with its free parameter $ϙ$, is the one object that cannot be UV-complete alone. Nothing in the algebra repairs this, because the repair would require the abelian factor to become non-abelian, which is precisely what the ceiling forbids.
+**First, and this is the real one: the Landau pole is structural.** The framework's minimal coupling produces a central abelian factor. A central connection has no self-coupling, therefore no antiscreening, therefore $b_1>0$ for any matter content with the observed quantum numbers. So the hypercharge pole is not a numerical accident that a different model might avoid; it is what a central factor *is*. The consequence is uncomfortable: the framework's most native object, the abelian connection with its free parameter $q$, is the one object that cannot be UV-complete alone. Nothing in the algebra repairs this, because the repair would require the abelian factor to become non-abelian, which is precisely what the ceiling forbids.
 
 Second: triviality is imported. The bound comes from the $\xi_{\mathrm{pot}}^4$ $\beta$ function, and the framework has no potential of its own from which a quartic's running could be derived. [The electroweak-symmetry-breaking article](electroweak-symmetry-breaking-the-doublet-the-potential-and-the-vector-boson-masses.html) records that the potential is standard input; so is its running.
 
@@ -366,7 +371,7 @@ One structural result, three imports, one gap.
 
 Supplied. The structural origin of the hypercharge Landau pole: a central abelian factor has no self-coupling, hence no antiscreening, hence $b_1>0$ necessarily. The algebraic home for the regulator, as a central biquaternion norm, which [the RG article](the-renormalization-group-in-biquaternionic-form.html) constructs. The observation that the framework's single cutoff is $42$ orders of magnitude too coarse to be any one sector's physical cutoff.
 
-Imported. The three $\beta$ functions and their coefficients. The two- and three-loop running that locates the instability at $3.268\times10^{-9}$ and gives $\varpi_{\mathrm{cpl}}(M_{\mathrm{Pl}})=-0.014$. The pole-to-$\overline{\mathrm{MS}}$ top mass conversion. The bounce action and the lifetime criterion. The stability edge $m_{\mathrm{crit},t}=5.597\times10^{-18}$ and the metastability ceiling $5.816\times10^{-18}$.
+Imported. The three $\beta$ functions and their coefficients. The two- and three-loop running that locates the instability at $3.268\times10^{-9}$ and gives $\varpi_{\mathrm{cpl}}(m_P)=-0.014$. The pole-to-$\overline{\mathrm{MS}}$ top mass conversion. The bounce action and the lifetime criterion. The stability edge $m_{\mathrm{crit},t}=5.597\times10^{-18}$ and the metastability ceiling $5.816\times10^{-18}$.
 
 The ledger.
 
@@ -374,13 +379,13 @@ The ledger.
 |---|---|
 | $b_1=41/6$, $b_2=-19/6$, $b_3=-7$ | **Imported** one-loop coefficients |
 | $\Lambda_{\mathrm{Landau}}=5.882\times10^{21}$ | **Computed** here |
-| $g_{\mathrm Y}(M_{\mathrm{Pl}})=0.476$ | **Computed** here |
+| $g_{\mathrm Y}(m_P)=0.476$ | **Computed** here |
 | $\Lambda_{\mathrm{pole}}(\varpi_{\mathrm{cpl}})=1.111\times10^{5}$ | **Computed** here from $24\varpi_{\mathrm{cpl}}^2$ alone |
 | The triviality ceiling table, $4.705\times10^{-18}$ at the Planck scale | **Computed** here; the criterion stated |
 | $m_{\mathrm{meas},H}/m_{H,\max}=0.868$ | **Computed** here |
 | The three couplings at $m_P$, spread $0.028$ | **Computed** here |
 | $\beta_{\varpi_{\mathrm{cpl}}}$ decomposition, sum $-4.13$ | **Computed** here at one loop, convention stated |
-| $\varpi_{\mathrm{cpl}}=0$ at $3.268\times10^{-9}$, $\varpi_{\mathrm{cpl}}(M_{\mathrm{Pl}})=-0.014$ | **Imported**, three loops; the one-loop value differs and is not printed |
+| $\varpi_{\mathrm{cpl}}=0$ at $3.268\times10^{-9}$, $\varpi_{\mathrm{cpl}}(m_P)=-0.014$ | **Imported**, three loops; the one-loop value differs and is not printed |
 | $S_E=1880$, margin $10^{649}$ | **Computed** here from the imported $\varpi_{\mathrm{cpl}}$ |
 | $m_{\mathrm{crit},t}=5.598\times10^{-18}$, metastability to $5.816\times10^{-18}$ | **Imported** |
 | $4.546\times10^{-20}$ in $m_t$, equal to $4.6\sigma$ | **Computed** here |
@@ -400,7 +405,7 @@ The quartic's growth bounds the Higgs mass from above at every cutoff: $2.464\ti
 
 The three connection couplings almost meet: $0.476$, $0.504$, $0.490$ at $m_P$, a spread of $5.7\%$. They do not meet, and the framework cannot complete them, because the ceiling forbids any algebra above dimension four.
 
-The quartic itself turns negative, because $\beta_{\varpi_{\mathrm{cpl}}}$ is a difference of terms of order one: $-6y_t^4=-5.76$ against $+0.400+0.250+0.98$. That structure makes the answer a precision question, and the three-loop answer is $\varpi_{\mathrm{cpl}}=0$ at $3.268\times10^{-9}$ and $\varpi_{\mathrm{cpl}}(M_{\mathrm{Pl}})=-0.014$. A one-loop estimate gets the sign right and the scale wrong by orders of magnitude, which is why the corpus prints the order with the number.
+The quartic itself turns negative, because $\beta_{\varpi_{\mathrm{cpl}}}$ is a difference of terms of order one: $-6y_t^4=-5.76$ against $+0.400+0.250+0.98$. That structure makes the answer a precision question, and the three-loop answer is $\varpi_{\mathrm{cpl}}=0$ at $3.268\times10^{-9}$ and $\varpi_{\mathrm{cpl}}(m_P)=-0.014$. A one-loop estimate gets the sign right and the scale wrong by orders of magnitude, which is why the corpus prints the order with the number.
 
 The vacuum is metastable, not unstable. The bounce action is $S_E=1880$ against a threshold of about $440$, so $e^{S_E}=10^{816}$ against $H_0^{-4}=10^{167}$: a margin of $10^{649}$.
 

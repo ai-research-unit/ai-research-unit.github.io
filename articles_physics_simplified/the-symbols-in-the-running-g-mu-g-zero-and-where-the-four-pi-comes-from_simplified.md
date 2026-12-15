@@ -29,7 +29,7 @@ $dg/d\ln\mu=-\frac{g^{3}}{16\pi^{2}}b_0$: positive $b_0$ means the coupling fall
 
 ### 4. Where $16\pi^{2}$ comes from
 
-A loop carries $\int d^{d}k/(2\pi)^{d}$; the angular and radial measures leave $1/(4\pi)^{2}=1/16\pi^{2}$ behind in every logarithm. So the normalisation of the right-hand side is the statement *one loop*, not a group-theory fact. The lone $4\pi$ appears in two places only: in the loop-expansion parameter $g^{2}/16\pi^{2}$, which is $0.0046$ at $M_X$ and $0.0011$ at $M_P$, and as the strong-coupling boundary $g^{2}\sim4\pi$.
+A loop carries $\int d^{d}k$; the angular and radial measures leave $1/(4\pi)^{2}=1/16\pi^{2}$ behind in every logarithm. So the normalisation of the right-hand side is the statement *one loop*, not a group-theory fact. The lone $4\pi$ appears in two places only: in the loop-expansion parameter $g^{2}/16\pi^{2}$, which is $0.0046$ at $M_X$ and $0.0011$ at $m_P$, and as the strong-coupling boundary $g^{2}\sim4\pi$.
 
 ### 5. $g_0$: constant, per force, not measurable
 

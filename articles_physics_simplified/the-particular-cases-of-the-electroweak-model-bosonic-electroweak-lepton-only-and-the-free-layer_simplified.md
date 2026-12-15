@@ -7,7 +7,7 @@
 
 ## The Load-Bearing Ideas
 
-1. **Bosonic case:** keeps four gauge connections and one doublet, deletes twelve fermion species and Yukawa couplings; about five parameters; spectrum photon, $W^\pm,Z$, Higgs; anomaly-free because no chiral fermions.
+1. **Bosonic case:** keeps four gauge connections and one doublet, deletes twelve fermion species and Yukawa couplings; about five parameters; spectrum photon, $W_{\pm},Z$, Higgs; anomaly-free because no chiral fermions.
 2. **Lepton-only case:** deletes quarks but keeps leptons; $3Y_Q+Y_L=0$ and the cubic sum fail (cubic $=3/4$), so the gauge identity is broken; gravitational sum alone still vanishes; no colour factor.
 3. **Free layer:** deletes all vertices; keeps four vectors, twelve fermion species (colour multiplicity three as degeneracy) and one scalar; only masses remain as parameters; free and anomaly-free.
 4. **Shared structure:** all retain the four vector/connection slot structure and none has a colour gauge sector; colour multiplicity appears only in the free layer where quarks are present.
@@ -25,7 +25,7 @@ The following relations are the exact ones preserved from the full article; they
 | gauge content | four connections $W_{1},W_{2},W_{3},B$; twelve species; one doublet |
 | colour | multiplicity $3$ on quark sums only; no colour connection |
 | parameter count | $17=4+9+4$ in the broken basis |
-| Bosonic: four gauge fields, one doublet, no fermions; five parameters; consistent; spectrum photon, $W^\pm,Z$, Higgs; anomaly-free because no chiral matter. | preserved relation |
+| Bosonic: four gauge fields, one doublet, no fermions; five parameters; consistent; spectrum photon, $W_{\pm},Z$, Higgs; anomaly-free because no chiral matter. | preserved relation |
 | The bosonic case deletes the twelve fermion species and the Yukawa block. The remaining Lagrangian is the gauge kinetic term of four connections, the scalar kinetic term with the covariant derivative, and the scalar potential. | preserved relation |
 | The lepton-only case keeps the three generations of leptons ($L_L,e_R$) and deletes the quarks. It inherits the observed leptonic hypercharges $Y_L=-1/2$, $Y_e=-1$, and the gauge couplings. The anomaly conditions fail: $3Y_Q+Y_L\neq0$ and the cubic sum is $3/4\neq0$, while the gravitational–$\mathrm{U}(1)_Y$ condition alone still vanishes. | preserved relation |
 

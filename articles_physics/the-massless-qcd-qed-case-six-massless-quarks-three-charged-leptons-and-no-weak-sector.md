@@ -1,5 +1,8 @@
 # __The Massless QCD+QED Case: Six Massless Quarks, Three Charged Leptons and No Weak Sector__
 
+**Coupling convention.** The corpus unrationalized charges satisfy $e^2=\alpha_u$ and $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$. The rationalized amplitude couplings used in the mass, decay, vertex and gauge-self-interaction displays are $\hat e=2\sqrt2\pi e$, $\hat g=2\sqrt2\pi g$, $\hat g_{\mathrm Y}=2\sqrt2\pi g_{\mathrm Y}$, with $\hat e=\hat g\sin\theta_W=\hat g_{\mathrm Y}\cos\theta_W$. At $M_Z$: $e=0.03527$, $g=0.07335$, $g_{\mathrm Y}=0.04022$ and $\hat e=0.31339$, $\hat g=0.65174$, $\hat g_{\mathrm Y}=0.35742$.
+
+
 ----> <a href="../articles_physics_simplified/the-massless-qcd-qed-case-six-massless-quarks-three-charged-leptons-and-no-weak-sector_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
@@ -21,7 +24,7 @@ $$
 
 ## Field Content and Coupling
 
-The eight gluons carry colour, the photon couples with electric charge $eQ$; quarks are colour triplets and carry fractional electric charges $2/3$ and $-1/3$, charged leptons carry charge $-1$. There is no $W^\pm,Z$, no Higgs, no weak charged or neutral current and no fermion mass. The gauge couplings are $g_s$ and $e$; the theta term is a total derivative removed by an axial rephasing of the massless quarks. The theory is vector-like with respect to QED and QCD after summing the two chiralities of each massless fermion, so the local gauge anomalies cancel; the global chiral symmetry is broken spontaneously to give $35$ massless Goldstones.
+The eight gluons carry colour, the photon couples with electric charge $eQ$; quarks are colour triplets and carry fractional electric charges $2/3$ and $-1/3$, charged leptons carry charge $-1$. There is no $W_{\pm},Z$, no Higgs, no weak charged or neutral current and no fermion mass. The gauge couplings are $g_s$ and $e$; the theta term is a total derivative removed by an axial rephasing of the massless quarks. The theory is vector-like with respect to QED and QCD after summing the two chiralities of each massless fermion, so the local gauge anomalies cancel; the global chiral symmetry is broken spontaneously to give $35$ massless Goldstones.
 
 ## Chiral and Confining Dynamics
 
@@ -46,7 +49,7 @@ The theta angle is unphysical and removable; QCD confines and chiral symmetry br
 | Symbol | Meaning |
 |---|---|
 | $D_\mu$ | Covariant derivative, $\partial_\mu-ig_sT_{A}G_{A,\mu}-ieQA_\mu$ |
-| $Y^u,Y^d,Y^e$ | Yukawa matrices, all set to zero |
+| $Y_{u},Y_{d},Y_{e}$ | Yukawa matrices, all set to zero |
 | $g_s,e$ | Strong and electromagnetic couplings; no weak couplings |
 | $42$ | Massless Weyl components: six quark flavours with colour plus three charged leptons |
 | $v,m_h$ | Absent in this limit; no Higgs or electroweak scale |
@@ -69,7 +72,7 @@ In this review the derivation is separated from the result: first the logical st
 
 The statement of this article follows from the field content, the gauge group and the dimension-four census. The steps below make the chain explicit; each step is a finite algebraic or counting operation, not an appeal to a dynamical approximation.
 
-1. Delete the weak bosons $W^\pm,Z$, the Higgs doublet and all weak interactions from the Yukawa-free Standard Model.
+1. Delete the weak bosons $W_{\pm},Z$, the Higgs doublet and all weak interactions from the Yukawa-free Standard Model.
 2. Keep the eight gluons and the photon with gauge group $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{\mathrm{em}}$ and couplings $g_s$ and $e$, with $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$ inherited from the parent.
 3. Keep six massless quark flavours in colour triplets and three massless charged leptons; all quarks and leptons have zero mass because the Yukawa matrices are zero.
 4. Check local anomaly cancellation: the theory is vector-like with respect to QCD and QED after summing chiralities, and the massless quark chiral symmetry is broken spontaneously to give $35$ Goldstones.
@@ -110,14 +113,14 @@ The following audit is the shortest complete check that this article is consiste
 | check | what is verified | result |
 |---|---|---|
 | field content | gauge bosons, Weyl components, scalar doublet | $9$ gauge bosons (8 gluons + photon), $42$ massless Weyl components, no scalar doublet |
-| Yukawa sector | all Yukawa matrices set to zero | $Y^u=Y^d=Y^e=0$; no fermion mass and no $h\bar ff$ vertex |
+| Yukawa sector | all Yukawa matrices set to zero | $Y_{u}=Y_{d}=Y_{e}=0$; no fermion mass and no $h\bar ff$ vertex |
 | parameter count | independent continuous parameters | two: $g_s,e$ |
 | quantum consistency | anomalies and Ward identities | vector-like after summing chiralities, so local gauge anomalies cancel; BRST/Slavnov–Taylor identities hold |
 | limits | deformations to parents and neighbours | restoring weak sector and Higgs gives the full Yukawa-free Standard Model; this limit has two couplings |
 | field content | massless QCD+QED sector | eight gluons, photon, six massless quarks, three charged leptons |
 | parameters and theta | couplings and chiral symmetry | two couplings $g_s,e$; theta removed; $35$ massless Goldstones; $b_3=-7$ |
 
-The audit is not a repetition of the summary: each row tests a different risk. The field-content row catches a spurious weak boson, Higgs or scalar doublet; it fixes eight gluons, one photon, six massless quarks and three charged leptons. The Yukawa row catches a fermion mass term, which would break the exact massless chiral limit. The parameter row checks that only $g_s$ and $e$ are counted and that $\Lambda_{\mathrm{QCD}}$ is generated by dimensional transmutation rather than being independent. The quantum row checks that the theory is vector-like after summing chiralities, so the local gauge anomalies cancel without a Witten test. The limits row checks that restoring the weak bosons and Higgs returns the full five-parameter Yukawa-free Standard Model, and that $g_s\to0$ gives massless QED with the same charged matter. None of the rows requires an assumption beyond $Y^u=Y^d=Y^e=0$ and the weak-sector-free field content.
+The audit is not a repetition of the summary: each row tests a different risk. The field-content row catches a spurious weak boson, Higgs or scalar doublet; it fixes eight gluons, one photon, six massless quarks and three charged leptons. The Yukawa row catches a fermion mass term, which would break the exact massless chiral limit. The parameter row checks that only $g_s$ and $e$ are counted and that $\Lambda_{\mathrm{QCD}}$ is generated by dimensional transmutation rather than being independent. The quantum row checks that the theory is vector-like after summing chiralities, so the local gauge anomalies cancel without a Witten test. The limits row checks that restoring the weak bosons and Higgs returns the full five-parameter Yukawa-free Standard Model, and that $g_s\to0$ gives massless QED with the same charged matter. None of the rows requires an assumption beyond $Y_{u}=Y_{d}=Y_{e}=0$ and the weak-sector-free field content.
 
 ### Limits and Degenerations
 

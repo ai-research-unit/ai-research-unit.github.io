@@ -76,10 +76,10 @@ Although shock formation does not occur in vacuum, the biquaternionic framework 
 Let $S$ be a three-dimensional surface in $\mathbb{R}^3$ at a fixed time, or a general three-dimensional hypersurface in spacetime. Let $[\,\cdot\,]_S$ denote the jump of a quantity across $S$: for a field $\tilde{F}$ that is discontinuous on $S$,
 
 $$
-[\tilde{F}]_S = \tilde{F}^+ - \tilde{F}^-,
+[\tilde{F}]_S = \tilde{F}_{+} - \tilde{F}_{-},
 $$
 
-where $\tilde{F}^+$ and $\tilde{F}^-$ are the limiting values on the two sides of $S$.
+where $\tilde{F}_{+}$ and $\tilde{F}_{-}$ are the limiting values on the two sides of $S$.
 
 The distributional derivative of a discontinuous function acquires a surface term. Let $\tilde U_{\mathrm n}$ be the unit normal to $S$ in the $i r'_t$ convention, $\tilde U_{\mathrm n} = i\digamma_{\mathrm{wav},t}\,e_t + \vec u$ with $\digamma_{\mathrm{wav},t}^2 + \lvert\vec u\rvert^2 = 1$, and let $\delta_S$ be the surface delta distribution. For a spatial surface $\digamma_{\mathrm{wav},t} = 0$, and the normal is the pure $\vec u$. Then
 
@@ -123,7 +123,7 @@ The wave-front condition implies that the jump $[\tilde{F}]_S$ has a specific st
 
 ### A Constant Zeroth-Order Term Does Not Change the Jump Condition
 
-The derivation above uses the homogeneous biquaternionic Maxwell equation: a first-order operator and no zeroth-order term. The biquaternionic wave equations of the electro-gravimagnetic programme carry one, and it is worth recording that a **constant** zeroth-order term leaves the jump condition untouched. Write the biwave equation as $D^{+}_F B = G$ with $D^{+}_F = \vec\nabla_{+} + f + F$, $\vec\nabla_{+} = \partial/\partial\tau + i\nabla$, $f$ a scalar and $F$ a constant vector, and $B = B H$ the field extended across the front by a step. Only the derivative produces a layer, because the zeroth-order term contains the field and not its derivative:
+The derivation above uses the homogeneous biquaternionic Maxwell equation: a first-order operator and no zeroth-order term. The biquaternionic wave equations of the electro-gravimagnetic programme carry one, and it is worth recording that a **constant** zeroth-order term leaves the jump condition untouched. Write the biwave equation as $D_{+,F} B = G$ with $D_{+,F} = \vec\nabla_{+} + f + F$, $\vec\nabla_{+} = \partial/\partial\tau + i\nabla$, $f$ a scalar and $F$ a constant vector, and $B = B H$ the field extended across the front by a step. Only the derivative produces a layer, because the zeroth-order term contains the field and not its derivative:
 
 $$
 \vec\nabla_{+} B = \{\vec\nabla_{+} B\} + \{n_0 + i\vec u\}\circ[B]_F\,\delta_F ,

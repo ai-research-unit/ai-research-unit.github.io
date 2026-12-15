@@ -34,7 +34,7 @@ The first term is the free massive particle; the middle terms couple the electri
 
 **The colour charge.** $Q_{a}$ is a vector in the adjoint of $\mathrm{SU}(3)$, normalised so that $Q_{a}Q_{a}=\sum_aQ_{a}Q_{a}$ is a constant of motion. For an isolated quark it is in the fundamental rather than the adjoint; the adjoint notation here is the classical limit in which the colour charge is treated as an eight-component c-number variable. A quark-line colour charge is a $\mathrm{SU}(3)$ matrix; its adjoint component pushes the particle in the colour-electric and colour-magnetic fields.
 
-**No scalar, no weak force.** There is no scalar force term and no weak interaction term. The particle is not coupled to $W^\pm$, $Z$, or a scalar; nor is there a neutrino worldline in the category.
+**No scalar, no weak force.** There is no scalar force term and no weak interaction term. The particle is not coupled to $W_{\pm}$, $Z$, or a scalar; nor is there a neutrino worldline in the category.
 
 ## The Two Force Terms
 
@@ -83,7 +83,7 @@ is conserved because $f_{abc}$ is antisymmetric in $a,c$. The colour charge rota
 ## The Fields Acting on the Particle
 
 The force equation is coupled to the field equations of [The Field Equation of QCD+QED](the-field-equation-of-qcd-plus-qed-yang-mills-with-a-colour-current-and-maxwell-with-an-electric-current.html). In the test-particle approximation the fields are fixed external solutions:
-- the photon field is the Maxwell solution, e.g. the Coulomb field $A_0=eQ_{\mathrm{tot}}/(4\pi r)$ for a static charge;
+- the photon field is the Maxwell solution, e.g. the Coulomb field $A_0=eQ_{\mathrm{tot}}/r$ for a static charge;
 - the gluon field is a solution of the Yang–Mills equation, e.g. a weak plane wave or (in Euclidean signature) an instanton.
 
 The backreaction is included by retaining the currents $J_{a,\nu}$ and $J_{\mathrm{em},\nu}$ in the field equations. For a system of particles the colour current is $J_{a,\nu}(x)=\sum_i g_s Q_{i,a}\dot x_{i,\nu}\delta^{(3)}(\mathbf x-\mathbf x_i)$ (with the appropriate proper-time factor) and the electric current is $J_{\mathrm{em},\nu}(x)=\sum_i eQ_{\mathrm{em},i}\dot x_{i,\nu}\delta^{(3)}(\mathbf x-\mathbf x_i)$.

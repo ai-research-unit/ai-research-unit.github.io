@@ -30,7 +30,7 @@ $$
 The density with the spinor's lower components integrated out: a two-component quark in an instantaneous potential. The three substitutes are three other models, not three ways of stating this one.
 
 ### 2. Symmetry: the labels without the dynamics
-Angular momentum, parity, charge conjugation and the flavour algebra give every state's $J^{PC}$ and the degeneracies the dynamics must break. It restores the relativistic bookkeeping the two-component spinor hides, and it prints no mass and no coefficient.
+Angular momentum, parity, charge conjugation and the flavour algebra give every state's $J_{PC}$ and the degeneracies the dynamics must break. It restores the relativistic bookkeeping the two-component spinor hides, and it prints no mass and no coefficient.
 
 ### 3. The lattice: the dynamics without the analytic potential
 The path integral on a grid with spacing $a$: parameter $a\Lambda$, bare coupling at the cutoff. It restores pair creation, because the lattice fermion has both components and the determinant is kept. It prints the spectrum, the string tension and matrix elements.

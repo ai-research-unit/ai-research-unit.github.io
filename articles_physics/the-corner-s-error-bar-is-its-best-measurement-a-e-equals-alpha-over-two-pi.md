@@ -22,11 +22,11 @@ $$
 \boxed{\;
 a_e=\alpha_u=1.1614\times10^{-3},
 \qquad
-a_e^{\mathrm{meas}}=1.159652\times10^{-3},
+a_{\mathrm{meas},e}=1.159652\times10^{-3},
 \qquad
-\frac{a_e^{\mathrm{meas}}}{\alpha_u}=0.9985,
+\frac{a_{\mathrm{meas},e}}{\alpha_u}=0.9985,
 \qquad
-a_e^{\mathrm{meas}}-\alpha_u=-1.76\times10^{-6}
+a_{\mathrm{meas},e}-\alpha_u=-1.76\times10^{-6}
 \;}
 $$
 
@@ -221,7 +221,7 @@ error bar, read as a fraction of the one-loop term, is $0.15\%$ and is measured 
 | $a_e$ | the electron's anomalous moment, $(g-2)/2$ |
 | $t$ | the loop weight $2\alpha_u=2.3228\times10^{-3}$ |
 | $a_e^{(1)}$ | the one-loop term $\alpha_u=1.1614\times10^{-3}$ |
-| $a_e^{\mathrm{meas}}$ | the measured anomaly, $1.159652\times10^{-3}$ |
+| $a_{\mathrm{meas},e}$ | the measured anomaly, $1.159652\times10^{-3}$ |
 | $c_n$ | the $n$-loop coefficient in the expansion in $t$ |
 
 ## Further Reading

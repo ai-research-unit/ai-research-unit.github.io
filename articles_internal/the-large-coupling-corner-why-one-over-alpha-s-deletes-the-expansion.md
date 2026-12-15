@@ -1,5 +1,6 @@
 # __The Large-Coupling Corner: Why $1/\alpha_s\to0$ Deletes the Expansion, and What Lives Where $\alpha_s$ Is of Order One__
 
+
 We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 
 Internal working note. No menu links it and no sitemap lists it. Companion to *The Approximations of the Standard
@@ -461,7 +462,7 @@ and the discretisation error falls as $a^{2}\Lambda_{QCD}^{2}\approx(0.30\times0
 ### 7.12 The hadronic vacuum polarisation
 
 The muon's anomalous moment receives a quark-loop contribution that is entirely non-perturbative at the relevant
-momenta. It is computed from $e^{+}e^{-}$ data or from the lattice, and the two differ at the few-per-mille level of
+momenta. It is computed from $e_{+}e_{-}$ data or from the lattice, and the two differ at the few-per-mille level of
 the term — enough to change the significance of the measured discrepancy. **The example proves the corner is needed
 by a perturbative calculation**, and that its error propagates into a precision measurement.
 
@@ -526,7 +527,7 @@ Above $M_{VR}$ the same corner is empty.
 | the group | $\mathrm{SU}(3)_c$ | $\mathrm{SU}(4)$ |
 | $b_0$ | $7$ to $9$ | positive |
 | the coupling at the phase's own scale | grows toward the infrared | small, and stays small |
-| the instanton weight inside the window | reaches $10^{-3}$ at $9.8028\times10^{-21}$ | between $10^{-47}$ and $10^{-202}$ |
+| the instanton weight inside the window | reaches $10^{-3}$ at $9.8028\times10^{-21}$ | between $10^{-47}$ and $10^{-207}$ |
 | the corner | full | empty |
 
 **The note's sentence, and what it means.** "Above $M_{VR}$ the corner is empty, because asymptotic freedom puts the
@@ -599,7 +600,7 @@ the measure of how little the perturbative machinery can say here.
 ## Further Reading
 
 - [The Large-Coupling Corner: The Non-Perturbative Limit and What It Refuses](Archives/Approximations/the-large-coupling-corner-the-non-perturbative-limit-and-what-it-refuses.html). The one-page statement of this corner, with $\theta$, confinement and the three methods.
-- [The Large-Coupling Corner Above $M_{\mathrm{VR}}$: An Empty Corner, the Removable Angle, and the Weight Between $10^{-47}$ and $10^{-202}$](Archives/Approximations/the-large-coupling-corner-above-m-c-the-removable-angle-and-the-weight-between-ten-to-the-minus-forty-seven-and-ten-to-the-minus-two-hundred-and-two.html). The mirror, where the corner is empty.
+- [The Large-Coupling Corner Above $M_{\mathrm{VR}}$: An Empty Corner, the Removable Angle, and the Weight Between $10^{-47}$ and $10^{-207}$](Archives/Approximations/the-large-coupling-corner-above-m-c-the-removable-angle-and-the-weight-between-ten-to-the-minus-forty-seven-and-ten-to-the-minus-two-hundred-and-two.html). The mirror, where the corner is empty.
 - [Mean Field: The Large-$N$ Corner and the Fluid That Comes Out](Archives/Approximations/mean-field-the-large-n-corner-and-the-fluid-that-comes-out.html). The third controlled method, and its $1/3$.
 - [The Approximations of the Standard Model](approximations-of-the-standard-model.html). The seven corners, of which this is row 7, and the budget in §6.
 - [The Derivative Cut: What $p/\Lambda\to0$ Deletes](the-derivative-cut-what-p-over-lambda-deletes-and-the-one-symbol-the-standard-model-cannot-value.html). The corner that looks up, and the other $\Lambda$.

@@ -9,7 +9,7 @@
 how the exchanged gluon's momentum scales with the small parameter, and this article separates the two modes that matter.
 
 **The term it exploits.** The propagator's denominator in the corner's kinematics. A gluon whose minus component
-scales as $\lambda^2$ has a virtuality of order $\lambda^4$ and propagates a long way in $x^+$; a gluon whose components
+scales as $\lambda^2$ has a virtuality of order $\lambda^4$ and propagates a long way in $x_{+}$; a gluon whose components
 all scale as $\lambda$ has virtuality $\lambda^2$ and is local.
 
 **The number it prints.** The two virtualities' ratio is $\lambda^2$, which at $\lambda=0.1$ is $0.01$: the Glauber
@@ -22,7 +22,7 @@ Glauber gluon as an on-shell particle: it is off-shell by $\lambda^4$, which is 
 **The answer.**
 
 $$
-\boxed{\;\text{Glauber: }(k^+,k^-,k_\perp)\sim(\lambda^2,\lambda^2,\lambda),\quad k^2\sim\lambda^4;
+\boxed{\;\text{Glauber: }(k_{+},k_{-},k_\perp)\sim(\lambda^2,\lambda^2,\lambda),\quad k^2\sim\lambda^4;
 \qquad \text{Coulomb: }(\lambda,\lambda,\lambda),\quad k^2\sim\lambda^2;\qquad
 \frac{k^2_{\text{G}}}{k^2_{\text{C}}}=\lambda^2=0.01\;}
 $$
@@ -34,9 +34,9 @@ $(+, -, \perp)$; $\lambda=0.1$ gives the quoted ratio. Colour indices are import
 
 **The mode's scaling.** A gluon exchanged between two fast partons carries a small plus component, a small minus
 component of the same order, and a transverse component of order $\lambda$. The virtuality is
-$k^2=2k^+k^- - k_\perp^2\sim\lambda^4$, so the gluon is much closer to on-shell than its transverse momentum suggests.
+$k^2=2k_{+}k_{-} - k_\perp^2\sim\lambda^4$, so the gluon is much closer to on-shell than its transverse momentum suggests.
 
-**Why that makes it long-range.** The propagation length in $x^+$ is $1/k^-$, which is large: the gluon lives across the
+**Why that makes it long-range.** The propagation length in $x_{+}$ is $1/k_{-}$, which is large: the gluon lives across the
 whole target. So one exchange is not local, and the exchanges at different points add coherently. That coherence is what
 produces the Wilson line.
 
@@ -134,14 +134,14 @@ matrices the exchanges carry.
    parameter.
 2. **The Coulomb virtuality.** $2\lambda\cdot\lambda-\lambda^2=\lambda^2$: two powers.
 3. **The ratio.** $\lambda^4/\lambda^2=\lambda^2=0.01$ at $\lambda=0.1$.
-4. **The range.** $1/k^-=1/\lambda^2=100$ in units of the transverse scale at $\lambda=0.1$: a hundred times the target's
+4. **The range.** $1/k_{-}=1/\lambda^2=100$ in units of the transverse scale at $\lambda=0.1$: a hundred times the target's
    transverse size.
 5. **The Coulomb range.** $1/\lambda=10$: ten times, and short against the target.
 6. **The colours.** Eight generators, imported.
 
 ## Summary
 
-The corner's solutions separate into two modes. The Glauber gluon has $(k^+,k^-,k_\perp)\sim(\lambda^2,\lambda^2,\lambda)$
+The corner's solutions separate into two modes. The Glauber gluon has $(k_{+},k_{-},k_\perp)\sim(\lambda^2,\lambda^2,\lambda)$
 and virtuality $\lambda^4$; the Coulomb mode has all components of order $\lambda$ and virtuality $\lambda^2$. The ratio
 is $\lambda^2=0.01$.
 
@@ -156,7 +156,7 @@ emission. The mode is exchanged, and its off-shellness is small but not zero.
 | Symbol | Meaning |
 |---|---|
 | $\lambda$ | the small transverse scale |
-| $k^\pm$ | light-cone momentum components |
+| $k_{\pm}$ | light-cone momentum components |
 | $k^2$ | the virtuality |
 | Glauber | the $(\lambda^2,\lambda^2,\lambda)$ mode |
 | Coulomb | the $(\lambda,\lambda,\lambda)$ mode |

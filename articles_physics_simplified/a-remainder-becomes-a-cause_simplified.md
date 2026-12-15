@@ -32,8 +32,8 @@ the right size?", and the two answers are different sentences built from the sam
    evaluated on fifteen connections, four Dirac fields and sixteen scalars gives $34/3$. The deletion removes no
    field, so the count is unchanged.
 
-2. **The two figures are one run, not a band.** $1/\alpha_{4}$ climbs from $17.2$ to $74.2$, so $\alpha_{4}/\pi$ falls
-   from $1.85\%$ at $M_{X}$ to $0.43\%$ at $M_{P}$. "Between $0.4\%$ and $2\%$" mistakes a function of energy for an
+2. **The two figures are one run, not a band.** $1/\alpha_{4}$ climbs from $17.2$ to $75.9$, so $\alpha_{4}/\pi$ falls
+   from $1.85\%$ at $M_{X}$ to $0.42\%$ at $M_{P}$. "Between $0.4\%$ and $2\%$" mistakes a function of energy for an
    uncertainty.
 
 3. **A remainder is what is left when the leading term is right.** Calling the number a remainder is a claim that the
@@ -56,7 +56,7 @@ the right size?", and the two answers are different sentences built from the sam
 ## What Is Not Claimed
 
 - It is not claimed that the number changes, or that the loop term is large. $b_{0}$, $1/\alpha_{4}$, $1.85\%$ and
-  $0.43\%$ are all the parent's, and the term is small in coupling while decisive in consequence.
+  $0.42\%$ are all the parent's, and the term is small in coupling while decisive in consequence.
 - It is not claimed that the case computes a new coupling or a new representation count. Only the object the number
   is compared with has changed.
 - It is not claimed that the classical limit is inaccurate. It is accurate and empty; the two are different.

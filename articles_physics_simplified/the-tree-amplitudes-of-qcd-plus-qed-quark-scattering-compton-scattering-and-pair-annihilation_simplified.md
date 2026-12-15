@@ -32,10 +32,10 @@ For $g q\to g q$, the two diagrams carry $(T_{a}T_{b})_{ij}$ and $(T_{b}T_{a})_{
 - $q\bar q\to\gamma\gamma$: $t$- and $u$-channel quark exchange only, amplitude $\propto e^2Q_f^2$, colour $\delta_{ij}$.
 - $q\bar q\to gg$: $t$- and $u$-channel quark exchange (*$g_s^2$*, factors $(T_{a}T_{b})_{ij}$, $(T_{b}T_{a})_{ij}$) plus an $s$-channel gluon via the three-gluon vertex (*$g_s^2$*, factor $f_{abc}T_{c,ij}$); the sum is gauge invariant and carries $C_A$ terms.
 - $q\bar q\to g\gamma$: only $t$- and $u$-channel quark exchanges, amplitude $\propto g_s eQ_fT_{a,ij}$, colour-averaged factor $C_F=\tfrac43$.
-- $e^+e^-\to\mu^+\mu^-$: photon $s$-channel only, $\overline{|\mathcal M|^2}=2e^4(t^2+u^2)/s^2$; no gluon channel because leptons are colour singlets.
+- $e_{+}e_{-}\to\mu_{+}\mu_{-}$: photon $s$-channel only, $\overline{|\mathcal M|^2}=2e^4(t^2+u^2)/s^2$; no gluon channel because leptons are colour singlets.
 
 ### 4. Order counting and trace checks
-Orders: $q\bar q\to\gamma$ ($e$), $\to g$ ($g_s$), $\to g\gamma$ ($g_se$), $\to\gamma\gamma$ ($e^2$), $\to gg$ ($g_s^2$); $e^+e^-\to\mu^+\mu^-$ ($e^2$); Compton ($e^2$). Key traces: $\mathrm{Tr}(T_{a})=0$, $\mathrm{Tr}(T_{a}T_{b})=\tfrac12\delta_{ab}$, $\sum_\psi N_cQ_\psi^2=8$.
+Orders: $q\bar q\to\gamma$ ($e$), $\to g$ ($g_s$), $\to g\gamma$ ($g_se$), $\to\gamma\gamma$ ($e^2$), $\to gg$ ($g_s^2$); $e_{+}e_{-}\to\mu_{+}\mu_{-}$ ($e^2$); Compton ($e^2$). Key traces: $\mathrm{Tr}(T_{a})=0$, $\mathrm{Tr}(T_{a}T_{b})=\tfrac12\delta_{ab}$, $\sum_\psi N_cQ_\psi^2=8$.
 
 ### 5. Absence checks
 No photon self-vertex, no mixed photon–gluon vertex, no $W/Z$, no scalar exchange, no CKM factor, no neutrino leg.

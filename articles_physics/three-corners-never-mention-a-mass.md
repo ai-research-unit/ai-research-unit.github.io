@@ -80,7 +80,7 @@ of the eleven rows has dimension four or less, and the absence of a Pauli term, 
 at five, a four-fermion term and an $F^{3}$ at six are all consequences of cutting above dimension four. In the case
 the list has ten rows, because a mass row was deleted. **The statement is unweakened**: no row was ever above the cut,
 so cutting at four removes nothing that is now present and the surviving ten are the parent's ten after the deletion.
-The error is $(E/\Lambda)^{2}$, equal to $3.6\times10^{-28}$ if $\Lambda$ is the Planck mass, and $\Lambda$ is still
+The error is $(E/\Lambda)^{2}$, equal to $5.8\times10^{-29}$ if $\Lambda$ is the Planck mass, and $\Lambda$ is still
 unpaid, because it is not a parameter of the phase.
 
 **Corner 4, the mean field.** $N=4$, so $1/N=25\%$ is not small, and the corner's "error" is not the size of a
@@ -94,7 +94,7 @@ bar and its content is the instanton weight.
 | scale | $1/g_{4}$ | $e^{-8\pi^{2}/g_{4}^{2}}$ |
 | --- | --- | --- |
 | $M_{X}$ | $1.17$ | $9.0\times10^{-48}$ |
-| $M_{P}$ | $2.43$ | $7.4\times10^{-203}$ |
+| $M_{P}$ | $2.46$ | $1.0\times10^{-207}$ |
 | QCD at $m_{Z}$, for scale | --- | $7.5\times10^{-24}$ |
 
 **The only number of the nine the deletion cannot touch.** Corner 5 is built from $g_{4}$ alone: no row, no mass, no
@@ -125,7 +125,7 @@ the part no parameter mentions.
 **Why the bar stands, in one line of arithmetic.** The bar is one power of $\alpha_{4}$, and $\alpha_{4}$'s running is
 fixed by $b_{0}=\tfrac{11}{3}C_{A}-\tfrac43T_{R}N_{f}-\tfrac16T_{S}n_{s}$. That is a count of representations — the
 adjoint, the fermions, the scalars — and a scalar mass is not a representation. So $b_{0}=34/3$ before and after, and
-$\alpha_{4}/\pi=1.85\%$ at $M_{X}$ falling to $0.43\%$ at the Planck mass, in both models.
+$\alpha_{4}/\pi=1.85\%$ at $M_{X}$ falling to $0.42\%$ at the Planck mass, in both models.
 
 **Why the scalar coefficient stands, in one line of algebra.** The coefficient is
 $36\lambda_{1}^{2}/64\pi^{2}=9\lambda_{1}^{2}/16\pi^{2}$, built from the quartic and the number of scalars, and

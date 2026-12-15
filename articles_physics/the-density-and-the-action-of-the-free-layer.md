@@ -1,5 +1,8 @@
 # __The Density and the Action of the Free Layer: The Four Lines and the Quadratic Action__
 
+**Coupling convention.** The corpus unrationalized charges satisfy $e^2=\alpha_u$ and $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$. The rationalized amplitude couplings used in the mass, decay, vertex and gauge-self-interaction displays are $\hat e=2\sqrt2\pi e$, $\hat g=2\sqrt2\pi g$, $\hat g_{\mathrm Y}=2\sqrt2\pi g_{\mathrm Y}$, with $\hat e=\hat g\sin\theta_W=\hat g_{\mathrm Y}\cos\theta_W$. At $M_Z$: $e=0.03527$, $g=0.07335$, $g_{\mathrm Y}=0.04022$ and $\hat e=0.31339$, $\hat g=0.65174$, $\hat g_{\mathrm Y}=0.35742$.
+
+
 ----> <a href="../articles_physics_simplified/the-density-and-the-action-of-the-free-layer_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
@@ -19,10 +22,10 @@ $$
 =-\tfrac14\sum_{a=1}^{8}G_{a,\mu\nu}G_{a,\mu\nu}
 -\tfrac14F_{\mu\nu}F_{\mu\nu}
 -\tfrac14Z_{\mu\nu}Z_{\mu\nu}
--\tfrac12W^+_{\mu\nu}W^-_{\mu\nu}
+-\tfrac12W_{+,\mu\nu}W_{-,\mu\nu}
 +\tfrac12\partial_\mu h\,\partial_\mu h-\tfrac12m_h^2h^2
 -\sum_f\sum_{\mu}\bar{\tilde{Ξ}}_f\,\vec e_{\mu}\,(\partial_{\mu}\tilde{Ξ}_f)\,\vec e_{\mathrm{spt}(\mu)} - \sum_f m_f\bar{\tilde{Ξ}}_f\tilde{Ξ}_f
-+M_W^2W^+_\mu W^-_\mu+\tfrac12M_Z^2Z_\mu Z_\mu .\;}
++M_W^2W_{+,\mu} W_{-,\mu}+\tfrac12M_Z^2Z_\mu Z_\mu .\;}
 $$
 
 Every term is quadratic; every coefficient is a mass or a normalisation; no coupling appears. The four lines are the
@@ -47,8 +50,8 @@ $$
 \mathcal L_1=-\tfrac14\sum_{a=1}^{8}G_{a,\mu\nu}G_{a,\mu\nu}
 -\tfrac14F_{\mu\nu}F_{\mu\nu}
 -\tfrac14Z_{\mu\nu}Z_{\mu\nu}
--\tfrac12W^+_{\mu\nu}W^-_{\mu\nu}
-+M_W^2W^+_\mu W^-_\mu+\tfrac12M_Z^2Z_\mu Z_\mu .
+-\tfrac12W_{+,\mu\nu}W_{-,\mu\nu}
++M_W^2W_{+,\mu} W_{-,\mu}+\tfrac12M_Z^2Z_\mu Z_\mu .
 $$
 
 The curvatures are built from the ordinary derivative, because the connection has been set to zero. The gluon
@@ -58,7 +61,7 @@ The $Z$ and photon curvatures are Abelian from the start.
 
 The coefficients $\tfrac14$ and $\tfrac12$ are the normalisations of the generators and the complex-field
 normalisation. The mass terms carry $M_W^2$ and $\tfrac12M_Z^2$, and the relative $\tfrac12$ is the same complex-field
-normalisation: $W^\pm$ is complex, $Z$ is real.
+normalisation: $W_{\pm}$ is complex, $Z$ is real.
 
 **The fermion line.** The fermion line is the sum of the twelve Dirac kinetic terms and masses:
 
@@ -120,7 +123,7 @@ The stress is the sum of the three lines' stresses. The gauge line's stress is
 $$
 T^{(\mathrm g)}_{\mu\nu}
 =-G_{a,\mu\alpha}G_{a,\nu\alpha}-\tfrac14\eta_{\mu\nu}G^2
--W^+_{\mu\alpha}W^-_{\nu\alpha}-\tfrac12\eta_{\mu\nu}W^+W^-
+-W_{+,\mu\alpha}W_{-,\nu\alpha}-\tfrac12\eta_{\mu\nu}W_{+}W_{-}
 +\cdots,
 $$
 
@@ -200,7 +203,7 @@ The four equations are:
 | field | the equation |
 |---|---|
 | photon, gluons | $\partial_\mu F_{\mu\nu}=0$ |
-| $W^\pm$, $Z$ | $\partial_\mu F_{\mu\nu}+M^2A_\nu=0$ |
+| $W_{\pm}$, $Z$ | $\partial_\mu F_{\mu\nu}+M^2A_\nu=0$ |
 | fermions | $(-\sum_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}\partial_{\mu}-m_f)\tilde{Ξ}_f=0$ |
 | scalar | $(\Box-m_h^2)h=0$ |
 
@@ -261,7 +264,7 @@ decides the masses and the kinetic terms and nothing else.
 | symbol | meaning |
 |---|---|
 | $\mathcal L_1,\mathcal L_{1/2},\mathcal L_0$ | the gauge, fermion and scalar lines |
-| $G_{a,\mu\nu},F_{\mu\nu},Z_{\mu\nu},W^\pm_{\mu\nu}$ | the gauge curvatures |
+| $G_{a,\mu\nu},F_{\mu\nu},Z_{\mu\nu},W_{\pm,\mu\nu}$ | the gauge curvatures |
 | $M_W,M_Z,m_f,m_h$ | the masses |
 | $S_{\mathrm{free}}$ | the free action |
 | $T_{\mu\nu}$ | the stress |

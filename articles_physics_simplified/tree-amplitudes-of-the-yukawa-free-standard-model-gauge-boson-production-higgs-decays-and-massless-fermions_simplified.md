@@ -1,5 +1,8 @@
 # __Tree Amplitudes of the Yukawa-Free Standard Model: Gauge Boson Production, Higgs Decays and Massless Fermions__ (simplified)
 
+**Coupling convention.** The corpus unrationalized charges satisfy $e^2=\alpha_u$ and $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$; the rationalized amplitude couplings used in the mass, decay, vertex and gauge-self-interaction displays are $\hat e=2\sqrt2\pi e$, $\hat g=2\sqrt2\pi g$, $\hat g_{\mathrm Y}=2\sqrt2\pi g_{\mathrm Y}$, so $\hat e=\hat g\sin\theta_W=\hat g_{\mathrm Y}\cos\theta_W$.
+
+
 ----> <a href="../articles_physics/tree-amplitudes-of-the-yukawa-free-standard-model-gauge-boson-production-higgs-decays-and-massless-fermions.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
@@ -9,7 +12,7 @@
 
 1. **Gauge production.** $q\bar q\to W,Z,\gamma,g$ and gluon fusion present; no CKM factor.
 2. **Diboson scattering.** Longitudinal unitarity restored by Higgs exchange with Standard Model couplings.
-3. **Higgs decays.** $h\to W^+W^-,ZZ$ present above threshold; $h\to f\bar f=0$.
+3. **Higgs decays.** $h\to W_{+}W_{-},ZZ$ present above threshold; $h\to f\bar f=0$.
 4. **Gluons.** $h\to gg$ has no tree coupling and no Yukawa-induced loop.
 5. **Fermion scattering.** Photon, $Z$, $W$ and gluon exchange; all legs massless.
 6. **Absent states.** No top-pair or other massive-fermion final state.

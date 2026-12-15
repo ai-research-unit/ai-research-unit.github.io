@@ -82,7 +82,7 @@ What can be established without evaluating them is the pattern, and the pattern 
 The self-energy, and the vanishing.
 
 $$
-\Sigma(p)\ \propto\ y^{2}\int\frac{d^{4}k}{(2\pi)^{4}}\,\frac{\mathbb M(\bar\Xi)}{(k^{2}-m^{2})\bigl((p-k)^{2}-m^{2}\bigr)}=0
+\Sigma(p)\ \propto\ y^{2}\int d^{4}k\,\,\frac{\mathbb M(\bar\Xi)}{(k^{2}-m^{2})\bigl((p-k)^{2}-m^{2}\bigr)}=0
 \qquad\text{because } \mathbb M(0)=0 .
 $$
 

@@ -1,5 +1,8 @@
 # __The Bosonic Electroweak Fluid: The Gauge and Scalar Charts and the Multi-Fluid Rule__
 
+**Coupling convention.** The corpus unrationalized charges satisfy $e^2=\alpha_u$ and $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$. The rationalized amplitude couplings used in the mass, decay, vertex and gauge-self-interaction displays are $\hat e=2\sqrt2\pi e$, $\hat g=2\sqrt2\pi g$, $\hat g_{\mathrm Y}=2\sqrt2\pi g_{\mathrm Y}$, with $\hat e=\hat g\sin\theta_W=\hat g_{\mathrm Y}\cos\theta_W$. At $M_Z$: $e=0.03527$, $g=0.07335$, $g_{\mathrm Y}=0.04022$ and $\hat e=0.31339$, $\hat g=0.65174$, $\hat g_{\mathrm Y}=0.35742$.
+
+
 ----> <a href="../articles_physics_simplified/the-bosonic-electroweak-fluid-the-gauge-and-scalar-charts-and-the-multi-fluid-rule_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
@@ -21,11 +24,11 @@ H=\rho\,U\chi_0,\quad
 \text{4 gauge fluids}+1\text{ scalar fluid}.\;}
 $$
 
-The gauge chart carries the four vorticities of $W^\pm,Z,A$; the scalar chart carries the modulus density $\rho^2$; the phase directions are pure gauge and are absorbed by the massive vectors.
+The gauge chart carries the four vorticities of $W_{\pm},Z,A$; the scalar chart carries the modulus density $\rho^2$; the phase directions are pure gauge and are absorbed by the massive vectors.
 
 ## The Gauge Chart
 
-In the broken basis the four connections are $W^\pm_\mu$, $Z_\mu$ and $A_\mu$. Their field strengths are the four vorticities. The currents are those of the scalar doublet:
+In the broken basis the four connections are $W_{\pm,\mu}$, $Z_\mu$ and $A_\mu$. Their field strengths are the four vorticities. The currents are those of the scalar doublet:
 
 $$
 J_{a,\mu}=i\Bigl[H^\dagger\frac{\tau_{a}}{2}D_{\mu} H-(D_{\mu} H)^\dagger\frac{\tau_{a}}{2}H\Bigr],
@@ -69,7 +72,7 @@ p=\frac12\dot\rho^{\,2}-V(\rho),\qquad
 w=\frac{\frac12\dot\rho^{\,2}-V}{\frac12\dot\rho^{\,2}+V}\in[-1,1].
 $$
 
-The three directions of $U$ are the Goldstones. In the broken phase they are absorbed by $W^\pm$ and $Z$, so the scalar flow is pure gauge and the physical scalar fluid has one density and no independent velocity. The modulus $\rho$ is the Higgs field; its fluctuation around the vacuum is the physical Higgs $h$ with mass $m_h$.
+The three directions of $U$ are the Goldstones. In the broken phase they are absorbed by $W_{\pm}$ and $Z$, so the scalar flow is pure gauge and the physical scalar fluid has one density and no independent velocity. The modulus $\rho$ is the Higgs field; its fluctuation around the vacuum is the physical Higgs $h$ with mass $m_h$.
 
 The scalar equation is
 
@@ -136,9 +139,9 @@ $$
 J_{\mathrm{em},\mu}=J_{3,\mu}+J_{Y,\mu},
 $$
 
-because the unbroken generator is $Q=T_3+Y$; its conservation is the residual $\mathrm{U}(1)_{\mathrm{em}}$ Ward identity. The corresponding electric charge is the integral of $J_{\mathrm{em},0}$. In the broken basis the four connections are $W^\pm,Z,A$; the charged currents are the combinations $J_{1,\mu}\pm iJ_{2,\mu}$, the neutral currents are the orthogonal combinations of $J_{3,\mu}$ and $J_{Y,\mu}$, and the massive currents are conserved covariantly.
+because the unbroken generator is $Q=T_3+Y$; its conservation is the residual $\mathrm{U}(1)_{\mathrm{em}}$ Ward identity. The corresponding electric charge is the integral of $J_{\mathrm{em},0}$. In the broken basis the four connections are $W_{\pm},Z,A$; the charged currents are the combinations $J_{1,\mu}\pm iJ_{2,\mu}$, the neutral currents are the orthogonal combinations of $J_{3,\mu}$ and $J_{Y,\mu}$, and the massive currents are conserved covariantly.
 
-The fluid interpretation assigns to each independent connection a fluid with a vorticity given by the corresponding field strength and a density given by the energy component of the field. The four gauge-carrier fluids are coupled through the nonlinear Yang–Mills terms and through the common scalar source. In the broken phase the $W^\pm$, $Z$ and photon fluids are the gauge chart around the Higgs vacuum; the photon vorticity is gauge invariant and massless, while the massive vorticities decay below their mass thresholds.
+The fluid interpretation assigns to each independent connection a fluid with a vorticity given by the corresponding field strength and a density given by the energy component of the field. The four gauge-carrier fluids are coupled through the nonlinear Yang–Mills terms and through the common scalar source. In the broken phase the $W_{\pm}$, $Z$ and photon fluids are the gauge chart around the Higgs vacuum; the photon vorticity is gauge invariant and massless, while the massive vorticities decay below their mass thresholds.
 
 ## The Scalar Chart and the Equation of State
 
@@ -148,7 +151,7 @@ $$
 H=\rho\,U\chi_0,\qquad \chi_0=\begin{pmatrix}0\\1\end{pmatrix},\qquad U\in\mathrm{SU}(2),\qquad \rho=\sqrt{H^\dagger H}\ge0.
 $$
 
-The four real components of $H$ split into one modulus $\rho$ and three orientation angles in $U$. In the broken phase $U$ is fixed to the identity by the gauge choice and the three orientations become the longitudinal polarisations of $W^\pm,Z$; the modulus fluctuates around the vacuum value $v$ as the Higgs field $h=\rho-v$. The potential is the Mexican-hat form
+The four real components of $H$ split into one modulus $\rho$ and three orientation angles in $U$. In the broken phase $U$ is fixed to the identity by the gauge choice and the three orientations become the longitudinal polarisations of $W_{\pm},Z$; the modulus fluctuates around the vacuum value $v$ as the Higgs field $h=\rho-v$. The potential is the Mexican-hat form
 
 $$
 V(\rho)=-\mu^2\rho^2+\lambda\rho^4
@@ -178,11 +181,11 @@ $$
 \partial_\mu\partial_{\mu}\rho+\mathcal A_\mu\mathcal A_{\mu}\rho+\mu^2\rho-2\lambda\rho^3=0,
 $$
 
-where $\mathcal A_\mu$ contains the massive vector fields. The term $\mathcal A^2\rho$ is the gauge-field contribution that gives the Higgs a mass and produces the $hVV$ and irrelevant $h^2VV$ interactions. The three Goldstone equations are the constraints that become the longitudinal components of the massive vectors in unitary gauge. In the linear broken basis the same content is written with $h=\rho-v$, the three Goldstones $G^\pm,G^0$, and the massive vector fields.
+where $\mathcal A_\mu$ contains the massive vector fields. The term $\mathcal A^2\rho$ is the gauge-field contribution that gives the Higgs a mass and produces the $hVV$ and irrelevant $h^2VV$ interactions. The three Goldstone equations are the constraints that become the longitudinal components of the massive vectors in unitary gauge. In the linear broken basis the same content is written with $h=\rho-v$, the three Goldstones $G_{\pm},G_{0}$, and the massive vector fields.
 
 ## The Multi-Fluid Rule and the Independent Carriers
 
-The multi-fluid rule is the statement that the number of independent fluids equals the number of independent gauge-invariant carriers. In the bosonic electroweak model the carriers are the four gauge connections and the scalar modulus. The scalar modulus is one fluid with density $\rho^2$ and a single velocity; the three Goldstone orientations are not independent fluids because they are pure gauge and are absorbed by the three massive vectors. The gauge connections give four fluids, one for each connection in the unbroken basis; in the broken basis they are the $W^+$, $W^-$, $Z$ and photon fluids.
+The multi-fluid rule is the statement that the number of independent fluids equals the number of independent gauge-invariant carriers. In the bosonic electroweak model the carriers are the four gauge connections and the scalar modulus. The scalar modulus is one fluid with density $\rho^2$ and a single velocity; the three Goldstone orientations are not independent fluids because they are pure gauge and are absorbed by the three massive vectors. The gauge connections give four fluids, one for each connection in the unbroken basis; in the broken basis they are the $W_{+}$, $W_{-}$, $Z$ and photon fluids.
 
 The energy-momentum tensor is the sum of the gauge and scalar contributions and is covariantly conserved:
 

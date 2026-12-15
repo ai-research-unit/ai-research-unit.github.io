@@ -1,6 +1,10 @@
 # __The Two Vector Masses and the Higgs Potential: One Doublet, Four Parameters and the Tadpole Condition__
 
-----> <a href="../articles_physics_simplified/the-two-vector-masses-and-the-higgs-potential-one-doublet-four-parameters-and-the-tadpole-condition_simplified.html">Simplified version of this article</a>
+---->
+
+**Coupling convention.** The corpus unrationalized charges satisfy $e^2=\alpha_u$; the symbols $g$, $g_{\mathrm Y}$ and $e$ in the mass-ratio displays below are the rationalized amplitude couplings $\hat g=2\sqrt2\pi g_{\mathrm c}$, $\hat g_{\mathrm Y}=2\sqrt2\pi g_{\mathrm Y,c}$, $\hat e=2\sqrt2\pi e_{\mathrm c}$, so $M_W=\tfrac12\hat g v$ and $M_Z=\tfrac12\sqrt{\hat g^2+\hat g_{\mathrm Y}^2}\,v$. At $M_Z$: $e_{\mathrm c}=\sqrt{\alpha_u}=0.03527$, $g_{\mathrm c}=0.07335$, $g_{\mathrm Y,c}=0.04022$; equivalently $\hat e=0.31339$, $\hat g=0.65174$, $\hat g_{\mathrm Y}=0.35742$.
+
+ <a href="../articles_physics_simplified/the-two-vector-masses-and-the-higgs-potential-one-doublet-four-parameters-and-the-tadpole-condition_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
 We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives. The only gauge group is $\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$ with one scalar doublet; all fields in this category are bosonic.
@@ -17,8 +21,8 @@ V(H)=-\mu^2H^\dagger H+\lambda(H^\dagger H)^2,\quad
 v^2=\frac{\mu^2}{\lambda},\quad
 m_h^2=2\lambda v^2,\quad
 \lambda=\frac{m_h^2}{2v^2};\qquad
-M_W=\frac{gv}{2},\quad
-M_Z=\frac{\sqrt{g^2+g_{\mathrm Y}^2}\,v}{2},\quad
+M_W=\frac{\hat g\,v}{2},\quad
+M_Z=\frac{\sqrt{\hat g^2+\hat g_{\mathrm Y}^2}\,v}{2},\quad
 M_A=0\;}
 $$
 
@@ -92,10 +96,10 @@ $$
 =\frac{v^2}{8}\left[g^2\bigl((W_{1,\mu})^2+(W_{2,\mu})^2\bigr)+(gW_{3,\mu}-g_{\mathrm Y}B_\mu)^2\right].
 $$
 
-In the charged basis $W^\pm=(W_{1}\mp iW_{2})/\sqrt2$ this gives
+In the charged basis $W_{\pm}=(W_{1}\mp iW_{2})/\sqrt2$ this gives
 
 $$
-M_W^2W^+_\mu W_{-,\mu},\qquad M_W=\frac{gv}{2}.
+M_W^2W_{+,\mu} W_{-,\mu},\qquad M_W=\frac{\hat g\,v}{2}.
 $$
 
 In the neutral basis the $(W_{3},B)$ mass matrix is
@@ -105,10 +109,10 @@ $$
 \begin{pmatrix} g^2 & -gg_{\mathrm Y}\\ -gg_{\mathrm Y} & g_{\mathrm Y}^2\end{pmatrix},
 $$
 
-with eigenvalues $0$ and $(g^2+g_{\mathrm Y}^2)v^2/4$. The massless eigenvector is the photon $A_\mu$; the massive one is $Z_\mu$ with
+with eigenvalues $0$ and $(\hat g^2+\hat g_{\mathrm Y}^2)v^2/4$. The massless eigenvector is the photon $A_\mu$; the massive one is $Z_\mu$ with
 
 $$
-M_Z=\frac{\sqrt{g^2+g_{\mathrm Y}^2}\,v}{2},
+M_Z=\frac{\sqrt{\hat g^2+\hat g_{\mathrm Y}^2}\,v}{2},
 \qquad
 \frac{M_Z}{M_W}=\frac{1}{\cos\theta_W},
 \qquad
@@ -131,7 +135,7 @@ $$
 |---|---|---|
 | Symmetric | $g$, $g_{\mathrm Y}$, $v$, $m_h$ | $g$, $g_{\mathrm Y}$ from curvature and covariant derivative; $v$ from the minimum; $m_h$ from the radial curvature |
 | Broken | $e$, $\theta_W$, $v$, $m_h$ | $e=g\sin\theta_W$, $\tan\theta_W=g_{\mathrm Y}/g$ |
-| Derived | $M_W$, $M_Z$, $\lambda$, all Higgs couplings | $M_W=gv/2$, $M_Z=M_W/\cos\theta_W$, $\lambda=m_h^2/(2v^2)$ |
+| Derived | $M_W$, $M_Z$, $\lambda$, all Higgs couplings | $M_W=\hat g\,v/2$, $M_Z=M_W/\cos\theta_W$, $\lambda=m_h^2/(2v^2)$ |
 
 The number is four, not five: the vector masses do not add parameters because they are fixed by $g$, $g_{\mathrm Y}$ and $v$. The photon mass is zero because one eigenvalue of the neutral mass matrix is identically zero.
 
@@ -143,9 +147,9 @@ In the corpus's original Planck units, with the Standard Model's precision input
 |---|---:|
 | $v$ | $8.0456\times10^{-18}$ |
 | $m_h$ | $4.088\times10^{-18}$ |
-| $g$ | $0.65174$ |
-| $g_{\mathrm Y}$ | $0.35742$ |
-| $e$ | $0.31339$ |
+| $g$ | $0.073346$ (amplitude $\hat g=0.65174$) |
+| $g_{\mathrm Y}$ | $0.040224$ (amplitude $\hat g_{\mathrm Y}=0.35742$) |
+| $e$ | $0.035269$ (amplitude $\hat e=0.31339$) |
 | $\sin^2\theta_W$ | $0.23121$ |
 | $\theta_W$ | $28.7408^\circ$ |
 | $M_W$ (tree) | $2.62182\times10^{-18}$ |
@@ -236,13 +240,13 @@ $$
 =\frac{v^2}{8}\left[g^2\bigl((W_{1,\mu})^2+(W_{2,\mu})^2\bigr)+(gW_{3,\mu}-g_{\mathrm Y}B_\mu)^2\right].
 $$
 
-In the charged basis $W^\pm_\mu=(W_{1,\mu}\mp iW_{2,\mu})/\sqrt2$,
+In the charged basis $W_{\pm,\mu}=(W_{1,\mu}\mp iW_{2,\mu})/\sqrt2$,
 
 $$
-\frac{g^2v^2}{8}\bigl((W_{1,\mu})^2+(W_{2,\mu})^2\bigr)
-=\frac{g^2v^2}{4}W^+_\mu W_{-,\mu}
-=M_W^2W^+_\mu W_{-,\mu},
-\qquad M_W=\frac{gv}{2}.
+\frac{\hat g^2v^2}{8}\bigl((W_{1,\mu})^2+(W_{2,\mu})^2\bigr)
+=\frac{\hat g^2v^2}{4}W_{+,\mu} W_{-,\mu}
+=M_W^2W_{+,\mu} W_{-,\mu},
+\qquad M_W=\frac{\hat g\,v}{2}.
 $$
 
 In the neutral basis $(W_{3},B)$ the mass matrix is
@@ -256,7 +260,7 @@ g^2 & -g g_{\mathrm Y}\\
 \end{pmatrix},
 $$
 
-whose trace is $(g^2+g_{\mathrm Y}^2)v^2/4$ and whose determinant is zero. Its eigenvalues are $0$ and $(g^2+g_{\mathrm Y}^2)v^2/4$. The massless eigenvector is the photon:
+whose trace is $(\hat g^2+\hat g_{\mathrm Y}^2)v^2/4$ and whose determinant is zero. Its eigenvalues are $0$ and $(\hat g^2+\hat g_{\mathrm Y}^2)v^2/4$. The massless eigenvector is the photon:
 
 $$
 A_\mu=\sin\theta_W W_{3,\mu}+\cos\theta_W B_\mu,
@@ -269,7 +273,7 @@ and the massive eigenvector is
 $$
 Z_\mu=\cos\theta_W W_{3,\mu}-\sin\theta_W B_\mu,
 \qquad
-M_Z=\frac{\sqrt{g^2+g_{\mathrm Y}^2}\,v}{2}.
+M_Z=\frac{\sqrt{\hat g^2+\hat g_{\mathrm Y}^2}\,v}{2}.
 $$
 
 The angle satisfies $\tan\theta_W=g_{\mathrm Y}/g$, and the electric coupling is
@@ -323,9 +327,9 @@ Using the Standard Model's bosonic inputs in the corpus's original Planck units:
 |---|---:|
 | $v$ | $8.0456\times10^{-18}$ |
 | $m_h$ | $4.088\times10^{-18}$ |
-| $g$ | $0.65174$ |
-| $g_{\mathrm Y}$ | $0.35742$ |
-| $e$ | $0.31339$ |
+| $g$ | $0.073346$ (amplitude $\hat g=0.65174$) |
+| $g_{\mathrm Y}$ | $0.040224$ (amplitude $\hat g_{\mathrm Y}=0.35742$) |
+| $e$ | $0.035269$ (amplitude $\hat e=0.31339$) |
 | $\sin^2\theta_W$ | $0.23121$ |
 | $\theta_W$ | $28.7408^\circ$ |
 | $M_W$ | $2.62182\times10^{-18}$ |
@@ -338,7 +342,7 @@ These numbers illustrate the relations; they are not additional parameters. The 
 
 ## Tadpole, Vacuum and Tree-Level Relations
 
-The tadpole condition is the statement that the coefficient of the linear term in the shifted Higgs field vanishes at the vacuum. With $H=(0,(v+h)/\sqrt2)^T$ and $V=-\mu^2H^\dagger H+\lambda(H^\dagger H)^2$, the linear term in $h$ is $-\mu^2v+\lambda v^3=v(\lambda v^2-\mu^2)$; setting it to zero gives $\mu^2=\lambda v^2$ and fixes the vacuum expectation value in terms of the two potential parameters. The quadratic term is $\frac12(3\lambda v^2-\mu^2)h^2=\frac12(2\lambda v^2)h^2=\frac12m_h^2h^2$, so $m_h^2=2\lambda v^2$ and the independent parameters can be taken as $v$ and $m_h$ instead of $\mu$ and $\lambda$; the quartic is $\lambda=m_h^2/(2v^2)$. The mass matrix of the gauge bosons in the neutral and charged sectors is obtained from $(D_\mu H)^\dagger D_{\mu} H$ evaluated at the vacuum: the charged $W^\pm$ have mass $M_W=gv/2$, the neutral $Z$ has mass $M_Z=\sqrt{g^2+g_{\mathrm Y}^2}v/2$ and the photon is massless. The tree-level relation $M_W=M_Z\cos\theta_W$ with $\cos\theta_W=g/\sqrt{g^2+g_{\mathrm Y}^2}$ follows from the same matrix; the four parameters $g,g_{\mathrm Y},v,m_h$ determine all tree-level masses and couplings. The tadpole condition is maintained by the shift, so no linear term remains in the physical Higgs potential and the stability of the vacuum follows from $m_h^2>0$ and $\lambda>0$.
+The tadpole condition is the statement that the coefficient of the linear term in the shifted Higgs field vanishes at the vacuum. With $H=(0,(v+h)/\sqrt2)^T$ and $V=-\mu^2H^\dagger H+\lambda(H^\dagger H)^2$, the linear term in $h$ is $-\mu^2v+\lambda v^3=v(\lambda v^2-\mu^2)$; setting it to zero gives $\mu^2=\lambda v^2$ and fixes the vacuum expectation value in terms of the two potential parameters. The quadratic term is $\frac12(3\lambda v^2-\mu^2)h^2=\frac12(2\lambda v^2)h^2=\frac12m_h^2h^2$, so $m_h^2=2\lambda v^2$ and the independent parameters can be taken as $v$ and $m_h$ instead of $\mu$ and $\lambda$; the quartic is $\lambda=m_h^2/(2v^2)$. The mass matrix of the gauge bosons in the neutral and charged sectors is obtained from $(D_\mu H)^\dagger D_{\mu} H$ evaluated at the vacuum: the charged $W_{\pm}$ have mass $M_W=\hat g\,v/2$, the neutral $Z$ has mass $M_Z=\sqrt{\hat g^2+\hat g_{\mathrm Y}^2}\,v/2$ and the photon is massless. The tree-level relation $M_W=M_Z\cos\theta_W$ with $\cos\theta_W=g/\sqrt{g^2+g_{\mathrm Y}^2}$ follows from the same matrix; the four parameters $g,g_{\mathrm Y},v,m_h$ determine all tree-level masses and couplings. The tadpole condition is maintained by the shift, so no linear term remains in the physical Higgs potential and the stability of the vacuum follows from $m_h^2>0$ and $\lambda>0$.
 
 ## Standing
 
@@ -349,14 +353,14 @@ The parent derivation is [Electroweak Symmetry Breaking: the Doublet, the Potent
 1. $V(H)=-\mu^2H^\dagger H+\lambda(H^\dagger H)^2$ has its minimum at $v^2=\mu^2/\lambda$.
 2. The tadpole condition is $v(-\mu^2+\lambda v^2)=0$.
 3. $m_h^2=2\lambda v^2$ and $\lambda=m_h^2/(2v^2)$.
-4. $M_W=gv/2$, $M_Z=\sqrt{g^2+g_{\mathrm Y}^2}v/2$, $M_A=0$.
+4. $M_W=\hat g\,v/2$, $M_Z=\sqrt{\hat g^2+\hat g_{\mathrm Y}^2}\,v/2$, $M_A=0$.
 5. $M_Z/M_W=1/\cos\theta_W$ and $\rho=1$.
 6. Four parameters: $(g,g_{\mathrm Y},v,m_h)$ or $(e,\theta_W,v,m_h)$.
 7. No spin-half loop or fermion mass enters the bosonic potential.
 
 ## Summary
 
-The potential $V=-\mu^2H^\dagger H+\lambda(H^\dagger H)^2$ has its minimum at $v^2=\mu^2/\lambda$; the tadpole condition removes the linear term in $h$ and gives $m_h^2=2\lambda v^2$. The same vacuum gives $M_W=gv/2$ and $M_Z=\sqrt{g^2+g_{\mathrm Y}^2}v/2$ with a massless photon and $\rho=1$.
+The potential $V=-\mu^2H^\dagger H+\lambda(H^\dagger H)^2$ has its minimum at $v^2=\mu^2/\lambda$; the tadpole condition removes the linear term in $h$ and gives $m_h^2=2\lambda v^2$. The same vacuum gives $M_W=\hat g\,v/2$ and $M_Z=\sqrt{\hat g^2+\hat g_{\mathrm Y}^2}\,v/2$ with a massless photon and $\rho=1$.
 
 The bosonic electroweak model has four parameters, $(g,g_{\mathrm Y},v,m_h)$ or $(e,\theta_W,v,m_h)$. The vector masses and all Higgs couplings follow from them.
 

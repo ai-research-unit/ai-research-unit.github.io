@@ -1,5 +1,8 @@
 # __The Bosonic Electroweak Feynman Rules: Five Propagators, the Gauge Vertices and the Tree Amplitudes__
 
+**Coupling convention.** The corpus unrationalized charges satisfy $e^2=\alpha_u$ and $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$. The rationalized amplitude couplings used in the mass, decay, vertex and gauge-self-interaction displays are $\hat e=2\sqrt2\pi e$, $\hat g=2\sqrt2\pi g$, $\hat g_{\mathrm Y}=2\sqrt2\pi g_{\mathrm Y}$, with $\hat e=\hat g\sin\theta_W=\hat g_{\mathrm Y}\cos\theta_W$. At $M_Z$: $e=0.03527$, $g=0.07335$, $g_{\mathrm Y}=0.04022$ and $\hat e=0.31339$, $\hat g=0.65174$, $\hat g_{\mathrm Y}=0.35742$.
+
+
 ----> <a href="../articles_physics_simplified/the-bosonic-electroweak-feynman-rules-five-propagators-the-gauge-vertices-and-the-tree-amplitudes_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
@@ -15,14 +18,14 @@ $$
 \mathcal L_{\mathrm{BE}}=-\frac14(F_{a,\mu\nu})^2-\frac14B_{\mu\nu}^2+(D_\mu H)^\dagger(D_{\mu} H)+\mu^2H^\dagger H-\lambda(H^\dagger H)^2
 $$
 
-in the broken basis, with $W^\pm,Z,A,h$ and the $R_\xi$ ghost/Goldstone fields.
+in the broken basis, with $W_{\pm},Z,A,h$ and the $R_\xi$ ghost/Goldstone fields.
 
 ## The Five Propagators
 
 | Particle | Propagator in Feynman gauge | Mass |
 |---|---|---:|
-| $W^\pm$ | $-i g_{\mu\nu}/(p^2-M_W^2+i\epsilon)$ | $M_W=gv/2$ |
-| $Z$ | $-i g_{\mu\nu}/(p^2-M_Z^2+i\epsilon)$ | $M_Z=\sqrt{g^2+g_{\mathrm Y}^2}v/2$ |
+| $W_{\pm}$ | $-i g_{\mu\nu}/(p^2-M_W^2+i\epsilon)$ | $M_W=\hat g\,v/2$ |
+| $Z$ | $-i g_{\mu\nu}/(p^2-M_Z^2+i\epsilon)$ | $M_Z=\sqrt{\hat g^2+\hat g_{\mathrm Y}^2}\,v/2$ |
 | $\gamma$ | $-i g_{\mu\nu}/(p^2+i\epsilon)$ | $0$ |
 | $h$ | $i/(p^2-m_h^2+i\epsilon)$ | $m_h$ |
 | ghost / Goldstone | $i/(p^2-\zeta M_{W,Z}^2+i\epsilon)$ | $\sqrt\zeta M_{W,Z}$ |
@@ -35,12 +38,12 @@ The curvatures produce the six gauge self-vertices:
 
 $$
 \begin{aligned}
-\gamma_\mu W^+_\nu W^-_\rho &: \quad i e \bigl[g_{\mu\nu}(k_1-k_2)_\rho+\text{cyclic}\bigr],\\
-Z_\mu W^+_\nu W^-_\rho &: \quad i g\cos\theta_W \bigl[g_{\mu\nu}(k_1-k_2)_\rho+\text{cyclic}\bigr],\\
-W^+_\mu W^-_\nu W^+_\rho W^-_\sigma &: \quad -i g^2 [2g_{\mu\nu}g_{\rho\sigma}-g_{\mu\rho}g_{\nu\sigma}-g_{\mu\sigma}g_{\nu\rho}],\\
-W^+_\mu W^-_\nu A_\rho A_\sigma &: \quad -i e^2 [\cdots],\\
-W^+_\mu W^-_\nu Z_\rho Z_\sigma &: \quad -i g^2\cos^2\theta_W[\cdots],\\
-W^+_\mu W^-_\nu A_\rho Z_\sigma &: \quad -i eg\cos\theta_W[\cdots],
+\gamma_\mu W_{+,\nu} W_{-,\rho} &: \quad i e \bigl[g_{\mu\nu}(k_1-k_2)_\rho+\text{cyclic}\bigr],\\
+Z_\mu W_{+,\nu} W_{-,\rho} &: \quad i \hat g\cos\theta_W \bigl[g_{\mu\nu}(k_1-k_2)_\rho+\text{cyclic}\bigr],\\
+W_{+,\mu} W_{-,\nu} W_{+,\rho} W_{-,\sigma} &: \quad -i\hat g^2 [2g_{\mu\nu}g_{\rho\sigma}-g_{\mu\rho}g_{\nu\sigma}-g_{\mu\sigma}g_{\nu\rho}],\\
+W_{+,\mu} W_{-,\nu} A_\rho A_\sigma &: \quad -i\hat e^2 [\cdots],\\
+W_{+,\mu} W_{-,\nu} Z_\rho Z_\sigma &: \quad -i\hat g^2\cos^2\theta_W[\cdots],\\
+W_{+,\mu} W_{-,\nu} A_\rho Z_\sigma &: \quad -i\hat e\hat g\cos\theta_W[\cdots],
 \end{aligned}
 $$
 
@@ -52,9 +55,9 @@ From the broken scalar and Higgs–vector terms:
 
 | Vertex | Coefficient from the density | Feynman rule factor |
 |---|---:|---:|
-| $hW^+_\mu W^-_\nu$ | $2M_W^2/v$ | $i\,\delta_{\mu\nu}\,2M_W^2/v$ |
+| $hW_{+,\mu} W_{-,\nu}$ | $2M_W^2/v$ | $i\,\delta_{\mu\nu}\,2M_W^2/v$ |
 | $hZ_\mu Z_\nu$ | $M_Z^2/v$ | $i\,\delta_{\mu\nu}\,2M_Z^2/v$ |
-| $h^2W^+_\mu W^-_\nu$ | $M_W^2/v^2$ | $i\,\delta_{\mu\nu}\,2M_W^2/v^2$ |
+| $h^2W_{+,\mu} W_{-,\nu}$ | $M_W^2/v^2$ | $i\,\delta_{\mu\nu}\,2M_W^2/v^2$ |
 | $h^2Z_\mu Z_\nu$ | $M_Z^2/(2v^2)$ | $i\,\delta_{\mu\nu}\,2M_Z^2/v^2$ |
 | $hhh$ | $-m_h^2/(2v)$ | $-i\,3m_h^2/v$ |
 | $hhhh$ | $-m_h^2/(8v^2)$ | $-i\,3m_h^2/v^2$ |
@@ -63,7 +66,7 @@ The factors of two and six come from the symmetry factors of the identical field
 
 ## Ghost and Goldstone Vertices
 
-In a covariant $R_\xi$ gauge the ghost fields $c^\pm,c^Z,c_{A}$ have interactions with the gauge bosons and the Goldstones, fixed by the BRST variation of the gauge-fixing functional. The charged Goldstones $G^\pm$ and neutral $G^0$ have couplings to $h$ and to the vectors proportional to their masses; in the unitary limit they decouple. The Goldstone equivalence theorem states that external longitudinal vector amplitudes equal the corresponding Goldstone amplitudes up to $O(M/E)$.
+In a covariant $R_\xi$ gauge the ghost fields $c_{\pm},c_{Z},c_{A}$ have interactions with the gauge bosons and the Goldstones, fixed by the BRST variation of the gauge-fixing functional. The charged Goldstones $G_{\pm}$ and neutral $G_{0}$ have couplings to $h$ and to the vectors proportional to their masses; in the unitary limit they decouple. The Goldstone equivalence theorem states that external longitudinal vector amplitudes equal the corresponding Goldstone amplitudes up to $O(M/E)$.
 
 The ghost and Goldstone rules are not new parameters; they are determined by the same $g$, $g_{\mathrm Y}$ and $\zeta$. No ghost has a physical asymptotic state.
 
@@ -71,10 +74,10 @@ The ghost and Goldstone rules are not new parameters; they are determined by the
 
 With these rules the principal tree amplitudes are:
 
-1. **$h\to W^+W^-$ and $h\to ZZ$:** from the $hVV$ vertices; the decay rate is proportional to $m_h^3(1-4M_V^2/m_h^2+\cdots)/v^2$ for each channel, up to identical-final-state factors.
+1. **$h\to W_{+}W_{-}$ and $h\to ZZ$:** from the $hVV$ vertices; the decay rate is proportional to $m_h^3(1-4M_V^2/m_h^2+\cdots)/v^2$ for each channel, up to identical-final-state factors.
 2. **$h\to hh$:** from the $hhh$ vertex.
-3. **$W^+W^-\to W^+W^-$:** contact quartic plus $\gamma,Z$ exchange plus $h$ exchange. The high-energy growth cancels; without the Higgs exchange the amplitude would violate unitarity around $\sqrt{s}\sim4\pi v$.
-4. **$W^\pm\gamma\to W^\pm\gamma$ and $W^+W^-\to Z\gamma$:** from the $\gamma WW$/$ZWW$ and quartic vertices.
+3. **$W_{+}W_{-}\to W_{+}W_{-}$:** contact quartic plus $\gamma,Z$ exchange plus $h$ exchange. The high-energy growth cancels; without the Higgs exchange the amplitude would violate unitarity around $\sqrt{s}\sim4\pi v$.
+4. **$W_{\pm}\gamma\to W_{\pm}\gamma$ and $W_{+}W_{-}\to Z\gamma$:** from the $\gamma WW$/$ZWW$ and quartic vertices.
 5. **$h\gamma\to h\gamma$** through a $W$ loop at one loop, not a tree process.
 
 All amplitudes are independent of $\zeta$. There is no fermionic tree amplitude and no colour factor.
@@ -85,10 +88,10 @@ The Feynman rules are read from the broken-phase density
 
 $$
 \mathcal L_{\mathrm{BE,br}}
-=-\frac12W^+_{\mu\nu}W_{-,\mu\nu}
+=-\frac12W_{+,\mu\nu}W_{-,\mu\nu}
 -\frac14Z_{\mu\nu}Z_{\mu\nu}
 -\frac14F_{\mu\nu}F_{\mu\nu}
-+M_W^2W^+_\mu W_{-,\mu}
++M_W^2W_{+,\mu} W_{-,\mu}
 +\frac12M_Z^2Z_\mu Z_{\mu}
 +\frac12\partial_\mu h\,\partial_{\mu} h-\frac12m_h^2h^2
 $$
@@ -96,8 +99,8 @@ $$
 plus the Higgs–vector terms
 
 $$
-\frac{2M_W^2}{v}hW^+_\mu W_{-,\mu}+\frac{M_Z^2}{v}hZ_\mu Z_{\mu}
-+\frac{M_W^2}{v^2}h^2W^+_\mu W_{-,\mu}+\frac{M_Z^2}{2v^2}h^2Z_\mu Z_{\mu}
+\frac{2M_W^2}{v}hW_{+,\mu} W_{-,\mu}+\frac{M_Z^2}{v}hZ_\mu Z_{\mu}
++\frac{M_W^2}{v^2}h^2W_{+,\mu} W_{-,\mu}+\frac{M_Z^2}{2v^2}h^2Z_\mu Z_{\mu}
 $$
 
 and the Higgs self-terms
@@ -106,20 +109,20 @@ $$
 -\frac{m_h^2}{2v}h^3-\frac{m_h^2}{8v^2}h^4,
 $$
 
-together with the gauge-fixing and ghost terms. The cubic and quartic gauge vertices are contained in the three curvature terms: expanding $W^+_{\mu\nu}W_{-,\mu\nu}$ gives the $\gamma W^+W^-$ and $ZW^+W^-$ triples and the four-vector contacts; expanding $Z_{\mu\nu}Z_{\mu\nu}$ and $F_{\mu\nu}F_{\mu\nu}$ gives the remaining contacts and mixed terms. The photon curvature is abelian and has no photon self-interaction.
+together with the gauge-fixing and ghost terms. The cubic and quartic gauge vertices are contained in the three curvature terms: expanding $W_{+,\mu\nu}W_{-,\mu\nu}$ gives the $\gamma W_{+}W_{-}$ and $ZW_{+}W_{-}$ triples and the four-vector contacts; expanding $Z_{\mu\nu}Z_{\mu\nu}$ and $F_{\mu\nu}F_{\mu\nu}$ gives the remaining contacts and mixed terms. The photon curvature is abelian and has no photon self-interaction.
 
 The propagator table in Feynman gauge $\xi=1$ is:
 
 | Field | Propagator | Mass | Physical polarisations |
 |---|---|---:|---:|
-| $W^\pm_\mu$ | $-i g_{\mu\nu}/(p^2-M_W^2+i\epsilon)$ | $M_W=gv/2$ | $3$ |
-| $Z_\mu$ | $-i g_{\mu\nu}/(p^2-M_Z^2+i\epsilon)$ | $M_Z=\sqrt{g^2+g_{\mathrm Y}^2}v/2$ | $3$ |
+| $W_{\pm,\mu}$ | $-i g_{\mu\nu}/(p^2-M_W^2+i\epsilon)$ | $M_W=\hat g\,v/2$ | $3$ |
+| $Z_\mu$ | $-i g_{\mu\nu}/(p^2-M_Z^2+i\epsilon)$ | $M_Z=\sqrt{\hat g^2+\hat g_{\mathrm Y}^2}\,v/2$ | $3$ |
 | $A_\mu$ | $-i g_{\mu\nu}/(p^2+i\epsilon)$ | $0$ | $2$ |
 | $h$ | $i/(p^2-m_h^2+i\epsilon)$ | $m_h$ | $1$ |
-| $G^\pm,G^0$ | $i/(p^2-\xi M_{W,Z}^2+i\epsilon)$ | $\sqrt{\xi}M_{W,Z}$ | unphysical |
-| $c^\pm,c^Z,c_{A}$ | $i/(p^2-\xi M_{W,Z}^2+i\epsilon)$ | $\sqrt{\xi}M_{W,Z}$ or $0$ | unphysical |
+| $G_{\pm},G_{0}$ | $i/(p^2-\xi M_{W,Z}^2+i\epsilon)$ | $\sqrt{\xi}M_{W,Z}$ | unphysical |
+| $c_{\pm},c_{Z},c_{A}$ | $i/(p^2-\xi M_{W,Z}^2+i\epsilon)$ | $\sqrt{\xi}M_{W,Z}$ or $0$ | unphysical |
 
-The five propagator types are massive vector ($W^\pm,Z$), photon, Goldstone, ghost and physical scalar; the table separates the field realisations for clarity. In unitary gauge $\xi\to\infty$ the massive-vector numerator becomes $-i(g_{\mu\nu}-p_\mu p_\nu/M^2)$ and the Goldstones and ghosts decouple. The physical count is $3+3+3+2+1=12$; no spin-half propagator is present.
+The five propagator types are massive vector ($W_{\pm},Z$), photon, Goldstone, ghost and physical scalar; the table separates the field realisations for clarity. In unitary gauge $\xi\to\infty$ the massive-vector numerator becomes $-i(g_{\mu\nu}-p_\mu p_\nu/M^2)$ and the Goldstones and ghosts decouple. The physical count is $3+3+3+2+1=12$; no spin-half propagator is present.
 
 ## The Gauge Vertices
 
@@ -127,12 +130,12 @@ The two triple vertices are
 
 $$
 \Gamma_{\gamma WW,\mu\nu\rho}
-=ie\left[(g^{-1})_{\mu\nu}(k_1-k_2)_{\rho}+(g^{-1})_{\nu\rho}(k_2-k_3)_{\mu}+(g^{-1})_{\rho\mu}(k_3-k_1)_{\nu}\right],
+=i\hat e \left[(g^{-1})_{\mu\nu}(k_1-k_2)_{\rho}+(g^{-1})_{\nu\rho}(k_2-k_3)_{\mu}+(g^{-1})_{\rho\mu}(k_3-k_1)_{\nu}\right],
 $$
 
 $$
 \Gamma_{ZWW,\mu\nu\rho}
-=ig\cos\theta_W\left[(g^{-1})_{\mu\nu}(k_1-k_2)_{\rho}+(g^{-1})_{\nu\rho}(k_2-k_3)_{\mu}+(g^{-1})_{\rho\mu}(k_3-k_1)_{\nu}\right],
+=i\hat g\cos\theta_W\left[(g^{-1})_{\mu\nu}(k_1-k_2)_{\rho}+(g^{-1})_{\nu\rho}(k_2-k_3)_{\mu}+(g^{-1})_{\rho\mu}(k_3-k_1)_{\nu}\right],
 $$
 
 with all momenta incoming and the $W$ lines carrying charge signs. The ratio is $\cot\theta_W$. There is no $\gamma\gamma\gamma$, $\gamma\gamma Z$, $\gamma ZZ$ or $ZZZ$ tree vertex and no three-$W$ vertex; the neutral triple vertices vanish because the unbroken gauge algebra has no antisymmetric triple with repeated neutral generator, and the three-$W$ vertex is forbidden by electric charge conservation.
@@ -147,10 +150,10 @@ $$
 with coefficients
 
 $$
-c_{W^+W^-W^+W^-}=g^2,\quad
-c_{W^+W^-AA}=e^2,\quad
-c_{W^+W^-ZZ}=g^2\cos^2\theta_W,\quad
-c_{W^+W^-AZ}=eg\cos\theta_W .
+c_{W_{+}W_{-}W_{+}W_{-}}=\hat g^2,\quad
+c_{W_{+}W_{-}AA}=\hat e^2,\quad
+c_{W_{+}W_{-}ZZ}=\hat g^2\cos^2\theta_W,\quad
+c_{W_{+}W_{-}AZ}=\hat e\hat g\cos\theta_W .
 $$
 
 The geometric-mean relation $c_{WWAA}c_{WWZZ}=c_{WWAZ}^2$ holds identically. The four coefficients are fixed by the two gauge couplings; no independent quartic coupling exists.
@@ -161,18 +164,18 @@ The Higgs–vector and Higgs self-vertices are obtained by differentiating the b
 
 | Vertex | Density coefficient | Feynman rule |
 |---|---:|---:|
-| $hW^+_\mu W^-_\nu$ | $2M_W^2/v$ | $i\,\delta_{\mu\nu}\,2M_W^2/v$ |
+| $hW_{+,\mu} W_{-,\nu}$ | $2M_W^2/v$ | $i\,\delta_{\mu\nu}\,2M_W^2/v$ |
 | $hZ_\mu Z_\nu$ | $M_Z^2/v$ | $i\,\delta_{\mu\nu}\,2M_Z^2/v$ |
-| $h^2W^+_\mu W^-_\nu$ | $M_W^2/v^2$ | $i\,\delta_{\mu\nu}\,2M_W^2/v^2$ |
+| $h^2W_{+,\mu} W_{-,\nu}$ | $M_W^2/v^2$ | $i\,\delta_{\mu\nu}\,2M_W^2/v^2$ |
 | $h^2Z_\mu Z_\nu$ | $M_Z^2/(2v^2)$ | $i\,\delta_{\mu\nu}\,2M_Z^2/v^2$ |
 | $hhh$ | $-m_h^2/(2v)$ | $-i\,3m_h^2/v$ |
 | $hhhh$ | $-m_h^2/(8v^2)$ | $-i\,3m_h^2/v^2$ |
 
-The factors are $2!$ for two identical $Z$ fields and for two identical $h$ fields, and $3!$ or $4!$ for the Higgs self-vertices. The $hW^+W^-$ vertex has no $2!$ because $W^+$ and $W^-$ are distinct fields. The $h\gamma\gamma$ and $h\gamma Z$ vertices vanish at tree level; there is no $hWWZ$ or $hZZZ$ contact term because the scalar kinetic term is quadratic in the gauge fields. In the unitary gauge the Goldstone vertices are absent; in a general $R_\xi$ gauge the Goldstone and ghost vertices are fixed by the gauge-fixing functional and the BRST variation, with no new parameter beyond $g,g_{\mathrm Y},\xi$.
+The factors are $2!$ for two identical $Z$ fields and for two identical $h$ fields, and $3!$ or $4!$ for the Higgs self-vertices. The $hW_{+}W_{-}$ vertex has no $2!$ because $W_{+}$ and $W_{-}$ are distinct fields. The $h\gamma\gamma$ and $h\gamma Z$ vertices vanish at tree level; there is no $hWWZ$ or $hZZZ$ contact term because the scalar kinetic term is quadratic in the gauge fields. In the unitary gauge the Goldstone vertices are absent; in a general $R_\xi$ gauge the Goldstone and ghost vertices are fixed by the gauge-fixing functional and the BRST variation, with no new parameter beyond $g,g_{\mathrm Y},\xi$.
 
 ## Ghost and Goldstone Vertices and the Equivalence Theorem
 
-In a covariant $R_\xi$ gauge the ghost fields $c^\pm,c^Z,c_{A}$ have interactions with the gauge bosons and Goldstones determined by the BRST variation of the gauge-fixing functional. The charged Goldstones $G^\pm$ and the neutral Goldstone $G^0$ have derivative couplings to the gauge bosons and couplings to the Higgs proportional to their masses; in the unitary limit they decouple. The ghost–gauge and ghost–Goldstone vertices are required for the cancellation of gauge-dependent terms in loops. The photon ghost is free and decouples. The Goldstone equivalence theorem states that amplitudes with external longitudinal massive vectors equal the amplitudes with external Goldstones up to corrections of order $M_V/E$; this is a consequence of the BRST structure and provides a check on the high-energy behaviour of the gauge amplitudes.
+In a covariant $R_\xi$ gauge the ghost fields $c_{\pm},c_{Z},c_{A}$ have interactions with the gauge bosons and Goldstones determined by the BRST variation of the gauge-fixing functional. The charged Goldstones $G_{\pm}$ and the neutral Goldstone $G_{0}$ have derivative couplings to the gauge bosons and couplings to the Higgs proportional to their masses; in the unitary limit they decouple. The ghost–gauge and ghost–Goldstone vertices are required for the cancellation of gauge-dependent terms in loops. The photon ghost is free and decouples. The Goldstone equivalence theorem states that amplitudes with external longitudinal massive vectors equal the amplitudes with external Goldstones up to corrections of order $M_V/E$; this is a consequence of the BRST structure and provides a check on the high-energy behaviour of the gauge amplitudes.
 
 The ghost and Goldstone rules are not new interactions of the classical model; they are the gauge-fixing sector required for a local quantum action. They carry the gauge parameter $\xi$, but physical amplitudes are independent of $\xi$ by the Slavnov–Taylor identity. No ghost or Goldstone appears as an asymptotic physical state.
 
@@ -180,10 +183,10 @@ The ghost and Goldstone rules are not new interactions of the classical model; t
 
 The principal tree amplitudes are:
 
-1. **$h\to W^+W^-$ and $h\to ZZ$.** The amplitude is the contraction of the $hVV$ Feynman rule with the two polarisation vectors. The partial widths are proportional to $m_h^3/v^2$ times the phase-space factors; the $h\to\gamma\gamma$ channel is absent at tree level.
+1. **$h\to W_{+}W_{-}$ and $h\to ZZ$.** The amplitude is the contraction of the $hVV$ Feynman rule with the two polarisation vectors. The partial widths are proportional to $m_h^3/v^2$ times the phase-space factors; the $h\to\gamma\gamma$ channel is absent at tree level.
 2. **$h\to hh$.** The amplitude is the $hhh$ vertex $-i\,3m_h^2/v$; the partial width is proportional to $m_h^3/v^2$.
-3. **$W^+W^-\to W^+W^-$ and $ZZ\to ZZ$.** The contact quartic, gauge exchange and Higgs exchange diagrams combine. The high-energy growth cancels in the physical longitudinal amplitudes; without the Higgs exchange the amplitude would grow as $E^2/v^2$ and violate unitarity around $\sqrt{s}\sim4\pi v$.
-4. **$W^\pm\gamma\to W^\pm\gamma$ and $W^+W^-\to Z\gamma$.** These use the triple gauge vertices and the quartic vertices $W^+W^-AA$ and $W^+W^-AZ$.
+3. **$W_{+}W_{-}\to W_{+}W_{-}$ and $ZZ\to ZZ$.** The contact quartic, gauge exchange and Higgs exchange diagrams combine. The high-energy growth cancels in the physical longitudinal amplitudes; without the Higgs exchange the amplitude would grow as $E^2/v^2$ and violate unitarity around $\sqrt{s}\sim4\pi v$.
+4. **$W_{\pm}\gamma\to W_{\pm}\gamma$ and $W_{+}W_{-}\to Z\gamma$.** These use the triple gauge vertices and the quartic vertices $W_{+}W_{-}AA$ and $W_{+}W_{-}AZ$.
 5. **$h\to\gamma\gamma$ and $h\gamma\to h\gamma$.** These vanish at tree level and arise at one loop through a charged $W$ loop; there is no top-quark or other charged fermion loop in this category.
 
 All amplitudes are independent of $\xi$; there is no spin-half amplitude, no Yukawa vertex and no colour factor. The decay channels into spin-half pairs that exist in the parent are absent because the corresponding fields and couplings are deleted.
@@ -215,8 +218,8 @@ There are no Yukawa, colour or mixing vertices, and no tree-level $h\gamma\gamma
 | $M_W,M_Z,m_h$ | Masses |
 | $g,e,\theta_W$ | Gauge couplings |
 | $h$ | Physical scalar |
-| $G^\pm,G^0$ | Goldstones |
-| $c^\pm,c^Z,c_{A}$ | Ghosts |
+| $G_{\pm},G_{0}$ | Goldstones |
+| $c_{\pm},c_{Z},c_{A}$ | Ghosts |
 
 ## Further Reading
 

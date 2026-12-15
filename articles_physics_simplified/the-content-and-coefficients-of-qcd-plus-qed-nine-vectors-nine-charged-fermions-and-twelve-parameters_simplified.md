@@ -44,7 +44,7 @@ $N_c=3$ is group data; $C_A=3$, $C_F=\tfrac43$ and $T_R=\tfrac12$ are arithmetic
 ### 5. The one-loop arithmetic associated with the count
 With all six quarks active,
 $$
-b_0^{\mathrm{QCD}}=11-\frac23 N_f=7>0
+b_{\mathrm{QCD},0}=11-\frac23 N_f=7>0
 $$
 (asymptotic freedom), while
 $$

@@ -96,7 +96,7 @@ in the two-component notation the corpus uses, with the second structure acting 
 couplings are kept, so the equation is the parent's. At $\Xi=0$ the mass term vanishes and the fields are
 massless.
 
-**The Gauss law.** The $A^{0}$ equation is a constraint, and it is the parent's: fifteen generators, fifteen
+**The Gauss law.** The $A_{0}$ equation is a constraint, and it is the parent's: fifteen generators, fifteen
 constraints, the same charge densities. The number of constraints is a property of the gauge group and of the
 representation of the matter, and neither moved.
 

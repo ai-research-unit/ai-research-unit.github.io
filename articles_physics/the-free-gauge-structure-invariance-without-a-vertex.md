@@ -1,5 +1,6 @@
 # __The Gauge Structure of the Free Layer: Invariance Without a Vertex__
 
+
 ----> <a href="../articles_physics_simplified/the-free-gauge-structure-invariance-without-a-vertex_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
@@ -54,10 +55,10 @@ therefore unused: it acts on the vector and on nothing else.
 
 ## The Massive Sector
 
-The massive vectors are the $W^\pm$ and the $Z$. Their density is
+The massive vectors are the $W_{\pm}$ and the $Z$. Their density is
 
 $$
--\tfrac12W^+_{\mu\nu}W^-_{\mu\nu}+M_W^2W^+_\mu W^-_\mu
+-\tfrac12W_{+,\mu\nu}W_{-,\mu\nu}+M_W^2W_{+,\mu} W_{-,\mu}
 -\tfrac14Z_{\mu\nu}Z_{\mu\nu}+\tfrac12M_Z^2Z_\mu Z_\mu .
 $$
 
@@ -227,7 +228,7 @@ the BRST is trivial; the anomaly is zero. The vertex is the one object the struc
 | symbol | meaning |
 |---|---|
 | $A_\mu$ | the massless vector |
-| $W^\pm_\mu,Z_\mu$ | the massive vectors |
+| $W_{\pm,\mu},Z_\mu$ | the massive vectors |
 | $\alpha$ | the gauge parameter |
 | $\pi$ | the Stueckelberg field |
 | $s$ | the BRST operator |

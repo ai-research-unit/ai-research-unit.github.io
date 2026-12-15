@@ -61,7 +61,7 @@ interchangeable.
 **The two readings.** The phase's one coupling is read twice. In the loop it gives a remainder, $\alpha_{4}/\pi$; in
 the instanton sum it gives a weight, $e^{-8\pi^{2}/g_{4}^{2}}=e^{-2\pi/\alpha_{4}}$. The exponent is
 $2\pi/\alpha_{4}\approx108$ at $M_{X}$, so the weight is $9.0\times10^{-48}$, forty-seven orders below unity and
-thirty-nine below the loop's smallest term; at $M_{P}$ the exponent is $466$ and the weight is $8\times10^{-203}$.
+thirty-nine below the loop's smallest term; at $M_{P}$ the exponent is $477$ and the weight is $1.0\times10^{-207}$.
 
 | instrument | the formula | the question it answers | at $M_{X}$ | at the endpoint $1/g_{4}\to0$ |
 | --- | --- | --- | --- | --- |
@@ -102,10 +102,10 @@ arithmetic, one structural — and the article states both rather than choosing.
 | scale | $1/\alpha_{4}$ | $2\pi/\alpha_{4}$ | the weight | at the value |
 | --- | --- | --- | --- | --- |
 | $M_{\mathrm{VR}}=8.17\times10^{-15}$ | $17.3$ | $109$ | $6\times10^{-48}$ | $0$ |
-| $M_{X}=7.52\times10^{-15}$ | $17.2$ | $108$ | $9.0\times10^{-48}$ | $0$ |
-| $M_{P}=3.99\times10^{-1}$ | $74.2$ | $466$ | $8\times10^{-203}$ | $0$ |
+| $M_{X}=7.61\times10^{-15}$ | $17.2$ | $108$ | $9.0\times10^{-48}$ | $0$ |
+| $M_{P}=1$ | $75.9$ | $477$ | $1.0\times10^{-207}$ | $0$ |
 
-**What the last column costs.** In the parent the weight moves by a hundred and fifty-five orders across the window
+**What the last column costs.** In the parent the weight moves by a hundred and fifty-nine orders across the window
 and remains a bound the whole way; at the value the column is one number repeated, and that number is zero. A table
 whose entries are all zero is not a table of small numbers: it records that the weight has stopped being a function of
 scale, because the quantity that would vary with scale is no longer a quantity.
@@ -171,7 +171,7 @@ $17$ at $M_{X}$, then $1$, then $0$.
 
 | $1/\alpha_{4}$ | remainder $\alpha_{4}/\pi$ | floor $e^{-1/\alpha_{4}}$ | weight $e^{-2\pi/\alpha_{4}}$ | what survives |
 | --- | --- | --- | --- | --- |
-| $74$ (at $M_{P}$) | $0.43\%$ | $10^{-32}$ | $10^{-202}$ | both, and both tiny |
+| $76$ (at $M_{P}$) | $0.42\%$ | $10^{-33}$ | $10^{-207}$ | both, and both tiny |
 | $17$ (at $M_{X}$) | $1.85\%$ | $10^{-8}$ | $10^{-47}$ | both, and both small |
 | $1$ | $32\%$ | $0.37$ | $1.9\times10^{-3}$ | neither, cleanly |
 | $0$ | divergent | $1$ | $1$ | only a trivial bound |

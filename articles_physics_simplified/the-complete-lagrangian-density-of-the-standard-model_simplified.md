@@ -1,5 +1,8 @@
 # __The Complete Lagrangian Density of the Standard Model (simplified)__
 
+**Coupling convention.** The corpus unrationalized charges satisfy $e^2=\alpha_u$ and $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$; the rationalized amplitude couplings used in the mass, decay, vertex and gauge-self-interaction displays are $\hat e=2\sqrt2\pi e$, $\hat g=2\sqrt2\pi g$, $\hat g_{\mathrm Y}=2\sqrt2\pi g_{\mathrm Y}$, so $\hat e=\hat g\sin\theta_W=\hat g_{\mathrm Y}\cos\theta_W$.
+
+
 ----> <a href="../articles_physics/the-complete-lagrangian-density-of-the-standard-model.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
@@ -42,7 +45,7 @@ The five blocks are the regrouped contributions of the strong and electroweak fo
 | $\mathcal L_{1/2\otimes0}$ | none at tree level | Yukawa couplings |
 | $\mathcal L_{1,\mathrm{top}}$ | $\theta g_s^2G\tilde G/32\pi^2$ | none |
 
-Write $\mathcal L^{s}$ for the strong part and $\mathcal L^{ew}$ for the electroweak part. Then $\mathcal L=\mathcal L^{s}+\mathcal L^{ew}$, and the five blocks are the sum of the two contributions where both exist. The quark kinetic term carries both connections, so the split of $\mathcal L_{1/2}$ is a bookkeeping split of one covariant derivative, not a partition into two theories.
+Write $\mathcal L^{s}$ for the strong part and $\mathcal L_{ew}$ for the electroweak part. Then $\mathcal L=\mathcal L^{s}+\mathcal L_{ew}$, and the five blocks are the sum of the two contributions where both exist. The quark kinetic term carries both connections, so the split of $\mathcal L_{1/2}$ is a bookkeeping split of one covariant derivative, not a partition into two theories.
 
 ### 3. The five writings
 
@@ -77,7 +80,7 @@ $$
 
 The gauge interaction is already inside $D_\mu$. Written separately it is
 $$
-\mathcal L_{1/2}^{\mathrm{gi}}
+\mathcal L_{1/2,\mathrm{gi}}
 =-\sum_f\sum_\mu\varepsilon_\mu\bar\psi_f\mathbf{g}_\mu\left(g_s\sum_aG_{a,\mu}T_a+g\sum_aW_{a,\mu}\tau_a+g_YB_\mu Y\right)\psi_f,
 $$
 which is the same term as vertices and not a sixth block.
@@ -135,16 +138,16 @@ $$
 -\tfrac14\sum_a\sum_{\mu\nu}G_{a,\mu\nu}G_{a,\mu\nu}
 -\tfrac14\sum_{\mu\nu}F_{\mu\nu}F_{\mu\nu}
 -\tfrac14\sum_{\mu\nu}Z_{\mu\nu}Z_{\mu\nu}
--\tfrac12\sum_{\mu\nu}W^+_{\mu\nu}W^-_{\mu\nu},\\
+-\tfrac12\sum_{\mu\nu}W_{+,\mu\nu}W_{-,\mu\nu},\\
 \mathcal L_{1/2}={}&
 \sum_i\sum_\mu\bar\psi_i\,\mathbf D\psi_i,\\
 \mathcal L_{0}={}&
 \sum_\mu\tfrac12\partial_\mu h\,\partial_\mu h
-+\sum_\mu M_W^2W^+_\mu W^-_\mu
++\sum_\mu M_W^2W_{+,\mu} W_{-,\mu}
 +\sum_\mu\tfrac12M_Z^2Z_\mu Z_\mu\\
-&+\sum_\mu\tfrac{2M_W^2}{v}h\,W^+_\mu W^-_\mu
+&+\sum_\mu\tfrac{2M_W^2}{v}h\,W_{+,\mu} W_{-,\mu}
 +\sum_\mu\tfrac{M_Z^2}{v}h\,Z_\mu Z_\mu
-+\sum_\mu\tfrac{M_W^2}{v^2}h^2W^+_\mu W^-_\mu
++\sum_\mu\tfrac{M_W^2}{v^2}h^2W_{+,\mu} W_{-,\mu}
 +\sum_\mu\tfrac{M_Z^2}{2v^2}h^2Z_\mu Z_\mu\\
 &-\tfrac12m_h^2h^2-\tfrac{m_h^2}{2v}h^3-\tfrac{m_h^2}{8v^2}h^4,\\
 \mathcal L_{1/2\otimes0}={}&

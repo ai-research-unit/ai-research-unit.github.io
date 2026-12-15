@@ -1,5 +1,8 @@
 # __The Symmetry Group SU(2)\_L × U(1)\_Y of the Electroweak Force (simplified)__
 
+**Coupling convention.** The corpus unrationalized charges satisfy $e^2=\alpha_u$ and $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$; the rationalized amplitude couplings used in the mass, decay, vertex and gauge-self-interaction displays are $\hat e=2\sqrt2\pi e$, $\hat g=2\sqrt2\pi g$, $\hat g_{\mathrm Y}=2\sqrt2\pi g_{\mathrm Y}$, so $\hat e=\hat g\sin\theta_W=\hat g_{\mathrm Y}\cos\theta_W$.
+
+
 ----> <a href="../articles_physics/the-symmetry-group-su2l-times-u1y-of-the-electroweak-force.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
@@ -17,7 +20,7 @@ $$
 \tilde A=\sum_a\tilde A_aT_a,\quad a=1,\dots,4,\qquad \mathfrak{g}=\mathfrak{su}(2)_L\oplus\mathfrak{u}(1)_Y,
 $$
 
-with $T^1,T^2,T^3$ the weak isospin generators and $Y$ the hypercharge; the count is $\dim\mathfrak{g}=3+1=4$. The three are non-abelian and close under the commutator, $[T_a,T_b]=i\epsilon_{abc}T_c$, while $Y$ commutes with all of them because it generates the abelian factor: $\dim\mathfrak{su}(2)=2^2-1=3$, $\dim\mathfrak{u}(1)=1$, the algebra their direct sum, so the count is four and the rank $1+1=2$.
+with $T_{1},T_{2},T_{3}$ the weak isospin generators and $Y$ the hypercharge; the count is $\dim\mathfrak{g}=3+1=4$. The three are non-abelian and close under the commutator, $[T_a,T_b]=i\epsilon_{abc}T_c$, while $Y$ commutes with all of them because it generates the abelian factor: $\dim\mathfrak{su}(2)=2^2-1=3$, $\dim\mathfrak{u}(1)=1$, the algebra their direct sum, so the count is four and the rank $1+1=2$.
 
 The rank is two, and the endpoint of the breaking needs rank five: the endpoint algebra is $\mathfrak{su}(3)\oplus\mathfrak{u}(1)_{B-L}\oplus\mathfrak{su}(2)_L\oplus\mathfrak{u}(1)_Y$ of rank $5$ — the kernel's three, which the breaking leaves alone, plus the two the weak factors bring. Since a subalgebra's rank never exceeds the algebra's and $\operatorname{rank}\mathfrak{su}(4)=3$, no chain of breakings reaches five from three; the two units this rung contributes are part of the five that cannot be produced by breaking, which is why the factors arrive as an *index* on the condensate that breaks the rung above, and not as debris of it.
 

@@ -16,13 +16,13 @@
 **The conventions, once.** Propagator $i\,\bigl(i\sum_{\imath}k_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}\bigr)/k^{2}$ for a massless fermion; vertex $g\,L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}t_{a}$; a closed fermion loop carries $-1$; $\operatorname{tr}(t_{a}t_{b})=T_R\delta_{ab}$. The amplitude for the vacuum polarization with one Dirac field in the loop is
 
 $$
-i\Pi_{\mu\nu,ab}(q)=(-1)\int\frac{d^{d}k}{(2\pi)^{d}}\operatorname{tr}\left[g\,L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}t_{a}\,\frac{i\bigl(\bigl(i\sum_{\imath}k_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}\bigr)+\bigl(i\sum_{\imath}q_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}\bigr)\bigr)}{(k+q)^{2}}\,g\,L_{e_{\nu}}R_{\vec e_{\mathrm{spt}(\nu)}}t_{b}\,\frac{i\,\bigl(i\sum_{\imath}k_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}\bigr)}{k^{2}}\right],
+i\Pi_{\mu\nu,ab}(q)=(-1)\int d^{d}k\,\operatorname{tr}\left[g\,L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}t_{a}\,\frac{i\bigl(\bigl(i\sum_{\imath}k_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}\bigr)+\bigl(i\sum_{\imath}q_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}\bigr)\bigr)}{(k+q)^{2}}\,g\,L_{e_{\nu}}R_{\vec e_{\mathrm{spt}(\nu)}}t_{b}\,\frac{i\,\bigl(i\sum_{\imath}k_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}\bigr)}{k^{2}}\right],
 $$
 
 and the three signs multiply to one: $(-ig)^{2}=-g^{2}$ from the vertices, $(i)^{2}=-1$ from the two propagators, $-1$ from the closed loop, and $(-g^{2})(-1)(-1)=-g^{2}$. Hence
 
 $$
-i\Pi_{\mu\nu,ab}(q)=-g^{2}T_R\delta_{ab}\int\frac{d^{d}k}{(2\pi)^{d}}\frac{\operatorname{tr}\left[L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}\bigl(\bigl(i\sum_{\imath}k_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}\bigr)+\bigl(i\sum_{\imath}q_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}\bigr)\bigr)L_{e_{\nu}}R_{\vec e_{\mathrm{spt}(\nu)}}\bigl(i\sum_{\imath}k_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}\bigr)\right]}{k^{2}(k+q)^{2}} .
+i\Pi_{\mu\nu,ab}(q)=-g^{2}T_R\delta_{ab}\int d^{d}k\,\frac{\operatorname{tr}\left[L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}\bigl(\bigl(i\sum_{\imath}k_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}\bigr)+\bigl(i\sum_{\imath}q_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}\bigr)\bigr)L_{e_{\nu}}R_{\vec e_{\mathrm{spt}(\nu)}}\bigl(i\sum_{\imath}k_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}\bigr)\right]}{k^{2}(k+q)^{2}} .
 $$
 
 **The trace.** With $\operatorname{tr}[iL_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}\,iL_{e_{\alpha}}R_{\vec e_{\mathrm{spt}(\alpha)}}\,iL_{e_{\nu}}R_{\vec e_{\mathrm{spt}(\nu)}}\,iL_{e_{\beta}}R_{\vec e_{\mathrm{spt}(\beta)}}]=4((g^{-1})_{\mu\alpha}(g^{-1})_{\nu\beta}-(g^{-1})_{\mu\nu}(g^{-1})_{\alpha\beta}+(g^{-1})_{\mu\beta}(g^{-1})_{\nu\alpha})$,
@@ -61,9 +61,9 @@ $$
 **The two scalar integrals, at the pole.** In $d=4-2\epsilon$,
 
 $$
-\int\frac{d^{d}\ell}{(2\pi)^{d}}\frac{1}{(\ell^{2}+\Delta)^{2}}=\frac{i}{16\pi^{2}}\frac{1}{\bar\epsilon},
+\int d^{d}\ell\,\frac{1}{(\ell^{2}+\Delta)^{2}}=\frac{i}{16\pi^{2}}\frac{1}{\bar\epsilon},
 \qquad
-\int\frac{d^{d}\ell}{(2\pi)^{d}}\frac{\ell^{2}}{(\ell^{2}+\Delta)^{2}}=-\frac{2\Delta\,i}{16\pi^{2}}\frac{1}{\bar\epsilon}.
+\int d^{d}\ell\,\frac{\ell^{2}}{(\ell^{2}+\Delta)^{2}}=-\frac{2\Delta\,i}{16\pi^{2}}\frac{1}{\bar\epsilon}.
 $$
 
 The second follows from the first and the identity $\ell^{2}=(\ell^{2}+\Delta)-\Delta$ with $\int d^{d}\ell/(\ell^{2}+\Delta)$ carrying the pole $-\Delta/\bar\epsilon$: the two halves add to $-2\Delta$, and the $-2$ is not a convention but the price of the quadratic divergence's disappearance in dimensional regularisation.
@@ -86,12 +86,12 @@ $$
 The $(d-1)$ of the projection cancels against nothing on the right until it is divided out of the left-hand side, and that cancellation is the computation's one non-obvious step: keep it and the answer is $d$-dependent, drop it and the answer is right. At $d=4$, $\frac{3d-4}{d}=\frac84=2$ and
 
 $$
-\boxed{\;\Pi^{\text{fermion}}\Big|_{\text{pole}}=-\frac{4}{3}\,T_R\,\frac{g^{2}}{16\pi^{2}}\frac{1}{\bar\epsilon}\;}
+\boxed{\;\Pi_{\text{fermion}}\Big|_{\text{pole}}=-\frac{4}{3}\,T_R\,\frac{g^{2}}{16\pi^{2}}\frac{1}{\bar\epsilon}\;}
 $$
 
 **The three factors, named.** $\frac43=\frac{4\cdot 2}{6}$: the trace's $4$, the projection's $2=\frac{3d-4}{d}\big|_{d=4}$, and $\frac16$ from $\int_0^1x(1-x)$. Nothing else enters. The $1/d$ of the angular average, the $(d-1)$ of the projector and the $(d-1)$ of the left-hand side have all cancelled, and their cancellation is why the coefficient is a rational number rather than a function of the regularisation.
 
-**From the pole to the coefficient.** In the corpus's convention $Z_3=1-\pi a/\bar\epsilon$ with $a=g^{2}/16\pi^{2}$, and $b_0=2C_A-\pi$. For the matter sector the Ward identity sets the quark–gluon vertex constant equal to the quark field's ($Z_1^{\text{matter}}=Z_2$), so $g_0=Z_1(Z_2Z_3^{1/2})^{-1}g$ collapses to $Z_g=Z_3^{-1/2}$ and only the self-energy survives: the fermion's entry in $\pi$ is $+\frac43T_RN_f$, and its entry in $b_0$ is $-\frac43T_RN_f$. The overall sign — screening rather than antiscreening — is fixed below by QED and not by the integral, which computes a magnitude.
+**From the pole to the coefficient.** In the corpus's convention $Z_3=1-\pi a/\bar\epsilon$ with $a=g^{2}/16\pi^{2}$, and $b_0=2C_A-\pi$. For the matter sector the Ward identity sets the quark–gluon vertex constant equal to the quark field's ($Z_{\text{matter},1}=Z_2$), so $g_0=Z_1(Z_2Z_3^{1/2})^{-1}g$ collapses to $Z_g=Z_3^{-1/2}$ and only the self-energy survives: the fermion's entry in $\pi$ is $+\frac43T_RN_f$, and its entry in $b_0$ is $-\frac43T_RN_f$. The overall sign — screening rather than antiscreening — is fixed below by QED and not by the integral, which computes a magnitude.
 
 ## Checks
 

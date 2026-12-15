@@ -1,4 +1,6 @@
 # __The Berry Phase and Geometric Phases in Biquaternionic Form__
+**Charge convention.** Charges are dimensionless Original Planck charges with $\epsilon_0=1$; the elementary charge magnitude is $e^{2}=\alpha_u=1/861.023$, the Coulomb potential is $e/r$, the force is $e_1e_2/r^2$, and the electron carries $-e$. The charge/coupling letter $q$ is signed as stated on the page: $q=Qe$ where the page uses the electric-charge sign, and $q=-Qe$ where it uses the opposite coupling sign.
+
 
 ----> <a href="../articles_physics_simplified/the-berry-phase-and-geometric-phases-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
@@ -25,7 +27,7 @@ The article's findings are stated here in advance, so that the reader can hold t
 
 ## The Adiabatic Setting and the Two Phases
 
-Let the Hamiltonian depend on a set of real parameters $R = (R^1, R^2, \dots)$ taking values in a parameter space $\mathcal{P}$, and let $\tilde H_\Psi(R) \in \mathbb{B}_{\Psi}$ be Hermitian with instantaneous eigenvalues $E_n(R)$ and eigenvectors $|n(R)\rangle$. The **adiabatic theorem** states that if the gap
+Let the Hamiltonian depend on a set of real parameters $R = (R_{1}, R_{2}, \dots)$ taking values in a parameter space $\mathcal{P}$, and let $\tilde H_\Psi(R) \in \mathbb{B}_{\Psi}$ be Hermitian with instantaneous eigenvalues $E_n(R)$ and eigenvectors $|n(R)\rangle$. The **adiabatic theorem** states that if the gap
 
 $$
 \mathcal{G}_{\mathrm{gap}}(R) = \min_{n_{\mathrm{band}} \neq n}\bigl|E_{n_{\mathrm{band}}}(R) - E_n(R)\bigr|
@@ -169,7 +171,7 @@ $$
 \mathrm{U}(1) = \mathrm{U}(\mathbb{B}_{C}) \subset \mathbb{B}_{C} \subset \mathbb{B} ,
 $$
 
-Here $\theta_{\mathrm{cph}}:=2\pi\,ϙ\,\Gamma$ is the connection angle: the charge $ϙ$ and the phase function $\Gamma$ are real, so the exponent is $i$ times a real number and the link is a phase of modulus one.
+Here $\theta_{\mathrm{cph}}:=2\pi\,q\,\Gamma$ is the connection angle: the charge $q$ and the phase function $\Gamma$ are real, so the exponent is $i$ times a real number and the link is a phase of modulus one.
 
 and the same additive transformation law. In this precise sense the Berry connection is a connection **of the same type** as the one the framework supplies for electromagnetism. What differs is everything else:
 
@@ -292,10 +294,10 @@ The equator, $\theta_0 = \pi/2$, is the case $\gamma_+ = -\pi$; the half-angle f
 **The $2\pi$ ambiguity, exhibited.** The spin-down branch makes the patch structure visible. In the representative adapted to the north pole the spin-down connection is
 
 $$
-\mathcal{A}_{\theta_{\mathrm{azm}}}^{(-)} = +\frac{1-\cos\theta}{2} ,
+\mathcal{A}_{\theta_{\mathrm{azm}},(-)} = +\frac{1-\cos\theta}{2} ,
 $$
 
-giving $\gamma_- = +\theta_{\mathrm{sol}}/2$. In the representative adapted to the south pole the same band has $\mathcal{A}_{\theta_{\mathrm{azm}}}^{(-)} = -\cos^2(\theta/2)$, which differs from the first by exactly $1$. Around the equator loop the two expressions give phases differing by $2\pi$: $+\pi$ against $-\pi$. Both are legitimate local descriptions of the same band, they differ by the non-single-valued phase $\exp(-i\theta_{\mathrm{azm}})$ on the overlap, and they define the same curvature, $+\tfrac12\sin\theta\,d\theta\wedge d\theta_{\mathrm{azm}}$. The physical content is the pair of statements $\gamma_- - \gamma_+ = \theta_{\mathrm{sol}}$ and $\gamma_\pm$ defined modulo $2\pi$; stating either phase as a single absolute real number requires choosing a patch, and the choice is not physical. This is the first trap of the introduction, made concrete.
+giving $\gamma_- = +\theta_{\mathrm{sol}}/2$. In the representative adapted to the south pole the same band has $\mathcal{A}_{\theta_{\mathrm{azm}},(-)} = -\cos^2(\theta/2)$, which differs from the first by exactly $1$. Around the equator loop the two expressions give phases differing by $2\pi$: $+\pi$ against $-\pi$. Both are legitimate local descriptions of the same band, they differ by the non-single-valued phase $\exp(-i\theta_{\mathrm{azm}})$ on the overlap, and they define the same curvature, $+\tfrac12\sin\theta\,d\theta\wedge d\theta_{\mathrm{azm}}$. The physical content is the pair of statements $\gamma_- - \gamma_+ = \theta_{\mathrm{sol}}$ and $\gamma_\pm$ defined modulo $2\pi$; stating either phase as a single absolute real number requires choosing a patch, and the choice is not physical. This is the first trap of the introduction, made concrete.
 
 What was checked, and on what case. The spinor normalization $2\,\mathrm{Sc}(\tilde{Ξ}_{+}^{\dagger}\tilde{Ξ}_{+}) = 1$; the reproduction $\tilde{Ξ}_{+}\tilde{Ξ}_{+}^{\dagger} = \tilde\Pi_{\mathrm{id},+}(\vec u_R)$ of the idempotent; the eigenvalue equation $\tilde H_\Psi\tilde{Ξ}_{+} = \tfrac{R}{2}\tilde{Ξ}_{+}$; the spectral decomposition $\tilde H_\Psi = \tfrac{R}{2}\tilde\Pi_{\mathrm{id},+} - \tfrac{R}{2}\tilde\Pi_{\mathrm{id},-}$; the connection components above; the curvature; the two routes and their agreement on the five loops; the speed independence on a non-uniform reparametrization; and the $2\pi$ shift between the two patches of the spin-down band. All were recomputed in exact arithmetic from the quaternion multiplication rules, and the two-route agreement was in addition recomputed independently by numerical quadrature. No formula in this article rests on a single case chosen to fit it.
 
@@ -318,7 +320,7 @@ $$
 For the spin-down branch, in the representative adapted to the north pole, the curvature is $+\tfrac12\sin\theta\,d\theta\wedge d\theta_{\mathrm{azm}}$ and $C_- = +1$. The two curvatures are equal and opposite at every point,
 
 $$
-\mathcal{F}^{(+)} + \mathcal{F}^{(-)} = 0 ,
+\mathcal{F}_{(+)} + \mathcal{F}_{(-)} = 0 ,
 $$
 
 and the Chern numbers sum to zero. This is required: a rank-two bundle over $S^2$ whose two eigenlines are complementary has total first Chern number zero, because its determinant line is trivial. The check on the second band is a case that the first band did not supply, and it is the two-band completeness relation, not the single-band computation, that fixes the relative sign.
@@ -326,7 +328,7 @@ and the Chern numbers sum to zero. This is required: a rank-two bundle over $S^2
 Why the closed surface matters, and why it can be closed. The closed-surface integral is a **topological** statement, not a statement about the loop. The curvature is the field of a point source at the origin of parameter space. Writing $\vec u_R = \vec R/R$, the spin-up curvature three-vector is
 
 $$
-\vec{\mathcal{F}} = -\frac{1}{2}\,\frac{\vec u_R}{R^2} ,
+\vec{\mathcal{F}} = -\frac{1}{2}\,\frac{\vec u_R}{R_{2}} ,
 $$
 
 the field of a point degeneracy of charge $g = -1/2$ at $\vec R = 0$, and the Chern number is twice the charge, $C_+ = 2g = -1$. But $\vec R = 0$ is exactly where the two levels become degenerate and the gap closes; the connection and the adiabatic theorem both fail there. The Bloch sphere at a fixed magnitude $R$ avoids the origin, which is why the integral over it is well defined, and the integer it computes counts the degeneracies enclosed. If the surface were allowed to pass through $\vec R = 0$, or if the gap closed anywhere on it, the integral would not be defined. Quantisation, closedness, and the non-closing gap are therefore one requirement, not three.

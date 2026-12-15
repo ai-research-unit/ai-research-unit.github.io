@@ -1,5 +1,6 @@
 # __The Beta Function as the Residue of a Counterterm: Scheme Dependence and the Running Coupling__
 
+
 ----> <a href="../articles_physics_simplified/the-beta-function-as-the-residue-of-a-counterterm-scheme-dependence-and-the-running-coupling_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 

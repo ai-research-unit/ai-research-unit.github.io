@@ -1,5 +1,8 @@
 # __The Electroweak Phase Transition at Finite Temperature: The Higgs Potential Without Fermions__
 
+**Coupling convention.** The corpus unrationalized charges satisfy $e^2=\alpha_u$ and $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$. The rationalized amplitude couplings used in the mass, decay, vertex and gauge-self-interaction displays are $\hat e=2\sqrt2\pi e$, $\hat g=2\sqrt2\pi g$, $\hat g_{\mathrm Y}=2\sqrt2\pi g_{\mathrm Y}$, with $\hat e=\hat g\sin\theta_W=\hat g_{\mathrm Y}\cos\theta_W$. At $M_Z$: $e=0.03527$, $g=0.07335$, $g_{\mathrm Y}=0.04022$ and $\hat e=0.31339$, $\hat g=0.65174$, $\hat g_{\mathrm Y}=0.35742$.
+
+
 ----> <a href="../articles_physics_simplified/the-electroweak-phase-transition-at-finite-temperature-the-higgs-potential-without-fermions_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
@@ -14,8 +17,8 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 $$
 \boxed{\;
 V_T(h;T)=\frac12\left(-\mu^2+cT^2\right)h^2-ETh^3+\frac{\lambda}{4}h^4+\cdots,\qquad
-c=\frac{3g^2+g_{\mathrm Y}^2}{16}+\frac{\lambda}{2},\quad
-E=\frac{2g^3+(g^2+g_{\mathrm Y}^2)^{3/2}}{96\pi};\;}
+c=\frac{3\hat g^2+\hat g_{\mathrm Y}^2}{16}+\frac{\lambda}{2},\quad
+E=\frac{2\hat g^3+(\hat g^2+\hat g_{\mathrm Y}^2)^{3/2}}{96\pi};\;}
 $$
 
 with $\mu^2=\lambda v^2$ and $m_h^2=2\lambda v^2$, so $v=\sqrt{\mu^2/\lambda}$. There is no $y_t^2$ in $c$ and no top loop in $E$; the plasma has no fermions and no colour.
@@ -39,7 +42,7 @@ $$
 The background masses are
 
 $$
-m_W^2(h)=\frac{g^2h^2}{4},\quad
+m_W^2(h)=\frac{\hat g^2h^2}{4},\quad
 m_Z^2(h)=\frac{(g^2+g_{\mathrm Y}^2)h^2}{4},\quad
 m_A^2=0,
 $$
@@ -53,20 +56,20 @@ The $T^2$ term from the bosonic sum is
 $$
 \frac{T^2}{24}\left[6\frac{m_W^2(h)}{h^2}+3\frac{m_Z^2(h)}{h^2}+6\lambda\right]
 =\frac{T^2}{24}\left[\frac{3g^2}{2}+\frac{3(g^2+g_{\mathrm Y}^2)}{4}+6\lambda\right]
-=\frac{T^2}{2}\left(\frac{3g^2+g_{\mathrm Y}^2}{16}+\frac{\lambda}{2}\right).
+=\frac{T^2}{2}\left(\frac{3\hat g^2+\hat g_{\mathrm Y}^2}{16}+\frac{\lambda}{2}\right).
 $$
 
 Comparing with $\frac12 cT^2h^2$ gives
 
 $$
-c=\frac{3g^2+g_{\mathrm Y}^2}{16}+\frac{\lambda}{2}.
+c=\frac{3\hat g^2+\hat g_{\mathrm Y}^2}{16}+\frac{\lambda}{2}.
 $$
 
 The cubic term comes from the zero Matsubara modes of the gauge bosons:
 
 $$
 E=\frac{2m_W^3(h)+m_Z^3(h)}{12\pi h^3}
-=\frac{2g^3+(g^2+g_{\mathrm Y}^2)^{3/2}}{96\pi}.
+=\frac{2\hat g^3+(\hat g^2+\hat g_{\mathrm Y}^2)^{3/2}}{96\pi}.
 $$
 
 Fermions have no zero Matsubara mode, so they would not contribute to the cubic term even if present; here they are absent entirely. The Higgs cubic is already included in the tree potential; the high-temperature expansion above treats the gauge cubic as the leading barrier term.
@@ -147,9 +150,9 @@ $$
 where the $T^2$ term comes from the $y^2$ term of $J_B$ and the cubic term from the $-y^3$ term. The coefficients are
 
 $$
-c=\frac{3g^2+g_{\mathrm Y}^2}{16}+\frac{\lambda}{2},
+c=\frac{3\hat g^2+\hat g_{\mathrm Y}^2}{16}+\frac{\lambda}{2},
 \qquad
-E=\frac{2g^3+(g^2+g_{\mathrm Y}^2)^{3/2}}{96\pi}.
+E=\frac{2\hat g^3+(\hat g^2+\hat g_{\mathrm Y}^2)^{3/2}}{96\pi}.
 $$
 
 The displayed $E$ is the gauge-boson contribution to the cubic term. The complete one-loop cubic coefficient also contains a radial-Higgs piece proportional to $m_h^3(h)/h^3$; in the standard treatment this is often included in a total $E$ or kept with the daisy-resummed scalar; the gauge part above is the leading barrier source and the one conventionally quoted when the scalar contribution is treated separately. The three Goldstone background masses vanish at $h=v$ and therefore do not contribute a cubic term at the broken minimum. There is no top-quark or colour contribution to $c$ or $E$.
@@ -199,12 +202,12 @@ The finite-temperature effective potential defines the pressure $p=-V_T$ and the
 
 ## Checks on the Finite-Temperature Potential
 
-First, the thermal potential is $V_T=\frac12(-\mu^2+cT^2)h^2-ETh^3+\frac{\lambda}{4}h^4$ with $c=(3g^2+g_{\mathrm Y}^2)/16+\lambda/2$ and the gauge cubic $E=[2g^3+(g^2+g_{\mathrm Y}^2)^{3/2}]/(96\pi)$. Second, the background masses are $m_W=gh/2$, $m_Z=\sqrt{g^2+g_{\mathrm Y}^2}h/2$, $m_A=0$, and the radial and three Goldstone scalar masses. Third, the critical point is $h_c=2ET_c/\lambda$ and $T_c^2=\mu^2/(c-2E^2/\lambda)$, and the one-loop transition is first order. Fourth, there are no spin-half or colour contributions to $c$, $E$, $J_B$ or the daisies. Fifth, the sphaleron is a gauge–Higgs saddle with no baryon-number violation because there are no fermions. Sixth, the high-temperature expansion is valid for $T\gg m_i$ and daisy resummation is needed near the transition. These checks confirm that the finite-temperature electroweak transition in the bosonic model is governed by gauge and scalar loops only and that its barrier, critical temperature and order follow from the four bosonic parameters.
+First, the thermal potential is $V_T=\frac12(-\mu^2+cT^2)h^2-ETh^3+\frac{\lambda}{4}h^4$ with $c=(3\hat g^2+\hat g_{\mathrm Y}^2)/16+\lambda/2$ and the gauge cubic $E=[2\hat g^3+(\hat g^2+\hat g_{\mathrm Y}^2)^{3/2}]/(96\pi)$. Second, the background masses are $m_W=\hat g\,h/2$, $m_Z=\sqrt{\hat g^2+\hat g_{\mathrm Y}^2}\,h/2$, $m_A=0$, and the radial and three Goldstone scalar masses. Third, the critical point is $h_c=2ET_c/\lambda$ and $T_c^2=\mu^2/(c-2E^2/\lambda)$, and the one-loop transition is first order. Fourth, there are no spin-half or colour contributions to $c$, $E$, $J_B$ or the daisies. Fifth, the sphaleron is a gauge–Higgs saddle with no baryon-number violation because there are no fermions. Sixth, the high-temperature expansion is valid for $T\gg m_i$ and daisy resummation is needed near the transition. These checks confirm that the finite-temperature electroweak transition in the bosonic model is governed by gauge and scalar loops only and that its barrier, critical temperature and order follow from the four bosonic parameters.
 
 ## Checks
 
-1. $V_T=\frac12(-\mu^2+cT^2)h^2-ETh^3+\frac{\lambda}{4}h^4$; $c=(3g^2+g_{\mathrm Y}^2)/16+\lambda/2$; $E=[2g^3+(g^2+g_{\mathrm Y}^2)^{3/2}]/(96\pi)$.
-2. Background masses $m_W=gh/2$, $m_Z=\sqrt{g^2+g_{\mathrm Y}^2}h/2$, $m_A=0$; scalar radial and three Goldstone masses.
+1. $V_T=\frac12(-\mu^2+cT^2)h^2-ETh^3+\frac{\lambda}{4}h^4$; $c=(3\hat g^2+\hat g_{\mathrm Y}^2)/16+\lambda/2$; $E=[2\hat g^3+(\hat g^2+\hat g_{\mathrm Y}^2)^{3/2}]/(96\pi)$.
+2. Background masses $m_W=\hat g\,h/2$, $m_Z=\sqrt{\hat g^2+\hat g_{\mathrm Y}^2}\,h/2$, $m_A=0$; scalar radial and three Goldstone masses.
 3. Critical point $h_c=2ET_c/\lambda$, $T_c^2=\mu^2/(c-2E^2/\lambda)$; one-loop transition first order.
 4. No spin-half or colour contributions to $c$, $E$, $J_B$ or daisies.
 5. Sphaleron is a gauge-Higgs saddle; no baryon-number violation without fermions.

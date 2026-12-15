@@ -51,7 +51,7 @@ For a single real scalar with $S=\int d^{4}r[\tfrac12(\partial\xi)^{2}+\tfrac12m
 
 $$
 \Gamma^{(4)}_{\text{1-loop}}(p)=\tfrac12\cdot3\,(-\varpi_{\mathrm{cpl}})^{2}I_{>}(p),\qquad
-I_{>}(p)=\int_{\text{shell}}\frac{d^{4}k}{(2\pi)^{4}}\frac{1}{(k^{2}+m_{0}^{2})((k+p)^{2}+m_{0}^{2})},
+I_{>}(p)=\int_{\text{shell}}d^{4}k\,\frac{1}{(k^{2}+m_{0}^{2})((k+p)^{2}+m_{0}^{2})},
 $$
 
 the $3$ counting the $s$, $t$, $u$ channels and the $\tfrac12$ the bubble's symmetry factor. At zero external momentum, with $\int d^{4}k=2\pi^{2}k^{3}dk$ and $u=k^{2}$,
@@ -67,7 +67,7 @@ $$
 \beta_{\varpi_{\mathrm{cpl}}}=\mu\frac{d\varpi_{\mathrm{cpl}}}{d\mu}=+\frac{3\varpi_{\mathrm{cpl}}^{2}}{16\pi^{2}}.
 $$
 
-The sign is positive: for $\varpi_{\mathrm{cpl}}>0$ the coupling grows toward the ultraviolet and shrinks toward the infrared, the Gaussian fixed point $\varpi_{\mathrm{cpl}}^{*}=0$ is infrared-attractive, and the coupling hits a Landau pole at $\ell=\ell_{0}-16\pi^{2}/(3\varpi_{\mathrm{cpl},0})$ measured from any reference point $\ell_{0}$ — past which the one-loop formula must not be continued, a careless continuation producing an artifact. Dimensional regularisation gives the same coefficient from $\int d^{d}k/(2\pi)^{d}(k^{2})^{-2}=\Gamma(2-d/2)/((4\pi)^{d/2}\Gamma(2))=(1/8\pi^{2})(1/\epsilon)+O(\epsilon^{0})$, the $1/\epsilon$ pole carrying $1/(8\pi^{2})$ as the sharp-cutoff logarithm does.
+The sign is positive: for $\varpi_{\mathrm{cpl}}>0$ the coupling grows toward the ultraviolet and shrinks toward the infrared, the Gaussian fixed point $\varpi_{\mathrm{cpl}}^{*}=0$ is infrared-attractive, and the coupling hits a Landau pole at $\ell=\ell_{0}-16\pi^{2}/(3\varpi_{\mathrm{cpl},0})$ measured from any reference point $\ell_{0}$ — past which the one-loop formula must not be continued, a careless continuation producing an artifact. Dimensional regularisation gives the same coefficient from $\int d^{d}k(k^{2})^{-2}=\Gamma(2-d/2)/((4\pi)^{d/2}\Gamma(2))=(1/8\pi^{2})(1/\epsilon)+O(\epsilon^{0})$, the $1/\epsilon$ pole carrying $1/(8\pi^{2})$ as the sharp-cutoff logarithm does.
 
 In $d=4-\epsilon$ the coupling gets engineering dimension $[\varpi_{\mathrm{cpl}}]=\epsilon$, so
 

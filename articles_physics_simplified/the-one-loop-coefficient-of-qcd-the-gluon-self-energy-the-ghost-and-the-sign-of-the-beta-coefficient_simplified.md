@@ -1,5 +1,6 @@
 # __The One-Loop Coefficient of QCD: The Gluon Self-Energy, the Ghost, and the Sign of the Beta Coefficient (simplified)__
 
+
 ----> <a href="../articles_physics/the-one-loop-coefficient-of-qcd-the-gluon-self-energy-the-ghost-and-the-sign-of-the-beta-coefficient.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 

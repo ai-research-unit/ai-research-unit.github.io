@@ -11,7 +11,7 @@ is absent.
 
 ### 1. The carrier content
 
-The photon (two polarisations), the eight gluons (two each), the $W^\pm$ and $Z$ (three each), twelve Dirac fields and
+The photon (two polarisations), the eight gluons (two each), the $W_{\pm}$ and $Z$ (three each), twelve Dirac fields and
 one real scalar.
 
 ### 2. The rows

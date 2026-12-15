@@ -1,5 +1,8 @@
 # __The Field Equations of the Yukawa-Free Standard Model: Yang-Mills, Massless Dirac and Klein-Gordon__ (simplified)
 
+**Coupling convention.** The corpus unrationalized charges satisfy $e^2=\alpha_u$ and $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$; the rationalized amplitude couplings used in the mass, decay, vertex and gauge-self-interaction displays are $\hat e=2\sqrt2\pi e$, $\hat g=2\sqrt2\pi g$, $\hat g_{\mathrm Y}=2\sqrt2\pi g_{\mathrm Y}$, so $\hat e=\hat g\sin\theta_W=\hat g_{\mathrm Y}\cos\theta_W$.
+
+
 ----> <a href="../articles_physics/the-field-equations-of-the-yukawa-free-standard-model-yang-mills-massless-dirac-and-klein-gordon.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
@@ -34,7 +37,7 @@ $$
 - The Yang–Mills equation is $D_\mu G_{A,\mu\nu}=g_sj_{A,\nu}$ with $D_\mu G_{A,\mu\nu}=\partial_\mu G_{A,\mu\nu}+g_sf_{ABC}G_{B,\mu} G_{C,\nu}$.
 - The massless Dirac equation is $i\gamma_{\mu} D_\mu\psi_f=0$ with $D_\mu$ in the appropriate colour, weak and hypercharge representation; there is no mass term.
 - The scalar equation is $D_\mu D_{\mu} H-\mu^2H+2\lambda(H^\dagger H)H=0$; the vacuum satisfies $H^\dagger H=v^2/2$ with $v^2=\mu^2/\lambda$.
-- In the broken phase the equations are Maxwell for $A_\mu$, Proca for $Z_\mu$ and $W^\pm_\mu$, and Yang–Mills for the massless gluons.
+- In the broken phase the equations are Maxwell for $A_\mu$, Proca for $Z_\mu$ and $W_{\pm,\mu}$, and Yang–Mills for the massless gluons.
 - The absence of Yukawa terms means there is no fermion mass source in the Dirac equation and no $h\bar ff$ source in the scalar equation.
 
 ## Key Checks and Limits

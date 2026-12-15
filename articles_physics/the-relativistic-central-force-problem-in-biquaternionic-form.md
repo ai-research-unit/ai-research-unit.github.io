@@ -91,7 +91,7 @@ $$
 (E-V)^2=\vec p^2+m^2 .
 $$
 
-Decomposing the momentum into radial and tangential parts, $\vec p^2=p_r^2+L^2/r^2$ with $p_r=m\\cosh\\theta_{\\mathrm{rap}}\,dr/dr'_t$, the mass-shell relation becomes the **radial constraint**
+Decomposing the momentum into radial and tangential parts, $\vec p^2=p_r^2+L^2/r^2$ with $p_r=m\cosh\theta_{\mathrm{rap}}\,dr/dr'_t$, the mass-shell relation becomes the **radial constraint**
 
 $$
 (E-V)^2-m^2 = \left(p_r^2+\frac{L^2}{r^2}\right).
@@ -106,11 +106,11 @@ The left-hand side is fixed by the state $(E,L)$ and the right-hand side is non-
 Let $u=1/r$, so that the orbit is the function $u(\theta)$, and write every derivative with respect to $\theta$ explicitly. The radial momentum is related to $du/d\theta$ by a chain rule that is worth writing once:
 
 $$
-p_r=m\\cosh\\theta_{\\mathrm{rap}}\,dr/dr'_t=m\\cosh\\theta_{\\mathrm{rap}}\,\frac{dr}{d\theta}\,d\theta/dr'_t
+p_r=m\cosh\theta_{\mathrm{rap}}\,dr/dr'_t=m\cosh\theta_{\mathrm{rap}}\,\frac{dr}{d\theta}\,d\theta/dr'_t
 =m\cosh\theta_{\mathrm{rap}}\left(-\frac{du/d\theta}{u^2}\right)\frac{L}{m\cosh\theta_{\mathrm{rap}} r^2}=-L\,\frac{du}{d\theta} ,
 $$
 
-using $d\theta/dr'_t=L/(m\\cosh\\theta_{\\mathrm{rap}}\,r^2)$ from the definition of $L$. Substituting into the radial constraint,
+using $d\theta/dr'_t=L/(m\cosh\theta_{\mathrm{rap}}\,r^2)$ from the definition of $L$. Substituting into the radial constraint,
 
 $$
 (E-V)^2-m^2 = L^2\left(\left(\frac{du}{d\theta}\right)^2+u^2\right). \tag{1}
@@ -140,7 +140,7 @@ $$
 \frac{d^2u}{d\theta^2}+u=-\frac{mF(1/u)}{L^2u^2},
 $$
 
-which is the equation of the companion article on the central-scalar limit. The angular momentum $L$ here is the relativistic angular momentum $m\\cosh\\theta_{\\mathrm{rap}}\,r^2d\theta/dr'_t$, not the non-relativistic $m\,r^2d\theta/dr'_t$.
+which is the equation of the companion article on the central-scalar limit. The angular momentum $L$ here is the relativistic angular momentum $m\cosh\theta_{\mathrm{rap}}\,r^2d\theta/dr'_t$, not the non-relativistic $m\,r^2d\theta/dr'_t$.
 
 ### What the Relativistic Mass Changes
 
@@ -385,7 +385,7 @@ In the limit $v\to0$ the frequency tends to unity, the orbit becomes the conic o
 | $\varepsilon=E-m$ | Energy measured from the rest energy |
 | $\gamma=1/\sqrt{1-\vec v^{2}}=\cosh\theta_{\mathrm{rap}}$ | Lorentz factor, read from the rapidity |
 | $m_{\text{rel}}=m\cosh\theta_{\mathrm{rap}}=E-V$ | Relativistic mass |
-| $p_r=m\\cosh\\theta_{\\mathrm{rap}}\,dr/dr'_t=-L\,du/d\theta$ | Radial momentum; the chain-rule identity |
+| $p_r=m\cosh\theta_{\mathrm{rap}}\,dr/dr'_t=-L\,du/d\theta$ | Radial momentum; the chain-rule identity |
 | $u=1/r$ | Binet variable; derivatives are written explicitly |
 | $(E-V)^2-m^2=L^2\left(\left(\frac{du}{d\theta}\right)^2+u^2\right)$ | The orbit constraint (mass-shell identity) |
 | $\frac{d^2u}{d\theta^2}+u=-m_{\text{rel}}F(1/u)/(L^2u^2)$ | Relativistic Binet equation |

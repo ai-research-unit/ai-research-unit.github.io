@@ -16,13 +16,13 @@ The shape of the article. The argument once, in the invariants; then the four ca
 **A connection transforms inhomogeneously.** For $\tilde g$ a local group element,
 
 $$
-A_{\imath}\longmapsto A_{\imath}^{\tilde g}=\tilde gA_{\imath}\tilde g^{-1}+\tilde g\,\partial_{\imath}\tilde g^{-1},
+A_{\imath}\longmapsto A_{\tilde g,\imath}=\tilde gA_{\imath}\tilde g^{-1}+\tilde g\,\partial_{\imath}\tilde g^{-1},
 $$
 
 and the second term is the whole of the difference between a connection and a **tensor**. A mass term is quadratic in $A$ with no derivative, so it is a tensor built from a connection, and it cannot be invariant for the same reason a coordinate cannot be a vector:
 
 $$
-m^2\sum_{\imath}A_{\imath}^{\tilde g}A_{\imath}^{\tilde g}=m^2\sum_{\imath}\Bigl(\tilde gA_{\imath}\tilde g^{-1}+\tilde g\partial_{\imath}\tilde g^{-1}\Bigr)\Bigl(\tilde gA_{\imath}\tilde g^{-1}+\tilde g\partial_{\imath}\tilde g^{-1}\Bigr).
+m^2\sum_{\imath}A_{\tilde g,\imath}A_{\tilde g,\imath}=m^2\sum_{\imath}\Bigl(\tilde gA_{\imath}\tilde g^{-1}+\tilde g\partial_{\imath}\tilde g^{-1}\Bigr)\Bigl(\tilde gA_{\imath}\tilde g^{-1}+\tilde g\partial_{\imath}\tilde g^{-1}\Bigr).
 $$
 
 Expand and the cross term survives. The conjugation part gives back $m^2\sum A_{\imath} A_{\imath}$ by cyclicity of the trace; the derivative part gives a positive-definite contribution; and the cross term, linear in $\partial\tilde g^{-1}$, is nonzero whenever $\tilde g$ varies. The failure is not a cancellation gone wrong — it is that the cross term has no partner, because there is no second term in a mass term that could cancel it.

@@ -8,7 +8,7 @@
 ## The Load-Bearing Ideas
 
 1. **Vector content.** $W_{1,\mu},W_{2,\mu},W_{3,\mu}$ in the adjoint of $\mathrm{SU}(2)_L$ and $B_\mu$ for $\mathrm{U}(1)_Y$: four vectors, sixteen real components.
-2. **Scalar content.** One complex doublet $H=(H^+,H^0)$ of hypercharge $Y_{\mathrm{hch}}=\tfrac12$: four real fields, charges $+1$ and $0$.
+2. **Scalar content.** One complex doublet $H=(H_{+},H_{0})$ of hypercharge $Y_{\mathrm{hch}}=\tfrac12$: four real fields, charges $+1$ and $0$.
 3. **Curvatures.** $F_{a,\mu\nu}=\partial_\mu W_{a,\nu}-\partial_\nu W_{a,\mu}+g\epsilon_{abc}W_{b,\mu} W_{c,\nu}$ and $B_{\mu\nu}=\partial_\mu B_\nu-\partial_\nu B_\mu$.
 4. **Admissible list (five operators).** $-\tfrac14F_{a}F_{a}$, $-\tfrac14B^2$, $(D_\mu H)^\dagger(D_{\mu} H)$, $H^\dagger H$, $(H^\dagger H)^2$.
 5. **No other term.** No bare vector mass, no odd-power scalar invariant, no dimension-five operator, no colour index and no spin-half field.
@@ -27,7 +27,7 @@ The list is in the symmetric phase before a vacuum is chosen. The conjugate doub
 
 The five operators are linearly independent modulo total derivatives and equations of motion. Gauge invariance forces every derivative of a connection into a curvature, so the only pure-gauge dimension-four invariants are the two curvature squares; a mixed $F_{a}B$ contraction is not an $\mathrm{SU}(2)_L$ singlet, and $F\widetilde F$ is a total derivative excluded with the theta angle. Hypercharge invariance forces every scalar potential term to contain equal numbers of $H$ and $H^\dagger$; with one doublet the only invariants are $H^\dagger H$ and $(H^\dagger H)^2$. The covariant derivative inserts both gauge connections into the scalar kinetic term and thereby generates all gauge-scalar couplings, the vector masses and the Higgs–vector interactions without independent parameters.
 
-In components the field content is four real vector connections, sixteen components before gauge fixing, and one complex doublet with four real components. The electric charge is $Q=T_3+Y$, so $H^+$ has charge $+1$ and $H^0$ has charge $0$. The parameter count is four after trading $(\mu^2,\lambda)$ for $(v,m_h)$ through $v^2=\mu^2/\lambda$ and $m_h^2=2\lambda v^2$. There is no dimension-three invariant, no odd power of $H$, no bare vector mass and no gauge-invariant scalar cubic. Dimension-five and higher terms are outside the renormalisable cut. In the parent Standard Model the additional rows are the colour curvature, the fermion kinetic terms with colour multiplicity on quarks, the Yukawa matrices and the theta term; deleting them leaves exactly this five-operator list, with no surviving coefficient changed.
+In components the field content is four real vector connections, sixteen components before gauge fixing, and one complex doublet with four real components. The electric charge is $Q=T_3+Y$, so $H_{+}$ has charge $+1$ and $H_{0}$ has charge $0$. The parameter count is four after trading $(\mu^2,\lambda)$ for $(v,m_h)$ through $v^2=\mu^2/\lambda$ and $m_h^2=2\lambda v^2$. There is no dimension-three invariant, no odd power of $H$, no bare vector mass and no gauge-invariant scalar cubic. Dimension-five and higher terms are outside the renormalisable cut. In the parent Standard Model the additional rows are the colour curvature, the fermion kinetic terms with colour multiplicity on quarks, the Yukawa matrices and the theta term; deleting them leaves exactly this five-operator list, with no surviving coefficient changed.
 
 ## Five-Sentence Summary
 

@@ -1,5 +1,8 @@
 # __The Complete Lagrangian Density of the Bosonic Electroweak Model__
 
+**Coupling convention.** The corpus unrationalized charges satisfy $e^2=\alpha_u$ and $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$. The rationalized amplitude couplings used in the mass, decay, vertex and gauge-self-interaction displays are $\hat e=2\sqrt2\pi e$, $\hat g=2\sqrt2\pi g$, $\hat g_{\mathrm Y}=2\sqrt2\pi g_{\mathrm Y}$, with $\hat e=\hat g\sin\theta_W=\hat g_{\mathrm Y}\cos\theta_W$. At $M_Z$: $e=0.03527$, $g=0.07335$, $g_{\mathrm Y}=0.04022$ and $\hat e=0.31339$, $\hat g=0.65174$, $\hat g_{\mathrm Y}=0.35742$.
+
+
 ----> <a href="../articles_physics_simplified/the-complete-lagrangian-density-of-the-bosonic-electroweak-model_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
@@ -48,7 +51,7 @@ $$
 With $H=(0,(v+h)/\sqrt2)^T$ and the neutral rotation by $\theta_W$, define
 
 $$
-W^\pm_\mu=\frac{W_{1,\mu}\mp iW_{2,\mu}}{\sqrt2},\qquad
+W_{\pm,\mu}=\frac{W_{1,\mu}\mp iW_{2,\mu}}{\sqrt2},\qquad
 \begin{pmatrix}Z_\mu\\ A_\mu\end{pmatrix}
 =\begin{pmatrix}\cos\theta_W & -\sin\theta_W\\ \sin\theta_W & \cos\theta_W\end{pmatrix}
 \begin{pmatrix}W_{3,\mu}\\ B_\mu\end{pmatrix}.
@@ -59,30 +62,30 @@ Then
 $$
 \begin{aligned}
 \mathcal L_{\mathrm{BE,br}}={}&
--\frac12W^+_{\mu\nu}W_{-,\mu\nu}
+-\frac12W_{+,\mu\nu}W_{-,\mu\nu}
 -\frac14Z_{\mu\nu}Z_{\mu\nu}
 -\frac14F_{\mu\nu}F_{\mu\nu}\\
-&+M_W^2W^+_\mu W_{-,\mu}+\frac12M_Z^2Z_\mu Z_{\mu}\\
+&+M_W^2W_{+,\mu} W_{-,\mu}+\frac12M_Z^2Z_\mu Z_{\mu}\\
 &+\frac12\partial_\mu h\,\partial_{\mu} h-\frac12m_h^2h^2
-+\frac{2M_W^2}{v}h\,W^+_\mu W_{-,\mu}
++\frac{2M_W^2}{v}h\,W_{+,\mu} W_{-,\mu}
 +\frac{M_Z^2}{v}h\,Z_\mu Z_{\mu}\\
-&+\frac{M_W^2}{v^2}h^2W^+_\mu W_{-,\mu}
+&+\frac{M_W^2}{v^2}h^2W_{+,\mu} W_{-,\mu}
 +\frac{M_Z^2}{2v^2}h^2Z_\mu Z_{\mu}
 -\frac{m_h^2}{2v}h^3-\frac{m_h^2}{8v^2}h^4 ,
 \end{aligned}
 $$
 
-with $M_W=gv/2$ and $M_Z=\sqrt{g^2+g_{\mathrm Y}^2}\,v/2$. The Higgs–vector coefficients follow from expanding $M_W^2(1+h/v)^2$ and $\tfrac12M_Z^2(1+h/v)^2$; they are fixed by $M_W$, $M_Z$ and $v$ and are not independent. The photon has no mass and no $h\gamma\gamma$ coupling at tree level. The gauge self-interactions sit inside the three curvatures.
+with $M_W=\hat g\,v/2$ and $M_Z=\sqrt{\hat g^2+\hat g_{\mathrm Y}^2}\,v/2$. The Higgs–vector coefficients follow from expanding $M_W^2(1+h/v)^2$ and $\tfrac12M_Z^2(1+h/v)^2$; they are fixed by $M_W$, $M_Z$ and $v$ and are not independent. The photon has no mass and no $h\gamma\gamma$ coupling at tree level. The gauge self-interactions sit inside the three curvatures.
 
 ## The Broken-Phase List
 
 | Group | Terms | Count |
 |---|---|---:|
-| curvatures | $W^\pm$, $Z$, photon | $3$ |
+| curvatures | $W_{\pm}$, $Z$, photon | $3$ |
 | scalar kinetic and mass | $\tfrac12(\partial h)^2$, $-\tfrac12m_h^2h^2$ | $2$ |
-| Higgs–vector | $hW^+W^-$, $hZZ$, $h^2W^+W^-$, $h^2ZZ$ | $4$ |
+| Higgs–vector | $hW_{+}W_{-}$, $hZZ$, $h^2W_{+}W_{-}$, $h^2ZZ$ | $4$ |
 | Higgs self | $h^3$, $h^4$ | $2$ |
-| vector masses | $M_W^2W^+W^-$, $\tfrac12M_Z^2Z^2$ | $2$ |
+| vector masses | $M_W^2W_{+}W_{-}$, $\tfrac12M_Z^2Z^2$ | $2$ |
 | **rows** | | **$13$** |
 
 The pieces without the two vector masses are $11$; with them the row count is $13$. The six gauge self-structures are vertices inside the curvatures, bringing the broken vertex count to $17$.
@@ -126,7 +129,7 @@ The symmetric form has two gauge kinetic invariants, one scalar kinetic term and
 In the unitary gauge $H=(0,(v+h)/\sqrt2)^T$ and after the neutral rotation
 
 $$
-W^\pm_\mu=\frac{W_{1,\mu}\mp iW_{2,\mu}}{\sqrt2},
+W_{\pm,\mu}=\frac{W_{1,\mu}\mp iW_{2,\mu}}{\sqrt2},
 \qquad
 \begin{pmatrix}Z_\mu\\ A_\mu\end{pmatrix}
 =
@@ -139,32 +142,32 @@ the density becomes
 $$
 \begin{aligned}
 \mathcal L_{\mathrm{BE,br}}={}&
--\frac12W^+_{\mu\nu}W_{-,\mu\nu}
+-\frac12W_{+,\mu\nu}W_{-,\mu\nu}
 -\frac14Z_{\mu\nu}Z_{\mu\nu}
 -\frac14F_{\mu\nu}F_{\mu\nu}\\
-&+M_W^2W^+_\mu W_{-,\mu}
+&+M_W^2W_{+,\mu} W_{-,\mu}
 +\frac12M_Z^2Z_\mu Z_{\mu}\\
 &+\frac12\partial_\mu h\,\partial_{\mu} h
 -\frac12m_h^2h^2
-+\frac{2M_W^2}{v}h\,W^+_\mu W_{-,\mu}
++\frac{2M_W^2}{v}h\,W_{+,\mu} W_{-,\mu}
 +\frac{M_Z^2}{v}h\,Z_\mu Z_{\mu}\\
-&+\frac{M_W^2}{v^2}h^2W^+_\mu W_{-,\mu}
+&+\frac{M_W^2}{v^2}h^2W_{+,\mu} W_{-,\mu}
 +\frac{M_Z^2}{2v^2}h^2Z_\mu Z_{\mu}
 -\frac{m_h^2}{2v}h^3-\frac{m_h^2}{8v^2}h^4 .
 \end{aligned}
 $$
 
-The vector masses are $M_W=gv/2$ and $M_Z=\sqrt{g^2+g_{\mathrm Y}^2}v/2$. The $hVV$ and $hhVV$ coefficients follow from expanding $M_W^2(1+h/v)^2$ and $\tfrac12M_Z^2(1+h/v)^2$; they are not independent parameters. The photon has no mass term and no $h\gamma\gamma$ coupling at tree level. The gauge self-interactions are inside the three curvature terms: expanding $W^+_{\mu\nu}W_{-,\mu\nu}$, $Z_{\mu\nu}Z_{\mu\nu}$ and $F_{\mu\nu}F_{\mu\nu}$ gives the two triple and four quartic vertices of the broken basis.
+The vector masses are $M_W=\hat g\,v/2$ and $M_Z=\sqrt{\hat g^2+\hat g_{\mathrm Y}^2}\,v/2$. The $hVV$ and $hhVV$ coefficients follow from expanding $M_W^2(1+h/v)^2$ and $\tfrac12M_Z^2(1+h/v)^2$; they are not independent parameters. The photon has no mass term and no $h\gamma\gamma$ coupling at tree level. The gauge self-interactions are inside the three curvature terms: expanding $W_{+,\mu\nu}W_{-,\mu\nu}$, $Z_{\mu\nu}Z_{\mu\nu}$ and $F_{\mu\nu}F_{\mu\nu}$ gives the two triple and four quartic vertices of the broken basis.
 
 The broken-phase list can be organised as follows:
 
 | Group | Terms | Count |
 |---|---|---:|
-| curvatures | $W^\pm$, $Z$, photon | $3$ |
+| curvatures | $W_{\pm}$, $Z$, photon | $3$ |
 | scalar kinetic and mass | $\tfrac12\partial_\mu h\,\partial_{\mu} h$, $-\tfrac12m_h^2h^2$ | $2$ |
-| Higgs–vector | $hW^+W^-$, $hZZ$, $h^2W^+W^-$, $h^2ZZ$ | $4$ |
+| Higgs–vector | $hW_{+}W_{-}$, $hZZ$, $h^2W_{+}W_{-}$, $h^2ZZ$ | $4$ |
 | Higgs self | $h^3$, $h^4$ | $2$ |
-| vector masses | $M_W^2W^+W^-$, $\tfrac12M_Z^2Z^2$ | $2$ |
+| vector masses | $M_W^2W_{+}W_{-}$, $\tfrac12M_Z^2Z^2$ | $2$ |
 | **total rows** | | **$13$** |
 
 The pieces without the two vector masses are $11$; with them the row count is $13$. The six gauge self-structures sit inside the curvatures, giving $11+6=17$ vertices in the broken basis. The symmetric basis has five operators: two curvature squares, one scalar kinetic term and two potential terms. The increase in the broken basis is entirely the expansion of the scalar kinetic term and the potential in the mass eigenbasis, not the appearance of new independent operators.
@@ -212,7 +215,7 @@ The model has four parameters and no colour, spin-half, Yukawa, theta or mixing 
 | Symbol | Meaning |
 |---|---|
 | $F_{a,\mu\nu}$, $B_{\mu\nu}$ | Gauge curvatures |
-| $W^\pm_\mu$, $Z_\mu$, $A_\mu$ | Broken-basis vectors |
+| $W_{\pm,\mu}$, $Z_\mu$, $A_\mu$ | Broken-basis vectors |
 | $H$, $h$ | Doublet and physical scalar |
 | $M_W$, $M_Z$, $m_h$ | Masses |
 | $v$ | Vacuum value |

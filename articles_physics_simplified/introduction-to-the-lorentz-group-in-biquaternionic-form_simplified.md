@@ -3,7 +3,7 @@
 ----> <a href="../articles_physics/introduction-to-the-lorentz-group-in-biquaternionic-form.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** The restricted Lorentz group $\mathrm{SO}^{+}(1,3)$ — the linear maps of flat spacetime that keep the interval and preserve spatial orientation and the direction of time — sits inside the biquaternion algebra as the unit elements acting by the two-sided product $\tilde X\mapsto\tilde U\tilde X\tilde U^{*}$, and the operators so obtained are *exactly* its transformations.
+**Claim.** The restricted Lorentz group $\mathrm{SO}_{+}(1,3)$ — the linear maps of flat spacetime that keep the interval and preserve spatial orientation and the direction of time — sits inside the biquaternion algebra as the unit elements acting by the two-sided product $\tilde X\mapsto\tilde U\tilde X\tilde U^{*}$, and the operators so obtained are *exactly* its transformations.
 
 ## The Load-Bearing Ideas
 
@@ -43,10 +43,10 @@ because $N(\tilde U^{*})=\overline{N(\tilde U)}=1$. The invariance of the interv
 
 ### 4. The operator group is the restricted Lorentz group
 
-Writing $\Theta_{\tilde U}$ for that map, it is a homomorphism, $\Theta_{\tilde U}\Theta_{\tilde V}=\Theta_{\tilde U\tilde V}$, and every $\Theta_{\tilde U}$ lies in $\mathrm{SO}^{+}(1,3)$. The kernel is $\{\pm e_t\}$: an operator that is the identity fixes every anti-Hermitian element, and those span the algebra over $\mathbb{C}$, so $\tilde U$ is central, hence a complex scalar, and $N(\tilde U)=1$ leaves $\pm e_t$. That kernel is discrete, so the image has dimension six, and a six-dimensional subgroup of a connected six-dimensional group is open, hence all of $\mathrm{SO}^{+}(1,3)$:
+Writing $\Theta_{\tilde U}$ for that map, it is a homomorphism, $\Theta_{\tilde U}\Theta_{\tilde V}=\Theta_{\tilde U\tilde V}$, and every $\Theta_{\tilde U}$ lies in $\mathrm{SO}_{+}(1,3)$. The kernel is $\{\pm e_t\}$: an operator that is the identity fixes every anti-Hermitian element, and those span the algebra over $\mathbb{C}$, so $\tilde U$ is central, hence a complex scalar, and $N(\tilde U)=1$ leaves $\pm e_t$. That kernel is discrete, so the image has dimension six, and a six-dimensional subgroup of a connected six-dimensional group is open, hence all of $\mathrm{SO}_{+}(1,3)$:
 
 $$
-G/\{\pm e_t\}\cong\mathrm{SO}^{+}(1,3).
+G/\{\pm e_t\}\cong\mathrm{SO}_{+}(1,3).
 $$
 
 The correspondence is one-to-one on operators: $\tilde U$ and $-\tilde U$ are different elements giving the same operator, and nothing else is lost.
@@ -83,7 +83,7 @@ Acting, each factor gives back its own transformation, and the rotation may be t
 1. One indefinite quadratic form defines the group, its two discrete signs select the restricted component, and ten independent conditions on sixteen entries leave six parameters, three boosts and three rotations.
 2. Every element is a boost times a rotation with parameters unique from the first column, but the boosts are not closed, so this is a product of sets and not of groups.
 3. The unit biquaternions form a group isomorphic to $SL(2,\mathbb{C})$ of real dimension six and act on anti-Hermitian elements by $\tilde U\tilde X\tilde U^{*}$, preserving the interval because the norm is multiplicative.
-4. That action is a homomorphism with kernel $\{\pm e_t\}$, and dimension counting makes the image open in the connected six-dimensional group, hence the whole of $\mathrm{SO}^{+}(1,3)$.
+4. That action is a homomorphism with kernel $\{\pm e_t\}$, and dimension counting makes the image open in the connected six-dimensional group, hence the whole of $\mathrm{SO}_{+}(1,3)$.
 5. Each unit element is uniquely a Hermitian boost factor times a real rotation factor, with the half-angle in the element and the full angle in its action, and the endpoint $2\pi$ is required because $-e_t$ must be reachable.
 
 ## One-Sentence Version

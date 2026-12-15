@@ -14,7 +14,7 @@ an input.
 | species | states | mass at tree level | mass at the minimum |
 |---|---|---|---|
 | connections | $30$ | $0$ | $0$ at the identity, $g_{4}v$ otherwise |
-| scalars | $16$ | $0$ | $\sqrt{h_{i}^{\mathrm{eff}}}\,\phi_{*}$ |
+| scalars | $16$ | $0$ | $\sqrt{h_{\mathrm{eff},i}}\,\phi_{*}$ |
 | Weyl fields | $16$ | $0$ | $\phi_{*}(y\,u_{\mathrm{eig},i}+(y'-\tfrac14y)\operatorname{tr}\mathsf U_{\mathrm{dir},*})$ |
 
 $$
@@ -42,7 +42,7 @@ case's scale.
 
 ### 4. The staircase
 
-Below condensation the masses $m_{i}=\sqrt{h_{i}^{\mathrm{eff}}}\,\phi_{*}$ give sixteen thresholds spread over the
+Below condensation the masses $m_{i}=\sqrt{h_{\mathrm{eff},i}}\,\phi_{*}$ give sixteen thresholds spread over the
 Hessian's spectrum:
 
 $$

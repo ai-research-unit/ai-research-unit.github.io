@@ -94,7 +94,7 @@ the same distribution — but the piece that survives as a Green's function is t
 is fixed by the classical equation. In the limit the propagator becomes
 
 $$
-G(x-y)=\int\frac{\mathrm d^{4}p}{(2\pi)^{4}}\frac{e^{-ip\cdot(x-y)}}{p^{2}-m^{2}+i\epsilon},
+G(x-y)=\int \mathrm d^{4}p\,\frac{e^{-ip\cdot(x-y)}}{p^{2}-m^{2}+i\epsilon},
 $$
 
 which contains no $\frac{1}{2\pi}$ at all. For $m=0$ it is $1/(4\pi^{2}(x^{2}-i\epsilon))$, a pure number distribution.

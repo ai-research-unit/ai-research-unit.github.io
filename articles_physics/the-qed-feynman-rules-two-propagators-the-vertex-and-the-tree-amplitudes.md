@@ -210,7 +210,7 @@ vertex, read in the diagram language.
 the derivative produces $A_\mu A_\mu$; the fermion's is linear in $i\sum_{\mu}D_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}$, so the connection appears once
 and no second-order term exists to produce a seagull. The difference is the operator's order and not the charge's.
 
-## The Worked Amplitude: $e^{+}e^{-}\to\mu^{+}\mu^{-}$
+## The Worked Amplitude: $e_{+}e_{-}\to\mu_{+}\mu_{-}$
 
 **The one diagram.** The process has a single $s$-channel photon, so the rules give it in one line:
 
@@ -257,7 +257,7 @@ structure is visible without the bookkeeping. The other four add one diagram, on
 
 ## The Tree Amplitudes
 
-**Compton scattering**, $\gamma e^{-}\to\gamma e^{-}$. Two diagrams, the $s$-channel and the $u$-channel fermion
+**Compton scattering**, $\gamma e_{-}\to\gamma e_{-}$. Two diagrams, the $s$-channel and the $u$-channel fermion
 exchange,
 
 $$
@@ -271,16 +271,16 @@ $\sigma_{\mathrm T}=8\pi r_e^{2}/3$ with $r_e=e^{2}/m=\alpha_u/m=6.96\times10^{1
 $\sigma_{\mathrm T}=4.05\times10^{40}$. [Thomson and Compton Scattering](the-tree-amplitudes-of-qed-compton-bhabha-moller-and-pair-annihilation.html)
 carries the polarisation algebra.
 
-**Bhabha scattering**, $e^{+}e^{-}\to e^{+}e^{-}$. The $s$-channel annihilation and the $t$-channel exchange, with a
+**Bhabha scattering**, $e_{+}e_{-}\to e_{+}e_{-}$. The $s$-channel annihilation and the $t$-channel exchange, with a
 relative sign. The $t$-channel's $1/t$ is the forward peak, and the $s$-channel's $1/s$ is the annihilation's.
 [Bhabha Scattering](crossing-one-amplitude-four-processes-and-the-continuation-that-relates-them.html) computes it.
 
-**Møller scattering**, $e^{-}e^{-}\to e^{-}e^{-}$. The $t$- and $u$-channel exchange with the relative minus sign of
+**Møller scattering**, $e_{-}e_{-}\to e_{-}e_{-}$. The $t$- and $u$-channel exchange with the relative minus sign of
 two identical fermions. The minus is the only difference from a distinguishable-fermion computation, and it reverses
 the sign of the interference term between the two channels.
 [Møller Scattering](the-tree-amplitudes-of-qed-compton-bhabha-moller-and-pair-annihilation.html) computes it.
 
-**Coulomb scattering**, $e^{-}Z\to e^{-}Z$. The $t$-channel photon exchange in the static limit, whose
+**Coulomb scattering**, $e_{-}Z\to e_{-}Z$. The $t$-channel photon exchange in the static limit, whose
 non-relativistic reduction is the Rutherford formula,
 
 $$
@@ -291,7 +291,7 @@ multiplied for a spin-$\tfrac12$ electron by the Mott factor $1-v^{2}\sin^{2}(\t
 Coulomb Scattering and Rutherford's Formula
 carries the limit.
 
-**Pair annihilation**, $e^{+}e^{-}\to\gamma\gamma$. The $t$- and $u$-channel fermion exchange, the crossing of Compton.
+**Pair annihilation**, $e_{+}e_{-}\to\gamma\gamma$. The $t$- and $u$-channel fermion exchange, the crossing of Compton.
 Its threshold is $\sqrt s\geq2m$, and below it the amplitude has no on-shell phase space.
 [The Tree Amplitudes of QED](the-tree-amplitudes-of-qed-compton-bhabha-moller-and-pair-annihilation.html) states the
 five together with one notation.
@@ -362,7 +362,7 @@ units.
 The tree amplitudes are Compton, Bhabha, Møller, Coulomb and pair annihilation, and crossing makes them one analytic
 function of $s$, $t$ and $u$. The rules are exact at their order and contain no loop, no counterterm and no running.
 
-The one amplitude written out in full, $e^{+}e^{-}\to\mu^{+}\mu^{-}$, fixes the pattern: two traces, one $1/s$, and a
+The one amplitude written out in full, $e_{+}e_{-}\to\mu_{+}\mu_{-}$, fixes the pattern: two traces, one $1/s$, and a
 result that is a polynomial in the Mandelstam variables divided by $s^{2}$. Every other tree amplitude is the same
 pattern with one more diagram, one sign or one polarisation sum.
 

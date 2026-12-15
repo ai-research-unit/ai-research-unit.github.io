@@ -1,4 +1,6 @@
 # __The Covariant Derivative and Connection in Biquaternionic Form (simplified)__
+**Charge convention.** Charges are dimensionless Original Planck charges with $\epsilon_0=1$; the elementary charge magnitude is $e^{2}=\alpha_u=1/861.023$, the Coulomb potential is $e/r$, the force is $e_1e_2/r^2$, and the electron carries $-e$. The charge/coupling letter $q$ is signed as stated on the page: $q=Qe$ where the page uses the electric-charge sign, and $q=-Qe$ where it uses the opposite coupling sign.
+
 
 ----> <a href="../articles_physics/the-covariant-derivative-and-connection-in-biquaternionic-form.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
@@ -52,7 +54,7 @@ The opposite-charge functional's Euler–Lagrange equation, from one derivative 
 
 ### 6. The coupled current, the source and the shift
 
-The coupled current is the free bilinear with every derivative covariant, $J_{\imath}=\frac{i}{4\pi\nu_m}\mathrm{Sc}(\tilde\Xi^{*}\tilde\nabla_{\mathrm{gco},\Phi,\imath}\tilde\Xi-(\tilde\nabla_{\mathrm{gco},\Phi,\imath}\tilde\Xi)^{*}\tilde\Xi)$; it is real, it is invariant under a local phase where the free bilinear is not, and its divergence off shell is $-\frac{1}{2\pi\nu_m}\mathrm{Im}\,\mathrm{Sc}[\tilde\Xi^{*}(\Box_{\mathrm{gco},\Phi}-4\pi^{2}\nu_m^{2})\tilde\Xi]$. That residual is the projection's, so the current is conserved for the projected equation and not for the full square, where the curvature term survives in the divergence: **the current is a third witness for the projection**, beside the action and beside the polar chart. Varying the action gives $\delta S_{\mathrm c}/\delta A_{\imath}=-2\piϙJ_{\imath}$, so the current is also the source — one redundancy, one charge, one source — and the consistency of the two variations is the conservation law itself. A constant scalar potential shifts the energy exactly, $E\mapsto E+ϙa_t'$, the two branches shifting oppositely; a constant vector potential gives Landau levels; and a constant connection is a multiplier carrying no curvature, so **the mode basis is uncharged and unrotating and the rotation of the charged fluid is exactly the part no mode carries**. On the carrier the projected equation is four independent equations with the same charge, so the coupled solution set is $\mathbb{C}^{4}\otimes_{\mathbb C}S_{\mathrm c}$: reading it as one charged scalar is a choice of carrier, not a consequence.
+The coupled current is the free bilinear with every derivative covariant, $J_{\imath}=\frac{i}{4\pi\nu_m}\mathrm{Sc}(\tilde\Xi^{*}\tilde\nabla_{\mathrm{gco},\Phi,\imath}\tilde\Xi-(\tilde\nabla_{\mathrm{gco},\Phi,\imath}\tilde\Xi)^{*}\tilde\Xi)$; it is real, it is invariant under a local phase where the free bilinear is not, and its divergence off shell is $-\frac{1}{2\pi\nu_m}\mathrm{Im}\,\mathrm{Sc}[\tilde\Xi^{*}(\Box_{\mathrm{gco},\Phi}-4\pi^{2}\nu_m^{2})\tilde\Xi]$. That residual is the projection's, so the current is conserved for the projected equation and not for the full square, where the curvature term survives in the divergence: **the current is a third witness for the projection**, beside the action and beside the polar chart. Varying the action gives $\delta S_{\mathrm c}/\delta A_{\imath}=-2\piqJ_{\imath}$, so the current is also the source — one redundancy, one charge, one source — and the consistency of the two variations is the conservation law itself. A constant scalar potential shifts the energy exactly, $E\mapsto E+qa_t'$, the two branches shifting oppositely; a constant vector potential gives Landau levels; and a constant connection is a multiplier carrying no curvature, so **the mode basis is uncharged and unrotating and the rotation of the charged fluid is exactly the part no mode carries**. On the carrier the projected equation is four independent equations with the same charge, so the coupled solution set is $\mathbb{C}^{4}\otimes_{\mathbb C}S_{\mathrm c}$: reading it as one charged scalar is a choice of carrier, not a consequence.
 
 ### 7. Why the mass couples two fields
 
@@ -60,7 +62,7 @@ A first-order equation on a single field does not close on a second-order equati
 
 ### 8. A central connection multiplies no rate
 
-A rate is a pairing of two parameters of the word. The connection enters as $\mathcal A^{\mathrm{gco}}=\mathcal A+2\pi i\varkappa\,A$, which in the time slot is a **central** imaginary — commuting with everything, it **cannot pair two parameters**. So the rate list is the free one and exactly **one object** changes: the velocity.
+A rate is a pairing of two parameters of the word. The connection enters as $\mathcal A_{\mathrm{gco}}=\mathcal A+2\pi i\varkappa\,A$, which in the time slot is a **central** imaginary — commuting with everything, it **cannot pair two parameters**. So the rate list is the free one and exactly **one object** changes: the velocity.
 
 ## What the Article Does Not Claim
 

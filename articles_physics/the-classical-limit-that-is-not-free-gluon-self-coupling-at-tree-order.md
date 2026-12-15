@@ -1,5 +1,6 @@
 # __The Classical Limit That Is Not Free: Gluon Self-Coupling at Tree Order__
 
+
 ----> <a href="../articles_physics_simplified/the-classical-limit-that-is-not-free-gluon-self-coupling-at-tree-order_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 

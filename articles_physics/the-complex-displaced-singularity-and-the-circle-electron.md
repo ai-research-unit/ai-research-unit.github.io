@@ -1,5 +1,7 @@
 # __The Complex-Displaced Singularity and the Circle Electron__
 
+**Charge convention.** Charges are dimensionless Original Planck charges with $\epsilon_0=1$; the elementary charge magnitude is $e^{2}=\alpha_u=1/861.023$, the Coulomb potential is $e/r$, the force is $e_1e_2/r^2$, and the electron carries $-e$. The charge/coupling letter $q$ is signed as stated on the page: $q=Qe$ where the page uses the electric-charge sign, and $q=-Qe$ where it uses the opposite coupling sign.
+
 ----> <a href="../articles_physics_simplified/the-complex-displaced-singularity-and-the-circle-electron_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
@@ -20,10 +22,10 @@ The article is in three steps. It fixes the singular set of the displaced potent
 In the stationary sector the field is carried by the scalar potential alone, and the four-potential is a material element with a purely imaginary scalar part,
 
 $$
-\tilde{A}_{\Phi} = i\,a'_t\,e_t \in \mathbb{B}_{\Phi}, \qquad Ξ(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z) = \frac{ϙ}{\epsilon}\,\frac{1}{\|r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z-\vec r_0\|},
+\tilde{A}_{\Phi} = i\,a'_t\,e_t \in \mathbb{B}_{\Phi}, \qquad Ξ(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z) = \frac{q}{\epsilon}\,\frac{1}{\|r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z-\vec r_0\|},
 $$
 
-where $\vec r_0$ is the position of the point charge, $\epsilon$ is the permittivity of the medium, and $\|(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z)\|$ is the ordinary Euclidean length of the vector part. The potential is singular on the set $r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z=\vec r_0$, a single point, and it is the kernel $1/\|r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z-\vec r_0\|$ whose geometry the construction uses; the charge and the permittivity enter only as the overall factor $ϙ/\epsilon$ and are set aside below.
+where $\vec r_0$ is the position of the point charge, $\epsilon$ is the permittivity of the medium, and $\|(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z)\|$ is the ordinary Euclidean length of the vector part. The potential is singular on the set $r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z=\vec r_0$, a single point, and it is the kernel $1/\|r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z-\vec r_0\|$ whose geometry the construction uses; the charge and the permittivity enter only as the overall factor $q/\epsilon$ and are set aside below.
 
 Lanczos introduces potential and field strength as **complex** quantities. If the potential is complex-valued, then in his interpretation there is no reason for the constants $(\zeta,\varsigma_{\mathrm{cst}},\upsilon)$ that locate the singularity to be real, and the natural generalisation is to let them range over the complex numbers. A rotation and a translation of the coordinates bring the singularity to
 
@@ -150,15 +152,15 @@ for every finite $v$, however large. This is the source's application of Bateman
 The field carried by the congruence is, in cylindrical coordinates,
 
 $$
-E_\rho=\pm\tilde ϙ\,\frac{\rho}{r_b^3}, \qquad E_z=\pm\tilde ϙ\,\frac{r_z-z_0}{r_b^3}, \qquad E_{\mathrm{azm}}=-v\,E_\rho ,
-\qquad r_b^2=(r_z-r_{0z})^2+\rho^2(1+v^2), \qquad \tilde ϙ=ϙ(1+v^2),
+E_\rho=\pm\tilde q\,\frac{\rho}{r_b^3}, \qquad E_z=\pm\tilde q\,\frac{r_z-z_0}{r_b^3}, \qquad E_{\mathrm{azm}}=-v\,E_\rho ,
+\qquad r_b^2=(r_z-r_{0z})^2+\rho^2(1+v^2), \qquad \tilde q=q(1+v^2),
 $$
 
-with $r_{0z}=r_{0z}(r'_t)$ and $r_b$ complex. At $v=0$ this is $ϙ$ times the unit field of the preceding section: with $r_b^2=\rho^2+(r_z+ia)^2$ the three components are $ϙ$ times the gradient of $-1/r_b$, which was checked by differentiation. The ring is the branch locus of $r_b$, the field is two-valued and the branches exchange under a circuit of the ring, it diverges as $\delta^{-3/2}$ at distance $\delta$ from the ring, and at the instant of the collapse the vortex component $E_{\mathrm{azm}}$ falls off only as $1/r^2$. Those are the paper's statements, recorded and not recomputed here.
+with $r_{0z}=r_{0z}(r'_t)$ and $r_b$ complex. At $v=0$ this is $q$ times the unit field of the preceding section: with $r_b^2=\rho^2+(r_z+ia)^2$ the three components are $q$ times the gradient of $-1/r_b$, which was checked by differentiation. The ring is the branch locus of $r_b$, the field is two-valued and the branches exchange under a circuit of the ring, it diverges as $\delta^{-3/2}$ at distance $\delta$ from the ring, and at the instant of the collapse the vortex component $E_{\mathrm{azm}}$ falls off only as $1/r^2$. Those are the paper's statements, recorded and not recomputed here.
 
 The split of the complex field is read differently by the two sources, and the difference must not be smoothed. The paper takes $\Re\vec E$ as the electric field and $\Im\vec E$ as the magnetic one, and remarks that the result is formally the field of a charge moving uniformly along $OZ$ with an imaginary velocity, obtainable from the Coulomb field by a complex boost. **This article's reading is the one of the preceding section**: the imaginary part is the mesomagnetic component, which is polar under space reflection and therefore is not the magnetic field. The two readings name the same complex object; the test that separates them is the transformation character, and it favours the second. The source's identification is recorded and not adopted.
 
-Two further properties of the field are the ones that bear on the rest of the corpus. The electric charge is **time-independent** — it is the flow of the electric field through a surrounding sphere, it does not depend on $v$ or on $r'_t$, and it takes the elementary value $|ϙ|=\tfrac14$ that the programme's quantisation fixes, so that the freedom Lanczos's construction leaves in the charge is removed by the congruence. The **magnetic moment is not**: it is proportional to the current radius of the ring, so it vanishes at the collapse and equals $ϙa$ in the static limit. This is the source's reading of the metric sector, and he states it as a conjecture to be confirmed by an exact electrovacuum solution.
+Two further properties of the field are the ones that bear on the rest of the corpus. The electric charge is **time-independent** — it is the flow of the electric field through a surrounding sphere, it does not depend on $v$ or on $r'_t$, and it takes the elementary value $|q|=\tfrac14$ that the programme's quantisation fixes, so that the freedom Lanczos's construction leaves in the charge is removed by the congruence. The **magnetic moment is not**: it is proportional to the current radius of the ring, so it vanishes at the collapse and equals $qa$ in the static limit. This is the source's reading of the metric sector, and he states it as a conjecture to be confirmed by an exact electrovacuum solution.
 
 ### The Principal Spinor
 
@@ -228,7 +230,7 @@ The corpus records other ring-shaped electrons, and they must be kept apart.
 | Equation | linear vacuum Maxwell, $\tilde\nabla_\Phi\tilde{F}=0$ | nonlinear primary Cauchy–Riemann system | linear vacuum Maxwell, field read off a shear-free null congruence |
 | Ring arises from | complex displacement of a point singularity into $\mathbb{B}_{\Psi}$ | self-dual solution of the nonlinear system | caustic of the complex null cone of a charge moving along the informational axis |
 | Radius | free, equal to the imaginary displacement $\rho_{\mathrm{dsp}}$ | fixed by the equation, the admissible family $R_n$ | free and time-dependent, $\lvert vr'_t-a\rvert/\sqrt{1+v^2}$, collapsing at $r'_t=a/v$ |
-| Charge | arbitrary | self-quantised, minimal value $\lvertϙ\rvert=\tfrac14$ | fixed at the elementary value, independent of $v$ and $r'_t$ |
+| Charge | arbitrary | self-quantised, minimal value $\lvert q\rvert=\tfrac14$ | fixed at the elementary value, independent of $v$ and $r'_t$ |
 | Gravity | none | Kerr–Newman metric, $g=2$ | Kerr–Schild deformation, conjectural; $g=2$ and $\mu=ea$ only in the static member $v=0$ |
 
 The shift of a singularity by a constant imaginary amount, $r_z\mapsto r_z+i\digamma_{\mathrm{shf}}$, is one device with three uses, and what distinguishes them is the status of $\digamma_{\mathrm{shf}}$: in the Kerr ring it is fixed by the source's angular momentum, $\digamma_{\mathrm{shf}}=a=J/M$; in the algebrodynamical ring it is fixed only by requiring the Dirac moment, $\lvert\digamma_{\mathrm{shf}}\rvert=\lvert  a\rvert=\frac{1}{4\pi M}$; and in Lanczos's construction it is free, $\digamma_{\mathrm{shf}}=\rho_{\mathrm{dsp}}$, the length of a displacement into $\mathbb{B}_{\Psi}$. The Kerr member is the same kernel and not merely the same device: in the oblate coordinates of the Kerr–Newman solution $(r+ia\cos\theta)^2=r_x^2+r_y^2+(r_z+ia)^2$, so that Lanczos's shifted distance is $r+ia\cos\theta$ itself, its squared modulus is $\Sigma=r^2+a^2\cos^2\theta$, and the Kerr singular ring $r=\cos\theta=0$ is the circle electron at $\rho_{\mathrm{dsp}}=a$ (Burinskii, arXiv:1212.5595, sec. 2). **The congruence is tangent to the ring, and on it the null vector reduces to $k=dt-a\,d\theta_{\mathrm{azm}}$.** The auxiliary metric restricted to the $(t,\theta_{\mathrm{azm}})$ plane of the ring is $dt^2-a^2d\theta_{\mathrm{azm}}{}^2$, so the direction $\partial/\partial h_t+a^{-1}\partial/\partial\theta_{\mathrm{azm}}$ is lightlike, and the ring is traversed along it at the unit speed. The singular locus of the congruence is therefore its own null locus: a **closed lightlike curve**, not a spatial circle on which the field merely diverges.
@@ -317,7 +319,7 @@ The ring is also the static member of a family. Kassandrov's congruence construc
 | $V=v/\sqrt{1+v^2}$ | Speed of the contracting or expanding ring, in the units of the check; below the unit speed for every finite $v$ |
 | $\sigma=(r'_t+av)/(1+v^2)$ | Complex retarded time on the caustic |
 | $r_b^2=(r_z-r_{0z})^2+\rho^2(1+v^2)$ | Complex distance; its branch locus is the ring |
-| $\tilde ϙ=ϙ(1+v^2)$ | Charge factor of the field in imaginary motion |
+| $\tilde q=q(1+v^2)$ | Charge factor of the field in imaginary motion |
 | $\epsilon$ | Permittivity of the medium (Coulomb factor only) |
 
 ## Further Reading

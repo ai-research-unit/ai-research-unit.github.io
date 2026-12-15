@@ -35,9 +35,9 @@
 
 ## The Standard Model Neighbour
 
-**What the Standard Model adds to QCD+QED.** The $\mathrm{SU}(2)_L$ weak factor and the hypercharge $\mathrm{U}(1)_Y$ (with the photon being the unbroken combination after symmetry breaking), the $W^\pm$ and $Z$ bosons, the complex scalar doublet and its potential, the Yukawa couplings, the Higgs boson, the three neutrinos, and the CKM mixing matrix. Its fermion content is chiral under the weak group; the gauge anomalies cancel only with the full content (including the top/bottom and the leptons and the colour factor $N_c=3$).
+**What the Standard Model adds to QCD+QED.** The $\mathrm{SU}(2)_L$ weak factor and the hypercharge $\mathrm{U}(1)_Y$ (with the photon being the unbroken combination after symmetry breaking), the $W_{\pm}$ and $Z$ bosons, the complex scalar doublet and its potential, the Yukawa couplings, the Higgs boson, the three neutrinos, and the CKM mixing matrix. Its fermion content is chiral under the weak group; the gauge anomalies cancel only with the full content (including the top/bottom and the leptons and the colour factor $N_c=3$).
 
-**What is deleted to reach QCD+QED.** Conversely, from the Standard Model one deletes $Z_\mu,W^\pm_\mu$ and their kinetic/self-interaction terms, the weak charged-current and neutral-current vertices, the scalar doublet and all symmetry-breaking and Higgs-block terms, the $h\bar ff$ terms, the neutrinos, and the CKM matrix. What remains is precisely the gluon octet with colour, the photon, the six quarks and three charged leptons with Dirac masses, and $\theta_{\mathrm{QCD}}$. The Standard Model itself keeps every article and its full Lagrangian; nothing is removed from it. The QCD+QED category is the particular-case projection.
+**What is deleted to reach QCD+QED.** Conversely, from the Standard Model one deletes $Z_\mu,W_{\pm,\mu}$ and their kinetic/self-interaction terms, the weak charged-current and neutral-current vertices, the scalar doublet and all symmetry-breaking and Higgs-block terms, the $h\bar ff$ terms, the neutrinos, and the CKM matrix. What remains is precisely the gluon octet with colour, the photon, the six quarks and three charged leptons with Dirac masses, and $\theta_{\mathrm{QCD}}$. The Standard Model itself keeps every article and its full Lagrangian; nothing is removed from it. The QCD+QED category is the particular-case projection.
 
 **What is shared.** Both theories share the colour sector (gluon octet, quark colour, $g_s$, six quark masses, $\theta_{\mathrm{QCD}}$, confinement, asymptotic freedom, chiral perturbation theory) and the electromagnetic coupling of the charged fermions. The QCD+QED calculations of the colour beta function $b_0=7$, the QED beta function $b_{\mathrm{em}}=32/3$, the colour Coulomb potential, the Wong equation, the anomaly coefficients and the chiral perturbation theory with the photon are the same as their Standard Model counterparts restricted to the retained content; the differences are only the deleted thresholds and the absence of weak/Higgs diagrams in loops.
 
@@ -45,7 +45,7 @@
 
 ## Checks
 
-**Field count.** Pure QCD: 8; pure QED: 1; QCD+QED: 9; Standard Model: 12. $8+1=9$; $9+3=12$ (three extra weak gauge fields: $W^\pm,Z$). Correct.
+**Field count.** Pure QCD: 8; pure QED: 1; QCD+QED: 9; Standard Model: 12. $8+1=9$; $9+3=12$ (three extra weak gauge fields: $W_{\pm},Z$). Correct.
 
 **Fermion count.** Pure QCD six quarks; pure QED nine charged species; QCD+QED nine; Standard Model twelve (nine charged plus three neutrinos). The neutrinos are colour and charge singlets but carry weak isospin.
 

@@ -1,5 +1,8 @@
 # __The Lagrangian and the Electroweak Theory__
 
+**Coupling convention.** The corpus unrationalized charges satisfy $e^2=\alpha_u$ and $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$. The rationalized amplitude couplings used in the mass, decay, vertex and gauge-self-interaction displays are $\hat e=2\sqrt2\pi e$, $\hat g=2\sqrt2\pi g$, $\hat g_{\mathrm Y}=2\sqrt2\pi g_{\mathrm Y}$, with $\hat e=\hat g\sin\theta_W=\hat g_{\mathrm Y}\cos\theta_W$. At $M_Z$: $e=0.03527$, $g=0.07335$, $g_{\mathrm Y}=0.04022$ and $\hat e=0.31339$, $\hat g=0.65174$, $\hat g_{\mathrm Y}=0.35742$.
+
+
 ----> <a href="../articles_physics_simplified/the-lagrangian-and-the-electroweak-theory_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
@@ -9,7 +12,7 @@ What the corpus has and what it lacks. The corpus has the electroweak group, its
 
 The answer in five sentences. The unbroken action is the connection action of $SU(2)\times U(1)$ with one complex doublet and its potential. Its variation gives the Yang–Mills equations with the doublet's currents, the scalar's equation and the constraint that Gauss's law becomes for each generator. At the potential's minimum the doublet's gradient term becomes a mass term for three of the four connections, and the count of degrees of freedom is preserved because the three would-be Goldstone modes become the longitudinal polarisations. The masses are therefore products of a coupling and a vacuum expectation value, not parameters. Nothing in the article is quantised: no fixing the representative, no ghost, no loop, no running.
 
-Why both phases in one article. Because the breaking is a classical statement about a potential's minimum, and the corpus can make it exactly. A reader who has been told that the corpus "does not do the Standard Model" should see precisely what it does do: the classical action, its two phases, and the mass relation $m_W=gv/2$ with the count that forces it.
+Why both phases in one article. Because the breaking is a classical statement about a potential's minimum, and the corpus can make it exactly. A reader who has been told that the corpus "does not do the Standard Model" should see precisely what it does do: the classical action, its two phases, and the mass relation $m_W=\hat g\,v/2$ with the count that forces it.
 
 ## Conventions
 
@@ -42,10 +45,10 @@ The two phases, and why the same action has them. The potential's minimum is at 
 The broken phase, written in the unitary chart. Choose the vacuum $\omicron_{\mathrm{hgs}}=\frac{1}{\sqrt{2}}\binom{0}{v+h}$ with $h$ the physical scalar. Then the scalar's gradient term becomes
 
 $$
-(D_{\imath}\omicron_{\mathrm{hgs}})^{\dagger}D_{\imath}\omicron_{\mathrm{hgs}}\supset\frac{v^{2}}{8}\Bigl[g^{2}\bigl((W_{1,\imath})^{2}+(W_{2,\imath})^{2}\bigr)+(gW_{3,\imath}-g_{\mathrm Y}B_{\imath})^{2}\Bigr]+\frac{g^{2}v}{2}h\,W_{+}W_{-}+\cdots ,
+(D_{\imath}\omicron_{\mathrm{hgs}})^{\dagger}D_{\imath}\omicron_{\mathrm{hgs}}\supset\frac{v^{2}}{8}\Bigl[g^{2}\bigl((W_{1,\imath})^{2}+(W_{2,\imath})^{2}\bigr)+(gW_{3,\imath}-g_{\mathrm Y}B_{\imath})^{2}\Bigr]+\frac{\hat g^2 v}{2}h\,W_{+}W_{-}+\cdots ,
 $$
 
-which is a mass term for the combinations $W_{\pm}=(W_1\mp iW_2)/\sqrt2$ and $Z=(gW_3-g_{\mathrm Y}B)/\sqrt{g^{2}+g_{\mathrm Y}^{2}}$, and none for $A=(g_{\mathrm Y}B+gW_3)/\sqrt{g^{2}+g_{\mathrm Y}^{2}}$. The masses are $m_W=gv/2$, $m_Z=\sqrt{g^{2}+g_{\mathrm Y}^{2}}\,v/2$ and $m_A=0$.
+which is a mass term for the combinations $W_{\pm}=(W_1\mp iW_2)/\sqrt2$ and $Z=(gW_3-g_{\mathrm Y}B)/\sqrt{g^{2}+g_{\mathrm Y}^{2}}$, and none for $A=(g_{\mathrm Y}B+gW_3)/\sqrt{g^{2}+g_{\mathrm Y}^{2}}$. The masses are $m_W=\hat g\,v/2$, $m_Z=\sqrt{\hat g^2+\hat g_{\mathrm Y}^2}\,v/2$ and $m_A=0$.
 
 **What the display is not.** It is not a fixing term and not a quantisation. It is the same action, evaluated at a chosen vacuum, with the scalar's fluctuations kept. The chart is called unitary because it keeps only the physical scalar; the quantised theory's $R_\xi$ charts are a different construction and are not in this article.
 
@@ -85,11 +88,11 @@ Why the constraint is not the choice of representative. As in the Maxwell articl
 
 ## The Structural Consequence: The Masses Are Couplings Times a Vacuum Value
 
-The claim. $m_W=gv/2$ and $m_Z=\sqrt{g^{2}+g_{\mathrm Y}^{2}}\,v/2$ are not free parameters of the broken action. They are the coefficients that the scalar's gradient term produces when the doublet is expanded about its minimum, and each is a product of one coupling and one number.
+The claim. $m_W=\hat g\,v/2$ and $m_Z=\sqrt{\hat g^2+\hat g_{\mathrm Y}^2}\,v/2$ are not free parameters of the broken action. They are the coefficients that the scalar's gradient term produces when the doublet is expanded about its minimum, and each is a product of one coupling and one number.
 
-The hand check. Expand $\omicron_{\mathrm{hgs}}=\frac{1}{\sqrt2}\binom{0}{v}$ in the gradient term. The term is $(D_{\imath}\omicron_{\mathrm{hgs}})^{\dagger}D_{\imath}\omicron_{\mathrm{hgs}}$, with the $1/\sqrt2$ already inside $\omicron_{\mathrm{hgs}}$; the $W$ parts give $\frac{g^{2}v^{2}}{8}[(W_1)^{2}+(W_2)^{2}]$, which is $\frac12 m_W^{2}(W_1W_1+W_2W_2)$ with $m_W=gv/2$; the neutral part gives $\frac{v^{2}}{8}(gW_3-g_{\mathrm Y}B)^{2}=\frac12 m_Z^{2}Z^{2}$ with $m_Z^{2}=(g^{2}+g_{\mathrm Y}^{2})v^{2}/4$. The massless combination is orthogonal to $Z$ and reads $A=(g_{\mathrm Y}B+gW_3)/\sqrt{g^{2}+g_{\mathrm Y}^{2}}$, the photon.
+The hand check. Expand $\omicron_{\mathrm{hgs}}=\frac{1}{\sqrt2}\binom{0}{v}$ in the gradient term. The term is $(D_{\imath}\omicron_{\mathrm{hgs}})^{\dagger}D_{\imath}\omicron_{\mathrm{hgs}}$, with the $1/\sqrt2$ already inside $\omicron_{\mathrm{hgs}}$; the $W$ parts give $\frac{\hat g^{2}v^{2}}{8}[(W_1)^{2}+(W_2)^{2}]$, which is $\frac12 m_W^{2}(W_1W_1+W_2W_2)$ with $m_W=\hat g\,v/2$; the neutral part gives $\frac{v^{2}}{8}(gW_3-g_{\mathrm Y}B)^{2}=\frac12 m_Z^{2}Z^{2}$ with $m_Z^{2}=(\hat g^{2}+\hat g_{\mathrm Y}^{2})v^{2}/4$. The massless combination is orthogonal to $Z$ and reads $A=(g_{\mathrm Y}B+gW_3)/\sqrt{g^{2}+g_{\mathrm Y}^{2}}$, the photon.
 
-What follows without a further assumption. The ratio $m_W/m_Z=\cos\theta_W$ with $\tan\theta_W=g_{\mathrm Y}/g$; the photon's masslessness, because $A$ is the direction the doublet does not see; and the $W$'s and $Z$'s coupling to the scalar, $\frac{g^{2}v}{2}hW_{+}W_{-}=2M_W^{2}hW_{+}W_{-}/v$, which is the same $v$ and therefore the same $g$.
+What follows without a further assumption. The ratio $m_W/m_Z=\cos\theta_W$ with $\tan\theta_W=g_{\mathrm Y}/g$; the photon's masslessness, because $A$ is the direction the doublet does not see; and the $W$'s and $Z$'s coupling to the scalar, $\frac{\hat g^2 v}{2}hW_{+}W_{-}=2M_W^{2}hW_{+}W_{-}/v$, which is the same $v$ and therefore the same $g$.
 
 **What the claim forbids.** It forbids treating the vector masses as independent parameters and then adding a scalar with a tuned coupling: the action has one $v$, one $g$, one $g_{\mathrm Y}$, and the masses and the trilinear couplings are all read from them. An action that produced $m_W$ and $m_Z$ with independent coefficients would not be a connection theory's broken phase; it would be a Proca theory with two masses.
 
@@ -121,7 +124,7 @@ The honest sentence. This family's electroweak content is a classical connection
 
 ## Summary
 
-The electroweak Lagrangian is the $SU(2)\times U(1)$ connection action with one complex doublet and its potential. Its variation gives the Yang–Mills equations with the doublet's currents, the covariant scalar equation and four Gauss constraints. At the potential's minimum the doublet's gradient term gives $m_W=gv/2$, $m_Z=\sqrt{g^{2}+g_{\mathrm Y}^{2}}v/2$ and $m_A=0$, and the count eight-plus-four becomes nine-plus-two-plus-one without loss. The surviving current is the electric one, $Q=T_3+Y$. Nothing is quantised, and the article says so.
+The electroweak Lagrangian is the $SU(2)\times U(1)$ connection action with one complex doublet and its potential. Its variation gives the Yang–Mills equations with the doublet's currents, the covariant scalar equation and four Gauss constraints. At the potential's minimum the doublet's gradient term gives $m_W=\hat g\,v/2$, $m_Z=\sqrt{\hat g^2+\hat g_{\mathrm Y}^2}\,v/2$ and $m_A=0$, and the count eight-plus-four becomes nine-plus-two-plus-one without loss. The surviving current is the electric one, $Q=T_3+Y$. Nothing is quantised, and the article says so.
 
 $$
 S=\int\mathrm{d}^{4}x\;\Bigl\{-\tfrac14W_{a,\imath\jmath}W_{a,\imath\jmath}-\tfrac14B_{\imath\jmath}B_{\imath\jmath}+(D_{\imath}\omicron_{\mathrm{hgs}})^{\dagger}D_{\imath}\omicron_{\mathrm{hgs}}-V(\omicron_{\mathrm{hgs}})\Bigr\},
@@ -141,7 +144,7 @@ $$
 | $V(\omicron_{\mathrm{hgs}})$ | $-\mu^{2}\omicron_{\mathrm{hgs}}^{\dagger}\omicron_{\mathrm{hgs}}+\digamma_{\mathrm{qt}}(\omicron_{\mathrm{hgs}}^{\dagger}\omicron_{\mathrm{hgs}})^{2}$ |
 | $v=\sqrt{\mu^{2}/\digamma_{\mathrm{qt}}}$ | Vacuum expectation value |
 | $W_{\pm},\ Z,\ A$ | Mass eigenstates of the neutral and charged sectors |
-| $m_W=gv/2,\ m_Z=\sqrt{g^{2}+g_{\mathrm Y}^{2}}v/2$ | Vector masses |
+| $m_W=\hat g\,v/2,\ m_Z=\sqrt{\hat g^2+\hat g_{\mathrm Y}^2}\,v/2$ | Vector masses |
 | $Q=T_3+Y$ | Electric charge |
 | $h$ | Physical scalar fluctuation |
 

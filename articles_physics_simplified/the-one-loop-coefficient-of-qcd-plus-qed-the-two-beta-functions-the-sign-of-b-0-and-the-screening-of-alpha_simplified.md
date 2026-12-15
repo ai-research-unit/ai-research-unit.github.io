@@ -1,5 +1,6 @@
 # __The One-Loop Coefficient of QCD+QED: The Two Beta Functions, the Sign of $b_0$ and the Screening of $2\pi\alpha_u$ (simplified)__
 
+
 ----> <a href="../articles_physics/the-one-loop-coefficient-of-qcd-plus-qed-the-two-beta-functions-the-sign-of-b-0-and-the-screening-of-alpha.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 

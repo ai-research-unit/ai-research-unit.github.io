@@ -9,7 +9,7 @@
 
 1. **Right-handed neutrinos:** a gauge singlet $\nu_R$ allows a Dirac Yukawa $y_\nu\bar L\tilde H\nu_R$, giving $m_\nu=y_\nu v/\sqrt2$; a Majorana mass $M_R$ gives the seesaw $m_\nu\simeq m_D^2/M_R$ and the Weinberg operator $O_5=c_5(L\tilde H)^2/\Lambda$ with $m_\nu=c_5v^2/\Lambda$.
 2. **PMNS:** with neutrino masses, the leptonic mixing becomes physical with three angles and one Dirac phase (plus Majorana phases in the Majorana case); the parameter count increases.
-3. **Second doublet:** $H_2$ with $Y=1/2$ gives four extra real scalar degrees, three eaten by $W^\pm,Z$, leaving two neutral CP-even scalars, one CP-odd and one charged pair.
+3. **Second doublet:** $H_2$ with $Y=1/2$ gives four extra real scalar degrees, three eaten by $W_{\pm},Z$, leaving two neutral CP-even scalars, one CP-odd and one charged pair.
 4. **Scalar potential:** more quartics $\lambda_1,\dots,\lambda_5$ and a mixing parameter; Yukawa structure must suppress flavour-changing neutral currents; $\rho=1$ is retained at tree level.
 5. **Unchanged structure:** neither deformation changes anomaly cancellation, colour multiplicity three on quarks, or the absence of a colour gauge sector.
 

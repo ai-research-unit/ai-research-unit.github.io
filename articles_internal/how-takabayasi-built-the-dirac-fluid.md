@@ -99,7 +99,7 @@ These are the bilinears of the derivative. They are the fluid's momentum and str
 **The vector that carries the phase gradient is $k_{\imath}$.** Takabayasi builds it from the vector and axial second-kind currents:
 
 $$
-K_{\imath}=\Omega J_{\imath}+\\Omega J_{\imath},
+K_{\imath}=\Omega J_{\imath}+\Omega J_{\imath},
 \qquad
 k_{\imath}=\frac{K_{\imath}}{\rho^2}.
 $$
@@ -224,7 +224,7 @@ It is the internal degree of freedom that the bilinears alone do not fix. It con
 **The proper mass density has a gradient correction.** The exact expression is
 
 $$
-\mu^0
+\mu_{0}
 =
 m\rho\left\{
 \cos\theta
@@ -238,7 +238,7 @@ i\epsilon_{\alpha\beta\gamma\delta}v_{\alpha} w_{\beta}\partial_{\gamma} v_{\del
 \right\}.
 $$
 
-At leading order $\mu^0\approx m\rho\cos\theta$. The gradient term is the quantum correction.
+At leading order $\mu_{0}\approx m\rho\cos\theta$. The gradient term is the quantum correction.
 
 **Charge conjugation shifts $\theta$ by $\pi$.** The density and velocity are invariant. The spin and momentum change sign. The proper mass density changes sign. A negative-energy motion of the Dirac field becomes a positive-energy motion of the charge-conjugate field. This is the hole-theory reinterpretation in fluid variables.
 
@@ -484,7 +484,7 @@ The scale is the density. The boost is the velocity. The rotor is the spin. The 
 | $F_{{\imath}{\jmath}}$ | electromagnetic field strength |
 | $\epsilon_{\alpha\beta\gamma\delta}$ | Levi-Civita symbol, $\epsilon_{0123}=+1$ |
 | $z_{\imath}$ | $w_{\jmath}\partial_{\imath} v_{\jmath}=-v_{\jmath}\partial_{\imath} w_{\jmath}$ |
-| $\mu^0$ | proper mass density |
+| $\mu_{0}$ | proper mass density |
 | $\rho\varepsilon_{\mathrm{den}}$ | internal energy density |
 | $L_{{\imath}{\jmath}}$ | canonical energy-momentum tensor |
 | $q_{\jmath}$ | heat flow |

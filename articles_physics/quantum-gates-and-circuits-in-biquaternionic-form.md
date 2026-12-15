@@ -413,7 +413,7 @@ $$
 = \tfrac{1}{4}\left[e_t\otimes e_t - \vec e_x\otimes \vec e_x + \vec e_y\otimes \vec e_y - \vec e_z\otimes \vec e_z\right].
 $$
 
-The right-hand side is the **Bell idempotent** $\tilde\Pi_{\mathrm{id},\epsilon}$ of the Bell basis of [The Informational Sector: Multi-Qubit Composition, Entanglement and Entropy](the-informational-sector-multi-qubit-composition-entanglement-and-entropy.html), with sign pattern $\epsilon = (-1,+1,-1)$, which is the idempotent of $|Ξ^{+}\rangle$. The identification was verified independently by mapping both sides to $M_4(\mathbb{C})$: the biquaternion element equals $\tfrac{1}{2}(|00\rangle+|11\rangle)(\langle 00|+\langle 11|)$.
+The right-hand side is the **Bell idempotent** $\tilde\Pi_{\mathrm{id},\epsilon}$ of the Bell basis of [The Informational Sector: Multi-Qubit Composition, Entanglement and Entropy](the-informational-sector-multi-qubit-composition-entanglement-and-entropy.html), with sign pattern $\epsilon = (-1,+1,-1)$, which is the idempotent of $|Ξ_{+}\rangle$. The identification was verified independently by mapping both sides to $M_4(\mathbb{C})$: the biquaternion element equals $\tfrac{1}{2}(|00\rangle+|11\rangle)(\langle 00|+\langle 11|)$.
 
 The whole circuit is thus the single element $\tilde Q_{\mathrm{cir}} = \tilde{Q}_{\tilde Q_x}(\tilde Q_{\mathrm{Had}}\otimes e_t)$ of $\mathbb{B}\otimes\mathbb{B}$, and its output is
 

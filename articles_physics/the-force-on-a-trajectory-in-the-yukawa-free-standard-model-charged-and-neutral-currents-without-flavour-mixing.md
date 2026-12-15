@@ -1,5 +1,8 @@
 # __The Force on a Trajectory in the Yukawa-Free Standard Model: Charged and Neutral Currents Without Flavour Mixing__
 
+**Coupling convention.** The corpus unrationalized charges satisfy $e^2=\alpha_u$ and $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$. The rationalized amplitude couplings used in the mass, decay, vertex and gauge-self-interaction displays are $\hat e=2\sqrt2\pi e$, $\hat g=2\sqrt2\pi g$, $\hat g_{\mathrm Y}=2\sqrt2\pi g_{\mathrm Y}$, with $\hat e=\hat g\sin\theta_W=\hat g_{\mathrm Y}\cos\theta_W$. At $M_Z$: $e=0.03527$, $g=0.07335$, $g_{\mathrm Y}=0.04022$ and $\hat e=0.31339$, $\hat g=0.65174$, $\hat g_{\mathrm Y}=0.35742$.
+
+
 ----> <a href="../articles_physics_simplified/the-force-on-a-trajectory-in-the-yukawa-free-standard-model-charged-and-neutral-currents-without-flavour-mixing_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
@@ -29,14 +32,14 @@ $$
 For massless fermions $u_{\mu} u_\mu=0$ and the four-acceleration is orthogonal to the velocity. The colour force acts on quarks with $T_{A}$ and is a vector-like current; the weak neutral force uses $T_3-\sin^2\theta_WQ$; the weak charged force couples only left-handed states with
 
 $$
-j_{W,+,\mu}=\frac{g}{\sqrt2}\bar u_L\mathbf{g}_\mu d_L,
+j_{W,+,\mu}=\frac{\hat g}{\sqrt2}\bar u_L\mathbf{g}_\mu d_L,
 $$
 
 where any flavour label can be removed by a unitary redefinition of the left doublets. There is no CKM factor and no flavour-changing neutral current in the neutral-current sector.
 
 ## Absence of Yukawa Force
 
-The scalar-mediated force on a fermion comes from $h\bar ff$ and Goldstone–fermion couplings, both proportional to $Y^{u,d,e}$ and zero. A massless fermion therefore has no Higgs force and no flavour-dependent scalar force. The scalar doublet still exerts a force on $W,Z$ and on itself through the gauge and quartic couplings. Spin precession in a magnetic field follows from the magnetic moment obtained from the Dirac equation; because $m_f=0$, helicity is conserved in the weak interaction and there is no rest-frame spin.
+The scalar-mediated force on a fermion comes from $h\bar ff$ and Goldstone–fermion couplings, both proportional to $Y_{u,d,e}$ and zero. A massless fermion therefore has no Higgs force and no flavour-dependent scalar force. The scalar doublet still exerts a force on $W,Z$ and on itself through the gauge and quartic couplings. Spin precession in a magnetic field follows from the magnetic moment obtained from the Dirac equation; because $m_f=0$, helicity is conserved in the weak interaction and there is no rest-frame spin.
 
 ## Checks
 
@@ -57,7 +60,7 @@ No Higgs or Yukawa force acts on fermions, because those couplings vanish, and n
 | Symbol | Meaning |
 |---|---|
 | $D_\mu$ | Covariant derivative, $\partial_\mu-ig_sT_{A}G_{A,\mu}-ig\tau_{a}W_{a,\mu}/2-ig_{\mathrm Y}YB_\mu$ |
-| $Y^u,Y^d,Y^e$ | Yukawa matrices, all set to zero |
+| $Y_{u},Y_{d},Y_{e}$ | Yukawa matrices, all set to zero |
 | $g_s,g,g_{\mathrm Y}$ | Gauge couplings of $\mathrm{SU}(3)_c,\mathrm{SU}(2)_L,\mathrm{U}(1)_Y$ |
 | $45$ | Massless Weyl components over three chiral generations with colour |
 | $v,m_h$ | Vacuum value and Higgs mass; five parameters with the three gauge couplings |
@@ -80,7 +83,7 @@ The statement of this article follows from the field content, the gauge group an
 
 1. Couple a point particle carrying colour, weak and hypercharge quantum numbers to the gauge connections through the minimal replacement $p_\mu\to p_\mu+g_sT_{A}G_{A,\mu}+g\tau_{a}W_{a,\mu}/2+g_{\mathrm Y}YB_\mu$.
 2. Vary the worldline action to obtain the Lorentz-force equation $\frac{Dp_{\mu}}{d\tau}=qF_{\mu\nu}u_\nu+g_sT_{A}F_{A,\mu\nu}u_\nu+g\frac{\tau_{a}}{2}W_{a,\mu\nu}u_\nu+g_{\mathrm Y}YB_{\mu\nu}u_\nu$.
-3. In the broken phase replace the weak fields by $W^\pm$, $Z$ and the photon; the electromagnetic and colour forces are the standard minimal couplings while the weak force has charged and neutral pieces.
+3. In the broken phase replace the weak fields by $W_{\pm}$, $Z$ and the photon; the electromagnetic and colour forces are the standard minimal couplings while the weak force has charged and neutral pieces.
 4. The fermions are massless, so the trajectory has $p^2=0$ and no rest frame; there is no Higgs force because no Yukawa coupling exists.
 5. The CKM matrix is unphysical, so the charged-current force is flavour-diagonal in any basis and the neutral-current force has no flavour-changing piece at tree level.
 6. Check current conservation and the Bianchi identities that guarantee the force is compatible with the gauge field equations.
@@ -89,7 +92,7 @@ The order of the steps matters. One first fixes the representations and the symm
 
 ### The Census and the Parameter Ledger
 
-For the force on a trajectory in the Yukawa-free Standard Model, the field content is fixed once and for all by the Standard Model list: twelve gauge bosons (eight gluons $G_{A}$, $W_{1},W_{2},W_{3}$ and $B$), three chiral generations of Weyl fermions with colour multiplicity where applicable, giving $45$ massless Weyl components, and one complex scalar doublet $H$. The Yukawa matrices are zero, $Y^u=Y^d=Y^e=0$, so no fermion mass term and no $h\bar ff$ vertex is present. The electroweak breaking still gives $v=\sqrt{\mu^2/\lambda}$, $M_W=gv/2$, $M_Z=\sqrt{g^2+g_{\mathrm Y}^2}\,v/2$ and $m_h=\sqrt{2\lambda}\,v$; the photon and the gluons stay massless. The force depends on $g_s,g,g_{\mathrm Y}$ and the vector masses $M_W,M_Z$ derived from $v$; no fermion mass or CKM parameter enters.
+For the force on a trajectory in the Yukawa-free Standard Model, the field content is fixed once and for all by the Standard Model list: twelve gauge bosons (eight gluons $G_{A}$, $W_{1},W_{2},W_{3}$ and $B$), three chiral generations of Weyl fermions with colour multiplicity where applicable, giving $45$ massless Weyl components, and one complex scalar doublet $H$. The Yukawa matrices are zero, $Y_{u}=Y_{d}=Y_{e}=0$, so no fermion mass term and no $h\bar ff$ vertex is present. The electroweak breaking still gives $v=\sqrt{\mu^2/\lambda}$, $M_W=\hat g\,v/2$, $M_Z=\sqrt{\hat g^2+\hat g_{\mathrm Y}^2}\,v/2$ and $m_h=\sqrt{2\lambda}\,v$; the photon and the gluons stay massless. The force depends on $g_s,g,g_{\mathrm Y}$ and the vector masses $M_W,M_Z$ derived from $v$; no fermion mass or CKM parameter enters.
 
 The table below records the census that is used throughout the category.
 
@@ -99,13 +102,13 @@ The table below records the census that is used throughout the category.
 | Weyl fermion components | $45$ | three chiral generations; colour multiplicity included |
 | scalar doublets | $1$ | four real components; three Goldstones eaten |
 | physical parameters | $5$ | $g_s,g,g_{\mathrm Y},v,m_h$ |
-| Yukawa matrices | $0$ | $Y^u=Y^d=Y^e=0$; no fermion masses |
+| Yukawa matrices | $0$ | $Y_{u}=Y_{d}=Y_{e}=0$; no fermion masses |
 | theta angle | removed | chiral rephasing of massless quarks |
 
 The load-bearing facts specific to this article are:
 
 - The colour force is $g_sT_{A}F_{A,\mu\nu}u_\nu$, the electromagnetic force is $eQF_{\mu\nu}u_\nu$, and the weak neutral force is $g(T_3-\sin^2\theta_WQ)/\cos\theta_W\,Z_{\mu\nu}u_\nu$ with the appropriate chiral couplings.
-- The charged weak force couples only to left-handed doublet components through $W^\pm$ with strength $g/\sqrt2$.
+- The charged weak force couples only to left-handed doublet components through $W_{\pm}$ with strength $g/\sqrt2$.
 - Because all fermions are massless, the trajectory has no rest frame, no mass term in the dispersion relation, and no Yukawa force $h\bar ff$.
 - No flavour-changing neutral current appears at tree level; the GIM mechanism is exact in the massless-quark limit because CKM is unphysical.
 - The scalar Higgs field does not exert a force on fermions in this category because the Yukawa coupling matrices vanish.
@@ -119,14 +122,14 @@ The following audit is the shortest complete check that this article is consiste
 | check | what is verified | result |
 |---|---|---|
 | field content | gauge bosons, Weyl components, scalar doublet | $12$ gauge bosons, $45$ massless Weyl components, one doublet |
-| Yukawa sector | all Yukawa matrices set to zero | $Y^u=Y^d=Y^e=0$; no fermion mass and no $h\bar ff$ vertex |
+| Yukawa sector | all Yukawa matrices set to zero | $Y_{u}=Y_{d}=Y_{e}=0$; no fermion mass and no $h\bar ff$ vertex |
 | parameter count | independent continuous parameters | five: $g_s,g,g_{\mathrm Y},v,m_h$ |
 | quantum consistency | anomalies and Ward identities | anomalies cancel generation by generation; BRST/Slavnov–Taylor identities hold |
 | limits | deformations to parents and neighbours | reduces to Standard Model, Electroweak, Bosonic Electroweak, QCD+QED or free layer as stated |
 | force content | colour, electromagnetic and weak forces | full gauge forces with chiral weak couplings; no Higgs force |
 | flavour structure | charged and neutral currents | charged current left-handed and flavour-diagonal; no flavour-changing neutral current |
 
-The audit is not a repetition of the summary: each row tests a different risk. The field-content row catches a deletion of fermions that would turn the category into Bosonic Electroweak. The Yukawa row catches a spurious mass term or $h\bar ff$ coupling. The parameter row catches a derived scale counted as independent or a removable angle retained as physical. The quantum row catches an anomaly obstruction: because the chiral fermion content is unchanged from the Standard Model, the local anomaly sums vanish generation by generation, and the number of $\mathrm{SU}(2)_L$ doublets is twelve (colour included), so the Witten global anomaly is absent. The limits row catches a mismatch with the siblings: the category is a parameter specialisation, not a field deletion, and it must reduce to QCD+QED when the weak sector is decoupled and to the free layer when all couplings are deleted. None of the rows requires an assumption beyond the definition $Y^u=Y^d=Y^e=0$ and the standard field content.
+The audit is not a repetition of the summary: each row tests a different risk. The field-content row catches a deletion of fermions that would turn the category into Bosonic Electroweak. The Yukawa row catches a spurious mass term or $h\bar ff$ coupling. The parameter row catches a derived scale counted as independent or a removable angle retained as physical. The quantum row catches an anomaly obstruction: because the chiral fermion content is unchanged from the Standard Model, the local anomaly sums vanish generation by generation, and the number of $\mathrm{SU}(2)_L$ doublets is twelve (colour included), so the Witten global anomaly is absent. The limits row catches a mismatch with the siblings: the category is a parameter specialisation, not a field deletion, and it must reduce to QCD+QED when the weak sector is decoupled and to the free layer when all couplings are deleted. None of the rows requires an assumption beyond the definition $Y_{u}=Y_{d}=Y_{e}=0$ and the standard field content.
 
 ### Limits and Degenerations
 
@@ -157,7 +160,7 @@ A reader can repeat each check with the stated conventions. The covariant deriva
 
 ### What Would Change the Answer
 
-The answer would change if any of the defining specialisations were relaxed. Restoring $Y^u,Y^d,Y^e$ gives fermion masses, flavour mixing, a physical CP phase and top-Yukawa terms in the quartic beta function. Adding a right-handed neutrino and a neutrino Yukawa matrix enlarges the field list and introduces a PMNS matrix; adding a Majorana mass would go beyond the Dirac Standard Model and introduce lepton-number violation. Adding an axion would make $\theta_{\mathrm{QCD}}$ a dynamical field and introduce a new light pseudoscalar. Changing the scalar sector to a composite Higgs or adding extra generations, leptoquarks or dark sectors would add fields and parameters. Changing the gauge group to a different global form or adding a discrete theta term would change the classification of the topological sector. None of these deformations is part of the category as defined; each is a different effective theory or a different model, and the category boundary is exactly the five-parameter specialisation with the field content of the Standard Model and all Yukawa matrices zero.
+The answer would change if any of the defining specialisations were relaxed. Restoring $Y_{u},Y_{d},Y_{e}$ gives fermion masses, flavour mixing, a physical CP phase and top-Yukawa terms in the quartic beta function. Adding a right-handed neutrino and a neutrino Yukawa matrix enlarges the field list and introduces a PMNS matrix; adding a Majorana mass would go beyond the Dirac Standard Model and introduce lepton-number violation. Adding an axion would make $\theta_{\mathrm{QCD}}$ a dynamical field and introduce a new light pseudoscalar. Changing the scalar sector to a composite Higgs or adding extra generations, leptoquarks or dark sectors would add fields and parameters. Changing the gauge group to a different global form or adding a discrete theta term would change the classification of the topological sector. None of these deformations is part of the category as defined; each is a different effective theory or a different model, and the category boundary is exactly the five-parameter specialisation with the field content of the Standard Model and all Yukawa matrices zero.
 
 ### Sign, Factor and Convention Notes
 
@@ -165,7 +168,7 @@ Three conventions are load-bearing and are stated once here so that they are not
 
 ### Cross-Checks Against the Parent and Siblings
 
-The audit stated above pairs with the parent and the neighbouring categories without changing the field content. For this slot the load-bearing checks are: Force content: colour, electromagnetic and weak forces — full gauge forces with chiral weak couplings; no Higgs force. Flavour structure: charged and neutral currents — charged current left-handed and flavour-diagonal; no flavour-changing neutral current. Restoring $Y^u,Y^d,Y^e$ deforms the category continuously to the Standard Model parent, with $m_f=y_fv/\sqrt2$, physical CKM mixing once the quark masses are non-degenerate, and the top-Yukawa terms $12\lambda y_t^2-6y_t^4$ in $\beta_\lambda$. Deleting fields or interactions gives the Bosonic Electroweak, massless QCD+QED, Yukawa-free Electroweak and Free Layer boundaries described above, with the parameter count changed according to the deleted content. In every comparison the massless chiral fermions remain present unless the boundary explicitly deletes them, so gauge beta functions keep the fermion-loop contributions $b_3=-7$, $b_2=-19/6$ and $b_Y=41/6$ whenever the corresponding gauge group and matter are retained. The covariant derivative and field strengths are the same as in the parent and siblings: $D_\mu=\partial_\mu-ig_sT_{A}G_{A,\mu}-ig\tau_{a}W_{a,\mu}/2-ig_{\mathrm Y}YB_\mu$, $G_{A,\mu\nu}=\partial_\mu G_{A,\nu}-\partial_\nu G_{A,\mu}+g_sf_{ABC}G_{B,\mu} G_{C,\nu}$, $W_{a,\mu\nu}=\partial_\mu W_{a,\nu}-\partial_\nu W_{a,\mu}+g\epsilon_{abc}W_{b,\mu} W_{c,\nu}$ and $B_{\mu\nu}=\partial_\mu B_\nu-\partial_\nu B_\mu$.
+The audit stated above pairs with the parent and the neighbouring categories without changing the field content. For this slot the load-bearing checks are: Force content: colour, electromagnetic and weak forces — full gauge forces with chiral weak couplings; no Higgs force. Flavour structure: charged and neutral currents — charged current left-handed and flavour-diagonal; no flavour-changing neutral current. Restoring $Y_{u},Y_{d},Y_{e}$ deforms the category continuously to the Standard Model parent, with $m_f=y_fv/\sqrt2$, physical CKM mixing once the quark masses are non-degenerate, and the top-Yukawa terms $12\lambda y_t^2-6y_t^4$ in $\beta_\lambda$. Deleting fields or interactions gives the Bosonic Electroweak, massless QCD+QED, Yukawa-free Electroweak and Free Layer boundaries described above, with the parameter count changed according to the deleted content. In every comparison the massless chiral fermions remain present unless the boundary explicitly deletes them, so gauge beta functions keep the fermion-loop contributions $b_3=-7$, $b_2=-19/6$ and $b_Y=41/6$ whenever the corresponding gauge group and matter are retained. The covariant derivative and field strengths are the same as in the parent and siblings: $D_\mu=\partial_\mu-ig_sT_{A}G_{A,\mu}-ig\tau_{a}W_{a,\mu}/2-ig_{\mathrm Y}YB_\mu$, $G_{A,\mu\nu}=\partial_\mu G_{A,\nu}-\partial_\nu G_{A,\mu}+g_sf_{ABC}G_{B,\mu} G_{C,\nu}$, $W_{a,\mu\nu}=\partial_\mu W_{a,\nu}-\partial_\nu W_{a,\mu}+g\epsilon_{abc}W_{b,\mu} W_{c,\nu}$ and $B_{\mu\nu}=\partial_\mu B_\nu-\partial_\nu B_\mu$.
 
 ## Further Reading
 

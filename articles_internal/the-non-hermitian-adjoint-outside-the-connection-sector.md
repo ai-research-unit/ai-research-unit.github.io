@@ -82,9 +82,9 @@ $$
 Charge conjugation is a **conjugate-linear** map on the Dirac module. In four dimensions it is written with a charge-conjugation matrix $C$ acting on the Dirac conjugate,
 
 $$
-\tilde{Ξ}^{\mathrm{sp}c} \;=\; C\,(\tilde{Ξ}^{\mathrm{sp}\dagger}iR_{\vec e_x}^{\mathrm{axf}})^{T},
+\tilde{Ξ}_{\mathrm{sp}c} \;=\; C\,(\tilde{Ξ}_{\mathrm{sp}}^{\dagger}iR_{\vec e_x,\mathrm{axf}})^{T},
 \qquad
-\tilde{Ξ}^{\mathrm{sp}\dagger}iR_{\vec e_x}^{\mathrm{axf}}\;=\; \tilde{Ξ}^{\mathrm{sp}\dagger}\mathbf{g}_{0} ,
+\tilde{Ξ}_{\mathrm{sp}}^{\dagger}iR_{\vec e_x,\mathrm{axf}}\;=\; \tilde{Ξ}_{\mathrm{sp}}^{\dagger}\mathbf{g}_{0} ,
 $$
 
 and the matrix is fixed by the requirement that the kinetic term be preserved,
@@ -141,7 +141,7 @@ $$
 | $\tilde Q = a_0 + \vec a\!\cdot\!\mathbf e$, $a_0 = p_0/m$, $\vec a = i\vec p/m$ | The biquaternion behind $Q$; Hermitian, of unit norm on the mass shell |
 | $a_0^2+a_1^2+a_2^2+a_3^2 = 1$ | The source's Eq. (19); with imaginary $a_k$ it is $\langle\tilde Q\rangle_{\natural} = 1$ and the mass shell |
 | $\langle\tilde Q\rangle_{\natural} = \tilde Q\tilde Q^{\natural} = \det\mathsf{M}_2(\tilde Q)$ | The biquaternion norm; the source's $N = 1$, the corpus's $\langle\tilde P\rangle_{\natural} = -m^2$ in $\mathbb{B}_{\Phi}$ |
-| $G^+ = \begin{pmatrix} A & -B \\ B & A \end{pmatrix}$ | The source's conjugate transpose: ordinary transpose with quaternionic conjugation, not the matrix adjoint; identical to the ordinary transpose whenever $B$ is symmetric, i.e. whenever the coefficient of $\sigma_2$ vanishes, which is the slice on which $G^+G = I_4$ is the Euclidean orthogonality condition |
+| $G_{+} = \begin{pmatrix} A & -B \\ B & A \end{pmatrix}$ | The source's conjugate transpose: ordinary transpose with quaternionic conjugation, not the matrix adjoint; identical to the ordinary transpose whenever $B$ is symmetric, i.e. whenever the coefficient of $\sigma_2$ vanishes, which is the slice on which $G_{+}G = I_4$ is the Euclidean orthogonality condition |
 | $G = A\,I_4 + B\,J$, $J^2 = -I_4$ | The source's Eq. (4); equivalently $G = I_2\otimes A + J_2\otimes B$ |
 | $G_2 = \tilde UG\tilde U^{-1}$ | The Majorana-transformed structural group; real and symmetric |
 
@@ -195,7 +195,7 @@ The field strength is a bivector, and its law is $\tilde F_2=\tilde U^{\natural}
 
 The sharpest statement is in *The Relativistic Particle in an External Field*, line 296:
 
-> With that convention the four-velocity, the four-momentum, and the four-force all transform by the **vector** rule, $\tilde{Q}^{\mathrm{lor}} = \tilde U_{\mathrm b}\tilde{Q}\tilde U_{\mathrm b}^{*}$, because all three lie in $\mathbb{B}_{\Phi}$. The field strength does **not**: it transforms by the **bivector** rule $\tilde{F}_2 = \tilde U_{\mathrm b}^{\natural}\tilde{F}\tilde U_{\mathrm b}$, the same rule used in the Lorentz-force article.
+> With that convention the four-velocity, the four-momentum, and the four-force all transform by the **vector** rule, $\tilde{Q}_{\mathrm{lor}} = \tilde U_{\mathrm b}\tilde{Q}\tilde U_{\mathrm b}^{*}$, because all three lie in $\mathbb{B}_{\Phi}$. The field strength does **not**: it transforms by the **bivector** rule $\tilde{F}_2 = \tilde U_{\mathrm b}^{\natural}\tilde{F}\tilde U_{\mathrm b}$, the same rule used in the Lorentz-force article.
 
 *The Lorentz Force* states the same distinction at line 504: "The field strength is *not* a four-vector, and it does not transform like one."
 
@@ -205,7 +205,7 @@ None of the seven is a defect. They are listed because the earlier version of th
 
 ### 6. Charge Conjugation and the Division Ring, lines 7, 62, 107, 137
 
-Charge conjugation is the pseudoautomorphism $\bar{A}=\Pi A^{*}\Pi^{-1}$ of a real Clifford algebra, and the matrix $\Pi$ that implements it is fixed by the algebra's division ring. Over a real division ring $K\cong\mathbb{R}$ it is proportional to the identity and the conjugation is trivial; over a quaternionic ring $K\cong\mathbb{H}$ it is a genuine product of generators and the conjugation interchanges particle and antiparticle; over the complex field it is a conjugation between conjugate representations. The three cases are the three charge classes: charged particles at $Q=+1$, neutral particles with antiparticles at $Q=0$, and truly neutral particles at $Q=\bar{0}$. The twice-conjugated spinor is $\bar{\bar{\xi}}=\pm\xi$, with the sign the sign of $\Pi\bar{\Pi}$; for the fundamental representation of $\mathrm{Spin}^{+}(1,3)$ the sign is $+1$, so $C^{2}=1$, an invariant fact of the spinor structure and the algebraic expression of the standard requirement on charge conjugation.
+Charge conjugation is the pseudoautomorphism $\bar{A}=\Pi A^{*}\Pi^{-1}$ of a real Clifford algebra, and the matrix $\Pi$ that implements it is fixed by the algebra's division ring. Over a real division ring $K\cong\mathbb{R}$ it is proportional to the identity and the conjugation is trivial; over a quaternionic ring $K\cong\mathbb{H}$ it is a genuine product of generators and the conjugation interchanges particle and antiparticle; over the complex field it is a conjugation between conjugate representations. The three cases are the three charge classes: charged particles at $Q=+1$, neutral particles with antiparticles at $Q=0$, and truly neutral particles at $Q=\bar{0}$. The twice-conjugated spinor is $\bar{\bar{\xi}}=\pm\xi$, with the sign the sign of $\Pi\bar{\Pi}$; for the fundamental representation of $\mathrm{Spin}_{+}(1,3)$ the sign is $+1$, so $C^{2}=1$, an invariant fact of the spinor structure and the algebraic expression of the standard requirement on charge conjugation.
 
 - The charge-conjugation pseudoautomorphism is $\bar{A}=\Pi A^{*}\Pi^{-1}$, conjugate-linear, with $\Pi\mathbf{g}_{\vec u_a}\Pi^{-1}=-\mathbf{g}_{\vec u_a}$; it is not an automorphism of the real form, and this is the algebra-level form of the CPT article's finding that $C$'s internal matrix is odd.
 
@@ -221,7 +221,7 @@ $$
 A\;\mapsto\;\bar{A}=\Pi\,A^{*}\,\Pi^{-1},
 $$
 
-the **complex conjugation** of the algebra element followed by the inner automorphism by a matrix $\Pi$. Here $\Pi$ is a product of Clifford generators and is determined only up to a scalar, and it does not preserve the real subalgebra — it conjugates the generators with a sign, $\Pi\gamma_{a^{\mathrm{fop}}}\Pi^{-1}=-\gamma_{a^{\mathrm{fop}}}$ — which is exactly why the map is a *pseudo*automorphism rather than an automorphism of $\mathrm{Cl}_{n,m}$. Theorem 1 of the source fixes the form of $\Pi$ by the division ring of the real subalgebra: for a real division ring $K\cong\mathbb{R}$ it is proportional to the unit matrix, and for a quaternionic one $K\cong\mathbb{H}$ it is a product of generators with $\Pi\bar{\Pi}=\pm I$. The matrix $\Pi$ is the charge-conjugation matrix, and it is at the algebra level the object that the module computation above fixes to $\eta_C=i\mathbf{g}_{2}$ up to the free phase; the classification is also where that free phase comes from, since $\Pi$ is determined only up to a scalar. The twisted character of $C$ — that it is not one of the algebra's three untwisted involutions — is the classification's form of this article's operational finding that $C$'s internal matrix is **odd** and outside $\mathbb{B}$.
+the **complex conjugation** of the algebra element followed by the inner automorphism by a matrix $\Pi$. Here $\Pi$ is a product of Clifford generators and is determined only up to a scalar, and it does not preserve the real subalgebra — it conjugates the generators with a sign, $\Pi\gamma_{a_{\mathrm{fop}}}\Pi^{-1}=-\gamma_{a_{\mathrm{fop}}}$ — which is exactly why the map is a *pseudo*automorphism rather than an automorphism of $\mathrm{Cl}_{n,m}$. Theorem 1 of the source fixes the form of $\Pi$ by the division ring of the real subalgebra: for a real division ring $K\cong\mathbb{R}$ it is proportional to the unit matrix, and for a quaternionic one $K\cong\mathbb{H}$ it is a product of generators with $\Pi\bar{\Pi}=\pm I$. The matrix $\Pi$ is the charge-conjugation matrix, and it is at the algebra level the object that the module computation above fixes to $\eta_C=i\mathbf{g}_{2}$ up to the free phase; the classification is also where that free phase comes from, since $\Pi$ is determined only up to a scalar. The twisted character of $C$ — that it is not one of the algebra's three untwisted involutions — is the classification's form of this article's operational finding that $C$'s internal matrix is **odd** and outside $\mathbb{B}$.
 
 The Clifford-algebra literature supplies a second interpretation of the same eight operations: they are the three non-trivial fundamental automorphisms of $\mathrm{Cl}_{n,m}$ — the grade involution, the reversion and their composite, the Clifford conjugation — together with their composites with the charge-conjugation pseudoautomorphism $A\mapsto\Pi A^{*}\Pi^{-1}$, and they generate $\mathbb{Z}_2\times\mathbb{Z}_2\times\mathbb{Z}_2$. The algebra's own conjugations $\bar{\cdot}$, ${}^{*}$ and ${}^{\natural}$ are exactly the three untwisted maps, while $C$ is the twisted one, which is the algebraic form of the article's finding that $C$ is not an inner operation of $\mathbb{B}$. That classification is transcribed, and the step from it to the module intertwiners is left open.
 
@@ -237,7 +237,7 @@ The word "charge conjugation" is used at four levels in the corpus, and the tabl
 |---|---|---|---|
 | 1, the algebra | $\flat=-{}^{*}$ | $\mathbb{B}$, real dim $8$ | the algebra's real structure, fixed space $\mathbb{B}_{\Phi}$; the **shape** of a charge-conjugation pairing |
 | 2, the Clifford algebra | $\bar{A}=\Pi A^{*}\Pi^{-1}$ | $\mathrm{Cl}_{n,m}$ | the charge-conjugation **pseudoautomorphism**; $\Pi$ is odd and lies outside $\mathbb{B}$ |
-| 3, the module | $C[\tilde{Ξ}^{\mathrm{sp}}]=i\mathbf{g}_{2}\tilde{Ξ}^{\mathrm{sp}*}$ | $\Delta$ | **charge conjugation**; the particle–antiparticle operation |
+| 3, the module | $C[\tilde{Ξ}_{\mathrm{sp}}]=i\mathbf{g}_{2}\tilde{Ξ}^{\mathrm{sp}*}$ | $\Delta$ | **charge conjugation**; the particle–antiparticle operation |
 | 4, the module real structure | $\bar{\cdot}$ | $\Delta\cong S\oplus\bar{S}$ | the fixed-point real structure transported to the module; fixed points $\mathbb{H}_{\mathbb{B}}$ |
 
 **Remaining issue.** Level 2 of a four-level table. Deleting the row leaves three levels and breaks the classification. The same row states that $\Pi$ is odd and outside $\mathbb{B}$.

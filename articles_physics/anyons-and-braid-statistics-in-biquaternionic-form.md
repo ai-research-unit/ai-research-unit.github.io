@@ -1,5 +1,8 @@
 # __Anyons and Braid Statistics in Biquaternionic Form__
 
+**Charge convention.** Here $q$ (and $q_1,q_2$) denotes the integer Chern–Simons charge of the abelian loop, in units of the flux quantum; it is a topological charge number, not the electromagnetic charge $e$ of the Original Planck Units, and carries no conversion to $e$.
+
+
 ----> <a href="../articles_physics_simplified/anyons-and-braid-statistics-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
@@ -112,8 +115,8 @@ The companion article *The Spin–Statistics Theorem in Biquaternionic Form* est
 The exchange phase can be read directly from the loop correlator. Two anyons exchanged in the plane trace out two worldlines that form a **half-link**: each worldline is carried halfway around the other, and the double exchange closes the link. The correlator of the two loops is thus the exponential of the linking number, and the exchange phase is its square root,
 
 $$
-\text{exchange:}\quad \exp\left(2\pi i\,\frac{ϙ^2}{k}\,\mathrm{Lk}_{\text{single}}\right)
-= \exp\left(i\pi\,\frac{ϙ^2}{k}\right) ,
+\text{exchange:}\quad \exp\left(2\pi i\,\frac{q^2}{k}\,\mathrm{Lk}_{\text{single}}\right)
+= \exp\left(i\pi\,\frac{q^2}{k}\right) ,
 \qquad
 \mathrm{Lk}_{\text{single}}=\tfrac12\,\mathrm{Lk}_{\text{double}}=\tfrac12 .
 $$
@@ -137,19 +140,19 @@ with $k$ the level and $\varepsilon_{\imath\jmath\rho}$ the Levi-Civita symbol, 
 The correlator of two Wilson loops in the abelian Chern–Simons theory is the exponential of the linking number of the two curves,
 
 $$
-\left\langle W_{ϙ_1}(C_1)\,W_{ϙ_2}(C_2)\right\rangle
-= \exp\left(2\pi i\,\frac{ϙ_1ϙ_2}{k}\,\mathrm{Lk}(C_1,C_2)\right),
+\left\langle W_{q_1}(C_1)\,W_{q_2}(C_2)\right\rangle
+= \exp\left(2\pi i\,\frac{q_1q_2}{k}\,\mathrm{Lk}(C_1,C_2)\right),
 $$
 
-with $ϙ_1,ϙ_2$ the charges of the loops. The statement is the topological content of the theory: the action evaluated on two linked worldlines is proportional to the linking number, and the loop correlator is its exponential. A full loop of one charge around another is thus a phase, and an exchange is half of it, so that the statistics angle of the charge-$ϙ$ anyon is
+with $q_1,q_2$ the charges of the loops. The statement is the topological content of the theory: the action evaluated on two linked worldlines is proportional to the linking number, and the loop correlator is its exponential. A full loop of one charge around another is thus a phase, and an exchange is half of it, so that the statistics angle of the charge-$q$ anyon is
 
 $$
-\boxed{\;\theta_{\mathrm{any}} = \pi\,\frac{ϙ^2}{k} ,
+\boxed{\;\theta_{\mathrm{any}} = \pi\,\frac{q^2}{k} ,
 \qquad
-s = \frac{\theta_{\mathrm{any}}}{2\pi}=\frac{ϙ^2}{2k}\;}.
+s = \frac{\theta_{\mathrm{any}}}{2\pi}=\frac{q^2}{2k}\;}.
 $$
 
-For $k=2$ and the unit charge the angle is $\pi/2$ and the statistics parameter is $\tfrac14$: the semion, the simplest anyon, with the statistics of neither a boson nor a fermion and a statistics parameter of one quarter. The level $k$ must be an integer for the quantum theory to be consistent on a closed spatial manifold, which is the quantization of the coupling that the flux–charge model lacked; the charge $ϙ$ is an integer in the abelian theory.
+For $k=2$ and the unit charge the angle is $\pi/2$ and the statistics parameter is $\tfrac14$: the semion, the simplest anyon, with the statistics of neither a boson nor a fermion and a statistics parameter of one quarter. The level $k$ must be an integer for the quantum theory to be consistent on a closed spatial manifold, which is the quantization of the coupling that the flux–charge model lacked; the charge $q$ is an integer in the abelian theory.
 
 The linking number was verified by direct computation. The Gauss integral
 
@@ -229,7 +232,7 @@ The anyon article closes the subcategory, and it is worth stating how the framew
 
 Three structures carry over unchanged. The braiding phase is a **holonomy**, so the whole machinery of the Wilson-loop construction — the path-ordered exponential, the trace, the invariance of the trace under the adjoint action, the centrality of the abelian holonomy — applies. The non-abelian anyon's representation is the **adjoint holonomy** acting on the informational realization of the group, exactly as for the non-abelian Wilson loop. And the linking number, which is the exponent, is the topological invariant of two closed curves, computed here by the Gauss integral and verified to be $\pm1$ for the Hopf link.
 
-One structure does not carry over. The framework's organizing distinction is the split into the material sector, carrying integer spin, and the informational sector, carrying half-integer spin, with the two possibilities $\exp(2\pi is)=\pm1$ for the phase of a rotation by $2\pi$. The anyon's spin $s=ϙ^2/2k$ is neither integer nor half-integer, and its rotation phase is neither $+1$ nor $-1$; the anyon is therefore the case that the two-sector classification does not cover. The framework can describe the anyon's braiding — the phase is the scalar part of a holonomy, and the non-abelian case is a holonomy in a representation — but it cannot place the anyon's spin in either sector, and that is the honest statement of the framework's limit in $2+1$ dimensions. The continuous statistics angle is the parameter that interpolates between the sectors, and the interpolation is not algebraic: it is the statement that the reduction from four dimensions to three removes the quantized axial rotation that the two-sector split relies on.
+One structure does not carry over. The framework's organizing distinction is the split into the material sector, carrying integer spin, and the informational sector, carrying half-integer spin, with the two possibilities $\exp(2\pi is)=\pm1$ for the phase of a rotation by $2\pi$. The anyon's spin $s=q^2/2k$ is neither integer nor half-integer, and its rotation phase is neither $+1$ nor $-1$; the anyon is therefore the case that the two-sector classification does not cover. The framework can describe the anyon's braiding — the phase is the scalar part of a holonomy, and the non-abelian case is a holonomy in a representation — but it cannot place the anyon's spin in either sector, and that is the honest statement of the framework's limit in $2+1$ dimensions. The continuous statistics angle is the parameter that interpolates between the sectors, and the interpolation is not algebraic: it is the statement that the reduction from four dimensions to three removes the quantized axial rotation that the two-sector split relies on.
 
 The relation of the anyon's angle to the vacuum angle is worth recording, with a warning. Both are continuous topological angles: the vacuum angle $\theta_{\mathrm{vac}}$ multiplies a topological density in a four-dimensional connection theory, and the anyon's angle multiplies a phase assigned to a braid. The two are distinct — the vacuum angle is a property of the theory's sector structure in four dimensions, the statistics angle is a property of the particles in three — and the framework does not identify them. The vacuum angle and the theta vacuum belong to the companion subcategory on generalities, and the analogy is recorded here only to say that it is an analogy.
 
@@ -259,9 +262,9 @@ The relation of the anyon's angle to the vacuum angle is worth recording, with a
 
 In two spatial dimensions the exchange of identical particles is described by the braid group $B_n$ rather than by the symmetric group $S_n$; the braid generators satisfy $\sigma_i\sigma_{i+1}\sigma_i=\sigma_{i+1}\sigma_i\sigma_{i+1}$ and do not square to the identity, and the symmetric group is the quotient in which they do. The one-dimensional $*$-unitary representations are $\sigma_i\mapsto \exp(i\theta_{\mathrm{any}})$ for arbitrary $\theta_{\mathrm{any}}$, giving anyons; the higher-dimensional representations give non-abelian anyons. These statements were verified: the permutation matrices of $S_3$ satisfy the braid relation and square to the identity; the reduced Burau representation satisfies the braid relation without squaring to the identity; and the one-dimensional representation satisfies it for every angle. The one-dimensional representations factor through the abelianization $B_{\mathrm{ab},n}\cong\mathbb{Z}$, so that the abelian anyon's phase is the coordinate on $\mathrm{Hom}(\mathbb{Z},\mathrm{U}(1))=\mathrm{U}(1)$; the level-$k$ representations of the $\mathrm{SU}(2)$ type factor through the Temperley–Lieb algebra with $d=2\cos(\pi/(k+2))$, which gives $d=\tfrac{1+\sqrt5}{2}$ at $k=3$; and the Fibonacci quantum dimension satisfies $d_\tau^2=1+d_\tau$, whose solution $d_\tau=(1+\sqrt5)/2$ was verified to machine precision.
 
-The flux–charge composite realizes the anyon, with the exchange phase $\exp(i\theta_{\mathrm{any}})=\exp(\pi i\,e\,Ξ)$ derived from the Aharonov–Bohm effect, and the spin–statistics relation $\theta_{\mathrm{any}}=2\pi s$ ties the angle to a spin that need not be an integer or half-integer. The Chern–Simons theory supplies the field theory of fractional statistics: the loop correlator is the exponential of the linking number, the statistics angle is $\theta_{\mathrm{any}}=\pi ϙ^2/k$, and the spin is $ϙ^2/2k$, with the semion at $k=2$ and the unit charge having angle $\pi/2$ and spin $\tfrac14$. The linking number was computed for the Hopf link by the Gauss integral and found to be $\pm1$. The non-abelian case replaces the phase by a matrix, with the fusion rules $a\times b=\sum_c N_{abc} c$ and the quantum dimension organizing the state space.
+The flux–charge composite realizes the anyon, with the exchange phase $\exp(i\theta_{\mathrm{any}})=\exp(\pi i\,e\,Ξ)$ derived from the Aharonov–Bohm effect, and the spin–statistics relation $\theta_{\mathrm{any}}=2\pi s$ ties the angle to a spin that need not be an integer or half-integer. The Chern–Simons theory supplies the field theory of fractional statistics: the loop correlator is the exponential of the linking number, the statistics angle is $\theta_{\mathrm{any}}=\pi q^2/k$, and the spin is $q^2/2k$, with the semion at $k=2$ and the unit charge having angle $\pi/2$ and spin $\tfrac14$. The linking number was computed for the Hopf link by the Gauss integral and found to be $\pm1$. The non-abelian case replaces the phase by a matrix, with the fusion rules $a\times b=\sum_c N_{abc} c$ and the quantum dimension organizing the state space.
 
-In the biquaternion framework the braiding phase is a holonomy and the exchange is twice its scalar part, so the Wilson-loop constructions apply: the abelian anyon's phase is a central element, the non-abelian anyon's exchange is a holonomy in a representation, and the fusion multiplicities are tensor-product multiplicities. What the framework cannot do is place the anyon's fractional spin in either of its two sectors: the split into integer-spin material and half-integer-spin informational is a four-dimensional classification, and the anyon's spin $ϙ^2/2k$ is neither. The statistics angle is the parameter that interpolates between the sectors, and the framework's limit is that the interpolation is not algebraic. The value of the angle, the quantization of the level, the physical realization of anyons, and the identification of the vacuum angle with the statistics angle are imported; the holonomy and its trace are the framework's.
+In the biquaternion framework the braiding phase is a holonomy and the exchange is twice its scalar part, so the Wilson-loop constructions apply: the abelian anyon's phase is a central element, the non-abelian anyon's exchange is a holonomy in a representation, and the fusion multiplicities are tensor-product multiplicities. What the framework cannot do is place the anyon's fractional spin in either of its two sectors: the split into integer-spin material and half-integer-spin informational is a four-dimensional classification, and the anyon's spin $q^2/2k$ is neither. The statistics angle is the parameter that interpolates between the sectors, and the framework's limit is that the interpolation is not algebraic. The value of the angle, the quantization of the level, the physical realization of anyons, and the identification of the vacuum angle with the statistics angle are imported; the holonomy and its trace are the framework's.
 
 ## Summary of Notation
 
@@ -276,11 +279,11 @@ In the biquaternion framework the braiding phase is a holonomy and the exchange 
 | $Ξ$ | Magnetic flux of the composite |
 | $\exp(i\theta_{\mathrm{any}})=\exp(\pi i\,e\,Ξ)$ | Exchange phase; half the Aharonov–Bohm phase $\exp(2\pi\,i\,e\,Ξ)$ |
 | $\theta_{\mathrm{any}}=2\pi s$ | Spin–statistics relation in $2+1$ dimensions |
-| $s$ | Statistics parameter of the anyon; $s=ϙ^2/2k$ for the Chern–Simons anyon |
+| $s$ | Statistics parameter of the anyon; $s=q^2/2k$ for the Chern–Simons anyon |
 | $S_{\mathrm{CS}}=\frac{k}{4\pi}\int\varepsilon_{\imath\jmath\rho}A_{\imath}\partial/\partial x_{\jmath} A_\rho$ | Abelian Chern–Simons action; level $k$ |
 | $W_R(C)=\mathrm{Tr}_R\,\mathcal{P}\exp(i\theta_{\mathrm{cph}})$ | Wilson loop; the observable of the topological theory |
-| $\langle W_{ϙ_1}(C_1)W_{ϙ_2}(C_2)\rangle=\exp(2\pi i\frac{ϙ_1ϙ_2}{k}\mathrm{Lk})$ | Loop correlator; exponential of the linking number |
-| $\theta_{\mathrm{any}}=\pi ϙ^2/k$, $s=ϙ^2/2k$ | Statistics angle and parameter of the charge-$ϙ$ anyon at level $k$ |
+| $\langle W_{q_1}(C_1)W_{q_2}(C_2)\rangle=\exp(2\pi i\frac{q_1q_2}{k}\mathrm{Lk})$ | Loop correlator; exponential of the linking number |
+| $\theta_{\mathrm{any}}=\pi q^2/k$, $s=q^2/2k$ | Statistics angle and parameter of the charge-$q$ anyon at level $k$ |
 | $\mathrm{Lk}=\frac{1}{4\pi}\oint\oint\frac{(x_1\,\vec e_x+y_1\,\vec e_y+z_1\,\vec e_z-(r_{2x}\,\vec e_x+r_{2y}\,\vec e_y+r_{2z}\,\vec e_z))\cdot(d(x_1\,\vec e_x+y_1\,\vec e_y+z_1\,\vec e_z)\times d(r_{2x}\,\vec e_x+r_{2y}\,\vec e_y+r_{2z}\,\vec e_z))}{\lvert x_1\,\vec e_x+y_1\,\vec e_y+z_1\,\vec e_z-(r_{2x}\,\vec e_x+r_{2y}\,\vec e_y+r_{2z}\,\vec e_z)\rvert^3}$ | Gauss linking integral; $=\pm1$ for the Hopf link (verified) |
 | $a\times b=\sum_c N_{abc} c$ | Fusion rules; multiplicities from tensor products |
 | $d_a$ | Quantum dimension |

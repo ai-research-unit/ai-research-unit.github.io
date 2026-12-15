@@ -50,7 +50,7 @@ the $30$ from the fifteen connections' polarisations, the $16$ from the scalars 
 
 The first three shift terms the closure already has: a running coupling shifts a coefficient, a one-loop potential shifts $V$ and therefore the pressure, and an anomaly adds to a trace the masses already fill. The fourth adds a term the closure does not have, which is why the refusal of vacuum energy is the one that changes the shape of $F$ and not only its value.
 
-The error's entry point is therefore precise: a thermodynamic quantity computed here is exact for the tree gas and corrected at order $\alpha_4/\pi$ by the first three rows, with $\alpha_4/\pi=0.058/\pi=1.85\%$ at $M_X$ and $0.53\%$ at $M_P$ — while the fourth is not a correction but an absent term, and no power of $\alpha_4$ recovers it.
+The error's entry point is therefore precise: a thermodynamic quantity computed here is exact for the tree gas and corrected at order $\alpha_4/\pi$ by the first three rows, with $\alpha_4/\pi=0.058/\pi=1.85\%$ at $M_X$ and $0.42\%$ at $m_P$ — while the fourth is not a correction but an absent term, and no power of $\alpha_4$ recovers it.
 
 ### 4. The scope
 
@@ -62,7 +62,7 @@ Above $M_{\mathrm{VR}}$: group $\mathrm{SU}(4)$, vacuum $\Xi=0$, sixteen tree ma
 2. The zero-point sum is the $T=0$ part of $\ln Z$ and is refused, so $F$ begins at $T^4$, with $F/V=-p$ by the Legendre transform's sign.
 3. The equation of state is the two-mass gas's, with $g_*=30+16+\tfrac78\cdot16=60$ relativistically and a two-step crossover when the fifteen modes at $\mu_{\Xi}$ and the one at $\sqrt{\mu_{\Xi}+4\mu_s}$ decouple.
 4. The corner's thermodynamics lives only between the relativistic line and $M_{\mathrm{VR}}$, because below it the spectrum is not this one.
-5. Three corrections enter at order $\alpha_4/\pi$ — $1.85\%$ at $M_X$, $0.53\%$ at $M_P$ — while the fourth, the zero-point sum, is an absent term and not a correction.
+5. Three corrections enter at order $\alpha_4/\pi$ — $1.85\%$ at $M_X$, $0.42\%$ at $m_P$ — while the fourth, the zero-point sum, is an absent term and not a correction.
 
 ## One-Sentence Version
 

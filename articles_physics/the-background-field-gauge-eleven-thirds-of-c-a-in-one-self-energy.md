@@ -33,7 +33,7 @@ There is no separate vertex constant because the vertex is fixed by the same inv
 **The value.** For pure Yang–Mills,
 
 $$
-\Pi^{BB}\Big|_{\text{pole}}=\frac{11}{3}C_A\,\frac{g^{2}}{16\pi^{2}}\frac{1}{\bar\epsilon},
+\Pi_{BB}\Big|_{\text{pole}}=\frac{11}{3}C_A\,\frac{g^{2}}{16\pi^{2}}\frac{1}{\bar\epsilon},
 \qquad\text{hence}\qquad
 Z_{B}=1-\frac{11}{3}C_A\frac{g^{2}}{16\pi^{2}}\frac{1}{\bar\epsilon},
 \qquad

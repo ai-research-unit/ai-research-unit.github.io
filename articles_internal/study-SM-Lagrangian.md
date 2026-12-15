@@ -1,5 +1,8 @@
 # __Study of the Standard Model Lagrangian: The Five Spin Blocks, Their Alternative Writings, and What Each Writing Shows__
 
+**Coupling convention.** The corpus unrationalized charges satisfy $e^2=\alpha_u$ and $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$. The rationalized amplitude couplings used in the mass, decay, vertex and gauge-self-interaction displays are $\hat e=2\sqrt2\pi e$, $\hat g=2\sqrt2\pi g$, $\hat g_{\mathrm Y}=2\sqrt2\pi g_{\mathrm Y}$, with $\hat e=\hat g\sin\theta_W=\hat g_{\mathrm Y}\cos\theta_W$. At $M_Z$: $e=0.03527$, $g=0.07335$, $g_{\mathrm Y}=0.04022$ and $\hat e=0.31339$, $\hat g=0.65174$, $\hat g_{\mathrm Y}=0.35742$.
+
+
 > Internal study. Not an article: no menu links it and no sitemap lists it. The purpose is to start from the five-block
 > decomposition of the Standard Model Lagrangian, detail each block, and show the alternative writings of each block.
 
@@ -82,7 +85,7 @@ $$
 with $\tau_a$ the three weak-isospin generators on the doublet, $[\tau_a,\tau_b]=i\varepsilon_{abc}\tau_c$, and in $\mathcal L_0$ the quartic coupling is $\lambda=m_h^2/(2v^2)$.
 The gauge-interaction rewriting is not independent:
 $$
-\mathcal L_{1/2}^{\mathrm{gi}}
+\mathcal L_{1/2,\mathrm{gi}}
 =\mathcal L_{1/2}(D)
 -\mathcal L_{1/2}(\partial)
 =-\sum_f\sum_\mu\bar\psi_f\mathbf{g}_{\mu}\left(g_s\sum_aG_{a,\mu}T_a+g\sum_aW_{a,\mu}\tau_a+g_YB_\mu Y\right)\psi_f.
@@ -171,7 +174,7 @@ couplings. The gauge curvatures still contain the gauge self-interactions.
 $$
 \begin{aligned}
 \mathcal L_{1}={}&
-\mathcal L_G^{\mathrm{exp}}+\mathcal L_W^{\mathrm{exp}}
+\mathcal L_{\mathrm{exp},G}+\mathcal L_{W,\mathrm{exp}}
 -\tfrac14\sum_{\mu\nu}B_{\mu\nu}B_{\mu\nu},\\
 \mathcal L_{1/2}={}&
 \sum_f\sum_\mu\bar\psi_f\,i\mathbf{g}_{\mu} D_\mu\psi_f,\\
@@ -197,13 +200,13 @@ $$
 with
 $$
 \begin{aligned}
-\mathcal L_G^{\mathrm{exp}}={}&
+\mathcal L_{\mathrm{exp},G}={}&
 -\tfrac14\sum_a\sum_{\mu\nu}(\partial_\mu G_{a,\nu}-\partial_\nu G_{a,\mu})^2\\
 &-\tfrac{g_s}{2}\sum_{a,b,c}\sum_{\mu\nu}f_{abc}(\partial_\mu G_{a,\nu}-\partial_\nu G_{a,\mu})G_{b,\mu}G_{c,\nu}\\
 &-\tfrac{g_s^2}{4}\sum_{a,b,c,d,e}\sum_{\mu\nu}f_{abc}f_{ade}G_{b,\mu}G_{c,\nu}G_{d,\mu}G_{e,\nu},
 \end{aligned}
 $$
-and $\mathcal L_W^{\mathrm{exp}}$ the same expression with $W_{a,\mu}$, $g$ and the $\mathrm{SU}(2)$ structure constants.
+and $\mathcal L_{W,\mathrm{exp}}$ the same expression with $W_{a,\mu}$, $g$ and the $\mathrm{SU}(2)$ structure constants.
 This is the full unbroken-basis writing with every gauge vertex visible.
 
 ### 3.5 Mass eigenbasis
@@ -216,16 +219,16 @@ $$
 -\tfrac14\sum_a\sum_{\mu\nu}G_{a,\mu\nu}G_{a,\mu\nu}
 -\tfrac14\sum_{\mu\nu}F_{\mu\nu}F_{\mu\nu}
 -\tfrac14\sum_{\mu\nu}Z_{\mu\nu}Z_{\mu\nu}
--\tfrac12\sum_{\mu\nu}W^+_{\mu\nu}W^-_{\mu\nu},\\
+-\tfrac12\sum_{\mu\nu}W_{+,\mu\nu}W_{-,\mu\nu},\\
 \mathcal L_{1/2}={}&
 \sum_i\sum_\mu\bar\psi_i\,i\mathbf{g}_{\mu} D_\mu\psi_i,\\
 \mathcal L_{0}={}&
 \sum_\mu\tfrac12\partial_\mu h\,\partial_\mu h
-+\sum_\mu M_W^2W^+_\mu W^-_\mu
++\sum_\mu M_W^2W_{+,\mu} W_{-,\mu}
 +\sum_\mu\tfrac12M_Z^2Z_\mu Z_\mu\\
-&+\sum_\mu\tfrac{2M_W^2}{v}h\,W^+_\mu W^-_\mu
+&+\sum_\mu\tfrac{2M_W^2}{v}h\,W_{+,\mu} W_{-,\mu}
 +\sum_\mu\tfrac{M_Z^2}{v}h\,Z_\mu Z_\mu
-+\sum_\mu\tfrac{M_W^2}{v^2}h^2W^+_\mu W^-_\mu
++\sum_\mu\tfrac{M_W^2}{v^2}h^2W_{+,\mu} W_{-,\mu}
 +\sum_\mu\tfrac{M_Z^2}{2v^2}h^2Z_\mu Z_\mu\\
 &-\tfrac12m_h^2h^2-\tfrac{m_h^2}{2v}h^3-\tfrac{m_h^2}{8v^2}h^4,\\
 \mathcal L_{1/2\otimes0}={}&
@@ -245,9 +248,9 @@ $$
 $$
 Here
 $$
-W^\pm_{\mu\nu}=D_\mu W^\pm_\nu-D_\nu W^\pm_\mu,
+W_{\pm,\mu\nu}=D_\mu W_{\pm,\nu}-D_\nu W_{\pm,\mu},
 \qquad
-D_\mu W^\pm_\nu=(\partial_\mu\mp ieA_\mu\mp ig\cos\theta_W Z_\mu)W^\pm_\nu,
+D_\mu W_{\pm,\nu}=(\partial_\mu\mp ieA_\mu\mp ig\cos\theta_W Z_\mu)W_{\pm,\nu},
 $$
 and
 $$

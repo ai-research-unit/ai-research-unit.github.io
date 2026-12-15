@@ -1,4 +1,6 @@
 # __The Lagrangian and the Dirac Equation in the Non-Quantum Limit__
+**Charge convention.** Charges are dimensionless Original Planck charges with $\epsilon_0=1$; the elementary charge magnitude is $e^{2}=\alpha_u=1/861.023$, the Coulomb potential is $e/r$, the force is $e_1e_2/r^2$, and the electron carries $-e$. The charge/coupling letter $q$ is signed as stated on the page: $q=Qe$ where the page uses the electric-charge sign, and $q=-Qe$ where it uses the opposite coupling sign.
+
 
 ----> <a href="../articles_physics_simplified/the-lagrangian-and-the-dirac-equation-in-the-non-quantum-limit_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
@@ -148,12 +150,12 @@ The Legendre transform of a first-order action is $E=U$, because $p\dot q=A\dot 
 The action above is the free field's. Minimal coupling changes it by one substitution and by nothing else, and the substitution is a shift of the one-form by a central element:
 
 $$
-\mathrm{d}\theta_{\mathrm{pha}}\ \longmapsto\ \mathrm{d}\theta_{\mathrm{pha}}-2\pi\,ϙ\tilde A_\Phi ,
+\mathrm{d}\theta_{\mathrm{pha}}\ \longmapsto\ \mathrm{d}\theta_{\mathrm{pha}}-2\pi\,q\tilde A_\Phi ,
 \qquad
 \tilde A_\Phi=\tilde A_{\imath}\,\mathrm{d}R_{\imath},
 $$
 
-with $ϙ$ the coupling in the operator's sign — the kinetic momentum is $\vec\pi+ϙ\vec A$ — the opposite letter to *Relativistic Mechanics from the Dirac Wave*'s $\vec p-ϙ\vec A$. The rotor's term is untouched, because the rotor's bracket is a real vector part and the connection is central; the potential $U$ is untouched, because the mass function knows nothing of the connection. **One shift, one place, and the rest of the display stands.**
+with $q$ the coupling in the operator's sign — the kinetic momentum is $\vec\pi+q\vec A$ — the opposite letter to *Relativistic Mechanics from the Dirac Wave*'s $\vec p-q\vec A$. The rotor's term is untouched, because the rotor's bracket is a real vector part and the connection is central; the potential $U$ is untouched, because the mass function knows nothing of the connection. **One shift, one place, and the rest of the display stands.**
 
 ### What the Shift Leaves Alone
 
@@ -168,20 +170,20 @@ with $ϙ$ the coupling in the operator's sign — the kinetic momentum is $\vec\
 The one-form's exterior derivative is the two-form, and the shift changes it:
 
 $$
-\Omega=\mathrm{d}A\ \longmapsto\ \mathrm{d}A-2\pi\,ϙ\,\mathrm{d}\tilde A_\Phi=\Omega-2\pi\,ϙ\,\tilde F ,
+\Omega=\mathrm{d}A\ \longmapsto\ \mathrm{d}A-2\pi\,q\,\mathrm{d}\tilde A_\Phi=\Omega-2\pi\,q\,\tilde F ,
 $$
 
 with $\tilde F$ the field strength of *Maxwell's Equations in the Biquaternionic Formulation*. **The coupling therefore enters the equations as a curvature and not as a potential**: the flow equation $\Omega_{yx}\dot q_{x}=\partial_yU$ becomes
 
 $$
-\Omega_{yx}\dot q_{x}-2\pi\,ϙ\,\tilde F_{yx}\dot q_{x}=\partial_{y}U ,
+\Omega_{yx}\dot q_{x}-2\pi\,q\,\tilde F_{yx}\dot q_{x}=\partial_{y}U ,
 $$
 
 and the added term is the contraction of the flow with the field strength.
 
-Two readings of one object follow, and the second is the section's one new statement. On the equation side the same contraction is the Lorentz force of §*The Coupled Limit* of *The Dirac Equation in the Non-Quantum Limit*, $ϙ(\vec E+\vec v\times\vec B)$, obtained there from the gradient of the mechanical shell. On the variational side it is the curvature of the one-form, contracted with the flow — the same object, obtained from the action. **The two routes agree, and the agreement is that a gauge potential can only act through its curvature once the flow is written.** The potential's value is a reparameterisation of the angle and its gradient is the force; that sentence is the whole of the coupling, and the action states it as one shift and one exact two-form.
+Two readings of one object follow, and the second is the section's one new statement. On the equation side the same contraction is the Lorentz force of §*The Coupled Limit* of *The Dirac Equation in the Non-Quantum Limit*, $q(\vec E+\vec v\times\vec B)$, obtained there from the gradient of the mechanical shell. On the variational side it is the curvature of the one-form, contracted with the flow — the same object, obtained from the action. **The two routes agree, and the agreement is that a gauge potential can only act through its curvature once the flow is written.** The potential's value is a reparameterisation of the angle and its gradient is the force; that sentence is the whole of the coupling, and the action states it as one shift and one exact two-form.
 
-**The energy moves, and it moves canonically.** The temporal slot of the potential is imaginary, $A_t=i\,a_t$, and the temporal velocity is imaginary too, $R_t=i r'_t$, so their product is real and the shift of the one-form contributes a real term to the Legendre energy: $E=U$ becomes $E=U+\varrho^{2}\cosh\theta_{\mathrm{rap}}\,ϙa_t$ — the canonical energy, written $ϙ\xi_{\mathrm{pot}}$ in the letters of *Relativistic Mechanics from the Dirac Wave*, in which the potential's temporal slot stands beside the mass. The energy the flow conserves is the mechanical one, $\Pi_t=\partial_{t'}S+ϙ\xi_{\mathrm{pot}}$, and the difference is the same $ϙa_t$ that separates the two momenta. The charge has no mass, the energy has the mass and the potential's share, and the share is canonical.
+**The energy moves, and it moves canonically.** The temporal slot of the potential is imaginary, $A_t=i\,a_t$, and the temporal velocity is imaginary too, $R_t=i r'_t$, so their product is real and the shift of the one-form contributes a real term to the Legendre energy: $E=U$ becomes $E=U+\varrho^{2}\cosh\theta_{\mathrm{rap}}\,qa_t$ — the canonical energy, written $q\xi_{\mathrm{pot}}$ in the letters of *Relativistic Mechanics from the Dirac Wave*, in which the potential's temporal slot stands beside the mass. The energy the flow conserves is the mechanical one, $\Pi_t=\partial_{t'}S+q\xi_{\mathrm{pot}}$, and the difference is the same $qa_t$ that separates the two momenta. The charge has no mass, the energy has the mass and the potential's share, and the share is canonical.
 
 ### What the Coupling Still Cannot Do
 

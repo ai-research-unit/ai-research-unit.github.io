@@ -135,7 +135,7 @@ The third test is symmetry and anomaly content of the effective theory. Integrat
 
 ### Worked Checks and Exercises
 
-1. **Counting check.** The threshold list is: heavy quarks and tau/muon at their masses, the QCD scale where quarks and gluons are replaced by hadrons, and the electron mass where $e^\pm$ are replaced by Euler–Heisenberg operators. The photon remains at all scales. Reproduce the count from the terms displayed in the article and explain why the derived scale $\Lambda_{\mathrm{QCD}}$, the group constant $N_c=3$, and the normalisation constants are not parameters.
+1. **Counting check.** The threshold list is: heavy quarks and tau/muon at their masses, the QCD scale where quarks and gluons are replaced by hadrons, and the electron mass where $e_{\pm}$ are replaced by Euler–Heisenberg operators. The photon remains at all scales. Reproduce the count from the terms displayed in the article and explain why the derived scale $\Lambda_{\mathrm{QCD}}$, the group constant $N_c=3$, and the normalisation constants are not parameters.
 2. **Limit check.** Set $g_s=0$: the QCD-scale matching disappears, leaving the electromagnetic thresholds and Euler–Heisenberg theory. Set $e=0$: the electron and all electromagnetic thresholds disappear, leaving the colour decoupling and chiral matching. Identify which terms disappear and which discrete labels remain, then compare with the corresponding QCD, QED, or free-layer article.
 3. **Boundary and review check.** Verify that no retained equation contains a scalar, weak boson, neutrino, Yukawa, or flavour-mixing entry. If a sentence mentions such an object, it must be stating only what is deleted or comparing with the Standard Model parent.
 

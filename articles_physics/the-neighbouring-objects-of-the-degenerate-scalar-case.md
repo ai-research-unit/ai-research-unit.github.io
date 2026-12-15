@@ -113,7 +113,7 @@ separation is the phase: the case is above $M_{\mathrm{VR}}$ with $\Xi=0$, and t
 nonzero expectation value.
 
 **What the case contributes to the neighbour.** The matching of the trace mass: $\mu_{\Xi}$ at tree level and
-$\mu_{\Xi}+4\mu_{s}^{\mathrm{eff}}$ at one loop, because the loop writes the row back. So the case is the phase
+$\mu_{\Xi}+4\mu_{\mathrm{eff},s}$ at one loop, because the loop writes the row back. So the case is the phase
 in which the deleted coefficient is a point, and the neighbour is the phase in which the trace's story is the
 parent's.
 

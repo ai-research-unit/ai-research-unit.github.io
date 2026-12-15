@@ -18,7 +18,7 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 | where | $1/\alpha_4$ | floor $e^{-1/\alpha_4}$ | weight $e^{-2\pi/\alpha_4}$ |
 |---|---|---|---|
 | $M_X=7.516\times10^{-15}$ | $17.2$ | $2\times10^{-8}$ | $9.0\times10^{-48}$ |
-| $M_P=0.3987$ | $74.2$ | $\approx10^{-32}$ | $7.4\times10^{-203}$ |
+| $m_P=1$ | $75.9$ | $\approx10^{-33}$ | $1.0\times10^{-207}$ |
 | the endpoint $1/\alpha_4\to0$ | $0$ | undefined | $1$ |
 
 The floor and the weight move together as the coupling falls, and both disappear as instruments at the endpoint, one by becoming undefined and one by becoming trivial.
@@ -41,7 +41,7 @@ The optimal order is about $1/\alpha_4$. For the phase at $M_X$ that is $17$; fo
 
 ### 3. The phase's floor is four orders better than QCD's
 
-The smallest term is $e^{-1/\alpha_4}$: $2\times10^{-8}$ at $M_X$, about $10^{-32}$ at $M_P$, against QCD's $2.1\times10^{-4}$. Asymptotic freedom improves the accuracy of the expansion, not only the size of the coupling.
+The smallest term is $e^{-1/\alpha_4}$: $2\times10^{-8}$ at $M_X$, about $10^{-33}$ at $m_P$, against QCD's $2.1\times10^{-4}$. Asymptotic freedom improves the accuracy of the expansion, not only the size of the coupling.
 
 ### 4. The weight is the square of the floor, up to $\pi$
 
@@ -70,9 +70,9 @@ The weight is the floor with the exponent multiplied by $\pi$: $e^{-2\pi/\alpha_
 | $M_{\mathrm{VR}}$ | $17.3$ | $6\times10^{-48}$ |
 | $M_X$ | $17.2$ | $9.0\times10^{-48}$ |
 | $3.268\times10^{-10}$ | $36.4$ | $\approx10^{-99}$ |
-| $M_P$ | $74.2$ | $8\times10^{-203}$ |
+| $m_P$ | $75.9$ | $1.0\times10^{-207}$ |
 
-A hundred and fifty-five orders across a window in which the coupling moves by a factor of four. "The phase's instantons are negligible" is scale-free only because the weight is negligible everywhere in the window.
+A hundred and sixty orders across a window in which the coupling moves by a factor of four. "The phase's instantons are negligible" is scale-free only because the weight is negligible everywhere in the window.
 
 ### 10. The two instruments cannot see each other
 
@@ -80,7 +80,7 @@ Expanded in powers of $\alpha_4$, $e^{-2\pi/\alpha_4}$ has every coefficient zer
 
 ### 11. The phase sits at the far end of both instruments
 
-$1/\alpha_4$ runs from $17.2$ to $74.2$, so the remainder is $1.85\%$ or smaller and the weight is $10^{-47}$ or smaller everywhere the phase exists. That is why a corpus article can compute a tree-level primordial quantity and quote no correction: both corrections are known to be small, one as a remainder and one as a bound. The corner's edge, where neither works, is $1/\alpha_4\sim1$ — a coupling of order one, which the phase never reaches.
+$1/\alpha_4$ runs from $17.2$ to $75.9$, so the remainder is $1.85\%$ or smaller and the weight is $10^{-47}$ or smaller everywhere the phase exists. That is why a corpus article can compute a tree-level primordial quantity and quote no correction: both corrections are known to be small, one as a remainder and one as a bound. The corner's edge, where neither works, is $1/\alpha_4\sim1$ — a coupling of order one, which the phase never reaches.
 
 ## What Is Not Claimed
 

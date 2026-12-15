@@ -1,5 +1,6 @@
 # __The Threshold Scales of QCD+QED: The Electron Threshold and the QCD Scale__
 
+
 ----> <a href="../articles_physics_simplified/the-threshold-scales-of-qcd-plus-qed-the-electron-threshold-and-the-qcd-scale_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 

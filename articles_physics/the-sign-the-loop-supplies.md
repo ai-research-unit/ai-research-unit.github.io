@@ -13,14 +13,14 @@ $\mu_{s}=0$?
 **The answer.**
 
 $$
-\boxed{\;\text{both thresholds merge at }\mu_{\Xi},\ \text{so the parent's two-step order is lost; the loop then regenerates }\mu_{s}^{\lambda}\propto\lambda_{1}+10\lambda_{3}+12\lambda_{4},\ \text{and its sign re-separates them.}\;}
+\boxed{\;\text{both thresholds merge at }\mu_{\Xi},\ \text{so the parent's two-step order is lost; the loop then regenerates }\mu_{s,\lambda}\propto\lambda_{1}+10\lambda_{3}+12\lambda_{4},\ \text{and its sign re-separates them.}\;}
 $$
 
 **The claim.** At $\mu_{s}=0$ both thresholds are $\mu_{\Xi}$: one step, and no order to fix. The corner's
 parameter is defined everywhere and its structure has collapsed. The loop then regenerates
-$\mu_{s}^{\lambda}=\frac{\mu_{\Xi}}{16\pi^{2}}(\ln\frac{\mu_{\Xi}}{\mu^{2}}-1)(\lambda_{1}+10\lambda_{3}+12\lambda_{4})$,
+$\mu_{s,\lambda}=\frac{\mu_{\Xi}}{16\pi^{2}}(\ln\frac{\mu_{\Xi}}{\mu^{2}}-1)(\lambda_{1}+10\lambda_{3}+12\lambda_{4})$,
 which supplies a sign determined by the quartics' combination, and with it re-separates the merged threshold by
-$4\mu_{s}^{\lambda}$. So the question "which of the trace and the fifteen decouples first?", which the parent
+$4\mu_{s,\lambda}$. So the question "which of the trace and the fifteen decouples first?", which the parent
 could not answer because nobody measured $\mu_{s}$'s sign, is answered here by the quartics.
 
 **The scope.** Above $M_{\mathrm{VR}}$, at $\mu_{s}=0$ and $\mu_{\Xi}>0$. The case is a value and not a limit, so
@@ -92,7 +92,7 @@ sixteenth leaves first, because they leave together.
 | --- | --- | --- | --- |
 | the parent at tree | $\mu_{\Xi}$ and $\mu_{\Xi}+4\mu_{s}$ | yes | $\operatorname{sign}\mu_{s}$ |
 | this case at tree | $\mu_{\Xi}$ only | no | none |
-| this case at one loop | $\mu_{\Xi}$ and $\mu_{\Xi}+4\mu_{s}^{\lambda}$ | yes, narrow | $\operatorname{sign}(\lambda_{1}+10\lambda_{3}+12\lambda_{4})$ |
+| this case at one loop | $\mu_{\Xi}$ and $\mu_{\Xi}+4\mu_{s,\lambda}$ | yes, narrow | $\operatorname{sign}(\lambda_{1}+10\lambda_{3}+12\lambda_{4})$ |
 
 **The third row is the article.** The loop does not leave the corner collapsed. It writes back a trace mass, and
 with it a second threshold and a new order.
@@ -104,7 +104,7 @@ $B_{\lambda}=\frac{\mu_{\Xi}}{4\pi^{2}}(\ln\frac{\mu_{\Xi}}{\mu^{2}}-1)(\lambda_
 and dividing by four gives the trace mass the loop writes,
 
 $$
-\mu_{s}^{\lambda}=\frac{\mu_{\Xi}}{16\pi^{2}}\Bigl(\ln\frac{\mu_{\Xi}}{\mu^{2}}-1\Bigr)
+\mu_{s,\lambda}=\frac{\mu_{\Xi}}{16\pi^{2}}\Bigl(\ln\frac{\mu_{\Xi}}{\mu^{2}}-1\Bigr)
 \bigl(\lambda_{1}+10\lambda_{3}+12\lambda_{4}\bigr).
 $$
 
@@ -113,9 +113,9 @@ logarithm. The logarithm's sign depends on the subtraction point through $\ln(\m
 combination's sign depends on the quartics. Both are numbers the case can in principle have, and neither is
 evaluated in the corpus.
 
-**What the sign does to the spectrum.** A nonzero $\mu_{s}^{\lambda}$ puts the trace at
-$\mu_{\Xi}+4\mu_{s}^{\lambda}$, above or below the fifteen depending on the sign. So the merged threshold is
-re-separated by $4\mu_{s}^{\lambda}$, and the two-step structure returns with an order the loop chooses.
+**What the sign does to the spectrum.** A nonzero $\mu_{s,\lambda}$ puts the trace at
+$\mu_{\Xi}+4\mu_{s,\lambda}$, above or below the fifteen depending on the sign. So the merged threshold is
+re-separated by $4\mu_{s,\lambda}$, and the two-step structure returns with an order the loop chooses.
 
 **What the loop does not do.** It does not restore the parent's order. The parent's order was set by the tree
 parameter $\mu_{s}$, which nobody measured. The case's order is set by the quartics, which are different numbers
@@ -161,7 +161,7 @@ the case's order is not the parent's order recovered.
 | $E/\mu_{\Xi}$ | the decoupling parameter |
 | $\mu_{\Xi}$ | the surviving scalar mass, the common threshold at tree |
 | $\mu_{s}$ | the deleted trace mass, zero here |
-| $\mu_{s}^{\lambda}$ | the regenerated trace mass, $\frac{\mu_{\Xi}}{16\pi^{2}}(\ln\frac{\mu_{\Xi}}{\mu^{2}}-1)(\lambda_{1}+10\lambda_{3}+12\lambda_{4})$ |
+| $\mu_{s,\lambda}$ | the regenerated trace mass, $\frac{\mu_{\Xi}}{16\pi^{2}}(\ln\frac{\mu_{\Xi}}{\mu^{2}}-1)(\lambda_{1}+10\lambda_{3}+12\lambda_{4})$ |
 | $\lambda_{1}+10\lambda_{3}+12\lambda_{4}$ | the quartic combination whose sign sets the new order |
 | $\mu$ | the subtraction point |
 

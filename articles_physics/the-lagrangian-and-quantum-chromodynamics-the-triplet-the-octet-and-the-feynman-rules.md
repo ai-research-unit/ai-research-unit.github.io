@@ -53,9 +53,9 @@ Four measurements, one conclusion. Each of the four sees $N_c$ in a different wa
 
 | Measurement | Dependence on $N_c$ | What is seen |
 |---|---|---|
-| $R=\sigma(e^+e^-\to\text{hadrons})/\sigma(e^+e^-\to\mu^+\mu_{-})$ | $N_c\sum_fQ_f^2$ | $11/3$ above the bottom threshold, against $3.9$ measured |
+| $R=\sigma(e_{+}e_{-}\to\text{hadrons})/\sigma(e_{+}e_{-}\to\mu_{+}\mu_{-})$ | $N_c\sum_fQ_f^2$ | $11/3$ above the bottom threshold, against $3.9$ measured |
 | $\Gamma(\pi_\to\gamma\gamma)$ | $N_c^2$ | $2.451\times10^{-28}$, against $2.451\times10^{-28}$ predicted for $N_c=3$ |
-| $\Gamma(Z\to\text{hadrons})/\Gamma(Z\to\ell^+\ell^-)$ | $N_c$ | $20.77$, the factor three times the coupling ratio |
+| $\Gamma(Z\to\text{hadrons})/\Gamma(Z\to\ell_{+}\ell_{-})$ | $N_c$ | $20.77$, the factor three times the coupling ratio |
 | Existence of $\mathcal{B}^{++}$ and $\Omega_{-}$ | rank of the antisymmetric invariant | three quarks in a totally antisymmetric triplet state |
 
 The $R$ ratio, written out. The cross section into hadrons is the cross section into quarks, and each quark flavour contributes its charge squared times the number of triplet states,
@@ -473,7 +473,7 @@ The framework supplies the sign rule and the projectors and nothing else. The gr
 | $\theta_{\mathrm{QCD}}$ | Coefficient of the $G\widetilde G$ term |
 | $N_c$ | The count of spatial lines, $3$, measured |
 | $N_f$ | Number of quark flavours active at a given scale |
-| $R$ | $\sigma(e^+e^-\to\text{hadrons})/\sigma(e^+e^-\to\mu^+\mu_{-})$ |
+| $R$ | $\sigma(e_{+}e_{-}\to\text{hadrons})/\sigma(e_{+}e_{-}\to\mu_{+}\mu_{-})$ |
 | $\Pi_{\imath\jmath}(k)$ | $k_{\imath} k_{\jmath}-k^2\delta_{\imath\jmath}$, the tree inverse propagator |
 | $p_1,p_2,p_3$ | Incoming momenta of the three gluon legs, $p_1+p_2+p_3=0$ |
 | $\sum_{\imath}\varepsilon_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}\partial_{\imath}$ | the frame basis operator, written low; the quark propagator is $i(m_f-i\sum_{\imath}\varepsilon_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}k_{\imath})/(k^2-m_f^2+i\epsilon)$ |

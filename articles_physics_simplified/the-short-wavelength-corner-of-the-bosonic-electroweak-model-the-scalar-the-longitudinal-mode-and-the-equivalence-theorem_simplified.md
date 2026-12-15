@@ -1,5 +1,6 @@
 # __The Short-Wavelength Corner of the Bosonic Electroweak Model: The Scalar, the Longitudinal Mode and the Equivalence Theorem__ (simplified)
 
+
 ----> <a href="../articles_physics/the-short-wavelength-corner-of-the-bosonic-electroweak-model-the-scalar-the-longitudinal-mode-and-the-equivalence-theorem.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
@@ -17,7 +18,7 @@
 
 The equivalence theorem is leading order in $M_W/E$; subleading terms are power-suppressed. Perturbative unitarity fails above the strong-coupling scale set by $\lambda$ and $M_W$.
 
-At short wavelengths $E\gg M_W$ the longitudinal polarisation satisfies $\epsilon_{L,\mu}(p)=p_{\mu}/M_W+O(M_W/E)$, and the equivalence theorem gives $\mathcal M(W_L^\pm,Z_L,h)=\mathcal M(\pi^\pm,\pi^0,h)[1+O(M_W/E)]$, replacing external and internal longitudinal vectors by the three eaten Goldstone fields. The scalar potential is $\frac{\lambda}{4}(h^2+2vh+\pi_{a}\pi_{a})^2$ in the linear doublet parametrization; the Goldstone and gauge amplitudes grow as $E^2/v^2$ at high energy, and the Higgs exchange plus gauge quartic terms cancel the leading growth when $m_h$ is below the unitarity bound. The transverse polarisations of $W^\pm,Z$ and the massless photon remain weakly coupled, with the $AWW$ and $AAWW$ minimal-coupling vertices. The high-energy state count is twelve in both phases: four real scalars (Higgs plus three Goldstones) plus eight transverse gauge modes in the symmetric phase, or three massive vectors with three polarisations, the photon with two and the Higgs with one in the broken phase. There are no quark, lepton, Yukawa, CKM, PMNS or colour amplitudes, no gluon longitudinal state and no fermion-loop contribution to unitarity; the cancellation is purely bosonic.
+At short wavelengths $E\gg M_W$ the longitudinal polarisation satisfies $\epsilon_{L,\mu}(p)=p_{\mu}/M_W+O(M_W/E)$, and the equivalence theorem gives $\mathcal M(W_{L,\pm},Z_L,h)=\mathcal M(\pi_{\pm},\pi_{0},h)[1+O(M_W/E)]$, replacing external and internal longitudinal vectors by the three eaten Goldstone fields. The scalar potential is $\frac{\lambda}{4}(h^2+2vh+\pi_{a}\pi_{a})^2$ in the linear doublet parametrization; the Goldstone and gauge amplitudes grow as $E^2/v^2$ at high energy, and the Higgs exchange plus gauge quartic terms cancel the leading growth when $m_h$ is below the unitarity bound. The transverse polarisations of $W_{\pm},Z$ and the massless photon remain weakly coupled, with the $AWW$ and $AAWW$ minimal-coupling vertices. The high-energy state count is twelve in both phases: four real scalars (Higgs plus three Goldstones) plus eight transverse gauge modes in the symmetric phase, or three massive vectors with three polarisations, the photon with two and the Higgs with one in the broken phase. There are no quark, lepton, Yukawa, CKM, PMNS or colour amplitudes, no gluon longitudinal state and no fermion-loop contribution to unitarity; the cancellation is purely bosonic.
 
 ## Five-Sentence Summary
 

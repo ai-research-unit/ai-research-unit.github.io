@@ -366,7 +366,7 @@ and the unit does not pass to the left of $\tilde Q_2$. Moving it there takes a 
 
 ### The Rest of the Statement
 
-**The arrays, the slots and the adjoint are computed elsewhere.** The congruence $N\,L(a^{\natural})\,N=R(a)$ on the basis operator algebra, the entry-by-entry identity $N\,L^{\mathrm{axf}}(\tilde\nabla)\,N=R^{\mathrm{axf}}(\tilde\nabla^{\natural})$, the comparison with the dagger, and the residuals of each line are in *Left and Right Actions of Operators*, §*The Transposition Through the Conjugation*, and in *Operator and Calculus Conventions*, §*The Two Sides and the Renaming Theorem*. This article needs one line of that section, the boxed identity, and uses it once.
+**The arrays, the slots and the adjoint are computed elsewhere.** The congruence $N\,L(a^{\natural})\,N=R(a)$ on the basis operator algebra, the entry-by-entry identity $N\,L_{\mathrm{axf}}(\tilde\nabla)\,N=R_{\mathrm{axf}}(\tilde\nabla^{\natural})$, the comparison with the dagger, and the residuals of each line are in *Left and Right Actions of Operators*, §*The Transposition Through the Conjugation*, and in *Operator and Calculus Conventions*, §*The Two Sides and the Renaming Theorem*. This article needs one line of that section, the boxed identity, and uses it once.
 
 ## The Rewrite, Step by Step
 

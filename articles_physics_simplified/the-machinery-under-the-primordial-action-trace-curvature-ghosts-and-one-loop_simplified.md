@@ -66,7 +66,7 @@ The connection and ghost determinants drop out, and the reason is one commutator
 The fermion determinant does not drop out: with the Yukawa $\mathcal{L}_{\mathrm{Yuk}}=y\,\bar\xi_\alpha\Xi_{\alpha\beta}\xi_\beta$ — one complex number, whose phase no vertex can see — and the identity background, every fermion acquires the one mass $m=y\rho/2$, shared by the four Dirac fields, so no fermion condenses but every fermion is massive once $\Xi_0\ne0$, and the same coupling that gives the leptoquarks their masses in the broken phase gives the four theirs in the symmetric one.
 
 $$
-V_1^f=-\frac{4}{64\pi^2}\,4m^4\ln\frac{m^2}{\mu^2}=-\frac{\rho^4}{64\pi^2}\,y^4\ln\frac{\rho^2}{\mu^2},
+V_{1,f}=-\frac{4}{64\pi^2}\,4m^4\ln\frac{m^2}{\mu^2}=-\frac{\rho^4}{64\pi^2}\,y^4\ln\frac{\rho^2}{\mu^2},
 $$
 
 the $4$ inside from the Dirac trace and the $4$ outside from the four fields, and the $16$ in $m^4=y^4\rho^4/16$ cancelling the $4\times4$.

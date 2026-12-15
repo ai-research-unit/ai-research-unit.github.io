@@ -1,5 +1,6 @@
 # __No Confinement Above $M_{\mathrm{VR}}$: Nine E-Folds of Perturbative Coupling__
 
+
 ----> <a href="../articles_physics_simplified/no-confinement-above-m-c_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.

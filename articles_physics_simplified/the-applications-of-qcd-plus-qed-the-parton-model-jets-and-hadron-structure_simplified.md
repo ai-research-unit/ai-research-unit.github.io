@@ -26,15 +26,15 @@ $$
 with $N_{\mathrm{valence}}=3$ for a nucleon. They evolve with $Q^2$ through DGLAP splitting functions built from the quark–gluon and quark–photon vertices; colour evolution dominates, electromagnetic splitting is an $\alpha_u$ correction. The gluon carries about half the proton momentum at $Q^2\sim$ order $10^{-39}$, though it is probed indirectly.
 
 ### 3. Jets and the $R$-ratio
-Quarks and gluons fragment into collimated colour-singlet hadrons (jets). In $e^+e^-\to\gamma^*\to q\bar q$,
+Quarks and gluons fragment into collimated colour-singlet hadrons (jets). In $e_{+}e_{-}\to\gamma^*\to q\bar q$,
 $$
-R=\frac{\sigma(e^+e^-\to\mathrm{hadrons})}{\sigma(e^+e^-\to\mu^+\mu^-)}
+R=\frac{\sigma(e_{+}e_{-}\to\mathrm{hadrons})}{\sigma(e_{+}e_{-}\to\mu_{+}\mu_{-})}
 =N_c\sum_f Q_f^2.
 $$
 With five flavours $u,d,s,c,b$: $R=3(3\cdot4/9+2\cdot1/9)=14/3$. With all six: $R=11/3$. The factor $N_c=3$ is a direct colour measurement.
 
 ### 4. Multi-jet events
-Three-jet events $e^+e^-\to q\bar qg$ measure the quark–gluon vertex (amplitude $\propto g_s e^2$). Four-jet events $q\bar qgg$ and $q\bar q q'\bar q'$ test the three-gluon and four-gluon vertices. Photon radiation $e^+e^-\to q\bar q\gamma$ is the QED analogue.
+Three-jet events $e_{+}e_{-}\to q\bar qg$ measure the quark–gluon vertex (amplitude $\propto g_s e^2$). Four-jet events $q\bar qgg$ and $q\bar q q'\bar q'$ test the three-gluon and four-gluon vertices. Photon radiation $e_{+}e_{-}\to q\bar q\gamma$ is the QED analogue.
 
 ### 5. Hadron structure
 Observed hadrons are colour singlets. The proton is $uud$ with charge

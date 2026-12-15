@@ -181,9 +181,9 @@ The field operator's modes are the free solutions. The positive-frequency modes 
 and the negative-frequency modes multiply the creation operators. The split is the vacuum's:
 
 $$
-h_{\mathrm{fop}}(x)=h_{\mathrm{fop}}^{(+)}(x)+h_{\mathrm{fop}}^{(-)}(x),
+h_{\mathrm{fop}}(x)=h_{\mathrm{fop},(+)}(x)+h_{\mathrm{fop},(-)}(x),
 \qquad
-h_{\mathrm{fop}}^{(+)}|0\rangle=0 .
+h_{\mathrm{fop},(+)}|0\rangle=0 .
 $$
 
 The split is the representation's, not the equation's. The equation has both frequencies; the vacuum chooses which is

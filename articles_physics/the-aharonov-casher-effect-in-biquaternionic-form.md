@@ -1,5 +1,7 @@
 # __The Aharonov–Casher Effect in Biquaternionic Form__
 
+**Charge convention.** Charges are dimensionless Original Planck charges with $\epsilon_0=1$; the elementary charge magnitude is $e^{2}=\alpha_u=1/861.023$, the Coulomb potential is $e/r$, the force is $e_1e_2/r^2$, and the electron carries $-e$. The charge/coupling letter $q$ is signed as stated on the page: $q=Qe$ where the page uses the electric-charge sign, and $q=-Qe$ where it uses the opposite coupling sign.
+
 ----> <a href="../articles_physics_simplified/the-aharonov-casher-effect-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
@@ -20,7 +22,7 @@ This article treats the AC effect in the biquaternion algebra $\mathbb{B} = \mat
 1. **The AC phase is a holonomy of the spinor.** It is the integral of a spin-space connection whose values are Hermitian elements of $\mathbb{B}_{\Psi}$ built from the electric field and the spin operator. It is therefore the same kind of object as the Berry and Aharonov–Anandan phases of non-relativistic spin.
 2. **The coupling is a rest-frame magnetic field.** A magnetic dipole moving through an electric field sees, in its rest frame, the effective magnetic field $\vec B_2 = \vec B - \vec v\times\vec E$; the AC phase is the first-order term in $v$ of the Zeeman coupling to that field. The derivation uses only the first-order rest-frame transformation, which is the non-relativistic approximation; the exact treatment belongs to the relativistic series.
 3. **For a spin-1/2 the connection is an $SU(2)$ connection.** With $\vec\mu = \gamma\vec S$ and $\tilde S_{\Psi,k} =\frac{1}{4\pi}i\vec e_{\imath}$, the connection is proportional to the spin operator, and its holonomy is a rotor in $\mathbb{B}_{H}$ together with a central phase — the same two faces as the geometric phase of non-relativistic spin.
-4. **The AC effect and the AB effect are electric–magnetic duals.** The AB phase is $2\pi ϙ\oint\vec A\cdot d\vec r$ for a charge; the AC phase is $2\pi\oint(\vec E\times\vec\mu)\cdot d\vec r$ for a dipole. The electric dipole analogue is the He–McKellar–Wilkens phase.
+4. **The AC effect and the AB effect are electric–magnetic duals.** The AB phase is $2\pi q\oint\vec A\cdot d\vec r$ for a charge; the AC phase is $2\pi\oint(\vec E\times\vec\mu)\cdot d\vec r$ for a dipole. The electric dipole analogue is the He–McKellar–Wilkens phase.
 5. **The phase is measurable and has been measured.** Neutron interferometry, atom interferometry and electron interferometry all exhibit the AC phase; orders of magnitude are given below.
 
 The notation is that of the read-list articles: $\tilde{S}_{\Psi,k} =\frac{1}{4\pi}i\vec e_{\imath}$, the two value projectors $\tfrac12(e_t\pm i\vec u)$, $\tilde{Ϛ}_{\Psi} = \tfrac12(e_t+i\vec s_{\Psi})$, with $\mathbf e=(\vec e_x,\vec e_y,\vec e_z)$ the vector of quaternion units, and the reduction formula $2\,\mathrm{Sc}(\tilde Q_1\tilde Q_2)$.
@@ -47,7 +49,7 @@ $$
 = \left(\vec E\times\vec\mu\right)\cdot\vec v,
 $$
 
-using the cyclic invariance of the scalar triple product. A term linear in the velocity enters the action as a coupling of the same kind as the minimal coupling $ϙ\vec A\cdot\vec v$ of a charge, and it is the action that fixes the phase. Writing the coupling with the sign convention that makes the magnetic-dipole phase the electric–magnetic analogue of the Aharonov–Bohm phase,
+using the cyclic invariance of the scalar triple product. A term linear in the velocity enters the action as a coupling of the same kind as the minimal coupling $q\vec A\cdot\vec v$ of a charge, and it is the action that fixes the phase. Writing the coupling with the sign convention that makes the magnetic-dipole phase the electric–magnetic analogue of the Aharonov–Bohm phase,
 
 $$
 L_{AC} = \vec\mu\cdot\left(\vec v\times\vec E\right)
@@ -61,7 +63,7 @@ $$
 =2\pi\int_{\mathcal{C}}\left(\vec E\times\vec\mu\right)\cdot d\vec r,
 $$
 
-using $\vec v\,dr'_t = d\vec r$. For a closed path $\mathcal{C}$ this is the AC phase quoted above — the standard result of Aharonov and Casher, with the same sign convention that gives the Aharonov–Bohm phase $+2\pi ϙ\oint\vec A\cdot d\vec r$. It is independent of the duration of the journey and of the speed profile, which is what makes it geometric; reversing the direction of travel reverses the sign of $\theta_{\mathrm{pha},AC}$, as a geometric phase must.
+using $\vec v\,dr'_t = d\vec r$. For a closed path $\mathcal{C}$ this is the AC phase quoted above — the standard result of Aharonov and Casher, with the same sign convention that gives the Aharonov–Bohm phase $+2\pi q\oint\vec A\cdot d\vec r$. It is independent of the duration of the journey and of the speed profile, which is what makes it geometric; reversing the direction of travel reverses the sign of $\theta_{\mathrm{pha},AC}$, as a geometric phase must.
 
 ### The Phase as a Holonomy
 
@@ -150,20 +152,20 @@ In a crystal or atomic system with spin-orbit coupling, the electric field seen 
 
 ### The Two Connections
 
-The AB and AC phases have the same mathematical shape. In the AB effect a charge $ϙ$ moving in a vector potential $\vec A$ acquires
+The AB and AC phases have the same mathematical shape. In the AB effect a charge $q$ moving in a vector potential $\vec A$ acquires
 
 $$
-\theta_{\mathrm{pha},AB} =2\pi ϙ\oint_{\mathcal{C}}\vec A\cdot d\vec r
-=2\pi ϙΞ_B,
+\theta_{\mathrm{pha},AB} =2\pi q\oint_{\mathcal{C}}\vec A\cdot d\vec r
+=2\pi qΞ_B,
 $$
 
-the enclosed magnetic flux; the connection is $2\pi ϙ\vec A\cdot d\vec r$, with values in the Lie algebra of $\mathrm{U}(1)$. In the AC effect a magnetic dipole $\vec\mu$ moving in an electric field acquires $\theta_{\mathrm{pha},AC}$ as above; the connection is $2\pi(\vec E\times\vec\mu)\cdot d\vec r$, with values in the spin algebra. The dictionary is
+the enclosed magnetic flux; the connection is $2\pi q\vec A\cdot d\vec r$, with values in the Lie algebra of $\mathrm{U}(1)$. In the AC effect a magnetic dipole $\vec\mu$ moving in an electric field acquires $\theta_{\mathrm{pha},AC}$ as above; the connection is $2\pi(\vec E\times\vec\mu)\cdot d\vec r$, with values in the spin algebra. The dictionary is
 
 | | Aharonov–Bohm | Aharonov–Casher |
 |---|---|---|
 | Source | magnetic flux $Ξ_B$ | electric field $\vec E$ |
-| Coupling | electric charge $ϙ$ | magnetic dipole $\vec\mu$ |
-| Connection | $2\pi ϙ\vec A\cdot d\vec r$ | $2\pi(\vec E\times\vec\mu)\cdot d\vec r$ |
+| Coupling | electric charge $q$ | magnetic dipole $\vec\mu$ |
+| Connection | $2\pi q\vec A\cdot d\vec r$ | $2\pi(\vec E\times\vec\mu)\cdot d\vec r$ |
 | Structure group | $\mathrm{U}(1)$ | $SU(2)$ for spin-1/2 |
 | Observability | interference of charged beams | interference of neutral dipoles |
 
@@ -183,7 +185,7 @@ The three effects — AB, AC and HMW — form the electric–magnetic dual trian
 
 ## The Lagrangian Route
 
-The AC phase can also be obtained from the coupling Lagrangian of a moving dipole, which is the form in which it appears in the path integral. For a point charge in a vector potential the minimal coupling is $L_{AB} = ϙ\,\vec A\cdot\vec v$, whose integral over a closed path is the AB phase $2\pi ϙ\oint\vec A\cdot d\vec r$. The magnetic dipole has the analogous coupling
+The AC phase can also be obtained from the coupling Lagrangian of a moving dipole, which is the form in which it appears in the path integral. For a point charge in a vector potential the minimal coupling is $L_{AB} = q\,\vec A\cdot\vec v$, whose integral over a closed path is the AB phase $2\pi q\oint\vec A\cdot d\vec r$. The magnetic dipole has the analogous coupling
 
 $$
 L_{AC} = \vec\mu\cdot\left(\vec v\times\vec E\right)
@@ -325,7 +327,7 @@ The AC effect is the electric dual of the Aharonov–Bohm effect and the magneti
 | $\vec B_2 = \vec B - \vec v\times\vec E$ | Rest-frame magnetic field (first order in $v$) |
 | $\theta_{\mathrm{pha},AC} =2\pi\oint(\vec E\times\vec\mu)\cdot d\vec r$ | Aharonov–Casher phase |
 | $\mathcal{A}_{AC} =2\pi(\vec E\times\vec\mu)\cdot d\vec r$ | AC connection one-form |
-| $\theta_{\mathrm{pha},AB} =2\pi ϙ\oint\vec A\cdot d\vec r$ | Aharonov–Bohm phase |
+| $\theta_{\mathrm{pha},AB} =2\pi q\oint\vec A\cdot d\vec r$ | Aharonov–Bohm phase |
 | $\theta_{\mathrm{pha},HMW} =2\pi\oint(\vec B\times\vec d)\cdot d\vec r$ | He–McKellar–Wilkens phase |
 | $\digamma_{\mathrm{chg}}$ | Linear charge density of the line-charge geometry |
 | $\Omega_{\mathrm{sgn}}$ | Oriented solid angle (adiabatic limit) |

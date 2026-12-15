@@ -1,5 +1,8 @@
 # __The Applications of the Yukawa-Free Standard Model: Diboson Scattering, Massless-Fermion Scattering and Electroweak Precision Without Mass Thresholds__
 
+**Coupling convention.** The corpus unrationalized charges satisfy $e^2=\alpha_u$ and $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$. The rationalized amplitude couplings used in the mass, decay, vertex and gauge-self-interaction displays are $\hat e=2\sqrt2\pi e$, $\hat g=2\sqrt2\pi g$, $\hat g_{\mathrm Y}=2\sqrt2\pi g_{\mathrm Y}$, with $\hat e=\hat g\sin\theta_W=\hat g_{\mathrm Y}\cos\theta_W$. At $M_Z$: $e=0.03527$, $g=0.07335$, $g_{\mathrm Y}=0.04022$ and $\hat e=0.31339$, $\hat g=0.65174$, $\hat g_{\mathrm Y}=0.35742$.
+
+
 ----> <a href="../articles_physics_simplified/the-applications-of-the-yukawa-free-standard-model-diboson-scattering-massless-fermion-scattering-and-electroweak-precision-without-mass-thresholds_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
@@ -13,20 +16,20 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 
 $$
 \boxed{\;
-\mathcal A(W^+W^-)\ \text{unitised by }h;\qquad
+\mathcal A(W_{+}W_{-})\ \text{unitised by }h;\qquad
 \mathcal A(f\bar f\to f'\bar f')\ \text{massless};\qquad
 \Delta\rho_{\mathrm{tree}}=0,\quad \Pi_{\gamma\gamma}(0),\Pi_{ZZ}(M_Z^2)\ \text{with }m_f=0.\;}
 $$
 
 ## Diboson and Fermion Scattering
 
-Longitudinal $W^\pm$ scattering violates tree-level unitarity if the Higgs is absent. Including the Higgs exchange with $m_h=\sqrt{2\lambda}v$ and the gauge–Higgs couplings cancels the bad high-energy growth exactly as in the Standard Model; the quartic scalar coupling is $\lambda=m_h^2/(2v^2)$. The $W,Z,h$ masses and gauge self-couplings are unchanged by $Y=0$.
+Longitudinal $W_{\pm}$ scattering violates tree-level unitarity if the Higgs is absent. Including the Higgs exchange with $m_h=\sqrt{2\lambda}v$ and the gauge–Higgs couplings cancels the bad high-energy growth exactly as in the Standard Model; the quartic scalar coupling is $\lambda=m_h^2/(2v^2)$. The $W,Z,h$ masses and gauge self-couplings are unchanged by $Y=0$.
 
-Fermion scattering proceeds through photon, $Z$, $W^\pm$ and gluon exchange. Because all fermions are massless, there are no Yukawa-channel diagrams, no $h\bar ff$ coupling and no $t$-channel Higgs exchange with a fermion line. Collinear and soft divergences are those of a massless gauge theory and are handled by the usual QED/QCD resummation. The flavour basis is arbitrary; no CKM factors appear in charged-current amplitudes.
+Fermion scattering proceeds through photon, $Z$, $W_{\pm}$ and gluon exchange. Because all fermions are massless, there are no Yukawa-channel diagrams, no $h\bar ff$ coupling and no $t$-channel Higgs exchange with a fermion line. Collinear and soft divergences are those of a massless gauge theory and are handled by the usual QED/QCD resummation. The flavour basis is arbitrary; no CKM factors appear in charged-current amplitudes.
 
 ## Precision Observables
 
-The tree-level vector propagators have poles at $M_W,M_Z$ and a massless photon pole. Oblique parameters receive fermion-loop contributions from massless fermions; the top–bottom doublet contributes with $m_t=0$ to the gauge-invariant $T$ parameter, so $T$ is not enhanced by $m_t^2/M_W^2$. Thresholds for $W,W^\pm,Z,h$ pair production remain; no $t\bar t$ threshold exists. The parameter count is five, so precision observables test $g,g_{\mathrm Y},v,m_h$ and the colour coupling without nine fermion-mass inputs.
+The tree-level vector propagators have poles at $M_W,M_Z$ and a massless photon pole. Oblique parameters receive fermion-loop contributions from massless fermions; the top–bottom doublet contributes with $m_t=0$ to the gauge-invariant $T$ parameter, so $T$ is not enhanced by $m_t^2/M_W^2$. Thresholds for $W,W_{\pm},Z,h$ pair production remain; no $t\bar t$ threshold exists. The parameter count is five, so precision observables test $g,g_{\mathrm Y},v,m_h$ and the colour coupling without nine fermion-mass inputs.
 
 ## Checks
 
@@ -47,7 +50,7 @@ Electroweak precision therefore tests five parameters and has vector/Higgs thres
 | Symbol | Meaning |
 |---|---|
 | $D_\mu$ | Covariant derivative, $\partial_\mu-ig_sT_{A}G_{A,\mu}-ig\tau_{a}W_{a,\mu}/2-ig_{\mathrm Y}YB_\mu$ |
-| $Y^u,Y^d,Y^e$ | Yukawa matrices, all set to zero |
+| $Y_{u},Y_{d},Y_{e}$ | Yukawa matrices, all set to zero |
 | $g_s,g,g_{\mathrm Y}$ | Gauge couplings of $\mathrm{SU}(3)_c,\mathrm{SU}(2)_L,\mathrm{U}(1)_Y$ |
 | $45$ | Massless Weyl components over three chiral generations with colour |
 | $v,m_h$ | Vacuum value and Higgs mass; five parameters with the three gauge couplings |
@@ -58,7 +61,7 @@ Electroweak precision therefore tests five parameters and has vector/Higgs thres
 
 $$
 \boxed{\;
-\mathcal A(W^+W^-)\ \text{unitised by }h;\qquad
+\mathcal A(W_{+}W_{-})\ \text{unitised by }h;\qquad
 \mathcal A(f\bar f\to f'\bar f')\ \text{massless};\qquad
 \Delta\rho_{\mathrm{tree}}=0,\quad \Pi_{\gamma\gamma}(0),\Pi_{ZZ}(M_Z^2)\ \text{with }m_f=0.\;}
 $$
@@ -80,7 +83,7 @@ The order of the steps matters. One first fixes the representations and the symm
 
 ### The Census and the Parameter Ledger
 
-For the applications of the Yukawa-free Standard Model, the field content is fixed once and for all by the Standard Model list: twelve gauge bosons (eight gluons $G_{A}$, $W_{1},W_{2},W_{3}$ and $B$), three chiral generations of Weyl fermions with colour multiplicity where applicable, giving $45$ massless Weyl components, and one complex scalar doublet $H$. The Yukawa matrices are zero, $Y^u=Y^d=Y^e=0$, so no fermion mass term and no $h\bar ff$ vertex is present. The electroweak breaking still gives $v=\sqrt{\mu^2/\lambda}$, $M_W=gv/2$, $M_Z=\sqrt{g^2+g_{\mathrm Y}^2}\,v/2$ and $m_h=\sqrt{2\lambda}\,v$; the photon and the gluons stay massless. The predictions depend on $g_s,g,g_{\mathrm Y},v,m_h$; there are no fermion-mass thresholds or Yukawa couplings, so the electroweak input scheme is the five-parameter one.
+For the applications of the Yukawa-free Standard Model, the field content is fixed once and for all by the Standard Model list: twelve gauge bosons (eight gluons $G_{A}$, $W_{1},W_{2},W_{3}$ and $B$), three chiral generations of Weyl fermions with colour multiplicity where applicable, giving $45$ massless Weyl components, and one complex scalar doublet $H$. The Yukawa matrices are zero, $Y_{u}=Y_{d}=Y_{e}=0$, so no fermion mass term and no $h\bar ff$ vertex is present. The electroweak breaking still gives $v=\sqrt{\mu^2/\lambda}$, $M_W=\hat g\,v/2$, $M_Z=\sqrt{\hat g^2+\hat g_{\mathrm Y}^2}\,v/2$ and $m_h=\sqrt{2\lambda}\,v$; the photon and the gluons stay massless. The predictions depend on $g_s,g,g_{\mathrm Y},v,m_h$; there are no fermion-mass thresholds or Yukawa couplings, so the electroweak input scheme is the five-parameter one.
 
 The table below records the census that is used throughout the category.
 
@@ -90,7 +93,7 @@ The table below records the census that is used throughout the category.
 | Weyl fermion components | $45$ | three chiral generations; colour multiplicity included |
 | scalar doublets | $1$ | four real components; three Goldstones eaten |
 | physical parameters | $5$ | $g_s,g,g_{\mathrm Y},v,m_h$ |
-| Yukawa matrices | $0$ | $Y^u=Y^d=Y^e=0$; no fermion masses |
+| Yukawa matrices | $0$ | $Y_{u}=Y_{d}=Y_{e}=0$; no fermion masses |
 | theta angle | removed | chiral rephasing of massless quarks |
 
 The load-bearing facts specific to this article are:
@@ -110,14 +113,14 @@ The following audit is the shortest complete check that this article is consiste
 | check | what is verified | result |
 |---|---|---|
 | field content | gauge bosons, Weyl components, scalar doublet | $12$ gauge bosons, $45$ massless Weyl components, one doublet |
-| Yukawa sector | all Yukawa matrices set to zero | $Y^u=Y^d=Y^e=0$; no fermion mass and no $h\bar ff$ vertex |
+| Yukawa sector | all Yukawa matrices set to zero | $Y_{u}=Y_{d}=Y_{e}=0$; no fermion mass and no $h\bar ff$ vertex |
 | parameter count | independent continuous parameters | five: $g_s,g,g_{\mathrm Y},v,m_h$ |
 | quantum consistency | anomalies and Ward identities | anomalies cancel generation by generation; BRST/Slavnov–Taylor identities hold |
 | limits | deformations to parents and neighbours | reduces to Standard Model, Electroweak, Bosonic Electroweak, QCD+QED or free layer as stated |
 | applications | diboson and fermion scattering | gauge amplitudes with massless fermions and no Yukawa vertices |
 | precision | oblique corrections and thresholds | massless fermion loops; no top threshold; $W$-loop $h\to\gamma\gamma$ |
 
-The audit is not a repetition of the summary: each row tests a different risk. The field-content row catches a deletion of fermions that would turn the category into Bosonic Electroweak. The Yukawa row catches a spurious mass term or $h\bar ff$ coupling. The parameter row catches a derived scale counted as independent or a removable angle retained as physical. The quantum row catches an anomaly obstruction: because the chiral fermion content is unchanged from the Standard Model, the local anomaly sums vanish generation by generation, and the number of $\mathrm{SU}(2)_L$ doublets is twelve (colour included), so the Witten global anomaly is absent. The limits row catches a mismatch with the siblings: the category is a parameter specialisation, not a field deletion, and it must reduce to QCD+QED when the weak sector is decoupled and to the free layer when all couplings are deleted. None of the rows requires an assumption beyond the definition $Y^u=Y^d=Y^e=0$ and the standard field content.
+The audit is not a repetition of the summary: each row tests a different risk. The field-content row catches a deletion of fermions that would turn the category into Bosonic Electroweak. The Yukawa row catches a spurious mass term or $h\bar ff$ coupling. The parameter row catches a derived scale counted as independent or a removable angle retained as physical. The quantum row catches an anomaly obstruction: because the chiral fermion content is unchanged from the Standard Model, the local anomaly sums vanish generation by generation, and the number of $\mathrm{SU}(2)_L$ doublets is twelve (colour included), so the Witten global anomaly is absent. The limits row catches a mismatch with the siblings: the category is a parameter specialisation, not a field deletion, and it must reduce to QCD+QED when the weak sector is decoupled and to the free layer when all couplings are deleted. None of the rows requires an assumption beyond the definition $Y_{u}=Y_{d}=Y_{e}=0$ and the standard field content.
 
 ### Limits and Degenerations
 
@@ -148,7 +151,7 @@ A reader can repeat each check with the stated conventions. The covariant deriva
 
 ### What Would Change the Answer
 
-The answer would change if any of the defining specialisations were relaxed. Restoring $Y^u,Y^d,Y^e$ gives fermion masses, flavour mixing, a physical CP phase and top-Yukawa terms in the quartic beta function. Adding a right-handed neutrino and a neutrino Yukawa matrix enlarges the field list and introduces a PMNS matrix; adding a Majorana mass would go beyond the Dirac Standard Model and introduce lepton-number violation. Adding an axion would make $\theta_{\mathrm{QCD}}$ a dynamical field and introduce a new light pseudoscalar. Changing the scalar sector to a composite Higgs or adding extra generations, leptoquarks or dark sectors would add fields and parameters. Changing the gauge group to a different global form or adding a discrete theta term would change the classification of the topological sector. None of these deformations is part of the category as defined; each is a different effective theory or a different model, and the category boundary is exactly the five-parameter specialisation with the field content of the Standard Model and all Yukawa matrices zero.
+The answer would change if any of the defining specialisations were relaxed. Restoring $Y_{u},Y_{d},Y_{e}$ gives fermion masses, flavour mixing, a physical CP phase and top-Yukawa terms in the quartic beta function. Adding a right-handed neutrino and a neutrino Yukawa matrix enlarges the field list and introduces a PMNS matrix; adding a Majorana mass would go beyond the Dirac Standard Model and introduce lepton-number violation. Adding an axion would make $\theta_{\mathrm{QCD}}$ a dynamical field and introduce a new light pseudoscalar. Changing the scalar sector to a composite Higgs or adding extra generations, leptoquarks or dark sectors would add fields and parameters. Changing the gauge group to a different global form or adding a discrete theta term would change the classification of the topological sector. None of these deformations is part of the category as defined; each is a different effective theory or a different model, and the category boundary is exactly the five-parameter specialisation with the field content of the Standard Model and all Yukawa matrices zero.
 
 ### Sign, Factor and Convention Notes
 
@@ -156,7 +159,7 @@ Three conventions are load-bearing and are stated once here so that they are not
 
 ### Cross-Checks Against the Parent and Siblings
 
-The audit stated above pairs with the parent and the neighbouring categories without changing the field content. For this slot the load-bearing checks are: Applications: diboson and fermion scattering — gauge amplitudes with massless fermions and no Yukawa vertices. Precision: oblique corrections and thresholds — massless fermion loops; no top threshold; $W$-loop $h\to\gamma\gamma$. Restoring $Y^u,Y^d,Y^e$ deforms the category continuously to the Standard Model parent, with $m_f=y_fv/\sqrt2$, physical CKM mixing once the quark masses are non-degenerate, and the top-Yukawa terms $12\lambda y_t^2-6y_t^4$ in $\beta_\lambda$. Deleting fields or interactions gives the Bosonic Electroweak, massless QCD+QED, Yukawa-free Electroweak and Free Layer boundaries described above, with the parameter count changed according to the deleted content. In every comparison the massless chiral fermions remain present unless the boundary explicitly deletes them, so gauge beta functions keep the fermion-loop contributions $b_3=-7$, $b_2=-19/6$ and $b_Y=41/6$ whenever the corresponding gauge group and matter are retained. The covariant derivative and field strengths are the same as in the parent and siblings: $D_\mu=\partial_\mu-ig_sT_{A}G_{A,\mu}-ig\tau_{a}W_{a,\mu}/2-ig_{\mathrm Y}YB_\mu$, $G_{A,\mu\nu}=\partial_\mu G_{A,\nu}-\partial_\nu G_{A,\mu}+g_sf_{ABC}G_{B,\mu} G_{C,\nu}$, $W_{a,\mu\nu}=\partial_\mu W_{a,\nu}-\partial_\nu W_{a,\mu}+g\epsilon_{abc}W_{b,\mu} W_{c,\nu}$ and $B_{\mu\nu}=\partial_\mu B_\nu-\partial_\nu B_\mu$.
+The audit stated above pairs with the parent and the neighbouring categories without changing the field content. For this slot the load-bearing checks are: Applications: diboson and fermion scattering — gauge amplitudes with massless fermions and no Yukawa vertices. Precision: oblique corrections and thresholds — massless fermion loops; no top threshold; $W$-loop $h\to\gamma\gamma$. Restoring $Y_{u},Y_{d},Y_{e}$ deforms the category continuously to the Standard Model parent, with $m_f=y_fv/\sqrt2$, physical CKM mixing once the quark masses are non-degenerate, and the top-Yukawa terms $12\lambda y_t^2-6y_t^4$ in $\beta_\lambda$. Deleting fields or interactions gives the Bosonic Electroweak, massless QCD+QED, Yukawa-free Electroweak and Free Layer boundaries described above, with the parameter count changed according to the deleted content. In every comparison the massless chiral fermions remain present unless the boundary explicitly deletes them, so gauge beta functions keep the fermion-loop contributions $b_3=-7$, $b_2=-19/6$ and $b_Y=41/6$ whenever the corresponding gauge group and matter are retained. The covariant derivative and field strengths are the same as in the parent and siblings: $D_\mu=\partial_\mu-ig_sT_{A}G_{A,\mu}-ig\tau_{a}W_{a,\mu}/2-ig_{\mathrm Y}YB_\mu$, $G_{A,\mu\nu}=\partial_\mu G_{A,\nu}-\partial_\nu G_{A,\mu}+g_sf_{ABC}G_{B,\mu} G_{C,\nu}$, $W_{a,\mu\nu}=\partial_\mu W_{a,\nu}-\partial_\nu W_{a,\mu}+g\epsilon_{abc}W_{b,\mu} W_{c,\nu}$ and $B_{\mu\nu}=\partial_\mu B_\nu-\partial_\nu B_\mu$.
 
 ## Further Reading
 

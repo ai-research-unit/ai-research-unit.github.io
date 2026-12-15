@@ -86,7 +86,7 @@ A boost is Hermitian and satisfies $\tilde U_{\Psi,\mathrm b}^{*}=\tilde U_{\Psi
 **The two-sided operator.** The action on the four-vector sector is
 
 $$
-\pi:\;SL(2,\mathbb{C})\longrightarrow SO^{+}(1,3),\qquad
+\pi:\;SL(2,\mathbb{C})\longrightarrow SO_{+}(1,3),\qquad
 \pi(\tilde U_{\mathrm{lor}}):\;\tilde Q\longmapsto\tilde U_{\mathrm{lor}}\,\tilde Q\,\tilde U_{\mathrm{lor}}{}^{*},\qquad \tilde Q\in\mathbb{B}_{\Phi} .
 $$
 
@@ -104,7 +104,7 @@ $$
 (-e_t)\tilde X=-\tilde X ,
 $$
 
-so $\tilde U_{\mathrm{lor}}$ and $-\tilde U_{\mathrm{lor}}$ act differently on every field. The defining representation therefore does not descend to $SO^{+}(1,3)$: it is a genuine representation of the double cover. That is the exact sense in which the one-sided action and the two-sided operator differ by the double cover.
+so $\tilde U_{\mathrm{lor}}$ and $-\tilde U_{\mathrm{lor}}$ act differently on every field. The defining representation therefore does not descend to $SO_{+}(1,3)$: it is a genuine representation of the double cover. That is the exact sense in which the one-sided action and the two-sided operator differ by the double cover.
 
 ## The Lorentz Action on the Module
 
@@ -265,10 +265,10 @@ The preceding sections separate two actions that are often conflated. The compar
 | Factors of $\tilde U_{\mathrm{lor}}$ | one | two |
 | Action of $-e_t$ | $-\mathrm{id}$ | $+\mathrm{id}$ |
 | Kernel | $\{e_t\}$ | $\{\pm e_t\}$ |
-| Image group | $SL(2,\mathbb{C})$ | $SO^{+}(1,3)$ |
-| Descends to $SO^{+}(1,3)$ | no | yes |
+| Image group | $SL(2,\mathbb{C})$ | $SO_{+}(1,3)$ |
+| Descends to $SO_{+}(1,3)$ | no | yes |
 
-The entries are not a list of conventions; they are the content of the double cover. The elements $\tilde U_{\mathrm{lor}}$ and $-\tilde U_{\mathrm{lor}}$ describe the same Lorentz transformation of every four-vector, and opposite transformations of every field. A representation of $SO^{+}(1,3)$ cannot see the sign; a representation of $SL(2,\mathbb{C})$ can.
+The entries are not a list of conventions; they are the content of the double cover. The elements $\tilde U_{\mathrm{lor}}$ and $-\tilde U_{\mathrm{lor}}$ describe the same Lorentz transformation of every four-vector, and opposite transformations of every field. A representation of $SO_{+}(1,3)$ cannot see the sign; a representation of $SL(2,\mathbb{C})$ can.
 
 A common mistake is to "fix" the one-sided action by composing it with the two-sided operator, in the hope of making it two-sided. That composition changes the representation: it multiplies the number of factors by two, and it carries the field into the algebra. The field transforms in $(\tfrac12,0)$; an element $\tilde U_{\mathrm{lor}}\tilde Q\tilde U_{\mathrm{lor}}{}^{*}$ transforms in $(\tfrac12,0)\otimes(0,\tfrac12)=(\tfrac12,\tfrac12)$, which is the complexified vector representation, and the four-vector is its Hermitian slice. The one-sided action is therefore not a vector action in disguise; it is the fundamental action from which the vector action is built by tensor product.
 
@@ -297,7 +297,7 @@ The one-sided action is not a device of this article. It is the multiplication o
 
 ## Open Questions
 
-1. **The informational sector.** The companion article [States, Observables and the Born Weight](states-observables-and-the-born-weight.html) identifies $\mathbb{B}_{\Psi}$ with the Hermitian observables of a two-state system. The module constructed here is the carrier on which those observables act, but the identification of a **state** with an element of the module is not made in this article. A pure state is an element of the form $\tilde X\tilde X^{*}$ up to a positive factor, and the field $\tilde X$ is a square root of it, defined up to a phase. Whether the phase is physical, and whether the informational sector requires the double cover or only its image in $SO^{+}(1,3)$, is left open.
+1. **The informational sector.** The companion article [States, Observables and the Born Weight](states-observables-and-the-born-weight.html) identifies $\mathbb{B}_{\Psi}$ with the Hermitian observables of a two-state system. The module constructed here is the carrier on which those observables act, but the identification of a **state** with an element of the module is not made in this article. A pure state is an element of the form $\tilde X\tilde X^{*}$ up to a positive factor, and the field $\tilde X$ is a square root of it, defined up to a phase. Whether the phase is physical, and whether the informational sector requires the double cover or only its image in $SO_{+}(1,3)$, is left open.
 
 2. **The covariance of the free field equation.** The companion article The Free Dirac Equation in Biquaternionic Form carries two forms, and they are not the same operator. The corpus's own is the **one-sided chiral pair**: the gradient acts by left multiplication on the field $\tilde{Ξ}=\tilde{Ξ}_{L}+\tilde{Ξ}_{R}\in\mathbb{B}$, and the mass is the term that carries one value to the other. Kravchenko's is the **two-sided** single equation on $\mathbb{B}$, in which the derivative acts on the left, the mass acts on the right through $\vec e_z$, and the conjugation supplies the antilinear part. The two are related by the dictionary, but the transformation law of the biquaternion-valued field $\tilde{Ξ}$ is still open. A natural candidate is the one-sided action defined here; its compatibility with the mass term requires the relation between that action and the conjugate module to be fixed by a convention. The one-sided pair is the definition; the two-sided form is a representation in which the mass is a right multiplication. Both are written out in *Biquaternion Universe Standard Model Force-Free*.
 

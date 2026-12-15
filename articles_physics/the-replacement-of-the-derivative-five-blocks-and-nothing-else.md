@@ -1,5 +1,8 @@
 # __The Replacement $\partial\to D$: Five Blocks and Nothing Else__
 
+**Coupling convention.** The corpus unrationalized charges satisfy $e^2=\alpha_u$ and $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$. The rationalized amplitude couplings used in the mass, decay, vertex and gauge-self-interaction displays are $\hat e=2\sqrt2\pi e$, $\hat g=2\sqrt2\pi g$, $\hat g_{\mathrm Y}=2\sqrt2\pi g_{\mathrm Y}$, with $\hat e=\hat g\sin\theta_W=\hat g_{\mathrm Y}\cos\theta_W$. At $M_Z$: $e=0.03527$, $g=0.07335$, $g_{\mathrm Y}=0.04022$ and $\hat e=0.31339$, $\hat g=0.65174$, $\hat g_{\mathrm Y}=0.35742$.
+
+
 ----> <a href="../articles_physics_simplified/the-replacement-of-the-derivative-five-blocks-and-nothing-else_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
@@ -30,12 +33,12 @@ $$
 and in the mass basis, with $W_{3}=\cos\theta_WZ+\sin\theta_WA$ and $B=-\sin\theta_WZ+\cos\theta_WA$,
 
 $$
-D_\mu=\partial_\mu+ig_s\sum_{a}G_{a,\mu}T_{a}+ieQA_\mu+i\frac{g}{\cos\theta_W}\Bigl(T_3-Q\sin^2\theta_W\Bigr)Z_\mu+i\frac{g}{\sqrt2}\bigl(T_+W_{+,\mu}+T_-W_{-,\mu}\bigr).
+D_\mu=\partial_\mu+ig_s\sum_{a}G_{a,\mu}T_{a}+ieQA_\mu+i\frac{g}{\cos\theta_W}\Bigl(T_3-Q\sin^2\theta_W\Bigr)Z_\mu+i\frac{\hat g}{\sqrt2}\bigl(T_+W_{+,\mu}+T_-W_{-,\mu}\bigr).
 $$
 
 Each term in the derivative is one block. Colour gives QCD, charge gives QED, the ladder gives the charged current, the diagonal combination gives the neutral current. The scalar carries the same derivative and its block is the fifth.
 
-The two couplings that are one. $e=g\sin\theta_W$ and $g_{\mathrm Y}=g\cos\theta_W$ are not extra entries: they are the two unbroken couplings written in the rotated basis, and the replacement is the same replacement. [The Coefficients the List Carries](the-coefficients-the-list-carries-eighteen-constants-and-the-one-that-multiplies-no-piece.html) states the map.
+The two couplings that are one. $e=g\sin\theta_W$ and $g_{\mathrm Y}=\hat g\cos\theta_W$ are not extra entries: they are the two unbroken couplings written in the rotated basis, and the replacement is the same replacement. [The Coefficients the List Carries](the-coefficients-the-list-carries-eighteen-constants-and-the-one-that-multiplies-no-piece.html) states the map.
 
 ## The Five Derivative Blocks
 
@@ -45,8 +48,8 @@ Block by block, with the rows it produces.
 |---|---|---|---|
 | QCD | quarks | $1$ | $g_s$ |
 | QED | every charged field | $1$ | $e$ |
-| charged current | left-handed doublets | $2$ | $g/\sqrt2$ |
-| neutral current | every fermion | $1$ | $g/\cos\theta_W$ |
+| charged current | left-handed doublets | $2$ | $\hat g/\sqrt2$ |
+| neutral current | every fermion | $1$ | $\hat g/\cos\theta_W$ |
 | scalar derivative | $H$ | $4$ | $g$, $g_{\mathrm Y}$, $v$ |
 
 Why the charged current is two rows and the others one. The quark term carries the mixing matrix and the lepton term does not, so the two terms have different coefficients and are two pieces. The other three blocks each have one coefficient for all species, so each is one row with a sum inside it.
@@ -90,7 +93,7 @@ A reader who wants a sixth derivative block will find it in a different derivati
 4. The charged current. Two rows, because the quark term carries $V_{\mathrm{CKM}}$ and the lepton term does not.
 5. The scalar block. Four rows, from the linear and quadratic levels of $(v+h)^2$.
 6. The Proca rows. Two more from the constant level, outside the forty-seven.
-7. The couplings. $e=g\sin\theta_W$ and $g_{\mathrm Y}=g\cos\theta_W$, a change of basis and not a new number.
+7. The couplings. $e=g\sin\theta_W$ and $g_{\mathrm Y}=\hat g\cos\theta_W$, a change of basis and not a new number.
 8. The gluon. No photon coupling and no $Z$ coupling, because $Q=0$ and $T_3=0$ on a colour octet.
 9. The neutrino. No photon coupling, because $Q=0$; a $Z$ coupling, because $T_3=\tfrac12$ on the left-handed field.
 10. The neutral current. Diagonal in the mass basis, because the same rotation diagonalises the masses and the neutral generators.

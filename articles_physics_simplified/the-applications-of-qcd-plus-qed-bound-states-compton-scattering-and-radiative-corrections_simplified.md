@@ -3,7 +3,7 @@
 ----> <a href="../articles_physics/the-applications-of-qcd-plus-qed-bound-states-compton-scattering-and-radiative-corrections.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** At low energy QCD+QED binds $e^+e^-$ and $q\bar q$ via Coulombic potentials, scatters photons through Klein–Nishina-type amplitudes, and corrects precision observables through one-loop diagrams of the nine charged species.
+**Claim.** At low energy QCD+QED binds $e_{+}e_{-}$ and $q\bar q$ via Coulombic potentials, scatters photons through Klein–Nishina-type amplitudes, and corrects precision observables through one-loop diagrams of the nine charged species.
 
 ## The Load-Bearing Ideas
 

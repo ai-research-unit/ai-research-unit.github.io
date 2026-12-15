@@ -81,7 +81,7 @@ $$
 | Ward identity | yes | yes |
 | Axial anomaly | electromagnetic only | colour + electromagnetic |
 
-**Phenomena.** Positronium and hydrogen-like bound states from the Coulomb force; Compton scattering; pair production $e^+e^-\to\mu^+\mu^-$ and $e^+e^-\to q\bar q$; light-by-light scattering below $m_e$; screening and the Uehling potential; the electron and muon anomalous magnetic moments (only the QED and perturbative quark-loop contributions here: the quark loop still contributes perturbative vacuum polarisation without gluons, while hadronic resonances require gluon dynamics and are absent in the gluon-deleted theory). At finite temperature the electron–positron–photon pair plasma and, at higher $T$, the quark–photon plasma with the colour degeneracy.
+**Phenomena.** Positronium and hydrogen-like bound states from the Coulomb force; Compton scattering; pair production $e_{+}e_{-}\to\mu_{+}\mu_{-}$ and $e_{+}e_{-}\to q\bar q$; light-by-light scattering below $m_e$; screening and the Uehling potential; the electron and muon anomalous magnetic moments (only the QED and perturbative quark-loop contributions here: the quark loop still contributes perturbative vacuum polarisation without gluons, while hadronic resonances require gluon dynamics and are absent in the gluon-deleted theory). At finite temperature the electron–positron–photon pair plasma and, at higher $T$, the quark–photon plasma with the colour degeneracy.
 
 **Absence.** No gluon, no colour interaction, no confinement, no glueballs, no chiral symmetry breaking, no $\theta_{\mathrm{QCD}}$, no colour beta function, no colour anomaly. No weak, scalar or neutrino content either (none was ever in QCD+QED).
 

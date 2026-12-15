@@ -1,5 +1,8 @@
 # __How the Model of Three Carriers Was Assembled: The Chain, the Two Parents, and the Integral__
 
+**Coupling convention.** The corpus unrationalized charges satisfy $e^2=\alpha_u$ and $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$. The rationalized amplitude couplings used in the mass, decay, vertex and gauge-self-interaction displays are $\hat e=2\sqrt2\pi e$, $\hat g=2\sqrt2\pi g$, $\hat g_{\mathrm Y}=2\sqrt2\pi g_{\mathrm Y}$, with $\hat e=\hat g\sin\theta_W=\hat g_{\mathrm Y}\cos\theta_W$. At $M_Z$: $e=0.03527$, $g=0.07335$, $g_{\mathrm Y}=0.04022$ and $\hat e=0.31339$, $\hat g=0.65174$, $\hat g_{\mathrm Y}=0.35742$.
+
+
 > **Internal note, 2026-12-02.** Not an article: no menu links it and no sitemap lists it, though it builds like a
 > reference page in the internal collection. It exists because the two public articles that produce this object do not
 > cite each other, and a reader who holds both in hand still has to reconstruct the step between them. The work is the
@@ -165,7 +168,7 @@ display. Read one row at a time, the Model draws on it as follows.
 | $26$ | the abelian vertex | $e$ | $q$ | kept, inside the derivative |
 | $36$ | one fermion mass | $m_e$ | $m_{1/2}$ | kept, one species |
 | $6$ | scalar mass | $m_h^{2}$, an image of $\lambda v^{2}$ | $m_0^{2}$ | borrowed; constant freed |
-| $48$–$49$ | the two Proca masses | $\tfrac14g^{2}v^{2}$, $\tfrac14(g^{2}+g_{\mathrm Y}^{2})v^{2}$ | $0$ | absent: the massless branch |
+| $48$–$49$ | the two Proca masses | $\tfrac14\hat g^{2}v^{2}$, $\tfrac14(\hat g^{2}+\hat g_{\mathrm Y}^{2})v^{2}$ | $0$ | absent: the massless branch |
 
 **The arithmetic.** Five rows are kept with their constants, one is borrowed in form with its constant freed, and
 forty-three are absent:

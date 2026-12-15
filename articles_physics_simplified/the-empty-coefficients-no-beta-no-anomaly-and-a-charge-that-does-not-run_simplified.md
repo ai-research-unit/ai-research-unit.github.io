@@ -1,5 +1,6 @@
 # __The Empty Coefficients: No Beta, No Anomaly and a Charge That Does Not Run__
 
+
 ----> <a href="../articles_physics/the-empty-coefficients-no-beta-no-anomaly-and-a-charge-that-does-not-run.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 

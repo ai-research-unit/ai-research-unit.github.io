@@ -1,5 +1,6 @@
 # __Dimension Six: Four-Fermion Operators Allowed, $F^3$ Forbidden__
 
+
 ----> <a href="../articles_physics/dimension-six-four-fermion-operators-allowed-f-cubed-forbidden.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 

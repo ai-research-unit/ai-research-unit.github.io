@@ -25,7 +25,7 @@ The corner is a cut in the loop coordinate and in nothing else. The Lagrangian i
 
 What the corner removes is four corrections that are not rows: the running with $b_0=34/3$, the one-loop potential, the trace anomaly and the zero-point sum. **None of them is a vertex**, and none of them changes a propagator at tree level. The apparatus therefore remains exactly the general apparatus, and the only number the corner supplies is the size of the corrections it removed.
 
-The expansion parameter is $\alpha_4/\pi$, $1.85\%$ at $M_X$ and $0.53\%$ at $M_P$. It is an error bar and not a coupling in a vertex: no rule below carries $\alpha_4/\pi$, because a loop correction is what the number multiplies and the loop is what the corner sets to zero.
+The expansion parameter is $\alpha_4/\pi$, $1.85\%$ at $M_X$ and $0.42\%$ at $m_P$. It is an error bar and not a coupling in a vertex: no rule below carries $\alpha_4/\pi$, because a loop correction is what the number multiplies and the loop is what the corner sets to zero.
 
 ## The Seven Vertex Types, Unchanged
 

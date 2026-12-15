@@ -1,5 +1,8 @@
 # __The Two Vector Masses: Proca as the Representative of the Condensate__
 
+**Coupling convention.** The corpus unrationalized charges satisfy $e^2=\alpha_u$ and $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$. The rationalized amplitude couplings used in the mass, decay, vertex and gauge-self-interaction displays are $\hat e=2\sqrt2\pi e$, $\hat g=2\sqrt2\pi g$, $\hat g_{\mathrm Y}=2\sqrt2\pi g_{\mathrm Y}$, with $\hat e=\hat g\sin\theta_W=\hat g_{\mathrm Y}\cos\theta_W$. At $M_Z$: $e=0.03527$, $g=0.07335$, $g_{\mathrm Y}=0.04022$ and $\hat e=0.31339$, $\hat g=0.65174$, $\hat g_{\mathrm Y}=0.35742$.
+
+
 ----> <a href="../articles_physics_simplified/the-two-vector-masses-proca-as-the-representative-of-the-condensate_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
@@ -16,7 +19,7 @@ and these two are the only rows of the forty-nine with no counterpart in the inv
 **The answer.**
 
 $$
-\boxed{\;M_W=\tfrac12gv,\qquad M_Z=\tfrac12\sqrt{g^2+g_{\mathrm Y}^2}\,v=\frac{M_W}{\cos\theta_W}\;}
+\boxed{\;M_W=\tfrac12\hat g\,v,\qquad M_Z=\tfrac12\sqrt{\hat g^2+\hat g_{\mathrm Y}^2}\,v=\frac{M_W}{\cos\theta_W}\;}
 $$
 
 **Why the qualification matters.** The corpus argues, in [One Obstruction, Four Groups](one-obstruction-four-groups-the-gauge-mass-that-is-never-admitted.html), that a mass term for a connection is never an invariant term. That argument is correct and it is not contradicted here. What changes is the representative: the same theory written around the vacuum has a mass term in it, and the term is the residue of a piece that is invariant.
@@ -66,9 +69,9 @@ Why the equation has no gauge invariance left. The Proca equation is not invaria
 Two masses from three constants.
 
 $$
-M_W=\tfrac12gv,\qquad M_Z=\tfrac12\sqrt{g^2+g_{\mathrm Y}^2}\,v,
+M_W=\tfrac12\hat g\,v,\qquad M_Z=\tfrac12\sqrt{\hat g^2+\hat g_{\mathrm Y}^2}\,v,
 \qquad
-\frac{M_W^2}{M_Z^2}=\frac{g^2}{g^2+g_{\mathrm Y}^2}=\cos^2\theta_W .
+\frac{M_W^2}{M_Z^2}=\frac{\hat g^2}{\hat g^2+\hat g_{\mathrm Y}^2}=\cos^2\theta_W .
 $$
 
 The ratio is the content. The two masses are not independent. One vacuum value and one angle fix both, and the ratio is $1$ in the variable $\rho=M_W^2/(M_Z^2\cos^2\theta_W)$, which is the tree-level custodial relation of [Custodial Symmetry and the Rho Parameter](custodial-symmetry-and-the-rho-parameter.html).
@@ -95,7 +98,7 @@ The factor of two between them is the difference between a complex field and a r
 
 The Proca equation follows from the two pieces and the kinetic one, and its divergence gives the constraint $\partial\cdot W=0$, which is what reduces four components to three. The third polarisation is the Goldstone mode, and its appearance is the degree-of-freedom count of the breaking.
 
-The two masses are functions of three constants: $M_W=gv/2$ and $M_Z=M_W/\cos\theta_W$. Their ratio is the tree-level custodial relation, and the framework supplies none of the three constants.
+The two masses are functions of three constants: $M_W=\hat g\,v/2$ and $M_Z=M_W/\cos\theta_W$. Their ratio is the tree-level custodial relation, and the framework supplies none of the three constants.
 
 ## Summary of Notation
 
@@ -105,7 +108,7 @@ The two masses are functions of three constants: $M_W=gv/2$ and $M_Z=M_W/\cos\th
 | $v$ | The vacuum value |
 | $g$, $g_{\mathrm Y}$, $\theta_W$ | The couplings and the mixing angle |
 | $\rho$ | $M_W^2/(M_Z^2\cos^2\theta_W)$, equal to one at tree level |
-| $G_{\pm}$, $G^0$ | The Goldstones, set to zero in unitary gauge |
+| $G_{\pm}$, $G_{0}$ | The Goldstones, set to zero in unitary gauge |
 
 ## Further Reading
 

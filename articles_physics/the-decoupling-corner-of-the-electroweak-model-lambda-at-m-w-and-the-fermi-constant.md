@@ -1,5 +1,8 @@
 # __The Decoupling Corner of the Electroweak Model: $\Lambda$ at $M_W$ and the Fermi Constant__
 
+**Coupling convention.** The corpus unrationalized charges satisfy $e^2=\alpha_u$ and $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$. The rationalized amplitude couplings used in the mass, decay, vertex and gauge-self-interaction displays are $\hat e=2\sqrt2\pi e$, $\hat g=2\sqrt2\pi g$, $\hat g_{\mathrm Y}=2\sqrt2\pi g_{\mathrm Y}$, with $\hat e=\hat g\sin\theta_W=\hat g_{\mathrm Y}\cos\theta_W$. At $M_Z$: $e=0.03527$, $g=0.07335$, $g_{\mathrm Y}=0.04022$ and $\hat e=0.31339$, $\hat g=0.65174$, $\hat g_{\mathrm Y}=0.35742$.
+
+
 ----> <a href="../articles_physics_simplified/the-decoupling-corner-of-the-electroweak-model-lambda-at-m-w-and-the-fermi-constant_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
@@ -7,14 +10,14 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 
 ## Introduction
 
-**The claim.** In the decoupling corner the heavy electroweak fields $W^\pm,Z$ and the Higgs are integrated out at the matching scale $\Lambda=M_W$. Below $\Lambda$ the dynamics is the Fermi effective theory; the matching condition fixes the Fermi constant $G_F/\sqrt2=1/(2v^2)=g^2/(8M_W^2)$ from the input parameters. The decoupling theorem ensures that the heavy fields leave only local operators suppressed by powers of $M_W^2$; there is no colour sector to decouple because the strong gauge group is absent.
+**The claim.** In the decoupling corner the heavy electroweak fields $W_{\pm},Z$ and the Higgs are integrated out at the matching scale $\Lambda=M_W$. Below $\Lambda$ the dynamics is the Fermi effective theory; the matching condition fixes the Fermi constant $G_F/\sqrt2=1/(2v^2)=\hat g^2/(8M_W^2)$ from the input parameters. The decoupling theorem ensures that the heavy fields leave only local operators suppressed by powers of $M_W^2$; there is no colour sector to decouple because the strong gauge group is absent.
 
 **The answer.**
 
 $$
 \boxed{\;
 \Lambda=M_W,\qquad
-\frac{G_F}{\sqrt2}=\frac{1}{2v^2}=\frac{g^2}{8M_W^2},
+\frac{G_F}{\sqrt2}=\frac{1}{2v^2}=\frac{\hat g^2}{8M_W^2},
 \qquad
 \mathcal L_{\mathrm{eff}}=\mathcal L_{\mathrm{Fermi}}+O\left(\frac{\partial^2}{M_W^2}\right);
 \;}
@@ -24,9 +27,9 @@ the effective expansion parameter is $p^2/M_W^2$ or $\partial^2/M_W^2$, and the 
 
 ## Decoupling at M_W
 
-The decoupling theorem says that if a theory contains heavy fields of mass $M$ and light fields, the low-energy amplitudes for light external states are reproduced by a local effective Lagrangian with operators suppressed by powers of $1/M$. In the Electroweak Model the heavy fields are the $W^\pm$, $Z$ and the Higgs radial mode; the light fields are the photon, the twelve fermion species (with colour multiplicity three on quarks) and the massless neutrinos. Matching at $\Lambda=M_W$ fixes the coefficients of the dimension-six four-fermion operators; the first corrections are dimension eight, suppressed by $\partial^2/M_W^2$.
+The decoupling theorem says that if a theory contains heavy fields of mass $M$ and light fields, the low-energy amplitudes for light external states are reproduced by a local effective Lagrangian with operators suppressed by powers of $1/M$. In the Electroweak Model the heavy fields are the $W_{\pm}$, $Z$ and the Higgs radial mode; the light fields are the photon, the twelve fermion species (with colour multiplicity three on quarks) and the massless neutrinos. Matching at $\Lambda=M_W$ fixes the coefficients of the dimension-six four-fermion operators; the first corrections are dimension eight, suppressed by $\partial^2/M_W^2$.
 
-The Fermi constant is the characteristic low-energy coupling. From the $W$ exchange between two left-handed currents, $\mathcal M\sim g^2/(M_W^2)$ in the local limit; normalizing to the Fermi amplitude gives $G_F/\sqrt2=g^2/(8M_W^2)=1/(2v^2)$. Equivalently, $v=(\sqrt2 G_F)^{-1/2}\simeq8.0384\times10^{-18}$, and $M_W=gv/2$. The matching is a tree-level relation; one-loop matching adds finite corrections proportional to $2\alpha_u$ and the running of the four-fermion operators.
+The Fermi constant is the characteristic low-energy coupling. From the $W$ exchange between two left-handed currents, $\mathcal M\sim \hat g^2/(M_W^2)$ in the local limit; normalizing to the Fermi amplitude gives $G_F/\sqrt2=\hat g^2/(8M_W^2)=1/(2v^2)$. Equivalently, $v=(\sqrt2 G_F)^{-1/2}\simeq8.0384\times10^{-18}$, and $M_W=\hat g\,v/2$. The matching is a tree-level relation; one-loop matching adds finite corrections proportional to $2\alpha_u$ and the running of the four-fermion operators.
 
 ## Content Below the Cut and Absence of Colour
 
@@ -34,7 +37,7 @@ The low-energy theory contains the photon, the twelve fermion species with colou
 
 The decoupling limit $M_W\to\infty$ with $G_F$ fixed corresponds to $g\to\infty$, $v$ fixed; it is the strong-coupling limit of the massive gauge sector, not of a colour coupling. In this limit the effective theory becomes the pure Fermi contact theory; the massive electroweak bosons are frozen out. The absence of a colour sector means there is no analogue of integrating out a heavy colour resonance or a colour threshold; the only decoupling is electroweak.
 
-Checks: matching scale $\Lambda=M_W$; expansion parameter $\partial^2/M_W^2$; $G_F/\sqrt2=1/(2v^2)=g^2/(8M_W^2)$; effective dimension-six four-fermion operators; light fields are photon, twelve species with colour multiplicity three, massless neutrinos; no colour field or colour decoupling.
+Checks: matching scale $\Lambda=M_W$; expansion parameter $\partial^2/M_W^2$; $G_F/\sqrt2=1/(2v^2)=\hat g^2/(8M_W^2)$; effective dimension-six four-fermion operators; light fields are photon, twelve species with colour multiplicity three, massless neutrinos; no colour field or colour decoupling.
 
 ## Detail: $\Lambda$ at $M_W$ and the Fermi Constant
 This article isolates one corner of the Electroweak Model by taking a limit or deleting a sector, and records both what survives and what the limit removes.
@@ -44,7 +47,7 @@ The central relation of the article is
 $$
 \boxed{\;
 \Lambda=M_W,\qquad
-\frac{G_F}{\sqrt2}=\frac{1}{2v^2}=\frac{g^2}{8M_W^2},
+\frac{G_F}{\sqrt2}=\frac{1}{2v^2}=\frac{\hat g^2}{8M_W^2},
 \qquad
 \mathcal L_{\mathrm{eff}}=\mathcal L_{\mathrm{Fermi}}+O\left(\frac{\partial^2}{M_W^2}\right);
 \;}
@@ -56,7 +59,7 @@ The conventions are those fixed at the head of the category: the gauge group is 
 
 **Step 2.** The decoupling theorem says that if a theory contains heavy fields of mass $M$ and light fields, the low-energy amplitudes for light external states are reproduced by a local effective Lagrangian with operators suppressed by powers of $1/M$.
 
-**Step 3.** The Fermi constant is the characteristic low-energy coupling. From the $W$ exchange between two left-handed currents, $\mathcal M\sim g^2/(M_W^2)$ in the local limit; normalizing to the Fermi amplitude gives $G_F/\sqrt2=g^2/(8M_W^2)=1/(2v^2)$. Equivalently, $v=(\sqrt2 G_F)^{-1/2}\simeq8.0384\times10^{-18}$, and $M_W=gv/2$.
+**Step 3.** The Fermi constant is the characteristic low-energy coupling. From the $W$ exchange between two left-handed currents, $\mathcal M\sim \hat g^2/(M_W^2)$ in the local limit; normalizing to the Fermi amplitude gives $G_F/\sqrt2=\hat g^2/(8M_W^2)=1/(2v^2)$. Equivalently, $v=(\sqrt2 G_F)^{-1/2}\simeq8.0384\times10^{-18}$, and $M_W=\hat g\,v/2$.
 
 **Step 4.** The low-energy theory contains the photon, the twelve fermion species with colour multiplicity three on quarks, and the massless neutrinos. If the Higgs is lighter than $M_W$ it may be kept as a light field; otherwise it is integrated out with the massive vectors.
 
@@ -69,19 +72,19 @@ The ledger records what the article counts and how each item enters the action.
 |---|---|---|---|
 | gauge connections | $W_{1},W_{2},W_{3},B$ (four real vectors) | none | kept |
 | fermion species | six quark flavours and six lepton flavours | multiplicity $3$ on quarks only | kept |
-| scalar doublet | $H=(H^+,H^0)^T$, $Y=1/2$ | none | kept |
+| scalar doublet | $H=(H_{+},H_{0})^T$, $Y=1/2$ | none | kept |
 | parameters | $g,g_{\mathrm Y},v,m_h$, nine fermion masses, four CKM parameters | none | $17$ total |
 | colour connection, colour vertex, $\theta_{\mathrm{QCD}}$ | absent | colour not gauged | deleted from the parent |
 
 Applied to this article, the ledger gives: $\Lambda$ at $M_W$ and the Fermi Constant is counted with the same four gauge connections, twelve fermion species, one doublet and colour multiplicity three on quarks; no colour connection is present.
 
-The count of parameters is stable under the choice of basis. One may use $(g,g_{\mathrm Y},v,m_h)$ or the equivalent broken-phase set $(e,M_W,M_Z,m_h)$ together with the tree-level relations $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$, $M_W=gv/2$ and $M_Z=M_W/\cos\theta_W$. The nine fermion masses and the four CKM parameters are common to both bases. A reader who changes basis must not add a parameter: the bases are invertible at tree level.
+The count of parameters is stable under the choice of basis. One may use $(g,g_{\mathrm Y},v,m_h)$ or the equivalent broken-phase set $(e,M_W,M_Z,m_h)$ together with the tree-level relations $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$, $M_W=\hat g\,v/2$ and $M_Z=M_W/\cos\theta_W$. The nine fermion masses and the four CKM parameters are common to both bases. A reader who changes basis must not add a parameter: the bases are invertible at tree level.
 
-The signs in the ledger follow from the covariant derivative $D_\mu=\partial_\mu-ig\tau_{a}W_{a,\mu}/2-ig_{\mathrm Y}YB_\mu$. The $\mathrm{SU}(2)_L$ generator is $T_{a}=\tau_{a}/2$ and the charge is $Q=T_3+Y$. In the broken basis the photon couples to $eQ$, the $Z$ to $g(T_3-\sin^2\theta_WQ)/\cos\theta_W$, and the $W^\pm$ to $g/\sqrt2$ acting on left-handed doublets. The quark current carries the extra factor three in the sum over degenerate colour copies; it carries no colour matrix.
+The signs in the ledger follow from the covariant derivative $D_\mu=\partial_\mu-ig\tau_{a}W_{a,\mu}/2-ig_{\mathrm Y}YB_\mu$. The $\mathrm{SU}(2)_L$ generator is $T_{a}=\tau_{a}/2$ and the charge is $Q=T_3+Y$. In the broken basis the photon couples to $eQ$, the $Z$ to $g(T_3-\sin^2\theta_WQ)/\cos\theta_W$, and the $W_{\pm}$ to $g/\sqrt2$ acting on left-handed doublets. The quark current carries the extra factor three in the sum over degenerate colour copies; it carries no colour matrix.
 
 ## Limits and Special Cases
 The article's statement is stable under the standard limiting operations of the category, and each limit removes a definite piece.
-- From the $W$ exchange between two left-handed currents, $\mathcal M\sim g^2/(M_W^2)$ in the local limit; normalizing to the Fermi amplitude gives $G_F/\sqrt2=g^2/(8M_W^2)=1/(2v^2)$.
+- From the $W$ exchange between two left-handed currents, $\mathcal M\sim \hat g^2/(M_W^2)$ in the local limit; normalizing to the Fermi amplitude gives $G_F/\sqrt2=\hat g^2/(8M_W^2)=1/(2v^2)$.
 - The decoupling limit $M_W\to\infty$ with $G_F$ fixed corresponds to $g\to\infty$, $v$ fixed; it is the strong-coupling limit of the massive gauge sector, not of a colour coupling.
 - In this limit the effective theory becomes the pure Fermi contact theory; the massive electroweak bosons are frozen out.
 - **Free-layer limit.** Turning the gauge couplings to zero leaves the four vector fields, the twelve species and the scalar as a free layer; the vertices disappear while the colour multiplicity three remains in the quark sums.
@@ -117,7 +120,7 @@ The article does not derive the numerical values of the couplings or masses; it 
 | $\theta_W$ | weak mixing angle, $\tan\theta_W=g_{\mathrm Y}/g$ |
 | $H$, $v$ | scalar doublet and vacuum value, $v^2=\mu^2/\lambda$ |
 | $Q_L,u_R,d_R,L_L,e_R$ | chiral fermion fields; quark rows carry colour multiplicity $3$ |
-| $Y^u,Y^d,Y^e$ | three $3\times3$ Yukawa matrices |
+| $Y_{u},Y_{d},Y_{e}$ | three $3\times3$ Yukawa matrices |
 | $n_f$ | colour multiplicity, $3$ for quarks and $1$ for leptons |
 
 ## Summary

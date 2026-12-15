@@ -31,7 +31,7 @@ On $\Xi=t\mathbb 1+vD$ this is $yvD$, with eigenvalues $-3yv$ and $+yv$ three ti
 
 $\mathbb M$ is invariant under $\Xi\to\Xi+\mathbb 1$, so its derivative along the trace coordinate is zero. A force is that derivative, so there is no Yukawa force along the trace.
 
-This does **not** make the trace direction force-free. The potential and the scalar current $J^{\Xi}$ still act on it. The case is *Yukawa*-force-free along the trace, which is weaker.
+This does **not** make the trace direction force-free. The potential and the scalar current $J_{\Xi}$ still act on it. The case is *Yukawa*-force-free along the trace, which is weaker.
 
 ### 4. The contrast with the parent
 

@@ -1,5 +1,8 @@
 # __The Quantum Apparatus of the Yukawa-Free Standard Model: Propagators, Vertices and the Absence of Yukawa Couplings__ (simplified)
 
+**Coupling convention.** The corpus unrationalized charges satisfy $e^2=\alpha_u$ and $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$; the rationalized amplitude couplings used in the mass, decay, vertex and gauge-self-interaction displays are $\hat e=2\sqrt2\pi e$, $\hat g=2\sqrt2\pi g$, $\hat g_{\mathrm Y}=2\sqrt2\pi g_{\mathrm Y}$, so $\hat e=\hat g\sin\theta_W=\hat g_{\mathrm Y}\cos\theta_W$.
+
+
 ----> <a href="../articles_physics/the-quantum-apparatus-of-the-yukawa-free-standard-model-propagators-vertices-and-the-absence-of-yukawa-couplings.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
@@ -16,7 +19,7 @@
 
 ## Preserved Numbers and Qualifications
 
-The fermion propagator has no mass insertion. The Yukawa vertex block is absent by setting $Y^u=Y^d=Y^e=0$. The five-parameter content fixes all present vertex normalisations.
+The fermion propagator has no mass insertion. The Yukawa vertex block is absent by setting $Y_{u}=Y_{d}=Y_{e}=0$. The five-parameter content fixes all present vertex normalisations.
 
 ## The Main Equation
 
@@ -38,7 +41,7 @@ $$
 
 ## Key Checks and Limits
 
-**Derivation snapshot.** List the propagators: massless gluon and photon propagators with gauge-fixing terms, massive Proca propagators for $W^\pm$ and $Z$ in $R_\xi$ gauge, ghost propagators, the Higgs propagator with $m_h$, and massless fermion propagators. List the gauge vertices: cubic and quartic gluon vertices, cubic and quartic weak vertices, the $W^+W^-A$ and $W^+W^-Z$ vertices, and the fermion–gauge vertices from the chiral currents. List the scalar and gauge–Higgs vertices: $hVV$, $hhVV$, $h^3$, $h^4$, Goldstone–gauge vertices and the scalar–ghost mixing; these are unchanged from the parent. Set the Yukawa block to zero: there is no $h\bar ff$, no Goldstone–fermion and no charged-Higgs–fermion vertex, and no fermion mass insertion. Check that the propagators and vertices satisfy the Slavnov–Taylor identities and that the gauge parameters cancel in physical amplitudes. Check the counting of external states and internal lines: $12$ gauge fields, one scalar doublet and $45$ massless Weyl components, with no Yukawa interaction connecting scalar and fermion.
+**Derivation snapshot.** List the propagators: massless gluon and photon propagators with gauge-fixing terms, massive Proca propagators for $W_{\pm}$ and $Z$ in $R_\xi$ gauge, ghost propagators, the Higgs propagator with $m_h$, and massless fermion propagators. List the gauge vertices: cubic and quartic gluon vertices, cubic and quartic weak vertices, the $W_{+}W_{-}A$ and $W_{+}W_{-}Z$ vertices, and the fermion–gauge vertices from the chiral currents. List the scalar and gauge–Higgs vertices: $hVV$, $hhVV$, $h^3$, $h^4$, Goldstone–gauge vertices and the scalar–ghost mixing; these are unchanged from the parent. Set the Yukawa block to zero: there is no $h\bar ff$, no Goldstone–fermion and no charged-Higgs–fermion vertex, and no fermion mass insertion. Check that the propagators and vertices satisfy the Slavnov–Taylor identities and that the gauge parameters cancel in physical amplitudes. Check the counting of external states and internal lines: $12$ gauge fields, one scalar doublet and $45$ massless Weyl components, with no Yukawa interaction connecting scalar and fermion.
 
 **Counting check.** Every propagator and vertex is fixed by $g_s,g,g_{\mathrm Y},v,m_h$ and the gauge-fixing parameters; no Yukawa coupling enters any Feynman rule. The fields are twelve gauge bosons, $45$ massless Weyl components and one complex scalar doublet; all Yukawa matrices vanish.
 

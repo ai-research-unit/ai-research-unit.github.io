@@ -1,4 +1,9 @@
 # __The Weinberg Angle and the Three Neutral States: One Mixture, Three Denominators__
+**Charge convention.** Charges are dimensionless Original Planck charges with $\epsilon_0=1$; the elementary charge magnitude is $e^{2}=\alpha_u=1/861.023$, the Coulomb potential is $e/r$, the force is $e_1e_2/r^2$, and the electron carries $-e$. The charge/coupling letter $q$ is signed as stated on the page: $q=Qe$ where the page uses the electric-charge sign, and $q=-Qe$ where it uses the opposite coupling sign.
+
+
+**Coupling convention.** The corpus unrationalized charges satisfy $e^2=\alpha_u$ and $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$. The rationalized amplitude couplings used in the mass, decay, vertex and gauge-self-interaction displays are $\hat e=2\sqrt2\pi e$, $\hat g=2\sqrt2\pi g$, $\hat g_{\mathrm Y}=2\sqrt2\pi g_{\mathrm Y}$, with $\hat e=\hat g\sin\theta_W=\hat g_{\mathrm Y}\cos\theta_W$. At $M_Z$: $e=0.03527$, $g=0.07335$, $g_{\mathrm Y}=0.04022$ and $\hat e=0.31339$, $\hat g=0.65174$, $\hat g_{\mathrm Y}=0.35742$.
+
 
 ----> <a href="../articles_physics_simplified/the-weinberg-angle-and-the-three-neutral-states_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
@@ -189,10 +194,10 @@ What the table does not contain. No mixing angle between generations, no phase, 
 Below the $Z$ mass, the current is a contact interaction. At momenta small compared with $M_Z$ the $Z$ propagator contracts to $1/M_Z^2$, and the neutral current Lagrangian becomes a four-fermion interaction of strength
 
 $$
-\frac{g^2}{2M_Z^2\cos^2\theta_W}=\frac{4G_F}{\sqrt2}=2\sqrt2\,G_F ,
+\frac{\hat g^2}{2M_Z^2\cos^2\theta_W}=\frac{4G_F}{\sqrt2}=2\sqrt2\,G_F ,
 $$
 
-using $G_F/\sqrt2=g^2/(8M_W^2)$ and $M_W=M_Z\cos\theta_W$. The $4$ in that coefficient is the bookkeeping of the table's normalisation, not a strength. The neutrino's couplings are $\tfrac12$ and $\tfrac12$, so the product $J_{Z}J_{Z}$ for a neutrino–electron process carries $\tfrac12\cdot\tfrac12=\tfrac14$, and $\tfrac14\cdot4G_F/\sqrt2=G_F/\sqrt2$ — the coefficient the charged-current Fermi Lagrangian carries. The two currents therefore enter a low-energy calculation with equal strength; what differs is the shape, vector–axial here and purely left-handed there. That equality is what made the 1973 experiments interpretable: a neutral current weaker than the charged one by an unknown factor would have needed a second parameter, and it did not.
+using $G_F/\sqrt2=\hat g^2/(8M_W^2)$ and $M_W=M_Z\cos\theta_W$. The $4$ in that coefficient is the bookkeeping of the table's normalisation, not a strength. The neutrino's couplings are $\tfrac12$ and $\tfrac12$, so the product $J_{Z}J_{Z}$ for a neutrino–electron process carries $\tfrac12\cdot\tfrac12=\tfrac14$, and $\tfrac14\cdot4G_F/\sqrt2=G_F/\sqrt2$ — the coefficient the charged-current Fermi Lagrangian carries. The two currents therefore enter a low-energy calculation with equal strength; what differs is the shape, vector–axial here and purely left-handed there. That equality is what made the 1973 experiments interpretable: a neutral current weaker than the charged one by an unknown factor would have needed a second parameter, and it did not.
 
 The effective Lagrangian. With the table's couplings,
 
@@ -209,7 +214,7 @@ Neutrino–electron scattering. The two processes ${\jmath}_ee\to\jmath_ee$ and 
 Neutrino–nucleon scattering and the Paschos–Wolfenstein relation. The classic measurement used deep inelastic scattering on an isoscalar target, and its strength is that it compares a difference of differences rather than a ratio of ratios. Define
 
 $$
-R_{-}=\frac{\sigma\left(\xi_{\mathrm{neu}} N\to\xi_{\mathrm{neu}} X\right)-\sigma\left(\bar\xi_{\mathrm{neu}} N\to\bar\xi_{\mathrm{neu}} X\right)}{\sigma\left(\xi_{\mathrm{neu}} N\to\mu^-X\right)-\sigma\left(\bar\xi_{\mathrm{neu}} N\to\mu^+X\right)} ,
+R_{-}=\frac{\sigma\left(\xi_{\mathrm{neu}} N\to\xi_{\mathrm{neu}} X\right)-\sigma\left(\bar\xi_{\mathrm{neu}} N\to\bar\xi_{\mathrm{neu}} X\right)}{\sigma\left(\xi_{\mathrm{neu}} N\to\mu_{-}X\right)-\sigma\left(\bar\xi_{\mathrm{neu}} N\to\mu_{+}X\right)} ,
 $$
 
 the neutral-current excess over the charged-current excess. In the parton model, with the target an equal mix of protons and neutrons and the sea neglected,
@@ -250,7 +255,7 @@ One name, three quantities. The literature quotes three numbers for $\sin^2\thet
 |---|---|---|
 | on-shell | $1-M_W^2/M_Z^2$ | $0.22305$ |
 | $\overline{\mathrm{MS}}$ at $M_Z$ | the coupling ratio in modified minimal subtraction | $0.23122$ |
-| effective leptonic | from $A_{FB}^{0,\ell}$ and $A_{LR}$ | $0.23148$ |
+| effective leptonic | from $A_{FB,0,\ell}$ and $A_{LR}$ | $0.23148$ |
 
 Why the on-shell one is smallest, and by how much. The on-shell angle is built from two masses, and the relation that ties those masses to the couplings — $\sin^2\theta_W\cos^2\theta_W=\pi\alpha/(\sqrt2\,G_FM_Z^2)\cdot1/(1-\delta r)$, the next paragraph's equation — carries the electric charge at zero momentum transfer, $\alpha(0)=1/861.023$, with the hadronic vacuum polarisation pushed into $\delta r$. The $\overline{\mathrm{MS}}$ angle instead absorbs that polarisation into a running coupling, $\alpha(M_Z)=1/803.934$. The ratio is
 
@@ -297,7 +302,7 @@ The partial widths. Evaluating the width formula with the table's couplings at $
 | Channel | Computed | Measured |
 |---|---|---|
 | $\xi_{\mathrm{neu}}\bar\xi_{\mathrm{neu}}$ | $5.4210\times10^{-21}$ | $5.4569\times10^{-21}$ |
-| $e^+e^-$ | $2.7249\times10^{-21}$ | $2.7412\times10^{-21}$ |
+| $e_{+}e_{-}$ | $2.7249\times10^{-21}$ | $2.7412\times10^{-21}$ |
 | $u\bar u$ and $c\bar c$, each | $9.6755\times10^{-21}$ | $9.7702\times10^{-21}$ |
 | $d\bar d$ and $s\bar s$, each | $1.2473\times10^{-20}$ | not measured separately |
 | $b\bar b$ | $1.2473\times10^{-20}$ | $1.2319\times10^{-20}$ |
@@ -324,7 +329,7 @@ The published $2.984$ and this $3.008$, and why they are both right. The measure
 The asymmetries. The $Z$ coupling is chiral, so its interference with the photon produces an angular asymmetry. On the pole,
 
 $$
-A_{FB}^{0,f}=\frac34A_eA_f ,
+A_{FB,0,f}=\frac34A_eA_f ,
 \qquad
 A_{LR}=A_e ,
 $$
@@ -333,14 +338,14 @@ with $A_f$ the column of the table. Computed with $\sin^2\theta_{\mathrm{eff}}=0
 
 | Quantity | Computed | Measured | Pull |
 |---|---|---|---|
-| $A_{FB}^{0,e}$ | $0.0163$ | $0.0145\pm0.0025$ | $+0.7\sigma$ |
+| $A_{FB,0,e}$ | $0.0163$ | $0.0145\pm0.0025$ | $+0.7\sigma$ |
 | $A_{FB,0\imath}$ | $0.0163$ | $0.0169\pm0.0013$ | $-0.5\sigma$ |
-| $A_{FB}^{0,\tau}$ | $0.0163$ | $0.0188\pm0.0017$ | $-1.5\sigma$ |
-| $A_{FB}^{0,b}$ | $0.1034$ | $0.0992\pm0.0016$ | $+2.6\sigma$ |
-| $A_{FB}^{0,c}$ | $0.0738$ | $0.0707\pm0.0035$ | $+0.9\sigma$ |
+| $A_{FB,0,\tau}$ | $0.0163$ | $0.0188\pm0.0017$ | $-1.5\sigma$ |
+| $A_{FB,0,b}$ | $0.1034$ | $0.0992\pm0.0016$ | $+2.6\sigma$ |
+| $A_{FB,0,c}$ | $0.0738$ | $0.0707\pm0.0035$ | $+0.9\sigma$ |
 | $A_{LR}$ | $0.1474$ | $0.1514\pm0.0022$ | $-1.8\sigma$ |
 
-The pattern of the residuals is the interesting part. The three leptonic asymmetries are one number repeated, $0.0163$, and they sit within about one and a half standard deviations of the measured $0.0145$, $0.0169$ and $0.0188$. The $b$ and $c$ asymmetries sit four per cent high in both cases, but at $2.6$ and $0.9$ standard deviations; the pulls differ because the $b$ measurement is the more precise, and that is why the $b$ line, and not the $c$, is the one in tension with $A_{LR}$. And $A_{LR}$, the sharpest single measurement of the set, sits two and a half per cent low at $1.8$ standard deviations. The three cannot be brought into agreement by adjusting one number, and the failure is the long-standing $A_{LR}$–$A_{FB}^{0,b}$ tension: the two most precise determinations of $\sin^2\theta_{\mathrm{eff}}$ differ by about three standard deviations. Whether it is a statistical fluctuation, an experimental systematic, or a signal is unsettled, and it is one of the few places where the sector's precision exceeds the theory's.
+The pattern of the residuals is the interesting part. The three leptonic asymmetries are one number repeated, $0.0163$, and they sit within about one and a half standard deviations of the measured $0.0145$, $0.0169$ and $0.0188$. The $b$ and $c$ asymmetries sit four per cent high in both cases, but at $2.6$ and $0.9$ standard deviations; the pulls differ because the $b$ measurement is the more precise, and that is why the $b$ line, and not the $c$, is the one in tension with $A_{LR}$. And $A_{LR}$, the sharpest single measurement of the set, sits two and a half per cent low at $1.8$ standard deviations. The three cannot be brought into agreement by adjusting one number, and the failure is the long-standing $A_{LR}$–$A_{FB,0,b}$ tension: the two most precise determinations of $\sin^2\theta_{\mathrm{eff}}$ differ by about three standard deviations. Whether it is a statistical fluctuation, an experimental systematic, or a signal is unsettled, and it is one of the few places where the sector's precision exceeds the theory's.
 
 The ratios. Two ratios of widths are quoted because they are insensitive to the overall normalisation:
 
@@ -352,7 +357,7 @@ R_b=\frac{\Gamma_{b\bar b}}{\Gamma_{\mathrm{had}}}=0.2197 ,
 R_c=\frac{\Gamma_{c\bar c}}{\Gamma_{\mathrm{had}}}=0.1704 ,
 $$
 
-against the measured $20.767$, $0.21629$ and $0.1721$. The $R_b$ value is the most informative, because the $b$ coupling is the one the top quark touches: the correction $\delta g_{L,b}\propto m_t^2$ is the largest vertex correction in the sector, and $R_b$ is the observable built to isolate it. The hadronic total in the denominator dilutes it, so the ratio's dependence on $m_t$ is only logarithmic; the top mass was pinned before 1995 by the oblique parameters and by $B^0$–$\bar B^0$ mixing, not here. What $R_b$ tests is the $b$ vertex itself, which is why a fourth generation or a non-standard $Zb\bar b$ coupling would show up in this line first.
+against the measured $20.767$, $0.21629$ and $0.1721$. The $R_b$ value is the most informative, because the $b$ coupling is the one the top quark touches: the correction $\delta g_{L,b}\propto m_t^2$ is the largest vertex correction in the sector, and $R_b$ is the observable built to isolate it. The hadronic total in the denominator dilutes it, so the ratio's dependence on $m_t$ is only logarithmic; the top mass was pinned before 1995 by the oblique parameters and by $B_{0}$–$\bar B_{0}$ mixing, not here. What $R_b$ tests is the $b$ vertex itself, which is why a fourth generation or a non-standard $Zb\bar b$ coupling would show up in this line first.
 
 The couplings the pole determines. From the widths and asymmetries the two couplings $g_{Vf}$ and $g_{Af}$ of each fermion family are extracted, and they agree with the table. The extraction is the operational meaning of the table: the $Z$ couplings are not theoretical constructs but measured quantities with errors in the fourth digit.
 
@@ -368,7 +373,7 @@ The over-determination. The sector's measured quantities are $M_W$, $M_Z$, $\sin
 
 Twenty measurements against four parameters is five to one, and the ratio is not where the argument lives — a factor of five would not by itself be remarkable. What matters is that *any* four of the twenty fix the four parameters, and the remaining sixteen are then predictions, each with an error smaller than the effect it would have to absorb. Four parameters cannot be tuned obligingly in sixteen independent directions at once, and that is the content of the consistency: the sector is not merely over-determined but over-determined by measurements whose errors are too small to hide a change of the Lagrangian. The strongest evidence the Standard Model has is not the size of the over-determination but the impossibility of satisfying it if any of the couplings were different.
 
-**The one place the over-determination bites hardest.** The relation $M_W=M_Z\cos\theta_W$ at tree level, corrected by $\delta r$, ties the angle to the masses. A precision measurement of $M_W$ is therefore a measurement of the radiative corrections, and a discrepancy in $M_W$ is a discrepancy in the quantum sector rather than in the tree Lagrangian. That is why the $W$ mass remains the most sensitive single number in the sector and why its measurement at the LHC and at a future $e^+e^-$ collider is a search for new physics rather than a confirmation of the old.
+**The one place the over-determination bites hardest.** The relation $M_W=M_Z\cos\theta_W$ at tree level, corrected by $\delta r$, ties the angle to the masses. A precision measurement of $M_W$ is therefore a measurement of the radiative corrections, and a discrepancy in $M_W$ is a discrepancy in the quantum sector rather than in the tree Lagrangian. That is why the $W$ mass remains the most sensitive single number in the sector and why its measurement at the LHC and at a future $e_{+}e_{-}$ collider is a search for new physics rather than a confirmation of the old.
 
 ## What the Framework Supplies
 
@@ -378,7 +383,7 @@ The corpus's own classification. [Electroweak Theory in the Biquaternion Framewo
 |---|---|---|
 | Weinberg angle, electric-charge relation $Q_{\mathrm{em}}=T_3+Y$ | **No route yet** | Fix both couplings and the embedding of $\mathrm{U}(1)$ in $\mathrm{U}(2)$; requires hypercharge |
 
-Quoted as the article prints it, capitals and all, because a cross-reference whose wording has been smoothed is a paraphrase wearing a citation. The article does not improve on the row. The statement is exact: the framework supplies two couplings, $\kappa$ for the non-abelian factor and $ϙ$ for the abelian one, both free, and no embedding that would relate them. ($\kappa$ here is the article's connection coupling and has nothing to do with $\kappa_{\mathrm{OS}}$, which is a ratio of two angles; the corpus reuses the letter and the subscript is what separates them.)
+Quoted as the article prints it, capitals and all, because a cross-reference whose wording has been smoothed is a paraphrase wearing a citation. The article does not improve on the row. The statement is exact: the framework supplies two couplings, $\kappa$ for the non-abelian factor and $q$ for the abelian one, both free, and no embedding that would relate them. ($\kappa$ here is the article's connection coupling and has nothing to do with $\kappa_{\mathrm{OS}}$, which is a ratio of two angles; the corpus reuses the letter and the subscript is what separates them.)
 
 Why the angle is not merely a missing number. An angle is a ratio, and a ratio can be derived from a structure even when the individual numbers cannot. What the framework lacks is therefore not the values of $g$ and $g_{\mathrm Y}$ but a structure in which the two form a pair. The two couplings sit on different objects — one on the compact factor $\mathrm{SU}(2)\subset\mathbb{B}_\Phi$, one on the central phase — and nothing in the algebra relates the two objects' normalisations.
 
@@ -408,7 +413,7 @@ Below the $Z$ mass the current is a contact interaction of strength $4G_F/\sqrt2
 
 Three angles carry the name. The on-shell $1-M_W^2/M_Z^2=0.22305$, the $\overline{\mathrm{MS}}$ value $0.23122$ and the effective leptonic value from the asymmetries $0.23148$ differ by the radiative corrections themselves: $\kappa_{\mathrm{OS}}=0.9647$, a $3.5$ per cent deficit that is the residue of two larger effects — the running of $\alpha$ from $861.023$ to $803.934$ would give nine per cent, and the scheme corrections give back four and a half — and $\kappa_{\mathrm{eff}}=1.0011$, one part in a thousand, from top-dominated photon–$Z$ mixing and the vertex corrections. The first difference is thirty times the second, and quoting one angle against a measurement of another is the commonest error in the sector.
 
-At the pole the widths are reproduced to one per cent or better in every channel but the $b$, which is $1.3$ per cent high: $5.4210\times10^{-21}$ per neutrino against $5.4569\times10^{-21}$, $2.7249\times10^{-21}$ against $83.91$ for electrons, $1737.3$ against $1744.4$ for hadrons, $2485.2$ against $2495.2$ in total. The invisible width gives $N_{\xi_{\mathrm{neu}}}=499.0/165.9=3.008\pm0.009$ against the published $2.984\pm0.008$, the difference being $5.4210\times10^{-21}$ against the corrected $5.4635\times10^{-21}$ per species, and that number is sharp because the neutrino's $Z$ coupling contains no charge and therefore no mixing angle. The asymmetries $A_{FB}^{0,f}=\tfrac34A_eA_f$ and $A_{LR}=A_e$ agree for the leptons, sit $2.6$ and $1.8$ standard deviations high and low for $b$ quarks and $A_{LR}$, and differ from each other by three, which is the sector's standing tension. The ratios $R_\ell=20.83$, $R_b=0.2197$ and $R_c=0.1704$ sit against $20.767$, $0.21629$ and $0.1721$.
+At the pole the widths are reproduced to one per cent or better in every channel but the $b$, which is $1.3$ per cent high: $5.4210\times10^{-21}$ per neutrino against $5.4569\times10^{-21}$, $2.7249\times10^{-21}$ against $83.91$ for electrons, $1737.3$ against $1744.4$ for hadrons, $2485.2$ against $2495.2$ in total. The invisible width gives $N_{\xi_{\mathrm{neu}}}=499.0/165.9=3.008\pm0.009$ against the published $2.984\pm0.008$, the difference being $5.4210\times10^{-21}$ against the corrected $5.4635\times10^{-21}$ per species, and that number is sharp because the neutrino's $Z$ coupling contains no charge and therefore no mixing angle. The asymmetries $A_{FB,0,f}=\tfrac34A_eA_f$ and $A_{LR}=A_e$ agree for the leptons, sit $2.6$ and $1.8$ standard deviations high and low for $b$ quarks and $A_{LR}$, and differ from each other by three, which is the sector's standing tension. The ratios $R_\ell=20.83$, $R_b=0.2197$ and $R_c=0.1704$ sit against $20.767$, $0.21629$ and $0.1721$.
 
 The neutral current measures what the charged current cannot, because it is the only vertex in which both couplings of the product group appear: the charged current gives one number, $g$, while the neutral current gives two per channel, $g_L$ and $g_R$, whose ratio is the angle. The sector's twenty measurements against four parameters are five to one, and the five is the smaller half of the argument: any four of the twenty fix the four parameters, and the other sixteen are predictions with errors too small to absorb a change in the Lagrangian.
 
@@ -427,7 +432,7 @@ The framework has no route to the angle, and the companion article says so. The 
 | $g_{Lf}$, $g_{Rf}$ | $T_3-Q\sin^2\theta_W$ and $-Q\sin^2\theta_W$, the chiral $Z$ couplings |
 | $g_{Vf}$, $g_{Af}$ | $T_3-2Q\sin^2\theta_W$ and $T_3$, the vector and axial $Z$ couplings |
 | $A_f$ | $2g_Vg_A/(g_V^2+g_A^2)$, the left-right asymmetry parameter |
-| $A_{FB}^{0,f}$ | $\tfrac34A_eA_f$, the pole forward-backward asymmetry |
+| $A_{FB,0,f}$ | $\tfrac34A_eA_f$, the pole forward-backward asymmetry |
 | $A_{LR}$ | $A_e$, the left-right asymmetry |
 | $R_\ell$, $R_b$, $R_c$ | Ratios of $Z$ partial widths |
 | $R_{-}$ | $\tfrac12-\sin^2\theta_W$, the Paschos–Wolfenstein ratio of differences |

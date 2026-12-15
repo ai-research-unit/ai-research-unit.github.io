@@ -60,7 +60,7 @@ The full article states the decoupling theorem, lists the thresholds and the ope
 
 **Derivation snapshot.** The Appelquist–Carazzone decoupling theorem states that a heavy field of mass $M$ leaves low-energy amplitudes containing local operators suppressed by powers of $E/M$; the low-energy couplings are matched to the full theory at $\mu\sim M$. For a heavy quark, its loop contributions to the gluon and photon self-energies are removed below its mass and its effects appear in higher-dimension operators such as four-fermion or magnetic-moment terms suppressed by $1/M^2$.
 
-**Counting check.** The threshold list is: heavy quarks and tau/muon at their masses, the QCD scale where quarks and gluons are replaced by hadrons, and the electron mass where $e^\pm$ are replaced by Euler–Heisenberg operators. The photon remains at all scales.
+**Counting check.** The threshold list is: heavy quarks and tau/muon at their masses, the QCD scale where quarks and gluons are replaced by hadrons, and the electron mass where $e_{\pm}$ are replaced by Euler–Heisenberg operators. The photon remains at all scales.
 
 **Limit check.** Set $g_s=0$: the QCD-scale matching disappears, leaving the electromagnetic thresholds and Euler–Heisenberg theory. Set $e=0$: the electron and all electromagnetic thresholds disappear, leaving the colour decoupling and chiral matching.
 

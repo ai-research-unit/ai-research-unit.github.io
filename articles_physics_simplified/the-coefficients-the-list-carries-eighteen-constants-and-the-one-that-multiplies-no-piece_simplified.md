@@ -1,5 +1,8 @@
 # __The Coefficients the List Carries: Eighteen Constants and the One That Multiplies No Piece (simplified)__
 
+**Coupling convention.** The corpus unrationalized charges satisfy $e^2=\alpha_u$ and $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$; the rationalized amplitude couplings used in the mass, decay, vertex and gauge-self-interaction displays are $\hat e=2\sqrt2\pi e$, $\hat g=2\sqrt2\pi g$, $\hat g_{\mathrm Y}=2\sqrt2\pi g_{\mathrm Y}$, so $\hat e=\hat g\sin\theta_W=\hat g_{\mathrm Y}\cos\theta_W$.
+
+
 ----> <a href="../articles_physics/the-coefficients-the-list-carries-eighteen-constants-and-the-one-that-multiplies-no-piece.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
@@ -54,7 +57,7 @@ So nineteen comes from this: eighteen constants multiply the forty-seven rows, a
 
 ### 5. Why symbols and not values
 
-A page that printed the eighteen values would be a fifteenth entry in the register of the data boundary, and the register is closed, so the category prints relations: $M_W=gv/2$, $M_Z=M_W/\cos\theta_W$, $m_h=\sqrt{2\varpi_{\mathrm{cpl}}}\,v$ and $m_f=y_fv/\sqrt2$. A relation is checkable and a number is not: a reader can verify that $m_f=y_fv/\sqrt2$ has the dimensions of a mass, that $M_Z=M_W/\cos\theta_W$ gives $\rho=1$, and that $m_h^2=2\varpi_{\mathrm{cpl}}v^2$ makes the cubic and quartic self-couplings functions of one number — a table of values would show none of the three. The cost is paid deliberately: a reader who wants the numbers must go to the parameter table of *The Standard Model: Content, Quantum Numbers and the Nineteen Parameters*, where they are printed once with scheme and scale.
+A page that printed the eighteen values would be a fifteenth entry in the register of the data boundary, and the register is closed, so the category prints relations: $M_W=\hat g\,v/2$, $M_Z=M_W/\cos\theta_W$, $m_h=\sqrt{2\varpi_{\mathrm{cpl}}}\,v$ and $m_f=y_fv/\sqrt2$. A relation is checkable and a number is not: a reader can verify that $m_f=y_fv/\sqrt2$ has the dimensions of a mass, that $M_Z=M_W/\cos\theta_W$ gives $\rho=1$, and that $m_h^2=2\varpi_{\mathrm{cpl}}v^2$ makes the cubic and quartic self-couplings functions of one number — a table of values would show none of the three. The cost is paid deliberately: a reader who wants the numbers must go to the parameter table of *The Standard Model: Content, Quantum Numbers and the Nineteen Parameters*, where they are printed once with scheme and scale.
 
 ## Five-Sentence Summary
 

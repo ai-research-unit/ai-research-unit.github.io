@@ -1,5 +1,6 @@
 # __Assembling the Coefficient: A Check Ladder That Is Not Self-Certifying__
 
+
 ----> <a href="../articles_physics_simplified/assembling-the-coefficient-a-check-ladder-that-is-not-self-certifying_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
@@ -115,7 +116,7 @@ The ladder has three limits, and they are the article's honest boundary: it says
 | symbol | meaning |
 | --- | --- |
 | the ladder | the seven contents whose coefficients are independently known |
-| $N_f^{\text{edge}}$ | $\frac{11}{2}C_A-\frac14T_Sn_s$ at $T_R=\frac12$ |
+| $N_{\text{edge},f}$ | $\frac{11}{2}C_A-\frac14T_Sn_s$ at $T_R=\frac12$ |
 | NSVZ | the exact all-orders beta function of super-Yang–Mills |
 | $-\frac{41}{6}$, $-\frac{41}{10}$ | the hypercharge coefficient in ordinary and grand-unified normalisation |
 

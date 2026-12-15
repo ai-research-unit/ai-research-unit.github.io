@@ -1,5 +1,6 @@
 # __The Dimension-Six Operator Count: $\operatorname{tr}F^3$ and Its Siblings__
 
+
 ----> <a href="../articles_physics/the-dimension-six-operator-count-tr-f-cubed-and-its-siblings.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 

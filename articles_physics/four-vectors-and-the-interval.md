@@ -46,7 +46,7 @@ The readings are readings. Every physical name below is attached to an algebraic
 | the four forms, their Gram matrices and their inertia on the sector | [The Four Forms and the Four Algebraic Norms over the Biquaternion Algebra](../articles_maths/the-four-forms-and-the-four-algebraic-norms-over-the-biquaternion-algebra.html) |
 | the products, the symmetric and antisymmetric decomposition and the cross-product formula | [Remarkable Subspaces and the Four General Products, Forms and Norms](../articles_maths/remarkable-subspaces-and-the-four-general-products-forms-and-norms.html) |
 | the bracket, the anticommutator and the Lie algebra of the sector | [Lie Algebras of Sesqualgebras](../articles_maths/lie-algebras-of-sesqualgebras.html) |
-| the rotor conjugation, the double covers, $SO^{+}(1,3)$ and $\mathrm{Spin}(1,3)$ | [Biquaternion Rotations and Lorentz Transformations](../articles_maths/biquaternion-rotations-and-lorentz-transformations.html) |
+| the rotor conjugation, the double covers, $SO_{+}(1,3)$ and $\mathrm{Spin}(1,3)$ | [Biquaternion Rotations and Lorentz Transformations](../articles_maths/biquaternion-rotations-and-lorentz-transformations.html) |
 | the exponential, the boost and rotation families and their closed forms | [Biquaternion Lie Group and Exponential Structure](../articles_maths/biquaternion-lie-group-and-exponential-structure.html) |
 | the eigenvalue decomposition, the eigenprojectors and the degenerate case | [The Biquaternion Eigenvalue Decomposition](../articles_maths/the-biquaternion-eigenvalue-decomposition.html) |
 | the spectrum, the centraliser and the semisimple–nilpotent split | [The Spectrum](../articles_maths/the-spectrum-of-a-biquaternion.html) |
@@ -309,7 +309,7 @@ So the congruences by invertible elements form a group larger than the Lorentz g
 The group of invertibles is the double cover of the proper orthochronous Lorentz group. The kernel of the action is the set of invertibles that act trivially, and it is the centre $\{\pm e_t\}$. Hence
 
 $$
-\mathbb{B}^{\times}_{1}/\{\pm e_t\}\cong SO^{+}(1,3),
+\mathbb{B}^{\times}_{1}/\{\pm e_t\}\cong SO_{+}(1,3),
 \qquad
 \mathbb{B}^{\times}_{1}\cong\mathrm{Spin}(1,3),
 $$
@@ -560,7 +560,7 @@ Boundary. The identity is between two sets and not between two theories. It says
 
 Read: the action display, the kernel and the factorisation of §*The Lorentz Action*.
 
-The group of invertibles acts on the sector by congruence, the kernel is $\{\pm e_t\}$, and the quotient is $SO^{+}(1,3)$. A frame is an orbit point of a four-vector, a change of frame is invertible acting by congruence, and the invariants are the orbit labels. The double cover is the statement that two units give the same frame.
+The group of invertibles acts on the sector by congruence, the kernel is $\{\pm e_t\}$, and the quotient is $SO_{+}(1,3)$. A frame is an orbit point of a four-vector, a change of frame is invertible acting by congruence, and the invariants are the orbit labels. The double cover is the statement that two units give the same frame.
 
 Neither factor of a general unit need be in the sector. A rotation factor is material and a boost factor is informational, and a general unit is their product. The acting group is therefore larger than the acted-on space, and the sector is a representation space in the strict sense: a module for a group it does not contain.
 
@@ -641,7 +641,7 @@ The two projectors $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u_{\mathrm
 | the bracket | $[\tilde R_1,\tilde R_2]=2\vec r_1\times\vec r_2$; the sector is $\mathfrak{u}(2)$ |
 | the Lorentz algebra | $\mathfrak{so}(1,3)=\mathfrak{su}(2)_{J}\oplus i\,\mathfrak{su}(2)_{K}$, $J$ material, $K$ informational |
 | the action | $\tilde Q\mapsto\tilde U\tilde Q\tilde U^{*}$, sector preserved for every invertible $\tilde U$, norm scaled by $\lvert N(\tilde U)\rvert^{2}$ |
-| the group | $\mathbb{B}^{\times}_{1}/\{\pm e_t\}\cong SO^{+}(1,3)$, $\mathbb{B}^{\times}_{1}\cong\mathrm{Spin}(1,3)$ |
+| the group | $\mathbb{B}^{\times}_{1}/\{\pm e_t\}\cong SO_{+}(1,3)$, $\mathbb{B}^{\times}_{1}\cong\mathrm{Spin}(1,3)$ |
 | the factorisation | $\tilde U=\tilde U_{\Psi,\mathrm b}\tilde u_{\mathrm r}$, boost informational, rotation material |
 | the spectrum | $\eta_{\pm}=i(E\pm\lvert\vec p\rvert)$; $f_{\mathrm{dop},\pm}=m\,e^{\pm\theta_{\mathrm{rap}}}$; $f_{\mathrm{dop},+}f_{\mathrm{dop},-}=m^{2}$ |
 | the projectors | $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\mp i\vec u_p)$, Hermitian idempotents, null elements, in $\mathbb{B}_{\Psi}$ |

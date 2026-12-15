@@ -15,7 +15,7 @@ What the article does not do is decide any physics. It does not say whether the 
 
 ## The Two Gluing Actions
 
-**The result of the construction, in one line.** The algebra bundle $\mathcal{B}=P\times_{\mathrm{SO}^{+}(1,3)}\mathbb{B}$ glues by $Q\mapsto\Lambda Q\Lambda^{-1}$, and $\Lambda$ and $-\Lambda$ induce the same automorphism, so the structure group is $\mathrm{SO}^{+}(1,3)$ and not its double cover. No lift of the transition functions is needed, no spin structure is used, and $w_{2}$ does not appear. The proof is the sign computation $(-\Lambda)Q(-\Lambda)^{-1}=\Lambda Q\Lambda^{-1}$ and nothing else.
+**The result of the construction, in one line.** The algebra bundle $\mathcal{B}=P\times_{\mathrm{SO}_{+}(1,3)}\mathbb{B}$ glues by $Q\mapsto\Lambda Q\Lambda^{-1}$, and $\Lambda$ and $-\Lambda$ induce the same automorphism, so the structure group is $\mathrm{SO}_{+}(1,3)$ and not its double cover. No lift of the transition functions is needed, no spin structure is used, and $w_{2}$ does not appear. The proof is the sign computation $(-\Lambda)Q(-\Lambda)^{-1}=\Lambda Q\Lambda^{-1}$ and nothing else.
 
 **What that covers, and it is easy to over-read.** It covers every field whose gluing is by an automorphism: the frame, the connection, the material sector, the scalar, the vector. It does **not** cover the Dirac or Weyl field, because their action is not an automorphism. A reader who stops at the sign argument concludes that the framework is free of topological obstruction, and the next two sections are why that conclusion is wrong.
 
@@ -23,9 +23,9 @@ What the article does not do is decide any physics. It does not say whether the 
 
 **The action, and the representation it is.** The Dirac field transforms by left multiplication, $\tilde\Xi\mapsto\Lambda\tilde\Xi$, because its field equation is a left multiplication: the corpus's one-sided derivative is one-sided for exactly this reason, and the corpus's account of chirality as "the side on which an operator multiplies" is the same fact in another form. On $\mathbb{B}=\mathsf{M}_{2}(\mathbb{C})$, left multiplication acts on the row index and leaves the column index inert, so as a representation of $\mathrm{SL}(2,\mathbb{C})$ it is two copies of the defining two-dimensional representation — two copies of the Weyl spinor, carried on the two columns.
 
-**The sign is visible here.** On the defining representation, $-\Lambda$ acts as $-\mathbb{1}$. So the left action is not a representation of $\mathrm{SO}^{+}(1,3)$, where $-\mathbb{1}$ is the identity, and a bundle with fibre $\mathbb{B}$ glued by it requires a lift of the $\mathrm{SO}^{+}(1,3)$ transition functions to $\mathrm{SL}(2,\mathbb{C})$.
+**The sign is visible here.** On the defining representation, $-\Lambda$ acts as $-\mathbb{1}$. So the left action is not a representation of $\mathrm{SO}_{+}(1,3)$, where $-\mathbb{1}$ is the identity, and a bundle with fibre $\mathbb{B}$ glued by it requires a lift of the $\mathrm{SO}_{+}(1,3)$ transition functions to $\mathrm{SL}(2,\mathbb{C})$.
 
-**The theorem.** Such a lift exists if and only if $w_{2}(TM)=0$. *Sketch.* A lift of the structure group of $P$ from $\mathrm{SO}^{+}(1,3)$ to its double cover $\mathrm{SL}(2,\mathbb{C})$ is a principal $\mathrm{SL}(2,\mathbb{C})$ bundle $\tilde P$ with $\tilde P/\{\pm1\}=P$; the obstruction to its existence is the second Stiefel–Whitney class, which is the image of the extension class in $H^{2}(M;\mathbb{Z}/2)$ under the connecting map of the sequence $1\to\mathbb{Z}/2\to\mathrm{Spin}(1,3)\to\mathrm{SO}^{+}(1,3)\to1$. Where it vanishes, the associated bundle $\tilde P\times_{\mathrm{SL}(2,\mathbb{C})}\mathbb{B}$ exists and its sections are the Dirac fields. $\square$
+**The theorem.** Such a lift exists if and only if $w_{2}(TM)=0$. *Sketch.* A lift of the structure group of $P$ from $\mathrm{SO}_{+}(1,3)$ to its double cover $\mathrm{SL}(2,\mathbb{C})$ is a principal $\mathrm{SL}(2,\mathbb{C})$ bundle $\tilde P$ with $\tilde P/\{\pm1\}=P$; the obstruction to its existence is the second Stiefel–Whitney class, which is the image of the extension class in $H^{2}(M;\mathbb{Z}/2)$ under the connecting map of the sequence $1\to\mathbb{Z}/2\to\mathrm{Spin}(1,3)\to\mathrm{SO}_{+}(1,3)\to1$. Where it vanishes, the associated bundle $\tilde P\times_{\mathrm{SL}(2,\mathbb{C})}\mathbb{B}$ exists and its sections are the Dirac fields. $\square$
 
 **So the corpus's sentence is confirmed, and its scope is now exact.** The sentence is about the one-sided field. It is not about the algebra, and the algebra's freedom from $w_{2}$ does not transfer to it. That is the whole content of the section: the same group, two actions, opposite answers.
 
@@ -68,7 +68,7 @@ What the article does not do is decide any physics. It does not say whether the 
 
 | field | action | gluing | obstruction |
 |---|---|---|---|
-| frame, connection, material sector, scalar | automorphism | $\mathrm{SO}^{+}(1,3)$, no lift | none |
+| frame, connection, material sector, scalar | automorphism | $\mathrm{SO}_{+}(1,3)$, no lift | none |
 | Dirac | left regular | $\mathrm{SL}(2,\mathbb{C})$, a lift | $w_{2}(TM)=0$ |
 | Weyl, chiral | left regular, cut to a value | a lift and a chiral axis | $w_{2}(TM)=0$ and $e(E)=0$, the second automatic on $\mathbb{R}\times\Sigma$ |
 
@@ -111,12 +111,12 @@ Neither obstruction occurs on any base the series names, and the reason is struc
 
 | symbol | meaning |
 | --- | --- |
-| $\mathcal{B}=P\times_{\mathrm{SO}^{+}(1,3)}\mathbb{B}$ | the algebra bundle, gluing by $Q\mapsto\Lambda Q\Lambda^{-1}$ |
+| $\mathcal{B}=P\times_{\mathrm{SO}_{+}(1,3)}\mathbb{B}$ | the algebra bundle, gluing by $Q\mapsto\Lambda Q\Lambda^{-1}$ |
 | $\tilde P\times_{\mathrm{SL}(2,\mathbb{C})}\mathbb{B}$ | the bundle of one-sided fields, gluing by $Q\mapsto\Lambda Q$ |
 | $w_{2}(TM)\in H^{2}(M;\mathbb{Z}/2)$ | the obstruction to a spin structure, hence to the one-sided field |
 | $\tilde\Pi(x)$ | the chiral projector, a point of the fibre's $S^{2}$ at each $x$ |
 | $\tilde\Pi=\tfrac12(e_t+i\vec u)$ | the idempotent, a point of $S^{2}$ |
-| $\mathcal{S}^{2}=P\times_{\mathrm{SO}^{+}(1,3)}S^{2}$ | the bundle of chiral axes, the unit sphere bundle of $E$ |
+| $\mathcal{S}^{2}=P\times_{\mathrm{SO}_{+}(1,3)}S^{2}$ | the bundle of chiral axes, the unit sphere bundle of $E$ |
 | $E\subset TM$ | the spacelike three-plane bundle, the orthogonal complement of the time direction |
 | $e(E)\in H^{3}(M;\mathbb{Z})$ | the Euler class, the obstruction to a nowhere-zero section of $E$ |
 

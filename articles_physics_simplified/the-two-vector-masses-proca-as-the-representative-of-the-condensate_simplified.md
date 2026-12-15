@@ -1,5 +1,8 @@
 # __The Two Vector Masses: Proca as the Representative of the Condensate (simplified)__
 
+**Coupling convention.** The corpus unrationalized charges satisfy $e^2=\alpha_u$ and $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$; the rationalized amplitude couplings used in the mass, decay, vertex and gauge-self-interaction displays are $\hat e=2\sqrt2\pi e$, $\hat g=2\sqrt2\pi g$, $\hat g_{\mathrm Y}=2\sqrt2\pi g_{\mathrm Y}$, so $\hat e=\hat g\sin\theta_W=\hat g_{\mathrm Y}\cos\theta_W$.
+
+
 ----> <a href="../articles_physics/the-two-vector-masses-proca-as-the-representative-of-the-condensate.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
@@ -12,7 +15,7 @@ $$
 and they are the only rows of the forty-nine with no counterpart in the invariant enumeration of the unbroken theory — not added terms, but what the scalar kinetic piece becomes when the scalar sits at its minimum, written in the gauge in which the Goldstones are zero.
 
 $$
-M_W=\tfrac12gv,\qquad M_Z=\tfrac12\sqrt{g^2+g_{\mathrm Y}^2}\,v=\frac{M_W}{\cos\theta_W}.
+M_W=\tfrac12\hat g\,v,\qquad M_Z=\tfrac12\sqrt{\hat g^2+\hat g_{\mathrm Y}^2}\,v=\frac{M_W}{\cos\theta_W}.
 $$
 
 The qualification matters: the corpus argues that a mass term for a connection is never an invariant term, and that argument is correct and not contradicted here — what changes is the representative, since the same theory written around the vacuum has a mass term in it, and the term is the residue of a piece that is invariant.
@@ -55,10 +58,10 @@ The equation has no gauge invariance left: the Proca equation is not invariant u
 Two masses from three constants, since
 
 $$
-\frac{M_W^2}{M_Z^2}=\frac{g^2}{g^2+g_{\mathrm Y}^2}=\cos^2\theta_W,
+\frac{M_W^2}{M_Z^2}=\frac{\hat g^2}{\hat g^2+\hat g_{\mathrm Y}^2}=\cos^2\theta_W,
 $$
 
-with $M_W=\tfrac12gv$ and $M_Z=\tfrac12\sqrt{g^2+g_{\mathrm Y}^2}\,v$ — the ratio is the content: the two masses are not independent, one vacuum value $v$ and one angle $\theta_W$ fix both, and the ratio is $1$ in the variable $\rho=M_W^2/(M_Z^2\cos^2\theta_W)$, the tree-level custodial relation.
+with $M_W=\tfrac12\hat g\,v$ and $M_Z=\tfrac12\sqrt{\hat g^2+\hat g_{\mathrm Y}^2}\,v$ — the ratio is the content: the two masses are not independent, one vacuum value $v$ and one angle $\theta_W$ fix both, and the ratio is $1$ in the variable $\rho=M_W^2/(M_Z^2\cos^2\theta_W)$, the tree-level custodial relation.
 
 What the framework does not supply is any of $g$, $v$ or $\theta_W$: the three are imported, and the two masses are three constants in two combinations. The dimensions check as they should — $M_W^2W_+W_-$ has dimension four, $2+1+1$ — and the two rows are numbered 48 and 49 in the display, the only two outside the forty-seven.
 
@@ -72,7 +75,7 @@ What the framework does not supply is any of $g$, $v$ or $\theta_W$: the three a
 
 ## One-Sentence Version
 
-The two vector masses are what the scalar kinetic term becomes at the minimum in unitary gauge, so a mass term that no invariant enumeration could contain stands as the residue of one — with $M_W=\tfrac12gv$, $M_Z=M_W/\cos\theta_W$ and $\rho=1$.
+The two vector masses are what the scalar kinetic term becomes at the minimum in unitary gauge, so a mass term that no invariant enumeration could contain stands as the residue of one — with $M_W=\tfrac12\hat g\,v$, $M_Z=M_W/\cos\theta_W$ and $\rho=1$.
 
 ## What This Simplification Omits
 

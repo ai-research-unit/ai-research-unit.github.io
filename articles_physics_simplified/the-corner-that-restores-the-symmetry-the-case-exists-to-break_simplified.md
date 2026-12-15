@@ -56,7 +56,7 @@ is why the corner's behaviour is a consequence of the double deletion and not of
   lacks is a scale.
 - It is not claimed that $\phi_{*}$ is approximately zero at $\varepsilon_{\mathrm{cls}}\to0$. The equation that fixes it does not exist
   there, so "approximately" has no referent.
-- It is not claimed that $\alpha_{4}/\pi$ changes. $1.85\%$ at $M_{X}$ and $0.43\%$ at $M_{P}$ are the phase's
+- It is not claimed that $\alpha_{4}/\pi$ changes. $1.85\%$ at $M_{X}$ and $0.42\%$ at $M_{P}$ are the phase's
   numbers; only the object they are compared with changes.
 - It is not claimed that the classical limit is inaccurate. It is accurate and empty, and those are different
   failures.

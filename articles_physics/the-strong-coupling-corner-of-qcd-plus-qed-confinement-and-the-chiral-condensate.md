@@ -5,7 +5,7 @@
 
 ## Introduction
 
-**The claim.** At low energy the colour coupling of QCD+QED is strong ($g_s\gtrsim1$ at the scale $\Lambda_{\mathrm{QCD}}$): colour is confined (area law, linear potential, colour-singlet hadrons only) and chiral symmetry is spontaneously broken in the light-quark sector, producing a quark condensate $\langle\bar q q\rangle\sim-\Lambda_{\mathrm{QCD}}^3$ and the pseudoscalar Goldstone bosons of chiral perturbation theory. The photon remains weakly coupled and does not confine; it couples to the electric charges of the hadrons and to the Goldstone modes (e.g. $\pi^0\to\gamma\gamma$ through the anomaly). There is no elementary scalar doublet; the only scalar vacuum condensates are composite (the quark condensate and the gluon condensate). No weak, scalar-Higgs, neutrino or CKM content appears.
+**The claim.** At low energy the colour coupling of QCD+QED is strong ($g_s\gtrsim1$ at the scale $\Lambda_{\mathrm{QCD}}$): colour is confined (area law, linear potential, colour-singlet hadrons only) and chiral symmetry is spontaneously broken in the light-quark sector, producing a quark condensate $\langle\bar q q\rangle\sim-\Lambda_{\mathrm{QCD}}^3$ and the pseudoscalar Goldstone bosons of chiral perturbation theory. The photon remains weakly coupled and does not confine; it couples to the electric charges of the hadrons and to the Goldstone modes (e.g. $\pi_{0}\to\gamma\gamma$ through the anomaly). There is no elementary scalar doublet; the only scalar vacuum condensates are composite (the quark condensate and the gluon condensate). No weak, scalar-Higgs, neutrino or CKM content appears.
 
 **The one-line statement.** Strong colour: confinement with string tension and hadrons; chiral symmetry breaking with $\langle\bar q q\rangle\sim-\Lambda_{\mathrm{QCD}}^3$, Goldstone pseudoscalars, GMOR relation; photon weak and electromagnetic decays only.
 
@@ -44,8 +44,8 @@ $$
 of order $\Lambda_{\mathrm{QCD}}^3$ (the precise value depends on the renormalisation scheme and scale). It breaks $\mathrm{SU}(N_f)_L\times\mathrm{SU}(N_f)_R$ to $\mathrm{SU}(N_f)_V$. The condensate is a composite operator; there is no elementary scalar field whose vacuum expectation value would break the symmetry (no Higgs doublet in this category).
 
 **Goldstone bosons.** The spontaneous breaking gives $N_f^2-1$ pseudoscalar Goldstone bosons:
-- for $N_f=2$ ($u,d$): three pions ($\pi^\pm,\pi^0$);
-- for $N_f=3$ ($u,d,s$): eight ($\pi^\pm,\pi^0,K^\pm,K^0,\bar K^0,\eta$), with the $\eta'$ heavy because the $\mathrm{U}(1)_A$ anomaly removes it from the Goldstone multiplet.
+- for $N_f=2$ ($u,d$): three pions ($\pi_{\pm},\pi_{0}$);
+- for $N_f=3$ ($u,d,s$): eight ($\pi_{\pm},\pi_{0},K_{\pm},K_{0},\bar K_{0},\eta$), with the $\eta'$ heavy because the $\mathrm{U}(1)_A$ anomaly removes it from the Goldstone multiplet.
 Their decay constant is $f_\pi\simeq3.0062\times10^{-21}$ (conventions vary by $\sqrt2$); the Goldstone Lagrangian is the chiral perturbation theory of [The Effective Theory of QCD+QED](the-effective-theory-of-qcd-plus-qed-chiral-perturbation-theory-euler-heisenberg-and-the-matching-at-the-decoupling-scale.html).
 
 **GMOR relation.** For small quark masses, the Goldstone mass satisfies the Gell-Mann–Oakes–Renner relation:
@@ -57,8 +57,8 @@ $$
 Numerically $m_\pi\simeq4.4113\times10^{-21}$–$4.5747\times10^{-21}$ with $m_u+m_d\sim(9.8029\times10^{-23}\text{--}2.2873\times10^{-22})$ and $\langle\bar q q\rangle\sim-(8.1691\times10^{-21})^3$. The relation shows the pion as the pseudo-Goldstone boson of spontaneous chiral symmetry breaking with the small quark masses as explicit breaking.
 
 **Photon and QED corrections.** The photon remains weakly coupled at low scales ($\alpha_u\simeq1/861.023$, $\alpha_s\sim1$); it couples to the electric charges of the quarks and hadrons and produces:
-- the $\pi^0\to\gamma\gamma$ decay through the axial anomaly (the Wess–Zumino–Witten term);
-- electromagnetic mass splittings (e.g. $m_{\pi^\pm}-m_{\pi^0}\simeq1.5031\times10^{-22}$, dominated by the Coulomb self-energy);
+- the $\pi_{0}\to\gamma\gamma$ decay through the axial anomaly (the Wess–Zumino–Witten term);
+- electromagnetic mass splittings (e.g. $m_{\pi_{\pm}}-m_{\pi_{0}}\simeq1.5031\times10^{-22}$, dominated by the Coulomb self-energy);
 - radiative corrections to hadron masses and decay rates, of order $2\pi\alpha_u$;
 - the Coulomb potential between charged hadrons (see [The Non-Relativistic Corner](the-non-relativistic-corner-of-qcd-plus-qed-colour-coulomb-positronium-and-the-integrated-out-positron.html)).
 The photon does not break colour confinement; it is a colour singlet and remains massless.
@@ -83,8 +83,8 @@ with the gluon condensate $\langle(\alpha_s/\pi)G^2\rangle\sim(3.9212\times10^{-
 | GMOR | $m_\pi^2f_\pi^2=-(m_u+m_d)\langle\bar q q\rangle$ | small quark masses |
 | Gluon condensate | $\langle(\alpha_s/\pi)G^2\rangle\sim(3.9212\times10^{-22})^4$ | trace anomaly |
 | Photon | massless, weakly coupled, colour singlet | QED sector |
-| $\pi^0\to\gamma\gamma$ | anomaly WZW term | axial anomaly |
-| EM mass splitting | $m_{\pi^\pm}-m_{\pi^0}\simeq1.5031\times10^{-22}$ | Coulomb self-energy |
+| $\pi_{0}\to\gamma\gamma$ | anomaly WZW term | axial anomaly |
+| EM mass splitting | $m_{\pi_{\pm}}-m_{\pi_{0}}\simeq1.5031\times10^{-22}$ | Coulomb self-energy |
 
 ## Checks
 
@@ -92,13 +92,13 @@ with the gluon condensate $\langle(\alpha_s/\pi)G^2\rangle\sim(3.9212\times10^{-
 
 **Chiral symmetry.** Light chiral group $\mathrm{SU}(3)_L\times\mathrm{SU}(3)_R$ broken to $\mathrm{SU}(3)_V$ by $\langle\bar q q\rangle$; 8 Goldstone bosons (pseudoscalars); $\eta'$ heavy due to the $\mathrm{U}(1)_A$ anomaly; GMOR relation $m_\pi^2=(m_u+m_d)B$ with $B=-\langle\bar q q\rangle/f_\pi^2$.
 
-**Anomaly.** $\pi^0\to\gamma\gamma$ proceeds through the axial anomaly with the colour factor $N_c=3$; the Wess–Zumino–Witten term is present; no colour anomaly in the vector-like gauge sector.
+**Anomaly.** $\pi_{0}\to\gamma\gamma$ proceeds through the axial anomaly with the colour factor $N_c=3$; the Wess–Zumino–Witten term is present; no colour anomaly in the vector-like gauge sector.
 
 **Absence checks.** No elementary scalar doublet; no Higgs mechanism; no Yukawa coupling; no weak boson; no neutrino; no CKM matrix and no beyond-QCD CP violation except $\theta_{\mathrm{QCD}}$. The only scalar condensates are composite ($\langle\bar qq\rangle$, $\langle G^2\rangle$).
 
 ## Summary
 
-At strong colour coupling, QCD+QED confines: the Wilson loop has an area law with $\sigma\sim\Lambda_{\mathrm{QCD}}^2$, the asymptotic states are colour-singlet hadrons, and the static potential combines short-distance colour–Coulomb attraction with a linear confining term. In the light-quark sector chiral symmetry $\mathrm{SU}(N_f)_L\times\mathrm{SU}(N_f)_R$ breaks spontaneously to $\mathrm{SU}(N_f)_V$, with quark condensate $\langle\bar q q\rangle\sim-\Lambda_{\mathrm{QCD}}^3$ and $N_f^2-1$ pseudoscalar Goldstone bosons satisfying the GMOR relation $m_\pi^2=-(m_u+m_d)\langle\bar q q\rangle/f_\pi^2$; the $\eta'$ is heavy because of the axial anomaly, which also drives $\pi^0\to\gamma\gamma$. The trace anomaly generates the gluon condensate $\langle(\alpha_s/\pi)G^2\rangle\sim\Lambda_{\mathrm{QCD}}^4$. The photon remains weak, massless and colour-blind, contributing $O(2\pi\alpha_u)$ electromagnetic splittings; no elementary scalar, weak boson, neutrino or CKM phase exists.
+At strong colour coupling, QCD+QED confines: the Wilson loop has an area law with $\sigma\sim\Lambda_{\mathrm{QCD}}^2$, the asymptotic states are colour-singlet hadrons, and the static potential combines short-distance colour–Coulomb attraction with a linear confining term. In the light-quark sector chiral symmetry $\mathrm{SU}(N_f)_L\times\mathrm{SU}(N_f)_R$ breaks spontaneously to $\mathrm{SU}(N_f)_V$, with quark condensate $\langle\bar q q\rangle\sim-\Lambda_{\mathrm{QCD}}^3$ and $N_f^2-1$ pseudoscalar Goldstone bosons satisfying the GMOR relation $m_\pi^2=-(m_u+m_d)\langle\bar q q\rangle/f_\pi^2$; the $\eta'$ is heavy because of the axial anomaly, which also drives $\pi_{0}\to\gamma\gamma$. The trace anomaly generates the gluon condensate $\langle(\alpha_s/\pi)G^2\rangle\sim\Lambda_{\mathrm{QCD}}^4$. The photon remains weak, massless and colour-blind, contributing $O(2\pi\alpha_u)$ electromagnetic splittings; no elementary scalar, weak boson, neutrino or CKM phase exists.
 
 ## Extended Review: Derivation, Limits, and Consistency
 
@@ -137,7 +137,7 @@ The third test is symmetry and anomaly content of the effective theory. Integrat
 
 ### Worked Checks and Exercises
 
-1. **Counting check.** Confinement gives an area law for the fundamental Wilson loop and colour-singlet asymptotic hadrons; chiral symmetry breaking gives a quark condensate and pseudoscalar Goldstone modes. The photon remains weakly coupled and couples to electric charges and to the anomalous $\pi^0\to\gamma\gamma$ vertex. Reproduce the count from the terms displayed in the article and explain why the derived scale $\Lambda_{\mathrm{QCD}}$, the group constant $N_c=3$, and the normalisation constants are not parameters.
+1. **Counting check.** Confinement gives an area law for the fundamental Wilson loop and colour-singlet asymptotic hadrons; chiral symmetry breaking gives a quark condensate and pseudoscalar Goldstone modes. The photon remains weakly coupled and couples to electric charges and to the anomalous $\pi_{0}\to\gamma\gamma$ vertex. Reproduce the count from the terms displayed in the article and explain why the derived scale $\Lambda_{\mathrm{QCD}}$, the group constant $N_c=3$, and the normalisation constants are not parameters.
 2. **Limit check.** Set $g_s=0$: confinement and the chiral condensate disappear, leaving free coloured quarks as a global degeneracy and the QED sector. Set $e=0$: the photon couplings and electromagnetic mass shifts disappear, leaving the colour-confining and chiral-breaking strong sector. Identify which terms disappear and which discrete labels remain, then compare with the corresponding QCD, QED, or free-layer article.
 3. **Boundary and review check.** Verify that no retained equation contains a scalar, weak boson, neutrino, Yukawa, or flavour-mixing entry. If a sentence mentions such an object, it must be stating only what is deleted or comparing with the Standard Model parent.
 
@@ -152,5 +152,5 @@ The review standard for this article is agreement with the two parent descriptio
 - [The Strong-Coupling Corner of the Standard Model](../articles_physics/confinement-and-the-loss-of-partonic-information-in-biquaternionic-form.html) — the Standard Model version.
 - [The Strong-Coupling Corner of QCD](../articles_physics/the-chiral-condensate-an-order-parameter-the-corner-produces-and-cannot-compute.html) — the colour parent.
 - [The Effective Theory of QCD+QED](the-effective-theory-of-qcd-plus-qed-chiral-perturbation-theory-euler-heisenberg-and-the-matching-at-the-decoupling-scale.html) — chiral perturbation theory.
-- [The Gauge Identity, the Anomaly and the Axioms of QCD+QED](the-gauge-identity-the-anomaly-and-the-axioms-of-qcd-plus-qed.html) — the axial anomaly and $\pi^0\to\gamma\gamma$.
+- [The Gauge Identity, the Anomaly and the Axioms of QCD+QED](the-gauge-identity-the-anomaly-and-the-axioms-of-qcd-plus-qed.html) — the axial anomaly and $\pi_{0}\to\gamma\gamma$.
 - [The Colour–Coulomb Potential at $N=3$](the-colour-coulomb-potential-at-n-3-c-f-4-3-and-the-octet-repulsion.html) — the short-distance potential.

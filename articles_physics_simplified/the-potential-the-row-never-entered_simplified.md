@@ -5,13 +5,13 @@
 
 **Claim.** Corner 7 freezes the trace direction and evaluates the potential along it, and that potential is one the
 deletion never entered. The tree tilt is the quartic's, $4\lambda_{1}t\operatorname{tr}\Xi_{0}^{3}=-96\lambda_{1}v^{3}t$ on
-$D$; the one-loop fermion term is built from $y\Xi_{0}$ and contributes a constant, $\partial_{t}V_{1}^{\xi}=0$. Neither
+$D$; the one-loop fermion term is built from $y\Xi_{0}$ and contributes a constant, $\partial_{t}V_{\xi,1}=0$. Neither
 contains $y'$, so the answer is fixed by the quartic sector and audited exactly: no matching, no tower, no $y'$ budget.
 Had the determinant carried the trace, the corner would have owed a term of the loop's own order and would have needed
 $y'$ to say by how much.
 
 $$
-\boxed{\;\partial_{t}V_{1}^{\xi}=0,\qquad \partial_{t}V_{\mathrm{tree}}(t=0)=4\lambda_{1}\operatorname{tr}\Xi_{0}^{3}=-96\lambda_{1}v^{3}\ \text{on }D,\qquad\text{neither term contains }y':\ \text{the corner lands on a potential the deletion never entered.}\;}
+\boxed{\;\partial_{t}V_{\xi,1}=0,\qquad \partial_{t}V_{\mathrm{tree}}(t=0)=4\lambda_{1}\operatorname{tr}\Xi_{0}^{3}=-96\lambda_{1}v^{3}\ \text{on }D,\qquad\text{neither term contains }y':\ \text{the corner lands on a potential the deletion never entered.}\;}
 $$
 
 ## The Load-Bearing Ideas

@@ -48,7 +48,7 @@ No derivative is written with a dot. A total derivative is a fraction with the p
 
 The prime marks the imaginary part of a coefficient and nothing else: $r'_{\imath}$ in $R_{\imath}=r_{\imath}+ir'_{\imath}$ is the part carrying the $i$, as $q'_t=r'_t$ in $Q_t=q_t+iq'_t$; on a whole glyph it names the antiquaternion part, $\tilde q'$ in $\tilde Q=\tilde q+i\tilde q'$. It is not a derivative mark, not a frame label, not a source point and not a label of a transformed element — those take a numeric or role subscript, and a derivative is $df/dx$, never $f'$. Labels that are not derivatives: the second Lorentz label $\bar l$, a conjugate spinor index $\bar\alpha$, the conjugate matrix $\bar\Pi$.
 
-No contravariant index is printed anywhere in the series, because the one metric is the identity; a contraction is an explicit sum naming the index and its set, $\sum_{\imath\in\{x,y,z\}}\vec e_{\imath}\,\partial/\partial r_{\imath}$, never a repeated index left to the summation convention. A caret marks a power or a name ($e^{\varsigma_{\mathrm{exm}}}$, $\mathrm{Cl}^{i}$, $M_4^{\sigma}$), never a frame slot.
+No contravariant index is printed anywhere in the series, because the one metric is the identity; a contraction is an explicit sum naming the index and its set, $\sum_{\imath\in\{x,y,z\}}\vec e_{\imath}\,\partial/\partial r_{\imath}$, never a repeated index left to the summation convention. A caret marks a power or a name ($e^{\varsigma_{\mathrm{exm}}}$, $\mathrm{Cl}_{i}$, $M_{4,\sigma}$), never a frame slot.
 
 ### 4. The gradient, the Laplacian and the d'Alembertian
 

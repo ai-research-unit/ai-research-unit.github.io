@@ -99,7 +99,7 @@ because $\partial_\nu\partial_\mu F_{\mu\nu}=0$. The electric current is conserv
 
 **Count check.** Eight colour equations (one per adjoint generator), one electromagnetic equation, nine fermion Dirac equations. No scalar equation.
 
-**Absence check.** No equation contains $W^\pm$, $Z$, a scalar doublet, a neutrino or a CKM entry.
+**Absence check.** No equation contains $W_{\pm}$, $Z$, a scalar doublet, a neutrino or a CKM entry.
 
 ## Summary
 

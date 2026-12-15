@@ -63,7 +63,7 @@ one, and the boundary $2.449=\sqrt{6}$ does not change. Claiming a changed coeff
 ### 7. What the corner finds
 
 The trace-mode corner leaves the origin and finds a potential the deletion never entered: the one-loop fermion term is traceless
-($\partial_{t}V_{1}^{\xi}=0$, because it is built from $y\Xi_{0}$), and the tree tilt is the quartic's, $-96\lambda_{1}v^{3}t$ on
+($\partial_{t}V_{\xi,1}=0$, because it is built from $y\Xi_{0}$), and the tree tilt is the quartic's, $-96\lambda_{1}v^{3}t$ on
 $D$, the trace-direction article's $-96(\lambda_{1}+\lambda_{5})v^{3}$ at $\lambda_{5}=0$. So the case is rigid where the parent
 is displaceable — the deleted row was what moved the ratio with $t$ — and no printed number records that.
 

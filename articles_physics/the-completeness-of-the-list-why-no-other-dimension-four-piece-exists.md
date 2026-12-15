@@ -91,11 +91,11 @@ Five candidates that a reader will look for, and the answer for each.
 |---|---|---|
 | $m_\gamma^2\sum_{\mu}\varepsilon_{\mu}A_{\mu}A_{\mu}$ | $2$ | forbidden: a mass for an unbroken connection |
 | $m_g^2\sum_{a}\sum_{\mu}\varepsilon_{\mu}G_{a,\mu}G_{a,\mu}$ | $2$ | forbidden, the same argument, colour adjoint |
-| $\tfrac12m_\nu\bar\nu^c_L\nu_L$ | $3$ | no dimension-four ancestor: the operator is dimension five before breaking |
+| $\tfrac12m_\nu\bar\nu_{L,c}\nu_L$ | $3$ | no dimension-four ancestor: the operator is dimension five before breaking |
 | $h\sum_{\mu}\varepsilon_{\mu}\sum_{\nu}\varepsilon_{\nu}F_{\mu\nu}F_{\mu\nu}$ | $5$ | dimension, and no ancestor; generated at one loop |
 | $\sum_{\mu}\varepsilon_{\mu}\sum_{\nu}\varepsilon_{\nu}\bar{\tilde\Xi}S_{\mu\nu}\tilde\Xi F_{\mu\nu}$ | $5$ | dimension; the anomalous moment is a loop effect |
 
-The neutrino mass deserves its own paragraph, because the residual criterion admits it. $\tfrac12m_\nu\bar\nu^c_L\nu_L$ carries no colour, no charge and dimension three. It is a perfectly good invariant of $SU(3)_c\times U(1)_{\mathrm{em}}$, and a list built on residual invariance alone would contain it. It is excluded because the broken-phase term has to come from somewhere: its only ancestor is the Weinberg operator $\frac{c_{ab}}{\Lambda}(L^T i\tau_2H)(L^T i\tau_2H)$, of dimension five, which is not in the symmetric-phase list either. The absence is therefore a statement about the unbroken theory. It is not a statement that neutrinos are massless in nature, and [The Nine Dirac Masses](the-nine-dirac-masses-and-the-tenth-the-minimal-model-omits.html) says so.
+The neutrino mass deserves its own paragraph, because the residual criterion admits it. $\tfrac12m_\nu\bar\nu_{L,c}\nu_L$ carries no colour, no charge and dimension three. It is a perfectly good invariant of $SU(3)_c\times U(1)_{\mathrm{em}}$, and a list built on residual invariance alone would contain it. It is excluded because the broken-phase term has to come from somewhere: its only ancestor is the Weinberg operator $\frac{c_{ab}}{\Lambda}(L^T i\tau_2H)(L^T i\tau_2H)$, of dimension five, which is not in the symmetric-phase list either. The absence is therefore a statement about the unbroken theory. It is not a statement that neutrinos are massless in nature, and [The Nine Dirac Masses](the-nine-dirac-masses-and-the-tenth-the-minimal-model-omits.html) says so.
 
 $hF\tilde F$ is the exclusion that tests descent. It is dimension three if written with a massless photon and a single $h$, it is CP-odd, and it is invariant under colour and electromagnetism. Nothing in the residual criterion removes it. What removes it is descent: the CP-odd dimension-four objects of the unbroken group are $\sum_{a}G_{a}\tilde G_{a}$, $W\tilde W$ and $B\tilde B$, and all three are total derivatives. There is no CP-odd dimension-four operator with an $h$ in it, so there is none below. The same argument covers $hZ\tilde F$ and $hZ\tilde Z$.
 
@@ -143,7 +143,7 @@ Five candidates a reader looks for are absent for five different reasons: the ph
 | $[\mathcal{O}]=n_V+n_h+\tfrac32n_F+n_D$ | The dimension formula |
 | $\sum_{\mu}\varepsilon_{\mu}\sum_{\nu}\varepsilon_{\nu}F_{\mu\nu}\tilde F_{\mu\nu}$ | The dual contraction, a total derivative |
 | $hF\tilde F$ | The CP-odd scalar–photon operator, excluded by descent |
-| $\bar\nu^c_L\nu_L$ | The Majorana mass, admitted by residual invariance alone |
+| $\bar\nu_{L,c}\nu_L$ | The Majorana mass, admitted by residual invariance alone |
 
 ## Further Reading
 

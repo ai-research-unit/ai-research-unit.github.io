@@ -1,5 +1,6 @@
 # __What the Coefficient Is For in QCD+QED: Asymptotic Freedom, the Running of $2\pi\alpha_u$ and the Scale__
 
+
 ----> <a href="../articles_physics_simplified/what-the-coefficient-is-for-in-qcd-plus-qed-asymptotic-freedom-the-running-of-alpha-and-the-scale_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
@@ -39,7 +40,7 @@ As $\mu$ increases, $2\pi\alpha_u$ increases: the vacuum polarisation screens th
 
 **Numerical scale.** From the electron threshold to $M_Z$, $2\pi\alpha_u$ rises from $\sim1/861.023$ to $\sim1/128$; the leading-log estimate with $b_{\mathrm{em}}=32/3$ gives the right order of magnitude, with the exact value depending on the thresholds of the muon, tau and quarks. The mixing of the running of $2\pi\alpha_u$ and $\alpha_s$ occurs only through the common fermion loops and the two-loop mixed corrections, not through a mixed gauge boson.
 
-**Why the photon stays long-ranged.** Because $2\pi\alpha_u$ grows only logarithmically with energy, the photon remains weakly coupled at all accessible scales; there is no analogue of confinement in the abelian factor. The Coulomb potential $eQ/(4\pi r)$ survives at long distances because the photon is massless and not self-interacting, even though virtual charged pairs screen it.
+**Why the photon stays long-ranged.** Because $2\pi\alpha_u$ grows only logarithmically with energy, the photon remains weakly coupled at all accessible scales; there is no analogue of confinement in the abelian factor. The Coulomb potential $eQ/r$ survives at long distances because the photon is massless and not self-interacting, even though virtual charged pairs screen it.
 
 **No scalar or weak thresholds.** In the full Standard Model the running of $2\pi\alpha_u$ and $\alpha_s$ receives thresholds from $W,Z,h$; in this category those are deleted. The thresholds are only the nine fermion masses $m_e,m_\mu,m_\tau$ and $m_u,m_d,m_s,m_c,m_b,m_t$. Between thresholds the coefficients are fixed by the active field content.
 

@@ -1,5 +1,8 @@
 # __The Mean-Field Corner of the Electroweak Model: $N=2$ and the Doublet Gradient__ (simplified)
 
+**Coupling convention.** The corpus unrationalized charges satisfy $e^2=\alpha_u$ and $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$; the rationalized amplitude couplings used in the mass, decay, vertex and gauge-self-interaction displays are $\hat e=2\sqrt2\pi e$, $\hat g=2\sqrt2\pi g$, $\hat g_{\mathrm Y}=2\sqrt2\pi g_{\mathrm Y}$, so $\hat e=\hat g\sin\theta_W=\hat g_{\mathrm Y}\cos\theta_W$.
+
+
 ----> <a href="../articles_physics/the-mean-field-corner-of-the-electroweak-model-n-2-and-the-doublet-gradient.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
@@ -7,10 +10,10 @@
 
 ## The Load-Bearing Ideas
 
-1. **N=2 doublet:** $H=(H^+,H^0)$ has two complex components, four real scalar fields; the mean-field order parameter is a four-component vector with unbroken $O(4)\simeq\mathrm{SU}(2)_L\times\mathrm{SU}(2)_R$ structure.
+1. **N=2 doublet:** $H=(H_{+},H_{0})$ has two complex components, four real scalar fields; the mean-field order parameter is a four-component vector with unbroken $O(4)\simeq\mathrm{SU}(2)_L\times\mathrm{SU}(2)_R$ structure.
 2. **Mean-field action:** $\Gamma_{\mathrm{MF}}=\int d^4x[Z|D_\mu H|^2-V_{\mathrm{eff}}(H^\dagger H)]$; the potential minimum determines the broken phase.
 3. **Gradient expansion:** the two-derivative term controls Goldstone kinetic terms and gauge-boson masses; higher derivatives are suppressed by the cutoff.
-4. **Fluctuations:** radial mode $h$ with $m_h^2=2\lambda v^2$ (renormalized), three Goldstones eaten by $W^\pm,Z$; no physical Goldstone in unitary gauge.
+4. **Fluctuations:** radial mode $h$ with $m_h^2=2\lambda v^2$ (renormalized), three Goldstones eaten by $W_{\pm},Z$; no physical Goldstone in unitary gauge.
 5. **No colour mean field:** colour multiplicity three enters only quark loops in the effective potential; no colour condensate or colour gradient term exists.
 
 ## Preserved Numbers and Qualifications
@@ -26,7 +29,7 @@ The following relations are the exact ones preserved from the full article; they
 | colour | multiplicity $3$ on quark sums only; no colour connection |
 | parameter count | $17=4+9+4$ in the broken basis |
 | the gradient expansion keeps the two-derivative term; higher-derivative terms are suppressed by the cutoff scale. | preserved relation |
-| The doublet $H=(H^+,H^0)$ has $N=2$ complex components, equivalently four real scalar fields. In the unbroken phase the global symmetry is $O(4)\simeq\mathrm{SU}(2)_L\times\mathrm{SU}(2)_R$ (with hypercharge embedded), and the mean-field order parameter is the vector of four real fields. | preserved relation |
+| The doublet $H=(H_{+},H_{0})$ has $N=2$ complex components, equivalently four real scalar fields. In the unbroken phase the global symmetry is $O(4)\simeq\mathrm{SU}(2)_L\times\mathrm{SU}(2)_R$ (with hypercharge embedded), and the mean-field order parameter is the vector of four real fields. | preserved relation |
 | The gradient term is fixed by gauge invariance and the wave-function renormalization: $Z\,|D_\mu H|^2$ with $D_\mu=\partial_\mu-ig\tau_{a}W_{a,\mu}/2-ig_{\mathrm Y}Y B_\mu$. | preserved relation |
 
 The qualifications are the same as in the full article: colour is not gauged, the dimension-four cut excludes higher-dimensional operators, the Standard Model parent is not edited, and the numerical values of the parameters are inputs rather than predictions.

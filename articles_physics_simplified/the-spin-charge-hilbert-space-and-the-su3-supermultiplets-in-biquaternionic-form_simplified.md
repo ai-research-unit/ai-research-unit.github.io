@@ -32,15 +32,15 @@ Pauli's spin is a doubling of the space of wave functions, realised by the tenso
 The spin doublet is
 
 $$
-\tau^{\frac12,0}\ (\text{spin }\tfrac12)\qquad\text{and}\qquad\tau^{0,\frac12}\ (\text{spin }-\tfrac12),
+\tau_{\frac12,0}\ (\text{spin }\tfrac12)\qquad\text{and}\qquad\tau_{0,\frac12}\ (\text{spin }-\tfrac12),
 $$
 
-the fundamental doublet and the Dirac equation's content; the same construction at the next interlocking place gives $\tau^{1,\frac12}\oplus\tau^{\frac12,1}$, and so on, so there are infinitely many spin doublets, each a pair of states $\pm\frac12$ on the spin-$\frac12$ line and its dual.
+the fundamental doublet and the Dirac equation's content; the same construction at the next interlocking place gives $\tau_{1,\frac12}\oplus\tau_{\frac12,1}$, and so on, so there are infinitely many spin doublets, each a pair of states $\pm\frac12$ on the spin-$\frac12$ line and its dual.
 
 The spin triplet, built within $\mathcal{H}_S^3\otimes\mathcal{H}_\infty$, has fundamental members
 
 $$
-\tau^{1,0}\ (\text{spin }1),\qquad\tau^{\frac12,\frac12}\ (\text{spin }0),\qquad\tau^{0,1}\ (\text{spin }-1),
+\tau_{1,0}\ (\text{spin }1),\qquad\tau_{\frac12,\frac12}\ (\text{spin }0),\qquad\tau_{0,1}\ (\text{spin }-1),
 $$
 
 the two outer states on the spin-$1$ line and its dual, the middle on the spin-$0$ line. The general multiplet is $\mathcal{H}_S^{2s+1}\otimes\mathcal{H}_\infty$ for $s=0,\tfrac12,1,\tfrac32,\dots$, whose $2s+1$ states are the projections $-s,-s+1,\dots,s$ distributed over the spin lines; the multiplets are fermionic for half-integer $s$ and bosonic for integer $s$, every one has an antiparticle multiplet reached by the dual lines, and every such space is infinite-dimensional because of the $\mathcal{H}_\infty$ factor — a property of the construction, not a defect.
@@ -66,10 +66,10 @@ $$
 with a state vector written
 
 $$
-|A\rangle=\bigl(\tau^{l\bar l},\ \mathrm{sym}^{(k,r)},\ \mathrm{Cl}_{n,m},\ S_{(n+m)/2},\ C^{a,b,c,d,e,f,g},\ \dots\bigr),
+|A\rangle=\bigl(\tau_{l\bar l},\ \mathrm{sym}^{(k,r)},\ \mathrm{Cl}_{n,m},\ S_{(n+m)/2},\ C_{a,b,c,d,e,f,g},\ \dots\bigr),
 $$
 
-the entries being the Lorentz representation $\tau^{l\bar l}$ fixing the spin $s=|l-\bar l|$, the symmetric representation space $\mathrm{sym}^{(k,r)}$ of degree $(k+1)(r+1)=(2l+1)(2\bar l+1)$, the Clifford algebra $\mathrm{Cl}_{n,m}$ associated with the representation, its spin space $S_{(n+m)/2}$, and the $\mathbb{Z}_2\times\mathbb{Z}_2\times\mathbb{Z}_2$ group of the discrete operations of the CPT article. The main object defining a vector is the representation $\tau^{l\bar l}$; the Clifford algebra, the spin space and the discrete group belong to the spinor structure.
+the entries being the Lorentz representation $\tau_{l\bar l}$ fixing the spin $s=|l-\bar l|$, the symmetric representation space $\mathrm{sym}^{(k,r)}$ of degree $(k+1)(r+1)=(2l+1)(2\bar l+1)$, the Clifford algebra $\mathrm{Cl}_{n,m}$ associated with the representation, its spin space $S_{(n+m)/2}$, and the $\mathbb{Z}_2\times\mathbb{Z}_2\times\mathbb{Z}_2$ group of the discrete operations of the CPT article. The main object defining a vector is the representation $\tau_{l\bar l}$; the Clifford algebra, the spin space and the discrete group belong to the spinor structure.
 
 ### 5. Superselection, rays, and the central extension
 
@@ -85,7 +85,7 @@ and when $\omega\neq1$ the ordinary theory of group representations does not app
 
 ### 6. The biquaternion reading, factor by factor
 
-The relation is a relation of one of the three factors. The spin factor $\mathcal{H}_S$ is exactly the framework's own spinor structure: the Lorentz representations $\tau^{l\bar l}$, the spin lines and the spin spaces $S_{(n+m)/2}$ are the corpus's objects, and the finite-dimensional spin space of a state is the module of the biquaternion algebra or of its tensor powers, with the mass formula $m^{(s)}=\mu_0(l+\tfrac12)(\bar l+\tfrac12)$ fixing the degree on each spin line.
+The relation is a relation of one of the three factors. The spin factor $\mathcal{H}_S$ is exactly the framework's own spinor structure: the Lorentz representations $\tau_{l\bar l}$, the spin lines and the spin spaces $S_{(n+m)/2}$ are the corpus's objects, and the finite-dimensional spin space of a state is the module of the biquaternion algebra or of its tensor powers, with the mass formula $m^{(s)}=\mu_0(l+\tfrac12)(\bar l+\tfrac12)$ fixing the degree on each spin line.
 
 The charge factor is a different matter: the internal groups act there by central extension, and the algebra's own compact structure reaches $\mathrm{SU}(2)$ and stops, so the $\mathrm{SU}(3)$ of the charge triplet's further generalisation is not an algebra of $\mathbb{B}$ — the spin–charge space is something the framework can state and lay out but not something it contains.
 
@@ -93,7 +93,7 @@ The infinite-dimensional factor $\mathcal{H}_\infty$ is the third point: it is w
 
 ### 7. What is established, transcribed, and missing
 
-Established and recomputed: the spin multiplet is $\mathcal{H}_S^{2s+1}\otimes\mathcal{H}_\infty$ and the charge multiplet $\mathcal{H}_Q^m\otimes\mathcal{H}_\infty$; the spin triplet's members are $\tau^{1,0}$, $\tau^{1/2,1/2}$, $\tau^{0,1}$ with spins $+1,0,-1$, and the doublet's is $\tau^{1/2,0}\oplus\tau^{0,1/2}$ with spins $\pm\frac12$ — tensor-product decompositions checkable in the corpus's representation ring; the degree $\dim\mathrm{sym}^{(k,r)}=(k+1)(r+1)$ equals $(2l+1)(2\bar l+1)$ for $\tau^{l\bar l}$ with $k=2l$, $r=2\bar l$, so the vector label's two entries carry the same number; and a symmetry of rays is $*$-unitary or antiunitary, with both possible exactly over $\mathbb{C}$.
+Established and recomputed: the spin multiplet is $\mathcal{H}_S^{2s+1}\otimes\mathcal{H}_\infty$ and the charge multiplet $\mathcal{H}_Q^m\otimes\mathcal{H}_\infty$; the spin triplet's members are $\tau_{1,0}$, $\tau_{1/2,1/2}$, $\tau_{0,1}$ with spins $+1,0,-1$, and the doublet's is $\tau_{1/2,0}\oplus\tau_{0,1/2}$ with spins $\pm\frac12$ — tensor-product decompositions checkable in the corpus's representation ring; the degree $\dim\mathrm{sym}^{(k,r)}=(k+1)(r+1)$ equals $(2l+1)(2\bar l+1)$ for $\tau_{l\bar l}$ with $k=2l$, $r=2\bar l$, so the vector label's two entries carry the same number; and a symmetry of rays is $*$-unitary or antiunitary, with both possible exactly over $\mathbb{C}$.
 
 Transcribed, not derived: the whole construction of the space, the von Neumann and convergence conditions, and the superselection interpretation; the central-extension treatment of the internal symmetries and the identification of $\mathrm{SU}(2)$ and $\mathrm{SU}(3)$ as the acting groups; and the particle content — which supermultiplets exist and which charge multiplets they reduce to.
 
@@ -102,7 +102,7 @@ Gaps left visible: no derivation of the internal symmetry group, the framework r
 ## Five-Sentence Summary
 
 1. The construction tensors a finite spin space, a finite charge space and von Neumann's abstract Hilbert space into $\mathcal{H}_S\otimes\mathcal{H}_Q\otimes\mathcal{H}_\infty$, the last built with the von Neumann and convergence conditions.
-2. Spin multiplets are $\mathcal{H}_S^{2s+1}\otimes\mathcal{H}_\infty$ with the doublet $\tau^{1/2,0}\oplus\tau^{0,1/2}$ and the triplet $\tau^{1,0}$, $\tau^{1/2,1/2}$, $\tau^{0,1}$, all infinite-dimensional because of the $\mathcal{H}_\infty$ factor.
+2. Spin multiplets are $\mathcal{H}_S^{2s+1}\otimes\mathcal{H}_\infty$ with the doublet $\tau_{1/2,0}\oplus\tau_{0,1/2}$ and the triplet $\tau_{1,0}$, $\tau_{1/2,1/2}$, $\tau_{0,1}$, all infinite-dimensional because of the $\mathcal{H}_\infty$ factor.
 3. Charge multiplets are $\mathcal{H}_Q^2$ (fundamental) and $\mathcal{H}_Q^3$ (Kemmer's $+1,0,-1$), the charge taking the values $\{-1,0,\bar0\}$ according to the division ring carrying the representation.
 4. Superselection gives coherent subspaces, and Wigner's theorem forces symmetries to be $*$-unitary or antiunitary, so the multiplication law is a ray representation $T_{gh}=\omega(g,h)T_gT_h$ whose remedy is a central extension.
 5. Of the three factors the framework owns only $\mathcal{H}_S$; $\mathcal{H}_Q$ with its $\mathrm{SU}(3)$ is added and $\mathcal{H}_\infty$ is not constructed, which is the exact limit of the identification.
@@ -115,4 +115,4 @@ The spin–charge Hilbert space is a transcribed three-factor construction of wh
 
 - The summary, the notation table, further reading and the external-literature note; the open-questions section; and the extended discussion of coherent subspaces and of the incomplete enumeration of superselection rules.
 
-Kept: the claim and the construction paragraph naming Wigner, Pauli, Heisenberg and Kemmer; the von Neumann condition with the Haar measure and the convergence condition; the doubling with $\mathcal{H}_S^2\otimes\mathcal{H}_\infty$ and $\tilde\Xi_S$; the doublet and its infinite chain with $\tau^{1,1/2}\oplus\tau^{1/2,1}$; the triplet display with spins $+1,0,-1$; the general $2s+1$ multiplet, the fermionic/bosonic split, the antiparticle multiplets and the infinite-dimensional property; the charge displays with fundamental and adjoint labels and the $+1,0,-1$ states; the $\mathcal{H}_Q^N$ extension; the $\{-1,0,\bar0\}$ trichotomy with its three division rings; the boxed space and the full vector display with $(k+1)(r+1)=(2l+1)(2\bar l+1)$ and the $\mathbb{Z}_2^3$ group; the 1952 superselection result and the coherent-subspace reading; Wigner's theorem with the field-automorphism argument; the ray-representation display; the central extension; the factor-by-factor reading with the mass formula $m^{(s)}=\mu_0(l+\tfrac12)(\bar l+\tfrac12)$; the $\mathrm{SU}(2)$-not-$\mathrm{SU}(3)$ limit; the $\mathcal{H}_\infty$ bundle remark; and the three-part established/transcribed/gap ledger.
+Kept: the claim and the construction paragraph naming Wigner, Pauli, Heisenberg and Kemmer; the von Neumann condition with the Haar measure and the convergence condition; the doubling with $\mathcal{H}_S^2\otimes\mathcal{H}_\infty$ and $\tilde\Xi_S$; the doublet and its infinite chain with $\tau_{1/2,1}\oplus\tau_{1/2,1}$; the triplet display with spins $+1,0,-1$; the general $2s+1$ multiplet, the fermionic/bosonic split, the antiparticle multiplets and the infinite-dimensional property; the charge displays with fundamental and adjoint labels and the $+1,0,-1$ states; the $\mathcal{H}_Q^N$ extension; the $\{-1,0,\bar0\}$ trichotomy with its three division rings; the boxed space and the full vector display with $(k+1)(r+1)=(2l+1)(2\bar l+1)$ and the $\mathbb{Z}_2^3$ group; the 1952 superselection result and the coherent-subspace reading; Wigner's theorem with the field-automorphism argument; the ray-representation display; the central extension; the factor-by-factor reading with the mass formula $m^{(s)}=\mu_0(l+\tfrac12)(\bar l+\tfrac12)$; the $\mathrm{SU}(2)$-not-$\mathrm{SU}(3)$ limit; the $\mathcal{H}_\infty$ bundle remark; and the three-part established/transcribed/gap ledger.

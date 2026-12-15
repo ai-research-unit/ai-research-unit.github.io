@@ -81,7 +81,7 @@ $$
 \tilde{Q}_H \;=\; \{\cdot, H\}, \qquad \frac{df}{dr'_t} = \{f, H\},
 $$
 
-and its flow ${\xi_{\mathrm{flw}}}_{r'_{t}}^H$ is a one-parameter group of canonical (Poisson) transformations. Its generator is the derivation $D_H(f) = \{f, H\}$ of the algebra $C^\infty(P)$ of functions. Every Hamiltonian defines such a flow; the group of Hamiltonian diffeomorphisms so obtained is infinite dimensional, since its generators $H$ range over all functions modulo the constants.
+and its flow ${\xi_{\mathrm{flw}}}_{r'_{t},H}$ is a one-parameter group of canonical (Poisson) transformations. Its generator is the derivation $D_H(f) = \{f, H\}$ of the algebra $C^\infty(P)$ of functions. Every Hamiltonian defines such a flow; the group of Hamiltonian diffeomorphisms so obtained is infinite dimensional, since its generators $H$ range over all functions modulo the constants.
 
 The phase space relevant to the biquaternion rotor is the **coadjoint orbit of the symmetry group**. For the compact case take $\vec S = S_1 \vec e_x + S_2 \vec e_y + S_3 \vec e_z$, a real pure quaternion, with the Lie–Poisson bracket
 
@@ -99,8 +99,8 @@ Both constructions now present the same **shape**: a generator that is a derivat
 |---|---|---|
 | Generating object | $G \in \mathrm{SL}(2,\mathbb{C})$ | $H \in C^\infty(P)$ |
 | Generator (derivation) | $\zeta_G = [G,\cdot]$ on $\mathbb{B}$ ($*$-unitary sector) | $D_H = \{\cdot, H\}$ on $C^\infty(P)$ |
-| Exponential | $R = \exp(r'_t\,G)$ | flow ${\xi_{\mathrm{flw}}}_{r'_{t}}^H$ |
-| Finite transformation | $\tilde{Q} \mapsto R \tilde{Q} R^{*}$ | $x \mapsto {\xi_{\mathrm{flw}}}_{r'_{t}}^H(x)$ |
+| Exponential | $R = \exp(r'_t\,G)$ | flow ${\xi_{\mathrm{flw}}}_{r'_{t},H}$ |
+| Finite transformation | $\tilde{Q} \mapsto R \tilde{Q} R^{*}$ | $x \mapsto {\xi_{\mathrm{flw}}}_{r'_{t},H}(x)$ |
 | Carrier | finite-dimensional algebra $\mathbb{B}$ | infinite-dimensional space of functions |
 
 The resemblance is a resemblance of **generators and exponentials**. It is not an identification of the two structures, because the first column acts on a finite-dimensional algebra and the second on an infinite-dimensional algebra of functions, and because a general derivation in the second column — a general Hamiltonian vector field — need not be of the form $\zeta_G$. The next section isolates the class on which the two columns coincide exactly; the sections after it exhibit the failures.
@@ -150,7 +150,7 @@ The factor $2$ is the spinor double cover: the rotor parameter is half the rotat
 Both sides of this identity are derivations of the algebra of functions on the orbit, and they agree on the coordinate functions $S_i$; hence they agree on the whole polynomial algebra they generate, and the agreement descends to the orbit because both annihilate the Casimir ($[G,\vec S^2] = 0$ and $\{\vec S^2, H\} = 0$). Consequently the flows agree as one-parameter groups,
 
 $$
-\boxed{\;\rho\big(\exp(r'_t\,G)\big) \;=\; {\xi_{\mathrm{flw}}}_{r'_{t}}^{H_G} \qquad \text{on the orbit, for all } r'_t\;}.
+\boxed{\;\rho\big(\exp(r'_t\,G)\big) \;=\; {\xi_{\mathrm{flw}}}_{r'_{t},H_G} \qquad \text{on the orbit, for all } r'_t\;}.
 $$
 
 So: **on the coadjoint orbit, $SU(2)$ action and the Hamiltonian flow of the corresponding linear Hamiltonian are the same one-parameter group.** The map $G \mapsto H_G$ is a linear isomorphism from the compact Lie algebra $\mathrm{SU}(2)$ (the scalar-free real pure quaternions) onto the space of linear functions $\mathrm{span}\{S_1, S_2, S_3\}$ on the orbit, and it intertwines the exponential map of $SU(2)$ with the Hamiltonian flow. This is the exact sense of the similitude.
@@ -255,7 +255,7 @@ So the resemblance is real, exact on a definite island, and not an isomorphism. 
 
 ## Summary
 
-A biquaternion rotor $\rho(R)(\tilde{Q}) = R \tilde{Q} R^{*}$, with $\langle R\rangle_{\natural} = e_t$, and a Hamiltonian flow $\frac{dx}{dr'_t} = \{x, H\}$ share a shape: each is the exponential of a derivation, the inner derivation $\mathrm{ad}_G = [G,\cdot]$ for the rotor (in its $*$-unitary sector), the Poisson derivation $\{\cdot,H\}$ for the flow. On the coadjoint orbit, and for the linear Hamiltonians $H_G = 2G\cdot\vec S$, the two are the **same one-parameter group**: the generator identity $[G,\vec S] = \{\vec S, H_G\}$ was verified to $2\times10^{-16}$ on three independent axes, and the flow identity $\rho(\exp(r'_t\,G)) = {\xi_{\mathrm{flw}}}_{r'_{t}}^{H_G}$ to $8\times10^{-15}$ out to $r'_t = 2$, with the rotor normalisation $\langle R\rangle_{\natural} = e_t$ respected throughout. The generator correspondence was checked on two independent Hamiltonians, $\omega_3 S_3$ and $\omega_1 S_1$.
+A biquaternion rotor $\rho(R)(\tilde{Q}) = R \tilde{Q} R^{*}$, with $\langle R\rangle_{\natural} = e_t$, and a Hamiltonian flow $\frac{dx}{dr'_t} = \{x, H\}$ share a shape: each is the exponential of a derivation, the inner derivation $\mathrm{ad}_G = [G,\cdot]$ for the rotor (in its $*$-unitary sector), the Poisson derivation $\{\cdot,H\}$ for the flow. On the coadjoint orbit, and for the linear Hamiltonians $H_G = 2G\cdot\vec S$, the two are the **same one-parameter group**: the generator identity $[G,\vec S] = \{\vec S, H_G\}$ was verified to $2\times10^{-16}$ on three independent axes, and the flow identity $\rho(\exp(r'_t\,G)) = {\xi_{\mathrm{flw}}}_{r'_{t},H_G}$ to $8\times10^{-15}$ out to $r'_t = 2$, with the rotor normalisation $\langle R\rangle_{\natural} = e_t$ respected throughout. The generator correspondence was checked on two independent Hamiltonians, $\omega_3 S_3$ and $\omega_1 S_1$.
 
 The resemblance is not an isomorphism, and each of its failures was verified. $SU(2)$ is finite dimensional and acts on a finite-dimensional algebra; the Hamiltonian flows form an infinite-dimensional group acting on functions. A non-linear Hamiltonian such as $\digamma_{\mathrm{cff}} S_3^2$ has a field-dependent generator $G(\vec S) = \digamma_{\mathrm{cff}} S_3\vec u_z$ and is not the flow of any rotor; its angular velocity depends on latitude. In the boost sector the rotor generator is an anticommutator, not a derivation (Leibniz defect $0.51$), and the boost rotor is not an algebra automorphism (defect $0.62$), though it is unit-norm, Hermitian, and carries the laboratory frame to the moving frame in the positive-rapidity convention. A free-particle flow is a shear that does not preserve the biquaternion norm and is therefore not a rotor conjugation; translations are affine, and their generators are not inner derivations.
 
@@ -278,7 +278,7 @@ The similitude is exact on the coadjoint orbit for the linear Hamiltonians, and 
 | $\zeta_G(\tilde{Q}) = GX + XG^\dagger$ | Infinitesimal rotor generator |
 | $\mathrm{ad}_G = [G,\cdot]$ | Inner derivation ($*$-unitary sector) |
 | $\{\cdot,\cdot\}$, $\tilde{Q}_H = \{\cdot,H\}$ | Poisson bracket; Hamiltonian vector field |
-| $H$, ${\xi_{\mathrm{flw}}}_{r'_{t}}^H$ | Hamiltonian; its flow |
+| $H$, ${\xi_{\mathrm{flw}}}_{r'_{t},H}$ | Hamiltonian; its flow |
 | $D_H = \{\cdot,H\}$ | Hamiltonian (Poisson) derivation |
 | $\vec S$, $\{S_i,S_j\} = \varepsilon_{\imath\jmath\ell}S_{\imath}$ | Coadjoint-orbit coordinate; Lie–Poisson bracket |
 | $H_G = 2G\cdot\vec S$ | Hamiltonian generating the rotor flow $G$ |

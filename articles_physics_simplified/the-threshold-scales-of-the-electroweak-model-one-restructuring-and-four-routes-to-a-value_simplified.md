@@ -1,15 +1,18 @@
 # __The Threshold Scales of the Electroweak Model: One Restructuring and Four Routes to a Value__ (simplified)
 
+**Coupling convention.** The corpus unrationalized charges satisfy $e^2=\alpha_u$ and $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$; the rationalized amplitude couplings used in the mass, decay, vertex and gauge-self-interaction displays are $\hat e=2\sqrt2\pi e$, $\hat g=2\sqrt2\pi g$, $\hat g_{\mathrm Y}=2\sqrt2\pi g_{\mathrm Y}$, so $\hat e=\hat g\sin\theta_W=\hat g_{\mathrm Y}\cos\theta_W$.
+
+
 ----> <a href="../articles_physics/the-threshold-scales-of-the-electroweak-model-one-restructuring-and-four-routes-to-a-value.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** The model has one restructuring, electroweak symmetry breaking at $v\simeq8.0384\times10^{-18}$, and four routes to the electroweak value: $M_W=gv/2$, the Fermi constant, the radiative precision relation, and threshold matching, with no colour threshold.
+**Claim.** The model has one restructuring, electroweak symmetry breaking at $v\simeq8.0384\times10^{-18}$, and four routes to the electroweak value: $M_W=\hat g\,v/2$, the Fermi constant, the radiative precision relation, and threshold matching, with no colour threshold.
 
 ## The Load-Bearing Ideas
 
 1. **One restructuring:** $\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y\to\mathrm{U}(1)_{\mathrm{em}}$ at $v\simeq8.0384\times10^{-18}$; the three Goldstones are eaten and the photon stays massless.
 2. **Thresholds:** symmetry breaking at $v$, massive vector threshold $M_W,M_Z$, top threshold $m_t$, Higgs threshold $m_h$, and light fermion masses; no colour threshold or $\Lambda_{\mathrm{QCD}}$.
-3. **Four routes:** (i) tree relation $M_W=gv/2$; (ii) Fermi constant $G_F/\sqrt2=1/(2v^2)=g^2/(8M_W^2)$; (iii) radiative precision relation $M_W^2=\rho M_Z^2\cos^2\theta_W$ with $\Delta r$; (iv) threshold matching at $M_W$ to the Fermi theory.
+3. **Four routes:** (i) tree relation $M_W=\hat g\,v/2$; (ii) Fermi constant $G_F/\sqrt2=1/(2v^2)=\hat g^2/(8M_W^2)$; (iii) radiative precision relation $M_W^2=\rho M_Z^2\cos^2\theta_W$ with $\Delta r$; (iv) threshold matching at $M_W$ to the Fermi theory.
 4. **Agreement and differences:** routes agree at tree level and differ by loop corrections $\Delta r$, $\Delta\rho$ and finite threshold terms; colour multiplicity three enters top loops only.
 5. **Values:** $v\simeq8.0384\times10^{-18}$, $M_W\simeq2.6272\times10^{-18}$, $M_Z\simeq2.9801\times10^{-18}$, $m_t\simeq5.653\times10^{-18}$, $m_h\simeq4.0845\times10^{-18}$.
 
@@ -26,7 +29,7 @@ The following relations are the exact ones preserved from the full article; they
 | colour | multiplicity $3$ on quark sums only; no colour connection |
 | parameter count | $17=4+9+4$ in the broken basis |
 | with $M_W\simeq2.6272\times10^{-18}$, $M_Z\simeq2.9801\times10^{-18}$, $m_t\simeq5.653\times10^{-18}$, $m_h\simeq4.0845\times10^{-18}$. | preserved relation |
-| The electroweak symmetry breaking is the single phase restructuring of the model: the scalar doublet acquires the expectation value $v$, the three Goldstones become the longitudinal modes of $W^\pm,Z$, and the photon remains massless. | preserved relation |
+| The electroweak symmetry breaking is the single phase restructuring of the model: the scalar doublet acquires the expectation value $v$, the three Goldstones become the longitudinal modes of $W_{\pm},Z$, and the photon remains massless. | preserved relation |
 | The number of thresholds in the running is therefore four in structure: $v$ (the symmetry breaking/mass generation), $M_W,M_Z$ (massive vector decoupling), $m_t$ (top quark), and $m_h$ (radial scalar); with the light fermion thresholds at their masses. | preserved relation |
 
 The qualifications are the same as in the full article: colour is not gauged, the dimension-four cut excludes higher-dimensional operators, the Standard Model parent is not edited, and the numerical values of the parameters are inputs rather than predictions.
@@ -38,11 +41,11 @@ For a check of the direction of the statements, read the full article's Calculat
 
 ## Five-Sentence Summary
 
-The electroweak model undergoes one symmetry restructuring at $v$ around $8.0384\times10^{-18}$. Its thresholds are the massive vector scale, the top mass and the Higgs mass, with no colour threshold. The electroweak scale can be accessed through the tree relation $M_W=gv/2$. It can also be accessed through the Fermi constant, the radiative precision relation and threshold matching. All four routes agree at tree level and differ by loop corrections.
+The electroweak model undergoes one symmetry restructuring at $v$ around $8.0384\times10^{-18}$. Its thresholds are the massive vector scale, the top mass and the Higgs mass, with no colour threshold. The electroweak scale can be accessed through the tree relation $M_W=\hat g\,v/2$. It can also be accessed through the Fermi constant, the radiative precision relation and threshold matching. All four routes agree at tree level and differ by loop corrections.
 
 ## One-Sentence Version
 
-Electroweak symmetry breaking at $v\simeq8.0384\times10^{-18}$ is the single restructuring, with four routes to the scale through $M_W=gv/2$, $G_F$, radiative precision and threshold matching, and no colour threshold.
+Electroweak symmetry breaking at $v\simeq8.0384\times10^{-18}$ is the single restructuring, with four routes to the scale through $M_W=\hat g\,v/2$, $G_F$, radiative precision and threshold matching, and no colour threshold.
 
 ## What This Simplification Omits
 

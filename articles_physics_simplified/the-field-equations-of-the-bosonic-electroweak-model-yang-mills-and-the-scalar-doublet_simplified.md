@@ -1,5 +1,8 @@
 # __The Field Equations of the Bosonic Electroweak Model: Yang–Mills and the Scalar Doublet__ (simplified)
 
+**Coupling convention.** The corpus unrationalized charges satisfy $e^2=\alpha_u$ and $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$; the rationalized amplitude couplings used in the mass, decay, vertex and gauge-self-interaction displays are $\hat e=2\sqrt2\pi e$, $\hat g=2\sqrt2\pi g$, $\hat g_{\mathrm Y}=2\sqrt2\pi g_{\mathrm Y}$, so $\hat e=\hat g\sin\theta_W=\hat g_{\mathrm Y}\cos\theta_W$.
+
+
 ----> <a href="../articles_physics/the-field-equations-of-the-bosonic-electroweak-model-yang-mills-and-the-scalar-doublet.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
@@ -15,9 +18,9 @@
 
 ## Preserved Numbers and Qualifications
 
-In the broken basis, the system becomes Maxwell for the photon, Proca equations with sources for $W^\pm$ and $Z$, and the Higgs equation. The scalar current is the doublet's own.
+In the broken basis, the system becomes Maxwell for the photon, Proca equations with sources for $W_{\pm}$ and $Z$, and the Higgs equation. The scalar current is the doublet's own.
 
-Varying the action with respect to $W_{a,\nu}$, $B_\nu$ and $H^\dagger$ gives $D_\mu F_{a,\mu\nu}=g j_{a,\nu}$ with $j_{a,\nu}=i[H^\dagger\tau_{a}D_{\nu} H-(D_{\nu} H)^\dagger\tau_{a}H]$, $\partial_\mu B_{\mu\nu}=g_{\mathrm Y}j_{Y,\nu}$ with $j_{Y,\nu}=i[H^\dagger Y_{\mathrm{hch}}D_{\nu} H-\text{h.c.}]$, and $D_\mu D_{\mu} H+\mu^2H-2\lambda(H^\dagger H)H=0$. The covariant derivative on the adjoint indices is $D_\mu X_{a}=\partial_\mu X_{a}+g\epsilon_{abc}W_{b,\mu} X_{c}$. The non-abelian current is covariantly conserved on shell, $D_\nu j_{a,\nu}=0$; the abelian hypercharge current is ordinarily conserved, $\partial_\nu j_{Y,\nu}=0$. The temporal components are Gauss constraints, $D_iF_{a,i0}=gj_{a,0}$ and $\partial_iB_{i0}=g_{\mathrm Y}j_{Y,0}$, with no second time derivative of the temporal potentials; after breaking one combination is the photon Gauss law. In the mass basis the photon obeys Maxwell with $e j_{\mathrm{em},\nu}$, the $Z$ and $W^\pm$ obey Proca equations with sources and masses $M_Z$, $M_W$, and the Higgs satisfies the nonlinear equation with $m_h^2$, the cubic and quartic self-couplings and the $hVV$ terms. There is no spin-half current, no Dirac equation and no colour current.
+Varying the action with respect to $W_{a,\nu}$, $B_\nu$ and $H^\dagger$ gives $D_\mu F_{a,\mu\nu}=g j_{a,\nu}$ with $j_{a,\nu}=i[H^\dagger\tau_{a}D_{\nu} H-(D_{\nu} H)^\dagger\tau_{a}H]$, $\partial_\mu B_{\mu\nu}=g_{\mathrm Y}j_{Y,\nu}$ with $j_{Y,\nu}=i[H^\dagger Y_{\mathrm{hch}}D_{\nu} H-\text{h.c.}]$, and $D_\mu D_{\mu} H+\mu^2H-2\lambda(H^\dagger H)H=0$. The covariant derivative on the adjoint indices is $D_\mu X_{a}=\partial_\mu X_{a}+g\epsilon_{abc}W_{b,\mu} X_{c}$. The non-abelian current is covariantly conserved on shell, $D_\nu j_{a,\nu}=0$; the abelian hypercharge current is ordinarily conserved, $\partial_\nu j_{Y,\nu}=0$. The temporal components are Gauss constraints, $D_iF_{a,i0}=gj_{a,0}$ and $\partial_iB_{i0}=g_{\mathrm Y}j_{Y,0}$, with no second time derivative of the temporal potentials; after breaking one combination is the photon Gauss law. In the mass basis the photon obeys Maxwell with $e j_{\mathrm{em},\nu}$, the $Z$ and $W_{\pm}$ obey Proca equations with sources and masses $M_Z$, $M_W$, and the Higgs satisfies the nonlinear equation with $m_h^2$, the cubic and quartic self-couplings and the $hVV$ terms. There is no spin-half current, no Dirac equation and no colour current.
 
 ## Five-Sentence Summary
 

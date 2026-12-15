@@ -1,4 +1,6 @@
 # __Representation Is a Function of Spin__
+**Charge convention.** Charges are dimensionless Original Planck charges with $\epsilon_0=1$; the elementary charge magnitude is $e^{2}=\alpha_u=1/861.023$, the Coulomb potential is $e/r$, the force is $e_1e_2/r^2$, and the electron carries $-e$. The charge/coupling letter $q$ is signed as stated on the page: $q=Qe$ where the page uses the electric-charge sign, and $q=-Qe$ where it uses the opposite coupling sign.
+
 
 ----> <a href="../articles_physics_simplified/representation-is-a-function-of-spin_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
@@ -95,7 +97,7 @@ The connection action is left multiplication, and left multiplication does not r
 
 **A chiral connection theory needs two different actions on the two values.** It needs the group to act on $L$ and to act differently, or not at all, on $R$. Left multiplication cannot do this: it is one operator, acting on one side, on a module that contains both letters. That is the whole obstruction, and it is a statement about the carrier and not about the completeness of the work.
 
-The abelian case is the exception, and it is the one the corpus has. A right multiplication *can* return two different factors on the two values, which is why the framework carries a chiral $\mathrm{U}(1)$ — the charge element $b$ of [Chiral Fermions in the Biquaternion Framework](chiral-fermions-in-the-biquaternion-framework.html) with $ϙ_L\neqϙ_R$ — and cannot carry a chiral $SU(2)$.
+The abelian case is the exception, and it is the one the corpus has. A right multiplication *can* return two different factors on the two values, which is why the framework carries a chiral $\mathrm{U}(1)$ — the charge element $b$ of [Chiral Fermions in the Biquaternion Framework](chiral-fermions-in-the-biquaternion-framework.html) with $q_L\neqq_R$ — and cannot carry a chiral $SU(2)$.
 
 ## The Vector Row: Why It Matches
 

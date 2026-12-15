@@ -5,7 +5,7 @@
 
 ## Introduction
 
-The biquaternion algebra is the even part of the ambient algebra of Minkowski space, $\mathbb{B}\cong\mathrm{Cl}^{+}_{1,3}$, and that identification is the whole source of the geometric content of the series. It has a second consequence that is used throughout the physics articles but stated nowhere in one place: the ambient algebra is **$\mathbb{Z}/2$-graded**, and the grading is the fermion parity of the theory. The even slot is the bosonic sector, and it is the biquaternion algebra; the odd slot is the fermionic sector, and it is the slot that carries the Dirac generators and the anticommuting mode operators.
+The biquaternion algebra is the even part of the ambient algebra of Minkowski space, $\mathbb{B}\cong\mathrm{Cl}_{+,1,3}$, and that identification is the whole source of the geometric content of the series. It has a second consequence that is used throughout the physics articles but stated nowhere in one place: the ambient algebra is **$\mathbb{Z}/2$-graded**, and the grading is the fermion parity of the theory. The even slot is the bosonic sector, and it is the biquaternion algebra; the odd slot is the fermionic sector, and it is the slot that carries the Dirac generators and the anticommuting mode operators.
 
 This article states the grading once, in the Hermitian form that the rest of the corpus uses. The operator is the **Hermitian pair**
 
@@ -31,7 +31,7 @@ The ambient graded algebra, the two slots, the dictionary that sends $\vec e_x$ 
 
 ## The Grading of the Ambient Algebra
 
-**Given.** The ambient algebra is graded by parity, $\mathrm{Cl}_{1,3}=\mathrm{Cl}^0\oplus\mathrm{Cl}^1$, with $\mathrm{Cl}^i\mathrm{Cl}^j\subseteq\mathrm{Cl}^{i+j}$. The even part is $\mathbb{B}$, and the odd part is the slot containing the generators; the dictionary sends the algebra to the even slot, so every element of the algebra in which the series computes is even.
+**Given.** The ambient algebra is graded by parity, $\mathrm{Cl}_{1,3}=\mathrm{Cl}_{0}\oplus\mathrm{Cl}^1$, with $\mathrm{Cl}_{i}\mathrm{Cl}^j\subseteq\mathrm{Cl}^{i+j}$. The even part is $\mathbb{B}$, and the odd part is the slot containing the generators; the dictionary sends the algebra to the even slot, so every element of the algebra in which the series computes is even.
 
 The multiplication table, read physically, is the parity table,
 
@@ -44,7 +44,7 @@ $$
 
 that is, the parity of a product is the sum of the parities. The generator of the coordinate $x_{\imath}$ is odd. A product of two generators is even: the composite multiplies on the left by $e_{\imath} e_\rho$ and on the right by the product of the two right-hand units, with the one factor $i^2=-1$ in front, so it is the action of a bivector; the volume element, the product of the four, is even as well; and the square of one generator is $\pm e_t$, a scalar, hence even. The **physical interpretation** is the whole of the grading in one sentence: a product of an odd number of fermionic objects is fermionic; a product of an even number is bosonic.
 
-**Remark.** The identification $\mathbb{B}\cong\mathrm{Cl}^{+}_{1,3}$ is therefore not merely "$\mathbb{B}$ is a subalgebra"; it says *which* slot of the ambient graded algebra the biquaternion algebra is. The whole physics series computes in the bosonic sector, and this is why the parity sign of the section after next is invisible in it.
+**Remark.** The identification $\mathbb{B}\cong\mathrm{Cl}_{+,1,3}$ is therefore not merely "$\mathbb{B}$ is a subalgebra"; it says *which* slot of the ambient graded algebra the biquaternion algebra is. The whole physics series computes in the bosonic sector, and this is why the parity sign of the section after next is invisible in it.
 
 ## The Dagger Is Even
 
@@ -167,7 +167,7 @@ Several distinct $\mathbb{Z}/2$'s coexist in the framework, and the parity of th
 
 | structure | what it grades | an algebra grading? |
 |---|---|---|
-| parity (this article) | $\mathrm{Cl}_{1,3}=\mathrm{Cl}^0\oplus\mathrm{Cl}^1$, bosonic/fermionic | yes, of the ambient algebra only |
+| parity (this article) | $\mathrm{Cl}_{1,3}=\mathrm{Cl}_{0}\oplus\mathrm{Cl}^1$, bosonic/fermionic | yes, of the ambient algebra only |
 | chirality (left/right) | the side of the operator; the element carries the value $\tilde Q_L$ or $\tilde Q_R$ | no; a side is not a grading |
 | sector splitting $\mathbb{B}_{\Psi}\oplus\mathbb{B}_{\Phi}$ | the Hermitian dagger, informational/material | **no**; it is the eigen-decomposition of the dagger and grades the symmetrized product only |
 | frame grading $\beta$ | large/small components, Foldy–Wouthuysen | no; a frame-dependent split |
@@ -212,7 +212,7 @@ so the two odd parameters have multiplied to the even element $\vec e_z$, and th
 
 ## Summary
 
-The ambient algebra is $\mathbb{Z}/2$-graded, $\mathrm{Cl}_{1,3}=\mathrm{Cl}^0\oplus\mathrm{Cl}^1$, with even part the biquaternion algebra $\mathbb{B}\cong\mathrm{Cl}^{+}_{1,3}$ and odd part the slot that carries the Dirac generators. The operator of the article is the **Hermitian pair** $\mathrm{Sd}_x(y)=x\,y\,x^{*}$: the Hermitian adjoint on the right, one parameter, and no second factor. The dagger is **even**, so it preserves the parity, and the two sectors $\mathbb{B}_{\Psi}$ and $\mathbb{B}_{\Phi}$ of the corpus are its fixed and anti-fixed loci, the eigen-decomposition of the Hermitian structure of the algebra and not an algebra grading.
+The ambient algebra is $\mathbb{Z}/2$-graded, $\mathrm{Cl}_{1,3}=\mathrm{Cl}_{0}\oplus\mathrm{Cl}^1$, with even part the biquaternion algebra $\mathbb{B}\cong\mathrm{Cl}_{+,1,3}$ and odd part the slot that carries the Dirac generators. The operator of the article is the **Hermitian pair** $\mathrm{Sd}_x(y)=x\,y\,x^{*}$: the Hermitian adjoint on the right, one parameter, and no second factor. The dagger is **even**, so it preserves the parity, and the two sectors $\mathbb{B}_{\Psi}$ and $\mathbb{B}_{\Phi}$ of the corpus are its fixed and anti-fixed loci, the eigen-decomposition of the Hermitian structure of the algebra and not an algebra grading.
 
 The dagger is not the inverse: for invertible $x$ one has $x^{*}=\sigma(\langle x\rangle_{\natural})\sigma(x)^{-1}$, so the condition for equality is $\sigma(x)=\sigma(\langle x\rangle_{\natural})x$. In particular the two coincide on the real-quaternion slice of norm one, and the two-sided operator multiplies the quaternionic norm by $\lvert \langle x\rangle_{\natural}\rvert^{2}$, being norm-preserving exactly on the norm-one slice. The $*$-unitary slice is a compact group of real dimension four, while the inverse slice is the group of invertibles and the route to the Lorentz group.
 
@@ -222,7 +222,7 @@ The parity is the scalar sign $\varepsilon_x=(-1)^{\lvert x\rvert}$, and the gra
 
 | Symbol | Meaning |
 |---|---|
-| $\mathrm{Cl}_{1,3}=\mathrm{Cl}^0\oplus\mathrm{Cl}^1$ | The graded ambient algebra; $\mathrm{Cl}^0=\mathbb{B}$ |
+| $\mathrm{Cl}_{1,3}=\mathrm{Cl}_{0}\oplus\mathrm{Cl}^1$ | The graded ambient algebra; $\mathrm{Cl}_{0}=\mathbb{B}$ |
 | $Q\mapsto ie_{\imath} Q\vec e_{\mathrm{spt}(\imath)}$ | The generator of the coordinate $x_{\imath}$, odd; two of them compose to a bivector, even |
 | $x^{*}=\sigma(\alpha(x^{r}))$ | The Hermitian dagger; even, anti-involution |
 | $\mathbb{B}_{\Psi},\mathbb{B}_{\Phi}$ | Fixed and anti-fixed loci of the dagger; informational and material sectors |

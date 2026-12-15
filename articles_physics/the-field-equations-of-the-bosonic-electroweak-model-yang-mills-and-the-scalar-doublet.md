@@ -1,5 +1,8 @@
 # __The Field Equations of the Bosonic Electroweak Model: Yang–Mills and the Scalar Doublet__
 
+**Coupling convention.** The corpus unrationalized charges satisfy $e^2=\alpha_u$ and $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$. The rationalized amplitude couplings used in the mass, decay, vertex and gauge-self-interaction displays are $\hat e=2\sqrt2\pi e$, $\hat g=2\sqrt2\pi g$, $\hat g_{\mathrm Y}=2\sqrt2\pi g_{\mathrm Y}$, with $\hat e=\hat g\sin\theta_W=\hat g_{\mathrm Y}\cos\theta_W$. At $M_Z$: $e=0.03527$, $g=0.07335$, $g_{\mathrm Y}=0.04022$ and $\hat e=0.31339$, $\hat g=0.65174$, $\hat g_{\mathrm Y}=0.35742$.
+
+
 ----> <a href="../articles_physics_simplified/the-field-equations-of-the-bosonic-electroweak-model-yang-mills-and-the-scalar-doublet_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
@@ -164,13 +167,13 @@ $$
 
 These equations are the Euler–Lagrange equations of the density; there is no spin-half current and no Dirac equation because there is no spin-half field. The current $j_{a,\nu}$ is the $\mathrm{SU}(2)_L$ current carried by the doublet, and $j_{Y,\nu}$ is its hypercharge current. The factor $\tau_{a}$ in $j_{a,\nu}$ includes the generator normalisation; the corresponding $W_{a}$ coupling in $D_\mu$ is $g\tau_{a}$, so the factor of $g$ on the right-hand side of the Yang–Mills equation is the same coupling that appears in the covariant derivative.
 
-The scalar equation can be written in components. With $H=(H^+,H^0)^T$, the upper and lower components obey coupled equations through the covariant derivative. In the unitary gauge $H=(0,(v+h)/\sqrt2)^T$, the three Goldstone equations are replaced by the conditions that the eaten modes vanish, and the remaining equation is the nonlinear Higgs equation
+The scalar equation can be written in components. With $H=(H_{+},H_{0})^T$, the upper and lower components obey coupled equations through the covariant derivative. In the unitary gauge $H=(0,(v+h)/\sqrt2)^T$, the three Goldstone equations are replaced by the conditions that the eaten modes vanish, and the remaining equation is the nonlinear Higgs equation
 
 $$
 \Box h+m_h^2h+\frac{3m_h^2}{2v}h^2+\frac{m_h^2}{2v^2}h^3=0.
 $$
 
-The cubic and quartic terms come from the expansion of $V(H)$ around the vacuum; the mass term is $m_h^2=2\lambda v^2$. The equation is the same as in the pure Higgs sector, with the difference that here the Higgs also couples to $W^\pm$ and $Z$ through the covariant derivative.
+The cubic and quartic terms come from the expansion of $V(H)$ around the vacuum; the mass term is $m_h^2=2\lambda v^2$. The equation is the same as in the pure Higgs sector, with the difference that here the Higgs also couples to $W_{\pm}$ and $Z$ through the covariant derivative.
 
 ## Current Conservation and the Gauss Law
 
@@ -196,7 +199,7 @@ D_i F_{a,i0}=g\,j_{a,0},
 \partial_i B_{i0}=g_{\mathrm Y}\,j_{Y,0}.
 $$
 
-These equations contain no second time derivative of the temporal potentials; they constrain the charges and the longitudinal parts of the connections. In the broken phase one combination is the photon Gauss law and the orthogonal combination is the constraint associated with the massive $Z$. The longitudinal polarisations of $W^\pm$ and $Z$ are the eaten Goldstones; their equations are consequences of the scalar equation and the gauge constraints, not independent dynamical equations.
+These equations contain no second time derivative of the temporal potentials; they constrain the charges and the longitudinal parts of the connections. In the broken phase one combination is the photon Gauss law and the orthogonal combination is the constraint associated with the massive $Z$. The longitudinal polarisations of $W_{\pm}$ and $Z$ are the eaten Goldstones; their equations are consequences of the scalar equation and the gauge constraints, not independent dynamical equations.
 
 ## The Broken-Phase Equations
 
@@ -230,7 +233,7 @@ so the longitudinal component is not an independent propagating mode in the free
 
 $$
 (\Box+m_h^2)h+\frac{3m_h^2}{2v}h^2+\frac{m_h^2}{2v^2}h^3
-+\frac{m_h^2}{v}W^+_\mu W_{-,\mu}
++\frac{m_h^2}{v}W_{+,\mu} W_{-,\mu}
 +\frac{m_h^2}{2v}Z_\mu Z_{\mu}+\cdots=0,
 $$
 
@@ -264,7 +267,7 @@ The parent equations are [The Field Equations of the Standard Model: Yang–Mill
 
 The field equations are the Yang–Mills equations for $W_{a,\mu}$, the abelian equation for $B_\mu$, and the gauged Klein–Gordon equation for the doublet. The only source currents are the scalar doublet's; there is no spin-half current and no Dirac equation.
 
-The abelian current is ordinarily conserved, the non-abelian current only covariantly, and the Gauss law fixes the temporal components. In the broken basis the system becomes Maxwell for the photon, Proca equations for $W^\pm$ and $Z$, and the Higgs equation.
+The abelian current is ordinarily conserved, the non-abelian current only covariantly, and the Gauss law fixes the temporal components. In the broken basis the system becomes Maxwell for the photon, Proca equations for $W_{\pm}$ and $Z$, and the Higgs equation.
 
 ## Summary of Notation
 

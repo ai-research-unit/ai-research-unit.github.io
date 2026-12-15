@@ -1,5 +1,6 @@
 # __The Non-Relativistic Corner of the Bosonic Electroweak Model: The Scalar and the Longitudinal $W$__ (simplified)
 
+
 ----> <a href="../articles_physics/the-non-relativistic-corner-of-the-bosonic-electroweak-model-the-scalar-and-the-longitudinal-w.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
@@ -17,7 +18,7 @@
 
 The non-relativistic description of the longitudinal mode applies only for $p\ll M_W$; at high energy the equivalence theorem governs it.
 
-In the non-relativistic corner the real Higgs scalar $h$ is written as $h=(e^{-im_ht}\psi_h+e^{im_ht}\psi_h^*)/\sqrt{2m_h}$, and the Klein–Gordon equation becomes the Schrödinger equation $i\partial_t\psi_h=-\nabla^2\psi_h/(2m_h)+\cdots$; the cubic self-coupling oscillates and averages to zero at leading order, while the quartic gives a contact interaction of order $m_h^2/v^2$. The massive vector $W^\pm$ obeys the Proca equation $\partial_\mu W_{\mu\nu}+M_W^2W_{\nu}=0$ with the constraint $\partial_\mu W_{\mu}=0$, leaving three polarisations; at $E\gg M_W$ the longitudinal polarisation is described by the eaten Goldstone through the equivalence theorem $\mathcal M(W_L)=\mathcal M(\phi)+O(M_W/E)$, while at $|\mathbf p|\ll M_W$ the full constrained Proca field must be kept. There are no spin-half fields: no Pauli spinor, no Pauli Hamiltonian, no spin–orbit Thomas half, no spin-half anomalous magnetic moment and no colour Thomas term. A spin-one Proca polarisation precesses in a magnetic field, but that is not spin-half Thomas–BMT precession. The corner therefore contains only the scalar envelope and the constrained massive-vector modes, with no spin-half or colour carriers.
+In the non-relativistic corner the real Higgs scalar $h$ is written as $h=(e^{-im_ht}\psi_h+e^{im_ht}\psi_h^*)/\sqrt{2m_h}$, and the Klein–Gordon equation becomes the Schrödinger equation $i\partial_t\psi_h=-\nabla^2\psi_h/(2m_h)+\cdots$; the cubic self-coupling oscillates and averages to zero at leading order, while the quartic gives a contact interaction of order $m_h^2/v^2$. The massive vector $W_{\pm}$ obeys the Proca equation $\partial_\mu W_{\mu\nu}+M_W^2W_{\nu}=0$ with the constraint $\partial_\mu W_{\mu}=0$, leaving three polarisations; at $E\gg M_W$ the longitudinal polarisation is described by the eaten Goldstone through the equivalence theorem $\mathcal M(W_L)=\mathcal M(\phi)+O(M_W/E)$, while at $|\mathbf p|\ll M_W$ the full constrained Proca field must be kept. There are no spin-half fields: no Pauli spinor, no Pauli Hamiltonian, no spin–orbit Thomas half, no spin-half anomalous magnetic moment and no colour Thomas term. A spin-one Proca polarisation precesses in a magnetic field, but that is not spin-half Thomas–BMT precession. The corner therefore contains only the scalar envelope and the constrained massive-vector modes, with no spin-half or colour carriers.
 
 ## Five-Sentence Summary
 

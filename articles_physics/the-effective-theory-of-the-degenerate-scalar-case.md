@@ -20,7 +20,7 @@ $$
 which is the mass split and, divided by $\operatorname{tr}\mathbb 1=4$, the generated trace mass
 
 $$
-\mu_{s}^{\lambda}=\frac{\mu_{\Xi}}{16\pi^{2}}\Bigl(\ln\frac{\mu_{\Xi}}{\mu^{2}}-1\Bigr)
+\mu_{s,\lambda}=\frac{\mu_{\Xi}}{16\pi^{2}}\Bigl(\ln\frac{\mu_{\Xi}}{\mu^{2}}-1\Bigr)
 \bigl(\lambda_{1}+10\lambda_{3}+12\lambda_{4}\bigr).
 $$
 
@@ -193,15 +193,15 @@ the bracket, and the factor four in the denominator is $\operatorname{tr}\mathbb
 **The generated trace mass.** Dividing the split by four,
 
 $$
-\mu_{s}^{\lambda}=\frac{\mu_{\Xi}}{16\pi^{2}}\Bigl(\ln\frac{\mu_{\Xi}}{\mu^{2}}-1\Bigr)
+\mu_{s,\lambda}=\frac{\mu_{\Xi}}{16\pi^{2}}\Bigl(\ln\frac{\mu_{\Xi}}{\mu^{2}}-1\Bigr)
 \bigl(\lambda_{1}+10\lambda_{3}+12\lambda_{4}\bigr),
 $$
 
-because the tree split is $4\mu_{s}$ and the loop's split is $4\mu_{s}^{\mathrm{eff}}$. This is the sense in
+because the tree split is $4\mu_{s}$ and the loop's split is $4\mu_{\mathrm{eff},s}$. This is the sense in
 which the deleted row comes back: not as a row, but as a coefficient the loop writes.
 
 **The magnitude.** With $\lambda_{i}\sim0.1$ and a logarithm of order one,
-$\mu_{s}^{\lambda}/\mu_{\Xi}\sim0.1/16\pi^{2}\approx6\times10^{-4}$. The split is small and it is not zero, and
+$\mu_{s,\lambda}/\mu_{\Xi}\sim0.1/16\pi^{2}\approx6\times10^{-4}$. The split is small and it is not zero, and
 the two statements are compatible: a small nonzero split is exactly what "not radiatively natural" means.
 
 **Why the gauge piece decides the question.** The scalar piece can be tuned away by one condition on the
@@ -228,7 +228,7 @@ the trace term's $4\mu_{s}$ is bought back at one loop. That sentence is the cat
 ## The Matching
 
 **At $M_{\mathrm{VR}}$.** The parent matches with a trace mass $\mu_{\Xi}+4\mu_{s}$. The case matches at tree
-level with $\mu_{\Xi}$ and at one loop with $\mu_{\Xi}+4\mu_{s}^{\mathrm{eff}}$. The difference between the two
+level with $\mu_{\Xi}$ and at one loop with $\mu_{\Xi}+4\mu_{\mathrm{eff},s}$. The difference between the two
 matchings is the deletion and its one-loop reversal, stated in one line.
 
 **What is matched.** The gauge coupling, the quartic couplings and the Yukawa couplings at the scale
@@ -259,7 +259,7 @@ degeneracy also survives in the pole masses requires the one-loop field-renormal
 must be computed and must not be assumed proportional to the identity: the same $\mathbf{15}\oplus\mathbf{1}$
 argument applies to it. The article states the check and does not assume its outcome.
 
-**What the article does not claim.** It does not claim a two-loop result, a value for $\mu_{s}^{\mathrm{eff}}$
+**What the article does not claim.** It does not claim a two-loop result, a value for $\mu_{\mathrm{eff},s}$
 beyond the one-loop logarithm, or a resolution of the tuning. It claims the structure of the sum, the symmetric
 point, the two invariants and the vanishing surface.
 
@@ -284,7 +284,7 @@ article does not supply.
 4. $\lambda_{2}$ is in the common shift only; $\lambda_{1}$ and $\lambda_{3}$ are in both; $\lambda_{4}$ is in
    the split only.
 5. The split is $B_{\lambda}=\frac{\mu_{\Xi}}{4\pi^{2}}(\ln-1)(\lambda_{1}+10\lambda_{3}+12\lambda_{4})$, and
-   $\mu_{s}^{\lambda}=B_{\lambda}/4$.
+   $\mu_{s,\lambda}=B_{\lambda}/4$.
 6. The gauge and Yukawa pieces are block-diagonal with two unequal values; the gauge difference is
    $4g_{4}^{2}$ times the parent's coefficient.
 7. The total split vanishes on one surface; the quartic slice of it is one tuning; the $\mathrm{O}(16)$ point is
@@ -312,8 +312,8 @@ a symmetry.
 | $V_{abcc}$ | $\partial_{a}\partial_{b}\partial_{c}\partial_{c}V$ at $\Xi=0$ |
 | $T_{a}$, $T_{\mathrm{tr}}=\mathbb 1/(2\sqrt2)$ | the sixteen generators, $\operatorname{tr}(T_{a}T_{b})=\tfrac12\delta_{ab}$ |
 | $P_{ab}$ | the trace projector $\delta_{a,\mathrm{tr}}\delta_{b,\mathrm{tr}}$ |
-| $B_{\lambda}$ | the quartic split, $4\mu_{s}^{\lambda}$ |
-| $\mu_{s}^{\mathrm{eff}}$ | the generated trace mass, $B/4$ |
+| $B_{\lambda}$ | the quartic split, $4\mu_{s,\lambda}$ |
+| $\mu_{\mathrm{eff},s}$ | the generated trace mass, $B/4$ |
 | $\lambda_{1}+10\lambda_{3}+12\lambda_{4}=0$ | the quartic tuning surface |
 | $C_{2}(\mathbf{15})=4$, $C_{2}(\mathbf{1})=0$ | why the gauge piece splits |
 

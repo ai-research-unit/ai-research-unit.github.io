@@ -77,7 +77,7 @@ time-dependent problem even when it is numerically small.
 
 The solutions are the static fields, and their signal speed is infinite.
 
-**The Coulomb solution.** $\mathbf E=\frac{q}{4\pi}\frac{\vec u_r}{r^{2}}$ for a point charge at
+**The Coulomb solution.** $\mathbf E=\frac{q\,\vec u_r}{r^{2}}$ for a point charge at
 rest. If the charge moves, the field at a distance $r$ changes at the same instant, because the equation has no
 time derivative and no retardation. The signal speed is infinite, and the infinity is the statement that the
 equation is elliptic.
@@ -202,11 +202,11 @@ order $10^{-3}$ at the scale of a bench circuit, which is why the corner's circu
 3. The divergence of Ampère. $0=\nabla\!\cdot\!\mathbf j$.
 4. The continuity equation. $\partial_t\rho+\nabla\!\cdot\!\mathbf j=0$, so $\partial_t\rho=0$ is required.
 5. The signal speed. Infinite; the equations are elliptic.
-6. The wave equation. Poisson's, $\nabla^{2}\xi_{\mathrm{pot}}=-\rho$.
+6. The wave equation. Poisson's, $\nabla^{2}\xi_{\mathrm{pot}}=-4\pi\rho$.
 7. The induced electric field. Order $(v)^{2}$; $\nabla\times\mathbf E=0$ at leading order.
 8. The displacement current's order. $(v)^{2}$ times the conduction current.
 9. The circuit's drift velocity. Of order $3.3\times10^{-12}$, so $(v)^{2}\sim10^{-23}$.
-10. The Coulomb solution. $\frac{q}{4\pi}\vec u_r/r^{2}$, instantaneous.
+10. The Coulomb solution. $q\vec u_r/r^{2}$, instantaneous.
 11. The Biot–Savart solution. Instantaneous, with relative error $(v)^{2}$.
 12. The capacitor. $\nabla\!\cdot\!\mathbf j\neq0$; the corner has no solution.
 13. The repair. $\partial_t\mathbf E$ restores continuity.

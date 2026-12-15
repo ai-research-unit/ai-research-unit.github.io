@@ -3,7 +3,7 @@
 ----> <a href="../articles_physics/the-gauge-identity-the-anomaly-and-the-axioms-of-qcd-plus-qed.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** Vector-like fermions make QCD+QED gauge-anomaly-free and conserve both gauge currents; the axial anomaly remains and is the origin of the theta term and the $\pi^0\gamma\gamma$ coupling.
+**Claim.** Vector-like fermions make QCD+QED gauge-anomaly-free and conserve both gauge currents; the axial anomaly remains and is the origin of the theta term and the $\pi_{0}\gamma\gamma$ coupling.
 
 ## The Load-Bearing Ideas
 

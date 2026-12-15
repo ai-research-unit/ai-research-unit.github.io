@@ -60,17 +60,17 @@ $$
 
 Here $\theta_{\mathrm{pwp}}$ is the plane-wave angle: it is $\vec\nu_\Phi\cdot\vec r-\omega r'_t$ with a real wave vector and a real frequency, so it is real.
 
-does solve the pair, with one polarization biquaternion for each part, $\tilde{Ξ}_{0} = \tilde{Ξ}_{0}^L + \tilde{Ξ}_{0}^R$. Differentiating as in the massless case, $\tilde\nabla_\Phi$ acts on $\exp(i\theta_{\mathrm{pwp}})$ as left multiplication by $2\pi i\tilde\Upsilon_{\Phi}$ and $(\tilde\nabla_\Phi)^{\natural}$ as left multiplication by $2\pi i\tilde\Upsilon_{\Phi}^{\natural}$, so the chiral pair becomes the momentum-space system
+does solve the pair, with one polarization biquaternion for each part, $\tilde{Ξ}_{0} = \tilde{Ξ}_{0,L} + \tilde{Ξ}_{0,R}$. Differentiating as in the massless case, $\tilde\nabla_\Phi$ acts on $\exp(i\theta_{\mathrm{pwp}})$ as left multiplication by $2\pi i\tilde\Upsilon_{\Phi}$ and $(\tilde\nabla_\Phi)^{\natural}$ as left multiplication by $2\pi i\tilde\Upsilon_{\Phi}^{\natural}$, so the chiral pair becomes the momentum-space system
 
 $$
-2\pi i\tilde\Upsilon_{\Phi}\,\tilde{Ξ}_{0}^{R}= 2\pi\nu_m\,\tilde{Ξ}_{0}^L,
+2\pi i\tilde\Upsilon_{\Phi}\,\tilde{Ξ}_{0,R}= 2\pi\nu_m\,\tilde{Ξ}_{0,L},
 \qquad
-2\pi i\tilde\Upsilon_{\Phi}^{\natural}\,\tilde{Ξ}_{0}^{L}= 2\pi\nu_m\,\tilde{Ξ}_{0}^R .
+2\pi i\tilde\Upsilon_{\Phi}^{\natural}\,\tilde{Ξ}_{0,L}= 2\pi\nu_m\,\tilde{Ξ}_{0,R} .
 $$
 
-Eliminating $\tilde{Ξ}_{0}^L$ gives
+Eliminating $\tilde{Ξ}_{0,L}$ gives
 
-$$\tilde\Upsilon_{\Phi}\tilde\Upsilon_{\Phi}^{\natural}\,\tilde{Ξ}_{0}^R = -\nu_m^{2}\,\tilde{Ξ}_{0}^R ,
+$$\tilde\Upsilon_{\Phi}\tilde\Upsilon_{\Phi}^{\natural}\,\tilde{Ξ}_{0,R} = -\nu_m^{2}\,\tilde{Ξ}_{0,R} ,
 $$
 
 so a nonzero solution requires the **mass-shell condition**
@@ -155,7 +155,7 @@ Cylindrical solutions are similarly constructed from cylindrical harmonics by th
 
 ## Summary
 
-**Plane waves.** A plane wave $\tilde{Ξ}_{0}\exp(-i\theta_{\mathrm{pwp}})$ turns the gradient into left multiplication by $2\pi i\tilde\Upsilon_\Phi$, so the massless member becomes $\tilde\Upsilon_\Phi\tilde{Ξ}_{0}=0$. A nonzero polarization exists only for null $\tilde\Upsilon_\Phi$, that is on the light cone $\nu_t^{\prime\,2}=\nu_{\Phi}^{2}$, and the kernel is then two-dimensional with one state of each value. The massive case becomes the momentum-space pair $2\pi i\tilde\Upsilon_\Phi\tilde{Ξ}_{0}^{R}=2\pi\nu_m\tilde{Ξ}_{0}^{L}$, $2\pi i\tilde\Upsilon_\Phi^{\natural}\tilde{Ξ}_{0}^{L}=2\pi\nu_m\tilde{Ξ}_{0}^{R}$, whose solvability is the mass shell $\tilde\Upsilon_\Phi\tilde\Upsilon_\Phi^{\natural}=-\nu_m^{2}$, that is $\nu_t^{\prime\,2}=\|\vec\nu_\Phi\|^{2}+\nu_m^{2}$. The two signs of $\nu_t^{\prime}$ are the particle and the antiparticle, and with the two spin states they give the four solutions the field carries.
+**Plane waves.** A plane wave $\tilde{Ξ}_{0}\exp(-i\theta_{\mathrm{pwp}})$ turns the gradient into left multiplication by $2\pi i\tilde\Upsilon_\Phi$, so the massless member becomes $\tilde\Upsilon_\Phi\tilde{Ξ}_{0}=0$. A nonzero polarization exists only for null $\tilde\Upsilon_\Phi$, that is on the light cone $\nu_t^{\prime\,2}=\nu_{\Phi}^{2}$, and the kernel is then two-dimensional with one state of each value. The massive case becomes the momentum-space pair $2\pi i\tilde\Upsilon_\Phi\tilde{Ξ}_{0,R}=2\pi\nu_m\tilde{Ξ}_{0,L}$, $2\pi i\tilde\Upsilon_\Phi^{\natural}\tilde{Ξ}_{0,L}=2\pi\nu_m\tilde{Ξ}_{0,R}$, whose solvability is the mass shell $\tilde\Upsilon_\Phi\tilde\Upsilon_\Phi^{\natural}=-\nu_m^{2}$, that is $\nu_t^{\prime\,2}=\|\vec\nu_\Phi\|^{2}+\nu_m^{2}$. The two signs of $\nu_t^{\prime}$ are the particle and the antiparticle, and with the two spin states they give the four solutions the field carries.
 
 **Completion.** The operator whose square is the d'Alembertian is the conjugate gradient, $\tilde\nabla_\Phi(\tilde\nabla_\Phi)^{\natural}=\Box_\Phi$, so $\tilde{Ξ}\mapsto(\tilde\nabla_\Phi)^{\natural}\tilde{Ξ}$ carries every harmonic scalar into a solution. The spherical and cylindrical families are the completed harmonics, and the constancy of the construction is why they are indexed by the scalar harmonics of the same geometry.
 

@@ -89,7 +89,7 @@ $\partial_{\phi}V_{0}=0$ holds identically on the zero set, the amplitude is und
 preferred, and the spectrum is sixteen at zero. **The guard: the tree theory has a vacuum, $\Xi=0$, and flat
 directions through it. What it lacks is a scale, and therefore anything for the potential to be a potential of.**
 
-**(c) One point eight five per cent of nothing.** In four categories $\alpha_{4}/\pi=1.85\%$ at $M_{X}$ and $0.43\%$
+**(c) One point eight five per cent of nothing.** In four categories $\alpha_{4}/\pi=1.85\%$ at $M_{X}$ and $0.42\%$
 at $M_{P}$ is the remainder on a classical result. Here the classical result is zero in the sense that matters: the
 tree potential at the minimum is flat, the tree condensate does not exist, and the tree spectrum is degenerate. A
 remainder is small relative to something; $\alpha_{4}/\pi$ is not small relative to anything here, because there is

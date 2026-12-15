@@ -1,5 +1,6 @@
 # __What the Coefficient Is For in QCD+QED: Asymptotic Freedom, the Running of $2\pi\alpha_u$ and the Scale (simplified)__
 
+
 ----> <a href="../articles_physics/what-the-coefficient-is-for-in-qcd-plus-qed-asymptotic-freedom-the-running-of-alpha-and-the-scale.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 

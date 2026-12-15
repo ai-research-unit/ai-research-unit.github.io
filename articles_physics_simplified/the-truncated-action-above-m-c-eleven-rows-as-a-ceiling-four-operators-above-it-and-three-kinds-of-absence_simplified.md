@@ -64,7 +64,7 @@ The consequence for vocabulary: "the phase has no anomalous moment" is a sentenc
 We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 
 $$
-\frac{\delta\mathcal{L}}{\mathcal{L}}\sim\Bigl(\frac{E}{\Lambda}\Bigr)^{d-4},\qquad \frac{E}{\Lambda}=1.9\times10^{-14}\ \text{at}\ \Lambda=M_P,\ E=M_X,\qquad \Bigl(\frac{E}{\Lambda}\Bigr)^{2}=3.6\times10^{-28}\ \text{at}\ \Lambda=M_P .
+\frac{\delta\mathcal{L}}{\mathcal{L}}\sim\Bigl(\frac{E}{\Lambda}\Bigr)^{d-4},\qquad \frac{E}{\Lambda}=7.6\times10^{-15}\ \text{at}\ \Lambda=m_P,\ E=M_X,\qquad \Bigl(\frac{E}{\Lambda}\Bigr)^{2}=5.8\times10^{-29}\ \text{at}\ \Lambda=m_P .
 $$
 
 The dimension-five entries are the ones to quote, because a truncation's error is the first neglected operator's and not the last's; quoting the dimension-six number would be a flattering choice made without a reason. The two evaluations are the two ends of an ignorance and not a range: at $\Lambda=M_X$ the error is $1$ and the truncation fails at the very scale the coupling is matched, so $\Lambda>M_X$ is a requirement and the phase cannot say by how much — which is what "a scale the phase does not name" means, and why this corner's error bar exists and has no value. The two scales sit at two ends of one window: $M_{\mathrm{VR}}$ is where the description ends from below, because the group changes there, and $\Lambda$ is where it ends from above, because operators appear there — neither value is in the action.
@@ -77,7 +77,7 @@ The objection that an unquantified error is not a controlled approximation is co
 2. The ceiling is on the row rather than the operator, which is what admits the masses, and its second reading — no coefficient of negative dimension — is the phase's refusal to name a scale.
 3. Four operators lie above the ceiling, all with negative coefficient dimension: the Pauli term, a scalar-bilinear fermion mass, a four-fermion contact and a cubic gauge coupling.
 4. Of the seven absences six are visible to no dimension count: the vector mass is forbidden by the group, the fermion mass declined, the cubics and the fifth quartic declared zero by evenness, while only the Pauli term and the four-fermion term are the cut's.
-5. The error goes as $(E/\Lambda)^{d-4}$, $1.9\times10^{-14}$ at $\Lambda=M_P$, and the scale is unnamed because the two evaluations are ends of an ignorance rather than a range.
+5. The error goes as $(E/\Lambda)^{d-4}$, $7.6\times10^{-15}$ at $\Lambda=m_P$, and the scale is unnamed because the two evaluations are ends of an ignorance rather than a range.
 
 ## One-Sentence Version
 
@@ -87,4 +87,4 @@ The eleven rows are one ceiling on dimension, four operators sit above it, and o
 
 - The checks list, the summary, the notation table and further reading; the position paragraph.
 
-Kept: the boxed arithmetic $11=19-1-1-6$; the full dimension table; the marginal/relevant split; the ceiling on the row and the negative-dimension reading; the four-operator table with all four couplings written over $\Lambda$; both one-line reasons; the seven-row absence table with all warrants; the cut-gives-seventeen arithmetic; the forced/declined/declared distinctions; the evenness cost argument; the vocabulary paragraph; the error formula with $1.9\times10^{-14}$ and $3.6\times10^{-28}$; the two-ends-of-ignorance reading; the $\Lambda=M_X$ failure; and the two-ended argument.
+Kept: the boxed arithmetic $11=19-1-1-6$; the full dimension table; the marginal/relevant split; the ceiling on the row and the negative-dimension reading; the four-operator table with all four couplings written over $\Lambda$; both one-line reasons; the seven-row absence table with all warrants; the cut-gives-seventeen arithmetic; the forced/declined/declared distinctions; the evenness cost argument; the vocabulary paragraph; the error formula with $7.6\times10^{-15}$ and $5.8\times10^{-29}$; the two-ends-of-ignorance reading; the $\Lambda=M_X$ failure; and the two-ended argument.

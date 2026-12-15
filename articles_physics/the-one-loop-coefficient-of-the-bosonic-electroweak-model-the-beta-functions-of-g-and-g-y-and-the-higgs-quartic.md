@@ -1,5 +1,8 @@
 # __The One-Loop Coefficient of the Bosonic Electroweak Model: The Beta Functions of $g$ and $g_{\mathrm Y}$ and the Higgs Quartic__
 
+**Coupling convention.** The corpus unrationalized charges satisfy $e^2=\alpha_u$ and $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$. The rationalized amplitude couplings used in the mass, decay, vertex and gauge-self-interaction displays are $\hat e=2\sqrt2\pi e$, $\hat g=2\sqrt2\pi g$, $\hat g_{\mathrm Y}=2\sqrt2\pi g_{\mathrm Y}$, with $\hat e=\hat g\sin\theta_W=\hat g_{\mathrm Y}\cos\theta_W$. At $M_Z$: $e=0.03527$, $g=0.07335$, $g_{\mathrm Y}=0.04022$ and $\hat e=0.31339$, $\hat g=0.65174$, $\hat g_{\mathrm Y}=0.35742$.
+
+
 ----> <a href="../articles_physics_simplified/the-one-loop-coefficient-of-the-bosonic-electroweak-model-the-beta-functions-of-g-and-g-y-and-the-higgs-quartic_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
@@ -146,7 +149,7 @@ The scalar term $24\lambda^2$ comes from the box, triangle and bubble diagrams w
 
 In the parent Standard Model there are additional Yukawa terms $+12\lambda y_t^2-6y_t^4$ (and smaller terms from other fermions). The $-6y_t^4$ term is negative and large because $y_t\approx1$; it drives $\lambda$ negative at a scale of order $3.2676\times10^{-10}$–$3.2676\times10^{-8}$. In the bosonic model there is no top quark, no Yukawa coupling and no spin-half field, so these terms are absent. The beta function is the purely bosonic part.
 
-The numerical evaluation at the physical point illustrates the balance. With $g\simeq0.65174$, $g_{\mathrm Y}\simeq0.35742$, $\lambda\simeq0.129085$:
+The numerical evaluation at the physical point illustrates the balance. With rationalized amplitude couplings $\hat g=2\sqrt2\pi g\simeq0.65174$, $\hat g_{\mathrm Y}=2\sqrt2\pi g_{\mathrm Y}\simeq0.35742$ (corpus charges $g\simeq0.07335$, $g_{\mathrm Y}\simeq0.04022$), $\lambda\simeq0.129085$, and $8\pi^2$ absorbed in the $16\pi^2$ normalization shown:
 
 $$
 24\lambda^2\simeq0.3998,

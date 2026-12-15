@@ -90,7 +90,7 @@ So the interval between two points is the norm of their difference, and the stat
 | interval $ds^2=\sum_{\imath\jmath}g_{\imath\jmath}dq_{\imath}dq_{\jmath}$ | $\langle\tilde R_\Phi\rangle_\natural=\tilde R_\Phi\tilde R_\Phi^{\natural}$ | the quadratic form is one product |
 | matrix $\Lambda_{\imath\jmath}$, with $\Lambda^{\mathsf T}g\Lambda=g$ | rotor $\tilde U$, with $\tilde U\tilde U^{\natural}=e_t$ | the matrix is a display of the rotor; one scalar condition replaces the quadratic one |
 | $q_{2\imath}=\sum_{\jmath}\Lambda_{\imath\jmath}q_{\jmath}$ | $\tilde R_{\Phi,2}=\tilde U\tilde R_\Phi\tilde U^{*}$ | the sum over an index is a multiplication |
-| group $\mathrm{SO}^{+}(1,3)$ | group $\mathrm{SL}(2,\mathbb{C})$ of unit-norm elements, two-to-one | one group, two names; the kernel is $\pm e_t$ |
+| group $\mathrm{SO}_{+}(1,3)$ | group $\mathrm{SL}(2,\mathbb{C})$ of unit-norm elements, two-to-one | one group, two names; the kernel is $\pm e_t$ |
 | rotation subgroup $\mathrm{SO}(3)$ | unit real quaternions, $\mathrm{SU}(2)\subset\mathrm{SL}(2,\mathbb{C})$ | a rotation is the rotor with a real vector part |
 | boost, factor $\gamma$, speed $v_b$ | imaginary vector part, $\cosh\theta_{\mathrm{rap}}=\gamma$, $\tanh\theta_{\mathrm{rap}}=v_b$ | the factor $i$ is the whole difference between a boost and a rotation |
 | four-velocity $u_{\imath}$ | $\tilde V_\Phi=\gamma(i e_t+\vec v_b)$, $\langle\tilde V_\Phi\rangle_\natural=-1$ | the normalisation is the norm |

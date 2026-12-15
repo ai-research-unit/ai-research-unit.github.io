@@ -33,7 +33,7 @@ $$
 \tilde Q_\Phi = i q'_t\,e_t + \vec Q_\Phi = i q'_t\,e_t + q_x\vec e_x + q_y\vec e_y + q_z\vec e_z \in \mathbb{B}_{\Phi},
 $$
 
-with $q'_t$ (the material temporal coordinate, a length) and $\vec Q_\Phi$ (the material space). Its coordinates are $(i q'_t,q_x,q_y,q_z)$: three real spatial directions and one imaginary temporal direction. It is the home of the four-vectors of relativistic physics — position, velocity, momentum, force, potential, current. The proper orthochronous Lorentz group $SO^+(1,3)$ (the connected Lorentz group with time orientation) is realized through its double cover $SL(2,\mathbb{C})$ (the complex special linear group in two dimensions), which is exactly the group of biquaternions of unit norm,
+with $q'_t$ (the material temporal coordinate, a length) and $\vec Q_\Phi$ (the material space). Its coordinates are $(i q'_t,q_x,q_y,q_z)$: three real spatial directions and one imaginary temporal direction. It is the home of the four-vectors of relativistic physics — position, velocity, momentum, force, potential, current. The proper orthochronous Lorentz group $SO_{+}(1,3)$ (the connected Lorentz group with time orientation) is realized through its double cover $SL(2,\mathbb{C})$ (the complex special linear group in two dimensions), which is exactly the group of biquaternions of unit norm,
 
 $$
 SL(2,\mathbb{C}) \;\cong\; \{\tilde U_{\mathrm{lor}} \in \mathbb{B} : \tilde U_{\mathrm{lor}}\tilde U_{\mathrm{lor}}{}^{\natural} = e_t\},
@@ -87,7 +87,7 @@ That $\mathbb{B}_{\Phi}$ carries the four-vectors of relativity and $\mathbb{B}_
 | Coordinates | $(i q'_t,q_x,q_y,q_z)$: three real space directions, one imaginary time direction | $(q_t,i q'_x,i q'_y,i q'_z)$: three imaginary space directions, one real time direction |
 | Form | norm $\langle\tilde{Q}\rangle_{\natural}=\sum_{\imath}Q_{\imath}^2$, one negative direction | Hermitian form $\langle\tilde{Q}_1,\tilde{Q}_2\rangle_{*}=\sum_{\imath}Q_{1\imath}\overline{Q_{2\imath}}$, positive definite |
 | Carries | four-vectors: position, velocity, momentum, force, potential, current | observables, states and measurement operators of a qubit |
-| Group or operation | $SO^+(1,3)$ through $SL(2,\mathbb{C})=\{\tilde U_{\mathrm{lor}}:\tilde U_{\mathrm{lor}}\tilde U_{\mathrm{lor}}{}^{\natural}=e_t\}$, acting by $\tilde Q_\Phi\mapsto\tilde U_{\mathrm{lor}}\tilde Q_\Phi\tilde U_{\mathrm{lor}}{}^{*}$ | $*$-unitary conjugation for evolution; idempotent two-sided operation for measurement |
+| Group or operation | $SO_{+}(1,3)$ through $SL(2,\mathbb{C})=\{\tilde U_{\mathrm{lor}}:\tilde U_{\mathrm{lor}}\tilde U_{\mathrm{lor}}{}^{\natural}=e_t\}$, acting by $\tilde Q_\Phi\mapsto\tilde U_{\mathrm{lor}}\tilde Q_\Phi\tilde U_{\mathrm{lor}}{}^{*}$ | $*$-unitary conjugation for evolution; idempotent two-sided operation for measurement |
 | Not | not closed under multiplication, so it cannot carry a group | not a subalgebra; the product of two Hermitian elements is Hermitian only when they commute |
 
 ## Object and Reading
@@ -125,7 +125,7 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 | Observables | the $2\times2$ Hermitian matrices; outcomes $q_t\pm\lvert\vec Q_\Psi\rvert$; mean $q_t$; half-splitting fixed by $\vec Q_\Psi$ |
 | States | pure $\tilde\Pi_{\mathrm{id}}=\tfrac12(e_t\pm i\vec u)$; mixed $\tilde{Ϛ}_{\Psi}=\tfrac12(e_t+i\vec s_{\Psi})$ with $\lvert\vec s_{\Psi}\rvert\le1$, normalised $\langle\tilde{Ϛ}_{\Psi},e_t\rangle_{*}=\tfrac12$; measurement denominator $2\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id}}\tilde{Ϛ}_{\Psi}\tilde\Pi_{\mathrm{id}})$ |
 | Products | four: $\tilde Q_1\tilde Q_2$, $\tilde Q_1^{\natural}\tilde Q_2$, $\tilde Q_1\tilde Q_2^{*}$, $\tilde Q_1^{\natural}\tilde Q_2^{*}$; twelve in all once each is split into symmetric and antisymmetric halves |
-| Lorentz | $SO^+(1,3)$ through $SL(2,\mathbb{C})=\{\tilde U_{\mathrm{lor}}:\tilde U_{\mathrm{lor}}\tilde U_{\mathrm{lor}}{}^{\natural}=e_t\}$; action $\tilde Q_\Phi\mapsto\tilde U_{\mathrm{lor}}\tilde Q_\Phi\tilde U_{\mathrm{lor}}{}^{*}$ |
+| Lorentz | $SO_{+}(1,3)$ through $SL(2,\mathbb{C})=\{\tilde U_{\mathrm{lor}}:\tilde U_{\mathrm{lor}}\tilde U_{\mathrm{lor}}{}^{\natural}=e_t\}$; action $\tilde Q_\Phi\mapsto\tilde U_{\mathrm{lor}}\tilde Q_\Phi\tilde U_{\mathrm{lor}}{}^{*}$ |
 | Light speed | $c=1/\sqrt{\epsilon\mu}$ local; $c_0=1$ in vacuum; $t=q'_t/c$ |
 | Primordial Model | fifteen anti-Hermitian derivations of the sixteen-dimensional Hermitian part, which is $\mathfrak{su}(4)$ (the Lie algebra of $\mathrm{SU}(4)$); operators $M_4(\mathbb{C})$ (the $4\times4$ complex matrices); rank three; breaking spectrum $0^9\oplus(-4i)^3\oplus(+4i)^3$; nine generators massless, six acquire $M^2=32v^2$ with $v$ the array-level vacuum magnitude; the leptoquark sextet is pushed past $8.17\times10^{-15}$; rank $3\to3$ with residual $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{B-L}$ (colour and baryon-minus-lepton groups), then $3\to5$ when $\mathrm{SU}(2)_L\times\mathrm{SU}(2)_R$ (the left and right weak groups) arrives |
 | Thermal | Gibbs state $\tfrac12(e_t+i\tanh\Theta\,\vec u_B)$, a diameter of the Bloch ball of radius $\tanh\Theta$, with $\Theta$ the thermal rapidity and $\vec u_B$ the thermal direction |

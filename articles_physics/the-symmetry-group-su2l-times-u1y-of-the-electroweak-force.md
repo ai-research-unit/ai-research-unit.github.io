@@ -1,5 +1,8 @@
 # __The Symmetry Group SU(2)\_L × U(1)\_Y of the Electroweak Force__
 
+**Coupling convention.** The corpus unrationalized charges satisfy $e^2=\alpha_u$ and $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$. The rationalized amplitude couplings used in the mass, decay, vertex and gauge-self-interaction displays are $\hat e=2\sqrt2\pi e$, $\hat g=2\sqrt2\pi g$, $\hat g_{\mathrm Y}=2\sqrt2\pi g_{\mathrm Y}$, with $\hat e=\hat g\sin\theta_W=\hat g_{\mathrm Y}\cos\theta_W$. At $M_Z$: $e=0.03527$, $g=0.07335$, $g_{\mathrm Y}=0.04022$ and $\hat e=0.31339$, $\hat g=0.65174$, $\hat g_{\mathrm Y}=0.35742$.
+
+
 ----> <a href="../articles_physics_simplified/the-symmetry-group-su2l-times-u1y-of-the-electroweak-force_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
@@ -37,7 +40,7 @@ $$
 \qquad
 \mathfrak{g}=\mathfrak{su}(2)_L\oplus\mathfrak{u}(1)_Y ,
 $$
-with $T^{1},T^{2},T^{3}$ the weak isospin generators and $Y$ the hypercharge. The *count* is $\dim\mathfrak{g}=3+1=4$.
+with $T_{1},T_{2},T_{3}$ the weak isospin generators and $Y$ the hypercharge. The *count* is $\dim\mathfrak{g}=3+1=4$.
 
 Proposition (the count is four, and it is three plus one). The group has three non-abelian generators forming an $\mathfrak{su}(2)$ and one abelian generator.
 
@@ -98,7 +101,7 @@ The three non-abelian generators are the weak isospin and the one abelian genera
 | Symbol | Meaning |
 |---|---|
 | $\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$ | The category's group; dimension $4$, rank $2$ |
-| $T^{1},T^{2},T^{3}$; $Y$ | Weak isospin generators; hypercharge |
+| $T_{1},T_{2},T_{3}$; $Y$ | Weak isospin generators; hypercharge |
 | $\mathfrak{su}(2)\oplus\mathfrak{u}(1)$ | The algebra; the direct sum of the two factors |
 | $\mathrm{U}(2)$ | The algebra's own compact group; the two factors are its normalisations |
 | $q\equiv2j\pmod 2$ | The parity lock; the kernel of the exponential on the two factors |

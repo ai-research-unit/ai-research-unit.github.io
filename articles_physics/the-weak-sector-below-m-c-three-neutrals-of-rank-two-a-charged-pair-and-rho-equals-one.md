@@ -1,5 +1,10 @@
 # __The Weak Sector Below $M_{\mathrm{VR}}$: Three Neutrals of Rank Two, a Charged Pair, and $\rho=1$ at Tree Level__
 
+**Coupling convention.** The corpus unrationalized charges satisfy $e^2=\alpha_u$ and $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$. The rationalized amplitude couplings used in the mass, decay, vertex and gauge-self-interaction displays are $\hat e=2\sqrt2\pi e$, $\hat g=2\sqrt2\pi g$, $\hat g_{\mathrm Y}=2\sqrt2\pi g_{\mathrm Y}$, with $\hat e=\hat g\sin\theta_W=\hat g_{\mathrm Y}\cos\theta_W$. At $M_Z$: $e=0.03527$, $g=0.07335$, $g_{\mathrm Y}=0.04022$ and $\hat e=0.31339$, $\hat g=0.65174$, $\hat g_{\mathrm Y}=0.35742$.
+
+**Model coupling normalization.** The primordial and left–right model couplings $g_4$, $g_L$ and $g_R$ are rationalized amplitude gauge couplings, with $\alpha_i=g_i^{2}/(4\pi)$ (the same convention as QCD's $\alpha_s=g_s^{2}/(4\pi)$). They are distinct from the corpus unrationalized electromagnetic charge symbols $e,g,g_{\mathrm Y}$ and therefore do not take the hat used in the Standard Model amplitude conversion; every mass display using $g_4$, $g_L$ or $g_R$ is already in this model amplitude normalization.
+
+
 ----> <a href="../articles_physics_simplified/the-weak-sector-below-m-c-three-neutrals-of-rank-two-a-charged-pair-and-rho-equals-one_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
@@ -207,7 +212,7 @@ $$
 The sign of the off-diagonal is a convention and no eigenvalue depends on it. It is the relative phase of $W_{+,L}$ and $W_{+,R}$, which a
 redefinition removes.
 
-The determinant, and why alignment is a bound. For a $2\times2$ block $\begin{pmatrix}A&C\\C&B\end{pmatrix}$,
+The determinant, and why alignment is a bound. For a $2\times2$ block $\begin{pmatrix}A&C\C&B\end{pmatrix}$,
 
 $$
 \det\mathcal M^{2}_{\pm}=\frac{g_L^{2}g_R^{2}}{16}\bigl[(v^{2})^{2}-4\kappa^{2}\kappa'^{2}\bigr]
@@ -281,7 +286,7 @@ Eighteen recomputations, at tree level, with $v_C=10\,v$ where a numerical value
 | the extension's determinant | $\det$ of the $2\times2$ | $(\tfrac14g_Lg_R)^{2}(\kappa^{2}-\kappa'^{2})^{2}$ |
 | the extension's null direction | $\kappa=\kappa'$ | rank one, $(g_R,-g_L)$, eigenvalue $0$ |
 | the extension's eigenvalues | $\beta=0.3$, equal couplings | $0.1088$, $0.3912$, against $\tfrac14(1\mp\sin0.6)$ |
-| the extension's mixing and $\rho$ | eigenvector of $\begin{pmatrix}1&s\\s&1\end{pmatrix}$, $\beta=0.1$ | $\pi/4$ for every $s$; $\rho=0.8013$ |
+| the extension's mixing and $\rho$ | eigenvector of $\begin{pmatrix}1&s\s&1\end{pmatrix}$, $\beta=0.1$ | $\pi/4$ for every $s$; $\rho=0.8013$ |
 
 ## Summary
 

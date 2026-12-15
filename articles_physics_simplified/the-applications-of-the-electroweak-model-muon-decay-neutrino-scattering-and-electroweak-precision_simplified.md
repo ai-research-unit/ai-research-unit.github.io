@@ -1,16 +1,19 @@
 # __The Applications of the Electroweak Model: Muon Decay, Neutrino Scattering and Electroweak Precision__ (simplified)
 
+**Coupling convention.** The corpus unrationalized charges satisfy $e^2=\alpha_u$ and $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$; the rationalized amplitude couplings used in the mass, decay, vertex and gauge-self-interaction displays are $\hat e=2\sqrt2\pi e$, $\hat g=2\sqrt2\pi g$, $\hat g_{\mathrm Y}=2\sqrt2\pi g_{\mathrm Y}$, so $\hat e=\hat g\sin\theta_W=\hat g_{\mathrm Y}\cos\theta_W$.
+
+
 ----> <a href="../articles_physics/the-applications-of-the-electroweak-model-muon-decay-neutrino-scattering-and-electroweak-precision.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** Muon decay fixes $G_F/\sqrt2=g^2/(8M_W^2)=1/(2v^2)$ and $\Gamma_\mu=G_F^2m_\mu^5/(192\pi^3)$; neutrino scattering measures $\sin^2\theta_W$ through $Z$ and $W$ exchange; precision observables test $M_W=gv/2$, $M_Z=M_W/\cos\theta_W$ and $\rho=1$, with colour factor three on quarks and no colour exchange.
+**Claim.** Muon decay fixes $G_F/\sqrt2=\hat g^2/(8M_W^2)=1/(2v^2)$ and $\Gamma_\mu=G_F^2m_\mu^5/(192\pi^3)$; neutrino scattering measures $\sin^2\theta_W$ through $Z$ and $W$ exchange; precision observables test $M_W=\hat g\,v/2$, $M_Z=M_W/\cos\theta_W$ and $\rho=1$, with colour factor three on quarks and no colour exchange.
 
 ## The Load-Bearing Ideas
 
-1. **Muon decay:** low-energy $W$ exchange gives the Fermi contact interaction with $G_F/\sqrt2=g^2/(8M_W^2)=1/(2v^2)$ and $\Gamma_\mu=G_F^2m_\mu^5/(192\pi^3)$; hence $v\approx8.0456\times10^{-18}$.
+1. **Muon decay:** low-energy $W$ exchange gives the Fermi contact interaction with $G_F/\sqrt2=\hat g^2/(8M_W^2)=1/(2v^2)$ and $\Gamma_\mu=G_F^2m_\mu^5/(192\pi^3)$; hence $v\approx8.0456\times10^{-18}$.
 2. **Neutrino scattering:** $\nu_\mu e$ proceeds through $Z$ exchange with $g_L=-1/2+s_W^2$, $g_R=s_W^2$; $\nu_e e$ adds a $W$ graph; cross-section ratios measure $\sin^2\theta_W$.
 3. **Quarks:** quark currents carry colour multiplicity three, which multiplies rates; there is no colour exchange and no strong correction.
-4. **Precision relations:** $M_W=gv/2$, $M_Z=M_W/\cos\theta_W$, $\alpha=g^2\sin^2\theta_W/(4\pi)$; inputs $(\alpha,M_Z,G_F)$ predict tree-level $M_W$ and $\sin^2\theta_W$.
+4. **Precision relations:** $M_W=\hat g\,v/2$, $M_Z=M_W/\cos\theta_W$, $\alpha=\hat g^2\sin^2\theta_W/(4\pi)$; inputs $(\alpha,M_Z,G_F)$ predict tree-level $M_W$ and $\sin^2\theta_W$.
 5. **Z widths:** invisible width counts three massless neutrinos; hadronic width has colour factor three and no $\alpha_s$.
 
 ## Preserved Numbers and Qualifications
@@ -25,7 +28,7 @@ The following relations are the exact ones preserved from the full article; they
 | gauge content | four connections $W_{1},W_{2},W_{3},B$; twelve species; one doublet |
 | colour | multiplicity $3$ on quark sums only; no colour connection |
 | parameter count | $17=4+9+4$ in the broken basis |
-| Muon decay: $\Gamma_\mu=G_F^2m_\mu^5/(192\pi^3)$; $G_F/\sqrt2=g^2/(8M_W^2)=1/(2v^2)$. | preserved relation |
+| Muon decay: $\Gamma_\mu=G_F^2m_\mu^5/(192\pi^3)$; $G_F/\sqrt2=\hat g^2/(8M_W^2)=1/(2v^2)$. | preserved relation |
 | Neutrino scattering: $Z$ and $W$ exchange, $g_L=-1/2+s_W^2$, $g_R=s_W^2$ for the electron; $\nu_\mu e$ has no charged-current graph. | preserved relation |
 | Quark currents carry factor $3$; no colour exchange or QCD correction. | preserved relation |
 

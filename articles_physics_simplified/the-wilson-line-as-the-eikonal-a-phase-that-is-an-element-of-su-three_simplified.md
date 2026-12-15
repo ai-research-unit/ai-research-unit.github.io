@@ -6,7 +6,7 @@
 **Claim.** Corner 4's chain from density to cross section runs through a Wilson line: the sum of the parton's scatterings along a light-like path is a path-ordered exponential, an element of $\mathrm{SU}(3)$, not a phase. The single-scattering term is of order $\alpha_s=0.2672$ and the two-scattering commutator term of order $\alpha_s^2=0.0714$, a quarter of it, so the non-abelian content enters at second order.
 
 $$
-\boxed{\;U(x_\perp)=\mathcal P\exp\!\left(ig_s\int dx^+A^-(x^+,x_\perp)\right)\in\mathrm{SU}(3),
+\boxed{\;U(x_\perp)=\mathcal P\exp\!\left(ig_s\int dx_{+}A_{-}(x_{+},x_\perp)\right)\in\mathrm{SU}(3),
 \qquad \mathrm{tr}\,U=\sum_{i=1}^{3}e^{i\varphi_i},\qquad \lvert\mathrm{tr}\,U\rvert\le3\;}
 $$
 
@@ -26,10 +26,10 @@ $$
 In the corner the parton's transverse position does not change over the target's length, so the coupling is evaluated on a straight light-like line.
 
 ### 2. Path ordering
-The fields at different $x^+$ do not commute, so the sum is path ordered. That ordering is the whole difference from QED's phase.
+The fields at different $x_{+}$ do not commute, so the sum is path ordered. That ordering is the whole difference from QED's phase.
 
 ### 3. Where the non-abelian content enters
-One scattering gives $1+ig_s\int A^-$; two give a product whose antisymmetric part is the commutator. So the $f_{ab}$ term is second order.
+One scattering gives $1+ig_s\int A_{-}$; two give a product whose antisymmetric part is the commutator. So the $f_{ab}$ term is second order.
 
 ### 4. The sizes
 $\alpha_s=0.2672$ and $\alpha_s^2=0.0714$: the second term is a quarter of the first, not negligible at these couplings.

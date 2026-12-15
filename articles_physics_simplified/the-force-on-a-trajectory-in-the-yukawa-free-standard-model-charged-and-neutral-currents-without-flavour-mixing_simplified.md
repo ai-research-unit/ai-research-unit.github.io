@@ -1,5 +1,8 @@
 # __The Force on a Trajectory in the Yukawa-Free Standard Model: Charged and Neutral Currents Without Flavour Mixing__ (simplified)
 
+**Coupling convention.** The corpus unrationalized charges satisfy $e^2=\alpha_u$ and $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$; the rationalized amplitude couplings used in the mass, decay, vertex and gauge-self-interaction displays are $\hat e=2\sqrt2\pi e$, $\hat g=2\sqrt2\pi g$, $\hat g_{\mathrm Y}=2\sqrt2\pi g_{\mathrm Y}$, so $\hat e=\hat g\sin\theta_W=\hat g_{\mathrm Y}\cos\theta_W$.
+
+
 ----> <a href="../articles_physics/the-force-on-a-trajectory-in-the-yukawa-free-standard-model-charged-and-neutral-currents-without-flavour-mixing.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
@@ -29,14 +32,14 @@ $$
 ## Additional Review Points
 
 - The colour force is $g_sT_{A}F_{A,\mu\nu}u_\nu$, the electromagnetic force is $eQF_{\mu\nu}u_\nu$, and the weak neutral force is $g(T_3-\sin^2\theta_WQ)/\cos\theta_W\,Z_{\mu\nu}u_\nu$ with the appropriate chiral couplings.
-- The charged weak force couples only to left-handed doublet components through $W^\pm$ with strength $g/\sqrt2$.
+- The charged weak force couples only to left-handed doublet components through $W_{\pm}$ with strength $g/\sqrt2$.
 - Because all fermions are massless, the trajectory has no rest frame, no mass term in the dispersion relation, and no Yukawa force $h\bar ff$.
 - No flavour-changing neutral current appears at tree level; the GIM mechanism is exact in the massless-quark limit because CKM is unphysical.
 - The scalar Higgs field does not exert a force on fermions in this category because the Yukawa coupling matrices vanish.
 
 ## Key Checks and Limits
 
-**Derivation snapshot.** Couple a point particle carrying colour, weak and hypercharge quantum numbers to the gauge connections through the minimal replacement $p_\mu\to p_\mu+g_sT_{A}G_{A,\mu}+g\tau_{a}W_{a,\mu}/2+g_{\mathrm Y}YB_\mu$. Vary the worldline action to obtain the Lorentz-force equation $\frac{Dp_{\mu}}{d\tau}=qF_{\mu\nu}u_\nu+g_sT_{A}F_{A,\mu\nu}u_\nu+g\frac{\tau_{a}}{2}W_{a,\mu\nu}u_\nu+g_{\mathrm Y}YB_{\mu\nu}u_\nu$. In the broken phase replace the weak fields by $W^\pm$, $Z$ and the photon; the electromagnetic and colour forces are the standard minimal couplings while the weak force has charged and neutral pieces. The fermions are massless, so the trajectory has $p^2=0$ and no rest frame; there is no Higgs force because no Yukawa coupling exists. The CKM matrix is unphysical, so the charged-current force is flavour-diagonal in any basis and the neutral-current force has no flavour-changing piece at tree level. Check current conservation and the Bianchi identities that guarantee the force is compatible with the gauge field equations.
+**Derivation snapshot.** Couple a point particle carrying colour, weak and hypercharge quantum numbers to the gauge connections through the minimal replacement $p_\mu\to p_\mu+g_sT_{A}G_{A,\mu}+g\tau_{a}W_{a,\mu}/2+g_{\mathrm Y}YB_\mu$. Vary the worldline action to obtain the Lorentz-force equation $\frac{Dp_{\mu}}{d\tau}=qF_{\mu\nu}u_\nu+g_sT_{A}F_{A,\mu\nu}u_\nu+g\frac{\tau_{a}}{2}W_{a,\mu\nu}u_\nu+g_{\mathrm Y}YB_{\mu\nu}u_\nu$. In the broken phase replace the weak fields by $W_{\pm}$, $Z$ and the photon; the electromagnetic and colour forces are the standard minimal couplings while the weak force has charged and neutral pieces. The fermions are massless, so the trajectory has $p^2=0$ and no rest frame; there is no Higgs force because no Yukawa coupling exists. The CKM matrix is unphysical, so the charged-current force is flavour-diagonal in any basis and the neutral-current force has no flavour-changing piece at tree level. Check current conservation and the Bianchi identities that guarantee the force is compatible with the gauge field equations.
 
 **Counting check.** The force depends on $g_s,g,g_{\mathrm Y}$ and the vector masses $M_W,M_Z$ derived from $v$; no fermion mass or CKM parameter enters. The fields are twelve gauge bosons, $45$ massless Weyl components and one complex scalar doublet; all Yukawa matrices vanish.
 
@@ -64,4 +67,4 @@ Force on a fermion trajectory in the Yukawa-free model: gauge currents without f
 
 The explicit spin-precession and current-correlator derivations.
 
-The full article derives the worldline equation, writes the broken-phase forces in terms of $W^\pm$, $Z$ and $A$, and discusses the massless dispersion relation.
+The full article derives the worldline equation, writes the broken-phase forces in terms of $W_{\pm}$, $Z$ and $A$, and discusses the massless dispersion relation.

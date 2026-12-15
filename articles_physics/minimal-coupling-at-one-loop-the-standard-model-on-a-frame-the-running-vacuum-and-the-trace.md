@@ -42,7 +42,7 @@ Two letters this article adds. $\mu$ is the determinant's subtraction point and 
 
 **What is expanded about.** The background is a constant frame, a constant Higgs at its minimum, no gauge field and no fermion: $(\digamma_{\mathrm{met}},v,0,0)$ with $R$ constant. So the determinant is a potential and not an action, in the sense [the effective-action article](the-effective-action-of-the-standard-model-1pi-the-smeft-tower-and-the-quantum-equation-of-motion.html) fixes for the flat case: the curvature is a parameter of the arena and the only varied object is the field.
 
-**The spectrum the determinant runs over** is the broken phase's, and on a frame it is the flat spectrum with every mass evaluated at $v(R)$: the $W^{\pm}$ and $Z$ at $M_{W}=gv(R)/2$ and $M_{Z}=\sqrt{g^{2}+g'^{2}}\,v(R)/2$; the photon and the eight gluons massless; the Higgs at $m_{h}^{2}=2\lambda v^{2}(R)$; the three Goldstones at $\zeta M_{W}^{2}(R)$ and $\zeta M_{Z}^{2}(R)$ with $\zeta$ the gauge parameter; the ghosts at $\zeta$ times the same; and the fermions at $m_{f}=y_{f}v(R)/\sqrt2$. One parameter, $R$, and it enters every mass through one function.
+**The spectrum the determinant runs over** is the broken phase's, and on a frame it is the flat spectrum with every mass evaluated at $v(R)$: the $W_{\pm}$ and $Z$ at $M_{W}=gv(R)/2$ and $M_{Z}=\sqrt{g^{2}+g'^{2}}\,v(R)/2$; the photon and the eight gluons massless; the Higgs at $m_{h}^{2}=2\lambda v^{2}(R)$; the three Goldstones at $\zeta M_{W}^{2}(R)$ and $\zeta M_{Z}^{2}(R)$ with $\zeta$ the gauge parameter; the ghosts at $\zeta$ times the same; and the fermions at $m_{f}=y_{f}v(R)/\sqrt2$. One parameter, $R$, and it enters every mass through one function.
 
 **The five types, and the two that cancel.** On a frame the numerator's five terms are the transverse vectors, the longitudinal vectors, the scalars, the ghosts and the fermions, exactly as in flat space, and the $\zeta$-dependence cancels between the second and the fourth at every $R$ — because the cancellation is a property of the gauge fixing and not of the metric. So the frame changes the masses and not the structure, and the one-loop potential is the flat one with $v\to v(R)$ plus the local curvature terms of the Seeley–DeWitt coefficient.
 
@@ -158,7 +158,7 @@ The last row is the phase distinction read at one loop, and it sharpens the pare
 
 ## The Vacuum Energy, and the Number Behind the Table
 
-**What the parent estimated.** The parent article tabulates the zero-point excess against the measured $\rho_{\Lambda}=2.90\times10^{-125}$ at three cutoffs: $5.5\times10^{120}$ at the Planck scale, $9.1\times10^{53}$ at the electroweak scale, $4.0\times10^{41}$ at the QCD scale. Those are quartic-divergence estimates, and the article says so: the dependence on the cutoff is the point.
+**What the parent estimated.** The parent article tabulates the zero-point excess against the measured $\rho_{\Lambda}=2.90\times10^{-125}$ at three cutoffs: $2.2\times10^{122}$ at the Planck scale, $9.1\times10^{53}$ at the electroweak scale, $4.0\times10^{41}$ at the QCD scale. Those are quartic-divergence estimates, and the article says so: the dependence on the cutoff is the point.
 
 **What the determinant gives instead.** With the quartic divergence absorbed by $\Lambda$ and the quadratic one by $1/G$ — the same two absorptions the primordial article records — the finite remainder is
 
@@ -173,7 +173,7 @@ and the sum is dominated by the heaviest field, which is the top: $n_{t}=12$ for
 $$
 \rho_{\Lambda}^{(1)}\approx\frac{12}{64\pi^{2}}\left(5.65\times10^{-18}\right)^{4}\approx1.94\times10^{-71},
 \qquad
-\frac{\rho_{\Lambda}^{(1)}}{\rho_{\Lambda}^{\mathrm{meas}}}\approx6.7\times10^{53},
+\frac{\rho_{\Lambda}^{(1)}}{\rho_{\Lambda,\mathrm{meas}}}\approx6.7\times10^{53},
 $$
 
 **The comparison with the parent's row, and what it means.** The parent's electroweak row is $9.1\times10^{53}$ and this article's finite sum is $6.8\times10^{53}$: the same number to within the cutoff ambiguity that produced the first. The agreement is not a derivation of the quartic estimate — the two are different objects, one a divergence and one a finite part — but it is why the estimate is quoted, and it is the sense in which "the vacuum energy is fifty-odd orders too large" is a statement about the spectrum and not about a regulator.

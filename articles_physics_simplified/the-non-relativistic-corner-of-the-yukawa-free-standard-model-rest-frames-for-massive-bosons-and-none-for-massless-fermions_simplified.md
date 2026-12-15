@@ -1,5 +1,6 @@
 # __The Non-Relativistic Corner of the Yukawa-Free Standard Model: Rest Frames for Massive Bosons and None for Massless Fermions__ (simplified)
 
+
 ----> <a href="../articles_physics/the-non-relativistic-corner-of-the-yukawa-free-standard-model-rest-frames-for-massive-bosons-and-none-for-massless-fermions.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
@@ -7,7 +8,7 @@
 
 ## The Load-Bearing Ideas
 
-1. **Massive bosons.** $W^\pm,Z,h$ have rest frames and $E=M+\mathbf p^2/(2M)+\cdots$; $W,Z$ have three polarisations.
+1. **Massive bosons.** $W_{\pm},Z,h$ have rest frames and $E=M+\mathbf p^2/(2M)+\cdots$; $W,Z$ have three polarisations.
 2. **Massless vectors.** Photon and gluons have two helicities and no rest frame.
 3. **Massless fermions.** $E=|\mathbf p|$, helicity $\pm1/2$, chirality equals helicity; no rest-frame Pauli spinor.
 4. **No Yukawa potential.** $h\bar f f=0$, so no non-relativistic Higgs exchange between fermions.
@@ -30,7 +31,7 @@ $$
 ## Additional Review Points
 
 - For the massive bosons $E_V=\sqrt{M_V^2+\mathbf p^2}=M_V+\mathbf p^2/(2M_V)+\cdots$ with $V=W,Z,h$.
-- The $W^\pm$ and $Z$ have three rest-frame polarisations; the photon and gluons have two helicities and no rest frame; the Higgs has one rest-frame mode.
+- The $W_{\pm}$ and $Z$ have three rest-frame polarisations; the photon and gluons have two helicities and no rest frame; the Higgs has one rest-frame mode.
 - Massless fermions satisfy $E=|\mathbf p|$ with helicity $\pm1/2$; there is no rest frame and no rest-frame Pauli spinor.
 - Chirality equals helicity for massless fermions; the weak interaction couples only to left chirality and there is no fermion mass term or Pauli magnetic moment.
 - No Higgs–fermion Yukawa potential appears because $h\bar ff=0$; gauge interactions still act on the chiral current.

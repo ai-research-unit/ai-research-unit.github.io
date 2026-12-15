@@ -17,9 +17,9 @@ Nonzero solutions exist only when $\tilde\Upsilon_\Phi$ is a zero divisor, that 
 
 ### 2. Massive plane waves: the shell condition
 
-The same single central-phase wave with $\tilde\Xi_0=\tilde\Xi_0^L+\tilde\Xi_0^R$ solves the pair, the gradient acting as left multiplication by $2\pi i\tilde\Upsilon_\Phi$ and its conjugate by $2\pi i\tilde\Upsilon_\Phi^{\natural}$, so $2\pi i\tilde\Upsilon_\Phi\tilde\Xi_0^R=2\pi\nu_m\tilde\Xi_0^L$ and $2\pi i\tilde\Upsilon_\Phi^{\natural}\tilde\Xi_0^L=2\pi\nu_m\tilde\Xi_0^R$.
+The same single central-phase wave with $\tilde\Xi_0=\tilde\Xi_{0,L}+\tilde\Xi_{0,R}$ solves the pair, the gradient acting as left multiplication by $2\pi i\tilde\Upsilon_\Phi$ and its conjugate by $2\pi i\tilde\Upsilon_\Phi^{\natural}$, so $2\pi i\tilde\Upsilon_\Phi\tilde\Xi_{0,R}=2\pi\nu_m\tilde\Xi_{0,L}$ and $2\pi i\tilde\Upsilon_\Phi^{\natural}\tilde\Xi_{0,L}=2\pi\nu_m\tilde\Xi_{0,R}$.
 
-Eliminating $\tilde\Xi_0^L$ gives $\tilde\Upsilon_\Phi\tilde\Upsilon_\Phi^{\natural}\tilde\Xi_0^R=-\nu_m^2\tilde\Xi_0^R$, so a nonzero solution requires $\tilde\Upsilon_\Phi\tilde\Upsilon_\Phi^{\natural}=-\nu_m^2$, that is $-\nu_t^{\prime2}+\|\vec\nu_\Phi\|^2=-\nu_m^2$, the standard relation $\nu_t^{\prime2}=\|\vec\nu_\Phi\|^2+\nu_m^2$ with $E=\frac{1}{2\pi}\,2\pi\nu_t^{\prime}$.
+Eliminating $\tilde\Xi_{0,L}$ gives $\tilde\Upsilon_\Phi\tilde\Upsilon_\Phi^{\natural}\tilde\Xi_{0,R}=-\nu_m^2\tilde\Xi_{0,R}$, so a nonzero solution requires $\tilde\Upsilon_\Phi\tilde\Upsilon_\Phi^{\natural}=-\nu_m^2$, that is $-\nu_t^{\prime2}+\|\vec\nu_\Phi\|^2=-\nu_m^2$, the standard relation $\nu_t^{\prime2}=\|\vec\nu_\Phi\|^2+\nu_m^2$ with $E=\frac{1}{2\pi}\,2\pi\nu_t^{\prime}$.
 
 ### 3. The field as the shifted gradient of a scalar potential
 

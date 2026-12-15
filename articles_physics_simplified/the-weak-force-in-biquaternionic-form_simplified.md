@@ -1,5 +1,8 @@
 # __The Weak Force in Biquaternionic Form (simplified)__
 
+**Coupling convention.** The corpus unrationalized charges satisfy $e^2=\alpha_u$ and $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$; the rationalized amplitude couplings used in the mass, decay, vertex and gauge-self-interaction displays are $\hat e=2\sqrt2\pi e$, $\hat g=2\sqrt2\pi g$, $\hat g_{\mathrm Y}=2\sqrt2\pi g_{\mathrm Y}$, so $\hat e=\hat g\sin\theta_W=\hat g_{\mathrm Y}\cos\theta_W$.
+
+
 ----> <a href="../articles_physics/the-weak-force-in-biquaternionic-form.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
@@ -9,7 +12,7 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 
 **Symbols:** $\mathbb{B}=\mathbb{C}\otimes_\mathbb{R}\mathbb{H}$ with basis $e_t=1,\vec e_x,\vec e_y,\vec e_z$, $\vec e_{\imath}^2=-e_t$, $\vec e_j\vec e_{\imath}=-\delta_{j\imath}e_t+\sum_l\varepsilon_{j\imath l}\vec e_l$; $L_a$ and $R_b$ the left and right multiplications; $\Gamma_t=iR_{\mathrm{axf},\vec e_x}$ and $\Gamma_{\imath}=iL_{\mathrm{axf},\vec e_k}R_{\mathrm{axf},\vec e_y}$ the vector vertex, $\xi=-iR_{\mathrm{axf},\vec e_z}$ the chirality operator, $\varepsilon_{\imath}$ the metric sign, $g_V$ and $g_A$ the vector and axial weights, $P_{L,R}$ the chiral projectors, and $\vec\Pi_{\mathrm{nil},+}=\tfrac12(i\vec e_x-\vec e_y)$, $\vec\Pi_{\mathrm{nil},-}=\tfrac12(i\vec e_x+\vec e_y)$ the two nilpotents of the pair.
 
-Standing: the article treats the process level, not the carriers — the companion $W$/$Z$ article settles the bosons and states plainly that it stops at the chiral coupling. The coefficient $G_{\mathrm F}/\sqrt2=g^2/(8M_W^2)$ is transcribed from the weak-force Lagrangian article, which obtains the contact $\mathcal{L}_{\mathrm{eff}}=-\frac{4G_{\mathrm F}}{\sqrt2}\sum_{\imath}\varepsilon_{\imath} J_{+,\imath}J_{-,\imath}$; with $G_{\mathrm F}=1.0920\times10^{34}$ the contact is accurate to a part per million at low momentum transfer.
+Standing: the article treats the process level, not the carriers — the companion $W$/$Z$ article settles the bosons and states plainly that it stops at the chiral coupling. The coefficient $G_{\mathrm F}/\sqrt2=\hat g^2/(8M_W^2)$ is transcribed from the weak-force Lagrangian article, which obtains the contact $\mathcal{L}_{\mathrm{eff}}=-\frac{4G_{\mathrm F}}{\sqrt2}\sum_{\imath}\varepsilon_{\imath} J_{+,\imath}J_{-,\imath}$; with $G_{\mathrm F}=1.0920\times10^{34}$ the contact is accurate to a part per million at low momentum transfer.
 
 ## The Load-Bearing Ideas
 
@@ -89,7 +92,7 @@ Of order $10^{-7}$: SLAC E158 measured $-131\pm14\pm10$ ppb; MOLLER at Jefferson
 | Nilpotency of the chiral vertex | Supplied: $(g_V^2-g_A^2)\Gamma_{\imath}^2$, zero at $\lvert g_A\rvert=\lvert g_V\rvert$ only |
 | The idempotent pair as the right multipliers | Supplied: $\vec\Pi_{\mathrm{nil},+}$ for $L$, $\vec\Pi_{\mathrm{nil},-}$ for $R$ |
 | Maximal parity violation | Supplied: the null condition is $\lvert g_A\rvert=\lvert g_V\rvert$ |
-| The contact coefficient $G_{\mathrm F}/\sqrt2=g^2/(8M_W^2)$ | Transcribed: standard input |
+| The contact coefficient $G_{\mathrm F}/\sqrt2=\hat g^2/(8M_W^2)$ | Transcribed: standard input |
 | The muon lifetime and the pion ratio | Transcribed and recomputed: $1.6186\times10^{37}$ and $1.2833\times10^{-4}$ |
 | The coupling $g$ and the $W$ mass | Imported: the framework has no scale |
 | The choice that only $L$ couples | Not supplied: an input, not a consequence |

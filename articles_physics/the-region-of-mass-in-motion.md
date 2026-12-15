@@ -492,10 +492,10 @@ $$
 \tilde Q_2=Q_{2,11}\tilde\Pi_{\mathrm{id},+}+Q_{2,12}\vec\Pi_{\mathrm{nil},-}+Q_{2,21}\vec\Pi_{\mathrm{nil},+}+Q_{2,22}\tilde\Pi_{\mathrm{id},-},
 $$
 
-and the matrix $\mathsf M_2^{Q}(\tilde Q_2)=(Q_{2,ij})$ has the two ideals as its two columns. The element itself has
+and the matrix $\mathsf M_{2,Q}(\tilde Q_2)=(Q_{2,ij})$ has the two ideals as its two columns. The element itself has
 
 $$
-\mathsf M_2^{Q}(\tilde Q)=\begin{pmatrix}\eta_{+}&0\\0&\eta_{-}\end{pmatrix}.
+\mathsf M_{2,Q}(\tilde Q)=\begin{pmatrix}\eta_{+}&0\\0&\eta_{-}\end{pmatrix}.
 $$
 
 So a general element is a pair of spinors and not a spinor. Its first column is a spinor of the first copy, its second column a spinor of the second, and each is a complex plane of two components. The algebra is the direct sum of the two, and no element of the region is confined to one.
@@ -1000,7 +1000,7 @@ The mass of a sum is not the sum of the masses. Two massless addends can have a 
 | $\tilde\Pi_{\mathrm{id},\pm}=(e_t\pm\vec{Ζ})/2$ | the same idempotents in corner notation |
 | $\vec\Pi_{\mathrm{nil},\pm}$ | the two corner nilpotents, $\vec\Pi_{\mathrm{nil},-}\vec\Pi_{\mathrm{nil},+}=\tilde\Pi_{\mathrm{id},-}$ |
 | $S_\pm=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}$ | the two minimal left ideals, the spinor spaces |
-| $\mathsf M_2^{Q}$ | the matrix of an element in the eigenbasis |
+| $\mathsf M_{2,Q}$ | the matrix of an element in the eigenbasis |
 | $\tilde P_\Phi=iEe_t+\vec p_\Phi$ | a material four-momentum |
 | $\theta_{\mathrm{rap}}$ | the rapidity, $\cosh\theta_{\mathrm{rap}}=E/(m)$; it is also the rapidity that carries the momentum to rest |
 | $\varrho\,e^{i\theta_{\mathrm{pha}}}=\sqrt{N}$, $\varrho=\lvert N\rvert^{1/2}$ | the modulus of the polar word |

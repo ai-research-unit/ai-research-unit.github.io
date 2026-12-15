@@ -140,7 +140,7 @@ The statement is not that the coupling depends on the scale — a coupling is a 
 
 **The equation.** The independence of the physics from $\mu$ is the **renormalization group equation**, and it is an equation rather than a slogan:
 $$
-\Big(\mu\frac{\partial}{\partial\mu}+\beta_{g}\frac{\partial}{\partial g}+n\gamma\Big)G_n^{\mathrm{ren}}(p;g,\mu)=0,
+\Big(\mu\frac{\partial}{\partial\mu}+\beta_{g}\frac{\partial}{\partial g}+n\gamma\Big)G_{\mathrm{ren},n}(p;g,\mu)=0,
 $$
 with $\gamma$ the field's anomalous dimension — the residue of the wavefunction counterterm. The equation is the statement that $G_n$ as a function of $(p;g,\mu)$ is constant along a curve in the $(g,\mu)$ plane, and the curve is the running. **The article does not solve it**: [The Renormalization Group](the-renormalization-group-in-biquaternionic-form.html) does, and §*What $b_0$ Buys Without the Subtraction* is about what the solution means.
 
@@ -150,15 +150,15 @@ with $\gamma$ the field's anomalous dimension — the residue of the wavefunctio
 
 **The definition.** The renormalised correlator is the bare one, computed with the regulator, with the wavefunction constants divided out of each leg and the counterterm added:
 $$
-G_n^{\mathrm{ren}}(x_1,\ldots,x_n;g,\mu)=Z_{\xi}^{-n/2}\,G_n^{\mathrm{bare}}(x_1,\ldots,x_n;g_{0};\Lambda)\Big|_{\text{+ counterterm}},
+G_{\mathrm{ren},n}(x_1,\ldots,x_n;g,\mu)=Z_{\xi}^{-n/2}\,G_{\mathrm{bare},n}(x_1,\ldots,x_n;g_{0};\Lambda)\Big|_{\text{+ counterterm}},
 $$
 and the finite limit as $\Lambda\to\infty$ (or $\epsilon\to0$) exists by construction, because the counterterm was chosen to cancel the divergence exactly. Three statements about this definition matter and the article states them in order.
 
 *It is finite.* The limit exists for every $n$ at every order in the loop expansion, provided the term list closes. The proof is the induction: the one-loop divergence is local and closed (that is $a_{2}$ and the closure), so one subtraction makes the one-loop correlators finite; the two-loop divergence is then local in the *renormalised* theory, so the same argument applies; and the induction terminates because the term list does.
 
-*It is not unique.* A different scheme is a different finite part of the same counterterm, and therefore a different $G_n^{\mathrm{ren}}$ at the same $(g,\mu)$. The difference is a local term multiplied by a power of the coupling, and it vanishes at the order at which the scheme's first difference appears. **The non-uniqueness is a statement about the finite part and not about the divergence**, which remains the same object in every scheme once the regulator is fixed.
+*It is not unique.* A different scheme is a different finite part of the same counterterm, and therefore a different $G_{\mathrm{ren},n}$ at the same $(g,\mu)$. The difference is a local term multiplied by a power of the coupling, and it vanishes at the order at which the scheme's first difference appears. **The non-uniqueness is a statement about the finite part and not about the divergence**, which remains the same object in every scheme once the regulator is fixed.
 
-*It is the object the amplitude was already using.* The chain's rung 6 amputation divides out the external propagators, and those propagators are $G_2^{\mathrm{ren}}$: the wavefunction constant $Z_{\xi}$ is exactly what amputation's residue removes, which is why [The Expectation Value and the Correlation Function](the-expectation-value-and-the-correlation-function-from-the-vacuum-expectation-to-g-n.html) records that the residue at the pole is $\sqrt{\mathcal Z}$ per leg and that the amplitude does not depend on it. **The article's contribution here is the identification: the $\mathcal Z$ that LSZ divides out and the $Z_{\xi}$ that the subtraction fixes are one constant**, and the amplitude's independence of the scheme is the statement that the two cancel.
+*It is the object the amplitude was already using.* The chain's rung 6 amputation divides out the external propagators, and those propagators are $G_{\mathrm{ren},2}$: the wavefunction constant $Z_{\xi}$ is exactly what amputation's residue removes, which is why [The Expectation Value and the Correlation Function](the-expectation-value-and-the-correlation-function-from-the-vacuum-expectation-to-g-n.html) records that the residue at the pole is $\sqrt{\mathcal Z}$ per leg and that the amplitude does not depend on it. **The article's contribution here is the identification: the $\mathcal Z$ that LSZ divides out and the $Z_{\xi}$ that the subtraction fixes are one constant**, and the amplitude's independence of the scheme is the statement that the two cancel.
 
 **What "finite" does not mean.** A finite correlator is finite at each order in the loop expansion and at each order in the momentum. It is not finite as a function of momentum — it has poles and cuts, and the poles are the particles — and it is not finite uniformly in $n$, since the loop expansion is asymptotic. The corpus's articles use "finite" in the first sense, and the article says which sense is meant because the three are routinely confused. **A renormalised theory is a theory whose perturbative coefficients are finite**, and the statement says nothing about the convergence of the series they form.
 
@@ -215,7 +215,7 @@ A divergence is the count of modes exceeding the count the geometry allows: each
 | $\beta_{g}$ | $\mu\,dg/d\mu$, the beta function |
 | $\gamma$ | the anomalous dimension, the residue of $Z_{\xi}$ |
 | $b_0,b_1$ | the first two beta-function coefficients, scheme-independent |
-| $G_n^{\mathrm{ren}}$ | the renormalised correlator |
+| $G_{\mathrm{ren},n}$ | the renormalised correlator |
 
 ## Further Reading
 

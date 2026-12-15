@@ -1,5 +1,8 @@
 # __The Fields and Admissible Terms of QCD: The Octet, the Triplet, and the Dimension-Four List (simplified)__
 
+**Coupling convention.** The corpus unrationalized charges satisfy $e^2=\alpha_u$ and $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$; the rationalized amplitude couplings used in the mass, decay, vertex and gauge-self-interaction displays are $\hat e=2\sqrt2\pi e$, $\hat g=2\sqrt2\pi g$, $\hat g_{\mathrm Y}=2\sqrt2\pi g_{\mathrm Y}$, so $\hat e=\hat g\sin\theta_W=\hat g_{\mathrm Y}\cos\theta_W$.
+
+
 ----> <a href="../articles_physics/the-fields-and-admissible-terms-of-qcd-the-octet-the-triplet-and-the-dimension-four-list.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
@@ -14,7 +17,7 @@
 | Gluon | adjoint $\mathbf 8$ | kept |
 | Quark doublet and singlets | $\mathbf 3$ each | kept, six Dirac flavours |
 | Lepton doublet and singlets | none | deleted |
-| $W^\pm$, $Z$, photon | none | deleted, with $g$, $g_{\mathrm Y}$, $\theta_W$ |
+| $W_{\pm}$, $Z$, photon | none | deleted, with $g$, $g_{\mathrm Y}$, $\theta_W$ |
 | Higgs doublet | none | deleted, with $v$, $m_h$ |
 
 The quark is split into Dirac fields because, with $\mathrm{SU}(2)$ projected away, both values carry the same $\mathrm{SU}(3)$ representation — which is why a bare mass is allowed here and forbidden in the parent. The projection removes carriers, not colours.

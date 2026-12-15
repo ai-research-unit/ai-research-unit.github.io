@@ -1,5 +1,8 @@
 # __The Fields and Admissible Terms of the Free Layer: The Four Carrier Types and the Four Spin Blocks__
 
+**Coupling convention.** The corpus unrationalized charges satisfy $e^2=\alpha_u$ and $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$. The rationalized amplitude couplings used in the mass, decay, vertex and gauge-self-interaction displays are $\hat e=2\sqrt2\pi e$, $\hat g=2\sqrt2\pi g$, $\hat g_{\mathrm Y}=2\sqrt2\pi g_{\mathrm Y}$, with $\hat e=\hat g\sin\theta_W=\hat g_{\mathrm Y}\cos\theta_W$. At $M_Z$: $e=0.03527$, $g=0.07335$, $g_{\mathrm Y}=0.04022$ and $\hat e=0.31339$, $\hat g=0.65174$, $\hat g_{\mathrm Y}=0.35742$.
+
+
 ----> <a href="../articles_physics_simplified/the-fields-and-admissible-terms-of-the-free-layer_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
@@ -42,7 +45,7 @@ The free layer keeps the display's carriers and deletes the display's vertices. 
 |---|---|---|---|---|---|
 | 1 | photon $\gamma$ | $\mathrm{U}(1)_{\mathrm{em}}$ | 2 | 0 | $-\tfrac14F_{\mu\nu}F_{\mu\nu}$ |
 | 1 | gluons $G_a$, $a=1,\dots,8$ | $\mathrm{SU}(3)_c$ | 2 each | 0 | $-\tfrac14G_{a,\mu\nu}G_{a,\mu\nu}$ |
-| 1 | $W^\pm$ | $\mathrm{SU}(2)_L$ | 3 | $M_W$ | $-\tfrac12W^+_{\mu\nu}W^-_{\mu\nu}$ |
+| 1 | $W_{\pm}$ | $\mathrm{SU}(2)_L$ | 3 | $M_W$ | $-\tfrac12W_{+,\mu\nu}W_{-,\mu\nu}$ |
 | 1 | $Z$ | $\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$ | 3 | $M_Z$ | $-\tfrac14Z_{\mu\nu}Z_{\mu\nu}$ |
 | 1/2 | twelve Dirac fields $\tilde{Ξ}_f$ | colour and flavour | 2 each | $m_f$ | $-\sum_{\mu}\bar{\tilde{Ξ}}_f\,\vec e_{\mu}\,(\partial_{\mu}\tilde{Ξ}_f)\,\vec e_{\mathrm{spt}(\mu)}$ |
 | 0 | one real scalar $h$ | none | 1 | $m_h$ | $\tfrac12\partial_\mu h\,\partial_\mu h$ |
@@ -53,7 +56,7 @@ layer the colour label multiplies no vertex, so the twelve Dirac fields are twel
 masses; the colour multiplicity is a degeneracy of each quark field and not a symmetry that acts.
 
 The scalar is the radial mode of the display's doublet. The display's doublet has four real components; three are the
-Goldstones eaten by $W^\pm$ and $Z$, and one is the radial mode $h$. In the free layer the three Goldstones are not
+Goldstones eaten by $W_{\pm}$ and $Z$, and one is the radial mode $h$. In the free layer the three Goldstones are not
 separate fields: they are the longitudinal polarisations of the massive vectors, and the counting of degrees of
 freedom is
 
@@ -70,7 +73,7 @@ The free layer's fields sit in Lorentz representations, and the representations 
 
 **Spin 1.** The vector representation. The field is $A_\mu$, the curvature is $F_{\mu\nu}=\partial_\mu A_\nu- \partial_\nu A_\mu$,
 and the kinetic term is $-\tfrac14F_{\mu\nu}F_{\mu\nu}$. The mass term is $\tfrac12m^2A_\mu A_\mu$
-for a real vector, or $m^2W^+_\mu W^-_\mu$ for a complex one.
+for a real vector, or $m^2W_{+,\mu} W_{-,\mu}$ for a complex one.
 
 **Spin 1/2.** The Dirac representation. The field is $\tilde{Ξ}$, the kinetic term is $-\sum_{\mu}\bar{\tilde{Ξ}}\,\vec e_{\mu}\,(\partial_{\mu}\tilde{Ξ})\,\vec e_{\mathrm{spt}(\mu)}$,
 and the mass term is $-m\bar{\tilde{Ξ}}\tilde{Ξ}$. The representation is reducible into two Weyl representations, and the mass
@@ -136,7 +139,7 @@ $$
 -\tfrac14\sum_{a=1}^{8}G_{a,\mu\nu}G_{a,\mu\nu}
 -\tfrac14F_{\mu\nu}F_{\mu\nu}
 -\tfrac14Z_{\mu\nu}Z_{\mu\nu}
--\tfrac12W^+_{\mu\nu}W^-_{\mu\nu}.
+-\tfrac12W_{+,\mu\nu}W_{-,\mu\nu}.
 $$
 
 Each term has dimension four and is quadratic in the vector field. The coefficients are fixed by the normalisation of
@@ -145,7 +148,7 @@ the generators, and the relative $\tfrac12$ of the $W$ term is the complex-field
 **Vector mass.**
 
 $$
-M_W^2W^+_\mu W^-_\mu+\tfrac12M_Z^2Z_\mu Z_\mu.
+M_W^2W_{+,\mu} W_{-,\mu}+\tfrac12M_Z^2Z_\mu Z_\mu.
 $$
 
 Each term has dimension two in the field and dimension two in the mass, so the total is four. The terms are quadratic
@@ -180,9 +183,9 @@ the leading term of the de-gauged expansion; a term of dimension five or more be
 | $W$ self-interaction | \(g\) | the structure constant multiplies \(g\) |
 | QCD vertex | $g_s$ | the quark current multiplies $g_s$ |
 | QED vertex | $e$ | the fermion current multiplies the charge |
-| quark charged current | $g/\sqrt2$ | the weak vertex multiplies \(g\) |
-| lepton charged current | $g/\sqrt2$ | the weak vertex multiplies \(g\) |
-| neutral current | $g/\cos\theta_W$ | the weak vertex multiplies \(g\) |
+| quark charged current | $\hat g/\sqrt2$ | the weak vertex multiplies \(g\) |
+| lepton charged current | $\hat g/\sqrt2$ | the weak vertex multiplies \(g\) |
+| neutral current | $\hat g/\cos\theta_W$ | the weak vertex multiplies \(g\) |
 | $h^3$ | $\varpi_{\mathrm{cpl}}$ | the cubic potential multiplies the quartic coupling |
 | $h^4$ | $\varpi_{\mathrm{cpl}}$ | the quartic potential multiplies the quartic coupling |
 | $hVV$ | $g$ or $g_{\mathrm Y}$ | the coupling multiplies the vector mass |
@@ -306,7 +309,7 @@ parameters are the nine fermion masses and \(m_h\), and the gauge labels are boo
 |---|---|
 | $\tilde{Ξ}_f$ | the twelve Dirac fields |
 | $h$ | the real scalar |
-| $G_{a,\mu\nu},F_{\mu\nu},Z_{\mu\nu},W^\pm_{\mu\nu}$ | the gauge curvatures |
+| $G_{a,\mu\nu},F_{\mu\nu},Z_{\mu\nu},W_{\pm,\mu\nu}$ | the gauge curvatures |
 | $m_f,m_h,M_W,M_Z$ | the masses |
 | $g_s,g,g_{\mathrm Y}$ | the couplings set to zero |
 | $y_f,\varpi_{\mathrm{cpl}}$ | the Yukawa and quartic couplings set to zero |

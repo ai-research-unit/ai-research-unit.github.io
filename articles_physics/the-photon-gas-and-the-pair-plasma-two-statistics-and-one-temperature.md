@@ -22,8 +22,8 @@ $$
 \boxed{\;
 \varepsilon_\gamma=aT^{4},\quad
 n_\gamma=16\pi\zeta(3)(T)^{3},\quad
-\varepsilon_{e^{+}e^{-}}=\frac78\varepsilon_\gamma,\quad
-n_{e^{-}}=\frac34 n_\gamma,\quad
+\varepsilon_{e_{+}e_{-}}=\frac78\varepsilon_\gamma,\quad
+n_{e_{-}}=\frac34 n_\gamma,\quad
 g_{*}=2+\frac78\times4=5.5
 \;}
 $$
@@ -120,18 +120,18 @@ in the electromagnetic sector is the charge, which the photon does not carry.
 **The integral.** Each species has two spin states, and the electron's number is
 
 $$
-n_{e^{-}}=2\int\mathrm d^{3}p\frac{1}{e^{(E_p-\mu)/T}+1},
+n_{e_{-}}=2\int\mathrm d^{3}p\frac{1}{e^{(E_p-\mu)/T}+1},
 \qquad
 E_p=\sqrt{p^{2}+m^{2}} .
 $$
 
 The positron's integral is the same with $\mu\to-\mu$, which is charge conjugation's statement in the trace.
 
-**The neutrality, proved.** The plasma is neutral, $n_{e^{-}}(\mu)=n_{e^{+}}(\mu)=n_{e^{-}}(-\mu)$. The function
+**The neutrality, proved.** The plasma is neutral, $n_{e_{-}}(\mu)=n_{e_{+}}(\mu)=n_{e_{-}}(-\mu)$. The function
 $n(\mu)$ is strictly increasing, because differentiating the integrand with respect to $\mu$ multiplies it by
 $e^{(E-\mu)/T}/(e^{(E-\mu)/T}+1)^{2}>0$. A strictly increasing function takes each value once, so
 $n(\mu)=n(-\mu)$ forces $\mu=-\mu$ and hence $\mu=0$. The proof is the whole of the neutrality condition in the ideal
-gas; with a background of ions the equality is $n_{e^{-}}-n_{e^{+}}=n_{\mathrm{ion}}$ and the same monotonicity fixes a
+gas; with a background of ions the equality is $n_{e_{-}}-n_{e_{+}}=n_{\mathrm{ion}}$ and the same monotonicity fixes a
 non-zero $\mu$.
 
 **The massless limit, in full.** At $\mu=0$ and $m\to0$, $E_p=cp$ and the substitution $x=p/T$ gives
@@ -169,9 +169,9 @@ the $\frac34$ versus $\frac78$.
 **The pair total.** Two species double the per-species values:
 
 $$
-\varepsilon_{e^{+}e^{-}}=2\cdot\frac78\varepsilon_\gamma=\frac74\varepsilon_\gamma=1.75\,aT^{4},
+\varepsilon_{e_{+}e_{-}}=2\cdot\frac78\varepsilon_\gamma=\frac74\varepsilon_\gamma=1.75\,aT^{4},
 \qquad
-n_{e^{-}}+n_{e^{+}}=\frac32n_\gamma .
+n_{e_{-}}+n_{e_{+}}=\frac32n_\gamma .
 $$
 
 **The two statistics, side by side.** The whole difference between the gases is two integrals, and the table states
@@ -212,7 +212,7 @@ suppression is why the present universe has no pair plasma and the early one did
 **The Boltzmann tail.** At $T\ll m_e$ the Fermi integral is dominated by $E\approx m_e+p^{2}/2m_e$, and
 
 $$
-n_{e^{-}}\approx2\,(2\pi m_eT)^{3/2}e^{-(m_e-\mu)/T},
+n_{e_{-}}\approx2\,(2\pi m_eT)^{3/2}e^{-(m_e-\mu)/T},
 $$
 
 the non-relativistic Maxwell–Boltzmann form with the spin factor two. The density falls exponentially, and the pairs
@@ -240,7 +240,7 @@ article states it as an order.
 **The total energy.** Sum the two gases at one temperature:
 
 $$
-\varepsilon=\varepsilon_\gamma+\varepsilon_{e^{+}e^{-}}
+\varepsilon=\varepsilon_\gamma+\varepsilon_{e_{+}e_{-}}
 =aT^{4}\Bigl(1+\frac74\Bigr)=\frac{11}{4}aT^{4}=2.75\,aT^{4},
 \qquad
 g_{*}=2+\frac78\times4=5.5 .
@@ -255,8 +255,8 @@ The relation is $\varepsilon=g_*\,aT^{4}/2$, the factor $\frac12$ being the phot
 | species | spin states | statistical weight | contribution to $g_*$ |
 |---|---|---|---|
 | photon | $2$ | $1$ | $2$ |
-| $e^{-}$ | $2$ | $\frac78$ | $1.75$ |
-| $e^{+}$ | $2$ | $\frac78$ | $1.75$ |
+| $e_{-}$ | $2$ | $\frac78$ | $1.75$ |
+| $e_{+}$ | $2$ | $\frac78$ | $1.75$ |
 | total | $6$ | — | $5.5$ |
 
 **Why one temperature.** In equilibrium the two gases exchange energy through pair annihilation and Compton

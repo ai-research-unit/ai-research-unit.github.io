@@ -28,7 +28,7 @@
 
 **The charged leptons.** Three Dirac fields $\ell_\alpha$, $\alpha=e,\mu,\tau$, colour singlets and charge $Q_\alpha=-1$. There are no neutral leptons in the category.
 
-**What is absent.** No elementary scalar; no colour-octet fermion; no $W^\pm$, $Z$, no neutrino, no CKM mixing. The scalar absence is a statement about the carrier list: a fundamental colour-singlet scalar doublet is an $\mathrm{SU}(2)_L$ object and is deleted with the weak sector; a colour-triplet or colour-octet scalar is simply not in the world's content. Composite scalars belong to the effective theory below the QCD scale, not to this dimension-four list.
+**What is absent.** No elementary scalar; no colour-octet fermion; no $W_{\pm}$, $Z$, no neutrino, no CKM mixing. The scalar absence is a statement about the carrier list: a fundamental colour-singlet scalar doublet is an $\mathrm{SU}(2)_L$ object and is deleted with the weak sector; a colour-triplet or colour-octet scalar is simply not in the world's content. Composite scalars belong to the effective theory below the QCD scale, not to this dimension-four list.
 
 ## The Dimension-Four Census Rule
 

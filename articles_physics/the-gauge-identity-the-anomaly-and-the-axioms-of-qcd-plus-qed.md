@@ -80,7 +80,7 @@ $$
 $$
 with $\tilde G_{a,\mu\nu}=\tfrac12\varepsilon_{\mu\nu\rho\sigma}G_{a,\rho\sigma}$ and similarly for $F$, and $N_f$ the number of quark flavours contributing through the colour term. For the flavour-singlet current with six flavours the colour coefficient is $N_f=6$; the electromagnetic coefficient uses the charge sum $\sum_\psi N_cQ_\psi^2=8$.
 
-**The coefficients.** Both coefficients are one-loop exact (Adler–Bardeen): they are fixed by the anomaly and receive no higher-order corrections. The colour term's coefficient matches the theta term weight $g_s^2\theta_{\mathrm{QCD}}/(32\pi^2)$ up to the conventional factor of $N_f$; the electromagnetic term's coefficient matches the Wess–Zumino–Witten term that gives $\pi^0\to\gamma\gamma$ the factor $N_c=3$.
+**The coefficients.** Both coefficients are one-loop exact (Adler–Bardeen): they are fixed by the anomaly and receive no higher-order corrections. The colour term's coefficient matches the theta term weight $g_s^2\theta_{\mathrm{QCD}}/(32\pi^2)$ up to the conventional factor of $N_f$; the electromagnetic term's coefficient matches the Wess–Zumino–Witten term that gives $\pi_{0}\to\gamma\gamma$ the factor $N_c=3$.
 
 **The theta term and $\theta_{\mathrm{em}}$.** The theta term is the total derivative
 $$
@@ -89,7 +89,7 @@ $$
 $$
 but non-perturbative $\mathrm{SU}(3)$ instantons give it physical meaning through the theta vacuum; it is the single CP-odd parameter of the category. The electromagnetic term $F\tilde F$ is also a total derivative, but the $\mathrm{U}(1)_{\mathrm{em}}$ group has no instanton sectors, so there is no independent $\theta_{\mathrm{em}}$ parameter; the only physical CP-odd angle is $\theta_{\mathrm{QCD}}$, and the invariant combination with the quark mass phase is $\bar\theta=\theta_{\mathrm{QCD}}+\arg\det M_q$. The axial rotation shifts $\theta_{\mathrm{QCD}}$ and the quark mass phases together, leaving $\bar\theta$ invariant.
 
-**Anomaly matching.** In the effective chiral theory below $\Lambda_{\mathrm{QCD}}$, the same anomaly is reproduced by the Wess–Zumino–Witten term; the coefficient $N_c=3$ is fixed by the underlying colour and is not a new parameter. The axial anomaly is thus the bridge between the ultraviolet QCD+QED description and the low-energy $\pi^0\gamma\gamma$ vertex, and the physics behind the theta vacuum.
+**Anomaly matching.** In the effective chiral theory below $\Lambda_{\mathrm{QCD}}$, the same anomaly is reproduced by the Wess–Zumino–Witten term; the coefficient $N_c=3$ is fixed by the underlying colour and is not a new parameter. The axial anomaly is thus the bridge between the ultraviolet QCD+QED description and the low-energy $\pi_{0}\gamma\gamma$ vertex, and the physics behind the theta vacuum.
 
 **Why no anomaly cancels it.** The axial anomaly is not a gauge anomaly; it does not spoil unitarity or gauge invariance because the gauge currents (vector) are conserved. It is a genuine quantum breaking of a global symmetry, and the corresponding Goldstone boson (the $\eta'$) is heavy because the anomaly removes the would-be symmetry.
 
@@ -102,7 +102,7 @@ but non-perturbative $\mathrm{SU}(3)$ instantons give it physical meaning throug
 | Dimension-four terms | two curvatures, Dirac terms, theta, gauge self-interactions | twelve parameters; no scalar, no weak terms |
 | Gauge identities | BRST, Ward, Slavnov–Taylor | transverse photon/gluon, short counterterm list |
 | Current conservation | $D_\mu J_{a,\mu}=0$, $\partial_\mu J_{\mathrm{em},\mu}=0$ | exact gauge currents |
-| Axial anomaly | $\partial_\mu j_{5,\mu}\propto g_s^2N_fG\tilde G+e^2\sum N_cQ^2F\tilde F$ | anomaly matching; $\pi^0\gamma\gamma$; theta physics |
+| Axial anomaly | $\partial_\mu j_{5,\mu}\propto g_s^2N_fG\tilde G+e^2\sum N_cQ^2F\tilde F$ | anomaly matching; $\pi_{0}\gamma\gamma$; theta physics |
 | Theta term | total derivative + instantons | one CP-odd parameter $\theta_{\mathrm{QCD}}$; no $\theta_{\mathrm{em}}$ |
 
 ## Checks

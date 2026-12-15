@@ -1,5 +1,8 @@
 # __Fermi's Constant: The Dimension-Six Coefficient That Became a Parameter__
 
+**Coupling convention.** The corpus unrationalized charges satisfy $e^2=\alpha_u$ and $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$. The rationalized amplitude couplings used in the mass, decay, vertex and gauge-self-interaction displays are $\hat e=2\sqrt2\pi e$, $\hat g=2\sqrt2\pi g$, $\hat g_{\mathrm Y}=2\sqrt2\pi g_{\mathrm Y}$, with $\hat e=\hat g\sin\theta_W=\hat g_{\mathrm Y}\cos\theta_W$. At $M_Z$: $e=0.03527$, $g=0.07335$, $g_{\mathrm Y}=0.04022$ and $\hat e=0.31339$, $\hat g=0.65174$, $\hat g_{\mathrm Y}=0.35742$.
+
+
 ----> <a href="../articles_physics_simplified/fermi-s-constant-the-dimension-six-coefficient-that-became-a-parameter_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
@@ -29,7 +32,7 @@ operator. It is not a claim that $G_F$ is unknown; it is the best-measured weak 
 $G_F$ is absent from the corpus; it is present as a function of $v$, not as an input.
 
 **Standing.** The density is $\mathcal L^{(4)}$: eight lines, forty-nine rows, nineteen parameters. The parameters
-used are $v=2.02\times10^{-17}$ and $g=0.65$. The value assumed is $G_F=1.74\times10^{33}$, measured to
+used are $v=2.02\times10^{-17}$ and $\hat g=0.65$. The value assumed is $G_F=1.74\times10^{33}$, measured to
 about $0.5$ parts per million.
 
 ## The Number
@@ -84,13 +87,13 @@ measured branching ratio, and it holds.
 
 The matching turns the coefficient into a function of the display's parameters.
 
-**The $W$ exchange.** At low momentum the amplitude is $g^{2}/(8m_W^{2})$ times the current-current structure. The
+**The $W$ exchange.** At low momentum the amplitude is $\hat g^2/(8m_W^2)$ times the current-current structure. The
 matching identifies this with $G_F/\sqrt2$.
 
-**The relation.** $G_F/\sqrt2=g^{2}/(8m_W^{2})$. With $g=0.65$ and $m_W=6.59\times10^{-18}$, the right-hand side is
+**The relation.** $G_F/\sqrt2=\hat g^2/(8m_W^2)$. With $\hat g=0.65$ and $m_W=6.59\times10^{-18}$, the right-hand side is
 $1.22\times10^{33}$, and $G_F/\sqrt2$ is $1.23\times10^{33}$.
 
-**The vacuum expectation value.** Using $m_W=gv/2$, the relation becomes $G_F=1/(\sqrt2\,v^{2})$. With
+**The vacuum expectation value.** Using $m_W=\hat g\,v/2$, the relation becomes $G_F=1/(\sqrt2\,v^{2})$. With
 $v=2.02\times10^{-17}$, $1/(\sqrt2\,v^{2})=1.74\times10^{33}$.
 
 **The reading.** $G_F$ is a function of $v$. It is not an independent number; it is the display's $v$ in different

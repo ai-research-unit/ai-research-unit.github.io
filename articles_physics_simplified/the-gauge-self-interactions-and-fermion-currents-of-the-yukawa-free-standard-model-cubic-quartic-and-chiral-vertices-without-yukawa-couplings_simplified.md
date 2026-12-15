@@ -1,5 +1,8 @@
 # __The Gauge Self-Interactions and Fermion Currents of the Yukawa-Free Standard Model: Cubic, Quartic and Chiral Vertices Without Yukawa Couplings__ (simplified)
 
+**Coupling convention.** The corpus unrationalized charges satisfy $e^2=\alpha_u$ and $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$; the rationalized amplitude couplings used in the mass, decay, vertex and gauge-self-interaction displays are $\hat e=2\sqrt2\pi e$, $\hat g=2\sqrt2\pi g$, $\hat g_{\mathrm Y}=2\sqrt2\pi g_{\mathrm Y}$, so $\hat e=\hat g\sin\theta_W=\hat g_{\mathrm Y}\cos\theta_W$.
+
+
 ----> <a href="../articles_physics/the-gauge-self-interactions-and-fermion-currents-of-the-yukawa-free-standard-model-cubic-quartic-and-chiral-vertices-without-yukawa-couplings.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
@@ -11,7 +14,7 @@
 2. **Colour current.** $g_s\bar q\mathbf{g}_\mu T_{A}q$, vector-like and conserved for massless quarks.
 3. **Electromagnetic current.** $eQ_f\bar f\mathbf{g}_\mu f$, diagonal in flavour.
 4. **Neutral weak current.** $g(T_3-\sin^2\theta_WQ)\bar f\mathbf{g}_\mu f/\cos\theta_W$.
-5. **Charged weak current.** $(g/\sqrt2)\bar f_L\mathbf{g}_\mu T^\pm f_L$, purely left-handed, no CKM matrix.
+5. **Charged weak current.** $(g/\sqrt2)\bar f_L\mathbf{g}_\mu T_{\pm} f_L$, purely left-handed, no CKM matrix.
 6. **Absent vertices.** $h\bar f f$, Goldstone–fermion and flavour-changing Higgs vertices vanish.
 
 ## Preserved Numbers and Qualifications
@@ -25,20 +28,20 @@ $$
 j_{\mathrm{col},A,\mu}=g_s\bar q\mathbf{g}_\mu T_{A}q,\quad
 j_{\mathrm{em},\mu}=e\sum_fQ_f\bar f\mathbf{g}_\mu f,\quad
 j_{Z,\mu}=\frac{g}{\cos\theta_W}\bar f\mathbf{g}_\mu(T_3-\sin^2\theta_WQ)f,\quad
-j_{W,+,\mu}=\frac{g}{\sqrt2}\bar f_L\mathbf{g}_\mu T^+f_L.\;}
+j_{W,+,\mu}=\frac{\hat g}{\sqrt2}\bar f_L\mathbf{g}_\mu T_{+}f_L.\;}
 $$
 
 ## Additional Review Points
 
 - The gluon self-interactions are the three-gluon vertex proportional to $g_sf_{ABC}$ and the four-gluon vertex proportional to $g_s^2$; the ratio is fixed by the structure constants.
-- The weak self-interactions are the cubic and quartic vertices of $W_{1},W_{2},W_{3}$ with $g\epsilon_{abc}$ and $g^2$; the hypercharge field $B$ has no self-interaction.
+- The weak self-interactions are the cubic and quartic vertices of $W_{1},W_{2},W_{3}$ with $g\epsilon_{abc}$ and $\hat g^2$; the hypercharge field $B$ has no self-interaction.
 - The electromagnetic current couples with $eQ_f$; the $Z$ current couples with $g(T_3-\sin^2\theta_WQ)/\cos\theta_W$; the $W$ current couples only to left-handed doublets with $g/\sqrt2$.
 - The scalar–gauge vertices $hVV$, $hhVV$ and Goldstone–gauge vertices are present and fixed by $g,g_{\mathrm Y},v$; the scalar–fermion vertices are zero.
 - No flavour-changing neutral current appears at tree level; the GIM mechanism is exact in the massless-quark limit because CKM is unphysical.
 
 ## Key Checks and Limits
 
-**Derivation snapshot.** Expand the three curvature squares to read off the quadratic inverse propagators, the cubic three-gauge vertices and the quartic four-gauge vertices. Expand the fermion kinetic term with $D_\mu=\partial_\mu-ig_sT_{A}G_{A,\mu}-ig\tau_{a}W_{a,\mu}/2-ig_{\mathrm Y}YB_\mu$ to obtain the quark–gluon, fermion–photon, fermion–$Z$ and charged-current vertices. Write the currents $j_{\mathrm{col},A,\mu}=g_s\bar q\mathbf g_\mu T_{A}q$, $j_{\mathrm{em},\mu}=e\sum_fQ_f\bar f\mathbf g_\mu f$, $j_{Z,\mu}=\frac{g}{\cos\theta_W}\bar f\mathbf g_\mu(T_3-\sin^2\theta_WQ)f$ and $j_{W,+,\mu}=\frac{g}{\sqrt2}\bar f_L\mathbf g_\mu T^+f_L$. Verify that the weak charged current is purely left-handed and the neutral current has the standard chiral structure; no right-handed charged current exists. Check that the Yukawa expansion contributes no vertex because $Y^u=Y^d=Y^e=0$; the scalar couples to gauge bosons but not to fermions. Verify that the CKM matrix drops out of the charged current: with massless quarks the flavour basis can be rotated freely.
+**Derivation snapshot.** Expand the three curvature squares to read off the quadratic inverse propagators, the cubic three-gauge vertices and the quartic four-gauge vertices. Expand the fermion kinetic term with $D_\mu=\partial_\mu-ig_sT_{A}G_{A,\mu}-ig\tau_{a}W_{a,\mu}/2-ig_{\mathrm Y}YB_\mu$ to obtain the quark–gluon, fermion–photon, fermion–$Z$ and charged-current vertices. Write the currents $j_{\mathrm{col},A,\mu}=g_s\bar q\mathbf g_\mu T_{A}q$, $j_{\mathrm{em},\mu}=e\sum_fQ_f\bar f\mathbf g_\mu f$, $j_{Z,\mu}=\frac{g}{\cos\theta_W}\bar f\mathbf g_\mu(T_3-\sin^2\theta_WQ)f$ and $j_{W,+,\mu}=\frac{\hat g}{\sqrt2}\bar f_L\mathbf g_\mu T_{+}f_L$. Verify that the weak charged current is purely left-handed and the neutral current has the standard chiral structure; no right-handed charged current exists. Check that the Yukawa expansion contributes no vertex because $Y_{u}=Y_{d}=Y_{e}=0$; the scalar couples to gauge bosons but not to fermions. Verify that the CKM matrix drops out of the charged current: with massless quarks the flavour basis can be rotated freely.
 
 **Counting check.** The gauge vertices are fixed by $g_s,g,g_{\mathrm Y}$; the fermion currents contain no flavour-mixing parameter because the CKM matrix is unphysical. The fields are twelve gauge bosons, $45$ massless Weyl components and one complex scalar doublet; all Yukawa matrices vanish.
 

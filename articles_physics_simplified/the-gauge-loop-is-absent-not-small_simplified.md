@@ -30,7 +30,7 @@ determinants are constants the measure absorbs.
 
 | object | the parent, $g_{4}\neq0$ | the case, $g_{4}=0$ |
 | --- | --- | --- |
-| connection operator | $\Box\delta_{ab}+g_{4}[A,\cdot]^{ab}$ | $\Box\,\delta_{ab}$ |
+| connection operator | $\Box\delta_{ab}+g_{4}[A,\cdot]_{ab}$ | $\Box\,\delta_{ab}$ |
 | ghost operator | $\bar c\,(\Box+g_{4}A)\,c$ | $\bar c\,\Box\,c$ |
 | the gauge counterterm | $\propto\operatorname{tr}F^{2}$ | empty |
 | the gauge term in $\Gamma$ | $\propto g_{4}^{4}\rho^{4}\ln$ | none |
@@ -48,7 +48,7 @@ remainder is undefined, because *first neglected term of the gauge loop expansio
 
 ### 5. The currency changes
 
-The parent's error bar is $\alpha_{4}/\pi=1.85\%$ at $M_{X}$ and $0.43\%$ at $M_{P}$, because $\alpha_{4}$ is the one
+The parent's error bar is $\alpha_{4}/\pi=1.85\%$ at $M_{X}$ and $0.42\%$ at $M_{P}$, because $\alpha_{4}$ is the one
 constant with a value. At the value that currency is empty, and the case's remainder is a bracket in $\lambda_{1}$ and
 $y$, neither of which the corpus values. The case can print no percentage at all; it prices its matter sector in
 symbols.

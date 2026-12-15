@@ -29,7 +29,7 @@ $$
 
 We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 
-with equality on (anti-)self-dual fields. The weight is $e^{-2\pi/\alpha_4}$: $9.0\times10^{-48}$ at $M_X$ and $7.4\times10^{-203}$ at $M_P$. The prefactor $(2\pi/\alpha_4)^{8}$ is $1.9\times10^{16}$ and $2.2\times10^{21}$, so the contribution is $1.7\times10^{-31}$ and $1.6\times10^{-181}$.
+with equality on (anti-)self-dual fields. The weight is $e^{-2\pi/\alpha_4}$: $9.0\times10^{-48}$ at $M_X$ and $1.0\times10^{-207}$ at $m_P$. The prefactor $(2\pi/\alpha_4)^{8}$ is $1.9\times10^{16}$ and $2.7\times10^{21}$, so the contribution is $1.7\times10^{-31}$ and $2.8\times10^{-186}$.
 
 The sixteen moduli split $4+1+11$. The eleven orientations are the eight embedding parameters of the coset, $4N-8=8$, plus the instanton's own three rotations; the count is not the coset alone, and a reader who stops at the coset gets it wrong. **The moduli are not a condensate**: a sum over sectors is not a background, and the corner has no vacuum expectation value.
 
@@ -68,7 +68,7 @@ No confinement, condensate, $\eta'$ or soliton. An application would need one of
 
 ## Checks
 
-1. The Euclidean weight is $e^{-2\pi/\alpha_4}$, with the quoted values at $M_X$ and $M_P$.
+1. The Euclidean weight is $e^{-2\pi/\alpha_4}$, with the quoted values at $M_X$ and $m_P$.
 2. The sixteen moduli split $4+1+11$.
 3. The angle rotates away, by the total derivative and by the chiral rotation above $M_{\mathrm{VR}}$.
 4. The instanton measure needs the running coupling at $1/\rho$.

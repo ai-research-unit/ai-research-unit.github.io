@@ -1,5 +1,7 @@
 # __The Path Integral and the Proca Equation in Biquaternionic Form__
 
+**Charge convention.** Charges are dimensionless Original Planck charges with $\epsilon_0=1$; the elementary charge magnitude is $e^{2}=\alpha_u=1/861.023$, the Coulomb potential is $e/r$, the force is $e_1e_2/r^2$, and the electron carries $-e$. The charge/coupling letter $q$ is signed as stated on the page: $q=Qe$ where the page uses the electric-charge sign, and $q=-Qe$ where it uses the opposite coupling sign.
+
 ----> <a href="../articles_physics_simplified/the-path-integral-and-the-proca-equation-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
@@ -216,7 +218,7 @@ Does not treat a dynamical connection. The connection in [The Coupled Proca Equa
 
 ## Open Questions
 
-1. Is the ghost's phase observable in a background? In the free theory the ghost is a constant. In a background the longitudinal coefficient is the one the constraint fixes, and the constraint is no longer homogeneous: [The Coupled Proca Equation in Biquaternionic Form](the-coupled-proca-equation-in-biquaternionic-form.html)'s §*The Lorenz Condition and Its Source* shows that the divergence carries $2\pi iϙ\,\mathrm{Sc}(\tilde F_\Phi\tilde F)/4\pi^{2}\nu_m^{2}$, the background's curvature contracted with the field strength. So the Gaussian's longitudinal factor is the free one only where that contraction vanishes, and whether the ghost's phase then acquires a dependence on the background's topology is not known. The corpus's anomaly articles are where such questions are asked.
+1. Is the ghost's phase observable in a background? In the free theory the ghost is a constant. In a background the longitudinal coefficient is the one the constraint fixes, and the constraint is no longer homogeneous: [The Coupled Proca Equation in Biquaternionic Form](the-coupled-proca-equation-in-biquaternionic-form.html)'s §*The Lorenz Condition and Its Source* shows that the divergence carries $2\pi iq\,\mathrm{Sc}(\tilde F_\Phi\tilde F)/4\pi^{2}\nu_m^{2}$, the background's curvature contracted with the field strength. So the Gaussian's longitudinal factor is the free one only where that contraction vanishes, and whether the ghost's phase then acquires a dependence on the background's topology is not known. The corpus's anomaly articles are where such questions are asked.
 
 2. What is the Proca determinant on a curved or bounded background? The factorisation uses only $D\tilde\nabla_\Phi=\Box_\Phi$, which is a statement about the algebra's own operators. Whether the same factorisation survives a boundary, where the divergence and the gradient do not compose to the d'Alembertian without a surface term, is not settled here.
 

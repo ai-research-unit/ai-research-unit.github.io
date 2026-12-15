@@ -83,7 +83,7 @@ no quartic. So the deletion cannot touch it, and neither can any other scalar ma
 verdict, and it is unusually clean: the length is built from the gauge sector alone.
 
 **The one way it can fail.** $g_{4}=0$. That is the free case, and it is not this case: $\alpha_{4}=0.0581$ at
-$M_{X}$, so $g_{4}=0.854$ there and $0.412$ at $M_{P}$. The coupling runs but never vanishes, and the screening
+$M_{X}$, so $g_{4}=0.854$ there and $0.407$ at $M_{P}$. The coupling runs but never vanishes, and the screening
 length exists at every temperature at which the phase is defined.
 
 | quantity | depends on $\mu_{\Xi}$? | depends on $g_{4}$? | depends on $T$? |

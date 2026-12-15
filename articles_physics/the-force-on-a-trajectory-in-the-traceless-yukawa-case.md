@@ -61,7 +61,7 @@ $$
 
 **The reason, in two steps.** First, the inertia is $\mathbb M=y\Xi_{0}$, and $\Xi_{0}$ is unchanged by $\Xi\to\Xi+c\mathbb 1$; so the inertia does not depend on the trace coordinate. Second, a force is the derivative of the inertia with respect to the coordinate; a quantity that does not depend on $c$ has zero derivative.
 
-**What the trace direction still does.** It exerts a force through the potential and through the connection's coupling to the scalar. The scalar current $J^{\Xi}$ contains the trace direction's gradient, because the covariant derivative acts on the whole matrix. So the trace direction is not force-free in general; it is *Yukawa*-force-free. The distinction matters: the case is not the force-free case and does not become it on the trace line.
+**What the trace direction still does.** It exerts a force through the potential and through the connection's coupling to the scalar. The scalar current $J_{\Xi}$ contains the trace direction's gradient, because the covariant derivative acts on the whole matrix. So the trace direction is not force-free in general; it is *Yukawa*-force-free. The distinction matters: the case is not the force-free case and does not become it on the trace line.
 
 **The contrast with the parent.** In the parent the trace direction carries the coefficient $y'$, so a trajectory moving along $\mathbb 1$ feels a Yukawa force through $y'(\operatorname{tr}\Xi)$. The case deletes exactly that. The force law is therefore the cleanest place to see what the deletion means physically: one direction of the scalar's field space stops pulling on fermions.
 
@@ -103,7 +103,7 @@ because $f_{abc}$ is antisymmetric in $a\leftrightarrow c$ while $q_{a}q_{c}$ is
 
 **Take $\Xi(t)=t(x)\mathbb 1$ and a trajectory crossing it.** Then $\Xi_{0}=0$, so $\mathbb M=0$: the fermions are massless everywhere on the line and the Yukawa force is zero at every point of it. That is the extreme case of the invariance.
 
-**The force that remains.** The scalar current $J^{\Xi}_{a,\imath}$ contains $\operatorname{tr}\bigl(\Xi[t_{b},\partial_{\imath}\Xi]\bigr)$, and on $\Xi=t\mathbb 1$ the commutator vanishes, so $J^{\Xi}=0$ on the line. The connection is therefore unsourced *by the scalar* there — but it is still sourced by the fermion current $J^{\xi}$, which does not vanish.
+**The force that remains.** The scalar current $J_{\Xi,a,\imath}$ contains $\operatorname{tr}\bigl(\Xi[t_{b},\partial_{\imath}\Xi]\bigr)$, and on $\Xi=t\mathbb 1$ the commutator vanishes, so $J_{\Xi}=0$ on the line. The connection is therefore unsourced *by the scalar* there — but it is still sourced by the fermion current $J_{\xi}$, which does not vanish.
 
 **The potential's force.** The trajectory still feels the potential, because the potential depends on $t$ through $\mu_{\Xi}+4\mu_{s}$ and the quartics. So the trace line is: no Yukawa force, no scalar current, and a nonzero potential gradient. Three statements that a careless reading would collapse into "nothing happens on the trace line".
 
@@ -132,7 +132,7 @@ because $f_{abc}$ is antisymmetric in $a\leftrightarrow c$ while $q_{a}q_{c}$ is
 3. The inertia is $\mathbb M=y\Xi_{0}$, which differs from the parent's by the trace part alone.
 4. $\operatorname{tr}\mathbb M=0$, so the four lines' inertias sum to zero at every trace.
 5. $\mathbb M$ is invariant under $\Xi\to\Xi+c\mathbb 1$, so the trace coordinate exerts no Yukawa force.
-6. The trace direction still exerts a force through the potential and through $J^{\Xi}$; it is Yukawa-force-free, not force-free.
+6. The trace direction still exerts a force through the potential and through $J_{\Xi}$; it is Yukawa-force-free, not force-free.
 7. The case is not the force-free case: $g_{4}\neq0$ keeps both Wong terms.
 8. No term is added by the deletion.
 

@@ -1,5 +1,6 @@
 # __The Direction the Remainder Grows: $2\alpha_u$ at the Electron Mass and at $M_Z$__
 
+
 ----> <a href="../articles_physics_simplified/the-direction-the-remainder-grows-alpha-over-pi-at-the-electron-mass-and-at-m-z_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 

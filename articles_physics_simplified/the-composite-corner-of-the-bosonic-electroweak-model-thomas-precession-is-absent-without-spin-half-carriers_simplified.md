@@ -7,7 +7,7 @@
 
 ## The Load-Bearing Ideas
 
-1. **Spectrum.** $W^\pm,Z,\gamma$ spin $1$; $h$ spin $0$; no half-integer state.
+1. **Spectrum.** $W_{\pm},Z,\gamma$ spin $1$; $h$ spin $0$; no half-integer state.
 2. **Ingredients missing.** No spin-half constituent, no colour binding, no spinor bound state.
 3. **Thomas precession.** Requires a spin-half two-component Pauli spinor; absent.
 4. **Spin-one alternative.** Vector polarisation can precess in a field, but this is not Thomas–BMT spin-half precession.
@@ -15,9 +15,9 @@
 
 ## Preserved Numbers and Qualifications
 
-The $W^\pm$ magnetic moment is a gauge coupling with $g=2$ at tree level; its radiative corrections are gauge and scalar loops only.
+The $W_{\pm}$ magnetic moment is a gauge coupling with $g=2$ at tree level; its radiative corrections are gauge and scalar loops only.
 
-A composite spin-half carrier requires spin-half constituents, a binding interaction producing a spinor bound state, and a two-component Pauli spinor for Thomas–BMT precession; the Standard Model supplies quarks and leptons and colour confinement, but the bosonic electroweak model has none of these. Its only fields are integer-spin gauge connections and one scalar doublet, and its physical states are the photon, $W^\pm$, $Z$ (all spin one) and the Higgs $h$ (spin zero), all elementary, with twelve polarisations in total. Any composite of integer-spin fields has integer total spin, so no composite spin-half carrier can be formed; there is no baryon, lepton, constituent quark or spinor density. The $W^\pm$ have a tree-level Yang–Mills magnetic dipole with $g_W=2$ and bosonic radiative corrections, but their polarisation precession is a spin-one effect, not the spin-half Thomas half; there is no anomalous magnetic moment of a spin-half carrier, no spin–orbit Thomas term, no Fermi pressure and no composite spin-half neutral current. Thomas precession is therefore absent because there is no Pauli spinor to carry it, and the composite corner reduces to the elementary bosonic spectrum.
+A composite spin-half carrier requires spin-half constituents, a binding interaction producing a spinor bound state, and a two-component Pauli spinor for Thomas–BMT precession; the Standard Model supplies quarks and leptons and colour confinement, but the bosonic electroweak model has none of these. Its only fields are integer-spin gauge connections and one scalar doublet, and its physical states are the photon, $W_{\pm}$, $Z$ (all spin one) and the Higgs $h$ (spin zero), all elementary, with twelve polarisations in total. Any composite of integer-spin fields has integer total spin, so no composite spin-half carrier can be formed; there is no baryon, lepton, constituent quark or spinor density. The $W_{\pm}$ have a tree-level Yang–Mills magnetic dipole with $g_W=2$ and bosonic radiative corrections, but their polarisation precession is a spin-one effect, not the spin-half Thomas half; there is no anomalous magnetic moment of a spin-half carrier, no spin–orbit Thomas term, no Fermi pressure and no composite spin-half neutral current. Thomas precession is therefore absent because there is no Pauli spinor to carry it, and the composite corner reduces to the elementary bosonic spectrum.
 
 ## Five-Sentence Summary
 

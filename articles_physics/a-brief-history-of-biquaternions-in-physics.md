@@ -137,7 +137,7 @@ $$
 \boxed{\;SL(2,\mathbb{C}) = \{\tilde U \in \mathbb{B} : \tilde U\tilde U^{\natural} = e_t\}\;}
 $$
 
-are the double cover of the proper orthochronous Lorentz group $SO^{+}(1,3)$, acting on $\mathbb{B}_{\Phi}$ by the rotor conjugation
+are the double cover of the proper orthochronous Lorentz group $SO_{+}(1,3)$, acting on $\mathbb{B}_{\Phi}$ by the rotor conjugation
 
 $$
 \tilde{Q} \;\longmapsto\; \tilde U\,\tilde{Q}\,\tilde U^{*} .

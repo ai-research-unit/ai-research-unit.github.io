@@ -13,7 +13,7 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 
 $$
 \boxed{\;
-\mathcal H_{\mathrm{phys}}=\mathcal H_{\mathrm{BRST}}^{\,Q_{\mathrm{BRST}}=0}
+\mathcal H_{\mathrm{phys}}=\mathcal H_{\mathrm{BRST},Q_{\mathrm{BRST}}=0}
 \subset\mathcal H_{\mathrm{gauge}}\otimes\mathcal H_{\mathrm{scalar}},
 \qquad
 H\simeq\mathbb R^4=\text{1 modulus}+\text{3 gauge directions},
@@ -21,15 +21,15 @@ H\simeq\mathbb R^4=\text{1 modulus}+\text{3 gauge directions},
 12\text{ physical bosonic states}.\;}
 $$
 
-The gauge-singlet condition removes the four local gauge redundancies; the three Goldstone directions become the longitudinal polarisations of $W^\pm$ and $Z$. No tensor-product qubit factor exists.
+The gauge-singlet condition removes the four local gauge redundancies; the three Goldstone directions become the longitudinal polarisations of $W_{\pm}$ and $Z$. No tensor-product qubit factor exists.
 
 ## The Real Doublet
 
 The complex scalar doublet has two complex components, hence four real components:
 
 $$
-H=\begin{pmatrix}\phi^+\\\phi^0\end{pmatrix},\qquad
-H^\dagger H=|\phi^+|^2+|\phi^0|^2\in\mathbb R .
+H=\begin{pmatrix}\phi_{+}\\\phi_{0}\end{pmatrix},\qquad
+H^\dagger H=|\phi_{+}|^2+|\phi_{0}|^2\in\mathbb R .
 $$
 
 The polar decomposition is
@@ -49,7 +49,7 @@ The only local gauge-invariant scalar observable is $\rho^2$. The four real comp
 The gauge group is $\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$. Its four local parameters act on $H$ and the four connections. The physical Hilbert space is the BRST cohomology:
 
 $$
-\mathcal H_{\mathrm{phys}}=\mathrm{H}^0(\mathcal H,\ Q_{\mathrm{BRST}}),
+\mathcal H_{\mathrm{phys}}=\mathrm{H}_{0}(\mathcal H,\ Q_{\mathrm{BRST}}),
 \qquad
 Q_{\mathrm{BRST}}^2=0 .
 $$
@@ -58,7 +58,7 @@ The gauge redundancy is therefore a quotient: two field configurations related b
 
 | Sector | States | Count |
 |---|---|---:|
-| $W^\pm$ | three polarisations each | $6$ |
+| $W_{\pm}$ | three polarisations each | $6$ |
 | $Z$ | three polarisations | $3$ |
 | photon | two transverse polarisations | $2$ |
 | Higgs | one real scalar | $1$ |
@@ -81,7 +81,7 @@ The gauge redundancy is a redundancy of description, not an entanglement carrier
 
 ## What the Informational Sector Contains
 
-The informational content is the list of gauge-invariant bosonic observables: the curvature components $F_{a,\mu\nu},B_{\mu\nu}$, the modulus $\rho^2$, and the physical polarisations of $W^\pm,Z,\gamma,h$. The total count is $12$. The thermodynamic entropy of [The Bosonic Electroweak Thermodynamics](the-bosonic-electroweak-thermodynamics-the-gauge-higgs-plasma-and-the-electroweak-phase-transition.html) is the entropy of these twelve bosonic modes; there is no Fermi-Dirac term and no colour factor.
+The informational content is the list of gauge-invariant bosonic observables: the curvature components $F_{a,\mu\nu},B_{\mu\nu}$, the modulus $\rho^2$, and the physical polarisations of $W_{\pm},Z,\gamma,h$. The total count is $12$. The thermodynamic entropy of [The Bosonic Electroweak Thermodynamics](the-bosonic-electroweak-thermodynamics-the-gauge-higgs-plasma-and-the-electroweak-phase-transition.html) is the entropy of these twelve bosonic modes; there is no Fermi-Dirac term and no colour factor.
 
 There is no multi-qubit algebra, no spinor tensor product, no colour singlet algebra and no fermionic entanglement. The gauge-singlet reduction is the only reduction, and its content is the elimination of the four gauge redundancies and the three Goldstone directions.
 
@@ -98,7 +98,7 @@ $$
 so that
 
 $$
-\mathcal H_{\mathrm{phys}}=\mathrm{H}^0(\mathcal H,\,Q_{\mathrm{BRST}}),
+\mathcal H_{\mathrm{phys}}=\mathrm{H}_{0}(\mathcal H,\,Q_{\mathrm{BRST}}),
 \qquad Q_{\mathrm{BRST}}^2=0 .
 $$
 
@@ -111,8 +111,8 @@ The gauge-fixing conditions and the ghost fields are not physical degrees of fre
 The scalar doublet has two complex components and hence four real components:
 
 $$
-H=\begin{pmatrix}\phi^+\\\phi^0\end{pmatrix},\qquad
-H^\dagger H=|\phi^+|^2+|\phi^0|^2 .
+H=\begin{pmatrix}\phi_{+}\\\phi_{0}\end{pmatrix},\qquad
+H^\dagger H=|\phi_{+}|^2+|\phi_{0}|^2 .
 $$
 
 The polar decomposition separates the modulus and the orientation:
@@ -137,7 +137,7 @@ $$
 
 with $\rho$ a positive operator on $\mathcal H_{\mathrm{phys}}$. Because the physical states are bosonic, the entropy is the bosonic entropy of the gauge and Higgs modes. At high temperature it reproduces the twelve bosonic degrees of freedom of [The Bosonic Electroweak Thermodynamics](the-bosonic-electroweak-thermodynamics-the-gauge-higgs-plasma-and-the-electroweak-phase-transition.html), with no Fermi–Dirac term and no $\ln 3$ colour entropy. The gauge-singlet constraint restricts the allowed density matrices to block-diagonal form in the conserved charge sectors; it does not create entanglement between gauge-equivalent descriptions.
 
-The only gauge-invariant observables that can carry information are the curvature components $F_{a,\mu\nu},B_{\mu\nu}$, the modulus $\rho^2$, and the physical polarisations of $W^\pm,Z,\gamma,h$. The physical count is $6+3+2+1=12$. There is no spinor tensor product, no colour singlet algebra and no multi-qubit algebra in the informational sector. The informational content is therefore the bosonic mode content of the twelve physical states; the gauge redundancy, the Goldstone directions and the ghosts are not part of it.
+The only gauge-invariant observables that can carry information are the curvature components $F_{a,\mu\nu},B_{\mu\nu}$, the modulus $\rho^2$, and the physical polarisations of $W_{\pm},Z,\gamma,h$. The physical count is $6+3+2+1=12$. There is no spinor tensor product, no colour singlet algebra and no multi-qubit algebra in the informational sector. The informational content is therefore the bosonic mode content of the twelve physical states; the gauge redundancy, the Goldstone directions and the ghosts are not part of it.
 
 ## Gauge Fixing and the Physical Inner Product
 
@@ -147,7 +147,7 @@ The absence of spin-half fields also means that there are no Grassmann-valued co
 
 ## Checks on the Informational Sector
 
-First, the doublet has four real components: one modulus and three gauge directions. Second, the physical Hilbert space is the BRST cohomology; the gauge redundancy is a quotient, not a tensor factor. Third, the physical states are $W^\pm$ (six), $Z$ (three), photon (two) and Higgs (one), total twelve. Fourth, there are no spin-half qubits, no colour degeneracy and no chiral hypercharge qubit. Fifth, the entropy is bosonic only, with no $\ln3$ colour entropy and no fermionic entanglement. Sixth, there is no multi-qubit or spinor algebra in the informational sector. These checks confirm that the informational content of the bosonic electroweak model is exhausted by its twelve physical bosonic modes and the single unbroken electric charge.
+First, the doublet has four real components: one modulus and three gauge directions. Second, the physical Hilbert space is the BRST cohomology; the gauge redundancy is a quotient, not a tensor factor. Third, the physical states are $W_{\pm}$ (six), $Z$ (three), photon (two) and Higgs (one), total twelve. Fourth, there are no spin-half qubits, no colour degeneracy and no chiral hypercharge qubit. Fifth, the entropy is bosonic only, with no $\ln3$ colour entropy and no fermionic entanglement. Sixth, there is no multi-qubit or spinor algebra in the informational sector. These checks confirm that the informational content of the bosonic electroweak model is exhausted by its twelve physical bosonic modes and the single unbroken electric charge.
 
 ## Standing
 

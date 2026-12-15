@@ -1,5 +1,8 @@
 # __The Threshold Scales: One Restructuring, the Bound from $K_L\to\mu e$, and Four Routes to a Value (simplified)__
 
+**Coupling convention.** The corpus unrationalized charges satisfy $e^2=\alpha_u$ and $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$; the rationalized amplitude couplings used in the mass, decay, vertex and gauge-self-interaction displays are $\hat e=2\sqrt2\pi e$, $\hat g=2\sqrt2\pi g$, $\hat g_{\mathrm Y}=2\sqrt2\pi g_{\mathrm Y}$, so $\hat e=\hat g\sin\theta_W=\hat g_{\mathrm Y}\cos\theta_W$.
+
+
 ----> <a href="../articles_physics/the-threshold-scales.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
@@ -32,7 +35,7 @@ Why the difference matters for falsification: a bound can always be satisfied by
 
 ### 2. $M_W$: measured
 
-One equation, one number, no freedom: $v=(\sqrt2G_F)^{-1/2}$, and $M_W=\tfrac12gv$, $M_Z=\tfrac12\sqrt{g^2+g_Y^2}\,v$ — the measurement of $G_F$ fixes $v$, the measurement of $M_Z$ fixes the combination of couplings, and the two together give $M_W$ a value and an error bar. Why this one is different: the other two scales come from vacuum expectation values that nothing measures directly, while $v$ comes from a rate measured to a precision that makes it one of the best-known numbers in the subject. Where the couplings come in: a prediction of $M_W$ from the model would need $g$ at $M_W$ from the running, and that is where the model's quantitative problem sits.
+One equation, one number, no freedom: $v=(\sqrt2G_F)^{-1/2}$, and $M_W=\tfrac12\hat g\,v$, $M_Z=\tfrac12\sqrt{\hat g^2+\hat g_{\mathrm Y}^2}\,v$ — the measurement of $G_F$ fixes $v$, the measurement of $M_Z$ fixes the combination of couplings, and the two together give $M_W$ a value and an error bar. Why this one is different: the other two scales come from vacuum expectation values that nothing measures directly, while $v$ comes from a rate measured to a precision that makes it one of the best-known numbers in the subject. Where the couplings come in: a prediction of $M_W$ from the model would need $g$ at $M_W$ from the running, and that is where the model's quantitative problem sits.
 
 ### 3. $M_{\mathrm{VR}}$: bounded, and bounded by one process
 

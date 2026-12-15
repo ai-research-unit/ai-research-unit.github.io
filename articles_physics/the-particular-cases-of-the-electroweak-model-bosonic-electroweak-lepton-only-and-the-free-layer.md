@@ -1,5 +1,8 @@
 # __The Particular Cases of the Electroweak Model: Bosonic Electroweak, Lepton-Only and the Free Layer__
 
+**Coupling convention.** The corpus unrationalized charges satisfy $e^2=\alpha_u$ and $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$. The rationalized amplitude couplings used in the mass, decay, vertex and gauge-self-interaction displays are $\hat e=2\sqrt2\pi e$, $\hat g=2\sqrt2\pi g$, $\hat g_{\mathrm Y}=2\sqrt2\pi g_{\mathrm Y}$, with $\hat e=\hat g\sin\theta_W=\hat g_{\mathrm Y}\cos\theta_W$. At $M_Z$: $e=0.03527$, $g=0.07335$, $g_{\mathrm Y}=0.04022$ and $\hat e=0.31339$, $\hat g=0.65174$, $\hat g_{\mathrm Y}=0.35742$.
+
+
 ----> <a href="../articles_physics_simplified/the-particular-cases-of-the-electroweak-model-bosonic-electroweak-lepton-only-and-the-free-layer_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
@@ -27,7 +30,7 @@ $$
 
 ## Bosonic Electroweak
 
-The bosonic case deletes the twelve fermion species and the Yukawa block. The remaining Lagrangian is the gauge kinetic term of four connections, the scalar kinetic term with the covariant derivative, and the scalar potential. The spectrum contains the photon, $W^\pm,Z$ and the Higgs, with $M_W=gv/2$, $M_Z=\sqrt{g^2+g_{\mathrm Y}^2}v/2$; the three Goldstones are eaten. There are no fermion masses, no CKM matrix and no Yukawa couplings. The parameter count is five after fixing the mass relation: $g,g_{\mathrm Y},v,\lambda,m_h$ (or equivalently the two gauge couplings, $v$, and the two scalar potential parameters). The perturbative gauge anomalies are absent because there are no chiral fermions; the model is consistent. No colour sector exists, and no colour multiplicity appears because there are no quarks.
+The bosonic case deletes the twelve fermion species and the Yukawa block. The remaining Lagrangian is the gauge kinetic term of four connections, the scalar kinetic term with the covariant derivative, and the scalar potential. The spectrum contains the photon, $W_{\pm},Z$ and the Higgs, with $M_W=\hat g\,v/2$, $M_Z=\sqrt{\hat g^2+\hat g_{\mathrm Y}^2}\,v/2$; the three Goldstones are eaten. There are no fermion masses, no CKM matrix and no Yukawa couplings. The parameter count is five after fixing the mass relation: $g,g_{\mathrm Y},v,\lambda,m_h$ (or equivalently the two gauge couplings, $v$, and the two scalar potential parameters). The perturbative gauge anomalies are absent because there are no chiral fermions; the model is consistent. No colour sector exists, and no colour multiplicity appears because there are no quarks.
 
 ## Lepton-Only Electroweak
 
@@ -75,15 +78,15 @@ The ledger records what the article counts and how each item enters the action.
 |---|---|---|---|
 | gauge connections | $W_{1},W_{2},W_{3},B$ (four real vectors) | none | kept |
 | fermion species | six quark flavours and six lepton flavours | multiplicity $3$ on quarks only | kept |
-| scalar doublet | $H=(H^+,H^0)^T$, $Y=1/2$ | none | kept |
+| scalar doublet | $H=(H_{+},H_{0})^T$, $Y=1/2$ | none | kept |
 | parameters | $g,g_{\mathrm Y},v,m_h$, nine fermion masses, four CKM parameters | none | $17$ total |
 | colour connection, colour vertex, $\theta_{\mathrm{QCD}}$ | absent | colour not gauged | deleted from the parent |
 
 Applied to this article, the ledger gives: Bosonic Electroweak, Lepton-Only and the Free Layer is counted with the same four gauge connections, twelve fermion species, one doublet and colour multiplicity three on quarks; no colour connection is present.
 
-The count of parameters is stable under the choice of basis. One may use $(g,g_{\mathrm Y},v,m_h)$ or the equivalent broken-phase set $(e,M_W,M_Z,m_h)$ together with the tree-level relations $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$, $M_W=gv/2$ and $M_Z=M_W/\cos\theta_W$. The nine fermion masses and the four CKM parameters are common to both bases. A reader who changes basis must not add a parameter: the bases are invertible at tree level.
+The count of parameters is stable under the choice of basis. One may use $(g,g_{\mathrm Y},v,m_h)$ or the equivalent broken-phase set $(e,M_W,M_Z,m_h)$ together with the tree-level relations $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$, $M_W=\hat g\,v/2$ and $M_Z=M_W/\cos\theta_W$. The nine fermion masses and the four CKM parameters are common to both bases. A reader who changes basis must not add a parameter: the bases are invertible at tree level.
 
-The signs in the ledger follow from the covariant derivative $D_\mu=\partial_\mu-ig\tau_{a}W_{a,\mu}/2-ig_{\mathrm Y}YB_\mu$. The $\mathrm{SU}(2)_L$ generator is $T_{a}=\tau_{a}/2$ and the charge is $Q=T_3+Y$. In the broken basis the photon couples to $eQ$, the $Z$ to $g(T_3-\sin^2\theta_WQ)/\cos\theta_W$, and the $W^\pm$ to $g/\sqrt2$ acting on left-handed doublets. The quark current carries the extra factor three in the sum over degenerate colour copies; it carries no colour matrix.
+The signs in the ledger follow from the covariant derivative $D_\mu=\partial_\mu-ig\tau_{a}W_{a,\mu}/2-ig_{\mathrm Y}YB_\mu$. The $\mathrm{SU}(2)_L$ generator is $T_{a}=\tau_{a}/2$ and the charge is $Q=T_3+Y$. In the broken basis the photon couples to $eQ$, the $Z$ to $g(T_3-\sin^2\theta_WQ)/\cos\theta_W$, and the $W_{\pm}$ to $g/\sqrt2$ acting on left-handed doublets. The quark current carries the extra factor three in the sum over degenerate colour copies; it carries no colour matrix.
 
 ## Limits and Special Cases
 The article's statement is stable under the standard limiting operations of the category, and each limit removes a definite piece.
@@ -121,7 +124,7 @@ The article does not derive the numerical values of the couplings or masses; it 
 | $\theta_W$ | weak mixing angle, $\tan\theta_W=g_{\mathrm Y}/g$ |
 | $H$, $v$ | scalar doublet and vacuum value, $v^2=\mu^2/\lambda$ |
 | $Q_L,u_R,d_R,L_L,e_R$ | chiral fermion fields; quark rows carry colour multiplicity $3$ |
-| $Y^u,Y^d,Y^e$ | three $3\times3$ Yukawa matrices |
+| $Y_{u},Y_{d},Y_{e}$ | three $3\times3$ Yukawa matrices |
 | $n_f$ | colour multiplicity, $3$ for quarks and $1$ for leptons |
 
 ## Summary
@@ -137,7 +140,7 @@ The parent Standard Model Lagrangian remains intact. This category deletes the g
 
 ## Checks
 
-1. Bosonic: four gauge fields, one doublet, no fermions; five parameters; consistent; spectrum photon, $W^\pm,Z$, Higgs; anomaly-free because no chiral matter.
+1. Bosonic: four gauge fields, one doublet, no fermions; five parameters; consistent; spectrum photon, $W_{\pm},Z$, Higgs; anomaly-free because no chiral matter.
 2. Lepton-only: six leptons, four gauge fields, doublet; anomaly sums fail; not a consistent quantum gauge theory; no quarks and no colour factor.
 3. Free layer: four vectors, twelve species, one scalar, no vertices; only masses as parameters; consistent as a free theory; colour degeneracy only.
 4. All three have four vector/connection slots and none has a colour gauge sector.

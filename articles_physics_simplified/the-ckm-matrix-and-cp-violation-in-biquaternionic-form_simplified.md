@@ -5,7 +5,7 @@
 
 **Claim.** The CKM matrix is a flavour-factor operator — a $*$-unitary matrix $V=X_u^{\dagger}X_d$ on the generation label, with the algebra factor untouched — and its single CP-violating phase cannot live in the algebra's centre, because the centre acts on every generation alike, so CP violation is located entirely on the flavour factor, where it is measured by the Jarlskog invariant $J=\mathrm{Im}(V_{ud}V_{cs}V_{us}^*V_{cd}^*)$.
 
-**Symbols:** $\tilde{\Xi}_{t,a}$ the field of type $t$ and generation $a$; $V$ the CKM matrix, $V_{ab}$ its entries; $X_u,X_d$ the unitaries diagonalising the up- and down-type mass operators; $H_u=M_u^{\mathcal{F}}M_u^{\mathcal{F}\dagger}$ and $H_d=M_d^{\mathcal{F}}M_d^{\mathcal{F}\dagger}$ the Hermitian products; $M_u^{\mathcal{F}},M_d^{\mathcal{F}}$ the mass operators on the labels; $J$ the Jarlskog invariant; $\delta$ the CP phase; $\digamma_{\mathrm{ckm},12}=\sin\theta_C\simeq0.225$ the Cabibbo angle; $A,\bar\rho,\bar\digamma_{\mathrm{wlf}}$ the Wolfenstein parameters; $N_g$ the number of generations; $\mathcal{F}$ the flavour factor.
+**Symbols:** $\tilde{\Xi}_{t,a}$ the field of type $t$ and generation $a$; $V$ the CKM matrix, $V_{ab}$ its entries; $X_u,X_d$ the unitaries diagonalising the up- and down-type mass operators; $H_u=M_{\mathcal{F},u}M_{\mathcal{F},u}^{\dagger}$ and $H_d=M_{\mathcal{F},d}M_{\mathcal{F},d}^{\dagger}$ the Hermitian products; $M_{\mathcal{F},u},M_{\mathcal{F},d}$ the mass operators on the labels; $J$ the Jarlskog invariant; $\delta$ the CP phase; $\digamma_{\mathrm{ckm},12}=\sin\theta_C\simeq0.225$ the Cabibbo angle; $A,\bar\rho,\bar\digamma_{\mathrm{wlf}}$ the Wolfenstein parameters; $N_g$ the number of generations; $\mathcal{F}$ the flavour factor.
 
 ## The Load-Bearing Ideas
 
@@ -29,9 +29,9 @@ A contrast with the one-generation Dirac phase: there a rotation multiplying the
 
 ### 4. The mass matrices, and the absence of a dynamics
 
-A mass term multiplies the field by a central number, and with generations that number becomes a matrix on the labels: $\tilde{\Xi}_{\mathrm{u},b}\mapsto\sum_a M_{u,ab}^{\mathcal{F}}\tilde{\Xi}_{\mathrm{u},a}$ and likewise for the down type, with the algebra factor common to both. Each matrix factorises as $M^{\mathcal{F}}=XDY^{\dagger}$ with $X,Y$ unitary and $D$ diagonal and positive, so $H_u=X_uD_u^2X_u^{\dagger}$, $H_d=X_dD_d^2X_d^{\dagger}$ and $V=X_u^{\dagger}X_d$, with $D_u=\mathrm{diag}(m_u,m_c,m_t)$ and $D_d=\mathrm{diag}(m_d,m_s,m_b)$. The right-handed unitaries $Y_u,Y_d$ drop out of $V$, which is why two sets of masses and one relative rotation carry all the information.
+A mass term multiplies the field by a central number, and with generations that number becomes a matrix on the labels: $\tilde{\Xi}_{\mathrm{u},b}\mapsto\sum_a M_{\mathcal{F},u,ab}\tilde{\Xi}_{\mathrm{u},a}$ and likewise for the down type, with the algebra factor common to both. Each matrix factorises as $M_{\mathcal{F}}=XDY^{\dagger}$ with $X,Y$ unitary and $D$ diagonal and positive, so $H_u=X_uD_u^2X_u^{\dagger}$, $H_d=X_dD_d^2X_d^{\dagger}$ and $V=X_u^{\dagger}X_d$, with $D_u=\mathrm{diag}(m_u,m_c,m_t)$ and $D_d=\mathrm{diag}(m_d,m_s,m_b)$. The right-handed unitaries $Y_u,Y_d$ drop out of $V$, which is why two sets of masses and one relative rotation carry all the information.
 
-The framework has no equation from which $M_u^{\mathcal{F}}$ or $M_d^{\mathcal{F}}$ follows: no flavour dynamics, no symmetry and its breaking, no radiative mechanism, no higher-dimensional construction. The values are empirical.
+The framework has no equation from which $M_{\mathcal{F},u}$ or $M_{\mathcal{F},d}$ follows: no flavour dynamics, no symmetry and its breaking, no radiative mechanism, no higher-dimensional construction. The values are empirical.
 
 ### 5. The Jarlskog invariant, as a number and as a commutator
 

@@ -1,5 +1,8 @@
 # __The Neighbouring Objects of the Bosonic Electroweak Model: Electroweak Model, Charged Proca and the Higgs Sector__
 
+**Coupling convention.** The corpus unrationalized charges satisfy $e^2=\alpha_u$ and $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$. The rationalized amplitude couplings used in the mass, decay, vertex and gauge-self-interaction displays are $\hat e=2\sqrt2\pi e$, $\hat g=2\sqrt2\pi g$, $\hat g_{\mathrm Y}=2\sqrt2\pi g_{\mathrm Y}$, with $\hat e=\hat g\sin\theta_W=\hat g_{\mathrm Y}\cos\theta_W$. At $M_Z$: $e=0.03527$, $g=0.07335$, $g_{\mathrm Y}=0.04022$ and $\hat e=0.31339$, $\hat g=0.65174$, $\hat g_{\mathrm Y}=0.35742$.
+
+
 ----> <a href="../articles_physics_simplified/the-neighbouring-objects-of-the-bosonic-electroweak-model-electroweak-model-charged-proca-and-the-higgs-sector_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
@@ -7,7 +10,7 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 
 ## Introduction
 
-**The claim.** The bosonic electroweak model sits between three neighbouring objects: the full Electroweak Model, which adds spin-half fields, Yukawa couplings and mixing; the charged Proca case, which deletes the $Z$ and the scalar doublet and keeps $W^\pm$ coupled to the photon; and the Higgs sector, which keeps one real scalar with no gauge fields. The three are obtained by deleting different rows of the four-parameter bosonic model or adding rows back to it.
+**The claim.** The bosonic electroweak model sits between three neighbouring objects: the full Electroweak Model, which adds spin-half fields, Yukawa couplings and mixing; the charged Proca case, which deletes the $Z$ and the scalar doublet and keeps $W_{\pm}$ coupled to the photon; and the Higgs sector, which keeps one real scalar with no gauge fields. The three are obtained by deleting different rows of the four-parameter bosonic model or adding rows back to it.
 
 **The answer.**
 
@@ -15,7 +18,7 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 |---|---|---|---|---:|---|
 | Electroweak Model | $W_{1},W_{2},W_{3},B$ | one doublet | twelve species | $17$ | yes |
 | Bosonic electroweak (this category) | $W_{1},W_{2},W_{3},B$ | one doublet | none | $4$ | yes |
-| Charged Proca | $W^\pm,A$ | none | none | $2$ | no (cutoff) |
+| Charged Proca | $W_{\pm},A$ | none | none | $2$ | no (cutoff) |
 | Higgs sector | none | one real scalar | none | $2$ | yes |
 
 The bosonic electroweak model is the parent Electroweak Model with the spin-half block and the Yukawa/mixing/colour rows deleted; the charged Proca case is the bosonic model with the neutral $Z$ and the scalar doublet deleted; the Higgs sector is the bosonic model with all gauge connections deleted.
@@ -28,19 +31,19 @@ Deleting the spin-half fields, the Yukawa block, the mixing matrices and the col
 
 ## The Charged Proca Case
 
-The charged Proca case keeps the charged vector pair $W^\pm$ coupled to the electromagnetic field $A$ and deletes the neutral $Z$, the scalar doublet and the Higgs. Its density is
+The charged Proca case keeps the charged vector pair $W_{\pm}$ coupled to the electromagnetic field $A$ and deletes the neutral $Z$, the scalar doublet and the Higgs. Its density is
 
 $$
 \mathcal L_{\mathrm{Proca}}
 =-\frac14F_{\mu\nu}F_{\mu\nu}
--\frac12W^+_{\mu\nu}W_{-,\mu\nu}
-+M_W^2W^+_\mu W_{-,\mu}
-+ieA_\mu\bigl(W^+_\nu W_{-,\nu\mu}-W^-_\nu W_{+,\nu\mu}\bigr)+\cdots
+-\frac12W_{+,\mu\nu}W_{-,\mu\nu}
++M_W^2W_{+,\mu} W_{-,\mu}
++ieA_\mu\bigl(W_{+,\nu} W_{-,\nu\mu}-W_{-,\nu} W_{+,\nu\mu}\bigr)+\cdots
 $$
 
 with the $AWW$ and $AAWW$ minimal-coupling terms. The parameters reduce to $e$ and $M_W$ (plus the normalization of the self-coupling fixed by the charge). The mass term is added by hand and breaks gauge invariance; the longitudinal $W$ mode has no Goldstone or Higgs partner, so tree-level unitarity fails above $M_W$. The case is an effective theory with cutoff $\Lambda\lesssim M_W$, not a complete quantum theory.
 
-The Proca case is obtained from the bosonic electroweak model by deleting the neutral $Z$, the scalar doublet and the Higgs; the photon remains and the $W^\pm$ stay massive. There is no colour and no spin-half field in either model.
+The Proca case is obtained from the bosonic electroweak model by deleting the neutral $Z$, the scalar doublet and the Higgs; the photon remains and the $W_{\pm}$ stay massive. There is no colour and no spin-half field in either model.
 
 ## The Higgs Sector
 
@@ -72,20 +75,20 @@ The bosonic electroweak model is obtained from the parent by deleting the spin-h
 
 ## The Charged Proca Case
 
-The charged Proca case keeps the charged vector pair $W^\pm$ coupled to the electromagnetic field $A$ and deletes the neutral $Z$, the scalar doublet, the Higgs and the Goldstones. Its density is
+The charged Proca case keeps the charged vector pair $W_{\pm}$ coupled to the electromagnetic field $A$ and deletes the neutral $Z$, the scalar doublet, the Higgs and the Goldstones. Its density is
 
 $$
 \mathcal L_{\mathrm{Proca}}
 =-\frac14F_{\mu\nu}F_{\mu\nu}
--\frac12W^+_{\mu\nu}W_{-,\mu\nu}
-+M_W^2W^+_\mu W_{-,\mu}
-+ieA_\mu\left(W^+_\nu W_{-,\nu\mu}-W^-_\nu W_{+,\nu\mu}\right)
+-\frac12W_{+,\mu\nu}W_{-,\mu\nu}
++M_W^2W_{+,\mu} W_{-,\mu}
++ieA_\mu\left(W_{+,\nu} W_{-,\nu\mu}-W_{-,\nu} W_{+,\nu\mu}\right)
 +\text{quartic terms},
 $$
 
-where the field strengths are $F_{\mu\nu}=\partial_\mu A_\nu-\partial_\nu A_\mu$ and $W^\pm_{\mu\nu}=\partial_\mu W^\pm_\nu-\partial_\nu W^\pm_\mu$, and the quartic terms are fixed by the minimal coupling $D_\mu W^\pm_\nu=\partial_\mu W^\pm_\nu\mp ieA_\mu W^\pm_\nu$. The independent parameters are $e$ and $M_W$; the quartic $AWW$ coupling is the geometric-mean relation fixed by $e$. The mass term is added by hand and breaks the local gauge invariance; the longitudinal $W$ mode has no Goldstone or Higgs partner, so the tree-level amplitude for $W^+W^-\to W^+W^-$ grows as $E^2/M_W^2$ and violates unitarity above a scale of order $M_W$. The theory is therefore an effective theory with a cutoff $\Lambda\lesssim M_W$, not a complete renormalisable quantum theory. It has no scalar, no Higgs, no neutral $Z$ and no spin-half or colour fields.
+where the field strengths are $F_{\mu\nu}=\partial_\mu A_\nu-\partial_\nu A_\mu$ and $W_{\pm,\mu\nu}=\partial_\mu W_{\pm,\nu}-\partial_\nu W_{\pm,\mu}$, and the quartic terms are fixed by the minimal coupling $D_\mu W_{\pm,\nu}=\partial_\mu W_{\pm,\nu}\mp ieA_\mu W_{\pm,\nu}$. The independent parameters are $e$ and $M_W$; the quartic $AWW$ coupling is the geometric-mean relation fixed by $e$. The mass term is added by hand and breaks the local gauge invariance; the longitudinal $W$ mode has no Goldstone or Higgs partner, so the tree-level amplitude for $W_{+}W_{-}\to W_{+}W_{-}$ grows as $E^2/M_W^2$ and violates unitarity above a scale of order $M_W$. The theory is therefore an effective theory with a cutoff $\Lambda\lesssim M_W$, not a complete renormalisable quantum theory. It has no scalar, no Higgs, no neutral $Z$ and no spin-half or colour fields.
 
-The Proca case is obtained from the bosonic electroweak model by deleting the neutral $Z$, the scalar doublet and the Higgs and taking the gauge group to $\mathrm{U}(1)_{\mathrm{em}}$ with the $W^\pm$ as charged massive vectors. The photon remains and the $W^\pm$ stay massive; the deletion removes the Higgs mechanism that would have made the mass term gauge invariant. The parameter count drops from four to two, and the gauge invariance is broken explicitly by the mass term.
+The Proca case is obtained from the bosonic electroweak model by deleting the neutral $Z$, the scalar doublet and the Higgs and taking the gauge group to $\mathrm{U}(1)_{\mathrm{em}}$ with the $W_{\pm}$ as charged massive vectors. The photon remains and the $W_{\pm}$ stay massive; the deletion removes the Higgs mechanism that would have made the mass term gauge invariant. The parameter count drops from four to two, and the gauge invariance is broken explicitly by the mass term.
 
 ## The Higgs Sector
 
@@ -113,20 +116,20 @@ Each boundary is a statement about which rows of the dimension-four density surv
 
 ## Checks on the Neighbouring Objects
 
-First, the parameter counts are Electroweak Model $17$, bosonic electroweak $4$, charged Proca $2$ and Higgs sector $2$. Second, the bosonic electroweak model is the Electroweak Model with the spin-half, Yukawa, mixing and colour multiplicity deleted. Third, the charged Proca case keeps $W^\pm$ and the photon, deletes the $Z$ and the scalar, and is not renormalisable, with cutoff of order $M_W$. Fourth, the Higgs sector keeps one real scalar with no gauge fields and is renormalisable with $m_h$ and $v$. Fifth, no neighbour introduces colour or spin-half fields except the parent Electroweak Model. Sixth, the complete Standard Model Lagrangian remains the parent and is unchanged. These checks locate the bosonic electroweak model precisely among its neighbours and confirm that each boundary is a consistent deletion of fields and terms.
+First, the parameter counts are Electroweak Model $17$, bosonic electroweak $4$, charged Proca $2$ and Higgs sector $2$. Second, the bosonic electroweak model is the Electroweak Model with the spin-half, Yukawa, mixing and colour multiplicity deleted. Third, the charged Proca case keeps $W_{\pm}$ and the photon, deletes the $Z$ and the scalar, and is not renormalisable, with cutoff of order $M_W$. Fourth, the Higgs sector keeps one real scalar with no gauge fields and is renormalisable with $m_h$ and $v$. Fifth, no neighbour introduces colour or spin-half fields except the parent Electroweak Model. Sixth, the complete Standard Model Lagrangian remains the parent and is unchanged. These checks locate the bosonic electroweak model precisely among its neighbours and confirm that each boundary is a consistent deletion of fields and terms.
 
 ## Checks
 
 1. Parameter counts: Electroweak Model $17$, bosonic electroweak $4$, charged Proca $2$, Higgs sector $2$.
 2. Bosonic electroweak is the Electroweak Model with spin-half, Yukawa, mixing and colour multiplicity deleted.
-3. Charged Proca keeps $W^\pm$ and photon, deletes $Z$ and scalar; not renormalisable, cutoff $M_W$.
+3. Charged Proca keeps $W_{\pm}$ and photon, deletes $Z$ and scalar; not renormalisable, cutoff $M_W$.
 4. Higgs sector keeps one real scalar, no gauge fields; renormalisable with $m_h,v$.
 5. No neighbour introduces colour or spin-half fields except the parent Electroweak Model.
 6. The complete Standard Model Lagrangian remains the parent and is unchanged.
 
 ## Summary
 
-The bosonic electroweak model has four neighbouring objects: the full Electroweak Model ($17$ parameters, with spin-half, Yukawa and mixing), the charged Proca case ($2$ parameters, $W^\pm$ plus photon, cutoff theory), and the Higgs sector ($2$ parameters, one real scalar without gauge fields).
+The bosonic electroweak model has four neighbouring objects: the full Electroweak Model ($17$ parameters, with spin-half, Yukawa and mixing), the charged Proca case ($2$ parameters, $W_{\pm}$ plus photon, cutoff theory), and the Higgs sector ($2$ parameters, one real scalar without gauge fields).
 
 Each neighbour is a deletion or restoration of rows of the dimension-four density. The Standard Model remains intact as the parent; the bosonic category is its particular case without spin-half, Yukawa, mixing or colour.
 
@@ -134,7 +137,7 @@ Each neighbour is a deletion or restoration of rows of the dimension-four densit
 
 | Symbol | Meaning |
 |---|---|
-| $W^\pm$ | Charged massive vectors |
+| $W_{\pm}$ | Charged massive vectors |
 | $A$ | Photon |
 | $h$ | Real Higgs scalar |
 | $v$ | Vacuum expectation value |
@@ -142,6 +145,6 @@ Each neighbour is a deletion or restoration of rows of the dimension-four densit
 
 ## Further Reading
 
-- [The Charged Proca Case](the-charged-proca-case-w-coupled-to-a-without-z-and-the-higgs.html). The $W^\pm$–photon subcase.
+- [The Charged Proca Case](the-charged-proca-case-w-coupled-to-a-without-z-and-the-higgs.html). The $W_{\pm}$–photon subcase.
 - [The Gauge Identity, the Anomaly and the Axioms of the Electroweak Model](the-gauge-identity-the-anomaly-and-the-axioms-of-the-electroweak-model.html). The parent with fermions.
 - [The Particular Cases of the Bosonic Electroweak Model](the-particular-cases-of-the-bosonic-electroweak-model-charged-proca-the-higgs-sector-and-the-free-bosonic-layer.html). The same boundaries as formal cases.

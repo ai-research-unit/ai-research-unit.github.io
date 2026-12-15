@@ -93,7 +93,7 @@ Corollary (naming it as the category's group leaves the rung without one). An an
 
 Remark (the stage is not deleted, only relocated). The proposition does not assert that $\mathrm{U}(1)\cdot SL(2,\mathbb{C})$ is absent from the free layer. It asserts that it is the *stage*: the kinematic and norm-preserving structure every category carries, the spacetime side of the series rather than its force side. The corpus's own sentence — that the framework has more symmetry than the physics uses — is a statement about the stage and the compact group $\mathrm{U}(2)$ inside it, and it remains true at every rung. What it is not is the answer to *this* question, which asks which rung the category occupies.
 
-Remark (why the stage is not seven-dimensional in the equations). The stage's kinematic factor is the Lorentz group, $SO^{+}(1,3)\cong SL(2,\mathbb{C})/\{\pm e_t\}$, acting by the rotor conjugation on the material sector and preserving the sector and the norm. The extra circle in the seven-dimensional group acts on the complexified field and rescales the norm, which is why the stage's group and the stage's *acting* group differ by a redundancy rather than by a symmetry. Either way the object is rung-independent, and the two readings of it are the subject of the companion articles and not of this one.
+Remark (why the stage is not seven-dimensional in the equations). The stage's kinematic factor is the Lorentz group, $SO_{+}(1,3)\cong SL(2,\mathbb{C})/\{\pm e_t\}$, acting by the rotor conjugation on the material sector and preserving the sector and the norm. The extra circle in the seven-dimensional group acts on the complexified field and rescales the norm, which is why the stage's group and the stage's *acting* group differ by a redundancy rather than by a symmetry. Either way the object is rung-independent, and the two readings of it are the subject of the companion articles and not of this one.
 
 ## What the Trivial Rung Still Asserts
 
@@ -139,7 +139,7 @@ The ladder is nested, $\mathrm{SU}(1)\subset\mathrm{SU}(2)\subset\mathrm{SU}(3)\
 | $\mathrm{SU}(3)=\mathrm{Stab}_{\mathrm{SU}(4)}(e_t)$ | The strong rung as a stabiliser of a line in the rung above |
 | $\langle\tilde Q\rangle_{\natural}=\tilde Q\tilde Q^{\natural}$ | The biquaternion norm; a property of the algebra, hence rung-independent |
 | $\mathrm{U}(1)\cdot SL(2,\mathbb{C})=\{\tilde Q:\lvert\langle\tilde Q\rangle_{\natural}\rvert=1\}$ | The norm's unit group; the stage, present identically at every rung |
-| $SO^{+}(1,3)\cong SL(2,\mathbb{C})/\{\pm e_t\}$ | The stage's kinematic factor; the rotor conjugation on the material sector |
+| $SO_{+}(1,3)\cong SL(2,\mathbb{C})/\{\pm e_t\}$ | The stage's kinematic factor; the rotor conjugation on the material sector |
 | $\mathrm{U}(2)$ | The compact group of the fields, inside the stage; rung-independent |
 
 ## Further Reading

@@ -1,4 +1,6 @@
 # __Continuum Yang–Mills Without a Measure: Correlation Functions, Reconstruction, and the Subsequential Limit__
+**Charge convention.** Charges are dimensionless Original Planck charges with $\epsilon_0=1$; the elementary charge magnitude is $e^{2}=\alpha_u=1/861.023$, the Coulomb potential is $e/r$, the force is $e_1e_2/r^2$, and the electron carries $-e$. The charge/coupling letter $q$ is signed as stated on the page: $q=Qe$ where the page uses the electric-charge sign, and $q=-Qe$ where it uses the opposite coupling sign.
+
 
 ----> <a href="../articles_physics_simplified/continuum-yang-mills-without-a-measure-correlations-reconstruction-and-the-subsequential-limit_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
@@ -85,7 +87,7 @@ S_W[\tilde U]=\beta\sum_{n}\sum_{\imath<\jmath}\left(1-\frac{2}{N}\mathrm{Re}\,\
 \beta=\frac{2N}{\kappa^{2}} ,
 $$
 
-with the weight $\exp\big(-2\pi\,S_W\big)$ and the coupling $\kappa=2\pi ϙ$ of the companion articles. The action is real, bounded below, and invariant, because twice the scalar part of a unit quaternion lies in $[-2,2]$ and the scalar part of a plaquette is invariant under the congruence action.
+with the weight $\exp\big(-2\pi\,S_W\big)$ and the coupling $\kappa=2\pi q$ of the companion articles. The action is real, bounded below, and invariant, because twice the scalar part of a unit quaternion lies in $[-2,2]$ and the scalar part of a plaquette is invariant under the congruence action.
 
 **The continuum limit of the plaquette.** On a smooth link $U_{\imath}=\exp(ia\kappa\mathcal{A}_{\imath})$, the plaquette is $\exp(ia^{2}\kappa F_{\imath\jmath})$ to leading order, and the deficit is the curvature squared:
 
@@ -205,7 +207,7 @@ Reconstruction turns the correlations into a relativistic theory per component, 
 |---|---|
 | $\mathcal{A}_{\imath}=\sum_a\mathcal{A}_{\imath a}T_a$ | Connection, Hermitian generators $T_a=\tfrac12ie_a\in\mathbb{B}_{\Psi}$ |
 | $F_{\imath\jmath}=\partial_{\imath}\mathcal{A}_{\jmath}-\partial_{\jmath}\mathcal{A}_{\imath}+i\kappa[\mathcal{A}_{\imath},\mathcal{A}_{\jmath}]$ | Curvature |
-| $\kappa=2\pi ϙ$ | Coupling of the companion articles |
+| $\kappa=2\pi q$ | Coupling of the companion articles |
 | $\tilde U_{\imath}=\exp(ia\kappa\mathcal{A}_{\imath})$ | Link variable; unit quaternion for $SU(2)$ |
 | $\tilde U_{\imath\jmath}$ | Plaquette, product of four links around an elementary square |
 | $S_W=\beta\sum(1-\frac{2}{N}\mathrm{Re}\,\mathrm{S}\,\tilde U_{\imath\jmath})$, $\beta=2N/\kappa^{2}$ | Wilson action and its normalization |

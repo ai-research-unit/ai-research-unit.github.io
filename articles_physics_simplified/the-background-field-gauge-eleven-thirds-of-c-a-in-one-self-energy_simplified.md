@@ -20,7 +20,7 @@ No separate vertex constant exists, because the vertex is fixed by the same inva
 ### 2. The number, from one diagram
 
 $$
-\Pi^{BB}\Big|_{\text{pole}}=\frac{11}{3}C_A\frac{g^{2}}{16\pi^{2}}\frac{1}{\bar\epsilon}
+\Pi_{BB}\Big|_{\text{pole}}=\frac{11}{3}C_A\frac{g^{2}}{16\pi^{2}}\frac{1}{\bar\epsilon}
 \quad\Longrightarrow\quad
 Z_B=1-\frac{11}{3}C_A\frac{g^{2}}{16\pi^{2}}\frac{1}{\bar\epsilon},
 \qquad b_0=\frac{11}{3}C_A .

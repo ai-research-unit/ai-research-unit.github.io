@@ -70,11 +70,11 @@ The nine fermion masses and $\theta_{\mathrm{QCD}}$ are untouched, and the stron
 | Colour Casimirs | $C_A=3$, $C_F=\tfrac43$, $T_R=\tfrac12$ | from $N_c=3$ |
 | Charge sum | $\sum_\psi N_c Q_\psi^2=8$ | enters QED beta function |
 | QCD scale | $\Lambda_{\mathrm{QCD}}$ | generated from $g_s$ by dimensional transmutation |
-| One-loop QCD coefficient | $b_0^{\mathrm{QCD}}=11-\tfrac23N_f$ | with all six quarks active: $7$ |
+| One-loop QCD coefficient | $b_{\mathrm{QCD},0}=11-\tfrac23N_f$ | with all six quarks active: $7$ |
 
 **The one-loop coefficients.** With $N_f=6$ active quark flavours, in the convention $\beta(g_s)=-g_s^3 b_0/(16\pi^2)$,
 $$
-b_0^{\mathrm{QCD}}=11-\frac23 N_f=11-4=7>0,
+b_{\mathrm{QCD},0}=11-\frac23 N_f=11-4=7>0,
 $$
 which is asymptotic freedom. The QED coefficient in $\beta(e)=e^3 b_{\mathrm{em}}/(16\pi^2)$ is
 $$

@@ -29,7 +29,7 @@ The trap to avoid is adding the two numbers: $47+2=49$ rows and four carriers ar
 $$
 G_{a}=\sum_{\imath}\frac{\partial W_{a,\imath}}{\partial R_{\imath}}-\zeta M_{W}\xi_{a},
 \qquad
-G^{Z}=\sum_{\imath}\frac{\partial Z_{\imath}}{\partial R_{\imath}}-\zeta M_{Z}\xi_{0}.
+G_{Z}=\sum_{\imath}\frac{\partial Z_{\imath}}{\partial R_{\imath}}-\zeta M_{Z}\xi_{0}.
 $$
 
 Unitary gauge is $\zeta\to\infty$: the Goldstones and ghosts disappear, and the propagator grows like $p^{2}/M^{2}$, so loops stop being renormalisable by power counting. $R_{\xi}$ keeps them, every propagator falls like $1/\Pi$, and the $\zeta$-pole at $\Pi=\zeta M^{2}$ is shared by the Goldstone and the ghost — the same $\zeta M^{2}$, because they are the two halves of one Jacobian. At $\zeta=1$ the pole coincides with the physical one and the cancellation is a cancellation of residues.

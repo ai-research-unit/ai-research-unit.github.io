@@ -1,5 +1,6 @@
 # __Jets, the QCD Cross Section and the Infrared Structure__
 
+
 ----> <a href="../articles_physics_simplified/jets-the-qcd-cross-section-and-the-infrared-structure_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
@@ -24,7 +25,7 @@ The order. $R$, then jets and why their definition matters, then the three-jet r
 The ratio. The cleanest strong-interaction observable is a ratio in which the electroweak coupling cancels,
 
 $$
-R=\frac{\sigma(e^+e^-\to\text{hadrons})}{\sigma(e^+e^-\to\mu^+\mu_{-})}=N_c\sum_fQ_f^2\left[1+\frac{\alpha_s}{\pi}+c_2\left(\frac{\alpha_s}{\pi}\right)^2+\dots\right] ,
+R=\frac{\sigma(e_{+}e_{-}\to\text{hadrons})}{\sigma(e_{+}e_{-}\to\mu_{+}\mu_{-})}=N_c\sum_fQ_f^2\left[1+\frac{\alpha_s}{\pi}+c_2\left(\frac{\alpha_s}{\pi}\right)^2+\dots\right] ,
 $$
 
 with $N_c=3$ from [the QCD article](the-lagrangian-and-quantum-chromodynamics-the-triplet-the-octet-and-the-feynman-rules.html) and the sum over the flavours that are kinematically open.
@@ -83,7 +84,7 @@ with $\delta R_{ij}^2=\delta\delta_{ij}^2+\delta\xi_{\mathrm{pot},ij}^2$. The ex
 
 ## The Three-Jet Rate
 
-Where the third jet comes from. At order $\alpha_s$ the process $e^+e^-\to q\bar qg$ contributes, and it is the whole of the three-jet rate at that order. The rate is
+Where the third jet comes from. At order $\alpha_s$ the process $e_{+}e_{-}\to q\bar qg$ contributes, and it is the whole of the three-jet rate at that order. The rate is
 
 $$
 \frac{\sigma_{3}}{\sigma_0}=\frac{2\alpha_sC_F}{\pi}\ln^2\frac{1}{y}\left[1+O\left(\frac{1}{\ln(1/y)}\right)\right] ,
@@ -128,7 +129,7 @@ Kinoshita–Lee–Nauenberg, for the collinear ones. The same statement, formula
 
 The physical content, stated without the theorem names. A hard process is never observed in isolation. An electron and a positron that annihilate into a quark pair always produce, in addition, an indeterminate number of soft gluons; the quark pair alone is not a state that any apparatus can prepare. So the quantity that is computable is not "the rate for $q\bar q$" but "the rate for anything that looks like $q\bar q$ at a given resolution", and that quantity is finite because the resolution cuts off the divergence at both ends: the soft ones below the energy resolution, the collinear ones below the angular resolution.
 
-The consequence for the total cross section. $\sigma(e^+e^-\to\text{hadrons})$ is fully inclusive, so it is finite — and it is finite for exactly the reason above, not because the individual diagrams are. The order-$\alpha_s$ correction to $R$ is the sum of a real term $\int(1+z^2)/(1-z)$ and a virtual term with the opposite divergence, and the finite remainder is the coefficient that multiplies $\alpha_s/\pi$, which is one. That one is the residue of a cancellation, and a reader who wonders where the correction's coefficient comes from has the answer: it is what is left after two infinities are subtracted. The Born term — the $1$ that stands alone in $1+\alpha_s/\pi$ — is not a residue of anything; it is the tree-level rate, and reading the two as the same number is the commonest way to misread the formula.
+The consequence for the total cross section. $\sigma(e_{+}e_{-}\to\text{hadrons})$ is fully inclusive, so it is finite — and it is finite for exactly the reason above, not because the individual diagrams are. The order-$\alpha_s$ correction to $R$ is the sum of a real term $\int(1+z^2)/(1-z)$ and a virtual term with the opposite divergence, and the finite remainder is the coefficient that multiplies $\alpha_s/\pi$, which is one. That one is the residue of a cancellation, and a reader who wonders where the correction's coefficient comes from has the answer: it is what is left after two infinities are subtracted. The Born term — the $1$ that stands alone in $1+\alpha_s/\pi$ — is not a residue of anything; it is the tree-level rate, and reading the two as the same number is the commonest way to misread the formula.
 
 **What cancellation does not give.** It does not make the *distribution* finite. The thrust distribution, the jet mass distribution and the energy–energy correlation all have logarithms that survive the cancellation, because the measurement is not inclusive enough to remove them. Those logarithms are the subject of the rest of the article, and the difference between an inclusive and a differential observable is exactly the difference between a cancelled divergence and a summed logarithm.
 
@@ -329,9 +330,9 @@ The framework supplies the null direction and the form of the interference, and 
 
 | Symbol | Meaning |
 |---|---|
-| $R$ | $\sigma(e^+e^-\to\text{hadrons})/\sigma(e^+e^-\to\mu^+\mu_{-})$ |
+| $R$ | $\sigma(e_{+}e_{-}\to\text{hadrons})/\sigma(e_{+}e_{-}\to\mu_{+}\mu_{-})$ |
 | $R_0=3\sum_fQ_f^2$ | Born-level value |
-| $\sigma_0$ | Born cross section for $e^+e^-\to q\bar q$ |
+| $\sigma_0$ | Born cross section for $e_{+}e_{-}\to q\bar q$ |
 | $\sigma_3$ | Cross section for three-jet events at resolution $y$ |
 | $c_2$ | Second-order coefficient, $1.4092-0.0781N_f$: $1.097$ at $N_f=4$, $1.019$ at $N_f=5$ |
 | $y$ | Jet resolution parameter |

@@ -1,5 +1,6 @@
 # __The Direction of the Running: What the Sign of $b_0$ Says, and What It Does Not__
 
+
 ----> <a href="../articles_physics_simplified/the-direction-of-the-running-what-the-sign-of-b-zero-says-and-what-it-does-not_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
@@ -57,7 +58,7 @@ $$
 
 so for $b_0>0$ the reciprocal $1/g^{2}$ decreases as $\mu$ *decreases* and the line crosses zero somewhere below $\mu_0$: the coupling diverges in the infrared extrapolation. For $b_0<0$ the same line crosses zero above $\mu_0$: the Landau pole is in the ultraviolet. The sign of $b_0$ therefore decides not only which way the coupling goes but which end of the line is a boundary. [The pole article](the-pole-at-five-point-five-six-times-ten-to-the-minus-nineteen-and-why-the-phase-does-not-confine.html) computes both ends for the corpus's numbers.
 
-**Two: the existence of a perturbative window at high energy.** Positive $b_0$ means that at sufficiently high scales the coupling is small and the loop expansion improves with energy. That is what makes a computation at $M_X$ or $M_P$ legitimate while one at the phase boundary is only barely so. The corpus uses this in the opposite direction from the usual worry: its least trustworthy scale is the *lowest* one.
+**Two: the existence of a perturbative window at high energy.** Positive $b_0$ means that at sufficiently high scales the coupling is small and the loop expansion improves with energy. That is what makes a computation at $M_X$ or $m_P$ legitimate while one at the phase boundary is only barely so. The corpus uses this in the opposite direction from the usual worry: its least trustworthy scale is the *lowest* one.
 
 **Three: a one-line answer to "does the force get stronger or weaker?"** — which is what "asymptotically free" is for, and all it is for.
 
@@ -90,7 +91,7 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 5. **Electrodynamics.** $b_0=-\frac43$, $g^{2}$ rises with energy: $e^{2}$ from $0.0917$ at zero momentum to $0.0975$ at $M_Z$ ✓.
 6. **$\mathrm{SU}(3)$.** $b_0=7$, $g_s^{2}$ falls from $5.91$ at $3.27\times10^{-20}$ to $1.48$ at $M_Z$ ✓.
 7. **The counterexample pair.** $\mathrm{U}(1)_{\mathrm{em}}$: $b_0<0$, no confinement. $\mathrm{SU}(3)$: $b_0>0$, confinement. Neither sign implies the other property ✓.
-8. **The primordial.** $b_0=\frac{34}{3}>0$; $g_4^{2}$ falls from $0.730$ at $M_X$ to $0.169$ at $M_P$ ✓.
+8. **The primordial.** $b_0=\frac{34}{3}>0$; $g_4^{2}$ falls from $0.730$ at $M_X$ to $0.166$ at $m_P$ ✓.
 
 ## Summary
 

@@ -1,5 +1,6 @@
 # __The Regulator and the Subtraction of QCD: The Lattice, the Slavnov–Taylor Identity, and the Gribov Question__
 
+
 ----> <a href="../articles_physics_simplified/the-regulator-and-the-subtraction-of-qcd-the-lattice-the-slavnov-taylor-identity-and-the-gribov-question_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
@@ -90,7 +91,7 @@ that the poles' coefficients are the physical ones.
 **The integrals that appear.** Two are enough for the whole one-loop article:
 
 $$
-\int\frac{\mathrm d^dk}{(2\pi)^d}\frac{1}{(k^2-\Delta)^2}=\frac{i}{(4\pi)^{d/2}}\frac{\Gamma(2-d/2)}{\Gamma(2)}
+\int \mathrm d^{d}k\,\frac{1}{(k^2-\Delta)^2}=\frac{i}{(4\pi)^{d/2}}\frac{\Gamma(2-d/2)}{\Gamma(2)}
 \Delta^{d/2-2},
 \qquad
 \int\frac{\mathrm d^dk\,k_{\imath} k_{\jmath}}{(k^2-\Delta)^2}=\frac{i\,g_{\imath\jmath}}{d}\frac{\Delta^{d/2-1}}
@@ -120,11 +121,11 @@ article's ending states that.
 ## The Counterterms, Enumerated
 
 **The four renormalisations.** The gluon's wavefunction $Z_3$, the quark's $Z_2$, the quark's mass $Z_m$, and the
-coupling $Z_{g_s}$. The ghost's $Z_{3,c}$ and the vertex renormalisations $Z_1$ (quark–gluon), $Z_{1}^{3g}$
-(three-gluon) and $Z_{1}^{4g}$ (four-gluon) complete the list.
+coupling $Z_{g_s}$. The ghost's $Z_{3,c}$ and the vertex renormalisations $Z_1$ (quark–gluon), $Z_{3g,1}$
+(three-gluon) and $Z_{4g,1}$ (four-gluon) complete the list.
 
 **The identities that reduce the list.** The Slavnov–Taylor identities force
-$\dfrac{Z_1}{Z_3}=\dfrac{Z_{1}^{3g}}{Z_3}=\dfrac{Z_{1}^{4g}}{Z_3}$ and $\dfrac{Z_1}{Z_2}=\dfrac{\tilde Z_1}{\tilde Z_3}$,
+$\dfrac{Z_1}{Z_3}=\dfrac{Z_{3g,1}}{Z_3}=\dfrac{Z_{4g,1}}{Z_3}$ and $\dfrac{Z_1}{Z_2}=\dfrac{\tilde Z_1}{\tilde Z_3}$,
 so the coupling's renormalisation is fixed by the wavefunction ones. This is the non-abelian version of the Ward
 identity's $Z_1=Z_2$, and it is why the coupling runs at all orders with a single $Z_{g_s}$.
 
@@ -156,7 +157,7 @@ carries it, and the identity is the statement that the ghost's contribution rest
 would otherwise break. In the abelian limit the ghost decouples and the identity reduces to the Ward identity.
 
 **The identity for the three-gluon vertex.**
-$k_{\imath}\Gamma^{3g}_{\imath\jmath\rho}=g_sf_{abc}\bigl[\Pi_{\jmath\rho} (k_2)-\Pi_{\jmath\rho}(k_3)\bigr]$ with
+$k_{\imath}\Gamma_{3g,\imath\jmath\rho}=g_sf_{abc}\bigl[\Pi_{\jmath\rho} (k_2)-\Pi_{\jmath\rho}(k_3)\bigr]$ with
 $\Pi$ the gluon's inverse propagator. The longitudinal part of the vertex is the
 difference of the transverse projections, which is why the vacuum polarisation's longitudinal part cancels.
 
@@ -191,12 +192,12 @@ on the number of flavours. Quoting $\Lambda$ without both is meaningless, and th
 $\Lambda_{\overline{\mathrm{MS}}}$ with the flavour number as a subscript.
 
 **The lattice's contribution.** The lattice computes a short-distance quantity and converts it to
-$\alpha_s^{\overline{\mathrm{MS}}}$ through a perturbative matching. The conversion's truncation is the dominant
+$\alpha_{\overline{\mathrm{MS}},s}$ through a perturbative matching. The conversion's truncation is the dominant
 uncertainty in the lattice's determination, and the category states the fact rather than hiding it.
 
 **Why the scheme business is not a defect.** Because the theory's predictions are relations among measured quantities,
 and those relations are scheme-independent. A reader who wants a number with a scheme attached should read
-$\alpha_s^{\overline{\mathrm{MS}}}(M_Z)=0.1179$, which is the number the category quotes and the one the world
+$\alpha_{\overline{\mathrm{MS}},s}(M_Z)=0.1179$, which is the number the category quotes and the one the world
 averages.
 
 ## The Regulator and the Axioms
@@ -249,7 +250,7 @@ and that the changes are visible in the measured $\alpha_s$'s slope.
 | $\epsilon$ | $2-d/2$ in dimensional regularisation |
 | $\overline{\mathrm{MS}}$ | modified minimal subtraction |
 | $Z_3$, $Z_2$, $Z_m$, $Z_{g_s}$ | renormalisation constants |
-| $Z_1$, $Z_1^{3g}$, $Z_1^{4g}$ | vertex renormalisations |
+| $Z_1$, $Z_{3g,1}$, $Z_{4g,1}$ | vertex renormalisations |
 | $\gamma_m$ | mass anomalous dimension |
 | $\Lambda_{\overline{\mathrm{MS}}}$ | the scale in the modified scheme |
 | $a$ | lattice spacing |

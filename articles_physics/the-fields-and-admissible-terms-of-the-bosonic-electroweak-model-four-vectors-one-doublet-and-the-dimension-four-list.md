@@ -1,5 +1,8 @@
 # __The Fields and Admissible Terms of the Bosonic Electroweak Model: Four Vectors, One Doublet and the Dimension-Four List__
 
+**Coupling convention.** The corpus unrationalized charges satisfy $e^2=\alpha_u$ and $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$. The rationalized amplitude couplings used in the mass, decay, vertex and gauge-self-interaction displays are $\hat e=2\sqrt2\pi e$, $\hat g=2\sqrt2\pi g$, $\hat g_{\mathrm Y}=2\sqrt2\pi g_{\mathrm Y}$, with $\hat e=\hat g\sin\theta_W=\hat g_{\mathrm Y}\cos\theta_W$. At $M_Z$: $e=0.03527$, $g=0.07335$, $g_{\mathrm Y}=0.04022$ and $\hat e=0.31339$, $\hat g=0.65174$, $\hat g_{\mathrm Y}=0.35742$.
+
+
 ----> <a href="../articles_physics_simplified/the-fields-and-admissible-terms-of-the-bosonic-electroweak-model-four-vectors-one-doublet-and-the-dimension-four-list_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
@@ -13,7 +16,7 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 
 $$
 \boxed{\;
-\text{fields: }W_{1,\mu},W_{2,\mu},W_{3,\mu},B_\mu,\ H=\binom{H^+}{H^0};
+\text{fields: }W_{1,\mu},W_{2,\mu},W_{3,\mu},B_\mu,\ H=\binom{H_{+}}{H_{0}};
 \qquad
 \text{terms: }F^2,\ B^2,\ |DH|^2,\ H^\dagger H,\ (H^\dagger H)^2\;}
 $$
@@ -30,7 +33,7 @@ F_{a,\mu\nu}=\partial_\mu W_{a,\nu}-\partial_\nu W_{a,\mu}+g\,\epsilon_{abc}W_{b
 B_{\mu\nu}=\partial_\mu B_\nu-\partial_\nu B_\mu .
 $$
 
-**The scalar.** One complex doublet $H=(H^+,H^0)^T$ of hypercharge $Y_{\mathrm{hch}}=\tfrac12$, four real components. The charges are $Q=T_3+Y$: $H^+$ has charge $+1$ and $H^0$ charge $0$. The conjugate doublet $i\sigma_2H^*$ is not independent here because the Yukawa block that would use it is deleted.
+**The scalar.** One complex doublet $H=(H_{+},H_{0})^T$ of hypercharge $Y_{\mathrm{hch}}=\tfrac12$, four real components. The charges are $Q=T_3+Y$: $H_{+}$ has charge $+1$ and $H_{0}$ charge $0$. The conjugate doublet $i\sigma_2H^*$ is not independent here because the Yukawa block that would use it is deleted.
 
 **The covariant derivative.**
 
@@ -64,8 +67,8 @@ The count is five operators. In the broken phase they expand into eleven pieces 
 |---|---|---:|---:|---:|
 | $W_{1},W_{2},W_{3}$ | $\mathbf3$ | $0$ | $0$ | $0$ |
 | $B$ | $\mathbf1$ | $0$ | $0$ | $0$ |
-| $H^+$ | $\mathbf2$ | $+\tfrac12$ | $+\tfrac12$ | $+1$ |
-| $H^0$ | $\mathbf2$ | $+\tfrac12$ | $-\tfrac12$ | $0$ |
+| $H_{+}$ | $\mathbf2$ | $+\tfrac12$ | $+\tfrac12$ | $+1$ |
+| $H_{0}$ | $\mathbf2$ | $+\tfrac12$ | $-\tfrac12$ | $0$ |
 
 The table contains no colour index and no spin-half representation.
 
@@ -84,7 +87,7 @@ Gauge-scalar interactions are not separate operators: they are contained in $(D_
 The four gauge connections are $W_{a,\mu}$ ($a=1,2,3$) and $B_\mu$; each is a real Lorentz vector, so before gauge fixing there are $4\times4=16$ real components. The scalar doublet
 
 $$
-H=\begin{pmatrix}H^+\\ H^0\end{pmatrix}=\frac{1}{\sqrt2}\begin{pmatrix}\phi_1+i\phi_2\\ \phi_3+i\phi_4\end{pmatrix}
+H=\begin{pmatrix}H_{+}\\ H_{0}\end{pmatrix}=\frac{1}{\sqrt2}\begin{pmatrix}\phi_1+i\phi_2\\ \phi_3+i\phi_4\end{pmatrix}
 $$
 
 has four real components. The covariant derivative acts as
@@ -97,7 +100,7 @@ D_\mu H=\partial_\mu H+i g\,\tau_a W_{a,\mu} H+i g_{\mathrm Y}Y_{\mathrm{hch}}B_
 Y_{\mathrm{hch}}=\tfrac12 .
 $$
 
-The generators are normalised so that $\operatorname{tr}(\tau_a\tau_b)=\tfrac12\delta_{ab}$ and $T_3(H^+)=+\tfrac12$, $T_3(H^0)=-\tfrac12$. The electric charge is $Q=T_3+Y$, giving $Q(H^+)=+1$ and $Q(H^0)=0$. The $W^\pm$ combinations are $W^\pm_\mu=(W_{1,\mu}\mp iW_{2,\mu})/\sqrt2$; they are the charged fields and carry $Q=\pm1$.
+The generators are normalised so that $\operatorname{tr}(\tau_a\tau_b)=\tfrac12\delta_{ab}$ and $T_3(H_{+})=+\tfrac12$, $T_3(H_{0})=-\tfrac12$. The electric charge is $Q=T_3+Y$, giving $Q(H_{+})=+1$ and $Q(H_{0})=0$. The $W_{\pm}$ combinations are $W_{\pm,\mu}=(W_{1,\mu}\mp iW_{2,\mu})/\sqrt2$; they are the charged fields and carry $Q=\pm1$.
 
 The curvature conventions are
 
@@ -127,13 +130,13 @@ The list is complete at dimension four but not at higher dimension. Operators su
 
 ## Comparison with the Parent Standard Model List
 
-In the parent Standard Model the dimension-four list has additional gauge and matter rows. The colour curvature $G_{A,\mu\nu}G_{A,\mu\nu}$ contributes a third gauge invariant and a new gauge coupling $g_s$; the quark and lepton kinetic terms contribute spin-half bilinears $\bar\psi \mathbf D\psi$ with colour multiplicity three on quarks; the Yukawa terms $Y^u_{ij}\bar Q_{Li}\tilde H u_{Rj}+Y^d_{ij}\bar Q_{Li}H d_{Rj}+Y^e_{ij}\bar L_{Li}H e_{Rj}+\mathrm{h.c.}$ contribute three $3\times3$ complex matrices; and the theta term $\theta_{\mathrm{QCD}}G\widetilde G$ contributes a dimension-four total-derivative operator with an angle. The bosonic list is obtained by deleting every row that contains a spin-half field, a colour index or a theta angle. The surviving rows are exactly the five written above, with the same normalisations as in the parent; no coefficient is changed by the deletion.
+In the parent Standard Model the dimension-four list has additional gauge and matter rows. The colour curvature $G_{A,\mu\nu}G_{A,\mu\nu}$ contributes a third gauge invariant and a new gauge coupling $g_s$; the quark and lepton kinetic terms contribute spin-half bilinears $\bar\psi \mathbf D\psi$ with colour multiplicity three on quarks; the Yukawa terms $Y_{u,ij}\bar Q_{Li}\tilde H u_{Rj}+Y_{d,ij}\bar Q_{Li}H d_{Rj}+Y_{e,ij}\bar L_{Li}H e_{Rj}+\mathrm{h.c.}$ contribute three $3\times3$ complex matrices; and the theta term $\theta_{\mathrm{QCD}}G\widetilde G$ contributes a dimension-four total-derivative operator with an angle. The bosonic list is obtained by deleting every row that contains a spin-half field, a colour index or a theta angle. The surviving rows are exactly the five written above, with the same normalisations as in the parent; no coefficient is changed by the deletion.
 
 The comparison also shows why the category has four parameters rather than seventeen. The pair $(g,g_{\mathrm Y})$ is retained, the scalar pair $(\mu^2,\lambda)$ (or $(v,m_h)$) is retained, and the fifteen parameters associated with colour, Yukawa matrices, fermion masses, mixing angles and the theta angle are removed with their carriers. The gauge-scalar interactions and the vector masses are not parameters: they are fixed functions of the four retained ones. This is the same counting rule as in the parent, applied to a smaller set of fields.
 
 ## Checks on the Field Content
 
-The real-component count before gauge fixing is $16$ vector components plus $4$ real scalar components; after imposing unitary gauge the four Goldstone components are absorbed into the longitudinal polarisations of $W^\pm$ and $Z$, leaving $4\times2=8$ massless polarisations in the symmetric phase, or $3\times3+2+1=12$ broken degrees of freedom together with the four real scalar components before eating. The scalar doublet has exactly four real components because it is complex with two entries; there is no second doublet and no singlet. The gauge group has rank two, so there are two independent neutral generators; after breaking one linear combination $Q$ remains and one orthogonal combination becomes the massive $Z$. These facts follow from the field list and the covariant derivative, not from any additional assumption. Finally, the absence of a bare mass term for any connection follows from gauge invariance, and the absence of a scalar cubic follows from hypercharge invariance; both are structural checks on the operator list.
+The real-component count before gauge fixing is $16$ vector components plus $4$ real scalar components; after imposing unitary gauge the four Goldstone components are absorbed into the longitudinal polarisations of $W_{\pm}$ and $Z$, leaving $4\times2=8$ massless polarisations in the symmetric phase, or $3\times3+2+1=12$ broken degrees of freedom together with the four real scalar components before eating. The scalar doublet has exactly four real components because it is complex with two entries; there is no second doublet and no singlet. The gauge group has rank two, so there are two independent neutral generators; after breaking one linear combination $Q$ remains and one orthogonal combination becomes the massive $Z$. These facts follow from the field list and the covariant derivative, not from any additional assumption. Finally, the absence of a bare mass term for any connection follows from gauge invariance, and the absence of a scalar cubic follows from hypercharge invariance; both are structural checks on the operator list.
 
 ## Standing
 

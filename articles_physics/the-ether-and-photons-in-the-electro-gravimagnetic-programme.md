@@ -173,7 +173,7 @@ both recomputed. The wave is a spherical EGM wave emitted by a point charge, pro
 of the field, decaying as $r^{-1}$; its density and tension amplitudes are proportional to its
 frequency; its energy density falls as $r^{-2}$ and the vector part of its energy–momentum
 biquaternion is radial along $\vec u_x$, both recomputed. The paper's energy–momentum display
-for it, $\tfrac12\tilde{Ξ}_{0}\tilde{Ξ}^{0{}^{*}} = w + i\vec P$, is
+for it, $\tfrac12\tilde{Ξ}_{0}\tilde{Ξ}_{0}^{*} = w + i\vec P$, is
 $w \propto \omega^{2} + 1/(2r^{2})$ and $i\vec P \propto i\omega^{2}\vec u_x$ under one
 shared prefactor, and that bracket is exactly the recomputed one; the overall prefactor is the
 paper's own and is not self-consistent between its two displays of the elementary photon, so the
@@ -378,7 +378,7 @@ description, and is the same claim the harmonic article has already examined.
 3. **The count.** The biwave system is eight real first-order equations, and the complex three-vector form halves the count to four.
 4. **The Helmholtz kernel.** $\tilde\Xi_0=-e^{i\omega r}/(4\pi r)$ satisfies $(\Delta_\Phi+\omega^2)\tilde\Xi_0=\delta$, and its flux through a small sphere is exactly $+1$.
 5. **The elementary photon.** For $\tilde J_{\Phi,\mathrm{eg}}=-i\delta$, $|\alpha_0|=\omega/(4\pi r)$ and $\|\tilde F_0\|=\sqrt{\omega^2+1/r^2}/(4\pi r)$: both fall as $r^{-1}$ and grow with $\omega$, and the tension splits into the $1/r$ near and radiated powers.
-6. **The elementary energy.** $\tfrac12\tilde\Xi_0\tilde\Xi^{0*}$ has $w\propto\omega^2+1/(2r^2)$ and $i\vec P\propto i\omega^2\vec u_x$ with $\vec u_x=\vec r/r$, both under one shared prefactor.
+6. **The elementary energy.** $\tfrac12\tilde\Xi_0\tilde\Xi_{0}^{*}$ has $w\propto\omega^2+1/(2r^2)$ and $i\vec P\propto i\omega^2\vec u_x$ with $\vec u_x=\vec r/r$, both under one shared prefactor.
 7. **The scalar mode.** For $j=0$, $\vec E=-\omega\sin\theta\,\vec u_\Phi$ and $\vec H=(\omega\cos\theta/Z)\vec u_\Phi$; both fields lie along the wave vector, so the mode is longitudinal.
 8. **The vector modes.** $\alpha=-2\pi\nu_j\xi$ vanishes exactly when $\vec e_j\perp\vec\nu_\Phi$, and then $\vec E\perp\vec\nu_\Phi$, $\vec H\perp\vec\nu_\Phi$ and $\vec E\perp\vec H$: the tensional wave has zero ether density.
 9. **The energy density.** $\tfrac12\tilde\Xi\tilde\Xi^*$ has real scalar part $\omega^2$, independent of position, and vector part $i\omega^2\vec u_\Phi$, for every mode.

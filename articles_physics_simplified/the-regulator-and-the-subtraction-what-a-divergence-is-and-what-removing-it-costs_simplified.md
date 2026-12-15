@@ -52,7 +52,7 @@ A theory whose list does not close needs a new counterterm at every order, and l
 $$
 \Gamma^{(2)}(p)\big|_{p^2=\mu^2}=\text{tree value},\qquad
 \beta_g=\mu\frac{dg}{d\mu},\qquad
-\Big(\mu\frac{\partial}{\partial\mu}+\beta_g\frac{\partial}{\partial g}+n\gamma\Big)G_n^{\mathrm{ren}}=0 .
+\Big(\mu\frac{\partial}{\partial\mu}+\beta_g\frac{\partial}{\partial g}+n\gamma\Big)G_{\mathrm{ren},n}=0 .
 $$
 
 The point $\mu$ is a choice; the scheme says what is subtracted where (momentum subtraction, MS, $\overline{\mathrm{MS}}$); a change of scheme is a reparametrisation with no dimensionful parameter. **The physics does not run; the description does.** $b_0$ and $b_1$ are scheme-independent, $b_2$ is not.
@@ -60,7 +60,7 @@ The point $\mu$ is a choice; the scheme says what is subtracted where (momentum 
 ### 7. The renormalised correlator
 
 $$
-G_n^{\mathrm{ren}}=Z_{\phi}^{-n/2}G_n^{\mathrm{bare}}\Big|_{\text{+ counterterm}},
+G_{\mathrm{ren},n}=Z_{\phi}^{-n/2}G_{\mathrm{bare},n}\Big|_{\text{+ counterterm}},
 $$
 
 finite by construction, non-unique in its finite part, and — the identification the article contributes — **the $Z_{\phi}$ the subtraction fixes and the $\mathcal Z$ LSZ divides out are one constant**, which is why the amplitude is scheme-independent. For the central scalar the trace runs over eight real dimensions, so the residue carries the module's dimension.

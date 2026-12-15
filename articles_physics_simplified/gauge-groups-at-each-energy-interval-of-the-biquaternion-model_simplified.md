@@ -1,5 +1,6 @@
 # __Gauge Groups at Each Energy Interval of the Biquaternion Model (simplified)__
 
+
 ----> <a href="../articles_physics/gauge-groups-at-each-energy-interval-of-the-biquaternion-model.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
@@ -24,7 +25,7 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 
 **Between $M_{\mathrm{VR}}$ and $M_W$: the Standard Model with $\mathrm{SU}(2)_L$ restored.** Dimension twelve, rank four. Twelve massless vectors — eight gluons, three weak, one hypercharge — and nine heavy: the sextet at $7.6136\times10^{-15}$ and the right triplet. Fermions are chiral here for the first time: left doublets, right singlets. The couplings are matched at the boundary, and the natural condition $\sin^{2}\theta_W=\tfrac38$ fails, because the measured couplings meet four decades apart. The universe is a deconfined plasma with unbroken electroweak symmetry: no fermion masses, no photon, no hadrons. The proton is stable because the sextet carries $B-L=\pm\tfrac43$ and cannot couple two quarks.
 
-**Below $M_W$: what is left.** Dimension nine, rank three. Nine massless — eight gluons and the photon — and twelve heavy: the sextet, the right triplet, $W^{\pm}$ and $Z$. Colour confines at $\Lambda_{\mathrm{QCD}}\approx9.8029\times10^{-21}$; hadrons form, then nuclei and atoms. $T_{3L}$ and $Y$ are lost at $v=8.0384\times10^{-18}$; the electric and strong charges survive. The model adds nothing to this band.
+**Below $M_W$: what is left.** Dimension nine, rank three. Nine massless — eight gluons and the photon — and twelve heavy: the sextet, the right triplet, $W_{\pm}$ and $Z$. Colour confines at $\Lambda_{\mathrm{QCD}}\approx9.8029\times10^{-21}$; hadrons form, then nuclei and atoms. $T_{3L}$ and $Y$ are lost at $v=8.0384\times10^{-18}$; the electric and strong charges survive. The model adds nothing to this band.
 
 **The two ledgers.** Dimension $15\to15\to12\to9$. Rank $3\to5\to4\to3$. Massless vectors $15\to12\to12\to9$. Vector fields $15\to21\to21\to21$.
 

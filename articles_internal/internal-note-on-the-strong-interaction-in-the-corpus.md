@@ -355,7 +355,7 @@ The output is `entries 24`, `existing in the part 24`, `existing outside 0`, `pr
 **Three: no raised index, which is a corpus rule and not a style preference.** The rule is that the metric is the unit metric, which raises nothing, so a raised index would name the same index twice. Every derivative here is written $\partial/\partial R_{\imath}$.
 
 ```bash
-grep -cE '\\partial/\\partial R\^|d/dR\^' \
+grep -cE '\partial/\partial R\^|d/dR\^' \
   articles_internal/internal-note-on-the-strong-interaction-in-the-corpus.md
 ```
 

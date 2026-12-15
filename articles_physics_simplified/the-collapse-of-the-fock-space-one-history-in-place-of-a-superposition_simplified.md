@@ -45,7 +45,7 @@ which is $\frac{1}{2\pi}$ times a fixed distribution. The symmetric part's respo
 ### 4. What survives is an inverse
 
 $$
-G(x-y)=\int\frac{\mathrm d^{4}p}{(2\pi)^{4}}\frac{e^{-ip\cdot(x-y)}}{p^{2}-m^{2}+i\epsilon},
+G(x-y)=\int \mathrm d^{4}p\,\frac{e^{-ip\cdot(x-y)}}{p^{2}-m^{2}+i\epsilon},
 \qquad
 G(x)=\frac{1}{4\pi^{2}(x^{2}-i\epsilon)}\ \ (m=0).
 $$

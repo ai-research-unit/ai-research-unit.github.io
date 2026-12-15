@@ -1,5 +1,6 @@
 # __The Promotion of the Electroweak System: Mode Expansions, Gauge Fixing and the Ghosts__ (simplified)
 
+
 ----> <a href="../articles_physics/the-promotion-of-the-electroweak-system-mode-expansions-gauge-fixing-and-the-ghosts.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
@@ -7,10 +8,10 @@
 
 ## The Load-Bearing Ideas
 
-1. **Mode expansions:** massive $W^\pm$ and $Z$ have three polarisations each (one longitudinal, the eaten Goldstone), the photon has two, the Higgs one, and fermions have spinor modes with colour multiplicity three on quarks.
-2. **Gauge fixing:** $-\frac{1}{2\xi_W}(\partial_{\mu} W_{a,\mu})^2-\frac{1}{2\xi_B}(\partial_{\mu} B_\mu)^2$, rotated into $W^\pm,Z,A$ gauge conditions.
+1. **Mode expansions:** massive $W_{\pm}$ and $Z$ have three polarisations each (one longitudinal, the eaten Goldstone), the photon has two, the Higgs one, and fermions have spinor modes with colour multiplicity three on quarks.
+2. **Gauge fixing:** $-\frac{1}{2\xi_W}(\partial_{\mu} W_{a,\mu})^2-\frac{1}{2\xi_B}(\partial_{\mu} B_\mu)^2$, rotated into $W_{\pm},Z,A$ gauge conditions.
 3. **Ghosts:** three $\mathrm{SU}(2)_L$ ghosts in the adjoint representation; the abelian $\mathrm{U}(1)_Y$ ghost decouples; Goldstones acquire $\xi$-dependent masses $\sqrt{\xi}M_{W,Z}$.
-4. **Physical spectrum:** $12$ bosonic degrees of freedom ($W^\pm,Z$ three each, photon two, Higgs one); BRST cohomology selects physical states and amplitudes are $\xi$-independent.
+4. **Physical spectrum:** $12$ bosonic degrees of freedom ($W_{\pm},Z$ three each, photon two, Higgs one); BRST cohomology selects physical states and amplitudes are $\xi$-independent.
 5. **No colour sector:** no colour ghost, colour gauge-fixing term, colour BRST quartet or colour Faddeev–Popov determinant; colour multiplicity three acts only on quark copies.
 
 ## Preserved Numbers and Qualifications

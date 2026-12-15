@@ -131,7 +131,7 @@ $$
 so in the corner coordinates of the pair the element is
 
 $$
-\mathsf M^{Q}=\begin{pmatrix}Q_t&1\\0&Q_t\end{pmatrix}=J_2(Q_t).
+\mathsf M_{Q}=\begin{pmatrix}Q_t&1\\0&Q_t\end{pmatrix}=J_2(Q_t).
 $$
 
 The $1$ is a normalisation, not an eigenvalue. It is the coefficient of $\vec\Pi_{\mathrm{nil}}$ in the sum $\tilde Q=Q_te+1\cdot\vec\Pi_{\mathrm{nil}}+0\cdot\vec X+Q_tf$, and it can be changed by rescaling the corner generator while the element stays fixed.
@@ -415,7 +415,7 @@ $$
 with $e$ an idempotent satisfying $\vec\Pi_{\mathrm{nil}}=e\vec\Pi_{\mathrm{nil}} f$ and $f=e_t-e$. In these coordinates
 
 $$
-\mathsf M^{Q}=\begin{pmatrix}Q_t&1\\0&Q_t\end{pmatrix}=J_2(Q_t).
+\mathsf M_{Q}=\begin{pmatrix}Q_t&1\\0&Q_t\end{pmatrix}=J_2(Q_t).
 $$
 
 The semisimple part is diagonal and the nilpotent part sits in one mixed corner. Compare the open stratum, where the element is $\operatorname{diag}(\eta_{+},\eta_{-})$ and both mixed corners are filled by the corner nilpotents: here one corner holds the defect and the other holds zero. The asymmetry is the defect.
@@ -935,7 +935,7 @@ The rest frame is a scalar operator, so the frame is not a function of the momen
 | $N=Q_t^{2}$ | the norm on the stratum |
 | $\Delta_\Phi=-4B^{2}$ | the discriminant of the characteristic polynomial |
 | $e,f=e_t-e$ | a idempotent pair adapted to the defect |
-| $\mathsf M^{Q}=J_2(Q_t)$ | the corner block of the element |
+| $\mathsf M_{Q}=J_2(Q_t)$ | the corner block of the element |
 | $\mathbb{C}[\tilde Q]\cong\mathbb{C}[\varepsilon]/(\varepsilon^{2})$ | the dual-number centraliser |
 | $\tilde Q^{n}=Q_t^{n}e_t+nQ_t^{n-1}\vec\Pi_{\mathrm{nil}}$ | the powers |
 | $\tilde Q^{-1}=Q_t^{-1}e_t-Q_t^{-2}\vec\Pi_{\mathrm{nil}}$ | the inverse, with a double pole |

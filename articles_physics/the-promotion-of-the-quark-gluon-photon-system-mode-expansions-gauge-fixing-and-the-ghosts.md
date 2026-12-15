@@ -59,7 +59,7 @@ Eight colours times two polarisations give sixteen creation/annihilation pairs. 
 
 **Quarks.** Each of the six Dirac flavours, with colour index $i=1,2,3$,
 $$
-q_f(x)=\sum_{\mathbf p,s}\frac{1}{\sqrt{2E_pV}}\left(u_s(\mathbf p)b_{f,i,\mathbf p,s}e^{-ip\cdot x}+v_s(\mathbf p)d^{f,i\dagger}_{\mathbf p,s}e^{ip\cdot x}\right),
+q_f(x)=\sum_{\mathbf p,s}\frac{1}{\sqrt{2E_pV}}\left(u_s(\mathbf p)b_{f,i,\mathbf p,s}e^{-ip\cdot x}+v_s(\mathbf p)d_{\mathbf p,f,i,s}^{\dagger}e^{ip\cdot x}\right),
 \qquad E_p=\sqrt{\mathbf p^2+m_f^2}.
 $$
 The antiparticle modes are the negative-frequency part of the same Dirac field. Each species has four states per momentum (two spins, particle and antiparticle); with six flavours and three colours this gives $72$ fermionic states per momentum shell.

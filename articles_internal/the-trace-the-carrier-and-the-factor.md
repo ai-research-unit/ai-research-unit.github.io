@@ -120,7 +120,7 @@ So the two sides are orthogonal for the trace form exactly when one scalar part 
 
 ### The Dirac Embedding and the Pair of Traces
 
-**The embedding is real-linear.** The map $\mathsf{M}_4\colon\mathbb{B}\to\mathrm{Cl}^+(1,3)\subset M_4(\mathbb{C})$ sends the four real units to the identity and the three bivectors, and it sends the central imaginary $i$ to the pseudoscalar basis operator, not to $i\mathrm{I}_4$. Hence
+**The embedding is real-linear.** The map $\mathsf{M}_4\colon\mathbb{B}\to\mathrm{Cl}_{+}(1,3)\subset M_4(\mathbb{C})$ sends the four real units to the identity and the three bivectors, and it sends the central imaginary $i$ to the pseudoscalar basis operator, not to $i\mathrm{I}_4$. Hence
 
 $$
 \mathsf{M}_4(i\tilde Q)\neq i\,\mathsf{M}_4(\tilde Q)

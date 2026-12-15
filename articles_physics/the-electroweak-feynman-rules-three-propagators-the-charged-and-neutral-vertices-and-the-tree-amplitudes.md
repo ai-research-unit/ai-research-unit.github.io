@@ -1,5 +1,8 @@
 # __The Electroweak Feynman Rules: Three Propagators, the Charged and Neutral Vertices and the Tree Amplitudes__
 
+**Coupling convention.** The corpus unrationalized charges satisfy $e^2=\alpha_u$ and $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$. The rationalized amplitude couplings used in the mass, decay, vertex and gauge-self-interaction displays are $\hat e=2\sqrt2\pi e$, $\hat g=2\sqrt2\pi g$, $\hat g_{\mathrm Y}=2\sqrt2\pi g_{\mathrm Y}$, with $\hat e=\hat g\sin\theta_W=\hat g_{\mathrm Y}\cos\theta_W$. At $M_Z$: $e=0.03527$, $g=0.07335$, $g_{\mathrm Y}=0.04022$ and $\hat e=0.31339$, $\hat g=0.65174$, $\hat g_{\mathrm Y}=0.35742$.
+
+
 ----> <a href="../articles_physics_simplified/the-electroweak-feynman-rules-three-propagators-the-charged-and-neutral-vertices-and-the-tree-amplitudes_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
@@ -7,7 +10,7 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 
 ## Introduction
 
-**The claim.** The Electroweak Model's Feynman rules consist of three vector propagators (photon, $Z$, $W^\pm$), the fermion and scalar propagators, and vertices for the electromagnetic, neutral-current, charged-current, Higgs–fermion and Higgs/gauge self-interactions. Every quark line carries colour multiplicity three, but there is no colour vertex and no colour propagator. The rules follow from the density of [the complete Lagrangian article](the-complete-lagrangian-density-of-the-electroweak-model.html); their tree-level contractions give the amplitudes of muon decay, neutrino scattering and $W/Z$ production.
+**The claim.** The Electroweak Model's Feynman rules consist of three vector propagators (photon, $Z$, $W_{\pm}$), the fermion and scalar propagators, and vertices for the electromagnetic, neutral-current, charged-current, Higgs–fermion and Higgs/gauge self-interactions. Every quark line carries colour multiplicity three, but there is no colour vertex and no colour propagator. The rules follow from the density of [the complete Lagrangian article](the-complete-lagrangian-density-of-the-electroweak-model.html); their tree-level contractions give the amplitudes of muon decay, neutrino scattering and $W/Z$ production.
 
 **The answer.**
 
@@ -17,7 +20,7 @@ $$
 \frac{-i(g_{\mu\nu}-q_\mu q_\nu/M_Z^2)}{q^2-M_Z^2},\quad
 \frac{-i(g_{\mu\nu}-q_\mu q_\nu/M_W^2)}{q^2-M_W^2};
 \qquad
-\text{vertices: } eQ,\ \frac{g}{\cos\theta_W}(g_V-g_A\mathsf{V}_{\mathrm{vol}}),\ \frac{g}{\sqrt2}V_{ij}P_L .
+\text{vertices: } eQ,\ \frac{g}{\cos\theta_W}(g_V-g_A\mathsf{V}_{\mathrm{vol}}),\ \frac{\hat g}{\sqrt2}V_{ij}P_L .
 \;}
 $$
 
@@ -26,9 +29,9 @@ $$
 The three vector propagators are
 
 $$
-\Delta^A_{\mu\nu}=\frac{-ig_{\mu\nu}}{q^2+i\epsilon},\qquad
-\Delta^Z_{\mu\nu}=\frac{-i(g_{\mu\nu}-q_\mu q_\nu/M_Z^2)}{q^2-M_Z^2+i\epsilon},\qquad
-\Delta^W_{\mu\nu}=\frac{-i(g_{\mu\nu}-q_\mu q_\nu/M_W^2)}{q^2-M_W^2+i\epsilon}.
+\Delta_{A,\mu\nu}=\frac{-ig_{\mu\nu}}{q^2+i\epsilon},\qquad
+\Delta_{Z,\mu\nu}=\frac{-i(g_{\mu\nu}-q_\mu q_\nu/M_Z^2)}{q^2-M_Z^2+i\epsilon},\qquad
+\Delta_{W,\mu\nu}=\frac{-i(g_{\mu\nu}-q_\mu q_\nu/M_W^2)}{q^2-M_W^2+i\epsilon}.
 $$
 
 The vertex factors for a fermion $f$ are:
@@ -36,10 +39,10 @@ The vertex factors for a fermion $f$ are:
 | vertex | factor | chirality | colour factor |
 |---|---|---|---|
 | $\bar f f A$ | $ieQ_f\mathbf{g}_\mu$ | vector | $1$ in vertex; sum over $3$ quark copies |
-| $\bar f f Z$ | $i\frac{g}{\cos\theta_W}\mathbf{g}_\mu(g_V^f-g_A^f\mathsf{V}_{\mathrm{vol}})$, $g_V=T_3-2Q s_W^2$, $g_A=T_3$ | vector + axial | $1$; sum over $3$ |
-| $\bar u_i d_j W^+$ | $i\frac{g}{\sqrt2}V_{ij}\mathbf{g}_\mu P_L$ | left-handed | $1$; sum over $3$ |
+| $\bar f f Z$ | $i\frac{g}{\cos\theta_W}\mathbf{g}_\mu(g_{V,f}-g_{A,f}\mathsf{V}_{\mathrm{vol}})$, $g_V=T_3-2Q s_W^2$, $g_A=T_3$ | vector + axial | $1$; sum over $3$ |
+| $\bar u_i d_j W_{+}$ | $i\frac{\hat g}{\sqrt2}V_{ij}\mathbf{g}_\mu P_L$ | left-handed | $1$; sum over $3$ |
 | $\bar f f h$ | $-i\frac{m_f}{v}$ | scalar | $1$; sum over $3$ quarks |
-| $W^+_\mu W^-_\nu h$ | $i\frac{2m_W^2}{v}g_{\mu\nu}$ | — | no colour |
+| $W_{+,\mu} W_{-,\nu} h$ | $i\frac{2m_W^2}{v}g_{\mu\nu}$ | — | no colour |
 | $Z_\mu Z_\nu h$ | $i\frac{m_Z^2}{v}g_{\mu\nu}\times2$ in the convention of $m_Z^2/v$ | — | no colour |
 | $WW\gamma$, $WWZ$ | $ie$ and $ig\cos\theta_W$ times momentum structure | — | no colour |
 | $WW\gamma\gamma$, $WWZZ$, $WWWW$ | $e^2$, $g^2\cos^2\theta_W$, $g^2$ | — | no colour |
@@ -48,7 +51,7 @@ There is no three-point or four-point colour vertex, no colour propagator, no co
 
 ## Tree Amplitudes
 
-The tree-level amplitude for muon decay is the contraction of two charged-current vertices with a $W$ propagator; for $q^2\ll M_W^2$ it reduces to the Fermi amplitude with $G_F/\sqrt2=g^2/(8M_W^2)$. The neutral-current amplitude for $\nu e$ scattering is the $Z$ exchange with $g_V,g_A$ as above; the charged-current amplitude for $\nu_e e$ adds a $W$ exchange. The $s$-channel amplitude for $q\bar q\to W\to\ell\nu$ has one quark colour sum with factor three; the quark and lepton currents use the CKM matrix. The $e^+e^-\to W^+W^-$ amplitude has $s$-channel photon and $Z$ exchange plus $t$-channel neutrino exchange; gauge invariance cancels the bad high-energy growth and requires the triple gauge vertex.
+The tree-level amplitude for muon decay is the contraction of two charged-current vertices with a $W$ propagator; for $q^2\ll M_W^2$ it reduces to the Fermi amplitude with $G_F/\sqrt2=\hat g^2/(8M_W^2)$. The neutral-current amplitude for $\nu e$ scattering is the $Z$ exchange with $g_V,g_A$ as above; the charged-current amplitude for $\nu_e e$ adds a $W$ exchange. The $s$-channel amplitude for $q\bar q\to W\to\ell\nu$ has one quark colour sum with factor three; the quark and lepton currents use the CKM matrix. The $e_{+}e_{-}\to W_{+}W_{-}$ amplitude has $s$-channel photon and $Z$ exchange plus $t$-channel neutrino exchange; gauge invariance cancels the bad high-energy growth and requires the triple gauge vertex.
 
 The amplitudes satisfy the Slavnov–Taylor identities and are independent of the gauge parameter $\xi$. No colour exchange amplitude exists: quark scattering through electroweak bosons is colour-diagonal and the colour sum simply multiplies by three. The tree-level relation $M_W=M_Z\cos\theta_W$ and $\rho=1$ follow from the doublet; loop corrections are the subject of [the one-loop article](the-one-loop-coefficient-of-the-electroweak-model-the-beta-functions-of-g-and-g-y-the-top-yukawa-and-the-higgs-quartic.html).
 
@@ -63,7 +66,7 @@ $$
 \frac{-i(g_{\mu\nu}-q_\mu q_\nu/M_Z^2)}{q^2-M_Z^2},\quad
 \frac{-i(g_{\mu\nu}-q_\mu q_\nu/M_W^2)}{q^2-M_W^2};
 \qquad
-\text{vertices: } eQ,\ \frac{g}{\cos\theta_W}(g_V-g_A\mathsf{V}_{\mathrm{vol}}),\ \frac{g}{\sqrt2}V_{ij}P_L .
+\text{vertices: } eQ,\ \frac{g}{\cos\theta_W}(g_V-g_A\mathsf{V}_{\mathrm{vol}}),\ \frac{\hat g}{\sqrt2}V_{ij}P_L .
 \;}
 $$
 
@@ -71,7 +74,7 @@ The conventions are those fixed at the head of the category: the gauge group is 
 
 **Step 1.** There is no three-point or four-point colour vertex, no colour propagator, no colour ghost vertex and no strong topological vertex. The VEV $v$ is fixed by $G_F$; the Higgs–vector couplings are fixed by the masses and $v$; the Higgs self-couplings are fixed by $m_h$ and $v$.
 
-**Step 2.** The tree-level amplitude for muon decay is the contraction of two charged-current vertices with a $W$ propagator; for $q^2\ll M_W^2$ it reduces to the Fermi amplitude with $G_F/\sqrt2=g^2/(8M_W^2)$.
+**Step 2.** The tree-level amplitude for muon decay is the contraction of two charged-current vertices with a $W$ propagator; for $q^2\ll M_W^2$ it reduces to the Fermi amplitude with $G_F/\sqrt2=\hat g^2/(8M_W^2)$.
 
 **Step 3.** The amplitudes satisfy the Slavnov–Taylor identities and are independent of the gauge parameter $\xi$. No colour exchange amplitude exists: quark scattering through electroweak bosons is colour-diagonal and the colour sum simply multiplies by three.
 
@@ -86,15 +89,15 @@ The ledger records what the article counts and how each item enters the action.
 |---|---|---|---|
 | gauge connections | $W_{1},W_{2},W_{3},B$ (four real vectors) | none | kept |
 | fermion species | six quark flavours and six lepton flavours | multiplicity $3$ on quarks only | kept |
-| scalar doublet | $H=(H^+,H^0)^T$, $Y=1/2$ | none | kept |
+| scalar doublet | $H=(H_{+},H_{0})^T$, $Y=1/2$ | none | kept |
 | parameters | $g,g_{\mathrm Y},v,m_h$, nine fermion masses, four CKM parameters | none | $17$ total |
 | colour connection, colour vertex, $\theta_{\mathrm{QCD}}$ | absent | colour not gauged | deleted from the parent |
 
 Applied to this article, the ledger gives: Three Propagators, the Charged and Neutral Vertices and the Tree Amplitudes is counted with the same four gauge connections, twelve fermion species, one doublet and colour multiplicity three on quarks; no colour connection is present.
 
-The count of parameters is stable under the choice of basis. One may use $(g,g_{\mathrm Y},v,m_h)$ or the equivalent broken-phase set $(e,M_W,M_Z,m_h)$ together with the tree-level relations $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$, $M_W=gv/2$ and $M_Z=M_W/\cos\theta_W$. The nine fermion masses and the four CKM parameters are common to both bases. A reader who changes basis must not add a parameter: the bases are invertible at tree level.
+The count of parameters is stable under the choice of basis. One may use $(g,g_{\mathrm Y},v,m_h)$ or the equivalent broken-phase set $(e,M_W,M_Z,m_h)$ together with the tree-level relations $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$, $M_W=\hat g\,v/2$ and $M_Z=M_W/\cos\theta_W$. The nine fermion masses and the four CKM parameters are common to both bases. A reader who changes basis must not add a parameter: the bases are invertible at tree level.
 
-The signs in the ledger follow from the covariant derivative $D_\mu=\partial_\mu-ig\tau_{a}W_{a,\mu}/2-ig_{\mathrm Y}YB_\mu$. The $\mathrm{SU}(2)_L$ generator is $T_{a}=\tau_{a}/2$ and the charge is $Q=T_3+Y$. In the broken basis the photon couples to $eQ$, the $Z$ to $g(T_3-\sin^2\theta_WQ)/\cos\theta_W$, and the $W^\pm$ to $g/\sqrt2$ acting on left-handed doublets. The quark current carries the extra factor three in the sum over degenerate colour copies; it carries no colour matrix.
+The signs in the ledger follow from the covariant derivative $D_\mu=\partial_\mu-ig\tau_{a}W_{a,\mu}/2-ig_{\mathrm Y}YB_\mu$. The $\mathrm{SU}(2)_L$ generator is $T_{a}=\tau_{a}/2$ and the charge is $Q=T_3+Y$. In the broken basis the photon couples to $eQ$, the $Z$ to $g(T_3-\sin^2\theta_WQ)/\cos\theta_W$, and the $W_{\pm}$ to $g/\sqrt2$ acting on left-handed doublets. The quark current carries the extra factor three in the sum over degenerate colour copies; it carries no colour matrix.
 
 ## Limits and Special Cases
 The article's statement is stable under the standard limiting operations of the category, and each limit removes a definite piece.
@@ -133,7 +136,7 @@ The article does not derive the numerical values of the couplings or masses; it 
 | $\theta_W$ | weak mixing angle, $\tan\theta_W=g_{\mathrm Y}/g$ |
 | $H$, $v$ | scalar doublet and vacuum value, $v^2=\mu^2/\lambda$ |
 | $Q_L,u_R,d_R,L_L,e_R$ | chiral fermion fields; quark rows carry colour multiplicity $3$ |
-| $Y^u,Y^d,Y^e$ | three $3\times3$ Yukawa matrices |
+| $Y_{u},Y_{d},Y_{e}$ | three $3\times3$ Yukawa matrices |
 | $n_f$ | colour multiplicity, $3$ for quarks and $1$ for leptons |
 
 ## Summary
@@ -149,11 +152,11 @@ The parent Standard Model Lagrangian remains intact. This category deletes the g
 
 ## Checks
 
-1. Three vector propagators: photon, $Z$, $W^\pm$; fermion, scalar and ghost propagators complete the set.
+1. Three vector propagators: photon, $Z$, $W_{\pm}$; fermion, scalar and ghost propagators complete the set.
 2. Vertices: $eQ$, $Z$ with $g_V=T_3-2Qs_W^2$ and $g_A=T_3$, $W$ with $g/\sqrt2$ and $V_{\mathrm{CKM}}$, Higgs–fermion $m_f/v$, Higgs–vector masses.
 3. Quark lines carry factor $3$ in sums; no colour vertex or colour propagator.
-4. Muon decay amplitude reduces to Fermi with $G_F/\sqrt2=g^2/(8M_W^2)$.
-5. $e^+e^-\to W^+W^-$ requires the triple gauge vertex for unitarity.
+4. Muon decay amplitude reduces to Fermi with $G_F/\sqrt2=\hat g^2/(8M_W^2)$.
+5. $e_{+}e_{-}\to W_{+}W_{-}$ requires the triple gauge vertex for unitarity.
 6. No QCD or colour correction is part of these rules.
 
 ## Cross-Links

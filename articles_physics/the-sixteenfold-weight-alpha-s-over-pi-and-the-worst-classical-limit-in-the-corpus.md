@@ -1,5 +1,6 @@
 # __The Sixteenfold Weight: $\alpha_s/\pi=3.75\times10^{-2}$ and the Worst Classical Limit in the Corpus__
 
+
 ----> <a href="../articles_physics_simplified/the-sixteenfold-weight-alpha-s-over-pi-and-the-worst-classical-limit-in-the-corpus_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 

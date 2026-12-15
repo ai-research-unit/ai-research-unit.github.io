@@ -1,5 +1,6 @@
 # __What the Coefficient Is For in QCD: The Running, the Scale, and the Content Meter__
 
+
 ----> <a href="../articles_physics_simplified/what-the-coefficient-is-for-in-qcd-the-running-the-scale-and-the-content-meter_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 

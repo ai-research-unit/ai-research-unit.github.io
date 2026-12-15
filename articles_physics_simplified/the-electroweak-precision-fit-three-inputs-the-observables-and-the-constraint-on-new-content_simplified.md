@@ -1,5 +1,8 @@
 # __The Electroweak Precision Fit: Three Inputs, the Observables and the Constraint on New Content__ (simplified)
 
+**Coupling convention.** The corpus unrationalized charges satisfy $e^2=\alpha_u$ and $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$; the rationalized amplitude couplings used in the mass, decay, vertex and gauge-self-interaction displays are $\hat e=2\sqrt2\pi e$, $\hat g=2\sqrt2\pi g$, $\hat g_{\mathrm Y}=2\sqrt2\pi g_{\mathrm Y}$, so $\hat e=\hat g\sin\theta_W=\hat g_{\mathrm Y}\cos\theta_W$.
+
+
 ----> <a href="../articles_physics/the-electroweak-precision-fit-three-inputs-the-observables-and-the-constraint-on-new-content.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
@@ -7,8 +10,8 @@
 
 ## The Load-Bearing Ideas
 
-1. **Three inputs:** $2\pi\alpha_u$, $G_F$, $M_Z$ (or $g,g_{\mathrm Y},v$); tree-level relations $M_W=M_Z\cos\theta_W$, $s_W^2=\frac12(1-\sqrt{1-4\pi2\pi\alpha_u/(\sqrt2 G_FM_Z^2)})$, $G_F/\sqrt2=1/(2v^2)$.
-2. **Predictions:** $M_W$, $\sin^2\theta_{\mathrm{eff}}^{\mathrm{lep}}$, $Z$ partial widths and total width, $R_\ell$, forward–backward asymmetries $A_{FB}$, lepton asymmetry $A_\ell$; top and Higgs masses enter through loops.
+1. **Three inputs:** $2\pi\alpha_u$, $G_F$, $M_Z$ (or $g,g_{\mathrm Y},v$); tree-level relations $M_W=M_Z\cos\theta_W$, $s_W^2=\frac12(1-\sqrt{1-\hat e^2/(\sqrt2 G_FM_Z^2)})$ with $e^2=\alpha_u$, $\hat e=2\sqrt2\pi e$, $G_F/\sqrt2=1/(2v^2)$.
+2. **Predictions:** $M_W$, $\sin^2\theta_{\mathrm{eff},\mathrm{lep}}$, $Z$ partial widths and total width, $R_\ell$, forward–backward asymmetries $A_{FB}$, lepton asymmetry $A_\ell$; top and Higgs masses enter through loops.
 3. **Oblique parameters:** $S,T,U$ encode gauge self-energy corrections; the minimal model is consistent with $S\approx T\approx0$ including loop corrections.
 4. **Constraint on new content:** extra chiral matter, a fourth generation or a second doublet shift $S,T,U$ and the $Z$ widths and are constrained at per-mille level; hadronic contributions enter only through low-energy effective couplings.
 5. **No colour loop:** model loops contain the twelve species with colour multiplicity three on quarks but no gluon; there is no $g_s$ correction to the precision observables.
@@ -25,9 +28,9 @@ The following relations are the exact ones preserved from the full article; they
 | gauge content | four connections $W_{1},W_{2},W_{3},B$; twelve species; one doublet |
 | colour | multiplicity $3$ on quark sums only; no colour connection |
 | parameter count | $17=4+9+4$ in the broken basis |
-| at tree level $M_W=M_Z\cos\theta_W$ and $G_F/\sqrt2=g^2/(8M_W^2)=1/(2v^2)$; the loop corrections are summarized by $\Delta r$ and the oblique parameters $S,T,U$. | preserved relation |
+| at tree level $M_W=M_Z\cos\theta_W$ and $G_F/\sqrt2=\hat g^2/(8M_W^2)=1/(2v^2)$; the loop corrections are summarized by $\Delta r$ and the oblique parameters $S,T,U$. | preserved relation |
 | The three input parameters are chosen among the most precisely measured electroweak quantities: $\alpha_u^{-1}\simeq861.023$, $G_F\simeq1.0924\times10^{34}$ and $M_Z\simeq2.9797\times10^{-18}$. From them the tree-level predictions are | preserved relation |
-| with the loop corrections replacing the tree relation by $M_W^2 = \rho M_Z^2\cos^2\theta_W$ and a shifted $\sin^2\theta_{\mathrm{eff}}$. The $Z$ couplings to fermions are $g_V^f=T_3^f-2Q_f s_{\mathrm{eff}}^2$ and $g_A^f=T_3^f$, and the observables are the partial widths $\Gamma_f$, the total width $\Gamma_Z$, the hadronic cross section $R_\ell$ and the asymm. | preserved relation |
+| with the loop corrections replacing the tree relation by $M_W^2 = \rho M_Z^2\cos^2\theta_W$ and a shifted $\sin^2\theta_{\mathrm{eff}}$. The $Z$ couplings to fermions are $g_{V,f}=T_{3,f}-2Q_f s_{\mathrm{eff}}^2$ and $g_{A,f}=T_{3,f}$, and the observables are the partial widths $\Gamma_f$, the total width $\Gamma_Z$, the hadronic cross section $R_\ell$ and the asymm. | preserved relation |
 
 The qualifications are the same as in the full article: colour is not gauged, the dimension-four cut excludes higher-dimensional operators, the Standard Model parent is not edited, and the numerical values of the parameters are inputs rather than predictions.
 

@@ -5,14 +5,14 @@
 
 ## Introduction
 
-**The question.** The corpus's most quoted number is $\alpha_{4}/\pi=1.85\%$ at $M_{X}$, falling to $0.43\%$ at
+**The question.** The corpus's most quoted number is $\alpha_{4}/\pi=1.85\%$ at $M_{X}$, falling to $0.42\%$ at
 $M_{P}$. In four categories it is a remainder. What is it a percentage *of* in a case whose classical theory has no
 condensate, no selected direction and no gap?
 
 **The answer.**
 
 $$
-\boxed{\;\frac{\alpha_{4}}{\pi}=1.85\%\ \text{at } M_{X},\ 0.43\%\ \text{at } M_{P};\ \text{a remainder needs a leading term, and here the leading term is zero — so the number is the whole effect.}\;}
+\boxed{\;\frac{\alpha_{4}}{\pi}=1.85\%\ \text{at } M_{X},\ 0.42\%\ \text{at } M_{P};\ \text{a remainder needs a leading term, and here the leading term is zero — so the number is the whole effect.}\;}
 $$
 
 **The claim.** The number is built from $b_{0}=34/3$ and a representation count, and it does not move when the case
@@ -44,9 +44,9 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 | scale | $1/\alpha_{4}$ | $\alpha_{4}$ | $\alpha_{4}/\pi$ |
 | --- | --- | --- | --- |
 | $M_{X}=7.61\times10^{-15}$ | $17.2$ | $0.0581$ | $1.85\%$ |
-| $M_{P}=3.99\times10^{-1}$ | $74.2$ | $0.0135$ | $0.43\%$ |
+| $M_{P}=1$ | $75.9$ | $0.0132$ | $0.42\%$ |
 
-**The two figures are one run.** They are not a range and not an uncertainty. $1.85\%$ at $M_{X}$ and $0.43\%$ at
+**The two figures are one run.** They are not a range and not an uncertainty. $1.85\%$ at $M_{X}$ and $0.42\%$ at
 $M_{P}$ are one function of the energy evaluated twice, and the fall is the positive beta function's. A reader who
 quotes "between $0.4\%$ and $2\%$" has mistaken a function of the energy for a band.
 
@@ -120,8 +120,8 @@ measures the loop's first term is therefore measuring the loop's *only* term.
 
 ## Two Roles, One Number
 
-**The guard, in one line.** No figure in this article is new. $b_{0}=34/3$, $1/\alpha_{4}$ from $17.2$ to $74.2$,
-$1.85\%$ at $M_{X}$, $0.43\%$ at $M_{P}$: all of them are the phase's, and a reader who takes this article as evidence
+**The guard, in one line.** No figure in this article is new. $b_{0}=34/3$, $1/\alpha_{4}$ from $17.2$ to $75.9$,
+$1.85\%$ at $M_{X}$, $0.42\%$ at $M_{P}$: all of them are the phase's, and a reader who takes this article as evidence
 that the case computes a different $\alpha_{4}$ has misread it. Only the role changes.
 
 **What changes with the role.** The comparison. In one frame the loop is measured against a classical term and the

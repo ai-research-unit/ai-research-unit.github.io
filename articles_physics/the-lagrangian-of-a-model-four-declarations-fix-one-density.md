@@ -1,5 +1,7 @@
 # __The Lagrangian of a Model: Four Declarations Fix One Density__
 
+**Charge convention.** Charges are dimensionless Original Planck charges with $\epsilon_0=1$; the elementary charge magnitude is $e^{2}=\alpha_u=1/861.023$, the Coulomb potential is $e/r$, the force is $e_1e_2/r^2$, and the electron carries $-e$. The charge/coupling letter $q$ is signed as stated on the page: $q=Qe$ where the page uses the electric-charge sign, and $q=-Qe$ where it uses the opposite coupling sign.
+
 ----> <a href="../articles_physics_simplified/the-lagrangian-of-a-model-four-declarations-fix-one-density_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
@@ -54,7 +56,7 @@ $$
 | quaternionic, bilinear | $\langle\tilde Q_1,\tilde Q_2\rangle_{\natural}=\mathrm{Sc}\bigl(\tilde Q_1^{\natural}\tilde Q_2\bigr)$ | $N=\sum_{\imath}Q_{\imath}^{2}$ | $(4,4)$, indefinite |
 | Hermitian | $\langle\tilde Q_1,\tilde Q_2\rangle_{*}=\mathrm{Sc}\bigl(\tilde Q_1\tilde Q_2^{*}\bigr)$ | $H=\sum_{\imath}\lvert Q_{\imath}\rvert^{2}$ | $(8,0)$, definite |
 
-**The units.** $m$ is a mass, $ϙ$ a charge, and $d^{4}r_{\Phi}=dr'_{t}\,dr_{x}\,dr_{y}\,dr_{z}$, four lengths — the fourth coordinate is the length $r'_{t}=t'$ and not a time, so a four-volume carries $L^{4}$ and no factor stands in front. The mass enters the field theory as an inverse length, the **mass parameter** $m_0:=m$, whose square carries the dimensions of the d'Alembertian, and the **mass wave number** $\nu_m:=m_0/(2\pi)$ counts the same parameter per radian, with inverse $1/m_0$ the reduced length. A plane wave carries a spatial wave number $\vec\nu_\Phi$ and an angular frequency $\omega$, and its angle is $\theta_{\mathrm{pwp}}=2\pi\vec\nu_\Phi\cdot\vec r-\omega r'_t$, real because $\omega$ and $\vec\nu_\Phi$ are.
+**The units.** $m$ is a mass, $q$ a charge, and $d^{4}r_{\Phi}=dr'_{t}\,dr_{x}\,dr_{y}\,dr_{z}$, four lengths — the fourth coordinate is the length $r'_{t}=t'$ and not a time, so a four-volume carries $L^{4}$ and no factor stands in front. The mass enters the field theory as an inverse length, the **mass parameter** $m_0:=m$, whose square carries the dimensions of the d'Alembertian, and the **mass wave number** $\nu_m:=m_0/(2\pi)$ counts the same parameter per radian, with inverse $1/m_0$ the reduced length. A plane wave carries a spatial wave number $\vec\nu_\Phi$ and an angular frequency $\omega$, and its angle is $\theta_{\mathrm{pwp}}=2\pi\vec\nu_\Phi\cdot\vec r-\omega r'_t$, real because $\omega$ and $\vec\nu_\Phi$ are.
 
 ## The Four Declarations
 
@@ -270,21 +272,21 @@ the straight worldline. A discrete check confirms it: stationarity of the discre
 
 ### The coupling to an external potential
 
-The coupling of a charge $ϙ$ to an external four-potential $\tilde{A}_{\Phi}=i\,a'_t\,e_t+\vec A$ is fixed **once, here**, and every later display in the article uses this convention:
+The coupling of a charge $q$ to an external four-potential $\tilde{A}_{\Phi}=i\,a'_t\,e_t+\vec A$ is fixed **once, here**, and every later display in the article uses this convention:
 $$
-\boxed{\;S_{\mathrm{int}}=-ϙ\int\mathrm{Sc}\bigl(\tilde{A}_{\Phi}\,\overline{d\tilde R_\Phi}\bigr)
-=-ϙ\int\bigl(a'_t\,dr'_t-\vec A\cdot d\vec r\bigr)
-=\int\bigl(-ϙ\xi\,dr'_t+ϙ\vec A\cdot d\vec r\bigr)\;}
+\boxed{\;S_{\mathrm{int}}=-q\int\mathrm{Sc}\bigl(\tilde{A}_{\Phi}\,\overline{d\tilde R_\Phi}\bigr)
+=-q\int\bigl(a'_t\,dr'_t-\vec A\cdot d\vec r\bigr)
+=\int\bigl(-q\xi\,dr'_t+q\vec A\cdot d\vec r\bigr)\;}
 $$
-with $\xi:=a'_t$ the scalar potential, so that the laboratory Lagrangian of the coupled particle is $-ϙ\xi+ϙ\vec A\cdot\vec v$: the potential energy enters with the sign the Lorentz force requires, and the vector term with the sign that makes the conjugate momentum $\vec p+ϙ\vec A$.
+with $\xi:=a'_t$ the scalar potential, so that the laboratory Lagrangian of the coupled particle is $-q\xi+q\vec A\cdot\vec v$: the potential energy enters with the sign the Lorentz force requires, and the vector term with the sign that makes the conjugate momentum $\vec p+q\vec A$.
 
-Why the bar and not the quaternion conjugate. The two ways of pairing the line element differ by a sign, $\mathrm{Sc}(\tilde{A}_{\Phi}^{\natural}\,d\tilde R_\Phi)=-\mathrm{Sc}(\tilde{A}_{\Phi}\,\overline{d\tilde R_\Phi})$, so writing one where the other belongs reverses both the potential energy and the canonical momentum — which is the same as reversing the charge. The convention above is the one in which $ϙ$ is the charge of the Lorentz force, and the alternative is recoverable by $\tilde A_{\Phi}\to-\tilde A_{\Phi}$ and is not used again.
+Why the bar and not the quaternion conjugate. The two ways of pairing the line element differ by a sign, $\mathrm{Sc}(\tilde{A}_{\Phi}^{\natural}\,d\tilde R_\Phi)=-\mathrm{Sc}(\tilde{A}_{\Phi}\,\overline{d\tilde R_\Phi})$, so writing one where the other belongs reverses both the potential energy and the canonical momentum — which is the same as reversing the charge. The convention above is the one in which $q$ is the charge of the Lorentz force, and the alternative is recoverable by $\tilde A_{\Phi}\to-\tilde A_{\Phi}$ and is not used again.
 
 Its Euler–Lagrange equation is the Lorentz force
 $$
-m\,\frac{du_{\imath}}{d\tau} = ϙ\sum_{\jmath} F_{\imath\jmath}v_{\jmath} ,
+m\,\frac{du_{\imath}}{d\tau} = q\sum_{\jmath} F_{\imath\jmath}v_{\jmath} ,
 \qquad\text{that is, in components,}\qquad
-\frac{d\vec p}{dr'_t} = ϙ\bigl(\vec E + \vec v\times\vec B\bigr) ,
+\frac{d\vec p}{dr'_t} = q\bigl(\vec E + \vec v\times\vec B\bigr) ,
 $$
 with $F_{\imath\jmath} = \partial/\partial R_{\imath} A_{\jmath} - \partial/\partial R_{\jmath} A_{\imath}$ the field tensor. The component form is standard and is transcribed rather than re-derived. The **index-free biquaternion product** expression of the same force is a different matter: the companion *Relativistic Mechanics in Biquaternionic Form* records that the four-force is a material-sector element built from the field strength and the four-velocity, but that its explicit form as a product in $\mathbb{B}$ involves the representation theory of the algebra in the even subalgebra and is left open. This article respects that boundary: the action route gives the component equation, and the biquaternion product form is not asserted here.
 
@@ -292,18 +294,18 @@ with $F_{\imath\jmath} = \partial/\partial R_{\imath} A_{\jmath} - \partial/\par
 
 The interaction term separates the two momenta, and the variation says which is which. With the convention just fixed, and the covariant derivative of [The Minimal Coupling in Biquaternionic Form](the-minimal-coupling-in-biquaternionic-form.html), the action of a charge in a prescribed potential is
 $$
-S=-m\int\sqrt{-\langle \tilde V_{\Phi}\rangle_{\natural}}\,d\tau-ϙ\int\mathrm{Sc}\bigl(\tilde{A}_{\Phi}\,\overline{\tilde V_{\Phi}}\bigr)\,d\tau ,
+S=-m\int\sqrt{-\langle \tilde V_{\Phi}\rangle_{\natural}}\,d\tau-q\int\mathrm{Sc}\bigl(\tilde{A}_{\Phi}\,\overline{\tilde V_{\Phi}}\bigr)\,d\tau ,
 \qquad \tilde V_{\Phi}:=\frac{d\tilde R_\Phi}{d\tau} ,
 $$
 so the Lagrangian is the free one plus the coupling,
 $$
-\mathrm{Lag}=-m\sqrt{-\langle \tilde V_{\Phi}\rangle_{\natural}}-ϙ\,\mathrm{Sc}\bigl(\tilde{A}_{\Phi}\,\overline{\tilde V_{\Phi}}\bigr) .
+\mathrm{Lag}=-m\sqrt{-\langle \tilde V_{\Phi}\rangle_{\natural}}-q\,\mathrm{Sc}\bigl(\tilde{A}_{\Phi}\,\overline{\tilde V_{\Phi}}\bigr) .
 $$
-The conjugate momentum is the element $\tilde P_{\Phi,\mathrm{can}}$ defined by $\delta\mathrm{Lag}=\langle\tilde P_{\Phi,\mathrm{can}},\delta\tilde V_{\Phi}\rangle_{\natural}$. The free term contributes $m\tilde V_{\Phi}=\tilde P_{\Phi}$ by the polarisation computed in §*The worldline Euler–Lagrange equation*, and the coupling contributes the same functional differentiated once, which is $ϙ\tilde A_{\Phi}$ with the sign of the boxed convention above, so
+The conjugate momentum is the element $\tilde P_{\Phi,\mathrm{can}}$ defined by $\delta\mathrm{Lag}=\langle\tilde P_{\Phi,\mathrm{can}},\delta\tilde V_{\Phi}\rangle_{\natural}$. The free term contributes $m\tilde V_{\Phi}=\tilde P_{\Phi}$ by the polarisation computed in §*The worldline Euler–Lagrange equation*, and the coupling contributes the same functional differentiated once, which is $q\tilde A_{\Phi}$ with the sign of the boxed convention above, so
 $$
-\boxed{\;\tilde P_{\Phi,\mathrm{can}} = m\,\tilde V_{\Phi}+ϙ\tilde A_{\Phi} = \tilde P_{\Phi}+ϙ\tilde A_{\Phi}\;}.
+\boxed{\;\tilde P_{\Phi,\mathrm{can}} = m\,\tilde V_{\Phi}+q\tilde A_{\Phi} = \tilde P_{\Phi}+q\tilde A_{\Phi}\;}.
 $$
-**Canonical is kinetic plus the potential.** The statement is not convention-free, and its content is the two things already fixed: the minus in front of $\mathrm{Sc}(\tilde A_{\Phi}\overline{\tilde V_{\Phi}})$ and the plus in the covariant derivative. With the opposite sign of either, the split would read $\tilde P_{\Phi}-ϙ\tilde A_{\Phi}$ for the same charge, and the Lorentz force below would change sign with it. The two momenta coincide only where $\tilde A_{\Phi}$ vanishes, and the difference is physical because the kinetic one is representative-independent while the canonical one is not.
+**Canonical is kinetic plus the potential.** The statement is not convention-free, and its content is the two things already fixed: the minus in front of $\mathrm{Sc}(\tilde A_{\Phi}\overline{\tilde V_{\Phi}})$ and the plus in the covariant derivative. With the opposite sign of either, the split would read $\tilde P_{\Phi}-q\tilde A_{\Phi}$ for the same charge, and the Lorentz force below would change sign with it. The two momenta coincide only where $\tilde A_{\Phi}$ vanishes, and the difference is physical because the kinetic one is representative-independent while the canonical one is not.
 
 ### The canonical four-momentum and the mass shell
 
@@ -552,7 +554,7 @@ $$
 S = -m\int\sqrt{-\,\langle d\tilde R_\Phi\rangle_{\natural}} = -m\int\frac{dr'_t}{\gamma} ,
 \qquad \mathrm{Lag} = -m\sqrt{1-\vec v^{2}} ,
 $$
-whose four-velocity obeys $\langle\tilde{V}_{\Phi}\rangle_{\natural} = \langle\tilde{V}_{\Phi},\tilde{V}_{\Phi}\rangle_{\natural} = -1$ and whose canonical momentum obeys the mass shell $\langle\tilde{P}_{\Phi}\rangle_{\natural} = -m^2$; the reduction to the standard Lagrangian was checked at three velocities, the worldline stationarity by a discrete functional derivative, and the mass shell to machine precision. Coupling to an external potential gives the Lorentz force in component form, $m\,du_{\imath}/d\tau = ϙ\sum_{\jmath} F_{\imath\jmath}v_{\jmath}$; the index-free biquaternion product form of that force remains the open question flagged by the companion article on relativistic mechanics.
+whose four-velocity obeys $\langle\tilde{V}_{\Phi}\rangle_{\natural} = \langle\tilde{V}_{\Phi},\tilde{V}_{\Phi}\rangle_{\natural} = -1$ and whose canonical momentum obeys the mass shell $\langle\tilde{P}_{\Phi}\rangle_{\natural} = -m^2$; the reduction to the standard Lagrangian was checked at three velocities, the worldline stationarity by a discrete functional derivative, and the mass shell to machine precision. Coupling to an external potential gives the Lorentz force in component form, $m\,du_{\imath}/d\tau = q\sum_{\jmath} F_{\imath\jmath}v_{\jmath}$; the index-free biquaternion product form of that force remains the open question flagged by the companion article on relativistic mechanics.
 
 The field action is
 $$
@@ -577,11 +579,11 @@ The symmetries of the action are the central phase, giving the material-sector c
 | $\tilde{V}_{\Phi} = d\tilde R_\Phi/d\tau$, $\langle\tilde{V}_{\Phi}\rangle_{\natural} = -1$ | Four-velocity and its normalisation |
 | $\tilde{P}_{\Phi} = m\tilde{V}_{\Phi}$, $\langle\tilde{P}_{\Phi}\rangle_{\natural} = -m^2$ | Four-momentum and the mass shell |
 | $\tilde{A}_{\Phi} = i\,a'_t\,e_t + \vec A$ | External four-potential |
-| $m\,du_{\imath}/d\tau = ϙ\sum_{\jmath} F_{\imath\jmath}v_{\jmath}$ | Lorentz force; component form, standard |
+| $m\,du_{\imath}/d\tau = q\sum_{\jmath} F_{\imath\jmath}v_{\jmath}$ | Lorentz force; component form, standard |
 | $\mathcal{L} = +\mathrm{Sc}[((\tilde\nabla_\Phi)^{\natural}\tilde{Ξ}^{*})(\tilde\nabla_\Phi\tilde{Ξ})] + (2\pi\nu_m)^{2}\mathrm{Sc}[\tilde{Ξ}^{*}\tilde{Ξ}]$ | Scalar field Lagrangian; the overall sign is the one for which $T_{00}>0$ |
 | $\mathsf{K}_{\imath\rho\jmath\sigma} = \mathrm{Sc}(e_{\imath}^{\natural}e_\rho e_{\jmath} e_\sigma)$ | Kinetic tensor of a general element; $64$ of $256$ entries nonzero, $48$ with $\rho\neq\sigma$, not $\delta_{\imath\jmath}\delta_{\rho\sigma}$ |
-| $S_{\mathrm{int}} = -ϙ\int\mathrm{Sc}(\tilde A_\Phi\,\overline{d\tilde R_\Phi})$ | Coupling of a charge to an external potential; $=-ϙ\int(a'_t\,dr'_t-\vec A\cdot d\vec r)$ |
-| $\tilde P_{\Phi,\mathrm{can}} = \tilde P_{\Phi}+ϙ\tilde A_{\Phi}$ | Canonical four-momentum, in the convention of the coupling |
+| $S_{\mathrm{int}} = -q\int\mathrm{Sc}(\tilde A_\Phi\,\overline{d\tilde R_\Phi})$ | Coupling of a charge to an external potential; $=-q\int(a'_t\,dr'_t-\vec A\cdot d\vec r)$ |
+| $\tilde P_{\Phi,\mathrm{can}} = \tilde P_{\Phi}+q\tilde A_{\Phi}$ | Canonical four-momentum, in the convention of the coupling |
 | $m_0 = 2\pi\nu_m = m$ | The mass parameter, the mass in the units of the d'Alembertian |
 | $R_t = ir'_t$, $\partial/\partial R_t = -i\partial/\partial r'_t$ | Imaginary temporal coordinate and the sign it carries |
 | $(\Box_\Phi - (2\pi\nu_m)^{2})\tilde{Ξ} = 0$, $\frac{1}{2\pi\nu_m}$ | Klein–Gordon equation from the variation |

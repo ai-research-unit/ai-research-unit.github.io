@@ -1,5 +1,8 @@
 # __De-Gauging: Nineteen Parameters to Ten, and the Free Layer as a Particular Case__
 
+**Coupling convention.** The corpus unrationalized charges satisfy $e^2=\alpha_u$ and $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$. The rationalized amplitude couplings used in the mass, decay, vertex and gauge-self-interaction displays are $\hat e=2\sqrt2\pi e$, $\hat g=2\sqrt2\pi g$, $\hat g_{\mathrm Y}=2\sqrt2\pi g_{\mathrm Y}$, with $\hat e=\hat g\sin\theta_W=\hat g_{\mathrm Y}\cos\theta_W$. At $M_Z$: $e=0.03527$, $g=0.07335$, $g_{\mathrm Y}=0.04022$ and $\hat e=0.31339$, $\hat g=0.65174$, $\hat g_{\mathrm Y}=0.35742$.
+
+
 ----> <a href="../articles_physics_simplified/the-de-gauging-nineteen-parameters-to-ten-and-the-free-layer-as-a-particular-case_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
@@ -49,7 +52,7 @@ The naive form, and why it fails. The broken phase's internal couplings are $g_s
 What fails is the masses, and it fails because in this phase they are not independent. The corpus prints the four relations:
 
 $$
-M_W=\frac{gv}{2},\qquad M_Z=\frac{M_W}{\cos\theta_W},\qquad m_h=\sqrt{2\varpi_{\mathrm{cpl}}}\,v,\qquad m_f=\frac{y_f v}{\sqrt2}.
+M_W=\frac{\hat g\,v}{2},\qquad M_Z=\frac{M_W}{\cos\theta_W},\qquad m_h=\sqrt{2\varpi_{\mathrm{cpl}}}\,v,\qquad m_f=\frac{y_f v}{\sqrt2}.
 $$
 
 At fixed $v$ and fixed $\varpi_{\mathrm{cpl}}$, sending the couplings to zero sends the masses to zero. The result is a *massless* free theory: free Maxwell, free Yang–Mills, free massless Dirac, free massless Klein–Gordon. That is not the free layer. The free layer has a free **Proca** equation and a free **massive** Dirac equation, and its own articles are built on $\nu_m=m\neq0$ throughout.
@@ -84,8 +87,8 @@ Run the ray over all forty-nine rows, group by group. Each dying row is printed 
 | $13$–$24$ | twelve fermion kinetics | $1$ | survives |
 | $25$ | QCD | $g_s$ | dies, $\mathcal{O}(g_s)$ |
 | $26$ | QED | $e$ | dies, $\mathcal{O}(e)$ |
-| $27$, $28$ | charged currents | $g/\sqrt2$ | dies, $\mathcal{O}(g)$ |
-| $29$ | neutral current | $g/\cos\theta_W$ | dies, $\mathcal{O}(g)$ |
+| $27$, $28$ | charged currents | $\hat g/\sqrt2$ | dies, $\mathcal{O}(g)$ |
+| $29$ | neutral current | $\hat g/\cos\theta_W$ | dies, $\mathcal{O}(g)$ |
 | $30$–$38$ | nine fermion masses | $m_f$ | survives |
 | $39$–$47$ | nine $h\bar ff$ | $m_f/v$ | dies, $\mathcal{O}(1/v)$ |
 | $48$, $49$ | $W$ and $Z$ masses | $M_W^2$, $M_Z^2$ | survives |
@@ -200,7 +203,7 @@ Two of the nine are worth naming individually, because they are not simply zeroe
 
 The four mixing parameters are removed rather than set to zero, and the mechanism is the absence of the vertex they rotate. In the layer no charged current remains, so the flavour basis is defined only up to a rephasing of each of the twelve Dirac fields; the four parameters are the coordinates of a rotation that no surviving term sees. They are therefore a redundancy of the description and not a parameter of the theory. $\theta_W$ differs: it survives as a determined ratio. $\theta_{\mathrm{QCD}}$ differs again: it survives as a coefficient on nothing. The three cases are distinct and the count is of parameters the theory *has*, not of parameters a measurement can reach.
 
-Twelve mass numbers from ten parameters. The layer carries $M_W$ and $M_Z$ as independent Proca masses, and in the general display they are images of $g$, $g_{\mathrm Y}$ and $v$. So the layer prints twelve masses and counts ten independent ones, and the two extra are the ones the relations $M_W=gv/2$ and $M_Z=M_W/\cos\theta_W$ used to tie. The relations do not disappear; they lose their content, becoming the statement that the two vector masses are what they are.
+Twelve mass numbers from ten parameters. The layer carries $M_W$ and $M_Z$ as independent Proca masses, and in the general display they are images of $g$, $g_{\mathrm Y}$ and $v$. So the layer prints twelve masses and counts ten independent ones, and the two extra are the ones the relations $M_W=\hat g\,v/2$ and $M_Z=M_W/\cos\theta_W$ used to tie. The relations do not disappear; they lose their content, becoming the statement that the two vector masses are what they are.
 
 This is the reason the move is not a corner, stated as arithmetic. A corner keeps nineteen and an expansion's error is a power. This move keeps ten, and its "error" is the coefficient one has declared zero. Both are legitimate, and neither is the other.
 
@@ -225,7 +228,7 @@ Case 2 is the canonical one, and the reason is structural. It is the only corner
 
 Cases 3 and 4 land on the layer's non-relativistic faces, and that is a statement about the layer, not a failure of the composition. The free layer is relativistic; its $v\to0$ is free Newtonian mechanics and free Schrödinger, and those are particular cases *of the layer* rather than substitutes for it. The corpus keeps them in their own corners — *the Standard Model's composite corner* and *the non-relativistic limit* — and files the relativistic free equations here, which is the same partition seen from the menu.
 
-Case 6 is the composition that is well defined and empty. The Fermi theory's entire content is $G_F$, and $G_F/\sqrt2=g^2/8M_W^2$ goes to zero under the ray at fixed $M_W$. So the composition is the free $d\le4$ theory, which is Force-Free, and it is empty of the corner's characteristic result: the muon lifetime is not merely inaccurately predicted, it is not predicted. A composition can be correct and useless, and saying so is cheaper than hiding it.
+Case 6 is the composition that is well defined and empty. The Fermi theory's entire content is $G_F$, and $G_F/\sqrt2=\hat g^2/(8M_W^2)$ goes to zero under the ray at fixed $M_W$. So the composition is the free $d\le4$ theory, which is Force-Free, and it is empty of the corner's characteristic result: the muon lifetime is not merely inaccurately predicted, it is not predicted. A composition can be correct and useless, and saying so is cheaper than hiding it.
 
 Case 7 is the composition that keeps something. A free relativistic gas has $p=\varepsilon/3$ from its stress tensor alone, so the free-streaming fluid is not pressureless and the layer's own fluid articles are its description. This is the one composition in which the corner's characteristic structure survives the ray.
 

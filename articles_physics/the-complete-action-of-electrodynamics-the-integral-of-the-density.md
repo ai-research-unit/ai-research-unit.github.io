@@ -146,7 +146,7 @@ result is wrong; the distinction between $\mathcal L$ and the Hamiltonian densit
 article's next slot makes.
 
 **A static Coulomb field.** For $\vec E=e\vec u_r/r^{2}$ and $\vec B=0$, the density is
-$-\tfrac12|\vec E|^{2}$, and over a time $T$ and a ball of radius $r_0$,
+$-\frac{1}{8\pi}|\vec E|^{2}$, and over a time $T$ and a ball of radius $r_0$,
 
 $$
 S=-\frac{T}{8\pi}\int_{r<r_0}\mathrm d^{3}r\,|\vec E|^{2}

@@ -10,7 +10,7 @@
 ### 1. The connection equation is the parent's
 
 $$
-\sum_{\jmath}\varepsilon_{\jmath}\,D_{\jmath}F_{a,\imath\jmath}=g_{4}\bigl(J^{\xi}_{a,\imath}+J^{\Xi}_{a,\imath}\bigr).
+\sum_{\jmath}\varepsilon_{\jmath}\,D_{\jmath}F_{a,\imath\jmath}=g_{4}\bigl(J_{\xi,a,\imath}+J_{\Xi,a,\imath}\bigr).
 $$
 
 Both currents exist because the case keeps $g_{4}$ and therefore keeps the covariant derivatives. No Yukawa coefficient enters either current. The fifteen first-class constraints and the count $4\times15-30=30$ are unchanged.

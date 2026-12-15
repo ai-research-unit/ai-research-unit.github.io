@@ -1,5 +1,8 @@
 # __The Two Integrals: The Action and the Transform, Confronted Rung by Rung__
 
+**Charge convention.** Charges are dimensionless Original Planck charges with $\epsilon_0=1$ and $e^{2}=\alpha_u=1/861.023$; the signed charge is $q=Qe$ with electron $Q=-1$, the Coulomb potential is $e/r$, and the force is $e_1e_2/r^{2}$. The symbol $q$ in covariant derivatives, currents and charge labels is this signed charge or the corresponding eigenvalue; chiral labels $q_L,q_R$ name the two values rather than separate elementary charges.
+
+
 ## Introduction
 
 **Sixteen articles rest on an integral, and nobody has put the integrals side by side.** The eight Lagrangian articles of the fluid block rest on the action integral. The eight Fourier articles rest on the transform integral. Both integrate over the same variable, both are linear in the same unknown, and each article is written as though the other integral did not exist. This article puts them side by side, one rung at a time, and records what falls out.
@@ -101,7 +104,7 @@ and the measured values are $50.251256$, $5000.250013$, $500000.249980$: the fir
 
 **And the residue expansion needs one frequency variable.** In two or more variables the complexified singular set is a hypersurface of real codimension two, no small sphere links a point, there is no isolated pole and no sum of residues; what replaces it is a residue current over a real cycle. **The codimension is the same two in both spaces** — the label's singular set and the value's null cone are each one complex equation — and that is the next section's subject.
 
-**A coupling that enters linearly does not reshape the pole set, it translates it.** Minimal coupling replaces $\partial_{\imath}$ by $\partial_{\imath}+2\pi iϙA_{\imath}$, which on a character is one substitution, $\tilde\Upsilon_\Phi\mapsto\tilde\Upsilon_\Phi+ϙ\tilde A_\Phi$. The symbol is the same function of a shifted argument, so its zeros move rigidly with the shift and the derivative at each zero is untouched. **Three articles state the same fact and this is why they agree**: the [charged Klein–Gordon Fourier article](../articles_physics/spin-fluid-physics-in-biquaternionic-form.html) writes "a constant potential translates the support of the transform and leaves its radius alone", the [charged spin Fourier article](../articles_physics/the-non-uniqueness-of-the-spin-half-fluid.html) writes "the whole of the coupling's action on a mode is a translation of its label", and the residue argument above says both. **The radius is untouched because a translation does not change a derivative**, and the radius is the residue.
+**A coupling that enters linearly does not reshape the pole set, it translates it.** Minimal coupling replaces $\partial_{\imath}$ by $\partial_{\imath}+2\pi iqA_{\imath}$, which on a character is one substitution, $\tilde\Upsilon_\Phi\mapsto\tilde\Upsilon_\Phi+q\tilde A_\Phi$. The symbol is the same function of a shifted argument, so its zeros move rigidly with the shift and the derivative at each zero is untouched. **Three articles state the same fact and this is why they agree**: the [charged Klein–Gordon Fourier article](../articles_physics/spin-fluid-physics-in-biquaternionic-form.html) writes "a constant potential translates the support of the transform and leaves its radius alone", the [charged spin Fourier article](../articles_physics/the-non-uniqueness-of-the-spin-half-fluid.html) writes "the whole of the coupling's action on a mode is a translation of its label", and the residue argument above says both. **The radius is untouched because a translation does not change a derivative**, and the radius is the residue.
 
 **Where the identification fails, and why.** At the spinor rungs the multiplier is a matrix, so invertibility is a determinant and the pole set is the zero set of $\det\mathcal N$. A determinant's zeros are a set, and a set is not a sheet: nothing there plays the part of a single dispersion relation, and the residue is a matrix rather than a number. **A symbol exists wherever the operator is a multiplier; a scalar symbol, and with it one dispersion relation and one residue per label, exists only where the multiplier is one number per label.** The Fourier article at those rungs reports the translation of the label and the invariant that survives it, the loop, and reports no pole set at all. The block's four charged articles are four answers to whether the multiplier is one number.
 
@@ -129,7 +132,7 @@ $$
 \tilde\Xi_H=a\,e_t+\frac{i}{2a}\vec W,\qquad
 a=\sqrt{\frac{\langle\tilde\Xi\rangle_{*}}{2}},
 \qquad
-\tilde\Xi_H^{+}=\frac{\tilde\Xi_H}{4a^{2}},
+\tilde\Xi_{+,H}=\frac{\tilde\Xi_H}{4a^{2}},
 $$
 
 a Hermitian factor of rank one and a partial isometry. **So "the equations are not defined on the cone" is a statement about the parametrisation.** The field has a value at every event; the chart has coordinates only off the cone; and the four extractions — density $r^{2}$, phase $\tfrac12\arg N$, velocity from the boost, spin from the rotor — fail together, because they are four reads of one normalised unit.
@@ -171,8 +174,8 @@ $$
 
 | space | the algebraic inverse | what replaces it there |
 | --- | --- | --- |
-| the label | $\Sigma^{-1}=\overline{\Sigma}/N(\Sigma)$ | $\sigma^{+}=\sigma^{*}/(2\lVert\sigma\rVert^{2})$, rank four |
-| the value | $\tilde\Xi^{-1}=\tilde\Xi^{\natural}/N(\tilde\Xi)$ | $\tilde\Xi_H^{+}=\tilde\Xi_H/(4a^{2})$, rank one |
+| the label | $\Sigma^{-1}=\overline{\Sigma}/N(\Sigma)$ | $\sigma_{+}=\sigma^{*}/(2\lVert\sigma\rVert^{2})$, rank four |
+| the value | $\tilde\Xi^{-1}=\tilde\Xi^{\natural}/N(\tilde\Xi)$ | $\tilde\Xi_{+,H}=\tilde\Xi_H/(4a^{2})$, rank one |
 
 **The two replacement formulas coincide**, because $2\lVert\sigma\rVert^{2}=4a^{2}$ when $\sigma$ is null: the label's Moore–Penrose inverse and the value's Hermitian-factor inverse are one computation, and the block's two-factor decomposition is that computation read as fluid data. [Fourier Inversion on the Degenerate Set](../articles_maths/biquaternion-fourier-inversion-on-the-degenerate-set.html) proves the three ranks — $\operatorname{rank}L_\sigma=8$ for a unit, $4$ for a non-zero null element, $0$ at the origin — and warns that the inverse off the set is not the algebraic inverse; the polar article's $\tilde\Xi_H$ of rank one is the same warning in the other space.
 

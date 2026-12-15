@@ -1,5 +1,8 @@
 # __The Broken-Phase Content: Twelve Gauge Fields, One Scalar, Twelve Species in Twenty-Four Fields__
 
+**Coupling convention.** The corpus unrationalized charges satisfy $e^2=\alpha_u$ and $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$. The rationalized amplitude couplings used in the mass, decay, vertex and gauge-self-interaction displays are $\hat e=2\sqrt2\pi e$, $\hat g=2\sqrt2\pi g$, $\hat g_{\mathrm Y}=2\sqrt2\pi g_{\mathrm Y}$, with $\hat e=\hat g\sin\theta_W=\hat g_{\mathrm Y}\cos\theta_W$. At $M_Z$: $e=0.03527$, $g=0.07335$, $g_{\mathrm Y}=0.04022$ and $\hat e=0.31339$, $\hat g=0.65174$, $\hat g_{\mathrm Y}=0.35742$.
+
+
 ----> <a href="../articles_physics_simplified/the-broken-phase-content-twelve-gauge-fields-one-scalar-twelve-species-in-twenty-four-fields_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
@@ -32,7 +35,7 @@ Why twelve and not eleven. The eight gluons are the adjoint of $\mathrm{SU}(3)_c
 
 Four fields and eleven names is the same count. Before the rotation there are four fields $W_1,W_2,W_3,B$; after it there are four fields $W_{+},W_{-},Z,A$. The rotation is orthogonal on the neutral pair and unitary on the charged pair, so it is invertible, and the number is four on both sides. [The Weinberg Angle and the Three Neutral States](the-weinberg-angle-and-the-three-neutral-states.html) states the rotation; this article states only that the count survives it.
 
-Why three of them are massive and one is not. The scalar vacuum is neutral, so it can give a mass to the charged pair and to one neutral combination, and it cannot give one to the orthogonal neutral combination. That combination is the photon, and its masslessness is the statement that the vacuum is invariant under the $\mathrm{U}(1)$ the photon gauges. The two masses obey $M_W=gv/2$ and $M_Z=M_W/\cos\theta_W$, which is the $\rho=1$ relation of [Custodial Symmetry and the Rho Parameter](custodial-symmetry-and-the-rho-parameter.html).
+Why three of them are massive and one is not. The scalar vacuum is neutral, so it can give a mass to the charged pair and to one neutral combination, and it cannot give one to the orthogonal neutral combination. That combination is the photon, and its masslessness is the statement that the vacuum is invariant under the $\mathrm{U}(1)$ the photon gauges. The two masses obey $M_W=\hat g\,v/2$ and $M_Z=M_W/\cos\theta_W$, which is the $\rho=1$ relation of [Custodial Symmetry and the Rho Parameter](custodial-symmetry-and-the-rho-parameter.html).
 
 ## The Scalar
 
@@ -101,7 +104,7 @@ Why the absences matter for the count. Each would add rows. A second doublet add
 6. The scalar count. $4-3=1$, the doublet's four real components less the three eaten.
 7. The degree-of-freedom count. $12\times2+4=28$ before, and $8\times2+1\times2+3\times3+1=28$ after.
 8. The charge check. $Q=T_3+Y$ on each row, and the hydrogen combination $2\times\tfrac23-\tfrac13-1=0$.
-9. The mass relations. $M_W=gv/2$ and $M_Z=M_W/\cos\theta_W$ hold with the two masses of the gauge table.
+9. The mass relations. $M_W=\hat g\,v/2$ and $M_Z=M_W/\cos\theta_W$ hold with the two masses of the gauge table.
 10. The sensitivity check. Adding one $\nu_R$ raises the Weyl count from $45$ to $48$ and the piece count above $47$ by nine.
 
 ## Summary

@@ -1,5 +1,8 @@
 # __The Complex Potential of a Self-Dual Maxwell Field__
 
+**External charge convention.** This page records the algebrodynamical programme in the source's own Gaussian normalization, where its charge parameter is $q_{\mathrm{alg}}$ and the elementary charge is $1/4$. That parameter is not the corpus elementary charge $e$ with $e^{2}=\alpha_u=1/861.023$; the conversion is $e=4\sqrt{\alpha_u}\,q_{\mathrm{alg}}$, equivalently $q_{\mathrm{alg}}=e/(4\sqrt{\alpha_u})$. Do not identify $q_{\mathrm{alg}}$ with $e$ or with the signed charge $q=Qe$.
+
+
 ----> <a href="../articles_physics_simplified/the-complex-potential-of-a-self-dual-maxwell-field_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
@@ -17,7 +20,7 @@ Three conventions are load-bearing, and the second is the one the source's displ
 - The sign of $i$ in the source's printed equations is the opposite one, for a reason it flags in passing: the spatial potential in its field-strength definition carries the source's raised index, the negative of the corpus's low $C_{a}$. Flipping the sign of the spatial potential flips $\vec H$ and leaves the gradient term of $\vec E$ alone, so the two readings are one equation.
 - In the corpus's naming, with $\vec H$ read as $\vec B$, the condition $\vec E+i\vec H=0$ is the **anti-self-dual** sign, since the corpus calls $\vec E-i\vec B=0$ self-dual. The source's adjectives are not uniform — its section title says complex self-dual, its text at (11) says antiself-duality — so formulas rather than adjectives are what is carried over.
 
-Two further readings are fixed once. **The invertibles are the source's**, Gaussian ones in which both $\vec B$ and $\vec H$ carry the dimension of $\vec E$, so that $\vec B$ and $\vec H$ coincide and both carry the dimension of $\vec E$; the corpus's $\vec B=\mu\vec H$ is restored wherever a comparison with $\vec N=\vec E+i\vec B$ is made, and the charge $ϙ$ is a pure number in these units, rescaled to coulomb by the coupling. **The field glyphs are the corpus's, and they carry no extra mark.** In this article $\vec E$ and $\vec H$ are complex, as a complex potential requires; the corpus's real field appears only in cited formulas, and each citation says so. The combination $\vec E+i\vec H$ is the corpus's $\vec N$, so the duality-purity condition reads $\vec N=0$ and the pair needs no second glyph. No field glyph carries a tilde: a field is pure, and an arrowed glyph is written without one (*Algebra and Element Conventions*, §*The Centre and the Vector Subspace*).
+Two further readings are fixed once. **The invertibles are the source's**, Gaussian ones in which both $\vec B$ and $\vec H$ carry the dimension of $\vec E$, so that $\vec B$ and $\vec H$ coincide and both carry the dimension of $\vec E$; the corpus's $\vec B=\mu\vec H$ is restored wherever a comparison with $\vec N=\vec E+i\vec B$ is made, and the charge $q_{\mathrm{alg}}$ is a pure number in these units, rescaled to coulomb by the coupling. **The field glyphs are the corpus's, and they carry no extra mark.** In this article $\vec E$ and $\vec H$ are complex, as a complex potential requires; the corpus's real field appears only in cited formulas, and each citation says so. The combination $\vec E+i\vec H$ is the corpus's $\vec N$, so the duality-purity condition reads $\vec N=0$ and the pair needs no second glyph. No field glyph carries a tilde: a field is pure, and an arrowed glyph is written without one (*Algebra and Element Conventions*, §*The Centre and the Vector Subspace*).
 
 The coordinate $z$ below is the Cartesian $z$, in the source's notation $z=(u-v)/2$, and the null coordinates are $u,v,w,\bar w$ — the algebrodynamics article writes the same four as $\upsilon,v,w,p$, so its $\upsilon$ is this $u$ and its $p$ is this $\bar w$.
 
@@ -164,10 +167,10 @@ $$
 
 the Coulomb field of a charge $\tfrac14$, with $\vec H$ purely imaginary and $\vec E$ purely real, so that the real part is the ordinary Coulomb field of a point charge and the imaginary part is the dual field of a magnetic monopole of the same modulus. This was recomputed here from the potential by finite differences: the self-duality condition and the Lorenz condition both hold to order $10^{-11}$, and the field components agree with $\vec r/(4r^3)$ to the same accuracy.
 
-**A printed factor.** The source writes the same solution with its charge parameter and gives $G=4ϙ\bar w/(z+r)$ together with $C_{\bar w}=-2ϙ\bar w/(z+r)$. Differentiating the printed $G$ gives
+**A printed factor.** The source writes the same solution with its charge parameter and gives $G=4q_{\mathrm{alg}}\bar w/(z+r)$ together with $C_{\bar w}=-2q_{\mathrm{alg}}\bar w/(z+r)$. Differentiating the printed $G$ gives
 
 $$
-\frac{\partial G}{\partial u}=-\frac{2ϙ\bar w}{r(r_z+r)} ,
+\frac{\partial G}{\partial u}=-\frac{2q_{\mathrm{alg}}\bar w}{r(r_z+r)} ,
 $$
 
 so the printed $C_{\bar w}$ is missing the factor $1/r$. The distinction is not cosmetic: with the corrected component the reduced system holds to order $10^{-11}$ at the test point, and with the printed one its two equations fail there by $2.4\times10^{-2}$ and $2.7\times10^{-1}$, where the field strength is $0.60$. The field strength, the charge and the rigidity below are unaffected, since they are computed from $C_v$ and from the correct derivative; only that one displayed component is wrong.
@@ -204,9 +207,9 @@ and each part is a real Maxwell field obeying the ordinary conservation laws. At
 
 ## Why the Elementary Charge Is the Quantum
 
-The Coulomb scalar is the first member of a one-parameter family, $G_{\mathrm{ϙ}}=\mathrm{ϙ}\,\bar w/(z+r)$, and the charge is $\mathrm{ϙ}/4$. What fixes $\mathrm{ϙ}$ is not the wave equation. Two exact statements show it.
+The Coulomb scalar is the first member of a one-parameter family, $G_{\mathrm{q_{\mathrm{alg}}}}=\mathrm{q_{\mathrm{alg}}}\,\bar w/(z+r)$, and the charge is $\mathrm{q_{\mathrm{alg}}}/4$. What fixes $\mathrm{q_{\mathrm{alg}}}$ is not the wave equation. Two exact statements show it.
 
-**The wave equation and the eikonal are scale invariant.** $\Box_\Phi G=0$ is linear and the eikonal is quadratic in the derivatives, so $G_{\mathrm{ϙ}}$ satisfies both for every $\mathrm{ϙ}$; the Coulomb-like field therefore exists for every charge. This is why the family is a family.
+**The wave equation and the eikonal are scale invariant.** $\Box_\Phi G=0$ is linear and the eikonal is quadratic in the derivatives, so $G_{\mathrm{q_{\mathrm{alg}}}}$ satisfies both for every $\mathrm{q_{\mathrm{alg}}}$; the Coulomb-like field therefore exists for every charge. This is why the family is a family.
 
 **The first-order conditions are not.** The programme's generating function is not an arbitrary harmonic scalar: it is subject to the two constraints
 
@@ -216,23 +219,23 @@ $$
 \frac{\partial G}{\partial v}=G\,\frac{\partial G}{\partial \bar w} ,
 $$
 
-which are what makes it come from the programme's generating function, i.e. from the Kerr equation. They are linear in $G$ on the left and quadratic on the right, so a rescaling $G\mapsto\mathrm{ϙ} G$ multiplies the two sides by $\mathrm{ϙ}$ and $\mathrm{ϙ}^2$. For the family above the derivatives are
+which are what makes it come from the programme's generating function, i.e. from the Kerr equation. They are linear in $G$ on the left and quadratic on the right, so a rescaling $G\mapsto\mathrm{q_{\mathrm{alg}}} G$ multiplies the two sides by $\mathrm{q_{\mathrm{alg}}}$ and $\mathrm{q_{\mathrm{alg}}}^2$. For the family above the derivatives are
 
 $$
-\frac{\partial G_{\mathrm{ϙ}}}{\partial w}=-\frac{\mathrm{ϙ}\bar w^2}{2r(r_z+r)^2},
+\frac{\partial G_{\mathrm{q_{\mathrm{alg}}}}}{\partial w}=-\frac{\mathrm{q_{\mathrm{alg}}}\bar w^2}{2r(r_z+r)^2},
 \qquad
-G_{\mathrm{ϙ}}\,\frac{\partial G_{\mathrm{ϙ}}}{\partial u}=-\frac{\mathrm{ϙ}^2\bar w^2}{2r(r_z+r)^2},
+G_{\mathrm{q_{\mathrm{alg}}}}\,\frac{\partial G_{\mathrm{q_{\mathrm{alg}}}}}{\partial u}=-\frac{\mathrm{q_{\mathrm{alg}}}^2\bar w^2}{2r(r_z+r)^2},
 $$
 
-so the first constraint is $\mathrm{ϙ}=\mathrm{ϙ}^2$, and the second gives the same, with $\partial G_{\mathrm{ϙ}}/\partial v=\mathrm{ϙ}\bar w/(2r(r_z+r))$ and $G_{\mathrm{ϙ}}\partial G_{\mathrm{ϙ}}/\partial \bar w=\mathrm{ϙ}^2\bar w/(2r(r_z+r))$. The only nonzero solution is $\mathrm{ϙ}=1$:
+so the first constraint is $\mathrm{q_{\mathrm{alg}}}=\mathrm{q_{\mathrm{alg}}}^2$, and the second gives the same, with $\partial G_{\mathrm{q_{\mathrm{alg}}}}/\partial v=\mathrm{q_{\mathrm{alg}}}\bar w/(2r(r_z+r))$ and $G_{\mathrm{q_{\mathrm{alg}}}}\partial G_{\mathrm{q_{\mathrm{alg}}}}/\partial \bar w=\mathrm{q_{\mathrm{alg}}}^2\bar w/(2r(r_z+r))$. The only nonzero solution is $\mathrm{q_{\mathrm{alg}}}=1$:
 
 $$
-\mathrm{ϙ}=1,
+\mathrm{q_{\mathrm{alg}}}=1,
 \qquad
-|ϙ|=\frac14 .
+|q_{\mathrm{alg}}|=\frac14 .
 $$
 
-**So the elementary charge is the unique normalisation at which the two sides of a first-order condition have the same degree.** The eikonal and the wave equation, both scale invariant, allow a continuum; the condition that is linear on one side and quadratic on the other allows one point of it. That is the exact form of the statement, recorded in the algebrodynamics article, that the primary system is not invariant under the scaling that Maxwell's equations admit — and it is why the fundamental solution carries the quantum and not a multiple of it. At $\mathrm{ϙ}=1$ the scalar is $\bar w/(z+r)$, the stereographic chart from the south pole. Its companion $\bar w/(z-r)$ satisfies the same two constraints, with the same constant $1/2$ in the algebra above and a singularity on the opposite half of the axis, so the constraints admit both signs. The companion is **not** the second stereographic chart: the programme's $f_{-}=w/(r-z)$ satisfies the eikonal — which is quadratic and so blind to conjugation — but fails the constraints by residuals $4.0$ and $9.3$ at a point where $\lvert f_{-}\rvert=2.3$, checked here. The constraints, unlike the eikonal, distinguish $G$ from $\bar G$, and that is the sharpest illustration of what the nonlinear condition does that the linear ones do not.
+**So the elementary charge is the unique normalisation at which the two sides of a first-order condition have the same degree.** The eikonal and the wave equation, both scale invariant, allow a continuum; the condition that is linear on one side and quadratic on the other allows one point of it. That is the exact form of the statement, recorded in the algebrodynamics article, that the primary system is not invariant under the scaling that Maxwell's equations admit — and it is why the fundamental solution carries the quantum and not a multiple of it. At $\mathrm{q_{\mathrm{alg}}}=1$ the scalar is $\bar w/(z+r)$, the stereographic chart from the south pole. Its companion $\bar w/(z-r)$ satisfies the same two constraints, with the same constant $1/2$ in the algebra above and a singularity on the opposite half of the axis, so the constraints admit both signs. The companion is **not** the second stereographic chart: the programme's $f_{-}=w/(r-z)$ satisfies the eikonal — which is quadratic and so blind to conjugation — but fails the constraints by residuals $4.0$ and $9.3$ at a point where $\lvert f_{-}\rvert=2.3$, checked here. The constraints, unlike the eikonal, distinguish $G$ from $\bar G$, and that is the sharpest illustration of what the nonlinear condition does that the linear ones do not.
 
 ## What the Reduced System Does Not Give
 
@@ -256,12 +259,12 @@ This is the linear face of induced nonlinearity. The linear equations of the pot
 4. **The box factor.** $\Box_\Phi=4(\partial^2/\partial u\,\partial v-\partial^2/\partial w\,\partial\bar w)$; on $G=\exp i(2\pi\vec\nu_\Phi\cdot\vec r-\omega h_t)$ the two sides of the second reduced equation are $\tfrac14(\nu_z^2-\omega^2)G$ and $-\tfrac14(\nu_x^2+\nu_y^2)G$, equal exactly when $\omega^2=2\pi\vec\nu_\Phi\cdot2\pi\vec\nu_\Phi$.
 5. **The mixed-partial identity.** On the same plane wave both sides of $\partial C_{\bar w}/\partial\bar w=\partial C_v/\partial u$ equal $\tfrac{i}{4}(\nu_z-\omega)(\nu_y+i\nu_x)G$, so the first equation of the pair is an identity and not a condition.
 6. **The Coulomb field.** $G=\bar w/(z+r)$ gives $C_{\bar w}=-\bar w/[2r(r_z+r)]$, $C_v=1/(2r)$, and $E_3=z/(4r^3)$, $E_+=\bar w/(4r^3)$, $E_-=w/(4r^3)$, that is $\vec E=-i\vec H=\vec r/(4r^3)$, the Coulomb field of charge $\tfrac14$.
-7. **The printed component.** Differentiating the printed $G=4\mathrm{ϙ}\bar w/(z+r)$ gives $\partial G/\partial u=-2\mathrm{ϙ}\bar w/[r(r_z+r)]$, so the printed $C_{\bar w}=-2\mathrm{ϙ}\bar w/(z+r)$ is missing the factor $1/r$; the reduced system then fails by $2.4\times10^{-2}$ and $2.7\times10^{-1}$ where the field is $0.60$.
+7. **The printed component.** Differentiating the printed $G=4\mathrm{q_{\mathrm{alg}}}\bar w/(z+r)$ gives $\partial G/\partial u=-2\mathrm{q_{\mathrm{alg}}}\bar w/[r(r_z+r)]$, so the printed $C_{\bar w}=-2\mathrm{q_{\mathrm{alg}}}\bar w/(z+r)$ is missing the factor $1/r$; the reduced system then fails by $2.4\times10^{-2}$ and $2.7\times10^{-1}$ where the field is $0.60$.
 8. **The bilinear's vanishing.** With $\vec H=i\vec E$, $E_jE_j+H_jH_j=E_jE_j-E_jE_j=0$ and $\vec E\times\vec H=i\vec E\times\vec E=0$; the nine entries $E_jE_{\imath}+H_jH_{\imath}$ vanish, the scalar part being $5.5\times10^{-17}$ at the Coulomb solution and exactly zero at a generic self-dual field.
 9. **The real-field test.** At $\vec E=(0.3,-0.2,0.5)$ and $\vec B=(0.1,0.4,-0.2)$ the bilinear scalar is $-0.17+0.30i$ while $2W=0.59$, so the bilinear is not the energy even for a real field.
 10. **The null test.** On a real null field, $\vec B\perp\vec E$ with $|\vec B|=|\vec E|=0.616$, the bilinear vanishes to $8\times10^{-17}$ while $2W=0.76$.
 11. **The energy split.** At the Coulomb solution the sesquilinear density is $0.182+0.182=0.364$, the real part the electric Coulomb field and the imaginary part the dual monopole field of the same modulus.
-12. **The charge quantisation.** $G_{\mathrm{ϙ}}=\mathrm{ϙ}\bar w/(z+r)$ gives $\partial G_{\mathrm{ϙ}}/\partial w=-\mathrm{ϙ}\bar w^2/[2r(r_z+r)^2]$ and $G_{\mathrm{ϙ}}\partial G_{\mathrm{ϙ}}/\partial u=-\mathrm{ϙ}^2\bar w^2/[2r(r_z+r)^2]$, so the first constraint is $\mathrm{ϙ}=\mathrm{ϙ}^2$ and the only nonzero solution is $\mathrm{ϙ}=1$, with charge $\tfrac14$.
+12. **The charge quantisation.** $G_{\mathrm{q_{\mathrm{alg}}}}=\mathrm{q_{\mathrm{alg}}}\bar w/(z+r)$ gives $\partial G_{\mathrm{q_{\mathrm{alg}}}}/\partial w=-\mathrm{q_{\mathrm{alg}}}\bar w^2/[2r(r_z+r)^2]$ and $G_{\mathrm{q_{\mathrm{alg}}}}\partial G_{\mathrm{q_{\mathrm{alg}}}}/\partial u=-\mathrm{q_{\mathrm{alg}}}^2\bar w^2/[2r(r_z+r)^2]$, so the first constraint is $\mathrm{q_{\mathrm{alg}}}=\mathrm{q_{\mathrm{alg}}}^2$ and the only nonzero solution is $\mathrm{q_{\mathrm{alg}}}=1$, with charge $\tfrac14$.
 13. **The companion chart.** $\bar w/(z-r)$ satisfies both first-order constraints with the same constant; $f_-=w/(r-z)$ satisfies the eikonal but fails them by residuals $4.0$ and $9.3$ at a point where $|f_-|=2.3$, so the constraints distinguish $G$ from $\bar G$.
 14. **The reduced system's weakness.** On five wave vectors $|\vec E+i\vec H|$ is $1.1$ to $1.3$ times $|\vec E|$ and $|\vec E-i\vec H|$ is $0.86$ to $0.96$ times it, neither combination vanishing, while $|\vec E|/|\vec H|$ is $2.0$ to $3.6$ where nullness would give $1$.
 
@@ -269,7 +272,7 @@ This is the linear face of induced nonlinearity. The linear equations of the pot
 
 The complex potential of a self-dual Maxwell field is a $2\times2$ complex matrix whose entries are the four null-coordinate components $C_u=\Pi+C_z$, $C_w=C_x-iC_y$, $C_{\bar w}=C_x+iC_y$, $C_v=\Pi-C_z$. Duality purity, $\vec E+i\vec H=0$ with $\vec E=-\partial\vec C/\partial h_t-\vec\nabla_\Phi\Pi$ and $\vec H=\vec\nabla_\Phi\times\vec C$, together with the complex Lorenz condition, is four complex first-order conditions on four complex unknowns; no real field can satisfy it, since the condition forces a real field to vanish. In the representative $C_u=C_w=0$ the system reduces to $\partial C_{\bar w}/\partial \bar w=\partial C_v/\partial u$, $\partial C_{\bar w}/\partial v=\partial C_v/\partial w$, and with $C_{\bar w}=\partial G/\partial u$, $C_v=\partial G/\partial \bar w$ the first equation is the equality of mixed partials and the second is $\Box_\Phi G=0$: the reduced system is solved by one complex harmonic scalar, and the field strengths are its second derivatives.
 
-The Coulomb member of the family is $G=\bar w/(z+r)$, giving $\vec E=-i\vec H=\vec r/(4r^3)$, the Coulomb field of a charge $\tfrac14$ with a magnetic partner of the same modulus. The family $G_{\mathrm{ϙ}}=\mathrm{ϙ}\bar w/(z+r)$ satisfies the wave equation and the eikonal for every $\mathrm{ϙ}$ and the programme's two first-order constraints only at $\mathrm{ϙ}=1$, because those constraints are linear on one side and quadratic on the other; that mismatch is the mechanism of charge quantisation, and it fixes $|ϙ|=\tfrac14$. The constraints admit $\bar w/(z+r)$ and $\bar w/(z-r)$ but not the programme's second eikonal solution $f_{-}=w/(r-z)$, which the quadratic eikonal cannot distinguish from its conjugate. The reduced system is strictly weaker than duality purity — a plane-wave scalar satisfies it and produces a field that is not duality pure — so the linear construction does not by itself characterise the physical class; the nonlinear condition does. One printed component of the source, $C_{\bar w}=-2ϙ\bar w/(z+r)$, is missing a factor $1/r$.
+The Coulomb member of the family is $G=\bar w/(z+r)$, giving $\vec E=-i\vec H=\vec r/(4r^3)$, the Coulomb field of a charge $\tfrac14$ with a magnetic partner of the same modulus. The family $G_{\mathrm{q_{\mathrm{alg}}}}=\mathrm{q_{\mathrm{alg}}}\bar w/(z+r)$ satisfies the wave equation and the eikonal for every $\mathrm{q_{\mathrm{alg}}}$ and the programme's two first-order constraints only at $\mathrm{q_{\mathrm{alg}}}=1$, because those constraints are linear on one side and quadratic on the other; that mismatch is the mechanism of charge quantisation, and it fixes $|q_{\mathrm{alg}}|=\tfrac14$. The constraints admit $\bar w/(z+r)$ and $\bar w/(z-r)$ but not the programme's second eikonal solution $f_{-}=w/(r-z)$, which the quadratic eikonal cannot distinguish from its conjugate. The reduced system is strictly weaker than duality purity — a plane-wave scalar satisfies it and produces a field that is not duality pure — so the linear construction does not by itself characterise the physical class; the nonlinear condition does. One printed component of the source, $C_{\bar w}=-2q_{\mathrm{alg}}\bar w/(z+r)$, is missing a factor $1/r$.
 
 **Energy.** The bilinear density of a duality-pure complex field vanishes identically — invariant, Poynting vector and bilinear stress: $E_{j}E_{j}+H_{j}H_{j}=0$, $\vec E\times\vec H=0$, $E_{j}E_{\imath}+H_{j}H_{\imath}=0$, checked to $5.5\times10^{-17}$. The bilinear is the invariant form and is not the energy even for real fields, where its scalar part is $-(I_1+2iI_2)$ while $2W=\epsilon E^2+\mu H^2$. In the corpus's element the same fact is $\tilde F=i(\vec E+i\vec B)=0$, so duality purity is the vanishing of the field-strength biquaternion and the corpus's carrier measures departure from purity. The sesquilinear density does not vanish; it is the sum of the densities of the real and imaginary parts, $0.182+0.182=0.364$ at the Coulomb solution, and each part is a real Maxwell field with ordinary conservation laws. The corpus's $T_{\imath\jmath}$ is the tensor of such a part.
 
@@ -290,8 +293,8 @@ The Coulomb member of the family is $G=\bar w/(z+r)$, giving $\vec E=-i\vec H=\v
 | $C_{\bar w}=\partial G/\partial u$, $C_v=\partial G/\partial \bar w$ | The two surviving components in the representative $C_u=C_w=0$ |
 | $\partial G/\partial w=G\,\partial G/\partial u$, $\partial G/\partial v=G\,\partial G/\partial\bar w$ | First-order constraints; they make $G$ come from the generating function |
 | $E_{+},E_{3},E_{-}$ | $E_{1}+iE_{2}$, $E_{3}$, $E_{1}-iE_{2}$; the spinor of the field strength |
-| $ϙ$ | Electric charge; the Coulomb family has $\mathrm{ϙ}=4ϙ$ |
-| $G_{\mathrm{ϙ}}=\mathrm{ϙ}\bar w/(z+r)$ | The Coulomb family; $\mathrm{ϙ}=1$ gives the elementary charge $\lvertϙ\rvert=\tfrac14$ |
+| $q_{\mathrm{alg}}$ | Electric charge; the Coulomb family has $\mathrm{q_{\mathrm{alg}}}=4q_{\mathrm{alg}}$ |
+| $G_{\mathrm{q_{\mathrm{alg}}}}=\mathrm{q_{\mathrm{alg}}}\bar w/(z+r)$ | The Coulomb family; $\mathrm{q_{\mathrm{alg}}}=1$ gives the elementary charge $\lvertq_{\mathrm{alg}}\rvert=\tfrac14$ |
 | $r=\sqrt{r_x^2+r_y^2+r_z^2}$ | Radial coordinate |
 | $\vec E_r,\vec E_i$ | Real and imaginary parts of $\vec E$; each is a real Maxwell field carrying its own energy |
 | $\vec E\cdot\vec E+\vec H\cdot\vec H$ | The bilinear density, without conjugation; it is the invariant combination and vanishes on a duality-pure field |

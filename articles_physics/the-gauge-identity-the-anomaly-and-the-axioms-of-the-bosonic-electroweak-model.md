@@ -1,5 +1,8 @@
 # __The Gauge Identity, the Anomaly and the Axioms of the Bosonic Electroweak Model__
 
+**Coupling convention.** The corpus unrationalized charges satisfy $e^2=\alpha_u$ and $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$. The rationalized amplitude couplings used in the mass, decay, vertex and gauge-self-interaction displays are $\hat e=2\sqrt2\pi e$, $\hat g=2\sqrt2\pi g$, $\hat g_{\mathrm Y}=2\sqrt2\pi g_{\mathrm Y}$, with $\hat e=\hat g\sin\theta_W=\hat g_{\mathrm Y}\cos\theta_W$. At $M_Z$: $e=0.03527$, $g=0.07335$, $g_{\mathrm Y}=0.04022$ and $\hat e=0.31339$, $\hat g=0.65174$, $\hat g_{\mathrm Y}=0.35742$.
+
+
 ----> <a href="../articles_physics_simplified/the-gauge-identity-the-anomaly-and-the-axioms-of-the-bosonic-electroweak-model_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
@@ -53,7 +56,7 @@ with coefficients given by the triangle sums over left-handed chiral fields. In 
 | Axiom | Statement | Consequence |
 |---|---|---|
 | group | $\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$ | four connections; $\tan\theta_W=g_{\mathrm Y}/g$ |
-| scalar | one complex doublet, $Y=1/2$ | breaking to $\mathrm{U}(1)_{\mathrm{em}}$; $M_W=gv/2$, $M_Z=M_W/\cos\theta_W$ |
+| scalar | one complex doublet, $Y=1/2$ | breaking to $\mathrm{U}(1)_{\mathrm{em}}$; $M_W=\hat g\,v/2$, $M_Z=M_W/\cos\theta_W$ |
 | dimension | local terms of dimension $\le4$ | renormalisability; four parameters |
 | no spin-half fields | no chiral fields | no gauge anomaly; no fermion mass or mixing |
 | no colour gauge | no $\mathrm{SU}(3)$ | no colour connection, vertex, ghost or $\theta$ term |
@@ -71,7 +74,7 @@ The sphaleron is a classical saddle and does not violate any conserved fermion n
 From the axioms follow:
 
 - the photon is massless;
-- $M_W=gv/2$ and $M_Z=\sqrt{g^2+g_{\mathrm Y}^2}v/2$;
+- $M_W=\hat g\,v/2$ and $M_Z=\sqrt{\hat g^2+\hat g_{\mathrm Y}^2}\,v/2$;
 - the physical spectrum is $12$ degrees of freedom: three massive vectors at three polarisations, the photon at two, and the Higgs at one;
 - the potential is stable under one-loop running because there is no Yukawa term;
 - there is no colour coupling, no colour ghost, no $\theta_{\mathrm{QCD}}$ term and no colour anomaly;
@@ -108,7 +111,7 @@ The identity holds at tree level and at every loop order in a gauge-invariant re
 From the axioms follow a number of structural statements:
 
 - **Photon masslessness.** The vacuum $H_0=(0,v/\sqrt2)^T$ is annihilated by $Q=T_3+Y$; the unbroken $\mathrm{U}(1)_{\mathrm{em}}$ protects the photon mass. The neutral mass matrix has a zero eigenvalue identically.
-- **Vector masses.** The scalar kinetic term gives $M_W=gv/2$ and $M_Z=\sqrt{g^2+g_{\mathrm Y}^2}v/2$; the mass ratio $M_Z/M_W=1/\cos\theta_W$ and the tree-level custodial relation $\rho=1$ follow from the single-doublet structure.
+- **Vector masses.** The scalar kinetic term gives $M_W=\hat g\,v/2$ and $M_Z=\sqrt{\hat g^2+\hat g_{\mathrm Y}^2}\,v/2$; the mass ratio $M_Z/M_W=1/\cos\theta_W$ and the tree-level custodial relation $\rho=1$ follow from the single-doublet structure.
 - **Physical spectrum.** The broken phase has three massive vectors with three polarisations each, the photon with two and the Higgs with one, total $12$; the symmetric phase has four massless vectors (eight) plus four real scalars, total $12$.
 - **Gauge self-interactions.** The two triple and four quartic vertices are fixed by $g,g_{\mathrm Y}$ (or $e,\theta_W$); there is no independent triple or quartic coupling.
 - **Higgs couplings.** The $hVV$, $h^2VV$, $h^3$ and $h^4$ couplings are fixed by $M_W,M_Z,m_h,v$; there is no independent scalar cubic or quartic parameter beyond $m_h$ and $v$.
@@ -125,7 +128,7 @@ It is important to distinguish this topological statement from the anomaly state
 
 ## Checks on the Axioms and Identity
 
-First, the field content is four connections and one doublet, with dimension-four locality and four parameters. Second, the Slavnov–Taylor identity holds, the counterterms are gauge invariant and physical amplitudes are $\xi$-independent. Third, the perturbative anomaly coefficients vanish identically because there are no chiral spin-half fields; no hypercharge cancellation condition is imposed. Fourth, there is no Witten global anomaly because there are no chiral doublets. Fifth, there is no colour anomaly, colour theta term or colour instanton; the sphaleron winding is bosonic and carries no fermion number. Sixth, the physical content is a massless photon, massive $W^\pm$ and $Z$, and one Higgs, with twelve states. Seventh, the consequences listed above follow from the axioms and exhaust the structure of the model. These checks show that the axioms are tight and that the gauge identity and trivial anomaly are consistent with the complete density and the four-parameter counting.
+First, the field content is four connections and one doublet, with dimension-four locality and four parameters. Second, the Slavnov–Taylor identity holds, the counterterms are gauge invariant and physical amplitudes are $\xi$-independent. Third, the perturbative anomaly coefficients vanish identically because there are no chiral spin-half fields; no hypercharge cancellation condition is imposed. Fourth, there is no Witten global anomaly because there are no chiral doublets. Fifth, there is no colour anomaly, colour theta term or colour instanton; the sphaleron winding is bosonic and carries no fermion number. Sixth, the physical content is a massless photon, massive $W_{\pm}$ and $Z$, and one Higgs, with twelve states. Seventh, the consequences listed above follow from the axioms and exhaust the structure of the model. These checks show that the axioms are tight and that the gauge identity and trivial anomaly are consistent with the complete density and the four-parameter counting.
 
 ## Standing
 
@@ -138,7 +141,7 @@ The parent axioms are [The Gauge Identity, the Anomaly and the Axioms of the Ele
 3. Anomaly coefficients vanish identically because there are no chiral spin-half fields.
 4. No hypercharge anomaly cancellation condition is imposed.
 5. No colour anomaly, colour theta term or colour instanton; sphaleron winding is bosonic and carries no fermion number.
-6. Physical content: massless photon, massive $W^\pm,Z$, one Higgs, $12$ states.
+6. Physical content: massless photon, massive $W_{\pm},Z$, one Higgs, $12$ states.
 
 ## Summary
 

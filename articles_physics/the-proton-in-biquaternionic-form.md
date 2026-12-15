@@ -1,4 +1,6 @@
 # __The Proton in Biquaternionic Form__
+**Charge convention.** Charges are dimensionless Original Planck charges with $\epsilon_0=1$; the elementary charge magnitude is $e^{2}=\alpha_u=1/861.023$, the Coulomb potential is $e/r$, the force is $e_1e_2/r^2$, and the electron carries $-e$. The charge/coupling letter $q$ is signed as stated on the page: $q=Qe$ where the page uses the electric-charge sign, and $q=-Qe$ where it uses the opposite coupling sign.
+
 
 ----> <a href="../articles_physics_simplified/the-proton-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
@@ -12,13 +14,13 @@ The proton is the stable charged baryon: spin-$\tfrac{1}{2}$, electric charge $+
 The framework is a research programme, not a completed theory, and three of its existing results bear directly on any claim about the proton.
 
 - **It has a non-abelian connection construction inside the algebra** — a connection, a curvature containing the commutator term, the adjoint transformation law, the Bianchi identity and an invariant Yang–Mills density — built on the compact factor $\mathfrak{su}(2)=\mathrm{span}_\mathbb{R}\{\vec e_x,\vec e_y,\vec e_z\}$ of the material sector (*Non-Abelian Connections in Biquaternionic Form*).
-- **It gives each value of the field its own charge**, $ϙ_L$ on the L part and $ϙ_R$ on the R part, with the mass selection rule $ϙ_L=ϙ_R$: a massive Dirac field in the framework is vector-like (*Chiral Fermions in the Biquaternion Framework*).
+- **It gives each value of the field its own charge**, $q_L$ on the L part and $q_R$ on the R part, with the mass selection rule $q_L=q_R$: a massive Dirac field in the framework is vector-like (*Chiral Fermions in the Biquaternion Framework*).
 - **It has no strong group, no confinement mechanism, and no quark content.** The compact algebra available inside $\mathbb{B}$ is at most $\mathfrak{u}(2)$ of real dimension $4$; every carrier of $\mathbb{B}$ has even complex dimension, so no three-dimensional triplet carrier exists within the present construction; and nothing in the series derives $SU(3)$ or a confinement mechanism (*Quantum Chromodynamics as the Residual of $\mathrm{SU}(4)$: The $\mathrm{SU}(3)$ Wall, Restated*).
 
 The consequence for the proton is stated at the outset, because the article depends on it.
 
 - **Representable, and checked below.** The proton can be placed in the framework as a massive spin-$\tfrac{1}{2}$ Dirac field. Its spin-$\tfrac{1}{2}$ content comes from the algebra's single simple carrier; its electric charge is the value its charge element carries; and, being massive, the field is necessarily vector-like. The value $+1$ is a value the operator carries, and this is verified explicitly.
-- **Not derived.** Nothing in the algebra selects $ϙ_p=+1$, relates it to the electron's charge $-1$, or makes it an integer. The free biquaternion Dirac equation contains no charge at all, so the proton and the neutron satisfy the *same* free equation and differ only in an inserted coupling. The charge value is a parameter, exactly as the electron's charge is a parameter.
+- **Not derived.** Nothing in the algebra selects $q_p=+e$, that is $Q_p=+1$ in units of the elementary charge, relates it to the electron's $q_e=-e$ ($Q_e=-1$), or makes $Q_p$ an integer. The free biquaternion Dirac equation contains no charge at all, so the proton and the neutron satisfy the *same* free equation and differ only in an inserted coupling. The charge value is a parameter, exactly as the electron's charge is a parameter.
 - **Outside the framework.** The proton's compositeness — its quark content, the triplet index, its binding, its anomalous magnetic moment, and the fact that it is a bound state at all — is not in the framework. These are standard-physics imports, and the QCD article records that the framework has no route to them.
 
 This is a deliberately modest accounting, and it is the honest one. The sharpest test the proton offers is its charge: the framework's charge operator must give $+1$ for the proton where the corresponding operator gives $0$ for the neutron. The operator carries both values, and that is a genuine, checkable statement about its spectrum; but the *selection* of $+1$ and $0$ is not a framework result. The negative half of that sentence is the more useful one, and it is stated plainly rather than smoothed over with a derivation the algebra does not supply.
@@ -89,33 +91,33 @@ Charge enters only when the field is coupled to a four-potential, through minima
 The charge of the framework multiplies each value of the field by its own number,
 
 $$
-\tilde{Ξ}_{L}\mapsto ϙ_L\tilde{Ξ}_{L},
+\tilde{Ξ}_{L}\mapsto q_L\tilde{Ξ}_{L},
 \qquad
-\tilde{Ξ}_{R}\mapsto ϙ_R\tilde{Ξ}_{R},
+\tilde{Ξ}_{R}\mapsto q_R\tilde{Ξ}_{R},
 $$
 
-with independent couplings $ϙ_L,ϙ_R\in\mathbb{R}$ that the algebra does not fix (*Chiral Fermions in the Biquaternion Framework*).
+with independent couplings $q_L,q_R\in\mathbb{R}$ that the algebra does not fix (*Chiral Fermions in the Biquaternion Framework*).
 
 **The two rules are one right multiplication.** The action is $\tilde{Ξ}\mapsto\tilde{Ξ}Ϙ$, by the element
 
 $$
-Ϙ=\tfrac{ϙ_L+ϙ_R}{2}\,e_t+\tfrac{i}{2}\left(ϙ_L-ϙ_R\right)\vec e_z\;\in\;\mathbb{B}_{\Psi} ,
+Ϙ=\tfrac{q_L+q_R}{2}\,e_t+\tfrac{i}{2}\left(q_L-q_R\right)\vec e_z\;\in\;\mathbb{B}_{\Psi} ,
 $$
 
-a derived form: $Ϙ=ϙ_L\tilde\Pi_{\mathrm{id},+}(\vec e_z)+ϙ_R\tilde\Pi_{\mathrm{id},-}(\vec e_z)$, the two value states at the axis of the previous section. The element $Ϙ$ is Hermitian, and it is central only in the vector-like case $ϙ_L=ϙ_R$, where the action is also a left multiplication. The covariant derivative carries it,
+a derived form: $Ϙ=q_L\tilde\Pi_{\mathrm{id},+}(\vec e_z)+q_R\tilde\Pi_{\mathrm{id},-}(\vec e_z)$, the two value states at the axis of the previous section. The element $Ϙ$ is Hermitian, and it is central only in the vector-like case $q_L=q_R$, where the action is also a left multiplication. The covariant derivative carries it,
 
 $$
 D_{\imath}\tilde{Ξ}=\frac{\partial\tilde{Ξ}}{\partial R_{\imath}}+2\pi i A_{\imath}\,\tilde{Ξ}Ϙ .
 $$
 
-The framework's own abelian structure — the one drawn from the central line $\mathbb{B}_{C}$ — is the specialization $ϙ_L=ϙ_R$: a central phase multiplies the two values alike, so it is vector-like by construction, and an axial coupling would have to sit outside the centre.
+The framework's own abelian structure — the one drawn from the central line $\mathbb{B}_{C}$ — is the specialization $q_L=q_R$: a central phase multiplies the two values alike, so it is vector-like by construction, and an axial coupling would have to sit outside the centre.
 
-Two structural facts about $Ϙ$ are inherited from the chiral-fermion article and are used here. First, $Ϙ$ is Hermitian and diagonal in the two values: it commutes with the chirality basis operator $\Gamma=-iR_{\vec e_z}$, and it acts on the L value by $ϙ_L$ and on the R value by $ϙ_R$. Second, the **mass selection rule**. The mass term is the only term of the free pair that links the two values, so it is the only place where the two charges meet. Under a local transformation the L value picks up the phase $\exp(i\theta_{\mathrm{cph},L})$ and the R value the phase $\exp(i\theta_{\mathrm{cph},R})$; with $\theta_{\mathrm{cph},L}=2\pi ϙ_{L}\digamma_{\mathrm{cph}}$ and $\theta_{\mathrm{cph},R}=2\pi ϙ_{R}\digamma_{\mathrm{cph}}$ real because the charges and the parameter are real; the derivative terms are made covariant by the transformed potential, but the mass term $\tilde\nabla_\Phi\tilde{Ξ}_{R}=2\pi\nu_{m_p}\tilde{Ξ}_{L}$ then carries one phase on each side, so it is invariant for every real phase function $\digamma_{\mathrm{cph}}$ **if and only if** $ϙ_R=ϙ_L$. A framework fermion that carries a mass is thus *forced* to be vector-like, and its charge element collapses to the central element,
+Two structural facts about $Ϙ$ are inherited from the chiral-fermion article and are used here. First, $Ϙ$ is Hermitian and diagonal in the two values: it commutes with the chirality basis operator $\Gamma=-iR_{\vec e_z}$, and it acts on the L value by $q_L$ and on the R value by $q_R$. Second, the **mass selection rule**. The mass term is the only term of the free pair that links the two values, so it is the only place where the two charges meet. Under a local transformation the L value picks up the phase $\exp(i\theta_{\mathrm{cph},L})$ and the R value the phase $\exp(i\theta_{\mathrm{cph},R})$; with $\theta_{\mathrm{cph},L}=2\pi q_{L}\digamma_{\mathrm{cph}}$ and $\theta_{\mathrm{cph},R}=2\pi q_{R}\digamma_{\mathrm{cph}}$ real because the charges and the parameter are real; the derivative terms are made covariant by the transformed potential, but the mass term $\tilde\nabla_\Phi\tilde{Ξ}_{R}=2\pi\nu_{m_p}\tilde{Ξ}_{L}$ then carries one phase on each side, so it is invariant for every real phase function $\digamma_{\mathrm{cph}}$ **if and only if** $q_R=q_L$. A framework fermion that carries a mass is thus *forced* to be vector-like, and its charge element collapses to the central element,
 
 $$
-\boxed{\;ϙ_L=ϙ_R=ϙ
+\boxed{\;q_L=q_R=q
 \quad\Longrightarrow\quad
-Ϙ=ϙ\,e_t\;}.
+Ϙ=q\,e_t\;}.
 $$
 
 This much is a derivation: the mass term of the framework and the charge element of the framework are not independent, and for the proton — which is massive — they force the vector-like form. It is the structural reason the strong interaction, which is vector-like, sits comfortably with massive baryons, just as the QCD article records. One qualification belongs to the step: the selection rule is a statement about the Dirac mass term, and the proton's mass term is precisely that term — the linear pair of the two values — so the vector-like forcing follows directly. The open real-form question of the chiral-fermion article concerns a separate conjugate pairing built on the algebra's real structure $\flat$, a neutral-fermion coupling that does not enter the charged proton's Dirac mass; it is carried into the open questions below.
@@ -123,14 +125,14 @@ This much is a derivation: the mass term of the framework and the charge element
 **The check on the values $+1$ and $0$.** The proton's charge is $+1$ and the neutron's is $0$, in units of the elementary charge. Substituting the two assignments into the operator gives
 
 $$
-\boxed{\;Ϙ_p=Ϙ\big|_{ϙ=+1}=+e_t,
+\boxed{\;Ϙ_p=Ϙ\big|_{q=+e}=+e\,e_t,
 \qquad
-Ϙ_n=Ϙ\big|_{ϙ=0}=0\;},
+Ϙ_n=Ϙ\big|_{q=0}=0\;},
 $$
 
-two central elements, the first of which carries every element of the algebra to $+1$ times itself and the second to zero. Each is Hermitian, each is blind to the value label, each is compatible with the mass selection rule, and the two are distinct. The spectrum is that of the one-particle field; the antiproton's $-1$ is not a second value of $Ϙ$, but the charge of the conjugate field, an import from the second-quantized reading. This was recomputed exactly on a hundred generic elements: the two multiplications, the element $Ϙ$, its Hermiticity, its centrality in the vector-like case, and the covariance of the free pair on the vector-like branch $ϙ_L=ϙ_R$ against its failure on the axial branch $ϙ_R=-ϙ_L$. So the operator *carries* the proton's $+1$; the value is a number the framework's charge element has.
+two central elements, the first of which carries every element of the algebra to $+e$ times itself and the second to zero. Each is Hermitian, each is blind to the value label, each is compatible with the mass selection rule, and the two are distinct. The spectrum is that of the one-particle field; the antiproton's $-1$ is not a second value of $Ϙ$, but the charge of the conjugate field, an import from the second-quantized reading. This was recomputed exactly on a hundred generic elements: the two multiplications, the element $Ϙ$, its Hermiticity, its centrality in the vector-like case, and the covariance of the free pair on the vector-like branch $q_L=q_R$ against its failure on the axial branch $q_R=-q_L$. So the operator *carries* the proton's $+1$; the value is a number the framework's charge element has.
 
-**The honest qualification.** Carrying a value is not selecting it. The value $ϙ$ is a free real parameter of the framework; nothing in $\mathbb{B}$, in the Dirac equation, or in the minimal coupling fixes it to $+1$ for the proton, to $0$ for the neutron, or to any integer at all. The framework does not relate $ϙ_p$ to the electron's $ϙ_e$, so the equality of their magnitudes and the opposite signs — a striking and measured fact about the world — are not framework results; the electron article records the same absence for the electron. Nor does the framework explain why the proton's charge is an integer while a hypothetical fractionally charged constituent would not be; charge quantisation is not derived anywhere in the series. And the framework cannot *distinguish* the proton's field from the neutron's: the two are the same kind of element of the algebra, differing only in the value of an inserted coupling, exactly as the electron and muon are the same kind of element differing only in mass. In short, the sharpest test the proton offers is passed as a statement about the operator's value and failed as a derivation. That is the result, and it is a negative one about derivation.
+**The honest qualification.** Carrying a value is not selecting it. The value $q$ is a free real parameter of the framework; nothing in $\mathbb{B}$, in the Dirac equation, or in the minimal coupling fixes it to $+e$ ($Q=+1$) for the proton, to $0$ for the neutron, or to any integral multiple of $e$ at all. The framework does not relate $q_p$ to the electron's $q_e$, so the equality of their magnitudes and the opposite signs — a striking and measured fact about the world — are not framework results; the electron article records the same absence for the electron. Nor does the framework explain why the proton's charge is an integer while a hypothetical fractionally charged constituent would not be; charge quantisation is not derived anywhere in the series. And the framework cannot *distinguish* the proton's field from the neutron's: the two are the same kind of element of the algebra, differing only in the value of an inserted coupling, exactly as the electron and muon are the same kind of element differing only in mass. In short, the sharpest test the proton offers is passed as a statement about the operator's value and failed as a derivation. That is the result, and it is a negative one about derivation.
 
 ## Which Generator Carries the Electric Charge
 
@@ -144,7 +146,7 @@ $$
 \mathrm{U}(1)=\{\exp(i\theta_{\mathrm{cen}} e_t):\ \theta_{\mathrm{cen}}\in\mathbb{R}\},
 $$
 
-and the infinitesimal generator of the local transformation is the central element $ie_t\in\mathbb{B}_{\Phi}$, anti-Hermitian as a Lie-algebra generator must be. The corresponding Hermitian charge is the central $Ϙ=ϙe_t$, whose generator is $e_t$ itself, the unit of the algebra. The two differ by the factor $\pm i$, $e_t=-i(ie_t)$, and that factor is the convention which turns an anti-Hermitian algebra element into a Hermitian observable. The electric charge is therefore carried by the **abelian factor** of the algebra — the central line — and not by the non-abelian factor.
+and the infinitesimal generator of the local transformation is the central element $ie_t\in\mathbb{B}_{\Phi}$, anti-Hermitian as a Lie-algebra generator must be. The corresponding Hermitian charge is the central $Ϙ=qe_t$, whose generator is $e_t$ itself, the unit of the algebra. The two differ by the factor $\pm i$, $e_t=-i(ie_t)$, and that factor is the convention which turns an anti-Hermitian algebra element into a Hermitian observable. The electric charge is therefore carried by the **abelian factor** of the algebra — the central line — and not by the non-abelian factor.
 
 The non-abelian factor cannot be the electric charge, and this is checked, not asserted. The generators of the compact factor are $T_a=\tfrac12\vec e_a$; they are anti-Hermitian, and each squares to minus a quarter of the unit,
 
@@ -166,7 +168,7 @@ which are Hermitian but have *half-integer* values; they cannot carry the proton
 
 Three further distinctions belong here, because the framework has several conserved-looking quantities and they are easy to conflate.
 
-- **Electric charge versus chirality.** The element $Ϙ$ is diagonal in the two values and commutes with the chirality basis operator for every $ϙ_L,ϙ_R$; the axial combination $ϙ_R=-ϙ_L$ makes $Ϙ=-ϙ_L\,\Gamma$, proportional to the chirality basis operator. But $\Gamma$ is the chirality basis operator, not an electric charge, and the axial assignment is precisely one that fails the mass selection rule. For the massive proton only the vector-like specialization survives, and it is blind to the chirality.
+- **Electric charge versus chirality.** The element $Ϙ$ is diagonal in the two values and commutes with the chirality basis operator for every $q_L,q_R$; the axial combination $q_R=-q_L$ makes $Ϙ=-q_L\,\Gamma$, proportional to the chirality basis operator. But $\Gamma$ is the chirality basis operator, not an electric charge, and the axial assignment is precisely one that fails the mass selection rule. For the massive proton only the vector-like specialization survives, and it is blind to the chirality.
 - **Electric charge versus the $\mathrm{SU}(2)$ generators.** As above, these have imaginary or half-integer values; they are isospin-like, not electric.
 - **Electric charge versus baryon number.** The framework supplies no baryon-number current, no conserved fermion number beyond the central phase, and no composite quantum number at all. The central phase does pass through the linear pair, so the proton's electric charge is conserved by the massive free equation; but that is a statement about the $\mathrm{U}(1)$ of electromagnetism, not about baryon number, which is not constructed here.
 
@@ -220,7 +222,7 @@ The consequence is that the proton's compositeness — the reason its mass is $3
 
 **Spin.** The spin-$\tfrac12$ content is derived conditionally, as in the first section: it follows from the algebra, not from any proton-specific structure. The spin-statistics theorem is transcribed rather than derived (*The Spin–Statistics Theorem in Biquaternionic Form*), but the framework does identify the half-integer weights as native to the algebra, on which a rotation by $2\pi$ acts by left multiplication as $-e_t$, whereas the conjugation action on $\mathbb{B}_{\Phi}$, the carrier of integer spin, returns $+e_t$. The proton, written as an element, is a fermion for exactly the same structural reason as the electron; the framework does not derive that this particular composite is a fermion.
 
-**The magnetic moment.** Carrying the biquaternion Dirac equation to the non-relativistic regime produces the tree-level gyromagnetic factor $g=2$ for any structureless spin-$\tfrac12$ field with the inserted charge, exactly as for the electron (*The Electron in Biquaternionic Form*). Applied to the proton's effective field this gives a magnetic moment $\vec\mu_p=(e\,ϙ_p/m_p)\vec S$ with $ϙ_p=+1$, of one nuclear magneton $\mu_N=\dfrac{e}{2}\dfrac{1}{2\pi\nu_{m_p}}$ when $\vec S$ is aligned with the field. The measured proton moment is $2.7928\,\mu_N$, i.e. $g_p\approx5.586$. The deviation is *not* a small radiative correction of the kind the electron's $g-2$ is: it is a large strong-interaction and compositeness effect, produced by the quark and gluon dynamics of the bound state, and the framework supplies none of it. For the proton, therefore, even the tree-level value is not a prediction about the real object — it is the value the framework would assign to a fictitious elementary field of the same mass and charge.
+**The magnetic moment.** Carrying the biquaternion Dirac equation to the non-relativistic regime produces the tree-level gyromagnetic factor $g=2$ for any structureless spin-$\tfrac12$ field with the inserted charge, exactly as for the electron (*The Electron in Biquaternionic Form*). Applied to the proton's effective field this gives a magnetic moment $\vec\mu_p=(q_p/m_p)\vec S$ with $q_p=+e$, of one nuclear magneton $\mu_N=\dfrac{e}{2}\dfrac{1}{2\pi\nu_{m_p}}$ when $\vec S$ is aligned with the field. The measured proton moment is $2.7928\,\mu_N$, i.e. $g_p\approx5.586$. The deviation is *not* a small radiative correction of the kind the electron's $g-2$ is: it is a large strong-interaction and compositeness effect, produced by the quark and gluon dynamics of the bound state, and the framework supplies none of it. For the proton, therefore, even the tree-level value is not a prediction about the real object — it is the value the framework would assign to a fictitious elementary field of the same mass and charge.
 
 Here $\nu_m=m$ is the mass wave number, the inverse of the mass length.
 
@@ -233,11 +235,11 @@ The table sorts the proton's properties by the status they have in the framework
 | Spin-$\tfrac12$ content | Represented (forced once modelled) | the algebra's single simple carrier; the left multiplications act on each value with weights $\pm\tfrac12$ |
 | Spin states, observables, Born rule | Derived | the states of $\mathbb{B}_{\Psi}$; $2\,\mathrm{Sc}(\tilde Q_1\tilde Q_2^{*})$ |
 | Mass term is pairing the two values; real structure acts $+1/-1$ on $\mathbb{B}_{\Phi}$ and $\mathbb{B}_{\Psi}$ | Derived | the linear pair of the two values; $\tilde{Ξ}^{\flat}=-\tilde{Ξ}_{+}+\tilde{Ξ}_{-}$ |
-| Vector-like charge element $Ϙ=ϙ\,e_t$ for a massive field | Derived | mass selection rule $ϙ_L=ϙ_R$, from the covariance of the mass term |
+| Vector-like charge element $Ϙ=q\,e_t$ for a massive field | Derived | mass selection rule $q_L=q_R$, from the covariance of the mass term |
 | Conserved current, an element of $\mathbb{B}_{\Phi}$ | Quoted (framework) | the sesquilinear commutator of *Product and Form Conventions*, §*The Twelve Products and Their Names*: $\tilde J_{\Phi}=i[\tilde{Ξ}^*(\tilde\nabla_\Phi\tilde{Ξ})-(\tilde\nabla_\Phi\tilde{Ξ}^*)\tilde{Ξ}]$ |
 | Electric charge generator is the central $\mathrm{U}(1)$ | Derived | $\mathbb{B}_{C}$ central; the $\mathrm{SU}(2)$ generators have imaginary or half-integer values |
-| Charge value $ϙ_p=+1$ | Represented (parameter) | inserted coupling; not selected by the algebra |
-| $\lvert ϙ_p\rvert=\lvert ϙ_e\rvert$, opposite signs | Outside | no framework structure; independent parameters |
+| Charge value $q_p=+e$ ($Q_p=+1$) | Represented (parameter) | inserted coupling; not selected by the algebra |
+| $\lvert q_p\rvert=\lvert q_e\rvert$, opposite signs | Outside | no framework structure; independent parameters |
 | Charge quantisation (integrality) | Outside | not derived in the framework |
 | Mass value $m_p$ | Represented (parameter) | inserted into the Dirac equation |
 | Compositeness; quark content $uud$; the triplet index; confinement | Outside | standard QCD; no route in the framework |
@@ -248,9 +250,9 @@ The table sorts the proton's properties by the status they have in the framework
 
 ## Open Questions
 
-1. **Is the charge value derivable at all?** The framework's charge operator carries $+1$ for the proton and $0$ for the neutron, but no principle of the algebra selects those values. Is there a framework-internal quantisation condition — an anomaly, a topological constraint, or a compactness condition on the central $\mathrm{U}(1)$ — that would fix $ϙ$ to integers, or to the specific integer $+1$ for the proton? None is known, and none is proposed here.
+1. **Is the charge value derivable at all?** The framework's charge operator carries $+1$ for the proton and $0$ for the neutron, but no principle of the algebra selects those values. Is there a framework-internal quantisation condition — an anomaly, a topological constraint, or a compactness condition on the central $\mathrm{U}(1)$ — that would fix $q$ to integers, or to the specific integer $+1$ for the proton? None is known, and none is proposed here.
 
-2. **Is there any relation between $ϙ_p$ and $ϙ_e$?** The measured equality $|ϙ_p|=|ϙ_e|$ and the opposite signs are not explained. In the framework the proton and electron are independent elements of the same algebra, with independent couplings; nothing ties them.
+2. **Is there any relation between $q_p$ and $q_e$?** The measured equality $|q_p|=|q_e|$ and the opposite signs are not explained. In the framework the proton and electron are independent elements of the same algebra, with independent couplings; nothing ties them.
 
 3. **Which generator, in the end?** This article shows that the electric charge must be the central $\mathrm{U}(1)$ generator, because the $\mathrm{SU}(2)$ generators and their Hermitian partners have imaginary and half-integer spectra. Is that identification forced, or could an enlarged carrier host a different Hermitian generator with integer spectrum that also plays the role of electric charge? The ceiling result of the QCD article suggests not within $\mathbb{B}$, but the enlarged-carrier question is open.
 
@@ -264,15 +266,15 @@ The table sorts the proton's properties by the status they have in the framework
 
 ## Summary
 
-The proton can be placed in the biquaternion framework as a massive spin-$\tfrac12$ Dirac field, written in the algebra as the one-sided pair $\tilde\nabla_\Phi\tilde{Ξ}_{R}=2\pi\nu_{m_p}\tilde{Ξ}_{L}$, $(\tilde\nabla_\Phi)^{\natural}\tilde{Ξ}_{L}=2\pi\nu_{m_p}\tilde{Ξ}_{R}$ and as the same pair on one element, where composing the two lines returns $\Box_\Phi$ on each value. The framework makes three structural statements about it. The spin-$\tfrac12$ content follows from the algebra's single class of simple carrier, on which the left multiplications act with weights $\pm\tfrac12$; the mass term is the linear pair of the two values of the field; and, being massive, the proton is forced by the mass selection rule $ϙ_L=ϙ_R$ to be vector-like, so the general charge element, which multiplies the L value by $ϙ_L$ and the R value by $ϙ_R$, collapses to the central element,
+The proton can be placed in the biquaternion framework as a massive spin-$\tfrac12$ Dirac field, written in the algebra as the one-sided pair $\tilde\nabla_\Phi\tilde{Ξ}_{R}=2\pi\nu_{m_p}\tilde{Ξ}_{L}$, $(\tilde\nabla_\Phi)^{\natural}\tilde{Ξ}_{L}=2\pi\nu_{m_p}\tilde{Ξ}_{R}$ and as the same pair on one element, where composing the two lines returns $\Box_\Phi$ on each value. The framework makes three structural statements about it. The spin-$\tfrac12$ content follows from the algebra's single class of simple carrier, on which the left multiplications act with weights $\pm\tfrac12$; the mass term is the linear pair of the two values of the field; and, being massive, the proton is forced by the mass selection rule $q_L=q_R$ to be vector-like, so the general charge element, which multiplies the L value by $q_L$ and the R value by $q_R$, collapses to the central element,
 
 $$
-\boxed{\;Ϙ=ϙ_p\,e_t\;},
+\boxed{\;Ϙ=q_p\,e_t\;},
 $$
 
 the coupling sitting on the central element $ie_t\in\mathbb{B}_{\Phi}$ and not on the compact $\mathrm{SU}(2)$.
 
-On the sharpest available test, the framework's charge gives $+1$ for the proton and $0$ for the neutron as exact values: $Ϙ_p=+e_t$ and $Ϙ_n=0$, both central elements, both blind to the chirality, both compatible with the mass selection rule. This was verified on a hundred generic elements, together with the covariance of the free pair on the vector-like branch and its failure on the axial one. But the *selection* of the values is not a framework result: $ϙ$ is a free parameter, nothing fixes it to $+1$ or to an integer, nothing relates $ϙ_p$ to the electron's charge, and the free equation contains no charge at all. The test is therefore passed as a statement about the operator's value and failed as a derivation — a negative result, stated plainly.
+On the sharpest available test, the framework's charge gives $+1$ for the proton and $0$ for the neutron as exact values: $Ϙ_p=+e_t$ and $Ϙ_n=0$, both central elements, both blind to the chirality, both compatible with the mass selection rule. This was verified on a hundred generic elements, together with the covariance of the free pair on the vector-like branch and its failure on the axial one. But the *selection* of the values is not a framework result: $q$ is a free parameter, nothing fixes it to $+1$ or to an integer, nothing relates $q_p$ to the electron's charge, and the free equation contains no charge at all. The test is therefore passed as a statement about the operator's value and failed as a derivation — a negative result, stated plainly.
 
 It was also shown that the electric charge cannot be carried by the non-abelian factor: the $\mathrm{SU}(2)$ generators $T_a=\tfrac12\vec e_a$ have square $-\tfrac14e_t$ and purely imaginary values $\pm\tfrac i2$, and their Hermitian partners $iT_a$ have square $+\tfrac14e_t$ and half-integer values $\pm\tfrac12$, so neither can be the proton's integer electric charge. The charge lives on the central line $\mathbb{B}_{C}$. This settles the "which generator" question within the present construction.
 
@@ -292,10 +294,10 @@ What the framework does not supply is everything that makes the proton a proton.
 | $\tilde{Ξ}=\tilde{Ξ}_{L}+\tilde{Ξ}_{R}$ | The field, an element of $\mathbb{B}$; $\tilde{Ξ}_{L}$ the value L, $\tilde{Ξ}_{R}$ the value R, at the axis $\vec e_z$ |
 | $\tilde{Ξ}^{\flat}=-\tilde{Ξ}^*$ | The algebra's real structure |
 | $\tilde\Pi_{\mathrm{id},\pm}(\vec e_z)$ | The two value states at the axis; $\tilde\Pi_{\mathrm{id},+}$ the L state, $\tilde\Pi_{\mathrm{id},-}$ the R state |
-| $Ϙ=\tfrac{ϙ_L+ϙ_R}{2}e_t+\tfrac{i}{2}(ϙ_L-ϙ_R)\vec e_z=ϙ_L\tilde\Pi_{\mathrm{id},+}(\vec e_z)+ϙ_R\tilde\Pi_{\mathrm{id},-}(\vec e_z)$ | The charge element, in $\mathbb{B}_{\Psi}$; the charge is the right multiplication by it |
+| $Ϙ=\tfrac{q_L+q_R}{2}e_t+\tfrac{i}{2}(q_L-q_R)\vec e_z=q_L\tilde\Pi_{\mathrm{id},+}(\vec e_z)+q_R\tilde\Pi_{\mathrm{id},-}(\vec e_z)$ | The charge element, in $\mathbb{B}_{\Psi}$; the charge is the right multiplication by it |
 | $D_{\imath}\tilde{Ξ}=\partial\tilde{Ξ}/\partial R_{\imath}+2\pi i A_{\imath}\tilde{Ξ}Ϙ$ | Covariant derivative of the chiral charge |
-| $ϙ_L, ϙ_R$ | Chiral couplings (real parameters); a massive field forces $ϙ_L=ϙ_R$ |
-| $Ϙ=ϙ\,e_t$, $ϙ_p=+1$ | Vector-like charge element; the proton's value (inserted, not derived) |
+| $q_L, q_R$ | Chiral couplings (real parameters); a massive field forces $q_L=q_R$ |
+| $Ϙ=q\,e_t$, $q_p=+e$ ($Q_p=+1$) | Vector-like charge element; the proton's value (inserted, not derived) |
 | $m_p$ | Proton mass (a parameter) |
 | $\tilde{P}_{\Phi}=iE\,e_t+\vec p_\Phi$ | Four-momentum; the mass shell is $\tilde{P}_{\Phi}\tilde{P}_{\Phi}^{\natural}=-m_p^2$, that is $E^2=\lvert\vec p\rvert^2+m_p^2$ |
 | $\tilde\nabla_\Phi$, $(\tilde\nabla_\Phi)^{\natural}$ | The two gradients of the pair; $(\tilde\nabla_\Phi)^{\natural}$ carries the L value to the R and $\tilde\nabla_\Phi$ the R to the L, and each line composed with the other returns $\Box_\Phi$ |
@@ -310,10 +312,10 @@ What the framework does not supply is everything that makes the proton a proton.
 ## Further Reading
 
 - [The AXF Matrices: Axis-Free, Integer Entries](the-axf-matrices-axis-free-integer-entries.html#why-the-pauli-and-the-gamma-displays-are-refused), for the reasons the AXF matrices replace the Pauli and gamma matrices.
-- [Chiral Fermions in the Biquaternion Framework](chiral-fermions-in-the-biquaternion-framework.html) — the charge on each value of the field, the mass selection rule $ϙ_L=ϙ_R$, and the real-structure question that the separate pairing poses.
+- [Chiral Fermions in the Biquaternion Framework](chiral-fermions-in-the-biquaternion-framework.html) — the charge on each value of the field, the mass selection rule $q_L=q_R$, and the real-structure question that the separate pairing poses.
 - [Non-Abelian Connections in Biquaternionic Form](non-abelian-connections-in-biquaternionic-form.html) — the $\mathrm{SU}(2)$ generators $T_a=\tfrac12e_a$, their spectra, and the compact factor of the material sector whose distinction from the charge generator this article checks.
 - [Quantum Chromodynamics as the Residual of $\mathrm{SU}(4)$: The $\mathrm{SU}(3)$ Wall, Restated](quantum-chromodynamics-as-the-residual-of-su4.html) — the ceiling on the compact algebra, the absence of a triplet and of confinement, and the three-way classification of what the framework reaches and what it does not.
-- [The Electron in Biquaternionic Form](the-electron-in-biquaternionic-form.html) — the sibling accounting, in which charge and mass are likewise parameters, and the statement that nothing in the algebra fixes $|ϙ_e|=|ϙ_p|$.
+- [The Electron in Biquaternionic Form](the-electron-in-biquaternionic-form.html) — the sibling accounting, in which charge and mass are likewise parameters, and the statement that nothing in the algebra fixes $|q_e|=|q_p|$.
 - [The Spin–Statistics Theorem in Biquaternionic Form](the-spin-statistics-theorem-in-biquaternionic-form.html) — half-integer weights as native to the algebra, and the sense in which the spin–statistics theorem is transcribed rather than derived.
 - [The Spinor Module in Biquaternionic Form and Its Lorentz Action](the-spinor-module-in-biquaternionic-form-and-its-lorentz-action.html) — the two values of the field and the Lorentz action that fixes the spin-$\tfrac12$ content.
 - [The Minimal Coupling in Biquaternionic Form](the-minimal-coupling-in-biquaternionic-form.html) — the abelian symmetry group as the $*$-unitary part of the centre, on which the electric-charge identification rests.

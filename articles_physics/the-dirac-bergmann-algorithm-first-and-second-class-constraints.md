@@ -65,7 +65,7 @@ $$
 \mathrm{div}\,\vec\pi+m^{2}A_t\approx0 ,
 $$
 
-the massive version, in which the constraint *determines* $A^0$ instead of restricting it. The mass turns the constraint from a restriction into a solution, and that is the linear shadow of the statement that a massive vector has one more state than a massless one.
+the massive version, in which the constraint *determines* $A_0$ instead of restricting it. The mass turns the constraint from a restriction into a solution, and that is the linear shadow of the statement that a massive vector has one more state than a massless one.
 
 A secondary constraint is not a weaker statement than a primary one. Both hold on the constraint surface and both remove components. The difference is provenance — one from the Hessian, one from the dynamics — and the difference matters for the count only through the class, which is next.
 

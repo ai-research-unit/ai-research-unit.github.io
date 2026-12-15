@@ -1,5 +1,8 @@
 # __Vacuum Value Normalization: Energy, Mass, Wave Number, Length and Time__
 
+**Coupling convention.** The corpus unrationalized charges satisfy $e^2=\alpha_u$ and $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$. The rationalized amplitude couplings used in the mass, decay, vertex and gauge-self-interaction displays are $\hat e=2\sqrt2\pi e$, $\hat g=2\sqrt2\pi g$, $\hat g_{\mathrm Y}=2\sqrt2\pi g_{\mathrm Y}$, with $\hat e=\hat g\sin\theta_W=\hat g_{\mathrm Y}\cos\theta_W$. At $M_Z$: $e=0.03527$, $g=0.07335$, $g_{\mathrm Y}=0.04022$ and $\hat e=0.31339$, $\hat g=0.65174$, $\hat g_{\mathrm Y}=0.35742$.
+
+
 <!-- migration: dimensions — this note is the record of the scheme it argues against. Every display is a
 ratio; the prose names the constants the older writing carried ($c$, $h$, $G$, $\epsilon_0$) and quotes its
 equalities ($E=mc^{2}$, $\nu=E/(c\,h)$, $\tau=h/E$) because that quotation is the note's subject. -->
@@ -61,7 +64,7 @@ where the $c^{2}$ of the older writing is absent because it is one.
 
 **One value, three ways of meeting it.** A fermion meets the background through its Yukawa term, and its mass is the
 Yukawa coupling times the value. A vector boson meets it through the covariant derivative, and its mass is the
-connection coupling times the value: $M_W=g\,v/2$. The Higgs boson meets it through the curvature of the potential at
+connection coupling times the value: $M_W=\hat g\,v/2$. The Higgs boson meets it through the curvature of the potential at
 its minimum: $M_H=\sqrt{2\digamma_{\mathrm{qtc}}}\,v$. In all three the mass is a dimensionless coupling multiplied by
 one scale, which is why the scale can be divided out and a coupling left in its place.
 
@@ -279,7 +282,7 @@ $M_Z$, the scale at which they are usually tabulated, and the last column is the
 three rows differ by $0.13\%$, $0.32\%$ and $0.11\%$. Two things make that difference and neither is an error. The
 couplings run: $g$ at $M_Z$ is $0.6517$ and $g$ at $M_W$ is $2M_W/v=0.6529$, and the second reproduces the $W$ row by
 construction, which is the statement that the relation defines the coupling there. And the relation is tree level: the
-measured $W$ mass carries the radiative correction $\Delta r$, so $M_W=g\,v/2$ holds to the accuracy of that correction
+measured $W$ mass carries the radiative correction $\Delta r$, so $M_W=\hat g\,v/2$ holds to the accuracy of that correction
 and no further. The identity is exact as a definition of what the ratio measures, and it is approximate as a numerical
 prediction. The article says which of the two it is using at each step, and the table is the one place where both
 columns are printed so that a reader can see the size of the gap.
@@ -472,7 +475,7 @@ and the mass is the anchor.
 
 - [Physics Units and the Original Planck Units](../articles_physics/physics-units-and-the-original-planck-units.html). The base units, the five dimensions and the rule that a multiple is the same dimension, of which this article is the case of a scale that every mass is divided by. Its §*The conversions, for a page that meets an SI number* is where the old scheme's numbers are kept.
 - [The Three Wave Numbers of a Particle](../articles_physics/the-three-wavenumbers-of-a-particle.html). The three wave numbers, the conversion $c\,h$ and the tables whose entries this article turns into ratios.
-- [Electroweak Symmetry Breaking: The Doublet, the Potential and the Vector Boson Masses](../articles_physics/electroweak-symmetry-breaking-the-doublet-the-potential-and-the-vector-boson-masses.html). The relations $M_W=g\,v/2$ and $M_H=\sqrt{2\digamma_{\mathrm{qtc}}}\,v$, used here at tree level and with the couplings at the mass of each row.
+- [Electroweak Symmetry Breaking: The Doublet, the Potential and the Vector Boson Masses](../articles_physics/electroweak-symmetry-breaking-the-doublet-the-potential-and-the-vector-boson-masses.html). The relations $M_W=\hat g\,v/2$ and $M_H=\sqrt{2\digamma_{\mathrm{qtc}}}\,v$, used here at tree level and with the couplings at the mass of each row.
 - [The Standard Model Content: Quantum Numbers and the Nineteen Parameters](../articles_physics/the-standard-model-content-quantum-numbers-and-the-nineteen-parameters.html). The parameter table whose mass rows are written as ratios under this rule.
 - [The Yukawa Sector of the Primordial Model: One Matrix and Its Diagonalisation](../articles_physics/the-yukawa-sector-of-the-primordial-model-one-number-and-its-modulus.html). The mass matrices, whose entries are the ratios of this article up to $\sqrt2$.
 

@@ -1,5 +1,8 @@
 # The Approximations of the Standard Model
 
+**Coupling convention.** The corpus unrationalized charges satisfy $e^2=\alpha_u$ and $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$. The rationalized amplitude couplings used in the mass, decay, vertex and gauge-self-interaction displays are $\hat e=2\sqrt2\pi e$, $\hat g=2\sqrt2\pi g$, $\hat g_{\mathrm Y}=2\sqrt2\pi g_{\mathrm Y}$, with $\hat e=\hat g\sin\theta_W=\hat g_{\mathrm Y}\cos\theta_W$. At $M_Z$: $e=0.03527$, $g=0.07335$, $g_{\mathrm Y}=0.04022$ and $\hat e=0.31339$, $\hat g=0.65174$, $\hat g_{\mathrm Y}=0.35742$.
+
+
 We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 
 Internal working note. No menu links it and no sitemap lists it. Companion to *The Approximations of the Primordial
@@ -227,7 +230,7 @@ ratio's theory-side quantity is.
 
 m_t/m_e=3.4×10⁵ is theory over theory: two of the nineteen, no process involved, and sending it to zero deletes a
 parameter. m_u/m_d=0.463 is the same, and its endpoint is order one, so it fails twice. Λ_QCD/v=5.8×10⁻⁴ and
-v/M_P=2.0×10⁻¹⁷ are both small, both hierarchy, and both theory over theory. m_t/E is the one that looks like a
+v/m_P=2.0×10⁻¹⁷ are both small, both hierarchy, and both theory over theory. m_t/E is the one that looks like a
 coordinate and is not: at the LHC it reads 0.02, and it is inverted rather than used — E/m_t→0 *is* coordinate 2,
 while m_t/E→0 deletes the mass, one of the nineteen, so its zero is the de-gauging ray and not a corner. Thirteen of
 the nineteen are flavour numbers, and their ratios span six orders of magnitude without yielding a single knob.
@@ -279,7 +282,7 @@ parameter list. **Isospin**, m_u/m_d→1: the endpoint is order one, which is th
 1/N_f→0: N_f=6 is content and not a knob, because the fermion rows carry a sum over f and the range of that sum is
 not something a calculation may move. **Vacuum angle**, θ_QCD→0: an angle with a bound, not a ratio of anything, and
 its endpoint is a value. **Neutrino masslessness**, m_ν/E→0: outside the nineteen, since the minimal content has no
-right-handed neutrino. **Planck expansion**, E/M_P→0: there is no quantum gravity in the corpus, hence no expression
+right-handed neutrino. **Planck expansion**, E/m_P→0: there is no quantum gravity in the corpus, hence no expression
 to expand. **Narrow width**, Γ/M→0: a knob is needed and this is a dial reading — four values spanning 2.7×10⁻² to
 3.2×10⁻⁵, and zero knobs. **Thermal**, T/E→0: a state rather than a limit of the Lagrangian, because the origin is a
 vacuum. **Coupling ratio**, α/α_s→0: not independent, both already coordinates 1 and 4, so the ratio adds nothing.

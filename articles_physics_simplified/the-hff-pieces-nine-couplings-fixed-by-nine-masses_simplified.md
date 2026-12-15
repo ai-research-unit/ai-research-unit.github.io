@@ -43,7 +43,7 @@ What a deviation would mean: a coupling differing from $m_f/v$ by a factor $\kap
 
 No mass, no coupling: the three neutrinos have no Dirac mass in this content, so the piece $-\frac{m_\nu}{v}h\bar\nu\nu$ has no $m_\nu$ to carry — the exclusion is the same one as for the mass, seen on the coupling rather than on the mass.
 
-A neutrino Yukawa would require a right-handed neutrino and a Yukawa matrix for it: three more pieces of this kind, three more mass pieces and three more kinetic pieces, so the count would rise by nine and the parameter count by the entries of the new matrix. The Majorana alternative has no Higgs coupling at all: $\frac12m_\nu\bar\nu^c_L\nu_L$ contains no scalar, so even if admitted it would add no $h\nu\nu$ piece — the two absences are linked, the minimal content having neither a neutrino mass nor a neutrino–Higgs coupling.
+A neutrino Yukawa would require a right-handed neutrino and a Yukawa matrix for it: three more pieces of this kind, three more mass pieces and three more kinetic pieces, so the count would rise by nine and the parameter count by the entries of the new matrix. The Majorana alternative has no Higgs coupling at all: $\frac12m_\nu\bar\nu_{L,c}\nu_L$ contains no scalar, so even if admitted it would add no $h\nu\nu$ piece — the two absences are linked, the minimal content having neither a neutrino mass nor a neutrino–Higgs coupling.
 
 ### 4. What the nine cost
 

@@ -1,5 +1,8 @@
 # __The De-Gauging of the Standard Model Display: The Ray, the Counts, and the Four Free Types__
 
+**Coupling convention.** The corpus unrationalized charges satisfy $e^2=\alpha_u$ and $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$. The rationalized amplitude couplings used in the mass, decay, vertex and gauge-self-interaction displays are $\hat e=2\sqrt2\pi e$, $\hat g=2\sqrt2\pi g$, $\hat g_{\mathrm Y}=2\sqrt2\pi g_{\mathrm Y}$, with $\hat e=\hat g\sin\theta_W=\hat g_{\mathrm Y}\cos\theta_W$. At $M_Z$: $e=0.03527$, $g=0.07335$, $g_{\mathrm Y}=0.04022$ and $\hat e=0.31339$, $\hat g=0.65174$, $\hat g_{\mathrm Y}=0.35742$.
+
+
 ----> <a href="../articles_physics_simplified/origin-of-the-model-the-de-gauging_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
@@ -94,17 +97,17 @@ $$
 &=-\tfrac14\sum_a\sum_{\mu\nu}G_{a,\mu\nu}G_{a,\mu\nu}
 -\tfrac14\sum_{\mu\nu}F_{\mu\nu}F_{\mu\nu}
 -\tfrac14\sum_{\mu\nu}Z_{\mu\nu}Z_{\mu\nu}
--\tfrac12\sum_{\mu\nu}W^+_{\mu\nu}W^-_{\mu\nu},\\
+-\tfrac12\sum_{\mu\nu}W_{+,\mu\nu}W_{-,\mu\nu},\\
 \mathcal L_{1/2}
 &=-\sum_{\imath}\sum_\mu\bar{\tilde{Ξ}}_i\,\vec e_{\mu}\,(D_{\mu}\tilde{Ξ}_i)\,\vec e_{\mathrm{spt}(\mu)},\\
 \mathcal L_0
 &=\sum_\mu\tfrac12\partial_\mu h\,\partial_\mu h
 -\tfrac12m_h^2h^2
-+\sum_\mu M_W^2W^+_\mu W^-_\mu
++\sum_\mu M_W^2W_{+,\mu} W_{-,\mu}
 +\sum_\mu\tfrac12M_Z^2Z_\mu Z_\mu\\
-&\quad+\sum_\mu\tfrac{2M_W^2}{v}h\,W^+_\mu W^-_\mu
+&\quad+\sum_\mu\tfrac{2M_W^2}{v}h\,W_{+,\mu} W_{-,\mu}
 +\sum_\mu\tfrac{M_Z^2}{v}h\,Z_\mu Z_\mu
-+\sum_\mu\tfrac{M_W^2}{v^2}h^2W^+_\mu W^-_\mu
++\sum_\mu\tfrac{M_W^2}{v^2}h^2W_{+,\mu} W_{-,\mu}
 +\sum_\mu\tfrac{M_Z^2}{2v^2}h^2Z_\mu Z_\mu+\cdots,\\
 \mathcal L_{1/2\otimes0}
 &=-\sum_i m_i\bar{\tilde{Ξ}}_i\tilde{Ξ}_i-\sum_{\imath}\frac{m_i}{v}h\bar{\tilde{Ξ}}_i\tilde{Ξ}_i,\\
@@ -146,8 +149,8 @@ The decisions are five deletions and one preservation. The preservation is the p
 literal \(g\to0\) would remove them, because in the broken phase
 
 $$
-M_W=\frac{gv}{2},\qquad
-M_Z=\frac{\sqrt{g^{2}+g_{\mathrm Y}^{2}}\,v}{2},\qquad
+M_W=\frac{\hat g\,v}{2},\qquad
+M_Z=\frac{\sqrt{\hat g^2+\hat g_{\mathrm Y}^2}\,v}{2},\qquad
 m_h=\sqrt{2\varpi_{\mathrm{cpl}}}\,v,\qquad
 m_f=\frac{y_f v}{\sqrt2},
 $$
@@ -200,10 +203,10 @@ $$
 ={}&-\tfrac14\sum_{a=1}^{8}G_{a,\mu\nu}G_{a,\mu\nu}
 -\tfrac14F_{\mu\nu}F_{\mu\nu}
 -\tfrac14Z_{\mu\nu}Z_{\mu\nu}
--\tfrac12W^+_{\mu\nu}W^-_{\mu\nu}\\
+-\tfrac12W_{+,\mu\nu}W_{-,\mu\nu}\\
 &+\tfrac12\partial_\mu h\,\partial_\mu h-\tfrac12m_h^2h^2
 -\sum_f\sum_{\mu}\bar{\tilde{Ξ}}_f\,\vec e_{\mu}\,(\partial_{\mu}\tilde{Ξ}_f)\,\vec e_{\mathrm{spt}(\mu)} - \sum_f m_f\bar{\tilde{Ξ}}_f\tilde{Ξ}_f
-+M_W^2W^+_\mu W^-_\mu+\tfrac12M_Z^2Z_\mu Z_\mu .
++M_W^2W_{+,\mu} W_{-,\mu}+\tfrac12M_Z^2Z_\mu Z_\mu .
 \end{aligned}
 $$
 
@@ -280,8 +283,8 @@ The case tree below the free layer has four leaves. Each is a further deletion o
 
 | leaf | kept | deleted | the density |
 |---|---|---|---|
-| Maxwell | $\mathcal L_1^A$ | every other row | $-\tfrac14F_{\mu\nu}F_{\mu\nu}$ |
-| Proca | free $W_\pm$ kinetic and the $W$ mass | every other row | $-\tfrac12W^+_{\mu\nu}W^-_{\mu\nu}+M_W^2W^+_\mu W^-_\mu$ |
+| Maxwell | $\mathcal L_{1,A}$ | every other row | $-\tfrac14F_{\mu\nu}F_{\mu\nu}$ |
+| Proca | free $W_\pm$ kinetic and the $W$ mass | every other row | $-\tfrac12W_{+,\mu\nu}W_{-,\mu\nu}+M_W^2W_{+,\mu} W_{-,\mu}$ |
 | Dirac | electron kinetic and mass | every other row | $-\sum_{\mu}\bar{\tilde{Ξ}}_e\,\vec e_{\mu}\,(\partial_{\mu}\tilde{Ξ}_e)\,\vec e_{\mathrm{spt}(\mu)} - m_e\bar{\tilde{Ξ}}_e\tilde{Ξ}_e$ |
 | Klein–Gordon | $h$ kinetic and mass | every other row | $\tfrac12\partial_\mu h\,\partial_\mu h-\tfrac12m_h^2h^2$ |
 
@@ -307,7 +310,7 @@ De-gauging acts on the couplings; an approximation acts on a ratio. The two comm
 quantities that de-gauging does not touch, and they do not commute when the ratio is built from a coupling. The
 canonical composition is case 2, the heavy limit: the free layer with the heavy fields integrated out. Cases 3, 4 and
 5 are the non-relativistic and kinematic faces: the free layer with a small velocity, a small momentum or a small
-gradient. Case 6 is well defined and empty, because the Fermi constant is proportional to \(g^2/M_W^2\) and the
+gradient. Case 6 is well defined and empty, because the Fermi constant is proportional to \(\hat g^2/M_W^2\) and the
 free layer has \(g=0\). Case 8 has no expansion to compose with, because it is a parameter-only corner.
 
 The composition is not a new case. It is the free layer read in the coordinates of an approximation, and its ledger is
@@ -365,7 +368,7 @@ radius of the case is the interaction it deleted.
 | symbol | meaning |
 |---|---|
 | $\mathcal L_1,\mathcal L_{1/2},\mathcal L_0,\mathcal L_{1/2\otimes0},\mathcal L_{1,\mathrm{top}}$ | the five spin blocks of the display |
-| $G_{a,\mu\nu},F_{\mu\nu},Z_{\mu\nu},W^\pm_{\mu\nu}$ | the gluon, photon, $Z$ and $W$ curvatures |
+| $G_{a,\mu\nu},F_{\mu\nu},Z_{\mu\nu},W_{\pm,\mu\nu}$ | the gluon, photon, $Z$ and $W$ curvatures |
 | $g_s,g,g_{\mathrm Y}$ | the strong, weak and hypercharge couplings |
 | $y_f,\varpi_{\mathrm{cpl}}$ | the Yukawa and quartic couplings |
 | $v$ | the vacuum expectation value |

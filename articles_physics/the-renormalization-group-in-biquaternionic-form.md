@@ -172,7 +172,7 @@ The relative sign is fixed by $\ell = \log(\Lambda/k)$: increasing $\ell$ lowers
 The same coefficient is obtained from **dimensional regularisation**, which is a useful cross-check of the regulator: the massless bubble in $d = 4-\epsilon$ is
 
 $$
-\int\!\frac{d^dk}{(2\pi)^d}\frac{1}{(k^2)^2}
+\int d^{d}k\,\frac{1}{(k^2)^2}
 = \frac{\Gamma(2-d/2)}{(4\pi)^{d/2}\Gamma(2)}
 = \frac{1}{8\pi^2}\cdot\frac{1}{\epsilon} + O(\epsilon^0),
 $$

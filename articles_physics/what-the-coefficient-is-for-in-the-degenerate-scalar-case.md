@@ -123,7 +123,7 @@ is a condition at one scale.
 flow integrated over the logarithm,
 
 $$
-\frac{\mu_{s}^{\lambda}(\mu_{\Xi})}{\mu_{\Xi}}
+\frac{\mu_{s,\lambda}(\mu_{\Xi})}{\mu_{\Xi}}
 =\frac{(\ln-1)}{16\pi^{2}}\bigl(\lambda_{1}+10\lambda_{3}+12\lambda_{4}\bigr)+\cdots,
 $$
 

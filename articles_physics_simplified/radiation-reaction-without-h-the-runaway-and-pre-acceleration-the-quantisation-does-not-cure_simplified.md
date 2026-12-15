@@ -9,7 +9,7 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 
 $$
 \boxed{\;
-m a_{\mu}=F_{\mu}^{\ \mathrm{ext}}+\frac{e^{2}}{6\pi}\Bigl(\ddot a_{\mu}+a^{2}a_{\mu}\Bigr),
+m a_{\mu}=F_{\mathrm{ext},\mu}+\frac{e^{2}}{6\pi}\Bigl(\ddot a_{\mu}+a^{2}a_{\mu}\Bigr),
 \qquad
 \tau_{0}=\frac{e^{2}}{6\pi m}=6.27\times10^{-24}\ \mathrm s,
 \qquad

@@ -1,5 +1,6 @@
 # __The Quark Loop Is the Whole Difference: What Quenching Removes From the Coefficient__
 
+
 ----> <a href="../articles_physics_simplified/the-quark-loop-is-the-whole-difference-what-quenching-removes-from-the-coefficient_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 

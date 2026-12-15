@@ -5,13 +5,13 @@
 
 **Claim.** A classical scalar keeps a classical Green's function and a constrained eikonal flow whose content is irrotational dust — no Feynman propagator, no vacuum bubble and no loop — and the phase it keeps is a classical action, not a weight in a path integral.
 
-**Symbols:** $\xi$ the classical scalar (the literature's $\varphi$); $(\Box-k_m^{2})\xi=j$ the Klein–Gordon equation with $j$ the source and $k_m$ the mass parameter; $G(x-y)=\int\frac{d^{4}k}{(2\pi)^{4}}\frac{1}{k^{2}-k_m^{2}}e^{ik(x-y)}$ the Green's function; $\varrho$ the scale and $\theta_{\mathrm{pha}}$ the phase of the word $\varrho e^{i\theta_{\mathrm{pha}}}\varepsilon e_t$; $\rho_{\mathrm{num}}$ the density; $\tilde J_\Phi=\rho_{\mathrm{num}}\tilde V_\Phi$ the current; $S$ the action; $i\epsilon$ the contour's prescription; $h$ the quantum of action.
+**Symbols:** $\xi$ the classical scalar (the literature's $\varphi$); $(\Box-k_m^{2})\xi=j$ the Klein–Gordon equation with $j$ the source and $k_m$ the mass parameter; $G(x-y)=\int d^{4}k\,\frac{1}{k^{2}-k_m^{2}}e^{ik(x-y)}$ the Green's function; $\varrho$ the scale and $\theta_{\mathrm{pha}}$ the phase of the word $\varrho e^{i\theta_{\mathrm{pha}}}\varepsilon e_t$; $\rho_{\mathrm{num}}$ the density; $\tilde J_\Phi=\rho_{\mathrm{num}}\tilde V_\Phi$ the current; $S$ the action; $i\epsilon$ the contour's prescription; $h$ the quantum of action.
 
 ## The Load-Bearing Ideas
 
 ### 1. The classical Green's function
 
-The equation is $(\Box-k_m^{2})\xi=j$ and its Green's function is $G(x-y)=\int\frac{d^{4}k}{(2\pi)^{4}}\frac{1}{k^{2}-k_m^{2}}e^{ik(x-y)}$, with a contour chosen by the boundary condition: the pole is the mass shell, the residue is one, and the scalar has no matrix structure. The inverse exists without a fixing condition, since the operator has no flat direction and no gauge orbit and the mass term makes the pole definite; there is no ghost and no Faddeev–Popov determinant, because there is no gauge symmetry in the scalar sector. The contour is a boundary condition, not a particle: a retarded contour gives the classical response, a Feynman contour would give a time-ordered correlation but there is no quantum state to order, and the $i\epsilon$ is not a particle content.
+The equation is $(\Box-k_m^{2})\xi=j$ and its Green's function is $G(x-y)=\int d^{4}k\,\frac{1}{k^{2}-k_m^{2}}e^{ik(x-y)}$, with a contour chosen by the boundary condition: the pole is the mass shell, the residue is one, and the scalar has no matrix structure. The inverse exists without a fixing condition, since the operator has no flat direction and no gauge orbit and the mass term makes the pole definite; there is no ghost and no Faddeev–Popov determinant, because there is no gauge symmetry in the scalar sector. The contour is a boundary condition, not a particle: a retarded contour gives the classical response, a Feynman contour would give a time-ordered correlation but there is no quantum state to order, and the $i\epsilon$ is not a particle content.
 
 ### 2. The eikonal flow of the constrained theory
 

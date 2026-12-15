@@ -257,7 +257,7 @@ so the charge shifts the phase by $e$: $e^{iQ2\pi\alpha_u}\varsigma e^{-iQ2\pi\a
 canonical statement in its integrated form, and it is exact.
 
 **The chart's check.** The density's commutator with the current follows from the same bracket:
-$[n(\vec x),j_k(\vec y)]=n(\vec y)\,\partial^{y}_k[n(\vec x),\varsigma(\vec y)]/m$, a total derivative of a delta, so it
+$[n(\vec x),j_k(\vec y)]=n(\vec y)\,\partial_{y,k}[n(\vec x),\varsigma(\vec y)]/m$, a total derivative of a delta, so it
 integrates to zero. The local contact term is present and its integral — the charge's commutator with the current —
 vanishes, which is the abelian algebra's content reproduced by the chart.
 

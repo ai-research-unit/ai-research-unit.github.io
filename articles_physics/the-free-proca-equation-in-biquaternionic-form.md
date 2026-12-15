@@ -414,9 +414,9 @@ puts the potential, a material-sector four-vector and not a pure vector, on the 
 The massive field carries a conserved current and an energy–momentum tensor, and the review writes both in the same closed form in terms of the field strength and the potential:
 
 $$
-2\tilde{J}_{\Phi} = \tilde{A}_{\Phi}^{+}\tilde{F} + \tilde{F}^{+}\tilde{A}_{\Phi} + (\cdots)^{\sim},
+2\tilde{J}_{\Phi} = \tilde{A}_{\Phi,+}\tilde{F} + \tilde{F}_{+}\tilde{A}_{\Phi} + (\cdots)^{\sim},
 \qquad
-8\pi\,\mathcal{T}(\;) = \tilde{F}^{+}[\;]\tilde{F} + 4\pi^{2}\nu_m^{2}\,\tilde{A}_{\Phi}^{+}[\;]\tilde{A}_{\Phi} + (\cdots)^{\sim},
+8\pi\,\mathcal{T}(\;) = \tilde{F}_{+}[\;]\tilde{F} + 4\pi^{2}\nu_m^{2}\,\tilde{A}_{\Phi,+}[\;]\tilde{A}_{\Phi} + (\cdots)^{\sim},
 $$
 
 where the slot in $\mathcal{T}$ takes an arbitrary biquaternion argument — marked by $[\;]$ inside the operator, as in the companion article on Maxwell's equations — the source's $+$ is the Hermitian conjugation, and $(\cdots)^{\sim}$ means that the expression is completed by adding the **reverse** of the part on the left. The completion is not decoration: it is what gives each object a definite order parity, since any part added to its own reversal is reversal-even by construction, and the source's conclusion is that the current and the energy–momentum are then "bireal and ordinal invariant four-vectors, as it should be". This is the same reversal-evenness that selects the Proca combination from the Lanczos parent below, and it is the object catalogued in *Comparison of the Remarkable Subspaces*.

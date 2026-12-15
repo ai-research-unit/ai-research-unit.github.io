@@ -8,8 +8,8 @@
 ## The Load-Bearing Ideas
 
 1. **Real doublet.** Four real components: one modulus $\rho^2=H^\dagger H$ and three Goldstone directions.
-2. **Gauge redundancy.** $\mathcal H_{\mathrm{phys}}=\mathrm H^0(\mathcal H,Q_{\mathrm{BRST}})$ is a quotient, not a tensor factor; gauge transformations do not create entanglement.
-3. **Physical states.** $W^\pm$ ($6$), $Z$ ($3$), photon ($2$), Higgs ($1$): $12$ bosonic states.
+2. **Gauge redundancy.** $\mathcal H_{\mathrm{phys}}=\mathrm H_{0}(\mathcal H,Q_{\mathrm{BRST}})$ is a quotient, not a tensor factor; gauge transformations do not create entanglement.
+3. **Physical states.** $W_{\pm}$ ($6$), $Z$ ($3$), photon ($2$), Higgs ($1$): $12$ bosonic states.
 4. **No carriers.** No spin-half qubits, no chiral hypercharge qubit, no colour degeneracy or $\ln3$ entropy, no multi-qubit algebra.
 5. **Entropy.** Only bosonic entropy of the gauge and Higgs modes.
 
@@ -17,7 +17,7 @@
 
 Ghosts are Grassmann and unphysical; Goldstones are longitudinal vector polarisations. The only local gauge-invariant scalar observable is $H^\dagger H$.
 
-The physical Hilbert space is the BRST cohomology $\mathcal H_{\mathrm{phys}}=\mathrm H^0(\mathcal H,Q_{\mathrm{BRST}})$ with $Q_{\mathrm{BRST}}^2=0$; gauge redundancy is a quotient, not a tensor factor. The complex doublet has four real components, decomposed as $H=\rho U\chi_0$ into one modulus $\rho$ and three gauge orientations in $U$; the only local gauge-invariant scalar observable is $\rho^2=H^\dagger H$, and after symmetry breaking the modulus fluctuates as the Higgs while the three orientations become longitudinal vector modes. The physical states are $W^\pm$ (six polarisations), $Z$ (three), photon (two) and Higgs (one), total twelve; Goldstones and ghosts are not physical. Because there are no spin-half fields, no colour index and no flavour index, there are no local spin qubits, no colour degeneracy factor $3$, no $\ln3$ colour entropy and no chiral fermion multiplets to supply entanglement carriers. The gauge redundancy cannot store or transmit quantum information, and the entropy $S=-\operatorname{Tr}\rho\ln\rho$ is the bosonic entropy of the twelve modes, with no Fermi–Dirac term. The only conserved physical charge is electric charge from the unbroken $\mathrm{U}(1)_{\mathrm{em}}$, whose generator is $Q=T_3+Y$. There is no multi-qubit, spinor or colour singlet algebra in the informational sector.
+The physical Hilbert space is the BRST cohomology $\mathcal H_{\mathrm{phys}}=\mathrm H_{0}(\mathcal H,Q_{\mathrm{BRST}})$ with $Q_{\mathrm{BRST}}^2=0$; gauge redundancy is a quotient, not a tensor factor. The complex doublet has four real components, decomposed as $H=\rho U\chi_0$ into one modulus $\rho$ and three gauge orientations in $U$; the only local gauge-invariant scalar observable is $\rho^2=H^\dagger H$, and after symmetry breaking the modulus fluctuates as the Higgs while the three orientations become longitudinal vector modes. The physical states are $W_{\pm}$ (six polarisations), $Z$ (three), photon (two) and Higgs (one), total twelve; Goldstones and ghosts are not physical. Because there are no spin-half fields, no colour index and no flavour index, there are no local spin qubits, no colour degeneracy factor $3$, no $\ln3$ colour entropy and no chiral fermion multiplets to supply entanglement carriers. The gauge redundancy cannot store or transmit quantum information, and the entropy $S=-\operatorname{Tr}\rho\ln\rho$ is the bosonic entropy of the twelve modes, with no Fermi–Dirac term. The only conserved physical charge is electric charge from the unbroken $\mathrm{U}(1)_{\mathrm{em}}$, whose generator is $Q=T_3+Y$. There is no multi-qubit, spinor or colour singlet algebra in the informational sector.
 
 ## Five-Sentence Summary
 

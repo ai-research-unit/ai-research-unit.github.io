@@ -21,7 +21,7 @@ The four corners of $\rho$ are $A_{11}=P\rho P$, $A_{12}=P\rho Q$, $A_{21}=Q\rho
 
 **Statement.** For each state, write $\rho$, compute the four corners, their traces, and the nuclear norm $\lVert A_{12}\rVert_{*}$ (the sum of the singular values).
 
-**(a) The Bell state** $\lvert\Phi^{+}\rangle=\tfrac{1}{\sqrt2}(\lvert00\rangle+\lvert11\rangle)$.
+**(a) The Bell state** $\lvert\Phi_{+}\rangle=\tfrac{1}{\sqrt2}(\lvert00\rangle+\lvert11\rangle)$.
 
 $$
 \rho=\frac12
@@ -64,7 +64,7 @@ $$
 
 | state | $\operatorname{tr}A_{11}$ | $\operatorname{tr}A_{22}$ | rank $A_{12}$ | $\lVert A_{12}\rVert_{*}$ | $p_{0}$ |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| $\lvert\Phi^{+}\rangle$ | $\tfrac12$ | $\tfrac12$ | $1$ | $\tfrac12$ | $\tfrac12$ |
+| $\lvert\Phi_{+}\rangle$ | $\tfrac12$ | $\tfrac12$ | $1$ | $\tfrac12$ | $\tfrac12$ |
 | $\lvert00\rangle$ | $1$ | $0$ | $0$ | $0$ | $1$ |
 | $\lvert+\rangle\lvert0\rangle$ | $\tfrac12$ | $\tfrac12$ | $1$ | $\tfrac12$ | $\tfrac12$ |
 | $\lvert10\rangle$ | $0$ | $1$ | $0$ | $0$ | $0$ |
@@ -111,7 +111,7 @@ $$
 
 | state | $\operatorname{Tr}_2\rho$ |
 | --- | --- |
-| $\lvert\Phi^{+}\rangle$ | $\tfrac12\mathrm I$ |
+| $\lvert\Phi_{+}\rangle$ | $\tfrac12\mathrm I$ |
 | $\lvert00\rangle$ | $\operatorname{diag}(1,0)$ |
 | $\lvert+\rangle\lvert0\rangle$ | $\tfrac12\mathrm I$ |
 

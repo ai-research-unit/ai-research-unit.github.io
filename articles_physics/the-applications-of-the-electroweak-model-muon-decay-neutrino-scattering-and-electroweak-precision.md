@@ -1,5 +1,8 @@
 # __The Applications of the Electroweak Model: Muon Decay, Neutrino Scattering and Electroweak Precision__
 
+**Coupling convention.** The corpus unrationalized charges satisfy $e^2=\alpha_u$ and $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$. The rationalized amplitude couplings used in the mass, decay, vertex and gauge-self-interaction displays are $\hat e=2\sqrt2\pi e$, $\hat g=2\sqrt2\pi g$, $\hat g_{\mathrm Y}=2\sqrt2\pi g_{\mathrm Y}$, with $\hat e=\hat g\sin\theta_W=\hat g_{\mathrm Y}\cos\theta_W$. At $M_Z$: $e=0.03527$, $g=0.07335$, $g_{\mathrm Y}=0.04022$ and $\hat e=0.31339$, $\hat g=0.65174$, $\hat g_{\mathrm Y}=0.35742$.
+
+
 ----> <a href="../articles_physics_simplified/the-applications-of-the-electroweak-model-muon-decay-neutrino-scattering-and-electroweak-precision_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
@@ -7,15 +10,15 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 
 ## Introduction
 
-**The claim.** The Electroweak Model's three benchmark applications are muon decay, neutrino–electron scattering, and electroweak precision observables. They determine the Fermi constant $G_F$, measure $\sin^2\theta_W$, and test the tree-level relations $M_W=gv/2$, $M_Z=M_W/\cos\theta_W$, and $\rho=1$. All amplitudes use the four electroweak gauge fields, twelve species with colour multiplicity three on quarks, and one doublet; no colour exchange enters any external amplitude.
+**The claim.** The Electroweak Model's three benchmark applications are muon decay, neutrino–electron scattering, and electroweak precision observables. They determine the Fermi constant $G_F$, measure $\sin^2\theta_W$, and test the tree-level relations $M_W=\hat g\,v/2$, $M_Z=M_W/\cos\theta_W$, and $\rho=1$. All amplitudes use the four electroweak gauge fields, twelve species with colour multiplicity three on quarks, and one doublet; no colour exchange enters any external amplitude.
 
 **The answer.**
 
 $$
 \boxed{\;
-\Gamma(\mu^-\to e^-\bar\nu_e\nu_\mu)=\frac{G_F^2m_\mu^5}{192\pi^3},
+\Gamma(\mu_{-}\to e_{-}\bar\nu_e\nu_\mu)=\frac{G_F^2m_\mu^5}{192\pi^3},
 \qquad
-\frac{G_F}{\sqrt2}=\frac{g^2}{8M_W^2}=\frac{1}{2v^2},
+\frac{G_F}{\sqrt2}=\frac{\hat g^2}{8M_W^2}=\frac{1}{2v^2},
 \qquad
 \sigma(\nu_\mu e)\sim\frac{G_F^2m_eE_\nu}{\pi}\,\big(1-4\sin^2\theta_W+\tfrac{16}{3}\sin^4\theta_W\big).
 \;}
@@ -29,10 +32,10 @@ $$
 \mathcal L_{\mathrm{Fermi}}
 =-\frac{4G_F}{\sqrt2}\sum_\mu\varepsilon_\mu(\bar\nu_\mu\mathbf{g}_\mu P_L\mu)(\bar e\mathbf{g}_\mu P_L\nu_e)+\cdots,
 \qquad
-G_F=\frac{\sqrt2\,g^2}{8M_W^2}=\frac{1}{\sqrt2\,v^2}.
+G_F=\frac{\sqrt2\\,\hat g^2}{8M_W^2}=\frac{1}{\sqrt2\,v^2}.
 $$
 
-The decay rate into $e^-\bar\nu_e\nu_\mu$ is $\Gamma_\mu=G_F^2m_\mu^5/(192\pi^3)$ times phase-space and radiative corrections; using $m_\mu$ and $\Gamma_\mu$ gives $G_F\approx1.0924\times10^{34}$, and hence $v\approx8.0456\times10^{-18}$. The amplitude is a purely leptonic weak process; quarks do not appear, so no colour factor enters. The unbroken theory's $W$ is massless and the contact limit is the $M_W\to\infty$ effective theory matched at $M_W$; this matching is the content of [the effective-theory article](the-effective-theory-of-the-electroweak-model-the-fermi-theory-the-derivative-cut-and-the-matching-at-m-w.html).
+The decay rate into $e_{-}\bar\nu_e\nu_\mu$ is $\Gamma_\mu=G_F^2m_\mu^5/(192\pi^3)$ times phase-space and radiative corrections; using $m_\mu$ and $\Gamma_\mu$ gives $G_F\approx1.0924\times10^{34}$, and hence $v\approx8.0456\times10^{-18}$. The amplitude is a purely leptonic weak process; quarks do not appear, so no colour factor enters. The unbroken theory's $W$ is massless and the contact limit is the $M_W\to\infty$ effective theory matched at $M_W$; this matching is the content of [the effective-theory article](the-effective-theory-of-the-electroweak-model-the-fermi-theory-the-derivative-cut-and-the-matching-at-m-w.html).
 
 ## Neutrino Scattering
 
@@ -53,7 +56,7 @@ Quarks enter through deep-inelastic and elastic neutrino–quark scattering: the
 The tree-level relations are
 
 $$
-M_W=\frac{gv}{2},\qquad M_Z=\frac{M_W}{\cos\theta_W},\qquad
+M_W=\frac{\hat g\,v}{2},\qquad M_Z=\frac{M_W}{\cos\theta_W},\qquad
 \sin^2\theta_W=1-\frac{M_W^2}{M_Z^2},\qquad
 \alpha_u=e^2/(\epsilon_0hc_0)=1/861.023=\frac{g^2s_W^2}{4\pi}.
 $$
@@ -69,9 +72,9 @@ The central relation of the article is
 
 $$
 \boxed{\;
-\Gamma(\mu^-\to e^-\bar\nu_e\nu_\mu)=\frac{G_F^2m_\mu^5}{192\pi^3},
+\Gamma(\mu_{-}\to e_{-}\bar\nu_e\nu_\mu)=\frac{G_F^2m_\mu^5}{192\pi^3},
 \qquad
-\frac{G_F}{\sqrt2}=\frac{g^2}{8M_W^2}=\frac{1}{2v^2},
+\frac{G_F}{\sqrt2}=\frac{\hat g^2}{8M_W^2}=\frac{1}{2v^2},
 \qquad
 \sigma(\nu_\mu e)\sim\frac{G_F^2m_eE_\nu}{\pi}\,\big(1-4\sin^2\theta_W+\tfrac{16}{3}\sin^4\theta_W\big).
 \;}
@@ -81,7 +84,7 @@ The conventions are those fixed at the head of the category: the gauge group is 
 
 **Step 1.** At low momentum transfer the $W$-exchange amplitude reduces to the Fermi contact interaction
 
-**Step 2.** The decay rate into $e^-\bar\nu_e\nu_\mu$ is $\Gamma_\mu=G_F^2m_\mu^5/(192\pi^3)$ times phase-space and radiative corrections; using $m_\mu$ and $\Gamma_\mu$ gives $G_F\approx1.0924\times10^{34}$, and hence $v\approx8.0456\times10^{-18}$. The amplitude is a purely leptonic weak process; quarks do not appear, so no colour factor enters.
+**Step 2.** The decay rate into $e_{-}\bar\nu_e\nu_\mu$ is $\Gamma_\mu=G_F^2m_\mu^5/(192\pi^3)$ times phase-space and radiative corrections; using $m_\mu$ and $\Gamma_\mu$ gives $G_F\approx1.0924\times10^{34}$, and hence $v\approx8.0456\times10^{-18}$. The amplitude is a purely leptonic weak process; quarks do not appear, so no colour factor enters.
 
 **Step 3.** For $\nu_\mu e\to\nu_\mu e$, both $Z$ and $W$ exchanges contribute: the $Z$ graph is flavour-diagonal and has $g_L=\tfrac12$ for the neutrino and $g_L=-\tfrac12+s_W^2$, $g_R=s_W^2$ for the electron; the $W$ graph contributes only to $\nu_e e$ scattering through the charged-current channel. The low-energy cross section has the form
 
@@ -96,15 +99,15 @@ The ledger records what the article counts and how each item enters the action.
 |---|---|---|---|
 | gauge connections | $W_{1},W_{2},W_{3},B$ (four real vectors) | none | kept |
 | fermion species | six quark flavours and six lepton flavours | multiplicity $3$ on quarks only | kept |
-| scalar doublet | $H=(H^+,H^0)^T$, $Y=1/2$ | none | kept |
+| scalar doublet | $H=(H_{+},H_{0})^T$, $Y=1/2$ | none | kept |
 | parameters | $g,g_{\mathrm Y},v,m_h$, nine fermion masses, four CKM parameters | none | $17$ total |
 | colour connection, colour vertex, $\theta_{\mathrm{QCD}}$ | absent | colour not gauged | deleted from the parent |
 
 Applied to this article, the ledger gives: Muon Decay, Neutrino Scattering and Electroweak Precision is counted with the same four gauge connections, twelve fermion species, one doublet and colour multiplicity three on quarks; no colour connection is present.
 
-The count of parameters is stable under the choice of basis. One may use $(g,g_{\mathrm Y},v,m_h)$ or the equivalent broken-phase set $(e,M_W,M_Z,m_h)$ together with the tree-level relations $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$, $M_W=gv/2$ and $M_Z=M_W/\cos\theta_W$. The nine fermion masses and the four CKM parameters are common to both bases. A reader who changes basis must not add a parameter: the bases are invertible at tree level.
+The count of parameters is stable under the choice of basis. One may use $(g,g_{\mathrm Y},v,m_h)$ or the equivalent broken-phase set $(e,M_W,M_Z,m_h)$ together with the tree-level relations $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$, $M_W=\hat g\,v/2$ and $M_Z=M_W/\cos\theta_W$. The nine fermion masses and the four CKM parameters are common to both bases. A reader who changes basis must not add a parameter: the bases are invertible at tree level.
 
-The signs in the ledger follow from the covariant derivative $D_\mu=\partial_\mu-ig\tau_{a}W_{a,\mu}/2-ig_{\mathrm Y}YB_\mu$. The $\mathrm{SU}(2)_L$ generator is $T_{a}=\tau_{a}/2$ and the charge is $Q=T_3+Y$. In the broken basis the photon couples to $eQ$, the $Z$ to $g(T_3-\sin^2\theta_WQ)/\cos\theta_W$, and the $W^\pm$ to $g/\sqrt2$ acting on left-handed doublets. The quark current carries the extra factor three in the sum over degenerate colour copies; it carries no colour matrix.
+The signs in the ledger follow from the covariant derivative $D_\mu=\partial_\mu-ig\tau_{a}W_{a,\mu}/2-ig_{\mathrm Y}YB_\mu$. The $\mathrm{SU}(2)_L$ generator is $T_{a}=\tau_{a}/2$ and the charge is $Q=T_3+Y$. In the broken basis the photon couples to $eQ$, the $Z$ to $g(T_3-\sin^2\theta_WQ)/\cos\theta_W$, and the $W_{\pm}$ to $g/\sqrt2$ acting on left-handed doublets. The quark current carries the extra factor three in the sum over degenerate colour copies; it carries no colour matrix.
 
 ## Limits and Special Cases
 The article's statement is stable under the standard limiting operations of the category, and each limit removes a definite piece.
@@ -144,7 +147,7 @@ The article does not derive the numerical values of the couplings or masses; it 
 | $\theta_W$ | weak mixing angle, $\tan\theta_W=g_{\mathrm Y}/g$ |
 | $H$, $v$ | scalar doublet and vacuum value, $v^2=\mu^2/\lambda$ |
 | $Q_L,u_R,d_R,L_L,e_R$ | chiral fermion fields; quark rows carry colour multiplicity $3$ |
-| $Y^u,Y^d,Y^e$ | three $3\times3$ Yukawa matrices |
+| $Y_{u},Y_{d},Y_{e}$ | three $3\times3$ Yukawa matrices |
 | $n_f$ | colour multiplicity, $3$ for quarks and $1$ for leptons |
 
 ## Summary
@@ -160,7 +163,7 @@ The parent Standard Model Lagrangian remains intact. This category deletes the g
 
 ## Checks
 
-1. Muon decay: $\Gamma_\mu=G_F^2m_\mu^5/(192\pi^3)$; $G_F/\sqrt2=g^2/(8M_W^2)=1/(2v^2)$.
+1. Muon decay: $\Gamma_\mu=G_F^2m_\mu^5/(192\pi^3)$; $G_F/\sqrt2=\hat g^2/(8M_W^2)=1/(2v^2)$.
 2. Neutrino scattering: $Z$ and $W$ exchange, $g_L=-1/2+s_W^2$, $g_R=s_W^2$ for the electron; $\nu_\mu e$ has no charged-current graph.
 3. Quark currents carry factor $3$; no colour exchange or QCD correction.
 4. Precision inputs $(2\pi\alpha_u,M_Z,G_F)$ determine tree-level $M_W$ and $\sin^2\theta_W$.

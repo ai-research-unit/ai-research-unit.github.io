@@ -1,5 +1,6 @@
 # __The Hyperfine Splitting as a Corner-Only Number: $3.692\times10^{-21}$ and the Scaling That Fails__
 
+
 ----> <a href="../articles_physics_simplified/the-hyperfine-splitting-as-a-corner-only-number-three-point-six-nine-two-times-ten-to-the-minus-twenty-one-and-the-scaling-that-fails_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 

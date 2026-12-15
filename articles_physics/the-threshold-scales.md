@@ -1,5 +1,10 @@
 # __The Threshold Scales: One Restructuring, the Bound from $K_L\to\mu e$, and Four Routes to a Value__
 
+**Coupling convention.** The corpus unrationalized charges satisfy $e^2=\alpha_u$ and $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$. The rationalized amplitude couplings used in the mass, decay, vertex and gauge-self-interaction displays are $\hat e=2\sqrt2\pi e$, $\hat g=2\sqrt2\pi g$, $\hat g_{\mathrm Y}=2\sqrt2\pi g_{\mathrm Y}$, with $\hat e=\hat g\sin\theta_W=\hat g_{\mathrm Y}\cos\theta_W$. At $M_Z$: $e=0.03527$, $g=0.07335$, $g_{\mathrm Y}=0.04022$ and $\hat e=0.31339$, $\hat g=0.65174$, $\hat g_{\mathrm Y}=0.35742$.
+
+**Model coupling normalization.** The primordial and left–right model couplings $g_4$, $g_L$ and $g_R$ are rationalized amplitude gauge couplings, with $\alpha_i=g_i^{2}/(4\pi)$ (the same convention as QCD's $\alpha_s=g_s^{2}/(4\pi)$). They are distinct from the corpus unrationalized electromagnetic charge symbols $e,g,g_{\mathrm Y}$ and therefore do not take the hat used in the Standard Model amplitude conversion; every mass display using $g_4$, $g_L$ or $g_R$ is already in this model amplitude normalization.
+
+
 ----> <a href="../articles_physics_simplified/the-threshold-scales_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
@@ -73,7 +78,7 @@ One table, one unit, descending. Every scale the model has, with what fixes it a
 
 | scale | value | what fixes it | group at that scale | what is heavy |
 | --- | --- | --- | --- | --- |
-| $M_{\mathrm{P}}$ | $0.3921$ | — | $\mathrm{SU}(4)$ | nothing: sixteen scalars at $\mu_{\Xi}$, fifteen vectors massless |
+| $m_P$ | $1$ | — | $\mathrm{SU}(4)$ | nothing: sixteen scalars at $\mu_{\Xi}$, fifteen vectors massless |
 | $M_{\mathrm{VR}}$ | $8.169\times10^{-15}$ | $\alpha_4=\alpha_s$ | $\mathrm{SU}(4)\to3\text{-}2\text{-}2\text{-}1$ at the point; $3\text{-}2\text{-}1$ below | the breaking; no width |
 | $M_{X}$ | $7.614\times10^{-15}$ | $4g_4v_C$ | $3\text{-}2\text{-}1$ | the six vectors |
 | $v_{C}$ | $2.222\times10^{-15}$ | $M_X/(4g_4)$ | $3\text{-}2\text{-}1$ | the condensate's magnitude |
@@ -92,7 +97,7 @@ Three statements the table carries, and each is a correction of a reading that i
 
 One equation, one number, no freedom.
 
-**2.1 The relation.** $v=(\sqrt2\,G_F)^{-1/2}$, and $M_W=\tfrac12 g v$, $M_Z=\tfrac12\sqrt{g^{2}+g_Y^{2}}\,v$. The measurement of $G_F$ fixes $v$; the measurement of $M_Z$ fixes the combination of couplings; the two together give $M_W$ a value and an error bar.
+**2.1 The relation.** $v=(\sqrt2\,G_F)^{-1/2}$, and $M_W=\tfrac12\hat g\,v$, $M_Z=\tfrac12\sqrt{\hat g^2+\hat g_{\mathrm Y}^2}\,v$. The measurement of $G_F$ fixes $v$; the measurement of $M_Z$ fixes the combination of couplings; the two together give $M_W$ a value and an error bar.
 
 2.2 Why this one is different. The other two scales come from vacuum expectation values that nothing measures directly. $v$ comes from a rate, and the rate is measured to a precision that makes $v$ one of the best-known numbers in the subject.
 
@@ -120,7 +125,7 @@ One vacuum, one breaking, two factors at once. Argued in full in [The Matching a
 
 5.2 The consequence for counting. One restructuring, one point and one interval: $\mathrm{SU}(4)$ above, $3$-$2$-$2$-$1$ at the point, $3$-$2$-$1$ below. The massless vectors read $15\to12\to12\to9$: fifteen above, twelve at the point (nine of the kernel and three of $\mathrm{SU}(2)_L$), twelve in the interval, nine below $v$. Six of the fifteen become heavy at $32v_C^{2}$, and three right vectors become heavy at the same scale.
 
-5.3 The consequence for the bounds. The bound on $M_{\mathrm{VR}}$ is a bound on $M_X$, and the minimal content has no second heavy *scale* to bound. The right triplet $W_R^\pm,Z_R$ sits at $M_{\mathrm{VR}}$ itself, so the same bound covers it up to the coupling ratio $M_X/M_{W_R}=8g_4/g_R$.
+5.3 The consequence for the bounds. The bound on $M_{\mathrm{VR}}$ is a bound on $M_X$, and the minimal content has no second heavy *scale* to bound. The right triplet $W_{R,\pm},Z_R$ sits at $M_{\mathrm{VR}}$ itself, so the same bound covers it up to the coupling ratio $M_X/M_{W_R}=8g_4/g_R$.
 
 ## What Would Fix a Scale Rather Than Bound It
 

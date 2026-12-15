@@ -1,5 +1,6 @@
 # __Two Couplings, One Corner: $\alpha_s/\pi$ Sets Every Mixed Budget__
 
+
 ----> <a href="../articles_physics_simplified/two-couplings-one-corner-alpha-s-over-pi-sets-every-mixed-budget_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 

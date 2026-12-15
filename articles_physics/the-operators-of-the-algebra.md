@@ -44,7 +44,7 @@ Boundaries. The algebra and its centre are *Introduction to the Algebra of Biqua
 | the side as a label, the structure isomorphism, the swap, its two eigenspaces, the proof that no multiplicative sign separates the images | [Operator Chirality on the Biquaternion Algebra](../articles_maths/operator-chirality-on-the-biquaternion-algebra.html) |
 | the four adjoints, the five families, the self-adjointness table, the sector criterion and the failure of the four non-Hermitian families | [Adjoint Pair of $L$ and $R$ Operators](../articles_maths/adjoint-pair-of-l-and-r-operators.html) |
 | the Hermitian pair as two equations on one unknown, the transposition of the right member, the one-side pair and its second-order closure | [The Hermitian Pair of Operators Acting on One Side](../articles_maths/the-hermitian-pair-of-operators-acting-on-one-side.html) |
-| the real cone $\mathrm{Hp}_{\tilde Q}$, its multiplicativity, its spectrum $\eta_i\bar\eta_j$, its image $CO^{+}(1,3)$ | [The Hermitian Pair of Operators Acting on Two Sides](../articles_maths/the-hermitian-pair-of-operators-acting-on-two-sides.html) |
+| the real cone $\mathrm{Hp}_{\tilde Q}$, its multiplicativity, its spectrum $\eta_i\bar\eta_j$, its image $CO_{+}(1,3)$ | [The Hermitian Pair of Operators Acting on Two Sides](../articles_maths/the-hermitian-pair-of-operators-acting-on-two-sides.html) |
 | the three operators of the polar word, the doubling rule, the four-sector table of rank, spectrum, Jordan type and image | [Introduction to the Operators on the Four Sectors](../articles_maths/introduction-to-the-operators-on-the-four-sectors.html) |
 | the case-by-case computation of the eight sectors, one one-sided and one two-sided for each | [One-Sided Operators on the N-Regular Sector](../articles_maths/one-sided-operators-on-the-n-regular-sector.html) and its seven companions |
 | the pair $(A,B)$ of matrices, the Kronecker display $B^{\mathsf T}\otimes A$, the rank formula, the composition and the inverse | [$M_2(\mathbb{C})$ Pauli Representation : Operators](../articles_maths/m2c-pauli-representation-operators.html) |
@@ -74,7 +74,7 @@ The adjoints. Four adjoints and five families, the fifth being the Krein pair, w
 
 The sectors. $T_{\tilde Q,k\tilde Q^{*}}$ keeps both sectors exactly for real $\digamma_{\mathrm{scl}}$; a one-sided operator keeps a sector only for a real scalar. The Hermitian pair keeps both for every parameter.
 
-The Hermitian pair. $\mathrm{Hp}_{\tilde Q}=T_{\tilde Q,\tilde Q^{*}}$ is multiplicative, has spectrum $\{\eta_i\bar\eta_j\}$, trace $4\lvert Q_t\rvert^{2}$, determinant $\lvert N\rvert^{4}$, value $H(\tilde Q)$ at the identity, is singular exactly on the cone, and covers the group $CO^{+}(1,3)$ on the invertibles.
+The Hermitian pair. $\mathrm{Hp}_{\tilde Q}=T_{\tilde Q,\tilde Q^{*}}$ is multiplicative, has spectrum $\{\eta_i\bar\eta_j\}$, trace $4\lvert Q_t\rvert^{2}$, determinant $\lvert N\rvert^{4}$, value $H(\tilde Q)$ at the identity, is singular exactly on the cone, and covers the group $CO_{+}(1,3)$ on the invertibles.
 
 The matrix image. In the two-dimensional model a two-sided operator is the single Kronecker product $B^{\mathsf T}\otimes A$; the second slot enters transposed because the opposite algebra is the transposed one; the spectrum is the pairwise product of the two slot spectra; and the swap of the slots is the flip of the two factors.
 
@@ -420,7 +420,7 @@ $$
 
 The operator that marks the massless wall by its singularity is the operator that measures the amplitude, and the two statements are one.
 
-The singularity and the image. The pair is singular exactly on the zero-divisor cone and invertible off it, with inverse $\mathrm{Hp}_{\tilde Q^{-1}}$. On the invertibles the family covers the conformal orthochronous group $CO^{+}(1,3)$ of the quaternionic form, which the source article proves: the congruence is the Lorentz action together with the scale.
+The singularity and the image. The pair is singular exactly on the zero-divisor cone and invertible off it, with inverse $\mathrm{Hp}_{\tilde Q^{-1}}$. On the invertibles the family covers the conformal orthochronous group $CO_{+}(1,3)$ of the quaternionic form, which the source article proves: the congruence is the Lorentz action together with the scale.
 
 **The one statement that covers the section.** Of the five families, this is the only one that is a map of the state space into itself for every parameter, the only one that keeps both sectors, and the only one whose singularity is the massless wall.
 

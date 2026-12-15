@@ -1,5 +1,6 @@
 # __Meson Mixing, Rare Decays and the Unitarity Triangle as a Closure Test__
 
+
 ----> <a href="../articles_physics_simplified/meson-mixing-rare-decays-and-the-unitarity-triangle-as-a-closure-test_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
@@ -23,12 +24,12 @@ The order. The two-level system, then the box and GIM, then the charm prediction
 
 ## The Neutral Meson as a Two-Level System
 
-The states. A neutral meson that can turn into its antiparticle — $K^0$–$\bar K^0$, $B^0$–$\bar B^0$, $B_s^0$–$\bar B_s^0$, $D^0$–$\bar D^0$ — is a two-state system described by a non-Hermitian effective Hamiltonian,
+The states. A neutral meson that can turn into its antiparticle — $K_{0}$–$\bar K_{0}$, $B_{0}$–$\bar B_{0}$, $B_{s,0}$–$\bar B_{s,0}$, $D_{0}$–$\bar D_{0}$ — is a two-state system described by a non-Hermitian effective Hamiltonian,
 
 $$
-i\frac{d}{dt}\begin{pmatrix}\lvert P^0\rangle\\ \lvert\bar P^0\rangle\end{pmatrix}
-=\left[\begin{pmatrix}M&M_{12}\\M_{12}^{*}&M\end{pmatrix}-\frac{i}{2}\begin{pmatrix}\Gamma&\Gamma_{12}\Gamma_{12}^{*}&\Gamma\end{pmatrix}\right]
-\begin{pmatrix}\lvert P^0\rangle\\ \lvert\bar P^0\rangle\end{pmatrix},
+i\frac{d}{dt}\begin{pmatrix}\lvert P_{0}\rangle\\ \lvert\bar P_{0}\rangle\end{pmatrix}
+=\left[\begin{pmatrix}M&M_{12}\M_{12}^{*}&M\end{pmatrix}-\frac{i}{2}\begin{pmatrix}\Gamma&\Gamma_{12}\Gamma_{12}^{*}&\Gamma\end{pmatrix}\right]
+\begin{pmatrix}\lvert P_{0}\rangle\\ \lvert\bar P_{0}\rangle\end{pmatrix},
 $$
 
 with $M_{12}$ and $\Gamma_{12}$ the dispersive and absorptive mixing amplitudes. The eigenvalues are
@@ -51,9 +52,9 @@ The three systems, with numbers.
 
 | System | $\delta m$ | $x=\delta m/\Gamma$ | $\delta m/m$ | $\chi$ (wrong-sign fraction) |
 |---|---|---|---|---|
-| $K^0$ | $7.153\times10^{-34}$ | $0.474$ | $7.0\times10^{-15}$ | — ($K_S$, $K_L$ have different lifetimes) |
-| $B^0_d$ | $6.845\times10^{-32}$ | $0.769$ | $6.3\times10^{-14}$ | $0.1859$ |
-| $B^0_s$ | $2.400\times10^{-30}$ | ${26.8}$ | $2.2\times10^{-12}$ | $0.4993$ |
+| $K_{0}$ | $7.153\times10^{-34}$ | $0.474$ | $7.0\times10^{-15}$ | — ($K_S$, $K_L$ have different lifetimes) |
+| $B_{0,d}$ | $6.845\times10^{-32}$ | $0.769$ | $6.3\times10^{-14}$ | $0.1859$ |
+| $B_{0,s}$ | $2.400\times10^{-30}$ | ${26.8}$ | $2.2\times10^{-12}$ | $0.4993$ |
 
 The wrong-sign fraction is
 
@@ -61,7 +62,7 @@ $$
 \chi=\frac{x^2}{2(1+x^2)} ,
 $$
 
-which is the probability that a meson produced as $P^0$ decays as $\bar P^0$ after the oscillation has been integrated over. Its ceiling is $\tfrac12$, reached when $x\gg1$.
+which is the probability that a meson produced as $P_{0}$ decays as $\bar P_{0}$ after the oscillation has been integrated over. Its ceiling is $\tfrac12$, reached when $x\gg1$.
 
 What the $B_s$ number says. $\chi_s=0.4993$ against a ceiling of $0.5$: the $B_s$ oscillates so fast that by the time it decays it has, to three decimal places, forgotten which flavour it was born with. This is not a curiosity. It is why $B_s$ mixing is measured as a *frequency* rather than as a counting asymmetry, and why the measurement needs a vertex detector with proper-time resolution far below $1/\delta m_s\approx4.44\times10^{29}$.
 
@@ -151,7 +152,7 @@ The status today. The charm loop is now a precision input rather than a predicti
 
 ## The Kaon System
 
-The two eigenstates, and why they are so different. $K_S$ and $K_L$ differ in mass by $1.144\times10^{-34}$ and in lifetime by a factor of ${580}$ ($6.623\times10^{32}$ against $3.789\times10^{35}$). The lifetime difference is not a small perturbation: it comes from the nearly complete cancellation of the $K^0\to\pi\pi$ amplitude by the GIM-suppressed box contribution, so $K_S$ decays to two pions and $K_L$ cannot (it is CP-forbidden) and must go to three.
+The two eigenstates, and why they are so different. $K_S$ and $K_L$ differ in mass by $1.144\times10^{-34}$ and in lifetime by a factor of ${580}$ ($6.623\times10^{32}$ against $3.789\times10^{35}$). The lifetime difference is not a small perturbation: it comes from the nearly complete cancellation of the $K_{0}\to\pi\pi$ amplitude by the GIM-suppressed box contribution, so $K_S$ decays to two pions and $K_L$ cannot (it is CP-forbidden) and must go to three.
 
 The three CP observables.
 
@@ -177,11 +178,11 @@ so $\varepsilon_K$ is proportional to the altitude of the triangle. Its measurem
 
 What the numbers are, and what sets them. The three systems' splittings differ by the internal quark mass squared and by the meson decay constant squared:
 
-| System | Internal quarks | $f_P^2 B^{}_{P}$ | $\delta m$ |
+| System | Internal quarks | $f_P^2 B_{P}$ | $\delta m$ |
 |---|---|---|---|
-| $K^0$ | $u,c,t$ (charm dominates) | $f_K^2B_K$ | $7.16\times10^{-34}$ |
-| $B^0_d$ | $t$ dominates | $f_{B_d}^2B_{B_d}$ | $6.85\times10^{-32}$ |
-| $B^0_s$ | $t$ dominates | $f_{B_s}^2B_{B_s}$ | $2.40\times10^{-30}$ |
+| $K_{0}$ | $u,c,t$ (charm dominates) | $f_K^2B_K$ | $7.16\times10^{-34}$ |
+| $B_{0,d}$ | $t$ dominates | $f_{B_d}^2B_{B_d}$ | $6.85\times10^{-32}$ |
+| $B_{0,s}$ | $t$ dominates | $f_{B_s}^2B_{B_s}$ | $2.40\times10^{-30}$ |
 
 Read down the table: the kaon's small splitting is charm's, the $B$'s large splittings are the top's, and the ratio between the two $B$ systems is almost purely the SU(3) breaking of the decay constant, because both are top-dominated and the CKM factors $V_{tb}V_{td}$ and $V_{tb}V_{ts}$ differ by the known ratio $V_{td}/V_{ts}$.
 
@@ -343,7 +344,7 @@ The ledger.
 
 | Item | Status |
 |---|---|
-| $K^0$–$\bar K^0$, $B^0$–$\bar B^0$, $B_s$–$\bar B_s$ as two-level systems | **Imported** formalism; the two-level structure representable in the spinor module |
+| $K_{0}$–$\bar K_{0}$, $B_{0}$–$\bar B_{0}$, $B_s$–$\bar B_s$ as two-level systems | **Imported** formalism; the two-level structure representable in the spinor module |
 | $\delta m=2\lvert M_{12}\rvert$, $x=\delta m/\Gamma$, $\chi=x^2/2(1+x^2)$ | **Imported**; recomputed here for three systems |
 | The box diagram and the Inami–Lim functions | **Imported** |
 | GIM as unitarity plus non-centrality of the mass operator | **Framework reading** of an imported mechanism |

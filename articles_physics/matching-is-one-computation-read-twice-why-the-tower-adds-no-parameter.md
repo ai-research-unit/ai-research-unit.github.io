@@ -1,5 +1,8 @@
 # __Matching Is One Computation Read Twice: Why the Tower Adds No Parameter__
 
+**Coupling convention.** The corpus unrationalized charges satisfy $e^2=\alpha_u$ and $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$. The rationalized amplitude couplings used in the mass, decay, vertex and gauge-self-interaction displays are $\hat e=2\sqrt2\pi e$, $\hat g=2\sqrt2\pi g$, $\hat g_{\mathrm Y}=2\sqrt2\pi g_{\mathrm Y}$, with $\hat e=\hat g\sin\theta_W=\hat g_{\mathrm Y}\cos\theta_W$. At $M_Z$: $e=0.03527$, $g=0.07335$, $g_{\mathrm Y}=0.04022$ and $\hat e=0.31339$, $\hat g=0.65174$, $\hat g_{\mathrm Y}=0.35742$.
+
+
 ----> <a href="../articles_physics_simplified/matching-is-one-computation-read-twice-why-the-tower-adds-no-parameter_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
@@ -123,8 +126,8 @@ $$
 \frac{g^{2}}{q^{2}-m_W^{2}}=-\frac{g^{2}}{m_W^{2}}-\frac{g^{2}q^{2}}{m_W^{4}}-\cdots
 $$
 
-**The first term.** The constant term is the dimension-six Fermi coefficient, $G_F/\sqrt2=g^{2}/(8m_W^{2})$. With
-$g=0.65$ and $m_W=2.63\times10^{-18}$, it gives $G_F=1.09\times10^{34}$.
+**The first term.** The constant term is the dimension-six Fermi coefficient, $G_F/\sqrt2=\hat g^2/(8m_W^2)$. With
+$\hat g=0.65$ and $m_W=2.63\times10^{-18}$, it gives $G_F=1.09\times10^{34}$.
 
 **The second term.** The $q^{2}/m_W^{4}$ term is a dimension-eight coefficient. It is not an independent number; it
 is the same $g$ and $m_W$ in the next term of the same expansion.

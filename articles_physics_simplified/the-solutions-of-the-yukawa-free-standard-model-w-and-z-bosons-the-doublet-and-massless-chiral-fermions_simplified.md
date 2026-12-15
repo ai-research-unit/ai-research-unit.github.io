@@ -1,14 +1,17 @@
 # __The Solutions of the Yukawa-Free Standard Model: W and Z Bosons, the Doublet and Massless Chiral Fermions__ (simplified)
 
+**Coupling convention.** The corpus unrationalized charges satisfy $e^2=\alpha_u$ and $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$; the rationalized amplitude couplings used in the mass, decay, vertex and gauge-self-interaction displays are $\hat e=2\sqrt2\pi e$, $\hat g=2\sqrt2\pi g$, $\hat g_{\mathrm Y}=2\sqrt2\pi g_{\mathrm Y}$, so $\hat e=\hat g\sin\theta_W=\hat g_{\mathrm Y}\cos\theta_W$.
+
+
 ----> <a href="../articles_physics/the-solutions-of-the-yukawa-free-standard-model-w-and-z-bosons-the-doublet-and-massless-chiral-fermions.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** The solutions are massive $W^\pm$ and $Z$, massless photon and gluons, the Higgs radial mode and massless chiral fermions; three Goldstones are eaten and no fermion mass threshold exists.
+**Claim.** The solutions are massive $W_{\pm}$ and $Z$, massless photon and gluons, the Higgs radial mode and massless chiral fermions; three Goldstones are eaten and no fermion mass threshold exists.
 
 ## The Load-Bearing Ideas
 
 1. **Vacuum.** $H=(0,v/\sqrt2)^T$ breaks electroweak symmetry; radial mode has $m_h$.
-2. **Vectors.** $W^\pm$, $Z$ Proca solutions; photon and gluons massless with two helicities.
+2. **Vectors.** $W_{\pm}$, $Z$ Proca solutions; photon and gluons massless with two helicities.
 3. **Goldstones.** Eaten as longitudinal vector modes.
 4. **Fermions.** Massless Weyl solutions, two helicities each, $90$ states total; no rest frame.
 5. **Topology.** Sphaleron changes Chern–Simons number, but there is no baryon current in the category.
@@ -22,13 +25,13 @@ In the free limit the Higgs and vector modes are plane waves with $\omega_k=\sqr
 
 $$
 \boxed{\;
-W^\pm,Z:\ \text{massive Proca};\quad A,G_{A}:\ \text{massless Maxwell/Yang--Mills};\quad
+W_{\pm},Z:\ \text{massive Proca};\quad A,G_{A}:\ \text{massless Maxwell/Yang--Mills};\quad
 h:\ (\partial^2+m_h^2)h=0;\quad \psi_f:\ \mathbf D\psi_f=0.\;}
 $$
 
 ## Additional Review Points
 
-- The massive vector solutions satisfy $(\partial^2+M_W^2)W^\pm_\mu=0$ and $(\partial^2+M_Z^2)Z_\mu=0$ in $R_\xi$ gauge, with gauge-dependent Goldstone and ghost contributions cancelling physically.
+- The massive vector solutions satisfy $(\partial^2+M_W^2)W_{\pm,\mu}=0$ and $(\partial^2+M_Z^2)Z_\mu=0$ in $R_\xi$ gauge, with gauge-dependent Goldstone and ghost contributions cancelling physically.
 - The Higgs solution is $h(x)=\int\frac{d^3k}{(2\pi)^3\sqrt{2\omega_k}}(a_{\mathbf k}e^{-ikx}+a_{\mathbf k}^\dagger e^{ikx})$ with $\omega_k=\sqrt{\mathbf k^2+m_h^2}$.
 - The fermion solutions are massless chiral Weyl waves with helicity $\pm1/2$; particle and antiparticle are distinct and there is no Dirac mass gap.
 - The photon and gluons have two transverse polarisations each; the eight gluons carry colour and the photon is colour-neutral.
@@ -36,9 +39,9 @@ $$
 
 ## Key Checks and Limits
 
-**Derivation snapshot.** Solve the free Proca equations for $W^\pm_\mu$ and $Z_\mu$: each massive vector has three polarisations with dispersion $\omega_{\mathbf k}=\sqrt{\mathbf k^2+M^2}$. Solve Maxwell for the photon and linearised Yang–Mills for the gluons: two transverse polarisations with $\omega_{\mathbf k}=|\mathbf k|$. Solve $(\partial^2+m_h^2)h=0$: one real scalar mode with $\omega_{\mathbf k}=\sqrt{\mathbf k^2+m_h^2}$. Solve the massless Weyl equation $\mathbf D\psi_f=0$: each Weyl component has two helicity states with $\omega_{\mathbf k}=|\mathbf k|$. Account for the Goldstones: three would-be Goldstone modes are eaten by $W^\pm$ and $Z$ and provide the longitudinal polarisations. Verify the broken-phase particle content and total degrees of freedom: $118$ states, unchanged from the symmetric phase.
+**Derivation snapshot.** Solve the free Proca equations for $W_{\pm,\mu}$ and $Z_\mu$: each massive vector has three polarisations with dispersion $\omega_{\mathbf k}=\sqrt{\mathbf k^2+M^2}$. Solve Maxwell for the photon and linearised Yang–Mills for the gluons: two transverse polarisations with $\omega_{\mathbf k}=|\mathbf k|$. Solve $(\partial^2+m_h^2)h=0$: one real scalar mode with $\omega_{\mathbf k}=\sqrt{\mathbf k^2+m_h^2}$. Solve the massless Weyl equation $\mathbf D\psi_f=0$: each Weyl component has two helicity states with $\omega_{\mathbf k}=|\mathbf k|$. Account for the Goldstones: three would-be Goldstone modes are eaten by $W_{\pm}$ and $Z$ and provide the longitudinal polarisations. Verify the broken-phase particle content and total degrees of freedom: $118$ states, unchanged from the symmetric phase.
 
-**Counting check.** The solutions are labelled by $M_W=gv/2$, $M_Z=\sqrt{g^2+g_{\mathrm Y}^2}v/2$ and $m_h=\sqrt{2\lambda}v$, while $m_f=0$ for all fermions and $M_A=M_{\text{gluon}}=0$. The fields are twelve gauge bosons, $45$ massless Weyl components and one complex scalar doublet; all Yukawa matrices vanish.
+**Counting check.** The solutions are labelled by $M_W=\hat g\,v/2$, $M_Z=\sqrt{\hat g^2+\hat g_{\mathrm Y}^2}\,v/2$ and $m_h=\sqrt{2\lambda}v$, while $m_f=0$ for all fermions and $M_A=M_{\text{gluon}}=0$. The fields are twelve gauge bosons, $45$ massless Weyl components and one complex scalar doublet; all Yukawa matrices vanish.
 
 **Limit check.** Restoring the Yukawa matrices gives each fermion a rest frame and turns the massless Weyl solutions into massive Dirac solutions. Deleting the weak and scalar sectors leaves the QCD+QED solutions: massless gluons, photon, quarks and charged leptons with no Higgs. Taking the free limit removes interactions; the mode solutions remain free plane waves with independent bosonic masses.
 
@@ -50,7 +53,7 @@ $$
 
 The full article defines every symbol, writes the expanded equations and vertices, separates the classical density from the promoted quantum action where relevant, and states the parameter ledger, the sign conventions and the limits that connect this slot to the parent Standard Model and to the neighbouring categories. The simplified version keeps those load-bearing facts and compresses the derivation; it does not introduce a different convention.
 
-**Parent and neighbour check.** Mode spectrum: massive and massless solutions — $W^\pm,Z,h$ massive; photon, gluons and massless chiral fermions; Goldstones eaten. Fermion thresholds: massless dispersion and mixing — no fermion mass threshold and no physical flavour mixing. Restoring Yukawa couplings gives the Standard Model parent with massive fermions; deleting fields or interactions gives the QCD+QED, Bosonic Electroweak, Yukawa-free Electroweak or Free Layer boundary described above. The massless chiral fermions remain unless explicitly deleted, so the gauge beta functions keep their fermion-loop contributions whenever the corresponding gauge group and matter are present.
+**Parent and neighbour check.** Mode spectrum: massive and massless solutions — $W_{\pm},Z,h$ massive; photon, gluons and massless chiral fermions; Goldstones eaten. Fermion thresholds: massless dispersion and mixing — no fermion mass threshold and no physical flavour mixing. Restoring Yukawa couplings gives the Standard Model parent with massive fermions; deleting fields or interactions gives the QCD+QED, Bosonic Electroweak, Yukawa-free Electroweak or Free Layer boundary described above. The massless chiral fermions remain unless explicitly deleted, so the gauge beta functions keep their fermion-loop contributions whenever the corresponding gauge group and matter are present.
 
 ## Five-Sentence Summary
 

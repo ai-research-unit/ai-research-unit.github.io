@@ -1,5 +1,8 @@
 # __Fixing the Representative in the Electroweak Theory: $R_\xi$ Conditions, Ghosts and the Goldstone Equivalence Theorem__
 
+**Coupling convention.** The corpus unrationalized charges satisfy $e^2=\alpha_u$ and $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$. The rationalized amplitude couplings used in the mass, decay, vertex and gauge-self-interaction displays are $\hat e=2\sqrt2\pi e$, $\hat g=2\sqrt2\pi g$, $\hat g_{\mathrm Y}=2\sqrt2\pi g_{\mathrm Y}$, with $\hat e=\hat g\sin\theta_W=\hat g_{\mathrm Y}\cos\theta_W$. At $M_Z$: $e=0.03527$, $g=0.07335$, $g_{\mathrm Y}=0.04022$ and $\hat e=0.31339$, $\hat g=0.65174$, $\hat g_{\mathrm Y}=0.35742$.
+
+
 ----> <a href="../articles_physics_simplified/fixing-the-representative-in-the-electroweak-theory-r-xi-conditions-ghosts-and-the-goldstone-equivalence-theorem_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
@@ -63,12 +66,12 @@ A single scalar function of the fields, one for each generator, set to zero:
 $$
 G_{a}=\sum_{\imath}\frac{\partial W_{a,\imath}}{\partial R_{\imath}}-\zeta M_W\xi_{a} ,
 \qquad
-G^{Z}=\sum_{\imath}\frac{\partial Z_{\imath}}{\partial R_{\imath}}-\zeta M_Z\xi_{0} ,
+G_{Z}=\sum_{\imath}\frac{\partial Z_{\imath}}{\partial R_{\imath}}-\zeta M_Z\xi_{0} ,
 \qquad
 G_{A}=\sum_{\imath}\frac{\partial A_{\imath}}{\partial R_{\imath}} .
 $$
 
-The Faddeev–Popov identity inserts unity as $1=\mathcal{J}_{\mathrm{FP}}[A]\int\mathcal{D}U\,\delta(G[A^{U}])$, and the $\delta$-functional is then traded for a Gaussian weight $-\frac{1}{2\zeta}\sum_a(G_{a})^2$, which is the term displayed in the introduction. The determinant $\mathcal{J}_{\mathrm{FP}}$ that the identity produces is the ghost sector, and §*The Ghost Sector and Its Weights* writes it.
+The Faddeev–Popov identity inserts unity as $1=\mathcal{J}_{\mathrm{FP}}[A]\int\mathcal{D}U\,\delta(G[A_{U}])$, and the $\delta$-functional is then traded for a Gaussian weight $-\frac{1}{2\zeta}\sum_a(G_{a})^2$, which is the term displayed in the introduction. The determinant $\mathcal{J}_{\mathrm{FP}}$ that the identity produces is the ghost sector, and §*The Ghost Sector and Its Weights* writes it.
 
 The first two entries are chosen, and the third is the ordinary Lorenz condition. The $-\zeta M_W\xi_{a}$ insertion is the one addition that the electroweak theory makes to the Yang–Mills functional of *The Yang–Mills Path Integral and the Faddeev–Popov Procedure*, and it is the whole of the difference: in the pure-connection theory the functional is $\partial\cdot A$ alone.
 
@@ -153,8 +156,8 @@ The ghost masses follow the Goldstone masses.
 
 | Ghost pair | Multiplicity | Mass$^2$ | Note |
 |---|---|---|---|
-| $c_{\pm},\bar c^{\,\pm}$ | $2$ | $\zeta M_W^2$ | one per charged Goldstone |
-| $c^{Z},\bar c^{\,Z}$ | $1$ | $\zeta M_Z^2$ | the neutral massive one |
+| $c_{\pm},\bar c_{\pm}$ | $2$ | $\zeta M_W^2$ | one per charged Goldstone |
+| $c_{Z},\bar c_{Z}$ | $1$ | $\zeta M_Z^2$ | the neutral massive one |
 | $c_{A},\bar c_{A}$ | $1$ | $0$ | massless, because $\mathrm{U}(1)_{\mathrm{em}}$ is unbroken |
 
 Written in the unbroken basis the neutral ghost mass matrix is
@@ -321,11 +324,11 @@ The theorem is the dynamical counterpart of the counting. The count is $12=12$: 
 
 ## The Numbers
 
-$M_W=2.626\times10^{-18}$ and $M_Z=2.980\times10^{-18}$. The tree-level values from the couplings $g=0.65174$ and $g_{\mathrm Y}=0.3574$ with $v=8.046\times10^{-18}$ are $2.622\times10^{-18}$ and $2.990\times10^{-18}$; the difference is the radiative correction and is not an artefact of the representative.
+$M_W=2.626\times10^{-18}$ and $M_Z=2.980\times10^{-18}$. The tree-level values from the couplings $\hat g=2\sqrt2\pi g=0.65174$ and $\hat g_{\mathrm Y}=2\sqrt2\pi g_{\mathrm Y}=0.3574$ (corpus charges $g=0.07335$, $g_{\mathrm Y}=0.04022$) with $v=8.046\times10^{-18}$ are $2.622\times10^{-18}$ and $2.990\times10^{-18}$; the difference is the radiative correction and is not an artefact of the representative.
 
 At the three standard makes the local Goldstone and ghost masses are these.
 
-| Condition | $\zeta$ | $M_{\xi_{\pm}}=M_{c_{\pm}}$ | $M_{\xi_{0}}=M_{c^Z}$ |
+| Condition | $\zeta$ | $M_{\xi_{\pm}}=M_{c_{\pm}}$ | $M_{\xi_{0}}=M_{c_{Z}}$ |
 |---|---|---|---|
 | Landau | $0$ | $0$ | $0$ |
 | Feynman–'t Hooft | $1$ | $2.626\times10^{-18}$ | $2.980\times10^{-18}$ |
@@ -384,7 +387,7 @@ The framework realises the fixing the representative procedure itself, not the s
 | $\xi_{a}$, $\xi_{\pm}$, $\xi_{0}$ | The would-be Goldstone fields, written as the four real components of the doublet in [Electroweak Symmetry Breaking: the Doublet, the Potential and the Vector-Boson Masses](electroweak-symmetry-breaking-the-doublet-the-potential-and-the-vector-boson-masses.html) |
 | $W_{a,\imath}$, $Z_{\imath}$, $A_{\imath}$ | The connections in the broken basis: the charged pair, the neutral massive one and the photon |
 | $\omicron_{\mathrm{pot}}$, $h$ | The scalar doublet and the physical scalar left after the Goldstones are eaten |
-| $v$ | $8.046\times10^{-18}$, the vacuum expectation value, entering $M_W=gv/2$ |
+| $v$ | $8.046\times10^{-18}$, the vacuum expectation value, entering $M_W=\hat g\,v/2$ |
 | $g$, $g_{\mathrm Y}$ | The $SU(2)_L$ and $\mathrm U(1)_{\mathrm Y}$ couplings |
 | $M_W$, $M_Z$, $M_H$ | $2.626\times10^{-18}$, $2.980\times10^{-18}$ and $4.088\times10^{-18}$, the measured boson masses |
 | $M_Y$ | $g_{\mathrm Y}v/2$, the hypercharge partner in the unbroken-basis functional |

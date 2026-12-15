@@ -13,7 +13,7 @@ The Standard Model stays intact with its complete Lagrangian and weak sector. Th
 ### 2. What is deleted
 | Deleted object | What goes with it |
 |---|---|
-| $W^\pm_\mu$, $Z_\mu$ | weak charged and neutral currents, mixing angle, weak coupling |
+| $W_{\pm,\mu}$, $Z_\mu$ | weak charged and neutral currents, mixing angle, weak coupling |
 | scalar doublet $H$ | symmetry breaking, $v$, $m_h$, quartic coupling |
 | Yukawa and $h\bar ff$ terms | the Yukawa couplings; retained masses become Dirac masses |
 | neutrinos | no retained colour or electric interaction |
@@ -50,7 +50,7 @@ The twelve parameters are $g_s$, $e$, the six quark masses $m_u,m_d,m_s,m_c,m_b,
 Every retained Dirac field has the same $\mathrm{SU}(3)_c$ representation and the same $\mathrm{U}(1)_{\mathrm{em}}$ charge for its left- and right-handed components. Gauge triangle anomalies therefore cancel pairwise for each species. The axial anomaly does **not** cancel: the singlet axial current's divergence is proportional to $G\tilde G$ and $F\tilde F$. This surviving anomaly is why $\theta_{\mathrm{QCD}}$ is physical.
 
 ### 6. The biquaternion boundary
-The biquaternion algebra supplies the spacetime/spinor part; the colour octet is transcribed (the algebra has no $\mathfrak{su}(3)$), and the weak sector is simply deleted. No term of the retained density contains $W^\pm$, $Z$, the scalar doublet, a Yukawa coupling, a neutrino, or a CKM entry.
+The biquaternion algebra supplies the spacetime/spinor part; the colour octet is transcribed (the algebra has no $\mathfrak{su}(3)$), and the weak sector is simply deleted. No term of the retained density contains $W_{\pm}$, $Z$, the scalar doublet, a Yukawa coupling, a neutrino, or a CKM entry.
 
 
 ### 6. Additional review points

@@ -1,5 +1,8 @@
 # __The Symmetry Group SU(3)_c x SU(2)_L x U(1)_Y of the Yukawa-Free Standard Model: Gauge Fields, Chiral Matter and One Doublet__ (simplified)
 
+**Coupling convention.** The corpus unrationalized charges satisfy $e^2=\alpha_u$ and $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$; the rationalized amplitude couplings used in the mass, decay, vertex and gauge-self-interaction displays are $\hat e=2\sqrt2\pi e$, $\hat g=2\sqrt2\pi g$, $\hat g_{\mathrm Y}=2\sqrt2\pi g_{\mathrm Y}$, so $\hat e=\hat g\sin\theta_W=\hat g_{\mathrm Y}\cos\theta_W$.
+
+
 ----> <a href="../articles_physics/the-symmetry-group-su-3-c-x-su-2-l-x-u-1-y-of-the-yukawa-free-standard-model-gauge-fields-chiral-matter-and-one-doublet.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
@@ -12,11 +15,11 @@
 3. **Scalar.** One doublet with $Y_H=\frac12$; $Q=T_3+Y$.
 4. **Breaking.** $\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y\to\mathrm{U}(1)_{\mathrm{em}}$; colour unbroken.
 5. **Anomalies.** All sums vanish per generation; $12$ weak doublets make the Witten anomaly absent.
-6. **Yukawa zero.** Representations and anomalies are unchanged by $Y^u=Y^d=Y^e=0$.
+6. **Yukawa zero.** Representations and anomalies are unchanged by $Y_{u}=Y_{d}=Y_{e}=0$.
 
 ## Preserved Numbers and Qualifications
 
-The covariant derivative contains $g_sT_{A}G_{A,\mu}+g\tau_{a}W_{a,\mu}/2+g_{\mathrm Y}YB_\mu$. Photon and eight gluons are massless after breaking; $W^\pm$ and $Z$ are massive. Five parameters remain.
+The covariant derivative contains $g_sT_{A}G_{A,\mu}+g\tau_{a}W_{a,\mu}/2+g_{\mathrm Y}YB_\mu$. Photon and eight gluons are massless after breaking; $W_{\pm}$ and $Z$ are massive. Five parameters remain.
 
 ## The Main Equation
 
@@ -41,7 +44,7 @@ $$
 
 **Limit check.** Setting $g_s=0$ removes the colour group and gluons, leaving the electroweak group with three generations and one doublet. Deleting the fermions gives Bosonic Electroweak with the same electroweak group, four connections and one doublet. Adding right-handed neutrinos or other matter would change the representation list and the anomaly arithmetic.
 
-**Consistency check.** Verify the dimensions of the adjoints: $8+3+1=12$ gauge connections. Verify $Q=T_3+Y$ with $Y_H=1/2$ gives $Q(H^+)=1$ and $Q(H^0)=0$. Verify the anomaly coefficients per generation equal those of the Standard Model and sum to zero over three generations. Verify that $D_\mu$ has one term for each gauge factor with canonical sign $-i$ and generator normalisation.
+**Consistency check.** Verify the dimensions of the adjoints: $8+3+1=12$ gauge connections. Verify $Q=T_3+Y$ with $Y_H=1/2$ gives $Q(H_{+})=1$ and $Q(H_{0})=0$. Verify the anomaly coefficients per generation equal those of the Standard Model and sum to zero over three generations. Verify that $D_\mu$ has one term for each gauge factor with canonical sign $-i$ and generator normalisation.
 
 **Place in the category.** This simplified account keeps the claim, the main equation, the load-bearing facts and the limits; the full article supplies the detailed derivation, the consistency audit, the internal links and the convention notes.
 

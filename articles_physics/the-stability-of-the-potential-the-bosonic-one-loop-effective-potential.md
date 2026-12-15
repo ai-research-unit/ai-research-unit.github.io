@@ -1,5 +1,8 @@
 # __The Stability of the Potential: The Bosonic One-Loop Effective Potential__
 
+**Coupling convention.** The corpus unrationalized charges satisfy $e^2=\alpha_u$ and $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$. The rationalized amplitude couplings used in the mass, decay, vertex and gauge-self-interaction displays are $\hat e=2\sqrt2\pi e$, $\hat g=2\sqrt2\pi g$, $\hat g_{\mathrm Y}=2\sqrt2\pi g_{\mathrm Y}$, with $\hat e=\hat g\sin\theta_W=\hat g_{\mathrm Y}\cos\theta_W$. At $M_Z$: $e=0.03527$, $g=0.07335$, $g_{\mathrm Y}=0.04022$ and $\hat e=0.31339$, $\hat g=0.65174$, $\hat g_{\mathrm Y}=0.35742$.
+
+
 ----> <a href="../articles_physics_simplified/the-stability-of-the-potential-the-bosonic-one-loop-effective-potential_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
@@ -25,7 +28,7 @@ with $V_0(h)=-\frac{\mu^2}{2}h^2+\frac{\lambda}{4}h^4$, the sum over the four ga
 The field-dependent masses in the background $h$ are
 
 $$
-m_W^2(h)=\frac{g^2h^2}{4},\qquad
+m_W^2(h)=\frac{\hat g^2h^2}{4},\qquad
 m_Z^2(h)=\frac{(g^2+g_{\mathrm Y}^2)h^2}{4},\qquad
 m_A^2(h)=0,
 $$
@@ -79,7 +82,7 @@ $$
 where $\bar\mu$ is the $\overline{\mathrm{MS}}$ renormalisation scale and $c_i$ is a scheme-dependent constant ($c=3/2$ for scalars and $c=5/6$ for transverse gauge bosons in the conventions used here; the precise constants depend on the treatment of the longitudinal and Goldstone modes). The field-dependent masses in the neutral background $H=(0,(v+h)/\sqrt2)^T$ are
 
 $$
-m_W^2(h)=\frac{g^2h^2}{4},\quad
+m_W^2(h)=\frac{\hat g^2h^2}{4},\quad
 m_Z^2(h)=\frac{(g^2+g_{\mathrm Y}^2)h^2}{4},\quad
 m_A^2(h)=0,
 $$
@@ -95,7 +98,7 @@ V_1(h)=\frac{1}{64\pi^2}\left[
 \right],
 $$
 
-where the arguments of the logarithms are understood as $m_i^2(h)/\bar\mu^2$. The weights are the $W^\pm$ multiplicity $2\times3=6$, the $Z$ multiplicity $3$, the radial Higgs $1$ and the three Goldstones $3$. There is no spin-half term: the top contribution $-3y_t^4h^4/(32\pi^2)[\ln(m_t^2(h)/\bar\mu^2)-3/2]$ (including colour) of the parent Standard Model is absent, as are all other fermion loops and the gluon loops.
+where the arguments of the logarithms are understood as $m_i^2(h)/\bar\mu^2$. The weights are the $W_{\pm}$ multiplicity $2\times3=6$, the $Z$ multiplicity $3$, the radial Higgs $1$ and the three Goldstones $3$. There is no spin-half term: the top contribution $-3y_t^4h^4/(32\pi^2)[\ln(m_t^2(h)/\bar\mu^2)-3/2]$ (including colour) of the parent Standard Model is absent, as are all other fermion loops and the gluon loops.
 
 ## Large-Field Expansion and Boundedness
 
@@ -124,7 +127,7 @@ None of these technical issues introduces a top-quark instability or a colour co
 
 ## Gauge Invariance and the Effective Potential
 
-The one-loop effective potential is gauge dependent if computed in a general gauge, but the value at the minimum and the physical mass spectrum are gauge independent when the calculation is complete. In the background-field formalism the effective potential is gauge invariant to one loop if the background field is chosen appropriately and the quantum fluctuations include the gauge, Goldstone, ghost and Higgs modes. The field-dependent masses in the neutral background are $m_W=gh/2$, $m_Z=\sqrt{g^2+g_{\mathrm Y}^2}h/2$, $m_A=0$, the radial Higgs mass $m_h^2(h)=3\lambda h^2-\mu^2$ and the three Goldstone masses $m_\pi^2(h)=\lambda h^2-\mu^2$. The Goldstone masses become negative for $h<v$; the standard treatment is to resum the Goldstone loops or to use a gauge where the Goldstone contributions are properly organized at the minimum. The photon massless contribution vanishes in the Coleman–Weinberg sum, and the longitudinal gauge modes and ghosts combine with the Goldstone modes to give the gauge-invariant result. The large-field expansion has positive logarithmic coefficient $\frac{1}{16\pi^2}[\frac{3}{16}(2g^4+(g^2+g_{\mathrm Y}^2)^2)+12\lambda^2]$, which is half the corresponding beta-function combination; there is no negative top-quark term and no colour contribution. The effective potential is bounded below for $\lambda>0$, the electroweak minimum is stable at one loop, and the only ultraviolet limitation is the Landau pole where the one-loop expansion breaks down. The scale $\bar\mu$ should be chosen of order $h$ or the largest field-dependent mass to avoid large logarithms; the full effective potential is scale independent up to higher-loop corrections.
+The one-loop effective potential is gauge dependent if computed in a general gauge, but the value at the minimum and the physical mass spectrum are gauge independent when the calculation is complete. In the background-field formalism the effective potential is gauge invariant to one loop if the background field is chosen appropriately and the quantum fluctuations include the gauge, Goldstone, ghost and Higgs modes. The field-dependent masses in the neutral background are $m_W=\hat g\,h/2$, $m_Z=\sqrt{\hat g^2+\hat g_{\mathrm Y}^2}\,h/2$, $m_A=0$, the radial Higgs mass $m_h^2(h)=3\lambda h^2-\mu^2$ and the three Goldstone masses $m_\pi^2(h)=\lambda h^2-\mu^2$. The Goldstone masses become negative for $h<v$; the standard treatment is to resum the Goldstone loops or to use a gauge where the Goldstone contributions are properly organized at the minimum. The photon massless contribution vanishes in the Coleman–Weinberg sum, and the longitudinal gauge modes and ghosts combine with the Goldstone modes to give the gauge-invariant result. The large-field expansion has positive logarithmic coefficient $\frac{1}{16\pi^2}[\frac{3}{16}(2g^4+(g^2+g_{\mathrm Y}^2)^2)+12\lambda^2]$, which is half the corresponding beta-function combination; there is no negative top-quark term and no colour contribution. The effective potential is bounded below for $\lambda>0$, the electroweak minimum is stable at one loop, and the only ultraviolet limitation is the Landau pole where the one-loop expansion breaks down. The scale $\bar\mu$ should be chosen of order $h$ or the largest field-dependent mass to avoid large logarithms; the full effective potential is scale independent up to higher-loop corrections.
 
 ## Additional Structural Notes
 
@@ -134,12 +137,12 @@ The one-loop effective potential is bounded below for positive $\lambda$ because
 
 ## Checks on the Effective Potential
 
-First, $V_0(h)=-\frac{\mu^2}{2}h^2+\frac{\lambda}{4}h^4$ with $\mu^2=\lambda v^2$. Second, the background masses are $m_W=gh/2$, $m_Z=\sqrt{g^2+g_{\mathrm Y}^2}h/2$, $m_A=0$, and the radial and three Goldstone scalar masses. Third, the one-loop Coleman–Weinberg sum runs over bosons only and has no top term. Fourth, the large-field effective quartic is positive, its logarithmic coefficient is $\frac{1}{16\pi^2}[\frac{3}{16}(2g^4+(g^2+g_{\mathrm Y}^2)^2)+12\lambda^2]>0$, and there is no second minimum from fermion loops. Fifth, the running $\lambda$ stays positive and grows to a Landau pole with no top-driven instability. Sixth, there is no colour or spin-half contribution, and the scale and Goldstone-resummation caveats are stated. These checks confirm that the bosonic electroweak effective potential is bounded below at one loop and that its ultraviolet behaviour is governed by the positive gauge and scalar contributions alone.
+First, $V_0(h)=-\frac{\mu^2}{2}h^2+\frac{\lambda}{4}h^4$ with $\mu^2=\lambda v^2$. Second, the background masses are $m_W=\hat g\,h/2$, $m_Z=\sqrt{\hat g^2+\hat g_{\mathrm Y}^2}\,h/2$, $m_A=0$, and the radial and three Goldstone scalar masses. Third, the one-loop Coleman–Weinberg sum runs over bosons only and has no top term. Fourth, the large-field effective quartic is positive, its logarithmic coefficient is $\frac{1}{16\pi^2}[\frac{3}{16}(2g^4+(g^2+g_{\mathrm Y}^2)^2)+12\lambda^2]>0$, and there is no second minimum from fermion loops. Fifth, the running $\lambda$ stays positive and grows to a Landau pole with no top-driven instability. Sixth, there is no colour or spin-half contribution, and the scale and Goldstone-resummation caveats are stated. These checks confirm that the bosonic electroweak effective potential is bounded below at one loop and that its ultraviolet behaviour is governed by the positive gauge and scalar contributions alone.
 
 ## Checks
 
 1. $V_0(h)=-\frac{\mu^2}{2}h^2+\frac{\lambda}{4}h^4$, $\mu^2=\lambda v^2$.
-2. Background masses: $m_W=gh/2$, $m_Z=\sqrt{g^2+g_{\mathrm Y}^2}h/2$, $m_A=0$; radial and three Goldstone scalar masses.
+2. Background masses: $m_W=\hat g\,h/2$, $m_Z=\sqrt{\hat g^2+\hat g_{\mathrm Y}^2}\,h/2$, $m_A=0$; radial and three Goldstone scalar masses.
 3. One-loop Coleman–Weinberg sum over bosons only; no top term.
 4. Large-field effective quartic positive; logarithmic coefficient positive; no second minimum from fermion loops.
 5. Running $\lambda$ stays positive and grows to Landau pole; no top-driven instability.

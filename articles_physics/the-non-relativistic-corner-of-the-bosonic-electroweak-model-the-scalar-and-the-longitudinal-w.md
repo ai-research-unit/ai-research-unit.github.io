@@ -1,5 +1,6 @@
 # __The Non-Relativistic Corner of the Bosonic Electroweak Model: The Scalar and the Longitudinal $W$__
 
+
 ----> <a href="../articles_physics_simplified/the-non-relativistic-corner-of-the-bosonic-electroweak-model-the-scalar-and-the-longitudinal-w_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 

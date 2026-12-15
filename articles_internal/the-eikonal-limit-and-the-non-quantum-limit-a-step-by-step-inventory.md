@@ -1,5 +1,8 @@
 # __The Non-Quantum Limit in Biquaternionic Form, Order by Order in the Small Parameter__
 
+**Charge convention.** Charges are dimensionless Original Planck charges with $\epsilon_0=1$ and $e^{2}=\alpha_u=1/861.023$; the signed charge is $q=Qe$ with electron $Q=-1$, the Coulomb potential is $e/r$, and the force is $e_1e_2/r^{2}$. The symbol $q$ in covariant derivatives, currents and charge labels is this signed charge or the corresponding eigenvalue; chiral labels $q_L,q_R$ name the two values rather than separate elementary charges.
+
+
 We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 
 ## Introduction
@@ -41,13 +44,13 @@ the amplitude varying slowly while the phase advances many radians. The limit is
 
 **Road map.** §1 fixes the letters. §2 derives the parent identity in four steps. §3 builds the expansion and states the three orders. §4 reads order zero on the phase side. §5 reads the transport equation, the imaginary slot at order one. §6 reads order two, which is where the quantum potential and the error live. §7 is the analysis of the two equations as a system: what each projection encodes, why one is truncated and the other is not, and how both reduce to the non-relativistic pair. §8 puts the connection field in and derives the Lorentz force from the order-zero phase equation. §9 lists what the identity cannot contain. §10 is the numbers, §11 the checks, §12 the summary.
 
-**Conventions.** $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ with basis $e_{t}=1,\vec e_{x},\vec e_{y},\vec e_{z}$ and $\vec e_k^{2}=-e_{t}$, sectors $\mathbb{B}_{\Phi}$ and $\mathbb{B}_{\Psi}$, charge $ϙ$, and the labels fixed by *Index and Notation Conventions*: $\mathrm{sp}$ on the spinor, $\mathrm{mhv}$ on the amplitude, $\mathrm{gco}$ on the locally covariant operator. The conjugate gradient is written $\tilde\nabla^{\natural}$ and is an operator, $\sum_{{\imath}}\varepsilon_{{\imath}}e_{{\imath}}\partial/\partial R_{{\imath}}$, not the conjugate of an element.
+**Conventions.** $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ with basis $e_{t}=1,\vec e_{x},\vec e_{y},\vec e_{z}$ and $\vec e_k^{2}=-e_{t}$, sectors $\mathbb{B}_{\Phi}$ and $\mathbb{B}_{\Psi}$, charge $q$, and the labels fixed by *Index and Notation Conventions*: $\mathrm{sp}$ on the spinor, $\mathrm{mhv}$ on the amplitude, $\mathrm{gco}$ on the locally covariant operator. The conjugate gradient is written $\tilde\nabla^{\natural}$ and is an operator, $\sum_{{\imath}}\varepsilon_{{\imath}}e_{{\imath}}\partial/\partial R_{{\imath}}$, not the conjugate of an element.
 
 **Where $\frac{1}{2\pi}$ appears.** In two places, both stated once.
 
 It fixes the unit of the wave numbers, and there it is absorbed: $\nu_{m}=m$, $\nu_{t}^{\prime}=E$, $\vec\nu_{\Phi}=\vec p$, §1.2. Every $k$ in the article comes from one of these three lines and absorbs the mass, the energy or the momentum printed beside it.
 
-It sets the scale of the representative shift, $2\pi ϙA_{{\imath}}$, and there the same fact is written twice because it is used twice. A potential is not a mass, a momentum or an energy, so no wave number absorbs it directly; the shift is a charge times a potential over an action, and it is a wave number only after the division. The identity $2\pi 1=\frac{2\pi\nu_{m}}{m}$ of §1.6 is what turns the division into a rate: $\frac{2\pi\nu_{m}}{m}$ is how many radians per unit length one unit of action per speed buys. The rule of §1.2 governs which of the two spellings is written where, and no third spelling appears.
+It sets the scale of the representative shift, $2\pi qA_{{\imath}}$, and there the same fact is written twice because it is used twice. A potential is not a mass, a momentum or an energy, so no wave number absorbs it directly; the shift is a charge times a potential over an action, and it is a wave number only after the division. The identity $2\pi 1=\frac{2\pi\nu_{m}}{m}$ of §1.6 is what turns the division into a rate: $\frac{2\pi\nu_{m}}{m}$ is how many radians per unit length one unit of action per speed buys. The rule of §1.2 governs which of the two spellings is written where, and no third spelling appears.
 
 ## 1. The Letters
 
@@ -166,19 +169,19 @@ which is the second bracket of the identity.
 Minimal coupling replaces the gradient by
 
 $$
-\tilde\nabla_{\mathrm{gco},{\imath}}=\frac{\partial}{\partial R_{{\imath}}}+2\pi i\,ϙA_{{\imath}}
-=\frac{\partial}{\partial R_{{\imath}}}+\frac{2\pi i\,ϙ\,\nu_{m}}{m}A_{{\imath}},
+\tilde\nabla_{\mathrm{gco},{\imath}}=\frac{\partial}{\partial R_{{\imath}}}+2\pi i\,qA_{{\imath}}
+=\frac{\partial}{\partial R_{{\imath}}}+\frac{2\pi i\,q\,\nu_{m}}{m}A_{{\imath}},
 $$
 
-with $A_{t}=i\digamma_{\mathrm{pot}}$ the temporal entry and $\vec A$ the three space entries; $ϙ$ is the charge of the field acted on, real, of dimension $\mathrm{Q}$.
+with $A_{t}=i\digamma_{\mathrm{pot}}$ the temporal entry and $\vec A$ the three space entries; $q$ is the charge of the field acted on, real, of dimension $\mathrm{Q}$.
 
-**The two spellings are one, and the rule of §1.2 permits both.** They agree because $2\pi 1=\frac{2\pi\nu_{m}}{m}$, which is the definition of $\nu_{m}$ read backwards and multiplied by $2\pi$. The second spelling passes the rule of §1.2 as it stands: the $\nu_{m}$ there stands beside the $m$ it absorbs, so the pair $\left(2\pi\nu_{m},m\right)$ carries one mass and no factor is smuggled. What the second spelling buys is the reading. In it the shift is the radian wave number $2\pi\nu_{m}$ times a dimensionless charge, $\frac{2\pi\nu_{m}ϙ}{m}A_{{\imath}}$, and the identity $2\pi 1=\frac{2\pi\nu_{m}}{m}$ is exactly the statement that **a potential converts into a phase gradient at the rate $\frac{2\pi\nu_{m}}{m}$**: one unit of potential is worth so many radians per unit length. The article writes $2\pi 1$ when it is doing units and $\frac{2\pi\nu_{m}}{m}$ when it is doing counting, and it never writes a third form.
+**The two spellings are one, and the rule of §1.2 permits both.** They agree because $2\pi 1=\frac{2\pi\nu_{m}}{m}$, which is the definition of $\nu_{m}$ read backwards and multiplied by $2\pi$. The second spelling passes the rule of §1.2 as it stands: the $\nu_{m}$ there stands beside the $m$ it absorbs, so the pair $\left(2\pi\nu_{m},m\right)$ carries one mass and no factor is smuggled. What the second spelling buys is the reading. In it the shift is the radian wave number $2\pi\nu_{m}$ times a dimensionless charge, $\frac{2\pi\nu_{m}q}{m}A_{{\imath}}$, and the identity $2\pi 1=\frac{2\pi\nu_{m}}{m}$ is exactly the statement that **a potential converts into a phase gradient at the rate $\frac{2\pi\nu_{m}}{m}$**: one unit of potential is worth so many radians per unit length. The article writes $2\pi 1$ when it is doing units and $\frac{2\pi\nu_{m}}{m}$ when it is doing counting, and it never writes a third form.
 
 The coupling is central, so it commutes with every unit and the conjugation passes through it. The components do not commute:
 
 $$
-\left[\tilde\nabla_{\mathrm{gco},{\imath}},\tilde\nabla_{\mathrm{gco},{\jmath}}\right]=2\pi i\,ϙF_{{\imath}{\jmath}},\qquad
-\tilde\nabla_{\mathrm{gco}}^{\natural}\tilde\nabla_{\mathrm{gco}}=\sum_{{\imath}}\left(\tilde\nabla_{\mathrm{gco},{\imath}}\right)^{2}+2\pi i\,ϙ\tilde F .
+\left[\tilde\nabla_{\mathrm{gco},{\imath}},\tilde\nabla_{\mathrm{gco},{\jmath}}\right]=2\pi i\,qF_{{\imath}{\jmath}},\qquad
+\tilde\nabla_{\mathrm{gco}}^{\natural}\tilde\nabla_{\mathrm{gco}}=\sum_{{\imath}}\left(\tilde\nabla_{\mathrm{gco},{\imath}}\right)^{2}+2\pi i\,q\tilde F .
 $$
 
 The curvature term $\tilde F$ is absent from this article. The identity of §2.5 is the square of the free gradient with the potentials inserted on the phase, so it carries the first-order coupling only. §9.4 says what that costs.
@@ -606,7 +609,7 @@ The flow is not $\vec p/m$. It is $\vec p/m$ only after a second truncation, on 
 
 ### 4.4 Two Kinds of Momentum, and Which One Moves
 
-$\nabla S$ is the canonical momentum: it is what the phase gives, and it is the object in the mass shell when the connection field is written in. $\vec\pi=\nabla S-ϙ\vec A$ is the mechanical momentum: it is what the force acts on and what the velocity is built from, §8.2.
+$\nabla S$ is the canonical momentum: it is what the phase gives, and it is the object in the mass shell when the connection field is written in. $\vec\pi=\nabla S-q\vec A$ is the mechanical momentum: it is what the force acts on and what the velocity is built from, §8.2.
 
 The distinction is not bookkeeping. $\vec\pi$ is locally invariant and $\nabla S$ is not, so any statement about the motion of the particle must be a statement about $\vec\pi$, and any statement about the phase must be a statement about $\nabla S$. The commonest sign error in textbook derivations of the Lorentz force from a Lagrangian comes from putting $\nabla S$ where $\vec\pi$ belongs; §8.4 step 5 avoids it by construction.
 
@@ -674,13 +677,13 @@ $\frac{1}{2\pi}$ does not appear in this answer and cannot: the amplitude is fix
 
 ### 5.4 The Charge
 
-Multiplying by $ϙ$ gives $\frac{\partial}{\partial t}\left(ϙ\rho\gamma\right)+\nabla\cdot\left(ϙ\rho\gamma\vec v\right)=0$, so the charge current is conserved by the same equation that conserves the number current. The two conservations are not independent: the model has one continuity equation, and the charge is a label on the carriers. The consequence is that $ϙ$ is an input and cannot be derived from this equation; §9.3.
+Multiplying by $q$ gives $\frac{\partial}{\partial t}\left(q\rho\gamma\right)+\nabla\cdot\left(q\rho\gamma\vec v\right)=0$, so the charge current is conserved by the same equation that conserves the number current. The two conservations are not independent: the model has one continuity equation, and the charge is a label on the carriers. The consequence is that $q$ is an input and cannot be derived from this equation; §9.3.
 
 With the potentials in, the conserved current is built from the mechanical four-momentum:
 
 $$
 \frac{\partial}{\partial t}\left(\rho\,\mathcal E\right)+\nabla\cdot\left(\rho\,\vec\pi\right)=0,\qquad
-\mathcal E=E-ϙ\digamma_{\mathrm{pot}},\qquad \vec\pi=\nabla S-ϙ\vec A .
+\mathcal E=E-q\digamma_{\mathrm{pot}},\qquad \vec\pi=\nabla S-q\vec A .
 $$
 
 This is the locally invariant form and the one to use with a field. Note what did not change: the form of the equation is invariant under minimal coupling, and only the current changed. That is the strongest evidence that this equation is structural and not an artifact of the expansion.
@@ -913,15 +916,15 @@ Act on the ansatz with the covariant operator of §1.6. Because the coupling is 
 
 $$
 \tilde\nabla_{\mathrm{gco},{\imath}}\left(A_{\mathrm{mhv}}e^{i\theta_{\mathrm{pha}}}\xi\right)
-=e^{i\theta_{\mathrm{pha}}}\xi\left(\partial A_{\mathrm{mhv}}/\partial R_{{\imath}}+A_{\mathrm{mhv}}\,i\left(\partial\theta_{\mathrm{pha}}/\partial R_{{\imath}}+2\pi ϙA_{{\imath}}\right)\right).
+=e^{i\theta_{\mathrm{pha}}}\xi\left(\partial A_{\mathrm{mhv}}/\partial R_{{\imath}}+A_{\mathrm{mhv}}\,i\left(\partial\theta_{\mathrm{pha}}/\partial R_{{\imath}}+2\pi qA_{{\imath}}\right)\right).
 $$
 
-The bracket is the only new object: the phase gradient, shifted by the charge times the potential, slot by slot. The shift $2\pi ϙA_{{\imath}}$ has the dimension of a wave number and is left in that form, §1.6.
+The bracket is the only new object: the phase gradient, shifted by the charge times the potential, slot by slot. The shift $2\pi qA_{{\imath}}$ has the dimension of a wave number and is left in that form, §1.6.
 
 The squared equation is then a statement about the norm of that symbol. Its leading part is the symbol of the operator itself,
 
 $$
-2\pi i\left(\tilde P_{\Phi}-ϙ\tilde A_{\Phi}\right),
+2\pi i\left(\tilde P_{\Phi}-q\tilde A_{\Phi}\right),
 \qquad
 \tilde P_{\Phi}=iEe_{t}+\vec p,\qquad
 \tilde A_{\Phi}=i\digamma_{\mathrm{pot}}e_{t}-\vec A ,
@@ -931,18 +934,18 @@ where $\tilde A_{\Phi}$ is written with the temporal entry $A_{t}=i\digamma_{\ma
 
 ### 8.2 The Coupled Phase Equation
 
-Compute the norm. From $\tilde P_{\Phi}-ϙ\tilde A_{\Phi}$, the temporal coefficient is $i\left(E-ϙ\digamma_{\mathrm{pot}}\right)=-i\,\Pi_{t}$ with $\Pi_{t}:=\partial S/\partial t+ϙ\digamma_{\mathrm{pot}}$, and the space coefficients are $\pi_{j}:=\partial S/\partial r_{j}-ϙA_{j}$. So
+Compute the norm. From $\tilde P_{\Phi}-q\tilde A_{\Phi}$, the temporal coefficient is $i\left(E-q\digamma_{\mathrm{pot}}\right)=-i\,\Pi_{t}$ with $\Pi_{t}:=\partial S/\partial t+q\digamma_{\mathrm{pot}}$, and the space coefficients are $\pi_{j}:=\partial S/\partial r_{j}-qA_{j}$. So
 
 $$
-\left\langle\tilde P_{\Phi}-ϙ\tilde A_{\Phi}\right\rangle_{\natural}
+\left\langle\tilde P_{\Phi}-q\tilde A_{\Phi}\right\rangle_{\natural}
 =-\Pi_{t}^{2}+\left\lvert\vec\pi\right\rvert^{2}
-=-\left(\partial S/\partial t+ϙ\digamma_{\mathrm{pot}}\right)^{2}+\left\lvert\nabla S-ϙ\vec A\right\rvert^{2}.
+=-\left(\partial S/\partial t+q\digamma_{\mathrm{pot}}\right)^{2}+\left\lvert\nabla S-q\vec A\right\rvert^{2}.
 $$
 
-The squared equation says that the norm of the symbol $i\left(\tilde P_{\Phi}-ϙ\tilde A_{\Phi}\right)1$ equals $\nu_{m}^{2}$. That symbol is a wave number: the $1$ is the conversion of §1.6 applied to momenta, and it is what lets a momentum be compared with $\nu_{m}$ at all. Multiplication by the central $i$ flips the sign of the norm, since every squared coefficient changes sign, so
+The squared equation says that the norm of the symbol $i\left(\tilde P_{\Phi}-q\tilde A_{\Phi}\right)1$ equals $\nu_{m}^{2}$. That symbol is a wave number: the $1$ is the conversion of §1.6 applied to momenta, and it is what lets a momentum be compared with $\nu_{m}$ at all. Multiplication by the central $i$ flips the sign of the norm, since every squared coefficient changes sign, so
 
 $$
-\left\langle i\left(\tilde P_{\Phi}-ϙ\tilde A_{\Phi}\right)\right\rangle_{\natural}
+\left\langle i\left(\tilde P_{\Phi}-q\tilde A_{\Phi}\right)\right\rangle_{\natural}
 =\frac{1}{h^{2}}\left[\Pi_{t}^{2}-\left\lvert\vec\pi\right\rvert^{2}\right]=\nu_{m}^{2}.
 $$
 
@@ -954,15 +957,15 @@ $$
 
 The right side is $m^{2}$ and not $h^{2}\nu_{m}^{2}$: the two are equal by the definition $\nu_{m}=m$, so writing $h^{2}\nu_{m}^{2}$ would be a statement about units masquerading as a coefficient. The wave-number form is the one that carries information; the boxed form is the same equation in the units an experiment uses, and the change of units alters nothing but the letter on the right.
 
-Written out on the phase, and then on $\mathcal E$ and $\vec\pi$, the boxed equation is $\left(\partial S/\partial t+ϙ\digamma_{\mathrm{pot}}\right)^{2}-\left\lvert\nabla S-ϙ\vec A\right\rvert^{2}=m^{2}$ and $\mathcal E^{2}-\left\lvert\vec\pi\right\rvert^{2}=m^{2}$, with
+Written out on the phase, and then on $\mathcal E$ and $\vec\pi$, the boxed equation is $\left(\partial S/\partial t+q\digamma_{\mathrm{pot}}\right)^{2}-\left\lvert\nabla S-q\vec A\right\rvert^{2}=m^{2}$ and $\mathcal E^{2}-\left\lvert\vec\pi\right\rvert^{2}=m^{2}$, with
 
 $$
-\Pi_{t}=\partial S/\partial t+ϙ\digamma_{\mathrm{pot}},\qquad \vec\pi=\nabla S-ϙ\vec A,\qquad \mathcal E:=-\Pi_{t}=E-ϙ\digamma_{\mathrm{pot}} .
+\Pi_{t}=\partial S/\partial t+q\digamma_{\mathrm{pot}},\qquad \vec\pi=\nabla S-q\vec A,\qquad \mathcal E:=-\Pi_{t}=E-q\digamma_{\mathrm{pot}} .
 $$
 
 This is the mass shell written on the mechanical rather than the canonical variables, and that is the content of the section: the canonical momentum is what the phase gives, the mechanical momentum is what the force acts on.
 
-The signs check in one line: $\Pi_{t}=-E+ϙ\digamma_{\mathrm{pot}}=-\mathcal E$, so $\vec v=-\vec\pi/\Pi_{t}=\vec\pi/\mathcal E$.
+The signs check in one line: $\Pi_{t}=-E+q\digamma_{\mathrm{pot}}=-\mathcal E$, so $\vec v=-\vec\pi/\Pi_{t}=\vec\pi/\mathcal E$.
 
 The amplitude equation, coupled, is §5.4: $\frac{\partial}{\partial t}\left(\rho\mathcal E\right)+\nabla\cdot\left(\rho\vec\pi\right)=0$.
 
@@ -970,12 +973,12 @@ The amplitude equation, coupled, is §5.4: $\frac{\partial}{\partial t}\left(\rh
 
 | convention | $S\mapsto$ | $\digamma_{\mathrm{pot}}\mapsto$ | $\vec A\mapsto$ | invariant pair |
 |---|---|---|---|---|
-| as computed | $S-ϙ\chi$ | $\digamma_{\mathrm{pot}}-\partial\chi/\partial t$ | $\vec A+\nabla\chi$ | $\left(\partial S/\partial t-ϙ\digamma_{\mathrm{pot}}\right)$, $\left(\nabla S+ϙ\vec A\right)$ |
-| after $-ϙ\toϙ$ | $S-ϙ\chi$ | $\digamma_{\mathrm{pot}}+\partial\chi/\partial t$ | $\vec A-\nabla\chi$ | $\left(\partial S/\partial t+ϙ\digamma_{\mathrm{pot}}\right)$, $\left(\nabla S-ϙ\vec A\right)$ |
+| as computed | $S-q\chi$ | $\digamma_{\mathrm{pot}}-\partial\chi/\partial t$ | $\vec A+\nabla\chi$ | $\left(\partial S/\partial t-q\digamma_{\mathrm{pot}}\right)$, $\left(\nabla S+q\vec A\right)$ |
+| after $-q\toq$ | $S-q\chi$ | $\digamma_{\mathrm{pot}}+\partial\chi/\partial t$ | $\vec A-\nabla\chi$ | $\left(\partial S/\partial t+q\digamma_{\mathrm{pot}}\right)$, $\left(\nabla S-q\vec A\right)$ |
 
-The relative sign is not free. In either row the two shifts must have opposite signs so that one representative function cancels both. The alternative, with both shifts the same sign, fails by $-2ϙ\,\partial\chi/\partial R_{{\imath}}$ and is not a symmetry. Which row is used is free, and it is the sign convention for the charge.
+The relative sign is not free. In either row the two shifts must have opposite signs so that one representative function cancels both. The alternative, with both shifts the same sign, fails by $-2q\,\partial\chi/\partial R_{{\imath}}$ and is not a symmetry. Which row is used is free, and it is the sign convention for the charge.
 
-The published article computes the first row and then writes $-ϙ$ for $ϙ$ so that the kinetic momentum has ordinary sign. This article follows it and uses the second row. A reader comparing an intermediate display carrying $\digamma_{\mathrm{pot}}$ with a final one carrying $-\digamma_{\mathrm{pot}}$ has met this relabelling, not an error.
+The published article computes the first row and then writes $-q$ for $q$ so that the kinetic momentum has ordinary sign. This article follows it and uses the second row. A reader comparing an intermediate display carrying $\digamma_{\mathrm{pot}}$ with a final one carrying $-\digamma_{\mathrm{pot}}$ has met this relabelling, not an error.
 
 The connection pairing is therefore fixed by the potential's four-vector structure, and the coupled mass shell of §8.2 is its consequence.
 
@@ -995,20 +998,20 @@ $$
 \Pi_{t}\partial\Pi_{t}/\partial r_{i}=\sum_{j}\pi_{j}\partial\pi_{j}/\partial r_{i}.
 $$
 
-Step 2. Write the two derivatives out: $\partial\Pi_{t}/\partial r_{i}=\partial^{2}S/\partial r_{i}\partial t+ϙ\partial\digamma_{\mathrm{pot}}/\partial r_{i}$ and $\partial\pi_{j}/\partial r_{i}=\partial^{2}S/\partial r_{i}\partial r_{j}-ϙ\partial A_{j}/\partial r_{i}$.
+Step 2. Write the two derivatives out: $\partial\Pi_{t}/\partial r_{i}=\partial^{2}S/\partial r_{i}\partial t+q\partial\digamma_{\mathrm{pot}}/\partial r_{i}$ and $\partial\pi_{j}/\partial r_{i}=\partial^{2}S/\partial r_{i}\partial r_{j}-q\partial A_{j}/\partial r_{i}$.
 
-Step 3. Replace the mixed derivatives of $S$ by derivatives of $\vec\pi$. From $\pi_{i}=\partial S/\partial r_{i}-ϙA_{i}$,
+Step 3. Replace the mixed derivatives of $S$ by derivatives of $\vec\pi$. From $\pi_{i}=\partial S/\partial r_{i}-qA_{i}$,
 
 $$
-\partial\pi_{i}/\partial t=\partial^{2}S/\partial t\partial r_{i}-ϙ\partial A_{i}/\partial t
+\partial\pi_{i}/\partial t=\partial^{2}S/\partial t\partial r_{i}-q\partial A_{i}/\partial t
 \;\Longrightarrow\;
-\partial^{2}S/\partial r_{i}\partial t=\partial\pi_{i}/\partial t+ϙ\partial A_{i}/\partial t,
+\partial^{2}S/\partial r_{i}\partial t=\partial\pi_{i}/\partial t+q\partial A_{i}/\partial t,
 $$
 
-and from $\pi_{j}=\partial S/\partial r_{j}-ϙA_{j}$, differentiated with respect to $r_{i}$ and using $\partial^{2}S/\partial r_{i}\partial r_{j}=\partial^{2}S/\partial r_{j}\partial r_{i}$,
+and from $\pi_{j}=\partial S/\partial r_{j}-qA_{j}$, differentiated with respect to $r_{i}$ and using $\partial^{2}S/\partial r_{i}\partial r_{j}=\partial^{2}S/\partial r_{j}\partial r_{i}$,
 
 $$
-\partial\pi_{j}/\partial r_{i}=\partial\pi_{i}/\partial r_{j}+ϙ\partial A_{i}/\partial r_{j}-ϙ\partial A_{j}/\partial r_{i}.
+\partial\pi_{j}/\partial r_{i}=\partial\pi_{i}/\partial r_{j}+q\partial A_{i}/\partial r_{j}-q\partial A_{j}/\partial r_{i}.
 $$
 
 The equality of the mixed derivatives is the first cancellation: it removes the second derivatives of the phase, and it holds because $\nabla S$ is a gradient.
@@ -1016,8 +1019,8 @@ The equality of the mixed derivatives is the first cancellation: it removes the 
 Step 4. Substitute into step 1:
 
 $$
-\Pi_{t}\left(\partial\pi_{i}/\partial t+ϙ\partial A_{i}/\partial t+ϙ\partial\digamma_{\mathrm{pot}}/\partial r_{i}\right)
-=\sum_{j}\pi_{j}\partial\pi_{i}/\partial r_{j}+ϙ\sum_{j}\pi_{j}\left(\partial A_{i}/\partial r_{j}-\partial A_{j}/\partial r_{i}\right).
+\Pi_{t}\left(\partial\pi_{i}/\partial t+q\partial A_{i}/\partial t+q\partial\digamma_{\mathrm{pot}}/\partial r_{i}\right)
+=\sum_{j}\pi_{j}\partial\pi_{i}/\partial r_{j}+q\sum_{j}\pi_{j}\left(\partial A_{i}/\partial r_{j}-\partial A_{j}/\partial r_{i}\right).
 $$
 
 Step 5. Use the flow. Since $\Pi_{t}=-\mathcal E=-\gamma m$ and $\pi_{j}=\gamma mv_{j}$,
@@ -1033,8 +1036,8 @@ This is the second cancellation, and the only place where the velocity enters. W
 Step 6. Divide by $\Pi_{t}$ and use the same flow relation in the last term:
 
 $$
-\partial\pi_{i}/\partial t+ϙ\partial A_{i}/\partial t+ϙ\partial\digamma_{\mathrm{pot}}/\partial r_{i}
-=-\sum_{j}v_{j}\partial\pi_{i}/\partial r_{j}-ϙ\sum_{j}v_{j}\left(\partial A_{i}/\partial r_{j}-\partial A_{j}/\partial r_{i}\right).
+\partial\pi_{i}/\partial t+q\partial A_{i}/\partial t+q\partial\digamma_{\mathrm{pot}}/\partial r_{i}
+=-\sum_{j}v_{j}\partial\pi_{i}/\partial r_{j}-q\sum_{j}v_{j}\left(\partial A_{i}/\partial r_{j}-\partial A_{j}/\partial r_{i}\right).
 $$
 
 Step 7. Identify the cross product. With $B_{k}=\sum_{l,m}\varepsilon_{klm}\partial A_{m}/\partial r_{l}$ and $\sum_{k}\varepsilon_{ijk}\varepsilon_{klm}=\delta_{il}\delta_{jm}-\delta_{im}\delta_{jl}$,
@@ -1046,10 +1049,10 @@ $$
 =-\sum_{j}v_{j}\left(\frac{\partial A_{i}}{\partial r_{j}}-\frac{\partial A_{j}}{\partial r_{i}}\right).
 $$
 
-Step 8. Collect. The left side plus the first term of the right side is the material derivative, and the remaining potential terms are $ϙ\left(-\partial\digamma_{\mathrm{pot}}/\partial r_{i}-\partial A_{i}/\partial t\right)=ϙE_{i}$ with $\vec E=-\nabla\digamma_{\mathrm{pot}}-\partial\vec A/\partial t$:
+Step 8. Collect. The left side plus the first term of the right side is the material derivative, and the remaining potential terms are $q\left(-\partial\digamma_{\mathrm{pot}}/\partial r_{i}-\partial A_{i}/\partial t\right)=qE_{i}$ with $\vec E=-\nabla\digamma_{\mathrm{pot}}-\partial\vec A/\partial t$:
 
 $$
-\boxed{\;\frac{d\vec\pi}{dt}=ϙ\left(\vec E+\vec v\times\vec B\right),\qquad \vec\pi=\gamma m\vec v\;}
+\boxed{\;\frac{d\vec\pi}{dt}=q\left(\vec E+\vec v\times\vec B\right),\qquad \vec\pi=\gamma m\vec v\;}
 $$
 
 Two cancellations, both named, and nothing else. No spin, no approximation beyond the truncation already made in the phase equation, and no use of the amplitude equation at all. The force follows from order zero alone: **this is the answer to whether the Lorentz force is in the identity, and it is yes, in the first bracket.**
@@ -1060,11 +1063,11 @@ The error is inherited from the phase equation, so the force holds to relative a
 
 It is exact given the phase equation, and the phase equation holds to order $\varepsilon_{\mathrm{ad}}^{2}$.
 
-It is a statement about $\vec\pi$, not about $\nabla S$. Writing $\vec p$ on the left loses $ϙ\vec A$ and produces a spurious $ϙ\partial\vec A/\partial t$; that is the standard sign error.
+It is a statement about $\vec\pi$, not about $\nabla S$. Writing $\vec p$ on the left loses $q\vec A$ and produces a spurious $q\partial\vec A/\partial t$; that is the standard sign error.
 
 It is not a force on a spin. The magnetic moment, the Thomas precession and $g=2$ are not here and cannot be: the equation is the square of a central operator, §9.1.
 
-It is not the Newtonian force. $m\ddot{\vec r}=ϙ\left(\vec E+\vec v\times\vec B\right)$ needs $\vec\pi\to m\vec v$, §4.5.
+It is not the Newtonian force. $m\ddot{\vec r}=q\left(\vec E+\vec v\times\vec B\right)$ needs $\vec\pi\to m\vec v$, §4.5.
 
 ## 9. What the Identity Does Not Contain
 
@@ -1085,9 +1088,9 @@ $$
 
 the leading order relates the halves by an invertible momentum-dependent map, $i\tilde\Upsilon_{\Phi}\xi_{R}=2\pi\nu_{m}\xi_{L}$, which acts on the spinor index and is where the value lives. Squaring it away is the trade of §2.1.
 
-In the covariant square of §1.6, the two orderings of the components stop commuting, and the failure is exactly the curvature term: $\tilde\nabla_{\mathrm{gco}}^{\natural}\tilde\nabla_{\mathrm{gco}}=\sum_{{\imath}}\left(\tilde\nabla_{\mathrm{gco},{\imath}}\right)^{2}+2\pi i\,ϙ\tilde F$. The identity of §2.5 is the square of the *free* gradient with the potentials promoted into the phase gradient, so it carries the coupling linearly and the commutator does not arise in it at all. That is why $\tilde F$ is declared absent in §1.6 and why the spin cannot be recovered here: the term that carries it is a term of the operator that this article never squares.
+In the covariant square of §1.6, the two orderings of the components stop commuting, and the failure is exactly the curvature term: $\tilde\nabla_{\mathrm{gco}}^{\natural}\tilde\nabla_{\mathrm{gco}}=\sum_{{\imath}}\left(\tilde\nabla_{\mathrm{gco},{\imath}}\right)^{2}+2\pi i\,q\tilde F$. The identity of §2.5 is the square of the *free* gradient with the potentials promoted into the phase gradient, so it carries the coupling linearly and the commutator does not arise in it at all. That is why $\tilde F$ is declared absent in §1.6 and why the spin cannot be recovered here: the term that carries it is a term of the operator that this article never squares.
 
-What is lost, itemised: the magnetic moment and the value of $g$; the Thomas precession; the spin transport equation along a ray; precession in a curved background. The companion locates the first of them at order one, as $-\frac{ϙ}{m}\sum_{k\in\{x,y,z\}}\tilde S_{\Psi,k}B_k$, which is $g=2$; this article does not reproduce it, and a reader who tries to obtain it from the identity of §2.5 will produce a term with no coefficient to fix it.
+What is lost, itemised: the magnetic moment and the value of $g$; the Thomas precession; the spin transport equation along a ray; precession in a curved background. The companion locates the first of them at order one, as $-\frac{q}{m}\sum_{k\in\{x,y,z\}}\tilde S_{\Psi,k}B_k$, which is $g=2$; this article does not reproduce it, and a reader who tries to obtain it from the identity of §2.5 will produce a term with no coefficient to fix it.
 
 ### 9.2 The Sign of the Energy
 
@@ -1095,7 +1098,7 @@ $\left(\partial\theta_{\mathrm{pha}}/\partial t\right)^{2}$ cannot distinguish $
 
 ### 9.3 The Charge
 
-$ϙ$ enters only where it is inserted, through the covariant derivative of §1.6. The identity does not determine it, quantise it, or relate it to anything. It can describe a particle of any charge, including zero, and the Lorentz force of §8.4 carries $ϙ$ as a parameter. The identity is a kinematic statement about a charged particle, not a theory of charge.
+$q$ enters only where it is inserted, through the covariant derivative of §1.6. The identity does not determine it, quantise it, or relate it to anything. It can describe a particle of any charge, including zero, and the Lorentz force of §8.4 carries $q$ as a parameter. The identity is a kinematic statement about a charged particle, not a theory of charge.
 
 ### 9.4 The Curvature Coupling $\tilde F$
 
@@ -1120,7 +1123,7 @@ The mathematics alone does not settle the question, and the article does not pre
 | value, $g=2$ | yes | no | the pair's leading map | no |
 | sign of $E$ | yes | no | the pair | no |
 | curvature coupling $\tilde F$ | yes | only if made local before squaring | the local square | no |
-| the value of $ϙ$ | input | input | the covariant derivative | no |
+| the value of $q$ | input | input | the covariant derivative | no |
 | a state | no | no | nowhere | no |
 
 ## 10. The Numbers
@@ -1182,7 +1185,7 @@ The relative phase error is $\varepsilon_{\mathrm{ad}}^{2}/2$, §6.3:
 
 The Earth in its orbit has $\left\lvert\vec p\right\rvert=1.088\times10^{28}$, so $\nu_{\Phi}=1.0884\times10^{28}$, and over $L=3.6926\times10^{45}$ (one astronomical unit) the parameter is $\varepsilon_{\mathrm{ad}}=4.0\times10^{-75}$.
 
-The limit is true and empty there. The length of one radian of the phase, $\frac{\lambda_{\Phi}}{2\pi}$, reaches the Planck length at $\left\lvert\vec p\right\rvert=0.3986$, beyond which the criterion holds where the model cannot resolve. A limit that holds everywhere the model fails is not evidence for the model.
+The limit is true and empty there. The length of one radian of the phase, $\frac{\lambda_{\Phi}}{2\pi}$, reaches the Planck length at $\left\lvert\vec p\right\rvert=1$, beyond which the criterion holds where the model cannot resolve. A limit that holds everywhere the model fails is not evidence for the model.
 
 ## 11. What Was Checked
 
@@ -1199,12 +1202,12 @@ The Lorentz force was verified in two ways, and the distinction between them mat
 First, as an identity **conditional on the eikonal**:
 
 $$
-\Pi_{t}\partial\Pi_{t}/\partial r_{i}-\sum_{j}\pi_{j}\partial\pi_{j}/\partial r_{i}=\Pi_{t}\left[\frac{d\pi_{i}}{dt}-ϙ\left(\vec E+\vec v\times\vec B\right)_{i}\right]
+\Pi_{t}\partial\Pi_{t}/\partial r_{i}-\sum_{j}\pi_{j}\partial\pi_{j}/\partial r_{i}=\Pi_{t}\left[\frac{d\pi_{i}}{dt}-q\left(\vec E+\vec v\times\vec B\right)_{i}\right]
 $$
 
 holds for arbitrary $S$, $\digamma_{\mathrm{pot}}$, $\vec A$ with $\vec v=-\vec\pi/\Pi_{t}$, $E_{i}=-\partial\digamma_{\mathrm{pot}}/\partial r_{i}-\partial A_{i}/\partial t$ and $B_{k}=\sum_{l,m}\varepsilon_{klm}\partial A_{m}/\partial r_{l}$. The left side is half the gradient of the eikonal defect, so the display holds wherever that defect vanishes. It does *not* hold off shell, and no display in §8 claims that it does.
 
-Second, on two explicit on-shell families, after checking that the defect vanishes on each. One is a uniform magnetic field, $\vec B=B\vec u_z$, $\digamma_{\mathrm{pot}}=0$, $\vec A=Bx\,\vec u_y$, $S=-Et+p_{z}z+\sigma\left(x\right)$ with $\sigma^{\prime\,2}=E^{2}-\left(p_{z}-ϙBx\right)^{2}-m^{2}$. The other has both fields, $\digamma_{\mathrm{pot}}=-E_{0}x$, $\vec A=Bx\,\vec u_y$, $S=-Et+p_{z}z+\sigma\left(x\right)$ with $\sigma^{\prime\,2}=\left(E+ϙE_{0}x\right)^{2}-\left(p_{z}-ϙBx\right)^{2}-m^{2}$. On both, all three components of the force identity vanish identically in $x$ once the derivative of $\sigma$ is substituted.
+Second, on two explicit on-shell families, after checking that the defect vanishes on each. One is a uniform magnetic field, $\vec B=B\vec u_z$, $\digamma_{\mathrm{pot}}=0$, $\vec A=Bx\,\vec u_y$, $S=-Et+p_{z}z+\sigma\left(x\right)$ with $\sigma^{\prime\,2}=E^{2}-\left(p_{z}-qBx\right)^{2}-m^{2}$. The other has both fields, $\digamma_{\mathrm{pot}}=-E_{0}x$, $\vec A=Bx\,\vec u_y$, $S=-Et+p_{z}z+\sigma\left(x\right)$ with $\sigma^{\prime\,2}=\left(E+qE_{0}x\right)^{2}-\left(p_{z}-qBx\right)^{2}-m^{2}$. On both, all three components of the force identity vanish identically in $x$ once the derivative of $\sigma$ is substituted.
 
 **Why the conditional form is the honest one.** A reader who evaluates the force identity at a random point of momentum space, without imposing the eikonal there, finds a nonzero residual and has tested nothing: the defect is not zero at that point, so the hypothesis is absent and the identity has no claim to make.
 
@@ -1249,7 +1252,7 @@ The spin statement of §9.1 was not derived here; it is an argument from the cen
 
 **One truncation.** Only the real slot is truncated, and only at one place: the source is set to zero to obtain the mass shell. The remainder is $\varepsilon_{\mathrm{ad}}^{2}$ times the curvature ratio of the amplitude, which is $\varepsilon_{\mathrm{ad}}^{2}/2$ in radians of phase error accumulated over the region.
 
-**What is delivered.** The mass shell; $E=-\partial S/\partial t$ and $\vec p=\nabla S$; the flow $\vec v=\vec\pi/\mathcal E$; the Lorentz force $\frac{d\vec\pi}{dt}=ϙ\left(\vec E+\vec v\times\vec B\right)$ from two named cancellations; the transport equation $\frac{\partial}{\partial t}\left(\rho\gamma\right)+\nabla\cdot\left(\rho\gamma\vec v\right)=0$; an amplitude $\propto1/\sqrt{\gamma v}$; and the quantum potential as the measure of the limit's own failure.
+**What is delivered.** The mass shell; $E=-\partial S/\partial t$ and $\vec p=\nabla S$; the flow $\vec v=\vec\pi/\mathcal E$; the Lorentz force $\frac{d\vec\pi}{dt}=q\left(\vec E+\vec v\times\vec B\right)$ from two named cancellations; the transport equation $\frac{\partial}{\partial t}\left(\rho\gamma\right)+\nabla\cdot\left(\rho\gamma\vec v\right)=0$; an amplitude $\propto1/\sqrt{\gamma v}$; and the quantum potential as the measure of the limit's own failure.
 
 **What is not delivered.** Spin, chirality, $g=2$, the sign of the energy, the curvature coupling, the value of the charge, and a state. The first four are lost when the chiral pair is squared; the last is lost by the limit itself.
 
@@ -1278,13 +1281,13 @@ The spin statement of §9.1 was not derived here; it is an argument from the cen
 | $\mathcal{V}\!\cdot\!\partial$ | the derivative along a ray | none | §3.5 |
 | $\Box=-\partial^{2}/\partial t^{2}+\Delta$; $\Box_{y}=-\partial^{2}/\partial\tau^{2}+\Delta_{y}$ | the d'Alembertians, physical and scaled | $\mathrm{L}^{-2}$, none | §1.5, §3.8 |
 | $\tilde\nabla_{\mathrm{gco},{\imath}}$ | the locally covariant derivative | $\mathrm{L}^{-1}$ | §1.6 |
-| $ϙ$ | the charge of the field acted on | $\mathrm{Q}$ | §1.6 |
+| $q$ | the charge of the field acted on | $\mathrm{Q}$ | §1.6 |
 | $A_{t}=i\digamma_{\mathrm{pot}}$, $\vec A$ | the connection entries | — | §1.6 |
 | $E=-\partial S/\partial t$, $\vec p=\nabla S$ | the canonical energy and momentum | — | §4.2 |
 | $\tilde\Upsilon_{\Phi}=i\nu_{t}^{\prime}e_{t}+\vec\nu_{\Phi}$ | the wave-number element | $\mathrm{L}^{-1}$ | §4.2 |
-| $\Pi_{t}=\partial S/\partial t+ϙ\digamma_{\mathrm{pot}}$ | the canonical temporal entry | — | §8.2 |
-| $\vec\pi=\nabla S-ϙ\vec A$ | the mechanical momentum | — | §8.2 |
-| $\mathcal E=-\Pi_{t}=E-ϙ\digamma_{\mathrm{pot}}$ | the kinetic energy | — | §8.2 |
+| $\Pi_{t}=\partial S/\partial t+q\digamma_{\mathrm{pot}}$ | the canonical temporal entry | — | §8.2 |
+| $\vec\pi=\nabla S-q\vec A$ | the mechanical momentum | — | §8.2 |
+| $\mathcal E=-\Pi_{t}=E-q\digamma_{\mathrm{pot}}$ | the kinetic energy | — | §8.2 |
 | $\rho=A_{\mathrm{mhv}}^{2}=\chi^{2}$ | the density | — | §5.1 |
 | $u_{{\imath}}=\gamma\left(1,-\vec v\right)$ | the four-velocity, all indices low | — | §5.2 |
 | $Q=-\frac{1}{4\pi^{2}}\Delta A_{\mathrm{mhv}}/(2m\,A_{\mathrm{mhv}})$ | the quantum potential | — | §6.2 |

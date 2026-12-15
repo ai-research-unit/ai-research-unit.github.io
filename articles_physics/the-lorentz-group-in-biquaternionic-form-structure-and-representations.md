@@ -80,7 +80,7 @@ since $\tilde U_{\mathrm{lor}}\tilde U_{\mathrm{lor}}{}^{\natural}=\tilde U_{\ma
 
 **The action and its kernel.** Rotor conjugation defines a map
 $$
-\mathrm{Ad}:\ SL(2,\mathbb{C})\longrightarrow SO^+(1,3),\qquad
+\mathrm{Ad}:\ SL(2,\mathbb{C})\longrightarrow SO_{+}(1,3),\qquad
 \mathrm{Ad}(\tilde U_{\mathrm{lor}}):\ \tilde{Q}\longmapsto \tilde U_{\mathrm{lor}}\tilde{Q}\tilde U_{\mathrm{lor}}{}^{*} ,
 $$
 into the restricted (proper orthochronous) Lorentz group. It is well defined because the conjugate of an anti-Hermitian element is anti-Hermitian, it preserves the biquaternion norm, and it is a group homomorphism:
@@ -93,7 +93,7 @@ $$
 $$
 because $-e_t$ is central and the two signs cancel in a conjugation. Hence
 $$
-SO^+(1,3)\cong SL(2,\mathbb{C})/\{\pm e_t\},
+SO_{+}(1,3)\cong SL(2,\mathbb{C})/\{\pm e_t\},
 $$
 and $\mathrm{Ad}$ is a two-to-one covering homomorphism. The detailed proof, together with the contrast between the two-sided four-vector action and the one-sided spinor action, is the subject of the companion article *The Biquaternion Spinor Module and Its Lorentz Action*.
 
@@ -227,9 +227,9 @@ N_{\imath,\pm}=\frac{1}{2}\bigl(\vec e_{\imath}\pm \mathsf{i}\,B_{\mathrm{boost}
 $$
 A direct computation using the commutation relations above gives
 $$
-[N_{j,+},N_{\imath,+}]=2\varepsilon_{j\imath l}N_l^+,\qquad
-[N_{j,-},N_{\imath}^-]=2\varepsilon_{j\imath l}N_l^-,\qquad
-[N_{j,+},N_{\imath}^-]=0 .
+[N_{j,+},N_{\imath,+}]=2\varepsilon_{j\imath l}N_{+,l},\qquad
+[N_{j,-},N_{-,\imath}]=2\varepsilon_{j\imath l}N_{-,l},\qquad
+[N_{j,+},N_{-,\imath}]=0 .
 $$
 Thus the complexified algebra is a direct sum of two commuting three-dimensional complex Lie algebras, each isomorphic to the complexification of $\mathrm{SU}(2)$:
 $$
@@ -239,11 +239,11 @@ $$
 $$
 The two summands are the **self-dual** and **anti-self-dual** halves of the complexified Lorentz algebra. The rotation generators are the diagonal combination,
 $$
-\vec e_{\imath}=N_{\imath,+}+N_{\imath}^-,
+\vec e_{\imath}=N_{\imath,+}+N_{-,\imath},
 $$
 and the boost generators are the off-diagonal combination,
 $$
-B_{\mathrm{boost},k}=\frac{1}{\mathsf{i}}\bigl(N_{\imath,+}-N_{\imath}^-\bigr).
+B_{\mathrm{boost},k}=\frac{1}{\mathsf{i}}\bigl(N_{\imath,+}-N_{-,\imath}\bigr).
 $$
 So a rotation is a simultaneous equal rotation in the two $\mathrm{SU}(2)$ factors, while a boost is a rotation in one factor and an opposite rotation in the other. This is the algebraic reason why the spatial rotation group is compact and the boosts are not: rotations act in the same sense in both factors, boosts in opposite senses.
 
@@ -251,11 +251,11 @@ Two remarks belong here.
 
 **Complexification, not the algebra itself.** Unlike a real form such as $\mathrm{SU}(2)\oplus\mathrm{SU}(2)$, the real algebra $\mathrm{G}$ is simple: it is not itself a sum of two ideals. The splitting occurs only after complexification. Concretely, an element of $\mathrm{G}\otimes_{\mathbb{R}}\mathbb{C}$ is a formal combination of $\vec e_{\imath}$ and $i \vec e_{\imath}$ with complex coefficients, and the combinations $N_{\imath,\pm}$ require the formal unit $\mathsf{i}$, which must be distinguished from the scalar imaginary $i$ already present in $\mathbb{B}$ and in the boost generators $B_{\mathrm{boost},k}=i\vec e_{\imath}$.
 
-**Parity.** The two factors are exchanged by parity, $N_{\imath,+}\leftrightarrow N_{\imath}^-$, which is an outer automorphism of the Lorentz group and not an element of $SO^+(1,3)$. Correspondingly, a representation labelled $(m,n)$ is sent to $(p,q)$ by parity. This is the algebraic origin of the value of the Weyl spinors.
+**Parity.** The two factors are exchanged by parity, $N_{\imath,+}\leftrightarrow N_{-,\imath}$, which is an outer automorphism of the Lorentz group and not an element of $SO_{+}(1,3)$. Correspondingly, a representation labelled $(m,n)$ is sent to $(p,q)$ by parity. This is the algebraic origin of the value of the Weyl spinors.
 
 ## Finite-Dimensional Representations
 
-A finite-dimensional representation of the Lorentz group is a continuous homomorphism $SO^+(1,3)\to GL(V)$, or equivalently — because every such representation lifts — a representation of the double cover $SL(2,\mathbb{C})$ that is trivial on $\{\pm e_t\}$ (see the next section). Complex representations of the compact subgroup $SU(2)$ are completely reducible, and the same holds for $SL(2,\mathbb{C})$; so it suffices to describe the irreducible ones.
+A finite-dimensional representation of the Lorentz group is a continuous homomorphism $SO_{+}(1,3)\to GL(V)$, or equivalently — because every such representation lifts — a representation of the double cover $SL(2,\mathbb{C})$ that is trivial on $\{\pm e_t\}$ (see the next section). Complex representations of the compact subgroup $SU(2)$ are completely reducible, and the same holds for $SL(2,\mathbb{C})$; so it suffices to describe the irreducible ones.
 
 **The label $(m,n)$.** Let $V_s$ denote the irreducible $\mathrm{SU}(2)$-module of dimension $2s+1$, $s\in\tfrac12\mathbb{Z}_{\geq0}$, i.e. the symmetric power $\operatorname{sym}^{2s}(\mathbb{C}^2)$ in the matrix realisation. The finite-dimensional irreducible representations of $SL(2,\mathbb{C})$ are the outer tensor products
 $$
@@ -316,7 +316,7 @@ the multiplicity of $V_{N/2-k}$ being the ballot (Catalan-triangle) number $\bin
 
 **The defining representation and its two dualities.** The defining module $V_{1/2}=\mathbb{C}^2$ is **self-dual** for $SL(2,\mathbb{C})$: since the determinant is one, the alternating form $\varepsilon(u,v)=u_xv_2-u_yv_1$ is invariant and identifies $V_{1/2}^{*}$ with $V_{1/2}$. Its **conjugate** $\overline{V_{1/2}}=(0,\tfrac12)$ is a different, inequivalent representation — the other value — and parity exchanges the two; the direct sum is the Dirac spinor $\mathcal{S}_{\mathrm{rep}}=(\tfrac12,0)\oplus(0,\tfrac12)$ of the dictionary, and the tensor product is the four-vector representation $V_{1/2}\otimes\overline{V_{1/2}}\cong(\tfrac12,\tfrac12)$.
 
-**Physical interpretation: the one-particle module and the chiral fields.** The defining module is the **one-particle module**: a state of a biquaternion field is a section of it or of its conjugate, which is why the framework carries a Dirac pair rather than a single Weyl spinor, and why the mass term, which couples the two values, is a parity-respecting bilinear. The two inequivalent representations are the two values of a massless spin-$\tfrac12$ field, and the non-descent of the half-integral representations to $SO^+(1,3)$ is the spinor double cover.
+**Physical interpretation: the one-particle module and the chiral fields.** The defining module is the **one-particle module**: a state of a biquaternion field is a section of it or of its conjugate, which is why the framework carries a Dirac pair rather than a single Weyl spinor, and why the mass term, which couples the two values, is a parity-respecting bilinear. The two inequivalent representations are the two values of a massless spin-$\tfrac12$ field, and the non-descent of the half-integral representations to $SO_{+}(1,3)$ is the spinor double cover.
 
 ## Where the Biquaternion Algebra Sits
 
@@ -339,7 +339,7 @@ $$
 $$
 two copies of the defining representation. This is the module structure behind the identification $\mathbb{B}\cong M_2(\mathbb{C})\cong\operatorname{End}_{\mathbb{C}}(S)$, and it is developed in the companion article on the spinor module. The point to keep in view is that the same algebra carries different representations depending on which action is used: left multiplication gives two copies of $(\tfrac12,0)$, while conjugation gives the single irreducible $(\tfrac12,\tfrac12)$.
 
-**As the even Clifford algebra.** Finally, $\mathbb{B}\cong\mathrm{Cl}_{1,3}^{+}$ is the even subalgebra of the Clifford algebra of Minkowski space, and the spin group sits inside it,
+**As the even Clifford algebra.** Finally, $\mathbb{B}\cong\mathrm{Cl}_{+,1,3}$ is the even subalgebra of the Clifford algebra of Minkowski space, and the spin group sits inside it,
 $$
 \operatorname{Spin}(1,3)\cong SL(2,\mathbb{C})\subset\mathbb{B}\subset \mathrm{Cl}_{1,3}.
 $$
@@ -349,13 +349,13 @@ The spinor representation is the restriction of the Clifford module to the even 
 
 ## The Two-to-One Cover
 
-The map $\mathrm{Ad}:SL(2,\mathbb{C})\to SO^+(1,3)$ has kernel $\{\pm e_t\}$. This single fact controls the representation theory.
+The map $\mathrm{Ad}:SL(2,\mathbb{C})\to SO_{+}(1,3)$ has kernel $\{\pm e_t\}$. This single fact controls the representation theory.
 
 Because $\mathrm{Ad}$ is two-to-one and surjective, the groups have the same Lie algebra but different global structure:
 $$
-\boxed{\;SO^+(1,3)\cong SL(2,\mathbb{C})/\{\pm e_t\},
+\boxed{\;SO_{+}(1,3)\cong SL(2,\mathbb{C})/\{\pm e_t\},
 \qquad
-\pi_1\bigl(SO^+(1,3)\bigr)\cong\mathbb{Z}/2\mathbb{Z}\;},
+\pi_1\bigl(SO_{+}(1,3)\bigr)\cong\mathbb{Z}/2\mathbb{Z}\;},
 $$
 while $SL(2,\mathbb{C})$ is simply connected. The Lorentz group is doubly connected, and $SL(2,\mathbb{C})$ is its universal cover.
 
@@ -365,7 +365,7 @@ $$
 $$
 Consequently:
 
-- If $m+n\in\mathbb{Z}$, the element $-e_t$ acts trivially, and the representation descends to a genuine representation of the Lorentz group $SO^+(1,3)$. This is the **integer-spin** (tensor) case: $(0,0)$, $(\tfrac12,\tfrac12)$, $(1,0)$, $(1,1)$, and so on.
+- If $m+n\in\mathbb{Z}$, the element $-e_t$ acts trivially, and the representation descends to a genuine representation of the Lorentz group $SO_{+}(1,3)$. This is the **integer-spin** (tensor) case: $(0,0)$, $(\tfrac12,\tfrac12)$, $(1,0)$, $(1,1)$, and so on.
 - If $m+n\in\tfrac12+\mathbb{Z}$, the element $-e_t$ acts as $-\mathrm{id}$, and the representation does **not** descend: it is a genuine **spin representation** of the double cover $SL(2,\mathbb{C})$. This is the **half-integer-spin** case: $(\tfrac12,0)$, $(0,\tfrac12)$, $(\tfrac32,0)$, and so on.
 
 The defining spinor $(\tfrac12,0)$ is the simplest example: $\mathsf{M}_2(-e_t)=-I_2$, so $\pm\tilde U_{\mathrm{lor}}$ act differently on every spinor, whereas they act identically on every four-vector. In particular a rotation by $2\pi$, which is $e_t$ in the four-vector representation, is $-e_t$ on the spinor module; a rotation by $4\pi$ is the identity on both. The spinor therefore carries a genuine two-valued representation, and the sign of a spinor is a degree of freedom invisible to any four-vector. The companion article on the spinor module develops the spinor action and the bilinear pairings in detail; the point recorded here is its representation-theoretic classification.
@@ -383,7 +383,7 @@ A=\{\operatorname{diag}(\exp(t/2),\exp(-t/2)):t\in\mathbb{R}\},
 $$
 and $N$ unipotent. For $n_{\mathrm{par}}\in\mathbb{Z}$ and $\digamma_{\mathrm{par}}\in\mathbb{R}$ the $*$-unitary character $\xi_{n_{\mathrm{par}},\digamma_{\mathrm{par}}}(man)=u^{n_{\mathrm{par}}}\exp(i\theta_{\mathrm{pwt}})$ induces a $*$-unitary representation of the group, with $\theta_{\mathrm{pwt}}=\digamma_{\mathrm{par}} t$ real because the character frequency and the group parameter are real.
 $$
-\pi_{m,\digamma_{\mathrm{par}}}=\operatorname{Ind}_P^G(\xi_{m,\digamma_{\mathrm{par}}}),
+\pi_{m,\digamma_{\mathrm{par}}}=\operatorname{Ind}_{P,G}(\xi_{m,\digamma_{\mathrm{par}}}),
 $$
 the **principal series**: $*$-unitary by construction, irreducible for generic parameters and tempered for $\digamma_{\mathrm{par}}\in\mathbb{R}$, with $m$ a discrete parameter and $\digamma_{\mathrm{par}}$ a continuous one. Together with the **complementary series**, whose continuous parameter is purely imaginary and bounded, and the trivial representation, this is the $*$-unitary dual of $SL(2,\mathbb{C})$; the finite-dimensional polynomial representations are not in it, except for the trivial one. The compact subgroup $SU(2)$ supplies the finite-dimensional multiplets, and the passage from its discrete highest weights to the continuous parameter of the principal series is the complexification of the $*$-unitary dual.
 
@@ -423,7 +423,7 @@ the first from one Weyl spinor with the definite pairing, the second from one We
 
 ## Summary
 
-The group of unit-norm biquaternions is $SL(2,\mathbb{C})$, the double cover of the restricted Lorentz group $SO^+(1,3)$; rotor conjugation $\tilde{Q}\mapsto\tilde U_{\mathrm{lor}}\tilde{Q}\tilde U_{\mathrm{lor}}{}^{*}$ is the covering homomorphism, with kernel $\{\pm e_t\}$. The same abstract group is known in geometry as the group of motions of hyperbolic three-space, as the Möbius group $\mathrm{PSL}(2,\mathbb{C})$, and as the Laguerre group of the plane.
+The group of unit-norm biquaternions is $SL(2,\mathbb{C})$, the double cover of the restricted Lorentz group $SO_{+}(1,3)$; rotor conjugation $\tilde{Q}\mapsto\tilde U_{\mathrm{lor}}\tilde{Q}\tilde U_{\mathrm{lor}}{}^{*}$ is the covering homomorphism, with kernel $\{\pm e_t\}$. The same abstract group is known in geometry as the group of motions of hyperbolic three-space, as the Möbius group $\mathrm{PSL}(2,\mathbb{C})$, and as the Laguerre group of the plane.
 
 Within the group, the rotations form the subgroup $SU(2)\subset\mathbb{B}_{H}$, while the boosts are the Hermitian unit-norm biquaternions $\mathcal{B}\subset\mathbb{B}_{\Psi}$. The boosts are closed under inverse but not under multiplication: the product of two boost rotors is Hermitian exactly when the boosts are collinear, and otherwise is a boost times a rotation. The rotation angle is the Thomas–Wigner angle,
 $$
@@ -433,7 +433,7 @@ $$
 $$
 about the axis $-\vec u_x\times\vec u_y$; the boost factor has the composite rapidity $\cosh\theta_{\mathrm{rap},\mathrm c}=\cosh\theta_{\mathrm{rap},1}\cosh\theta_{\mathrm{rap},2}+\sinh\theta_{\mathrm{rap},1}\sinh\theta_{\mathrm{rap},2}\cos\theta$. Every unit-norm biquaternion has a unique polar decomposition $\tilde U_{\mathrm{lor}}=\tilde U_{\Psi,\mathrm b}\tilde u_{\mathrm r}$ into a boost and a rotation.
 
-The real Lie algebra is $\mathrm{SL}(2,\mathbb{C})_{\mathbb{R}}$, spanned by rotations $\vec e_{\imath}$ and boosts $B_{\mathrm{boost},k}=i\vec e_{\imath}$, with $[B_{\mathrm{boost},j},B_{\mathrm{boost},k}]=-2\varepsilon_{j\imath l}\vec e_l$; its complexification splits into two commuting $\mathrm{SU}(2)$'s, the self-dual and anti-self-dual halves. The finite-dimensional irreducibles are the $(m,n)$, $m,n\in\tfrac12\mathbb{Z}_{\geq0}$, of dimension $(2m+1)(2n+1)$; the biquaternion algebra carries $(\tfrac12,\tfrac12)$ under conjugation. Representations with $m+n\in\mathbb{Z}$ descend to $SO^+(1,3)$; those with $m+n\in\tfrac12+\mathbb{Z}$ are genuine spin representations of the double cover.
+The real Lie algebra is $\mathrm{SL}(2,\mathbb{C})_{\mathbb{R}}$, spanned by rotations $\vec e_{\imath}$ and boosts $B_{\mathrm{boost},k}=i\vec e_{\imath}$, with $[B_{\mathrm{boost},j},B_{\mathrm{boost},k}]=-2\varepsilon_{j\imath l}\vec e_l$; its complexification splits into two commuting $\mathrm{SU}(2)$'s, the self-dual and anti-self-dual halves. The finite-dimensional irreducibles are the $(m,n)$, $m,n\in\tfrac12\mathbb{Z}_{\geq0}$, of dimension $(2m+1)(2n+1)$; the biquaternion algebra carries $(\tfrac12,\tfrac12)$ under conjugation. Representations with $m+n\in\mathbb{Z}$ descend to $SO_{+}(1,3)$; those with $m+n\in\tfrac12+\mathbb{Z}$ are genuine spin representations of the double cover.
 
 The group that carries the transformations is represented as follows. The group of invertibles is $\mathbb{B}^{\times}\cong GL_2(\mathbb{C})$, of real dimension $8$, with the unit-norm subgroup $SL(2,\mathbb{C})$, the maximal compact subgroups $\mathrm{U}(2)$ and $SU(2)$, and the finite-dimensional algebraic representations of $GL_2(\mathbb{C})$ parameterised by the highest weight $(\eta_1,\eta_2)$. The defining module $V_{1/2}=\mathbb{C}^2$ is self-dual, and its conjugate is the other value: the two are the Weyl spinors, their sum is the Dirac spinor and their tensor product the four-vector representation $(\tfrac12,\tfrac12)$; the adjoint representation is $(1,0)\oplus(0,1)$. Tensor products obey the Clebsch–Gordan rule, with the ballot numbers counting the total-spin sectors of the tensor powers of the spinor. Unitarity is preserved by complexification only for the compact subgroup $SU(2)$; the only finite-dimensional $*$-unitary representation of $SL(2,\mathbb{C})$ is the trivial one, and the $*$-unitary representations are the infinite-dimensional principal and complementary series, the mode content of a field on the mass shell. The subgroup fixing a space-like direction is $SU(1,1)\cong SL(2,\mathbb{R})\cong Sp(2,\mathbb{R})$, the double cover of $SO(1,2)$, whose $*$-unitary dual is the discrete and continuous series rather than the principal series of the full group; it acts on the sphere $S^2=SU(2)/\mathrm{U}(1)$ and on the two hyperboloids $H_{\pm}=SU(1,1)/\mathrm{U}(1)$ and $H_{\mathrm{sl}}$, each modelled on one or two spinors of the defining module with the definite or the indefinite pairing.
 
@@ -450,7 +450,7 @@ The group that carries the transformations is represented as follows. The group 
 | $\langle\tilde Q\rangle_{\natural} = \langle\tilde Q,\tilde Q\rangle_{\natural}=\tilde Q\tilde Q^{\natural}$ | Biquaternion norm |
 | $\tilde U_{\mathrm{lor}}\in SL(2,\mathbb{C})$ | Unit-norm biquaternion (Lorentz rotor) |
 | $\tilde{Q}\mapsto\tilde U_{\mathrm{lor}}\tilde{Q}\tilde U_{\mathrm{lor}}{}^{*}$ | Rotor conjugation (four-vector action) |
-| $\mathrm{Ad}:SL(2,\mathbb{C})\to SO^+(1,3)$ | Two-to-one covering homomorphism, kernel $\{\pm e_t\}$ |
+| $\mathrm{Ad}:SL(2,\mathbb{C})\to SO_{+}(1,3)$ | Two-to-one covering homomorphism, kernel $\{\pm e_t\}$ |
 | $\tilde U_{\Psi,\mathrm b}=\cosh\frac{\theta_{\mathrm{rap}}}{2}+i\sinh\frac{\theta_{\mathrm{rap}}}{2}\vec u_{\mathrm b}$ | Boost rotor (Hermitian positive, in $\mathbb{B}_{\Psi}$) |
 | $\tilde u_{\mathrm r}=\cos\tfrac{\theta_{\mathrm{rot}}}{2}+\sin\tfrac{\theta_{\mathrm{rot}}}{2}\vec u_{\mathrm r}$ | Rotation rotor (unit real quaternion, in $SU(2)$) |
 | $\theta_{\mathrm{rap}}$ | Rapidity, $\tanh\theta_{\mathrm{rap}}=v_b$ |
@@ -462,13 +462,13 @@ The group that carries the transformations is represented as follows. The group 
 | $(m,n)=V_m\boxtimes V_n$ | Irreducible representation, $\dim=(2m+1)(2n+1)$ |
 | $(\tfrac12,0)$, $(0,\tfrac12)$ | Left- and right-handed Weyl spinors |
 | $(\tfrac12,\tfrac12)$ | Four-vector (biquaternion algebra as module) |
-| $m+n\in\mathbb{Z}$ vs $\tfrac12+\mathbb{Z}$ | Descends to $SO^+(1,3)$ vs genuine spin representation |
+| $m+n\in\mathbb{Z}$ vs $\tfrac12+\mathbb{Z}$ | Descends to $SO_{+}(1,3)$ vs genuine spin representation |
 | $\mathbb{B}^{\times}\cong GL_2(\mathbb{C})$ | Group of invertibles; real dimension $8$ |
 | $\mathrm{U}(2)$ | $*$-Unitary biquaternions; maximal compact subgroup of $\mathbb{B}^{\times}$ |
 | $(\eta_1,\eta_2)$ | Highest weight of an algebraic representation of $GL_2(\mathbb{C})$ |
 | $V_s$ | Irreducible representation of spin $s$, highest weight $2s$, dimension $2s+1$ |
 | $V_{1/2}^{\otimes N}$ | Ballot-number decomposition of the tensor powers of the spinor |
-| $\operatorname{Ind}_P^G(\xi_{m,\digamma_{\mathrm{par}}})$ | Principal series of $SL(2,\mathbb{C})$; $P=MAN$ the Borel subgroup |
+| $\operatorname{Ind}_{P,G}(\xi_{m,\digamma_{\mathrm{par}}})$ | Principal series of $SL(2,\mathbb{C})$; $P=MAN$ the Borel subgroup |
 | $SU(1,1)\cong SL(2,\mathbb{R})\cong Sp(2,\mathbb{R})$ | Subgroup fixing a space-like direction; double cover of $SO(1,2)$ |
 | $S^2$, $H_{\pm}$, $H_{\mathrm{sl}}$ | Sphere, two-sheeted time-like hyperboloid, one-sheeted hyperboloid |
 | $[u\vert v]=u^{\dagger}\sigma_3v$ | Indefinite $SU(1,1)$-invariant pairing |

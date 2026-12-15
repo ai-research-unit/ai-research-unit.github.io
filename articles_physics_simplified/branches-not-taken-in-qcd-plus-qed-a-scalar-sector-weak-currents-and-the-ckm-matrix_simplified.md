@@ -15,7 +15,7 @@ $$
 gauge invariant because the fermions are vector-like. Hence no Yukawa couplings, no symmetry breaking, no Higgs boson, no vev, no scalar quartic, no scalar loops or thresholds. A gauge-singlet scalar would be a deformation, not the Standard Model scalar.
 
 ### 2. No weak currents
-The gauge group has no $\mathrm{SU}(2)_L$ and no hypercharge factor; the fermions are vector-like (left and right in the same representation). Hence no $W^\pm,Z$, no weak charged or neutral currents, no neutrinos, no weak thresholds, no weak corrections to $\alpha$. Flavour is conserved by both gauge interactions ($\delta_{ff'}$ in the photon and gluon vertices), and the vector-like content cancels the retained gauge anomalies pairwise.
+The gauge group has no $\mathrm{SU}(2)_L$ and no hypercharge factor; the fermions are vector-like (left and right in the same representation). Hence no $W_{\pm},Z$, no weak charged or neutral currents, no neutrinos, no weak thresholds, no weak corrections to $\alpha$. Flavour is conserved by both gauge interactions ($\delta_{ff'}$ in the photon and gluon vertices), and the vector-like content cancels the retained gauge anomalies pairwise.
 
 ### 3. No CKM matrix
 Without a weak charged current there is no off-diagonal up-type–down-type coupling. Any unitary mixing matrix inserted between up-type and down-type quarks can be removed by the flavour rotations $U(3)_u\times U(3)_d$, which leave the kinetic, gauge and Dirac mass terms in diagonal form. There are no mixing angles and no CP-violating CKM phase; the only CP-odd parameter is $\theta_{\mathrm{QCD}}$.
@@ -24,7 +24,7 @@ Without a weak charged current there is no off-diagonal up-type–down-type coup
 | Branch | Would add | Why absent |
 |---|---|---|
 | Scalar | doublet, Higgs, Yukawa, vev | no $\mathrm{SU}(2)_L$; vector-like masses need no Yukawa; no symmetry breaking |
-| Weak currents | $W^\pm,Z$, chiral gauge content, neutrinos | gauge group is $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{\mathrm{em}}$; vector-like fermions |
+| Weak currents | $W_{\pm},Z$, chiral gauge content, neutrinos | gauge group is $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{\mathrm{em}}$; vector-like fermions |
 | CKM | three angles + one phase | flavour-diagonal gauge couplings; removable by flavour rotations |
 
 The weak currents need the scalar for mass and the CKM matrix for the charged current; the scalar needs the weak group to be a doublet; the CKM matrix needs the weak charged current to be physical.

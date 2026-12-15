@@ -1,4 +1,6 @@
 # __The Connection Path Integral in Biquaternionic Form__
+**Charge convention.** Charges are dimensionless Original Planck charges with $\epsilon_0=1$; the elementary charge magnitude is $e^{2}=\alpha_u=1/861.023$, the Coulomb potential is $e/r$, the force is $e_1e_2/r^2$, and the electron carries $-e$. The charge/coupling letter $q$ is signed as stated on the page: $q=Qe$ where the page uses the electric-charge sign, and $q=-Qe$ where it uses the opposite coupling sign.
+
 
 ----> <a href="../articles_physics_simplified/the-connection-path-integral-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
@@ -33,7 +35,7 @@ S[\tilde{A}_{\Phi}] = \int d^4r\left(-\tfrac14\sum_{\imath,\jmath}F_{\imath\jmat
 = -\tfrac12\int d^4r\;\mathrm{Re}\,\mathrm{Sc}\!\left(\tilde{F}\tilde{F}^{\natural}\right),
 $$
 
-the second form being the bilinear writing of the companion article. The constants are carried. Every exponent is written $2\pi\,i\,S[\tilde{A}_{\Phi}]$, the action a pure number in these units, so the exponent is a pure number with $h=1$; the coupling $\kappa=2\pi\,ϙ$ stands in the covariant derivative, and no charge is absorbed into the connection. The action depends on $\tilde{A}_{\Phi}$ only through $\tilde{F}$, and $\tilde{F}$ is invariant under the local transformation
+the second form being the bilinear writing of the companion article. The constants are carried. Every exponent is written $2\pi\,i\,S[\tilde{A}_{\Phi}]$, the action a pure number in these units, so the exponent is a pure number with $h=1$; the coupling $\kappa=2\pi\,q$ stands in the covariant derivative, and no charge is absorbed into the connection. The action depends on $\tilde{A}_{\Phi}$ only through $\tilde{F}$, and $\tilde{F}$ is invariant under the local transformation
 
 $$
 \tilde{A}_{\Phi}\;\longmapsto\;\tilde{A}_{\Phi,\Gamma}=\tilde{A}_{\Phi}-\tilde\nabla_\Phi\Gamma,

@@ -30,7 +30,7 @@ And it is a reversal rather than a degeneration: a stronger coupling gives a ric
 Reading one: a charge is a closed combination, operationally. A charge is a density integrable over a spacelike slice returning a constant, so
 
 $$
-Q[c]=\int_{\Sigma}\sum_ac_aj^t_a\,d^3r,\qquad \frac{dQ[c]}{dt}=0\iff\sum_{\imath}\varepsilon_{\imath}\partial_{\imath}\Bigl(\sum_ac_aj_{a,\imath}\Bigr)=0,
+Q[c]=\int_{\Sigma}\sum_ac_aj_{t,a}\,d^3r,\qquad \frac{dQ[c]}{dt}=0\iff\sum_{\imath}\varepsilon_{\imath}\partial_{\imath}\Bigl(\sum_ac_aj_{a,\imath}\Bigr)=0,
 $$
 
 and the word *ordinarily* is the whole content: covariant conservation is automatic and is not by itself a charge, since $\sum_{\imath}\varepsilon_{\imath}D_{\imath}j_{\imath}=0$ reads $\partial\!\cdot\!j=ig_4[A,j]$ with a right-hand side that is not zero — in components $-g_4f_{abc}A_bj_c$. So *a current and no charge* and *fifteen charges and no gauge field* are one integral at two values.

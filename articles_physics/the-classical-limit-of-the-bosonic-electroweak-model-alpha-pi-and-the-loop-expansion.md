@@ -1,5 +1,8 @@
 # __The Classical Limit of the Bosonic Electroweak Model: $2\alpha_u$ and the Loop Expansion__
 
+**Coupling convention.** The corpus unrationalized charges satisfy $e^2=\alpha_u$ and $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$. The rationalized amplitude couplings used in the mass, decay, vertex and gauge-self-interaction displays are $\hat e=2\sqrt2\pi e$, $\hat g=2\sqrt2\pi g$, $\hat g_{\mathrm Y}=2\sqrt2\pi g_{\mathrm Y}$, with $\hat e=\hat g\sin\theta_W=\hat g_{\mathrm Y}\cos\theta_W$. At $M_Z$: $e=0.03527$, $g=0.07335$, $g_{\mathrm Y}=0.04022$ and $\hat e=0.31339$, $\hat g=0.65174$, $\hat g_{\mathrm Y}=0.35742$.
+
+
 ----> <a href="../articles_physics_simplified/the-classical-limit-of-the-bosonic-electroweak-model-alpha-pi-and-the-loop-expansion_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
@@ -25,13 +28,13 @@ with $\alpha_u=e^2/(\epsilon_0hc_0)=1/861.023$ and the tree-level density of [Th
 At tree level the model has four parameters $g,g_{\mathrm Y},v,m_h$ (or $e,\theta_W,v,m_h$), the four gauge connections $W_{1},W_{2},W_{3},B$, the scalar doublet and the physical Higgs. The tree-level relations hold exactly:
 
 $$
-M_W=\frac{gv}{2},\qquad
-M_Z=\frac{\sqrt{g^2+g_{\mathrm Y}^2}v}{2},\qquad
+M_W=\frac{\hat g\,v}{2},\qquad
+M_Z=\frac{\sqrt{\hat g^2+\hat g_{\mathrm Y}^2}\,v}{2},\qquad
 \cos\theta_W=\frac{g}{\sqrt{g^2+g_{\mathrm Y}^2}},\qquad
 e=g\sin\theta_W .
 $$
 
-The tree-level spectrum has a massless photon, massive $W^\pm$ and $Z$, and one Higgs of mass $m_h$: $2+3+3+3+1=12$ states. No goldstone is physical; the three eaten directions are longitudinal vector polarisations.
+The tree-level spectrum has a massless photon, massive $W_{\pm}$ and $Z$, and one Higgs of mass $m_h$: $2+3+3+3+1=12$ states. No goldstone is physical; the three eaten directions are longitudinal vector polarisations.
 
 ## What the Limit Deletes
 
@@ -65,19 +68,19 @@ $$
 with $D_\mu H=(\partial_\mu+ig\tau_aW_{a,\mu}+ig_{\mathrm Y}YB_\mu)H$. The tree-level parameters are $g,g_{\mathrm Y},v,m_h$ (or $e,\theta_W,v,m_h$); the tree-level relations
 
 $$
-M_W=\frac{gv}{2},\qquad
-M_Z=\frac{\sqrt{g^2+g_{\mathrm Y}^2}v}{2},\qquad
+M_W=\frac{\hat g\,v}{2},\qquad
+M_Z=\frac{\sqrt{\hat g^2+\hat g_{\mathrm Y}^2}\,v}{2},\qquad
 e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W
 $$
 
-hold exactly in the classical limit. The tree-level spectrum is the photon, $W^\pm$, $Z$ and the Higgs, with twelve physical states; the three Goldstones are eaten and are not physical.
+hold exactly in the classical limit. The tree-level spectrum is the photon, $W_{\pm}$, $Z$ and the Higgs, with twelve physical states; the three Goldstones are eaten and are not physical.
 
 ## What the Classical Limit Deletes
 
 The limit deletes all quantum corrections:
 
 1. **Running couplings.** The beta functions of $g,g_{\mathrm Y},\lambda$ vanish in the limit; the couplings are constants, not functions of the renormalisation scale. There is no Landau pole and no running of $\theta_W$ at tree level.
-2. **Widths and imaginary parts.** The one-loop self-energies have imaginary parts corresponding to decay channels; their imaginary parts give the widths $\Gamma_W,\Gamma_Z,\Gamma_h$. In the classical limit the propagators have poles on the real axis and zero width. The tree-level decays that are kinematically allowed (such as $h\to W^+W^-$ or $h\to ZZ$ when $m_h>2M_V$) remain as tree-level processes; what is deleted is the loop-corrected width and the imaginary part of the self-energy.
+2. **Widths and imaginary parts.** The one-loop self-energies have imaginary parts corresponding to decay channels; their imaginary parts give the widths $\Gamma_W,\Gamma_Z,\Gamma_h$. In the classical limit the propagators have poles on the real axis and zero width. The tree-level decays that are kinematically allowed (such as $h\to W_{+}W_{-}$ or $h\to ZZ$ when $m_h>2M_V$) remain as tree-level processes; what is deleted is the loop-corrected width and the imaginary part of the self-energy.
 3. **Oblique and vertex corrections.** The one-loop corrections to the vector self-energies, the $\Delta\rho$ parameter, the $S,T,U$ oblique parameters and the vertex corrections to gauge and Higgs couplings are set to zero.
 4. **Loop-induced vertices.** The $h\gamma\gamma$ and $hZ\gamma$ vertices are absent at tree level and are generated only at one loop by the charged $W$ loop; they are deleted in the classical limit. There is no $hgg$ vertex because there are no gluons and no colour.
 5. **Scalar loop corrections.** The Coleman–Weinberg terms of the one-loop effective potential and the loop corrections to the Higgs self-couplings are deleted; the tree potential $-\mu^2H^\dagger H+\lambda(H^\dagger H)^2$ is exact.
@@ -87,7 +90,7 @@ The limit does not delete the tree-level Goldstone coupling in a general gauge, 
 
 ## What Survives and What Is Absent
 
-The surviving classical content is the full tree-level bosonic electroweak model: the two triple and four quartic gauge vertices, the gauge–scalar vertices from $|D_\mu H|^2$, the Higgs cubic and quartic, the mixing of the neutral gauge fields into $Z$ and $A$, and the tree-level amplitudes such as $W^+W^-\to W^+W^-$ with the Higgs exchange that enforces unitarity. The classical limit is a consistent tree-level theory with four parameters.
+The surviving classical content is the full tree-level bosonic electroweak model: the two triple and four quartic gauge vertices, the gauge–scalar vertices from $|D_\mu H|^2$, the Higgs cubic and quartic, the mixing of the neutral gauge fields into $Z$ and $A$, and the tree-level amplitudes such as $W_{+}W_{-}\to W_{+}W_{-}$ with the Higgs exchange that enforces unitarity. The classical limit is a consistent tree-level theory with four parameters.
 
 There is no tree-level spin-half coupling, no Yukawa vertex, no CKM or PMNS vertex and no colour vertex. The absence of chiral fermions means that the perturbative gauge anomaly is identically zero in the quantum theory and there is no anomaly-cancellation condition to maintain; the classical limit does not have to delete an anomaly because there is none. The nonperturbative topological sector (the sphaleron) remains part of the bosonic gauge configuration space, but it is a classical saddle and has no fermion-number anomaly because no fermion-number current exists. The quantum Slavnov–Taylor identity of the full bosonic model still holds in the loop expansion; the classical limit simply keeps the tree-level part of it.
 
@@ -95,16 +98,16 @@ There is no tree-level spin-half coupling, no Yukawa vertex, no CKM or PMNS vert
 
 ## Detailed Balance of Tree and Loop Contributions
 
-The classical limit is not a limit of the gauge couplings themselves; it is the formal limit of $\hbar$ or of the loop-counting parameter $2\alpha_u$ with the dimensionless ratios of the tree-level Lagrangian held fixed. In practice one organizes the calculation by the number of loops: a tree-level amplitude is leading, a one-loop amplitude is suppressed by one power of $2\alpha_u$ or $g^2/(16\pi^2)$, and higher loops are suppressed by further powers. The tree-level relations $M_W=gv/2$, $M_Z=\sqrt{g^2+g_{\mathrm Y}^2}v/2$ and $e=g\sin\theta_W$ are exact in this limit; the one-loop corrections to these relations are part of the deleted quantum content. The tree-level scalar potential is the quartic double-well form with the cubic and quartic Higgs couplings fixed by $m_h$ and $v$; the Coleman–Weinberg corrections, the running of $\lambda$ and the wave-function renormalisation are deleted. The tree-level gauge self-interactions and gauge-scalar couplings survive because they are part of the classical Lagrangian; the loop-induced $h\gamma\gamma$ and $hZ\gamma$ vertices are deleted because they require a charged $W$ loop and have no tree-level counterpart. There are no tree-level fermion couplings, no Yukawa vertices, no CKM or PMNS vertices and no colour vertices; the perturbative anomaly is identically zero because there are no chiral fermions. The classical limit therefore keeps exactly the tree-level bosonic electroweak model with its twelve physical states and four parameters, and every quantum correction is organized as a power of the loop parameter that is sent to zero.
+The classical limit is not a limit of the gauge couplings themselves; it is the formal limit of $\hbar$ or of the loop-counting parameter $2\alpha_u$ with the dimensionless ratios of the tree-level Lagrangian held fixed. In practice one organizes the calculation by the number of loops: a tree-level amplitude is leading, a one-loop amplitude is suppressed by one power of $2\alpha_u$ or $g^2/(16\pi^2)$, and higher loops are suppressed by further powers. The tree-level relations $M_W=\hat g\,v/2$, $M_Z=\sqrt{\hat g^2+\hat g_{\mathrm Y}^2}\,v/2$ and $e=g\sin\theta_W$ are exact in this limit; the one-loop corrections to these relations are part of the deleted quantum content. The tree-level scalar potential is the quartic double-well form with the cubic and quartic Higgs couplings fixed by $m_h$ and $v$; the Coleman–Weinberg corrections, the running of $\lambda$ and the wave-function renormalisation are deleted. The tree-level gauge self-interactions and gauge-scalar couplings survive because they are part of the classical Lagrangian; the loop-induced $h\gamma\gamma$ and $hZ\gamma$ vertices are deleted because they require a charged $W$ loop and have no tree-level counterpart. There are no tree-level fermion couplings, no Yukawa vertices, no CKM or PMNS vertices and no colour vertices; the perturbative anomaly is identically zero because there are no chiral fermions. The classical limit therefore keeps exactly the tree-level bosonic electroweak model with its twelve physical states and four parameters, and every quantum correction is organized as a power of the loop parameter that is sent to zero.
 
 ## Checks on the Classical Limit
 
-First, the loop parameter is $2\alpha_u\simeq2.3\times10^{-3}$ and the classical limit sends it to zero. Second, the four parameters are $g,g_{\mathrm Y},v,m_h$, with tree relations $M_W=gv/2$ and $M_Z=\sqrt{g^2+g_{\mathrm Y}^2}v/2$. Third, widths, running, oblique corrections and loop-induced vertices are deleted, while allowed tree-level scalar decays survive. Fourth, there are no spin-half or colour loops to delete. Fifth, $h\gamma\gamma$ and $hZ\gamma$ are absent at tree level and there is no $hgg$. Sixth, the perturbative anomaly is identically zero and the tree-level density is dimension four. These checks confirm that the classical limit is the tree-level bosonic electroweak Lagrangian with its exact classical relations and physical spectrum.
+First, the loop parameter is $2\alpha_u\simeq2.3\times10^{-3}$ and the classical limit sends it to zero. Second, the four parameters are $g,g_{\mathrm Y},v,m_h$, with tree relations $M_W=\hat g\,v/2$ and $M_Z=\sqrt{\hat g^2+\hat g_{\mathrm Y}^2}\,v/2$. Third, widths, running, oblique corrections and loop-induced vertices are deleted, while allowed tree-level scalar decays survive. Fourth, there are no spin-half or colour loops to delete. Fifth, $h\gamma\gamma$ and $hZ\gamma$ are absent at tree level and there is no $hgg$. Sixth, the perturbative anomaly is identically zero and the tree-level density is dimension four. These checks confirm that the classical limit is the tree-level bosonic electroweak Lagrangian with its exact classical relations and physical spectrum.
 
 ## Checks
 
 1. Loop parameter $2\alpha_u\simeq2.3\times10^{-3}$; classical limit sends it to zero.
-2. Four parameters $g,g_{\mathrm Y},v,m_h$; tree relations $M_W=gv/2$, $M_Z=\sqrt{g^2+g_{\mathrm Y}^2}v/2$.
+2. Four parameters $g,g_{\mathrm Y},v,m_h$; tree relations $M_W=\hat g\,v/2$, $M_Z=\sqrt{\hat g^2+\hat g_{\mathrm Y}^2}\,v/2$.
 3. Widths, running, oblique corrections and loop-induced vertices deleted; tree-level scalar decay survives if kinematically open.
 4. No spin-half or colour loops to delete.
 5. No $h\gamma\gamma$ or $hZ\gamma$ at tree level; no $hgg$.

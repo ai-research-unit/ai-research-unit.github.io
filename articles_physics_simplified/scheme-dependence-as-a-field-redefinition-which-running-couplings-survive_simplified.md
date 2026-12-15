@@ -33,7 +33,7 @@ The test needs a family of redefinitions, and one regulator supplies it, so the 
 $$
 I_{>}(0)=\frac{1}{8\pi^{2}}\log b+O\!\left(\frac{m_{0}^{2}}{\Lambda^{2}}\right)
 \qquad\text{and}\qquad
-\int\!\frac{d^{d}k}{(2\pi)^{d}}\frac{1}{(k^{2})^{2}}=\frac{1}{8\pi^{2}}\cdot\frac{1}{\epsilon}+O(\epsilon^{0}).
+\int d^{d}k\,\frac{1}{(k^{2})^{2}}=\frac{1}{8\pi^{2}}\cdot\frac{1}{\epsilon}+O(\epsilon^{0}).
 $$
 
 That agreement is the corpus's evidence that $1/(8\pi^{2})$ is physical, and it is the only such comparison the corpus has.
@@ -54,7 +54,7 @@ The pattern: what survives is attached to a dimensionless ratio or a sign, and w
 
 ### 5. Why the cutoff is not physical, and when it becomes so
 
-A redefinition with a scale-dependent coefficient changes which modes are called high and which low, so it moves the surface at which the cut is made. No experiment can therefore report a value of $\Lambda$. The cutoff becomes physical when something physical sits at it — a state of known mass — which is why the hierarchy article may speak of a cutoff at $M_{\mathrm{Pl}}$ and this article may not speak of a cutoff in general. The Planck scale is a threshold with a state behind it; an arbitrary $\Lambda$ is not.
+A redefinition with a scale-dependent coefficient changes which modes are called high and which low, so it moves the surface at which the cut is made. No experiment can therefore report a value of $\Lambda$. The cutoff becomes physical when something physical sits at it — a state of known mass — which is why the hierarchy article may speak of a cutoff at $m_P$ and this article may not speak of a cutoff in general. The Planck scale is a threshold with a state behind it; an arbitrary $\Lambda$ is not.
 
 ### 6. Truncation adds a second layer
 
@@ -73,7 +73,7 @@ A field redefinition does not touch the channel structure: the step stays comple
 
 ## Five-Sentence Summary
 
-A scheme is a choice of variables, and a change of regulator is a scale-dependent field redefinition $\xi\to\xi+\epsilon F[\xi]$, so any computed number can be tested by asking whether it moves. The test has four steps and is never vacuous and never complete. Applied to the corpus, it separates the residues $1/(8\pi^{2})$, $b_{0}$ and $b_{1}$, the signs of the beta functions and the existence of fixed points, which survive, from the value of the action at a scale, the coefficients of a fixed-order derivative expansion and the numerical cutoff, which do not. The cutoff becomes physical only where a state sits, which is why a cutoff at $M_{\mathrm{Pl}}$ is a different object from a cutoff in general. And a field redefinition does not touch the channel structure, so the state's relative-entropy monotone survives every change of scheme while the action's coefficients do not.
+A scheme is a choice of variables, and a change of regulator is a scale-dependent field redefinition $\xi\to\xi+\epsilon F[\xi]$, so any computed number can be tested by asking whether it moves. The test has four steps and is never vacuous and never complete. Applied to the corpus, it separates the residues $1/(8\pi^{2})$, $b_{0}$ and $b_{1}$, the signs of the beta functions and the existence of fixed points, which survive, from the value of the action at a scale, the coefficients of a fixed-order derivative expansion and the numerical cutoff, which do not. The cutoff becomes physical only where a state sits, which is why a cutoff at $m_P$ is a different object from a cutoff in general. And a field redefinition does not touch the channel structure, so the state's relative-entropy monotone survives every change of scheme while the action's coefficients do not.
 
 ## One-Sentence Version
 

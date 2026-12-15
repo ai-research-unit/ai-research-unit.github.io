@@ -89,7 +89,7 @@ not contain. So the loop generates a $\delta\mu_{s}$ that the tree did not need.
 
 **The one identity that ties the two languages.** The pole and the logarithm of a one-loop determinant carry one
 coefficient, and the trace-mass counterterm is a quarter of the trace-projector part of the mass matrix:
-$\delta\mu_{s}^{\mathrm{eff}}=\tfrac14\delta M^{2}_{\mathrm{tr}}$. The factor four is
+$\delta\mu_{\mathrm{eff},s}=\tfrac14\delta M^{2}_{\mathrm{tr}}$. The factor four is
 $\operatorname{tr}\mathbb 1$, the same four as in the tree split. So the question "does the loop regenerate the
 trace mass" and the question "does the sixteen split" are one question, and the article states it once.
 
@@ -106,7 +106,7 @@ be a tuning, and *The Effective Theory* states which tuning.
 
 **What is subtracted.** The divergences of the determinants, in the parent's scheme, at the scale
 $M_{\mathrm{VR}}$. The finite parts are fixed by the matching, and the matching is the parent's with the trace
-mass replaced by $\mu_{\Xi}$ at tree level and by $\mu_{\Xi}+4\mu_{s}^{\mathrm{eff}}$ at one loop.
+mass replaced by $\mu_{\Xi}$ at tree level and by $\mu_{\Xi}+4\mu_{\mathrm{eff},s}$ at one loop.
 
 **What is not subtracted.** The finite threshold correction of the heavy trace in the parent has no counterpart
 here, because there is no heavy trace: at $\mu_{s}=0$ the trace is degenerate with the fifteen, and integrating
@@ -136,7 +136,7 @@ exactly the set of structures the log can multiply: $\delta\mu_{\Xi}$ for the id
 for the projector part, and the quartic and gauge counterterms from the other diagrams.
 
 **Why the scheme matters for the finite part.** The coefficient of the logarithm is universal; the constant is
-not. A reader comparing two papers' values of $\mu_{s}^{\mathrm{eff}}$ at $\mu_{\Xi}$ should compare the
+not. A reader comparing two papers' values of $\mu_{\mathrm{eff},s}$ at $\mu_{\Xi}$ should compare the
 logarithms' coefficients, which agree, and not the constants, which need not.
 
 **The one scheme-independent statement.** "The split vanishes when $\lambda_{1}+10\lambda_{3}+12\lambda_{4}=0$
@@ -181,7 +181,7 @@ tree-level statement is exact there.
 4. The loop can regenerate $\delta\mu_{s}$, because no symmetry forbids the structure.
 5. The scalar piece of the regeneration is proportional to $\lambda_{1}+10\lambda_{3}+12\lambda_{4}$; the gauge
    piece is nonzero whenever $g_{4}\neq0$.
-6. $\delta\mu_{s}^{\mathrm{eff}}=\tfrac14\delta M^{2}_{\mathrm{tr}}$, and the factor four is
+6. $\delta\mu_{\mathrm{eff},s}=\tfrac14\delta M^{2}_{\mathrm{tr}}$, and the factor four is
    $\operatorname{tr}\mathbb 1$.
 7. The vacuum energy is the case's own, because the spectrum changed.
 
@@ -202,7 +202,7 @@ $M_{\mathrm{VR}}$, and $\mu_{\Xi}$ is a parameter, not a subtraction point.
 | $d=4-2\epsilon$ | dimensional regularisation, the parent's scheme |
 | $\delta\mu_{s}$ | the trace-mass counterterm, absent at tree level |
 | $\lambda_{1}+10\lambda_{3}+12\lambda_{4}$ | the scalar trace-projector coefficient |
-| $\delta\mu_{s}^{\mathrm{eff}}=\tfrac14\delta M^{2}_{\mathrm{tr}}$ | the factor four is $\operatorname{tr}\mathbb 1$ |
+| $\delta\mu_{\mathrm{eff},s}=\tfrac14\delta M^{2}_{\mathrm{tr}}$ | the factor four is $\operatorname{tr}\mathbb 1$ |
 | $M_{\mathrm{VR}}$ | the subtraction and matching scale |
 
 ## Further Reading

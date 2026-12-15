@@ -13,7 +13,7 @@ No: the apparatus is the general one unchanged — seven vertex types, the sixte
 
 The Lagrangian is not rewritten, no row is removed, no coupling is set to zero and no field is integrated out: the eleven rows, seven vertex types and fifteen constants are the same before and after, because a loop is not a row. What the corner removes is four corrections that are not rows — the running with $b_0=34/3$, the one-loop potential, the trace anomaly and the zero-point sum — none of which is a vertex and none of which changes a propagator at tree level, so the apparatus remains exactly the general apparatus.
 
-The expansion parameter is $\alpha_4/\pi$, $1.85\%$ at $M_X$ and $0.53\%$ at $M_P$, and it is an error bar and not a coupling in a vertex: no rule carries $\alpha_4/\pi$, because a loop correction is what the number multiplies and the loop is what the corner sets to zero.
+The expansion parameter is $\alpha_4/\pi$, $1.85\%$ at $M_X$ and $0.42\%$ at $m_P$, and it is an error bar and not a coupling in a vertex: no rule carries $\alpha_4/\pi$, because a loop correction is what the number multiplies and the loop is what the corner sets to zero.
 
 ### 2. The seven vertex types, unchanged
 
@@ -57,7 +57,7 @@ Above $M_{\mathrm{VR}}$, at loop order zero, with the full $\mathrm{SU}(4)$ Lagr
 2. What it removes — the running with $b_0=34/3$, the one-loop potential, the trace anomaly and the zero-point sum — are four corrections and not vertices.
 3. All seven vertex types are present, including the relation $g_{AAAA}=g_{AAA}^2$ that a loop would spoil, while the scalar cubic is declined by the ledger at every order.
 4. The propagators are the massless ones for the fifteen connections, fifteen ghosts and eight Weyl fields, plus the scalar's $15+1$ split at $\mu_{\Xi}$ and $\mu_{\Xi}+4\mu_s$, with one gauge parameter and no mixing.
-5. No running, width, bound state or new gauge parameter is available, and the only number the corner supplies is the error bar $\alpha_4/\pi$ — $1.85\%$ at $M_X$ and $0.53\%$ at $M_P$ — which is not a Feynman rule.
+5. No running, width, bound state or new gauge parameter is available, and the only number the corner supplies is the error bar $\alpha_4/\pi$ — $1.85\%$ at $M_X$ and $0.42\%$ at $m_P$ — which is not a Feynman rule.
 
 ## One-Sentence Version
 

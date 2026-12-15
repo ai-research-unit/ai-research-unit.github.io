@@ -98,7 +98,7 @@ The complete Standard Model density in [The Complete Lagrangian Density of the S
 
 **Gauge invariance.** Both curvature squares are invariant; the Dirac terms are invariant under $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{\mathrm{em}}$; the mass terms are invariant because the fermions are vector-like; the theta term is a total derivative of a gauge-invariant density.
 
-**Absence checks.** No $W^\pm$, $Z$, scalar doublet, Yukawa coupling, neutrino or CKM entry appears. No photon self-coupling appears. No gluon or photon mass term appears. No four-fermion operator appears at dimension four.
+**Absence checks.** No $W_{\pm}$, $Z$, scalar doublet, Yukawa coupling, neutrino or CKM entry appears. No photon self-coupling appears. No gluon or photon mass term appears. No four-fermion operator appears at dimension four.
 
 ## Summary
 

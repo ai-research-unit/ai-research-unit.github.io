@@ -162,7 +162,7 @@ adjoint's amplitude, and the rows that vanish identically on the hyperplane.
 **The identity.** Every $4\times4$ matrix obeys its own characteristic equation. For traceless $\Xi_{0}$ with
 eigenvalues $\lambda_{i}$ summing to zero, $\lambda^{4}+e_{2}\lambda^{2}-e_{3}\lambda+e_{4}=0$ with
 $e_{2}=-\tfrac12\operatorname{tr}\Xi_{0}^{2}$, $e_{3}=\tfrac13\operatorname{tr}\Xi_{0}^{3}$,
-$e_{4}=\det\Xi_{0}$. Multiplying by $\Xi_{0}^{0}$ and taking the trace gives the relation the whole case turns on:
+$e_{4}=\det\Xi_{0}$. Multiplying by $\Xi_{0,0}$ and taking the trace gives the relation the whole case turns on:
 
 $$
 \boxed{\;\operatorname{tr}\Xi_{0}^{4}=\tfrac12\bigl(\operatorname{tr}\Xi_{0}^{2}\bigr)^{2}-4\det\Xi_{0}.\;}

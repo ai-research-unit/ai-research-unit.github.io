@@ -43,7 +43,7 @@ $$
 $$
 The generating functional is
 $$
-Z[\tilde J_{\Phi,+},\tilde J_{\Phi,-}] = \int\mathcal{D}\tilde{Ξ}_+\mathcal{D}\tilde{Ξ}_-\;\exp(i\theta_{\mathrm{act}}^{+}-i\theta_{\mathrm{act}}^{-}+i\theta_{\mathrm{src}}),
+Z[\tilde J_{\Phi,+},\tilde J_{\Phi,-}] = \int\mathcal{D}\tilde{Ξ}_+\mathcal{D}\tilde{Ξ}_-\;\exp(i\theta_{\mathrm{act},+}-i\theta_{\mathrm{act},-}+i\theta_{\mathrm{src}}),
 $$
 with the branch actions $\theta_{\mathrm{act},\pm}=2\pi S[\tilde{Ξ}_\pm]$ and the source angle $\theta_{\mathrm{src}}=2\pi\int(\tilde J_{\Phi,+}\tilde{Ξ}_+-\tilde J_{\Phi,-}\tilde{Ξ}_-)$, all real and dimensionless because each is a real action times $2\pi$ or a real pairing times $2\pi$; the relative sign is between the two branches. The two-branch action is the difference of two copies of the ordinary action, and the minus branch is integrated with the opposite orientation, which is what makes the formalism genuinely *in-in*: the final state is summed over, not fixed. This is standard (Schwinger 1961; Keldysh 1964; Kadanoff–Baym; see the cited reviews) and is transcribed.
 
@@ -104,7 +104,7 @@ R^2 = I_2 ,
 $$
 so $R\in O(2)$. The group $O(2)=\mathrm{U}(1)\rtimes\mathbb{Z}_2$ is the group of the branch-space rotations, and its $\mathbb{Z}_2$ subgroup is the exchange of the two branches, i.e. the reversal of the contour's orientation. The same group governs the one-mode Bogoliubov transformations of the companion article on Bogoliubov transformations; the $\mathbb{Z}_2$ there is the particle–hole exchange, and here it is the branch exchange. That the two are the same $O(2)$ is a statement about the two-dimensional real orthogonal group, not an identification of the two physical operations.
 
-**The rotated matrix.** Rotating the CTP matrix $G=\left(\begin{smallmatrix}G_{++}&G_{+-}\\G_{-+}&G_{--}\end{smallmatrix}\right)$ by $R$, $\mathcal G=R\,G\,R^{T}$ (with $R^T=R$), and using the sum rules gives
+**The rotated matrix.** Rotating the CTP matrix $G=\left(\begin{smallmatrix}G_{++}&G_{+-}\G_{-+}&G_{--}\end{smallmatrix}\right)$ by $R$, $\mathcal G=R\,G\,R^{T}$ (with $R^T=R$), and using the sum rules gives
 $$
 \boxed{\;\mathcal G = \begin{pmatrix} G_{\mathrm{Kel}} & G_{R} \\ G_{A} & 0\end{pmatrix}\;}.
 $$
@@ -191,7 +191,7 @@ The generating-functional structure of the previous articles carries over with t
 $$
 J = \begin{pmatrix}\tilde J_{\Phi,+}\tilde J_{\Phi,-}\end{pmatrix},
 \qquad
-Z[\tilde J_{\Phi,+},\tilde J_{\Phi,-}] = \int\mathcal{D}\tilde{Ξ}_+\mathcal{D}\tilde{Ξ}_-\;\exp(i\theta_{\mathrm{act}}^{+}-i\theta_{\mathrm{act}}^{-}+i\theta_{\mathrm{src}}) ,
+Z[\tilde J_{\Phi,+},\tilde J_{\Phi,-}] = \int\mathcal{D}\tilde{Ξ}_+\mathcal{D}\tilde{Ξ}_-\;\exp(i\theta_{\mathrm{act},+}-i\theta_{\mathrm{act},-}+i\theta_{\mathrm{src}}) ,
 $$
 one defines $W=-i\log Z$ and obtains the branch-indexed connected functions as its source derivatives; the Legendre transform in both sources gives the two-particle-irreducible effective action, whose stationarity is the Kadanoff–Baym equation. This is the contour version of *The Effective Action: The Legendre Transform, the 1PI Correlators and the Quantum Equation of Motion*, with the fields and sources taking values in the module and with one extra external index. The biquaternion content is unchanged: the sources are module-valued, the quadratic operator is the biquaternion-norm operator, and the sector factorization holds whenever the operator is central.
 
@@ -203,7 +203,7 @@ one defines $W=-i\log Z$ and obtains the branch-indexed connected functions as i
 
 **Established (framework and algebra).**
 - The CTP field space is the field module tensored with a branch space, $\mathcal{V}_{\mathrm{field}}\otimes\mathbb{C}^2_{\mathrm{br}}$; the branch index is external to $\mathbb{B}$, and it must not be identified with the algebra's $M_2(\mathbb{C})$ or with the material/informational decomposition.
-- The Keldysh rotation is $R\in O(2)$ with $\det R=-1$, $R^2=I_2$; the rotated Green's function matrix is $\left(\begin{smallmatrix}G_{\mathrm{Kel}}&G_{R}\\G_{A}&0\end{smallmatrix}\right)$ with the $qq$ entry exactly zero; verified on an explicit consistent CTP matrix.
+- The Keldysh rotation is $R\in O(2)$ with $\det R=-1$, $R^2=I_2$; the rotated Green's function matrix is $\left(\begin{smallmatrix}G_{\mathrm{Kel}}&G_{R}\G_{A}&0\end{smallmatrix}\right)$ with the $qq$ entry exactly zero; verified on an explicit consistent CTP matrix.
 - At equilibrium $G_{\mathrm{Kel}}=\coth(\beta\omega/2)(G_{R}-G_{A})=(1+2n_{\mathrm B})(G_{R}-G_{A})$; verified for a model retarded function and several frequencies. The thermal factor is central and multiplies the module structure identically.
 
 **Standard, and transcribed.**
@@ -246,7 +246,7 @@ R=\frac{1}{\sqrt2}\begin{pmatrix}1&1\\1&-1\end{pmatrix},
 $$
 brings the matrix of Green's functions to
 $$
-\mathcal G=\begin{pmatrix}G_{\mathrm{Kel}}&G_{R}\\G_{A}&0\end{pmatrix},
+\mathcal G=\begin{pmatrix}G_{\mathrm{Kel}}&G_{R}\G_{A}&0\end{pmatrix},
 $$
 with the $qq$ entry exactly zero; this was verified on the consistent set $G_{++}=2.5$, $G_{+-}=1$, $G_{-+}=3$, $G_{--}=1.5$, which gives $G_{R}=1.5$, $G_{A}=-0.5$, $G_{\mathrm{Kel}}=4$, and the rotated matrix $\left(\begin{smallmatrix}4&1.5\\-0.5&0\end{smallmatrix}\right)$. At equilibrium the fluctuation–dissipation relation
 $$
@@ -269,7 +269,7 @@ was checked for a model retarded function at $\beta=2$ and several frequencies; 
 | $G_{R}=G_{++}-G_{+-}$, $G_{A}=G_{+-}-G_{--}$ | Retarded and advanced functions |
 | $R=\frac{1}{\sqrt2}\left(\begin{smallmatrix}1&1\\1&-1\end{smallmatrix}\right)\in O(2)$ | Keldysh rotation; $\det R=-1$, $R^2=I_2$ |
 | $\tilde{Ξ}_{cl},\tilde{Ξ}_q$ | Classical / quantum components |
-| $\mathcal G=\left(\begin{smallmatrix}G_{\mathrm{Kel}}&G_{R}\\G_{A}&0\end{smallmatrix}\right)$ | Rotated Green's-function matrix ($qq$ entry $0$) |
+| $\mathcal G=\left(\begin{smallmatrix}G_{\mathrm{Kel}}&G_{R}\G_{A}&0\end{smallmatrix}\right)$ | Rotated Green's-function matrix ($qq$ entry $0$) |
 | $A(\omega)=-i(G_{R}-G_{A})$ | Spectral function, $A\ge0$ |
 | $G_{\mathrm{Kel}}=\coth(\beta\omega/2)(G_{R}-G_{A})$ | Fluctuation–dissipation relation |
 | $n_{\mathrm B}(\omega)=1/(\exp(\beta\omega)-1)$ | Bose occupation number |

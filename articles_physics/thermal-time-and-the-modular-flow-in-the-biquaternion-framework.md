@@ -62,7 +62,7 @@ This is why thermal time is a proposal about type III. Where the flow is inner, 
 
 The **thermal time hypothesis** (Connes–Rovelli, 1994) states:
 
-> In a theory in which no time evolution is given a priori, a state $\omega$ on the algebra of observables determines the physical time evolution up to inner automorphisms, and that evolution is the modular flow $\sigma_{r'_{t}}^\omega$ of the state. The modular parameter $r'_t$ is the **thermal time**; a Hamiltonian is a derived object, the generator of the flow, defined only where the flow is inner.
+> In a theory in which no time evolution is given a priori, a state $\omega$ on the algebra of observables determines the physical time evolution up to inner automorphisms, and that evolution is the modular flow $\sigma_{r'_{t},\omega}$ of the state. The modular parameter $r'_t$ is the **thermal time**; a Hamiltonian is a derived object, the generator of the flow, defined only where the flow is inner.
 
 The proposal is motivated by the algebraic structure of generally covariant theories, in which the observables form a von Neumann algebra, the state is the only invariant datum, and the modular flow is the unique canonical one-parameter group the state supplies. It recovers the ordinary notion of time in the limits in which a Hamiltonian exists, and it predicts that time is state-dependent: two observers in different states have different thermal times, agreeing only up to the inner automorphisms that the states share.
 

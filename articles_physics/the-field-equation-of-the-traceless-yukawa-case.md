@@ -24,11 +24,11 @@ $$
 **The connection equation.** The variation of $A_{a,\imath}$ gives the parent's sourced equation, because the case keeps $g_{4}$ and therefore keeps both currents:
 
 $$
-\sum_{\jmath}\varepsilon_{\jmath}\,D_{\jmath}F_{a,\imath\jmath}=g_{4}\bigl(J^{\xi}_{a,\imath}+J^{\Xi}_{a,\imath}\bigr),
+\sum_{\jmath}\varepsilon_{\jmath}\,D_{\jmath}F_{a,\imath\jmath}=g_{4}\bigl(J_{\xi,a,\imath}+J_{\Xi,a,\imath}\bigr),
 \qquad
-J^{\xi}_{a,\imath}=\sum_{f}\bar\xi_{f}iL_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}t_{a}\xi_{f},
+J_{\xi,a,\imath}=\sum_{f}\bar\xi_{f}iL_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}t_{a}\xi_{f},
 \qquad
-J^{\Xi}_{a,\imath}=-i\sum_{b,c}f_{abc}\operatorname{tr}\bigl(\Xi[t_{b},\partial_{\imath}\Xi]\bigr).
+J_{\Xi,a,\imath}=-i\sum_{b,c}f_{abc}\operatorname{tr}\bigl(\Xi[t_{b},\partial_{\imath}\Xi]\bigr).
 $$
 
 Nothing in either current depends on a Yukawa coefficient: the fermion current is built from the kinetic row and the scalar current from the covariant derivative. The equation is the parent's, term for term.
@@ -94,7 +94,7 @@ This is the only closed reduction the case has, and it is the scalar's, not the 
 **The connection equation is not fifteen wave equations.** Its temporal component is a constraint. Writing $\imath=t$ in the connection equation and using $F_{a,t\jmath}$ for the electric field,
 
 $$
-\sum_{\jmath}\varepsilon_{\jmath}\,\partial_{\jmath}F_{a,t\jmath}=g_{4}\bigl(J^{\xi}_{a,t}+J^{\Xi}_{a,t}\bigr),
+\sum_{\jmath}\varepsilon_{\jmath}\,\partial_{\jmath}F_{a,t\jmath}=g_{4}\bigl(J_{\xi,a,t}+J_{\Xi,a,t}\bigr),
 $$
 
 which contains no second time derivative of $A_{a,t}$: it fixes the longitudinal electric field on each slice from the charges present. Because $g_{4}\neq0$, the right-hand side is not zero, and the constraint is a genuine Gauss law — fifteen of them, one per label.
@@ -187,7 +187,7 @@ The case's equations of motion are the parent's three, with one substitution. Th
 | $\Xi$, $\Xi_{0}$ | the Hermitian scalar and its traceless part |
 | $D$ | the reference direction $\operatorname{diag}(-3,1,1,1)$ |
 | $M(\Xi)$ | the field-dependent fermion mass matrix, $y\Xi_{0}$ |
-| $J^{\xi}$, $J^{\Xi}$ | the fermion and scalar currents that source the connection |
+| $J_{\xi}$, $J_{\Xi}$ | the fermion and scalar currents that source the connection |
 | $\varepsilon_{\imath}$ | the metric signs, $\sum_{\imath}\varepsilon_{\imath}X_{\imath}Y_{\imath}=-X\cdot Y$ |
 
 ## Further Reading

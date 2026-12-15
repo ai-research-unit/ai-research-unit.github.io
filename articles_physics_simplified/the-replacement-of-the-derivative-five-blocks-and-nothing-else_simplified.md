@@ -1,5 +1,8 @@
 # __The Replacement $\partial\to D$: Five Blocks and Nothing Else (simplified)__
 
+**Coupling convention.** The corpus unrationalized charges satisfy $e^2=\alpha_u$ and $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$; the rationalized amplitude couplings used in the mass, decay, vertex and gauge-self-interaction displays are $\hat e=2\sqrt2\pi e$, $\hat g=2\sqrt2\pi g$, $\hat g_{\mathrm Y}=2\sqrt2\pi g_{\mathrm Y}$, so $\hat e=\hat g\sin\theta_W=\hat g_{\mathrm Y}\cos\theta_W$.
+
+
 ----> <a href="../articles_physics/the-replacement-of-the-derivative-five-blocks-and-nothing-else.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
@@ -24,12 +27,12 @@ $$
 with $T_a$ the group generators, $Y$ the hypercharge and $g_s$, $g$, $g_{\mathrm Y}$ the three couplings; and in the mass basis, with $W_{3}=\cos\theta_WZ+\sin\theta_WA$ and $B=-\sin\theta_WZ+\cos\theta_WA$,
 
 $$
-D_\mu=\partial_\mu+ig_s\sum_aG_{a,\mu}T_a+ieQA_\mu+i\frac{g}{\cos\theta_W}\Bigl(T_3-Q\sin^2\theta_W\Bigr)Z_\mu+i\frac{g}{\sqrt2}\bigl(T_+W_{+,\mu}+T_-W_{-,\mu}\bigr),
+D_\mu=\partial_\mu+ig_s\sum_aG_{a,\mu}T_a+ieQA_\mu+i\frac{g}{\cos\theta_W}\Bigl(T_3-Q\sin^2\theta_W\Bigr)Z_\mu+i\frac{\hat g}{\sqrt2}\bigl(T_+W_{+,\mu}+T_-W_{-,\mu}\bigr),
 $$
 
 with $Q$ the charge, $T_3$ the weak isospin and $T_\pm$ the ladder combinations.
 
-Each term in the derivative is one block: colour gives QCD, charge gives QED, the ladder gives the charged current, the diagonal combination gives the neutral current, and the scalar carries the same derivative, its block being the fifth. The two rotated couplings are not extra entries: $e=g\sin\theta_W$ and $g_{\mathrm Y}=g\cos\theta_W$ are the two unbroken couplings written in the rotated basis, and the replacement is the same replacement.
+Each term in the derivative is one block: colour gives QCD, charge gives QED, the ladder gives the charged current, the diagonal combination gives the neutral current, and the scalar carries the same derivative, its block being the fifth. The two rotated couplings are not extra entries: $e=g\sin\theta_W$ and $g_{\mathrm Y}=\hat g\cos\theta_W$ are the two unbroken couplings written in the rotated basis, and the replacement is the same replacement.
 
 ### 2. The five derivative blocks, with the rows they produce
 
@@ -37,8 +40,8 @@ Each term in the derivative is one block: colour gives QCD, charge gives QED, th
 |---|---|---|---|
 | QCD | quarks | $1$ | $g_s$ |
 | QED | every charged field | $1$ | $e$ |
-| charged current | left-handed doublets | $2$ | $g/\sqrt2$ |
-| neutral current | every fermion | $1$ | $g/\cos\theta_W$ |
+| charged current | left-handed doublets | $2$ | $\hat g/\sqrt2$ |
+| neutral current | every fermion | $1$ | $\hat g/\cos\theta_W$ |
 | scalar derivative | $H$ | $4$ | $g$, $g_{\mathrm Y}$, $v$ |
 
 The charged current is two rows and the others one because the quark term carries the mixing matrix and the lepton term does not, so the two terms have different coefficients and are two pieces; the other three blocks each have one coefficient for all species, so each is one row with a sum inside it.
@@ -69,7 +72,7 @@ A reader who wants a sixth derivative block will find it in a different derivati
 ## Five-Sentence Summary
 
 1. The single replacement $\partial\to D$ produces five derivative blocks — QCD, QED, the charged current, the neutral current and the scalar derivative — containing nine rows of the forty-seven.
-2. Each term of the covariant derivative is one block, and the rotated couplings $e=g\sin\theta_W$ and $g_{\mathrm Y}=g\cos\theta_W$ are the same two couplings in another basis rather than new entries.
+2. Each term of the covariant derivative is one block, and the rotated couplings $e=g\sin\theta_W$ and $g_{\mathrm Y}=\hat g\cos\theta_W$ are the same two couplings in another basis rather than new entries.
 3. The charged current is two rows because the quark and lepton terms carry different coefficients, and the scalar block is four rows because $(v+h)^2$ has three levels against two vectors.
 4. The replacement produces nothing else — no gluon–photon, gluon–$Z$ or photon–neutrino coupling, no right-handed charged current, no flavour-changing neutral current, no $hAA$ or $hZ\gamma$ row — each absence being a statement about a quantum number.
 5. The remaining thirty-eight rows come from other ancestors, $38=4+12+1+1+1+1+9+9$, so $47=38+9$ and a sixth derivative block would require a different content.

@@ -40,10 +40,10 @@ The first two say the rotations form the compact subalgebra $\mathrm{SU}(2)\cong
 With $\mathsf{i}$ the complexification unit — a formal scalar, not the scalar imaginary $i\in\mathbb{B}$ — and $N_{\imath,\pm}=\tfrac12(\vec e_{\imath}\pm\mathsf{i}B_{\mathrm{boost},k})$,
 
 $$
-[N_{j,+},N_{\imath,+}]=2\varepsilon_{j\imath l}N_l^{+},\qquad [N_{j,-},N_{\imath}^{-}]=2\varepsilon_{j\imath l}N_l^{-},\qquad [N_{j,+},N_{\imath}^{-}]=0,
+[N_{j,+},N_{\imath,+}]=2\varepsilon_{j\imath l}N_{+,l},\qquad [N_{j,-},N_{-,\imath}]=2\varepsilon_{j\imath l}N_{-,l},\qquad [N_{j,+},N_{-,\imath}]=0,
 $$
 
-so $\mathrm{G}\otimes_{\mathbb{R}}\mathbb{C}\cong\mathrm{SL}(2,\mathbb{C})\oplus\mathrm{SL}(2,\mathbb{C})$, the self-dual and anti-self-dual halves. The rotations are the diagonal combination $\vec e_{\imath}=N_{\imath,+}+N_{\imath}^{-}$ and the boosts the off-diagonal $B_{\mathrm{boost},k}=\tfrac{1}{\mathsf{i}}(N_{\imath,+}-N_{\imath}^{-})$: a rotation is an equal rotation in both factors, a boost an opposite one in each — which is the algebraic reason the rotation group is compact and the boosts are not. The real algebra $\mathrm{G}$ is simple and is not itself a sum of two ideals; the splitting occurs only after complexification. Parity exchanges the two factors, $N_{\imath,+}\leftrightarrow N_{\imath}^{-}$, an outer automorphism and not an element of $SO^{+}(1,3)$, and sends $(m,n)$ to $(p,q)$ — the algebraic origin of the chirality operator of the Weyl spinors.
+so $\mathrm{G}\otimes_{\mathbb{R}}\mathbb{C}\cong\mathrm{SL}(2,\mathbb{C})\oplus\mathrm{SL}(2,\mathbb{C})$, the self-dual and anti-self-dual halves. The rotations are the diagonal combination $\vec e_{\imath}=N_{\imath,+}+N_{-,\imath}$ and the boosts the off-diagonal $B_{\mathrm{boost},k}=\tfrac{1}{\mathsf{i}}(N_{\imath,+}-N_{-,\imath})$: a rotation is an equal rotation in both factors, a boost an opposite one in each — which is the algebraic reason the rotation group is compact and the boosts are not. The real algebra $\mathrm{G}$ is simple and is not itself a sum of two ideals; the splitting occurs only after complexification. Parity exchanges the two factors, $N_{\imath,+}\leftrightarrow N_{-,\imath}$, an outer automorphism and not an element of $SO_{+}(1,3)$, and sends $(m,n)$ to $(p,q)$ — the algebraic origin of the chirality operator of the Weyl spinors.
 
 ### 4. The representations, and the dictionary
 
@@ -64,7 +64,7 @@ The Dirac spinor is $(\tfrac12,0)\oplus(0,\tfrac12)$ of dimension $4$; the field
 
 ### 5. The two-to-one cover controls which representations descend
 
-$\mathrm{Ad}:SL(2,\mathbb{C})\to SO^{+}(1,3)$ has kernel $\{\pm e_t\}$, so $SO^{+}(1,3)\cong SL(2,\mathbb{C})/\{\pm e_t\}$, $\pi_1(SO^{+}(1,3))\cong\mathbb{Z}/2\mathbb{Z}$, and $SL(2,\mathbb{C})$ is the universal cover. On $(m,n)$ the central element acts as $(-1)^{2(m+n)}$, so:
+$\mathrm{Ad}:SL(2,\mathbb{C})\to SO_{+}(1,3)$ has kernel $\{\pm e_t\}$, so $SO_{+}(1,3)\cong SL(2,\mathbb{C})/\{\pm e_t\}$, $\pi_1(SO_{+}(1,3))\cong\mathbb{Z}/2\mathbb{Z}$, and $SL(2,\mathbb{C})$ is the universal cover. On $(m,n)$ the central element acts as $(-1)^{2(m+n)}$, so:
 
 - if $m+n\in\mathbb{Z}$ the element acts trivially and the representation descends to a genuine representation of the Lorentz group — integer spin, tensor case: $(0,0)$, $(\tfrac12,\tfrac12)$, $(1,0)$, $(1,1)$;
 - if $m+n\in\tfrac12+\mathbb{Z}$ it acts as $-\mathrm{id}$ and does not descend — it is a genuine spin representation of the double cover: $(\tfrac12,0)$, $(0,\tfrac12)$, $(\tfrac32,0)$.

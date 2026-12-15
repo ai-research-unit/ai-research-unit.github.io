@@ -1,5 +1,6 @@
 # The Approximations of the Primordial Phase
 
+
 Internal working note. No menu links it and no sitemap lists it. Companion to *The Approximations of the Standard
 Model*, which does the same job below M_VR.
 >
@@ -63,7 +64,7 @@ at μ_Ξ and the trace at μ_Ξ+4μ_s — the ratio g_AAAA=g_AAA² which is this
 nonzero brackets fixing every cubic against every quartic.
 
 The error is one power of α₄. Because b₀>0 the error *falls* as the energy rises: α₄/π=1.85% at M_X=2.33×10⁵ GeV and
-0.43% at the Planck mass, as 1/α₄ climbs from 17.2 to 74.2. That is the opposite direction from the broken phase's
+0.43% at the Planck mass, as 1/α₄ climbs from 17.2 to 75.9. That is the opposite direction from the broken phase's
 classical corner, and it is the phase's only genuine error bar.
 
 **Short-wavelength limit.** It discards everything off the extremal path, keeping one fast phase and one slowly
@@ -93,13 +94,13 @@ warning.
 
 **The strong-coupling limit.** Here the series is not truncated, it diverges, so the corner has no first neglected term and
 owes no error bar. What it has instead is a content: the instanton weight e^(-8π²/g₄²), equal to 9.0×10⁻⁴⁸ at M_X
-and 7.4×10⁻²⁰³ at M_P, against QCD's 7.5×10⁻²⁴ at m_Z. The weight vanishes as 1/g₄→0, so the corner's own content is
+and 7.4×10⁻²⁰³ at m_P, against QCD's 7.5×10⁻²⁴ at m_Z. The weight vanishes as 1/g₄→0, so the corner's own content is
 a function that goes to zero with the parameter. The winding sectors exist, π₃(SU(4))=ℤ; the tunnelling between them
 does not, because θ₄ is removable twice and multiplies a total derivative.
 
 ## 3. One error bar, one bound
 
-The phase owns one number, α₄=g₄²/4π=0.058 at M_X and 0.0135 at M_P, with g₄ running from 0.854 to 0.412 and 1/g₄
+The phase owns one number, α₄=g₄²/4π=0.058 at M_X and 0.0132 at m_P, with g₄ running from 0.854 to 0.407 and 1/g₄
 from 1.17 to 2.43. That single number appears twice, and the two appearances are different instruments.
 
 In the loop expansion it gives a **remainder**, α₄/π. A remainder answers "how large is the next term?" and is what
@@ -364,8 +365,8 @@ All nine. The question is what kind of meaning, and the kinds are not one.
 
 **Five are written.** *Tree Level*, *WKB and Eikonal*, *Derivative Cut*, *Mean Field* and *Large-Coupling Corner*
 are five categories of this menu, five articles each, twenty-five in all. Between them they print two numbers:
-$\alpha_4/\pi=1.85\%$ at $M_X$ falling to $0.43\%$ at $M_P$, and $(E/\Lambda)^2=3.6\times10^{-28}$ at
-$\Lambda=M_P$. The second is unpaid — the truncated-action article says in as many words that $\Lambda$ is "a scale
+$\alpha_4/\pi=1.85\%$ at $M_X$ falling to $0.42\%$ at $m_P$, and $(E/\Lambda)^2=5.8\times10^{-29}$ at
+$\Lambda=m_P$. The second is unpaid — the truncated-action article says in as many words that $\Lambda$ is "a scale
 the phase does not name" and that its two evaluations are "the two ends of an ignorance and not a range" — and the
 first is the phase's only genuine error bar. The mean-field category prints $1/N=25\%$ and $1/N^2=6.25\%$ and calls
 the quarter a warning and not an error bar; the large-coupling category prints $9.0\times10^{-48}$ at $M_X$ and
@@ -386,9 +387,9 @@ limit inside which its single computed quantum number is exact.
 
 | # | limit | what it prints | a category of its own | the kind of meaning |
 |---|---|---|---|---|
-| 1 | classical, $\varepsilon_{\mathrm{cls}}\to0$ | $\alpha_4/\pi$: $1.85\%$ at $M_X$, $0.43\%$ at $M_P$ | *Tree Level*, five | an error bar on a borrowed number |
+| 1 | classical, $\varepsilon_{\mathrm{cls}}\to0$ | $\alpha_4/\pi$: $1.85\%$ at $M_X$, $0.42\%$ at $m_P$ | *Tree Level*, five | an error bar on a borrowed number |
 | 2 | short-wavelength, $\varepsilon_{\mathrm{ad}}\to0$ | $\varepsilon_{\mathrm{ad}}=1/(\gamma\beta)$ on the scalars | *WKB and Eikonal*, five | a name for another coordinate's number |
-| 3 | low-energy, $p/\Lambda\to0$ | $(E/\Lambda)^2=3.6\times10^{-28}$, unpaid | *Derivative Cut*, five | the premise of the display, written |
+| 3 | low-energy, $p/\Lambda\to0$ | $(E/\Lambda)^2=5.8\times10^{-29}$, unpaid | *Derivative Cut*, five | the premise of the display, written |
 | 4 | mean-field, $1/N\to0$ | $25\%$ and $6.25\%$ | *Mean Field*, five | a warning, written |
 | 5 | strong-coupling, $1/g_4\to0$ | $9.0\times10^{-48}$ at $M_X$ | *Large-Coupling Corner*, five | a bound, not a remainder |
 | 6 | decoupling, $E/\mu_\Xi\to0$ | $(E/\mu_\Xi)^2$, symbolic | none | two thresholds in one row |

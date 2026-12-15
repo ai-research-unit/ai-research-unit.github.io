@@ -20,7 +20,7 @@ LSZ reduction extracts external transverse gluons and photons (polarisation vect
 ### 3. Colour and electric traces factorise
 Every amplitude splits as
 $$
-\mathcal M=\mathcal M^{\mathrm{Lor/spin}}\times\mathcal C_{\mathrm{colour}}\times\mathcal Q_{\mathrm{charge}}.
+\mathcal M=\mathcal M_{\mathrm{Lor/spin}}\times\mathcal C_{\mathrm{colour}}\times\mathcal Q_{\mathrm{charge}}.
 $$
 Colour rules: $\mathrm{Tr}(T_{a})=0$, $\mathrm{Tr}(T_{a}T_{b})=\tfrac12\delta_{ab}$, $f_{acd}f_{bcd}=3\delta_{ab}$, and an external quark line carries $(T_{a_1}T_{a_2}\cdots)_{ij}$. Charge rules: $Q_f=+\tfrac23,-\tfrac13$ for quarks and $Q_\alpha=-1$ for leptons, with colour factor $N_c$ for a closed quark loop and $1$ for a lepton loop. The key sums are
 $$
@@ -40,8 +40,8 @@ $$
 $\overline{|\mathcal M|^2}$ averages initial colour and spin and sums over final ones.
 
 ### 5. Examples
-- $e^+e^-\to\mu^+\mu^-$: $\overline{|\mathcal M|^2}=e^4(1+\cos^2\theta)$, $d\sigma/d\Omega=(2\pi\alpha_u)^{2}(1+\cos^2\theta)/(4s)$, $\sigma=16\pi^3\alpha_u^2/(3s)$.
-- $e^+e^-\to q\bar q$: same photon diagram times $N_cQ_f^2=3Q_f^2$, giving the $R$-ratio.
+- $e_{+}e_{-}\to\mu_{+}\mu_{-}$: $\overline{|\mathcal M|^2}=e^4(1+\cos^2\theta)$, $d\sigma/d\Omega=(2\pi\alpha_u)^{2}(1+\cos^2\theta)/(4s)$, $\sigma=16\pi^3\alpha_u^2/(3s)$.
+- $e_{+}e_{-}\to q\bar q$: same photon diagram times $N_cQ_f^2=3Q_f^2$, giving the $R$-ratio.
 - $q\bar q\to g\gamma$: amplitude $\propto g_s eQ_fT_{a,ij}$, colour-averaged square carries $C_F=\tfrac43$ and $Q_f^2$.
 
 No weak, scalar, neutrino or CKM element enters the chain.

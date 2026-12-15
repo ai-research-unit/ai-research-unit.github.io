@@ -1,5 +1,8 @@
 # __Eight Masses from Four Numbers: The Chekanov–Kjellerstrand Systems Read Against the Frame and Against the Size of Their Library__
 
+**Coupling convention.** The corpus unrationalized charges satisfy $e^2=\alpha_u$ and $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$. The rationalized amplitude couplings used in the mass, decay, vertex and gauge-self-interaction displays are $\hat e=2\sqrt2\pi e$, $\hat g=2\sqrt2\pi g$, $\hat g_{\mathrm Y}=2\sqrt2\pi g_{\mathrm Y}$, with $\hat e=\hat g\sin\theta_W=\hat g_{\mathrm Y}\cos\theta_W$. At $M_Z$: $e=0.03527$, $g=0.07335$, $g_{\mathrm Y}=0.04022$ and $\hat e=0.31339$, $\hat g=0.65174$, $\hat g_{\mathrm Y}=0.35742$.
+
+
 We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 
 **Status, added after the scalar census.** The ledger audited here is twenty-four real components with twelve survivors, and that count needs a separate right doublet that the model does not have: the neutral sector has two vacua and no third scalar. **The current census is $\Xi(\mathbf4,\mathbf1,\mathbf2)$ with sixteen real components plus $H(\mathbf1,\mathbf2,\tfrac12)$ with four, of which twelve are eaten and eight survive** (*The Scalar Content*). The arithmetic below is left as it was, as a record of the count that the census replaced.
@@ -70,11 +73,11 @@ Every symbol in the two papers is a mass or a mixing parameter of a named partic
 | $m_c$ | charm quark | quark, generation 2 | same cell, second rung |
 | $m_b$ | bottom quark | quark, generation 3 | same cell, third rung |
 | $m_t$ | top quark | quark, generation 3 | same cell, third rung |
-| $m_W$ | $W$ boson | charged vector boson | $W^{\pm}_L$ of the frame |
+| $m_W$ | $W$ boson | charged vector boson | $W_{L,\pm}$ of the frame |
 | $m_Z$ | $Z$ boson | neutral vector boson | a mixture of $W_{L,3}$, $W_{R,3}$, $B'$ |
 | $m_H$ | Higgs boson | the observed scalar, $2.22833\times10^{-25}$ | the lighter of two neutral states |
 
-[ALGEBRA] The frame's list of vector bosons is longer than the Standard Model's, and the two papers never mention the extra ones. The frame has twenty-one: eight gluons, six leptoquarks $X_{r},X_{g},X_{b}$ and their conjugates, the two charged pairs $W^{\pm}$ and $W^{\pm}_R$, and the three neutral states $\gamma$, $Z$ and $Z_R$. The papers predict nothing for the leptoquarks, for the $W_R$, for the $Z_R$, or for anything coloured. Their eight masses are the eight that the Standard Model also has.
+[ALGEBRA] The frame's list of vector bosons is longer than the Standard Model's, and the two papers never mention the extra ones. The frame has twenty-one: eight gluons, six leptoquarks $X_{r},X_{g},X_{b}$ and their conjugates, the two charged pairs $W_{\pm}$ and $W_{R,\pm}$, and the three neutral states $\gamma$, $Z$ and $Z_R$. The papers predict nothing for the leptoquarks, for the $W_R$, for the $Z_R$, or for anything coloured. Their eight masses are the eight that the Standard Model also has.
 
 ### The constants the search was given
 
@@ -104,7 +107,7 @@ Three of the four flavour parameters of the frame appear in the papers' mass for
 
 ### The CKM matrix in one paragraph
 
-[ALGEBRA] A quark has a state in which it couples to the $W$ boson, and a state in which it has a definite mass. The two bases need not coincide. The matrix that rotates one into the other is the Cabibbo–Kobayashi–Maskawa matrix $V_{\mathrm{CKM}}$, and the charged current reads $W^{+}_{\imath}\,\bar u_i \mathbf{g}_{\imath} (V_{\mathrm{CKM}})_{ij} d_j$: the $W$ couples an up-type quark of one generation to a superposition of down-type quarks of all three.
+[ALGEBRA] A quark has a state in which it couples to the $W$ boson, and a state in which it has a definite mass. The two bases need not coincide. The matrix that rotates one into the other is the Cabibbo–Kobayashi–Maskawa matrix $V_{\mathrm{CKM}}$, and the charged current reads $W_{+,\imath}\,\bar u_i \mathbf{g}_{\imath} (V_{\mathrm{CKM}})_{ij} d_j$: the $W$ couples an up-type quark of one generation to a superposition of down-type quarks of all three.
 
 [ALGEBRA] The matrix is $3\times3$ and unitary, so it carries nine real parameters. Six quark fields can each be rephased, and one overall phase does nothing, so five phases are unobservable. Nine minus five leaves four: three angles and one phase. The count is a computation, not a convention, and it is the reason a CP-odd phase is a parameter of the model rather than a choice of basis.
 

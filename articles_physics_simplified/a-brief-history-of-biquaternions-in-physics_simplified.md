@@ -23,7 +23,7 @@ $$
 \mathbb{B}\cong M_{2}(\mathbb{C}),
 $$
 
-realised by sending the quaternion units $\vec e_{\imath}$ to $-i$ times the Pauli matrices $\sigma_{\imath}$. Equivalently $\mathbb{B}$ is the real Clifford algebra $Cl_{3,0}(\mathbb{R})$ — the Pauli algebra — and the even subalgebra of the spacetime algebra $Cl_{1,3}$. Under this isomorphism the biquaternion norm is the determinant, and the unit-norm elements $SL(2,\mathbb{C})=\{\tilde U:\tilde U\tilde U^{\natural}=e_t\}$ are the double cover of the proper orthochronous Lorentz group $SO^{+}(1,3)$, acting on $\mathbb{B}_{\Phi}$ by the rotor conjugation $\tilde Q\mapsto\tilde U\tilde Q\tilde U^{*}$. The idempotents $\tilde\Pi_{\mathrm{id}}=\tfrac12(e_t\pm i\vec u)$ in $\mathbb{B}_{\Psi}$ are the pure states of a two-state system. None of these identifications was known to Hamilton.
+realised by sending the quaternion units $\vec e_{\imath}$ to $-i$ times the Pauli matrices $\sigma_{\imath}$. Equivalently $\mathbb{B}$ is the real Clifford algebra $Cl_{3,0}(\mathbb{R})$ — the Pauli algebra — and the even subalgebra of the spacetime algebra $Cl_{1,3}$. Under this isomorphism the biquaternion norm is the determinant, and the unit-norm elements $SL(2,\mathbb{C})=\{\tilde U:\tilde U\tilde U^{\natural}=e_t\}$ are the double cover of the proper orthochronous Lorentz group $SO_{+}(1,3)$, acting on $\mathbb{B}_{\Phi}$ by the rotor conjugation $\tilde Q\mapsto\tilde U\tilde Q\tilde U^{*}$. The idempotents $\tilde\Pi_{\mathrm{id}}=\tfrac12(e_t\pm i\vec u)$ in $\mathbb{B}_{\Psi}$ are the pure states of a two-state system. None of these identifications was known to Hamilton.
 
 ### 3. Rotors, lines and screws
 

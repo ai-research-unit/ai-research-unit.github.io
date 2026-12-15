@@ -12,14 +12,14 @@ Born–Oppenheimer separation of the two is available. Where does this case sit 
 **The answer.**
 
 $$
-\boxed{\;\frac{\mu_{\Xi}}{\mu_{\Xi}+4\mu_{s}}=1\ \text{at }\mu_{s}=0,\ \text{the opposite end from the endpoint; at one loop it moves to }1-\frac{4\mu_{s}^{\lambda}}{\mu_{\Xi}}\approx1-2.4\times10^{-3}.}
+\boxed{\;\frac{\mu_{\Xi}}{\mu_{\Xi}+4\mu_{s}}=1\ \text{at }\mu_{s}=0,\ \text{the opposite end from the endpoint; at one loop it moves to }1-\frac{4\mu_{s,\lambda}}{\mu_{\Xi}}\approx1-2.4\times10^{-3}.}
 $$
 
 **The claim.** At $\mu_{s}=0$ the corner's parameter is exactly one: maximal separation failure, the opposite end
 of the ray the parent's corner approaches. The Born–Oppenheimer split the corner names has nothing to separate,
 because the two blocks have the same mass. The corner is not "approximately valid"; it is as far from valid as a
-ratio of masses can be. Then the loop moves it: with $\mu_{s}^{\lambda}/\mu_{\Xi}\sim6\times10^{-4}$ the ratio
-becomes $1-4\mu_{s}^{\lambda}/\mu_{\Xi}\approx1-2.4\times10^{-3}$. The distance from validity is a computed
+ratio of masses can be. Then the loop moves it: with $\mu_{s,\lambda}/\mu_{\Xi}\sim6\times10^{-4}$ the ratio
+becomes $1-4\mu_{s,\lambda}/\mu_{\Xi}\approx1-2.4\times10^{-3}$. The distance from validity is a computed
 number, and it says the corner will never be approached in this category.
 
 **The scope.** Above $M_{\mathrm{VR}}$, at $\mu_{s}=0$ and $\mu_{\Xi}>0$. The case is a value and not a limit, so
@@ -110,15 +110,15 @@ endpoint.
 ## The Loop Moves It by a Part in a Thousand
 
 **The regenerated split.** The loop writes a trace mass
-$\mu_{s}^{\lambda}=\frac{\mu_{\Xi}}{16\pi^{2}}(\ln\frac{\mu_{\Xi}}{\mu^{2}}-1)(\lambda_{1}+10\lambda_{3}+12\lambda_{4})$,
+$\mu_{s,\lambda}=\frac{\mu_{\Xi}}{16\pi^{2}}(\ln\frac{\mu_{\Xi}}{\mu^{2}}-1)(\lambda_{1}+10\lambda_{3}+12\lambda_{4})$,
 of order $6\times10^{-4}\mu_{\Xi}$ at $\lambda_{i}\sim0.1$ and a logarithm of order one.
 
 **The moved parameter.** Substituting,
 
 $$
-\frac{\mu_{\Xi}}{\mu_{\Xi}+4\mu_{s}^{\lambda}}
-=\frac{1}{1+4\mu_{s}^{\lambda}/\mu_{\Xi}}
-\approx1-\frac{4\mu_{s}^{\lambda}}{\mu_{\Xi}}
+\frac{\mu_{\Xi}}{\mu_{\Xi}+4\mu_{s,\lambda}}
+=\frac{1}{1+4\mu_{s,\lambda}/\mu_{\Xi}}
+\approx1-\frac{4\mu_{s,\lambda}}{\mu_{\Xi}}
 \approx1-2.4\times10^{-3},
 $$
 
@@ -164,7 +164,7 @@ leaves implicit: the distance from validity is computed, and the computation say
 | --- | --- |
 | $\mu_{\Xi}/(\mu_{\Xi}+4\mu_{s})$ | the trace-mode parameter, the fifteen's mass over the trace's |
 | $\mu_{s}/\mu_{\Xi}$ | the deformation parameter of *The Solutions*, distinct from the above |
-| $\mu_{s}^{\lambda}$ | the regenerated trace mass, of order $6\times10^{-4}\mu_{\Xi}$ |
+| $\mu_{s,\lambda}$ | the regenerated trace mass, of order $6\times10^{-4}\mu_{\Xi}$ |
 | $\mu_{\Xi}$ | the surviving scalar mass |
 | $4\mu_{s}$ | the parent's tree split |
 | Born–Oppenheimer | the separation the corner names |

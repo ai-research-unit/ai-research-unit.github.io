@@ -1,5 +1,8 @@
 # __The Yukawa Sector of the Electroweak Model: Fermions, One Doublet and No Gauge Fields__ (simplified)
 
+**Coupling convention.** The corpus unrationalized charges satisfy $e^2=\alpha_u$ and $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$; the rationalized amplitude couplings used in the mass, decay, vertex and gauge-self-interaction displays are $\hat e=2\sqrt2\pi e$, $\hat g=2\sqrt2\pi g$, $\hat g_{\mathrm Y}=2\sqrt2\pi g_{\mathrm Y}$, so $\hat e=\hat g\sin\theta_W=\hat g_{\mathrm Y}\cos\theta_W$.
+
+
 ----> <a href="../articles_physics/the-yukawa-sector-of-the-electroweak-model-fermions-one-doublet-and-no-gauge-fields.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
@@ -7,10 +10,10 @@
 
 ## The Load-Bearing Ideas
 
-1. **Kept matter and scalar:** twelve fermion species with colour multiplicity three on quarks, one complex scalar doublet, the scalar potential and the three Yukawa matrices $Y^u,Y^d,Y^e$; derivatives are ordinary, not covariant.
+1. **Kept matter and scalar:** twelve fermion species with colour multiplicity three on quarks, one complex scalar doublet, the scalar potential and the three Yukawa matrices $Y_{u},Y_{d},Y_{e}$; derivatives are ordinary, not covariant.
 2. **Deleted gauge sector:** the four connections $W_{1},W_{2},W_{3},B$, gauge kinetic terms, gauge vertices, ghosts, $g$, $g_{\mathrm Y}$ and the weak mixing angle $\theta_W$; there is no colour connection, gluon, QCD vertex or $\theta_{\mathrm{QCD}}$ term.
 3. **Scalar breaking without gauge fields:** the potential gives $v^2=\mu^2/\lambda$, $m_h^2=2\lambda v^2$, one physical scalar $h$ and three massless global Goldstones; $v$ is the Yukawa mass scale, not a vector-boson scale.
-4. **Flavour:** the nine fermion masses survive as $m_f=Y_f v/\sqrt2$; the physical scalar couples diagonally as $-m_f h\bar\psi_f\psi_f/v$. Without the $W^\pm$ charged current, the CKM matrix is removable by flavour rotations, leaving no CP phase; the massless neutrinos still have no PMNS matrix.
+4. **Flavour:** the nine fermion masses survive as $m_f=Y_f v/\sqrt2$; the physical scalar couples diagonally as $-m_f h\bar\psi_f\psi_f/v$. Without the $W_{\pm}$ charged current, the CKM matrix is removable by flavour rotations, leaving no CP phase; the massless neutrinos still have no PMNS matrix.
 5. **Parameters:** eleven in total — $v$, $m_h$ and nine fermion masses — against seventeen in the Electroweak Model.
 6. **Quantum status:** with no gauge connections the gauge anomaly conditions are not imposed here; the twelve species and colour multiplicity three are retained, and restoring the connections restores the anomaly constraints.
 

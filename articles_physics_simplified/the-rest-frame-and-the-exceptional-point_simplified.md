@@ -51,7 +51,7 @@ checked over $120$ parallel tests (the commutator vanishing) and $60$ non-parall
 A chosen idempotent $e$ (with $f=e_t-e$) gives the corner form and one block,
 
 $$
-e\tilde Qe=Q_te,\quad e\tilde Qf=\vec\Pi_{\mathrm{nil}},\quad f\tilde Qe=0,\quad f\tilde Qf=Q_tf,\qquad \mathsf M^{Q}=\begin{pmatrix}Q_t&1\\0&Q_t\end{pmatrix}=J_2(Q_t).
+e\tilde Qe=Q_te,\quad e\tilde Qf=\vec\Pi_{\mathrm{nil}},\quad f\tilde Qe=0,\quad f\tilde Qf=Q_tf,\qquad \mathsf M_{Q}=\begin{pmatrix}Q_t&1\\0&Q_t\end{pmatrix}=J_2(Q_t).
 $$
 
 The $1$ is a normalisation, not an eigenvalue: it is the coefficient of $\vec\Pi_{\mathrm{nil}}$ in $\tilde Q=Q_te+1\cdot\vec\Pi_{\mathrm{nil}}+0\cdot\vec X+Q_tf$, and it can be changed by rescaling the corner generator while the element stays fixed. The form is invariant and the fixing condition is real — the pair $(e,f)$ and the corner vector $\vec X$ are not functions of $\tilde Q$, the four products above are — and over forty random conjugations by invertibles of norm one the transported corner form closed to $5.1\times10^{-14}$. The flag is the invariant and the splitting of the flag is the representative; the one-sided eigenspaces have dimension two each and their joint eigenspace is the line $\mathbb{C}\vec\Pi_{\mathrm{nil}}$, so no joint eigenbasis exists.

@@ -20,11 +20,11 @@ and the two maps differ only in the factor on the right, the inverse against the
 
 **The third claim is that the algebra reaches one of the four components of $O(1,3)$ through its units and the other three through two operations that are not motions.** The congruence of an invertible element is always proper and orthochronous, of determinant $+1$ and positive time orientation; on the modulus-one slice it is an isometry of the form as well. Verified on one hundred units: the determinant is $1$ to $4\times10^{-14}$, the time entry is at least $1$, and the interval form is preserved to $2.2\times10^{-16}$. The improper component is reached by conjugating the argument with the quaternion conjugation, the anti-orthochronous one by negating the result, and the fourth by both at once. The twofold cover is the same statement one level down: the operations of even length lie in the algebra, the odd ones do not, and $\mathrm{Pin}(1,3)$ is therefore not contained in $\mathbb{B}$.
 
-**The fourth claim is that the automorphism group over $\mathbb{R}$ is the complex one times a reflection, and the reflection is conjugate-linear.** Over $\mathbb{C}$ every automorphism is inner, so $\mathrm{Aut}_{\mathbb{C}}(\mathbb{B})=\mathbb{B}^{\times}/\mathbb{C}^{\times}\cong PGL_2(\mathbb{C})\cong SO^{+}(1,3)$, of real dimension six. Over $\mathbb{R}$ the group gains one component, the coset of complex conjugation, which negates the central imaginary and fixes the quaternion units. That coset is not inner, because every inner automorphism fixes the centre pointwise. In the language of quantum mechanics it is an antiunitary operator, and its existence is the algebraic reason a reversal of time cannot be a motion.
+**The fourth claim is that the automorphism group over $\mathbb{R}$ is the complex one times a reflection, and the reflection is conjugate-linear.** Over $\mathbb{C}$ every automorphism is inner, so $\mathrm{Aut}_{\mathbb{C}}(\mathbb{B})=\mathbb{B}^{\times}/\mathbb{C}^{\times}\cong PGL_2(\mathbb{C})\cong SO_{+}(1,3)$, of real dimension six. Over $\mathbb{R}$ the group gains one component, the coset of complex conjugation, which negates the central imaginary and fixes the quaternion units. That coset is not inner, because every inner automorphism fixes the centre pointwise. In the language of quantum mechanics it is an antiunitary operator, and its existence is the algebraic reason a reversal of time cannot be a motion.
 
 **The fifth claim is that the compact group is the symmetry group and carries the whole topology.** The $*$-unitary biquaternions are $\mathrm{U}(\mathbb{B})\cong\mathrm{U}(2)$, the maximal compact subgroup of the group of invertibles, and they split as a phase circle times the unit quaternions, $\mathrm{U}(\mathbb{B})=S^{1}\cdot S^{3}$ with intersection $\{\pm e_t\}$. The polar decomposition retracts the group of invertibles onto it and the norm-one group onto $S^{3}$, so the group of invertibles and the compact group have the same homotopy type: $\pi_1\cong\mathbb{Z}$, $\pi_2=0$, $\pi_3\cong\mathbb{Z}$. No homotopy class distinguishes a boost from a rotation; only the phase winds.
 
-**The sixth claim is that the indefinite form has an isometry group larger than the group the algebra's elements generate, and the gap is nine dimensions.** The Krein isometry group is $U_{J}(\mathbb{B})\cong\mathrm{U}(1,3)$, of real dimension sixteen. The algebra's two-sided operators supply the norm-one congruences, which form $PSL_2(\mathbb{C})\cong SO^{+}(1,3)$ of dimension six, together with the central phases, of dimension one. Seven of the sixteen dimensions are reachable by elements of the algebra. The other nine are isometries of a form that the product does not see.
+**The sixth claim is that the indefinite form has an isometry group larger than the group the algebra's elements generate, and the gap is nine dimensions.** The Krein isometry group is $U_{J}(\mathbb{B})\cong\mathrm{U}(1,3)$, of real dimension sixteen. The algebra's two-sided operators supply the norm-one congruences, which form $PSL_2(\mathbb{C})\cong SO_{+}(1,3)$ of dimension six, together with the central phases, of dimension one. Seven of the sixteen dimensions are reachable by elements of the algebra. The other nine are isometries of a form that the product does not see.
 
 **The one-sided actions complete the list without changing the thesis.** Left and right multiplication by an invertible element are representations of the same group, of eight real dimensions each, and they are what carries the element: they preserve the definite form and not the product, so they act on the algebra as a module. The congruence is the two of them used in tandem, $L_{\tilde Q}R_{\tilde Q^{*}}$, and the group the algebra's actions generate on itself is seven-dimensional inside the sixteen of $\mathrm{U}(4)$.
 
@@ -44,7 +44,7 @@ The six articles fall into two pairs and two singletons. The first pair is the g
 
 | mathematical content | source article |
 | --- | --- |
-| The double covers $Sp(1)\to SO(3)$ and $\mathbb{B}^{\times}_1\to SO^{+}(1,3)$; the rotor and the half angle; the bilinear two-sided operator, its kernel $\mathrm{U}(1)$ and its scaling by $\lvert N(\tilde Q)\rvert^{2}$; the orbits, the rank invariant and the mass shell; the reflections and Cartan–Dieudonné; the two-sided action and $SO(4)$; the representations of the group of invertibles | [Biquaternion Rotations and Lorentz Transformations](../articles_maths/biquaternion-rotations-and-lorentz-transformations.html) |
+| The double covers $Sp(1)\to SO(3)$ and $\mathbb{B}^{\times}_1\to SO_{+}(1,3)$; the rotor and the half angle; the bilinear two-sided operator, its kernel $\mathrm{U}(1)$ and its scaling by $\lvert N(\tilde Q)\rvert^{2}$; the orbits, the rank invariant and the mass shell; the reflections and Cartan–Dieudonné; the two-sided action and $SO(4)$; the representations of the group of invertibles | [Biquaternion Rotations and Lorentz Transformations](../articles_maths/biquaternion-rotations-and-lorentz-transformations.html) |
 | The simplicity and the centre; $\mathrm{Aut}_{\mathbb{C}}(\mathbb{B})=PGL_2(\mathbb{C})$; $\mathrm{Aut}_{\mathbb{R}}(\mathbb{B})=\mathrm{Aut}_{\mathbb{C}}(\mathbb{B})\rtimes\mathbb{Z}/2$; the inner derivations and $\mathrm{Der}(\mathbb{B})=\mathbb{B}/\mathbb{B}_{C}$; the bivector reading and the exponential | [Biquaternion Automorphisms and Derivations](../articles_maths/biquaternion-automorphisms-and-derivations.html) |
 | The Clifford envelope $\mathrm{Cl}_{1,3}=\mathbb{B}\oplus\mathbb{B}\zeta$; the parity of the length as the reflection count; $\mathrm{Pin}(1,3)\not\subseteq\mathbb{B}$ and $\mathrm{Spin}(1,3)\cong\mathbb{B}^{\times}_1$; the four components and the two discrete operations; the volume element; the two involutions | [Biquaternion Versors and the Orthogonal Group](../articles_maths/biquaternion-versors-and-the-orthogonal-group.html) |
 | $\mathrm{U}(\mathbb{B})=\{\tilde U^{*}\tilde U=e_t\}\cong\mathrm{U}(2)$; the normal form; $S^{1}\cdot S^{3}$ and the flag variety; the two retractions; the homotopy groups and the universal cover; $\mathrm{U}(\mathbb{B})/U(1)\cong SO(3)$ | [The Unitary Group of the Biquaternion Algebra](../articles_maths/the-unitary-group-of-the-biquaternion-algebra.html) |
@@ -53,7 +53,7 @@ The six articles fall into two pairs and two singletons. The first pair is the g
 
 ## The Results in Brief
 
-**The group of invertibles.** $\mathbb{B}^{\times}=\{N\neq0\}\cong GL_2(\mathbb{C})$, of real dimension eight, connected and non-compact, with centre $\mathbb{C}^{\times}$. Its subgroup of norm one is $\mathbb{B}^{\times}_1\cong SL_2(\mathbb{C})$, of real dimension six, with centre $\{\pm e_t\}$, and the quotient $\mathbb{B}^{\times}_1/\{\pm e_t\}\cong SO^{+}(1,3)$ is the proper orthochronous Lorentz group.
+**The group of invertibles.** $\mathbb{B}^{\times}=\{N\neq0\}\cong GL_2(\mathbb{C})$, of real dimension eight, connected and non-compact, with centre $\mathbb{C}^{\times}$. Its subgroup of norm one is $\mathbb{B}^{\times}_1\cong SL_2(\mathbb{C})$, of real dimension six, with centre $\{\pm e_t\}$, and the quotient $\mathbb{B}^{\times}_1/\{\pm e_t\}\cong SO_{+}(1,3)$ is the proper orthochronous Lorentz group.
 
 **The adjoint is an automorphism and the congruence is not.** $\mathrm{Ad}_{\tilde U}(\tilde X\tilde Y)=\mathrm{Ad}_{\tilde U}(\tilde X)\,\mathrm{Ad}_{\tilde U}(\tilde Y)$ for every invertible element, to $2.7\times10^{-13}$ on one hundred random triples. $\mathrm{Cg}_{\tilde U}$ fails the same identity by a relative error of order one, and preserves the sectors instead: $\mathrm{Cg}_{\tilde U}(\mathbb{B}_{\Psi})\subseteq\mathbb{B}_{\Psi}$ and $\mathrm{Cg}_{\tilde U}(\mathbb{B}_{\Phi})\subseteq\mathbb{B}_{\Phi}$, to $9\times10^{-15}$.
 
@@ -77,7 +77,7 @@ The six articles fall into two pairs and two singletons. The first pair is the g
 
 **The compact group.** $\mathrm{U}(\mathbb{B})\cong\mathrm{U}(2)$, of real dimension four, equal to $S^{1}\cdot S^{3}$ with intersection $\{\pm e_t\}$ and homeomorphic to $S^{1}\times S^{3}$; maximal torus $T^{2}$ and flag variety $S^{2}$; the two retractions; $\pi_1\cong\mathbb{Z}$ and $\pi_3\cong\mathbb{Z}$; $\mathrm{U}(\mathbb{B})/S^{3}\cong S^{1}$ and $\mathrm{U}(\mathbb{B})/U(1)\cong SO(3)$.
 
-**The indefinite group.** $U_{J}(\mathbb{B})\cong\mathrm{U}(1,3)$, of real dimension sixteen, non-compact, with centre $\mathrm{U}(1)$ and maximal compact subgroup $\mathrm{U}(1)\times\mathrm{U}(3)$ of dimension ten. The central phases and the unitary two-sided operators generate $\mathrm{U}(1)\times PU(2)\cong\mathrm{U}(1)\times SO(3)$, of dimension four; the norm-one congruences form $PSL_2(\mathbb{C})\cong SO^{+}(1,3)$, of dimension six. The boosts $T_t$ have spectrum $\{e^{t},e^{-t},1,1\}$ and restrict to the Lorentz boost of rapidity $t$ on the quaternionic slice.
+**The indefinite group.** $U_{J}(\mathbb{B})\cong\mathrm{U}(1,3)$, of real dimension sixteen, non-compact, with centre $\mathrm{U}(1)$ and maximal compact subgroup $\mathrm{U}(1)\times\mathrm{U}(3)$ of dimension ten. The central phases and the unitary two-sided operators generate $\mathrm{U}(1)\times PU(2)\cong\mathrm{U}(1)\times SO(3)$, of dimension four; the norm-one congruences form $PSL_2(\mathbb{C})\cong SO_{+}(1,3)$, of dimension six. The boosts $T_t$ have spectrum $\{e^{t},e^{-t},1,1\}$ and restrict to the Lorentz boost of rapidity $t$ on the quaternionic slice.
 
 **The level sets.** The levels read here are those of the indefinite form: $\{\langle\tilde Q,\tilde Q\rangle_{\natural*}=1\}\cong S^{1}\times\mathbb{R}^{6}$, $\{\langle\tilde Q,\tilde Q\rangle_{\natural*}=-1\}\cong S^{5}\times\mathbb{R}^{2}$, and the null set a cone on $S^{1}\times S^{5}$, contractible. The positive lines form the open unit ball of $\mathbb{C}^{3}$, which is $\mathbb{CH}^{3}=\mathrm{U}(1,3)/(\mathrm{U}(1)\times\mathrm{U}(3))$, with boundary the isotropic sphere $S^{5}$.
 
@@ -273,7 +273,7 @@ The minus sign at $2\pi$ is arithmetic, not an extra rule. The rotor is a square
 
 Complexifying, the same construction with a unit of $\mathbb{B}^{\times}_1$ gives the double cover of the Lorentz group,
 $$
-\mathbb{B}^{\times}_1\longrightarrow SO^{+}(1,3),\qquad \tilde U\longmapsto \mathrm{Cg}_{\tilde U}\big|_{\mathbb{B}_{\Psi}},
+\mathbb{B}^{\times}_1\longrightarrow SO_{+}(1,3),\qquad \tilde U\longmapsto \mathrm{Cg}_{\tilde U}\big|_{\mathbb{B}_{\Psi}},
 $$
 with kernel $\{\pm e_t\}$. The parameter count is why the complexification is needed: a Lorentz transformation has six parameters, the quaternion layer has real dimension four, so the group manifold does not fit in the algebra and the action on a four-dimensional space does.
 
@@ -396,7 +396,7 @@ The sentence needs its quantifier to be true. The congruence of a boost is not a
 Every automorphism of $\mathbb{B}$ over $\mathbb{C}$ is inner, by Skolem–Noether, because the algebra is central simple. The inner automorphisms are the adjoints, and two units give the same adjoint exactly when they differ by a central scalar, so
 
 $$
-\mathrm{Aut}_{\mathbb{C}}(\mathbb{B})=\mathrm{Inn}(\mathbb{B})=\mathbb{B}^{\times}/\mathbb{C}^{\times}\cong PGL_2(\mathbb{C})\cong SO^{+}(1,3),
+\mathrm{Aut}_{\mathbb{C}}(\mathbb{B})=\mathrm{Inn}(\mathbb{B})=\mathbb{B}^{\times}/\mathbb{C}^{\times}\cong PGL_2(\mathbb{C})\cong SO_{+}(1,3),
 $$
 
 of complex dimension three and real dimension six. The identification of the automorphism group with the Lorentz group is not an accident of dimension: conjugation by an invertible element is the Lorentz action on the four-dimensional Hermitian sector, and the kernel of that action is the central scalar, so the two groups are the same group read on two spaces.
@@ -467,7 +467,7 @@ The generators are inner, so every one-parameter group of automorphisms of the a
 The algebra is the even part of the Clifford algebra of a four-dimensional space of inertia $(1,3)$:
 
 $$
-\mathrm{Cl}(V)=\mathbb{B}\oplus\mathbb{B}\zeta,\qquad \mathrm{Cl}^{+}=\mathbb{B},
+\mathrm{Cl}(V)=\mathbb{B}\oplus\mathbb{B}\zeta,\qquad \mathrm{Cl}_{+}=\mathbb{B},
 $$
 
 for any non-isotropic $\zeta\in V$, with the odd slot a second copy of the algebra of real dimension eight. The Lorentzian space $V$ on which the orthogonal group acts is odd: no element of the algebra is a Lorentzian vector. The algebra does contain a second copy of the same quadratic space, the Hermitian sector $\mathbb{B}_{\Psi}$, and the dictionary between the two copies is what lets a statement about one be read as a statement about the other.
@@ -483,7 +483,7 @@ The products of even length lie in the algebra and the products of odd length li
 $$
 \mathrm{Pin}(1,3)\not\subseteq\mathbb{B},
 \qquad
-\mathrm{Pin}(1,3)\cap\mathrm{Cl}^{+}=\mathrm{Spin}(1,3)\cong\mathbb{B}^{\times}_1 .
+\mathrm{Pin}(1,3)\cap\mathrm{Cl}_{+}=\mathrm{Spin}(1,3)\cong\mathbb{B}^{\times}_1 .
 $$
 
 The only part of the Pin group that is an object of the algebra is the spin group, which is its even part. A single reflection cannot be written as an element of the algebra acting two-sidedly, and no amount of rescaling repairs it: the obstruction is the grading, not the normalisation.
@@ -514,7 +514,7 @@ On the Hermitian sector the congruence of a modulus-one unit is proper and ortho
 
 | operation on $\mathbb{B}_{\Psi}$ | the determinant of the image | time orientation | component |
 | --- | --- | --- | --- |
-| $\tilde X\mapsto\tilde U\tilde X\tilde U^{*}$, $\lvert N(\tilde U)\rvert=1$ | $+1$ | $+$ | the identity component $SO^{+}(1,3)$ |
+| $\tilde X\mapsto\tilde U\tilde X\tilde U^{*}$, $\lvert N(\tilde U)\rvert=1$ | $+1$ | $+$ | the identity component $SO_{+}(1,3)$ |
 | $\tilde X\mapsto\tilde U\tilde X^{\natural}\tilde U^{*}$, the argument conjugated | $-1$ | $+$ | the improper orthochronous coset |
 | $\tilde X\mapsto-\tilde U\tilde X\tilde U^{*}$, the result negated | $+1$ | $-$ | the proper anti-orthochronous coset |
 | $\tilde X\mapsto-\tilde U\tilde X^{\natural}\tilde U^{*}$, both | $-1$ | $-$ | the improper anti-orthochronous coset |
@@ -531,7 +531,7 @@ The volume element of the envelope is the product of an orthonormal frame, $\Ome
 
 On the Lorentzian space the signed conjugation of the volume element negates every vector,
 $$
-\mathrm{Ad}^{\alpha}_{\Omega}(\eta)=\Omega\eta\Omega^{-1}=-\eta,
+\mathrm{Ad}_{\Omega,\alpha}(\eta)=\Omega\eta\Omega^{-1}=-\eta,
 $$
 because $\eta_k\Omega=-\Omega\eta_k$ for every vector of the frame. That is $-\mathrm{id}$ on $V$, of determinant $+1$ and anti-orthochronous, and it is the product of parity with time reversal.
 
@@ -631,7 +631,7 @@ $$
 
 The first is the norm: the compact group modulo the rotations is the phase, and the quotient map is the norm with kernel the unit quaternions. The second is the rotation: the compact group modulo the phase acts on the Hermitian sector by rotations, and the kernel of that action is the central circle, so the quotient is the adjoint form of $\mathrm{U}(2)$ and is $SO(3)$. The third is the flag variety.
 
-The two covers of the corpus sit on either side of the compact group. Below it, $S^{3}\to SO(3)$ is the double cover of the rotations. Above it, $\mathbb{B}^{\times}_1\to SO^{+}(1,3)$ is the double cover of the Lorentz group. The compact group is the intersection of the two covering groups, and the two covers are the compact and the hyperbolic halves of one complex group.
+The two covers of the corpus sit on either side of the compact group. Below it, $S^{3}\to SO(3)$ is the double cover of the rotations. Above it, $\mathbb{B}^{\times}_1\to SO_{+}(1,3)$ is the double cover of the Lorentz group. The compact group is the intersection of the two covering groups, and the two covers are the compact and the hyperbolic halves of one complex group.
 
 ## The Krein Group: The Indefinite Limit
 
@@ -659,7 +659,7 @@ Left and right multiplication are isometries exactly for the central phases: $L_
 
 So the algebra's contribution is
 $$
-\mathrm{U}(1)\cdot PSL_2(\mathbb{C})\cong \mathrm{U}(1)\times SO^{+}(1,3),
+\mathrm{U}(1)\cdot PSL_2(\mathbb{C})\cong \mathrm{U}(1)\times SO_{+}(1,3),
 $$
 of dimension $1+6=7$, inside a group of dimension $16$. The compact part of the contribution is $\mathrm{U}(1)\times PU(2)\cong\mathrm{U}(1)\times SO(3)$, of dimension four: the phases and the rotations. The non-compact part is the boosts, of dimension three more.
 
@@ -795,7 +795,7 @@ The entry can now be stated as one table. Four groups act, and each is character
 | the sectors | preserved | preserved by the congruence | preserved by the congruence | preserved |
 | the indefinite form | preserved | preserved by the congruence | preserved up to $\lvert N\rvert^{2}$ | preserved |
 | the time axis | fixed | moved by the congruence | moved by the congruence | moved |
-| the double cover | $S^{3}\to SO(3)$ | $\mathbb{B}^{\times}_1\to SO^{+}(1,3)$ | — | — |
+| the double cover | $S^{3}\to SO(3)$ | $\mathbb{B}^{\times}_1\to SO_{+}(1,3)$ | — | — |
 
 Three readings follow from the table and nothing else.
 
@@ -847,7 +847,7 @@ The entry is an arrangement, and the arrangement has edges.
 
 ## Summary
 
-The algebra has one group of invertibles and two actions on itself. The adjoint $\mathrm{Ad}_{\tilde U}(\tilde X)=\tilde U\tilde X\tilde U^{-1}$ preserves the product, has kernel the centre and image $PGL_2(\mathbb{C})\cong SO^{+}(1,3)$. The congruence $\mathrm{Cg}_{\tilde U}(\tilde X)=\tilde U\tilde X\tilde U^{*}$ preserves the two Hermitian sectors, scales the norm by $\lvert N(\tilde U)\rvert^{2}$, has kernel the central circle and image of dimension seven. The two coincide exactly on the $*$-unitary slice, and that coincidence is the sense in which a rotation is a symmetry and a boost is not: a rotation is $*$-unitary, a boost is not.
+The algebra has one group of invertibles and two actions on itself. The adjoint $\mathrm{Ad}_{\tilde U}(\tilde X)=\tilde U\tilde X\tilde U^{-1}$ preserves the product, has kernel the centre and image $PGL_2(\mathbb{C})\cong SO_{+}(1,3)$. The congruence $\mathrm{Cg}_{\tilde U}(\tilde X)=\tilde U\tilde X\tilde U^{*}$ preserves the two Hermitian sectors, scales the norm by $\lvert N(\tilde U)\rvert^{2}$, has kernel the central circle and image of dimension seven. The two coincide exactly on the $*$-unitary slice, and that coincidence is the sense in which a rotation is a symmetry and a boost is not: a rotation is $*$-unitary, a boost is not.
 
 The two one-sided actions complete the picture. Left and right multiplication are representations of the same group on the algebra as a module: they preserve the definite form, do not preserve the product and do not preserve the sectors, and they carry the element rather than the frame. The congruence of the compact slice factors through them, $\mathrm{Cg}_{\tilde Q}=L_{\tilde Q}R_{\tilde Q^{*}}$, and the group the algebra's actions generate on itself has dimension seven inside the sixteen of $\mathrm{U}(4)$, the same seven of sixteen as in the indefinite case.
 

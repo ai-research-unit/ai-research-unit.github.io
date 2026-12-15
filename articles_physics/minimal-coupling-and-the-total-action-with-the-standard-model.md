@@ -198,11 +198,11 @@ $$
 
 so at the energy of a single particle the gravitational contribution to any process is smaller than the electromagnetic one by thirty-six orders of magnitude. This is not a statement that the coupling is unmeasured; it is a statement that it is only ever measured in bulk. The measurements of the previous section are all of the aggregate, and the aggregate is where the coupling is visible.
 
-The vacuum energy is where the substitution visibly fails. The scalar potential's minimum contributes $\langle V\rangle$ to $\Theta$ and therefore to $\Lambda$, and the zero-point sums contribute $\pi\Lambda_{\mathrm{cut}}^{4}/2$ per bosonic degree of freedom. Against the measured $\rho_{\Lambda}=2.896\times10^{-125}$:
+The vacuum energy is where the substitution visibly fails. The scalar potential's minimum contributes $\langle V\rangle$ to $\Theta$ and therefore to $\Lambda$, and the zero-point sums contribute $\Lambda_{\mathrm{cut}}^{4}/(16\pi^{2})$ per bosonic degree of freedom. Against the measured $\rho_{\Lambda}=2.896\times10^{-125}$:
 
 | cutoff | excess |
 | --- | --- |
-| Planck, $0.3921$ | $5.5\times10^{120}$ |
+| Planck, $1$ | $2.2\times10^{122}$ |
 | electroweak, $8.038\times10^{-18}$ | $9.1\times10^{53}$ |
 | QCD, $6.535\times10^{-21}$ | $4.0\times10^{41}$ |
 

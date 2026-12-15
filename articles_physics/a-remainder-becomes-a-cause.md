@@ -5,7 +5,7 @@
 
 ## Introduction
 
-**The question.** The number $\alpha_{4}/\pi=1.85\%$ at $M_{X}$ and $0.43\%$ at $M_{P}$ is the corpus's most quoted
+**The question.** The number $\alpha_{4}/\pi=1.85\%$ at $M_{X}$ and $0.42\%$ at $M_{P}$ is the corpus's most quoted
 remainder. What does it measure in a case whose classical theory contains no condensate at all?
 
 **The answer.**
@@ -47,7 +47,7 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 | scale | $1/\alpha_{4}$ | $\alpha_{4}$ | $\alpha_{4}/\pi$ |
 |---|---|---|---|
 | $M_{X}=7.61\times10^{-15}$ | $17.2$ | $0.0581$ | $1.85\%$ |
-| $M_{P}=3.99\times10^{-1}$ | $74.2$ | $0.0135$ | $0.43\%$ |
+| $M_{P}=1$ | $75.9$ | $0.0132$ | $0.42\%$ |
 
 **Two per cent and half a per cent.** The two figures are the same quantity evaluated at two ends of one run. They
 are not a range and not an uncertainty; they are the size of the loop term at two energies, and they fall because
@@ -104,7 +104,7 @@ is made of. The arithmetic is identical because it is the same coefficient; the 
 
 ## What Does Not Change
 
-**The number.** $b_{0}=34/3$, $1/\alpha_{4}$ from $17.2$ to $74.2$, $1.85\%$ at $M_{X}$ and $0.43\%$ at $M_{P}$. None
+**The number.** $b_{0}=34/3$, $1/\alpha_{4}$ from $17.2$ to $75.9$, $1.85\%$ at $M_{X}$ and $0.42\%$ at $M_{P}$. None
 of these moves. The case does not adjust the coupling, does not renormalise the count, and does not quote a different
 scale.
 

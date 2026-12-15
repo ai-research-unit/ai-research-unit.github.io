@@ -34,7 +34,7 @@ vanishing anticommutator is a zero, and a zero is not a difference between two a
 commuting classical Dirac field — the one thing a reader expects the corner to produce.
 
 **Standing.** Twelve Dirac fields: the six quarks and the six leptons, colour being a multiplicity of three on each
-quark field and not a symmetry that acts. Thirteen bosonic carriers: one photon, eight gluons, $W^{+}$, $W^{-}$, $Z$
+quark field and not a symmetry that acts. Thirteen bosonic carriers: one photon, eight gluons, $W_{+}$, $W_{-}$, $Z$
 and the scalar $h$. Twenty-five carriers in all, and the count is the one the short-wavelength corner restricts to
 sixteen.
 
@@ -43,7 +43,7 @@ sixteen.
 The carrier list is where the asymmetry is visible, and it is visible as a count before it is visible as an algebra.
 
 **The thirteen.** The bosonic carriers are the nine massless vectors (the photon and the eight gluons), the three
-massive vectors ($W^{+}$, $W^{-}$, $Z$) and the one real scalar. Their fields commute at equal time in the quantum
+massive vectors ($W_{+}$, $W_{-}$, $Z$) and the one real scalar. Their fields commute at equal time in the quantum
 theory and commute exactly in the classical limit. The limit is a commuting number field, and nothing about the
 transition surprises.
 

@@ -1,5 +1,8 @@
 # __Origin of the Model: The Electroweak Projection, the Colour Multiplicity, and the Boundary of the Category__ (simplified)
 
+**Coupling convention.** The corpus unrationalized charges satisfy $e^2=\alpha_u$ and $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$; the rationalized amplitude couplings used in the mass, decay, vertex and gauge-self-interaction displays are $\hat e=2\sqrt2\pi e$, $\hat g=2\sqrt2\pi g$, $\hat g_{\mathrm Y}=2\sqrt2\pi g_{\mathrm Y}$, so $\hat e=\hat g\sin\theta_W=\hat g_{\mathrm Y}\cos\theta_W$.
+
+
 ----> <a href="../articles_physics/origin-of-the-model-the-electroweak-projection-the-colour-multiplicity-and-the-boundary-of-the-category.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
@@ -15,7 +18,7 @@
 
 ## Preserved Numbers and Qualifications
 
-The category has $4$ gauge connections, $1$ complex doublet, $12$ species, colour multiplicity $3$ on quarks, and $17$ parameters. It has no gluon, no colour vertex, no colour ghost and no strong $\theta$ term. After symmetry breaking there are $4$ vectors ($W^\pm,Z,A$), $1$ physical scalar, and $3$ Goldstones that become longitudinal polarisations. The quarks cannot be deleted without making the gauge theory anomalous.
+The category has $4$ gauge connections, $1$ complex doublet, $12$ species, colour multiplicity $3$ on quarks, and $17$ parameters. It has no gluon, no colour vertex, no colour ghost and no strong $\theta$ term. After symmetry breaking there are $4$ vectors ($W_{\pm},Z,A$), $1$ physical scalar, and $3$ Goldstones that become longitudinal polarisations. The quarks cannot be deleted without making the gauge theory anomalous.
 
 ## Worked Numbers and Relations
 The following relations are the exact ones preserved from the full article; they introduce no new claim and no rounded value.

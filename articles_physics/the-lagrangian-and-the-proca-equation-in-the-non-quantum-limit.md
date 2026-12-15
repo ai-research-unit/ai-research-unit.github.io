@@ -1,5 +1,7 @@
 # __The Lagrangian and the Proca Equation in the Non-Quantum Limit__
 
+**Charge convention.** Charges are dimensionless Original Planck charges with $\epsilon_0=1$; the elementary charge magnitude is $e^{2}=\alpha_u=1/861.023$, the Coulomb potential is $e/r$, the force is $e_1e_2/r^2$, and the electron carries $-e$. The charge/coupling letter $q$ is signed as stated on the page: $q=Qe$ where the page uses the electric-charge sign, and $q=-Qe$ where it uses the opposite coupling sign.
+
 ----> <a href="../articles_physics_simplified/the-lagrangian-and-the-proca-equation-in-the-non-quantum-limit_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
@@ -184,7 +186,7 @@ S=\int\mathrm{d}^{4}\varrho\;\Bigl\{\tfrac12\sum_{\imath}\varepsilon_{\imath}\bi
 -\tfrac12 4\pi^{2}\nu_m^{2}\varrho^{2}\mathcal{V}
 +\text{(the frame's terms)}\Bigr\},
 \qquad
-\kappa_{\mathrm{kin},\imath}=\frac{\partial\theta_{\mathrm{pha}}}{\partial R_{\imath}}+2\piϙA_{\imath},
+\kappa_{\mathrm{kin},\imath}=\frac{\partial\theta_{\mathrm{pha}}}{\partial R_{\imath}}+2\pi qA_{\imath},
 $$
 
 with $\mathcal V$ the invariant length's frame factor, is the free action plus one block and one substitution. The block ledger is the section's content:

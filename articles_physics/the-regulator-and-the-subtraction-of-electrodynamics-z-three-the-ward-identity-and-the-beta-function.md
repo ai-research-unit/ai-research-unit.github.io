@@ -1,5 +1,6 @@
 # __The Regulator and the Subtraction of Electrodynamics: $Z_3$, the Ward Identity, and the $\beta$ Function__
 
+
 ----> <a href="../articles_physics_simplified/the-regulator-and-the-subtraction-of-electrodynamics-z-three-the-ward-identity-and-the-beta-function_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
@@ -48,7 +49,7 @@ non-transverse polarisation would generate.
 and the fermion propagator of the rules article,
 
 $$
-i\Pi_{\mu\nu}(k)=+8\pi^{2}e^{2}\int\frac{\mathrm d^{4}q}{(2\pi)^{4}}
+i\Pi_{\mu\nu}(k)=+8\pi^{2}e^{2}\int \mathrm d^{4}q\,
 \operatorname{tr}\left[iL_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}\frac{i(i\sum_{\imath}(q+k)_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}+m)}{(q+k)^{2}-m^{2}}
 iL_{e_{\nu}}R_{\vec e_{\mathrm{spt}(\nu)}}\frac{i(i\sum_{\imath}q_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}+m)}{q^{2}-m^{2}}\right].
 $$
@@ -173,7 +174,7 @@ transversality. This is why the identity is exact rather than one-loop.
 
 **The consequence for the constants.** Write the vertex and the propagator as $Z_1$ and $Z_2$ times their bare values.
 The identity, written in renormalised quantities, is
-$k_\mu Z_1\Gamma^{\mathrm{bare}}_\mu=Z_2^{-1}(S^{\mathrm{bare}})^{-1}(p)-Z_2^{-1}(S^{\mathrm{bare}})^{-1}(p-k)$,
+$k_\mu Z_1\Gamma_{\mathrm{bare},\mu}=Z_2^{-1}(S_{\mathrm{bare}})^{-1}(p)-Z_2^{-1}(S_{\mathrm{bare}})^{-1}(p-k)$,
 and the bare identity makes the two sides equal, so
 
 $$

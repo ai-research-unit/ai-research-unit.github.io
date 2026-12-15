@@ -123,8 +123,8 @@ is the mass term, and it is the only place the quark masses enter.
 scattering lengths at leading order, the $\eta'$'s absence — follows.
 
 **The masses.** Expanding to second order in the pion field gives
-$m_{\pi^\pm}^2=B_0(m_u+m_d)$, $m_{K^\pm}^2=B_0(m_u+m_s)$, $m_{K^0}^2=B_0(m_d+m_s)$,
-$m_{\pi^0}^2=B_0(m_u+m_d)$ up to the mixing. The Gell-Mann–Okubo relation
+$m_{\pi_{\pm}}^2=B_0(m_u+m_d)$, $m_{K_{\pm}}^2=B_0(m_u+m_s)$, $m_{K_{0}}^2=B_0(m_d+m_s)$,
+$m_{\pi_{0}}^2=B_0(m_u+m_d)$ up to the mixing. The Gell-Mann–Okubo relation
 $4m_K^2=3m_\eta^2+m_\pi^2$ follows from the same expansion and is satisfied to a few per cent.
 
 **Why $B_0$ and not the condensate.** Because the two are related by $f_\pi$, and the Lagrangian's coefficient is
@@ -261,7 +261,7 @@ not a theory. The statement is the expansion's definition and not a limitation o
 **The counting check.** Two leading constants plus ten next-order ones for $N_f=3$; the numbers match the
 Gasser–Leutwyler list and the category's parameter counts elsewhere.
 
-**The mass-relation check.** $m_{\pi^\pm}^2=B_0(m_u+m_d)$ with $B_0\approx8.82\times10^{-20}$ and
+**The mass-relation check.** $m_{\pi_{\pm}}^2=B_0(m_u+m_d)$ with $B_0\approx8.82\times10^{-20}$ and
 $m_u+m_d\approx2.29\times10^{-22}$ gives $m_\pi\approx4.54\times10^{-21}$. The check is the GMOR relation read as a
 prediction for the mass ratio.
 
@@ -269,7 +269,7 @@ prediction for the mass ratio.
 deviation is the next order's.
 
 **The anomaly check.** The Wess–Zumino–Witten term's coefficient is $N_c/48\pi^2$ times an integer, and the
-$\pi^0\to2\gamma$ rate follows. The measured rate fixes $N_c=3$ independently of the $R$ ratio, and the two
+$\pi_{0}\to2\gamma$ rate follows. The measured rate fixes $N_c=3$ independently of the $R$ ratio, and the two
 determinations agree.
 
 **The heavy-quark check.** The $B$–$B^*$ splitting is of order $1/m_b$ and its measured value matches the

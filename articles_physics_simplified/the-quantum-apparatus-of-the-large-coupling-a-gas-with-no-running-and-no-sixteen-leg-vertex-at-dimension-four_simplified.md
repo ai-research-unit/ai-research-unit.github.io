@@ -19,7 +19,7 @@ $$
 
 We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 
-with equality on (anti-)self-dual fields. The weight is $e^{-2\pi/\alpha_4}$: $9.0\times10^{-48}$ at $M_X$ and $3.7\times10^{-203}$ at $M_P$; the prefactor $(2\pi/\alpha_4)^8$ is $1.9\times10^{16}$ and $2.2\times10^{21}$, so the contribution is $1.7\times10^{-31}$ and $8.3\times10^{-182}$.
+with equality on (anti-)self-dual fields. The weight is $e^{-2\pi/\alpha_4}$: $9.0\times10^{-48}$ at $M_X$ and $1.0\times10^{-207}$ at $m_P$; the prefactor $(2\pi/\alpha_4)^8$ is $1.9\times10^{16}$ and $2.7\times10^{21}$, so the contribution is $1.7\times10^{-31}$ and $2.8\times10^{-186}$.
 
 The sixteen moduli split $4+1+11$, with $N=4$: the eleven orientations are the eight embedding parameters of the coset, $4N-8=8$, plus the instanton's own three rotations — the count is not the coset alone, and a reader who stops at the coset gets it wrong. The moduli are not a condensate: a sum over sectors is not a background, and the corner has no vacuum expectation value.
 
@@ -51,7 +51,7 @@ The corner's emptiness is a statement about the coupling: $\alpha_4$ falls, so t
 
 ## Five-Sentence Summary
 
-1. The Euclidean weight is $e^{-2\pi/\alpha_4}$, $9.0\times10^{-48}$ at $M_X$ and $3.7\times10^{-203}$ at $M_P$, with a prefactor that lifts the contribution to $1.7\times10^{-31}$ and $8.3\times10^{-182}$.
+1. The Euclidean weight is $e^{-2\pi/\alpha_4}$, $9.0\times10^{-48}$ at $M_X$ and $1.0\times10^{-207}$ at $m_P$, with a prefactor that lifts the contribution to $1.7\times10^{-31}$ and $2.8\times10^{-186}$.
 2. The sixteen moduli split $4+1+11$, the eleven being eight coset directions plus three internal rotations, and they are parameters rather than a condensate.
 3. The angle rotates away above $M_{\mathrm{VR}}$, so the sector has no $CP$ violation rather than a suppressed one.
 4. A gas would need $\int d\rho/\rho^5$ with the running coupling at $1/\rho$, and that running is exactly what the loop cut refuses.

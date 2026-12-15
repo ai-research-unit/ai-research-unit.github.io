@@ -9,7 +9,7 @@
 
 ### 1. The cover, and where the nontrivial loop lives
 
-The conjugation map $\pi(\tilde U_{\mathrm{lor}}):\tilde Q\mapsto\tilde U_{\mathrm{lor}}\tilde Q\tilde U_{\mathrm{lor}}{}^{*}$ is a continuous surjective homomorphism from $SL(2,\mathbb{C})$ onto the restricted Lorentz group with kernel $\ker\pi=\{\pm e_t\}\cong\mathbb{Z}/2\mathbb{Z}$, since $\pm e_t$ act identically on $\mathbb{B}_\Phi$ and no other unit-norm element does. Hence $SO^{+}(1,3)\cong SL(2,\mathbb{C})/\{\pm e_t\}$ and $\pi$ is a two-sheeted covering: over every Lorentz transformation lie exactly two rotors, differing by the sign $-e_t$. Since the total space is simply connected — it is diffeomorphic to $SU(2)\times\mathbb{R}^{3}$ and retracts onto $SU(2)\cong S^{3}$ — this is the universal cover, and $\pi_1(SO^{+}(1,3))\cong\ker\pi\cong\mathbb{Z}/2\mathbb{Z}$. The restricted Lorentz group has exactly one nontrivial loop, and it is the image of a path in $SL(2,\mathbb{C})$ joining $e_t$ to $-e_t$: nothing is lost by working with rotors, and what is lost by working with four-vectors is precisely the distinction between the sheets.
+The conjugation map $\pi(\tilde U_{\mathrm{lor}}):\tilde Q\mapsto\tilde U_{\mathrm{lor}}\tilde Q\tilde U_{\mathrm{lor}}{}^{*}$ is a continuous surjective homomorphism from $SL(2,\mathbb{C})$ onto the restricted Lorentz group with kernel $\ker\pi=\{\pm e_t\}\cong\mathbb{Z}/2\mathbb{Z}$, since $\pm e_t$ act identically on $\mathbb{B}_\Phi$ and no other unit-norm element does. Hence $SO_{+}(1,3)\cong SL(2,\mathbb{C})/\{\pm e_t\}$ and $\pi$ is a two-sheeted covering: over every Lorentz transformation lie exactly two rotors, differing by the sign $-e_t$. Since the total space is simply connected — it is diffeomorphic to $SU(2)\times\mathbb{R}^{3}$ and retracts onto $SU(2)\cong S^{3}$ — this is the universal cover, and $\pi_1(SO_{+}(1,3))\cong\ker\pi\cong\mathbb{Z}/2\mathbb{Z}$. The restricted Lorentz group has exactly one nontrivial loop, and it is the image of a path in $SL(2,\mathbb{C})$ joining $e_t$ to $-e_t$: nothing is lost by working with rotors, and what is lost by working with four-vectors is precisely the distinction between the sheets.
 
 ### 2. The $2\pi$ loop is explicit, and it is not contractible
 
@@ -31,10 +31,10 @@ $$
 
 hyperbolic three-space, on which the rotation group acts transitively by conjugation.
 
-Hence the topology lives in the rotations: the polar decomposition gives the bundle $SU(2)\to SL(2,\mathbb{C})\to SL(2,\mathbb{C})/SU(2)\cong\mathbb{H}^{3}$, or after quotienting $SO(3)\to SO^{+}(1,3)\to\mathbb{H}^{3}$, and the base is contractible, so the total space is homotopy-equivalent to the fibre:
+Hence the topology lives in the rotations: the polar decomposition gives the bundle $SU(2)\to SL(2,\mathbb{C})\to SL(2,\mathbb{C})/SU(2)\cong\mathbb{H}^{3}$, or after quotienting $SO(3)\to SO_{+}(1,3)\to\mathbb{H}^{3}$, and the base is contractible, so the total space is homotopy-equivalent to the fibre:
 
 $$
-\pi_1(SO^{+}(1,3))\cong\pi_1(SO(3))\cong\mathbb{Z}/2\mathbb{Z},\qquad \pi_3(S^{3})=\mathbb{Z}.
+\pi_1(SO_{+}(1,3))\cong\pi_1(SO(3))\cong\mathbb{Z}/2\mathbb{Z},\qquad \pi_3(S^{3})=\mathbb{Z}.
 $$
 
 The non-compact boost directions contribute nothing; the entire $\mathbb{Z}/2$ is the rotation group's, and no boost path can represent the nontrivial class.

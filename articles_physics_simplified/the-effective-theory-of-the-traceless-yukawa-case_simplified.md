@@ -10,7 +10,7 @@
 ### 1. The four terms
 
 $$
-V_{\mathrm{eff}}=V_{\mathrm{tree}}+V_{1}^{\Xi}+V_{1}^{A}+V_{1}^{\xi}.
+V_{\mathrm{eff}}=V_{\mathrm{tree}}+V_{\Xi,1}+V_{1,A}+V_{\xi,1}.
 $$
 
 | term | depends on $t$ | why |
@@ -23,13 +23,13 @@ $$
 ### 2. The fermion loop, computed
 
 $$
-V_{1}^{\xi}=-\frac{1}{16\pi^{2}}\sum_{i=1}^{4}m_{i}^{4}\Bigl(\ln\frac{m_{i}^{2}}{\mu^{2}}-\frac32\Bigr).
+V_{\xi,1}=-\frac{1}{16\pi^{2}}\sum_{i=1}^{4}m_{i}^{4}\Bigl(\ln\frac{m_{i}^{2}}{\mu^{2}}-\frac32\Bigr).
 $$
 
 On $D$: $m_{i}^{2}\in\{9y^{2}v^{2},\,y^{2}v^{2}\times3\}$, so $m_{i}^{4}\in\{81y^{4}v^{4},\,3y^{4}v^{4}\}$ and
 
 $$
-V_{1}^{\xi}\big|_{D}
+V_{\xi,1}\big|_{D}
 =-\frac{y^{4}v^{4}}{16\pi^{2}}\Bigl[81\ln\frac{9y^{2}v^{2}}{\mu^{2}}+3\ln\frac{y^{2}v^{2}}{\mu^{2}}-126\Bigr].
 $$
 
@@ -38,7 +38,7 @@ The $81=3^{4}$ is the heavy line's fourth power; the $3=3\cdot1^{4}$ is the thre
 ### 3. The trace-free statement
 
 $$
-\partial_{t}V_{1}^{\xi}=0
+\partial_{t}V_{\xi,1}=0
 $$
 
 at every point of field space. The fermion loop contributes nothing to the trace direction's equation of motion, so the potential's $t$-dependence is the tree potential's plus the scalar loop's.
@@ -51,7 +51,7 @@ The deletion removes an operator; it generates none. The parameter count is the 
 
 ### 4. The push along $v$
 
-Differentiating the bracket gives $\partial_{v}V_{1}^{\xi}=-(y^{4}v^{3}/16\pi^{2})[324\ln(9y^{2}v^{2}/\mu^{2})+12\ln(y^{2}v^{2}/\mu^{2})-336]$. For $yv\gg\mu$ it is negative: the fermion loop pushes the symmetric point outward. The trace direction has no such term at all, because $\partial_{t}V_{1}^{\xi}=0$.
+Differentiating the bracket gives $\partial_{v}V_{\xi,1}=-(y^{4}v^{3}/16\pi^{2})[324\ln(9y^{2}v^{2}/\mu^{2})+12\ln(y^{2}v^{2}/\mu^{2})-336]$. For $yv\gg\mu$ it is negative: the fermion loop pushes the symmetric point outward. The trace direction has no such term at all, because $\partial_{t}V_{\xi,1}=0$.
 
 ### 5. The fork, at the level of the potential
 
@@ -63,5 +63,5 @@ The case's loop is a function of $y\Xi_{0}$; the naive reading of $y'=0$ keeps $
 |---|---|
 | $m_{i}^{2}$ | $9y^{2}v^{2}$, $y^{2}v^{2}$ (three times) |
 | $m_{i}^{4}$ | $81y^{4}v^{4}$, $3y^{4}v^{4}$ |
-| $\partial_{t}V_{1}^{\xi}$ | $0$ |
+| $\partial_{t}V_{\xi,1}$ | $0$ |
 | ratio of fourth powers | $27$ |

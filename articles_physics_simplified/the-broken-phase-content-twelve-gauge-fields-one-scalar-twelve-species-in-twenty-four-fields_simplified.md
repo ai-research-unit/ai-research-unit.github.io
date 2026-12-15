@@ -1,5 +1,8 @@
 # __The Broken-Phase Content: Twelve Gauge Fields, One Scalar, Twelve Species in Twenty-Four Fields (simplified)__
 
+**Coupling convention.** The corpus unrationalized charges satisfy $e^2=\alpha_u$ and $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$; the rationalized amplitude couplings used in the mass, decay, vertex and gauge-self-interaction displays are $\hat e=2\sqrt2\pi e$, $\hat g=2\sqrt2\pi g$, $\hat g_{\mathrm Y}=2\sqrt2\pi g_{\mathrm Y}$, so $\hat e=\hat g\sin\theta_W=\hat g_{\mathrm Y}\cos\theta_W$.
+
+
 ----> <a href="../articles_physics/the-broken-phase-content-twelve-gauge-fields-one-scalar-twelve-species-in-twenty-four-fields.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
@@ -26,7 +29,7 @@ The content is an input: nothing here selects it.
 
 Twelve and not eleven because the eight gluons are the adjoint of $\mathrm{SU}(3)_c$ and the photon, the $Z$ and the charged pair are four real fields: eight plus four is twelve. Four fields and eleven names is the same count: before the rotation there are four fields $W_1,W_2,W_3,B$, after it four fields $W_+,W_-,Z,A$ — the rotation is orthogonal on the neutral pair and unitary on the charged pair, hence invertible, and the number is four on both sides.
 
-Three are massive and one is not because the scalar vacuum is neutral: it can give a mass to the charged pair and to one neutral combination, and cannot give one to the orthogonal neutral combination — that combination is the photon, whose masslessness is the statement that the vacuum is invariant under the $\mathrm{U}(1)$ the photon gauges. The two masses obey $M_W=gv/2$ and $M_Z=M_W/\cos\theta_W$, $v$ being the vacuum expectation value and $\theta_W$ the mixing angle.
+Three are massive and one is not because the scalar vacuum is neutral: it can give a mass to the charged pair and to one neutral combination, and cannot give one to the orthogonal neutral combination — that combination is the photon, whose masslessness is the statement that the vacuum is invariant under the $\mathrm{U}(1)$ the photon gauges. The two masses obey $M_W=\hat g\,v/2$ and $M_Z=M_W/\cos\theta_W$, $v$ being the vacuum expectation value and $\theta_W$ the mixing angle.
 
 ### 2. One scalar, four real components, one remaining
 
@@ -61,12 +64,12 @@ Named once, so that no companion has to argue them: no right-handed neutrino, wh
 
 Each absence would add rows: a second doublet adds four scalars and a family of couplings, a $\nu_R$ adds three kinetic, three mass and three Yukawa rows, a leptoquark adds a gauge multiplet and its couplings. The forty-seven is the count for this content and not for a larger one — adding one $\nu_R$ raises the Weyl count from $45$ to $48$ and the piece count above $47$ by nine.
 
-The checks recompute the arithmetic: $12+1+24=37$ slots; $18+3=21$ filled, the three empty being the right-handed neutrinos; $36+6+3=45$ Weyl; $45/3=15$ per generation; $8+1+1+2=12$ gauge fields; $4-3=1$ scalar; $28=28$ degrees of freedom; $Q=T_3+Y$ on every row with the hydrogen combination vanishing; and $M_W=gv/2$, $M_Z=M_W/\cos\theta_W$ holding with the two masses of the gauge table.
+The checks recompute the arithmetic: $12+1+24=37$ slots; $18+3=21$ filled, the three empty being the right-handed neutrinos; $36+6+3=45$ Weyl; $45/3=15$ per generation; $8+1+1+2=12$ gauge fields; $4-3=1$ scalar; $28=28$ degrees of freedom; $Q=T_3+Y$ on every row with the hydrogen combination vanishing; and $M_W=\hat g\,v/2$, $M_Z=M_W/\cos\theta_W$ holding with the two masses of the gauge table.
 
 ## Five-Sentence Summary
 
 1. The broken-phase content is twelve gauge fields, one real scalar and twelve fermion species in twenty-four chiral slots, twenty-one of them filled, or forty-five Weyl fields with colour counted.
-2. The eight gluons plus the four rotated neutral and charged fields make twelve, and the neutral vacuum gives mass to three of the four and leaves the photon massless, with $M_W=gv/2$ and $M_Z=M_W/\cos\theta_W$.
+2. The eight gluons plus the four rotated neutral and charged fields make twelve, and the neutral vacuum gives mass to three of the four and leaves the photon massless, with $M_W=\hat g\,v/2$ and $M_Z=M_W/\cos\theta_W$.
 3. The doublet's four real components lose three to longitudinal polarisations and keep one, so $4-3=1$ and the degree-of-freedom count closes at twenty-eight on both sides.
 4. Species, slots and colour-counted fields answer different questions — twelve and nine fermion rows for pieces, forty-five for the kinetic matrix — and the neutrino, lacking $\nu_R$, has one filled slot but still a kinetic term.
 5. One relation $Q=T_3+Y$ fixes the charges, with the hydrogen combination vanishing exactly, and five named absences are what keep the piece count at forty-seven.

@@ -116,8 +116,8 @@ by the same two laws with one sign reversed. The relative minus sign is the stan
 **The solutions in full.** The fields are these elements multiplied by the phase,
 
 $$
-\tilde{Ξ}_{\pm}^{(+)}=\tilde{w}_{\pm}\,\vec p\,e^{-i\theta_{\mathrm{pwp}}},\qquad \theta_{\mathrm{pwp}}=2\pi E\,r'_t-\vec p\cdot\vec r\in\mathbb{R},\qquad
-\tilde{Ξ}_{\pm}^{(-)}=\tilde{v}_{\pm}\,\vec p\,e^{+2\pi i\,(E\,r'_t-\vec p\cdot\vec r)},
+\tilde{Ξ}_{\pm,(+)}=\tilde{w}_{\pm}\,\vec p\,e^{-i\theta_{\mathrm{pwp}}},\qquad \theta_{\mathrm{pwp}}=2\pi E\,r'_t-\vec p\cdot\vec r\in\mathbb{R},\qquad
+\tilde{Ξ}_{\pm,(-)}=\tilde{v}_{\pm}\,\vec p\,e^{+2\pi i\,(E\,r'_t-\vec p\cdot\vec r)},
 $$
 
 with $E=+\sqrt{\vec p^{\,2}+m^{2}}$ in both lines: the negative-frequency solution is the same construction with the opposite phase, not a different object. On the mass shell the solution space of $\mathcal{D}\tilde w=m\tilde w$ is two-dimensional over $\mathbb{C}$, spanned by $\tilde w_+$ and $\tilde w_-$, and that of $\mathcal{D}\tilde v=-m\tilde v$ is two-dimensional as well. Together they are the four complex dimensions the companion article counts.

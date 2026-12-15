@@ -125,7 +125,7 @@ This is the block where a factor is most often lost, so it is worth doing slowly
 **Flat, kinetic.**
 
 $$
-\mathcal L_{0}^{\mathrm{kin}}=\operatorname{tr}\big(D_{\imath}\Xi\big)^{\dagger}\big(D_{\imath}\Xi\big),
+\mathcal L_{\mathrm{kin},0}=\operatorname{tr}\big(D_{\imath}\Xi\big)^{\dagger}\big(D_{\imath}\Xi\big),
 \qquad
 D_{\imath}\Xi=\partial_{\imath}\Xi-ig_{4}A_{a,\imath}\big[t_{a},\Xi\big].
 $$
@@ -133,7 +133,7 @@ $$
 **On a frame, kinetic.**
 
 $$
-\mathcal L_{0}^{\mathrm{kin}}=-\tfrac12\sum_{\imath\jmath}G_{\imath\jmath}\operatorname{tr}\big(D_{\imath}\Xi\big)^{\dagger}\big(D_{\jmath}\Xi\big).
+\mathcal L_{\mathrm{kin},0}=-\tfrac12\sum_{\imath\jmath}G_{\imath\jmath}\operatorname{tr}\big(D_{\imath}\Xi\big)^{\dagger}\big(D_{\jmath}\Xi\big).
 $$
 
 **What changed.** The inverse Gram matrix, one per kinetic term — and nothing else. In particular **no spin connection**: $\Xi$ is a Lorentz scalar and does not transform under a local Lorentz rotation. Writing $\vec\Gamma_{\imath}$ into $D_{\imath}\Xi$ is the standard error in this subject, and it is invisible only in an orthonormal frame, where the connection vanishes.

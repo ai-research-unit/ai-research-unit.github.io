@@ -16,6 +16,8 @@ $$
 And before the restructuring the six are massless — exactly zero, not a convention or an approximation: above $M_{\mathrm{VR}}$ there is no condensate, so the sextet's mass is exactly zero, and an unbroken local symmetry keeps it zero to every order in perturbation theory. The mass below is created by the breaking and does not exist before it, so "the leptoquarks are heavy" is a statement about one phase, not about $\mathrm{SU}(4)$.
 We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 
+**Model coupling normalization.** The primordial and left–right model couplings $g_4$, $g_L$ and $g_R$ are rationalized amplitude gauge couplings, with $\alpha_i=g_i^{2}/(4\pi)$ (the same convention as QCD's $\alpha_s=g_s^{2}/(4\pi)$). They are distinct from the corpus unrationalized electromagnetic charge symbols $e,g,g_{\mathrm Y}$ and therefore do not take the hat used in the Standard Model amplitude conversion; every mass display using $g_4$, $g_L$ or $g_R$ is already in this model amplitude normalization.
+
 ## The Load-Bearing Ideas
 
 ### 1. "Integrated out", in three registers
@@ -69,13 +71,13 @@ So the scale is not free and not low: the sextet cannot be lighter than about $8
 
 ### 5. Why proton decay does not bite
 
-The temptation: a leptoquark converts quarks into leptons, so three of them destroy a proton, and if the operator were dimension six the bound would be a thousand times stronger than the flavour bound and the model would be dead. But each vertex converts one quark into one lepton, so $\Delta B=\pm\tfrac13$; a proton has $B=1$ and $e^+\pi_0$ has $B=0$, so destroying the proton needs three vertices, and three vertices make a dimension-nine operator:
+The temptation: a leptoquark converts quarks into leptons, so three of them destroy a proton, and if the operator were dimension six the bound would be a thousand times stronger than the flavour bound and the model would be dead. But each vertex converts one quark into one lepton, so $\Delta B=\pm\tfrac13$; a proton has $B=1$ and $e_{+}\pi_0$ has $B=0$, so destroying the proton needs three vertices, and three vertices make a dimension-nine operator:
 
 $$
 \mathcal{O}_9\sim\frac{1}{M_X^5}\,q^3\ell^3,\qquad \Gamma\propto\frac{m_p^{11}}{M_X^{10}} .
 $$
 
-Six extra powers on the rate, and they are the whole of the model's survival; the two-body mode $p\to e^+\pi_0$ has no connection contribution at any order, because its final state is two quarks and a lepton while the sector supplies one quark-to-lepton conversion at a time — the channel to look for is $p\to e^+e^+e^-$, far below reach.
+Six extra powers on the rate, and they are the whole of the model's survival; the two-body mode $p\to e_{+}\pi_0$ has no connection contribution at any order, because its final state is two quarks and a lepton while the sector supplies one quark-to-lepton conversion at a time — the channel to look for is $p\to e_{+}e_{+}e_{-}$, far below reach.
 
 The one field that would change it: an antitriplet coupling to two quarks, a diquark, gives dimension six from a single exchange; the fifteen does not contain one, since its triplet carries $B-L=\pm\tfrac43$ and a $qq$ pair carries $+\tfrac23$, so the coupling violates the local $B-L$ — a $(\mathbf{6},\mathbf{1},\mathbf{1})$ scalar would supply it and the frame has none, and adding one gives
 
@@ -113,4 +115,4 @@ The six leptoquarks are the massless-above, heavy-below complement of $\mathfrak
 
 - The checks table, the "distinctions easy to lose" list, the summary, the notation table and further reading; the explicit integrating-out formula's derivation and the companion searches' citations.
 
-Kept: both boxes; the exact masslessness above $M_{\mathrm{VR}}$; the three-register table; the dimension-six-and-higher statement; the adjoint decomposition display; both charge derivations; the three negative facts; the $\Delta B=\pm\tfrac13$ vertex; $M_X^2=16g_4^2v_C^2$ and the bound-on-$M_{\mathrm{VR}}$ remark; the three things the relation is not with $g_4/g_R$; the tree-level mediation; the four-row bound table with $3.69$, $4.0$, $2.5\times10^5$ and $2.5\times10^2$; the $g_{\text{eff}}^4/M_X^4$ caveat; the three-vertex dimension-nine argument with $\mathcal{O}_9$ and $m_p^{11}/M_X^{10}$; the $p\to e^+e^+e^-$ channel; the diquark obstruction with $B-L$ and the $(\mathbf{6},\mathbf{1},\mathbf{1})$ alternative at $3.27\times10^{-5}$; the two reasons for non-observation with the few-$10^{-16}$ reach; the weakest-failure verdict; the recombination refusal with the $\mathbf1_0\oplus\mathbf8_0$ channel and the $8.17\times10^{-15}$ versus $2.61\times10^{-18}$ comparison; and the closing role statement.
+Kept: both boxes; the exact masslessness above $M_{\mathrm{VR}}$; the three-register table; the dimension-six-and-higher statement; the adjoint decomposition display; both charge derivations; the three negative facts; the $\Delta B=\pm\tfrac13$ vertex; $M_X^2=16g_4^2v_C^2$ and the bound-on-$M_{\mathrm{VR}}$ remark; the three things the relation is not with $g_4/g_R$; the tree-level mediation; the four-row bound table with $3.69$, $4.0$, $2.5\times10^5$ and $2.5\times10^2$; the $g_{\text{eff}}^4/M_X^4$ caveat; the three-vertex dimension-nine argument with $\mathcal{O}_9$ and $m_p^{11}/M_X^{10}$; the $p\to e_{+}e_{+}e_{-}$ channel; the diquark obstruction with $B-L$ and the $(\mathbf{6},\mathbf{1},\mathbf{1})$ alternative at $3.27\times10^{-5}$; the two reasons for non-observation with the few-$10^{-16}$ reach; the weakest-failure verdict; the recombination refusal with the $\mathbf1_0\oplus\mathbf8_0$ channel and the $8.17\times10^{-15}$ versus $2.61\times10^{-18}$ comparison; and the closing role statement.

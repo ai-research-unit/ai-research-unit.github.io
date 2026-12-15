@@ -1,5 +1,8 @@
 # __The Force Content of the Primordial Model: One Connection, a Nine-Dimensional Kernel, and Rank Five (simplified)__
 
+**Coupling convention.** The corpus unrationalized charges satisfy $e^2=\alpha_u$ and $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$; the rationalized amplitude couplings used in the mass, decay, vertex and gauge-self-interaction displays are $\hat e=2\sqrt2\pi e$, $\hat g=2\sqrt2\pi g$, $\hat g_{\mathrm Y}=2\sqrt2\pi g_{\mathrm Y}$, so $\hat e=\hat g\sin\theta_W=\hat g_{\mathrm Y}\cos\theta_W$.
+
+
 ----> <a href="../articles_physics/the-force-content-of-the-primordial-model-one-connection-a-nine-dimensional-kernel-and-rank-five.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
@@ -105,7 +108,7 @@ so the vertex is nilpotent exactly at $|g_A|=|g_V|$, which is $V-A$ and $V+A$ an
 | the chiral vertex as one basis operator | supplied |
 | nilpotency at $\lvert g_A\rvert=\lvert g_V\rvert$ | supplied |
 | the idempotent pair as right multipliers | supplied |
-| the contact coefficient $G_{\mathrm{F}}/\sqrt2=g^2/(8M_W^2)$ | transcribed |
+| the contact coefficient $G_{\mathrm{F}}/\sqrt2=\hat g^2/(8M_W^2)$ | transcribed |
 | $g$, $v$, $M_W$ | imported |
 | only the left half couples | not supplied |
 | a chiral connection action | gap |
@@ -125,7 +128,7 @@ The strong group is a residual in the first sense, and the nuclear force and the
 The weak contact is a residual, and exactly: below $M_W$, eliminating the $W$ from the charged-current action gives
 
 $$
-S_{\mathrm{eff}}=-\frac{G_F}{\sqrt2}\int d^4r\sum_{\imath}J_{+,\imath}J_{-,\imath},\qquad \frac{G_F}{\sqrt2}=\frac{g^2}{8M_W^2},
+S_{\mathrm{eff}}=-\frac{G_F}{\sqrt2}\int d^4r\sum_{\imath}J_{+,\imath}J_{-,\imath},\qquad \frac{G_F}{\sqrt2}=\frac{\hat g^2}{8M_W^2},
 $$
 
 We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
@@ -213,4 +216,4 @@ One connection, one coupling: the strong force is its nine-dimensional kernel, t
 
 - The checks table, the summary, the notation table and further reading; the plan paragraph; the detail of the transcription and rescaling of the printed arrays; and the quantisation of the biquaternion graviton field.
 
-Kept: the five-row status table; the $\mathrm{U}(2)$-dimension-four objection; the nine-other-numbers caveat; the full Lagrangian display and the three-appearances identity; the list of what the display lacks; the in/on the algebra distinction; the $\mathbf{4}=\mathbf{1}\oplus\mathbf{3}$ declaration; the $D$ and $iD$ displays; the $\operatorname{ad}(iD)$ spectrum with $15=9+3+3$; $\ker=\mathfrak{u}(3)$; the sextet with $\mathbf{3}_{+4/3}\oplus\bar{\mathbf{3}}_{-4/3}$ and $32v^2=2(1-(-3))^2v^2$; the stabiliser statement; $g_3(M_{\mathrm{VR}})=g_4$ and the two beta functions; the three objections with $\theta_4$, $\bar\theta$, confinement and $\Lambda_{\mathrm{QCD}}$; the $\mathfrak{u}(3)$-not-$\mathfrak{su}(3)$ correction and $3\to3$; the rank lemma and its application; the two-spendings table with $1+1+1=3$; the charge theorem with the $\mathbf{1}_0\oplus\mathbf{8}_0$ product; the mass-table argument; the $(\mathbf{4},\mathbf{1},\mathbf{2})$ index; the rank ledger; the postulate price; rank five with no width; the nilpotency formula and the Peirce pair; the supplied/imported/not-supplied table with $G_{\mathrm{F}}/\sqrt2=g^2/(8M_W^2)$; the two senses of residual; the exact Gaussian elimination with $3.267\times10^{-21}$, $1.55\times10^{-6}$ and a part per million; the nuclear-force disanalogy; the four-sentence scorecard; the arrival-not-residue correction; the whole gravity section with the frame formula, the $16=10+6$ split and the ten-minus-four-minus-four count; the four-sector table; the ledger table with $3\to5\to4\to3$; the four-forces bookkeeping point; and all five gaps.
+Kept: the five-row status table; the $\mathrm{U}(2)$-dimension-four objection; the nine-other-numbers caveat; the full Lagrangian display and the three-appearances identity; the list of what the display lacks; the in/on the algebra distinction; the $\mathbf{4}=\mathbf{1}\oplus\mathbf{3}$ declaration; the $D$ and $iD$ displays; the $\operatorname{ad}(iD)$ spectrum with $15=9+3+3$; $\ker=\mathfrak{u}(3)$; the sextet with $\mathbf{3}_{+4/3}\oplus\bar{\mathbf{3}}_{-4/3}$ and $32v^2=2(1-(-3))^2v^2$; the stabiliser statement; $g_3(M_{\mathrm{VR}})=g_4$ and the two beta functions; the three objections with $\theta_4$, $\bar\theta$, confinement and $\Lambda_{\mathrm{QCD}}$; the $\mathfrak{u}(3)$-not-$\mathfrak{su}(3)$ correction and $3\to3$; the rank lemma and its application; the two-spendings table with $1+1+1=3$; the charge theorem with the $\mathbf{1}_0\oplus\mathbf{8}_0$ product; the mass-table argument; the $(\mathbf{4},\mathbf{1},\mathbf{2})$ index; the rank ledger; the postulate price; rank five with no width; the nilpotency formula and the Peirce pair; the supplied/imported/not-supplied table with $G_{\mathrm{F}}/\sqrt2=\hat g^2/(8M_W^2)$; the two senses of residual; the exact Gaussian elimination with $3.267\times10^{-21}$, $1.55\times10^{-6}$ and a part per million; the nuclear-force disanalogy; the four-sentence scorecard; the arrival-not-residue correction; the whole gravity section with the frame formula, the $16=10+6$ split and the ten-minus-four-minus-four count; the four-sector table; the ledger table with $3\to5\to4\to3$; the four-forces bookkeeping point; and all five gaps.

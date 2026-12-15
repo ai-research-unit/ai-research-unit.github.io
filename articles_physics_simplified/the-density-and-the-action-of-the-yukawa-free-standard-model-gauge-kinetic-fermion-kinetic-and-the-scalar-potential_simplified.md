@@ -1,5 +1,8 @@
 # __The Density and the Action of the Yukawa-Free Standard Model: Gauge Kinetic, Fermion Kinetic and the Scalar Potential__ (simplified)
 
+**Coupling convention.** The corpus unrationalized charges satisfy $e^2=\alpha_u$ and $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$; the rationalized amplitude couplings used in the mass, decay, vertex and gauge-self-interaction displays are $\hat e=2\sqrt2\pi e$, $\hat g=2\sqrt2\pi g$, $\hat g_{\mathrm Y}=2\sqrt2\pi g_{\mathrm Y}$, so $\hat e=\hat g\sin\theta_W=\hat g_{\mathrm Y}\cos\theta_W$.
+
+
 ----> <a href="../articles_physics/the-density-and-the-action-of-the-yukawa-free-standard-model-gauge-kinetic-fermion-kinetic-and-the-scalar-potential.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
@@ -40,7 +43,7 @@ $$
 
 **Counting check.** The density contains the five continuous parameters $g_s,g,g_{\mathrm Y},\mu^2,\lambda$, equivalently $g_s,g,g_{\mathrm Y},v,m_h$; no fermion mass, Yukawa coefficient or physical theta angle appears. The fields are twelve gauge bosons, $45$ massless Weyl components and one complex scalar doublet; all Yukawa matrices vanish.
 
-**Limit check.** Restoring the Yukawa block adds $-\bar Q_LY^dHd_R-\bar Q_LY^u\widetilde Hu_R-\bar L_LY^eHe_R+\mathrm{h.c.}$ and gives the Standard Model density with massive fermions. Deleting the weak and scalar blocks leaves the QCD+QED density with massless quarks and charged leptons, eight gluons and the photon. Setting every coupling and the scalar potential to zero leaves the free kinetic density of the free layer.
+**Limit check.** Restoring the Yukawa block adds $-\bar Q_LY_{d}Hd_R-\bar Q_LY_{u}\widetilde Hu_R-\bar L_LY_{e}He_R+\mathrm{h.c.}$ and gives the Standard Model density with massive fermions. Deleting the weak and scalar blocks leaves the QCD+QED density with massless quarks and charged leptons, eight gluons and the photon. Setting every coupling and the scalar potential to zero leaves the free kinetic density of the free layer.
 
 **Consistency check.** Check dimensions: every term in $\mathcal L_{\mathrm{YF}}$ has mass dimension four. Check gauge invariance of the curvature squares, the covariant fermion kinetic term and the scalar terms. Check the scalar potential sign: $V=-\mu^2H^\dagger H+\lambda(H^\dagger H)^2$ gives $v^2=\mu^2/\lambda$ and $m_h^2=2\lambda v^2$. Check the absence of the theta term: the only dimension-four total derivative is removed by chiral rephasing of massless quarks.
 

@@ -48,9 +48,9 @@ The right multiplier is a spatial unit for every one of the four, because it is 
 
 Each row is the operator identity read on the element that follows the bar: $\gamma_{\imath}$ acts from the left on the right factor, $S'\mapsto i e_{\imath}S'\vec e_{\mathrm{spt}(\imath)}$, and $\bar S$ multiplies the result from the left. A massless row is the same substitution once more, $i\bar S\gamma_{\imath}\partial_{\imath}S\mapsto-\sum_{\imath}\bar S\,e_{\imath}(\partial_{\imath}S)\,\vec e_{\mathrm{spt}(\imath)}$, because the $i$ of the operator and the $i$ of the substitution reduce to $-1$.
 
-**The test.** Open the article at a body section and read the symbols. A gamma carrying a spinor index, a gamma contracted with a momentum or a derivative, and a sigma or tau used as a spin matrix are violations; the photon's label $\gamma$ in a process ($\gamma e^{-}\to\gamma e^{-}$), a Lorentz factor $\gamma=(1-\beta^{2})^{-1/2}$, an anomalous dimension $\gamma_m$ and the stress $\sigma_{\imath\jmath}$ are none of them, and the letter alone is not the test. The display is replaced by its basis operators before the article is published, and the array moves to the legacy section if it is worth keeping.
+**The test.** Open the article at a body section and read the symbols. A gamma carrying a spinor index, a gamma contracted with a momentum or a derivative, and a sigma or tau used as a spin matrix are violations; the photon's label $\gamma$ in a process ($\gamma e_{-}\to\gamma e_{-}$), a Lorentz factor $\gamma=(1-\beta^{2})^{-1/2}$, an anomalous dimension $\gamma_m$ and the stress $\sigma_{\imath\jmath}$ are none of them, and the letter alone is not the test. The display is replaced by its basis operators before the article is published, and the array moves to the legacy section if it is worth keeping.
 
-**The four names a body writes.** After the substitution a body formula contains no array and no legacy letter. It contains four names, and no fifth is needed: $\mathbf{g}_{\mu}$ for a frame basis operator, $S_{\mu\nu}$ for the antisymmetric product of two of them, $\mathsf{V}_{\mathrm{vol}}$ for the fifth, and $\mathbf{D}$ or $\mathbf{D}_{\partial}$ for a slashed derivative. Each is the legacy object it replaces, $\gamma_{\mu}=\mathbf{g}_{\mu}$, $\sigma_{\mu\nu}=S_{\mu\nu}$, $\gamma_5=\mathsf{V}_{\mathrm{vol}}$ and $iD\!\!\!/\,=\mathbf{D}$, so a body display is the legacy display with four letters changed and nothing else, and a reader who knows the legacy writing reads the body at sight. The definitions are series-wide and are the three paragraphs below; a body section that introduces one glosses it in a clause and does not restate it. A simplified mirror carries the same four names, because it copies the displays, and it carries the gloss only where it repeats the sentence that introduces them.
+**The four names a body writes.** After the substitution a body formula contains no array and no legacy letter. It contains four names, and no fifth is needed: $\mathbf{g}_{\mu}$ for a frame basis operator, $S_{\mu\nu}$ for the antisymmetric product of two of them, $\mathsf{V}_{\mathrm{vol}}$ for the fifth, and $\mathbf{D}$ or $\mathbf{D}_{\partial}$ for a slashed derivative. Each is the legacy object it replaces, $\gamma_{\mu}=\mathbf{g}_{\mu}$, $\sigma_{\mu\nu}=S_{\mu\nu}$, $\gamma_5=\mathsf{V}_{\mathrm{vol}}$ and the legacy slashed covariant derivative $=\mathbf{D}$, so a body display is the legacy display with four letters changed and nothing else, and a reader who knows the legacy writing reads the body at sight. The definitions are series-wide and are the three paragraphs below; a body section that introduces one glosses it in a clause and does not restate it. A simplified mirror carries the same four names, because it copies the displays, and it carries the gloss only where it repeats the sentence that introduces them.
 
 **The operator level, not only the bilinear.** The six rows above decide a bilinear at once, because the right factor is the element that follows the bar. The same five substitutions decide an *operator*, and the operators are where a body section used to print a contraction: a momentum, a derivative, a propagator, a trace. A contraction is written with the index repeated low, so no metric enters and the weight sits inside the product:
 $$
@@ -76,14 +76,14 @@ $$
 i\sum_{\mu}k_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}
 =\bigl(\gamma\cdot p-m\bigr)-\bigl(\gamma\cdot(p-k)-m\bigr)
 $$
-with the two bracketed differences read through the first row of this paragraph. *The slash is not used*: $\not p$ and $\slashed p$ are not part of the notation, and a slashed momentum is the contraction above, written out.
+with the two bracketed differences read through the first row of this paragraph. *The slash is not used*: a slashed momentum is not part of the notation and is the contraction above, written out.
 
 **The slashed derivative, named once.** A slashed derivative is a contraction and is written with the same long form, but it recurs often enough to deserve a name. Write
 $$
-\mathbf{D}\equiv i\not D=i\sum_{\mu}\gamma_{\mu}D_{\mu}=-\sum_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}D_{\mu},\qquad
-\mathbf{D}_{\partial}\equiv i\not\partial=-\sum_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}\partial_{\mu},
+\mathbf{D}\equiv i\sum_{\mu}\gamma_{\mu}D_{\mu}=-\sum_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}D_{\mu},\qquad
+\mathbf{D}_{\partial}\equiv -\sum_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}\partial_{\mu},
 $$
-so that $\mathbf{D}$ is the covariant one and $\mathbf{D}_{\partial}$ its free field. The symbol is $\mathbf{D}$, upright and bold, and not $\mathcal{D}$: the calligraphic $\mathcal{D}$ is the path-integral measure $\int\mathcal{D}A$ throughout the corpus, and it is also the older name of the first-order operator whose square is the box in *The Dirac Equation in Biquaternionic Form*, *The Spin–Statistics Theorem* and *The Chiral Condensate*, and of the duality involution of *The Electric Dipole Moment*. The glyph therefore already carries two meanings — a measure and an operator — and a third would make it unusable. New writing uses $\mathbf{D}$; the four older articles keep $\mathcal{D}$, and this paragraph is what a reader consults when the two glyphs meet. The definitions are series-wide and live here, as the measure's does. With them the legacy shorthands translate in one step: $iD\!\!\!/\,\mapsto\mathbf{D}$, $i\partial\!\!\!/\,\mapsto\mathbf{D}_{\partial}$, and the un-dotted ones carry the reciprocal $i$, $D\!\!\!/\,\mapsto-i\mathbf{D}$ and $\partial\!\!\!/\,\mapsto-i\mathbf{D}_{\partial}$; a slashed momentum stays a plain contraction, $\not p=\gamma\cdot p\mapsto i\sum_{\mu}p_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}$, and a slashed unit of the frame, $\slashed v$, is the same contraction with $v$ in place of $p$.
+so that $\mathbf{D}$ is the covariant one and $\mathbf{D}_{\partial}$ its free field. The symbol is $\mathbf{D}$, upright and bold, and not $\mathcal{D}$: the calligraphic $\mathcal{D}$ is the path-integral measure $\int\mathcal{D}A$ throughout the corpus, and it is also the older name of the first-order operator whose square is the box in *The Dirac Equation in Biquaternionic Form*, *The Spin–Statistics Theorem* and *The Chiral Condensate*, and of the duality involution of *The Electric Dipole Moment*. The glyph therefore already carries two meanings — a measure and an operator — and a third would make it unusable. New writing uses $\mathbf{D}$; the four older articles keep $\mathcal{D}$, and this paragraph is what a reader consults when the two glyphs meet. The definitions are series-wide and live here, as the measure's does. With them the legacy shorthands translate in one step: the dotted covariant and partial shorthands map to $\mathbf{D}$ and $\mathbf{D}_{\partial}$, and the un-dotted ones carry the reciprocal $i$; a slashed momentum stays a plain contraction, $\gamma\cdot p\mapsto i\sum_{\mu}p_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}$, and a slashed unit of the frame is the same contraction with $v$ in place of $p$.
 
 **The spin tensor, and the name that is not the Pauli one.** The antisymmetric product of two frame basis operators recurs wherever a field strength meets a fermion: the anomalous-moment operator, the spin term of the Gordon split, the vertex form factor, the proper-time trace. It is written
 $$
@@ -475,7 +475,7 @@ so each is a combination of two units and the switch is two $2\times2$ blocks, a
 **The Pauli matrices.** The $4\times4$ arrays of this frame are built from three $2\times2$ matrices, and they are fixed here once:
 $$
 \sigma_1=\begin{pmatrix}0&1\\1&0\end{pmatrix},\qquad
-\sigma_2=\begin{pmatrix}0&-i\\i&0\end{pmatrix},\qquad
+\sigma_2=\begin{pmatrix}0&-i\i&0\end{pmatrix},\qquad
 \sigma_3=\begin{pmatrix}1&0\\0&-1\end{pmatrix}.
 $$
 They are Hermitian, traceless, of determinant $-1$ and of square $I_2$, and they multiply by
@@ -649,7 +649,7 @@ L_{\mathrm{pau},\vec e_x}R_{\mathrm{pau},\vec e_x}=\begin{pmatrix}0&0&0&-1\\0&0&
 $$
 
 $$
-L_{\mathrm{pau},\vec e_x}R_{\mathrm{pau},\vec e_y}=\begin{pmatrix}0&0&0&-i\\0&0&-i&0\\0&i&0&0\\i&0&0&0\end{pmatrix},\qquad
+L_{\mathrm{pau},\vec e_x}R_{\mathrm{pau},\vec e_y}=\begin{pmatrix}0&0&0&-i\\0&0&-i&0\\0&i&0&0\i&0&0&0\end{pmatrix},\qquad
 L_{\mathrm{pau},\vec e_x}R_{\mathrm{pau},\vec e_z}=\begin{pmatrix}0&-1&0&0\\-1&0&0&0\\0&0&0&1\\0&0&1&0\end{pmatrix}
 $$
 
@@ -669,7 +669,7 @@ L_{\mathrm{pau},\vec e_z}R_{\mathrm{pau},\vec e_x}=\begin{pmatrix}0&0&-1&0\\0&0&
 $$
 
 $$
-L_{\mathrm{pau},\vec e_z}R_{\mathrm{pau},\vec e_y}=\begin{pmatrix}0&0&-i&0\\0&0&0&i\\i&0&0&0\\0&-i&0&0\end{pmatrix},\qquad
+L_{\mathrm{pau},\vec e_z}R_{\mathrm{pau},\vec e_y}=\begin{pmatrix}0&0&-i&0\\0&0&0&i\i&0&0&0\\0&-i&0&0\end{pmatrix},\qquad
 L_{\mathrm{pau},\vec e_z}R_{\mathrm{pau},\vec e_z}=\begin{pmatrix}-1&0&0&0\\0&1&0&0\\0&0&1&0\\0&0&0&-1\end{pmatrix}
 $$
 
@@ -690,7 +690,7 @@ The five frame basis operators of this display, their products and their Cliffor
 
 **One matrix, and its inverse.** The two frames are two bases of the same four-dimensional vector space, so the two displays of one operator are related by one change of matrix. Write $C_{\Pi}$ for the matrix whose columns are the coordinates of the frame vectors in the coefficient basis,
 $$
-C_{\Pi}=\tfrac12\begin{pmatrix}1&0&0&1\\0&i&i&0\\0&1&-1&0\\i&0&0&-i\end{pmatrix},
+C_{\Pi}=\tfrac12\begin{pmatrix}1&0&0&1\\0&i&i&0\\0&1&-1&0\i&0&0&-i\end{pmatrix},
 $$
 the columns being $\tilde\Pi_{\mathrm{id},+}$, $\vec\Pi_{\mathrm{nil},+}$, $\vec\Pi_{\mathrm{nil},-}$, $\tilde\Pi_{\mathrm{id},-}$ in the order $(e_t,\vec e_x,\vec e_y,\vec e_z)$. Then for every element and every side,
 $$
@@ -708,8 +708,8 @@ so $C_{\Pi}^{\dagger}C_{\Pi}=\tfrac12\mathrm I_4$ and the change is a scaled uni
 **Two $2\times2$ blocks.** In $2\times2$ blocks over the splitting $(1,2)\mid(3,4)$,
 $$
 C_{\Pi}=\tfrac12\begin{pmatrix}
-\begin{pmatrix}1&0\\0&i\end{pmatrix}&\begin{pmatrix}0&1\\i&0\end{pmatrix}\\[2pt]
-\begin{pmatrix}0&1\\i&0\end{pmatrix}&\begin{pmatrix}-1&0\\0&-i\end{pmatrix}
+\begin{pmatrix}1&0\\0&i\end{pmatrix}&\begin{pmatrix}0&1\i&0\end{pmatrix}\\[2pt]
+\begin{pmatrix}0&1\i&0\end{pmatrix}&\begin{pmatrix}-1&0\\0&-i\end{pmatrix}
 \end{pmatrix},
 \qquad
 C_{\Pi}^{-1}=\begin{pmatrix}
@@ -760,7 +760,7 @@ L_{\mathrm{pau},\vec e_x}R_{\mathrm{pau},\vec e_x}=C_{\Pi}^{-1}\,L_{\mathrm{axf}
 $$
 
 $$
-L_{\mathrm{pau},\vec e_x}R_{\mathrm{pau},\vec e_y}=C_{\Pi}^{-1}\,L_{\mathrm{axf},\vec e_x}R_{\mathrm{axf},\vec e_y}\,C_{\Pi}=\begin{pmatrix}0&0&0&-i\\0&0&-i&0\\0&i&0&0\\i&0&0&0\end{pmatrix}
+L_{\mathrm{pau},\vec e_x}R_{\mathrm{pau},\vec e_y}=C_{\Pi}^{-1}\,L_{\mathrm{axf},\vec e_x}R_{\mathrm{axf},\vec e_y}\,C_{\Pi}=\begin{pmatrix}0&0&0&-i\\0&0&-i&0\\0&i&0&0\i&0&0&0\end{pmatrix}
 $$
 
 $$
@@ -792,7 +792,7 @@ L_{\mathrm{pau},\vec e_z}R_{\mathrm{pau},\vec e_x}=C_{\Pi}^{-1}\,L_{\mathrm{axf}
 $$
 
 $$
-L_{\mathrm{pau},\vec e_z}R_{\mathrm{pau},\vec e_y}=C_{\Pi}^{-1}\,L_{\mathrm{axf},\vec e_z}R_{\mathrm{axf},\vec e_y}\,C_{\Pi}=\begin{pmatrix}0&0&-i&0\\0&0&0&i\\i&0&0&0\\0&-i&0&0\end{pmatrix}
+L_{\mathrm{pau},\vec e_z}R_{\mathrm{pau},\vec e_y}=C_{\Pi}^{-1}\,L_{\mathrm{axf},\vec e_z}R_{\mathrm{axf},\vec e_y}\,C_{\Pi}=\begin{pmatrix}0&0&-i&0\\0&0&0&i\i&0&0&0\\0&-i&0&0\end{pmatrix}
 $$
 
 $$

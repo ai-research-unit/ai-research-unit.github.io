@@ -49,7 +49,7 @@ Four sectors, with the free Proca field the one that refuses: the limit needs a 
 | $2.468\times10^{25}$ | $3.861\times10^{-2}$ | $3.862\times10^{-4}$ | holds to $7.5\times10^{-4}$ |
 | $2.468\times10^{28}$ | $3.861\times10^{-5}$ | $3.862\times10^{-7}$ | holds to $7.5\times10^{-10}$ |
 
-The electron at $\beta=0.01$: $2\pi\nu_m=1.049\times10^{-22}$, $1/(2\pi\nu_m)=9.532\times10^{21}$, $\lambda_m=5.989\times10^{22}$; the Gaussian ratio agrees with a fourth-order difference of $\frac{1}{\nu_\Phi^{2}}\lvert\Delta_\Phi A/A\rvert$ at one hundred values of $x/\sigma$ to $1.4\times10^{-6}$, the sign change included. And the macroscopic end is true and empty: for the Earth in its orbit over $L=3.692\times10^{45}$ the parameter is $4.0\times10^{-75}$, and one radian of phase reaches the Planck length at momentum $0.399$.
+The electron at $\beta=0.01$: $2\pi\nu_m=1.049\times10^{-22}$, $1/(2\pi\nu_m)=9.532\times10^{21}$, $\lambda_m=5.989\times10^{22}$; the Gaussian ratio agrees with a fourth-order difference of $\frac{1}{\nu_\Phi^{2}}\lvert\Delta_\Phi A/A\rvert$ at one hundred values of $x/\sigma$ to $1.4\times10^{-6}$, the sign change included. And the macroscopic end is true and empty: for the Earth in its orbit over $L=3.692\times10^{45}$ the parameter is $4.0\times10^{-75}$, and one radian of phase reaches the Planck length at momentum $1$.
 
 ## What the Limit Does Not Do
 

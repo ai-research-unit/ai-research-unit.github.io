@@ -164,7 +164,7 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 |---|---|---|
 | classical | $\alpha_4/\pi$ | $1.85\%$ |
 | mean-field | $1/N$ | $25\%$, a warning |
-| low-energy | $(E/\Lambda)^{2}$ | $3.6\times10^{-28}$ at $\Lambda=M_P$, unpaid |
+| low-energy | $(E/\Lambda)^{2}$ | $5.8\times10^{-29}$ at $\Lambda=m_P$, unpaid |
 | strong-coupling | $e^{-2\pi/\alpha_4}$ | none: a bound |
 | homogeneous | $0.0570\lambda_1^{2}$ | **not stated** |
 

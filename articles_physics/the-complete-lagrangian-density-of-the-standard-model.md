@@ -1,5 +1,8 @@
 # __The Complete Lagrangian Density of the Standard Model__
 
+**Coupling convention.** The corpus unrationalized charges satisfy $e^2=\alpha_u$ and $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$. The rationalized amplitude couplings used in the mass, decay, vertex and gauge-self-interaction displays are $\hat e=2\sqrt2\pi e$, $\hat g=2\sqrt2\pi g$, $\hat g_{\mathrm Y}=2\sqrt2\pi g_{\mathrm Y}$, with $\hat e=\hat g\sin\theta_W=\hat g_{\mathrm Y}\cos\theta_W$. At $M_Z$: $e=0.03527$, $g=0.07335$, $g_{\mathrm Y}=0.04022$ and $\hat e=0.31339$, $\hat g=0.65174$, $\hat g_{\mathrm Y}=0.35742$.
+
+
 ----> <a href="../articles_physics_simplified/the-complete-lagrangian-density-of-the-standard-model_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
@@ -56,16 +59,16 @@ The gauge interaction is inside the spin-1/2 term. With $D_\mu$ it is already in
 | $\mathcal L_{1/2\otimes0}$ | none at tree level | $-\sum_{u,d,e}(y_u\bar Q_L\tilde\omicron_{\mathrm{hgs}} u_R+\dots)+\mathrm{h.c.}$ |
 | $\mathcal L_{1,\mathrm{top}}$ | $\frac{\theta g_s^2}{32\pi^2}\sum G\tilde G$ | none, unless electroweak theta terms are added |
 
-**The sum is one density.** Write the strong part $\mathcal L^{s}$ and the electroweak part $\mathcal L^{ew}$. Then
+**The sum is one density.** Write the strong part $\mathcal L^{s}$ and the electroweak part $\mathcal L_{ew}$. Then
 $$
-\mathcal L=\mathcal L^{s}+\mathcal L^{ew},
+\mathcal L=\mathcal L^{s}+\mathcal L_{ew},
 $$
 and the five blocks are
 $$
-\mathcal L_1=\mathcal L_1^{s}+\mathcal L_1^{ew},\quad
-\mathcal L_{1/2}=\mathcal L_{1/2}^{s}+\mathcal L_{1/2}^{ew},\quad
-\mathcal L_0=\mathcal L_0^{ew},\quad
-\mathcal L_{1/2\otimes0}=\mathcal L_{1/2\otimes0}^{ew},\quad
+\mathcal L_1=\mathcal L_1^{s}+\mathcal L_{1,ew},\quad
+\mathcal L_{1/2}=\mathcal L_{1/2}^{s}+\mathcal L_{1/2,ew},\quad
+\mathcal L_0=\mathcal L_{0,ew},\quad
+\mathcal L_{1/2\otimes0}=\mathcal L_{1/2\otimes0,ew},\quad
 \mathcal L_{1,\mathrm{top}}=\mathcal L_{1,\mathrm{top}}^{s}.
 $$
 The quark kinetic term carries both connections, so the split of $\mathcal L_{1/2}$ is a bookkeeping split of one covariant derivative; the gauge-invariant object is the sum. The table is a ledger of where each term comes from, not a partition into two theories: the quark kinetic term carries both connections, and the gauge-invariant object is the one covariant derivative, not either cell alone.
@@ -112,7 +115,7 @@ with $\tau_a$ the three weak-isospin generators on the doublet, $[\tau_a,\tau_b]
 
 The gauge-interaction rewriting is not independent:
 $$
-\mathcal L_{1/2}^{\mathrm{gi}}
+\mathcal L_{1/2,\mathrm{gi}}
 =\mathcal L_{1/2}(D)
 -\mathcal L_{1/2}(\partial)
 =-\sum_f\sum_\mu\bar{\tilde{Ξ}}_f\,\vec e_{\mu}\left(g_s\sum_aG_{a,\mu}T_a+g\sum_aW_{a,\mu}\tau_a+g_YB_\mu Y\right)\tilde{Ξ}_f\,\vec e_{\mathrm{spt}(\mu)}.
@@ -202,7 +205,7 @@ This writing shows the physical scalar and the absence of the Goldstone fields. 
 $$
 \begin{aligned}
 \mathcal L_{1}={}&
-\mathcal L_G^{\mathrm{exp}}+\mathcal L_W^{\mathrm{exp}}
+\mathcal L_{\mathrm{exp},G}+\mathcal L_{W,\mathrm{exp}}
 -\tfrac14\sum_{\mu\nu}B_{\mu\nu}B_{\mu\nu},\\
 \mathcal L_{1/2}={}&
 -\sum_f\sum_\mu\bar{\tilde{Ξ}}_f\,\vec e_{\mu}\,(D_{\mu}\tilde{Ξ}_f)\,\vec e_{\mathrm{spt}(\mu)},\\
@@ -228,7 +231,7 @@ $$
 with
 $$
 \begin{aligned}
-\mathcal L_G^{\mathrm{exp}}={}&
+\mathcal L_{\mathrm{exp},G}={}&
 -\tfrac14\sum_a\sum_{\mu\nu}(\partial_\mu G_{a,\nu}-\partial_\nu G_{a,\mu})^2\\
 &-\tfrac{g_s}{2}\sum_{a,b,c}\sum_{\mu\nu}f_{abc}(\partial_\mu G_{a,\nu}-\partial_\nu G_{a,\mu})G_{b,\mu}G_{c,\nu}\\
 &-\tfrac{g_s^2}{4}\sum_{a,b,c,d,e}\sum_{\mu\nu}f_{abc}f_{ade}G_{b,\mu}G_{c,\nu}G_{d,\mu}G_{e,\nu},
@@ -237,7 +240,7 @@ $$
 and
 $$
 \begin{aligned}
-\mathcal L_W^{\mathrm{exp}}={}&
+\mathcal L_{W,\mathrm{exp}}={}&
 -\tfrac14\sum_a\sum_{\mu\nu}(\partial_\mu W_{a,\nu}-\partial_\nu W_{a,\mu})^2\\
 &-\tfrac{g}{2}\sum_{a,b,c}\sum_{\mu\nu}\varepsilon_{abc}(\partial_\mu W_{a,\nu}-\partial_\nu W_{a,\mu})W_{b,\mu}W_{c,\nu}\\
 &-\tfrac{g^2}{4}\sum_{a,b,c,d,e}\sum_{\mu\nu}\varepsilon_{abc}\varepsilon_{ade}W_{b,\mu}W_{c,\nu}W_{d,\mu}W_{e,\nu},
@@ -246,7 +249,7 @@ $$
 with the coupling $g$ and the weak structure constants $\varepsilon_{abc}$ standing where $g_s$ and $f_{abc}$ stand,
 and
 $$
-\mathcal L_B^{\mathrm{exp}}
+\mathcal L_{B,\mathrm{exp}}
 =-\tfrac12\sum_{\mu\nu}(\partial_\mu B_\nu)(\partial_\mu B_\nu)
  +\tfrac12\sum_{\mu\nu}(\partial_\mu B_\nu)(\partial_\nu B_\mu),
 $$
@@ -269,7 +272,7 @@ what the resulting writing shows that the curvature writing does not, and what i
 |---|---|---|---|
 | $\mathcal L_{1}$ | yes | $G_{a,\mu\nu}$, $W_{a,\mu\nu}$, $B_{\mu\nu}$ | kinetic, cubic and quartic pieces per non-Abelian factor; two first-derivative terms for the Abelian factor |
 | $\mathcal L_{1/2}$ | no | — | nothing; $D_\mu$ holds connections and no curvature |
-| $\mathcal L_{0}$ | no | — | nothing; $g$ and $g_Y$ stand in $D_\mu H$ and reappear as $M_W=gv/2$ and $M_Z=\sqrt{g^2+g_Y^2}\,v/2$ |
+| $\mathcal L_{0}$ | no | — | nothing; $g$ and $g_Y$ stand in $D_\mu H$ and reappear as $M_W=\hat g\,v/2$ and $M_Z=\sqrt{\hat g^2+\hat g_{\mathrm Y}^2}\,v/2$ |
 | $\mathcal L_{1/2\otimes0}$ | no | — | nothing; the block carries no derivative |
 | $\mathcal L_{1,\mathrm{top}}$ | yes | $G_{a,\mu\nu}$ and its dual | a divergence, the Chern–Simons form |
 
@@ -356,8 +359,8 @@ of a different kind in the two cases.
 ### The complete density with no field strength
 
 $$
-\mathcal L=\mathcal L_G^{\mathrm{exp}}+\mathcal L_W^{\mathrm{exp}}+\mathcal L_B^{\mathrm{exp}}
-+\mathcal L_{1/2}+\mathcal L_{0}+\mathcal L_{1/2\otimes0}+\mathcal L_{1,\mathrm{top}}^{\mathrm{CS}},
+\mathcal L=\mathcal L_{\mathrm{exp},G}+\mathcal L_{W,\mathrm{exp}}+\mathcal L_{B,\mathrm{exp}}
++\mathcal L_{1/2}+\mathcal L_{0}+\mathcal L_{1/2\otimes0}+\mathcal L_{\mathrm{top},\mathrm{CS},1},
 $$
 
 with the three expanded gauge blocks as written out in §*The Gauge Vertices Expanded*, and with the three blocks that
@@ -372,7 +375,7 @@ $$
 \end{aligned}
 $$
 
-and with $\mathcal L_{1,\mathrm{top}}^{\mathrm{CS}}$ the divergence form of the next paragraph. This is the complete
+and with $\mathcal L_{\mathrm{top},\mathrm{CS},1}$ the divergence form of the next paragraph. This is the complete
 Standard Model density at dimension four with no field strength anywhere in it. The field content, the gauge group,
 the representations, the parameters, the dimension of every operator and the on-shell amplitudes are those of the
 density of §*The Unbroken Gauge Basis*; the difference is which quantity is named.
@@ -460,16 +463,16 @@ $$
 -\tfrac14\sum_a\sum_{\mu\nu}G_{a,\mu\nu}G_{a,\mu\nu}
 -\tfrac14\sum_{\mu\nu}F_{\mu\nu}F_{\mu\nu}
 -\tfrac14\sum_{\mu\nu}Z_{\mu\nu}Z_{\mu\nu}
--\tfrac12\sum_{\mu\nu}W^+_{\mu\nu}W^-_{\mu\nu},\\
+-\tfrac12\sum_{\mu\nu}W_{+,\mu\nu}W_{-,\mu\nu},\\
 \mathcal L_{1/2}={}&
 -\sum_{f}\sum_\mu\bar{\tilde{Ξ}}_{f}\,\vec e_{\mu}\,(D_{\mu}\tilde{Ξ}_{f})\,\vec e_{\mathrm{spt}(\mu)},\\
 \mathcal L_{0}={}&
 \sum_\mu\tfrac12\partial_\mu h\,\partial_\mu h
-+\sum_\mu M_W^2W^+_\mu W^-_\mu
++\sum_\mu M_W^2W_{+,\mu} W_{-,\mu}
 +\sum_\mu\tfrac12M_Z^2Z_\mu Z_\mu\\
-&+\sum_\mu\tfrac{2M_W^2}{v}h\,W^+_\mu W^-_\mu
+&+\sum_\mu\tfrac{2M_W^2}{v}h\,W_{+,\mu} W_{-,\mu}
 +\sum_\mu\tfrac{M_Z^2}{v}h\,Z_\mu Z_\mu
-+\sum_\mu\tfrac{M_W^2}{v^2}h^2W^+_\mu W^-_\mu
++\sum_\mu\tfrac{M_W^2}{v^2}h^2W_{+,\mu} W_{-,\mu}
 +\sum_\mu\tfrac{M_Z^2}{2v^2}h^2Z_\mu Z_\mu\\
 &-\tfrac12m_h^2h^2-\tfrac{m_h^2}{2v}h^3-\tfrac{m_h^2}{8v^2}h^4,\\
 \mathcal L_{1/2\otimes0}={}&
@@ -489,9 +492,9 @@ $$
 $$
 Here
 $$
-W^\pm_{\mu\nu}=D_\mu W^\pm_\nu-D_\nu W^\pm_\mu,
+W_{\pm,\mu\nu}=D_\mu W_{\pm,\nu}-D_\nu W_{\pm,\mu},
 \qquad
-D_\mu W^\pm_\nu=(\partial_\mu\mp ieA_\mu\mp ig\cos\theta_W Z_\mu)W^\pm_\nu,
+D_\mu W_{\pm,\nu}=(\partial_\mu\mp ieA_\mu\mp ig\cos\theta_W Z_\mu)W_{\pm,\nu},
 $$
 and
 $$
@@ -539,7 +542,7 @@ A parameter is a number that multiplies a term, except $\theta_{\mathrm{QCD}}$, 
 
 | Block | Name | Compact writing | Expanded writing | Writing without field strengths |
 |---|---|---|---|---|
-| $\mathcal L_{1}$ | spin-1 term | $-\tfrac14\sum F^2$ | mass eigenstates or expanded vertices | $\mathcal L_G^{\mathrm{exp}}+\mathcal L_W^{\mathrm{exp}}+\mathcal L_B^{\mathrm{exp}}$ |
+| $\mathcal L_{1}$ | spin-1 term | $-\tfrac14\sum F^2$ | mass eigenstates or expanded vertices | $\mathcal L_{\mathrm{exp},G}+\mathcal L_{W,\mathrm{exp}}+\mathcal L_{B,\mathrm{exp}}$ |
 | $\mathcal L_{1/2}$ | spin-1/2 term | $-\sum_f\sum_\mu\bar{\tilde{Ξ}}\,\vec e_{\mu}\,(D_{\mu}\tilde{Ξ})\,\vec e_{\mathrm{spt}(\mu)}$ | twelve explicit fields | unchanged |
 | $\mathcal L_{0}$ | spin-0 term | $\sum_\mu(D_\mu H)^\dagger(D_\mu H)-\lambda(H^\dagger H-v^2/2)^2$ | $h$ kinetic, $hVV$, $hhVV$, $M_V^2VV$, $h$ mass, $h^3$, $h^4$ | unchanged |
 | $\mathcal L_{1/2\otimes0}$ | spin-1/2–spin-0 interaction term | explicit chiral Yukawa | masses and $h\bar ff$ | unchanged |

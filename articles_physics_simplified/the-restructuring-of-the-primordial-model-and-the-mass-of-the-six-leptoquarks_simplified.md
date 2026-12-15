@@ -21,6 +21,8 @@ Nothing here says why the condensate forms — the scalar potential is not deriv
 
 What "breaking" means here, stated before it is used: two things happen to the six generators at once, the same event seen twice — they are eaten (each becomes the longitudinal mode of a now-massive vector) and they become heavy ($32v^2$ each). Neither is a destruction: the six are absent from the spectrum below the restructuring and present in it above, which is what a condensate does to a redundant direction. And above $M_{\mathrm{VR}}$ the six are massless — exactly zero, not small — because the operator whose spectrum is the mass matrix has nothing to act on until $D$ is the condensate's direction, and because the local symmetry is unbroken there and forbids a mass to every order: the number $32v^2$ is produced by the vacuum at $M_{\mathrm{VR}}$ and does not exist before it, so the unbroken phase has fifteen massless vectors, all of them.
 
+**Model coupling normalization.** The primordial and left–right model couplings $g_4$, $g_L$ and $g_R$ are rationalized amplitude gauge couplings, with $\alpha_i=g_i^{2}/(4\pi)$ (the same convention as QCD's $\alpha_s=g_s^{2}/(4\pi)$). They are distinct from the corpus unrationalized electromagnetic charge symbols $e,g,g_{\mathrm Y}$ and therefore do not take the hat used in the Standard Model amplitude conversion; every mass display using $g_4$, $g_L$ or $g_R$ is already in this model amplitude normalization.
+
 ## The Load-Bearing Ideas
 
 ### 1. The condensate: one direction

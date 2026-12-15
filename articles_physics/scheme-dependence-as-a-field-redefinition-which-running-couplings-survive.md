@@ -57,7 +57,7 @@ $$
 and the massless bubble in $d=4-\epsilon$ gives
 
 $$
-\int\!\frac{d^dk}{(2\pi)^d}\frac{1}{(k^2)^2} = \frac{1}{8\pi^2}\cdot\frac{1}{\epsilon} + O(\epsilon^0).
+\int d^{d}k\,\frac{1}{(k^2)^2} = \frac{1}{8\pi^2}\cdot\frac{1}{\epsilon} + O(\epsilon^0).
 $$
 
 The two computations share no step: one is an integral over a shell of a regulated four-dimensional momentum, the other a pole in a continued dimension. They agree on $1/(8\pi^2)$, and that agreement is the corpus's evidence that the coefficient is physical. It is the only such comparison in the corpus, and it deserves to be called what it is.
@@ -84,7 +84,7 @@ The verdicts below are not new computations. They are the four-step test applied
 
 **The cutoff is a parameter of the parametrisation.** A change of field definition with a scale-dependent coefficient changes which modes are called "high" and which are called "low", so it changes the surface at which the cut is made. That is a change of the description and not of the physics, and no experiment can report a value of $\Lambda$.
 
-**A cutoff becomes physical only when something physical sits at it.** If a state of known mass exists at a scale, then a cutoff at that scale is a cutoff at the mass of a state, and a change of field definition cannot move the state. That is why the corpus's hierarchy article can speak of a cutoff at $M_{\mathrm{Pl}}$ as physical while this article says that a cutoff is a scheme parameter: the Planck scale is a threshold with a state behind it, and an arbitrary $\Lambda$ is not.
+**A cutoff becomes physical only when something physical sits at it.** If a state of known mass exists at a scale, then a cutoff at that scale is a cutoff at the mass of a state, and a change of field definition cannot move the state. That is why the corpus's hierarchy article can speak of a cutoff at $m_P$ as physical while this article says that a cutoff is a scheme parameter: the Planck scale is a threshold with a state behind it, and an arbitrary $\Lambda$ is not.
 
 **This is also why the empty intersection of the regulator table is not a crisis.** The four regulators preserve different things, and the quantities that survive all four are exactly the ones the table's fourth column does not touch. The regulator article's rule — a number is quoted with its regulator's name attached — is the operational form of the filter, and the table above is the reason the rule is worth obeying: the reader can tell from the name whether the number is one of the surviving kind or one of the bookkeeping kind.
 

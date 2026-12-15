@@ -1,5 +1,8 @@
 # __The Klein–Gordon Equation in the Non-Quantum Limit__
 
+**Charge convention.** Charges are dimensionless Original Planck charges with $\epsilon_0=1$; the elementary charge magnitude is $e^{2}=\alpha_u=1/861.023$, the Coulomb potential is $e/r$, the force is $e_1e_2/r^2$, and the electron carries $-e$. The charge/coupling letter $q$ is signed as stated on the page: $q=Qe$ where the page uses the electric-charge sign, and $q=-Qe$ where it uses the opposite coupling sign.
+
+
 ----> <a href="../articles_physics_simplified/the-klein-gordon-equation-in-the-non-quantum-limit_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
@@ -63,7 +66,7 @@ The current is the proper density times the four-velocity, and the charge densit
 
 ## The Two Parameters
 
-The first parameter is the semiclassical one. $\epsilon=1/(2\pi\nu_{\Phi}L)$ with $L^{-1}=\lvert\vec\nabla_\Phi\ln \varrho\rvert$, and it compares one derivative of the scale with one derivative of the phase. With a connection the comparison must be made against the mechanical wave number $\nu_{\pi}=\lvert\vec\pi\rvert$, because the canonical one is not invariant under a local phase translation; §*The Coupled Limit* reads the criterion there, and the definition above is its $ϙ=0$ case.
+The first parameter is the semiclassical one. $\epsilon=1/(2\pi\nu_{\Phi}L)$ with $L^{-1}=\lvert\vec\nabla_\Phi\ln \varrho\rvert$, and it compares one derivative of the scale with one derivative of the phase. With a connection the comparison must be made against the mechanical wave number $\nu_{\pi}=\lvert\vec\pi\rvert$, because the canonical one is not invariant under a local phase translation; §*The Coupled Limit* reads the criterion there, and the definition above is its $q=0$ case.
 
 The second is the one-particle one. $\delta=1/(2\pi\nu_mL)$, and it compares the amplitude's length with the Compton wavelength. It is the size of the quantum potential against the rest energy, and its smallness is what makes a one-particle reading possible: a region smaller than the Compton wavelength cannot be described by a single particle's wave function.
 
@@ -168,16 +171,16 @@ It does not produce a non-relativistic theory by itself. The second truncation, 
 
 ## The Coupled Limit
 
-The coupled equation is the parent's with the connection, $(\tilde\nabla_{\mathrm{gco},\Phi})^{\natural}\tilde\nabla_{\mathrm{gco},\Phi}\tilde\Xi=4\pi^{2}\nu_m^{2}\tilde\Xi$ with $\tilde\nabla_{\mathrm{gco},\Phi,\imath}=\partial_{\imath}+2\pi iϙA_{\imath}$ and $\tilde A_\Phi=i a'_{t}e_{t}+\vec A$ real. On the central class the covariant derivative factors exactly,
+The coupled equation is the parent's with the connection, $(\tilde\nabla_{\mathrm{gco},\Phi})^{\natural}\tilde\nabla_{\mathrm{gco},\Phi}\tilde\Xi=4\pi^{2}\nu_m^{2}\tilde\Xi$ with $\tilde\nabla_{\mathrm{gco},\Phi,\imath}=\partial_{\imath}+2\pi iqA_{\imath}$ and $\tilde A_\Phi=i a'_{t}e_{t}+\vec A$ real. On the central class the covariant derivative factors exactly,
 
 $$
 \tilde\nabla_{\mathrm{gco},\Phi,\imath}\bigl(\varrho\,e^{i\theta_{\mathrm{pha}}}\varepsilon e_{t}\bigr)
 =\varepsilon\,e^{i\theta_{\mathrm{pha}}}\bigl(\partial_{\imath}\varrho+i\varrho\,\kappa_{\mathrm{kin},\imath}\bigr)e_{t},
 \qquad
-\kappa_{\mathrm{kin},\imath}=\partial_{\imath}\theta_{\mathrm{pha}}+2\piϙA_{\imath},
+\kappa_{\mathrm{kin},\imath}=\partial_{\imath}\theta_{\mathrm{pha}}+2\piqA_{\imath},
 $$
 
-so the connection is one central scalar per slot, and the pair is the free pair read on the two mechanical variables $\mathcal E=-(\partial S_{\tilde\Xi}/\partial r'_{t}-ϙ\,a'_{t})$ and $\vec\pi=\vec\nabla_\Phi S_{\tilde\Xi}+ϙ\vec A$:
+so the connection is one central scalar per slot, and the pair is the free pair read on the two mechanical variables $\mathcal E=-(\partial S_{\tilde\Xi}/\partial r'_{t}-q\,a'_{t})$ and $\vec\pi=\vec\nabla_\Phi S_{\tilde\Xi}+q\vec A$:
 
 $$
 \mathcal E^{2}-\lvert\vec\pi\rvert^{2}=m^{2}-\frac{1}{4\pi^{2}}\frac{\Box_\Phi \varrho}{\varrho},
@@ -185,7 +188,7 @@ $$
 \vec\nabla_\Phi\cdot\bigl(\rho_{\mathrm{num}}\vec\pi\bigr)+\frac{\partial}{\partial r'_{t}}\bigl(\rho_{\mathrm{num}}\mathcal E\bigr)=0 .
 $$
 
-At $ϙ=0$ these are §*The Word, the Pair, and the Norm*'s two boxed lines term for term, so the coupling is a substitution and not a modification. The letter carries a sign worth stating once: $ϙ$ is the coupling and $-ϙ$ the electric charge, as in the charged companion's fluid article, while *Relativistic Mechanics from the Dirac Wave* writes the same eikonal with the letter relabelled to the charge and records the relabelling in §*The Connection, and the Lorentz Force*.
+At $q=0$ these are §*The Word, the Pair, and the Norm*'s two boxed lines term for term, so the coupling is a substitution and not a modification. The letter carries a sign worth stating once: $q$ is the coupling and $-q$ the electric charge, as in the charged companion's fluid article, while *Relativistic Mechanics from the Dirac Wave* writes the same eikonal with the letter relabelled to the charge and records the relabelling in §*The Connection, and the Lorentz Force*.
 
 **The criterion is read on the mechanical momentum.** §*The Two Parameters* measures one derivative of the scale against one derivative of the phase; in a coupled family the wave number the field carries is $\lvert\vec\pi\rvert$ and not $\lvert\vec\nabla_\Phi S_{\tilde\Xi}\rvert$:
 
@@ -197,26 +200,26 @@ $$
 L^{-1}=\lvert\vec\nabla_\Phi\ln \varrho\rvert .
 $$
 
-The reason is one line. Under $\theta_{\mathrm{pha}}\mapsto\theta_{\mathrm{pha}}+2\piϙ\Gamma$ and $\tilde A_\Phi\mapsto\tilde A_\Phi-\tilde\nabla_\Phi\Gamma$ the canonical gradient shifts by $ϙ\vec\nabla_\Phi\Gamma$ and $\vec\pi$ does not, so a smallness defined on $\vec\nabla_\Phi S_{\tilde\Xi}$ changes value under a local transformation and the limit would be a statement about the chart. **The second parameter does not move at all**: $\delta=1/(2\pi\nu_mL)$ is built from the mass wave number, the Compton wavelength is the field's and not the potential's, and $\delta=\epsilon\sinh\theta_{\mathrm{rap}}$ survives with the same $\sinh\theta_{\mathrm{rap}}$.
+The reason is one line. Under $\theta_{\mathrm{pha}}\mapsto\theta_{\mathrm{pha}}+2\piq\Gamma$ and $\tilde A_\Phi\mapsto\tilde A_\Phi-\tilde\nabla_\Phi\Gamma$ the canonical gradient shifts by $q\vec\nabla_\Phi\Gamma$ and $\vec\pi$ does not, so a smallness defined on $\vec\nabla_\Phi S_{\tilde\Xi}$ changes value under a local transformation and the limit would be a statement about the chart. **The second parameter does not move at all**: $\delta=1/(2\pi\nu_mL)$ is built from the mass wave number, the Compton wavelength is the field's and not the potential's, and $\delta=\epsilon\sinh\theta_{\mathrm{rap}}$ survives with the same $\sinh\theta_{\mathrm{rap}}$.
 
 The potential can sharpen the first parameter and cannot touch the second. A large potential raises $\lvert\vec\pi\rvert$ and lowers $\epsilon$, so the coupling costs no accuracy and can buy some, and the price is a hypothesis the article names and does not check: the potential must vary slowly on the length $L$. A potential varying as fast as the phase would make the leading term vary as fast as the scale, and the expansion would be in the wrong quantity.
 
 **The vorticity splits in two.** With $\tilde V_\Phi=\tilde P_{\mathrm{mech},\Phi}/m$ and $\vec V=\vec\pi/m$ the current velocity's curl is the field's exactly,
 
 $$
-\vec\nabla_\Phi\times\vec V=\frac{1}{m}\vec\nabla_\Phi\times\bigl(\vec\nabla_\Phi S_{\tilde\Xi}+ϙ\vec A\bigr)=\frac{ϙ}{m}\vec B ,
+\vec\nabla_\Phi\times\vec V=\frac{1}{m}\vec\nabla_\Phi\times\bigl(\vec\nabla_\Phi S_{\tilde\Xi}+q\vec A\bigr)=\frac{q}{m}\vec B ,
 $$
 
-because the curl of a gradient vanishes; the free article's irrotational flow is the case $ϙ=0$ of this display. The kinematic velocity $\vec v=\vec\pi/\mathcal E$ is not, and the difference is a relativistic effect of the second order:
+because the curl of a gradient vanishes; the free article's irrotational flow is the case $q=0$ of this display. The kinematic velocity $\vec v=\vec\pi/\mathcal E$ is not, and the difference is a relativistic effect of the second order:
 
 $$
 \vec\nabla_\Phi\times\vec v
-=\frac{ϙ}{\mathcal E}\vec B+\vec\nabla_\Phi\Bigl(\frac{1}{\mathcal E}\Bigr)\times\vec\pi .
+=\frac{q}{\mathcal E}\vec B+\vec\nabla_\Phi\Bigl(\frac{1}{\mathcal E}\Bigr)\times\vec\pi .
 $$
 
-The second term survives with the field switched off, so it is not the coupling's; it is absent from the non-relativistic family because there the denominator is the constant mass and the two velocities coincide. The fluid reading of the first curl is the charged companion's: its vorticity two-form is $ϙF/m$, of rank $0$, $2$ or $4$ and four exactly where $\vec E\cdot\vec B\ne0$ — a rank no free fluid of the block reaches with its vorticity proper.
+The second term survives with the field switched off, so it is not the coupling's; it is absent from the non-relativistic family because there the denominator is the constant mass and the two velocities coincide. The fluid reading of the first curl is the charged companion's: its vorticity two-form is $qF/m$, of rank $0$, $2$ or $4$ and four exactly where $\vec E\cdot\vec B\ne0$ — a rank no free fluid of the block reaches with its vorticity proper.
 
-**The ledger.** The order table of §*The Two Parameters* survives with one substitution, and nothing in it mentions $ϙ$:
+**The ledger.** The order table of §*The Two Parameters* survives with one substitution, and nothing in it mentions $q$:
 
 | object | order in $\epsilon$ | order against $m^{2}$ | kept by the limit |
 |---|---|---|---|
@@ -225,7 +228,7 @@ The second term survives with the field switched off, so it is not the coupling'
 
 **The coupling changes the value of every leading term and the accuracy of none.** A large potential moves the leading terms and creates no parameter, so it cannot spoil the expansion it does not enter.
 
-What is not re-derived. The mass shell, the flow $\vec v=\vec\pi/\mathcal E$ and the Lorentz force $\mathrm{d}\vec\pi/\mathrm{d}t'=-ϙ(\vec E+\vec v\times\vec B)$ are those of §*The Connection, and the Lorentz Force* in *Relativistic Mechanics from the Dirac Wave*: the order-zero algebra is one gradient's norm, the same algebra here, and a second copy would differ in the carrier and in nothing else. What this article adds is the ordering of that shell against the scale's parameter, which that article does not carry.
+What is not re-derived. The mass shell, the flow $\vec v=\vec\pi/\mathcal E$ and the Lorentz force $\mathrm{d}\vec\pi/\mathrm{d}t'=-q(\vec E+\vec v\times\vec B)$ are those of §*The Connection, and the Lorentz Force* in *Relativistic Mechanics from the Dirac Wave*: the order-zero algebra is one gradient's norm, the same algebra here, and a second copy would differ in the carrier and in nothing else. What this article adds is the ordering of that shell against the scale's parameter, which that article does not carry.
 
 ## Verification
 
@@ -256,7 +259,7 @@ Order one is the transport equation, exact and untouched, which says the current
 
 Order two is the quantum potential, a functional of the density alone and built from the d'Alembertian rather than the Laplacian. Its size is $\delta^{2}$ against the rest energy and $\epsilon^{2}$ against the kinetic energy. The second parameter $\delta=\epsilon\sinh\theta_{\mathrm{rap}}$ is the one-particle condition, it is independent of $\epsilon$, and neither implies the other.
 
-With a connection the pair is the same pair in the mechanical variables, and the coupling is one substitution. The criterion moves from $\vec\nabla_\Phi S_{\tilde\Xi}$ to $\vec\pi$, because only $\vec\pi$ is invariant under the local transformation; $\delta$ does not move, because the Compton wavelength is the field's; and the order table does not move, because the substitution creates no parameter. The current velocity's vorticity becomes $ϙ\vec B/m$, and the kinematic velocity's acquires an energy-gradient term that survives with the field switched off, so it is the second order's and not the coupling's. **The coupling changes the value of every leading term and the accuracy of none.**
+With a connection the pair is the same pair in the mechanical variables, and the coupling is one substitution. The criterion moves from $\vec\nabla_\Phi S_{\tilde\Xi}$ to $\vec\pi$, because only $\vec\pi$ is invariant under the local transformation; $\delta$ does not move, because the Compton wavelength is the field's; and the order table does not move, because the substitution creates no parameter. The current velocity's vorticity becomes $q\vec B/m$, and the kinematic velocity's acquires an energy-gradient term that survives with the field switched off, so it is the second order's and not the coupling's. **The coupling changes the value of every leading term and the accuracy of none.**
 
 ## Summary of Notation
 
@@ -274,8 +277,8 @@ With a connection the pair is the same pair in the mechanical variables, and the
 | $\rho_{\mathrm{chg}}=\rho_{\mathrm{num}}E/(m)=\gamma\rho_{\mathrm{num}}$ | The charge density |
 | $\epsilon=1/(2\pi\nu L)$, with $\nu=\nu_{\Phi}=\lvert\vec p\rvert$ free and $\nu=\nu_{\pi}=\lvert\vec\pi\rvert$ coupled | The semiclassical parameter |
 | $\delta=1/(2\pi\nu_mL)=\epsilon\sinh\theta_{\mathrm{rap}}$ | The one-particle parameter |
-| $\tilde\nabla_{\mathrm{gco},\Phi,\imath}=\partial_{\imath}+2\pi iϙA_{\imath}$ | The covariant derivative; $ϙ$ the coupling, $-ϙ$ the electric charge |
-| $\mathcal E=-(\partial_{r'_{t}}S_{\tilde\Xi}-ϙa'_{t})$, $\vec\pi=\vec\nabla_\Phi S_{\tilde\Xi}+ϙ\vec A$ | The mechanical energy and momentum |
+| $\tilde\nabla_{\mathrm{gco},\Phi,\imath}=\partial_{\imath}+2\pi iqA_{\imath}$ | The covariant derivative; $q$ the coupling, $-q$ the electric charge |
+| $\mathcal E=-(\partial_{r'_{t}}S_{\tilde\Xi}-qa'_{t})$, $\vec\pi=\vec\nabla_\Phi S_{\tilde\Xi}+q\vec A$ | The mechanical energy and momentum |
 | $Q_{\mathrm{qnt}}=-\frac{1}{4\pi^{2}}\Box_\Phi \varrho/(2m\varrho)$ | The quantum potential |
 
 ## Further Reading

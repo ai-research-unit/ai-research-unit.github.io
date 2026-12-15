@@ -36,7 +36,7 @@ None of these objects is present in the bosonic electroweak model. The parameter
 The Yukawa couplings are dimension-four operators of the form
 
 $$
--\mathcal L_Y=Y^u_{ij}\bar Q_{i}\tilde H u_{j}+Y^d_{ij}\bar Q_{i}Hd_{j}+Y^e_{ij}\bar L_{i}He_{j}+\text{h.c.}
+-\mathcal L_Y=Y_{u,ij}\bar Q_{i}\tilde H u_{j}+Y_{d,ij}\bar Q_{i}Hd_{j}+Y_{e,ij}\bar L_{i}He_{j}+\text{h.c.}
 $$
 
 They are not gauge-invariant without the spinor fields, and they are not present in the bosonic Lagrangian. Their absence means:
@@ -87,17 +87,17 @@ The Yukawa branch consists of dimension-four operators coupling the scalar doubl
 
 $$
 -\mathcal L_Y
-=Y^u_{ij}\bar Q_i\tilde H u_j
-+Y^d_{ij}\bar Q_iH d_j
-+Y^e_{ij}\bar L_iH e_j+\text{h.c.},
+=Y_{u,ij}\bar Q_i\tilde H u_j
++Y_{d,ij}\bar Q_iH d_j
++Y_{e,ij}\bar L_iH e_j+\text{h.c.},
 $$
 
 where $\tilde H=i\sigma_2H^*$ and $i,j$ are generation indices. After symmetry breaking $H=(0,(v+h)/\sqrt2)^T$, the Yukawa matrices produce the fermion mass matrices
 
 $$
-M_u=\frac{v}{\sqrt2}Y^u,\qquad
-M_d=\frac{v}{\sqrt2}Y^d,\qquad
-M_e=\frac{v}{\sqrt2}Y^e,
+M_u=\frac{v}{\sqrt2}Y_{u},\qquad
+M_d=\frac{v}{\sqrt2}Y_{d},\qquad
+M_e=\frac{v}{\sqrt2}Y_{e},
 $$
 
 which are diagonalised by biunitary transformations; the mismatch between the up and down rotations gives the CKM matrix, and in the lepton sector the PMNS matrix. The matrices contain complex phases, the only source of CP violation in the Standard Model (apart from the theta angle), and the Jarlskog invariant measures the rephasing-invariant strength of quark CP violation. The fermion masses and mixing are therefore not separate parameters from the Yukawa matrices at the level of the Lagrangian; they are the eigenvalues and rotations of those matrices.
@@ -147,7 +147,7 @@ The chiral wall separates integer-spin bosonic fields from spin-half chiral fiel
 
 | Symbol | Meaning |
 |---|---|
-| $Y^{u,d,e}$ | Yukawa matrices (absent here) |
+| $Y_{u,d,e}$ | Yukawa matrices (absent here) |
 | $v$ | Vacuum expectation value |
 | $\beta_\lambda$ | Higgs quartic beta function |
 | $m_h$ | Higgs mass |

@@ -367,7 +367,7 @@ The Hermitian representative is available when the family and the basis are Herm
 Read: the minimal left ideals are indexed by the kernel lines, the index set is a projective line, and the invertibles act on it by Möbius transformations through $PGL_2(\mathbb{C})$.
 
 $$
-\mathbb{B}^{\times}/\mathbb{C}^{\times}e_t\cong PGL_2(\mathbb{C})\cong\operatorname{Aut}_{\mathbb{C}}(\mathbb{B})\cong SO^{+}(1,3).
+\mathbb{B}^{\times}/\mathbb{C}^{\times}e_t\cong PGL_2(\mathbb{C})\cong\operatorname{Aut}_{\mathbb{C}}(\mathbb{B})\cong SO_{+}(1,3).
 $$
 
 The group that acts is the Lorentz group. The quotient of the invertibles by the scalars is the automorphism group of the algebra, and the automorphism group is the proper orthochronous Lorentz group acting by inner automorphisms. A projective line with a transitive Möbius action of that group is the sphere of null directions.
@@ -378,7 +378,7 @@ Transitivity has a sharp consequence. The action is transitive, so no point of t
 
 The stabiliser is a Borel, and that is the little group of the choice. The matrices fixing one line are the upper triangular ones of complex dimension two. Choosing a polarization therefore breaks $PGL_2(\mathbb{C})$ to that Borel, exactly as choosing a rest frame breaks the Lorentz group to the rotation subgroup.
 
-The identification of $PGL_2(\mathbb{C})$ with $SO^{+}(1,3)$ is an isomorphism of real Lie groups, not of complex ones: the complex group is $SO(3,\mathbb{C})$. And the celestial sphere here is the projective line of the *defining module* of the algebra; the entry does not claim that it is the sphere of the directions of physical null momenta, which is a different identification on a different space.
+The identification of $PGL_2(\mathbb{C})$ with $SO_{+}(1,3)$ is an isomorphism of real Lie groups, not of complex ones: the complex group is $SO(3,\mathbb{C})$. And the celestial sphere here is the projective line of the *defining module* of the algebra; the entry does not claim that it is the sphere of the directions of physical null momenta, which is a different identification on a different space.
 
 ### I.4.k — What the Module Category Does Not Contain
 
@@ -400,7 +400,7 @@ The equivalence is about modules and not about algebras with extra structure. Th
 
 **The entry states the module structure and not the norms.** Which modules carry a mass, which carry a causal sign, and which are positive are norm questions, and they belong to the entries on the four forms and the four norms.
 
-Two assignments are labelled and not proved. That the left action carries the dynamics and the right action carries the frame is a reading consistent with the archive and with the one-sidedness of the Dirac operator; the algebra states only that the two actions commute and are unequally multiplicative. And the identification of the line of polarizations with the sphere of null directions uses an identification of $PGL_2(\mathbb{C})$ with $SO^{+}(1,3)$ that is an isomorphism of real groups, stated elsewhere in the corpus.
+Two assignments are labelled and not proved. That the left action carries the dynamics and the right action carries the frame is a reading consistent with the archive and with the one-sidedness of the Dirac operator; the algebra states only that the two actions commute and are unequally multiplicative. And the identification of the line of polarizations with the sphere of null directions uses an identification of $PGL_2(\mathbb{C})$ with $SO_{+}(1,3)$ that is an isomorphism of real groups, stated elsewhere in the corpus.
 
 The infinite-dimensional case is not treated. A quantum field needs infinitely many modes, hence an infinite direct sum of copies of $S$, and the finiteness arguments of this section do not extend to it. The archive's Fock constructions are read on a one-mode truncation, which is what makes them finite and what makes them belong to this section.
 

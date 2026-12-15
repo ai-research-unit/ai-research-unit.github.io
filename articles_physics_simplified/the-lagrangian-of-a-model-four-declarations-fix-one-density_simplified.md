@@ -1,5 +1,7 @@
 # __The Lagrangian of a Model: Four Declarations Fix One Density (simplified)__
 
+**Charge convention.** Charges are dimensionless Original Planck charges with $\epsilon_0=1$; the elementary charge magnitude is $e^{2}=\alpha_u=1/861.023$, the Coulomb potential is $e/r$, the force is $e_1e_2/r^2$, and the electron carries $-e$. The charge/coupling letter $q$ is signed as stated on the page: $q=Qe$ where the page uses the electric-charge sign, and $q=-Qe$ where it uses the opposite coupling sign.
+
 ----> <a href="../articles_physics/the-lagrangian-of-a-model-four-declarations-fix-one-density.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 

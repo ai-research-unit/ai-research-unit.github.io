@@ -6,7 +6,7 @@
 **Claim.** At $\mu_{\Xi}=0$ the classical scalar sector is scale invariant, so every scale is generated. The
 one-loop coefficient is the denominator of the exponent that generates it:
 $\phi_{*}^{4}=\mu^{4}e^{-2(f+B)/A-1}$ with depth $-\tfrac12A\phi_{*}^{4}$. The same coefficient runs the gauge
-coupling, from $0.058$ at $M_{\mathrm{VR}}$ to $0.0135$ at $M_{P}$ with $b_{0}=\tfrac{34}{3}$.
+coupling, from $0.058$ at $M_{\mathrm{VR}}$ to $0.0132$ at $M_{P}$ with $b_{0}=\tfrac{34}{3}$.
 
 ## The Load-Bearing Ideas
 
@@ -43,7 +43,7 @@ value — there is no classical value to correct.
 $$
 \frac{1}{\alpha_{4}(\mu)}=\frac{1}{0.058}+\frac{34/3}{2\pi}\ln\frac{\mu}{M_{\mathrm{VR}}},
 \qquad
-\alpha_{4}(M_{P})=0.0135 .
+\alpha_{4}(M_{P})=0.0132 .
 $$
 
 $b_{0}$ is the gauge sector's part of the same coefficient; $A$ is the whole.
@@ -84,7 +84,7 @@ wrong, which is why the two cannot be separated.
 1. $V_{0}$ is homogeneous of degree four at $\mu_{\Xi}=0$.
 2. The only classical scale is the trace's $4\mu_{s}$.
 3. $\partial^{2}V_{\text{eff}}=8A\phi_{*}^{2}$ and $V_{\text{eff}}(\phi_{*})=-\tfrac12A\phi_{*}^{4}$.
-4. $b_{0}=34/3$; the line from $0.058$ lands at $0.0135$.
+4. $b_{0}=34/3$; the line from $0.058$ lands at $0.0132$.
 5. Running and transmutation are one logarithm read two ways.
 
 ## One-Sentence Version

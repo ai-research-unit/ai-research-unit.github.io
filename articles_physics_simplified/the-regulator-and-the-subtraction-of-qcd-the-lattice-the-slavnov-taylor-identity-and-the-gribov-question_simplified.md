@@ -30,10 +30,10 @@ Faddeev–Popov assumed the representative condition cuts each orbit once. It do
 $d=4-2\epsilon$, two integrals, poles in $\epsilon$. The $1/d$ from the loop momentum's trace matters when it multiplies a pole, and $\mathsf{V}_{\mathrm{vol}}$ has no consistent $d$-dimensional definition — which is why the one-loop coefficient, which contains no $\mathsf{V}_{\mathrm{vol}}$, is the category's safest number.
 
 ### 6. The counterterms, enumerated
-$Z_3$ (gluon), $Z_2$ (quark), $Z_m$ (mass), $Z_{g_s}$ (coupling), and the vertex constants $Z_1$, $Z_1^{3g}$, $Z_1^{4g}$. The Slavnov–Taylor identities force the vertex constants to equal the wavefunction ones, so there is one coupling.
+$Z_3$ (gluon), $Z_2$ (quark), $Z_m$ (mass), $Z_{g_s}$ (coupling), and the vertex constants $Z_1$, $Z_{3g,1}$, $Z_{4g,1}$. The Slavnov–Taylor identities force the vertex constants to equal the wavefunction ones, so there is one coupling.
 
 ### 7. The identity, written
-$k_{\imath}\Gamma_{a,\imath}=g_sT_a[S^{-1}(p)-S^{-1}(p-k)]+$ ghost, and $k_{\imath}\Gamma^{3g}=g_sf_{abc}[\Pi(k_2)-\Pi(k_3)]$. The longitudinal parts are fixed by the inverse propagators; the ghost term is what restores what the non-abelian structure would break.
+$k_{\imath}\Gamma_{a,\imath}=g_sT_a[S^{-1}(p)-S^{-1}(p-k)]+$ ghost, and $k_{\imath}\Gamma_{3g}=g_sf_{abc}[\Pi(k_2)-\Pi(k_3)]$. The longitudinal parts are fixed by the inverse propagators; the ghost term is what restores what the non-abelian structure would break.
 
 ### 8. Scheme dependence
 $\overline{\mathrm{MS}}$, momentum subtraction, the $V$ scheme, the lattice's. The scheme changes the finite parts and the conversion constant; it does not change $b_0$, and $\Lambda$ must be quoted with its scheme and its flavour number.

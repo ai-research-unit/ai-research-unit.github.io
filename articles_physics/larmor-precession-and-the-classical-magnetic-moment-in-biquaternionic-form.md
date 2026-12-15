@@ -1,5 +1,7 @@
 # __Larmor Precession and the Classical Magnetic Moment in Biquaternionic Form__
 
+**Charge convention.** Charges are dimensionless Original Planck charges with $\epsilon_0=1$; the elementary charge magnitude is $e^{2}=\alpha_u=1/861.023$, the Coulomb potential is $e/r$, the force is $e_1e_2/r^2$, and the electron carries $-e$. The charge/coupling letter $q$ is signed as stated on the page: $q=Qe$ where the page uses the electric-charge sign, and $q=-Qe$ where it uses the opposite coupling sign.
+
 ----> <a href="../articles_physics_simplified/larmor-precession-and-the-classical-magnetic-moment-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
@@ -31,10 +33,10 @@ $$
 \vec\mu = I\,\vec A,
 $$
 
-and for a charge $ϙ$ moving on a circle of radius $\rho$ with angular frequency $\omega$, it gives
+and for a charge $q$ moving on a circle of radius $\rho$ with angular frequency $\omega$, it gives
 
 $$
-\mu = \frac{1}{2}\,ϙ\rho^2\omega .
+\mu = \frac{1}{2}\,q\rho^2\omega .
 $$
 
 Both are the standard formulae of magnetostatics, and both will be used below. The moment is an **axial vector**: it is built from a cross product, so it changes sign under a reflection of space while a polar vector does not.
@@ -84,7 +86,7 @@ $$
 I_{ij} = \int \rho_m(\vec r)\left(r^2\delta_{ij} - r_i r_j\right)d^3r .
 $$
 
-The mechanical angular momentum is $\vec L = I\,\vec\omega$. The two tensors are the entire classical input of the gyromagnetic problem: whether the ratio of the moment to the angular momentum is the orbital value $ϙ/2m$ or something else is decided by whether $\mathcal{M}$ is proportional to $I$. That question is taken up in the article *The Classical Origin of g = 2 in Biquaternionic Form*; here it is enough to record that the moment of a rigid rotor is a pure real quaternion like any other axial vector.
+The mechanical angular momentum is $\vec L = I\,\vec\omega$. The two tensors are the entire classical input of the gyromagnetic problem: whether the ratio of the moment to the angular momentum is the orbital value $q/2m$ or something else is decided by whether $\mathcal{M}$ is proportional to $I$. That question is taken up in the article *The Classical Origin of g = 2 in Biquaternionic Form*; here it is enough to record that the moment of a rigid rotor is a pure real quaternion like any other axial vector.
 
 ### The Moment of a Spin
 
@@ -311,12 +313,12 @@ $$
 and it is conventional to express it through the dimensionless **gyromagnetic factor** $g$ by
 
 $$
-\vec\mu = g\,\frac{ϙ}{2m}\,\vec S,
+\vec\mu = g\,\frac{q}{2m}\,\vec S,
 \qquad\text{so that}\qquad
-\gamma = g\,\frac{ϙ}{2m},
+\gamma = g\,\frac{q}{2m},
 $$
 
-where $ϙ$ and $m$ are the charge and mass of the carrier. For a purely orbital or convective current, the classical theorem of the next article gives $\gamma = ϙ/2m$, that is $g = 1$; for an intrinsic moment, the same articles give $\gamma = ϙ/m$, that is $g = 2$. The Larmor frequency is then $\omega_L = |g|\,|ϙ|B/2m$ for the spin, and one Bohr magneton,
+where $q$ and $m$ are the charge and mass of the carrier. For a purely orbital or convective current, the classical theorem of the next article gives $\gamma = q/2m$, that is $g = 1$; for an intrinsic moment, the same articles give $\gamma = q/m$, that is $g = 2$. The Larmor frequency is then $\omega_L = |g|\,|q|B/2m$ for the spin, and one Bohr magneton,
 
 $$
 \mu_B = \frac{e\,1/\nu_{m_e}}{4\pi} = 1.624\times10^{20},
@@ -328,7 +330,7 @@ per unit spin for the electron.
 
 ### The Orbital Value, and a Preview
 
-For a rigid rotor with proportional charge and mass densities, the moment and the angular momentum are related by the ratio of the two inertia tensors, and the moment is $\vec\mu = (ϙ/2m)\vec L$. The Larmor frequency of an orbital moment is therefore fixed by $ϙ/2m$ and does not require any intrinsic structure. The intrinsic case is different: a moment attributed to the body is not a convective current, and the value of $\gamma$ is not fixed by any charge density. The companion article *The Einstein–de Haas and Barnett Effects in Biquaternionic Form* treats the reciprocal pair of effects in which a change of an intrinsic moment rotates the body and a rotation of the body magnetizes it; and the account of why the intrinsic gyromagnetic ratio is exactly twice the orbital one is the next subsection. Both presuppose the Larmor equation derived here, and both work with the same rotor.
+For a rigid rotor with proportional charge and mass densities, the moment and the angular momentum are related by the ratio of the two inertia tensors, and the moment is $\vec\mu = (q/2m)\vec L$. The Larmor frequency of an orbital moment is therefore fixed by $q/2m$ and does not require any intrinsic structure. The intrinsic case is different: a moment attributed to the body is not a convective current, and the value of $\gamma$ is not fixed by any charge density. The companion article *The Einstein–de Haas and Barnett Effects in Biquaternionic Form* treats the reciprocal pair of effects in which a change of an intrinsic moment rotates the body and a rotation of the body magnetizes it; and the account of why the intrinsic gyromagnetic ratio is exactly twice the orbital one is the next subsection. Both presuppose the Larmor equation derived here, and both work with the same rotor.
 
 ### Why the Intrinsic Value Is Two: A Ratio of Two Weights
 
@@ -336,16 +338,16 @@ For a rigid rotor with proportional charge and mass densities, the moment and th
 
 **The two weights.** The electromagnetic coupling is the phase of the central $\mathrm{U}(1)$ generated by $i$. Because $i$ is central it multiplies every element exactly once, so **both** the material and the intrinsic configuration transform with weight one under it. The rotational coupling is the phase of the rotor, and there the two configurations differ. A material vector is rotated by conjugation, $\vec v\mapsto\tilde u\vec v\tilde u^{*}$, and the rotor's sign cancels against its conjugate, so a vector returns to itself after $\theta=2\pi$: **weight one**. An intrinsic state is rotated by left multiplication, $\tilde\Xi\mapsto\tilde u\tilde\Xi$, and no sign cancels, so it returns only after $\theta=4\pi$: **weight one half**.
 
-**The formula.** For a configuration of charge $ϙ$ and mass $m$, the moment is the first spatial moment of the electromagnetic current and the angular momentum is the Noether charge of the rotation, so their ratio is fixed — up to the common convective normalisation that both sides share — by the ratio of the two weights:
+**The formula.** For a configuration of charge $q$ and mass $m$, the moment is the first spatial moment of the electromagnetic current and the angular momentum is the Noether charge of the rotation, so their ratio is fixed — up to the common convective normalisation that both sides share — by the ratio of the two weights:
 
 $$
-\frac{\mu}{L}=\frac{ϙ}{2m}\cdot\frac{w_{\mathrm{U}(1)}}{w_{\mathrm{rot}}}.
+\frac{\mu}{L}=\frac{q}{2m}\cdot\frac{w_{\mathrm{U}(1)}}{w_{\mathrm{rot}}}.
 $$
 
-For a convective configuration $w_{\mathrm{U}(1)}=1$ and $w_{\mathrm{rot}}=1$, giving $\mu/L=ϙ/2m$ and $g=1$: the orbital theorem as a special case. For an intrinsic configuration $w_{\mathrm{U}(1)}=1$ and $w_{\mathrm{rot}}=\tfrac12$, giving
+For a convective configuration $w_{\mathrm{U}(1)}=1$ and $w_{\mathrm{rot}}=1$, giving $\mu/L=q/2m$ and $g=1$: the orbital theorem as a special case. For an intrinsic configuration $w_{\mathrm{U}(1)}=1$ and $w_{\mathrm{rot}}=\tfrac12$, giving
 
 $$
-\frac{\mu}{S}=\frac{ϙ}{2m}\cdot\frac{1}{1/2}=\frac{ϙ}{m},
+\frac{\mu}{S}=\frac{q}{2m}\cdot\frac{1}{1/2}=\frac{q}{m},
 \qquad
 g=2 .
 $$
@@ -362,7 +364,7 @@ $$
 
 whose eigenvalues are $\pm\frac{1}{4\pi}$. **The half in the generator is the half-integer weight, and it is why the intrinsic angular momentum comes in units of $\frac{1}{4\pi}$ and not $\frac{1}{2\pi}$.**
 
-**The negative result that keeps the claim honest.** $g=2$ is *attainable* by a convective distribution, and the corpus should say so rather than let the weight argument look like a prohibition. The general condition is $\mathcal M_{zz}=2\frac{ϙ}{m}I_{zz}$ for rotation about an axis; take a body whose charge sits on the equator of a sphere of radius $a$, so $\mathcal M_{zz}=ϙa^2$, and distribute the mass as
+**The negative result that keeps the claim honest.** $g=2$ is *attainable* by a convective distribution, and the corpus should say so rather than let the weight argument look like a prohibition. The general condition is $\mathcal M_{zz}=2\frac{q}{m}I_{zz}$ for rotation about an axis; take a body whose charge sits on the equator of a sphere of radius $a$, so $\mathcal M_{zz}=qa^2$, and distribute the mass as
 
 $$
 I_{zz}=\tfrac12 ma^2=\tfrac58\bigl(\tfrac25 ma^2\bigr)+\tfrac38\bigl(\tfrac23 ma^2\bigr),
@@ -413,7 +415,7 @@ $$
 
 with $\tilde u_L$ a unit real quaternion; the moment turns through $\gamma B r'_t$ while the rotor turns through half that angle, the double-cover half-angle of the algebra. The biquaternion norm $\langle\vec\mu\rangle_{\natural}$ and the energy $E$ are conserved, so the moment precesses on a cone about the field at the Larmor frequency $\omega_L = |\gamma|B$. The **Larmor theorem** states that in a frame rotating at $\vec\Omega = -\gamma\vec B$ the moment is at rest; the generator of the motion in that frame is the sum $\vec\omega_G + \vec\Omega$ of the Larmor and frame generators, whose corresponding angular velocity is the difference $\vec\omega_L - \vec\Omega$, and the theorem is exact for a single moment in a uniform field.
 
-The gyromagnetic ratio is $\gamma = g\,ϙ/2m$, with $g = 1$ for a convective moment and $g = 2$ for an intrinsic one. The Larmor equation derived here is the common premise of the companion articles *The Einstein–de Haas and Barnett Effects in Biquaternionic Form* and *The Classical Origin of g = 2 in Biquaternionic Form*, and its rotor is the same half-angle rotor that the quantum treatment of spin precession employs.
+The gyromagnetic ratio is $\gamma = g\,q/2m$, with $g = 1$ for a convective moment and $g = 2$ for an intrinsic one. The Larmor equation derived here is the common premise of the companion articles *The Einstein–de Haas and Barnett Effects in Biquaternionic Form* and *The Classical Origin of g = 2 in Biquaternionic Form*, and its rotor is the same half-angle rotor that the quantum treatment of spin precession employs.
 
 ## Summary of Notation
 
@@ -432,7 +434,7 @@ The gyromagnetic ratio is $\gamma = g\,ϙ/2m$, with $g = 1$ for a convective mom
 | $\mathcal{M}_{ij} = \int\rho_c(r^2\delta_{ij}-r_ir_j)$ | Charge inertia tensor |
 | $I_{ij} = \int\rho_m(r^2\delta_{ij}-r_ir_j)$ | Mass inertia tensor |
 | $\vec L = I\vec\omega$ | Mechanical angular momentum |
-| $\gamma$, $g$ | Gyromagnetic ratio; gyromagnetic factor ($\gamma = g\,ϙ/2m$) |
+| $\gamma$, $g$ | Gyromagnetic ratio; gyromagnetic factor ($\gamma = g\,q/2m$) |
 | $\vec\omega_L = -\gamma\vec B$ | Larmor angular velocity |
 | $\omega_L = \lvert\gamma\rvert B$ | Larmor frequency |
 | $\vec\omega_G = \gamma\vec B$ | Larmor generator (Larmor equation) |

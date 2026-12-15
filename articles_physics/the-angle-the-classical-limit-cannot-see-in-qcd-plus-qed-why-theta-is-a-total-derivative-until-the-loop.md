@@ -34,7 +34,7 @@ $$
 \mathcal L_\theta=\theta_{\mathrm{QCD}}\,\partial_\mu K_{\mu},
 \qquad
 \int\mathrm d^4x\,\mathcal L_\theta
-=\theta_{\mathrm{QCD}}\int\mathrm d^3x\,K^0\Big|_{\text{boundary}}.
+=\theta_{\mathrm{QCD}}\int\mathrm d^3x\,K_{0}\Big|_{\text{boundary}}.
 $$
 The integral of the topological density is the topological charge
 $$
@@ -88,7 +88,7 @@ $$
 $$
 where $M_q$ is the quark mass matrix; a rotation of the quark fields can move the phase between the mass matrix and $\theta$, but the combination $\bar\theta$ is invariant. With real positive quark masses, $\bar\theta=\theta_{\mathrm{QCD}}$. In the Standard Model the weak CKM phase would also contribute to CP violation and could in principle absorb a field rephasing; in QCD+QED there is no weak sector and no CKM matrix, so $\bar\theta$ is the only CP-odd parameter of the strong sector. Setting $\theta_{\mathrm{QCD}}=0$ with real masses gives the CP-conserving theta-zero case of [The Quenched and Theta-Zero Cases](the-quenched-and-theta-zero-cases-one-fermion-loop-removed-and-cp-conserving-qcd-plus-qed.html).
 
-**What the loop sees.** The anomaly is a one-loop effect: the triangle diagram with an axial current insertion and two gauge bosons is finite and gives the coefficient $1/(16\pi^2)$ times the field strengths squared. It makes the divergence of the axial current proportional to $G\tilde G$ and $F\tilde F$, which are total derivatives; so the anomalous divergence is itself a total divergence whose integral counts topological charge (for the colour term) or is trivial (for the abelian term on $\mathbb R^4$). The anomaly is thus the quantum statement that the classical axial symmetry is broken by the measure, and it is the reason the theta angle can be shifted by chiral rotations and is physical. The $\pi^0\to\gamma\gamma$ decay and the $\eta'$ mass are consequences of the anomaly in the strong sector; the anomaly matching is the reason the Wess–Zumino–Witten term appears in chiral perturbation theory.
+**What the loop sees.** The anomaly is a one-loop effect: the triangle diagram with an axial current insertion and two gauge bosons is finite and gives the coefficient $1/(16\pi^2)$ times the field strengths squared. It makes the divergence of the axial current proportional to $G\tilde G$ and $F\tilde F$, which are total derivatives; so the anomalous divergence is itself a total divergence whose integral counts topological charge (for the colour term) or is trivial (for the abelian term on $\mathbb R^4$). The anomaly is thus the quantum statement that the classical axial symmetry is broken by the measure, and it is the reason the theta angle can be shifted by chiral rotations and is physical. The $\pi_{0}\to\gamma\gamma$ decay and the $\eta'$ mass are consequences of the anomaly in the strong sector; the anomaly matching is the reason the Wess–Zumino–Witten term appears in chiral perturbation theory.
 
 ## Why There Is No Electromagnetic Theta
 
@@ -114,7 +114,7 @@ with $\int F\tilde F$ a surface term. For $\mathrm{U}(1)$ on $\mathbb R^4$, $\pi
 
 ## Summary
 
-The QCD theta term $\theta_{\mathrm{QCD}}g_s^2G\tilde G/(32\pi^2)$ is a total derivative $\theta_{\mathrm{QCD}}\partial_\mu K_{\mu}$ and integrates to $\theta_{\mathrm{QCD}}Q_{\mathrm{top}}$: the classical equations and perturbative amplitudes in the trivial sector are independent of it. At the quantum level it becomes physical through instantons (action $8\pi^2/g_s^2$, theta vacuum $|\theta\rangle=\sum_Qe^{i\theta Q}|Q\rangle$) and through the one-loop axial anomaly, which shifts $\theta_{\mathrm{QCD}}$ under chiral rotations and makes $\bar\theta=\theta_{\mathrm{QCD}}+\arg\det M_q$ the invariant CP-odd parameter. There is no electromagnetic theta angle because $\mathrm{U}(1)$ has no instantons and $F\tilde F$ has trivial topology; there is no weak CKM phase to share CP violation, so $\bar\theta$ is the only strong CP-odd parameter. The anomaly also drives $\pi^0\to\gamma\gamma$ and the $\eta'$ mass, and its matching requires the Wess–Zumino–Witten term.
+The QCD theta term $\theta_{\mathrm{QCD}}g_s^2G\tilde G/(32\pi^2)$ is a total derivative $\theta_{\mathrm{QCD}}\partial_\mu K_{\mu}$ and integrates to $\theta_{\mathrm{QCD}}Q_{\mathrm{top}}$: the classical equations and perturbative amplitudes in the trivial sector are independent of it. At the quantum level it becomes physical through instantons (action $8\pi^2/g_s^2$, theta vacuum $|\theta\rangle=\sum_Qe^{i\theta Q}|Q\rangle$) and through the one-loop axial anomaly, which shifts $\theta_{\mathrm{QCD}}$ under chiral rotations and makes $\bar\theta=\theta_{\mathrm{QCD}}+\arg\det M_q$ the invariant CP-odd parameter. There is no electromagnetic theta angle because $\mathrm{U}(1)$ has no instantons and $F\tilde F$ has trivial topology; there is no weak CKM phase to share CP violation, so $\bar\theta$ is the only strong CP-odd parameter. The anomaly also drives $\pi_{0}\to\gamma\gamma$ and the $\eta'$ mass, and its matching requires the Wess–Zumino–Witten term.
 
 ## Extended Review: Derivation, Limits, and Consistency
 

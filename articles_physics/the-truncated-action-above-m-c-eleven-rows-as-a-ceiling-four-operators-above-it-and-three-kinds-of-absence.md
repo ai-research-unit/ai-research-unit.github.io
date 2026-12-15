@@ -94,9 +94,9 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 $$
 \frac{\delta\mathcal{L}}{\mathcal{L}}\sim\Bigl(\frac{E}{\Lambda}\Bigr)^{d-4},
 \qquad
-\frac{E}{\Lambda}=1.9\times10^{-14}\ \text{at}\ \Lambda=M_{P},\ E=M_X,
+\frac{E}{\Lambda}=7.6\times10^{-15}\ \text{at}\ \Lambda=M_{P},\ E=M_X,
 \qquad
-\Bigl(\frac{E}{\Lambda}\Bigr)^{2}=3.6\times10^{-28}\ \text{at}\ \Lambda=M_{P}.
+\Bigl(\frac{E}{\Lambda}\Bigr)^{2}=5.8\times10^{-29}\ \text{at}\ \Lambda=M_{P}.
 $$
 
 The dimension-five entries are the ones to quote, because a truncation's error is the first neglected operator's and not the last's; quoting the dimension-six number would be a flattering choice made without a reason.
@@ -114,7 +114,7 @@ The two scales are at two different ends of one window. $M_{\mathrm{VR}}$ is whe
 3. The four excluded operators have coefficients of dimension $-1,-1,-2,-2$ and therefore need one scale $\Lambda$ and its square.
 4. $m^{2}A^{2}$ has $2+2=4$ and would be admitted by the dimension count; it fails the shift.
 5. $\bar\xi\xi$ has $3+1=4$ and $\operatorname{tr}\Xi^{3}$ has $3+1=4$; both are dimensionally admissible and both are set to zero by declaration.
-6. $(E/\Lambda)^{1}=1.9\times10^{-14}$ and $(E/\Lambda)^{2}=3.6\times10^{-28}$ at $\Lambda=M_{P}$ with $E=M_X$.
+6. $(E/\Lambda)^{1}=7.6\times10^{-15}$ and $(E/\Lambda)^{2}=5.8\times10^{-29}$ at $\Lambda=M_{P}$ with $E=M_X$.
 7. At $\Lambda=M_X$ the ratio is $1$, so $\Lambda>M_X$ is a requirement and not a choice.
 8. Seven absences, three kinds: the cut's two, the group's one, and the ledger's four warrants in six zeros.
 

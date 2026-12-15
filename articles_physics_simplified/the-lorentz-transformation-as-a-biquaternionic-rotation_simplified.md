@@ -47,11 +47,11 @@ $$
 \tilde U_{\Psi,\mathrm b}=\sqrt{-i\tilde V_\Phi^{\natural}},
 $$
 
-because $\tilde U_{\Psi,\mathrm b}^{2}=\cosh\theta_{\mathrm{rap}}+i\sinh\theta_{\mathrm{rap}}\vec u_{\mathrm b}=\gamma+i\sinh\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}}$, and $-i\tilde V_\Phi^{\natural}=-i\gamma(i e_t-\vec v)=\gamma e_t+i\sinh\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}}$. The square root is multivalued by sign, and the two branches implement the same transformation, since $\tilde U$ and $-\tilde U$ differ by the kernel element $-1$ of the two-to-one map $SL(2,\mathbb{C})\to SO^{+}(1,3)$; a boost by $-\theta_{\mathrm{rap}}$ is a different element, the quaternion conjugate $\tilde U_{\Psi,\mathrm b}^{\natural}$. The conventional branch is selected by requiring the real scalar part positive, $\cosh(\theta_{\mathrm{rap}}/2)>0$.
+because $\tilde U_{\Psi,\mathrm b}^{2}=\cosh\theta_{\mathrm{rap}}+i\sinh\theta_{\mathrm{rap}}\vec u_{\mathrm b}=\gamma+i\sinh\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}}$, and $-i\tilde V_\Phi^{\natural}=-i\gamma(i e_t-\vec v)=\gamma e_t+i\sinh\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}}$. The square root is multivalued by sign, and the two branches implement the same transformation, since $\tilde U$ and $-\tilde U$ differ by the kernel element $-1$ of the two-to-one map $SL(2,\mathbb{C})\to SO_{+}(1,3)$; a boost by $-\theta_{\mathrm{rap}}$ is a different element, the quaternion conjugate $\tilde U_{\Psi,\mathrm b}^{\natural}$. The conventional branch is selected by requiring the real scalar part positive, $\cosh(\theta_{\mathrm{rap}}/2)>0$.
 
 ### 5. The group, and the submanifold that is not a subgroup
 
-The unit-norm biquaternions, $\{\tilde Q:\tilde Q\tilde Q^{\natural}=e_t\}$, form a group isomorphic to $SL(2,\mathbb{C})$, the $2\times2$ complex matrices of determinant $1$, and the map to the proper orthochronous Lorentz group $SO^{+}(1,3)$ is two-to-one, exactly as in the matrix formulation. Pure boosts are the Hermitian elements and do not form a subgroup, because the product of two non-collinear boosts is generally a boost plus a spatial rotation (the Thomas–Wigner rotation), which is not Hermitian — so the pure boosts are a symmetric submanifold and not a group. Pure spatial rotations are the elements with real vector part, lying in the real quaternion subalgebra and forming $SU(2)\subset SL(2,\mathbb{C})$. The general transformation is the product, a general element of $SL(2,\mathbb{C})$.
+The unit-norm biquaternions, $\{\tilde Q:\tilde Q\tilde Q^{\natural}=e_t\}$, form a group isomorphic to $SL(2,\mathbb{C})$, the $2\times2$ complex matrices of determinant $1$, and the map to the proper orthochronous Lorentz group $SO_{+}(1,3)$ is two-to-one, exactly as in the matrix formulation. Pure boosts are the Hermitian elements and do not form a subgroup, because the product of two non-collinear boosts is generally a boost plus a spatial rotation (the Thomas–Wigner rotation), which is not Hermitian — so the pure boosts are a symmetric submanifold and not a group. Pure spatial rotations are the elements with real vector part, lying in the real quaternion subalgebra and forming $SU(2)\subset SL(2,\mathbb{C})$. The general transformation is the product, a general element of $SL(2,\mathbb{C})$.
 
 ### 6. What the algebra does not fix: the angle and the parameterisation
 
@@ -69,7 +69,7 @@ Aberration settles nothing by itself: at $v=9.937\times10^{-5}$ the aberration a
 
 The classical rescue and its price: the FitzGerald–Lorentz contraction by $1/\gamma$, of order $\beta^{2}/2$, which is $5.0\times10^{-9}$ at the orbital speed, hides the ether wind and is a deformation inserted against the kinematics, not derived from anything — which is why it is not the ancestor of the biquaternionic rotor.
 
-What the experiments do and do not decide: they select the group $SO^{+}(1,3)$, and every faithful representation of that group reproduces them, so they can neither confirm nor refute the biquaternionic reformulation; a reformulation must be judged by what it predicts beyond the group.
+What the experiments do and do not decide: they select the group $SO_{+}(1,3)$, and every faithful representation of that group reproduces them, so they can neither confirm nor refute the biquaternionic reformulation; a reformulation must be judged by what it predicts beyond the group.
 
 ## What the Article Does Not Claim
 
@@ -84,12 +84,12 @@ What the experiments do and do not decide: they select the group $SO^{+}(1,3)$, 
 1. The $ir'_t$ convention turns the Minkowski interval into a Euclidean form in complex coordinates, so the Lorentz transformation is a complex rotation.
 2. The boost biquaternion $\cosh(\theta_{\mathrm{rap}}/2)+i\sinh(\theta_{\mathrm{rap}}/2)\vec u_{\mathrm b}$ is Hermitian, unit-norm and a rotor, and its imaginary vector part with $(i\vec u_{\mathrm b})^{2}=+e_t$ is exactly what distinguishes a timelike from a spacelike rotation.
 3. Rotor conjugation preserves the anti-Hermitian subspace, preserves the biquaternion norm — the algebraic statement of interval invariance — and composes as a group action.
-4. The boost is the square root of the conjugate four-velocity up to $-i$, multivalued by a sign that lies in the kernel of the two-to-one map onto $SO^{+}(1,3)$, with boosts a symmetric submanifold rather than a subgroup and rotations the $SU(2)$ subgroup.
+4. The boost is the square root of the conjugate four-velocity up to $-i$, multivalued by a sign that lies in the kernel of the two-to-one map onto $SO_{+}(1,3)$, with boosts a symmetric submanifold rather than a subgroup and rotations the $SU(2)$ subgroup.
 5. The algebra cannot fix the imaginary angle or the rapidity, and the three optical experiments — aberration at first order, Fizeau at first order with $0.435$, Michelson–Morley at second order with $0.37$ fringe expected and zero seen — select the group, not the representation.
 
 ## One-Sentence Version
 
-Once time is written as $ir'_t$ the Lorentz transformation is a rotation generated by a Hermitian unit-norm boost biquaternion whose imaginary vector part encodes the timelike plane, and everything the algebra then fixes is the group $SL(2,\mathbb{C})\to SO^{+}(1,3)$ while the imaginary angle itself is fixed by experiment.
+Once time is written as $ir'_t$ the Lorentz transformation is a rotation generated by a Hermitian unit-norm boost biquaternion whose imaginary vector part encodes the timelike plane, and everything the algebra then fixes is the group $SL(2,\mathbb{C})\to SO_{+}(1,3)$ while the imaginary angle itself is fixed by experiment.
 
 ## What This Simplification Omits
 

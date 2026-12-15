@@ -87,7 +87,7 @@ This is the first of the two that move, and it is the one place where the catego
 of the change wrong.
 
 **The parent's remainder.** At $g_{4}\neq0$ the classical corner's first neglected term carries the gauge piece
-$\alpha_{4}/\pi=1.85\%$ at $M_{X}$, and $0.43\%$ at $M_{P}$. That piece is a remainder on the *connection*.
+$\alpha_{4}/\pi=1.85\%$ at $M_{X}$, and $0.42\%$ at $M_{P}$. That piece is a remainder on the *connection*.
 
 **What the value does to it.** The connection and ghost determinants are field-independent constants at $g_{4}=0$,
 so no gauge loop is ever computed and no gauge counterterm is ever generated. The gauge part of the remainder is

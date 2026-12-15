@@ -5,7 +5,7 @@
 
 We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 
-**Claim.** The Ward identity $k_\mu\Gamma_\mu(p,p-k)=S^{-1}(p)-S^{-1}(p-k)$ is exact at every order and makes the charge universal, forcing $Z_1=Z_2$ and leaving the charge renormalised by $Z_3$ alone; the abelian BRST operator is free and nilpotent, and its cohomology is the physical state space; the anomalies are two, not three — the axial, $\partial_\mu j^{5}_\mu=\frac{\alpha_u}{2}F_{\mu\nu}\tilde F_{\mu\nu}$, one-loop exact and responsible for $\pi^{0}\to\gamma\gamma$, and the trace, $T_{\mu\mu}=\frac{\beta(e)}{2e}F_{\mu\nu}F_{\mu\nu}=\frac{e^{2}}{3}F_{\mu\nu}F_{\mu\nu}$, which is the running read as a quantum trace — and the axioms are Wightman's and Osterwalder–Schrader's, satisfied perturbatively and open beyond.
+**Claim.** The Ward identity $k_\mu\Gamma_\mu(p,p-k)=S^{-1}(p)-S^{-1}(p-k)$ is exact at every order and makes the charge universal, forcing $Z_1=Z_2$ and leaving the charge renormalised by $Z_3$ alone; the abelian BRST operator is free and nilpotent, and its cohomology is the physical state space; the anomalies are two, not three — the axial, $\partial_\mu j^{5}_\mu=\frac{\alpha_u}{2}F_{\mu\nu}\tilde F_{\mu\nu}$, one-loop exact and responsible for $\pi_{0}\to\gamma\gamma$, and the trace, $T_{\mu\mu}=\frac{\beta(e)}{2e}F_{\mu\nu}F_{\mu\nu}=\frac{e^{2}}{3}F_{\mu\nu}F_{\mu\nu}$, which is the running read as a quantum trace — and the axioms are Wightman's and Osterwalder–Schrader's, satisfied perturbatively and open beyond.
 
 ## The Load-Bearing Ideas
 
@@ -37,10 +37,10 @@ $$
 \partial_\mu j^{5}_\mu=\frac{\alpha_u}{2}F_{\mu\nu}\tilde F_{\mu\nu}+2m\bar\psi i\mathsf{V}_{\mathrm{vol}}\psi .
 $$
 
-The divergence is the triangle's, and the triangle is the only contributing diagram; the coefficient is exact at one loop because the anomaly is a topological property of the fermion determinant. It is one number because the AVV amplitude's three longitudinal contractions are not independent — the external momenta sum to zero and the trace is cyclic — so two vector Ward identities can be imposed and the third is fixed: the coefficient is a theorem, not a regulator choice. Higher orders cannot change it: two-loop corrections cancel by $Z_1=Z_2$, and Fujikawa's Jacobian is a one-loop determinant. Hence $\pi^{0}\to\gamma\gamma$, which the classical axial symmetry would forbid, has rate
+The divergence is the triangle's, and the triangle is the only contributing diagram; the coefficient is exact at one loop because the anomaly is a topological property of the fermion determinant. It is one number because the AVV amplitude's three longitudinal contractions are not independent — the external momenta sum to zero and the trace is cyclic — so two vector Ward identities can be imposed and the third is fixed: the coefficient is a theorem, not a regulator choice. Higher orders cannot change it: two-loop corrections cancel by $Z_1=Z_2$, and Fujikawa's Jacobian is a one-loop determinant. Hence $\pi_{0}\to\gamma\gamma$, which the classical axial symmetry would forbid, has rate
 
 $$
-\Gamma(\pi^{0}\to\gamma\gamma)=\frac{(2\pi\alpha_u)^{2}m_{\pi}^{3}}{64\pi^{3}f_{\pi}^{2}}
+\Gamma(\pi_{0}\to\gamma\gamma)=\frac{(2\pi\alpha_u)^{2}m_{\pi}^{3}}{64\pi^{3}f_{\pi}^{2}}
 \bigl[N_{c}(Q_u^{2}-Q_d^{2})\bigr]^{2},
 \qquad
 N_{c}(Q_u^{2}-Q_d^{2})=3\Bigl(\frac49-\frac19\Bigr)=1 ,

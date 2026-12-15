@@ -52,7 +52,7 @@ The Lorentz group acts on the sky by
 $$
 z\longmapsto\frac{az+b}{cz+d},
 \qquad
-\begin{pmatrix}a&b\\c&d\end{pmatrix}\in SL_2(\mathbb{C}),
+\begin{pmatrix}a&b\c&d\end{pmatrix}\in SL_2(\mathbb{C}),
 $$
 
 and this action is the projective version of the defining action on the spinor: the matrix multiplies $\binom{\xi_1}{\xi_2}$ and the ratio transforms by the fractional linear map.

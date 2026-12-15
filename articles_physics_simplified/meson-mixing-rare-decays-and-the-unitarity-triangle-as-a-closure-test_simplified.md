@@ -1,5 +1,6 @@
 # __Meson Mixing, Rare Decays and the Unitarity Triangle as a Closure Test (simplified)__
 
+
 ----> <a href="../articles_physics/meson-mixing-rare-decays-and-the-unitarity-triangle-as-a-closure-test.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
@@ -13,7 +14,7 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 
 ### 1. A neutral meson is a two-level system
 
-A meson that can turn into its antiparticle — $K^0$–$\bar{K}^0$, $B^0$–$\bar{B}^0$, $B_s^0$–$\bar{B}_s^0$, $D^0$–$\bar{D}^0$ — obeys a non-Hermitian effective Hamiltonian with dispersive and absorptive off-diagonals $M_{12}$ and $\Gamma_{12}$, giving $\delta m=m_H-m_L=2|M_{12}|$ and $\delta\Gamma=\Gamma_H-\Gamma_L=2|\Gamma_{12}|\cos\xi_{\mathrm{pot}}$. The quoted dimensionless ratios are $x=\delta m/\Gamma$ and $y=\delta\Gamma/2\Gamma$. The three systems span fourteen orders of magnitude in $\delta m/m$ — $7.0\times10^{-15}$, $6.3\times10^{-14}$, $2.2\times10^{-12}$ — and the third is large enough that the $B_s$ oscillates essentially completely before it decays: $\chi_s=0.4993$ against a ceiling of $0.5$.
+A meson that can turn into its antiparticle — $K_{0}$–$\bar{K}^0$, $B_{0}$–$\bar{B}^0$, $B_{s,0}$–$\bar{B}_s^0$, $D_{0}$–$\bar{D}^0$ — obeys a non-Hermitian effective Hamiltonian with dispersive and absorptive off-diagonals $M_{12}$ and $\Gamma_{12}$, giving $\delta m=m_H-m_L=2|M_{12}|$ and $\delta\Gamma=\Gamma_H-\Gamma_L=2|\Gamma_{12}|\cos\xi_{\mathrm{pot}}$. The quoted dimensionless ratios are $x=\delta m/\Gamma$ and $y=\delta\Gamma/2\Gamma$. The three systems span fourteen orders of magnitude in $\delta m/m$ — $7.0\times10^{-15}$, $6.3\times10^{-14}$, $2.2\times10^{-12}$ — and the third is large enough that the $B_s$ oscillates essentially completely before it decays: $\chi_s=0.4993$ against a ceiling of $0.5$.
 
 ### 2. GIM is unitarity plus non-degeneracy — a statement about the flavour factor
 
@@ -35,11 +36,11 @@ The kaon: $K_S$ and $K_L$ differ in mass by $1.144\times10^{-34}$ and in lifetim
 
 The splittings:
 
-| System | Internal quarks | $f_P^2B^{}_{P}$ | $\delta m$ |
+| System | Internal quarks | $f_P^2B_{P}$ | $\delta m$ |
 |---|---|---|---|
-| $K^0$ | $u,t$ (charm dominates) | $f_K^2B_K$ | $7.16\times10^{-34}$ |
-| $B^0_d$ | $t$ dominates | $f_{B_d}^2B_{B_d}$ | $6.85\times10^{-32}$ |
-| $B^0_s$ | $t$ dominates | $f_{B_s}^2B_{B_s}$ | $2.40\times10^{-30}$ |
+| $K_{0}$ | $u,t$ (charm dominates) | $f_K^2B_K$ | $7.16\times10^{-34}$ |
+| $B_{0,d}$ | $t$ dominates | $f_{B_d}^2B_{B_d}$ | $6.85\times10^{-32}$ |
+| $B_{0,s}$ | $t$ dominates | $f_{B_s}^2B_{B_s}$ | $2.40\times10^{-30}$ |
 
 Read down the table: the kaon's small splitting is charm's, the $B$'s large splittings are the top's, and the ratio between the two $B$ systems is almost purely $SU(3)$ breaking of the decay constant, since both are top-dominated. $\delta m_{B_d}\propto|V_{td}|^2$ is the triangle side $R_t$, which is why the $B_d$ measurement determines a side and the kaon does not; and $\delta\Gamma_s/\Gamma_s\approx0.12$ is the largest width difference of any neutral system.
 

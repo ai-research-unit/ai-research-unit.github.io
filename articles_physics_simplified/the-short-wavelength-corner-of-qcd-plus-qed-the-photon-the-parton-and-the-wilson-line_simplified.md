@@ -18,7 +18,7 @@ There is no $Z$ or $W$ exchange and no neutrino probe: the structure functions a
 ### 2. Partons and photon splitting
 The partons are six quark flavours and the gluon octet; the photon itself has a resolved content
 $$
-\gamma\to q\bar q,\qquad \gamma\to\ell^+\ell^-,
+\gamma\to q\bar q,\qquad \gamma\to\ell_{+}\ell_{-},
 $$
 with splitting functions proportional to $2\pi\alpha_u N_cQ_q^2$. Hard cross-sections factorise:
 $$
@@ -36,8 +36,8 @@ $$
 $$
 The quark PDF is the matrix element of this bilinear with a light-like Wilson line:
 $$
-f_{q/H}(x,\mu)=\int\frac{d\xi^-}{4\pi}e^{-ixP^+\xi^-}
-\langle H(P)|\bar q(\xi^-)\Bigl(i\sum_\mu n_\mu L_{e_\mu}R_{\vec e_{\mathrm{spt}(\mu)}}\Bigr)\mathcal W(\xi^-,0)q(0)|H(P)\rangle.
+f_{q/H}(x,\mu)=\int\frac{d\xi_{-}}{4\pi}e^{-ixP_{+}\xi_{-}}
+\langle H(P)|\bar q(\xi_{-})\Bigl(i\sum_\mu n_\mu L_{e_\mu}R_{\vec e_{\mathrm{spt}(\mu)}}\Bigr)\mathcal W(\xi_{-},0)q(0)|H(P)\rangle.
 $$
 Gluon PDFs use an adjoint Wilson line; the cusp anomalous dimension has colour and electric contributions (the latter suppressed by $2\pi\alpha_u$). For operators of nonzero electric charge the electromagnetic phase is required.
 
@@ -69,7 +69,7 @@ The full article writes the electromagnetic current, derives the need for the Wi
 **Place in the category.** The corner uses What the Coefficient Is For and The Applications of QCD+QED. Its confining counterpart is The Strong-Coupling Corner. The parent limits are obtained by setting the other coupling to zero, and the boundary statements above identify which fields and parameters are deleted.
 
 ## Five-Sentence Summary
-At short wavelengths the photon resolves pointlike quarks and leptons through one-photon exchange only. Asymptotic freedom with $b_0=7$ makes the hard colour subprocess perturbative. The photon has a resolved $q\bar q$ and $\ell^+\ell^-$ content at order $2\pi\alpha_u$. Gauge-invariant parton densities require Wilson lines carrying colour and electromagnetic connections, and their evolution follows DGLAP. There are no $Z$, $W$ or neutrino probes.
+At short wavelengths the photon resolves pointlike quarks and leptons through one-photon exchange only. Asymptotic freedom with $b_0=7$ makes the hard colour subprocess perturbative. The photon has a resolved $q\bar q$ and $\ell_{+}\ell_{-}$ content at order $2\pi\alpha_u$. Gauge-invariant parton densities require Wilson lines carrying colour and electromagnetic connections, and their evolution follows DGLAP. There are no $Z$, $W$ or neutrino probes.
 
 ## The One-Sentence Version
 At $Q\gg\Lambda_{\mathrm{QCD}}$ the theory is asymptotically free partons probed electromagnetically, with photon splitting and Wilson-line-defined gauge-invariant parton distributions.

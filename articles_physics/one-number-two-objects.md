@@ -6,7 +6,7 @@
 ## Introduction
 
 **The question.** The classical corner's one printed number is $\alpha_{4}/\pi=1.85\%$ at $M_{X}$, falling to
-$0.43\%$ at $M_{P}$. What is that number *for* in a category that holds two different kinds of object at once?
+$0.42\%$ at $M_{P}$. What is that number *for* in a category that holds two different kinds of object at once?
 
 **The answer.**
 
@@ -35,7 +35,7 @@ the Phase Cannot Own*.
 
 We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 
-**The value.** The phase quotes $\alpha_{4}/\pi=1.85\%$ at $M_{X}=7.5155\times10^{-15}$ and $0.43\%$ at the
+**The value.** The phase quotes $\alpha_{4}/\pi=1.85\%$ at $M_{X}=7.61\times10^{-15}$ and $0.42\%$ at the
 Planck mass. Both are $\alpha_{4}(\mu)/\pi$ evaluated at the scale named, with $\alpha_{4}$ run on the one-loop
 line $b_{0}=34/3$ from the anchor at $M_{X}$.
 
@@ -50,8 +50,8 @@ category for the number will find only this article's citation of it.
 
 | scale | $1/\alpha_{4}$ | $\alpha_{4}/\pi$ | what the percentage is |
 | --- | --- | --- | --- |
-| $M_{X}=7.5155\times10^{-15}$ | $17.2$ | $1.85\%$ | the remainder at the anchor |
-| $M_{P}=3.9865\times10^{-1}$ | $74.2$ | $0.43\%$ | the same remainder, smaller |
+| $M_{X}=7.61\times10^{-15}$ | $17.2$ | $1.85\%$ | the remainder at the anchor |
+| $M_{P}=1$ | $75.9$ | $0.42\%$ | the same remainder, smaller |
 
 **What the table says.** The number falls with the scale because $\alpha_{4}$ falls. Nothing in this case changes
 that trajectory: the deletion removes a mass coefficient, and a gauge coefficient does not read a mass. So the
@@ -153,8 +153,8 @@ statement about what the number measures, not a new evaluation of it.
 | symbol | meaning |
 | --- | --- |
 | $\alpha_{4}$ | $g_{4}^{2}/4\pi=0.0581$ at $M_{X}$ |
-| $\alpha_{4}/\pi$ | $1.85\%$ at $M_{X}$, $0.43\%$ at $M_{P}$ |
-| $M_{X}$ | $7.5155\times10^{-15}$, the anchor |
+| $\alpha_{4}/\pi$ | $1.85\%$ at $M_{X}$, $0.42\%$ at $M_{P}$ |
+| $M_{X}$ | $7.61\times10^{-15}$, the anchor |
 | $\mu_{\Xi}$ | the surviving scalar mass, the spectrum's classical value |
 | $\mu_{s}$ | the deleted trace mass, zero here |
 | $B_{\lambda}$ | the quartic split, zero at tree |

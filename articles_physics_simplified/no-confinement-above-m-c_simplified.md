@@ -1,5 +1,6 @@
 # __No Confinement Above $M_{\mathrm{VR}}$: Nine E-Folds of Perturbative Coupling (simplified)__
 
+
 ----> <a href="../articles_physics/no-confinement-above-m-c.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 

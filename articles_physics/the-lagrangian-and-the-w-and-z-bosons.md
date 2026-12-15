@@ -1,5 +1,8 @@
 # __The Lagrangian and the W and Z Bosons__
 
+**Coupling convention.** The corpus unrationalized charges satisfy $e^2=\alpha_u$ and $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$. The rationalized amplitude couplings used in the mass, decay, vertex and gauge-self-interaction displays are $\hat e=2\sqrt2\pi e$, $\hat g=2\sqrt2\pi g$, $\hat g_{\mathrm Y}=2\sqrt2\pi g_{\mathrm Y}$, with $\hat e=\hat g\sin\theta_W=\hat g_{\mathrm Y}\cos\theta_W$. At $M_Z$: $e=0.03527$, $g=0.07335$, $g_{\mathrm Y}=0.04022$ and $\hat e=0.31339$, $\hat g=0.65174$, $\hat g_{\mathrm Y}=0.35742$.
+
+
 ----> <a href="../articles_physics_simplified/the-lagrangian-and-the-w-and-z-bosons_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
@@ -99,9 +102,9 @@ $$
 the mass matrix is diagonal in the four fields just defined and
 
 $$
-M_W=\frac{gv}{2},
+M_W=\frac{\hat g\,v}{2},
 \qquad
-M_Z=\frac{\sqrt{g^2+g_{\mathrm Y}^2}\,v}{2}=\frac{M_W}{\cos\theta_W},
+M_Z=\frac{\sqrt{\hat g^2+\hat g_{\mathrm Y}^2}\,v}{2}=\frac{M_W}{\cos\theta_W},
 \qquad
 M_A=0 .
 $$
@@ -148,7 +151,7 @@ the local Klein–Gordon equation with a potential. At the vacuum this equation 
 
 **The self-consistency that the two variations must satisfy.** The current must be conserved, $D_{\imath} j_{a,\imath}=0$, or the equation for $W_{a,\imath}$ is inconsistent because the left side is divergenceless by the Bianchi identity. The conservation is not assumed: it follows from the scalar's equation combined with the antisymmetry of $W_{a,\imath\jmath}$, and it holds because the scalar's covariant derivative is the same object in both equations. A mass term written by hand would break this, which is the technical reason the masses must come from the scalar.
 
-The check that would catch a factor. At the vacuum, $j_{a,\imath}=0$ for the unbroken directions and nonzero for the broken ones; the equation then reduces to $D_{\jmath} W_{a,\imath\jmath}=0$ with $W_{a,\imath}$ satisfying a Proca equation. The coefficient of the mass must be $\frac{g^2v^2}{4}$ and not $\frac{g^2v^2}{8}$, because the $\overleftrightarrow{D}$ convention carries a factor two; the boxed masses above are the check.
+The check that would catch a factor. At the vacuum, $j_{a,\imath}=0$ for the unbroken directions and nonzero for the broken ones; the equation then reduces to $D_{\jmath} W_{a,\imath\jmath}=0$ with $W_{a,\imath}$ satisfying a Proca equation. The coefficient of the mass must be $\frac{\hat g^2v^2}{4}$ and not $\frac{\hat g^2v^2}{8}$, because the $\overleftrightarrow{D}$ convention carries a factor two; the boxed masses above are the check.
 
 ## The Constraints the Action Imposes: Four Gauss Laws and One Massless Mode
 
@@ -168,11 +171,11 @@ The check that the count is independent of the representative. In the $R_\xi$ re
 
 ## The Structural Consequence: Masses Are Couplings Times a Vacuum Value
 
-The relation, and why it is structural. Both masses are the same vacuum value times a coupling, and the coupling is the one that already appears in the covariant derivative. Nothing new is introduced: $M_W=gv/2$ uses $g$ from $D_{\imath}$ and $v$ from the potential, and $M_Z$ uses the orthogonal combination. The statement "the mass is not a parameter of the theory" is the statement that the action has no mass term and that the masses are computable from the terms it does have.
+The relation, and why it is structural. Both masses are the same vacuum value times a coupling, and the coupling is the one that already appears in the covariant derivative. Nothing new is introduced: $M_W=\hat g\,v/2$ uses $g$ from $D_{\imath}$ and $v$ from the potential, and $M_Z$ uses the orthogonal combination. The statement "the mass is not a parameter of the theory" is the statement that the action has no mass term and that the masses are computable from the terms it does have.
 
 The ratio, and the isospin that fixes it. The two masses differ because the doublet's generators differ: $T_3=\pm\tfrac12$ gives the $W$ its $g/2$, and the neutral combination gives $\sqrt{g^2+g_{\mathrm Y}^2}$ with a factor $\tfrac12$ from the same normalization. The factor $\tfrac12$ is the isospin of the scalar, not a property of the vector, and that is the point the parent's mass-formula discussion makes.
 
-The abelian formula is the same formula. The corpus's charged-scalar formula $M_A=\kappa v$ for a $\mathrm{U}(1)$ charge $\kappa$ reproduces $M_W=gv/2$ with $\kappa=g/2$, which is the effective charge of the doublet's component. The two derivations agree, and the agreement is the check that the mass mechanism is one mechanism and not two.
+The abelian formula is the same formula. The corpus's charged-scalar formula $M_A=\kappa v$ for a $\mathrm{U}(1)$ charge $\kappa$ reproduces $M_W=\hat g\,v/2$ with $\kappa=g/2$, which is the effective charge of the doublet's component. The two derivations agree, and the agreement is the check that the mass mechanism is one mechanism and not two.
 
 **What the structure predicts and what it does not.** It predicts the ratio $\rho=1$ and the relation $e=g\sin\theta_W$; it does not predict $v$, $g$ or $g_{\mathrm Y}$, which are three measurements written as two couplings and one scale. The count of the sector's parameters is the Yukawa article's, and this article's contribution to it is that the connection masses add none.
 
@@ -224,7 +227,7 @@ The distinction that matters. The action is symmetric and the vacuum is not. Eve
 
 ## Summary
 
-The action. Connection kinetic terms plus one scalar's covariant kinetic term and potential. Varying the connections gives the Yang–Mills equations with the scalar current as source; evaluating the scalar at its minimum turns the kinetic term into masses $M_W=gv/2$ and $M_Z=M_W/\cos\theta_W$.
+The action. Connection kinetic terms plus one scalar's covariant kinetic term and potential. Varying the connections gives the Yang–Mills equations with the scalar current as source; evaluating the scalar at its minimum turns the kinetic term into masses $M_W=\hat g\,v/2$ and $M_Z=M_W/\cos\theta_W$.
 
 The three findings. The masses are not parameters but products of a coupling and the vacuum value, so the action needs no mass term and forbids one. The ratio $\rho=1$ is a consequence of the single doublet. The photon's masslessness is the zero eigenvalue of a rank-three mass matrix.
 

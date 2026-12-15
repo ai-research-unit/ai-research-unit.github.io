@@ -86,7 +86,7 @@ $$
 \Box_\Phi\rho+\rho\,\mathcal{A}^{2}+\frac{\partial V}{\partial\rho}=0,
 $$
 
-with $\mathcal{A}^{2}=\frac{g^{2}}{4}A_{a,\imath}A_{a,\imath}+\frac{g_{Y}^{2}}{4}B_{\imath}B_{\imath}$ the gauge fields' quadratic form; it is the Higgs equation with the gauge fields' contribution. The three orthogonal equations are the Goldstone equations; in unitary gauge they are the longitudinal components of $W^{\pm}$ and $Z$, not independent scalars.
+with $\mathcal{A}^{2}=\frac{g^{2}}{4}A_{a,\imath}A_{a,\imath}+\frac{g_{Y}^{2}}{4}B_{\imath}B_{\imath}$ the gauge fields' quadratic form; it is the Higgs equation with the gauge fields' contribution. The three orthogonal equations are the Goldstone equations; in unitary gauge they are the longitudinal components of $W_{\pm}$ and $Z$, not independent scalars.
 
 The four Yang–Mills equations are the vorticity's.
 

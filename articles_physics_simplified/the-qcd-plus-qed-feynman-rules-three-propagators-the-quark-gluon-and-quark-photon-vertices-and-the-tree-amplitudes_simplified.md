@@ -42,7 +42,7 @@ Every amplitude splits into a colour factor from $T_{a}$ and $f_{abc}$ times a c
 - $q\bar q\to g$: $\mathcal M=-ig_sT_{a,ij}\sum_\mu\varepsilon_\mu\bar v\mathbf{g}_\mu u\,\epsilon_{a,\mu}^{*}$.
 - $q\bar q\to g\gamma$: two quark-exchange diagrams in $t,u$ channels, amplitude $\propto g_s eQ_fT_{a,ij}$, colour-summed squared coefficient $\mathrm{Tr}(T_{a}T_{a})/N_c=C_F=\tfrac43$.
 - $q_fq_{f'}\to q_fq_{f'}$: $t$-channel gluon and photon exchanges add coherently; gluon term has $T_{a,i'i}T_{a,j'j}$, photon term has $\delta_{i'i}\delta_{j'j}Q_fQ_{f'}$.
-- $e^-\mu^-\to e^-\mu^-$: photon exchange only, since leptons are colour singlets.
+- $e_{-}\mu_{-}\to e_{-}\mu_{-}$: photon exchange only, since leptons are colour singlets.
 - $qg\to qg$ and $q\gamma\to q\gamma$: $s$ and $u$ quark-exchange diagrams, with colour factors $(T_{a}T_{b})_{ij}$ and $(T_{b}T_{a})_{ij}$ in the QCD case.
 
 No tree amplitude contains weak, scalar, neutrino or CKM content.

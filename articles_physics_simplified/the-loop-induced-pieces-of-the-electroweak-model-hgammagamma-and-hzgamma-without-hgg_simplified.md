@@ -3,12 +3,12 @@
 ----> <a href="../articles_physics/the-loop-induced-pieces-of-the-electroweak-model-hgammagamma-and-hzgamma-without-hgg.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** The vertices $h\gamma\gamma$ and $hZ\gamma$ are loop-induced from $W^\pm$ and charged fermion loops (top with colour multiplicity three), while there is no $hgg$ vertex or gluon loop because the model has no colour gauge boson.
+**Claim.** The vertices $h\gamma\gamma$ and $hZ\gamma$ are loop-induced from $W_{\pm}$ and charged fermion loops (top with colour multiplicity three), while there is no $hgg$ vertex or gluon loop because the model has no colour gauge boson.
 
 ## The Load-Bearing Ideas
 
 1. **No tree-level hVV:** $h\gamma\gamma$ and $hZ\gamma$ arise at one loop with coefficients $2\pi\alpha_u c_\gamma/(8\pi v)$ and $2\pi\alpha_u c_{Z\gamma}/(4\pi v)$.
-2. **Contributing loops:** the $W^\pm$ loop dominates $h\gamma\gamma$; charged fermion loops (top, bottom, charm, tau) contribute with electric charge factors and $N_c=3$ for quarks.
+2. **Contributing loops:** the $W_{\pm}$ loop dominates $h\gamma\gamma$; charged fermion loops (top, bottom, charm, tau) contribute with electric charge factors and $N_c=3$ for quarks.
 3. **hZγ:** same structure with one photon replaced by a $Z$; $W$ loop plus fermion loops with $Z$ vector/axial couplings.
 4. **No hgg:** no gluon field, no strong coupling, no $hG_{a}G_{a}$ operator, and no gluon loop; the top still contributes to $h\gamma\gamma$ via its electric charge and colour multiplicity three.
 5. **Observables:** $h\to\gamma\gamma$ and $h\to Z\gamma$ present; $h\to gg$ and gluon-fusion Higgs production absent in this category; the Standard Model retains them.
@@ -26,7 +26,7 @@ The following relations are the exact ones preserved from the full article; they
 | colour | multiplicity $3$ on quark sums only; no colour connection |
 | parameter count | $17=4+9+4$ in the broken basis |
 | $c_\gamma$ gets the $W$ loop (dominant) plus charged fermion loops (top with colour factor three); $c_{Z\gamma}$ similarly gets $W$ and fermion loops. There is no $hgg$ coefficient because there is no gluon field. | preserved relation |
-| 1. the $W^\pm$ loop with the $hW^+W^-$ triple vertex and the $WW\gamma$ quartic/triple couplings (the dominant contribution in the Standard Model, $c_\gamma^W\sim -8.3$ in the standard normalization); 2. | preserved relation |
+| 1. the $W_{\pm}$ loop with the $hW_{+}W_{-}$ triple vertex and the $WW\gamma$ quartic/triple couplings (the dominant contribution in the Standard Model, $c_{W,\gamma}\sim -8.3$ in the standard normalization); 2. | preserved relation |
 | The $hZ\gamma$ loop has the same structure with one photon replaced by a $Z$: $W$ loop plus fermion loops, with the $Z$ vector/axial couplings. Both vertices are finite and gauge-invariant when all contributing diagrams are summed; they are suppressed by $2\pi\alpha_u/(\pi v)$ relative to the tree-level $hWW$ coupling. | preserved relation |
 
 The qualifications are the same as in the full article: colour is not gauged, the dimension-four cut excludes higher-dimensional operators, the Standard Model parent is not edited, and the numerical values of the parameters are inputs rather than predictions.
@@ -38,7 +38,7 @@ For a check of the direction of the statements, read the full article's Calculat
 
 ## Five-Sentence Summary
 
-The $h\gamma\gamma$ and $hZ\gamma$ couplings are generated only at one loop. A $W^\pm$ loop dominates the $h\gamma\gamma$ amplitude, with charged fermion loops adding with electric charges. The top loop carries colour multiplicity three as a factor. There is no $hgg$ vertex because the model has no gluon field. Hence Higgs decays to two photons and $Z\gamma$ exist, while gluon-fusion production and $h\to gg$ do not.
+The $h\gamma\gamma$ and $hZ\gamma$ couplings are generated only at one loop. A $W_{\pm}$ loop dominates the $h\gamma\gamma$ amplitude, with charged fermion loops adding with electric charges. The top loop carries colour multiplicity three as a factor. There is no $hgg$ vertex because the model has no gluon field. Hence Higgs decays to two photons and $Z\gamma$ exist, while gluon-fusion production and $h\to gg$ do not.
 
 ## One-Sentence Version
 

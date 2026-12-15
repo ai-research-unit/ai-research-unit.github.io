@@ -38,7 +38,7 @@ regulated, what is dropped, and why; it does not compute the potential, which th
 
 **The scheme.** Dimensional regularisation in $d=4-2\varepsilon$, with the quartics, $g_{4}$ and the Yukawa
 couplings dimensionless in four dimensions and the couplings' dimensions restored by $\mu^{\varepsilon}$. The
-measure of every loop is $\mu^{2\varepsilon}\int d^{d}k/(2\pi)^{d}$.
+measure of every loop is $\mu^{2\varepsilon}\int d^{d}k$.
 
 **What is regulated.**
 
@@ -55,7 +55,7 @@ them every diagram that needed a scalar mass insertion.
 **The quadratic divergence.** For a constant background the one-loop potential's divergent part is
 
 $$
-V_{1}^{\mathrm{div}}=-\frac{\Gamma(1-d/2)}{(4\pi)^{d/2}}\operatorname{STr}M^{2}
+V_{\mathrm{div},1}=-\frac{\Gamma(1-d/2)}{(4\pi)^{d/2}}\operatorname{STr}M^{2}
 =-\frac{1}{32\pi^{2}\varepsilon}\operatorname{STr}M^{2}+\text{finite},
 $$
 

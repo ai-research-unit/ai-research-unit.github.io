@@ -1,5 +1,6 @@
 # __The Free Components: Maxwell, Proca, Dirac and Klein–Gordon__
 
+
 ----> <a href="../articles_physics_simplified/the-free-components-maxwell-proca-dirac-and-klein-gordon_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
@@ -52,7 +53,7 @@ Proca is the massive vector leaf. Its density is
 
 $$
 \mathcal L_{\mathrm{Proca}}
-=-\tfrac12W^+_{\mu\nu}W^-_{\mu\nu}+M_W^2W^+_\mu W^-_\mu .
+=-\tfrac12W_{+,\mu\nu}W_{-,\mu\nu}+M_W^2W_{+,\mu} W_{-,\mu} .
 $$
 
 Its equation is
@@ -91,7 +92,7 @@ leaves' matter, and the free layer keeps them all.
 
 ## Four Readings of One Equation, and Why a List of Components Mixes Them
 
-**Daviau's choice of which coefficient is scalar can be made four ways, and the four readings so obtained are a single orbit of a group of order four.** The group is the quotient of the invertibles by their identity component, $D=\Gamma_{1,3}/\Gamma^{0}_{1,3}$: an invertible element either keeps or reverses the sense of time and either keeps or reverses the sense of space, the two signs are independent, and the action on the four readings is free and transitive. **The same group sits inside the algebra as the Klein four $\{1,\bar{\cdot},{}^{\natural},{}^{*}\}$, and the four blocks of the eight coordinates are its characters** — which is why the block decomposition is canonical.
+**Daviau's choice of which coefficient is scalar can be made four ways, and the four readings so obtained are a single orbit of a group of order four.** The group is the quotient of the invertibles by their identity component, $D=\Gamma_{1,3}/\Gamma_{0,1,3}$: an invertible element either keeps or reverses the sense of time and either keeps or reverses the sense of space, the two signs are independent, and the action on the four readings is free and transitive. **The same group sits inside the algebra as the Klein four $\{1,\bar{\cdot},{}^{\natural},{}^{*}\}$, and the four blocks of the eight coordinates are its characters** — which is why the block decomposition is canonical.
 
 **The consequence for the component list is structural, not stylistic.** Of the three maps that carry one reading to another, one is real-linear in the coefficients and two are the coefficient conjugation. A map preserving the complex structure is complex-linear, and a complex-linear combination — a rotation of the field, a change of basis, a plane wave — therefore **cannot** carry one reading into another. **A formalism whose field is a column of complex numbers performs exactly those operations as its ordinary ones, so it must mix readings that the algebra keeps apart.** The four separate creation and annihilation pairs of quantum electrodynamics are the physical face of this: the discreteness of the four types is already a discreteness of the algebra's conjugation group, visible before any field operator is written.
 

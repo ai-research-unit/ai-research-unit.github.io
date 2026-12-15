@@ -3,13 +3,13 @@
 ----> <a href="../articles_physics/two-obstructions-the-spin-structure-and-the-idempotent.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** The algebra bundle needs no spin structure, but the corpus's two sentences about $w_{2}$ are right: the Dirac field transforms by left multiplication, that action does not descend to $\mathrm{SO}^{+}(1,3)$, and its bundle exists exactly when $w_{2}(TM)=0$. A chiral field needs one more thing — a chiral axis at each point, equivalently a field of idempotents — obstructed by the Euler class of the spacelike three-plane bundle in $H^{3}$, which vanishes on $\mathbb{R}\times\Sigma$.
+**Claim.** The algebra bundle needs no spin structure, but the corpus's two sentences about $w_{2}$ are right: the Dirac field transforms by left multiplication, that action does not descend to $\mathrm{SO}_{+}(1,3)$, and its bundle exists exactly when $w_{2}(TM)=0$. A chiral field needs one more thing — a chiral axis at each point, equivalently a field of idempotents — obstructed by the Euler class of the spacelike three-plane bundle in $H^{3}$, which vanishes on $\mathbb{R}\times\Sigma$.
 
-**Symbols:** $\mathcal{B}=P\times_{\mathrm{SO}^{+}(1,3)}\mathbb{B}$ the algebra bundle; $\tilde P$ a lift of $P$ to $\mathrm{SL}(2,\mathbb{C})$; $w_{2}\in H^{2}(M;\mathbb{Z}/2)$; $\tilde\Pi=\tfrac12(e_t+i\vec u)$ the idempotent that cuts out a chiral value, a point of $S^{2}$; $E\subset TM$ the spacelike three-plane bundle; $e(E)\in H^{3}(M;\mathbb{Z})$ its Euler class.
+**Symbols:** $\mathcal{B}=P\times_{\mathrm{SO}_{+}(1,3)}\mathbb{B}$ the algebra bundle; $\tilde P$ a lift of $P$ to $\mathrm{SL}(2,\mathbb{C})$; $w_{2}\in H^{2}(M;\mathbb{Z}/2)$; $\tilde\Pi=\tfrac12(e_t+i\vec u)$ the idempotent that cuts out a chiral value, a point of $S^{2}$; $E\subset TM$ the spacelike three-plane bundle; $e(E)\in H^{3}(M;\mathbb{Z})$ its Euler class.
 
 ## The Load-Bearing Ideas
 
-1. The sign argument covers the automorphism action only. $(-\Lambda)Q(-\Lambda)^{-1}=\Lambda Q\Lambda^{-1}$, so the algebra bundle descends to $\mathrm{SO}^{+}(1,3)$ and needs no lift. It says nothing about any field whose gluing is different.
+1. The sign argument covers the automorphism action only. $(-\Lambda)Q(-\Lambda)^{-1}=\Lambda Q\Lambda^{-1}$, so the algebra bundle descends to $\mathrm{SO}_{+}(1,3)$ and needs no lift. It says nothing about any field whose gluing is different.
 
 2. The Dirac field is such a field. Its equation is a left multiplication, so its gluing is $\tilde\Xi\mapsto\Lambda\tilde\Xi$; on $\mathsf{M}_{2}(\mathbb{C})$ that acts on the row index and leaves the column index inert, so it is two copies of the defining representation of $\mathrm{SL}(2,\mathbb{C})$, and $-\mathbb{1}$ acts as $-\mathbb{1}$.
 
@@ -33,6 +33,6 @@ The algebra bundle is unobstructed, the Dirac field is obstructed by $w_{2}$ bec
 
 ## What This Simplification Omits
 
-- The sketch of the lifting obstruction through the connecting map of $1\to\mathbb{Z}/2\to\mathrm{Spin}(1,3)\to\mathrm{SO}^{+}(1,3)\to1$; the remark on the mass term not changing the gluing; the Poincaré–Hopf remark on closed bases; the notation table and further reading.
+- The sketch of the lifting obstruction through the connecting map of $1\to\mathbb{Z}/2\to\mathrm{Spin}(1,3)\to\mathrm{SO}_{+}(1,3)\to1$; the remark on the mass term not changing the gluing; the Poincaré–Hopf remark on closed bases; the notation table and further reading.
 
 Kept: the claim; the symbol list; the sign argument and its scope; the left-regular representation and the visible sign; the $w_{2}$ theorem; the chiral value as a unit vector field, the degree of its class, and the fact that an axis is not a frame; the $\chi(\Sigma)=0$ vanishing; the two theorems that every base the series names is spin, with the table; the independence of the two classes; the $\mathbb{C}P^{2}$ example; the open questions, with the base question marked answered.

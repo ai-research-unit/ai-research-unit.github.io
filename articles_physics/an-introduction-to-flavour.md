@@ -1,5 +1,6 @@
 # __An Introduction to Flavour: Mass, Lifetime, Decay Pattern, the Three Handles__
 
+
 ----> <a href="../articles_physics_simplified/an-introduction-to-flavour_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
@@ -202,7 +203,7 @@ The branching ratios are the fingerprint, and they are what a detector measures.
 
 The muon's single channel is why it is the cleanest laboratory in the model. One final state means one width, one lifetime, and no channel-dependent correction. Every precision statement about lepton universality is a statement about that single channel.
 
-Production is the other half of the pattern. Strong and electromagnetic production conserve the label, so a flavour is made in pairs: $e^+e^-\to\mu^+\mu_{-}$, $\to c\bar c$, $\to b\bar b$. A single muon cannot be produced without a $\mu_{+}$, which is why the thresholds that reveal a new flavour are pair thresholds.
+Production is the other half of the pattern. Strong and electromagnetic production conserve the label, so a flavour is made in pairs: $e_{+}e_{-}\to\mu_{+}\mu_{-}$, $\to c\bar c$, $\to b\bar b$. A single muon cannot be produced without a $\mu_{+}$, which is why the thresholds that reveal a new flavour are pair thresholds.
 
 ## How Each Handle Is Seen
 
@@ -211,7 +212,7 @@ Each handle has its own experimental signature, and the list is the operational 
 | handle | signature | classic case |
 |---|---|---|
 | mass | a peak in the invariant-mass distribution | $J/Ξ_{\mathrm{wfn}}$ at $1.012\times10^{-19}$, a narrow spike over a falling background |
-| mass, as a threshold | a step in a cross-section | $e^+e^-$ into hadrons rising at the charm and beauty pair thresholds |
+| mass, as a threshold | a step in a cross-section | $e_{+}e_{-}$ into hadrons rising at the charm and beauty pair thresholds |
 | lifetime, long | a track that stops | a muon coming to rest after a distance of order $2.5\times10^{32}$ |
 | lifetime, short | a displaced vertex | a $b$ hadron flying a distance of order $7\times10^{30}$ before decaying |
 | lifetime, very short | a kink, or no track at all | a tau kink; a top that leaves no track of its own |
@@ -223,13 +224,13 @@ That is the empirical shape of the tripling, and it matches *Why the Index Is In
 
 ## The One Sharp Prediction: Sameness
 
-Because the three columns couple identically, the $Z$ must decay into $e^+e^-$, $\mu_{+}\mu_{-}$ and $\tau_{+}\tau_{-}$ at the same rate. Measured at LEP:
+Because the three columns couple identically, the $Z$ must decay into $e_{+}e_{-}$, $\mu_{+}\mu_{-}$ and $\tau_{+}\tau_{-}$ at the same rate. Measured at LEP:
 
 | channel | width | ratio to the electron channel |
 |---|---|---|
-| $Z\to e^+e^-$ | $2.7444\times10^{-21}$ | $1$ |
-| $Z\to\mu^+\mu_{-}$ | $2.7446\times10^{-21}$ | $1.00007$ |
-| $Z\to\tau^+\tau_{-}$ | $2.7476\times10^{-21}$ | $1.00117$ |
+| $Z\to e_{+}e_{-}$ | $2.7444\times10^{-21}$ | $1$ |
+| $Z\to\mu_{+}\mu_{-}$ | $2.7446\times10^{-21}$ | $1.00007$ |
+| $Z\to\tau_{+}\tau_{-}$ | $2.7476\times10^{-21}$ | $1.00117$ |
 
 Just over one part in a thousand, on a quantity the model says is exactly equal. The residual is understood as mass-dependent radiation, so the agreement is complete.
 

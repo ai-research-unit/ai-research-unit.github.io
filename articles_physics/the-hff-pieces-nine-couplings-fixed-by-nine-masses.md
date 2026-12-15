@@ -58,7 +58,7 @@ What a deviation would mean. A coupling that differed from $m_f/v$ by a factor $
 
 What a neutrino Yukawa would require. A right-handed neutrino and a Yukawa matrix for it: three more pieces of this kind, three more mass pieces and three more kinetic pieces. The count would rise by nine, and the parameter count by the entries of the new matrix.
 
-The Majorana alternative has no Higgs coupling at all. A term $\frac12m_\nu\bar\nu^c_L\nu_L$ contains no scalar, so even if it were admitted it would add no $h\nu\nu$ piece. The two absences are linked: the minimal content has neither a neutrino mass nor a neutrino–Higgs coupling.
+The Majorana alternative has no Higgs coupling at all. A term $\frac12m_\nu\bar\nu_{L,c}\nu_L$ contains no scalar, so even if it were admitted it would add no $h\nu\nu$ piece. The two absences are linked: the minimal content has neither a neutrino mass nor a neutrino–Higgs coupling.
 
 ## What the Nine Cost
 

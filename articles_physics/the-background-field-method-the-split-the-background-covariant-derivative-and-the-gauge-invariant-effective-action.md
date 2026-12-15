@@ -46,7 +46,7 @@ $$
 
 where $\mathrm{ad}$ is the inner derivation of [A Matrix-Valued Charge Cannot Be Contracted](a-matrix-valued-charge-cannot-be-contracted-three-couplings-and-the-operation-the-matrix-rung-uses-instead.html), and the third relation is exact because $\mathrm{ad}$ is linear. The **background covariant derivative** is $\tilde D(\tilde B)$: covariant with respect to the background alone, and it treats the fluctuation as a matter field in the background's representation.
 
-**Why the distinction is forced.** The gauge-fixing term must be a function of $\tilde a$ alone, or it would fix the background's gauge as well and destroy the invariance the method exists to preserve. But a term built from $\partial\tilde a$ alone is not background-covariant: under $\tilde B\to\tilde B^{\tilde U}$ it transforms inhomogeneously. The only combination that is a function of $\tilde a$ alone and transforms homogeneously is $\tilde D(\tilde B)\tilde a$, and the gauge-fixing term is therefore
+**Why the distinction is forced.** The gauge-fixing term must be a function of $\tilde a$ alone, or it would fix the background's gauge as well and destroy the invariance the method exists to preserve. But a term built from $\partial\tilde a$ alone is not background-covariant: under $\tilde B\to\tilde B_{\tilde U}$ it transforms inhomogeneously. The only combination that is a function of $\tilde a$ alone and transforms homogeneously is $\tilde D(\tilde B)\tilde a$, and the gauge-fixing term is therefore
 $$
 \mathcal L_{\mathrm{gf}}=\frac{1}{2\xi}\Big\langle\tilde D(\tilde B)\tilde a,\ \tilde D(\tilde B)\tilde a\Big\rangle ,
 $$
@@ -60,7 +60,7 @@ with the pairing the rung's. **The term's form is forced by two requirements tha
 
 **The background transformation.** Under a gauge transformation with parameter $\tilde\theta$, the background and the fluctuation transform as
 $$
-\tilde B\ \longmapsto\ \tilde B^{\tilde U}=\tilde U\tilde B\tilde U^{-1}+\tilde U\partial\tilde U^{-1},
+\tilde B\ \longmapsto\ \tilde B_{\tilde U}=\tilde U\tilde B\tilde U^{-1}+\tilde U\partial\tilde U^{-1},
 \qquad
 \tilde a\ \longmapsto\ \tilde U\tilde a\tilde U^{-1},
 $$
@@ -74,7 +74,7 @@ and because the measure, the action, the gauge fixing and the ghost term are all
 $$
 \Gamma[\tilde B]=-i\frac{1}{2\pi}\log Z[\tilde B]
 \qquad\text{is invariant under}\qquad
-\tilde B\longmapsto\tilde B^{\tilde U}.
+\tilde B\longmapsto\tilde B_{\tilde U}.
 $$
 This is the method's claim, and its scope has to be stated with the same care as the claim: $\Gamma[\tilde B]$ is invariant under **background gauge transformations**, which act on $\tilde B$ and on $\tilde a$ together, and not under transformations of $\tilde B$ alone. The distinction is not pedantic — a transformation of $\tilde B$ alone is not a symmetry of the integrand, since the gauge fixing depends on $\tilde B$ — and it is the difference between the method's statement and a false one.
 
@@ -104,7 +104,7 @@ The relation is the statement that a single constant normalises the $F^{2}$ term
 
 **What the instance contains.** [The Background-Field Gauge](the-background-field-gauge-eleven-thirds-of-c-a-in-one-self-energy.html) states the identity, computes the one-loop $BB$ two-point function, obtains
 $$
-\Pi^{BB}\Big|_{\mathrm{pole}}=\frac{11}{3}C_A\frac{g^{2}}{16\pi^{2}}\frac{1}{\bar\epsilon},
+\Pi_{BB}\Big|_{\mathrm{pole}}=\frac{11}{3}C_A\frac{g^{2}}{16\pi^{2}}\frac{1}{\bar\epsilon},
 \qquad
 Z_{B}=1-\frac{11}{3}C_A\frac{g^{2}}{16\pi^{2}}\frac{1}{\bar\epsilon},
 \qquad
@@ -148,7 +148,7 @@ The background-field method splits the connection into a fixed background and a 
 | $\xi$ | the gauge parameter of the fluctuation's fixing |
 | $\Gamma[\tilde B]$ | the background-field effective action, invariant under background transformations |
 | $Z_{B}$, $Z_{g}$ | the background field's and the coupling's constants, with $Z_{g}=Z_{B}^{-1/2}$ |
-| $\Pi^{BB}$ | the background two-point function |
+| $\Pi_{BB}$ | the background two-point function |
 
 ## Further Reading
 

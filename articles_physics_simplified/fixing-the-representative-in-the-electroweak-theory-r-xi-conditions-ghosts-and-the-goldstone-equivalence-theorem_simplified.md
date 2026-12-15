@@ -1,5 +1,8 @@
 # __Fixing the Representative in the Electroweak Theory: $R_\xi$ Conditions, Ghosts and the Goldstone Equivalence Theorem (simplified)__
 
+**Coupling convention.** The corpus unrationalized charges satisfy $e^2=\alpha_u$ and $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$; the rationalized amplitude couplings used in the mass, decay, vertex and gauge-self-interaction displays are $\hat e=2\sqrt2\pi e$, $\hat g=2\sqrt2\pi g$, $\hat g_{\mathrm Y}=2\sqrt2\pi g_{\mathrm Y}$, so $\hat e=\hat g\sin\theta_W=\hat g_{\mathrm Y}\cos\theta_W$.
+
+
 ----> <a href="../articles_physics/fixing-the-representative-in-the-electroweak-theory-r-xi-conditions-ghosts-and-the-goldstone-equivalence-theorem.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
@@ -39,10 +42,10 @@ up to the phase convention on $\xi$, which the mixing term's sign fixes and noth
 One scalar function per generator is set to zero,
 
 $$
-G_a=\sum_{\imath}\frac{\partial W_{a,\imath}}{\partial R_{\imath}}-\zeta M_W\xi_a,\qquad G^Z=\sum_{\imath}\frac{\partial Z_{\imath}}{\partial R_{\imath}}-\zeta M_Z\xi_0,\qquad G_A=\sum_{\imath}\frac{\partial A_{\imath}}{\partial R_{\imath}},
+G_a=\sum_{\imath}\frac{\partial W_{a,\imath}}{\partial R_{\imath}}-\zeta M_W\xi_a,\qquad G_{Z}=\sum_{\imath}\frac{\partial Z_{\imath}}{\partial R_{\imath}}-\zeta M_Z\xi_0,\qquad G_A=\sum_{\imath}\frac{\partial A_{\imath}}{\partial R_{\imath}},
 $$
 
-the Faddeev–Popov identity inserting unity as $1=\mathcal{J}_{\mathrm{FP}}[A]\int\mathcal{D}U\,\delta(G[A^U])$, the $\delta$-functional traded for the Gaussian weight $-\frac{1}{2\zeta}\sum_a(G_a)^2$ displayed above, and the determinant becoming the ghost sector. The first two entries are chosen and the third is the ordinary Lorenz condition; the $-\zeta M_W\xi_a$ insertion is the one addition the electroweak theory makes to the Yang–Mills functional, which in a pure-connection theory is $\partial\cdot A$ alone. Four functionals, four parameters if weighted independently, one if a common $\zeta$ is used.
+the Faddeev–Popov identity inserting unity as $1=\mathcal{J}_{\mathrm{FP}}[A]\int\mathcal{D}U\,\delta(G[A_{U}])$, the $\delta$-functional traded for the Gaussian weight $-\frac{1}{2\zeta}\sum_a(G_a)^2$ displayed above, and the determinant becoming the ghost sector. The first two entries are chosen and the third is the ordinary Lorenz condition; the $-\zeta M_W\xi_a$ insertion is the one addition the electroweak theory makes to the Yang–Mills functional, which in a pure-connection theory is $\partial\cdot A$ alone. Four functionals, four parameters if weighted independently, one if a common $\zeta$ is used.
 
 Expanding $|D_{\imath}\omicron_{\mathrm{pot}}|^2$ about the vacuum gives a mass term $\frac{M^2}{2}A_{\imath}A_{\imath}$, a derivative mixing $-M\xi\sum_{\imath}\varepsilon_{\imath}\partial_{\imath}A_{\imath}$ and the Goldstone's kinetic term $-\frac12(\partial\xi)^2$, with no $\xi^2$ term because the potential's curvature along the Goldstone direction vanishes. Squaring $G$ gives pieces of the same shapes,
 
@@ -118,7 +121,7 @@ with $\sqrt{16\pi}\,v=5.72\times10^{-17}$ for the bound $|a_0|\le1$ — the two 
 
 ### 7. The numbers and the framework's share
 
-$M_W=2.626\times10^{-18}$ and $M_Z=2.980\times10^{-18}$; the tree-level values from $g=0.65174$, $g_{\mathrm{Y}}=0.3574$ and $v=8.046\times10^{-18}$ are $2.622\times10^{-18}$ and $2.990\times10^{-18}$, the difference being the radiative correction and not an artefact of the representative. At $\zeta=2$ the $\zeta$-pole of the $W$ sector sits at $\Pi=2M_W^2$, that is at $\sqrt2\,M_W=3.714\times10^{-18}$, above the physical pole by $\sqrt2$ in mass. One number is zero and must be: the determinant of the neutral ghost mass matrix vanishes for every $\zeta$, because the photon is massless — a non-zero determinant would mean $\mathrm{U}(1)_{\mathrm{em}}$ was broken by the fixing condition, which cannot happen, since a condition cannot break a symmetry it respects.
+$M_W=2.626\times10^{-18}$ and $M_Z=2.980\times10^{-18}$; the tree-level values from $\hat g=2\sqrt2\pi g=0.65174$, $\hat g_{\mathrm Y}=2\sqrt2\pi g_{\mathrm Y}=0.3574$ (corpus $g=0.07335$, $g_{\mathrm Y}=0.04022$) and $v=8.046\times10^{-18}$ are $2.622\times10^{-18}$ and $2.990\times10^{-18}$, the difference being the radiative correction and not an artefact of the representative. At $\zeta=2$ the $\zeta$-pole of the $W$ sector sits at $\Pi=2M_W^2$, that is at $\sqrt2\,M_W=3.714\times10^{-18}$, above the physical pole by $\sqrt2$ in mass. One number is zero and must be: the determinant of the neutral ghost mass matrix vanishes for every $\zeta$, because the photon is massless — a non-zero determinant would mean $\mathrm{U}(1)_{\mathrm{em}}$ was broken by the fixing condition, which cannot happen, since a condition cannot break a symmetry it respects.
 
 Established here or in companion articles: the orbit as the zero mode of the quadratic kernel; the Faddeev–Popov determinant and ghost action in the algebra; ghosts in the Grassmann envelope $\mathbb{B}\otimes\Lambda$. Transcribed and verified: the $\zeta M\xi$ insertion, the Goldstone and ghost masses, the three limits, the equivalence theorem. $\zeta$ is not derivable and should not be — it is a coordinate on the space of conditions, and a framework that derived a value for it would have derived a coordinate; the framework's contribution to the sector is the *procedure*, the determinant, the ghosts, the nilpotency, and not the parameter. The electroweak instantiation is not supplied: the functional is written for $\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$ and a scalar doublet, and neither is available, since there is no non-central compact action under which the two chiral values transform inequivalently, no derivation of the hypercharge assignments, and no scalar in the required representation. What is imported is the group, the representation and the scalar.
 

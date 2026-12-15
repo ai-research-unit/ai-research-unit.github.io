@@ -1,5 +1,8 @@
 # __The Four Field Strengths of the Electroweak Model: The Photon, the $Z$ and the Charged Pair__
 
+**Coupling convention.** The corpus unrationalized charges satisfy $e^2=\alpha_u$ and $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$. The rationalized amplitude couplings used in the mass, decay, vertex and gauge-self-interaction displays are $\hat e=2\sqrt2\pi e$, $\hat g=2\sqrt2\pi g$, $\hat g_{\mathrm Y}=2\sqrt2\pi g_{\mathrm Y}$, with $\hat e=\hat g\sin\theta_W=\hat g_{\mathrm Y}\cos\theta_W$. At $M_Z$: $e=0.03527$, $g=0.07335$, $g_{\mathrm Y}=0.04022$ and $\hat e=0.31339$, $\hat g=0.65174$, $\hat g_{\mathrm Y}=0.35742$.
+
+
 ----> <a href="../articles_physics_simplified/the-four-field-strengths-of-the-electroweak-model-the-photon-the-z-and-the-charged-pair_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
@@ -7,7 +10,7 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 
 ## Introduction
 
-**The claim.** The Electroweak Model has four gauge connections and four field strengths: the triplet $W_{a,\mu\nu}$ ($a=1,2,3$) and the singlet $B_{\mu\nu}$. Their kinetic terms are diagonal and canonical in the original basis. Rotation to the mass basis gives the photon and $Z$ field strengths and the charged pair $W^\pm$; the photon stays massless, while the $W^\pm$ and $Z$ acquire masses and self-interactions. There is no colour field strength.
+**The claim.** The Electroweak Model has four gauge connections and four field strengths: the triplet $W_{a,\mu\nu}$ ($a=1,2,3$) and the singlet $B_{\mu\nu}$. Their kinetic terms are diagonal and canonical in the original basis. Rotation to the mass basis gives the photon and $Z$ field strengths and the charged pair $W_{\pm}$; the photon stays massless, while the $W_{\pm}$ and $Z$ acquire masses and self-interactions. There is no colour field strength.
 
 **The answer.**
 
@@ -40,25 +43,25 @@ $$
 A_\mu=\sin\theta_W W_{3,\mu}+\cos\theta_W B_\mu,\qquad
 Z_\mu=\cos\theta_W W_{3,\mu}-\sin\theta_W B_\mu,
 \qquad
-W^\pm_\mu=\frac{W_{1,\mu}\mp iW_{2,\mu}}{\sqrt2}.
+W_{\pm,\mu}=\frac{W_{1,\mu}\mp iW_{2,\mu}}{\sqrt2}.
 $$
 
-The kinetic terms remain canonical because the rotation is orthogonal: $\mathcal L_{\mathrm{gauge}}$ keeps the same form in $A,Z,W^\pm$. The mass terms come from the scalar kinetic term:
+The kinetic terms remain canonical because the rotation is orthogonal: $\mathcal L_{\mathrm{gauge}}$ keeps the same form in $A,Z,W_{\pm}$. The mass terms come from the scalar kinetic term:
 
 $$
 \mathcal L_{\mathrm{mass}}
-=\frac{g^2v^2}{4}W^+_\mu W_{-,\mu}
-+\frac{(g^2+g_{\mathrm Y}^2)v^2}{8}Z_\mu Z_{\mu}
-=\frac12M_W^2 W^+_\mu W_{-,\mu}+\frac12M_Z^2Z_\mu Z_{\mu} ,
+=\frac{\hat g^2v^2}{4}W_{+,\mu} W_{-,\mu}
++\frac{(\hat g^2+\hat g_{\mathrm Y}^2)v^2}{8}Z_\mu Z_{\mu}
+=\frac12M_W^2 W_{+,\mu} W_{-,\mu}+\frac12M_Z^2Z_\mu Z_{\mu} ,
 $$
 
-with $M_A=0$, $M_W=gv/2$ and $M_Z=\sqrt{g^2+g_{\mathrm Y}^2}\,v/2=M_W/\cos\theta_W$. The photon is the combination with zero mass because the unbroken generator $Q$ annihilates the vacuum.
+with $M_A=0$, $M_W=\hat g\,v/2$ and $M_Z=\sqrt{\hat g^2+\hat g_{\mathrm Y}^2}\,v/2=M_W/\cos\theta_W$. The photon is the combination with zero mass because the unbroken generator $Q$ annihilates the vacuum.
 
-The field strengths in the mass basis are not all abelian: the charged $W^\pm$ couple to $A$ and $Z$ through the covariant derivative of the curvature. Expanding $-\tfrac14W_{a,\mu\nu}W_{a,\mu\nu}$ in the mass basis produces the triple vertices $WW\gamma$ and $WWZ$ and the quartic vertices $WW\gamma\gamma$, $WWZZ$ and $WWWW$. The standard set is $WW\gamma$, $WWZ$, $WW\gamma\gamma$, $WWZZ$ and $WWWW$. The photon coupling is proportional to $e$, the $Z$ coupling to $g\cos\theta_W$, and the four-point couplings to $e^2$ and $g^2\cos^2\theta_W$. Signs depend on the convention $D_\mu=\partial_\mu-ig\tau_{a}W_{a}/2-ig_{\mathrm Y}YB$.
+The field strengths in the mass basis are not all abelian: the charged $W_{\pm}$ couple to $A$ and $Z$ through the covariant derivative of the curvature. Expanding $-\tfrac14W_{a,\mu\nu}W_{a,\mu\nu}$ in the mass basis produces the triple vertices $WW\gamma$ and $WWZ$ and the quartic vertices $WW\gamma\gamma$, $WWZZ$ and $WWWW$. The standard set is $WW\gamma$, $WWZ$, $WW\gamma\gamma$, $WWZZ$ and $WWWW$. The photon coupling is proportional to $e$, the $Z$ coupling to $g\cos\theta_W$, and the four-point couplings to $e^2$ and $g^2\cos^2\theta_W$. Signs depend on the convention $D_\mu=\partial_\mu-ig\tau_{a}W_{a}/2-ig_{\mathrm Y}YB$.
 
 ## Why Four and Not More
 
-There are four gauge connections because the group has four generators. The charged fields are complex combinations of two real fields; counting $W^+$ and $W^-$ as one charged pair plus $Z$ and $A$ gives four real vector fields, not five. In the unbroken basis the four are $W_{1},W_{2},W_{3},B$; in the broken basis they are $W^\pm,Z,A$. There is no gluon field strength, no colour octet and no colour topological term. The kinetic terms and self-interactions are the electroweak subset of the Standard Model's gauge sector; [the QED field-strength article](the-density-and-the-action-of-electrodynamics.html) gives the abelian limit, while [the QCD density article](the-density-and-the-action-of-qcd-the-gauge-invariant-terms-and-the-theta-term.html) contains the colour octet that is deleted here.
+There are four gauge connections because the group has four generators. The charged fields are complex combinations of two real fields; counting $W_{+}$ and $W_{-}$ as one charged pair plus $Z$ and $A$ gives four real vector fields, not five. In the unbroken basis the four are $W_{1},W_{2},W_{3},B$; in the broken basis they are $W_{\pm},Z,A$. There is no gluon field strength, no colour octet and no colour topological term. The kinetic terms and self-interactions are the electroweak subset of the Standard Model's gauge sector; [the QED field-strength article](the-density-and-the-action-of-electrodynamics.html) gives the abelian limit, while [the QCD density article](the-density-and-the-action-of-qcd-the-gauge-invariant-terms-and-the-theta-term.html) contains the colour octet that is deleted here.
 
 ## Detail: The Photon, the $Z$ and the Charged Pair
 This article states one part of the Electroweak Model and separates its derivation from its imported input.
@@ -83,7 +86,7 @@ The conventions are those fixed at the head of the category: the gauge group is 
 
 **Step 3.** Define $\theta_W$ by $\tan\theta_W=g_{\mathrm Y}/g$ and rotate the neutral pair:
 
-**Step 4.** The kinetic terms remain canonical because the rotation is orthogonal: $\mathcal L_{\mathrm{gauge}}$ keeps the same form in $A,Z,W^\pm$. The mass terms come from the scalar kinetic term:
+**Step 4.** The kinetic terms remain canonical because the rotation is orthogonal: $\mathcal L_{\mathrm{gauge}}$ keeps the same form in $A,Z,W_{\pm}$. The mass terms come from the scalar kinetic term:
 
 **What the derivation fixes.** It fixes the coefficient structure, the signs and the counting of rows. It does not fix the numerical values of the seventeen parameters; those are inputs of the model, and the separate parameter articles record their measured values and scheme dependence. The derivation also does not introduce any colour-charged object: the deleted gluon fields, QCD vertex and $\theta_{\mathrm{QCD}}$ term are absent throughout, and the word colour in this article always means the multiplicity factor three.
 
@@ -94,20 +97,20 @@ The ledger records what the article counts and how each item enters the action.
 |---|---|---|---|
 | gauge connections | $W_{1},W_{2},W_{3},B$ (four real vectors) | none | kept |
 | fermion species | six quark flavours and six lepton flavours | multiplicity $3$ on quarks only | kept |
-| scalar doublet | $H=(H^+,H^0)^T$, $Y=1/2$ | none | kept |
+| scalar doublet | $H=(H_{+},H_{0})^T$, $Y=1/2$ | none | kept |
 | parameters | $g,g_{\mathrm Y},v,m_h$, nine fermion masses, four CKM parameters | none | $17$ total |
 | colour connection, colour vertex, $\theta_{\mathrm{QCD}}$ | absent | colour not gauged | deleted from the parent |
 
 Applied to this article, the ledger gives: The Photon, the $Z$ and the Charged Pair is counted with the same four gauge connections, twelve fermion species, one doublet and colour multiplicity three on quarks; no colour connection is present.
 
-The count of parameters is stable under the choice of basis. One may use $(g,g_{\mathrm Y},v,m_h)$ or the equivalent broken-phase set $(e,M_W,M_Z,m_h)$ together with the tree-level relations $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$, $M_W=gv/2$ and $M_Z=M_W/\cos\theta_W$. The nine fermion masses and the four CKM parameters are common to both bases. A reader who changes basis must not add a parameter: the bases are invertible at tree level.
+The count of parameters is stable under the choice of basis. One may use $(g,g_{\mathrm Y},v,m_h)$ or the equivalent broken-phase set $(e,M_W,M_Z,m_h)$ together with the tree-level relations $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$, $M_W=\hat g\,v/2$ and $M_Z=M_W/\cos\theta_W$. The nine fermion masses and the four CKM parameters are common to both bases. A reader who changes basis must not add a parameter: the bases are invertible at tree level.
 
-The signs in the ledger follow from the covariant derivative $D_\mu=\partial_\mu-ig\tau_{a}W_{a,\mu}/2-ig_{\mathrm Y}YB_\mu$. The $\mathrm{SU}(2)_L$ generator is $T_{a}=\tau_{a}/2$ and the charge is $Q=T_3+Y$. In the broken basis the photon couples to $eQ$, the $Z$ to $g(T_3-\sin^2\theta_WQ)/\cos\theta_W$, and the $W^\pm$ to $g/\sqrt2$ acting on left-handed doublets. The quark current carries the extra factor three in the sum over degenerate colour copies; it carries no colour matrix.
+The signs in the ledger follow from the covariant derivative $D_\mu=\partial_\mu-ig\tau_{a}W_{a,\mu}/2-ig_{\mathrm Y}YB_\mu$. The $\mathrm{SU}(2)_L$ generator is $T_{a}=\tau_{a}/2$ and the charge is $Q=T_3+Y$. In the broken basis the photon couples to $eQ$, the $Z$ to $g(T_3-\sin^2\theta_WQ)/\cos\theta_W$, and the $W_{\pm}$ to $g/\sqrt2$ acting on left-handed doublets. The quark current carries the extra factor three in the sum over degenerate colour copies; it carries no colour matrix.
 
 ## Limits and Special Cases
 The article's statement is stable under the standard limiting operations of the category, and each limit removes a definite piece.
 - There is no colour field strength and no colour curvature term; the colour multiplicity three on quarks appears only in matter sums.
-- The field strengths in the mass basis are not all abelian: the charged $W^\pm$ couple to $A$ and $Z$ through the covariant derivative of the curvature.
+- The field strengths in the mass basis are not all abelian: the charged $W_{\pm}$ couple to $A$ and $Z$ through the covariant derivative of the curvature.
 - **Free-layer limit.** Turning the gauge couplings to zero leaves the four vector fields, the twelve species and the scalar as a free layer; the vertices disappear while the colour multiplicity three remains in the quark sums.
 - **No-scalar or decoupling limit.** Removing the doublet or taking its mass scale to infinity deletes the scalar block; the electroweak gauge fields are then not given masses by a vacuum value, and the resulting theory is not the broken Electroweak Model. The category records this as a different particular case, not as a deformation inside the model.
 
@@ -141,7 +144,7 @@ The article does not derive the numerical values of the couplings or masses; it 
 | $\theta_W$ | weak mixing angle, $\tan\theta_W=g_{\mathrm Y}/g$ |
 | $H$, $v$ | scalar doublet and vacuum value, $v^2=\mu^2/\lambda$ |
 | $Q_L,u_R,d_R,L_L,e_R$ | chiral fermion fields; quark rows carry colour multiplicity $3$ |
-| $Y^u,Y^d,Y^e$ | three $3\times3$ Yukawa matrices |
+| $Y_{u},Y_{d},Y_{e}$ | three $3\times3$ Yukawa matrices |
 | $n_f$ | colour multiplicity, $3$ for quarks and $1$ for leptons |
 
 ## Summary
@@ -159,7 +162,7 @@ The parent Standard Model Lagrangian remains intact. This category deletes the g
 
 1. Four field strengths: three $W_{a,\mu\nu}$ and one $B_{\mu\nu}$; no colour field strength.
 2. Kinetic terms diagonal and canonical; non-abelian $W$ self-interactions present, $B$ abelian.
-3. Rotation to $A,Z,W^\pm$ leaves the kinetic terms canonical and gives $M_A=0$, $M_W=gv/2$, $M_Z=M_W/\cos\theta_W$.
+3. Rotation to $A,Z,W_{\pm}$ leaves the kinetic terms canonical and gives $M_A=0$, $M_W=\hat g\,v/2$, $M_Z=M_W/\cos\theta_W$.
 4. Triple vertices $WW\gamma,WWZ$ and quartic vertices $WW\gamma\gamma,WWZZ,WWWW$ are generated.
 5. The photon field strength is massless and couples to $Q$; the $Z$ is neutral and massive.
 6. No colour connection, colour curvature or strong topological term.

@@ -54,7 +54,7 @@ one integral, four carriers, and a source on each; a fixing with one parameter o
 $$
 G_{a}=\sum_{\imath}\frac{\partial W_{a,\imath}}{\partial R_{\imath}}-\zeta M_{W}\xi_{a},
 \qquad
-G^{Z}=\sum_{\imath}\frac{\partial Z_{\imath}}{\partial R_{\imath}}-\zeta M_{Z}\xi_{0},
+G_{Z}=\sum_{\imath}\frac{\partial Z_{\imath}}{\partial R_{\imath}}-\zeta M_{Z}\xi_{0},
 $$
 
 with the neutral entries written in $(W_{1},W_{2},W_{3},B)$ as $\partial\cdot W_{3}-\zeta M_{W}\xi_{3}$ and $\partial\cdot B+\zeta M_{Y}\xi_{3}$. At $\zeta\to0$ the condition is the Landau-type one and the Goldstones are massless, their poles sitting on top of the transverse ones; at $\zeta\to\infty$ the Goldstones are frozen at their mass $\zeta M$ and the gauge is the unitary one. The interpolation is not a family of theories: it is one theory written with one parameter whose value cancels on shell.
@@ -70,7 +70,7 @@ with the neutral entries written in $(W_{1},W_{2},W_{3},B)$ as $\partial\cdot W_
 
 ## The Ghosts, and What They Are For
 
-**They are the Jacobian, written as a field.** The Faddeev–Popov identity inserts unity as $\mathcal{J}_{\mathrm{FP}}[A]\int\mathcal{D}U\,\delta(G[A^{U}])=1$, and the $\delta$-functional is traded for a Gaussian weight, leaving the determinant of the operator $\partial G/\partial\alpha$. Writing that determinant as an integral over Grassmann fields is what puts twelve ghosts in the action.
+**They are the Jacobian, written as a field.** The Faddeev–Popov identity inserts unity as $\mathcal{J}_{\mathrm{FP}}[A]\int\mathcal{D}U\,\delta(G[A_{U}])=1$, and the $\delta$-functional is traded for a Gaussian weight, leaving the determinant of the operator $\partial G/\partial\alpha$. Writing that determinant as an integral over Grassmann fields is what puts twelve ghosts in the action.
 
 **Three statements about them, each a check.**
 

@@ -3,11 +3,11 @@
 ----> <a href="../articles_physics/the-electroweak-fluid-the-four-carrier-chart-the-doublet-chart-and-the-multi-fluid-rule.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** The electroweak fluid has a four-carrier chart ($W^\pm,Z,A$) and a doublet chart (modulus plus three Goldstone directions), and a multi-fluid rule with one fluid per fermion species, weight three on the six quark families and weight one on the six lepton families, with no colour fluid.
+**Claim.** The electroweak fluid has a four-carrier chart ($W_{\pm},Z,A$) and a doublet chart (modulus plus three Goldstone directions), and a multi-fluid rule with one fluid per fermion species, weight three on the six quark families and weight one on the six lepton families, with no colour fluid.
 
 ## The Load-Bearing Ideas
 
-1. **Four-carrier chart:** the four gauge connections in the broken basis are $W^\pm,Z,A$, with conserved electromagnetic, neutral and charged currents.
+1. **Four-carrier chart:** the four gauge connections in the broken basis are $W_{\pm},Z,A$, with conserved electromagnetic, neutral and charged currents.
 2. **Conservation:** $\partial_\mu J_{a,\mu}+g\epsilon_{abc}W_{b,\mu} J_{c,\mu}=0$ and $\partial_\mu J_{Y,\mu}=0$; the broken combination gives $\partial_\mu J_{\mathrm{em},\mu}=0$.
 3. **Doublet chart:** $H$ has four real components (modulus $\rho$ and three angular Goldstone directions); the potential minimum is $|H|^2=v^2/2$, and three directions are eaten in the broken phase.
 4. **Multi-fluid rule:** one fluid per fermion species; six quark flavours carry colour multiplicity three, six lepton flavours carry one; all couple only to the shared electroweak carriers.
@@ -25,7 +25,7 @@ The following relations are the exact ones preserved from the full article; they
 | gauge content | four connections $W_{1},W_{2},W_{3},B$; twelve species; one doublet |
 | colour | multiplicity $3$ on quark sums only; no colour connection |
 | parameter count | $17=4+9+4$ in the broken basis |
-| The gauge carriers are the four connections. In the broken basis they are the charged $W^\pm$, the neutral $Z$, and the photon $A$. The corresponding currents are | preserved relation |
+| The gauge carriers are the four connections. In the broken basis they are the charged $W_{\pm}$, the neutral $Z$, and the photon $A$. The corresponding currents are | preserved relation |
 | The fluid equations are the covariant conservation laws obtained by taking the divergence of the Yang–Mills equations. In the unbroken basis the $\mathrm{SU}(2)_L$ current obeys $\partial_\mu J_{a,\mu}+g\epsilon_{abc}W_{b,\mu} J_{c,\mu}=0$ and the hypercharge current is conserved, $\partial_\mu J_{Y,\mu}=0$. | preserved relation |
 | The four carriers are not independent ideal fluids: they share the same matter sources and interact through the non-abelian $W$ self-interactions. In the broken phase the photon fluid couples to $Q$, the $Z$ fluid to $T_3-Q s_W^2$, and the charged carriers to left-handed flavour-changing currents. | preserved relation |
 
@@ -42,7 +42,7 @@ The four-carrier chart describes the electroweak gauge connections and their con
 
 ## One-Sentence Version
 
-The electroweak fluid has four gauge carriers ($W^\pm,Z,A$), one doublet chart with modulus and three Goldstone directions, and twelve fermion fluids weighted three on quarks and one on leptons, with no colour fluid.
+The electroweak fluid has four gauge carriers ($W_{\pm},Z,A$), one doublet chart with modulus and three Goldstone directions, and twelve fermion fluids weighted three on quarks and one on leptons, with no colour fluid.
 
 ## What This Simplification Omits
 

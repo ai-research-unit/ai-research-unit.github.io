@@ -113,7 +113,7 @@ becomes $i[P_{15}/(k^{2}+m_{15}^{2})+P_{1}/(k^{2}+m_{1}^{2})]$, two functions an
 splits into a fifteen part and a one part. The tree rule is exact for the tree and for the tree only.
 
 **The self-energy's structure.** The one-loop self-energy inherits the same decomposition, so
-$\Sigma_{ab}=\Sigma_{15}P_{15,ab}+\Sigma_{1}P^{1}_{ab}$; the two functions differ by the split and coincide at
+$\Sigma_{ab}=\Sigma_{15}P_{15,ab}+\Sigma_{1}P_{1,ab}$; the two functions differ by the split and coincide at
 the symmetric point of the tuning surface. That is the diagrammatic statement of *The Effective Theory*'s mass
 matrix, and it is why the article can speak of "the propagator" in the singular at tree level and must speak of
 two at one loop.

@@ -10,7 +10,7 @@ quadratic form is $\mathrm{O}(16)$-symmetric.
 
 **This is the only case of the set in which the deleted row comes back.** Deleting $\mu_{\Xi}$ leaves no way to
 recover it, but $\mu_{s}$ is regenerated at one loop as a coefficient,
-$\mu_{s}^{\lambda}\propto\lambda_{1}+10\lambda_{3}+12\lambda_{4}$, and the ratio
+$\mu_{s,\lambda}\propto\lambda_{1}+10\lambda_{3}+12\lambda_{4}$, and the ratio
 $\mu_{s}/\mu_{\Xi}$ has an inhomogeneous flow — so $\mu_{s}=0$ is not a fixed line. That single fact reorganises
 the nine limits, and it is the reason this note is not a variant of the massless-traceless one.
 
@@ -34,7 +34,7 @@ $\lambda_{1}+10\lambda_{3}+12\lambda_{4}=0$. So the honest answer is: not in the
 quartic-only slice only on a surface.
 
 **The regeneration.** Dividing the loop's split by four gives the trace mass the loop writes,
-$\mu_{s}^{\lambda}=\frac{\mu_{\Xi}}{16\pi^{2}}(\ln\frac{\mu_{\Xi}}{\mu^{2}}-1)(\lambda_{1}+10\lambda_{3}+12\lambda_{4})$,
+$\mu_{s,\lambda}=\frac{\mu_{\Xi}}{16\pi^{2}}(\ln\frac{\mu_{\Xi}}{\mu^{2}}-1)(\lambda_{1}+10\lambda_{3}+12\lambda_{4})$,
 of order $6\times10^{-4}\mu_{\Xi}$ at $\lambda_{i}\sim0.1$. The deleted row comes back as a coefficient, not as a
 row. **A small nonzero split is exactly what "not radiatively natural" means**, and the two statements — the split
 is small, the split is not zero — are compatible.
@@ -152,9 +152,9 @@ times and at $\mu_{\Xi}+4\mu_{s}$ once, so decoupling happens in two steps and *
 the sign of $\mu_{s}$** — a number the corpus never supplies. At $\mu_{s}=0$ both thresholds are $\mu_{\Xi}$: one
 step, no order to fix. The corner's parameter is defined everywhere and its structure has collapsed.
 
-**What the loop does to it is the article.** The regenerated $\mu_{s}^{\lambda}$ is proportional to
+**What the loop does to it is the article.** The regenerated $\mu_{s,\lambda}$ is proportional to
 $\lambda_{1}+10\lambda_{3}+12\lambda_{4}$, so the loop supplies a *sign* — determined by the quartics' combination —
-and with it re-separates the merged threshold by $4\mu_{s}^{\lambda}$. **So the question "which of the trace and the
+and with it re-separates the merged threshold by $4\mu_{s,\lambda}$. **So the question "which of the trace and the
 fifteen decouples first?", which the parent could not answer because nobody measured $\mu_{s}$'s sign, is answered
 in this case by the quartics.** That is a statement about the model that no other category can make, and it is the
 corner's own result rather than the effective theory's, which states only that the split regenerates.
@@ -164,8 +164,8 @@ $\mu_{s}=0$ it is exactly **one**: maximal separation failure, the opposite end 
 approaches. The Born–Oppenheimer split the corner names has nothing to separate, and the corner is not
 "approximately valid" — it is exactly as far from valid as a ratio of masses can be.
 
-**And the loop moves it by a part in a thousand.** With $\mu_{s}^{\lambda}/\mu_{\Xi}\sim6\times10^{-4}$ the ratio
-becomes $1-4\mu_{s}^{\lambda}/\mu_{\Xi}\approx1-2.4\times10^{-3}$. So the corner's parameter is $1$ at tree, and at
+**And the loop moves it by a part in a thousand.** With $\mu_{s,\lambda}/\mu_{\Xi}\sim6\times10^{-4}$ the ratio
+becomes $1-4\mu_{s,\lambda}/\mu_{\Xi}\approx1-2.4\times10^{-3}$. So the corner's parameter is $1$ at tree, and at
 one loop it has moved in the third decimal, in the direction of the corner but not within its reach. **This is the
 one case where the corner's distance from its endpoint is a computed number**, and the number says the corner will
 never be approached in this category. **The guard: do not write $\mu_{s}/\mu_{\Xi}$, the solutions article's
@@ -231,7 +231,7 @@ count moving.
 | 3 | The Solutions | *The Corner That Prints One Number Sixteen Times* | `the-corner-that-prints-one-number-sixteen-times` | the sixteen share one mass, so $\varepsilon_{\mathrm{ad}}$'s two-valued output collapses to a constant with nothing absent: the deletion is visible as a degeneracy, not an absence |
 | 4 | The Applications | *The Relevant Operator the Ceiling Left Standing* | `the-relevant-operator-the-ceiling-left-standing` | the surviving dimension-two row is $\mu_{\Xi}\operatorname{tr}\Xi^{2}$, the $\mathrm{O}(16)$-invariant one, so the accidental symmetry is a property of the cut and not of the algebra |
 | 5 | The One-Loop Coefficient | *The Source That Is Largest Where the Formula Fails* | `the-source-that-is-largest-where-the-formula-fails` | the gauge contribution is $\propto g_{4}^{2}$, so the corner's size and its validity pull apart: the symmetry's gauge source is largest exactly where the expansion that computes it has failed |
-| 6 | The Applications | *The Sign the Loop Supplies* | `the-sign-the-loop-supplies` | the two thresholds merge and the parent's two-step order, fixed by $\operatorname{sign}\mu_{s}$, is lost; the regenerated $\mu_{s}^{\lambda}\propto\lambda_{1}+10\lambda_{3}+12\lambda_{4}$ supplies a new sign and re-separates them |
+| 6 | The Applications | *The Sign the Loop Supplies* | `the-sign-the-loop-supplies` | the two thresholds merge and the parent's two-step order, fixed by $\operatorname{sign}\mu_{s}$, is lost; the regenerated $\mu_{s,\lambda}\propto\lambda_{1}+10\lambda_{3}+12\lambda_{4}$ supplies a new sign and re-separates them |
 | 7 | The Applications | *The Corner That Is Exactly One* | `the-corner-that-is-exactly-one` | the trace-mode ratio is $1$ at the value, the opposite end from its endpoint, and the loop moves it to $1-2.4\times10^{-3}$: the distance from validity is a computed number, and it says the corner is never approached |
 | 8 | The Effective Theory | *The Parameter the Answer Splits* | `the-parameter-the-answer-splits` | $\partial^{2}/m^{2}$ is one number at tree and two at loop, differing by exactly the split, so the corner's own parameter is split by the object the corner organises |
 | 9 | Neighbouring Objects | *The Count That Answers to One Row* | `the-count-that-answers-to-one-row` | the massless count is $46+15\cdot[\mu_{\Xi}=0]$ across four categories, so the parent's forty-six of sixty-two measures one coefficient and not the phase's content |
@@ -257,7 +257,7 @@ expansion, all inherited; what it lacks is any limit whose small parameter is a 
 It does not claim $\mathrm{O}(16)$ survives anywhere. It survives only on the tuning surface, and in the quartic-only
 slice only on $\lambda_{1}+10\lambda_{3}+12\lambda_{4}=0$.
 
-It does not claim a value for $\mu_{s}^{\lambda}$, for $\lambda_{i}$, or for the split at strong coupling. The
+It does not claim a value for $\mu_{s,\lambda}$, for $\lambda_{i}$, or for the split at strong coupling. The
 regeneration formula needs the quartics and a subtraction point, and the case supplies neither numerically.
 
 It does not claim the loop's sign for the decoupling order is measured. It is determined by the sign of a quartic
@@ -273,8 +273,8 @@ every article above cites them rather than repeating them.
 | $\Xi$ | the scalar matrix, sixteen real components, $\Xi=t\mathbb{1}+\Xi_{0}$ |
 | $\mu_{\Xi}$ | the surviving scalar mass, row $4$, the same for all sixteen |
 | $\mu_{s}$ | the deleted trace mass, row $5$, zero here and regenerated at one loop |
-| $\mu_{s}^{\lambda}$ | the regenerated trace mass, $\frac{\mu_{\Xi}}{16\pi^{2}}(\ln\frac{\mu_{\Xi}}{\mu^{2}}-1)(\lambda_{1}+10\lambda_{3}+12\lambda_{4})$ |
-| $B_{\lambda}$ | the one-loop split, $4\mu_{s}^{\lambda}$ |
+| $\mu_{s,\lambda}$ | the regenerated trace mass, $\frac{\mu_{\Xi}}{16\pi^{2}}(\ln\frac{\mu_{\Xi}}{\mu^{2}}-1)(\lambda_{1}+10\lambda_{3}+12\lambda_{4})$ |
+| $B_{\lambda}$ | the one-loop split, $4\mu_{s,\lambda}$ |
 | $\mathrm{O}(16)$ | the accidental symmetry of the surviving quadratic form, not gauged |
 | $C_{2}(\mathbf{15}),\ C_{2}(\mathbf{1})$ | the adjoint and singlet Casimirs, $4$ and $0$, the source of the gauge split |
 | $g_{*}$ | $30+14+16=60$ above the step, $44$ below |

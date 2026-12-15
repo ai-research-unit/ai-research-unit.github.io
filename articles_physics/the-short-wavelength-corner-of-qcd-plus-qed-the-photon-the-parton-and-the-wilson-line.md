@@ -5,7 +5,7 @@
 
 ## Introduction
 
-**The claim.** At short wavelengths, $Q\gg\Lambda_{\mathrm{QCD}}$, QCD+QED is the theory of point-like partons — quarks and gluons — probed by a point-like photon. Asymptotic freedom makes the colour coupling small at $Q$, the photon couples directly to quark electric charge, and the gauge-invariant parton distributions are defined with a Wilson line that makes the bilinear (or the Stückelberg–Feynman gauge-invariant operator) colour- and electromagnetic-gauge invariant. In this corner the photon is both a probe (deep inelastic scattering, $e^+e^-$ annihilation) and a parton-like object (it can split into $q\bar q$ at order $e^2$). There is no $Z$ or $W$ exchange: the probe is purely electromagnetic.
+**The claim.** At short wavelengths, $Q\gg\Lambda_{\mathrm{QCD}}$, QCD+QED is the theory of point-like partons — quarks and gluons — probed by a point-like photon. Asymptotic freedom makes the colour coupling small at $Q$, the photon couples directly to quark electric charge, and the gauge-invariant parton distributions are defined with a Wilson line that makes the bilinear (or the Stückelberg–Feynman gauge-invariant operator) colour- and electromagnetic-gauge invariant. In this corner the photon is both a probe (deep inelastic scattering, $e_{+}e_{-}$ annihilation) and a parton-like object (it can split into $q\bar q$ at order $e^2$). There is no $Z$ or $W$ exchange: the probe is purely electromagnetic.
 
 **The one-line statement.** At $Q\gg\Lambda_{\mathrm{QCD}}$: asymptotically free quarks and gluons, a pointlike photon probe, gauge-invariant parton densities built with Wilson lines, and only photon exchange.
 
@@ -24,7 +24,7 @@ At momentum transfer $Q\gg\Lambda_{\mathrm{QCD}}$, the photon wavelength $1/Q$ r
 
 **Photon splitting and resolved photon.** At short distances the photon can fluctuate into a $q\bar q$ pair (or a lepton pair) with probability order $2\pi\alpha_u$, giving the resolved-photon contribution: the photon's parton content is
 $$
-\gamma\to q\bar q,\qquad \gamma\to\ell^+\ell^-,
+\gamma\to q\bar q,\qquad \gamma\to\ell_{+}\ell_{-},
 $$
 with splitting functions proportional to $2\pi\alpha_u\,N_cQ_q^2$. This is a QED effect (order $e^2$); asymptotically free QCD radiation dresses the pair. The photon remains massless and has no self-interaction; its splitting is the leading QED source of hadronic-like fluctuations in the photon.
 
@@ -56,12 +56,12 @@ $$
 $$
 The colour piece is the standard straight Wilson line in the fundamental representation; the electromagnetic piece is the phase that compensates the $\mathrm{U}(1)_{\mathrm{em}}$ charge of the quark. For a colour-singlet bilinear the colour line makes the operator gauge invariant; for a colour-octet operator the line transforms adjointly and combines with the colour source. For the photon field the electromagnetic part is the Abelian Wilson line (a phase); it is required for operators carrying nonzero electric charge.
 
-**Parton distribution functions.** The quark PDF is the matrix element of the bilinear with a light-like Wilson line (the collinear Wilson line in $x^-$ direction) in the hadron state:
+**Parton distribution functions.** The quark PDF is the matrix element of the bilinear with a light-like Wilson line (the collinear Wilson line in $x_{-}$ direction) in the hadron state:
 $$
 f_{q/H}(x,\mu)
-=\int\frac{\mathrm d\xi^-}{4\pi}e^{-ixP^+\xi^-}
-\langle H(P)|\bar q(\xi^-)\Bigl(i\sum_\mu n_\mu L_{e_\mu}R_{\vec e_{\mathrm{spt}(\mu)}}\Bigr)\,
-\mathcal W(\xi^-,0)\,q(0)|H(P)\rangle,
+=\int\frac{\mathrm d\xi_{-}}{4\pi}e^{-ixP_{+}\xi_{-}}
+\langle H(P)|\bar q(\xi_{-})\Bigl(i\sum_\mu n_\mu L_{e_\mu}R_{\vec e_{\mathrm{spt}(\mu)}}\Bigr)\,
+\mathcal W(\xi_{-},0)\,q(0)|H(P)\rangle,
 $$
 with $\mathcal W$ the colour (and, when the quark field carries electric charge, the electromagnetic) Wilson line; the renormalisation scale is $\mu$, and the $\overline{\mathrm{MS}}$ matching subtracts the collinear divergences. The gluon PDF is the analogous matrix element of $G_{a,\mu\nu}$ with a Wilson line in the adjoint representation; The photon can also be treated as a resolved parton with its own distribution in an electron or hadron, governed by QED splitting functions; in the hadron the photon distribution is induced by the quarks' electric charges at order $2\pi\alpha_u$ and is small. The Wilson line makes each definition gauge invariant and removes the dependence on the gauge choice for the light-like direction.
 
@@ -73,7 +73,7 @@ with $\mathcal W$ the colour (and, when the quark field carries electric charge,
 |---|---|---|---|
 | Photon probe | one-photon exchange; resolves quarks/leptons | $eQ_i$ | $\mathrm{U}(1)_{\mathrm{em}}$ |
 | Quark/gluon parton | asymptotically free at $Q\gg\Lambda$ | $\alpha_s(Q)$ | colour $\mathrm{SU}(3)$ |
-| Photon splitting | $\gamma\to q\bar q,\ell^+\ell^-$ | $2\pi\alpha_u$ | QED |
+| Photon splitting | $\gamma\to q\bar q,\ell_{+}\ell_{-}$ | $2\pi\alpha_u$ | QED |
 | Quark PDF | bilinear + Wilson line matrix element | $\alpha_s(\mu)$ evolution | colour + EM Wilson lines |
 | Gluon PDF | field-strength bilinear + adjoint Wilson line | $\alpha_s(\mu)$ | colour |
 | Resolved photon PDF | photon's parton content | $2\pi\alpha_u$ splitting | QED |
@@ -87,13 +87,13 @@ with $\mathcal W$ the colour (and, when the quark field carries electric charge,
 
 **Gauge invariance of the PDF.** The operator $\bar q(x)\Gamma\mathcal W(x,y)q(y)$ is invariant under local $\mathrm{SU}(3)_c$ and $\mathrm{U}(1)_{\mathrm{em}}$; the Wilson line transformation cancels the fields' transformations exactly because the gauge fields enter with $g_sT_{a}$ and $eQ_f$.
 
-**Only photon exchange.** No $Z$ or $W$ appears in the probe or in the splitting functions; no neutrino in the resolved content; the photon splitting is $O(2\pi\alpha_u)$ and involves $q\bar q$ and $\ell^+\ell^-$.
+**Only photon exchange.** No $Z$ or $W$ appears in the probe or in the splitting functions; no neutrino in the resolved content; the photon splitting is $O(2\pi\alpha_u)$ and involves $q\bar q$ and $\ell_{+}\ell_{-}$.
 
 **Wilson line representations.** Fundamental for quark bilinears, adjoint for gluon operators, phase for charged leptons; the colour cusp anomalous dimension scales with $C_F$ or $C_A$, the electromagnetic cusp with $Q_i^4\pi\alpha_u$, both present.
 
 ## Summary
 
-At short wavelengths $Q\gg\Lambda_{\mathrm{QCD}}$, QCD+QED is asymptotically free partons probed by a pointlike photon: only one-photon exchange exists (no $Z$, $W$ or neutrino), and the hard cross-sections factorise into partonic subprocesses times PDFs. The photon can itself split into $q\bar q$ or $\ell^+\ell^-$ at order $2\pi\alpha_u$, giving resolved-photon contributions. Gauge-invariant quark and gluon distributions require Wilson lines carrying the colour (and electromagnetic) gauge connections; the colour and electric cusp anomalous dimensions follow. The running couplings at the hard scale are $\alpha_s(Q)$ with $b_0=7$ and $2\pi\alpha_u(Q)$ with $b_{\mathrm{em}}=32/3$.
+At short wavelengths $Q\gg\Lambda_{\mathrm{QCD}}$, QCD+QED is asymptotically free partons probed by a pointlike photon: only one-photon exchange exists (no $Z$, $W$ or neutrino), and the hard cross-sections factorise into partonic subprocesses times PDFs. The photon can itself split into $q\bar q$ or $\ell_{+}\ell_{-}$ at order $2\pi\alpha_u$, giving resolved-photon contributions. Gauge-invariant quark and gluon distributions require Wilson lines carrying the colour (and electromagnetic) gauge connections; the colour and electric cusp anomalous dimensions follow. The running couplings at the hard scale are $\alpha_s(Q)$ with $b_0=7$ and $2\pi\alpha_u(Q)$ with $b_{\mathrm{em}}=32/3$.
 
 ## Extended Review: Derivation, Limits, and Consistency
 

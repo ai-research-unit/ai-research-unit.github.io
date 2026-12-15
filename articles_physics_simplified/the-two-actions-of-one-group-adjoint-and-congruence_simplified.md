@@ -34,7 +34,7 @@ If $\tilde U$ is $*$-unitary then $\tilde U^{*}=\tilde U^{-1}$ and $\mathrm{Ad}_
 
 ### 4. Kernel and scale: what each map is blind to
 
-For $\tilde U\in G$, both actions are the identity exactly when $\tilde U$ is central, i.e. $\tilde U=\pm e_t$, so both have kernel $\{\pm e_t\}$ and both factor through the Lorentz group, $G/\{\pm e_t\}\cong SO^{+}(1,3)$. On the group of invertibles they differ in what they are blind to:
+For $\tilde U\in G$, both actions are the identity exactly when $\tilde U$ is central, i.e. $\tilde U=\pm e_t$, so both have kernel $\{\pm e_t\}$ and both factor through the Lorentz group, $G/\{\pm e_t\}\cong SO_{+}(1,3)$. On the group of invertibles they differ in what they are blind to:
 
 - The adjoint is blind to any nonzero complex factor, since $\mathrm{Ad}_{k\tilde U}=\mathrm{Ad}_{\tilde U}$ for $k\in\mathbb{C}^{\times}$ — its true kernel is the whole centre $\mathbb{C}^{\times}e_t$, of real dimension two.
 - The congruence is blind to a unit-modulus factor only: $\mathrm{Cg}_{k\tilde U}=\lvert k\rvert^{2}\mathrm{Cg}_{\tilde U}$, so a phase cancels and a real scale does not.

@@ -1,5 +1,8 @@
 # __The Broken-Phase Content of the Bosonic Electroweak Model: Four Vectors, Three Goldstones and One Higgs__
 
+**Coupling convention.** The corpus unrationalized charges satisfy $e^2=\alpha_u$ and $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$. The rationalized amplitude couplings used in the mass, decay, vertex and gauge-self-interaction displays are $\hat e=2\sqrt2\pi e$, $\hat g=2\sqrt2\pi g$, $\hat g_{\mathrm Y}=2\sqrt2\pi g_{\mathrm Y}$, with $\hat e=\hat g\sin\theta_W=\hat g_{\mathrm Y}\cos\theta_W$. At $M_Z$: $e=0.03527$, $g=0.07335$, $g_{\mathrm Y}=0.04022$ and $\hat e=0.31339$, $\hat g=0.65174$, $\hat g_{\mathrm Y}=0.35742$.
+
+
 ----> <a href="../articles_physics_simplified/the-broken-phase-content-of-the-bosonic-electroweak-model-four-vectors-three-goldstones-and-one-higgs_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
@@ -13,7 +16,7 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 
 $$
 \boxed{\;
-4\ \text{vectors}:\ A,\ Z,\ W^+,\ W^-;\qquad
+4\ \text{vectors}:\ A,\ Z,\ W_{+},\ W_{-};\qquad
 4\ \text{real scalars}=3\ \text{Goldstones}+1\ \text{Higgs }h;\qquad
 12\ \text{d.o.f. before}=12\ \text{after}\;}
 $$
@@ -26,22 +29,22 @@ Before breaking: four massless vectors carry $4\times2=8$ polarisations and the 
 |---|---:|---:|---:|
 | $A_\mu$ | $0$ | $2$ | $0$ |
 | $Z_\mu$ | $M_Z$ | $3$ | $0$ |
-| $W^+_\mu$ | $M_W$ | $3$ | $+1$ |
-| $W^-_\mu$ | $M_W$ | $3$ | $-1$ |
+| $W_{+,\mu}$ | $M_W$ | $3$ | $+1$ |
+| $W_{-,\mu}$ | $M_W$ | $3$ | $-1$ |
 
-The masses are $M_W=gv/2$ and $M_Z=\sqrt{g^2+g_{\mathrm Y}^2}\,v/2$. The photon mass is zero because the vacuum is invariant under $Q=T_3+Y$. The two charged vectors are conjugates and count as two real fields; with the two neutral fields the total is four.
+The masses are $M_W=\hat g\,v/2$ and $M_Z=\sqrt{\hat g^2+\hat g_{\mathrm Y}^2}\,v/2$. The photon mass is zero because the vacuum is invariant under $Q=T_3+Y$. The two charged vectors are conjugates and count as two real fields; with the two neutral fields the total is four.
 
 ## The Scalar Doublet and Its Four Real Components
 
-The doublet is $H=(H^+,H^0)^T$ with $H^\dagger H=(v+h)^2/2$ in the unitary chart. Its four real components split as
+The doublet is $H=(H_{+},H_{0})^T$ with $H^\dagger H=(v+h)^2/2$ in the unitary chart. Its four real components split as
 
 | Component | After breaking | Where it goes |
 |---|---|---|
-| Charged real parts | $H^\pm$ | two charged Goldstones $\xi_\pm$ |
-| Neutral real part | $H^0$ | one neutral Goldstone $\xi_0$ |
+| Charged real parts | $H_{\pm}$ | two charged Goldstones $\xi_\pm$ |
+| Neutral real part | $H_{0}$ | one neutral Goldstone $\xi_0$ |
 | Remaining radial direction | $h$ | physical Higgs of mass $m_h$ |
 
-The three Goldstones are not extra physical particles. They are the longitudinal polarisations of $W^\pm$ and $Z$: three massive vectors each acquire one extra polarisation, giving $3\times1=3$ eaten directions. The remaining scalar is the Higgs.
+The three Goldstones are not extra physical particles. They are the longitudinal polarisations of $W_{\pm}$ and $Z$: three massive vectors each acquire one extra polarisation, giving $3\times1=3$ eaten directions. The remaining scalar is the Higgs.
 
 ## Degree-of-Freedom Balance
 
@@ -58,7 +61,7 @@ There are no spin-half fields, no colour fields and no gluons. There is no secon
 
 ## From the Symmetric Phase to the Broken Content
 
-The symmetric-phase field content is four massless connections $W_{1},W_{2},W_{3},B$ and one complex doublet $H=(H^+,H^0)^T$. The connections are real Lorentz vectors, each with two transverse polarisations after the free Maxwell/Yang–Mills gauge redundancy is fixed, so the vector content carries $4\times2=8$ polarisations. The doublet has four real scalar components, which can be written as
+The symmetric-phase field content is four massless connections $W_{1},W_{2},W_{3},B$ and one complex doublet $H=(H_{+},H_{0})^T$. The connections are real Lorentz vectors, each with two transverse polarisations after the free Maxwell/Yang–Mills gauge redundancy is fixed, so the vector content carries $4\times2=8$ polarisations. The doublet has four real scalar components, which can be written as
 
 $$
 H=\frac{1}{\sqrt2}\begin{pmatrix}\phi_1+i\phi_2\\ \phi_3+i\phi_4\end{pmatrix}.
@@ -77,10 +80,10 @@ where the three $\pi_a$ are the Goldstone fields and $h$ is the radial fluctuati
 The gauge-field sector reorganises at the same time. The charged combinations
 
 $$
-W^\pm_\mu=\frac{W_{1,\mu}\mp iW_{2,\mu}}{\sqrt2}
+W_{\pm,\mu}=\frac{W_{1,\mu}\mp iW_{2,\mu}}{\sqrt2}
 $$
 
-have mass $M_W=gv/2$. The neutral combinations are rotated by
+have mass $M_W=\hat g\,v/2$. The neutral combinations are rotated by
 
 $$
 \begin{pmatrix}Z_\mu\\ A_\mu\end{pmatrix}
@@ -91,15 +94,15 @@ $$
 \tan\theta_W=\frac{g_{\mathrm Y}}{g},
 $$
 
-with $M_Z=\sqrt{g^2+g_{\mathrm Y}^2}v/2$ and $M_A=0$. The photon is the unbroken combination associated with $Q=T_3+Y$; the $Z$ is the massive orthogonal combination. The four connections are the same four fields before and after the rotation, but the mass eigenbasis is the natural basis for the broken-phase content.
+with $M_Z=\sqrt{\hat g^2+\hat g_{\mathrm Y}^2}\,v/2$ and $M_A=0$. The photon is the unbroken combination associated with $Q=T_3+Y$; the $Z$ is the massive orthogonal combination. The four connections are the same four fields before and after the rotation, but the mass eigenbasis is the natural basis for the broken-phase content.
 
 ## Counting Polarizations and the Little Group
 
-A massless vector in four dimensions has two physical polarisations because the little group is $\mathrm{SO}(2)$; a massive vector has three because the little group is $\mathrm{SO}(3)$. This distinction is the source of the degree-of-freedom balance. Before breaking, each of the four connections is massless, so the vector count is $4\times2=8$. After breaking, $W^+$, $W^-$ and $Z$ are massive and each carries three polarisations; the photon remains massless and carries two. Thus the vector count is $3\times3+2=11$, and one physical scalar $h$ remains, for a total of $12$.
+A massless vector in four dimensions has two physical polarisations because the little group is $\mathrm{SO}(2)$; a massive vector has three because the little group is $\mathrm{SO}(3)$. This distinction is the source of the degree-of-freedom balance. Before breaking, each of the four connections is massless, so the vector count is $4\times2=8$. After breaking, $W_{+}$, $W_{-}$ and $Z$ are massive and each carries three polarisations; the photon remains massless and carries two. Thus the vector count is $3\times3+2=11$, and one physical scalar $h$ remains, for a total of $12$.
 
 The three Goldstones account for the three longitudinal polarisations gained by the massive vectors. In the high-energy limit $E\gg M_W$, the longitudinal polarisation vector of a massive vector behaves as $\epsilon_{L,\mu}(p)\simeq p_{\mu}/M_W+\cdots$; the Goldstone equivalence theorem relates the amplitude with external longitudinal vectors to the amplitude with external Goldstone fields. This is why the scalar doublet has four real components before breaking and why only one physical scalar remains after breaking: three scalar components are absorbed, one stays. The count is not a bookkeeping convention; it is the matching of physical polarisations across the phase transition.
 
-The photon masslessness is protected by the unbroken $\mathrm{U}(1)_{\mathrm{em}}$ and by the vacuum alignment $QH_0=0$. In the neutral mass matrix the determinant is proportional to $g^2g_{\mathrm Y}^2-g^2g_{\mathrm Y}^2=0$, so one eigenvalue is exactly zero for any $g,g_{\mathrm Y}$ and any $v$. The massless eigenvector is $A_\mu=\sin\theta_W W_{3,\mu}+\cos\theta_W B_\mu$, and its coupling to the charged $W^\pm$ is $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$. No spin-half field is needed to protect the photon mass; the protection is the residual gauge symmetry of the scalar vacuum.
+The photon masslessness is protected by the unbroken $\mathrm{U}(1)_{\mathrm{em}}$ and by the vacuum alignment $QH_0=0$. In the neutral mass matrix the determinant is proportional to $g^2g_{\mathrm Y}^2-g^2g_{\mathrm Y}^2=0$, so one eigenvalue is exactly zero for any $g,g_{\mathrm Y}$ and any $v$. The massless eigenvector is $A_\mu=\sin\theta_W W_{3,\mu}+\cos\theta_W B_\mu$, and its coupling to the charged $W_{\pm}$ is $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$. No spin-half field is needed to protect the photon mass; the protection is the residual gauge symmetry of the scalar vacuum.
 
 ## What Is Physical Content and What Is Bookkeeping
 
@@ -115,7 +118,7 @@ The parent Standard Model has the same broken electroweak content plus the QCD s
 
 ## Checks on the Broken Content
 
-First, the vector field count is four: $A$, $Z$, $W^+$ and $W^-$. Second, the massive vector count is three and the massless vector count is one. Third, the scalar content is one complex doublet, equivalently four real components, of which three are eaten and one remains. Fourth, the degree-of-freedom count is $8+4=12$ before breaking and $9+2+1=12$ after breaking. Fifth, the photon is exactly massless because $QH_0=0$ and the neutral mass matrix has a zero eigenvalue. Sixth, there is no spin-half field, no colour field and no second scalar multiplet. These checks can be made directly from the field list and the mass matrix; they do not depend on any loop calculation or on the value of $\lambda$. The broken-phase content is therefore fixed entirely by the gauge group, the scalar representation and the choice of vacuum.
+First, the vector field count is four: $A$, $Z$, $W_{+}$ and $W_{-}$. Second, the massive vector count is three and the massless vector count is one. Third, the scalar content is one complex doublet, equivalently four real components, of which three are eaten and one remains. Fourth, the degree-of-freedom count is $8+4=12$ before breaking and $9+2+1=12$ after breaking. Fifth, the photon is exactly massless because $QH_0=0$ and the neutral mass matrix has a zero eigenvalue. Sixth, there is no spin-half field, no colour field and no second scalar multiplet. These checks can be made directly from the field list and the mass matrix; they do not depend on any loop calculation or on the value of $\lambda$. The broken-phase content is therefore fixed entirely by the gauge group, the scalar representation and the choice of vacuum.
 
 ## Standing
 
@@ -123,7 +126,7 @@ This is the broken-phase content of the Standard Model's electroweak sector with
 
 ## Checks
 
-1. Four vectors: $A,Z,W^+,W^-$.
+1. Four vectors: $A,Z,W_{+},W_{-}$.
 2. Three massive vectors and one massless photon.
 3. One complex doublet, four real components.
 4. Three Goldstones eaten, one Higgs remains.
@@ -133,7 +136,7 @@ This is the broken-phase content of the Standard Model's electroweak sector with
 
 ## Summary
 
-The broken-phase content is four vector fields, three Goldstones and one physical Higgs. The doublet's four real components are the three Goldstones plus the radial Higgs; the three Goldstones become the longitudinal polarisations of $W^\pm$ and $Z$.
+The broken-phase content is four vector fields, three Goldstones and one physical Higgs. The doublet's four real components are the three Goldstones plus the radial Higgs; the three Goldstones become the longitudinal polarisations of $W_{\pm}$ and $Z$.
 
 The degree-of-freedom count is $12$ before and $12$ after. The model contains no spin-half, colour or gluon content.
 
@@ -141,7 +144,7 @@ The degree-of-freedom count is $12$ before and $12$ after. The model contains no
 
 | Symbol | Meaning |
 |---|---|
-| $A_\mu$, $Z_\mu$, $W^\pm_\mu$ | Broken-basis vectors |
+| $A_\mu$, $Z_\mu$, $W_{\pm,\mu}$ | Broken-basis vectors |
 | $H$ | Complex scalar doublet |
 | $h$ | Physical scalar |
 | $\xi_\pm$, $\xi_0$ | Goldstone fields |

@@ -1,5 +1,6 @@
 # __A Bound Is Not an Error Bar: The Weight at $1/\alpha_4\to0$__
 
+
 ----> <a href="../articles_physics_simplified/a-bound-is-not-an-error-bar-the-weight-above-strong-coupling_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
@@ -32,7 +33,7 @@ only nonperturbative effect. It is the phase's arithmetic at its own coupling, a
 that the corpus holds on one number.
 
 **Standing.** Eleven rows, seven vertex types, ten constants. The only constant with a value is $\alpha_4$, and its
-value is the imported one: $0.0581$ at $M_X$, $0.0135$ at $M_P$, so $1/\alpha_4$ runs from $17.2$ to $74.2$.
+value is the imported one: $0.0581$ at $M_X$, $0.0132$ at $m_P$, so $1/\alpha_4$ runs from $17.2$ to $75.9$.
 Everything numeric below is a function of that single import. $b_0=34/3$ is computed from the content; the weight's
 exponent is $2\pi/\alpha_4=8\pi^2/g_4^2$, which is the same imported number in another dress. The phase's other nine
 constants have no values, and no statement in this article uses one.
@@ -67,11 +68,11 @@ orders of magnitude in the smallest term.
 | theory | coupling at the reference scale | $1/\alpha$ | optimal order $n_*$ | smallest term $e^{-1/\alpha}$ |
 |---|---|---|---|---|
 | the phase at $M_X$ | $\alpha_4=0.0581$ | $17.2$ | $17$ | $2\times10^{-8}$ |
-| the phase at $M_P$ | $\alpha_4=0.0135$ | $74.2$ | $74$ | $\approx10^{-32}$ |
+| the phase at $m_P$ | $\alpha_4=0.0132$ | $75.9$ | $76$ | $\approx10^{-33}$ |
 | QCD at $m_Z$ | $\alpha_s=0.1179$ | $8.5$ | $8.5$ | $2.1\times10^{-4}$ |
 
 Read down the last column and the phase's advantage is visible: at the matching scale its best possible accuracy is
-four orders better than QCD's at the $Z$ pole, and at the Planck scale it is twenty-eight orders better. This is
+four orders better than QCD's at the $Z$ pole, and at the Planck scale it is twenty-nine orders better. This is
 asymptotic freedom doing for the *accuracy* of the expansion what it already did for the *size of the coupling*.
 
 **The remainder is a statement about a truncation, not about the theory.** It says: if you stop at order $n$, the
@@ -101,12 +102,12 @@ is $\pi$.
 | where | $\alpha_4$ | $2\pi/\alpha_4$ | weight | orders below unity |
 |---|---|---|---|---|
 | the phase at $M_X$ | $0.0581$ | $108$ | $9.0\times10^{-48}$ | $47$ |
-| the phase at $M_P$ | $0.0135$ | $465$ | $7.4\times10^{-203}$ | $202$ |
+| the phase at $m_P$ | $0.0132$ | $477$ | $1.0\times10^{-207}$ | $207$ |
 | QCD at $m_Z$ | $0.1179$ | $53$ | $7.5\times10^{-24}$ | $23$ |
 | the corner's endpoint, $\alpha_4\to\infty$ | $\infty$ | $0$ | $1$ | $0$ |
 
 The phase's weight at $M_X$ is twenty-four orders below QCD's at the $Z$ pole; at the Planck scale it is a hundred
-and seventy-nine orders below it. The tunnelling sector of the phase is not merely small. At the energies where the
+and eighty-three orders below it. The tunnelling sector of the phase is not merely small. At the energies where the
 phase is used it is beyond any conceivable suppression.
 
 **What the weight bounds.** The winding sectors exist: $\pi_3(\mathrm{SU}(4))=\mathbb{Z}$, so there are configurations
@@ -152,11 +153,11 @@ None of the three is an arithmetic mistake. Each is a mistake about which questi
 
 ## Which Instrument the Phase Can Use Where
 
-**In the window, the loop is the useful one.** From $M_X$ to $M_P$ the coupling is weak, the optimal order is
-between $17$ and $74$, and the remainder ranges from $1.85\%$ down to $0.43\%$. Every tree-level statement of the
+**In the window, the loop is the useful one.** From $M_X$ to $m_P$ the coupling is weak, the optimal order is
+between $17$ and $76$, and the remainder ranges from $1.85\%$ down to $0.42\%$. Every tree-level statement of the
 phase is priced by it, and it is the only printed error bar the phase owns.
 
-**In the window, the bound is the reassuring one.** The weight falls from $10^{-47}$ to $10^{-202}$, so the
+**In the window, the bound is the reassuring one.** The weight falls from $10^{-47}$ to $10^{-207}$, so the
 nonperturbative sector that the phase cannot compute is provably negligible at every scale where the phase is used.
 That is a stronger statement than the loop can make, and it is available for exactly the reason the loop is not: the
 weight does not need a series to exist.
@@ -206,29 +207,29 @@ the two numbers are thirty-nine orders apart rather than seventeen.
 
 We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 
-The window is $M_{\mathrm{VR}}$ to $M_P$, and the weight is a different number at every scale in it.
+The window is $M_{\mathrm{VR}}$ to $m_P$, and the weight is a different number at every scale in it.
 
 | scale | $1/\alpha_4$ | $2\pi/\alpha_4$ | weight | decades |
 |---|---|---|---|---|
 | $M_{\mathrm{VR}}=8.169\times10^{-15}$ | $17.3$ | $109$ | $6\times10^{-48}$ | $-47$ |
 | $M_X=7.516\times10^{-15}$ | $17.2$ | $108$ | $9.0\times10^{-48}$ | $-47$ |
 | $3.268\times10^{-10}$ | $36.4$ | $229$ | $\approx10^{-99}$ | $-99$ |
-| $M_P=0.3987$ | $74.2$ | $466$ | $8\times10^{-203}$ | $-202$ |
+| $m_P=1$ | $75.9$ | $477$ | $1.0\times10^{-207}$ | $-207$ |
 
 The third row is computed from the one-loop running with $b_0=34/3$ and is included only to show the middle of the
 window; the two ends are the corpus's own evaluations, and the note rounds them to the range $10^{-47}$ to
-$10^{-202}$. The weight at $M_{\mathrm{VR}}$ is a little smaller than at $M_X$ because the coupling is a little
+$10^{-207}$. The weight at $M_{\mathrm{VR}}$ is a little smaller than at $M_X$ because the coupling is a little
 smaller there and the exponent is one over the coupling, which is the only place in this article where the sign of a
 small difference matters.
 
 **What the table shows that a single number does not.** The weight is not a constant of the phase. It is a function
-of the scale, and it moves by a hundred and fifty-five orders across a window in which the coupling moves by a factor
+of the scale, and it moves by a hundred and sixty orders across a window in which the coupling moves by a factor
 of four. That is the exponential's doing: a factor of four in $1/\alpha_4$ is a factor of four in the exponent, and a
-factor of four in an exponent of two hundred is a hundred and fifty orders.
+factor of four in an exponent of two hundred is a hundred and sixty orders.
 
 **The consequence for the corpus's prose.** Any sentence of the form "the phase's instantons are negligible" is
 scale-free only because the weight is negligible at *every* scale in the window. At $M_{\mathrm{VR}}$ it is
-$10^{-47}$; at $M_P$ it is $10^{-202}$. The statement is true everywhere and its margin is not uniform, and the table
+$10^{-47}$; at $m_P$ it is $10^{-207}$. The statement is true everywhere and its margin is not uniform, and the table
 is the honest way to say so.
 
 ## The Two Instruments Cannot See Each Other
@@ -261,7 +262,7 @@ The limit $1/\alpha_4\to0$ is the strong-coupling corner, and the two instrument
 
 | $1/\alpha_4$ | remainder $\alpha_4/\pi$ | floor $e^{-1/\alpha_4}$ | weight $e^{-2\pi/\alpha_4}$ | what survives |
 |---|---|---|---|---|
-| $74$ (at $M_P$) | $0.43\%$ | $10^{-32}$ | $10^{-202}$ | both, and both tiny |
+| $76$ (at $m_P$) | $0.42\%$ | $10^{-33}$ | $10^{-207}$ | both, and both tiny |
 | $17$ (at $M_X$) | $1.85\%$ | $10^{-8}$ | $10^{-47}$ | both, and both small |
 | $1$ | $32\%$ | $0.37$ | $0.0019$ | neither, cleanly |
 | $0$ | divergent | $1$ | $1$ | only a trivial bound |
@@ -286,8 +287,8 @@ because a bound that is never taken to its limit is a number without a domain.
 
 Everything above is generic. What makes it the phase's arithmetic is where the phase's own coupling sits.
 
-**The window is weakly coupled throughout.** $1/\alpha_4$ runs from $17.2$ to $74.2$, so the remainder runs from
-$1.85\%$ to $0.43\%$ and the floor from $10^{-8}$ to $10^{-32}$. At no scale in the window is either instrument near
+**The window is weakly coupled throughout.** $1/\alpha_4$ runs from $17.2$ to $75.9$, so the remainder runs from
+$1.85\%$ to $0.42\%$ and the floor from $10^{-8}$ to $10^{-33}$. At no scale in the window is either instrument near
 its edge.
 
 **The practical consequence.** Every tree-level statement of the phase — the eleven rows, the seven vertex types,
@@ -330,7 +331,7 @@ truncate.
 
 ## Further Reading
 
-- [The Primordial Coupling: $b_0=34/3$, Asymptotic Freedom, and $\alpha_4$ Falling to $0.0135$](the-primordial-coupling.html). The import, the running, and the $1.85\%$ this article reads as a remainder.
+- [The Primordial Coupling: $b_0=34/3$, Asymptotic Freedom, and $\alpha_4$ Falling to $0.0132$](the-primordial-coupling.html). The import, the running, and the $1.85\%$ this article reads as a remainder.
 - [Asymptotic But Not Convergent: Why $\alpha_s/\pi$ Is a Weight and Not a Remainder](asymptotic-but-not-convergent-why-alpha-s-over-pi-is-a-weight-and-not-a-remainder.html). QCD's version of the series: the factorial growth, the optimal order, and why the smallest term is the best accuracy available.
 - [The One Error Bar the Phase Cannot Own: $\alpha_4/\pi$ and the Number It Was Matched To](the-one-error-bar-the-phase-cannot-own.html). Why the phase can print a remainder at all, and whose measurement it rests on.
 - [The Dilute Instanton Gas Above $M_{\mathrm{VR}}$: No Condensate, a Quantised Helicity, and a Trace That Stays Zero](the-dilute-instanton-gas-above-m-c-no-condensate-a-quantised-helicity-and-a-trace-that-stays-zero.html). Why the weight does not become a gas.

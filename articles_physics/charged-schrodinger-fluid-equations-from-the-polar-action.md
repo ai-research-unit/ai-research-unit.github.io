@@ -1,4 +1,6 @@
 # __The Charged Schrödinger Fluid from the Polar Action: The Connection Shifts the Potential and Not the Continuity__
+**Charge convention.** Charges are dimensionless Original Planck charges with $\epsilon_0=1$; the elementary charge magnitude is $e^{2}=\alpha_u=1/861.023$, the Coulomb potential is $e/r$, the force is $e_1e_2/r^2$, and the electron carries $-e$. The charge/coupling letter $q$ is signed as stated on the page: $q=Qe$ where the page uses the electric-charge sign, and $q=-Qe$ where it uses the opposite coupling sign.
+
 
 ----> <a href="../articles_physics_simplified/charged-schrodinger-fluid-equations-from-the-polar-action_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
@@ -23,17 +25,17 @@ What the coupling does not do. It does not touch the scale's gradient energy, so
 
 The conventions are the free polar companion's, restated for the coupled article. The algebra is $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ with $e_t=1$ and $\vec e_{\imath}^{2}=-e_t$; $i$ central; $^{*}$ Hermitian and $^{\natural}$ quaternionic conjugation; $\mathrm{Sc}$ the coefficient of $e_t$; the pairing $\mathrm{Sc}(\cdot^{*}\cdot)$. The word is $\Xi=\varrho\,e^{i\theta_{\mathrm{pha}}}$, the free field's, with $\rho=\varrho^{2}$ the density; the proper and charge densities coincide.
 
-The connection. $\tilde A_\Phi=i\omicron_{\mathrm{pot}}e_t+\vec A$ with $\omicron_{\mathrm{pot}}$ and $\vec A$ real, the coupling is $ϙ$ with $q=-ϙ$, and the covariant derivative is
+The connection. $\tilde A_\Phi=i\omicron_{\mathrm{pot}}e_t+\vec A$ with $\omicron_{\mathrm{pot}}$ and $\vec A$ real, the coupling is $q$ with $q=-q$, and the covariant derivative is
 
 $$
-\tilde\nabla_{\mathrm{gco},\Phi}=\tilde\nabla_\Phi+2\pi i\,ϙ\tilde A_\Phi,
+\tilde\nabla_{\mathrm{gco},\Phi}=\tilde\nabla_\Phi+2\pi i\,q\tilde A_\Phi,
 \qquad
-D_{t'}=\partial_{t'}-2\pi i\,ϙ\omicron_{\mathrm{pot}},
+D_{t'}=\partial_{t'}-2\pi i\,q\omicron_{\mathrm{pot}},
 \qquad
-D_{\imath}=\partial_{\imath}+2\pi i\,ϙA_{\imath}.
+D_{\imath}=\partial_{\imath}+2\pi i\,qA_{\imath}.
 $$
 
-The mechanical momentum is $\vec\pi=\vec p-q\vec A$ and the mechanical energy is $\mathcal E=E-q\omicron_{\mathrm{pot}}$, the same charge $q=-ϙ$ in both slots, so that both are invariant under the gauge map. The local transformation is $\digamma_{\mathrm{cph}}=\exp(2\pi iϙ\Gamma)$ with $\Gamma$ real, and $\tilde A_\Phi\mapsto\tilde A_\Phi-\partial\Gamma$.
+The mechanical momentum is $\vec\pi=\vec p-q\vec A$ and the mechanical energy is $\mathcal E=E-q\omicron_{\mathrm{pot}}$, the same charge $q=-q$ in both slots, so that both are invariant under the gauge map. The local transformation is $\digamma_{\mathrm{cph}}=\exp(2\pi iq\Gamma)$ with $\Gamma$ real, and $\tilde A_\Phi\mapsto\tilde A_\Phi-\partial\Gamma$.
 
 The two settings. In the **constant setting** the connection's coefficients are constants and its only slot is the energy; in the **operator setting** it sits in the spatial derivatives as well. The fluid equations need the second, and §*The Action in the Word* states it. Where a closed form is quoted from the polar companion, the setting is named.
 
@@ -44,7 +46,7 @@ The action. The polar companion's functional is
 $$
 S=\int\mathrm{d}t'\,\mathrm{d}^{3}x\;\mathrm{Sc}\Bigl[\frac{i}{4\pi}\bigl(\Xi^{*}\partial_{t'}\Xi-(\partial_{t'}\Xi^{*})\Xi\bigr)
 -\frac{1}{8\pi^{2}\nu_m}\sum_{\imath\in\{x,y,z\}}\bigl(D_{\imath}\Xi\bigr)^{*}\bigl(D_{\imath}\Xi\bigr)
-+ϙ\omicron_{\mathrm{pot}}\,\Xi^{*}\Xi\Bigr],
++q\omicron_{\mathrm{pot}}\,\Xi^{*}\Xi\Bigr],
 $$
 
 and the connection enters in two places, both of them covariant derivatives or algebraic.
@@ -52,7 +54,7 @@ and the connection enters in two places, both of them covariant derivatives or a
 The bracket, and the one place the connection can go. Because the word is invertible,
 
 $$
-\mathcal A_{\mathrm{gco},\imath}=\Xi^{-1}D_{\imath}\Xi=\mathcal A_{\imath}+2\pi i\,ϙA_{\imath},
+\mathcal A_{\mathrm{gco},\imath}=\Xi^{-1}D_{\imath}\Xi=\mathcal A_{\imath}+2\pi i\,qA_{\imath},
 $$
 
 and the addition is a **central imaginary number**. The bracket is one complex number, and a central imaginary addition has one place to go: it joins the phase gradient and reaches neither the scale nor the amplitude. The polar companion's sentence is that the connection is a shift and not a factor, and here it is the statement that fixes everything below.
@@ -90,9 +92,9 @@ Three statements, and each is a warrant.
 
 *The continuity equation survives the coupling.* The connection enters the phase's coefficients and the equation is a divergence of those coefficients, so the coupling cannot destroy it. This is exact and it is the reason the charged Schrödinger fluid keeps its density.
 
-*The velocity is the mechanical momentum and not the canonical one.* The action decides this: the phase's gradient appears only in the combination $\vec\nabla_\Phi\theta_{\mathrm{pha}}+2\piϙ\vec A$, so the conjugate momentum is the mechanical momentum. The split of the momentum into a canonical and a kinetic half, which the fluid article states, is therefore a statement about the chart's gradient basis and not a dynamical fact.
+*The velocity is the mechanical momentum and not the canonical one.* The action decides this: the phase's gradient appears only in the combination $\vec\nabla_\Phi\theta_{\mathrm{pha}}+2\piq\vec A$, so the conjugate momentum is the mechanical momentum. The split of the momentum into a canonical and a kinetic half, which the fluid article states, is therefore a statement about the chart's gradient basis and not a dynamical fact.
 
-*The continuity equation is chargeless.* Nothing in it refers to $ϙ$ except through $\vec v$, and $\vec v$ is what the flow is. A reader who expects the coupling to appear as a source term in continuity will not find one, and the reason is the type of the addition: a central scalar cannot source a real divergence.
+*The continuity equation is chargeless.* Nothing in it refers to $q$ except through $\vec v$, and $\vec v$ is what the flow is. A reader who expects the coupling to appear as a source term in continuity will not find one, and the reason is the type of the addition: a central scalar cannot source a real divergence.
 
 ## The Variation: The Scale Equation Keeps Madelung's Quantum Potential
 
@@ -219,14 +221,14 @@ The coupled polar action of the Schrödinger field varies into the charged fluid
 | symbol | meaning |
 | --- | --- |
 | $\tilde A_\Phi=i\omicron_{\mathrm{pot}}e_t+\vec A$ | external connection, real components |
-| $ϙ$, $q=-ϙ$ | coupling; $q$ the electric charge of the older convention |
+| $q$, $q=-q$ | coupling; $q$ the electric charge of the older convention |
 | $D_{\imath}$, $D_{t'}$ | covariant derivatives |
 | $\vec\pi=\vec p-q\vec A$ | mechanical momentum; the velocity is $\vec\pi/m$ |
-| $\mathcal A_{\mathrm{gco},\imath}$ | $\Xi^{-1}D_{\imath}\Xi=\mathcal A_{\imath}+2\pi iϙA_{\imath}$ |
+| $\mathcal A_{\mathrm{gco},\imath}$ | $\Xi^{-1}D_{\imath}\Xi=\mathcal A_{\imath}+2\pi iqA_{\imath}$ |
 | $V_{\mathrm{gco}}$ | shifted potential |
 | $\varkappa=-q$ | coupling in the fluid's letters |
 | $\vec\omega=\vec\nabla_\Phi\times\vec v$ | vorticity; equals $\varkappa\vec B/m$ identically |
-| $\digamma_{\mathrm{cph}}$ | $\exp(2\pi iϙ\Gamma)$, the local phase transformation |
+| $\digamma_{\mathrm{cph}}$ | $\exp(2\pi iq\Gamma)$, the local phase transformation |
 | $Q$ | Madelung's quantum potential, charge-blind |
 
 ## Further Reading

@@ -44,7 +44,7 @@ mass for the trace direction, and it has three sources:
 ### 5. The identity that ties the two languages
 
 $$
-\delta\mu_{s}^{\mathrm{eff}}=\tfrac14\,\delta M^{2}_{\mathrm{tr}},
+\delta\mu_{\mathrm{eff},s}=\tfrac14\,\delta M^{2}_{\mathrm{tr}},
 $$
 
 with the factor four equal to $\operatorname{tr}\mathbb 1$ — the same four as in the tree split. So "does the

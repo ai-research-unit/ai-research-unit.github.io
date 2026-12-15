@@ -26,10 +26,10 @@ Deleting the photon and charged leptons from QCD+QED leaves the gluon octet and 
 Deleting the gluon from QCD+QED leaves the photon and nine charged species (six quarks as colour singlets, three charged leptons): 10 parameters ($e$ + nine masses; no theta term because $\mathrm{U}(1)$ has no instantons). It is a screening theory with $b_{\mathrm{em}}$ positive.
 
 ### 4. Standard Model neighbour
-The Standard Model adds $W^\pm,Z$, the $\mathrm{SU}(2)_L$ and hypercharge factors, the complex scalar doublet and its potential, Yukawa couplings, the Higgs boson, the three neutrinos, and the CKM matrix. Deleting exactly those — $Z,W$ and their terms, weak vertices, the scalar and symmetry-breaking/Higgs block, the $h\bar ff$ terms, neutrinos and CKM — returns QCD+QED. The Standard Model keeps its full content and all its articles; QCD+QED is a particular case of it.
+The Standard Model adds $W_{\pm},Z$, the $\mathrm{SU}(2)_L$ and hypercharge factors, the complex scalar doublet and its potential, Yukawa couplings, the Higgs boson, the three neutrinos, and the CKM matrix. Deleting exactly those — $Z,W$ and their terms, weak vertices, the scalar and symmetry-breaking/Higgs block, the $h\bar ff$ terms, neutrinos and CKM — returns QCD+QED. The Standard Model keeps its full content and all its articles; QCD+QED is a particular case of it.
 
 ### 5. Counts and limits
-$8+1=9$ gauge fields in QCD+QED; $9+3=12$ in the Standard Model (adding $W^\pm,Z$). Parameter differences: $12-8=4$ (photon coupling + three charged-lepton masses); $12-10=2$ ($g_s+\theta_{\mathrm{QCD}}$); $19-12=7$ (electroweak couplings, CKM, Higgs parameters). Setting $e=0$ gives QCD; setting $g_s=0$ gives QED; decoupling weak/Higgs returns QCD+QED.
+$8+1=9$ gauge fields in QCD+QED; $9+3=12$ in the Standard Model (adding $W_{\pm},Z$). Parameter differences: $12-8=4$ (photon coupling + three charged-lepton masses); $12-10=2$ ($g_s+\theta_{\mathrm{QCD}}$); $19-12=7$ (electroweak couplings, CKM, Higgs parameters). Setting $e=0$ gives QCD; setting $g_s=0$ gives QED; decoupling weak/Higgs returns QCD+QED.
 
 
 ### 6. Additional review points
@@ -56,7 +56,7 @@ The full article builds the inclusion and limit table for all neighbouring theor
 **Place in the category.** The detailed cases are in The Particular Cases of QCD+QED, The Pure Yang–Mills Case, and The Quantum Electrodynamics Case. The parent is The Complete Lagrangian Density of the Standard Model. The parent limits are obtained by setting the other coupling to zero, and the boundary statements above identify which fields and parameters are deleted.
 
 ## Five-Sentence Summary
-Pure QCD keeps the gluon octet and six quarks with 8 parameters, while pure QED keeps the photon and nine charged species with 10 parameters. QCD+QED unites them with 9 gauge fields, 9 charged fermions and 12 parameters, no scalar and no weak/Higgs/neutrino/CKM content. The Standard Model adds $W^\pm,Z$, the scalar doublet, Yukawa terms, neutrinos and the CKM matrix, bringing the count to 12 gauge fields and 19 parameters. Deleting those additions from the Standard Model returns exactly QCD+QED. The Standard Model remains intact with its full Lagrangian and all its articles.
+Pure QCD keeps the gluon octet and six quarks with 8 parameters, while pure QED keeps the photon and nine charged species with 10 parameters. QCD+QED unites them with 9 gauge fields, 9 charged fermions and 12 parameters, no scalar and no weak/Higgs/neutrino/CKM content. The Standard Model adds $W_{\pm},Z$, the scalar doublet, Yukawa terms, neutrinos and the CKM matrix, bringing the count to 12 gauge fields and 19 parameters. Deleting those additions from the Standard Model returns exactly QCD+QED. The Standard Model remains intact with its full Lagrangian and all its articles.
 
 ## The One-Sentence Version
 QCD+QED is the union of pure QCD and pure QED with twelve parameters, and the Standard Model is QCD+QED plus the weak, Higgs, neutrino and CKM content.

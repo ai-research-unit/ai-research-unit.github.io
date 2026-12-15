@@ -10,7 +10,7 @@
 **The answer.**
 
 $$
-\boxed{\;\text{the coefficient's value is the parent's, so the running, the nine e-folds and }\alpha_{4}(M_{X})=0.058,\ \alpha_{4}(M_{P})=0.0135\text{ are the parent's; the case changes none of them, and the mass ratio is not a running quantity.}\;}
+\boxed{\;\text{the coefficient's value is the parent's, so the running, the nine e-folds and }\alpha_{4}(M_{X})=0.058,\ \alpha_{4}(M_{P})=0.0132\text{ are the parent's; the case changes none of them, and the mass ratio is not a running quantity.}\;}
 $$
 
 **The three objects, kept apart.** The running coefficient is a number in a differential equation for a gauge coupling. The nine e-folds are the integral of that equation over the interval. The mass ratio is an eigenvalue ratio of a field-dependent matrix. The third is not obtained from the first two, and the case's contribution to the subject is precisely that separation.
@@ -45,7 +45,7 @@ The coupling falls with increasing $\mu$ because $b_{0}>0$. The formula is the p
 
 ## The Three Numbers
 
-**$\alpha_{4}(M_{X})=0.058$ and $\alpha_{4}(M_{P})=0.0135$.** Two values of the running coupling, at the two ends of the interval. They are the parent's, and the case's deletion does not move them, because $b_{0}$ is the parent's and the initial condition is the parent's.
+**$\alpha_{4}(M_{X})=0.058$ and $\alpha_{4}(M_{P})=0.0132$.** Two values of the running coupling, at the two ends of the interval. They are the parent's, and the case's deletion does not move them, because $b_{0}$ is the parent's and the initial condition is the parent's.
 
 **The nine e-folds.** The integral of the beta function over the interval, $9$ in the parent's units: a factor $e^{9}$ in the scale for a fixed change in $1/\alpha$. The count is a property of $b_{0}$ and of the interval's length, and both are the parent's.
 
@@ -109,7 +109,7 @@ The coupling falls with increasing $\mu$ because $b_{0}>0$. The formula is the p
 
 **Why the number is robust and the reason it is.** The count follows from $b_{0}$, which the deletion does not move, and from the two endpoints, which are the parent's inputs. A reader who suspects the Yukawa sector influences it should note the direction of influence: the Yukawa enters the gauge coefficient at two loops, so a change to it moves the ninth e-fold's last digits and not the count.
 
-**The comparison a reader will want.** Between the two ends the coupling falls by the factor the parent's two values record, $0.058\to0.0135$, and the fall is the integral of the beta function. The two statements — the factor and the count — are the same information in two forms, and the article uses the count when it talks about the phase's length and the values when it talks about its strength.
+**The comparison a reader will want.** Between the two ends the coupling falls by the factor the parent's two values record, $0.058\to0.0132$, and the fall is the integral of the beta function. The two statements — the factor and the count — are the same information in two forms, and the article uses the count when it talks about the phase's length and the values when it talks about its strength.
 
 **What the count is not.** It is not a duration, a temperature, or a redshift: the phase has no clock except the scale, and the e-fold count is the scale's logarithm. A reader who converts it into a time must supply the relation between scale and time, which the action does not supply — the same absence the thermodynamic article names when it says the temperature is an input.
 
@@ -127,14 +127,14 @@ The coupling falls with increasing $\mu$ because $b_{0}>0$. The formula is the p
 2. The one-loop solution is $\alpha_{4}(\mu)=\alpha_{4}(\mu_{0})/(1+\frac{b_{0}}{2\pi}\alpha_{4}(\mu_{0})\ln(\mu/\mu_{0}))$.
 3. $b_{0}>0$, so the coupling falls with increasing $\mu$.
 4. The one-loop pole lies at $5.56\times10^{-19}$, below $M_{\mathrm{VR}}$, outside the formula's domain.
-5. $\alpha_{4}(M_{X})=0.058$ and $\alpha_{4}(M_{P})=0.0135$ are the parent's and do not move.
+5. $\alpha_{4}(M_{X})=0.058$ and $\alpha_{4}(M_{P})=0.0132$ are the parent's and do not move.
 6. The nine e-folds follow from $b_{0}$ and the interval, both the parent's.
 7. The mass ratio contains no scale: $y$ cancels and $\Xi_{0}$'s eigenvalues are fixed by tracelessness.
 8. The case does not compute the renormalized mass running and says so.
 
 ## Summary
 
-The coefficient is for the running: it fixes the beta function, the one-loop solution, the two values $\alpha_{4}(M_{X})=0.058$ and $\alpha_{4}(M_{P})=0.0135$, and the nine e-folds. All of those are the parent's, because $b_{0}$ counts content and the case changes no content. The mass ratio is a different object: it is scale-free, it is fixed by tracelessness and by the direction, and it is not obtained from the running. Keeping the two apart is the case's contribution at this stage.
+The coefficient is for the running: it fixes the beta function, the one-loop solution, the two values $\alpha_{4}(M_{X})=0.058$ and $\alpha_{4}(M_{P})=0.0132$, and the nine e-folds. All of those are the parent's, because $b_{0}$ counts content and the case changes no content. The mass ratio is a different object: it is scale-free, it is fixed by tracelessness and by the direction, and it is not obtained from the running. Keeping the two apart is the case's contribution at this stage.
 
 ## Summary of Notation
 

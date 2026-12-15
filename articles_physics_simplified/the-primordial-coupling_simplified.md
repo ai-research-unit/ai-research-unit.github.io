@@ -1,11 +1,12 @@
-# __The Primordial Coupling: $b_0=\tfrac{34}{3}$, Asymptotic Freedom, and $\alpha_4$ Falling to $0.0135$ (One Loop, One Imported Number) (simplified)__
+# __The Primordial Coupling: $b_0=\tfrac{34}{3}$, Asymptotic Freedom, and $\alpha_4$ Falling to $0.0132$ (One Loop, One Imported Number) (simplified)__
+
 
 ----> <a href="../articles_physics/the-primordial-coupling.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** Above $M_{\mathrm{VR}}$ the one coupling of the model runs with coefficient $b_0=\tfrac{34}{3}=11.333$ — positive, so the primordial phase is asymptotically free and the coupling falls as the scale rises, from $\alpha_4(M_X)=0.058$ to $\alpha_4(M_P)=0.0135$ — and this is the first place in the corpus where the same coupling is integrated upward instead of fixed from below.
+**Claim.** Above $M_{\mathrm{VR}}$ the one coupling of the model runs with coefficient $b_0=\tfrac{34}{3}=11.333$ — positive, so the primordial phase is asymptotically free and the coupling falls as the scale rises, from $\alpha_4(M_X)=0.058$ to $\alpha_4(m_P)=0.0132$ — and this is the first place in the corpus where the same coupling is integrated upward instead of fixed from below.
 
-**In plain terms.** A force's strength is not a constant: it depends on the energy of the probe, and the one-loop coefficient $b_0$ says which way it drifts — positive $b_0$ means it weakens as the energy rises. That behaviour is *asymptotic freedom*, and it is what QCD's strong force does. This article computes $b_0$ for the model's high-energy phase, gets $b_0=\tfrac{34}{3}>0$, and runs the one coupling from $0.058$ at $7.52\times10^{-15}$ to $0.0135$ at the Planck scale. One number is borrowed from measured data — the starting strength — and everything else is arithmetic. The $5.56\times10^{-19}$ pole that the same formula hits when continued downward is where the formula stops being about this theory, not a prediction.
+**In plain terms.** A force's strength is not a constant: it depends on the energy of the probe, and the one-loop coefficient $b_0$ says which way it drifts — positive $b_0$ means it weakens as the energy rises. That behaviour is *asymptotic freedom*, and it is what QCD's strong force does. This article computes $b_0$ for the model's high-energy phase, gets $b_0=\tfrac{34}{3}>0$, and runs the one coupling from $0.058$ at $7.52\times10^{-15}$ to $0.0132$ at the Planck scale. One number is borrowed from measured data — the starting strength — and everything else is arithmetic. The $5.56\times10^{-19}$ pole that the same formula hits when continued downward is where the formula stops being about this theory, not a prediction.
 
 **There is no strong force above $M_{\mathrm{VR}}$.** The only force there is the primordial $\mathrm{SU}(4)$ one, and *strong* in this article names the *size* of that coupling at the matching scale, never a sector. $\mathrm{SU}(3)$ is a stabiliser of the vacuum that forms at $M_{\mathrm{VR}}$, so it exists below and not above.
 
@@ -13,6 +14,8 @@
 
 **What this assumes, in three lines.** The model gauges one group above $M_{\mathrm{VR}}$ — the energy where the primordial phase ends and the Standard Model begins — with one connection and one coupling $g_4$; above it the group is $\mathrm{SU}(4)$ and the content is fifteen gauge bosons, eight Weyl fields and one Hermitian scalar, so there is a single number to run. $g_4$ is that coupling, $\alpha_4=g_4^{2}/4\pi$ the same number as a fine-structure constant (equal to $\alpha_s$ where the two are matched), $b_0$ the one-loop coefficient in $\mu\,d\alpha_4/d\mu=-(b_0/(2\pi))\alpha_4^{2}$, $M_X$ the leptoquark scale at which $g_4$ is fixed from data. One number is imported, $\alpha_4(M_X)$; everything else is computed. The matching and the bound behind $M_X$ are *The One Coupling That Returns the Standard Model* and *The Threshold Scales*, and the fermion index summed here is *The Eight Weyl Fields Above $M_{\mathrm{VR}}$*.
 We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
+**Model coupling normalization.** The primordial and left–right model couplings $g_4$, $g_L$ and $g_R$ are rationalized amplitude gauge couplings, with $\alpha_i=g_i^{2}/(4\pi)$ (the same convention as QCD's $\alpha_s=g_s^{2}/(4\pi)$). They are distinct from the corpus unrationalized electromagnetic charge symbols $e,g,g_{\mathrm Y}$ and therefore do not take the hat used in the Standard Model amplitude conversion; every mass display using $g_4$, $g_L$ or $g_R$ is already in this model amplitude normalization.
 
 ## The Load-Bearing Ideas
 
@@ -75,15 +78,15 @@ $$
 \frac{1}{\alpha_4(\mu)}=\frac{1}{\alpha_4(M_X)}+\frac{b_0}{2\pi}\ln\frac{\mu}{M_X},\qquad \frac{b_0}{2\pi}=\frac{34}{6\pi}=1.804 .
 $$
 
-With $g_4^2=0.730$ at $M_X=7.52\times10^{-15}$, $\alpha_4(M_X)=0.730/4\pi=0.0581$ and $1/\alpha_4(M_X)=17.21$.
+With $g_4^2=0.730$ at $M_X=7.61\times10^{-15}$, $\alpha_4(M_X)=0.730/4\pi=0.0581$ and $1/\alpha_4(M_X)=17.21$.
 
 | scale | $\mu$ | $1/\alpha_4$ | $\alpha_4$ | $g_4^2$ |
 |---|---|---|---|---|
-| $M_X$, the matching point | $7.52\times10^{-15}$ | $17.21$ | $0.0581$ | $0.730$ |
+| $M_X$, the matching point | $7.61\times10^{-15}$ | $17.21$ | $0.0581$ | $0.730$ |
 | a decade above | $7.52\times10^{-14}$ | $21.36$ | $0.0468$ | $0.588$ |
-| the Planck scale | $0.3987$ | $74.2$ | $0.0135$ | $0.170$ |
+| the Planck scale | $1$ | $75.9$ | $0.0132$ | $0.166$ |
 
-Every entry is the line evaluated, not a fit; the slope between any two rows is $1.804$, and the fall from $0.058$ to $0.0135$ over fourteen decades is the whole content of the coefficient. Continued downward the line gives a larger coupling — $\alpha_4=0.136$ at $3.27\times10^{-17}$ — a forbidden extrapolation quoted only to show the direction, because below $M_{\mathrm{VR}}$ the group is not $\mathrm{SU}(4)$ and the coefficient is the Standard Model's. The line is drawn only where the phase it belongs to exists.
+Every entry is the line evaluated, not a fit; the slope between any two rows is $1.804$, and the fall from $0.058$ to $0.0132$ over fourteen decades is the whole content of the coefficient. Continued downward the line gives a larger coupling — $\alpha_4=0.136$ at $3.27\times10^{-17}$ — a forbidden extrapolation quoted only to show the direction, because below $M_{\mathrm{VR}}$ the group is not $\mathrm{SU}(4)$ and the coefficient is the Standard Model's. The line is drawn only where the phase it belongs to exists.
 
 ### 4. What the running says about the phase, and what it does not
 
@@ -91,7 +94,7 @@ The phase is weakly coupled at the matching scale, and a fortiori at $M_{\mathrm
 
 The phase is asymptotically free: $b_0=\tfrac{34}{3}>0$, so $\alpha_4\to0$ as $\mu\to\infty$; the primordial force does not grow at short distances, and no Landau-pole cosmology is available to it — an asymptotically free sector cannot be strongly coupled in the early universe, so it cannot drive a confining restructuring from its own connection interactions. Asymptotic freedom alone does not forbid a relic abundance — a weakly coupled sector is, if anything, the natural setting for freeze-in — so no claim is made here either way about thermal relics.
 
-The coupling is weakest at the highest scale: antiscreening wins because the adjoint's $\tfrac{44}{3}$ exceeds the matter's $\tfrac{10}{3}$, and the coupling at $M_P$ is under a quarter of its value at $M_X$; a unified description at a high scale would therefore be a weakly coupled one, the opposite of the strong-coupling picture a GUT without asymptotic freedom would need.
+The coupling is weakest at the highest scale: antiscreening wins because the adjoint's $\tfrac{44}{3}$ exceeds the matter's $\tfrac{10}{3}$, and the coupling at $m_P$ is under a quarter of its value at $M_X$; a unified description at a high scale would therefore be a weakly coupled one, the opposite of the strong-coupling picture a GUT without asymptotic freedom would need.
 
 Nothing confines, and the coefficient is why: a confining phase needs the coupling to grow at long distances; here it grows downward only, and the phase ends at $M_{\mathrm{VR}}$ before the growth matters.
 
@@ -112,7 +115,7 @@ The pole is real arithmetic and not a physical object: it lies below $M_{\mathrm
 | $g_4$ has one value for all fifteen generators | structural, from the single covariant derivative |
 | $g_4^2=4\pi\alpha_s(M_X)$ | assumed: a matching hypothesis applied to an extrapolated value |
 | $b_0=\tfrac{34}{3}$ | computed, from the content and the group |
-| $\alpha_4(M_P)=0.0135$ | computed, one logarithm from the imported value |
+| $\alpha_4(m_P)=0.0132$ | computed, one logarithm from the imported value |
 | the pole at $5.56\times10^{-19}$ | computed arithmetic, with no physical reading |
 
 Only one number in the chain is data — $\alpha_s(M_Z)=0.1179$ — and it reaches the line through two steps that are not data. Of the rows above, one is assumed and three are computed. The claim is not that the primordial coupling is predicted; it is that, given the one imported number and the matching hypothesis, everything else about the coupling above $M_{\mathrm{VR}}$ follows and nothing else is free.
@@ -120,19 +123,19 @@ Only one number in the chain is data — $\alpha_s(M_Z)=0.1179$ — and it reach
 ## What the Article Does Not Do
 
 - No two-loop coefficient, no matching beyond leading order, no anomalous dimensions of the matter fields — each is named where it would enter and none is attempted.
-- No claim that the primordial phase survives to $M_P$: the Planck scale is used only as a far end at which to evaluate the solution.
+- No claim that the primordial phase survives to $m_P$: the Planck scale is used only as a far end at which to evaluate the solution.
 
 ## Five-Sentence Summary
 
 1. The model's one coupling has one value for all fifteen generators, its value imported by matching $g_4^2=4\pi\alpha_s(M_X)$ to the strong coupling — a measurement of QCD at $M_Z$ extrapolated three decades and then identified with the primordial force — and its coefficient computed from the content.
 2. The coefficient is $b_0=\tfrac{44}{3}-\tfrac{8}{3}-\tfrac23=\tfrac{34}{3}=11.333$ — the connection's antiscreening at $C_A=4$, the eight Weyl fields read as four Dirac fields, and the scalar $\mathbf{15}\oplus\mathbf{1}$ taken at the weight of sixteen real fields.
-3. Inverting the one-loop line from $g_4^2=0.730$ at $M_X=7.61\times10^{-15}$ gives $\alpha_4=0.0581$ there and $0.0135$ at the Planck scale, a slope $b_0/(2\pi)=1.804$ and a fall over fourteen decades.
+3. Inverting the one-loop line from $g_4^2=0.730$ at $M_X=7.61\times10^{-15}$ gives $\alpha_4=0.0581$ there and $0.0132$ at the Planck scale, a slope $b_0/(2\pi)=1.804$ and a fall over fourteen decades.
 4. Because $b_0>0$ the phase is asymptotically free and weakly coupled at the matching scale, so — together with the phase ending at $M_{\mathrm{VR}}$ — it cannot confine, cannot drive a Landau-pole cosmology, and does not make the three low-energy couplings meet.
 5. The pole at $5.56\times10^{-19}$ is a boundary of the description four decades below $M_{\mathrm{VR}}$, like QED's Landau pole and unlike QCD's physical scale, and the article computes no two-loop term, no higher matching and no anomalous dimension.
 
 ## One-Sentence Version
 
-Given one imported number, the primordial coupling above $M_{\mathrm{VR}}$ runs with $b_0=\tfrac{34}{3}$ to $\alpha_4=0.0135$ at the Planck scale, asymptotically free and weakly coupled, with a pole at $5.56\times10^{-19}$ that marks the description's boundary rather than a prediction.
+Given one imported number, the primordial coupling above $M_{\mathrm{VR}}$ runs with $b_0=\tfrac{34}{3}$ to $\alpha_4=0.0132$ at the Planck scale, asymptotically free and weakly coupled, with a pole at $5.56\times10^{-19}$ that marks the description's boundary rather than a prediction.
 
 ## What This Simplification Omits
 

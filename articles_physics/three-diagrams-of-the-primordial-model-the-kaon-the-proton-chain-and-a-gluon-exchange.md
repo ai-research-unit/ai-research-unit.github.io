@@ -33,12 +33,12 @@ The coupling, and there is one. $g_4$ at every vertex, the gluon's included: the
 
 ## Diagram One: $K_L\to\mu e$
 
-**The external state.** $K_L$ is the odd combination of $K^{0}=d\bar s$ and $\bar K^{0}=\bar d s$, and the final state is $\mu_{-}e^{+}$ or $\mu_{+}e^{-}$. The diagram has two quark legs in, two lepton legs out, and two leptoquark vertices joined by one propagator.
+**The external state.** $K_L$ is the odd combination of $K_{0}=d\bar s$ and $\bar K_{0}=\bar d s$, and the final state is $\mu_{-}e_{+}$ or $\mu_{+}e_{-}$. The diagram has two quark legs in, two lepton legs out, and two leptoquark vertices joined by one propagator.
 
 In the model's indices, and this is where the diagram becomes a matrix statement. The $d$ and the $s$ are both spatial-line states with $B-L=+\tfrac13$; the $\mu$ and the $e$ are both lepton-line states with $B-L=-1$. So each quark leg needs an entry that carries $\Delta(B-L)=-\tfrac43$ into the lepton, and the only entries with that value are the six mixed planes. Two legs, two vertices, two entries, one index:
 
 $$
-d_{a}\ \xrightarrow{\ A_{ta}\ }\ e^{-},\qquad
+d_{a}\ \xrightarrow{\ A_{ta}\ }\ e_{-},\qquad
 s_{a}\ \xrightarrow{\ A_{ta}\ }\ \mu_{-},
 \qquad
 \text{the same }a\in\{r,g,b\}\ \text{for both},
@@ -56,7 +56,7 @@ $$
 
 with the factor $\tfrac12$ carried in the corpus's operator; it is not a sum over the triplet index, and the sum over the triplet index was disposed of in the paragraph above. The $V-A$ at each vertex is the model's: the left-handed block couples $P_{L}$, the right-handed block $P_{R}$, and both appear because both values of the mixed plane exist. The operator is the one the corpus prints in [the lepton-flavour article](lepton-flavour-in-the-primordial-model.html), and the $L\to R$ line is not an afterthought: it is the second of the two planes of the pair.
 
-Why $K_L$ and not $K_S$. The kaon is a pseudoscalar, so only the axial part of a $V-A$ current contributes, and the axial matrix element is odd under $K^{0}\leftrightarrow\bar K^{0}$. With $K_S$ the symmetric combination and $K_L$ the odd one, the odd combination survives and the even one cancels: the frame predicts $K_L\to\mu e$ and forbids $K_S\to\mu e$ at leading order, with a residue at the $|\epsilon_K|^{2}$ level near $10^{-20}$. That is a selection rule of the algebra plus one fact about a kaon, and neither is adjustable.
+Why $K_L$ and not $K_S$. The kaon is a pseudoscalar, so only the axial part of a $V-A$ current contributes, and the axial matrix element is odd under $K_{0}\leftrightarrow\bar K_{0}$. With $K_S$ the symmetric combination and $K_L$ the odd one, the odd combination survives and the even one cancels: the frame predicts $K_L\to\mu e$ and forbids $K_S\to\mu e$ at leading order, with a residue at the $|\epsilon_K|^{2}$ level near $10^{-20}$. That is a selection rule of the algebra plus one fact about a kaon, and neither is adjustable.
 
 The rate, and its shape.
 $$
@@ -65,6 +65,8 @@ $$
 Four powers of the mass, one helicity suppression, one decay constant, and one entry of a matrix the frame does not write. The $M_X^{-4}$ is the dimension-six shape; the $m_\mu^{2}$ is the value flip that a pseudoscalar decay needs; the $f_K$ is the one hadronic number the corpus takes from outside.
 
 We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
+**Model coupling normalization.** The primordial and left–right model couplings $g_4$, $g_L$ and $g_R$ are rationalized amplitude gauge couplings, with $\alpha_i=g_i^{2}/(4\pi)$ (the same convention as QCD's $\alpha_s=g_s^{2}/(4\pi)$). They are distinct from the corpus unrationalized electromagnetic charge symbols $e,g,g_{\mathrm Y}$ and therefore do not take the hat used in the Standard Model amplitude conversion; every mass display using $g_4$, $g_L$ or $g_R$ is already in this model amplitude normalization.
 
 The number, and the assumption under it. At $M_X=8.169\times10^{-15}$ with $|U_{de}U_{s\imath}|=1$ the rate is $3.5\times10^{-12}$, against the measured limit $4.7\times10^{-12}$. So the corner of parameter space where the generation matrix is maximal sits at the experimental limit, which is where the corpus's quoted scale comes from.
 
@@ -77,7 +79,7 @@ Why three vertices and not one. Each leptoquark vertex converts one quark into o
 The chain, in the model's indices.
 
 $$
-u_{a}\to e^{+},\qquad u_{b}\to e^{+},\qquad d_{c}\to\nu,
+u_{a}\to e_{+},\qquad u_{b}\to e_{+},\qquad d_{c}\to\nu,
 \qquad
 a\neq b\neq c,
 $$
@@ -96,7 +98,7 @@ For the dimension-six comparison the same formula gives $d=6$ and $m_p^{5}/M_X^{
 
 The consequence, and it is the reason proton decay does not bite. At $M_X$ of order $2.026\times10^{-15}$ the three-vertex rate is unobservable at any conceivable experiment, so the sector is not bounded by the proton's stability — and the bound that does exist on $M_X$, the kaon one, comes from the two-vertex diagram above. The corpus's strongest statement about the fourth line is therefore not a proton-decay bound, and a reader who looks for one will find a null result where they expected a constraint.
 
-The channel that the frame forbids, stated once more because it is the one a reader will ask about. $p\to e^{+}\pi_{0}$ needs a $\pi_{0}$ in the final state, a $\pi_{0}$ is two quarks, and two quarks in the final state need a diquark coupling at one of the vertices. No field in the frame supplies one, so the channel has no connection contribution at any order, and the final state is three leptons.
+The channel that the frame forbids, stated once more because it is the one a reader will ask about. $p\to e_{+}\pi_{0}$ needs a $\pi_{0}$ in the final state, a $\pi_{0}$ is two quarks, and two quarks in the final state need a diquark coupling at one of the vertices. No field in the frame supplies one, so the channel has no connection contribution at any order, and the final state is three leptons.
 
 ## Diagram Three: Gluon Exchange, and the Group Factor
 
@@ -160,7 +162,7 @@ And they do not close the loop. Every one is tree level. The muon channels need 
 | the kaon rate at $M_X=8.169\times10^{-15}$, $\lvert U\rvert=1$ | $g_4^{4}f_K^{2}m_\mu^{2}m_K/(128\pi M_X^{4})$ | $3.5\times10^{-12}$ |
 | the measured limit | experiment | $4.7\times10^{-12}$ |
 | the group factor of the kaon diagram | two vertices on one line, diagonal propagator | $1$ |
-| the kaon channel selected | odd under $K^{0}\leftrightarrow\bar K^{0}$ | $K_L$ |
+| the kaon channel selected | odd under $K_{0}\leftrightarrow\bar K_{0}$ | $K_L$ |
 | the $K_S$ residue | $\lvert\epsilon_K\rvert^{2}$ | $\sim10^{-20}$ |
 | the proton's vertex count | one quark converted per vertex | $3$ |
 | the proton rate's power | dimension-nine operator, $m_p^{2d-7}/\Lambda^{2d-8}$ | $M_X^{-10}$ |
@@ -177,7 +179,7 @@ And they do not close the loop. Every one is tree level. The muon channels need 
 
 Three diagrams and three different pieces of arithmetic. The kaon diagram turns two leptoquark vertices and one heavy propagator into $3.5\times10^{-12}$, and it does so only if a generation matrix the frame never writes is maximal — so the number is a corner of parameter space and not a prediction. Its group factor is one, for a reason that is easy to get wrong: the two vertices sit on the same spatial line and there is no sum to make.
 
-The proton chain turns three vertices and the absence of a diquark into $M_X^{-10}$. Six powers beyond the dimension-six shape, and the six are the difference of the two operator dimensions, doubled on the rate. The consequence is negative and it is the corpus's most useful negative statement: the fourth line is not bounded by proton decay, and $p\to e^{+}\pi_{0}$ has no connection contribution at any order.
+The proton chain turns three vertices and the absence of a diquark into $M_X^{-10}$. Six powers beyond the dimension-six shape, and the six are the difference of the two operator dimensions, doubled on the rate. The consequence is negative and it is the corpus's most useful negative statement: the fourth line is not bounded by proton decay, and $p\to e_{+}\pi_{0}$ has no connection contribution at any order.
 
 The gluon diagram turns the eight corner arrays into $C_F=\tfrac43$, computed from the printed matrices after the one rotation the Gram matrix forces. The factor is a check on the normalisation and not on the group, and the rule that separates $C_F$, $T_R$ and $N_c$ is the one worth carrying away.
 

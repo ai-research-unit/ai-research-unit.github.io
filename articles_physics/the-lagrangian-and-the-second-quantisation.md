@@ -60,12 +60,12 @@ is the Peierls bracket: the difference of the two Green functions is the classic
 The hand check for the scalar. For $\mathcal{D}=\Box_\Phi-4\pi^{2}\nu_m^{2}$ the difference of the Green functions is the Pauli–Jordan function,
 
 $$
-G(x,y)=\int\mathrm{d}^{3}\nu_{\Phi}\;\frac{\sin\bigl(\omega_{\mathrm{mode},m}\,\Delta r'{}^{0}\bigr)}{\omega_{\mathrm{mode},m}}\,e^{2\pi i\vec\nu_{\Phi}\cdot(\vec r-\vec r')},
+G(x,y)=\int\mathrm{d}^{3}\nu_{\Phi}\;\frac{\sin\bigl(\omega_{\mathrm{mode},m}\,\Delta r'_{0}\bigr)}{\omega_{\mathrm{mode},m}}\,e^{2\pi i\vec\nu_{\Phi}\cdot(\vec r-\vec r')},
 \qquad
 \omega_{\mathrm{mode},m}=\sqrt{4\pi^{2}\nu_{\Phi}^{2}+4\pi^{2}\nu_m^{2}},
 $$
 
-which vanishes at $\Delta r'{}^{0}=0$ and whose time derivative there is $\delta^{3}(\vec r-\vec r')$. So $\{\xi_{\mathrm{pot}}(\vec r),\xi_{\mathrm{pot}}(\vec r')\}=0$ and $\{\xi_{\mathrm{pot}}(\vec r),\pi(\vec r')\}=\delta^{3}(\vec r-\vec r')$: the canonical bracket is *derived* from the action's Green functions, not assumed. That derivation is the first step of the route, and it is the one the corpus's quadratic actions make available.
+which vanishes at $\Delta r'_{0}=0$ and whose time derivative there is $\delta^{3}(\vec r-\vec r')$. So $\{\xi_{\mathrm{pot}}(\vec r),\xi_{\mathrm{pot}}(\vec r')\}=0$ and $\{\xi_{\mathrm{pot}}(\vec r),\pi(\vec r')\}=\delta^{3}(\vec r-\vec r')$: the canonical bracket is *derived* from the action's Green functions, not assumed. That derivation is the first step of the route, and it is the one the corpus's quadratic actions make available.
 
 **Why the bracket and not the Poisson bracket of the momenta.** The Peierls bracket is defined on solutions and not on initial data, so it is invariant under field redefinitions and it exists even when the naive Legendre transform is degenerate. For the corpus's first-order actions that is not a convenience but a necessity: the momenta are constrained, and the naive bracket would be inconsistent.
 

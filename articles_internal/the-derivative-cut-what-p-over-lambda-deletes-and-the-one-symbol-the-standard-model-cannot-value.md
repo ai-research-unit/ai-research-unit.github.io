@@ -1,5 +1,8 @@
 # __The Derivative Cut: What $p/\Lambda\to0$ Deletes, Why $\Lambda$ Is the One Symbol the Standard Model Cannot Value, and the Number It Would Print__
 
+**Coupling convention.** The corpus unrationalized charges satisfy $e^2=\alpha_u$ and $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$. The rationalized amplitude couplings used in the mass, decay, vertex and gauge-self-interaction displays are $\hat e=2\sqrt2\pi e$, $\hat g=2\sqrt2\pi g$, $\hat g_{\mathrm Y}=2\sqrt2\pi g_{\mathrm Y}$, with $\hat e=\hat g\sin\theta_W=\hat g_{\mathrm Y}\cos\theta_W$. At $M_Z$: $e=0.03527$, $g=0.07335$, $g_{\mathrm Y}=0.04022$ and $\hat e=0.31339$, $\hat g=0.65174$, $\hat g_{\mathrm Y}=0.35742$.
+
+
 We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 
 Internal working note. No menu links it and no sitemap lists it. Companion to *The Approximations of the Standard
@@ -135,7 +138,7 @@ The charged-current rows couple fermions to $W$ with strength $g/\sqrt2$. Exchan
 transfer $q$,
 
 $$
-\frac{g^{2}/2}{q^{2}-M_W^{2}}=-\frac{g^{2}}{2M_W^{2}}\left(1+\frac{q^{2}}{M_W^{2}}+\cdots\right).
+\frac{g^{2}/2}{q^{2}-M_W^{2}}=-\frac{\hat g^2}{2M_W^2}\left(1+\frac{q^{2}}{M_W^{2}}+\cdots\right).
 $$
 
 Truncating at the leading term produces a four-fermion operator with no propagator. That is a derivative cut applied
@@ -213,20 +216,20 @@ the whole content of the corner.
 The charged-current rows couple fermions to $W$ with strength $g/\sqrt2$. At $q\ll M_W$,
 
 $$
-\frac{g^{2}/2}{q^{2}-M_W^{2}}\;\longrightarrow\;-\frac{g^{2}}{2M_W^{2}}.
+\frac{g^{2}/2}{q^{2}-M_W^{2}}\;\longrightarrow\;-\frac{\hat g^2}{2M_W^2}.
 $$
 
 The leading piece is a contact term with no propagator, and its coefficient defines the Fermi constant:
 
 $$
-\frac{G_F}{\sqrt2}=\frac{g^{2}}{8M_W^{2}}.
+\frac{G_F}{\sqrt2}=\frac{\hat g^2}{8M_W^2}.
 $$
 
 **The numbers.** $G_F=1.0924\times10^{34}$, $M_W=2.6265\times10^{-18}$, so
 $1/M_W^{2}=1.4498\times10^{35}$ and
 
 $$
-g^{2}=8M_W^{2}\frac{G_F}{\sqrt2}=0.4263,\qquad g=0.653.
+g^{2}=8M_W^{2}\frac{G_F}{\sqrt2}=0.4263,\qquad \hat g=0.653.
 $$
 
 The value agrees with the one extracted from the $W$ width, which is the check that the matching is right.
@@ -259,10 +262,10 @@ The same arrow, four times.
 
 | integrated field | matching condition | corner's content |
 |---|---|---|
-| $W$ | $G_F/\sqrt2=g^{2}/8M_W^{2}$ | charged-current contact term |
+| $W$ | $G_F/\sqrt2=\hat g^2/(8M_W^2)$ | charged-current contact term |
 | $Z$ | $G_F/\sqrt2=\left(g^{2}+g_Y^{2}\right)/8M_Z^{2}$ at tree level | neutral-current contact term |
 | top | $m_t$-dependent shifts of $h\gamma\gamma$, $hgg$, oblique parameters | coefficient shifts |
-| Higgs | $M_W=gv/2$, $m_f=y_fv/\sqrt2$ | masses as matching conditions |
+| Higgs | $M_W=\hat g\,v/2$, $m_f=y_fv/\sqrt2$ | masses as matching conditions |
 
 **Each is a coefficient, and none is a row.** That sentence is the corner's signature: integrating out does not
 change the count of rows, it changes the values of the coefficients and the class of operators retained.
@@ -353,7 +356,7 @@ falsifies it is the tower's first term.
 **No $\theta$ angle.** $\theta\,G\tilde G$ is a total derivative and can be integrated away at $d=4$. It becomes
 physical only in row 7, where instantons make the integral an integer.
 
-**No gravity.** There is no quantum gravity in the corpus, so there is no expression to expand. $E/M_P\to0$ is
+**No gravity.** There is no quantum gravity in the corpus, so there is no expression to expand. $E/m_P\to0$ is
 refused in §9 of the note, and the refusal is structural.
 
 ## 8. Fourteen worked examples
@@ -362,7 +365,7 @@ Each states the momentum transfer, the ratio, the corner's error, and what the e
 
 ### 8.1 The Fermi constant itself
 
-At $q\ll M_W$ the matching gives $G_F/\sqrt2=g^{2}/8M_W^{2}$. With $g=0.653$ and $M_W=2.6265\times10^{-18}$,
+At $q\ll M_W$ the matching gives $G_F/\sqrt2=\hat g^2/(8M_W^2)$. With $\hat g=0.653$ and $M_W=2.6265\times10^{-18}$,
 
 $$
 \frac{G_F}{\sqrt2}=\frac{0.4263}{8\times6460.8}=7.7249\times10^{33},
@@ -404,7 +407,7 @@ because the suppression comes from the Dirac structure of the four-fermion opera
 
 ### 8.5 Kaon mixing, $q\sim m_K$
 
-$K^{0}$–$\bar K^{0}$ mixing is a box diagram, and below $M_W$ it is a four-fermion operator with coefficient
+$K_{0}$–$\bar K_{0}$ mixing is a box diagram, and below $M_W$ it is a four-fermion operator with coefficient
 $G_F^{2}m_c^{2}$ times a loop function. With $p=1.626\times10^{-20}$,
 
 $$
@@ -468,7 +471,7 @@ $$
 \tau_{p}=1.0738\times10^{86},
 $$
 
-against the Super-Kamiokande bound of $3.735\times10^{84}$ for $p\to e^{+}\pi^{0}$. **The example proves
+against the Super-Kamiokande bound of $3.735\times10^{84}$ for $p\to e_{+}\pi_{0}$. **The example proves
 the corner's blank has a lower bound from absence**: $\Lambda\gtrsim3.2676\times10^{-4}$ if the coefficient is one.
 
 ### 8.10 Muon anomalous moment, $d=6$ dipole
@@ -545,7 +548,7 @@ blank's second consequence.
 |---|---|---|---|
 | proton decay | $d=6$, $\Delta B=1$ | $m_p$ | $\gtrsim3.2676\times10^{-4}$ |
 | neutrino mass | $d=5$ | $v$ | $\sim3.2676\times10^{-5}$ (not a bound: a value) |
-| $K^{0}$–$\bar K^{0}$ mixing | $d=6$, $\Delta S=2$ | $m_K$ | $\gtrsim3.2676\times10^{-13}$ |
+| $K_{0}$–$\bar K_{0}$ mixing | $d=6$, $\Delta S=2$ | $m_K$ | $\gtrsim3.2676\times10^{-13}$ |
 | neutron EDM | $d=6$ chromo-dipole | $3.2676\times10^{-20}$ | a few $10^{-19}$ |
 | muon $g-2$ | $d=6$ dipole | $m_{\mu}$ | $\sim6.5352\times10^{-17}$ |
 | Drell–Yan | $d=6$ four-fermion | $3.2676\times10^{-17}$ | $\gtrsim6.5352\times10^{-16}$ |
@@ -585,7 +588,7 @@ because a $d=4$ contact term does not grow.
 3. The census. $d\le4$ is the truncation restated. §2.1.
 4. Renormalisability. $d\le4$ is the derivative cut at infinity. §2.2.
 5. The objection. A vanishing coefficient is a choice, and the Weinberg operator is the counterexample. §2.3.
-6. The inner cut. $G_F/\sqrt2=g^{2}/8M_W^{2}$, with $g=0.653$. §4.1.
+6. The inner cut. $G_F/\sqrt2=\hat g^2/(8M_W^2)$, with $\hat g=0.653$. §4.1.
 7. The lifetime. $1.6184\times10^{37}$ at leading order against $1.6258\times10^{37}$ measured. §4.2.
 8. The two error bars. Tower $(p/\Lambda)^{2}$ and propagator $p^{2}/M_W^{2}$, with the second larger when
    $\Lambda>M_W$. §2.4.

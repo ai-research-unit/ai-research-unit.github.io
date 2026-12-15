@@ -13,8 +13,8 @@ Photon: $\Box A_{\mu}=0$ in Lorenz gauge, with $A_\mu=\epsilon_\mu e^{-i\omega t
 ### 2. Coulomb fields
 For a static point charge $Q_{\mathrm{tot}}$,
 $$
-A_0(r)=\frac{eQ_{\mathrm{tot}}}{4\pi r},\qquad
-\mathbf E=\frac{eQ_{\mathrm{tot}}}{4\pi r^2}\hat{\mathbf r}.
+A_0(r)=\frac{eQ_{\mathrm{tot}}}{r},\qquad
+\mathbf E=\frac{eQ_{\mathrm{tot}}}{r^2}\hat{\mathbf r}.
 $$
 In the colour sector the linearised one-gluon exchange gives
 $$
@@ -39,7 +39,7 @@ No magnetic monopole source in Maxwell. No 't Hooft–Polyakov monopole because 
 ### 6. Additional review points
 - Free photons and gluons both have two transverse polarisations per colour component.
 - The photon equation is linear, so plane waves superpose; the gluon equation is nonlinear, so generic plane-wave superpositions fail.
-- The abelian Coulomb solution is $A_0=Q/(4\pi r)$; the colour analogue is modified by self-interaction and confinement.
+- The abelian Coulomb solution is $A_0=eQ/r$; the colour analogue is modified by self-interaction and confinement.
 - The colour vacuum includes topological theta sectors; the abelian vacuum has no theta parameter.
 - A single special gluon plane wave can behave abelian-like only when its colour and polarisation commute.
 
@@ -60,7 +60,7 @@ The full article contrasts the linear wave equation of the photon with the nonli
 **Place in the category.** The solutions are classified after The Solutions of QCD+QED and before The Applications of QCD+QED. The non-relativistic Coulomb corner is in The Non-Relativistic Corner. The parent limits are obtained by setting the other coupling to zero, and the boundary statements above identify which fields and parameters are deleted.
 
 ## Five-Sentence Summary
-The photon and gluon have free plane-wave solutions with $\omega=|\mathbf k|$ and two transverse polarisations each, but only Maxwell is linear so only photon waves superpose freely. Electric charges produce the Coulomb field $A_0=eQ/(4\pi r)$, and quarks in a colour singlet have the perturbative potential $-C_F\alpha_s/r$. Pure-gauge colour configurations carry an integer winding number and give a set of classical vacua $|n\rangle$, whereas the abelian pure gauges are all trivial on $\mathbb R^4$. Instantons tunnel between winding sectors and the theta vacuum superposes them. No monopole or scalar soliton exists because there is no scalar field.
+The photon and gluon have free plane-wave solutions with $\omega=|\mathbf k|$ and two transverse polarisations each, but only Maxwell is linear so only photon waves superpose freely. Electric charges produce the Coulomb field $A_0=eQ/r$, and quarks in a colour singlet have the perturbative potential $-C_F\alpha_s/r$. Pure-gauge colour configurations carry an integer winding number and give a set of classical vacua $|n\rangle$, whereas the abelian pure gauges are all trivial on $\mathbb R^4$. Instantons tunnel between winding sectors and the theta vacuum superposes them. No monopole or scalar soliton exists because there is no scalar field.
 
 ## The One-Sentence Version
 QCD+QED classically has plane waves, $1/r$ Coulomb fields, a perturbative colour-Coulomb potential, and a winding-numbered colour vacuum leading to the theta superposition, with no photon instanton and no scalar soliton.

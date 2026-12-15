@@ -5,7 +5,7 @@
 
 ## Introduction
 
-**The claim.** $b_0$ is a meter of the content, and the meter has a resolution set by the term that was left out. Reading the primordial content three ways — a real Hermitian $\mathbf{15}\oplus\mathbf{1}$, a complex one, and one further label — gives $b_0=\frac{34}{3},\frac{32}{3},\frac{28}{3}$, and moving the content moves $1/g_4^{2}(M_P)$ from $5.904$ to $5.637$ to $5.104$. The two-loop term that is omitted is of relative size $\frac{b_1}{b_0}\frac{g^{2}}{16\pi^{2}}$, which at the matching coupling is $1.7$ to $7.4$ per cent. The step and the omission are therefore *comparable*, and the corpus's claim that a content change costs more than the truncation is true at one end of that bracket and false at the other.
+**The claim.** $b_0$ is a meter of the content, and the meter has a resolution set by the term that was left out. Reading the primordial content three ways — a real Hermitian $\mathbf{15}\oplus\mathbf{1}$, a complex one, and one further label — gives $b_0=\frac{34}{3},\frac{32}{3},\frac{28}{3}$, and moving the content moves $1/g_4^{2}(m_P)$ from $6.036$ to $5.761$ to $5.213$. The two-loop term that is omitted is of relative size $\frac{b_1}{b_0}\frac{g^{2}}{16\pi^{2}}$, which at the matching coupling is $1.7$ to $7.4$ per cent. The step and the omission are therefore *comparable*, and the corpus's claim that a content change costs more than the truncation is true at one end of that bracket and false at the other.
 
 **Why the article exists.** [The primordial coupling](the-primordial-coupling.html) says a scalar doubling is "some three times the two-per-cent two-loop estimate", and that comparison does two things at once: it uses an order-of-magnitude heuristic as if it were a computation, and it uses the smallest end of the bracket as if it were the whole. Both are fixable, and the fix is this article: the same comparison done with the bracket stated.
 
@@ -17,15 +17,15 @@
 
 **The three readings.**
 
-| content | $T_Sn_s$ | $b_0$ | $1/g_4^{2}(M_P)$ | $g_4^{2}(M_P)$ |
+| content | $T_Sn_s$ | $b_0$ | $1/g_4^{2}(m_P)$ | $g_4^{2}(m_P)$ |
 | --- | --- | --- | --- | --- |
-| real Hermitian $\mathbf{15}\oplus\mathbf{1}$ | $4$ | $\frac{34}{3}=11.333$ | $5.904$ | $0.169$ |
-| complex $\mathbf{15}\oplus\mathbf{1}$ | $8$ | $\frac{32}{3}=10.667$ | $5.637$ | $0.177$ |
-| further label, or dimension used as index | $16$ | $\frac{28}{3}=9.333$ | $5.104$ | $0.196$ |
+| real Hermitian $\mathbf{15}\oplus\mathbf{1}$ | $4$ | $\frac{34}{3}=11.333$ | $6.036$ | $0.166$ |
+| complex $\mathbf{15}\oplus\mathbf{1}$ | $8$ | $\frac{32}{3}=10.667$ | $5.761$ | $0.174$ |
+| further label, or dimension used as index | $16$ | $\frac{28}{3}=9.333$ | $5.213$ | $0.192$ |
 
-Each row is the same computation with $T_Sn_s$ changed: $1/g^{2}(M_P)=1.370+\frac{b_0}{8\pi^{2}}\times31.59$.
+Each row is the same computation with $T_Sn_s$ changed: $1/g^{2}(m_P)=1.370+\frac{b_0}{8\pi^{2}}\times32.51$.
 
-**The step per doubling.** A doubling adds $4$ to $T_Sn_s$ and subtracts $\frac16\times4=\frac23$ from $b_0$; in the slope that is $\frac{2/3}{8\pi^{2}}=0.00844$, and over the $31.59$ e-folds of the line it is $0.267$ in $1/g^{2}$. Relative to $5.904$ that is $4.5$ per cent of $1/g^{2}$, and $4.7$ per cent of $g_4^{2}(M_P)$ — the difference between the two denominators being which end of the step is quoted.
+**The step per doubling.** A doubling adds $4$ to $T_Sn_s$ and subtracts $\frac16\times4=\frac23$ from $b_0$; in the slope that is $\frac{2/3}{8\pi^{2}}=0.00844$, and over the $32.51$ e-folds of the line it is $0.274$ in $1/g^{2}$. Relative to $6.036$ that is $4.5$ per cent of $1/g^{2}$, and $4.7$ per cent of $g_4^{2}(m_P)$ — the difference between the two denominators being which end of the step is quoted.
 
 **The failure signature.** $T_Sn_s=16$ giving $\frac{28}{3}$ is what *any* content with sixteen real-scalar index units gives, whether the sixteen comes from a further label, from a complex matrix counted twice over, or from the adjoint dimension $15$ used where the index $4$ belongs. The number cannot tell those apart. Only the derivation can, which is why [the scalar-loop articles](the-scalar-loop-and-its-seagull-one-sixth-and-the-factor-of-four.html) exist and why the meter is a diagnostic and not a derivation.
 
@@ -62,7 +62,7 @@ The coefficient $b_1$ has not been computed for this content, so the ratio $b_1/
 
 **What that means for the corpus's sentence.** "Each doubling is some three times the two-loop estimate" should read: *each doubling is between a half and two and a half times the truncation, depending on $b_1/b_0$; the content and the truncation are not separated by a large factor, and neither can be neglected relative to the other.* That is a weaker claim and a true one.
 
-**An independent handle on the same size.** Varying $\mu_0$ by a factor of two changes $1/g^{2}(M_P)$ by $\frac{b_0}{8\pi^{2}}\ln2=0.0995$, which is $1.7$ per cent — the same order as the low end of the bracket, from a computation that needs no $b_1$ at all. Two independent estimates of the same omission agreeing at $1.7$ per cent is the most that can be said without computing $b_1$.
+**An independent handle on the same size.** Varying $\mu_0$ by a factor of two changes $1/g^{2}(m_P)$ by $\frac{b_0}{8\pi^{2}}\ln2=0.0995$, which is $1.7$ per cent — the same order as the low end of the bracket, from a computation that needs no $b_1$ at all. Two independent estimates of the same omission agreeing at $1.7$ per cent is the most that can be said without computing $b_1$.
 
 ## Why the Truncation Is Smallest Where the Extrapolation Is Longest
 
@@ -71,7 +71,7 @@ The coefficient $b_1$ has not been computed for this content, so the ratio $b_1/
 $$
 \frac{b_1}{b_0}\frac{g^{2}}{16\pi^{2}}\bigg|_{M_X}=0.0046\frac{b_1}{b_0},
 \qquad
-\frac{b_1}{b_0}\frac{g^{2}}{16\pi^{2}}\bigg|_{M_P}=0.0011\frac{b_1}{b_0},
+\frac{b_1}{b_0}\frac{g^{2}}{16\pi^{2}}\bigg|_{m_P}=0.0010\frac{b_1}{b_0},
 $$
 
 a factor of four smaller at the Planck scale. So the corpus's longest extrapolation is its best-controlled one in the coupling, and the least trustworthy scale is the boundary. That is counterintuitive and worth stating, because it inverts the usual reason to distrust extrapolations: here the logarithm is exact and the coupling improves.
@@ -89,17 +89,17 @@ a factor of four smaller at the Planck scale. So the corpus's longest extrapolat
 ## Checks
 
 1. **The three $b_0$ values.** $\frac{44}{3}-\frac83-\frac23=\frac{34}{3}$; the scalar term $-\frac23$ becomes $-\frac43$ at $T_Sn_s=8$ and $-\frac83$ at $16$, giving $\frac{32}{3}$ and $\frac{28}{3}$ ✓.
-2. **The endpoints.** $1.370+0.14354\times31.59=5.904$; $1.370+0.13509\times31.59=5.637$; $1.370+0.11821\times31.59=5.104$ ✓.
-3. **The step.** $\frac{2/3}{8\pi^{2}}=0.008440$; $\times31.59=0.267$; $/5.904=4.5\%$ ✓.
+2. **The endpoints.** $1.370+0.14354\times32.51=6.036$; $1.370+0.13509\times32.51=5.761$; $1.370+0.11821\times32.51=5.213$ ✓.
+3. **The step.** $\frac{2/3}{8\pi^{2}}=0.008440$; $\times32.51=0.274$; $/6.036=4.5\%$ ✓.
 4. **The two-loop parameter.** $g_4^{2}/16\pi^{2}=0.00462$ ✓.
 5. **The bracket.** $0.00462\times16=7.4\%$; $\times3.7=1.7\%$ ✓.
-6. **The $\mu$-variation.** $0.14354\times\ln2=0.0995$; $/5.904=1.7\%$ ✓.
-7. **The factor four.** $0.0046/0.0011=4.2$ ✓.
+6. **The $\mu$-variation.** $0.14354\times\ln2=0.0995$; $/6.036=1.7\%$ ✓.
+7. **The factor four.** $0.0046/0.0010=4.4$ ✓.
 8. **The signature.** $\frac{28}{3}=9.333$ regardless of which of the three routes produced $T_Sn_s=16$ ✓.
 
 ## Summary
 
-$b_0$ reads the scalar content: $\frac{34}{3}$, $\frac{32}{3}$, $\frac{28}{3}$ for $T_Sn_s=4,8,16$, each doubling worth $0.267$ in $1/g_4^{2}(M_P)$, which is $4.5$ per cent. The omitted two-loop term is $\frac{b_1}{b_0}\frac{g^{2}}{16\pi^{2}}$, which at the matching coupling is $1.7$ to $7.4$ per cent.
+$b_0$ reads the scalar content: $\frac{34}{3}$, $\frac{32}{3}$, $\frac{28}{3}$ for $T_Sn_s=4,8,16$, each doubling worth $0.274$ in $1/g_4^{2}(m_P)$, which is $4.5$ per cent. The omitted two-loop term is $\frac{b_1}{b_0}\frac{g^{2}}{16\pi^{2}}$, which at the matching coupling is $1.7$ to $7.4$ per cent.
 
 The two are comparable, so the meter is a diagnostic with a resolution about the size of the step it is trying to resolve; the corpus's "three times" is the upper end of the bracket and not the whole of it. The truncation is smallest where the coupling is smallest, so the longest extrapolation is the best controlled in $g^{2}$ and the boundary is the worst. Sharpening the meter needs a second scale, a computed $b_1$, or a lattice — none of which the corpus has.
 
@@ -108,7 +108,7 @@ The two are comparable, so the meter is a diagnostic with a resolution about the
 | symbol | meaning |
 | --- | --- |
 | $T_Sn_s$ | $\sum_{\text{real scalars}}T(R_i)$; $4$ for the Hermitian $\mathbf{15}\oplus\mathbf{1}$ |
-| $0.267$ | the change in $1/g^{2}(M_P)$ per scalar doubling |
+| $0.274$ | the change in $1/g^{2}(m_P)$ per scalar doubling |
 | $\frac{b_1}{b_0}\frac{g^{2}}{16\pi^{2}}$ | the relative size of the two-loop omission |
 | $0.00462$ | $g_4^{2}/16\pi^{2}$ at the matching scale |
 
@@ -124,4 +124,4 @@ The two are comparable, so the meter is a diagnostic with a resolution about the
 
 The two-loop equation above is written term by term, $\mu\,dg/d\mu=-\frac{b_0g^{3}}{16\pi^{2}}-\frac{b_1g^{5}}{(16\pi^{2})^{2}}$, and never as a $\beta$: the article's subject is the *size* of the second term relative to the first, and writing them out keeps that ratio visible. The name for their sum, where the literature uses one, is the beta function.
 
-In the variable $\alpha=g^{2}/4\pi$ the three endpoints are $1/\alpha_4(M_P)=74.19,\ 70.84,\ 64.13$, i.e. $\alpha_4=0.0135,\ 0.0141,\ 0.0156$, and the step per doubling is $3.35$ in $1/\alpha$, which is the $4.5$ per cent above. The two-loop ratio becomes $\frac{b_1}{4\pi b_0}\alpha$, numerically identical. The content's step and the truncation are comparable in either variable, which is what one expects of a ratio.
+In the variable $\alpha=g^{2}/4\pi$ the three endpoints are $1/\alpha_4(m_P)=75.86,\ 72.39,\ 65.50$, i.e. $\alpha_4=0.0132,\ 0.0138,\ 0.0153$, and the step per doubling is $3.45$ in $1/\alpha$, which is the $4.5$ per cent above. The two-loop ratio becomes $\frac{b_1}{4\pi b_0}\alpha$, numerically identical. The content's step and the truncation are comparable in either variable, which is what one expects of a ratio.

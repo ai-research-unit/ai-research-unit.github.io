@@ -46,7 +46,7 @@ $$
 Replacing each derivative by its multiplier and each field by its transform, the density's transform is supported on the difference of the two wave numbers, so at a mode the action is
 
 $$
-S=\int\frac{\mathrm{d}^4k}{(2\pi)^4}\;\mathcal{Q}(A) ,
+S=\int d^{4}\nu_{\Phi}\;\mathcal{Q}(A) ,
 \qquad
 \mathcal{Q}(A)=\tfrac12\Bigl([kA]^{2}-\bigl(k^{2}-4\pi^{2}\nu_m^{2}\bigr)\,A\!\cdot\!A\Bigr) ,
 \qquad

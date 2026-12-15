@@ -16,7 +16,7 @@ is subtracted, and what finite remainder survives?
 $$
 \boxed{\;
 E_0=\frac12\sum_k\omega_k\ \text{diverges};\qquad
-E_0^{\mathrm{reg}}\ \text{is finite};\qquad
+E_{\mathrm{reg},0}\ \text{is finite};\qquad
 E_{\mathrm{Casimir}}(d)=E_0(d)-E_0(\infty)\ \text{is finite and measurable}.\;}
 $$
 

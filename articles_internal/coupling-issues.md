@@ -1,5 +1,8 @@
 # Internal Note: Coupling Issues — The Pati–Salam Failure, and What the Primordial Model Does With It
 
+**Coupling convention.** The corpus unrationalized charges satisfy $e^2=\alpha_u$ and $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$. The rationalized amplitude couplings used in the mass, decay, vertex and gauge-self-interaction displays are $\hat e=2\sqrt2\pi e$, $\hat g=2\sqrt2\pi g$, $\hat g_{\mathrm Y}=2\sqrt2\pi g_{\mathrm Y}$, with $\hat e=\hat g\sin\theta_W=\hat g_{\mathrm Y}\cos\theta_W$. At $M_Z$: $e=0.03527$, $g=0.07335$, $g_{\mathrm Y}=0.04022$ and $\hat e=0.31339$, $\hat g=0.65174$, $\hat g_{\mathrm Y}=0.35742$.
+
+
 We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 
 ## The Answer
@@ -162,7 +165,7 @@ $$
 
 with $C_A=4$, eight Dirac fermions from the sixteen Weyl fields, and one real adjoint scalar of sixteen components at the real-scalar weight. **Four consequences, each a number:**
 
-- $b_0>0$, so the phase is asymptotically free and $\alpha_4$ falls from $0.0581$ at $M_X$ to $0.0165$ at $M_P$.
+- $b_0>0$, so the phase is asymptotically free and $\alpha_4$ falls from $0.0581$ at $M_X$ to $0.0161$ at $m_P$.
 - The expansion is good: $\alpha_4/\pi=0.018$ at the transition, so the two-loop term is about two per cent of the change, which is what makes the tree-level rates legitimate.
 - Nothing confines, because the coupling grows only downward and the phase ends at $M_{\mathrm{VR}}$ first.
 - The pole at $2.8918\times10^{-20}$ is arithmetic: $\ln(\mu/M_X)=-17.21/1.379=-12.48$. It lies five and a half decades below $M_{\mathrm{VR}}$, where the coefficient is the Standard Model's, so the line of that article is not the line the theory follows.
@@ -241,7 +244,7 @@ so whatever $y$ does, it does to the lepton line and the colour line alike. **Th
 | $b_0/2\pi$ | $1.379$ |
 | $\alpha_4(M_X)=0.730/4\pi$ | $0.0581$ |
 | $1/\alpha_4(M_X)$ | $17.21$ |
-| $1/\alpha_4(M_P)$ at $0.3986$ | $60.79$ |
+| $1/\alpha_4(m_P)$ at $1$ | $62.05$ |
 | $\mu_{\mathrm{pole}}=M_X e^{-17.21/1.379}$ | $2.8918\times10^{-20}$ |
 | $\tfrac38\times0.730$, the $B-L$ value | $0.274$ |
 | $\tfrac35\times0.730$, the $Y$ value | $0.438$ |
@@ -260,7 +263,7 @@ so whatever $y$ does, it does to the lepton line and the colour line alike. **Th
 
 **The exchange rate is stated plainly.** The model gives up its prediction of $\sin^{2}\theta_W$ and keeps its prediction $m_\ell=3m_q$. The first was wrong at the few-per-cent level in two different places; the second is wrong by $27.5$. **Consistency improved; agreement with experiment did not.**
 
-**What is computed rather than imported.** $b_0=\tfrac{26}{3}$, the running to $\alpha_4(M_P)=0.0165$, the pole at $2.8918\times10^{-20}$, the ratio $g_R/g_L$ in $0.62$–$0.73$, and the ratio $M_X/M_{W_R}$ in $2.2$–$3.1$. **What is imported: the one number $g_4^{2}=4\pi\alpha_s(M_X)$, and with it the whole scale of the model.**
+**What is computed rather than imported.** $b_0=\tfrac{26}{3}$, the running to $\alpha_4(m_P)=0.0165$, the pole at $2.8918\times10^{-20}$, the ratio $g_R/g_L$ in $0.62$–$0.73$, and the ratio $M_X/M_{W_R}$ in $2.2$–$3.1$. **What is imported: the one number $g_4^{2}=4\pi\alpha_s(M_X)$, and with it the whole scale of the model.**
 
 **The open door, named once.** A second condensate, a second Yukawa matrix and a generation index would each touch the mass problem. None is in the model, and no article in the corpus pretends otherwise.
 

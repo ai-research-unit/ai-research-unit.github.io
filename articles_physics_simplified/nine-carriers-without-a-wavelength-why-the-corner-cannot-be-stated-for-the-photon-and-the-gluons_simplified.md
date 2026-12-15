@@ -40,7 +40,7 @@ The coordinate is pinned at order one, and no process makes it small without cha
 | group | carriers | $\lambda_m$ | $\varepsilon_{\mathrm{ad}}$ at $L=2.468\times10^{32}$ |
 |---|---|---|---|
 | photon, gluons | $9$ | $\infty$ | undefined |
-| $W^{\pm}$, $Z$ | $3$ | $6.171\times10^{16}$ | $3.9\times10^{-17}$ |
+| $W_{\pm}$, $Z$ | $3$ | $6.171\times10^{16}$ | $3.9\times10^{-17}$ |
 | fermions | $12$ | $2.715\times10^{16}$–$9.626\times10^{21}$ | $1.8\times10^{-17}$–$6.1\times10^{-12}$ |
 | scalar | $1$ | $3.949\times10^{16}$ | $2.5\times10^{-17}$ |
 

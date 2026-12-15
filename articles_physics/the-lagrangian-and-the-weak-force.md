@@ -1,5 +1,8 @@
 # __The Lagrangian and the Weak Force__
 
+**Coupling convention.** The corpus unrationalized charges satisfy $e^2=\alpha_u$ and $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$. The rationalized amplitude couplings used in the mass, decay, vertex and gauge-self-interaction displays are $\hat e=2\sqrt2\pi e$, $\hat g=2\sqrt2\pi g$, $\hat g_{\mathrm Y}=2\sqrt2\pi g_{\mathrm Y}$, with $\hat e=\hat g\sin\theta_W=\hat g_{\mathrm Y}\cos\theta_W$. At $M_Z$: $e=0.03527$, $g=0.07335$, $g_{\mathrm Y}=0.04022$ and $\hat e=0.31339$, $\hat g=0.65174$, $\hat g_{\mathrm Y}=0.35742$.
+
+
 ----> <a href="../articles_physics_simplified/the-lagrangian-and-the-weak-force_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
@@ -12,7 +15,7 @@ Its place in the sector. The action here is the charged-current term of the sect
 The equation. The parent's equation is the $W$'s own equation with the charged current as source,
 
 $$
-D_{\jmath} W_{+,\imath\jmath}-M_W^2 W_{+,\imath}=\frac{g}{2\sqrt2}J_{+,\imath} ,
+D_{\jmath} W_{+,\imath\jmath}-M_W^2 W_{+,\imath}=\frac{\hat g}{2\sqrt2}J_{+,\imath} ,
 $$
 
 together with its conjugate, in a representative where the kinetic term is the Proca one. The article asks what action has this equation and what becomes of it below the $W$'s mass.
@@ -22,7 +25,7 @@ Three things are established.
 *First, the action.* With $J_{+,\imath}=\bar{\tilde\Xi}_{\mathrm u}\bigl(i\,e_{\imath}\tilde\Xi_{\mathrm d}\vec e_{\mathrm{spt}(\imath)}-e_{\imath}\tilde\Xi_{\mathrm d}\vec e_z\vec e_{\mathrm{spt}(\imath)}\bigr)$,
 
 $$
-S=\int d^4r\;\Bigl[-\tfrac12\sum_{\imath,\jmath}W_{+,\imath\jmath}W_{-,\imath\jmath}+M_W^2\sum_{\imath} W_{+,\imath} W_{-,\imath}-\frac{g}{2\sqrt2}\sum_{\imath}\bigl(W_{+,\imath} J_{+,\imath}+W_{-,\imath} J_{-,\imath}\bigr)\Bigr],
+S=\int d^4r\;\Bigl[-\tfrac12\sum_{\imath,\jmath}W_{+,\imath\jmath}W_{-,\imath\jmath}+M_W^2\sum_{\imath} W_{+,\imath} W_{-,\imath}-\frac{\hat g}{2\sqrt2}\sum_{\imath}\bigl(W_{+,\imath} J_{+,\imath}+W_{-,\imath} J_{-,\imath}\bigr)\Bigr],
 $$
 
 the stationarity conditions are the parent's equations, and the vertex is the third term.
@@ -32,7 +35,7 @@ the stationarity conditions are the parent's equations, and the vertex is the th
 $$
 S_{\mathrm{eff}}=-\frac{G_F}{\sqrt2}\int d^4r\;\sum_{\imath} J_{+,\imath} J_{-,\imath} ,
 \qquad
-\frac{G_F}{\sqrt2}=\frac{g^2}{8M_W^2} .
+\frac{G_F}{\sqrt2}=\frac{\hat g^2}{8M_W^2} .
 $$
 
 The elimination is not an approximation to the action; it is an exact Gaussian integration, and the momentum expansion is the approximation applied to the resulting non-local term.
@@ -62,7 +65,7 @@ $$
 \qquad
 \mathcal{L}_W=-\tfrac12\sum_{\imath,\jmath}W_{+,\imath\jmath}W_{-,\imath\jmath}+M_W^2\sum_{\imath} W_{+,\imath} W_{-,\imath} ,
 \qquad
-\mathcal{L}_{\mathrm{int}}=-\frac{g}{2\sqrt2}\sum_{\imath}\bigl(W_{+,\imath} J_{+,\imath}+W_{-,\imath} J_{-,\imath}\bigr).
+\mathcal{L}_{\mathrm{int}}=-\frac{\hat g}{2\sqrt2}\sum_{\imath}\bigl(W_{+,\imath} J_{+,\imath}+W_{-,\imath} J_{-,\imath}\bigr).
 $$
 
 The interaction is a product of a connection and a current and nothing else: no derivative of the $W$, no derivative of the current. That absence is what makes the elimination of the next section so simple.
@@ -77,7 +80,7 @@ The pairing. The pairing is the Dirac bilinear, and its reality is what makes th
 
 Why the current is a vector and not a bilinear of two independent fields. The current is bilinear in the fermions and linear in each; the action is quartic in the fermions after the elimination, which is the defining feature of a four-fermion theory. The quartic form is real because it is the modulus squared of the current.
 
-The type of the coefficient. One dimensionless coupling and one mass, and their ratio is the measured $G_F$. $g$ is dimensionless and $M_W$ has dimension of mass; $G_F$ has dimension of mass to the minus two and is their combination $g^2/(8M_W^2)$. The action has no dimensionful coupling of its own, and the contact's dimension comes from the mass it eliminated.
+The type of the coefficient. One dimensionless coupling and one mass, and their ratio is the measured $G_F$. $g$ is dimensionless and $M_W$ has dimension of mass; $G_F$ has dimension of mass to the minus two and is their combination $\hat g^2/(8M_W^2)$. The action has no dimensionful coupling of its own, and the contact's dimension comes from the mass it eliminated.
 
 What that means for the theory's status. The contact action is non-renormalizable by power counting, because a coupling of dimension minus two requires an infinite tower of counterterms. That is not a defect of the elimination; it is the statement that the $W$ must be restored above the scale where the expansion fails, and the restoration is the electroweak action.
 
@@ -94,19 +97,19 @@ The selection rule. The selection rule is $SU(2)_L$ and it selects one value. Th
 The variation with respect to $W_{+,\imath}$. In the unitary fixing condition the equation is algebraic in momentum space,
 
 $$
-\bigl(-k^2+M_W^2\bigr)W_{+,\imath}(k)=\frac{g}{2\sqrt2}J_{+,\imath}(k),
+\bigl(-k^2+M_W^2\bigr)W_{+,\imath}(k)=\frac{\hat g}{2\sqrt2}J_{+,\imath}(k),
 $$
 
 where the sign of the mass term makes the kernel invertible for every $k$ and the transverse projector is trivial because the mass term is a Stueckelberg term in this representative. The solution is
 
 $$
-W_{+,\imath}(k)=\frac{g}{2\sqrt2}\frac{J_{+,\imath}(k)}{M_W^2-k^2}.
+W_{+,\imath}(k)=\frac{\hat g}{2\sqrt2}\frac{J_{+,\imath}(k)}{M_W^2-k^2}.
 $$
 
 **The substitution, exact.** Inserting the solution back into the action gives the non-local effective action
 
 $$
-S_{\mathrm{eff}}=-\frac{g^2}{8}\int d^4r\,d^4r'\;\sum_{\imath} J_{+,\imath}(r)\,G(r-r')\,J_{-,\imath}(r'),
+S_{\mathrm{eff}}=-\frac{\hat g^2}{8}\int d^4r\,d^4r'\;\sum_{\imath} J_{+,\imath}(r)\,G(r-r')\,J_{-,\imath}(r'),
 $$
 
 with $G$ the propagator of the massive vector, $G(k)=1/(M_W^2-k^2)$. The Gaussian integration is exact; no approximation has entered.
@@ -116,12 +119,12 @@ The momentum expansion, and where it is justified. For $|k^2|\ll M_W^2$, $G(k)=M
 $$
 \boxed{\;S_{\mathrm{eff}}=-\frac{G_F}{\sqrt2}\int d^4r\;\sum_{\imath} J_{+,\imath} J_{-,\imath}+O\!\left(\frac{\partial^2}{M_W^2}\right),
 \qquad
-\frac{G_F}{\sqrt2}=\frac{g^2}{8M_W^2}\;}
+\frac{G_F}{\sqrt2}=\frac{\hat g^2}{8M_W^2}\;}
 $$
 
 with the second term of the expansion suppressed by $k^2/M_W^2$. At a momentum transfer of $3.2644\times10^{-21}$ the ratio is $1.55\times10^{-6}$, so the contact is accurate to a part per million for nuclear beta decay, and this is why the $W$ is never seen as a propagating degree of freedom in that setting.
 
-The coefficient, counted from the action and not remembered. The interaction carries $\frac{g}{2\sqrt2}$; squaring it gives $\frac{g^2}{8}$, and the eliminated mass supplies $M_W^{-2}$, so the contact is $-\frac{g^2}{8M_W^2}J_{+}J_{-}$ and the coefficient is $\frac{G_F}{\sqrt2}$ with no further factor. A reader who meets $\frac{4G_F}{\sqrt2}$ in a textbook is reading a current written $i\barΞ_{\mathrm{wfn}}\,\vec e_{\imath}\,P_LΞ_{\mathrm{wfn}}\,\vec e_{\mathrm{spt}(\imath)}$: the projector $P_L$ halves the current, so the product of two such currents is four times smaller and the coefficient four times larger. With the full $(1+iR_{\vec e_z})$ current used here, the $\frac{4G_F}{\sqrt2}$ form would be wrong by that factor and the muon rate too large by sixteen. The rate computed from the coefficient above, $\Gamma=G_F^2m_\mu^5/(192\pi^3)=9.8356\times10^{-39}$, is $\tau_{\imath}=1.6180\times10^{37}$ against the measured $1.6256\times10^{37}$ — $0.44\%$ short, which is the size of the radiative correction the tree-level formula omits — and that agreement is the check on the coefficient.
+The coefficient, counted from the action and not remembered. The interaction carries $\frac{\hat g}{2\sqrt2}$; squaring it gives $\frac{\hat g^2}{8}$, and the eliminated mass supplies $M_W^{-2}$, so the contact is $-\frac{\hat g^2}{8M_W^2}J_{+}J_{-}$ and the coefficient is $\frac{G_F}{\sqrt2}$ with no further factor. A reader who meets $\frac{4G_F}{\sqrt2}$ in a textbook is reading a current written $i\barΞ_{\mathrm{wfn}}\,\vec e_{\imath}\,P_LΞ_{\mathrm{wfn}}\,\vec e_{\mathrm{spt}(\imath)}$: the projector $P_L$ halves the current, so the product of two such currents is four times smaller and the coefficient four times larger. With the full $(1+iR_{\vec e_z})$ current used here, the $\frac{4G_F}{\sqrt2}$ form would be wrong by that factor and the muon rate too large by sixteen. The rate computed from the coefficient above, $\Gamma=G_F^2m_\mu^5/(192\pi^3)=9.8356\times10^{-39}$, is $\tau_{\imath}=1.6180\times10^{37}$ against the measured $1.6256\times10^{37}$ — $0.44\%$ short, which is the size of the radiative correction the tree-level formula omits — and that agreement is the check on the coefficient.
 
 ## The Constraints the Action Imposes: The Contact Is a Limit with a Scale
 
@@ -135,7 +138,7 @@ Why the $W$'s own constraint does not appear. In the unitary fixing condition th
 
 ## The Structural Consequence: The Vertex Is Chiral and the Coefficient Is a Ratio of Two Numbers
 
-The statement. The interaction's structure is fixed by the algebra's value projection, and its strength is fixed by the ratio $g^2/M_W^2$. Neither is a new parameter: the vertex is the algebra's, and the strength is the electroweak sector's.
+The statement. The interaction's structure is fixed by the algebra's value projection, and its strength is fixed by the ratio $\hat g^2/M_W^2$. Neither is a new parameter: the vertex is the algebra's, and the strength is the electroweak sector's.
 
 The consequence for the corpus's boundary. This is the one place where a weak-interaction statement is exact in the algebra and not transcribed. The projection is an algebraic operation and the current is an algebra bilinear, so the vertex is carried; the mass and the coupling are not. The article's status is therefore mixed in a precise sense, and the mix is stated rather than hidden.
 
@@ -160,7 +163,7 @@ Energy–momentum. Translation invariance gives $T_{\imath\jmath}$ with the ferm
 Adds.
 
 - *The elimination as a variation.* The contact is not a model of the weak interaction; it is what the action becomes when one field is solved for. The derivation is one line and it is exact up to the momentum expansion.
-- *The coefficient's origin.* $G_F$ is $g^2/(8M_W^2)$ and not a fundamental constant; the action shows the ratio.
+- *The coefficient's origin.* $G_F$ is $\hat g^2/(8M_W^2)$ and not a fundamental constant; the action shows the ratio.
 - *The natural cut-off.* The scale of the expansion is the mass of the eliminated field, and the action makes that visible.
 
 Relabels.
@@ -177,7 +180,7 @@ Is the $(1+iR_{\vec e_z})$ projection derivable from the algebra's structure? Th
 
 ## Summary
 
-The action. The $W$'s Proca action plus $-\frac{g}{2\sqrt2}(W_{+}J_{+}+W_{-}J_{-})$. Varying $W$ gives its equation with the current as source; solving at low momentum gives the contact $-\frac{G_F}{\sqrt2}J_{+}J_{-}$ with $G_F/\sqrt2=g^2/(8M_W^2)$.
+The action. The $W$'s Proca action plus $-\frac{\hat g}{2\sqrt2}(W_{+}J_{+}+W_{-}J_{-})$. Varying $W$ gives its equation with the current as source; solving at low momentum gives the contact $-\frac{G_F}{\sqrt2}J_{+}J_{-}$ with $G_F/\sqrt2=\hat g^2/(8M_W^2)$.
 
 The three findings. The contact is an exact Gaussian elimination followed by a momentum expansion, and the expansion's scale is $M_W$. The $V-A$ structure is the algebra's value projection and is exact. The strength is a ratio of the electroweak coupling and mass, so the four-fermion theory has no parameter of its own.
 

@@ -54,7 +54,7 @@ The sixteen axis-free products are real signed permutation matrices: four entrie
 The columns of the change matrix are the frame vectors' coordinates in the coefficient basis — $\tilde\Pi_{\mathrm{id},+}$, $\vec\Pi_{\mathrm{nil},+}$, $\vec\Pi_{\mathrm{nil},-}$, $\tilde\Pi_{\mathrm{id},-}$ in the order $(e_t,\vec e_x,\vec e_y,\vec e_z)$:
 
 $$
-C_{\Pi}=\tfrac12\begin{pmatrix}1&0&0&1\\0&i&i&0\\0&1&-1&0\\i&0&0&-i\end{pmatrix},\qquad
+C_{\Pi}=\tfrac12\begin{pmatrix}1&0&0&1\\0&i&i&0\\0&1&-1&0\i&0&0&-i\end{pmatrix},\qquad
 L_{\mathrm{axf}}(\tilde Q)=C_{\Pi}L_{\mathrm{pau}}(\tilde Q)C_{\Pi}^{-1},\qquad
 R_{\mathrm{axf}}(\tilde Q)=C_{\Pi}R_{\mathrm{pau}}(\tilde Q)C_{\Pi}^{-1},
 $$

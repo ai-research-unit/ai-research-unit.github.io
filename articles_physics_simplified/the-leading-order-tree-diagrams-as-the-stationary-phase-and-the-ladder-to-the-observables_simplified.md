@@ -48,7 +48,7 @@ The equivalence is precise and it is bounded. The two expansions are the same di
 | the equation route | the diagram route |
 |---|---|
 | $\delta S=0$ | the stationary point, order $(\frac{1}{2\pi})^{0}$ |
-| $\Xi_{\mathrm{c}}=\Xi_{0}+g\Xi_{1}+\cdots$ | the tree diagrams at $O(g^{n})$ |
+| $\Xi_{\mathrm{c}}=\Xi_{0}+g\Xi_{1}+\cdots$ | the tree diagrams at $O(g_{n})$ |
 | $S^{(2)}$ inverted once | the propagator, one line |
 | the source built from earlier terms | the vertex, one point |
 | the determinant of $S^{(2)}$ | the one-loop diagrams |

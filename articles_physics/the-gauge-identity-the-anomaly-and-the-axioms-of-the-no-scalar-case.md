@@ -82,7 +82,7 @@ since the fermions are massless, the rotation is free and $\theta_{4}$ is unobse
 article states.
 
 **What it does below condensation.** It fixes the Wess–Zumino term and the anomalous decays of the Goldstones:
-the case's version of $\pi^{0}\to\gamma\gamma$, with fifteen Goldstones instead of eight.
+the case's version of $\pi_{0}\to\gamma\gamma$, with fifteen Goldstones instead of eight.
 
 ## The Identity, Written
 

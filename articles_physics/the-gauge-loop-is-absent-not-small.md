@@ -74,7 +74,7 @@ correlator by the same factor, which the measure absorbs.
 
 | object | the parent, $g_{4}\neq0$ | the case, $g_{4}=0$ |
 | --- | --- | --- |
-| connection operator | $\Box\delta_{ab}+g_{4}[A,\cdot]^{ab}$ | $\Box\,\delta_{ab}$ |
+| connection operator | $\Box\delta_{ab}+g_{4}[A,\cdot]_{ab}$ | $\Box\,\delta_{ab}$ |
 | ghost operator | $\bar c\,(\Box+g_{4}A)\,c$ | $\bar c\,\Box\,c$ |
 | the two determinants | functionals of the background | constants |
 | the gauge counterterm | $\propto\operatorname{tr}F^{2}$, with $b_{0}=34/3$ | empty |
@@ -188,9 +188,9 @@ evidence that the gauge sector's absence is a different kind of statement and no
 
 ## The Currency the Error Bar Is Paid In
 
-**The parent's currency.** The phase prints one number, $\alpha_{4}/\pi=1.85\%$ at $M_{X}$ and $0.43\%$ at $M_{P}$,
+**The parent's currency.** The phase prints one number, $\alpha_{4}/\pi=1.85\%$ at $M_{X}$ and $0.42\%$ at $M_{P}$,
 and it can print it because $\alpha_{4}$ is the one constant of the phase with a value: it is matched to
-$\alpha_{s}(M_{Z})$, so $1/\alpha_{4}$ runs from $17.2$ to $74.2$ across the window. The error bar is a percentage of
+$\alpha_{s}(M_{Z})$, so $1/\alpha_{4}$ runs from $17.2$ to $75.9$ across the window. The error bar is a percentage of
 an imported number. It is genuine, and it is borrowed.
 
 **What the value does to the currency.** At $g_{4}=0$ the imported number is zero, and no fraction of it is an error
@@ -201,7 +201,7 @@ error bar and cannot price its matter sector; the case prices its matter sector 
 
 | | the parent, $g_{4}\neq0$ | the case, $g_{4}=0$ |
 | --- | --- | --- |
-| the loop-counting remainder | $\alpha_{4}/\pi=1.85\%$ at $M_{X}$, $0.43\%$ at $M_{P}$ | no gauge series to truncate |
+| the loop-counting remainder | $\alpha_{4}/\pi=1.85\%$ at $M_{X}$, $0.42\%$ at $M_{P}$ | no gauge series to truncate |
 | the coefficient in the remainder | a power of $\alpha_{4}$ | $(9\lambda_{1}^{2}-\tfrac14y^{4})/64\pi^{2}$ |
 | the values it needs | one: $\alpha_{4}$ | two: $\lambda_{1}$ and $y$, neither printed |
 | what the error bar is made of | the coupling | the quartic and the Yukawa |
@@ -266,7 +266,7 @@ $g_{4}$: $g_{4}^{5}$ at two loops, $g_{4}^{7}$ at three. At the value every term
 not run at any order, for the same reason at every order.
 
 **The parent's running, for contrast.** The phase prints one running number: $1/\alpha_{4}$ from $17.2$ at $M_{X}$ to
-$74.2$ at $M_{P}$, a coupling that falls by a factor of four across nine e-folds, with the Landau pole the running
+$75.9$ at $M_{P}$, a coupling that falls by a factor of four across nine e-folds, with the Landau pole the running
 predicts at $5.55\times10^{-19}$. At the value $1/\alpha_{4}$ is infinite at every scale, no pole's scale is ever
 reached, and the nine e-folds survive as an interval across which the coupling does not change.
 
@@ -279,7 +279,7 @@ bar cannot be a growing percentage of nothing.
 | quantity | the parent | the case |
 | --- | --- | --- |
 | $\beta(g_{4})$ | $-(34/3)\,g_{4}^{3}/16\pi^{2}$ | zero at every order |
-| $1/\alpha_{4}$ across the window | $17.2$ to $74.2$ | $\infty$ at every scale |
+| $1/\alpha_{4}$ across the window | $17.2$ to $75.9$ | $\infty$ at every scale |
 | the Landau pole | $5.55\times10^{-19}$ | no scale: the equation is $g'=0$ |
 | nine e-folds, $M_{X}$ to $M_{P}$ | the coupling falls by a factor of four | nothing falls |
 | the matter running | quartic and Yukawa, gauge terms included | the same, gauge terms deleted |
@@ -311,7 +311,7 @@ order, the running equation's solution through zero is unique, and the parent's 
 | symbol | meaning |
 | --- | --- |
 | $g_{4}$, $\alpha_{4}=g_{4}^{2}/4\pi$ | the connection's coupling; $\alpha_{4}=0.0581$ at $M_{X}$ |
-| $\alpha_{4}/\pi$ | the parent's loop remainder, $1.85\%$ at $M_{X}$ and $0.43\%$ at $M_{P}$ |
+| $\alpha_{4}/\pi$ | the parent's loop remainder, $1.85\%$ at $M_{X}$ and $0.42\%$ at $M_{P}$ |
 | $\lambda_{1}$, $\lambda_{2}$ | the quartics; $\lambda_{1}<0$ on the vacuum branch |
 | $y$ | the Yukawa coupling, unvalued |
 | $\mu_{\Xi}$, $\mu_{s}$ | the two scalar mass parameters, fifteen and one |

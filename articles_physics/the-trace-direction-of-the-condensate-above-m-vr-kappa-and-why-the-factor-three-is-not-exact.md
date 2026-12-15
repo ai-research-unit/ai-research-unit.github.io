@@ -241,10 +241,10 @@ with $\mu_{s}=0.02\mu_{\Xi}$. The trace-dominated branch is the one that moves t
 $$
 \lambda_{5}\ \ge\ 0,
 \qquad
-\lambda_{5}\ \le\ \lambda_{5}^{\max},
+\lambda_{5}\ \le\ \lambda_{\max,5},
 $$
 
-the upper limit being where $Q(x)=\lambda_{1}(4x^{4}+72x^{2}-96x+84)+\lambda_{2}(4x^{2}+12)^{2}+\lambda_{5}(16x^{4}+144x^{2}-96x)$ first touches zero; at $\lambda_{1}=-0.05$, $\lambda_{2}=0.1$ it is $\lambda_{5}^{\max}=0.775$. Scanning the whole admissible window and all $\mu_{s}$, the largest $\kappa$ any stable minimum attains is
+the upper limit being where $Q(x)=\lambda_{1}(4x^{4}+72x^{2}-96x+84)+\lambda_{2}(4x^{2}+12)^{2}+\lambda_{5}(16x^{4}+144x^{2}-96x)$ first touches zero; at $\lambda_{1}=-0.05$, $\lambda_{2}=0.1$ it is $\lambda_{\max,5}=0.775$. Scanning the whole admissible window and all $\mu_{s}$, the largest $\kappa$ any stable minimum attains is
 
 $$
 \kappa_{\max}\approx-2.1\quad(\lambda_{5}\approx0.4\text{–}0.6),
@@ -374,7 +374,7 @@ Three routes, ordered by what they cost.
 
 A colour-preserving condensate is a two-parameter plane, $\Xi=\operatorname{diag}(\ell,q,q,q)$, and the invariant content is the single ratio $\kappa=\ell/q$. The traceless direction the corpus declares is the line $\kappa=-3$, and the potential does not lie on it: $\operatorname{tr}\Xi^{4}$ carries a $t$-linear term $-96tv^{3}$, so $t=0$ is stationary only for $\lambda_{5}=-\lambda_{1}$, which the corpus's own census does not choose.
 
-The consequence is a bound on the sign. $\kappa=(\tau-3)/(\tau+1)$ exactly, and the measured ratios need $\tau>2.2$, while the vacuum has $\tau<0$ and $\kappa\le-3$ at $\lambda_{5}=0$; allowing $\lambda_{5}\ne0$ up to the boundedness limit $\lambda_{5}^{\max}=0.775$ raises $\kappa$ no further than $-2.1$. A trace-dominated branch of metastable minima does reach $\kappa=-0.109$ — the measured magnitude with the opposite sign — but it sits $2.1\,\mu_{\Xi}^{2}$ above the vacuum and vanishes above $\mu_{s}\approx0.03\,\mu_{\Xi}$. So the sector's one number is predicted, and it has the wrong sign and the wrong magnitude by at least a factor $19$.
+The consequence is a bound on the sign. $\kappa=(\tau-3)/(\tau+1)$ exactly, and the measured ratios need $\tau>2.2$, while the vacuum has $\tau<0$ and $\kappa\le-3$ at $\lambda_{5}=0$; allowing $\lambda_{5}\ne0$ up to the boundedness limit $\lambda_{\max,5}=0.775$ raises $\kappa$ no further than $-2.1$. A trace-dominated branch of metastable minima does reach $\kappa=-0.109$ — the measured magnitude with the opposite sign — but it sits $2.1\,\mu_{\Xi}^{2}$ above the vacuum and vanishes above $\mu_{s}\approx0.03\,\mu_{\Xi}$. So the sector's one number is predicted, and it has the wrong sign and the wrong magnitude by at least a factor $19$.
 
 Nothing else moves: the stabiliser, the nine, the six, the charges, and $B-L$ are all $\kappa$-independent, and the leptoquark mass becomes $2(\kappa-1)^{2}q^{2}$ with the corpus's $32q^{2}$ at $\kappa=-3$. The repair is either the coefficient relation $\lambda_{5}=-\lambda_{1}$, which is a symmetry statement still to be made, or a representation outside $\mathbf{15}\oplus\mathbf1$, which the corpus's own argument against the Majorana contraction closes.
 

@@ -1,5 +1,6 @@
 # __The Running of the Two Couplings: Thresholds and the Piecewise Coupling (simplified)__
 
+
 ----> <a href="../articles_physics/the-running-of-the-two-couplings-thresholds-and-the-piecewise-coupling.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 

@@ -1,5 +1,6 @@
 # __The Charge Theorem: The Sextet Cannot Be Recomposed Into the Weak Pair__
 
+
 ----> <a href="../articles_physics_simplified/the-charge-theorem-the-sextet-cannot-be-recomposed-into-the-weak-pair_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 

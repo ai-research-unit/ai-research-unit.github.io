@@ -1,5 +1,7 @@
 # __The Dirac Equation in the Non-Quantum Limit__
 
+**Charge convention.** Charges are dimensionless Original Planck charges with $\epsilon_0=1$; the elementary charge magnitude is $e^{2}=\alpha_u=1/861.023$, the Coulomb potential is $e/r$, the force is $e_1e_2/r^2$, and the electron carries $-e$. The charge/coupling letter $q$ is signed as stated on the page: $q=Qe$ where the page uses the electric-charge sign, and $q=-Qe$ where it uses the opposite coupling sign.
+
 ----> <a href="../articles_physics_simplified/the-dirac-equation-in-the-non-quantum-limit_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
@@ -21,7 +23,7 @@ and that the four brackets are of four types. The limit is an ordering of these 
 
 What makes this family different from the two scalar ones. The Klein–Gordon limit produces one equation and one transport law; here the classical object is a fluid with a velocity *and* a spin, and order one carries three transport laws — the density, the velocity and the spin. The limit's output is a spinning fluid, and the spin's law is the one the corpus's *Relativistic Mechanics from the Dirac Wave* derives.
 
-Order zero is not only a mass shell, and that is the family's characteristic statement. In the scalar case the eikonal fixes a relation among the four components of the phase gradient. Here, once the phase bracket dominates, the equation becomes algebraic in the frame, and its content is the mass shell *plus* a polarisation condition: given the momentum, the pair $2\pi i\tilde\Upsilon_\Phi\tilde\Xi_0^{R}=2\pi\nu_m\tilde\Xi_0^{L}$ fixes the frame up to the two branches. The Dirac eikonal fixes the momentum and the spin's polarisation together.
+Order zero is not only a mass shell, and that is the family's characteristic statement. In the scalar case the eikonal fixes a relation among the four components of the phase gradient. Here, once the phase bracket dominates, the equation becomes algebraic in the frame, and its content is the mass shell *plus* a polarisation condition: given the momentum, the pair $2\pi i\tilde\Upsilon_\Phi\tilde\Xi_{0,R}=2\pi\nu_m\tilde\Xi_{0,L}$ fixes the frame up to the two branches. The Dirac eikonal fixes the momentum and the spin's polarisation together.
 
 The parent is honest about how much of that is a result, and this article repeats the honesty. The mass-shell relation $\tilde\Upsilon_\Phi\tilde\Upsilon_\Phi^{\natural}=-\nu_m^{2}$ is, in the parent's words, *a restatement and not a result*: the hypothesis defines $\tilde\Upsilon_\Phi$ as $ik_m$ times an invertible element, so the conclusion repeats the definition. What survives the objection is the geometric content, and that content is what the limit uses.
 
@@ -94,9 +96,9 @@ What the ordering does not use. It does not use the potential's strength, becaus
 Keep the phase bracket alone. Then $\partial_{\imath}\tilde\Xi=i(\partial_{\imath}\theta_{\mathrm{pha}})\tilde\Xi$, the derivative is a left multiplication by the momentum, and the equation becomes algebraic:  **The sign of the left action.** A left multiplier is an element of the algebra, and the algebra covers the rotation group twice: the rotor that returns a frame after a full turn is $-e_t$ on a field multiplied on the left, $\tilde u(\theta+2\pi)=-\tilde u(\theta)$, so the frame returns after $2\pi$ and the field after $4\pi$. The sign is the double cover, a property of the carrier and not of this equation (*The Classical Origin of $g-2$ in Biquaternionic Form*, §*The Algebraic Factor Two*).
 
 $$
-2\pi i\tilde\Upsilon_\Phi\tilde\Xi_0^{R}=2\pi\nu_m\tilde\Xi_0^{L},
+2\pi i\tilde\Upsilon_\Phi\tilde\Xi_{0,R}=2\pi\nu_m\tilde\Xi_{0,L},
 \qquad
-2\pi i\tilde\Upsilon_\Phi^{\natural}\tilde\Xi_0^{L}=2\pi\nu_m\tilde\Xi_0^{R},
+2\pi i\tilde\Upsilon_\Phi^{\natural}\tilde\Xi_{0,L}=2\pi\nu_m\tilde\Xi_{0,R},
 \qquad
 \tilde\Upsilon_\Phi\tilde\Upsilon_\Phi^{\natural}=-\nu_m^{2}.
 $$
@@ -106,7 +108,7 @@ The third relation is not independent and the parent says so. With $\tilde\Upsil
 What order zero therefore contains, stated exactly. One relation among the four components of $\tilde\Upsilon_\Phi$ — the mass shell — and one relation between the two values that fixes the frame given the momentum,
 
 $$
-\boxed{\ \tilde\Xi_0^{L}=-\mathcal B_\Psi\,\tilde\Xi_0^{R},\qquad \mathcal B_\Psi=\tilde U_{\Psi,\mathrm b}^{-2}\ }
+\boxed{\ \tilde\Xi_{0,L}=-\mathcal B_\Psi\,\tilde\Xi_{0,R},\qquad \mathcal B_\Psi=\tilde U_{\Psi,\mathrm b}^{-2}\ }
 $$
 
 The mass term is the four-vector factor, which is the parent's section title and the algebra's own statement: the mass couples the two halves through the boost, and the boost is what the velocity is made of. **A massive field's two values are related by its four-velocity.**
@@ -130,7 +132,7 @@ the continuity equation with the velocity of the frame. It is the scalar part of
 The velocity's law. The boost's connection transports $\tilde V_\Phi$, and its content is that the four-velocity is parallel-transported along the ray up to the force. In the free case the ray is straight and the law is empty; with a connection it is the Lorentz force,
 
 $$
-\frac{d\vec\pi}{dt'}=ϙ\bigl(\vec E+\vec v\times\vec B\bigr),
+\frac{d\vec\pi}{dt'}=q\bigl(\vec E+\vec v\times\vec B\bigr),
 \qquad
 \vec\pi=m\sinh\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}} ,
 $$
@@ -153,19 +155,19 @@ The current and the spin are exact and the limit does not produce them. $\tilde 
 
 The limit above is the free equation's. Minimal coupling changes it in a way that is entirely a matter of which variables carry the frame, and the honest part is that the spin's own law does not change at all. This section states the coupled limit; the coupled equation itself, its covariance and its current are *The Minimal Coupling of the Biquaternion Dirac Field to Electromagnetism*'s, and the polar reading of the coupling is *The Dirac Equation in Biquaternionic Polar Variables*', §*The Coupled Word*.
 
-**The letters.** The corpus's covariant derivative is $\tilde\nabla_{\mathrm{gco},\Phi,\imath}=\partial/\partial R_{\imath}+2\pi i\,ϙA_{\imath}$ with $ϙ$ the charge of the field, $ϙ=-e$ for the electron. This section writes $ϙ$ throughout, the potential as $\tilde A_\Phi=i\xi_{\mathrm{pot}}e_t+\vec A$, and the two mechanical variables as the corpus's Dirac side writes them,
+**The letters.** The corpus's covariant derivative is $\tilde\nabla_{\mathrm{gco},\Phi,\imath}=\partial/\partial R_{\imath}+2\pi i\,qA_{\imath}$ with $q$ the charge of the field, $q=-e$ for the electron. This section writes $q$ throughout, the potential as $\tilde A_\Phi=i\xi_{\mathrm{pot}}e_t+\vec A$, and the two mechanical variables as the corpus's Dirac side writes them,
 
 $$
-\Pi_t=\partial_{r'_t}S+ϙ\xi_{\mathrm{pot}},
+\Pi_t=\partial_{r'_t}S+q\xi_{\mathrm{pot}},
 \qquad
-\vec\pi=\vec\nabla_\Phi S-ϙ\vec A,
+\vec\pi=\vec\nabla_\Phi S-q\vec A,
 $$
 
 the combinations of *Relativistic Mechanics from the Dirac Wave*, where the relative sign is forced by local invariance.
 
 ### One Addition, and Two Frames
 
-The whole of the classical coupling is one addition to the wavevector of the coupling companion, and in these letters it reads $\tilde\Upsilon_{\Phi,\mathrm{gco}}=\tilde\Upsilon_\Phi+ϙ\tilde A_\Phi$, whose slots are the two mechanical variables and nothing else:
+The whole of the classical coupling is one addition to the wavevector of the coupling companion, and in these letters it reads $\tilde\Upsilon_{\Phi,\mathrm{gco}}=\tilde\Upsilon_\Phi+q\tilde A_\Phi$, whose slots are the two mechanical variables and nothing else:
 
 $$
 \frac{1}{2\pi}\kappa_t=\Pi_t,
@@ -187,7 +189,7 @@ $$
 \vec\pi=m\sinh\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}} ,
 $$
 
-so the rapidity is the trajectory's and the four-velocity is the one the path has. The canonical wavevector is then the mechanical one plus the potential's share, $\tilde\Upsilon_\Phi=\tilde\Upsilon_{\Phi,\mathrm{gco}}-ϙ\tilde A_\Phi$. **A reader who keeps the canonical momentum in the frame's slot gets a boost that is not the trajectory's**, and the error is first order in the potential.
+so the rapidity is the trajectory's and the four-velocity is the one the path has. The canonical wavevector is then the mechanical one plus the potential's share, $\tilde\Upsilon_\Phi=\tilde\Upsilon_{\Phi,\mathrm{gco}}-q\tilde A_\Phi$. **A reader who keeps the canonical momentum in the frame's slot gets a boost that is not the trajectory's**, and the error is first order in the potential.
 
 ### The Criterion Moves to the Mechanical Wavevector
 
@@ -207,9 +209,9 @@ $$
 
 the free shell with the mechanical variables in place of the canonical ones. One relation among four components, and the statement that the mechanical wavevector over $\nu_m$ is invertible.
 
-**The polarisation is the free relation in the kinetic frame.** The chiral link is $\tilde\Xi_0^{L}=-\mathcal B_\Psi\tilde\Xi_0^{R}$ with $\mathcal B_\Psi=\tilde U_{\Psi,\mathrm b}^{-2}$, and $\mathcal B_\Psi$ is now the kinetic boost. The two values are therefore related in the frame of the trajectory; in the canonical frame the same relation would carry a boost that is not the velocity's, and the difference is the potential's.
+**The polarisation is the free relation in the kinetic frame.** The chiral link is $\tilde\Xi_{0,L}=-\mathcal B_\Psi\tilde\Xi_{0,R}$ with $\mathcal B_\Psi=\tilde U_{\Psi,\mathrm b}^{-2}$, and $\mathcal B_\Psi$ is now the kinetic boost. The two values are therefore related in the frame of the trajectory; in the canonical frame the same relation would carry a boost that is not the velocity's, and the difference is the potential's.
 
-**The two momenta are different objects with different laws.** $\vec p=\vec\pi+ϙ\vec A=m\sinh\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}}+ϙ\vec A$ and $\partial_{r'_t}S=\Pi_t-ϙ\xi_{\mathrm{pot}}$. The canonical momentum is conserved only where the potential is; the kinetic one is what the force changes. Nothing in the free limit showed the difference, because without a potential there is none.
+**The two momenta are different objects with different laws.** $\vec p=\vec\pi+q\vec A=m\sinh\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}}+q\vec A$ and $\partial_{r'_t}S=\Pi_t-q\xi_{\mathrm{pot}}$. The canonical momentum is conserved only where the potential is; the kinetic one is what the force changes. Nothing in the free limit showed the difference, because without a potential there is none.
 
 ### Order One: the Same Three Laws in the Mechanical Variables
 
@@ -241,7 +243,7 @@ the same identity the free limit's connection produced, read in the mechanical v
 
 It changes the frame, and with it the polarisation, the velocity and the current, which become statements about the trajectory. It changes the criterion's slot, from $\vec p$ to $\vec\pi$. It does not change the order structure, which is the same three orders for the same reasons. It does not reach the rotor. And it does not remove the amplitude's absence: the equation is first order, so no amplitude-curvature term exists to order or to discard, in the coupled case as in the free one.
 
-**What was checked.** The substitution was checked to be one addition, slot by slot, with the two slots matching $\Pi_t$ and $\vec\pi$ and no independent sign. The shell was checked to reduce to $\Pi_t^{2}-\lvert\vec\pi\rvert^{2}=m^{2}$ and to the free case at zero potential, term for term. The bracket types were checked against the parent's table, the exclusion of the rotor by type among them. The force was checked independently: with arbitrary $\xi_{\mathrm{pot}}$ and $\vec A$ the three components of $-\frac{1}{2\Pi_t}\partial_{\imath}(\Pi_t^{2}-\lvert\vec\pi\rvert^{2})-(\mathrm{d}\pi_{\imath}/\mathrm{d}t'-ϙ(\vec E+\vec v\times\vec B)_{\imath})$ vanish identically, the algebra kept explicit rather than evaluated.
+**What was checked.** The substitution was checked to be one addition, slot by slot, with the two slots matching $\Pi_t$ and $\vec\pi$ and no independent sign. The shell was checked to reduce to $\Pi_t^{2}-\lvert\vec\pi\rvert^{2}=m^{2}$ and to the free case at zero potential, term for term. The bracket types were checked against the parent's table, the exclusion of the rotor by type among them. The force was checked independently: with arbitrary $\xi_{\mathrm{pot}}$ and $\vec A$ the three components of $-\frac{1}{2\Pi_t}\partial_{\imath}(\Pi_t^{2}-\lvert\vec\pi\rvert^{2})-(\mathrm{d}\pi_{\imath}/\mathrm{d}t'-q(\vec E+\vec v\times\vec B)_{\imath})$ vanish identically, the algebra kept explicit rather than evaluated.
 
 **What was not checked.** No precession rate was integrated and no anomalous-moment term was constructed. The claims are about structure, identities and types.
 
@@ -281,7 +283,7 @@ The mass-shell restatement was checked to be a restatement. With $\tilde\Upsilon
 
 The word has four factors and the derivative has four brackets: the scale's, the phase's, the boost's and the rotor's. The limit assigns order zero to the phase's and order one to the other three.
 
-Order zero is the algebraic frame system plus the mass shell: $2\pi i\tilde\Upsilon_\Phi\tilde\Xi_0^{R}=2\pi\nu_m\tilde\Xi_0^{L}$ with $\tilde\Upsilon_\Phi\tilde\Upsilon_\Phi^{\natural}=-\nu_m^{2}$, and the two values are related by the boost, $\tilde\Xi_0^{L}=-\mathcal B_\Psi\tilde\Xi_0^{R}$. The Dirac eikonal fixes the momentum and the polarisation together, which no scalar eikonal does.
+Order zero is the algebraic frame system plus the mass shell: $2\pi i\tilde\Upsilon_\Phi\tilde\Xi_{0,R}=2\pi\nu_m\tilde\Xi_{0,L}$ with $\tilde\Upsilon_\Phi\tilde\Upsilon_\Phi^{\natural}=-\nu_m^{2}$, and the two values are related by the boost, $\tilde\Xi_{0,L}=-\mathcal B_\Psi\tilde\Xi_{0,R}$. The Dirac eikonal fixes the momentum and the polarisation together, which no scalar eikonal does.
 
 Order one carries three transport laws: the density's, the velocity's and the spin's. The first is the continuity equation, the second is the Lorentz force in the coupled case, and the third is the precession including Thomas's, and the corpus derives the last two in *Relativistic Mechanics from the Dirac Wave*.
 

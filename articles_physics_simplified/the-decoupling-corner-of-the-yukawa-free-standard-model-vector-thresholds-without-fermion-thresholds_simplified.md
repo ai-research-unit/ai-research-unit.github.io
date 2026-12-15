@@ -1,5 +1,8 @@
 # __The Decoupling Corner of the Yukawa-Free Standard Model: Vector Thresholds Without Fermion Thresholds__ (simplified)
 
+**Coupling convention.** The corpus unrationalized charges satisfy $e^2=\alpha_u$ and $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$; the rationalized amplitude couplings used in the mass, decay, vertex and gauge-self-interaction displays are $\hat e=2\sqrt2\pi e$, $\hat g=2\sqrt2\pi g$, $\hat g_{\mathrm Y}=2\sqrt2\pi g_{\mathrm Y}$, so $\hat e=\hat g\sin\theta_W=\hat g_{\mathrm Y}\cos\theta_W$.
+
+
 ----> <a href="../articles_physics/the-decoupling-corner-of-the-yukawa-free-standard-model-vector-thresholds-without-fermion-thresholds.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
@@ -8,7 +11,7 @@
 ## The Load-Bearing Ideas
 
 1. **Thresholds.** Only $M_W,M_Z,m_h$; $W,Z,h$ integrated out at their masses.
-2. **Matching.** $G_F/\sqrt2=g^2/(8M_W^2)=1/(2v^2)$; neutral-current four-fermion operators; no CKM factor.
+2. **Matching.** $G_F/\sqrt2=\hat g^2/(8M_W^2)=1/(2v^2)$; neutral-current four-fermion operators; no CKM factor.
 3. **Fermions.** All massless at all scales; no fermion decoupling and no top threshold.
 4. **Gauge running.** Six massless quark flavours give $b_3=-7$ everywhere; weak contributions removed below $M_W$.
 5. **Higgs.** Decouples at $m_h$ with no fermion-loop threshold correction.
@@ -16,7 +19,7 @@
 
 ## Preserved Numbers and Qualifications
 
-The neutral-current coefficient is proportional to $g^2/(M_Z^2\cos^2\theta_W)$ times $(T_3-\sin^2\theta_WQ)^2$. No Yukawa matching arises because $h\bar f f=0$. The top contributes as a massless flavour above and below $M_W$.
+The neutral-current coefficient is proportional to $\hat g^2/(M_Z^2\cos^2\theta_W)$ times $(T_3-\sin^2\theta_WQ)^2$. No Yukawa matching arises because $h\bar f f=0$. The top contributes as a massless flavour above and below $M_W$.
 
 ## The Main Equation
 
@@ -31,20 +34,20 @@ $$
 ## Additional Review Points
 
 - Below $M_W$ the effective Lagrangian is $\mathcal L_{\mathrm{eff}}=\mathcal L_{\mathrm{QCD+QED}}^{(m_f=0)}-\frac{4G_F}{\sqrt2}\sum_ic_iO_i^{(6)}+\mathcal O(M_W^{-4})$ with $m_f=0$ at all scales.
-- The matching gives $G_F/\sqrt2=g^2/(8M_W^2)=1/(2v^2)$ and flavour-diagonal four-fermion operators with no CKM factor.
+- The matching gives $G_F/\sqrt2=\hat g^2/(8M_W^2)=1/(2v^2)$ and flavour-diagonal four-fermion operators with no CKM factor.
 - The only thresholds are the vector and Higgs masses $M_W,M_Z,m_h$; there is no fermion mass threshold and the top is massless at every scale.
 - Above $M_W$ all six massless quark flavours contribute to $b_3=-7$ and to the gauge beta functions; below $M_W$ no fermion is removed.
 - No top-Yukawa matching correction to the Higgs quartic appears because $y_t=0$, and no $t\bar t$ threshold exists.
 
 ## Key Checks and Limits
 
-**Derivation snapshot.** Integrate out the $W,Z$ and Higgs at their mass thresholds $M_W,M_Z,m_h$; below $M_W$ the effective theory is massless QCD+QED with Fermi four-fermion operators. Match the charged-current operator coefficient $g^2/(2M_W^2)$ and the neutral-current coefficient proportional to $g^2/(M_Z^2\cos^2\theta_W)$ times the $T_3-\sin^2\theta_WQ$ weights. Use $G_F/\sqrt2=g^2/(8M_W^2)=1/(2v^2)$ with $M_W=gv/2$ to fix the Fermi matching; no CKM factor enters because the flavour basis is arbitrary in the massless theory. Show that the Higgs decouples at $m_h$ with no fermion-loop matching correction: its couplings to fermions vanish and its gauge couplings are accounted for in the bosonic matching. Check that all six quark flavours and three generations contribute as massless fields to $b_3=-7$ and to the QED and weak gauge beta functions above $M_W$; below $M_W$ the same massless fermions remain in QCD+QED, so no fermion threshold occurs. Note that the top quark is not a heavy state and is never integrated out; there is no $t\bar t$ threshold and no top-Yukawa matching correction to the Higgs quartic.
+**Derivation snapshot.** Integrate out the $W,Z$ and Higgs at their mass thresholds $M_W,M_Z,m_h$; below $M_W$ the effective theory is massless QCD+QED with Fermi four-fermion operators. Match the charged-current operator coefficient $\hat g^2/(2M_W^2)$ and the neutral-current coefficient proportional to $\hat g^2/(M_Z^2\cos^2\theta_W)$ times the $T_3-\sin^2\theta_WQ$ weights. Use $G_F/\sqrt2=\hat g^2/(8M_W^2)=1/(2v^2)$ with $M_W=\hat g\,v/2$ to fix the Fermi matching; no CKM factor enters because the flavour basis is arbitrary in the massless theory. Show that the Higgs decouples at $m_h$ with no fermion-loop matching correction: its couplings to fermions vanish and its gauge couplings are accounted for in the bosonic matching. Check that all six quark flavours and three generations contribute as massless fields to $b_3=-7$ and to the QED and weak gauge beta functions above $M_W$; below $M_W$ the same massless fermions remain in QCD+QED, so no fermion threshold occurs. Note that the top quark is not a heavy state and is never integrated out; there is no $t\bar t$ threshold and no top-Yukawa matching correction to the Higgs quartic.
 
 **Counting check.** The matching uses $g,g_{\mathrm Y},v$; below the electroweak thresholds the theory has $g_s$ and $e$, with all six quark flavours and three charged leptons massless at every scale. The fields are twelve gauge bosons, $45$ massless Weyl components and one complex scalar doublet; all Yukawa matrices vanish.
 
 **Limit check.** Going above $M_W$ requires the full Yukawa-free Standard Model with dynamical $W,Z$ and Higgs. Restoring the top Yukawa introduces a top threshold and top-loop matching corrections. Below the QCD scale confinement and chiral symmetry breaking replace the quark–gluon description by the chiral Lagrangian with $35$ massless Goldstones.
 
-**Consistency check.** Verify the decoupling at $M_W,M_Z,m_h$ and the resulting massless QCD+QED below $M_W$. Check the matching $G_F/\sqrt2=g^2/(8M_W^2)=1/(2v^2)$ and the absence of CKM factors. Check that no fermion mass threshold exists and that the top remains massless at every scale. Check that $b_3=-7$ arises from six massless flavours and that no top-Yukawa matching correction appears.
+**Consistency check.** Verify the decoupling at $M_W,M_Z,m_h$ and the resulting massless QCD+QED below $M_W$. Check the matching $G_F/\sqrt2=\hat g^2/(8M_W^2)=1/(2v^2)$ and the absence of CKM factors. Check that no fermion mass threshold exists and that the top remains massless at every scale. Check that $b_3=-7$ arises from six massless flavours and that no top-Yukawa matching correction appears.
 
 **Place in the category.** This simplified account keeps the claim, the main equation, the load-bearing facts and the limits; the full article supplies the detailed derivation, the consistency audit, the internal links and the convention notes.
 

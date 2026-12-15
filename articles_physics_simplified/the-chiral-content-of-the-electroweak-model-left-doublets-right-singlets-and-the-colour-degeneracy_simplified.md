@@ -7,7 +7,7 @@
 
 ## The Load-Bearing Ideas
 
-1. **Chiral representations:** $Q_L,L_L$ are $\mathrm{SU}(2)_L$ doublets; $u_R,d_R,e_R$ are singlets. The right-handed fields have no $W^\pm$ coupling.
+1. **Chiral representations:** $Q_L,L_L$ are $\mathrm{SU}(2)_L$ doublets; $u_R,d_R,e_R$ are singlets. The right-handed fields have no $W_{\pm}$ coupling.
 2. **Count:** per generation $Q_L(3\times2)+u_R(3)+d_R(3)+L_L(2)+e_R(1)=15$ Weyl fields; three generations give $45$. The twelve species are six quark flavours and six lepton flavours.
 3. **Colour is multiplicity:** quarks have three degenerate copies, counted as a factor three in sums, with no colour generator, no colour vertex and no colour trace.
 4. **No bare mass:** left and right fields have different electroweak representations, so masses come only from Yukawa couplings and the vacuum expectation value $v$.

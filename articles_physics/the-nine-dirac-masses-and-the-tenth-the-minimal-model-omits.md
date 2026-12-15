@@ -13,7 +13,7 @@ $$
 m_f=\frac{y_fv}{\sqrt2} .
 $$
 
-**Why the reason matters.** The usual sentence is "the neutrino mass is dimension five and therefore forbidden". That sentence is true of the *ancestor* and false of the broken-phase term: $\tfrac12m_\nu\bar\nu^c_L\nu_L$ has dimension three and is invariant under $SU(3)_c\times U(1)_{\mathrm{em}}$. A list built on residual symmetry alone would contain it. What excludes it is descent, the second half of the criterion of [The Census Rule](the-census-rule-dimension-four-residual-invariance-and-one-canonical-term-per-field.html).
+**Why the reason matters.** The usual sentence is "the neutrino mass is dimension five and therefore forbidden". That sentence is true of the *ancestor* and false of the broken-phase term: $\tfrac12m_\nu\bar\nu_{L,c}\nu_L$ has dimension three and is invariant under $SU(3)_c\times U(1)_{\mathrm{em}}$. A list built on residual symmetry alone would contain it. What excludes it is descent, the second half of the criterion of [The Census Rule](the-census-rule-dimension-four-residual-invariance-and-one-canonical-term-per-field.html).
 
 **The answer.**
 
@@ -53,7 +53,7 @@ and a bi-unitary rotation of each pair of chiral fields brings each matrix to a 
 
 *Dirac.* A term $y_\nu\bar L\tilde\omicron_{\mathrm{hgs}}\nu_R$ requires a right-handed neutrino. The content of [The Broken-Phase Content](the-broken-phase-content-twelve-gauge-fields-one-scalar-twelve-species-in-twenty-four-fields.html) has none, so the term is not written. This is an exclusion by content, and it is a modelling choice in the minimal model.
 
-*Majorana.* A term $\tfrac12m_\nu\bar\nu^c_L\nu_L$ requires no new field. Its charges are zero under colour and electromagnetism, and its dimension is three. It passes every test of the residual criterion.
+*Majorana.* A term $\tfrac12m_\nu\bar\nu_{L,c}\nu_L$ requires no new field. Its charges are zero under colour and electromagnetism, and its dimension is three. It passes every test of the residual criterion.
 
 **The test that excludes it.** Its only ancestor is the Weinberg operator
 
@@ -91,7 +91,7 @@ whose field content has dimension five: two lepton doublets and two scalars give
 3. The positivity. A singular value is non-negative, and a sign can be removed by a chiral rotation.
 4. The dimension of the mass term. $\bar{\tilde\Xi}\tilde\Xi$ has dimension three, and the coefficient $m_f$ carries one unit.
 5. The dimension of the ancestor. Two lepton doublets and two scalars give $3+2=5$, and one power of $\Lambda$ makes the operator dimension four.
-6. The residual test. $\bar\nu^c_L\nu_L$ carries $Q=0$ and no colour, so it passes.
+6. The residual test. $\bar\nu_{L,c}\nu_L$ carries $Q=0$ and no colour, so it passes.
 7. The descent test. No dimension-four invariant of the unbroken group produces it, so it fails.
 8. The Dirac route. It fails the content test, because $\nu_R$ is absent.
 9. The proportionality. $m_f=y_fv/\sqrt2$ in each of the nine rows, and the same $v$ in all nine.
@@ -112,7 +112,7 @@ The exclusion is therefore a statement about the unbroken theory and about the m
 | $m_f$ | A fermion mass, one of nine |
 | $y_f$ | The corresponding Yukawa eigenvalue |
 | $M_f=vY_f/\sqrt2$ | The mass matrix before diagonalisation |
-| $\bar\nu^c_L\nu_L$ | The Majorana mass bilinear, dimension three |
+| $\bar\nu_{L,c}\nu_L$ | The Majorana mass bilinear, dimension three |
 | $\frac{1}{\Lambda}(LH)^2$ | The Weinberg operator, dimension five before suppression |
 | $\Lambda$ | The scale of the new physics, absent from the minimal model |
 

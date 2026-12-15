@@ -1,5 +1,6 @@
 # __Every Resonance Is Infinitely Narrow: The Width the Corner Deletes__
 
+
 ----> <a href="../articles_physics/every-resonance-is-infinitely-narrow-the-width-the-corner-deletes.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is a simplified version. -->
 

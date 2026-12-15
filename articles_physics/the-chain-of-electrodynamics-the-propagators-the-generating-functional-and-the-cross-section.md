@@ -1,5 +1,8 @@
 # __The Chain of Electrodynamics: The Propagators, the Generating Functional, and the Cross Section__
 
+**Charge and coupling convention.** Charges are dimensionless Original Planck charges with $\epsilon_0=1$; $e^{2}=\alpha_u=1/861.023$, the Coulomb potential is $e/r$, and the electron carries $q=-e$. The rationalized amplitude coupling is $\hat e=2\sqrt{2}\,\pi e$; displays of squared amplitudes written with $\hat e$ use that amplitude normalization.
+
+
 ----> <a href="../articles_physics_simplified/the-chain-of-electrodynamics-the-propagators-the-generating-functional-and-the-cross-section_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
@@ -184,17 +187,17 @@ The propagator above is the free fermion's. In a constant background the coupled
 **The kernel.** For a constant $\tilde A_\Phi$ the covariant derivative is removed by a phase, component by component and without an approximation, and the propagator is the free one times that phase:
 
 $$
-S_{A}(x_f,x_i)=\exp\Bigl(-2\pi i\,ϙ\,\tilde A_\Phi\cdot(\tilde R_{\Phi,f}-\tilde R_{\Phi,i})\Bigr)\,S_{0}(x_f,x_i),
+S_{A}(x_f,x_i)=\exp\Bigl(-2\pi i\,q\,\tilde A_\Phi\cdot(\tilde R_{\Phi,f}-\tilde R_{\Phi,i})\Bigr)\,S_{0}(x_f,x_i),
 $$
 
-with $ϙ$ the field's charge and $ϙ=-e$ for the electron.
+with $q$ the field's charge and $q=-e$ for the electron.
 
-**What that says, in three readings.** The modulus is unchanged, so a constant potential changes the weight of no history and leaves the probability of propagation at fixed endpoints alone. In momentum space the same statement is a translation, $S_A(p)=S_0(p-ϙ\tilde A_\Phi)$, so the pole structure is **translated and not deformed**: the mass shell is the same hyperboloid at a new origin, the spacing of the poles is untouched, and no gap appears. And the spin transport is untouched, because the phase is central and commutes with everything the spin factor does — the worldline face of the bracket table of *The Dirac Equation in Biquaternionic Polar Variables*. The three consequences are one consequence, read on three objects.
+**What that says, in three readings.** The modulus is unchanged, so a constant potential changes the weight of no history and leaves the probability of propagation at fixed endpoints alone. In momentum space the same statement is a translation, $S_A(p)=S_0(p-q\tilde A_\Phi)$, so the pole structure is **translated and not deformed**: the mass shell is the same hyperboloid at a new origin, the spacing of the poles is untouched, and no gap appears. And the spin transport is untouched, because the phase is central and commutes with everything the spin factor does — the worldline face of the bracket table of *The Dirac Equation in Biquaternionic Polar Variables*. The three consequences are one consequence, read on three objects.
 
-**The one-form, and where the phase comes from.** The background enters the worldline action as one term, $-ϙ\oint\tilde A_\Phi\cdot\mathrm{d}\tilde R_\Phi$, the integral of a one-form along the path, and its behaviour is decided by the cohomology of that one-form. If the potential is exact, $\tilde A_\Phi=-\tilde\nabla_\Phi\Gamma$, the integral is $-\Gamma(x_i)+\Gamma(x_f)$ on **every** path, so the phase factors out of the sum over histories exactly; a constant potential is the special case $\Gamma=-\tilde A_\Phi\cdot\tilde R_\Phi$. If the potential is closed but not exact, the integral is path-dependent only through the winding number, and on $\mathbb{R}^4$ no non-contractible loop exists, so this regime is empty in the corpus's setting. If the field strength is nonzero, two histories with the same endpoints differ by the flux through the loop they enclose,
+**The one-form, and where the phase comes from.** The background enters the worldline action as one term, $-q\oint\tilde A_\Phi\cdot\mathrm{d}\tilde R_\Phi$, the integral of a one-form along the path, and its behaviour is decided by the cohomology of that one-form. If the potential is exact, $\tilde A_\Phi=-\tilde\nabla_\Phi\Gamma$, the integral is $-\Gamma(x_i)+\Gamma(x_f)$ on **every** path, so the phase factors out of the sum over histories exactly; a constant potential is the special case $\Gamma=-\tilde A_\Phi\cdot\tilde R_\Phi$. If the potential is closed but not exact, the integral is path-dependent only through the winding number, and on $\mathbb{R}^4$ no non-contractible loop exists, so this regime is empty in the corpus's setting. If the field strength is nonzero, two histories with the same endpoints differ by the flux through the loop they enclose,
 
 $$
-S_{\mathrm{gco}}[\gamma_1]-S_{\mathrm{gco}}[\gamma_2]=-ϙ\oint_{\gamma_1-\gamma_2}\tilde A_\Phi\cdot\mathrm{d}\tilde R_\Phi=-ϙ\int_{\Sigma}\tilde F ,
+S_{\mathrm{gco}}[\gamma_1]-S_{\mathrm{gco}}[\gamma_2]=-q\oint_{\gamma_1-\gamma_2}\tilde A_\Phi\cdot\mathrm{d}\tilde R_\Phi=-q\int_{\Sigma}\tilde F ,
 $$
 
 so the one-form is invisible to a single history and visible only between two. **The flux is the only channel by which the potential reaches a relative weight**, and that is the sum-over-histories statement of the force of §*The Coupled Limit* of *The Dirac Equation in the Non-Quantum Limit*.
@@ -262,16 +265,16 @@ so $\mathrm d\Phi_2=\mathrm d\Omega/(32\pi^{2})$. Multiplying by the flux,
 $\mathrm d\sigma/\mathrm d\Omega=\overline{|\mathcal M|^{2}}/(64\pi^{2}s)$: the whole kinematic dependence of a
 massless $2\to2$ cross section is in the amplitude and in $1/s$.
 
-**The numbers.** For $e^{+}e^{-}\to\mu^{+}\mu^{-}$ the amplitude of [The QED Feynman Rules](the-qed-feynman-rules-two-propagators-the-vertex-and-the-tree-amplitudes.html)
-gives $\overline{|\mathcal M|^{2}}=ϙ^{4}(1+\cos^{2}\theta)$, so
+**The numbers.** For $e_{+}e_{-}\to\mu_{+}\mu_{-}$ the amplitude of [The QED Feynman Rules](the-qed-feynman-rules-two-propagators-the-vertex-and-the-tree-amplitudes.html)
+gives $\overline{|\mathcal M|^{2}}=\hat e^{4}(1+\cos^{2}\theta)$, so
 
 $$
-\frac{\mathrm d\sigma}{\mathrm d\Omega}=\frac{(2\pi\alpha_u)^{2}}{4(2\pi)^{2}s}\bigl(1+\cos^{2}\theta\bigr),
+\frac{\mathrm d\sigma}{\mathrm d\Omega}=\frac{(2\pi\alpha_u)^{2}}{4s}\bigl(1+\cos^{2}\theta\bigr),
 \qquad
-\sigma=\frac{16\pi^3\alpha_u^{2}}{3(2\pi)^{2}s}=\frac{5.65\times10^{-6}}{s} .
+\sigma=\frac{16\pi^3\alpha_u^{2}}{3s}=\frac{2.23\times10^{-4}}{s} .
 $$
 
-The integral is elementary: $\int\mathrm d\Omega\,(1+\cos^{2}\theta)=16\pi/3$. At $\sqrt s=3.27\times10^{-19}$ the number is $5.30\times10^{31}$.
+The integral is elementary: $\int\mathrm d\Omega\,(1+\cos^{2}\theta)=16\pi/3$. At $\sqrt s=3.27\times10^{-19}$ the number is $2.09\times10^{33}$.
 
 **The dimensions.** In the unit-action convention $\mathcal M$ is dimensionless, $s$ has mass dimension two, and the
 cross section has dimension minus two — an area. The phase space supplies the remaining factors, and the
@@ -320,7 +323,7 @@ objects, not the ladder.
 10. The parameters. None added by the chain.
 11. The free orders. $G_1=0$, $G_2=D$, $G_3=0$, $G_4$ the three pairings.
 12. The massless $2\to2$. Flux $1/(2s)$, $\mathrm d\Phi_2=\mathrm d\Omega/(32\pi^{2})$, so $\mathrm d\sigma/\mathrm d\Omega=|\mathcal M|^{2}/(64\pi^{2}s)$.
-13. The annihilation rate. $\overline{|\mathcal M|^{2}}=ϙ^{4}(1+\cos^{2}\theta)$ gives $\sigma=16\pi^3\alpha_u^{2}/(3(2\pi)^{2}s)=5.65\times10^{-6}/s$.
+13. The annihilation rate. $\overline{|\mathcal M|^{2}}=\hat e^{4}(1+\cos^{2}\theta)$ gives $\sigma=16\pi^3\alpha_u^{2}/(3s)=2.23\times10^{-4}/s$.
 14. The optical theorem. $2\,\mathrm{Im}\,T=T^{\dagger}T$; empty at tree, filled by the $s$-channel cut at one loop.
 
 ## Summary
@@ -331,7 +334,7 @@ Each rung is a functional of the one above, and each discards what the next does
 The abelian sector's chain has two sources, two propagators and one vertex, and its gauge parameter cancels from every
 physical amplitude. The $S$-matrix is the on-shell amputated correlator and the cross section is its square times the
 flux. The three numerical rungs are one formula: $\mathrm d\sigma/\mathrm d\Omega=|\mathcal M|^{2}/(64\pi^{2}s)$ for a
-massless $2\to2$ process, $16\pi^3\alpha_u^{2}/(3(2\pi)^{2}s)$ for annihilation.
+massless $2\to2$ process, $16\pi^3\alpha_u^{2}/(3s)$ for annihilation.
 
 The loops are corrections to the objects the chain names, and the regulator slot renormalises the objects and not the
 ladder. Nothing in the chain adds a parameter, and the only place the chain meets the quantum is the optical

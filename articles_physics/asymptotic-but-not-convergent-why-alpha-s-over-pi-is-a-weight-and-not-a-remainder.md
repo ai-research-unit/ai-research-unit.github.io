@@ -1,5 +1,6 @@
 # __Asymptotic But Not Convergent: Why $\alpha_s/\pi$ Is a Weight and Not a Remainder__
 
+
 ----> <a href="../articles_physics_simplified/asymptotic-but-not-convergent-why-alpha-s-over-pi-is-a-weight-and-not-a-remainder_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 

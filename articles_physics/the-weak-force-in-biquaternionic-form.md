@@ -1,5 +1,11 @@
 # __The Weak Force in Biquaternionic Form__
 
+**Charge convention.** Charges are dimensionless Original Planck charges with $\epsilon_0=1$; the elementary charge magnitude is $e^{2}=\alpha_u=1/861.023$, the Coulomb potential is $e/r$, the force is $e_1e_2/r^2$, and the electron carries $-e$. In this article the neutral-current weights use the dimensionless electric-charge number $Q=q/e$.
+
+
+**Coupling convention.** The corpus unrationalized charges satisfy $e^2=\alpha_u$ and $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$. The rationalized amplitude couplings used in the mass, decay, vertex and gauge-self-interaction displays are $\hat e=2\sqrt2\pi e$, $\hat g=2\sqrt2\pi g$, $\hat g_{\mathrm Y}=2\sqrt2\pi g_{\mathrm Y}$, with $\hat e=\hat g\sin\theta_W=\hat g_{\mathrm Y}\cos\theta_W$. At $M_Z$: $e=0.03527$, $g=0.07335$, $g_{\mathrm Y}=0.04022$ and $\hat e=0.31339$, $\hat g=0.65174$, $\hat g_{\mathrm Y}=0.35742$.
+
+
 ----> <a href="../articles_physics_simplified/the-weak-force-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
@@ -12,7 +18,7 @@ The **weak force** is the interaction that changes flavour. A neutron becomes a 
 This article treats the process level, and not the bosons. The companion *The $W$, $Z$ and $W_R$ Bosons in Biquaternionic Form* settles what the framework reaches for the carriers — the Proca kinematics, the charges as eigenvalues of the adjoint action, the neutral mixing, the self-couplings — and states plainly that it stops at the chiral coupling. The present article starts there, asks what the framework has for the **current** itself and for the contact built from two of them, and answers in the three categories the corpus uses.
 
 - **Established, and derived below.** On the Dirac module the vector vertex $\Gamma_{\imath}$ and the axial vertex $\Gamma_{\imath}\xi$ are each a single basis operator. Their combination $\Gamma_{\imath}(g_V-g_A\xi)$ is again a single basis operator, with a right multiplier that is the sum of the two, $g_Vi\vec e_x-g_A\vec e_y$ in the time component and $g_Vi\vec e_y+g_A\vec e_x$ in a spatial one, and the square of the whole operator is $(g_V^2-g_A^2)\Gamma_{\imath}^2$. It follows that the chiral vertex is **nilpotent exactly at $|g_A|=|g_V|$**, that is exactly for the two chiral mixtures $V-A$ and $V+A$, and invertible for every other pair of weights; and that at $g_A=+g_V$ and $g_A=-g_V$ the right multiplier is exactly $2\vec\Pi_{\mathrm{nil},+}$ and $2\vec\Pi_{\mathrm{nil},-}$, the two standard nilpotents of the pair of the algebra. The $V-A$ structure, which the Standard Model takes as input, is therefore one of the only two weight assignments that make the weak vertex a **null** element, the other being $V+A$, which differs from it only in the sign of the axial half; and the framework states the same identity that the Dirac matrices satisfy.
-- **Transcribed, and recomputed here.** The contact coefficient, $G_{\mathrm F}/\sqrt2=g^2/(8M_W^2)$; the contact's accuracy at low momentum transfer; the muon lifetime, $1.6186\times10^{37}$ at the tree level against the measured $1.6257\times10^{37}$; and the ratio of the two pion decay rates, $1.2833\times10^{-4}$ at the tree level against the measured $1.2300\times10^{-4}$, the difference being the radiative correction. These are standard results, and the framework neither improves nor spoils them.
+- **Transcribed, and recomputed here.** The contact coefficient, $G_{\mathrm F}/\sqrt2=\hat g^2/(8M_W^2)$; the contact's accuracy at low momentum transfer; the muon lifetime, $1.6186\times10^{37}$ at the tree level against the measured $1.6257\times10^{37}$; and the ratio of the two pion decay rates, $1.2833\times10^{-4}$ at the tree level against the measured $1.2300\times10^{-4}$, the difference being the radiative correction. These are standard results, and the framework neither improves nor spoils them.
 - **Not supplied, and left visible as a gap.** The framework does not derive the coupling, does not select the left-handed half, has no generation structure and no mixing matrix, and its own symmetry group, the $*$-unitary part of the centre, acts as a scalar and is therefore vector-like on the module, a chiral symmetry group requiring a non-central action that *Chiral Fermions in the Biquaternion Framework* records as the gap. The algebra supplies the *shape* of the vertex and not the *strength* with which nature uses it.
 
 The article is organised as follows. The next section transcribes the process, the contact and the rates. A section then writes the charged current as a basis operator, derives the multiplier table, and proves the square identity and the nilpotency criterion. A section turns the criterion on the neutral current and shows that the measured $Z$ coupling sits away from the null point, with the parity-violating asymmetry as the size of the departure. A section treats parity, the mass bilinear and what nilpotency means for a fermion line. A closing section separates what the framework supplies from what it imports, and names the one connection construction that would close the gap. The summary, the notation table and the literature follow.
@@ -40,12 +46,12 @@ and the interaction Lagrangian, its variation and the contact it produces are no
 $$
 \mathcal{L}_{\mathrm{eff}}=-\frac{4G_{\mathrm F}}{\sqrt2}\sum_{\imath}\varepsilon_{\imath} J_{+,\imath} J_{-,\imath},
 \qquad
-\frac{G_{\mathrm F}}{\sqrt2}=\frac{g^2}{8M_W^2}.
+\frac{G_{\mathrm F}}{\sqrt2}=\frac{\hat g^2}{8M_W^2}.
 $$
 
 What this article uses from that result is the coefficient and nothing else. The same elimination applies to the neutral current, and the parity-violating asymmetry it produces is written out in full below — *The Asymmetry, Written Out* — as the neutral counterpart of what follows. With the standard inputs $G_{\mathrm F}=1.0924\times10^{34}$ and $M_W=2.6263\times10^{-18}$, the relation was verified to give $g=0.65283$, the accepted value to four figures, and it inverts to $v=(\sqrt2\,G_{\mathrm F})^{-1/2}=8.0456\times10^{-18}$.
 
-**The current in the algebra's own generators.** The charged current is $\bar\Xi\,\vec e_+\,\Xi$ up to normalisation, and the factor $\sqrt2$ in the contact coefficient is not a convention that has to be looked up: with $\vec e_\pm=\tfrac12(\vec e_x\pm i\vec e_y)$ the ladder moves the neutral label by one unit, $[\vec e_z,\vec e_\pm]=\mp i\,\vec e_\pm$, and the normalisation the current needs is the one for which the pair has unit scalar part, $\mathrm{Sc}(\sqrt2\vec e_+\cdot\sqrt2\vec e_-)=2\cdot(-\tfrac12)=-1$, the sign being carried by the metric as everywhere in the corpus. So a current normalised to unit charge carries the $\sqrt2$ and the contact coefficient $G_{\mathrm F}/\sqrt2=g^2/(8M_W^2)$ follows from it. The group is the one the standard theory calls $SU(2)$, and in this algebra it is $\mathrm{SU}(2)=\mathrm{Spin}(3)$: the objects in the current are two elements of its triple, $\vec e_\pm$, and the $\sqrt2$ is their length. No matrix display of the group is used anywhere in the computation. The ladder and the naming are fixed in [The $W$, $Z$ and $W_R$ Bosons in Biquaternionic Form](the-w-and-z-bosons-in-biquaternionic-form.html).
+**The current in the algebra's own generators.** The charged current is $\bar\Xi\,\vec e_+\,\Xi$ up to normalisation, and the factor $\sqrt2$ in the contact coefficient is not a convention that has to be looked up: with $\vec e_\pm=\tfrac12(\vec e_x\pm i\vec e_y)$ the ladder moves the neutral label by one unit, $[\vec e_z,\vec e_\pm]=\mp i\,\vec e_\pm$, and the normalisation the current needs is the one for which the pair has unit scalar part, $\mathrm{Sc}(\sqrt2\vec e_+\cdot\sqrt2\vec e_-)=2\cdot(-\tfrac12)=-1$, the sign being carried by the metric as everywhere in the corpus. So a current normalised to unit charge carries the $\sqrt2$ and the contact coefficient $G_{\mathrm F}/\sqrt2=\hat g^2/(8M_W^2)$ follows from it. The group is the one the standard theory calls $SU(2)$, and in this algebra it is $\mathrm{SU}(2)=\mathrm{Spin}(3)$: the objects in the current are two elements of its triple, $\vec e_\pm$, and the $\sqrt2$ is their length. No matrix display of the group is used anywhere in the computation. The ladder and the naming are fixed in [The $W$, $Z$ and $W_R$ Bosons in Biquaternionic Form](the-w-and-z-bosons-in-biquaternionic-form.html).
 
 ### The contact is a very good approximation, and that is the point
 
@@ -147,7 +153,7 @@ with $\tilde\Pi_{\mathrm{id},+}$ Hermitian. The product of the two right multipl
 
 ## The Neutral Current Is Not Null
 
-The neutral current has the same shape, $J_{Z\imath}=\tilde{Ξ}^{\dagger}iR_{\vec e_x}\,\Gamma_{\imath}(g_V-g_A\xi)\tilde{Ξ}$, with the weights the theory supplies, $g_V=T_3-2ϙ\sin^2\theta_W$ and $g_A=T_3$, in place of the equal $g_V=g_A=1$ of the charged current. The criterion above applies directly: the vertex is null if and only if $|g_A/g_V|=1$, which is
+The neutral current has the same shape, $J_{Z\imath}=\tilde{Ξ}^{\dagger}iR_{\vec e_x}\,\Gamma_{\imath}(g_V-g_A\xi)\tilde{Ξ}$, with the weights the theory supplies, $g_V=T_3-2Q\sin^2\theta_W$ and $g_A=T_3$, in place of the equal $g_V=g_A=1$ of the charged current. The criterion above applies directly: the vertex is null if and only if $|g_A/g_V|=1$, which is
 
 $$
 \Big|\frac{g_A}{g_V}\Big|=\Big|1-4\sin^2\theta_W\Big|^{-1},
@@ -230,7 +236,7 @@ with $E_{\mathrm{beam}}$ the **laboratory** beam energy and not the centre-of-ma
 | Nilpotency of the chiral vertex | **Supplied.** $(g_V^2-g_A^2)\Gamma_{\imath}^2$, zero at $\lvert g_A\rvert=\lvert g_V\rvert$ only |
 | The idempotent pair as the right multipliers | **Supplied.** $\vec\Pi_{\mathrm{nil},+}$ for $L$, $\vec\Pi_{\mathrm{nil},-}$ for $R$ |
 | Maximal parity violation | **Supplied.** The null condition is $\lvert g_A\rvert=\lvert g_V\rvert$ |
-| The contact coefficient $G_{\mathrm F}/\sqrt2=g^2/(8M_W^2)$ | **Transcribed.** Standard input |
+| The contact coefficient $G_{\mathrm F}/\sqrt2=\hat g^2/(8M_W^2)$ | **Transcribed.** Standard input |
 | The muon lifetime and the pion ratio | **Transcribed and recomputed.** $1.6186\times10^{37}$ and $1.2833\times10^{-4}$ |
 | The coupling $g$ and the W mass | **Imported.** The framework has no scale |
 | The choice that only $L$ couples | **Not supplied.** An input, not a consequence |
@@ -291,10 +297,10 @@ What the framework does not supply is the coupling, the scale, the selection of 
 | $J_{+,\imath}=\tilde{Ξ}_{\mathrm u}^{\dagger}iR_{\vec e_x}\Gamma_{\imath}(1-\xi)\tilde{Ξ}_{\mathrm d}$ | Charged current, $V-A$, the case $g_A=+g_V$ |
 | $\tilde{Ξ}^{\dagger}iR_{\vec e_x}$ | Dirac adjoint |
 | $\mathcal{L}_{\mathrm{eff}}=-\frac{4G_{\mathrm F}}{\sqrt2}\sum_{\imath}\varepsilon_{\imath} J_{+,\imath} J_{-,\imath}$ | Four-fermion contact |
-| $G_{\mathrm F}/\sqrt2=g^2/(8M_W^2)$ | Contact coefficient |
+| $G_{\mathrm F}/\sqrt2=\hat g^2/(8M_W^2)$ | Contact coefficient |
 | $G_{\mathrm F}=1.0924\times10^{34}$ | Fermi constant |
 | $v=(\sqrt2\,G_{\mathrm F})^{-1/2}=8.0456\times10^{-18}$ | Electroweak scale |
-| $g_V=T_3-2ϙ\sin^2\theta_W$, $g_A=T_3$ | Neutral current weights; the charged current has $g_V=g_A=1$ |
+| $g_V=T_3-2Q\sin^2\theta_W$, $g_A=T_3$ | Neutral current weights; the charged current has $g_V=g_A=1$ |
 | $\varsigma_{\mathrm{pty}}=iR_{\vec e_x}$ | Internal parity factor, $\varsigma_{\mathrm{pty}}^2=I_4$, $\varsigma_{\mathrm{pty,P}}P_R=P_L\varsigma_{\mathrm{pty}}$, $\varsigma_{\mathrm{pty}}\xi\varsigma_{\mathrm{pty}}=-\xi$ |
 | $Q_W=1-4\sin^2\theta_W$ | Weak charge of the electron; **its measured value is an input, and this article carries the symbol** |
 | $\tau_{\imath}=192\pi^3/(G_{\mathrm F}^2m_\mu^5)$ | Muon lifetime at the tree level |

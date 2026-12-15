@@ -1,5 +1,8 @@
 # __The Electroweak Thermodynamics: The $W/Z$ Bath, the Doublet and the Equation of State__ (simplified)
 
+**Coupling convention.** The corpus unrationalized charges satisfy $e^2=\alpha_u$ and $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$; the rationalized amplitude couplings used in the mass, decay, vertex and gauge-self-interaction displays are $\hat e=2\sqrt2\pi e$, $\hat g=2\sqrt2\pi g$, $\hat g_{\mathrm Y}=2\sqrt2\pi g_{\mathrm Y}$, so $\hat e=\hat g\sin\theta_W=\hat g_{\mathrm Y}\cos\theta_W$.
+
+
 ----> <a href="../articles_physics/the-electroweak-thermodynamics-the-w-z-bath-the-doublet-and-the-equation-of-state.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
@@ -8,7 +11,7 @@
 ## The Load-Bearing Ideas
 
 1. **High-temperature content:** four massless gauge connections ($8$ bosonic dof), one complex doublet ($4$ real dof), and $45$ Weyl fields with colour factor three on quarks ($90$ dof); no gluons.
-2. **Degrees of freedom:** $g_*^{\mathrm{bos}}=12$, $g_*^{\mathrm{ferm}}=90$, so $g_* = 12+\frac78\cdot90=90.75$, unchanged across the crossover because Goldstones are eaten by longitudinal $W/Z$ modes.
+2. **Degrees of freedom:** $g_{\mathrm{bos},*}=12$, $g_{\mathrm{ferm},*}=90$, so $g_* = 12+\frac78\cdot90=90.75$, unchanged across the crossover because Goldstones are eaten by longitudinal $W/Z$ modes.
 3. **Thermal potential:** finite-temperature corrections add $cT^2|H|^2$ with $c$ from $g^2,g_{\mathrm Y}^2,y_t^2$ and no strong coupling; the origin is stable at high $T$ and the modulus becomes nonzero at low $T$.
 4. **Equation of state:** $p=\pi^2g_*T^4/90$, $\rho=\pi^2g_*T^4/30$, $s=2\pi^2g_{*s}T^3/45$, with $p=\rho/3$ away from thresholds; the trace anomaly peaks at the crossover.
 5. **Crossover:** for the physical Higgs mass the electroweak transition is a smooth crossover around $T\sim5.2282\times10^{-18}$, not first order; no colour transition exists.

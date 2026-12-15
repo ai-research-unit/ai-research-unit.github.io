@@ -17,7 +17,7 @@ $$
 **The three statements.** First, the classical theory at $\mu_{\Xi}=0$ is scale invariant, so every scale is
 generated and none is put in. Second, the generation has a standard form — dimensional transmutation — in which
 a dimensionless ratio $f/A$ becomes the logarithm of a scale, and the coefficient is the denominator. Third, the
-same coefficient runs the coupling: $\alpha_{4}$ falls from $0.058$ at $M_{\mathrm{VR}}$ to $0.0135$ at
+same coefficient runs the coupling: $\alpha_{4}$ falls from $0.058$ at $M_{\mathrm{VR}}$ to $0.0132$ at
 $M_{P}$ with $b_{0}=\tfrac{34}{3}$, and that running is the other face of the same logarithm.
 
 **The scope.** Above $M_{\mathrm{VR}}$, at $\mu_{\Xi}=0$. The running numbers are the parent's, quoted; the
@@ -87,7 +87,7 @@ $$
 \frac{1}{\alpha_{4}(\mu)}=\frac{1}{0.058}+\frac{34/3}{2\pi}\ln\frac{\mu}{M_{\mathrm{VR}}},
 $$
 
-and at $M_{P}$ the line gives $\alpha_{4}=0.0135$. The coefficient is the same object: $b_{0}$ is the
+and at $M_{P}$ the line gives $\alpha_{4}=0.0132$. The coefficient is the same object: $b_{0}$ is the
 gauge sector's contribution to the running, and $A$ is the full coefficient including the scalar and fermion
 sectors.
 
@@ -191,7 +191,7 @@ matching statement, and the case is above $M_{\mathrm{VR}}$.
 4. $\partial_{\xi}V_{\text{eff}}=0$ at $\ln(\xi^{2}/\mu^{2})=-(f+B)/A-\tfrac12$, and
    $\partial^{2}_{\xi}V_{\text{eff}}=8A\xi_{*}^{2}$.
 5. $V_{\text{eff}}(\xi_{*})=-\tfrac12A\xi_{*}^{4}<0$ when $A>0$.
-6. $b_{0}=\tfrac{34}{3}$, $\alpha_{4}(M_{\mathrm{VR}})=0.058$, $\alpha_{4}(M_{P})=0.0135$.
+6. $b_{0}=\tfrac{34}{3}$, $\alpha_{4}(M_{\mathrm{VR}})=0.058$, $\alpha_{4}(M_{P})=0.0132$.
 7. The running and the transmutation are the same logarithm read in two ways.
 
 ## Summary
@@ -199,7 +199,7 @@ matching statement, and the case is above $M_{\mathrm{VR}}$.
 The coefficient is the denominator of the exponent that turns a ratio of couplings into a scale. The case's
 classical scalar sector is scale invariant, so the loop is the only source of a scale, and it supplies one
 through $\xi_{*}^{4}=\mu^{4}e^{-2(f+B)/A-1}$ with a depth $-\tfrac12A\xi_{*}^{4}$: dimensional transmutation
-in its scalar form. The same coefficient runs the gauge coupling from $0.058$ at $M_{\mathrm{VR}}$ to $0.0135$ at
+in its scalar form. The same coefficient runs the gauge coupling from $0.058$ at $M_{\mathrm{VR}}$ to $0.0132$ at
 $M_{P}$ with $b_{0}=\tfrac{34}{3}$, and the two faces are one logarithm read at fixed field or at fixed scale.
 
 ## Summary of Notation

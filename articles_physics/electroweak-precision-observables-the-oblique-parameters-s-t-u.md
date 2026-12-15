@@ -1,5 +1,8 @@
 # __Electroweak Precision Observables: the Oblique Parameters $S$, $T$, $U$__
 
+**Coupling convention.** The corpus unrationalized charges satisfy $e^2=\alpha_u$ and $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$. The rationalized amplitude couplings used in the mass, decay, vertex and gauge-self-interaction displays are $\hat e=2\sqrt2\pi e$, $\hat g=2\sqrt2\pi g$, $\hat g_{\mathrm Y}=2\sqrt2\pi g_{\mathrm Y}$, with $\hat e=\hat g\sin\theta_W=\hat g_{\mathrm Y}\cos\theta_W$. At $M_Z$: $e=0.03527$, $g=0.07335$, $g_{\mathrm Y}=0.04022$ and $\hat e=0.31339$, $\hat g=0.65174$, $\hat g_{\mathrm Y}=0.35742$.
+
+
 ----> <a href="../articles_physics_simplified/electroweak-precision-observables-the-oblique-parameters-s-t-u_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
@@ -155,10 +158,10 @@ $U$ is the same kind of difference, taken in the derivative. For a heavy sector 
 
 A custodially invariant heavy sector has $T=0$ and $U=0$ exactly, and $S$ unconstrained. The first follows from the value of the custodial relation at $q^2=0$, the second from its derivative.
 
-Take the tree-level masses, with $M_W=\tfrac12gv$ and $M_Z=\tfrac12\sqrt{g^2+g_{\mathrm Y}^2}\,v$,
+Take the tree-level masses, with $M_W=\tfrac12\hat g\,v$ and $M_Z=\tfrac12\sqrt{\hat g^2+\hat g_{\mathrm Y}^2}\,v$,
 
 $$
-\frac{M_W^2}{M_Z^2c_W^2}=\frac{g^2v^2/4}{\frac{v^2}{4}\left(g^2+g_{\mathrm Y}^2\right)\cdot\frac{g^2}{g^2+g_{\mathrm Y}^2}}=1 ,
+\frac{M_W^2}{M_Z^2c_W^2}=\frac{\hat g^2v^2/4}{\frac{v^2}{4}\left(g^2+g_{\mathrm Y}^2\right)\cdot\frac{\hat g^2}{\hat g^2+\hat g_{\mathrm Y}^2}}=1 ,
 $$
 
 identically, so $T=0$ at tree level in the reference theory. That is not a prediction of the framework; it is the custodial symmetry of the doublet, computed from the tree-level masses and interpreted in the custodial-symmetry article.
@@ -229,7 +232,7 @@ The correlation is large and it matters. $S$ and $T$ are quoted with a correlati
 
 One direction in the $S$–$T$ plane is measured to $0.02$ and the other only to $0.09$, and the well-measured one is the combination the $Z$-pole couplings fix directly; the poorly measured one is where a sector can hide.
 
-Some twenty quantities — $M_Z$, $\Gamma_Z$, $\sigma_{\mathrm{had}}$, the three $R_\ell$, the three $A_{FB}^{0,\ell}$, the three $A_\ell$ from SLD, $A_b$, $A_{FB}^{0,b}$, $A_c$, $A_{FB}^{0}$, $M_W$, $\Gamma_W$, $m_t$ — against three parameters. The over-determination is the test: a fit with three parameters to twenty numbers is a fit that can fail, and the fact that it does not is the evidence that the oblique approximation captures the data at the current precision.
+Some twenty quantities — $M_Z$, $\Gamma_Z$, $\sigma_{\mathrm{had}}$, the three $R_\ell$, the three $A_{FB,0,\ell}$, the three $A_\ell$ from SLD, $A_b$, $A_{FB,0,b}$, $A_c$, $A_{FB,0}$, $M_W$, $\Gamma_W$, $m_t$ — against three parameters. The over-determination is the test: a fit with three parameters to twenty numbers is a fit that can fail, and the fact that it does not is the evidence that the oblique approximation captures the data at the current precision.
 
 The strongest objection is that twenty observables reduced to three numbers discards information. The discarded directions are not discarded but *tested*: a sector that couples directly to fermions would show up as a residual in the fit, and the residuals are consistent with zero. The oblique reduction is a hypothesis, and the fit tests it at the same time as it tests the parameters.
 

@@ -57,15 +57,15 @@ with basis vectors $|\vec e_x\rangle,|\vec e_y\rangle$ of $\mathcal{H}_S^2$ and 
 The simplest multiplet is the **spin doublet**, with the two spin states $\pm\frac12$ on the spin-$\frac12$ line and its dual:
 
 $$
-\tau^{\frac12,0}\ (\text{spin }\tfrac12) \qquad\text{and}\qquad \tau^{0,\frac12}\ (\text{spin }-\tfrac12).
+\tau_{\frac12,0}\ (\text{spin }\tfrac12) \qquad\text{and}\qquad \tau_{0,\frac12}\ (\text{spin }-\tfrac12).
 $$
 
-This is the fundamental doublet, and it is the Dirac equation's content. The same construction at the next interlocking place gives the doublet $\tau^{1,\frac12}\oplus\tau^{\frac12,1}$, and so on up the chain; there are infinitely many spin doublets, each a pair of states $\pm\frac12$ on the spin-$\frac12$ line and its dual.
+This is the fundamental doublet, and it is the Dirac equation's content. The same construction at the next interlocking place gives the doublet $\tau_{1,\frac12}\oplus\tau_{\frac12,1}$, and so on up the chain; there are infinitely many spin doublets, each a pair of states $\pm\frac12$ on the spin-$\frac12$ line and its dual.
 
 The **spin triplet** is built within $\mathcal{H}_S^3\otimes\mathcal{H}_\infty$, and its fundamental members are
 
 $$
-\tau^{1,0}\ (\text{spin }1),\qquad \tau^{\frac12,\frac12}\ (\text{spin }0),\qquad \tau^{0,1}\ (\text{spin }-1),
+\tau_{1,0}\ (\text{spin }1),\qquad \tau_{\frac12,\frac12}\ (\text{spin }0),\qquad \tau_{0,1}\ (\text{spin }-1),
 $$
 
 the two outer states on the spin-$1$ line and its dual, the middle state on the spin-$0$ line. The general **spin multiplet** is
@@ -104,10 +104,10 @@ $$
 and a state vector of it is written
 
 $$
-|A\rangle = \bigl(\tau^{l\bar l},\ \mathrm{sym}^{(k,r)},\ \mathrm{Cl}_{n,m},\ S_{(n+m)/2},\ C^{a,b,c,d,e,f,g},\ \dots\bigr),
+|A\rangle = \bigl(\tau_{l\bar l},\ \mathrm{sym}^{(k,r)},\ \mathrm{Cl}_{n,m},\ S_{(n+m)/2},\ C_{a,b,c,d,e,f,g},\ \dots\bigr),
 $$
 
-the entries being the Lorentz representation $\tau^{l\bar l}$ that fixes the spin $s=|l-\bar l|$, the symmetric representation space $\mathrm{sym}^{(k,r)}$ of degree $(k+1)(r+1)=(2l+1)(2\bar l+1)$, the Clifford algebra $\mathrm{Cl}_{n,m}$ associated with the representation, its spin space $S_{(n+m)/2}$, and the $\mathbb{Z}_2\times\mathbb{Z}_2\times\mathbb{Z}_2$ group of the discrete operations of the companion CPT article. The **main object** defining a vector is the representation $\tau^{l\bar l}$; the Clifford algebra, the spin space and the discrete group belong to the spinor structure and are attached to it.
+the entries being the Lorentz representation $\tau_{l\bar l}$ that fixes the spin $s=|l-\bar l|$, the symmetric representation space $\mathrm{sym}^{(k,r)}$ of degree $(k+1)(r+1)=(2l+1)(2\bar l+1)$, the Clifford algebra $\mathrm{Cl}_{n,m}$ associated with the representation, its spin space $S_{(n+m)/2}$, and the $\mathbb{Z}_2\times\mathbb{Z}_2\times\mathbb{Z}_2$ group of the discrete operations of the companion CPT article. The **main object** defining a vector is the representation $\tau_{l\bar l}$; the Clifford algebra, the spin space and the discrete group belong to the spinor structure and are attached to it.
 
 The charge takes the three values $\{-1,0,\bar0\}$: the values $\pm1$ are the charged particles, carried by the complex representations; the value $0$ is the neutral particle with a distinct antiparticle, carried by the real representations of the quaternionic division ring; and the value $\bar0$ is the **truly neutral** particle, carried by the real representations of the real division ring. This trichotomy is the subject of the companion *Charge Conjugation and the Division Ring*, and the present section takes it as the labelling of the charge factor. A supermultiplet is then a set of vectors of $\mathcal{H}_S\otimes\mathcal{H}_Q\otimes\mathcal{H}_\infty$ sharing a Lorentz representation and a Clifford algebra and differing in the charge projection.
 
@@ -133,7 +133,7 @@ and when $\omega\ne1$ the ordinary theory of group representations does not appl
 
 ## The Biquaternion Reading
 
-The framework's relation to all this is precise, and it is a relation of **one** of the three factors. The spin factor $\mathcal{H}_S$ is exactly the framework's own spinor structure: the Lorentz representations $\tau^{l\bar l}$, the spin lines, and the spin spaces $S_{(n+m)/2}$ are the corpus's objects, and the finite-dimensional spin space of a state is the module of the biquaternion algebra or of its tensor powers. The mass formula that fixes the degree on each spin line is the companion article's.
+The framework's relation to all this is precise, and it is a relation of **one** of the three factors. The spin factor $\mathcal{H}_S$ is exactly the framework's own spinor structure: the Lorentz representations $\tau_{l\bar l}$, the spin lines, and the spin spaces $S_{(n+m)/2}$ are the corpus's objects, and the finite-dimensional spin space of a state is the module of the biquaternion algebra or of its tensor powers. The mass formula that fixes the degree on each spin line is the companion article's.
 
 The charge factor $\mathcal{H}_Q$ is a different matter. The internal symmetry groups act there by central extension, and the companion *The Compact Sector of the Biquaternions Is $\mathfrak{u}(2)$: No $\mathfrak{su}(3)$ Among the Operators* establishes that the biquaternion algebra's own compact structure reaches $\mathrm{SU}(2)$ and stops: the $\mathrm{SU}(3)$ of the charge triplet's further generalisation is not an algebra of $\mathbb{B}$. The spin–charge space is therefore something the framework can **state** and lay out, but not something it **contains**; the charge factor is added from outside, and its $\mathrm{SU}(3)$ structure is transcribed.
 
@@ -143,8 +143,8 @@ The infinite-dimensional factor $\mathcal{H}_\infty$ is the third point. It is w
 
 **Established, and recomputed.**
 
-- The spin multiplet is $\mathcal{H}_S^{2s+1}\otimes\mathcal{H}_\infty$ and the charge multiplet is $\mathcal{H}_Q^m\otimes\mathcal{H}_\infty$; the spin triplet's fundamental members are $\tau^{1,0}$, $\tau^{1/2,1/2}$ and $\tau^{0,1}$, with spins $+1,0,-1$, and the spin doublet's is $\tau^{1/2,0}\oplus\tau^{0,1/2}$, with spins $\pm\frac12$. These are the tensor-product decompositions and are checkable in the corpus's representation ring.
-- The degree $\dim\mathrm{sym}^{(k,r)}=(k+1)(r+1)$ equals $(2l+1)(2\bar l+1)$ for $\tau^{l\bar l}$ with $k=2l$, $r=2\bar l$, so the vector label's two entries carry the same number.
+- The spin multiplet is $\mathcal{H}_S^{2s+1}\otimes\mathcal{H}_\infty$ and the charge multiplet is $\mathcal{H}_Q^m\otimes\mathcal{H}_\infty$; the spin triplet's fundamental members are $\tau_{1,0}$, $\tau_{1/2,1/2}$ and $\tau_{0,1}$, with spins $+1,0,-1$, and the spin doublet's is $\tau_{1/2,0}\oplus\tau_{0,1/2}$, with spins $\pm\frac12$. These are the tensor-product decompositions and are checkable in the corpus's representation ring.
+- The degree $\dim\mathrm{sym}^{(k,r)}=(k+1)(r+1)$ equals $(2l+1)(2\bar l+1)$ for $\tau_{l\bar l}$ with $k=2l$, $r=2\bar l$, so the vector label's two entries carry the same number.
 - A symmetry of rays is $*$-unitary or antiunitary, and the two possibilities exist exactly over $\mathbb{C}$; this is Wigner's theorem and the field-automorphism argument, both standard.
 
 **Transcribed, not derived.**
@@ -171,7 +171,7 @@ The infinite-dimensional factor $\mathcal{H}_\infty$ is the third point. It is w
 
 ## Summary
 
-The spinor-structure programme assembles the particle content of the Standard Model into a single Hilbert space $\mathcal{H}_S\otimes\mathcal{H}_Q\otimes\mathcal{H}_\infty$: the spin factor from Pauli's doubling of the wave function, the charge factor from Heisenberg's and Kemmer's doublings for the nucleon and the three-charge particle, and the infinite-dimensional factor from Wigner's definition of an elementary particle. A state vector is a list of a Lorentz representation $\tau^{l\bar l}$ (fixing the spin), its symmetric representation space, its Clifford algebra and spin space, and the discrete-operation group; the charge takes the three values $\pm1,0,\bar0$ that the companion division-ring article separates. Superpositions are restricted by superselection rules into coherent subspaces labelled by spin and charge, and the internal symmetry groups act through a central extension of their ray representations, over $\mathbb{C}$ admitting both $*$-unitary and antiunitary maps.
+The spinor-structure programme assembles the particle content of the Standard Model into a single Hilbert space $\mathcal{H}_S\otimes\mathcal{H}_Q\otimes\mathcal{H}_\infty$: the spin factor from Pauli's doubling of the wave function, the charge factor from Heisenberg's and Kemmer's doublings for the nucleon and the three-charge particle, and the infinite-dimensional factor from Wigner's definition of an elementary particle. A state vector is a list of a Lorentz representation $\tau_{l\bar l}$ (fixing the spin), its symmetric representation space, its Clifford algebra and spin space, and the discrete-operation group; the charge takes the three values $\pm1,0,\bar0$ that the companion division-ring article separates. Superpositions are restricted by superselection rules into coherent subspaces labelled by spin and charge, and the internal symmetry groups act through a central extension of their ray representations, over $\mathbb{C}$ admitting both $*$-unitary and antiunitary maps.
 
 The framework's relation to this is a relation of one factor. The spin factor is its own spinor structure, with the companion mass formula fixing degrees on the spin lines. The charge factor lies beyond the symmetry group ceiling, so the $\mathrm{SU}(3)$ structure is transcribed, not contained. The infinite-dimensional factor has no constructed counterpart in the corpus's field description. Recorded as a scheme, the spin–charge space is a clean bridge between the spinor structure and the particle classification, and a clear statement of exactly where the framework stops.
 
@@ -183,7 +183,7 @@ The framework's relation to this is a relation of one factor. The spin factor is
 | $\mathcal{H}_S^{\,2s+1}$, $\mathcal{H}_Q^{m}$ | Finite-dimensional spin and charge spaces |
 | $\mathcal{H}_S\otimes\mathcal{H}_Q\otimes\mathcal{H}_\infty$ | Spin–charge Hilbert space |
 | $s=\lvert l-\bar l\rvert$ | Spin of the Lorentz representation |
-| $\mathrm{sym}^{(k,r)}$, degree $(k+1)(r+1)$ | Symmetric representation space of $\tau^{l\bar l}$, $k=2l$, $r=2\bar l$ |
+| $\mathrm{sym}^{(k,r)}$, degree $(k+1)(r+1)$ | Symmetric representation space of $\tau_{l\bar l}$, $k=2l$, $r=2\bar l$ |
 | $\mathrm{Cl}_{n,m}$, $S_{(n+m)/2}$ | Associated Clifford algebra and spin space |
 | $Ϙ=+1,0,\bar0$ | Charged, neutral, truly neutral charge states |
 | $T_{gh}=\omega(g,h)T_gT_h$ | Ray (projective) representation of the symmetry group |

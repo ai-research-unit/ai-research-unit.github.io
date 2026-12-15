@@ -19,15 +19,15 @@ What the article does not do is equally sharp. It does not select a metric, a fr
 
 | step | the object | cost |
 |---|---|---|
-| one | $P\to M$, the oriented orthonormal frame bundle of the metric $g$, structure group $\mathrm{SO}^{+}(1,3)$ | free for any Lorentzian metric |
-| two | the action $Q\mapsto\Lambda Q\Lambda^{-1}$ of $\mathrm{SL}(2,\mathbb{C})$ on $\mathbb{B}$, descending to $\mathrm{SO}^{+}(1,3)$ | free, and the sign is the point: $\Lambda$ and $-\Lambda$ act identically |
-| three | $\mathcal{B} = P\times_{\mathrm{SO}^{+}(1,3)}\mathbb{B}$, the associated bundle | free once steps one and two are fixed |
+| one | $P\to M$, the oriented orthonormal frame bundle of the metric $g$, structure group $\mathrm{SO}_{+}(1,3)$ | free for any Lorentzian metric |
+| two | the action $Q\mapsto\Lambda Q\Lambda^{-1}$ of $\mathrm{SL}(2,\mathbb{C})$ on $\mathbb{B}$, descending to $\mathrm{SO}_{+}(1,3)$ | free, and the sign is the point: $\Lambda$ and $-\Lambda$ act identically |
+| three | $\mathcal{B} = P\times_{\mathrm{SO}_{+}(1,3)}\mathbb{B}$, the associated bundle | free once steps one and two are fixed |
 | four | $\mathcal{B}\cong(M\times\mathbb{R}^{2})\oplus\Lambda^{2}TM$: the scalar line and the bivectors | free: these are the two pieces the conjugation action preserves |
 | five | a connection on $\mathcal{B}$ compatible with the fibre product | a theorem, and the corpus's connection already satisfies it; *The Connection Is a Derivation* |
 
 **What the word *bundle of algebras* actually requires.** A vector bundle glues its fibres by elements of $\mathrm{GL}(8,\mathbb{R})$ and says nothing about a product on them, so nothing prevents the product at one point from being unrelated to the product at another. An **associated** bundle glues by a group that acts on the fibre, and when that group acts by algebra automorphisms the product survives the gluing fibrewise. That is the whole content of the phrase, and it is a functor applied to a field the corpus already has.
 
-**The assembly in one display.** With $\{U_{\alpha}\}$ a cover of $M$ over which $P$ trivialises, transition functions $g_{\alpha\beta}:U_{\alpha}\cap U_{\beta}\to\mathrm{SO}^{+}(1,3)$, and $\Lambda_{\alpha\beta}\in\mathrm{SL}(2,\mathbb{C})$ any lift, the bundle is
+**The assembly in one display.** With $\{U_{\alpha}\}$ a cover of $M$ over which $P$ trivialises, transition functions $g_{\alpha\beta}:U_{\alpha}\cap U_{\beta}\to\mathrm{SO}_{+}(1,3)$, and $\Lambda_{\alpha\beta}\in\mathrm{SL}(2,\mathbb{C})$ any lift, the bundle is
 
 $$
 \mathcal{B} \;=\; \Bigl(\bigsqcup_{\alpha} U_{\alpha}\times\mathbb{B}\Bigr)\Big/\!\sim ,
@@ -44,12 +44,12 @@ the product on each fibre being the algebra's own. The definition is the standar
 **All automorphisms of the algebra are inner.** $\mathbb{B}=\mathsf{M}_2(\mathbb{C})$, and by the Skolem–Noether theorem every automorphism of a central simple algebra over a field is inner. So
 
 $$
-\mathrm{Aut}(\mathbb{B}) \;=\; \mathrm{PGL}(2,\mathbb{C}) \;=\; \mathrm{SL}(2,\mathbb{C})/\{\pm 1\} \;=\; \mathrm{PSL}(2,\mathbb{C}) \;\cong\; \mathrm{SO}^{+}(1,3),
+\mathrm{Aut}(\mathbb{B}) \;=\; \mathrm{PGL}(2,\mathbb{C}) \;=\; \mathrm{SL}(2,\mathbb{C})/\{\pm 1\} \;=\; \mathrm{PSL}(2,\mathbb{C}) \;\cong\; \mathrm{SO}_{+}(1,3),
 $$
 
 six real dimensions, the same six as the Lie subspace the corpus uses for its connection.
 
-**The consequence, and it is the article's sharpest sentence.** The structure group of the algebra bundle is $\mathrm{SO}^{+}(1,3)$ itself and not its double cover, because $\Lambda$ and $-\Lambda$ induce the *same* automorphism: $(-\Lambda)Q(-\Lambda)^{-1}=\Lambda Q\Lambda^{-1}$. A bundle associated to $P$ by an action of $\mathrm{SO}^{+}(1,3)$ needs no lift of the transition functions to $\mathrm{SL}(2,\mathbb{C})$, hence no spin structure, hence no condition on $w_{2}$. **The algebra bundle exists over every oriented, time-oriented Lorentzian four-manifold**, and the corpus's debt sentence has been phrased in the same breath as a topological obstruction that does not apply to this object.
+**The consequence, and it is the article's sharpest sentence.** The structure group of the algebra bundle is $\mathrm{SO}_{+}(1,3)$ itself and not its double cover, because $\Lambda$ and $-\Lambda$ induce the *same* automorphism: $(-\Lambda)Q(-\Lambda)^{-1}=\Lambda Q\Lambda^{-1}$. A bundle associated to $P$ by an action of $\mathrm{SO}_{+}(1,3)$ needs no lift of the transition functions to $\mathrm{SL}(2,\mathbb{C})$, hence no spin structure, hence no condition on $w_{2}$. **The algebra bundle exists over every oriented, time-oriented Lorentzian four-manifold**, and the corpus's debt sentence has been phrased in the same breath as a topological obstruction that does not apply to this object.
 
 **What the sign argument does not cover.** It covers the action $Q\mapsto\Lambda Q\Lambda^{-1}$ and nothing else. The corpus's Dirac field does not transform that way; it transforms by left multiplication, $\tilde\Xi\mapsto\Lambda\tilde\Xi$, and there the sign is *visible*, because $-\Lambda$ acts as $-1$. That is a different associated bundle with a different structure group, and it is where $w_{2}$ lives. §*The Two Actions, and What Each Preserves* separates the two, because a reader who takes the sign argument as covering every field would conclude that the framework is free of topological obstruction, which is false.
 
@@ -59,14 +59,14 @@ six real dimensions, the same six as the Lie subspace the corpus uses for its co
 
 **Two actions of the same group on the same eight-dimensional space, and they are not interchangeable.**
 
-| action | the map | preserves the product | descends to $\mathrm{SO}^{+}(1,3)$ | the fields that use it |
+| action | the map | preserves the product | descends to $\mathrm{SO}_{+}(1,3)$ | the fields that use it |
 |---|---|---|---|---|
 | automorphism | $Q\mapsto\Lambda Q\Lambda^{-1}$ | yes | yes, $\pm\Lambda$ the same | the frame, the connection, the material sector, the scalar, every two-sided field |
 | left regular | $Q\mapsto\Lambda Q$ | no | **no**, $-\Lambda$ acts as $-1$ | the Dirac field, the Weyl field |
 
 **Why left multiplication is not an automorphism.** $(\Lambda Q)(\Lambda Q')=\Lambda QQ'\Lambda$, and $\Lambda QQ'\Lambda \neq \Lambda (QQ')$ unless $\Lambda$ commutes with everything, which it does not. So the left action does not preserve the product, and a bundle built with it is not a bundle of algebras; it is a bundle of *modules over nothing in particular*, which is what a spinor bundle is. The corpus draws exactly this line when it says a field equation for a half-integer field is a left multiplication and that a subspace survives an arbitrary left multiplication only when the algebra's own action keeps it fixed: the surviving subspaces are the ones the algebra multiplies into themselves, and that invariance is what a one-sided field uses.
 
-**Why the descent fails for the left action, in one line.** The left action is two copies of the defining representation of $\mathrm{SL}(2,\mathbb{C})$ on the two columns of the matrix, that is two copies of the Weyl spinor; the defining representation sends $-1$ to $-1$, so it is not a representation of $\mathrm{SO}^{+}(1,3)$ and a bundle built on it needs the double cover. That double cover exists exactly when $w_{2}(TM)=0$.
+**Why the descent fails for the left action, in one line.** The left action is two copies of the defining representation of $\mathrm{SL}(2,\mathbb{C})$ on the two columns of the matrix, that is two copies of the Weyl spinor; the defining representation sends $-1$ to $-1$, so it is not a representation of $\mathrm{SO}_{+}(1,3)$ and a bundle built on it needs the double cover. That double cover exists exactly when $w_{2}(TM)=0$.
 
 **What this fixes about the corpus's language.** The sentence "the Dirac field is an element of $\mathbb{B}$" is a statement about the fibre and it is right. It is not a statement about the gluing, and the gluing of the Dirac field is not the gluing of the algebra. The two statements are compatible, and the corpus has not needed to separate them because it has worked pointwise; making the bundle makes the separation necessary.
 
@@ -80,7 +80,7 @@ $$
 
 two trivial real lines — the scalar line $\mathbb{C}e_{t}$ read as two real dimensions — and the bivector bundle; equivalently the adjoint bundle of $P$, since $\Lambda^{2}TM\cong\mathfrak{so}(TM)$. The traceless summand is the same six-dimensional space that carries the connection, which is why the connection is a one-form of the bivector bundle and not of something added to it.
 
-**Why not $TM\oplus TM$, which this article first said.** The dimension count — eight real dimensions against four — invites the identification $\mathcal{B}\cong TM\oplus TM$, and it is wrong: the conjugation action is $\mathbb{C}\oplus\mathrm{Sym}^{2}V$ on $\mathbb{B}=\mathsf{M}_{2}(\mathbb{C})$, the scalar and the bivectors, while $TM$ is the vector $V\otimes\bar V$. The two decompositions agree as representations of the compact $\mathrm{SU}(2)\subset\mathrm{SO}^{+}(1,3)$ and disagree as representations of the Lorentz group, which is the only place it matters. The identity to use is the one displayed.
+**Why not $TM\oplus TM$, which this article first said.** The dimension count — eight real dimensions against four — invites the identification $\mathcal{B}\cong TM\oplus TM$, and it is wrong: the conjugation action is $\mathbb{C}\oplus\mathrm{Sym}^{2}V$ on $\mathbb{B}=\mathsf{M}_{2}(\mathbb{C})$, the scalar and the bivectors, while $TM$ is the vector $V\otimes\bar V$. The two decompositions agree as representations of the compact $\mathrm{SU}(2)\subset\mathrm{SO}_{+}(1,3)$ and disagree as representations of the Lorentz group, which is the only place it matters. The identity to use is the one displayed.
 
 **Triviality, in one direction only.** If $TM$ is trivial then $\Lambda^{2}TM$ is and $\mathcal{B}$ is; the converse is not a consequence, and a trivial $\mathcal{B}$ would still not give a global frame. The criterion the article uses is therefore the existence of a **global frame**, which is what the frame field is, and which is exactly the local-versus-global distinction *The Gram Matrix as the Only Metric* already makes when it calls its construction "a kinematics that admits every spacetime and selects none".
 
@@ -122,9 +122,9 @@ The two projectors $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u_{\mathrm
 
 ## Summary
 
-The bundle the gravity series records as missing is the bundle associated to the orthonormal frame bundle by the action of the algebra's automorphism group on the algebra. Its fibres are copies of $\mathbb{B}$, they are algebras because the gluing is by inner automorphisms, and as a vector bundle it is the scalar line plus the bivectors, $\mathcal{B}\cong(M\times\mathbb{R}^{2})\oplus\Lambda^{2}TM$ — not $TM\oplus TM$, which the dimension count invites and the Lorentz action forbids. Its structure group is $\mathrm{SO}^{+}(1,3)$ and not its double cover, since $\Lambda$ and $-\Lambda$ induce the same automorphism, so the construction needs no spin structure and no condition on $w_{2}$: **the algebra bundle exists over every oriented, time-oriented Lorentzian four-manifold**, including bases such as $T^{2}\times S^{2}$, where the bundle is non-trivial and no global frame exists.
+The bundle the gravity series records as missing is the bundle associated to the orthonormal frame bundle by the action of the algebra's automorphism group on the algebra. Its fibres are copies of $\mathbb{B}$, they are algebras because the gluing is by inner automorphisms, and as a vector bundle it is the scalar line plus the bivectors, $\mathcal{B}\cong(M\times\mathbb{R}^{2})\oplus\Lambda^{2}TM$ — not $TM\oplus TM$, which the dimension count invites and the Lorentz action forbids. Its structure group is $\mathrm{SO}_{+}(1,3)$ and not its double cover, since $\Lambda$ and $-\Lambda$ induce the same automorphism, so the construction needs no spin structure and no condition on $w_{2}$: **the algebra bundle exists over every oriented, time-oriented Lorentzian four-manifold**, including bases such as $T^{2}\times S^{2}$, where the bundle is non-trivial and no global frame exists.
 
-The distinction that carries the article is between two actions of the same group on the same space. The automorphism action $Q\mapsto\Lambda Q\Lambda^{-1}$ preserves the product, descends to $\mathrm{SO}^{+}(1,3)$, and is the gluing of the frame, the connection, the material sector and every two-sided field. The left action $Q\mapsto\Lambda Q$ preserves neither, does not descend, and is the gluing of the Dirac and Weyl fields, which therefore need the double cover and hence $w_{2}=0$. The corpus's statement that the Dirac field is an element of $\mathbb{B}$ is a statement about the fibre and remains true; the gluing of the Dirac field is not the gluing of the algebra, and that is why the algebra bundle can exist where the spinor bundle cannot.
+The distinction that carries the article is between two actions of the same group on the same space. The automorphism action $Q\mapsto\Lambda Q\Lambda^{-1}$ preserves the product, descends to $\mathrm{SO}_{+}(1,3)$, and is the gluing of the frame, the connection, the material sector and every two-sided field. The left action $Q\mapsto\Lambda Q$ preserves neither, does not descend, and is the gluing of the Dirac and Weyl fields, which therefore need the double cover and hence $w_{2}=0$. The corpus's statement that the Dirac field is an element of $\mathbb{B}$ is a statement about the fibre and remains true; the gluing of the Dirac field is not the gluing of the algebra, and that is why the algebra bundle can exist where the spinor bundle cannot.
 
 Boundaries are unchanged. The bundle comes with no metric, no selected frame, no connection and no split into graded halves; each of those is a separate structure with a separate owner in the corpus.
 
@@ -134,10 +134,10 @@ Boundaries are unchanged. The bundle comes with no metric, no selected frame, no
 | --- | --- |
 | $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ | the biquaternion algebra, $\cong\mathsf{M}_{2}(\mathbb{C})$ |
 | $\mathbb{B}_{\Phi}$, $\mathbb{B}_{\Psi}$ | the material and informational sectors, each four real dimensions |
-| $P\to M$ | the oriented orthonormal frame bundle of $g$, structure group $\mathrm{SO}^{+}(1,3)$ |
-| $\mathcal{B}=P\times_{\mathrm{SO}^{+}(1,3)}\mathbb{B}$ | the algebra bundle |
+| $P\to M$ | the oriented orthonormal frame bundle of $g$, structure group $\mathrm{SO}_{+}(1,3)$ |
+| $\mathcal{B}=P\times_{\mathrm{SO}_{+}(1,3)}\mathbb{B}$ | the algebra bundle |
 | $\mathcal{B}\cong(M\times\mathbb{R}^{2})\oplus\Lambda^{2}TM$ | the algebra bundle as a vector bundle: trivial lines plus the bivectors |
-| $g_{\alpha\beta}$, $\Lambda_{\alpha\beta}$ | transition functions of $P$ in $\mathrm{SO}^{+}(1,3)$ and a lift to $\mathrm{SL}(2,\mathbb{C})$ |
+| $g_{\alpha\beta}$, $\Lambda_{\alpha\beta}$ | transition functions of $P$ in $\mathrm{SO}_{+}(1,3)$ and a lift to $\mathrm{SL}(2,\mathbb{C})$ |
 | $\Lambda Q\Lambda^{-1}$ | the automorphism action; the gluing of two-sided fields |
 | $\Lambda Q$ | the left regular action; the gluing of one-sided fields |
 | $\tilde E_{\Phi,\imath}$ | the frame field, a section of $P$ where it exists globally |

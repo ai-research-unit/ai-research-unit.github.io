@@ -140,7 +140,7 @@ lets the fifteen traceless directions fluctuate; it is a statement about the tra
 limit that can see the row, and what it finds is not the row.
 
 **In the fermion sector it finds tracelessness.** The one-loop fermion term is built from $y\Xi_{0}$ and is therefore
-independent of $t$: $\partial_{t}V_{1}^{\xi}=0$. The deletion changes a potential that was already independent of the coordinate
+independent of $t$: $\partial_{t}V_{\xi,1}=0$. The deletion changes a potential that was already independent of the coordinate
 the deletion acts on, and this holds at every point of field space, not only in the limit.
 
 **In the tree sector it finds the quartic's tilt.** On $D$ the linear term is

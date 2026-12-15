@@ -1,5 +1,8 @@
 # __The Promotion of the Electroweak System: Mode Expansions, Gauge Fixing and the Ghosts__
 
+**Coupling convention.** The corpus unrationalized charges satisfy $e^2=\alpha_u$ and $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$. The rationalized amplitude couplings used in the mass, decay, vertex and gauge-self-interaction displays are $\hat e=2\sqrt2\pi e$, $\hat g=2\sqrt2\pi g$, $\hat g_{\mathrm Y}=2\sqrt2\pi g_{\mathrm Y}$, with $\hat e=\hat g\sin\theta_W=\hat g_{\mathrm Y}\cos\theta_W$. At $M_Z$: $e=0.03527$, $g=0.07335$, $g_{\mathrm Y}=0.04022$ and $\hat e=0.31339$, $\hat g=0.65174$, $\hat g_{\mathrm Y}=0.35742$.
+
+
 ----> <a href="../articles_physics_simplified/the-promotion-of-the-electroweak-system-mode-expansions-gauge-fixing-and-the-ghosts_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
@@ -15,7 +18,7 @@ $$
 \boxed{\;
 \mathcal L_{\mathrm{gf}}=-\frac{1}{2\xi_W}\big(\partial_{\mu} W_{a,\mu}\big)^2-\frac{1}{2\xi_B}\big(\partial_{\mu} B_\mu\big)^2
 \;\longrightarrow\;
--\frac{1}{2\xi_W}|\partial_{\mu} W^\pm_\mu|^2-\frac{1}{2\xi_Z}(\partial_{\mu} Z_\mu)^2-\frac{1}{2\xi_A}(\partial_{\mu} A_\mu)^2 ;
+-\frac{1}{2\xi_W}|\partial_{\mu} W_{\pm,\mu}|^2-\frac{1}{2\xi_Z}(\partial_{\mu} Z_\mu)^2-\frac{1}{2\xi_A}(\partial_{\mu} A_\mu)^2 ;
 \;}
 $$
 
@@ -26,7 +29,7 @@ with three ghosts $c_{a}$ ($a=1,2,3$) of the $\mathrm{SU}(2)_L$ factor and no ph
 The free fields are expanded in plane waves after symmetry breaking. For the massive vectors,
 
 $$
-W^\pm_\mu(x)=\int\frac{d^3p}{(2\pi)^3\sqrt{2E_p}}\sum_{\lambda=0}^3\big(a^\pm_{p,\lambda}\epsilon_{\mu,\lambda}(p)e^{-ip\cdot x}+a^{\pm\dagger}_{p,\lambda}\epsilon_{\mu,\lambda}^{*}(p)e^{ip\cdot x}\big),
+W_{\pm,\mu}(x)=\int\frac{d^3p}{(2\pi)^3\sqrt{2E_p}}\sum_{\lambda=0}^3\big(a_{\pm,p,\lambda}\epsilon_{\mu,\lambda}(p)e^{-ip\cdot x}+a_{\pm,p,\lambda}^{\dagger}\epsilon_{\mu,\lambda}^{*}(p)e^{ip\cdot x}\big),
 $$
 
 with $p^2=M_W^2$ and $\epsilon_{\mu,\lambda} p_{\mu}=0$; the three physical polarisations are the two transverse and one longitudinal. The longitudinal mode is the eaten Goldstone. The $Z$ expansion is the same with $M_Z$; the photon has $M_A=0$ and two transverse polarisations. The scalar expands as
@@ -35,7 +38,7 @@ $$
 h(x)=\int\frac{d^3p}{(2\pi)^3\sqrt{2E_p}}\big(a_{p}e^{-ip\cdot x}+a_p^\dagger e^{ip\cdot x}\big),\qquad p^2=m_h^2,
 $$
 
-and the three Goldstones $G^\pm,G^0$ appear in a covariant gauge with masses $\sqrt{\xi}M_{W,Z}$; they cancel against the longitudinal vector modes and ghosts. Fermions expand in spinor plane waves with $p^2=m_f^2$; quarks carry three identical copies, and neutrinos are massless Weyl modes in the minimal content.
+and the three Goldstones $G_{\pm},G_{0}$ appear in a covariant gauge with masses $\sqrt{\xi}M_{W,Z}$; they cancel against the longitudinal vector modes and ghosts. Fermions expand in spinor plane waves with $p^2=m_f^2$; quarks carry three identical copies, and neutrinos are massless Weyl modes in the minimal content.
 
 ## Gauge Fixing and Ghosts
 
@@ -43,7 +46,7 @@ The gauge-fixing terms break the local gauge invariance of the quadratic action.
 
 | sector | fields | gauge-fixing parameter | ghost | physical states |
 |---|---|---|---|---|
-| $\mathrm{SU}(2)_L$ | $W_{1},W_{2},W_{3}$ | $\xi_W$ | $c^1,c^2,c^3$ | $3\times3=9$ (after eating Goldstones) |
+| $\mathrm{SU}(2)_L$ | $W_{1},W_{2},W_{3}$ | $\xi_W$ | $c_1,c_2,c_3$ | $3\times3=9$ (after eating Goldstones) |
 | $\mathrm{U}(1)_Y$ | $B$ | $\xi_B$ | one decoupled ghost | $2$ (photon) |
 | scalar | $H$ | $\xi$-dependent Goldstone masses | none of its own | $1$ (Higgs) |
 | fermions | $12$ species, colour mult. $3$ on quarks | — | — | spin states |
@@ -66,7 +69,7 @@ $$
 \boxed{\;
 \mathcal L_{\mathrm{gf}}=-\frac{1}{2\xi_W}\big(\partial_{\mu} W_{a,\mu}\big)^2-\frac{1}{2\xi_B}\big(\partial_{\mu} B_\mu\big)^2
 \;\longrightarrow\;
--\frac{1}{2\xi_W}|\partial_{\mu} W^\pm_\mu|^2-\frac{1}{2\xi_Z}(\partial_{\mu} Z_\mu)^2-\frac{1}{2\xi_A}(\partial_{\mu} A_\mu)^2 ;
+-\frac{1}{2\xi_W}|\partial_{\mu} W_{\pm,\mu}|^2-\frac{1}{2\xi_Z}(\partial_{\mu} Z_\mu)^2-\frac{1}{2\xi_A}(\partial_{\mu} A_\mu)^2 ;
 \;}
 $$
 
@@ -78,7 +81,7 @@ The conventions are those fixed at the head of the category: the gauge group is 
 
 **Step 3.** with $p^2=M_W^2$ and $\epsilon_{\mu,\lambda} p_{\mu}=0$; the three physical polarisations are the two transverse and one longitudinal. The longitudinal mode is the eaten Goldstone. The $Z$ expansion is the same with $M_Z$; the photon has $M_A=0$ and two transverse polarisations. The scalar expands as
 
-**Step 4.** and the three Goldstones $G^\pm,G^0$ appear in a covariant gauge with masses $\sqrt{\xi}M_{W,Z}$; they cancel against the longitudinal vector modes and ghosts. Fermions expand in spinor plane waves with $p^2=m_f^2$; quarks carry three identical copies, and neutrinos are massless Weyl modes in the minimal content.
+**Step 4.** and the three Goldstones $G_{\pm},G_{0}$ appear in a covariant gauge with masses $\sqrt{\xi}M_{W,Z}$; they cancel against the longitudinal vector modes and ghosts. Fermions expand in spinor plane waves with $p^2=m_f^2$; quarks carry three identical copies, and neutrinos are massless Weyl modes in the minimal content.
 
 **What the derivation fixes.** It fixes the coefficient structure, the signs and the counting of rows. It does not fix the numerical values of the seventeen parameters; those are inputs of the model, and the separate parameter articles record their measured values and scheme dependence. The derivation also does not introduce any colour-charged object: the deleted gluon fields, QCD vertex and $\theta_{\mathrm{QCD}}$ term are absent throughout, and the word colour in this article always means the multiplicity factor three.
 
@@ -89,15 +92,15 @@ The ledger records what the article counts and how each item enters the action.
 |---|---|---|---|
 | gauge connections | $W_{1},W_{2},W_{3},B$ (four real vectors) | none | kept |
 | fermion species | six quark flavours and six lepton flavours | multiplicity $3$ on quarks only | kept |
-| scalar doublet | $H=(H^+,H^0)^T$, $Y=1/2$ | none | kept |
+| scalar doublet | $H=(H_{+},H_{0})^T$, $Y=1/2$ | none | kept |
 | parameters | $g,g_{\mathrm Y},v,m_h$, nine fermion masses, four CKM parameters | none | $17$ total |
 | colour connection, colour vertex, $\theta_{\mathrm{QCD}}$ | absent | colour not gauged | deleted from the parent |
 
 Applied to this article, the ledger gives: Mode Expansions, Gauge Fixing and the Ghosts is counted with the same four gauge connections, twelve fermion species, one doublet and colour multiplicity three on quarks; no colour connection is present.
 
-The count of parameters is stable under the choice of basis. One may use $(g,g_{\mathrm Y},v,m_h)$ or the equivalent broken-phase set $(e,M_W,M_Z,m_h)$ together with the tree-level relations $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$, $M_W=gv/2$ and $M_Z=M_W/\cos\theta_W$. The nine fermion masses and the four CKM parameters are common to both bases. A reader who changes basis must not add a parameter: the bases are invertible at tree level.
+The count of parameters is stable under the choice of basis. One may use $(g,g_{\mathrm Y},v,m_h)$ or the equivalent broken-phase set $(e,M_W,M_Z,m_h)$ together with the tree-level relations $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$, $M_W=\hat g\,v/2$ and $M_Z=M_W/\cos\theta_W$. The nine fermion masses and the four CKM parameters are common to both bases. A reader who changes basis must not add a parameter: the bases are invertible at tree level.
 
-The signs in the ledger follow from the covariant derivative $D_\mu=\partial_\mu-ig\tau_{a}W_{a,\mu}/2-ig_{\mathrm Y}YB_\mu$. The $\mathrm{SU}(2)_L$ generator is $T_{a}=\tau_{a}/2$ and the charge is $Q=T_3+Y$. In the broken basis the photon couples to $eQ$, the $Z$ to $g(T_3-\sin^2\theta_WQ)/\cos\theta_W$, and the $W^\pm$ to $g/\sqrt2$ acting on left-handed doublets. The quark current carries the extra factor three in the sum over degenerate colour copies; it carries no colour matrix.
+The signs in the ledger follow from the covariant derivative $D_\mu=\partial_\mu-ig\tau_{a}W_{a,\mu}/2-ig_{\mathrm Y}YB_\mu$. The $\mathrm{SU}(2)_L$ generator is $T_{a}=\tau_{a}/2$ and the charge is $Q=T_3+Y$. In the broken basis the photon couples to $eQ$, the $Z$ to $g(T_3-\sin^2\theta_WQ)/\cos\theta_W$, and the $W_{\pm}$ to $g/\sqrt2$ acting on left-handed doublets. The quark current carries the extra factor three in the sum over degenerate colour copies; it carries no colour matrix.
 
 ## Limits and Special Cases
 The article's statement is stable under the standard limiting operations of the category, and each limit removes a definite piece.
@@ -136,7 +139,7 @@ The article does not derive the numerical values of the couplings or masses; it 
 | $\theta_W$ | weak mixing angle, $\tan\theta_W=g_{\mathrm Y}/g$ |
 | $H$, $v$ | scalar doublet and vacuum value, $v^2=\mu^2/\lambda$ |
 | $Q_L,u_R,d_R,L_L,e_R$ | chiral fermion fields; quark rows carry colour multiplicity $3$ |
-| $Y^u,Y^d,Y^e$ | three $3\times3$ Yukawa matrices |
+| $Y_{u},Y_{d},Y_{e}$ | three $3\times3$ Yukawa matrices |
 | $n_f$ | colour multiplicity, $3$ for quarks and $1$ for leptons |
 
 ## Summary

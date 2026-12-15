@@ -1,5 +1,7 @@
 # __The Local Thermal State of a Fluid (simplified)__
 
+**Charge convention.** Charges are dimensionless Original Planck charges with $\epsilon_0=1$; the elementary charge magnitude is $e^{2}=\alpha_u=1/861.023$, the Coulomb potential is $e/r$, the force is $e_1e_2/r^2$, and the electron carries $-e$. The charge/coupling letter $q$ is signed as stated on the page: $q=Qe$ where the page uses the electric-charge sign, and $q=-Qe$ where it uses the opposite coupling sign.
+
 <!-- migration: dimensions — mirror of the full article; it carries the same varying local speed $c(x)$
 and the same Tolman relation, so the norm is $-c^{2}$ rather than $-1$. -->
 
@@ -18,7 +20,7 @@ $$
 
 with $\tilde\Xi$ the field element, $\lVert\cdot\rVert$ the norm at the event in the local frame, $m$ the mass, $c$ the light speed, $\nu_m$ the mass frequency, $T$ the temperature, $p_{\mathrm{qnt}}$ the zero-temperature gradient part, and the last display Tolman's law as quoted — the period and the local light speed trade off along an equilibrium, which is how the corpus writes that a temperature field in a gravitational field is not constant.
 
-The density is the amplitude squared and is the only density the framework offers without a further hypothesis — not written as a bare letter, because the corpus's rule is that the proper density is $\rho_{\mathrm{num}}$; a different density is a different object with its own label ($\rho_{\mathrm{chg}}=ϙ\gamma\rho_{\mathrm{num}}$). The polar form's temporal-slot coefficient and the Wigner article's zeroth momentum moment agree with it, and the agreement is what makes the identification physical rather than notational; a density is a density at every temperature — the temperature fixes *which* density a thermal state has, through the state's normalisation, so the density is a field of the state, not of the temperature.
+The density is the amplitude squared and is the only density the framework offers without a further hypothesis — not written as a bare letter, because the corpus's rule is that the proper density is $\rho_{\mathrm{num}}$; a different density is a different object with its own label ($\rho_{\mathrm{chg}}=q\gamma\rho_{\mathrm{num}}$). The polar form's temporal-slot coefficient and the Wigner article's zeroth momentum moment agree with it, and the agreement is what makes the identification physical rather than notational; a density is a density at every temperature — the temperature fixes *which* density a thermal state has, through the state's normalisation, so the density is a field of the state, not of the temperature.
 
 The pressure split is not decoration: $p_{\mathrm{th}}$ is the piece that satisfies the thermal identities and $p_{\mathrm{qnt}}$ the piece that does not, because it is a functional of the density's derivatives rather than of the density — and treating it as though it did is the standard error that produces a spurious entropy production in a fluid at rest.
 

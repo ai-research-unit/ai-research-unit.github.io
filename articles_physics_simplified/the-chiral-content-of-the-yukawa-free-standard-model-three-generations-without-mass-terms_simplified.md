@@ -10,7 +10,7 @@
 1. **Per generation.** $Q_L(3,2,\frac16)$, $u_R(3,1,\frac23)$, $d_R(3,1,-\frac13)$, $L_L(1,2,-\frac12)$, $e_R(1,1,-1)$: $15$ Weyl components.
 2. **Three generations.** $45$ Weyl components, $90$ helicity states.
 3. **Masslessness.** No gauge-invariant mass bilinear exists without Yukawa matrices.
-4. **Chiral couplings.** Left doublets couple to $W^\pm$; right singlets do not.
+4. **Chiral couplings.** Left doublets couple to $W_{\pm}$; right singlets do not.
 5. **No mixing.** Charged-current flavour labels are basis-dependent; CKM is unphysical.
 6. **Anomalies.** Cancel per generation; $12$ doublets make the Witten anomaly absent.
 
@@ -30,13 +30,13 @@ $$
 
 - Each generation contains $15$ Weyl components, so three generations contain $45$; counting particle and antiparticle gives $90$ helicity states.
 - All fermions are massless: $m_f=0$ for every quark and lepton, with propagator $i k\!\!\!/(k^2+i\epsilon)$ carrying colour and weak indices.
-- The weak interactions act only on left-handed doublets through $W^\pm$ and $Z$; the photon and gluons couple with zero mass.
+- The weak interactions act only on left-handed doublets through $W_{\pm}$ and $Z$; the photon and gluons couple with zero mass.
 - No $h\bar ff$, Goldstone–fermion or charged-Higgs–fermion vertex exists because each is proportional to a Yukawa matrix.
 - Anomalies cancel generation by generation because the fermion content is unchanged; no Green–Schwarz term is required.
 
 ## Key Checks and Limits
 
-**Derivation snapshot.** List one generation of Weyl fields: $Q_L$ gives $3\times2=6$, $u_R$ gives $3$, $d_R$ gives $3$, $L_L$ gives $2$ and $e_R$ gives $1$, summing to $15$. Multiply by three generations to obtain $45$ massless Weyl components, colour multiplicity included. Write the kinetic term $\mathcal L_f=\sum_f\bar\psi_f i\mathbf D\psi_f$; no Dirac mass bilinear is allowed because $Y^u=Y^d=Y^e=0$. Check that left-handed doublets carry the $\mathrm{SU}(2)_L$ representation and right-handed fields are singlets. Verify that CKM is a basis artefact because there is no mass basis to compare with the weak basis. Verify anomaly cancellation generation by generation; the chiral content is identical to the parent.
+**Derivation snapshot.** List one generation of Weyl fields: $Q_L$ gives $3\times2=6$, $u_R$ gives $3$, $d_R$ gives $3$, $L_L$ gives $2$ and $e_R$ gives $1$, summing to $15$. Multiply by three generations to obtain $45$ massless Weyl components, colour multiplicity included. Write the kinetic term $\mathcal L_f=\sum_f\bar\psi_f i\mathbf D\psi_f$; no Dirac mass bilinear is allowed because $Y_{u}=Y_{d}=Y_{e}=0$. Check that left-handed doublets carry the $\mathrm{SU}(2)_L$ representation and right-handed fields are singlets. Verify that CKM is a basis artefact because there is no mass basis to compare with the weak basis. Verify anomaly cancellation generation by generation; the chiral content is identical to the parent.
 
 **Counting check.** The fermion sector contributes no continuous parameter: the would-be Yukawa matrices are set to zero, so all fermion masses and mixing angles vanish from the parameter list. The fields are twelve gauge bosons, $45$ massless Weyl components and one complex scalar doublet; all Yukawa matrices vanish.
 
@@ -50,7 +50,7 @@ $$
 
 The full article defines every symbol, writes the expanded equations and vertices, separates the classical density from the promoted quantum action where relevant, and states the parameter ledger, the sign conventions and the limits that connect this slot to the parent Standard Model and to the neighbouring categories. The simplified version keeps those load-bearing facts and compresses the derivation; it does not introduce a different convention.
 
-**Parent and neighbour check.** Mass terms: Yukawa bilinears and fermion masses — $Y^u=Y^d=Y^e=0$; all $45$ Weyl components are massless. Restoring Yukawa couplings gives the Standard Model parent with massive fermions; deleting fields or interactions gives the QCD+QED, Bosonic Electroweak, Yukawa-free Electroweak or Free Layer boundary described above. The massless chiral fermions remain unless explicitly deleted, so the gauge beta functions keep their fermion-loop contributions whenever the corresponding gauge group and matter are present.
+**Parent and neighbour check.** Mass terms: Yukawa bilinears and fermion masses — $Y_{u}=Y_{d}=Y_{e}=0$; all $45$ Weyl components are massless. Restoring Yukawa couplings gives the Standard Model parent with massive fermions; deleting fields or interactions gives the QCD+QED, Bosonic Electroweak, Yukawa-free Electroweak or Free Layer boundary described above. The massless chiral fermions remain unless explicitly deleted, so the gauge beta functions keep their fermion-loop contributions whenever the corresponding gauge group and matter are present.
 
 ## Five-Sentence Summary
 

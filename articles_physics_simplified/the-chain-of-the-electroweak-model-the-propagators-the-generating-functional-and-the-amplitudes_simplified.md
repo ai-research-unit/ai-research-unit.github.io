@@ -1,9 +1,10 @@
 # __The Chain of the Electroweak Model: The Propagators, the Generating Functional and the Amplitudes__ (simplified)
 
+
 ----> <a href="../articles_physics/the-chain-of-the-electroweak-model-the-propagators-the-generating-functional-and-the-amplitudes.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** The path integral over four gauge connections, one doublet and twelve species (colour multiplicity three on quarks) gives the photon, $Z$, $W^\pm$, fermion, Higgs and ghost propagators, with no colour propagator; amputated connected Green's functions give the amplitudes.
+**Claim.** The path integral over four gauge connections, one doublet and twelve species (colour multiplicity three on quarks) gives the photon, $Z$, $W_{\pm}$, fermion, Higgs and ghost propagators, with no colour propagator; amputated connected Green's functions give the amplitudes.
 
 ## The Load-Bearing Ideas
 
@@ -15,7 +16,7 @@
 
 ## Preserved Numbers and Qualifications
 
-The four gauge connections yield one massless photon, one massive $Z$, and one massive charged pair $W^\pm$. There are $12$ fermion species; quark sums carry factor $3$. No colour ghost or colour exchange exists. The **answer** box displays three propagators; scalar, fermion and ghost propagators are listed separately.
+The four gauge connections yield one massless photon, one massive $Z$, and one massive charged pair $W_{\pm}$. There are $12$ fermion species; quark sums carry factor $3$. No colour ghost or colour exchange exists. The **answer** box displays three propagators; scalar, fermion and ghost propagators are listed separately.
 
 ## Worked Numbers and Relations
 The following relations are the exact ones preserved from the full article; they introduce no new claim and no rounded value.

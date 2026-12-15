@@ -32,8 +32,7 @@ loop's business, and it does not renormalise. It defines the object and computes
 
 **Standing.** The conventions are the corpus's: the metric is $\delta_{\imath\jmath}$ with four $+1$, the weight is
 $\varepsilon=(1,-1,-1,-1)$, the measure is $\mathrm d^4r_\Phi$ with a unit coefficient in front, the charge is
-the charge is $e$ with $e^{2}=\alpha_u=1/861.023$ (unrationalized: Coulomb potential $e/r$, force $e_1e_2/r^{2}$); the legacy rationalized symbol $ϙ$ in the displays below is $ϙ=2\sqrt{2}\,\pi e$ and with $\kappa=2\piϙ$ as the covariant derivative's
-coefficient, and the constant of action enters only through the angle $\theta=2\pi S$.
+$e$ with $e^{2}=\alpha_u=1/861.023$ (unrationalized: Coulomb potential $e/r$, force $e_1e_2/r^{2}$); the rationalized amplitude coupling is $\hat e=2\sqrt{2}\,\pi e$, and the constant of action enters only through the angle $\theta=2\pi S$.
 
 ## The Definition
 
@@ -120,7 +119,7 @@ theory's entire combinatorics, and the interaction's expansion is what corrects 
 **The fourth order, written out.**
 
 $$
-G_4=G_2G_2+G_2G_2+G_2G_2+G_4^{\mathrm{c}} .
+G_4=G_2G_2+G_2G_2+G_2G_2+G_{\mathrm{c},4} .
 $$
 
 The three products are the three pairings and the last term is the connected part; in the free theory the last term

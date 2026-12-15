@@ -1,5 +1,6 @@
 # __The Short-Wavelength Corner of the Electroweak Model: $2\pi Z\alpha_u$ and the Eikonal of Charged Carriers__ (simplified)
 
+
 ----> <a href="../articles_physics/the-short-wavelength-corner-of-the-electroweak-model-zalpha-and-the-eikonal-of-charged-carriers.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
@@ -10,12 +11,12 @@
 1. **Eikonal form:** for $s\gg|t|$, $\mathcal M\simeq\int d^2b\,e^{i\mathbf q_\perp\cdot\mathbf b}(e^{2i\delta(b)}-1)$; the phase exponentiates.
 2. **Coulomb phase:** $2\delta_C=-Z_1Z_4\pi\alpha_u\ln(b\Lambda)/\pi$ gives the Coulomb amplitude; $2\pi Z\alpha_u$ is the expansion/strength parameter.
 3. **Short-range electroweak phase:** massive $W,Z$ exchanges contribute a phase decaying as $e^{-M_Wb}$, acting as contact interactions at $b\gg1/M_W$.
-4. **Charged carriers:** nine charged fermion species and $W^\pm$ have the Coulomb phase; neutrinos have only short-range neutral-current exchange; colour multiplicity three multiplies amplitudes but gives no colour phase.
+4. **Charged carriers:** nine charged fermion species and $W_{\pm}$ have the Coulomb phase; neutrinos have only short-range neutral-current exchange; colour multiplicity three multiplies amplitudes but gives no colour phase.
 5. **High-energy restoration:** for $E\gg M_W$ the gauge sector is effectively symmetric; the eikonal has electroweak structure and no colour structure.
 
 ## Preserved Numbers and Qualifications
 
-Coulomb phase coefficient $Z_1Z_4\alpha_u$; expansion parameter $2\pi Z\alpha_u$; nine charged fermion species plus $W^\pm$; three neutral neutrinos. The eikonal is leading in $1/s$ and valid for $2\pi Z\alpha_u\ll1$; spin and parity-violating weak effects are subleading or short-range. No colour phase.
+Coulomb phase coefficient $Z_1Z_4\alpha_u$; expansion parameter $2\pi Z\alpha_u$; nine charged fermion species plus $W_{\pm}$; three neutral neutrinos. The eikonal is leading in $1/s$ and valid for $2\pi Z\alpha_u\ll1$; spin and parity-violating weak effects are subleading or short-range. No colour phase.
 
 ## Worked Numbers and Relations
 The following relations are the exact ones preserved from the full article; they introduce no new claim and no rounded value.
@@ -38,11 +39,11 @@ For a check of the direction of the statements, read the full article's Calculat
 
 ## Five-Sentence Summary
 
-At short wavelengths scattering amplitudes exponentiate the eikonal phase. The photon gives a logarithmic Coulomb phase proportional to $Z_1Z_4\pi\alpha_u$. The massive $W$ and $Z$ give a short-range phase suppressed as $e^{-M_Wb}$. Nine charged fermion species and $W^\pm$ carry the Coulomb phase, while neutrinos do not. Colour multiplicity three is a real factor with no colour eikonal or colour phase.
+At short wavelengths scattering amplitudes exponentiate the eikonal phase. The photon gives a logarithmic Coulomb phase proportional to $Z_1Z_4\pi\alpha_u$. The massive $W$ and $Z$ give a short-range phase suppressed as $e^{-M_Wb}$. Nine charged fermion species and $W_{\pm}$ carry the Coulomb phase, while neutrinos do not. Colour multiplicity three is a real factor with no colour eikonal or colour phase.
 
 ## One-Sentence Version
 
-The short-wavelength corner is a $2\pi Z\alpha_u$-controlled eikonal with a photon Coulomb phase, short-range massive electroweak phases, nine charged fermion species plus $W^\pm$, and no colour eikonal.
+The short-wavelength corner is a $2\pi Z\alpha_u$-controlled eikonal with a photon Coulomb phase, short-range massive electroweak phases, nine charged fermion species plus $W_{\pm}$, and no colour eikonal.
 
 ## What This Simplification Omits
 

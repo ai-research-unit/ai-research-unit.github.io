@@ -1,4 +1,9 @@
 # __Custodial Symmetry and the Rho Parameter: From Accidental to Local__
+**Charge convention.** Charges are dimensionless Original Planck charges with $\epsilon_0=1$; the elementary charge magnitude is $e^{2}=\alpha_u=1/861.023$, the Coulomb potential is $e/r$, the force is $e_1e_2/r^2$, and the electron carries $-e$. The charge/coupling letter $q$ is signed as stated on the page: $q=Qe$ where the page uses the electric-charge sign, and $q=-Qe$ where it uses the opposite coupling sign.
+
+
+**Coupling convention.** The corpus unrationalized charges satisfy $e^2=\alpha_u$ and $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$. The rationalized amplitude couplings used in the mass, decay, vertex and gauge-self-interaction displays are $\hat e=2\sqrt2\pi e$, $\hat g=2\sqrt2\pi g$, $\hat g_{\mathrm Y}=2\sqrt2\pi g_{\mathrm Y}$, with $\hat e=\hat g\sin\theta_W=\hat g_{\mathrm Y}\cos\theta_W$. At $M_Z$: $e=0.03527$, $g=0.07335$, $g_{\mathrm Y}=0.04022$ and $\hat e=0.31339$, $\hat g=0.65174$, $\hat g_{\mathrm Y}=0.35742$.
+
 
 ----> <a href="../articles_physics_simplified/custodial-symmetry-and-the-rho-parameter_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
@@ -65,12 +70,12 @@ The point of the arrangement is that the left action is the full $SU(2)_L$ and t
 
 $$
 -\,\mathrm{S}\!\left(\partial/\partial R_{\imath} H^\dagger\,\partial/\partial R_{\imath} H\right)
-= -\,\partial/\partial R_{\imath}\xi_{0}^{*}\partial/\partial R_{\imath}{\xi_{\mathrm{scl}}}^0 - \partial/\partial R_{\imath}\xi_{+}^{*}\partial/\partial R_{\imath}\xi_{+}^{*} ,
+= -\,\partial/\partial R_{\imath}\xi_{0}^{*}\partial/\partial R_{\imath}\xi_{\mathrm{scl},0} - \partial/\partial R_{\imath}\xi_{+}^{*}\partial/\partial R_{\imath}\xi_{+}^{*} ,
 $$
 
 canonical for the two complex components, and if the hypercharge coupling is ignored it is invariant under the full $SU(2)_L\times SU(2)_R$, acting as $H\mapsto g_LHg_R^{*}$. This is the **custodial group**. The hypercharge interaction makes the local $T_{3,R}$ direction and therefore breaks $SU(2)_R$ explicitly, but only as a subgroup: $\mathrm{U}(1)_Y\subset SU(2)_R$, and the breaking is proportional to the hypercharge coupling $g_{\mathrm Y}$.
 
-**The vacuum and the unbroken diagonal.** The electroweak vacuum has $\langle{\xi_{\mathrm{scl}}}^+\rangle = 0$ and $\langle{\xi_{\mathrm{scl}}}^0\rangle = v/\sqrt2$, so the matrix expectation is proportional to the identity,
+**The vacuum and the unbroken diagonal.** The electroweak vacuum has $\langle\xi_{\mathrm{scl},+}\rangle = 0$ and $\langle\xi_{\mathrm{scl},0}\rangle = v/\sqrt2$, so the matrix expectation is proportional to the identity,
 
 $$
 \langle H\rangle = \frac{v}{\sqrt2}\,I_2 ,
@@ -199,7 +204,7 @@ $$
 which is the standard result in the standard normalisation of the doublet. The charged combination $W_{\pm} = (W_1\mp iW_2)/\sqrt2$ obtains
 
 $$
-M_W^2 = \frac{g^2v^2}{4} ,
+M_W^2 = \frac{\hat g^2v^2}{4} ,
 $$
 
 and the neutral matrix in the $(W_3,B)$ basis is
@@ -215,7 +220,7 @@ $$
 whose nonzero eigenvalue is $M_Z^2 = \frac{v^2}{4}(g^2+g_{\mathrm Y}^2)$. Hence
 
 $$
-\boxed{\;\rho = \frac{M_W^2}{M_Z^2\cos^2\theta_W} = \frac{g^2v^2/4}{\frac{v^2}{4}(g^2+g_{\mathrm Y}^2)\cdot\frac{g^2}{g^2+g_{\mathrm Y}^2}} = 1\;}
+\boxed{\;\rho = \frac{M_W^2}{M_Z^2\cos^2\theta_W} = \frac{\hat g^2v^2/4}{\frac{v^2}{4}(g^2+g_{\mathrm Y}^2)\cdot\frac{\hat g^2}{\hat g^2+\hat g_{\mathrm Y}^2}} = 1\;}
 $$
 
 using $\cos^2\theta_W = g^2/(g^2+g_{\mathrm Y}^2)$. The zero eigenvalue is the photon, and the equality of the two masses is the statement that the neutral and charged mass matrices have the same custodial structure. The framework's contribution to this computation is the identifying of the scalar's $SU(2)_L\times SU(2)_R$ action with the left–right multiplication of the algebra; the mass formulas themselves are standard.
@@ -304,12 +309,12 @@ with the diagonal $g_L = g_R$ the unbroken $SU(2)_V$ and the central vacuum $\la
 | $\langle\tilde Q\rangle = \frac{v}{\sqrt2}e_t$ | Central vacuum; custodial invariant |
 | $\tilde{Ξ} = \xi_{\mathrm{scl}}\,e_t\in\mathbb{B}_{C}$ | Framework's actual scalar; a singlet |
 | $-\mathrm{S}(\partial/\partial R_{\imath} H^\dagger\partial/\partial R_{\imath} H)$ | Custodial-invariant kinetic term of the doublet matrix $H$ (biquaternion norm of the derivative) |
-| $M_W^2 = g^2v^2/4$ | Charged weak-boson mass (standard) |
-| $M_Z^2 = (g^2+g_{\mathrm Y}^2)v^2/4$ | Neutral weak-boson mass (standard) |
+| $M_W^2 = \hat g^2v^2/4$ | Charged weak-boson mass (standard) |
+| $M_Z^2 = (\hat g^2+\hat g_{\mathrm Y}^2)v^2/4$ | Neutral weak-boson mass (standard) |
 | $\cos^2\theta_W = g^2/(g^2+g_{\mathrm Y}^2)$ | Weak mixing angle (standard) |
 | $\rho = M_W^2/(M_Z^2\cos^2\theta_W)$ | $\rho$ parameter |
 | $\rho = \frac{\sum_i v_i^2[T_i(T_i+1)-T_{3i}^2]}{\sum_i 2v_i^2T_{3i}^2}$ | General multiplet formula |
-| $g, g_{\mathrm Y}$ | Weak and hypercharge couplings (standard notation; framework couplings are $\kappa$ and $ϙ$) |
+| $g, g_{\mathrm Y}$ | Weak and hypercharge couplings (standard notation; framework couplings are $\kappa$ and $q$) |
 | $T, T_3, Y$ | Isospin, third component, hypercharge (standard; not framework objects) |
 | $a$ | weak-isospin index, written low; the sum over it is explicit |
 | $\delta_{\imath\jmath}=(1,1,1,1)$ | The metric, the identity matrix; with $Q_t=i q'_t$ the material interval is $-{r'_{t}}^2+r_x^2+r_y^2+r_z^2$ |

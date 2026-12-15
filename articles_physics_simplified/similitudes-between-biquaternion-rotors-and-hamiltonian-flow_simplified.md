@@ -13,8 +13,8 @@
 |---|---|---|
 | Generating object | $G\in SL(2,\mathbb{C})$ | $H\in C^{\infty}(P)$ |
 | Generator (derivation) | $\zeta_G=[G,\cdot]$ on $\mathbb{B}$ ($*$-unitary sector) | $D_H=\{\cdot,H\}$ on $C^{\infty}(P)$ |
-| Exponential | $R=\exp(r'_tG)$ | flow ${\xi_{\mathrm{flw}}}_{r'_t}^{H}$ |
-| Finite transformation | $\tilde Q\mapsto R\tilde Q R^{*}$ | $x\mapsto{\xi_{\mathrm{flw}}}_{r'_t}^{H}(x)$ |
+| Exponential | $R=\exp(r'_tG)$ | flow ${\xi_{\mathrm{flw}}}_{r'_t,H}$ |
+| Finite transformation | $\tilde Q\mapsto R\tilde Q R^{*}$ | $x\mapsto{\xi_{\mathrm{flw}}}_{r'_t,H}(x)$ |
 | Carrier | finite-dimensional algebra $\mathbb{B}$ | infinite-dimensional space of functions |
 
 The resemblance is of generators and exponentials, not an identification of structures, because the first column acts on a finite-dimensional algebra and the second on an infinite-dimensional algebra of functions, and a general derivation in the second column need not be of the form $\zeta_G$.
@@ -30,7 +30,7 @@ $$
 since $[G,\vec S]=G\vec S-\vec SG=2G\times\vec S$ and $2G=\omega\vec u_{\mathrm r}$; equivalently the Hamiltonian generating the flow of $G$ is $H_G(\vec S)=2G\cdot\vec S$. The factor $2$ is the spinor double cover: the rotor parameter is half the rotation angle, so the Hamiltonian, generating the rotation at the full rate, is twice the natural pairing — and if the generator is taken in the adjoint representation, $G_{\mathrm{vec}}=2G$, the Hamiltonian is the plain pairing $H=G_{\mathrm{vec}}\cdot\vec S$ and no factor appears. Both sides are derivations agreeing on the coordinate functions $S_i$, hence on the polynomial algebra they generate, and the agreement descends to the orbit because both annihilate the Casimir; consequently
 
 $$
-\boxed{\ \rho\bigl(\exp(r'_tG)\bigr)={\xi_{\mathrm{flw}}}_{r'_t}^{H_G}\quad\text{on the orbit, for all }r'_t\ }
+\boxed{\ \rho\bigl(\exp(r'_tG)\bigr)={\xi_{\mathrm{flw}}}_{r'_t,H_G}\quad\text{on the orbit, for all }r'_t\ }
 $$
 
 Verified: the generator identity to $2\times10^{-16}$ on three independent axes and the flow identity to $8\times10^{-15}$ out to $r'_t=2$, on two independent Hamiltonians, $\omega_3S_3$ and $\omega_1S_1$, with the rotor normalisation respected throughout. The map $G\mapsto H_G$ is a linear isomorphism from the compact Lie algebra $\mathfrak{su}(2)$ onto the linear functions on the orbit, intertwining the exponential with the flow — the exact sense of the similitude. The generator is not the Legendre transform of the kinetic energy: that is the quadratic Casimir $\tfrac12\vec S\cdot\vec S$, which has vanishing bracket with every $S_i$ and generates no flow at all — a constant of the motion, not a generator.

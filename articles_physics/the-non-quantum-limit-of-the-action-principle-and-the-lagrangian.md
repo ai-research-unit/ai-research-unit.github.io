@@ -1,4 +1,6 @@
 # __The Non-Quantum Limit of the Action Principle and the Lagrangian__
+**Charge convention.** Charges are dimensionless Original Planck charges with $\epsilon_0=1$; the elementary charge magnitude is $e^{2}=\alpha_u=1/861.023$, the Coulomb potential is $e/r$, the force is $e_1e_2/r^2$, and the electron carries $-e$. The charge/coupling letter $q$ is signed as stated on the page: $q=Qe$ where the page uses the electric-charge sign, and $q=-Qe$ where it uses the opposite coupling sign.
+
 
 ----> <a href="../articles_physics_simplified/the-non-quantum-limit-of-the-action-principle-and-the-lagrangian_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
@@ -350,10 +352,10 @@ $$
 a bireal — that is, Hermitian — biquaternion whose scalar part is the Hamiltonian and whose vector part carries the canonical momentum. For $n$ point particles in a time-independent external field it is assembled from the four-momenta and the potential,
 
 $$
-\Pi = \sum_n P_n + ϙ_n A(X_n), \qquad P_n = [E_n\,;\,-i\vec p_n], \qquad A = [\xi_{\mathrm{scp}}\,;\,-i\vec A],
+\Pi = \sum_n P_n + q_n A(X_n), \qquad P_n = [E_n\,;\,-i\vec p_n], \qquad A = [\xi_{\mathrm{scp}}\,;\,-i\vec A],
 $$
 
-in the source's notation, with $ϙ_n$ the charge of the $n$-th particle and $A$ the four-potential; the scalar part is the Hamiltonian $H=E+ϙ\xi_{\mathrm{scp}}$ and the vector part the canonical momentum $\vec\pi=\vec p-q\vec A$. Up to the central factor $-i$ — the corpus's placement of the time component in the scalar slot — the four-momenta here are the corpus's four-momentum $\tilde P_{\Phi}$, and the source's mass-shell statement $|P|^2=m^{2}$ is the corpus's $\langle\tilde P_{\Phi}\rangle_{\natural}=-m^2$.
+in the source's notation, with $q_n$ the charge of the $n$-th particle and $A$ the four-potential; the scalar part is the Hamiltonian $H=E+q\xi_{\mathrm{scp}}$ and the vector part the canonical momentum $\vec\pi=\vec p-q\vec A$. Up to the central factor $-i$ — the corpus's placement of the time component in the scalar slot — the four-momenta here are the corpus's four-momentum $\tilde P_{\Phi}$, and the source's mass-shell statement $|P|^2=m^{2}$ is the corpus's $\langle\tilde P_{\Phi}\rangle_{\natural}=-m^2$.
 
 The reason to introduce the object is the action. The source's **action postulate** is
 
@@ -371,7 +373,7 @@ which for two fixed endpoints is Hamilton's principle, $\delta\int_{X_1}^{X_2} d
 
 **Two packagings, two sectors.** The contrast with the previous section is exact. The phase-space biquaternion $\tilde Q_3$ pairs a material part with an informational part; the four-Hamiltonian $\Pi$ lies **entirely** in the Hermitian (informational) sector, its two halves being the Hamiltonian and the momentum rather than a position and a momentum. The corpus has both objects: $\tilde Q_3$ for the configuration–momentum split and $\Pi$ for the covariant energy–momentum-plus-potential object whose potential is the action.
 
-**The Hamilton–Jacobi rewriting.** With the four-Hamiltonian in hand the relativistic mass-shell identity converts the action postulate into the **relativistic Hamilton–Jacobi equation** for a charged particle in an electromagnetic field: the source's form sets the quaternion square of $i\tilde\nabla_\Phi S+ϙ\tilde A_{\Phi}$ equal to $m^2$, the sign of the $ϙ\tilde A_{\Phi}$ term following the charge-sign convention. The non-relativistic Hamilton–Jacobi equation and its biquaternion-norm interpretation are the subject of the companion article *The Schrödinger Equation in the Non-Quantum Limit*; the four-Hamiltonian is the covariant object beneath that equation, and the corpus records it here.
+**The Hamilton–Jacobi rewriting.** With the four-Hamiltonian in hand the relativistic mass-shell identity converts the action postulate into the **relativistic Hamilton–Jacobi equation** for a charged particle in an electromagnetic field: the source's form sets the quaternion square of $i\tilde\nabla_\Phi S+q\tilde A_{\Phi}$ equal to $m^2$, the sign of the $q\tilde A_{\Phi}$ term following the charge-sign convention. The non-relativistic Hamilton–Jacobi equation and its biquaternion-norm interpretation are the subject of the companion article *The Schrödinger Equation in the Non-Quantum Limit*; the four-Hamiltonian is the covariant object beneath that equation, and the corpus records it here.
 
 ## The Poisson Bracket
 

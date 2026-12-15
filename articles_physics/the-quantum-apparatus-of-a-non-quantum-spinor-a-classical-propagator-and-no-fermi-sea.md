@@ -32,7 +32,7 @@ $$
 and its Green's function is the inverse of the first-order operator,
 
 $$
-S(x-y)=\int\frac{d^{4}k}{(2\pi)^{4}}\,
+S(x-y)=\int d^{4}k\,\,
 \frac{i\left(k_m-i\sum_{\imath}\varepsilon_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}k_{\imath}\right)}{k^{2}-k_m^{2}}\,
 e^{ik(x-y)},
 $$

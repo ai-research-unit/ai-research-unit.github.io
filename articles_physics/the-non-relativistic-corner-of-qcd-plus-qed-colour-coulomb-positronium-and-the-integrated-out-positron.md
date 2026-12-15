@@ -20,7 +20,7 @@ V_{q\bar q}(r)=-\frac{C_F\alpha_s}{r}=-\frac{4}{3}\frac{\alpha_s}{r}
 $$
 In the colour octet channel the sign reverses and the coefficient is different:
 $$
-V_{q\bar q}^{\mathrm{octet}}(r)=+\frac{1}{2N_c}\frac{\alpha_s}{r}=+\frac{1}{6}\frac{\alpha_s}{r},
+V_{q\bar q,\mathrm{octet}}(r)=+\frac{1}{2N_c}\frac{\alpha_s}{r}=+\frac{1}{6}\frac{\alpha_s}{r},
 $$
 so the octet channel is repulsive at short distance. For a quark–quark pair, the antisymmetric $\bar{\mathbf3}$ channel is attractive with coefficient $-\tfrac23\alpha_s/r$, and the symmetric $\mathbf6$ channel is repulsive with $+\tfrac13\alpha_s/r$. These coefficients follow from the colour algebra $T_{a}T_{a}=C_F=\tfrac43$ and the Casimirs of the representations; they are the non-abelian analogue of the electric Coulomb potential.
 
@@ -43,11 +43,11 @@ where $\mu$ is the reduced mass of the quark–antiquark pair. The coupling $\al
 
 **Electric Coulomb potential.** For two charged particles of charges $Q_1e$ and $Q_2e$,
 $$
-V(r)=\frac{Q_1Q_2\,e^2}{4\pi r}=\frac{Q_1Q_2\,\alpha_u}{r}.
+V(r)=\frac{Q_1Q_2\,e^2}{r}=\frac{Q_1Q_2\,\alpha_u}{r}.
 $$
 For electron–positron ($Q_1=Q_2=-1$ in magnitude, opposite signs) the potential is attractive, $V=-\alpha_u/r$.
 
-**Positronium spectrum.** Positronium is the $e^+e^-$ bound state with reduced mass $\mu=m_e/2$. The non-relativistic levels are
+**Positronium spectrum.** Positronium is the $e_{+}e_{-}$ bound state with reduced mass $\mu=m_e/2$. The non-relativistic levels are
 $$
 E_n=-\frac{\mu(2\pi\alpha_u)^{2}}{2n^2}=-\frac{m_e(2\pi\alpha_u)^{2}}{4n^2},
 $$
@@ -55,7 +55,7 @@ so the ground state is $E_1=-\tfrac14m_e(2\pi\alpha_u)^{2}\simeq-2.222\times10^{
 
 **Annihilation.** Positronium annihilates electromagnetically: para-positronium (spin singlet, $^1S_0$) into two photons, ortho-positronium (spin triplet, $^3S_1$) into three photons (the two-photon channel is forbidden by charge conjugation for the triplet). The decay widths scale as $\Gamma_{2\gamma}\simeq\tfrac12m_e(2\pi\alpha_u)^{5}$ and $\Gamma_{3\gamma}\simeq\tfrac{2(\pi^2-9)}{9\pi}m_e(2\pi\alpha_u)^{6}$. There are no weak annihilation channels (no $W/Z$) and no neutrino channels (no neutrinos); only photons (with annihilation into other charged pairs suppressed by thresholds at higher order).
 
-**Hydrogen-like atoms.** A charged lepton bound to a heavy charged particle or to a nucleus is described by the same non-relativistic Coulomb equation with reduced mass $\mu=m_1m_2/(m_1+m_2)$ and the appropriate charges; in the category the only fundamental charged fermions are quarks and charged leptons (no scalar, no W), so the hydrogen-like systems are positronium, muonium ($\mu^+e^-$), tauonium ($\tau^+e^-$) and hypothetical bound states of charged leptons with charged hadrons (if colour is confined, hadrons are composite but electrically charged). The binding energies are $\mu(2\pi\alpha_u)^{2}/2$ at leading order; corrections are the standard relativistic, radiative and recoil terms.
+**Hydrogen-like atoms.** A charged lepton bound to a heavy charged particle or to a nucleus is described by the same non-relativistic Coulomb equation with reduced mass $\mu=m_1m_2/(m_1+m_2)$ and the appropriate charges; in the category the only fundamental charged fermions are quarks and charged leptons (no scalar, no W), so the hydrogen-like systems are positronium, muonium ($\mu_{+}e_{-}$), tauonium ($\tau_{+}e_{-}$) and hypothetical bound states of charged leptons with charged hadrons (if colour is confined, hadrons are composite but electrically charged). The binding energies are $\mu(2\pi\alpha_u)^{2}/2$ at leading order; corrections are the standard relativistic, radiative and recoil terms.
 
 ## The Integrated-Out Positron
 

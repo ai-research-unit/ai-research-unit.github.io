@@ -87,8 +87,8 @@ $$
 
 **Why $Z_1=Z_2$.** Near the pole the renormalised objects are
 $S^{-1}(p)=Z_2^{-1}(i\sum_{\mu}p_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}-m)+\dots$ and $\Gamma_\nu=Z_1^{-1}iL_{e_{\nu}}R_{\vec e_{\mathrm{spt}(\nu)}}+\dots$, with
-$\Gamma_\mu=Z_1\Gamma^{\mathrm{bare}}_\mu$, $S=Z_2S^{\mathrm{bare}}$ and
-$A_\mu=Z_3^{1/2}A^{\mathrm{bare}}_\mu$. The derivative identity at $i\sum_{\mu}p_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}=m$ reads
+$\Gamma_\mu=Z_1\Gamma_{\mathrm{bare},\mu}$, $S=Z_2S_{\mathrm{bare}}$ and
+$A_\mu=Z_3^{1/2}A_{\mathrm{bare},\mu}$. The derivative identity at $i\sum_{\mu}p_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}=m$ reads
 $Z_1^{-1}iL_{e_{\nu}}R_{\vec e_{\mathrm{spt}(\nu)}}=Z_2^{-1}iL_{e_{\nu}}R_{\vec e_{\mathrm{spt}(\nu)}}$, so
 
 $$
@@ -188,10 +188,10 @@ determinant. No renormalisation multiplies it.
 statement that a regulator cannot preserve both, and the dimensional regulator preserves the vector one. The axial
 anomaly is therefore the price of the vector's exactness, and the vector is the one the category needs.
 
-**The physical consequence.** $\pi^{0}\to\gamma\gamma$ proceeds through the anomaly, and its rate
+**The physical consequence.** $\pi_{0}\to\gamma\gamma$ proceeds through the anomaly, and its rate
 
 $$
-\Gamma(\pi^{0}\to\gamma\gamma)=\frac{(2\pi\alpha_u)^{2}m_{\pi}^{3}}{64\pi^{3}f_{\pi}^{2}}
+\Gamma(\pi_{0}\to\gamma\gamma)=\frac{(2\pi\alpha_u)^{2}m_{\pi}^{3}}{64\pi^{3}f_{\pi}^{2}}
 $$
 
 agrees with the measured lifetime once $f_\pi$ is the measured decay constant. The anomaly is the reason the process
@@ -201,7 +201,7 @@ computes the triangle.
 **The bracket is one.** For the pion the rate carries the charge factor of its constituents,
 
 $$
-\Gamma(\pi^{0}\to\gamma\gamma)=\frac{(2\pi\alpha_u)^{2}m_{\pi}^{3}}{64\pi^{3}f_{\pi}^{2}}
+\Gamma(\pi_{0}\to\gamma\gamma)=\frac{(2\pi\alpha_u)^{2}m_{\pi}^{3}}{64\pi^{3}f_{\pi}^{2}}
 \bigl[N_{c}(Q_u^{2}-Q_d^{2})\bigr]^{2},
 \qquad
 N_{c}(Q_u^{2}-Q_d^{2})=3\Bigl(\frac49-\frac19\Bigr)=1 .
@@ -333,7 +333,7 @@ choice of sector, not a theorem.
 | object | what it is | exact? | what it constrains | the article's instance |
 |---|---|---|---|---|
 | identity | an equality of Green's functions that follows from a local symmetry | yes, at every order | the vertex given the propagators; $Z_1=Z_2$ | $k_\mu\Gamma_\mu=S^{-1}(p)-S^{-1}(p-k)$ |
-| cohomology | closed states modulo exact states of a nilpotent operator | yes, algebraically | the physical state space | $H^{0}(s)=\ker s/\operatorname{im}s$ |
+| cohomology | closed states modulo exact states of a nilpotent operator | yes, algebraically | the physical state space | $H_{0}(s)=\ker s/\operatorname{im}s$ |
 | anomaly | a classical symmetry the quantum theory fails to preserve | the coefficient is one-loop exact | the divergence of a current; the pion rate | $\partial_\mu j^{5}_\mu=\frac{\alpha_u}{2}F\tilde F$ |
 | axiom | a condition on the correlation functions | assumed, not derived | which theories exist | Wightman; Osterwalder–Schrader |
 
@@ -365,7 +365,7 @@ anomalies and counted the trace and the conformal as two objects; the table is t
 The Ward identity is exact and makes the charge universal. BRST is nilpotent and its cohomology is the physical
 space; the abelian ghost is free, so the cohomology and the Gupta–Bleuler quotient agree.
 
-The anomalies are two: the axial, $\alpha_u F\tilde F/2$, which makes $\pi^{0}\to\gamma\gamma$ possible; and
+The anomalies are two: the axial, $\alpha_u F\tilde F/2$, which makes $\pi_{0}\to\gamma\gamma$ possible; and
 the trace, $\beta F^{2}/(2e)$, which is the running read as a quantum trace. The conformal anomaly is the trace
 anomaly's other name.
 

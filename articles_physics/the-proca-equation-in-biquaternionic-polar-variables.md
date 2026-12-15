@@ -1,5 +1,7 @@
 # __The Proca Equation in Biquaternionic Polar Variables__
 
+**Charge convention.** Charges are dimensionless Original Planck charges with $\epsilon_0=1$; the elementary charge magnitude is $e^{2}=\alpha_u=1/861.023$, the Coulomb potential is $e/r$, the force is $e_1e_2/r^2$, and the electron carries $-e$. The charge/coupling letter $q$ is signed as stated on the page: $q=Qe$ where the page uses the electric-charge sign, and $q=-Qe$ where it uses the opposite coupling sign.
+
 ----> <a href="../articles_physics_simplified/the-proca-equation-in-biquaternionic-polar-variables_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
@@ -333,7 +335,7 @@ $$
 =\frac{\partial_{\imath}\varrho}{\varrho}
 +i\frac{\partial_{\imath}\theta_{\mathrm{pha}}}{\partial R_{\imath}}
 +\tilde u^{-1}\Gamma_{\imath}\tilde u+\rho_{\imath}
-+2\pi i\,ϙA_{\imath},
++2\pi i\,qA_{\imath},
 \qquad
 \Gamma_{\imath}=\tilde U^{-1}\partial_{\imath}\tilde U,\quad
 \rho_{\imath}=\tilde u^{-1}\partial_{\imath}\tilde u .
@@ -341,14 +343,14 @@ $$
 
 The four terms before the connection have four different algebraic types — a real central scalar, a central imaginary number, a Hermitian vector conjugated by the rotor, a real vector part — and they are the four brackets. The connection's term is separable: it is one central scalar per component, added after the differentiation, with no factor of $\tilde A$ attached to it. That separability is exact and follows from $\tilde A_\Phi$ having central coefficients; it fails as soon as the connection's coefficients are elements.
 
-The type statement then locates the coupling. The temporal slot is $2\pi iϙA_t=-2\piϙa'_t$ for a material connection $A_t=ia'_t$, a *real* central number; the spatial slots are $2\pi iϙA_{\imath}$, central imaginary numbers. So the connection merges with the scale bracket and the phase bracket and with nothing else: it cannot produce a Hermitian vector, so it cannot reach the boost, and it cannot produce a real vector part, so it cannot reach the rotor. **The two brackets the free chart has are exactly the two the connection reaches**, which is the polar form of the statement that the coupling is a shift of the four-momentum and nothing more at this order.
+The type statement then locates the coupling. The temporal slot is $2\pi iqA_t=-2\pi qa'_t$ for a material connection $A_t=ia'_t$, a *real* central number; the spatial slots are $2\pi iqA_{\imath}$, central imaginary numbers. So the connection merges with the scale bracket and the phase bracket and with nothing else: it cannot produce a Hermitian vector, so it cannot reach the boost, and it cannot produce a real vector part, so it cannot reach the rotor. **The two brackets the free chart has are exactly the two the connection reaches**, which is the polar form of the statement that the coupling is a shift of the four-momentum and nothing more at this order.
 
 The reading, slot by slot:
 
 $$
-\frac{1}{2\pi}\kappa_t=E+ϙa'_t,
+\frac{1}{2\pi}\kappa_t=E+qa'_t,
 \qquad
-\frac{1}{2\pi}\vec\kappa=\vec p-ϙ\vec A,
+\frac{1}{2\pi}\vec\kappa=\vec p-q\vec A,
 \qquad
 E=-\frac{1}{2\pi}\frac{\partial\theta_{\mathrm{pha}}}{\partial r'_t},\quad
 \vec p=\frac{1}{2\pi}\nabla\theta_{\mathrm{pha}} .
@@ -362,15 +364,15 @@ $$
 \digamma_{\mathrm{cph}}\tilde A=\varrho\,e^{i(\theta_{\mathrm{pha}}+\theta_{\mathrm{cph}})}\tilde U_{\Psi,\mathrm b}\tilde u_{\mathrm r},
 $$
 
-the phase translated and the other seven parameters fixed, exact to $10^{-16}$. For a pure connection $A_{\imath}=\partial_{\imath}\Lambda$ the added term is a derivative of $2\piϙ\Lambda$, so the whole effect is a reparameterisation of one coordinate. The one caveat is the chart's: for a finite shift the translated angle may leave the normal-form interval, and the excess is absorbed by the other factors, so the field is closed under the symmetry and the chart is not.
+the phase translated and the other seven parameters fixed, exact to $10^{-16}$. For a pure connection $A_{\imath}=\partial_{\imath}\Lambda$ the added term is a derivative of $2\pi q\Lambda$, so the whole effect is a reparameterisation of one coordinate. The one caveat is the chart's: for a finite shift the translated angle may leave the normal-form interval, and the excess is absorbed by the other factors, so the field is closed under the symmetry and the chart is not.
 
 **The equation in the chart, and the constraint.** The second-order operator becomes the first-order brackets contracted with the units as the field's own frame sees them, $\tilde A^{-1}e_{\imath}^{\natural}\tilde A$ — a contraction with a *field-dependent* frame, which is the chart's real content: the equation is the free one written in the field's frame, with the connection shifted. The trace is the constraint, one complex equation among the four — two real ones among the eight:
 
 $$
-\mathrm{Sc}\bigl((\tilde\nabla_{\mathrm{gco},\Phi})^{\natural}\tilde A\bigr)=\frac{2\pi iϙ}{4\pi^{2}\nu_m^{2}}\,\mathrm{Sc}\bigl(\tilde F_\Phi\tilde F\bigr),
+\mathrm{Sc}\bigl((\tilde\nabla_{\mathrm{gco},\Phi})^{\natural}\tilde A\bigr)=\frac{2\pi iq}{4\pi^{2}\nu_m^{2}}\,\mathrm{Sc}\bigl(\tilde F_\Phi\tilde F\bigr),
 $$
 
-the covariant Lorenz condition, built from the scale and phase brackets and the connection's temporal slot, with the frame's brackets absent from it — because the trace of the *operator* is blind to the frame. What the trace is not blind to is the curvature multiplied by the field strength: the constraint is inhomogeneous, with $2\pi iϙ\,\mathrm{Sc}(\tilde F_\Phi\tilde F)/4\pi^{2}\nu_m^{2}$ on the right, and the chart's scale and phase brackets are exactly the slots that carry the connection into it.
+the covariant Lorenz condition, built from the scale and phase brackets and the connection's temporal slot, with the frame's brackets absent from it — because the trace of the *operator* is blind to the frame. What the trace is not blind to is the curvature multiplied by the field strength: the constraint is inhomogeneous, with $2\pi iq\,\mathrm{Sc}(\tilde F_\Phi\tilde F)/4\pi^{2}\nu_m^{2}$ on the right, and the chart's scale and phase brackets are exactly the slots that carry the connection into it.
 
 The mass term's frame factor is where the chart is sharper than anything in the element form: with the rotor trivial the invariant length is $\varrho^{2}$ to $10^{-14}$ for every rapidity, and with the rotor engaged and collinear with the boost the ratio $\mathrm{Sc}(\tilde A^{*}\tilde A^{\natural})/\varrho^{2}$ is independent of the rapidity — $0.7648$ at rapidities $0$, $2$ and $5$ alike for $\theta_{\mathrm{rot}}=0.7$ — while with the two axes perpendicular the same angle gives $0.7648$, $0.7010$ and $0.4401$ at rapidities $0$, $1$ and $2$. **The mass term is the one object in the action that sees the frame's non-Lorentz part, and it sees it only through the angle between the rotor's axis and the boost's.** The coupling does not change that sentence, because the connection cannot reach either angle.
 

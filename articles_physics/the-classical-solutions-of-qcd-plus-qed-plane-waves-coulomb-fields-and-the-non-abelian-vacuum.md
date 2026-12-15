@@ -31,7 +31,7 @@ Each adjoint colour label $a=1,\dots,8$ carries two polarisations, giving sixtee
 
 **Electric Coulomb field.** For a static point charge $Q_{\mathrm{tot}}$ at the origin, solving $\partial_\mu F_{\mu\nu}=eJ_{\mathrm{em},\nu}$ with $J_{0}=Q_{\mathrm{tot}}\delta^3(\mathbf x)$ gives
 $$
-A_0(r)=\frac{eQ_{\mathrm{tot}}}{4\pi r},\qquad A_i=0,\qquad \mathbf E=\frac{eQ_{\mathrm{tot}}}{4\pi r^2}\hat{\mathbf r},\qquad \mathbf B=0.
+A_0(r)=\frac{eQ_{\mathrm{tot}}}{r},\qquad A_i=0,\qquad \mathbf E=\frac{eQ_{\mathrm{tot}}}{r^2}\hat{\mathbf r},\qquad \mathbf B=0.
 $$
 The total charge of a composite state is the sum $Q_{\mathrm{tot}}=\sum_i Q_i$ of its charged constituents, so a proton has charge $+1$, a neutron $0$, a quark $+\tfrac23$ or $-\tfrac13$, and a charged lepton $-1$.
 
@@ -72,7 +72,7 @@ The abelian factor has no analogous winding sectors on $\mathbb R^4$; its vacuum
 | Sector | Configuration | Equation | Notes |
 |---|---|---|---|
 | photon | free plane wave | $\Box A_{\mu}=0$ | two polarisations |
-| photon | Coulomb field | $\partial_\mu F_{\mu\nu}=eJ_{\nu}$ | $A_0=eQ/(4\pi r)$ |
+| photon | Coulomb field | $\partial_\mu F_{\mu\nu}=eJ_{\nu}$ | $A_0=eQ/r$ |
 | photon | pure gauge $A=e^{-1}\partial2\pi\alpha_u$ | $F=0$ | all connected to $A=0$ |
 | colour | linearised plane wave | $D_\mu G_{a,\mu\nu}=0$ | eight colours, sixteen states |
 | colour | perturbative colour Coulomb | linearised YM | $V_{q\bar q}=-C_F\alpha_s/r$ |
@@ -92,7 +92,7 @@ The abelian factor has no analogous winding sectors on $\mathbb R^4$; its vacuum
 
 ## Summary
 
-The classical solutions of QCD+QED are plane waves for the photon and (linearised) for the gluon, Coulomb fields for electric charge with $A_0=eQ/(4\pi r)$, and a perturbative colour-Coulomb exchange in the colour sector. The colour vacuum is not unique: pure-gauge configurations carry an integer winding number, instantons tunnel between them, and the theta vacuum superposes the sectors. The abelian factor has a unique vacuum and no theta angle, no instanton and no monopole; the absence of a scalar removes scalar solitons from both factors.
+The classical solutions of QCD+QED are plane waves for the photon and (linearised) for the gluon, Coulomb fields for electric charge with $A_0=eQ/r$, and a perturbative colour-Coulomb exchange in the colour sector. The colour vacuum is not unique: pure-gauge configurations carry an integer winding number, instantons tunnel between them, and the theta vacuum superposes the sectors. The abelian factor has a unique vacuum and no theta angle, no instanton and no monopole; the absence of a scalar removes scalar solitons from both factors.
 
 ## Extended Review: Derivation, Limits, and Consistency
 
@@ -110,7 +110,7 @@ The classical equations are best read in pairs: the colour equation is nonlinear
 
 A subtlety in the classical analysis is the difference between the colour current and the electric current. The colour current carries an adjoint index and is covariantly conserved; its conservation law contains a term with the gluon potential because the colour group is non-abelian. The electric current is a colour singlet and is ordinarily conserved because the photon has no self-interaction. When quarks are present, the same quark field contributes to both currents, so the two conservation laws are not independent at the level of the fermion equations: they are two faces of the same covariant Dirac equation. This coupling is the classical origin of mixed loop contributions such as quark loops with both gluon and photon external legs.
 
-In the free limit the photon satisfies $\partial^2A_\nu-\partial_\nu\partial_{\mu} A_\mu=0$, which in Lorenz gauge reduces to $\partial^2A_\nu=0$ with two transverse polarisations. The gluon in the free limit satisfies the same wave equation for each colour component, but the non-abelian self-coupling makes the full equation nonlinear: a sum of plane waves is not a solution because the quadratic and cubic terms generate new harmonics. A single plane wave with fixed colour direction can be a solution only when the polarisation and colour vectors commute, which is a special abelian-like configuration; in general the nonlinear terms act. The vacuum solution $G_{a,\mu}=0$ and $A_\mu=0$ is unique up to gauge transformations; in the colour sector there are additionally topological vacua labelled by theta and instanton number, and the true vacuum is a superposition of them. The Coulomb solution of the photon with a static charge is $A_0=Q/(4\pi r)$; the colour analogue around a static source is not simply abelian because of the nonlinear self-interaction, and at long distances confinement replaces it. The plane-wave and Coulomb examples therefore show the difference between a linear abelian theory and a nonlinear non-abelian theory even before quantisation.
+In the free limit the photon satisfies $\partial^2A_\nu-\partial_\nu\partial_{\mu} A_\mu=0$, which in Lorenz gauge reduces to $\partial^2A_\nu=0$ with two transverse polarisations. The gluon in the free limit satisfies the same wave equation for each colour component, but the non-abelian self-coupling makes the full equation nonlinear: a sum of plane waves is not a solution because the quadratic and cubic terms generate new harmonics. A single plane wave with fixed colour direction can be a solution only when the polarisation and colour vectors commute, which is a special abelian-like configuration; in general the nonlinear terms act. The vacuum solution $G_{a,\mu}=0$ and $A_\mu=0$ is unique up to gauge transformations; in the colour sector there are additionally topological vacua labelled by theta and instanton number, and the true vacuum is a superposition of them. The Coulomb solution of the photon with a static charge is $A_0=eQ/r$; the colour analogue around a static source is not simply abelian because of the nonlinear self-interaction, and at long distances confinement replaces it. The plane-wave and Coulomb examples therefore show the difference between a linear abelian theory and a nonlinear non-abelian theory even before quantisation.
 
 ### Consistency Audit
 

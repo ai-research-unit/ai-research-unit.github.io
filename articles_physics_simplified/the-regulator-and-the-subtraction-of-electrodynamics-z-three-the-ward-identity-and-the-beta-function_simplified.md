@@ -1,5 +1,6 @@
 # __The Regulator and the Subtraction of Electrodynamics: $Z_3$, the Ward Identity, and the $\beta$ Function (simplified)__
 
+
 ----> <a href="../articles_physics/the-regulator-and-the-subtraction-of-electrodynamics-z-three-the-ward-identity-and-the-beta-function.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
@@ -19,7 +20,7 @@ per unit-charge Dirac fermion, with $\bar\epsilon$ the dimensional-regularisatio
 
 The photon's self-energy is transverse, $\Pi_{\mu\nu}(k)=\bigl(k^{2}\delta_{\mu\nu}-k_\mu k_\nu\bigr)\Pi(k^{2})$, the transversality being the Ward identity, which forbids the mass term $m_\gamma^{2}\delta_{\mu\nu}$. The one-loop diagram is a fermion loop with two photon legs,
 $$
-i\Pi_{\mu\nu}(k)=+8\pi^{2}e^{2}\int\frac{\mathrm d^{4}q}{(2\pi)^{4}}
+i\Pi_{\mu\nu}(k)=+8\pi^{2}e^{2}\int \mathrm d^{4}q\,
 \operatorname{tr}\left[\mathbf{g}_\mu\frac{i(\mathbf{g}_\mu(q_\mu+k_\mu)+m)}{(q+k)^{2}-m^{2}}
 \mathbf{g}_\nu\frac{i(\mathbf{g}_\mu q_\mu+m)}{q^{2}-m^{2}}\right],
 $$
@@ -35,7 +36,7 @@ The integral of $x(1-x)$ is the whole coefficient: $1/6$ times $4e^{2}$ gives $2
 
 ### 2. The Ward identity and $Z_1=Z_2$
 
-The identity is $k_\mu\Gamma_\mu(p,p-k)=S^{-1}(p)-S^{-1}(p-k)$, with $\Gamma_\mu$ the vertex and $S$ the fermion propagator, and it is exact. The tree check is one line: $k_\mu\mathbf{g}_\mu=\mathbf{g}_\mu k_\mu=(\mathbf{g}_\mu p_\mu-m)-(\mathbf{g}_\mu(p_\mu-k_\mu)-m)=S^{-1}(p)-S^{-1}(p-k)$, which between on-shell spinors vanishes, the statement $k_\mu J_\mu=0$. At all orders the inserted momentum replaces the internal propagator by its inverse at $p$ and $p-k$, so the difference telescopes; the shift is exact for the logarithm, the quadratic piece being absent by transversality. Writing $\Gamma_\mu=Z_1\Gamma^{\mathrm{bare}}_\mu$, $S=Z_2S^{\mathrm{bare}}$ and $A_\mu=Z_3^{1/2}A^{\mathrm{bare}}_\mu$, the identity in renormalised quantities and the bare identity together give $Z_1=Z_2$, and the charge's renormalisation is
+The identity is $k_\mu\Gamma_\mu(p,p-k)=S^{-1}(p)-S^{-1}(p-k)$, with $\Gamma_\mu$ the vertex and $S$ the fermion propagator, and it is exact. The tree check is one line: $k_\mu\mathbf{g}_\mu=\mathbf{g}_\mu k_\mu=(\mathbf{g}_\mu p_\mu-m)-(\mathbf{g}_\mu(p_\mu-k_\mu)-m)=S^{-1}(p)-S^{-1}(p-k)$, which between on-shell spinors vanishes, the statement $k_\mu J_\mu=0$. At all orders the inserted momentum replaces the internal propagator by its inverse at $p$ and $p-k$, so the difference telescopes; the shift is exact for the logarithm, the quadratic piece being absent by transversality. Writing $\Gamma_\mu=Z_1\Gamma_{\mathrm{bare},\mu}$, $S=Z_2S_{\mathrm{bare}}$ and $A_\mu=Z_3^{1/2}A_{\mathrm{bare},\mu}$, the identity in renormalised quantities and the bare identity together give $Z_1=Z_2$, and the charge's renormalisation is
 
 | constant | one-loop value | divergence | gauge dependence |
 |---|---|---|---|

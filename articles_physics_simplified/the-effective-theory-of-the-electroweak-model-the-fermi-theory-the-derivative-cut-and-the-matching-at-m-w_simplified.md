@@ -1,21 +1,24 @@
 # __The Effective Theory of the Electroweak Model: The Fermi Theory, the Derivative Cut and the Matching at $M_W$__ (simplified)
 
+**Coupling convention.** The corpus unrationalized charges satisfy $e^2=\alpha_u$ and $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$; the rationalized amplitude couplings used in the mass, decay, vertex and gauge-self-interaction displays are $\hat e=2\sqrt2\pi e$, $\hat g=2\sqrt2\pi g$, $\hat g_{\mathrm Y}=2\sqrt2\pi g_{\mathrm Y}$, so $\hat e=\hat g\sin\theta_W=\hat g_{\mathrm Y}\cos\theta_W$.
+
+
 ----> <a href="../articles_physics/the-effective-theory-of-the-electroweak-model-the-fermi-theory-the-derivative-cut-and-the-matching-at-m-w.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** Below $M_W$ the Electroweak Model reduces to the Fermi effective theory with four-fermion contact operators, derivative cut $\Lambda=M_W$, matching $G_F/\sqrt2=g^2/(8M_W^2)$, and no QCD running or colour mixing.
+**Claim.** Below $M_W$ the Electroweak Model reduces to the Fermi effective theory with four-fermion contact operators, derivative cut $\Lambda=M_W$, matching $G_F/\sqrt2=\hat g^2/(8M_W^2)$, and no QCD running or colour mixing.
 
 ## The Load-Bearing Ideas
 
 1. **Heavy-field expansion:** expanding the $W,Z$ propagators in $q^2/M_{W,Z}^2$ generates local four-fermion operators, with derivative cut $\Lambda=M_W$.
 2. **Leading operators:** charged-current and neutral-current products of left-handed and $V,A$ currents.
-3. **Matching:** tree-level matching at $M_W$ fixes the coefficients, in particular $G_F/\sqrt2=g^2/(8M_W^2)=1/(2v^2)$ and the neutral-current coefficient by the $W/Z$ mass relation.
+3. **Matching:** tree-level matching at $M_W$ fixes the coefficients, in particular $G_F/\sqrt2=\hat g^2/(8M_W^2)=1/(2v^2)$ and the neutral-current coefficient by the $W/Z$ mass relation.
 4. **Content below the cut:** photon, twelve fermion species with colour multiplicity three on quarks, massless neutrinos, and optionally the light Higgs; no $W,Z$ dynamical fields.
 5. **No colour running:** quark currents are colour-singlet bilinears summed over three copies; there are no QCD operators or gluons, and CP violation enters only through the matched CKM phase.
 
 ## Preserved Numbers and Qualifications
 
-The derivative cut is $M_W$; expansion parameter $q^2/M_W^2$. $G_F/\sqrt2=g^2/(8M_W^2)=1/(2v^2)$. Dimension-six four-fermion operators are leading; dimension-eight terms are two-derivative corrections. Colour factor $3$ appears in quark current sums; no colour exchange.
+The derivative cut is $M_W$; expansion parameter $q^2/M_W^2$. $G_F/\sqrt2=\hat g^2/(8M_W^2)=1/(2v^2)$. Dimension-six four-fermion operators are leading; dimension-eight terms are two-derivative corrections. Colour factor $3$ appears in quark current sums; no colour exchange.
 
 ## Worked Numbers and Relations
 The following relations are the exact ones preserved from the full article; they introduce no new claim and no rounded value.
@@ -25,7 +28,7 @@ The following relations are the exact ones preserved from the full article; they
 | gauge content | four connections $W_{1},W_{2},W_{3},B$; twelve species; one doublet |
 | colour | multiplicity $3$ on quark sums only; no colour connection |
 | parameter count | $17=4+9+4$ in the broken basis |
-| Expanded propagators generate four-fermion operators with coefficient $G_F/\sqrt2=g^2/(8M_W^2)$. | preserved relation |
+| Expanded propagators generate four-fermion operators with coefficient $G_F/\sqrt2=\hat g^2/(8M_W^2)$. | preserved relation |
 | Derivative cut $\Lambda=M_W$; expansion parameter $q^2/M_W^2$. | preserved relation |
 | Quark currents carry colour factor $3$; no colour gauge field, QCD running or colour-mixing. | preserved relation |
 
@@ -42,7 +45,7 @@ Expanding the heavy gauge propagators gives local four-fermion interactions. The
 
 ## One-Sentence Version
 
-Below $M_W$ the model is the Fermi effective theory of four-fermion operators with derivative cut $\Lambda=M_W$, matched by $G_F/\sqrt2=g^2/(8M_W^2)$, with no QCD running or colour operators.
+Below $M_W$ the model is the Fermi effective theory of four-fermion operators with derivative cut $\Lambda=M_W$, matched by $G_F/\sqrt2=\hat g^2/(8M_W^2)$, with no QCD running or colour operators.
 
 ## What This Simplification Omits
 

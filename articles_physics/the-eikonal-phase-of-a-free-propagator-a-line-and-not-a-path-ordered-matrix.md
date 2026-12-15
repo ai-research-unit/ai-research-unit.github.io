@@ -42,7 +42,7 @@ The eikonal phase is the leading term of the propagator at short wavelength, and
 **The propagator.** The free propagator in position space is
 
 $$
-G(x-y)=\int\frac{\mathrm d^{4}p}{(2\pi)^{4}}\frac{e^{-ip\cdot(x-y)}}{p^{2}-m^{2}+i\epsilon}.
+G(x-y)=\int \mathrm d^{4}p\,\frac{e^{-ip\cdot(x-y)}}{p^{2}-m^{2}+i\epsilon}.
 $$
 
 Its phase is $e^{-ip\cdot(x-y)}$, and its modulus is fixed by the pole. There is no matrix structure: the propagator

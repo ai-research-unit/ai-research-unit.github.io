@@ -1,5 +1,8 @@
 # __The Bosonic Electroweak Thermodynamics: The Gauge-Higgs Plasma and the Electroweak Phase Transition__
 
+**Coupling convention.** The corpus unrationalized charges satisfy $e^2=\alpha_u$ and $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$. The rationalized amplitude couplings used in the mass, decay, vertex and gauge-self-interaction displays are $\hat e=2\sqrt2\pi e$, $\hat g=2\sqrt2\pi g$, $\hat g_{\mathrm Y}=2\sqrt2\pi g_{\mathrm Y}$, with $\hat e=\hat g\sin\theta_W=\hat g_{\mathrm Y}\cos\theta_W$. At $M_Z$: $e=0.03527$, $g=0.07335$, $g_{\mathrm Y}=0.04022$ and $\hat e=0.31339$, $\hat g=0.65174$, $\hat g_{\mathrm Y}=0.35742$.
+
+
 ----> <a href="../articles_physics_simplified/the-bosonic-electroweak-thermodynamics-the-gauge-higgs-plasma-and-the-electroweak-phase-transition_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
@@ -16,7 +19,7 @@ $$
 V_T(h;T)
 =\frac12\bigl(-\mu^2+cT^2\bigr)h^2-E\,T\,h^3+\frac{\lambda}{4}h^4+\cdots,
 \qquad
-c=\frac{3g^2+g_{\mathrm Y}^2}{16}+\frac{\lambda}{2},
+c=\frac{3\hat g^2+\hat g_{\mathrm Y}^2}{16}+\frac{\lambda}{2},
 \qquad
 E=\frac{2g^3+\bigl(g^2+g_{\mathrm Y}^2\bigr)^{3/2}}{96\pi} .\;}
 $$
@@ -30,7 +33,7 @@ There is no $y_t^2/4$ in $c$ and no top loop in $E$; the only terms are gauge-bo
 | symmetric, $T\gg v$ | $4\times2=8$ | $0$ | $4$ real | $12$ |
 | broken, $T\ll v$ | $1\times2=2$ | $3\times3=9$ | $1$ (Higgs) | $12$ |
 
-The symmetric phase has four massless gauge connections (two polarisations each) and four real scalar components. In the broken phase the three Goldstones are eaten by $W^\pm$ and $Z$, giving three massive vectors with three polarisations each, while the photon remains with two and the Higgs with one. The total is twelve in both phases. There are no spin-half species and no colour species in the plasma.
+The symmetric phase has four massless gauge connections (two polarisations each) and four real scalar components. In the broken phase the three Goldstones are eaten by $W_{\pm}$ and $Z$, giving three massive vectors with three polarisations each, while the photon remains with two and the Higgs with one. The total is twelve in both phases. There are no spin-half species and no colour species in the plasma.
 
 The pressure and energy density follow from the free energy:
 
@@ -51,7 +54,7 @@ V_T(h;T)=V(h)+\frac{T^2}{24}\sum_i n_i m_i^2(h)
 -\frac{T}{12\pi}\sum_i n_i m_i^3(h)+\cdots,
 $$
 
-where the sum runs over bosonic degrees of freedom: the four gauge fields (with masses $m_W(h)=gh/2$, $m_Z(h)=\sqrt{g^2+g_{\mathrm Y}^2}h/2$, $m_A=0$) and the scalar doublet (with the radial and three Goldstone background masses). The $T^2$ term gives the Debye mass
+where the sum runs over bosonic degrees of freedom: the four gauge fields (with masses $m_W(h)=\hat g\,h/2$, $m_Z(h)=\sqrt{\hat g^2+\hat g_{\mathrm Y}^2}\,h/2$, $m_A=0$) and the scalar doublet (with the radial and three Goldstone background masses). The $T^2$ term gives the Debye mass
 
 $$
 cT^2=\frac{T^2}{24}\left[3\left(2m_W^2(h)+m_Z^2(h)\right)/h^2+\ldots\right]+\frac{\lambda}{4}T^2,
@@ -61,7 +64,7 @@ which evaluates to the $c$ in the boxed answer. The cubic term comes from the no
 
 $$
 E=\frac{2m_W^3+m_Z^3}{12\pi v^3}
-=\frac{2g^3+(g^2+g_{\mathrm Y}^2)^{3/2}}{96\pi}.
+=\frac{2\hat g^3+(\hat g^2+\hat g_{\mathrm Y}^2)^{3/2}}{96\pi}.
 $$
 
 No spin-half loop contributes: in the Standard Model the top quark (with colour multiplicity three) adds $+y_t^2T^2/4$ to $c$ and no cubic term (fermions have no zero Matsubara mode), and it is absent here. There is no colour contribution either.
@@ -87,7 +90,7 @@ The phase transition is a crossover in a more complete treatment because rescatt
 
 ## The Thermodynamics of the Broken Phase
 
-Below $T_c$ the plasma has massive $W^\pm$ and $Z$, massless photons and a Higgs. The pressure is
+Below $T_c$ the plasma has massive $W_{\pm}$ and $Z$, massless photons and a Higgs. The pressure is
 
 $$
 p(T)=\frac{\pi^2}{90}\left(9T^4+\ldots\right)
@@ -152,7 +155,7 @@ $$
 where the sum runs over the bosonic degrees of freedom and $n_i$ counts them. The field-dependent masses in the background $h$ are
 
 $$
-m_W(h)=\frac{gh}{2},\qquad
+m_W(h)=\frac{\hat g\,h}{2},\qquad
 m_Z(h)=\frac{\sqrt{g^2+g_{\mathrm Y}^2}h}{2},\qquad
 m_A(h)=0,
 $$
@@ -160,7 +163,7 @@ $$
 and the scalar masses are the eigenvalues of the Hessian of $V$ at $h$, which at large $h$ are $m_h^2(h)\simeq3\lambda h^2$ and $m_\pi^2(h)\simeq\lambda h^2$ for the three Goldstones. The $T^2$ term produces the Debye mass coefficient
 
 $$
-c=\frac{3g^2+g_{\mathrm Y}^2}{16}+\frac{\lambda}{2},
+c=\frac{3\hat g^2+\hat g_{\mathrm Y}^2}{16}+\frac{\lambda}{2},
 $$
 
 which can be read off by expanding the gauge and scalar contributions to the $T^2$ term. In the parent Standard Model the top quark adds $y_t^2/4$ to $c$; here it is absent because there is no Yukawa coupling and no top quark. The cubic term comes from the zero Matsubara modes of the bosons and is
@@ -193,7 +196,7 @@ The one-loop first-order result is modified by daisy resummation: the Matsubara 
 
 ## The Broken Phase and the Low-Temperature Plasma
 
-Below the transition the plasma consists of massive $W^\pm$ and $Z$, the massless photon and the Higgs. The pressure in the low-temperature expansion is
+Below the transition the plasma consists of massive $W_{\pm}$ and $Z$, the massless photon and the Higgs. The pressure in the low-temperature expansion is
 
 $$
 p(T)=\frac{\pi^2}{90}\,2\,T^4
@@ -206,14 +209,14 @@ The transition scale is set by the vector masses and the Higgs mass; in the boso
 
 ## Checks on the Thermodynamics
 
-First, $g_*=12$ in both phases: the symmetric phase has $4\times2+4=12$ and the broken phase has $3\times3+2+1=12$. Second, there is no spin-half species and no colour species in the plasma or in the free energy. Third, the Debye coefficient is $c=(3g^2+g_{\mathrm Y}^2)/16+\lambda/2$, with no $y_t^2/4$ term. Fourth, the cubic coefficient is $E=[2g^3+(g^2+g_{\mathrm Y}^2)^{3/2}]/(96\pi)$, with no top loop. Fifth, the critical values are $h_c=2ET_c/\lambda$ and $T_c^2=\mu^2/(c-2E^2/\lambda)$. Sixth, the one-loop cubic barrier gives a first-order transition, with daisy resummation required for a complete treatment. Seventh, the photon is massless and the massive vectors and Higgs decouple at low temperature. These checks show that the thermodynamic description is the purely bosonic finite-temperature continuation of the bosonic electroweak model and that it contains no fermion-number or colour thermodynamics.
+First, $g_*=12$ in both phases: the symmetric phase has $4\times2+4=12$ and the broken phase has $3\times3+2+1=12$. Second, there is no spin-half species and no colour species in the plasma or in the free energy. Third, the Debye coefficient is $c=(3\hat g^2+\hat g_{\mathrm Y}^2)/16+\lambda/2$, with no $y_t^2/4$ term. Fourth, the cubic coefficient is $E=[2\hat g^3+(\hat g^2+\hat g_{\mathrm Y}^2)^{3/2}]/(96\pi)$, with no top loop. Fifth, the critical values are $h_c=2ET_c/\lambda$ and $T_c^2=\mu^2/(c-2E^2/\lambda)$. Sixth, the one-loop cubic barrier gives a first-order transition, with daisy resummation required for a complete treatment. Seventh, the photon is massless and the massive vectors and Higgs decouple at low temperature. These checks show that the thermodynamic description is the purely bosonic finite-temperature continuation of the bosonic electroweak model and that it contains no fermion-number or colour thermodynamics.
 
 ## Checks
 
 1. $g_*=12$ in both phases: symmetric $4\times2+4$; broken $3\times3+2+1$.
 2. No spin-half species or colour species in the plasma.
-3. $c=(3g^2+g_{\mathrm Y}^2)/16+\lambda/2$; no $y_t^2/4$.
-4. $E=[2g^3+(g^2+g_{\mathrm Y}^2)^{3/2}]/(96\pi)$; no top loop.
+3. $c=(3\hat g^2+\hat g_{\mathrm Y}^2)/16+\lambda/2$; no $y_t^2/4$.
+4. $E=[2\hat g^3+(\hat g^2+\hat g_{\mathrm Y}^2)^{3/2}]/(96\pi)$; no top loop.
 5. $h_c=2ET_c/\lambda$, $T_c^2=\mu^2/(c-2E^2/\lambda)$.
 6. One-loop cubic barrier gives a first-order transition; a complete treatment includes daisy resummation.
 7. Photon gas massless; massive vectors and Higgs decouple at low $T$.
@@ -222,7 +225,7 @@ First, $g_*=12$ in both phases: the symmetric phase has $4\times2+4=12$ and the 
 
 The bosonic electroweak plasma has twelve degrees of freedom in both phases and no spin-half or colour species. Its high-temperature potential has a Debye mass from gauge and scalar loops and a cubic barrier from gauge-boson zero modes, with no top-Yukawa term.
 
-The one-loop potential gives a first-order critical temperature and Higgs value $h_c=2ET_c/\lambda$; the sphaleron is the saddle between phases. Below the transition the plasma consists of massive $W^\pm,Z$, the photon and the Higgs.
+The one-loop potential gives a first-order critical temperature and Higgs value $h_c=2ET_c/\lambda$; the sphaleron is the saddle between phases. Below the transition the plasma consists of massive $W_{\pm},Z$, the photon and the Higgs.
 
 ## Summary of Notation
 

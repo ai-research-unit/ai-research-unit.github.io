@@ -187,7 +187,7 @@ the corrections.
 **What remains.** One density, one velocity, one energy density, and a colour index that was summed before the limit
 was taken. That is the fluid's content.
 
-**A check the count passes.** Three independent numbers see the same index: the ratio $R=3.67$, the $\pi^0\to\gamma\gamma$
+**A check the count passes.** Three independent numbers see the same index: the ratio $R=3.67$, the $\pi_{0}\to\gamma\gamma$
 rate, which goes as $N_c^{2}$ through the anomaly, and the $Z$ width's hadronic branching, which counts three
 neutrino species and three colours. All three are singlet observables, all three give $N_c=3$, and all three are
 computed by summing the index before comparing. That is what the article means by the order of operations being

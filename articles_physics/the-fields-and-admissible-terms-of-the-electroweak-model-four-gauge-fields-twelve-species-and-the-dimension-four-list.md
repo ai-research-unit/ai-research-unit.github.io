@@ -1,5 +1,8 @@
 # __The Fields and Admissible Terms of the Electroweak Model: Four Gauge Fields, Twelve Species and the Dimension-Four List__
 
+**Coupling convention.** The corpus unrationalized charges satisfy $e^2=\alpha_u$ and $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$. The rationalized amplitude couplings used in the mass, decay, vertex and gauge-self-interaction displays are $\hat e=2\sqrt2\pi e$, $\hat g=2\sqrt2\pi g$, $\hat g_{\mathrm Y}=2\sqrt2\pi g_{\mathrm Y}$, with $\hat e=\hat g\sin\theta_W=\hat g_{\mathrm Y}\cos\theta_W$. At $M_Z$: $e=0.03527$, $g=0.07335$, $g_{\mathrm Y}=0.04022$ and $\hat e=0.31339$, $\hat g=0.65174$, $\hat g_{\mathrm Y}=0.35742$.
+
+
 ----> <a href="../articles_physics_simplified/the-fields-and-admissible-terms-of-the-electroweak-model-four-gauge-fields-twelve-species-and-the-dimension-four-list_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
@@ -15,7 +18,7 @@ $$
 \boxed{\;
 \mathcal L^{(4)}_{\mathrm{EW}}
 =-\tfrac14 W_{a,\mu\nu}W_{a,\mu\nu}-\tfrac14 B_{\mu\nu}B_{\mu\nu}
-+\mathcal L_{\mathrm{kin}}^{\mathrm{ferm}}
++\mathcal L_{\mathrm{kin},\mathrm{ferm}}
 +(D_\mu H)^\dagger(D_{\mu} H)-V(H)
 +\mathcal L_{\mathrm{Yuk}},
 \qquad
@@ -25,7 +28,7 @@ $$
 
 ## The Field Content
 
-The gauge connections are $W_{a,\mu}$ ($a=1,2,3$) and $B_\mu$, four real vector fields before breaking. There is no colour connection. The scalar is $H=(H^+,H^0)^T$ with hypercharge $Y=1/2$, four real components. The fermions are chiral:
+The gauge connections are $W_{a,\mu}$ ($a=1,2,3$) and $B_\mu$, four real vector fields before breaking. There is no colour connection. The scalar is $H=(H_{+},H_{0})^T$ with hypercharge $Y=1/2$, four real components. The fermions are chiral:
 
 | field | $\mathrm{SU}(2)_L$ | $Y$ | colour mult. | Weyl fields per generation |
 |---|---|---|---|---|
@@ -57,7 +60,7 @@ Local terms of dimension at most four, invariant under $\mathrm{SU}(2)_L\times\m
 | scalar kinetic | $(D_\mu H)^\dagger(D_{\mu} H)$ | $4$ | shared $g,g_{\mathrm Y}$ |
 | scalar mass | $-\mu^2H^\dagger H$ | $2$ | $\mu^2$ or $v$ |
 | scalar quartic | $+\lambda(H^\dagger H)^2$ | $4$ | $\lambda$ or $m_h$ |
-| Yukawa | $-\sum_{u,d,e}Y^{u,d,e}_{ij}\bar Q_L\tilde H u_R+\dots$, factor $3$ on quarks | $4$ | $3$ Yukawa matrices |
+| Yukawa | $-\sum_{u,d,e}Y_{u,d,e,ij}\bar Q_L\tilde H u_R+\dots$, factor $3$ on quarks | $4$ | $3$ Yukawa matrices |
 
 A bare fermion mass is not gauge invariant, because left and right fields sit in different representations. Dimension-five operators such as $hF\tilde F$ and dimension-six four-fermion operators are outside the cut. The only terms involving the strong sector are absences: no colour field strength, no colour vertex and no strong topological term. The complete term-by-term census is in [the census rule article](the-census-rule-of-the-electroweak-model-four-gauge-fields-one-doublet-and-the-dimension-four-list.html).
 
@@ -72,7 +75,7 @@ $$
 \boxed{\;
 \mathcal L^{(4)}_{\mathrm{EW}}
 =-\tfrac14 W_{a,\mu\nu}W_{a,\mu\nu}-\tfrac14 B_{\mu\nu}B_{\mu\nu}
-+\mathcal L_{\mathrm{kin}}^{\mathrm{ferm}}
++\mathcal L_{\mathrm{kin},\mathrm{ferm}}
 +(D_\mu H)^\dagger(D_{\mu} H)-V(H)
 +\mathcal L_{\mathrm{Yuk}},
 \qquad
@@ -82,7 +85,7 @@ $$
 
 The conventions are those fixed at the head of the category: the gauge group is $\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$ with four connections $W_{1},W_{2},W_{3},B$; the fermion list is twelve species with colour entering only as multiplicity three on every quark line; the scalar is one complex doublet $H$ with $Y_H=1/2$; and the truncation is dimension four. No colour connection is present, so no colour generator can be contracted and no colour vertex exists. Every equation below is dimensionless in the Original Planck Units, and every quark sum carries the explicit factor three.
 
-**Step 1.** The gauge connections are $W_{a,\mu}$ ($a=1,2,3$) and $B_\mu$, four real vector fields before breaking. There is no colour connection. The scalar is $H=(H^+,H^0)^T$ with hypercharge $Y=1/2$, four real components. The fermions are chiral:
+**Step 1.** The gauge connections are $W_{a,\mu}$ ($a=1,2,3$) and $B_\mu$, four real vector fields before breaking. There is no colour connection. The scalar is $H=(H_{+},H_{0})^T$ with hypercharge $Y=1/2$, four real components. The fermions are chiral:
 
 **Step 2.** Each row repeats for three generations, so there are $15$ Weyl fields per generation with colour counted and $45$ across three generations. The twelve species are six quark flavours and six lepton flavours; the colour column is a multiplicity, not a gauge index. The gauge kinetic terms use
 
@@ -99,15 +102,15 @@ The ledger records what the article counts and how each item enters the action.
 |---|---|---|---|
 | gauge connections | $W_{1},W_{2},W_{3},B$ (four real vectors) | none | kept |
 | fermion species | six quark flavours and six lepton flavours | multiplicity $3$ on quarks only | kept |
-| scalar doublet | $H=(H^+,H^0)^T$, $Y=1/2$ | none | kept |
+| scalar doublet | $H=(H_{+},H_{0})^T$, $Y=1/2$ | none | kept |
 | parameters | $g,g_{\mathrm Y},v,m_h$, nine fermion masses, four CKM parameters | none | $17$ total |
 | colour connection, colour vertex, $\theta_{\mathrm{QCD}}$ | absent | colour not gauged | deleted from the parent |
 
 Applied to this article, the ledger gives: Four Gauge Fields, Twelve Species and the Dimension-Four List is counted with the same four gauge connections, twelve fermion species, one doublet and colour multiplicity three on quarks; no colour connection is present.
 
-The count of parameters is stable under the choice of basis. One may use $(g,g_{\mathrm Y},v,m_h)$ or the equivalent broken-phase set $(e,M_W,M_Z,m_h)$ together with the tree-level relations $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$, $M_W=gv/2$ and $M_Z=M_W/\cos\theta_W$. The nine fermion masses and the four CKM parameters are common to both bases. A reader who changes basis must not add a parameter: the bases are invertible at tree level.
+The count of parameters is stable under the choice of basis. One may use $(g,g_{\mathrm Y},v,m_h)$ or the equivalent broken-phase set $(e,M_W,M_Z,m_h)$ together with the tree-level relations $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$, $M_W=\hat g\,v/2$ and $M_Z=M_W/\cos\theta_W$. The nine fermion masses and the four CKM parameters are common to both bases. A reader who changes basis must not add a parameter: the bases are invertible at tree level.
 
-The signs in the ledger follow from the covariant derivative $D_\mu=\partial_\mu-ig\tau_{a}W_{a,\mu}/2-ig_{\mathrm Y}YB_\mu$. The $\mathrm{SU}(2)_L$ generator is $T_{a}=\tau_{a}/2$ and the charge is $Q=T_3+Y$. In the broken basis the photon couples to $eQ$, the $Z$ to $g(T_3-\sin^2\theta_WQ)/\cos\theta_W$, and the $W^\pm$ to $g/\sqrt2$ acting on left-handed doublets. The quark current carries the extra factor three in the sum over degenerate colour copies; it carries no colour matrix.
+The signs in the ledger follow from the covariant derivative $D_\mu=\partial_\mu-ig\tau_{a}W_{a,\mu}/2-ig_{\mathrm Y}YB_\mu$. The $\mathrm{SU}(2)_L$ generator is $T_{a}=\tau_{a}/2$ and the charge is $Q=T_3+Y$. In the broken basis the photon couples to $eQ$, the $Z$ to $g(T_3-\sin^2\theta_WQ)/\cos\theta_W$, and the $W_{\pm}$ to $g/\sqrt2$ acting on left-handed doublets. The quark current carries the extra factor three in the sum over degenerate colour copies; it carries no colour matrix.
 
 ## Limits and Special Cases
 The article's statement is stable under the standard limiting operations of the category, and each limit removes a definite piece.
@@ -147,7 +150,7 @@ The article does not derive the numerical values of the couplings or masses; it 
 | $\theta_W$ | weak mixing angle, $\tan\theta_W=g_{\mathrm Y}/g$ |
 | $H$, $v$ | scalar doublet and vacuum value, $v^2=\mu^2/\lambda$ |
 | $Q_L,u_R,d_R,L_L,e_R$ | chiral fermion fields; quark rows carry colour multiplicity $3$ |
-| $Y^u,Y^d,Y^e$ | three $3\times3$ Yukawa matrices |
+| $Y_{u},Y_{d},Y_{e}$ | three $3\times3$ Yukawa matrices |
 | $n_f$ | colour multiplicity, $3$ for quarks and $1$ for leptons |
 
 ## Summary

@@ -58,7 +58,7 @@ which gives the $1+\cos^2\theta$ angular dependence of the massless cross-sectio
 
 ## Quark–Antiquark Pair Annihilation
 
-**To two photons.** $q_f(p_1)+\bar q_f(p_2)\to\gamma(k_1)+\gamma(k_2)$ has a $t$-channel quark exchange and a $u$-channel quark exchange (crossed Compton diagrams). The amplitude is proportional to $e^2Q_f^2$ and carries the colour delta $\delta_{ij}$ on the quark line. There is no $s$-channel photon diagram because the photon has no self-coupling, so the two diagrams are the whole tree amplitude. The cross-section has the same form as $e^+e^-\to\gamma\gamma$ with $e^2Q_f^2$ in place of $e^2$.
+**To two photons.** $q_f(p_1)+\bar q_f(p_2)\to\gamma(k_1)+\gamma(k_2)$ has a $t$-channel quark exchange and a $u$-channel quark exchange (crossed Compton diagrams). The amplitude is proportional to $e^2Q_f^2$ and carries the colour delta $\delta_{ij}$ on the quark line. There is no $s$-channel photon diagram because the photon has no self-coupling, so the two diagrams are the whole tree amplitude. The cross-section has the same form as $e_{+}e_{-}\to\gamma\gamma$ with $e^2Q_f^2$ in place of $e^2$.
 
 **To two gluons.** $q_f\bar q_f\to g(k_1,a)+g(k_2,b)$ has:
 - a $t$-channel quark exchange with colour factor $(T_{a}T_{b})_{ij}$ and $g_s^2$;
@@ -68,7 +68,7 @@ The sum is gauge invariant and gives the QCD $q\bar q\to gg$ amplitude. Colour a
 
 **To a gluon and a photon.** $q_f\bar q_f\to g(k,a)+\gamma(k')$ has only $t$- and $u$-channel quark exchanges (no mixed vertex). Amplitude proportional to $g_s eQ_f T_{a,ij}$; colour-averaged squared coefficient $C_F e^2 g_s^2Q_f^2$. This process separates the two couplings and directly probes the quark's colour and charge.
 
-**Lepton pair annihilation.** $e^+(p_1)+e^-(p_2)\to\mu^+(k_1)+\mu^-(k_2)$ has only the photon $s$-channel, $e^+e^-\to\gamma^*\to\mu^+\mu^-$; the amplitude is proportional to $e^2Q_eQ_\mu$, and its spin-averaged square is $2e^4(t^2+u^2)/s^2$. No gluon channel exists because leptons are colour singlets.
+**Lepton pair annihilation.** $e_{+}(p_1)+e_{-}(p_2)\to\mu_{+}(k_1)+\mu_{-}(k_2)$ has only the photon $s$-channel, $e_{+}e_{-}\to\gamma^*\to\mu_{+}\mu_{-}$; the amplitude is proportional to $e^2Q_eQ_\mu$, and its spin-averaged square is $2e^4(t^2+u^2)/s^2$. No gluon channel exists because leptons are colour singlets.
 
 ## Colour and Charge Factorisation in the Squared Amplitude
 
@@ -83,7 +83,7 @@ The colour average uses $\frac1{N_c^m}\sum_{\text{colour}}\mathrm{Tr}(\cdots)$ w
 
 ## Checks
 
-**Order in couplings.** $q\bar q\to\gamma$: $e$; $q\bar q\to g$: $g_s$; $q\bar q\to g\gamma$: $g_se$; $q\bar q\to\gamma\gamma$: $e^2$; $q\bar q\to gg$: $g_s^2$; $e^+e^-\to\mu^+\mu^-$: $e^2$; Compton: $e^2$; $qg\to qg$: $g_s^2$. All match the number of vertices in each tree diagram.
+**Order in couplings.** $q\bar q\to\gamma$: $e$; $q\bar q\to g$: $g_s$; $q\bar q\to g\gamma$: $g_se$; $q\bar q\to\gamma\gamma$: $e^2$; $q\bar q\to gg$: $g_s^2$; $e_{+}e_{-}\to\mu_{+}\mu_{-}$: $e^2$; Compton: $e^2$; $qg\to qg$: $g_s^2$. All match the number of vertices in each tree diagram.
 
 **Colour trace checks.** A single external colour index gives a matrix element $(T_{a})_{ij}$; no trace. A closed quark loop with two gluons gives $\tfrac12\delta_{ab}$; with one gluon gives $\mathrm{Tr}(T_{a})=0$; with one gluon and one photon gives zero.
 

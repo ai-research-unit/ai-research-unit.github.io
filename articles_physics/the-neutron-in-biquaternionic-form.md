@@ -1,4 +1,6 @@
 # __The Neutron in Biquaternionic Form__
+**Charge convention.** Charges are dimensionless Original Planck charges with $\epsilon_0=1$; the elementary charge magnitude is $e^{2}=\alpha_u=1/861.023$, the Coulomb potential is $e/r$, the force is $e_1e_2/r^2$, and the electron carries $-e$. The charge/coupling letter $q$ is signed as stated on the page: $q=Qe$ where the page uses the electric-charge sign, and $q=-Qe$ where it uses the opposite coupling sign.
+
 
 ----> <a href="../articles_physics_simplified/the-neutron-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
@@ -62,21 +64,21 @@ Two qualifications keep this from overturning the paragraph above. First, the is
 
 ## Neutrality and the Charge Operator
 
-The neutron's charge is zero. Of the neutron's properties, neutrality looks like the one the framework might own, because the framework does have a charge. The chiral-fermion article gives each value its own charge: the L part is multiplied by $ϙ_L$ and the R part by $ϙ_R$,
+The neutron's charge is zero. Of the neutron's properties, neutrality looks like the one the framework might own, because the framework does have a charge. The chiral-fermion article gives each value its own charge: the L part is multiplied by $q_L$ and the R part by $q_R$,
 
 $$
-\tilde{Ξ}_{L}\mapsto ϙ_L\tilde{Ξ}_{L},\qquad \tilde{Ξ}_{R}\mapsto ϙ_R\tilde{Ξ}_{R},
+\tilde{Ξ}_{L}\mapsto q_L\tilde{Ξ}_{L},\qquad \tilde{Ξ}_{R}\mapsto q_R\tilde{Ξ}_{R},
 $$
 
-with independent value charges $ϙ_L,ϙ_R$ that the algebra does not fix: they are parameters, and the bare Dirac mass is invariant if and only if $ϙ_L=ϙ_R$.
+with independent value charges $q_L,q_R$ that the algebra does not fix: they are parameters, and the bare Dirac mass is invariant if and only if $q_L=q_R$.
 
 **The two rules are one right multiplication.** The action is $\tilde{Ξ}\mapsto\tilde{Ξ} b$, by the element
 
 $$
-b \;=\; \tfrac{ϙ_L+ϙ_R}{2}\,e_t+\tfrac{i}{2}\left(ϙ_L-ϙ_R\right)\vec e_z \;\in\; \mathbb{B}_{\Psi} ,
+b \;=\; \tfrac{q_L+q_R}{2}\,e_t+\tfrac{i}{2}\left(q_L-q_R\right)\vec e_z \;\in\; \mathbb{B}_{\Psi} ,
 $$
 
-a derived form: $b=ϙ_L\tilde\Pi_{\mathrm{id},+}(\vec e_z)+ϙ_R\tilde\Pi_{\mathrm{id},-}(\vec e_z)$, the two value states at the axis of the previous section. The element $b$ is Hermitian; it is central only in the vector-like case $ϙ_L=ϙ_R$, where the action is also a left multiplication. That is why the parent's left-multiplied connection arises exactly for a vector-like fermion. The covariant derivative and its curvature carry the same element,
+a derived form: $b=q_L\tilde\Pi_{\mathrm{id},+}(\vec e_z)+q_R\tilde\Pi_{\mathrm{id},-}(\vec e_z)$, the two value states at the axis of the previous section. The element $b$ is Hermitian; it is central only in the vector-like case $q_L=q_R$, where the action is also a left multiplication. That is why the parent's left-multiplied connection arises exactly for a vector-like fermion. The covariant derivative and its curvature carry the same element,
 
 $$
 D_{\imath}\tilde{Ξ}=\frac{\partial\tilde{Ξ}}{\partial R_{\imath}}+2\pi iA_{\imath}\,\tilde{Ξ} b,
@@ -88,22 +90,22 @@ for commuting potentials.
 
 A single-particle state is an element of $\mathbb{B}$, and it is **neutral** when the charge gives it zero, $\tilde{Ξ} b=0$. The kernel is elementary and was recomputed exactly:
 
-- If **both** $ϙ_L$ and $ϙ_R$ are nonzero, then $\tilde{Ξ} b=0$ only for $\tilde{Ξ}=0$: there is no nonzero neutral element.
-- If $ϙ_L=0$ and $ϙ_R\neq0$, the neutral elements are those whose R part vanishes, $\tilde{Ξ}=\tilde{Ξ}_{L}$.
-- If $ϙ_R=0$ and $ϙ_L\neq0$, the neutral elements are those whose L part vanishes, $\tilde{Ξ}=\tilde{Ξ}_{R}$.
-- If $ϙ_L=ϙ_R=0$ every element is neutral (the trivially uncoupled case).
+- If **both** $q_L$ and $q_R$ are nonzero, then $\tilde{Ξ} b=0$ only for $\tilde{Ξ}=0$: there is no nonzero neutral element.
+- If $q_L=0$ and $q_R\neq0$, the neutral elements are those whose R part vanishes, $\tilde{Ξ}=\tilde{Ξ}_{L}$.
+- If $q_R=0$ and $q_L\neq0$, the neutral elements are those whose L part vanishes, $\tilde{Ξ}=\tilde{Ξ}_{R}$.
+- If $q_L=q_R=0$ every element is neutral (the trivially uncoupled case).
 
-Neutrality is therefore not a generic property: it requires one of the two values to be uncoupled from the abelian charge. And, apart from the trivially uncoupled case $ϙ_L=ϙ_R=0$, the neutral element carries one value alone. On such an element the massive pair collapses: for $\tilde{Ξ}=\tilde{Ξ}_{L}$ the first equation reads $0=\nu_{m_n}\tilde{Ξ}_{L}$, so no nonzero neutral element solves it. The neutral single-particle state of the algebra therefore carries no Dirac mass in the pair. Whether it can carry a mass at all then rests on a Majorana-type coupling built on the algebra's real structure $\flat$, which pairs the field with its conjugate rather than with an opposite value, and whether the framework's real structure carries such a physical coupling is the open question inherited from the chiral-fermion article.
+Neutrality is therefore not a generic property: it requires one of the two values to be uncoupled from the abelian charge. And, apart from the trivially uncoupled case $q_L=q_R=0$, the neutral element carries one value alone. On such an element the massive pair collapses: for $\tilde{Ξ}=\tilde{Ξ}_{L}$ the first equation reads $0=\nu_{m_n}\tilde{Ξ}_{L}$, so no nonzero neutral element solves it. The neutral single-particle state of the algebra therefore carries no Dirac mass in the pair. Whether it can carry a mass at all then rests on a Majorana-type coupling built on the algebra's real structure $\flat$, which pairs the field with its conjugate rather than with an opposite value, and whether the framework's real structure carries such a physical coupling is the open question inherited from the chiral-fermion article.
 
 The framework therefore does not cleanly supply a **massive neutral spin-$\tfrac12$ single particle**: in the algebra, neutrality and the massive Dirac interpretation pull in opposite directions.
 
 **Can a neutral composite be expressed?** The neutron is not a single element; it is a bound state of three fermions. The framework does have a many-particle construction: the Fock-space article builds the antisymmetric tensor algebra of the one-particle space, with creation and annihilation operators, so a three-fermion **state** is expressible in principle. But the three things the neutron needs are absent. First, **the strong group**: there is no three-dimensional internal space, and the carrier ceiling forbids a triplet, so any three constituents would be three excitations of one singlet species rather than three non-singlet quarks. Second, **binding**: the framework has no confinement mechanism and no bound-state construction, so nothing makes a three-particle state a neutron rather than a free scattering state, and there is no mass gap to hold it below threshold. Third, a **selection rule** fixing the constituent number three, the baryon number, and the spin-$\tfrac12$ of the bound state: none is supplied. The charge is defined on one element; a total charge on the Fock space would be its additive second-quantized sum, but the corpus does not construct it, and even granting it, the resulting neutrality condition would fix a relation among unfixed charges rather than a value. If one imposes the additive condition on three constituents, neutrality reads
 
 $$
-\boxed{\;n_L\,ϙ_L + n_R\,ϙ_R = 0, \qquad n_L+n_R = 3\;},
+\boxed{\;n_L\,q_L + n_R\,q_R = 0, \qquad n_L+n_R = 3\;},
 $$
 
-which has solutions for special charge ratios (for instance $(n_L,n_R)=(1,2)$ requires $ϙ_R=-\tfrac12 ϙ_L$), but nothing in the framework fixes $ϙ_L$ or $ϙ_R$, and the standard quark charges are not framework objects. Reading the quark charges $\tfrac23,-\tfrac13,-\tfrac13$ into the three constituents would be exactly the manufacture of the neutrality from an imported quark model, and this article does not do it.
+which has solutions for special charge ratios (for instance $(n_L,n_R)=(1,2)$ requires $q_R=-\tfrac12 q_L$), but nothing in the framework fixes $q_L$ or $q_R$, and the standard quark charges are not framework objects. Reading the quark charges $\tfrac23,-\tfrac13,-\tfrac13$ into the three constituents would be exactly the manufacture of the neutrality from an imported quark model, and this article does not do it.
 
 **Verdict.** The framework's charge operator can *state* the neutron's neutrality as the constraint $\tilde{Ξ} b=0$, and it classifies the single-particle solutions of that constraint; a neutral many-particle **state** is not ruled out in principle once a Fock space and an additive total charge are granted. But the neutron as a **bound singlet composite** is not expressible: the strong group, confinement, and the selection rule that fixes three constituents are all absent. And the neutrality is not *derived*, because the framework contains no constituents whose charges could sum to zero. The honest sentence is: **neutrality is expressible as a constraint on unfixed charges, a neutral bound composite is not expressible, and the neutrality itself is imported from standard physics.** That is a negative result, and it is reported as one.
 
@@ -123,10 +125,10 @@ The composite character is thus not a gap of the article; it is the framework's 
 
 ## The Magnetic Moment: A Neutral Field with a Nonzero Moment
 
-The electron article derives, from the $1/2m$ coefficient produced by the Dirac equation under minimal coupling, the tree-level gyromagnetic relation $\vec\mu = (g ϙ/2m)\vec S$ with $g=2$. Applied to a **neutral** structureless Dirac fermion the same treatment gives
+The electron article derives, from the $1/2m$ coefficient produced by the Dirac equation under minimal coupling, the tree-level gyromagnetic relation $\vec\mu = (g q/2m)\vec S$ with $g=2$. Applied to a **neutral** structureless Dirac fermion the same treatment gives
 
 $$
-\boxed{\;\vec\mu \;=\; \frac{g\,ϙ}{2m}\,\vec S \;=\; 0 \qquad (ϙ=0)\;},
+\boxed{\;\vec\mu \;=\; \frac{g\,q}{2m}\,\vec S \;=\; 0 \qquad (q=0)\;},
 $$
 
 for any $g$: a neutral point Dirac fermion has no magnetic moment. The measured neutron moment is
@@ -147,7 +149,7 @@ The article's finding is best stated as a ledger, in the manner of the electron 
 |---|---|---|
 | Spin-$\tfrac12$ representation content (generic) | Derived (framework), not neutron-specific | the element $\tilde{Ξ}=\tilde{Ξ}_{L}+\tilde{Ξ}_{R}$ of $\mathbb{B}$; the left multiplications act on each part with weights $\pm\tfrac12$ |
 | Free Dirac kinematics, mass-shell relation | Derived (framework) | biquaternion Dirac equation, one-sided chiral pair $\tilde\nabla_\Phi\tilde{Ξ}_{R}=2\pi\nu_{m_n}\tilde{Ξ}_{L}$, $(\tilde\nabla_\Phi)^{\natural}\tilde{Ξ}_{L}=2\pi\nu_{m_n}\tilde{Ξ}_{R}$ |
-| Neutrality constraint $\tilde{Ξ} b=0$ and its kernel | Derived (framework) | the charge $b=ϙ_L\tilde\Pi_{\mathrm{id},+}(\vec e_z)+ϙ_R\tilde\Pi_{\mathrm{id},-}(\vec e_z)$; no nonzero neutral element unless one charge vanishes |
+| Neutrality constraint $\tilde{Ξ} b=0$ and its kernel | Derived (framework) | the charge $b=q_L\tilde\Pi_{\mathrm{id},+}(\vec e_z)+q_R\tilde\Pi_{\mathrm{id},-}(\vec e_z)$; no nonzero neutral element unless one charge vanishes |
 | Mass value $m_n$ | Represented | parameter of the equation; not derived |
 | Charge value $0$ | Represented | a constraint/parameter; not derived from quark charges |
 | The identification "*this* field is the neutron" | Represented | the inserted mass and charge |
@@ -175,7 +177,7 @@ The neutron is an electrically neutral spin-$\tfrac12$ baryon, and in the biquat
 
 That representation is generic: the algebra carries any structureless spin-$\tfrac12$ field by the same two values, and the spin-$\tfrac12$ it supplies is a representation, not a construction from constituents.
 
-The charge multiplies the two values by $ϙ_L$ and $ϙ_R$; the two rules are one right multiplication by the element $b=ϙ_L\tilde\Pi_{\mathrm{id},+}(\vec e_z)+ϙ_R\tilde\Pi_{\mathrm{id},-}(\vec e_z)\in\mathbb{B}_{\Psi}$. The neutrality constraint $\tilde{Ξ} b=0$ has a nonzero solution only if one value is uncoupled ($ϙ_L=0$ or $ϙ_R=0$), and, apart from the trivially uncoupled case $ϙ_L=ϙ_R=0$, the neutral element carries one value alone; the massive pair then forces it to vanish, so it is massless in the Dirac pair, and whether it can carry a mass depends on a Majorana-type coupling on the algebra's real structure $\flat$, whose interpretation is open.
+The charge multiplies the two values by $q_L$ and $q_R$; the two rules are one right multiplication by the element $b=q_L\tilde\Pi_{\mathrm{id},+}(\vec e_z)+q_R\tilde\Pi_{\mathrm{id},-}(\vec e_z)\in\mathbb{B}_{\Psi}$. The neutrality constraint $\tilde{Ξ} b=0$ has a nonzero solution only if one value is uncoupled ($q_L=0$ or $q_R=0$), and, apart from the trivially uncoupled case $q_L=q_R=0$, the neutral element carries one value alone; the massive pair then forces it to vanish, so it is massless in the Dirac pair, and whether it can carry a mass depends on a Majorana-type coupling on the algebra's real structure $\flat$, whose interpretation is open.
 
 The framework does have a Fock space, so a neutral many-particle **state** is not ruled out in principle. But no neutral **bound composite** is expressible: there is no strong group, no confinement, no binding, and no selection rule fixing three constituents. The neutrality is therefore stateable as a constraint on unfixed charges but not derived, and manufacturing it from the standard quark charges would be an import.
 
@@ -195,9 +197,9 @@ The neutron's composite character is not reached. The framework has no strong gr
 | $\tilde{Ξ}=\tilde{Ξ}_{L}+\tilde{Ξ}_{R}$ | The field, an element of $\mathbb{B}$; $\tilde{Ξ}_{L}$ the value L, $\tilde{Ξ}_{R}$ the value R, at the axis $\vec e_z$ |
 | $\tilde{Ξ}^{\flat} = -\tilde{Ξ}^*$ | The algebra's real structure |
 | $\tilde\Pi_{\mathrm{id},\pm}(\vec e_z)$ | The two states at the axis; $\tilde\Pi_{\mathrm{id},+}$ the L state, $\tilde\Pi_{\mathrm{id},-}$ the R state |
-| $b=ϙ_L\tilde\Pi_{\mathrm{id},+}+ϙ_R\tilde\Pi_{\mathrm{id},-}=\tfrac{ϙ_L+ϙ_R}{2}e_t+\tfrac{i}{2}(ϙ_L-ϙ_R)\vec e_z$ | The charge element, in $\mathbb{B}_{\Psi}$; the charge is the right multiplication by $b$ |
+| $b=q_L\tilde\Pi_{\mathrm{id},+}+q_R\tilde\Pi_{\mathrm{id},-}=\tfrac{q_L+q_R}{2}e_t+\tfrac{i}{2}(q_L-q_R)\vec e_z$ | The charge element, in $\mathbb{B}_{\Psi}$; the charge is the right multiplication by $b$ |
 | $D_{\imath}\tilde{Ξ}=\partial\tilde{Ξ}/\partial R_{\imath}+2\pi iA_{\imath}\tilde{Ξ} b$ | Covariant derivative of the chiral charge; the curvature is $2\pi iF_{\imath\jmath}\tilde{Ξ} b$ |
-| $\tilde{Ξ} b=0$ | Neutrality constraint; no nonzero solution unless $ϙ_L=0$ or $ϙ_R=0$ |
+| $\tilde{Ξ} b=0$ | Neutrality constraint; no nonzero solution unless $q_L=0$ or $q_R=0$ |
 | $G_N = \sigma\exp(i\theta_{\mathrm{cen}})+\bar{\sigma}\exp(i\theta_{\mathrm{axi}})$, $\sigma=\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm{ls}})$ | Nishijima's two-parameter group of the doubled Lanczos system |
 | $\mathrm{U}(2)=\mathrm{U}(1)\oplus\mathrm{SU}(2)$ | Maximal compact algebra in $\mathbb{B}$; dimension $4$ |
 | $m_n$, $\mu_n = -1.9130427\,\mu_N$ | Neutron mass (input) and measured magnetic moment (outside) |

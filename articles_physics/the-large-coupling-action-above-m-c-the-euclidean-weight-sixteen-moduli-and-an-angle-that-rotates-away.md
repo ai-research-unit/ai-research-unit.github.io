@@ -12,10 +12,10 @@
 We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 
 $$
-\boxed{\;S_{E}=\frac{8\pi^{2}}{g_{4}^{2}}|n|=\frac{2\pi}{\alpha_{4}}|n|,\qquad n\in\mathbb{Z},\qquad e^{-2\pi/\alpha_{4}}=\begin{cases}9.0\times10^{-48}, & \alpha_{4}=0.058\\ 3.7\times10^{-203}, & \alpha_{4}=0.0135\end{cases},\qquad \theta_{4}\ \text{rotates away}.\;}
+\boxed{\;S_{E}=\frac{8\pi^{2}}{g_{4}^{2}}|n|=\frac{2\pi}{\alpha_{4}}|n|,\qquad n\in\mathbb{Z},\qquad e^{-2\pi/\alpha_{4}}=\begin{cases}9.0\times10^{-48}, & \alpha_{4}=0.058\\ 1.0\times10^{-207}, & \alpha_{4}=0.0132\end{cases},\qquad \theta_{4}\ \text{rotates away}.\;}
 $$
 
-Three statements, and the third is the corner's subject. The **weight** is fixed arithmetic and it spans a hundred and fifty-five orders of magnitude across the phase's window. The **moduli** number sixteen for $\mathrm{SU}(4)$, and they are what the weight multiplies. **The angle does not survive**, because the eight Weyl fields are massless and a chiral rotation therefore removes it.
+Three statements, and the third is the corner's subject. The **weight** is fixed arithmetic and it spans a hundred and fifty-nine orders of magnitude across the phase's window. The **moduli** number sixteen for $\mathrm{SU}(4)$, and they are what the weight multiplies. **The angle does not survive**, because the eight Weyl fields are massless and a chiral rotation therefore removes it.
 
 **The article's thesis.** The large-coupling corner's action is the phase's action continued to Euclidean signature and restricted to a topological sector, and the sector's contribution is not small because the exponential is small: the one-instanton measure carries $(2\pi/\alpha_{4})^{2N}=(2\pi/\alpha_{4})^{8}$, and that prefactor lifts the weight by about sixteen orders of magnitude. A reader who quotes only the exponential has quoted the wrong power of the number.
 
@@ -47,7 +47,7 @@ $$
 
 The integrality is the topology's: $\pi_{3}(\mathrm{SU}(4))=\mathbb{Z}$, so the winding number is an integer and the bound is attained exactly on the (anti-)self-dual configurations. The $8\pi^{2}$ and not $16\pi^{2}$ is the trace's: with $\operatorname{tr}(t_{a}t_{b})=\tfrac12\delta_{ab}$ the unit-charge configuration has $\int\operatorname{tr}(F\wedge F)=8\pi^{2}$, which is [the helicity quantum](the-dilute-instanton-gas-above-m-c-no-condensate-a-quantised-helicity-and-a-trace-that-stays-zero.html)'s $8\pi^{2}\mathbb{Z}$. The bound's saturation is what makes the sector tractable, and [the next article](the-self-dual-field-equations-above-m-c-the-bpst-transcription-and-the-sixteen-collective-coordinates.html) writes the saturating configuration.
 
-The equality $8\pi^{2}/g_{4}^{2}=2\pi/\alpha_{4}$ is one line of algebra and it is worth checking. With $\alpha_{4}=g_{4}^{2}/4\pi$, $8\pi^{2}/g_{4}^{2}=8\pi^{2}/(4\pi\alpha_{4})=2\pi/\alpha_{4}$. **So the action's exponential is $e^{-2\pi/\alpha_{4}}$**, and the exponent is $108.3$ at $M_X$ and $466$ at $M_{P}$.
+The equality $8\pi^{2}/g_{4}^{2}=2\pi/\alpha_{4}$ is one line of algebra and it is worth checking. With $\alpha_{4}=g_{4}^{2}/4\pi$, $8\pi^{2}/g_{4}^{2}=8\pi^{2}/(4\pi\alpha_{4})=2\pi/\alpha_{4}$. **So the action's exponential is $e^{-2\pi/\alpha_{4}}$**, and the exponent is $108.3$ at $M_X$ and $477$ at $M_{P}$.
 
 ## The Weight, Its Prefactor, and the Two Ends of a Window
 
@@ -66,15 +66,15 @@ The arithmetic of quoting one without the other.
 | $\alpha_{4}$ | exponent $2\pi/\alpha_{4}$ | $e^{-2\pi/\alpha_{4}}$ | $(2\pi/\alpha_{4})^{8}$ | product |
 |---|---|---|---|---|
 | $0.058$ at $M_X$ | $108.3$ | $9.0\times10^{-48}$ | $\approx1.9\times10^{16}$ | $\approx1.7\times10^{-31}$ |
-| $0.0135$ at $M_{P}$ | $466$ | $3.7\times10^{-203}$ | $\approx2.2\times10^{21}$ | $\approx8.3\times10^{-182}$ |
+| $0.0132$ at $M_{P}$ | $477$ | $1.0\times10^{-207}$ | $\approx2.7\times10^{21}$ | $\approx2.8\times10^{-186}$ |
 
-The prefactor is a fixed power and not a small correction. At $M_X$ it is $1.9\times10^{16}$ and at $M_P$ $2.2\times10^{21}$, so it lifts the exponential by sixteen and twenty-one orders of magnitude — enough to change the leading digits and not enough to change the verdict. So a reader who quotes $10^{-48}$ and $10^{-203}$ has quoted the exponential and not the contribution, which is $1.7\times10^{-31}$ and $8.3\times10^{-182}$; the corner's own range is a range of the exponential.
+The prefactor is a fixed power and not a small correction. At $M_X$ it is $1.9\times10^{16}$ and at $m_P$ $2.7\times10^{21}$, so it lifts the exponential by sixteen and twenty-one orders of magnitude — enough to change the leading digits and not enough to change the verdict. So a reader who quotes $10^{-48}$ and $10^{-207}$ has quoted the exponential and not the contribution, which is $1.7\times10^{-31}$ and $2.8\times10^{-186}$; the corner's own range is a range of the exponential.
 
-Both statements can be true and the distinction is what matters. The corner's range $10^{-47}$ to $10^{-202}$ is the range of the *exponential*, and it is the right range for the question "how small can a topological weight be"; **the contribution additionally carries the prefactor**, which is large. The article's claim is that the corner's number is the exponential and should be labelled as such.
+Both statements can be true and the distinction is what matters. The corner's range $10^{-47}$ to $10^{-207}$ is the range of the *exponential*, and it is the right range for the question "how small can a topological weight be"; **the contribution additionally carries the prefactor**, which is large. The article's claim is that the corner's number is the exponential and should be labelled as such.
 
-The two ends are two evaluations and not a range of ignorance. $\alpha_{4}=0.058$ is matched at $M_X$ and $0.0135$ is computed at $M_{P}$ by [the coupling](the-primordial-coupling.html)'s running; so the weight's span is the phase's own span in energy, and it is a hundred and fifty-five orders of magnitude because the exponent is linear in $1/\alpha$ and the coupling spans a factor of four.
+The two ends are two evaluations and not a range of ignorance. $\alpha_{4}=0.058$ is matched at $M_X$ and $0.0132$ is computed at $M_{P}$ by [the coupling](the-primordial-coupling.html)'s running; so the weight's span is the phase's own span in energy, and it is a hundred and fifty-nine orders of magnitude because the exponent is linear in $1/\alpha$ and the coupling spans a factor of four.
 
-**The objection.** *An instanton weight of $10^{-203}$ is indistinguishable from zero, so the sector is empty.* At $M_{P}$ it is, for any practical purpose, and the article does not claim otherwise. The claim is about what the sector *is*: a topological contribution whose size is a computable function of the coupling, and whose prefactor makes it larger than the exponential by a known power. Whether it matters is a question about the observable.
+**The objection.** *An instanton weight of $10^{-207}$ is indistinguishable from zero, so the sector is empty.* At $M_{P}$ it is, for any practical purpose, and the article does not claim otherwise. The claim is about what the sector *is*: a topological contribution whose size is a computable function of the coupling, and whose prefactor makes it larger than the exponential by a known power. Whether it matters is a question about the observable.
 
 ## Sixteen Moduli, and What They Are
 
@@ -111,8 +111,8 @@ This is the corner's "removable angle" and its content is a scope statement. A r
 ## Checks
 
 1. $8\pi^{2}/g_{4}^{2}=2\pi/\alpha_{4}$ with $\alpha_{4}=g_{4}^{2}/4\pi$, so the exponential is $e^{-2\pi/\alpha_{4}}$.
-2. $2\pi/0.058=108.3$ and $2\pi/0.0135=466$; $e^{-108.3}=9.0\times10^{-48}$ and $e^{-466}=3.7\times10^{-203}$.
-3. $(2\pi/\alpha_{4})^{8}$ is $1.9\times10^{16}$ at $M_X$ and $2.2\times10^{21}$ at $M_{P}$, so the prefactor spans five orders of magnitude.
+2. $2\pi/0.058=108.3$ and $2\pi/0.0132=477$; $e^{-108.3}=9.0\times10^{-48}$ and $e^{-477}=1.0\times10^{-207}$.
+3. $(2\pi/\alpha_{4})^{8}$ is $1.9\times10^{16}$ at $M_X$ and $2.7\times10^{21}$ at $M_{P}$, so the prefactor spans five orders of magnitude.
 4. $\tfrac14(F\mp\tilde F)^{2}\ge0$ gives $S_{E}\ge(8\pi^{2}/g^{2})|n|$, saturated by (anti-)self-dual fields.
 5. $\pi_{3}(\mathrm{SU}(4))=\mathbb{Z}$, so $n\in\mathbb{Z}$ and the bound is a bound in each sector.
 6. $4N=16$ for $N=4$, split $4+1+11$.
@@ -123,7 +123,7 @@ This is the corner's "removable angle" and its content is a scope statement. A r
 
 The large-coupling action is the phase's action in Euclidean signature, restricted to a winding sector, with $S_{E}\ge(2\pi/\alpha_{4})|n|$ and equality on self-dual fields.
 
-The weight is $e^{-2\pi/\alpha_{4}}$ and it is only the exponential: the one-instanton measure carries $(2\pi/\alpha_{4})^{2N}=(2\pi/\alpha_{4})^{8}$, which lifts the exponential by sixteen orders of magnitude at $M_X$ and twenty-one at $M_{P}$: the contributions are $1.7\times10^{-31}$ and $8.3\times10^{-182}$. The corner's range is the exponential's range and should be labelled so.
+The weight is $e^{-2\pi/\alpha_{4}}$ and it is only the exponential: the one-instanton measure carries $(2\pi/\alpha_{4})^{2N}=(2\pi/\alpha_{4})^{8}$, which lifts the exponential by sixteen orders of magnitude at $M_X$ and twenty-one at $M_{P}$: the contributions are $1.7\times10^{-31}$ and $2.8\times10^{-186}$. The corner's range is the exponential's range and should be labelled so.
 
 The moduli number sixteen, four translations, one scale and eleven orientations, and the scale is where the renormalisation group enters. The angle rotates away because the fermions are massless, and that is a statement about the phase and not about the ledger.
 
@@ -133,7 +133,7 @@ The moduli number sixteen, four translations, one scale and eleven orientations,
 |---|---|
 | $S_{E}$ | the Euclidean action; $\ge(8\pi^{2}/g_{4}^{2})\lvert n\rvert$ |
 | $n$ | the winding number, $\int\operatorname{tr}(F\wedge F)/16\pi^{2}\in\mathbb{Z}$ |
-| $e^{-2\pi/\alpha_{4}}$ | the weight; $9.0\times10^{-48}$ and $3.7\times10^{-203}$ |
+| $e^{-2\pi/\alpha_{4}}$ | the weight; $9.0\times10^{-48}$ and $1.0\times10^{-207}$ |
 | $(2\pi/\alpha_{4})^{2N}$ | the one-instanton prefactor; power eight for $\mathrm{SU}(4)$ |
 | $4N=16$ | the moduli: $4+1+11$ |
 | $\theta_{4}$ | the vacuum angle, a coefficient of a total derivative, removable here |

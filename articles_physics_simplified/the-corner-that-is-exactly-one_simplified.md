@@ -7,12 +7,12 @@
 trace's, small when the trace is much heavier and a Born–Oppenheimer separation is available. At $\mu_{s}=0$ the
 ratio is exactly one — the opposite end from the endpoint, and maximal separation failure. There is nothing to
 separate, because both blocks have the same mass. The corner is not "approximately valid"; it is as far from valid
-as the ratio can be. Then the loop moves it: with $\mu_{s}^{\lambda}/\mu_{\Xi}\sim6\times10^{-4}$ the ratio becomes
-$1-4\mu_{s}^{\lambda}/\mu_{\Xi}\approx1-2.4\times10^{-3}$. The distance from validity is computed, and it says the
+as the ratio can be. Then the loop moves it: with $\mu_{s,\lambda}/\mu_{\Xi}\sim6\times10^{-4}$ the ratio becomes
+$1-4\mu_{s,\lambda}/\mu_{\Xi}\approx1-2.4\times10^{-3}$. The distance from validity is computed, and it says the
 corner is never approached.
 
 $$
-\boxed{\;\frac{\mu_{\Xi}}{\mu_{\Xi}+4\mu_{s}}=1\ \text{at }\mu_{s}=0,\ \text{the opposite end from the endpoint; at one loop it moves to }1-\frac{4\mu_{s}^{\lambda}}{\mu_{\Xi}}\approx1-2.4\times10^{-3}.}
+\boxed{\;\frac{\mu_{\Xi}}{\mu_{\Xi}+4\mu_{s}}=1\ \text{at }\mu_{s}=0,\ \text{the opposite end from the endpoint; at one loop it moves to }1-\frac{4\mu_{s,\lambda}}{\mu_{\Xi}}\approx1-2.4\times10^{-3}.}
 $$
 
 | object | definition | at $\mu_{s}=0$ | what it measures |

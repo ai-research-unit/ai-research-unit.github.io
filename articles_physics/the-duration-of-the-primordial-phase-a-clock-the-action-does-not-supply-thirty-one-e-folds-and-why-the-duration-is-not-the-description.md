@@ -1,6 +1,6 @@
 # __The Duration of the Primordial Phase: A Clock the Action Does Not Supply, Thirty-One E-Folds, and Why the Duration Is Not the Description__
 
-----> <a href="../articles_physics_simplified/the-duration-of-the-primordial-phase-a-clock-the-action-does-not-supply-thirty-one-e-folds-and-why-the-duration-is-not-the-description_simplified.html">Simplified version of this article</a>
+----> <a href="../articles_physics_simplified/the-duration-of-the-primordial-phase-a-clock-the-action-does-not-supply-thirty-two-e-folds-and-why-the-duration-is-not-the-description_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
 We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
@@ -13,16 +13,16 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 
 $$
 \boxed{\;
-t=\frac{1}{2H}=\frac{1.791\times10^{43}}{\sqrt{g_{*}}}\left(\frac{T}{3.2676\times10^{-23}}\right)^{-2}
-=4.292\times10^{25}\ \text{at}\ T=M_{\mathrm{VR}},
+t=\frac{1}{2H}=\frac{4.492\times10^{43}}{\sqrt{g_{*}}}\left(\frac{T}{3.2676\times10^{-23}}\right)^{-2}
+=1.08\times10^{26}\ \text{at}\ T=M_{\mathrm{VR}},
 \qquad
-N=\ln\frac{M_{\mathrm{P}}}{M_{\mathrm{VR}}}=31.5 ;
+N=\ln\frac{m_{\mathrm{P}}}{M_{\mathrm{VR}}}=32.4 ;
 \;}
 $$
 
-**The single idea.** The duration is a property of the clock and not of the phase. The phase's action carries no temperature and no cosmic time, so the number is assembled from three imports — a bath, radiation domination, and the content's state count — and it is a conditional statement, true of any phase with those three and not a number the model produces. What the phase does supply is everything on the right of the equality: $M_{\mathrm{VR}}$, $M_{\mathrm{P}}$, and $g_{*}$.
+**The single idea.** The duration is a property of the clock and not of the phase. The phase's action carries no temperature and no cosmic time, so the number is assembled from three imports — a bath, radiation domination, and the content's state count — and it is a conditional statement, true of any phase with those three and not a number the model produces. What the phase does supply is everything on the right of the equality: $M_{\mathrm{VR}}$, $m_{\mathrm{P}}$, and $g_{*}$.
 
-**What the article establishes.** That the corpus has no clock above $M_{\mathrm{VR}}$ and says so; the three imports that supply one; the arithmetic that gives $4.29\times10^{25}$ in the Planck ratios and $31.5$ e-folds; the two clocks that matter more than the Planck ratio — the interaction time at the phase's own energy and the equilibration time — where the phase is long; and the two statements the duration does decide, that the bath is in equilibrium and that nothing tunnels.
+**What the article establishes.** That the corpus has no clock above $M_{\mathrm{VR}}$ and says so; the three imports that supply one; the arithmetic that gives $1.08\times10^{26}$ in the Planck ratios and $32.4$ e-folds; the two clocks that matter more than the Planck ratio — the interaction time at the phase's own energy and the equilibration time — where the phase is long; and the two statements the duration does decide, that the bath is in equilibrium and that nothing tunnels.
 
 **What the article does not establish.** That the phase was ever populated. The corpus states that the phase may never have been a thermal bath and that it does not claim it was; every number here inherits that condition.
 
@@ -47,7 +47,7 @@ $$
 **Import two: radiation domination.** Given a bath, the expansion rate is Friedmann's, $H^{2}=8\pi G\rho/3$, with $\rho=g_{*}\,aT^{4}/2$ for a relativistic bath. Written with the Planck mass,
 
 $$
-H=1.66\,\sqrt{g_{*}}\,\frac{T^{2}}{M_{\mathrm{P}}},
+H=1.66\,\sqrt{g_{*}}\,\frac{T^{2}}{m_{\mathrm{P}}},
 \qquad
 t=\frac{1}{2H}\quad\text{for radiation domination}.
 $$
@@ -61,7 +61,7 @@ The coefficient $\tfrac12$ is the radiation equation of state and not a conventi
 | quantity | value | where it comes from |
 |---|---|---|
 | $T$ at the phase's end | $M_{\mathrm{VR}}=8.169\times10^{-15}$ | the matching, bounded below by $K_{L}\to\mu e$ |
-| $T$ at the phase's start | $M_{\mathrm{P}}=0.3987$ | the corpus's premise, at universe creation |
+| $T$ at the phase's start | $m_{\mathrm{P}}=1$ | the corpus's premise, at universe creation |
 | $g_{*}$ | $44$ | the content, counted |
 | equation of state | $w=\tfrac13$ | a bath equipartitioning the modes |
 
@@ -71,45 +71,45 @@ The coefficient $\tfrac12$ is the radiation equation of state and not a conventi
 
 One table, one formula, five temperatures. The time is measured from the Planck epoch, so the last column is the share of the phase's whole clock already spent above that temperature.
 
-| $T$ | $H^{-1}$ | $t$ | e-folds below $M_{\mathrm{P}}$ | share of the clock |
+| $T$ | $H^{-1}$ | $t$ | e-folds below $m_{\mathrm{P}}$ | share of the clock |
 |---|---|---|---|---|
-| $0.3987$ ($M_{\mathrm{P}}$) | $3.63\times10^{-2}$ | $1.78\times10^{-2}$ | $0$ | $0$ |
-| $3.268\times10^{-8}$ | $5.40\times10^{12}$ | $2.74\times10^{12}$ | $16.3$ | $6\times10^{-14}$ |
-| $3.268\times10^{-11}$ | $5.40\times10^{18}$ | $2.74\times10^{18}$ | $23.2$ | $6\times10^{-8}$ |
-| $3.268\times10^{-13}$ | $5.40\times10^{22}$ | $2.74\times10^{22}$ | $27.8$ | $6\times10^{-4}$ |
-| $8.169\times10^{-15}$ ($M_{\mathrm{VR}}$) | $8.66\times10^{25}$ | $4.29\times10^{25}$ | $31.5$ | $1$ |
+| $1$ ($m_{\mathrm{P}}$) | $1.42\times10^{-2}$ | $7.09\times10^{-3}$ | $0$ | $0$ |
+| $3.268\times10^{-8}$ | $1.35\times10^{13}$ | $6.87\times10^{12}$ | $17.2$ | $6\times10^{-14}$ |
+| $3.268\times10^{-11}$ | $1.35\times10^{19}$ | $6.87\times10^{18}$ | $24.1$ | $6\times10^{-8}$ |
+| $3.268\times10^{-13}$ | $1.35\times10^{23}$ | $6.87\times10^{22}$ | $28.7$ | $6\times10^{-4}$ |
+| $8.169\times10^{-15}$ ($M_{\mathrm{VR}}$) | $2.17\times10^{26}$ | $1.08\times10^{26}$ | $32.4$ | $1$ |
 
-**The table's shape is the whole argument of the next section.** $t\propto T^{-2}$, so the first $29.2$ e-folds cost one per cent of the clock and the last $2.3$ — a single decade of temperature — cost the other ninety-nine. A phase that ends quickly is not a phase that was brief at the beginning; it is a phase whose last decade is where the time is.
+**The table's shape is the whole argument of the next section.** $t\propto T^{-2}$, so the first $30.1$ e-folds cost one per cent of the clock and the last $2.3$ — a single decade of temperature — cost the other ninety-nine. A phase that ends quickly is not a phase that was brief at the beginning; it is a phase whose last decade is where the time is.
 
-**Two numbers beside the main one.** At $M_{X}=7.614\times10^{-15}$ the same formula gives $4.96\times10^{25}$, fifteen per cent later than at $M_{\mathrm{VR}}$, so the interval between the restructuring and the sextet's scale is a small fraction of an already small number. And at $T=3.268\times10^{-17}$, far below the phase, the clock reads $2.74\times10^{30}$ — quoted only to show that the same formula below $M_{\mathrm{VR}}$ is a different universe's clock and not this one's.
+**Two numbers beside the main one.** At $M_{X}=7.614\times10^{-15}$ the same formula gives $1.24\times10^{26}$, fifteen per cent later than at $M_{\mathrm{VR}}$, so the interval between the restructuring and the sextet's scale is a small fraction of an already small number. And at $T=3.268\times10^{-17}$, far below the phase, the clock reads $6.87\times10^{30}$ — quoted only to show that the same formula below $M_{\mathrm{VR}}$ is a different universe's clock and not this one's.
 
 ## Short Against the Age, Long in Its Own Units
 
 **The comparison that decides whether "short" means anything.** A duration is short only against something. Three somethings govern the phase's own physics, and the phase is short against none of them; a fourth is added for completeness.
 
-**1. The interactions at its own energy.** One interaction at $T=M_{\mathrm{VR}}$ takes $(1/2\pi)/M_{\mathrm{VR}}=1.95\times10^{13}$. The phase lasts $2.2\times10^{12}$ of them. In units of the physics it contains, the phase is not short; it is $10^{12}$ interactions long.
+**1. The interactions at its own energy.** One interaction at $T=M_{\mathrm{VR}}$ takes $(1/2\pi)/M_{\mathrm{VR}}=1.95\times10^{13}$. The phase lasts $5.5\times10^{12}$ of them. In units of the physics it contains, the phase is not short; it is $10^{12}$ interactions long.
 
-**2. The thermal equilibration time.** The rate is $\Gamma\sim\alpha_{4}^{2}T$, and the ratio to the expansion rate is $\Gamma/H=\alpha_{4}^{2}M_{\mathrm{P}}/T=1.6\times10^{11}$ at $M_{\mathrm{VR}}$. The phase therefore lasts $8.2\times10^{10}$ equilibration times: the bath is not merely in equilibrium, it is in equilibrium by eleven orders of magnitude, and every thermal statement in the phase's articles is safe.
+**2. The thermal equilibration time.** The rate is $\Gamma\sim\alpha_{4}^{2}T$, and the ratio to the expansion rate is $\Gamma/H=\alpha_{4}^{2}m_{\mathrm{P}}/T=4.0\times10^{11}$ at $M_{\mathrm{VR}}$. The phase therefore lasts $2.0\times10^{11}$ equilibration times: the bath is not merely in equilibrium, it is in equilibrium by eleven orders of magnitude, and every thermal statement in the phase's articles is safe.
 
 **3. The expansion.** By e-folds, which is the unit in which a cosmological interval is long or short:
 
 | interval | e-folds of expansion |
 |---|---|
-| above $M_{\mathrm{VR}}$, from $M_{\mathrm{P}}$ to $M_{\mathrm{VR}}$ | $31.5$ |
+| above $M_{\mathrm{VR}}$, from $m_{\mathrm{P}}$ to $M_{\mathrm{VR}}$ | $32.4$ |
 | from big-bang nucleosynthesis to today | $22.2$ |
 
-The phase expands more than the whole post-nucleosynthesis history, by $e^{9.3}=1.1\times10^{4}$, while taking $7.5\times10^{34}$ times less time than the age of the universe. The two statements are not in tension: e-folds count expansion and the Planck ratio counts the oscillations of a mode at the bath's energy, and a hot interval converts one into the other at $H^{-1}$ per e-fold.
+The phase expands more than the whole post-nucleosynthesis history, by $e^{10.2}=2.7\times10^{4}$, while taking $3.0\times10^{34}$ times less time than the age of the universe. The two statements are not in tension: e-folds count expansion and the Planck ratio counts the oscillations of a mode at the bath's energy, and a hot interval converts one into the other at $H^{-1}$ per e-fold.
 
 **4. The comparisons in the Planck ratios, for completeness.** None of them is physics; they are there because the duration is usually quoted as a fraction of something familiar, and these are the numbers that make every such comparison precise or false.
 
-| reference duration | ratio to $4.29\times10^{25}$ |
+| reference duration | ratio to $1.08\times10^{26}$ |
 |---|---|
 | the Planck time, $1$ | $1.1\times10^{26}$ shorter |
-| one interaction at $8.169\times10^{-15}$, $1.95\times10^{13}$ | $2.2\times10^{12}$ shorter |
-| the muon's mean life, $1.63\times10^{37}$ | $3.8\times10^{11}$ longer |
-| the age of the universe, $3.22\times10^{60}$ | $7.5\times10^{34}$ longer |
+| one interaction at $8.169\times10^{-15}$, $1.95\times10^{13}$ | $5.5\times10^{12}$ shorter |
+| the muon's mean life, $1.63\times10^{37}$ | $1.5\times10^{11}$ longer |
+| the age of the universe, $3.22\times10^{60}$ | $3.0\times10^{34}$ longer |
 
-**One conversion in seconds, and the statement it carries.** The Planck time is $t_P=1.351\,2.8489\times10^{2}$, so $4.29\times10^{25}$ Planck times is $4.2919\times10^{25}$. On the standard cosmological clock the phase is over in a fraction of a second after the Big Bang. The seconds are a translation for a reader who wants the SI figure; they change no ratio and add no result.
+**One conversion in seconds, and the statement it carries.** The Planck time is $t_P=1.351\times10^{-43}$ s, so $1.08\times10^{26}$ Planck times is $1.46\times10^{-17}$ s. On the standard cosmological clock the phase is over in a fraction of a second after the Big Bang. The seconds are a translation for a reader who wants the SI figure; they change no ratio and add no result.
 
 ## What the Duration Decides
 
@@ -117,16 +117,16 @@ The phase expands more than the whole post-nucleosynthesis history, by $e^{9.3}=
 
 | process | rate | rate $\times$ duration | verdict |
 |---|---|---|---|
-| thermal equilibration | $\alpha_{4}^{2}T$ | $8.2\times10^{10}$ | in equilibrium, by eleven orders |
+| thermal equilibration | $\alpha_{4}^{2}T$ | $2.0\times10^{11}$ | in equilibrium, by eleven orders |
 | Hubble expansion | $H$ | $0.5$ | half a Hubble time, which is one e-fold: not instantaneous even cosmologically |
-| instanton tunnelling between winding sectors | $e^{-2\pi/\alpha_{4}}=9.0\times10^{-48}$ | $5.2\times10^{-65}$ | no tunnelling, and the duration confirms the empty corner |
+| instanton tunnelling between winding sectors | $e^{-2\pi/\alpha_{4}}=9.0\times10^{-48}$ | $1.3\times10^{-64}$ | no tunnelling, and the duration confirms the empty corner |
 | any decay above $M_{\mathrm{VR}}$ | — | — | there is nothing to decay: the content is massless |
 
 **The second row is the one that answers the question in the title.** Under radiation domination $t=1/(2H)$, so half a Hubble time is exactly one e-fold of expansion at that energy; a process that needs an e-fold to complete finishes. The phase is therefore long enough for everything it contains and short enough for nothing outside it.
 
-**The third row is the corpus's own statement, now derived rather than assumed.** The article on confinement above $M_{\mathrm{VR}}$ lists, among what the absent confining phase leaves open, that there is no cosmological relic of the unbroken phase. The duration supplies the reason: a relic needs either a stable massive state, and there is none, or a frozen-out abundance, and $5.2\times10^{-65}$ is not an abundance.
+**The third row is the corpus's own statement, now derived rather than assumed.** The article on confinement above $M_{\mathrm{VR}}$ lists, among what the absent confining phase leaves open, that there is no cosmological relic of the unbroken phase. The duration supplies the reason: a relic needs either a stable massive state, and there is none, or a frozen-out abundance, and $1.3\times10^{-64}$ is not an abundance.
 
-**The fourth row is the honest blank.** Above $M_{\mathrm{VR}}$ every component is massless — fifteen connections, eight Weyl fields — except the sixteen scalars, whose mass $\mu_{\Xi}$ the corpus does not value. So there is no decay rate to compute and no lifetime to compare with $4.29\times10^{25}$. The phase has no decay channel because it has no mass.
+**The fourth row is the honest blank.** Above $M_{\mathrm{VR}}$ every component is massless — fifteen connections, eight Weyl fields — except the sixteen scalars, whose mass $\mu_{\Xi}$ the corpus does not value. So there is no decay rate to compute and no lifetime to compare with $1.08\times10^{26}$. The phase has no decay channel because it has no mass.
 
 ## What the Duration Does Not Decide
 
@@ -158,9 +158,9 @@ The phase expands more than the whole post-nucleosynthesis history, by $e^{9.3}=
 
 **It is not a measurement.** No clock has been read above $8.17\times10^{-15}$.
 
-**It is not a small slice of the age of the universe in any pictorial sense.** The number is $4.29\times10^{25}$ in the Planck ratios, the thirty-fifth decimal place of the age of the universe ($3.22\times10^{60}$), and not a fraction a reader can picture. The precise statement is that the phase lasts $4.29\times10^{25}$ and $31.5$ e-folds, and the second number is the one that describes the phase.
+**It is not a small slice of the age of the universe in any pictorial sense.** The number is $1.08\times10^{26}$ in the Planck ratios, the thirty-fifth decimal place of the age of the universe ($3.22\times10^{60}$), and not a fraction a reader can picture. The precise statement is that the phase lasts $1.08\times10^{26}$ and $32.4$ e-folds, and the second number is the one that describes the phase.
 
-The Planck ratio is the right measure for the duration and the wrong one for the description: the duration is $4.29\times10^{25}$, and what the phase *is* is $31.5$ e-folds and $2.2\times10^{12}$ interactions.
+The Planck ratio is the right measure for the duration and the wrong one for the description: the duration is $1.08\times10^{26}$, and what the phase *is* is $32.4$ e-folds and $5.5\times10^{12}$ interactions.
 
 **It is not the phase's own statement about itself.** The phase, as the corpus writes it, has no clock; this article adds one, and the addition is the article's, not the model's.
 
@@ -169,12 +169,12 @@ The Planck ratio is the right measure for the duration and the wrong one for the
 | symbol | meaning |
 |---|---|
 | $T$ | the bath's temperature, imported: a density is an amplitude and an occupation is a number |
-| $H$ | the expansion rate, $1.66\sqrt{g_{*}}T^{2}/M_{\mathrm{P}}$ for a relativistic bath |
+| $H$ | the expansion rate, $1.66\sqrt{g_{*}}T^{2}/m_{\mathrm{P}}$ for a relativistic bath |
 | $t$ | the time since the Planck epoch, $1/(2H)$ under radiation domination |
 | $g_{*}$ | $44$: thirty vector states and fourteen fermion states; the sixteen scalars excluded for want of $\mu_{\Xi}$ |
 | $N$ | e-folds of expansion, $\ln(T_{1}/T_{2})$ for a radiation bath |
 | $\alpha_{4}$ | the one coupling, $0.058$ at $M_{X}$; the equilibration rate is $\alpha_{4}^{2}T$ |
-| $M_{\mathrm{P}}$, $M_{\mathrm{VR}}$ | the phase's two ends, $0.3987$ and $8.169\times10^{-15}$ |
+| $m_{\mathrm{P}}$, $M_{\mathrm{VR}}$ | the phase's two ends, $1$ and $8.169\times10^{-15}$ |
 | interaction time | $1/(2\pi T)$, the period of one quantum at the bath's energy |
 
 ## Further Reading
@@ -185,5 +185,5 @@ The Planck ratio is the right measure for the duration and the wrong one for the
 - [The Eight Weyl Fields Above $M_{\mathrm{VR}}$](the-eight-weyl-fields-above-m-c.html). The phase's contribution to a thermal bath, stated there as a physical number and used nowhere cosmologically — the sentence this article makes a cosmological use of.
 - [No Confinement Above $M_{\mathrm{VR}}$](no-confinement-above-m-c.html). The absence of a relic of the unbroken phase, which the duration explains.
 - [The Restructuring of the Primordial Model and the Mass of the Six Leptoquarks](the-restructuring-of-the-primordial-model-and-the-mass-of-the-six-leptoquarks.html). The event the clock stops at.
-- [The Primordial Coupling](the-primordial-coupling.html). $\alpha_{4}$ from $0.058$ to $0.0135$, which sets the equilibration rate everywhere in the phase.
+- [The Primordial Coupling](the-primordial-coupling.html). $\alpha_{4}$ from $0.058$ to $0.0132$, which sets the equilibration rate everywhere in the phase.
 - [The Adiabatic Thermodynamics Above $M_{\mathrm{VR}}$](the-adiabatic-thermodynamics-above-m-c-a-phase-that-supplies-the-chemical-potential-and-a-transport-that-is-not-entropy.html). The frequency the phase does supply, against the age it does not.

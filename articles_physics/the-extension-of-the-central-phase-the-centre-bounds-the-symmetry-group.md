@@ -1,4 +1,6 @@
 # __The Extension of the Central Phase: The Centre Bounds the Symmetry Group__
+**Charge convention.** Charges are dimensionless Original Planck charges with $\epsilon_0=1$; the elementary charge magnitude is $e^{2}=\alpha_u=1/861.023$, the Coulomb potential is $e/r$, the force is $e_1e_2/r^2$, and the electron carries $-e$. The charge/coupling letter $q$ is signed as stated on the page: $q=Qe$ where the page uses the electric-charge sign, and $q=-Qe$ where it uses the opposite coupling sign.
+
 
 ----> <a href="../articles_physics_simplified/the-extension-of-the-central-phase-the-centre-bounds-the-symmetry-group_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
@@ -33,7 +35,7 @@ properties are the whole of its relevance.
 
 The minimal coupling asks for the local version: a phase $\theta_{\mathrm{cen}}(x)$ that depends on the point, and a
 connection $\tilde{A}_{\Phi,\imath}$ that transforms so that the covariant derivative
-$\partial/\partial x_{\imath} - iϙ\tilde{A}_{\Phi,\imath}$ is phase-covariant. The framework has the phase and not the connection,
+$\partial/\partial x_{\imath} - iq\tilde{A}_{\Phi,\imath}$ is phase-covariant. The framework has the phase and not the connection,
 and the reason is structural rather than technical: a connection is a field valued in the Lie algebra of the
 group, and the Lie algebra of the central phase is the one-dimensional span of $ie_t$, which is central. A
 central generator produces a field that commutes with everything, so the "connection" it generates cannot

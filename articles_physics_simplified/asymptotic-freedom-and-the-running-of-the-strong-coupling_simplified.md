@@ -1,5 +1,6 @@
 # __Asymptotic Freedom and the Running of the Strong Coupling: One Coefficient, One Line, One Scale (simplified)__
 
+
 ----> <a href="../articles_physics/asymptotic-freedom-and-the-running-of-the-strong-coupling.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
@@ -29,7 +30,7 @@ The count is $11$ of antiscreening against $-\frac23$ of screening per quark: si
 
 What the sign says: in the ultraviolet $g_s\to0$ and the partonic description becomes exact; in the infrared $g_s$ grows without bound in perturbation theory and the expansion dies — only the first half is under control, and asymptotic freedom is a statement about short distances that is *derived*, not assumed.
 
-The contrast with QED in one number: for one Dirac fermion $b_0=-\frac43$, so $1/\alpha$ *decreases* with energy, from $861.023$ at the electron mass to $128.1$ at $3.27\times10^{-5}$ — the two signs differ because the adjoint Casimir is absent in the abelian case.
+The contrast with QED in one number: for one Dirac fermion $b_0=-\frac43$, so $1/\alpha_u$ *decreases* with energy, from $861.023$ at the electron mass to $128.1$ at $3.27\times10^{-5}$ — the two signs differ because the adjoint Casimir is absent in the abelian case.
 
 ### 2. The running is a straight line, and it is checked
 
@@ -59,7 +60,7 @@ Running down from $\alpha_s(M_Z)=0.1179$ with the flavour number changed at each
 
 The table shows the coupling falling by a factor of four between $4.90\times10^{-20}$ and $3.27\times10^{-16}$, and the one- and two-loop columns converging as the scale rises — the difference is ten per cent at $6.54\times10^{-20}$ and one per cent at the top. The world average at the $Z$ pole is $\alpha_s(M_Z)=0.1179\pm0.0009$, and the same coupling extracted at other scales agrees once the running is applied, within the truncation error: about $0.30$ at $6.54\times10^{-20}$ and $0.331\pm0.013$ at the $\tau$ mass.
 
-The thresholds are not optional: using $N_f=3$ at all scales instead of four at $6.54\times10^{-20}$ gives $0.332$ rather than $0.267$, an error of a quarter, because a change of $\frac23$ in a coefficient of $8$ is eight per cent of it. And at $6.54\times10^{-20}$ the pattern is one loop $0.267$, two loops $0.296$, measured $\approx0.30$: the two-loop value lands within two per cent and the one-loop misses by eleven — a good outcome to be read correctly, as convergence rather than exactness.
+The thresholds are not optional: using $N_f=3$ at all scales instead of four at $6.54\times10^{-20}$ gives $0.332$ rather than $0.274$, an error of a quarter, because a change of $\frac23$ in a coefficient of $8$ is eight per cent of it. And at $6.54\times10^{-20}$ the pattern is one loop $0.274$, two loops $0.296$, measured $\approx0.30$: the two-loop value lands within two per cent and the one-loop misses by eleven — a good outcome to be read correctly, as convergence rather than exactness.
 
 ### 4. $\Lambda$, and dimensional transmutation
 
@@ -81,7 +82,7 @@ The expansion parameter is $\alpha_sb_0/2\pi$, which is $0.14$ at $M_Z$ and $0.3
 
 As a consequence no $\alpha_s$ is quoted without a scale and a scheme, and no two determinations are compared without running both to a common scale.
 
-The edge: $b_0$ vanishes between $N_f=16$ and $N_f=17$ — $\frac13$ at sixteen and $-\frac13$ at seventeen — so seventeen Dirac flavours is not asymptotically free, the boundary being exactly $N_f=\frac{33}{2}$; just below it the two-loop coefficient is negative and the beta function balances at $\alpha_s^*\approx0.0416$ for $N_f=16$, small enough for perturbation theory, and for $N_f$ between about $8$ and $16$ the theory is believed conformal in the infrared — the conformal window. The Standard Model has six flavours and $b_0=7$ above the top mass, far from the edge, and that margin is what lets perturbation theory be useful over four orders of magnitude in energy; QED, with $b_0=-\frac43$ and no adjoint contribution, has no window and no one-loop fixed point, only the Landau pole at $m_{e}\exp(3\pi/2\alpha)$, about $4.58\times10^{257}$.
+The edge: $b_0$ vanishes between $N_f=16$ and $N_f=17$ — $\frac13$ at sixteen and $-\frac13$ at seventeen — so seventeen Dirac flavours is not asymptotically free, the boundary being exactly $N_f=\frac{33}{2}$; just below it the two-loop coefficient is negative and the beta function balances at $\alpha_s^*\approx0.0416$ for $N_f=16$, small enough for perturbation theory, and for $N_f$ between about $8$ and $16$ the theory is believed conformal in the infrared — the conformal window. The Standard Model has six flavours and $b_0=7$ above the top mass, far from the edge, and that margin is what lets perturbation theory be useful over four orders of magnitude in energy; QED, with $b_0=-\frac43$ and no adjoint contribution, has no window and no one-loop fixed point, only the Landau pole at $m_{e}\exp(3\pi/2\alpha_u)$, about $4.58\times10^{257}$.
 
 ### 6. One coefficient, two readings: running and the proton mass
 
@@ -97,7 +98,7 @@ so a scale-free classical theory acquires a mass scale through the same coeffici
 
 1. One coefficient $b_0=11-\frac23N_f$ decides the strong running, positive for every $N_f\le16$ because antiscreening's eleven outweighs each quark's $-\frac23$.
 2. The one-loop solution is a straight line in $1/\alpha_s$ against $\ln\mu$ with slope $b_0/2\pi$, verified at $1.220$ against $7.667/6.283$ between $1.63\times10^{-19}$ and $9.80\times10^{-19}$.
-3. The coupling falls from $0.2975$ at $4.90\times10^{-20}$ to $0.0726$ at $3.27\times10^{-16}$ at one loop, agreeing with $\alpha_s(M_Z)=0.1179\pm0.0009$, and at $6.54\times10^{-20}$ one loop gives $0.267$, two loops $0.296$, against roughly $0.30$ measured.
+3. The coupling falls from $0.2975$ at $4.90\times10^{-20}$ to $0.0726$ at $3.27\times10^{-16}$ at one loop, agreeing with $\alpha_s(M_Z)=0.1179\pm0.0009$, and at $6.54\times10^{-20}$ one loop gives $0.274$, two loops $0.296$, against roughly $0.30$ measured.
 4. The coupling is traded for a scale, $\Lambda=\mu_0\exp(-2\pi/b_0\alpha_s(\mu_0))$, which is neither a mass, nor scheme-independent, nor well determined — $\partial\ln\Lambda/\partial\alpha_s=-59$ amplifies $0.0009$ into $5.3$ per cent.
 5. Perturbation theory dies below about $9.80\times10^{-21}$ where $\alpha_s$ reaches one, and the same coefficient appears in the trace anomaly that makes the proton's mass.
 
@@ -109,4 +110,4 @@ One positive coefficient $b_0=11-\frac23N_f$ makes the strong coupling fall as a
 
 - The introduction's framing of the article's data status, the conversion algebra between the two beta-function forms, the full ten-row running table, the measured values at other scales in full, the section on what the group article already did, the ledger of what the framework supplies, the summary, the notation table and the further reading.
 
-Kept: the claim with both beta functions and every symbol, including the Gell-Mann–Low against Wilsonian distinction and their one-loop coincidence; the data-boundary statement; the three-contribution table with the ghost-splitting caution and the Dirac–Weyl conversion; the count $11$ against $-\frac23$; both halves of the sign's meaning; the QED contrast with $861.023$ and $128.1$ at $3.27\times10^{-5}$; the separated solution in both forms and their uses; the $1.220$ slope check; the trimmed running table with all five rows' values; the factor-of-four fall and the column convergence; $\alpha_s(M_Z)=0.1179\pm0.0009$ and the $\tau$ mass value; the threshold error of a quarter with $0.332$ against $0.267$; the three-order comparison at $6.54\times10^{-20}$; $\Lambda$'s definition and the four-digit scale-invariance check; the four $\Lambda$ values; the three things $\Lambda$ is not with $-59$, $5.3$ per cent and $\pm1.63\times10^{-22}$; the vacuum-energy comparison; the expansion parameter at both scales; the two $\alpha_s=1$ scales and $9.80\times10^{-21}$; the scheme-and-scale discipline; the edge with $\frac13$, $-\frac13$, $\frac{33}{2}$, $0.0416$, the conformal window and the Landau pole; and the trace anomaly with $m_p=3.07\times10^{-20}$ and the $\sim1\%$ and $\sim5\%$ quark-mass fractions.
+Kept: the claim with both beta functions and every symbol, including the Gell-Mann–Low against Wilsonian distinction and their one-loop coincidence; the data-boundary statement; the three-contribution table with the ghost-splitting caution and the Dirac–Weyl conversion; the count $11$ against $-\frac23$; both halves of the sign's meaning; the QED contrast with $861.023$ and $128.1$ at $3.27\times10^{-5}$; the separated solution in both forms and their uses; the $1.220$ slope check; the trimmed running table with all five rows' values; the factor-of-four fall and the column convergence; $\alpha_s(M_Z)=0.1179\pm0.0009$ and the $\tau$ mass value; the threshold error of a quarter with $0.332$ against $0.274$; the three-order comparison at $6.54\times10^{-20}$; $\Lambda$'s definition and the four-digit scale-invariance check; the four $\Lambda$ values; the three things $\Lambda$ is not with $-59$, $5.3$ per cent and $\pm1.63\times10^{-22}$; the vacuum-energy comparison; the expansion parameter at both scales; the two $\alpha_s=1$ scales and $9.80\times10^{-21}$; the scheme-and-scale discipline; the edge with $\frac13$, $-\frac13$, $\frac{33}{2}$, $0.0416$, the conformal window and the Landau pole; and the trace anomaly with $m_p=3.07\times10^{-20}$ and the $\sim1\%$ and $\sim5\%$ quark-mass fractions.

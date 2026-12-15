@@ -3,7 +3,7 @@
 ----> <a href="../articles_physics/the-poincare-group-and-the-biquaternion-frame.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** The biquaternion algebra $\mathbb{B}$ contains the homogeneous part of the Poincaré group exactly — its unit-norm elements are $SL(2,\mathbb{C})$, the double cover of $SO^+(1,3)$ — but contains the translation not as a rotation, since a rotor conjugation is linear and fixes the origin while a shift is affine, so the translation must be carried as an extra additive datum beside the rotor.
+**Claim.** The biquaternion algebra $\mathbb{B}$ contains the homogeneous part of the Poincaré group exactly — its unit-norm elements are $SL(2,\mathbb{C})$, the double cover of $SO_{+}(1,3)$ — but contains the translation not as a rotation, since a rotor conjugation is linear and fixes the origin while a shift is affine, so the translation must be carried as an extra additive datum beside the rotor.
 
 ## The Load-Bearing Ideas
 
@@ -15,7 +15,7 @@ $$
 \tilde{Q}\longmapsto\tilde U_{\mathrm{lor}}\,\tilde{Q}\,\tilde U_{\mathrm{lor}}{}^{*},\qquad \tilde{Q}\in\mathbb{B}_{\Phi},\quad \tilde U_{\mathrm{lor}}\tilde U_{\mathrm{lor}}{}^{\natural}=e_t,
 $$
 
-is that group's action on the material sector $\mathbb{B}_{\Phi}$ (the anti-Hermitian subspace, where the four-vectors live); the map $\mathrm{Ad}(\tilde U_{\mathrm{lor}}):\tilde Q\mapsto\tilde U_{\mathrm{lor}}\tilde Q\tilde U_{\mathrm{lor}}{}^{*}$ is a surjective two-to-one homomorphism onto $SO^+(1,3)$ with kernel $\{\pm e_t\}$. The homomorphism property $\mathrm{Ad}(\tilde U_{\mathrm{lor},2}\tilde U_{\mathrm{lor},1})=\mathrm{Ad}(\tilde U_{\mathrm{lor},2})\circ\mathrm{Ad}(\tilde U_{\mathrm{lor},1})$ is what makes the product of rotors compose Lorentz transformations.
+is that group's action on the material sector $\mathbb{B}_{\Phi}$ (the anti-Hermitian subspace, where the four-vectors live); the map $\mathrm{Ad}(\tilde U_{\mathrm{lor}}):\tilde Q\mapsto\tilde U_{\mathrm{lor}}\tilde Q\tilde U_{\mathrm{lor}}{}^{*}$ is a surjective two-to-one homomorphism onto $SO_{+}(1,3)$ with kernel $\{\pm e_t\}$. The homomorphism property $\mathrm{Ad}(\tilde U_{\mathrm{lor},2}\tilde U_{\mathrm{lor},1})=\mathrm{Ad}(\tilde U_{\mathrm{lor},2})\circ\mathrm{Ad}(\tilde U_{\mathrm{lor},1})$ is what makes the product of rotors compose Lorentz transformations.
 
 Three rotor families are distinguished by subspace: a pure boost along the unit direction $\vec u_{\mathrm b}$ with rapidity $\theta_{\mathrm{rap}}$ is $\tilde U_{\Psi,\mathrm b}=\cosh\frac{\theta_{\mathrm{rap}}}{2}+i\sinh\frac{\theta_{\mathrm{rap}}}{2}\vec u_{\mathrm b}$, Hermitian and of unit norm; a pure spatial rotation about $\vec u_{\mathrm r}$ by angle $\theta_{\mathrm{rot}}$ is the unit real quaternion $\tilde u_{\mathrm r}=\cos\frac{\theta_{\mathrm{rot}}}{2}+\sin\frac{\theta_{\mathrm{rot}}}{2}\vec u_{\mathrm r}$; and a general rotor has the Cartan decomposition $\tilde U_{\mathrm{lor}}=\tilde U_{\Psi,\mathrm b}\tilde u_{\mathrm r}$, boosts being closed under inverse but not under multiplication (the product of two non-collinear boosts is a boost times a Thomas–Wigner rotation).
 
@@ -76,10 +76,10 @@ $$
 the residual translations cancelling and what survives being exactly the rotor conjugation of $\tilde{R}_{\Phi,0}$. So the homogeneous factor acts on the translation subgroup by the *vector representation* $\mathrm{Ad}$ on $\mathbb{B}_{\Phi}$ — the same action that defines four-vectors — and
 
 $$
-P_+^{\uparrow}\cong SL(2,\mathbb{C})\ltimes_{\mathrm{Ad}}\mathbb{R}^{4},
+P_{+,\uparrow}\cong SL(2,\mathbb{C})\ltimes_{\mathrm{Ad}}\mathbb{R}^{4},
 $$
 
-the double cover of $SO^+(1,3)\ltimes\mathbb{R}^{4}$. The whole structure is determined by data already in $\mathbb{B}$: the group $SL(2,\mathbb{C})$ of unit-norm biquaternions and the conjugation action $\mathrm{Ad}$ on $\mathbb{B}_{\Phi}$; the algebra need not be told what a translation is, only that there is one, as an additive copy of $\mathbb{B}_{\Phi}$.
+the double cover of $SO_{+}(1,3)\ltimes\mathbb{R}^{4}$. The whole structure is determined by data already in $\mathbb{B}$: the group $SL(2,\mathbb{C})$ of unit-norm biquaternions and the conjugation action $\mathrm{Ad}$ on $\mathbb{B}_{\Phi}$; the algebra need not be told what a translation is, only that there is one, as an additive copy of $\mathbb{B}_{\Phi}$.
 
 The product is *not* direct: $(\tilde U_{\mathrm{lor}},0)\circ(e_t,\tilde{R}_{\Phi,0})=(\tilde U_{\mathrm{lor}},\tilde U_{\mathrm{lor}}\tilde{R}_{\Phi,0}\tilde U_{\mathrm{lor}}{}^{*})$ while $(e_t,\tilde{R}_{\Phi,0})\circ(\tilde U_{\mathrm{lor}},0)=(\tilde U_{\mathrm{lor}},\tilde{R}_{\Phi,0})$, which agree only when $\tilde{R}_{\Phi,0}$ is fixed by $\mathrm{Ad}(\tilde U_{\mathrm{lor}})$; equivalently the commutator of a pure Lorentz transformation with a pure translation is the pure translation by $\mathrm{Ad}(\tilde U_{\mathrm{lor}})\tilde R_{\Phi,0}-\tilde R_{\Phi,0}$. For the boost along $\vec e_x$ with rapidity $\theta_{\mathrm{rap}}=0.9$ and displacement $\tilde R_{\Phi,0}=0.4\,ie_t+0.25\vec e_x-0.35\vec e_y+0.15\vec e_z$ this is $-0.0834\,ie_t-0.3023\,\vec e_x$: translations are not merely added because a change of frame drags the origin with it.
 
@@ -105,7 +105,7 @@ A biquaternion *frame* is an orientation and a state of motion together with an 
 
 | status | content |
 |---|---|
-| captured exactly | $SL(2,\mathbb{C})$ as the unit-norm elements, the vector representation $\mathrm{Ad}$ on $\mathbb{B}_{\Phi}$, the two-to-one cover of $SO^+(1,3)$ with kernel $\{\pm e_t\}$, the interval and the light cone as the zero-divisor set |
+| captured exactly | $SL(2,\mathbb{C})$ as the unit-norm elements, the vector representation $\mathrm{Ad}$ on $\mathbb{B}_{\Phi}$, the two-to-one cover of $SO_{+}(1,3)$ with kernel $\{\pm e_t\}$, the interval and the light cone as the zero-divisor set |
 | not captured as rotors | the translation (additive, not a conjugation, no faithful homomorphism by the dimension count), and the discrete inversions — spatial inversion is quaternion conjugation $\tilde Q\mapsto\tilde Q^{\natural}$, an algebra *anti*-automorphism, which is why it lies outside $SL(2,\mathbb{C})$ |
 | beyond the frame | the physically realised $*$-unitary representations — Wigner's classification by mass and spin — are infinite-dimensional; the algebra carries only the finite-dimensional ones, and its informational sector is the algebra of a single qubit, not of a field |
 
@@ -127,7 +127,7 @@ $$
 
 checked on random rotors and random fields $\tilde\Xi$. Hence the first-order biwave equation $\tilde\nabla_\Phi\tilde\Xi=\tilde G$ maps to $\tilde\nabla_{\mathrm{Ad},\Phi}\tilde\Xi_{\mathrm{Ad}}=\tilde G_{\mathrm{Ad}}$: the equation is *form-invariant*, its form unchanged although its basis has moved.
 
-Three facts make this a theorem rather than a tautology: the rotated elements are again a basis with the same multiplication table, so the rotated equation is of the same kind; the map $\tilde U_{\mathrm{lor}}\mapsto\mathrm{Ad}$ is the two-to-one cover onto $SO^+(1,3)$; and a central shift or second-order factor is carried along unchanged. Translations complete the statement rather than complicating it: they act additively on the argument, and an operator with constant coefficients is unchanged by a shift of its argument, so the full Poincaré statement is the semidirect extension of the homogeneous one. Two restrictions: it is about the *free* operator and needs constant coefficients — it does not extend to coupled nonlinear systems, whose charge–current conservation fails to be invariant — and it is a covariance, not a construction: a solution transforms to a solution of the equation in the new basis, which is what makes the equation well posed on Minkowski space, and it says nothing about which solutions exist.
+Three facts make this a theorem rather than a tautology: the rotated elements are again a basis with the same multiplication table, so the rotated equation is of the same kind; the map $\tilde U_{\mathrm{lor}}\mapsto\mathrm{Ad}$ is the two-to-one cover onto $SO_{+}(1,3)$; and a central shift or second-order factor is carried along unchanged. Translations complete the statement rather than complicating it: they act additively on the argument, and an operator with constant coefficients is unchanged by a shift of its argument, so the full Poincaré statement is the semidirect extension of the homogeneous one. Two restrictions: it is about the *free* operator and needs constant coefficients — it does not extend to coupled nonlinear systems, whose charge–current conservation fails to be invariant — and it is a covariance, not a construction: a solution transforms to a solution of the equation in the new basis, which is what makes the equation well posed on Minkowski space, and it says nothing about which solutions exist.
 
 ## What the Article Does Not Claim
 
@@ -138,8 +138,8 @@ Three facts make this a theorem rather than a tautology: the rotated elements ar
 
 ## Five-Sentence Summary
 
-1. The Poincaré group is the ten-parameter group of affine isometries of Minkowski space, whose restricted connected form is $SO^+(1,3)\ltimes\mathbb{R}^{4}$ with double cover $SL(2,\mathbb{C})\ltimes\mathbb{R}^{4}$.
-2. The algebra contains the homogeneous factor exactly, the unit-norm biquaternions being $SL(2,\mathbb{C})$ acting on the material sector by rotor conjugation, two-to-one onto $SO^+(1,3)$ with kernel $\{\pm e_t\}$.
+1. The Poincaré group is the ten-parameter group of affine isometries of Minkowski space, whose restricted connected form is $SO_{+}(1,3)\ltimes\mathbb{R}^{4}$ with double cover $SL(2,\mathbb{C})\ltimes\mathbb{R}^{4}$.
+2. The algebra contains the homogeneous factor exactly, the unit-norm biquaternions being $SL(2,\mathbb{C})$ acting on the material sector by rotor conjugation, two-to-one onto $SO_{+}(1,3)$ with kernel $\{\pm e_t\}$.
 3. The translation is not a rotation: conjugation fixes the origin and preserves the norm pointwise, and the dimension count $10$ against $6$ forbids a faithful assignment of rotors.
 4. The correct object is the pair $(\tilde U_{\mathrm{lor}},\tilde{R}_{\Phi,0})$ acting affinely and composing with the first displacement carried through the second rotor, giving the semidirect product $SL(2,\mathbb{C})\ltimes_{\mathrm{Ad}}\mathbb{R}^{4}$.
 5. The resulting frame captures the connected homogeneous group, its action and the form-invariance of the free biwave equation, but not the translation as a rotor, not the discrete inversions, and not the infinite-dimensional representations.

@@ -1,5 +1,8 @@
 # __The Weinberg Angle and the Three Neutral States: One Mixture, Three Denominators (simplified)__
 
+**Coupling convention.** The corpus unrationalized charges satisfy $e^2=\alpha_u$ and $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$; the rationalized amplitude couplings used in the mass, decay, vertex and gauge-self-interaction displays are $\hat e=2\sqrt2\pi e$, $\hat g=2\sqrt2\pi g$, $\hat g_{\mathrm Y}=2\sqrt2\pi g_{\mathrm Y}$, so $\hat e=\hat g\sin\theta_W=\hat g_{\mathrm Y}\cos\theta_W$.
+
+
 ----> <a href="../articles_physics/the-weinberg-angle-and-the-three-neutral-states.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
@@ -89,10 +92,10 @@ the fractional left-right polarisation, $+1$ for a purely left-handed coupling; 
 Below $M_Z$ the propagator contracts to $1/M_Z^2$ and the interaction becomes a four-fermion contact of strength
 
 $$
-\frac{g^2}{2M_Z^2\cos^2\theta_W}=\frac{4G_F}{\sqrt2}=2\sqrt2\,G_F,
+\frac{\hat g^2}{2M_Z^2\cos^2\theta_W}=\frac{4G_F}{\sqrt2}=2\sqrt2\,G_F,
 $$
 
-using $G_F/\sqrt2=g^2/(8M_W^2)$ and $M_W=M_Z\cos\theta_W$ — the $4$ being the bookkeeping of the table's normalisation, not a strength: the neutrino's couplings are $\tfrac12$ and $\tfrac12$, so a neutrino–electron process carries $\tfrac14\cdot4G_F/\sqrt2=G_F/\sqrt2$, the same coefficient the charged-current Fermi Lagrangian carries.
+using $G_F/\sqrt2=\hat g^2/(8M_W^2)$ and $M_W=M_Z\cos\theta_W$ — the $4$ being the bookkeeping of the table's normalisation, not a strength: the neutrino's couplings are $\tfrac12$ and $\tfrac12$, so a neutrino–electron process carries $\tfrac14\cdot4G_F/\sqrt2=G_F/\sqrt2$, the same coefficient the charged-current Fermi Lagrangian carries.
 
 ### 4. The three angles, and why they differ
 
@@ -100,7 +103,7 @@ One name, three quantities, differing in the third digit, and the differences *a
 
 - on-shell, $1-M_W^2/M_Z^2=0.22305$;
 - $\overline{\mathrm{MS}}$ at $M_Z$, the coupling ratio in modified minimal subtraction, $0.23122$;
-- effective leptonic, from $A_{FB}^{0,\ell}$ and $A_{LR}$, $0.23148$.
+- effective leptonic, from $A_{FB,0,\ell}$ and $A_{LR}$, $0.23148$.
 
 The on-shell angle is built from two masses and carries the electric charge at zero momentum transfer, $\alpha_u(0)=1/861.023$, with the hadronic vacuum polarisation pushed into $\delta r=0.0355$; the $\overline{\mathrm{MS}}$ angle absorbs that polarisation into a running charge. So
 
@@ -134,7 +137,7 @@ $$
 \Gamma\bigl(Z\to f\bar f\bigr)=\frac{G_FM_Z^3}{6\sqrt2\,\pi}\bigl(g_{Vf}^2+g_{Af}^2\bigr)N_c\Bigl(1+\frac{\alpha_s}{\pi}+\cdots\Bigr),
 $$
 
-with $N_c=3$ for quarks and the QCD bracket absent for leptons; a reader taking $g_V$ and $g_A$ from a source with the doubled normalisation will find every width off by a factor four. The computed and measured widths pair as follows: neutrino $5.4210\times10^{-21}$ against $5.4569\times10^{-21}$; $e^+e^-$ $2.7249\times10^{-21}$ against $2.7412\times10^{-21}$; $u\bar u$ and $c\bar c$ each $9.6755\times10^{-21}$ against $9.7702\times10^{-21}$; $d\bar d$ and $s\bar s$ each $1.2473\times10^{-20}$, not measured separately; $b\bar b$ $1.2473\times10^{-20}$ against $1.2319\times10^{-20}$; hadrons total $5.6759\times10^{-20}$ against $5.7020\times10^{-20}$; invisible $1.6260\times10^{-20}$ against $1.6305\times10^{-20}$.
+with $N_c=3$ for quarks and the QCD bracket absent for leptons; a reader taking $g_V$ and $g_A$ from a source with the doubled normalisation will find every width off by a factor four. The computed and measured widths pair as follows: neutrino $5.4210\times10^{-21}$ against $5.4569\times10^{-21}$; $e_{+}e_{-}$ $2.7249\times10^{-21}$ against $2.7412\times10^{-21}$; $u\bar u$ and $c\bar c$ each $9.6755\times10^{-21}$ against $9.7702\times10^{-21}$; $d\bar d$ and $s\bar s$ each $1.2473\times10^{-20}$, not measured separately; $b\bar b$ $1.2473\times10^{-20}$ against $1.2319\times10^{-20}$; hadrons total $5.6759\times10^{-20}$ against $5.7020\times10^{-20}$; invisible $1.6260\times10^{-20}$ against $1.6305\times10^{-20}$.
 
 ### 6. What the neutral current measures that the charged current cannot
 

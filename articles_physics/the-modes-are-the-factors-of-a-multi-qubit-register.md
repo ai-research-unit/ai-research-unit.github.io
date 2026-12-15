@@ -9,7 +9,7 @@
 
 **The claim, in four parts.**
 
-1. **One copy per point, yes; and the copy is not the tangent space.** The fibre is the associated algebra bundle $\mathcal{B}=P\times_{\mathrm{SO}^{+}(1,3)}\mathbb{B}$, not $TM$. A *tangent* reading of the fibre is recovered through the frame, and that recovery is the frame field; the natural decomposition of the fibre is $(M\times\mathbb{R}^{2})\oplus\Lambda^{2}TM$, not $T_xM\oplus T_xM$.
+1. **One copy per point, yes; and the copy is not the tangent space.** The fibre is the associated algebra bundle $\mathcal{B}=P\times_{\mathrm{SO}_{+}(1,3)}\mathbb{B}$, not $TM$. A *tangent* reading of the fibre is recovered through the frame, and that recovery is the frame field; the natural decomposition of the fibre is $(M\times\mathbb{R}^{2})\oplus\Lambda^{2}TM$, not $T_xM\oplus T_xM$.
 2. **The point label is not a tensor factor.** One site per point, two modes per site (one mode per value), gives a *direct sum* $W=\bigoplus_i W_i$ of one-particle spaces. A direct sum is not a tensor product: the site label indexes a sum, and no factor of a tensor product is attached to it.
 3. **The factors appear only in the occupation sector.** The antisymmetric algebra $\Lambda W$ has dimension $4^{N}$, and its single-occupancy sector — one occupied mode per site — is isomorphic **as a vector space** to $\bigotimes_i\mathbb{C}^{2}$, of dimension $2^{N}$; the operator algebra carries a fermionic sign, treated below. **That sector is the register, and its factors are the sites.**
 4. **Exclusion and the occupancy constraint are two different things, and only the second selects the sector.** In $\Lambda W$ exclusion is already built in: each *mode* is occupied $0$ or $1$. A site has two modes, so the site occupation $N_i=n_{i,0}+n_{i,1}$ may be $0$, $1$ or $2$, and $N_i=2$ is allowed by exclusion — it is two fermions in *different* modes of one site. The projector $N_i(2-N_i)$ is a further constraint, that the site be *singly* occupied. **It is the pair — antisymmetry from $\Lambda$, and the projector — that gives the register**, and it is the projector, not exclusion, that does the selecting.
@@ -27,7 +27,7 @@
 **The fibre.** Let $P\to M$ be the oriented orthonormal frame bundle of a Lorentzian metric. The algebra bundle is
 
 $$
-\mathcal{B}=P\times_{\mathrm{SO}^{+}(1,3)}\mathbb{B},
+\mathcal{B}=P\times_{\mathrm{SO}_{+}(1,3)}\mathbb{B},
 \qquad
 \mathcal{B}\cong\bigl(M\times\mathbb{R}^{2}\bigr)\oplus\Lambda^{2}TM ,
 $$
@@ -116,7 +116,7 @@ Each site contributes exactly one binary choice, so the image is a tensor produc
 
 ## What Curvature Adds, and What It Does Not
 
-**The gluing, and its group.** The transition functions of $\mathcal{B}$ are inner automorphisms, $Q\mapsto g_{\alpha\beta}Qg_{\alpha\beta}^{-1}$, by *The Algebra Bundle over a Curved Base*, and the group they generate is $\mathrm{PSL}(2,\mathbb{C})\cong\mathrm{SO}^{+}(1,3)$.
+**The gluing, and its group.** The transition functions of $\mathcal{B}$ are inner automorphisms, $Q\mapsto g_{\alpha\beta}Qg_{\alpha\beta}^{-1}$, by *The Algebra Bundle over a Curved Base*, and the group they generate is $\mathrm{PSL}(2,\mathbb{C})\cong\mathrm{SO}_{+}(1,3)$.
 
 **What this does to a register.** A register *at one point* is a family of idempotents in one fibre, and the holonomy of a loop acts on that family by a Möbius transformation, by *The Fibres Are Not the Qubits*. For $N$ sites the gluing is applied at each point separately — the sites are distinct points of the base, each with its own fibre — so the holonomy acts on the register by the *tensor product* of $N$ Möbius maps, one per factor. The register comes back to itself only if every factor does; the phase it acquires when it does is the sum of the per-site geometric phases.
 
@@ -150,7 +150,7 @@ The article does not quantise the field, does not choose a vacuum, and does not 
 
 | symbol | meaning |
 | --- | --- |
-| $\mathcal{B}=P\times_{\mathrm{SO}^{+}(1,3)}\mathbb{B}$ | the algebra bundle, one copy of $\mathbb{B}$ per point |
+| $\mathcal{B}=P\times_{\mathrm{SO}_{+}(1,3)}\mathbb{B}$ | the algebra bundle, one copy of $\mathbb{B}$ per point |
 | $W=\bigoplus_iW_i$ | the one-particle space, $N$ sites of two modes |
 | $\Lambda W$ | the antisymmetric algebra, dimension $4^{N}$ |
 | $W_i^{\prime}$ | the two-dimensional site occupation label space, spanned by $\lvert0\rangle_i,\lvert1\rangle_i$ |

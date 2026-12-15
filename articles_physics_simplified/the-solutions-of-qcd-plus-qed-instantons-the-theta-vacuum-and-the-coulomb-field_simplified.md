@@ -3,7 +3,7 @@
 ----> <a href="../articles_physics/the-solutions-of-qcd-plus-qed-instantons-the-theta-vacuum-and-the-coulomb-field.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** The defining solutions of QCD+QED are the colour instantons of integer topological charge and action $8\pi^2/g_s^2$, the theta vacuum weighting them by $e^{i\theta_{\mathrm{QCD}}\varkappa}$, and the photon's Coulomb field $A_0=eQ/(4\pi r)$.
+**Claim.** The defining solutions of QCD+QED are the colour instantons of integer topological charge and action $8\pi^2/g_s^2$, the theta vacuum weighting them by $e^{i\theta_{\mathrm{QCD}}\varkappa}$, and the photon's Coulomb field $A_0=eQ/r$.
 
 ## The Load-Bearing Ideas
 
@@ -33,8 +33,8 @@ On $\mathbb R^4$ the $\mathrm{U}(1)$ bundle is trivial, so $\int F\wedge F=0$ an
 ### 5. The Coulomb field
 For a point charge $Q_{\mathrm{tot}}$,
 $$
-A_0=\frac{eQ_{\mathrm{tot}}}{4\pi r},\qquad
-\mathbf E=\frac{eQ_{\mathrm{tot}}}{4\pi r^2}\hat{\mathbf r}.
+A_0=\frac{eQ_{\mathrm{tot}}}{r},\qquad
+\mathbf E=\frac{eQ_{\mathrm{tot}}}{r^2}\hat{\mathbf r}.
 $$
 Maxwell is linear, so Coulomb fields superpose. The colour sector is nonlinear; its perturbative one-gluon exchange gives $V_{q\bar q}(r)=-C_F\alpha_s/r$ with $C_F=\tfrac43$ in a colour singlet, and a repulsive octet potential.
 
@@ -58,7 +58,7 @@ The full article writes the instanton charge integral, derives the theta weight,
 
 **Derivation snapshot.** The instanton is a finite-action solution of the Euclidean Yang–Mills equation with the field strength proportional to its dual. Its topological charge is the integral of $g_s^2G\tilde G/(32\pi^2)$, an integer that determines the winding of the gauge transformation at infinity.
 
-**Counting check.** The instanton has integer topological charge and action contribution $i\theta_{\mathrm{QCD}}k$; the Coulomb field has charge $Q$ and $F_{0i}=Q\hat r_i/(4\pi r^2)$, with no theta dependence.
+**Counting check.** The instanton has integer topological charge and action contribution $i\theta_{\mathrm{QCD}}k$; the Coulomb field has charge $Q$ and $F_{0i}=eQ\hat r_i/r^2$, with no theta dependence.
 
 **Limit check.** Set $g_s=0$: instantons and the theta vacuum disappear, leaving the Coulomb field of the abelian sector. Set $e=0$: the Coulomb field disappears, leaving the colour instanton and theta vacuum.
 
@@ -66,7 +66,7 @@ The full article writes the instanton charge integral, derives the theta weight,
 **Place in the category.** The solutions follow from The Field Equation and are used in The Classical Solutions, The Angle the Classical Limit Cannot See, and The Non-Abelian Vacuum. The parent limits are obtained by setting the other coupling to zero, and the boundary statements above identify which fields and parameters are deleted.
 
 ## Five-Sentence Summary
-The colour sector has Euclidean instantons carrying integer topological charge and action $8\pi^2/g_s^2$. Each instanton background gives one zero mode per quark flavour, linking the topological charge to the axial anomaly. The theta vacuum weights winding sectors by $e^{i\theta_{\mathrm{QCD}}\varkappa}$ and is periodic in $\theta_{\mathrm{QCD}}$. The photon sector has no instanton and no independent theta angle, and its static solution is the Coulomb field $A_0=eQ/(4\pi r)$. Maxwell superposes linearly while Yang–Mills does not, and no scalar means no monopole soliton.
+The colour sector has Euclidean instantons carrying integer topological charge and action $8\pi^2/g_s^2$. Each instanton background gives one zero mode per quark flavour, linking the topological charge to the axial anomaly. The theta vacuum weights winding sectors by $e^{i\theta_{\mathrm{QCD}}\varkappa}$ and is periodic in $\theta_{\mathrm{QCD}}$. The photon sector has no instanton and no independent theta angle, and its static solution is the Coulomb field $A_0=eQ/r$. Maxwell superposes linearly while Yang–Mills does not, and no scalar means no monopole soliton.
 
 ## The One-Sentence Version
 The solutions are colour instantons of charge $\varkappa$ and action $8\pi^2/g_s^2$ weighted by the theta vacuum, plus the photon's $1/r$ Coulomb field, with no abelian instanton and no scalar soliton.

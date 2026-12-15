@@ -1,5 +1,8 @@
 # __The Solutions of the Bosonic Electroweak Model: The $W$ and $Z$ Bosons, the Doublet and the Three Goldstones__
 
+**Coupling convention.** The corpus unrationalized charges satisfy $e^2=\alpha_u$ and $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$. The rationalized amplitude couplings used in the mass, decay, vertex and gauge-self-interaction displays are $\hat e=2\sqrt2\pi e$, $\hat g=2\sqrt2\pi g$, $\hat g_{\mathrm Y}=2\sqrt2\pi g_{\mathrm Y}$, with $\hat e=\hat g\sin\theta_W=\hat g_{\mathrm Y}\cos\theta_W$. At $M_Z$: $e=0.03527$, $g=0.07335$, $g_{\mathrm Y}=0.04022$ and $\hat e=0.31339$, $\hat g=0.65174$, $\hat g_{\mathrm Y}=0.35742$.
+
+
 ----> <a href="../articles_physics_simplified/the-solutions-of-the-bosonic-electroweak-model-the-w-and-z-bosons-the-doublet-and-the-three-goldstones_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
@@ -13,7 +16,7 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 
 $$
 \boxed{\;
-\text{exact: vacuum, homogeneous }h(t),\ \text{plane waves }(A,Z,W^\pm,h),\ \text{abelian vortex limit},\ \text{sphaleron saddle};\qquad
+\text{exact: vacuum, homogeneous }h(t),\ \text{plane waves }(A,Z,W_{\pm},h),\ \text{abelian vortex limit},\ \text{sphaleron saddle};\qquad
 \text{no generic closed non-abelian solution.}\;}
 $$
 
@@ -51,7 +54,7 @@ Linearizing about the vacuum in the mass basis gives the free equations:
 |---|---|---|---:|
 | $A_\mu$ | $\partial_\mu F_{\mu\nu}=0$ | $E=|\mathbf p|$ | $2$ |
 | $Z_\mu$ | $(\Box+M_Z^2)Z_\mu=0$, $\partial\cdot Z=0$ | $E^2=\mathbf p^2+M_Z^2$ | $3$ |
-| $W^\pm_\mu$ | $(\Box+M_W^2)W^\pm_\mu=0$, $D\cdot W^\pm=0$ | $E^2=\mathbf p^2+M_W^2$ | $3$ each |
+| $W_{\pm,\mu}$ | $(\Box+M_W^2)W_{\pm,\mu}=0$, $D\cdot W_{\pm}=0$ | $E^2=\mathbf p^2+M_W^2$ | $3$ each |
 | $h$ | $(\Box+m_h^2)h=0$ | $E^2=\mathbf p^2+m_h^2$ | $1$ |
 
 The massive vector modes have two transverse polarisations and one longitudinal polarisation; the longitudinal modes are the eaten Goldstones in the unitary gauge. The photon has two transverse modes. The count is $2+3+3+3+1=12$, matching the symmetric-phase count.
@@ -96,7 +99,7 @@ $$
 and has three polarisations with $E^2=\mathbf p^2+M_Z^2$. The charged vectors satisfy
 
 $$
-(\Box+M_W^2)W^\pm_\mu=0,\qquad \partial_\mu W_{\pm,\mu}=0,
+(\Box+M_W^2)W_{\pm,\mu}=0,\qquad \partial_\mu W_{\pm,\mu}=0,
 $$
 
 each with three polarisations and the same dispersion with $M_W$. The Higgs satisfies $(\Box+m_h^2)h=0$ with one polarisation and $E^2=\mathbf p^2+m_h^2$. The total number of physical polarisations is $2+3+3+3+1=12$, matching the symmetric-phase count.
@@ -120,14 +123,14 @@ D_{AA,\mu\nu}(q)=\frac{-i}{q^2+i\varepsilon}\left(g_{\mu\nu}-\frac{q_\mu q_\nu}{
 $$
 
 $$
-D^{ZZ}_{\mu\nu}(q)=\frac{-i}{q^2-M_Z^2+i\varepsilon}\left(g_{\mu\nu}-\frac{q_\mu q_\nu}{M_Z^2}\right),
+D_{ZZ,\mu\nu}(q)=\frac{-i}{q^2-M_Z^2+i\varepsilon}\left(g_{\mu\nu}-\frac{q_\mu q_\nu}{M_Z^2}\right),
 $$
 
-and similarly for $W^\pm$ with $M_W$; the Higgs propagator is $i/(q^2-m_h^2+i\varepsilon)$. These propagators show the Proca structure of the massive vectors and the Maxwell structure of the photon. The massless photon has a residual gauge redundancy $A_\mu\to A_\mu+\partial_\mu\chi$; for the free field no ghost is needed, but in the interacting theory the gauge-fixing and ghost terms are required.
+and similarly for $W_{\pm}$ with $M_W$; the Higgs propagator is $i/(q^2-m_h^2+i\varepsilon)$. These propagators show the Proca structure of the massive vectors and the Maxwell structure of the photon. The massless photon has a residual gauge redundancy $A_\mu\to A_\mu+\partial_\mu\chi$; for the free field no ghost is needed, but in the interacting theory the gauge-fixing and ghost terms are required.
 
 ## The Vacuum, the Homogeneous Modulus and the Scalar Potential
 
-The vacuum solution is constant: $W_{a,\mu}=B_\mu=0$, $A_\mu=Z_\mu=W^\pm_\mu=0$, $h=0$ and $H=(0,v/\sqrt2)^T$. It solves the scalar equation because $\mu^2=\lambda v^2$, and it solves the gauge equations because all curvatures and currents vanish. Its energy density is the constant $V_0=-\lambda v^4/4$; subtracting this cosmological term gives zero vacuum energy in flat space. The vacuum is not unique in field space: any gauge transformation of $H_0$ gives the same physical state, and the three Goldstone directions are gauge-equivalent to zero.
+The vacuum solution is constant: $W_{a,\mu}=B_\mu=0$, $A_\mu=Z_\mu=W_{\pm,\mu}=0$, $h=0$ and $H=(0,v/\sqrt2)^T$. It solves the scalar equation because $\mu^2=\lambda v^2$, and it solves the gauge equations because all curvatures and currents vanish. Its energy density is the constant $V_0=-\lambda v^4/4$; subtracting this cosmological term gives zero vacuum energy in flat space. The vacuum is not unique in field space: any gauge transformation of $H_0$ gives the same physical state, and the three Goldstone directions are gauge-equivalent to zero.
 
 For a spatially homogeneous real scalar $h(t)$ with vanishing vectors, the equation is
 
@@ -160,7 +163,7 @@ The absence of a generic closed form is not a defect of the model; it is the usu
 
 ## Checks on the Solutions
 
-First, the vacuum solves both the gauge and scalar equations. Second, the homogeneous modulus obeys the nonlinear scalar equation and has an equation of state sweeping $[-1,+1]$. Third, the plane-wave spectrum has two photon, three $Z$, three $W^+$, three $W^-$ and one Higgs polarisations, total twelve. Fourth, the Goldstone modes are gauge artefacts with gauge-dependent masses and are not physical states. Fifth, the abelian vortex is a solution only of the abelian truncation, not of the full four-connection model. Sixth, the sphaleron is a static saddle with one negative mode and changes Chern–Simons number without any fermion-number violation. Seventh, no generic closed-form non-abelian time-dependent solution is known. These checks separate genuine solutions of the full model from limits and saddles.
+First, the vacuum solves both the gauge and scalar equations. Second, the homogeneous modulus obeys the nonlinear scalar equation and has an equation of state sweeping $[-1,+1]$. Third, the plane-wave spectrum has two photon, three $Z$, three $W_{+}$, three $W_{-}$ and one Higgs polarisations, total twelve. Fourth, the Goldstone modes are gauge artefacts with gauge-dependent masses and are not physical states. Fifth, the abelian vortex is a solution only of the abelian truncation, not of the full four-connection model. Sixth, the sphaleron is a static saddle with one negative mode and changes Chern–Simons number without any fermion-number violation. Seventh, no generic closed-form non-abelian time-dependent solution is known. These checks separate genuine solutions of the full model from limits and saddles.
 
 ## Standing
 
@@ -170,14 +173,14 @@ The parent treatment is [The Solutions of the Standard Model](the-solutions-of-t
 
 1. Vacuum: constant $H_0$, vanishing vectors.
 2. Homogeneous modulus: one scalar function, $w\in[-1,+1]$.
-3. Plane waves: photon $2$ polarisations, $Z$ $3$, $W^\pm$ $3$ each, Higgs $1$; total $12$.
+3. Plane waves: photon $2$ polarisations, $Z$ $3$, $W_{\pm}$ $3$ each, Higgs $1$; total $12$.
 4. Abelian vortex: quantized $n$ in the $g\to0$ limit only.
 5. Sphaleron: static saddle with $E_{\mathrm{sph}}=2.938\times10^{-16}$, no baryon-number violation.
 6. No generic closed non-abelian solution.
 
 ## Summary
 
-The exact solutions are the vacuum, the homogeneous scalar modulus, the plane-wave modes of $A,Z,W^\pm,h$, the abelian vortex limit and the sphaleron saddle. The plane-wave spectrum carries $12$ degrees of freedom with $M_W=gv/2$, $M_Z=\sqrt{g^2+g_{\mathrm Y}^2}v/2$ and $M_A=0$.
+The exact solutions are the vacuum, the homogeneous scalar modulus, the plane-wave modes of $A,Z,W_{\pm},h$, the abelian vortex limit and the sphaleron saddle. The plane-wave spectrum carries $12$ degrees of freedom with $M_W=\hat g\,v/2$, $M_Z=\sqrt{\hat g^2+\hat g_{\mathrm Y}^2}\,v/2$ and $M_A=0$.
 
 The full non-abelian coupled system has no known generic closed-form solution. The abelian vortex belongs to the $g\to0$ limit, and the sphaleron is a static saddle of the bosonic action.
 
@@ -187,7 +190,7 @@ The full non-abelian coupled system has no known generic closed-form solution. T
 |---|---|
 | $H_0$ | Vacuum doublet |
 | $h(t)$ | Homogeneous modulus |
-| $A_\mu,Z_\mu,W^\pm_\mu$ | Broken-basis vectors |
+| $A_\mu,Z_\mu,W_{\pm,\mu}$ | Broken-basis vectors |
 | $M_W,M_Z,m_h$ | Masses |
 | $E_{\mathrm{sph}}$ | Sphaleron energy |
 

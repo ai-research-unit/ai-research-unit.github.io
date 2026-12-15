@@ -23,11 +23,11 @@ content.
 **The answer.**
 
 $$
-\boxed{\;U(x_\perp)=\mathcal P\exp\!\left(ig_s\int_{-\infty}^{\infty}dx^+\,A^-(x^+,x_\perp)\right)\in\mathrm{SU}(3),
+\boxed{\;U(x_\perp)=\mathcal P\exp\!\left(ig_s\int_{-\infty}^{\infty}dx_{+}\,A_{-}(x_{+},x_\perp)\right)\in\mathrm{SU}(3),
 \qquad \mathrm{tr}\,U=\sum_{\imath=1}^{3}e^{i\theta_{\mathrm{pha},i}},\qquad \lvert\mathrm{tr}\,U\rvert\le3\;}
 $$
 
-**Standing.** $N_c=3$ imported; $A^-=A_{-,a}T_{a}$ in the fundamental; the path is the light-like line at fixed
+**Standing.** $N_c=3$ imported; $A_{-}=A_{-,a}T_{a}$ in the fundamental; the path is the light-like line at fixed
 $x_\perp$. The three phases $\theta_{\mathrm{pha},i}$ are the eigenvalues' phases.
 
 ## The Chain
@@ -36,12 +36,12 @@ $x_\perp$. The three phases $\theta_{\mathrm{pha},i}$ are the eigenvalues' phase
 transverse position is frozen over the target's length, so the coupling is evaluated on a straight light-like line.
 
 **The second link.** Summing the scatterings along the line gives the path-ordered exponential. The ordering is
-required because the fields at different $x^+$ do not commute: $[A^-(x_1),A^-(x_2)]\neq0$.
+required because the fields at different $x_{+}$ do not commute: $[A_{-}(x_1),A_{-}(x_2)]\neq0$.
 
 **The third link.** The amplitude is the Wilson line's matrix element between the parton's initial and final colour
 states; the cross section is its modulus squared, traced over the colours. So the chain ends in a trace of a product.
 
-**Why the phase is a matrix.** A single scattering gives $1+ig_s\int A^-$: the identity plus a matrix. Two scatterings
+**Why the phase is a matrix.** A single scattering gives $1+ig_s\int A_{-}$: the identity plus a matrix. Two scatterings
 give a product of two such factors, and the product's antisymmetric part is the commutator, which is the $f_{ab}$ term.
 So the second order is where the non-abelian content enters the chain.
 
@@ -53,9 +53,9 @@ The cross section's colour dependence is the eigenvalues' distribution and not a
 
 ## The Solutions
 
-**The one-scattering solution.** $U\approx1+ig_s\int A^-$: the cross section is the Born term, of order $\alpha_s$.
+**The one-scattering solution.** $U\approx1+ig_s\int A_{-}$: the cross section is the Born term, of order $\alpha_s$.
 
-**The two-scattering solution.** $U\approx1+ig_s\int A^- -\tfrac12g_s^2\int A^-(x_1)A^-(x_2)$, and the antisymmetric
+**The two-scattering solution.** $U\approx1+ig_s\int A_{-} -\tfrac12g_s^2\int A_{-}(x_1)A_{-}(x_2)$, and the antisymmetric
 part gives the commutator term of order $\alpha_s^2$. At $\alpha_s=0.2672$ that is $0.0714$: a quarter of the first
 term, and not negligible.
 
@@ -88,7 +88,7 @@ where the phase needs one exponential.
 
 ## The Effective Theory
 
-**The eikonal propagator.** A fast particle's propagator becomes $1/(k^++i\epsilon)$ in the eikonal limit, because its
+**The eikonal propagator.** A fast particle's propagator becomes $1/(k_{+}+i\epsilon)$ in the eikonal limit, because its
 transverse and minus components are negligible against its large plus component. The substitution is the effective
 theory's whole content: the particle becomes a static colour source moving at the speed of light, and its interactions
 become a phase.
@@ -158,7 +158,7 @@ invariance on its own. The line is covariant along a path, and the path is the e
 | Symbol | Meaning |
 |---|---|
 | $U(x_\perp)$ | the Wilson line at transverse position $x_\perp$ |
-| $A^-$ | the light-cone component of the field, $A_{-,a}T_{a}$ |
+| $A_{-}$ | the light-cone component of the field, $A_{-,a}T_{a}$ |
 | $\mathcal P$ | path ordering |
 | $\theta_{\mathrm{pha},i}$ | the three eigenvalue phases |
 | $N_c$ | $3$ |

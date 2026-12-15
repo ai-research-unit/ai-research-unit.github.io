@@ -53,9 +53,9 @@ Local observables in the theta vacuum are periodic in $\theta_{\mathrm{QCD}}$ wi
 
 **The electric solution.** For a point electric charge $Q_{\mathrm{tot}}$ at rest, the Maxwell equation $\partial_\mu F_{\mu\nu}=eJ_{\mathrm{em},\nu}$ gives
 $$
-F_{0i}=\frac{eQ_{\mathrm{tot}}}{4\pi r^2}\frac{x_i}{r},\qquad
-A_0=\frac{eQ_{\mathrm{tot}}}{4\pi r},\qquad
-\mathbf E=\frac{eQ_{\mathrm{tot}}}{4\pi r^2}\hat{\mathbf r}.
+F_{0i}=\frac{eQ_{\mathrm{tot}}}{r^2}\frac{x_i}{r},\qquad
+A_0=\frac{eQ_{\mathrm{tot}}}{r},\qquad
+\mathbf E=\frac{eQ_{\mathrm{tot}}}{r^2}\hat{\mathbf r}.
 $$
 The potential is the usual $1/r$ Coulomb potential. For a static source made of a quark and an antiquark the total electric charge is the sum of their charges; for a colour-singlet hadron it is an integer or fractional multiple of $e$ fixed by the quark content.
 
@@ -91,13 +91,13 @@ The classical solutions are the content of [The Classical Solutions of QCD+QED](
 
 **Abelian absence.** $\int F\wedge F=0$ on $\mathbb R^4$; hence no $\theta_{\mathrm{em}}$.
 
-**Coulomb normalisation.** $A_0=eQ_{\mathrm{tot}}/(4\pi r)$ with $\nabla^2(1/r)=-4\pi\delta^3(\mathbf r)$; the sign gives repulsion for like charges.
+**Coulomb normalisation.** $A_0=eQ_{\mathrm{tot}}/r$ with $\nabla^2(1/r)=-4\pi\delta^3(\mathbf r)$; the sign gives repulsion for like charges.
 
 **Absence of scalar solitons.** No adjoint scalar means no 't Hooft–Polyakov monopole; no scalar means no soliton in the category.
 
 ## Summary
 
-The solutions of QCD+QED are the non-abelian instantons of the colour sector, carrying integer topological charge and action $8\pi^2/g_s^2$, the theta vacuum weighting winding sectors by $e^{i\theta_{\mathrm{QCD}}\varkappa}$, and the Coulomb field of the photon with $A_0=eQ/(4\pi r)$. The photon has no instanton sector and no independent theta angle. The six quark zero modes in an instanton background connect the topological charge to the axial anomaly and make $\theta_{\mathrm{QCD}}$ physical. Colour and electric fields differ in linearity: Maxwell superposes, Yang–Mills does not.
+The solutions of QCD+QED are the non-abelian instantons of the colour sector, carrying integer topological charge and action $8\pi^2/g_s^2$, the theta vacuum weighting winding sectors by $e^{i\theta_{\mathrm{QCD}}\varkappa}$, and the Coulomb field of the photon with $A_0=eQ/r$. The photon has no instanton sector and no independent theta angle. The six quark zero modes in an instanton background connect the topological charge to the axial anomaly and make $\theta_{\mathrm{QCD}}$ physical. Colour and electric fields differ in linearity: Maxwell superposes, Yang–Mills does not.
 
 ## Extended Review: Derivation, Limits, and Consistency
 
@@ -115,7 +115,7 @@ The classical equations are best read in pairs: the colour equation is nonlinear
 
 A subtlety in the classical analysis is the difference between the colour current and the electric current. The colour current carries an adjoint index and is covariantly conserved; its conservation law contains a term with the gluon potential because the colour group is non-abelian. The electric current is a colour singlet and is ordinarily conserved because the photon has no self-interaction. When quarks are present, the same quark field contributes to both currents, so the two conservation laws are not independent at the level of the fermion equations: they are two faces of the same covariant Dirac equation. This coupling is the classical origin of mixed loop contributions such as quark loops with both gluon and photon external legs.
 
-The instanton is a finite-action solution of the Euclidean Yang–Mills equation with the field strength proportional to its dual. Its topological charge is the integral of $g_s^2G\tilde G/(32\pi^2)$, an integer that determines the winding of the gauge transformation at infinity. The theta term adds $i\theta_{\mathrm{QCD}}$ times this integer to the Euclidean action, so a configuration of charge $k$ receives weight $e^{i\theta k}$; summing over $k$ produces a periodic dependence on theta with period $2\pi$. The abelian sector has no finite-energy instanton in four-dimensional flat spacetime because the electromagnetic gauge field is not non-abelian and has no integer topological charge; a Coulomb solution is instead specified by a point charge $Q$ and potential $A_0=Q/(4\pi r)$, with field strength $F_{0i}=Q\hat r_i/(4\pi r^2)$. In the presence of a static colour source the Yang–Mills equation is nonlinear and the Coulomb-like solution is only reliable at short distances where the coupling is small; confinement changes the long-distance potential. The theta vacuum is the coherent superposition of colour gauge-field configurations weighted by $e^{i\theta k}$, and the energy depends on theta through the topological susceptibility; the abelian Coulomb field is an ordinary coherent vertex operator with no theta parameter. The article keeps the two solution types separate because they belong to different gauge factors and have different topological and infrared behaviour.
+The instanton is a finite-action solution of the Euclidean Yang–Mills equation with the field strength proportional to its dual. Its topological charge is the integral of $g_s^2G\tilde G/(32\pi^2)$, an integer that determines the winding of the gauge transformation at infinity. The theta term adds $i\theta_{\mathrm{QCD}}$ times this integer to the Euclidean action, so a configuration of charge $k$ receives weight $e^{i\theta k}$; summing over $k$ produces a periodic dependence on theta with period $2\pi$. The abelian sector has no finite-energy instanton in four-dimensional flat spacetime because the electromagnetic gauge field is not non-abelian and has no integer topological charge; a Coulomb solution is instead specified by a point charge $Q$ and potential $A_0=eQ/r$, with field strength $F_{0i}=eQ\hat r_i/r^2$. In the presence of a static colour source the Yang–Mills equation is nonlinear and the Coulomb-like solution is only reliable at short distances where the coupling is small; confinement changes the long-distance potential. The theta vacuum is the coherent superposition of colour gauge-field configurations weighted by $e^{i\theta k}$, and the energy depends on theta through the topological susceptibility; the abelian Coulomb field is an ordinary coherent vertex operator with no theta parameter. The article keeps the two solution types separate because they belong to different gauge factors and have different topological and infrared behaviour.
 
 ### Consistency Audit
 
@@ -136,7 +136,7 @@ The third check is dimensional and covariance. The density has mass dimension fo
 
 ### Worked Checks and Exercises
 
-1. **Counting check.** The instanton has integer topological charge and action contribution $i\theta_{\mathrm{QCD}}k$; the Coulomb field has charge $Q$ and $F_{0i}=Q\hat r_i/(4\pi r^2)$, with no theta dependence. Reproduce the count from the terms displayed in the article and explain why the derived scale $\Lambda_{\mathrm{QCD}}$, the group constant $N_c=3$, and the normalisation constants are not parameters.
+1. **Counting check.** The instanton has integer topological charge and action contribution $i\theta_{\mathrm{QCD}}k$; the Coulomb field has charge $Q$ and $F_{0i}=eQ\hat r_i/r^2$, with no theta dependence. Reproduce the count from the terms displayed in the article and explain why the derived scale $\Lambda_{\mathrm{QCD}}$, the group constant $N_c=3$, and the normalisation constants are not parameters.
 2. **Limit check.** Set $g_s=0$: instantons and the theta vacuum disappear, leaving the Coulomb field of the abelian sector. Set $e=0$: the Coulomb field disappears, leaving the colour instanton and theta vacuum. Identify which terms disappear and which discrete labels remain, then compare with the corresponding QCD, QED, or free-layer article.
 3. **Boundary and review check.** Verify that no retained equation contains a scalar, weak boson, neutrino, Yukawa, or flavour-mixing entry. If a sentence mentions such an object, it must be stating only what is deleted or comparing with the Standard Model parent.
 

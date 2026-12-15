@@ -1,5 +1,8 @@
 # __Origin of the Model: The Strong-Electromagnetic Projection and the Deletion of the Weak Sector__
 
+**Coupling convention.** The corpus unrationalized charges satisfy $e^2=\alpha_u$ and $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$. The rationalized amplitude couplings used in the mass, decay, vertex and gauge-self-interaction displays are $\hat e=2\sqrt2\pi e$, $\hat g=2\sqrt2\pi g$, $\hat g_{\mathrm Y}=2\sqrt2\pi g_{\mathrm Y}$, with $\hat e=\hat g\sin\theta_W=\hat g_{\mathrm Y}\cos\theta_W$. At $M_Z$: $e=0.03527$, $g=0.07335$, $g_{\mathrm Y}=0.04022$ and $\hat e=0.31339$, $\hat g=0.65174$, $\hat g_{\mathrm Y}=0.35742$.
+
+
 ----> <a href="../articles_physics_simplified/origin-of-the-model-the-strong-electromagnetic-projection-and-the-deletion-of-the-weak-sector_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
@@ -23,7 +26,7 @@ The deletions are collected in one table so that the boundary is explicit.
 
 | Deleted object | Reason for deletion | Parameters removed with it |
 |---|---|---|
-| $W^\pm_\mu$ | weak charged bosons, no $\mathrm{SU}(2)_L$ factor survives | $g$ |
+| $W_{\pm,\mu}$ | weak charged bosons, no $\mathrm{SU}(2)_L$ factor survives | $g$ |
 | $Z_\mu$ | neutral weak boson; the mixing angle $\theta_W$ belongs to the deleted sector | $g$, $g_{\mathrm Y}$, $\theta_W$ |
 | weak charged-current and neutral-current vertices | require the deleted bosons | — |
 | scalar doublet $H$ | the scalar is an $\mathrm{SU}(2)_L$ object; no scalar survives | $v$, $m_h$, $\lambda$ |
@@ -107,7 +110,7 @@ The biquaternion dictionary for the retained Dirac kinetic term is the same as i
 
 **The representation check.** Each quark transforms as $(\mathbf 3,Q_f)$ with $Q_f=+\tfrac23$ or $-\tfrac13$; each charged lepton as $(\mathbf 1,-1)$; each gluon as $(\mathbf 8,0)$; the photon as $(\mathbf 1,0)$. All are consistent with a direct product group.
 
-**The no-forbidden-content check.** No term of the retained density contains $W^\pm$, $Z$, the scalar doublet, a Yukawa coupling, a neutrino, or a CKM entry. The only appearances of those names in this category are statements of deletion, as in the table above.
+**The no-forbidden-content check.** No term of the retained density contains $W_{\pm}$, $Z$, the scalar doublet, a Yukawa coupling, a neutrino, or a CKM entry. The only appearances of those names in this category are statements of deletion, as in the table above.
 
 ## Summary
 

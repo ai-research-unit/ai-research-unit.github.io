@@ -33,18 +33,18 @@ $$
 The four idempotents correspond to the four Bell states
 
 $$
-|\tilde{Ξ}_\rangle,\quad |Ξ^{+}\rangle,\quad |Ξ^{-}\rangle,\quad |\tilde{Ξ}_\rangle
+|\tilde{Ξ}_\rangle,\quad |Ξ_{+}\rangle,\quad |Ξ_{-}\rangle,\quad |\tilde{Ξ}_\rangle
 $$
 
-according to the sign pattern $\epsilon$; the companion article fixes the correspondence. The resource shared by Alice and Bob is one of these, conventionally $\tilde\Pi_{\mathrm{id},Ξ^+}$.
+according to the sign pattern $\epsilon$; the companion article fixes the correspondence. The resource shared by Alice and Bob is one of these, conventionally $\tilde\Pi_{\mathrm{id},Ξ_{+}}$.
 
 ### The resource as an element of the algebra
 
-The state $\tilde\Pi_{\mathrm{id},Ξ^+}$ has the following properties, all used in the protocol:
+The state $\tilde\Pi_{\mathrm{id},Ξ_{+}}$ has the following properties, all used in the protocol:
 
-- it is **pure**, $\tilde\Pi_{\mathrm{id},Ξ^+}^2 = \tilde\Pi_{\mathrm{id},Ξ^+}$, and positive, with trace one;
-- it is **maximally entangled**: its partial traces are both maximally mixed, $\mathrm{Tr}_B \tilde\Pi_{\mathrm{id},Ξ^+} = \mathrm{Tr}_A \tilde\Pi_{\mathrm{id},Ξ^+} = \tfrac12 e_t$;
-- it is a **maximal-uncertainty** state with respect to every local basis: the reduced state of either qubit alone carries no information, $2\,\mathrm{Sc}\bigl(\tilde\Pi_{\mathrm{id}}(\vec u)\,\mathrm{Tr}_B \tilde\Pi_{\mathrm{id},Ξ^+}\bigr) = \tfrac12$ for every direction $\vec u$.
+- it is **pure**, $\tilde\Pi_{\mathrm{id},Ξ_{+}}^2 = \tilde\Pi_{\mathrm{id},Ξ_{+}}$, and positive, with trace one;
+- it is **maximally entangled**: its partial traces are both maximally mixed, $\mathrm{Tr}_B \tilde\Pi_{\mathrm{id},Ξ_{+}} = \mathrm{Tr}_A \tilde\Pi_{\mathrm{id},Ξ_{+}} = \tfrac12 e_t$;
+- it is a **maximal-uncertainty** state with respect to every local basis: the reduced state of either qubit alone carries no information, $2\,\mathrm{Sc}\bigl(\tilde\Pi_{\mathrm{id}}(\vec u)\,\mathrm{Tr}_B \tilde\Pi_{\mathrm{id},Ξ_{+}}\bigr) = \tfrac12$ for every direction $\vec u$.
 
 The last property is what makes the protocol worth performing: **Alice's half, on its own, contains no information about anything**, so all the transmitted information must be created by her local operation and revealed only by Bob's joint measurement. This is the operational meaning of maximal entanglement in the algebra.
 
@@ -63,7 +63,7 @@ $$
 Each is $*$-unitary, $\vec e_{\imath}\,\vec e_{\imath}^{*} = \vec e_{\imath}(-\vec e_{\imath}) = e_t$, and Hermitian up to the central $i$; each acts on the state by
 
 $$
-\boxed{\;\tilde{Ϛ}_{\Psi} = \tilde\Pi_{\mathrm{id},Ξ^+} \ \longmapsto\ (\vec e_{\imath}\otimes e_t)\,\tilde{Ϛ}_{\Psi}\,(\vec e_{\imath}\otimes e_t)^{*}\;}.
+\boxed{\;\tilde{Ϛ}_{\Psi} = \tilde\Pi_{\mathrm{id},Ξ_{+}} \ \longmapsto\ (\vec e_{\imath}\otimes e_t)\,\tilde{Ϛ}_{\Psi}\,(\vec e_{\imath}\otimes e_t)^{*}\;}.
 $$
 
 Because $\vec e_{\imath}$ is a unit quaternion, the map is an inner automorphism of the first factor tensored with the identity on the second: it is a **local $*$-unitary of the algebra**, and it preserves the spectrum, the trace, and the idempotency of the state.
@@ -74,10 +74,10 @@ Conjugation by $\vec e_{\imath}\otimes e_t$ permutes the four Bell idempotents. 
 
 | $\text{operation}$ | $\text{state received by Bob}$ |
 |---|---|
-| $e_t\ \ (I)$ | $\tilde\Pi_{\mathrm{id},Ξ^+}$ |
-| $\vec e_x\ \ (\sigma_1)$ | $\tilde\Pi_{\mathrm{id},\mathrm{sp}^+}$ |
-| $\vec e_y\ \ (\sigma_2)$ | $\tilde\Pi_{\mathrm{id},\mathrm{sp}^-}$ |
-| $\vec e_z\ \ (\sigma_3)$ | $\tilde\Pi_{\mathrm{id},Ξ^-}$ |
+| $e_t\ \ (I)$ | $\tilde\Pi_{\mathrm{id},Ξ_{+}}$ |
+| $\vec e_x\ \ (\sigma_1)$ | $\tilde\Pi_{\mathrm{id},\mathrm{sp}_{+}}$ |
+| $\vec e_y\ \ (\sigma_2)$ | $\tilde\Pi_{\mathrm{id},\mathrm{sp}_{-}}$ |
+| $\vec e_z\ \ (\sigma_3)$ | $\tilde\Pi_{\mathrm{id},Ξ_{-}}$ |
 
 so that the four operations produce the four distinct Bell states, one for each. The map $k\mapsto$ (Bell state) is a bijection of the four-element encoding set onto the four-element Bell basis: the encoding is the **regular action** of the Klein four-group on its own elements, a sharply transitive abelian group of permutations. Each operation acts as an involution, since conjugation by $\vec e_{\imath}$ twice is conjugation by the central element $\vec e_{\imath}^2 = -e_t$, which is trivial; the codeword is the group element Alice applied.
 
@@ -86,7 +86,7 @@ so that the four operations produce the four distinct Bell states, one for each.
 The crucial property for decoding is that the four codewords are mutually orthogonal:
 
 $$
-\boxed{\;4\,\mathrm{Sc}\bigl(\tilde\Pi_{\mathrm{id},Ξ^+}\tilde\Pi_{\mathrm{id},\mathrm{sp}^+}\bigr) = 4\,\mathrm{Sc}\bigl(\tilde\Pi_{\mathrm{id},Ξ^+}\tilde\Pi_{\mathrm{id},\mathrm{sp}^-}\bigr) = 4\,\mathrm{Sc}\bigl(\tilde\Pi_{\mathrm{id},Ξ^+}\tilde\Pi_{\mathrm{id},Ξ^-}\bigr) = 0\;},
+\boxed{\;4\,\mathrm{Sc}\bigl(\tilde\Pi_{\mathrm{id},Ξ_{+}}\tilde\Pi_{\mathrm{id},\mathrm{sp}_{+}}\bigr) = 4\,\mathrm{Sc}\bigl(\tilde\Pi_{\mathrm{id},Ξ_{+}}\tilde\Pi_{\mathrm{id},\mathrm{sp}_{-}}\bigr) = 4\,\mathrm{Sc}\bigl(\tilde\Pi_{\mathrm{id},Ξ_{+}}\tilde\Pi_{\mathrm{id},Ξ_{-}}\bigr) = 0\;},
 $$
 
 and likewise among all pairs, with the diagonal equal to one. Orthogonal states are perfectly distinguishable, so a single measurement on Bob's two qubits can identify the codeword with certainty. This is why the protocol transmits two bits and not merely one: the four codewords live in a four-dimensional space and are orthogonal there, while any four states confined to a single qubit could not be.
@@ -99,7 +99,7 @@ $$
 4\,\mathrm{Sc}\bigl(U\tilde\Pi_{\mathrm{id}} U^{*}\bigr) = 4\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id}}) = 1 .
 $$
 
-Hence the image of $\tilde\Pi_{\mathrm{id},Ξ^+}$ is again a rank-one idempotent, i.e. again a pure state, and since the local $*$-unitary preserves the algebra it maps the Bell basis into itself. The four images $\vec e_{\imath}\otimes e_t$ acting on the resource exhaust the Bell idempotents because the conjugation action of the group $Q_8/\{\pm e_t\}\cong\mathbb{Z}_2\times\mathbb{Z}_2$ on the four-element Bell basis is transitive: the stabilizer of any Bell idempotent in this action is trivial, so the orbit has four elements, one for each coset. This is the algebraic reason no fifth codeword is available and no third bit can be sent: the orbit of the resource under the local group has exactly four elements.
+Hence the image of $\tilde\Pi_{\mathrm{id},Ξ_{+}}$ is again a rank-one idempotent, i.e. again a pure state, and since the local $*$-unitary preserves the algebra it maps the Bell basis into itself. The four images $\vec e_{\imath}\otimes e_t$ acting on the resource exhaust the Bell idempotents because the conjugation action of the group $Q_8/\{\pm e_t\}\cong\mathbb{Z}_2\times\mathbb{Z}_2$ on the four-element Bell basis is transitive: the stabilizer of any Bell idempotent in this action is trivial, so the orbit has four elements, one for each coset. This is the algebraic reason no fifth codeword is available and no third bit can be sent: the orbit of the resource under the local group has exactly four elements.
 
 ## Decoding
 
@@ -139,7 +139,7 @@ $$
 
 the maximum being attained by the protocol above. Two features of this statement belong in the framework's terms.
 
-- The resource is the **maximally entangled idempotent** $\tilde\Pi_{\mathrm{id},Ξ^+}$, whose reduced states are maximally mixed. A less entangled resource gives less; a product state gives no advantage, and then the capacity reduces to the Holevo bound of one bit.
+- The resource is the **maximally entangled idempotent** $\tilde\Pi_{\mathrm{id},Ξ_{+}}$, whose reduced states are maximally mixed. A less entangled resource gives less; a product state gives no advantage, and then the capacity reduces to the Holevo bound of one bit.
 - The resource is **consumed**. After one use of the protocol Alice's qubit has been transmitted and both halves of the pair are in Bob's possession, so no entanglement remains distributed between the two parties; a fresh Bell pair must be shared before the protocol can be run again. The protocol uses up one ebit per two bits transmitted.
 
 ### The one-bit ceiling without the resource
@@ -164,7 +164,7 @@ The capacity formula is standard (the Bennett–Shor–Smolin–Thapliyal formul
 
 All the algebraic claims above were verified by direct computation in the tensor-product algebra.
 
-**The four encoded states.** Starting from the Bell idempotent $\tilde\Pi_{\mathrm{id},Ξ^+}$ and conjugating by $e_t\otimes e_t$, $\vec e_x\otimes e_t$, $\vec e_y\otimes e_t$, $\vec e_z\otimes e_t$, the four resulting states were computed as $4\times4$ matrices and identified by their overlaps with the four Bell states. The results are exactly the table above: $e_t\to|Ξ^{+}\rangle$, $\vec e_x\to|\tilde{Ξ}_\rangle$, $\vec e_y\to|\tilde{Ξ}_\rangle$, $\vec e_z\to|Ξ^{-}\rangle$, each with overlap one and zero overlap with the other three.
+**The four encoded states.** Starting from the Bell idempotent $\tilde\Pi_{\mathrm{id},Ξ_{+}}$ and conjugating by $e_t\otimes e_t$, $\vec e_x\otimes e_t$, $\vec e_y\otimes e_t$, $\vec e_z\otimes e_t$, the four resulting states were computed as $4\times4$ matrices and identified by their overlaps with the four Bell states. The results are exactly the table above: $e_t\to|Ξ_{+}\rangle$, $\vec e_x\to|\tilde{Ξ}_\rangle$, $\vec e_y\to|\tilde{Ξ}_\rangle$, $\vec e_z\to|Ξ_{-}\rangle$, each with overlap one and zero overlap with the other three.
 
 **Orthogonality.** The pairwise overlaps of the four encoded states were computed and found to be $\delta_{\epsilon,\epsilon_{\mathrm{alt}}}$: the codewords are orthogonal, and the Bell measurement distinguishes them with probability one.
 
@@ -238,10 +238,10 @@ The two projectors $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u_{\mathrm
 
 ## Summary
 
-Superdense coding transmits two classical bits by sending one qubit, given a shared maximally entangled pair. In the biquaternion framework the resource is a Bell idempotent $\tilde\Pi_{\mathrm{id},Ξ^+}$ of the two-qubit algebra $\mathbb{B}\otimes\mathbb{B}$, whose partial traces are both maximally mixed; the encoding is conjugation on one factor by the four unit quaternions $e_t,\vec e_x,\vec e_y,\vec e_z$, i.e. by the Pauli operations $I,\sigma_1,\sigma_2,\sigma_3$ up to central phase, which permute the four Bell idempotents as
+Superdense coding transmits two classical bits by sending one qubit, given a shared maximally entangled pair. In the biquaternion framework the resource is a Bell idempotent $\tilde\Pi_{\mathrm{id},Ξ_{+}}$ of the two-qubit algebra $\mathbb{B}\otimes\mathbb{B}$, whose partial traces are both maximally mixed; the encoding is conjugation on one factor by the four unit quaternions $e_t,\vec e_x,\vec e_y,\vec e_z$, i.e. by the Pauli operations $I,\sigma_1,\sigma_2,\sigma_3$ up to central phase, which permute the four Bell idempotents as
 
 $$
-\boxed{\;e_t \to \tilde\Pi_{\mathrm{id},Ξ^+}, \quad \vec e_x \to \tilde\Pi_{\mathrm{id},\mathrm{sp}^+}, \quad \vec e_y \to \tilde\Pi_{\mathrm{id},\mathrm{sp}^-}, \quad \vec e_z \to \tilde\Pi_{\mathrm{id},Ξ^-} ;\;}
+\boxed{\;e_t \to \tilde\Pi_{\mathrm{id},Ξ_{+}}, \quad \vec e_x \to \tilde\Pi_{\mathrm{id},\mathrm{sp}_{+}}, \quad \vec e_y \to \tilde\Pi_{\mathrm{id},\mathrm{sp}_{-}}, \quad \vec e_z \to \tilde\Pi_{\mathrm{id},Ξ_{-}} ;\;}
 $$
 
 and the decoding is the joint measurement of the commuting stabilizers $S_1 = -\vec e_x\otimes \vec e_x$ and $S_3 = -\vec e_z\otimes \vec e_z$, whose joint eigenbasis is the Bell basis. The four codewords are mutually orthogonal, $2\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id},\epsilon} \tilde\Pi_{\mathrm{id},\epsilon_{\mathrm{alt}}}) = \delta_{\epsilon,\epsilon_{\mathrm{alt}}}$, so the measurement identifies the message with certainty, and the encoding set has four elements, giving $\log_2 4 = 2$ bits. Without the shared entanglement a qubit carries at most $\log_2 2 = 1$ bit (the Holevo bound); the pair doubles the capacity, the entanglement-assisted capacity of the noiseless qubit channel being $2$ bits, and the resource is consumed in the process. The protocol is the algebraic statement that the encoding group acts regularly on the Bell idempotent basis; it is the dual of quantum teleportation.
@@ -254,7 +254,7 @@ and the decoding is the joint measurement of the commuting stabilizers $S_1 = -\
 | $e_t=1,\vec e_x,\vec e_y,\vec e_z$ | Quaternion units; unit quaternions act as local unitaries |
 | $i$ | Central scalar imaginary |
 | $\tilde\Pi_{\mathrm{id},\epsilon}$ | Bell idempotents (idempotent basis) |
-| $\tilde\Pi_{\mathrm{id},Ξ^+}$ | Shared resource (maximally entangled) |
+| $\tilde\Pi_{\mathrm{id},Ξ_{+}}$ | Shared resource (maximally entangled) |
 | $\epsilon = (\epsilon_1,\epsilon_2,\epsilon_3)$, $\epsilon_1\epsilon_2\epsilon_3=+1$ | Bell sign pattern; $\epsilon_{\mathrm{alt}}$ denotes a second one |
 | $S_1 = -\vec e_x\otimes \vec e_x$, $S_3 = -\vec e_z\otimes \vec e_z$ | Stabilizer observables (decoding) |
 | $S_1\tilde\Pi_{\mathrm{id},\epsilon} = -\epsilon_1\tilde\Pi_{\mathrm{id},\epsilon}$, $S_3\tilde\Pi_{\mathrm{id},\epsilon}=-\epsilon_3\tilde\Pi_{\mathrm{id},\epsilon}$ | Joint eigenvalues |

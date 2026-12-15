@@ -32,7 +32,7 @@ Two further facts about the rule, both used below.
 
 ## 2. The content, and the two derivatives
 
-In the broken phase: twelve connections $A_{a,\imath}$ — the eight gluons and the photon, which sit in the adjoint of the unbroken $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{\mathrm{em}}$, plus the four real components of the broken $\mathrm{SU}(2)$ that become $W^{\pm}$ and $Z$; sixteen Weyl fields in two copies of $\mathbf 4\oplus\bar{\mathbf 4}$; and one complex doublet $H$ with four real components, three of which are the longitudinal modes of the $W$ and $Z$.
+In the broken phase: twelve connections $A_{a,\imath}$ — the eight gluons and the photon, which sit in the adjoint of the unbroken $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{\mathrm{em}}$, plus the four real components of the broken $\mathrm{SU}(2)$ that become $W_{\pm}$ and $Z$; sixteen Weyl fields in two copies of $\mathbf 4\oplus\bar{\mathbf 4}$; and one complex doublet $H$ with four real components, three of which are the longitudinal modes of the $W$ and $Z$.
 
 The two covariant derivatives:
 
@@ -127,7 +127,7 @@ Separate kinetic term from potential: the frame treats them completely different
 **Flat, kinetic.**
 
 $$
-\mathcal L_{0}^{\mathrm{kin}}=\sum_{\mu}\big(D_{\mu}H\big)^{\dagger}\big(D_{\mu}H\big),
+\mathcal L_{\mathrm{kin},0}=\sum_{\mu}\big(D_{\mu}H\big)^{\dagger}\big(D_{\mu}H\big),
 \qquad
 D_{\mu}H=\Big(\partial_{\mu}+ig\tau_{a}W_{a,\mu}+ig_{Y}YB_{\mu}\Big)H.
 $$
@@ -135,7 +135,7 @@ $$
 **On a frame, kinetic.**
 
 $$
-\mathcal L_{0}^{\mathrm{kin}}=-\tfrac12\sum_{\imath\jmath}G_{\imath\jmath}\big(D_{\imath}H\big)^{\dagger}\big(D_{\jmath}H\big).
+\mathcal L_{\mathrm{kin},0}=-\tfrac12\sum_{\imath\jmath}G_{\imath\jmath}\big(D_{\imath}H\big)^{\dagger}\big(D_{\jmath}H\big).
 $$
 
 **What changed.** One inverse Gram matrix per derivative, and no spin connection. $H$ is a Lorentz scalar: under a local Lorentz rotation it does not transform, so there is nothing for $\vec\Gamma_{\imath}$ to correct. Writing a spin connection into $D_{\imath}H$ is an error that is invisible only in an orthonormal frame, where the connection vanishes.
@@ -325,11 +325,11 @@ The gauge currents behave the same way with one distinction worth keeping. A non
 
 The two writings are the same theory, and the difference between them is the cosmological-constant problem in miniature: the depth of the Higgs potential is either a stress of the vacuum or a constant in the gravitational action. Above $M_{\mathrm{VR}}$ this ambiguity does not arise, because $V(0)=0$ in both forms and the vacuum's classical stress is zero either way. That is the structural difference between the phases — below, the zero is a choice of where to put a constant; above, it is a property of the potential.
 
-**The quantum vacuum, and the failure that is quantitative rather than interpretive.** The zero-point sums contribute $\pi\Lambda_{\mathrm{cut}}^{4}/2$ per bosonic degree of freedom, and against the measured $\rho_{\Lambda}=2.90\times10^{-125}$:
+**The quantum vacuum, and the failure that is quantitative rather than interpretive.** The zero-point sums contribute $\Lambda_{\mathrm{cut}}^{4}/(16\pi^{2})$ per bosonic degree of freedom, and against the measured $\rho_{\Lambda}=2.90\times10^{-125}$:
 
 | cutoff | excess |
 |---|---|
-| Planck, $1$ | $5.5\times10^{120}$ |
+| Planck, $1$ | $2.2\times10^{122}$ |
 | electroweak, $8.05\times10^{-18}$ | $9.1\times10^{53}$ |
 | QCD, $6.54\times10^{-21}$ | $4.0\times10^{41}$ |
 

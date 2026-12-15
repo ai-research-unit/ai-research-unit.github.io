@@ -1,5 +1,8 @@
 # __The Muon at $\gamma=29.3$: One Coordinate, Two Verdicts__
 
+**Coupling convention.** The corpus unrationalized charges satisfy $e^2=\alpha_u$ and $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$. The rationalized amplitude couplings used in the mass, decay, vertex and gauge-self-interaction displays are $\hat e=2\sqrt2\pi e$, $\hat g=2\sqrt2\pi g$, $\hat g_{\mathrm Y}=2\sqrt2\pi g_{\mathrm Y}$, with $\hat e=\hat g\sin\theta_W=\hat g_{\mathrm Y}\cos\theta_W$. At $M_Z$: $e=0.03527$, $g=0.07335$, $g_{\mathrm Y}=0.04022$ and $\hat e=0.31339$, $\hat g=0.65174$, $\hat g_{\mathrm Y}=0.35742$.
+
+
 ----> <a href="../articles_physics_simplified/the-muon-at-gamma-29-3-one-coordinate-two-verdicts_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
@@ -33,7 +36,7 @@ where the second term is the Thomas-precession/electric-field term. At $\gamma=2
 
 The weak contribution to $a_\mu$ is a one-loop effect of the electroweak gauge bosons and the Higgs; in the Electroweak Model it is computable from the $W,Z,h$ couplings and is small compared with the QED Schwinger term $\alpha_u$. The absence of a colour gauge sector removes the QCD correction to the hadronic vacuum polarization from the model itself; hadronic effects enter only through the effective low-energy description, not through gluon loops in this category. There is no colour contribution to $a_\mu$ in the model's own loop expansion.
 
-At $\gamma=29.3$, the coordinate $\omega_a$ is the same in the lab and in the rest-frame description after the kinematic Thomas transformation; the "two verdicts" are not two different physical results from one measurement but the two interpretational sides: the kinematic Thomas half is fixed by $\gamma$ and cancels in the magic ring, while the dynamical anomalous moment is the quantity compared with the electroweak prediction. The tree-level electroweak result is $a_\mu^{\mathrm{EW}}=0$ (tree-level $g=2$); the nonzero value is loop-induced.
+At $\gamma=29.3$, the coordinate $\omega_a$ is the same in the lab and in the rest-frame description after the kinematic Thomas transformation; the "two verdicts" are not two different physical results from one measurement but the two interpretational sides: the kinematic Thomas half is fixed by $\gamma$ and cancels in the magic ring, while the dynamical anomalous moment is the quantity compared with the electroweak prediction. The tree-level electroweak result is $a_{\mathrm{EW},\mu}=0$ (tree-level $g=2$); the nonzero value is loop-induced.
 
 Checks: magic $\gamma=\sqrt{1+1/a_\mu}\simeq29.3$; $\omega_a=a_\mu eB/m_\mu$; electric term vanishes at magic $\gamma$; tree-level $g=2$; electroweak and QED contributions are loop-level; no colour loop or colour contribution; one coordinate $\omega_a$ compared with prediction.
 
@@ -69,15 +72,15 @@ The ledger records what the article counts and how each item enters the action.
 |---|---|---|---|
 | gauge connections | $W_{1},W_{2},W_{3},B$ (four real vectors) | none | kept |
 | fermion species | six quark flavours and six lepton flavours | multiplicity $3$ on quarks only | kept |
-| scalar doublet | $H=(H^+,H^0)^T$, $Y=1/2$ | none | kept |
+| scalar doublet | $H=(H_{+},H_{0})^T$, $Y=1/2$ | none | kept |
 | parameters | $g,g_{\mathrm Y},v,m_h$, nine fermion masses, four CKM parameters | none | $17$ total |
 | colour connection, colour vertex, $\theta_{\mathrm{QCD}}$ | absent | colour not gauged | deleted from the parent |
 
 Applied to this article, the ledger gives: One Coordinate, Two Verdicts is counted with the same four gauge connections, twelve fermion species, one doublet and colour multiplicity three on quarks; no colour connection is present.
 
-The count of parameters is stable under the choice of basis. One may use $(g,g_{\mathrm Y},v,m_h)$ or the equivalent broken-phase set $(e,M_W,M_Z,m_h)$ together with the tree-level relations $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$, $M_W=gv/2$ and $M_Z=M_W/\cos\theta_W$. The nine fermion masses and the four CKM parameters are common to both bases. A reader who changes basis must not add a parameter: the bases are invertible at tree level.
+The count of parameters is stable under the choice of basis. One may use $(g,g_{\mathrm Y},v,m_h)$ or the equivalent broken-phase set $(e,M_W,M_Z,m_h)$ together with the tree-level relations $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$, $M_W=\hat g\,v/2$ and $M_Z=M_W/\cos\theta_W$. The nine fermion masses and the four CKM parameters are common to both bases. A reader who changes basis must not add a parameter: the bases are invertible at tree level.
 
-The signs in the ledger follow from the covariant derivative $D_\mu=\partial_\mu-ig\tau_{a}W_{a,\mu}/2-ig_{\mathrm Y}YB_\mu$. The $\mathrm{SU}(2)_L$ generator is $T_{a}=\tau_{a}/2$ and the charge is $Q=T_3+Y$. In the broken basis the photon couples to $eQ$, the $Z$ to $g(T_3-\sin^2\theta_WQ)/\cos\theta_W$, and the $W^\pm$ to $g/\sqrt2$ acting on left-handed doublets. The quark current carries the extra factor three in the sum over degenerate colour copies; it carries no colour matrix.
+The signs in the ledger follow from the covariant derivative $D_\mu=\partial_\mu-ig\tau_{a}W_{a,\mu}/2-ig_{\mathrm Y}YB_\mu$. The $\mathrm{SU}(2)_L$ generator is $T_{a}=\tau_{a}/2$ and the charge is $Q=T_3+Y$. In the broken basis the photon couples to $eQ$, the $Z$ to $g(T_3-\sin^2\theta_WQ)/\cos\theta_W$, and the $W_{\pm}$ to $g/\sqrt2$ acting on left-handed doublets. The quark current carries the extra factor three in the sum over degenerate colour copies; it carries no colour matrix.
 
 ## Limits and Special Cases
 The article's statement is stable under the standard limiting operations of the category, and each limit removes a definite piece.
@@ -115,7 +118,7 @@ The article does not derive the numerical values of the couplings or masses; it 
 | $\theta_W$ | weak mixing angle, $\tan\theta_W=g_{\mathrm Y}/g$ |
 | $H$, $v$ | scalar doublet and vacuum value, $v^2=\mu^2/\lambda$ |
 | $Q_L,u_R,d_R,L_L,e_R$ | chiral fermion fields; quark rows carry colour multiplicity $3$ |
-| $Y^u,Y^d,Y^e$ | three $3\times3$ Yukawa matrices |
+| $Y_{u},Y_{d},Y_{e}$ | three $3\times3$ Yukawa matrices |
 | $n_f$ | colour multiplicity, $3$ for quarks and $1$ for leptons |
 
 ## Summary

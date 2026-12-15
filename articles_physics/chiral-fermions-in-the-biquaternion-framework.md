@@ -1,4 +1,6 @@
 # __Chiral Fermions in the Biquaternion Framework__
+**Charge convention.** Charges are dimensionless Original Planck charges with $\epsilon_0=1$; the elementary charge magnitude is $e^{2}=\alpha_u=1/861.023$, the Coulomb potential is $e/r$, the force is $e_1e_2/r^2$, and the electron carries $-e$. The charge/coupling letter $q$ is signed as stated on the page: $q=Qe$ where the page uses the electric-charge sign, and $q=-Qe$ where it uses the opposite coupling sign.
+
 
 ----> <a href="../articles_physics_simplified/chiral-fermions-in-the-biquaternion-framework_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
@@ -9,8 +11,8 @@ A **chiral fermion** is a fermion whose left and right parts carry *inequivalent
 
 This article asks what the biquaternion framework, in the notation of the companion articles, supplies for that structure. The presentation is organized around one question — *can the framework distinguish the two parts in a connection interaction?* — and the answer is split, at the outset, into the three categories the corpus uses.
 
-- **Established, and recomputed below.** The state of a fermion is an element of $\mathbb{B}$, and its chirality is a side, of which the subscript records the two values. The values are read from one basis operator, $\xi=-iR_{\mathrm{axf},\vec e_z}$ — a pure right multiplier, hence an example of the right slot — which carries the $L$ part to minus itself and the $R$ part to plus itself. The mass bilinear of the corpus pairs one part of each value and vanishes on an element of one value. A *chiral* abelian local symmetry with independent charges $ϙ_L,ϙ_R$ is consistent: the action $Q\mapsto Qb$ by the charge element $b=\tfrac{ϙ_L+ϙ_R}{2}e_t-\tfrac{i}{2}(ϙ_R-ϙ_L)\vec e_z$ multiplies the two parts by the two charges, the covariant derivative is covariant for arbitrary charges, and the curvature is $2\pi iF_{\imath\jmath}Qb$. The mass bilinear is invariant if and only if $ϙ_L=ϙ_R$: a chiral fermion cannot carry a bare Dirac mass.
-- **Established from the read list, and sharpened here.** The symmetry group of the biquaternionic abelian minimal coupling is the $*$-unitary part of the centre $\mathbb{B}_{C}$. A group drawn from the centre multiplies the two values alike, so it assigns them equal charges: it is vector-like and cannot be chiral. A chiral abelian group needs a right multiplication by an element off the centre, and $b$ is that element whenever $ϙ_L\neqϙ_R$ — the structure whose algebraic status the connection article leaves open.
+- **Established, and recomputed below.** The state of a fermion is an element of $\mathbb{B}$, and its chirality is a side, of which the subscript records the two values. The values are read from one basis operator, $\xi=-iR_{\mathrm{axf},\vec e_z}$ — a pure right multiplier, hence an example of the right slot — which carries the $L$ part to minus itself and the $R$ part to plus itself. The mass bilinear of the corpus pairs one part of each value and vanishes on an element of one value. A *chiral* abelian local symmetry with independent charges $q_L,q_R$ is consistent: the action $Q\mapsto Qb$ by the charge element $b=\tfrac{q_L+q_R}{2}e_t-\tfrac{i}{2}(q_R-q_L)\vec e_z$ multiplies the two parts by the two charges, the covariant derivative is covariant for arbitrary charges, and the curvature is $2\pi iF_{\imath\jmath}Qb$. The mass bilinear is invariant if and only if $q_L=q_R$: a chiral fermion cannot carry a bare Dirac mass.
+- **Established from the read list, and sharpened here.** The symmetry group of the biquaternionic abelian minimal coupling is the $*$-unitary part of the centre $\mathbb{B}_{C}$. A group drawn from the centre multiplies the two values alike, so it assigns them equal charges: it is vector-like and cannot be chiral. A chiral abelian group needs a right multiplication by an element off the centre, and $b$ is that element whenever $q_L\neqq_R$ — the structure whose algebraic status the connection article leaves open.
 - **Gap, left visible.** The algebra's real structure $\flat=-{}^{*}$ supplies the shape of a conjugate pairing with the quantum numbers of a Majorana-type mass, but the single-field equation built on it is not a physical mass: its central-phase plane waves sit on the spacelike locus (the companion *Antilinear Structure and the Two Kinds of Mass* shows this). The operation that exchanges the two values is the coefficient bar, and a physical Majorana pairing must be built on a conjugation of that kind. The parent's own mass term is the linear chiral pair, through which the continuous central phase passes and which conserves the vector $\mathrm{U}(1)$; it is not the antilinear pairing. Whether a given fermion uses the bar is the question of the companion *The Neutrino and Majorana Fermions in Biquaternionic Form*. It is recorded here only for its consequence: the framework's vector-like structure and the real structure's antilinear pairing do not naturally meet.
 
 The article is organized as follows. The next section recalls what operator chirality is, fixes the two components of the pair and what they cost, and separates the value from the eight objects it is routinely attached to. The section after that writes the chiral local symmetry on the element and derives the mass selection rule. A section then determines what the algebra's centre supplies, and why it is vector-like; a section treats the mass term and the algebra's real structure; a section records an external reading of the Majorana condition and the spacetime signs; and a section separates the two values from the material/informational sector split, and what the framework supplies from what it only transcribes. Open questions close the argument, and a last section writes out the matrix display of the five frame basis operators once, for comparison with the literature.
@@ -49,10 +51,10 @@ a **pure right multiplier**: it multiplies on the right by the third unit, with 
 
 ## Chiral Local Symmetry on the Element
 
-**The charge element.** A chiral abelian symmetry assigns two charges, $ϙ_L$ and $ϙ_R$. The element that carries them is
+**The charge element.** A chiral abelian symmetry assigns two charges, $q_L$ and $q_R$. The element that carries them is
 
 $$
-b=\tfrac{ϙ_L+ϙ_R}{2}\,e_t-\tfrac{i}{2}(ϙ_R-ϙ_L)\,\vec e_z ,
+b=\tfrac{q_L+q_R}{2}\,e_t-\tfrac{i}{2}(q_R-q_L)\,\vec e_z ,
 $$
 
 and the symmetry acts by the right multiplication
@@ -63,17 +65,17 @@ $$
 The two identities are the definition of the value read twice. For a part of value $L$ one has $Q\vec e_z=-iQ$, so
 
 $$
-Qb=\tfrac{ϙ_L+ϙ_R}{2}Q-\tfrac{i}{2}(ϙ_R-ϙ_L)Q\vec e_z
-=\tfrac{ϙ_L+ϙ_R}{2}Q-\tfrac{i}{2}(ϙ_R-ϙ_L)(-iQ)=ϙ_LQ,
+Qb=\tfrac{q_L+q_R}{2}Q-\tfrac{i}{2}(q_R-q_L)Q\vec e_z
+=\tfrac{q_L+q_R}{2}Q-\tfrac{i}{2}(q_R-q_L)(-iQ)=q_LQ,
 $$
 
-and for a part of value $R$ one has $Q\vec e_z=+iQ$ and the same line returns $ϙ_RQ$. Repeated, it returns $Qb^n=ϙ_{L,R}^{\,n}Q$, so the exponential returns the phase of the same charge on each part. No matrix and no charge symbol is needed: the two charges are the two coefficients of one element, and the value selects which of the two the multiplication returns.
+and for a part of value $R$ one has $Q\vec e_z=+iQ$ and the same line returns $q_RQ$. Repeated, it returns $Qb^n=q_{L,R}^{\,n}Q$, so the exponential returns the phase of the same charge on each part. No matrix and no charge symbol is needed: the two charges are the two coefficients of one element, and the value selects which of the two the multiplication returns.
 
 The angle is $\theta_{\mathrm{cph}}$, the integrated phase function over $\frac{1}{2\pi}$: the charge and the potential are real, so the angle is real.
 
-**Vector-like is the case of one factor.** The element $b$ is central if and only if its $\vec e_z$ coefficient vanishes, that is, if and only if $ϙ_L=ϙ_R$; the action is then a central phase and both parts read the same coefficient, $ϙ_L=ϙ_R=ϙ$.
+**Vector-like is the case of one factor.** The element $b$ is central if and only if its $\vec e_z$ coefficient vanishes, that is, if and only if $q_L=q_R$; the action is then a central phase and both parts read the same coefficient, $q_L=q_R=q$.
 
-**Why the action is written on the right.** A left multiplication keeps the letter of both parts, so an action $Q\mapsto aQ$ applies one element to the two parts and can give them no separate charges, whatever $a$ is. Independent charges therefore need the right slot. They also need an element of two unequal parts, because a right multiplication by an element of a single value multiplies both parts by the same factor. The two conditions are one: the element $b$ has two unequal parts exactly when $ϙ_L\neqϙ_R$.
+**Why the action is written on the right.** A left multiplication keeps the letter of both parts, so an action $Q\mapsto aQ$ applies one element to the two parts and can give them no separate charges, whatever $a$ is. Independent charges therefore need the right slot. They also need an element of two unequal parts, because a right multiplication by an element of a single value multiplies both parts by the same factor. The two conditions are one: the element $b$ has two unequal parts exactly when $q_L\neqq_R$.
 
 **The covariant derivative.** With the connection $A_{\imath}$ and the transformation
 
@@ -83,7 +85,7 @@ D_{\imath} Q=\frac{\partial Q}{\partial R_{\imath}}+2\pi iA_{\imath}\,Q\,b,
 A_{\imath}\longmapsto A_{\imath}-\frac{\partial\Gamma}{\partial R_{\imath}},
 $$
 
-one has $(D_{\imath} Q)'=D_{\imath}\,Q\,e^{i\theta_{\mathrm{cph}}}$ for arbitrary $ϙ_L,ϙ_R$. The warrant is that the derivative of the transformation is $2\pi i\bigl(\partial\Gamma/\partial R_{\imath}\bigr)\,b$ times the same factor, since $b$ commutes with the exponential it generates; the term that would spoil the covariance then cancels against the shift of $A_{\imath}$, which is also on the right.
+one has $(D_{\imath} Q)'=D_{\imath}\,Q\,e^{i\theta_{\mathrm{cph}}}$ for arbitrary $q_L,q_R$. The warrant is that the derivative of the transformation is $2\pi i\bigl(\partial\Gamma/\partial R_{\imath}\bigr)\,b$ times the same factor, since $b$ commutes with the exponential it generates; the term that would spoil the covariance then cancels against the shift of $A_{\imath}$, which is also on the right.
 
 **The curvature.** The element $b$ is constant, and left and right multiplications commute, so $b$ factors out on the right and the commutator acts on the scalar alone:
 
@@ -93,9 +95,9 @@ $$
 F_{\imath\jmath}=\frac{\partial A_{\jmath}}{\partial R_{\imath}}-\frac{\partial A_{\imath}}{\partial R_{\jmath}},
 $$
 
-an identity for arbitrary $ϙ_L,ϙ_R$.
+an identity for arbitrary $q_L,q_R$.
 
-**The side of the multiplication.** The charge element multiplies on the right, and the connection of the parent minimal coupling multiplies on the left; the two coincide only in the central case, that is, only when $ϙ_L=ϙ_R$. A reader who compares the two forms compares them at equal charges.
+**The side of the multiplication.** The charge element multiplies on the right, and the connection of the parent minimal coupling multiplies on the left; the two coincide only in the central case, that is, only when $q_L=q_R$. A reader who compares the two forms compares them at equal charges.
 
 **One connection per charge.** The curvature of this construction is the single two-form $F_{\imath\jmath}$ of the parent minimal coupling. The construction therefore supplies one abelian connection per independent charge and does not unify the two into a simple group: the algebra supplies the element $b$ and the two connections, not a group that contains both.
 
@@ -149,7 +151,7 @@ A central element is scalar, so it is a left multiplier and a right multiplier a
 
 **The axial rotation is off the centre.** The chirality operator generates a one-parameter group by its exponential: $\tilde{Ξ}\mapsto e^{i\theta_{\mathrm{axi}}\xi}\tilde{Ξ}$, which is the right multiplication $\tilde{Ξ}\mapsto\tilde{Ξ}\,e^{\theta_{\mathrm{axi}}\vec e_z}$ (*Anomalies and Anomaly Cancellation: Four Conditions Become None*, where the identity is used). Its family is a family of right multiplications, and it multiplies the $L$ part by $e^{-i\theta_{\mathrm{axi}}}$ and the $R$ part by $e^{+i\theta_{\mathrm{axi}}}$: it is genuinely axial, and its generator $\vec e_z$ is not central, so the group it generates is not a subgroup of the centre.
 
-**The qualification.** The centre can act axially, but only with the two charges locked. A central phase $\digamma_{\mathrm{cph}}$ applied after the bar multiplies $\bar Q$ by $\bar\digamma_{\mathrm{cph}}$, and the bar exchanges the two values, so the two parts receive opposite phases: the ratio $ϙ_R=-ϙ_L$, and no other. Independent charges need the element $b$ off the centre. The implication is what the article uses: the centre can act axially, but never with independent charges, so a non-central element is the prerequisite for a general chiral sector. There the gap of the connection article is that the Lie algebra of $\mathbb{B}$ read as an associative algebra is $\mathfrak{gl}(2,\mathbb{C})$, whose traceless part is not compact, so that a reality and tracelessness condition must select a compact algebra before a Yang–Mills structure can be claimed. The present article inherits that gap and sharpens its meaning: without those conditions the framework has no chiral symmetry group at all, because the only symmetry group it supplies canonically is the scalar centre.
+**The qualification.** The centre can act axially, but only with the two charges locked. A central phase $\digamma_{\mathrm{cph}}$ applied after the bar multiplies $\bar Q$ by $\bar\digamma_{\mathrm{cph}}$, and the bar exchanges the two values, so the two parts receive opposite phases: the ratio $q_R=-q_L$, and no other. Independent charges need the element $b$ off the centre. The implication is what the article uses: the centre can act axially, but never with independent charges, so a non-central element is the prerequisite for a general chiral sector. There the gap of the connection article is that the Lie algebra of $\mathbb{B}$ read as an associative algebra is $\mathfrak{gl}(2,\mathbb{C})$, whose traceless part is not compact, so that a reality and tracelessness condition must select a compact algebra before a Yang–Mills structure can be claimed. The present article inherits that gap and sharpens its meaning: without those conditions the framework has no chiral symmetry group at all, because the only symmetry group it supplies canonically is the scalar centre.
 
 ## The Mass Term and the Real Structure
 
@@ -226,20 +228,20 @@ A statement about the two values is therefore not a statement about the sectors,
 
 - *The two-valued structure and its invariance.* Every element carries the subscript; the value is Lorentz invariant with or without a mass; the bar exchanges the two values and the star does not preserve them.
 - *The oddness of the mass.* The Dirac bilinear is odd in the value and vanishes on an element of one value; the parent's mass term is the linear chiral pair, the operation that exchanges the values is the bar, and $\flat$ neither preserves nor exchanges them. This is established.
-- *The chiral covariant derivative on the element.* For independent charges $ϙ_L,ϙ_R$ the action $Q\mapsto Qe^{i\theta_{\mathrm{cph}}}$ and the derivative $D_{\imath} Q=\partial  Q/\partial R_{\imath}+2\pi iA_{\imath} Qb$ are covariant, with curvature $2\pi iF_{\imath\jmath}Qb$. The charge element multiplies on the right, so the parent's left-multiplied form is recovered only in the vector-like case.
-- *The mass selection rule.* A bare Dirac mass is invariant if and only if $ϙ_L=ϙ_R$; a chiral fermion is massless in the unbroken phase. This is established by direct computation and is the algebraic content of the Standard Model's need for a Higgs field.
+- *The chiral covariant derivative on the element.* For independent charges $q_L,q_R$ the action $Q\mapsto Qe^{i\theta_{\mathrm{cph}}}$ and the derivative $D_{\imath} Q=\partial  Q/\partial R_{\imath}+2\pi iA_{\imath} Qb$ are covariant, with curvature $2\pi iF_{\imath\jmath}Qb$. The charge element multiplies on the right, so the parent's left-multiplied form is recovered only in the vector-like case.
+- *The mass selection rule.* A bare Dirac mass is invariant if and only if $q_L=q_R$; a chiral fermion is massless in the unbroken phase. This is established by direct computation and is the algebraic content of the Standard Model's need for a Higgs field.
 - *The vector-like character of the centre.* The only canonically available abelian symmetry group is the scalar centre, which cannot be chiral.
 
 **What it only transcribes.**
 
-- *The global-to-local connection argument itself.* The localization of a phase and the appearance of a connection are the read-list minimal coupling's; the chiral variation above is that argument run with the charge element $b$ instead of a scalar charge $ϙ$.
+- *The global-to-local connection argument itself.* The localization of a phase and the appearance of a connection are the read-list minimal coupling's; the chiral variation above is that argument run with the charge element $b$ instead of a scalar charge $q$.
 - *The Higgs requirement.* That a chiral fermion needs a compensating scalar field is read off the selection rule; the mechanism by which the scalar acquires its expectation value is the subject of the companion *The Higgs Mechanism in Biquaternionic Form*, for the abelian case. The Yukawa coupling that would convert the vacuum value into a fermion mass is not constructed there either, so the fermion mass itself is not supplied.
 - *The Weyl/Dirac split.* The two-component equations of the massless limit, and the helicity–chirality locking, are worked in the exercise articles of the read list; this article uses them and does not re-derive them.
 
 **What it does not supply.**
 
 - *A chiral symmetry group.* The centre is scalar and vector-like; a non-central structure, and with it the reality and compactness conditions that would select a compact algebra, are not derived. This is the principal gap.
-- *The value of the charges.* $ϙ_L$ and $ϙ_R$ are parameters, exactly as $ϙ$ is in the abelian minimal coupling; the algebra does not fix them.
+- *The value of the charges.* $q_L$ and $q_R$ are parameters, exactly as $q$ is in the abelian minimal coupling; the algebra does not fix them.
 - *The resolution of the real structure's pairing.* The parent's mass term is the linear chiral pair and conserves fermion number. The algebra's $\flat$ supplies the shape of a conjugate pairing of Majorana type, but its single-field equation is not a physical mass; whether a given fermion uses the bar is open, and is the pivot on which the framework's chiral sector turns.
 - *Anomaly cancellation for a chiral spectrum.* The framework's own structure is anomaly-free, and not by a nontrivial cancellation: it is vector-like, so the left and right spectra coincide and the triangle coefficients vanish identically. The axial density itself is computed from the chirality operator in the companion *Anomalies and Anomaly Cancellation: Four Conditions Become None*. What is not supplied here is a cancellation condition for a chiral non-central group, since no such group is supplied.
 - *Empirical contact.* As everywhere in the framework, no prediction distinguishing it from the standard chiral connection theory is offered.
@@ -268,9 +270,9 @@ A chiral fermion is one whose two parts carry inequivalent symmetry representati
 
 The Dirac mass bilinear pairs one part of each value, because the timelike frame basis operator it carries anticommutes with $\xi$; it changes sign under $\tilde{Ξ}\mapsto\xi\tilde{Ξ}$ and vanishes on an element of one value. The phases enter it as a product, so the mass term is invariant under the central phase and, under the axial rotation, only for $\theta_{\mathrm{axi}}\in\pi\mathbb{Z}$: it conserves the vector $\mathrm{U}(1)$ and breaks the axial one.
 
-A chiral abelian local symmetry with independent charges is consistent. The charge element $b=\tfrac{ϙ_L+ϙ_R}{2}e_t-\tfrac{i}{2}(ϙ_R-ϙ_L)\vec e_z$ multiplies the two parts by the two charges; the action $Q\mapsto Qe^{i\theta_{\mathrm{cph}}}$ and the covariant derivative $D_{\imath} Q=\partial  Q/\partial R_{\imath}+2\pi iA_{\imath} Qb$ satisfy $(D_{\imath} Q)'=D_{\imath}\,Q\,e^{i\theta_{\mathrm{cph}}}$ for arbitrary charges, with curvature $[D_{\imath},D_{\jmath}]Q=2\pi iF_{\imath\jmath}Qb$. The element $b$ is central only when $ϙ_L=ϙ_R$, and then the action coincides with the parent's left multiplication. That is also the condition for the mass bilinear to be invariant, and the two occurrences of it — one for the mass, one for the side of the connection — are one statement seen twice.
+A chiral abelian local symmetry with independent charges is consistent. The charge element $b=\tfrac{q_L+q_R}{2}e_t-\tfrac{i}{2}(q_R-q_L)\vec e_z$ multiplies the two parts by the two charges; the action $Q\mapsto Qe^{i\theta_{\mathrm{cph}}}$ and the covariant derivative $D_{\imath} Q=\partial  Q/\partial R_{\imath}+2\pi iA_{\imath} Qb$ satisfy $(D_{\imath} Q)'=D_{\imath}\,Q\,e^{i\theta_{\mathrm{cph}}}$ for arbitrary charges, with curvature $[D_{\imath},D_{\jmath}]Q=2\pi iF_{\imath\jmath}Qb$. The element $b$ is central only when $q_L=q_R$, and then the action coincides with the parent's left multiplication. That is also the condition for the mass bilinear to be invariant, and the two occurrences of it — one for the mass, one for the side of the connection — are one statement seen twice.
 
-The framework's own abelian symmetry group is the $*$-unitary part of the centre, and a central element multiplies the two parts alike. The canonically available abelian sector is therefore **vector-like** and cannot be chiral; a chiral symmetry group needs a right multiplication by an element off the centre. The axial rotation $e^{\theta_{\mathrm{axi}}\vec e_z}$ is such an element, but it is not central, and the centre can act axially only with the charges locked in the ratio $ϙ_R=-ϙ_L$.
+The framework's own abelian symmetry group is the $*$-unitary part of the centre, and a central element multiplies the two parts alike. The canonically available abelian sector is therefore **vector-like** and cannot be chiral; a chiral symmetry group needs a right multiplication by an element off the centre. The axial rotation $e^{\theta_{\mathrm{axi}}\vec e_z}$ is such an element, but it is not central, and the centre can act axially only with the charges locked in the ratio $q_R=-q_L$.
 
 Two gaps are left visible. Without a non-central structure the framework has no chiral symmetry group. And the algebra's $\flat$ supplies the shape of a conjugate pairing, but its single-field equation is spacelike and not a physical mass; whether a given fermion uses the bar is open. The chiral structure itself — the two values, the oddness of the mass, the selection rule — is established and exact.
 
@@ -290,8 +292,8 @@ Two gaps are left visible. Without a non-central structure the framework has no 
 | $\tilde{Ξ}^{\dagger}iR_{\mathrm{axf},\vec e_x}\tilde{Ξ}$ | Dirac mass bilinear; pairs one part of each value; odd in the value |
 | $\natural$ | Quaternion conjugation; the conjugation that separates the two lines of the pair |
 | $\tilde\nabla_\Phi,\ (\tilde\nabla_\Phi)^{\natural}$ | The biquaternionic gradient and its quaternion conjugate, read on the material chart |
-| $ϙ_L,\ ϙ_R$ | The two charges (parameters) |
-| $b=\tfrac{ϙ_L+ϙ_R}{2}e_t-\tfrac{i}{2}(ϙ_R-ϙ_L)\vec e_z$ | Charge element; central if and only if $ϙ_L=ϙ_R$ |
+| $q_L,\ q_R$ | The two charges (parameters) |
+| $b=\tfrac{q_L+q_R}{2}e_t-\tfrac{i}{2}(q_R-q_L)\vec e_z$ | Charge element; central if and only if $q_L=q_R$ |
 | $Q\mapsto Qe^{i\theta_{\mathrm{cph}}}$ | Chiral local transformation, a right multiplication |
 | $D_{\imath} Q=\partial  Q/\partial R_{\imath}+2\pi iA_{\imath} Qb$ | Chiral covariant derivative |
 | $A_{\imath}\mapsto A_{\imath}-\partial\Gamma/\partial R_{\imath}$ | Transformation of the abelian connection |

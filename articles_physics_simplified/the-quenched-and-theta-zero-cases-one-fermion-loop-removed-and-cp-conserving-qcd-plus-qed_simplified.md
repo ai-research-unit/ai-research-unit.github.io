@@ -10,7 +10,7 @@
 ### 1. The quenched case
 Set the fermion determinant to one (remove closed sea-quark loops) while keeping valence quarks in external fields. Then:
 $$
-b_0^{\mathrm{quenched}}=11-\frac23N_{\mathrm{sea}}=11,
+b_{\mathrm{quenched},0}=11-\frac23N_{\mathrm{sea}}=11,
 $$
 the pure Yang–Mills value. In the photon sector, removing quark loops subtracts $5$ from $\sum_\psi N_cQ_\psi^2=8$:
 - if lepton loops are retained, sum $=3$, $b_{\mathrm{em}}=\tfrac43\cdot3=4$;

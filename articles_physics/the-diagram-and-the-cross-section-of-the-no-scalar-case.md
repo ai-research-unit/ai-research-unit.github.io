@@ -141,7 +141,7 @@ propagator, and it is the parent's check.
 | fermion–gauge vertex | $g_{4}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}t_{a}$ | $a$; spinor pair | $t_{a}$ |
 
 **The table's two properties.** Every entry carries exactly one power of $g_{4}$ per vertex and none per
-propagator, so a diagram's coupling is $g_{4}^{V}$ with $V$ the number of vertices. And every entry's colour
+propagator, so a diagram's coupling is $g_{4,V}$ with $V$ the number of vertices. And every entry's colour
 factor is built from $f_{abc}$ and $t_{a}$ and nothing else, because the algebra supplies no other invariant.
 
 **The ghost's place.** The ghost appears in the table and not in any tree amplitude: it is a closed-loop field,

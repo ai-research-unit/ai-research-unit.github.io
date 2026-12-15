@@ -1,5 +1,6 @@
 # __What the One-Loop Coefficient Is For in Electrodynamics: The Input, the Running, and the Two Measurements__
 
+
 ----> <a href="../articles_physics_simplified/what-the-one-loop-coefficient-is-for-in-electrodynamics_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 

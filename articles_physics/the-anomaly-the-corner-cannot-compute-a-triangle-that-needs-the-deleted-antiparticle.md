@@ -98,7 +98,7 @@ cannot use the second route any more than the first.
 
 **What the corner can do.** It can write the anomaly's coefficient into its action as a boundary condition, and it
 can use it. Every prediction that depends on the coefficient alone — a decay rate fixed by the anomaly, a
-topological susceptibility, the $\pi^{0}\to\gamma\gamma$ amplitude — is then available with the coefficient as an
+topological susceptibility, the $\pi_{0}\to\gamma\gamma$ amplitude — is then available with the coefficient as an
 input. What is not available is the statement that the coefficient is what it is.
 
 **The number's coincidence.** The coefficient $2\alpha_u$ equals $2\alpha_u=2.32\times10^{-3}$, which is

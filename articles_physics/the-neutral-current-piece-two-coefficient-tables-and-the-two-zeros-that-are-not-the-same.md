@@ -1,5 +1,8 @@
 # __The Neutral-Current Piece: Two Coefficient Tables and the Two Zeros That Are Not the Same__
 
+**Coupling convention.** The corpus unrationalized charges satisfy $e^2=\alpha_u$ and $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$. The rationalized amplitude couplings used in the mass, decay, vertex and gauge-self-interaction displays are $\hat e=2\sqrt2\pi e$, $\hat g=2\sqrt2\pi g$, $\hat g_{\mathrm Y}=2\sqrt2\pi g_{\mathrm Y}$, with $\hat e=\hat g\sin\theta_W=\hat g_{\mathrm Y}\cos\theta_W$. At $M_Z$: $e=0.03527$, $g=0.07335$, $g_{\mathrm Y}=0.04022$ and $\hat e=0.31339$, $\hat g=0.65174$, $\hat g_{\mathrm Y}=0.35742$.
+
+
 ----> <a href="../articles_physics_simplified/the-neutral-current-piece-two-coefficient-tables-and-the-two-zeros-that-are-not-the-same_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
@@ -8,7 +11,7 @@
 **The claim.** The list has one neutral-current row,
 
 $$
-\mathcal{L}_{\mathrm{NC}}=-\frac{g}{\cos\theta_W}\sum_f\,i\bar f\,\vec e_{\mu}\Bigl(\tfrac12T_3^f\bigl(f+i\,f\vec e_z\bigr)-Q_f\sin^2\theta_W f\Bigr)\vec e_{\mathrm{spt}(\mu)}\,Z_\mu ,
+\mathcal{L}_{\mathrm{NC}}=-\frac{g}{\cos\theta_W}\sum_f\,i\bar f\,\vec e_{\mu}\Bigl(\tfrac12T_{3,f}\bigl(f+i\,f\vec e_z\bigr)-Q_f\sin^2\theta_W f\Bigr)\vec e_{\mathrm{spt}(\mu)}\,Z_\mu ,
 $$
 
 one row for all twelve species, and two coefficient tables inside it, one for the vector coupling and one for the axial. Its two zeros are not the same kind of zero. The photon's zero is definitional: the neutrino's charge is zero, so its vector coupling equals its axial coupling. The other is content: the right-handed neutrino is absent, so the right-handed axial current has no field to be built from.
@@ -16,7 +19,7 @@ one row for all twelve species, and two coefficient tables inside it, one for th
 **The answer.**
 
 $$
-\boxed{\;c^f_V=T^f_3-2Q_f\sin^2\theta_W,\qquad c^f_A=T^f_3,\qquad 12+9=21\;}
+\boxed{\;c_{f,V}=T_{f,3}-2Q_f\sin^2\theta_W,\qquad c_{f,A}=T_{f,3},\qquad 12+9=21\;}
 $$
 
 Why one row and not twelve. The twelve species share one coefficient and one operator structure; they differ only in the two numbers $T_3$ and $Q$. A row is a term with a definite field content and a definite coefficient, and the coefficient here is the common $g/\cos\theta_W$. The species dependence is carried by the quantum numbers inside the sum.
@@ -30,7 +33,7 @@ Why one row and not twelve. The twelve species share one coefficient and one ope
 **Written out.**
 
 $$
--\frac{g}{\cos\theta_W}\sum_f\,i\bar f\,\vec e_{\mu}\Bigl(\tfrac12T_3^f\bigl(f+i\,f\vec e_z\bigr)-Q_f\sin^2\theta_W f\Bigr)\vec e_{\mathrm{spt}(\mu)}\,Z_\mu .
+-\frac{g}{\cos\theta_W}\sum_f\,i\bar f\,\vec e_{\mu}\Bigl(\tfrac12T_{3,f}\bigl(f+i\,f\vec e_z\bigr)-Q_f\sin^2\theta_W f\Bigr)\vec e_{\mathrm{spt}(\mu)}\,Z_\mu .
 $$
 
 Where $1/\cos\theta_W$ comes from, in three lines. In the unbroken basis the neutral couplings are $gW_{3,\mu} T_3+g_{\mathrm Y}B_\mu Y$, with $Y=Q-T_3$ and $g_{\mathrm Y}=g\tan\theta_W$. Substituting $W_{3}=\cos\theta_WZ+\sin\theta_WA$ and $B=-\sin\theta_WZ+\cos\theta_WA$ and collecting the $Z$ terms,
@@ -53,7 +56,7 @@ $$
 T_3\,\tfrac12\bigl(1+iR_{\vec e_z}\bigr)-Q\sin^2\theta_W=\frac12\Bigl[\bigl(T_3-2Q\sin^2\theta_W\bigr)+iT_3R_{\vec e_z}\Bigr],
 $$
 
-so with the convention $\mathcal{L}\supset-\frac{g}{2\cos\theta_W}i\bar f\,\vec e_{\mu}\bigl(c_V f+i\,c_A f\vec e_z\bigr)\vec e_{\mathrm{spt}(\mu)}Z_\mu$ the two numbers are $c_V=T_3-2Q\sin^2\theta_W$ and $c_A=T_3$.
+so with the convention $\mathcal{L}\supset-\frac{\hat g}{2\cos\theta_W}i\bar f\,\vec e_{\mu}\bigl(c_V f+i\,c_A f\vec e_z\bigr)\vec e_{\mathrm{spt}(\mu)}Z_\mu$ the two numbers are $c_V=T_3-2Q\sin^2\theta_W$ and $c_A=T_3$.
 
 | Species | $T_3$ | $Q$ | $c_V$ | $c_A$ |
 |---|---|---|---|---|
@@ -84,7 +87,7 @@ The near-zero that is not a zero. For the electron, $c_V=-\tfrac12+2\sin^2\theta
 5. The first zero. $c_A$ vanishes for right-handed fields because $T_3=0$.
 6. The second zero. $c_V=c_A$ for the neutrino because $Q=0$.
 7. The count of numbers. $12+9=21$: one per left-handed species and one per right-handed species, the same as the count of currents.
-8. The electron. $c_V^e=-0.5+2(0.231)=-0.038$, small and not zero.
+8. The electron. $c_{V,e}=-0.5+2(0.231)=-0.038$, small and not zero.
 9. The absence of a $Z\gamma$ mixing piece. The $A$ terms collect to $eQ$ and mix with nothing, so the neutral current is diagonal in the mass basis.
 10. The dimension. $\bar ffZ$ has dimension four, and the coefficient carries none.
 

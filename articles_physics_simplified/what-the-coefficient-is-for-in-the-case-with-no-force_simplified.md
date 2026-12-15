@@ -40,9 +40,9 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 | scale | $\alpha_{4}$ | the kind of statement |
 |---|---|---|
 | $M_{\mathrm{VR}}$ | $0.058$ | a value at the matching |
-| the Planck scale | $0.0135$ | a comparison, nine e-folds later |
+| the Planck scale | $0.0132$ | a comparison, nine e-folds later |
 | $5.56\times10^{-19}$ | the Landau pole | a pole below the theory's claim |
 
-The first two become zero and the third becomes no object: a pole needs a running line, and the case has none. The ratio $0.058/0.0135\approx4.3$ is a ratio of two zeros at the value, which is a stronger failure than a divergence — a ratio of equals, not a blow-up.
+The first two become zero and the third becomes no object: a pole needs a running line, and the case has none. The ratio $0.058/0.0132pprox4.4$ is a ratio of two zeros at the value, which is a stronger failure than a divergence — a ratio of equals, not a blow-up.
 
 The three scales themselves are untouched; the value deletes the *content* of the interval, not the interval. Nine e-folds are a span and not a movement, and the phrase "nine e-folds of running" splits into its two halves at the value.

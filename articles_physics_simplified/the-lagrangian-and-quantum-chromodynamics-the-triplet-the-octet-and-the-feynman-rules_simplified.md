@@ -35,10 +35,10 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 
 | Measurement | Dependence on $N_c$ | What is seen |
 |---|---|---|
-| $R=\sigma(e^+e^-\to\text{hadrons})/\sigma(e^+e^-\to\mu^+\mu^-)$ | $N_c\sum_fQ_f^2$ | $11/3$ above the bottom threshold, against $3.9$ measured |
+| $R=\sigma(e_{+}e_{-}\to\text{hadrons})/\sigma(e_{+}e_{-}\to\mu_{+}\mu_{-})$ | $N_c\sum_fQ_f^2$ | $11/3$ above the bottom threshold, against $3.9$ measured |
 | $\Gamma(\pi\to\gamma\gamma)$ | $N_c^2$ | $2.451\times10^{-28}$ measured, against $2.451\times10^{-28}$ predicted for $N_c=3$ |
-| $\Gamma(Z\to\text{hadrons})/\Gamma(Z\to\ell^+\ell^-)$ | $N_c$ | $20.77$, the factor three times the coupling ratio |
-| Existence of $\mathcal{B}^{++}$ and $\Omega^-$ | rank of the antisymmetric invariant | three quarks in a totally antisymmetric triplet state |
+| $\Gamma(Z\to\text{hadrons})/\Gamma(Z\to\ell_{+}\ell_{-})$ | $N_c$ | $20.77$, the factor three times the coupling ratio |
+| Existence of $\mathcal{B}^{++}$ and $\Omega_{-}$ | rank of the antisymmetric invariant | three quarks in a totally antisymmetric triplet state |
 
 The $R$ staircase is $R=N_c\sum_fQ_f^2$, so $2$ below charm, $10/3$ below bottom, $11/3$ below top and $5$ above it, with a residual excess of order $\alpha_s/\pi$: the parton-model $11/3=3.67$ becomes $3.8$ at first order, against $3.9$ measured.
 

@@ -26,7 +26,7 @@ For $\tilde H_\Psi=\frac12i\vec R(r'_t)$ with $\vec R=R(\sin\theta_0\cos(\omega 
 | $\gamma_+$ line | $-0.4209$ | $-1.5708$ | $-3.1416$ | $-4.7124$ | $-5.8623$ |
 | $\gamma_+$ surface | $-0.4209$ | $-1.5708$ | $-3.1416$ | $-4.7124$ | $-5.8623$ |
 
-The result is speed independent: a non-uniform $\theta_{\mathrm{azm}}(r'_t)=2\pi(r'_t/T)^{3}$ changes nothing, and the equator gives $\gamma_+=-\pi$. The $2\pi$ ambiguity is exhibited by the spin-down branch: $\mathcal A^{(-)}_{\theta_{\mathrm{azm}}}=+\frac{1-\cos\theta}{2}$ in the north representative, giving $+\frac{\theta_{\mathrm{sol}}}{2}$, while the south representative $-\cos^{2}(\theta/2)$ differs from it by exactly $1$.
+The result is speed independent: a non-uniform $\theta_{\mathrm{azm}}(r'_t)=2\pi(r'_t/T)^{3}$ changes nothing, and the equator gives $\gamma_+=-\pi$. The $2\pi$ ambiguity is exhibited by the spin-down branch: $\mathcal A_{(-),\theta_{\mathrm{azm}}}=+\frac{1-\cos\theta}{2}$ in the north representative, giving $+\frac{\theta_{\mathrm{sol}}}{2}$, while the south representative $-\cos^{2}(\theta/2)$ differs from it by exactly $1$.
 
 ### 4. Only a closed surface quantises
 

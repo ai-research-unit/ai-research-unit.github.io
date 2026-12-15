@@ -194,14 +194,14 @@ The fermionic sign is a scalar and not an operator. Every exchange of two fermio
 
 ## The Count of Vertices Is the Power of the Coupling
 
-The organisation the method exists to obtain is one line long. If every monomial of $\mathcal L_{\ge3}$ carries one power of a coupling $g$, then a term with $n$ factors of $S_{\mathrm{int}}$ has $n$ vertices and order $g^{n}$. The series is therefore ordered by graphs and not by powers of the field.
+The organisation the method exists to obtain is one line long. If every monomial of $\mathcal L_{\ge3}$ carries one power of a coupling $g$, then a term with $n$ factors of $S_{\mathrm{int}}$ has $n$ vertices and order $g_{n}$. The series is therefore ordered by graphs and not by powers of the field.
 
 | diagram | vertices | order | what it is |
 |---|---|---|---|
 | one propagator | $0$ | $1$ | free propagation |
 | two vertices joined | $2$ | $g^{2}$ | tree-level scattering |
 | one closed loop at one vertex | $1$ | $g$ | the first quantum correction to the mass |
-| $L$ loops, $n$ vertices | $n$ | $g^{n}$ | the quantum corrections at that order |
+| $L$ loops, $n$ vertices | $n$ | $g_{n}$ | the quantum corrections at that order |
 
 The table's second row is the one that corrects the usual misreading. A four-point interaction is one vertex, so a $2\to2$ process at tree level is order $g$ and not order $g^{4}$. The degree of the monomial is four; the order in the coupling is one. The method's whole efficiency is that the second number, not the first, organises the sum.
 
@@ -232,7 +232,7 @@ Ordering by vertices is the organisation, and it is what makes a truncated compu
 | two vertices joined by one line | $2$ | $g^{2}$ | $0$ | tree-level exchange |
 | one vertex with one line closing | $1$ | $g$ | $1$ | the first correction to the two-point function |
 | two vertices with one line closing | $2$ | $g^{2}$ | $1$ | the first correction to a four-point function |
-| $n$ vertices, $L$ loops | $n$ | $g^{n}$ | $L=I-n+1$ | the general term |
+| $n$ vertices, $L$ loops | $n$ | $g_{n}$ | $L=I-n+1$ | the general term |
 
 The loop number is not the order, and the table says so twice. A one-loop diagram can be order $g$ or order $g^{2}$; a fixed order can contain several loop numbers. Truncating at fixed order and truncating at fixed loop number are different truncations of the same series, and [the sixth article](the-leading-order-tree-diagrams-as-the-stationary-phase-and-the-ladder-to-the-observables.html) is where the difference is used.
 

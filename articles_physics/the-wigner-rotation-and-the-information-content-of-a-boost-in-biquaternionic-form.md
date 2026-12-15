@@ -35,7 +35,7 @@ The companion articles supply the pieces:
 
 ### The generator and the Cartan decomposition
 
-The Lorentz algebra is spanned by the pure elements $\tfrac12\vec e_{\imath}\in\mathbb{B}_{\Phi}^{0}$ and $\tfrac12 i \vec e_{\imath}\in\mathbb{B}_{\Psi}^{0}$: the first are the rotation generators, the second the boost generators. With $\epsilon_{j\imath l}$ the Levi-Civita symbol ($\vec e_x\vec e_y=\vec e_z$), the brackets are
+The Lorentz algebra is spanned by the pure elements $\tfrac12\vec e_{\imath}\in\mathbb{B}_{\Phi,0}$ and $\tfrac12 i \vec e_{\imath}\in\mathbb{B}_{\Psi,0}$: the first are the rotation generators, the second the boost generators. With $\epsilon_{j\imath l}$ the Levi-Civita symbol ($\vec e_x\vec e_y=\vec e_z$), the brackets are
 $$
 [\tfrac12\vec e_j,\tfrac12\vec e_{\imath}] = \epsilon_{j\imath l}\,\tfrac12\vec e_l, \qquad
 [\tfrac12\vec e_j,\tfrac12 i\vec e_{\imath}] = \epsilon_{j\imath l}\,\tfrac12 i\vec e_l, \qquad
@@ -280,7 +280,7 @@ The information interpretation of the holonomy is the sharpest statement availab
 
 The structural companion's split reads the Wigner rotation sharply. The boost generators are the pure elements $i\vec e_{\imath}$ of the scalar-free **informational** sector, while the rotation they generate lies in the scalar-free **material** sector,
 $$
-\tilde U_{\mathrm{Wig}} = \cos\frac{\theta_{\mathrm{wgn}}}{2}e_t + \sin\frac{\theta_{\mathrm{wgn}}}{2}\vec u_{\mathrm r}, \qquad \vec u_{\mathrm r}\cdot\mathbf{e}\in\mathbb{B}_{\Phi}^{0} .
+\tilde U_{\mathrm{Wig}} = \cos\frac{\theta_{\mathrm{wgn}}}{2}e_t + \sin\frac{\theta_{\mathrm{wgn}}}{2}\vec u_{\mathrm r}, \qquad \vec u_{\mathrm r}\cdot\mathbf{e}\in\mathbb{B}_{\Phi,0} .
 $$
 A boost is therefore an informational generator whose observable residue is a material rotation, and the map between them is the bracket $[\tfrac12 i\vec e_j,\tfrac12 i\vec e_{\imath}] = -\epsilon_{j\imath l}\tfrac12\vec e_l$ that carries the informational sector into the material one. The information content of a boost, read this way, is the material image of an informational operation: the rapidity, which is the parameter of an element of the informational sector, appears to an observer as an angle in the material sector, and it does so through a map that is a cocycle rather than a homomorphism. The same structure appeared in the relativistic-qubit article as the null-vector map, which carries an informational state to a material light direction; here it appears at the level of the generators, and the compact, material character of the image is what makes it observable as a rotation rather than as a boost.
 
@@ -312,8 +312,8 @@ Because the boost parameter space is curved, a closed path of boosts that return
 | $\theta_{\mathrm{rap}}$ | Rapidity |
 | $\vec u_{\mathrm b}$ | Boost direction |
 | $\xi = \mathrm{atanh}(v)$ | Particle rapidity |
-| $\tfrac12 i\vec e_{\imath}\in\mathbb{B}_{\Psi}^{0}$ | Boost generators (pure elements, informational) |
-| $\tfrac12\vec e_{\imath}\in\mathbb{B}_{\Phi}^{0}$ | Rotation generators (pure elements, material, compact) |
+| $\tfrac12 i\vec e_{\imath}\in\mathbb{B}_{\Psi,0}$ | Boost generators (pure elements, informational) |
+| $\tfrac12\vec e_{\imath}\in\mathbb{B}_{\Phi,0}$ | Rotation generators (pure elements, material, compact) |
 | $[\tfrac12 i\vec e_j,\tfrac12 i\vec e_{\imath}] = -\epsilon_{j\imath l}\tfrac12\vec e_l$ | Non-closure of the boosts |
 | $SL(2,\mathbb{C}) = SU(2)\cdot\exp(p)$ | Cartan decomposition |
 | $\tilde U_{\mathrm{Wig}}(\tilde U_{\Psi,\mathrm b},\tilde{V}_{\Phi})$ | Wigner rotation, $\in SU(2)$ |

@@ -35,7 +35,7 @@ The word is used in the physics literature in five different senses, and each se
 | $\mathrm{SU}(3)$ | the eight that fix the lepton line | $B_V$, definite, on the $\mathfrak{so}(3)$ part | the three lines, three of the eight |
 | $\mathrm{SU}(4)\cong\mathrm{Spin}(6)$ | the carrier's unitaries | six real dimensions, definite | a six-dimensional space, not spacetime |
 | $\mathfrak{so}(4)$, the six real planes | left and right multiplication | the quartet, definite | the carrier's four-space |
-| $\mathrm{SO}^{+}(3,1)\cong\mathrm{SL}(2,\mathbb{C})$ | norm automorphisms of the real slice | the Minkowski slice, indefinite | spacetime |
+| $\mathrm{SO}_{+}(3,1)\cong\mathrm{SL}(2,\mathbb{C})$ | norm automorphisms of the real slice | the Minkowski slice, indefinite | spacetime |
 
 The table is the reason the question needs an answer longer than yes or no. The third and fifth rows are different groups on different forms, and no relabelling makes one the other.
 
@@ -148,7 +148,7 @@ $$
 $$
 For the boost, $\operatorname{tr}K_{tx}^{2}=+2$. The trace of the square is invariant under conjugation, $X\mapsto UXU^{-1}$, so no conjugate of a boost lands in the algebra either. This is the Killing-form argument in the smallest possible form: $\mathfrak{su}(4)$ has Killing inertia $(0,15)$ and $\mathfrak{so}(3,1)$ has $(3,3)$, and a subalgebra's form is the restriction of the ambient one.
 
-**Third, compactness.** $\mathrm{SU}(4)$ is compact, a closed subgroup of a compact group is compact, and $\mathrm{SO}^{+}(3,1)$ is not compact. A non-compact group cannot sit inside a compact one at any level: not as a closed subgroup, not as a subalgebra, not as the image of an exponential.
+**Third, compactness.** $\mathrm{SU}(4)$ is compact, a closed subgroup of a compact group is compact, and $\mathrm{SO}_{+}(3,1)$ is not compact. A non-compact group cannot sit inside a compact one at any level: not as a closed subgroup, not as a subalgebra, not as the image of an exponential.
 
 What the algebra of the Lorentz group does do. The six matrices
 $$

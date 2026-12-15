@@ -29,7 +29,7 @@ $$
 one-loop slot's, and the dressed propagator is a resummation the category states but does not perform.
 
 **Standing.** The metric is $\delta_{\imath\jmath}$ with four $+1$, the weight is $\varepsilon=(1,-1,-1,-1)$, the
-charge is the charge is $e$ with $e^{2}=\alpha_u=1/861.023$ (unrationalized: Coulomb potential $e/r$, force $e_1e_2/r^{2}$); the legacy rationalized symbol $ϙ$ in the displays below is $ϙ=2\sqrt{2}\,\pi e$, and $h$ enters only through $\theta=2\pi S$. The inverse
+charge is $e$ with $e^{2}=\alpha_u=1/861.023$ (unrationalized: Coulomb potential $e/r$, force $e_1e_2/r^{2}$); the rationalized amplitude coupling is $\hat e=2\sqrt{2}\,\pi e$, and $h$ enters only through $\theta=2\pi S$. The inverse
 momentum $k$ is the Fourier variable conjugate to $\mathrm d^4r_\Phi$, so a derivative brings down $-ik_\mu$ and the
 propagator's poles are the mass shell's.
 
@@ -62,7 +62,7 @@ else.
 
 | line | the operator $K(k)$ | the algebraic inverse | the pole |
 |---|---|---|---|
-| photon | $k^{2}\delta_{\mu\nu}-(1-\tfrac{1}{\xi})k_\mu k_\nu$ | $\frac{1}{k^{2}}P^{\mathrm T}_{\mu\nu}+\frac{\xi}{k^{2}}P^{\mathrm L}_{\mu\nu}$ | $k^{2}=0$ |
+| photon | $k^{2}\delta_{\mu\nu}-(1-\tfrac{1}{\xi})k_\mu k_\nu$ | $\frac{1}{k^{2}}P_{\mathrm T,\mu\nu}+\frac{\xi}{k^{2}}P_{\mathrm L,\mu\nu}$ | $k^{2}=0$ |
 | fermion | $i\sum_{\mu}p_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}-m$ | $\frac{i\sum_{\mu}p_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}+m}{p^{2}-m^{2}}$ | $p^{2}=m^{2}$ |
 | scalar | $k^{2}-m_0^{2}$ | $\frac{1}{k^{2}-m_0^{2}}$ | $k^{2}=m_0^{2}$ |
 
@@ -80,34 +80,34 @@ no inverse, and the gauge fixing is what removes the zero mode.
 **The projectors.** Split the unit metric into the two subspaces the momentum defines,
 
 $$
-P^{\mathrm T}_{\mu\nu}=\delta_{\mu\nu}-\frac{k_\mu k_\nu}{k^{2}},
+P_{\mathrm T,\mu\nu}=\delta_{\mu\nu}-\frac{k_\mu k_\nu}{k^{2}},
 \qquad
-P^{\mathrm L}_{\mu\nu}=\frac{k_\mu k_\nu}{k^{2}},
+P_{\mathrm L,\mu\nu}=\frac{k_\mu k_\nu}{k^{2}},
 $$
 
-with $P^{\mathrm T}+P^{\mathrm L}=\delta$, $(P^{\mathrm T})^{2}=P^{\mathrm T}$, $(P^{\mathrm L})^{2}=P^{\mathrm L}$ and
-$P^{\mathrm T}P^{\mathrm L}=0$. The Maxwell operator is $k^{2}P^{\mathrm T}$: its eigenvalues are $k^{2}$ on the three
+with $P_{\mathrm T}+P_{\mathrm L}=\delta$, $(P_{\mathrm T})^{2}=P_{\mathrm T}$, $(P_{\mathrm L})^{2}=P_{\mathrm L}$ and
+$P_{\mathrm T}P_{\mathrm L}=0$. The Maxwell operator is $k^{2}P_{\mathrm T}$: its eigenvalues are $k^{2}$ on the three
 transverse directions and $0$ on the longitudinal one, and the zero eigenvalue is the gauge direction of the previous
 paragraph, made a projector.
 
 **The gauge-fixing term.** Adding $-\frac{1}{2\xi}(\partial_\mu A_\mu)^{2}$ changes the operator to
-$k^{2}\delta_{\mu\nu}-(1-\frac{1}{\xi})k_\mu k_\nu=k^{2}P^{\mathrm T}+\frac{k^{2}}{\xi}P^{\mathrm L}$, which is
+$k^{2}\delta_{\mu\nu}-(1-\frac{1}{\xi})k_\mu k_\nu=k^{2}P_{\mathrm T}+\frac{k^{2}}{\xi}P_{\mathrm L}$, which is
 invertible for $\xi\neq0$. The eigenvalues are $k^{2}$ three times and $k^{2}/\xi$ once, so the determinant is
 $(k^{2})^{4}/\xi$ per mode: the fixing lifts the zero eigenvalue and nothing else.
 
 **The inverse.** Invert eigenvalue by eigenvalue,
 
 $$
-\bigl(D^{-1}\bigr)^{-1}=\frac{1}{k^{2}}P^{\mathrm T}+\frac{\xi}{k^{2}}P^{\mathrm L}
+\bigl(D^{-1}\bigr)^{-1}=\frac{1}{k^{2}}P_{\mathrm T}+\frac{\xi}{k^{2}}P_{\mathrm L}
 =\frac{1}{k^{2}}\Bigl(\delta_{\mu\nu}-(1-\xi)\frac{k_\mu k_\nu}{k^{2}}\Bigr),
 $$
 
 and multiply by $-i$ for the rule. The result is the display of the introduction. The check is one line:
 
 $$
-\bigl(k^{2}P^{\mathrm T}+\tfrac{k^{2}}{\xi}P^{\mathrm L}\bigr)
-\Bigl(\tfrac{1}{k^{2}}P^{\mathrm T}+\tfrac{\xi}{k^{2}}P^{\mathrm L}\Bigr)
-=P^{\mathrm T}+P^{\mathrm L}=\delta .
+\bigl(k^{2}P_{\mathrm T}+\tfrac{k^{2}}{\xi}P_{\mathrm L}\bigr)
+\Bigl(\tfrac{1}{k^{2}}P_{\mathrm T}+\tfrac{\xi}{k^{2}}P_{\mathrm L}\Bigr)
+=P_{\mathrm T}+P_{\mathrm L}=\delta .
 $$
 
 **The gauge parameter.** $\xi=1$ is Feynman gauge, $\xi=0$ is Landau gauge, and the physical amplitudes are independent
@@ -116,8 +116,8 @@ of $\xi$ when the external photons are transverse and the current is conserved.
 | gauge | $\xi$ | the propagator | the operator |
 |---|---|---|---|
 | Feynman | $1$ | $-i\delta_{\mu\nu}/(k^{2}+i\epsilon)$ | $k^{2}\delta_{\mu\nu}$, the fixing cancels the longitudinal part |
-| Landau | $0$ | $-iP^{\mathrm T}_{\mu\nu}/(k^{2}+i\epsilon)$ | the transverse part only; the longitudinal mode is a constraint |
-| general | $\xi$ | the display | $k^{2}P^{\mathrm T}+(k^{2}/\xi)P^{\mathrm L}$ |
+| Landau | $0$ | $-iP_{\mathrm T,\mu\nu}/(k^{2}+i\epsilon)$ | the transverse part only; the longitudinal mode is a constraint |
+| general | $\xi$ | the display | $k^{2}P_{\mathrm T}+(k^{2}/\xi)P_{\mathrm L}$ |
 
 **Why Feynman gauge is the simplest.** At $\xi=1$ the fixing term's $k_\mu k_\nu$ cancels the Maxwell operator's
 $-k_\mu k_\nu$ exactly, the operator is $k^{2}\delta_{\mu\nu}$, and the propagator is $-i\delta_{\mu\nu}/k^{2}$. The
@@ -125,8 +125,8 @@ simplicity is the price of propagating a longitudinal and a timelike component t
 removed; the compensation is that the Ward identity removes them from every physical amplitude.
 
 **Why Landau gauge is the transverse one.** At $\xi=0$ the fixing is a hard constraint $\partial_\mu A_\mu=0$, the
-longitudinal eigenvalue is infinite, and the propagator is $-iP^{\mathrm T}/k^{2}$. The equation it solves is
-$\bigl(k^{2}\delta_{\mu\nu}-k_\mu k_\nu\bigr)D_{\nu\rho}=-iP^{\mathrm T}_{\mu\rho}$ and not $-i\delta_{\mu\rho}$: it is
+longitudinal eigenvalue is infinite, and the propagator is $-iP_{\mathrm T}/k^{2}$. The equation it solves is
+$\bigl(k^{2}\delta_{\mu\nu}-k_\mu k_\nu\bigr)D_{\nu\rho}=-iP_{\mathrm T,\mu\rho}$ and not $-i\delta_{\mu\rho}$: it is
 a pseudo-inverse, and the projector on the right is the statement that the longitudinal mode is not propagated.
 
 **The pole and the residue.** The pole is at $k^{2}=0$, and the residue is $-i$ times a projector. In Feynman gauge the
@@ -261,8 +261,7 @@ is $i/2m_0$ in $k_0$, the relativistic normalisation that the scalar's single co
 to cancel it, which is the statement that the scalar has no spin sum.
 
 **The massless limit.** At $m_0=0$ the propagator is $i/k^{2}$, the Coulomb Green's function's momentum-space form; its
-static three-dimensional transform is the Coulomb potential $1/(4\pi r)$, which is what a static charge's exchange
-produces. The mass adds the exponential: the static potential becomes the Yukawa one, $e^{-m_0r}/(4\pi r)$.
+static three-dimensional transform is the Coulomb Green's function $1/(4\pi r)$ for a unit source. With the corpus unrationalized coupling, the potential between static charges is $e_1e_2/r$; the mass adds the exponential and the unit-source Green's function becomes the Yukawa one, $e^{-m_0r}/(4\pi r)$.
 
 **Why it is simpler.** A scalar has one component and no gauge redundancy, so its propagator is the simplest of the
 three. The complexity of the photon's is the gauge's, and the complexity of the fermion's is the spin's.
@@ -271,7 +270,7 @@ three. The complexity of the photon's is the gauge's, and the complexity of the 
 
 | line | the pole | the residue | the numerator | the gauge parameter | on-shell states |
 |---|---|---|---|---|---|
-| photon | $k^{2}=0$ | $-iP^{\mathrm T}_{\mu\nu}$ | none | $\xi$ | two transverse |
+| photon | $k^{2}=0$ | $-iP_{\mathrm T,\mu\nu}$ | none | $\xi$ | two transverse |
 | fermion | $p^{2}=m^{2}$ | $i$ in $p_0$ | $i\sum_{\mu}p_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}+m$ | none | two spin |
 | scalar | $k^{2}=m_0^{2}$ | $i/2m_0$ | none | none | one |
 
@@ -298,11 +297,11 @@ unit residues are the statement $Z_3=Z_2=1$ at tree order, not a theorem about t
 ## Checks
 
 1. The inverse equation. $K(k)D(k)=-i$; the algebraic inverse is $1/K$, and the $-i$ is the rule's.
-2. The projectors. $P^{\mathrm T}+P^{\mathrm L}=\delta$; $(P^{\mathrm T})^{2}=P^{\mathrm T}$; $P^{\mathrm T}P^{\mathrm L}=0$.
+2. The projectors. $P_{\mathrm T}+P_{\mathrm L}=\delta$; $(P_{\mathrm T})^{2}=P_{\mathrm T}$; $P_{\mathrm T}P_{\mathrm L}=0$.
 3. The eigenvalues. $k^{2}$ three times and $k^{2}/\xi$ once; determinant $(k^{2})^{4}/\xi$.
 4. The zero mode. $\bigl(k^{2}\delta_{\mu\nu}-k_\mu k_\nu\bigr)k_\nu=0$ before the fixing.
 5. Feynman gauge. $\xi=1$: $D=-i\delta_{\mu\nu}/k^{2}$, the operator $k^{2}\delta_{\mu\nu}$.
-6. Landau gauge. $\xi=0$: $D=-iP^{\mathrm T}_{\mu\nu}/k^{2}$, and $D^{-1}D=-iP^{\mathrm T}$.
+6. Landau gauge. $\xi=0$: $D=-iP_{\mathrm T,\mu\nu}/k^{2}$, and $D^{-1}D=-iP_{\mathrm T}$.
 7. The longitudinal contraction. $k_\mu D_{\mu\nu}k_\nu=-i\xi$; nonzero for every $\xi\neq0$.
 8. The exchange. $J_1DJ_2=-iJ_1\cdot J_2/k^{2}$ for conserved currents, in every gauge.
 9. The Dirac square. $(i\sum_{\mu}p_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}-m)(i\sum_{\mu}p_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}+m)=p^{2}-m^{2}$; $\{iL_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}},iL_{e_{\nu}}R_{\vec e_{\mathrm{spt}(\nu)}}\}=2\varepsilon_\mu\delta_{\mu\nu}$.
@@ -334,7 +333,7 @@ theory is exact at the order it is written.
 |---|---|
 | $D_{\mu\nu}(k)$ | the photon propagator |
 | $\xi$ | the gauge parameter |
-| $P^{\mathrm T},P^{\mathrm L}$ | the transverse and longitudinal projectors |
+| $P_{\mathrm T},P_{\mathrm L}$ | the transverse and longitudinal projectors |
 | $S(p)$ | the Dirac propagator |
 | $\Delta(k)$ | the scalar propagator |
 | $i\epsilon$ | the Feynman prescription |

@@ -139,7 +139,7 @@ removed, and the parent's central question removed with it.
 
 **Every other category uses this corner as a baseline.** There the classical limit is the cheap first approximation,
 its error is one power of the coupling, and the loop is a correction on top. The parent note puts the number at
-$\alpha_{4}/\pi=1.85\%$ at $M_{X}$ and $0.43\%$ at $M_{P}$ and calls it "the phase's only genuine error bar". Read
+$\alpha_{4}/\pi=1.85\%$ at $M_{X}$ and $0.42\%$ at $M_{P}$ and calls it "the phase's only genuine error bar". Read
 in that frame, the classical corner is where a computation starts.
 
 **Here it is where the subject ends.** The classical result contains no condensate, so a $1.85\%$-sized term is not

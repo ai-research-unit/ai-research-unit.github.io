@@ -43,10 +43,10 @@ carrier mass; the second is the smaller, and it is the one the density cannot wr
 
 | bound state | constituents | in the density? |
 |---|---|---|
-| positronium | $e^+e^-$ | yes |
-| muonium | $\mu^+e^-$ | yes |
-| hydrogen | $p e^-$ | no |
-| deuterium | $d e^-$ | no |
+| positronium | $e_{+}e_{-}$ | yes |
+| muonium | $\mu_{+}e_{-}$ | yes |
+| hydrogen | $p e_{-}$ | no |
+| deuterium | $d e_{-}$ | no |
 
 The corner's value is the same in all four, because it depends on the charge and the electron mass. What differs is whether the density can write the state down.
 

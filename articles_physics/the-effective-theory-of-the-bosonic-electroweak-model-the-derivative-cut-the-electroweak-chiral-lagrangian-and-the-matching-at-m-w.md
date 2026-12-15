@@ -1,5 +1,8 @@
 # __The Effective Theory of the Bosonic Electroweak Model: The Derivative Cut, the Electroweak Chiral Lagrangian and the Matching at $M_W$__
 
+**Coupling convention.** The corpus unrationalized charges satisfy $e^2=\alpha_u$ and $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$. The rationalized amplitude couplings used in the mass, decay, vertex and gauge-self-interaction displays are $\hat e=2\sqrt2\pi e$, $\hat g=2\sqrt2\pi g$, $\hat g_{\mathrm Y}=2\sqrt2\pi g_{\mathrm Y}$, with $\hat e=\hat g\sin\theta_W=\hat g_{\mathrm Y}\cos\theta_W$. At $M_Z$: $e=0.03527$, $g=0.07335$, $g_{\mathrm Y}=0.04022$ and $\hat e=0.31339$, $\hat g=0.65174$, $\hat g_{\mathrm Y}=0.35742$.
+
+
 ----> <a href="../articles_physics_simplified/the-effective-theory-of-the-bosonic-electroweak-model-the-derivative-cut-the-electroweak-chiral-lagrangian-and-the-matching-at-m-w_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
@@ -7,7 +10,7 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 
 ## Introduction
 
-**The claim.** Below the electroweak scale the bosonic electroweak model is replaced by an effective theory obtained by a derivative cut. The heavy $W^\pm$, $Z$ and $h$ are integrated out; the massless photon survives, and the three Goldstone directions organize into the electroweak chiral Lagrangian when the Higgs is taken heavy. Matching at $M_W$ fixes the coefficients of the surviving operators in terms of the four bosonic parameters, with no spin-half or colour operator entering.
+**The claim.** Below the electroweak scale the bosonic electroweak model is replaced by an effective theory obtained by a derivative cut. The heavy $W_{\pm}$, $Z$ and $h$ are integrated out; the massless photon survives, and the three Goldstone directions organize into the electroweak chiral Lagrangian when the Higgs is taken heavy. Matching at $M_W$ fixes the coefficients of the surviving operators in terms of the four bosonic parameters, with no spin-half or colour operator entering.
 
 **The answer.** With the scale $M_W$ and the electroweak chiral field $U=e^{i\pi_{a}\tau_a/v}$,
 
@@ -29,7 +32,7 @@ The low-energy expansion is organized by powers of $p/M_W$, where $p$ is a typic
 In the bosonic model there are no spin-half fields and no colour fields, so the derivative expansion contains only:
 
 - the photon kinetic term $-\frac14F^2$;
-- gauge-invariant photon self-interactions beginning at dimension eight, generated at one loop by virtual $W^\pm$ exchange;
+- gauge-invariant photon self-interactions beginning at dimension eight, generated at one loop by virtual $W_{\pm}$ exchange;
 - the electroweak chiral Lagrangian for the Goldstone directions if the Higgs is heavy compared with the matching scale;
 - if $m_h$ is near the matching scale, the Higgs field is kept and the transverse/longitudinal vector description is the linear one of [The Complete Lagrangian Density](the-complete-lagrangian-density-of-the-bosonic-electroweak-model.html).
 
@@ -59,7 +62,7 @@ $$
 +\frac{v^2}{4}\left(1+\frac{h}{v}\right)^2\operatorname{Tr}\bigl[(D_\mu U)^\dagger D_{\mu} U\bigr]-V(h).
 $$
 
-The three Goldstone directions become the longitudinal polarisations of $W^\pm$ and $Z$; the photon remains transverse and massless. The chiral Lagrangian contains no fermion kinetic term, no Yukawa term and no colour term. Its coefficients are fixed by $g$, $g_{\mathrm Y}$ and $v$; the Higgs mass enters only if $h$ is retained.
+The three Goldstone directions become the longitudinal polarisations of $W_{\pm}$ and $Z$; the photon remains transverse and massless. The chiral Lagrangian contains no fermion kinetic term, no Yukawa term and no colour term. Its coefficients are fixed by $g$, $g_{\mathrm Y}$ and $v$; the Higgs mass enters only if $h$ is retained.
 
 ## Matching at $M_W$
 
@@ -70,10 +73,10 @@ Matching the full bosonic electroweak model onto the effective theory at the sca
 | $\frac{v^2}{4}\operatorname{Tr}[(D_\mu U)^\dagger D_{\mu} U]$ | $1$ | scalar kinetic term |
 | $(\partial h)^2/2$ | $1$ if $h$ retained | scalar kinetic term |
 | $hVV$ and $h^2VV$ | $2M_V^2/v$, $M_V^2/v^2$ | scalar kinetic term |
-| $F^4/M_W^4$ | $O((2\pi\alpha_u)^{2})$ at one loop | virtual $W^\pm$ exchange |
+| $F^4/M_W^4$ | $O((2\pi\alpha_u)^{2})$ at one loop | virtual $W_{\pm}$ exchange |
 | $\theta$-type terms | none | no $\theta$ term in the bosonic category |
 
-The matching is performed at $M_W$ because that is the lightest heavy-vector threshold; below it the $W^\pm$ are removed. The $Z$ and $h$ thresholds are nearby and enter through finite threshold corrections of order $m_h^2/M_W^2$ when $h$ is integrated out. The photon remains and its effective coupling is $e$ at the matching scale, running only through the scalar and vector loops of [The One-Loop Coefficient](the-one-loop-coefficient-of-the-bosonic-electroweak-model-the-beta-functions-of-g-and-g-y-and-the-higgs-quartic.html).
+The matching is performed at $M_W$ because that is the lightest heavy-vector threshold; below it the $W_{\pm}$ are removed. The $Z$ and $h$ thresholds are nearby and enter through finite threshold corrections of order $m_h^2/M_W^2$ when $h$ is integrated out. The photon remains and its effective coupling is $e$ at the matching scale, running only through the scalar and vector loops of [The One-Loop Coefficient](the-one-loop-coefficient-of-the-bosonic-electroweak-model-the-beta-functions-of-g-and-g-y-and-the-higgs-quartic.html).
 
 There is no matching to a Fermi operator: the analogous four-fermion terms of the parent electroweak EFT require external spin-half fields, which are absent. There is no colour matching and no gluon operator.
 
@@ -83,18 +86,18 @@ No spin-half operator, no magnetic-dipole operator, no four-fermion operator, no
 
 ## The Derivative Cut and the Light Fields
 
-The bosonic electroweak model has four connections and one scalar doublet. Below the electroweak scale the massive fields $W^\pm$, $Z$ and the Higgs $h$ can be integrated out, leaving the massless photon and, in the nonlinear description, the Goldstone modes organized into a chiral matrix. The expansion is controlled by the ratio $p/M_W$, where $p$ is a typical external momentum; operators are organized by their loop order and by their dimension in the derivative expansion.
+The bosonic electroweak model has four connections and one scalar doublet. Below the electroweak scale the massive fields $W_{\pm}$, $Z$ and the Higgs $h$ can be integrated out, leaving the massless photon and, in the nonlinear description, the Goldstone modes organized into a chiral matrix. The expansion is controlled by the ratio $p/M_W$, where $p$ is a typical external momentum; operators are organized by their loop order and by their dimension in the derivative expansion.
 
 The derivative cut removes fields whose masses are of order $M_W$ or larger from the low-energy effective action. At tree level, integrating out a heavy field means substituting its classical equation of motion into the action; at one loop, it means matching the full and effective theories at the heavy threshold and absorbing the difference into local operators. The bosonic model has no spin-half fields and no colour fields, so the effective theory below $M_W$ contains only the photon, the possible light Higgs if $m_h<M_W$, and the Goldstone modes that are absorbed into the longitudinal polarisations of the heavy vectors above the threshold. The massless photon remains because $\mathrm{U}(1)_{\mathrm{em}}$ is unbroken.
 
 The leading operators of the low-energy expansion are:
 
 - the photon kinetic term $-\tfrac14F_{\mu\nu}F_{\mu\nu}$;
-- the photon self-interactions beginning at dimension eight, generated at one loop by virtual $W^\pm$ exchange;
+- the photon self-interactions beginning at dimension eight, generated at one loop by virtual $W_{\pm}$ exchange;
 - the electroweak chiral Lagrangian for the Goldstone directions if the Higgs is heavy compared with the matching scale;
 - if $m_h$ is near or below the matching scale, the Higgs field is retained and the linear description of the broken bosonic electroweak model is used.
 
-At tree level the photon has no self-interaction because the abelian field strength is linear in $A_\mu$. Integrating out the massive vectors at tree level cannot generate an $F^4$ term because the heavy vectors couple to the photon only through the gauge-invariant kinetic and mass terms, and the tree-level exchange of a massive vector between photons produces operators of dimension six or higher that vanish on shell for on-shell photons or are absent by gauge invariance. The leading photon self-coupling is a one-loop $W^\pm$ effect, the Euler–Heisenberg-type operator of order $(2\pi\alpha_u)^{2}/M_W^4$, analogous to the electron loop in QED but with the $W$ replacing the electron. There is no top-quark or other spin-half loop contribution.
+At tree level the photon has no self-interaction because the abelian field strength is linear in $A_\mu$. Integrating out the massive vectors at tree level cannot generate an $F^4$ term because the heavy vectors couple to the photon only through the gauge-invariant kinetic and mass terms, and the tree-level exchange of a massive vector between photons produces operators of dimension six or higher that vanish on shell for on-shell photons or are absent by gauge invariance. The leading photon self-coupling is a one-loop $W_{\pm}$ effect, the Euler–Heisenberg-type operator of order $(2\pi\alpha_u)^{2}/M_W^4$, analogous to the electron loop in QED but with the $W$ replacing the electron. There is no top-quark or other spin-half loop contribution.
 
 ## The Electroweak Chiral Lagrangian
 
@@ -127,11 +130,11 @@ in the convention where $\tau_a=\sigma_a/2$ and the right hypercharge generator 
 
 $$
 \frac{v^2}{4}\operatorname{Tr}\left[(D_\mu U)^\dagger D_{\mu} U\right]
-=\frac12(\partial_\mu\pi_{a})^2+\frac{g^2v^2}{4}W_{a,\mu} W_{a,\mu}
+=\frac12(\partial_\mu\pi_{a})^2+\frac{\hat g^2v^2}{4}W_{a,\mu} W_{a,\mu}
 +\cdots,
 $$
 
-which reproduces the Goldstone kinetic term and the vector masses. The three Goldstone directions become the longitudinal polarisations of $W^\pm$ and $Z$; the photon remains transverse and massless. The chiral Lagrangian contains no fermion kinetic term, no Yukawa term and no colour term. Its coefficients at leading order are fixed by the three parameters $g,g_{\mathrm Y},v$; the Higgs mass enters only if the Higgs is retained.
+which reproduces the Goldstone kinetic term and the vector masses. The three Goldstone directions become the longitudinal polarisations of $W_{\pm}$ and $Z$; the photon remains transverse and massless. The chiral Lagrangian contains no fermion kinetic term, no Yukawa term and no colour term. Its coefficients at leading order are fixed by the three parameters $g,g_{\mathrm Y},v$; the Higgs mass enters only if the Higgs is retained.
 
 With the Higgs kept, the linear parametrization is
 
@@ -147,7 +150,7 @@ where $V(h)=\tfrac12m_h^2h^2+\tfrac{m_h^2}{2v}h^3+\tfrac{m_h^2}{8v^2}h^4$. Expan
 
 ## Matching at $M_W$
 
-Matching the full bosonic electroweak model onto the effective theory at the scale $\mu=M_W$ fixes the Wilson coefficients of the leading operators. The scalar kinetic term matches onto the chiral term with coefficient one; the Higgs kinetic and potential terms match onto the retained-Higgs effective Lagrangian if $h$ is kept. The $hVV$ and $h^2VV$ couplings are matched to $2M_W^2/v$, $2M_Z^2/v$, $M_W^2/v^2$ and $M_Z^2/(2v^2)$ in the density normalization, and the gauge self-interactions match onto the chiral covariant derivative. The photon remains massless and its effective coupling is $e$ at the matching scale; below $M_W$ it runs only through the light fields, which are the photon and possibly the Higgs, and the scalar and vector loops are encoded in the matching coefficients. The matching scale $M_W$ is chosen because the $W^\pm$ are the lightest heavy-vector threshold; the $Z$ and $h$ thresholds are nearby and enter through finite threshold corrections when they are integrated out.
+Matching the full bosonic electroweak model onto the effective theory at the scale $\mu=M_W$ fixes the Wilson coefficients of the leading operators. The scalar kinetic term matches onto the chiral term with coefficient one; the Higgs kinetic and potential terms match onto the retained-Higgs effective Lagrangian if $h$ is kept. The $hVV$ and $h^2VV$ couplings are matched to $2M_W^2/v$, $2M_Z^2/v$, $M_W^2/v^2$ and $M_Z^2/(2v^2)$ in the density normalization, and the gauge self-interactions match onto the chiral covariant derivative. The photon remains massless and its effective coupling is $e$ at the matching scale; below $M_W$ it runs only through the light fields, which are the photon and possibly the Higgs, and the scalar and vector loops are encoded in the matching coefficients. The matching scale $M_W$ is chosen because the $W_{\pm}$ are the lightest heavy-vector threshold; the $Z$ and $h$ thresholds are nearby and enter through finite threshold corrections when they are integrated out.
 
 The leading photon self-interaction $F^4$ appears at one loop through the $W$ loop. In the parent Standard Model the same operator receives contributions from the $W$ loop and from charged fermion loops (top, charm, tau, etc.); in the bosonic model only the $W$ loop contributes. The coefficient is of order $(2\pi\alpha_u)^{2}/M_W^4$ and is fixed by $g$ and $M_W$; there is no independent Wilson coefficient for the Euler–Heisenberg operator at this order beyond the gauge coupling and the vector mass. At dimension six there are operators such as $hF_{\mu\nu}F_{\mu\nu}$ or $hF_{\mu\nu}Z_{\mu\nu}$; in the linear model these are absent at tree level and generated at one loop by the $W$ loop. In the effective theory below $M_W$ they appear as local operators with coefficients determined by the matching. In the bosonic category there is no $h\to\gamma\gamma$ tree coupling and no four-fermion operator; the one-loop $h\gamma\gamma$ amplitude is finite and fixed by the $W$ loop.
 
@@ -176,7 +179,7 @@ The parent effective theory is [The Effective Theory of the Electroweak Model](t
 
 ## Summary
 
-The effective theory of the bosonic electroweak model is obtained by a derivative cut at $M_W$. Heavy $W^\pm$, $Z$ and (if heavier) $h$ are integrated out; the photon survives, and the Goldstone directions form the electroweak chiral Lagrangian $v^2/4\operatorname{Tr}[(D_\mu U)^\dagger D_{\mu} U]$.
+The effective theory of the bosonic electroweak model is obtained by a derivative cut at $M_W$. Heavy $W_{\pm}$, $Z$ and (if heavier) $h$ are integrated out; the photon survives, and the Goldstone directions form the electroweak chiral Lagrangian $v^2/4\operatorname{Tr}[(D_\mu U)^\dagger D_{\mu} U]$.
 
 Matching at $M_W$ fixes the chiral coefficients from $g$, $g_{\mathrm Y}$ and $v$; the first photon self-interaction is a one-loop $W$ effect. There are no spin-half, colour or Fermi operators.
 

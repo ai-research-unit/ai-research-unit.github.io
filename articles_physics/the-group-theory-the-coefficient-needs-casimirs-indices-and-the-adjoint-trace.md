@@ -19,7 +19,7 @@ $$
 [t_a,t_b]=i f_{abc}t_c ,
 $$
 
-with $f_{abc}$ totally antisymmetric. The adjoint representation is the algebra acting on itself, $(t_a^{\text{adj}})_{bc}=-if_{abc}$, and it is real and $d_A$-dimensional.
+with $f_{abc}$ totally antisymmetric. The adjoint representation is the algebra acting on itself, $(t_{\text{adj},a})_{bc}=-if_{abc}$, and it is real and $d_A$-dimensional.
 
 **The index.** For an irreducible representation $R$,
 

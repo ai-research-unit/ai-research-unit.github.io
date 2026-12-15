@@ -1,5 +1,8 @@
 # __The Complete Lagrangian Density of the Bosonic Electroweak Model__ (simplified)
 
+**Coupling convention.** The corpus unrationalized charges satisfy $e^2=\alpha_u$ and $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$; the rationalized amplitude couplings used in the mass, decay, vertex and gauge-self-interaction displays are $\hat e=2\sqrt2\pi e$, $\hat g=2\sqrt2\pi g$, $\hat g_{\mathrm Y}=2\sqrt2\pi g_{\mathrm Y}$, so $\hat e=\hat g\sin\theta_W=\hat g_{\mathrm Y}\cos\theta_W$.
+
+
 ----> <a href="../articles_physics/the-complete-lagrangian-density-of-the-bosonic-electroweak-model.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
@@ -8,8 +11,8 @@
 ## The Load-Bearing Ideas
 
 1. **Symmetric density.** $\mathcal L_{\mathrm{BE}}=-\tfrac14F_{a,\mu\nu}F_{a,\mu\nu}-\tfrac14B_{\mu\nu}B_{\mu\nu}+(D_\mu H)^\dagger(D_{\mu} H)+\mu^2H^\dagger H-\lambda(H^\dagger H)^2$.
-2. **Broken density.** Three curvature terms ($W^\pm$, $Z$, photon), $M_W^2W^+W^-$ and $\tfrac12M_Z^2Z^2$, the scalar kinetic and mass terms, four Higgs–vector terms and $h^3,h^4$.
-3. **Masses.** $M_W=gv/2$, $M_Z=\sqrt{g^2+g_{\mathrm Y}^2}v/2$, $M_A=0$; $m_h^2=2\lambda v^2$.
+2. **Broken density.** Three curvature terms ($W_{\pm}$, $Z$, photon), $M_W^2W_{+}W_{-}$ and $\tfrac12M_Z^2Z^2$, the scalar kinetic and mass terms, four Higgs–vector terms and $h^3,h^4$.
+3. **Masses.** $M_W=\hat g\,v/2$, $M_Z=\sqrt{\hat g^2+\hat g_{\mathrm Y}^2}\,v/2$, $M_A=0$; $m_h^2=2\lambda v^2$.
 4. **Counts.** $11$ pieces, $13$ rows with the two vector masses, $17$ vertices with the six gauge structures, and $4$ parameters.
 5. **Absences.** No colour, spin-half, Yukawa, fermion mass, theta or mixing term; no tree-level $h\gamma\gamma$ or $h\gamma Z$ coupling.
 
@@ -17,7 +20,7 @@
 
 The broken-basis $hZZ$ and $h^2ZZ$ coefficients are fixed by $M_Z$ and $v$ (or $g,g_{\mathrm Y},v$), not independent. The photon is massless because the vacuum is neutral.
 
-The symmetric density has exactly five operators: $-\frac14F_{a,\mu\nu}F_{a,\mu\nu}$, $-\frac14B_{\mu\nu}B_{\mu\nu}$, $(D_\mu H)^\dagger D_{\mu} H$, $\mu^2H^\dagger H$ and $-\lambda(H^\dagger H)^2$. Each is a Lorentz scalar, invariant under $\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$, of dimension at most four; no mixed $F_{a}B$ term is a gauge singlet, no bare vector mass is gauge invariant, no scalar cubic is hypercharge invariant, and a theta term is a total derivative excluded with the vacuum-angle block. In the broken basis the density has three curvature terms ($W^\pm$, $Z$, photon), two vector masses, the radial scalar kinetic and mass terms, four Higgs–vector interactions ($hW^+W^-$, $hZZ$, $h^2W^+W^-$, $h^2ZZ$) and two Higgs self-interactions ($h^3$, $h^4$), with $11$ pieces and $13$ rows including the two masses. The six gauge structures inside the three curvatures give $17$ vertices. The $hVV$ coefficients are fixed by $M_V$ and $v$ through $M_V^2(1+h/v)^2$; the Higgs self-couplings are fixed by $m_h$ and $v$. The photon has no mass and no tree-level $h\gamma\gamma$ or $h\gamma Z$ coupling. There are four parameters, no colour, no spin-half, no Yukawa, no fermion mass, no theta angle and no mixing term; the parent Standard Model density keeps all of those blocks and is not modified by this particular case.
+The symmetric density has exactly five operators: $-\frac14F_{a,\mu\nu}F_{a,\mu\nu}$, $-\frac14B_{\mu\nu}B_{\mu\nu}$, $(D_\mu H)^\dagger D_{\mu} H$, $\mu^2H^\dagger H$ and $-\lambda(H^\dagger H)^2$. Each is a Lorentz scalar, invariant under $\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$, of dimension at most four; no mixed $F_{a}B$ term is a gauge singlet, no bare vector mass is gauge invariant, no scalar cubic is hypercharge invariant, and a theta term is a total derivative excluded with the vacuum-angle block. In the broken basis the density has three curvature terms ($W_{\pm}$, $Z$, photon), two vector masses, the radial scalar kinetic and mass terms, four Higgs–vector interactions ($hW_{+}W_{-}$, $hZZ$, $h^2W_{+}W_{-}$, $h^2ZZ$) and two Higgs self-interactions ($h^3$, $h^4$), with $11$ pieces and $13$ rows including the two masses. The six gauge structures inside the three curvatures give $17$ vertices. The $hVV$ coefficients are fixed by $M_V$ and $v$ through $M_V^2(1+h/v)^2$; the Higgs self-couplings are fixed by $m_h$ and $v$. The photon has no mass and no tree-level $h\gamma\gamma$ or $h\gamma Z$ coupling. There are four parameters, no colour, no spin-half, no Yukawa, no fermion mass, no theta angle and no mixing term; the parent Standard Model density keeps all of those blocks and is not modified by this particular case.
 
 ## Five-Sentence Summary
 

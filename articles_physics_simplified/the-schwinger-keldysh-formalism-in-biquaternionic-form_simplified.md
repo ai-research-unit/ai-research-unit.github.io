@@ -12,7 +12,7 @@
 The closed-time path $\mathcal{C}$ runs along the real time axis from $-\infty$ to $+\infty$ and back, with a possible excursion into the imaginary direction; on the two legs $\mathcal{C}_+,\mathcal{C}_-$ the field is defined separately as $\tilde\Xi_\pm$. The generating functional is
 
 $$
-Z[\tilde J_{\Phi,+},\tilde J_{\Phi,-}]=\int\mathcal{D}\tilde\Xi_+\mathcal{D}\tilde\Xi_-\;\exp(i\theta_{\mathrm{act}}^{+}-i\theta_{\mathrm{act}}^{-}+i\theta_{\mathrm{sr}}),
+Z[\tilde J_{\Phi,+},\tilde J_{\Phi,-}]=\int\mathcal{D}\tilde\Xi_+\mathcal{D}\tilde\Xi_-\;\exp(i\theta_{\mathrm{act},+}-i\theta_{\mathrm{act},-}+i\theta_{\mathrm{sr}}),
 $$
 
 with branch actions $\theta_{\mathrm{act},\pm}=2\pi S[\tilde\Xi_\pm]$ and source angle $\theta_{\mathrm{sr}}=2\pi\int(\tilde J_{\Phi,+}\tilde\Xi_+-\tilde J_{\Phi,-}\tilde\Xi_-)$ — all real and dimensionless — the relative sign between branches being what makes the formalism genuinely *in-in*: the final state is summed over, not fixed.

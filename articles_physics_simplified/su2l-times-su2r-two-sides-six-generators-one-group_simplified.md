@@ -1,5 +1,8 @@
 # __$\mathrm{SU}(2)_L\times\mathrm{SU}(2)_R$: Two Sides, Six Generators, One Group (simplified)__
 
+**Coupling convention.** The corpus unrationalized charges satisfy $e^2=\alpha_u$ and $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$; the rationalized amplitude couplings used in the mass, decay, vertex and gauge-self-interaction displays are $\hat e=2\sqrt2\pi e$, $\hat g=2\sqrt2\pi g$, $\hat g_{\mathrm Y}=2\sqrt2\pi g_{\mathrm Y}$, so $\hat e=\hat g\sin\theta_W=\hat g_{\mathrm Y}\cos\theta_W$.
+
+
 ----> <a href="../articles_physics/su2l-times-su2r-two-sides-six-generators-one-group.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
@@ -74,7 +77,7 @@ $$
 and a central value is invariant under the diagonal $g_L=g_R$. Setting $g_R=g_L^{*}$ instead is the tie, which the corpus's Hermitian pair supplies:
 
 $$
-\mathrm{Hp}_{\tilde Q}=L_{\tilde Q}R_{\tilde Q^{*}},\qquad\text{unit-norm slice: } \mathrm{SL}(2,\mathbb{C})\longrightarrow\mathrm{SO}^{+}(1,3)\ \text{twofold}.
+\mathrm{Hp}_{\tilde Q}=L_{\tilde Q}R_{\tilde Q^{*}},\qquad\text{unit-norm slice: } \mathrm{SL}(2,\mathbb{C})\longrightarrow\mathrm{SO}_{+}(1,3)\ \text{twofold}.
 $$
 
 So the corpus contains both groups and the difference between them is one involution: untie the two sides and the group is $\mathrm{SU}(2)\times\mathrm{SU}(2)$ — $\mathrm{Spin}(4)$, Euclidean, two parameters modulo the rescaling $\tilde Q\to\digamma_{\mathrm{cfm}}\tilde Q$, $\tilde Q_2\to\digamma_{\mathrm{cfm}}^{-1}\tilde Q_2$; tie them by Hermitian conjugation and it is the Lorentz group, one parameter on the unit slice. Physics uses the tied version for spacetime and the untied version for internal symmetry, and the arithmetic is the same in both.
@@ -118,7 +121,7 @@ What would settle role four: a resonance of the right-handed charged boson decay
 
 1. The two one-sided families of the rotor part give $L(\mathfrak{k})\oplus R(\mathfrak{k})=\mathfrak{so}(4)$ of dimension $3+3=6$ and rank $2$, so $\mathrm{SU}(2)_L\times\mathrm{SU}(2)_R=\mathrm{Spin}(4)$ sits in the algebra at the element level with no operator layer.
 2. The two factors are the self-dual and anti-self-dual halves, distinguished by brackets $+2$ against $-2$ and by $\omega_{\imath}$ against $\tau_{\imath}$, so they are mirror images rather than copies.
-3. Tying the sides by $g_R=g_L^{*}$ rather than the diagonal $g_L=g_R$ turns $\mathrm{Spin}(4)$ into the Lorentz group, $\mathrm{SL}(2,\mathbb{C})\to\mathrm{SO}^{+}(1,3)$ twofold, so the left–right group and the Lorentz group are one object tied or untied.
+3. Tying the sides by $g_R=g_L^{*}$ rather than the diagonal $g_L=g_R$ turns $\mathrm{Spin}(4)$ into the Lorentz group, $\mathrm{SL}(2,\mathbb{C})\to\mathrm{SO}_{+}(1,3)$ twofold, so the left–right group and the Lorentz group are one object tied or untied.
 4. The group acts on two modules — the eight-real carrier, where it is spacetime, and the sixteen-complex tensor factors, where it is internal — and the one-sided action is vector-like, which is the chiral wall that keeps chirality a declared assignment.
 5. Three of four physical roles are realised — spacetime rotations, the strong sector's chiral symmetry, and the custodial symmetry giving $\rho=1$ to a part in a thousand — while the local left–right symmetry is unobserved, bounded only from below.
 

@@ -36,7 +36,7 @@ correction, with the rest neglected. Its error is the first term left out. A cor
 nothing — so this error bar does not vanish at $g_{4}=0$, and the article's subject is what happens to it.
 
 **The parent's numbers.** $\alpha_{4}/\pi=1.85\%=1.8\times10^{-2}$ at $M_{X}$, where $\alpha_{4}=0.0581$; and
-$0.43\%$ at $M_{P}$, where $\alpha_{4}=0.0135$. The piece is a remainder on the *connection*: its coefficient is a
+$0.42\%$ at $M_{P}$, where $\alpha_{4}=0.0132$. The piece is a remainder on the *connection*: its coefficient is a
 quartic in $g_{4}$ times a group factor, and the group factor is $\mathrm{SU}(4)$'s. Two per cent is not a small
 error for a first correction, which is why the value's effect on it has to be stated at this size.
 

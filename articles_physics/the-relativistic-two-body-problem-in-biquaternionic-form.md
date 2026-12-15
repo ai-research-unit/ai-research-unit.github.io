@@ -1,5 +1,7 @@
 # __The Relativistic Two-Body Problem in Biquaternionic Form__
 
+**Charge convention.** Charges are dimensionless Original Planck charges with $\epsilon_0=1$; the elementary charge magnitude is $e^{2}=\alpha_u=1/861.023$, the Coulomb potential is $e/r$, the force is $e_1e_2/r^2$, and the electron carries $-e$. The charge/coupling letter $q$ is signed as stated on the page: $q=Qe$ where the page uses the electric-charge sign, and $q=-Qe$ where it uses the opposite coupling sign.
+
 ----> <a href="../articles_physics_simplified/the-relativistic-two-body-problem-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
@@ -447,7 +449,7 @@ the light daughter carrying the larger share. The conservation law $\tilde{P}_{\
 
 Everything above is kinematic. The first systematic dynamics of two interacting relativistic spin-$\tfrac12$ particles is the **Breit equation** (Breit 1929), also called the **Dirac–Coulomb–Breit equation**. For $N$ particles it reads
 
-$$i\frac{\partial\theta_{\mathrm{rap}}}{\partial  r'_t} = \left(\sum_i  H_{\mathrm D}(i) + \sum_{\imath>j}\frac{ϙ_iϙ_j}{r_{ij}} + \sum_{\imath>j} B_{ij}\right)\theta_{\mathrm{rap}} ,
+$$i\frac{\partial\theta_{\mathrm{rap}}}{\partial  r'_t} = \left(\sum_i  H_{\mathrm D}(i) + \sum_{\imath>j}\frac{q_iq_j}{r_{ij}} + \sum_{\imath>j} B_{ij}\right)\theta_{\mathrm{rap}} ,
 $$
 
 where $H_{\mathrm D}(i)$ is the one-particle Dirac Hamiltonian of particle $i$, the Coulomb term is instantaneous, and the **Breit operator**

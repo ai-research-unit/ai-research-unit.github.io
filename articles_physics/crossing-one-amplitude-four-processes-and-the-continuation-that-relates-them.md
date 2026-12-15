@@ -50,12 +50,12 @@ which in the massless limit is $s+t+u=0$. The three are not independent, and the
 **The claim.** The corpus has three scattering articles and they compute three amplitudes:
 $$
 \begin{aligned}
-\text{Møller: }&e^{-}e^{-}\to e^{-}e^{-}, && \text{$t$- and $u$-channel,}\\
-\text{Bhabha: }&e^{+}e^{-}\to e^{+}e^{-}, && \text{$s$- and $t$-channel,}\\
-\text{Compton: }&e^{-}\gamma\to e^{-}\gamma, && \text{$s$- and $u$-channel.}
+\text{Møller: }&e_{-}e_{-}\to e_{-}e_{-}, && \text{$t$- and $u$-channel,}\\
+\text{Bhabha: }&e_{+}e_{-}\to e_{+}e_{-}, && \text{$s$- and $t$-channel,}\\
+\text{Compton: }&e_{-}\gamma\to e_{-}\gamma, && \text{$s$- and $u$-channel.}
 \end{aligned}
 $$
-With pair annihilation $\gamma\gamma\to e^{+}e^{-}$ — the same function as Compton, read in the crossed channel — these are four processes and two amplitudes, and the two amplitudes are one function of $(s,t,u)$ continued into four regions.
+With pair annihilation $\gamma\gamma\to e_{+}e_{-}$ — the same function as Compton, read in the crossed channel — these are four processes and two amplitudes, and the two amplitudes are one function of $(s,t,u)$ continued into four regions.
 
 **The Møller–Bhabha identification, as the corpus verified it.** In the massless limit the spin-averaged squared matrix elements are
 $$
@@ -73,7 +73,7 @@ the Bhabha bracket evaluated directly and the Møller bracket evaluated at the p
 
 **Compton, and the third channel.** The Compton amplitude's two diagrams are the $s$-channel and the $u$-channel of the same function — the two orderings of the photon's attachment — and crossing the $s$-channel electron line turns the process into pair annihilation. [Thomson and Compton Scattering](the-tree-amplitudes-of-qed-compton-bhabha-moller-and-pair-annihilation.html) computes the polarization algebra; the article cites it for the amplitude and adds only the reading: **the same exchange that maps Møller to Bhabha maps Compton to annihilation**, and the polarization sum's Klein–Nishina form is the $u$-channel's share of one function.
 
-**The count, stated once.** Two amplitudes, four processes: the electron–electron family ($e^{-}e^{-}\to e^{-}e^{-}$, $e^{+}e^{-}\to e^{+}e^{-}$) and the electron–photon family ($e^{-}\gamma\to e^{-}\gamma$, $\gamma\gamma\to e^{+}e^{-}$). Crossing does not relate the two families — they have different external states and different couplings — and the article says so because "four processes, one amplitude" is true of each pair and false of the four together. **The precise statement is: two amplitudes, each read in two channels**, and the corpus's own three articles plus the annihilation process that it does not write are exactly the two pairs.
+**The count, stated once.** Two amplitudes, four processes: the electron–electron family ($e_{-}e_{-}\to e_{-}e_{-}$, $e_{+}e_{-}\to e_{+}e_{-}$) and the electron–photon family ($e_{-}\gamma\to e_{-}\gamma$, $\gamma\gamma\to e_{+}e_{-}$). Crossing does not relate the two families — they have different external states and different couplings — and the article says so because "four processes, one amplitude" is true of each pair and false of the four together. **The precise statement is: two amplitudes, each read in two channels**, and the corpus's own three articles plus the annihilation process that it does not write are exactly the two pairs.
 
 ## What Crossing Does Not Say
 

@@ -15,7 +15,7 @@
 
 **Positronium and hydrogen.** An electron and a positron bind through the photon's Coulomb potential:
 $$
-V_{e^+\!e^-}(r)=-\frac{\alpha_u}{r}.
+V_{e_{+}\!e_{-}}(r)=-\frac{\alpha_u}{r}.
 $$
 With reduced mass $\mu=m_e/2$, the non-relativistic levels are
 $$
@@ -36,7 +36,7 @@ at short distance plus a confining linear term $\sigma$ at large distance. In a 
 
 ## Compton Scattering
 
-**Electron–photon.** The tree-level QED amplitude for $\gamma e^-\to\gamma e^-$ has $s$- and $u$-channel electron exchange. Its polarised squared amplitude is the Klein–Nishina formula
+**Electron–photon.** The tree-level QED amplitude for $\gamma e_{-}\to\gamma e_{-}$ has $s$- and $u$-channel electron exchange. Its polarised squared amplitude is the Klein–Nishina formula
 $$
 \frac{\mathrm d\sigma}{\mathrm d\Omega}
 =\frac{\alpha_u^{2}}{2m_e^2}\left(\frac{\omega'}{\omega}\right)^2
@@ -90,7 +90,7 @@ in the one-loop leading-log form, with thresholds when a fermion mass is crossed
 
 ## Summary
 
-At low energy QCD+QED binds $e^+e^-$ and hydrogen through the photon Coulomb potential and heavy quarks through the colour-Coulomb plus confining potential; the octet colour channel is repulsive. Compton scattering on an electron follows Klein–Nishina, and on a quark the same formula with the quark's mass and charge; higher-order photon–gluon emission adds $g_s e^2$ amplitudes. Radiative corrections include the one-loop anomalous magnetic moment $a_e=\alpha_u$ and the vacuum polarisation of the photon with coefficient $b_{\mathrm{em}}=32/3$ from the nine charged species. There is no weak or scalar contribution.
+At low energy QCD+QED binds $e_{+}e_{-}$ and hydrogen through the photon Coulomb potential and heavy quarks through the colour-Coulomb plus confining potential; the octet colour channel is repulsive. Compton scattering on an electron follows Klein–Nishina, and on a quark the same formula with the quark's mass and charge; higher-order photon–gluon emission adds $g_s e^2$ amplitudes. Radiative corrections include the one-loop anomalous magnetic moment $a_e=\alpha_u$ and the vacuum polarisation of the photon with coefficient $b_{\mathrm{em}}=32/3$ from the nine charged species. There is no weak or scalar contribution.
 
 ## Extended Review: Derivation, Limits, and Consistency
 
@@ -106,7 +106,7 @@ Thermal and fluid applications use the same species list and couplings. At high 
 
 A practical application must state its accuracy and its regime. Tree-level partonic cross sections are leading order in both couplings; one-loop corrections bring logarithms of scale ratios and constants, and the mixed corrections are suppressed by $2\pi\alpha_u\alpha_s$ or $(2\pi\alpha_u)^{2}\alpha_s$. Bound-state calculations use the non-relativistic expansion in the velocity and resum the Coulomb exchange; thermal calculations use the relativistic gas approximation at temperatures well above the relevant masses and switch to a Boltzmann-suppressed gas below a mass threshold. In every case the expansion parameter must be displayed, because the two couplings and the mass ratios are very different in size and a result that is leading order in one may be higher order in the other.
 
-Cross-category checks are particularly informative for applications. A purely electromagnetic process such as $e^+e^-	o\mu^+\mu^-$ must reproduce the QED result with no colour factor, while a coloured process such as $q\bar q	o gg$ must reproduce the QCD result with the photon deleted. A mixed process such as $q\bar q	o g\gamma$ must factorise into a colour factor and a charge factor at tree level. The article's normalisations can therefore be checked by taking either coupling to zero and comparing with the appropriate parent article. If the limit does not reproduce the parent, the error is in the colour trace, the charge normalisation, or the phase-space convention, not in the new physics.
+Cross-category checks are particularly informative for applications. A purely electromagnetic process such as $e_{+}e_{-}	o\mu_{+}\mu_{-}$ must reproduce the QED result with no colour factor, while a coloured process such as $q\bar q	o gg$ must reproduce the QCD result with the photon deleted. A mixed process such as $q\bar q	o g\gamma$ must factorise into a colour factor and a charge factor at tree level. The article's normalisations can therefore be checked by taking either coupling to zero and comparing with the appropriate parent article. If the limit does not reproduce the parent, the error is in the colour trace, the charge normalisation, or the phase-space convention, not in the new physics.
 
 For a heavy quark–antiquark pair the short-distance potential is colour-Coulomb with coefficient $C_F=4/3$ in the singlet channel and a repulsive octet channel; the electromagnetic potential adds $Q_1Q_2\alpha_u/r$. The non-relativistic bound-state energy is obtained from the Schrödinger equation with these potentials at leading order, with relativistic and spin-dependent corrections in powers of the velocity. The photon's Compton scattering on a charged lepton or quark is the sum of the tree-level diagrams with the external photon attached to both fermion legs and the internal fermion propagator; gauge invariance of the sum is guaranteed by the Ward identity. For a quark the amplitude carries a colour factor only when gluons are also exchanged; for a colour-singlet composite the low-energy Compton amplitude is governed by the total charge and the electric polarisability. Radiative corrections are expanded in $2\pi\alpha_u$ and $\alpha_s$; the electromagnetic correction to a purely colour process is suppressed by $2\pi\alpha_u/\alpha_s$, while the colour correction to a purely electromagnetic process vanishes for colour-singlet external states except through virtual coloured loops. The bound-state and scattering calculations therefore use the same vertices and propagators, with the bound-state wave function or the composite matrix element supplying the non-perturbative input when the colour coupling is strong.
 

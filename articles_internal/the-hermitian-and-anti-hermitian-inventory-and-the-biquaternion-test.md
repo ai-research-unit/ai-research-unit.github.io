@@ -6,7 +6,7 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 
 **The question.** The corpus uses the words *Hermitian* and *anti-Hermitian* about six thousand times in the physics collection and about eighteen thousand times in the mathematical one. **The question of this note is narrower: which objects are meant, and is each one an element of the biquaternion algebra, an element of its tensor square, or neither?** The answer is worth a note because the second half of the question has a definite answer in every case and the corpus almost never gives it, while a reader who assumes it gets the wrong answer for the whole primordial action.
 
-**The test, in one sentence.** An object passes at the first layer if it is an element of $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$; at the second if it is an element of $\mathbb{B}\otimes\mathbb{B}^{\mathrm{opp}}\cong M_4(\mathbb{C})$; and it fails if it is a form, an operator, a tensor of rank two or more, or a scalar. **A *biquaternion* is an element of $\mathbb{B}$ and of nothing else**, and the two layers are not interchangeable: $\dim_{\mathbb{R}}\mathbb{B}=8$ and $\mathbb{B}$ cannot host fifteen independent generators.
+**The test, in one sentence.** An object passes at the first layer if it is an element of $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$; at the second if it is an element of $\mathbb{B}\otimes\mathbb{B}_{\mathrm{opp}}\cong M_4(\mathbb{C})$; and it fails if it is a form, an operator, a tensor of rank two or more, or a scalar. **A *biquaternion* is an element of $\mathbb{B}$ and of nothing else**, and the two layers are not interchangeable: $\dim_{\mathbb{R}}\mathbb{B}=8$ and $\mathbb{B}$ cannot host fifteen independent generators.
 
 **The warning, stated once.** *Hermitian* is not a property of an object. It is a property of an object together with an involution or a form, and the corpus carries five distinct pairs under the one word. [The Operators of the Algebra](../articles_physics/the-operators-of-the-algebra.html) says it exactly: *"Hermiticity is not a property of an operator. It is a property of a pair, an operator and a form, and the algebra carries four forms."* Every row below therefore carries the pairing that makes it Hermitian, and a row without one is a defect.
 
@@ -19,7 +19,7 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 | layer | the space | real dimension | what lives there |
 | --- | --- | --- | --- |
 | $1$ | $\mathbb{B}\cong M_2(\mathbb{C})$ | $8$ | every element; $\mathbb{B}_{\Psi}\cong\mathrm{Herm}(2)$ and $\mathbb{B}_{\Phi}\cong i\,\mathrm{Herm}(2)$ |
-| $2$ | $\mathbb{B}\otimes\mathbb{B}^{\mathrm{opp}}\cong M_4(\mathbb{C})$ | $32$ | $\Xi$; the fifteen $t_a$; the non-Abelian $F$; the left–right words $W_{\mu\nu}$ |
+| $2$ | $\mathbb{B}\otimes\mathbb{B}_{\mathrm{opp}}\cong M_4(\mathbb{C})$ | $32$ | $\Xi$; the fifteen $t_a$; the non-Abelian $F$; the left–right words $W_{\mu\nu}$ |
 | $0$ | neither | — | forms, operators, $T_{\imath\jmath}$, $L_{\imath\jmath\rho}$, real scalars |
 
 **The first line is an isomorphism of $\mathbb{C}$-algebras**, not an analogy, and it is what makes the test decidable: an element of $\mathbb{B}$ is a $2\times2$ complex matrix, and its class under the star is the class of that matrix under the conjugate transpose.
@@ -194,7 +194,7 @@ The eight real units, and nothing else, generate every row below. **The class of
 
 **Yes, at layer one — a biquaternion.** $e_t$, $ie_t$, $\vec e_{\imath}$, $i\vec e_{\imath}$; $\tilde R_{\Phi}$ and $\tilde P_{\Phi}$ (anti-Hermitian) with their Hermitian representatives (Hermitian); $\tilde H_{\Psi}$, $\tilde\varrho_{\Psi}$, $\tilde S_{\Psi,k}$, $\alpha=i\vec u$, $i\vec E$, $\tilde\Gamma$ (Hermitian); $-\vec B$, $\tilde L$, $\vec e_{\imath}$, $\tfrac12e^{\natural}_{\imath}e_{\jmath}$, $-\vec e_{\imath}$ (anti-Hermitian); $\tilde F$ and $G$ (mixed); $\tilde U_{\Psi,\mathrm b}$, $-i\vec e_z$, $G_1$ (Hermitian); $\tilde\nabla_{\Phi}$ (neither). **All of these are elements of $\mathbb{B}$ and are biquaternions. Of them, only $\vec e_{\imath}$, $\tfrac12e^{\natural}_{\imath}e_{\jmath}$, $-\vec B$, $-\vec e_{\imath}$, $\tilde L$ and $\tilde\nabla_{\Phi}$ are quaternions, and only $\tilde\nabla_{\Phi}$ is a quaternion of neither class.**
 
-**Yes, at layer two — a biquaternion of biquaternions.** $\Xi$, the fifteen $t_a$ and $A_{a,\imath}$, $F_{a,\imath\jmath}$, the fifteen words $W_{\mu\nu}$, and the operator $L$ applied to anything. **These are elements of $\mathbb{B}\otimes\mathbb{B}^{\mathrm{opp}}\cong M_4(\mathbb{C})$, and they are not elements of $\mathbb{B}$.** The distinction is not pedantry: $\dim_{\mathbb{R}}\mathbb{B}=8$, the fifteen need fifteen independent directions, and the corpus's own count, $16-1=15$, is taken on the *carrier* of $\mathbb{B}$ and not on $\mathbb{B}$.
+**Yes, at layer two — a biquaternion of biquaternions.** $\Xi$, the fifteen $t_a$ and $A_{a,\imath}$, $F_{a,\imath\jmath}$, the fifteen words $W_{\mu\nu}$, and the operator $L$ applied to anything. **These are elements of $\mathbb{B}\otimes\mathbb{B}_{\mathrm{opp}}\cong M_4(\mathbb{C})$, and they are not elements of $\mathbb{B}$.** The distinction is not pedantry: $\dim_{\mathbb{R}}\mathbb{B}=8$, the fifteen need fifteen independent directions, and the corpus's own count, $16-1=15$, is taken on the *carrier* of $\mathbb{B}$ and not on $\mathbb{B}$.
 
 **No — not a biquaternion at all.** The forms $H(\cdot,\cdot)$, $\langle\cdot,\cdot\rangle_{*}$, $\langle\cdot\rangle_{\natural}$, the Hilbert–Schmidt form; the operators $L$, $R$, $\mathrm{Hp}$, $\mathrm{ad}_v$, $J=L_{ie_t}$; the tensors $T_{\imath\jmath}$ (rank two) and $L_{\imath\jmath\rho}$ (rank three); the measure $d^{4}r_{\Phi}$; the scalars $S$, $\mathcal{S}$, $h$, $\mu_{\Xi}$, $\lambda_{a}$; and the metric $\delta_{\imath\jmath}$ and the weight $\varepsilon_{\imath}$. **A form pairs two elements and is not one; an operator acts on an element and is not one; a tensor of rank $r\ge2$ has the wrong dimension; a scalar is a coefficient.**
 
@@ -234,7 +234,7 @@ The eight real units, and nothing else, generate every row below. **The class of
 | $\tilde F=i\vec E-\vec B$ | the Abelian field strength, layer one, mixed: $i\vec E\in\mathbb{B}_{\Psi}$, $-\vec B\in\mathbb{B}_{\Phi}$ |
 | $F_{a,\imath\jmath}$ | the non-Abelian field strength, layer two, Hermitian $4\times4$ |
 | $L(\tilde Q)$ | left multiplication, a $4\times4$ operator; $L(\tilde Q)^{\dagger}=L(\tilde Q^{*})$ |
-| layer $1$ / layer $2$ / $0$ | element of $\mathbb{B}$ / element of $\mathbb{B}\otimes\mathbb{B}^{\mathrm{opp}}\cong M_4(\mathbb{C})$ / neither |
+| layer $1$ / layer $2$ / $0$ | element of $\mathbb{B}$ / element of $\mathbb{B}\otimes\mathbb{B}_{\mathrm{opp}}\cong M_4(\mathbb{C})$ / neither |
 
 ## Where Each Row Is Stated
 

@@ -1,5 +1,8 @@
 # __The Parton Model and Deep Inelastic Scattering__
 
+**Coupling convention.** The corpus unrationalized charges satisfy $e^2=\alpha_u$ and $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$. The rationalized amplitude couplings used in the mass, decay, vertex and gauge-self-interaction displays are $\hat e=2\sqrt2\pi e$, $\hat g=2\sqrt2\pi g$, $\hat g_{\mathrm Y}=2\sqrt2\pi g_{\mathrm Y}$, with $\hat e=\hat g\sin\theta_W=\hat g_{\mathrm Y}\cos\theta_W$. At $M_Z$: $e=0.03527$, $g=0.07335$, $g_{\mathrm Y}=0.04022$ and $\hat e=0.31339$, $\hat g=0.65174$, $\hat g_{\mathrm Y}=0.35742$.
+
+
 ----> <a href="../articles_physics_simplified/the-parton-model-and-deep-inelastic-scattering_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
@@ -52,10 +55,10 @@ $$
 
 with $s$ the lepton–proton centre-of-mass energy squared: $s=2ME$ for a fixed target, with $M$ the proton mass and $E$ the beam energy, and $s=4E_eE_p$ for a collider. The fixed-target form is therefore $Q^2=2MExy$, and it is the one to use below only when the target is at rest. The relation is worth keeping in mind because it is why a fixed-$x$ scan is a scan in $y$: raising $Q^2$ at fixed $x$ means raising the energy loss, and the kinematic ceiling is $y\le1$, hence $Q^2\le sx$ — the collider number in the next paragraph, not the fixed-target one, and the two differ by the factor $2E_p/M$.
 
-**Why $x$ is a fraction of null momentum.** Write the momenta in light-cone components, $p_{\pm}=(p_{0}\pm p_{3})/\sqrt2$. A boost along the collision axis sends $p_{+}\to\digamma_{\mathrm{scl}} p_{+}$, $p_{-}\to\digamma_{\mathrm{scl}}^{-1}p_{-}$, and leaves $p\cdot q=p_{+}q^-+p_{-}q^+-\vec p_\perp\!\cdot\vec q_\perp$ unchanged. So $Q^2$ and the denominator $2p\cdot q$, and therefore $x$, are **invariant under the collinear boost**: $x$ does not care how fast the proton moves along the beam. That is the formal reason the parton picture is frame-independent, and the statement the parton model needs is that in a frame where $p_{+}$ is large, the struck parton carries a fraction $x$ of it,
+**Why $x$ is a fraction of null momentum.** Write the momenta in light-cone components, $p_{\pm}=(p_{0}\pm p_{3})/\sqrt2$. A boost along the collision axis sends $p_{+}\to\digamma_{\mathrm{scl}} p_{+}$, $p_{-}\to\digamma_{\mathrm{scl}}^{-1}p_{-}$, and leaves $p\cdot q=p_{+}q_{-}+p_{-}q_{+}-\vec p_\perp\!\cdot\vec q_\perp$ unchanged. So $Q^2$ and the denominator $2p\cdot q$, and therefore $x$, are **invariant under the collinear boost**: $x$ does not care how fast the proton moves along the beam. That is the formal reason the parton picture is frame-independent, and the statement the parton model needs is that in a frame where $p_{+}$ is large, the struck parton carries a fraction $x$ of it,
 
 $$
-k^+=x\,p_{+} ,
+k_{+}=x\,p_{+} ,
 \qquad\text{with}\qquad k^2\approx0 ,
 $$
 
@@ -427,7 +430,7 @@ The framework supplies the null direction, and with it the light-cone decomposit
 | $y=p\cdot q/(p\cdot k)$ | Inelasticity, $Q^2=sxy$; $s=2ME$ fixed target, $4E_eE_p$ collider |
 | $e_f$ | Quark charge in units of $e$; the weight $e_f^2$ in $F_2$ |
 | $L_{\imath\jmath}$ | Lepton tensor, $2(\nu_{\imath} k'_{\jmath}+\nu_{\jmath} k'_{\imath}-g_{\imath\jmath}k\cdot k')$ |
-| $p_{\pm}=(p_{0}\pm p_{3})/\sqrt2$ | Light-cone components; $x=k^+/p_{+}$ |
+| $p_{\pm}=(p_{0}\pm p_{3})/\sqrt2$ | Light-cone components; $x=k_{+}/p_{+}$ |
 | $F_L=F_2\left(1+\tfrac{4M^2x^2}{Q^2}\right)-2xF_1$ | Longitudinal structure function; $R=F_L/(2xF_1)$, and $F_L=0$ for massless spin-$\tfrac12$ at leading order |
 | $z$, $\xi$ | Momentum fraction in the splitting ($z$) and in the convolution ($\xi$) |
 | $c_2$ | Two-loop coefficient of the Gross–Llewellyn Smith sum rule, $\tfrac{55}{12}-\tfrac13N_f$ |

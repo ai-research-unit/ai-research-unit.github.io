@@ -3,7 +3,7 @@
 ----> <a href="../articles_physics/the-glauber-gluon-the-mode-the-corner-keeps-and-the-coulomb-one-it-drops.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** In corner 4 the exchanged gluon's mode is classified by its scaling with $\lambda$. The Glauber mode has $(k^+,k^-,k_\perp)\sim(\lambda^2,\lambda^2,\lambda)$ and virtuality $\lambda^4$; the Coulomb mode has all components of order $\lambda$ and virtuality $\lambda^2$. The ratio is $\lambda^2=0.01$ at $\lambda=0.1$: the corner keeps the long-range Glauber gluon and drops the short-range Coulomb one at leading power.
+**Claim.** In corner 4 the exchanged gluon's mode is classified by its scaling with $\lambda$. The Glauber mode has $(k_{+},k_{-},k_\perp)\sim(\lambda^2,\lambda^2,\lambda)$ and virtuality $\lambda^4$; the Coulomb mode has all components of order $\lambda$ and virtuality $\lambda^2$. The ratio is $\lambda^2=0.01$ at $\lambda=0.1$: the corner keeps the long-range Glauber gluon and drops the short-range Coulomb one at leading power.
 
 $$
 \boxed{\;\text{Glauber: }k^2\sim\lambda^4;\qquad \text{Coulomb: }k^2\sim\lambda^2;\qquad
@@ -23,10 +23,10 @@ $$
 ## The Load-Bearing Ideas
 
 ### 1. The Glauber scaling
-$k^+=k^-\sim\lambda^2$ and $k_\perp\sim\lambda$, so $k^2=2k^+k^- - k_\perp^2\sim\lambda^4$: much closer to on-shell than the transverse momentum suggests.
+$k_{+}=k_{-}\sim\lambda^2$ and $k_\perp\sim\lambda$, so $k^2=2k_{+}k_{-} - k_\perp^2\sim\lambda^4$: much closer to on-shell than the transverse momentum suggests.
 
 ### 2. Why it is long-range
-The propagation length is $1/k^-=1/\lambda^2=100$ transverse sizes at $\lambda=0.1$, so one exchange spans the whole target and the exchanges add coherently.
+The propagation length is $1/k_{-}=1/\lambda^2=100$ transverse sizes at $\lambda=0.1$, so one exchange spans the whole target and the exchanges add coherently.
 
 ### 3. Coherence builds the line
 The coherent sum of exchanges at different points is the path-ordered exponential: the Wilson line of the previous article.

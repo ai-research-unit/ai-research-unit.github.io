@@ -1,5 +1,8 @@
 # __The Short-Wavelength Corner of the Bosonic Electroweak Model: The Scalar, the Longitudinal Mode and the Equivalence Theorem__
 
+**Coupling convention.** The corpus unrationalized charges satisfy $e^2=\alpha_u$ and $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$. The rationalized amplitude couplings used in the mass, decay, vertex and gauge-self-interaction displays are $\hat e=2\sqrt2\pi e$, $\hat g=2\sqrt2\pi g$, $\hat g_{\mathrm Y}=2\sqrt2\pi g_{\mathrm Y}$, with $\hat e=\hat g\sin\theta_W=\hat g_{\mathrm Y}\cos\theta_W$. At $M_Z$: $e=0.03527$, $g=0.07335$, $g_{\mathrm Y}=0.04022$ and $\hat e=0.31339$, $\hat g=0.65174$, $\hat g_{\mathrm Y}=0.35742$.
+
+
 ----> <a href="../articles_physics_simplified/the-short-wavelength-corner-of-the-bosonic-electroweak-model-the-scalar-the-longitudinal-mode-and-the-equivalence-theorem_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
@@ -13,8 +16,8 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 
 $$
 \boxed{\;
-\mathcal M\bigl(W_L^\pm,Z_L,h\bigr)
-=\mathcal M\bigl(\pi^\pm,\pi^0,h\bigr)\left[1+O\!\left(\frac{M_W}{E}\right)\right],
+\mathcal M\bigl(W_{L,\pm},Z_L,h\bigr)
+=\mathcal M\bigl(\pi_{\pm},\pi_{0},h\bigr)\left[1+O\!\left(\frac{M_W}{E}\right)\right],
 \qquad
 \epsilon_{L,\mu}(p)=\frac{p_{\mu}}{M_W}+O\!\left(\frac{M_W}{E}\right).\;}
 $$
@@ -67,9 +70,9 @@ which cancels the $E^2/v^2$ growth of the Goldstone contact and gauge-exchange t
 
 ## Transverse Modes and the High-Energy Limit
 
-The transverse polarisations of $W^\pm,Z$ and the photon remain weakly coupled at high energy; their amplitudes are those of a gauge theory and do not grow with $E$ in the same way. The photon is massless and its interactions with the massive vectors are the $AWW$ and $AAWW$ minimal-coupling vertices. The transverse sector is the gauge sector of the high-energy theory; the longitudinal sector is the Goldstone scalar sector.
+The transverse polarisations of $W_{\pm},Z$ and the photon remain weakly coupled at high energy; their amplitudes are those of a gauge theory and do not grow with $E$ in the same way. The photon is massless and its interactions with the massive vectors are the $AWW$ and $AAWW$ minimal-coupling vertices. The transverse sector is the gauge sector of the high-energy theory; the longitudinal sector is the Goldstone scalar sector.
 
-The high-energy theory has twelve bosonic states: the three Goldstones and the Higgs (four scalars), plus four gauge connections with two transverse polarisations each (eight states) in the symmetric phase. In the broken phase the longitudinal modes of $W^\pm,Z$ replace three Goldstones, preserving the twelve-state count.
+The high-energy theory has twelve bosonic states: the three Goldstones and the Higgs (four scalars), plus four gauge connections with two transverse polarisations each (eight states) in the symmetric phase. In the broken phase the longitudinal modes of $W_{\pm},Z$ replace three Goldstones, preserving the twelve-state count.
 
 ## What Is Absent
 
@@ -86,19 +89,19 @@ $$
 in the frame where the vector moves with momentum $\mathbf p$, up to corrections of order $M/E$. Contracting a longitudinal polarization with a gauge-invariant amplitude gives a factor $p_\mu/M$ at leading order. In the gauge-fixed theory the Goldstone field appears in the gauge-fixing and ghost sector and couples to the conserved currents with the same momentum factor; the Slavnov–Taylor identity relates the two amplitudes. The result is
 
 $$
-\mathcal M\left(W_L^\pm(p_1),Z_L(p_2),\ldots\right)
-=\mathcal M\left(\pi^\pm(p_1),\pi^0(p_2),\ldots\right)
+\mathcal M\left(W_{L,\pm}(p_1),Z_L(p_2),\ldots\right)
+=\mathcal M\left(\pi_{\pm}(p_1),\pi_{0}(p_2),\ldots\right)
 \left[1+O\left(\frac{M_W}{E}\right)\right],
 $$
 
-where $\pi^\pm,\pi^0$ are the three Goldstone fields and the corrections are suppressed by the vector mass over the external energy. The theorem applies to amplitudes with external longitudinal vectors and/or Higgs bosons; internal longitudinal lines are also replaced by Goldstone lines at leading order. It requires that the process be defined with on-shell external momenta and that the amplitude be gauge invariant; it is not a statement about individual diagrams, which may have growing terms that cancel in the sum.
+where $\pi_{\pm},\pi_{0}$ are the three Goldstone fields and the corrections are suppressed by the vector mass over the external energy. The theorem applies to amplitudes with external longitudinal vectors and/or Higgs bosons; internal longitudinal lines are also replaced by Goldstone lines at leading order. It requires that the process be defined with on-shell external momenta and that the amplitude be gauge invariant; it is not a statement about individual diagrams, which may have growing terms that cancel in the sum.
 
 The Goldstone fields are the three orientation directions of the scalar doublet. In the linear parametrization the doublet is
 
 $$
-H=\begin{pmatrix}\pi^+\\\frac{1}{\sqrt2}(v+h+i\pi^0)\end{pmatrix},
+H=\begin{pmatrix}\pi_{+}\\\frac{1}{\sqrt2}(v+h+i\pi_{0})\end{pmatrix},
 \qquad
-\pi^\pm=\frac{\pi^1\mp i\pi^2}{\sqrt2},
+\pi_{\pm}=\frac{\pi_1\mp i\pi_2}{\sqrt2},
 $$
 
 and the scalar potential is
@@ -112,7 +115,7 @@ The kinetic term $(D_\mu H)^\dagger D_{\mu} H$ supplies the canonical kinetic te
 
 ## High-Energy Scalar Scattering
 
-At high energy the Goldstone self-interactions from the quartic potential give contact amplitudes proportional to $\lambda E^2/v^2$? More precisely, the Goldstone derivative couplings to the gauge bosons and the scalar potential produce amplitudes that grow as $E^2/v^2$ in the longitudinal sector. The tree-level amplitude for $\pi_{a}\pi_{b}\to\pi_{c}\pi^d$ receives contributions from the contact quartic, from $h$ exchange and from gauge-boson exchange in the covariant derivative. The leading $E^2/v^2$ pieces cancel when the full set of diagrams is summed, leaving an amplitude of order $\lambda$ or $g^2$ at high energy, provided the Higgs mass and the gauge couplings satisfy the unitarity bound of [The Strong-Coupling Corner](the-strong-coupling-corner-of-the-bosonic-electroweak-model-the-higgs-quartic-and-the-unitarity-bound.html). If the Higgs is absent or too heavy, the cancellation fails above the scale set by the Higgs mass and the theory becomes strongly coupled; the bosonic electroweak model with a light enough Higgs is perturbatively unitary up to high energies.
+At high energy the Goldstone self-interactions from the quartic potential give contact amplitudes proportional to $\lambda E^2/v^2$? More precisely, the Goldstone derivative couplings to the gauge bosons and the scalar potential produce amplitudes that grow as $E^2/v^2$ in the longitudinal sector. The tree-level amplitude for $\pi_{a}\pi_{b}\to\pi_{c}\pi_{d}$ receives contributions from the contact quartic, from $h$ exchange and from gauge-boson exchange in the covariant derivative. The leading $E^2/v^2$ pieces cancel when the full set of diagrams is summed, leaving an amplitude of order $\lambda$ or $g^2$ at high energy, provided the Higgs mass and the gauge couplings satisfy the unitarity bound of [The Strong-Coupling Corner](the-strong-coupling-corner-of-the-bosonic-electroweak-model-the-higgs-quartic-and-the-unitarity-bound.html). If the Higgs is absent or too heavy, the cancellation fails above the scale set by the Higgs mass and the theory becomes strongly coupled; the bosonic electroweak model with a light enough Higgs is perturbatively unitary up to high energies.
 
 The Higgs exchange amplitude at high energy is
 
@@ -124,9 +127,9 @@ which for $s\sim E^2$ behaves as $1/E^2$ and cancels the energy growth of the co
 
 ## The Transverse Sector and the Twelve-State Count
 
-At short wavelengths the transverse polarisations of $W^\pm$ and $Z$ remain weakly coupled with amplitudes governed by the gauge couplings; the photon remains massless and its interactions are the $AWW$ and $AAWW$ minimal-coupling vertices. The high-energy theory organizes into four scalar modes (one Higgs and three Goldstones) and the transverse gauge modes. In the symmetric phase the four connections have two transverse polarisations each ($8$) plus four real scalars ($4$), total $12$. In the broken phase the three Goldstones are replaced by the third polarisations of $W^\pm$ and $Z$, preserving the count $3\times3+2+1=12$. The equivalence theorem is the precise statement that the longitudinal and scalar descriptions agree at high energy up to $O(M_W/E)$.
+At short wavelengths the transverse polarisations of $W_{\pm}$ and $Z$ remain weakly coupled with amplitudes governed by the gauge couplings; the photon remains massless and its interactions are the $AWW$ and $AAWW$ minimal-coupling vertices. The high-energy theory organizes into four scalar modes (one Higgs and three Goldstones) and the transverse gauge modes. In the symmetric phase the four connections have two transverse polarisations each ($8$) plus four real scalars ($4$), total $12$. In the broken phase the three Goldstones are replaced by the third polarisations of $W_{\pm}$ and $Z$, preserving the count $3\times3+2+1=12$. The equivalence theorem is the precise statement that the longitudinal and scalar descriptions agree at high energy up to $O(M_W/E)$.
 
-The short-wavelength corner contains no quark, lepton, neutrino, Yukawa, CKM or PMNS amplitudes; there is no colour exchange and no gluon longitudinal state. The $W_LW_L$ amplitude is unitarised by the Higgs and gauge sector alone, not by fermion loops, and there is no anomalous magnetic moment of a spin-half carrier in the high-energy limit. The only external states are $W^\pm,Z,\gamma,h$ and the only internal lines are gauge, Goldstone, ghost and Higgs lines.
+The short-wavelength corner contains no quark, lepton, neutrino, Yukawa, CKM or PMNS amplitudes; there is no colour exchange and no gluon longitudinal state. The $W_LW_L$ amplitude is unitarised by the Higgs and gauge sector alone, not by fermion loops, and there is no anomalous magnetic moment of a spin-half carrier in the high-energy limit. The only external states are $W_{\pm},Z,\gamma,h$ and the only internal lines are gauge, Goldstone, ghost and Higgs lines.
 
 ## Additional Structural Notes
 

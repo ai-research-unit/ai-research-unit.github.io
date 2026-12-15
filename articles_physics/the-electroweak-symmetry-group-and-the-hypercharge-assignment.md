@@ -1,4 +1,9 @@
 # __The Electroweak Symmetry Group and the Hypercharge Assignment: The Group and the Derived $Y$__
+**Charge convention.** Charges are dimensionless Original Planck charges with $\epsilon_0=1$; the elementary charge magnitude is $e^{2}=\alpha_u=1/861.023$, the Coulomb potential is $e/r$, the force is $e_1e_2/r^2$, and the electron carries $-e$. The charge/coupling letter $q$ is signed as stated on the page: $q=Qe$ where the page uses the electric-charge sign, and $q=-Qe$ where it uses the opposite coupling sign.
+
+
+**Coupling convention.** The corpus unrationalized charges satisfy $e^2=\alpha_u$ and $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$. The rationalized amplitude couplings used in the mass, decay, vertex and gauge-self-interaction displays are $\hat e=2\sqrt2\pi e$, $\hat g=2\sqrt2\pi g$, $\hat g_{\mathrm Y}=2\sqrt2\pi g_{\mathrm Y}$, with $\hat e=\hat g\sin\theta_W=\hat g_{\mathrm Y}\cos\theta_W$. At $M_Z$: $e=0.03527$, $g=0.07335$, $g_{\mathrm Y}=0.04022$ and $\hat e=0.31339$, $\hat g=0.65174$, $\hat g_{\mathrm Y}=0.35742$.
+
 
 ----> <a href="../articles_physics_simplified/the-electroweak-symmetry-group-and-the-hypercharge-assignment_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
@@ -273,8 +278,8 @@ The neutrino charge. With $Y_L=-\tfrac12$ and $T_3=+\tfrac12$ the neutrino comes
 
 Three facts about the framework, each established in a companion article.
 
-- The framework's abelian factor is the central phase. The minimal coupling of [The Minimal Coupling in Biquaternionic Form](the-minimal-coupling-in-biquaternionic-form.html) supplies the $*$-unitary part of the centre, which is $\mathrm{U}(1)$, and a charge parameter $ϙ$ that multiplies every coefficient of a state by the same phase.
-- That phase is vector-like. Because the phase acts as a scalar, a state and its partner of the opposite value carry the same charge, so the cubic sum is $ϙ^3-ϙ^3=0$ identically, for every state and every charge. [Anomalies and Anomaly Cancellation](anomalies-and-anomaly-cancellation.html) states this as the algebraic fact that the framework's abelian factor cannot be weak hypercharge.
+- The framework's abelian factor is the central phase. The minimal coupling of [The Minimal Coupling in Biquaternionic Form](the-minimal-coupling-in-biquaternionic-form.html) supplies the $*$-unitary part of the centre, which is $\mathrm{U}(1)$, and a charge parameter $q$ that multiplies every coefficient of a state by the same phase.
+- That phase is vector-like. Because the phase acts as a scalar, a state and its partner of the opposite value carry the same charge, so the cubic sum is $q^3-q^3=0$ identically, for every state and every charge. [Anomalies and Anomaly Cancellation](anomalies-and-anomaly-cancellation.html) states this as the algebraic fact that the framework's abelian factor cannot be weak hypercharge.
 - The framework's compact factor is $SU(2)$ and not $SU(3)$. [The Compact Sector of the Biquaternions Is $\mathfrak{u}(2)$: No $\mathfrak{su}(3)$ Among the Operators](the-compact-sector-of-the-biquaternions-is-u2.html) proves that the algebra's intrinsic compact algebra is $\mathfrak{su}(2)\oplus\mathfrak{u}(1)$, of real dimension four, and that no module of $\mathbb{B}$ carries a triplet.
 
 The consequence. The framework reaches the *algebra* of the electroweak group, since $\mathfrak{su}(2)\oplus\mathfrak{u}(1)$ is exactly the algebra of $SU(2)_L\times\mathrm{U}(1)_Y$. It does not reach the *assignment*, for two reasons that are worth separating.
@@ -311,7 +316,7 @@ The framework reaches the algebra of the group and not the assignment. Its abeli
 | $T_3$ | Third weak-isospin eigenvalue, $\pm\tfrac12$ in a doublet, $0$ in a singlet |
 | $Y$ | Hypercharge; the reference checklist writes $Y_W=2Y$ |
 | $Ϙ=Y+T_3$ | The electric charge in units of the elementary charge |
-| $ϙ$ | The framework's central charge parameter |
+| $q$ | The framework's central charge parameter |
 | $Y_Q$, $Y_L$ | Hypercharges of the quark and lepton doublets, in the convention of the table |
 | $Y_u$, $Y_d$, $Y_e$ | Hypercharges of the three singlets, reversed when a right-handed field is written as a conjugate |
 | $A_{abc}(R)=\mathrm{Tr}_R[T_a\{T_b,T_c\}]$ | The triangle coefficient |
@@ -325,7 +330,7 @@ The framework reaches the algebra of the group and not the assignment. Its abeli
 
 - [The Standard Model: Content, Quantum Numbers and the Nineteen Parameters](the-standard-model-content-quantum-numbers-and-the-nineteen-parameters.html). The content this assignment is written for, and the charge table the solution reproduces.
 - [Anomalies and Anomaly Cancellation: Four Conditions Become None](anomalies-and-anomaly-cancellation.html). The derivation of the triangle coefficient, the three lemmas, and the verification of the conditions on the observed spectrum.
-- [The Minimal Coupling in Biquaternionic Form](the-minimal-coupling-in-biquaternionic-form.html). The central phase and the charge parameter $ϙ$.
+- [The Minimal Coupling in Biquaternionic Form](the-minimal-coupling-in-biquaternionic-form.html). The central phase and the charge parameter $q$.
 - [The Compact Sector of the Biquaternions Is $\mathfrak{u}(2)$: No $\mathfrak{su}(3)$ Among the Operators](the-compact-sector-of-the-biquaternions-is-u2.html). The intrinsic compact algebra $\mathfrak{su}(2)\oplus\mathfrak{u}(1)$ and the strong-group ceiling.
 - [Chiral Fermions in the Biquaternion Framework](chiral-fermions-in-the-biquaternion-framework.html). Why a central charge cannot be chiral, and the non-central case as the open question.
 

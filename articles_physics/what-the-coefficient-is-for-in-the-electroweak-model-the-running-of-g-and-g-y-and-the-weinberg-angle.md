@@ -1,5 +1,8 @@
 # __What the Coefficient Is For in the Electroweak Model: The Running of $g$ and $g_{\mathrm Y}$ and the Weinberg Angle__
 
+**Coupling convention.** The corpus unrationalized charges satisfy $e^2=\alpha_u$ and $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$. The rationalized amplitude couplings used in the mass, decay, vertex and gauge-self-interaction displays are $\hat e=2\sqrt2\pi e$, $\hat g=2\sqrt2\pi g$, $\hat g_{\mathrm Y}=2\sqrt2\pi g_{\mathrm Y}$, with $\hat e=\hat g\sin\theta_W=\hat g_{\mathrm Y}\cos\theta_W$. At $M_Z$: $e=0.03527$, $g=0.07335$, $g_{\mathrm Y}=0.04022$ and $\hat e=0.31339$, $\hat g=0.65174$, $\hat g_{\mathrm Y}=0.35742$.
+
+
 ----> <a href="../articles_physics_simplified/what-the-coefficient-is-for-in-the-electroweak-model-the-running-of-g-and-g-y-and-the-weinberg-angle_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
@@ -14,7 +17,7 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 $$
 \boxed{\;
 16\pi^2\frac{d}{dt}\sin^2\theta_W
-=2\sin^2\theta_W\cos^2\theta_W\left[\frac{41}{6}g_{\mathrm Y}^2+\frac{19}{6}g^2\right]
+=2\sin^2\theta_W\cos^2\theta_W\left[\frac{41}{6}\hat g_{\mathrm Y}^2+\frac{19}{6}\hat g^2\right]
 =\frac{e^2}{3}\left(19+22\sin^2\theta_W\right) 
 \;}
 $$
@@ -35,15 +38,15 @@ $$
 =2s^2c^2\left(\frac{1}{g_{\mathrm Y}}\frac{dg_{\mathrm Y}}{dt}-\frac{1}{g}\frac{dg}{dt}\right).
 $$
 
-Using $16\pi^2\dot g_{\mathrm Y}/g_{\mathrm Y}=\frac{41}{6}g_{\mathrm Y}^2$ and $16\pi^2\dot g/g=-\frac{19}{6}g^2$ gives
+Using $16\pi^2\dot{\hat g}_{\mathrm Y}/\hat g_{\mathrm Y}=\frac{41}{6}\hat g_{\mathrm Y}^2$ and $16\pi^2\dot{\hat g}/\hat g=-\frac{19}{6}\hat g^2$ gives
 
 $$
 16\pi^2\frac{ds^2}{dt}
-=2s^2c^2\left(\frac{41}{6}g_{\mathrm Y}^2+\frac{19}{6}g^2\right)
-=\frac{e^2}{3}\left(19+22s^2\right),
+=2s^2c^2\left(\frac{41}{6}\hat g_{\mathrm Y}^2+\frac{19}{6}\hat g^2\right)
+=\frac{\hat e^2}{3}\left(19+22s^2\right),
 $$
 
-since $g_{\mathrm Y}^2=e^2/c^2$ and $g^2=e^2/s^2$: $2s^2c^2[\frac{41}{6}e^2/c^2+\frac{19}{6}e^2/s^2]=\frac{e^2}{3}[41s^2+19c^2]=\frac{e^2}{3}(19+22s^2)$. Converting $e^{2}=8\pi^{2}\alpha_u=4\pi(2\pi\alpha_u)$ yields $\dot s^{2}=\alpha_u(19+22s^{2})/6$.
+since $\hat g_{\mathrm Y}^2=\hat e^2/c^2$ and $\hat g^2=\hat e^2/s^2$: $2s^2c^2[\frac{41}{6}\hat e^2/c^2+\frac{19}{6}\hat e^2/s^2]=\frac{\hat e^2}{3}[41s^2+19c^2]=\frac{\hat e^2}{3}(19+22s^2)$. Converting $\hat e^{2}=8\pi^{2}e^2=8\pi^{2}\alpha_u=4\pi(2\pi\alpha_u)$ yields $\dot s^{2}=\alpha_u(19+22s^{2})/6$.
 
 Because the right-hand side is positive, $s^2$ increases logarithmically with $\mu$. If one instead uses the GUT-normalized coupling $g_1=\sqrt{5/3}\,g_{\mathrm Y}$, the coefficients become $\frac{41}{10}$ and $-\frac{19}{6}$; the physical running of $s^2$ is unchanged.
 
@@ -61,7 +64,7 @@ The central relation of the article is
 $$
 \boxed{\;
 16\pi^2\frac{d}{dt}\sin^2\theta_W
-=2\sin^2\theta_W\cos^2\theta_W\left[\frac{41}{6}g_{\mathrm Y}^2+\frac{19}{6}g^2\right]
+=2\sin^2\theta_W\cos^2\theta_W\left[\frac{41}{6}\hat g_{\mathrm Y}^2+\frac{19}{6}\hat g^2\right]
 =\frac{e^2}{3}\left(19+22\sin^2\theta_W\right) 
 \;}
 $$
@@ -72,9 +75,9 @@ The conventions are those fixed at the head of the category: the gauge group is 
 
 **Step 2.** Let $s^2=\sin^2\theta_W=g_{\mathrm Y}^2/(g^2+g_{\mathrm Y}^2)$ and $c^2=1-s^2$. Differentiating,
 
-**Step 3.** Using $16\pi^2\dot g_{\mathrm Y}/g_{\mathrm Y}=\frac{41}{6}g_{\mathrm Y}^2$ and $16\pi^2\dot g/g=-\frac{19}{6}g^2$ gives
+**Step 3.** Using $16\pi^2\dot{\hat g}_{\mathrm Y}/\hat g_{\mathrm Y}=\frac{41}{6}\hat g_{\mathrm Y}^2$ and $16\pi^2\dot{\hat g}/\hat g=-\frac{19}{6}\hat g^2$ gives
 
-**Step 4.** since $g_{\mathrm Y}^2=e^2/c^2$ and $g^2=e^2/s^2$: $2s^2c^2[\frac{41}{6}e^2/c^2+\frac{19}{6}e^2/s^2]=\frac{e^2}{3}[41s^2+19c^2]=\frac{e^2}{3}(19+22s^2)$. Converting $e^{2}=8\pi^{2}\alpha_u=4\pi(2\pi\alpha_u)$ yields $\dot s^{2}=\alpha_u(19+22s^{2})/6$.
+**Step 4.** since $\hat g_{\mathrm Y}^2=\hat e^2/c^2$ and $\hat g^2=\hat e^2/s^2$: $2s^2c^2[\frac{41}{6}\hat e^2/c^2+\frac{19}{6}\hat e^2/s^2]=\frac{\hat e^2}{3}[41s^2+19c^2]=\frac{\hat e^2}{3}(19+22s^2)$. Converting $\hat e^{2}=8\pi^{2}e^2=8\pi^{2}\alpha_u=4\pi(2\pi\alpha_u)$ yields $\dot s^{2}=\alpha_u(19+22s^{2})/6$.
 
 **What the derivation fixes.** It fixes the coefficient structure, the signs and the counting of rows. It does not fix the numerical values of the seventeen parameters; those are inputs of the model, and the separate parameter articles record their measured values and scheme dependence. The derivation also does not introduce any colour-charged object: the deleted gluon fields, QCD vertex and $\theta_{\mathrm{QCD}}$ term are absent throughout, and the word colour in this article always means the multiplicity factor three.
 
@@ -85,15 +88,15 @@ The ledger records what the article counts and how each item enters the action.
 |---|---|---|---|
 | gauge connections | $W_{1},W_{2},W_{3},B$ (four real vectors) | none | kept |
 | fermion species | six quark flavours and six lepton flavours | multiplicity $3$ on quarks only | kept |
-| scalar doublet | $H=(H^+,H^0)^T$, $Y=1/2$ | none | kept |
+| scalar doublet | $H=(H_{+},H_{0})^T$, $Y=1/2$ | none | kept |
 | parameters | $g,g_{\mathrm Y},v,m_h$, nine fermion masses, four CKM parameters | none | $17$ total |
 | colour connection, colour vertex, $\theta_{\mathrm{QCD}}$ | absent | colour not gauged | deleted from the parent |
 
 Applied to this article, the ledger gives: The Running of $g$ and $g_{\mathrm Y}$ and the Weinberg Angle is counted with the same four gauge connections, twelve fermion species, one doublet and colour multiplicity three on quarks; no colour connection is present.
 
-The count of parameters is stable under the choice of basis. One may use $(g,g_{\mathrm Y},v,m_h)$ or the equivalent broken-phase set $(e,M_W,M_Z,m_h)$ together with the tree-level relations $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$, $M_W=gv/2$ and $M_Z=M_W/\cos\theta_W$. The nine fermion masses and the four CKM parameters are common to both bases. A reader who changes basis must not add a parameter: the bases are invertible at tree level.
+The count of parameters is stable under the choice of basis. One may use $(g,g_{\mathrm Y},v,m_h)$ or the equivalent broken-phase set $(e,M_W,M_Z,m_h)$ together with the tree-level relations $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$, $M_W=\hat g\,v/2$ and $M_Z=M_W/\cos\theta_W$. The nine fermion masses and the four CKM parameters are common to both bases. A reader who changes basis must not add a parameter: the bases are invertible at tree level.
 
-The signs in the ledger follow from the covariant derivative $D_\mu=\partial_\mu-ig\tau_{a}W_{a,\mu}/2-ig_{\mathrm Y}YB_\mu$. The $\mathrm{SU}(2)_L$ generator is $T_{a}=\tau_{a}/2$ and the charge is $Q=T_3+Y$. In the broken basis the photon couples to $eQ$, the $Z$ to $g(T_3-\sin^2\theta_WQ)/\cos\theta_W$, and the $W^\pm$ to $g/\sqrt2$ acting on left-handed doublets. The quark current carries the extra factor three in the sum over degenerate colour copies; it carries no colour matrix.
+The signs in the ledger follow from the covariant derivative $D_\mu=\partial_\mu-ig\tau_{a}W_{a,\mu}/2-ig_{\mathrm Y}YB_\mu$. The $\mathrm{SU}(2)_L$ generator is $T_{a}=\tau_{a}/2$ and the charge is $Q=T_3+Y$. In the broken basis the photon couples to $eQ$, the $Z$ to $g(T_3-\sin^2\theta_WQ)/\cos\theta_W$, and the $W_{\pm}$ to $g/\sqrt2$ acting on left-handed doublets. The quark current carries the extra factor three in the sum over degenerate colour copies; it carries no colour matrix.
 
 ## Limits and Special Cases
 The article's statement is stable under the standard limiting operations of the category, and each limit removes a definite piece.
@@ -132,7 +135,7 @@ The article does not derive the numerical values of the couplings or masses; it 
 | $\theta_W$ | weak mixing angle, $\tan\theta_W=g_{\mathrm Y}/g$ |
 | $H$, $v$ | scalar doublet and vacuum value, $v^2=\mu^2/\lambda$ |
 | $Q_L,u_R,d_R,L_L,e_R$ | chiral fermion fields; quark rows carry colour multiplicity $3$ |
-| $Y^u,Y^d,Y^e$ | three $3\times3$ Yukawa matrices |
+| $Y_{u},Y_{d},Y_{e}$ | three $3\times3$ Yukawa matrices |
 | $n_f$ | colour multiplicity, $3$ for quarks and $1$ for leptons |
 
 ## Summary
@@ -149,7 +152,7 @@ The parent Standard Model Lagrangian remains intact. This category deletes the g
 ## Checks
 
 1. $\dot g<0$ and $\dot g_{\mathrm Y}>0$ at one loop; hence $\dot s^2>0$.
-2. $\dot s^{2}=\alpha_u(19+22s^{2})/6$ with $e=g s=g_{\mathrm Y}c$ and $e^{2}=8\pi^{2}\alpha_u$.
+2. $\dot s^{2}=\alpha_u(19+22s^{2})/6$ with $\hat e=\hat g s=\hat g_{\mathrm Y}c$ and $\hat e^{2}=8\pi^{2}\alpha_u$, while the corpus charges satisfy $e^2=\alpha_u$ and $\hat e=2\sqrt2\pi e$.
 3. In GUT-normalized $g_1$, the coefficients are $\frac{41}{10}$ and $-\frac{19}{6}$; physical running unchanged.
 4. $\sin^2\theta_W(M_Z)\approx0.23122$ in $\overline{\mathrm{MS}}$; on-shell value $\approx0.223$.
 5. No colour coupling or colour threshold contributes.

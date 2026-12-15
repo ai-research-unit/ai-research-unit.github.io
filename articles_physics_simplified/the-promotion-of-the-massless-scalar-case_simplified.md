@@ -29,7 +29,7 @@ the degeneracy — the parent had fifteen at $\lvert\mathbf k\rvert$ plus one at
 $\sqrt{\mathbf k^{2}+4\mu_{s}}$; here all sixteen are degenerate:
 
 $$
-\ln Z_{\text{free}}^{\text{scalar}}=16\sum_{\mathbf k}\ln\bigl(1-e^{-\beta\lvert\mathbf k\rvert}\bigr)^{-1}.
+\ln Z_{\text{free},\text{scalar}}=16\sum_{\mathbf k}\ln\bigl(1-e^{-\beta\lvert\mathbf k\rvert}\bigr)^{-1}.
 $$
 
 One species more at low temperature, and no Boltzmann-suppressed trace term.

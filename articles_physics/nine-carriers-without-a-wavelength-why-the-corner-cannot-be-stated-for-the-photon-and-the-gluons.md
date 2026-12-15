@@ -32,7 +32,7 @@ $\varepsilon_{\mathrm{ad}}$; on a massless carrier there is no term to delete be
 prints is $6.1\times10^{-12}$ for the electron at $L=2.468\times10^{32}$, and nothing at all for the photon. (4) What it refuses is
 a universal domain: it is the only corner whose coordinate does not exist for every carrier.
 
-**Standing.** The roster is twenty-five carriers: one photon, eight gluons, $W^{+}$, $W^{-}$, $Z$, twelve Dirac
+**Standing.** The roster is twenty-five carriers: one photon, eight gluons, $W_{+}$, $W_{-}$, $Z$, twelve Dirac
 fields and one scalar. The nine massless vectors are the photon and the gluons; the three massive are the $W$ and
 $Z$; the sixteen are the massive vectors, the twelve fermions and the scalar. The length $L$ is the apparatus's.
 
@@ -75,7 +75,7 @@ process can make it small without making $L$ small, which changes the apparatus 
 
 The roster divides cleanly, and the division is the article's table.
 
-**The sixteen.** Three massive vectors ($W^{+}$, $W^{-}$, $Z$), twelve Dirac fields, one scalar. Each has a mass, so
+**The sixteen.** Three massive vectors ($W_{+}$, $W_{-}$, $Z$), twelve Dirac fields, one scalar. Each has a mass, so
 each has a Compton wavelength, so each has a coordinate.
 
 **The nine.** One photon and eight gluons. Their masslessness is not an approximation in this layer: the Proca
@@ -87,7 +87,7 @@ and the coordinate is exactly undefined.
 | group | carriers | mass | $\lambda_m$ | $\varepsilon_{\mathrm{ad}}$ at $L=2.468\times10^{32}$ |
 |---|---|---|---|---|
 | photon, gluons | $9$ | $0$ | $\infty$ | undefined |
-| $W^{\pm}$, $Z$ | $3$ | $2.614$–$2.974\times10^{-18}$ | $6.171\times10^{16}$ | $3.9\times10^{-17}$ |
+| $W_{\pm}$, $Z$ | $3$ | $2.614$–$2.974\times10^{-18}$ | $6.171\times10^{16}$ | $3.9\times10^{-17}$ |
 | fermions | $12$ | $1.670\times10^{-23}$–$5.653\times10^{-18}$ | $2.715\times10^{16}$–$9.626\times10^{21}$ | $1.8\times10^{-17}$–$6.1\times10^{-12}$ |
 | scalar | $1$ | $4.085\times10^{-18}$ | $3.949\times10^{16}$ | $2.5\times10^{-17}$ |
 

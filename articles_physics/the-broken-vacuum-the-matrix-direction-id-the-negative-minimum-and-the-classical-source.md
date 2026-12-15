@@ -171,7 +171,7 @@ Two minima, two scales, one sign. The matrix minimum is at $M_{\mathrm{VR}}$ and
 So the total classical stress below VR is a sum, and the ledger's column means the sum. With both condensations present,
 
 $$
-\Theta_{\imath\jmath}^{\mathrm{classical}}
+\Theta_{\mathrm{classical},\imath\jmath}
 =-\bigl(V_{\min}^{(\Xi)}+V_{\min}^{(H)}\bigr)\eta_{\imath\jmath}+\cdots,
 $$
 
@@ -303,7 +303,7 @@ It does not solve the cosmological-constant problem. The classical term is negat
 | contribution below VR | sign | magnitude |
 | --- | --- | --- |
 | classical Higgs depth | negative | $1.3681\times10^{-70}$ |
-| zero-point sum | by species | cutoff-dependent, $\pi\Lambda_{\mathrm{cut}}^{4}/(2h^{3})$ per boson, opposite per fermion |
+| zero-point sum | by species | cutoff-dependent, $\Lambda_{\mathrm{cut}}^{4}/(16\pi^{2}h^{3})$ per boson, opposite per fermion |
 | QCD anomaly at nonzero $F$ | quantum | not computed at the vacuum |
 | measured vacuum energy | positive | $2.8958\times10^{-125}$ |
 

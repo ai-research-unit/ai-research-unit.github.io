@@ -20,6 +20,8 @@ $$
 
 The shape of the whole thing is the corpus's own sentence: restructuring = a rank-preserving breaking + a rank-raising arrival, at one vacuum and one scale — two operations, one event, one scale.
 
+**Model coupling normalization.** The primordial and left–right model couplings $g_4$, $g_L$ and $g_R$ are rationalized amplitude gauge couplings, with $\alpha_i=g_i^{2}/(4\pi)$ (the same convention as QCD's $\alpha_s=g_s^{2}/(4\pi)$). They are distinct from the corpus unrationalized electromagnetic charge symbols $e,g,g_{\mathrm Y}$ and therefore do not take the hat used in the Standard Model amplitude conversion; every mass display using $g_4$, $g_L$ or $g_R$ is already in this model amplitude normalization.
+
 ## The Load-Bearing Ideas
 
 ### 1. The stage is a point and not a threshold

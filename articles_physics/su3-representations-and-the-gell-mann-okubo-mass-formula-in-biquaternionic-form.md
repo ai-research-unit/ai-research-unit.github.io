@@ -110,9 +110,9 @@ $$
 where $Ξ_3$ is an isospin **triplet**, $Ξ_2$ and $Ξ^{*}_2$ are a **doublet** and its conjugate, and $Ξ_0$ is a **singlet**: dimensions $3+2+2+1=8$. The baryon octet $F_{1/2}$ therefore reduces to
 
 $$
-Ξ_3=\{\Sigma^+,\Sigma^0,\Sigma^-\},\qquad
+Ξ_3=\{\Sigma_{+},\Sigma_{0},\Sigma_{-}\},\qquad
 Ξ_2=\{p,n\},\qquad
-Ξ^{*}_2=\{Ζ^-,Ζ^0\},\qquad
+Ξ^{*}_2=\{Ζ_{-},Ζ_{0}\},\qquad
 Ξ_0=\{\Lambda\},
 $$
 
@@ -120,8 +120,8 @@ and the meson octets $B_0$ (spin $0$, negative parity) and $B_1$ (spin $1$, nega
 
 $$
 Ξ_3=\{\pi_{+},\pi_,\pi_\},\qquad
-Ξ_2=\{K_{-},K^0\},\qquad
-Ξ^{*}_2=\{K_{+},K^0\}\ \text{(conjugate)},\qquad
+Ξ_2=\{K_{-},K_{0}\},\qquad
+Ξ^{*}_2=\{K_{+},K_{0}\}\ \text{(conjugate)},\qquad
 Ξ_0=\{\digamma_{\mathrm{mes}}\},
 $$
 
@@ -209,7 +209,7 @@ $$
 \boxed{\;m_0 = \tfrac14\bigl(m_N+m_\Lambda+m_\Sigma+m_Ζ\bigr)\;}.
 $$
 
-The programme closes the system by identifying $m_0$ with the mass of the spin representation that carries the supermultiplet. That is the companion mass formula's $m^{(s)}=\frac{\mu_0}{4}\deg\tau^{l\bar l}$, with $l,\bar l$ the representation of the octet's spin line. The two chapters therefore connect: the representation degree fixes the **centre** of the supermultiplet's mass multiplet, and the Gell-Mann–Okubo formula fixes the **splitting** about that centre. The companion article's numbers — $1770\,m_e$, $2278\,m_e$, $264.5\,m_e$ for the nucleon, $\Sigma$ and $\pi$ — are these centres, and the splittings about them are the $\pm\beta\mp\tfrac12\gamma$ and $2\gamma$ of the table above.
+The programme closes the system by identifying $m_0$ with the mass of the spin representation that carries the supermultiplet. That is the companion mass formula's $m^{(s)}=\frac{\mu_0}{4}\deg\tau_{l\bar l}$, with $l,\bar l$ the representation of the octet's spin line. The two chapters therefore connect: the representation degree fixes the **centre** of the supermultiplet's mass multiplet, and the Gell-Mann–Okubo formula fixes the **splitting** about that centre. The companion article's numbers — $1770\,m_e$, $2278\,m_e$, $264.5\,m_e$ for the nucleon, $\Sigma$ and $\pi$ — are these centres, and the splittings about them are the $\pm\beta\mp\tfrac12\gamma$ and $2\gamma$ of the table above.
 
 ## The Biquaternion Reading
 

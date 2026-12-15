@@ -102,7 +102,7 @@ Starting from the complete Standard Model Lagrangian in [The Complete Lagrangian
 
 **Sign and factor checks.** With $\mathrm{Tr}(T_{a}T_{b})=\tfrac12\delta_{ab}$ the $-\tfrac14$ of the gluon kinetic term is canonical; the photon kinetic term has the same normalisation; the quark–gluon vertex carries $g_sT_{a}$ and the fermion–photon vertex carries $eQ_\psi$. The theta normalisation $g_s^2/(32\pi^2)$ makes its integral an integer multiple of $\theta_{\mathrm{QCD}}$.
 
-**No forbidden content.** No $W^\pm$, $Z$, scalar doublet, Yukawa coupling, neutrino or CKM entry appears in any block.
+**No forbidden content.** No $W_{\pm}$, $Z$, scalar doublet, Yukawa coupling, neutrino or CKM entry appears in any block.
 
 ## Summary of Notation
 

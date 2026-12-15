@@ -1,5 +1,8 @@
 # __The Coefficients the List Carries: Eighteen Constants and the One That Multiplies No Piece__
 
+**Coupling convention.** The corpus unrationalized charges satisfy $e^2=\alpha_u$ and $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$. The rationalized amplitude couplings used in the mass, decay, vertex and gauge-self-interaction displays are $\hat e=2\sqrt2\pi e$, $\hat g=2\sqrt2\pi g$, $\hat g_{\mathrm Y}=2\sqrt2\pi g_{\mathrm Y}$, with $\hat e=\hat g\sin\theta_W=\hat g_{\mathrm Y}\cos\theta_W$. At $M_Z$: $e=0.03527$, $g=0.07335$, $g_{\mathrm Y}=0.04022$ and $\hat e=0.31339$, $\hat g=0.65174$, $\hat g_{\mathrm Y}=0.35742$.
+
+
 ----> <a href="../articles_physics_simplified/the-coefficients-the-list-carries-eighteen-constants-and-the-one-that-multiplies-no-piece_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
@@ -85,7 +88,7 @@ Why it is not a piece. A piece changes a vertex, and this parameter changes none
 
 ## Why the Symbols
 
-One rule, obeyed by construction. A page that printed the eighteen values would be a fifteenth entry in the register of the [Data Boundary](the-data-boundary.html), and the register is closed. The category therefore prints relations: $M_W=gv/2$, $M_Z=M_W/\cos\theta_W$, $m_h=\sqrt{2\varpi_{\mathrm{cpl}}}\,v$, $m_f=y_fv/\sqrt2$.
+One rule, obeyed by construction. A page that printed the eighteen values would be a fifteenth entry in the register of the [Data Boundary](the-data-boundary.html), and the register is closed. The category therefore prints relations: $M_W=\hat g\,v/2$, $M_Z=M_W/\cos\theta_W$, $m_h=\sqrt{2\varpi_{\mathrm{cpl}}}\,v$, $m_f=y_fv/\sqrt2$.
 
 **What the symbols buy.** A relation is checkable and a number is not. The reader can verify that $m_f=y_fv/\sqrt2$ has the dimensions of a mass, that $M_Z=M_W/\cos\theta_W$ gives $\rho=1$, and that $m_h^2=2\varpi_{\mathrm{cpl}}v^2$ makes the cubic and quartic self-couplings functions of one number. A table of values would show none of the three.
 
@@ -119,7 +122,7 @@ The category prints symbols and relations and no values, by the rule of the data
 | $g_s$ | Strong coupling |
 | $e$ | Electric charge, $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$ |
 | $\theta_W$ | Weak mixing angle, $\tan\theta_W=g_{\mathrm Y}/g$ |
-| $v$ | Vacuum value, $M_W=gv/2$ |
+| $v$ | Vacuum value, $M_W=\hat g\,v/2$ |
 | $m_h$ | Higgs mass, $m_h^2=2\varpi_{\mathrm{cpl}}v^2$ |
 | $m_f$ | A fermion mass, $m_f=y_fv/\sqrt2$ |
 | four mixing parameters | Three angles and one phase of the quark mixing matrix |

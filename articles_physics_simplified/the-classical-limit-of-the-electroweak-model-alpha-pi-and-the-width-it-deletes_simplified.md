@@ -1,5 +1,8 @@
 # __The Classical Limit of the Electroweak Model: $2\alpha_u$ and the Width It Deletes__ (simplified)
 
+**Coupling convention.** The corpus unrationalized charges satisfy $e^2=\alpha_u$ and $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$; the rationalized amplitude couplings used in the mass, decay, vertex and gauge-self-interaction displays are $\hat e=2\sqrt2\pi e$, $\hat g=2\sqrt2\pi g$, $\hat g_{\mathrm Y}=2\sqrt2\pi g_{\mathrm Y}$, so $\hat e=\hat g\sin\theta_W=\hat g_{\mathrm Y}\cos\theta_W$.
+
+
 ----> <a href="../articles_physics/the-classical-limit-of-the-electroweak-model-alpha-pi-and-the-width-it-deletes.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
@@ -9,7 +12,7 @@
 
 1. **Loop parameter:** $2\alpha_u\simeq2.3\times10^{-3}$; the classical limit sends $2\alpha_u\to0$ and keeps only the dimension-four tree Lagrangian.
 2. **Deleted by the limit:** the imaginary parts of one-loop self-energies (hence $\Gamma_W,\Gamma_Z,\Gamma_h$), running couplings, oblique and precision corrections, anomalous magnetic moments, and $h\gamma\gamma$/$hZ\gamma$ vertices.
-3. **Retained:** tree-level decays (such as muon decay, $W/Z/h$ tree couplings) and tree-level cross sections, with real masses obeying $M_W=gv/2$, $M_Z=M_W/\cos\theta_W$, $G_F/\sqrt2=1/(2v^2)$.
+3. **Retained:** tree-level decays (such as muon decay, $W/Z/h$ tree couplings) and tree-level cross sections, with real masses obeying $M_W=\hat g\,v/2$, $M_Z=M_W/\cos\theta_W$, $G_F/\sqrt2=1/(2v^2)$.
 4. **Anomaly cancellation not dropped:** it is a quantum consistency requirement, not a small loop correction; the field content must remain anomaly-free.
 5. **No colour loops:** no colour gauge coupling, no colour running, no colour width contribution; colour multiplicity three enters quark amplitudes as a real factor.
 

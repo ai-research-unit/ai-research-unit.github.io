@@ -325,7 +325,7 @@ $$
 \qquad\text{i.e.}\qquad
 \boxed{\;n_\tau(\omega)=\frac{c\,2\pi\nu_{\Phi,\tau}}{\omega}=\frac{1}{1-\tau\beta\omega/c}\;}
 $$
-on the propagating branch, with $\nu_{\Phi,\tau}=\nu_{\Phi}/(1-\tau \nu_{\Phi}\beta)$; in this labelling $\tau=-1$ is the branch written $\nu_{\Phi}^+$ in *Maxwell’s Equations in Chiral Media*. Both were checked to $2.2\times10^{-16}$ against the wave equation evaluated on the corresponding circular polarisation, and at $\beta=0$ the two branches collapse to the single $2\pi\nu_{\Phi}=\sqrt{\epsilon\mu}\,\omega$ of the non-chiral medium. The two refractive indices are the optical activity, and they come with no free constant beyond the one $\beta$ that entered the constitutive relations.
+on the propagating branch, with $\nu_{\Phi,\tau}=\nu_{\Phi}/(1-\tau \nu_{\Phi}\beta)$; in this labelling $\tau=-1$ is the branch written $\nu_{\Phi,+}$ in *Maxwell’s Equations in Chiral Media*. Both were checked to $2.2\times10^{-16}$ against the wave equation evaluated on the corresponding circular polarisation, and at $\beta=0$ the two branches collapse to the single $2\pi\nu_{\Phi}=\sqrt{\epsilon\mu}\,\omega$ of the non-chiral medium. The two refractive indices are the optical activity, and they come with no free constant beyond the one $\beta$ that entered the constitutive relations.
 
 **The fundamental solution and the causality principle.** The source constructs the fundamental solution of $\mathcal{M}$ using quaternionic analysis. Writing
 $$

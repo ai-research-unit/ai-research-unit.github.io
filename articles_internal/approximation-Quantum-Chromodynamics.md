@@ -1,5 +1,8 @@
 # The Approximations of Quantum Chromodynamics
 
+**Coupling convention.** The corpus unrationalized charges satisfy $e^2=\alpha_u$ and $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$. The rationalized amplitude couplings used in the mass, decay, vertex and gauge-self-interaction displays are $\hat e=2\sqrt2\pi e$, $\hat g=2\sqrt2\pi g$, $\hat g_{\mathrm Y}=2\sqrt2\pi g_{\mathrm Y}$, with $\hat e=\hat g\sin\theta_W=\hat g_{\mathrm Y}\cos\theta_W$. At $M_Z$: $e=0.03527$, $g=0.07335$, $g_{\mathrm Y}=0.04022$ and $\hat e=0.31339$, $\hat g=0.65174$, $\hat g_{\mathrm Y}=0.35742$.
+
+
 We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 
 Internal working note. No menu links it and no sitemap lists it. Companion to *The Approximations of the Standard
@@ -120,7 +123,7 @@ The Standard Model's note refuses twelve candidates for reasons it can print. Ea
 | 4 | large $N_f$, $1/N_f\to0$ | **stands, and gains teeth** | $N_f$ is content, and its range decides the sign of $b_0=11-\tfrac23N_f$: at $N_f\ge17$ asymptotic freedom is lost, so the refusal is a fact about the coefficient and not a bookkeeping rule |
 | 5 | vacuum angle, $\theta\to0$ | **stands, and sharpens** | the parameter is bounded below $10^{-10}$ by the neutron's electric dipole moment and is still not a knob: an angle with a bound is a value |
 | 6 | neutrino masslessness | **falls for want of content** | there is no lepton row to send anywhere |
-| 7 | Planck expansion, $E/M_P\to0$ | **stands** | there is no quantum gravity in the corpus, hence no expression to expand |
+| 7 | Planck expansion, $E/m_P\to0$ | **stands** | there is no quantum gravity in the corpus, hence no expression to expand |
 | 8 | narrow width, $\Gamma/M\to0$ | **stands, and gains both extremes** | $\Gamma_\rho/M_\rho\approx0.19$ and $\Gamma_{J/\psi}/M_{J/\psi}\approx3\times10^{-5}$: one theory, six orders apart, zero knobs |
 | 9 | thermal, $T/E\to0$ | **stands** | a state and not a limit of the vacuum density; the quark–gluon plasma is that state |
 | 10 | coupling ratio, $2\pi\alpha_u/\alpha_s\to0$ | **stands** | a ratio of two categories' couplings, independent of neither |
@@ -336,7 +339,7 @@ the determinant to one and keeps the valence lines. Both are cases, and neither 
 **$\Gamma/M\to0$.** A dial reading: $\Gamma_\rho/M_\rho$ and $\Gamma_{J/\psi}/M_{J/\psi}$ differ by four orders in
 one theory.
 
-**$E/M_P\to0$.** No quantum gravity, hence no expression to expand.
+**$E/m_P\to0$.** No quantum gravity, hence no expression to expand.
 
 **$2\pi\alpha_u/\alpha_s\to0$.** A ratio of two categories' couplings.
 

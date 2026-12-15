@@ -59,7 +59,7 @@ derivative, $\partial_{t}\mathbb M=4y'\mathbb 1$. One moves by losing a term, an
 whose change is discrete.
 
 **A note on corner 9.** It is the strongest of the six, not the weakest. The one-loop fermion term depends on
-$\Xi_{0}$ only — the corpus states $\partial_{t}V_{1}^{\xi}=0$ — so the homogeneous limit's object is independent of
+$\Xi_{0}$ only — the corpus states $\partial_{t}V_{\xi,1}=0$ — so the homogeneous limit's object is independent of
 the coordinate the deletion acts on at *every* order, not merely at the leading one.
 
 ## 3. The books: what the case prints and what the parent prints
@@ -91,7 +91,7 @@ where they are made, are its parent's.
 ## 4. Where the deletion is not a perturbation
 
 **Corner 7 stops at a potential the deletion never entered.** The trace-mode limit freezes the trace direction. It
-finds $\partial_{t}V_{1}^{\xi}=0$ — the one-loop fermion term is built from $y\Xi_{0}$ and is $t$-independent — and
+finds $\partial_{t}V_{\xi,1}=0$ — the one-loop fermion term is built from $y\Xi_{0}$ and is $t$-independent — and
 a tree tilt that is the quartic's: $4\lambda_{1}t\operatorname{tr}\Xi_{0}^{3}=-96\lambda_{1}v^{3}t$ on the reference
 direction, which with $\lambda_{5}=0$ is the trace-direction article's $-96(\lambda_{1}+\lambda_{5})v^{3}$. Neither
 term contains $y'$. **The corner leaves the origin and finds a potential in which the deleted row does not appear.**
@@ -181,7 +181,7 @@ same nine for a case that edits a value instead of deleting a row.
 The identity that keeps its structure, the pressure that loses a term, and the three regimes of the bath.
 
 [The Effective Theory of the Traceless-Yukawa Case](../articles_physics/the-effective-theory-of-the-traceless-yukawa-case.html).
-The $84$, the $81:3$ split, $\partial_{t}V_{1}^{\xi}=0$, and the fork left open.
+The $84$, the $81:3$ split, $\partial_{t}V_{\xi,1}=0$, and the fork left open.
 
 [The Trace Direction of the Condensate Above $M_{\mathrm{VR}}$](../articles_physics/the-trace-direction-of-the-condensate-above-m-vr-kappa-and-why-the-factor-three-is-not-exact.html).
 The tilt $-96(\lambda_{1}+\lambda_{5})v^{3}$.

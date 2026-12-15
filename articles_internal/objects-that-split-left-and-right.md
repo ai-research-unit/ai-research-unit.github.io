@@ -20,14 +20,14 @@
 
 **First, the slot of an operator.** An operator of $\operatorname{End}_{\mathbb{C}}(\mathbb{B})$ is a basis operator $L_aR_b$: the left slot holds $a$ and the right slot holds $b$. The pure left multipliers form a four-dimensional space $L(\mathbb{B})$, the pure right multipliers another, $R(\mathbb{B})$, they meet in the scalars, and their sum is seven-dimensional inside the sixteen. The label is read from the basis operator and from nothing else. This is **operator chirality**, and it splits operators, not fields.
 
-**Second, the label of an element.** The fifth basis operator $\mathsf{V}^{\mathrm{vol}}=-iR_{\vec e_z}$ is an involution of spectrum $+1,+1,-1,-1$, so every element $\tilde Q$ splits into $\tilde Q_+$ and $\tilde Q_-$, written $\tilde{Ξ}^{\mathrm{sp}}_R$ and $\tilde{Ξ}^{\mathrm{sp}}_L$ in the letters of the Dirac literature. This is the **value** or **subscript** of an element, and it splits the algebra, two complex dimensions on each side.
+**Second, the label of an element.** The fifth basis operator $\mathsf{V}_{\mathrm{vol}}=-iR_{\vec e_z}$ is an involution of spectrum $+1,+1,-1,-1$, so every element $\tilde Q$ splits into $\tilde Q_+$ and $\tilde Q_-$, written $\tilde{Ξ}_{\mathrm{sp},R}$ and $\tilde{Ξ}_{\mathrm{sp},L}$ in the letters of the Dirac literature. This is the **value** or **subscript** of an element, and it splits the algebra, two complex dimensions on each side.
 
 **Third, the helicity of a field.** The projection $\lambda=\vec u_p\cdot\vec S$ of the spin on a declared axis has the spectrum $\frac{1}{2\pi} h$ on a carrier of spin $s$. This is a label of a **state**, and it needs an axis that the algebra does not supply.
 
 | Name | Where it lives | The two sides | What fixes the side |
 | --- | --- | --- | --- |
 | Operator chirality | $\operatorname{End}_{\mathbb{C}}(\mathbb{B})$ | left slot, right slot | the basis operator |
-| The value of an element | $\mathbb{B}$ | $+1$, $-1$ of $\mathsf{V}^{\mathrm{vol}}$ | the declared frame |
+| The value of an element | $\mathbb{B}$ | $+1$, $-1$ of $\mathsf{V}_{\mathrm{vol}}$ | the declared frame |
 | Helicity | a carrier of the rotation algebra | the eigenvalues of $\vec u_p\cdot\vec S$ | the declared axis |
 
 **The Dirac equation uses the second for its field and the first for its operators.** The gradient acts by left multiplication, so it preserves the value; the chirality basis operator acts on the right, so it grades. The two commute because they sit on opposite sides. That is the mechanism of the whole subject, and the mass is the term that bridges the two halves because it is central, hence the one operator with no side at all.
@@ -43,14 +43,14 @@ Four questions decide whether a candidate object carries a left–right split.
 3. **The coupling.** Which term maps one half into the other? A term that stays inside one half is not a coupling.
 4. **The status.** Is the split stated in the corpus, is it a reading of a corpus statement, or is it outside the corpus?
 
-**The Dirac row, filled and recomputed.** The splitting operator is $\mathsf{V}^{\mathrm{vol}}=-iR_{\vec e_z}$, of square $+1$. The halves are two complex dimensions each, both stable under left multiplication, so both are copies of the simple left module $S$. The coupling is the mass, an isomorphism of the two halves. The status is stated in the corpus.
+**The Dirac row, filled and recomputed.** The splitting operator is $\mathsf{V}_{\mathrm{vol}}=-iR_{\vec e_z}$, of square $+1$. The halves are two complex dimensions each, both stable under left multiplication, so both are copies of the simple left module $S$. The coupling is the mass, an isomorphism of the two halves. The status is stated in the corpus.
 
 | Check | Residual |
 | --- | --- |
-| $(\mathsf{V}^{\mathrm{vol}})^2-\mathrm I$ | $0$ |
-| $[L_a,\mathsf{V}^{\mathrm{vol}}]$, fifty random complex $a$ | $0$ |
-| $\{R_{\vec e_x},\mathsf{V}^{\mathrm{vol}}\}$ and $\{R_{\vec e_y},\mathsf{V}^{\mathrm{vol}}\}$ | $0$ |
-| $[R_{\vec e_t},\mathsf{V}^{\mathrm{vol}}]$ and $[R_{\vec e_z},\mathsf{V}^{\mathrm{vol}}]$ | $0$ |
+| $(\mathsf{V}_{\mathrm{vol}})^2-\mathrm I$ | $0$ |
+| $[L_a,\mathsf{V}_{\mathrm{vol}}]$, fifty random complex $a$ | $0$ |
+| $\{R_{\vec e_x},\mathsf{V}_{\mathrm{vol}}\}$ and $\{R_{\vec e_y},\mathsf{V}_{\mathrm{vol}}\}$ | $0$ |
+| $[R_{\vec e_t},\mathsf{V}_{\mathrm{vol}}]$ and $[R_{\vec e_z},\mathsf{V}_{\mathrm{vol}}]$ | $0$ |
 | $\mathsf C\,L_a\,\mathsf C-R_{a^{\natural}}$, fifty random $a$ | $0$ |
 | $\operatorname{tr}$ of the two chiral projectors | $2,\ 2$ |
 | left multiplication across the halves, fifty random $a$ | $0$ |
@@ -61,10 +61,10 @@ Four questions decide whether a candidate object carries a left–right split.
 
 ### 1. The Dirac Field
 
-**The split.** The reference case. $\mathsf{V}^{\mathrm{vol}}=-iR_{\vec e_z}$, involution, halves of two complex dimensions, the pair
+**The split.** The reference case. $\mathsf{V}_{\mathrm{vol}}=-iR_{\vec e_z}$, involution, halves of two complex dimensions, the pair
 
 $$
-\tilde\nabla\tilde{Ξ}^{\mathrm{sp}}_R=m\tilde{Ξ}^{\mathrm{sp}}_L,\qquad \tilde\nabla^{\natural}\tilde{Ξ}^{\mathrm{sp}}_L=m\tilde{Ξ}^{\mathrm{sp}}_R .
+\tilde\nabla\tilde{Ξ}_{\mathrm{sp},R}=m\tilde{Ξ}_{\mathrm{sp},L},\qquad \tilde\nabla^{\natural}\tilde{Ξ}_{\mathrm{sp},L}=m\tilde{Ξ}_{\mathrm{sp},R} .
 $$
 
 **Relation to the Dirac case.** This is it.
@@ -72,7 +72,7 @@ $$
 **Corpus.**
 
 - [The Dirac Equation in Biquaternionic Form](../articles_physics/the-free-dirac-equation-in-biquaternionic-form.html): the pair, the mass as a pairing, the plane-wave solutions.
-- [Biquaternion Physical Interpretation of Operator Chirality](../articles_physics/biquaternion-physical-interpretation-of-operator-chirality.html): the basis operator $\mathsf{V}^{\mathrm{vol}}$, its four properties, and the list of eight objects the notion does not need.
+- [Biquaternion Physical Interpretation of Operator Chirality](../articles_physics/biquaternion-physical-interpretation-of-operator-chirality.html): the basis operator $\mathsf{V}_{\mathrm{vol}}$, its four properties, and the list of eight objects the notion does not need.
 - [Chiral Fermions in the Biquaternion Framework](../articles_physics/chiral-fermions-in-the-biquaternion-framework.html): the classification, and the limit of the two copies.
 - [Exercise: Chirality and the Weyl Spinors](../articles_physics/the-spinor-module-in-biquaternionic-form-and-its-lorentz-action.html): the two values computed on worked examples.
 - [Canonical Quantization of the Biquaternion Dirac Field](../articles_physics/the-spin-statistics-theorem-in-biquaternionic-form.html): the field as an element in its two values, the anticommutators.
@@ -106,7 +106,7 @@ verified at residual $0$ on random $a$. This is a left–right split of the **op
 **The split.** The current has a vector part and an axial part, and the axial part is the vector part followed by the chirality basis operator. The divergence of the axial current is proportional to the mass,
 
 $$
-\sum_{\imath}\frac{\partial j_{5{\imath}}}{\partial x_{\imath}}=2m\,\tilde{Ξ}^{\mathrm{sp}*}\,iR_{\vec e_x}^{\mathrm{axf}}\bigl(\tilde{Ξ}^{\mathrm{sp}}\vec e_z\bigr),
+\sum_{\imath}\frac{\partial j_{5{\imath}}}{\partial x_{\imath}}=2m\,\tilde{Ξ}^{\mathrm{sp}*}\,iR_{\vec e_x,\mathrm{axf}}\bigl(\tilde{Ξ}_{\mathrm{sp}}\vec e_z\bigr),
 $$
 
 so the axial current is conserved exactly when the coupling of object 1 vanishes.
@@ -170,7 +170,7 @@ and the six real components split into two real three-dimensional halves. The co
 **The split.** The carrier is a family of four algebra elements, one per spacetime index, and the dynamics is the chiral pair written once for each,
 
 $$
-\tilde\nabla\tilde{Ξ}^{\mathrm{sp}}_{{\imath},R}=m\tilde{Ξ}^{\mathrm{sp}}_{{\imath},L},\qquad \tilde\nabla^{\natural}\tilde{Ξ}^{\mathrm{sp}}_{{\imath},L}=m\tilde{Ξ}^{\mathrm{sp}}_{{\imath},R},
+\tilde\nabla\tilde{Ξ}_{\mathrm{sp},R,\imath}=m\tilde{Ξ}_{\mathrm{sp},L,\imath},\qquad \tilde\nabla^{\natural}\tilde{Ξ}_{\mathrm{sp},L,\imath}=m\tilde{Ξ}_{\mathrm{sp},R,\imath},
 $$
 
 with the trace constraint and the divergence constraint on top. The chirality basis operator is the right multiplication by $-i\vec e_z$, which that article writes $\omega=-\vec e_z$, the factor $i$ being carried separately.
@@ -211,7 +211,7 @@ with the trace constraint and the divergence constraint on top. The chirality ba
 **The split.** The order parameter is a bilinear that is value-odd,
 
 $$
-\langle\tilde{Ξ}^{\mathrm{sp}*}\,iR_{\vec e_x}^{\mathrm{axf}}\,\tilde{Ξ}^{\mathrm{sp}}\rangle\neq0,
+\langle\tilde{Ξ}^{\mathrm{sp}*}\,iR_{\vec e_x,\mathrm{axf}}\,\tilde{Ξ}_{\mathrm{sp}}\rangle\neq0,
 $$
 
 it changes sign under the chirality basis operator, it vanishes on an element of a single value, and its vacuum value sits on the central scalar line. It is exactly the bilinear that the mass term multiplies.
@@ -300,7 +300,7 @@ The article's result is that this basis operator is **nilpotent exactly at** $|g
 
 | # | Object | The splitting operator | The halves | What couples them | Standing to the Dirac case |
 | --- | --- | --- | --- | --- | --- |
-| 1 | Dirac field | $\mathsf V^{\mathrm{vol}}=-iR_{\vec e_z}$, square $+1$ | two copies of $S$ | the mass | the reference |
+| 1 | Dirac field | $\mathsf V_{\mathrm{vol}}=-iR_{\vec e_z}$, square $+1$ | two copies of $S$ | the mass | the reference |
 | 2 | The operator algebra | the slot of a basis operator | $L(\mathbb{B})$, $R(\mathbb{B})$ | the mass, which lies in $L\cap R$ | the parent structure |
 | 3 | Dirac current | the chirality basis operator on a bilinear | vector, axial | the mass, as a divergence | same split, derived object |
 | 4 | Field strength | $\star$, square $-1$ | $(1,0)$, $(0,1)$, inequivalent | nothing: the mass is on the potential | same shape, different kind |
@@ -343,8 +343,8 @@ The one hole is the graviton. The corpus carries the helicity $\pm2$ and no invo
 
 | Symbol | Meaning |
 | --- | --- |
-| $\mathsf V^{\mathrm{vol}}$ | the chirality basis operator of the frame, $-iR_{\vec e_z}$ in the axis-free frame; an involution of spectrum $+1,+1,-1,-1$ |
-| $L_a$, $R_b$ | left and right multiplication, $L_a\tilde{Ξ}^{\mathrm{sp}}=a\tilde{Ξ}^{\mathrm{sp}}$ and $R_b\tilde{Ξ}^{\mathrm{sp}}=\tilde{Ξ}^{\mathrm{sp}} b$ |
+| $\mathsf V_{\mathrm{vol}}$ | the chirality basis operator of the frame, $-iR_{\vec e_z}$ in the axis-free frame; an involution of spectrum $+1,+1,-1,-1$ |
+| $L_a$, $R_b$ | left and right multiplication, $L_a\tilde{Ξ}_{\mathrm{sp}}=a\tilde{Ξ}_{\mathrm{sp}}$ and $R_b\tilde{Ξ}_{\mathrm{sp}}=\tilde{Ξ}_{\mathrm{sp}} b$ |
 | $L(\mathbb{B})$, $R(\mathbb{B})$ | the two one-sided families of operators, of dimensions four and four, meeting in the scalars |
 | $S$ | the simple left module of $\mathbb{B}$, of complex dimension two |
 | $\bar S$ | the conjugate module, inequivalent to $S$ |

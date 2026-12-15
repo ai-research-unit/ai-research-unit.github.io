@@ -35,11 +35,11 @@ $$
 \qquad n_{\mathrm{par}}\in\tfrac12\mathbb{Z},\quad \digamma_{\mathrm{par}}\in\mathbb{C}.
 $$
 
-The induced representation $I^{\digamma_{\mathrm{par}},n_{\mathrm{par}}}=\operatorname{Ind}_B^G\chi_{\digamma_{\mathrm{par}},n_{\mathrm{par}}}$ acts on sections of a line bundle over the sky, and the parameter $\digamma_{\mathrm{par}}$ is the **exponent**: it is the weight with which the boost subgroup rescales the fibre.
+The induced representation $I_{\digamma_{\mathrm{par}},n_{\mathrm{par}}}=\operatorname{Ind}_{B,G}\chi_{\digamma_{\mathrm{par}},n_{\mathrm{par}}}$ acts on sections of a line bundle over the sky, and the parameter $\digamma_{\mathrm{par}}$ is the **exponent**: it is the weight with which the boost subgroup rescales the fibre.
 
 ### Why This Is the Right Starting Point
 
-Every irreducible admissible representation of $SL_2(\mathbb{C})$ is a subquotient of some $I^{\digamma_{\mathrm{par}},n_{\mathrm{par}}}$ — the subquotient theorem. So the series is not an example; it is the catalogue, and the finite-dimensional representations are among its subquotients.
+Every irreducible admissible representation of $SL_2(\mathbb{C})$ is a subquotient of some $I_{\digamma_{\mathrm{par}},n_{\mathrm{par}}}$ — the subquotient theorem. So the series is not an example; it is the catalogue, and the finite-dimensional representations are among its subquotients.
 
 ### The Parameter
 
@@ -161,7 +161,7 @@ $n_{\mathrm{par}}=0$ is the spherical case: the representation has a vector fixe
 
 ### The Two Signs
 
-The contragredient of $I^{\digamma_{\mathrm{par}},n_{\mathrm{par}}}$ is $I^{-\digamma_{\mathrm{par}},-n_{\mathrm{par}}}$. For imaginary $\digamma_{\mathrm{par}}$ this is the complex conjugate representation, $I^{\bar\digamma_{\mathrm{par}},-n_{\mathrm{par}}}$, so the principal series is closed under contragredience and its members are self-contragredient up to the exchange $n_{\mathrm{par}}\to-n_{\mathrm{par}}$. For real $\digamma_{\mathrm{par}}$ the contragredient is a genuinely different member with the exponent's sign reversed. That is a real difference between the two series and it is why the complementary series is paired. The sign of $\digamma_{\mathrm{par}}$ is invisible in the principal series' labels and visible in the complementary series'.
+The contragredient of $I_{\digamma_{\mathrm{par}},n_{\mathrm{par}}}$ is $I_{-\digamma_{\mathrm{par}},-n_{\mathrm{par}}}$. For imaginary $\digamma_{\mathrm{par}}$ this is the complex conjugate representation, $I_{\bar\digamma_{\mathrm{par}},-n_{\mathrm{par}}}$, so the principal series is closed under contragredience and its members are self-contragredient up to the exchange $n_{\mathrm{par}}\to-n_{\mathrm{par}}$. For real $\digamma_{\mathrm{par}}$ the contragredient is a genuinely different member with the exponent's sign reversed. That is a real difference between the two series and it is why the complementary series is paired. The sign of $\digamma_{\mathrm{par}}$ is invisible in the principal series' labels and visible in the complementary series'.
 
 ## The Labels of the Representations
 
@@ -214,7 +214,7 @@ The irreducible unitary representations of the Lorentz group are induced from th
 | $\theta_{\mathrm{rap}}$ | the boost coordinate of the Borel element, i.e. the rapidity, written $\theta_{\mathrm{rap}}$ elsewhere in the block |
 | $\digamma_{\mathrm{par}}$ | the exponent, the continuous parameter |
 | $n_{\mathrm{par}}$ | the discrete charge, the $M$-weight |
-| $I^{\digamma_{\mathrm{par}},n_{\mathrm{par}}}$ | the induced representation |
+| $I_{\digamma_{\mathrm{par}},n_{\mathrm{par}}}$ | the induced representation |
 | $J_{\digamma_{\mathrm{par}}}$ | the intertwining operator |
 | $\lvert\digamma_{\mathrm{par}}\rvert<1$ | the complementary range |
 

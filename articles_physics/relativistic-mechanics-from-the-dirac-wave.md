@@ -1,5 +1,7 @@
 # __Relativistic Mechanics from the Dirac Wave: The Non-Quantum Limit in Biquaternionic Form__
 
+**Charge convention.** Charges are dimensionless Original Planck charges with $\epsilon_0=1$; the elementary charge magnitude is $e^{2}=\alpha_u=1/861.023$, the Coulomb potential is $e/r$, the force is $e_1e_2/r^2$, and the electron carries $-e$. The charge/coupling letter $q$ is signed as stated on the page: $q=Qe$ where the page uses the electric-charge sign, and $q=-Qe$ where it uses the opposite coupling sign.
+
 ----> <a href="../articles_physics_simplified/relativistic-mechanics-from-the-dirac-wave_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
@@ -72,22 +74,22 @@ The mass is recovered, not derived. The first line carries $m$ because $\nu_m$ d
 Minimal coupling replaces the gradient. The corpus's prescription of *The Minimal Coupling of the Biquaternion Dirac Field to Electromagnetism* is $\tilde\nabla_\Phi\mapsto\tilde\nabla_{\mathrm{gco},\Phi}$ with
 
 $$
-\tilde\nabla_{\mathrm{gco},\Phi,\imath}=\frac{\partial}{\partial R_{\imath}}+2\pi i\,ϙA_{\imath},
+\tilde\nabla_{\mathrm{gco},\Phi,\imath}=\frac{\partial}{\partial R_{\imath}}+2\pi i\,qA_{\imath},
 $$
 
-$ϙ$ the charge and $\tilde A_{\Phi}=\sum_{\imath}A_{\imath}e_{\imath}$ the potential, whose temporal entry is $A_{t}=i\xi_{\mathrm{pot}}$. The source article writes the same coefficient as $2\pi i\,ϙ$, and the two agree, both being one over an action. The mass cancels in that ratio, and that cancellation is the physical content: the coefficient is $2\pi$ and not a function of $m$, because the charge couples the same way whatever the mass. Written with $\nu_m$ beside the $m$ it was made from, the coefficient would read as one that grows with the mass, whereas it is the same number for the electron and for the proton. The cancellation is what makes that visible, and it is the reason $\frac{1}{2\pi}$ is the form written here. Acting on $A\exp(i\theta_{\mathrm{phs}})$ the entries become $2\pi(\partial_{t}S_{\tilde\Xi}-ϙ\xi_{\mathrm{pot}})$ and $2\pi i(\vec\nabla_\Phi S_{\tilde\Xi}-q\vec A)$, the two shifts being opposite, which is the invariant content.
+$q$ the charge and $\tilde A_{\Phi}=\sum_{\imath}A_{\imath}e_{\imath}$ the potential, whose temporal entry is $A_{t}=i\xi_{\mathrm{pot}}$. The source article writes the same coefficient as $2\pi i\,q$, and the two agree, both being one over an action. The mass cancels in that ratio, and that cancellation is the physical content: the coefficient is $2\pi$ and not a function of $m$, because the charge couples the same way whatever the mass. Written with $\nu_m$ beside the $m$ it was made from, the coefficient would read as one that grows with the mass, whereas it is the same number for the electron and for the proton. The cancellation is what makes that visible, and it is the reason $\frac{1}{2\pi}$ is the form written here. Acting on $A\exp(i\theta_{\mathrm{phs}})$ the entries become $2\pi(\partial_{t}S_{\tilde\Xi}-q\xi_{\mathrm{pot}})$ and $2\pi i(\vec\nabla_\Phi S_{\tilde\Xi}-q\vec A)$, the two shifts being opposite, which is the invariant content.
 
-One relabelling, stated once. Those entries carry the coupling, whose sign is opposite the electric charge, so that as they stand they are not the kinetic momentum of ordinary notation, $\vec\pi=\vec p-q\vec A$. Writing $-ϙ$ for the coupling throughout, which makes $ϙ$ the charge $q$, sends them to $2\pi(\partial_{t}S_{\tilde\Xi}+ϙ\xi_{\mathrm{pot}})$ and $2\pi i(\vec\nabla_\Phi S_{\tilde\Xi}-ϙ\vec A)$, and the article uses that writing, in which $\Pi_{t}$ and $\vec\pi$ carry their usual signs. The conventions article records the two letters side by side (*Common Elements and Their Conventions*, the $ϙ$ row): the $ϙ$ of this section and the $ϙ$ of *The Minimal Coupling of the Biquaternion Dirac Field to Electromagnetism* differ in sign.
+The sign of $q$ is a convention, stated once. The covariant derivative $\partial+2\pi i\,qA$ makes the mechanical momentum $\vec\pi=\vec p-q\vec A$ and the temporal entry $\Pi_{t}=\partial_{t}S_{\tilde\Xi}+q\xi_{\mathrm{pot}}$; the article uses this sign throughout, so $\Pi_{t}$ and $\vec\pi$ carry their usual signs. *The Minimal Coupling of the Biquaternion Dirac Field to Electromagnetism* writes the opposite sign of the same charge letter $q$; the two displays are one law with $q\mapsto-q$, and a reader comparing them must match the sign of the mechanical momentum.
 
 The norm is the coupled eikonal. The norm is the sum of the squares of the entries, so at order zero
 
 $$
-\boxed{\;\left(\partial_{t}S_{\tilde\Xi}+ϙ\xi_{\mathrm{pot}}\right)^{2}-\left\lvert\nabla S_{\tilde\Xi}-ϙ\vec A\right\rvert^{2}=m^{2}\,}
+\boxed{\;\left(\partial_{t}S_{\tilde\Xi}+q\xi_{\mathrm{pot}}\right)^{2}-\left\lvert\nabla S_{\tilde\Xi}-q\vec A\right\rvert^{2}=m^{2}\,}
 $$
 
-**The relative sign is not a choice.** Under $S_{\tilde\Xi}\mapsto S_{\tilde\Xi}-ϙ\chi$, $\xi_{\mathrm{pot}}\mapsto\xi_{\mathrm{pot}}+\partial_{t}\chi$, $\vec A\mapsto\vec A-\vec\nabla_\Phi\chi$ only this pairing is invariant under one phase function; the alternative fails by $-2ϙ\vec\nabla_\Phi\chi$. Local invariance fixes that the shifts enter with opposite signs.
+**The relative sign is not a choice.** Under $S_{\tilde\Xi}\mapsto S_{\tilde\Xi}-q\chi$, $\xi_{\mathrm{pot}}\mapsto\xi_{\mathrm{pot}}+\partial_{t}\chi$, $\vec A\mapsto\vec A-\vec\nabla_\Phi\chi$ only this pairing is invariant under one phase function; the alternative fails by $-2q\vec\nabla_\Phi\chi$. Local invariance fixes that the shifts enter with opposite signs.
 
-Two combinations, and they are the mechanical ones. In that writing $\Pi_{t}=\partial_{t}S_{\tilde\Xi}+ϙ\xi_{\mathrm{pot}}$ and $\vec\pi=\vec\nabla_\Phi S_{\tilde\Xi}-ϙ\vec A$, so $\mathcal{E}=-\Pi_{t}=E-ϙ\xi_{\mathrm{pot}}$ is the kinetic energy and the eikonal says $\mathcal{E}^{2}-\lvert\vec\pi\rvert^{2}=m^{2}$. The flow is therefore
+Two combinations, and they are the mechanical ones. In that writing $\Pi_{t}=\partial_{t}S_{\tilde\Xi}+q\xi_{\mathrm{pot}}$ and $\vec\pi=\vec\nabla_\Phi S_{\tilde\Xi}-q\vec A$, so $\mathcal{E}=-\Pi_{t}=E-q\xi_{\mathrm{pot}}$ is the kinetic energy and the eikonal says $\mathcal{E}^{2}-\lvert\vec\pi\rvert^{2}=m^{2}$. The flow is therefore
 
 $$
 \vec v=\frac{\vec\pi}{\mathcal{E}},
@@ -98,20 +100,20 @@ which is $\vec\pi=m\sinh\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}}$ and $\math
 The gradient is the Lorentz force. Differentiate the coupled eikonal with respect to $x_{i}$ and use $\partial_{i}\partial_{t}S_{\tilde\Xi}=\partial_{t}\partial_{i}S_{\tilde\Xi}$:
 
 $$
-\Pi_{t}\left(\partial_{t}\partial_{i}S_{\tilde\Xi}+ϙ\partial_{i}\xi_{\mathrm{pot}}\right)
-=\pi_{j}\left(\partial_{i}\partial_{j}S_{\tilde\Xi}-ϙ\partial_{i}A_{j}\right).
+\Pi_{t}\left(\partial_{t}\partial_{i}S_{\tilde\Xi}+q\partial_{i}\xi_{\mathrm{pot}}\right)
+=\pi_{j}\left(\partial_{i}\partial_{j}S_{\tilde\Xi}-q\partial_{i}A_{j}\right).
 $$
 
 Solving for $\partial_{t}\partial_{i}S_{\tilde\Xi}$ and substituting $\vec v=-\vec\pi/\Pi_{t}$, the two second-derivative terms cancel because partial derivatives commute, and what survives is
 
 $$
-\frac{d\pi_{i}}{dt}=ϙ\left(-\partial_{i}\xi_{\mathrm{pot}}-\partial_{t}A_{i}\right)+ϙ\,v_{j}\left(\partial_{i}A_{j}-\partial_{j}A_{i}\right),
+\frac{d\pi_{i}}{dt}=q\left(-\partial_{i}\xi_{\mathrm{pot}}-\partial_{t}A_{i}\right)+q\,v_{j}\left(\partial_{i}A_{j}-\partial_{j}A_{i}\right),
 $$
 
 that is
 
 $$
-\boxed{\;\frac{d\vec\pi}{dt}=ϙ\left(\vec E+\vec v\times\vec B\right),
+\boxed{\;\frac{d\vec\pi}{dt}=q\left(\vec E+\vec v\times\vec B\right),
 \qquad
 \vec E=-\vec\nabla_\Phi\xi_{\mathrm{pot}}-\partial_{t}\vec A,
 \qquad
@@ -134,14 +136,14 @@ which is $\sum_{\imath}\partial_{\imath}(A^{2}\partial_{\imath} S_{\tilde\Xi})=0
 
 Why the spin cannot appear at order zero. The leading multiplier is a single biquaternion and the eikonal is its norm, $\langle\tilde\Upsilon_{\Phi}\rangle_{\natural}$. A norm is central, so it commutes with $\xi$ and cannot act on it. **The spin is an order-one effect by construction, not by neglect.**
 
-Where the spin sits, in the corpus's own terms. *From the Spin to the Carriers and the Closures* defines $\tilde S_{\Psi,k}=\frac{1}{4\pi}i\vec e_{\imath}$, Hermitian in $\mathbb{B}_{\Psi}$, with $\mathsf{M}_2(\tilde S_{\Psi,k})=\frac{1}{4\pi}\sigma_{\imath}$. Three consequences follow, and all three hold here. $\frac{1}{2\pi}$ is not sent to zero in this limit, only $\epsilon$, so $\frac{1}{4\pi}$ survives and the passage removes no spin. The leading eikonal being central, it commutes with every $\tilde S_{\Psi,k}$, which is why the force above carried none. And at order one the operator is the failure of the two orderings to commute, whose tangent form is the field strength contracted with $S_{\imath\jmath}$; its space–space part is $\sum_{\imath\in\{x,y,z\}}\tilde S_{\Psi,k}B_{\imath}$, so the expected term is $-\frac{ϙ}{m}\sum_{\imath\in\{x,y,z\}}\tilde S_{\Psi,k}B_{\imath}$, which is $g=2$ as *The Classical Origin of $g=2$ in Biquaternionic Form* has it. This article locates that term rather than deriving it; *The Classical Spinning Particle* names it as open question four, and its $d\tilde P_{\Phi}/d\tau=ϙ\,\mathrm{F}(\tilde V_{\Phi})$ of *The Lorentz Force in Biquaternion Form* is the covariant form of the result above.
+Where the spin sits, in the corpus's own terms. *From the Spin to the Carriers and the Closures* defines $\tilde S_{\Psi,k}=\frac{1}{4\pi}i\vec e_{\imath}$, Hermitian in $\mathbb{B}_{\Psi}$, with $\mathsf{M}_2(\tilde S_{\Psi,k})=\frac{1}{4\pi}\sigma_{\imath}$. Three consequences follow, and all three hold here. $\frac{1}{2\pi}$ is not sent to zero in this limit, only $\epsilon$, so $\frac{1}{4\pi}$ survives and the passage removes no spin. The leading eikonal being central, it commutes with every $\tilde S_{\Psi,k}$, which is why the force above carried none. And at order one the operator is the failure of the two orderings to commute, whose tangent form is the field strength contracted with $S_{\imath\jmath}$; its space–space part is $\sum_{\imath\in\{x,y,z\}}\tilde S_{\Psi,k}B_{\imath}$, so the expected term is $-\frac{q}{m}\sum_{\imath\in\{x,y,z\}}\tilde S_{\Psi,k}B_{\imath}$, which is $g=2$ as *The Classical Origin of $g=2$ in Biquaternionic Form* has it. This article locates that term rather than deriving it; *The Classical Spinning Particle* names it as open question four, and its $d\tilde P_{\Phi}/d\tau=q\,\mathrm{F}(\tilde V_{\Phi})$ of *The Lorentz Force in Biquaternion Form* is the covariant form of the result above.
 
 ## Where the Two Limits Meet
 
 The two limits compose. This one takes the relativistic wave to the relativistic flow; the companion's $\beta$ limit then subtracts the rest phase $e^{-ik_{m}t}$, after which $\mathcal{E}\to m$ and $\vec\pi\to m\vec v$. Composing them in that order gives $\vec v=\vec\pi/m$ and, from the same gradient,
 
 $$
-m\frac{d\vec v}{dt}=ϙ\left(\vec E+\vec v\times\vec B\right).
+m\frac{d\vec v}{dt}=q\left(\vec E+\vec v\times\vec B\right).
 $$
 
 The other order is the companion's. Subtracting the rest phase first gives the non-relativistic wave, whose eikonal is the non-relativistic Hamilton–Jacobi equation. They share no parameter: $\beta$ and $\epsilon$ are independent, four orders of magnitude apart at $\beta=0.01$.
@@ -165,7 +167,7 @@ The angle is $\theta_{\mathrm{pwp}}=p\cdot x=\omega r'_t-2\pi\vec\nu_\Phi\cdot\v
 
 ## Summary
 
-The short-wavelength limit of the biquaternionic Dirac wave is relativistic mechanics. At order zero the phase satisfies $(\partial_{t}S_{\tilde\Xi})^{2}-\lvert\nabla S_{\tilde\Xi}\rvert^{2}=m^{2}$, which is the mass shell with $E=-\partial_{t}S_{\tilde\Xi}$ and $\vec p=\vec\nabla_\Phi S_{\tilde\Xi}$. With the connection present the same step gives $(\partial_{t}S_{\tilde\Xi}+ϙ\xi_{\mathrm{pot}})^{2}-\lvert\nabla S_{\tilde\Xi}-ϙ\vec A\rvert^{2}=m^{2}$, whose flow is $\vec v=\vec\pi/\mathcal{E}$ and whose gradient is $\frac{d\vec\pi}{dt}=ϙ(\vec E+\vec v\times\vec B)$.
+The short-wavelength limit of the biquaternionic Dirac wave is relativistic mechanics. At order zero the phase satisfies $(\partial_{t}S_{\tilde\Xi})^{2}-\lvert\nabla S_{\tilde\Xi}\rvert^{2}=m^{2}$, which is the mass shell with $E=-\partial_{t}S_{\tilde\Xi}$ and $\vec p=\vec\nabla_\Phi S_{\tilde\Xi}$. With the connection present the same step gives $(\partial_{t}S_{\tilde\Xi}+q\xi_{\mathrm{pot}})^{2}-\lvert\nabla S_{\tilde\Xi}-q\vec A\rvert^{2}=m^{2}$, whose flow is $\vec v=\vec\pi/\mathcal{E}$ and whose gradient is $\frac{d\vec\pi}{dt}=q(\vec E+\vec v\times\vec B)$.
 
 The mass is recovered rather than derived: $\nu_m$ carried it. The spin is absent at order zero for a structural reason, the leading eikonal being a norm, and a norm is central and cannot act on a spinor; it belongs to order one, where the two orderings of the coupled gradient stop commuting, which is where the corpus's open problem about Bargmann–Michel–Telegdi points.
 
@@ -177,10 +179,10 @@ The mass is recovered rather than derived: $\nu_m$ carried it. The spin is absen
 | $\epsilon=\frac{1}{2\pi\nu_{\Phi}L}=\frac{1}{2\pi pL}$ | The parameter of the limit; $L$ the length over which $A$ varies |
 | $\nu_m=m$ | The mass wave number; the reciprocal of the Compton wavelength |
 | $E=-\partial_{t}S_{\tilde\Xi}$, $\vec p=\vec\nabla_\Phi S_{\tilde\Xi}$ | Energy and momentum read off the phase |
-| $\Pi_{t}=\partial_{t}S_{\tilde\Xi}+ϙ\xi_{\mathrm{pot}}$, $\vec\pi=\vec\nabla_\Phi S_{\tilde\Xi}-ϙ\vec A$ | The canonical and the kinetic momentum, minimally coupled |
-| $\mathcal{E}=-\Pi_{t}=E-ϙ\xi_{\mathrm{pot}}$ | The kinetic energy; $\vec v=\vec\pi/\mathcal{E}$ |
-| $\tilde\nabla_{\mathrm{gco},\Phi,\imath}=\frac{\partial}{\partial R_{\imath}}+2\pi i\,ϙA_{\imath}$ | The covariant derivative carrying the connection |
-| $ϙ$ | The charge of the field the operator acts on |
+| $\Pi_{t}=\partial_{t}S_{\tilde\Xi}+q\xi_{\mathrm{pot}}$, $\vec\pi=\vec\nabla_\Phi S_{\tilde\Xi}-q\vec A$ | The canonical and the kinetic momentum, minimally coupled |
+| $\mathcal{E}=-\Pi_{t}=E-q\xi_{\mathrm{pot}}$ | The kinetic energy; $\vec v=\vec\pi/\mathcal{E}$ |
+| $\tilde\nabla_{\mathrm{gco},\Phi,\imath}=\frac{\partial}{\partial R_{\imath}}+2\pi i\,qA_{\imath}$ | The covariant derivative carrying the connection |
+| $q$ | The charge of the field the operator acts on |
 
 ## Further Reading
 

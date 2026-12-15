@@ -1,5 +1,10 @@
 # __The Heavy Sector Below Its Threshold: Decoupling, Matching, and the One Loop (simplified)__
 
+**Coupling convention.** The corpus unrationalized charges satisfy $e^2=\alpha_u$ and $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$; the rationalized amplitude couplings used in the mass, decay, vertex and gauge-self-interaction displays are $\hat e=2\sqrt2\pi e$, $\hat g=2\sqrt2\pi g$, $\hat g_{\mathrm Y}=2\sqrt2\pi g_{\mathrm Y}$, so $\hat e=\hat g\sin\theta_W=\hat g_{\mathrm Y}\cos\theta_W$.
+
+**Model coupling normalization.** The primordial and left–right model couplings $g_4$, $g_L$ and $g_R$ are rationalized amplitude gauge couplings, with $\alpha_i=g_i^{2}/(4\pi)$ (the same convention as QCD's $\alpha_s=g_s^{2}/(4\pi)$). They are distinct from the corpus unrationalized electromagnetic charge symbols $e,g,g_{\mathrm Y}$ and therefore do not take the hat used in the Standard Model amplitude conversion; every mass display using $g_4$, $g_L$ or $g_R$ is already in this model amplitude normalization.
+
+
 ----> <a href="../articles_physics/the-heavy-sector-below-its-threshold-decoupling-matching-and-the-one-loop.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
@@ -35,7 +40,7 @@ The third scale is different in kind: at $M_W$ the removed fields are the $W$, t
 
 | threshold | what leaves | what remains of it | status of the removal |
 | --- | --- | --- | --- |
-| $M_{\mathrm{VR}}$ | six leptoquarks, the non-singlet components of $\Xi$; $W_R^{\pm}$, $Z_R$; the stage doublet $\Delta_R$; $\nu_R$'s Majorana mass | four-fermion operators with $\Delta B=\Delta L=\pm1$; the dimension-five operator for neutrino mass; the $1/M_{\mathrm{VR}}^2$ corrections to $W$ couplings | one threshold, several removals, truncated effects |
+| $M_{\mathrm{VR}}$ | six leptoquarks, the non-singlet components of $\Xi$; $W_{R,\pm}$, $Z_R$; the stage doublet $\Delta_R$; $\nu_R$'s Majorana mass | four-fermion operators with $\Delta B=\Delta L=\pm1$; the dimension-five operator for neutrino mass; the $1/M_{\mathrm{VR}}^2$ corrections to $W$ couplings | one threshold, several removals, truncated effects |
 | $M_W$ | $W_\pm$, $Z$, the top, the Higgses | the four-fermion charged-current and neutral-current operators of the Fermi theory | exact breaking, slowly converging truncation |
 
 The leptoquarks leave and their exchange becomes contact interactions; the same threshold removes the six leptoquarks, the three right vectors and the stage doublet, and the neutrino's Majorana mass becomes a dimension-five operator — the seesaw; the bound on $M_{\mathrm{VR}}$ is the bound on those coefficients, and the diquark channel is the one that would give proton decay, with a suppression that makes it harmless.

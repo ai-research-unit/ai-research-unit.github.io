@@ -42,7 +42,7 @@ with $R$ the finite-dimensional representation the field carries, and the vacuum
 
 *The group is the rotor group.* The Lorentz transformations are the congruences $\tilde Q\mapsto u\tilde Qv^{-1}$ with $\lvert u\rvert=\lvert v\rvert=1$ — [The Grading, Fermion Parity and the Two Sectors](the-grading-fermion-parity-and-the-two-sectors-in-biquaternionic-form.html) fixes the generators — so the representation $R$ of the axiom is the algebra's own action on the module. The covariance is therefore not an assumption about an abstract group: it is the statement that the $W_n$ are built from the algebra's elements and transform as those elements do.
 
-**W2 — the spectrum condition.** The Fourier transform of each $W_n$ has its support in the closed forward light cone: the joint spectrum of the translation generators lies in $\bar V^{+}$, the momenta are future-directed and non-spacelike, and there is a mass gap or at least a lowest mass. **This is the axiom that makes the theory a theory of particles**: it says the energy is bounded below and that no state carries a spacelike momentum. It is also the axiom that is hardest to check and the one that the Euclidean side encodes in a single inequality, as §*The Correspondence* states.
+**W2 — the spectrum condition.** The Fourier transform of each $W_n$ has its support in the closed forward light cone: the joint spectrum of the translation generators lies in $\bar V_{+}$, the momenta are future-directed and non-spacelike, and there is a mass gap or at least a lowest mass. **This is the axiom that makes the theory a theory of particles**: it says the energy is bounded below and that no state carries a spacelike momentum. It is also the axiom that is hardest to check and the one that the Euclidean side encodes in a single inequality, as §*The Correspondence* states.
 
 **W3 — locality.** For $x$ and $y$ spacelike separated,
 $$
@@ -176,7 +176,7 @@ The Lorentzian axioms are five conditions on the unordered vacuum expectations �
 | W0–W4 | temperedness, covariance, spectrum, locality, positivity |
 | E0–E4 | the Euclidean counterparts |
 | $\flat=-{}^{*}$ | the real structure: the reflection's value-map and the sectors' conjugation |
-| $\bar V^{+}$ | the closed forward light cone, the spectrum condition's support |
+| $\bar V_{+}$ | the closed forward light cone, the spectrum condition's support |
 | $\mathcal H$ | the reconstructed Hilbert space |
 
 ## Further Reading

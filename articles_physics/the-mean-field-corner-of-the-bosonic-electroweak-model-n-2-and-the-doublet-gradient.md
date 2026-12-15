@@ -1,5 +1,8 @@
 # __The Mean-Field Corner of the Bosonic Electroweak Model: $N=2$ and the Doublet Gradient__
 
+**Coupling convention.** The corpus unrationalized charges satisfy $e^2=\alpha_u$ and $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$. The rationalized amplitude couplings used in the mass, decay, vertex and gauge-self-interaction displays are $\hat e=2\sqrt2\pi e$, $\hat g=2\sqrt2\pi g$, $\hat g_{\mathrm Y}=2\sqrt2\pi g_{\mathrm Y}$, with $\hat e=\hat g\sin\theta_W=\hat g_{\mathrm Y}\cos\theta_W$. At $M_Z$: $e=0.03527$, $g=0.07335$, $g_{\mathrm Y}=0.04022$ and $\hat e=0.31339$, $\hat g=0.65174$, $\hat g_{\mathrm Y}=0.35742$.
+
+
 ----> <a href="../articles_physics_simplified/the-mean-field-corner-of-the-bosonic-electroweak-model-n-2-and-the-doublet-gradient_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
@@ -146,7 +149,7 @@ $$
 \frac{v^2}{4}\operatorname{Tr}\left[(D_\mu U)^\dagger D_{\mu} U\right],
 $$
 
-which is the electroweak chiral Lagrangian with coefficient $v^2/4$. Expanding $U$ around the identity with $\tau_{a}$ the Pauli matrices gives the canonically normalized Goldstone kinetic term $\tfrac12(\partial_\mu\pi_{a})^2$ and the gauge–Goldstone couplings; the three Goldstone directions are eaten by $W^\pm$ and $Z$ in the broken phase. The modulus $\sigma$ is the radial Higgs degree of freedom; its fluctuation is $h=\sigma-v$. The gradient term therefore contains both the radial modulus gradient and the Goldstone stiffness; the coefficient of the latter is fixed by $v$, not by an independent coupling.
+which is the electroweak chiral Lagrangian with coefficient $v^2/4$. Expanding $U$ around the identity with $\tau_{a}$ the Pauli matrices gives the canonically normalized Goldstone kinetic term $\tfrac12(\partial_\mu\pi_{a})^2$ and the gauge–Goldstone couplings; the three Goldstone directions are eaten by $W_{\pm}$ and $Z$ in the broken phase. The modulus $\sigma$ is the radial Higgs degree of freedom; its fluctuation is $h=\sigma-v$. The gradient term therefore contains both the radial modulus gradient and the Goldstone stiffness; the coefficient of the latter is fixed by $v$, not by an independent coupling.
 
 The mean-field free energy in the static homogeneous approximation is
 
@@ -163,7 +166,7 @@ with the gauge fields supplying the covariant gradient in the broken phase. The 
 
 ## Fluctuations and the Meaning of the Approximation
 
-To recover the physical spectrum from the mean-field description one must include the Gaussian fluctuations around the saddle. The radial fluctuation has a mass determined by the curvature of the effective potential including the one-loop correction; at tree level in the shifted field the mass is $m_h^2=2\lambda v^2$, and the Goldstone fluctuations are massless in the absence of gauge fields (they are eaten when gauge fields are included). The gauge fields acquire masses $M_W=gv/2$ and $M_Z=\sqrt{g^2+g_{\mathrm Y}^2}v/2$ from the gradient term evaluated at $\sigma=v$. The one-loop fluctuation determinant also produces the Coleman–Weinberg corrections to the potential and the running of $\lambda$ and $v$; these are the corrections that make the mean-field treatment quantitative rather than merely qualitative.
+To recover the physical spectrum from the mean-field description one must include the Gaussian fluctuations around the saddle. The radial fluctuation has a mass determined by the curvature of the effective potential including the one-loop correction; at tree level in the shifted field the mass is $m_h^2=2\lambda v^2$, and the Goldstone fluctuations are massless in the absence of gauge fields (they are eaten when gauge fields are included). The gauge fields acquire masses $M_W=\hat g\,v/2$ and $M_Z=\sqrt{\hat g^2+\hat g_{\mathrm Y}^2}\,v/2$ from the gradient term evaluated at $\sigma=v$. The one-loop fluctuation determinant also produces the Coleman–Weinberg corrections to the potential and the running of $\lambda$ and $v$; these are the corrections that make the mean-field treatment quantitative rather than merely qualitative.
 
 The mean-field corner is therefore a useful organizing approximation for the scalar sector of the bosonic electroweak model: it displays the $N=2$ complex doublet content, the $O(4)$ symmetry of the quartic potential, the pattern of symmetry breaking and the chiral gradient term. It is not an exact solution because $N=2$ is small, and it does not by itself determine the radial mass or the critical exponents; those require the fluctuation analysis. It contains no spin-half mean field and no colour condensate; the only fields are the bosonic gauge connections and the scalar doublet.
 

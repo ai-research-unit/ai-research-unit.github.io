@@ -1,4 +1,6 @@
 # __Anomalies and Anomaly Cancellation: Four Conditions Become None__
+**Charge convention.** Charges are dimensionless Original Planck charges with $\epsilon_0=1$; the elementary charge magnitude is $e^{2}=\alpha_u=1/861.023$, the Coulomb potential is $e/r$, the force is $e_1e_2/r^2$, and the electron carries $-e$. The charge/coupling letter $q$ is signed as stated on the page: $q=Qe$ where the page uses the electric-charge sign, and $q=-Qe$ where it uses the opposite coupling sign.
+
 
 ----> <a href="../articles_physics_simplified/anomalies-and-anomaly-cancellation_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
@@ -43,7 +45,7 @@ the magnetic sign being the one the field-strength article states explicitly, $F
 $$
 F_{\imath\jmath}=\frac{\partial\mathcal{A}_{\jmath}}{\partial R_{\imath}}-\frac{\partial\mathcal{A}_{\imath}}{\partial R_{\jmath}}+i\kappa\,[\mathcal{A}_{\imath},\mathcal{A}_{\jmath}],
 \qquad
-\kappa=2\pi ϙ,
+\kappa=2\pi q,
 $$
 of which
 $$
@@ -216,12 +218,12 @@ The same conclusion in the rotor's own terms. $SU(2)$ is $\mathrm{SU}(2)=\mathrm
 
 The same conclusion holds for every $SU(2)$ representation: each is real or pseudoreal, the cubic invariant does not exist, and the triangle coefficient vanishes — verified on the spins $\tfrac12$, $1$, $\tfrac32$ and $2$. The step that makes this useful is the sign rule: because a left-handed doublet and a right-handed doublet contribute with opposite signs, and because each is separately anomalous only through a coefficient that is already zero, **$SU(2)$ is anomaly-free whatever its fermion content.** This is a property of the group, not of the model.
 
-**The abelian factor.** For the central $\mathrm{U}(1)$ the coefficient is the cubic charge sum. The framework's own central phase acts as a **scalar** on the algebra: multiplication by $\exp(i\theta_{\mathrm{cen}})$ multiplies every coefficient of a state by the same factor, so a state and its partner of the opposite value carry the *same* charge $ϙ$. The two contributions to the cubic sum are therefore $+ϙ^3$ and $-ϙ^3$, the sign being the left-minus-right rule and not a difference of charges,
+**The abelian factor.** For the central $\mathrm{U}(1)$ the coefficient is the cubic charge sum. The framework's own central phase acts as a **scalar** on the algebra: multiplication by $\exp(i\theta_{\mathrm{cen}})$ multiplies every coefficient of a state by the same factor, so a state and its partner of the opposite value carry the *same* charge $q$. The two contributions to the cubic sum are therefore $+q^3$ and $-q^3$, the sign being the left-minus-right rule and not a difference of charges,
 
 Here $\theta_{\mathrm{cen}}$ is the central phase: it is the argument of a unit complex number, so it is real.
 
 $$
-\boxed{\;\sum_{\text{L}} ϙ^3 - \sum_{\text{R}} ϙ^3 = 0\;},
+\boxed{\;\sum_{\text{L}} q^3 - \sum_{\text{R}} q^3 = 0\;},
 $$
 
 identically, for every state and every charge. This is the algebraic statement that the framework's abelian group factor is **vector-like**, and it is the reason that factor cannot be weak hypercharge: hypercharge is chiral, with independent left and right charges, and it is precisely the independent left and right charges that make the cubic sum a condition rather than a tautology. The companion articles on chiral fermions and on the Standard Model article make the same point.
@@ -244,7 +246,7 @@ $$
 
 The doublet sum carries the triplet multiplicity of each doublet and the sum over the triplet index carries the weak multiplicity of each non-singlet state, so both run over all states of the multiplet. The remaining conditions vanish identically rather than by adjustment. $SU(3)_c^3$ vanishes because the triplet content of the quarks is vector-like: writing $A$ for the cubic triplet coefficient of a representation, the doublet supplies $2A(3)$ from its two components and the two right-handed quarks supply $-A(3)$ each, so the sum is $2A(3)-A(3)-A(3)=0$. $SU(2)_L^3$ vanishes because there is no cubic $SU(2)$ Casimir. Every condition with at most one non-abelian generator — an $SU(3)$ generator with two $U(1)$ charges, one $SU(3)$ with one $SU(2)$ and one $U(1)$, and so on — contains a single trace of an $SU(3)$ or an $SU(2)$ generator as a factor, $Y^2\mathrm{Tr}\,[T_a]$ or $Y\,\mathrm{Tr}\,[T_{a,c}]\,\mathrm{Tr}\,[T_{b,L}]$, and both single traces are zero; the reason is the vanishing of a trace, not a property of any particular fermion's charges. The two conditions with a *pair* of generators of the same factor are the exception and they are the two above: $\mathrm{Tr}\,[T_aT_b]\propto\delta_{ab}$ does not vanish, and the content enters through one power of $Y$, so the sum is a real constraint on the hypercharges rather than an identity.
 
-**The spectrum.** One generation, with hypercharge $Y=ϙ-T_3$:
+**The spectrum.** One generation, with hypercharge $Y=q-T_3$:
 
 | field | $SU(3)_c$ | $SU(2)_L$ | $Y$ | value |
 |---|---|---|---|---|
@@ -267,7 +269,7 @@ The arithmetic is instructive in one respect: the cubic sum does **not** vanish 
 
 **What the conditions constrain, and what they do not.** Anomaly cancellation constrains the hypercharges, the triplet assignments, and the weak representations. It does **not** fix the values uniquely, since four homogeneous equations on several charges have a family of solutions that only further input reduces to the observed spectrum; it does not fix the overall hypercharge normalisation; it says nothing about symmetry singlets; and it does **not** constrain the number of generations, because each generation contributes the sums above independently and $N_g$ copies contribute $N_g$ times zero. The framework's position is the constraint itself: it can state and verify the conditions, and it cannot select the spectrum. The companion article on the number of generations takes up the counting.
 
-**A consistency remark on the chiral assignment.** The conditions are statements about a **chiral** assignment of charges to a state, with independent charges on its two chiral parts: $ϙ_L$ on $\tilde{Ξ}_{L}$ and $ϙ_R$ on $\tilde{Ξ}_{R}$. The framework's own centre does not supply such an assignment; a chiral abelian symmetry can be *written* on a state by giving the two parts independent charges, and it is covariant, with the companion article on chiral fermions deriving from the mass term the selection rule $ϙ_L=ϙ_R$; but it is not generated by the algebra. The Standard Model's hypercharge is therefore an input on the state, and the cancellation is verified on it rather than derived from it.
+**A consistency remark on the chiral assignment.** The conditions are statements about a **chiral** assignment of charges to a state, with independent charges on its two chiral parts: $q_L$ on $\tilde{Ξ}_{L}$ and $q_R$ on $\tilde{Ξ}_{R}$. The framework's own centre does not supply such an assignment; a chiral abelian symmetry can be *written* on a state by giving the two parts independent charges, and it is covariant, with the companion article on chiral fermions deriving from the mass term the selection rule $q_L=q_R$; but it is not generated by the algebra. The Standard Model's hypercharge is therefore an input on the state, and the cancellation is verified on it rather than derived from it.
 
 **A sterile fermion is unconstrained.** A right-handed neutrino, carrying $Y=0$ and no triplet or weak charge, contributes zero to every one of the four sums. Anomaly cancellation therefore gives **no information** about the existence or the number of sterile fermions, and a symmetry singlet Majorana mass for such a field is not forbidden by any anomaly condition. This is the fermion-sector statement that makes the see-saw mechanism of the companion article possible at all: the heavy state whose mass suppresses the light neutrino mass carries no symmetry quantum numbers, and the spectrum that cancels the anomalies is silent about it.
 
@@ -275,7 +277,7 @@ The arithmetic is instructive in one respect: the cubic sum does **not** vanish 
 
 Two statements, both exact, close the loop between the algebra and the consistency condition.
 
-- **The central $\mathrm{U}(1)$ is vector-like and therefore anomaly-free.** The centre $\mathbb{B}_{C}$ acts as a scalar; every coefficient of every state carries the same charge, the left and right spectra coincide, and $\sum_L ϙ^3-\sum_R ϙ^3=0$ identically. The framework's abelian factor cannot produce an anomaly.
+- **The central $\mathrm{U}(1)$ is vector-like and therefore anomaly-free.** The centre $\mathbb{B}_{C}$ acts as a scalar; every coefficient of every state carries the same charge, the left and right spectra coincide, and $\sum_L q^3-\sum_R q^3=0$ identically. The framework's abelian factor cannot produce an anomaly.
 - **The $\mathrm{SU}(2)$ inside $\mathbb{B}_{\Phi}$ is anomaly-free identically.** Its triangle coefficient vanishes for every representation by the computation above, and the sign rule makes the statement independent of the fermion content. The framework's non-abelian factor cannot produce an anomaly either.
 
 The consequence is worth stating plainly: **the biquaternion framework's own connections pass the anomaly consistency test automatically.** A anomaly is a failure mode the framework does not have. What the framework also does not have is a **chiral** symmetry group — a factor assigning independent left and right charges — and it is exactly the chiral factors that make anomaly cancellation a nontrivial condition. So the framework is anomaly-free for the simple reason that it is not chiral where it is made local, and the Standard Model's nontrivial cancellation lives in the part of its group that the framework does not generate.
@@ -401,13 +403,13 @@ The framework's **own** structure is anomaly-free identically: the central $\mat
 | $\epsilon_{\imath\jmath\rho\sigma}$ | Alternating symbol, written all-low with $\epsilon_{0123}=+1$; raising all four indices multiplies it by the product of the four weights, $\prod_{\imath}\varepsilon_{\imath}=-1$, so the textbook's upper-index contraction is the negative of the all-low one, and the anomaly term carries an explicit minus in this notation |
 | $j_{\imath}=\tilde{Ξ}^{\dagger}iR_{\mathrm{axf},\vec e_x}\,(ie_{\imath}\tilde{Ξ}\vec e_{\mathrm{spt}(\imath)})$, $j_{5\imath}=\tilde{Ξ}^{\dagger}iR_{\mathrm{axf},\vec e_x}\,(e_{\imath}\tilde{Ξ}\vec e_z\vec e_{\mathrm{spt}(\imath)})$ | Vector and axial currents; the axial current is the basis operator inserted between the frame basis operator and the state, the right multiplier being $\vec e_z\vec e_{\mathrm{spt}(\imath)}$ in that order |
 | $\langle\tilde\nabla_\Phi,\tilde J_{\Phi,5}\rangle_{\natural}=\sum_{\imath}\partial j_{5\imath}/\partial R_{\imath}=2m\tilde{Ξ}^{\dagger}iR_{\mathrm{axf},\vec e_x}(\tilde{Ξ}\vec e_z)-\dfrac{e^2}{16\pi^2}\epsilon_{\imath\jmath\rho\sigma}F_{\imath\jmath}F_{\rho\sigma}$ | Axial anomaly (ABJ), with the mass term reduced by $i(-i)=+1$; the minus is the lower-index notation, and the divergence is the plain sum, the metric being inside the frame basis operators |
-| $F_{\imath\jmath}=\partial \mathcal{A}_{\jmath}/\partial x_{\imath}-\partial \mathcal{A}_{\imath}/\partial x_{\jmath}+i\kappa[\mathcal{A}_{\imath},\mathcal{A}_{\jmath}]$, $\kappa=2\pi ϙ$ | Non-abelian field strength, in components |
+| $F_{\imath\jmath}=\partial \mathcal{A}_{\jmath}/\partial x_{\imath}-\partial \mathcal{A}_{\imath}/\partial x_{\jmath}+i\kappa[\mathcal{A}_{\imath},\mathcal{A}_{\jmath}]$, $\kappa=2\pi q$ | Non-abelian field strength, in components |
 | $I_1=\vec E^2-\vec B^2$, $I_2=\vec E\cdot\vec B$ | Biquaternion field invariants |
 | $\tilde{F}=i\vec E-\vec B$ | Biquaternion field strength |
 | $A_{abc}=\mathrm{Tr}_R[T_a\{T_b,T_c\}]$ | Triangle anomaly coefficient |
 | $\sum_L-\sum_R$ | Left-handed minus right-handed anomaly sum |
 | $T_a$ | $SU(2)$ generators; the symmetrised trace of three vanishes for every representation |
-| $Y=ϙ-T_3$ | Hypercharge convention |
+| $Y=q-T_3$ | Hypercharge convention |
 | $D$, $\mathrm{ind}(D)=n_R-n_L$ | Massless Dirac operator of the pair; representative of $\tilde\nabla_\Phi$ on the state; its index, with $\int d^4r\,\langle\tilde\nabla_\Phi,\tilde J_{\Phi,5}\rangle_{\natural}=2\,\mathrm{ind}(D)$ |
 | $N=\frac{e^2}{32\pi^2}\int d^4r\,\epsilon_{\imath\jmath\rho\sigma}F_{\imath\jmath}F_{\rho\sigma}$, $N_{\mathrm{CS}}=\int d^3r\,J_{\mathrm{CS},r'_t}$ | Topological charge, integral by charge quantisation; $N=\alpha_u/2N_{\mathrm{CS}}$ and $\delta Q_5=-2\delta N$ |
 | $SU(3)_c\times SU(2)_L\times \mathrm{U}(1)_Y$ | Standard-model symmetry group (standard notation, not framework objects) |

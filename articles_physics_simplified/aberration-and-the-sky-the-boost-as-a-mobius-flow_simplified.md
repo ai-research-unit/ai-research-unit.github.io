@@ -34,7 +34,7 @@ which sends the forward direction to infinity and the backward direction to zero
 The Lorentz group acts on the sky by
 
 $$
-z\longmapsto\frac{az+b}{cz+d},\qquad \begin{pmatrix}a&b\\c&d\end{pmatrix}\in SL_2(\mathbb{C}),
+z\longmapsto\frac{az+b}{cz+d},\qquad \begin{pmatrix}a&b\c&d\end{pmatrix}\in SL_2(\mathbb{C}),
 $$
 
 the projective version of the defining action on the spinor — the matrix multiplies $\binom{\xi_1}{\xi_2}$ and the ratio transforms fractionally-linearly — so the sky's symmetry group is $PGL_2(\mathbb{C})\cong PSL_2(\mathbb{C})$, which the group covers two-to-one.

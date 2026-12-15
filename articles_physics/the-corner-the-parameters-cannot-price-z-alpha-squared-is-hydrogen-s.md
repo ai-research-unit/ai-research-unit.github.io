@@ -122,10 +122,10 @@ The density can state a bound state of two fields it contains, and it cannot sta
 
 | bound state | constituents | in the density? | corner value |
 |---|---|---|---|
-| positronium | $e^{+}e^{-}$ | yes, both are electron fields | $(2\pi Z\alpha_u)^{2}=5.3\times10^{-5}$ |
-| muonium | $\mu^{+}e^{-}$ | yes, both are charged leptons | $(2\pi Z\alpha_u)^{2}=5.3\times10^{-5}$ |
-| hydrogen | $p e^{-}$ | no, the proton is composite | $(2\pi Z\alpha_u)^{2}=5.3\times10^{-5}$ |
-| deuterium | $d e^{-}$ | no, the deuteron is composite | $(2\pi Z\alpha_u)^{2}=5.3\times10^{-5}$ |
+| positronium | $e_{+}e_{-}$ | yes, both are electron fields | $(2\pi Z\alpha_u)^{2}=5.3\times10^{-5}$ |
+| muonium | $\mu_{+}e_{-}$ | yes, both are charged leptons | $(2\pi Z\alpha_u)^{2}=5.3\times10^{-5}$ |
+| hydrogen | $p e_{-}$ | no, the proton is composite | $(2\pi Z\alpha_u)^{2}=5.3\times10^{-5}$ |
+| deuterium | $d e_{-}$ | no, the deuteron is composite | $(2\pi Z\alpha_u)^{2}=5.3\times10^{-5}$ |
 
 The corner's value is the same in all four because it depends on the charge and the electron mass, not on the
 nucleus's internal structure. What differs is whether the density can write the bound state down.

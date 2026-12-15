@@ -45,7 +45,7 @@ Flatness → the loop's logarithm → the stationary point at $\ln(\phi_{*}^{2}/
 $\mu$ for the couplings (renormalisation-group invariance of $\phi_{*}$) → the direction rule (maximise
 $A\phi_{*}^{4}$, i.e. minimise $f/A+c-\ln A$) → the spectrum, every mass a curvature times $\phi_{*}$:
 $g_{4}\phi_{*}$, $\phi_{*}(y\,u_{\mathrm{eig},i}+(y'-\tfrac14y)\operatorname{tr}\mathsf U_{\mathrm{dir},*})$,
-$\sqrt{h_{i}^{\mathrm{eff}}}\,\phi_{*}$.
+$\sqrt{h_{\mathrm{eff},i}}\,\phi_{*}$.
 
 ### 5. What it is not
 

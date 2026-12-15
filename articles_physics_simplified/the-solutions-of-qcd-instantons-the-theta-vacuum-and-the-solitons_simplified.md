@@ -1,5 +1,6 @@
 # __The Solutions of QCD: Instantons, the Theta Vacuum, and the Solitons (simplified)__
 
+
 ----> <a href="../articles_physics/the-solutions-of-qcd-instantons-the-theta-vacuum-and-the-solitons.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 

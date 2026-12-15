@@ -1,5 +1,8 @@
 # __The Applications of the Yukawa-Free Standard Model: Diboson Scattering, Massless-Fermion Scattering and Electroweak Precision Without Mass Thresholds__ (simplified)
 
+**Coupling convention.** The corpus unrationalized charges satisfy $e^2=\alpha_u$ and $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$; the rationalized amplitude couplings used in the mass, decay, vertex and gauge-self-interaction displays are $\hat e=2\sqrt2\pi e$, $\hat g=2\sqrt2\pi g$, $\hat g_{\mathrm Y}=2\sqrt2\pi g_{\mathrm Y}$, so $\hat e=\hat g\sin\theta_W=\hat g_{\mathrm Y}\cos\theta_W$.
+
+
 ----> <a href="../articles_physics/the-applications-of-the-yukawa-free-standard-model-diboson-scattering-massless-fermion-scattering-and-electroweak-precision-without-mass-thresholds.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
@@ -7,8 +10,8 @@
 
 ## The Load-Bearing Ideas
 
-1. **Diboson scattering.** Longitudinal $W^\pm$ unitarity is restored by Higgs exchange with Standard Model couplings.
-2. **Fermion scattering.** Photon, $Z$, $W^\pm$ and gluon exchange only; no $h\bar f f$ or Yukawa channel.
+1. **Diboson scattering.** Longitudinal $W_{\pm}$ unitarity is restored by Higgs exchange with Standard Model couplings.
+2. **Fermion scattering.** Photon, $Z$, $W_{\pm}$ and gluon exchange only; no $h\bar f f$ or Yukawa channel.
 3. **No mixing factors.** Charged-current amplitudes have no CKM matrix.
 4. **Legs.** All fermion external states are massless; collinear divergences resummed as in massless QED/QCD.
 5. **Precision.** No $m_t^2/M_W^2$ enhancement; massless fermion loops contribute to gauge self-energies.
@@ -22,7 +25,7 @@ The tree-level $\rho$ parameter is one. The Higgs quartic is fixed by $v,m_h$. V
 
 $$
 \boxed{\;
-\mathcal A(W^+W^-)\ \text{unitised by }h;\qquad
+\mathcal A(W_{+}W_{-})\ \text{unitised by }h;\qquad
 \mathcal A(f\bar f\to f'\bar f')\ \text{massless};\qquad
 \Delta\rho_{\mathrm{tree}}=0,\quad \Pi_{\gamma\gamma}(0),\Pi_{ZZ}(M_Z^2)\ \text{with }m_f=0.\;}
 $$

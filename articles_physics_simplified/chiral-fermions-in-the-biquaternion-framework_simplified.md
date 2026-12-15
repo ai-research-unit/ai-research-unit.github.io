@@ -1,4 +1,6 @@
 # __Chiral Fermions in the Biquaternion Framework (simplified)__
+**Charge convention.** Charges are dimensionless Original Planck charges with $\epsilon_0=1$; the elementary charge magnitude is $e^{2}=\alpha_u=1/861.023$, the Coulomb potential is $e/r$, the force is $e_1e_2/r^2$, and the electron carries $-e$. The charge/coupling letter $q$ is signed as stated on the page: $q=Qe$ where the page uses the electric-charge sign, and $q=-Qe$ where it uses the opposite coupling sign.
+
 
 ----> <a href="../articles_physics/chiral-fermions-in-the-biquaternion-framework.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
@@ -35,23 +37,23 @@ a single rotation of the plane whose two entries are one phase and its reciproca
 
 The symmetry group of the biquaternionic abelian minimal coupling is not chosen; it is the $*$-unitary part of the centre, the complex line $\mathbb{B}_C=\mathrm{span}_{\mathbb{R}}\{e_t,ie_t\}$ whose $*$-unitary part is a circle. A central element is scalar, so it is a left multiplier and a right multiplier at once with zero coefficient of $\vec e_z$, and the two parts read the same factor: every group drawn from the centre assigns the two parts the same charge and cannot distinguish $\tilde\Xi_L$ from $\tilde\Xi_R$ — the abelian sector the framework supplies canonically is vector-like.
 
-The qualification: the centre can act axially, but only with the two charges locked. A central phase $\digamma_{\mathrm{cph}}$ applied after the bar multiplies $\overline Q$ by $\bar\digamma_{\mathrm{cph}}$, and the bar exchanges the two values, so the two parts receive opposite phases — the ratio $ϙ_R=-ϙ_L$ and no other. Independent charges need the element $b$ off the centre.
+The qualification: the centre can act axially, but only with the two charges locked. A central phase $\digamma_{\mathrm{cph}}$ applied after the bar multiplies $\overline Q$ by $\bar\digamma_{\mathrm{cph}}$, and the bar exchanges the two values, so the two parts receive opposite phases — the ratio $q_R=-q_L$ and no other. Independent charges need the element $b$ off the centre.
 
 ### 4. The chiral abelian action, on the element
 
-A chiral abelian symmetry assigns two charges, $ϙ_L$ and $ϙ_R$, and the element that carries them is
+A chiral abelian symmetry assigns two charges, $q_L$ and $q_R$, and the element that carries them is
 
 $$
-b=\tfrac{ϙ_L+ϙ_R}{2}\,e_t-\tfrac{i}{2}(ϙ_R-ϙ_L)\,\vec e_z ,
+b=\tfrac{q_L+q_R}{2}\,e_t-\tfrac{i}{2}(q_R-q_L)\,\vec e_z ,
 $$
 
 acting by right multiplication: for a part of value $L$, $Q\vec e_z=-iQ$, so
 
 $$
-Qb=\tfrac{ϙ_L+ϙ_R}{2}Q-\tfrac{i}{2}(ϙ_R-ϙ_L)(-iQ)=ϙ_LQ,
+Qb=\tfrac{q_L+q_R}{2}Q-\tfrac{i}{2}(q_R-q_L)(-iQ)=q_LQ,
 $$
 
-and for a part of value $R$, $Q\vec e_z=+iQ$ and the same line returns $ϙ_RQ$; repeated, $Qb^n=ϙ_{L,R}^{\,n}Q$, so the exponential returns the phase of the same charge on each part. No matrix and no charge symbol is needed: the two charges are the two coefficients of one element, and the value selects which multiplication returns. The element $b$ is central if and only if its $\vec e_z$ coefficient vanishes, that is if and only if $ϙ_L=ϙ_R$, and the action is then a central phase with both parts reading the same coefficient.
+and for a part of value $R$, $Q\vec e_z=+iQ$ and the same line returns $q_RQ$; repeated, $Qb^n=q_{L,R}^{\,n}Q$, so the exponential returns the phase of the same charge on each part. No matrix and no charge symbol is needed: the two charges are the two coefficients of one element, and the value selects which multiplication returns. The element $b$ is central if and only if its $\vec e_z$ coefficient vanishes, that is if and only if $q_L=q_R$, and the action is then a central phase with both parts reading the same coefficient.
 
 Why the right: a left multiplication keeps the letter of both parts, so $Q\mapsto aQ$ applies one element to the two parts and can give them no separate charges, whatever $a$ is; independent charges therefore need the right slot, and they need an element of two unequal parts, since a right multiplication by an element of a single value multiplies both by the same factor. The covariant derivative follows,
 
@@ -59,13 +61,13 @@ $$
 D_{\imath}Q=\frac{\partial Q}{\partial R_{\imath}}+2\pi iA_{\imath}\,Q\,b,\qquad A_{\imath}\longmapsto A_{\imath}-\frac{\partial\Gamma}{\partial R_{\imath}},
 $$
 
-with $(D_{\imath}Q)'=D_{\imath}Q\,e^{i\theta_{\mathrm{cph}}}$ for arbitrary $ϙ_L,ϙ_R$, because $b$ commutes with the exponential it generates and the offending term cancels the shift of $A_{\imath}$; and the curvature is
+with $(D_{\imath}Q)'=D_{\imath}Q\,e^{i\theta_{\mathrm{cph}}}$ for arbitrary $q_L,q_R$, because $b$ commutes with the exponential it generates and the offending term cancels the shift of $A_{\imath}$; and the curvature is
 
 $$
 [D_{\imath},D_{\jmath}]Q=2\pi iF_{\imath\jmath}\,Q\,b,\qquad F_{\imath\jmath}=\frac{\partial A_{\jmath}}{\partial R_{\imath}}-\frac{\partial A_{\imath}}{\partial R_{\jmath}},
 $$
 
-an identity for arbitrary charges. The charge element multiplies on the right and the parent connection on the left; the two coincide only in the central case $ϙ_L=ϙ_R$, and a reader comparing the two forms compares them at equal charges.
+an identity for arbitrary charges. The charge element multiplies on the right and the parent connection on the left; the two coincide only in the central case $q_L=q_R$, and a reader comparing the two forms compares them at equal charges.
 
 ### 5. The mass term, and the selection rule
 
@@ -77,7 +79,7 @@ $$
 
 with $\nu_m=m$ the mass wave number, the inverse mass length; the two lines are one chiral pair and not two independent dynamics, since eliminating one part gives the massive Klein–Gordon equation, and in the massless case the lines decouple. The mass term is *linear* in the field and *pairs the two values*, one part of each.
 
-The bilinear is $\tilde\Xi^{\dagger}iR_{\mathrm{axf},\vec e_x}\tilde\Xi$, whose basis operator is a pure right multiplier by $\vec e_x$, and since $\vec e_x\vec e_z=-\vec e_z\vec e_x$ it carries a part of one value into a part of the other — so the bilinear pairs $L$ with $R$ and vanishes on an element of one value. The selection rule: a bare Dirac mass is invariant if and only if $ϙ_L=ϙ_R$, so a chiral fermion is massless in the unbroken phase — established by direct computation, and the algebraic content of the Standard Model's need for a Higgs field. The real structure $\tilde\Xi^{\flat}=-\tilde\Xi^{*}$ is $\mathbb{C}$-antilinear and order-reversing with fixed space $\mathbb{B}_\Phi$, and a central scalar multiplies it by the conjugate, $(\digamma_{\mathrm{cph}}F)^{\flat}=\bar\digamma_{\mathrm{cph}}F^{\flat}$; its price is that the two-sided equation holds for every field only for real $\digamma_{\mathrm{cph}}$, so the two-sided form is where the continuous central phase is broken to a sign.
+The bilinear is $\tilde\Xi^{\dagger}iR_{\mathrm{axf},\vec e_x}\tilde\Xi$, whose basis operator is a pure right multiplier by $\vec e_x$, and since $\vec e_x\vec e_z=-\vec e_z\vec e_x$ it carries a part of one value into a part of the other — so the bilinear pairs $L$ with $R$ and vanishes on an element of one value. The selection rule: a bare Dirac mass is invariant if and only if $q_L=q_R$, so a chiral fermion is massless in the unbroken phase — established by direct computation, and the algebraic content of the Standard Model's need for a Higgs field. The real structure $\tilde\Xi^{\flat}=-\tilde\Xi^{*}$ is $\mathbb{C}$-antilinear and order-reversing with fixed space $\mathbb{B}_\Phi$, and a central scalar multiplies it by the conjugate, $(\digamma_{\mathrm{cph}}F)^{\flat}=\bar\digamma_{\mathrm{cph}}F^{\flat}$; its price is that the two-sided equation holds for every field only for real $\digamma_{\mathrm{cph}}$, so the two-sided form is where the continuous central phase is broken to a sign.
 
 ### 6. What the invariant form does between the two values
 
@@ -98,12 +100,12 @@ Two decompositions are in play and must not be conflated: the value decompositio
 | The two-valued structure and its Lorentz invariance | supplied |
 | The oddness of the mass, the bilinear, the bar as exchanger | supplied |
 | The chiral covariant derivative with curvature $2\pi iFQb$ | supplied |
-| The mass selection rule: invariant iff $ϙ_L=ϙ_R$ | supplied |
+| The mass selection rule: invariant iff $q_L=q_R$ | supplied |
 | The vector-like character of the centre | supplied |
 | The global-to-local connection argument itself | transcribed |
 | The Higgs requirement and the Weyl/Dirac split | transcribed |
 | A chiral symmetry group | not supplied — the principal gap |
-| The values of $ϙ_L$, $ϙ_R$ | not supplied: parameters, as $ϙ$ is |
+| The values of $q_L$, $q_R$ | not supplied: parameters, as $q$ is |
 | A physical Majorana-type mass from $\flat$ | not supplied: the single-field equation has spacelike plane waves |
 | Anomaly cancellation for a chiral spectrum | not supplied: the structure is vector-like, so the triangle coefficients vanish identically |
 | Empirical contact | not supplied: no prediction distinguishes the framework from standard chiral connection theory |
@@ -128,9 +130,9 @@ The two projectors $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u_{\mathrm
 
 1. Chirality in this framework is a side, read from the pure right multiplier $\xi=-iR_{\mathrm{axf},\vec e_z}$ into the values $L$ and $R$, and Lorentz invariant with or without mass.
 2. A left multiplication keeps the letter and applies one element to both values, so no non-abelian connection can be chiral — the rotor acts on the ideal as one phase and its reciprocal, and the missing object is a second slot, not a matrix.
-3. The centre is scalar, so the canonical abelian group is vector-like, and the only axial action the centre permits locks the charges at $ϙ_R=-ϙ_L$.
-4. A non-central charge element $b=\tfrac{ϙ_L+ϙ_R}{2}e_t-\tfrac{i}{2}(ϙ_R-ϙ_L)\vec e_z$ does give independent charges, with a covariant derivative $D_{\imath}Q=\partial_{\imath}Q+2\pi iA_{\imath}Qb$ and curvature $2\pi iF_{\imath\jmath}Qb$.
-5. The mass term is a linear chiral pair, so a bare Dirac mass survives only when $ϙ_L=ϙ_R$ and a chiral fermion is massless in the unbroken phase — the algebraic content of the Higgs requirement — while a chiral symmetry group, the charge values, a physical Majorana mass and empirical contact are all still missing.
+3. The centre is scalar, so the canonical abelian group is vector-like, and the only axial action the centre permits locks the charges at $q_R=-q_L$.
+4. A non-central charge element $b=\tfrac{q_L+q_R}{2}e_t-\tfrac{i}{2}(q_R-q_L)\vec e_z$ does give independent charges, with a covariant derivative $D_{\imath}Q=\partial_{\imath}Q+2\pi iA_{\imath}Qb$ and curvature $2\pi iF_{\imath\jmath}Qb$.
+5. The mass term is a linear chiral pair, so a bare Dirac mass survives only when $q_L=q_R$ and a chiral fermion is massless in the unbroken phase — the algebraic content of the Higgs requirement — while a chiral symmetry group, the charge values, a physical Majorana mass and empirical contact are all still missing.
 
 ## One-Sentence Version
 
@@ -140,7 +142,7 @@ Because chirality is a side that left multiplication cannot read, the framework 
 
 - The summary, notation table, further reading, the eight open questions, and the whole external reading of the Majorana condition and spacetime signs (Cirilo-Lombardo's construction, its verified slips and its non-Hermitian claim).
 
-Kept: the claim and the definition of chiral versus vector-like; the sixteen basis operators and the two four-dimensional multiplier families; the chirality operator with its square, trace and $2+2$ split; the sides argument; the $L$/$R$ definition; both product rules; the is-not list; the Lorentz-invariance remark with the six basis operators; the frame-dependence of the pair; the bar exchange and the star's failure; the non-abelian obstruction with $(aQ)_L=aQ_L$; the carrier and minimal-ideal reason; the spin-representation reading; the Peirce display with determinant one and trace $2\cos\tfrac{\omicron_{\mathrm{ang}}}{2}$; the second-slot argument and its lifting route; the centre as $*$-unitary part of $\mathbb{B}_C$; the vector-like conclusion; the axial locking $ϙ_R=-ϙ_L$; the charge element with both evaluations and the power law; the centrality criterion; the right-slot argument; the covariant derivative with its transformation; the curvature identity; the right-versus-left comparison; the Dirac pair with $\nu_m=m$; the two-sided form and the antilinearity; the bilinear with $\vec e_x\vec e_z=-\vec e_z\vec e_x$; the selection rule; the real structure with its central-scalar law and the real-phase price; the two decompositions with both witnesses; and the full twelve-row ledger.
+Kept: the claim and the definition of chiral versus vector-like; the sixteen basis operators and the two four-dimensional multiplier families; the chirality operator with its square, trace and $2+2$ split; the sides argument; the $L$/$R$ definition; both product rules; the is-not list; the Lorentz-invariance remark with the six basis operators; the frame-dependence of the pair; the bar exchange and the star's failure; the non-abelian obstruction with $(aQ)_L=aQ_L$; the carrier and minimal-ideal reason; the spin-representation reading; the Peirce display with determinant one and trace $2\cos\tfrac{\omicron_{\mathrm{ang}}}{2}$; the second-slot argument and its lifting route; the centre as $*$-unitary part of $\mathbb{B}_C$; the vector-like conclusion; the axial locking $q_R=-q_L$; the charge element with both evaluations and the power law; the centrality criterion; the right-slot argument; the covariant derivative with its transformation; the curvature identity; the right-versus-left comparison; the Dirac pair with $\nu_m=m$; the two-sided form and the antilinearity; the bilinear with $\vec e_x\vec e_z=-\vec e_z\vec e_x$; the selection rule; the real structure with its central-scalar law and the real-phase price; the two decompositions with both witnesses; and the full twelve-row ledger.
 
 *The frame is a double cover: a rotation by $2\pi$ is $U(2\pi)=-e_t$, which acts as $-1$ in the left slot and $+1$ in the right slot.*
 

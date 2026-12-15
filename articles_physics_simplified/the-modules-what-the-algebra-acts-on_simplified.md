@@ -118,7 +118,7 @@ The lattice is $0\subset\{\text{minimal left ideals}\}\subset\mathbb{B}$, the mi
 The invertibles act on the line by Möbius transformations:
 
 $$
-\tilde Q\cdot[\zeta]=[P\zeta],\qquad z'=\frac{az+b}{cz+d},\qquad \mathbb{B}^{\times}/\mathbb{C}^{\times}e_t\cong PGL_2(\mathbb{C})\cong\operatorname{Aut}_{\mathbb{C}}(\mathbb{B})\cong SO^{+}(1,3),
+\tilde Q\cdot[\zeta]=[P\zeta],\qquad z'=\frac{az+b}{cz+d},\qquad \mathbb{B}^{\times}/\mathbb{C}^{\times}e_t\cong PGL_2(\mathbb{C})\cong\operatorname{Aut}_{\mathbb{C}}(\mathbb{B})\cong SO_{+}(1,3),
 $$
 
 transitively, and simply transitively on ordered triples of distinct points; in the chart of the standard family $\tilde\Pi_{\mathrm{id},+}$ sits at $z=0$ and $\tilde\Pi_{\mathrm{id},-}$ at $z=\infty$, and the stabiliser of a point is a Borel subgroup of complex dimension two. Coefficient conjugation has no fixed point on the family: it acts by $t\mapsto-1/\bar t$, so no minimal left ideal is stable under the real structure, and on the real subfamily $\mathbb{P}^{1}(\mathbb{R})$ it acts as the antipodal map — there is no real chirality operator in this algebra.
@@ -128,7 +128,7 @@ Two readings of this: a polarization is a null direction, since a Lorentz transf
 ## What the Article Does Not Claim
 
 - It states the module structure and not the norms: which modules carry a mass, a causal sign or positivity are norm questions belonging to later entries.
-- Two assignments are labelled and not proved: that the left action carries the dynamics and the right action the frame, and the identification of the line of polarizations with the sphere of null directions (via $PGL_2(\mathbb{C})\cong SO^{+}(1,3)$ as real groups).
+- Two assignments are labelled and not proved: that the left action carries the dynamics and the right action the frame, and the identification of the line of polarizations with the sphere of null directions (via $PGL_2(\mathbb{C})\cong SO_{+}(1,3)$ as real groups).
 - Fock space and the infinite-dimensional Hilbert space of a quantum field are not this carrier: the regular module is finite and eight-real-dimensional, and an infinite direct sum of copies is not in this section.
 - The Dirac module $\Delta_\Phi=S\oplus S_{\mathrm{c}}$ is not $S\oplus S$: there the summands are related by a real structure and are not isomorphic over $\mathbb{R}$.
 - The ladder reading is kinematics, not dynamics: it does not say when a step is taken and supplies no operator that takes it.
@@ -139,7 +139,7 @@ Two readings of this: a polarization is a null direction, since a Lorentz transf
 2. There is one simple module $S\cong\mathbb{C}^{2}$, every module is a direct sum of copies, and every dimension is doubled, so the module category is that of $\mathbb{C}$ and carries no biquaternion content.
 3. Freeness, and with it the descent to a quaternionic module, holds exactly when the number of copies is even, so a single value has no real structure and the smallest real object is a pair.
 4. Each spinor space splits intrinsically into a diagonal line and a mixed line, the ladder has exactly two square-zero rungs, and the representative moves only the mixed coordinates while the Hermitian norm is invariant only on the circle $|t|=1$.
-5. The splitting visible in the Pauli display is the value index of a chosen root and not the chirality operator, the operator being the $\mathbb{R}$-inequivalent pair $(S,S_{\mathrm{c}})$ graded by $-iR_{\vec e_z}$, while the minimal left ideals form a projective line on which the invertibles act as $PGL_2(\mathbb{C})\cong SO^{+}(1,3)$ with no fixed point under conjugation.
+5. The splitting visible in the Pauli display is the value index of a chosen root and not the chirality operator, the operator being the $\mathbb{R}$-inequivalent pair $(S,S_{\mathrm{c}})$ graded by $-iR_{\vec e_z}$, while the minimal left ideals form a projective line on which the invertibles act as $PGL_2(\mathbb{C})\cong SO_{+}(1,3)$ with no fixed point under conjugation.
 
 ## One-Sentence Version
 

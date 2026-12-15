@@ -1,13 +1,14 @@
 # __The Electroweak Free Layer: Four Vectors, Twelve Species and One Scalar Without Vertices__ (simplified)
 
+
 ----> <a href="../articles_physics/the-electroweak-free-layer-four-vectors-twelve-species-and-one-scalar-without-vertices.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** The Electroweak Free Layer has four vectors (massless photon, massive $W^\pm,Z$), twelve fermion species with colour multiplicity three on quarks, and one scalar, with all vertices deleted; it is a consistent free theory whose only parameters are masses and colour is only a degeneracy.
+**Claim.** The Electroweak Free Layer has four vectors (massless photon, massive $W_{\pm},Z$), twelve fermion species with colour multiplicity three on quarks, and one scalar, with all vertices deleted; it is a consistent free theory whose only parameters are masses and colour is only a degeneracy.
 
 ## The Load-Bearing Ideas
 
-1. **Field content:** four vectors $A,Z,W^\pm$, twelve fermion species (six quark flavours with colour multiplicity three and six leptons), one real scalar $h$.
+1. **Field content:** four vectors $A,Z,W_{\pm}$, twelve fermion species (six quark flavours with colour multiplicity three and six leptons), one real scalar $h$.
 2. **Free Lagrangian:** kinetic and mass terms only; no gauge couplings, Yukawa couplings, scalar potential or triple/quartic vertices.
 3. **Masses as parameters:** $M_Z$ and $M_W$ are independent (no symmetry relation), fermion masses are independent, the scalar has mass $m_h$; the photon is massless in the broken assignment.
 4. **Equations and symmetry:** free Klein–Gordon, Maxwell and Dirac equations; global phase symmetries per species; no local gauge symmetry, no anomalies, no CKM mixing or CP violation.
@@ -25,8 +26,8 @@ The following relations are the exact ones preserved from the full article; they
 | gauge content | four connections $W_{1},W_{2},W_{3},B$; twelve species; one doublet |
 | colour | multiplicity $3$ on quark sums only; no colour connection |
 | parameter count | $17=4+9+4$ in the broken basis |
-| with $F_{A}$ massless, $Z,W^\pm$ massive, twelve fermion species with colour multiplicity three on quarks, and one real scalar; no vertices. | preserved relation |
-| The four vectors are the photon $A$ (massless), the neutral $Z$ and the charged pair $W^\pm$ (massive, with $M_W$ and $M_Z$ independent in the free layer because there is no symmetry relation). | preserved relation |
+| with $F_{A}$ massless, $Z,W_{\pm}$ massive, twelve fermion species with colour multiplicity three on quarks, and one real scalar; no vertices. | preserved relation |
+| The four vectors are the photon $A$ (massless), the neutral $Z$ and the charged pair $W_{\pm}$ (massive, with $M_W$ and $M_Z$ independent in the free layer because there is no symmetry relation). | preserved relation |
 | The free equations of motion are the Klein–Gordon equation for each massive vector and scalar, the Maxwell equation for the photon, and the Dirac equation for each fermion. | preserved relation |
 
 The qualifications are the same as in the full article: colour is not gauged, the dimension-four cut excludes higher-dimensional operators, the Standard Model parent is not edited, and the numerical values of the parameters are inputs rather than predictions.

@@ -92,7 +92,7 @@ The map is again the restriction of $\mathsf{M}_2$, now to the Hermitian sector.
 | domain | framework | standard theory | status |
 |---|---|---|---|
 | interval and causal structure | norm on $\mathbb{B}_\Phi$ | Minkowski quadratic form | exact, same form |
-| Lorentz group | unit-norm elements, two-to-one | $SO^{+}(1,3)$ | exact, same group |
+| Lorentz group | unit-norm elements, two-to-one | $SO_{+}(1,3)$ | exact, same group |
 | relativistic mechanics | four-vectors and the mass shell | four-vectors and the mass shell | exact |
 | Maxwell | one product of the gradient with the field | four equations | exact transcription |
 | Dirac | one element, one derivative, one carrier | four-component equation | exact transcription |

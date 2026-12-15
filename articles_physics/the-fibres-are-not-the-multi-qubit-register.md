@@ -5,7 +5,7 @@
 
 ## Introduction
 
-**What this article is.** A boundary. *The Algebra Bundle over a Curved Base* constructs $\mathcal{B}=P\times_{\mathrm{SO}^{+}(1,3)}\mathbb{B}$ and states what it does not give: no metric, no frame, no connection. There is a fourth thing it does not give, and it is the one a reader supplies without noticing: **a register**. The fibre at $x$ is $\mathbb{B}$, and $\mathbb{B}\cong\mathsf M_2(\mathbb{C})$ is the algebra of one qubit, so the sentence "a field of qubits" writes itself. It is not the bundle. It is a section of a different bundle, and the difference is a count, not a taste.
+**What this article is.** A boundary. *The Algebra Bundle over a Curved Base* constructs $\mathcal{B}=P\times_{\mathrm{SO}_{+}(1,3)}\mathbb{B}$ and states what it does not give: no metric, no frame, no connection. There is a fourth thing it does not give, and it is the one a reader supplies without noticing: **a register**. The fibre at $x$ is $\mathbb{B}$, and $\mathbb{B}\cong\mathsf M_2(\mathbb{C})$ is the algebra of one qubit, so the sentence "a field of qubits" writes itself. It is not the bundle. It is a section of a different bundle, and the difference is a count, not a taste.
 
 **The claim, in three parts.**
 
@@ -41,10 +41,10 @@ $$
 
 ## What the Bundle Actually Carries
 
-**The associated bundle of registers.** The frame bundle $P$ has structure group $\mathrm{SO}^{+}(1,3)$, which acts on $\mathbb{B}$ by $Q\mapsto\Lambda Q\Lambda^{-1}$. The same action on the register manifold goes through $\mathrm{PSL}(2,\mathbb{C})\cong\mathrm{SO}^{+}(1,3)$ and is the Möbius action on $\mathbb{CP}^{1}=\mathcal R_2$: a register is a point of the sphere, and a frame transformation moves it by a fractional linear map. So the bundle of registers over $M$ is
+**The associated bundle of registers.** The frame bundle $P$ has structure group $\mathrm{SO}_{+}(1,3)$, which acts on $\mathbb{B}$ by $Q\mapsto\Lambda Q\Lambda^{-1}$. The same action on the register manifold goes through $\mathrm{PSL}(2,\mathbb{C})\cong\mathrm{SO}_{+}(1,3)$ and is the Möbius action on $\mathbb{CP}^{1}=\mathcal R_2$: a register is a point of the sphere, and a frame transformation moves it by a fractional linear map. So the bundle of registers over $M$ is
 
 $$
-\mathcal{R} \;=\; P\times_{\mathrm{SO}^{+}(1,3)}\mathcal R_2 ,
+\mathcal{R} \;=\; P\times_{\mathrm{SO}_{+}(1,3)}\mathcal R_2 ,
 $$
 
 whose fibre is a two-sphere and whose total space is five-dimensional over a four-dimensional base.
@@ -57,7 +57,7 @@ $$
 \Gamma\bigl(P\times_G (G/H)\bigr) \;\longleftrightarrow\; \bigl\{\text{reductions of } P \text{ to } H\bigr\} .
 $$
 
-Applied here with $G=\mathrm{SO}^{+}(1,3)$ and $H$ the stabiliser of a register, it converts the question "is there a qubit at every point?" into "does the frame bundle reduce to $H$?", which is a question with an answer and not a convention.
+Applied here with $G=\mathrm{SO}_{+}(1,3)$ and $H$ the stabiliser of a register, it converts the question "is there a qubit at every point?" into "does the frame bundle reduce to $H$?", which is a question with an answer and not a convention.
 
 ## Transport Around a Loop
 
@@ -91,7 +91,7 @@ $$
 
 **What the corpus does not supply.** $\mathcal{B}$ is built from $P$ by the automorphism action; a reduction of $P$ to the Borel is extra data, and no article in the corpus produces one. So the honest sentence is: the bundle gives the algebra at every point, and a field of qubits would require a field of null flags, which is a further choice the construction neither makes nor forbids.
 
-**What would settle it.** A reduction to the Borel is measured by a class in $H^{1}(M;\mathrm{SO}^{+}(1,3)/B)$; for a Lorentzian four-manifold the existence question is decided by the vanishing of a characteristic class of the frame bundle, and the value of that class in the corpus's geometry is not computed here. The article states the reduction and stops.
+**What would settle it.** A reduction to the Borel is measured by a class in $H^{1}(M;\mathrm{SO}_{+}(1,3)/B)$; for a Lorentzian four-manifold the existence question is decided by the vanishing of a characteristic class of the frame bundle, and the value of that class in the corpus's geometry is not computed here. The article states the reduction and stops.
 
 ## What This Changes for the Many-Qubit Programme
 
@@ -109,10 +109,10 @@ The article does not compute the characteristic class, does not assert that a re
 
 | symbol | meaning |
 |---|---|
-| $\mathcal{B}=P\times_{\mathrm{SO}^{+}(1,3)}\mathbb{B}$ | the algebra bundle over the base $M$ |
+| $\mathcal{B}=P\times_{\mathrm{SO}_{+}(1,3)}\mathbb{B}$ | the algebra bundle over the base $M$ |
 | $d=2^{n}$ | degree of the fibre algebra, $n$ qubits' worth |
 | $\mathcal{R}_d=\mathrm U(d)/\mathrm U(1)^{d}$ | the registers of one fibre, real dimension $d^{2}-d$ |
-| $\mathcal{R}=P\times_{\mathrm{SO}^{+}(1,3)}\mathcal R_2$ | the bundle of registers, fibre a two-sphere |
+| $\mathcal{R}=P\times_{\mathrm{SO}_{+}(1,3)}\mathcal R_2$ | the bundle of registers, fibre a two-sphere |
 | $U_\gamma$ | the holonomy of a loop, in $\mathrm{SL}(2,\mathbb{C})$ |
 | $B$ | the Borel subgroup, the stabiliser of a register |
 | null flag | a null direction with a half-plane in its orthogonal complement |

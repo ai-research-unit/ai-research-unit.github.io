@@ -1,5 +1,8 @@
 # __The Strong-Coupling Corner of the Bosonic Electroweak Model: The Higgs Quartic and the Unitarity Bound__
 
+**Coupling convention.** The corpus unrationalized charges satisfy $e^2=\alpha_u$ and $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$. The rationalized amplitude couplings used in the mass, decay, vertex and gauge-self-interaction displays are $\hat e=2\sqrt2\pi e$, $\hat g=2\sqrt2\pi g$, $\hat g_{\mathrm Y}=2\sqrt2\pi g_{\mathrm Y}$, with $\hat e=\hat g\sin\theta_W=\hat g_{\mathrm Y}\cos\theta_W$. At $M_Z$: $e=0.03527$, $g=0.07335$, $g_{\mathrm Y}=0.04022$ and $\hat e=0.31339$, $\hat g=0.65174$, $\hat g_{\mathrm Y}=0.35742$.
+
+
 ----> <a href="../articles_physics_simplified/the-strong-coupling-corner-of-the-bosonic-electroweak-model-the-higgs-quartic-and-the-unitarity-bound_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
@@ -36,7 +39,7 @@ V_{hhh}=-i\,6\lambda v=-i\,\frac{3m_h^2}{v},\qquad
 V_{hhhh}=-i\,6\lambda=-i\,\frac{3m_h^2}{v^2}.
 $$
 
-The same $\lambda$ controls the Goldstone self-couplings through $V\subset\lambda(h^2+2vh+\pi_{a}\pi_{a})^2/4$ and the $hVV$, $hhVV$ couplings through $M_V^2(1+h/v)^2W^+W^-+\cdots$.
+The same $\lambda$ controls the Goldstone self-couplings through $V\subset\lambda(h^2+2vh+\pi_{a}\pi_{a})^2/4$ and the $hVV$, $hhVV$ couplings through $M_V^2(1+h/v)^2W_{+}W_{-}+\cdots$.
 
 ## The Unitarity Bound
 
@@ -149,7 +152,7 @@ The strong-coupling corner thus has two boundaries: the perturbative unitarity b
 
 ## Detailed Partial-Wave Analysis
 
-The tree-level amplitude for $hh\to hh$ receives contributions from the quartic contact vertex, the $s$, $t$ and $u$ exchange of the Higgs and from the Goldstone and gauge exchanges when the full scalar–gauge system is considered. For identical real scalars the partial-wave expansion includes the symmetry factor for identical external particles, and the unitarity condition is $|\mathrm{Re}\,a_0|\le 1/2$ below inelastic thresholds. The leading high-energy contact term is $-6\lambda$; the exchange diagrams contribute terms proportional to $\lambda^2 v^2/s$, $\lambda^2 v^2/t$ and $\lambda^2 v^2/u$, which are suppressed at high energy, so the bound $|\mathrm{Re}\,a_0|\le 1/2$ is dominated by the contact term and gives $\lambda\lesssim 8\pi/3$ in the standard normalization. The Goldstone scattering $\pi_{a}\pi_{b}\to\pi_{c}\pi^d$ has the same contact structure plus gauge-boson exchange; the leading $E^2/v^2$ growth cancels against the Higgs exchange when $m_h$ is below the bound. Above the bound the cancellation fails at energies of order $m_h$ and the theory becomes strongly coupled. The one-loop beta function has the positive $24\lambda^2$ term, so a large quartic grows toward a Landau pole; the gauge-quartic term is positive at small $\lambda$ and the gauge-scalar term is negative, but for large $\lambda$ the scalar term dominates. There is no top-Yukawa term and no colour contribution; the only scalar channels are the one Higgs and three Goldstones, and the gauge sector contributes transverse modes governed by $g$. The strong-coupling scale is of order $4\pi v$, and the tree-level perturbative description is reliable only below it.
+The tree-level amplitude for $hh\to hh$ receives contributions from the quartic contact vertex, the $s$, $t$ and $u$ exchange of the Higgs and from the Goldstone and gauge exchanges when the full scalar–gauge system is considered. For identical real scalars the partial-wave expansion includes the symmetry factor for identical external particles, and the unitarity condition is $|\mathrm{Re}\,a_0|\le 1/2$ below inelastic thresholds. The leading high-energy contact term is $-6\lambda$; the exchange diagrams contribute terms proportional to $\lambda^2 v^2/s$, $\lambda^2 v^2/t$ and $\lambda^2 v^2/u$, which are suppressed at high energy, so the bound $|\mathrm{Re}\,a_0|\le 1/2$ is dominated by the contact term and gives $\lambda\lesssim 8\pi/3$ in the standard normalization. The Goldstone scattering $\pi_{a}\pi_{b}\to\pi_{c}\pi_{d}$ has the same contact structure plus gauge-boson exchange; the leading $E^2/v^2$ growth cancels against the Higgs exchange when $m_h$ is below the bound. Above the bound the cancellation fails at energies of order $m_h$ and the theory becomes strongly coupled. The one-loop beta function has the positive $24\lambda^2$ term, so a large quartic grows toward a Landau pole; the gauge-quartic term is positive at small $\lambda$ and the gauge-scalar term is negative, but for large $\lambda$ the scalar term dominates. There is no top-Yukawa term and no colour contribution; the only scalar channels are the one Higgs and three Goldstones, and the gauge sector contributes transverse modes governed by $g$. The strong-coupling scale is of order $4\pi v$, and the tree-level perturbative description is reliable only below it.
 
 ## Additional Structural Notes
 

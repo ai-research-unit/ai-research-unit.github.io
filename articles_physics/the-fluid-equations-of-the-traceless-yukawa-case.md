@@ -94,21 +94,21 @@ with the sum over the frame's rotations. The right-hand side is the potential's 
 **The fermion's contribution.** For a Dirac field with a matrix mass,
 
 $$
-T^{\xi}_{\mu\nu}=-\tfrac{1}{4}\bigl(\bar\xi iL_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}\overset{\leftrightarrow}{D}_{\nu}\xi+\bar\xi iL_{e_{\nu}}R_{\vec e_{\mathrm{spt}(\nu)}}\overset{\leftrightarrow}{D}_{\mu}\xi\bigr)
+T_{\xi,\mu\nu}=-\tfrac{1}{4}\bigl(\bar\xi iL_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}\overset{\leftrightarrow}{D}_{\nu}\xi+\bar\xi iL_{e_{\nu}}R_{\vec e_{\mathrm{spt}(\nu)}}\overset{\leftrightarrow}{D}_{\mu}\xi\bigr)
 -\eta_{\mu\nu}\bigl(\bar\xi\,\mathbf{D}\xi-\bar\xi\,\mathbb M\,\xi\bigr),
 $$
 
 and its trace is
 
 $$
-T^{\xi}_{\mu,\mu}=-\,\bar\xi\,\mathbb M\,\xi ,
+T_{\xi,\mu,\mu}=-\,\bar\xi\,\mathbb M\,\xi ,
 $$
 
 up to the kinetic term's vanishing on shell. So the fermion's stress trace is the mass bilinear, and the case's mass bilinear is traceless in flavour but not zero.
 
-**What tracelessness does to the stress's trace.** Nothing directly: $T^{\xi}_{\mu,\mu}$ is a spacetime trace of a flavour-traceless matrix, and the two traces are different. A reader who confuses them will expect the fermion's stress to be traceless on $D$, and it is not: $\operatorname{tr}_{\mathrm{flavour}}\mathbb M=0$ while $\bar\xi\mathbb M\xi$ is a number that need not vanish.
+**What tracelessness does to the stress's trace.** Nothing directly: $T_{\xi,\mu,\mu}$ is a spacetime trace of a flavour-traceless matrix, and the two traces are different. A reader who confuses them will expect the fermion's stress to be traceless on $D$, and it is not: $\operatorname{tr}_{\mathrm{flavour}}\mathbb M=0$ while $\bar\xi\mathbb M\xi$ is a number that need not vanish.
 
-**What does vanish.** The *trace-direction* contribution to the stress: since $\mathbb M$ does not depend on $t$, no $t$-derivative appears in $T^{\xi}_{\mu\nu}$, and the trace direction exerts no fermionic stress. That is the fluid's version of the force article's statement.
+**What does vanish.** The *trace-direction* contribution to the stress: since $\mathbb M$ does not depend on $t$, no $t$-derivative appears in $T_{\xi,\mu\nu}$, and the trace direction exerts no fermionic stress. That is the fluid's version of the force article's statement.
 
 ## Why the Fluid Does Not Know the Trace
 

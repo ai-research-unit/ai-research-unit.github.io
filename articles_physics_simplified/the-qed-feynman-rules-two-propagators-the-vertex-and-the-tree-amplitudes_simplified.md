@@ -50,7 +50,7 @@ $$
 $$
 so the connection appears once and twice, and each appearance is a rule. The linear term gives the scalar-photon vertex $-i2\sqrt{2}\,\pi e(p+p')_\mu Q$, with $p$ and $p'$ the incoming and outgoing momenta and $Q=\pm1$ for the charged singlet; the $(p+p')$ is the derivative acting on the two external legs, the scalar's counterpart of the fermion's $\mathbf{g}_\mu$. The quadratic term gives the seagull $16i\pi^{2}e^{2}\delta_{\mu\nu}Q^{2}$, the $2$ being the two ways the two photons attach and the $\delta_{\mu\nu}$ the metric contracting the two connections. The photon has no seagull because the Maxwell term is quadratic in derivatives of $A_\mu$ and has no $A^{2}$ piece; the fermion has none because its kinetic term is linear in $\mathbf D$, so the connection appears once.
 
-### 4. The worked amplitude $e^{+}e^{-}\to\mu^{+}\mu^{-}$
+### 4. The worked amplitude $e_{+}e_{-}\to\mu_{+}\mu_{-}$
 
 One $s$-channel photon gives, in one line,
 $$
@@ -70,7 +70,7 @@ and the total into all charged species multiplies by $\sum_fQ_f^{2}=14/3$, givin
 
 ### 5. The five amplitudes and crossing
 
-Compton, $\gamma e^{-}\to\gamma e^{-}$, is the $s$- and $u$-channel fermion exchange; its spin-summed square is Klein–Nishina, reducing at low energy to the Thomson value $\sigma_{\mathrm T}=8\pi r_e^{2}/3$ with $r_e=e^{2}/m=\alpha_u/m=6.96\times10^{19}$ and $\sigma_{\mathrm T}=4.05\times10^{40}$. Bhabha, $e^{+}e^{-}\to e^{+}e^{-}$, is the $s$-channel annihilation and the $t$-channel exchange with a relative sign, the $1/t$ the forward peak. Møller, $e^{-}e^{-}\to e^{-}e^{-}$, is the $t$- and $u$-channel exchange with the relative minus of two identical fermions, which reverses the sign of the interference term. Coulomb, $e^{-}Z\to e^{-}Z$, is the $t$-channel photon exchange in the static limit, whose non-relativistic reduction is Rutherford's formula $\mathrm d\sigma/\mathrm d\Omega=(2\pi Z\alpha_u)^{2}/(16E_{\mathrm{kin}}^{2}\sin^{4}(\theta/2))$, multiplied for a spin-$\tfrac12$ electron by the Mott factor $1-v^{2}\sin^{2}(\theta/2)$. Annihilation, $e^{+}e^{-}\to\gamma\gamma$, is the $t$- and $u$-channel fermion exchange, the crossing of Compton, with threshold $\sqrt s\geq2m$.
+Compton, $\gamma e_{-}\to\gamma e_{-}$, is the $s$- and $u$-channel fermion exchange; its spin-summed square is Klein–Nishina, reducing at low energy to the Thomson value $\sigma_{\mathrm T}=8\pi r_e^{2}/3$ with $r_e=e^{2}/m=\alpha_u/m=6.96\times10^{19}$ and $\sigma_{\mathrm T}=4.05\times10^{40}$. Bhabha, $e_{+}e_{-}\to e_{+}e_{-}$, is the $s$-channel annihilation and the $t$-channel exchange with a relative sign, the $1/t$ the forward peak. Møller, $e_{-}e_{-}\to e_{-}e_{-}$, is the $t$- and $u$-channel exchange with the relative minus of two identical fermions, which reverses the sign of the interference term. Coulomb, $e_{-}Z\to e_{-}Z$, is the $t$-channel photon exchange in the static limit, whose non-relativistic reduction is Rutherford's formula $\mathrm d\sigma/\mathrm d\Omega=(2\pi Z\alpha_u)^{2}/(16E_{\mathrm{kin}}^{2}\sin^{4}(\theta/2))$, multiplied for a spin-$\tfrac12$ electron by the Mott factor $1-v^{2}\sin^{2}(\theta/2)$. Annihilation, $e_{+}e_{-}\to\gamma\gamma$, is the $t$- and $u$-channel fermion exchange, the crossing of Compton, with threshold $\sqrt s\geq2m$.
 
 The invariants obey $s+t+u=\sum_im_i^{2}$, zero in the massless limit, and the five processes are one function of the three. Crossing replaces an outgoing momentum $p$ by an incoming $-p$ and flips $u\leftrightarrow v$: the amplitude does not change, only the region of the Mandelstam plane, so one computation produces four processes.
 
@@ -85,7 +85,7 @@ The invariants obey $s+t+u=\sum_im_i^{2}$, zero in the massless limit, and the f
 1. Two propagators and one vertex — plus the scalar's two — are read off the density's quadratic and cubic parts, and the angle's $2\pi$ multiplies each vertex.
 2. The photon propagator carries $\xi$, the fermion propagator is the Dirac inverse, and the vertex is $-i2\sqrt{2}\,\pi e\mathbf{g}_\mu Q$.
 3. External legs are $u,\bar u,v,\bar v,\epsilon$; the spin sums give Dirac traces, the trace table and tree $g=2$.
-4. The worked $e^{+}e^{-}\to\mu^{+}\mu^{-}$ amplitude gives $\overline{\lvert\mathcal M\rvert^{2}}=64\pi^{4}e^{4}(1+\cos^{2}\theta)$ and $\sigma=16\pi^3\alpha_u^{2}/(3s)$, times $14/3$ for all species.
+4. The worked $e_{+}e_{-}\to\mu_{+}\mu_{-}$ amplitude gives $\overline{\lvert\mathcal M\rvert^{2}}=64\pi^{4}e^{4}(1+\cos^{2}\theta)$ and $\sigma=16\pi^3\alpha_u^{2}/(3s)$, times $14/3$ for all species.
 5. Compton, Bhabha, Møller, Coulomb and pair annihilation are two diagrams each, one analytic function of $s,t,u$ under crossing, and the rules contain no loop.
 
 ## One-Sentence Version

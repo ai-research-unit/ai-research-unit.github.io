@@ -30,8 +30,8 @@
 **The amplitude.** With the ghost-gluon vertex carrying one momentum, the loop is
 
 $$
-i\Pi_{\mu\nu,ab}(q)=(-1)\int\frac{d^{d}k}{(2\pi)^{d}}\frac{\left[gf_{acd}k_{\mu}\right]\left[gf_{bdc}(k+q)_{\nu}\right]}{k^{2}(k+q)^{2}}
-=-g^{2}C_A\delta_{ab}\int\frac{d^{d}k}{(2\pi)^{d}}\frac{k_{\mu}(k+q)_{\nu}}{k^{2}(k+q)^{2}},
+i\Pi_{\mu\nu,ab}(q)=(-1)\int d^{d}k\,\frac{\left[gf_{acd}k_{\mu}\right]\left[gf_{bdc}(k+q)_{\nu}\right]}{k^{2}(k+q)^{2}}
+=-g^{2}C_A\delta_{ab}\int d^{d}k\,\frac{k_{\mu}(k+q)_{\nu}}{k^{2}(k+q)^{2}},
 $$
 
 where the two structure constants give $-C_A\delta_{ab}$ and the closed loop's $-1$ restores the overall minus. Symmetrising and shifting,
@@ -49,7 +49,7 @@ $$
 which with $\ell^{2}\to-2\Delta$ gives
 
 $$
-\Pi^{\text{ghost}}\Big|_{\text{pole}}=-\frac{2}{3d}\,C_A\,\frac{g^{2}}{16\pi^{2}}\frac{1}{\bar\epsilon}
+\Pi_{\text{ghost}}\Big|_{\text{pole}}=-\frac{2}{3d}\,C_A\,\frac{g^{2}}{16\pi^{2}}\frac{1}{\bar\epsilon}
 \;\xrightarrow{d=4}\;-\frac{1}{6}\,C_A\,\frac{g^{2}}{16\pi^{2}}\frac{1}{\bar\epsilon}.
 $$
 
@@ -57,7 +57,7 @@ $$
 
 ## The Sum, and What Is Computed
 
-**The total.** $\pi^{\text{gauge+ghost}}=-\frac53C_A$. Of this, the ghost's share computed above is $-\frac16C_A$, and the three-gluon loop's share is therefore $-\frac32C_A$ in this bookkeeping — $-\frac32-\frac16=-\frac53$ ✓. The three-gluon loop's own projection is the one step this article does not carry out algebraically: it is the standard evaluated result, and it can be checked three ways, all of which agree.
+**The total.** $\pi_{\text{gauge+ghost}}=-\frac53C_A$. Of this, the ghost's share computed above is $-\frac16C_A$, and the three-gluon loop's share is therefore $-\frac32C_A$ in this bookkeeping — $-\frac32-\frac16=-\frac53$ ✓. The three-gluon loop's own projection is the one step this article does not carry out algebraically: it is the standard evaluated result, and it can be checked three ways, all of which agree.
 
 **The three checks of $\frac53$.** First, additivity against the exact supersymmetric result: [the NSVZ article](the-gauge-coefficient-from-nsvz-eleven-thirds-of-c-a-from-an-exact-theorem.html) derives $\frac{11}{3}C_A$ for the full gauge sector from the exact $\mathcal{N}=1$ beta function and the computed fermion term; $\frac{11}{3}-\frac{5}{3}=2$ is then the gap, and the gap is the subject of [the background-field article](the-background-field-gauge-eleven-thirds-of-c-a-in-one-self-energy.html). Second, the sign: the gauge sector antiscreens, and $\pi<0$ is the statement that $b_0=2C_A-\pi$ exceeds $2C_A$. Third, the QED limit: $C_A\to0$ removes the sector entirely, and the matter terms alone reproduce $-\frac43$ and $-\frac13$.
 

@@ -75,7 +75,7 @@ and the electromagnetic curvature is
 $$
 F_{\mu\nu}=\partial_\mu A_\nu-\partial_\nu A_\mu.
 $$
-The non-abelian term is present only in $G$; $F$ is abelian. The two couplings run independently at one loop: $g_s$ is asymptotically free with the six active quarks, $b_0^{\mathrm{QCD}}=11-\tfrac23\cdot6=7>0$, while $e$ is screened by all charged fermions, $b_{\mathrm{em}}=\tfrac43\cdot 8=\tfrac{32}{3}>0$.
+The non-abelian term is present only in $G$; $F$ is abelian. The two couplings run independently at one loop: $g_s$ is asymptotically free with the six active quarks, $b_{\mathrm{QCD},0}=11-\tfrac23\cdot6=7>0$, while $e$ is screened by all charged fermions, $b_{\mathrm{em}}=\tfrac43\cdot 8=\tfrac{32}{3}>0$.
 
 ## The Charge Matrix and the Anomalies
 

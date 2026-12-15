@@ -1,4 +1,6 @@
 # __The Non-Quantum Limit of the Biquaternion Model__
+**Charge convention.** Charges are dimensionless Original Planck charges with $\epsilon_0=1$; the elementary charge magnitude is $e^{2}=\alpha_u=1/861.023$, the Coulomb potential is $e/r$, the force is $e_1e_2/r^2$, and the electron carries $-e$. The charge/coupling letter $q$ is signed as stated on the page: $q=Qe$ where the page uses the electric-charge sign, and $q=-Qe$ where it uses the opposite coupling sign.
+
 
 ----> <a href="../articles_physics_simplified/the-non-quantum-limit-of-the-biquaternion-model_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
@@ -153,7 +155,7 @@ Four sectors, and the free Proca field is the one that refuses. The limit needs 
 | sector | free | coupled |
 |---|---|---|
 | Schrödinger | yes, in *The Schrödinger Equation in the Non-Quantum Limit* | yes, with the kinetic momentum |
-| Klein–Gordon | yes, in *The Klein–Gordon Equation in the Non-Quantum Limit* | yes, in *The Klein–Gordon Equation in the Non-Quantum Limit*, §*The Coupled Limit*, with the circulation quantum $h n+ϙ\digamma_{\mathrm{flx}}$, $-ϙ$ the electric charge |
+| Klein–Gordon | yes, in *The Klein–Gordon Equation in the Non-Quantum Limit* | yes, in *The Klein–Gordon Equation in the Non-Quantum Limit*, §*The Coupled Limit*, with the circulation quantum $h n+q\digamma_{\mathrm{flx}}$, $-q$ the electric charge |
 | Dirac | yes, on the square | yes, on the square, with the spin transport |
 | Proca | no: the word is a scale and a boost | yes: the phase comes from the connection |
 
@@ -253,7 +255,7 @@ The electron at $\beta=0.01$. The mass wave number is $2\pi\nu_m=1.049\times10^{
 
 The checks. The Gaussian ratio agrees with a fourth-order difference of $\frac{1}{\nu_{\Phi}^{2}}\lvert\frac{\Delta_\Phi A}{A}\rvert$ at one hundred values of $x/\sigma$ to $1.4\times10^{-6}$, the sign change included. The tables follow from $\nu_t^{\prime\,2}=\nu_{\Phi}^{2}+\nu_m^{2}$.
 
-The macroscopic end is true and empty. For the Earth in its orbit, over $L=3.692\times10^{45}$, the parameter is $4.0\times10^{-75}$; one radian of the phase reaches the Planck length at momentum $0.399$, beyond which the criterion holds where the model cannot resolve.
+The macroscopic end is true and empty. For the Earth in its orbit, over $L=3.692\times10^{45}$, the parameter is $4.0\times10^{-75}$; one radian of the phase reaches the Planck length at momentum $1$, beyond which the criterion holds where the model cannot resolve.
 
 ## Summary
 

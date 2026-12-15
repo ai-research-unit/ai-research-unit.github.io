@@ -115,7 +115,7 @@ $$
 
 **The two-step structure.** That is the correct statement, and it is why the case's absence is a statement about a vertex and not about a particle: the trace quantum exists, has a mass $\mu_{\Xi}+4\mu_{s}$, scatters scalars, couples to the connection — and has no elementary coupling to a fermion pair.
 
-**The contrast with a decoupled sector.** If the trace direction were decoupled from everything, the statement would be trivial and the particle unobservable. It is not: it is gravitationally and gauge-coupled through $J^{\Xi}$ and it scatters scalars. It is *fermion*-blind, which is a much narrower statement and a much more checkable one.
+**The contrast with a decoupled sector.** If the trace direction were decoupled from everything, the statement would be trivial and the particle unobservable. It is not: it is gravitationally and gauge-coupled through $J_{\Xi}$ and it scatters scalars. It is *fermion*-blind, which is a much narrower statement and a much more checkable one.
 
 ## Where the Nine E-Folds Stand
 

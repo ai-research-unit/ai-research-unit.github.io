@@ -1,5 +1,8 @@
 # __The Free Layer of the Yukawa-Free Standard Model: Four Free Types with Massless Fermions__
 
+**Coupling convention.** The corpus unrationalized charges satisfy $e^2=\alpha_u$ and $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$. The rationalized amplitude couplings used in the mass, decay, vertex and gauge-self-interaction displays are $\hat e=2\sqrt2\pi e$, $\hat g=2\sqrt2\pi g$, $\hat g_{\mathrm Y}=2\sqrt2\pi g_{\mathrm Y}$, with $\hat e=\hat g\sin\theta_W=\hat g_{\mathrm Y}\cos\theta_W$. At $M_Z$: $e=0.03527$, $g=0.07335$, $g_{\mathrm Y}=0.04022$ and $\hat e=0.31339$, $\hat g=0.65174$, $\hat g_{\mathrm Y}=0.35742$.
+
+
 ----> <a href="../articles_physics_simplified/the-free-layer-of-the-yukawa-free-standard-model-four-free-types-with-massless-fermions_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
@@ -7,7 +10,7 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 
 ## Introduction
 
-**The claim.** The Free Layer of the Yukawa-free Standard Model deletes every gauge coupling, scalar quartic and Yukawa coupling. It keeps four free carrier types: massless vector fields (photon and eight gluons), massive vector fields ($W^\pm,Z$ as free Proca fields), $45$ massless Weyl fermions, and one real radial scalar $h$ with mass $m_h$. All vertices vanish and there are no ghosts, no Goldstones and no anomaly.
+**The claim.** The Free Layer of the Yukawa-free Standard Model deletes every gauge coupling, scalar quartic and Yukawa coupling. It keeps four free carrier types: massless vector fields (photon and eight gluons), massive vector fields ($W_{\pm},Z$ as free Proca fields), $45$ massless Weyl fermions, and one real radial scalar $h$ with mass $m_h$. All vertices vanish and there are no ghosts, no Goldstones and no anomaly.
 
 **The answer.**
 
@@ -15,8 +18,8 @@ $$
 \boxed{\;
 \mathcal L_{\mathrm{free}}
 =-\frac14\sum_{A=1}^8G_{A,\mu\nu}G_{A,\mu\nu}-\frac14F^2_{\mu\nu}
--\frac12W^+_{\mu\nu}W_{-,\mu\nu}-\frac14Z_{\mu\nu}Z_{\mu\nu}
-+\frac12M_W^2W^+_\mu W_{-,\mu}+\frac12M_Z^2Z_\mu Z_{\mu}
+-\frac12W_{+,\mu\nu}W_{-,\mu\nu}-\frac14Z_{\mu\nu}Z_{\mu\nu}
++\frac12M_W^2W_{+,\mu} W_{-,\mu}+\frac12M_Z^2Z_\mu Z_{\mu}
 +\sum_{f=1}^{45}\bar\psi_f \mathbf D_\partial\psi_f
 +\frac12(\partial h)^2-\frac12m_h^2h^2.\;}
 $$
@@ -24,7 +27,7 @@ $$
 ## Four Free Carrier Types
 
 1. **Massless vectors.** The photon and eight gluons have Maxwell kinetic terms and zero mass; there are $9$ massless vector fields, each with two polarisations.
-2. **Massive vectors.** $W^\pm$ and $Z$ have free Proca kinetic and mass terms; there is no relation between $M_W,M_Z$ and any gauge coupling because the gauge couplings are zero.
+2. **Massive vectors.** $W_{\pm}$ and $Z$ have free Proca kinetic and mass terms; there is no relation between $M_W,M_Z$ and any gauge coupling because the gauge couplings are zero.
 3. **Massless fermions.** The $45$ Weyl components have free kinetic terms and zero mass; there is no Yukawa coupling, no Fermi interaction and no gauge interaction. Colour is an exact threefold degeneracy on the quark components.
 4. **Scalar.** One real radial scalar $h$ has a free Klein–Gordon kinetic and mass term; the doublet's other directions are absent in the broken-assignment free layer. There is no scalar potential and no scalar–fermion coupling.
 
@@ -51,21 +54,21 @@ The free theory is solvable and has only bosonic mass parameters; no gauge, scal
 | Symbol | Meaning |
 |---|---|
 | $D_\mu$ | Ordinary derivative $\partial_\mu$; all gauge couplings are zero |
-| $Y^u,Y^d,Y^e$ | Yukawa matrices, all set to zero |
+| $Y_{u},Y_{d},Y_{e}$ | Yukawa matrices, all set to zero |
 | $g_s,g,g_{\mathrm Y}$ | All gauge couplings set to zero in this free limit |
 | $45$ | Massless Weyl components; colour is a threefold degeneracy only |
 | $v,M_W,M_Z,m_h$ | Free bosonic masses $M_W,M_Z,m_h$; no vev relation in this free limit |
 
 ## Extended Review: Derivation, Limits, and Consistency
 
-**The result at equation level.** The Free Layer deletes every gauge coupling, scalar quartic and Yukawa coupling and keeps four free carrier types: massless vectors (photon and eight gluons), massive vectors ($W^\pm,Z$), $45$ massless Weyl fermions and one real radial scalar $h$; all vertices vanish. The load-bearing equation is reproduced here to fix signs, normalisations and index placement:
+**The result at equation level.** The Free Layer deletes every gauge coupling, scalar quartic and Yukawa coupling and keeps four free carrier types: massless vectors (photon and eight gluons), massive vectors ($W_{\pm},Z$), $45$ massless Weyl fermions and one real radial scalar $h$; all vertices vanish. The load-bearing equation is reproduced here to fix signs, normalisations and index placement:
 
 $$
 \boxed{\;
 \mathcal L_{\mathrm{free}}
 =-\frac14\sum_{A=1}^8G_{A,\mu\nu}G_{A,\mu\nu}-\frac14F^2_{\mu\nu}
--\frac12W^+_{\mu\nu}W_{-,\mu\nu}-\frac14Z_{\mu\nu}Z_{\mu\nu}
-+\frac12M_W^2W^+_\mu W_{-,\mu}+\frac12M_Z^2Z_\mu Z_{\mu}
+-\frac12W_{+,\mu\nu}W_{-,\mu\nu}-\frac14Z_{\mu\nu}Z_{\mu\nu}
++\frac12M_W^2W_{+,\mu} W_{-,\mu}+\frac12M_Z^2Z_\mu Z_{\mu}
 +\sum_{f=1}^{45}\bar\psi_f \mathbf D_\partial\psi_f
 +\frac12(\partial h)^2-\frac12m_h^2h^2.\;}
 $$
@@ -77,7 +80,7 @@ In this review the derivation is separated from the result: first the logical st
 The statement of this article follows from the field content, the gauge group and the dimension-four census. The steps below make the chain explicit; each step is a finite algebraic or counting operation, not an appeal to a dynamical approximation.
 
 1. Delete every gauge coupling, the scalar quartic and the scalar potential from the Yukawa-free Standard Model.
-2. Keep nine massless vector fields (eight gluons and the photon), the massive $W^\pm$ and $Z$ as free Proca fields with independent masses, $45$ free massless Weyl components and one real radial scalar $h$ with mass $m_h$.
+2. Keep nine massless vector fields (eight gluons and the photon), the massive $W_{\pm}$ and $Z$ as free Proca fields with independent masses, $45$ free massless Weyl components and one real radial scalar $h$ with mass $m_h$.
 3. Set all interaction vertices to zero: there are no gauge self-vertices, no fermion–gauge couplings, no scalar–gauge couplings and no Yukawa couplings.
 4. Note that with all gauge couplings zero there is no gauge invariance to fix, so ghosts are unnecessary; the massive vectors are ordinary Proca fields and there are no Goldstones.
 5. Check that the theory is free and exactly solvable, with no scattering and no anomaly because there is no chiral gauge interaction.
@@ -87,14 +90,14 @@ The order of the steps matters. One first fixes the representations and the symm
 
 ### The Census and the Parameter Ledger
 
-For the Free Layer, the field content is the free carrier list obtained by deleting every interaction from the Yukawa-free Standard Model: nine massless vector fields (the photon and eight gluons), $W^\pm$ and $Z$ as free Proca fields, $45$ massless Weyl fermions and one real radial scalar $h$. There is no residual symmetry-breaking relation among the masses; the only parameters are the independent bosonic masses $M_W,M_Z,m_h$ (with photon and gluons massless). No gauge or quartic coupling remains, and all fermion masses are zero.
+For the Free Layer, the field content is the free carrier list obtained by deleting every interaction from the Yukawa-free Standard Model: nine massless vector fields (the photon and eight gluons), $W_{\pm}$ and $Z$ as free Proca fields, $45$ massless Weyl fermions and one real radial scalar $h$. There is no residual symmetry-breaking relation among the masses; the only parameters are the independent bosonic masses $M_W,M_Z,m_h$ (with photon and gluons massless). No gauge or quartic coupling remains, and all fermion masses are zero.
 
 The table below records the free-layer census.
 
 | item | count | comment |
 |---|---:|---|
 | massless vectors | $9$ | photon and eight gluons; two polarisations each |
-| massive Proca vectors | $3$ | $W^\pm,Z$; independent masses |
+| massive Proca vectors | $3$ | $W_{\pm},Z$; independent masses |
 | Weyl fermion components | $45$ | three chiral generations; colour is a degeneracy only |
 | real scalars | $1$ | $h$ with free mass $m_h$; no Goldstones |
 | physical parameters | $3$ | $M_W,M_Z,m_h$ free bosonic masses |
@@ -103,7 +106,7 @@ The table below records the free-layer census.
 
 The load-bearing facts specific to this article are:
 
-- The free Lagrangian contains Maxwell terms for the photon and gluons, Proca terms for $W^\pm$ and $Z$ with independent masses, kinetic terms for $45$ massless Weyl components and a free Klein–Gordon term for $h$.
+- The free Lagrangian contains Maxwell terms for the photon and gluons, Proca terms for $W_{\pm}$ and $Z$ with independent masses, kinetic terms for $45$ massless Weyl components and a free Klein–Gordon term for $h$.
 - All vertices vanish; there are no gauge couplings, no scalar quartic, no Yukawa coupling and no mixing.
 - The only parameters are the independent bosonic masses $M_W,M_Z,m_h$; the photon and gluons are massless and all fermions are massless.
 - There are no ghosts because there is no gauge invariance, and no Goldstones because the scalar is the real radial mode with a free mass.
@@ -118,14 +121,14 @@ The following audit is the shortest complete check that this article is consiste
 | check | what is verified | result |
 |---|---|---|
 | field content | gauge bosons, Weyl components, scalar doublet | $9$ massless vectors, $3$ massive Proca vectors, $45$ massless Weyl fermions, one real scalar; no doublet |
-| Yukawa sector | all Yukawa matrices set to zero | $Y^u=Y^d=Y^e=0$; no fermion mass and no $h\bar ff$ vertex |
+| Yukawa sector | all Yukawa matrices set to zero | $Y_{u}=Y_{d}=Y_{e}=0$; no fermion mass and no $h\bar ff$ vertex |
 | parameter count | independent continuous parameters | three free bosonic masses: $M_W,M_Z,m_h$ (photon and gluons massless) |
 | quantum consistency | anomalies and Ward identities | no chiral gauge interaction, so no anomaly; no ghosts or Goldstones |
 | limits | deformations to parents and neighbours | all interactions deleted; free boundary of the category |
 | free content | four carrier types and parameters | massless vectors, massive Proca vectors, $45$ massless Weyl fermions, one real scalar; independent bosonic masses |
 | interactions | vertices and gauge structure | all vertices zero; no ghosts, no Goldstones, no anomaly |
 
-The audit is not a repetition of the summary: each row tests a different risk. The field-content row verifies that the four free carrier types are retained without a residual gauge or scalar doublet structure. The Yukawa row verifies that no fermion mass term is introduced when the interactions are deleted. The parameter row checks that only independent free bosonic masses $M_W,M_Z,m_h$ are counted and that no relation such as $M_W=gv/2$ remains. The quantum row checks that ghosts, Goldstones and anomalies are absent because gauge invariance has been deleted. The limits row checks that restoring couplings returns the interacting Yukawa-free Standard Model. None of the rows requires an assumption beyond $Y^u=Y^d=Y^e=0$ and the free carrier content.
+The audit is not a repetition of the summary: each row tests a different risk. The field-content row verifies that the four free carrier types are retained without a residual gauge or scalar doublet structure. The Yukawa row verifies that no fermion mass term is introduced when the interactions are deleted. The parameter row checks that only independent free bosonic masses $M_W,M_Z,m_h$ are counted and that no relation such as $M_W=\hat g\,v/2$ remains. The quantum row checks that ghosts, Goldstones and anomalies are absent because gauge invariance has been deleted. The limits row checks that restoring couplings returns the interacting Yukawa-free Standard Model. None of the rows requires an assumption beyond $Y_{u}=Y_{d}=Y_{e}=0$ and the free carrier content.
 
 ### Limits and Degenerations
 

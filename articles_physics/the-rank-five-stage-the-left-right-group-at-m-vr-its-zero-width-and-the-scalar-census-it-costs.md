@@ -7,6 +7,8 @@
 
 We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 
+**Model coupling normalization.** The primordial and left–right model couplings $g_4$, $g_L$ and $g_R$ are rationalized amplitude gauge couplings, with $\alpha_i=g_i^{2}/(4\pi)$ (the same convention as QCD's $\alpha_s=g_s^{2}/(4\pi)$). They are distinct from the corpus unrationalized electromagnetic charge symbols $e,g,g_{\mathrm Y}$ and therefore do not take the hat used in the Standard Model amplitude conversion; every mass display using $g_4$, $g_L$ or $g_R$ is already in this model amplitude normalization.
+
 **The domain.** This article is a statement about one point of the ladder, and the point is the one the corpus passes through without dwelling on: the group that exists at $M_{\mathrm{VR}}$ and *only* at $M_{\mathrm{VR}}$. Above the scale the theory is one simple factor; below it the theory is the Standard Model's strong and electroweak groups. At the scale itself there is a third group, of the same dimension as the first and of larger rank than either, and it has no width.
 
 **The question.** Does the restructuring pass through an intermediate stage, does that stage occupy an interval of energy, what is its symmetry, what does it contain, and what carries it from one rung to the next?
@@ -269,8 +271,8 @@ The interval's ledger, for contrast with the stage's.
 | dimension | $15$ | $12$ |
 | rank | $5$ | $4$ |
 | massless vectors | $12$ | $12$ |
-| $W_{R}^{\pm}$, $Z_{R}$ | heavy at $v_{C}$ | absent, integrated out |
-| $W^{\pm}$, $Z$ | massless | massless until $v$ |
+| $W_{R,\pm}$, $Z_{R}$ | heavy at $v_{C}$ | absent, integrated out |
+| $W_{\pm}$, $Z$ | massless | massless until $v$ |
 
 The massless count does not change across the step, and that is not a coincidence. The three vectors that become heavy are the three that were the right triplet, and nothing replaces them in the massless ledger: $12$ before and $12$ after, with three fields exchanging massless for heavy. A ledger that reports a fall here has counted the stage's group as the interval's.
 
@@ -324,7 +326,7 @@ $$
 \underbrace{6}_{\mathrm{SU}(4)\to\mathrm{U}(3)}+\underbrace{2}_{\mathrm{SU}(2)_R\to\mathrm{U}(1)}+\underbrace{1}_{\text{the abelian mixing}}=9 .
 $$
 
-And the corpus's own vector ledger agrees: nine heavy vectors at $M_{\mathrm{VR}}$ — six leptoquarks, $W_{R}^{\pm}$ and $Z_{R}$. Nine broken generators, nine heavy vectors, nine Goldstones. The Goldstone theorem is the identity of those three counts, so a stage with nine heavy vectors has nine eaten scalars.
+And the corpus's own vector ledger agrees: nine heavy vectors at $M_{\mathrm{VR}}$ — six leptoquarks, $W_{R,\pm}$ and $Z_{R}$. Nine broken generators, nine heavy vectors, nine Goldstones. The Goldstone theorem is the identity of those three counts, so a stage with nine heavy vectors has nine eaten scalars.
 
 ### Why the three cannot come from $\Xi$, read as a $(\mathbf4,\mathbf1,\mathbf2)$
 

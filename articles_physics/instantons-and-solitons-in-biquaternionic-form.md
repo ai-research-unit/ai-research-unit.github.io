@@ -1,5 +1,8 @@
 # __Instantons and Solitons in Biquaternionic Form__
 
+**Symbol convention.** $q_{\mathrm{top}}$ is the topological (instanton) charge density or integrated charge; the gauge charge in the connection coupling is $q$ with $\kappa=2\pi q$. Neither is the elementary electromagnetic charge $e$ with $e^{2}=\alpha_u=1/861.023$.
+
+
 ----> <a href="../articles_physics_simplified/instantons-and-solitons-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
@@ -97,7 +100,7 @@ $$
 for configurations of finite action. The density is
 
 $$
-ϙ(x)= \frac{1}{4}\,\epsilon_{\imath\jmath\rho\sigma}\,\mathrm{Tr}\!\left(F_{\imath\jmath}F_{\rho\sigma}\right)
+q_{\mathrm{top}}(x)= \frac{1}{4}\,\epsilon_{\imath\jmath\rho\sigma}\,\mathrm{Tr}\!\left(F_{\imath\jmath}F_{\rho\sigma}\right)
 = \frac{1}{2}\,\mathrm{Tr}\!\left(\sum_{\imath,\jmath}F_{\imath\jmath}\star F_{\imath\jmath}\right),
 $$
 
@@ -338,7 +341,7 @@ This is a gap in the framework's field content, not a defect in its algebra. The
 This article has treated the localised finite-energy solutions of the biquaternion framework in the two settings in which they occur, and has kept the settings apart.
 
 - **Instantons are Euclidean.** The Hodge star on two-forms has $\star^2=+1$ in the Euclidean case and $\star^2=-1$ in the Lorentzian one; consequently $F=\star F$ has nonzero real solutions only in the Euclidean case, and a real self-dual Lorentzian field is the zero field. The framework's Wick rotation, the identification $\mathbb{B}_{\Phi}\leftrightarrow\mathbb{B}_{H}$, is the passage between the two stars, and the explicit factor $i$ of the $i r'_t$ convention is the Lorentzian structure that the Euclidean solution does not carry.
-- **The topological charge is an integral of a total derivative.** The density is $ϙ=\tfrac14\epsilon_{\imath\jmath\rho\sigma}\mathrm{Tr}(F_{\imath\jmath}F_{\rho\sigma})=\tfrac12\mathrm{Tr}(\sum_{\imath,\jmath}F_{\imath\jmath}\star F_{\imath\jmath})$, and in the abelian case it equals $\langle\tilde\nabla_\Phi,\tilde J_{\Phi,\mathrm{CS}}\rangle_{\natural}$ with $J_{\mathrm{CS},\imath}=\sum_{\jmath,\rho,\sigma}\epsilon_{\imath\jmath\rho\sigma}A_{\jmath} F_{\rho\sigma}$; this was verified symbolically, in both the flat Euclidean and the $i r'_t$ conventions, with the second derivatives cancelling. In the non-abelian case $F\wedge F=d\Omega_{\mathrm{CS}}$. The primitive is what makes the charge topological: it is fixed by the boundary winding and is insensitive to the local shape.
+- **The topological charge is an integral of a total derivative.** The density is $q_{\mathrm{top}}=\tfrac14\epsilon_{\imath\jmath\rho\sigma}\mathrm{Tr}(F_{\imath\jmath}F_{\rho\sigma})=\tfrac12\mathrm{Tr}(\sum_{\imath,\jmath}F_{\imath\jmath}\star F_{\imath\jmath})$, and in the abelian case it equals $\langle\tilde\nabla_\Phi,\tilde J_{\Phi,\mathrm{CS}}\rangle_{\natural}$ with $J_{\mathrm{CS},\imath}=\sum_{\jmath,\rho,\sigma}\epsilon_{\imath\jmath\rho\sigma}A_{\jmath} F_{\rho\sigma}$; this was verified symbolically, in both the flat Euclidean and the $i r'_t$ conventions, with the second derivatives cancelling. In the non-abelian case $F\wedge F=d\Omega_{\mathrm{CS}}$. The primitive is what makes the charge topological: it is fixed by the boundary winding and is insensitive to the local shape.
 - **The framework's invariants supply the abelian density.** $\sum_{\imath,\jmath}F_{\imath\jmath}\star F_{\imath\jmath}=4iI_2$ (Lorentzian) and $=4I_2$ (Euclidean) were recomputed; the imaginary part of the biquaternion norm, $I_2=\vec E\cdot\vec B$, *is* the abelian topological density. In the non-abelian case the density needs the matrix trace, and the rank-two, single-slot biquaternion norm of the biquaternion representative is not invariant under $F_{\imath\jmath}\mapsto \tilde UF_{\imath\jmath}\tilde U^{-1}$; this was checked numerically. That the framework's invariant apparatus does not produce the non-abelian topological density is recorded as a gap.
 - **There is no abelian instanton.** For finite-action abelian fields on $\mathbb R^4$ the charge is a vanishing surface term; instantons are intrinsically non-abelian, and in this framework they live in the $\mathrm{SU}(2)$ factor inside $\mathbb{B}_{\Phi}$.
 - **An explicit solution exists and was checked.** The $SU(2)$ BPST instanton in the framework's $\mathrm{SU}(2)$ satisfies $F=\pm\star F$ (residual at the arithmetic level) and $D_{\imath} F_{\imath\jmath}=0$ (to finite-difference accuracy). It saturates the Bogomolny bound $S\ge 8\pi^2|Ϙ|/g^2$ that self-duality establishes, and its charge is $|Ϙ|=1$.
@@ -369,13 +372,13 @@ This article has treated the localised finite-energy solutions of the biquaterni
 | $D_{\imath}$ | Covariant derivative |
 | $\mathrm{Tr}$ | Matrix trace on the group factor |
 | $\mathrm{S}$ | Scalar part of an element; the reading of a biquaternion product |
-| $ϙ=\tfrac14\epsilon_{\imath\jmath\rho\sigma}\mathrm{Tr}(F_{\imath\jmath}F_{\rho\sigma})$ | Topological density |
+| $q_{\mathrm{top}}=\tfrac14\epsilon_{\imath\jmath\rho\sigma}\mathrm{Tr}(F_{\imath\jmath}F_{\rho\sigma})$ | Topological density |
 | $J_{\mathrm{CS},\imath}=\sum_{\jmath,\rho,\sigma}\epsilon_{\imath\jmath\rho\sigma}A_{\jmath} F_{\rho\sigma}$ | Abelian Chern–Simons current |
 | $\Omega_{\mathrm{CS}}$ | Chern–Simons three-form, $d\Omega_{\mathrm{CS}}=\mathrm{Tr}(F\wedge F)$ |
 | $Ϙ$ | Topological (instanton) charge, $Ϙ\in\mathbb Z$ |
 | $Ϙ_m\propto\oint_{S^2}\vec B\cdot d\vec A$ | Magnetic (topological) charge |
 | $\epsilon_{\imath\jmath\rho\sigma}$ | Totally antisymmetric symbol, $\epsilon_{0123}=+1$ |
-| $g,\ \kappa=2\pi ϙ$ | Connection coupling and the parent's coupling convention |
+| $g,\ \kappa=2\pi q$ | Connection coupling and the parent's coupling convention |
 | $\rho$ | Instanton radius (a modulus) |
 | $a$ | Adjoint index of $\mathrm{SU}(2)$, written low; every contraction over it is an explicit sum |
 

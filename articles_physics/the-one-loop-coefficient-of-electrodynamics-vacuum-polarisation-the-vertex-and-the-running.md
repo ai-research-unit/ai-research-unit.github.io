@@ -1,5 +1,6 @@
 # __The One-Loop Coefficient of Electrodynamics: Vacuum Polarisation, the Vertex, and the Running__
 
+
 ----> <a href="../articles_physics_simplified/the-one-loop-coefficient-of-electrodynamics-vacuum-polarisation-the-vertex-and-the-running_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
@@ -69,7 +70,7 @@ and the three divergent objects to two constants — which is why the loop is ca
 The one-loop photon self-energy is the fermion bubble,
 
 $$
-\Pi_{\mu\nu}(k)=-8\pi^{2}e^{2}\int\!\frac{\mathrm d^{4}p}{(2\pi)^{4}}\;
+\Pi_{\mu\nu}(k)=-8\pi^{2}e^{2}\int \mathrm d^{4}p\,\;
 \mathrm{tr}\bigl[iL_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}\,S(p)\,iL_{e_{\nu}}R_{\vec e_{\mathrm{spt}(\nu)}}\,S(p-k)\bigr],
 $$
 

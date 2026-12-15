@@ -1,5 +1,8 @@
 # __The Connected Functional of the Standard Model: The Propagator Table and the Tree-Level Amplitude__
 
+**Coupling convention.** The corpus unrationalized charges satisfy $e^2=\alpha_u$ and $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$. The rationalized amplitude couplings used in the mass, decay, vertex and gauge-self-interaction displays are $\hat e=2\sqrt2\pi e$, $\hat g=2\sqrt2\pi g$, $\hat g_{\mathrm Y}=2\sqrt2\pi g_{\mathrm Y}$, with $\hat e=\hat g\sin\theta_W=\hat g_{\mathrm Y}\cos\theta_W$. At $M_Z$: $e=0.03527$, $g=0.07335$, $g_{\mathrm Y}=0.04022$ and $\hat e=0.31339$, $\hat g=0.65174$, $\hat g_{\mathrm Y}=0.35742$.
+
+
 ----> <a href="../articles_physics_simplified/the-connected-functional-of-the-standard-model-the-propagator-table-and-the-tree-level-amplitude_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
@@ -31,9 +34,9 @@ five types, one table, and a tree-level part that is the sourced field equations
 
 | type | field | propagator's denominator | pole |
 |---|---|---|---|
-| massive vector | $W^{\pm}$, $Z$ | $\Pi-M^{2}$ on the transverse part | $\Pi=M_{W}^{2},M_{Z}^{2}$ |
+| massive vector | $W_{\pm}$, $Z$ | $\Pi-M^{2}$ on the transverse part | $\Pi=M_{W}^{2},M_{Z}^{2}$ |
 | photon | $A$ | $\Pi$ on the transverse part | $\Pi=0$ |
-| Goldstone | $\xi^{\pm}$, $\xi_{0}$ | $\Pi-\zeta M^{2}$ | $\Pi=\zeta M^{2}$ |
+| Goldstone | $\xi_{\pm}$, $\xi_{0}$ | $\Pi-\zeta M^{2}$ | $\Pi=\zeta M^{2}$ |
 | ghost | $c$, $\bar c$ | $\Pi-\zeta M^{2}$ | $\Pi=\zeta M^{2}$ |
 | physical scalar | $h$ | $\Pi-m_{h}^{2}$ | $\Pi=m_{h}^{2}$ |
 
@@ -123,7 +126,7 @@ with $\Gamma$ the one-particle-irreducible vertex and $\Gamma_{\xi\nu}$ the Gold
 
 ## One Amplitude, Worked
 
-**The process.** $e^{+}e^{-}\to\mu^{+}\mu^{-}$, at energies well above $M_{Z}$ and well below the tower's scale, so that both the photon and the $Z$ propagate and no four-fermion operator contributes. Two diagrams, one per propagator type, and their sum is the amplitude the table produces.
+**The process.** $e_{+}e_{-}\to\mu_{+}\mu_{-}$, at energies well above $M_{Z}$ and well below the tower's scale, so that both the photon and the $Z$ propagate and no four-fermion operator contributes. Two diagrams, one per propagator type, and their sum is the amplitude the table produces.
 
 **The two propagators, and what each contributes.**
 
@@ -146,7 +149,7 @@ with the $\zeta$-dependent factor written on the $Z$'s longitudinal part. The ph
 
 **What the amplitude shows about the four types.** The massive vector appears as $\mathcal{M}_{Z}$, the photon as $\mathcal{M}_{\gamma}$; the Goldstone and the ghost appear only inside the $\zeta$-dependent factor that cancels; and the physical scalar does not appear at all, because no external Higgs is emitted. Four of the five types are present in one process, and the fifth's absence is a statement about the process and not about the table.
 
-**The check the process offers.** The propagator's low-energy limit is a contact term, and its coefficient must be the Fermi constant. For the $W$ the reduction needs no angle: at $\Pi\ll M_W$ the propagator gives $g^{2}/8M_W^{2}=G_F/\sqrt2$, which is the definition of $v$, $1/v^{2}=\sqrt2\,G_F$, read backwards. For the $Z$ the same reduction gives $(g^{2}+g'^{2})/8M_Z^{2}$, and that this equals the $W$'s is not an identity of the group: it is $\rho=1$, the tree-level relation $M_W=M_Z\cos\theta_W$. A computation whose low-energy limit misses $G_F/\sqrt2$ has a coupling wrong; one that reaches $G_F/\sqrt2$ from the $Z$ alone has used $\rho=1$ and should say so.
+**The check the process offers.** The propagator's low-energy limit is a contact term, and its coefficient must be the Fermi constant. For the $W$ the reduction needs no angle: at $\Pi\ll M_W$ the propagator gives $\hat g^2/(8M_W^2)=G_F/\sqrt2$, which is the definition of $v$, $1/v^{2}=\sqrt2\,G_F$, read backwards. For the $Z$ the same reduction gives $(g^{2}+g'^{2})/8M_Z^{2}$, and that this equals the $W$'s is not an identity of the group: it is $\rho=1$, the tree-level relation $M_W=M_Z\cos\theta_W$. A computation whose low-energy limit misses $G_F/\sqrt2$ has a coupling wrong; one that reaches $G_F/\sqrt2$ from the $Z$ alone has used $\rho=1$ and should say so.
 
 ## Checks
 

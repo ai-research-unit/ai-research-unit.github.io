@@ -13,6 +13,8 @@ and the trace direction is not one of them but their sum, $M_x+M_y+M_z=\operator
 
 Three qualifications belong up front: the object is a basis of the Cartan (the diagonal subalgebra), three of the fifteen generators, not a basis of the full algebra, which needs the twelve off-diagonal arrays as well; the permutation is spatial, the labels $x$, $y$, $z$ being the three vector units of the algebra, so $S_3$ here is a relabelling of three directions in space, not an internal symmetry, and it is not gauged and nothing is spontaneously broken by it; and the symmetry that is lost is a symmetry of the frame, not of the representation — the eight-dimensional adjoint of $\mathfrak{su}(3)$ is a perfectly good $S_3$-module, and what fails is the existence of a basis adapted to it.
 
+**Model coupling normalization.** The primordial and left–right model couplings $g_4$, $g_L$ and $g_R$ are rationalized amplitude gauge couplings, with $\alpha_i=g_i^{2}/(4\pi)$ (the same convention as QCD's $\alpha_s=g_s^{2}/(4\pi)$). They are distinct from the corpus unrationalized electromagnetic charge symbols $e,g,g_{\mathrm Y}$ and therefore do not take the hat used in the Standard Model amplitude conversion; every mass display using $g_4$, $g_L$ or $g_R$ is already in this model amplitude normalization.
+
 ## The Load-Bearing Ideas
 
 ### 1. The symmetric triple

@@ -7,7 +7,7 @@
 
 **The claim.** One-gluon exchange between two coloured particles at short distance produces a Coulomb-like potential whose sign and strength are determined by the colour representation: for a $q\bar q$ pair in the colour singlet it is attractive with coefficient $C_F=\tfrac43$, $V=-\tfrac43\alpha_s/r$; in the colour octet it is repulsive, $V=+\tfrac{1}{6}\alpha_s/r$. For a quark–quark pair the antisymmetric $\bar{\mathbf3}$ channel is attractive with $-\tfrac23\alpha_s/r$ and the symmetric $\mathbf6$ channel is repulsive with $+\tfrac13\alpha_s/r$. The coefficients follow from $T_{a}T_{a}=C_F$ and the quadratic Casimirs of $\mathrm{SU}(3)$; the electric Coulomb potential has the same $1/r$ form with $Q_1Q_2\alpha_u/r$.
 
-**The one-line statement.** At short distance: $V_{q\bar q}^{\mathrm{singlet}}=-\tfrac43\alpha_s/r$, $V_{q\bar q}^{\mathrm{octet}}=+\tfrac16\alpha_s/r$, $V_{qq}^{\bar3}=-\tfrac23\alpha_s/r$, $V_{qq}^{6}=+\tfrac13\alpha_s/r$; $C_F=4/3$, $C_A=3$.
+**The one-line statement.** At short distance: $V_{q\bar q,\mathrm{singlet}}=-\tfrac43\alpha_s/r$, $V_{q\bar q,\mathrm{octet}}=+\tfrac16\alpha_s/r$, $V_{qq,\bar3}=-\tfrac23\alpha_s/r$, $V_{qq,6}=+\tfrac13\alpha_s/r$; $C_F=4/3$, $C_A=3$.
 
 **Where this sits.** This is the detailed colour-algebra derivation behind [The Non-Relativistic Corner of QCD+QED](the-non-relativistic-corner-of-qcd-plus-qed-colour-coulomb-positronium-and-the-integrated-out-positron.html), [The Hyperfine Splitting as a Corner-Only Number](the-hyperfine-splitting-as-a-corner-only-number.html) and [The Strong-Coupling Corner](the-strong-coupling-corner-of-qcd-plus-qed-confinement-and-the-chiral-condensate.html). It specialises the colour–Coulomb article of the QCD menu to $N=3$ in QCD+QED.
 
@@ -58,10 +58,10 @@ V_{q\bar q}(r)=\frac{\alpha_s}{r}\,\mathbf T_q\cdot\mathbf T_{\bar q}
 $$
 we obtain
 $$
-V_{q\bar q}^{\mathrm{singlet}}(r)
+V_{q\bar q,\mathrm{singlet}}(r)
 =-\frac{C_F\alpha_s}{r}=-\frac{4}{3}\frac{\alpha_s}{r},
 \qquad
-V_{q\bar q}^{\mathrm{octet}}(r)
+V_{q\bar q,\mathrm{octet}}(r)
 =+\frac{1}{2N_c}\frac{\alpha_s}{r}=+\frac{1}{6}\frac{\alpha_s}{r}.
 $$
 The singlet is attractive (colour–Coulomb binding); the octet is repulsive at short distance. This is the colour analogue of the electric Coulomb potential with the effective charge squared replaced by $\pm$ the colour eigenvalue.
@@ -72,9 +72,9 @@ $$
 $$
 The Casimirs: $C_{\bar3}=\tfrac43$; $C_{\mathbf6}=\tfrac{10}{3}$. The symmetric sextet has $\mathbf T_1\cdot\mathbf T_2=+\tfrac13$, since $\tfrac12(C_6-2C_F)=\tfrac12(\tfrac{10}{3}-\tfrac{8}{3})=\tfrac13$, while for $\bar3$, $\tfrac12(\tfrac43-\tfrac83)=-\tfrac23$. Thus
 $$
-V_{qq}^{\bar3}(r)=-\frac{2}{3}\frac{\alpha_s}{r},
+V_{qq,\bar3}(r)=-\frac{2}{3}\frac{\alpha_s}{r},
 \qquad
-V_{qq}^{6}(r)=+\frac{1}{3}\frac{\alpha_s}{r}.
+V_{qq,6}(r)=+\frac{1}{3}\frac{\alpha_s}{r}.
 $$
 The antisymmetric $\bar{\mathbf3}$ (the colour state available to a baryon's diquark in the $\bar3$ channel) is attractive; the symmetric $\mathbf6$ is repulsive. For an antiquark–antiquark pair the same coefficients occur with the conjugate representations.
 

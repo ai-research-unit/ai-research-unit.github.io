@@ -1,4 +1,6 @@
 # __The Field-Strength Biquaternion and Its Invariants__
+**Charge convention.** Charges are dimensionless Original Planck charges with $\epsilon_0=1$; the elementary charge magnitude is $e^{2}=\alpha_u=1/861.023$, the Coulomb potential is $e/r$, the force is $e_1e_2/r^2$, and the electron carries $-e$. The charge/coupling letter $q$ is signed as stated on the page: $q=Qe$ where the page uses the electric-charge sign, and $q=-Qe$ where it uses the opposite coupling sign.
+
 
 ----> <a href="../articles_physics_simplified/the-field-strength-biquaternion-and-its-invariants_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
@@ -476,7 +478,7 @@ The last equality is the point of the paragraph: the Hermitian form is not a sca
 
 ### The Flow the Field Generates: The Four Types
 
-**The field is a generator, not only a value.** The real span of $\vec e_x,\vec e_y,\vec e_z,i\vec e_x,i\vec e_y,i\vec e_z$ is the bivector part of $\mathrm{Cl}^{+}_{1,3}$, which is the Lie algebra of the Lorentz group. The field therefore defines a one-parameter subgroup of the group acting at the event where it is evaluated, and the subgroup is the conjugation by the rotor
+**The field is a generator, not only a value.** The real span of $\vec e_x,\vec e_y,\vec e_z,i\vec e_x,i\vec e_y,i\vec e_z$ is the bivector part of $\mathrm{Cl}_{+,1,3}$, which is the Lie algebra of the Lorentz group. The field therefore defines a one-parameter subgroup of the group acting at the event where it is evaluated, and the subgroup is the conjugation by the rotor
 
 $$
 U(t)=\exp\bigl(\tfrac12\,t\,\tilde F\bigr),
@@ -533,7 +535,7 @@ which is the quickest check of a computed flow. Its generator has the four eigen
 
 **The null row is where the two spellings of one rotation are told apart.** There $\tilde F^2=0$ with $\tilde F\neq0$: the field is a nilpotent of the algebra, and the rotor truncates at the linear term, $U(t)=e_t+\tfrac12t\tilde F$, so the congruence is unipotent. In the defining representation the same flow is unipotent with one three-dimensional block, the degenerate case classified in §*The Exponential at the Wall* of *Two-Sided Operators on the N-Regular Sector*. Both statements describe one null rotation; what differs is the carrier, and the difference is the same one that makes $\tilde F$ a zero divisor while the display of its flow is not.
 
-**The flow fixes its own generator, and that separates the flow from the field.** Because $U(t)$ is a power series in $\tilde F$ it commutes with it, so the subgroup it generates leaves the tensor at the event unchanged: the flow moves frames and not the field. What the flow is not is a worldline. The worldline of a charge is the flow of the generator multiplied by the scalar $ϙ/m$ acting on the four-momentum, in *The Lorentz Force in Biquaternion Form*; the two generators differ by that scalar, and they agree only in a uniform field, since otherwise the field varies along the motion and the exponent is an ordered product rather than a single exponential.
+**The flow fixes its own generator, and that separates the flow from the field.** Because $U(t)$ is a power series in $\tilde F$ it commutes with it, so the subgroup it generates leaves the tensor at the event unchanged: the flow moves frames and not the field. What the flow is not is a worldline. The worldline of a charge is the flow of the generator multiplied by the scalar $q/m$ acting on the four-momentum, in *The Lorentz Force in Biquaternion Form*; the two generators differ by that scalar, and they agree only in a uniform field, since otherwise the field varies along the motion and the exponent is an ordered product rather than a single exponential.
 
 **The invariants and the flow determine each other, with one exception.** From $(I_1,I_2)$ the pair $(\sigma^2,\omega^2)$ is recovered, and from the conjugacy class of the flow the pair is recovered as $I_1=\sigma^2-\omega^2$ and $cI_2=\sigma\omega$; the pair therefore determines the flow up to conjugacy and is determined by it. The exception is the null row, where $(0,0)$ is shared by the vanishing field, whose flow is the identity, and by a null field, whose flow is a nontrivial unipotent subgroup; there the pair does not separate the two, and $\tilde F$ itself does, being zero in the one case and a nonzero nilpotent in the other.
 

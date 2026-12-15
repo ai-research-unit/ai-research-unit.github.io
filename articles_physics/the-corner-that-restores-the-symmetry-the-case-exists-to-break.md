@@ -126,7 +126,7 @@ alone.
 loop term is small against the tree term because the tree term exists and is order one in the couplings. Remove the
 tree term and the loop term is not small against anything; it is the whole of the effect.
 
-**How the case reads $\alpha_{4}/\pi$.** At $M_{X}$ the number is $1.85\%$ and at $M_{P}$ it is $0.43\%$, quoted
+**How the case reads $\alpha_{4}/\pi$.** At $M_{X}$ the number is $1.85\%$ and at $M_{P}$ it is $0.42\%$, quoted
 from the phase's own audit. In four categories that is the distance between a classical answer and a better one. Here
 the classical answer is flat: the tree condensate does not exist, the tree spectrum is degenerate, and the tree
 potential is homogeneous of degree four. The number is unchanged and its role is inverted.

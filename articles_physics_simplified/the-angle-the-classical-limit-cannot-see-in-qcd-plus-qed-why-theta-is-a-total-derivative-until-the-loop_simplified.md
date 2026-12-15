@@ -43,7 +43,7 @@ $$
 \bar\theta=\theta_{\mathrm{QCD}}+\arg\det M_q
 =\theta_{\mathrm{QCD}}\quad(\text{real positive masses}).
 $$
-With no weak sector there is no CKM phase; $\bar\theta$ is the only strong CP-odd parameter. Consequences of the anomaly include $\pi^0\to\gamma\gamma$, the $\eta'$ mass, and the Wess–Zumino–Witten term.
+With no weak sector there is no CKM phase; $\bar\theta$ is the only strong CP-odd parameter. Consequences of the anomaly include $\pi_{0}\to\gamma\gamma$, the $\eta'$ mass, and the Wess–Zumino–Witten term.
 
 ### 4. No electromagnetic theta
 $F_{\mu\nu}\tilde F_{\mu\nu}=2\partial_\mu(\epsilon_{\mu\nu\rho\sigma}A_\nu\partial_\rho A_\sigma)$ is also a total derivative, but $\pi_3(\mathrm{U}(1))=0$: no finite-action instantons and no integer topological sectors, so no theta vacuum and no physical $\theta_{\mathrm{em}}$. The electromagnetic anomaly term exists in $\partial_\mu J_{5,\mu}$ but does not define a separate parameter. QCD+QED has exactly one theta angle, $\theta_{\mathrm{QCD}}$; the QED case has none.
@@ -76,7 +76,7 @@ The full article proves the total-derivative property, explains the perturbative
 **Place in the category.** The article connects The Gauge Identity and Anomaly, The Solutions of QCD+QED, and The Counterterms. The theta-zero case is in The Quenched and Theta-Zero Cases. The parent limits are obtained by setting the other coupling to zero, and the boundary statements above identify which fields and parameters are deleted.
 
 ## Five-Sentence Summary
-The QCD theta term is a total derivative $\theta_{\mathrm{QCD}}\partial_\mu K_{\mu}$ integrating to $\theta_{\mathrm{QCD}}Q_{\mathrm{top}}$, so the classical equations and trivial-sector perturbation theory do not see it. Instantons with action $8\pi^2/g_s^2$ and the theta vacuum $|\theta\rangle=\sum_Qe^{i\theta Q}|Q\rangle$ make it physical non-perturbatively. The one-loop axial anomaly breaks the classical axial symmetry, shifts $\theta$ under chiral rotations, and makes $\bar\theta=\theta_{\mathrm{QCD}}+\arg\det M_q$ the invariant CP-odd parameter. There is no electromagnetic theta angle because $\mathrm{U}(1)$ has no instantons and $F\tilde F$ has trivial topology, and there is no weak CKM phase. The anomaly also produces $\pi^0\to\gamma\gamma$ and the $\eta'$ mass and requires the Wess–Zumino–Witten term.
+The QCD theta term is a total derivative $\theta_{\mathrm{QCD}}\partial_\mu K_{\mu}$ integrating to $\theta_{\mathrm{QCD}}Q_{\mathrm{top}}$, so the classical equations and trivial-sector perturbation theory do not see it. Instantons with action $8\pi^2/g_s^2$ and the theta vacuum $|\theta\rangle=\sum_Qe^{i\theta Q}|Q\rangle$ make it physical non-perturbatively. The one-loop axial anomaly breaks the classical axial symmetry, shifts $\theta$ under chiral rotations, and makes $\bar\theta=\theta_{\mathrm{QCD}}+\arg\det M_q$ the invariant CP-odd parameter. There is no electromagnetic theta angle because $\mathrm{U}(1)$ has no instantons and $F\tilde F$ has trivial topology, and there is no weak CKM phase. The anomaly also produces $\pi_{0}\to\gamma\gamma$ and the $\eta'$ mass and requires the Wess–Zumino–Witten term.
 
 ## The One-Sentence Version
 $\theta_{\mathrm{QCD}}$ multiplies a total derivative and is invisible classically, becoming physical only through instantons and the one-loop axial anomaly, with no electromagnetic theta or weak CKM phase.

@@ -1,5 +1,6 @@
 # __The Two Scales of QCD+QED: $\Lambda_{\mathrm{QCD}}$ and $m_e$ in One Category (simplified)__
 
+
 ----> <a href="../articles_physics/the-two-scales-of-qcd-plus-qed-lambda-qcd-and-m-e-in-one-category.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 

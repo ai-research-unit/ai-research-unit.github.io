@@ -1,4 +1,6 @@
 # __The Lagrangian and the Proca Equation__
+**Charge convention.** Charges are dimensionless Original Planck charges with $\epsilon_0=1$; the elementary charge magnitude is $e^{2}=\alpha_u=1/861.023$, the Coulomb potential is $e/r$, the force is $e_1e_2/r^2$, and the electron carries $-e$. The charge/coupling letter $q$ is signed as stated on the page: $q=Qe$ where the page uses the electric-charge sign, and $q=-Qe$ where it uses the opposite coupling sign.
+
 
 ----> <a href="../articles_physics_simplified/the-lagrangian-and-the-proca-equation_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
@@ -152,7 +154,7 @@ $$
 \mathrm{Sc}\bigl(\tilde A^{*}\tilde A^{\natural}\bigr)=\lvert A_t\rvert^{2}-\sum_{\imath\in\{x,y,z\}}\lvert A_{\imath}\rvert^{2}=\lvert a'_t\rvert^{2}-\lvert\vec A\rvert^{2}
 $$
 
-exactly, the cross terms being traceless; the check is $4\times10^{-15}$ over random draws. The sign in front of it is not a convention. On the material slice the conjugation is minus the identity, $\tilde A_\Phi^{*}=-\tilde A_\Phi$, so $\mathrm{Sc}(\tilde A^{*}\tilde A^{\natural})$ turns into $-\langle\tilde A_\Phi\rangle_\natural$ and the term reduces to $-\tfrac12\nu_m^{2}\langle\tilde A_\Phi\rangle_\natural$, which is the free article's mass term with its sign; with the opposite sign the coupled density would give the free one the wrong mass sign as soon as $ϙ=0$. So the coupled action is an extension of the free one rather than a replacement: set $ϙ=0$ and restrict the carrier, and nothing is left over.
+exactly, the cross terms being traceless; the check is $4\times10^{-15}$ over random draws. The sign in front of it is not a convention. On the material slice the conjugation is minus the identity, $\tilde A_\Phi^{*}=-\tilde A_\Phi$, so $\mathrm{Sc}(\tilde A^{*}\tilde A^{\natural})$ turns into $-\langle\tilde A_\Phi\rangle_\natural$ and the term reduces to $-\tfrac12\nu_m^{2}\langle\tilde A_\Phi\rangle_\natural$, which is the free article's mass term with its sign; with the opposite sign the coupled density would give the free one the wrong mass sign as soon as $q=0$. So the coupled action is an extension of the free one rather than a replacement: set $q=0$ and restrict the carrier, and nothing is left over.
 
 **The mass term is invariant under the phase; the field term is not.** For $\digamma_{\mathrm{cph}}$ central with $\lvert\digamma_{\mathrm{cph}}\rvert=1$,
 

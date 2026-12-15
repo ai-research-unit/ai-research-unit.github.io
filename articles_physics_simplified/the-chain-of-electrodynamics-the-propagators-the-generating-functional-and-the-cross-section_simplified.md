@@ -1,5 +1,8 @@
 # __The Chain of Electrodynamics: The Propagators, the Generating Functional, and the Cross Section (simplified)__
 
+**Charge and coupling convention.** Charges are dimensionless Original Planck charges with $\epsilon_0=1$; $e^{2}=\alpha_u=1/861.023$, the Coulomb potential is $e/r$, and the electron carries $q=-e$. The rationalized amplitude coupling is $\hat e=2\sqrt{2}\,\pi e$; displays of squared amplitudes written with $\hat e$ use that amplitude normalization.
+
+
 ----> <a href="../articles_physics/the-chain-of-electrodynamics-the-propagators-the-generating-functional-and-the-cross-section.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
@@ -68,15 +71,15 @@ $$
 \mathrm d\sigma=\frac{1}{4\sqrt{(p_1\cdot p_2)^{2}-m_1^{2}m_2^{2}}}\;\overline{|\mathcal M|^{2}}\;\mathrm d\Phi_n .
 $$
 
-For two massless particles the flux is $F=s/2$, so the prefactor is $1/(2s)$; with $\mathrm d\Phi_2=\mathrm d\Omega/(32\pi^{2})$ this gives $\mathrm d\sigma/\mathrm d\Omega=\overline{|\mathcal M|^{2}}/(64\pi^{2}s)$, the whole kinematic dependence being in the amplitude and $1/s$. For $e^+e^-\to\mu^+\mu^-$ with $\overline{|\mathcal M|^2}=ϙ^4(1+\cos^2\theta)$,
+For two massless particles the flux is $F=s/2$, so the prefactor is $1/(2s)$; with $\mathrm d\Phi_2=\mathrm d\Omega/(32\pi^{2})$ this gives $\mathrm d\sigma/\mathrm d\Omega=\overline{|\mathcal M|^{2}}/(64\pi^{2}s)$, the whole kinematic dependence being in the amplitude and $1/s$. For $e_{+}e_{-}\to\mu_{+}\mu_{-}$ with $\overline{|\mathcal M|^2}=\hat e^4(1+\cos^2\theta)$,
 
 $$
-\frac{\mathrm d\sigma}{\mathrm d\Omega}=\frac{(2\pi\alpha_u)^{2}}{4(2\pi)^{2}s}\bigl(1+\cos^{2}\theta\bigr),
+\frac{\mathrm d\sigma}{\mathrm d\Omega}=\frac{(2\pi\alpha_u)^{2}}{4s}\bigl(1+\cos^{2}\theta\bigr),
 \qquad
-\sigma=\frac{16\pi^3\alpha_u^{2}}{3(2\pi)^{2}s}=\frac{5.65\times10^{-6}}{s},
+\sigma=\frac{16\pi^3\alpha_u^{2}}{3s}=\frac{2.23\times10^{-4}}{s},
 $$
 
-$5.30\times10^{31}$ at $\sqrt s=3.27\times10^{-19}$. The dimensions close: $\mathcal M$ is dimensionless, $s$ has mass dimension two, and the cross section is an area restored by the phase space; each initial-state spin is averaged by $2$ per fermion and per photon.
+$2.09\times10^{33}$ at $\sqrt s=3.27\times10^{-19}$. The dimensions close: $\mathcal M$ is dimensionless, $s$ has mass dimension two, and the cross section is an area restored by the phase space; each initial-state spin is averaged by $2$ per fermion and per photon.
 
 ### 6. What the ladder implies
 
@@ -96,7 +99,7 @@ Unitarity is the last rung's consistency condition: with $S=1+iT$, $S^\dagger S=
 2. The abelian sector has two sources $J$ and $\bar\eta,\eta$, one vertex, and two propagators, and no rung adds a parameter.
 3. The generating functional's two angles are $2\pi S$ and the source pairing's, and division, logarithm and Legendre transform give $Z/Z[0]$, $W$ and $\Gamma$.
 4. The $S$-matrix is the on-shell amputated correlator, and the cross section is its square times the flux and phase space.
-5. For a massless $2\to2$ process $\mathrm d\sigma/\mathrm d\Omega=\overline{|\mathcal M|^2}/(64\pi^2s)$, and annihilation gives $16\pi^3\alpha_u^2/(3(2\pi)^2s)$.
+5. For a massless $2\to2$ process $\mathrm d\sigma/\mathrm d\Omega=\overline{|\mathcal M|^2}/(64\pi^2s)$, and annihilation gives $16\pi^3\alpha_u^2/(3s)$.
 
 ## One-Sentence Version
 
@@ -106,4 +109,4 @@ Eight rungs carry the action to the cross section, each a functional of the one 
 
 - The treatment of each rung in full, the free-order derivations, the LSZ four steps in detail, the dimension and normalisation discussion, the spin sums, the loop discussion, the checks list, the notation table, the summary, and the further reading.
 
-Kept: the eight-rung display and table; the discards table; $G_1=G_3=0$ and the three pairings of $G_4$; the generating functional's angles and operations; Wick's theorem with $(2n-1)!!$; the two propagators and the $\xi$ cancellation; the LSZ amputation; the cross-section formula and its massless reduction to $1/(64\pi^2s)$; the $5.65\times10^{-6}$ and $5.30\times10^{31}$ numbers; unitarity; and the disclaimers.
+Kept: the eight-rung display and table; the discards table; $G_1=G_3=0$ and the three pairings of $G_4$; the generating functional's angles and operations; Wick's theorem with $(2n-1)!!$; the two propagators and the $\xi$ cancellation; the LSZ amputation; the cross-section formula and its massless reduction to $1/(64\pi^2s)$; the $5.65\times10^{-6}$ and $2.09\times10^{33}$ numbers; unitarity; and the disclaimers.

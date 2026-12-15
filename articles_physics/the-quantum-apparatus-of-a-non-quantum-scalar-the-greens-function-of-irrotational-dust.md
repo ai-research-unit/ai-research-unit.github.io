@@ -32,7 +32,7 @@ $$
 and its Green's function is
 
 $$
-G(x-y)=\int\frac{d^{4}k}{(2\pi)^{4}}\,
+G(x-y)=\int d^{4}k\,\,
 \frac{1}{k^{2}-k_m^{2}}\,
 e^{ik(x-y)},
 $$

@@ -3,7 +3,7 @@
 ----> <a href="../articles_physics/what-the-coefficient-is-for-in-the-traceless-yukawa-case.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** The coefficient governs the running: the beta function, its one-loop solution, the two values $\alpha_{4}(M_{X})=0.058$ and $\alpha_{4}(M_{P})=0.0135$, and the nine e-folds. All are the parent's, because $b_{0}$ counts content and the case changes no content. The mass ratio is a different object — scale-free — and is not obtained from the running.
+**Claim.** The coefficient governs the running: the beta function, its one-loop solution, the two values $\alpha_{4}(M_{X})=0.058$ and $\alpha_{4}(M_{P})=0.0132$, and the nine e-folds. All are the parent's, because $b_{0}$ counts content and the case changes no content. The mass ratio is a different object — scale-free — and is not obtained from the running.
 
 ## The Load-Bearing Ideas
 
@@ -24,7 +24,7 @@ $b_{0}=34/3>0$, so the coupling falls. The one-loop pole sits at $5.56\times10^{
 | number | value | moved by the case? |
 |---|---|---|
 | $\alpha_{4}(M_{X})$ | $0.058$ | no |
-| $\alpha_{4}(M_{P})$ | $0.0135$ | no |
+| $\alpha_{4}(M_{P})$ | $0.0132$ | no |
 | nine e-folds | $9$ | no |
 
 Only a change of content, of interval or of initial condition could move them. The Yukawa enters the gauge beta at two loops, not here.

@@ -1,4 +1,6 @@
 # __Dirac Matter: Graphene, Dirac Cones and Topological Insulators in Biquaternionic Form__
+**Charge convention.** Charges are dimensionless Original Planck charges with $\epsilon_0=1$; the elementary charge magnitude is $e^{2}=\alpha_u=1/861.023$, the Coulomb potential is $e/r$, the force is $e_1e_2/r^2$, and the electron carries $-e$. The charge/coupling letter $q$ is signed as stated on the page: $q=Qe$ where the page uses the electric-charge sign, and $q=-Qe$ where it uses the opposite coupling sign.
+
 
 ----> <a href="../articles_physics_simplified/dirac-matter-graphene-dirac-cones-and-topological-insulators-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
@@ -147,13 +149,13 @@ It does not supply the honeycomb lattice, the hopping $\gamma_0$, the Fermi velo
 
 ## The Klein Paradox in Biquaternionic Form
 
-The **Klein paradox** is the failure of the Dirac equation, read as a one-particle theory, at a sufficiently steep electrostatic potential step. Oskar Klein found in 1929 that an electron incident on a step of height $ϙV$ greater than twice its rest energy is not exponentially reflected as the non-relativistic theory requires: the reflection coefficient stays bounded, a substantial fraction of the wave penetrates the strong-potential region, and in the limit $ϙV \to \infty$ the transmission does not vanish. The one-particle theory cannot describe what happens in the step, because the resolution requires particle–antiparticle creation, which only a quantized field provides. The effect is now called **Klein tunnelling**, and its massless-limit form is observed in graphene $p$–$n$ junctions.
+The **Klein paradox** is the failure of the Dirac equation, read as a one-particle theory, at a sufficiently steep electrostatic potential step. Oskar Klein found in 1929 that an electron incident on a step of height $qV$ greater than twice its rest energy is not exponentially reflected as the non-relativistic theory requires: the reflection coefficient stays bounded, a substantial fraction of the wave penetrates the strong-potential region, and in the limit $qV \to \infty$ the transmission does not vanish. The one-particle theory cannot describe what happens in the step, because the resolution requires particle–antiparticle creation, which only a quantized field provides. The effect is now called **Klein tunnelling**, and its massless-limit form is observed in graphene $p$–$n$ junctions.
 
 This section treats the Klein step in the biquaternion framework. The framework does not resolve the paradox — no one-particle equation can — but it locates the three structures the paradox involves. The electrostatic potential enters through the minimal coupling of the companion article and is **central**: it multiplies the field by a scalar times $e_t$ and does not act on the state module. The mass is the linear, value-mixing term of the parent, and the mass shell $\frac{(2\pi)^{2} \tilde{P}_{\Phi}\,\tilde{P}_{\Phi}^{\natural}}{h^{2}}= -4\pi^{2}\nu_m^{2}$ has two roots, the two signs of frequency. The Klein region is exactly where the potential shifts the frequency past zero, so that the branch that is positive-frequency on the incident side continues into the negative-frequency root on the far side. That branch exchange, not any failure of the algebra, is what the paradox is about. Here $\nu_m=m$ is the mass wave number, the inverse of the mass length.
 
 The article is organised as follows. The next section writes the Dirac equation at a step and reduces it along one axis. The third section does the standard matching and gives the reflection and transmission coefficients, with the exact current conservation checked. The fourth states the paradox and its quantum-field-theoretic resolution. The fifth gives the biquaternion interpretation and separates what the algebra supplies from what it only transcribes. The sixth reports a worked numerical case and the massless limit. The closing sections are the open questions, the summary, the notation table and the literature.
 
-The conventions are those of the companion articles. The algebra is $\mathbb{B} = \mathbb{C}\otimes_\mathbb{R}\mathbb{H}$ with units $e_t = 1, \vec e_x, \vec e_y, \vec e_z$, $\vec e_{\imath}^2 = -e_t$, central scalar imaginary $i$; $\mathbb{B}_{\Psi}$ is the Hermitian and $\mathbb{B}_{\Phi}$ the anti-Hermitian subspace; the gradient is $\tilde\nabla_\Phi = e_t\partial/\partial R_t + \vec e_x\partial/\partial R_x + \vec e_y\partial/\partial R_y + \vec e_z\partial/\partial R_z$; the biquaternion Dirac equation is the linear chiral pair $\tilde\nabla_\Phi\tilde{Ξ}_{R} = 2\pi\nu_m\tilde{Ξ}_{L}$, $(\tilde\nabla_\Phi)^{\natural}\tilde{Ξ}_{L} = 2\pi\nu_m\tilde{Ξ}_{R}$; and the minimal coupling replaces $\tilde\nabla_\Phi$ by $D = \tilde\nabla_\Phi +2\pi i\,ϙ\tilde{A}_{\Phi}$, acting by left multiplication.
+The conventions are those of the companion articles. The algebra is $\mathbb{B} = \mathbb{C}\otimes_\mathbb{R}\mathbb{H}$ with units $e_t = 1, \vec e_x, \vec e_y, \vec e_z$, $\vec e_{\imath}^2 = -e_t$, central scalar imaginary $i$; $\mathbb{B}_{\Psi}$ is the Hermitian and $\mathbb{B}_{\Phi}$ the anti-Hermitian subspace; the gradient is $\tilde\nabla_\Phi = e_t\partial/\partial R_t + \vec e_x\partial/\partial R_x + \vec e_y\partial/\partial R_y + \vec e_z\partial/\partial R_z$; the biquaternion Dirac equation is the linear chiral pair $\tilde\nabla_\Phi\tilde{Ξ}_{R} = 2\pi\nu_m\tilde{Ξ}_{L}$, $(\tilde\nabla_\Phi)^{\natural}\tilde{Ξ}_{L} = 2\pi\nu_m\tilde{Ξ}_{R}$; and the minimal coupling replaces $\tilde\nabla_\Phi$ by $D = \tilde\nabla_\Phi +2\pi i\,q\tilde{A}_{\Phi}$, acting by left multiplication.
 
 ### The Dirac Equation at a Potential Step
 
@@ -162,7 +164,7 @@ The conventions are those of the companion articles. The algebra is $\mathbb{B} 
 A static electrostatic potential $\xi(x)$ is the time component of the four-potential, $\tilde{A}_{\Phi} = i\,a'_te_t$ in the corpus's convention for the potential biquaternion, with no magnetic part. Inserted into the minimal-coupling prescription of the companion article, the covariant derivative is
 
 $$
-D = \tilde\nabla_\Phi +2\pi i\,ϙ\tilde{A}_{\Phi} = \tilde\nabla_\Phi +2\pi i\,ϙ\cdot i\,a'_te_t = \tilde\nabla_\Phi -2\pi ϙ\,a'_{t}e_t .
+D = \tilde\nabla_\Phi +2\pi i\,q\tilde{A}_{\Phi} = \tilde\nabla_\Phi +2\pi i\,q\cdot i\,a'_te_t = \tilde\nabla_\Phi -2\pi q\,a'_{t}e_t .
 $$
 
 The added term is a **central scalar multiple of $e_t$**. This is the algebraic statement that an electrostatic potential couples to the scalar slot and not to the state module: it cannot rotate, mix or relatively phase the two chiral components of the field. The one-dimensional-scattering article makes the same point for the Schrödinger case, and the mechanism is identical here.
@@ -170,7 +172,7 @@ The added term is a **central scalar multiple of $e_t$**. This is the algebraic 
 A **step** is the potential
 
 $$
-ϙ\xi(x) = V_0\,\mathrm{H}_{\mathrm{hvs}}(x),
+q\xi(x) = V_0\,\mathrm{H}_{\mathrm{hvs}}(x),
 $$
 
 constant on each half-line and discontinuous at $x = 0$, with $V_0 > 0$ for a barrier that repels the electron. On each half-line the covariant derivative is a constant-shift of the gradient, so the equation has plane-wave solutions there and the problem reduces to matching across $x = 0$.
@@ -277,7 +279,7 @@ $$
 whose two roots $\omega =2\pi  \pm\sqrt{k^{2} +m^{2}}$ are the two frequency branches of the parent: the particle and the antiparticle. Under the central shift the covariant wave biquaternion acquires the constant shift from the potential, and the on-shell condition reads, on each half-line, the same relation with the frequency measured from the local potential. On the incident side the incident wave lies on the positive root. On the far side of a Klein step the same wave has $E - V_0 < -m$, so it lies on the **negative root** of the local mass shell. The step has taken the propagating branch and exchanged it with its conjugate:
 
 $$
-\boxed{\;\omega \;\longmapsto\; \omega -2\pi ϙ\,\xi \quad\text{with}\quad  \omega -2\pi ϙ\,\xi < 0\;}.
+\boxed{\;\omega \;\longmapsto\; \omega -2\pi q\,\xi \quad\text{with}\quad  \omega -2\pi q\,\xi < 0\;}.
 $$
 
 This is the algebraic content of the phrase "the far side is reached by an antiparticle". The exchange of the two roots is the same operation that the corpus's conjugation articles study as charge conjugation and the real structure $\flat$; here it is produced not by conjugation of the field but by a central shift of the momentum, which is why the framework can describe it without leaving the algebra. What the framework cannot do is change the particle number; that is the second-quantized statement, and it belongs to the companion articles on the Dirac sea and on pair creation. Here $\nu_{\Phi}=p$ is the momentum wave number.
@@ -286,7 +288,7 @@ This is the algebraic content of the phrase "the far side is reached by an antip
 
 **The step and the well are one mechanism.** In the step the exchanged branch belongs to a scattering state, and the pair it signals leaves the step for infinity. Confine the strong-potential region instead, and the exchange becomes a statement about a **bound level**: the level descends as the well deepens, and at a definite depth it reaches the lower edge of the gap, $E=-m$. That depth is exact and elementary, and it is the one-particle face of the threshold computed here. The second-quantized reading, including the charged vacuum that the emission leaves behind, is that of *Pair Creation in a Bounded Region in Biquaternionic Form*; here only the level is computed.
 
-**The well and its two conditions.** Take $ϙ\xi(r_x)=-V_0$ for $\lvert r_x\rvert<L/2$ and zero outside, and write $a=L/2$. On each region the reduced pair of §*Reduction along one axis* holds with $E\to E+V_0$ inside the well, so the solution is oscillatory there with the wave number $2\pi\nu_{\Phi,\mathrm{w}}=2\pi \sqrt{(E+V_0)^{2}-m^{2}} $ and evanescent outside with the decay constant $2\pi\nu_{\Phi,\mathrm{ev}}=2\pi \sqrt{m^{2}-E^{2}} $. Continuity of the ratio of the two components at the wall gives, for the even and the odd solution,
+**The well and its two conditions.** Take $q\xi(r_x)=-V_0$ for $\lvert r_x\rvert<L/2$ and zero outside, and write $a=L/2$. On each region the reduced pair of §*Reduction along one axis* holds with $E\to E+V_0$ inside the well, so the solution is oscillatory there with the wave number $2\pi\nu_{\Phi,\mathrm{w}}=2\pi \sqrt{(E+V_0)^{2}-m^{2}} $ and evanescent outside with the decay constant $2\pi\nu_{\Phi,\mathrm{ev}}=2\pi \sqrt{m^{2}-E^{2}} $. Continuity of the ratio of the two components at the wall gives, for the even and the odd solution,
 
 $$
 \frac{\nu_{\Phi,\mathrm{ev}}}{E+m}=\frac{\nu_{\Phi,\mathrm{w}}\tan(\nu_{\Phi,\mathrm{w}}a)}{E+V_0+m},
@@ -418,9 +420,9 @@ The biquaternion framework transcribes these equations exactly and locates two s
 | $\mathbb{B} = \mathbb{C}\otimes_\mathbb{R}\mathbb{H}$ | Biquaternion algebra |
 | $e_t = 1, \vec e_x, \vec e_y, \vec e_z$ | Quaternion basis, $\vec e_{\imath}^2 = -e_t$ |
 | $\tilde\nabla_\Phi = e_t\partial/\partial R_t + \sum_{\imath\in\{x,y,z\}}\vec e_{\imath}\,\partial/\partial R_{\imath}$ | Biquaternionic gradient |
-| $D = \tilde\nabla_\Phi +2\pi i\,ϙ\tilde{A}_{\Phi}$ | Covariant derivative (minimal coupling) |
+| $D = \tilde\nabla_\Phi +2\pi i\,q\tilde{A}_{\Phi}$ | Covariant derivative (minimal coupling) |
 | $\tilde{A}_{\Phi} = i\,a'_te_t$ | Electrostatic potential biquaternion |
-| $V_0$, $ϙ\xi(x) = V_0\mathrm{H}_{\mathrm{hvs}}(x)$ | Step height and potential energy |
+| $V_0$, $q\xi(x) = V_0\mathrm{H}_{\mathrm{hvs}}(x)$ | Step height and potential energy |
 | $E$, $\nu_{\Phi}$, $\nu_{\Phi,2}$ | Energy, incident momentum, transmitted momentum |
 | $\alpha = \sqrt{(E - m)/(E + m)}$ | Incident-side spinor parameter |
 | $\beta = \sqrt{(V_0 - E - m)/(V_0 - E + m)}$ | Far-side spinor parameter |

@@ -1,5 +1,8 @@
 # __The Electroweak Symmetry Group and the Hypercharge Assignment: The Group and the Derived $Y$__ (simplified)
 
+**Coupling convention.** The corpus unrationalized charges satisfy $e^2=\alpha_u$ and $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$; the rationalized amplitude couplings used in the mass, decay, vertex and gauge-self-interaction displays are $\hat e=2\sqrt2\pi e$, $\hat g=2\sqrt2\pi g$, $\hat g_{\mathrm Y}=2\sqrt2\pi g_{\mathrm Y}$, so $\hat e=\hat g\sin\theta_W=\hat g_{\mathrm Y}\cos\theta_W$.
+
+
 ----> <a href="../articles_physics/the-electroweak-symmetry-group-and-the-hypercharge-assignment-the-group-and-the-derived-y.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
@@ -38,7 +41,7 @@ For a check of the direction of the statements, read the full article's Calculat
 
 ## Five-Sentence Summary
 
-The Electroweak Model is governed by $\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$. Electric charge is $Q=T_3+Y$. The hypercharge values follow from anomaly cancellation with the colour multiplicity three on quarks. Deleting the quarks would leave an anomalous theory, so the quark rows cannot be removed. Spontaneous breaking leaves the photon and gives the $W^\pm$ and $Z$ their masses through $\tan\theta_W=g_{\mathrm Y}/g$.
+The Electroweak Model is governed by $\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$. Electric charge is $Q=T_3+Y$. The hypercharge values follow from anomaly cancellation with the colour multiplicity three on quarks. Deleting the quarks would leave an anomalous theory, so the quark rows cannot be removed. Spontaneous breaking leaves the photon and gives the $W_{\pm}$ and $Z$ their masses through $\tan\theta_W=g_{\mathrm Y}/g$.
 
 ## One-Sentence Version
 

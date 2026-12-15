@@ -16,7 +16,7 @@
 **The diagram.** A fermion circling a loop with two external gauge legs. Its value is
 
 $$
-i\Pi_{\mu\nu,ab}(q)=-\int\frac{d^{d}k}{(2\pi)^{d}}\operatorname{tr}\left[(giL_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}t_{a})\frac{im-\sum_{\rho}k_{\rho}L_{e_{\rho}}R_{\vec e_{\mathrm{spt}(\rho)}}}{k^{2}-m^{2}}(giL_{e_{\nu}}R_{\vec e_{\mathrm{spt}(\nu)}}t_{b})\frac{im-\sum_{\rho}(k+q)_{\rho}L_{e_{\rho}}R_{\vec e_{\mathrm{spt}(\rho)}}}{(k+q)^{2}-m^{2}}\right],
+i\Pi_{\mu\nu,ab}(q)=-\int d^{d}k\,\operatorname{tr}\left[(giL_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}t_{a})\frac{im-\sum_{\rho}k_{\rho}L_{e_{\rho}}R_{\vec e_{\mathrm{spt}(\rho)}}}{k^{2}-m^{2}}(giL_{e_{\nu}}R_{\vec e_{\mathrm{spt}(\nu)}}t_{b})\frac{im-\sum_{\rho}(k+q)_{\rho}L_{e_{\rho}}R_{\vec e_{\mathrm{spt}(\rho)}}}{(k+q)^{2}-m^{2}}\right],
 $$
 
 and the three factors in it are the whole computation:
@@ -38,7 +38,7 @@ in the normalisation of [the vacuum-polarization article](the-vacuum-polarizatio
 **Where the numbers in $\frac43$ come from.** Three ingredients, and no more. The numerator's Dirac trace produces $2k_{\mu}k_{\nu}-(g^{-1})_{\mu\nu}k^{2}$ times $4$. The $d$-dimensional tensor integral replaces $k_{\mu}k_{\nu}$ by $\frac{1}{d}(g^{-1})_{\mu\nu}k^{2}$, so the trace's $4$ meets the integral's $1/d=\frac14$ and the momentum dependence collapses onto $(g^{-1})_{\mu\nu}$:
 
 $$
-\int\frac{d^{d}k}{(2\pi)^{d}}\frac{k_{\mu}k_{\nu}}{\left(k^{2}-\Delta\right)^{2}}
+\int d^{d}k\,\frac{k_{\mu}k_{\nu}}{\left(k^{2}-\Delta\right)^{2}}
 =\frac{i}{(4\pi)^{2}}\frac{(g^{-1})_{\mu\nu}}{4}\left(\frac{2}{\bar\epsilon}+\ldots\right).
 $$
 

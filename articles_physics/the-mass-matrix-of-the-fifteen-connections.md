@@ -3,6 +3,8 @@
 ----> <a href="../articles_physics_simplified/the-mass-matrix-of-the-fifteen-connections_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
+**Model coupling normalization.** The primordial and left–right model couplings $g_4$, $g_L$ and $g_R$ are rationalized amplitude gauge couplings, with $\alpha_i=g_i^{2}/(4\pi)$ (the same convention as QCD's $\alpha_s=g_s^{2}/(4\pi)$). They are distinct from the corpus unrationalized electromagnetic charge symbols $e,g,g_{\mathrm Y}$ and therefore do not take the hat used in the Standard Model amplitude conversion; every mass display using $g_4$, $g_L$ or $g_R$ is already in this model amplitude normalization.
+
 ## Introduction
 
 The model fixing conditions fifteen directions, and the matrix that gives them mass has two blocks. The kernel's nine directions stay massless — $\mathfrak{u}(3)$, one object, not an octet beside an abelian direction;

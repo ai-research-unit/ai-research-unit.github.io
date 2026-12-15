@@ -1,5 +1,6 @@
 # __The Trace Anomaly: The Same Coefficient Read as a Quantum Trace (simplified)__
 
+
 ----> <a href="../articles_physics/the-trace-anomaly-the-same-coefficient-read-as-a-quantum-trace.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 

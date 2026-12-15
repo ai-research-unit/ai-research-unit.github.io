@@ -10,7 +10,7 @@
 ### 1. Two diagrams, one amplitude
 
 $$
-i\Pi_{\mu\nu,ab}=\int\frac{d^{d}k}{(2\pi)^{d}}\frac{\left[ig(2k+q)_{\mu}t_{a}\right]\left[ig(2k+q)_{\nu}t_{b}\right]}{k^{2}(k+q)^{2}}+\int\frac{d^{d}k}{(2\pi)^{d}}\frac{2ig^{2}(g^{-1})_{\mu\nu}T_R\delta_{ab}}{k^{2}} .
+i\Pi_{\mu\nu,ab}=\int d^{d}k\,\frac{\left[ig(2k+q)_{\mu}t_{a}\right]\left[ig(2k+q)_{\nu}t_{b}\right]}{k^{2}(k+q)^{2}}+\int d^{d}k\,\frac{2ig^{2}(g^{-1})_{\mu\nu}T_R\delta_{ab}}{k^{2}} .
 $$
 
 The loop's $(ig)^{2}=-g^{2}$ and there is no closed-loop minus: the prefactor is the fermion's, so the coefficients differ only by the numerator.

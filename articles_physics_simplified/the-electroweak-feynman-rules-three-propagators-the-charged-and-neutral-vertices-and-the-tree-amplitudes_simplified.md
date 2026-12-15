@@ -1,9 +1,12 @@
 # __The Electroweak Feynman Rules: Three Propagators, the Charged and Neutral Vertices and the Tree Amplitudes__ (simplified)
 
+**Coupling convention.** The corpus unrationalized charges satisfy $e^2=\alpha_u$ and $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$; the rationalized amplitude couplings used in the mass, decay, vertex and gauge-self-interaction displays are $\hat e=2\sqrt2\pi e$, $\hat g=2\sqrt2\pi g$, $\hat g_{\mathrm Y}=2\sqrt2\pi g_{\mathrm Y}$, so $\hat e=\hat g\sin\theta_W=\hat g_{\mathrm Y}\cos\theta_W$.
+
+
 ----> <a href="../articles_physics/the-electroweak-feynman-rules-three-propagators-the-charged-and-neutral-vertices-and-the-tree-amplitudes.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** The Feynman rules consist of three vector propagators (photon, $Z$, $W^\pm$), fermion and scalar propagators, and electromagnetic, neutral-current, charged-current, Higgs and gauge self-interaction vertices, with factor three on quark sums and no colour vertex.
+**Claim.** The Feynman rules consist of three vector propagators (photon, $Z$, $W_{\pm}$), fermion and scalar propagators, and electromagnetic, neutral-current, charged-current, Higgs and gauge self-interaction vertices, with factor three on quark sums and no colour vertex.
 
 ## The Load-Bearing Ideas
 
@@ -25,7 +28,7 @@ The following relations are the exact ones preserved from the full article; they
 | gauge content | four connections $W_{1},W_{2},W_{3},B$; twelve species; one doublet |
 | colour | multiplicity $3$ on quark sums only; no colour connection |
 | parameter count | $17=4+9+4$ in the broken basis |
-| Three vector propagators: photon, $Z$, $W^\pm$; fermion, scalar and ghost propagators complete the set. | preserved relation |
+| Three vector propagators: photon, $Z$, $W_{\pm}$; fermion, scalar and ghost propagators complete the set. | preserved relation |
 | Vertices: $eQ$, $Z$ with $g_V=T_3-2Qs_W^2$ and $g_A=T_3$, $W$ with $g/\sqrt2$ and $V_{\mathrm{CKM}}$, Higgs–fermion $m_f/v$, Higgs–vector masses. | preserved relation |
 | Quark lines carry factor $3$ in sums; no colour vertex or colour propagator. | preserved relation |
 
@@ -46,4 +49,4 @@ The electroweak Feynman rules are photon, $Z$ and $W$ propagators with electroma
 
 ## What This Simplification Omits
 
-It omits the explicit propagator denominators, the vertex table, the detailed amplitude expressions, the unitarity discussion of $e^+e^-\to W^+W^-$, and the cross-links to the generating-functional, tree-amplitude and one-loop articles.
+It omits the explicit propagator denominators, the vertex table, the detailed amplitude expressions, the unitarity discussion of $e_{+}e_{-}\to W_{+}W_{-}$, and the cross-links to the generating-functional, tree-amplitude and one-loop articles.

@@ -1,5 +1,8 @@
 # __The Sphaleron in the Bosonic Electroweak Model: The Barrier Without Fermions__
 
+**Coupling convention.** The corpus unrationalized charges satisfy $e^2=\alpha_u$ and $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$. The rationalized amplitude couplings used in the mass, decay, vertex and gauge-self-interaction displays are $\hat e=2\sqrt2\pi e$, $\hat g=2\sqrt2\pi g$, $\hat g_{\mathrm Y}=2\sqrt2\pi g_{\mathrm Y}$, with $\hat e=\hat g\sin\theta_W=\hat g_{\mathrm Y}\cos\theta_W$. At $M_Z$: $e=0.03527$, $g=0.07335$, $g_{\mathrm Y}=0.04022$ and $\hat e=0.31339$, $\hat g=0.65174$, $\hat g_{\mathrm Y}=0.35742$.
+
+
 ----> <a href="../articles_physics_simplified/the-sphaleron-in-the-bosonic-electroweak-model-the-barrier-without-fermions_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
@@ -75,7 +78,7 @@ $$
 
 In Euclidean four-dimensional spacetime the transitions between adjacent winding sectors are instantons; in real time, at finite temperature, the corresponding transition passes over a static energy barrier. The sphaleron is the lowest saddle of the static Yang–Mills–Higgs energy functional on the path between two vacua whose $\mathrm{SU}(2)_L$ Chern–Simons numbers differ by one. It is not a solution in the sense of a stable particle; it is a critical point of the energy with one unstable direction.
 
-The Higgs field is essential to the existence of the finite-energy saddle in the broken phase. In the unbroken theory the sphaleron is absent or has zero scale; the scalar vacuum expectation value sets the size of the configuration and the barrier height. In the bosonic electroweak model the scalar doublet has the standard potential $V=-\mu^2H^\dagger H+\lambda(H^\dagger H)^2$, and after breaking the vector masses are $M_W=gv/2$ and $M_Z=\sqrt{g^2+g_{\mathrm Y}^2}v/2$. The sphaleron energy is of order $v/g$, which in the original Planck units is of order $10^{-16}$; it is a semiclassical configuration at an energy scale far above the vector and Higgs masses but far below the Planck scale.
+The Higgs field is essential to the existence of the finite-energy saddle in the broken phase. In the unbroken theory the sphaleron is absent or has zero scale; the scalar vacuum expectation value sets the size of the configuration and the barrier height. In the bosonic electroweak model the scalar doublet has the standard potential $V=-\mu^2H^\dagger H+\lambda(H^\dagger H)^2$, and after breaking the vector masses are $M_W=\hat g\,v/2$ and $M_Z=\sqrt{\hat g^2+\hat g_{\mathrm Y}^2}\,v/2$. The sphaleron energy is of order $v/g$, which in the original Planck units is of order $10^{-16}$; it is a semiclassical configuration at an energy scale far above the vector and Higgs masses but far below the Planck scale.
 
 ## The Ansatz and the Reduced Energy
 

@@ -1,4 +1,6 @@
 # __Exercise: The Retarded Potentials and the Green's Function__
+**Charge convention.** Charges are dimensionless Original Planck charges with $\epsilon_0=1$; the elementary charge magnitude is $e^{2}=\alpha_u=1/861.023$, the Coulomb potential is $e/r$, the force is $e_1e_2/r^2$, and the electron carries $-e$. The charge/coupling letter $q$ is signed as stated on the page: $q=Qe$ where the page uses the electric-charge sign, and $q=-Qe$ where it uses the opposite coupling sign.
+
 
 ----> <a href="../articles_physics_simplified/exercise-the-retarded-potentials-and-the-greens-function_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
@@ -7,7 +9,7 @@
 
 This is an exercise in the electromagnetism series. It takes the wave equation for the potential biquaternion that *Maxwell's Equations in the Biquaternionic Formulation* states in the Lorenz fixing condition, and it constructs, verifies, and uses the Green's function that solves that equation. The parent states the potential equation and refers the reader to the standard references for the kernel's precise form; the retarded kernel $G_{\Box,\Phi} = \frac{1}{4\pi R}\,\delta(r'_t - R)$ and the retarded convolution are stated, but not derived, in the companion article *Radiation from Accelerated Charges in Biquaternionic Form*, which uses the same kernel and says so explicitly — "We do not re-derive this structure; we only specialize it." This exercise supplies the missing derivation, checks the kernel on cases that did not suggest it, and states the boundary condition that selects the retarded kernel over the advanced one. It is the first step of the series that is purely about the *inverse* of the wave operator: the object that turns a source into a field.
 
-**What is assumed.** The algebra, the sectors, the conjugations, the gradient and the d'Alembertian are those of *Algebra and Element Conventions*, *Operator and Calculus Conventions* and *Frame and Metric Conventions*, and none is restated here. The potential biquaternion $\tilde{A}_{\Phi} = i\,a'_te_t + \vec A$; the four-current $\tilde J_{\Phi} = ic\rho\,e_t + \vec J$, whose normalised form is $Z\,\tilde J_{\Phi} = \frac{i\rho}{\epsilon}e_t + Z\,\vec J$; the Lorenz-potential wave equation $\Box_\Phi\tilde{A}_{\Phi} = -\mu\tilde J_{\Phi}$; the field-strength biquaternion $\tilde{F} = i\vec E - c\vec B$; the medium speed $c = 1/\sqrt{\epsilon\mu}$. Throughout, $c$ is the speed of light in the medium and $\vec v$ is reserved for particle and frame velocities.
+**What is assumed.** The algebra, the sectors, the conjugations, the gradient and the d'Alembertian are those of *Algebra and Element Conventions*, *Operator and Calculus Conventions* and *Frame and Metric Conventions*, and none is restated here. The potential biquaternion $\tilde{A}_{\Phi} = i\,a'_te_t + \vec A$; the four-current $\tilde J_{\Phi} = ic\rho\,e_t + \vec J$, whose normalised form is $Z\,\tilde J_{\Phi} = \frac{i\rho}{\epsilon}e_t + Z\,\vec J$; the Lorenz-potential wave equation $\Box_\Phi\tilde{A}_{\Phi} = -4\pi\mu\tilde J_{\Phi}$; the field-strength biquaternion $\tilde{F} = i\vec E - c\vec B$; the medium speed $c = 1/\sqrt{\epsilon\mu}$. Throughout, $c$ is the speed of light in the medium and $\vec v$ is reserved for particle and frame velocities.
 
 **What is to be shown.** Five things. (1) The wave operator, its defining equation for the Green's function, and the convolution that solves the potential equation. (2) The retarded kernel $G_{\mathrm{ret}} = \frac{1}{4\pi R}\delta(r'_t - R)$, derived from the light-cone delta with its Jacobian, and verified by applying $\Box_\Phi$ to it. (3) That the advanced kernel solves the same equation, so the retarded choice is a *boundary condition*, not an algebraic consequence. (4) The retarded potentials $\xi_{\mathrm{scp}}$ and $\vec A$ obtained by convolving the kernel with the source, together with the automatic Lorenz fixing condition. (5) The static limit, which reproduces the Coulomb and Biot–Savart solutions and matches the parent's static result. Each problem is stated and solved in full, and the exercise closes by naming what the parent does not establish.
 
@@ -15,23 +17,23 @@ This is an exercise in the electromagnetism series. It takes the wave equation f
 $$
 \boxed{\;G_{\mathrm{ret}}(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z,r'_t) = \frac{1}{4\pi R}\,\delta\!\left(r'_t - R\right), \qquad \Box_\Phi\,G_{\mathrm{ret}} = -\delta(r'_t)\,\delta^{(3)}(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z)\;}
 $$
-and the retarded solution of the potential equation $\Box_\Phi\tilde{A}_{\Phi} = -\mu\tilde J_{\Phi}$ is
+and the retarded solution of the potential equation $\Box_\Phi\tilde{A}_{\Phi} = -4\pi\mu\tilde J_{\Phi}$ is
 $$
-\boxed{\;\tilde{A}_{\Phi}(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z,r'_t) = \frac{\mu}{4\pi}\int \frac{\tilde J_{\Phi}(\vec y,\,r'_t - R)}{R}\,d^3y,
+\boxed{\;\tilde{A}_{\Phi}(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z,r'_t) = \mu\int \frac{\tilde J_{\Phi}(\vec y,\,r'_t - R)}{R}\,d^3y,
 \qquad R = |r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z - \vec y|\;},
 $$
 whose scalar and vector parts are the standard retarded potentials
 $$
 \xi_{\mathrm{scp}} = \frac{1}{\epsilon}\int \frac{\rho(\vec y,\,r'_t - R)}{R}\,d^3y,
 \qquad
-\vec A = \frac{\mu}{4\pi}\int \frac{\vec J(\vec y,\,r'_t - R)}{R}\,d^3y .
+\vec A = \mu\int \frac{\vec J(\vec y,\,r'_t - R)}{R}\,d^3y .
 $$
 
 ## The Problem
 
 The parent fixes the potential wave equation in the Lorenz fixing condition,
 $$
-\Box_\Phi\tilde{A}_{\Phi} = -\mu\tilde J_{\Phi}, \qquad \tilde J_{\Phi} = ic\rho\,e_t + \vec J,
+\Box_\Phi\tilde{A}_{\Phi} = -4\pi\mu\tilde J_{\Phi}, \qquad \tilde J_{\Phi} = ic\rho\,e_t + \vec J,
 $$
 and the companion article observes that "the physically correct solution is the retarded one, built by convolution over the past light cone," displaying the kernel and the convolution but leaving the derivation to the standard references. An exercise built on a parent tests it: the task here is to *construct* the kernel from the operator, to *verify* it by applying the operator, and to *use* it to obtain the retarded potentials.
 
@@ -45,7 +47,7 @@ Two points of discipline are kept in view. Every displayed formula is applied to
 
 ## Problem 1: The Wave Operator and the Defining Equation
 
-**Statement.** (a) Show that with $\partial/\partial R_t = -i\partial/\partial r'_t$ the d'Alembertian $\Box_\Phi = \partial^2/\partial R_t^2 + \Delta_\Phi$ is the wave operator $\Delta_\Phi - \partial^2/\partial {r'_{t}}^2$, and identify its symbol. (b) State the defining equation for the Green's function $G(\tilde{Q})$ and explain the sign. (c) Show that if $G$ satisfies it, then the convolution $\tilde{A}_{\Phi}(\tilde{Q}) = \mu\int G(\tilde{Q} - \tilde{R}_{\Phi,2})\tilde J_{\Phi}(\tilde{R}_{\Phi,2})\,d^3y\,dr'_{t,2}$ solves the potential equation $\Box_\Phi\tilde{A}_{\Phi} = -\mu\tilde J_{\Phi}$.
+**Statement.** (a) Show that with $\partial/\partial R_t = -i\partial/\partial r'_t$ the d'Alembertian $\Box_\Phi = \partial^2/\partial R_t^2 + \Delta_\Phi$ is the wave operator $\Delta_\Phi - \partial^2/\partial {r'_{t}}^2$, and identify its symbol. (b) State the defining equation for the Green's function $G(\tilde{Q})$ and explain the sign. (c) Show that if $G$ satisfies it, then the convolution $\tilde{A}_{\Phi}(\tilde{Q}) = 4\pi\mu\int G(\tilde{Q} - \tilde{R}_{\Phi,2})\tilde J_{\Phi}(\tilde{R}_{\Phi,2})\,d^3y\,dr'_{t,2}$ solves the potential equation $\Box_\Phi\tilde{A}_{\Phi} = -4\pi\mu\tilde J_{\Phi}$.
 
 **Solution.** (a) Since $\partial/\partial R_t = -i\partial/\partial r'_t = -i\partial/\partial r'_t$,
 $$
@@ -64,14 +66,14 @@ $$
 \qquad
 \delta^{(4)}(\tilde{Q}) = \delta(r'_t)\,\delta^{(3)}(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z),
 $$
-with the physical measure $d^3y\,dr'_{t,2}$ for the convolution (the parent writes $d^4R_2$ for the four-dimensional volume element; the constant conventions relating the four-dimensional delta, the volume element, and the kernel are fixed here once and for all by using $d^3y\,dr'_{t,2}$). The minus sign is not free: the potential equation carries $-\mu\tilde J_{\Phi}$ on the right, so a kernel with $\Box_\Phi G = -\delta^{(4)}$ gives that sign directly. With $\Box_\Phi G = +\delta^{(4)}$ one would have to insert a compensating minus in the convolution; we fix both once by the convention above.
+with the physical measure $d^3y\,dr'_{t,2}$ for the convolution (the parent writes $d^4R_2$ for the four-dimensional volume element; the constant conventions relating the four-dimensional delta, the volume element, and the kernel are fixed here once and for all by using $d^3y\,dr'_{t,2}$). The minus sign is not free: the potential equation carries $-4\pi\mu\tilde J_{\Phi}$ on the right, so a kernel with $\Box_\Phi G = -\delta^{(4)}$ gives that sign directly. With $\Box_\Phi G = +\delta^{(4)}$ one would have to insert a compensating minus in the convolution; we fix both once by the convention above.
 
 (c) Differentiation under the convolution integral gives
 $$
 \Box_\Phi\tilde{A}_{\Phi}(\tilde{Q})
-= \mu\int \Box_\Phi G(\tilde{Q} - \tilde{R}_{\Phi,2})\,\tilde J_{\Phi}(\tilde{R}_{\Phi,2})\,d^3y\,dr'_{t,2}
-= \mu\int \bigl(-\delta^{(4)}(\tilde{Q} - \tilde{R}_{\Phi,2})\bigr)\tilde J_{\Phi}(\tilde{R}_{\Phi,2})\,d^3y\,dr'_{t,2}
-= -\mu\,\tilde J_{\Phi}(\tilde{Q}),
+= 4\pi\mu\int \Box_\Phi G(\tilde{Q} - \tilde{R}_{\Phi,2})\,\tilde J_{\Phi}(\tilde{R}_{\Phi,2})\,d^3y\,dr'_{t,2}
+= 4\pi\mu\int \bigl(-\delta^{(4)}(\tilde{Q} - \tilde{R}_{\Phi,2})\bigr)\tilde J_{\Phi}(\tilde{R}_{\Phi,2})\,d^3y\,dr'_{t,2}
+= -4\pi\mu\,\tilde J_{\Phi}(\tilde{Q}),
 $$
 where in the last step the delta picks out $\tilde{R}_{\Phi,2} = \tilde{Q}$. The derivative acts only on $G$, because $\tilde J_{\Phi}$ does not depend on $\tilde{Q}$; equivalently $\Box_\Phi G(\tilde{Q}-\tilde{R}_{\Phi,2}) = \Box_\Phi G(\tilde{Q}-\tilde{R}_{\Phi,2})$, which is the statement that the operator has constant coefficients and is translation invariant. This is the convolution property that makes a Green's function useful: once $G$ is known, every source is solved by one integral.
 
@@ -195,25 +197,25 @@ The exercise's answer to "why is the physically relevant Green's function the re
 
 ## Problem 4: The Retarded Potentials from the Green's Function
 
-**Statement.** (a) Substitute the retarded kernel into the convolution and perform the time integral to obtain $\tilde{A}_{\Phi}(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z,r'_t) = \frac{\mu}{4\pi}\int \frac{\tilde J_{\Phi}(\vec y,\,r'_t - R)}{R}\,d^3y$. (b) Extract the scalar and vector parts and confirm the standard retarded potentials, using $\mu c^2 = 1/\epsilon$. (c) Show that the retarded solution is automatically in the Lorenz fixing condition whenever the charge is conserved.
+**Statement.** (a) Substitute the retarded kernel into the convolution and perform the time integral to obtain $\tilde{A}_{\Phi}(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z,r'_t) = \mu\int \frac{\tilde J_{\Phi}(\vec y,\,r'_t - R)}{R}\,d^3y$. (b) Extract the scalar and vector parts and confirm the standard retarded potentials, using $\mu c^2 = 1/\epsilon$. (c) Show that the retarded solution is automatically in the Lorenz fixing condition whenever the charge is conserved.
 
 **Solution. (a) The retarded convolution.** With $G_{\mathrm{ret}}(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z-\vec y,\,r'_t-r'_{t,2}) = \frac{1}{4\pi R}\delta(r'_t - r'_{t,2} - R)$ and $R = |r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z-\vec y|$,
 $$
 \tilde{A}_{\Phi}(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z,r'_t)
-= \mu\int \frac{\delta\!\left(r'_t - r'_{t,2} - R\right)}{4\pi R}\,\tilde J_{\Phi}(\vec y,r'_{t,2})\,d^3y\,dr'_{t,2}
-= \frac{\mu}{4\pi}\int \frac{\tilde J_{\Phi}(\vec y,\,r'_t - R)}{R}\,d^3y
+= 4\pi\mu\int \frac{\delta\!\left(r'_t - r'_{t,2} - R\right)}{4\pi R}\,\tilde J_{\Phi}(\vec y,r'_{t,2})\,d^3y\,dr'_{t,2}
+= \mu\int \frac{\tilde J_{\Phi}(\vec y,\,r'_t - R)}{R}\,d^3y
 $$
 the $r'_{t,2}$ integral having been performed against the delta. Every source contribution is evaluated at its own *retarded time* $r'_t - R$: the field at $(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z,r'_t)$ is assembled from sources on the past light cone of that event, exactly as the causality condition requires. This is the biquaternionic form of the retarded solution, and it is the object the companion radiation article specializes to a point charge.
 
 **(b) The component potentials.** The four-current is $\tilde J_{\Phi} = ic\rho\,e_t + \vec J$, with scalar part $ic\rho$ and vector part $\vec J$. The scalar part of $\tilde{A}_{\Phi}$ is $A_0 = i\,a'_t$, so
 $$
-i\,a'_t = \frac{\mu}{4\pi}\int\frac{ic\,\rho_{\mathrm{ret}}}{R}\,d^3y
+i\,a'_t = \mu\int\frac{ic\,\rho_{\mathrm{ret}}}{R}\,d^3y
 \;\Longrightarrow\;
-\xi_{\mathrm{scp}} = \frac{\mu c^2}{4\pi}\int\frac{\rho_{\mathrm{ret}}}{R}\,d^3y = \frac{1}{\epsilon}\int\frac{\rho_{\mathrm{ret}}}{R}\,d^3y,
+\xi_{\mathrm{scp}} = \mu c^2\int\frac{\rho_{\mathrm{ret}}}{R}\,d^3y = \frac{1}{\epsilon}\int\frac{\rho_{\mathrm{ret}}}{R}\,d^3y,
 $$
 using $\mu c^2 = \mu/(\epsilon\mu) = 1/\epsilon$. The vector part is unchanged by the extraction,
 $$
-\vec A = \frac{\mu}{4\pi}\int \frac{\vec J_{\mathrm{ret}}}{R}\,d^3y ,
+\vec A = \mu\int \frac{\vec J_{\mathrm{ret}}}{R}\,d^3y ,
 $$
 where $\rho_{\mathrm{ret}} = \rho(\vec y, r'_t - R)$ and $\vec J_{\mathrm{ret}} = \vec J(\vec y, r'_t - R)$. These are the standard retarded potentials, obtained here from a single biquaternionic convolution rather than from four component equations.
 
@@ -223,7 +225,7 @@ A word on the two retarded-time Jacobians, because the exercise's first trap and
 $$
 S = \mathrm{Sc}\!\left((\tilde\nabla_\Phi)^{\natural}\tilde{A}_{\Phi}\right) = \partial/\partial R_t\,A_0 + \mathrm{div}\,\vec A = \frac{1}{c}\partial/\partial r'_t\,\xi_{\mathrm{scp}} + \mathrm{div}\,\vec A,
 $$
-which is the biquaternionic form of $\sum_{\imath}\partial A_{\imath}/\partial R_{\imath}$ and whose vanishing is the Lorenz condition. Since $\tilde{A}_{\Phi}$ solves $\Box_\Phi\tilde{A}_{\Phi} = -\mu\tilde J_{\Phi}$ and $\Box_\Phi = (\tilde\nabla_\Phi)^{\natural}\tilde\nabla_\Phi$, applying $(\tilde\nabla_\Phi)^{\natural}$ and taking the scalar part gives
+which is the biquaternionic form of $\sum_{\imath}\partial A_{\imath}/\partial R_{\imath}$ and whose vanishing is the Lorenz condition. Since $\tilde{A}_{\Phi}$ solves $\Box_\Phi\tilde{A}_{\Phi} = -4\pi\mu\tilde J_{\Phi}$ and $\Box_\Phi = (\tilde\nabla_\Phi)^{\natural}\tilde\nabla_\Phi$, applying $(\tilde\nabla_\Phi)^{\natural}$ and taking the scalar part gives
 $$
 \Box_\Phi S = \mathrm{Sc}\!\left((\tilde\nabla_\Phi)^{\natural}\,\Box_\Phi\tilde{A}_{\Phi}\right) = -\mu\,\mathrm{Sc}\!\left((\tilde\nabla_\Phi)^{\natural}\tilde J_{\Phi}\right) = -\mu\left(c\,\partial/\partial r'_t\,\rho + \mathrm{div}\,\vec J\right) = 0,
 $$
@@ -237,28 +239,28 @@ where the last equality is the conservation of charge, and where the derivatives
 $$
 \xi_{\mathrm{scp}}(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z) = \frac{1}{\epsilon}\int\frac{\rho(\vec y)}{R}\,d^3y,
 \qquad
-\vec A(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z) = \frac{\mu}{4\pi}\int\frac{\vec J(\vec y)}{R}\,d^3y,
+\vec A(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z) = \mu\int\frac{\vec J(\vec y)}{R}\,d^3y,
 \qquad R = |r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z-\vec y|.
 $$
 The kernel that was $\frac{\delta(r'_t-R)}{4\pi R}$ becomes the Newton kernel $\frac{1}{4\pi R}$ after the time integral, so the static potentials are the retarded ones with the source frozen.
 
 **(b) The static equations and the known solutions.** With $\partial/\partial r'_t \to 0$ the operator reduces to the Laplacian, $\Box_\Phi \to \Delta_\Phi$, and the identity $\Delta_\Phi\frac{1}{R} = -4\pi\delta^{(3)}(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z-\vec y)$ gives
 $$
-\Delta_\Phi\xi_{\mathrm{scp}} = \frac{1}{\epsilon}\int \rho(\vec y)\,\Delta_\Phi\frac{1}{R}\,d^3y = -\frac{1}{\epsilon}\int\rho(\vec y)\,\delta^{(3)}(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z-\vec y)\,d^3y = -\frac{\rho(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z)}{\epsilon},
+\Delta_\Phi\xi_{\mathrm{scp}} = \frac{1}{\epsilon}\int \rho(\vec y)\,\Delta_\Phi\frac{1}{R}\,d^3y = -\frac{4\pi}{\epsilon}\int\rho(\vec y)\,\delta^{(3)}(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z-\vec y)\,d^3y = -\frac{\rho(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z)}{\epsilon},
 $$
-and likewise $\Delta_\Phi\vec A = -\mu\vec J(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z)$; in biquaternion form $\Delta_\Phi\tilde{A}_{\Phi} = -\mu\tilde J_{\Phi}$, which is the static limit of $\Box_\Phi\tilde{A}_{\Phi} = -\mu\tilde J_{\Phi}$. For a point charge at the origin, $\rho = ϙ\,\delta^{(3)}(\vec y)$, so
+and likewise $\Delta_\Phi\vec A = -4\pi\mu\vec J(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z)$; in biquaternion form $\Delta_\Phi\tilde{A}_{\Phi} = -4\pi\mu\tilde J_{\Phi}$, which is the static limit of $\Box_\Phi\tilde{A}_{\Phi} = -4\pi\mu\tilde J_{\Phi}$. For a point charge at the origin, $\rho = q\,\delta^{(3)}(\vec y)$, so
 $$
-\boxed{\;\xi_{\mathrm{scp}} = \frac{ϙ}{\epsilon R},
+\boxed{\;\xi_{\mathrm{scp}} = \frac{q}{\epsilon R},
 \qquad
-\vec E = -\vec\nabla_\Phi\xi_{\mathrm{scp}} = \frac{ϙ\,\vec u_R}{\epsilon R^2},
+\vec E = -\vec\nabla_\Phi\xi_{\mathrm{scp}} = \frac{q\,\vec u_R}{\epsilon R^2},
 \qquad
-\tilde{F} = i\vec E = \frac{iϙ\,\vec u_R}{\epsilon\,R^2}\;}
+\tilde{F} = i\vec E = \frac{iq\,\vec u_R}{\epsilon\,R^2}\;}
 $$
 which is exactly the parent's static point-charge field; the retarded construction reproduces it as a limiting case. The parent reaches this field from the first-order static equation by taking the gradient of the Newton kernel; here the same field follows from the second-order potential equation, whose static solution is the Newton kernel itself, differentiated once to give $\vec E$. Both routes yield the same Coulomb field, and the retarded potentials supply the second-order route. For a steady current, starting from $\vec A$ and using $\vec\nabla_\Phi(1/R) = -\vec u_R/R^2$,
 $$
 \vec B = \vec\nabla_\Phi\times\vec A
-= \frac{\mu}{4\pi}\int \vec\nabla_\Phi\frac{1}{R}\times\vec J(\vec y)\,d^3y
-= \frac{\mu}{4\pi}\int \frac{\vec J(\vec y)\times\vec u_R}{R^2}\,d^3y,
+= \mu\int \vec\nabla_\Phi\frac{1}{R}\times\vec J(\vec y)\,d^3y
+= \mu\int \frac{\vec J(\vec y)\times\vec u_R}{R^2}\,d^3y,
 $$
 the Biot–Savart law (the sign is the standard one, with $\vec u_R$ pointing from the source to the field point). These are the exercise's independent checks: the retarded potentials, constructed from the light-cone kernel, reduce on time-independent sources to the two classical static solutions, which were known before the construction and were not used to build it.
 
@@ -274,7 +276,7 @@ The parent and its companion are correct where they are defined, and the derivat
 
 4. **The kernel is that of a constant, non-dispersive medium.** All of the above holds with $c = 1/\sqrt{\epsilon\mu}$ constant, i.e. for a homogeneous, non-dispersive medium. In a dispersive medium the operator is not local in time and the simple retarded kernel does not apply; in a medium whose parameters vary in space the operator has variable coefficients and the free kernel is only the first term of a geometric-optics expansion. The parent's local complex structure makes $c$ a field, and the form of the kernel in that setting is not settled here. This is a genuine gap, not a bookkeeping point.
 
-5. **The equivalence of the first- and second-order formulations is inherited, not re-derived.** The parent states that $\tilde\nabla_\Phi\tilde{F} = -Z\,\tilde{J}_{\Phi}$ and $\Box_\Phi\tilde{A}_{\Phi} = -\mu\tilde J_{\Phi}$ are equivalent in the Lorenz fixing condition while noting that $Z\,\tilde{J}_{\Phi}$ and $\tilde J_{\Phi}$ differ by the impedance factor $Z$. This exercise uses only the second-order equation, with $\tilde J_{\Phi} = ic\rho\,e_t + \vec J$, and verifies it directly against the retarded potentials and the static limit; it does not re-derive the mapping between the two source normalizations.
+5. **The equivalence of the first- and second-order formulations is inherited, not re-derived.** The parent states that $\tilde\nabla_\Phi\tilde{F} = -Z\,\tilde{J}_{\Phi}$ and $\Box_\Phi\tilde{A}_{\Phi} = -4\pi\mu\tilde J_{\Phi}$ are equivalent in the Lorenz fixing condition while noting that $Z\,\tilde{J}_{\Phi}$ and $\tilde J_{\Phi}$ differ by the impedance factor $Z$. This exercise uses only the second-order equation, with $\tilde J_{\Phi} = ic\rho\,e_t + \vec J$, and verifies it directly against the retarded potentials and the static limit; it does not re-derive the mapping between the two source normalizations.
 
 ## Further Problems
 
@@ -293,19 +295,19 @@ The parent and its companion are correct where they are defined, and the derivat
 ## Checks
 
 1. **The operator sign.** $\partial^2/\partial R_t^2=(-i\partial/\partial r'_t)^2=-\partial^2/\partial {r'_{t}}^2$, so $\Box_\Phi=\Delta_\Phi-\partial^2/\partial {r'_{t}}^2$ is hyperbolic, not elliptic.
-2. **The defining sign.** $\Box_\Phi G=-\delta^{(4)}$ is the convention that makes the convolution produce $-\mu\tilde J_{\Phi}$ with no compensating minus.
-3. **The convolution.** $\Box_\Phi\tilde A_{\Phi}=\mu\int(-\delta^{(4)}(\tilde Q-\tilde R_{\Phi,2}))\tilde J_{\Phi}\,d^3y\,dr'_{t,2}=-\mu\tilde J_{\Phi}(\tilde Q)$, the delta picking out $\tilde R_{\Phi,2}=\tilde Q$.
+2. **The defining sign.** $\Box_\Phi G=-\delta^{(4)}$ is the convention that makes the convolution produce $-4\pi\mu\tilde J_{\Phi}$ with no compensating minus.
+3. **The convolution.** $\Box_\Phi\tilde A_{\Phi}=4\pi\mu\int(-\delta^{(4)}(\tilde Q-\tilde R_{\Phi,2}))\tilde J_{\Phi}\,d^3y\,dr'_{t,2}=-4\pi\mu\tilde J_{\Phi}(\tilde Q)$, the delta picking out $\tilde R_{\Phi,2}=\tilde Q$.
 4. **The three radial identities.** For $g=r'_t-R$: $(\vec\nabla_\Phi g)^2=1$, $2\vec\nabla_\Phi(1/R)\cdot\nabla g+(1/R)\Delta_\Phi g=0$, $\Delta_\Phi(1/R)=-4\pi\delta^{(3)}$; the first kills the $d^2u/dg^2$ term, the second the $du/dg$ term.
 5. **The light-cone Jacobian.** At the future root of $r'^2-R^2$ the Jacobian is $|2r'|_{r'=R}=2R$, so $\delta(r'^2-R^2)=\delta(r'-R)/(2R)$ and $\tfrac{1}{2\pi}\mathrm{H}_{\mathrm{hvs}}\delta(r'^2-R^2)=\tfrac{1}{2\pi}\tfrac{1}{2R}\delta(r'-R)=\tfrac{1}{4\pi R}\delta(r'-R)=G_{\mathrm{ret}}$.
 6. **The advanced kernel.** $G_{\mathrm{adv}}=\delta(r'_t+R)/(4\pi R)$ solves the same equation, the Jacobian at $r'=-R$ again $2R$, with support on the past cone.
 7. **The homogeneous difference.** $\Box_\Phi(G_{\mathrm{ret}}-G_{\mathrm{adv}})=0$, so the defining equation admits an infinite family and the retarded kernel is a boundary condition, not an algebraic consequence.
 8. **The Fourier kernel.** $(\omega^{2}-|2\pi\vec\nu_\Phi|^2)G=-1$ gives $G(\vec\nu_\Phi,\omega)=1/(|\vec\nu_\Phi|^2-\omega^2)$.
 9. **The mode integral.** The retarded contour gives $(c/k)\sin(kr'_t)\mathrm{H}_{\mathrm{hvs}}(r'_t)$, and $\int_0^\infty\sin(kR)\sin(kr'_t)dk=(\pi/2)[\delta(r'_t-R)-\delta(r'_t+R)]$ with the past term discarded turns the angular integral into $G_{\mathrm{ret}}$, coefficient included.
-10. **The retarded potentials.** $\tilde A_{\Phi}=\mu\int\delta(r'_t-r'_{t,2}-R)\tilde J_{\Phi}(\vec y,r'_{t,2})/(4\pi R)\,d^3y\,dr'_{t,2}=(\mu/4\pi)\int\tilde J_{\Phi}(\vec y,r'_t-R)/R\,d^3y$.
-11. **The components.** $ia'_t=(\mu/4\pi)\int ic\rho_{\mathrm{ret}}/R\,d^3y$ gives $\xi_{\mathrm{scp}}=(\mu c^2/4\pi)\int\rho_{\mathrm{ret}}/R\,d^3y=(1/\epsilon)\int\rho_{\mathrm{ret}}/R\,d^3y$ since $\mu c^2=1/\epsilon$, and $\vec A=(\mu/4\pi)\int\vec J_{\mathrm{ret}}/R\,d^3y$.
+10. **The retarded potentials.** $\tilde A_{\Phi}=4\pi\mu\int\delta(r'_t-r'_{t,2}-R)\tilde J_{\Phi}(\vec y,r'_{t,2})/(4\pi R)\,d^3y\,dr'_{t,2}=\mu\int\tilde J_{\Phi}(\vec y,r'_t-R)/R\,d^3y$.
+11. **The components.** $ia'_t=\mu\int ic\rho_{\mathrm{ret}}/R\,d^3y$ gives $\xi_{\mathrm{scp}}=\mu c^2\int\rho_{\mathrm{ret}}/R\,d^3y=(1/\epsilon)\int\rho_{\mathrm{ret}}/R\,d^3y$ since $\mu c^2=1/\epsilon$, and $\vec A=\mu\int\vec J_{\mathrm{ret}}/R\,d^3y$.
 12. **The Lorenz condition.** $\Box_\Phi S=-\mu(c\,\partial\rho/\partial r'_t+\mathrm{div}\,\vec J)=0$ by conservation, and the retarded solution of $\Box_\Phi S=0$ with no incoming radiation is $S=0$.
-13. **The static limit.** $\Box_\Phi\to\Delta_\Phi$ with $\Delta_\Phi(1/R)=-4\pi\delta^{(3)}$ gives $\Delta_\Phi\xi_{\mathrm{scp}}=-\rho/\epsilon$; for $\rho=ϙ\delta^{(3)}$ this is $\xi_{\mathrm{scp}}=ϙ/(\epsilon R)$, $\vec E=-\vec\nabla_\Phi\xi_{\mathrm{scp}}=ϙ\vec u_R/(\epsilon R^2)$, $\tilde F=i\vec E$.
-14. **The Biot–Savart law.** $\vec\nabla_\Phi(1/R)=-\vec u_R/R^2$ gives $\vec B=(\mu/4\pi)\int\vec J\times\vec u_R/R^2\,d^3y$, the standard sign with $\vec u_R$ from source to field point.
+13. **The static limit.** $\Box_\Phi\to\Delta_\Phi$ with $\Delta_\Phi(1/R)=-4\pi\delta^{(3)}$ gives $\Delta_\Phi\xi_{\mathrm{scp}}=-4\pi\rho/\epsilon$; for $\rho=q\delta^{(3)}$ this is $\xi_{\mathrm{scp}}=q/(\epsilon R)$, $\vec E=-\vec\nabla_\Phi\xi_{\mathrm{scp}}=q\vec u_R/(\epsilon R^2)$, $\tilde F=i\vec E$.
+14. **The Biot–Savart law.** $\vec\nabla_\Phi(1/R)=-\vec u_R/R^2$ gives $\vec B=\mu\int\vec J\times\vec u_R/R^2\,d^3y$, the standard sign with $\vec u_R$ from source to field point.
 
 ## Summary
 
@@ -322,7 +324,7 @@ The defining equation does not select the kernel: the advanced kernel $\frac{1}{
 $$
 \boxed{\;\xi_{\mathrm{scp}} = \frac{1}{\epsilon}\int \frac{\rho_{\mathrm{ret}}}{R}\,d^3y,
 \qquad
-\vec A = \frac{\mu}{4\pi}\int \frac{\vec J_{\mathrm{ret}}}{R}\,d^3y,
+\vec A = \mu\int \frac{\vec J_{\mathrm{ret}}}{R}\,d^3y,
 \qquad R = |r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z-\vec y|\;}
 $$
 with all sources at the retarded time $r'_t - R$; the retarded solution is automatically in the Lorenz fixing condition when charge is conserved, because $\Box_\Phi S = -\mu(c\,\partial/\partial r'_t\,\rho + \mathrm{div}\,\vec J) = 0$ and the retarded solution of the homogeneous equation with no incoming radiation vanishes. In the static limit the retarded potentials reduce to the Coulomb and Biot–Savart solutions, and for a point charge they reproduce the parent's static field exactly.

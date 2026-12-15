@@ -1,5 +1,8 @@
 # __The Complete Lagrangian Density of the Electroweak Model__ (simplified)
 
+**Coupling convention.** The corpus unrationalized charges satisfy $e^2=\alpha_u$ and $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$; the rationalized amplitude couplings used in the mass, decay, vertex and gauge-self-interaction displays are $\hat e=2\sqrt2\pi e$, $\hat g=2\sqrt2\pi g$, $\hat g_{\mathrm Y}=2\sqrt2\pi g_{\mathrm Y}$, so $\hat e=\hat g\sin\theta_W=\hat g_{\mathrm Y}\cos\theta_W$.
+
+
 ----> <a href="../articles_physics/the-complete-lagrangian-density-of-the-electroweak-model.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
@@ -11,7 +14,7 @@
 2. **Fermion kinetic:** $\sum_q3\,\bar q \mathbf D q+\sum_\ell\bar\ell \mathbf D\ell$; colour is a multiplicity three, not a gauge generator.
 3. **Scalar:** $(D_\mu H)^\dagger(D_{\mu} H)+\mu^2H^\dagger H-\lambda(H^\dagger H)^2$ for one doublet with $Y=1/2$.
 4. **Yukawa:** three $3\times3$ matrices with $H$ and $\tilde H=i\tau_{2}H^*$, giving nine masses and four CKM parameters.
-5. **Broken phase:** $v^2=\mu^2/\lambda$, $M_W=gv/2$, $M_Z=M_W/\cos\theta_W$, $M_A=0$, $m_h^2=2\lambda v^2$, $m_f=y_fv/\sqrt2$; no colour or strong $\theta$ term anywhere.
+5. **Broken phase:** $v^2=\mu^2/\lambda$, $M_W=\hat g\,v/2$, $M_Z=M_W/\cos\theta_W$, $M_A=0$, $m_h^2=2\lambda v^2$, $m_f=y_fv/\sqrt2$; no colour or strong $\theta$ term anywhere.
 
 ## Preserved Numbers and Qualifications
 
@@ -27,7 +30,7 @@ The following relations are the exact ones preserved from the full article; they
 | parameter count | $17=4+9+4$ in the broken basis |
 | The quark sums carry an explicit factor three and no colour generator. The field strengths and covariant derivative are | preserved relation |
 | There is no colour field strength, no quark–colour vertex, no colour ghost and no strong topological term. When those objects are named, it is only to record their absence. | preserved relation |
-| where $n_f=3$ for quarks and $1$ for leptons, and $D_\mu$ contains only $A,Z,W^\pm$. The vector masses and mixing are | preserved relation |
+| where $n_f=3$ for quarks and $1$ for leptons, and $D_\mu$ contains only $A,Z,W_{\pm}$. The vector masses and mixing are | preserved relation |
 
 The qualifications are the same as in the full article: colour is not gauged, the dimension-four cut excludes higher-dimensional operators, the Standard Model parent is not edited, and the numerical values of the parameters are inputs rather than predictions.
 

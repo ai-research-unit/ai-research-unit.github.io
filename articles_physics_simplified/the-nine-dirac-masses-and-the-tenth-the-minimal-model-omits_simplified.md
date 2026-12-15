@@ -11,7 +11,7 @@ $$
 
 nine mass pieces, and the tenth has no dimension-four ancestor.
 
-Why the reason matters: the usual sentence is "the neutrino mass is dimension five and therefore forbidden", which is true of the *ancestor* and false of the broken-phase term — $\tfrac12m_\nu\bar\nu^c_L\nu_L$ has dimension three and is invariant under $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{\mathrm{em}}$, so a list built on residual symmetry alone would contain it; what excludes it is descent.
+Why the reason matters: the usual sentence is "the neutrino mass is dimension five and therefore forbidden", which is true of the *ancestor* and false of the broken-phase term — $\tfrac12m_\nu\bar\nu_{L,c}\nu_L$ has dimension three and is invariant under $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{\mathrm{em}}$, so a list built on residual symmetry alone would contain it; what excludes it is descent.
 
 **The block.** These nine rows are the mass half of $\mathcal L_{1/2\otimes0}$ in [The Complete Lagrangian Density of the Standard Model](../articles_physics/the-complete-lagrangian-density-of-the-standard-model.html); the other nine are the $h\bar ff$ pieces.
 
@@ -37,7 +37,7 @@ Nine and not eighteen because each matrix is diagonalised by two unitary rotatio
 
 ### 2. The tenth candidate: two terms, two different failures
 
-The Dirac term $y_\nu\bar L\tilde H\nu_R$ requires a right-handed neutrino and the content has none, so the term is not written — an exclusion by content, and a modelling choice in the minimal model. The Majorana term $\tfrac12m_\nu\bar\nu^c_L\nu_L$ requires no new field, carries zero colour and zero electric charge, and has dimension three: it passes every test of the residual criterion.
+The Dirac term $y_\nu\bar L\tilde H\nu_R$ requires a right-handed neutrino and the content has none, so the term is not written — an exclusion by content, and a modelling choice in the minimal model. The Majorana term $\tfrac12m_\nu\bar\nu_{L,c}\nu_L$ requires no new field, carries zero colour and zero electric charge, and has dimension three: it passes every test of the residual criterion.
 
 | Test | Dirac candidate | Majorana candidate |
 |---|---|---|

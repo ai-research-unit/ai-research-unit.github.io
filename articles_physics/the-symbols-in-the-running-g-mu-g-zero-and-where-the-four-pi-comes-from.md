@@ -1,5 +1,8 @@
 # __The Symbols in the Running: $g$, $\mu$, $g_0$, and Where the $4\pi$ Comes From__
 
+**Coupling convention.** The corpus unrationalized charges satisfy $e^2=\alpha_u$ and $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$. The rationalized amplitude couplings used in the mass, decay, vertex and gauge-self-interaction displays are $\hat e=2\sqrt2\pi e$, $\hat g=2\sqrt2\pi g$, $\hat g_{\mathrm Y}=2\sqrt2\pi g_{\mathrm Y}$, with $\hat e=\hat g\sin\theta_W=\hat g_{\mathrm Y}\cos\theta_W$. At $M_Z$: $e=0.03527$, $g=0.07335$, $g_{\mathrm Y}=0.04022$ and $\hat e=0.31339$, $\hat g=0.65174$, $\hat g_{\mathrm Y}=0.35742$.
+
+
 ----> <a href="../articles_physics_simplified/the-symbols-in-the-running-g-mu-g-zero-and-where-the-four-pi-comes-from_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
@@ -17,7 +20,7 @@ and three things in that line need naming: $g$, the coupling; $\mu$, the scale a
 
 We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 
-**Why the article exists.** Every number in this section is one of these symbols evaluated: the slope $b_0/8\pi^{2}=0.1435$, the line from $1/g_4^{2}=1.370$ at $M_X$ to $5.904$ at $M_P$, the pole at $5.55\times10^{-19}$. A reader who does not know which of these symbols is a measurement can read the corpus's numbers as predictions of the model rather than of the line, and there is one more distinction that is easy to lose and is worth an article: the *bare* coupling $g_0$ does not run at all, and each force has its own.
+**Why the article exists.** Every number in this section is one of these symbols evaluated: the slope $b_0/8\pi^{2}=0.1435$, the line from $1/g_4^{2}=1.370$ at $M_X$ to $6.036$ at $m_P$, the pole at $5.55\times10^{-19}$. A reader who does not know which of these symbols is a measurement can read the corpus's numbers as predictions of the model rather than of the line, and there is one more distinction that is easy to lose and is worth an article: the *bare* coupling $g_0$ does not run at all, and each force has its own.
 
 **The standing.** Definitions, units, one sign convention, and the arithmetic of $16\pi^{2}$. Nothing here is beyond the one-loop formula.
 
@@ -39,8 +42,8 @@ so the gauge field $A_{\mu,a}$ couples to whatever carries the charge with stren
 | --- | --- | --- |
 | $g_4$ | $0.854$ | primordial, at $M_X$ |
 | $g_s$ | $2.43$ | $\mathrm{SU}(3)$ at $3.268\times10^{-20}$ |
-| $g_2$ | $0.653$ | $\mathrm{SU}(2)_L$ at $M_Z$ |
-| $e$ | $0.303$ | $\mathrm{U}(1)_{\mathrm{em}}$ at low energy |
+| $g_2$ | $0.0735$ (amplitude $\hat g_2=0.653$) | $\mathrm{SU}(2)_L$ at $M_Z$; $\hat g_2=2\sqrt2\pi g_2$ |
+| $e$ | $0.03408$ | $\mathrm{U}(1)_{\mathrm{em}}$ at low energy; rationalized amplitude $\hat e=2\sqrt2\pi e=0.3028$ |
 
 **One parameter, not a function.** $g$ in the Lagrangian is a number. The function $g(\mu)$ is what the renormalisation group produces out of it, and the two are distinguished by the argument: $g$ is a parameter, $g(\mu)$ is a value at a scale. When a paper says "the strong coupling is large" it means $g_s(\mu)$ at hadronic scales; when it says "the strong coupling is a parameter of QCD" it means $g_s$. Both statements are true and they are about different objects.
 
@@ -67,10 +70,10 @@ so the gauge field $A_{\mu,a}$ couples to whatever carries the charge with stren
 **The count.** A loop integral in $d$ dimensions carries
 
 $$
-\int\frac{d^{d}k}{(2\pi)^{d}},
+\int d^{d}k\,,
 $$
 
-and the angular integration in $d=4$ supplies $2\pi^{2}$, the radial measure $k^{3}dk$, and the $(2\pi)^{4}$ in the denominator. The combination that survives every logarithm is
+and the angular integration in $d=4$ supplies $2\pi^{2}$, the radial measure $k^{3}dk$, and the normalisation of the loop measure. The combination that survives every logarithm is
 
 $$
 \frac{1}{(4\pi)^{2}}=\frac{1}{16\pi^{2}} .
@@ -129,8 +132,8 @@ Four parameters, four coefficients, four running lines. A grand unified embeddin
 2. **The exponent.** The derivative is odd in $g$: $g^{3}$ at one loop, $g^{5}$ at two ✓.
 3. **The loop factor.** $1/(4\pi)^{2}=1/16\pi^{2}$ per loop ✓.
 4. **The slope.** $\frac{34/3}{8\pi^{2}}=0.14354$ ✓.
-5. **The expansion parameter.** $g_4^{2}/16\pi^{2}=0.0046$ at $M_X$, $0.0011$ at $M_P$ ✓.
-6. **The values.** $g_4(M_X)=\sqrt{0.730}=0.854$; $g_s(3.27\times10^{-20})=\sqrt{5.906}=2.43$; $e=\sqrt{8\pi^{2}/861.023}=0.303$ ✓ (rationalized coupling; the unrationalized corpus charge is $e^{2}=\alpha_u=1/861.023$).
+5. **The expansion parameter.** $g_4^{2}/16\pi^{2}=0.0046$ at $M_X$, $0.0011$ at $m_P$ ✓.
+6. **The values.** $g_4(M_X)=\sqrt{0.730}=0.854$; $g_s(3.27\times10^{-20})=\sqrt{5.906}=2.43$; $e=\sqrt{1/861.023}=0.03408$ ✓ with $e^{2}=\alpha_u=1/861.023$; the rationalized amplitude coupling is $\hat e=2\sqrt2\pi e=0.3028$.
 7. **The bare coupling.** $\mu\,dg_0/d\mu=0$ by construction; $g_0=\mu^{\epsilon}Z_gg$ ✓.
 8. **Four forces, four coefficients.** $7$, $\frac{19}{6}$, $-\frac{41}{10}$, $\frac{34}{3}$ ✓.
 
@@ -165,8 +168,8 @@ Two symbols of the literature are absent from the body above, and both are absen
 
 $\beta(g)\equiv\mu\,dg/d\mu$ is a name for the derivative. Every equation above can be read with the name in place of the symbol — the literature's $\beta(g)=-\frac{g^{3}}{16\pi^{2}}b_0$ is the same line as the body's — and nothing is lost. The name is convenient when the derivative is an object of study in its own right, which is the case in the corpus's earlier articles and in [the beta-function article](the-beta-function-as-the-residue-of-a-counterterm-scheme-dependence-and-the-running-coupling.html); it is not needed to state a running, and it invites the misreading that a theory has a "beta function" the way it has a mass. What the theory has is $g(\mu)$, and $g_0$ underneath it.
 
-$\alpha\equiv g^{2}/4\pi$ is a rescaling: every $g^{2}$ in the equations is replaced by $4\pi\alpha$, so that $b_0/8\pi^{2}$ becomes $b_0/2\pi$ and the slope $0.1435$ becomes $1.804$ — multiplied, not divided, by $4\pi$, because the slope is a coefficient of $1/g^{2}$ and $1/g^{2}=1/4\pi\alpha$. The body writes $g$ throughout because $g$ is what the action carries, and because $16\pi^{2}$ stays visible beside it; the corpus's earlier articles write $\alpha$, and the tables that quote $0.058$ or $0.0135$ are quoting $\alpha$ values carried in from them.
+$\alpha\equiv g^{2}/4\pi$ is a rescaling: every $g^{2}$ in the equations is replaced by $4\pi\alpha$, so that $b_0/8\pi^{2}$ becomes $b_0/2\pi$ and the slope $0.1435$ becomes $1.804$ — multiplied, not divided, by $4\pi$, because the slope is a coefficient of $1/g^{2}$ and $1/g^{2}=1/4\pi\alpha$. The body writes $g$ throughout because $g$ is what the action carries, and because $16\pi^{2}$ stays visible beside it; the corpus's earlier articles write $\alpha$, and the tables that quote $0.058$ or $0.0132$ are quoting $\alpha$ values carried in from them.
 
 Two rescalings, then, and nothing more. Remove both and what remains is the content of the article: one dimensionless coupling per force, one scale, one loop factor, and one bare constant that does not run.
 
-The earlier articles use the rescaled variable because the numbers read more easily: $g_4^{2}(M_X)=0.730$ is $0.058$ as an $\alpha$, and $g_4^{2}(M_P)=0.169$ is $0.0135$. Where this section quotes $0.058$ or $0.0135$ in a table, those are $\alpha$ values carried in from the model articles; the equations here are in $g$, and the conversion is $\alpha=g^{2}/4\pi$ throughout.
+The earlier articles use the rescaled variable because the numbers read more easily: $g_4^{2}(M_X)=0.730$ is $0.058$ as an $\alpha$, and $g_4^{2}(m_P)=0.166$ is $0.0132$. Where this section quotes $0.058$ or $0.0132$ in a table, those are $\alpha$ values carried in from the model articles; the equations here are in $g$, and the conversion is $\alpha=g^{2}/4\pi$ throughout.

@@ -1,5 +1,8 @@
 # __De-Gauging: Nineteen Parameters to Ten, and the Free Layer as a Particular Case (simplified)__
 
+**Coupling convention.** The corpus unrationalized charges satisfy $e^2=\alpha_u$ and $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$; the rationalized amplitude couplings used in the mass, decay, vertex and gauge-self-interaction displays are $\hat e=2\sqrt2\pi e$, $\hat g=2\sqrt2\pi g$, $\hat g_{\mathrm Y}=2\sqrt2\pi g_{\mathrm Y}$, so $\hat e=\hat g\sin\theta_W=\hat g_{\mathrm Y}\cos\theta_W$.
+
+
 ----> <a href="../articles_physics/the-de-gauging-nineteen-parameters-to-ten-and-the-free-layer-as-a-particular-case.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
@@ -20,7 +23,7 @@ The general case has a name that carries an order: the display is the dimension-
 The broken phase's internal couplings are $g_s$, $e$ and $\theta_W$ — or $g_s$, $g$ and $g_{\mathrm Y}$ in the symmetric parametrisation — and setting them to zero naively does keep rows 1–4 (the quadratic curvatures) and rows 13–24 (the fermion kinetics). What fails is the masses, because in this phase they are not independent:
 
 $$
-M_W=\frac{gv}{2},\qquad M_Z=\frac{M_W}{\cos\theta_W},\qquad m_h=\sqrt{2\varpi_{\mathrm{cpl}}}\,v,\qquad m_f=\frac{y_fv}{\sqrt2},
+M_W=\frac{\hat g\,v}{2},\qquad M_Z=\frac{M_W}{\cos\theta_W},\qquad m_h=\sqrt{2\varpi_{\mathrm{cpl}}}\,v,\qquad m_f=\frac{y_fv}{\sqrt2},
 $$
 
 with $v$ the condensate's expectation value, $g$ and $g_{\mathrm Y}$ the gauge couplings, $y_f$ the Yukawa couplings and $\varpi_{\mathrm{cpl}}$ the quartic — at fixed $v$ and fixed $\varpi_{\mathrm{cpl}}$, sending the couplings to zero sends the masses to zero, giving a *massless* free theory: free Maxwell, free Yang–Mills, free massless Dirac, free massless Klein–Gordon. That is not the free layer, which has a free Proca equation and a free massive Dirac equation.
@@ -67,7 +70,7 @@ The corpus already partitions the nineteen as nine fermion masses plus $m_h$ (te
 
 Two of the nine are not simply zeroed. $\theta_W$ does not become zero but stops being free: the angle is fixed by the two held masses through $M_Z=M_W/\cos\theta_W$, so in the layer $\cos\theta_W=M_W/M_Z$ is a determined ratio and not an adjustable one — the field redefinition rotating $(W_{3},B)$ into $(Z,A)$ is still available and still needed, but there is no independent number to choose. $\theta_{\mathrm{QCD}}$ does not become zero either: with $g_s\to0$ the parameter remains in the display and multiplies nothing, the same status it holds in the general display, arrived at twice.
 
-The four mixing parameters are removed rather than set to zero, because the vertex they rotate is absent: with no charged current the flavour basis is defined only up to a rephasing of each of the twelve Dirac fields, so the four are coordinates of a rotation no surviving term sees — a redundancy of the description and not a parameter of the theory. And the layer prints twelve masses and counts ten independent ones, the two extra being the ones the relations $M_W=gv/2$ and $M_Z=M_W/\cos\theta_W$ used to tie: the relations do not disappear, they lose their content.
+The four mixing parameters are removed rather than set to zero, because the vertex they rotate is absent: with no charged current the flavour basis is defined only up to a rephasing of each of the twelve Dirac fields, so the four are coordinates of a rotation no surviving term sees — a redundancy of the description and not a parameter of the theory. And the layer prints twelve masses and counts ten independent ones, the two extra being the ones the relations $M_W=\hat g\,v/2$ and $M_Z=M_W/\cos\theta_W$ used to tie: the relations do not disappear, they lose their content.
 
 De-gauging composes with the six coordinates rather than replacing them — each corner is a place to stand, and de-gauging is the arrow from the general display to the free layer drawn at that place, giving one particular case per corner, and they are not the same case.
 

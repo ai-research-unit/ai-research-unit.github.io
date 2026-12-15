@@ -1,5 +1,8 @@
 # __Custodial Symmetry and the Rho Parameter: From Accidental to Local (simplified)__
 
+**Coupling convention.** The corpus unrationalized charges satisfy $e^2=\alpha_u$ and $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$; the rationalized amplitude couplings used in the mass, decay, vertex and gauge-self-interaction displays are $\hat e=2\sqrt2\pi e$, $\hat g=2\sqrt2\pi g$, $\hat g_{\mathrm Y}=2\sqrt2\pi g_{\mathrm Y}$, so $\hat e=\hat g\sin\theta_W=\hat g_{\mathrm Y}\cos\theta_W$.
+
+
 ----> <a href="../articles_physics/custodial-symmetry-and-the-rho-parameter.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
@@ -37,12 +40,12 @@ $$
 \mathcal{L}_\text{mass}=\frac{v^2}{8}\left[g^2\left(\sum_{\imath} W_{1,\imath}W_{1,\imath}+\sum_{\imath} W_{2,\imath}W_{2,\imath}\right)+(gW_{3,\imath}-g_{\mathrm{Y}}B_{\imath})^2\right]+\cdots,
 $$
 
-so with $W_\pm=(W_1\mp iW_2)/\sqrt2$ we get $M_W^2=\frac{g^2v^2}{4}$, and the neutral mass matrix in the $(W_3,B)$ basis is $\frac{v^2}{4}$ times the symmetric array of $g^2$, $-gg_{\mathrm{Y}}$, $-gg_{\mathrm{Y}}$ and $g_{\mathrm{Y}}^2$, with $\det\mathcal{M}^2=0$ and $\mathrm{tr}\,\mathcal{M}^2=\frac{v^2}{4}(g^2+g_{\mathrm{Y}}^2)$, whose nonzero eigenvalue is $M_Z^2=\frac{v^2}{4}(g^2+g_{\mathrm{Y}}^2)$.
+so with $W_\pm=(W_1\mp iW_2)/\sqrt2$ we get $M_W^2=\frac{\hat g^2v^2}{4}$, and the neutral mass matrix in the $(W_3,B)$ basis is $\frac{v^2}{4}$ times the symmetric array of $g^2$, $-gg_{\mathrm{Y}}$, $-gg_{\mathrm{Y}}$ and $g_{\mathrm{Y}}^2$, with $\det\mathcal{M}^2=0$ and $\mathrm{tr}\,\mathcal{M}^2=\frac{v^2}{4}(g^2+g_{\mathrm{Y}}^2)$, whose nonzero eigenvalue is $M_Z^2=\frac{v^2}{4}(g^2+g_{\mathrm{Y}}^2)$.
 
 Then, with $\cos^2\theta_W=g^2/(g^2+g_{\mathrm{Y}}^2)$,
 
 $$
-\rho=\frac{M_W^2}{M_Z^2\cos^2\theta_W}=\frac{g^2v^2/4}{\frac{v^2}{4}(g^2+g_{\mathrm{Y}}^2)\cdot\frac{g^2}{g^2+g_{\mathrm{Y}}^2}}=1.
+\rho=\frac{M_W^2}{M_Z^2\cos^2\theta_W}=\frac{\hat g^2v^2/4}{\frac{v^2}{4}(g^2+g_{\mathrm{Y}}^2)\cdot\frac{g^2}{g^2+g_{\mathrm{Y}}^2}}=1.
 $$
 
 The zero eigenvalue is the photon, and the equality of the two masses is the statement that the neutral and charged mass matrices share the custodial structure.
@@ -72,7 +75,7 @@ What is genuinely the framework's: the custodial action is the algebra's own lef
 1. $\rho=M_W^2/(M_Z^2\cos^2\theta_W)$ measures custodial symmetry, the diagonal of $SU(2)_L\times SU(2)_R$ left unbroken by a custodial-singlet vacuum.
 2. The biquaternion algebra supplies that action exactly, as the left–right multiplication $\tilde{Q}\mapsto g_L\tilde{Q}g_R^*$ on $\mathbb{B}_H$, whose diagonal is the similarity group and whose norm is the invariant bilinear.
 3. A central vacuum $\frac{v}{\sqrt2}e_t$ is fixed by $g_L=g_R$ and not by the axial directions, whose three Goldstone bosons are the broken generators.
-4. From $M_W^2=\frac{g^2v^2}{4}$ and $M_Z^2=\frac{v^2}{4}(g^2+g_{\mathrm{Y}}^2)$ the ratio is exactly $1$ at tree level with hypercharge off, and the general formula gives $\rho>1$ for a $T=1,T_3=0$ triplet and $\tfrac12$ for $T=1,T_3=1$.
+4. From $M_W^2=\frac{\hat g^2v^2}{4}$ and $M_Z^2=\frac{v^2}{4}(g^2+g_{\mathrm{Y}}^2)$ the ratio is exactly $1$ at tree level with hypercharge off, and the general formula gives $\rho>1$ for a $T=1,T_3=0$ triplet and $\tfrac12$ for $T=1,T_3=1$.
 5. The framework's actual scalar is central and singlet, its non-abelian action is vector-like, and it derives no hypercharge, so the mechanism is exact as algebra but blocked as physics — $\rho$ is measured to a part in a thousand and predicted by nothing here.
 
 ## One-Sentence Version

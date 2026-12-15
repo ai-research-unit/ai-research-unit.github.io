@@ -50,17 +50,17 @@ With $g_*=91.5$ this is the ideal-gas limit with QCD+QED degrees of freedom. Int
 
 ## The Pair Plasma
 
-**Regime.** At $T\sim m_e\simeq1.6698\times10^{-23}$, below the QCD scale so hadronic matter is confined, the gas consists of photons and electron–positron pairs. Muons with $m_\mu\simeq3.4539\times10^{-21}>m_e$ are non-relativistic and absent near $m_e$, and muon pairs appear only at higher $T\sim m_\mu$. Electrons and positrons are in thermal equilibrium with photons through $e^+e^-\leftrightarrow\gamma\gamma$ and Compton scattering.
+**Regime.** At $T\sim m_e\simeq1.6698\times10^{-23}$, below the QCD scale so hadronic matter is confined, the gas consists of photons and electron–positron pairs. Muons with $m_\mu\simeq3.4539\times10^{-21}>m_e$ are non-relativistic and absent near $m_e$, and muon pairs appear only at higher $T\sim m_\mu$. Electrons and positrons are in thermal equilibrium with photons through $e_{+}e_{-}\leftrightarrow\gamma\gamma$ and Compton scattering.
 
 **Equation of state.** With electrons and positrons relativistic ($T\gg m_e$) and photons, the effective degeneracy is
 $$
-g_*^{\mathrm{pair}}=2\text{ (photon)}+\frac78\times4\text{ (e}^\pm\text{ spin 2)}=2+3.5=5.5.
+g_{\mathrm{pair},*}=2\text{ (photon)}+\frac78\times4\text{ (}e_{\pm}\text{ spin 2)}=2+3.5=5.5.
 $$
 Electrons: spin 2 × particle/antiparticle 2 = 4; $\tfrac78\cdot4=3.5$; total $5.5$. If muons are also relativistic at $T\gg m_\mu$, add $\tfrac78\cdot4=3.5$ for each charged-lepton species; the three charged leptons add at most $10.5$ to $g_*$ in the relativistic limit. At $T\ll m_e$ the pairs annihilate and only the photon remains: $g_*\to2$; entropy is transferred to the photons, and the photon temperature falls as $T\propto1/a$ (with no neutrino sector to share entropy — absent here). The energy density at low $T$ is $\varepsilon=\pi^2T^4/15$, $p=\pi^2T^4/45$.
 
 **Charge neutrality and residual charge.** If the universe/plasma has a net electric charge, the residual asymmetry is carried by electrons or protons/hadrons; in the category, charge neutrality is a constraint on the chemical potentials. There is no weak interaction to convert protons/neutrons or produce neutrinos, so the net quark number and net electric charge are fixed inputs; there is no $n\leftrightarrow p$ weak equilibrium.
 
-**Vacuum pairs and Euler–Heisenberg.** Below $T\sim m_e$ the electron is non-relativistic and the low-energy photon interactions are described by the Euler–Heisenberg Lagrangian; thermal pair density is Boltzmann suppressed $n_{e^\pm}\propto(m_eT)^{3/2}e^{-m_e/T}$ down to the annihilation freeze-out around $T\sim m_e/20$.
+**Vacuum pairs and Euler–Heisenberg.** Below $T\sim m_e$ the electron is non-relativistic and the low-energy photon interactions are described by the Euler–Heisenberg Lagrangian; thermal pair density is Boltzmann suppressed $n_{e_{\pm}}\propto(m_eT)^{3/2}e^{-m_e/T}$ down to the annihilation freeze-out around $T\sim m_e/20$.
 
 ## The Equation-of-State Table
 
@@ -70,7 +70,7 @@ Electrons: spin 2 × particle/antiparticle 2 = 4; $\tfrac78\cdot4=3.5$; total $5
 | QGP + leptons | $\Lambda_{\mathrm{QCD}}\ll T\ll m_t$ | 3–5 quarks, 3 leptons, gluon, photon | $<91.5$ with mass thresholds |
 | QGP threshold | $T\sim T_c\sim4.9014\times10^{-21}\text{--}5.2282\times10^{-21}$ | confined hadrons vanish into QGP | crossover |
 | hadron + photon gas | $m_\mu\ll T\ll\Lambda_{\mathrm{QCD}}$ | pions, kaons, photon (muons Boltzmann) | hadronic dof + 2 |
-| pair plasma | $T\sim m_e$ | $e^\pm$ + photon (+ muons if $T\gtrsim m_\mu$) | $5.5$ (e^\pm+\gamma) |
+| pair plasma | $T\sim m_e$ | $e_{\pm}$ + photon (+ muons if $T\gtrsim m_\mu$) | $5.5$ (e_{\pm}+\gamma) |
 | photon gas | $T\ll m_e$ | photon only | $2$ |
 
 **Absence from the table.** No $W,Z$ threshold, no electroweak transition, no scalar/Higgs transition, no neutrino decoupling and no neutrino contribution to $g_*$. The only phase transition is the QCD confinement/chiral crossover (and the electron pair annihilation is a smooth crossover).
@@ -81,7 +81,7 @@ Electrons: spin 2 × particle/antiparticle 2 = 4; $\tfrac78\cdot4=3.5$; total $5
 
 **Massless thermodynamics.** For bosons $p=\pi^2gT^4/90$; for fermions $p=(7/8)\pi^2gT^4/90$; $\varepsilon=3p$; $s=4p/T$. At low $T$ with only the photon, $p=\pi^2T^4/45$, $\varepsilon=\pi^2T^4/15$.
 
-**Pair plasma count.** Photon $2$ plus $e^\pm$ $4$ with $7/8$: $2+3.5=5.5$.
+**Pair plasma count.** Photon $2$ plus $e_{\pm}$ $4$ with $7/8$: $2+3.5=5.5$.
 
 **Charge neutrality.** Enforced by the chemical potentials with the quark and lepton electric charges; no weak conversion.
 
@@ -105,9 +105,9 @@ Thermal and fluid applications use the same species list and couplings. At high 
 
 A practical application must state its accuracy and its regime. Tree-level partonic cross sections are leading order in both couplings; one-loop corrections bring logarithms of scale ratios and constants, and the mixed corrections are suppressed by $\alpha\alpha_s$ or $\alpha^2\alpha_s$. Bound-state calculations use the non-relativistic expansion in the velocity and resum the Coulomb exchange; thermal calculations use the relativistic gas approximation at temperatures well above the relevant masses and switch to a Boltzmann-suppressed gas below a mass threshold. In every case the expansion parameter must be displayed, because the two couplings and the mass ratios are very different in size and a result that is leading order in one may be higher order in the other.
 
-Cross-category checks are particularly informative for applications. A purely electromagnetic process such as $e^+e^-	o\mu^+\mu^-$ must reproduce the QED result with no colour factor, while a coloured process such as $q\bar q	o gg$ must reproduce the QCD result with the photon deleted. A mixed process such as $q\bar q	o g\gamma$ must factorise into a colour factor and a charge factor at tree level. The article's normalisations can therefore be checked by taking either coupling to zero and comparing with the appropriate parent article. If the limit does not reproduce the parent, the error is in the colour trace, the charge normalisation, or the phase-space convention, not in the new physics.
+Cross-category checks are particularly informative for applications. A purely electromagnetic process such as $e_{+}e_{-}	o\mu_{+}\mu_{-}$ must reproduce the QED result with no colour factor, while a coloured process such as $q\bar q	o gg$ must reproduce the QCD result with the photon deleted. A mixed process such as $q\bar q	o g\gamma$ must factorise into a colour factor and a charge factor at tree level. The article's normalisations can therefore be checked by taking either coupling to zero and comparing with the appropriate parent article. If the limit does not reproduce the parent, the error is in the colour trace, the charge normalisation, or the phase-space convention, not in the new physics.
 
-For a relativistic ideal gas the pressure is $P=g_*\pi^2T^4/90$ and the energy density is $\epsilon=g_*\pi^2T^4/30$ for bosons plus the corresponding Fermi-Dirac coefficient $7/8$ for fermions, where $g_*$ counts the relativistic degrees of freedom. The gluons contribute $2(N_c^2-1)=16$ bosonic states; the photon contributes $2$; the six quarks with three colours and particle-antiparticle degrees of freedom contribute $6\times3\times2\times2=72$ fermionic states before spin; the three charged leptons contribute $3\times2\times2=12$ fermionic states. The interaction pressure is a correction that is perturbative in $\alpha_s$ and $\alpha$ at high temperature and becomes non-perturbative near $\Lambda_{\mathrm{QCD}}$. At low temperature the confined phase is a gas of colour-singlet hadrons; below the pion mass it is dominated by photons with exponentially suppressed $e^+e^-$ pairs. The equation of state is continuous across the crossover region, but the relevant degrees of freedom change; the colour sector has a crossover or phase transition at $T\sim\Lambda_{\mathrm{QCD}}$, while the electromagnetic sector has no transition and only thresholds at lepton masses. Electric charge neutrality fixes the electron chemical potential relative to the photon; colour neutrality is automatically satisfied by the colour-singlet physical states. The pressure and energy density determine the expansion rate and sound speed of a homogeneous plasma, with the two couplings entering through the interaction corrections and the running.
+For a relativistic ideal gas the pressure is $P=g_*\pi^2T^4/90$ and the energy density is $\epsilon=g_*\pi^2T^4/30$ for bosons plus the corresponding Fermi-Dirac coefficient $7/8$ for fermions, where $g_*$ counts the relativistic degrees of freedom. The gluons contribute $2(N_c^2-1)=16$ bosonic states; the photon contributes $2$; the six quarks with three colours and particle-antiparticle degrees of freedom contribute $6\times3\times2\times2=72$ fermionic states before spin; the three charged leptons contribute $3\times2\times2=12$ fermionic states. The interaction pressure is a correction that is perturbative in $\alpha_s$ and $\alpha$ at high temperature and becomes non-perturbative near $\Lambda_{\mathrm{QCD}}$. At low temperature the confined phase is a gas of colour-singlet hadrons; below the pion mass it is dominated by photons with exponentially suppressed $e_{+}e_{-}$ pairs. The equation of state is continuous across the crossover region, but the relevant degrees of freedom change; the colour sector has a crossover or phase transition at $T\sim\Lambda_{\mathrm{QCD}}$, while the electromagnetic sector has no transition and only thresholds at lepton masses. Electric charge neutrality fixes the electron chemical potential relative to the photon; colour neutrality is automatically satisfied by the colour-singlet physical states. The pressure and energy density determine the expansion rate and sound speed of a homogeneous plasma, with the two couplings entering through the interaction corrections and the running.
 
 ### Consistency Audit
 

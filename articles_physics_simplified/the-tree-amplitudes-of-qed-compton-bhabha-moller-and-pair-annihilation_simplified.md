@@ -1,5 +1,6 @@
 # __The Tree Amplitudes of QED: Compton, Bhabha, Møller, and Pair Annihilation (simplified)__
 
+
 ----> <a href="../articles_physics/the-tree-amplitudes-of-qed-compton-bhabha-moller-and-pair-annihilation.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
@@ -13,7 +14,7 @@ i\mathcal M=-8\pi^{2}e^{2}\,(\text{a spinor string})\,(\text{a propagator}),
 \qquad
 s+t+u=\sum_i m_i^{2}.
 $$
-The five processes are Compton, $\gamma e^{-}\to\gamma e^{-}$; Bhabha, $e^{+}e^{-}\to e^{+}e^{-}$; Møller, $e^{-}e^{-}\to e^{-}e^{-}$; Coulomb, $e^{-}Z\to e^{-}Z$; and pair annihilation, $e^{+}e^{-}\to\gamma\gamma$ — two diagrams each, and crossing makes the pairs one analytic function of the Mandelstam variables. The tree is exact and contains no loop: every number below is order $8\pi^{2}e^{2}$.
+The five processes are Compton, $\gamma e_{-}\to\gamma e_{-}$; Bhabha, $e_{+}e_{-}\to e_{+}e_{-}$; Møller, $e_{-}e_{-}\to e_{-}e_{-}$; Coulomb, $e_{-}Z\to e_{-}Z$; and pair annihilation, $e_{+}e_{-}\to\gamma\gamma$ — two diagrams each, and crossing makes the pairs one analytic function of the Mandelstam variables. The tree is exact and contains no loop: every number below is order $8\pi^{2}e^{2}$.
 
 ## The Load-Bearing Ideas
 
@@ -41,14 +42,14 @@ The three invariants are $s=(p_1+p_2)^{2}$, $t=(p_1-p_3)^{2}$, $u=(p_1-p_4)^{2}$
 
 At $\sqrt{s}=3.27\times10^{-20}$ the momentum is $p\approx1.63\times10^{-20}$ and $t=-5.34\times10^{-40}$ at $90^\circ$; the mass is negligible for the angular map but not for the collinear cut-off.
 
-### 3. The worked example $e^{+}e^{-}\to\mu^{+}\mu^{-}$
+### 3. The worked example $e_{+}e_{-}\to\mu_{+}\mu_{-}$
 
 One $s$-channel photon gives $i\mathcal M=i8\pi^{2}e^{2}\,\sum_\mu\varepsilon_\mu\bar v(p_2)\mathbf{g}_\mu u(p_1)\,\frac{1}{s}\,\bar u(p_3)\mathbf{g}_\mu v(p_4)$, and its spin-summed, averaged square is
 $$
 \overline{|\mathcal M|^{2}}=128\pi^{4}e^{4}\frac{t^{2}+u^{2}}{s^{2}}
 =64\pi^{4}e^{4}\bigl(1+\cos^{2}\theta\bigr)
 $$
-in the massless limit, with $t=-s(1-\cos\theta)/2$ and $u=-s(1+\cos\theta)/2$. The average is one quarter, and the square contracts two fermion currents, $\frac14\sum|\mathcal M|^{2}=\frac{64\pi^{4}e^{4}}{4s^{2}}L^{e}_{\mu\nu}L_{e,\mu\nu}$ with $L_{\mu\nu}=4[p_\mu q_\nu+p_\nu q_\mu-(p\cdot q)\delta_{\mu\nu}]$ in the massless limit; two such tensors contract to $32[(p_1\cdot p_3)(p_2\cdot p_4)+(p_1\cdot p_4)(p_2\cdot p_3)]$, and the invariants replace the dot products by $-t/2$ and $-u/2$, giving $8(t^{2}+u^{2})$. The $1/4$ and the $8$ combine to the $2$ of the displayed square, and $t^{2}+u^{2}=(s^{2}/2)(1+\cos^{2}\theta)$. With $\mathrm d\sigma/\mathrm d\Omega=\overline{|\mathcal M|^{2}}/(64\pi^{2}s)$ and $8\pi^{2}e^{2}=8\pi^{2}\alpha_u=4\pi\cdot2\pi\alpha_u$,
+in the massless limit, with $t=-s(1-\cos\theta)/2$ and $u=-s(1+\cos\theta)/2$. The average is one quarter, and the square contracts two fermion currents, $\frac14\sum|\mathcal M|^{2}=\frac{64\pi^{4}e^{4}}{4s^{2}}L_{e,\mu\nu}L_{e,\mu\nu}$ with $L_{\mu\nu}=4[p_\mu q_\nu+p_\nu q_\mu-(p\cdot q)\delta_{\mu\nu}]$ in the massless limit; two such tensors contract to $32[(p_1\cdot p_3)(p_2\cdot p_4)+(p_1\cdot p_4)(p_2\cdot p_3)]$, and the invariants replace the dot products by $-t/2$ and $-u/2$, giving $8(t^{2}+u^{2})$. The $1/4$ and the $8$ combine to the $2$ of the displayed square, and $t^{2}+u^{2}=(s^{2}/2)(1+\cos^{2}\theta)$. With $\mathrm d\sigma/\mathrm d\Omega=\overline{|\mathcal M|^{2}}/(64\pi^{2}s)$ and $8\pi^{2}e^{2}=8\pi^{2}\alpha_u=4\pi\cdot2\pi\alpha_u$,
 $$
 \frac{\mathrm d\sigma}{\mathrm d\Omega}=\frac{(2\pi\alpha_u)^{2}}{4s}\bigl(1+\cos^{2}\theta\bigr),
 $$
@@ -94,7 +95,7 @@ Each amplitude is invariant under $\epsilon\to\epsilon+\lambda k$ for an externa
 
 1. Every tree amplitude is the coupling squared times a spinor string times a propagator, and all five processes are order $8\pi^{2}e^{2}$.
 2. The kinematics obey $s+t+u=4m^{2}$, zero in the massless limit, with $t=u=-s/2$ at $90^\circ$ and the forward and backward divergences from the $t$- and $u$-channels.
-3. The worked $e^{+}e^{-}\to\mu^{+}\mu^{-}$ example gives $\overline{|\mathcal M|^{2}}=64\pi^{4}e^{4}(1+\cos^{2}\theta)$ and $\mathrm d\sigma/\mathrm d\Omega=(2\pi\alpha_u)^{2}(1+\cos^{2}\theta)/(4s)$, which is $3.16\times10^{32}$ per unit solid angle at $90^\circ$ and $\sqrt{s}=3.27\times10^{-20}$.
+3. The worked $e_{+}e_{-}\to\mu_{+}\mu_{-}$ example gives $\overline{|\mathcal M|^{2}}=64\pi^{4}e^{4}(1+\cos^{2}\theta)$ and $\mathrm d\sigma/\mathrm d\Omega=(2\pi\alpha_u)^{2}(1+\cos^{2}\theta)/(4s)$, which is $3.16\times10^{32}$ per unit solid angle at $90^\circ$ and $\sqrt{s}=3.27\times10^{-20}$.
 4. Compton, Bhabha, Møller, Coulomb and annihilation add one diagram, one sign or one polarisation sum each, with Thomson, the Bhabha forward peak, the Møller minus, Rutherford and the annihilation logarithm.
 5. Gauge invariance is the Ward identity on the external legs, the signs are the exchange's, and the traces are what make each square a polynomial in $s,t,u$.
 

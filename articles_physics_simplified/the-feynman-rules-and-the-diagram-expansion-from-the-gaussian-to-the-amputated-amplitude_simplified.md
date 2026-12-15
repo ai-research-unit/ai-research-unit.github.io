@@ -95,14 +95,14 @@ $$
 
 with every odd moment vanishing. The sum over pairings is the sum over diagrams one-to-one: a pairing of fields is a set of lines, the points where they sat are the vertices, the unpaired fields the source supplied are the external legs. The $1/n!$ and the $n!$ orderings cancel, and the leftover is the symmetry factor: a generic diagram is counted $n!$ times, once per vertex ordering, so its coefficient is one; a diagram with symmetries is counted fewer times, and the leftover is $n!$ divided by the graph's automorphism count — a property of the graph, not the field, which is why the same vertex gives $\frac12$ in one topology and $1$ in another. The fermionic sign is a scalar: every exchange of two fermionic fields contributes $-1$ and multiplies the diagram, coming from the grading of the module.
 
-If every monomial of $\mathcal{L}_{\ge3}$ carries one power of a coupling $g$, a term with $n$ factors of $S_{\mathrm{int}}$ has $n$ vertices and order $g^{n}$:
+If every monomial of $\mathcal{L}_{\ge3}$ carries one power of a coupling $g$, a term with $n$ factors of $S_{\mathrm{int}}$ has $n$ vertices and order $g_{n}$:
 
 | diagram | vertices | order | what it is |
 |---|---|---|---|
 | one propagator | $0$ | $1$ | free propagation |
 | two vertices joined | $2$ | $g^{2}$ | tree-level scattering |
 | one closed loop at one vertex | $1$ | $g$ | the first quantum correction to the mass |
-| $L$ loops, $n$ vertices | $n$ | $g^{n}$ | the quantum corrections at that order |
+| $L$ loops, $n$ vertices | $n$ | $g_{n}$ | the quantum corrections at that order |
 
 The second row corrects the usual misreading: a four-point interaction is one vertex, so a $2\to2$ tree process is order $g$, not $g^{4}$ — the monomial's degree is four, its coupling order one, and the method's efficiency is that the second number organises the sum. Loops and vertices are independent counts: $L=I-V+1$ for a connected graph with $I$ internal lines and $V$ vertices, so fixed coupling order means fixed $V$ and variable $L$ — which is why the loop expansion is a different organisation of the same diagrams.
 

@@ -31,7 +31,7 @@ The three bases are maximally complementary: certainty in one is total ignorance
 
 ### 6. Two qubits: the tensor product does not preserve maximality
 
-For two qubits $d=4$ and the maximum is $d+1=5$, which exists because four is a prime power (cited, not derived). Naive tensor products give only three bases, $\mathcal{B}_1\otimes\mathcal{B}_1$, $\mathcal{B}_2\otimes\mathcal{B}_2$, $\mathcal{B}_3\otimes\mathcal{B}_3$, which are mutually unbiased since overlaps multiply, $\frac12\cdot\frac12=\frac14=1/d$; but three is not five. And the Bell basis is not unbiased with respect to the product basis: the overlap is $\frac12$, not $\frac14$, since $|\langle\Xi^{+}|\tilde\Xi\rangle\otimes|\tilde\Xi\rangle|^{2}=\frac12$ for any product state, so the two cannot belong to one complete set.
+For two qubits $d=4$ and the maximum is $d+1=5$, which exists because four is a prime power (cited, not derived). Naive tensor products give only three bases, $\mathcal{B}_1\otimes\mathcal{B}_1$, $\mathcal{B}_2\otimes\mathcal{B}_2$, $\mathcal{B}_3\otimes\mathcal{B}_3$, which are mutually unbiased since overlaps multiply, $\frac12\cdot\frac12=\frac14=1/d$; but three is not five. And the Bell basis is not unbiased with respect to the product basis: the overlap is $\frac12$, not $\frac14$, since $|\langle\Xi_{+}|\tilde\Xi\rangle\otimes|\tilde\Xi\rangle|^{2}=\frac12$ for any product state, so the two cannot belong to one complete set.
 
 ## What the Article Does Not Claim
 

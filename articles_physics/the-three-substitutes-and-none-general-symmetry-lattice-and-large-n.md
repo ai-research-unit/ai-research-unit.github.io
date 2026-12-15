@@ -47,7 +47,7 @@ angular momentum, parity, charge conjugation, and the flavour algebra. The subst
 solution by its representations. It supplies the quantum numbers of every state the corner could describe, and it
 supplies the degeneracies that the dynamics must then break.
 
-**What symmetry supplies that the corner lost.** It restores the relativistic bookkeeping: a state's $J^{PC}$ is a
+**What symmetry supplies that the corner lost.** It restores the relativistic bookkeeping: a state's $J_{PC}$ is a
 statement about the full Lorentz group, and the corner's two-component spinor hides half of it. So symmetry is the
 substitute that recovers the deleted information's labels, and it recovers no numbers.
 

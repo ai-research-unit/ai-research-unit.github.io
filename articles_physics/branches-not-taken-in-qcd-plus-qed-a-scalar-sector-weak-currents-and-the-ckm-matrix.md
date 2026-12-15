@@ -30,7 +30,7 @@ which are gauge invariant because the fermions are vector-like and the mass term
 
 ## Branch 2: Weak Currents
 
-**What weak currents would add.** The Standard Model gauges $\mathrm{SU}(2)_L$ with three weak gauge fields $W_{i,\mu}$ and hypercharge $\mathrm{U}(1)_Y$, leading after symmetry breaking to the massive $W^\pm,Z$ bosons and the massless photon. The weak charged current
+**What weak currents would add.** The Standard Model gauges $\mathrm{SU}(2)_L$ with three weak gauge fields $W_{i,\mu}$ and hypercharge $\mathrm{U}(1)_Y$, leading after symmetry breaking to the massive $W_{\pm},Z$ bosons and the massless photon. The weak charged current
 $$
 J_{\pm,\mu}\supset\bar u_L\mathbf{g}_\mu d_L,\quad \bar c_L\mathbf{g}_\mu s_L,\quad \bar t_L\mathbf{g}_\mu b_L,\quad \bar\nu_L\mathbf{g}_\mu e_L,\dots
 $$
@@ -38,7 +38,7 @@ couples only left-handed fermions; the neutral current couples to both but with 
 
 **Why it is not in QCD+QED.** QCD+QED has no $\mathrm{SU}(2)_L$ factor and its fermions are vector-like under $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{\mathrm{em}}$: the left and right components transform identically. Adding weak currents would require (i) the chiral gauge group, (ii) the corresponding $W,Z$ fields and their self-interactions, (iii) a mechanism to give them mass without breaking gauge invariance (the scalar doublet), (iv) neutrinos to complete the lepton doublets and to cancel gauge anomalies, and (v) the chiral fermion content with its mixing. None of these is present. In this category the gauge group is $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{\mathrm{em}}$ with nine gauge fields, and the only gauge bosons are the eight gluons and the photon.
 
-**Structural consequences of not taking it.** No $W^\pm,Z$ propagators; no weak vertices; no neutrino; no parity-violating charged currents; no neutral-current $Z$ exchange; no weak gauge anomalies to cancel (the vector-like content cancels the retained gauge anomalies automatically); no weak contributions to the running of $\alpha$ (in particular no $W$ contribution to $b_{\mathrm{em}}$, which would be large and negative in the full Standard Model); no weak thresholds; no weak decays. Flavour is conserved by both retained gauge interactions: the photon coupling is diagonal in flavour ($\delta_{ff'}$) and the gluon coupling is diagonal in flavour ($\delta_{ff'}$); hence no flavour-changing neutral currents at tree level either, but no charged-current flavour change at all.
+**Structural consequences of not taking it.** No $W_{\pm},Z$ propagators; no weak vertices; no neutrino; no parity-violating charged currents; no neutral-current $Z$ exchange; no weak gauge anomalies to cancel (the vector-like content cancels the retained gauge anomalies automatically); no weak contributions to the running of $\alpha$ (in particular no $W$ contribution to $b_{\mathrm{em}}$, which would be large and negative in the full Standard Model); no weak thresholds; no weak decays. Flavour is conserved by both retained gauge interactions: the photon coupling is diagonal in flavour ($\delta_{ff'}$) and the gluon coupling is diagonal in flavour ($\delta_{ff'}$); hence no flavour-changing neutral currents at tree level either, but no charged-current flavour change at all.
 
 ## Branch 3: The CKM Matrix
 
@@ -57,7 +57,7 @@ The CKM matrix has four physical parameters (three angles and one CP-violating p
 | Branch | Fields added if taken | Parameters added | Reason absent in QCD+QED |
 |---|---|---|---|
 | Scalar sector | complex doublet, Higgs boson | Higgs mass, vev, quartic (or $\mu,\lambda$), Yukawas | no $\mathrm{SU}(2)_L$; vector-like masses need no Yukawa; no symmetry breaking |
-| Weak currents | $W^\pm,Z$, $\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$ | $g,g'$ (one extra relative to $e$), weak sector | gauge group is $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{\mathrm{em}}$; no chiral doublets, no neutrinos |
+| Weak currents | $W_{\pm},Z$, $\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$ | $g,g'$ (one extra relative to $e$), weak sector | gauge group is $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{\mathrm{em}}$; no chiral doublets, no neutrinos |
 | CKM matrix | mixing among quark flavours | 3 angles + 1 phase | flavour-diagonal gauge couplings; matrix removable by flavour rotations |
 
 **The connection.** The three are not independent deletions: the weak currents need the scalar for mass and the CKM matrix for the charged current; the scalar needs the weak group to be a doublet and to break; the CKM matrix needs the weak charged current to be physical. Deleting the weak group removes the raison d'être of the others. Conversely, restoring all three (plus the neutrinos to complete the lepton doublets) returns the Standard Model.
@@ -66,7 +66,7 @@ The CKM matrix has four physical parameters (three angles and one CP-violating p
 
 ## Checks
 
-**Absence checks.** No $W^\pm,Z$, Higgs, doublet, Yukawa, neutrino or CKM element appears in the Lagrangian of QCD+QED. No scalar loop, no weak loop, no weak threshold, no CKM phase.
+**Absence checks.** No $W_{\pm},Z$, Higgs, doublet, Yukawa, neutrino or CKM element appears in the Lagrangian of QCD+QED. No scalar loop, no weak loop, no weak threshold, no CKM phase.
 
 **Flavour diagonality.** $\partial\mathcal L_{\mathrm{ret}}/\partial(\text{off-diagonal flavour})$ vanishes; the photon and gluon couplings are proportional to $\delta_{ff'}$; the six mass terms can be diagonalised simultaneously with the gauge couplings.
 

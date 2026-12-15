@@ -25,7 +25,7 @@ Z=\mathrm{Tr}\,e^{-H/T},
 \qquad
 p_\gamma=\frac{\varepsilon_\gamma}{3},
 \qquad
-n_{e^{-}}=n_{e^{+}}\ \Longrightarrow\ \mu=0
+n_{e_{-}}=n_{e_{+}}\ \Longrightarrow\ \mu=0
 \;}
 $$
 
@@ -158,19 +158,19 @@ temperature, and it is the reason the count is two and not four.
 ## The Pair Plasma
 
 **The two species.** Electrons and positrons, each with two spin states, and the chemical potentials opposite:
-$\mu_{e^{-}}=-\mu_{e^{+}}=\mu$. The symmetry is the charge conjugation's, and it is what makes the pair's numbers
+$\mu_{e_{-}}=-\mu_{e_{+}}=\mu$. The symmetry is the charge conjugation's, and it is what makes the pair's numbers
 equal when $\mu=0$.
 
-**The neutrality condition.** The plasma is neutral, $n_{e^{-}}-n_{e^{+}}=0$, and the condition gives $\mu=0$ when no
+**The neutrality condition.** The plasma is neutral, $n_{e_{-}}-n_{e_{+}}=0$, and the condition gives $\mu=0$ when no
 other charge is present. The proof is one line: the positron integral is the electron integral with $\mu\to-\mu$, so
 the condition reads $n(\mu)=n(-\mu)$, and $n(\mu)$ is strictly increasing because its integrand's derivative in $\mu$ is
-positive. Hence $\mu=-\mu$ and $\mu=0$. With a background of ions the condition is $n_{e^{-}}-n_{e^{+}}=n_{\mathrm{ion}}$
+positive. Hence $\mu=-\mu$ and $\mu=0$. With a background of ions the condition is $n_{e_{-}}-n_{e_{+}}=n_{\mathrm{ion}}$
 and fixes a non-zero $\mu$; the article treats the neutral pair case and states the background's effect.
 
 **The integrals.** With $m$ the electron's mass,
 
 $$
-n_{e^{-}}=2\int\mathrm d^{3}p\frac{1}{e^{(E_p-\mu)/T}+1},
+n_{e_{-}}=2\int\mathrm d^{3}p\frac{1}{e^{(E_p-\mu)/T}+1},
 \qquad
 E_p=\sqrt{p^{2}+m^{2}},
 $$
@@ -179,7 +179,7 @@ and the positron's is the same with $\mu\to-\mu$. In the massless limit and at $
 $n=12\pi\zeta(3)(T)^{3}$ per species, which is $\frac34$ of the photon's number at the same
 temperature; the $\frac34$ is the Fermi–Dirac trace's, and it comes from the factor $1-2^{-2}=\frac34$ in the series.
 
-**The energy and the pressure.** $\varepsilon_{e^{-}+e^{+}}=\frac78\frac{\pi^{2}}{15}(T)^{4}$
+**The energy and the pressure.** $\varepsilon_{e_{-}+e_{+}}=\frac78\frac{\pi^{2}}{15}(T)^{4}$
 per species in the massless limit, so the pair contributes $\frac74\varepsilon_\gamma=1.75\,aT^{4}$ in total, and
 $p=\varepsilon/3$. The $\frac78$ is the fermionic analogue of the photon's $1$, and it comes from
 $1-2^{-3}=\frac78$ in the energy series.
@@ -209,7 +209,7 @@ identity.
 
 ## The Mixture
 
-**The total pressure.** $p=p_\gamma+p_{e^{-}}+p_{e^{+}}$, and the total energy is the sum. The two gases have one
+**The total pressure.** $p=p_\gamma+p_{e_{-}}+p_{e_{+}}$, and the total energy is the sum. The two gases have one
 temperature when they are in equilibrium, and two when they decouple.
 
 **The effective count.** Write the total energy as $\varepsilon=g_*\,aT^{4}/2$, where the factor $\frac12$ is the
@@ -225,8 +225,8 @@ massless there and the $\frac78$ is the same for energy and entropy.
 | species | spin states | weight | contribution to $g_*$ |
 |---|---|---|---|
 | photon | $2$ | $1$ | $2$ |
-| $e^{-}$ | $2$ | $\frac78$ | $1.75$ |
-| $e^{+}$ | $2$ | $\frac78$ | $1.75$ |
+| $e_{-}$ | $2$ | $\frac78$ | $1.75$ |
+| $e_{+}$ | $2$ | $\frac78$ | $1.75$ |
 | total | $6$ | — | $5.5$ |
 
 Below $T\ll m_e$ the pairs are gone and $g_*=2$; the transition is not a jump but the Boltzmann suppression of
@@ -295,7 +295,7 @@ the thermal energy is the excitation's. A different convention shifts the zero a
 only energy differences enter $Z$ and only $\partial\log Z/\partial V$ enters $p$.
 
 **The number.** The photon's number is not conserved and the pair's is conserved only in the neutral combination. The
-trace's chemical potentials are the statement: $\mu_\gamma=0$ exactly, and $\mu_{e^{-}}=-\mu_{e^{+}}$ with the common
+trace's chemical potentials are the statement: $\mu_\gamma=0$ exactly, and $\mu_{e_{-}}=-\mu_{e_{+}}$ with the common
 value fixed by neutrality.
 
 ## The Single-Carrier Limit

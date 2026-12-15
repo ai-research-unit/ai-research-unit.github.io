@@ -1,5 +1,6 @@
 # __Hadron Structure from QCD: the Bound-State Problem__
 
+
 ----> <a href="../articles_physics_simplified/hadron-structure-from-qcd-the-bound-state-problem_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
@@ -241,7 +242,7 @@ The sum is $0.35$, consistent with the $0.32$ above within its uncertainty and t
 **The rule.** The first moment of the difference of the two spin structure functions is predicted to all orders:
 
 $$
-\int_0^1\left[g_1^p(x,Q^2)-g_1^n(x,Q^2)\right]dx=\frac{g_A}{6}\left[1-\frac{\alpha_s}{\pi}-3.58\left(\frac{\alpha_s}{\pi}\right)^2-20.2\left(\frac{\alpha_s}{\pi}\right)^3-\dots\right] .
+\int_0^1\left[g_{1,p}(x,Q^2)-g_{1,n}(x,Q^2)\right]dx=\frac{g_A}{6}\left[1-\frac{\alpha_s}{\pi}-3.58\left(\frac{\alpha_s}{\pi}\right)^2-20.2\left(\frac{\alpha_s}{\pi}\right)^3-\dots\right] .
 $$
 
 This is the spin analogue of the Gross–Llewellyn Smith sum rule in [the parton-model article](the-parton-model-and-deep-inelastic-scattering.html): a first moment, protected against the parton densities, with a purely perturbative coefficient.
@@ -257,7 +258,7 @@ The series, term by term. With $g_A/6=0.2126$ and the one-loop coupling from [th
 The comparison with the measurement. The first row is at $Q=5.655\times10^{-20}$ because that is where the measurement sits: $Q^{2}=3.214\times10^{-39}$. There the measured value is
 
 $$
-\Gamma_1^{p-n}=0.192\pm0.004 ,
+\Gamma_{p-n,1}=0.192\pm0.004 ,
 $$
 
 against the predicted $0.184$. The difference of $0.008$ is the size of the higher-twist correction, of order $\mu_4^2/Q^2$ with $\mu_4^2$ a few hundredths of $Q^{2}$, which a leading-twist series does not contain; at the $Z$ the same correction is negligible but the data are less precise. The table shows why the truncation is not a precision statement at $3.214\times10^{-39}$: the three corrections are $0.090$, $0.029$ and $0.015$, and their successive ratios are $0.32$ and $0.50$ — growing, not shrinking like $\alpha_s$. A series whose terms stop falling is at the end of what it can say, and the fourth term is expected at about $0.01$, more than twice the measurement error. The same ratios at $M_Z$ are $0.13$ and $0.22$, so the series is far better behaved where the coupling is smaller. It is asymptotic, useful for three terms at the $Z$ and for fewer at low $Q^2$, which is the behaviour [the running article](asymptotic-freedom-and-the-running-of-the-strong-coupling.html) described for the coupling itself.
@@ -345,7 +346,7 @@ The framework represents the proton, the condensate, the anomaly and the winding
 | $\delta\Sigma$ | Quark spin fraction, $0.32$ |
 | $L_q$, $J_g$ | Quark orbital and gluon total angular momentum |
 | $g_A$ | Axial charge, $1.2754$ |
-| $\Gamma_1^{p-n}$ | First moment of $g_1^p-g_1^n$ |
+| $\Gamma_{p-n,1}$ | First moment of $g_{1,p}-g_{1,n}$ |
 | $a$ | Lattice spacing |
 | $m_{\text{const}}$ | Constituent quark mass, $\approx1.098\times10^{-20}$ |
 | $N_c$ | The count of spatial lines, $3$ |

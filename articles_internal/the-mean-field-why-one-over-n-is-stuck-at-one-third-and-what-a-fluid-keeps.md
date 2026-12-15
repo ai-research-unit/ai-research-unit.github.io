@@ -1,5 +1,6 @@
 # __The Mean Field: $1/N$ at Fixed $g^{2}N$, Why the Dial Is Stuck at One Third, and What a Fluid Keeps__
 
+
 We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 
 Internal working note. No menu links it and no sitemap lists it. Companion to *The Approximations of the Standard
@@ -131,11 +132,11 @@ $g^{2}$ and a vertex carries $1/g^{2}$. Draw the diagram in the double-line nota
 colour lines. Let $V$ be the number of vertices, $E$ the number of propagators, $F$ the number of closed colour
 loops, and $L$ the number of loops.
 
-**The colour weight.** Each closed colour loop gives a factor $N$, so the diagram carries $N^{F}$. The coupling gives
+**The colour weight.** Each closed colour loop gives a factor $N$, so the diagram carries $N_{F}$. The coupling gives
 $(g^{2})^{E}(1/g^{2})^{V}$. Together,
 
 $$
-\text{weight}=N^{F}g^{2E-2V}.
+\text{weight}=N_{F}g^{2E-2V}.
 $$
 
 **Euler.** For a diagram drawn on a closed surface of genus $g$, $V-E+F=2-2g$, so $F=2-2g-V+E$ and
@@ -543,7 +544,7 @@ condensate. **A reader who imports the axis has imported the condensate with it.
 4. The kind of number. $N$ is a fact about the group, not a parameter and not a constant of the algebra. §2.1.
 5. The contrast. $\alpha_s$ is a reading; $N=3$ is a definition. §2.2.
 6. The near-miss. $1/N_f$ is refused because the rows carry a sum over $f$. §2.3.
-7. The counting. Weight $N^{F}g^{2E-2V}=N^{2-2g}\lambda^{E-V}$. §3.1.
+7. The counting. Weight $N_{F}g^{2E-2V}=N^{2-2g}\lambda^{E-V}$. §3.1.
 8. The genus expansion. Even powers of $1/N$ only. §3.1.
 9. The consequences. Meson width $1/N$, baryon mass $N$, size $N^{1/3}$. §3.2.
 10. The coupling. $\lambda=4.44$ at $M_Z$. §3.3.

@@ -1,5 +1,6 @@
 # __The Vector Ward Identity and Why the Charge Is Not Renormalised__
 
+
 **Charge convention.** The corpus charge is $e$ with $e^{2}=\alpha_u=1/861.023$ (unrationalized: Coulomb potential $e/r$); rationalized amplitude factors are written explicitly as $2\sqrt{2}\,\pi e$.
 
 
@@ -88,18 +89,18 @@ diagram.
 Write the renormalised quantities as
 
 $$
-\Gamma_\mu=Z_1\Gamma^{\mathrm{bare}}_\mu,
+\Gamma_\mu=Z_1\Gamma_{\mathrm{bare},\mu},
 \qquad
-S=Z_2S^{\mathrm{bare}},
+S=Z_2S_{\mathrm{bare}},
 \qquad
-A_\mu=Z_3^{1/2}A^{\mathrm{bare}}_\mu .
+A_\mu=Z_3^{1/2}A_{\mathrm{bare},\mu} .
 $$
 
 The identity, written in the renormalised quantities, is
 
 $$
-k_\mu Z_1\Gamma^{\mathrm{bare}}_\mu=Z_2^{-1}\bigl(S^{\mathrm{bare}}\bigr)^{-1}(p)
--Z_2^{-1}\bigl(S^{\mathrm{bare}}\bigr)^{-1}(p-k),
+k_\mu Z_1\Gamma_{\mathrm{bare},\mu}=Z_2^{-1}\bigl(S_{\mathrm{bare}}\bigr)^{-1}(p)
+-Z_2^{-1}\bigl(S_{\mathrm{bare}}\bigr)^{-1}(p-k),
 $$
 
 and the bare identity makes the two sides equal, so $Z_1=Z_2$.

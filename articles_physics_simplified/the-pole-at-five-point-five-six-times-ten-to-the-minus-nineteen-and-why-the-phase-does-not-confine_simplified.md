@@ -1,5 +1,6 @@
 # __The Pole at $5.56\times10^{-19}$, and Why the Phase Does Not Confine (simplified)__
 
+
 ----> <a href="../articles_physics/the-pole-at-five-point-five-six-times-ten-to-the-minus-nineteen-and-why-the-phase-does-not-confine.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 

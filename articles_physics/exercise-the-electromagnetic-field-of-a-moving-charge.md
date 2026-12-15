@@ -1,5 +1,8 @@
 # __Exercise: The Electromagnetic Field of a Moving Charge__
 
+**Charge and coupling convention.** Charges are dimensionless Original Planck charges with $\epsilon_0=1$; $e^{2}=\alpha_u=1/861.023$, the Coulomb potential is $e/r$, and the electron carries $q=-e$. Electromagnetic potentials use the unrationalized normalization $\tilde A_\Phi=\mu q\,\tilde V_\Phi/(D\cosh\theta_{\mathrm{rap}})$ with no $4\pi$ in the potential.
+
+
 ----> <a href="../articles_physics_simplified/exercise-the-electromagnetic-field-of-a-moving-charge_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
@@ -7,7 +10,7 @@
 
 This is one of the exercises in the electromagnetism series. It applies the apparatus of a single parent article, *Radiation from Accelerated Charges in Biquaternionic Form*, which declares it as the general case of the two downstream exercises; the sibling declaration covers *Exercise: The Electromagnetic Field of a Uniformly Moving Charge*, which is the case of vanishing acceleration. Every object used below — the retarded solution, the Liénard–Wiechert potential, the field split, and the two component formulas — is inherited from that parent and its own parents, and no new formalism is introduced. The task of the exercise is to *perform the differentiation the parent asserts*, to verify the two falloff laws rather than quote them, and to check the retarded denominator and the charge sign on two independent worldlines.
 
-**What is assumed.** The algebra, the sectors, the conjugations, the gradient and the d'Alembertian are those of *Algebra and Element Conventions*, *Operator and Calculus Conventions* and *Frame and Metric Conventions*, and none is restated here. The field-strength biquaternion $\tilde{F} = i\vec E - c\vec B$ (pure vector), the potential $\tilde{A}_{\Phi} = i\,a'_te_t + \vec A$, and the four-current $\tilde J_{\Phi} = ic\rho\,e_t + \vec J$, whose normalised source is $Z\,\tilde{J}_{\Phi} = \frac{i\rho}{\epsilon}e_t + Z\,\vec J$. The permittivity and permeability $\epsilon,\mu$ carry $c = 1/\sqrt{\epsilon\mu}$ with vacuum value $c_0$, and $\vec H = \vec B/\mu$. The charge $ϙ$ moves on the worldline $x_q(t')\,\vec e_x+y_q(t')\,\vec e_y+z_q(t')\,\vec e_z$, with coordinate velocity $\vec v(t') = d(x_q\,\vec e_x+y_q\,\vec e_y+z_q\,\vec e_z)/dt'$, $\tanh\theta_{\mathrm{rap}}=\lvert\vec v\rvert/c=\tanh\theta_{\mathrm{rap}}$ along $\vec u_{\mathrm{rap}}$, and acceleration $d\vec v/dt'_{\mathrm{ret}}$; all source quantities in the retarded formulas are evaluated at the retarded clock. The clock is $t'=r'_t/c$, so $c\,d/dr'_t=d/dt'$ and the temporal coefficient $r'_t$ of the four-position stays a length. No object of the informational sector arises below; the boost rotor is invoked only in Problem 5.
+**What is assumed.** The algebra, the sectors, the conjugations, the gradient and the d'Alembertian are those of *Algebra and Element Conventions*, *Operator and Calculus Conventions* and *Frame and Metric Conventions*, and none is restated here. The field-strength biquaternion $\tilde{F} = i\vec E - c\vec B$ (pure vector), the potential $\tilde{A}_{\Phi} = i\,a'_te_t + \vec A$, and the four-current $\tilde J_{\Phi} = ic\rho\,e_t + \vec J$, whose normalised source is $Z\,\tilde{J}_{\Phi} = \frac{i\rho}{\epsilon}e_t + Z\,\vec J$. The permittivity and permeability $\epsilon,\mu$ carry $c = 1/\sqrt{\epsilon\mu}$ with vacuum value $c_0$, and $\vec H = \vec B/\mu$. The charge $q$ moves on the worldline $x_q(t')\,\vec e_x+y_q(t')\,\vec e_y+z_q(t')\,\vec e_z$, with coordinate velocity $\vec v(t') = d(x_q\,\vec e_x+y_q\,\vec e_y+z_q\,\vec e_z)/dt'$, $\tanh\theta_{\mathrm{rap}}=\lvert\vec v\rvert/c=\tanh\theta_{\mathrm{rap}}$ along $\vec u_{\mathrm{rap}}$, and acceleration $d\vec v/dt'_{\mathrm{ret}}$; all source quantities in the retarded formulas are evaluated at the retarded clock. The clock is $t'=r'_t/c$, so $c\,d/dr'_t=d/dt'$ and the temporal coefficient $r'_t$ of the four-position stays a length. No object of the informational sector arises below; the boost rotor is invoked only in Problem 5.
 
 **What is to be shown.** Problem 1 derives the retarded time and its two derivatives, distinguishes the field point from the source point at retarded time, and assembles the Liénard–Wiechert potential as a single biquaternion. Problem 2 performs the differentiation $\tilde{F} = (\tilde\nabla_\Phi)^{\natural}\tilde{A}_{\Phi}$ and exhibits the exact split of the field into a part independent of $d(\vec v)/dt'_{\mathrm{ret}}$ and a part linear in $d(\vec v)/dt'_{\mathrm{ret}}$. Problem 3 treats the velocity field, Problem 4 the acceleration field, and each verifies its falloff law ($1/R^2$ and $1/R$) by recomputation rather than assertion. Problem 5 fixes the boost-rotor direction convention and establishes how the *field* transforms under a boost, which is not the four-vector rule. Problem 6 checks the retarded denominator $\kappa = 1-\vec u_R\cdot\vec v$ and the charge sign on two independent cases, uniform motion and motion with nonzero acceleration.
 
@@ -15,15 +18,15 @@ This is one of the exercises in the electromagnetism series. It applies the appa
 $$
 D = R - \vec R\cdot\vec v = R\kappa, \qquad \kappa = 1 - \vec u_R\cdot\vec v,
 $$
-the Liénard–Wiechert potential is $\tilde{A}_{\Phi} = \frac{\mu ϙ}{4\pi D}\,\tilde{V}_{\Phi}/\cosh\theta_{\mathrm{rap}}$ with the four-velocity $\tilde{V}_{\Phi} = \cosh\theta_{\mathrm{rap}}\left(i\,e_t + \vec v(t'_{\mathrm{ret}})\right)$, and its field splits as
+the Liénard–Wiechert potential is $\tilde{A}_{\Phi} = \frac{\mu q}{D}\,\tilde{V}_{\Phi}/\cosh\theta_{\mathrm{rap}}$ with the four-velocity $\tilde{V}_{\Phi} = \cosh\theta_{\mathrm{rap}}\left(i\,e_t + \vec v(t'_{\mathrm{ret}})\right)$, and its field splits as
 $$
 \tilde{F} = \tilde{F}_v + \tilde{F}_a,
 $$
 $$
 \boxed{\;
-\vec E_v = \frac{ϙ}{\epsilon}\,\frac{(\operatorname{sech}^{2}\theta_{\mathrm{rap}})\left(\vec u_R-\vec v\right)}{\kappa^3 R^2},
+\vec E_v = \frac{q}{\epsilon}\,\frac{(\operatorname{sech}^{2}\theta_{\mathrm{rap}})\left(\vec u_R-\vec v\right)}{\kappa^3 R^2},
 \qquad
-\vec E_a = \frac{ϙ}{\epsilon c}\,\frac{\vec u_R\times\left[\left(\vec u_R-\vec v\right)\times\,d(\vec v)/dt'_{\mathrm{ret}}\right]}{\kappa^3 R},
+\vec E_a = \frac{q}{\epsilon c}\,\frac{\vec u_R\times\left[\left(\vec u_R-\vec v\right)\times\,d(\vec v)/dt'_{\mathrm{ret}}\right]}{\kappa^3 R},
 \qquad
 \vec B = \frac{1}{c}\,\vec u_R\times\vec E\;},
 $$
@@ -33,7 +36,7 @@ with $\vec E = \vec E_v+\vec E_a$. The parameter of the motion is the rapidity, 
 
 The retarded solution of the biquaternionic Maxwell equation is
 $$
-\tilde{A}_{\Phi}(r'_t, r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z) = \frac{\mu ϙ}{4\pi D}\,\tilde{V}_{\Phi}/\cosh\theta_{\mathrm{rap}},
+\tilde{A}_{\Phi}(r'_t, r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z) = \frac{\mu q}{D}\,\tilde{V}_{\Phi}/\cosh\theta_{\mathrm{rap}},
 $$
 and the parent's statement is that $\tilde{F} = (\tilde\nabla_\Phi)^{\natural}\tilde{A}_{\Phi}$ yields the two component formulas displayed above. The retarded time is defined *implicitly*, by
 $$
@@ -47,7 +50,7 @@ Numerical checks quoted below were performed on subluminal worldlines with a New
 
 ## Problem 1: The Retarded Time and the Liénard–Wiechert Potential
 
-**Statement.** (a) Derive $\partial/\partial t' t'_{\mathrm{ret}} = 1/\kappa$ and $\vec\nabla_\Phi t'_{\mathrm{ret}} = -\vec u_R/(c\kappa)$ from the implicit definition of $t'_{\mathrm{ret}}$. (b) Assemble the Liénard–Wiechert potential $\tilde{A}_{\Phi} = \frac{\mu ϙ}{4\pi D}\tilde{V}_{\Phi}/\cosh\theta_{\mathrm{rap}}$ and verify the three identities
+**Statement.** (a) Derive $\partial/\partial t' t'_{\mathrm{ret}} = 1/\kappa$ and $\vec\nabla_\Phi t'_{\mathrm{ret}} = -\vec u_R/(c\kappa)$ from the implicit definition of $t'_{\mathrm{ret}}$. (b) Assemble the Liénard–Wiechert potential $\tilde{A}_{\Phi} = \frac{\mu q}{D}\tilde{V}_{\Phi}/\cosh\theta_{\mathrm{rap}}$ and verify the three identities
 $$
 D = R\kappa = -\frac{1}{c}\,\mathrm{Sc}\!\left((\tilde{V}_{\Phi}/\cosh\theta_{\mathrm{rap}})(iR\,e_t+\vec R)^{\natural}\right),
 \qquad
@@ -79,7 +82,7 @@ $$
 $$
 Two points are worth recording because they are used implicitly throughout. First, $\kappa = 1-\vec u_R\cdot\vec v$ is *not* bounded below by $1$: for a receding charge, $\vec u_R\cdot\vec v<0$ and $\kappa>1$. The retarded formulas require $\kappa>0$, i.e. subluminal motion and no caustic; this restriction is not stated in the parent and returns as a gap below. Second, the field point and the source point are genuinely different events: $\vec R$ is the separation from the *emission* event, and the source velocity $\vec v(t'_{\mathrm{ret}})$ is the velocity at emission, not at the observation time. Every appearance of $\tanh\theta_{\mathrm{rap}}$ below is retarded.
 
-**Solution (b).** The parent's retarded convolution gives $\tilde{A}_{\Phi} = \frac{\mu ϙ}{4\pi D}\tilde{V}_{\Phi}/\cosh\theta_{\mathrm{rap}}$, with
+**Solution (b).** The parent's retarded convolution gives $\tilde{A}_{\Phi} = \frac{\mu q}{D}\tilde{V}_{\Phi}/\cosh\theta_{\mathrm{rap}}$, with
 $$
 D = R - \vec R\cdot\vec v = R\left(1-\vec u_R\cdot\vec v\right) = R\kappa .
 $$
@@ -104,9 +107,9 @@ Thus the whole construction is built from one null and one timelike element of $
 
 **Solution (c).** Writing $\tilde{A}_{\Phi} = i\,a'_te_t + \vec A$ and using $\epsilon\mu c^2 = 1$,
 $$
-\xi_{\mathrm{scp}} = \frac{ϙ}{\epsilon D},
+\xi_{\mathrm{scp}} = \frac{q}{\epsilon D},
 \qquad
-\vec A = \frac{\mu ϙ}{4\pi D}\vec v = \frac{\vec v}{c^2}\,\xi_{\mathrm{scp}} .
+\vec A = \frac{\mu q}{D}\vec v = \frac{\vec v}{c^2}\,\xi_{\mathrm{scp}} .
 $$
 
 The identities of (b) were verified numerically on accelerated worldlines: $|D - R\kappa| = 0$ by construction, $|D + \mathrm{Sc}((\tilde{V}_{\Phi}/\cosh\theta_{\mathrm{rap}})(iR\,e_t+\vec R)^{\natural})/c| \le 4\times10^{-16}$, $|\langle iR\,e_t+\vec R\rangle_{\natural}| \le 2\times10^{-15}$, and $|\langle\tilde{V}_{\Phi}/\cosh\theta_{\mathrm{rap}}\rangle_{\natural} + c^2/\cosh^{2}\theta_{\mathrm{rap}}| = 0$.
@@ -146,7 +149,7 @@ $$
 \qquad
 \,dD/dt'_{\mathrm{ret}} = -c\,\vec u_R\cdot\vec v + c\tanh^{2}\theta_{\mathrm{rap}} - \vec R\cdot\,d(\vec v)/dt'_{\mathrm{ret}} .
 $$
-Here $-\left(\vec u_R-\vec v\right)$ is the explicit part, since at fixed $t'_{\mathrm{ret}}$ one has $\partial/\partial R_j|_{\mathrm{exp}}D = \vec u_{R_j}-v_j$, and $dD/dt'_{\mathrm{ret}}$ is the retarded-time derivative. With $g = \frac{\mu ϙ}{4\pi}$ and $\tilde{A}_{\Phi} = g\,(\tilde{V}_{\Phi}/\cosh\theta_{\mathrm{rap}})/D$, the product rule (the gradient acts from the left, and $1/D$ is a scalar) gives
+Here $-\left(\vec u_R-\vec v\right)$ is the explicit part, since at fixed $t'_{\mathrm{ret}}$ one has $\partial/\partial R_j|_{\mathrm{exp}}D = \vec u_{R_j}-v_j$, and $dD/dt'_{\mathrm{ret}}$ is the retarded-time derivative. With $g = \mu q$ and $\tilde{A}_{\Phi} = g\,(\tilde{V}_{\Phi}/\cosh\theta_{\mathrm{rap}})/D$, the product rule (the gradient acts from the left, and $1/D$ is a scalar) gives
 $$
 \tilde{F} = (\tilde\nabla_\Phi)^{\natural}\frac{g\tilde{V}_{\Phi}/\cosh\theta_{\mathrm{rap}}}{D}
 = \frac{g}{D^2}\left[D\,(\tilde\nabla_\Phi)^{\natural}\!\left(\tilde{V}_{\Phi}/\cosh\theta_{\mathrm{rap}}\right) - \left((\tilde\nabla_\Phi)^{\natural}D\right)\tilde{V}_{\Phi}/\cosh\theta_{\mathrm{rap}}\right].
@@ -180,13 +183,13 @@ $$
 \vec B = \frac{1}{c}\vec u_R\times\vec E,
 $$
 $$
-\vec E_v = \frac{ϙ}{\epsilon}\,\frac{(\operatorname{sech}^{2}\theta_{\mathrm{rap}})\left(\vec u_R-\vec v\right)}{\kappa^3 R^2},
+\vec E_v = \frac{q}{\epsilon}\,\frac{(\operatorname{sech}^{2}\theta_{\mathrm{rap}})\left(\vec u_R-\vec v\right)}{\kappa^3 R^2},
 \qquad
-\vec E_a = \frac{ϙ}{\epsilon c}\,\frac{\vec u_R\times\left[\left(\vec u_R-\vec v\right)\times\,d(\vec v)/dt'_{\mathrm{ret}}\right]}{\kappa^3 R}.
+\vec E_a = \frac{q}{\epsilon c}\,\frac{\vec u_R\times\left[\left(\vec u_R-\vec v\right)\times\,d(\vec v)/dt'_{\mathrm{ret}}\right]}{\kappa^3 R}.
 $$
 Equivalently, in the single compact form
 $$
-\boxed{\;\vec E = \frac{ϙ}{\epsilon D^3}\left[\operatorname{sech}^{2}\theta_{\mathrm{rap}}\left(\vec R-R\vec v\right)
+\boxed{\;\vec E = \frac{q}{\epsilon D^3}\left[\operatorname{sech}^{2}\theta_{\mathrm{rap}}\left(\vec R-R\vec v\right)
 + \frac{1}{c}\,\vec R\times\left(\left(\vec R-R\vec v\right)\times\,d(\vec v)/dt'_{\mathrm{ret}}\right)\right]\;},
 $$
 whose first term reproduces $\vec E_v$ and whose second reproduces $\vec E_a$ when $D = R\kappa$ and $\vec R = R\vec u_R$ are used. The two factors $\operatorname{sech}^{2}\theta_{\mathrm{rap}}$ and $d(\vec v)/dt'_{\mathrm{ret}}$ make the two parts transform differently under $d(\vec v)/dt'_{\mathrm{ret}}\to-d(\vec v)/dt'_{\mathrm{ret}}$: $\vec E_v$ is even, $\vec E_a$ odd.
@@ -201,7 +204,7 @@ The full identity $c\,\mathrm{Vect}\bigl((\tilde\nabla_\Phi)^{\natural}\tilde{A}
 
 **Solution (a).** $\vec E_v$ is a function of the retarded data $(\vec u_R,\vec v,R)$ alone. If the emission event and the direction $\vec u_R$ (hence $\vec v$ and $\kappa$) are held fixed while $R$ is scaled, then
 $$
-\vec E_v = \frac{ϙ}{\epsilon}\,\frac{(\operatorname{sech}^{2}\theta_{\mathrm{rap}})}{\kappa^3}\,\frac{\vec u_R-\vec v}{R^2},
+\vec E_v = \frac{q}{\epsilon}\,\frac{(\operatorname{sech}^{2}\theta_{\mathrm{rap}})}{\kappa^3}\,\frac{\vec u_R-\vec v}{R^2},
 $$
 so $R^2|\vec E_v|$ is independent of $R$. This was checked numerically: with the retarded time, direction, and velocity held fixed and $R$ taken through $2.5,\,5,\,10,\,20$, the quantity $R^2|\vec E_v|$ stayed at $0.110513$ to all displayed digits, while $R|\vec E_a|$ stayed at $0.067453$. The scale invariance is a property of the *retarded* description; if the observation point is scaled about the charge's present position instead, $\kappa$ and $\vec u_R$ both change and the clean $1/R^2$ law is obscured. This is the first reason the field point and the source point must be kept distinct.
 
@@ -212,12 +215,12 @@ $$
 and direct evaluation gives
 $$
 \vec u_R\cdot\vec E_v
-= \frac{ϙ}{\epsilon}\,\frac{\operatorname{sech}^{2}\theta_{\mathrm{rap}}}{\kappa^3 R^2}\left(1-\vec u_R\cdot\vec v\right)
-= \frac{ϙ}{\epsilon}\,\frac{\operatorname{sech}^{2}\theta_{\mathrm{rap}}}{\kappa^2 R^2},
+= \frac{q}{\epsilon}\,\frac{\operatorname{sech}^{2}\theta_{\mathrm{rap}}}{\kappa^3 R^2}\left(1-\vec u_R\cdot\vec v\right)
+= \frac{q}{\epsilon}\,\frac{\operatorname{sech}^{2}\theta_{\mathrm{rap}}}{\kappa^2 R^2},
 $$
 so
 $$
-I_{1,v} = \left(\frac{ϙ}{\epsilon}\,\frac{\operatorname{sech}^{2}\theta_{\mathrm{rap}}}{\kappa^2 R^2}\right)^{\!2} > 0,
+I_{1,v} = \left(\frac{q}{\epsilon}\,\frac{\operatorname{sech}^{2}\theta_{\mathrm{rap}}}{\kappa^2 R^2}\right)^{\!2} > 0,
 \qquad
 I_{2,v} = \vec E_v\cdot\vec B_v = 0 .
 $$
@@ -225,11 +228,11 @@ The velocity field is therefore of electric type, with a nonzero longitudinal co
 
 **Solution (c).** At $\vec v = 0$ one has $\kappa = 1$, and
 $$
-\vec E_v = \frac{ϙ}{\epsilon}\,\frac{\vec u_R}{R^2},
+\vec E_v = \frac{q}{\epsilon}\,\frac{\vec u_R}{R^2},
 \qquad
 \vec B_v = 0 ,
 $$
-the Coulomb field of the charge at its retarded (and, for a stationary charge, present) position. The sign is the physical one: for a positive charge the field points radially away from the source. The acceleration field vanishes as well, so a charge instantaneously at rest with $d\vec v/dt'_{\mathrm{ret}}\ne0$ still has the full Coulomb $1/R^2$ velocity field at that instant. Flipping $ϙ\to-ϙ$ flips both parts, and this was verified componentwise on both a uniformly moving and an accelerated worldline.
+the Coulomb field of the charge at its retarded (and, for a stationary charge, present) position. The sign is the physical one: for a positive charge the field points radially away from the source. The acceleration field vanishes as well, so a charge instantaneously at rest with $d\vec v/dt'_{\mathrm{ret}}\ne0$ still has the full Coulomb $1/R^2$ velocity field at that instant. Flipping $q\to-q$ flips both parts, and this was verified componentwise on both a uniformly moving and an accelerated worldline.
 
 ## Problem 4: The Acceleration Field and Its $1/R$ Falloff
 
@@ -237,7 +240,7 @@ the Coulomb field of the charge at its retarded (and, for a stationary charge, p
 
 **Solution (a).** The acceleration field is
 $$
-\vec E_a = \frac{ϙ}{\epsilon c}\,\frac{\vec u_R\times\left[\left(\vec u_R-\vec v\right)\times\,d(\vec v)/dt'_{\mathrm{ret}}\right]}{\kappa^3 R},
+\vec E_a = \frac{q}{\epsilon c}\,\frac{\vec u_R\times\left[\left(\vec u_R-\vec v\right)\times\,d(\vec v)/dt'_{\mathrm{ret}}\right]}{\kappa^3 R},
 $$
 so with the retarded configuration fixed, $R|\vec E_a|$ is independent of $R$, while the velocity field falls one power faster. The same numerical run that held $R^2|\vec E_v|$ constant gave $R|\vec E_a| = 0.067453$ for $R = 2.5$ through $20$. The physical consequence is immediate: at large $R$ the acceleration field dominates, and the ratio $|\vec E_v|/|\vec E_a|$ falls off as $1/R$. In the run above the ratio went $4.905$ at $R=1$, $2.453$ at $R=2$, $1.226$ at $R=4$, and $0.613$ at $R=8$ — it halves as $R$ doubles, which is the $1/R$ law of the acceleration field relative to the $1/R^2$ law of the velocity field. This is the quantitative content of "the far-zone field is the radiation field alone."
 
@@ -259,12 +262,12 @@ The radiation field of an accelerated charge is the pointwise realization of the
 
 **Solution (c).** At an instant of rest, $\vec v = 0$ and $\kappa = 1$, so
 $$
-\vec E_a = \frac{ϙ}{\epsilon c}\,\vec u_R\times\left(\vec u_R\times\,d(\vec v)/dt'_{\mathrm{ret}}\right)
-= -\frac{ϙ}{\epsilon c}\,\frac{d(\vec v_{\perp}/c)/dt'_{\mathrm{ret}}}{R},
+\vec E_a = \frac{q}{\epsilon c}\,\vec u_R\times\left(\vec u_R\times\,d(\vec v)/dt'_{\mathrm{ret}}\right)
+= -\frac{q}{\epsilon c}\,\frac{d(\vec v_{\perp}/c)/dt'_{\mathrm{ret}}}{R},
 \qquad
 \,d(\vec v_{\perp}/c)/dt'_{\mathrm{ret}} \equiv \,d(\vec v)/dt'_{\mathrm{ret}} - \vec u_R\left(\vec u_R\cdot\,d(\vec v)/dt'_{\mathrm{ret}}\right).
 $$
-The acceleration field opposes the retarded transverse acceleration, and it is $1/R$. Choosing a worldline with $\vec v(0)=0$, $d\vec v/dt'_{\mathrm{ret}} = a\vec u_y$ and observing at $r'_t = |r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z|/c$ so that $t'_{\mathrm{ret}} = 0$ exactly, the numerical field matched $-\frac{ϙ}{\epsilon c}\left(d(\vec v_{\perp}/c)/dt'_{\mathrm{ret}}\right)/R$ to $7\times10^{-18}$; $\vec u_R\cdot\vec E_a$ and $I_{1,a}$, $I_{2,a}$ vanished to better than $10^{-18}$.
+The acceleration field opposes the retarded transverse acceleration, and it is $1/R$. Choosing a worldline with $\vec v(0)=0$, $d\vec v/dt'_{\mathrm{ret}} = a\vec u_y$ and observing at $r'_t = |r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z|/c$ so that $t'_{\mathrm{ret}} = 0$ exactly, the numerical field matched $-\frac{q}{\epsilon c}\left(d(\vec v_{\perp}/c)/dt'_{\mathrm{ret}}\right)/R$ to $7\times10^{-18}$; $\vec u_R\cdot\vec E_a$ and $I_{1,a}$, $I_{2,a}$ vanished to better than $10^{-18}$.
 
 **Solution (d).** Since the two falloffs differ by one power of $R$, there is a radius beyond which $|\vec E_a|>|\vec E_v|$ for fixed retarded direction and velocity. In the scaling run the crossover occurred near $R\approx5$. In the far zone one may therefore replace $\vec E$ by $\vec E_a$ alone; the resulting field is null and transverse, and its Poynting flux integrates to the relativistic Larmor power of the parent article. The velocity field, by contrast, carries the energy permanently bound to the charge and does not escape.
 
@@ -304,27 +307,27 @@ $$
 $$
 to machine precision. Across six random boosts and random test fields, the similarity $\tilde U_{\Psi,\mathrm b}^{\natural}\tilde{F}\tilde U_{\Psi,\mathrm b}$ matched the standard formulas to $4\times10^{-16}$, while $\tilde U_{\mathrm{lor}}\tilde{F}\tilde U_{\mathrm{lor}}{}^{*}$ and its variants did not. The similarity preserves purity of the vector, $\mathrm{Sc}(\tilde U_{\Psi,\mathrm b}^{\natural}\tilde{F}\tilde U_{\Psi,\mathrm b}) = \mathrm{Sc}(\tilde{F}) = 0$, as it must.
 
-**Solution (c).** Boosting the rest-frame Coulomb field of the charge to the lab frame with the similarity above reproduces the velocity field of Problem 3. In the rest frame the field at the corresponding event is $\vec E_2 = \frac{ϙ}{\epsilon}\vec R_2/R_2^3$ with $\vec R_2$ the boosted separation, and transforming back gives
+**Solution (c).** Boosting the rest-frame Coulomb field of the charge to the lab frame with the similarity above reproduces the velocity field of Problem 3. In the rest frame the field at the corresponding event is $\vec E_2 = \frac{q}{\epsilon}\vec R_2/R_2^3$ with $\vec R_2$ the boosted separation, and transforming back gives
 $$
-\vec E_v = \frac{ϙ}{\epsilon}\,\frac{(\operatorname{sech}^{2}\theta_{\mathrm{rap}})\left(\vec u_R-\vec v\right)}{\kappa^3 R^2}
+\vec E_v = \frac{q}{\epsilon}\,\frac{(\operatorname{sech}^{2}\theta_{\mathrm{rap}})\left(\vec u_R-\vec v\right)}{\kappa^3 R^2}
 $$
 exactly. For a worldline with $\vec v = (0.35,-0.25,0.45)c$ and an observation at $R = 2.609$, $\kappa = 0.439$, the boosted Coulomb field and the Liénard–Wiechert velocity field agreed to $7\times10^{-18}$; using the opposite (present-position or wrong-sign) boost convention gave a discrepancy of $4\times10^{-2}$, so the convention is doing real work. The parent's remark that the uniformly moving field is "equivalently ... the boost of the Coulomb field" is correct in content, but it is silent on which transformation law is meant, and the four-vector rotor conjugation that the framework uses elsewhere is not it.
 
 ## Problem 6: The Retarded Denominator and the Charge Sign on Two Independent Cases
 
-**Statement.** Check the retarded denominator $\kappa = 1-\vec u_R\cdot\vec v$ and the charge sign on (a) uniform motion and (b) motion with nonzero acceleration. In each case verify $D = R\kappa$ and the sign under $ϙ\to-ϙ$.
+**Statement.** Check the retarded denominator $\kappa = 1-\vec u_R\cdot\vec v$ and the charge sign on (a) uniform motion and (b) motion with nonzero acceleration. In each case verify $D = R\kappa$ and the sign under $q\to-q$.
 
 **Solution (a) — uniform motion.** For $d\vec v/dt'_{\mathrm{ret}} = 0$ one has $d(\vec v)/dt'_{\mathrm{ret}} = 0$, so $\vec E_a = 0$ and $\vec E = \vec E_v$ exactly. Taking $\vec v = 0.6c\,\vec u_x$ and three observation events, the retarded configurations gave
 $$
 \kappa = 0.4467,\quad 0.4316,\quad 1.0450,
 $$
-with $|D - R\kappa| = 0$ and the field identity $c\,\mathrm{Vect}((\tilde\nabla_\Phi)^{\natural}\tilde{A}_{\Phi}) = \tilde F = i\vec E-c\vec B$ holding to $2\times10^{-11}$. The three values illustrate both facts about $\kappa$: it can be considerably less than $1$ (charge approaching, $\vec u_R\cdot\vec v>0$) and it can exceed $1$ (charge receding, $\vec u_R\cdot\vec v<0$). It is the denominator of $(1-\vec u_R\cdot\vec v)$, not a $\cosh\theta_{\mathrm{rap}}$-factor and not bounded below by unity. Flipping $ϙ\to-ϙ$ flipped the field exactly, $\vec E(-ϙ) = -\vec E(ϙ)$ to $0$.
+with $|D - R\kappa| = 0$ and the field identity $c\,\mathrm{Vect}((\tilde\nabla_\Phi)^{\natural}\tilde{A}_{\Phi}) = \tilde F = i\vec E-c\vec B$ holding to $2\times10^{-11}$. The three values illustrate both facts about $\kappa$: it can be considerably less than $1$ (charge approaching, $\vec u_R\cdot\vec v>0$) and it can exceed $1$ (charge receding, $\vec u_R\cdot\vec v<0$). It is the denominator of $(1-\vec u_R\cdot\vec v)$, not a $\cosh\theta_{\mathrm{rap}}$-factor and not bounded below by unity. Flipping $q\to-q$ flipped the field exactly, $\vec E(-q) = -\vec E(q)$ to $0$.
 
 **Solution (b) — nonzero acceleration.** For an accelerated subluminal worldline with $\vec v(T) = (0.2,\,0.2T,\,0.05)c$ and $\vec a(T) = (0,\,0.2,\,0)c$, four observation events gave
 $$
 \kappa = 0.9493,\quad 0.6804,\quad 1.1364,\quad 0.9069,
 $$
-again with $|D-R\kappa| = 0$ and the field identity holding to $7\times10^{-12}$; the velocity and acceleration brackets matched their component forms to $4\times10^{-18}$. Here both parts contribute: $\vec E_v$ carries the $\operatorname{sech}^{2}\theta_{\mathrm{rap}}$ factor, $\vec E_a$ the transverse acceleration. Flipping the charge flipped both parts exactly, $\vec E_v(-ϙ) = -\vec E_v(ϙ)$ and $\vec E_a(-ϙ) = -\vec E_a(ϙ)$, verified componentwise to $0$. The two cases are logically independent: in (a) the acceleration bracket vanishes identically for every event, while in (b) it does not, so the check of the sign and of $\kappa$ in (b) is not a repetition of (a). The retarded denominator also behaves differently: in (a) $\kappa$ is constant along the worldline for a given observation direction, whereas in (b) it varies event by event because $\vec u_R$ and $\vec v$ both change with $t'_{\mathrm{ret}}$.
+again with $|D-R\kappa| = 0$ and the field identity holding to $7\times10^{-12}$; the velocity and acceleration brackets matched their component forms to $4\times10^{-18}$. Here both parts contribute: $\vec E_v$ carries the $\operatorname{sech}^{2}\theta_{\mathrm{rap}}$ factor, $\vec E_a$ the transverse acceleration. Flipping the charge flipped both parts exactly, $\vec E_v(-q) = -\vec E_v(q)$ and $\vec E_a(-q) = -\vec E_a(q)$, verified componentwise to $0$. The two cases are logically independent: in (a) the acceleration bracket vanishes identically for every event, while in (b) it does not, so the check of the sign and of $\kappa$ in (b) is not a repetition of (a). The retarded denominator also behaves differently: in (a) $\kappa$ is constant along the worldline for a given observation direction, whereas in (b) it varies event by event because $\vec u_R$ and $\vec v$ both change with $t'_{\mathrm{ret}}$.
 
 ## Where the Parent Leaves a Gap
 
@@ -358,13 +361,13 @@ again with $|D-R\kappa| = 0$ and the field identity holding to $7\times10^{-12}$
 4. **The scalar pairing.** $\mathrm{Sc}((i\,e_t+\vec v)(iRe_t-\vec R))=(ic)(iR)-\vec v\cdot(-\vec R)=-cR+\vec v\cdot\vec R=-cD$, so $D=-\mathrm{Sc}((\tilde V_{\Phi}/\cosh\theta_{\mathrm{rap}})(iRe_t+\vec R)^{\natural})/c$.
 5. **The null separation.** $\langle iRe_t+\vec R\rangle_{\natural}=(iR)^2+|\vec R|^2=-R^2+R^2=0$.
 6. **The four-velocity norms.** $\langle\tilde V_{\Phi}\rangle_{\natural}=\cosh^{2}\theta_{\mathrm{rap}}(-c^2+|\vec v|^2)=-c^2\cosh^{2}\theta_{\mathrm{rap}}(\operatorname{sech}^{2}\theta_{\mathrm{rap}})=-c^2$, and dividing by $\cosh^{2}\theta_{\mathrm{rap}}$ gives $\langle\tilde V_{\Phi}/\cosh\theta_{\mathrm{rap}}\rangle_{\natural}=-1/\cosh^{2}\theta_{\mathrm{rap}}$.
-7. **The potential split.** $\xi_{\mathrm{scp}}=ϙ/(\epsilon D)$ and $\vec A=(\mu ϙ/4\pi D)\vec v=(\vec v^2)\xi_{\mathrm{scp}}$, since $\mu c^2=1/\epsilon$.
+7. **The potential split.** $\xi_{\mathrm{scp}}=q/(\epsilon D)$ and $\vec A=(\mu q/D)\vec v=(\vec v^2)\xi_{\mathrm{scp}}$, since $\mu c^2=1/\epsilon$.
 8. **The null gradient.** $N(-ie_t+\vec u_R)=(-i)^2+|\vec u_R|^2=-1+1=0$, so $\tilde\Lambda_{\Phi,\mathrm{ret}}=(-ie_t+\vec u_R)/(c\kappa)$ is a zero divisor and the light cone enters the differentiation.
-9. **The velocity field.** $\vec E_v=ϙ(\operatorname{sech}^{2}\theta_{\mathrm{rap}})(\vec u_R-\vec v)/(\epsilon\kappa^3R^2)$ and $\vec u_R\cdot\vec E_v=ϙ(\operatorname{sech}^{2}\theta_{\mathrm{rap}})\kappa/(\epsilon\kappa^3R^2)=ϙ(\operatorname{sech}^{2}\theta_{\mathrm{rap}})/(\epsilon\kappa^2R^2)$, since $\vec u_R\cdot(\vec u_R-\vec v)=\kappa$.
+9. **The velocity field.** $\vec E_v=q(\operatorname{sech}^{2}\theta_{\mathrm{rap}})(\vec u_R-\vec v)/(\epsilon\kappa^3R^2)$ and $\vec u_R\cdot\vec E_v=q(\operatorname{sech}^{2}\theta_{\mathrm{rap}})\kappa/(\epsilon\kappa^3R^2)=q(\operatorname{sech}^{2}\theta_{\mathrm{rap}})/(\epsilon\kappa^2R^2)$, since $\vec u_R\cdot(\vec u_R-\vec v)=\kappa$.
 10. **The velocity invariants.** $I_{1,v}=\vec E_v^2-|\vec u_R\times\vec E_v|^2=(\vec u_R\cdot\vec E_v)^2>0$ and $I_{2,v}=0$: electric type, with $\langle\tilde F_v\rangle_{\natural}=-\epsilon I_{1,v}\neq0$.
-11. **The acceleration field.** $\vec E_a=ϙ\vec u_R\times[(\vec u_R-\vec v)\times d(\vec v)/dt'_{\mathrm{ret}}]/(\epsilon c\kappa^3R)$ is transverse by the double cross product, and $I_{1,a}=I_{2,a}=0$ gives $\tilde F_a^2=-\langle\tilde F_a\rangle_{\natural}=0$.
+11. **The acceleration field.** $\vec E_a=q\vec u_R\times[(\vec u_R-\vec v)\times d(\vec v)/dt'_{\mathrm{ret}}]/(\epsilon c\kappa^3R)$ is transverse by the double cross product, and $I_{1,a}=I_{2,a}=0$ gives $\tilde F_a^2=-\langle\tilde F_a\rangle_{\natural}=0$.
 12. **The falloffs.** With the retarded configuration fixed, $R^2|\vec E_v|=0.110513$ and $R|\vec E_a|=0.067453$ for $R=2.5,5,10,20$, while $|\vec E_v|/|\vec E_a|=4.905,\,2.453,\,1.226,\,0.613$ at $R=1,2,4,8$, halving as $R$ doubles.
-13. **The Coulomb limit.** $\vec v=0$, $\kappa=1$ gives $\vec E_v=ϙ\vec u_R/(\epsilon R^2)$ and $\vec B_v=0$, and $ϙ\to-ϙ$ reverses both $\vec E_v$ and $\vec E_a$ exactly.
+13. **The Coulomb limit.** $\vec v=0$, $\kappa=1$ gives $\vec E_v=q\vec u_R/(\epsilon R^2)$ and $\vec B_v=0$, and $q\to-q$ reverses both $\vec E_v$ and $\vec E_a$ exactly.
 14. **The boost test.** $\vec E=(0.3,-0.7,0.4)$, $\vec B=(0.5,0.2,-0.6)$, $\vec v_b=0.6c\,\vec u_z$, $\cosh\theta_{\mathrm{rap}}=1.25$: $0.6\vec e_z\times\vec B_\perp=(-0.12,0.30,0)$, so $\vec E_\perp=1.25[(0.3,-0.7,0)+(-0.12,0.30,0)]=(0.225,-0.5,0)$ with $\vec E_z=0.4$, and $\vec B_\perp=1.25[(0.5,0.2,0)-(0.42,0.18,0)]=(0.1,0.025,0)$.
 
 ## Situation in Case of a Particular Spatial Direction
@@ -385,15 +388,15 @@ The two projectors $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u_{\mathrm
 
 ## Summary
 
-The Liénard–Wiechert potential of a point charge is the single biquaternion $\tilde{A}_{\Phi} = \frac{\mu ϙ}{4\pi D}\tilde{V}_{\Phi}/\cosh\theta_{\mathrm{rap}}$, built from the null retarded separation $iR\,e_t+\vec R$ and the four-velocity $\tilde{V}_{\Phi} = \cosh\theta_{\mathrm{rap}}\left(i\,e_t+\vec v(t'_{\mathrm{ret}})\right)$, paired through $D = R\kappa = -\frac{1}{c\cosh\theta_{\mathrm{rap}}}\,\mathrm{Sc}\!\left(\tilde{V}_{\Phi}(iR\,e_t+\vec R)^{\natural}\right)$ with $\kappa = 1-\vec u_R\cdot\vec v$. Differentiating it once with the biquaternionic gradient gives the whole field, because the retarded time satisfies $(\tilde\nabla_\Phi)^{\natural}t'_{\mathrm{ret}} = \frac{1}{c\kappa}\left(-ie_t+\vec u_R\right)$, a null biquaternion. The field separates exactly into a part independent of the acceleration and a part linear in it,
+The Liénard–Wiechert potential of a point charge is the single biquaternion $\tilde{A}_{\Phi} = \frac{\mu q}{D}\tilde{V}_{\Phi}/\cosh\theta_{\mathrm{rap}}$, built from the null retarded separation $iR\,e_t+\vec R$ and the four-velocity $\tilde{V}_{\Phi} = \cosh\theta_{\mathrm{rap}}\left(i\,e_t+\vec v(t'_{\mathrm{ret}})\right)$, paired through $D = R\kappa = -\frac{1}{c\cosh\theta_{\mathrm{rap}}}\,\mathrm{Sc}\!\left(\tilde{V}_{\Phi}(iR\,e_t+\vec R)^{\natural}\right)$ with $\kappa = 1-\vec u_R\cdot\vec v$. Differentiating it once with the biquaternionic gradient gives the whole field, because the retarded time satisfies $(\tilde\nabla_\Phi)^{\natural}t'_{\mathrm{ret}} = \frac{1}{c\kappa}\left(-ie_t+\vec u_R\right)$, a null biquaternion. The field separates exactly into a part independent of the acceleration and a part linear in it,
 $$
 \tilde{F}_v = \frac{g}{D^2}\left[\left(\vec u_R-\vec v\right)\tilde{V}_{\Phi}/\cosh\theta_{\mathrm{rap}} + \frac{2\,dD_{0}/dt'_{\mathrm{ret}}}{c\kappa}\tilde{\mathcal L}_{\Phi,\mathrm{ret}}\tilde{V}_{\Phi}/\cosh\theta_{\mathrm{rap}}\right],
 \qquad
 \tilde{F}_a = \frac{g}{D^2}\left[-2R\,\tilde{\mathcal L}_{\Phi,\mathrm{ret}}d(\vec v)/dt'_{\mathrm{ret}} - \frac{2\,\vec R\cdot\,d(\vec v)/dt'_{\mathrm{ret}}}{c\kappa}\tilde{\mathcal L}_{\Phi,\mathrm{ret}}\tilde{V}_{\Phi}/\cosh\theta_{\mathrm{rap}}\right],
 $$
-with $\tilde{\mathcal L}_{\Phi,\mathrm{ret}} = \tilde{\mathcal L}_{\Phi}(\vec u_R) = i\tilde\Pi_{\mathrm{id}}(\vec u_R) = \tfrac{i}{2}e_t-\tfrac12\vec u_R$, $dD_{0}/dt'_{\mathrm{ret}} = -c\left(\vec u_R\cdot\vec v-\tanh^{2}\theta_{\mathrm{rap}}\right)$, and $g = \mu ϙ/4\pi$.
+with $\tilde{\mathcal L}_{\Phi,\mathrm{ret}} = \tilde{\mathcal L}_{\Phi}(\vec u_R) = i\tilde\Pi_{\mathrm{id}}(\vec u_R) = \tfrac{i}{2}e_t-\tfrac12\vec u_R$, $dD_{0}/dt'_{\mathrm{ret}} = -c\left(\vec u_R\cdot\vec v-\tanh^{2}\theta_{\mathrm{rap}}\right)$, and $g = \mu q$.
 
-The velocity field falls as $1/R^2$, is of electric type, and is not null: $I_{1,v} = \left(\frac{ϙ}{\epsilon}\frac{\operatorname{sech}^{2}\theta_{\mathrm{rap}}}{\kappa^2R^2}\right)^2>0$, $I_{2,v}=0$, $\langle\tilde{F}_v\rangle_{\natural}\ne0$. The acceleration field falls as $1/R$, is transverse and null, and is a zero divisor: $\vec u_R\cdot\vec E_a = 0$, $I_{1,a}=I_{2,a}=0$, $\tilde{F}_a^2 = 0$. The two falloffs were verified by holding the retarded configuration fixed and scaling the observation distance, and the far-zone dominance of $\vec E_a$ follows from the one-power difference: the ratio $|\vec E_v|/|\vec E_a|$ falls off as $1/R$. The retarded denominator $\kappa$ and the charge sign were checked on two independent cases, uniform motion (where $\vec E = \vec E_v$) and motion with acceleration (where both parts contribute); $\kappa$ can be less than or greater than $1$ and is not a $\cosh\theta_{\mathrm{rap}}$-factor. Finally, the field is not a four-vector: under a boost it transforms by the similarity $\tilde U_{\Psi,\mathrm b}^{\natural}\tilde{F}\tilde U_{\Psi,\mathrm b}$, not by the rotor conjugation $\tilde U_{\mathrm{lor}}\tilde{F}\tilde U_{\mathrm{lor}}{}^{*}$, and the velocity field is recovered as the boost of the Coulomb field by that law.
+The velocity field falls as $1/R^2$, is of electric type, and is not null: $I_{1,v} = \left(\frac{q}{\epsilon}\frac{\operatorname{sech}^{2}\theta_{\mathrm{rap}}}{\kappa^2R^2}\right)^2>0$, $I_{2,v}=0$, $\langle\tilde{F}_v\rangle_{\natural}\ne0$. The acceleration field falls as $1/R$, is transverse and null, and is a zero divisor: $\vec u_R\cdot\vec E_a = 0$, $I_{1,a}=I_{2,a}=0$, $\tilde{F}_a^2 = 0$. The two falloffs were verified by holding the retarded configuration fixed and scaling the observation distance, and the far-zone dominance of $\vec E_a$ follows from the one-power difference: the ratio $|\vec E_v|/|\vec E_a|$ falls off as $1/R$. The retarded denominator $\kappa$ and the charge sign were checked on two independent cases, uniform motion (where $\vec E = \vec E_v$) and motion with acceleration (where both parts contribute); $\kappa$ can be less than or greater than $1$ and is not a $\cosh\theta_{\mathrm{rap}}$-factor. Finally, the field is not a four-vector: under a boost it transforms by the similarity $\tilde U_{\Psi,\mathrm b}^{\natural}\tilde{F}\tilde U_{\Psi,\mathrm b}$, not by the rotor conjugation $\tilde U_{\mathrm{lor}}\tilde{F}\tilde U_{\mathrm{lor}}{}^{*}$, and the velocity field is recovered as the boost of the Coulomb field by that law.
 
 The exercise confirms the parent's field formulas on accelerated worldlines and on two independent sign conventions, and it records rather than closes four gaps: the parent's differentiation is asserted in outline and completed here; the field transformation law is stated here because the parent's remark is law-silent and the naive rotor conjugation fails; the subluminal restriction on $\kappa$ is unstated in the parent; and the component expansion of the biquaternion brackets is left as the first further problem.
 
@@ -414,7 +417,7 @@ The exercise confirms the parent's field formulas on accelerated worldlines and 
 | $\epsilon, \mu$ | Permittivity and permeability |
 | $c = 1/\sqrt{\epsilon\mu}$, $c_0$ | Speed of light in the medium; in vacuum |
 | $\vec H = \vec B/\mu$ | Magnetic field; $\vec B$ the magnetic induction |
-| $ϙ$, $x_q(t')\,\vec e_x+y_q(t')\,\vec e_y+z_q(t')\,\vec e_z$, $\vec v(t')$ | Charge, worldline, coordinate velocity |
+| $q$, $x_q(t')\,\vec e_x+y_q(t')\,\vec e_y+z_q(t')\,\vec e_z$, $\vec v(t')$ | Charge, worldline, coordinate velocity |
 | $t'_{\mathrm{ret}} = t' - R/c$ | Retarded time (implicit) |
 | $\vec R = r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z-(x_q\,\vec e_x+y_q\,\vec e_y+z_q\,\vec e_z)(t'_{\mathrm{ret}})$, $R = \lvert\vec R\rvert$, $\vec u_R = \vec R/R$ | Retarded separation, its length and direction |
 | $\tanh\theta_{\mathrm{rap}}=\lvert\vec v\rvert/c=\tanh\theta_{\mathrm{rap}}$ | Retarded coordinate velocity over $c$, with direction $\vec u_{\mathrm{rap}}$ |

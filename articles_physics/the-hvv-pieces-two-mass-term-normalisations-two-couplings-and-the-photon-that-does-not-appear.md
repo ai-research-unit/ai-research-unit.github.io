@@ -1,5 +1,8 @@
 # __The $hVV$ Pieces: Two Mass-Term Normalisations, Two Couplings, and the Photon That Does Not Appear__
 
+**Coupling convention.** The corpus unrationalized charges satisfy $e^2=\alpha_u$ and $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$. The rationalized amplitude couplings used in the mass, decay, vertex and gauge-self-interaction displays are $\hat e=2\sqrt2\pi e$, $\hat g=2\sqrt2\pi g$, $\hat g_{\mathrm Y}=2\sqrt2\pi g_{\mathrm Y}$, with $\hat e=\hat g\sin\theta_W=\hat g_{\mathrm Y}\cos\theta_W$. At $M_Z$: $e=0.03527$, $g=0.07335$, $g_{\mathrm Y}=0.04022$ and $\hat e=0.31339$, $\hat g=0.65174$, $\hat g_{\mathrm Y}=0.35742$.
+
+
 ----> <a href="../articles_physics_simplified/the-hvv-pieces-two-mass-term-normalisations-two-couplings-and-the-photon-that-does-not-appear_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
@@ -8,7 +11,7 @@
 **The claim.** The list has two pieces in which the scalar multiplies a pair of vectors,
 
 $$
-\mathcal{L}_{hVV}=-\frac{g^2v}{2}\,h\,W_{+,\mu} W_{-,\mu}-\frac{(g^2+g_{\mathrm Y}^2)v}{4}\,h\,Z_\mu Z_\mu .
+\mathcal{L}_{hVV}=-\frac{\hat g^2 v}{2}\,h\,W_{+,\mu} W_{-,\mu}-\frac{(\hat g^2+\hat g_{\mathrm Y}^2)v}{4}\,h\,Z_\mu Z_\mu .
 $$
 
 The two coefficients are $2M_W^2/v$ and $M_Z^2/v$, and the factor of two between them is the one this article is about. Written with the conventional $\tfrac12$ in front of the $ZZ$ term the second reads $g_{hZZ}=2M_Z^2/v$. There is no $hAA$ piece and no $h\gamma Z$ piece at tree level.
@@ -16,7 +19,7 @@ The two coefficients are $2M_W^2/v$ and $M_Z^2/v$, and the factor of two between
 **The answer.**
 
 $$
-\boxed{\;\Bigl[\,hW^+W_{-}\,\Bigr]=\frac{2M_W^2}{v},\qquad \Bigl[\,hZZ\,\Bigr]=\frac{M_Z^2}{v},\qquad \frac{[hW^+W_{-}]}{[hZZ]}=\frac{2M_W^2}{M_Z^2}=2\cos^2\theta_W\;}
+\boxed{\;\Bigl[\,hW_{+}W_{-}\,\Bigr]=\frac{2M_W^2}{v},\qquad \Bigl[\,hZZ\,\Bigr]=\frac{M_Z^2}{v},\qquad \frac{[hW_{+}W_{-}]}{[hZZ]}=\frac{2M_W^2}{M_Z^2}=2\cos^2\theta_W\;}
 $$
 
 Why the two coefficients look unequal in one reading and equal in the other. This is the one place in the category where a normalisation convention creates an apparent physical discrepancy. Writing the $ZZ$ term with the conventional $\tfrac12$ puts a factor of two into the coupling, so both couplings read $2M_V^2/v$; writing it without the $\tfrac12$ takes the factor out, so the coefficients read $2$ and $1$. The corpus uses the first convention, and the section below separates the convention from the physics.
@@ -30,25 +33,25 @@ Why the two coefficients look unequal in one reading and equal in the other. Thi
 The scalar kinetic term in the unitary chart.
 
 $$
--\sum_\mu(D_\mu H)^\dagger(D_\mu H)\supset-\frac{(v+h)^2}{8}\Bigl[g^2(W_1^2+W_2^2)+(gW_3-g_{\mathrm Y}B)^2\Bigr] .
+-\sum_\mu(D_\mu H)^\dagger(D_\mu H)\supset-\frac{(v+h)^2}{8}\Bigl[\hat g^2(W_1^2+W_2^2)+(\hat gW_3-\hat g_{\mathrm Y}B)^2\Bigr] .
 $$
 
 The linear level of the square. Writing $(v+h)^2=v^2+2vh+h^2$ and keeping the $2vh$ term,
 
 $$
--\frac{vh}{4}\Bigl[2g^2W_{+,\mu} W_{-,\mu}+(g^2+g_{\mathrm Y}^2)Z_\mu Z_\mu\Bigr],
+-\frac{vh}{4}\Bigl[2\hat g^2W_{+,\mu}W_{-,\mu}+(\hat g^2+\hat g_{\mathrm Y}^2)Z_\mu Z_\mu\Bigr],
 $$
 
 where $W_1^2+W_2^2=2W_{+}W_{-}$ and $(gW_3-g_{\mathrm Y}B)^2=(g^2+g_{\mathrm Y}^2)Z^2$ have been used.
 
-Reading off the two couplings. The charged piece is $-\frac{g^2v}{2}hW^+W_{-}$, so with the convention $\mathcal{L}\supset-g_{hWW}hW^+W_{-}$ the coupling is $g^2v/2$. The neutral piece is $-\frac{(g^2+g_{\mathrm Y}^2)v}{4}hZ^2$, so with the convention $\mathcal{L}\supset-\frac12g_{hZZ}hZ^2$ the coupling is $\frac{(g^2+g_{\mathrm Y}^2)v}{2}$.
+Reading off the two couplings. The charged piece is $-\frac{\hat g^2 v}{2}hW_{+}W_{-}$, so with the convention $\mathcal{L}\supset-g_{hWW}hW_{+}W_{-}$ the coupling is $g^2v/2$. The neutral piece is $-\frac{(\hat g^2+\hat g_{\mathrm Y}^2)v}{4}hZ^2$, so with the convention $\mathcal{L}\supset-\frac12g_{hZZ}hZ^2$ the coupling is $\frac{(g^2+g_{\mathrm Y}^2)v}{2}$.
 
 Both are $2M_V^2/v$, and the arithmetic is one line each.
 
 $$
-\frac{g^2v}{2}=2\,\frac{g^2v^2}{4v}=\frac{2M_W^2}{v},
+\frac{\hat g^2 v}{2}=2\,\frac{\hat g^2v^2}{4v}=\frac{2M_W^2}{v},
 \qquad
-\frac{(g^2+g_{\mathrm Y}^2)v}{2}=2\,\frac{(g^2+g_{\mathrm Y}^2)v^2}{4v}=\frac{2M_Z^2}{v} .
+\frac{(g^2+g_{\mathrm Y}^2)v}{2}=2\,\frac{(\hat g^2+\hat g_{\mathrm Y}^2)v^2}{4v}=\frac{2M_Z^2}{v} .
 $$
 
 ## The Convention That Creates the Appearance of a Discrepancy
@@ -57,7 +60,7 @@ Two ways of writing one vertex. For a real field the vertex from $\frac12c\,hZ_\
 
 The two normalisations, stated once and kept apart.
 
-| Reading | $hW^+W_{-}$ | $hZZ$ |
+| Reading | $hW_{+}W_{-}$ | $hZZ$ |
 |---|---|---|
 | coefficient in $\mathcal{L}$ | $2M_W^2/v$ | $M_Z^2/v$ |
 | coupling with $\tfrac12$ in $\mathcal{L}$ | $2M_W^2/v$ | $2M_Z^2/v$ |
@@ -81,7 +84,7 @@ The charge of the vacuum is zero. The combinations in the square are $W_1^2+W_2^
 **One ratio, two readings.**
 
 $$
-\frac{[hW^+W_{-}]}{[hZZ]}=\frac{2M_W^2}{M_Z^2}=2\cos^2\theta_W,\qquad
+\frac{[hW_{+}W_{-}]}{[hZZ]}=\frac{2M_W^2}{M_Z^2}=2\cos^2\theta_W,\qquad
 \frac{g_{hWW}}{g_{hZZ}}=\frac{M_W^2}{M_Z^2}=\cos^2\theta_W .
 $$
 
@@ -106,7 +109,7 @@ What a deviation would mean. A scalar multiplet with a different isospin would c
 
 ## Summary
 
-The two $hVV$ rows are $-\frac{g^2v}{2}hW^+W_{-}$ and $-\frac{(g^2+g_{\mathrm Y}^2)v}{4}hZZ$. They come from the linear level of the square $(v+h)^2$ in the scalar kinetic term, and their coefficients are $2M_W^2/v$ and $M_Z^2/v$ — the second equal to $g_{hZZ}/2$ in the $\tfrac12$ convention.
+The two $hVV$ rows are $-\frac{\hat g^2 v}{2}hW_{+}W_{-}$ and $-\frac{(\hat g^2+\hat g_{\mathrm Y}^2)v}{4}hZZ$. They come from the linear level of the square $(v+h)^2$ in the scalar kinetic term, and their coefficients are $2M_W^2/v$ and $M_Z^2/v$ — the second equal to $g_{hZZ}/2$ in the $\tfrac12$ convention.
 
 The apparent factor of two between the two couplings is a convention. The vertex from a term with $\tfrac12$ in front of $hZ^2$ carries twice the coefficient of a term without it, and the corpus writes the vertex coupling. The ratio $M_W^2/M_Z^2=\cos^2\theta_W$ is the same in either convention.
 

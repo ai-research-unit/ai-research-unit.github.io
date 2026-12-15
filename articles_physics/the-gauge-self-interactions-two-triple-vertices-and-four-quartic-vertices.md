@@ -1,5 +1,8 @@
 # __The Gauge Self-Interactions: Two Triple Vertices and Four Quartic Vertices Inside Four Field Strengths__
 
+**Coupling convention.** The corpus unrationalized charges satisfy $e^2=\alpha_u$ and $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$. The rationalized amplitude couplings used in the mass, decay, vertex and gauge-self-interaction displays are $\hat e=2\sqrt2\pi e$, $\hat g=2\sqrt2\pi g$, $\hat g_{\mathrm Y}=2\sqrt2\pi g_{\mathrm Y}$, with $\hat e=\hat g\sin\theta_W=\hat g_{\mathrm Y}\cos\theta_W$. At $M_Z$: $e=0.03527$, $g=0.07335$, $g_{\mathrm Y}=0.04022$ and $\hat e=0.31339$, $\hat g=0.65174$, $\hat g_{\mathrm Y}=0.35742$.
+
+
 ----> <a href="../articles_physics_simplified/the-gauge-self-interactions-two-triple-vertices-and-four-quartic-vertices_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
@@ -42,15 +45,15 @@ The two coefficients are one number squared and one number. The four-gluon verte
 The photon and the $Z$, each with the charged pair.
 
 $$
-\Gamma_{\gamma WW,\mu\nu\rho}=ie\bigl[g_{\mu\nu}(k_1-k_2)_\rho+g_{\nu\rho}(k_2-k_3)_\mu+g_{\rho\mu}(k_3-k_1)_\nu\bigr],
+\Gamma_{\gamma WW,\mu\nu\rho}=i\hat e \bigl[g_{\mu\nu}(k_1-k_2)_\rho+g_{\nu\rho}(k_2-k_3)_\mu+g_{\rho\mu}(k_3-k_1)_\nu\bigr],
 $$
 
-and the $Z$ rule is the same with $e$ replaced by $g\cos\theta_W$.
+and the $Z$ rule is the same with $\hat e$ replaced by $\hat g\cos\theta_W$.
 
 One tensor structure, two coefficients, and one ratio.
 
 $$
-\frac{g_{ZWW}}{g_{\gamma WW}}=\frac{g\cos\theta_W}{e}=\frac{\cos\theta_W}{\sin\theta_W}=\cot\theta_W .
+\frac{g_{ZWW}}{g_{\gamma WW}}=\frac{\hat g\cos\theta_W}{\hat e}=\frac{\cos\theta_W}{\sin\theta_W}=\cot\theta_W .
 $$
 
 Why there is no three-$W$ vertex. Charge conservation. Three $W$ fields carry charges $\pm1$ and cannot sum to zero unless one is neutral, and the neutral member of the triplet is $W_{3}$, whose couplings are the $\gamma$ and $Z$ rules above. The absence is not an accident of the normalisation; it is the $U(1)_{\mathrm{em}}$ selection rule.
@@ -67,12 +70,12 @@ with $c_{4V}$ one of the four entries of the table and the indices $\mu\nu$ on o
 
 | Structure | $c_{4V}$ | Written with $e$ and $\theta_W$ |
 |---|---|---|
-| $W_{+}W_{-}W_{+}W_{-}$ | $g^2$ | $e^2/\sin^4\theta_W$ is not the useful form; the coefficient is $g^2$ |
-| $W_{+}W_{-}AA$ | $e^2$ | $g^2\sin^2\theta_W$ |
-| $W_{+}W_{-}ZZ$ | $g^2\cos^2\theta_W$ | $e^2\cot^2\theta_W$ |
-| $W_{+}W_{-}AZ$ | $eg\cos\theta_W$ | $e^2\cot\theta_W$ |
+| $W_{+}W_{-}W_{+}W_{-}$ | $\hat g^2$ | $\hat e^2/\sin^4\theta_W$ is not the useful form; the coefficient is $\hat g^2$ |
+| $W_{+}W_{-}AA$ | $\hat e^2$ | $\hat g^2\sin^2\theta_W$ |
+| $W_{+}W_{-}ZZ$ | $\hat g^2\cos^2\theta_W$ | $\hat e^2\cot^2\theta_W$ |
+| $W_{+}W_{-}AZ$ | $\hat e\hat g\cos\theta_W$ | $\hat e^2\cot\theta_W$ |
 
-The four coefficients are one product. Each is the product of the two couplings that the corresponding pair of legs carries: the charged pair carries $g$ twice, through its two $W_{3}$ couplings, and the neutral pair carries whichever of $e$ and $g\cos\theta_W$ its two legs have. The $W_{+}W_{-}AZ$ entry is the cross term and carries one of each.
+The four coefficients are one product. Each is the product of the two couplings that the corresponding pair of legs carries: the charged pair carries $g$ twice, through its two $W_{3}$ couplings, and the neutral pair carries whichever of $\hat e$ and $\hat g\cos\theta_W$ its two legs have. The $W_{+}W_{-}AZ$ entry is the cross term and carries one of each.
 
 **The ratio test.** The four coefficients satisfy $c_{WWAA}c_{WWZZ}=c_{WWWZ}^2$, because the middle entry is a geometric mean. That identity is a one-line check that the four come from one square and not from four independent parameters.
 
@@ -86,7 +89,7 @@ Why the family is the useful unit. A family is the object that one gauge invaria
 
 Gauge invariance is the reason, and it is a counting statement. The eight coefficients are functions of three numbers: $g_s$ for the gluon pair, and $e$ and $\theta_W$ for the six electroweak structures. A theory with independent triple and quartic couplings would fail the Ward identities that the gauge invariance of the four kinetic pieces enforces.
 
-The precise form of the constraint. If the triple coupling is written $\kappa\,g\cos\theta_W$ and the quartic $g^2\cos^2\theta_W$, then $\kappa\ne1$ is a theory in which the curvature is not the commutator of the covariant derivative that couples to the fermions. The deviation is measurable — it changes the $W$ pair production cross section — and the measurement is a measurement of $\kappa=1$ and not of a new parameter.
+The precise form of the constraint. If the triple coupling is written $\kappa\,\hat g\cos\theta_W$ and the quartic $\hat g^2\cos^2\theta_W$, then $\kappa\ne1$ is a theory in which the curvature is not the commutator of the covariant derivative that couples to the fermions. The deviation is measurable — it changes the $W$ pair production cross section — and the measurement is a measurement of $\kappa=1$ and not of a new parameter.
 
 What the corpus's framework adds. Nothing. The eight coefficients are imported with the rest, and the algebra's role is exhausted at the $\mathrm{U}(2)$ ceiling of [The Compact Sector of the Biquaternions Is $\mathfrak{u}(2)$](the-compact-sector-of-the-biquaternions-is-u2.html). The one structural statement the corpus makes is that the gluon pair has no algebra element to live in, and its colour factor is therefore written with indices external to $\mathbb{B}$.
 
@@ -106,8 +109,8 @@ The eight are not eight parameters. They are eight functions of three. A reader 
 
 1. The count. Two gluon structures plus six electroweak structures is eight, and they group into four families: one triple-gluon, one quartic-gluon, one triple electroweak with two members and one quartic electroweak with four.
 2. The tensor structures. One for the triples (three terms, each with one momentum difference) and one for the quartics (three terms, each a product of two metrics).
-3. The ratio of triples. $g\cos\theta_W/e=\cot\theta_W$.
-4. The geometric-mean identity. $c_{WWAA}c_{WWZZ}=e^2g^2\cos^2\theta_W=(eg\cos\theta_W)^2=c_{WWWZ}^2$.
+3. The ratio of triples. $\hat g\cos\theta_W/e=\cot\theta_W$.
+4. The geometric-mean identity. $c_{WWAA}c_{WWZZ}=\hat e^2\hat g^2\cos^2\theta_W=(\hat e\hat g\cos\theta_W)^2=c_{WWWZ}^2$.
 5. The no-three-$W$ rule. Charge conservation on three charged fields.
 6. The colour factor. $f_{abc}$ for the triple and $f_{abe}f_{cde}$ for the quartic, so the second is the square of the first in the same sense that the electroweak quartic is the square of the electroweak triple.
 7. The vertex total. $47+6=53$, and the finer monomial total over all eight structures is $47+8=55$.
@@ -117,7 +120,7 @@ The eight are not eight parameters. They are eight functions of three. A reader 
 
 ## Summary
 
-The four kinetic pieces contain eight interaction structures. The gluon piece contains the three-gluon and four-gluon vertices, with coefficients $g_s$ and $g_s^2$. The electroweak pieces contain the $\gamma W_{+}W_{-}$ and $ZW^+W_{-}$ triples, with $e$ and $g\cos\theta_W$, and the four quartics $W^4$, $WWAA$, $WWZZ$ and $WWAZ$, with $g^2$, $e^2$, $g^2\cos^2\theta_W$ and $eg\cos\theta_W$.
+The four kinetic pieces contain eight interaction structures. The gluon piece contains the three-gluon and four-gluon vertices, with coefficients $g_s$ and $g_s^2$. The electroweak pieces contain the $\gamma W_{+}W_{-}$ and $ZW_{+}W_{-}$ triples, with $\hat e$ and $\hat g\cos\theta_W$, and the four quartics $W^4$, $WWAA$, $WWZZ$ and $WWAZ$, with $\hat g^2$, $\hat e^2$, $\hat g^2\cos^2\theta_W$ and $\hat e\hat g\cos\theta_W$.
 
 The eight are one family. The triples share a tensor structure and differ only in the coupling of the neutral leg; the quartics share a tensor structure and differ only in the product of the couplings of the two pairs. The four quartic coefficients satisfy a geometric-mean identity, which is the algebraic trace of their common origin in one square.
 
@@ -132,7 +135,7 @@ The eight structures do not add rows to the list. They group into four families,
 | $f_{abc}$, $\varepsilon_{abc}$ | Structure constants |
 | $g_s$, $e$, $g$, $\theta_W$ | Couplings and mixing angle |
 | $\Gamma_{\gamma WW}$, $\Gamma_{ZWW}$ | Triple gauge vertices |
-| $c_{4V}$ | The quartic coefficient, one of $g^2$, $e^2$, $g^2\cos^2\theta_W$, $eg\cos\theta_W$ |
+| $c_{4V}$ | The quartic coefficient, one of $\hat g^2$, $\hat e^2$, $\hat g^2\cos^2\theta_W$, $\hat e\hat g\cos\theta_W$ |
 | $55$ | The monomial count, $47+8$ |
 | $\kappa$ | A deviation of the triple coupling from one, excluded |
 

@@ -44,7 +44,7 @@ condensate's numbers to the effective-theory article.
 | species | states | statistics | mass at tree level | mass at the minimum |
 | --- | --- | --- | --- | --- |
 | fifteen connections | $30$ | Bose | $0$ | $0$ at the identity, $g_{4}v$ otherwise |
-| sixteen scalars | $16$ | Bose | $0$ | $\sqrt{h_{i}^{\mathrm{eff}}}\,\xi_{*}$ |
+| sixteen scalars | $16$ | Bose | $0$ | $\sqrt{h_{\mathrm{eff},i}}\,\xi_{*}$ |
 | eight Weyl fields | $16$ | Fermi | $0$ | $\xi_{*}(y\,u_{\mathrm{eig},i}+(y'-\tfrac14y)\operatorname{tr}\mathsf U_{\mathrm{dir},*})$ |
 
 **The count.** With the standard weights,
@@ -141,7 +141,7 @@ with $f$ the standard freeze-out function, $f\to1$ for $T\gg m$ and $f\simeq(m/T
 case's thermodynamics is a one-parameter family after all — but the parameter is not a mass the action supplies,
 it is $\xi_{*}/T$, and $\xi_{*}$ is the loop's output.
 
-**The crossover's width.** With sixteen masses $m_{i}=\sqrt{h_{i}^{\mathrm{eff}}}\,\xi_{*}$ spread over the Hessian's
+**The crossover's width.** With sixteen masses $m_{i}=\sqrt{h_{\mathrm{eff},i}}\,\xi_{*}$ spread over the Hessian's
 spectrum, the crossover is a *staircase*: sixteen thresholds, spread over the range of $\sqrt{h_{i}}$, each with the
 width of one e-fold. That is the case's own signature, and it is sharper than the sibling's single step: the
 sibling had one threshold and called it a step; the case has sixteen and calls it a staircase whose treads are the
@@ -178,7 +178,7 @@ gauge-boson bath, which belongs below $M_{\mathrm{VR}}$.
 2. All sixteen scalars have $\omega=\lvert\mathbf k\rvert$: a single bath, no inter-bath equilibration.
 3. $p=\rho/3$ exactly, and $\rho-3p=0$ at tree level — the finite-temperature form of the vanishing trace.
 4. The vacuum energy is $-\tfrac12A\xi_{*}^{4}$, negative and loop-generated.
-5. At the minimum there are sixteen thresholds $m_{i}=\sqrt{h_{i}^{\mathrm{eff}}}\,\xi_{*}$: a staircase, not a step.
+5. At the minimum there are sixteen thresholds $m_{i}=\sqrt{h_{\mathrm{eff},i}}\,\xi_{*}$: a staircase, not a step.
 6. The condensation changes the bath's energy by a fraction $\approx15A/\pi^{2}$.
 7. There is no $T_{c}$ from the action; the crossover is at $T\sim\xi_{*}$.
 
@@ -206,7 +206,7 @@ scale arrives and turns it into a sixteen-tread staircase.
 | $g_{*}$ | the effective relativistic count, $60$ |
 | $f(x)$ | the single-species freeze-out function |
 | $\xi_{*}$ | the condensation scale, $v$ |
-| $h_{i}^{\mathrm{eff}}$ | the Hessian eigenvalues at the minimum |
+| $h_{\mathrm{eff},i}$ | the Hessian eigenvalues at the minimum |
 
 ## Further Reading
 

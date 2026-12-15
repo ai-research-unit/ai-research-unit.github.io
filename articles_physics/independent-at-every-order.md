@@ -279,6 +279,6 @@ structure's tracelessness as well as the row's deletion, and the article says so
 - [The Deleted Row Is Invisible Where the Numbers Are Taken](the-deleted-row-is-invisible-where-the-numbers-are-taken.html). The six corners and their common verdict, with corner 9 filed among the origin-read.
 - [The Potential the Row Never Entered](the-potential-the-row-never-entered.html). Corner 7's object at one loop, and the auditability criterion this article's corner meets at every order.
 - [The Chain of the Traceless-Yukawa Case](the-chain-of-the-traceless-yukawa-case.html). The determinant's argument, the two derivatives in $t$, and the statement that the physical one is at fixed $\Xi_{0}$.
-- [The Effective Theory of the Traceless-Yukawa Case](the-effective-theory-of-the-traceless-yukawa-case.html). $V_{1}^{\xi}$ as a function of $\Xi_{0}$, and $\partial_{t}V_{1}^{\xi}=0$.
+- [The Effective Theory of the Traceless-Yukawa Case](the-effective-theory-of-the-traceless-yukawa-case.html). $V_{\xi,1}$ as a function of $\Xi_{0}$, and $\partial_{t}V_{\xi,1}=0$.
 - [The One-Loop Coefficient of the Traceless-Yukawa Case](the-one-loop-coefficient-of-the-traceless-yukawa-case.html). $b_{0}=34/3$ and the two-loop Yukawa term that shows an order-bound verdict's limit.
 - [The Limit the One Computed Number Lives In](the-limit-the-one-computed-number-lives-in.html). The homogeneous corner's own article, and why its object is a constant background.

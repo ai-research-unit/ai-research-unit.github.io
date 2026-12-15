@@ -229,7 +229,7 @@ are separately conserved. The gluon's is not, the quark's is not, and the exchan
 are solved together. The sum is a conserved total and the individual pieces are not, which is exactly the structure the
 field-equation article's covariant conservation states.
 
-**The total current.** $\partial_{\imath}\bigl(T^{\text{gluon}}+T^{\text{quark}}+T^{\text{condensate}}\bigr)_{\imath \jmath}=0$,
+**The total current.** $\partial_{\imath}\bigl(T_{\text{gluon}}+T_{\text{quark}}+T_{\text{condensate}}\bigr)_{\imath \jmath}=0$,
 with the exchange terms cancelling pairwise. The statement is the energy-momentum conservation of the
 coupled system and it is the multi-fluid rule's content.
 

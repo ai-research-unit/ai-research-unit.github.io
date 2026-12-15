@@ -1,6 +1,7 @@
 # __The Complete Action of the Primordial Model: The Integral of the Density (simplified)__
 
 
+
 We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 ----> <a href="../articles_physics/the-complete-action-of-the-primordial-model-the-integral-of-the-density.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
@@ -79,9 +80,9 @@ $$
 S_{\mathrm{PMEFT}}=\int d^{4}r_{\Phi}\left[\mathcal{L}_{\mathrm{PMEFT}}^{(4)}+\sum_{d\ge5}\sum_i\frac{C_i}{\Lambda^{d-4}}\,\mathcal{O}_i^{(d)}\right].
 $$
 
-The first four excluded operators are a fermion anomalous moment $\bar\xi S_{\imath\jmath}\xi F_{\imath\jmath}$ at dimension $5$, a mass $\bar\xi\xi\operatorname{tr}\Xi^2$ at $5$, a four-fermion contact $(\bar\xi\xi)^2$ at $6$, and a third-order gauge self-coupling $\operatorname{tr}F_{\imath\jmath}F_{\jmath\kappa}F_{\kappa\imath}$ at $6$. The tower leaves the dimension alone: $\mathcal{O}_i^{(d)}$ has dimension $d$, $C_i/\Lambda^{d-4}$ has $4-d$, and the product carries four powers like every row — so the tower changes the value of $S$, not its dimension. The scale is the phase's one unnamed quantity: the broken phase has a floor $\Lambda>M_W$ because the $W$ is in the content, while above $M_{\mathrm{VR}}$ the content is complete by construction, so nothing bounds $\Lambda$ from below and the error is $\delta\mathcal{L}/\mathcal{L}\sim(E/\Lambda)^{d-4}$, the first excluded dimension giving $E/\Lambda$; $\Lambda=M_P$ makes the cut invisible, $\Lambda=M_X$ makes it fail at the very scale the coupling is matched at, and $\Lambda>M_X$ is a requirement the phase cannot quantify — and $M_{\mathrm{VR}}$ is not $\Lambda$, one being where the description ends from below and the other where it ends from above.
+The first four excluded operators are a fermion anomalous moment $\bar\xi S_{\imath\jmath}\xi F_{\imath\jmath}$ at dimension $5$, a mass $\bar\xi\xi\operatorname{tr}\Xi^2$ at $5$, a four-fermion contact $(\bar\xi\xi)^2$ at $6$, and a third-order gauge self-coupling $\operatorname{tr}F_{\imath\jmath}F_{\jmath\kappa}F_{\kappa\imath}$ at $6$. The tower leaves the dimension alone: $\mathcal{O}_i^{(d)}$ has dimension $d$, $C_i/\Lambda^{d-4}$ has $4-d$, and the product carries four powers like every row — so the tower changes the value of $S$, not its dimension. The scale is the phase's one unnamed quantity: the broken phase has a floor $\Lambda>M_W$ because the $W$ is in the content, while above $M_{\mathrm{VR}}$ the content is complete by construction, so nothing bounds $\Lambda$ from below and the error is $\delta\mathcal{L}/\mathcal{L}\sim(E/\Lambda)^{d-4}$, the first excluded dimension giving $E/\Lambda$; $\Lambda=m_P$ makes the cut invisible, $\Lambda=M_X$ makes it fail at the very scale the coupling is matched at, and $\Lambda>M_X$ is a requirement the phase cannot quantify — and $M_{\mathrm{VR}}$ is not $\Lambda$, one being where the description ends from below and the other where it ends from above.
 
-The loop expansion is an expansion in the reduced constant of action, $\Gamma=S+\frac{1}{2\pi}\Gamma_1+\frac{1}{(2\pi)^2}\Gamma_2+\cdots$ with $\Gamma_1$ dimensionless, so every term is a pure number; the zeroth term is the tree-level corner, eleven rows at loop order zero, with $\frac{\alpha_4}{\pi}=1.85\%$ at $M_X$ and $0.53\%$ at $M_P$ as the correction it leaves out.
+The loop expansion is an expansion in the reduced constant of action, $\Gamma=S+\frac{1}{2\pi}\Gamma_1+\frac{1}{(2\pi)^2}\Gamma_2+\cdots$ with $\Gamma_1$ dimensionless, so every term is a pure number; the zeroth term is the tree-level corner, eleven rows at loop order zero, with $\frac{\alpha_4}{\pi}=1.85\%$ at $M_X$ and $0.42\%$ at $m_P$ as the correction it leaves out.
 
 And nothing that counts pieces is touched:
 

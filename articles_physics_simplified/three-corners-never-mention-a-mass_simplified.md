@@ -35,12 +35,12 @@ approximation, and not a claim of general insensitivity: a zero cannot act where
 | --- | --- | --- | --- |
 | $3$ | $p/\Lambda$ | the dimension of the rows | "every row has dimension at most four", ten rows |
 | $4$ | $1/N$ | the group $\mathrm{SU}(4)$ | $1/N=25\%$, a warning and not a bar |
-| $5$ | $1/g_{4}$ | the connection | $9.0\times10^{-48}$ at $M_{X}$ and $7.4\times10^{-203}$ at $M_{P}$ |
+| $5$ | $1/g_{4}$ | the connection | $9.0\times10^{-48}$ at $M_{X}$ and $1.0\times10^{-207}$ at $M_{P}$ |
 
 ### 4. Why that immunity is structural
 
 The group does not know a scalar's mass and neither does a coupling, so these three would survive a change in $\mu_{s}$
-or in the quartic as well. Corner $3$'s error is still $(E/\Lambda)^{2}=3.6\times10^{-28}$ with $\Lambda$ at the Planck
+or in the quartic as well. Corner $3$'s error is still $(E/\Lambda)^{2}=5.8\times10^{-29}$ with $\Lambda$ at the Planck
 mass, and $\Lambda$ is still unpaid; corner $4$'s warning is still about $N=4$.
 
 ### 5. The only number a deletion cannot touch

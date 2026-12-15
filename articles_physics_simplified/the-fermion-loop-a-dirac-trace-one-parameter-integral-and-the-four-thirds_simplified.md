@@ -10,7 +10,7 @@
 ### 1. The amplitude and its three signs
 
 $$
-i\Pi_{\mu\nu,ab}=-g^{2}T_R\delta_{ab}\int\frac{d^{d}k}{(2\pi)^{d}}\frac{\operatorname{tr}\left[\mathbf{g}_{\mu}\bigl(\mathbf{g}_{\alpha}k_{\alpha}+\mathbf{g}_{\alpha}q_{\alpha}\bigr)\mathbf{g}_{\nu}\mathbf{g}_{\beta}k_{\beta}\right]}{k^{2}(k+q)^{2}},
+i\Pi_{\mu\nu,ab}=-g^{2}T_R\delta_{ab}\int d^{d}k\,\frac{\operatorname{tr}\left[\mathbf{g}_{\mu}\bigl(\mathbf{g}_{\alpha}k_{\alpha}+\mathbf{g}_{\alpha}q_{\alpha}\bigr)\mathbf{g}_{\nu}\mathbf{g}_{\beta}k_{\beta}\right]}{k^{2}(k+q)^{2}},
 $$
 
 from $(ig)^{2}=-g^{2}$ at the vertices, $(i)^{2}=-1$ from the propagators, and $-1$ from the closed loop.
@@ -36,9 +36,9 @@ $$
 $P_{\mu\nu}=q^{2}g_{\mu\nu}-q_{\mu}q_{\nu}$ with $P_{\mu\nu}q_{\mu}q_{\nu}=0$, $P_{\mu\nu}(g^{-1})_{\mu\nu}=q^{2}(d-1)$, $P_{\mu\nu}\ell_{\mu}\ell_{\nu}\to q^{2}\ell^{2}\frac{d-1}{d}$. At the pole,
 
 $$
-\int\frac{d^{d}\ell}{(2\pi)^{d}}\frac{1}{(\ell^{2}+\Delta)^{2}}=\frac{i}{16\pi^{2}}\frac{1}{\bar\epsilon},
+\int d^{d}\ell\,\frac{1}{(\ell^{2}+\Delta)^{2}}=\frac{i}{16\pi^{2}}\frac{1}{\bar\epsilon},
 \qquad
-\int\frac{d^{d}\ell}{(2\pi)^{d}}\frac{\ell^{2}}{(\ell^{2}+\Delta)^{2}}=-\frac{2\Delta\,i}{16\pi^{2}}\frac{1}{\bar\epsilon}.
+\int d^{d}\ell\,\frac{\ell^{2}}{(\ell^{2}+\Delta)^{2}}=-\frac{2\Delta\,i}{16\pi^{2}}\frac{1}{\bar\epsilon}.
 $$
 
 ### 5. The result

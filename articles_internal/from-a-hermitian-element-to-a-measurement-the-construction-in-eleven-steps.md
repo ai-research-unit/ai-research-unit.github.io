@@ -525,7 +525,7 @@ $$
 
 ## Where the Construction Stops: Layer Two
 
-**Every step above lives in $\mathbb{B}\cong M_2$.** The primordial action's scalar $\Xi$ is a Hermitian $4\times4$ of $\mathbb{B}\otimes\mathbb{B}^{\mathrm{opp}}$, and the construction does not transport to it. The reason is arithmetic and it is the same Sylvester criterion:
+**Every step above lives in $\mathbb{B}\cong M_2$.** The primordial action's scalar $\Xi$ is a Hermitian $4\times4$ of $\mathbb{B}\otimes\mathbb{B}_{\mathrm{opp}}$, and the construction does not transport to it. The reason is arithmetic and it is the same Sylvester criterion:
 
 **For $2\times2$, positivity is $\operatorname{tr}\ge0$ and $\det\ge0$. For $4\times4$ it is not.** The matrix $\mathrm{diag}(-1,-1,1,1)$ has $\operatorname{tr}=0\ge0$ and $\det=1\ge0$ and is not positive. **So no pair of numbers can certify positivity at layer two, and there is no biquaternion analogue of the two-form criterion.**
 

@@ -1,5 +1,6 @@
 # __The Tree Amplitudes of QED: Compton, Bhabha, Møller, and Pair Annihilation__
 
+
 ----> <a href="../articles_physics_simplified/the-tree-amplitudes-of-qed-compton-bhabha-moller-and-pair-annihilation_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
@@ -19,11 +20,11 @@ corrections are the one-loop slot's.
 
 | process | the channels | the detailed article |
 |---|---|---|
-| $\gamma e^{-}\to\gamma e^{-}$ | $s$, $u$ | Thomson and Compton |
-| $e^{+}e^{-}\to e^{+}e^{-}$ | $s$, $t$ | Bhabha |
-| $e^{-}e^{-}\to e^{-}e^{-}$ | $t$, $u$ | Møller |
-| $e^{-}Z\to e^{-}Z$ | $t$ | Coulomb and Rutherford |
-| $e^{+}e^{-}\to\gamma\gamma$ | $t$, $u$ | this article's crossing |
+| $\gamma e_{-}\to\gamma e_{-}$ | $s$, $u$ | Thomson and Compton |
+| $e_{+}e_{-}\to e_{+}e_{-}$ | $s$, $t$ | Bhabha |
+| $e_{-}e_{-}\to e_{-}e_{-}$ | $t$, $u$ | Møller |
+| $e_{-}Z\to e_{-}Z$ | $t$ | Coulomb and Rutherford |
+| $e_{+}e_{-}\to\gamma\gamma$ | $t$, $u$ | this article's crossing |
 
 $$
 \boxed{\;
@@ -116,7 +117,7 @@ is exact to the digits shown: $t=-5.34\times10^{-40}$.
 
 ## The Worked Example
 
-The cleanest case is $e^{+}e^{-}\to\mu^{+}\mu^{-}$, one $s$-channel photon:
+The cleanest case is $e_{+}e_{-}\to\mu_{+}\mu_{-}$, one $s$-channel photon:
 
 $$
 i\mathcal M=i8\pi^{2}e^{2}\left(i\bar v(p_2)\,\vec e_{\mu}\,u(p_1)\,\vec e_{\mathrm{spt}(\mu)}\right)\;
@@ -137,7 +138,7 @@ fermion currents:
 
 $$
 \frac14\sum_{\mathrm{spins}}|\mathcal M|^{2}
-=\frac{64\pi^{4}e^{4}}{4s^{2}}\,L^{e}_{\mu\nu}L_{e,\mu\nu},
+=\frac{64\pi^{4}e^{4}}{4s^{2}}\,L_{e,\mu\nu}L_{e,\mu\nu},
 \qquad
 L_{\mu\nu}=4\bigl[p_\mu q_\nu+p_\nu q_\mu-(p\cdot q)\delta_{\mu\nu}\bigr]
 $$
@@ -147,7 +148,7 @@ $32[(p_1\cdot p_3)(p_2\cdot p_4)+(p_1\cdot p_4)(p_2\cdot p_3)]$, and the invaria
 $-t/2$ and $-u/2$:
 
 $$
-L^{e}\cdot L_{\mu}=32\left[\frac{t^{2}}{4}+\frac{u^{2}}{4}\right]=8(t^{2}+u^{2}).
+L_{e}\cdot L_{\mu}=32\left[\frac{t^{2}}{4}+\frac{u^{2}}{4}\right]=8(t^{2}+u^{2}).
 $$
 
 The $1/4$ and the $8$ combine to the $2$ of the displayed square. Finally
@@ -245,7 +246,7 @@ coincidence is the unit's, not the physics', and it is the reason every number i
 energy scale. The total is collinear divergent in the massless limit; with the electron mass,
 
 $$
-\sigma(e^{+}e^{-}\to\gamma\gamma)=\frac{16\pi^3\alpha_u^{2}}{s}
+\sigma(e_{+}e_{-}\to\gamma\gamma)=\frac{16\pi^3\alpha_u^{2}}{s}
 \left[\ln\frac{s}{m^{2}}-1\right],
 $$
 
@@ -290,11 +291,11 @@ Feynman-gauge numerator above is enough.
 
 | process | diagrams | relative sign | initial average | final-state factor |
 |---|---|---|---|---|
-| $e^{+}e^{-}\to\mu^{+}\mu^{-}$ | $1$ | — | $1/4$ | $1$ |
-| $e^{+}e^{-}\to e^{+}e^{-}$ | $2$ | $-$ between $s$ and $t$ | $1/4$ | $1$ |
-| $e^{-}e^{-}\to e^{-}e^{-}$ | $2$ | $-$ between $t$ and $u$ | $1/4$ | $1/2$ (identical) |
-| $\gamma e^{-}\to\gamma e^{-}$ | $2$ | $+$ | $1/4$ | $1$ |
-| $e^{+}e^{-}\to\gamma\gamma$ | $2$ | $+$ | $1/4$ | $1/2$ (identical) |
+| $e_{+}e_{-}\to\mu_{+}\mu_{-}$ | $1$ | — | $1/4$ | $1$ |
+| $e_{+}e_{-}\to e_{+}e_{-}$ | $2$ | $-$ between $s$ and $t$ | $1/4$ | $1$ |
+| $e_{-}e_{-}\to e_{-}e_{-}$ | $2$ | $-$ between $t$ and $u$ | $1/4$ | $1/2$ (identical) |
+| $\gamma e_{-}\to\gamma e_{-}$ | $2$ | $+$ | $1/4$ | $1$ |
+| $e_{+}e_{-}\to\gamma\gamma$ | $2$ | $+$ | $1/4$ | $1/2$ (identical) |
 
 The last column is the phase-space symmetry factor, not a dynamical sign: two identical particles in the final state
 are one configuration counted twice, so the integral is divided by $2!$. The Møller and Bhabha rows carry no such

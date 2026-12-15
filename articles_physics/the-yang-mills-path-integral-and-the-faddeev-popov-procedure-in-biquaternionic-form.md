@@ -1,4 +1,6 @@
 # __The Yang–Mills Path Integral and the Faddeev–Popov Procedure in Biquaternionic Form__
+**Charge convention.** Charges are dimensionless Original Planck charges with $\epsilon_0=1$; the elementary charge magnitude is $e^{2}=\alpha_u=1/861.023$, the Coulomb potential is $e/r$, the force is $e_1e_2/r^2$, and the electron carries $-e$. The charge/coupling letter $q$ is signed as stated on the page: $q=Qe$ where the page uses the electric-charge sign, and $q=-Qe$ where it uses the opposite coupling sign.
+
 
 ----> <a href="../articles_physics_simplified/the-yang-mills-path-integral-and-the-faddeev-popov-procedure-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
@@ -31,7 +33,7 @@ $$
 \qquad
 T_a=\tfrac12 \vec e_a ,\ \ [T_a,T_b]=\sum_c\varepsilon_{abc}T_c ,\ \ 2\,\mathrm{Sc}(T_aT_b)=-\tfrac12\delta_{ab},
 $$
-with the connection $\mathcal{A}_{\imath}=\sum_a\mathcal{A}_{\imath a} \vec e_a\in\mathrm{SU}(2)$, the coupling $\kappa=2\pi ϙ$, the covariant derivative $D_{\imath}=\partial/\partial R_{\imath}+i\kappa\mathcal{A}_{\imath}$, the curvature $F_{\imath\jmath}=\partial/\partial R_{\imath}\,\mathcal{A}_{\jmath}-\partial/\partial R_{\jmath}\,\mathcal{A}_{\imath}+i\kappa[\mathcal{A}_{\imath},\mathcal{A}_{\jmath}]$, its adjoint law $F_{2,\imath\jmath}=\tilde UF_{\imath\jmath}\tilde U^{-1}$ for a unit real quaternion $\tilde U$, and the adjoint covariant derivative $D_{\imath} \tilde{Q}=\partial/\partial R_{\imath} \tilde{Q}+i\kappa[\mathcal{A}_{\imath},\tilde{Q}]$. The connection components are taken in the unnormalized basis $\vec e_a$, in which the structure constants are $f_{abc}=2\varepsilon_{abc}$; in the normalized basis $T_a=\tfrac12 \vec e_a$ the same algebra reads $[T_a,T_b]=\sum_c\varepsilon_{abc}T_c$, with $f_{abc}=\varepsilon_{abc}$, and in the Hermitian-generator realization $T_a=i\vec e_a\in\mathbb{B}_{\Psi}$ of the BRST companion it reads $[T_a,T_b]=2i\sum_c\varepsilon_{abc}T_c=i\sum_c f_{abc}T_c$, with $f_{abc}=2\varepsilon_{abc}$ in that realization. The two realizations are related by the central $i$, which exchanges the sectors, and the same structure constants $f_{abc}$ serve both. The matrix trace on the $\mathrm{SU}(2)$ factor is written $\mathrm{Tr}$ and is distinct from the informational reduction $2\,\mathrm{Sc}(\tilde Q_1\tilde Q_2)$. The constants are carried in every exponent, which reads $2\pi iS$ with $\frac{1}{2\pi}$ the action quantum; no unit is set to one.
+with the connection $\mathcal{A}_{\imath}=\sum_a\mathcal{A}_{\imath a} \vec e_a\in\mathrm{SU}(2)$, the coupling $\kappa=2\pi q$, the covariant derivative $D_{\imath}=\partial/\partial R_{\imath}+i\kappa\mathcal{A}_{\imath}$, the curvature $F_{\imath\jmath}=\partial/\partial R_{\imath}\,\mathcal{A}_{\jmath}-\partial/\partial R_{\jmath}\,\mathcal{A}_{\imath}+i\kappa[\mathcal{A}_{\imath},\mathcal{A}_{\jmath}]$, its adjoint law $F_{2,\imath\jmath}=\tilde UF_{\imath\jmath}\tilde U^{-1}$ for a unit real quaternion $\tilde U$, and the adjoint covariant derivative $D_{\imath} \tilde{Q}=\partial/\partial R_{\imath} \tilde{Q}+i\kappa[\mathcal{A}_{\imath},\tilde{Q}]$. The connection components are taken in the unnormalized basis $\vec e_a$, in which the structure constants are $f_{abc}=2\varepsilon_{abc}$; in the normalized basis $T_a=\tfrac12 \vec e_a$ the same algebra reads $[T_a,T_b]=\sum_c\varepsilon_{abc}T_c$, with $f_{abc}=\varepsilon_{abc}$, and in the Hermitian-generator realization $T_a=i\vec e_a\in\mathbb{B}_{\Psi}$ of the BRST companion it reads $[T_a,T_b]=2i\sum_c\varepsilon_{abc}T_c=i\sum_c f_{abc}T_c$, with $f_{abc}=2\varepsilon_{abc}$ in that realization. The two realizations are related by the central $i$, which exchanges the sectors, and the same structure constants $f_{abc}$ serve both. The matrix trace on the $\mathrm{SU}(2)$ factor is written $\mathrm{Tr}$ and is distinct from the informational reduction $2\,\mathrm{Sc}(\tilde Q_1\tilde Q_2)$. The constants are carried in every exponent, which reads $2\pi iS$ with $\frac{1}{2\pi}$ the action quantum; no unit is set to one.
 
 - Companion article *The Connection Path Integral in Biquaternionic Form*, for the abelian Faddeev–Popov construction, the fixing parameter and the propagator.
 - Companion article *The Yang–Mills Equation in Biquaternionic Form*, for the non-abelian curvature, the field equation and covariant conservation.
@@ -56,7 +58,7 @@ The trace is the matrix trace on the $\mathrm{SU}(2)$ factor, taken in the defin
 $$
 \mathcal{A}_{2,\imath}=\tilde U\mathcal{A}_{\imath} \tilde U^{-1}+\frac{i}{\kappa}(\partial/\partial R_{\imath} \tilde U)\tilde U^{-1},
 $$
-and the action is unchanged, $S_{\mathrm{YM}}[\mathcal{A}^{\tilde U}]=S_{\mathrm{YM}}[\mathcal{A}]$. The same holds for the full Yang–Mills action including a matter sector, provided the matter fields transform in the representation the covariant derivative presupposes.
+and the action is unchanged, $S_{\mathrm{YM}}[\mathcal{A}_{\tilde U}]=S_{\mathrm{YM}}[\mathcal{A}]$. The same holds for the full Yang–Mills action including a matter sector, provided the matter fields transform in the representation the covariant derivative presupposes.
 
 ### The Orbit and the Infinite Factor
 
@@ -64,7 +66,7 @@ The integration variable is an $\mathrm{SU}(2)$-valued one-form, and the measure
 $$
 \mathcal{D}\mathcal{A}=\prod_{\imath=0}^{3}\prod_{a=1}^{3}\mathcal{D}\mathcal{A}_{\imath a} ,
 $$
-written in components because $\mathrm{SU}(2)$ is real three-dimensional. The local transformation is a shift of the connection by $\frac{i}{\kappa}(D_{\imath} \tilde U)\tilde U^{-1}$ with $(D_{\imath} \tilde U)=\partial/\partial R_{\imath} \tilde U+i\kappa[\mathcal{A}_{\imath},\tilde U]$ the covariant derivative of the group-valued function; the orbit through $\mathcal{A}$ is the set of all $\mathcal{A}^{\tilde U}$. The integrand $\exp(i\theta_{\mathrm{ym}})$ is constant on the orbit, and the measure is invariant under the shift, so the integral factorizes as in the abelian case,
+written in components because $\mathrm{SU}(2)$ is real three-dimensional. The local transformation is a shift of the connection by $\frac{i}{\kappa}(D_{\imath} \tilde U)\tilde U^{-1}$ with $(D_{\imath} \tilde U)=\partial/\partial R_{\imath} \tilde U+i\kappa[\mathcal{A}_{\imath},\tilde U]$ the covariant derivative of the group-valued function; the orbit through $\mathcal{A}$ is the set of all $\mathcal{A}_{\tilde U}$. The integrand $\exp(i\theta_{\mathrm{ym}})$ is constant on the orbit, and the measure is invariant under the shift, so the integral factorizes as in the abelian case,
 $$
 Z=\int\mathcal{D}\mathcal{A}\,\exp(i\theta_{\mathrm{ym}})
 =\mathrm{Vol}(\mathcal{G})\int_{\text{orbits}}\mathcal{D}\mathcal{A}_{\mathrm{rep}}\,\exp(i\theta_{\mathrm{ym}}),
@@ -77,13 +79,13 @@ Throughout, $\theta_{\mathrm{ym}}:=2\pi S_{\mathrm{YM}}[\mathcal{A}]$ is real: t
 
 ### Inserting Unity
 
-Let $G_a[\mathcal{A}]=0$ be a fixing condition, one equation for each generator, and let $\mathcal{A}^{\tilde U}$ denote the local transform of $\mathcal{A}$ by $\tilde U$. The Faddeev–Popov identity is
+Let $G_a[\mathcal{A}]=0$ be a fixing condition, one equation for each generator, and let $\mathcal{A}_{\tilde U}$ denote the local transform of $\mathcal{A}$ by $\tilde U$. The Faddeev–Popov identity is
 $$
-\boxed{\;1=\mathcal{J}_{\mathrm{FP}}[\mathcal{A}]\int\mathcal{D}\tilde U\;\delta\!\left(G[\mathcal{A}^{\tilde U}]\right)\;},
+\boxed{\;1=\mathcal{J}_{\mathrm{FP}}[\mathcal{A}]\int\mathcal{D}\tilde U\;\delta\!\left(G[\mathcal{A}_{\tilde U}]\right)\;},
 $$
 which defines the determinant $\mathcal{J}_{\mathrm{FP}}[\mathcal{A}]$: it is the inverse of the volume, in the space of local transformations, of the set that satisfies the condition, and it therefore compensates the infinite factor. The determinant is invariant,
 $$
-\mathcal{J}_{\mathrm{FP}}[\mathcal{A}^{\tilde U}]=\mathcal{J}_{\mathrm{FP}}[\mathcal{A}],
+\mathcal{J}_{\mathrm{FP}}[\mathcal{A}_{\tilde U}]=\mathcal{J}_{\mathrm{FP}}[\mathcal{A}],
 $$
 because the composition of two local transformations is a local transformation. Shifting the integration variable at fixed $\tilde U$ and using the invariance of the measure, of the action and of $\mathcal{J}_{\mathrm{FP}}$, the identity turns the integral into
 $$
@@ -154,7 +156,7 @@ The ghosts are anticommuting, and $\mathbb{B}$ contains no such element: it is n
 $$
 \mathbb{B}\otimes\Lambda,
 \qquad
-\Lambda=\Lambda^0\oplus\Lambda^1,
+\Lambda=\Lambda_{0}\oplus\Lambda^1,
 $$
 with $\Lambda^1$ generated by anticommuting $\varkappa_i$, and a ghost is written $c=\sum_a c_aT_a\otimes\varkappa$. The algebra supplies the generators $T_a$, the structure constants and the module; the odd coordinates are adjoined. This is the same statement the Fock companion makes for the ladder operators and the BRST companion makes for the doublet: the framework's algebra is even, and the odd sector is tensored on.
 
@@ -238,7 +240,7 @@ What the algebra adds here is an interpretation rather than a formula. The covar
 
 The Faddeev–Popov identity presupposes that the fixing condition $G=0$ intersects each orbit exactly once: the insertion of unity is an identity for each orbit, and the argument that the determinant cancels the volume requires the set of solutions to be a single point per orbit. In the abelian theory on a topologically trivial background this holds for the Lorenz fixing condition, and the determinant is field-independent. In the non-abelian theory it fails, and the failure is structural.
 
-The obstruction has two parts, one analytic and one topological. Analytically, for a generic non-abelian configuration the equation $G[\mathcal{A}^{\tilde U}]=0$, that is $\sum_{\imath}\partial/\partial R_{\imath}\,\mathcal{A}_{\imath}^{\tilde U}=0$, has more than one solution $\tilde U$; the extra solutions are the **Gribov copies**. The Faddeev–Popov operator $M_{ab}=-\partial\cdot D_{ab}$ is the Hessian of the fixing the representative functional, and the copies appear where it develops a zero eigenvalue; the set of configurations where this happens is the **Gribov horizon**. Topologically, the space of connections modulo local transformations is not covered by a single representative slice: a continuous global fixing condition would be a section of a non-trivial bundle, and the standard argument of Singer shows that no such section exists for the non-abelian theory on the sphere or on any non-trivial bundle.
+The obstruction has two parts, one analytic and one topological. Analytically, for a generic non-abelian configuration the equation $G[\mathcal{A}_{\tilde U}]=0$, that is $\sum_{\imath}\partial/\partial R_{\imath}\,\mathcal{A}_{\tilde U,\imath}=0$, has more than one solution $\tilde U$; the extra solutions are the **Gribov copies**. The Faddeev–Popov operator $M_{ab}=-\partial\cdot D_{ab}$ is the Hessian of the fixing the representative functional, and the copies appear where it develops a zero eigenvalue; the set of configurations where this happens is the **Gribov horizon**. Topologically, the space of connections modulo local transformations is not covered by a single representative slice: a continuous global fixing condition would be a section of a non-trivial bundle, and the standard argument of Singer shows that no such section exists for the non-abelian theory on the sphere or on any non-trivial bundle.
 
 Two consequences follow, and both are properties of the non-abelian path integral as such.
 
@@ -257,7 +259,7 @@ In the framework's terms the ambiguity is a statement about the adjoint action, 
 
 ## Summary
 
-The Yang–Mills path integral is the functional integral of the companion article specialised to the non-abelian connection, and the Faddeev–Popov procedure is what makes it finite. The fixing the representative identity $1=\mathcal{J}_{\mathrm{FP}}[\mathcal{A}]\int\mathcal{D}\tilde U\,\delta(G[\mathcal{A}^{\tilde U}])$ defines a determinant that is invariant, and in the non-abelian theory the determinant depends on the connection through the commutator term of the adjoint covariant derivative,
+The Yang–Mills path integral is the functional integral of the companion article specialised to the non-abelian connection, and the Faddeev–Popov procedure is what makes it finite. The fixing the representative identity $1=\mathcal{J}_{\mathrm{FP}}[\mathcal{A}]\int\mathcal{D}\tilde U\,\delta(G[\mathcal{A}_{\tilde U}])$ defines a determinant that is invariant, and in the non-abelian theory the determinant depends on the connection through the commutator term of the adjoint covariant derivative,
 $$
 \mathcal{J}_{\mathrm{FP}}[\mathcal{A}]=\det\big(-\sum_{\imath}\partial/\partial R_{\imath} D_{\imath ab}\big),
 \qquad
@@ -294,13 +296,13 @@ The algebra's contribution is therefore specific and limited: it supplies the co
 | $[\vec e_a,\vec e_b]=2\sum_c\varepsilon_{abc}\vec e_c$, $T_a=\tfrac12 \vec e_a$, $2\,\mathrm{Sc}(T_aT_b)=-\tfrac12\delta_{ab}$ | Generators and matrix trace |
 | $a,b,c$; ${\imath},\jmath$ | Internal triplet and spacetime indices, both written low; every contraction over them is an explicit sum |
 | $f_{abc}=2\varepsilon_{abc}$ | Structure constants from the quaternion commutator, in the unnormalized basis $\vec e_a$ ($f_{abc}=\varepsilon_{abc}$ in the normalized basis $T_a=\tfrac12\vec e_a$) |
-| $\mathcal{A}_{\imath}=\sum_a\mathcal{A}_{\imath a} \vec e_a\in\mathrm{SU}(2)$, $\kappa=2\pi ϙ$ | Connection and coupling |
+| $\mathcal{A}_{\imath}=\sum_a\mathcal{A}_{\imath a} \vec e_a\in\mathrm{SU}(2)$, $\kappa=2\pi q$ | Connection and coupling |
 | $D_{\imath}=\partial/\partial R_{\imath}+i\kappa\mathcal{A}_{\imath}$, $D_{\imath} \tilde{Q}=\partial/\partial R_{\imath} \tilde{Q}+i\kappa[\mathcal{A}_{\imath},\tilde{Q}]$ | Covariant derivative; adjoint action |
 | $\tilde{\mathcal{F}}=\tilde\nabla_\Phi\mathcal{A}+\tfrac{i\kappa}{2}[\mathcal{A},\mathcal{A}]$ | Non-abelian curvature |
 | $S_{\mathrm{YM}}=-\int\mathrm{Tr}\langle\tilde{\mathcal{F}}\rangle_{\natural}$ | Yang–Mills action (matrix trace) |
 | $\mathcal{D}\mathcal{A}=\prod_{\imath}\prod_a\mathcal{D}\mathcal{A}_{\imath a}$ | Measure on $\mathrm{SU}(2)$-valued configurations |
 | $G_a[\mathcal{A}]=\sum_{\imath}\partial/\partial R_{\imath}\,\mathcal{A}_{\imath a}-\omega_a$ | Lorenz fixing condition |
-| $1=\mathcal{J}_{\mathrm{FP}}[\mathcal{A}]\int\mathcal{D}\tilde U\,\delta(G[\mathcal{A}^{\tilde U}])$ | Faddeev–Popov identity |
+| $1=\mathcal{J}_{\mathrm{FP}}[\mathcal{A}]\int\mathcal{D}\tilde U\,\delta(G[\mathcal{A}_{\tilde U}])$ | Faddeev–Popov identity |
 | $M_{ab}=-\sum_{\imath}\partial/\partial R_{\imath} D_{\imath ab}$ | Faddeev–Popov operator (field-dependent) |
 | $D_{\imath ab}=\partial/\partial R_{\imath}\,\delta_{ab}-i\kappa\sum_c f_{abc}\mathcal{A}_{\imath c}$ | Covariant derivative in the adjoint representation |
 | $c_a,\bar c_a$ | Faddeev–Popov ghost and antighost, Grassmann-odd |

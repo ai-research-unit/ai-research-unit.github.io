@@ -21,7 +21,7 @@ A piece is admissible when it is a Lorentz scalar, invariant under the residual 
 
 Why the broken phase: because the list is then one list. In the symmetric phase a piece may be built from a doublet, and the number of pieces depends on how the scalar is written, on whether the conjugate doublet is a second object, and on how many components are counted separately; in the broken phase every field has a definite mass, one scalar remains, and the residual group is a product of a colour factor and a phase.
 
-The price, stated at once: residual invariance alone is too weak. A Majorana mass $\tfrac12m_\nu\bar\nu^c_L\nu_L$ is a dimension-three invariant of $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{\mathrm{em}}$ and would be admitted; it is excluded not by this criterion but by a second one — every piece must descend from an invariant of the *unbroken* group, or from its vacuum.
+The price, stated at once: residual invariance alone is too weak. A Majorana mass $\tfrac12m_\nu\bar\nu_{L,c}\nu_L$ is a dimension-three invariant of $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{\mathrm{em}}$ and would be admitted; it is excluded not by this criterion but by a second one — every piece must descend from an invariant of the *unbroken* group, or from its vacuum.
 
 ### 2. Four counting conventions
 

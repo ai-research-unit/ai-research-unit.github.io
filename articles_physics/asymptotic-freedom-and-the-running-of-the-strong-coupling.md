@@ -1,5 +1,6 @@
 # __Asymptotic Freedom and the Running of the Strong Coupling: One Coefficient, One Line, One Scale__
 
+
 ----> <a href="../articles_physics_simplified/asymptotic-freedom-and-the-running-of-the-strong-coupling_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
@@ -71,7 +72,7 @@ The physical picture, and what it is worth. A strong charge placed in the vacuum
 
 What the sign actually says. In the ultraviolet, $g_s\to0$ and the partonic description becomes exact. In the infrared, $g_s$ grows without bound in perturbation theory and the expansion dies. Both halves matter, and only the first is under control: asymptotic freedom is a statement about short distances that is *derived*, and confinement is a statement about long distances that is *not* derived from the same information, even though it is the natural continuation of the same sign. This article is about the derived half.
 
-The contrast with QED, in one number. For QED with one Dirac fermion $b_0=-\tfrac43$, so $1/\alpha$ *decreases* with energy: from $861.023$ at the electron mass to $128.1$ at $3.27\times10^{-5}$. The two signs differ because the adjoint Casimir is absent in the abelian case, and that is a group-theoretic fact about the symmetry group, not about the algebra $\mathbb{B}$ or about the coordinates. The group article's table states all four cases side by side.
+The contrast with QED, in one number. For QED with one Dirac fermion $b_0=-\tfrac43$, so $1/\alpha_u$ *decreases* with energy: from $861.023$ at the electron mass to $128.1$ at $3.27\times10^{-5}$. The two signs differ because the adjoint Casimir is absent in the abelian case, and that is a group-theoretic fact about the symmetry group, not about the algebra $\mathbb{B}$ or about the coordinates. The group article's table states all four cases side by side.
 
 ## The Solution
 
@@ -126,7 +127,7 @@ What the table shows and what it does not. It shows the coupling falling by a fa
 
 The measured values. The world average at the $Z$ pole is $\alpha_s(M_Z)=0.1179\pm0.0009$, and the same coupling extracted at other scales agrees with it once the running is applied, to within the truncation error discussed below: about $0.30$ at $6.54\times10^{-20}$, $0.331\pm0.013$ at the $\tau$ mass, and $0.089$ at $3.27\times10^{-16}$ from the one-loop line. The agreement across three orders of magnitude, from $\tau$ decays to the $Z$ pole to jet production at the LHC, is the strongest quantitative evidence that the coefficient is what the group theory says it is. That it is *evidence* rather than *proof* matters: a different coefficient would have produced a different set of numbers, but the numbers are fitted at one scale and predicted at all others, which is the structure of the test.
 
-**Why the thresholds are not optional.** Using $N_f=3$ at all scales instead of four at $6.54\times10^{-20}$ gives $0.332$ rather than $0.267$, an error of a quarter. The reason is that $b_0$ sits in the exponent-like denominator: a change of $\tfrac23$ in a coefficient of $8$ is eight per cent of it, and it multiplies the whole logarithm, so eight per cent of the coefficient becomes a quarter of the answer. A heavy quark that is kinematically absent must be removed from the running, and the removal is not a detail.
+**Why the thresholds are not optional.** Using $N_f=3$ at all scales instead of four at $6.54\times10^{-20}$ gives $0.332$ rather than $0.274$, an error of a quarter. The reason is that $b_0$ sits in the exponent-like denominator: a change of $\tfrac23$ in a coefficient of $8$ is eight per cent of it, and it multiplies the whole logarithm, so eight per cent of the coefficient becomes a quarter of the answer. A heavy quark that is kinematically absent must be removed from the running, and the removal is not a detail.
 
 ## Lambda and Dimensional Transmutation
 
@@ -184,7 +185,7 @@ The failure, measured. Comparing the two columns of the table is the measurement
 
 | Order | $\alpha_s(6.54\times10^{-20})$ |
 |---|---|
-| One loop | $0.267$ |
+| One loop | $0.274$ |
 | Two loops | $0.296$ |
 | Measured | $\approx0.30$ |
 
@@ -210,7 +211,7 @@ a fixed point small enough for perturbation theory to be meaningful. For $N_f$ b
 
 Why this matters for the real theory. The Standard Model has six flavours, all of which are active above the top mass, and $b_0=7$ there. The theory is therefore far from the edge, and the large margin is what allows perturbation theory to be useful over four orders of magnitude in energy. A world with sixteen light flavours would have been a qualitatively different place: the coupling would have run slowly, $b_0$ would have been $\tfrac13$, and the confinement scale would have sat exponentially further below the ultraviolet — the formula gives of order $3.27\times10^{-88}$ — rather than the factor of $10^{3}$ that separates $\Lambda_5$ from $M_Z$.
 
-The abelian contrast, in the same language. QED has $b_0=-\tfrac43$ and no adjoint contribution, so there is no window and no fixed point at one loop: $1/\alpha$ falls steadily and would reach zero at $m_{e}\exp(3\pi/2\alpha)$, about $4.58\times10^{257}$. That scale is called the Landau pole and is far beyond any physics that is meant to be described by QED; the point of quoting it is the order of magnitude, not the number. The sign of the beta function decides whether a theory has an ultraviolet problem or an infrared one, and QCD has the second.
+The abelian contrast, in the same language. QED has $b_0=-\tfrac43$ and no adjoint contribution, so there is no window and no fixed point at one loop: $1/\alpha_u$ falls steadily and would reach zero at $m_{e}\exp(3\pi/2\alpha_u)$, about $4.58\times10^{257}$. That scale is called the Landau pole and is far beyond any physics that is meant to be described by QED; the point of quoting it is the order of magnitude, not the number. The sign of the beta function decides whether a theory has an ultraviolet problem or an infrared one, and QCD has the second.
 
 ## Two Routes to One Number
 
@@ -282,7 +283,7 @@ At one loop $1/\alpha_s$ is a straight line in $\ln\mu$ with slope $b_0/2\pi$, v
 
 The coupling is traded for a scale. $\Lambda_5=2.84\times10^{-21}$, $\Lambda_4=3.89\times10^{-21}$, $\Lambda_3=4.64\times10^{-21}$, $\Lambda_6=1.37\times10^{-21}$, computed from the same coupling at different flavour numbers; $\Lambda$ is scale-invariant by construction at fixed $N_f$, which was checked to four digits. It is not a mass, not scheme-independent, and not well determined: $\delta\alpha_s=0.0009$ becomes $\delta\Lambda/\Lambda=5.3$ per cent.
 
-The expansion dies below about $9.80\times10^{-21}$, where $\alpha_s=1$. At $6.54\times10^{-20}$ the one-loop value is $0.267$, the two-loop value $0.296$, the measured value about $0.30$ — the series is converging there and the honest reading is convergence, not exactness.
+The expansion dies below about $9.80\times10^{-21}$, where $\alpha_s=1$. At $6.54\times10^{-20}$ the one-loop value is $0.274$, the two-loop value $0.296$, the measured value about $0.30$ — the series is converging there and the honest reading is convergence, not exactness.
 
 The theory has an edge at $N_f=16.5$ and a conformal window below it; the Standard Model sits far inside, with $b_0=7$ at six flavours, and that margin is why perturbation theory works over four orders of magnitude. QED sits on the other side of the same sign with a Landau pole, and the difference is the adjoint Casimir.
 
@@ -311,7 +312,7 @@ The framework supplies the sign rule and the group factors and nothing else. The
 | $\sigma$ | String tension; $\frac{2\pi m_p^{2}}{\sigma h}$ is the pure number the theory predicts, and it is written squared because the root of the tension is a half power of the base units |
 | $\sum_{\imath}\varepsilon_{\imath} T_{\imath\imath}$ | Trace of the energy–momentum tensor, proportional to $G_{a,\imath\jmath}G_{a,\imath\jmath}$ with coefficient $b_0$ |
 | $G_{a,\imath\jmath}$ | Gluon field strength, $a=1,\dots,8$; the operator of the conformal anomaly |
-| $\alpha$ | Fine-structure constant, $\alpha(0)=1/861.023$; used only in the QED contrast |
+| $\alpha_u$ | Electromagnetic coupling, $\alpha_u=e^{2}=1/861.023$; used only in the QED contrast |
 | $\delta\alpha_s$, $\delta\Lambda$ | The uncertainties, and their propagation from $M_Z$ to $\Lambda$ |
 
 ## Further Reading

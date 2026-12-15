@@ -14,6 +14,8 @@ What the model does fix: the six leptoquarks, their charges, their mass, the equ
 
 We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 
+**Model coupling normalization.** The primordial and left–right model couplings $g_4$, $g_L$ and $g_R$ are rationalized amplitude gauge couplings, with $\alpha_i=g_i^{2}/(4\pi)$ (the same convention as QCD's $\alpha_s=g_s^{2}/(4\pi)$). They are distinct from the corpus unrationalized electromagnetic charge symbols $e,g,g_{\mathrm Y}$ and therefore do not take the hat used in the Standard Model amplitude conversion; every mass display using $g_4$, $g_L$ or $g_R$ is already in this model amplitude normalization.
+
 Why the distinction matters: the bound $M_X\gtrsim7.52\times10^{-15}$ is quoted in the literature as the model's strongest statement, and it is not a prediction and not a bound of this model — it is a two-generation channel with the mixing matrix set to one, and it should be quoted as an assumption.
 
 ## The Load-Bearing Ideas
@@ -89,7 +91,7 @@ The four powers are the part that does not depend on the assumption: the rate fa
 The selection rule: for a pseudoscalar meson only the axial part of the operator acts, because the vector matrix element vanishes by parity,
 
 $$
-\langle0\rvert\bar d\mathbf{g}_{\imath}s\lvert K^0\rangle=0,
+\langle0\rvert\bar d\mathbf{g}_{\imath}s\lvert K_{0}\rangle=0,
 $$
 
 so the $K_L$ channel is the one that exists and the $K_S$ channel is suppressed by $|\epsilon_K|^2\sim10^{-20}$ — a statement about the operator's Lorentz structure and not about its coefficient.

@@ -1,5 +1,8 @@
 # __$\Lambda=m_e$ Against the Projection's $M_W$: Two Cuts That Must Not Be Confused__
 
+**Coupling convention.** The corpus unrationalized charges satisfy $e^2=\alpha_u$ and $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$. The rationalized amplitude couplings used in the mass, decay, vertex and gauge-self-interaction displays are $\hat e=2\sqrt2\pi e$, $\hat g=2\sqrt2\pi g$, $\hat g_{\mathrm Y}=2\sqrt2\pi g_{\mathrm Y}$, with $\hat e=\hat g\sin\theta_W=\hat g_{\mathrm Y}\cos\theta_W$. At $M_Z$: $e=0.03527$, $g=0.07335$, $g_{\mathrm Y}=0.04022$ and $\hat e=0.31339$, $\hat g=0.65174$, $\hat g_{\mathrm Y}=0.35742$.
+
+
 ----> <a href="../articles_physics_simplified/lambda-equals-the-electron-mass-against-the-projections-m-w-two-cuts-that-must-not-be-confused_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
@@ -191,7 +194,7 @@ four-fermion ones, and it is the article's whole content.
 
 **The two cuts' operator lists.** The projection at $m_e$ gives the four-photon operators at dimension 8 and the
 four-fermion operators at dimension 6. The projection at $M_W$ gives the four-fermion operators of the weak
-interaction at dimension 6, with coefficients $g^{2}/M_W^{2}$, and no purely photonic operator at that dimension. The
+interaction at dimension 6, with coefficients $\hat g^2/M_W^2$, and no purely photonic operator at that dimension. The
 lists differ in their coefficients' masses and in their fields.
 
 **The term "projection".** A projection in the note's sense is the integration of a heavy field out, and it is a

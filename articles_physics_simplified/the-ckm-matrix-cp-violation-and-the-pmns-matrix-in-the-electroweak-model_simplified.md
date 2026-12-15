@@ -7,7 +7,7 @@
 
 ## The Load-Bearing Ideas
 
-1. **CKM matrix:** unitary $3\times3$, four parameters (three angles, one phase), appearing in $W^\pm$ quark currents with colour multiplicity three; neutral currents are flavour-diagonal.
+1. **CKM matrix:** unitary $3\times3$, four parameters (three angles, one phase), appearing in $W_{\pm}$ quark currents with colour multiplicity three; neutral currents are flavour-diagonal.
 2. **CP violation:** all quark CP-violating observables are proportional to the Jarlskog invariant $J=\mathrm{Im}(V_{ud}V_{cs}V_{us}^*V_{cd}^*)\approx3.1\times10^{-5}$; the CKM phase is the only CP-odd parameter at dimension four.
 3. **Minimal PMNS:** massless degenerate neutrinos allow the leptonic mixing to be rotated away, so $U_{\mathrm{PMNS}}$ is not among the seventeen parameters.
 4. **Deformed PMNS:** with Dirac or Majorana neutrino masses, $U_{\mathrm{PMNS}}$ becomes physical with three angles and one Dirac phase, plus two Majorana phases if Majorana.

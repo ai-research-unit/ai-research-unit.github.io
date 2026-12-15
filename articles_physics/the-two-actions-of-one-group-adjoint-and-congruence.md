@@ -163,7 +163,7 @@ $$
 and the same for the congruence, since $\tilde U\tilde Q\tilde U^{*}=\tilde Q$ for all $\tilde Q$ forces $\tilde U$ central. So both actions have kernel $\{\pm e_t\}$, and both factor through the Lorentz group:
 
 $$
-G/\{\pm e_t\}\cong SO^{+}(1,3).
+G/\{\pm e_t\}\cong SO_{+}(1,3).
 $$
 
 This is the two-to-one cover of *The Two-Sheeted Cover and the Topology of the Group*, read as a statement about kernels.

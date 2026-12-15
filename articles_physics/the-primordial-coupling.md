@@ -1,14 +1,17 @@
-# __The Primordial Coupling: $b_0=\tfrac{34}{3}$, Asymptotic Freedom, and $\alpha_4$ Falling to $0.0135$ (One Loop, One Imported Number)__
+# __The Primordial Coupling: $b_0=\tfrac{34}{3}$, Asymptotic Freedom, and $\alpha_4$ Falling to $0.0132$ (One Loop, One Imported Number)__
+
 
 ----> <a href="../articles_physics_simplified/the-primordial-coupling_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 
+**Model coupling normalization.** The primordial and left–right model couplings $g_4$, $g_L$ and $g_R$ are rationalized amplitude gauge couplings, with $\alpha_i=g_i^{2}/(4\pi)$ (the same convention as QCD's $\alpha_s=g_s^{2}/(4\pi)$). They are distinct from the corpus unrationalized electromagnetic charge symbols $e,g,g_{\mathrm Y}$ and therefore do not take the hat used in the Standard Model amplitude conversion; every mass display using $g_4$, $g_L$ or $g_R$ is already in this model amplitude normalization.
+
 ## The One-Page Version
 
 *This section is for a reader who wants the result before the conventions. Nothing here is used later; everything later restates it with the arithmetic attached.*
 
-**One sentence.** Above the restructuring scale the model has a single gauge force, and this article computes how its strength changes with energy: it *falls*, from $\alpha_4=0.058$ at $7.52\times10^{-15}$ to $0.0135$ at the Planck scale, because the coefficient that governs the fall is positive. The starting strength is borrowed from QCD data and matched to the primordial force by hypothesis; the fall is computed at one loop. That is the whole claim, and it is a consistency calculation inside a speculative model, not a derivation of the model.
+**One sentence.** Above the restructuring scale the model has a single gauge force, and this article computes how its strength changes with energy: it *falls*, from $\alpha_4=0.058$ at $7.52\times10^{-15}$ to $0.0132$ at the Planck scale, because the coefficient that governs the fall is positive. The starting strength is borrowed from QCD data and matched to the primordial force by hypothesis; the fall is computed at one loop. That is the whole claim, and it is a consistency calculation inside a speculative model, not a derivation of the model.
 
 **What a running coupling is, for a reader meeting the idea once.** In quantum field theory the strength of a force is not a constant. It is a function of the energy at which the force is probed, because the vacuum screens or antiscreens it: virtual particle pairs polarise the medium between two charges, and how much they polarise depends on the resolution of the probe. QCD's strong force is the standard example — weak at short distances, strong at long ones — and that behaviour is called *asymptotic freedom*. The rate of change is set by a single number, the one-loop coefficient $b_0$: **if $b_0>0$ the force weakens as the energy rises, and if $b_0<0$ it strengthens.** The article computes $b_0$ for the model's high-energy phase and finds $b_0=\tfrac{34}{3}=11.33>0$.
 
@@ -32,15 +35,15 @@ The gauge bosons *antiscreen* — they make the force weaker at high energy — 
 
 | step | quantity | value |
 |---|---|---|
-| the import | $\alpha_4$ at $M_X=7.52\times10^{-15}$: measured $\alpha_s(M_Z)$, run up and matched | $0.0581$ |
+| the import | $\alpha_4$ at $M_X=7.61\times10^{-15}$: measured $\alpha_s(M_Z)$, run up and matched | $0.0581$ |
 | the slope | $b_0/2\pi$ | $1.804$ |
-| the far end | $\alpha_4$ at the Planck scale, $0.3987$ | $0.0135$ |
+| the far end | $\alpha_4$ at $m_{P}=1$ | $0.0132$ |
 
 The force is weak where it is used — $\alpha_4/\pi\approx0.018$, so one loop is good to a few per cent — and weaker still as the energy rises.
 
 **The $5.56\times10^{-19}$ pole, in one paragraph.** The formula is a straight line in $1/\alpha_4$, and a straight line continued *downward* crosses zero: at $5.56\times10^{-19}$ the coupling would become infinite. That is arithmetic and not a prediction. Below $M_{\mathrm{VR}}\approx8.17\times10^{-15}$ the group is not $\mathrm{SU}(4)$, the coefficient is the Standard Model's, and the line this article draws is not the line the theory follows; the crossing lies four decades below the scale at which the description was abandoned. It is the same kind of object as a Landau pole: a zero of a one-loop approximation, quoted so that no reader mistakes it for new physics.
 
-**The number in the title is conditional.** $0.0135$ is not a prediction: it is where a one-loop line lands when it starts from an imported number. Move the matching scale by a factor of two and the value moves by a few per cent; add the two-loop term and it moves again. What is not conditional is the sign, and the sign is the physics: $b_0=\tfrac{34}{3}>0$ says the coupling falls, and it falls at every scale at one loop. The decimal is what the fall reaches from where the data place it.
+**The number in the title is conditional.** $0.0132$ is not a prediction: it is where a one-loop line lands when it starts from an imported number. Move the matching scale by a factor of two and the value moves by a few per cent; add the two-loop term and it moves again. What is not conditional is the sign, and the sign is the physics: $b_0=\tfrac{34}{3}>0$ says the coupling falls, and it falls at every scale at one loop. The decimal is what the fall reaches from where the data place it.
 
 **What is imported and what is computed.** One number is imported — $\alpha_4$ at $M_X$, which is not itself measured but is a QCD measurement run up three decades and then identified with the primordial coupling. Everything else is computed from it: the coefficient from the content and the group, the running from the coefficient, the Planck-scale value from the running, and the pole from the same line. The article does not derive the coupling, and says so; §*Where the Two Numbers Come From* shows exactly how far the import is from a measurement.
 
@@ -82,7 +85,7 @@ and then uses the value to turn the $K_L\to\mu e$ rate into a mass bound. Nothin
 
 - *The coefficient.* $b_0=\tfrac{34}{3}=11.33$ for $\mathrm{SU}(4)$ with this content, in the same convention in which QCD's is $11-\tfrac23N_f$.
 - *The direction.* $b_0>0$, so the coupling falls as the scale rises: the primordial phase is asymptotically free, so the coupling is weakest at the highest scale and already weaker at the restructuring than at the matching scale.
-- *The numbers.* $\alpha_4(M_X)=0.058$, $\alpha_4(M_{P})=0.0135$, and the pole at $5.56\times10^{-19}$ that lies far below the restructuring and therefore outside the theory's claim.
+- *The numbers.* $\alpha_4(M_X)=0.058$, $\alpha_4(m_{P})=0.0132$, and the pole at $5.56\times10^{-19}$ that lies far below the restructuring and therefore outside the theory's claim.
 - *The ledger.* The value is imported; the coefficient is computed; the running is computed; the pole is a boundary of the description and not a prediction.
 - *The diagnostic.* The scalar term depends on which scalar the model has, so $b_0$ reads the scalar content: the Hermitian matrix gives $\tfrac{34}{3}$, a complex one would give $\tfrac{32}{3}$, a matrix with a two-valued label would give $\tfrac{28}{3}$, and each doubling of the count moves the slope by about six per cent — some three times the two-loop estimate, which is itself only an order-of-magnitude heuristic.
 
@@ -106,7 +109,7 @@ the same convention QCD's article uses, so that the number $\tfrac{34}{3}$ below
 
 **The energy scale.** $M_X^{2}=16g_4^{2}v_C^{2}$ with $Ξ_0=v_CD$, and $M_X\gtrsim7.52\times10^{-15}$; the scale is used once, here. **Every number below uses $M_X=7.61\times10^{-15}$**, the row of the coupling article's table that sits at the $K_L\to\mu e$ limit, and the choice is the conservative one: a larger $M_X$ gives a smaller $\alpha_4$ and a weaker phase.
 
-**The scale above.** $M_{P}=0.3987$ is used only as a far end at which to evaluate the solution. No claim is made that the primordial phase survives to it, and §*The Pole Below the Restructuring* says what would end it.
+**The scale above.** $m_{P}=1$ is used only as a far end at which to evaluate the solution. No claim is made that the primordial phase survives to it, and §*The Pole Below the Restructuring* says what would end it.
 
 ## Where the Two Numbers Come From
 
@@ -153,7 +156,7 @@ and $4\pi\times0.0581=0.730$. Two qualifications belong to that line. The runnin
 | $\mu_0=M_X$ | $7.61\times10^{-15}$ | chosen: the $K_L\to\mu e$ limit |
 | the content (four Dirac fermions, $\mathbf{15}\oplus\mathbf{1}$) | — | assumed: chosen by the model, not observed |
 | $b_0$ | $\tfrac{34}{3}$ | computed from the assumed content |
-| $\alpha_4(M_P)$ | $0.0135$ | computed from the assumed value |
+| $\alpha_4(m_P)$ | $0.0132$ | computed from the assumed value |
 
 **The honest reading.** One number in this chain is data, and it is a number about QCD at the $Z$ mass, two steps removed from the line. The group, the content, the matching and the scale are the model's assumptions. What the article computes is therefore conditional in a precise sense: *if* the content is what the model says and *if* the primordial coupling equals the strong coupling at $M_X$, then the line follows and nothing else is free. It is not conditional in its arithmetic — that part is exact at one loop — but it is conditional in its premises, and the premise that carries the most weight is the matching, which is the model's central hypothesis rather than a consequence of it.
 
@@ -252,9 +255,9 @@ Three evaluations, and what each one is for.
 |---|---|---|---|---|
 | $M_X$, the matching point | $7.61\times10^{-15}$ | $17.21$ | $0.0581$ | $0.730$ |
 | a decade above | $7.52\times10^{-14}$ | $21.36$ | $0.0468$ | $0.588$ |
-| the Planck scale | $0.3987$ | $74.19$ | $0.0135$ | $0.169$ |
+| the Planck scale | $1$ | $75.85$ | $0.0132$ | $0.1657$ |
 
-Every entry is the line evaluated, not a fit. The slope between any two rows is $1.804$, and the fall from $0.058$ to $0.0135$ over fourteen decades is the whole content of the coefficient.
+Every entry is the line evaluated, not a fit. The slope between any two rows is $1.804$, and the fall from $0.058$ to $0.0132$ over fourteen decades is the whole content of the coefficient.
 
 Going down instead of up, and why the table stops at $M_X$. The same line continued downward gives a *larger* coupling, and at $3.27\times10^{-17}$ it gives $\alpha_4=0.135$ — a forbidden extrapolation, quoted only to show the direction, because below $M_{\mathrm{VR}}$ the group is not $\mathrm{SU}(4)$ and the coefficient is the Standard Model's. The line is drawn only where the phase it belongs to exists.
 
@@ -264,7 +267,7 @@ Four statements, and each is a number rather than a slogan.
 
 - *The phase is weakly coupled at the matching scale, and a fortiori at $M_{\mathrm{VR}}$.* $\alpha_4(M_X)=0.058$, so $\alpha_4/\pi=0.018$ and the one-loop expansion is good to a few per cent; because the coupling falls upward and $M_X<M_{\mathrm{VR}}$, $\alpha_4(M_{\mathrm{VR}})\approx0.0577$ is slightly smaller still. An order-of-magnitude estimate puts the two-loop term at about two per cent of the change: one loop misses two by ten per cent at $\alpha_s\approx0.3$, the relative size scales as $\alpha$, and $10\%\times0.058/0.3\approx2\%$. This is a size expectation and not a computation, since the two-loop coefficient is not evaluated here. It is what makes the tree-level rates of the Feynman-rules article legitimate, and it is the reason no resummation appears anywhere in the primordial block.
 - *The phase is asymptotically free.* $b_0=\tfrac{34}{3}>0$, so $\alpha_4\to0$ as $\mu\to\infty$. The primordial force does not grow at short distances, and no Landau-pole cosmology is available to it: an asymptotically free sector cannot be strongly coupled in the early universe, so it cannot drive a confining restructuring from its own connection interactions. Asymptotic freedom alone does not forbid a relic abundance — a weakly coupled sector is, if anything, the natural setting for freeze-in — so no claim is made here either way about thermal relics.
-- *The coupling is weakest at the highest scale.* Antiscreening wins because the adjoint's $\tfrac{44}{3}$ exceeds the matter's $\tfrac{10}{3}$, and the coupling at $M_P$ is under a quarter of its value at $M_X$. A unified description at a high scale would therefore be a weakly coupled one, which is the opposite of the strong-coupling picture a GUT without asymptotic freedom would need.
+- *The coupling is weakest at the highest scale.* Antiscreening wins because the adjoint's $\tfrac{44}{3}$ exceeds the matter's $\tfrac{10}{3}$, and the coupling at $m_P$ is under a quarter of its value at $M_X$. A unified description at a high scale would therefore be a weakly coupled one, which is the opposite of the strong-coupling picture a GUT without asymptotic freedom would need.
 - *Nothing confines, and the coefficient is why.* A confining phase needs the coupling to grow at long distances; here it grows downward only, and the phase ends at $M_{\mathrm{VR}}$ before the growth matters. This is the quantitative half of *No Confinement Above $M_{\mathrm{VR}}$: Nine E-Folds of Perturbative Coupling*, which supplies the mechanism and cites this article for the number.
 
 What the running does not say. It does not say that the three Standard Model couplings meet. They do not, and the meeting is not a goal of the model: $g_4$ is one number and the three below $M_{\mathrm{VR}}$ are derived from it by the matching relations, so a "unification" statement would be a statement about the matching and not about a crossing of lines. The corpus's coupling article draws the same distinction from the other side.
@@ -297,7 +300,7 @@ Four lines, and the gradings differ.
 | $g_4$ has one value for all fifteen generators | structural, from the single covariant derivative |
 | $g_4^{2}=4\pi\alpha_s(M_X)$ | assumed, a matching hypothesis applied to an extrapolated value |
 | $b_0=\tfrac{34}{3}$ | computed, from the content and the group |
-| $\alpha_4(M_P)=0.0135$ | computed, one logarithm from the imported value |
+| $\alpha_4(m_P)=0.0132$ | computed, one logarithm from the imported value |
 | the pole at $5.56\times10^{-19}$ | computed arithmetic, with no physical reading |
 
 Only one number in the chain is data, and it is not in this table: it is $\alpha_s(M_Z)=0.1179$, which reaches the line through the extrapolation and the matching of §*Where the Two Numbers Come From*. Of the four rows above, one is assumed and three are computed. The article's claim is not that the primordial coupling is predicted; it is that, given the one imported number and the matching hypothesis that connects it, everything else about the coupling above $M_{\mathrm{VR}}$ follows and nothing else is free. That is the difference between a coupling and a parameter, and it is the sense in which the model has one of the first and not one of the second.
@@ -317,7 +320,7 @@ Only one number in the chain is data, and it is not in this table: it is $\alpha
 | $b_0/2\pi$ | $1.804$ |
 | $b_0$ against QCD's $7$ | larger by $\tfrac{13}{3}$ |
 | $1/\alpha_4(M_X)$ from $g_4^{2}=0.730$ | $17.21$ |
-| $1/\alpha_4(M_P)$ at $0.3987$ | $74.19$ |
+| $1/\alpha_4(m_P)$ at $1$ | $75.85$ |
 | $\mu_{\mathrm{pole}}$ | $5.56\times10^{-19}$ |
 
 The sum $14.667-2.667-0.667=11.333$ is the check that matters, because each of the three terms is computed from a Dynkin index and a count rather than quoted. The scalar term is the one that has changed with the model's content, and the table of §*The Coefficient Above $M_{\mathrm{VR}}$* shows the three candidates side by side so that the difference is visible rather than asserted.
@@ -326,7 +329,7 @@ The sum $14.667-2.667-0.667=11.333$ is the check that matters, because each of t
 
 The model has one connection coupling and this article computes what it does above $M_{\mathrm{VR}}$. **$b_0=\tfrac{34}{3}$**, from $\tfrac{44}{3}$ for the fifteen connections, $-\tfrac{8}{3}$ for the eight Weyl fields read as four Dirac fields, and $-\tfrac23$ for the scalar, the last of which is the adjoint Dynkin index of a sixteen-component Hermitian multiplet taken at the weight of a real field.
 
-**The running faces up.** $b_0>0$, so $\alpha_4$ falls from $0.0581$ at $M_X$ to $0.0135$ at the Planck scale, and the primordial phase is asymptotically free and weakly coupled everywhere it exists. That is what makes the tree-level rates of the block legitimate and what — together with the phase ending at $M_{\mathrm{VR}}$ — forbids a confining primordial phase.
+**The running faces up.** $b_0>0$, so $\alpha_4$ falls from $0.0581$ at $M_X$ to $0.0132$ at the Planck scale, and the primordial phase is asymptotically free and weakly coupled everywhere it exists. That is what makes the tree-level rates of the block legitimate and what — together with the phase ending at $M_{\mathrm{VR}}$ — forbids a confining primordial phase.
 
 The coefficient is a diagnostic of the scalar sector. Sixteen real components give $\tfrac{34}{3}$; a complex matrix doubles the term and gives $\tfrac{32}{3}$; a further label doubles it again and gives $\tfrac{28}{3}$. **Each doubling doubles the scalar term**, by $\tfrac23$ and then by $\tfrac43$; a doubling moves $b_0$ by $\tfrac23$, a change of about six per cent in the slope (from $\tfrac{34}{3}$ to $\tfrac{32}{3}$), which is some three times the two-loop estimate at its QCD-like end and *less* than the estimate at its pure-gauge end — the bracket is $1.7$ to $7.4$ per cent, as [the content-meter article](the-content-meter-and-the-size-of-the-truncation.html) works out, so the scalar count is not decoration in this section but is not separable from the truncation either.
 
@@ -348,7 +351,7 @@ The Landau pole at $5.56\times10^{-19}$ is arithmetic and not physics. It lies f
 | $T_{S}n_{s}$ | Total real-scalar Dynkin index, $\sum_{\text{real }i}T(R_{i})=4+0=4$ for the Hermitian $\mathbf{15}\oplus\mathbf1$ (one real multiplet, $n_{s}=1$) |
 | $M_X$ | The leptoquark scale, $\gtrsim7.52\times10^{-15}$ |
 | $M_{\mathrm{VR}}$ | The restructuring scale, above the leptoquark bound |
-| $M_{P}$ | $0.3987$, used only as a far end |
+| $m_{P}$ | $1$, used only as a far end |
 | $\mu_{\mathrm{pole}}$ | $5.56\times10^{-19}$, the zero of the extended one-loop line |
 | $\zeta$ | The fixing parameter of the corpus's propagators; absent from everything in this article, which requires no gauge fixing |
 

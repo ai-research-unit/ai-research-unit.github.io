@@ -1,5 +1,8 @@
 # __The Force Content of the Primordial Model: One Connection, a Nine-Dimensional Kernel, and Rank Five__
 
+**Coupling convention.** The corpus unrationalized charges satisfy $e^2=\alpha_u$ and $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$. The rationalized amplitude couplings used in the mass, decay, vertex and gauge-self-interaction displays are $\hat e=2\sqrt2\pi e$, $\hat g=2\sqrt2\pi g$, $\hat g_{\mathrm Y}=2\sqrt2\pi g_{\mathrm Y}$, with $\hat e=\hat g\sin\theta_W=\hat g_{\mathrm Y}\cos\theta_W$. At $M_Z$: $e=0.03527$, $g=0.07335$, $g_{\mathrm Y}=0.04022$ and $\hat e=0.31339$, $\hat g=0.65174$, $\hat g_{\mathrm Y}=0.35742$.
+
+
 ----> <a href="../articles_physics_simplified/the-force-content-of-the-primordial-model-one-connection-a-nine-dimensional-kernel-and-rank-five_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
@@ -139,7 +142,7 @@ What the algebra does not supply. The coupling, the scale, the selection of the 
 | the chiral vertex as one basis operator | supplied |
 | nilpotency at $\lvert g_A\rvert=\lvert g_V\rvert$ | supplied |
 | the idempotent pair as right multipliers | supplied |
-| the contact coefficient $G_{\mathrm F}/\sqrt2=g^{2}/(8M_W^{2})$ | transcribed |
+| the contact coefficient $G_{\mathrm F}/\sqrt2=\hat g^2/(8M_W^2)$ | transcribed |
 | $g$, $v$, $M_W$ | imported |
 | only the left half couples | not supplied |
 | a chiral connection action | gap |
@@ -163,7 +166,7 @@ The weak contact is a residual, and exactly. Below $M_W$, eliminating the $W$ fr
 $$
 S_{\mathrm{eff}}=-\frac{G_F}{\sqrt2}\int d^{4}r\sum_{\imath}J_{+,\imath}J_{-,\imath},
 \qquad
-\frac{G_F}{\sqrt2}=\frac{g^{2}}{8M_W^{2}} .
+\frac{G_F}{\sqrt2}=\frac{\hat g^2}{8M_W^2} .
 $$
 
 We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
@@ -276,7 +279,7 @@ Why the statuses survive these gaps. The kernel, the rank, the charge theorem an
 | the pair channel | $\mathbf3\otimes\bar{\mathbf3}$ | $\mathbf1_0\oplus\mathbf8_0$, $9=1+8$ |
 | the frame count | $16$ components, $6$ local Lorentz | $10$ symmetric |
 | the contact's accuracy | $(q/M_W)^{2}$ at $3.267\times10^{-21}$ | $1.55\times10^{-6}$ |
-| the contact's coefficient | $g^{2}/(8M_W^{2})$ at $g=0.65283$ | $7.723\times10^{33}$ |
+| the contact's coefficient | $\hat g^2/(8M_W^2)$ at $g=0.65283$ | $7.723\times10^{33}$ |
 | the neutral weight | $1-4\sin^{2}\theta_W$ at $0.23122$ | $0.0751$ |
 
 ## Summary
@@ -289,7 +292,7 @@ The weak pair cannot be debris. The rank lemma forbids rank five inside rank thr
 
 **The weak pair arrives.** The condensate carries a doublet index, $\Xi_{\mathrm{dbl}}\in(\mathbf4,\mathbf1,\mathbf2)$, and rank is additive across factors. The index is a postulate, and it is the one new assumption. What the framework supplies is the shape of the chiral vertex, exact and nilpotent at $|g_A|=|g_V|$; what it imports is the strength, the scale and the choice of the left half.
 
-Two senses of residual, and only one applies. The strong group is a residual in the group-theoretic sense. The weak contact is a residual in the effective sense: eliminating the $W$ gives $G_{\mathrm F}/\sqrt2=g^{2}/(8M_W^{2})$, accurate to a part per million at $3.268\times10^{-21}$, and the short range is a consequence of the breaking. The weak pair is not a fragment of the primordial force, and the analogy with the nuclear force holds for the contact and fails for the group.
+Two senses of residual, and only one applies. The strong group is a residual in the group-theoretic sense. The weak contact is a residual in the effective sense: eliminating the $W$ gives $G_{\mathrm F}/\sqrt2=\hat g^2/(8M_W^2)$, accurate to a part per million at $3.268\times10^{-21}$, and the short range is a consequence of the breaking. The weak pair is not a fragment of the primordial force, and the analogy with the nuclear force holds for the contact and fails for the group.
 
 **Gravity has no slot.** The fifteen are the adjoint; the graviton is not among them. Curvature is carried by a frame, and the perturbation is an $\mathbb{B}_{\Phi}$-valued one-form: ten symmetric components, sixteen frame components, six local Lorentz, and no single biquaternion can hold them. The quadratic action exists, the dynamics does not, and the coupling is not fixed. Gravity is not a force in the model because it was never in the connection, and the geometric reading of GR is a stronger and independent statement to the same effect.
 
@@ -306,7 +309,7 @@ Two senses of residual, and only one applies. The strong group is a residual in 
 | $\Xi_{\mathrm{dbl}}\in(\mathbf4,\mathbf1,\mathbf2)$ | the restructuring's scalar: one $\mathrm{SU}(4)$ index, one doublet index; the literature writes Φ |
 | $3\to5\to4\to3$ | the rank of the conserved charge lattice along the chain |
 | $\Gamma_{\imath}(g_V-g_A\xi)$ | the chiral vertex; nilpotent iff $\lvert g_A\rvert=\lvert g_V\rvert$ |
-| $G_{\mathrm F}/\sqrt2=g^{2}/(8M_W^{2})$ | the contact coefficient |
+| $G_{\mathrm F}/\sqrt2=\hat g^2/(8M_W^2)$ | the contact coefficient |
 | $h_{\imath\jmath}$, $\tilde E_{\Phi,\imath}$ | the metric perturbation and the frame that carries it |
 | $16=10+6$ | frame components, symmetric perturbation, local Lorentz kernel |
 

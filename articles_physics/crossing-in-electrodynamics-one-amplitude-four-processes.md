@@ -1,5 +1,8 @@
 # __Crossing in Electrodynamics: One Amplitude, Four Processes__
 
+**Coupling convention.** Charges are dimensionless Original Planck charges with $\epsilon_0=1$; $e^{2}=\alpha_u=1/861.023$ and the unrationalized Coulomb normalization holds. The rationalized amplitude coupling is $\hat e=2\sqrt{2}\,\pi e$; every amplitude display below is written in that amplitude normalization.
+
+
 ----> <a href="../articles_physics_simplified/crossing-in-electrodynamics-one-amplitude-four-processes_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
@@ -115,15 +118,15 @@ function is explicit.
 
 ## The Same Function, Term by Term
 
-**Møller and Bhabha.** $e^{-}e^{-}\to e^{-}e^{-}$ and $e^{+}e^{-}\to e^{+}e^{-}$ are one function of $s,t,u$. The
+**Møller and Bhabha.** $e_{-}e_{-}\to e_{-}e_{-}$ and $e_{+}e_{-}\to e_{+}e_{-}$ are one function of $s,t,u$. The
 $s\leftrightarrow u$ continuation gives the other, and the $u$- and $s$-channel exchanges swap roles. In the massless
 limit the two spin-averaged squares are
 
 $$
-M(s,t,u)=2ϙ^{4}\left[\frac{s^{2}+u^{2}}{t^{2}}+\frac{s^{2}+t^{2}}{u^{2}}
+M(s,t,u)=2\hat e^{4}\left[\frac{s^{2}+u^{2}}{t^{2}}+\frac{s^{2}+t^{2}}{u^{2}}
 +\frac{2s^{2}}{tu}\right],
 \qquad
-B(s,t,u)=2ϙ^{4}\left[\frac{s^{2}+u^{2}}{t^{2}}+\frac{t^{2}+u^{2}}{s^{2}}
+B(s,t,u)=2\hat e^{4}\left[\frac{s^{2}+u^{2}}{t^{2}}+\frac{t^{2}+u^{2}}{s^{2}}
 +\frac{2u^{2}}{st}\right],
 $$
 
@@ -156,19 +159,19 @@ The two numbers differ because they are two different regions of one function: $
 $s\leftrightarrow u$ permuted point, not $M$ at the point. A reader who evaluates both at the same arguments and finds
 them unequal has found the crossing, not a contradiction.
 
-**Compton and annihilation.** $\gamma e^{-}\to\gamma e^{-}$ and $e^{+}e^{-}\to\gamma\gamma$ are one function. The
+**Compton and annihilation.** $\gamma e_{-}\to\gamma e_{-}$ and $e_{+}e_{-}\to\gamma\gamma$ are one function. The
 $s\leftrightarrow t$ continuation gives the annihilation, and the $s$- and $t$-channel diagrams swap. In the
 massless limit
 
 $$
-C(s,t,u)=2ϙ^{4}\left[-\frac{u}{s}-\frac{s}{u}\right],
+C(s,t,u)=2\hat e^{4}\left[-\frac{u}{s}-\frac{s}{u}\right],
 \qquad
-A(s,t,u)=2ϙ^{4}\left[\frac{u}{t}+\frac{t}{u}\right],
+A(s,t,u)=2\hat e^{4}\left[\frac{u}{t}+\frac{t}{u}\right],
 $$
 
 and $C(s,t,u)=-A(t,s,u)$: the continuation carries the minus sign of the crossed fermion line, and the modulus is the
-same function. At $s=4$, $t=-1$, $u=-3$ the two values are $C=4.167ϙ^{4}$ and $A=6.667ϙ^{4}$; the identity
-relates $C$ at the point to $-A$ at the permuted point $(t,s,u)=(-1,4,-3)$, and both have modulus $4.167ϙ^{4}$.
+same function. At $s=4$, $t=-1$, $u=-3$ the two values are $C=4.167\hat e^{4}$ and $A=6.667\hat e^{4}$; the identity
+relates $C$ at the point to $-A$ at the permuted point $(t,s,u)=(-1,4,-3)$, and both have modulus $4.167\hat e^{4}$.
 
 **The general rule.** Any $2\to2$ process has three crossed channels, obtained by moving legs across in pairs, and the
 four share one amplitude. The category's five are three independent functions: the fermion-fermion one, the
@@ -206,7 +209,7 @@ $\mathrm d t/\mathrm d\Omega=\lambda/(4\pi s)$ in the equal-mass case and $s/(4\
 amplitude at a point is one number; the cross section at an angle is that number times the Jacobian of the map from
 the point to the angle. Crossing moves the point and leaves the number; it moves the region and changes the Jacobian.
 
-**The identical-particle factor.** $e^{+}e^{-}\to\gamma\gamma$ has two identical photons, so its phase space carries
+**The identical-particle factor.** $e_{+}e_{-}\to\gamma\gamma$ has two identical photons, so its phase space carries
 $1/2!$ and its total cross section is half the integral over the labelled angle. The amplitude does not know this; the
 factor is the phase space's. It is the cleanest example of the article's distinction: crossing gives the amplitude,
 and the measurement's bookkeeping is added afterwards.
@@ -231,8 +234,8 @@ points are the thresholds, where a channel opens.
 | $s$-channel photon | $s=0$ | annihilation through a virtual photon |
 | electron exchange | $t=m^{2}$ | the crossed electron line |
 | $s$-channel electron | $s=m^{2}$ | Compton's electron pole |
-| $e^{+}e^{-}$ threshold | $s=4m^{2}$ | the two-fermion cut |
-| $\gamma e^{-}$ threshold | $s=m^{2}$ | the electron-photon cut |
+| $e_{+}e_{-}$ threshold | $s=4m^{2}$ | the two-fermion cut |
+| $\gamma e_{-}$ threshold | $s=m^{2}$ | the electron-photon cut |
 
 The $+i\epsilon$ is the prescription that picks the boundary value: the physical amplitude is the function approached
 from above the cut, and the continuation to another region is a path in the cut plane that goes around the branch
@@ -248,7 +251,7 @@ wrong side would give the complex conjugate's region and the wrong sign of the i
 
 We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 
-**The numbers.** At $\sqrt{s}=3.268\times10^{-20}$ the $e^{+}e^{-}$ threshold $4m^{2}=1.110\times10^{-45}$
+**The numbers.** At $\sqrt{s}=3.268\times10^{-20}$ the $e_{+}e_{-}$ threshold $4m^{2}=1.110\times10^{-45}$
 is six orders of magnitude below $s$, so the cut is effectively at the origin and the logarithm $\ln(s/m^{2})=15.2$ is
 the whole effect of the mass. At a threshold the cross section is not analytic: the phase space vanishes like
 $p_{\mathrm{cm}}$, and the amplitude's branch point is the statement.
@@ -273,12 +276,12 @@ it, and the branch point is what makes the passage non-trivial.
 
 **The Coulomb limit.** The $t$-channel photon pole at $t=0$ is the Rutherford singularity, and its residue is the
 charge squared. In the crossed process the same pole appears as the $s$-channel photon at $s=0$; the residue is the
-same $ϙ^{2}$, which is the statement that the annihilation and the scattering use one coupling.
+same $\hat e^{2}$, which is the statement that the annihilation and the scattering use one coupling.
 
 ## What Crossing Does Not Do
 
-It does not change the coupling. The vertex is the same $ϙiL_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}$ in every region, and the residue of
-every photon pole is the same $ϙ^{2}$; the two amplitudes at a crossed pair of points differ by kinematics, not
+It does not change the coupling. The vertex is the same $\hat eiL_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}$ in every region, and the residue of
+every photon pole is the same $\hat e^{2}$; the two amplitudes at a crossed pair of points differ by kinematics, not
 by a coupling.
 
 It does not change the number of diagrams. The two diagrams of one process are the two of the crossed process, with the
@@ -303,11 +306,11 @@ formula that dropped the $i\epsilon$ would leave the continuation ambiguous at e
 3. The massless map. $t=-s(1-\cos\theta)/2$, $u=-s(1+\cos\theta)/2$; at $90^\circ$, $t=u=-s/2$.
 4. The operation. Incoming particle to outgoing antiparticle, $p\to-p$, spinor to conjugate.
 5. The permutations. $s\leftrightarrow t$; $s\leftrightarrow u$ (Møller–Bhabha); $t\leftrightarrow u$ (Compton–annihilation).
-6. The invariance. Coupling, vertex and propagator unchanged; $ϙ^{2}$ at every photon pole.
+6. The invariance. Coupling, vertex and propagator unchanged; $\hat e^{2}$ at every photon pole.
 7. Møller $\leftrightarrow$ Bhabha. One function, two regions; $B(s,t,u)=M(u,t,s)$.
 8. The numerical point. At $(4,-1,-3)$: $B=169/8=21.125$ and $M(-3,-1,4)=169/8$.
 9. The same point twice. $M(4,-1,-3)=338/9=37.556$, a different region of the same function.
-10. Compton $\leftrightarrow$ annihilation. $C(s,t,u)=-A(t,s,u)$; at $(4,-1,-3)$, $C=4.167ϙ^{4}$ and $A=6.667ϙ^{4}$.
+10. Compton $\leftrightarrow$ annihilation. $C(s,t,u)=-A(t,s,u)$; at $(4,-1,-3)$, $C=4.167\hat e^{4}$ and $A=6.667\hat e^{4}$.
 11. The cross section. $\mathrm d\sigma/\mathrm d\Omega=\overline{|\mathcal M|^{2}}/(64\pi^{2}s)$; it does not cross.
 12. The Jacobian. $\mathrm d t/\mathrm d\Omega=\lambda/(4\pi s)$; massless, $s/(4\pi)$.
 13. The poles. $t=0$, $s=0$, $t=m^{2}$, $s=m^{2}$; the thresholds $s=4m^{2}$ and $s=m^{2}$.

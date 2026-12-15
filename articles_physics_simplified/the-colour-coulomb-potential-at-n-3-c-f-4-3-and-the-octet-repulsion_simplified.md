@@ -3,7 +3,7 @@
 ----> <a href="../articles_physics/the-colour-coulomb-potential-at-n-3-c-f-4-3-and-the-octet-repulsion.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** In $\mathrm{SU}(3)_c$ one-gluon exchange gives $V_{q\bar q}^{\mathrm{singlet}}=-\tfrac43\alpha_s/r$, $V_{q\bar q}^{\mathrm{octet}}=+\tfrac16\alpha_s/r$, $V_{qq}^{\bar3}=-\tfrac23\alpha_s/r$ and $V_{qq}^{6}=+\tfrac13\alpha_s/r$, from $C_F=4/3$ and $C_A=3$.
+**Claim.** In $\mathrm{SU}(3)_c$ one-gluon exchange gives $V_{q\bar q,\mathrm{singlet}}=-\tfrac43\alpha_s/r$, $V_{q\bar q,\mathrm{octet}}=+\tfrac16\alpha_s/r$, $V_{qq,\bar3}=-\tfrac23\alpha_s/r$ and $V_{qq,6}=+\tfrac13\alpha_s/r$, from $C_F=4/3$ and $C_A=3$.
 
 ## The Load-Bearing Ideas
 
@@ -24,15 +24,15 @@ $$
 With the one-gluon exchange potential $V=(\alpha_s/r)\mathbf T_1\cdot\mathbf T_2$:
 - $q\bar q$ decomposition $\mathbf3\otimes\bar3=\mathbf1\oplus\mathbf8$:
 $$
-V_{q\bar q}^{\mathrm{singlet}}(r)=-\frac{C_F\alpha_s}{r}=-\frac43\frac{\alpha_s}{r},
+V_{q\bar q,\mathrm{singlet}}(r)=-\frac{C_F\alpha_s}{r}=-\frac43\frac{\alpha_s}{r},
 \qquad
-V_{q\bar q}^{\mathrm{octet}}(r)=+\frac{1}{2N_c}\frac{\alpha_s}{r}=+\frac16\frac{\alpha_s}{r}.
+V_{q\bar q,\mathrm{octet}}(r)=+\frac{1}{2N_c}\frac{\alpha_s}{r}=+\frac16\frac{\alpha_s}{r}.
 $$
 - $qq$ decomposition $\mathbf3\otimes\mathbf3=\bar{\mathbf3}\oplus\mathbf6$:
 $$
-V_{qq}^{\bar3}(r)=-\frac23\frac{\alpha_s}{r},
+V_{qq,\bar3}(r)=-\frac23\frac{\alpha_s}{r},
 \qquad
-V_{qq}^{6}(r)=+\frac13\frac{\alpha_s}{r}.
+V_{qq,6}(r)=+\frac13\frac{\alpha_s}{r}.
 $$
 General:
 $$

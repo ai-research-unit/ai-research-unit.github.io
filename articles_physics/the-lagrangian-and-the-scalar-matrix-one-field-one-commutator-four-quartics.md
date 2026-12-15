@@ -3,6 +3,8 @@
 ----> <a href="../articles_physics_simplified/the-lagrangian-and-the-scalar-matrix-one-field-one-commutator-four-quartics_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
+**Model coupling normalization.** The primordial and left–right model couplings $g_4$, $g_L$ and $g_R$ are rationalized amplitude gauge couplings, with $\alpha_i=g_i^{2}/(4\pi)$ (the same convention as QCD's $\alpha_s=g_s^{2}/(4\pi)$). They are distinct from the corpus unrationalized electromagnetic charge symbols $e,g,g_{\mathrm Y}$ and therefore do not take the hat used in the Standard Model amplitude conversion; every mass display using $g_4$, $g_L$ or $g_R$ is already in this model amplitude normalization.
+
 ## Introduction
 
 **The question.** What is the scalar piece of the $\mathrm{SU}(4)$ action, written once, and what does it imply?
@@ -99,9 +101,9 @@ The covariant derivative is the commutator, so the equation is a matrix equation
 The temporal component of the connection equation is a Gauss law, and the scalar contributes to its charge.
 
 $$
-\sum_{\imath}\varepsilon_{\imath}D_{\imath}F_{a,t\imath}=j^{Ξ}_{a,t},
+\sum_{\imath}\varepsilon_{\imath}D_{\imath}F_{a,t\imath}=j_{Ξ,a,t},
 \qquad
-j^{Ξ}_{a,t}=-2ig_4\operatorname{tr}\Bigl(\bigl(D_{t}Ξ\bigr)\bigl[t_{a},Ξ\bigr]\Bigr).
+j_{Ξ,a,t}=-2ig_4\operatorname{tr}\Bigl(\bigl(D_{t}Ξ\bigr)\bigl[t_{a},Ξ\bigr]\Bigr).
 $$
 
 The current here carries its own power of $g_4$, so the equation has none on the left; [The Lagrangian and the Primordial Model](the-lagrangian-and-the-primordial-model.html) factors the same $g_4$ out and writes $\sum_{\imath}\varepsilon_{\imath}D_{\imath}F_{a,\imath t}=+g_4j_{a,t}$ with the $g_4$ removed from $j$. One convention or the other, and never both — and the two displays disagree in sign only because they disagree in index order, since $F_{a,t\imath}=-F_{a,\imath t}$. Moving the index across the equation flips the left side and the current together, so a reader comparing the two without the order will find a sign that is not there.
@@ -184,7 +186,7 @@ The scalar current is quadratic above $M_{\mathrm{VR}}$ and linear below it, and
 | $Ξ$ | the Hermitian scalar matrix, $16$ real components |
 | $D_{\imath}Ξ$ | $\partial_{\imath}Ξ-ig_4\sum_{a}A_{a,\imath}[t_{a},Ξ]$, the commutator form |
 | $V(Ξ)$ | $\mu_{\Xi}\operatorname{tr}Ξ^{2}+\mu_{s}(\operatorname{tr}Ξ)^{2}+\lambda_{1}\operatorname{tr}Ξ^{4}+\lambda_{2}(\operatorname{tr}Ξ^{2})^{2}+\lambda_{3}(\operatorname{tr}Ξ)^{2}\operatorname{tr}Ξ^{2}+\lambda_{4}(\operatorname{tr}Ξ)^{4}$ |
-| $j^{Ξ}_{a,\imath}$ | the scalar current, $-2ig_4\operatorname{tr}((D_{\imath}Ξ)[t_{a},Ξ])$ |
+| $j_{Ξ,a,\imath}$ | the scalar current, $-2ig_4\operatorname{tr}((D_{\imath}Ξ)[t_{a},Ξ])$ |
 | $M^{2}_{ab}$ | the vector mass matrix, a Gram matrix of $[t_{a},D]$ |
 | $D$ | $\operatorname{diag}(-3,1,1,1)$, the declared vacuum's shape |
 

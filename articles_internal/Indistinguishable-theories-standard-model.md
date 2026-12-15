@@ -1,5 +1,8 @@
 # __Indistinguishable Theories and the Standard Model__
 
+**Coupling convention.** The corpus unrationalized charges satisfy $e^2=\alpha_u$ and $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$. The rationalized amplitude couplings used in the mass, decay, vertex and gauge-self-interaction displays are $\hat e=2\sqrt2\pi e$, $\hat g=2\sqrt2\pi g$, $\hat g_{\mathrm Y}=2\sqrt2\pi g_{\mathrm Y}$, with $\hat e=\hat g\sin\theta_W=\hat g_{\mathrm Y}\cos\theta_W$. At $M_Z$: $e=0.03527$, $g=0.07335$, $g_{\mathrm Y}=0.04022$ and $\hat e=0.31339$, $\hat g=0.65174$, $\hat g_{\mathrm Y}=0.35742$.
+
+
 We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 
 ## Introduction
@@ -129,7 +132,7 @@ because the $\mathbb{Z}_6$ acts trivially on every field of one generation. The 
 
 **Smallest operator.** $d=6$, the baryon-number-violating four-fermion operators $qqql$ and $\bar u\bar u\bar d\bar e$.
 
-**Bound.** $p\to e^+\pi^0$ is unobserved, with $\tau/B>2.4\times10^{34}$ years. Minimal $SU(5)$ predicts about $10^{31}$ years.
+**Bound.** $p\to e_{+}\pi_{0}$ is unobserved, with $\tau/B>2.4\times10^{34}$ years. Minimal $SU(5)$ predicts about $10^{31}$ years.
 
 **Status.** Minimal $SU(5)$ **excluded**. $SO(10)$ and $E_6$ are class 2, with proton decay pushed to a scale the next generation of detectors may reach.
 
@@ -223,7 +226,7 @@ because the $\mathbb{Z}_6$ acts trivially on every field of one generation. The 
 
 | Candidate | The claim of the time | The prediction | The verdict |
 |---|---|---|---|
-| Minimal $SU(5)$ | one coupling, no accessible signal | $p\to e^+\pi^0$ at about $2.3344\times10^{81}$ | excluded by Super-Kamiokande |
+| Minimal $SU(5)$ | one coupling, no accessible signal | $p\to e_{+}\pi_{0}$ at about $2.3344\times10^{81}$ | excluded by Super-Kamiokande |
 | Minimal spectral-action Standard Model | the whole model from a spectral triple, no new particles | $m_H\simeq5.5558\times10^{-18}$ | excluded by the $4.0839\times10^{-18}$ Higgs |
 | Technicolour | no elementary scalar, nothing to find | no light Higgs, large $S$ | excluded by the Higgs and the $S$ bound |
 | Minimal $SO(10)$ with one Higgs | the $\mathbf{16}$ fixes everything | wrong mass relations, no connection coupling unification | excluded |
@@ -238,7 +241,7 @@ because the $\mathbb{Z}_6$ acts trivially on every field of one generation. The 
 
 **It does not mean the same number of parameters.** The Standard Model has nineteen parameters without neutrino mass. Every extension adds its own. The exchange is always the same: fewer unexplained numbers, more measured ones. Pati–Salam computes $\sin^2\theta_W=\tfrac38$ at its scale and adds the scale that runs it to the measured value.
 
-**It does not survive gravity.** Every massive state gravitates. Two theories with different particle content have different mass and different gravitational couplings, so they differ in principle at $M_{\mathrm{Pl}}$. The only exception is a sector with exactly zero coupling to everything, including gravity, and that sector is not a theory but a fiction. Gravity is the reason class 0 and class 1 are the only classes that do not expire.
+**It does not survive gravity.** Every massive state gravitates. Two theories with different particle content have different mass and different gravitational couplings, so they differ in principle at $m_P$. The only exception is a sector with exactly zero coupling to everything, including gravity, and that sector is not a theory but a fiction. Gravity is the reason class 0 and class 1 are the only classes that do not expire.
 
 **It does not survive cosmology.** A new light species changes $N_{\mathrm{eff}}$. A new heavy species changes the expansion history. A new coupling changes Big Bang nucleosynthesis. The cosmological probes reach scales no collider reaches, and they are the reason "heavy and decoupled" is a weaker excuse than it sounds.
 

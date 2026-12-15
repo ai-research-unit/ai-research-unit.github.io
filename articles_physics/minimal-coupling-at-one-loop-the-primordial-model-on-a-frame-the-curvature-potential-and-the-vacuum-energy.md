@@ -194,7 +194,7 @@ and with the masses at the phase scale, $\mu_{\Xi}^{1/2}\sim M_{\mathrm{VR}}\gtr
 $$
 \rho_{\Lambda}^{(1)}\approx\frac{1}{64\pi^{2}}M_{\mathrm{VR}}^{4}\approx7.05\times10^{-60},
 \qquad
-\frac{\rho_{\Lambda}^{(1)}}{\rho_{\Lambda}^{\mathrm{meas}}}=\frac{7.05\times10^{-60}}{2.85\times10^{-125}}\approx2.5\times10^{65}.
+\frac{\rho_{\Lambda}^{(1)}}{\rho_{\Lambda,\mathrm{meas}}}=\frac{7.05\times10^{-60}}{2.85\times10^{-125}}\approx2.5\times10^{65}.
 $$
 
 **What absorbs it, and what does not.** Two divergences, and they are absorbed by two different coefficients of the gravitational action. The quartic one, $\Lambda_{\mathrm{cut}}^{4}$, is absorbed by $\Lambda$; the quadratic one, $m^{2}\Lambda_{\mathrm{cut}}^{2}$, is absorbed by $1/G$ — which is the statement that a scalar's mass renormalises Newton's constant, and it is exact at one loop and not an analogy. What is left after both subtractions is the finite part above, and it is the finite part that is sixty-five orders too large. So the cosmological constant problem, in this phase, is not that the sum diverges: the divergences are the two coefficients the theory already has. It is that the finite remainder is enormous, and the measured value therefore requires the boundary condition at $M_{\mathrm{VR}}$ to be fixed to sixty-five digits.

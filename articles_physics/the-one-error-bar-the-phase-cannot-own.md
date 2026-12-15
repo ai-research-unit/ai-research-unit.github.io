@@ -1,5 +1,6 @@
 # __The One Error Bar the Phase Cannot Own: $\alpha_4/\pi$ and the Number It Was Matched To__
 
+
 ----> <a href="../articles_physics_simplified/the-one-error-bar-the-phase-cannot-own_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
@@ -10,7 +11,7 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 **The question.** Two sentences stand in the corpus and, read at face value, they contradict each other. The
 particular-cases article says that no approximation above $M_{\mathrm{VR}}$ can quote an error, because no parameter
 of the phase has a measured value; a remainder is a number only if the coefficients of the series are numbers, and
-here they are symbols. The coupling article quotes $\alpha_4/\pi=1.85\%$ at $M_X$, falling to $0.43\%$ at the Planck
+here they are symbols. The coupling article quotes $\alpha_4/\pi=1.85\%$ at $M_X$, falling to $0.42\%$ at the Planck
 mass. One of the two must be wrong.
 
 **The claim.** Neither is wrong. The two sentences are about different objects. The phase's ten constants have no
@@ -23,7 +24,7 @@ therefore built on a measurement — and the measurement is not the phase's.
 
 $$
 \boxed{\;\alpha_4(M_X)\equiv\alpha_s(M_X)\ \text{(matched)},\qquad
-\frac{\alpha_4}{\pi}=1.85\%\ \text{at }M_X,\quad 0.43\%\ \text{at }M_P,\qquad
+\frac{\alpha_4}{\pi}=1.85\%\ \text{at }M_X,\quad 0.42\%\ \text{at }m_P,\qquad
 \alpha_s(M_Z)=0.1179\;}
 $$
 
@@ -42,7 +43,7 @@ measured value above $M_{\mathrm{VR}}$. The constants are the coupling $g_4$, th
 $\mu_s$, the four quartic couplings $\lambda_1$ to $\lambda_4$, and three physical Yukawa numbers. Of these, exactly
 one has a numerical value in the corpus, and that value is assumed: $g_4$ is set by the matching hypothesis
 $g_4^2=4\pi\alpha_s(M_X)$, where $\alpha_s(M_X)$ is a measurement made at $M_Z$ and extrapolated. The other nine are
-free. The coefficient $b_0=34/3$ is computed, the running is computed, and the numbers $0.0581$ and $0.0135$ are
+free. The coefficient $b_0=34/3$ is computed, the running is computed, and the numbers $0.0581$ and $0.0132$ are
 computed from the one assumed value. Nothing below changes a corpus figure.
 
 ## The Two Sentences
@@ -55,7 +56,7 @@ mean-field corner's $25\%$ is called a warning for exactly this reason, and the 
 called unpaid because $\Lambda$ has no value. The sentence is a statement about the ten constants, and it is correct
 about them.
 
-**The second sentence.** The classical-limit corner prints $\alpha_4/\pi=1.85\%$ at $M_X$ and $0.43\%$ at $M_P$. That
+**The second sentence.** The classical-limit corner prints $\alpha_4/\pi=1.85\%$ at $M_X$ and $0.42\%$ at $m_P$. That
 is a remainder with a magnitude, quoted to two figures, and it falls as the energy rises because $b_0$ is positive.
 The sentence is also correct, and it is the only place in the phase where a corner prints a percentage.
 
@@ -110,7 +111,7 @@ Step 4 is the only step that is the phase's own, and it is exact arithmetic give
 measured at $M_X$; nothing has been measured at $M_X$. It is $\alpha_s(M_Z)$ transported and renamed.
 
 **What is computed.** Everything else in the article that quotes a number. The coefficient $b_0=34/3$ comes from the
-content and the group. The slope $b_0/(2\pi)=1.804$ follows. The Planck-scale value $0.0135$ is one logarithm from the
+content and the group. The slope $b_0/(2\pi)=1.804$ follows. The Planck-scale value $0.0132$ is one logarithm from the
 import. The remainder $1.85\%$ is $\alpha_4/\pi$ evaluated at the import. None of these is data, and none of them is
 a prediction of the phase either: they are the consequences of one borrowed number plus one hypothesis.
 
@@ -121,13 +122,13 @@ has confused a truncation remainder with a measurement error, and the confusion 
 
 ## Why the Bar Falls While the Justification Does Not
 
-The remainder is $\alpha_4(\mu)/\pi$, and $\alpha_4$ falls, so the bar falls: $1.85\%$ at $M_X$, $0.43\%$ at $M_P$.
+The remainder is $\alpha_4(\mu)/\pi$, and $\alpha_4$ falls, so the bar falls: $1.85\%$ at $M_X$, $0.42\%$ at $m_P$.
 That is the opposite direction from a strongly coupled corner, where the expansion worsens as the energy falls. It is
 also the reason the phase's one error bar is quoted at all: at every scale in the window the loop expansion is good
 to a few per cent or better, so the number is small enough to be worth printing.
 
 **The bar and the anchor separate as the scale rises.** At $M_X$ the bar and its justification coincide, because the
-anchor is there. At $M_P$ the bar is four times smaller and the anchor is fourteen decades away. The bar is smallest
+anchor is there. At $m_P$ the bar is four times smaller and the anchor is fourteen decades away. The bar is smallest
 exactly where the number it descends from is least nearby. Nothing is wrong with the arithmetic, but it fixes the
 status of the bar: it is the phase's *inheritance*, and inheritance thins with distance.
 
@@ -140,7 +141,7 @@ exists, and vanishes with the phase. It is not a property of the model that surv
 |---|---|---|---|---|
 | $M_X=7.5156\times10^{-15}$ | $17.2$ | $1.85\%$ | $0$ | the anchor itself |
 | $M_{\mathrm{VR}}=8.1691\times10^{-15}$ | $17.4$ | $1.83\%$ | a fraction of a decade | still the anchor's neighbourhood |
-| $M_P=0.3987$ | $74.2$ | $0.43\%$ | fourteen decades | inherited arithmetic |
+| $m_P=1$ | $75.9$ | $0.42\%$ | fourteen decades | inherited arithmetic |
 | $3.2676\times10^{-17}$ | $7.4$ | $4.3\%$ | below the phase | not a claim of the model |
 
 The last row is printed to show the direction and is not a claim; the coupling article says the same about its own
@@ -185,7 +186,7 @@ three and a half decades from $M_Z$ up to $M_X$.
 | $M_Z=2.9801\times10^{-18}$ | $0.1179$ | $8.48$ | $0$ | measured here |
 | $M_X=7.5156\times10^{-15}$ | $0.0581$ | $17.2$ | $3.40$ | QCD's, and the largest step |
 | $M_{\mathrm{VR}}=8.1691\times10^{-15}$ | $0.0578$ | $17.3$ | $3.44$ | four per cent past the anchor |
-| $M_P=0.3987$ | $0.0135$ | $74.2$ | $17.1$ | the phase's, and mostly empty |
+| $m_P=1$ | $0.0132$ | $75.9$ | $17.5$ | the phase's, and mostly empty |
 
 The second and third rows are almost the same number, and the difference between them is the point: the phase's
 coupling is not a prediction about the phase's own scale. It is a measurement about the Standard Model's, carried a
@@ -240,7 +241,7 @@ job is to say that this is what it is doing.
 
 The five written corner categories print two numbers in all, and the second is instructive by contrast.
 
-**The unpaid one.** The derivative cut prints $(E/\Lambda)^2=3.6\times10^{-28}$ at $\Lambda=M_P$. The shape is an
+**The unpaid one.** The derivative cut prints $(E/\Lambda)^2=5.7\times10^{-29}$ at $\Lambda=m_P$. The shape is an
 error bar; the content is an IOU. $\Lambda$ is a scale the phase does not name, and the truncated-action article says
 in as many words that its two evaluations are "the two ends of an ignorance and not a range". So the number is a
 *form* with no *source*: nothing measured stands behind it.
@@ -250,7 +251,7 @@ in as many words that its two evaluations are "the two ends of an ignorance and 
 | number | printed by | the coefficient's source | status |
 |---|---|---|---|
 | $\alpha_4/\pi=1.85\%$ | the classical corner | $\alpha_s(M_Z)$, measured | paid, with a foreign cheque |
-| $(E/\Lambda)^2=3.6\times10^{-28}$ | the derivative cut | $\Lambda$, named by nobody | unpaid, no drawer |
+| $(E/\Lambda)^2=5.7\times10^{-29}$ | the derivative cut | $\Lambda$, named by nobody | unpaid, no drawer |
 | $1/N=25\%$ | the mean field | $N=4$, a count | printed, and called a warning |
 | $e^{-2\pi/\alpha_4}=9.0\times10^{-48}$ | the large-coupling corner | the same foreign cheque | a bound, not a remainder |
 
@@ -308,13 +309,13 @@ the anchor is the number the phase was matched to.
 | $\alpha_s$ | the strong coupling of QCD, measured below $M_{\mathrm{VR}}$ |
 | $M_X$ | $7.5156\times10^{-15}$, the matching scale |
 | $M_{\mathrm{VR}}$ | $8.1691\times10^{-15}$, the restructuring scale |
-| $M_P$ | $0.3987$, used only as a far end |
+| $m_P$ | $1$, used only as a far end |
 | $b_0$ | $34/3$, the one-loop coefficient, positive |
 | remainder | the size of the first term a truncation leaves out |
 
 ## Further Reading
 
-- [The Primordial Coupling: $b_0=34/3$, Asymptotic Freedom, and $\alpha_4$ Falling to $0.0135$](the-primordial-coupling.html). Where the $1.85\%$ and the $0.43\%$ are computed, and where the import is described step by step.
+- [The Primordial Coupling: $b_0=34/3$, Asymptotic Freedom, and $\alpha_4$ Falling to $0.0132$](the-primordial-coupling.html). Where the $1.85\%$ and the $0.42\%$ are computed, and where the import is described step by step.
 - [The Particular Cases in the Primordial Phase, and What the Standard Model Adds](the-particular-cases-in-the-primordial-phase-and-what-the-standard-model-adds.html). The sentence that no approximation above $M_{\mathrm{VR}}$ can quote an error, and the dimensional argument behind it.
 - [The One Coupling That Returns the Standard Model](the-one-coupling-that-returns-the-standard-model.html). The matching $g_4^2=4\pi\alpha_s(M_X)$ from below, and the $K_L\to\mu e$ bound on $M_X$.
 - [Asymptotic But Not Convergent: Why $\alpha_s/\pi$ Is a Weight and Not a Remainder](asymptotic-but-not-convergent-why-alpha-s-over-pi-is-a-weight-and-not-a-remainder.html). The QCD version of the same series, whose optimal order is $8.5$ where the phase's is $17$.

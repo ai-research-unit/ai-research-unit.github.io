@@ -1,5 +1,8 @@
 # __The Threshold Scales of the Electroweak Model: One Restructuring and Four Routes to a Value__
 
+**Coupling convention.** The corpus unrationalized charges satisfy $e^2=\alpha_u$ and $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$. The rationalized amplitude couplings used in the mass, decay, vertex and gauge-self-interaction displays are $\hat e=2\sqrt2\pi e$, $\hat g=2\sqrt2\pi g$, $\hat g_{\mathrm Y}=2\sqrt2\pi g_{\mathrm Y}$, with $\hat e=\hat g\sin\theta_W=\hat g_{\mathrm Y}\cos\theta_W$. At $M_Z$: $e=0.03527$, $g=0.07335$, $g_{\mathrm Y}=0.04022$ and $\hat e=0.31339$, $\hat g=0.65174$, $\hat g_{\mathrm Y}=0.35742$.
+
+
 ----> <a href="../articles_physics_simplified/the-threshold-scales-of-the-electroweak-model-one-restructuring-and-four-routes-to-a-value_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
@@ -7,7 +10,7 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 
 ## Introduction
 
-**The claim.** The Electroweak Model has one restructuring — electroweak symmetry breaking at the scale $v\simeq8.0384\times10^{-18}$ — and four routes to the value of the electroweak scale or $M_W$: the tree-level gauge relation $M_W=gv/2$, the Fermi constant $G_F/\sqrt2=1/(2v^2)$, the radiative precision relation via $\Delta r$, and the threshold matching at $M_W,M_Z$ (with the top and Higgs thresholds). There is no colour threshold and no $\Lambda_{\mathrm{QCD}}$; the only thresholds are $v$ (the restructuring), $m_t$, $m_h$ and $M_W,M_Z$ (the massive gauge threshold).
+**The claim.** The Electroweak Model has one restructuring — electroweak symmetry breaking at the scale $v\simeq8.0384\times10^{-18}$ — and four routes to the value of the electroweak scale or $M_W$: the tree-level gauge relation $M_W=\hat g\,v/2$, the Fermi constant $G_F/\sqrt2=1/(2v^2)$, the radiative precision relation via $\Delta r$, and the threshold matching at $M_W,M_Z$ (with the top and Higgs thresholds). There is no colour threshold and no $\Lambda_{\mathrm{QCD}}$; the only thresholds are $v$ (the restructuring), $m_t$, $m_h$ and $M_W,M_Z$ (the massive gauge threshold).
 
 **The answer.**
 
@@ -21,7 +24,7 @@ $$
 $$
 \boxed{\;
 \text{four routes to }M_W:\quad
-M_W=\frac{gv}{2};\quad
+M_W=\frac{\hat g\,v}{2};\quad
 \frac{G_F}{\sqrt2}=\frac{1}{2v^2};\quad
 \Delta r\ \text{from precision fit};\quad
 \text{threshold matching at }M_W,M_Z ;
@@ -32,7 +35,7 @@ with $M_W\simeq2.6272\times10^{-18}$, $M_Z\simeq2.9801\times10^{-18}$, $m_t\sime
 
 ## One Restructuring
 
-The electroweak symmetry breaking is the single phase restructuring of the model: the scalar doublet acquires the expectation value $v$, the three Goldstones become the longitudinal modes of $W^\pm,Z$, and the photon remains massless. All masses of the electroweak gauge bosons and fermions are tied to this one scale; the massive threshold is $M_W,M_Z$, while the radial Higgs mass $m_h$ is a separate threshold within the broken phase. The top quark mass $m_t$ is a fermion threshold; it is not a symmetry-restoration scale but a decoupling scale for the top Yukawa loop contribution. There is no colour scale: no confinement transition and no $\Lambda_{\mathrm{QCD}}$.
+The electroweak symmetry breaking is the single phase restructuring of the model: the scalar doublet acquires the expectation value $v$, the three Goldstones become the longitudinal modes of $W_{\pm},Z$, and the photon remains massless. All masses of the electroweak gauge bosons and fermions are tied to this one scale; the massive threshold is $M_W,M_Z$, while the radial Higgs mass $m_h$ is a separate threshold within the broken phase. The top quark mass $m_t$ is a fermion threshold; it is not a symmetry-restoration scale but a decoupling scale for the top Yukawa loop contribution. There is no colour scale: no confinement transition and no $\Lambda_{\mathrm{QCD}}$.
 
 The number of thresholds in the running is therefore four in structure: $v$ (the symmetry breaking/mass generation), $M_W,M_Z$ (massive vector decoupling), $m_t$ (top quark), and $m_h$ (radial scalar); with the light fermion thresholds at their masses. The high-scale symmetric phase has massless gauge fields and massless fermions; below $v$ the broken phase has massive $W,Z$, massive fermions and the Higgs; below $M_W$ the massive vector threshold leaves the photon; below $m_t$ and $m_h$ those particles decouple from the running. There is no colour threshold to add.
 
@@ -40,8 +43,8 @@ The number of thresholds in the running is therefore four in structure: $v$ (the
 
 The same scale can be expressed in four ways:
 
-1. **Tree gauge relation:** $M_W=gv/2$ with $g$ from the gauge sector; at tree level $M_W/M_Z=\cos\theta_W$.
-2. **Fermi constant:** $G_F/\sqrt2=1/(2v^2)$, fixing $v\simeq8.0384\times10^{-18}$; the $W$ exchange matching at $\Lambda=M_W$ gives $G_F/\sqrt2=g^2/(8M_W^2)$.
+1. **Tree gauge relation:** $M_W=\hat g\,v/2$ with $g$ from the gauge sector; at tree level $M_W/M_Z=\cos\theta_W$.
+2. **Fermi constant:** $G_F/\sqrt2=1/(2v^2)$, fixing $v\simeq8.0384\times10^{-18}$; the $W$ exchange matching at $\Lambda=M_W$ gives $G_F/\sqrt2=\hat g^2/(8M_W^2)$.
 3. **Radiative precision:** the measured $M_W$ and $M_Z$ are related by $M_W^2=\rho M_Z^2\cos^2\theta_W$ with the loop correction $\Delta r$; using $\alpha,G_F,M_Z$ as inputs predicts $M_W$ including top and Higgs loops.
 4. **Threshold matching:** running the couplings from high scales through the top, Higgs and $W/Z$ thresholds gives the low-energy couplings and masses; matching at $M_W$ produces the Fermi theory.
 
@@ -65,11 +68,11 @@ The conventions are those fixed at the head of the category: the gauge group is 
 
 **Step 1.** with $M_W\simeq2.6272\times10^{-18}$, $M_Z\simeq2.9801\times10^{-18}$, $m_t\simeq5.653\times10^{-18}$, $m_h\simeq4.0845\times10^{-18}$.
 
-**Step 2.** The electroweak symmetry breaking is the single phase restructuring of the model: the scalar doublet acquires the expectation value $v$, the three Goldstones become the longitudinal modes of $W^\pm,Z$, and the photon remains massless.
+**Step 2.** The electroweak symmetry breaking is the single phase restructuring of the model: the scalar doublet acquires the expectation value $v$, the three Goldstones become the longitudinal modes of $W_{\pm},Z$, and the photon remains massless.
 
 **Step 3.** The number of thresholds in the running is therefore four in structure: $v$ (the symmetry breaking/mass generation), $M_W,M_Z$ (massive vector decoupling), $m_t$ (top quark), and $m_h$ (radial scalar); with the light fermion thresholds at their masses.
 
-**Step 4.** 1. **Tree gauge relation:** $M_W=gv/2$ with $g$ from the gauge sector; at tree level $M_W/M_Z=\cos\theta_W$. 2. **Fermi constant:** $G_F/\sqrt2=1/(2v^2)$, fixing $v\simeq8.0384\times10^{-18}$; the $W$ exchange matching at $\Lambda=M_W$ gives $G_F/\sqrt2=g^2/(8M_W^2)$. 3.
+**Step 4.** 1. **Tree gauge relation:** $M_W=\hat g\,v/2$ with $g$ from the gauge sector; at tree level $M_W/M_Z=\cos\theta_W$. 2. **Fermi constant:** $G_F/\sqrt2=1/(2v^2)$, fixing $v\simeq8.0384\times10^{-18}$; the $W$ exchange matching at $\Lambda=M_W$ gives $G_F/\sqrt2=\hat g^2/(8M_W^2)$. 3.
 
 **What the derivation fixes.** It fixes the coefficient structure, the signs and the counting of rows. It does not fix the numerical values of the seventeen parameters; those are inputs of the model, and the separate parameter articles record their measured values and scheme dependence. The derivation also does not introduce any colour-charged object: the deleted gluon fields, QCD vertex and $\theta_{\mathrm{QCD}}$ term are absent throughout, and the word colour in this article always means the multiplicity factor three.
 
@@ -80,15 +83,15 @@ The ledger records what the article counts and how each item enters the action.
 |---|---|---|---|
 | gauge connections | $W_{1},W_{2},W_{3},B$ (four real vectors) | none | kept |
 | fermion species | six quark flavours and six lepton flavours | multiplicity $3$ on quarks only | kept |
-| scalar doublet | $H=(H^+,H^0)^T$, $Y=1/2$ | none | kept |
+| scalar doublet | $H=(H_{+},H_{0})^T$, $Y=1/2$ | none | kept |
 | parameters | $g,g_{\mathrm Y},v,m_h$, nine fermion masses, four CKM parameters | none | $17$ total |
 | colour connection, colour vertex, $\theta_{\mathrm{QCD}}$ | absent | colour not gauged | deleted from the parent |
 
 Applied to this article, the ledger gives: One Restructuring and Four Routes to a Value is counted with the same four gauge connections, twelve fermion species, one doublet and colour multiplicity three on quarks; no colour connection is present.
 
-The count of parameters is stable under the choice of basis. One may use $(g,g_{\mathrm Y},v,m_h)$ or the equivalent broken-phase set $(e,M_W,M_Z,m_h)$ together with the tree-level relations $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$, $M_W=gv/2$ and $M_Z=M_W/\cos\theta_W$. The nine fermion masses and the four CKM parameters are common to both bases. A reader who changes basis must not add a parameter: the bases are invertible at tree level.
+The count of parameters is stable under the choice of basis. One may use $(g,g_{\mathrm Y},v,m_h)$ or the equivalent broken-phase set $(e,M_W,M_Z,m_h)$ together with the tree-level relations $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$, $M_W=\hat g\,v/2$ and $M_Z=M_W/\cos\theta_W$. The nine fermion masses and the four CKM parameters are common to both bases. A reader who changes basis must not add a parameter: the bases are invertible at tree level.
 
-The signs in the ledger follow from the covariant derivative $D_\mu=\partial_\mu-ig\tau_{a}W_{a,\mu}/2-ig_{\mathrm Y}YB_\mu$. The $\mathrm{SU}(2)_L$ generator is $T_{a}=\tau_{a}/2$ and the charge is $Q=T_3+Y$. In the broken basis the photon couples to $eQ$, the $Z$ to $g(T_3-\sin^2\theta_WQ)/\cos\theta_W$, and the $W^\pm$ to $g/\sqrt2$ acting on left-handed doublets. The quark current carries the extra factor three in the sum over degenerate colour copies; it carries no colour matrix.
+The signs in the ledger follow from the covariant derivative $D_\mu=\partial_\mu-ig\tau_{a}W_{a,\mu}/2-ig_{\mathrm Y}YB_\mu$. The $\mathrm{SU}(2)_L$ generator is $T_{a}=\tau_{a}/2$ and the charge is $Q=T_3+Y$. In the broken basis the photon couples to $eQ$, the $Z$ to $g(T_3-\sin^2\theta_WQ)/\cos\theta_W$, and the $W_{\pm}$ to $g/\sqrt2$ acting on left-handed doublets. The quark current carries the extra factor three in the sum over degenerate colour copies; it carries no colour matrix.
 
 ## Limits and Special Cases
 The article's statement is stable under the standard limiting operations of the category, and each limit removes a definite piece.
@@ -126,7 +129,7 @@ The article does not derive the numerical values of the couplings or masses; it 
 | $\theta_W$ | weak mixing angle, $\tan\theta_W=g_{\mathrm Y}/g$ |
 | $H$, $v$ | scalar doublet and vacuum value, $v^2=\mu^2/\lambda$ |
 | $Q_L,u_R,d_R,L_L,e_R$ | chiral fermion fields; quark rows carry colour multiplicity $3$ |
-| $Y^u,Y^d,Y^e$ | three $3\times3$ Yukawa matrices |
+| $Y_{u},Y_{d},Y_{e}$ | three $3\times3$ Yukawa matrices |
 | $n_f$ | colour multiplicity, $3$ for quarks and $1$ for leptons |
 
 ## Summary

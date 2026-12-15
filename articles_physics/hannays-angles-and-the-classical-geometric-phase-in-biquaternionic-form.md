@@ -137,13 +137,13 @@ $$
 in the body frame; the only component that matters for the phase is the one about the direction $\vec u_x$, which is the coefficient of the body axis $\vec e_z$ that the rotor carries to $\vec u_x$. That component is
 
 $$
-\omega_b^{\parallel}=-(1-\cos\theta_0)\,d\theta_{\mathrm{azm}}/dr'_t .
+\omega_{b,\parallel}=-(1-\cos\theta_0)\,d\theta_{\mathrm{azm}}/dr'_t .
 $$
 
 It is the rate at which the geodesic frame turns about the direction relative to the frame that is carried parallel; integrating around the cycle,
 
 $$
-\boxed{\;\delta\theta_{\mathrm{Hannay}}=-\oint\omega_b^{\parallel}\,dr'_t
+\boxed{\;\delta\theta_{\mathrm{Hannay}}=-\oint\omega_{b,\parallel}\,dr'_t
 =\oint(1-\cos\theta_0)\,d\theta_{\mathrm{azm}}
 =2\pi(1-\cos\theta_0)=\theta_{\mathrm{sol}}\;},
 $$
@@ -152,7 +152,7 @@ the **solid angle** subtended by the cycle of directions. This is Hannay's angle
 
 ### Parallel Transport and the Holonomy
 
-The interpretation is the holonomy of a connection. The transport of a frame along a curve on the sphere is **parallel** when the frame does not rotate about the direction of the curve's motion beyond the motion itself; the geodesic rotor above is the frame of minimal rotation, and the frame carried by parallel transport is rotated relative to it by the accumulated twist, so that the geodesic frame turns about the direction at the rate $\omega_b^\parallel$ relative to the transported frame. The accumulated angle is the **holonomy** of the rotor bundle over the sphere, and it is the integral of the connection one-form
+The interpretation is the holonomy of a connection. The transport of a frame along a curve on the sphere is **parallel** when the frame does not rotate about the direction of the curve's motion beyond the motion itself; the geodesic rotor above is the frame of minimal rotation, and the frame carried by parallel transport is rotated relative to it by the accumulated twist, so that the geodesic frame turns about the direction at the rate $\omega_{b,\parallel}$ relative to the transported frame. The accumulated angle is the **holonomy** of the rotor bundle over the sphere, and it is the integral of the connection one-form
 
 $$
 \mathcal A=(1-\cos\theta)\,d\theta_{\mathrm{azm}}
@@ -162,13 +162,13 @@ around the loop. The curvature of this connection is $d\mathcal A=\sin\theta\,d\
 
 ### The Body-Frame Reading of the Connection
 
-The connection one-form is visible in the rotor itself. The clock here is the coordinate time $r'_t=t$, so $\vec\omega_b$ is a **twist per unit time**, an inverse time, and the precession rate $\vec\omega$ that multiplies an action is an angular frequency too; the two are the same dimension, and the Hannay integral $\oint\vec\omega_b^{\parallel}\,dr'_t$ is dimensionless for that reason. For a rotor field $\tilde u(r'_t)$ with body-frame twist $\vec\omega_b=+2\tilde u^{\natural}d\tilde u/dr'_t$, the algebra-valued one-form
+The connection one-form is visible in the rotor itself. The clock here is the coordinate time $r'_t=t$, so $\vec\omega_b$ is a **twist per unit time**, an inverse time, and the precession rate $\vec\omega$ that multiplies an action is an angular frequency too; the two are the same dimension, and the Hannay integral $\oint\vec\omega_{b,\parallel}\,dr'_t$ is dimensionless for that reason. For a rotor field $\tilde u(r'_t)$ with body-frame twist $\vec\omega_b=+2\tilde u^{\natural}d\tilde u/dr'_t$, the algebra-valued one-form
 
 $$
 \tilde u^{\natural}\,d\tilde u=+\tfrac12\,\vec\omega_b\,dr'_t
 $$
 
-is the pullback of the connection, and the Hannay angle is the integral of its component along the generator that stabilises the direction. Writing $\vec\omega_b=\omega_b^{\parallel}\vec u_x+\vec\omega_b^{\perp}$ with $\vec\omega_b^{\perp}$ the part orthogonal to $\vec u_x$, the angle is $-\int\omega_b^{\parallel}dr'_t$; the orthogonal part is the precession that changes the direction and carries no phase. This is exactly the rigid-body statement of the preceding article: the twist of a transported frame about its own axis is the component of the body angular velocity along that axis, and the Hannay angle is minus the accumulated twist, because the transported frame is the one that is carried and the geodesic frame is the one that is referred to the direction. The parallel-transport prescription — set the twist to zero and measure the holonomy — is the same prescription that makes the transport of a rigid body or a swinging plane geometrically meaningful.
+is the pullback of the connection, and the Hannay angle is the integral of its component along the generator that stabilises the direction. Writing $\vec\omega_b=\omega_{b,\parallel}\vec u_x+\vec\omega_b^{\perp}$ with $\vec\omega_b^{\perp}$ the part orthogonal to $\vec u_x$, the angle is $-\int\omega_{b,\parallel}dr'_t$; the orthogonal part is the precession that changes the direction and carries no phase. This is exactly the rigid-body statement of the preceding article: the twist of a transported frame about its own axis is the component of the body angular velocity along that axis, and the Hannay angle is minus the accumulated twist, because the transported frame is the one that is carried and the geodesic frame is the one that is referred to the direction. The parallel-transport prescription — set the twist to zero and measure the holonomy — is the same prescription that makes the transport of a rigid body or a swinging plane geometrically meaningful.
 
 ### The Sign and the Orientation
 
@@ -287,7 +287,7 @@ Hannay's angle is the classical geometric phase of an adiabatically cycled syste
 
 - Action-angle variables $(\theta,I)$ with slowly cycled parameters $R$ have an adiabatic invariant $I$ and an angle $\theta$ that acquires, after a closed cycle, the Hannay angle $\delta\theta_{\imath}=-\partial/\partial I_{\imath}\,\oint\sum_{\imath}\mathcal A_{\imath} dR_{\imath}$, the action-derivative of the Berry phase.
 - The classical spin vector is a point of the coadjoint orbit $\langle\tilde S_{\Psi}\rangle_{\natural}=S^2$, with $H=\vec\omega\cdot\vec S$ generating the rotor flow $d\vec S/dr'_t=\vec\omega\times\vec S$.
-- The direction $\vec u_x=\tilde u\vec e_z\tilde u^{*}$ defines a rotor field; the geodesic (shortest) rotor is $\tilde u_g=\cos\frac{\theta_0}{2}+\sin\frac{\theta_0}{2}\vec u_y$ with $\vec u_y$ in the plane perpendicular to $\vec e_z$, and its body-frame twist about the direction is $\omega_b^{\parallel}=-(1-\cos\theta_0)d\theta_{\mathrm{azm}}/dr'_t$, so that the Hannay angle is $-\oint\omega_b^{\parallel}dr'_t=\theta_{\mathrm{sol}}$.
+- The direction $\vec u_x=\tilde u\vec e_z\tilde u^{*}$ defines a rotor field; the geodesic (shortest) rotor is $\tilde u_g=\cos\frac{\theta_0}{2}+\sin\frac{\theta_0}{2}\vec u_y$ with $\vec u_y$ in the plane perpendicular to $\vec e_z$, and its body-frame twist about the direction is $\omega_{b,\parallel}=-(1-\cos\theta_0)d\theta_{\mathrm{azm}}/dr'_t$, so that the Hannay angle is $-\oint\omega_{b,\parallel}dr'_t=\theta_{\mathrm{sol}}$.
 - Integrating the twist around a cycle of solid angle $\theta_{\mathrm{sol}}$ gives Hannay's angle $\delta\theta_{\mathrm{Hannay}}=\theta_{\mathrm{sol}}$, the holonomy of the connection $\mathcal A=(1-\cos\theta)d\theta_{\mathrm{azm}}$ with curvature $\sin\theta\,d\theta\wedge d\theta_{\mathrm{azm}}$.
 - The exact rotating-frame solution of the uniformly precessing field gives the same $\theta_{\mathrm{sol}}$.
 - The spinor phase is half the classical angle, $\gamma=-\theta_{\mathrm{sol}}/2$ for spin-$\tfrac12$, the factor $2$ being the double cover $\tilde u\to-\tilde u$; the general relation is $\gamma=-S\theta_{\mathrm{sol}}$ and $\delta\theta=-\partial/\partial S\,\gamma=\theta_{\mathrm{sol}}$.
@@ -309,7 +309,7 @@ The phase is classical: it is the holonomy of a transport on the space of direct
 | $\vec u_x=\tilde u\vec e_z\tilde u^{*}$ | Slowly varying direction |
 | $\tilde u_g$ | Geodesic (untwisted) rotor field |
 | $\vec\omega_b=+2\tilde u^{\natural}d\tilde u/dr'_t$ | Body-frame angular velocity (twist) |
-| $\omega_b^{\parallel}=-(1-\cos\theta_0)d\theta_{\mathrm{azm}}/dr'_t$ | Twist about the direction |
+| $\omega_{b,\parallel}=-(1-\cos\theta_0)d\theta_{\mathrm{azm}}/dr'_t$ | Twist about the direction |
 | $\theta_{\mathrm{sol}}=2\pi(1-\cos\theta_0)$ | Solid angle of the cycle; Hannay angle |
 | $\mathcal A=(1-\cos\theta)d\theta_{\mathrm{azm}}$ | Connection on the sphere of directions |
 

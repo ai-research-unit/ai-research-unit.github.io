@@ -1,4 +1,6 @@
 # __Common Elements Conventions (simplified)__
+**Charge convention.** Charges are dimensionless Original Planck charges with $\epsilon_0=1$; the elementary charge magnitude is $e^{2}=\alpha_u=1/861.023$, the Coulomb potential is $e/r$, the force is $e_1e_2/r^2$, and the electron carries $-e$. The charge/coupling letter $q$ is signed as stated on the page: $q=Qe$ where the page uses the electric-charge sign, and $q=-Qe$ where it uses the opposite coupling sign.
+
 
 ----> <a href="../articles_physics/common-elements-conventions.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
@@ -54,7 +56,7 @@ A glyph whose element lies in a sector carries the sector as the first element o
 | $\tilde{\mathcal E}_\Psi$ | effect of a measurement | $1$ | $\mathbb{B}_\Psi$: $\tilde M_{\mathrm{kraus}}^{*}\tilde M_{\mathrm{kraus}}$, $0\le\tilde{\mathcal E}_\Psi\le e_t$ |
 | $\tilde M_{\mathrm{kraus}}$ | Kraus operator | $1$ | $\mathbb{B}$: an element multiplying the state on both sides, resolution $\sum_y\tilde M_{\mathrm{kraus},y}^{*}\tilde M_{\mathrm{kraus},y}=e_t$ |
 
-Two further objects of the same catalogue: $\tilde\nabla_\Phi$ at a ratio, anti-Hermitian with tuple $(-i,1,1,1)$ on $r'_t,r_x,r_y,r_z$ and conjugate tuple $(-i,-1,-1,-1)$, the second factor of $\Box_\Phi$; and the covariant gradient $\tilde\nabla_{\mathrm{gco},\Phi}=\tilde\nabla_\Phi+2\pi iϙ\tilde A_\Phi$, "the gradient with the coefficient replaced, not a derivative of its own".
+Two further objects of the same catalogue: $\tilde\nabla_\Phi$ at a ratio, anti-Hermitian with tuple $(-i,1,1,1)$ on $r'_t,r_x,r_y,r_z$ and conjugate tuple $(-i,-1,-1,-1)$, the second factor of $\Box_\Phi$; and the covariant gradient $\tilde\nabla_{\mathrm{gco},\Phi}=\tilde\nabla_\Phi+2\pi iq\tilde A_\Phi$, "the gradient with the coefficient replaced, not a derivative of its own".
 
 ### 3. One letter, one object; and the state takes the stigma
 
@@ -62,7 +64,7 @@ When two objects would share a letter inside one article, one takes a new letter
 
 The state takes the stigma $Ϛ$ (U+03DA), because the majuscule of rho is drawn as $P$ and names the four-momentum $\tilde P_\Phi$, which the series never writes otherwise; bare $\rho$ keeps its other roles and the rho and varrho spellings of the state are not used, and the matrix image $\mathsf{M}_2(\tilde{Ϛ}_\Psi)$ carries no tilde. No hat accents: the series writes no hatted glyph, so the positive polar factor is $\tilde Q_H$, the $*$-unitary polar factor $\tilde Q_0=\tilde Q_H^{-1}\tilde Q$, and the normalised amplitude $\tilde Q_{\mathrm n}=\tilde Q_H/\sqrt{2\langle\tilde Q_H,\tilde Q_H\rangle_*}$.
 
-The angular-momentum labels are lower-case Latin: a spin label $s$ with weight $s_z$ and operator $\tilde S_{\Psi,k}$; an orbital label $l$ with $l_z$ and $\tilde L_{\imath}$; a total $s_{\mathrm{tot}}$, weight $s_{\mathrm{tot},z}$, operator $\tilde S_{\Psi,\mathrm{tot},k}$, a representation $V_s$ of dimension $2s+1$. The letter $j$ is the hyperbolic unit of the reduced layer and never an angular momentum; $m$ is the mass and never a weight; a magnetic weight is $s_z$, $l_z$ or $s_{\mathrm{tot},z}$. The word is written in full where a one-letter label would be a number in disguise: $G_{\mathrm{prop}}$, $G_{\mathrm{osc},\omega}$, $G_{\mathrm{ctp},\pm\pm}$, $B_{\mathrm{boost},k}$, $V_{\mathrm{vek},\alpha}$, $\mathcal M_{\mathrm{maxw}}$, $T_{\mathrm{kin},a}$, $G_{\mathrm{Kel}}$, $H_{\mathrm{modular}}$, $W_{\mathrm{kinetic}}=\Box_\Phi-4\pi^{2}\nu_m^{2}$, $F_{\mathrm{lor},\imath}=ϙ\sum_{\jmath}F_{\imath\jmath}v_{\jmath}$, $N_{\mathrm{cont},k\imath\jmath}$ — and no bare letter $K$ names any of them. The letter $\mathrm{Kr}$ is the Krein form and norm, read apart from the wave number by the tilde.
+The angular-momentum labels are lower-case Latin: a spin label $s$ with weight $s_z$ and operator $\tilde S_{\Psi,k}$; an orbital label $l$ with $l_z$ and $\tilde L_{\imath}$; a total $s_{\mathrm{tot}}$, weight $s_{\mathrm{tot},z}$, operator $\tilde S_{\Psi,\mathrm{tot},k}$, a representation $V_s$ of dimension $2s+1$. The letter $j$ is the hyperbolic unit of the reduced layer and never an angular momentum; $m$ is the mass and never a weight; a magnetic weight is $s_z$, $l_z$ or $s_{\mathrm{tot},z}$. The word is written in full where a one-letter label would be a number in disguise: $G_{\mathrm{prop}}$, $G_{\mathrm{osc},\omega}$, $G_{\mathrm{ctp},\pm\pm}$, $B_{\mathrm{boost},k}$, $V_{\mathrm{vek},\alpha}$, $\mathcal M_{\mathrm{maxw}}$, $T_{\mathrm{kin},a}$, $G_{\mathrm{Kel}}$, $H_{\mathrm{modular}}$, $W_{\mathrm{kinetic}}=\Box_\Phi-4\pi^{2}\nu_m^{2}$, $F_{\mathrm{lor},\imath}=q\sum_{\jmath}F_{\imath\jmath}v_{\jmath}$, $N_{\mathrm{cont},k\imath\jmath}$ — and no bare letter $K$ names any of them. The letter $\mathrm{Kr}$ is the Krein form and norm, read apart from the wave number by the tilde.
 
 ## Five-Sentence Summary
 

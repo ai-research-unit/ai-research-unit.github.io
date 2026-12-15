@@ -1,4 +1,9 @@
 # __The $W$, $Z$ and $W_R$ Bosons in Biquaternionic Form__
+**Charge convention.** Charges are dimensionless Original Planck charges with $\epsilon_0=1$; the elementary charge magnitude is $e^{2}=\alpha_u=1/861.023$, the Coulomb potential is $e/r$, the force is $e_1e_2/r^2$, and the electron carries $-e$. The charge/coupling letter $q$ is signed as stated on the page: $q=Qe$ where the page uses the electric-charge sign, and $q=-Qe$ where it uses the opposite coupling sign.
+
+
+**Coupling convention.** The corpus unrationalized charges satisfy $e^2=\alpha_u$ and $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$. The rationalized amplitude couplings used in the mass, decay, vertex and gauge-self-interaction displays are $\hat e=2\sqrt2\pi e$, $\hat g=2\sqrt2\pi g$, $\hat g_{\mathrm Y}=2\sqrt2\pi g_{\mathrm Y}$, with $\hat e=\hat g\sin\theta_W=\hat g_{\mathrm Y}\cos\theta_W$. At $M_Z$: $e=0.03527$, $g=0.07335$, $g_{\mathrm Y}=0.04022$ and $\hat e=0.31339$, $\hat g=0.65174$, $\hat g_{\mathrm Y}=0.35742$.
+
 
 ----> <a href="../articles_physics_simplified/the-w-and-z-bosons-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
@@ -7,7 +12,7 @@
 
 In the electricity-and-magnetism subcategory the framework reaches the photon exactly: the massless, neutral, spin-one field is the self-dual part of the material bivector, and the companion article *The Photon in Biquaternionic Form* identifies it with the propagating solution of the biquaternionic Maxwell system. The W and Z are the other half of the same multiplet structure. They are the **massive** spin-one fields of the weak interaction: the charged $W_{\pm}$ and the neutral $Z$, with masses of order $2.621\times10^{-18}$ and $2.969\times10^{-18}$, plus the massless photon with which the Z mixes in the neutral sector. This article asks what the framework has for them.
 
-The answer has three layers, and the article is organised around them. The first layer is **kinematic, and the framework reaches it.** A single W or Z is a massive spin-one field with three polarizations, and the massive spin-one field is the Proca field of the companion articles; its carrier in the framework is the material sector and its quantization is the Proca quantization. The charged and neutral *labels* are the eigenvalues of the Cartan generator of the compact factor acting by the adjoint action, so the framework's adjoint action on the material sector realizes the charges $\pm1$ and $0$ that the W and Z carry. The mixing of the Z with the photon is a rotation of the two commuting directions of $\mathrm{U}(2)$, which the algebra contains. The second layer is **mass generation, and the framework reaches only part of it.** The standard mass relations, $M_W=gv/2$ and $M_Z=\sqrt{g^2+g_{\mathrm Y}^2}\,v/2$, follow from a scalar multiplet that is a doublet of $SU(2)$ with hypercharge $1/2$; the framework's scalars are central, hence singlets, and the abelian Higgs mechanism it does support generates a mass only in the neutral, central direction. The third layer is **the chiral coupling, and the framework does not reach it.** The W couples to the $L$ part of a fermion field and not to the $R$ part, and the framework's connection actions on a field that carries a symmetry index are the central phase, the adjoint action on the material sector, and left multiplication on the algebra — none of which separates the two parts named by the subscript, because the adjoint is real and left multiplication keeps the letter, so the two parts of a field sit in one and the same representation: the rotor's spinor carrier is pseudoreal, $2\cong\bar 2$, and $\mathrm{SU}(2)$ has no independent conjugate spinor. The companion article *Chiral Fermions in the Biquaternion Framework* establishes that a central connection action cannot be chiral and records the non-central case as the open question; what the framework's available non-central actions do not supply is the asymmetric left/right assignment that the W requires. **The sign of the left action.** A left multiplier is an element of the algebra, and the algebra covers the rotation group twice: the rotor that returns a frame after a full turn is $-e_t$ on a field multiplied on the left, $\tilde u(\theta+2\pi)=-\tilde u(\theta)$, so the frame returns after $2\pi$ and the field after $4\pi$. The sign is the double cover, a property of the carrier and not of this equation (*The Classical Origin of $g-2$ in Biquaternionic Form*, §*The Algebraic Factor Two*).
+The answer has three layers, and the article is organised around them. The first layer is **kinematic, and the framework reaches it.** A single W or Z is a massive spin-one field with three polarizations, and the massive spin-one field is the Proca field of the companion articles; its carrier in the framework is the material sector and its quantization is the Proca quantization. The charged and neutral *labels* are the eigenvalues of the Cartan generator of the compact factor acting by the adjoint action, so the framework's adjoint action on the material sector realizes the charges $\pm1$ and $0$ that the W and Z carry. The mixing of the Z with the photon is a rotation of the two commuting directions of $\mathrm{U}(2)$, which the algebra contains. The second layer is **mass generation, and the framework reaches only part of it.** The standard mass relations, $M_W=\hat g\,v/2$ and $M_Z=\sqrt{\hat g^2+\hat g_{\mathrm Y}^2}\,v/2$, follow from a scalar multiplet that is a doublet of $SU(2)$ with hypercharge $1/2$; the framework's scalars are central, hence singlets, and the abelian Higgs mechanism it does support generates a mass only in the neutral, central direction. The third layer is **the chiral coupling, and the framework does not reach it.** The W couples to the $L$ part of a fermion field and not to the $R$ part, and the framework's connection actions on a field that carries a symmetry index are the central phase, the adjoint action on the material sector, and left multiplication on the algebra — none of which separates the two parts named by the subscript, because the adjoint is real and left multiplication keeps the letter, so the two parts of a field sit in one and the same representation: the rotor's spinor carrier is pseudoreal, $2\cong\bar 2$, and $\mathrm{SU}(2)$ has no independent conjugate spinor. The companion article *Chiral Fermions in the Biquaternion Framework* establishes that a central connection action cannot be chiral and records the non-central case as the open question; what the framework's available non-central actions do not supply is the asymmetric left/right assignment that the W requires. **The sign of the left action.** A left multiplier is an element of the algebra, and the algebra covers the rotation group twice: the rotor that returns a frame after a full turn is $-e_t$ on a field multiplied on the left, $\tilde u(\theta+2\pi)=-\tilde u(\theta)$, so the frame returns after $2\pi$ and the field after $4\pi$. The sign is the double cover, a property of the carrier and not of this equation (*The Classical Origin of $g-2$ in Biquaternionic Form*, §*The Algebraic Factor Two*).
 
 The article is organised as follows. A first section transcribes the standard electroweak vector-boson physics — the symmetry group, the fields, the mixing, the masses, the currents, the self-couplings and the measured values — with citations to the standard literature. A second section locates the charged and neutral fields in the algebra and identifies the eigenvalue problem that supplies their charges. A third section treats the mass generation and fixes precisely what the framework supplies and what it does not. A fourth treats the currents and the vector-like obstruction. A fifth treats the trilinear and quartic connection self-couplings, which the non-abelian structure of the material sector does supply. A closing section separates the three layers. The older gamma display is printed beside the axis-free one, for comparison with the literature, in *The AXF Matrices: Axis-Free, Integer Entries*, §*Why the Pauli and the Gamma Displays Are Refused*. The argument itself needs no frame, and the summary and the notation table close the article.
 
@@ -18,7 +23,7 @@ $$
 \mathrm{SU}(2)=\mathrm{span}_\mathbb{R}\{\vec e_x,\vec e_y,\vec e_z\}\subset\mathbb{B}_{\Phi} ,
 $$
 of real dimension four, with the commutator $[e_a,e_b]$ read from the multiplication table of *Algebra and Element Conventions* and generators $T_a=\tfrac12 e_a$. The connection components are taken in the unnormalized basis $e_a$, in which the structure constants are $f_{abc}=2\varepsilon_{abc}$; in the normalized basis $T_a=\tfrac12e_a$ the same algebra reads $[T_a,T_b]=\sum_c\varepsilon_{abc}T_c$, with $f_{abc}=\varepsilon_{abc}$; and in the Hermitian-generator realization $T_a=ie_a\in\mathbb{B}_{\Psi}$ of the BRST companion it reads $[T_a,T_b]=2i\sum_c\varepsilon_{abc}T_c=i\sum_c f_{abc}T_c$, the central $i$ relating the two realizations. The Cartan generator of the compact factor is $T_3=\tfrac12\vec e_z$, whose Hermitian partner is $iT_3=\tfrac12i\vec e_z$; the charge operator is the adjoint action $\tilde S_{\Psi,\mathrm{adj},3}=\tfrac12\mathrm{ad}_{i\vec e_z}=\mathrm{ad}_{\,iT_3}$, whose eigenvalues and eigenvectors on the material basis are derived below.
-Spacetime indices are written low and every contraction is an explicit sum, in the $i r'_t$ device of *Physics Units and Common Elements Conventions*; with that device the plain sum $\sum_{\imath} W_{\imath} W_{\imath}$ is already the invariant. The one metric a display needs is the unit metric $\delta_{\imath\jmath}=(1,1,1,1)$ of *Frame and Metric Conventions*, the same in both frames, and the polarization sums below use it; the one minus of the interval is the square of the $i$ in $Q_t=i q'_t$. Every framework formula carries $c$ and $\kappa=2\pi ϙ$ explicitly, and no unit is set to one; in the electroweak formulae the standard symbols $g,g_{\mathrm Y},v,\theta_W$ carry the standard normalization, while the framework's coupling is $\kappa=2\pi ϙ$ where it appears in the algebra's expressions.
+Spacetime indices are written low and every contraction is an explicit sum, in the $i r'_t$ device of *Physics Units and Common Elements Conventions*; with that device the plain sum $\sum_{\imath} W_{\imath} W_{\imath}$ is already the invariant. The one metric a display needs is the unit metric $\delta_{\imath\jmath}=(1,1,1,1)$ of *Frame and Metric Conventions*, the same in both frames, and the polarization sums below use it; the one minus of the interval is the square of the $i$ in $Q_t=i q'_t$. Every framework formula carries $c$ and $\kappa=2\pi q$ explicitly, and no unit is set to one; in the electroweak formulae the standard symbols $g,g_{\mathrm Y},v,\theta_W$ carry the standard normalization, while the framework's coupling is $\kappa=2\pi q$ where it appears in the algebra's expressions.
 
 - Companion article *Electroweak Theory in the Biquaternion Framework: The U(2) Reach and the Chiral Wall*, for the boundary statement and the list of open problems.
 - Companion article *The Compact Sector of the Biquaternions Is $\mathfrak{u}(2)$*, for the placement of the electroweak sector in the larger structure.
@@ -40,7 +45,7 @@ Spacetime indices are written low and every contraction is an explicit sum, in t
 
 ### The Connections and the Mixing
 
-The electroweak sector is the product group $SU(2)_L\times \mathrm{U}(1)_Y$, with three connections $W_{\imath a}$ $(a=1,2,3)$ of coupling $g$ and one field $B_{\imath}$ of coupling $g_{\mathrm Y}$. The action for the sector — the two curvatures, the scalar doublet's covariant kinetic term and potential, and the mass matrix that the vacuum produces from it — is written, varied and diagonalized in [The Lagrangian and the W and Z Bosons](the-lagrangian-and-the-w-and-z-bosons.html). That article obtains $M_W=gv/2$ and $M_Z=M_W/\cos\theta_W$ as the nonzero eigenvalues of a rank-three mass matrix and reads the photon's masslessness as the zero eigenvalue; it also states why no mass term may be written by hand. This article does not repeat the functional. It takes the two masses, the mixing and the masses' relation as its data and asks what the algebra does with them.
+The electroweak sector is the product group $SU(2)_L\times \mathrm{U}(1)_Y$, with three connections $W_{\imath a}$ $(a=1,2,3)$ of coupling $g$ and one field $B_{\imath}$ of coupling $g_{\mathrm Y}$. The action for the sector — the two curvatures, the scalar doublet's covariant kinetic term and potential, and the mass matrix that the vacuum produces from it — is written, varied and diagonalized in [The Lagrangian and the W and Z Bosons](the-lagrangian-and-the-w-and-z-bosons.html). That article obtains $M_W=\hat g\,v/2$ and $M_Z=M_W/\cos\theta_W$ as the nonzero eigenvalues of a rank-three mass matrix and reads the photon's masslessness as the zero eigenvalue; it also states why no mass term may be written by hand. This article does not repeat the functional. It takes the two masses, the mixing and the masses' relation as its data and asks what the algebra does with them.
 
 The W fields are charged under the electromagnetic subgroup and the physical charged combinations are
 $$
@@ -62,19 +67,19 @@ The mixing is the statement that the two neutral connections have different mass
 
 We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 
-The masses arise from the Higgs sector, which is standard physics and is transcribed here as such. A complex scalar doublet $\xi_{\mathrm{scl}}$, of components ${\xi_{\mathrm{scl}}}^+$ and ${\xi_{\mathrm{scl}}}^0$ and of hypercharge $Y_{\mathrm{scl},\xi}=\tfrac12$, with the potential $V=\digamma_{\mathrm{qtc}}\big(|{\xi_{\mathrm{scl}}}^+|^2+|{\xi_{\mathrm{scl}}}^0|^2-v^2/2\big)^2$ and the vacuum expectation values
+The masses arise from the Higgs sector, which is standard physics and is transcribed here as such. A complex scalar doublet $\xi_{\mathrm{scl}}$, of components $\xi_{\mathrm{scl},+}$ and $\xi_{\mathrm{scl},0}$ and of hypercharge $Y_{\mathrm{scl},\xi}=\tfrac12$, with the potential $V=\digamma_{\mathrm{qtc}}\big(|\xi_{\mathrm{scl},+}|^2+|\xi_{\mathrm{scl},0}|^2-v^2/2\big)^2$ and the vacuum expectation values
 $$
-\langle{\xi_{\mathrm{scl}}}^+\rangle=0,
+\langle\xi_{\mathrm{scl},+}\rangle=0,
 \qquad
-\langle{\xi_{\mathrm{scl}}}^0\rangle=\frac{v}{\sqrt2},
+\langle\xi_{\mathrm{scl},0}\rangle=\frac{v}{\sqrt2},
 \qquad
 v=8.0456\times10^{-18},
 $$
 gives, through the covariant kinetic term $|D_{\imath}\xi_{\mathrm{scl}}|^2$, the squared norm summed over the two components, with $D_{\imath}=\partial/\partial R_{\imath}+ig\sum_a T_aW_{\imath a}+i\,g_{\mathrm Y}Y_{\mathrm{scl},\xi} B_{\imath}$, the mass terms
 $$
-M_W=\frac{gv}{2},
+M_W=\frac{\hat g\,v}{2},
 \qquad
-M_Z=\frac{\sqrt{g^2+g_{\mathrm Y}^2}\,v}{2}=\frac{M_W}{\cos\theta_W},
+M_Z=\frac{\sqrt{\hat g^2+\hat g_{\mathrm Y}^2}\,v}{2}=\frac{M_W}{\cos\theta_W},
 \qquad
 M_\gamma=0 .
 $$
@@ -86,7 +91,7 @@ e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W ,
 $$
 and the Fermi constant fixes the scale,
 $$
-\frac{G_F}{\sqrt{2}}=\frac{g^2}{8M_W^2}=\frac{1}{2v^2},
+\frac{G_F}{\sqrt{2}}=\frac{\hat g^2}{8M_W^2}=\frac{1}{2v^2},
 \qquad
 G_F=1.0924\times10^{34},
 \qquad
@@ -100,9 +105,9 @@ which holds for a scalar multiplet of weak isospin $1/2$ and hypercharge $1/2$; 
 
 The framework's mass formula for an abelian charged scalar, $\mathcal{L}\supset-\sum_{\imath,\jmath}g_{\imath\jmath}(D_{\imath}\xi_{\mathrm{scl}})^*(D_{\jmath}\xi_{\mathrm{scl}})$ with $D_{\imath}=\partial/\partial R_{\imath}+i\kappa A_{\imath}$ and $\langle|\xi_{\mathrm{scl}}|\rangle=v/\sqrt2$, is
 $$
-\boxed{\;M_A=2\pi ϙ\,v=\kappa v\;},
+\boxed{\;M_A=2\pi q\,v=\kappa v\;},
 $$
-as the Higgs companion derives; the standard $M_W=gv/2$ is the same formula with the effective charge $ϙ=g/2$, because the W couples to the doublet through $T_3=\pm1/2$. The factor of one-half is the isospin of the scalar, not of the W. This distinction is the crux of the third section.
+as the Higgs companion derives; the standard $M_W=\hat g\,v/2$ is the same formula with the effective charge $q=g/2$, because the W couples to the doublet through $T_3=\pm1/2$. The factor of one-half is the isospin of the scalar, not of the W. This distinction is the crux of the third section.
 
 ### The Z Pole and the Effective Mixing Angle
 
@@ -156,7 +161,7 @@ J_{Z\imath}=\sum_f\mathrm{Sc}\Big(f^{*}\,i\,\big(i\vec e_{\imath}\,(T_{3f}f_{\ma
 $$
 where $T_{3f}$ is the weak isospin of the fermion and $Q_f$ its electric charge. The bracket is the Z-pole combination of the previous section written on the two parts, $\tfrac12(v_f+a_f)f_{\mathrm L}+\tfrac12(v_f-a_f)f_{\mathrm R}$ with $v_f$ and $a_f$ the vector and axial couplings, so the two sections use one set of couplings. The coupling of the photon is $eQ_f$, with $Q_f=T_{3f}+Y_f$. The non-abelian structure produces the connection self-couplings, whose Lorentz structure is standard:
 $$
-\mathcal{L}_{3}=ig\cos\theta_W\Big[\big(W_{+,\imath\jmath}W_{-,\imath}-W_{-,\imath\jmath}W_{+,\imath}\big)Z_{\jmath}+W_{+,\imath} W_{-,\jmath} Z_{\imath\jmath}\Big]
+\mathcal{L}_{3}=i\hat g\cos\theta_W\Big[\big(W_{+,\imath\jmath}W_{-,\imath}-W_{-,\imath\jmath}W_{+,\imath}\big)Z_{\jmath}+W_{+,\imath} W_{-,\jmath} Z_{\imath\jmath}\Big]
 +ie\Big[\big(W_{+,\imath\jmath}W_{-,\imath}-W_{-,\imath\jmath}W_{+,\imath}\big)A_{\jmath}+W_{+,\imath} W_{-,\jmath} A_{\imath\jmath}\Big],
 $$
 $$
@@ -232,11 +237,11 @@ and the rotation angle is the Weinberg angle. The algebra contains the plane and
 
 ### The Standard Route and Its Ingredient
 
-The standard masses $M_W=gv/2$, $M_Z=\sqrt{g^2+g_{\mathrm Y}^2}v/2$ come from the covariant kinetic term of a scalar doublet with $T_3=\pm1/2$, evaluated at its vacuum expectation value. The three ingredients are (i) a scalar field with a nonzero vacuum value, (ii) a scalar that transforms nontrivially under the non-abelian group, so that the kinetic term contains $g^2(T_3)^2|W|^2|\xi_{\mathrm{scl}}|^2$, and (iii) a potential that fixes the value. The framework supplies (i) and (iii) in the abelian case — the central scalar of the Higgs companion has a potential and a vacuum expectation value, and the companion derives the mass $M_A=\kappa v$ — but not (ii): a central scalar is a **singlet** of the compact factor, its adjoint action is zero, and its covariant kinetic term contains no $g^2|W|^2$ term. The non-abelian W's therefore receive no mass from the framework's central scalar. This is the precise content of the statement that the framework's scalar cannot break the non-abelian group.
+The standard masses $M_W=\hat g\,v/2$, $M_Z=\sqrt{\hat g^2+\hat g_{\mathrm Y}^2}\,v/2$ come from the covariant kinetic term of a scalar doublet with $T_3=\pm1/2$, evaluated at its vacuum expectation value. The three ingredients are (i) a scalar field with a nonzero vacuum value, (ii) a scalar that transforms nontrivially under the non-abelian group, so that the kinetic term contains $g^2(T_3)^2|W|^2|\xi_{\mathrm{scl}}|^2$, and (iii) a potential that fixes the value. The framework supplies (i) and (iii) in the abelian case — the central scalar of the Higgs companion has a potential and a vacuum expectation value, and the companion derives the mass $M_A=\kappa v$ — but not (ii): a central scalar is a **singlet** of the compact factor, its adjoint action is zero, and its covariant kinetic term contains no $g^2|W|^2$ term. The non-abelian W's therefore receive no mass from the framework's central scalar. This is the precise content of the statement that the framework's scalar cannot break the non-abelian group.
 
 ### What an Adjoint Scalar Would Give
 
-If the framework were to use a scalar in the adjoint of the compact factor — an element of $\mathrm{SU}(2)$ rather than of the centre — the covariant kinetic term would contain the adjoint action, whose Cartan eigenvalue on the charged directions is $\pm1$, so the W mass would be of order $gv$ rather than $gv/2$. The observed ratio $M_W=gv/2$ requires the eigenvalue $\pm1/2$, that is a scalar whose symmetry index sits in the two-dimensional fundamental representation. The algebra does possess a carrier of that dimension — left multiplication preserves the letter and acts irreducibly on either of the two parts of an element, each of which has two components — but the same carrier serves the Lorentz action too, and the representation it carries there is a two-component one, not a scalar. The framework's Lorentz-scalar carriers are the algebra's own subspaces: the centre, on which the adjoint action vanishes, and the material and informational sectors, which carry the adjoint. None of them carries the fundamental of the compact factor while transforming trivially under the Lorentz group, so the framework supplies no local doublet that is also a Lorentz scalar; the companion articles *Integer-Spin Quantization and the Adjoint Action on the Material Sector in Biquaternionic Form* and *Chiral Fermions in the Biquaternion Framework* establish the two sides of this, that the algebra's native non-abelian action on the material sector has integer spin and that its central action is vector-like. Neither supplies the doublet.
+If the framework were to use a scalar in the adjoint of the compact factor — an element of $\mathrm{SU}(2)$ rather than of the centre — the covariant kinetic term would contain the adjoint action, whose Cartan eigenvalue on the charged directions is $\pm1$, so the W mass would be of order $gv$ rather than $gv/2$. The observed ratio $M_W=\hat g\,v/2$ requires the eigenvalue $\pm1/2$, that is a scalar whose symmetry index sits in the two-dimensional fundamental representation. The algebra does possess a carrier of that dimension — left multiplication preserves the letter and acts irreducibly on either of the two parts of an element, each of which has two components — but the same carrier serves the Lorentz action too, and the representation it carries there is a two-component one, not a scalar. The framework's Lorentz-scalar carriers are the algebra's own subspaces: the centre, on which the adjoint action vanishes, and the material and informational sectors, which carry the adjoint. None of them carries the fundamental of the compact factor while transforming trivially under the Lorentz group, so the framework supplies no local doublet that is also a Lorentz scalar; the companion articles *Integer-Spin Quantization and the Adjoint Action on the Material Sector in Biquaternionic Form* and *Chiral Fermions in the Biquaternion Framework* establish the two sides of this, that the algebra's native non-abelian action on the material sector has integer spin and that its central action is vector-like. Neither supplies the doublet.
 
 ### The Two Available Mechanisms and Their Limits
 
@@ -288,7 +293,7 @@ which satisfy $[\vec e_z,\vec e_\pm]=\mp i\,\vec e_\pm$ and $[\vec e_+,\vec e_-]
 
 **Supplied by the algebra, and recomputed here.** The carrier of the massive vector field, as an element of the material sector $\mathbb{B}_{\Phi}$; the three polarizations and the Proca equation, from the Proca companions; the charge eigenvalues of the charged W, as the eigenvalues $\pm1$ of the adjoint action of the Cartan generator $\tilde S_{\Psi,\mathrm{adj},3}=\tfrac12\mathrm{ad}_{i\vec e_z}$ on $\vec e_x\pm i\vec e_y$, verified in the defining representation; the neutral plane of $\mathrm{U}(2)$ and the mixing rotation within it; the non-abelian self-couplings, as the expansion of the quaternion commutator with $f_{abc}=2\varepsilon_{abc}$; and the absence of self-coupling for the central factor.
 
-**Imported, and left visible.** The group $SU(2)_L\times \mathrm{U}(1)_Y$ and its hypercharge assignments; the Weinberg angle and the mixing; the Higgs doublet, its potential and its vacuum value; the mass relations $M_W=gv/2$, $M_Z=M_W/\cos\theta_W$ and $\rho=1$; the chiral charged and neutral currents and the fermion content; the electromagnetic coupling $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$; the measured masses and mixing angle; and the radiative corrections. All of these are transcribed from the standard electroweak theory and cited as standard.
+**Imported, and left visible.** The group $SU(2)_L\times \mathrm{U}(1)_Y$ and its hypercharge assignments; the Weinberg angle and the mixing; the Higgs doublet, its potential and its vacuum value; the mass relations $M_W=\hat g\,v/2$, $M_Z=M_W/\cos\theta_W$ and $\rho=1$; the chiral charged and neutral currents and the fermion content; the electromagnetic coupling $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$; the measured masses and mixing angle; and the radiative corrections. All of these are transcribed from the standard electroweak theory and cited as standard.
 
 **Not supplied.** The mass of the W and the Z is not generated by the algebra's central scalar; the doublet that the standard mechanism requires would have to be a Lorentz scalar carrying the fundamental of the compact factor, and the algebra's Lorentz-scalar carriers hold only the singlet and the adjoint; the chiral coupling of the W is not produced by any of the framework's connection actions; the number of generations and the quark mixing matrix belong to the spin-$\tfrac12$ subcategory. As everywhere in the series, no empirical content is added.
 
@@ -298,9 +303,9 @@ The W and Z are the massive spin-one fields of the weak interaction, with $W_{\p
 
 The framework reaches the masses only through the abelian sector. The mass relations
 $$
-M_W=\frac{gv}{2},
+M_W=\frac{\hat g\,v}{2},
 \qquad
-M_Z=\frac{\sqrt{g^2+g_{\mathrm Y}^2}\,v}{2}=\frac{M_W}{\cos\theta_W},
+M_Z=\frac{\sqrt{\hat g^2+\hat g_{\mathrm Y}^2}\,v}{2}=\frac{M_W}{\cos\theta_W},
 \qquad
 \rho=\frac{M_W^2}{M_Z^2\cos^2\theta_W}=1,
 \qquad
@@ -326,16 +331,16 @@ The charged current is chiral, $J_{+,\imath}$ of §*The Currents and the Self-Co
 | $\mathrm{SU}(2)=\mathrm{span}_\mathbb{R}\{\vec e_x,\vec e_y,\vec e_z\}$ | Compact algebra |
 | $T_a=\tfrac12e_a$, $[T_a,T_b]=\sum_c\varepsilon_{abc}T_c$ | The generators of the compact factor and their commutator |
 | $f_{abc}=2\varepsilon_{abc}$ | Structure constants of the compact factor, in the unnormalized basis $e_a$ ($f_{abc}=\varepsilon_{abc}$ in the normalized basis $T_a=\tfrac12e_a$) |
-| $\kappa=2\pi ϙ$ | Framework connection coupling |
+| $\kappa=2\pi q$ | Framework connection coupling |
 | $\tilde S_{\Psi,\mathrm{adj},3}=\tfrac12\mathrm{ad}_{i\vec e_z}=\mathrm{ad}_{\,iT_3}$, $iT_3=\tfrac12i\vec e_z$ | Cartan generator of the adjoint action |
 | $W_{\pm}\leftrightarrow \vec e_x\pm i\vec e_y$, $\tilde S_{\Psi,\mathrm{adj},3} W_{\pm}=\pm W_{\pm}$ | Charged directions and their eigenvalues |
 | $Z_{\imath}=\cos\theta_W W_{\imath 3}-\sin\theta_W B_{\imath}$, $A_{\imath}=\sin\theta_W W_{\imath 3}+\cos\theta_W B_{\imath}$ | Neutral mixing |
 | $\tan\theta_W=g_{\mathrm Y}/g$ | Weinberg angle |
-| $M_W=gv/2$, $M_Z=M_W/\cos\theta_W$, $M_\gamma=0$ | Tree-level masses |
+| $M_W=\hat g\,v/2$, $M_Z=M_W/\cos\theta_W$, $M_\gamma=0$ | Tree-level masses |
 | $\rho=M_W^2/(M_Z^2\cos^2\theta_W)=1$ | Tree-level relation for a doublet |
 | $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$ | Electromagnetic coupling |
 | $v=( \sqrt{2}G_F)^{-1/2}=8.0456\times10^{-18}$ | Electroweak scale |
-| $M_A=\kappa v=2\pi ϙ\,v$ | Framework abelian mass from the central scalar |
+| $M_A=\kappa v=2\pi q\,v$ | Framework abelian mass from the central scalar |
 | $J_{+,\imath}=\sum_{\text{doublets}}\mathrm{Sc}\big(\tilde{Ξ}_{\mathrm u}^*\,i\,(i\vec e_{\imath}\tilde{Ξ}_{\mathrm d,\mathrm L}\vec e_{\mathrm{spt}(\imath)})\vec e_x\big)$ | Charged current (chiral) |
 | $J_{Z\imath}=\sum_f\mathrm{Sc}\big(f^{*}\,i\,(i\vec e_{\imath}(T_{3f}f_{\mathrm L}-Q_f\sin^2\theta_Wf)\vec e_{\mathrm{spt}(\imath)})\vec e_x\big)$ | Neutral current |
 | $\mathcal{L}_3\sim\kappa\sum_{a,b,c}f_{abc}(\partial\mathcal{A}_{\jmath a}/\partial R_{\imath}-\partial\mathcal{A}_{\imath a}/\partial R_{\jmath})\mathcal{A}_{\imath b}\mathcal{A}_{\jmath c}$, $\mathcal{L}_4\sim\kappa^2\sum_{a,b,c,d}f_{abe}f_{cde}\mathcal{A}_{\imath a}\mathcal{A}_{\jmath b}\mathcal{A}_{\imath c}\mathcal{A}_{\jmath d}$ | Trilinear and quartic self-couplings, derivative pair antisymmetrized |

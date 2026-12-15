@@ -1,5 +1,9 @@
 # __The One-Loop Coefficient of Electrodynamics: Vacuum Polarisation, the Vertex, and the Running (simplified)__
 
+**Charge convention.** Charges are dimensionless Original Planck charges with $\epsilon_0=1$; $e^{2}=\alpha_u=1/861.023$, the Coulomb potential is $e/r$, and the rationalized amplitude coupling used in loop amplitude displays is $\hat e=2\sqrt{2}\,\pi e$.
+
+
+
 ----> <a href="../articles_physics/the-one-loop-coefficient-of-electrodynamics-vacuum-polarisation-the-vertex-and-the-running.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
@@ -11,7 +15,7 @@ $$
 \qquad
 F_2(0)=\alpha_u,
 \qquad
-V_{\mathrm{Uehling}}(r)=-\frac{ϙ^{2}}{4\pi r}\Bigl(1+\frac{2\pi\alpha_u}{4\sqrt{\pi}}\,\frac{e^{-2mr}}{(mr)^{3/2}}+\cdots\Bigr)
+V_{\mathrm{Uehling}}(r)=-\frac{e^{2}}{r}\Bigl(1+\frac{2\pi\alpha_u}{4\sqrt{\pi}}\,\frac{e^{-2mr}}{(mr)^{3/2}}+\cdots\Bigr)
 \;}
 $$
 
@@ -32,7 +36,7 @@ Three and not four: the scalar, if kept, adds a bubble and a seagull, but they a
 The one-loop photon self-energy is the fermion bubble,
 
 $$
-\Pi_{\mu\nu}(k)=-ϙ^{2}\int\!\frac{\mathrm d^{4}p}{(2\pi)^{4}}\;
+\Pi_{\mu\nu}(k)=-8\pi^{2}e^{2}\int \mathrm d^{4}p\,\;
 \mathrm{tr}\bigl[\mathbf{g}_\mu S(p)\mathbf{g}_\nu S(p-k)\bigr],
 $$
 
@@ -124,6 +128,6 @@ Three one-loop objects, two constants and three measured finite parts: the polar
 
 ## What This Simplification Omits
 
-- The conventions preamble (metric with four $+1$, weight $\varepsilon=(1,-1,-1,-1)$, the charge is $e$ with $e^{2}=\alpha_u=1/861.023$ (unrationalized: Coulomb potential $e/r$, force $e_1e_2/r^{2}$); the legacy rationalized symbol $ϙ$ in the displays below is $ϙ=2\sqrt{2}\,\pi e$, the angle $2\pi S$, dimensional regularisation), the divergence-bookkeeping table's scalar quarter discussion in full, the checks list, the summary, the notation table and the further reading.
+- The conventions preamble (metric with four $+1$, weight $\varepsilon=(1,-1,-1,-1)$, the charge is $e$ with $e^{2}=\alpha_u=1/861.023$ (unrationalized: Coulomb potential $e/r$, force $e_1e_2/r^{2}$); the angle $2\pi S$, dimensional regularisation), the divergence-bookkeeping table's scalar quarter discussion in full, the checks list, the summary, the notation table and the further reading.
 
 Kept: the three-object table and the two-constant count; the bubble's trace, parameter integral, the $\frac16$ and $-\frac{5}{18}$ weights, the $\frac53$, the sign and spectral-density displays, the threshold and the Uehling numbers; the vertex split, $F_1$'s infrared logarithm and $F_2(0)$ with its two-loop comparison; the self-energy's $\gamma_m$ and chiral-limit statement; the $Z_1=Z_2$ cancellation, the running formula and the electron-only $861.023\to134.47$ arithmetic.

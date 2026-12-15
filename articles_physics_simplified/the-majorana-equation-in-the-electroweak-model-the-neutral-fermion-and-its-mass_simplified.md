@@ -9,7 +9,7 @@
 
 1. **Neutral fermion:** each generation has one left-handed neutrino in $L_L$ with $T_3=1/2$, $Y=-1/2$, $Q=0$; there is no $\nu_R$.
 2. **No renormalisable mass:** a Majorana bilinear $\nu_L^TC\nu_L$ is not gauge invariant; a Dirac mass needs $\nu_R$; both are absent at dimension four.
-3. **Majorana equation:** $i\bar\sigma_{\mu}\partial_\mu\bar\nu-m_\nu\nu=0$ with $\nu^c=\nu$; the minimal model has the massless Weyl equation instead.
+3. **Majorana equation:** $i\bar\sigma_{\mu}\partial_\mu\bar\nu-m_\nu\nu=0$ with $\nu_{c}=\nu$; the minimal model has the massless Weyl equation instead.
 4. **Weinberg operator:** the gauge-invariant mass term is $(L_L^TCL_L)HH/\Lambda$, dimension five, outside the census; it breaks lepton number by two.
 5. **Colour and couplings:** neutrinos are colour singlets with no colour multiplicity; they couple to $Z$ left-handedly and not to the photon.
 

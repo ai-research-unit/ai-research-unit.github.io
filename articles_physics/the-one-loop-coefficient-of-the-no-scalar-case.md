@@ -274,7 +274,7 @@ central object because it is the one place the case's content is written as a si
 
 ## Further Reading
 
-- [The Primordial Coupling: $b_0=\tfrac{34}{3}$, Asymptotic Freedom, and $\alpha_4$ Falling to $0.0135$](the-primordial-coupling.html). The parent's coefficient.
+- [The Primordial Coupling: $b_0=\tfrac{34}{3}$, Asymptotic Freedom, and $\alpha_4$ Falling to $0.0132$](the-primordial-coupling.html). The parent's coefficient.
 - [The One-Loop Coefficient: One Formula, Four Inputs and the Groups It Serves](the-one-loop-coefficient-one-formula-four-inputs-and-the-groups-it-serves.html). The formula and its inputs.
 - [The Fermion and Scalar Loops: Weyl, Dirac, Majorana and the Count of States](the-fermion-and-scalar-loops-weyl-dirac-majorana-and-the-count-of-states.html). What a loop counts.
 - [The Fermion Loop: A Dirac Trace, One Parameter Integral and the 4/3](the-fermion-loop-a-dirac-trace-one-parameter-integral-and-the-four-thirds.html). The $-8/3$'s origin.

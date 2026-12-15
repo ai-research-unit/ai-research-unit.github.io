@@ -1,5 +1,6 @@
 # __The Low-Energy Limit of the Yukawa-Free Standard Model: QCD+QED with Massless Quarks and the Chiral Lagrangian__ (simplified)
 
+
 ----> <a href="../articles_physics/the-low-energy-limit-of-the-yukawa-free-standard-model-qcd-qed-with-massless-quarks-and-the-chiral-lagrangian.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
@@ -10,7 +11,7 @@
 1. **QCD+QED.** Massless quarks and leptons; photon massless; QCD confining at low scales.
 2. **Chiral breaking.** $\mathrm{SU}(6)_L\times\mathrm{SU}(6)_R\to\mathrm{SU}(6)_V$; $35$ massless Goldstones.
 3. **Goldstone masses.** Zero; no quark-mass term; $\chi=0$ in the chiral Lagrangian.
-4. **WZW term.** Encodes the axial anomaly and $\pi^0\to\gamma\gamma$.
+4. **WZW term.** Encodes the axial anomaly and $\pi_{0}\to\gamma\gamma$.
 5. **Theta.** Removed by chiral rephasing; no axion.
 6. **IR.** Massless QED is infrared singular; inclusive observables and resummation are required.
 
@@ -32,12 +33,12 @@ $$
 - The low-energy Lagrangian is $\mathcal L_{\mathrm{low}}=\mathcal L_{\mathrm{QCD+QED}}(m_q=m_\ell=0)+\frac{f_\pi^2}{4}\mathrm{Tr}(\partial_\mu U^\dagger\partial_{\mu} U)+\mathcal L_{\mathrm{WZW}}+\cdots$.
 - There are $35$ massless Goldstone bosons from the breaking $\mathrm{SU}(6)_L\times\mathrm{SU}(6)_R\to\mathrm{SU}(6)_V$; the singlet axial meson is massive through the anomaly.
 - The theory contains six massless quark flavours, three massless charged leptons, eight gluons and one photon at the QCD+QED level before confinement.
-- The WZW term reproduces the anomaly and the Goldstone–photon interactions, including the $\pi^0\to\gamma\gamma$ amplitude in the massless limit.
+- The WZW term reproduces the anomaly and the Goldstone–photon interactions, including the $\pi_{0}\to\gamma\gamma$ amplitude in the massless limit.
 - No fermion masses, CKM matrix or theta angle appears in the low-energy description.
 
 ## Key Checks and Limits
 
-**Derivation snapshot.** Integrate out $W^\pm,Z$ and the Higgs at the electroweak scale to obtain the Fermi theory plus massless QCD+QED. Below the QCD scale, confinement and spontaneous chiral symmetry breaking of the six massless quarks produce the coset $\mathrm{SU}(6)_L\times\mathrm{SU}(6)_R/\mathrm{SU}(6)_V$. Write the leading chiral Lagrangian $\frac{f_\pi^2}{4}\mathrm{Tr}(\partial_\mu U^\dagger\partial_{\mu} U)$ for the $35$ Goldstones, with $U\in\mathrm{SU}(6)$ and the WZW term encoding the anomaly. The quarks and gluons are confined into colour-singlet hadrons; the Goldstones are massless, while the other hadrons have masses of order $\Lambda_{\mathrm{QCD}}$. The massless charged leptons and the photon remain in the low-energy theory; the neutrinos interact only through the Fermi operators. The theta angle is removed by chiral rephasing because the quarks are massless, so no strong CP phase appears in the chiral Lagrangian.
+**Derivation snapshot.** Integrate out $W_{\pm},Z$ and the Higgs at the electroweak scale to obtain the Fermi theory plus massless QCD+QED. Below the QCD scale, confinement and spontaneous chiral symmetry breaking of the six massless quarks produce the coset $\mathrm{SU}(6)_L\times\mathrm{SU}(6)_R/\mathrm{SU}(6)_V$. Write the leading chiral Lagrangian $\frac{f_\pi^2}{4}\mathrm{Tr}(\partial_\mu U^\dagger\partial_{\mu} U)$ for the $35$ Goldstones, with $U\in\mathrm{SU}(6)$ and the WZW term encoding the anomaly. The quarks and gluons are confined into colour-singlet hadrons; the Goldstones are massless, while the other hadrons have masses of order $\Lambda_{\mathrm{QCD}}$. The massless charged leptons and the photon remain in the low-energy theory; the neutrinos interact only through the Fermi operators. The theta angle is removed by chiral rephasing because the quarks are massless, so no strong CP phase appears in the chiral Lagrangian.
 
 **Counting check.** The low-energy parameters are $g_s,e$ and the pion decay constant $f_\pi$ plus higher chiral coefficients; no fermion masses, CKM angles or theta angle appear. The fields are twelve gauge bosons, $45$ massless Weyl components and one complex scalar doublet; all Yukawa matrices vanish.
 

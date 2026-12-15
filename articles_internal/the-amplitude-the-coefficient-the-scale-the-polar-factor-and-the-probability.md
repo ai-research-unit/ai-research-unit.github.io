@@ -99,7 +99,7 @@ $$
 \qquad
 \tilde Q_H=\bigl(\tilde Q\tilde Q^{*}\bigr)^{1/2}\ge0,
 \qquad
-\tilde Q_0=\tilde Q_H^{+}\tilde Q ,
+\tilde Q_0=\tilde Q_{+,H}\tilde Q ,
 $$
 
 with $\tilde Q_H$ Hermitian positive semidefinite and $\tilde Q_0$ a partial isometry. The first factor is the amplitude of the decomposition and the second is the frame. The polar factor carries the norm: $H(\tilde Q_H)=H(\tilde Q)$ and $N(\tilde Q_H)=\lvert N(\tilde Q)\rvert$, and off the cone the frame's own value is fixed, $H(\tilde Q_0)=1$ independently of $\tilde Q$.

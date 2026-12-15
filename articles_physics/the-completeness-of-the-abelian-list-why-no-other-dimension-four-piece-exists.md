@@ -1,4 +1,6 @@
 # __The Completeness of the Abelian List: Why No Other Dimension-Four Piece Exists__
+**Charge convention.** Charges are dimensionless Original Planck charges with $\epsilon_0=1$; the elementary charge magnitude is $e^{2}=\alpha_u=1/861.023$, the Coulomb potential is $e/r$, the force is $e_1e_2/r^2$, and the electron carries $-e$. The charge/coupling letter $q$ is signed as stated on the page: $q=Qe$ where the page uses the electric-charge sign, and $q=-Qe$ where it uses the opposite coupling sign.
+
 
 ----> <a href="../articles_physics_simplified/the-completeness-of-the-abelian-list-why-no-other-dimension-four-piece-exists_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
@@ -40,13 +42,13 @@ survived the filters.
 ## The Strategy
 
 **The blocks.** $A_{\imath}$, $F_{\imath\jmath}=\partial_{\imath} A_{\jmath}-\partial_{\jmath} A_{\imath}$, $\tilde{Ξ}_f$,
-$\bar{\tilde{Ξ}}_f$, $\Xi$, $\Xi^{\natural}$, $D_{\imath}=\partial_{\imath}+2\pi iϙQA_{\imath}$, the constants, and the
+$\bar{\tilde{Ξ}}_f$, $\Xi$, $\Xi^{\natural}$, $D_{\imath}=\partial_{\imath}+2\pi iqQA_{\imath}$, the constants, and the
 algebra's own objects: the product, the conjugation $\natural$, the scalar part $\mathrm{Sc}$, and the norm. A
 structure is a polynomial in the blocks with constant coefficients.
 
 **The four constraints.** *Locality*: a polynomial in the fields and finitely many of their derivatives, evaluated at
-one point. *Gauge invariance*: invariant under $\tilde{Ξ}\mapsto e^{iϙ Q\alpha}\tilde{Ξ}$,
-$\Xi\mapsto e^{iϙ\alpha}\Xi$, $A_{\imath}\mapsto A_{\imath}+\partial_{\imath}\alpha$. *Lorentz invariance*: a scalar
+one point. *Gauge invariance*: invariant under $\tilde{Ξ}\mapsto e^{iq Q\alpha}\tilde{Ξ}$,
+$\Xi\mapsto e^{iq\alpha}\Xi$, $A_{\imath}\mapsto A_{\imath}+\partial_{\imath}\alpha$. *Lorentz invariance*: a scalar
 under the algebra's action, which for the four-vector means every free index contracted. *Dimension*: four, counting
 $[A]=[\Xi]=1$, $[\tilde{Ξ}]=\tfrac32$, $[\partial]=1$.
 

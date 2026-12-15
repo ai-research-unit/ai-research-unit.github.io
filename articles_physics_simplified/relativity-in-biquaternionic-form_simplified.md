@@ -53,7 +53,7 @@ The same map acts in both halves and only the normalisation decides whether it i
 
 ### 6. The group, its generators, and why the boosts do not close
 
-The unit-norm elements are $\mathrm{SL}(2,\mathbb{C})$, because the norm is the determinant, and the map to $\mathrm{SO}^{+}(1,3)$ is two-to-one with kernel $\{\pm e_t\}$. The six generators are $J_{\imath}=\tfrac12\vec e_{\imath}\in\mathbb{B}_{\Phi}$ and $K_{\imath}=\tfrac12 i\vec e_{\imath}\in\mathbb{B}_{\Psi}$, with brackets
+The unit-norm elements are $\mathrm{SL}(2,\mathbb{C})$, because the norm is the determinant, and the map to $\mathrm{SO}_{+}(1,3)$ is two-to-one with kernel $\{\pm e_t\}$. The six generators are $J_{\imath}=\tfrac12\vec e_{\imath}\in\mathbb{B}_{\Phi}$ and $K_{\imath}=\tfrac12 i\vec e_{\imath}\in\mathbb{B}_{\Psi}$, with brackets
 
 $$
 [J_{\imath},J_{\jmath}]=J_{k},\qquad [J_{\imath},K_{\jmath}]=K_{k},\qquad [K_{\imath},K_{\jmath}]=-J_{k} .
@@ -82,7 +82,7 @@ The algebra writes real and imaginary angles alike, so the kinematics is selecte
 | interval $\sum g_{\imath\jmath}dq_{\imath}dq_{\jmath}$ | $\tilde R_\Phi\tilde R_\Phi^{\natural}$ | the form is a product |
 | $\Lambda_{\imath\jmath}$ with $\Lambda^{\mathsf T}g\Lambda=g$ | $\tilde U$ with $\tilde U\tilde U^{\natural}=e_t$ | one scalar condition replaces the quadratic one |
 | $q_{2\imath}=\sum_{\jmath}\Lambda_{\imath\jmath}q_{\jmath}$ | $\tilde R_\Phi\mapsto\tilde U\tilde R_\Phi\tilde U^{*}$ | the sum over an index is a multiplication |
-| $\mathrm{SO}^{+}(1,3)$ | $\mathrm{SL}(2,\mathbb{C})$, two-to-one | one group, two names |
+| $\mathrm{SO}_{+}(1,3)$ | $\mathrm{SL}(2,\mathbb{C})$, two-to-one | one group, two names |
 | $\mathrm{SO}(3)$ | unit real quaternions | the intersection $\mathrm{SU}(2)$ |
 | boost, $\gamma$, $v_b$ | imaginary vector part, $\cosh\theta_{\mathrm{rap}}=\gamma$ | the $i$ is the whole difference |
 | $u_{\imath}$, $p_{\imath}$, $A_{\imath}$ | $\tilde V_\Phi$, $\tilde P_\Phi$, $\tilde A_\Phi$ | the invariant is a norm |

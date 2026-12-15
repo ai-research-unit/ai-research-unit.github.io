@@ -8,7 +8,7 @@
 ## The Load-Bearing Ideas
 
 ### 1. Chiral perturbation theory with the photon
-In the massless three-flavour limit the colour sector has $\mathrm{SU}(3)_L\times\mathrm{SU}(3)_R$ broken to $\mathrm{SU}(3)_V$, giving eight pseudoscalars ($\pi^\pm,\pi^0,K^\pm,K^0,\bar K^0,\eta$). With the photon,
+In the massless three-flavour limit the colour sector has $\mathrm{SU}(3)_L\times\mathrm{SU}(3)_R$ broken to $\mathrm{SU}(3)_V$, giving eight pseudoscalars ($\pi_{\pm},\pi_{0},K_{\pm},K_{0},\bar K_{0},\eta$). With the photon,
 $$
 \mathcal L_{\chi\mathrm{PT}}^{(2)}
 =\frac{f_\pi^2}{4}\mathrm{Tr}[D_\mu U D_{\mu} U^\dagger]
@@ -18,7 +18,7 @@ D_\mu U=\partial_\mu U-i e A_\mu[Q,U].
 $$
 Because $Q=\mathrm{diag}(+\tfrac23,-\tfrac13,-\tfrac13)$ is not proportional to the identity, the photon couples to charged pions and kaons and splits electric-charge multiplets. The axial anomaly is carried by the Wess–Zumino–Witten term with the colour factor $N_c=3$:
 $$
-\mathcal L_{\mathrm{WZW}}\supset\frac{N_ce^2}{48\pi^2f_\pi}\pi^0\varepsilon_{\mu\nu\rho\sigma}F_{\mu\nu}F_{\rho\sigma}.
+\mathcal L_{\mathrm{WZW}}\supset\frac{N_ce^2}{48\pi^2f_\pi}\pi_{0}\varepsilon_{\mu\nu\rho\sigma}F_{\mu\nu}F_{\rho\sigma}.
 $$
 Validity: momenta/masses well below $\sim4\pi f_\pi\sim3.2676\times10^{-20}$ and below integrated-out heavy-quark masses.
 
@@ -78,7 +78,7 @@ The full article derives the chiral symmetry breaking pattern with the photon, w
 **Place in the category.** The matching uses The Threshold Scales and the running of The Running of the Two Couplings. The decoupling corner is The Decoupling Corner. The parent limits are obtained by setting the other coupling to zero, and the boundary statements above identify which fields and parameters are deleted.
 
 ## Five-Sentence Summary
-Below the QCD scale the category is described by chiral perturbation theory of the pseudoscalar mesons coupled to the photon through $[Q,U]$. The Wess–Zumino–Witten term, fixed by $N_c=3$ and the axial anomaly, gives the $\pi^0\gamma\gamma$ coupling. Heavy quarks are integrated out at their masses with continuous $\alpha_s$ matching and suppressed dipole operators. Below the electron mass the photon becomes the Euler–Heisenberg theory with coefficients $\propto(2\pi\alpha_u)^{2}/m_e^4$. No scalar, weak, neutrino or CKM content occurs in any effective description.
+Below the QCD scale the category is described by chiral perturbation theory of the pseudoscalar mesons coupled to the photon through $[Q,U]$. The Wess–Zumino–Witten term, fixed by $N_c=3$ and the axial anomaly, gives the $\pi_{0}\gamma\gamma$ coupling. Heavy quarks are integrated out at their masses with continuous $\alpha_s$ matching and suppressed dipole operators. Below the electron mass the photon becomes the Euler–Heisenberg theory with coefficients $\propto(2\pi\alpha_u)^{2}/m_e^4$. No scalar, weak, neutrino or CKM content occurs in any effective description.
 
 ## The One-Sentence Version
 The effective-theory chain runs from full QCD+QED through heavy-quark thresholds and chiral perturbation theory with the photon to the Euler–Heisenberg photon theory.

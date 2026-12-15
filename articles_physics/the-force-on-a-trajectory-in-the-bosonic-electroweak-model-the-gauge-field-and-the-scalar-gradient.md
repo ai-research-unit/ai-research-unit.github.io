@@ -1,5 +1,8 @@
 # __The Force on a Trajectory in the Bosonic Electroweak Model: The Gauge Field and the Scalar Gradient__
 
+**Coupling convention.** The corpus unrationalized charges satisfy $e^2=\alpha_u$ and $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$. The rationalized amplitude couplings used in the mass, decay, vertex and gauge-self-interaction displays are $\hat e=2\sqrt2\pi e$, $\hat g=2\sqrt2\pi g$, $\hat g_{\mathrm Y}=2\sqrt2\pi g_{\mathrm Y}$, with $\hat e=\hat g\sin\theta_W=\hat g_{\mathrm Y}\cos\theta_W$. At $M_Z$: $e=0.03527$, $g=0.07335$, $g_{\mathrm Y}=0.04022$ and $\hat e=0.31339$, $\hat g=0.65174$, $\hat g_{\mathrm Y}=0.35742$.
+
+
 ----> <a href="../articles_physics_simplified/the-force-on-a-trajectory-in-the-bosonic-electroweak-model-the-gauge-field-and-the-scalar-gradient_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
@@ -56,7 +59,7 @@ $$
 
 with $q$ the electric charge of the trajectory, $q_Z$ its neutral-current charge, and $F_{\mu\nu}$, $F_{Z,\mu\nu}$ the broken-basis curvatures. In the symmetric basis the same force is written with the $\mathrm{SU}(2)_L$ and hypercharge curvatures and the generator of the representation.
 
-For a neutral trajectory $q=0$ and the long-range electromagnetic force vanishes; the $Z$ force is short range and suppressed by $1/M_Z^2$ in the local limit. For a charged trajectory the photon force is the long-range one. The $W^\pm$ part changes the charge of the trajectory and is short range.
+For a neutral trajectory $q=0$ and the long-range electromagnetic force vanishes; the $Z$ force is short range and suppressed by $1/M_Z^2$ in the local limit. For a charged trajectory the photon force is the long-range one. The $W_{\pm}$ part changes the charge of the trajectory and is short range.
 
 There is no Wong precession term because the trajectory carries no matrix-valued charge in the bosonic model: the only charge is the representation label of the scalar doublet, which is fixed. There is no spin force because there is no spin density.
 
@@ -77,7 +80,7 @@ $$
 
 The linear term is the restoring force of the Higgs mode with range $1/m_h$; the quadratic and cubic terms are the self-interaction of the mode. At the vacuum $h=0$ the force vanishes; for a displacement along the flat direction of the symmetric phase the only force is the gauge one.
 
-The scalar modulus contributes a gradient term from the kinetic energy as well. In the polar decomposition $H=\rho_0\,e^{i\xi_{a}\tau_a/2}(0,1)^T/\sqrt2$, the modulus and the three Goldstone phases separate; the Goldstones are pure gauge and their gradients are absorbed by the longitudinal components of $W^\pm$ and $Z$. The physical scalar force is the gradient of the modulus potential above.
+The scalar modulus contributes a gradient term from the kinetic energy as well. In the polar decomposition $H=\rho_0\,e^{i\xi_{a}\tau_a/2}(0,1)^T/\sqrt2$, the modulus and the three Goldstone phases separate; the Goldstones are pure gauge and their gradients are absorbed by the longitudinal components of $W_{\pm}$ and $Z$. The physical scalar force is the gradient of the modulus potential above.
 
 ## What Is Absent
 
@@ -109,7 +112,7 @@ $$
 
 produces an acceleration with two contributions: the gauge Lorentz force from the connections and the gradient of the effective scalar potential. This is the derivation pattern of the parent guidance-equation article, with the Dirac current replaced by the scalar current and with no spin transport equation because there is no spin density. The scalar is a bosonic collective degree of freedom; its current has no spinor indices and no colour indices.
 
-In the symmetric phase, before the doublet acquires a vacuum expectation value, the scalar field has four real components and the current is the current of a four-component real scalar multiplet. The gauge force acts in the fundamental representation of $\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$; the potential force is the gradient of $-\mu^2H^\dagger H+\lambda(H^\dagger H)^2$. In the broken phase, after shifting $H$ to $(0,(v+h)/\sqrt2)^T$, the scalar current includes the Higgs current and the Goldstone currents; the Goldstone directions are pure gauge and their gradients are absorbed by the longitudinal components of $W^\pm$ and $Z$.
+In the symmetric phase, before the doublet acquires a vacuum expectation value, the scalar field has four real components and the current is the current of a four-component real scalar multiplet. The gauge force acts in the fundamental representation of $\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$; the potential force is the gradient of $-\mu^2H^\dagger H+\lambda(H^\dagger H)^2$. In the broken phase, after shifting $H$ to $(0,(v+h)/\sqrt2)^T$, the scalar current includes the Higgs current and the Goldstone currents; the Goldstone directions are pure gauge and their gradients are absorbed by the longitudinal components of $W_{\pm}$ and $Z$.
 
 ## The Gauge Force in the Symmetric and Broken Bases
 
@@ -129,11 +132,11 @@ A_\mu=\sin\theta_W W_{3,\mu}+\cos\theta_W B_\mu,
 Z_\mu=\cos\theta_W W_{3,\mu}-\sin\theta_W B_\mu,
 $$
 
-the neutral force separates into an electromagnetic part with charge $q$ and coupling $e$, and a neutral-current part with coupling $g\cos\theta_W$ (or $g_Z=g/\cos\theta_W$ depending on the conventional normalization of the $Z$ current). The charged force involves $W^\pm$ and changes the charge of the scalar trajectory because the scalar doublet contains both charged and neutral components.
+the neutral force separates into an electromagnetic part with charge $q$ and coupling $e$, and a neutral-current part with coupling $g\cos\theta_W$ (or $g_Z=g/\cos\theta_W$ depending on the conventional normalization of the $Z$ current). The charged force involves $W_{\pm}$ and changes the charge of the scalar trajectory because the scalar doublet contains both charged and neutral components.
 
 The long-range piece is the photon force. Since $M_A=0$, the electromagnetic interaction has an infinite-range $1/r$ potential between separated charged scalar configurations. The $Z$ and $W$ forces are short range, with Yukawa suppression $e^{-M_Z r}/r$ and $e^{-M_W r}/r$; at distances larger than $1/M_W$ they are negligible. The scalar current couples to the $W$ and $Z$ with strengths fixed by the gauge couplings and the representation; there is no independent magnetic moment or anomalous coupling because the scalar has spin zero and no spin density. There is no Stern–Gerlach term, no spin–field coupling, no Wong precession term and no colour Lorentz force. The Wong precession term in the parent appears for a colored particle carrying a matrix-valued charge that precesses in the gauge field; here there is no colour representation and no matrix-valued charge beyond the fixed representation of the doublet.
 
-The electric charge of the scalar doublet components is $Q=T_3+Y$: $H^+$ has charge $+1$, $H^0$ has charge $0$, and their conjugates have the opposite charges. A trajectory built from the upper component couples to the photon with unit charge; a trajectory built from the lower component is neutral in the broken vacuum. The scalar current in the broken phase is a combination of these components; its electromagnetic coupling is determined by the component composition. The $W^\pm$ coupling connects the two components and is therefore charge-changing, as in the parent electroweak theory.
+The electric charge of the scalar doublet components is $Q=T_3+Y$: $H_{+}$ has charge $+1$, $H_{0}$ has charge $0$, and their conjugates have the opposite charges. A trajectory built from the upper component couples to the photon with unit charge; a trajectory built from the lower component is neutral in the broken vacuum. The scalar current in the broken phase is a combination of these components; its electromagnetic coupling is determined by the component composition. The $W_{\pm}$ coupling connects the two components and is therefore charge-changing, as in the parent electroweak theory.
 
 ## The Scalar Gradient and the Effective Potential
 
@@ -184,7 +187,7 @@ In the pure Higgs sector (no gauge fields) the gauge force is absent and only th
 
 ## Checks on the Force Law
 
-First, the guidance current is $j_{\mu}=i[H^\dagger D_{\mu} H-(D_{\mu} H)^\dagger H]$ and $u_{\mu}=j_{\mu}/\rho$. Second, the gauge force in the broken basis has a long-range photon term for charge, a short-range $Z$ term and a short-range charge-changing $W^\pm$ term, all with couplings fixed by $g,g_{\mathrm Y},\theta_W$. Third, the scalar force is the gradient of the broken potential with linear restoring term $m_h^2h$ and nonlinear terms fixed by $m_h,v$. Fourth, there is no spin force, no Stern–Gerlach term, no Wong precession, no colour force and no flavour-changing force. Fifth, at $h=0$ the scalar force vanishes and the vacuum is force-free in the scalar sector. Sixth, on the vacuum manifold the potential gradient vanishes and only the gauge force remains; the angular Goldstone gradients are gauge artefacts. These checks confirm that the trajectory force has exactly the two bosonic contributions and no hidden spin-half or colour term.
+First, the guidance current is $j_{\mu}=i[H^\dagger D_{\mu} H-(D_{\mu} H)^\dagger H]$ and $u_{\mu}=j_{\mu}/\rho$. Second, the gauge force in the broken basis has a long-range photon term for charge, a short-range $Z$ term and a short-range charge-changing $W_{\pm}$ term, all with couplings fixed by $g,g_{\mathrm Y},\theta_W$. Third, the scalar force is the gradient of the broken potential with linear restoring term $m_h^2h$ and nonlinear terms fixed by $m_h,v$. Fourth, there is no spin force, no Stern–Gerlach term, no Wong precession, no colour force and no flavour-changing force. Fifth, at $h=0$ the scalar force vanishes and the vacuum is force-free in the scalar sector. Sixth, on the vacuum manifold the potential gradient vanishes and only the gauge force remains; the angular Goldstone gradients are gauge artefacts. These checks confirm that the trajectory force has exactly the two bosonic contributions and no hidden spin-half or colour term.
 
 ## Standing
 
@@ -193,7 +196,7 @@ The parent trajectory article is [The Force on a Trajectory in the Electroweak M
 ## Checks
 
 1. Guidance equation $u_{\mu}=j_{\mu}/\rho$ from the scalar current $j_{\mu}=i[H^\dagger D_{\mu} H-(D_{\mu} H)^\dagger H]$.
-2. Gauge force: photon term for charge, $Z$ term for neutral current, $W^\pm$ term for charge changing; short-range suppression $1/M_{W,Z}^2$.
+2. Gauge force: photon term for charge, $Z$ term for neutral current, $W_{\pm}$ term for charge changing; short-range suppression $1/M_{W,Z}^2$.
 3. Scalar force: gradient of $V(h)$ with linear restoring term $m_h^2h$.
 4. No spin force, no Wong precession, no colour force, no flavour-changing force.
 5. At $h=0$ the scalar force vanishes and the vacuum is force-free in the scalar sector.

@@ -1,5 +1,8 @@
 # __The Non-Relativistic Corner of the Yukawa-Free Standard Model: Rest Frames for Massive Bosons and None for Massless Fermions__
 
+**Coupling convention.** The corpus unrationalized charges satisfy $e^2=\alpha_u$ and $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$. The rationalized amplitude couplings used in the mass, decay, vertex and gauge-self-interaction displays are $\hat e=2\sqrt2\pi e$, $\hat g=2\sqrt2\pi g$, $\hat g_{\mathrm Y}=2\sqrt2\pi g_{\mathrm Y}$, with $\hat e=\hat g\sin\theta_W=\hat g_{\mathrm Y}\cos\theta_W$. At $M_Z$: $e=0.03527$, $g=0.07335$, $g_{\mathrm Y}=0.04022$ and $\hat e=0.31339$, $\hat g=0.65174$, $\hat g_{\mathrm Y}=0.35742$.
+
+
 ----> <a href="../articles_physics_simplified/the-non-relativistic-corner-of-the-yukawa-free-standard-model-rest-frames-for-massive-bosons-and-none-for-massless-fermions_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
@@ -7,7 +10,7 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 
 ## Introduction
 
-**The claim.** In the non-relativistic corner, massive bosons have rest frames and a systematic expansion in $|\mathbf p|/M$, while massless fermions have no rest frame. The $W^\pm,Z$ and Higgs have non-relativistic limits with three (or one) rest-frame polarisations; the photon and gluons have only two helicities and no $v=0$ frame; massless chiral fermions have fixed helicity equal to chirality in the massless limit and no Pauli rest-frame spinor. No fermion mass term exists to provide a rest frame or a Thomas-precession magnetic moment.
+**The claim.** In the non-relativistic corner, massive bosons have rest frames and a systematic expansion in $|\mathbf p|/M$, while massless fermions have no rest frame. The $W_{\pm},Z$ and Higgs have non-relativistic limits with three (or one) rest-frame polarisations; the photon and gluons have only two helicities and no $v=0$ frame; massless chiral fermions have fixed helicity equal to chirality in the massless limit and no Pauli rest-frame spinor. No fermion mass term exists to provide a rest frame or a Thomas-precession magnetic moment.
 
 **The answer.**
 
@@ -20,7 +23,7 @@ $$
 
 ## Massive Bosons
 
-For $W^\pm,Z$ the rest-frame polarisation vectors are three independent spatial directions; the longitudinal mode is the eaten Goldstone and its couplings obey the equivalence theorem at high energy. The non-relativistic energy expansion is $E=M+\mathbf p^2/(2M)+\cdots$; the spin-1 field obeys a Proca equation in the rest frame. The Higgs radial mode is a scalar with $E=\sqrt{m_h^2+\mathbf p^2}$. At low momentum the non-relativistic effective theory contains a $1/M$ expansion of the relativistic propagator; there is no fermion–Higgs Yukawa coupling, so no non-relativistic potential from Higgs exchange between fermions exists.
+For $W_{\pm},Z$ the rest-frame polarisation vectors are three independent spatial directions; the longitudinal mode is the eaten Goldstone and its couplings obey the equivalence theorem at high energy. The non-relativistic energy expansion is $E=M+\mathbf p^2/(2M)+\cdots$; the spin-1 field obeys a Proca equation in the rest frame. The Higgs radial mode is a scalar with $E=\sqrt{m_h^2+\mathbf p^2}$. At low momentum the non-relativistic effective theory contains a $1/M$ expansion of the relativistic propagator; there is no fermion–Higgs Yukawa coupling, so no non-relativistic potential from Higgs exchange between fermions exists.
 
 ## Massless Fermions
 
@@ -45,14 +48,14 @@ Because the Yukawa couplings vanish, no non-relativistic Higgs–fermion potenti
 | Symbol | Meaning |
 |---|---|
 | $D_\mu$ | Covariant derivative, $\partial_\mu-ig_sT_{A}G_{A,\mu}-ig\tau_{a}W_{a,\mu}/2-ig_{\mathrm Y}YB_\mu$ |
-| $Y^u,Y^d,Y^e$ | Yukawa matrices, all set to zero |
+| $Y_{u},Y_{d},Y_{e}$ | Yukawa matrices, all set to zero |
 | $g_s,g,g_{\mathrm Y}$ | Gauge couplings of $\mathrm{SU}(3)_c,\mathrm{SU}(2)_L,\mathrm{U}(1)_Y$ |
 | $45$ | Massless Weyl components over three chiral generations with colour |
 | $v,m_h$ | Vacuum value and Higgs mass; five parameters with the three gauge couplings |
 
 ## Extended Review: Derivation, Limits, and Consistency
 
-**The result at equation level.** In the non-relativistic corner the massive bosons $W^\pm,Z,h$ have rest frames and a $|\mathbf p|/M$ expansion, while massless fermions, the photon and the gluons have no rest frame; massless fermions obey $E=|\mathbf p|$ with fixed helicity equal to chirality and no Pauli rest-frame spinor. The load-bearing equation is reproduced here to fix signs, normalisations and index placement:
+**The result at equation level.** In the non-relativistic corner the massive bosons $W_{\pm},Z,h$ have rest frames and a $|\mathbf p|/M$ expansion, while massless fermions, the photon and the gluons have no rest frame; massless fermions obey $E=|\mathbf p|$ with fixed helicity equal to chirality and no Pauli rest-frame spinor. The load-bearing equation is reproduced here to fix signs, normalisations and index placement:
 
 $$
 \boxed{\;
@@ -78,7 +81,7 @@ The order of the steps matters. One first fixes the representations and the symm
 
 ### The Census and the Parameter Ledger
 
-For the non-relativistic corner of the Yukawa-free Standard Model, the field content is fixed once and for all by the Standard Model list: twelve gauge bosons (eight gluons $G_{A}$, $W_{1},W_{2},W_{3}$ and $B$), three chiral generations of Weyl fermions with colour multiplicity where applicable, giving $45$ massless Weyl components, and one complex scalar doublet $H$. The Yukawa matrices are zero, $Y^u=Y^d=Y^e=0$, so no fermion mass term and no $h\bar ff$ vertex is present. The electroweak breaking still gives $v=\sqrt{\mu^2/\lambda}$, $M_W=gv/2$, $M_Z=\sqrt{g^2+g_{\mathrm Y}^2}\,v/2$ and $m_h=\sqrt{2\lambda}\,v$; the photon and the gluons stay massless. The non-relativistic expansion depends on the three bosonic masses $M_W,M_Z,m_h$; no fermion mass or Yukawa potential enters because $m_f=0$ and $Y=0$.
+For the non-relativistic corner of the Yukawa-free Standard Model, the field content is fixed once and for all by the Standard Model list: twelve gauge bosons (eight gluons $G_{A}$, $W_{1},W_{2},W_{3}$ and $B$), three chiral generations of Weyl fermions with colour multiplicity where applicable, giving $45$ massless Weyl components, and one complex scalar doublet $H$. The Yukawa matrices are zero, $Y_{u}=Y_{d}=Y_{e}=0$, so no fermion mass term and no $h\bar ff$ vertex is present. The electroweak breaking still gives $v=\sqrt{\mu^2/\lambda}$, $M_W=\hat g\,v/2$, $M_Z=\sqrt{\hat g^2+\hat g_{\mathrm Y}^2}\,v/2$ and $m_h=\sqrt{2\lambda}\,v$; the photon and the gluons stay massless. The non-relativistic expansion depends on the three bosonic masses $M_W,M_Z,m_h$; no fermion mass or Yukawa potential enters because $m_f=0$ and $Y=0$.
 
 The table below records the census that is used throughout the category.
 
@@ -88,13 +91,13 @@ The table below records the census that is used throughout the category.
 | Weyl fermion components | $45$ | three chiral generations; colour multiplicity included |
 | scalar doublets | $1$ | four real components; three Goldstones eaten |
 | physical parameters | $5$ | $g_s,g,g_{\mathrm Y},v,m_h$ |
-| Yukawa matrices | $0$ | $Y^u=Y^d=Y^e=0$; no fermion masses |
+| Yukawa matrices | $0$ | $Y_{u}=Y_{d}=Y_{e}=0$; no fermion masses |
 | theta angle | removed | chiral rephasing of massless quarks |
 
 The load-bearing facts specific to this article are:
 
 - For the massive bosons $E_V=\sqrt{M_V^2+\mathbf p^2}=M_V+\mathbf p^2/(2M_V)+\cdots$ with $V=W,Z,h$.
-- The $W^\pm$ and $Z$ have three rest-frame polarisations; the photon and gluons have two helicities and no rest frame; the Higgs has one rest-frame mode.
+- The $W_{\pm}$ and $Z$ have three rest-frame polarisations; the photon and gluons have two helicities and no rest frame; the Higgs has one rest-frame mode.
 - Massless fermions satisfy $E=|\mathbf p|$ with helicity $\pm1/2$; there is no rest frame and no rest-frame Pauli spinor.
 - Chirality equals helicity for massless fermions; the weak interaction couples only to left chirality and there is no fermion mass term or Pauli magnetic moment.
 - No Higgs–fermion Yukawa potential appears because $h\bar ff=0$; gauge interactions still act on the chiral current.
@@ -108,14 +111,14 @@ The following audit is the shortest complete check that this article is consiste
 | check | what is verified | result |
 |---|---|---|
 | field content | gauge bosons, Weyl components, scalar doublet | $12$ gauge bosons, $45$ massless Weyl components, one doublet |
-| Yukawa sector | all Yukawa matrices set to zero | $Y^u=Y^d=Y^e=0$; no fermion mass and no $h\bar ff$ vertex |
+| Yukawa sector | all Yukawa matrices set to zero | $Y_{u}=Y_{d}=Y_{e}=0$; no fermion mass and no $h\bar ff$ vertex |
 | parameter count | independent continuous parameters | five: $g_s,g,g_{\mathrm Y},v,m_h$ |
 | quantum consistency | anomalies and Ward identities | anomalies cancel generation by generation; BRST/Slavnov–Taylor identities hold |
 | limits | deformations to parents and neighbours | reduces to Standard Model, Electroweak, Bosonic Electroweak, QCD+QED or free layer as stated |
 | massive bosons | rest frames and polarisations | $E=M+p^2/(2M)+\cdots$; three polarisations for $W,Z$, one for $h$ |
 | massless fermions | dispersion and spin | $E=|p|$, helicity equals chirality, no rest frame or Pauli spinor; no Yukawa potential |
 
-The audit is not a repetition of the summary: each row tests a different risk. The field-content row catches a deletion of fermions that would turn the category into Bosonic Electroweak. The Yukawa row catches a spurious mass term or $h\bar ff$ coupling. The parameter row catches a derived scale counted as independent or a removable angle retained as physical. The quantum row catches an anomaly obstruction: because the chiral fermion content is unchanged from the Standard Model, the local anomaly sums vanish generation by generation, and the number of $\mathrm{SU}(2)_L$ doublets is twelve (colour included), so the Witten global anomaly is absent. The limits row catches a mismatch with the siblings: the category is a parameter specialisation, not a field deletion, and it must reduce to QCD+QED when the weak sector is decoupled and to the free layer when all couplings are deleted. None of the rows requires an assumption beyond the definition $Y^u=Y^d=Y^e=0$ and the standard field content.
+The audit is not a repetition of the summary: each row tests a different risk. The field-content row catches a deletion of fermions that would turn the category into Bosonic Electroweak. The Yukawa row catches a spurious mass term or $h\bar ff$ coupling. The parameter row catches a derived scale counted as independent or a removable angle retained as physical. The quantum row catches an anomaly obstruction: because the chiral fermion content is unchanged from the Standard Model, the local anomaly sums vanish generation by generation, and the number of $\mathrm{SU}(2)_L$ doublets is twelve (colour included), so the Witten global anomaly is absent. The limits row catches a mismatch with the siblings: the category is a parameter specialisation, not a field deletion, and it must reduce to QCD+QED when the weak sector is decoupled and to the free layer when all couplings are deleted. None of the rows requires an assumption beyond the definition $Y_{u}=Y_{d}=Y_{e}=0$ and the standard field content.
 
 ### Limits and Degenerations
 
@@ -146,7 +149,7 @@ A reader can repeat each check with the stated conventions. The covariant deriva
 
 ### What Would Change the Answer
 
-The answer would change if any of the defining specialisations were relaxed. Restoring $Y^u,Y^d,Y^e$ gives fermion masses, flavour mixing, a physical CP phase and top-Yukawa terms in the quartic beta function. Adding a right-handed neutrino and a neutrino Yukawa matrix enlarges the field list and introduces a PMNS matrix; adding a Majorana mass would go beyond the Dirac Standard Model and introduce lepton-number violation. Adding an axion would make $\theta_{\mathrm{QCD}}$ a dynamical field and introduce a new light pseudoscalar. Changing the scalar sector to a composite Higgs or adding extra generations, leptoquarks or dark sectors would add fields and parameters. Changing the gauge group to a different global form or adding a discrete theta term would change the classification of the topological sector. None of these deformations is part of the category as defined; each is a different effective theory or a different model, and the category boundary is exactly the five-parameter specialisation with the field content of the Standard Model and all Yukawa matrices zero.
+The answer would change if any of the defining specialisations were relaxed. Restoring $Y_{u},Y_{d},Y_{e}$ gives fermion masses, flavour mixing, a physical CP phase and top-Yukawa terms in the quartic beta function. Adding a right-handed neutrino and a neutrino Yukawa matrix enlarges the field list and introduces a PMNS matrix; adding a Majorana mass would go beyond the Dirac Standard Model and introduce lepton-number violation. Adding an axion would make $\theta_{\mathrm{QCD}}$ a dynamical field and introduce a new light pseudoscalar. Changing the scalar sector to a composite Higgs or adding extra generations, leptoquarks or dark sectors would add fields and parameters. Changing the gauge group to a different global form or adding a discrete theta term would change the classification of the topological sector. None of these deformations is part of the category as defined; each is a different effective theory or a different model, and the category boundary is exactly the five-parameter specialisation with the field content of the Standard Model and all Yukawa matrices zero.
 
 ### Sign, Factor and Convention Notes
 
@@ -154,7 +157,7 @@ Three conventions are load-bearing and are stated once here so that they are not
 
 ### Cross-Checks Against the Parent and Siblings
 
-The audit stated above pairs with the parent and the neighbouring categories without changing the field content. For this slot the load-bearing checks are: Massive bosons: rest frames and polarisations — $E=M+p^2/(2M)+\cdots$; three polarisations for $W,Z$, one for $h$. Massless fermions: dispersion and spin — $E=|p|$, helicity equals chirality, no rest frame or Pauli spinor; no Yukawa potential. Restoring $Y^u,Y^d,Y^e$ deforms the category continuously to the Standard Model parent, with $m_f=y_fv/\sqrt2$, physical CKM mixing once the quark masses are non-degenerate, and the top-Yukawa terms $12\lambda y_t^2-6y_t^4$ in $\beta_\lambda$. Deleting fields or interactions gives the Bosonic Electroweak, massless QCD+QED, Yukawa-free Electroweak and Free Layer boundaries described above, with the parameter count changed according to the deleted content. In every comparison the massless chiral fermions remain present unless the boundary explicitly deletes them, so gauge beta functions keep the fermion-loop contributions $b_3=-7$, $b_2=-19/6$ and $b_Y=41/6$ whenever the corresponding gauge group and matter are retained. The covariant derivative and field strengths are the same as in the parent and siblings: $D_\mu=\partial_\mu-ig_sT_{A}G_{A,\mu}-ig\tau_{a}W_{a,\mu}/2-ig_{\mathrm Y}YB_\mu$, $G_{A,\mu\nu}=\partial_\mu G_{A,\nu}-\partial_\nu G_{A,\mu}+g_sf_{ABC}G_{B,\mu} G_{C,\nu}$, $W_{a,\mu\nu}=\partial_\mu W_{a,\nu}-\partial_\nu W_{a,\mu}+g\epsilon_{abc}W_{b,\mu} W_{c,\nu}$ and $B_{\mu\nu}=\partial_\mu B_\nu-\partial_\nu B_\mu$.
+The audit stated above pairs with the parent and the neighbouring categories without changing the field content. For this slot the load-bearing checks are: Massive bosons: rest frames and polarisations — $E=M+p^2/(2M)+\cdots$; three polarisations for $W,Z$, one for $h$. Massless fermions: dispersion and spin — $E=|p|$, helicity equals chirality, no rest frame or Pauli spinor; no Yukawa potential. Restoring $Y_{u},Y_{d},Y_{e}$ deforms the category continuously to the Standard Model parent, with $m_f=y_fv/\sqrt2$, physical CKM mixing once the quark masses are non-degenerate, and the top-Yukawa terms $12\lambda y_t^2-6y_t^4$ in $\beta_\lambda$. Deleting fields or interactions gives the Bosonic Electroweak, massless QCD+QED, Yukawa-free Electroweak and Free Layer boundaries described above, with the parameter count changed according to the deleted content. In every comparison the massless chiral fermions remain present unless the boundary explicitly deletes them, so gauge beta functions keep the fermion-loop contributions $b_3=-7$, $b_2=-19/6$ and $b_Y=41/6$ whenever the corresponding gauge group and matter are retained. The covariant derivative and field strengths are the same as in the parent and siblings: $D_\mu=\partial_\mu-ig_sT_{A}G_{A,\mu}-ig\tau_{a}W_{a,\mu}/2-ig_{\mathrm Y}YB_\mu$, $G_{A,\mu\nu}=\partial_\mu G_{A,\nu}-\partial_\nu G_{A,\mu}+g_sf_{ABC}G_{B,\mu} G_{C,\nu}$, $W_{a,\mu\nu}=\partial_\mu W_{a,\nu}-\partial_\nu W_{a,\mu}+g\epsilon_{abc}W_{b,\mu} W_{c,\nu}$ and $B_{\mu\nu}=\partial_\mu B_\nu-\partial_\nu B_\mu$.
 
 ## Further Reading
 

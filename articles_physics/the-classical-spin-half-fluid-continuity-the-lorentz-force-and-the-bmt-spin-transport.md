@@ -1,4 +1,6 @@
 # __The Classical Spin-Half Fluid: Continuity, the Lorentz Force and the BMT Spin Transport__
+**Charge convention.** Charges are dimensionless Original Planck charges with $\epsilon_0=1$; the elementary charge magnitude is $e^{2}=\alpha_u=1/861.023$, the Coulomb potential is $e/r$, the force is $e_1e_2/r^2$, and the electron carries $-e$. The charge/coupling letter $q$ is signed as stated on the page: $q=Qe$ where the page uses the electric-charge sign, and $q=-Qe$ where it uses the opposite coupling sign.
+
 
 ----> <a href="../articles_physics_simplified/the-classical-spin-half-fluid-continuity-the-lorentz-force-and-the-bmt-spin-transport_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
@@ -56,7 +58,7 @@ The density is a scalar and the spin is a vector. The density's bracket is the p
 
 **What it explains here, and nothing in §*The Velocity Transport* or §*The Spin Transport* does.**
 
-- **The Lorentz force is a force and not a torque.** The momentum balance gains $-ϙF_{\imath\jmath}J_{\jmath}$ and the spin term is the free one's; a torque would be a term in the rotor bracket, which is closed. **The magnetic moment is not a rotor rotation in this chart**, and a reader expecting Larmor precession written as a rotor equation will not find it — the absence is structural, not an omission.
+- **The Lorentz force is a force and not a torque.** The momentum balance gains $-qF_{\imath\jmath}J_{\jmath}$ and the spin term is the free one's; a torque would be a term in the rotor bracket, which is closed. **The magnetic moment is not a rotor rotation in this chart**, and a reader expecting Larmor precession written as a rotor equation will not find it — the absence is structural, not an omission.
 - **The spin's kinematics is exact and coupling-blind.** The direction $\vec u_s$ is a function of the rotor alone, and a central phase cannot touch the rotor; the coupling does not weaken that.
 - **The BMT equation is an addition, and visibly so.** §*The Spin Transport* has precession in the rotor's equation, and that is possible only because the BMT term is **non-central**. A term in the rotor bracket is the chart's definition of a non-minimal coupling, which is why the moment and the transport law arrive as additions rather than as consequences of minimal coupling.
 - **Thomas precession is a composition, not a torque.** The field curves the boost and the spin's transport follows the boost's; the observed precession is the rotor's own rate composed with the frame's transport.

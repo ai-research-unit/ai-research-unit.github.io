@@ -1,5 +1,6 @@
 # __What the One-Loop Coefficient Is For in Electrodynamics: The Input, the Running, and the Two Measurements (simplified)__
 
+
 ----> <a href="../articles_physics/what-the-one-loop-coefficient-is-for-in-electrodynamics.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
@@ -118,6 +119,6 @@ The coefficient turns one measured charge into the scale dependence, the twelve-
 
 ## What This Simplification Omits
 
-- The conventions preamble (metric with four $+1$, weight $\varepsilon=(1,-1,-1,-1)$, the charge is $e$ with $e^{2}=\alpha_u=1/861.023$ (unrationalized: Coulomb potential $e/r$, force $e_1e_2/r^{2}$); the legacy rationalized symbol $ϙ$ in the displays below is $ϙ=2\sqrt{2}\,\pi e$, the angle $2\pi S$), the checks list, the summary, the notation table and the further reading.
+- The conventions preamble (metric with four $+1$, weight $\varepsilon=(1,-1,-1,-1)$, the charge is $e$ with $e^{2}=\alpha_u=1/861.023$ (unrationalized: Coulomb potential $e/r$, force $e_1e_2/r^{2}$), the angle $2\pi S$), the checks list, the summary, the notation table and the further reading.
 
 Kept: the four numbers and their table; the input's zero-momentum condition, one-generator argument and the charge-matrix eigenvalues; the $\beta$ function, the integrated piecewise formula, the four-row staircase and the step table with the $0.05902$ fractions, the $4.84+4.25=9.09$ logarithms and the $803.934$ endpoint; the moment series with its one-, two- and three-loop sizes and what it tests; the Bethe estimate, the logarithm's origin and the stub's $7.216\times10^{-34}$ error; the four uses as one calculation and the input/prediction ledger.

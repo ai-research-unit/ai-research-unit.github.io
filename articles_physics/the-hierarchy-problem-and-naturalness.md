@@ -1,5 +1,6 @@
 # __The Hierarchy Problem and Naturalness__
 
+
 ----> <a href="../articles_physics_simplified/the-hierarchy-problem-and-naturalness_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 

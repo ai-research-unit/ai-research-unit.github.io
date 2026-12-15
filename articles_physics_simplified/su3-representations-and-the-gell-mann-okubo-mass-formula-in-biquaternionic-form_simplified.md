@@ -81,7 +81,7 @@ $$
 \mathrm{sym}_0^{(1,1)}=\Xi_3\oplus\Xi_2\oplus\Xi^{*}_2\oplus\Xi_0,
 $$
 
-an isospin triplet, a doublet, its conjugate and a singlet, with dimensions $3+2+2+1=8$. The baryon octet $F_{1/2}$ reduces to $\Xi_3=\{\Sigma^+,\Sigma^0,\Sigma^-\}$, $\Xi_2=\{p,n\}$, $\Xi^{*}_2=\{\Z^-,\Z^0\}$, $\Xi_0=\{\Lambda\}$, and the meson octets $B_0$ (spin $0$, negative parity) and $B_1$ (spin $1$, negative parity) reduce in the same pattern, with $\Xi_3=\{\pi_+,\pi_,\pi_\}$, $\Xi_2=\{K_-,K^0\}$, $\Xi^{*}_2=\{K_+,K^0\}$ conjugate, $\Xi_0=\{\digamma_{\mathrm{mes}}\}$ for $B_0$. That is the representation-theoretic content of "the eightfold way": the eight states fall into one triplet, two doublets and one singlet, the doublets conjugate because they carry opposite hypercharge; the spin–charge article's charge multiplets are this reduction, each isospin multiplet carrying its members' charge values.
+an isospin triplet, a doublet, its conjugate and a singlet, with dimensions $3+2+2+1=8$. The baryon octet $F_{1/2}$ reduces to $\Xi_3=\{\Sigma_{+},\Sigma_{0},\Sigma_{-}\}$, $\Xi_2=\{p,n\}$, $\Xi^{*}_2=\{\Z_{-},\Z_{0}\}$, $\Xi_0=\{\Lambda\}$, and the meson octets $B_0$ (spin $0$, negative parity) and $B_1$ (spin $1$, negative parity) reduce in the same pattern, with $\Xi_3=\{\pi_+,\pi_,\pi_\}$, $\Xi_2=\{K_-,K_{0}\}$, $\Xi^{*}_2=\{K_+,K_{0}\}$ conjugate, $\Xi_0=\{\digamma_{\mathrm{mes}}\}$ for $B_0$. That is the representation-theoretic content of "the eightfold way": the eight states fall into one triplet, two doublets and one singlet, the doublets conjugate because they carry opposite hypercharge; the spin–charge article's charge multiplets are this reduction, each isospin multiplet carrying its members' charge values.
 
 ### 5. The Gell-Mann–Okubo formula
 
@@ -141,7 +141,7 @@ $$
 m_0=\tfrac14\bigl(m_N+m_\Lambda+m_\Sigma+m_\Z\bigr).
 $$
 
-The programme closes the system by identifying $m_0$ with the mass of the spin representation carrying the supermultiplet — the companion formula's $m^{(s)}=\frac{\mu_0}{4}\deg\tau^{l\bar l}$, with $l,\bar l$ the octet's spin line — so the representation degree fixes the *centre* of the mass multiplet and the Gell-Mann–Okubo formula fixes the *splitting* about that centre; the companion numbers $1770\,m_e$, $2278\,m_e$ and $264.5\,m_e$ for the nucleon, $\Sigma$ and $\pi$ are these centres.
+The programme closes the system by identifying $m_0$ with the mass of the spin representation carrying the supermultiplet — the companion formula's $m^{(s)}=\frac{\mu_0}{4}\deg\tau_{l\bar l}$, with $l,\bar l$ the octet's spin line — so the representation degree fixes the *centre* of the mass multiplet and the Gell-Mann–Okubo formula fixes the *splitting* about that centre; the companion numbers $1770\,m_e$, $2278\,m_e$ and $264.5\,m_e$ for the nucleon, $\Sigma$ and $\pi$ are these centres.
 
 ### 7. The biquaternion reading
 

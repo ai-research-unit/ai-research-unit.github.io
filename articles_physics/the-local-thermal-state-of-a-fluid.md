@@ -1,5 +1,7 @@
 # __The Local Thermal State of a Fluid__
 
+**Charge convention.** Charges are dimensionless Original Planck charges with $\epsilon_0=1$; the elementary charge magnitude is $e^{2}=\alpha_u=1/861.023$, the Coulomb potential is $e/r$, the force is $e_1e_2/r^2$, and the electron carries $-e$. The charge/coupling letter $q$ is signed as stated on the page: $q=Qe$ where the page uses the electric-charge sign, and $q=-Qe$ where it uses the opposite coupling sign.
+
 <!-- migration: dimensions — this article carries a varying local speed $c(x)$ (the Tolman relation
 $T(x)\,c(x)=\mathrm{const}$). The speed is a field, not the constant; the corpus rule $c=1$ holds at every
 point where $c(x)=1$ and the norm is then $-1$. -->
@@ -31,7 +33,7 @@ $$
 
 the $\natural$ norm of the field element at the event, evaluated in the local frame. It is not written as a bare letter, because the amplitude squared is the object and the letter $\rho$ is taken: the corpus's rule is that the proper density is $\rho_{\mathrm{num}}$ and that a reader who wants the amplitude writes $\lVert\tilde\Xi\rVert^{2}$.
 
-The polar form of the scalar field gives the density as the coefficient of the temporal slot of the current, and the Wigner article gives it as the zeroth momentum moment of the phase-space element; the three agree, and the agreement is what makes the identification physical rather than notational. The density is therefore fixed by the field, and the fluid articles do not get to choose it. A different density — a charge density, say — is a different object with its own label, $\rho_{\mathrm{chg}}=ϙ\gamma\rho_{\mathrm{num}}$, and the corpus keeps them apart.
+The polar form of the scalar field gives the density as the coefficient of the temporal slot of the current, and the Wigner article gives it as the zeroth momentum moment of the phase-space element; the three agree, and the agreement is what makes the identification physical rather than notational. The density is therefore fixed by the field, and the fluid articles do not get to choose it. A different density — a charge density, say — is a different object with its own label, $\rho_{\mathrm{chg}}=q\gamma\rho_{\mathrm{num}}$, and the corpus keeps them apart.
 
 A density is a density at every temperature; what the temperature fixes is *which* density a thermal state has, through the state's normalisation. So the first field is a field of the state and not of the temperature, and this is worth saying because a reader coming from the equilibrium theory expects the density to be a function of $T$ and $\mu$ and nothing else. Locally it is a function of the event, and the temperature is a separate field at the same event.
 
@@ -252,7 +254,7 @@ The quantum part violates determinacy at second order: $p_{\mathrm{qnt}}=\rho_{\
 |---|---|
 | $\tilde\Xi$ | Scalar field, an element of $\mathbb{B}$ |
 | $\rho_{\mathrm{num}}=\lVert\tilde\Xi\rVert^{2}$ | Proper density; never a bare letter |
-| $\rho_{\mathrm{chg}}=ϙ\gamma\rho_{\mathrm{num}}$ | Charge density, with $ϙ$ the charge |
+| $\rho_{\mathrm{chg}}=q\gamma\rho_{\mathrm{num}}$ | Charge density, with $q$ the charge |
 | $p_{\mathrm{th}}$ | Thermal pressure |
 | $p_{\mathrm{qnt}}$ | Quantum part of the pressure |
 | $p_{\mathrm{eff}}=p_{\mathrm{th}}+p_{\mathrm{qnt}}$ | Effective pressure |

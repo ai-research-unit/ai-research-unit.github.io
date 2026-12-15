@@ -21,7 +21,7 @@ That is the sharpest statement the corpus can make about the difference between 
 
 $$
 \boxed{\;
-m a_{\mu}=F_{\mu}^{\ \mathrm{ext}}+\frac{e^{2}}{6\pi}\Bigl(\ddot a_{\mu}
+m a_{\mu}=F_{\mathrm{ext},\mu}+\frac{e^{2}}{6\pi}\Bigl(\ddot a_{\mu}
 +a^{2}a_{\mu}\Bigr),
 \qquad
 \tau_{0}\equiv\frac{e^{2}}{6\pi m}=6.27\times10^{-24}\ \mathrm s,

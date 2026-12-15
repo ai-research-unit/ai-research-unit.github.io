@@ -1,5 +1,8 @@
 # __The Gauge Self-Interactions of the Bosonic Electroweak Model: Two Triple Vertices and Four Quartic Vertices__
 
+**Coupling convention.** The corpus unrationalized charges satisfy $e^2=\alpha_u$ and $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$. The rationalized amplitude couplings used in the mass, decay, vertex and gauge-self-interaction displays are $\hat e=2\sqrt2\pi e$, $\hat g=2\sqrt2\pi g$, $\hat g_{\mathrm Y}=2\sqrt2\pi g_{\mathrm Y}$, with $\hat e=\hat g\sin\theta_W=\hat g_{\mathrm Y}\cos\theta_W$. At $M_Z$: $e=0.03527$, $g=0.07335$, $g_{\mathrm Y}=0.04022$ and $\hat e=0.31339$, $\hat g=0.65174$, $\hat g_{\mathrm Y}=0.35742$.
+
+
 ----> <a href="../articles_physics_simplified/the-gauge-self-interactions-of-the-bosonic-electroweak-model-two-triple-vertices-and-four-quartic-vertices_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
@@ -12,7 +15,7 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 **The answer.**
 
 $$
-\boxed{\;\{\gamma W^+W^-,\ ZW^+W^-\}\ \text{and}\ \{W^+W^-W^+W^-,\ W^+W^-AA,\ W^+W^-ZZ,\ W^+W^-AZ\}\subset -\tfrac12W^+_{\mu\nu}W_{-,\mu\nu}\;}
+\boxed{\;\{\gamma W_{+}W_{-},\ ZW_{+}W_{-}\}\ \text{and}\ \{W_{+}W_{-}W_{+}W_{-},\ W_{+}W_{-}AA,\ W_{+}W_{-}ZZ,\ W_{+}W_{-}AZ\}\subset -\tfrac12W_{+,\mu\nu}W_{-,\mu\nu}\;}
 $$
 
 The six are all the gauge self-interactions of the model. There is no colour factor and no gluon analogue, because the colour block and its eight gluons are deleted.
@@ -22,13 +25,13 @@ The six are all the gauge self-interactions of the model. There is no colour fac
 The photon and the $Z$, each with the charged pair:
 
 $$
-\Gamma_{\gamma WW,\mu\nu\rho}=ie\bigl[g_{\mu\nu}(k_1-k_2)_\rho+g_{\nu\rho}(k_2-k_3)_\mu+g_{\rho\mu}(k_3-k_1)_\nu\bigr],
+\Gamma_{\gamma WW,\mu\nu\rho}=i\hat e \bigl[g_{\mu\nu}(k_1-k_2)_\rho+g_{\nu\rho}(k_2-k_3)_\mu+g_{\rho\mu}(k_3-k_1)_\nu\bigr],
 $$
 
-and the $Z$ rule is the same tensor structure with $e$ replaced by $g\cos\theta_W$. The ratio is
+and the $Z$ rule is the same tensor structure with $\hat e$ replaced by $\hat g\cos\theta_W$. The ratio is
 
 $$
-\frac{g_{ZWW}}{g_{\gamma WW}}=\frac{g\cos\theta_W}{e}=\frac{\cos\theta_W}{\sin\theta_W}=\cot\theta_W .
+\frac{g_{ZWW}}{g_{\gamma WW}}=\frac{\hat g\cos\theta_W}{\hat e}=\frac{\cos\theta_W}{\sin\theta_W}=\cot\theta_W .
 $$
 
 There is no three-$W$ vertex. Charge conservation forbids three charged fields with charges $\pm1$ from summing to zero unless one is neutral; the neutral member of the triplet is $W_{3}$, whose couplings are the $\gamma$ and $Z$ rules above. The absence is the $\mathrm{U}(1)_{\mathrm{em}}$ selection rule.
@@ -45,20 +48,20 @@ with $c_{4V}$ one of the four entries below and the indices paired on the two $W
 
 | Structure | $c_{4V}$ | In terms of $e$ and $\theta_W$ |
 |---|---:|---|
-| $W^+W^-W^+W^-$ | $g^2$ | $e^2/\sin^4\theta_W$ (the useful form is $g^2$) |
-| $W^+W^-AA$ | $e^2$ | $g^2\sin^2\theta_W$ |
-| $W^+W^-ZZ$ | $g^2\cos^2\theta_W$ | $e^2\cot^2\theta_W$ |
-| $W^+W^-AZ$ | $eg\cos\theta_W$ | $e^2\cot\theta_W$ |
+| $W_{+}W_{-}W_{+}W_{-}$ | $\hat g^2$ | $\hat e^2/\sin^4\theta_W$ (the useful form is $\hat g^2$) |
+| $W_{+}W_{-}AA$ | $\hat e^2$ | $\hat g^2\sin^2\theta_W$ |
+| $W_{+}W_{-}ZZ$ | $\hat g^2\cos^2\theta_W$ | $\hat e^2\cot^2\theta_W$ |
+| $W_{+}W_{-}AZ$ | $\hat e\hat g\cos\theta_W$ | $\hat e^2\cot\theta_W$ |
 
-The four coefficients are products of the couplings carried by the two legs: the charged pair carries $g$ twice through its two $W_{3}$ couplings, and the neutral pair carries whichever of $e$ and $g\cos\theta_W$ its two legs have. The mixed entry carries one of each. The check is
+The four coefficients are products of the couplings carried by the two legs: the charged pair carries $g$ twice through its two $W_{3}$ couplings, and the neutral pair carries whichever of $\hat e$ and $\hat g\cos\theta_W$ its two legs have. The mixed entry carries one of each. The check is
 
 $$
-c_{WWAA}\,c_{WWZZ}=e^2g^2\cos^2\theta_W=(eg\cos\theta_W)^2=c_{WWAZ}^2 .
+c_{WWAA}\,c_{WWZZ}=\hat e^2\hat g^2\cos^2\theta_W=(\hat e\hat g\cos\theta_W)^2=c_{WWAZ}^2 .
 $$
 
 ## Why No New Constant
 
-Gauge invariance is the reason. The six coefficients are functions of $g$, $g_{\mathrm Y}$ (equivalently $e$, $\theta_W$); they are not independent parameters. A theory with independent triple and quartic couplings would violate the Ward identities that the gauge invariance of the three curvature terms enforces. If the triple coupling is written $\kappa\,g\cos\theta_W$ and the quartic $g^2\cos^2\theta_W$, then $\kappa\ne1$ means the curvature is not the commutator of the covariant derivative; $\kappa=1$ is a prediction of the gauge structure and not a parameter.
+Gauge invariance is the reason. The six coefficients are functions of $g$, $g_{\mathrm Y}$ (equivalently $e$, $\theta_W$); they are not independent parameters. A theory with independent triple and quartic couplings would violate the Ward identities that the gauge invariance of the three curvature terms enforces. If the triple coupling is written $\kappa\,\hat g\cos\theta_W$ and the quartic $\hat g^2\cos^2\theta_W$, then $\kappa\ne1$ means the curvature is not the commutator of the covariant derivative; $\kappa=1$ is a prediction of the gauge structure and not a parameter.
 
 ## What the Structures Cost
 
@@ -80,27 +83,27 @@ $$
 -\frac14F_{a,\mu\nu}F_{a,\mu\nu}-\frac14B_{\mu\nu}B_{\mu\nu}.
 $$
 
-Before rotation, the non-abelian curvature is $F_{a,\mu\nu}=\partial_\mu W_{a,\nu}-\partial_\nu W_{a,\mu}+g\epsilon_{abc}W_{b,\mu} W_{c,\nu}$. The $\epsilon_{abc}$ term generates a cubic interaction among the three $W_{a}$ and a quartic interaction from the square of the commutator. The abelian curvature $B_{\mu\nu}$ has no self-interaction. After the neutral rotation and the definition of $W^\pm$, the same two terms produce the interactions of the broken mass basis. The rotation is orthogonal, so it preserves the normalisation of the kinetic terms and cannot change the total number of independent gauge self-couplings; it only distributes them among the mass eigenstates.
+Before rotation, the non-abelian curvature is $F_{a,\mu\nu}=\partial_\mu W_{a,\nu}-\partial_\nu W_{a,\mu}+g\epsilon_{abc}W_{b,\mu} W_{c,\nu}$. The $\epsilon_{abc}$ term generates a cubic interaction among the three $W_{a}$ and a quartic interaction from the square of the commutator. The abelian curvature $B_{\mu\nu}$ has no self-interaction. After the neutral rotation and the definition of $W_{\pm}$, the same two terms produce the interactions of the broken mass basis. The rotation is orthogonal, so it preserves the normalisation of the kinetic terms and cannot change the total number of independent gauge self-couplings; it only distributes them among the mass eigenstates.
 
-Consider first the triple interactions. The charged combinations $W^\pm$ couple to the neutral combination $W_{3}$, and $W_{3}$ is a linear combination of $A$ and $Z$:
+Consider first the triple interactions. The charged combinations $W_{\pm}$ couple to the neutral combination $W_{3}$, and $W_{3}$ is a linear combination of $A$ and $Z$:
 
 $$
 W_{3,\mu}=\cos\theta_W Z_\mu+\sin\theta_W A_\mu.
 $$
 
-Substituting into the cubic part of $F_{a}F_{a}$ gives two triple vertices, $\gamma W^+W^-$ with strength $e=g\sin\theta_W$ and $ZW^+W^-$ with strength $g\cos\theta_W$. Their ratio is $\cot\theta_W$. The tensor structure is fixed by Yang–Mills gauge invariance:
+Substituting into the cubic part of $F_{a}F_{a}$ gives two triple vertices, $\gamma W_{+}W_{-}$ with strength $e=g\sin\theta_W$ and $ZW_{+}W_{-}$ with strength $\hat g\cos\theta_W$. Their ratio is $\cot\theta_W$. The tensor structure is fixed by Yang–Mills gauge invariance:
 
 $$
 \Gamma_{\gamma WW,\mu\nu\rho}(k_1,k_2,k_3)
-=ie\left[(g^{-1})_{\mu\nu}(k_1-k_2)_{\rho}+(g^{-1})_{\nu\rho}(k_2-k_3)_{\mu}+(g^{-1})_{\rho\mu}(k_3-k_1)_{\nu}\right],
+=i\hat e \left[(g^{-1})_{\mu\nu}(k_1-k_2)_{\rho}+(g^{-1})_{\nu\rho}(k_2-k_3)_{\mu}+(g^{-1})_{\rho\mu}(k_3-k_1)_{\nu}\right],
 $$
 
-with all momenta incoming and the $W$ lines carrying the appropriate signs; the $Z$ vertex has the same tensor with $e\to g\cos\theta_W$. A three-$W$ vertex would require three charged fields with charges $+1,+1,-1$ or similar; the charges cannot sum to zero, and the neutral $W_{3}$ is not a charged field. The absence of a three-$W$ vertex is therefore a consequence of electric charge conservation, not of a cancellation. In the unbroken basis the cubic vertex is the antisymmetric $\epsilon_{abc}$ coupling of three $W_{a}$; after rotation, the charge basis separates it into the two neutral-plus-charged vertices and the would-be charged triple, which is absent because there is no neutral charged vector.
+with all momenta incoming and the $W$ lines carrying the appropriate signs; the $Z$ vertex has the same tensor with $e\to \hat g\cos\theta_W$. A three-$W$ vertex would require three charged fields with charges $+1,+1,-1$ or similar; the charges cannot sum to zero, and the neutral $W_{3}$ is not a charged field. The absence of a three-$W$ vertex is therefore a consequence of electric charge conservation, not of a cancellation. In the unbroken basis the cubic vertex is the antisymmetric $\epsilon_{abc}$ coupling of three $W_{a}$; after rotation, the charge basis separates it into the two neutral-plus-charged vertices and the would-be charged triple, which is absent because there is no neutral charged vector.
 
 The quartic interactions come from the square of the commutator term in $F_{a}F_{a}$. Four-vector contact terms must be gauge invariant and symmetric under the interchange of the two identical legs of the same species. The broken mass basis has four quartic structures:
 
 $$
-W^+W^-W^+W^-,\qquad W^+W^-AA,\qquad W^+W^-ZZ,\qquad W^+W^-AZ .
+W_{+}W_{-}W_{+}W_{-},\qquad W_{+}W_{-}AA,\qquad W_{+}W_{-}ZZ,\qquad W_{+}W_{-}AZ .
 $$
 
 Their coefficients are fixed by the gauge couplings and the rotation angle. Writing the common tensor bracket as
@@ -110,25 +113,25 @@ $$
 =-i\,c_{4V}\left[2(g^{-1})_{\mu\nu}(g^{-1})_{\rho\sigma}-(g^{-1})_{\mu\rho}(g^{-1})_{\nu\sigma}-(g^{-1})_{\mu\sigma}(g^{-1})_{\nu\rho}\right],
 $$
 
-the coefficients are $c_{WWWW}=g^2$, $c_{WWAA}=e^2=g^2\sin^2\theta_W$, $c_{WWZZ}=g^2\cos^2\theta_W$, and $c_{WWAZ}=eg\cos\theta_W$. The geometric-mean identity
+the coefficients are $c_{WWWW}=\hat g^2$, $c_{WWAA}=\hat e^2=\hat g^2\sin^2\theta_W$, $c_{WWZZ}=\hat g^2\cos^2\theta_W$, and $c_{WWAZ}=\hat e\hat g\cos\theta_W$. The geometric-mean identity
 
 $$
-c_{WWAA}c_{WWZZ}=e^2g^2\cos^2\theta_W=(eg\cos\theta_W)^2=c_{WWAZ}^2
+c_{WWAA}c_{WWZZ}=\hat e^2\hat g^2\cos^2\theta_W=(\hat e\hat g\cos\theta_W)^2=c_{WWAZ}^2
 $$
 
-is a direct consequence of the fact that all four coefficients come from one $g^2$ times the two rotation factors on the neutral legs. There is no independent quartic coupling; a deviation from this pattern would mean that the gauge kinetic term is not the curvature square of a single connection.
+is a direct consequence of the fact that all four coefficients come from one $\hat g^2$ times the two rotation factors on the neutral legs. There is no independent quartic coupling; a deviation from this pattern would mean that the gauge kinetic term is not the curvature square of a single connection.
 
 ## Why Gauge Invariance Fixes the Coefficients
 
-The six self-interactions are not six parameters. They are the components of two structure constants: the non-abelian triple vertex is fixed by $g$ and $\epsilon_{abc}$, and the quartic is fixed by $g^2$ and the same structure constants. The Ward identities of the gauge theory follow from the Slavnov–Taylor identity and force the triple and quartic couplings to satisfy the same algebraic relations as the commutators of the generators. If one wrote an effective Lagrangian with independent $\kappa_\gamma$ and $\kappa_Z$ multiplying the triple vertices and independent $\lambda$'s multiplying the quartics, the resulting theory would not be renormalisable as a gauge theory unless the deviations were accompanied by higher-dimension operators suppressed by a cutoff. In the renormalisable bosonic electroweak model the six structures are therefore predictions of the two gauge couplings.
+The six self-interactions are not six parameters. They are the components of two structure constants: the non-abelian triple vertex is fixed by $g$ and $\epsilon_{abc}$, and the quartic is fixed by $\hat g^2$ and the same structure constants. The Ward identities of the gauge theory follow from the Slavnov–Taylor identity and force the triple and quartic couplings to satisfy the same algebraic relations as the commutators of the generators. If one wrote an effective Lagrangian with independent $\kappa_\gamma$ and $\kappa_Z$ multiplying the triple vertices and independent $\lambda$'s multiplying the quartics, the resulting theory would not be renormalisable as a gauge theory unless the deviations were accompanied by higher-dimension operators suppressed by a cutoff. In the renormalisable bosonic electroweak model the six structures are therefore predictions of the two gauge couplings.
 
-The same statement holds for the relation between the $W^+W^-$ gauge couplings and the vector masses. The scalar kinetic term gives $M_W=gv/2$ and $M_Z=\sqrt{g^2+g_{\mathrm Y}^2}v/2$; the gauge self-interactions are fixed by $g$ and $g_{\mathrm Y}$ alone. There is no independent "anomalous triple coupling" or "anomalous quartic coupling" at dimension four. The only possible independent couplings of this kind would be dimension-six or higher operators such as $(W^+_{\mu\nu}W_{-,\mu\nu})^2/v^2$, excluded by the renormalisable cut. This is the sense in which the bosonic electroweak model is predictive: once the four parameters are fixed, all gauge self-interactions are fixed.
+The same statement holds for the relation between the $W_{+}W_{-}$ gauge couplings and the vector masses. The scalar kinetic term gives $M_W=\hat g\,v/2$ and $M_Z=\sqrt{\hat g^2+\hat g_{\mathrm Y}^2}\,v/2$; the gauge self-interactions are fixed by $g$ and $g_{\mathrm Y}$ alone. There is no independent "anomalous triple coupling" or "anomalous quartic coupling" at dimension four. The only possible independent couplings of this kind would be dimension-six or higher operators such as $(W_{+,\mu\nu}W_{-,\mu\nu})^2/v^2$, excluded by the renormalisable cut. This is the sense in which the bosonic electroweak model is predictive: once the four parameters are fixed, all gauge self-interactions are fixed.
 
 ## Physical Consequences and High-Energy Behaviour
 
 The two triple and four quartic vertices control the scattering of electroweak gauge bosons at high energy. In the absence of a Higgs, the longitudinal $W$ scattering amplitude grows as $E^2/v^2$ and violates unitarity at a scale of order $4\pi v\approx9.8029\times10^{-17}$. In the bosonic model the Higgs and the Goldstone excursions cancel this growth below the scale $m_h$, as required by gauge invariance; the quartic gauge vertices are part of the cancellation together with the $s$- and $t$-channel Higgs exchanges and the contact $hhVV$ interactions. The exact cancellations are encoded in the Slavnov–Taylor identities and in the equivalence theorem; they are not accidental relations among independent couplings.
 
-The photon triple vertex $\gamma W^+W^-$ gives the electric charge of the $W$ and controls the $W$ magnetic dipole moment at tree level. The ratio of the $ZWW$ and $\gamma WW$ couplings is $\cot\theta_W$, which is one of the precision electroweak relations. The quartic vertices contribute to vector-boson scattering and to processes with two gauge bosons in the final state; their coefficients are fixed by the same $e$ and $\theta_W$. Since there are no spin-half fields, there is no fermion-antifermion annihilation into gauge bosons, no top-quark loop correction to the $WW$ or $ZZ$ vertices, and no colour-octet exchange. The gauge self-interactions are therefore the entire non-scalar interaction content of the model.
+The photon triple vertex $\gamma W_{+}W_{-}$ gives the electric charge of the $W$ and controls the $W$ magnetic dipole moment at tree level. The ratio of the $ZWW$ and $\gamma WW$ couplings is $\cot\theta_W$, which is one of the precision electroweak relations. The quartic vertices contribute to vector-boson scattering and to processes with two gauge bosons in the final state; their coefficients are fixed by the same $e$ and $\theta_W$. Since there are no spin-half fields, there is no fermion-antifermion annihilation into gauge bosons, no top-quark loop correction to the $WW$ or $ZZ$ vertices, and no colour-octet exchange. The gauge self-interactions are therefore the entire non-scalar interaction content of the model.
 
 ## Comparison with the Parent and with QCD
 
@@ -138,7 +141,7 @@ The comparison with QCD is also instructive. Pure Yang–Mills with a simple gro
 
 ## Checks on the Self-Interaction Sector
 
-First, there are two triple vertices: $\gamma W^+W^-$ and $ZW^+W^-$. Second, there are four quartic vertices: $W^+W^-W^+W^-$, $W^+W^-AA$, $W^+W^-ZZ$ and $W^+W^-AZ$. Third, the ratio of the triple couplings is $\cot\theta_W$, and the quartic coefficients satisfy the geometric-mean identity. Fourth, there is no three-$W$ vertex by charge conservation. Fifth, the coefficients are functions of $g$ and $g_{\mathrm Y}$ (or $e$ and $\theta_W$) and introduce no new parameter. Sixth, the six structures sit inside the three broken-basis curvature terms, so the vertex count is eleven pieces plus six structures equals seventeen. Seventh, there is no colour factor and no gluon vertex. These checks hold in any gauge; the Feynman rules in a covariant gauge also include the Goldstone and ghost vertices, but those are gauge-fixing artefacts and not additional gauge self-interactions.
+First, there are two triple vertices: $\gamma W_{+}W_{-}$ and $ZW_{+}W_{-}$. Second, there are four quartic vertices: $W_{+}W_{-}W_{+}W_{-}$, $W_{+}W_{-}AA$, $W_{+}W_{-}ZZ$ and $W_{+}W_{-}AZ$. Third, the ratio of the triple couplings is $\cot\theta_W$, and the quartic coefficients satisfy the geometric-mean identity. Fourth, there is no three-$W$ vertex by charge conservation. Fifth, the coefficients are functions of $g$ and $g_{\mathrm Y}$ (or $e$ and $\theta_W$) and introduce no new parameter. Sixth, the six structures sit inside the three broken-basis curvature terms, so the vertex count is eleven pieces plus six structures equals seventeen. Seventh, there is no colour factor and no gluon vertex. These checks hold in any gauge; the Feynman rules in a covariant gauge also include the Goldstone and ghost vertices, but those are gauge-fixing artefacts and not additional gauge self-interactions.
 
 ## Standing
 
@@ -146,9 +149,9 @@ The derivation is the Standard Model's [The Gauge Self-Interactions: Two Triple 
 
 ## Checks
 
-1. Two triple vertices: $\gamma W^+W^-$ with $e$, $ZW^+W^-$ with $g\cos\theta_W$.
+1. Two triple vertices: $\gamma W_{+}W_{-}$ with $e$, $ZW_{+}W_{-}$ with $\hat g\cos\theta_W$.
 2. Ratio $\cot\theta_W$.
-3. Four quartic vertices: coefficients $g^2$, $e^2$, $g^2\cos^2\theta_W$, $eg\cos\theta_W$.
+3. Four quartic vertices: coefficients $\hat g^2$, $\hat e^2$, $\hat g^2\cos^2\theta_W$, $\hat e\hat g\cos\theta_W$.
 4. Geometric-mean identity: $c_{WWAA}c_{WWZZ}=c_{WWAZ}^2$.
 5. No three-$W$ vertex by charge conservation.
 6. No colour factor, no gluon vertex.
@@ -157,7 +160,7 @@ The derivation is the Standard Model's [The Gauge Self-Interactions: Two Triple 
 
 ## Summary
 
-The bosonic electroweak curvatures contain two triple vertices, $\gamma W^+W^-$ and $ZW^+W^-$, and four quartic vertices, $W^+W^-W^+W^-$, $W^+W^-AA$, $W^+W^-ZZ$ and $W^+W^-AZ$. Their coefficients are fixed products of $g$ and $g_{\mathrm Y}$, equivalently $e$ and $\theta_W$.
+The bosonic electroweak curvatures contain two triple vertices, $\gamma W_{+}W_{-}$ and $ZW_{+}W_{-}$, and four quartic vertices, $W_{+}W_{-}W_{+}W_{-}$, $W_{+}W_{-}AA$, $W_{+}W_{-}ZZ$ and $W_{+}W_{-}AZ$. Their coefficients are fixed products of $g$ and $g_{\mathrm Y}$, equivalently $e$ and $\theta_W$.
 
 There is no three-$W$ vertex and no colour or gluon analogue. The six structures raise the broken-phase vertex count to seventeen and introduce no new parameter.
 
@@ -166,7 +169,7 @@ There is no three-$W$ vertex and no colour or gluon analogue. The six structures
 | Symbol | Meaning |
 |---|---|
 | $e=g\sin\theta_W$ | Electromagnetic coupling |
-| $g\cos\theta_W$ | Neutral-current coupling of the $Z$ to $W^+W^-$ |
+| $\hat g\cos\theta_W$ | Neutral-current coupling of the $Z$ to $W_{+}W_{-}$ |
 | $c_{4V}$ | Quartic coefficient of a given structure |
 | $\theta_W$ | Weinberg angle |
 

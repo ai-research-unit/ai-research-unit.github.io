@@ -1,5 +1,8 @@
 # __Electric–Magnetic Duality and the Modular Group in Biquaternionic Form__
 
+**Charge convention.** Charges are dimensionless Original Planck charges with $\epsilon_0=1$ and $e^{2}=\alpha_u=1/861.023$; $q_e$ and $q_m$ denote electric and magnetic charges, and $q_{\mathbb C}$ the complex dyon charge. The Dirac–Schwinger–Zwanziger lattice is written in units of $e$.
+
+
 ----> <a href="../articles_physics_simplified/electric-magnetic-duality-and-the-modular-group-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
@@ -28,7 +31,7 @@ $$
 lives in the upper half-plane, and the group
 
 $$
-\Gamma=SL(2,\mathbb Z)=\Bigl\{\begin{pmatrix}a&b\\c&d\end{pmatrix}:a,b,c,d\in\mathbb Z,\ ad-bc=1\Bigr\}
+\Gamma=SL(2,\mathbb Z)=\Bigl\{\begin{pmatrix}a&b\c&d\end{pmatrix}:a,b,c,d\in\mathbb Z,\ ad-bc=1\Bigr\}
 $$
 
 acts on it by fractional linear transformations,
@@ -128,10 +131,10 @@ This was verified numerically at three couplings: for $g=1$ the image $\tau_2=0.
 
 ## The Charge Lattice and the Quantisation Condition
 
-A dyon carries electric charge $ϙ_e$ and magnetic charge $ϙ_m$. The charge product carries the dimensions of an action, so the Dirac–Schwinger–Zwanziger quantisation condition for two dyons labelled $i=1,2$, divided by $\frac{1}{2\pi}$, is
+A dyon carries electric charge $q_e$ and magnetic charge $q_m$. The charge product carries the dimensions of an action, so the Dirac–Schwinger–Zwanziger quantisation condition for two dyons labelled $i=1,2$, divided by $\frac{1}{2\pi}$, is
 
 $$
-\boxed{\;2\pi\left(ϙ_e^{(1)}ϙ_m^{(2)}-ϙ_e^{(2)}ϙ_m^{(1)}\right) \;=\; 2\pi\,\digamma_{\mathrm{drc}} ,
+\boxed{\;2\pi\left(q_e^{(1)}q_m^{(2)}-q_e^{(2)}q_m^{(1)}\right) \;=\; 2\pi\,\digamma_{\mathrm{drc}} ,
 \qquad
 \digamma_{\mathrm{drc}}\in\mathbb Z\;},
 $$
@@ -139,7 +142,7 @@ $$
 which reduces for a purely electric and a purely magnetic particle to the Dirac condition $e\,g_m=2\pi\digamma_{\mathrm{drc}}$, with $\digamma_{\mathrm{drc}}$ the Dirac index. The index is written $\digamma_{\mathrm{drc}}$ so that it does not collide with the lattice label $n$ below: the two differ by the factor of two that the next display exhibits. Writing the charges of the fundamental objects as
 
 $$
-(ϙ_e,ϙ_m)=\bigl(e\,m,\;\tfrac{4\pi}{e}\,n\bigr),
+(q_e,q_m)=\bigl(e\,m,\;\tfrac{4\pi}{e}\,n\bigr),
 \qquad
 m,n\in\mathbb Z ,
 $$
@@ -147,13 +150,13 @@ $$
 the condition for a single species is $e\cdot\frac{4\pi}{e}mn=4\pi mn=2\pi\,(2mn)$, so $\digamma_{\mathrm{drc}}=2mn$ and the lattice spacing is fixed by a factor of two. The pair $(m,n)$ labels the lattice of charges, and the modular group acts on it. The action is most transparently written on the complex charge
 
 $$
-ϙ \;=\; ϙ_e+\frac{i\,4\pi}{e^2}\,ϙ_m ,
+q_{\mathbb C} \;=\; q_e+\frac{i\,4\pi}{e^2}\,q_m ,
 $$
 
-for which the transformation $g=\begin{pmatrix}a&b\\c&d\end{pmatrix}$ acts by
+for which the transformation $g=\begin{pmatrix}a&b\c&d\end{pmatrix}$ acts by
 
 $$
-ϙ \;\longmapsto\; \frac{ϙ}{c\tau+d},
+q_{\mathbb C} \;\longmapsto\; \frac{q_{\mathbb C}}{c\tau+d},
 $$
 
 accompanied by the $\tau$ transformation; the lattice of integer electric and magnetic charges is mapped to itself because the entries are integers and the determinant is one. The Dirac condition is invariant under this action, which is the precise sense in which duality is a symmetry of the charge spectrum: it permutes the charged states rather than changing the quantisation.
@@ -165,7 +168,7 @@ The discrete group acts on the charges, and the action makes the arithmetic of t
 $$
 v=\begin{pmatrix} m\\ n\end{pmatrix}\in\mathbb Z^2 ,
 \qquad
-ϙ_e=e\,m ,
+q_e=e\,m ,
 \qquad
 g_m=\frac{4\pi}{e}\,n ,
 $$
@@ -176,7 +179,7 @@ $$
 \langle v,v_2\rangle=mn_2-nm_2=\det\begin{pmatrix}m&m_2\\ n&n_2\end{pmatrix},
 $$
 
-is the symplectic form of the lattice, and the quantisation condition is the statement that it takes integer values on integer vectors: the physical pairing $ϙ_e ϙ_{m,2}-ϙ_{e,2}ϙ_m$ equals $4\pi\langle v,v_2\rangle$, which lies in $2\pi\mathbb Z$ precisely when $\langle v,v_2\rangle$ is an integer. For the minimal dyons $v=(1,0)$ and $v_2=(0,1)$ the pairing is $1$, corresponding to the physical product $e\cdot\frac{4\pi}{e}=4\pi$ of an invertible element electric and an invertible element magnetic charge — two Dirac quanta, the factor of two being the one that fixes $g_m=4\pi/e$. A matrix
+is the symplectic form of the lattice, and the quantisation condition is the statement that it takes integer values on integer vectors: the physical pairing $q_e q_{\mathbb C}_{m,2}-q_{\mathbb C}_{e,2}q_m$ equals $4\pi\langle v,v_2\rangle$, which lies in $2\pi\mathbb Z$ precisely when $\langle v,v_2\rangle$ is an integer. For the minimal dyons $v=(1,0)$ and $v_2=(0,1)$ the pairing is $1$, corresponding to the physical product $e\cdot\frac{4\pi}{e}=4\pi$ of an invertible element electric and an invertible element magnetic charge — two Dirac quanta, the factor of two being the one that fixes $g_m=4\pi/e$. A matrix
 
 $$
 \mathsf{T}=\begin{pmatrix}a&b\\ c&d\end{pmatrix}\in SL(2,\mathbb Z)
@@ -235,7 +238,7 @@ $$
 T:\tau\mapsto\tau+1 \quad(\theta_{\mathrm{dua}}\mapsto\theta_{\mathrm{dua}}+2\pi)\;}.
 $$
 
-The matrix properties $\det S=\det T=1$, $S^2=-I$, $T^3=\begin{pmatrix}1&3\\0&1\end{pmatrix}$, and the exchange $g\leftrightarrow4\pi/g$ with self-dual point $g^2=4\pi$ were verified numerically. The charge lattice $(ϙ_e,ϙ_m)=(em,4\pi n/e)$ is a module for the group, and the Dirac–Schwinger–Zwanziger condition is invariant under it.
+The matrix properties $\det S=\det T=1$, $S^2=-I$, $T^3=\begin{pmatrix}1&3\\0&1\end{pmatrix}$, and the exchange $g\leftrightarrow4\pi/g$ with self-dual point $g^2=4\pi$ were verified numerically. The charge lattice $(q_e,q_m)=(em,4\pi n/e)$ is a module for the group, and the Dirac–Schwinger–Zwanziger condition is invariant under it.
 
 The framework supplies the continuous $\mathrm{U}(1)$ duality intrinsically, because the centre of the algebra is a continuous field whose unit circle is the rotation group; it does not supply the discrete modular group, whose $T$ generator requires the integer topological charge and whose $S$ generator requires the quantised electric and magnetic charges. The modular group is a symmetry of the quantum theory with magnetic charges and is imported from the Dirac condition and the instanton sector, while the algebra fixes the internal, central and Lorentz-trivial *shape* of the duality. This is a structural ceiling of the same character as the symmetry group ceiling of the companion articles.
 
@@ -258,9 +261,9 @@ The framework supplies the continuous $\mathrm{U}(1)$ duality intrinsically, bec
 | $T=\begin{pmatrix}1&1\\0&1\end{pmatrix}$ | Theta shift; $\tau\mapsto\tau+1$, $\theta_{\mathrm{dua}}\mapsto\theta_{\mathrm{dua}}+2\pi$ |
 | $g^2=4\pi$ | Self-dual coupling |
 | $(m,n)$ | Electric and magnetic quantum numbers |
-| $ϙ_e=em$, $ϙ_m=4\pi n/e$ | Electric and magnetic charges |
+| $q_e=em$, $q_m=4\pi n/e$ | Electric and magnetic charges |
 | $\digamma_{\mathrm{drc}}=2mn$ | Dirac index of the lattice state; $\digamma_{\mathrm{drc}}\in\mathbb Z$ |
-| $ϙ_e^{(1)}ϙ_m^{(2)}-ϙ_e^{(2)}ϙ_m^{(1)}=2\pi\digamma_{\mathrm{drc}}$ | Dirac–Schwinger–Zwanziger quantisation |
+| $q_e^{(1)}q_m^{(2)}-q_e^{(2)}q_m^{(1)}=2\pi\digamma_{\mathrm{drc}}$ | Dirac–Schwinger–Zwanziger quantisation |
 | $Ϙ\in\mathbb Z$ | Topological charge; source of the $T$ generator |
 
 ## Further Reading

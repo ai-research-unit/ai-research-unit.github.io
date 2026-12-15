@@ -1,5 +1,8 @@
 # __The Non-Relativistic Corner of the Electroweak Model: Thomas Precession and the Charged Carriers__
 
+**Coupling convention.** The corpus unrationalized charges satisfy $e^2=\alpha_u$ and $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$. The rationalized amplitude couplings used in the mass, decay, vertex and gauge-self-interaction displays are $\hat e=2\sqrt2\pi e$, $\hat g=2\sqrt2\pi g$, $\hat g_{\mathrm Y}=2\sqrt2\pi g_{\mathrm Y}$, with $\hat e=\hat g\sin\theta_W=\hat g_{\mathrm Y}\cos\theta_W$. At $M_Z$: $e=0.03527$, $g=0.07335$, $g_{\mathrm Y}=0.04022$ and $\hat e=0.31339$, $\hat g=0.65174$, $\hat g_{\mathrm Y}=0.35742$.
+
+
 ----> <a href="../articles_physics_simplified/the-non-relativistic-corner-of-the-electroweak-model-thomas-precession-and-the-charged-carriers_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
@@ -7,7 +10,7 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 
 ## Introduction
 
-**The answer.** In the non-relativistic limit $v\ll c$ the spin evolution of a charged carrier in electromagnetic fields is governed by the Thomas–BMT equation. The Thomas precession contributes a factor of one half to the spin–orbit interaction and to the $g-2$ precession, relative to the naive rest-frame result. In the Electroweak Model the carriers with electric charge are the six quark flavours and the three charged leptons (nine species, each quark with colour multiplicity three) and the $W^\pm$; the three neutrinos are neutral and have no electromagnetic Thomas term. Colour is not gauged, so there is no colour carrier and no colour Thomas contribution.
+**The answer.** In the non-relativistic limit $v\ll c$ the spin evolution of a charged carrier in electromagnetic fields is governed by the Thomas–BMT equation. The Thomas precession contributes a factor of one half to the spin–orbit interaction and to the $g-2$ precession, relative to the naive rest-frame result. In the Electroweak Model the carriers with electric charge are the six quark flavours and the three charged leptons (nine species, each quark with colour multiplicity three) and the $W_{\pm}$; the three neutrinos are neutral and have no electromagnetic Thomas term. Colour is not gauged, so there is no colour carrier and no colour Thomas contribution.
 
 $$
 \boxed{\;
@@ -33,13 +36,13 @@ $$
 
 where the spin–orbit term receives the Thomas half from the relativistic transformation between the instantaneous rest frame and the lab frame. For $g=2$ the spin–orbit coefficient is half the naive value; for $g\neq2$ the anomalous part $a=(g-2)/2$ is added. The Thomas precession is a kinematic effect of composing Lorentz boosts; it is present for any charged spinning carrier regardless of its internal structure, and it is absent for a neutral carrier with no electromagnetic coupling.
 
-In the Electroweak Model the charged fermion species are the up-type and down-type quarks (six flavours, each with three colour copies) and the charged leptons ($e,\mu,\tau$), nine species in total; the $W^\pm$ are charged vector carriers with their own magnetic moment (tree-level $g=2$) and Thomas precession. The neutrinos are neutral and have no minimal electromagnetic coupling, so they have no Thomas term from $Q$; they couple to the neutral current $Z$, which is not a long-range electromagnetic field. The photon is neutral. There is no colour charge, so the colour multiplicity three of the quarks does not produce a colour Thomas precession or a colour magnetic moment.
+In the Electroweak Model the charged fermion species are the up-type and down-type quarks (six flavours, each with three colour copies) and the charged leptons ($e,\mu,\tau$), nine species in total; the $W_{\pm}$ are charged vector carriers with their own magnetic moment (tree-level $g=2$) and Thomas precession. The neutrinos are neutral and have no minimal electromagnetic coupling, so they have no Thomas term from $Q$; they couple to the neutral current $Z$, which is not a long-range electromagnetic field. The photon is neutral. There is no colour charge, so the colour multiplicity three of the quarks does not produce a colour Thomas precession or a colour magnetic moment.
 
 ## Width and Qualifications
 
-The non-relativistic expansion is valid for $v\ll c$ and for fields slowly varying on the Compton wavelength; it fails near $v\sim c$ and for strong fields where pair creation occurs. The Thomas half is a factor of $1/2$ multiplying the spin–orbit and spin–field terms; it is not a correction to the anomalous magnetic moment $a$. The weak interactions add parity-violating spin couplings (the $Z$ axial current), which are not part of the electromagnetic Thomas precession; the neutral current can flip spin through axial couplings but produces no $1/c^2$ Thomas term from an electric field. The $W^\pm$ magnetic moment is fixed by the non-abelian gauge coupling at tree level; radiative corrections modify it at one loop via the electroweak interactions, not via a colour sector.
+The non-relativistic expansion is valid for $v\ll c$ and for fields slowly varying on the Compton wavelength; it fails near $v\sim c$ and for strong fields where pair creation occurs. The Thomas half is a factor of $1/2$ multiplying the spin–orbit and spin–field terms; it is not a correction to the anomalous magnetic moment $a$. The weak interactions add parity-violating spin couplings (the $Z$ axial current), which are not part of the electromagnetic Thomas precession; the neutral current can flip spin through axial couplings but produces no $1/c^2$ Thomas term from an electric field. The $W_{\pm}$ magnetic moment is fixed by the non-abelian gauge coupling at tree level; radiative corrections modify it at one loop via the electroweak interactions, not via a colour sector.
 
-Checks: non-relativistic expansion $v\ll c$; Thomas half $1/2$ in spin–orbit; BMT precession formula with $a=(g-2)/2$; nine charged fermion species (six quark flavours plus three charged leptons) and $W^\pm$ charged; three neutrinos neutral and no electromagnetic Thomas term; no colour carrier or colour Thomas term.
+Checks: non-relativistic expansion $v\ll c$; Thomas half $1/2$ in spin–orbit; BMT precession formula with $a=(g-2)/2$; nine charged fermion species (six quark flavours plus three charged leptons) and $W_{\pm}$ charged; three neutrinos neutral and no electromagnetic Thomas term; no colour carrier or colour Thomas term.
 
 ## Detail: Thomas Precession and the Charged Carriers
 This article isolates one corner of the Electroweak Model by taking a limit or deleting a sector, and records both what survives and what the limit removes.
@@ -62,7 +65,7 @@ The conventions are those fixed at the head of the category: the gauge group is 
 
 **Step 2.** where the spin–orbit term receives the Thomas half from the relativistic transformation between the instantaneous rest frame and the lab frame. For $g=2$ the spin–orbit coefficient is half the naive value; for $g\neq2$ the anomalous part $a=(g-2)/2$ is added.
 
-**Step 3.** In the Electroweak Model the charged fermion species are the up-type and down-type quarks (six flavours, each with three colour copies) and the charged leptons ($e,\mu,\tau$), nine species in total; the $W^\pm$ are charged vector carriers with their own magnetic moment (tree-level $g=2$) and Thomas precession.
+**Step 3.** In the Electroweak Model the charged fermion species are the up-type and down-type quarks (six flavours, each with three colour copies) and the charged leptons ($e,\mu,\tau$), nine species in total; the $W_{\pm}$ are charged vector carriers with their own magnetic moment (tree-level $g=2$) and Thomas precession.
 
 **Step 4.** The non-relativistic expansion is valid for $v\ll c$ and for fields slowly varying on the Compton wavelength; it fails near $v\sim c$ and for strong fields where pair creation occurs. The Thomas half is a factor of $1/2$ multiplying the spin–orbit and spin–field terms; it is not a correction to the anomalous magnetic moment $a$.
 
@@ -75,15 +78,15 @@ The ledger records what the article counts and how each item enters the action.
 |---|---|---|---|
 | gauge connections | $W_{1},W_{2},W_{3},B$ (four real vectors) | none | kept |
 | fermion species | six quark flavours and six lepton flavours | multiplicity $3$ on quarks only | kept |
-| scalar doublet | $H=(H^+,H^0)^T$, $Y=1/2$ | none | kept |
+| scalar doublet | $H=(H_{+},H_{0})^T$, $Y=1/2$ | none | kept |
 | parameters | $g,g_{\mathrm Y},v,m_h$, nine fermion masses, four CKM parameters | none | $17$ total |
 | colour connection, colour vertex, $\theta_{\mathrm{QCD}}$ | absent | colour not gauged | deleted from the parent |
 
 Applied to this article, the ledger gives: Thomas Precession and the Charged Carriers is counted with the same four gauge connections, twelve fermion species, one doublet and colour multiplicity three on quarks; no colour connection is present.
 
-The count of parameters is stable under the choice of basis. One may use $(g,g_{\mathrm Y},v,m_h)$ or the equivalent broken-phase set $(e,M_W,M_Z,m_h)$ together with the tree-level relations $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$, $M_W=gv/2$ and $M_Z=M_W/\cos\theta_W$. The nine fermion masses and the four CKM parameters are common to both bases. A reader who changes basis must not add a parameter: the bases are invertible at tree level.
+The count of parameters is stable under the choice of basis. One may use $(g,g_{\mathrm Y},v,m_h)$ or the equivalent broken-phase set $(e,M_W,M_Z,m_h)$ together with the tree-level relations $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$, $M_W=\hat g\,v/2$ and $M_Z=M_W/\cos\theta_W$. The nine fermion masses and the four CKM parameters are common to both bases. A reader who changes basis must not add a parameter: the bases are invertible at tree level.
 
-The signs in the ledger follow from the covariant derivative $D_\mu=\partial_\mu-ig\tau_{a}W_{a,\mu}/2-ig_{\mathrm Y}YB_\mu$. The $\mathrm{SU}(2)_L$ generator is $T_{a}=\tau_{a}/2$ and the charge is $Q=T_3+Y$. In the broken basis the photon couples to $eQ$, the $Z$ to $g(T_3-\sin^2\theta_WQ)/\cos\theta_W$, and the $W^\pm$ to $g/\sqrt2$ acting on left-handed doublets. The quark current carries the extra factor three in the sum over degenerate colour copies; it carries no colour matrix.
+The signs in the ledger follow from the covariant derivative $D_\mu=\partial_\mu-ig\tau_{a}W_{a,\mu}/2-ig_{\mathrm Y}YB_\mu$. The $\mathrm{SU}(2)_L$ generator is $T_{a}=\tau_{a}/2$ and the charge is $Q=T_3+Y$. In the broken basis the photon couples to $eQ$, the $Z$ to $g(T_3-\sin^2\theta_WQ)/\cos\theta_W$, and the $W_{\pm}$ to $g/\sqrt2$ acting on left-handed doublets. The quark current carries the extra factor three in the sum over degenerate colour copies; it carries no colour matrix.
 
 ## Limits and Special Cases
 The article's statement is stable under the standard limiting operations of the category, and each limit removes a definite piece.
@@ -121,7 +124,7 @@ The article does not derive the numerical values of the couplings or masses; it 
 | $\theta_W$ | weak mixing angle, $\tan\theta_W=g_{\mathrm Y}/g$ |
 | $H$, $v$ | scalar doublet and vacuum value, $v^2=\mu^2/\lambda$ |
 | $Q_L,u_R,d_R,L_L,e_R$ | chiral fermion fields; quark rows carry colour multiplicity $3$ |
-| $Y^u,Y^d,Y^e$ | three $3\times3$ Yukawa matrices |
+| $Y_{u},Y_{d},Y_{e}$ | three $3\times3$ Yukawa matrices |
 | $n_f$ | colour multiplicity, $3$ for quarks and $1$ for leptons |
 
 ## Summary

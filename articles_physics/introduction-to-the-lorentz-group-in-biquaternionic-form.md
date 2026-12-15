@@ -5,9 +5,9 @@
 
 ## Introduction
 
-The restricted Lorentz group, written $\mathrm{SO}^{+}(1,3)$, is the group of the Lorentz transformations that preserve both the orientation of space and the direction of time in the theory of relativity. It is the group of the changes of inertial frame: the linear maps of flat spacetime that keep the interval between two events.
+The restricted Lorentz group, written $\mathrm{SO}_{+}(1,3)$, is the group of the Lorentz transformations that preserve both the orientation of space and the direction of time in the theory of relativity. It is the group of the changes of inertial frame: the linear maps of flat spacetime that keep the interval between two events.
 
-Every element of the group is a boost times a rotation. The same group sits inside the biquaternion algebra: its unit elements act on a four-vector by the two-sided product $\tilde X\mapsto\tilde U\tilde X\tilde U^{*}$, and the operators obtained that way are exactly the transformations of $\mathrm{SO}^{+}(1,3)$.
+Every element of the group is a boost times a rotation. The same group sits inside the biquaternion algebra: its unit elements act on a four-vector by the two-sided product $\tilde X\mapsto\tilde U\tilde X\tilde U^{*}$, and the operators obtained that way are exactly the transformations of $\mathrm{SO}_{+}(1,3)$.
 
 ## The Lorentz Group
 
@@ -34,7 +34,7 @@ $$
 \bigl(\Lambda_{00}\bigr)^2=1+\sum_{\imath}\bigl(\Lambda_{\imath 0}\bigr)^2\ \ge 1 ,
 $$
 
-so $\Lambda_{00}$ never vanishes and cannot change sign continuously. Two discrete signs are therefore available, and the restricted Lorentz group $\mathrm{SO}^{+}(1,3)$ is the part fixed by $\det\Lambda=+1$ and $\Lambda_{00}\ge1$. It is connected, it contains the identity, and no continuous motion of an observer leaves it.
+so $\Lambda_{00}$ never vanishes and cannot change sign continuously. Two discrete signs are therefore available, and the restricted Lorentz group $\mathrm{SO}_{+}(1,3)$ is the part fixed by $\det\Lambda=+1$ and $\Lambda_{00}\ge1$. It is connected, it contains the identity, and no continuous motion of an observer leaves it.
 
 Six parameters. The matrix $\Lambda$ has sixteen entries and the conditions form a symmetric $4\times4$ array, ten independent equations, so $16-10=6$ remain. Infinitesimally, with $\Lambda=I+\omega$,
 
@@ -44,7 +44,7 @@ $$
 \omega_{\imath\jmath}=-\omega_{\jmath\imath},
 $$
 
-an antisymmetric array with $\binom{4}{2}=6$ entries. The six belong to $\mathrm{SO}^{+}(1,3)$, since a neighbourhood of the identity lies in it, and they are three planes containing the time axis and one space direction, the boosts, and three containing two space directions, the rotations.
+an antisymmetric array with $\binom{4}{2}=6$ entries. The six belong to $\mathrm{SO}_{+}(1,3)$, since a neighbourhood of the identity lies in it, and they are three planes containing the time axis and one space direction, the boosts, and three containing two space directions, the rotations.
 
 ## Boosts and Rotations
 
@@ -62,7 +62,7 @@ $$
 
 Rapidity is the additive parameter. The velocity addition law is the addition theorem of the hyperbolic tangent, so two collinear boosts of rapidities $\theta_{\mathrm{rap},1}$ and $\theta_{\mathrm{rap},2}$ compose to one of rapidity $\theta_{\mathrm{rap},1}+\theta_{\mathrm{rap},2}$. This is the whole difference between the families: the parameter of a rotation is periodic and bounded, the parameter of a boost is not, so the rotations form a compact set and the boosts do not.
 
-The group is made of their products. Every element of $\mathrm{SO}^{+}(1,3)$ is a boost followed by a rotation,
+The group is made of their products. Every element of $\mathrm{SO}_{+}(1,3)$ is a boost followed by a rotation,
 
 $$
 \boxed{\ \Lambda=\Lambda_{\mathrm b}(\vec\theta_{\mathrm{rap}})\,\Lambda_{\mathrm{rot}}(\vec u_{\mathrm r},\theta_{\mathrm{rot}})\ }
@@ -111,10 +111,10 @@ $$
 
 because $N(\tilde U^{*})=\overline{N(\tilde U)}=1$. **The invariance of the interval is not imposed; it is the multiplicativity of the norm.**
 
-**The operator group is the restricted Lorentz group.** Write $\Theta_{\tilde U}$ for the map above. It is a homomorphism, $\Theta_{\tilde U}\Theta_{\tilde V}=\Theta_{\tilde U\tilde V}$, and every $\Theta_{\tilde U}$ lies in $\mathrm{SO}^{+}(1,3)$. The kernel is $\{\pm e_t\}$: an operator that is the identity fixes every anti-Hermitian element, and those span the algebra over $\mathbb{C}$, so $\tilde U$ is central, hence a complex scalar, and $N(\tilde U)=1$ leaves $\pm e_t$. That kernel is discrete, so the image has dimension six; a six-dimensional subgroup of a connected six-dimensional group is open, hence all of $\mathrm{SO}^{+}(1,3)$, and
+**The operator group is the restricted Lorentz group.** Write $\Theta_{\tilde U}$ for the map above. It is a homomorphism, $\Theta_{\tilde U}\Theta_{\tilde V}=\Theta_{\tilde U\tilde V}$, and every $\Theta_{\tilde U}$ lies in $\mathrm{SO}_{+}(1,3)$. The kernel is $\{\pm e_t\}$: an operator that is the identity fixes every anti-Hermitian element, and those span the algebra over $\mathbb{C}$, so $\tilde U$ is central, hence a complex scalar, and $N(\tilde U)=1$ leaves $\pm e_t$. That kernel is discrete, so the image has dimension six; a six-dimensional subgroup of a connected six-dimensional group is open, hence all of $\mathrm{SO}_{+}(1,3)$, and
 
 $$
-\boxed{\ G/\{\pm e_t\}\;\cong\;\mathrm{SO}^{+}(1,3)\ }
+\boxed{\ G/\{\pm e_t\}\;\cong\;\mathrm{SO}_{+}(1,3)\ }
 $$
 
 The correspondence is one-to-one on operators. The two elements $\tilde U$ and $-\tilde U$ are different but give the same operator, and nothing else is lost: the operator group is exactly the restricted Lorentz group, and it acts on four-vectors by its defining representation.
@@ -172,13 +172,13 @@ The congruence of $\tilde U_{\mathrm b}$ is the boost matrix written above and t
 
 ## Summary
 
-The group. The restricted Lorentz group is $\mathrm{SO}^{+}(1,3)$, the identity component of the set of linear maps with $\Lambda^{\mathsf T}\delta\Lambda=\delta$: six parameters, three boosts and three rotations.
+The group. The restricted Lorentz group is $\mathrm{SO}_{+}(1,3)$, the identity component of the set of linear maps with $\Lambda^{\mathsf T}\delta\Lambda=\delta$: six parameters, three boosts and three rotations.
 
 The products. Every element is a boost times a rotation, uniquely, so the two families generate the group; but they are not a pair of subgroups, since only the rotations close.
 
 The algebra. The unit biquaternions, $N(\tilde U)=1$, are the twofold cover of that group, and the multiplicativity of the norm is what preserves the interval.
 
-The action. A unit element acts as the two-sided Hermitian pair $\tilde X\mapsto\tilde U\tilde X\tilde U^{*}$, and the operators so obtained are exactly the transformations of $\mathrm{SO}^{+}(1,3)$.
+The action. A unit element acts as the two-sided Hermitian pair $\tilde X\mapsto\tilde U\tilde X\tilde U^{*}$, and the operators so obtained are exactly the transformations of $\mathrm{SO}_{+}(1,3)$.
 
 The decomposition. A unit element is a boost factor times a rotation factor, $\tilde U=\tilde U_{\mathrm b}\tilde u_{\mathrm r}$ with the two exponentials above, and under the pair those two factors are the boost and the rotation of the frame.
 

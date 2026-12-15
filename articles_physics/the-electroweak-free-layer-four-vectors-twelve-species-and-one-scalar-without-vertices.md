@@ -1,5 +1,8 @@
 # __The Electroweak Free Layer: Four Vectors, Twelve Species and One Scalar Without Vertices__
 
+**Coupling convention.** The corpus unrationalized charges satisfy $e^2=\alpha_u$ and $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$. The rationalized amplitude couplings used in the mass, decay, vertex and gauge-self-interaction displays are $\hat e=2\sqrt2\pi e$, $\hat g=2\sqrt2\pi g$, $\hat g_{\mathrm Y}=2\sqrt2\pi g_{\mathrm Y}$, with $\hat e=\hat g\sin\theta_W=\hat g_{\mathrm Y}\cos\theta_W$. At $M_Z$: $e=0.03527$, $g=0.07335$, $g_{\mathrm Y}=0.04022$ and $\hat e=0.31339$, $\hat g=0.65174$, $\hat g_{\mathrm Y}=0.35742$.
+
+
 ----> <a href="../articles_physics_simplified/the-electroweak-free-layer-four-vectors-twelve-species-and-one-scalar-without-vertices_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
@@ -14,18 +17,18 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 $$
 \boxed{\;
 \mathcal L_{\mathrm{free}}
-=-\frac14 F_{A,\mu\nu}F_{A,\mu\nu}-\frac14 F^Z_{\mu\nu}F^Z_{\mu\nu}
--\frac14 F^W_{\mu\nu}F^{W\dagger}_{\mu\nu}
-+\frac{M_Z^2}{2}Z_\mu Z_{\mu}+M_W^2 W^+_\mu W_{-,\mu}
+=-\frac14 F_{A,\mu\nu}F_{A,\mu\nu}-\frac14 F_{Z,\mu\nu}F_{Z,\mu\nu}
+-\frac14 F_{W,\mu\nu}F_{W,\mu\nu}^{\dagger}
++\frac{M_Z^2}{2}Z_\mu Z_{\mu}+M_W^2 W_{+,\mu} W_{-,\mu}
 +\bar\psi(\mathbf D_\partial-m_\psi)\psi+\frac12(\partial h)^2-\frac12m_h^2h^2
 \;}
 $$
 
-with $F_{A}$ massless, $Z,W^\pm$ massive, twelve fermion species with colour multiplicity three on quarks, and one real scalar; no vertices.
+with $F_{A}$ massless, $Z,W_{\pm}$ massive, twelve fermion species with colour multiplicity three on quarks, and one real scalar; no vertices.
 
 ## Field Content and Masses
 
-The four vectors are the photon $A$ (massless), the neutral $Z$ and the charged pair $W^\pm$ (massive, with $M_W$ and $M_Z$ independent in the free layer because there is no symmetry relation). The twelve fermion species are the six quark flavours and the six leptons (three charged leptons and three neutrinos), each with its mass; quarks carry three identical colour copies. The one scalar is the radial Higgs field $h$ with mass $m_h$; the three Goldstone directions are absent (or pure gauge in the broken assignment). Because all vertices are deleted, there is no relation between $M_W,M_Z$ and the gauge couplings, no relation between fermion masses and Yukawa couplings, and no quartic scalar coupling.
+The four vectors are the photon $A$ (massless), the neutral $Z$ and the charged pair $W_{\pm}$ (massive, with $M_W$ and $M_Z$ independent in the free layer because there is no symmetry relation). The twelve fermion species are the six quark flavours and the six leptons (three charged leptons and three neutrinos), each with its mass; quarks carry three identical colour copies. The one scalar is the radial Higgs field $h$ with mass $m_h$; the three Goldstone directions are absent (or pure gauge in the broken assignment). Because all vertices are deleted, there is no relation between $M_W,M_Z$ and the gauge couplings, no relation between fermion masses and Yukawa couplings, and no quartic scalar coupling.
 
 The free equations of motion are the Klein–Gordon equation for each massive vector and scalar, the Maxwell equation for the photon, and the Dirac equation for each fermion. The global symmetries include phase rotations of each fermion species (one per species), the colour degeneracy rotations among the three identical copies (though no colour gauge field couples), and the discrete symmetries of the free fields. There is no local gauge symmetry because there are no gauge vertices; the axial and vector currents are conserved trivially by the free equations, and there are no anomalies because there are no chiral gauge interactions.
 
@@ -33,7 +36,7 @@ The free equations of motion are the Klein–Gordon equation for each massive ve
 
 The parameters are the four vector masses (with the photon massless), the twelve fermion masses and the scalar mass; colour multiplicity is a degeneracy, not a parameter. There are no gauge couplings, no Yukawa couplings, no scalar quartic, no CKM mixing and no CP violation (the free masses can be made real by phase redefinitions). The theory is free, hence exactly solvable, unitary and renormalizable trivially; it has no interactions, no scattering and no anomalies. Colour multiplicity three simply multiplies the fermion partition function by three identical copies per quark; no colour gauge field or colour vertex is introduced.
 
-Checks: four vectors (photon massless, $W^\pm$ and $Z$ massive); twelve fermion species with colour multiplicity three on quarks; one scalar; all vertices zero; parameters are masses only; no gauge, Yukawa or quartic couplings; consistent free theory with no anomalies; no colour sector.
+Checks: four vectors (photon massless, $W_{\pm}$ and $Z$ massive); twelve fermion species with colour multiplicity three on quarks; one scalar; all vertices zero; parameters are masses only; no gauge, Yukawa or quartic couplings; consistent free theory with no anomalies; no colour sector.
 
 ## Detail: Four Vectors, Twelve Species and One Scalar Without Vertices
 The content of this article is a list: what is present, how each row transforms, and which monomials survive the dimension-four census.
@@ -43,18 +46,18 @@ The central relation of the article is
 $$
 \boxed{\;
 \mathcal L_{\mathrm{free}}
-=-\frac14 F_{A,\mu\nu}F_{A,\mu\nu}-\frac14 F^Z_{\mu\nu}F^Z_{\mu\nu}
--\frac14 F^W_{\mu\nu}F^{W\dagger}_{\mu\nu}
-+\frac{M_Z^2}{2}Z_\mu Z_{\mu}+M_W^2 W^+_\mu W_{-,\mu}
+=-\frac14 F_{A,\mu\nu}F_{A,\mu\nu}-\frac14 F_{Z,\mu\nu}F_{Z,\mu\nu}
+-\frac14 F_{W,\mu\nu}F_{W,\mu\nu}^{\dagger}
++\frac{M_Z^2}{2}Z_\mu Z_{\mu}+M_W^2 W_{+,\mu} W_{-,\mu}
 +\bar\psi(\mathbf D_\partial-m_\psi)\psi+\frac12(\partial h)^2-\frac12m_h^2h^2
 \;}
 $$
 
 The conventions are those fixed at the head of the category: the gauge group is $\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$ with four connections $W_{1},W_{2},W_{3},B$; the fermion list is twelve species with colour entering only as multiplicity three on every quark line; the scalar is one complex doublet $H$ with $Y_H=1/2$; and the truncation is dimension four. No colour connection is present, so no colour generator can be contracted and no colour vertex exists. Every equation below is dimensionless in the Original Planck Units, and every quark sum carries the explicit factor three.
 
-**Step 1.** with $F_{A}$ massless, $Z,W^\pm$ massive, twelve fermion species with colour multiplicity three on quarks, and one real scalar; no vertices.
+**Step 1.** with $F_{A}$ massless, $Z,W_{\pm}$ massive, twelve fermion species with colour multiplicity three on quarks, and one real scalar; no vertices.
 
-**Step 2.** The four vectors are the photon $A$ (massless), the neutral $Z$ and the charged pair $W^\pm$ (massive, with $M_W$ and $M_Z$ independent in the free layer because there is no symmetry relation).
+**Step 2.** The four vectors are the photon $A$ (massless), the neutral $Z$ and the charged pair $W_{\pm}$ (massive, with $M_W$ and $M_Z$ independent in the free layer because there is no symmetry relation).
 
 **Step 3.** The free equations of motion are the Klein–Gordon equation for each massive vector and scalar, the Maxwell equation for the photon, and the Dirac equation for each fermion.
 
@@ -69,15 +72,15 @@ The ledger records what the article counts and how each item enters the action.
 |---|---|---|---|
 | gauge connections | $W_{1},W_{2},W_{3},B$ (four real vectors) | none | kept |
 | fermion species | six quark flavours and six lepton flavours | multiplicity $3$ on quarks only | kept |
-| scalar doublet | $H=(H^+,H^0)^T$, $Y=1/2$ | none | kept |
+| scalar doublet | $H=(H_{+},H_{0})^T$, $Y=1/2$ | none | kept |
 | parameters | $g,g_{\mathrm Y},v,m_h$, nine fermion masses, four CKM parameters | none | $17$ total |
 | colour connection, colour vertex, $\theta_{\mathrm{QCD}}$ | absent | colour not gauged | deleted from the parent |
 
 Applied to this article, the ledger gives: Four Vectors, Twelve Species and One Scalar Without Vertices is counted with the same four gauge connections, twelve fermion species, one doublet and colour multiplicity three on quarks; no colour connection is present.
 
-The count of parameters is stable under the choice of basis. One may use $(g,g_{\mathrm Y},v,m_h)$ or the equivalent broken-phase set $(e,M_W,M_Z,m_h)$ together with the tree-level relations $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$, $M_W=gv/2$ and $M_Z=M_W/\cos\theta_W$. The nine fermion masses and the four CKM parameters are common to both bases. A reader who changes basis must not add a parameter: the bases are invertible at tree level.
+The count of parameters is stable under the choice of basis. One may use $(g,g_{\mathrm Y},v,m_h)$ or the equivalent broken-phase set $(e,M_W,M_Z,m_h)$ together with the tree-level relations $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$, $M_W=\hat g\,v/2$ and $M_Z=M_W/\cos\theta_W$. The nine fermion masses and the four CKM parameters are common to both bases. A reader who changes basis must not add a parameter: the bases are invertible at tree level.
 
-The signs in the ledger follow from the covariant derivative $D_\mu=\partial_\mu-ig\tau_{a}W_{a,\mu}/2-ig_{\mathrm Y}YB_\mu$. The $\mathrm{SU}(2)_L$ generator is $T_{a}=\tau_{a}/2$ and the charge is $Q=T_3+Y$. In the broken basis the photon couples to $eQ$, the $Z$ to $g(T_3-\sin^2\theta_WQ)/\cos\theta_W$, and the $W^\pm$ to $g/\sqrt2$ acting on left-handed doublets. The quark current carries the extra factor three in the sum over degenerate colour copies; it carries no colour matrix.
+The signs in the ledger follow from the covariant derivative $D_\mu=\partial_\mu-ig\tau_{a}W_{a,\mu}/2-ig_{\mathrm Y}YB_\mu$. The $\mathrm{SU}(2)_L$ generator is $T_{a}=\tau_{a}/2$ and the charge is $Q=T_3+Y$. In the broken basis the photon couples to $eQ$, the $Z$ to $g(T_3-\sin^2\theta_WQ)/\cos\theta_W$, and the $W_{\pm}$ to $g/\sqrt2$ acting on left-handed doublets. The quark current carries the extra factor three in the sum over degenerate colour copies; it carries no colour matrix.
 
 ## Limits and Special Cases
 The article's statement is stable under the standard limiting operations of the category, and each limit removes a definite piece.
@@ -114,7 +117,7 @@ The article does not derive the numerical values of the couplings or masses; it 
 | $\theta_W$ | weak mixing angle, $\tan\theta_W=g_{\mathrm Y}/g$ |
 | $H$, $v$ | scalar doublet and vacuum value, $v^2=\mu^2/\lambda$ |
 | $Q_L,u_R,d_R,L_L,e_R$ | chiral fermion fields; quark rows carry colour multiplicity $3$ |
-| $Y^u,Y^d,Y^e$ | three $3\times3$ Yukawa matrices |
+| $Y_{u},Y_{d},Y_{e}$ | three $3\times3$ Yukawa matrices |
 | $n_f$ | colour multiplicity, $3$ for quarks and $1$ for leptons |
 
 ## Summary
@@ -123,7 +126,7 @@ The Electroweak Free Layer: Four Vectors, Twelve Species and One Scalar Without 
 The parent Standard Model Lagrangian remains intact. This category deletes the gluon fields, the QCD vertex and the $\theta_{\mathrm{QCD}}$ term only, and it never introduces them as terms of the Electroweak Model. Colour persists as the factor three in quark sums and as the anomaly-cancellation multiplicity.
 
 ## Further Reading
-- [The Charged Proca Case: $W^\pm$ Coupled to $A$ Without $Z$ and the Higgs](the-charged-proca-case-w-coupled-to-a-without-z-and-the-higgs.html) — the previous article in this category.
+- [The Charged Proca Case: $W_{\pm}$ Coupled to $A$ Without $Z$ and the Higgs](the-charged-proca-case-w-coupled-to-a-without-z-and-the-higgs.html) — the previous article in this category.
 - [the-complete-lagrangian-density-of-the-standard-model](the-complete-lagrangian-density-of-the-standard-model.html) — the complete Standard Model Lagrangian.
 - [the-standard-model-content-quantum-numbers-and-the-nineteen-parameters](the-standard-model-content-quantum-numbers-and-the-nineteen-parameters.html) — the Standard Model content and parameter count.
 - [origin-of-the-model-the-strong-projection-and-the-colour-wall](origin-of-the-model-the-strong-projection-and-the-colour-wall.html) — the QCD particular case.

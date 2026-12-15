@@ -12,7 +12,7 @@
 $$
 \mathcal{N}=1\ \text{SYM}=\text{pure YM}\oplus\text{one adjoint Weyl},
 \qquad
-b_{0}^{\mathcal{N}=1}=b_{0}^{\text{YM}}+b_{0}^{\text{adjoint Weyl}} .
+b_{\mathcal{N}=1,0}=b_{\text{YM},0}+b_{\text{adjoint Weyl},0} .
 $$
 
 Additivity is exact at one loop because $b_0$ is linear in $C_A$, $T_RN_f$ and $T_Sn_s$.
@@ -20,12 +20,12 @@ Additivity is exact at one loop because $b_0$ is linear in $C_A$, $T_RN_f$ and $
 ### 2. The two numbers
 
 $$
-\text{NSVZ: } b_{0}^{\mathcal{N}=1}=3C_A\ \text{(exact)},\qquad
+\text{NSVZ: } b_{\mathcal{N}=1,0}=3C_A\ \text{(exact)},\qquad
 \text{adjoint Weyl: } -\frac43\cdot\frac12C_A=-\frac23C_A .
 $$
 
 $$
-\boxed{\;b_{0}^{\text{YM}}=3C_A+\frac23C_A=\frac{11}{3}C_A\;}
+\boxed{\;b_{\text{YM},0}=3C_A+\frac23C_A=\frac{11}{3}C_A\;}
 $$
 
 ### 3. Why it is a proof
@@ -35,7 +35,7 @@ Three inputs, none of them a gluon diagram: an exact theorem, an exact additivit
 ### 4. The second anchor: $\mathcal{N}=2$
 
 $$
-b_{0}^{\mathcal{N}=2}=\frac{11}{3}C_A-\frac43C_A-\frac13C_A=\frac63C_A=2C_A\ \checkmark
+b_{\mathcal{N}=2,0}=\frac{11}{3}C_A-\frac43C_A-\frac13C_A=\frac63C_A=2C_A\ \checkmark
 $$
 
 The $-\frac43C_A$ is the two adjoint Weyls' and the $-\frac13C_A$ is the complex adjoint scalar's. Given $\frac{11}{3}$ and $\frac43$, this *predicts* the scalar's $\frac13$, which an independent integral then confirms.

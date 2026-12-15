@@ -1,5 +1,8 @@
 # __Crossing in Electrodynamics: One Amplitude, Four Processes (simplified)__
 
+**Coupling convention.** Charges are dimensionless Original Planck charges with $\epsilon_0=1$; $e^{2}=\alpha_u=1/861.023$ and the unrationalized Coulomb normalization holds. The rationalized amplitude coupling is $\hat e=2\sqrt{2}\,\pi e$; every amplitude display below is written in that amplitude normalization.
+
+
 ----> <a href="../articles_physics/crossing-in-electrodynamics-one-amplitude-four-processes.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
@@ -28,9 +31,9 @@ A two-to-two process keeps its particle number only when one leg is moved each w
 Møller and Bhabha are one function of $s,t,u$, and the $s\leftrightarrow u$ continuation gives one from the other. In the massless limit the two spin-averaged squares are
 
 $$
-M(s,t,u)=2ϙ^{4}\left[\frac{s^{2}+u^{2}}{t^{2}}+\frac{s^{2}+t^{2}}{u^{2}}+\frac{2s^{2}}{tu}\right],
+M(s,t,u)=2\hat e^{4}\left[\frac{s^{2}+u^{2}}{t^{2}}+\frac{s^{2}+t^{2}}{u^{2}}+\frac{2s^{2}}{tu}\right],
 \qquad
-B(s,t,u)=2ϙ^{4}\left[\frac{s^{2}+u^{2}}{t^{2}}+\frac{t^{2}+u^{2}}{s^{2}}+\frac{2u^{2}}{st}\right],
+B(s,t,u)=2\hat e^{4}\left[\frac{s^{2}+u^{2}}{t^{2}}+\frac{t^{2}+u^{2}}{s^{2}}+\frac{2u^{2}}{st}\right],
 $$
 
 and the identity is term by term: $B(s,t,u)=M(u,t,s)$. The first term is symmetric in $s$ and $u$ and does not move, the second becomes $(u^2+t^2)/s^2$, and the interference $2s^2/(tu)$ becomes $2u^2/(ts)$. The numerical check makes the point. At $s=4$, $t=-1$, $u=-3$, which satisfies $s+t+u=0$,
@@ -41,7 +44,7 @@ B(4,-1,-3)=25+\frac{10}{16}-\frac{18}{4}=\frac{169}{8}=21.125,
 M(-3,-1,4)=\frac{169}{8},
 $$
 
-while at the same point $M(4,-1,-3)=25+\frac{17}{9}+\frac{32}{3}=\frac{338}{9}=37.556$. The two differ because they are two regions of one function: $B$ at the point is $M$ at the permuted point. Compton and annihilation are likewise one function, $C(s,t,u)=2ϙ^4[-u/s-s/u]$ and $A(s,t,u)=2ϙ^4[u/t+t/u]$, with $C(s,t,u)=-A(t,s,u)$; at the same point $C=4.167ϙ^4$ and $A=6.667ϙ^4$. The category's five tree processes are three independent functions: the fermion-fermion one, the fermion-photon one, and the Coulomb limit of the second.
+while at the same point $M(4,-1,-3)=25+\frac{17}{9}+\frac{32}{3}=\frac{338}{9}=37.556$. The two differ because they are two regions of one function: $B$ at the point is $M$ at the permuted point. Compton and annihilation are likewise one function, $C(s,t,u)=2\hat e^4[-u/s-s/u]$ and $A(s,t,u)=2\hat e^4[u/t+t/u]$, with $C(s,t,u)=-A(t,s,u)$; at the same point $C=4.167\hat e^4$ and $A=6.667\hat e^4$. The category's five tree processes are three independent functions: the fermion-fermion one, the fermion-photon one, and the Coulomb limit of the second.
 
 ### 4. What crosses and what does not
 
@@ -65,13 +68,13 @@ so the same $|\mathcal M|^2$ at the same $(s,t,u)$ gives a cross section that de
 | the total cross section | no | the integration region is the process's |
 | the coupling and the vertex | yes, unchanged | one vertex, one coupling |
 
-The map between angle and $t$ is process-specific, $\mathrm d t/\mathrm d\Omega=\lambda/(4\pi s)$ for equal masses and $s/(4\pi)$ in the massless limit; crossing moves the point and leaves the number, moves the region and changes the Jacobian. The identical-particle $1/2!$ of $e^+e^-\to\gamma\gamma$ is the phase space's, not the amplitude's.
+The map between angle and $t$ is process-specific, $\mathrm d t/\mathrm d\Omega=\lambda/(4\pi s)$ for equal masses and $s/(4\pi)$ in the massless limit; crossing moves the point and leaves the number, moves the region and changes the Jacobian. The identical-particle $1/2!$ of $e_{+}e_{-}\to\gamma\gamma$ is the phase space's, not the amplitude's.
 
 ### 5. The analytic structure
 
 We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 
-Every propagator carries Feynman's $+i\epsilon$: $1/(t+i\epsilon)$, $1/(t-m^2+i\epsilon)$, $1/(s+i\epsilon)$, $1/(s-m^2+i\epsilon)$. The poles are the single-particle states a channel can exchange, at $t=0$ and $s=0$ for the photon and $t=m^2$, $s=m^2$ for the electron; the branch points are the thresholds, $s=4m^2$ for $e^+e^-$ and $s=m^2$ for $\gamma e^-$. The $+i\epsilon$ picks the boundary value: the physical amplitude is approached from above the cut, and the continuation to another region is a path around the branch point on the side the $+i\epsilon$ selects. The discontinuity is $\mathcal M(s+i\epsilon)-\mathcal M(s-i\epsilon)=2i\,\mathrm{Im}\,\mathcal M(s)$, which the optical theorem identifies with the sum over intermediate states. At $\sqrt s=3.268\times10^{-20}$ the $e^+e^-$ threshold $4m^2=1.110\times10^{-45}$ lies six orders below $s$, so the logarithm $\ln(s/m^2)=15.2$ is the whole effect of the mass.
+Every propagator carries Feynman's $+i\epsilon$: $1/(t+i\epsilon)$, $1/(t-m^2+i\epsilon)$, $1/(s+i\epsilon)$, $1/(s-m^2+i\epsilon)$. The poles are the single-particle states a channel can exchange, at $t=0$ and $s=0$ for the photon and $t=m^2$, $s=m^2$ for the electron; the branch points are the thresholds, $s=4m^2$ for $e_{+}e_{-}$ and $s=m^2$ for $\gamma e_{-}$. The $+i\epsilon$ picks the boundary value: the physical amplitude is approached from above the cut, and the continuation to another region is a path around the branch point on the side the $+i\epsilon$ selects. The discontinuity is $\mathcal M(s+i\epsilon)-\mathcal M(s-i\epsilon)=2i\,\mathrm{Im}\,\mathcal M(s)$, which the optical theorem identifies with the sum over intermediate states. At $\sqrt s=3.268\times10^{-20}$ the $e_{+}e_{-}$ threshold $4m^2=1.110\times10^{-45}$ lies six orders below $s$, so the logarithm $\ln(s/m^2)=15.2$ is the whole effect of the mass.
 
 ## What the Article Does Not Claim
 

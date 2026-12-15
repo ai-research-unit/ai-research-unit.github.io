@@ -3,7 +3,7 @@
 ----> <a href="../articles_physics/one-number-two-objects.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is a simplified version. -->
 
-**Claim.** The classical corner prints one number, $\alpha_{4}/\pi=1.85\%$ at $M_{X}$ and $0.43\%$ at $M_{P}$.
+**Claim.** The classical corner prints one number, $\alpha_{4}/\pi=1.85\%$ at $M_{X}$ and $0.42\%$ at $M_{P}$.
 In the parent and the other categories that number is a remainder on a classical result. Here the case holds two
 kinds of object at once. The spectrum has a classical value — sixteen at $\mu_{\Xi}$ — so for it the percentage
 is an honest remainder. The split has no classical value at all: it is zero at tree and entirely a one-loop

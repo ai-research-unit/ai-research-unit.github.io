@@ -257,7 +257,7 @@ V_{\mathrm{eff}}(\Xi_{0})=V(\Xi_{0})+\frac{1}{64\pi^{2}}\operatorname{STr}\Bigl[
 $$
 
 
-with one factor of $1/64\pi^{2}$ per real bosonic degree of freedom, minus one per fermionic one. The $\tfrac{1}{64\pi^{2}}$ is the constant-field value of $\tfrac12\int d^{4}k_{E}/(2\pi)^{4}\ln(k_{E}^{2}+m^{2})$; the $-\tfrac32$ is the scheme's, absorbed into $\mu$ by a finite renormalisation, and the coefficient of the logarithm is the only part that survives a change of scheme. That is why every effective-potential article in the corpus quotes a coefficient of $\rho^{4}\ln\rho^{2}$ and none quotes a constant.
+with one factor of $1/64\pi^{2}$ per real bosonic degree of freedom, minus one per fermionic one. The $\tfrac{1}{64\pi^{2}}$ is the constant-field value of $\tfrac12\int d^{4}k_{E}\,\ln(k_{E}^{2}+m^{2})$; the $-\tfrac32$ is the scheme's, absorbed into $\mu$ by a finite renormalisation, and the coefficient of the logarithm is the only part that survives a change of scheme. That is why every effective-potential article in the corpus quotes a coefficient of $\rho^{4}\ln\rho^{2}$ and none quotes a constant.
 
 
 **Three assumptions, each named.** The background is constant, so the result is a potential and not an action. Only the scalar has a background. The expansion is one loop in $\frac{1}{2\pi}$.
@@ -312,7 +312,7 @@ The contribution follows from the master formula with the fermionic sign and the
 
 $$
 
-V_{1}^{f}=-\frac{4}{64\pi^{2}}\,4\,m^{4}\ln\frac{m^{2}}{\mu^{2}}
+V_{1,f}=-\frac{4}{64\pi^{2}}\,4\,m^{4}\ln\frac{m^{2}}{\mu^{2}}
 
 =-\frac{\rho^{4}}{64\pi^{2}}\,y^{4}\ln\frac{\rho^{2}}{\mu^{2}},
 

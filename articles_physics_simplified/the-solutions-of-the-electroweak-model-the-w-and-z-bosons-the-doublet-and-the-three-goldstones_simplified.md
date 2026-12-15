@@ -1,21 +1,24 @@
 # __The Solutions of the Electroweak Model: The $W$ and $Z$ Bosons, the Doublet and the Three Goldstones__ (simplified)
 
+**Coupling convention.** The corpus unrationalized charges satisfy $e^2=\alpha_u$ and $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$; the rationalized amplitude couplings used in the mass, decay, vertex and gauge-self-interaction displays are $\hat e=2\sqrt2\pi e$, $\hat g=2\sqrt2\pi g$, $\hat g_{\mathrm Y}=2\sqrt2\pi g_{\mathrm Y}$, so $\hat e=\hat g\sin\theta_W=\hat g_{\mathrm Y}\cos\theta_W$.
+
+
 ----> <a href="../articles_physics/the-solutions-of-the-electroweak-model-the-w-and-z-bosons-the-doublet-and-the-three-goldstones.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** The classical solutions are plane waves for the massive $W^\pm$ and $Z$, Maxwell waves for the massless photon, the constant vacuum doublet plus one physical Higgs and three Goldstones, and fermion plane waves; there is no colour solution.
+**Claim.** The classical solutions are plane waves for the massive $W_{\pm}$ and $Z$, Maxwell waves for the massless photon, the constant vacuum doublet plus one physical Higgs and three Goldstones, and fermion plane waves; there is no colour solution.
 
 ## The Load-Bearing Ideas
 
-1. **Massive vectors:** $(\Box+M_W^2)W^\pm=0$ and $(\Box+M_Z^2)Z=0$ with transversality conditions, three polarisations each.
+1. **Massive vectors:** $(\Box+M_W^2)W_{\pm}=0$ and $(\Box+M_Z^2)Z=0$ with transversality conditions, three polarisations each.
 2. **Photon:** $\Box A=0$ with two transverse polarisations and zero mass.
 3. **Scalar:** the vacuum sits at $H^\dagger H=v^2/2$; the fluctuation $h$ obeys $(\Box+m_h^2)h=0$ with $m_h^2=2\lambda v^2$, while three Goldstones are massless and eaten.
-4. **Counting:** three massive polarisations each for $W^+,W^-,Z$ plus two for the photon plus one for $h$ gives $12$; there are $3$ Goldstones, equal to the broken generators.
+4. **Counting:** three massive polarisations each for $W_{+},W_{-},Z$ plus two for the photon plus one for $h$ gives $12$; there are $3$ Goldstones, equal to the broken generators.
 5. **Fermions and colour:** fermion plane waves have masses $m_f=y_fv/\sqrt2$; quarks appear in three degenerate copies; no colour field or colour soliton exists.
 
 ## Preserved Numbers and Qualifications
 
-There are $4$ vector fields ($W^\pm,Z,A$), $1$ physical scalar, $3$ Goldstones, and $12$ fermion species with colour multiplicity three on quarks. $M_A=0$; $M_W=gv/2$; $M_Z=M_W/\cos\theta_W$; $m_h^2=2\lambda v^2$. The sphaleron is a classical saddle of the same equations, not an additional field.
+There are $4$ vector fields ($W_{\pm},Z,A$), $1$ physical scalar, $3$ Goldstones, and $12$ fermion species with colour multiplicity three on quarks. $M_A=0$; $M_W=\hat g\,v/2$; $M_Z=M_W/\cos\theta_W$; $m_h^2=2\lambda v^2$. The sphaleron is a classical saddle of the same equations, not an additional field.
 
 ## Worked Numbers and Relations
 The following relations are the exact ones preserved from the full article; they introduce no new claim and no rounded value.
@@ -25,8 +28,8 @@ The following relations are the exact ones preserved from the full article; they
 | gauge content | four connections $W_{1},W_{2},W_{3},B$; twelve species; one doublet |
 | colour | multiplicity $3$ on quark sums only; no colour connection |
 | parameter count | $17=4+9+4$ in the broken basis |
-| Three massive vector families ($W^\pm$ counts as one charged pair) plus the massless photon: $3\times3+2=11$ polarisations, plus one scalar = $12$. | preserved relation |
-| Transversality: $\partial_{\mu} W^\pm_\mu=\partial_{\mu} Z_\mu=\partial_{\mu} A_\mu=0$ on shell. | preserved relation |
+| Three massive vector families ($W_{\pm}$ counts as one charged pair) plus the massless photon: $3\times3+2=11$ polarisations, plus one scalar = $12$. | preserved relation |
+| Transversality: $\partial_{\mu} W_{\pm,\mu}=\partial_{\mu} Z_\mu=\partial_{\mu} A_\mu=0$ on shell. | preserved relation |
 | Scalar equations: $m_h^2=2\lambda v^2$; three massless Goldstones eaten. | preserved relation |
 
 The qualifications are the same as in the full article: colour is not gauged, the dimension-four cut excludes higher-dimensional operators, the Standard Model parent is not edited, and the numerical values of the parameters are inputs rather than predictions.
@@ -42,7 +45,7 @@ The massive electroweak bosons obey Proca equations with three polarisations eac
 
 ## One-Sentence Version
 
-The solutions are massive $W^\pm$ and $Z$ Proca waves, a massless photon, a vacuum doublet with one Higgs and three eaten Goldstones, and fermion waves with nine masses and massless neutrinos, with no colour solution.
+The solutions are massive $W_{\pm}$ and $Z$ Proca waves, a massless photon, a vacuum doublet with one Higgs and three eaten Goldstones, and fermion waves with nine masses and massless neutrinos, with no colour solution.
 
 ## What This Simplification Omits
 

@@ -23,7 +23,7 @@ The cut is a stability condition as well as a bookkeeping rule: raising the conn
 
 We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 
-And the cut's error has no value: the neglected term is $(E/\Lambda)^2$, and $\Lambda$ is not a parameter of the phase, the corner asserting only $\Lambda>M_X$. The two evaluations that exist, $3.6\times10^{-28}$ at $M_P$ and $1$ at $M_X$, are quoted with the second excluded, so the apparatus section cannot carry a numerical error bar either.
+And the cut's error has no value: the neglected term is $(E/\Lambda)^2$, and $\Lambda$ is not a parameter of the phase, the corner asserting only $\Lambda>M_X$. The two evaluations that exist, $5.8\times10^{-29}$ at $m_P$ and $1$ at $M_X$, are quoted with the second excluded, so the apparatus section cannot carry a numerical error bar either.
 
 ### 3. Why the section is not empty
 

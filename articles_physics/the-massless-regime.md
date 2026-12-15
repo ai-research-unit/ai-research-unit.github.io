@@ -411,8 +411,8 @@ The menu calls the stratum's writing one-term, and the algebra says two-term wit
 The diagonal matrix is diagonal and singular.
 
 $$
-\mathsf M^{Q}=\begin{pmatrix}\digamma_{\mathrm{scl}}&0\\0&0\end{pmatrix},\qquad
-\operatorname{rank}\mathsf M^{Q}=1 .
+\mathsf M_{Q}=\begin{pmatrix}\digamma_{\mathrm{scl}}&0\\0&0\end{pmatrix},\qquad
+\operatorname{rank}\mathsf M_{Q}=1 .
 $$
 
 So the element and its diagonal matrix have the same rank. An element of the stratum is rank one, its diagonal matrix is rank one, and its two one-sided operators are rank two: the rank doubles on each side because multiplication acts on a four-dimensional space instead of a two-dimensional one.
@@ -973,7 +973,7 @@ The two mixed strata fail in opposite descriptions. The previous one keeps the m
 | $\tilde\Pi_{\mathrm{id}}'=e_t-\tilde\Pi_{\mathrm{id}}$ | its complement, the idempotent of the zero eigenvalue |
 | $\vec\zeta=\vec Q/Q_t$ | the root of $+1$ attached to the direction, $\vec\zeta^{2}=e_t$ |
 | $e_+=\tilde\Pi_{\mathrm{id}},\ e_-=\tilde\Pi_{\mathrm{id}}'$ | the two spectral idempotents |
-| $\mathsf M^{Q}=\operatorname{diag}(\digamma_{\mathrm{scl}},0)$ | the diagonal form of the element |
+| $\mathsf M_{Q}=\operatorname{diag}(\digamma_{\mathrm{scl}},0)$ | the diagonal form of the element |
 | $L_{\tilde Q}^{2}=\digamma_{\mathrm{scl}} L_{\tilde Q}$ | the one-sided operators are scaled projections |
 | $\ker L_{\tilde Q},\ \ker R_{\tilde Q}$ | the two annihilator planes, meeting in $\mathbb{C}\tilde\Pi_{\mathrm{id}}'$ |
 | $S_\pm=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}$ | the spinor spaces, minimal left ideals, entirely null |

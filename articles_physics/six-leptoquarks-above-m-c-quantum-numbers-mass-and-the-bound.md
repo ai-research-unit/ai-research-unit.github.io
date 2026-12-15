@@ -1,5 +1,10 @@
 # __Six Leptoquarks Above $M_{\mathrm{VR}}$: Quantum Numbers, the Mass Ratio, and the Bound From $K_L\to\mu e$__
 
+**Coupling convention.** The corpus unrationalized charges satisfy $e^2=\alpha_u$ and $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$. The rationalized amplitude couplings used in the mass, decay, vertex and gauge-self-interaction displays are $\hat e=2\sqrt2\pi e$, $\hat g=2\sqrt2\pi g$, $\hat g_{\mathrm Y}=2\sqrt2\pi g_{\mathrm Y}$, with $\hat e=\hat g\sin\theta_W=\hat g_{\mathrm Y}\cos\theta_W$. At $M_Z$: $e=0.03527$, $g=0.07335$, $g_{\mathrm Y}=0.04022$ and $\hat e=0.31339$, $\hat g=0.65174$, $\hat g_{\mathrm Y}=0.35742$.
+
+**Model coupling normalization.** The primordial and left–right model couplings $g_4$, $g_L$ and $g_R$ are rationalized amplitude gauge couplings, with $\alpha_i=g_i^{2}/(4\pi)$ (the same convention as QCD's $\alpha_s=g_s^{2}/(4\pi)$). They are distinct from the corpus unrationalized electromagnetic charge symbols $e,g,g_{\mathrm Y}$ and therefore do not take the hat used in the Standard Model amplitude conversion; every mass display using $g_4$, $g_L$ or $g_R$ is already in this model amplitude normalization.
+
+
 ----> <a href="../articles_physics_simplified/six-leptoquarks-above-m-c-quantum-numbers-mass-and-the-bound_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
@@ -162,7 +167,7 @@ Descending, $250>233>68.2$, and the factor $3.41$ sits between the last two.
 
 **The temptation.** A leptoquark converts quarks into leptons, so three of them destroy a proton. If the operator were dimension six, the bound would be a thousand times stronger than the flavour bound and the model would be dead.
 
-**The counting.** Each vertex converts one quark into one lepton, so $\Delta B=\pm\tfrac13$; a proton has $B=1$ and $e^{+}\pi_{0}$ has $B=0$; destroying the proton therefore needs three vertices, and three vertices make a dimension-nine operator:
+**The counting.** Each vertex converts one quark into one lepton, so $\Delta B=\pm\tfrac13$; a proton has $B=1$ and $e_{+}\pi_{0}$ has $B=0$; destroying the proton therefore needs three vertices, and three vertices make a dimension-nine operator:
 
 $$
 \mathcal O_9\sim\frac{1}{M_X^{5}}\,q^{3}\ell^{3},
@@ -170,7 +175,7 @@ $$
 \Gamma\propto\frac{m_p^{11}}{M_X^{10}} .
 $$
 
-Six extra powers on the rate, and they are the whole of the model's survival. The two-body mode $p\to e^{+}\pi_{0}$ has no connection contribution at any order, because its final state is two quarks and a lepton while the sector supplies one quark-to-lepton conversion at a time. The channel to look for is $p\to e^{+}e^{+}e^{-}$, and it is far below reach.
+Six extra powers on the rate, and they are the whole of the model's survival. The two-body mode $p\to e_{+}\pi_{0}$ has no connection contribution at any order, because its final state is two quarks and a lepton while the sector supplies one quark-to-lepton conversion at a time. The channel to look for is $p\to e_{+}e_{+}e_{-}$, and it is far below reach.
 
 The one field that would change it. An antitriplet coupling to two quarks — a diquark — gives dimension six from a single exchange. **The fifteen does not contain one**: its triplet carries $B-L=\pm\tfrac43$ and a $qq$ pair carries $+\tfrac23$, so the coupling violates the local $B-L$. A $(\mathbf{6},\mathbf1,\mathbf1)$ scalar would supply it, and the frame has none. Add one and the bound becomes
 

@@ -55,7 +55,7 @@ The $S$-matrix element is $S_{fi}=\delta_{fi}+(2\pi)^4\delta^4(P_f-P_i)\,i\mathc
 
 Because the group is a direct product and $Q$ is central in colour, every amplitude factorises:
 $$
-\mathcal M = \mathcal M^{\mathrm{Lor/spec}} \times \mathcal C_{\mathrm{colour}} \times \mathcal Q_{\mathrm{charge}},
+\mathcal M = \mathcal M_{\mathrm{Lor/spec}} \times \mathcal C_{\mathrm{colour}} \times \mathcal Q_{\mathrm{charge}},
 $$
 where $\mathcal C_{\mathrm{colour}}$ is a product of $T_{a}$'s and $f_{abc}$'s contracted or traced, and $\mathcal Q_{\mathrm{charge}}$ is a product of the species' charges and $e$'s (and $g_s$'s for gluon vertices).
 
@@ -89,7 +89,7 @@ $$
 $$
 The factor $4\sqrt{\cdots}$ is the flux; $\overline{|\mathcal M|^2}$ is the spin- and colour-averaged squared amplitude summed over final colours and spins. The phase-space integral is Lorentz invariant.
 
-**Example: $e^+e^-\to\mu^+\mu^-$.** Only the photon $s$-channel diagram contributes, with $\mathcal M=i e^2Q_eQ_\mu\,\sum_\mu\varepsilon_\mu\bar v\mathbf{g}_\mu u\,\bar u\mathbf{g}_\mu v/s$. Its spin-averaged square in the massless limit is
+**Example: $e_{+}e_{-}\to\mu_{+}\mu_{-}$.** Only the photon $s$-channel diagram contributes, with $\mathcal M=i e^2Q_eQ_\mu\,\sum_\mu\varepsilon_\mu\bar v\mathbf{g}_\mu u\,\bar u\mathbf{g}_\mu v/s$. Its spin-averaged square in the massless limit is
 $$
 \overline{|\mathcal M|^2}=2e^4\frac{t^2+u^2}{s^2}=e^4(1+\cos^2\theta),
 $$
@@ -100,9 +100,9 @@ $$
 $$
 No colour factor appears because both species are colour singlets.
 
-**Example: $e^+e^-\to q\bar q$.** The same photon diagram with $Q_\mu\to Q_f$ and an extra colour sum over final states:
+**Example: $e_{+}e_{-}\to q\bar q$.** The same photon diagram with $Q_\mu\to Q_f$ and an extra colour sum over final states:
 $$
-R=\frac{\sigma(e^+e^-\to q\bar q)}{\sigma(e^+e^-\to\mu^+\mu^-)}=N_cQ_f^2=3Q_f^2.
+R=\frac{\sigma(e_{+}e_{-}\to q\bar q)}{\sigma(e_{+}e_{-}\to\mu_{+}\mu_{-})}=N_cQ_f^2=3Q_f^2.
 $$
 Summing over flavours gives the $R$-ratio of the previous application article.
 
@@ -114,7 +114,7 @@ Summing over flavours gives the $R$-ratio of the previous application article.
 
 **Trace checks.** $\mathrm{Tr}(T_{a})=0$ (no mixed kinematic gluon–photon vertex); $\mathrm{Tr}(T_{a}T_{b})=\tfrac12\delta_{ab}$ (gluon vacuum polarisation colour factor); $\sum_fQ_f=2$ and $\sum_fN_cQ_f^2=4$ for the six quarks; $\sum_\alpha Q_\alpha^{2}=3$; total charge sum of squares $4+3+1=8$ with $N_c=3$ included.
 
-**Cross-section limit.** $e^+e^-\to\mu^+\mu^-$ gives $\sigma=16\pi^3\alpha_u^2/(3s)$; the photon propagator and vertex normalisation are consistent with [The Feynman Rules of Electrodynamics](../articles_physics/the-qed-feynman-rules-two-propagators-the-vertex-and-the-tree-amplitudes.html).
+**Cross-section limit.** $e_{+}e_{-}\to\mu_{+}\mu_{-}$ gives $\sigma=16\pi^3\alpha_u^2/(3s)$; the photon propagator and vertex normalisation are consistent with [The Feynman Rules of Electrodynamics](../articles_physics/the-qed-feynman-rules-two-propagators-the-vertex-and-the-tree-amplitudes.html).
 
 **Absence checks.** No $W/Z$ or neutrino initial state; no scalar exchange; no ghost external state; no CKM factor.
 

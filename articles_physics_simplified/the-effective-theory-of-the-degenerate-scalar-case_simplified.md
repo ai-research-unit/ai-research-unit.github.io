@@ -12,7 +12,7 @@ B_{\lambda}=\frac{\mu_{\Xi}}{4\pi^{2}}\Bigl(\ln\frac{\mu_{\Xi}}{\mu^{2}}-1\Bigr)
 $$
 
 which is the mass split and, divided by $4=\operatorname{tr}\mathbb 1$, a generated trace mass
-$\mu_{s}^{\lambda}$. The gauge sector splits the two blocks too, by $4g_{4}^{2}$ times the parent's coefficient,
+$\mu_{s,\lambda}$. The gauge sector splits the two blocks too, by $4g_{4}^{2}$ times the parent's coefficient,
 so the accidental $\mathrm{O}(16)$ does not survive untuned.
 
 ## The Load-Bearing Ideas

@@ -1,4 +1,9 @@
 # __The Electroweak Pair in the Biquaternion Framework: The Quotient and the Parity Lock__
+**Charge convention.** Charges are dimensionless Original Planck charges with $\epsilon_0=1$; the elementary charge magnitude is $e^{2}=\alpha_u=1/861.023$, the Coulomb potential is $e/r$, the force is $e_1e_2/r^2$, and the electron carries $-e$. The charge/coupling letter $q$ is signed as stated on the page: $q=Qe$ where the page uses the electric-charge sign, and $q=-Qe$ where it uses the opposite coupling sign.
+
+
+**Coupling convention.** The corpus unrationalized charges satisfy $e^2=\alpha_u$ and $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$. The rationalized amplitude couplings used in the mass, decay, vertex and gauge-self-interaction displays are $\hat e=2\sqrt2\pi e$, $\hat g=2\sqrt2\pi g$, $\hat g_{\mathrm Y}=2\sqrt2\pi g_{\mathrm Y}$, with $\hat e=\hat g\sin\theta_W=\hat g_{\mathrm Y}\cos\theta_W$. At $M_Z$: $e=0.03527$, $g=0.07335$, $g_{\mathrm Y}=0.04022$ and $\hat e=0.31339$, $\hat g=0.65174$, $\hat g_{\mathrm Y}=0.35742$.
+
 
 ----> <a href="../articles_physics_simplified/the-electroweak-pair-in-the-biquaternion-framework-the-quotient-and-the-parity-lock_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
@@ -24,11 +29,11 @@ $$
 
 of real dimension $1+3=4$. That is $\mathfrak{u}(1)\oplus\mathfrak{su}(2)=\mathfrak{u}(2)$, which is the algebra of the electroweak pair and the algebra of $\mathrm{U}(2)$. *Non-Abelian Connections in Biquaternionic Form* builds the full machinery on the compact factor: the adjoint connection law, the curvature with its commutator term, the Bianchi identity, and the invariant Yang–Mills density.
 
-The match is exact and it stops at the algebra. Both factors are ideals, so each carries its own coupling and its own kinetic term. That is what the pair needs: two coupling constants, $\kappa$ on the compact factor and $ϙ$ on the centre, each free and neither fixed by the algebra. A direct sum of ideals with two independent coefficients is a two-parameter connection theory, and this is the framework's.
+The match is exact and it stops at the algebra. Both factors are ideals, so each carries its own coupling and its own kinetic term. That is what the pair needs: two coupling constants, $\kappa$ on the compact factor and $q$ on the centre, each free and neither fixed by the algebra. A direct sum of ideals with two independent coefficients is a two-parameter connection theory, and this is the framework's.
 
 **The quotient, stated as a quotient of groups and not of algebras.** The algebra splits as a direct sum of ideals, but the **group** does not split as a product: the compact factor is $SU(2)$, $\mathrm{SU}(2)=S^3$, and the centre contributes $S^1$, and the two share the two points $\pm e_t$. The group of the construction is therefore $(\mathrm{SU}(2)\times S^1)/\{\pm e_t\}$, which is $\mathrm{U}(2)$. The **parity lock** then has a group-theoretic source rather than an assumed one: the label $q$ of a field is its character under the centre and the spin $j$ is its character under the rotor; identifying $-\tilde u$ with $+\tilde u$ is a half-turn on the rotor and a full turn on the centre, and the two labels therefore satisfy $q\equiv2j \pmod 2$. The kernel of the covering $\mathrm{Spin}(3)\to SO(3)$ is the whole content. The operator vocabulary is fixed in [Representation Is a Function of Spin](representation-is-a-function-of-spin.html).
 
-What the algebra does not carry is the representation. The abelian factor acts by left multiplication by a central element, hence as a scalar on every element, hence with one charge for all components; the compact factor acts by left multiplication by a unit quaternion, hence identically on the two values of the chirality. Both are vector-like. *Representation Is a Function of Spin* states the general form of this: the symmetry group is the spin group, so the representation is read from the carrier and not chosen, and the carrier's three rows match the model in exactly one. *Chiral Fermions in the Biquaternion Framework* states the consequence for the two letters: a chiral action needs $ϙ_L\ne ϙ_R$ and a non-central charge, so it is not supplied by the algebra's own minimal coupling. **The sign of the left action.** A left multiplier is an element of the algebra, and the algebra covers the rotation group twice: the rotor that returns a frame after a full turn is $-e_t$ on a field multiplied on the left, $\tilde u(\theta+2\pi)=-\tilde u(\theta)$, so the frame returns after $2\pi$ and the field after $4\pi$. The sign is the double cover, a property of the carrier and not of this equation (*The Classical Origin of $g-2$ in Biquaternionic Form*, §*The Algebraic Factor Two*).
+What the algebra does not carry is the representation. The abelian factor acts by left multiplication by a central element, hence as a scalar on every element, hence with one charge for all components; the compact factor acts by left multiplication by a unit quaternion, hence identically on the two values of the chirality. Both are vector-like. *Representation Is a Function of Spin* states the general form of this: the symmetry group is the spin group, so the representation is read from the carrier and not chosen, and the carrier's three rows match the model in exactly one. *Chiral Fermions in the Biquaternion Framework* states the consequence for the two letters: a chiral action needs $q_L\ne q_R$ and a non-central charge, so it is not supplied by the algebra's own minimal coupling. **The sign of the left action.** A left multiplier is an element of the algebra, and the algebra covers the rotation group twice: the rotor that returns a frame after a full turn is $-e_t$ on a field multiplied on the left, $\tilde u(\theta+2\pi)=-\tilde u(\theta)$, so the frame returns after $2\pi$ and the field after $4\pi$. The sign is the double cover, a property of the carrier and not of this equation (*The Classical Origin of $g-2$ in Biquaternionic Form*, §*The Algebraic Factor Two*).
 
 ## The Group Is Not the Pair's Group
 
@@ -76,7 +81,7 @@ What the check does not do. It does not derive the values. The step six is chose
 
 ## The Two Couplings and the Missing Angle
 
-**Two parameters, no relation.** The algebra gives each factor its own coefficient: $\kappa$ on the compact factor, $ϙ$ on the centre. Both are free, neither is fixed by the algebra, and the algebra supplies no relation between them. A relation is what a mixing angle is. With $g$ and $g_{\mathrm Y}$ the two couplings,
+**Two parameters, no relation.** The algebra gives each factor its own coefficient: $\kappa$ on the compact factor, $q$ on the centre. Both are free, neither is fixed by the algebra, and the algebra supplies no relation between them. A relation is what a mixing angle is. With $g$ and $g_{\mathrm Y}$ the two couplings,
 
 $$
 \tan\theta_W=\frac{g_{\mathrm Y}}{g},\qquad e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W,\qquad Q_{\mathrm{em}}=T_3+Y,
@@ -127,7 +132,7 @@ The framework shares the Lie algebra of the electroweak pair, $\mathfrak{u}(2)=\
 | $q$ | integer central charge, the label of the abelian factor |
 | $j$ | spin label of the $\mathrm{SU}(2)$ factor; $2j$ its parity |
 | $q\equiv 2j\pmod 2$ | the parity lock on a $\mathrm{U}(2)$ multiplet |
-| $\kappa$, $ϙ$ | the two connection couplings, on the compact factor and on the centre |
+| $\kappa$, $q$ | the two connection couplings, on the compact factor and on the centre |
 | $T_3$, $Y$, $Q=T_3+Y$ | weak isospin, hypercharge, electric charge (standard notation) |
 | $\tan\theta_W=g_{\mathrm Y}/g$ | the mixing angle, a ratio of the two couplings |
 

@@ -9,7 +9,7 @@ A **chiral medium** responds to an electric excitation with a magnetic polarisat
 
 The companion article *Electromagnetism in Media: The Local Complex Structure at Work* treats a medium through its two ordinary parameters, the permittivity $\epsilon$ and the permeability $\mu$, and leaves the constitutive relations $\vec D=\epsilon\vec E$, $\vec B=\mu\vec H$ untouched. A chiral medium needs a third parameter. This article records the **quaternionic reformulation of the time-harmonic Maxwell system for a chiral medium** given by V. V. Kravchenko and H. Oviedo [2003], and the applications they draw from it: integral representations for the fields, a complete solution of the **extendability problem**, the electromagnetic **energy balance**, and solutions in an **inhomogeneous, slowly changing** (stratified) chiral medium.
 
-The reformulation is a diagonalisation. Two complex quaternionic combinations of the fields are formed, one for each circular polarisation, and each satisfies a **first-order quaternionic equation of Beltrami type** whose constant is one of the two chiral wavenumbers. The value of writing the equations quaternionically rather than as the ordinary vector Beltrami equations $\mathrm{rot}\,Ξ=2\pi\nu_{\Phi}^-Ξ$ and $\mathrm{rot}\,\tilde{Ξ}=-2\pi\nu_{\Phi}^+\tilde{Ξ}$ is that the quaternionic equations carry the whole spatial function theory — the Borel–Pompeiu formula, the Cauchy integral formula and the Plemelj–Sokhotski formulas — and the authors use exactly that theory to obtain the integral representations and the extendability theorem.
+The reformulation is a diagonalisation. Two complex quaternionic combinations of the fields are formed, one for each circular polarisation, and each satisfies a **first-order quaternionic equation of Beltrami type** whose constant is one of the two chiral wavenumbers. The value of writing the equations quaternionically rather than as the ordinary vector Beltrami equations $\mathrm{rot}\,Ξ=2\pi\nu_{\Phi,-}Ξ$ and $\mathrm{rot}\,\tilde{Ξ}=-2\pi\nu_{\Phi,+}\tilde{Ξ}$ is that the quaternionic equations carry the whole spatial function theory — the Borel–Pompeiu formula, the Cauchy integral formula and the Plemelj–Sokhotski formulas — and the authors use exactly that theory to obtain the integral representations and the extendability theorem.
 
 **A word on the word.** In this series *chiral* usually names a property of a fermion: the inequivalence of the left- and right-handed components of a spinor, the subject of *Chiral Fermions in the Biquaternion Framework*. Here it names a property of a material medium — an electric–magnetic cross-response. The two senses are unrelated, and the word is disambiguated here once and not again.
 
@@ -90,18 +90,18 @@ $$
 inverse to $\vec{\mathcal E}=\tfrac12(Ξ+\tilde{Ξ})$, $\vec{\mathcal H}=\tfrac12(Ξ-\tilde{Ξ})/i$. For real fields the two are complex conjugates, $\tilde{Ξ}=Ξ^{*}$; they are the *left-* and *right-handed* halves of the field in the sense of circular polarisation, not the values of a spinor of the companion article on chiral fermions. Applying $D_3=\sum_{\imath}\vec e_{\imath}\partial/\partial R_{\imath}$ and using $D_3f=-\mathrm{div}\,\vec f+\mathrm{rot}\,\vec f$ on a pure vector, the cross terms close and the equations $(12)$ become
 
 $$
-\Bigl(D_3-2\pi\nu_{\Phi}^-\Bigr)Ξ=\frac{i}{2\pi\nu_{\Phi}}\bigl(2\pi\nu_{\Phi}^-\,\vec j_{\mathrm n}+\mathrm{div}\,\vec j_{\mathrm n}\bigr),
+\Bigl(D_3-2\pi\nu_{\Phi,-}\Bigr)Ξ=\frac{i}{2\pi\nu_{\Phi}}\bigl(2\pi\nu_{\Phi,-}\,\vec j_{\mathrm n}+\mathrm{div}\,\vec j_{\mathrm n}\bigr),
 \qquad
-\Bigl(D_3+2\pi\nu_{\Phi}^+\Bigr)\tilde{Ξ}=-\frac{i}{2\pi\nu_{\Phi}}\bigl(2\pi\nu_{\Phi}^+\,\vec j_{\mathrm n}-\mathrm{div}\,\vec j_{\mathrm n}\bigr),
+\Bigl(D_3+2\pi\nu_{\Phi,+}\Bigr)\tilde{Ξ}=-\frac{i}{2\pi\nu_{\Phi}}\bigl(2\pi\nu_{\Phi,+}\,\vec j_{\mathrm n}-\mathrm{div}\,\vec j_{\mathrm n}\bigr),
 \tag{18}
 $$
 
 with
 
 $$
-\boxed{\;\nu_{\Phi}^+=\frac{\nu_{\Phi}}{1+\nu_{\Phi}\beta},
+\boxed{\;\nu_{\Phi,+}=\frac{\nu_{\Phi}}{1+\nu_{\Phi}\beta},
 \qquad
-\nu_{\Phi}^-=\frac{\nu_{\Phi}}{1-\nu_{\Phi}\beta}\;}.
+\nu_{\Phi,-}=\frac{\nu_{\Phi}}{1-\nu_{\Phi}\beta}\;}.
 \tag{17}
 $$
 
@@ -112,20 +112,20 @@ D_3Ξ=-\mathrm{div}\,\vec{\mathcal E}+\mathrm{rot}\,\vec{\mathcal E}+i\,\mathrm{
 =2\pi\nu_{\Phi}Ξ+2\pi\nu_{\Phi}\beta\bigl(\mathrm{rot}\,\vec{\mathcal E}+i\,\mathrm{rot}\,\vec{\mathcal H}\bigr)+i\vec j_{\mathrm n}-\mathrm{div}\,\vec{\mathcal E},
 $$
 
-and the bracket is $D_3Ξ+\mathrm{div}\,\vec{\mathcal E}$. Collecting the $D_3Ξ$ terms gives $(D_3-2\pi\nu_{\Phi}^-)Ξ=i\vec j_{\mathrm n}/(1-2\pi\nu_{\Phi}\beta)-\mathrm{div}\,\vec{\mathcal E}$, and the continuity identity of the preceding section, $\mathrm{div}\,\vec{\mathcal E}=-(i/2\pi\nu_{\Phi})\,\mathrm{div}\,\vec j_{\mathrm n}$, turns the right-hand side into the first of equations $(18)$. The second follows by the same computation with $i\to-i$, which exchanges $\nu_{\Phi}^+$ and $\nu_{\Phi}^-$ and reverses the signs.
+and the bracket is $D_3Ξ+\mathrm{div}\,\vec{\mathcal E}$. Collecting the $D_3Ξ$ terms gives $(D_3-2\pi\nu_{\Phi,-})Ξ=i\vec j_{\mathrm n}/(1-2\pi\nu_{\Phi}\beta)-\mathrm{div}\,\vec{\mathcal E}$, and the continuity identity of the preceding section, $\mathrm{div}\,\vec{\mathcal E}=-(i/2\pi\nu_{\Phi})\,\mathrm{div}\,\vec j_{\mathrm n}$, turns the right-hand side into the first of equations $(18)$. The second follows by the same computation with $i\to-i$, which exchanges $\nu_{\Phi,+}$ and $\nu_{\Phi,-}$ and reverses the signs.
 
 ### The sourceless system
 
 In the absence of charges and currents, $\rho=0$ and $\vec j_{\mathrm n}=0$, and $(18)$ reduces to the **diagonal** system
 
 $$
-\boxed{\;\bigl(D_3-2\pi\nu_{\Phi}^-\bigr)Ξ=0,
+\boxed{\;\bigl(D_3-2\pi\nu_{\Phi,-}\bigr)Ξ=0,
 \qquad
-\bigl(D_3+2\pi\nu_{\Phi}^+\bigr)\tilde{Ξ}=0\;}.
+\bigl(D_3+2\pi\nu_{\Phi,+}\bigr)\tilde{Ξ}=0\;}.
 \tag{20}
 $$
 
-Each equation is first order, scalar-shifted, and involves only one of the two combinations. Written in vectors, $(20)$ is the pair of **Beltrami** equations $\mathrm{rot}\,Ξ-2\pi\nu_{\Phi}^-Ξ=0$ and $\mathrm{rot}\,\tilde{Ξ}+2\pi\nu_{\Phi}^+\tilde{Ξ}=0$; purely vectorial solutions of $(D_3+\alpha)\vec f=0$ are the Beltrami fields, also called force-free fields. The reformulation is the procedure the authors call the **Bohren transformation** [Lakhtakia, Varadan and Varadan 1989]. Their point is not the vector form, which is classical, but that the quaternionic form $(20)$ is an equation of a type whose solutions carry a complete function theory, and that the results of the next sections are not reachable within three-dimensional vector calculus.
+Each equation is first order, scalar-shifted, and involves only one of the two combinations. Written in vectors, $(20)$ is the pair of **Beltrami** equations $\mathrm{rot}\,Ξ-2\pi\nu_{\Phi,-}Ξ=0$ and $\mathrm{rot}\,\tilde{Ξ}+2\pi\nu_{\Phi,+}\tilde{Ξ}=0$; purely vectorial solutions of $(D_3+\alpha)\vec f=0$ are the Beltrami fields, also called force-free fields. The reformulation is the procedure the authors call the **Bohren transformation** [Lakhtakia, Varadan and Varadan 1989]. Their point is not the vector form, which is classical, but that the quaternionic form $(20)$ is an equation of a type whose solutions carry a complete function theory, and that the results of the next sections are not reachable within three-dimensional vector calculus.
 
 **A bridge to the field-strength biquaternion.** The combination $Ξ$ is, up to a constant, the object the rest of the series calls the field strength. Let $\vec E,\vec H$ be the physical fields, $\vec{\mathcal E}=\vec E$ and $\vec{\mathcal H}=Z\vec H$ the normalised ones entering $Ξ$, and $\tilde F=i\vec E-c\vec B=i\vec E-Z\vec H$ the field strength of the rest of the series. Then
 
@@ -137,28 +137,28 @@ the two expressions agreeing because $\tilde F$ is a pure vector and $\tilde F^{
 
 ## Two Wavenumbers and Optical Activity
 
-At $\beta=0$ the two constants $(17)$ coincide, $\nu_{\Phi}^+=\nu_{\Phi}^-=\nu_{\Phi}$, the two equations $(20)$ are the same equation, and the diagonalisation reduces to the ordinary electromagnetic split of the field into its two circularly polarised halves. At $\beta\neq0$ they separate, and the separation is the physics. The three combinations worth recording are
+At $\beta=0$ the two constants $(17)$ coincide, $\nu_{\Phi,+}=\nu_{\Phi,-}=\nu_{\Phi}$, the two equations $(20)$ are the same equation, and the diagonalisation reduces to the ordinary electromagnetic split of the field into its two circularly polarised halves. At $\beta\neq0$ they separate, and the separation is the physics. The three combinations worth recording are
 
 $$
-\nu_{\Phi}^+\nu_{\Phi}^-=\frac{\nu_{\Phi}^2}{1-\nu_{\Phi}^2\beta^2},
+\nu_{\Phi,+}\nu_{\Phi,-}=\frac{\nu_{\Phi}^2}{1-\nu_{\Phi}^2\beta^2},
 \qquad
-\nu_{\Phi}^--\nu_{\Phi}^+=\frac{2\nu_{\Phi}^2\beta}{1-\nu_{\Phi}^2\beta^2},
+\nu_{\Phi,-}-\nu_{\Phi,+}=\frac{2\nu_{\Phi}^2\beta}{1-\nu_{\Phi}^2\beta^2},
 \qquad
-\nu_{\Phi}^++\nu_{\Phi}^-=\frac{2\nu_{\Phi}}{1-\nu_{\Phi}^2\beta^2}.
+\nu_{\Phi,+}+\nu_{\Phi,-}=\frac{2\nu_{\Phi}}{1-\nu_{\Phi}^2\beta^2}.
 $$
 
-The difference $\nu_{\Phi}^--\nu_{\Phi}^+$ is the **optical activity**. A plane wave of either combination has the Beltrami form: an amplitude perpendicular to the wave vector with a circular polarisation. For the two amplitudes $Ξ_0=\tilde{Ξ}_{0}=\vec u_x+i\vec u_y$, with $\vec u_x,\vec u_y,\vec u_\Phi$ a right-handed triad, the combinations
+The difference $\nu_{\Phi,-}-\nu_{\Phi,+}$ is the **optical activity**. A plane wave of either combination has the Beltrami form: an amplitude perpendicular to the wave vector with a circular polarisation. For the two amplitudes $Ξ_0=\tilde{Ξ}_{0}=\vec u_x+i\vec u_y$, with $\vec u_x,\vec u_y,\vec u_\Phi$ a right-handed triad, the combinations
 
 $$
-Ξ=Ξ_0\,\exp(\,ik_\Phi^-\vec u_\Phi\cdot(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z)),
+Ξ=Ξ_0\,\exp(\,ik_{\Phi,-}\vec u_\Phi\cdot(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z)),
 \qquad
-\tilde{Ξ}=\tilde{Ξ}_{0}\,\exp(-ik_\Phi^+\vec u_\Phi\cdot(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z)),
+\tilde{Ξ}=\tilde{Ξ}_{0}\,\exp(-ik_{\Phi,+}\vec u_\Phi\cdot(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z)),
 $$
 
-satisfy the two Beltrami equations and reconstruct the fields through $(14)$. They are the two circular polarisations, and they carry the two different wavenumbers. An incident linearly polarised wave is their superposition; over a distance $L$ the phases of the two components differ by $(\nu_{\Phi}^--\nu_{\Phi}^+)L$, and a linear polarisation whose two circular components differ in phase by $\delta$ has its plane rotated by $\delta/2$, so the plane of polarisation has rotated by
+satisfy the two Beltrami equations and reconstruct the fields through $(14)$. They are the two circular polarisations, and they carry the two different wavenumbers. An incident linearly polarised wave is their superposition; over a distance $L$ the phases of the two components differ by $(\nu_{\Phi,-}-\nu_{\Phi,+})L$, and a linear polarisation whose two circular components differ in phase by $\delta$ has its plane rotated by $\delta/2$, so the plane of polarisation has rotated by
 
 $$
-\boxed{\;\delta\theta=\tfrac12(2\pi\nu_{\Phi}^--2\pi\nu_{\Phi}^+)L=\frac{4\pi^{2}\nu_{\Phi}^2\beta}{1-4\pi^{2}\nu_{\Phi}^2\beta^2}\,L \;\xrightarrow{\;\beta\ \text{small}\;}\; 4\pi^{2}\nu_{\Phi}^2\beta\,L\;},
+\boxed{\;\delta\theta=\tfrac12(2\pi\nu_{\Phi,-}-2\pi\nu_{\Phi,+})L=\frac{4\pi^{2}\nu_{\Phi}^2\beta}{1-4\pi^{2}\nu_{\Phi}^2\beta^2}\,L \;\xrightarrow{\;\beta\ \text{small}\;}\; 4\pi^{2}\nu_{\Phi}^2\beta\,L\;},
 $$
 
 the standard law of optical activity. This is the quantity a measurement of the rotation angle determines. It also fixes the domain of the linearised Drude–Born–Fedorov description: the denominators $1-\nu_{\Phi}^2\beta^2$ show that the description is a low-value expansion, valid for $\nu_{\Phi}|\beta|<1$.
@@ -206,7 +206,7 @@ P_\alpha=\tfrac12(I+S_\alpha),
 Q_\alpha=I-P_\alpha,
 $$
 
-one has: the **Borel–Pompeiu formula** $V_{\mathrm{vek},\pm\alpha}f+T_{\pm\alpha}D_{3\pm\alpha}f=f$ in $\Omega$; the **Cauchy integral formula** $f=V_{\mathrm{vek},\pm\alpha}f$ in $\Omega$ for $f$ in $\ker D_{3\pm\alpha}$; the **Plemelj–Sokhotski formulas** $\lim_{\Omega\ni x\to y\in\Gamma}V_{\mathrm{vek},\pm\alpha}f(x)=P_{\pm\alpha}f(y)$ and $\lim_{\Omega^c\ni x\to y}V_{\mathrm{vek},\pm\alpha}f(x)=-Q_{\pm\alpha}f(y)$; and the **involutiveness** $S_{\pm\alpha}^2f=f$. These are the spatial generalisations of the complex $T$-operator, the Cauchy-type operator and the operator of singular integration, and they are the four tools the applications use.
+one has: the **Borel–Pompeiu formula** $V_{\mathrm{vek},\pm\alpha}f+T_{\pm\alpha}D_{3\pm\alpha}f=f$ in $\Omega$; the **Cauchy integral formula** $f=V_{\mathrm{vek},\pm\alpha}f$ in $\Omega$ for $f$ in $\ker D_{3\pm\alpha}$; the **Plemelj–Sokhotski formulas** $\lim_{\Omega\ni x\to y\in\Gamma}V_{\mathrm{vek},\pm\alpha}f(x)=P_{\pm\alpha}f(y)$ and $\lim_{\Omega_{c}\ni x\to y}V_{\mathrm{vek},\pm\alpha}f(x)=-Q_{\pm\alpha}f(y)$; and the **involutiveness** $S_{\pm\alpha}^2f=f$. These are the spatial generalisations of the complex $T$-operator, the Cauchy-type operator and the operator of singular integration, and they are the four tools the applications use.
 
 ## Integral Representations and the Extendability Problem
 
@@ -215,9 +215,9 @@ one has: the **Borel–Pompeiu formula** $V_{\mathrm{vek},\pm\alpha}f+T_{\pm\alp
 **The extendability problem.** The question the authors pose is the boundary-value problem for the chiral system: given two Hölder-continuous vectors $\vec{\mathcal E}_\Gamma,\vec{\mathcal H}_\Gamma$ on the boundary $\Gamma$ of a bounded domain $\Omega$, does there exist a pair $(\vec{\mathcal E},\vec{\mathcal H})$ satisfying the chiral Maxwell equations $(12)$ in $\Omega$ and coinciding with $\vec{\mathcal E}_\Gamma,\vec{\mathcal H}_\Gamma$ on $\Gamma$? Through $(14)$ the problem splits into the two boundary-value problems
 
 $$
-D_{3-\nu_{\Phi}^-}Ξ=0\ \text{in }\Omega,\quad Ξ|_\Gamma=\vec{\mathcal E}_\Gamma+i\vec{\mathcal H}_\Gamma,
+D_{3-\nu_{\Phi,-}}Ξ=0\ \text{in }\Omega,\quad Ξ|_\Gamma=\vec{\mathcal E}_\Gamma+i\vec{\mathcal H}_\Gamma,
 \qquad
-D_{3+\nu_{\Phi}^+}\tilde{Ξ}=0\ \text{in }\Omega,\quad \tilde{Ξ}|_\Gamma=\vec{\mathcal E}_\Gamma-i\vec{\mathcal H}_\Gamma,
+D_{3+\nu_{\Phi,+}}\tilde{Ξ}=0\ \text{in }\Omega,\quad \tilde{Ξ}|_\Gamma=\vec{\mathcal E}_\Gamma-i\vec{\mathcal H}_\Gamma,
 $$
 
 and each of these has the solvability criterion $Q_\alpha v=T_\alpha g$ on $\Gamma$ for the inhomogeneous problem $D_\alpha f=g$, $f|_\Gamma=v$ (the **Theorem 6** of the paper). Combining the two criteria through $(14)$ gives the authors' **complete solution of the extendability problem**: the pair $(\vec{\mathcal E}_\Gamma,\vec{\mathcal H}_\Gamma)$ extends to a solution of $(12)$ in $\Omega$ if and only if two integral conditions on $\Gamma$ are satisfied, and then the solution is given by the Stratton–Chu representation. The two conditions are exactly the two boundary-value criteria, one for each circular polarisation.
@@ -256,22 +256,22 @@ $$
 \qquad (r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z)\in\Gamma ,
 $$
 
-with $\vec f$ a prescribed tangential field; this is the source's equation $(14)$. The source writes it for the unnormalised fields of its §3, in which the diagonalising combinations are $\vec\xi=\vec E+i\vec H$ and $\vec{\tilde{Ξ}}_{\mathrm{sp}}=\vec E-i\vec H$ with the same two wavenumbers $\nu_{\Phi}^+,\nu_{\Phi}^-$; the normalised fields $\vec{\mathcal E},\vec{\mathcal H}$ of this article are used below, and the two conventions describe the same equations.
+with $\vec f$ a prescribed tangential field; this is the source's equation $(14)$. The source writes it for the unnormalised fields of its §3, in which the diagonalising combinations are $\vec\xi=\vec E+i\vec H$ and $\vec{\tilde{Ξ}}_{\mathrm{sp}}=\vec E-i\vec H$ with the same two wavenumbers $\nu_{\Phi,+},\nu_{\Phi,-}$; the normalised fields $\vec{\mathcal E},\vec{\mathcal H}$ of this article are used below, and the two conventions describe the same equations.
 
 **The basis.** The approximation space is spanned by the fundamental solutions of the two shifted operators, evaluated at source points placed on an auxiliary surface. For the exterior problem the sources lie on a closed surface $\Gamma_{-}$ enclosed by $\Gamma$, the points $\{y_{j,-}\}$ being dense on it, and the two families are
 
 $$
-\mathcal{V}_{\mathrm{vek},\nu_{\Phi}^+,j}=\mathcal{V}_{\mathrm{vek},\nu_{\Phi}^+}(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z-y_{j,-}),
+\mathcal{V}_{\mathrm{vek},\nu_{\Phi,+},j}=\mathcal{V}_{\mathrm{vek},\nu_{\Phi,+}}(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z-y_{j,-}),
 \qquad
-\mathcal{V}_{\mathrm{vek},-\nu_{\Phi}^-,j}=\mathcal{V}_{\mathrm{vek},-\nu_{\Phi}^-}(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z-y_{j,-}),
+\mathcal{V}_{\mathrm{vek},-\nu_{\Phi,-},j}=\mathcal{V}_{\mathrm{vek},-\nu_{\Phi,-}}(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z-y_{j,-}),
 $$
 
 the source's systems $(11)$; for the interior problem the sources lie on a surface $\Gamma_{+}$ enclosing the scatterer and the same construction uses $(10)$. That a dense set of sources suffices is the content of the source's two **completeness theorems** (Theorems 5 and 6): for boundary data in $H^s(\Gamma)$, $s>1$, that are extendable into the relevant domain, and provided $\nu_{\Phi}^{+2},\nu_{\Phi}^{-2}$ are not Dirichlet eigenvalues of the auxiliary domain, the data are approximated to arbitrary precision in $H^{s-1}(\Gamma)$ by right-linear combinations
 
 $$
-\vec{\mathcal E}_{\Gamma,N}=\tfrac12\Bigl(\sum_{j=1}^{N}\mathcal{V}_{\mathrm{vek},\nu_{\Phi}^+,j}\,a_j+\sum_{j=1}^{N}\mathcal{V}_{\mathrm{vek},-\nu_{\Phi}^-,j}\,b_j\Bigr),
+\vec{\mathcal E}_{\Gamma,N}=\tfrac12\Bigl(\sum_{j=1}^{N}\mathcal{V}_{\mathrm{vek},\nu_{\Phi,+},j}\,a_j+\sum_{j=1}^{N}\mathcal{V}_{\mathrm{vek},-\nu_{\Phi,-},j}\,b_j\Bigr),
 \qquad
-\vec{\mathcal H}_{\Gamma,N}=\tfrac{1}{2i}\Bigl(\sum_{j=1}^{N}\mathcal{V}_{\mathrm{vek},\nu_{\Phi}^+,j}\,a_j-\sum_{j=1}^{N}\mathcal{V}_{\mathrm{vek},-\nu_{\Phi}^-,j}\,b_j\Bigr),
+\vec{\mathcal H}_{\Gamma,N}=\tfrac{1}{2i}\Bigl(\sum_{j=1}^{N}\mathcal{V}_{\mathrm{vek},\nu_{\Phi,+},j}\,a_j-\sum_{j=1}^{N}\mathcal{V}_{\mathrm{vek},-\nu_{\Phi,-},j}\,b_j\Bigr),
 $$
 
 with $a_j,b_j\in\mathbb B$ constant. The completeness theorem is the extension to the exterior problem of the extendability characterisation of the previous section: the same operators $P_\alpha,Q_\alpha$ that decide whether data extend also decide whether the basis can represent them.
@@ -279,9 +279,9 @@ with $a_j,b_j\in\mathbb B$ constant. The completeness theorem is the extension t
 **The collocation scheme.** Two properties of the basis fix the algebra of the method. First, a $\mathcal V_{\mathrm{vek},\pm\alpha}$ is a **full** biquaternion, not a vector: it has scalar part $\pm\alpha\,\mathrm{Sd}_\alpha$ and vector part $-\mathrm{grad}\,\mathrm{Sd}_\alpha$. A right-linear combination of them with generic coefficients is therefore not purely vectorial, whereas the fields are; the source's **Remark 7** adds the two scalar-part conditions
 
 $$
-\mathrm{Sc}\Bigl(\sum_{j}\mathcal{V}_{\mathrm{vek},\nu_{\Phi}^+,j}\,a_j+\sum_{j}\mathcal{V}_{\mathrm{vek},-\nu_{\Phi}^-,j}\,b_j\Bigr)=0,
+\mathrm{Sc}\Bigl(\sum_{j}\mathcal{V}_{\mathrm{vek},\nu_{\Phi,+},j}\,a_j+\sum_{j}\mathcal{V}_{\mathrm{vek},-\nu_{\Phi,-},j}\,b_j\Bigr)=0,
 \qquad
-\mathrm{Sc}\Bigl(\sum_{j}\mathcal{V}_{\mathrm{vek},\nu_{\Phi}^+,j}\,a_j-\sum_{j}\mathcal{V}_{\mathrm{vek},-\nu_{\Phi}^-,j}\,b_j\Bigr)=0
+\mathrm{Sc}\Bigl(\sum_{j}\mathcal{V}_{\mathrm{vek},\nu_{\Phi,+},j}\,a_j-\sum_{j}\mathcal{V}_{\mathrm{vek},-\nu_{\Phi,-},j}\,b_j\Bigr)=0
 $$
 
 as two further equations at each collocation point. Second, the unknowns are the $2N$ biquaternions $a_j,b_j$, that is $8N$ complex numbers; each collocation point supplies the two complex tangential components of the boundary condition plus the two scalar conditions, four complex equations in all, so $2N$ points close the system, which is linear in the coefficients. Collocating the boundary condition rather than the field is justified by a stability estimate of the source: the field in any closed interior subset $\Omega_{-,r}$ of $\Omega_{-}$ is controlled by the boundary residual,
@@ -293,7 +293,7 @@ $$
 
 **The impedance variant.** The survey notes that the same basis serves other boundary-value problems of the Maxwell system, notably the **impedance** problem, whose boundary condition $\vec E\times\vec u-Z_{\mathrm s}\,[(\vec H\times\vec u)\times\vec u]=\vec f$ (the survey's $Z_{\mathrm s}$ is written $\zeta$) replaces the perfect-conductor condition $\vec{\mathcal E}\times\vec u=\vec f$ of the problem above. It changes only the coefficient matrix of the collocation system, not the basis or the counting argument. The bracket is the tangential part of $\vec H$ up to sign, $[(\vec H\times\vec u)\times\vec u]=(\vec H\cdot\vec u)\vec u-\vec H$, and it is tangential to $\Gamma$ for any $\vec H$, so the added term is invisible to the normal component of the condition and $Z_{\mathrm s}=0$ returns the perfect-conductor case; that is why the modification is a coefficient change and nothing else.
 
-**The reported test.** The method is tested against an exact solution: the field of a magnetic dipole, $\vec{\mathcal E}^m=\mathrm{rot}(\vec c\,\mathrm{Sd}_\alpha)$ and $\vec{\mathcal H}^m=-\mathrm{rot}\,\vec{\mathcal E}^m/(i\alpha)$ with $\vec c$ constant, which satisfies the achiral ($\beta=0$) system and the radiation condition exactly, scattered by an ellipsoid with semi-axes $a=5,b=3,c=2$, the auxiliary surface being the concentric ellipsoid scaled by $0.15$ and the error measured on the concentric ellipsoid scaled by $5$. For $\alpha=1+0.3i$ the source's table is
+**The reported test.** The method is tested against an exact solution: the field of a magnetic dipole, $\vec{\mathcal E}_m=\mathrm{rot}(\vec c\,\mathrm{Sd}_\alpha)$ and $\vec{\mathcal H}_m=-\mathrm{rot}\,\vec{\mathcal E}_m/(i\alpha)$ with $\vec c$ constant, which satisfies the achiral ($\beta=0$) system and the radiation condition exactly, scattered by an ellipsoid with semi-axes $a=5,b=3,c=2$, the auxiliary surface being the concentric ellipsoid scaled by $0.15$ and the error measured on the concentric ellipsoid scaled by $5$. For $\alpha=1+0.3i$ the source's table is
 
 | $N$ | error in $\vec{\mathcal E}$ | error in $\vec{\mathcal H}$ |
 |---|---|---|
@@ -312,7 +312,7 @@ $$
 
 **The obstruction the primary paper names.** For the unshifted case $\alpha=0$ the analogous completeness is not new: it is in Gürlebeck and Sprößig [1997, p. 284], for harmonic functions. What the primary paper records about it is a statement about the algebra rather than about the method, and it is the remark of the paper most worth carrying. That classical proof does not transfer to complex-quaternion-valued functions, because it requires an $L^2$ space "which would correspond to the complex quaternionic multiplication" — an inner product on the algebra under which the multiplication is well behaved — and there is none, the algebra's own norm $\langle a\rangle_{\natural}=\sum_{\imath} a_{\imath}^2$ being isotropic. The remedy the paper takes is to run the $L^2$ argument where an inner product does exist, on the scalar Helmholtz operator with its ordinary $L^2(\Omega;\mathbb C)$ pairing, and to bring the quaternionic multiplication in afterwards through the algebraic decomposition, so that it never has to be positive definite. The corpus's account of the absent positivity is in *N-Regularity and N-Degeneracy in the Biquaternion Algebra*, §*The Zero Divisors* and *Zero Divisors as a Physical Locus in Biquaternionic Form*; the remark is the first concrete cost of it recorded in this literature — a classical proof that works for real harmonic functions and fails for complex-quaternionic ones for want of an inner product, not for want of an argument.
 
-**The primary paper's own test.** The same method is reported on a different target. The scatterer is a **unit sphere**, the exact solution is again the magnetic dipole field, the auxiliary surface is the concentric sphere of radius $0.15$, the error is measured on the concentric sphere of radius $5$, and the value is switched off, $\beta=0$, so that $\nu_{\Phi}^+=\nu_{\Phi}^-$; the wave number of the run is not stated with the table. The table is
+**The primary paper's own test.** The same method is reported on a different target. The scatterer is a **unit sphere**, the exact solution is again the magnetic dipole field, the auxiliary surface is the concentric sphere of radius $0.15$, the error is measured on the concentric sphere of radius $5$, and the value is switched off, $\beta=0$, so that $\nu_{\Phi,+}=\nu_{\Phi,-}$; the wave number of the run is not stated with the table. The table is
 
 | $N$ | error in $\vec{\mathcal E}$ | error in $\vec{\mathcal H}$ |
 |---|---|---|
@@ -376,9 +376,9 @@ $$
 satisfy, to leading order,
 
 $$
-\bigl(D_3-2\pi\nu_{\Phi}^-\bigr)Ξ=0,
+\bigl(D_3-2\pi\nu_{\Phi,-}\bigr)Ξ=0,
 \qquad
-\bigl(D_3+2\pi\nu_{\Phi}^+\bigr)\tilde{Ξ}=0,
+\bigl(D_3+2\pi\nu_{\Phi,+}\bigr)\tilde{Ξ}=0,
 \tag{32}
 $$
 
@@ -408,7 +408,7 @@ $$
 
 where $H_1,H_2,G_1,G_2$ are analytic functions of the complex variable $z=x_3+\vec e_xx_2$ — that is, for a representative $h=h_0\,e_t+h_1\,\vec e_x$, the parts satisfy the Cauchy–Riemann conditions $\partial/\partial R_yh_0+\partial/\partial R_zh_1=0$, $\partial/\partial R_zh_0-\partial/\partial R_yh_1=0$ — and $A_i,B_i$ are arbitrary constant biquaternions. The exponential $\exp(i\Theta)$ carries the phase accumulated along the stratification, and the analytic functions carry the transverse structure. Feeding them into the reconstruction $(14)$ gives explicit solutions of the chiral system for a stratified chiral medium; the case of general slowly changing $\epsilon,\mu,\beta$ is approximated by this one. The shift carried by each exponential is fixed below.
 
-**A sign bookkeeping point.** Proposition 14 records that $(43,44)$ solve $(D_3+\alpha(x_1))u=0$ with $\Theta$ an antiderivative of $\alpha$. The source then states the reduced system as $(32)$ and gives the solutions of it as $(46,47)$, with $\mathrm{Sd}_1,\mathrm{Sd}_2$ antiderivatives of $\nu_{\Phi}^+,\nu_{\Phi}^-$ respectively (equation $(45)$; the field formula following Proposition 15 uses the exponent $\exp(\,i\int \nu_{\Phi}^-)$). Recomputation on the printed forms shows that the two statements are related by one global sign: the printed $(46,47)$ with $\partial\mathrm{Sd}_2/\partial x_1=2\pi\nu_{\Phi}^-$, $\partial\mathrm{Sd}_1/\partial x_1=2\pi\nu_{\Phi}^+$ satisfy $(D_3+2\pi\nu_{\Phi}^-)Ξ=0$ and $(D_3-2\pi\nu_{\Phi}^+)\tilde{Ξ}=0$, whereas $(32)$ reads $(D_3-2\pi\nu_{\Phi}^-)Ξ=0$ and $(D_3+2\pi\nu_{\Phi}^+)\tilde{Ξ}=0$. The two agree if $\mathrm{Sd}_1,\mathrm{Sd}_2$ are read as antiderivatives of $-\nu_{\Phi}^+,-\nu_{\Phi}^-$, equivalently if the signs of the two exponentials are exchanged. The verified assignment, valid for a constant or a variable $\alpha(x_1)$, is the one recorded here: the exponential $\exp(\,i\Theta)$ on the first term accompanies the operator $D_3+\alpha$ whose shift is the derivative of $\Theta$. The pairing rule behind that assignment is the pair of eigenvalue identities
+**A sign bookkeeping point.** Proposition 14 records that $(43,44)$ solve $(D_3+\alpha(x_1))u=0$ with $\Theta$ an antiderivative of $\alpha$. The source then states the reduced system as $(32)$ and gives the solutions of it as $(46,47)$, with $\mathrm{Sd}_1,\mathrm{Sd}_2$ antiderivatives of $\nu_{\Phi,+},\nu_{\Phi,-}$ respectively (equation $(45)$; the field formula following Proposition 15 uses the exponent $\exp(\,i\int \nu_{\Phi,-})$). Recomputation on the printed forms shows that the two statements are related by one global sign: the printed $(46,47)$ with $\partial\mathrm{Sd}_2/\partial x_1=2\pi\nu_{\Phi,-}$, $\partial\mathrm{Sd}_1/\partial x_1=2\pi\nu_{\Phi,+}$ satisfy $(D_3+2\pi\nu_{\Phi,-})Ξ=0$ and $(D_3-2\pi\nu_{\Phi,+})\tilde{Ξ}=0$, whereas $(32)$ reads $(D_3-2\pi\nu_{\Phi,-})Ξ=0$ and $(D_3+2\pi\nu_{\Phi,+})\tilde{Ξ}=0$. The two agree if $\mathrm{Sd}_1,\mathrm{Sd}_2$ are read as antiderivatives of $-\nu_{\Phi,+},-\nu_{\Phi,-}$, equivalently if the signs of the two exponentials are exchanged. The verified assignment, valid for a constant or a variable $\alpha(x_1)$, is the one recorded here: the exponential $\exp(\,i\Theta)$ on the first term accompanies the operator $D_3+\alpha$ whose shift is the derivative of $\Theta$. The pairing rule behind that assignment is the pair of eigenvalue identities
 
 $$
 \vec e_x(1-i\vec e_x)=+i(1-i\vec e_x),
@@ -425,7 +425,7 @@ D_3f+f\vec\alpha = 0,
 \qquad
 D_3 = \vec e_x\partial/\partial R_x+\vec e_y\partial/\partial R_y+\vec e_z\partial/\partial R_z,
 \qquad
-\vec\alpha = 2\pi\nu_{\Phi}^+\vec e_x+2\pi\nu_{\Phi}^-\vec e_y+\alpha_3\vec e_z ,
+\vec\alpha = 2\pi\nu_{\Phi,+}\vec e_x+2\pi\nu_{\Phi,-}\vec e_y+\alpha_3\vec e_z ,
 \tag{45}
 $$
 
@@ -442,10 +442,10 @@ Two restrictions bound the scope. The activity parameter is taken real and the m
 1. **The constitutive relations.** $\vec D=\epsilon(\vec E+\beta\,\mathrm{rot}\,\vec E)$ and $\vec B=\mu(\vec H+\beta\,\mathrm{rot}\,\vec H)$; at $\beta=0$ they return $\vec D=\epsilon\vec E$, $\vec B=\mu\vec H$.
 2. **The chiral system.** $\mathrm{rot}\,\vec{\mathcal E}=ik_\Phi(\vec{\mathcal H}+\beta\,\mathrm{rot}\,\vec{\mathcal H})$ and $\mathrm{rot}\,\vec{\mathcal H}=-ik_\Phi(\vec{\mathcal E}+\beta\,\mathrm{rot}\,\vec{\mathcal E})+\vec j_{\mathrm n}$; at $\beta=0$ this is the ordinary pair $\mathrm{rot}\,\vec{\mathcal E}=ik_\Phi\vec{\mathcal H}$, $\mathrm{rot}\,\vec{\mathcal H}=-ik_\Phi\vec{\mathcal E}+\vec j_{\mathrm n}$.
 3. **The two combinations.** $Ξ=\vec{\mathcal E}+i\vec{\mathcal H}$ and $\tilde{Ξ}=\vec{\mathcal E}-i\vec{\mathcal H}$ invert to $\vec{\mathcal E}=\tfrac12(Ξ+\tilde{Ξ})$, $\vec{\mathcal H}=\tfrac12(Ξ-\tilde{Ξ})/i$.
-4. **The wavenumbers.** $\nu_{\Phi}^+=\nu_{\Phi}/(1+\nu_{\Phi}\beta)$, $\nu_{\Phi}^-=\nu_{\Phi}/(1-\nu_{\Phi}\beta)$; at $\beta=0$ both equal $\nu_{\Phi}$ and $(20)$ reduces to one equation.
-5. **The three combinations.** With $x=\nu_{\Phi}\beta$, $\nu_{\Phi}^+\nu_{\Phi}^-=\nu_{\Phi}^2/(1-x^2)$, $\nu_{\Phi}^--\nu_{\Phi}^+=\nu_{\Phi}(1/(1-x)-1/(1+x))=2\nu_{\Phi}^2\beta/(1-x^2)$, $\nu_{\Phi}^++\nu_{\Phi}^-=\nu_{\Phi}(1/(1-x)+1/(1+x))=2\nu_{\Phi}/(1-x^2)$.
-6. **The rotation angle.** The plane of polarisation rotates by half the wavenumber difference per unit length, $\tfrac12(\nu_{\Phi}^--\nu_{\Phi}^+)=\nu_{\Phi}^2\beta/(1-\nu_{\Phi}^2\beta^2)$, the summary's "half of it per unit length".
-7. **The diagonal system.** $(D_3-2\pi\nu_{\Phi}^-)Ξ=0$, $(D_3+2\pi\nu_{\Phi}^+)\tilde{Ξ}=0$; in vectors these are the Beltrami pair $\mathrm{rot}\,Ξ-2\pi\nu_{\Phi}^-Ξ=0$, $\mathrm{rot}\,\tilde{Ξ}+2\pi\nu_{\Phi}^+\tilde{Ξ}=0$.
+4. **The wavenumbers.** $\nu_{\Phi,+}=\nu_{\Phi}/(1+\nu_{\Phi}\beta)$, $\nu_{\Phi,-}=\nu_{\Phi}/(1-\nu_{\Phi}\beta)$; at $\beta=0$ both equal $\nu_{\Phi}$ and $(20)$ reduces to one equation.
+5. **The three combinations.** With $x=\nu_{\Phi}\beta$, $\nu_{\Phi,+}\nu_{\Phi,-}=\nu_{\Phi}^2/(1-x^2)$, $\nu_{\Phi,-}-\nu_{\Phi,+}=\nu_{\Phi}(1/(1-x)-1/(1+x))=2\nu_{\Phi}^2\beta/(1-x^2)$, $\nu_{\Phi,+}+\nu_{\Phi,-}=\nu_{\Phi}(1/(1-x)+1/(1+x))=2\nu_{\Phi}/(1-x^2)$.
+6. **The rotation angle.** The plane of polarisation rotates by half the wavenumber difference per unit length, $\tfrac12(\nu_{\Phi,-}-\nu_{\Phi,+})=\nu_{\Phi}^2\beta/(1-\nu_{\Phi}^2\beta^2)$, the summary's "half of it per unit length".
+7. **The diagonal system.** $(D_3-2\pi\nu_{\Phi,-})Ξ=0$, $(D_3+2\pi\nu_{\Phi,+})\tilde{Ξ}=0$; in vectors these are the Beltrami pair $\mathrm{rot}\,Ξ-2\pi\nu_{\Phi,-}Ξ=0$, $\mathrm{rot}\,\tilde{Ξ}+2\pi\nu_{\Phi,+}\tilde{Ξ}=0$.
 8. **The field-strength bridge.** $\tilde F=i\vec E-c\vec B=i\vec E-Z\vec H=i(\vec E+i\vec H)=iΞ$, so $Ξ=-i\tilde F=i\tilde F^{\natural}$ because $\tilde F^{\natural}=-\tilde F$ on pure vectors.
 9. **The factorisation.** $\Delta_\Phi+\alpha^2=-(D_3+\alpha)(D_3-\alpha)$, the four-dimensional $\Box_\Phi$ one dimension down, with $D_{3\pm\alpha}=D_3\pm\alpha$.
 10. **The Helmholtz kernel.** $\mathrm{Sd}_\alpha(x)=-\exp(i\alpha|x|)/(4\pi|x|)$ solves $(\Delta_\Phi+\alpha^2)\mathrm{Sd}_\alpha=\delta$, and $\mathcal V_{\mathrm{vek},\pm\alpha}=-(D_3\mp\alpha)\mathrm{Sd}_\alpha$ solves $D_{3\pm\alpha}\mathcal V_{\mathrm{vek},\pm\alpha}=\delta$.
@@ -460,11 +460,11 @@ A chiral medium is an isotropic medium with a magnetoelectric response, describe
 
 $$
 \boxed{\;
-\nu_{\Phi}^+=\frac{\nu_{\Phi}}{1+\nu_{\Phi}\beta},
+\nu_{\Phi,+}=\frac{\nu_{\Phi}}{1+\nu_{\Phi}\beta},
 \qquad
-\nu_{\Phi}^-=\frac{\nu_{\Phi}}{1-\nu_{\Phi}\beta},
+\nu_{\Phi,-}=\frac{\nu_{\Phi}}{1-\nu_{\Phi}\beta},
 \qquad
-\nu_{\Phi}^+\nu_{\Phi}^-=\frac{\nu_{\Phi}^2}{1-\nu_{\Phi}^2\beta^2}\;},
+\nu_{\Phi,+}\nu_{\Phi,-}=\frac{\nu_{\Phi}^2}{1-\nu_{\Phi}^2\beta^2}\;},
 $$
 
 reducing to the ordinary wavenumber $\nu_{\Phi}$ when $\beta=0$. The two wavenumbers are the two circular polarisations; their difference $2\nu_{\Phi}^2\beta/(1-\nu_{\Phi}^2\beta^2)$ is the optical activity, and the rotation of the plane of polarisation is half of it per unit length. The combination $Ξ$ is, up to $-ic$, the field-strength biquaternion $\tilde F$ of the rest of the series, so the diagonalisation is by a complex structure already present in the algebra.
@@ -492,7 +492,7 @@ The two things a reader should carry away are the two wavenumbers and the fact t
 | $\vec j_{\mathrm n}=Z\vec j$ | Normalised current density, a gradient above the fields; the scalar of $(18)$ is $\mathrm{div}\,\vec{\mathcal E}$ |
 | $\tilde F=i\vec E-c\vec B=i\vec E-Z\vec H$ | Field-strength biquaternion of the rest of the series; $Ξ=-i\tilde F$ |
 | $Ξ=\vec{\mathcal E}+i\vec{\mathcal H}$, $\tilde{Ξ}=\vec{\mathcal E}-i\vec{\mathcal H}$ | The two diagonalising combinations; $\tilde{Ξ}=Ξ^{*}$ for real fields |
-| $\nu_{\Phi}^+=\nu_{\Phi}/(1+\nu_{\Phi}\beta)$, $\nu_{\Phi}^-=\nu_{\Phi}/(1-\nu_{\Phi}\beta)$ | The two chiral wavenumbers; both $=\nu_{\Phi}$ at $\beta=0$ |
+| $\nu_{\Phi,+}=\nu_{\Phi}/(1+\nu_{\Phi}\beta)$, $\nu_{\Phi,-}=\nu_{\Phi}/(1-\nu_{\Phi}\beta)$ | The two chiral wavenumbers; both $=\nu_{\Phi}$ at $\beta=0$ |
 | $\mathrm{Sd}_\alpha=-\exp(i\theta_{\mathrm{shf}})e^{-\kappa_{\mathrm{dmp}}\lvert x\rvert}/(4\pi\lvert x\rvert)$ | Helmholtz fundamental solution, $\operatorname{Im}\alpha\ge0$ |
 | $\mathcal V_{\mathrm{vek},\pm\alpha}=-(D_3\mp\alpha)\mathrm{Sd}_\alpha$ | Fundamental solution of $D_{3\pm\alpha}$ |
 | $T_\alpha,V_{\mathrm{vek},\alpha},S_\alpha$ | Teodorescu, Cauchy-type and singular-integration operators |

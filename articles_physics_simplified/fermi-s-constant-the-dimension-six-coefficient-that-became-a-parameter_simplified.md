@@ -1,5 +1,8 @@
 # __Fermi's Constant: The Dimension-Six Coefficient That Became a Parameter__
 
+**Coupling convention.** The corpus unrationalized charges satisfy $e^2=\alpha_u$ and $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$; the rationalized amplitude couplings used in the mass, decay, vertex and gauge-self-interaction displays are $\hat e=2\sqrt2\pi e$, $\hat g=2\sqrt2\pi g$, $\hat g_{\mathrm Y}=2\sqrt2\pi g_{\mathrm Y}$, so $\hat e=\hat g\sin\theta_W=\hat g_{\mathrm Y}\cos\theta_W$.
+
+
 ----> <a href="../articles_physics/fermi-s-constant-the-dimension-six-coefficient-that-became-a-parameter.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is a simplified version. -->
 
@@ -31,7 +34,7 @@ chosen unit prints. The size of the dimensionless number is the tell that a part
 
 ### 3. The matching makes it a function
 
-$G_F/\sqrt2=g^{2}/(8m_W^{2})$ and $m_W=gv/2$, so $G_F=1/(\sqrt2\,v^{2})$. With $v=2.02\times10^{-17}$ the number comes out at $1.74\times10^{33}$.
+$G_F/\sqrt2=\hat g^2/(8m_W^2)$ and $m_W=\hat g\,v/2$, so $G_F=1/(\sqrt2\,v^{2})$. With $v=2.02\times10^{-17}$ the number comes out at $1.74\times10^{33}$.
 
 ### 4. Measured better than its inputs
 

@@ -193,7 +193,7 @@ transmuted scale.
 ## The One-Loop Insertion
 
 **What it adds.** The effective potential's quadratic term in the fluctuation is an effective mass
-$m_{i}^{2}=h_{i}^{\mathrm{eff}}\xi^{2}$, so the fluid's pressure acquires a term that is not quartic:
+$m_{i}^{2}=h_{\mathrm{eff},i}\xi^{2}$, so the fluid's pressure acquires a term that is not quartic:
 
 $$
 p=\tfrac12\dot\xi^{2}+\tfrac12\xi^{2}\operatorname{tr}\dot{\mathsf U_{\mathrm{dir}}}^{2}-V_{0}-V_{1},

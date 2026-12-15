@@ -107,7 +107,7 @@ only place the deletion shows.
 
 **The scalar force.** For a scalar potential $V(\Xi)$ the force on a trajectory coupled through $\Xi$ is
 $f_{\text{scalar},\mu}=-\partial_{\mu}V$ evaluated on the worldline, and for a static background
-$f^{0}=0$, $\mathbf f=-\nabla V$. In the parent $\nabla V$ contains $2\mu_{\Xi}\Xi$ plus the quartic gradient; in
+$f_{0}=0$, $\mathbf f=-\nabla V$. In the parent $\nabla V$ contains $2\mu_{\Xi}\Xi$ plus the quartic gradient; in
 the case only the quartic gradient remains. So the case's trajectories are the parent's with the linear
 restoring force removed — the same statement as the fluid article's, in the language of a single particle.
 

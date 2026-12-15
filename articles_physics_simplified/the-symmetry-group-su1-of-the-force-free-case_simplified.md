@@ -38,7 +38,7 @@ $\mathrm{SU}(1)$ is the unique minimal element of the chain and is reached from 
 
 $\mathrm{U}(1)\cdot SL(2,\mathbb{C})=\{\tilde Q:|\langle\tilde Q\rangle_{\natural}|=1\}$ preserves the biquaternion norm, but the norm is a property of the algebra alone — $\langle\tilde Q\rangle_{\natural}=\tilde Q\tilde Q^{\natural}=\det\mathsf{M}_2(\tilde Q)$ depends on no coupling, no connection and no category — so the isometry group of the norm is rung-independent.
 
-An answer of the form "the free layer's group is $\mathrm{U}(1)\cdot SL(2,\mathbb{C})$" assigns to one rung a group shared by all rungs, leaving the free rung distinguished by nothing and the series' four categories told apart by nothing. The correction does not delete that group, it relocates it: it is the kinematic stage — the norm-preserving structure every category carries — whose kinematic factor is the Lorentz group $SO^+(1,3)\cong SL(2,\mathbb{C})/\{\pm e_t\}$.
+An answer of the form "the free layer's group is $\mathrm{U}(1)\cdot SL(2,\mathbb{C})$" assigns to one rung a group shared by all rungs, leaving the free rung distinguished by nothing and the series' four categories told apart by nothing. The correction does not delete that group, it relocates it: it is the kinematic stage — the norm-preserving structure every category carries — whose kinematic factor is the Lorentz group $SO_{+}(1,3)\cong SL(2,\mathbb{C})/\{\pm e_t\}$.
 
 ### 5. What the trivial rung still asserts
 

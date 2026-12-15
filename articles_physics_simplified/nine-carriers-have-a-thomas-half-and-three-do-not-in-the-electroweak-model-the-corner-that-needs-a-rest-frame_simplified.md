@@ -11,11 +11,11 @@
 2. **Nine charged:** six quark flavours plus three charged leptons have electric charge and therefore electromagnetic rest-frame spin coupling and the Thomas half.
 3. **Three neutral:** the three neutrinos have $Q=0$, no minimal electromagnetic coupling, and no Thomas term from an electric field; their $Z$ coupling is short-ranged and not an external electromagnetic field.
 4. **Rest-frame origin:** the Thomas half comes from boosting the electric field to the instantaneous rest frame of a charged accelerating particle and transforming the spin back; a neutral carrier has no electromagnetic coupling to feel it.
-5. **Colour and gauge carriers:** colour multiplicity three gives identical quark copies, not new species; $W^\pm$ are also charged but are gauge carriers outside the twelve-species count; no colour carriers exist.
+5. **Colour and gauge carriers:** colour multiplicity three gives identical quark copies, not new species; $W_{\pm}$ are also charged but are gauge carriers outside the twelve-species count; no colour carriers exist.
 
 ## Preserved Numbers and Qualifications
 
-Nine charged fermion species, three neutral neutrinos, twelve total; colour multiplicity three on each quark species. Thomas half for the charged nine; no Thomas half for the three neutrinos. $W^\pm$ charged gauge carriers; no colour carriers.
+Nine charged fermion species, three neutral neutrinos, twelve total; colour multiplicity three on each quark species. Thomas half for the charged nine; no Thomas half for the three neutrinos. $W_{\pm}$ charged gauge carriers; no colour carriers.
 
 ## Worked Numbers and Relations
 The following relations are the exact ones preserved from the full article; they introduce no new claim and no rounded value.
@@ -46,4 +46,4 @@ Nine charged fermion species (six quark flavours and three charged leptons) have
 
 ## What This Simplification Omits
 
-It omits the explicit species list and generation assignment, the derivation of the rest-frame magnetic field and Thomas half, the discussion of $W^\pm$ as gauge carriers, the neutral-current qualification, and the cross-links to the non-relativistic, muon and composite articles.
+It omits the explicit species list and generation assignment, the derivation of the rest-frame magnetic field and Thomas half, the discussion of $W_{\pm}$ as gauge carriers, the neutral-current qualification, and the cross-links to the non-relativistic, muon and composite articles.

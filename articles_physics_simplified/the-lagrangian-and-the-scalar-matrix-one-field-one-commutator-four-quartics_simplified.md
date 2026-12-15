@@ -11,6 +11,8 @@ $$
 
 one field, one commutator, four quartics — the commutator being what a matrix index forces, two quartics being what a matrix admits in its traceless part where a vector admits only one, the trace adding two more quartics and a second quadratic, and the one coupling the same $g_4$ that multiplies the curvature.
 
+**Model coupling normalization.** The primordial and left–right model couplings $g_4$, $g_L$ and $g_R$ are rationalized amplitude gauge couplings, with $\alpha_i=g_i^{2}/(4\pi)$ (the same convention as QCD's $\alpha_s=g_s^{2}/(4\pi)$). They are distinct from the corpus unrationalized electromagnetic charge symbols $e,g,g_{\mathrm Y}$ and therefore do not take the hat used in the Standard Model amplitude conversion; every mass display using $g_4$, $g_L$ or $g_R$ is already in this model amplitude normalization.
+
 ## The Load-Bearing Ideas
 
 ### 1. Why each symbol is there
@@ -57,7 +59,7 @@ The derivative of the potential is a matrix and not a number, and that is the di
 ### 5. The constraint, and the current's two factors
 
 $$
-\sum_{\imath}\varepsilon_{\imath}D_{\imath}F_{a,t\imath}=j^{\Xi}_{a,t},\qquad j^{\Xi}_{a,t}=-2ig_4\operatorname{tr}\Bigl(\bigl(D_t\Xi\bigr)\bigl[t_a,\Xi\bigr]\Bigr).
+\sum_{\imath}\varepsilon_{\imath}D_{\imath}F_{a,t\imath}=j_{\Xi,a,t},\qquad j_{\Xi,a,t}=-2ig_4\operatorname{tr}\Bigl(\bigl(D_t\Xi\bigr)\bigl[t_a,\Xi\bigr]\Bigr).
 $$
 
 The current here carries its own power of $g_4$, so the equation has none on the left; the parent article factors the same $g_4$ out — one convention or the other and never both, and the two displays disagree in sign only because they disagree in index order, since $F_{a,t\imath}=-F_{a,\imath t}$. The factor $2$ is the commutator's two orderings and the $i$ is the one in the covariant derivative: the two cross terms are equal and add rather than cancel because $(D_t\Xi)^{\dagger}=D_t\Xi$, and the product is purely imaginary since $D_t\Xi$ is Hermitian and $[t_a,\Xi]$ anti-Hermitian, so the current is real and a current written with one $i$, one $g_4$ and no $2$ is off by a factor two on every emission.

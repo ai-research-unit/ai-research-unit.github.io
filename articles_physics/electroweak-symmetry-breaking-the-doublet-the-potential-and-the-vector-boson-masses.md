@@ -1,6 +1,9 @@
 # __Electroweak Symmetry Breaking: the Doublet, the Potential and the Vector-Boson Masses__
 
 ----> <a href="../articles_physics_simplified/electroweak-symmetry-breaking-the-doublet-the-potential-and-the-vector-boson-masses_simplified.html">Simplified version of this article</a>
+
+**Coupling convention.** The corpus unrationalized charges are $e^2=\alpha_u$, $g=e/\sin\theta_W$, $g_{\mathrm Y}=e/\cos\theta_W$. The mass-matrix and vertex displays use the rationalized amplitude couplings $\hat g=2\sqrt2\pi g$, $\hat g_{\mathrm Y}=2\sqrt2\pi g_{\mathrm Y}$, $\hat e=2\sqrt2\pi e$; at $M_Z$ these are $g=0.073346$, $g_{\mathrm Y}=0.040224$, $e=0.035269$ and $\hat g=0.65174$, $\hat g_{\mathrm Y}=0.35742$, $\hat e=0.31339$.
+
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
 We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
@@ -10,9 +13,9 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 The claim. The electroweak sector breaks $SU(2)_L\times\mathrm{U}(1)_Y$ to $\mathrm{U}(1)_{\mathrm{em}}$ through one scalar doublet. The doublet's four real components become one massive scalar and three longitudinal polarisations, and the connections acquire the masses
 
 $$
-M_W=\frac{g\,v}{2},
+M_W=\frac{\hat g\,v}{2},
 \qquad
-M_Z=\frac{\sqrt{g^2+g_{\mathrm Y}^2}\,v}{2},
+M_Z=\frac{\sqrt{\hat g^2+\hat g_{\mathrm Y}^2}\,v}{2},
 \qquad
 M_\gamma=0 ,
 $$
@@ -23,7 +26,7 @@ The standing. The mechanism is standard theory, transcribed. The biquaternion fr
 
 Three results that the single-particle articles do not state.
 
-- The mass matrix and its trace. In the basis $(W_1,W_2,W_3,B)$ the squared-mass matrix is one $4\times4$ object with three non-zero eigenvalues, and it obeys the trace sum rule $2M_W^2+M_Z^2=\tfrac{v^2}{4}(3g^2+g_{\mathrm Y}^2)$.
+- The mass matrix and its trace. In the basis $(W_1,W_2,W_3,B)$ the squared-mass matrix is one $4\times4$ object with three non-zero eigenvalues, and it obeys the trace sum rule $2M_W^2+M_Z^2=\tfrac{v^2}{4}(3\hat g^2+\hat g_{\mathrm Y}^2)$.
 - Why the photon is massless, structurally. Not because of a tuning: the eigenvalue is zero because the generator $Q=T_3+Y$ annihilates the vacuum. The zero is a consequence of the alignment of the vacuum with the charge, and it is the only reason the electromagnetic group survives.
 - The numbers, from three independent sets of inputs. From $g$, $g_{\mathrm Y}$ and $v$ at $M_Z$ the values are $2.622\times10^{-18}$ and $2.9896\times10^{-18}$. From $2\pi\alpha_u$, $G_F$ and $M_Z$ the tree value of $M_W$ is $2.6084\times10^{-18}$ with $2\pi\alpha_u$ at the Z pole and $2.6450\times10^{-18}$ with $2\pi\alpha_u$ at zero momentum, against the measured $2.626\times10^{-18}$. The two brackets miss in opposite directions by about $1.634\times10^{-20}$, and $\delta r=0.0355$ reconciles them.
 
@@ -44,16 +47,16 @@ Three requirements, and one doublet satisfies all three. A scalar sector that br
 The representation. One complex doublet of hypercharge $\tfrac12$,
 
 $$
-\omicron_{\mathrm{pot}}=\begin{pmatrix}\omicron_{\mathrm{pot}}^+\\ \omicron_{\mathrm{pot}}^0\end{pmatrix},
+\omicron_{\mathrm{pot}}=\begin{pmatrix}\omicron_{\mathrm{pot},+}\\ \omicron_{\mathrm{pot},0}\end{pmatrix},
 \qquad
 Y_{\mathrm{hch}}=\tfrac12 ,
 $$
 
 which is four real fields. The hypercharge is not free here: it is fixed by the invariance of the Yukawa couplings, and [The Electroweak Symmetry Group and the Hypercharge Assignment: The Group and the Derived $Y$](the-electroweak-symmetry-group-and-the-hypercharge-assignment.html) derives it from $-Y_{L_L}+Y_{\mathrm{hch}}+Y_{e_R}=0$, that is $Y_{\mathrm{hch}}=Y_{L_L}-Y_{e_R}=+\tfrac12$.
 
-The same object in the companion articles. [The $W$, $Z$ and $W_R$ Bosons in Biquaternionic Form](the-w-and-z-bosons-in-biquaternionic-form.html) writes this doublet as $\xi_{\mathrm{scl}}$ with components ${\xi_{\mathrm{scl}}}^\pm$ and ${\xi_{\mathrm{scl}}}^0$, and [The Higgs Mechanism in Biquaternionic Form](the-higgs-mechanism-in-biquaternionic-form.html) writes the abelian scalar as $\tilde\Xi=\xi\,e_t$. The three names denote the same object at three levels of generality, and this article uses $\omicron_{\mathrm{pot}}$ throughout.
+The same object in the companion articles. [The $W$, $Z$ and $W_R$ Bosons in Biquaternionic Form](the-w-and-z-bosons-in-biquaternionic-form.html) writes this doublet as $\xi_{\mathrm{scl}}$ with components $\xi_{\mathrm{scl},\pm}$ and $\xi_{\mathrm{scl},0}$, and [The Higgs Mechanism in Biquaternionic Form](the-higgs-mechanism-in-biquaternionic-form.html) writes the abelian scalar as $\tilde\Xi=\xi\,e_t$. The three names denote the same object at three levels of generality, and this article uses $\omicron_{\mathrm{pot}}$ throughout.
 
-Why a doublet of complex fields is four real fields. Each component is a complex number, so $2\times2=4$. The four are not independent in their charges: $\omicron_{\mathrm{pot}}^+$ and $\omicron_{\mathrm{pot}}^0$ each carry a real and an imaginary part, and the charges are $+1$ for both parts of $\omicron_{\mathrm{pot}}^+$ and $0$ for both parts of $\omicron_{\mathrm{pot}}^0$. The antiparticle of $\omicron_{\mathrm{pot}}^+$ is the field $\omicron_{\mathrm{pot}}^-=(\omicron_{\mathrm{pot}}^+)^*$, and it is not a fifth component.
+Why a doublet of complex fields is four real fields. Each component is a complex number, so $2\times2=4$. The four are not independent in their charges: $\omicron_{\mathrm{pot},+}$ and $\omicron_{\mathrm{pot},0}$ each carry a real and an imaginary part, and the charges are $+1$ for both parts of $\omicron_{\mathrm{pot},+}$ and $0$ for both parts of $\omicron_{\mathrm{pot},0}$. The antiparticle of $\omicron_{\mathrm{pot},+}$ is the field $\omicron_{\mathrm{pot},-}=(\omicron_{\mathrm{pot},+})^*$, and it is not a fifth component.
 
 ## The Potential and Its Minimum
 
@@ -150,16 +153,16 @@ and the mass term comes from the scalar kinetic term evaluated at the vacuum, wh
 The four actions on the vacuum. With $\omicron_{\mathrm{pot},0}=\frac{1}{\sqrt2}\binom{0}{v}$ and $Y_{\mathrm{hch}}=\tfrac12$,
 
 $$
-g\tau_1\omicron_{\mathrm{pot},0}=\frac{g}{2}\omicron_{\mathrm{pot},0}^{\uparrow},
+g\tau_1\omicron_{\mathrm{pot},0}=\frac{g}{2}\omicron_{\mathrm{pot},0,\uparrow},
 \qquad
-g\tau_2\omicron_{\mathrm{pot},0}=\frac{i\,g}{2}\omicron_{\mathrm{pot},0}^{\uparrow},
+g\tau_2\omicron_{\mathrm{pot},0}=\frac{i\,g}{2}\omicron_{\mathrm{pot},0,\uparrow},
 \qquad
 g\tau_3\omicron_{\mathrm{pot},0}=-\frac{g}{2}\omicron_{\mathrm{pot},0} ,
 \qquad
 g_{\mathrm Y}Y_{\mathrm{hch}}\omicron_{\mathrm{pot},0}=+\frac{g_{\mathrm Y}}{2}\omicron_{\mathrm{pot},0} ,
 $$
 
-where $\omicron_{\mathrm{pot},0}^{\uparrow}=\frac{1}{\sqrt2}\binom{v}{0}$ is the same doublet with the entries exchanged. The first two produce the charged directions, and the last two produce the neutral one with opposite signs.
+where $\omicron_{\mathrm{pot},0,\uparrow}=\frac{1}{\sqrt2}\binom{v}{0}$ is the same doublet with the entries exchanged. The first two produce the charged directions, and the last two produce the neutral one with opposite signs.
 
 The kinetic term at the vacuum. The corpus's sign rule makes the term $-\sum_{\imath}(D_{\imath}\omicron_{\mathrm{pot}})^\dagger(D_{\imath}\omicron_{\mathrm{pot}})$, and at the vacuum the derivative carries no spacetime index of its own, so the term is a quadratic form in the four connections,
 
@@ -190,10 +193,10 @@ The matrix is real, symmetric, and block diagonal: a $2\times2$ block proportion
 The eigenvalues, in one line each. The charged block gives
 
 $$
-M^2_{W_1}=M^2_{W^2}=\frac{g^2v^2}{4}=M_W^2 ,
+M^2_{W_1}=M^2_{W^2}=\frac{\hat g^2v^2}{4}=M_W^2 ,
 $$
 
-so the two real fields combine into $W_{\pm}=(W_1\mp iW_2)/\sqrt2$ of mass $M_W=gv/2$. The neutral block is a $2\times2$ matrix whose trace is $\tfrac{v^2}{4}(g^2+g_{\mathrm Y}^2)$ and whose determinant is zero, so its eigenvalues are $0$ and that trace:
+so the two real fields combine into $W_{\pm}=(W_1\mp iW_2)/\sqrt2$ of mass $M_W=\hat g\,v/2$. The neutral block is a $2\times2$ matrix whose trace is $\tfrac{v^2}{4}(g^2+g_{\mathrm Y}^2)$ and whose determinant is zero, so its eigenvalues are $0$ and that trace:
 
 $$
 M^2_\gamma=0 ,
@@ -218,7 +221,7 @@ which is the mixing of [The $W$, $Z$ and $W_R$ Bosons in Biquaternionic Form](th
 The trace sum rule. The trace of $M^2$ is invariant under the rotation, so
 
 $$
-2M_W^2+M_Z^2=\frac{v^2}{4}\left(3g^2+g_{\mathrm Y}^2\right).
+2M_W^2+M_Z^2=\frac{v^2}{4}\left(3\hat g^2+\hat g_{\mathrm Y}^2\right).
 $$
 
 Checked against the numbers of §*The Numbers*, the left side is $2.2689\times10^{-35}$ and the right side $2.2689\times10^{-35}$ — equal because they are the same expression rearranged, so the check is one on the arithmetic and not on the physics. The load-bearing comparison is with the measured masses: $2(2.626\times10^{-18})^2+(2.980\times10^{-18})^2=2.2675\times10^{-35}$, so the tree sum rule overshoots the measured sum by $1.3776\times10^{-38}$, or $0.06$ per cent, which is the size of the correction that §*The Numbers* calls $\delta r$. The sum rule is exact at tree level and is the cheapest check on any computation of the two masses.
@@ -239,7 +242,7 @@ $$
 e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W=\frac{g\,g_{\mathrm Y}}{\sqrt{g^2+g_{\mathrm Y}^2}} ,
 $$
 
-which is the statement that the photon couples with the charge the two original couplings share after mixing. Numerically, with $g=0.6517$ and $g_{\mathrm Y}=0.3574$, $e=0.3134$ and $\alpha_u^{-1}=803.934$ at $M_Z$.
+which is the statement that the photon couples with the charge the two original couplings share after mixing. Numerically, with corpus charges $g=0.07335$ and $g_{\mathrm Y}=0.04022$ and $e=0.03527$ (rationalized amplitude couplings $2\sqrt2\pi g=0.6517$, $2\sqrt2\pi g_{\mathrm Y}=0.3574$, $2\sqrt2\pi e=0.3134$) and $\alpha_u^{-1}=803.934$ at $M_Z$.
 
 ## The Counting of Degrees of Freedom
 
@@ -266,13 +269,13 @@ A massive vector has three polarisations: two transverse and one longitudinal.
 
 **The balance is $12=12$, and it is not automatic.** The equality holds because exactly three scalar components ceased to be independent fields and exactly three fixing condition polarisations were gained. The two events are one event, seen from two sides. Had the group been broken to nothing, four connections would be massive and no photon would survive, and the count would still balance — the count does not determine the pattern, only its arithmetic.
 
-Where each component went. The three eaten components are the two real parts of $\omicron_{\mathrm{pot}}^+$ and the imaginary part of $\omicron_{\mathrm{pot}}^0$. The fourth, the real part of $\omicron_{\mathrm{pot}}^0$ after the shift, is $h$. The identification is worth writing because it fixes which field is which:
+Where each component went. The three eaten components are the two real parts of $\omicron_{\mathrm{pot},+}$ and the imaginary part of $\omicron_{\mathrm{pot},0}$. The fourth, the real part of $\omicron_{\mathrm{pot},0}$ after the shift, is $h$. The identification is worth writing because it fixes which field is which:
 
 | Component of $\omicron_{\mathrm{pot}}$ | Real fields | Charge | Fate |
 |---|---|---|---|
-| $\omicron_{\mathrm{pot}}^+$ | $2$ | $+1$ | the charged Goldstones, longitudinal $W_{\pm}$ |
-| $\mathrm{Im}\,\omicron_{\mathrm{pot}}^0$ | $1$ | $0$ | the neutral Goldstone, longitudinal $Z$ |
-| $\mathrm{Re}\,\omicron_{\mathrm{pot}}^0$ after the shift | $1$ | $0$ | the physical scalar $h$ |
+| $\omicron_{\mathrm{pot},+}$ | $2$ | $+1$ | the charged Goldstones, longitudinal $W_{\pm}$ |
+| $\mathrm{Im}\,\omicron_{\mathrm{pot},0}$ | $1$ | $0$ | the neutral Goldstone, longitudinal $Z$ |
+| $\mathrm{Re}\,\omicron_{\mathrm{pot},0}$ after the shift | $1$ | $0$ | the physical scalar $h$ |
 
 The number of Goldstones equals the number of broken generators. The group has four generators and the surviving group has one, so three are broken, and three is the number of eaten components. This is the Goldstone theorem in its counting form, and the equality is the content of the previous table. The abelian case of [The Higgs Mechanism in Biquaternionic Form](the-higgs-mechanism-in-biquaternionic-form.html) has one broken generator and one eaten mode, and the two articles are the same argument at two sizes.
 
@@ -306,9 +309,9 @@ g_{hWW}=\frac{2M_W^2}{v}=g_{\mathrm{os}}M_W ,
 \qquad
 g_{hZZ}=\frac{2M_Z^2}{v} ,
 \qquad
-g_{hhWW}=\frac{2M_W^2}{v^2}=\frac{g^2}{2} ,
+g_{hhWW}=\frac{2M_W^2}{v^2}=\frac{\hat g^2}{2} ,
 \qquad
-g_{hhZZ}=\frac{2M_Z^2}{v^2}=\frac{g^2+g_{\mathrm Y}^2}{2} .
+g_{hhZZ}=\frac{2M_Z^2}{v^2}=\frac{\hat g^2+\hat g_{\mathrm Y}^2}{2} .
 $$
 
 The proportionality is not an extra assumption. It follows from the fact that the mass and the coupling both come from the same term $|D_{\imath}\omicron_{\mathrm{pot}}|^2$, expanded to different orders in $h$: the mass is the second-order term at $h=0$, and the coupling is the third-order term. The identity $g_{hWW}=g_{\mathrm{os}}M_W$ holds with the coupling $g_{\mathrm{os}}=2M_W/v=0.6529$ that belongs to the same scheme as $M_W$, and not with the $\overline{\mathrm{MS}}$ value $0.6517$ of §*The Numbers*; the two differ in the third digit, and the table below uses the measured mass.
@@ -356,19 +359,21 @@ The dimension of each coupling is the check. A triple scalar coupling has dimens
 Route A: from the couplings and the scale. With $\alpha_u^{-1}(M_Z)=803.934$, $\sin^2\theta_W=0.23122$ in the $\overline{\mathrm{MS}}$ scheme and $v=8.0456\times10^{-18}$, the two couplings are
 
 $$
-g=\frac{e}{\sin\theta_W}=0.65174 ,
+\hat g=2\sqrt2\pi g=\frac{\hat e}{\sin\theta_W}=0.65174 ,
 \qquad
-g_{\mathrm Y}=\frac{e}{\cos\theta_W}=0.35742 ,
+\hat g_{\mathrm Y}=2\sqrt2\pi g_{\mathrm Y}=\frac{\hat e}{\cos\theta_W}=0.35742 ,
 \qquad
-e=\sqrt{8\pi^{2}\alpha_u}=0.31339 .
+\hat e=2\sqrt2\pi e=2\sqrt2\pi\sqrt{\alpha_u}=0.31339 ,
+\qquad
+g=0.073346,\quad g_{\mathrm Y}=0.040224,\quad e=0.035269 .
 $$
 
 Then
 
 $$
-M_W=\frac{gv}{2}=2.6212\times10^{-18} ,
+M_W=\frac{\hat g\,v}{2}=2.6212\times10^{-18} ,
 \qquad
-M_Z=\frac{\sqrt{g^2+g_{\mathrm Y}^2}\,v}{2}=2.9896\times10^{-18} ,
+M_Z=\frac{\sqrt{\hat g^2+\hat g_{\mathrm Y}^2}\,v}{2}=2.9896\times10^{-18} ,
 $$
 
 against the measured $2.626\times10^{-18}$ and $2.9797\times10^{-18}$. The tree $W$ is $4.583\times10^{-21}$ low and the tree $Z$ is $1.0448\times10^{-20}$ high, so the two misses are in opposite directions even within one route.
@@ -411,14 +416,14 @@ $$
 
 and the two pieces of it are as large as the total. The running of the electromagnetic coupling from zero momentum to $M_Z$ contributes $+0.071$, the largest single term, and it is the piece that route B absorbs into its input. The top-quark and scalar loops contribute about $-0.033$, through $\delta\rho$ in the combination $-\tfrac{\cos^2\theta_W}{\sin^2\theta_W}\delta\rho$ with $\cos^2/\sin^2=3.48$ and $\delta\rho\approx0.0095$. The sum, $0.071-0.033=0.038$, is the $0.0355$ quoted. Neither piece is a small correction, and their near-cancellation is why the tree-level prediction is as good as it is.
 
-Why route A lands between them. Route A uses measured $g$, $g_{\mathrm Y}$ and $v$, all three of which are themselves extracted with radiative corrections already folded in, so its tree values $2.622\times10^{-18}$ and $2.990\times10^{-18}$ are not a pure tree-level statement. It is a consistency check on the relations $M_W=gv/2$ and $M_Z=\sqrt{g^2+g_{\mathrm Y}^2}\,v/2$, and it passes at the level of the differences between the schemes in which its inputs are defined.
+Why route A lands between them. Route A uses measured $g$, $g_{\mathrm Y}$ and $v$, all three of which are themselves extracted with radiative corrections already folded in, so its tree values $2.622\times10^{-18}$ and $2.990\times10^{-18}$ are not a pure tree-level statement. It is a consistency check on the relations $M_W=\hat g\,v/2$ and $M_Z=\sqrt{\hat g^2+\hat g_{\mathrm Y}^2}\,v/2$, and it passes at the level of the differences between the schemes in which its inputs are defined.
 
 The lesson, stated once. A tree-level prediction in this sector is only as good as the definition of the couplings used to make it, and the standard practice is to quote $\delta r$ rather than to quote a discrepancy. A reader who compares a tree-level mass with a measured one without saying which $2\pi\alpha_u$ was used has compared two different statements.
 
 The scale of the breaking, from the muon lifetime. The most precise input is $G_F$, and it fixes $v$ through
 
 $$
-\frac{G_F}{\sqrt2}=\frac{g^2}{8M_W^2}=\frac{1}{2v^2} ,
+\frac{G_F}{\sqrt2}=\frac{\hat g^2}{8M_W^2}=\frac{1}{2v^2} ,
 \qquad
 v=\left(\sqrt2\,G_F\right)^{-1/2}=8.0456\times10^{-18} .
 $$
@@ -443,7 +448,7 @@ $$
 \rho=\frac{M_W^2}{M_Z^2\cos^2\theta_W} .
 $$
 
-With the tree-level masses and $\cos^2\theta_W=g^2/(g^2+g_{\mathrm Y}^2)$, the numerator is $g^2v^2/4$ and the denominator is $\frac{(g^2+g_{\mathrm Y}^2)v^2}{4}\cdot\frac{g^2}{g^2+g_{\mathrm Y}^2}=\frac{g^2v^2}{4}$. So $\rho=1$ identically for the doublet. That is not a measurement; it is an algebraic identity, and the measured value is consistent with it.
+With the tree-level masses and $\cos^2\theta_W=\hat g^2/(\hat g^2+\hat g_{\mathrm Y}^2)$, the numerator is $\hat g^2v^2/4$ and the denominator is $\frac{(\hat g^2+\hat g_{\mathrm Y}^2)v^2}{4}\cdot\frac{\hat g^2}{\hat g^2+\hat g_{\mathrm Y}^2}=\frac{\hat g^2v^2}{4}$. So $\rho=1$ identically for the doublet. That is not a measurement; it is an algebraic identity, and the measured value is consistent with it.
 
 The general formula. For a scalar sector of several multiplets, each with weak isospin $T_i$ and vacuum expectation value $v_i$ in the component of third component $T_{3i}$,
 
@@ -487,7 +492,7 @@ The distance to the electroweak case is exactly three items. Stated as a list, b
 
 What the algebra does supply. A two-dimensional module, since $\mathbb{B}\cong M_2(\mathbb{C})$ acts on $\mathbb{C}^2$. A doublet-shaped object is therefore available. What is missing is the assignment of the two factors' actions on it, which is the content of [The Electroweak Symmetry Group and the Hypercharge Assignment: The Group and the Derived $Y$](the-electroweak-symmetry-group-and-the-hypercharge-assignment.html) and which that article shows is imported.
 
-The one place the framework's formula matches. The abelian mass formula $M_A=\kappa v$ and the standard $M_W=gv/2$ are the same formula with $\kappa=g/2$. The factor of one half is the isospin of the scalar and not a property of the vector, and [The $W$, $Z$ and $W_R$ Bosons in Biquaternionic Form](the-w-and-z-bosons-in-biquaternionic-form.html) records the identification. It is a genuine match of structure, and it is a match of one number with a reinterpreted charge, not a derivation.
+The one place the framework's formula matches. The abelian mass formula $M_A=\kappa v$ and the standard $M_W=\hat g\,v/2$ are the same formula with $\kappa=g/2$. The factor of one half is the isospin of the scalar and not a property of the vector, and [The $W$, $Z$ and $W_R$ Bosons in Biquaternionic Form](the-w-and-z-bosons-in-biquaternionic-form.html) records the identification. It is a genuine match of structure, and it is a match of one number with a reinterpreted charge, not a derivation.
 
 What a derivation would need. A scalar in the algebra's defining module, a hypercharge operator acting on it with the two values distinguished, and a potential invariant under both. The corpus records the first as available and the second as open. Until both are settled, the electroweak sector is imported, and this article's computation is a computation about the model.
 
@@ -495,7 +500,7 @@ What a derivation would need. A scalar in the algebra's defining module, a hyper
 
 The electroweak group is broken to $\mathrm{U}(1)_{\mathrm{em}}$ by one complex doublet of hypercharge $\tfrac12$ with the potential $-\mu^2\omicron_{\mathrm{pot}}^\dagger\omicron_{\mathrm{pot}}+\digamma_{\mathrm{qtc}}(\omicron_{\mathrm{pot}}^\dagger\omicron_{\mathrm{pot}})^2$. The minima form a three-sphere $\omicron_{\mathrm{pot}}^\dagger\omicron_{\mathrm{pot}}=v^2/2$ with $v^2=\mu^2/\digamma_{\mathrm{qtc}}$, and the vacuum $\langle\omicron_{\mathrm{pot}}\rangle=\frac{1}{\sqrt2}(0,v)^{T}$ is annihilated by $Q=T_3+Y$ and by no other generator. That single line is why the photon stays massless and the other three directions acquire mass.
 
-The mass matrix in the basis $(W_1,W_2,W_3,B)$ is $\tfrac{v^2}{4}$ times a block-diagonal matrix with the charged block $g^2\mathrm I$ and the neutral block $\binom{g^2\ -gg_{\mathrm Y}}{-gg_{\mathrm Y}\ \ g_{\mathrm Y}^2}$. Its eigenvalues are $g^2v^2/4$ twice, zero once and $(g^2+g_{\mathrm Y}^2)v^2/4$ once, giving $M_W=gv/2$, $M_\gamma=0$ and $M_Z=\sqrt{g^2+g_{\mathrm Y}^2}\,v/2=M_W/\cos\theta_W$. The zero eigenvalue is structural: the neutral block's determinant vanishes identically, because the direction along which $Q$ annihilates the vacuum is one-dimensional. The eigenvectors are the photon $A=\sin\theta_WW_3+\cos\theta_WB$ and the $Z=\cos\theta_WW_3-\sin\theta_WB$, so the mixing angle is the diagonalising angle and not an independent parameter. The trace sum rule $2M_W^2+M_Z^2=\tfrac{v^2}{4}(3g^2+g_{\mathrm Y}^2)$ is exact at tree level and closes on the numbers.
+The mass matrix in the basis $(W_1,W_2,W_3,B)$ is $\tfrac{v^2}{4}$ times a block-diagonal matrix with the charged block $g^2\mathrm I$ and the neutral block $\binom{g^2\ -gg_{\mathrm Y}}{-gg_{\mathrm Y}\ \ g_{\mathrm Y}^2}$. Its eigenvalues are $\hat g^2v^2/4$ twice, zero once and $(\hat g^2+\hat g_{\mathrm Y}^2)v^2/4$ once, giving $M_W=\hat g\,v/2$, $M_\gamma=0$ and $M_Z=\sqrt{\hat g^2+\hat g_{\mathrm Y}^2}\,v/2=M_W/\cos\theta_W$. The zero eigenvalue is structural: the neutral block's determinant vanishes identically, because the direction along which $Q$ annihilates the vacuum is one-dimensional. The eigenvectors are the photon $A=\sin\theta_WW_3+\cos\theta_WB$ and the $Z=\cos\theta_WW_3-\sin\theta_WB$, so the mixing angle is the diagonalising angle and not an independent parameter. The trace sum rule $2M_W^2+M_Z^2=\tfrac{v^2}{4}(3\hat g^2+\hat g_{\mathrm Y}^2)$ is exact at tree level and closes on the numbers.
 
 The counting balances at twelve. Before the breaking, four massless vectors give eight polarisations and the four real scalar components give four. After, the photon gives two, the three massive vectors nine and the physical scalar one. Three scalar components ceased to be independent fields and three fixing condition polarisations were gained, and the two events are one. In the unitary fixing condition the spectrum is a massless photon, a $W$ pair, a $Z$ and one scalar, with couplings $g_{hWW}=2M_W^2/v$, $g_{hZZ}=2M_Z^2/v$, $g_{hhh}=3M_H^2/v$ and $g_{hhhh}=3M_H^2/v^2$, all fixed by the masses.
 
@@ -509,11 +514,11 @@ The framework supplies the abelian mechanism whole and stops at three items: the
 
 | Symbol | Meaning |
 |---|---|
-| $\omicron_{\mathrm{pot}}$, $\omicron_{\mathrm{pot}}^+$, $\omicron_{\mathrm{pot}}^0$ | The scalar doublet of hypercharge $\tfrac12$ and its components |
+| $\omicron_{\mathrm{pot}}$, $\omicron_{\mathrm{pot},+}$, $\omicron_{\mathrm{pot},0}$ | The scalar doublet of hypercharge $\tfrac12$ and its components |
 | $\xi_{\mathrm{scl}}$, $\tilde\Xi=\xi e_t$ | The same object in the W/Z and Higgs articles |
 | $\tilde\omicron_{\mathrm{pot}}$ | The conjugate doublet of hypercharge $-\tfrac12$ |
 | $\mu^2$, $\digamma_{\mathrm{qtc}}$ | The two parameters of the potential; $\mu^2=\digamma_{\mathrm{qtc}} v^2$ |
-| $v$ | Vacuum expectation value, $\sqrt2\langle\omicron_{\mathrm{pot}}^0\rangle=8.0456\times10^{-18}$ |
+| $v$ | Vacuum expectation value, $\sqrt2\langle\omicron_{\mathrm{pot},0}\rangle=8.0456\times10^{-18}$ |
 | $h$ | The radial excitation of the neutral component |
 | $\omicron_{\mathrm{pot},0}$ | The vacuum $\frac{1}{\sqrt2}(0,v)^{T}$ |
 | $\tau_a$, $[\tau_a,\tau_b]=i\varepsilon_{abc}\tau_c$, $\operatorname{tr}\tau_a\tau_b=\tfrac12\delta_{ab}$ | Weak-isospin generators in the doublet |

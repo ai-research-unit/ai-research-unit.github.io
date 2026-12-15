@@ -20,7 +20,7 @@ g_{s0}=Z_{g_s}g_s,\qquad e_0=Z_ee,\qquad m_{f0}=Z_{m_f}m_f,\qquad m_{\alpha0}=Z_
 $$
 
 ### 2. Why the list is short
-- **One $e$:** the Ward identity $Z_{1,\psi}^e=Z_{2,\psi}$ ties the electric vertex renormalisation to the fermion field renormalisation for every charged species.
+- **One $e$:** the Ward identity $Z_{\psi,1,e}=Z_{2,\psi}$ ties the electric vertex renormalisation to the fermion field renormalisation for every charged species.
 - **One $g_s$:** the Slavnov–Taylor identities equate the colour coupling renormalisation in the quark–gluon, three-gluon, four-gluon and ghost–gluon vertices.
 - **Nine masses:** one counterterm for each of the six quark flavours and three charged leptons.
 - **No gauge-boson mass terms:** photon and gluon self-energies are transverse.

@@ -16,7 +16,7 @@ A Cartan subalgebra $\mathfrak h$ of a semisimple complex Lie algebra is a maxim
 A root is a nonzero linear functional $\alpha:\mathfrak h\to\mathbb{C}$ with $[H,E_\alpha]=\alpha(H)E_\alpha$ for all $H\in\mathfrak h$, the $E_\alpha$ being the root spaces. With $H_1=J_z$, $H_2=K_z$ the root vectors are
 
 $$
-E_1=J_++iK^+,\quad E_2=J_+-iK^+,\quad E_3=J_-+iK^-,\quad E_4=J_--iK^-,
+E_1=J_++iK_{+},\quad E_2=J_+-iK_{+},\quad E_3=J_-+iK_{-},\quad E_4=J_--iK_{-},
 $$
 
 carrying the four roots $\alpha_1=(H_1\mapsto-i,\,H_2\mapsto-1)$, $\alpha_2=(H_1\mapsto-i,\,H_2\mapsto+1)$, $\beta_1=(H_1\mapsto+i,\,H_2\mapsto-1)$, $\beta_2=(H_1\mapsto+i,\,H_2\mapsto+1)$. The $H_1$ entry is imaginary because $J_z$ is anti-Hermitian and the $H_2$ entry real because $K_z$ is Hermitian; in the physicist's convention every generator is multiplied by $i$ and the two entries exchange their natures, the $H_1$ values becoming the real $\mp1$ — nothing in the article depends on which is used. Each root space is one-dimensional, and the four root vectors with the two Cartan elements span the six-dimensional algebra, a direct sum of vector spaces and not of algebras, since the root vectors do not commute with each other and their brackets return Cartan elements.

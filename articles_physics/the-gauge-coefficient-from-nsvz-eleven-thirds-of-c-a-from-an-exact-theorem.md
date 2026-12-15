@@ -22,19 +22,19 @@ $$
 and at one loop the coefficients add:
 
 $$
-b_{0}^{\mathcal{N}=1}=b_{0}^{\text{YM}}+b_{0}^{\text{adjoint Weyl}} .
+b_{\mathcal{N}=1,0}=b_{\text{YM},0}+b_{\text{adjoint Weyl},0} .
 $$
 
 **The adjoint Weyl's coefficient.** A Weyl field is half a Dirac field — this is the corpus's counting convention, stated in [the matter article](the-fermion-and-scalar-loops-weyl-dirac-majorana-and-the-count-of-states.html) and verified there against super-Yang–Mills's own value. In the adjoint, $T_R=C_A$, and the index of the adjoint is $C_A$ by the identity $T(\text{adjoint})=C_A$ of [the group-theory article](the-group-theory-the-coefficient-needs-casimirs-indices-and-the-adjoint-trace.html). So
 
 $$
-b_{0}^{\text{adjoint Weyl}}=-\frac43\,T_RN_f\Big|_{N_f=1/2,\ T_R=C_A}=-\frac43\cdot\frac12\,C_A=-\frac23\,C_A .
+b_{\text{adjoint Weyl},0}=-\frac43\,T_RN_f\Big|_{N_f=1/2,\ T_R=C_A}=-\frac43\cdot\frac12\,C_A=-\frac23\,C_A .
 $$
 
-**The gauge sector.** With $b_{0}^{\mathcal{N}=1}=3C_A$ from NSVZ,
+**The gauge sector.** With $b_{\mathcal{N}=1,0}=3C_A$ from NSVZ,
 
 $$
-\boxed{\;b_{0}^{\text{YM}}=3C_A+\frac23C_A=\frac{11}{3}C_A\;}
+\boxed{\;b_{\text{YM},0}=3C_A+\frac23C_A=\frac{11}{3}C_A\;}
 $$
 
 The subtraction is the whole derivation: the exact supersymmetric value *minus* the computed matter value is the gauge value, and no gluon loop was integrated to obtain it.
@@ -54,7 +54,7 @@ The subtraction is the whole derivation: the exact supersymmetric value *minus* 
 **The arithmetic, which tests the scalar.** Assembling from the pieces,
 
 $$
-b_{0}^{\mathcal{N}=2}=\frac{11}{3}C_A-\frac43C_A-\frac13C_A=\frac63C_A=2C_A\ \checkmark
+b_{\mathcal{N}=2,0}=\frac{11}{3}C_A-\frac43C_A-\frac13C_A=\frac63C_A=2C_A\ \checkmark
 $$
 
 where the $-\frac13C_A$ is the complex adjoint scalar's: $T_Sn_s=2C_A$, entry $-\frac16\cdot2C_A$. The check is not a check of $\frac{11}{3}$ alone — it uses all three numbers, and it fails if any one of them is wrong. Given $\frac{11}{3}$ from the $\mathcal{N}=1$ argument and $\frac43$ from the fermion integral, it *predicts* the scalar's $\frac13$, which [the scalar article](the-scalar-loop-and-its-seagull-one-sixth-and-the-factor-of-four.html) then obtains by an independent integral. Two exact theorems and two integrals over-determine three numbers, and the redundancy closes.

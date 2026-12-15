@@ -36,7 +36,7 @@ $$
 $$
 
 ### 4. No gluon dynamics
-No colour gauge interaction, no colour beta function, no confinement, no glueballs, no chiral condensate, no $\theta_{\mathrm{QCD}}$. The axial anomaly keeps only its electromagnetic term $e^2\sum_\psi N_cQ_\psi^2F\tilde F/(16\pi^2)$. Physical phenomena include positronium/hydrogen-like bound states, Compton scattering, pair production, light-by-light scattering, and the perturbative quark-loop contribution to vacuum polarisation. At finite $T$ there is an $e^\pm\gamma$ pair plasma and, at higher $T$, a quark–photon plasma with the colour degeneracy.
+No colour gauge interaction, no colour beta function, no confinement, no glueballs, no chiral condensate, no $\theta_{\mathrm{QCD}}$. The axial anomaly keeps only its electromagnetic term $e^2\sum_\psi N_cQ_\psi^2F\tilde F/(16\pi^2)$. Physical phenomena include positronium/hydrogen-like bound states, Compton scattering, pair production, light-by-light scattering, and the perturbative quark-loop contribution to vacuum polarisation. At finite $T$ there is an $e_{\pm}\gamma$ pair plasma and, at higher $T$, a quark–photon plasma with the colour degeneracy.
 
 ### 5. Absence checks
 No gluon, colour interaction, theta angle, confinement or colour anomaly; no weak, scalar or neutrino content.

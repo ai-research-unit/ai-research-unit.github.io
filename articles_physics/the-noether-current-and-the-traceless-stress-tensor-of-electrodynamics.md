@@ -18,7 +18,7 @@ $$
 J_{\imath}=-\frac{\partial\mathcal L_{\mathrm{em}}}{\partial A_{\imath}},
 \qquad
 T_{\imath\jmath}=F_{\imath\alpha}F_{\jmath\alpha}-\tfrac14\delta_{\imath\jmath}F^{2}
-+T^{\text{matter}}_{\imath\jmath},
++T_{\text{matter},\imath\jmath},
 \qquad
 T_{\imath\imath}=0\ \text{(Maxwell)},\qquad m_f\bar{\tilde{Ξ}}_f\tilde{Ξ}_f\ \text{(Dirac)} .
 \;}
@@ -75,14 +75,14 @@ form. In the corpus's units $J_0=2\pi e\sum_f\tilde{Ξ}_f^{\dagger}Q_f\tilde{Ξ}
 **The derivation.** Translation invariance gives the canonical tensor
 
 $$
-T^{\text{can}}_{\imath\jmath}
+T_{\text{can},\imath\jmath}
 =\frac{\partial\mathcal L}{\partial(\partial_{\imath}\xi)}\,\partial_{\jmath}\xi-\delta_{\imath\jmath}\mathcal L ,
 $$
 
 summed over every field $\xi$. For the Maxwell field alone,
 
 $$
-T^{\text{can}}_{\imath\jmath}=-F_{\imath\alpha}\partial_{\jmath} A_\alpha+\tfrac14\delta_{\imath\jmath}F^{2}.
+T_{\text{can},\imath\jmath}=-F_{\imath\alpha}\partial_{\jmath} A_\alpha+\tfrac14\delta_{\imath\jmath}F^{2}.
 $$
 
 **The two defects.** It is not symmetric — $F_{\imath\alpha}\partial_{\jmath} A_\alpha$ is not symmetric in
@@ -90,7 +90,7 @@ $\imath\jmath$ — and it is not gauge invariant. The second defect is easy to s
 $A_\alpha\mapsto A_\alpha+\partial_\alpha\Lambda$,
 
 $$
-\delta T^{\text{can}}_{\imath\jmath}
+\delta T_{\text{can},\imath\jmath}
 =-F_{\imath\alpha}\partial_{\jmath}\partial_\alpha\Lambda
 =-\partial_\alpha\bigl(F_{\imath\alpha}\partial_{\jmath}\Lambda\bigr)
 +\bigl(\partial_\alpha F_{\imath\alpha}\bigr)\partial_{\jmath}\Lambda ,
@@ -104,7 +104,7 @@ gravity couples to, because gravity couples off shell.
 the divergence of the spin density:
 
 $$
-T^{\text{can}}_{[\imath\jmath]}=-\tfrac12\partial_\alpha\Sigma_{\alpha\imath\jmath},
+T_{\text{can},[\imath\jmath]}=-\tfrac12\partial_\alpha\Sigma_{\alpha\imath\jmath},
 $$
 
 with $\Sigma$ the spin current of the field. So the two defects have one cure: add a superpotential.
@@ -114,13 +114,13 @@ with $\Sigma$ the spin current of the field. So the two defects have one cure: a
 **The move.** Define
 
 $$
-T_{\imath\jmath}=T^{\text{can}}_{\imath\jmath}
+T_{\imath\jmath}=T_{\text{can},\imath\jmath}
 +\partial_\alpha\Sigma_{\alpha\imath\jmath},
 \qquad
 \Sigma_{\alpha\imath\jmath}=-\Sigma_{\imath\alpha\jmath}.
 $$
 
-Because $\Sigma$ is antisymmetric in its first two indices, $\partial_{\jmath} T_{\imath\jmath}=\partial_{\jmath} T^{\text{can}}_{\imath\jmath}$:
+Because $\Sigma$ is antisymmetric in its first two indices, $\partial_{\jmath} T_{\imath\jmath}=\partial_{\jmath} T_{\text{can},\imath\jmath}$:
 the divergence of the improvement vanishes identically, so the conserved densities are
 unchanged. What changes is the distribution of the stress, and the change is exactly what is needed to make it
 symmetric and gauge invariant.
@@ -195,7 +195,7 @@ a consistency condition and not a coincidence, and it is checked by computing bo
 
 ## The Matter's Stress
 
-**The fermion's canonical tensor.** $T^{\text{can}}_{\imath\jmath}=\tfrac{i}{2}\bigl(\bar{\tilde{Ξ}}iL_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}} \partial_{\jmath}\tilde{Ξ}-\partial_{\jmath}\left(i\bar{\tilde{Ξ}}\,\vec e_{\imath}\,\tilde{Ξ}\,\vec e_{\mathrm{spt}(\imath)}\right)\bigr)-\delta_{\imath\jmath}\mathcal L$
+**The fermion's canonical tensor.** $T_{\text{can},\imath\jmath}=\tfrac{i}{2}\bigl(\bar{\tilde{Ξ}}iL_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}} \partial_{\jmath}\tilde{Ξ}-\partial_{\jmath}\left(i\bar{\tilde{Ξ}}\,\vec e_{\imath}\,\tilde{Ξ}\,\vec e_{\mathrm{spt}(\imath)}\right)\bigr)-\delta_{\imath\jmath}\mathcal L$
 is not
 symmetric either; the Belinfante improvement with the spin current of the spinor makes it symmetric, and the result is
 the standard symmetric tensor whose $T_{00}$ is $\tilde{Ξ}^{\dagger}H\tilde{Ξ}$.
@@ -248,7 +248,7 @@ category would have no charge to call its own.
 2. The source. $\partial_{\jmath} F_{\jmath\imath}=J_{\imath}$: the theorem's current is Maxwell's right-hand side.
 3. Conservation, two ways. Field equation plus antisymmetry; second Noether off shell.
 4. The canonical tensor. Asymmetric, gauge-dependent; the change is a total derivative plus a field-equation term.
-5. The one defect. $T^{\text{can}}_{[\imath\jmath]}=-\tfrac12\partial_\alpha\Sigma_{\alpha\imath\jmath}$.
+5. The one defect. $T_{\text{can},[\imath\jmath]}=-\tfrac12\partial_\alpha\Sigma_{\alpha\imath\jmath}$.
 6. The improvement. $\partial_\alpha\Sigma_{\alpha\imath\jmath}$ with $\Sigma$ antisymmetric; divergence unchanged.
 7. The Maxwell tensor. $F_{\imath\alpha}F_{\jmath\alpha}-\tfrac14\delta_{\imath\jmath}F^{2}$; symmetric, invariant.
 8. The energy. $T_{00}=\tfrac12(E^{2}+B^{2})$, checked from $F^{2}=2(B^{2}-E^{2})$.
@@ -276,7 +276,7 @@ decomposes, and the quantity whose trace measures the breaking of scale invarian
 |---|---|
 | $J_{\imath}$ | the phase current, the Maxwell source |
 | $T_{\imath\jmath}$ | the stress tensor |
-| $T^{\text{can}}$ | the canonical tensor, before improvement |
+| $T_{\text{can}}$ | the canonical tensor, before improvement |
 | $\Sigma_{\alpha\imath\jmath}$ | the superpotential, antisymmetric in $\alpha\imath$ |
 | $\beta(e)$ | the beta function, $2e^{3}/3$ per species |
 

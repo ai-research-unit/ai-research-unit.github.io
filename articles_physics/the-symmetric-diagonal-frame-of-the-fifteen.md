@@ -3,6 +3,8 @@
 ----> <a href="../articles_physics_simplified/the-symmetric-diagonal-frame-of-the-fifteen_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
+**Model coupling normalization.** The primordial and left–right model couplings $g_4$, $g_L$ and $g_R$ are rationalized amplitude gauge couplings, with $\alpha_i=g_i^{2}/(4\pi)$ (the same convention as QCD's $\alpha_s=g_s^{2}/(4\pi)$). They are distinct from the corpus unrationalized electromagnetic charge symbols $e,g,g_{\mathrm Y}$ and therefore do not take the hat used in the Standard Model amplitude conversion; every mass display using $g_4$, $g_L$ or $g_R$ is already in this model amplitude normalization.
+
 ## Introduction
 
 Three of the fifteen generators are diagonal. Up to this point they have been written as one trace direction and two differences, $iD$, $d_2$ and $d_3$. That choice singles out one spatial line and then chains the other two, so it is not symmetric in the three vector units.

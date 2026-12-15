@@ -114,7 +114,7 @@ One constant is matched and fourteen are free, and the count is $10=1+2+4+3$.
 | quartics | $\lambda_{1},\dots,\lambda_{4}$ | free; boundedness constrains them, nothing fixes them |
 | Yukawa | $y$, $y'$ | free as matrices; the tie $y'=\tfrac14y$ is a choice, and it removes six numbers |
 
-The coupling is an input because a boundary condition is a value and a running is a computation. $\alpha_{4}(M_X)=0.058$ is read from below $M_{\mathrm{VR}}$; $\alpha_{4}(M_{P})=0.0135$ is then computed, and the two-loop term moves it by about two per cent. So the tree action has one measured number and fourteen free ones, counting the Yukawa block untied; the tie below reduces the fourteen to eight, and all of them are free in the honest sense: no equation of the phase determines them.
+The coupling is an input because a boundary condition is a value and a running is a computation. $\alpha_{4}(M_X)=0.058$ is read from below $M_{\mathrm{VR}}$; $\alpha_{4}(M_{P})=0.0132$ is then computed, and the two-loop term moves it by about two per cent. So the tree action has one measured number and fourteen free ones, counting the Yukawa block untied; the tie below reduces the fourteen to eight, and all of them are free in the honest sense: no equation of the phase determines them.
 
 The tie is worth its own sentence, because it is the one place a coefficient is chosen for a reason. Writing one matrix $y\,\bar\xi\Xi\xi$ sets $y'=\tfrac14y$, and the tie is a choice of ledger and not a group-theoretic fact: the product $\bar{\mathbf4}\otimes\mathbf4=\mathbf{15}\oplus\mathbf1$ carries two singlets, hence two matrices and eight numbers. A reader who wants an independent $y'$ is asking for a longer ledger, and the census prices it at a row and six parameters.
 
@@ -134,7 +134,7 @@ No statement about the vacuum's energy. The zero-point sum is a loop, so the tre
 
 **The strongest objection.** *If fourteen constants are free and four corrections are omitted, the tree action is a template and not a theory.* The objection is right about the values and wrong about the content, and the reply is the two exact statements above: the spectrum and the vertex ratio. A template with a fixed spectrum and a fixed ratio between two vertices is a theory with two predictions and fourteen parameters, which is not the same thing as a theory with no predictions.
 
-The error bar, in one line. The neglected correction is one power of $\alpha_{4}$, giving $\alpha_{4}/\pi=1.85\%$ at $M_X$ and $0.43\%$ at $M_{P}$, and the corner improves as the energy rises because the phase is asymptotically free — the one place where the above-$M_{\mathrm{VR}}$ reading inverts the below-$M_{\mathrm{VR}}$ one.
+The error bar, in one line. The neglected correction is one power of $\alpha_{4}$, giving $\alpha_{4}/\pi=1.85\%$ at $M_X$ and $0.42\%$ at $M_{P}$, and the corner improves as the energy rises because the phase is asymptotically free — the one place where the above-$M_{\mathrm{VR}}$ reading inverts the below-$M_{\mathrm{VR}}$ one.
 
 ## Checks
 
@@ -144,8 +144,8 @@ The error bar, in one line. The neglected correction is one power of $\alpha_{4}
 4. The $4$ in $\operatorname{tr}\Xi^{2}$ cancels between the potential and the kinetic term; the $4$ that survives is the ratio $16/4$, which is $\operatorname{tr}\mathbb 1$.
 5. $\binom{15}{2}=105$ pairs, $80$ nonzero, $25$ zero.
 6. $15\cdot16/2=120$ symmetric pairs, which is the count of the quartic's realisations and of $AA\Xi\Xi$.
-7. $\alpha_{4}/\pi=0.058/\pi=1.85\%$ and $0.0135/\pi=0.43\%$.
-8. $1/0.058=17.24$ and $1/0.0135=74.07$, and the running between them is $56.8$, which is $1.804\ln(M_{P}/M_X)$ as [the coupling](the-primordial-coupling.html) states it.
+7. $\alpha_{4}/\pi=0.058/\pi=1.85\%$ and $0.0132/\pi=0.42\%$.
+8. $1/0.058=17.24$ and $1/0.0132=75.85$, and the running between them is $58.6$, which is $1.804\ln(M_{P}/M_X)$ as [the coupling](the-primordial-coupling.html) states it.
 9. The quadratic form at the origin has rank $16$ for $\mu_{\Xi}>0$, so all sixteen components are massive and none is eaten.
 10. $6-2=4$: the potential's six constants appear as two two-point numbers and four four-point numbers.
 
@@ -155,7 +155,7 @@ The tree action is the whole action read as a classical functional, and what it 
 
 It fixes two statements exactly. The quadratic form gives sixteen masses from two numbers, fifteen at $\mu_{\Xi}$ and one at $\mu_{\Xi}+4\mu_{s}$, with the four equal to $\operatorname{tr}\mathbb 1$ produced twice. And the quartic is the square of the triple, the phase's analogue of $g=2$: a relation between two vertices that the tree theory fixes and a loop spoils through the running of one coupling.
 
-**It fixes no values.** One coupling is matched below $M_{\mathrm{VR}}$ and fourteen of the untied fifteen are free; the tie $y'=\tfrac14y$ is a choice of ledger that removes six of the eight Yukawa numbers and leaves eight free in all. **The error bar is $\alpha_{4}/\pi$**, $1.85\%$ at $M_X$ and $0.53\%$ at $M_{P}$, and it shrinks as the energy rises.
+**It fixes no values.** One coupling is matched below $M_{\mathrm{VR}}$ and fourteen of the untied fifteen are free; the tie $y'=\tfrac14y$ is a choice of ledger that removes six of the eight Yukawa numbers and leaves eight free in all. **The error bar is $\alpha_{4}/\pi$**, $1.85\%$ at $M_X$ and $0.42\%$ at $M_{P}$, and it shrinks as the energy rises.
 
 ## Summary of Notation
 
@@ -167,7 +167,7 @@ It fixes two statements exactly. The quadratic form gives sixteen masses from tw
 | $\lambda_{1}$–$\lambda_{4}$ | the four quartics, one amplitude on the scalar's four-point vertex |
 | $y$, $y'$ | the two Yukawa matrices, eight real numbers, tied by $y'=\tfrac14y$ |
 | $g_{AAA}$, $g_{AAAA}$ | the cubic and quartic gauge vertices, related by $g_{AAAA}=g_{AAA}^{2}$ |
-| $\alpha_{4}/\pi$ | the corner's error bar: $1.85\%$ at $M_X$, $0.43\%$ at $M_{P}$ |
+| $\alpha_{4}/\pi$ | the corner's error bar: $1.85\%$ at $M_X$, $0.42\%$ at $M_{P}$ |
 
 ## Further Reading
 

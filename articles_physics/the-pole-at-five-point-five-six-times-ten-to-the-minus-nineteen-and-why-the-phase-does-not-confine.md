@@ -1,5 +1,6 @@
 # __The Pole at $5.56\times10^{-19}$, and Why the Phase Does Not Confine__
 
+
 ----> <a href="../articles_physics_simplified/the-pole-at-five-point-five-six-times-ten-to-the-minus-nineteen-and-why-the-phase-does-not-confine_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
@@ -62,7 +63,7 @@ which is weak: between four and five per mille per loop.
 
 **How far strong coupling is.** Each decade of running downward changes $1/g^{2}$ by $\frac{b_0}{8\pi^{2}}\ln10=0.14354\times2.303=0.3305$. Strong coupling is $g^{2}\sim4\pi$, i.e. $1/g^{2}=0.0796$, so reaching it from $1.360$ needs $1.28/0.3305=3.9$ decades, and reaching the pole needs $1.360/0.3305=4.1$ decades. So the coupling becomes order $4\pi$ at about $9.48\times10^{-19}$ and diverges at $5.56\times10^{-19}$ — both four decades below the boundary, in a region where the phase has already been replaced.
 
-**The statement, then.** Within its phase the $\mathrm{SU}(4)$ coupling runs from $g_4^{2}=0.735$ at $M_{\mathrm{VR}}$ upward to $0.169$ at $M_P$ — downward in $g^{2}$, and never large. There is no scale inside the phase at which it is strong, so there is no strong-coupling dynamics inside the phase to confine anything. The phase ends because the scalar potential's minimum moves and the content changes at $M_{\mathrm{VR}}$, which is a fact about $V(\Xi)$ and its parameters, not about the running.
+**The statement, then.** Within its phase the $\mathrm{SU}(4)$ coupling runs from $g_4^{2}=0.735$ at $M_{\mathrm{VR}}$ upward to $0.166$ at $m_P$ — downward in $g^{2}$, and never large. There is no scale inside the phase at which it is strong, so there is no strong-coupling dynamics inside the phase to confine anything. The phase ends because the scalar potential's minimum moves and the content changes at $M_{\mathrm{VR}}$, which is a fact about $V(\Xi)$ and its parameters, not about the running.
 
 **What would change the conclusion.** A larger $g_4^{2}(M_X)$ — the import — would move the pole up: doubling it halves the exponent, giving $M_Xe^{-4.77}=6.54\times10^{-17}$, still below $M_{\mathrm{VR}}$ but much closer. The corpus's conclusion is therefore a statement about the imported value as much as about $b_0$, and [the primordial coupling](the-primordial-coupling.html) says so.
 

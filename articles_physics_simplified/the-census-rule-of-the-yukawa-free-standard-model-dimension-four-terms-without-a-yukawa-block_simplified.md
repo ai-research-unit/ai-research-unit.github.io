@@ -1,5 +1,8 @@
 # __The Census Rule of the Yukawa-Free Standard Model: Dimension-Four Terms Without a Yukawa Block__ (simplified)
 
+**Coupling convention.** The corpus unrationalized charges satisfy $e^2=\alpha_u$ and $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$; the rationalized amplitude couplings used in the mass, decay, vertex and gauge-self-interaction displays are $\hat e=2\sqrt2\pi e$, $\hat g=2\sqrt2\pi g$, $\hat g_{\mathrm Y}=2\sqrt2\pi g_{\mathrm Y}$, so $\hat e=\hat g\sin\theta_W=\hat g_{\mathrm Y}\cos\theta_W$.
+
+
 ----> <a href="../articles_physics/the-census-rule-of-the-yukawa-free-standard-model-dimension-four-terms-without-a-yukawa-block.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 

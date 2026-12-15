@@ -138,7 +138,7 @@ the squaring is exact for a constant background and the last term is the spin's 
 **The divergent part.** In four dimensions the logarithm's pole is fixed by the second Seeley–DeWitt coefficient,
 
 $$
-\Gamma_{\mathrm{f}}^{\mathrm{div}}=-\frac{1}{16\pi^{2}\epsilon}\int d^{4}x\;\operatorname{tr}\Bigl(\tfrac{1}{2}\mathbb M^{4}+\tfrac{1}{12}\mathbb M^{2}F_{\mu\nu}F_{\mu\nu}+\dots\Bigr),
+\Gamma_{\mathrm{f},\mathrm{div}}=-\frac{1}{16\pi^{2}\epsilon}\int d^{4}x\;\operatorname{tr}\Bigl(\tfrac{1}{2}\mathbb M^{4}+\tfrac{1}{12}\mathbb M^{2}F_{\mu\nu}F_{\mu\nu}+\dots\Bigr),
 $$
 
 so the fermion's contribution to the counterterms is a function of $\operatorname{tr}\mathbb M^{4}=y^{4}\operatorname{tr}\Xi_{0}^{4}$ and of $\operatorname{tr}\mathbb M^{2}=y^{2}\operatorname{tr}\Xi_{0}^{2}$ — two invariants, both traceless, and no third.

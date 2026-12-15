@@ -26,7 +26,7 @@ for all biquaternions $\tilde{Q},\tilde Q_1$. A multiplicative quadratic form on
 Four statements organize the article. The first three are the levels at which the identification by the **form** can be read; the fourth is the level supplied by the **product**.
 
 - **At the complex level**, $\langle\cdot\rangle_{\natural}$ is a nondegenerate symmetric form on $\mathbb{B}\cong\mathbb{C}^4$, and the automorphism group is the complex orthogonal group $O(4,\mathbb{C})$. Via the determinant realization $N=\det\mathsf M_2$, the connected component is $SO(4,\mathbb{C})\cong(SL(2,\mathbb{C})\times SL(2,\mathbb{C}))/\{\pm(e_t,e_t)\}$, acting by $\tilde{Q}\mapsto A\tilde{Q}B^{*}$.
-- **At the real level**, the restricted form on the anti-Hermitian slice is the Minkowski interval $\langle\tilde Q\rangle_\natural$ with $Q_t=i q'_t$, and the automorphisms preserving the slice are the real orthogonal maps of inertia $(3,1)$, with identity component the restricted Lorentz group $SO^+(1,3)$.
+- **At the real level**, the restricted form on the anti-Hermitian slice is the Minkowski interval $\langle\tilde Q\rangle_\natural$ with $Q_t=i q'_t$, and the automorphisms preserving the slice are the real orthogonal maps of inertia $(3,1)$, with identity component the restricted Lorentz group $SO_{+}(1,3)$.
 - **At the rotor level**, the identity component is exactly the group of Hermitian pairs $\tilde{Q}\mapsto\tilde U_{\mathrm{lor}}\tilde{Q}\tilde U_{\mathrm{lor}}{}^{*}$ with the Lorentz rotor $\tilde U_{\mathrm{lor}}$, a unit-norm biquaternion, and the correspondence is two-to-one.
 - **At the algebra level**, the automorphisms that preserve the **product** and not only the form are the inner ones, and they form the subfamily $AB^{*}=I$, the group $SO(3,\mathbb{C})\cong PGL(2,\mathbb{C})$ inside $SO(4,\mathbb{C})$. As a real group this is again the restricted Lorentz group, and it acts as the Lorentz group on a real coordinate system that is *bilinear* in the coordinates of a complex 3-space, with the causal structure following from an identity rather than from a postulate. That route is the source's, and the section *The Algebra Automorphisms: the Diagonal, and an Induced Causality* treats it as the middle case between the norm and the slice.
 
@@ -203,7 +203,7 @@ $$
 \boxed{\ \mathcal{G} \;\cong\; O(1,3)\ } ,
 $$
 
-the full Lorentz group including the discrete reflections and the time-reversal and parity components. The connected component of the identity is the **restricted Lorentz group** $SO^+(1,3)$: the transformations that are proper (determinant $+1$) and orthochronous (preserve the time direction). This is the group the algebra supplies at the real level: the automorphisms of the biquaternion norm that respect the material slice.
+the full Lorentz group including the discrete reflections and the time-reversal and parity components. The connected component of the identity is the **restricted Lorentz group** $SO_{+}(1,3)$: the transformations that are proper (determinant $+1$) and orthochronous (preserve the time direction). This is the group the algebra supplies at the real level: the automorphisms of the biquaternion norm that respect the material slice.
 
 The discrete components are automorphisms of the form and are not Hermitian pairs; they include spatial reflection and time reversal, which are outer with respect to $SU(2)$. $SU(2)$ covers only the identity component, which is why a spinor or a rotor is not by itself sensitive to orientation-reversing transformations.
 
@@ -251,7 +251,7 @@ using $\langle\tilde U_{\mathrm{lor}}\rangle_{\natural} = 1$ and $\langle\tilde 
 **It defines a homomorphism.** Since $\pi(\tilde U_{\mathrm{lor},1})\pi(\tilde U_{\mathrm{lor},2}) = \pi(\tilde U_{\mathrm{lor},1}\tilde U_{\mathrm{lor},2})$ and $(\tilde U_{\mathrm{lor}}\tilde{Q}\tilde U_{\mathrm{lor}}{}^{*})^{*}$ reuses the same $\tilde U_{\mathrm{lor}}$ on both sides, the assignment is a continuous group homomorphism
 
 $$
-\pi:\ SL(2,\mathbb{C}) = \{\tilde U_{\mathrm{lor}} : \langle\tilde U_{\mathrm{lor}}\rangle_{\natural} = 1\} \longrightarrow SO^+(1,3).
+\pi:\ SL(2,\mathbb{C}) = \{\tilde U_{\mathrm{lor}} : \langle\tilde U_{\mathrm{lor}}\rangle_{\natural} = 1\} \longrightarrow SO_{+}(1,3).
 $$
 
 Its kernel is the set of rotors acting trivially on every $\tilde{Q}\in\mathbb{B}_{\Phi}$. Since $-e_t$ is central,
@@ -266,13 +266,13 @@ so $\pm e_t$ act identically, and no other element does; hence
 $$
 \ker\pi = \{\pm e_t\}\cong\mathbb{Z}/2\mathbb{Z},
 \qquad
-SO^+(1,3)\cong SL(2,\mathbb{C})/\{\pm e_t\}.
+SO_{+}(1,3)\cong SL(2,\mathbb{C})/\{\pm e_t\}.
 $$
 
-The map $\pi$ is **surjective** onto $SO^+(1,3)$; that every proper orthochronous Lorentz transformation of $\mathbb{B}_{\Phi}$ arises as a Hermitian pair is the standard theorem that $SL(2,\mathbb{C})$ is the double cover of the restricted Lorentz group, and it is cited here as standard rather than re-derived. The identification of the previous section is therefore complete at the level of the identity component:
+The map $\pi$ is **surjective** onto $SO_{+}(1,3)$; that every proper orthochronous Lorentz transformation of $\mathbb{B}_{\Phi}$ arises as a Hermitian pair is the standard theorem that $SL(2,\mathbb{C})$ is the double cover of the restricted Lorentz group, and it is cited here as standard rather than re-derived. The identification of the previous section is therefore complete at the level of the identity component:
 
 $$
-\boxed{\; SO^+(1,3)\;\cong\;SL(2,\mathbb{C})/\{\pm e_t\}
+\boxed{\; SO_{+}(1,3)\;\cong\;SL(2,\mathbb{C})/\{\pm e_t\}
 \;=\;\{\pi(\tilde U_{\mathrm{lor}}): \langle\tilde U_{\mathrm{lor}}\rangle_{\natural}=1\}/\ker\pi\;}.
 $$
 
@@ -296,7 +296,7 @@ SO(3,\mathbb{C}) \;\cong\; \frac{SL(2,\mathbb{C})}{\{\pm e_t\}} \;\subset\; SO(4
 \text{the adjoint-inverse subfamily}.
 $$
 
-Two consequences are worth separating. The algebra automorphisms are exactly the norm automorphisms whose **two chiral factors are adjoint-inverse** — the ones that preserve the multiplication and not merely the quadratic form. And it is this subfamily, not an arbitrary pair, that is real-isomorphic to the Lorentz group: $SO(3,\mathbb{C})$ and $SO^+(1,3)$ are both $PSL(2,\mathbb{C})$, connected of real dimension six, hence the same real group. The group recovered from the **algebra** is thus the restricted Lorentz group, whereas the group recovered from the **form** alone is the larger $SO(4,\mathbb{C})$; the source reads this as evidence that the algebra, not the form, is the primitive object.
+Two consequences are worth separating. The algebra automorphisms are exactly the norm automorphisms whose **two chiral factors are adjoint-inverse** — the ones that preserve the multiplication and not merely the quadratic form. And it is this subfamily, not an arbitrary pair, that is real-isomorphic to the Lorentz group: $SO(3,\mathbb{C})$ and $SO_{+}(1,3)$ are both $PSL(2,\mathbb{C})$, connected of real dimension six, hence the same real group. The group recovered from the **algebra** is thus the restricted Lorentz group, whereas the group recovered from the **form** alone is the larger $SO(4,\mathbb{C})$; the source reads this as evidence that the algebra, not the form, is the primitive object.
 
 **What it acts on, and what it preserves.** The inner automorphism fixes $2\,\mathrm{Sc}\,\tilde{Q}$ and therefore the scalar coordinate $z_0$, and it acts on the scalar-free part $\tilde Q_{\mathrm{v}}=\tilde{Q}-\mathrm{Sc}(\tilde{Q})e_t$ by the same subfamily, $\tilde Q_{\mathrm{v}}\mapsto A\tilde Q_{\mathrm{v}} B^{*}$ with $AB^{*}=I$, preserving $\langle\tilde Q_{\mathrm{v}}\rangle_{\natural}$. The scalar-free part is three-dimensional over $\mathbb{C}$, and on it the action is the **complex-orthogonal** one: with $x=(z_1,z_2,z_3)$,
 
@@ -444,11 +444,11 @@ $$
 where $\mathrm{i}$ is the complexification unit — distinct from the algebra's own central $i$ — gives two commuting copies of the rotation algebra,
 
 $$
-[\mathcal{N}^{+}_{\imath},\mathcal{N}^{+}_{\jmath}] = \varepsilon_{\imath\jmath k}\mathcal{N}^{+}_{\imath},
+[\mathcal{N}_{+,\imath},\mathcal{N}_{+,\jmath}] = \varepsilon_{\imath\jmath k}\mathcal{N}_{+,\imath},
 \qquad
-[\mathcal{N}^{-}_{\imath},\mathcal{N}^{-}_{\jmath}] = \varepsilon_{\imath\jmath k}\mathcal{N}^{-}_{\imath},
+[\mathcal{N}_{-,\imath},\mathcal{N}_{-,\jmath}] = \varepsilon_{\imath\jmath k}\mathcal{N}_{-,\imath},
 \qquad
-[\mathcal{N}^{+}_{\imath},\mathcal{N}^{-}_{\jmath}] = 0 .
+[\mathcal{N}_{+,\imath},\mathcal{N}_{-,\jmath}] = 0 .
 $$
 
 The factor $\tfrac14$ is forced by the normalization $[\mathcal{J}_{\imath},\mathcal{J}_{\jmath}] = 2\varepsilon_{\imath\jmath k}\mathcal{J}_{\imath}$. With $\mathcal{K}_{\imath} = i\vec e_{\imath}$ and $\mathrm{i}$ a second central imaginary unit, the combination can be written $\mathcal{N}_{\pm,\imath} = \tfrac14\left(1 \pm \mathrm{i} i\right)\vec e_{\imath}$, and its central factor is idempotent up to a factor two,
@@ -459,13 +459,13 @@ $$
 (\mathrm{i} i)^2 = \mathrm{i}^2 i^2 = +e_t .
 $$
 
-This is what makes each combination close on itself with the same structure constants, and what makes the two commute: $\left(1 + \mathrm{i} i\right)\left(1 - \mathrm{i} i\right) = 1 - (\mathrm{i} i)^2 = 0$. For $[\mathcal{N}^{+}_{\imath},\mathcal{N}^{+}_{\jmath}]$ the central factor contributes $(1+\mathrm{i} i)^2 = 2(1+\mathrm{i} i)$ and the quaternion commutator contributes $[\vec e_{\imath},\vec e_{\jmath}] = 2\varepsilon_{\imath\jmath k}\vec e_{\imath}$, so the product is $4\varepsilon_{\imath\jmath k}\left(1+\mathrm{i} i\right)\vec e_{\imath}/16 = \varepsilon_{\imath\jmath k}\mathcal{N}^{+}_{\imath}$, as displayed. The combinations are the ones that diagonalize the adjoint action of the complexified boost generator. This is the Lie-algebra shadow of the group isomorphism $SO(4,\mathbb{C})\cong(SL(2,\mathbb{C})\times SL(2,\mathbb{C}))/\mathbb{Z}_2$ of the complex section: the two factors are the two commuting copies of the complexified rotation algebra. The care needed here is that $\mathrm{i}$ is the complexification unit and not the algebra's scalar imaginary; the latter already appears in $\mathcal{K}_{\imath} = i\vec e_{\imath}$, and conflating the two would be a notational error. The distinction is the same one that separates the real form $\mathrm{SO}(1,3)$ from its complexification.
+This is what makes each combination close on itself with the same structure constants, and what makes the two commute: $\left(1 + \mathrm{i} i\right)\left(1 - \mathrm{i} i\right) = 1 - (\mathrm{i} i)^2 = 0$. For $[\mathcal{N}_{+,\imath},\mathcal{N}_{+,\jmath}]$ the central factor contributes $(1+\mathrm{i} i)^2 = 2(1+\mathrm{i} i)$ and the quaternion commutator contributes $[\vec e_{\imath},\vec e_{\jmath}] = 2\varepsilon_{\imath\jmath k}\vec e_{\imath}$, so the product is $4\varepsilon_{\imath\jmath k}\left(1+\mathrm{i} i\right)\vec e_{\imath}/16 = \varepsilon_{\imath\jmath k}\mathcal{N}_{+,\imath}$, as displayed. The combinations are the ones that diagonalize the adjoint action of the complexified boost generator. This is the Lie-algebra shadow of the group isomorphism $SO(4,\mathbb{C})\cong(SL(2,\mathbb{C})\times SL(2,\mathbb{C}))/\mathbb{Z}_2$ of the complex section: the two factors are the two commuting copies of the complexified rotation algebra. The care needed here is that $\mathrm{i}$ is the complexification unit and not the algebra's scalar imaginary; the latter already appears in $\mathcal{K}_{\imath} = i\vec e_{\imath}$, and conflating the two would be a notational error. The distinction is the same one that separates the real form $\mathrm{SO}(1,3)$ from its complexification.
 
 ## What the Algebra Supplies and What Is Standard
 
 **Supplied by the algebra.** The fact that the biquaternion norm is multiplicative, and therefore that it is the algebra's own quadratic structure; the determinant realization $N = \det$, which turns the automorphism problem into a problem about $M_2(\mathbb{C})$; the restriction of the complex form to the real slices, with the inertia table; the identification of the automorphisms preserving the material slice with $O(1,3)$, and of the identity component with the Hermitian pairs; and the infinitesimal algebra with its rotation-boost split and its minus sign on the boost-boost bracket.
 
-**Standard mathematics transcribed.** The classification of nondegenerate complex quadratic forms, the isomorphism $SO(4,\mathbb{C})\cong(SL(2,\mathbb{C})\times SL(2,\mathbb{C}))/\mathbb{Z}_2$, the double cover $SL(2,\mathbb{C})\to SO^+(1,3)$, and the real forms of $\mathrm{SO}(4,\mathbb{C})$ are standard Lie theory. The surjectivity of the rotor map is the standard covering theorem and is cited, not re-derived; what is derived here is the algebraic form of the action and its kernel.
+**Standard mathematics transcribed.** The classification of nondegenerate complex quadratic forms, the isomorphism $SO(4,\mathbb{C})\cong(SL(2,\mathbb{C})\times SL(2,\mathbb{C}))/\mathbb{Z}_2$, the double cover $SL(2,\mathbb{C})\to SO_{+}(1,3)$, and the real forms of $\mathrm{SO}(4,\mathbb{C})$ are standard Lie theory. The surjectivity of the rotor map is the standard covering theorem and is cited, not re-derived; what is derived here is the algebraic form of the action and its kernel.
 
 **Interpretation.** The interpretation of the material slice as physical spacetime, and of its biquaternion-norm automorphisms as the Lorentz group, is the framework's structural hypothesis. The group-theoretic content is exact; the physical assignment is the hypothesis, and it is the same hypothesis that the foundational articles *Four-Vectors and the Interval* and *Introduction to the Biquaternion Universe* state.
 
@@ -475,7 +475,7 @@ This is what makes each combination close on itself with the same structure cons
 
 1. **Automorphisms of the full algebra.** The maps considered here preserve the biquaternion norm and, at the real level, the material slice. The $\mathbb{C}$-algebra automorphisms of $\mathbb{B}\cong M_2(\mathbb{C})$ are the inner automorphisms, the subfamily $AB^{*}=I$ of the form automorphisms. The group-theoretic half of the question has a sharp answer, given in the section above: the subgroup is the **adjoint-inverse subfamily** $SO(3,\mathbb{C})\cong PGL(2,\mathbb{C})$ inside $SO(4,\mathbb{C})$, and as a real group it is the restricted Lorentz group itself — which is why a construction can take the algebra automorphisms, rather than the slice automorphisms, as the physical Lorentz group. What remains open is whether the framework adopts that interpretation, in which Minkowski space is a bilinear image of $\mathbb{C}^3$ and the causal structure follows from the Lagrange identity, or keeps the slice interpretation of the summary. The corpus records the construction and its checks, and leaves the choice to the foundational articles.
 
-2. **The discrete components.** $O(1,3)$ has four components; $SU(2)$ covers only $SO^+(1,3)$. Parity and time reversal are form automorphisms outside $SU(2)$. Whether the framework can represent them by an operation on biquaternion fields — rather than on four-vectors — without leaving the algebra is not settled here.
+2. **The discrete components.** $O(1,3)$ has four components; $SU(2)$ covers only $SO_{+}(1,3)$. Parity and time reversal are form automorphisms outside $SU(2)$. Whether the framework can represent them by an operation on biquaternion fields — rather than on four-vectors — without leaving the algebra is not settled here.
 
 3. **Real forms and the two sectors.** Both $\mathbb{B}_{\Phi}$ and $\mathbb{B}_{\Psi}$ restrict the form to a Lorentzian inertia — $(3,1)$ on the material slice and $(1,3)$ on the informational one — and $\mathbb{B}_{H}$ to $(4,0)$. The Euclidean real form is thus available. Is the Euclidean form, and the compact group it defines, the home of the informational sector's own symmetries? The question connects this article to *Introduction to the Biquaternion Universe*.
 
@@ -517,7 +517,7 @@ $$
 so the automorphisms preserving the slice form $O(1,3)$, with identity component the restricted Lorentz group. That component is exactly the group of Hermitian pairs,
 
 $$
-SO^+(1,3)\cong SL(2,\mathbb{C})/\{\pm e_t\},
+SO_{+}(1,3)\cong SL(2,\mathbb{C})/\{\pm e_t\},
 \qquad
 \tilde{Q}\mapsto\tilde U_{\mathrm{lor}}\tilde{Q}\tilde U_{\mathrm{lor}}{}^{*},
 \qquad
@@ -566,7 +566,7 @@ where $\sigma=z_1^2+z_2^2+z_3^2$. On that route the Minkowski form is induced fr
 | $\mathsf{M}_2:\mathbb{B}\to M_2(\mathbb{C})$, $\mathsf{M}_2(\vec e_{\imath})=-i\sigma_{\imath}$, $N=\det\mathsf{M}_2$ | Matrix realization; biquaternion norm is the determinant |
 | $L_{A}R_{B}:\tilde{Q}\mapsto A\tilde{Q}B^{*}$, $\det A\,\overline{\det B}=1$ | General norm-preserving complex map |
 | $SO(4,\mathbb{C})\cong(SL(2,\mathbb{C})\times SL(2,\mathbb{C}))/\{\pm(e_t,e_t)\}$ | Complex group |
-| $SO(3,\mathbb{C})\cong PGL(2,\mathbb{C})$ | Algebra automorphism group; the subfamily $AB^{*}=I$ of $SO(4,\mathbb{C})$; as a real group $SO^+(1,3)$ |
+| $SO(3,\mathbb{C})\cong PGL(2,\mathbb{C})$ | Algebra automorphism group; the subfamily $AB^{*}=I$ of $SO(4,\mathbb{C})$; as a real group $SO_{+}(1,3)$ |
 | $\sigma=z_1^2+z_2^2+z_3^2$ | Complex 3-metric on the vector part; invariant of the algebra automorphisms |
 | $T=\lvert\vec p\rvert^2+\lvert\vec q\rvert^2$, $\vec X=2\,\vec p\times\vec q$, $z_a=p_a+iq_a$ | Bilinear real coordinates of the diagonal route |
 | $\sigma\sigma^*=T^2-\lvert\vec X\rvert^2$ | Induced Minkowski interval; $\ge0$ by the Lagrange identity and AM–GM |
@@ -574,10 +574,10 @@ where $\sigma=z_1^2+z_2^2+z_3^2$. On that route the Minkowski form is induced fr
 | $\mathbb{B}_{\Phi}$, $\mathbb{B}_{\Psi}$ | Material (anti-Hermitian) and informational (Hermitian) slices |
 | $\mathbb{B}_{H}$, $\mathbb{B}_{iH}$, $\mathbb{B}_{C}$ | Real-quaternion, imaginary-quaternion, complex scalar subalgebras |
 | $\langle\tilde Q\rangle_\natural$, $Q_t=i q'_t$ | Level-2 Minkowski interval, the restriction of $\langle\cdot\rangle_{\natural}$ to $\mathbb{B}_{\Phi}$, inertia $(3,1)$ |
-| $O(1,3)$, $SO^+(1,3)$ | Lorentz group; restricted (proper orthochronous) Lorentz group |
+| $O(1,3)$, $SO_{+}(1,3)$ | Lorentz group; restricted (proper orthochronous) Lorentz group |
 | $\tilde U_{\mathrm{lor}}$, $\langle\tilde U_{\mathrm{lor}}\rangle_{\natural}=1$ | Unit-norm biquaternion (Lorentz rotor) |
 | $\tilde{Q}\mapsto\tilde U_{\mathrm{lor}}\tilde{Q}\tilde U_{\mathrm{lor}}{}^{*}$ | Hermitian pair; the automorphism of the slice |
-| $\pi:SL(2,\mathbb{C})\to SO^+(1,3)$, $\ker\pi=\{\pm e_t\}$ | Two-to-one covering homomorphism |
+| $\pi:SL(2,\mathbb{C})\to SO_{+}(1,3)$, $\ker\pi=\{\pm e_t\}$ | Two-to-one covering homomorphism |
 | $\mathfrak{sl}(2,\mathbb{C}) = \{X:\mathrm{Sc}(X)=0\}$ | Lie algebra; $\mathcal{J}_{\imath}=\vec e_{\imath}$ (rotations), $\mathcal{K}_{\imath}=i\vec e_{\imath}$ (boosts) |
 | $[\mathcal{K}_{\imath},\mathcal{K}_{\jmath}]=-2\varepsilon_{\imath\jmath k}\mathcal{J}_{\imath}$ | Boosts do not close; infinitesimal Wigner rotation |
 | $c = 1/\sqrt{\epsilon\mu}=1/n$ | Speed of light in the medium; one in vacuum |

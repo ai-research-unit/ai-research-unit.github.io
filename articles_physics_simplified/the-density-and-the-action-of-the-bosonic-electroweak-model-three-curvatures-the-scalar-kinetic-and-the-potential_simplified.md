@@ -1,5 +1,8 @@
 # __The Density and the Action of the Bosonic Electroweak Model: Three Curvatures, the Scalar Kinetic and the Potential__ (simplified)
 
+**Coupling convention.** The corpus unrationalized charges satisfy $e^2=\alpha_u$ and $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$; the rationalized amplitude couplings used in the mass, decay, vertex and gauge-self-interaction displays are $\hat e=2\sqrt2\pi e$, $\hat g=2\sqrt2\pi g$, $\hat g_{\mathrm Y}=2\sqrt2\pi g_{\mathrm Y}$, so $\hat e=\hat g\sin\theta_W=\hat g_{\mathrm Y}\cos\theta_W$.
+
+
 ----> <a href="../articles_physics/the-density-and-the-action-of-the-bosonic-electroweak-model-three-curvatures-the-scalar-kinetic-and-the-potential.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
@@ -8,9 +11,9 @@
 ## The Load-Bearing Ideas
 
 1. **Symmetric density.** $\mathcal L_{\mathrm{BE}}=-\tfrac14F_{a,\mu\nu}F_{a,\mu\nu}-\tfrac14B_{\mu\nu}B_{\mu\nu}+(D_\mu H)^\dagger(D_{\mu} H)+\mu^2H^\dagger H-\lambda(H^\dagger H)^2$.
-2. **Broken density.** The same action becomes three curvature terms ($W^\pm$, $Z$, photon), the two vector masses and the Higgs kinetic, mass, Higgs–vector and self-interaction terms.
+2. **Broken density.** The same action becomes three curvature terms ($W_{\pm}$, $Z$, photon), the two vector masses and the Higgs kinetic, mass, Higgs–vector and self-interaction terms.
 3. **Curvatures.** $F_{a,\mu\nu}=\partial_\mu W_{a,\nu}-\partial_\nu W_{a,\mu}+g\epsilon_{abc}W_{b,\mu} W_{c,\nu}$, $B_{\mu\nu}=\partial_\mu B_\nu-\partial_\nu B_\mu$.
-4. **Mass relations.** $M_W=gv/2$, $M_Z=\sqrt{g^2+g_{\mathrm Y}^2}v/2$, $M_A=0$.
+4. **Mass relations.** $M_W=\hat g\,v/2$, $M_Z=\sqrt{\hat g^2+\hat g_{\mathrm Y}^2}\,v/2$, $M_A=0$.
 5. **Action.** $S_{\mathrm{BE}}=\int d^4x\,\mathcal L_{\mathrm{BE}}$; its metric variation gives the stress–energy tensor, a sum of gauge and scalar parts.
 
 ## Preserved Numbers and Qualifications

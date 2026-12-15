@@ -78,7 +78,7 @@ so at the critical field it is $1.5\times10^{-4}$, and at a laboratory field $B=
 
 ### 5. The critical field and the boundary
 
-$B_{\mathrm c}=m^{2}/ϙ=5.12\times10^{-44}$ is where the expansion parameter is one and the effective theory stops being an expansion; above it pair production's imaginary part dominates and the real part is no longer the whole story. The number follows from the electron's mass and charge, $B_{\mathrm c}=m_e^{2}/(e/(2\pi))=5.12\times10^{-44}$, the field at which the cyclotron energy equals the rest energy. The theory is exact in the ratio $p/m_e$ and in $F/F_{\mathrm c}$; outside either it is a truncation. It cannot produce pairs (the imaginary part above $2m$), and it omits the hadronic input and gravitational couplings.
+$B_{\mathrm c}=m^{2}/(e/(2\pi))=5.12\times10^{-44}$ is where the expansion parameter is one and the effective theory stops being an expansion; above it pair production's imaginary part dominates and the real part is no longer the whole story. The number follows from the electron's mass and charge, $B_{\mathrm c}=m_e^{2}/(e/(2\pi))=5.12\times10^{-44}$, the field at which the cyclotron energy equals the rest energy. The theory is exact in the ratio $p/m_e$ and in $F/F_{\mathrm c}$; outside either it is a truncation. It cannot produce pairs (the imaginary part above $2m$), and it omits the hadronic input and gravitational couplings.
 
 ### 6. The decay rate of the vacuum, and why statistics is a sign
 

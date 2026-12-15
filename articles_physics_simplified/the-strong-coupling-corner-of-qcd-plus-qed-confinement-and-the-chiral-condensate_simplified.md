@@ -31,7 +31,7 @@ $$
 Numerically $m_\pi\simeq4.4113\times10^{-21}$–$4.5747\times10^{-21}$ with $m_u+m_d\sim(9.8029\times10^{-23}\text{--}2.2873\times10^{-22})$. The condensate is composite; there is no elementary scalar VEV.
 
 ### 3. Photon and anomaly in the strong regime
-The photon is massless, colour-singlet and weakly coupled; it produces $\pi^0\to\gamma\gamma$ through the axial anomaly (with colour factor $N_c=3$), electromagnetic mass splittings ($m_{\pi^\pm}-m_{\pi^0}\simeq1.5031\times10^{-22}$ from Coulomb self-energy), $O(2\pi\alpha_u)$ radiative corrections, and Coulomb potentials between charged hadrons. It does not affect confinement.
+The photon is massless, colour-singlet and weakly coupled; it produces $\pi_{0}\to\gamma\gamma$ through the axial anomaly (with colour factor $N_c=3$), electromagnetic mass splittings ($m_{\pi_{\pm}}-m_{\pi_{0}}\simeq1.5031\times10^{-22}$ from Coulomb self-energy), $O(2\pi\alpha_u)$ radiative corrections, and Coulomb potentials between charged hadrons. It does not affect confinement.
 
 ### 4. Trace anomaly and condensates
 $$
@@ -43,7 +43,7 @@ $$
 the gluon condensate of order $\Lambda_{\mathrm{QCD}}^4$; together with $\langle\bar qq\rangle$ it is the non-perturbative vacuum structure.
 
 ### 5. Absence and checks
-Area law with $\sigma\sim\Lambda^2$; $N_f^2-1$ Goldstones; GMOR with $f_\pi\simeq3.0062\times10^{-21}$; $\eta'$ heavy; $\pi^0\to\gamma\gamma$ anomaly; no Higgs doublet, Yukawa, weak boson, neutrino or CKM; the only scalar condensates are composite.
+Area law with $\sigma\sim\Lambda^2$; $N_f^2-1$ Goldstones; GMOR with $f_\pi\simeq3.0062\times10^{-21}$; $\eta'$ heavy; $\pi_{0}\to\gamma\gamma$ anomaly; no Higgs doublet, Yukawa, weak boson, neutrino or CKM; the only scalar condensates are composite.
 
 
 ### 6. Additional review points
@@ -51,7 +51,7 @@ Area law with $\sigma\sim\Lambda^2$; $N_f^2-1$ Goldstones; GMOR with $f_\pi\sime
 - The asymptotic states are colour-singlet hadrons, not free quarks or gluons.
 - Light-quark chiral symmetry is spontaneously broken by the composite condensate $\langle\bar qq\rangle\sim-\Lambda_{\mathrm{QCD}}^3$, producing pseudoscalar Goldstone bosons.
 - The Gell-Mann–Oakes–Renner relation ties the pion mass to the quark masses and the condensate.
-- The photon remains weakly coupled and couples to hadron charges and to the anomalous $\pi^0\to\gamma\gamma$ vertex; there is no elementary scalar doublet.
+- The photon remains weakly coupled and couples to hadron charges and to the anomalous $\pi_{0}\to\gamma\gamma$ vertex; there is no elementary scalar doublet.
 
 ### Why this article is longer than a bare definition
 
@@ -62,7 +62,7 @@ The full article describes confinement and the area law, chiral symmetry breakin
 
 **Derivation snapshot.** Confinement is the statement that the Wilson loop in the fundamental representation obeys an area law $\langle W(R,T)\rangle\sim e^{-\sigma RT}$ with string tension $\sigma\sim(1.3071\times10^{-20})^2$, giving a linearly rising potential between a static colour source and anti-source; the asymptotic spectrum consists of colour-singlet hadrons (mesons, baryons, glueballs), not free quarks or gluons. In the light-quark sector the approximate chiral symmetry $\mathrm{SU}(2)_L\times\mathrm{SU}(2)_R$ (or $\mathrm{SU}(3)$ if strange is included) is broken spontaneously to the diagonal vector group by the composite condensate $\langle\bar qq\rangle$, producing the pions (and kaons and eta) as Goldstone bosons.
 
-**Counting check.** Confinement gives an area law for the fundamental Wilson loop and colour-singlet asymptotic hadrons; chiral symmetry breaking gives a quark condensate and pseudoscalar Goldstone modes. The photon remains weakly coupled and couples to electric charges and to the anomalous $\pi^0\to\gamma\gamma$ vertex.
+**Counting check.** Confinement gives an area law for the fundamental Wilson loop and colour-singlet asymptotic hadrons; chiral symmetry breaking gives a quark condensate and pseudoscalar Goldstone modes. The photon remains weakly coupled and couples to electric charges and to the anomalous $\pi_{0}\to\gamma\gamma$ vertex.
 
 **Limit check.** Set $g_s=0$: confinement and the chiral condensate disappear, leaving free coloured quarks as a global degeneracy and the QED sector. Set $e=0$: the photon couplings and electromagnetic mass shifts disappear, leaving the colour-confining and chiral-breaking strong sector.
 
@@ -70,7 +70,7 @@ The full article describes confinement and the area law, chiral symmetry breakin
 **Place in the category.** The corner is the low-energy counterpart of What the Coefficient Is For and the non-perturbative part of The Effective Theory. The confinement information comparison is in The Informational Sector. The parent limits are obtained by setting the other coupling to zero, and the boundary statements above identify which fields and parameters are deleted.
 
 ## Five-Sentence Summary
-At strong colour coupling the Wilson loop obeys an area law with string tension $\sigma\sim(1.4378\times10^{-20})^2$, and only colour-singlet hadrons appear asymptotically. Light-quark chiral symmetry $\mathrm{SU}(N_f)_L\times\mathrm{SU}(N_f)_R$ breaks spontaneously with $\langle\bar qq\rangle\sim-(8.1691\times10^{-21})^3$ and $N_f^2-1$ pseudoscalar Goldstones, the $\eta'$ being heavy via the axial anomaly. The GMOR relation $m_\pi^2f_\pi^2=-(m_u+m_d)\langle\bar qq\rangle$ holds with $f_\pi\simeq3.0062\times10^{-21}$. The trace anomaly gives the gluon condensate $\sim\Lambda_{\mathrm{QCD}}^4$. The photon stays weakly coupled, producing $\pi^0\to\gamma\gamma$ and $O(2\pi\alpha_u)$ mass splittings, and no elementary scalar or weak/neutrino/CKM content exists.
+At strong colour coupling the Wilson loop obeys an area law with string tension $\sigma\sim(1.4378\times10^{-20})^2$, and only colour-singlet hadrons appear asymptotically. Light-quark chiral symmetry $\mathrm{SU}(N_f)_L\times\mathrm{SU}(N_f)_R$ breaks spontaneously with $\langle\bar qq\rangle\sim-(8.1691\times10^{-21})^3$ and $N_f^2-1$ pseudoscalar Goldstones, the $\eta'$ being heavy via the axial anomaly. The GMOR relation $m_\pi^2f_\pi^2=-(m_u+m_d)\langle\bar qq\rangle$ holds with $f_\pi\simeq3.0062\times10^{-21}$. The trace anomaly gives the gluon condensate $\sim\Lambda_{\mathrm{QCD}}^4$. The photon stays weakly coupled, producing $\pi_{0}\to\gamma\gamma$ and $O(2\pi\alpha_u)$ mass splittings, and no elementary scalar or weak/neutrino/CKM content exists.
 
 ## The One-Sentence Version
 Strong-coupling QCD+QED confines colour, spontaneously breaks light chiral symmetry with a $\sim-(8.1691\times10^{-21})^3$ quark condensate and pseudoscalar Goldstones, while the photon stays weak and colour-blind and no elementary scalar exists.

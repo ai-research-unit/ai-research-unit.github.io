@@ -50,7 +50,7 @@ In ordinary quantisation $Z_g=Z_1Z_3^{-3/2}$ and the beta function is assembled 
 
 ### 5. The instance, cited not rewritten
 
-[The Background-Field Gauge](../articles_physics/the-background-field-gauge-eleven-thirds-of-c-a-in-one-self-energy.html) does the computation: $\Pi^{BB}|_{\mathrm{pole}}=\frac{11}{3}C_A\frac{g^2}{16\pi^2}\frac{1}{\bar\epsilon}$, $Z_B=1-\frac{11}{3}C_A\frac{g^2}{16\pi^2}\frac{1}{\bar\epsilon}$, $b_0=\frac{11}{3}C_A$, ghost share $\frac16C_A$, and the reconciliation with $\frac53C_A+2C_A$. This article adds the four statements the instance uses: the split's affine origin, the fixing's forced form, the invariance's scope, and the identity's content. The coefficient now has three independent routes — ordinary sum, background self-energy, NSVZ theorem — and their agreement is the corpus's strongest one-loop check.
+[The Background-Field Gauge](../articles_physics/the-background-field-gauge-eleven-thirds-of-c-a-in-one-self-energy.html) does the computation: $\Pi_{BB}|_{\mathrm{pole}}=\frac{11}{3}C_A\frac{g^2}{16\pi^2}\frac{1}{\bar\epsilon}$, $Z_B=1-\frac{11}{3}C_A\frac{g^2}{16\pi^2}\frac{1}{\bar\epsilon}$, $b_0=\frac{11}{3}C_A$, ghost share $\frac16C_A$, and the reconciliation with $\frac53C_A+2C_A$. This article adds the four statements the instance uses: the split's affine origin, the fixing's forced form, the invariance's scope, and the identity's content. The coefficient now has three independent routes — ordinary sum, background self-energy, NSVZ theorem — and their agreement is the corpus's strongest one-loop check.
 
 ## What the Article Does Not Claim
 

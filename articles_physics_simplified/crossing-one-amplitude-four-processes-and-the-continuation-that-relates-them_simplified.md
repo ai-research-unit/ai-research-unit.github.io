@@ -25,10 +25,10 @@ Caution: this is a statement about external, asymptotic legs. An internal line's
 
 | process | channels |
 |---|---|
-| $e^-e^-\to e^-e^-$ (Møller) | $t$, $u$ |
-| $e^+e^-\to e^+e^-$ (Bhabha) | $s$, $t$ |
-| $e^-\gamma\to e^-\gamma$ (Compton) | $s$, $u$ |
-| $\gamma\gamma\to e^+e^-$ (annihilation) | the same function as Compton, crossed |
+| $e_{-}e_{-}\to e_{-}e_{-}$ (Møller) | $t$, $u$ |
+| $e_{+}e_{-}\to e_{+}e_{-}$ (Bhabha) | $s$, $t$ |
+| $e_{-}\gamma\to e_{-}\gamma$ (Compton) | $s$, $u$ |
+| $\gamma\gamma\to e_{+}e_{-}$ (annihilation) | the same function as Compton, crossed |
 
 In the massless limit the spin-averaged squares differ by $s\leftrightarrow u$:
 $$

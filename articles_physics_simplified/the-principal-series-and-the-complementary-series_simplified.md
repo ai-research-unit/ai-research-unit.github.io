@@ -21,9 +21,9 @@ $$
 \chi_{\digamma_{\mathrm{par}},n_{\mathrm{par}}}\bigl(m(\theta_{\mathrm{rot}})a(\theta_{\mathrm{rap}})n\bigr)=e^{in_{\mathrm{par}}\theta_{\mathrm{rot}}}e^{\digamma_{\mathrm{par}}\theta_{\mathrm{rap}}},\qquad n_{\mathrm{par}}\in\tfrac12\mathbb{Z},\quad \digamma_{\mathrm{par}}\in\mathbb{C},
 $$
 
-and the induced representation $I^{\digamma_{\mathrm{par}},n_{\mathrm{par}}}=\operatorname{Ind}_B^G\chi$ acts on sections of a line bundle over the sky, $\digamma_{\mathrm{par}}$ being the exponent, the weight with which the boost subgroup rescales the fibre.
+and the induced representation $I_{\digamma_{\mathrm{par}},n_{\mathrm{par}}}=\operatorname{Ind}_{B,G}\chi$ acts on sections of a line bundle over the sky, $\digamma_{\mathrm{par}}$ being the exponent, the weight with which the boost subgroup rescales the fibre.
 
-This is the right starting point because every irreducible admissible representation of $SL_2(\mathbb{C})$ is a subquotient of some $I^{\digamma_{\mathrm{par}},n_{\mathrm{par}}}$ — the subquotient theorem — so the series is not an example but the catalogue, and the finite-dimensional representations are among its subquotients. Two identifications reduce the parameter: $\digamma_{\mathrm{par}}$ and $-\digamma_{\mathrm{par}}$ give contragredient representations, and $n_{\mathrm{par}}$ and $-n_{\mathrm{par}}$ give conjugates, so the essential parameter is $(\digamma_{\mathrm{par}}\bmod\pm,n_{\mathrm{par}}\bmod\pm)$.
+This is the right starting point because every irreducible admissible representation of $SL_2(\mathbb{C})$ is a subquotient of some $I_{\digamma_{\mathrm{par}},n_{\mathrm{par}}}$ — the subquotient theorem — so the series is not an example but the catalogue, and the finite-dimensional representations are among its subquotients. Two identifications reduce the parameter: $\digamma_{\mathrm{par}}$ and $-\digamma_{\mathrm{par}}$ give contragredient representations, and $n_{\mathrm{par}}$ and $-n_{\mathrm{par}}$ give conjugates, so the essential parameter is $(\digamma_{\mathrm{par}}\bmod\pm,n_{\mathrm{par}}\bmod\pm)$.
 
 ### 2. The principal series: imaginary exponent, ordinary inner product
 
@@ -61,7 +61,7 @@ At $\digamma_{\mathrm{par}}=\pm1$ the intertwining operator degenerates, is no l
 
 $\digamma_{\mathrm{par}}=0$ is the middle of the complementary interval and the limit of the principal series as $\rho\to0$; the representation there is reducible with the trivial representation as a subquotient — simultaneously interior and reducibility point, which is why the spherical function's analysis needs the parameter kept away from zero. $n_{\mathrm{par}}=0$ is the spherical case, with a vector fixed by the maximal compact subgroup; for $n_{\mathrm{par}}\neq0$ the series is nonspherical and the intertwining operator's analysis is the same with a matrix-valued kernel.
 
-The two signs: the contragredient of $I^{\digamma_{\mathrm{par}},n_{\mathrm{par}}}$ is $I^{-\digamma_{\mathrm{par}},-n_{\mathrm{par}}}$. For imaginary $\digamma_{\mathrm{par}}$ this is the complex conjugate $I^{\bar\digamma_{\mathrm{par}},-n_{\mathrm{par}}}$, so the principal series is closed under contragredience and its members are self-contragredient up to $n_{\mathrm{par}}\to-n_{\mathrm{par}}$; for real $\digamma_{\mathrm{par}}$ the contragredient is a genuinely different member with the exponent's sign reversed — the sign invisible in the principal labels and visible in the complementary ones.
+The two signs: the contragredient of $I_{\digamma_{\mathrm{par}},n_{\mathrm{par}}}$ is $I_{-\digamma_{\mathrm{par}},-n_{\mathrm{par}}}$. For imaginary $\digamma_{\mathrm{par}}$ this is the complex conjugate $I_{\bar\digamma_{\mathrm{par}},-n_{\mathrm{par}}}$, so the principal series is closed under contragredience and its members are self-contragredient up to $n_{\mathrm{par}}\to-n_{\mathrm{par}}$; for real $\digamma_{\mathrm{par}}$ the contragredient is a genuinely different member with the exponent's sign reversed — the sign invisible in the principal labels and visible in the complementary ones.
 
 ### 6. The labels, and what they are not
 

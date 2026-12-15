@@ -22,7 +22,7 @@ Three-gluon vertex $-gf_{abc}[\dots]$; seagull $-ig^{2}[\dots]$; ghost-gluon ver
 ### 3. The ghost, computed
 
 $$
-i\Pi_{\mu\nu,ab}=-g^{2}C_A\delta_{ab}\int\frac{d^{d}k}{(2\pi)^{d}}\frac{k_{\mu}(k+q)_{\nu}}{k^{2}(k+q)^{2}}
+i\Pi_{\mu\nu,ab}=-g^{2}C_A\delta_{ab}\int d^{d}k\,\frac{k_{\mu}(k+q)_{\nu}}{k^{2}(k+q)^{2}}
 \quad\Longrightarrow\quad
 k_{\mu}(k+q)_{\nu}\to\frac{2}{d}\ell^{2}(g^{-1})_{\mu\nu}-2x(1-x)q_{\mu}q_{\nu},
 $$

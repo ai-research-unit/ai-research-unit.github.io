@@ -27,12 +27,12 @@ The coupling, and there is one: $g_4$ at every vertex, the gluon's included, sin
 
 ### 2. Diagram one: $K_L\to\mu e$
 
-The external state: $K_L$ is the odd combination of $K^0=d\bar s$ and $\bar K^0=\bar ds$, and the final state is $\mu_-e^+$ or $\mu_+e^-$ — two quark legs in, two lepton legs out, two leptoquark vertices joined by one propagator.
+The external state: $K_L$ is the odd combination of $K_{0}=d\bar s$ and $\bar K_{0}=\bar ds$, and the final state is $\mu_-e_{+}$ or $\mu_+e_{-}$ — two quark legs in, two lepton legs out, two leptoquark vertices joined by one propagator.
 
 In the model's indices, where the diagram becomes a matrix statement: $d$ and $s$ are both spatial-line states with $B-L=+\tfrac13$ and $\mu$ and $e$ both lepton-line states with $B-L=-1$, so each quark leg needs an entry carrying $\Delta(B-L)=-\tfrac43$ into the lepton, and the only entries with that value are the six mixed planes. Two legs, two vertices, two entries, one index:
 
 $$
-d_{a}\ \xrightarrow{A_{ta}}\ e^-,\qquad s_{a}\ \xrightarrow{A_{ta}}\ \mu_-,\qquad \text{the same } a\in\{r,g,b\}\ \text{for both},
+d_{a}\ \xrightarrow{A_{ta}}\ e_{-},\qquad s_{a}\ \xrightarrow{A_{ta}}\ \mu_-,\qquad \text{the same } a\in\{r,g,b\}\ \text{for both},
 $$
 
 and the same-index condition is the whole of the group factor.
@@ -45,7 +45,7 @@ $$
 
 with the factor $\tfrac12$ carried in the corpus's operator and not a sum over the triplet index; the $V-A$ at each vertex is the model's, the left-handed block coupling $P_L$ and the right-handed block $P_R$, and both appear because both chiralities of the mixed plane exist — the $L\to R$ line is not an afterthought but the second of the two planes of the pair.
 
-Why $K_L$ and not $K_S$: the kaon is a pseudoscalar, so only the axial part of a $V-A$ current contributes, and the axial matrix element is odd under $K^0\leftrightarrow\bar K^0$ — with $K_S$ the symmetric combination and $K_L$ the odd one, the odd combination survives and the even one cancels, so the frame predicts $K_L\to\mu e$ and forbids $K_S\to\mu e$ at leading order, with a residue at the $|\epsilon_K|^2$ level near $10^{-20}$; that is a selection rule of the algebra plus one fact about a kaon, and neither is adjustable.
+Why $K_L$ and not $K_S$: the kaon is a pseudoscalar, so only the axial part of a $V-A$ current contributes, and the axial matrix element is odd under $K_{0}\leftrightarrow\bar K_{0}$ — with $K_S$ the symmetric combination and $K_L$ the odd one, the odd combination survives and the even one cancels, so the frame predicts $K_L\to\mu e$ and forbids $K_S\to\mu e$ at leading order, with a residue at the $|\epsilon_K|^2$ level near $10^{-20}$; that is a selection rule of the algebra plus one fact about a kaon, and neither is adjustable.
 
 $$
 \Gamma(K_L\to\mu e)=\frac{g_4^4\,\lvert U_{de}U_{s\imath}\rvert^2f_K^2m_\mu^2m_K}{128\pi\,M_X^4}.
@@ -56,7 +56,7 @@ $$
 Why three vertices and not one: each leptoquark vertex converts one quark into one lepton and carries away $B-L=\pm\tfrac43$, and a proton has three quarks, so the leading diagram has three vertices. The alternative — one vertex converting two quarks at once — needs a diquark coupling, and the fifteen's triplets carry $B-L=\pm\tfrac43$ while a $qq$ pair carries $+\tfrac23$, so no entry of the fifteen supplies it.
 
 $$
-u_{a}\to e^+,\qquad u_{b}\to e^+,\qquad d_{c}\to\nu,\qquad a\neq b\neq c,
+u_{a}\to e_{+},\qquad u_{b}\to e_{+},\qquad d_{c}\to\nu,\qquad a\neq b\neq c,
 $$
 
 and the indices must be distinct because the three quarks of a proton are in an antisymmetric triplet state; the three vertices therefore use three different mixed planes, contracted with the proton's $\epsilon_{abc}$ and the final state's — that contraction is where the power of $M_X$ comes from and where the group factor differs from the kaon's: three lines, three different addresses, one antisymmetric invariant.
@@ -71,11 +71,13 @@ while for the dimension-six comparison the same formula gives $d=6$ and $m_p^5/M
 
 We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 
+**Model coupling normalization.** The primordial and left–right model couplings $g_4$, $g_L$ and $g_R$ are rationalized amplitude gauge couplings, with $\alpha_i=g_i^{2}/(4\pi)$ (the same convention as QCD's $\alpha_s=g_s^{2}/(4\pi)$). They are distinct from the corpus unrationalized electromagnetic charge symbols $e,g,g_{\mathrm Y}$ and therefore do not take the hat used in the Standard Model amplitude conversion; every mass display using $g_4$, $g_L$ or $g_R$ is already in this model amplitude normalization.
+
 The margin in numbers: $M_X^{-10}$ against $M_X^{-4}$ at the same $M_X$ is a factor of $(M_X/m_p)^6$ times the mass factors, and at $M_X$ of order $2.026\times10^{-15}$ the three-vertex channel is beyond any conceivable experiment — so the conclusion is not sensitive to the counting, and the sector is unobservable in proton decay at any $M_X$ the kaon channel allows.
 
 The consequence, and it is why proton decay does not bite: the sector is not bounded by the proton's stability, and the bound that does exist on $M_X$, the kaon one, comes from the two-vertex diagram — so the corpus's strongest statement about the fourth line is not a proton-decay bound, and a reader who looks for one will find a null result where they expected a constraint.
 
-The channel the frame forbids, stated once more: $p\to e^+\pi_0$ needs a $\pi_0$ in the final state, a $\pi_0$ is two quarks, and two quarks in the final state need a diquark coupling at one of the vertices — no field in the frame supplies one, so the channel has no connection contribution at any order, and the final state is three leptons.
+The channel the frame forbids, stated once more: $p\to e_{+}\pi_0$ needs a $\pi_0$ in the final state, a $\pi_0$ is two quarks, and two quarks in the final state need a diquark coupling at one of the vertices — no field in the frame supplies one, so the channel has no connection contribution at any order, and the final state is three leptons.
 
 ### 4. Diagram three: gluon exchange and the group factor
 
@@ -146,4 +148,4 @@ Three tree-level diagrams turn the vertex rules into a rate, an $M_X^{-10}$ powe
 
 - The checks table, the summary, the notation table and further reading; the derivation of the vertex rules; and the evaluation of the hadronic matrix element beyond the decay constant.
 
-Kept: the claim with all three outputs and the two measured numbers; the three bullets; the ledger paragraph; the three omissions; the vertex display and the heavy-propagator limit with $k^2\ll M_X^2$; the one-coupling remark; the $K_L$ composition; the $B-L$ values $\tfrac13$ and $-1$ with $\Delta(B-L)=-\tfrac43$; the same-index display; the group-factor-one argument with $\delta_{ab}$ and the wrong-topology warning; the amplitude display with $P_L$, $P_R$ and the $L\to R$ remark; the $K_L$-over-$K_S$ selection rule with $|\epsilon_K|^2\sim10^{-20}$; the rate formula; the three-vertex necessity with the diquark $B-L$ obstruction; the chain display with $a\neq b\neq c$ and $\epsilon_{abc}$; the dimension rule with $m_p^{2d-7}/\Lambda^{2d-8}$, $m_p^{11}/M_X^{10}$ and $m_p^5/M_X^4$; the $(M_X/m_p)^6$ factor and the $2.026\times10^{-15}$ remark; the no-proton-bound conclusion; the $p\to e^+\pi_0$ diquark argument; the eight arrays display; the $d_2$/$d_3$ Gram entry $-1$; $c_2$ and $c_3$ with norms $2$ and $6$; the normalisation $t_a=G_a/\sqrt{2\operatorname{tr}(G_a^{\dagger}G_a)}$; the $\mp\tfrac43$ sums; the completeness relation with $6\times10^{-17}$; $C_F$, $T_R$ and $N_c$ with the $\tfrac83$ and $\tfrac23$ warnings; the three-row comparison table; and all four non-claims with $M_X^2=32v^2=16g_4^2v_C^2$.
+Kept: the claim with all three outputs and the two measured numbers; the three bullets; the ledger paragraph; the three omissions; the vertex display and the heavy-propagator limit with $k^2\ll M_X^2$; the one-coupling remark; the $K_L$ composition; the $B-L$ values $\tfrac13$ and $-1$ with $\Delta(B-L)=-\tfrac43$; the same-index display; the group-factor-one argument with $\delta_{ab}$ and the wrong-topology warning; the amplitude display with $P_L$, $P_R$ and the $L\to R$ remark; the $K_L$-over-$K_S$ selection rule with $|\epsilon_K|^2\sim10^{-20}$; the rate formula; the three-vertex necessity with the diquark $B-L$ obstruction; the chain display with $a\neq b\neq c$ and $\epsilon_{abc}$; the dimension rule with $m_p^{2d-7}/\Lambda^{2d-8}$, $m_p^{11}/M_X^{10}$ and $m_p^5/M_X^4$; the $(M_X/m_p)^6$ factor and the $2.026\times10^{-15}$ remark; the no-proton-bound conclusion; the $p\to e_{+}\pi_0$ diquark argument; the eight arrays display; the $d_2$/$d_3$ Gram entry $-1$; $c_2$ and $c_3$ with norms $2$ and $6$; the normalisation $t_a=G_a/\sqrt{2\operatorname{tr}(G_a^{\dagger}G_a)}$; the $\mp\tfrac43$ sums; the completeness relation with $6\times10^{-17}$; $C_F$, $T_R$ and $N_c$ with the $\tfrac83$ and $\tfrac23$ warnings; the three-row comparison table; and all four non-claims with $M_X^2=32v^2=16g_4^2v_C^2$.

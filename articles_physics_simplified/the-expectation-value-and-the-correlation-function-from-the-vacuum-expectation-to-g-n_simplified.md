@@ -9,7 +9,7 @@
 
 ### 1. The field is even, so the grading is silent on it
 
-$\mathbb{B}\cong\mathrm{Cl}^{+}_{1,3}$ is the even part of the ambient algebra, so every element of $\mathbb{B}$ is even and the parity $\varepsilon_x=(-1)^{\lvert x\rvert}$ is $+1$ on the whole algebra. **The grading cannot force a biquaternion field's one-point function to vanish**, because it is invisible on $\mathbb{B}$. An argument that vanishes $\langle\tilde\Xi\rangle$ "by fermion parity" is about the wrong slot.
+$\mathbb{B}\cong\mathrm{Cl}_{+,1,3}$ is the even part of the ambient algebra, so every element of $\mathbb{B}$ is even and the parity $\varepsilon_x=(-1)^{\lvert x\rvert}$ is $+1$ on the whole algebra. **The grading cannot force a biquaternion field's one-point function to vanish**, because it is invisible on $\mathbb{B}$. An argument that vanishes $\langle\tilde\Xi\rangle$ "by fermion parity" is about the wrong slot.
 
 ### 2. The two real reasons
 

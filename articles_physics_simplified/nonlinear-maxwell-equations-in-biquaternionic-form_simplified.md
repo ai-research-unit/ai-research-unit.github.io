@@ -54,7 +54,7 @@ The article records an external paper: it does not adopt the nonlinear equation 
 1. The paper derives its system from one principle — conservation of the field's energy–momentum flow — which becomes $\mathrm{Re}\{F^*DF\}=0$ and expands into four equations.
 2. Maxwell's equations are the vanishing of the four regular currents, so every Maxwell field solves the system exactly, but the system has rank $4$ of $6$ and two free directions at every point.
 3. Consequently there is no dispersion relation, every constant-amplitude plane wave is a solution, and superposition fails.
-4. The associated-field theorem is correct: any Maxwell field times a plane phase solves the system, which yields the Coulomb field with a running phase and the charge relation $e=4\pi\alpha$.
+4. The associated-field theorem is correct: any Maxwell field times a plane phase solves the system, which yields the Coulomb field with a running phase and the source's charge relation $e=4\pi\alpha$ (quoted source convention; the corpus value is $e^{2}=\alpha_u$, equivalent to $e=\sqrt{\alpha_u}$).
 5. Three printed statements fail — the first continuity line's sign, the closed form of the flat normal field, and the claim that Maxwell normal fields have no twist, for which an explicit counterexample with non-zero twist exists.
 
 ## One-Sentence Version

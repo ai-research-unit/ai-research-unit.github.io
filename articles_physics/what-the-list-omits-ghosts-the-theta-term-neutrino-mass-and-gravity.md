@@ -90,7 +90,7 @@ None of the six changes the count. The list has forty-nine rows, and each of the
 |---|---|
 | $\sum_{a}\sum_{\mu}\varepsilon_{\mu}\sum_{\nu}\varepsilon_{\nu}G_{a,\mu\nu}\tilde G_{a,\mu\nu}$ | The theta term, a total derivative |
 | Faddeev–Popov fields | The ghosts, a gauge-fixing determinant |
-| $\bar\nu^c_L\nu_L$ | The Majorana bilinear, dimension three |
+| $\bar\nu_{L,c}\nu_L$ | The Majorana bilinear, dimension three |
 | $-\varpi_{\mathrm{cpl}}v^4/4$ | The vacuum energy density |
 
 ## Further Reading

@@ -1,5 +1,7 @@
 # __The Kinetic Momentum: A Bracket That Does Not Close__
 
+**Charge convention.** Charges are dimensionless Original Planck charges with $\epsilon_0=1$; the elementary charge magnitude is $e^{2}=\alpha_u=1/861.023$, the Coulomb potential is $e/r$, the force is $e_1e_2/r^2$, and the electron carries $-e$. The charge/coupling letter $q$ is signed as stated on the page: $q=Qe$ where the page uses the electric-charge sign, and $q=-Qe$ where it uses the opposite coupling sign.
+
 ----> <a href="../articles_physics_simplified/the-kinetic-momentum-a-bracket-that-does-not-close_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
@@ -24,14 +26,14 @@ The companion articles supply the pieces:
 - Companion article *Angular Momentum and Spin in Biquaternionic Form*, for the rotation bracket and the cross product as a commutator.
 - Companion article *Local Transformations of the First and Second Kind in Biquaternionic Form*, for the central phase and its transformation law.
 
-**Notation, once.** The algebra is $\mathbb{B}=\mathbb{C}\otimes_\mathbb{R}\mathbb{H}$ with $e_t=1$ and $\vec e_j^2=-e_t$. The unit of action is $\frac{1}{2\pi}$, so $i \frac{1}{2\pi}$ is that unit times $i$. Position is $\vec r=(r_x,r_y,r_z)$. The canonical momentum is $p_{\imath}=-i \frac{1}{2\pi}\,\partial/\partial r_{\imath}$. The mechanical momentum is $\pi_{\imath}=p_{\imath}-ϙA_{\imath}$ and its algebra element is $\tilde\pi_{\imath}=\pi_{\imath}\,e_t$. The charge is $ϙ$. The units are the Original Planck Units throughout, as *Physics Units and the Original Planck Units* fixes them.
+**Notation, once.** The algebra is $\mathbb{B}=\mathbb{C}\otimes_\mathbb{R}\mathbb{H}$ with $e_t=1$ and $\vec e_j^2=-e_t$. The unit of action is $\frac{1}{2\pi}$, so $i \frac{1}{2\pi}$ is that unit times $i$. Position is $\vec r=(r_x,r_y,r_z)$. The canonical momentum is $p_{\imath}=-i \frac{1}{2\pi}\,\partial/\partial r_{\imath}$. The mechanical momentum is $\pi_{\imath}=p_{\imath}-qA_{\imath}$ and its algebra element is $\tilde\pi_{\imath}=\pi_{\imath}\,e_t$. The charge is $q$. The units are the Original Planck Units throughout, as *Physics Units and the Original Planck Units* fixes them.
 
 ## The Two Momenta
 
 Minimal coupling is the replacement of one momentum by another.
 
 $$
-\pi_{\imath}=p_{\imath}-ϙA_{\imath},\qquad \tilde\pi_{\imath}=\pi_{\imath}\,e_t .
+\pi_{\imath}=p_{\imath}-qA_{\imath},\qquad \tilde\pi_{\imath}=\pi_{\imath}\,e_t .
 $$
 
 The two differ by a function of position. The canonical momentum differentiates and the vector potential multiplies. Nothing else separates them.
@@ -43,7 +45,7 @@ Under $\vec A\to\vec A+\vec\nabla_\Phi\digamma_{\mathrm{cph}}$ the canonical mom
 | object | under $\vec A\to\vec A+\vec\nabla_\Phi\digamma_{\mathrm{cph}}$ |
 |---|---|
 | $\vec p$ | unchanged |
-| $\vec\pi$ | $\vec\pi-ϙ\vec\nabla_\Phi\digamma_{\mathrm{cph}}$ |
+| $\vec\pi$ | $\vec\pi-q\vec\nabla_\Phi\digamma_{\mathrm{cph}}$ |
 | $\vec B$ | unchanged |
 | $[\pi_j,\pi_{\imath}]$ | unchanged |
 
@@ -60,7 +62,7 @@ $$
 The mechanical momentum satisfies the same relation, and the reason is one line. The vector potential is a function of position, so it commutes with position:
 
 $$
-[r_j,\pi_{\imath}]=[r_j,p_{\imath}]-ϙ\,[r_j,A_{\imath}]=i \frac{1}{2\pi}\,\delta_{j\imath}.
+[r_j,\pi_{\imath}]=[r_j,p_{\imath}]-q\,[r_j,A_{\imath}]=i \frac{1}{2\pi}\,\delta_{j\imath}.
 $$
 
 The relation therefore does not separate the two momenta. Both satisfy it. A relation that both objects satisfy cannot be the statement that decides between them.
@@ -95,10 +97,10 @@ $$
 
 The right-hand side is the antisymmetrised derivative of the shift. It vanishes exactly when the shift is a gradient.
 
-Minimal coupling takes $f_{\imath}=-ϙA_{\imath}$ and the right-hand side becomes the field strength:
+Minimal coupling takes $f_{\imath}=-qA_{\imath}$ and the right-hand side becomes the field strength:
 
 $$
-[\pi_j,\pi_{\imath}]=i \frac{1}{2\pi}\,ϙ\,\varepsilon_{j\imath l}B_l=i\,\frac{1}{2\pi}\,ϙ\,\varepsilon_{j\imath l}B_l .
+[\pi_j,\pi_{\imath}]=i \frac{1}{2\pi}\,q\,\varepsilon_{j\imath l}B_l=i\,\frac{1}{2\pi}\,q\,\varepsilon_{j\imath l}B_l .
 $$
 
 This is the commutator the companion article on Landau levels builds the whole problem on. Here it carries a different reading: it is the exact measure of how far minimal coupling is from a relabelling.
@@ -108,7 +110,7 @@ The two halves of the relation therefore behave differently under one and the sa
 | shift | $[r_j,P_{\imath}]$ | $[P_j,P_{\imath}]$ | implemented by a unitary |
 |---|---|---|---|
 | $f_{\imath}=\partial_{\imath}\digamma_{\mathrm{cph}}$ | $i \frac{1}{2\pi}\,\delta_{j\imath}$ | $0$ | yes |
-| $f_{\imath}=-ϙA_{\imath}$, $\vec B\neq0$ | $i \frac{1}{2\pi}\,\delta_{j\imath}$ | $i \frac{1}{2\pi}\,ϙ\,\varepsilon_{j\imath l}B_l$ | no |
+| $f_{\imath}=-qA_{\imath}$, $\vec B\neq0$ | $i \frac{1}{2\pi}\,\delta_{j\imath}$ | $i \frac{1}{2\pi}\,q\,\varepsilon_{j\imath l}B_l$ | no |
 
 The last column is the physical content. A gradient shift is implemented on the states by the central phase, so it is a relabelling and no observable changes. On a simply-connected region where $\vec B\neq0$ no single-valued $\digamma_{\mathrm{cph}}$ exists, no such phase implements the shift, and the second half of the relation records the failure.
 
@@ -127,25 +129,25 @@ The second is the physical one. It is the moment of the mechanical momentum, and
 The two differ by the vector potential:
 
 $$
-\vec L_{\mathrm{kin}}=\vec L_{\mathrm{orb}}-ϙ\,\vec r\times\vec A .
+\vec L_{\mathrm{kin}}=\vec L_{\mathrm{orb}}-q\,\vec r\times\vec A .
 $$
 
 In the symmetric fixing condition $\vec A=\tfrac12\vec B\times\vec r$ with $\vec B=B\vec u_z$ the difference is explicit:
 
 $$
-\tilde L_{\mathrm{kin},z}=\tilde L_{\mathrm{orb},z}-\frac{ϙB}{2}\left(r_x^2+r_y^2\right)e_t .
+\tilde L_{\mathrm{kin},z}=\tilde L_{\mathrm{orb},z}-\frac{qB}{2}\left(r_x^2+r_y^2\right)e_t .
 $$
 
 The correction is quadratic in position and grows with the orbit. It is not a small term at large radius, and it is not removable by a choice of representative because $\vec B$ is invariant.
 
-The identity was checked numerically in the symmetric fixing condition on a spectral grid: the two sides of $\tilde L_{\mathrm{kin},z}=\tilde L_{\mathrm{orb},z}-\frac{ϙB}{2}(r_x^2+r_y^2)e_t$ agree to a relative residual of $2.8\times10^{-16}$, which is machine precision.
+The identity was checked numerically in the symmetric fixing condition on a spectral grid: the two sides of $\tilde L_{\mathrm{kin},z}=\tilde L_{\mathrm{orb},z}-\frac{qB}{2}(r_x^2+r_y^2)e_t$ agree to a relative residual of $2.8\times10^{-16}$, which is machine precision.
 
 ## The Bracket of the Kinetic Angular Momentum
 
 With $\vec B$ uniform, the bracket of the kinetic angular momentum is
 
 $$
-\boxed{\;[\tilde L_{\mathrm{kin},i},\tilde L_{\mathrm{kin},j}]=i\,\frac{1}{2\pi}\,\varepsilon_{\imath\jmath\ell}\Bigl(\tilde L_{\mathrm{kin},k}+ϙ\,r_{\imath}\,(\vec r\cdot\vec B)\Bigr)\;}
+\boxed{\;[\tilde L_{\mathrm{kin},i},\tilde L_{\mathrm{kin},j}]=i\,\frac{1}{2\pi}\,\varepsilon_{\imath\jmath\ell}\Bigl(\tilde L_{\mathrm{kin},k}+q\,r_{\imath}\,(\vec r\cdot\vec B)\Bigr)\;}
 $$
 
 The bracket is the rotation bracket plus one term. The extra term carries no derivative, is quadratic in position, and vanishes with the field.
@@ -153,26 +155,26 @@ The bracket is the rotation bracket plus one term. The extra term carries no der
 **The reduction.** Two contraction rules generate everything:
 
 $$
-[r_j,\pi_{\imath}]=i \frac{1}{2\pi}\,\delta_{j\imath},\qquad [\pi_j,\pi_{\imath}]=i \frac{1}{2\pi}\,ϙ\,\varepsilon_{j\imath l}B_l .
+[r_j,\pi_{\imath}]=i \frac{1}{2\pi}\,\delta_{j\imath},\qquad [\pi_j,\pi_{\imath}]=i \frac{1}{2\pi}\,q\,\varepsilon_{j\imath l}B_l .
 $$
 
 Write $\tilde L_{\mathrm{kin},i}=\varepsilon_{iab}r_a\pi_b e_t$ and use $[AB,C]=A[B,C]+[A,C]B$ on the four contractions. The two rules above, with $\vec B$ taken uniform so that it commutes with $\vec r$, reduce the contractions to the boxed form. The uniform-field hypothesis is what makes the statement exact; a position-dependent field adds gradient terms that the bracket above does not carry.
 
-**The check.** The reduction was verified symbolically on the word algebra generated by $\vec r$ and $\vec\pi$ with the two contraction rules, with $\frac{1}{2\pi}$, $ϙ$ and $\vec B$ kept symbolic. The free case $ϙ\to0$ returns $[\tilde L_{\mathrm{orb},i},\tilde L_{\mathrm{orb},j}]=i\,\frac{1}{2\pi}\varepsilon_{\imath\jmath\ell}\tilde L_{\mathrm{orb},k}$ exactly, which validates the engine before it is used. The boxed form then returns a residual of zero on all three cyclic pairs.
+**The check.** The reduction was verified symbolically on the word algebra generated by $\vec r$ and $\vec\pi$ with the two contraction rules, with $\frac{1}{2\pi}$, $q$ and $\vec B$ kept symbolic. The free case $q\to0$ returns $[\tilde L_{\mathrm{orb},i},\tilde L_{\mathrm{orb},j}]=i\,\frac{1}{2\pi}\varepsilon_{\imath\jmath\ell}\tilde L_{\mathrm{orb},k}$ exactly, which validates the engine before it is used. The boxed form then returns a residual of zero on all three cyclic pairs.
 
-The same statement was verified numerically in the symmetric fixing condition, on a $64^3$ spectral grid with $\frac{1}{2\pi}$, $c$ and $ϙ$ at their SI values and $B=1$ T. The residual of $[\tilde L_{\mathrm{kin},x},\tilde L_{\mathrm{kin},y}]$ against $i\,\frac{1}{2\pi}(\tilde L_{\mathrm{kin},z}+ϙ\,r_z(\vec r\cdot\vec B))$ is $6.4\times10^{-9}$ relative, at the discretisation floor of the grid, which the elementary commutator $[r_x,p_x]=i \frac{1}{2\pi}$ reproduces to $1.2\times10^{-8}$ on the same grid. Dropping the extra term fails the same comparison by $173$ per cent.
+The same statement was verified numerically in the symmetric fixing condition, on a $64^3$ spectral grid with $\frac{1}{2\pi}$, $c$ and $q$ at their SI values and $B=1$ T. The residual of $[\tilde L_{\mathrm{kin},x},\tilde L_{\mathrm{kin},y}]$ against $i\,\frac{1}{2\pi}(\tilde L_{\mathrm{kin},z}+q\,r_z(\vec r\cdot\vec B))$ is $6.4\times10^{-9}$ relative, at the discretisation floor of the grid, which the elementary commutator $[r_x,p_x]=i \frac{1}{2\pi}$ reproduces to $1.2\times10^{-8}$ on the same grid. Dropping the extra term fails the same comparison by $173$ per cent.
 
 ## Why It Does Not Close
 
 The bracket above is not a Lie bracket on the span of the generators, and the reason is visible in the shape of the extra term.
 
-**Different kinds of object.** The generators $\tilde L_{\mathrm{kin},k}$ contain a derivative. The extra term $ϙ\,r_{\imath}(\vec r\cdot\vec B)$ does not; it is a function of position times $e_t$, hence a multiplication operator. A linear combination of the $\tilde L_{\mathrm{kin},k}$ is a first-order differential operator. The right-hand side is one of those plus a multiplication operator. The two are not the same kind of thing, and no coefficients turn one into the other.
+**Different kinds of object.** The generators $\tilde L_{\mathrm{kin},k}$ contain a derivative. The extra term $q\,r_{\imath}(\vec r\cdot\vec B)$ does not; it is a function of position times $e_t$, hence a multiplication operator. A linear combination of the $\tilde L_{\mathrm{kin},k}$ is a first-order differential operator. The right-hand side is one of those plus a multiplication operator. The two are not the same kind of thing, and no coefficients turn one into the other.
 
 **What fails is closure, not consistency.** The Jacobi identity holds for the bracket, because the bracket is a commutator of operators and commutators always satisfy it. The failure is narrower and sharper: the commutator of two members of the triple is not a member of the span of the triple. A reader who expects the Jacobi identity to be the test will look in the wrong place.
 
 **Nothing repairs it.** Three repairs suggest themselves and all fail. A rescaling of the generators rescales the anomaly with them. A linear redefinition mixes the generators among themselves and leaves the anomaly outside the span, because the anomaly is independent of the generators. A choice of representative cannot remove it, because the anomaly is built from $\vec B$ and $\vec B$ is invariant.
 
-**The free case is the control.** At $ϙ=0$ the anomaly vanishes and the bracket closes exactly on the rotation algebra. The failure is therefore not a property of the cross product or of the biquaternion notation. It is a property of the field, and it appears exactly when the second half of the canonical relation stops vanishing.
+**The free case is the control.** At $q=0$ the anomaly vanishes and the bracket closes exactly on the rotation algebra. The failure is therefore not a property of the cross product or of the biquaternion notation. It is a property of the field, and it appears exactly when the second half of the canonical relation stops vanishing.
 
 ## The Objection from Textbook Practice
 
@@ -203,7 +205,7 @@ $$
 The kinetic one is not:
 
 $$
-[\tilde L_{\mathrm{kin},z},H]=-\frac{ϙB}{2}\left[\left(r_x^2+r_y^2\right),H\right],
+[\tilde L_{\mathrm{kin},z},H]=-\frac{qB}{2}\left[\left(r_x^2+r_y^2\right),H\right],
 $$
 
 and the inner commutator does not vanish. With $\vec r_\perp\cdot\vec\pi_\perp=r_x\pi_x+r_y\pi_y$,
@@ -216,7 +218,7 @@ Both statements were checked on the same spectral grid. The canonical commutator
 
 **The consequence for the companion article.** The angular momentum that is conserved in the Landau problem is the canonical one. This is why the companion article on Landau levels builds $\tilde L_{\mathrm{orb},z}=(\vec r\times p)_z\,e_t$ from the canonical momentum and not from the mechanical one. That choice is not a convenience. The other operator does not commute with the Hamiltonian, and its bracket does not close.
 
-The physical statement is the classical one. A charged particle in a uniform magnetic field feels a torque $\vec r\times(ϙ\vec v\times\vec B)$, whose $z$ component is $-\frac{ϙB}{2}\,d(r_x^2+r_y^2)/dt$. The kinetic angular momentum changes at exactly that rate. The canonical one does not, because it is not the quantity the torque acts on. Quantum mechanically the same two facts appear as the two commutators above.
+The physical statement is the classical one. A charged particle in a uniform magnetic field feels a torque $\vec r\times(q\vec v\times\vec B)$, whose $z$ component is $-\frac{qB}{2}\,d(r_x^2+r_y^2)/dt$. The kinetic angular momentum changes at exactly that rate. The canonical one does not, because it is not the quantity the torque acts on. Quantum mechanically the same two facts appear as the two commutators above.
 
 **The linear version is already in the corpus.** The companion article *The Relativistic Particle in an External Field in Biquaternionic Form* records the same fact one rank down: the conserved components of the momentum are the canonical ones and the kinetic momentum rotates. That article states it for the four-momentum and describes the rotating vector classically; the statement here is its rank-two counterpart, where the conserved generator is the orbital angular momentum and the rotating one is the kinetic angular momentum. Neither statement is new to physics and the two are mutually consistent, which is the check that matters: a corpus that said the kinetic four-momentum is the physical one and the kinetic angular momentum the conserved one would contradict itself.
 
@@ -244,12 +246,12 @@ The two statements are one statement seen twice. The field strength is central b
 
 ## Summary
 
-Minimal coupling replaces $\vec p$ by $\vec\pi=\vec p-q\vec A$, and the canonical commutation relation accepts the replacement without noticing it. The bracket of position with momentum is unchanged, because the vector potential is a function of position and commutes with position; more generally, any shift of the momentum by a function of position leaves that bracket untouched, so the relation fixes the momentum only up to a function of position. The bracket of two momenta is not blind: it vanishes for the canonical momentum, is the antisymmetrised derivative of the shift for a general one, and equals $i\,\frac{1}{2\pi}\,ϙ\varepsilon_{j\imath l}B_l$ for minimal coupling.
+Minimal coupling replaces $\vec p$ by $\vec\pi=\vec p-q\vec A$, and the canonical commutation relation accepts the replacement without noticing it. The bracket of position with momentum is unchanged, because the vector potential is a function of position and commutes with position; more generally, any shift of the momentum by a function of position leaves that bracket untouched, so the relation fixes the momentum only up to a function of position. The bracket of two momenta is not blind: it vanishes for the canonical momentum, is the antisymmetrised derivative of the shift for a general one, and equals $i\,\frac{1}{2\pi}\,q\varepsilon_{j\imath l}B_l$ for minimal coupling.
 
 The kinetic angular momentum $\tilde L_{\mathrm{kin},i}=\varepsilon_{\imath\jmath\ell}r_j\pi_{\imath} e_t$ inherits the difference. With uniform $\vec B$,
 
 $$
-[\tilde L_{\mathrm{kin},i},\tilde L_{\mathrm{kin},j}]=i\,\frac{1}{2\pi}\,\varepsilon_{\imath\jmath\ell}\Bigl(\tilde L_{\mathrm{kin},k}+ϙ\,r_{\imath}\,(\vec r\cdot\vec B)\Bigr),
+[\tilde L_{\mathrm{kin},i},\tilde L_{\mathrm{kin},j}]=i\,\frac{1}{2\pi}\,\varepsilon_{\imath\jmath\ell}\Bigl(\tilde L_{\mathrm{kin},k}+q\,r_{\imath}\,(\vec r\cdot\vec B)\Bigr),
 $$
 
 a rotation bracket plus a multiplication operator quadratic in position. The three components do not span a Lie algebra, because the extra term is not a first-order differential operator. Jacobi holds; closure fails. No rescaling, redefinition or choice of representative repairs it, and the failure vanishes exactly with the field.
@@ -265,22 +267,22 @@ The conserved angular momentum of the Landau problem is the canonical one. The k
 | $\mathbb{B}=\mathbb{C}\otimes_\mathbb{R}\mathbb{H}$ | Biquaternion algebra |
 | $e_t=1,\vec e_x,\vec e_y,\vec e_z$ | Quaternion basis, $\vec e_j^2=-e_t$ |
 | $\frac{1}{2\pi}$ | Unit of action; $i \frac{1}{2\pi}$ is its imaginary multiple |
-| $ϙ$ | Electric charge |
+| $q$ | Electric charge |
 | $\vec r=(r_x,r_y,r_z)$ | Position |
 | $p_{\imath}=-i \frac{1}{2\pi}\,\partial/\partial r_{\imath}$ | Canonical momentum |
-| $\pi_{\imath}=p_{\imath}-ϙA_{\imath}$ | Mechanical momentum |
+| $\pi_{\imath}=p_{\imath}-qA_{\imath}$ | Mechanical momentum |
 | $\tilde\pi_{\imath}=\pi_{\imath}\,e_t$ | Mechanical momentum as an algebra element |
 | $\vec A$ | Vector potential; $\vec B=\vec\nabla_\Phi\times\vec A$ |
 | $[r_j,\pi_{\imath}]=i \frac{1}{2\pi}\,\delta_{j\imath}$ | Position–momentum bracket; holds for both momenta |
-| $[\pi_j,\pi_{\imath}]=i\,\frac{1}{2\pi}\,ϙ\varepsilon_{j\imath l}B_l$ | Field-strength commutator; central |
+| $[\pi_j,\pi_{\imath}]=i\,\frac{1}{2\pi}\,q\varepsilon_{j\imath l}B_l$ | Field-strength commutator; central |
 | $\tilde L_{\mathrm{orb},i}=\varepsilon_{\imath\jmath\ell}r_jp_{\imath} e_t$ | Canonical angular momentum |
 | $\tilde L_{\mathrm{kin},i}=\varepsilon_{\imath\jmath\ell}r_j\pi_{\imath} e_t$ | Kinetic angular momentum |
-| $\vec L_{\mathrm{kin}}=\vec L_{\mathrm{orb}}-ϙ\,\vec r\times\vec A$ | The two angular momenta |
-| $[\tilde L_{\mathrm{kin},i},\tilde L_{\mathrm{kin},j}]=i\,\frac{1}{2\pi}\varepsilon_{\imath\jmath\ell}\bigl(\tilde L_{\mathrm{kin},k}+ϙ\,r_{\imath}(\vec r\cdot\vec B)\bigr)$ | The bracket that does not close |
-| $\frac{ϙB}{2}(r_x^2+r_y^2)e_t$ | Anomaly in the symmetric fixing condition, per component |
+| $\vec L_{\mathrm{kin}}=\vec L_{\mathrm{orb}}-q\,\vec r\times\vec A$ | The two angular momenta |
+| $[\tilde L_{\mathrm{kin},i},\tilde L_{\mathrm{kin},j}]=i\,\frac{1}{2\pi}\varepsilon_{\imath\jmath\ell}\bigl(\tilde L_{\mathrm{kin},k}+q\,r_{\imath}(\vec r\cdot\vec B)\bigr)$ | The bracket that does not close |
+| $\frac{qB}{2}(r_x^2+r_y^2)e_t$ | Anomaly in the symmetric fixing condition, per component |
 | $H=\frac{1}{2m}\sum_{\imath\in\{x,y,z\}}\pi_{\imath}^2$ | Hamiltonian of a charge in a magnetic field |
 | $[\tilde L_{\mathrm{orb},z},H]=0$ | Canonical angular momentum is conserved |
-| $[\tilde L_{\mathrm{kin},z},H]=-\frac{ϙB}{2}[(r_x^2+r_y^2),H]$ | Kinetic angular momentum is not |
+| $[\tilde L_{\mathrm{kin},z},H]=-\frac{qB}{2}[(r_x^2+r_y^2),H]$ | Kinetic angular momentum is not |
 
 ## Further Reading
 

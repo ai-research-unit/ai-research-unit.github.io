@@ -1,5 +1,6 @@
 # __The Vector Ward Identity and Why the Charge Is Not Renormalised (simplified)__
 
+
 **Charge convention.** The corpus charge is $e$ with $e^{2}=\alpha_u=1/861.023$ (unrationalized: Coulomb potential $e/r$); rationalized amplitude factors are written explicitly as $2\sqrt{2}\,\pi e$.
 
 
@@ -38,7 +39,7 @@ and between on-shell spinors the two sides vanish separately, $k_\mu\bar u(p)\ma
 
 ### 3. $Z_1=Z_2$ at all orders
 
-Write the renormalised quantities in terms of the bare ones: $\Gamma_\mu=Z_1\Gamma^{\mathrm{bare}}_\mu$, $S=Z_2S^{\mathrm{bare}}$, $A_\mu=Z_3^{1/2}A^{\mathrm{bare}}_\mu$. The identity in renormalised quantities is the same as the bare identity, and substituting the constants gives $Z_1=Z_2$: the vertex's divergence and the fermion's are the same number. The equality is not a cancellation of two independently computed constants that happen to agree; it is the identity read at the pole, and it holds to all orders in the abelian theory.
+Write the renormalised quantities in terms of the bare ones: $\Gamma_\mu=Z_1\Gamma_{\mathrm{bare},\mu}$, $S=Z_2S_{\mathrm{bare}}$, $A_\mu=Z_3^{1/2}A_{\mathrm{bare},\mu}$. The identity in renormalised quantities is the same as the bare identity, and substituting the constants gives $Z_1=Z_2$: the vertex's divergence and the fermion's are the same number. The equality is not a cancellation of two independently computed constants that happen to agree; it is the identity read at the pole, and it holds to all orders in the abelian theory.
 
 | constant | one loop | what it multiplies |
 |---|---|---|

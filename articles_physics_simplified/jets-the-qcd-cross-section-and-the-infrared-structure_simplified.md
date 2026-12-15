@@ -1,5 +1,6 @@
 # __Jets, the QCD Cross Section and the Infrared Structure (simplified)__
 
+
 ----> <a href="../articles_physics/jets-the-qcd-cross-section-and-the-infrared-structure.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
@@ -30,7 +31,7 @@ In the generalised $\nu_T$ family the distance measure is $d_{ij}=\min(4\pi^2\nu
 
 The number of jets in an event is not a property of the event but of the event and the resolution: at a coarse resolution any event is two-jet, at a fine one every event is many-jet, so a cross section "for three jets" is meaningless until the resolution is given.
 
-The three-jet rate at order $\alpha_s$ comes wholly from $e^+e^-\to q\bar qg$,
+The three-jet rate at order $\alpha_s$ comes wholly from $e_{+}e_{-}\to q\bar qg$,
 
 $$
 \frac{\sigma_3}{\sigma_0}=\frac{2\alpha_sC_F}{\pi}\ln^2\frac1y\Bigl[1+O\Bigl(\frac{1}{\ln(1/y)}\Bigr)\Bigr],

@@ -19,7 +19,7 @@ $$
 $$
 
 **Three statements.** Corner $7$ freezes the trace direction and finds a potential containing no $y'$: the one-loop fermion
-term is traceless, $\partial_{t}V_{1}^{\xi}=0$, and the tree tilt is the quartic's. Corner $6$ finds, at $t=0$, the same
+term is traceless, $\partial_{t}V_{\xi,1}=0$, and the tree tilt is the quartic's. Corner $6$ finds, at $t=0$, the same
 thresholds and the ratio $9$ in the logarithms, but a validity radius uniform in $t$ where the parent's drifts. Corner $8$
 is the centre: the identity keeps its structure while the pressure it relates loses a piece.
 
@@ -52,7 +52,7 @@ the fifteen traceless directions fluctuate. It is a statement about the coordina
 term proportional to $t$ has its best chance of being seen.
 
 **What it finds in the loop.** The one-loop fermion term is built from $y\Xi_{0}$, so it does not depend on $t$:
-$\partial_{t}V_{1}^{\xi}=0$ at every point of field space. The deletion removes a term from a potential that was already
+$\partial_{t}V_{\xi,1}=0$ at every point of field space. The deletion removes a term from a potential that was already
 independent of the coordinate the deletion acts on.
 
 **What it finds at tree level.** On the reference direction the quartic's linear term is
@@ -195,6 +195,6 @@ six blind corners are insensitive in general: that is the companion article's su
 
 - [The Deleted Row Is Invisible Where the Numbers Are Taken](the-deleted-row-is-invisible-where-the-numbers-are-taken.html). The six corners, and the reason each is blind.
 - [The Thermodynamics of the Traceless-Yukawa Case](the-thermodynamics-of-the-traceless-yukawa-case.html). The identity that keeps its structure, the pressure that loses a term, the three regimes.
-- [The Effective Theory of the Traceless-Yukawa Case](the-effective-theory-of-the-traceless-yukawa-case.html). $\partial_{t}V_{1}^{\xi}=0$, the $81:3$ split, and the fork left open.
+- [The Effective Theory of the Traceless-Yukawa Case](the-effective-theory-of-the-traceless-yukawa-case.html). $\partial_{t}V_{\xi,1}=0$, the $81:3$ split, and the fork left open.
 - [The Two Thresholds in One Row](two-thresholds-in-one-row-the-decoupling-limit-above-m-vr.html). The decoupling limit's radius, which corner $6$ inherits.
 - [The Trace Direction of the Condensate Above $M_{\mathrm{VR}}$](the-trace-direction-of-the-condensate-above-m-vr-kappa-and-why-the-factor-three-is-not-exact.html). The tilt $-96(\lambda_{1}+\lambda_{5})v^{3}$.

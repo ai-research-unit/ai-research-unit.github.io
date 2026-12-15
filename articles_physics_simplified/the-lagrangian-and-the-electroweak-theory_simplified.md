@@ -1,9 +1,12 @@
 # __The Lagrangian and the Electroweak Theory (simplified)__
 
+**Coupling convention.** The corpus unrationalized charges satisfy $e^2=\alpha_u$ and $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$; the rationalized amplitude couplings used in the mass, decay, vertex and gauge-self-interaction displays are $\hat e=2\sqrt2\pi e$, $\hat g=2\sqrt2\pi g$, $\hat g_{\mathrm Y}=2\sqrt2\pi g_{\mathrm Y}$, so $\hat e=\hat g\sin\theta_W=\hat g_{\mathrm Y}\cos\theta_W$.
+
+
 ----> <a href="../articles_physics/the-lagrangian-and-the-electroweak-theory.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** The electroweak theory is one action with two phases — the breaking is a classical statement about where a potential's minimum sits, not a change of action — and the vector masses $m_W=gv/2$ and $m_Z=\sqrt{g^2+g_{\mathrm Y}^2}\,v/2$ are the coefficients its scalar gradient term produces about that minimum.
+**Claim.** The electroweak theory is one action with two phases — the breaking is a classical statement about where a potential's minimum sits, not a change of action — and the vector masses $m_W=\hat g\,v/2$ and $m_Z=\sqrt{\hat g^2+\hat g_{\mathrm Y}^2}\,v/2$ are the coefficients its scalar gradient term produces about that minimum.
 
 **Symbols:** $W_{a,\imath}$ the three $\mathrm{SU}(2)_L$ connections with $a=1,2,3$ and $\imath$ the spacetime index, $B_{\imath}$ the $\mathrm{U}(1)_Y$ connection, $W_{a,\imath\jmath}=\partial_{\imath} W_{a,\jmath}-\partial_{\jmath} W_{a,\imath}+g\epsilon_{abc}W_{b,\imath}W_{c,\jmath}$ and $B_{\imath\jmath}$ their field strengths, $\omicron_{\mathrm{hgs}}$ the complex doublet, $\tau_a$ the three generators in the doublet, $[\tau_a,\tau_b]=i\varepsilon_{abc}\tau_c$ (so $T_3$ has eigenvalues $\pm\tfrac12$), $g$ and $g_{\mathrm Y}$ the couplings, $Y_{\mathrm{hch}}=+\tfrac12$ the doublet's hypercharge, and $\digamma_{\mathrm{qt}}$ the quartic coupling.
 
@@ -26,10 +29,10 @@ The potential's minimum sits at $\omicron_{\mathrm{hgs}}^{\dagger}\omicron_{\mat
 In the unitary chart, $\omicron_{\mathrm{hgs}}=\frac{1}{\sqrt2}\binom{0}{v+h}$ with $h$ the physical scalar, the gradient term becomes
 
 $$
-(D_{\imath}\omicron_{\mathrm{hgs}})^{\dagger}D_{\imath}\omicron_{\mathrm{hgs}}\supset\frac{v^2}{8}\Bigl[g^2((W_{1,\imath})^2+(W_{2,\imath})^2)+(gW_{3,\imath}-g_{\mathrm Y}B_{\imath})^2\Bigr]+\frac{g^2v}{2}h\,W_+W_-+\cdots,
+(D_{\imath}\omicron_{\mathrm{hgs}})^{\dagger}D_{\imath}\omicron_{\mathrm{hgs}}\supset\frac{v^2}{8}\Bigl[g^2((W_{1,\imath})^2+(W_{2,\imath})^2)+(gW_{3,\imath}-g_{\mathrm Y}B_{\imath})^2\Bigr]+\frac{\hat g^2 v}{2}h\,W_+W_-+\cdots,
 $$
 
-a mass term for $W_\pm=(W_1\mp iW_2)/\sqrt2$ and $Z=(gW_3-g_{\mathrm Y}B)/\sqrt{g^2+g_{\mathrm Y}^2}$, and none for $A=(g_{\mathrm Y}B+gW_3)/\sqrt{g^2+g_{\mathrm Y}^2}$: the masses are $m_W=gv/2$, $m_Z=\sqrt{g^2+g_{\mathrm Y}^2}\,v/2$ and $m_A=0$.
+a mass term for $W_\pm=(W_1\mp iW_2)/\sqrt2$ and $Z=(gW_3-g_{\mathrm Y}B)/\sqrt{g^2+g_{\mathrm Y}^2}$, and none for $A=(g_{\mathrm Y}B+gW_3)/\sqrt{g^2+g_{\mathrm Y}^2}$: the masses are $m_W=\hat g\,v/2$, $m_Z=\sqrt{\hat g^2+\hat g_{\mathrm Y}^2}\,v/2$ and $m_A=0$.
 
 The display is not a fixing term and not a quantisation: it is the same action evaluated at a chosen vacuum with the scalar's fluctuations kept, and the chart is called unitary because it keeps only the physical scalar — the quantised theory's $R_\xi$ charts are a different construction and are not in this article.
 
@@ -49,9 +52,9 @@ The constraint is not the choice of representative: the constraint is the action
 
 ### 4. The masses are couplings times a vacuum value, and that forbids treating them as parameters
 
-The hand check: expanding the doublet at its minimum, the $W$ parts of the gradient term give $\frac{g^2v^2}{8}[(W_1)^2+(W_2)^2]$, which is the mass term, and the $1/\sqrt2$ is already inside $\omicron_{\mathrm{hgs}}$.
+The hand check: expanding the doublet at its minimum, the $W$ parts of the gradient term give $\frac{\hat g^2v^2}{8}[(W_1)^2+(W_2)^2]$, which is the mass term, and the $1/\sqrt2$ is already inside $\omicron_{\mathrm{hgs}}$.
 
-What follows without a further assumption: the ratio $m_W/m_Z=\cos\theta_W$ with $\tan\theta_W=g_{\mathrm Y}/g$; the photon's masslessness, because $A$ is the direction the doublet does not see; and the $W$'s and $Z$'s coupling to the scalar, $\frac{g^2v}{2}hW_+W_-=2M_W^2hW_+W_-/v$, which uses the same $v$.
+What follows without a further assumption: the ratio $m_W/m_Z=\cos\theta_W$ with $\tan\theta_W=g_{\mathrm Y}/g$; the photon's masslessness, because $A$ is the direction the doublet does not see; and the $W$'s and $Z$'s coupling to the scalar, $\frac{\hat g^2 v}{2}hW_+W_-=2M_W^2hW_+W_-/v$, which uses the same $v$.
 
 What the claim forbids: treating the vector masses as independent parameters and then adding a scalar with a tuned coupling — the action has one $v$, one $g$, one $g_{\mathrm Y}$, and the masses and trilinear couplings are all read from them.
 
@@ -72,14 +75,14 @@ What it does not reach, and this family does not either: the quantised theory �
 ## Five-Sentence Summary
 
 1. The unbroken action is the $\mathrm{SU}(2)\times\mathrm{U}(1)$ connection action with one complex doublet and its potential, and varying it gives the Yang–Mills and Maxwell equations, the covariant Klein–Gordon equation and four Gauss laws.
-2. The two phases are two positions of the same potential's minimum, and at $\omicron_{\mathrm{hgs}}^{\dagger}\omicron_{\mathrm{hgs}}=\mu^2/2\digamma_{\mathrm{qt}}=v^2/2$ the gradient term becomes $m_W=gv/2$, $m_Z=\sqrt{g^2+g_{\mathrm Y}^2}\,v/2$ and $m_A=0$.
+2. The two phases are two positions of the same potential's minimum, and at $\omicron_{\mathrm{hgs}}^{\dagger}\omicron_{\mathrm{hgs}}=\mu^2/2\digamma_{\mathrm{qt}}=v^2/2$ the gradient term becomes $m_W=\hat g\,v/2$, $m_Z=\sqrt{\hat g^2+\hat g_{\mathrm Y}^2}\,v/2$ and $m_A=0$.
 3. The mode count is preserved, twelve before and twelve after, because the three Goldstones become the longitudinal polarisations, so the Higgs mechanism is a count rather than a mechanism.
 4. The masses are couplings times one vacuum value, which also fixes $m_W/m_Z=\cos\theta_W$ and the trilinear coupling $2M_W^2hW_+W_-/v$ and forbids treating the masses as independent parameters.
 5. Of the four generators only $Q=T_3+Y$ annihilates the vacuum, so only its current survives, and the article stops at the classical theory — the gap to the Standard Model is quantisation.
 
 ## One-Sentence Version
 
-One classical $\mathrm{SU}(2)\times\mathrm{U}(1)$ action with a doublet holds both electroweak phases, its minimum producing $m_W=gv/2$ and $m_Z=\sqrt{g^2+g_{\mathrm Y}^2}\,v/2$ from one vacuum value, preserving the twelve-mode count and leaving exactly one unbroken current $Q=T_3+Y$ — exact and checkable, but not the Standard Model, because quantisation is absent.
+One classical $\mathrm{SU}(2)\times\mathrm{U}(1)$ action with a doublet holds both electroweak phases, its minimum producing $m_W=\hat g\,v/2$ and $m_Z=\sqrt{\hat g^2+\hat g_{\mathrm Y}^2}\,v/2$ from one vacuum value, preserving the twelve-mode count and leaving exactly one unbroken current $Q=T_3+Y$ — exact and checkable, but not the Standard Model, because quantisation is absent.
 
 ## What This Simplification Omits
 

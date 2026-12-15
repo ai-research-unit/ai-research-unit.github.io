@@ -1,5 +1,8 @@
 # __The Unitary-Gauge Image: The Lineage of Every Piece and Where the Three Goldstones Went__
 
+**Coupling convention.** The corpus unrationalized charges satisfy $e^2=\alpha_u$ and $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$. The rationalized amplitude couplings used in the mass, decay, vertex and gauge-self-interaction displays are $\hat e=2\sqrt2\pi e$, $\hat g=2\sqrt2\pi g$, $\hat g_{\mathrm Y}=2\sqrt2\pi g_{\mathrm Y}$, with $\hat e=\hat g\sin\theta_W=\hat g_{\mathrm Y}\cos\theta_W$. At $M_Z$: $e=0.03527$, $g=0.07335$, $g_{\mathrm Y}=0.04022$ and $\hat e=0.31339$, $\hat g=0.65174$, $\hat g_{\mathrm Y}=0.35742$.
+
+
 ----> <a href="../articles_physics_simplified/the-unitary-gauge-image-the-lineage-of-every-piece-and-where-the-three-goldstones-went_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
@@ -112,7 +115,7 @@ Two rows are not in this table. The $W$ mass and the $Z$ mass are rows of the br
 
 ## The Two Rows With No Ancestor Term
 
-A vector mass is not an invariant. A term $M_V^2V_\mu V_\mu$ with a fixed $M_V$ is not invariant under the gauge transformation that the vector gauges, so it cannot appear in the symmetric Lagrangian. In the symmetric phase the same two rows exist as the constant level of $(v+h)^2$, with coefficients $g^2v^2/4$ and $(g^2+g_{\mathrm Y}^2)v^2/4$, and those coefficients are what the vacuum value turns into masses.
+A vector mass is not an invariant. A term $M_V^2V_\mu V_\mu$ with a fixed $M_V$ is not invariant under the gauge transformation that the vector gauges, so it cannot appear in the symmetric Lagrangian. In the symmetric phase the same two rows exist as the constant level of $(v+h)^2$, with coefficients $\hat g^2v^2/4$ and $(\hat g^2+\hat g_{\mathrm Y}^2)v^2/4$, and those coefficients are what the vacuum value turns into masses.
 
 So the ancestor is the vacuum and not a term. This is the precise content of the phrase *Proca as the representative of the condensate*: the two rows are the only ones whose existence depends on the value of the scalar field rather than on the field content and the symmetries. [The Two Vector Masses](the-two-vector-masses-proca-as-the-representative-of-the-condensate.html) makes the same point from the Proca side.
 
@@ -120,9 +123,9 @@ So the ancestor is the vacuum and not a term. This is the precise content of the
 
 ## The Three Goldstones
 
-Where they are, in the general gauge. Expanding around a general direction, $H=(G_{+}/\sqrt2,\,(v+h+iG^0)/\sqrt2)$, the scalar kinetic term contains the three Goldstone fields and the mixing terms $M_W\partial_\mu G_{+}W_{-,\mu}$ and $M_Z\partial_\mu G^0Z_\mu$. Those mixing terms are what the longitudinal polarisation is made of.
+Where they are, in the general gauge. Expanding around a general direction, $H=(G_{+}/\sqrt2,\,(v+h+iG_{0})/\sqrt2)$, the scalar kinetic term contains the three Goldstone fields and the mixing terms $M_W\partial_\mu G_{+}W_{-,\mu}$ and $M_Z\partial_\mu G_{0}Z_\mu$. Those mixing terms are what the longitudinal polarisation is made of.
 
-Where they are, in unitary gauge. The choice $G_{\pm}=G^0=0$ removes them and the mixing terms with them. The three fields leave the content and their degrees of freedom appear as the third polarisation of $W_{+}$, $W_{-}$ and $Z$. Nothing else in the Lagrangian changes, because the gauge transformation that sets them to zero acts on the whole expression at once.
+Where they are, in unitary gauge. The choice $G_{\pm}=G_{0}=0$ removes them and the mixing terms with them. The three fields leave the content and their degrees of freedom appear as the third polarisation of $W_{+}$, $W_{-}$ and $Z$. Nothing else in the Lagrangian changes, because the gauge transformation that sets them to zero acts on the whole expression at once.
 
 Why no piece is built from them. The Goldstones carry no colour and no charge, so no piece of the forty-seven is built from them: a piece built from $G_{+}$ alone would violate $\mathrm{U}(1)_{\mathrm{em}}$. The only places they appear are the mixing terms and the quartic scalar couplings, and both are removed or absorbed by the same gauge choice.
 
@@ -145,7 +148,7 @@ What the table does not claim. It does not claim that the broken list is more fu
 Four relations, each one line.
 
 $$
-M_W=\tfrac12gv,\qquad M_Z=\tfrac12\sqrt{g^2+g_{\mathrm Y}^2}\,v=\frac{M_W}{\cos\theta_W},\qquad m_f=\frac{y_fv}{\sqrt2},\qquad m_h=\sqrt{2\varpi_{\mathrm{cpl}}}\,v .
+M_W=\tfrac12\hat g\,v,\qquad M_Z=\tfrac12\sqrt{\hat g^2+\hat g_{\mathrm Y}^2}\,v=\frac{M_W}{\cos\theta_W},\qquad m_f=\frac{y_fv}{\sqrt2},\qquad m_h=\sqrt{2\varpi_{\mathrm{cpl}}}\,v .
 $$
 
 The couplings that are not masses. The two $hVV$ rows are fixed by the same expansion:
@@ -154,7 +157,7 @@ $$
 \mathcal{L}\supset-\frac{2M_W^2}{v}\,h\,W_{+,\mu} W_{-,\mu}-\frac{M_Z^2}{v}\,h\,Z_\mu Z_\mu ,
 $$
 
-so the coefficient of $hW^+W_{-}$ is twice $M_W^2/v$ and the coefficient of $hZZ$ is $M_Z^2/v$. The factor of two is stated and not cancelled: it comes from the charged pair being two real fields against the $Z$'s one. Written with the conventional $\tfrac12$ in front of the $ZZ$ term the same physics reads $g_{hZZ}=2M_Z^2/v$, and in that notation $g_{hWW}/g_{hZZ}=\cos^2\theta_W$. [The $hVV$ Pieces](the-hvv-pieces-two-mass-term-normalisations-two-couplings-and-the-photon-that-does-not-appear.html) separates the convention from the physics.
+so the coefficient of $hW_{+}W_{-}$ is twice $M_W^2/v$ and the coefficient of $hZZ$ is $M_Z^2/v$. The factor of two is stated and not cancelled: it comes from the charged pair being two real fields against the $Z$'s one. Written with the conventional $\tfrac12$ in front of the $ZZ$ term the same physics reads $g_{hZZ}=2M_Z^2/v$, and in that notation $g_{hWW}/g_{hZZ}=\cos^2\theta_W$. [The $hVV$ Pieces](the-hvv-pieces-two-mass-term-normalisations-two-couplings-and-the-photon-that-does-not-appear.html) separates the convention from the physics.
 
 The mixing matrix has no relation of this kind. It is what is left of the two Yukawa matrices after the two diagonalisations, and it is not a function of the masses. That is why the flavour sector contributes four parameters in both descriptions and why the map there is many-to-one rather than one-to-one.
 
@@ -186,7 +189,7 @@ The three fields missing from the broken content are the Goldstones. They are re
 | Symbol | Meaning |
 |---|---|
 | $H$ | The scalar doublet, in the unitary chart $(0,(v+h)/\sqrt2)$ |
-| $G_{\pm}$, $G^0$ | The three Goldstone fields, set to zero in unitary gauge |
+| $G_{\pm}$, $G_{0}$ | The three Goldstone fields, set to zero in unitary gauge |
 | A–E | The five row-bearing ancestor terms, as in the table above; with the topological term they make six ancestor terms for five spin blocks |
 | $47$, $49$ | Rows with an ancestor term, and rows |
 | $53$ | Vertices, $47+6$ |

@@ -1,5 +1,6 @@
 # __Three Is Not an Approximation: The Only Count No Experiment Can Move__
 
+
 ----> <a href="../articles_physics_simplified/three-is-not-an-approximation-the-only-count-no-experiment-can-move_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
@@ -132,7 +133,7 @@ The parameter is fixed by definition, and the sense in which it is measured is d
 
 **What a measurement can do.** The ratio of the hadronic to the muonic cross section in electron–positron
 annihilation is $N_c\sum Q_f^{2}$ at leading order, and its value confirms $N_c=3$ and excludes $2$ and $4$. The
-$\pi^{0}\to\gamma\gamma$ rate does the same.
+$\pi_{0}\to\gamma\gamma$ rate does the same.
 
 **What a measurement cannot do.** It cannot move $N_c$ continuously. There is no $N_c=3.02$. The measurement
 confirms an integer; it does not fix a real number.

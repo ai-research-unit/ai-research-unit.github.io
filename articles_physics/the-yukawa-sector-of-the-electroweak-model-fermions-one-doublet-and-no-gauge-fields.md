@@ -1,5 +1,8 @@
 # __The Yukawa Sector of the Electroweak Model: Fermions, One Doublet and No Gauge Fields__
 
+**Coupling convention.** The corpus unrationalized charges satisfy $e^2=\alpha_u$ and $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$. The rationalized amplitude couplings used in the mass, decay, vertex and gauge-self-interaction displays are $\hat e=2\sqrt2\pi e$, $\hat g=2\sqrt2\pi g$, $\hat g_{\mathrm Y}=2\sqrt2\pi g_{\mathrm Y}$, with $\hat e=\hat g\sin\theta_W=\hat g_{\mathrm Y}\cos\theta_W$. At $M_Z$: $e=0.03527$, $g=0.07335$, $g_{\mathrm Y}=0.04022$ and $\hat e=0.31339$, $\hat g=0.65174$, $\hat g_{\mathrm Y}=0.35742$.
+
+
 ----> <a href="../articles_physics_simplified/the-yukawa-sector-of-the-electroweak-model-fermions-one-doublet-and-no-gauge-fields_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
@@ -16,7 +19,7 @@ $$
 \mathcal L_{\mathrm{Yuk}}
 =\sum_{\psi}\bar\psi\,\mathbf D_\partial\psi
 +\partial_\mu H^\dagger\partial_{\mu} H+\mu^2H^\dagger H-\lambda(H^\dagger H)^2
--\bar Q_L\tilde H Y^u u_R-\bar Q_L H Y^d d_R-\bar L_L H Y^e e_R+\text{h.c.}
+-\bar Q_L\tilde H Y_{u} u_R-\bar Q_L H Y_{d} d_R-\bar L_L H Y_{e} e_R+\text{h.c.}
 \;}
 $$
 
@@ -32,7 +35,7 @@ The Electroweak Model has four gauge connections, twelve fermion species with co
 | Fermion species | twelve, colour multiplicity three on quarks | twelve, colour multiplicity three on quarks |
 | Scalar doublet | one complex doublet | one complex doublet |
 | Gauge couplings | $g$, $g_{\mathrm Y}$ | absent |
-| Yukawa matrices | $Y^u,Y^d,Y^e$ | $Y^u,Y^d,Y^e$ |
+| Yukawa matrices | $Y_{u},Y_{d},Y_{e}$ | $Y_{u},Y_{d},Y_{e}$ |
 | Parameters | $17$ | $11$ |
 
 Deleted: the four gauge connections and their field strengths; the gauge kinetic terms; the triple and quartic gauge vertices; the gauge-fixing and ghost pieces; the gauge couplings $g$ and $g_{\mathrm Y}$; the weak mixing angle; and the charged-current basis in which the CKM matrix is defined. Kept: the twelve fermion species with their kinetic terms and colour multiplicity three on quarks; the scalar doublet with its kinetic term and potential; the three Yukawa matrices; the scalar vacuum value $v$; the physical scalar $h$; and the nine fermion masses. There is no gluon, no colour connection, no QCD vertex and no $\theta_{\mathrm{QCD}}$ term: colour is only a degeneracy factor three, as in the parent Electroweak Model.
@@ -49,7 +52,7 @@ and the doublet takes the vacuum value $H=(0,v/\sqrt2)^T$. Because no gauge fiel
 
 ## Flavour Basis, CKM and CP
 
-In the Electroweak Model the quark Yukawa matrices are two independent $3\times3$ matrices, and the mismatch of their left-handed diagonalisations is the CKM matrix. That matrix is physical because the $W^\pm$ charged current couples to the mismatch; its three mixing angles and one Dirac phase appear in the charged-current vertices, and the phase is the only dimension-four source of CP violation. Deleting the gauge connections deletes the charged current together with the $W^\pm$. The only flavour-dependent terms left are the kinetic terms, which are universal, and the Yukawa matrices themselves. Flavour-basis rotations can therefore bring the up, down and charged-lepton Yukawa matrices to diagonal form, leaving nine masses and no mixing matrix. The three quark mixing angles and the CP phase are unphysical; the leptonic PMNS matrix was already removable in the minimal content because the three neutrinos are massless. The Yukawa sector has no CP-violating phase at dimension four.
+In the Electroweak Model the quark Yukawa matrices are two independent $3\times3$ matrices, and the mismatch of their left-handed diagonalisations is the CKM matrix. That matrix is physical because the $W_{\pm}$ charged current couples to the mismatch; its three mixing angles and one Dirac phase appear in the charged-current vertices, and the phase is the only dimension-four source of CP violation. Deleting the gauge connections deletes the charged current together with the $W_{\pm}$. The only flavour-dependent terms left are the kinetic terms, which are universal, and the Yukawa matrices themselves. Flavour-basis rotations can therefore bring the up, down and charged-lepton Yukawa matrices to diagonal form, leaving nine masses and no mixing matrix. The three quark mixing angles and the CP phase are unphysical; the leptonic PMNS matrix was already removable in the minimal content because the three neutrinos are massless. The Yukawa sector has no CP-violating phase at dimension four.
 
 The physical scalar $h$ couples diagonally in the same mass basis:
 
@@ -80,7 +83,7 @@ With no gauge connections the theory is not a gauge theory, so the gauge anomaly
 
 The parent object is the complete Standard Model Lagrangian, which remains intact and keeps every article it has. The immediate parent is the Electroweak Model: it deletes the eight gluons, the QCD vertex and the $\theta_{\mathrm{QCD}}$ term while retaining four electroweak gauge connections, twelve species, one doublet and the Yukawa block. This Yukawa sector deletes the remaining four gauge connections and keeps the fermion and scalar matter plus the Yukawa block. It is a particular case of the Electroweak Model, not a new parent and not a modification of the Standard Model.
 
-The other particular cases sit on different boundaries: the bosonic electroweak model deletes the twelve fermion species and the Yukawa block while keeping the four gauge connections and the doublet; the lepton-only case deletes the quarks and is anomalous; the charged Proca case keeps $W^\pm$ coupled to $A$ and deletes $Z$ and the Higgs doublet; the free layer deletes all vertices, gauge and Yukawa alike; and the no-mixing and CP-conserving cases retain the gauge fields while restricting the CKM parameters. The Yukawa sector is the only one that removes the gauge connections while retaining the full Yukawa block, which is why the CKM matrix disappears rather than becoming a constrained matrix.
+The other particular cases sit on different boundaries: the bosonic electroweak model deletes the twelve fermion species and the Yukawa block while keeping the four gauge connections and the doublet; the lepton-only case deletes the quarks and is anomalous; the charged Proca case keeps $W_{\pm}$ coupled to $A$ and deletes $Z$ and the Higgs doublet; the free layer deletes all vertices, gauge and Yukawa alike; and the no-mixing and CP-conserving cases retain the gauge fields while restricting the CKM parameters. The Yukawa sector is the only one that removes the gauge connections while retaining the full Yukawa block, which is why the CKM matrix disappears rather than becoming a constrained matrix.
 
 ## Reading Notes
 
@@ -94,7 +97,7 @@ Read this article alongside the scalar and Yukawa pieces of the Electroweak Mode
 | $v$ | vacuum value of the doublet, $v^2=\mu^2/\lambda$ |
 | $h$ | physical neutral scalar of mass $m_h$ |
 | $Q_L,u_R,d_R,L_L,e_R$ | chiral fermion fields; quark rows carry colour multiplicity $3$ |
-| $Y^u,Y^d,Y^e$ | three $3\times3$ Yukawa matrices |
+| $Y_{u},Y_{d},Y_{e}$ | three $3\times3$ Yukawa matrices |
 | $m_f$ | nine fermion masses, $m_f=Y_f v/\sqrt2$ |
 | $n_f$ | colour multiplicity, $3$ for quarks and $1$ for leptons |
 

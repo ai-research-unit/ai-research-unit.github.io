@@ -1,5 +1,8 @@
 # __Matching Is One Computation Read Twice: Why the Tower Adds No Parameter__
 
+**Coupling convention.** The corpus unrationalized charges satisfy $e^2=\alpha_u$ and $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$; the rationalized amplitude couplings used in the mass, decay, vertex and gauge-self-interaction displays are $\hat e=2\sqrt2\pi e$, $\hat g=2\sqrt2\pi g$, $\hat g_{\mathrm Y}=2\sqrt2\pi g_{\mathrm Y}$, so $\hat e=\hat g\sin\theta_W=\hat g_{\mathrm Y}\cos\theta_W$.
+
+
 ----> <a href="../articles_physics/matching-is-one-computation-read-twice-why-the-tower-adds-no-parameter.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is a simplified version. -->
 
@@ -39,7 +42,7 @@ The count stays at nineteen because each added operator brings a determined coef
 ### 4. One propagator, all the coefficients
 
 The $W$ exchange gives $g^{2}/(q^{2}-m_W^{2})$. Expanding at low momentum gives a constant term, the
-dimension-six Fermi coefficient $G_F/\sqrt2=g^{2}/(8m_W^{2})$, then a $q^{2}/m_W^{4}$ term, the
+dimension-six Fermi coefficient $G_F/\sqrt2=\hat g^2/(8m_W^2)$, then a $q^{2}/m_W^{4}$ term, the
 dimension-eight coefficient, and so on. One expansion produces the whole tower. The $n$ th term is
 $-g^{2}q^{2n}/m_W^{2n+2}$, so every coefficient in the tower is the same coupling over a power of the same
 mass.

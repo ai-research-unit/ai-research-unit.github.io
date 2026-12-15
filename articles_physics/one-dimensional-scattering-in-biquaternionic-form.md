@@ -234,7 +234,7 @@ $$
 T = \left[1 + \frac{V_0^2\,\sin^2(2\pi\nu_{\Phi,2} a)}{4E\,(E-V_0)}\right]^{-1},
 $$
 
-which oscillates between one and the minimum value $[1+V_0^2/4E(E-V_0)]^{-1}$ reached at $2\pi\nu_{\Phi,2}a = (n+\tfrac12)\pi$. These are the Ramsauer–Townsend resonances: the barrier becomes transparent at the energies for which it spans an integer number of half wavelengths, and it is most reflective for the half-integer values. The transmission never vanishes for $E>V_0$; at $E\to V_0^+$ the expression tends to the removable value $[1+\frac{mV_{0}\,a^{2}}{2\,\frac{1}{4\pi^{2}}}]^{-1}$, the same limit that the below-barrier formula approaches from the other side and that the matching computation reproduces numerically.
+which oscillates between one and the minimum value $[1+V_0^2/4E(E-V_0)]^{-1}$ reached at $2\pi\nu_{\Phi,2}a = (n+\tfrac12)\pi$. These are the Ramsauer–Townsend resonances: the barrier becomes transparent at the energies for which it spans an integer number of half wavelengths, and it is most reflective for the half-integer values. The transmission never vanishes for $E>V_0$; at $E\to V_{+,0}$ the expression tends to the removable value $[1+\frac{mV_{0}\,a^{2}}{2\,\frac{1}{4\pi^{2}}}]^{-1}$, the same limit that the below-barrier formula approaches from the other side and that the matching computation reproduces numerically.
 
 For a thick barrier, $\exp(2\pi\nu_{\Phi,\mathrm{ev}} a)\gg1$, the exact formula reduces to the exponential law
 
@@ -320,7 +320,7 @@ A potential built from $n$ piecewise-constant regions therefore has a **transfer
 
 The value of the transfer matrix is that a composite potential is a matrix product: the transfer matrix of a sequence of regions is the ordered product of the step matrices (inverted, as above) and the propagation matrices, taken from left to right. This is why a potential built from many weak barriers can be solved by multiplying two-by-two matrices rather than by matching many boundary conditions at once.
 
-A single delta potential is a convenient worked element. Its transfer matrix in the local frame of the delta, relating the coefficients $\xi_{\mathrm{scl}}=A\exp(ikx)+B\exp(-ikx)$ on the two sides by $\begin{pmatrix}A\\B\end{pmatrix} = M_\delta\begin{pmatrix}A_2\\B_2\end{pmatrix}$, is obtained from the continuity and jump conditions and is
+A single delta potential is a convenient worked element. Its transfer matrix in the local frame of the delta, relating the coefficients $\xi_{\mathrm{scl}}=A\exp(ikx)+B\exp(-ikx)$ on the two sides by $\begin{pmatrix}A\B\end{pmatrix} = M_\delta\begin{pmatrix}A_2\B_2\end{pmatrix}$, is obtained from the continuity and jump conditions and is
 
 $$
 M_\delta(\beta) =

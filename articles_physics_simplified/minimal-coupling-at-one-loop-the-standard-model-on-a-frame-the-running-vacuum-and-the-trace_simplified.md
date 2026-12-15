@@ -1,5 +1,6 @@
 # __Minimal Coupling at One Loop: The Standard Model on a Frame, the Running Vacuum and the Trace (simplified)__
 
+
 ----> <a href="../articles_physics/minimal-coupling-at-one-loop-the-standard-model-on-a-frame-the-running-vacuum-and-the-trace.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 

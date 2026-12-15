@@ -1,5 +1,6 @@
 # __Two Ratios and Neither Is $2\pi Z\alpha_u$: The Photon and the Parton in One Corner__
 
+
 ----> <a href="../articles_physics_simplified/two-ratios-and-neither-is-z-alpha-the-photon-and-the-parton-in-one-corner_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 

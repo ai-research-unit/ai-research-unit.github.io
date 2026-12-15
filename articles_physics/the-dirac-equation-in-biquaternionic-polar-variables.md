@@ -1,4 +1,6 @@
 # __The Dirac Equation in Biquaternionic Polar Variables__
+**Charge convention.** Charges are dimensionless Original Planck charges with $\epsilon_0=1$; the elementary charge magnitude is $e^{2}=\alpha_u=1/861.023$, the Coulomb potential is $e/r$, the force is $e_1e_2/r^2$, and the electron carries $-e$. The charge/coupling letter $q$ is signed as stated on the page: $q=Qe$ where the page uses the electric-charge sign, and $q=-Qe$ where it uses the opposite coupling sign.
+
 
 We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 
@@ -9,7 +11,7 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 
 **The names.** In the potency vocabulary of *The N-Regular, Spectrally Regular Sector: Apotent Elements*, the lightlike solutions are the elements of $\Sigma_{01}$, the scaled idempotents at $\kappa=2Q_t$, and of $\Sigma_{00}$, the nilpotents.
 
-This article writes the biquaternionic Dirac equation in the polar variables. The word keeps all four factors: the boost and the rotor are both non-trivial, and the equation does not close to two equations. The logarithmic derivative separates into four coupled brackets — scale, phase, boost connection, rotor connection — which the equation constrains and does not close. Those four brackets are the spin-half-fluid equations — continuity, guidance, velocity transport, spin transport — and they are the biquaternionic form of the spin-half fluid of Takabayasi and Holland, not the two-equation Madelung fluid of the scalar case. What the word settles exactly is the plane-wave case: the momentum is the phase gradient, $\tilde\Upsilon_{\Phi}=\tilde\nabla_\Phi\theta_{\mathrm{pha}}$; the velocity is the boost, $\tilde V_{\Phi}=i\tilde U_{\Psi,\mathrm b}^{-2}$; the mass term is the four-vector factor, $\tilde\Xi_{0}^{L}=-\mathcal B_{\Psi}\tilde\Xi_{0}^{R}$ with $\mathcal B_{\Psi}=\tilde U_{\Psi,\mathrm b}^{-2}$; and the mass shell is the frame's unitarity, $\tilde\Upsilon_{\Phi}\tilde\Upsilon_{\Phi}^{\natural}=-\nu_m^{2}$. The current is $\rho_{\mathrm{num}}\tilde V_{\Phi}$ and the spin is $\rho_{\mathrm{num}}(\frac{1}{2\pi 2})i\vec u_s$ with $\vec u_s=\tilde u_{\mathrm r}\vec e_z\tilde u_{\mathrm r}^{\natural}$: the current reads the scale and the boost, the spin reads the scale and the rotor, and neither reads the phase. The general solution in free space is the Fourier superposition of plane-wave modes, and the word re-reads each mode. What the word fails on is the $N$-degenerate set, which is strictly larger than the nodal set. The sign $\varepsilon=\mathrm{Sc}\,\tilde\Xi/(\varrho\,e^{i\theta_{\mathrm{pha}}})$ is computed from the two angles and not chosen, and it equals $\pm1$ exactly on the spectrally degenerate sector $\Sigma_{10}$, where the rigidity constraint $\cosh(\theta_{\mathrm{rap}}/2)\cos(\theta_{\mathrm{rot}}/2)=\varepsilon$ ties them.
+This article writes the biquaternionic Dirac equation in the polar variables. The word keeps all four factors: the boost and the rotor are both non-trivial, and the equation does not close to two equations. The logarithmic derivative separates into four coupled brackets — scale, phase, boost connection, rotor connection — which the equation constrains and does not close. Those four brackets are the spin-half-fluid equations — continuity, guidance, velocity transport, spin transport — and they are the biquaternionic form of the spin-half fluid of Takabayasi and Holland, not the two-equation Madelung fluid of the scalar case. What the word settles exactly is the plane-wave case: the momentum is the phase gradient, $\tilde\Upsilon_{\Phi}=\tilde\nabla_\Phi\theta_{\mathrm{pha}}$; the velocity is the boost, $\tilde V_{\Phi}=i\tilde U_{\Psi,\mathrm b}^{-2}$; the mass term is the four-vector factor, $\tilde\Xi_{0,L}=-\mathcal B_{\Psi}\tilde\Xi_{0,R}$ with $\mathcal B_{\Psi}=\tilde U_{\Psi,\mathrm b}^{-2}$; and the mass shell is the frame's unitarity, $\tilde\Upsilon_{\Phi}\tilde\Upsilon_{\Phi}^{\natural}=-\nu_m^{2}$. The current is $\rho_{\mathrm{num}}\tilde V_{\Phi}$ and the spin is $\rho_{\mathrm{num}}(\frac{1}{2\pi 2})i\vec u_s$ with $\vec u_s=\tilde u_{\mathrm r}\vec e_z\tilde u_{\mathrm r}^{\natural}$: the current reads the scale and the boost, the spin reads the scale and the rotor, and neither reads the phase. The general solution in free space is the Fourier superposition of plane-wave modes, and the word re-reads each mode. What the word fails on is the $N$-degenerate set, which is strictly larger than the nodal set. The sign $\varepsilon=\mathrm{Sc}\,\tilde\Xi/(\varrho\,e^{i\theta_{\mathrm{pha}}})$ is computed from the two angles and not chosen, and it equals $\pm1$ exactly on the spectrally degenerate sector $\Sigma_{10}$, where the rigidity constraint $\cosh(\theta_{\mathrm{rap}}/2)\cos(\theta_{\mathrm{rot}}/2)=\varepsilon$ ties them.
 
 The Dirac equation of this corpus is one element of $\mathbb{B}$ acting on another by left multiplication. *The Free Dirac Equation in Biquaternionic Form* writes it as the chiral pair  **The sign of the left action.** A left multiplier is an element of the algebra, and the algebra covers the rotation group twice: the rotor that returns a frame after a full turn is $-e_t$ on a field multiplied on the left, $\tilde u(\theta+2\pi)=-\tilde u(\theta)$, so the frame returns after $2\pi$ and the field after $4\pi$. The sign is the double cover, a property of the carrier and not of this equation (*The Classical Origin of $g-2$ in Biquaternionic Form*, §*The Algebraic Factor Two*).
 
@@ -180,9 +182,9 @@ The two norms read different things, and the whole of the physics of the density
 The equation is the chiral pair of the introduction. For a plane wave the field is $\tilde\Xi=\tilde\Xi_{0}\exp(i\theta_{\mathrm{pha}})$ with $\theta_{\mathrm{pha}}=2\pi\vec\nu_\Phi\cdot\vec r-2\pi\nu_t^{\prime}r'_t$, the gradient acts as left multiplication by $2\pi i\tilde\Upsilon_{\Phi}$ and its conjugate as left multiplication by $2\pi i\tilde\Upsilon_{\Phi}^{\natural}$, and the pair becomes the momentum-space system
 
 $$
-2\pi i\tilde\Upsilon_{\Phi}\tilde\Xi_{0}^{R}=2\pi\nu_m\tilde\Xi_{0}^{L},
+2\pi i\tilde\Upsilon_{\Phi}\tilde\Xi_{0,R}=2\pi\nu_m\tilde\Xi_{0,L},
 \qquad
-2\pi i\tilde\Upsilon_{\Phi}^{\natural}\tilde\Xi_{0}^{L}=2\pi\nu_m\tilde\Xi_{0}^{R},
+2\pi i\tilde\Upsilon_{\Phi}^{\natural}\tilde\Xi_{0,L}=2\pi\nu_m\tilde\Xi_{0,R},
 \qquad
 \tilde\Upsilon_{\Phi}\tilde\Upsilon_{\Phi}^{\natural}=-\nu_m^{2},
 $$
@@ -269,19 +271,19 @@ because the natural conjugation inverts an invertible element. The four-velocity
 The mass term of the pair pairs the parts, and in polar variables the operator that relates the parts is not a number. Substituting $\tilde\Upsilon_{\Phi}=i\nu_m\tilde U_{\Psi,\mathrm b}^{-2}$ into the first line of the momentum-space system gives
 
 $$
-\boxed{\;\tilde\Xi_{0}^{L}=-\mathcal B_{\Psi}\,\tilde\Xi_{0}^{R},
+\boxed{\;\tilde\Xi_{0,L}=-\mathcal B_{\Psi}\,\tilde\Xi_{0,R},
 \qquad \mathcal B_{\Psi}=\tilde U_{\Psi,\mathrm b}^{-2}\;}
 $$
 
-and the second line is then satisfied identically, since $2\pi i\tilde\Upsilon_{\Phi}^{\natural}\tilde\Xi_{0}^{L}=i\,2\pi i\nu_m\tilde U_{\Psi,\mathrm b}^{2}(-\mathcal B_{\Psi}\tilde\Xi_{0}^{R})=2\pi\nu_m\tilde\Xi_{0}^{R}$, the natural conjugation leaving the central $i$ alone and inverting an invertible element.
+and the second line is then satisfied identically, since $2\pi i\tilde\Upsilon_{\Phi}^{\natural}\tilde\Xi_{0,L}=i\,2\pi i\nu_m\tilde U_{\Psi,\mathrm b}^{2}(-\mathcal B_{\Psi}\tilde\Xi_{0,R})=2\pi\nu_m\tilde\Xi_{0,R}$, the natural conjugation leaving the central $i$ alone and inverting an invertible element.
 
-**What the display says.** The relation between the two parts carries no $\nu_m$. The scalar cancels against the momentum it multiplies, and what is left is the frame factor, $\tilde\Xi_{0}^{L}=-\mathcal B_{\Psi}\tilde\Xi_{0}^{R}$. In this chart the mass term is an operator on the parts and not a number written in front of them, and the operator is the four-vector factor that the velocity also carries.
+**What the display says.** The relation between the two parts carries no $\nu_m$. The scalar cancels against the momentum it multiplies, and what is left is the frame factor, $\tilde\Xi_{0,L}=-\mathcal B_{\Psi}\tilde\Xi_{0,R}$. In this chart the mass term is an operator on the parts and not a number written in front of them, and the operator is the four-vector factor that the velocity also carries.
 
 **The scale is not lost with it.** It sits in the momentum, $\tilde\Upsilon_{\Phi}=i\nu_m\mathcal B_{\Psi}$, and $\mathcal B_{\Psi}$ has unit natural norm, so $\nu_m$ is exactly the norm of $\tilde\Upsilon_{\Phi}$ and nothing besides. The two readings are one identity: the coefficient and the frame factor are interchangeable because the frame factor carries no amplitude.
 
 **The standard reading, and what this adds.** In the standard Dirac theory the mass is a scalar coupling the two chiral parts, and the coupling is the same in every frame because the scalar is invariant. Nothing here denies that. What the chart adds is where the scalar goes in a moving frame: the rest-frame sign is carried along by the boost, and the momentum already carries the same boost, so the pair relation divides it out. The sentence that the mass **is** a frame factor is a statement about the chart and not a claim that the mass depends on the frame. The strongest objection is exactly that one, that a frame factor would make an invariant frame-dependent, and the answer is the norm: $\mathcal B_{\Psi}$ contributes no scale, and the scale is $\nu_m$, which no boost touches.
 
-**At rest the factor is the identity.** With $\theta_{\mathrm{rap}}=0$ the boost is $e_t$, the factor is $e_t$, and the relation reduces to the plain sign $\tilde\Xi_{0}^{L}=-\tilde\Xi_{0}^{R}$. The whole of the mass term's structure is then the sign, and the whole of its motion dependence is the boost.
+**At rest the factor is the identity.** With $\theta_{\mathrm{rap}}=0$ the boost is $e_t$, the factor is $e_t$, and the relation reduces to the plain sign $\tilde\Xi_{0,L}=-\tilde\Xi_{0,R}$. The whole of the mass term's structure is then the sign, and the whole of its motion dependence is the boost.
 
 **Why the four-vector factor and not the frame.** The word's frame factor is the boost $\tilde U_{\Psi,\mathrm b}$ and the mass term needs $\tilde U_{\Psi,\mathrm b}^{-2}$. The reason is the one given with the word. The boost $\tilde U_{\Psi,\mathrm b}$ is the square root of $\mathcal B_{\Psi}$, and $\mathcal B_{\Psi}$ is the element that carries the time axis to the four-velocity, $\tilde V_{\Phi}=\mathcal B_{\Psi}\,(i\,e_t)$. A four-vector is bilinear in the field and so carries $\mathcal B_{\Psi}$ and not its square root; the mass relates two parts of the field and carries the same $\mathcal B_{\Psi}$ as the velocity.
 
@@ -441,7 +443,7 @@ Differentiate the word and divide by it, and add the connection. Because $\tilde
 $$
 \tilde\Xi^{-1}\tilde\nabla_{\mathrm{gco},\Phi,\imath}\tilde\Xi
 =\frac{1}{2}\frac{\partial\ln\varrho^{2}}{\partial R_{\imath}}
-+i\frac{\partial\theta_{\mathrm{pha}}}{\partial R_{\imath}}+2\pi i\,ϙA_{\imath}
++i\frac{\partial\theta_{\mathrm{pha}}}{\partial R_{\imath}}+2\pi i\,qA_{\imath}
 +\tilde u_{\mathrm r}^{-1}\Bigl(\tilde U_{\Psi,\mathrm b}^{-1}\frac{\partial\tilde U_{\Psi,\mathrm b}}{\partial R_{\imath}}\Bigr)\tilde u_{\mathrm r}
 +\tilde u_{\mathrm r}^{-1}\frac{\partial\tilde u_{\mathrm r}}{\partial R_{\imath}} .
 $$
@@ -453,17 +455,17 @@ The four parent brackets are unchanged in form; the connection contributes the s
 The added term is central, so it does not factor the word: the coupled bracket is the free bracket plus one element, not the free bracket times a factor. In the Maxwell letters, $\tilde A_\Phi=i\,a_te_t+\vec A$ with $a_t$ and $\vec A$ real, the shift is one number per slot,
 
 $$
-ϙ\tilde A_\Phi=iϙa_t+ϙ\vec A ,
+q\tilde A_\Phi=iqa_t+q\vec A ,
 $$
 
-a central imaginary temporal part and a real vector spatial part — the same two types as the temporal and the spatial parts of $\tilde\Upsilon_\Phi=i\pi_te_t+\vec\pi$. The energy is shifted by $ϙa_t$, the momentum by $ϙ\vec A$, and no bracket gains a factor: the scale and the rotor are multiplied by nothing.
+a central imaginary temporal part and a real vector spatial part — the same two types as the temporal and the spatial parts of $\tilde\Upsilon_\Phi=i\pi_te_t+\vec\pi$. The energy is shifted by $qa_t$, the momentum by $q\vec A$, and no bracket gains a factor: the scale and the rotor are multiplied by nothing.
 
 **What that buys, stated sharply.** The density is not rescaled and the spin direction is not rotated by the coupling, because a term that is added to a bracket cannot multiply the bracket's share; the density and the spin change only through the frame, and the frame changes only because the boost is the kinetic one (§*The Boost Is the Kinetic One* below). The distinction is of type and not of size, which is why no choice of the potential's strength can turn a coupling to the density into a coupling to the spin or the other way round.
 
 **The reparameterisation, in the chart.** A pure gradient potential is absorbed by a shift of the angle,
-$\theta_{\mathrm{pha}}\mapsto\theta_{\mathrm{pha}}+2\piϙ\Lambda$ with $\tilde A_\Phi\mapsto\tilde A_\Phi-\tilde\nabla_\Phi\Lambda$,
+$\theta_{\mathrm{pha}}\mapsto\theta_{\mathrm{pha}}+2\piq\Lambda$ with $\tilde A_\Phi\mapsto\tilde A_\Phi-\tilde\nabla_\Phi\Lambda$,
 and $\varrho$, $\tilde U_{\Psi,\mathrm b}$, $\tilde u_{\mathrm r}$ are fixed. The covariant wavevector
-$\tilde\Upsilon_{\Phi,\mathrm{gco}}=\tilde\Upsilon_\Phi+ϙ\tilde A_\Phi$ is invariant, and so is the curvature
+$\tilde\Upsilon_{\Phi,\mathrm{gco}}=\tilde\Upsilon_\Phi+q\tilde A_\Phi$ is invariant, and so is the curvature
 $\tilde F$ of *Maxwell's Equations in the Biquaternionic Formulation*. The angle is a coordinate; the frame factors are the invariant part of the word, and a **gauge** reparameterisation does not touch them. The physical effect of the coupling is a different statement and it is not a gauge one: the frame the equation names becomes the kinetic one, which is the next subsection's subject.
 
 ### The Boost Is the Kinetic One
@@ -483,20 +485,20 @@ $$
 **The boost in the word is therefore the kinetic one**, and the canonical wavevector is the covariant one less the potential's share:
 
 $$
-\tilde\Upsilon_\Phi=\tilde\Upsilon_{\Phi,\mathrm{gco}}-ϙ\tilde A_\Phi .
+\tilde\Upsilon_\Phi=\tilde\Upsilon_{\Phi,\mathrm{gco}}-q\tilde A_\Phi .
 $$
 
-In one sentence: the velocity is built from the wavevector the background leaves, and the potential sits entirely in the canonical wavevector. This is the classical $\vec p_{\mathrm{kin}}=\vec p_{\mathrm{can}}-ϙ\vec A$ stated as a property of which wavevector names the boost. Writing $q=-ϙ$ for the ordinary electric charge, the spatial slot is $\vec p-q\vec A$ in the usual letters.
+In one sentence: the velocity is built from the wavevector the background leaves, and the potential sits entirely in the canonical wavevector. This is the classical $\vec p_{\mathrm{kin}}=\vec p_{\mathrm{can}}-q\vec A$ stated as a property of which wavevector names the boost. Writing $q=-q$ for the ordinary electric charge, the spatial slot is $\vec p-q\vec A$ in the usual letters.
 
 **The radius does not move.** The added term is central per component and of first degree in the field: it cannot rescale $\varrho$, and it cannot change the rapidity by itself, because the rapidity is read from the shifted wavevector by the same identity. The invariant is
 
 $$
 \tilde\Upsilon_{\Phi,\mathrm{gco}}\tilde\Upsilon_{\Phi,\mathrm{gco}}^{\natural}=-\nu_m^{2},
 \qquad
-\bigl(\pi_t+ϙa_t\bigr)^{2}-\bigl\lvert\vec\pi+ϙ\vec A\bigr\rvert^{2}=\nu_m^{2},
+\bigl(\pi_t+qa_t\bigr)^{2}-\bigl\lvert\vec\pi+q\vec A\bigr\rvert^{2}=\nu_m^{2},
 $$
 
-with $\tilde\Upsilon_\Phi=i\pi_te_t+\vec\pi$ the canonical wavevector and $\tilde A_\Phi=i\,a_te_t+\vec A$ the material-sector potential of *The Minimal Coupling of the Biquaternion Dirac Field to Electromagnetism*, $a_t$ and $\vec A$ real, so that $\pi_t+ϙa_t$ is the kinetic energy in these letters. The hyperboloid is the free one translated — the same surface with a new origin — so a constant potential shifts every level and opens no gap, for the reason the element form gives: a shift of a variable cannot change a radius. That reading is worked out in full, with the charges that go with it, in *The Coupled Dirac Equation in a Constant Potential*.
+with $\tilde\Upsilon_\Phi=i\pi_te_t+\vec\pi$ the canonical wavevector and $\tilde A_\Phi=i\,a_te_t+\vec A$ the material-sector potential of *The Minimal Coupling of the Biquaternion Dirac Field to Electromagnetism*, $a_t$ and $\vec A$ real, so that $\pi_t+qa_t$ is the kinetic energy in these letters. The hyperboloid is the free one translated — the same surface with a new origin — so a constant potential shifts every level and opens no gap, for the reason the element form gives: a shift of a variable cannot change a radius. That reading is worked out in full, with the charges that go with it, in *The Coupled Dirac Equation in a Constant Potential*.
 
 **The objection, and the answer.** The objection is that the chart has renamed: the covariant wavevector is defined as the canonical one plus the potential, so "the boost is carried by the covariant wavevector" is a definition. The objection is correct as far as it goes, and the answer is the one the mass shell already gives: what the identity fixes is the direction of the reading. Read from the potential to the frame, the coupling changes the boost and hence the velocity; read from the frame to the potential, the velocity is what survives when the potential is removed. The naming is the corpus's convention and not a consequence of the algebra, and the chart says so rather than claiming a derivation.
 
@@ -540,7 +542,7 @@ so the word becomes $\varrho\,e^{i\theta_{\mathrm{pha}}}\tilde u_{\mathrm r}$: a
 
 The velocity's first correction is second order, since $\cosh\theta_{\mathrm{rap}}=1+\theta_{\mathrm{rap}}^{2}/2$ and $\vec v=\tanh\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}}=\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}}$; the temporal slot therefore departs from $i$ at order $\theta_{\mathrm{rap}}^{2}/2$, which is the kinetic energy over $m$. The boost is the relativistic correction and the rotor is the part that survives at every speed.
 
-The mass term follows the same pattern. In the word its factor is $\mathcal B_{\Psi}=\tilde U_{\Psi,\mathrm b}^{-2}$, and at small rapidity $\mathcal B_{\Psi}=e_t-i\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}}+\cdots$, so the relation becomes $\tilde\Xi_{0}^{L}=-\tilde\Xi_{0}^{R}$ at leading order and the corrections are the boost. The limit keeps its leading term.
+The mass term follows the same pattern. In the word its factor is $\mathcal B_{\Psi}=\tilde U_{\Psi,\mathrm b}^{-2}$, and at small rapidity $\mathcal B_{\Psi}=e_t-i\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}}+\cdots$, so the relation becomes $\tilde\Xi_{0,L}=-\tilde\Xi_{0,R}$ at leading order and the corrections are the boost. The limit keeps its leading term.
 
 ### The Rotor Precesses
 
@@ -586,11 +588,11 @@ The two norms separate. The quaternionic norm is $\langle\tilde\Xi\rangle_{\natu
 
 The derivative of the word separates into four brackets: a scale term, a phase term, a boost connection and a rotor connection. Read as fluid laws they are continuity, guidance, velocity transport and spin transport: a spin fluid, not a Madelung fluid. The variational companion substitutes the decomposition into the action and finds the kinetic term in closed form, $\frac{1}{2\pi}\varrho^{2}(\cosh\theta_{\mathrm{rap}}\dot\theta_{\mathrm{pha}}-\sinh\theta_{\mathrm{rap}}\vec u_{\mathrm{rot}}\cdot\vec\omega_{\mathrm r})$ with $\vec\omega_{\mathrm r}=\tilde u_{\mathrm r}^{-1}\dot{\tilde u}_{\mathrm r}$ the rotor's body angular velocity and $\vec u_{\mathrm{rot}}$ the boost axis carried into the body frame. The momentum conjugate to the spin there is $-\frac{1}{2\pi}\varrho^{2}\sinh\theta_{\mathrm{rap}}\vec u_{\mathrm{rot}}$, so the spin is canonical only for a moving frame, and it carries no momentum at rest. The phase term is the four-momentum, $\tilde\nabla_\Phi\theta_{\mathrm{pha}}=\tilde\Upsilon_{\Phi}$; the boost is the four-velocity, $\tilde V_{\Phi}=i\tilde U_{\Psi,\mathrm b}^{-2}=\gamma(i\,e_t+\vec v)$ with $\vec v=\tanh\theta_{\mathrm{rap}}\vec u_{\mathrm b}$ and $\gamma=\cosh\theta_{\mathrm{rap}}$. The inverse square appears because a four-vector is bilinear in the field. Its natural norm is $-1$, so the word's velocity is a unit timelike element for every field.
 
-The mass term is a frame factor, and its scale is the scalar $\nu_m$. In polar variables the pair reads $\tilde\Xi_{0}^{L}=-\mathcal B_{\Psi}\tilde\Xi_{0}^{R}$ with $\mathcal B_{\Psi}=\tilde U_{\Psi,\mathrm b}^{-2}$, because $\nu_m$ cancels against the momentum it multiplies; at rest the factor is the identity and the relation is the plain sign. The factor has unit norm, so the scalar reappears in the mass shell, $\tilde\Upsilon_{\Phi}\tilde\Upsilon_{\Phi}^{\natural}=-\nu_m^{2}$, which is the frame's unitarity and not a fourth equation. Both sentences are readings of the chart, and the invariant is $\nu_m$.
+The mass term is a frame factor, and its scale is the scalar $\nu_m$. In polar variables the pair reads $\tilde\Xi_{0,L}=-\mathcal B_{\Psi}\tilde\Xi_{0,R}$ with $\mathcal B_{\Psi}=\tilde U_{\Psi,\mathrm b}^{-2}$, because $\nu_m$ cancels against the momentum it multiplies; at rest the factor is the identity and the relation is the plain sign. The factor has unit norm, so the scalar reappears in the mass shell, $\tilde\Upsilon_{\Phi}\tilde\Upsilon_{\Phi}^{\natural}=-\nu_m^{2}$, which is the frame's unitarity and not a fourth equation. Both sentences are readings of the chart, and the invariant is $\nu_m$.
 
 The current is $\tilde J_{\Phi}=\rho_{\mathrm{num}}\tilde V_{\Phi}$ and the spin is $\tilde S_{\Psi}=\rho_{\mathrm{num}}\tfrac{h}{4\pi}i\vec u_s$ with $\vec u_s=\tilde u_{\mathrm r}\vec e_z\tilde u_{\mathrm r}^{\natural}$, where $\vec e_z$ is the frame's third direction, already declared by the value test and not a new choice. The current reads the scale and the boost, the spin reads the scale and the rotor, and neither reads the angle.
 
-The coupling adds one central number per component, and the type of each bracket decides where it lands: on the phase bracket and the boost bracket, never on the scale and never on the rotor. The boost the word names is therefore the kinetic one, $\tilde\Upsilon_{\Phi}=\tilde\Upsilon_{\Phi,\mathrm{gco}}-ϙ\tilde A_\Phi$, the covariant wavevector is the invariant, and the mass shell is the free hyperboloid at the shifted origin. The spin is not turned by the coupling, and the ratio two follows from one boost carrying both the velocity and the magnetic moment.
+The coupling adds one central number per component, and the type of each bracket decides where it lands: on the phase bracket and the boost bracket, never on the scale and never on the rotor. The boost the word names is therefore the kinetic one, $\tilde\Upsilon_{\Phi}=\tilde\Upsilon_{\Phi,\mathrm{gco}}-q\tilde A_\Phi$, the covariant wavevector is the invariant, and the mass shell is the free hyperboloid at the shifted origin. The spin is not turned by the coupling, and the ratio two follows from one boost carrying both the velocity and the magnetic moment.
 
 The word fails on the zero divisors and nowhere else, that is on the $N$-degenerate elements and on no others. Two families lie there: the parts of definite value, and the one-sided plane waves, each by the one line that a nonzero element annihilated by, or annihilating, a nonzero element is a zero divisor. This is not the nodal set: a one-sided plane wave is nowhere zero and has $N=0$ everywhere. Masslessness does not put the field on the cone, because the sum of two one-sided parts is generally an invertible element and the cross term carries the norm. What survives on the cone is the two-factor decomposition, not the four-factor word.
 

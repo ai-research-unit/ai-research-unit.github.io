@@ -107,11 +107,11 @@ $$
 $$
 The two terms add coherently; the relative strength is set by $g_s^2$ versus $e^2Q_fQ_{f'}$ and by the different colour tensors.
 
-**Electron–muon scattering.** $e^-\mu^-\to e^-\mu^-$ has only the photon $t$-channel diagram, with amplitude $\propto e^2Q_eQ_\mu$; no gluon diagram exists because leptons are colour singlets.
+**Electron–muon scattering.** $e_{-}\mu_{-}\to e_{-}\mu_{-}$ has only the photon $t$-channel diagram, with amplitude $\propto e^2Q_eQ_\mu$; no gluon diagram exists because leptons are colour singlets.
 
 **Compton-like processes.** $q_f g\to q_f g$ and $q_f\gamma\to q_f\gamma$ each have $s$ and $u$ quark-exchange diagrams; the QCD amplitude has the colour factor $(T_{a}T_{b})_{ij}$ in $s$ and $(T_{b}T_{a})_{ij}$ in $u$; the QED amplitude carries $Q_f^2 e^2$.
 
-**What no tree amplitude contains.** No $W^\pm$ or $Z$ exchange, no scalar exchange, no neutrino leg, no CKM factor, no four-fermion contact term. Any diagram with a photon self-vertex or a mixed photon–gluon vertex is absent.
+**What no tree amplitude contains.** No $W_{\pm}$ or $Z$ exchange, no scalar exchange, no neutrino leg, no CKM factor, no four-fermion contact term. Any diagram with a photon self-vertex or a mixed photon–gluon vertex is absent.
 
 ## Checks
 

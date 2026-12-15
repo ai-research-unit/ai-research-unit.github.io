@@ -1,5 +1,8 @@
 # __The Promotion of the Yukawa-Free Standard Model: Gauge Fixing, Ghosts and Massless Fermion Propagators__ (simplified)
 
+**Coupling convention.** The corpus unrationalized charges satisfy $e^2=\alpha_u$ and $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$; the rationalized amplitude couplings used in the mass, decay, vertex and gauge-self-interaction displays are $\hat e=2\sqrt2\pi e$, $\hat g=2\sqrt2\pi g$, $\hat g_{\mathrm Y}=2\sqrt2\pi g_{\mathrm Y}$, so $\hat e=\hat g\sin\theta_W=\hat g_{\mathrm Y}\cos\theta_W$.
+
+
 ----> <a href="../articles_physics/the-promotion-of-the-yukawa-free-standard-model-gauge-fixing-ghosts-and-massless-fermion-propagators.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
@@ -37,9 +40,9 @@ $$
 
 ## Key Checks and Limits
 
-**Derivation snapshot.** Add the gauge-fixing terms $-\frac{1}{2\xi}\sum_A(\partial_{\mu} G_{A,\mu})^2-\frac{1}{2\xi_W}\sum_a(\partial_{\mu} W_{a,\mu})^2-\frac{1}{2\xi_B}(\partial_{\mu} B_\mu)^2$ to invert the quadratic gauge kernels. Introduce the Faddeev–Popov ghosts $c_{A},c_{a},c_{B}$ with the ghost Lagrangian $\bar c(-\partial_{\mu} D_\mu)c$; ghosts are not physical fields and cancel unphysical polarisations. In the broken phase choose $R_\xi$ gauge so that the $W^\pm$ and $Z$ propagators are $(-i)(g_{\mu\nu}-(1-\xi)k_\mu k_\nu/(k^2-\xi M^2))/(k^2-M^2+i\epsilon)$ and the Goldstones have masses $\xi M_W$ and $\xi M_Z$. The massless fermion propagator is $i k\!\!\!/(k^2+i\epsilon)$ with colour and weak indices; there is no mass term and no chirality-flipping propagator. Identify the counterterms: wavefunction renormalisation of the gauge bosons, ghosts, scalar and fermions, and parameter counterterms for the three gauge couplings, $v$ and $m_h$; no Yukawa counterterms are needed. Check the Slavnov–Taylor identities that follow from BRST symmetry and ensure gauge independence of physical amplitudes order by order.
+**Derivation snapshot.** Add the gauge-fixing terms $-\frac{1}{2\xi}\sum_A(\partial_{\mu} G_{A,\mu})^2-\frac{1}{2\xi_W}\sum_a(\partial_{\mu} W_{a,\mu})^2-\frac{1}{2\xi_B}(\partial_{\mu} B_\mu)^2$ to invert the quadratic gauge kernels. Introduce the Faddeev–Popov ghosts $c_{A},c_{a},c_{B}$ with the ghost Lagrangian $\bar c(-\partial_{\mu} D_\mu)c$; ghosts are not physical fields and cancel unphysical polarisations. In the broken phase choose $R_\xi$ gauge so that the $W_{\pm}$ and $Z$ propagators are $(-i)(g_{\mu\nu}-(1-\xi)k_\mu k_\nu/(k^2-\xi M^2))/(k^2-M^2+i\epsilon)$ and the Goldstones have masses $\xi M_W$ and $\xi M_Z$. The massless fermion propagator is $i k\!\!\!/(k^2+i\epsilon)$ with colour and weak indices; there is no mass term and no chirality-flipping propagator. Identify the counterterms: wavefunction renormalisation of the gauge bosons, ghosts, scalar and fermions, and parameter counterterms for the three gauge couplings, $v$ and $m_h$; no Yukawa counterterms are needed. Check the Slavnov–Taylor identities that follow from BRST symmetry and ensure gauge independence of physical amplitudes order by order.
 
-**Counting check.** The counterterms renormalise $g_s,g,g_{\mathrm Y},v,m_h$ and the field wavefunctions; no Yukawa counterterm exists because $Y^u=Y^d=Y^e=0$. The fields are twelve gauge bosons, $45$ massless Weyl components and one complex scalar doublet; all Yukawa matrices vanish.
+**Counting check.** The counterterms renormalise $g_s,g,g_{\mathrm Y},v,m_h$ and the field wavefunctions; no Yukawa counterterm exists because $Y_{u}=Y_{d}=Y_{e}=0$. The fields are twelve gauge bosons, $45$ massless Weyl components and one complex scalar doublet; all Yukawa matrices vanish.
 
 **Limit check.** Restoring the Yukawa matrices adds fermion mass counterterms and Yukawa vertex counterterms to the quantum action. Deleting the weak and scalar sectors gives the QCD+QED promotion with massless quark and lepton propagators, gluon and photon propagators, and two gauge couplings. Taking the free limit removes interactions; the promotion reduces to free propagators with independent bosonic masses.
 

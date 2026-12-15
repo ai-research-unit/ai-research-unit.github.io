@@ -36,7 +36,7 @@ with no perturbative factor: in the renormalised perturbative action the coeffic
 
 **Why nine mass renormalisations.** Each Dirac species has its own mass parameter and its own mass divergences because the mass is proportional to the identity in colour and flavour, and the fermion self-energy is species-dependent through the mass. There is no common mass; six quark and three lepton masses are nine independent counterterms.
 
-**Why one electric coupling.** The Ward identity $Z_{1,\psi}^e=Z_{2,\psi}$ ties the three fermion–photon vertex renormalisations (quark, up-type and down-type charge factors are all proportional to the same $e$, with charges $Q_\psi$ fixed) to the fermion wave-function renormalisations. The charge renormalisation is carried by $e_0$ and the photon field. The colour coupling is similarly one $g_s$ for the quark–gluon, three-gluon, four-gluon and ghost–gluon vertices by the Slavnov–Taylor identities.
+**Why one electric coupling.** The Ward identity $Z_{\psi,1,e}=Z_{2,\psi}$ ties the three fermion–photon vertex renormalisations (quark, up-type and down-type charge factors are all proportional to the same $e$, with charges $Q_\psi$ fixed) to the fermion wave-function renormalisations. The charge renormalisation is carried by $e_0$ and the photon field. The colour coupling is similarly one $g_s$ for the quark–gluon, three-gluon, four-gluon and ghost–gluon vertices by the Slavnov–Taylor identities.
 
 ## The Counterterm Lagrangian
 

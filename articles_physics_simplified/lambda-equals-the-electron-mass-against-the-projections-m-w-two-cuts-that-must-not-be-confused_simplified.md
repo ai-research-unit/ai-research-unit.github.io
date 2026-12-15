@@ -1,5 +1,6 @@
 # __$\Lambda=m_e$ Against the Projection's $M_W$: Two Cuts That Must Not Be Confused__
 
+
 ----> <a href="../articles_physics/lambda-equals-the-electron-mass-against-the-projections-m-w-two-cuts-that-must-not-be-confused.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 

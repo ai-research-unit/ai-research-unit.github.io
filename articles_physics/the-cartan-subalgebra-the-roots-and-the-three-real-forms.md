@@ -64,8 +64,8 @@ $$
 The vectors $J_{\pm}$ and $K_{\pm}$ are therefore eigenvectors of $J_z$ but not of $K_z$, which mixes the two within each sign. The root vectors of the full Cartan are the combinations
 
 $$
-E_1=J_{+}+iK^{+},\quad E_2=J_{+}-iK^{+},\quad
-E_3=J_{-}+iK^{-},\quad E_4=J_{-}-iK^{-},
+E_1=J_{+}+iK_{+},\quad E_2=J_{+}-iK_{+},\quad
+E_3=J_{-}+iK_{-},\quad E_4=J_{-}-iK_{-},
 $$
 
 which carry the four roots
@@ -289,7 +289,7 @@ The complexified Lorentz algebra has a two-dimensional Cartan subalgebra, four r
 |---|---|
 | $\mathfrak{h}$ | the Cartan subalgebra, spanned by $J_z$ and $K_z$ |
 | $\alpha,\beta$ | the two positive roots |
-| $J_{\pm}=J_x\pm iJ_y$, $K_{\pm}=K_x\pm iK_y$ | the $J_z$-eigenvectors; the roots are carried by $J_{\pm}\pm iK^\pm$ |
+| $J_{\pm}=J_x\pm iJ_y$, $K_{\pm}=K_x\pm iK_y$ | the $J_z$-eigenvectors; the roots are carried by $J_{\pm}\pm iK_{\pm}$ |
 | $A_1\times A_1$ | the root system, two orthogonal equal lines |
 | $W\cong\mathbb{Z}_2\times\mathbb{Z}_2$ | the Weyl group |
 | $\mathfrak{so}(4)$, $\mathfrak{so}(1,3)$, $\mathfrak{so}(2,2)$ | the three real forms |

@@ -1,5 +1,6 @@
 # __Rank Five From Three: The Weak Factors as a Condensate Index, and Two Theorems Against the Composite Route__
 
+
 ----> <a href="../articles_physics_simplified/rank-five-from-three-the-weak-factors-as-a-condensate-index_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 

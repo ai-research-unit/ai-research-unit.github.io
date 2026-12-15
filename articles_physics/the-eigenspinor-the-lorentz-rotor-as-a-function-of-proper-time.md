@@ -1,5 +1,7 @@
 # __The Eigenspinor: The Lorentz Rotor as a Function of Proper Time__
 
+**Charge convention.** Charges are dimensionless Original Planck charges with $\epsilon_0=1$; the elementary charge magnitude is $e^{2}=\alpha_u=1/861.023$, the Coulomb potential is $e/r$, the force is $e_1e_2/r^2$, and the electron carries $-e$. The charge/coupling letter $q$ is signed as stated on the page: $q=Qe$ where the page uses the electric-charge sign, and $q=-Qe$ where it uses the opposite coupling sign.
+
 ----> <a href="../articles_physics_simplified/the-eigenspinor-the-lorentz-rotor-as-a-function-of-proper-time_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
@@ -19,7 +21,7 @@ $$
 \frac{d\tilde U}{d\tau} = \tfrac12\,\vec\Omega_{\mathrm{LT}}\,\tilde U,
 $$
 
-with $\vec\Omega_{\mathrm{LT}}$ the spacetime rotation rate, and the Lorentz force follows from it in one line. The identification $\vec\Omega_{\mathrm{LT}} = -(ϙ/m)\tilde{F}^{*}$ then makes the equation the covariant equation of motion.
+with $\vec\Omega_{\mathrm{LT}}$ the spacetime rotation rate, and the Lorentz force follows from it in one line. The identification $\vec\Omega_{\mathrm{LT}} = -(q/m)\tilde{F}^{*}$ then makes the equation the covariant equation of motion.
 
 Three things are worth separating at the outset, and the article keeps them apart.
 
@@ -75,7 +77,7 @@ $$
 
 or, more usefully, component by component from $\tilde{P}_{\Phi} = m\tilde{V}_{\Phi}$ and the dictionary $\tilde{V}_{\Phi} = \gamma(i\,e_t + \vec v)$.
 
-**Two fixing conditions.** The eigenspinor is not unique. It is defined up to the two-element kernel $\tilde U\to-\tilde U$ of the covering map $SL(2,\mathbb{C})\to SO^+(1,3)$, already recorded in the group-structure section of the companion article, and up to a residual rotation of the rest frame, $\tilde U\to\tilde U\tilde u$ with $\tilde u$ a unit rotor built from the spatial units alone, which leaves $\tilde U\tilde U^{*}$ unchanged. The first is removed by the branch convention $\mathrm{Sc}(\tilde U) > 0$; the second is physical and is the freedom to orient the spin axes of the rest frame. Neither affects the four-momentum.
+**Two fixing conditions.** The eigenspinor is not unique. It is defined up to the two-element kernel $\tilde U\to-\tilde U$ of the covering map $SL(2,\mathbb{C})\to SO_{+}(1,3)$, already recorded in the group-structure section of the companion article, and up to a residual rotation of the rest frame, $\tilde U\to\tilde U\tilde u$ with $\tilde u$ a unit rotor built from the spatial units alone, which leaves $\tilde U\tilde U^{*}$ unchanged. The first is removed by the branch convention $\mathrm{Sc}(\tilde U) > 0$; the second is physical and is the freedom to orient the spin axes of the rest frame. Neither affects the four-momentum.
 
 **The eigenprojection reading.** The two eigenprojections of the momentum are $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\mp i\vec u_p)$. For the pure boost along $\vec u_p$ they are fixed by the eigenspinor, $\tilde U\tilde\Pi_{\mathrm{id},\pm}\tilde U^{-1}=\tilde\Pi_{\mathrm{id},\pm}$, because the boost commutes with its own axis and with $e_t$; the eigenspinor moves the spin frame and not the momentum projectors. The residual rotor of the rest frame acts on them by conjugation and carries them among the minimal idempotents, which is the spin freedom of *Two fixing conditions* above. Read this way, the eigenspinor is the transport of the spin frame, and the eigenvalue decomposition of the momentum is the pair of projectors that the transport leaves invariant; [Four-Vectors and the Interval](four-vectors-and-the-interval.html) gives the spectral form of that pair.
 
@@ -141,23 +143,23 @@ $$
 \tilde{F} = i\vec E - \vec B,
 $$
 
-so that $\vec E$ is the imaginary vector part and $\vec B = \mu\vec H$ the real vector part up to the factor of the speed. The rotation rate of a charge $ϙ$ in this field is
+so that $\vec E$ is the imaginary vector part and $\vec B = \mu\vec H$ the real vector part up to the factor of the speed. The rotation rate of a charge $q$ in this field is
 
 $$
-\boxed{\;\vec\Omega_{\mathrm{LT}} = -\frac{ϙ}{m}\left(i\vec E + \vec B\right) = -\frac{ϙ}{m}\,\tilde{F}^{*}\;}
+\boxed{\;\vec\Omega_{\mathrm{LT}} = -\frac{q}{m}\left(i\vec E + \vec B\right) = -\frac{q}{m}\,\tilde{F}^{*}\;}
 $$
 
 with $\tilde{F}^{*} = i\vec E + \vec B$, so that $\tilde{F}^{*} = i\vec E + \vec B$ is the combination the rotation rate carries. The rate is a pure vector, so it preserves the norm, and the minus sign is the one fixed by using the rest-to-lab eigenspinor; with the lab-to-moving rotor the sign is reversed. Substituting into the equation of motion gives
 
 $$
-\frac{d\tilde{P}_{\Phi}}{d\tau} = -\frac{ϙ}{m}\,P_{\mathbb{B}_{\Phi}}\!\left(\tilde{F}^{*}\tilde{P}_{\Phi}\right)
-= -ϙ\,P_{\mathbb{B}_{\Phi}}\!\left(\left(i\vec E + \vec B\right)\tilde{V}_{\Phi}\right),
+\frac{d\tilde{P}_{\Phi}}{d\tau} = -\frac{q}{m}\,P_{\mathbb{B}_{\Phi}}\!\left(\tilde{F}^{*}\tilde{P}_{\Phi}\right)
+= -q\,P_{\mathbb{B}_{\Phi}}\!\left(\left(i\vec E + \vec B\right)\tilde{V}_{\Phi}\right),
 $$
 
 and this is the Lorentz four-force
 
 $$
-\tilde{\mathcal F}_{\Phi,\mathrm{frc}} = i\,\gamma ϙ\left(\vec E\cdot\vec v\right)e_t + \gamma ϙ\left(\vec E + \vec v\times\vec B\right)
+\tilde{\mathcal F}_{\Phi,\mathrm{frc}} = i\,\gamma q\left(\vec E\cdot\vec v\right)e_t + \gamma q\left(\vec E + \vec v\times\vec B\right)
 $$
 
 of the component-form section of *The Lorentz Force in Biquaternion Form*.
@@ -165,7 +167,7 @@ of the component-form section of *The Lorentz Force in Biquaternion Form*.
 **Consistency with the product formula.** The companion articles write the force as
 
 $$
-\tilde{\mathcal F}_{\Phi,\mathrm{frc}} = -ϙZ\,P_{\mathbb{B}_{\Phi}}\!\left(\tilde{V}_{\Phi}\tilde{F}\right),
+\tilde{\mathcal F}_{\Phi,\mathrm{frc}} = -qZ\,P_{\mathbb{B}_{\Phi}}\!\left(\tilde{V}_{\Phi}\tilde{F}\right),
 $$
 
 with the velocity on the **left** and $\tilde{F}$ itself rather than $\tilde{F}^{*}$. The eigenspinor route puts the field on the left and uses the conjugate. The two expressions are different-looking but equal; both reproduce the component $\tilde{\mathcal F}_{\Phi,\mathrm{frc}}$, and their difference is a genuine algebraic identity, not an approximation. What the eigenspinor supplies is not a new formula for the force but the **linear object** — the rotor — whose quadratic product is the four-momentum and whose rate is the field.
@@ -198,10 +200,10 @@ Both factors are rotors: $\vec\Omega_{\mathrm{LT}}$ is a pure vector, so $\exp(\
 
 **What precesses is the frame the eigenspinor carries, and the rate is the rate of the rotor.** The tetrad $\tilde E_{\Phi,(\imath)}=\tilde U\mathcal{E}_{\imath}\tilde U^{*}$ turns with $\tilde U$, so the angular velocity of the particle's own axes in the laboratory is read off $\vec\Omega_{\mathrm{LT}}$: the vector part of the rate is the instantaneous rotation, and its modulus is the rate at which the frame turns per unit proper time.
 
-**In a purely magnetic field that rate has a name.** With $\vec E=0$ the rate is $\vec\Omega_{\mathrm{LT}}=-(ϙ/m)\vec B$, real and pure, so the exponential $\exp(\tfrac12\vec\Omega_{\mathrm{LT}}\tau)$ is a real unit quaternion: a spatial rotation of angle $\lvert\vec\Omega_{\mathrm{LT}}\rvert\tau$ about $\vec B$. The frame precesses about the field at the angular frequency
+**In a purely magnetic field that rate has a name.** With $\vec E=0$ the rate is $\vec\Omega_{\mathrm{LT}}=-(q/m)\vec B$, real and pure, so the exponential $\exp(\tfrac12\vec\Omega_{\mathrm{LT}}\tau)$ is a real unit quaternion: a spatial rotation of angle $\lvert\vec\Omega_{\mathrm{LT}}\rvert\tau$ about $\vec B$. The frame precesses about the field at the angular frequency
 
 $$
-\omega_{\mathrm{cyc}}=\frac{ϙ B}{m},
+\omega_{\mathrm{cyc}}=\frac{q B}{m},
 $$
 
 which is the cyclotron frequency, and the velocity turns with it. For an electron the sign is negative, and the frame and the velocity turn the same way.
@@ -255,7 +257,7 @@ $$
 = \tfrac12\left(\vec\Omega_{\mathrm{LT}}\tilde{P}_{\Phi} + \tilde{P}_{\Phi}\vec\Omega_{\mathrm{LT}}^{*}\right).
 $$
 
-With the field-strength biquaternion $\tilde{F} = i\vec E - \vec B$ and the identification $\vec\Omega_{\mathrm{LT}} = -(ϙ/(m))\tilde{F}^{*}$ (Heaviside–Lorentz units), this is the Lorentz four-force of the companion article, and it agrees with the companion's product form $-ϙZ\,P_{\mathbb{B}_{\Phi}}(\tilde{V}_{\Phi}\tilde{F})$. Under a change of frame the eigenspinor transforms one-sidedly, $\tilde U\to\tilde U_{\mathrm{lor}}\tilde U$, the spinor law of *The Spinor Module*. In a uniform field the evolution integrates to $\tilde U = \exp(\tfrac12\vec\Omega_{\mathrm{LT}}\tau)\tilde U(0)$.
+With the field-strength biquaternion $\tilde{F} = i\vec E - \vec B$ and the identification $\vec\Omega_{\mathrm{LT}} = -(q/(m))\tilde{F}^{*}$ (Heaviside–Lorentz units), this is the Lorentz four-force of the companion article, and it agrees with the companion's product form $-qZ\,P_{\mathbb{B}_{\Phi}}(\tilde{V}_{\Phi}\tilde{F})$. Under a change of frame the eigenspinor transforms one-sidedly, $\tilde U\to\tilde U_{\mathrm{lor}}\tilde U$, the spinor law of *The Spinor Module*. In a uniform field the evolution integrates to $\tilde U = \exp(\tfrac12\vec\Omega_{\mathrm{LT}}\tau)\tilde U(0)$.
 
 The eigenspinor does not remove the obstruction recorded in *The Lorentz Force in Biquaternion Form* to writing $\tilde{\mathcal F}_{\Phi,\mathrm{frc}}$ as a single product of $\tilde{F}$ with $\tilde{V}_{\Phi}$. It offers a different route, in which the force has a **linear** source — the rotor and its rate — and the product formula is a derived corollary.
 

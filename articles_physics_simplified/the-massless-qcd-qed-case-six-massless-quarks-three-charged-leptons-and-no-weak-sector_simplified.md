@@ -1,5 +1,8 @@
 # __The Massless QCD+QED Case: Six Massless Quarks, Three Charged Leptons and No Weak Sector__ (simplified)
 
+**Coupling convention.** The corpus unrationalized charges satisfy $e^2=\alpha_u$ and $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$; the rationalized amplitude couplings used in the mass, decay, vertex and gauge-self-interaction displays are $\hat e=2\sqrt2\pi e$, $\hat g=2\sqrt2\pi g$, $\hat g_{\mathrm Y}=2\sqrt2\pi g_{\mathrm Y}$, so $\hat e=\hat g\sin\theta_W=\hat g_{\mathrm Y}\cos\theta_W$.
+
+
 ----> <a href="../articles_physics/the-massless-qcd-qed-case-six-massless-quarks-three-charged-leptons-and-no-weak-sector.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
@@ -12,7 +15,7 @@
 3. **Couplings.** $g_s$ and $e$; $\theta_{\mathrm{QCD}}$ removed by chiral rephasing.
 4. **Chiral sector.** $\mathrm{SU}(6)_L\times\mathrm{SU}(6)_R\to\mathrm{SU}(6)_V$; $35$ massless Goldstones.
 5. **Confinement.** $b_3=-7$; QCD confines; QED massless IR singularities require inclusive observables.
-6. **Absent.** No $W^\pm,Z$, no Higgs, no Fermi interaction, no fermion masses.
+6. **Absent.** No $W_{\pm},Z$, no Higgs, no Fermi interaction, no fermion masses.
 
 ## Preserved Numbers and Qualifications
 
@@ -38,7 +41,7 @@ $$
 
 ## Key Checks and Limits
 
-**Derivation snapshot.** Delete the weak bosons $W^\pm,Z$, the Higgs doublet and all weak interactions from the Yukawa-free Standard Model. Keep the eight gluons and the photon with gauge group $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{\mathrm{em}}$ and couplings $g_s$ and $e$, with $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$ inherited from the parent. Keep six massless quark flavours in colour triplets and three massless charged leptons; all quarks and leptons have zero mass because the Yukawa matrices are zero. Check local anomaly cancellation: the theory is vector-like with respect to QCD and QED after summing chiralities, and the massless quark chiral symmetry is broken spontaneously to give $35$ Goldstones. Remove the theta angle by an axial rephasing of the massless quarks; the theta term is a total derivative. Verify the beta function $b_3=-7$ for six massless flavours and the QED running with three charged leptons and six quarks, with no weak contribution.
+**Derivation snapshot.** Delete the weak bosons $W_{\pm},Z$, the Higgs doublet and all weak interactions from the Yukawa-free Standard Model. Keep the eight gluons and the photon with gauge group $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{\mathrm{em}}$ and couplings $g_s$ and $e$, with $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$ inherited from the parent. Keep six massless quark flavours in colour triplets and three massless charged leptons; all quarks and leptons have zero mass because the Yukawa matrices are zero. Check local anomaly cancellation: the theory is vector-like with respect to QCD and QED after summing chiralities, and the massless quark chiral symmetry is broken spontaneously to give $35$ Goldstones. Remove the theta angle by an axial rephasing of the massless quarks; the theta term is a total derivative. Verify the beta function $b_3=-7$ for six massless flavours and the QED running with three charged leptons and six quarks, with no weak contribution.
 
 **Counting check.** The two parameters are $g_s$ and $e$; the theta angle is removed and no fermion mass, weak mixing angle or Higgs parameter appears. The case has nine gauge bosons (eight gluons and one photon), six massless quark flavours with colour and three massless charged leptons ($42$ massless Weyl components), and no scalar doublet; all Yukawa matrices vanish and there is no weak sector.
 

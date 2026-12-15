@@ -49,11 +49,11 @@ With four fermions every monomial has dimension six, since $4\times\tfrac32=6$, 
 |---|---|---|
 | $m_\gamma^2\sum_\mu\varepsilon_\mu A_\mu A_\mu$ | $2$ | forbidden: a mass for an unbroken connection |
 | $m_g^2\sum_a\sum_\mu\varepsilon_\mu G_{a,\mu}G_{a,\mu}$ | $2$ | forbidden, the same argument, colour adjoint |
-| $\tfrac12m_\nu\bar\nu^c_L\nu_L$ | $3$ | no dimension-four ancestor: the operator is dimension five before breaking |
+| $\tfrac12m_\nu\bar\nu_{L,c}\nu_L$ | $3$ | no dimension-four ancestor: the operator is dimension five before breaking |
 | $h\sum_\mu\varepsilon_\mu\sum_\nu\varepsilon_\nu F_{\mu\nu}F_{\mu\nu}$ | $5$ | dimension, and no ancestor; generated at one loop |
 | $\sum_\mu\varepsilon_\mu\sum_\nu\varepsilon_\nu\bar{\tilde\Xi}S_{\mu\nu}\tilde\Xi F_{\mu\nu}$ | $5$ | dimension; the anomalous moment is a loop effect |
 
-The neutrino mass deserves its own paragraph because the residual criterion admits it: $\tfrac12m_\nu\bar\nu^c_L\nu_L$ carries no colour, no charge and dimension three, so a list built on residual invariance alone would contain it — it is excluded because the broken-phase term has to come from somewhere, and its only ancestor is the Weinberg operator, dimension five before breaking, which requires a right-handed neutrino or an inverse scale. The CP-odd $hF\tilde F$ is the exclusion that tests descent: dimension three if written with a massless photon and a single $h$, CP-odd, invariant under colour and electromagnetism, removed by nothing in the residual criterion — what removes it is that the CP-odd dimension-four objects of the unbroken group are $\sum_aG_a\tilde G_a$, $W\tilde W$ and $B\tilde B$, and all three are total derivatives, so the family has no ancestor.
+The neutrino mass deserves its own paragraph because the residual criterion admits it: $\tfrac12m_\nu\bar\nu_{L,c}\nu_L$ carries no colour, no charge and dimension three, so a list built on residual invariance alone would contain it — it is excluded because the broken-phase term has to come from somewhere, and its only ancestor is the Weinberg operator, dimension five before breaking, which requires a right-handed neutrino or an inverse scale. The CP-odd $hF\tilde F$ is the exclusion that tests descent: dimension three if written with a massless photon and a single $h$, CP-odd, invariant under colour and electromagnetism, removed by nothing in the residual criterion — what removes it is that the CP-odd dimension-four objects of the unbroken group are $\sum_aG_a\tilde G_a$, $W\tilde W$ and $B\tilde B$, and all three are total derivatives, so the family has no ancestor.
 
 ### 6. Three ways a term leaves the list without being forbidden
 

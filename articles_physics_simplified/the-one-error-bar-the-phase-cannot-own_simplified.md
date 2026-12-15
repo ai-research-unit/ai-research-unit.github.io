@@ -1,5 +1,6 @@
 # __The One Error Bar the Phase Cannot Own: $\alpha_4/\pi$ and the Number It Was Matched To__
 
+
 ----> <a href="../articles_physics/the-one-error-bar-the-phase-cannot-own.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
@@ -7,7 +8,7 @@
 
 $$
 \boxed{\;\alpha_4(M_X)\equiv\alpha_s(M_X)\ \text{(matched)},\qquad
-\frac{\alpha_4}{\pi}=1.85\%\ \text{at }M_X,\quad 0.43\%\ \text{at }M_P,\qquad
+\frac{\alpha_4}{\pi}=1.85\%\ \text{at }M_X,\quad 0.42\%\ \text{at }m_P,\qquad
 \alpha_s(M_Z)=0.1179\;}
 $$
 
@@ -50,7 +51,7 @@ The extrapolation error and the experimental error on $\alpha_s(M_Z)$ are real a
 
 ### 6. The bar falls as the anchor recedes
 
-$\alpha_4/\pi$ is $1.85\%$ at $M_X$ and $0.43\%$ at $M_P$, because $\alpha_4$ falls. At $M_X$ the bar sits on its own justification; at $M_P$ the bar is four times smaller and the anchor is fourteen decades away. The bar is smallest where the number it descends from is least nearby.
+$\alpha_4/\pi$ is $1.85\%$ at $M_X$ and $0.42\%$ at $m_P$, because $\alpha_4$ falls. At $M_X$ the bar sits on its own justification; at $m_P$ the bar is four times smaller and the anchor is fourteen decades away. The bar is smallest where the number it descends from is least nearby.
 
 ### 7. The handover point has a name
 

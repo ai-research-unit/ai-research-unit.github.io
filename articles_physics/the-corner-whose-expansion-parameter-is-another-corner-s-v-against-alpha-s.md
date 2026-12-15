@@ -1,5 +1,6 @@
 # __The Corner Whose Expansion Parameter Is Another Corner's: $v$ Against $\alpha_s$__
 
+
 ----> <a href="../articles_physics_simplified/the-corner-whose-expansion-parameter-is-another-corner-s-v-against-alpha-s_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 

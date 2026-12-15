@@ -41,7 +41,7 @@ branch: the only neighbour where $\mathrm{O}(16)$ is a symmetry of the whole act
 ### 6. Below $M_{\mathrm{VR}}$ and the analogues
 
 Broken vacuum ($\langle\Xi\rangle=vD$): the case contributes one matching line, $\mu_{\Xi}$ at tree level and
-$\mu_{\Xi}+4\mu_{s}^{\mathrm{eff}}$ at one loop. Coleman–Weinberg doublet: shows which features are matrix
+$\mu_{\Xi}+4\mu_{\mathrm{eff},s}$ at one loop. Coleman–Weinberg doublet: shows which features are matrix
 features (four quartics, the split, the trace direction) and which are general (the flat direction, the
 mechanism). Five-quartic model ($\lambda_{5}\neq0$): makes the trace direction's stability a question.
 

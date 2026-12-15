@@ -48,7 +48,7 @@ self-interaction, so a test charge placed in the gas polarises nothing: there is
 screened potential, and no screening length. The statement is true, and it is a statement about the force-free case,
 which is a case and not the phase.
 
-**What it leaves out.** The phase's $g_4$ is not zero. It is $0.854$ at $M_X$ and $0.412$ at $M_P$, and the whole
+**What it leaves out.** The phase's $g_4$ is not zero. It is $0.854$ at $M_X$ and $0.407$ at $m_P$, and the whole
 coupling article is about how it runs. At any nonzero coupling the temporal component of the connection acquires a
 thermal mass, and the thermal mass is the screening length's inverse.
 
@@ -340,7 +340,7 @@ removed. The phase screens, and the sentence that said it did not was a sentence
 
 - [Debye Screening: $\lambda_D$ and Where $h$ Re-enters a Classical Length](debye-screening-the-debye-length-and-where-h-re-enters-a-classical-length.html). The classical screening length, and the degenerate crossover to the Thomas–Fermi length.
 - [Electric Screening Without Magnetic Screening: The Corner's One Classical Length](electric-screening-without-magnetic-screening-the-corner-s-one-classical-length.html). Why only the electric sector screens, which is what makes $A_0$ the carrier here.
-- [The Primordial Coupling: $b_0=34/3$, Asymptotic Freedom, and $\alpha_4$ Falling to $0.0135$](the-primordial-coupling.html). The value of $g_4$ used in the numerical estimate.
+- [The Primordial Coupling: $b_0=34/3$, Asymptotic Freedom, and $\alpha_4$ Falling to $0.0132$](the-primordial-coupling.html). The value of $g_4$ used in the numerical estimate.
 - [The Content Above $M_{\mathrm{VR}}$: Fifteen Connections, Eight Weyl Fields and One Hermitian Scalar](the-content-above-m-c-fifteen-connections-eight-weyl-fields-and-one-hermitian-scalar.html). The 62 components and the 46 massless ones that screen.
 - [Forty-Six of Sixty-Two: Why $v\to0$ Has Nothing to Slow Down](forty-six-of-sixty-two-why-v-to-zero-has-nothing-to-slow-down.html). The same count read as a refusal rather than as a screening length.
 - [The Truncated Action Above $M_{\mathrm{VR}}$: Eleven Rows as a Ceiling, Four Operators Above It, and Three Kinds of Absence](the-truncated-action-above-m-c-eleven-rows-as-a-ceiling-four-operators-above-it-and-three-kinds-of-absence.html). What the cut-off is, and why it is not a third length.

@@ -1,5 +1,8 @@
 # Internal Note: The Electroweak Interaction in the Biquaternion Corpus
 
+**Coupling convention.** The corpus unrationalized charges satisfy $e^2=\alpha_u$ and $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$. The rationalized amplitude couplings used in the mass, decay, vertex and gauge-self-interaction displays are $\hat e=2\sqrt2\pi e$, $\hat g=2\sqrt2\pi g$, $\hat g_{\mathrm Y}=2\sqrt2\pi g_{\mathrm Y}$, with $\hat e=\hat g\sin\theta_W=\hat g_{\mathrm Y}\cos\theta_W$. At $M_Z$: $e=0.03527$, $g=0.07335$, $g_{\mathrm Y}=0.04022$ and $\hat e=0.31339$, $\hat g=0.65174$, $\hat g_{\mathrm Y}=0.35742$.
+
+
 We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 
 ## The Answer
@@ -28,7 +31,7 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 | Charge | $Q=T_3+Y$ |
 | Carriers | $W_{1},W_{2},W_{3},B$, massless before breaking |
 | Breaking | a complex doublet of hypercharge $\tfrac12$, vacuum value $v=8.0455\times10^{-18}$ |
-| Masses | $M_W=gv/2$, $M_Z=\sqrt{g^2+g_{\mathrm Y}^2}\,v/2$, $M_\gamma=0$ |
+| Masses | $M_W=\hat g\,v/2$, $M_Z=\sqrt{\hat g^2+\hat g_{\mathrm Y}^2}\,v/2$, $M_\gamma=0$ |
 | Mixing | $\tan\theta_W=g_{\mathrm Y}/g$, $\sin^2\theta_W=0.23122$ |
 | Matter | three chiral generations, one doublet and two singlets per charge sector |
 | Consistency | four anomaly conditions, solved by the observed hypercharges |
@@ -55,7 +58,7 @@ $$
 [i\vec e_z,\ \vec e_x\pm i\vec e_y]=\pm 2(\vec e_x\pm i\vec e_y).
 $$
 
-The adjoint eigenvalues are $\pm2$; on the generator $\tfrac12\mathrm{ad}_{i\vec e_z}$, which is the corpus's normalisation, they are $\pm1$, the charges of $W^\pm$. This is the closest the framework comes to deriving an electroweak quantum number, and it derives a charge difference, not a charge scale.
+The adjoint eigenvalues are $\pm2$; on the generator $\tfrac12\mathrm{ad}_{i\vec e_z}$, which is the corpus's normalisation, they are $\pm1$, the charges of $W_{\pm}$. This is the closest the framework comes to deriving an electroweak quantum number, and it derives a charge difference, not a charge scale.
 
 **The neutral plane.** The two commuting generators span a two-dimensional neutral space, and the mixing is a rotation inside it:
 
@@ -162,7 +165,7 @@ The residual of the automorphism law over forty random pairs is $2\times 10^{-15
 
 | Spin | Role | Objects |
 |---|---|---|
-| $1$ | the carriers, so the force itself | $W^+,W^-,Z,\gamma$ |
+| $1$ | the carriers, so the force itself | $W_{+},W_{-},Z,\gamma$ |
 | $\tfrac12$ | the matter acted on, and the only place value lives | quarks and leptons, doublets and singlets |
 | $0$ | neither carrier nor matter: the field whose vacuum value breaks the symmetry and gives the carriers their mass | the Higgs doublet |
 
@@ -184,7 +187,7 @@ The residual of the automorphism law over forty random pairs is $2\times 10^{-15
 
 **The one derivation of masslessness is elsewhere and is real.** It is in *Electroweak Symmetry Breaking*: the zero eigenvalue of the neutral mass matrix is structural, because $Q=T_3+Y$ annihilates the vacuum. It is a statement about the imported doublet, not about the algebra, and it is nonetheless a genuine result.
 
-**The coincidence is the mass formula.** The abelian Higgs gives $M_A=2\pi \varkappa v=\kappa v$; the model gives $M_W=gv/2$. The same structure with $\kappa=g/2$. The factor $\tfrac12$ is the isospin of the scalar, and the framework's scalar has isospin zero, so the identification is made from the standard side and after the fact. A match of structure, not a derivation.
+**The coincidence is the mass formula.** The abelian Higgs gives $M_A=2\pi \varkappa v=\kappa v$; the model gives $M_W=\hat g\,v/2$. The same structure with $\kappa=g/2$. The factor $\tfrac12$ is the isospin of the scalar, and the framework's scalar has isospin zero, so the identification is made from the standard side and after the fact. A match of structure, not a derivation.
 
 ## Numbers and Empirical Status
 
@@ -364,7 +367,7 @@ The residual of the automorphism law over forty random pairs is $2\times 10^{-15
 
 **20. Left-Right Symmetric Fermions from Complex Split Biquaternions and Bioctonions..** The two algebraic facts; the left-right symmetric interpretation; the two Dirac equations; the two actions and the value; the Coxeter element of the right action; the volume element as a Higgs candidate; the sterile neutrino, its mass and the seesaw; and what the construction establishes, interprets and leaves open. (an external construction, filed as material)
 
-**21. The Yukawa Sector of the Primordial Model: One Matrix and Its Diagonalisation..** The four forbidden mass terms and why each fails; the three matrices as $3\times 3$ complex and why three; $M_f=Y^f v/\sqrt 2$ and why it is not Hermitian; the singular-value theorem and why bi-unitary is forced; $V_{\mathrm{CKM}}=W_u^{\dagger}W_d$ with the neutral currents staying diagonal; the count $9-5=4$; and the Jarlskog invariant. (matter, masses and mixing)
+**21. The Yukawa Sector of the Primordial Model: One Matrix and Its Diagonalisation..** The four forbidden mass terms and why each fails; the three matrices as $3\times 3$ complex and why three; $M_f=Y_{f} v/\sqrt 2$ and why it is not Hermitian; the singular-value theorem and why bi-unitary is forced; $V_{\mathrm{CKM}}=W_u^{\dagger}W_d$ with the neutral currents staying diagonal; the count $9-5=4$; and the Jarlskog invariant. (matter, masses and mixing)
 
 **22. The CKM Matrix and CP Violation in Biquaternionic Form..** The matrix as a flavour-factor operator; the parameter count and the CP phase; why the phase is not central; the mass matrices as the origin of the mixing; the Jarlskog invariant; and the unitarity triangle against the data. (matter, quark mixing)
 
@@ -378,7 +381,7 @@ The residual of the automorphism law over forty random pairs is $2\times 10^{-15
 
 **27. The Lagrangian and the W and Z Bosons..** *Later: written by the Lagrangian job.* The representative and scalar part of the sector's functional read at the two curvatures, with the masses appearing as products of a coupling and a vacuum value and not as parameters of the action. Action-first companion of entry 26. (the vector bosons as an extremum)
 
-**28. The Weinberg Angle and the Three Neutral States: $\tfrac38$ Conditional on $g_R=g_L$..** The two neutral currents before mixing; the single condition $g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$ that fixes the angle; the proof that the $Z$ bracket is $\sqrt{g^2+g_{\mathrm Y}^2}(J^3-\sin^2\theta_W J^Q)$ and that the $\sin^2$ is a residue and not a convention; the chiral decomposition; and the Paschos–Wolfenstein ratio. (the vectors, after mixing)
+**28. The Weinberg Angle and the Three Neutral States: $\tfrac38$ Conditional on $g_R=g_L$..** The two neutral currents before mixing; the single condition $g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$ that fixes the angle; the proof that the $Z$ bracket is $\sqrt{g^2+g_{\mathrm Y}^2}(J_{3}-\sin^2\theta_W J_{Q})$ and that the $\sin^2$ is a residue and not a convention; the chiral decomposition; and the Paschos–Wolfenstein ratio. (the vectors, after mixing)
 
 **29. The Weak Force in Biquaternionic Form..** The process, the contact and the rates; the charged current as an operator; the neutral current, which is not null; parity, the mass and the fermion line; and what the framework supplies against what it imports. (the force itself, at the level of the amplitude)
 
@@ -388,7 +391,7 @@ The residual of the automorphism law over forty random pairs is $2\times 10^{-15
 
 **32. The Lagrangian and the Stueckelberg Mechanism..** *Later: written by the Lagrangian job.* The Stueckelberg action for a massive abelian vector, with the unitary representative and the covariant representatives as two readings of one functional. The vector is abelian, so this is not a term of entry 33. (the alternative mass route, action-first)
 
-**33. The Lagrangian and the Electroweak Theory..** *Later: written by the Lagrangian job.* The sector's whole action in one display, in both phases: the representative action of $SU(2)\times\mathrm{U}(1)$ with one complex doublet, its variation, the minimum of the potential, and $m_W=gv/2$ at the end of it. The parent of entries 27, 30 and 32. (the sector's functional)
+**33. The Lagrangian and the Electroweak Theory..** *Later: written by the Lagrangian job.* The sector's whole action in one display, in both phases: the representative action of $SU(2)\times\mathrm{U}(1)$ with one complex doublet, its variation, the minimum of the potential, and $m_W=\hat g\,v/2$ at the end of it. The parent of entries 27, 30 and 32. (the sector's functional)
 
 **34. Non-Abelian Connections in Biquaternionic Form..** *Modified: open item 3 is now answered for the carrier and open only for the chiral case, both pointing at entry 6 and at entry 13, and the compact factor is named $\mathrm{Spin}(3)$ with the geometric reading attached.* The representative algebra inside the material sector; the connection and the covariant derivative acting by left multiplication; the field strength as the commutator of covariant derivatives; the Bianchi identity and where Jacobi enters; the Yang–Mills action; and the reality condition. (the article this note rests on)
 
@@ -443,7 +446,7 @@ The output is `entries 35`, `existing in the part 33`, `existing outside 2`, `pr
 **Three: no raised index, which is a corpus rule and not a style preference.** The rule is that the metric is the unit metric, which raises nothing, so a raised index would name the same index twice. Every derivative here is written $\partial/\partial R_{\imath}$.
 
 ```bash
-grep -cE '\\partial/\\partial R\^|d/dR\^' \
+grep -cE '\partial/\partial R\^|d/dR\^' \
   articles_internal/internal-note-on-the-electroweak-interaction-in-the-corpus.md
 ```
 

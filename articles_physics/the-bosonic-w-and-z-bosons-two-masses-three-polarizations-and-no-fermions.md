@@ -1,17 +1,21 @@
 # __The Bosonic $W$ and $Z$ Bosons: Two Masses, Three Polarizations and No Fermions__
 
-----> <a href="../articles_physics_simplified/the-bosonic-w-and-z-bosons-two-masses-three-polarizations-and-no-fermions_simplified.html">Simplified version of this article</a>
+---->
+
+**Coupling convention.** The corpus unrationalized charges satisfy $e^2=\alpha_u$; the symbols $g$, $g_{\mathrm Y}$ and $e$ in the mass-ratio displays below are the rationalized amplitude couplings $\hat g=2\sqrt2\pi g_{\mathrm c}$, $\hat g_{\mathrm Y}=2\sqrt2\pi g_{\mathrm Y,c}$, $\hat e=2\sqrt2\pi e_{\mathrm c}$, so $M_W=\tfrac12\hat g v$ and $M_Z=\tfrac12\sqrt{\hat g^2+\hat g_{\mathrm Y}^2}\,v$. At $M_Z$: $e_{\mathrm c}=\sqrt{\alpha_u}=0.03527$, $g_{\mathrm c}=0.07335$, $g_{\mathrm Y,c}=0.04022$; equivalently $\hat e=0.31339$, $\hat g=0.65174$, $\hat g_{\mathrm Y}=0.35742$.
+
+ <a href="../articles_physics_simplified/the-bosonic-w-and-z-bosons-two-masses-three-polarizations-and-no-fermions_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
 ## Introduction
 
-**The claim.** In the bosonic electroweak model the massive vector sector consists of $W^\pm$ and $Z$ with masses fixed by $g$, $g_{\mathrm Y}$ and $v$, three polarisations each, and gauge interactions fixed by the curvatures; the photon is the massless fourth vector. There are no fermion couplings because there are no fermions.
+**The claim.** In the bosonic electroweak model the massive vector sector consists of $W_{\pm}$ and $Z$ with masses fixed by $g$, $g_{\mathrm Y}$ and $v$, three polarisations each, and gauge interactions fixed by the curvatures; the photon is the massless fourth vector. There are no fermion couplings because there are no fermions.
 
 **The answer.**
 
 $$
 \boxed{\;
-M_W=\frac{gv}{2},\quad M_Z=\frac{\sqrt{g^2+g_{\mathrm Y}^2}\,v}{2},\quad
+M_W=\frac{\hat g\,v}{2},\quad M_Z=\frac{\sqrt{\hat g^2+\hat g_{\mathrm Y}^2}\,v}{2},\quad
 \frac{M_Z}{M_W}=\frac{1}{\cos\theta_W},\quad
 A_\mu=\sin\theta_W W_{3,\mu}+\cos\theta_W B_\mu,\quad
 Z_\mu=\cos\theta_W W_{3,\mu}-\sin\theta_W B_\mu\;}
@@ -24,17 +28,17 @@ The two masses are not independent: they follow from $g$, $g_{\mathrm Y}$ and $v
 The charged vector is
 
 $$
-W^\pm_\mu=\frac{W_{1,\mu}\mp iW_{2,\mu}}{\sqrt2},\qquad
-(W^+)_\mu^\dagger=W^-_\mu .
+W_{\pm,\mu}=\frac{W_{1,\mu}\mp iW_{2,\mu}}{\sqrt2},\qquad
+(W_{+})_\mu^\dagger=W_{-,\mu} .
 $$
 
-Its free equation is $(\Box+M_W^2)W^\pm_\mu=0$ with $\partial_{\mu} W^\pm_\mu=0$. It has three polarisations: two transverse and one longitudinal. The longitudinal polarisation is the eaten charged Goldstone. Its mass is
+Its free equation is $(\Box+M_W^2)W_{\pm,\mu}=0$ with $\partial_{\mu} W_{\pm,\mu}=0$. It has three polarisations: two transverse and one longitudinal. The longitudinal polarisation is the eaten charged Goldstone. Its mass is
 
 $$
-M_W=\frac{gv}{2}=2.62182\times10^{-18}
+M_W=\frac{\hat g\,v}{2}=2.62182\times10^{-18}
 $$
 
-in the corpus's units, using $g=0.65174$ and $v=8.0456\times10^{-18}$. Its electromagnetic charge is $\pm1$; its $Z$ charge is fixed by $\theta_W$; it couples to the Higgs with $g_{hWW}=2M_W^2/v$.
+in the corpus's units, using the rationalized amplitude coupling $\hat g=2\sqrt2\pi g=0.65174$ (corpus charge $g=0.073346$) and $v=8.0456\times10^{-18}$. Its electromagnetic charge is $\pm1$; its $Z$ charge is fixed by $\theta_W$; it couples to the Higgs with $g_{hWW}=2M_W^2/v$.
 
 ## The $Z$ Boson
 
@@ -47,7 +51,7 @@ $$
 Its free equation is $(\Box+M_Z^2)Z_\mu=0$ with $\partial_{\mu} Z_\mu=0$, three polarisations, and mass
 
 $$
-M_Z=\frac{\sqrt{g^2+g_{\mathrm Y}^2}\,v}{2}=\frac{M_W}{\cos\theta_W}=2.99020\times10^{-18}.
+M_Z=\frac{\sqrt{\hat g^2+\hat g_{\mathrm Y}^2}\,v}{2}=\frac{M_W}{\cos\theta_W}=2.99020\times10^{-18}.
 $$
 
 Its couplings are those of the neutral current built from $T_3\cos\theta_W-Y\sin\theta_W$, with the scalar doublet as the only matter source. Its Higgs coupling is $2M_Z^2/v$ (vertex normalization), or $M_Z^2/v$ as the coefficient of $hZ_\mu Z_{\mu}$ in the density.
@@ -56,9 +60,9 @@ Its couplings are those of the neutral current built from $T_3\cos\theta_W-Y\sin
 
 The broken curvatures produce the two triple and four quartic gauge vertices of [The Gauge Self-Interactions](the-gauge-self-interactions-of-the-bosonic-electroweak-model-two-triple-vertices-and-four-quartic-vertices.html):
 
-- $\gamma W^+W^-$ with coefficient $e$;
-- $ZW^+W^-$ with coefficient $g\cos\theta_W$;
-- $W^+W^-W^+W^-$, $W^+W^-AA$, $W^+W^-ZZ$, $W^+W^-AZ$ with the four products of $e$ and $g\cos\theta_W$.
+- $\gamma W_{+}W_{-}$ with coefficient $e$;
+- $ZW_{+}W_{-}$ with coefficient $g\cos\theta_W$;
+- $W_{+}W_{-}W_{+}W_{-}$, $W_{+}W_{-}AA$, $W_{+}W_{-}ZZ$, $W_{+}W_{-}AZ$ with the four products of $\hat e$ and $\hat g\cos\theta_W$.
 
 All are fixed by $g$ and $g_{\mathrm Y}$. No vertex contains a spin-half line.
 
@@ -74,7 +78,7 @@ The parent treatment is [The Lagrangian and the W and Z Bosons](the-lagrangian-a
 
 ## Checks
 
-1. $M_W=gv/2=2.62182\times10^{-18}$, $M_Z=\sqrt{g^2+g_{\mathrm Y}^2}v/2=2.99020\times10^{-18}$.
+1. $M_W=\hat g\,v/2=2.62182\times10^{-18}$, $M_Z=\sqrt{\hat g^2+\hat g_{\mathrm Y}^2}\,v/2=2.99020\times10^{-18}$.
 2. $M_Z/M_W=1/\cos\theta_W$ and $\rho=1$.
 3. Each massive vector has three polarisations; the photon has two.
 4. The photon is the massless neutral combination and decouples from $h$ at tree level.
@@ -83,7 +87,7 @@ The parent treatment is [The Lagrangian and the W and Z Bosons](the-lagrangian-a
 
 ## Summary
 
-The bosonic electroweak model has charged $W^\pm$ and neutral $Z$ with masses $M_W=gv/2$ and $M_Z=M_W/\cos\theta_W$, three polarisations each, and gauge couplings fixed by $g$ and $g_{\mathrm Y}$. The photon is the massless neutral combination.
+The bosonic electroweak model has charged $W_{\pm}$ and neutral $Z$ with masses $M_W=\hat g\,v/2$ and $M_Z=M_W/\cos\theta_W$, three polarisations each, and gauge couplings fixed by $g$ and $g_{\mathrm Y}$. The photon is the massless neutral combination.
 
 There are no fermion couplings and no fermionic decay channels in this category. The masses, polarisations, gauge self-interactions and Higgs–vector couplings remain exactly those of the parent bosonic sector.
 
@@ -91,7 +95,7 @@ There are no fermion couplings and no fermionic decay channels in this category.
 
 | Symbol | Meaning |
 |---|---|
-| $W^\pm_\mu$ | Charged massive vector |
+| $W_{\pm,\mu}$ | Charged massive vector |
 | $Z_\mu$ | Neutral massive vector |
 | $A_\mu$ | Photon |
 | $\theta_W$ | Weinberg angle |

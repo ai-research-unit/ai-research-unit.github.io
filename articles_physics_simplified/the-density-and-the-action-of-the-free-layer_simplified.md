@@ -1,5 +1,6 @@
 # __The Density and the Action of the Free Layer: The Four Lines and the Quadratic Action (simplified)__
 
+
 ----> <a href="../articles_physics/the-density-and-the-action-of-the-free-layer.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
@@ -14,8 +15,8 @@ $$
 -\tfrac14\sum_{a=1}^{8}G_{a,\mu\nu}G_{a,\mu\nu}
 -\tfrac14F_{\mu\nu}F_{\mu\nu}
 -\tfrac14Z_{\mu\nu}Z_{\mu\nu}
--\tfrac12W^+_{\mu\nu}W^-_{\mu\nu}
-+M_W^2W^+_\mu W^-_\mu+\tfrac12M_Z^2Z_\mu Z_\mu .
+-\tfrac12W_{+,\mu\nu}W_{-,\mu\nu}
++M_W^2W_{+,\mu} W_{-,\mu}+\tfrac12M_Z^2Z_\mu Z_\mu .
 $$
 
 The curvatures and the Proca masses; the self-interactions are absent.

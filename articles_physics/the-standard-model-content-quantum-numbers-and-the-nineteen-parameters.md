@@ -1,6 +1,12 @@
 # __The Standard Model: Content, Quantum Numbers and the Nineteen Parameters__
+**Charge convention.** Charges are dimensionless Original Planck charges with $\epsilon_0=1$; the elementary charge magnitude is $e^{2}=\alpha_u=1/861.023$, the Coulomb potential is $e/r$, the force is $e_1e_2/r^2$, and the electron carries $-e$. The charge/coupling letter $q$ is signed as stated on the page: $q=Qe$ where the page uses the electric-charge sign, and $q=-Qe$ where it uses the opposite coupling sign.
 
-----> <a href="../articles_physics_simplified/the-standard-model-content-quantum-numbers-and-the-nineteen-parameters_simplified.html">Simplified version of this article</a>
+
+---->
+
+**Coupling convention.** The corpus unrationalized charges satisfy $e^2=\alpha_u$; the symbols $g$, $g_{\mathrm Y}$ and $e$ in the mass-ratio displays below are the rationalized amplitude couplings $\hat g=2\sqrt2\pi g_{\mathrm c}$, $\hat g_{\mathrm Y}=2\sqrt2\pi g_{\mathrm Y,c}$, $\hat e=2\sqrt2\pi e_{\mathrm c}$, so $M_W=\tfrac12\hat g v$ and $M_Z=\tfrac12\sqrt{\hat g^2+\hat g_{\mathrm Y}^2}\,v$. At $M_Z$: $e_{\mathrm c}=\sqrt{\alpha_u}=0.03527$, $g_{\mathrm c}=0.07335$, $g_{\mathrm Y,c}=0.04022$; equivalently $\hat e=0.31339$, $\hat g=0.65174$, $\hat g_{\mathrm Y}=0.35742$.
+
+ <a href="../articles_physics_simplified/the-standard-model-content-quantum-numbers-and-the-nineteen-parameters_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
 We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
@@ -171,15 +177,15 @@ The cubic term is the one worth displaying, because it vanishes by cancellation 
 
 The two neutral fields mix through the Weinberg angle, $Z_{\imath}=\cos\theta_W W_{\imath 3}-\sin\theta_W B_{\imath}$ and $A_{\imath}=\sin\theta_W W_{\imath 3}+\cos\theta_W B_{\imath}$, with $\tan\theta_W=g_{\mathrm Y}/g$. The mixing is the subject of [The Weinberg Angle and the Three Neutral States: $\tfrac38$ Conditional on $g_R=g_L$](the-weinberg-angle-and-the-three-neutral-states.html).
 
-**The scalar.** The scalar sector is one complex doublet of $SU(2)_L$, of hypercharge $Y=\tfrac12$. As a doublet of complex fields it carries four real components: two of charge $+1$, the real and imaginary parts of $\omicron_{\mathrm{hgs}}^+$, and two of charge $0$, the real and imaginary parts of $\omicron_{\mathrm{hgs}}^0$. The conjugate of $\omicron_{\mathrm{hgs}}^+$ is not a fifth component; it carries charge $-1$ and is the antiparticle of the same field.
+**The scalar.** The scalar sector is one complex doublet of $SU(2)_L$, of hypercharge $Y=\tfrac12$. As a doublet of complex fields it carries four real components: two of charge $+1$, the real and imaginary parts of $\omicron_{\mathrm{hgs},+}$, and two of charge $0$, the real and imaginary parts of $\omicron_{\mathrm{hgs},0}$. The conjugate of $\omicron_{\mathrm{hgs},+}$ is not a fifth component; it carries charge $-1$ and is the antiparticle of the same field.
 
 | Component | Real fields | $T_3$ | $Y$ | $Ϙ$ | Fate after breaking |
 |---|---|---|---|---|---|
-| $\omicron_{\mathrm{hgs}}^+$ | $2$ | $+1/2$ | $1/2$ | $+1$ | the charged Goldstone, eaten by $W_{+}$ |
-| $\mathrm{Re}\,\omicron_{\mathrm{hgs}}^0$ after the shift | $1$ | $-1/2$ | $1/2$ | $0$ | the physical scalar $H$ |
-| $\mathrm{Im}\,\omicron_{\mathrm{hgs}}^0$ | $1$ | $-1/2$ | $1/2$ | $0$ | the neutral Goldstone, eaten by $Z$ |
+| $\omicron_{\mathrm{hgs},+}$ | $2$ | $+1/2$ | $1/2$ | $+1$ | the charged Goldstone, eaten by $W_{+}$ |
+| $\mathrm{Re}\,\omicron_{\mathrm{hgs},0}$ after the shift | $1$ | $-1/2$ | $1/2$ | $0$ | the physical scalar $H$ |
+| $\mathrm{Im}\,\omicron_{\mathrm{hgs},0}$ | $1$ | $-1/2$ | $1/2$ | $0$ | the neutral Goldstone, eaten by $Z$ |
 
-The three Goldstone fields are the two real components of $\omicron_{\mathrm{hgs}}^+$ and the imaginary part of $\omicron_{\mathrm{hgs}}^0$; the fourth real component is the scalar that remains.
+The three Goldstone fields are the two real components of $\omicron_{\mathrm{hgs},+}$ and the imaginary part of $\omicron_{\mathrm{hgs},0}$; the fourth real component is the scalar that remains.
 
 **The degree-of-freedom check.** The count closes before and after breaking. Before, twelve massless connections carry two polarisations each, twenty-four, and the doublet carries four, for twenty-eight. After, the eight gluons carry sixteen, the photon two, the three massive bosons three each, nine, and the physical scalar one, for twenty-eight. The three Goldstone degrees of freedom have become the longitudinal polarisations of $W_{+}$, $W_{-}$ and $Z$. The computation is the subject of [Electroweak Symmetry Breaking: the Doublet, the Potential and the Vector-Boson Masses](electroweak-symmetry-breaking-the-doublet-the-potential-and-the-vector-boson-masses.html).
 
@@ -204,8 +210,8 @@ The three Goldstone fields are the two real components of $\omicron_{\mathrm{hgs
 | 11 | $\theta_{23}$ | CKM angle | $2.4^\circ$ | global fit |
 | 12 | $\theta_{13}$ | CKM angle | $0.2^\circ$ | global fit |
 | 13 | $\delta$ | CKM phase | $\simeq65^\circ$ | global fit |
-| 14 | $g_{\mathrm Y}$ | hypercharge coupling | $0.3574$ | $\overline{\mathrm{MS}}$, $\mu=M_Z$ |
-| 15 | $g$ | weak coupling | $0.6517$ | $\overline{\mathrm{MS}}$, $\mu=M_Z$ |
+| 14 | $g_{\mathrm Y}$ | hypercharge coupling | $0.04022$ (amplitude $\hat g_{\mathrm Y}=0.3574$) | $\overline{\mathrm{MS}}$, $\mu=M_Z$; $\hat g_{\mathrm Y}=2\sqrt2\pi g_{\mathrm Y}$ |
+| 15 | $g$ | weak coupling | $0.07335$ (amplitude $\hat g=0.6517$) | $\overline{\mathrm{MS}}$, $\mu=M_Z$; $\hat g=2\sqrt2\pi g$ |
 | 16 | $g_s$ | strong coupling | $1.221$ | $\overline{\mathrm{MS}}$, $\mu=M_Z$ |
 | 17 | $\theta_{\mathrm{QCD}}$ | QCD vacuum angle | $\lvert\theta_{\mathrm{QCD}}\rvert<10^{-10}$ | — |
 | $\mathrm{18}$ | $v$ | Higgs vacuum expectation value | $8.0458\times10^{-18}$ | fixed by $G_F$ at tree level |
@@ -237,9 +243,9 @@ The six entries sum to $9+4+3+1+1+1=19$.
 
 **The four of the mixing.** The four is a computation and not a convention. A $3\times3$ unitary matrix carries nine real parameters, three angles and six phases. Rephasing the quark fields absorbs $2N-1=5$ phases for $N=3$, leaving three angles and one phase. The count $9-5=4$ is the reason the phase is a parameter of the model and not a choice of basis.
 
-**Why the values are scheme-dependent.** The couplings run and the quark masses run, and the table mixes three conventions by necessity. The three connection couplings are quoted at $\mu=M_Z$ in the $\overline{\mathrm{MS}}$ scheme; the light quarks $u$, $d$ and $s$ at $\mu=6.535\times10^{-20}$, because below the charm threshold that is where the lattice and sum-rule determinations live; the charm and bottom at their own mass, $\mu=m_c$ and $\mu=m_b$, because that is the scale at which their running stops being large; and the top on shell, because it decays before it hadronises and its mass is measured from the decay products. A reader who compares any of these with a table computed in another scheme will find a different number, and the difference for the top is the largest in the list: $2.933\times10^{-19}$ between the on-shell value and $m_t(m_t)$. The three couplings satisfy the tree-level relations $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$ and $\alpha_s=g_s^2/4\pi$; recomputing them from the table gives $e=0.313$ and $\alpha_s=0.1186$, so the table is internally consistent with $\alpha(M_Z)^{-1}=803.934$ and $\alpha_s(M_Z)=0.1179$ to the accuracy of the rounding.
+**Why the values are scheme-dependent.** The couplings run and the quark masses run, and the table mixes three conventions by necessity. The three connection couplings are quoted at $\mu=M_Z$ in the $\overline{\mathrm{MS}}$ scheme; the light quarks $u$, $d$ and $s$ at $\mu=6.535\times10^{-20}$, because below the charm threshold that is where the lattice and sum-rule determinations live; the charm and bottom at their own mass, $\mu=m_c$ and $\mu=m_b$, because that is the scale at which their running stops being large; and the top on shell, because it decays before it hadronises and its mass is measured from the decay products. A reader who compares any of these with a table computed in another scheme will find a different number, and the difference for the top is the largest in the list: $2.933\times10^{-19}$ between the on-shell value and $m_t(m_t)$. The three corpus charges satisfy $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$ and $e^2=\alpha_u$ (equivalently $\hat e=\hat g\sin\theta_W=\hat g_{\mathrm Y}\cos\theta_W$ with $\hat e=2\sqrt2\pi e$) and $\alpha_s=g_s^2/4\pi$; recomputing them from the table gives $e=0.03527$ (amplitude $\hat e=0.313$) and $\alpha_s=0.1186$, so the table is internally consistent with $\alpha(M_Z)^{-1}=803.934$ and $\alpha_s(M_Z)=0.1179$ to the accuracy of the rounding.
 
-**One worked use of the count.** The two mass formulas $M_W=\tfrac12 gv$ and $M_Z=\tfrac12\sqrt{g^2+g_{\mathrm Y}^2}\,v$ are not parameters: they follow from entries fourteen, fifteen and eighteen. Recomputing them from the table gives $M_W=2.6214\times10^{-18}$ and $M_Z=2.9898\times10^{-18}$, against the measured value $2.6263\times10^{-18}$ and $2.9798\times10^{-18}$. The two are computed from the unrounded couplings behind entries 14 and 15, $g=0.65174$ and $g_{\mathrm Y}=0.35742$, since multiplying the four-digit entries by $v/2$ moves the second decimal and nothing else. The residual is the radiative correction, which is not a parameter either. This is what a parameter count is for: it says which numbers are inputs and which are consequences, and the two masses are consequences.
+**One worked use of the count.** The two mass formulas $M_W=\tfrac12\hat gv$ and $M_Z=\tfrac12\sqrt{\hat g^2+\hat g_{\mathrm Y}^2}\,v$ are not parameters: they follow from entries fourteen, fifteen and eighteen. Recomputing them from the table gives $M_W=2.6214\times10^{-18}$ and $M_Z=2.9898\times10^{-18}$, against the measured value $2.6263\times10^{-18}$ and $2.9798\times10^{-18}$. The two are computed from the unrounded amplitude couplings behind entries 14 and 15, $\hat g=0.65174$ and $\hat g_{\mathrm Y}=0.35742$ (corpus charges $g=0.07335$, $g_{\mathrm Y}=0.04022$), since multiplying the four-digit entries by $v/2$ moves the second decimal and nothing else. The residual is the radiative correction, which is not a parameter either. This is what a parameter count is for: it says which numbers are inputs and which are consequences, and the two masses are consequences.
 
 ## What the Count Leaves Out
 
@@ -253,9 +259,9 @@ The six entries sum to $9+4+3+1+1+1=19$.
 
 ## What the Algebra Fixes
 
-**Nothing in the list.** The framework's minimal coupling supplies a central abelian factor with a charge parameter $ϙ$, a connection, a covariant derivative and a curvature; [The Compact Sector of the Biquaternions Is $\mathfrak{u}(2)$](the-compact-sector-of-the-biquaternions-is-u2.html) records that the parameter is free, that no relation binds it to a second coupling, and that no hypercharge assignment or scalar sector follows. The count above is therefore inherited whole.
+**Nothing in the list.** The framework's minimal coupling supplies a central abelian factor with a charge parameter $q$, a connection, a covariant derivative and a curvature; [The Compact Sector of the Biquaternions Is $\mathfrak{u}(2)$](the-compact-sector-of-the-biquaternions-is-u2.html) records that the parameter is free, that no relation binds it to a second coupling, and that no hypercharge assignment or scalar sector follows. The count above is therefore inherited whole.
 
-**The framework's own parameters.** The algebra's parameters are not the model's. The minimal coupling carries $ϙ$, and the mass formula carries the mass $m$ and the constant $\nu_m$ of the massive equation; none of the three is one of the nineteen, and none of them is fixed by the algebra either. The framework is in the same position as the model it reformulates, with a different list.
+**The framework's own parameters.** The algebra's parameters are not the model's. The minimal coupling carries $q$, and the mass formula carries the mass $m$ and the constant $\nu_m$ of the massive equation; none of the three is one of the nineteen, and none of them is fixed by the algebra either. The framework is in the same position as the model it reformulates, with a different list.
 
 **The one proposal that touches the list.** A mass formula in which the masses are proportional to the dimensions of the Lorentz representations, normalised to the electron, is Varlamov's. It fixes no absolute scale, and the absolute scale is what a mass parameter is. It cannot be read as a derivation of the nine masses.
 
@@ -271,7 +277,7 @@ The charge is not independent of the three labels. It is $Ϙ=Y+T_3$, and the tab
 
 The model's free content is nineteen numbers: nine fermion masses, four mixing parameters, three connection couplings, the QCD vacuum angle, the electroweak scale and the Higgs mass. The four of the mixing is $9-5$, the nine parameters of a $3\times3$ unitary matrix less the five phases that field rephasings absorb. The values are scheme- and scale-dependent, and the table quotes each with its scheme. The two boson masses are not among them; they follow from $g$, $g_{\mathrm Y}$ and $v$ at tree level, and the computed $2.6232\times10^{-18}$ and $2.9898\times10^{-18}$ sit against the measured value $2.6263\times10^{-18}$ and $2.9798\times10^{-18}$, with the residual difference a question of scheme and of the one-loop correction, which [Electroweak Symmetry Breaking](electroweak-symmetry-breaking-the-doublet-the-potential-and-the-vector-boson-masses.html) works through rather than asserts. The neutrino masses, the axion and the three discrete inputs lie outside the count, and each extension has its own price.
 
-The framework fixes none of the nineteen. Its own parameters — the charge $ϙ$, the mass $m$, the constant $\nu_m$ — are a different list, equally free; Varlamov's mass formula fixes ratios only, normalised to the electron, and no scale. The table therefore has a second use beside its first: it is the checklist against which any biquaternionic construction of the sector would be measured, and the count of what it leaves open is the count of what such a construction would have to close.
+The framework fixes none of the nineteen. Its own parameters — the charge $q$, the mass $m$, the constant $\nu_m$ — are a different list, equally free; Varlamov's mass formula fixes ratios only, normalised to the electron, and no scale. The table therefore has a second use beside its first: it is the checklist against which any biquaternionic construction of the sector would be measured, and the count of what it leaves open is the count of what such a construction would have to close.
 
 ## Summary of Notation
 
@@ -283,12 +289,12 @@ The framework fixes none of the nineteen. Its own parameters — the charge $ϙ$
 | $Y$ | Hypercharge, with $Ϙ=Y+T_3$; the reference writes $Y_W=2Y$ |
 | $T_3$ | Third weak-isospin eigenvalue, $\pm\tfrac12$ in a doublet, $0$ in a singlet |
 | $Ϙ$ | Electric charge in units of the elementary charge |
-| $ϙ$ | The framework's charge parameter of the minimal coupling; the charge glyph of [Physics Units and the Original Planck Units](physics-units-and-the-original-planck-units.html) |
+| $q$ | The framework's charge parameter of the minimal coupling; the charge glyph of [Physics Units and the Original Planck Units](physics-units-and-the-original-planck-units.html) |
 | $W_{a,\imath}$, $B_{\imath}$, $G_{a,\imath}$ | Weak, hypercharge and strong connections |
 | $W_{\pm,\imath}$, $Z_{\imath}$, $A_{\imath}$ | Charged, neutral massive and electromagnetic fields after mixing |
 | $\theta_W$ | Weinberg angle, $\tan\theta_W=g_{\mathrm Y}/g$ |
 | $v$, $M_W$, $M_Z$, $M_H$ | Electroweak scale and the three boson masses |
-| $\omicron_{\mathrm{hgs}}^\pm$, $\omicron_{\mathrm{hgs}}^0$ | Components of the scalar doublet of hypercharge $\tfrac12$ |
+| $\omicron_{\mathrm{hgs},\pm}$, $\omicron_{\mathrm{hgs},0}$ | Components of the scalar doublet of hypercharge $\tfrac12$ |
 | $\theta_{12},\theta_{23},\theta_{13},\delta$ | The three CKM angles and the CP phase |
 | $\theta_{\mathrm{QCD}}$ | QCD vacuum angle |
 | $\overline{\mathrm{MS}}$ | Modified minimal subtraction; the scheme of the running quantities |

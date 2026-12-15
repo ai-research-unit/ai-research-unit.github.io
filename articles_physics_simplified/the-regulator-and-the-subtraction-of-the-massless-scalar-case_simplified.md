@@ -24,7 +24,7 @@ scalar masses — and with them every diagram needing a scalar mass insertion.
 ### 2. The quadratic divergence vanishes
 
 $$
-V_{1}^{\mathrm{div}}=-\frac{1}{32\pi^{2}\varepsilon}\operatorname{STr}M^{2}+\text{finite},
+V_{\mathrm{div},1}=-\frac{1}{32\pi^{2}\varepsilon}\operatorname{STr}M^{2}+\text{finite},
 \qquad
 \operatorname{STr}M^{2}=\operatorname{tr}H+3g_{4}^{2}\sum_{a}w_{a}-4\operatorname{tr}M_{F}^{2}=0 .
 $$

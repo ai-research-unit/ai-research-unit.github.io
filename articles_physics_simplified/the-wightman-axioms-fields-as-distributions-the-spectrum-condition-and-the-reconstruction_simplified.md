@@ -15,7 +15,7 @@ $W_n(x_1,\dots,x_n)=\langle 0|\tilde{Ξ}_{\mathrm{fop}}(x_1)\cdots\tilde{Ξ}_{\m
 |---|---|---|
 | **W0** temperedness | $W_n$ is a tempered distribution; fields are smeared, never valued at a point | a domain |
 | **W1** covariance | unitary $U$ of the **covering** of the rotor group, vacuum invariant | kinematics |
-| **W2** spectrum | $\mathrm{supp}\,\widehat{W_n}\subseteq\bar V^+$: future-directed, non-spacelike momenta; energy bounded below | particles |
+| **W2** spectrum | $\mathrm{supp}\,\widehat{W_n}\subseteq\bar V_{+}$: future-directed, non-spacelike momenta; energy bounded below | particles |
 | **W3** locality | $W_n$ symmetric in spacelike-separated arguments, minus for odd fields | microcausality |
 | **W4** positivity | $\sum_{i,j}\langle f_i,W_{n_i+n_j}f_j\rangle\ge0$ | a Hilbert space |
 

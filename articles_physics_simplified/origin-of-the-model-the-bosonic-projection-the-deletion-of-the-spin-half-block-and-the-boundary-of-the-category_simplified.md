@@ -1,5 +1,8 @@
 # __Origin of the Model: The Bosonic Projection, the Deletion of the Spin-Half Block and the Boundary of the Category__ (simplified)
 
+**Coupling convention.** The corpus unrationalized charges satisfy $e^2=\alpha_u$ and $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$; the rationalized amplitude couplings used in the mass, decay, vertex and gauge-self-interaction displays are $\hat e=2\sqrt2\pi e$, $\hat g=2\sqrt2\pi g$, $\hat g_{\mathrm Y}=2\sqrt2\pi g_{\mathrm Y}$, so $\hat e=\hat g\sin\theta_W=\hat g_{\mathrm Y}\cos\theta_W$.
+
+
 ----> <a href="../articles_physics/origin-of-the-model-the-bosonic-projection-the-deletion-of-the-spin-half-block-and-the-boundary-of-the-category.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
@@ -25,7 +28,7 @@ The Standard Model remains intact and keeps its complete Lagrangian; this model 
 
 The deletion is blockwise and commutes: removing the colour sector and the spin-half sector in either order leaves the same four electroweak connections, one complex doublet and four parameters. The power-counting closure is exact because every retained operator has dimension four except the scalar mass operator, and no higher-dimension counterterm is required in a renormalisable theory. The three perturbative gauge-anomaly coefficients are empty sums over chiral spin-half species and therefore vanish identically; there is no hypercharge quantisation condition from an anomaly. The kappa theta term is a total derivative in the bosonic theory and is removed with the vacuum-angle block.
 
-The broken-basis expansion has three curvature terms, one radial scalar kinetic term, one scalar mass, four Higgs–vector interactions, two Higgs self-interactions and two vector masses, giving eleven pieces or thirteen rows with the masses, and seventeen vertices including the six gauge self-structures. The vector masses $M_W=gv/2$ and $M_Z=\sqrt{g^2+g_{\mathrm Y}^2}v/2$ are derived, not independent. No bare vector mass is gauge invariant, no scalar cubic is hypercharge invariant, and no Yukawa, fermion mass, CKM or PMNS parameter can be built without spin-half fields. The sphaleron remains a bosonic saddle changing Chern–Simons number, but there is no baryon or lepton current in the model, so no baryon-number or lepton-number violation is claimed. The Standard Model parent is unchanged and retains its complete Lagrangian, gluon, fermion, Yukawa and theta blocks.
+The broken-basis expansion has three curvature terms, one radial scalar kinetic term, one scalar mass, four Higgs–vector interactions, two Higgs self-interactions and two vector masses, giving eleven pieces or thirteen rows with the masses, and seventeen vertices including the six gauge self-structures. The vector masses $M_W=\hat g\,v/2$ and $M_Z=\sqrt{\hat g^2+\hat g_{\mathrm Y}^2}\,v/2$ are derived, not independent. No bare vector mass is gauge invariant, no scalar cubic is hypercharge invariant, and no Yukawa, fermion mass, CKM or PMNS parameter can be built without spin-half fields. The sphaleron remains a bosonic saddle changing Chern–Simons number, but there is no baryon or lepton current in the model, so no baryon-number or lepton-number violation is claimed. The Standard Model parent is unchanged and retains its complete Lagrangian, gluon, fermion, Yukawa and theta blocks.
 
 ## Five-Sentence Summary
 

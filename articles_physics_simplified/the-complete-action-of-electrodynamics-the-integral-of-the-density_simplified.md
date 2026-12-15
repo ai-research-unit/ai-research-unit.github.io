@@ -1,5 +1,8 @@
 # __The Complete Action of Electrodynamics: The Integral of the Density (simplified)__
 
+**Charge and action convention.** Charges are dimensionless Original Planck charges with $\epsilon_0=1$; $e^{2}=\alpha_u=1/861.023$ and the Coulomb field is $q\vec u_r/r^{2}$. Electromagnetism is unrationalized, so the Maxwell density is $-F^{2}/(16\pi)$ and the Coulomb energy density is $|\vec E|^{2}/(8\pi)$.
+
+
 ----> <a href="../articles_physics/the-complete-action-of-electrodynamics-the-integral-of-the-density.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
@@ -32,11 +35,11 @@ For a plane wave, $\vec E\perp\vec B$ and $|\vec E|=|\vec B|$, so
 $$
 F^{2}=2\bigl(|\vec B|^{2}-|\vec E|^{2}\bigr)=0\quad\Longrightarrow\quad\mathcal L_{\mathrm{em}}=-\tfrac14F^{2}=0\quad\Longrightarrow\quad S_{\text{wave}}=0
 $$
-over every region — not a paradox, since the energy $\int(|\vec E|^{2}+|\vec B|^{2})/2$ is nonzero and the two densities are equal pointwise. A reader who confuses the two will think the result is wrong; the density and the Hamiltonian density are different objects, and their difference is exactly the energy the wave carries. For a Coulomb field $\vec E=ϙ\vec u_r/(4\pi r^{2})$, $\vec B=0$, the density is $-\tfrac12|\vec E|^{2}$, and over time $T$ and a ball of radius $r_0$,
+over every region — not a paradox, since the energy $\int(|\vec E|^{2}+|\vec B|^{2})/2$ is nonzero and the two densities are equal pointwise. A reader who confuses the two will think the result is wrong; the density and the Hamiltonian density are different objects, and their difference is exactly the energy the wave carries. For a Coulomb field $\vec E=q\vec u_r/r^{2}$, $\vec B=0$, the density is $-\frac{1}{8\pi}|\vec E|^{2}$, and over time $T$ and a ball of radius $r_0$,
 $$
-S=-\frac T2\int_{r<r_0}\mathrm d^{3}r\,|\vec E|^{2}=-\frac T2\cdot\frac{ϙ^{2}}{4\pi r_0}=-\frac{ϙ^{2}T}{8\pi r_0},
+S=-\frac{T}{8\pi}\int_{r<r_0}\mathrm d^{3}r\,|\vec E|^{2}=-\frac{T}{8\pi}\cdot\frac{4\pi q^{2}}{r_0}=-\frac{q^{2}T}{2r_0},
 $$
-with energy $+ϙ^{2}/(8\pi r_0)$, divergent as $r_0\to0$. The divergence is the classical self-energy, recorded as a number and not as a defect, the quantum treatment of it belonging to the regulator slot. Two configurations are enough because they are the two whose integrals close and whose answers differ in sign, so the functional is neither identically zero nor identically positive. The negative sign is the one a static field must have: it sits at the bottom of the potential, so its action is minus the energy times the time.
+with energy $+q^{2}/(2r_0)$, divergent as $r_0\to0$. The divergence is the classical self-energy, recorded as a number and not as a defect, the quantum treatment of it belonging to the regulator slot. Two configurations are enough because they are the two whose integrals close and whose answers differ in sign, so the functional is neither identically zero nor identically positive. The negative sign is the one a static field must have: it sits at the bottom of the potential, so its action is minus the energy times the time.
 
 ### 4. The boundary and the operations
 
@@ -62,7 +65,7 @@ In the $\mathbb{B}$ frame the measure is $\mathrm d^{4}r$; in the $\mathbb{B}_{\
 1. The action is $\int_\Omega\mathrm d^{4}r_{\Phi}\,\mathcal L_{\mathrm{em}}$, with the density an energy per volume, the measure four lengths, the conversion and $\Omega$ the region.
 2. The dimension is $ML^{-1}T^{-2}\cdot L^{4}=ML^{3}T^{-2}=1$, so $\theta=2\pi S$ is a pure number.
 3. The integral is $S$, an action times a speed of one; no division remains.
-4. On a plane wave $F^{2}=0$ and $S=0$ everywhere; on a Coulomb field $S=-ϙ^{2}T/(8\pi r_0)$ and the energy is $+ϙ^{2}/(8\pi r_0)$.
+4. On a plane wave $F^{2}=0$ and $S=0$ everywhere; on a Coulomb field $S=-q^{2}T/(2r_0)$ and the energy is $+q^{2}/(2r_0)$.
 5. The boundary carries the total derivatives, and variation, exponentiation, the Legendre transform and continuation act on the integral, never the density.
 
 ## One-Sentence Version

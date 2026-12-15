@@ -42,7 +42,7 @@ The fermion row is a bilinear, $\bar\psi_f(\mathbf D_\partial-m_f)\psi_f$, and a
 | group | carriers | count |
 |---|---|---|
 | massless vectors | photon, eight gluons | $9$ |
-| massive vectors | $W^{+}$, $W^{-}$, $Z$ | $3$ |
+| massive vectors | $W_{+}$, $W_{-}$, $Z$ | $3$ |
 | scalar | $h$ | $1$ |
 | Dirac fields | six quarks, six leptons | $12$ |
 

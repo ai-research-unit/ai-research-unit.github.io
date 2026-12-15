@@ -1,18 +1,21 @@
 # __The Neutral-Current Piece: Two Coefficient Tables and the Two Zeros That Are Not the Same (simplified)__
 
+**Coupling convention.** The corpus unrationalized charges satisfy $e^2=\alpha_u$ and $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$; the rationalized amplitude couplings used in the mass, decay, vertex and gauge-self-interaction displays are $\hat e=2\sqrt2\pi e$, $\hat g=2\sqrt2\pi g$, $\hat g_{\mathrm Y}=2\sqrt2\pi g_{\mathrm Y}$, so $\hat e=\hat g\sin\theta_W=\hat g_{\mathrm Y}\cos\theta_W$.
+
+
 ----> <a href="../articles_physics/the-neutral-current-piece-two-coefficient-tables-and-the-two-zeros-that-are-not-the-same.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
 **Claim.** The list has one neutral-current row for all twelve species,
 
 $$
-\mathcal{L}_{\mathrm{NC}}=-\frac{g}{\cos\theta_W}\sum_\mu\varepsilon_\mu\sum_f\bar f\mathbf{g}_\mu\Bigl(T_3^f\frac{1-\mathsf{V}_{\mathrm{vol}}}{2}-Q_f\sin^2\theta_W\Bigr)f\,Z_\mu,
+\mathcal{L}_{\mathrm{NC}}=-\frac{g}{\cos\theta_W}\sum_\mu\varepsilon_\mu\sum_f\bar f\mathbf{g}_\mu\Bigl(T_{3,f}\frac{1-\mathsf{V}_{\mathrm{vol}}}{2}-Q_f\sin^2\theta_W\Bigr)f\,Z_\mu,
 $$
 
 with two coefficient tables inside it — one for the vector coupling and one for the axial — and its two zeros are not the same kind of zero: the neutrino's is definitional, since $Q=0$ makes its vector coupling equal its axial coupling, and the right-handed one is content, since the right-handed neutrino is absent and the right-handed axial current has no field to be built from.
 
 $$
-c^f_V=T^f_3-2Q_f\sin^2\theta_W,\qquad c^f_A=T^f_3,\qquad 12+9=21.
+c_{f,V}=T_{f,3}-2Q_f\sin^2\theta_W,\qquad c_{f,A}=T_{f,3},\qquad 12+9=21.
 $$
 
 One row and not twelve because the species share one coefficient and one operator structure and differ only in the two numbers $T_3$ (weak isospin) and $Q$ (charge): a row is a term with definite field content and definite coefficient, the coefficient here being the common $g/\cos\theta_W$, and the species dependence carried by the quantum numbers inside the sum.
@@ -39,7 +42,7 @@ $$
 T_3\frac{1-\mathsf{V}_{\mathrm{vol}}}{2}-Q\sin^2\theta_W=\frac12\Bigl[\bigl(T_3-2Q\sin^2\theta_W\bigr)-T_3\mathsf{V}_{\mathrm{vol}}\Bigr],
 $$
 
-so with the convention $\mathcal{L}\supset-\frac{g}{2\cos\theta_W}\sum_\mu\varepsilon_\mu\bar f\mathbf{g}_\mu(c_V-c_A\mathsf{V}_{\mathrm{vol}})fZ_\mu$ the two numbers are $c_V=T_3-2Q\sin^2\theta_W$ and $c_A=T_3$.
+so with the convention $\mathcal{L}\supset-\frac{\hat g}{2\cos\theta_W}\sum_\mu\varepsilon_\mu\bar f\mathbf{g}_\mu(c_V-c_A\mathsf{V}_{\mathrm{vol}})fZ_\mu$ the two numbers are $c_V=T_3-2Q\sin^2\theta_W$ and $c_A=T_3$.
 
 | Species | $T_3$ | $Q$ | $c_V$ | $c_A$ |
 |---|---|---|---|---|

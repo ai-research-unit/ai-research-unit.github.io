@@ -1,5 +1,8 @@
 # __The De-Gauging of the Standard Model Display: The Ray, the Counts, and the Four Free Types (simplified)__
 
+**Coupling convention.** The corpus unrationalized charges satisfy $e^2=\alpha_u$ and $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$; the rationalized amplitude couplings used in the mass, decay, vertex and gauge-self-interaction displays are $\hat e=2\sqrt2\pi e$, $\hat g=2\sqrt2\pi g$, $\hat g_{\mathrm Y}=2\sqrt2\pi g_{\mathrm Y}$, so $\hat e=\hat g\sin\theta_W=\hat g_{\mathrm Y}\cos\theta_W$.
+
+
 ----> <a href="../articles_physics/origin-of-the-model-the-de-gauging.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
@@ -37,10 +40,10 @@ $$
 ={}&-\tfrac14\sum_{a=1}^{8}G_{a,\mu\nu}G_{a,\mu\nu}
 -\tfrac14F_{\mu\nu}F_{\mu\nu}
 -\tfrac14Z_{\mu\nu}Z_{\mu\nu}
--\tfrac12W^+_{\mu\nu}W^-_{\mu\nu}\\
+-\tfrac12W_{+,\mu\nu}W_{-,\mu\nu}\\
 &+\tfrac12\partial_\mu h\,\partial_\mu h-\tfrac12m_h^2h^2
 +\sum_f\bar\psi_f\left(\mathbf D_\partial-m_f\right)\psi_f
-+M_W^2W^+_\mu W^-_\mu+\tfrac12M_Z^2Z_\mu Z_\mu .
++M_W^2W_{+,\mu} W_{-,\mu}+\tfrac12M_Z^2Z_\mu Z_\mu .
 \end{aligned}
 $$
 

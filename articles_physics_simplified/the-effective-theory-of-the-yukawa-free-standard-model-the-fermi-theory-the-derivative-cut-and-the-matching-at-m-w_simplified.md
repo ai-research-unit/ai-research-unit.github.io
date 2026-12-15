@@ -1,13 +1,16 @@
 # __The Effective Theory of the Yukawa-Free Standard Model: The Fermi Theory, the Derivative Cut and the Matching at M_W__ (simplified)
 
+**Coupling convention.** The corpus unrationalized charges satisfy $e^2=\alpha_u$ and $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$; the rationalized amplitude couplings used in the mass, decay, vertex and gauge-self-interaction displays are $\hat e=2\sqrt2\pi e$, $\hat g=2\sqrt2\pi g$, $\hat g_{\mathrm Y}=2\sqrt2\pi g_{\mathrm Y}$, so $\hat e=\hat g\sin\theta_W=\hat g_{\mathrm Y}\cos\theta_W$.
+
+
 ----> <a href="../articles_physics/the-effective-theory-of-the-yukawa-free-standard-model-the-fermi-theory-the-derivative-cut-and-the-matching-at-m-w.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** Below $M_W$ the effective theory is Fermi four-fermion interactions plus massless QCD/QED, matched by $G_F/\sqrt2=g^2/(8M_W^2)=1/(2v^2)$ with derivative expansion cut at $M_W$.
+**Claim.** Below $M_W$ the effective theory is Fermi four-fermion interactions plus massless QCD/QED, matched by $G_F/\sqrt2=\hat g^2/(8M_W^2)=1/(2v^2)$ with derivative expansion cut at $M_W$.
 
 ## The Load-Bearing Ideas
 
-1. **Fermi matching.** $G_F/\sqrt2=g^2/(8M_W^2)=1/(2v^2)$.
+1. **Fermi matching.** $G_F/\sqrt2=\hat g^2/(8M_W^2)=1/(2v^2)$.
 2. **Operators.** Charged-current and neutral-current four-fermion operators; no CKM factor.
 3. **Dimension cut.** Six-fermion operators suppressed by $M_W^{-2}$; derivative expansion in $E/M_W$.
 4. **No fermion thresholds.** All fermions massless; the top is not a heavy integrated-out particle.
@@ -24,12 +27,12 @@ $$
 \boxed{\;
 \mathcal L_{\mathrm{eff}}=\mathcal L_{\mathrm{QCD+QED}}^{(m_f=0)}
 -\frac{4G_F}{\sqrt2}\sum_i c_i\,O_i^{(6)}+\mathcal O(M_W^{-4}),\qquad
-\frac{G_F}{\sqrt2}=\frac{g^2}{8M_W^2}=\frac{1}{2v^2}.\;}
+\frac{G_F}{\sqrt2}=\frac{\hat g^2}{8M_W^2}=\frac{1}{2v^2}.\;}
 $$
 
 ## Additional Review Points
 
-- The effective Lagrangian is $\mathcal L_{\mathrm{eff}}=\mathcal L_{\mathrm{QCD+QED}}^{(m_f=0)}-\frac{4G_F}{\sqrt2}\sum_ic_iO_i^{(6)}+\mathcal O(M_W^{-4})$ with $\frac{G_F}{\sqrt2}=\frac{g^2}{8M_W^2}=\frac{1}{2v^2}$.
+- The effective Lagrangian is $\mathcal L_{\mathrm{eff}}=\mathcal L_{\mathrm{QCD+QED}}^{(m_f=0)}-\frac{4G_F}{\sqrt2}\sum_ic_iO_i^{(6)}+\mathcal O(M_W^{-4})$ with $\frac{G_F}{\sqrt2}=\frac{\hat g^2}{8M_W^2}=\frac{1}{2v^2}$.
 - In this normalization the standard Fermi constant is $G_F=1/(\sqrt2v^2)\simeq1.092\times10^{34}$.
 - The charged-current four-fermion operator is $(\bar\nu_L\gamma_{\mu} e_L)(\bar d_L\gamma_\mu u_L)$ with coefficient $1$ in the standard normalization and no CKM factor.
 - Neutral-current four-fermion operators carry the standard $Z$-exchange coefficients and are flavour-diagonal.
@@ -37,13 +40,13 @@ $$
 
 ## Key Checks and Limits
 
-**Derivation snapshot.** Integrate out the $W^\pm$ and $Z$ at tree level by solving their equations of motion with the mass terms and substituting back into the fermion current interactions. Obtain the four-fermion charged-current and neutral-current operators with coefficients proportional to $g^2/M_W^2$ and $(g^2+g_{\mathrm Y}^2)/M_Z^2$, both reducing to $4G_F/\sqrt2$ with $G_F/\sqrt2=g^2/(8M_W^2)=1/(2v^2)$. Because the quarks are massless and CKM is unphysical, the charged-current operators are flavour-diagonal in any basis; no mixing factors appear. Integrate out the Higgs at tree level: since there is no $h\bar ff$ coupling, the Higgs exchange generates no four-fermion operator at this order. Add the massless QCD+QED Lagrangian for quarks, charged leptons, gluons and the photon; the neutrinos remain massless and participate only in the Fermi interaction. Write the expansion in $1/M_W^2$: dimension-six four-fermion operators at leading order, dimension-eight operators suppressed by $M_W^{-4}$, and no fermion-mass or Yukawa-induced operators.
+**Derivation snapshot.** Integrate out the $W_{\pm}$ and $Z$ at tree level by solving their equations of motion with the mass terms and substituting back into the fermion current interactions. Obtain the four-fermion charged-current and neutral-current operators with coefficients proportional to $\hat g^2/M_W^2$ and $(\hat g^2+\hat g_{\mathrm Y}^2)/M_Z^2$, both reducing to $4G_F/\sqrt2$ with $G_F/\sqrt2=\hat g^2/(8M_W^2)=1/(2v^2)$. Because the quarks are massless and CKM is unphysical, the charged-current operators are flavour-diagonal in any basis; no mixing factors appear. Integrate out the Higgs at tree level: since there is no $h\bar ff$ coupling, the Higgs exchange generates no four-fermion operator at this order. Add the massless QCD+QED Lagrangian for quarks, charged leptons, gluons and the photon; the neutrinos remain massless and participate only in the Fermi interaction. Write the expansion in $1/M_W^2$: dimension-six four-fermion operators at leading order, dimension-eight operators suppressed by $M_W^{-4}$, and no fermion-mass or Yukawa-induced operators.
 
 **Counting check.** The matching uses $g,g_{\mathrm Y},v$; the effective theory has $G_F$ fixed by $v$ and no fermion masses or Yukawa couplings. The fields are twelve gauge bosons, $45$ massless Weyl components and one complex scalar doublet; all Yukawa matrices vanish.
 
 **Limit check.** Restoring the top Yukawa adds a top-mass threshold and Higgs-exchange contributions to four-fermion operators, and restores CKM factors in the charged-current operator. Going above $M_W$ requires keeping the $W,Z$ and Higgs as dynamical fields and matching to the full five-parameter theory. Deleting the weak sector removes the Fermi operators and leaves QCD+QED alone.
 
-**Consistency check.** Verify the matching: $G_F/\sqrt2=g^2/(8M_W^2)$ and $M_W=gv/2$ give $1/(2v^2)$. Check that all four-fermion operators are flavour-diagonal and that no CKM factor or CP phase appears. Check that the expansion is in $1/M_W^2$ and that no fermion mass operator is generated. Check that the gauge-invariant dimension-six basis is complete at leading order and respects the massless chiral symmetries.
+**Consistency check.** Verify the matching: $G_F/\sqrt2=\hat g^2/(8M_W^2)$ and $M_W=\hat g\,v/2$ give $1/(2v^2)$. Check that all four-fermion operators are flavour-diagonal and that no CKM factor or CP phase appears. Check that the expansion is in $1/M_W^2$ and that no fermion mass operator is generated. Check that the gauge-invariant dimension-six basis is complete at leading order and respects the massless chiral symmetries.
 
 **Place in the category.** This simplified account keeps the claim, the main equation, the load-bearing facts and the limits; the full article supplies the detailed derivation, the consistency audit, the internal links and the convention notes.
 
@@ -55,7 +58,7 @@ The full article defines every symbol, writes the expanded equations and vertice
 
 ## Five-Sentence Summary
 
-Heavy $W$, $Z$ and Higgs are integrated out below their masses. The charged-current Fermi operator has coupling $G_F/\sqrt2=g^2/(8M_W^2)$. Neutral-current four-fermion operators also appear. No CKM factor or fermion mass threshold enters. Higher operators are suppressed by $M_W$.
+Heavy $W$, $Z$ and Higgs are integrated out below their masses. The charged-current Fermi operator has coupling $G_F/\sqrt2=\hat g^2/(8M_W^2)$. Neutral-current four-fermion operators also appear. No CKM factor or fermion mass threshold enters. Higher operators are suppressed by $M_W$.
 
 ## One-Sentence Version
 

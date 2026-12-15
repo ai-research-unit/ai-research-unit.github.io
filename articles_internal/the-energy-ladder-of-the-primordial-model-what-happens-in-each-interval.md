@@ -1,5 +1,6 @@
 # Internal Note: The Energy Ladder of the Primordial Model
 
+
 We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 
 ## The Answer
@@ -16,7 +17,7 @@ Seven energy levels, strictly descending, each with a different status. *How it 
 
 | symbol | energy name | value | what sits at that energy | how it is fixed | status |
 | --- | --- | --- | --- | --- | --- |
-| $M_{\mathrm{P}}$ | Planck energy | $0.3921$ | the reference ceiling | — | reference |
+| $m_P$ | Planck energy | $1$ | the reference ceiling | — | reference |
 | $M_{\mathrm{VR}}$ | restructuring energy | $8.169\times10^{-15}$ | where $\mathrm{SU}(4)$ breaks | $\alpha_4=\alpha_s$ (the two couplings meet); kaon requires $\gtrsim7.6135\times10^{-15}$ | matched |
 | $M_{X}$ | sextet energy | $7.6135\times10^{-15}$ | where the six leptoquark vectors sit | $4g_4v_C$ (coupling times condensate) | chosen |
 | $v_{C}$ | condensate energy | $2.222\times10^{-15}$ | the vacuum value of $\Xi$ | $M_X/(4g_4)$ | follows |
@@ -53,7 +54,7 @@ Four groups, three intervals and one point. *What the group is* names each one, 
 
 **The group.** $\mathrm{SU}(4)$, simple, dimension fifteen, rank three. One coupling, $g_4$, and therefore one force. This is the primordial force, and the name matters: it is neither the strong force nor the electroweak force, because neither $\mathrm{SU}(3)_c$ nor $\mathrm{SU}(2)_L$ exists yet. Both are assembled at the restructuring.
 
-**The coupling.** $\alpha_4(M_{\mathrm{VR}})=0.058$ by the matching to $\alpha_s$, so $g_4=0.854$. Running upward it falls — the theory is asymptotically free — to $\alpha_4(M_{\mathrm{P}})=0.0135$. The coefficient is $b_0=34/3$, the one-loop beta coefficient; §*What Is Established, and What Is Not* records the check that fixes it.
+**The coupling.** $\alpha_4(M_{\mathrm{VR}})=0.058$ by the matching to $\alpha_s$, so $g_4=0.854$. Running upward it falls — the theory is asymptotically free — to $\alpha_4(m_P)=0.0132$. The coefficient is $b_0=34/3$, the one-loop beta coefficient; §*What Is Established, and What Is Not* records the check that fixes it.
 
 **The vectors.** Fifteen, all gapless, all degenerate. Degeneracy is the content of the statement that there is one coupling: no direction in the fifteen is preferred, and the vacuum at the origin is invariant under all of $\mathrm{SU}(4)$.
 
@@ -115,7 +116,7 @@ The total number of vector fields therefore **rises** from fifteen to twenty-one
 
 **What is gapless.** Twelve vectors: eight gluons, three weak, one hypercharge. The $B-L$ boson is no longer a separate direction — it has mixed with the third right-handed generator to become hypercharge, $Y=\tfrac12(B-L)+T_{3R}$, which is the abelian mixing that ate the ninth Goldstone.
 
-**What is gapped.** Nine vectors. Six are the sextet at $M_X=7.6135\times10^{-15}$, which is *below* $M_{\mathrm{VR}}$ and therefore lies inside this interval, not above it. Three are the right-handed $W_R^\pm$ and $Z_R$ at the restructuring scale. Their being gapped is what makes the interval's group twelve-dimensional rather than fifteen.
+**What is gapped.** Nine vectors. Six are the sextet at $M_X=7.6135\times10^{-15}$, which is *below* $M_{\mathrm{VR}}$ and therefore lies inside this interval, not above it. Three are the right-handed $W_{R,\pm}$ and $Z_R$ at the restructuring scale. Their being gapped is what makes the interval's group twelve-dimensional rather than fifteen.
 
 **The couplings.** $\alpha_s(M_{\mathrm{VR}})=0.058$, running down to $\alpha_s(M_Z)=0.1179$ at the $Z$ pole. The strong coupling is the one that grows, and by the bottom of the interval it is the largest coupling in the theory. $\alpha_4$ no longer exists as a separate object: below the restructuring the primordial coupling has been distributed into the three factors.
 
@@ -125,11 +126,11 @@ The total number of vector fields therefore **rises** from fifteen to twenty-one
 
 ## Interval III: $M_{W}>Q$
 
-**The event.** The electroweak vacuum value $v=8.0383\times10^{-18}$ breaks $\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y\to\mathrm{U}(1)_{\mathrm{em}}$. Three Goldstones are eaten and become the longitudinal modes of $W^\pm$ and $Z$.
+**The event.** The electroweak vacuum value $v=8.0383\times10^{-18}$ breaks $\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y\to\mathrm{U}(1)_{\mathrm{em}}$. Three Goldstones are eaten and become the longitudinal modes of $W_{\pm}$ and $Z$.
 
 **The group.** $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{\mathrm{em}}$, dimension $8+1=9$, rank $2+1=3$. The rank falls by one because a rank-two factor has become a rank-one factor.
 
-**What is gapless.** Nine: eight gluons and the photon. Everything else is gapped — the twelve gapped vectors are the sextet, the right-handed triplet, and $W^\pm$, $Z$.
+**What is gapless.** Nine: eight gluons and the photon. Everything else is gapped — the twelve gapped vectors are the sextet, the right-handed triplet, and $W_{\pm}$, $Z$.
 
 **Confinement.** The strong coupling reaches order one at $\Lambda_{\mathrm{QCD}}\approx9.8028\times10^{-21}$ and colour confines. The corpus's confinement articles make a narrower and more careful claim: the *primordial* phase never confines, because the coupling that would have to reach order one there, $\alpha_4$, would do so only at about $5.5549\times10^{-19}$, four decades below the restructuring and in a theory where $\mathrm{SU}(4)$ is not a symmetry at all. Both conditions fail — the scale is outside the phase, and the phase does not exist there.
 

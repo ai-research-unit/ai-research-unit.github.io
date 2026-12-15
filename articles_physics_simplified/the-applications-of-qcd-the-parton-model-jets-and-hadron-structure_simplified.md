@@ -24,7 +24,7 @@ Nothing from first principles. What the category *does* supply is the mass decom
 Role, not value: it breaks chiral symmetry, makes the pions Goldstone, gives the constituent mass. The dynamics that forms it is invisible at every order of perturbation theory — which is what *non-perturbative* means.
 
 ### 5. The partonic cross section
-$\sigma(e^+e^-\to q\bar q)=\dfrac{16\pi^3\alpha_u^2}{3s}N_cQ_f^2(1+\alpha_s/\pi)$. The $N_c=3$ is a count, not a coupling, and it is the cleanest measurement of three in the category.
+$\sigma(e_{+}e_{-}\to q\bar q)=\dfrac{16\pi^3\alpha_u^2}{3s}N_cQ_f^2(1+\alpha_s/\pi)$. The $N_c=3$ is a count, not a coupling, and it is the cleanest measurement of three in the category.
 
 ### 6. The hadronic cross section
 Convolute with parton distributions and sum over species. The factorisation theorem supplies the split into a computable hard part and a measured soft part; it does not supply the distributions.

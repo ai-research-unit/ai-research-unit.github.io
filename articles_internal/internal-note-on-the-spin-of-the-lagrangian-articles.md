@@ -1,5 +1,8 @@
 # Internal Note: Why the Lagrangian Articles Sit at Different Spins in Different Sectors
 
+**Coupling convention.** The corpus unrationalized charges satisfy $e^2=\alpha_u$ and $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$. The rationalized amplitude couplings used in the mass, decay, vertex and gauge-self-interaction displays are $\hat e=2\sqrt2\pi e$, $\hat g=2\sqrt2\pi g$, $\hat g_{\mathrm Y}=2\sqrt2\pi g_{\mathrm Y}$, with $\hat e=\hat g\sin\theta_W=\hat g_{\mathrm Y}\cos\theta_W$. At $M_Z$: $e=0.03527$, $g=0.07335$, $g_{\mathrm Y}=0.04022$ and $\hat e=0.31339$, $\hat g=0.65174$, $\hat g_{\mathrm Y}=0.35742$.
+
+
 ## The Answer
 
 **The band records the spin of the field whose action the article writes, not the spin content of the force.** That single sentence settles most of the puzzle. An article is filed where it is because of the object it puts a functional on, and the object is fixed by what the algebra can carry. The electroweak part writes vector actions because its business is the mass of a vector; the strong part writes scalar actions because the one object the algebra owns in that sector is a unit quaternion.
@@ -30,20 +33,20 @@
 
 ## Why the Electroweak Part Sits at Spin 1
 
-**The sector's content is mass for a carrier, and a mass term is written on the carrier.** Strip the electroweak sector of its fermions and what remains is this: four connection fields in two factors, one scalar, and the statement that three of the four resulting vectors are heavy. The mass term $M_W^2\sum_{\imath} W^+_{\imath} W^-_{\imath}$ is quadratic in the vector and cannot be written anywhere else. So the four vector articles are not a preference; they are where the sector's own content physically sits.
+**The sector's content is mass for a carrier, and a mass term is written on the carrier.** Strip the electroweak sector of its fermions and what remains is this: four connection fields in two factors, one scalar, and the statement that three of the four resulting vectors are heavy. The mass term $M_W^2\sum_{\imath} W_{+,\imath} W_{-,\imath}$ is quadratic in the vector and cannot be written anywhere else. So the four vector articles are not a preference; they are where the sector's own content physically sits.
 
 **The four articles are the four readings of one massive vector.** They are not four applications; they are one object seen four ways.
 
-- *The W and Z Bosons* — the mass produced by the scalar's vacuum, $M_W=gv/2$, and the ratio that follows from the doublet's generators.
+- *The W and Z Bosons* — the mass produced by the scalar's vacuum, $M_W=\hat g\,v/2$, and the ratio that follows from the doublet's generators.
 - *The Stueckelberg Mechanism* — the same mass for an abelian vector without any breaking, the scalar entering as a shift.
-- *The Weak Interaction* — the same vector at low energy, eliminated in favour of a contact term, with $G_F=g^2/8M_W^2$ as the residue of the mass.
+- *The Weak Interaction* — the same vector at low energy, eliminated in favour of a contact term, with $G_F=\hat g^2/(8M_W^2)$ as the residue of the mass.
 - *The Electroweak Theory* — the assembly: both phases, the four Gauss constraints, and the two masses as outputs.
 
 **Why the assembly has no charts.** A chart — polar, momentum, non-quantum limit — re-reads a single field equation. The electroweak action has three connections and a doublet; a chart of one of them would break the assembly. That is why the sector's four articles are four readings of the *physics* and not four readings of the *variables*, and why the electroweak part carries no polar or momentum companion.
 
 **The scalar is in the part because it supplies the vacuum value, and it is in spin $0$ because its subject is a scalar.** The Higgs article's content is the potential and the doublet; the potential is the one term in the Standard Model with a negative mass squared, and the sign decides the phase. But the doublet is a two-component complex column, and the algebra's natural home for a column is the closure of the spin-half plane, the minimal left ideal that carries spin one-half. So the scalar action is written on a carrier the framework does not supply as a scalar. That is why there is exactly one such article and no chart companion for it: the physics of the vacuum value has to be written somewhere, and it is written on an imported column.
 
-**The boundary is visible inside one display.** The weak article's action is the $W$'s kinetic and mass terms plus $-\tfrac{g}{2\sqrt2}\sum_{\imath}(W^+_{\imath} J^+_{\imath}+W^-_{\imath} J^-_{\imath})$. The fermion appears as a current $J$, bilinear in fields whose own action is not written. That is the ownership line drawn in the algebra: the vector is a field of the theory, the fermion is an external current.
+**The boundary is visible inside one display.** The weak article's action is the $W$'s kinetic and mass terms plus $-\tfrac{g}{2\sqrt2}\sum_{\imath}(W_{+,\imath} J_{+,\imath}+W_{-,\imath} J_{-,\imath})$. The fermion appears as a current $J$, bilinear in fields whose own action is not written. That is the ownership line drawn in the algebra: the vector is a field of the theory, the fermion is an external current.
 
 **Why the fermion action is absent, stated precisely.** A fermion kinetic term needs a covariant derivative built from the sector's connection acting on the fermion's representation. For the electroweak sector that representation is chiral: left doublet, right singlet, different quantum numbers. The algebra's non-abelian factor is the rotation group of space, which acts vector-like on the field, and the mass bilinear is odd under the exchange of the two values. The corpus states this in *Electroweak Theory in the Biquaternion Framework: The U(2) Reach and the Chiral Wall* as a closed item: no chiral non-abelian matter representation is built. No representation, no covariant derivative, no action.
 

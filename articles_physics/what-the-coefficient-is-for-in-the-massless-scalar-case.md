@@ -106,7 +106,7 @@ $$
 \frac{1}{\alpha_{4}(\mu)}=\frac{1}{0.058}+\frac{34/3}{2\pi}\ln\frac{\mu}{M_{\mathrm{VR}}},
 $$
 
-which gives $\alpha_{4}=0.0135$ at $M_{P}$ and nine e-folds of perturbative coupling between $M_{\mathrm{VR}}$ and
+which gives $\alpha_{4}=0.0132$ at $M_{P}$ and nine e-folds of perturbative coupling between $M_{\mathrm{VR}}$ and
 the Planck scale. The number is the parent's and the case changes nothing in it: no representation moved, so the
 coefficient did not.
 
@@ -167,7 +167,7 @@ chosen by the same coefficient at the same order, which is why the case cannot s
 
 **Step six: the spectrum.** Every mass is a curvature of $V_{\mathrm{eff}}$ at $\xi_{*}\mathsf U_{\mathrm{dir},*}$: gauge
 $g_{4}\xi_{*}$, fermion $\xi_{*}(y\,u_{\mathrm{eig},i}+(y'-\tfrac14y)\operatorname{tr}\mathsf U_{\mathrm{dir},*})$, scalar
-$\sqrt{h_{i}^{\mathrm{eff}}}\,\xi_{*}$. So every mass in the phase is a multiple of the one transmuted scale, and
+$\sqrt{h_{\mathrm{eff},i}}\,\xi_{*}$. So every mass in the phase is a multiple of the one transmuted scale, and
 the ratios are the coefficients'.
 
 **The summary of the six steps.** No input scale; a logarithm; a stationary point; a trade of $\mu$ for the
@@ -235,7 +235,7 @@ mass in the phase is a curvature of the one-loop potential times the scale so ma
 
 - [The One-Loop Coefficient of the Massless-Scalar Case](the-one-loop-coefficient-of-the-massless-scalar-case.html). The arithmetic of $A$ and the inherited $\tfrac{34}{3}$.
 - [The Effective Theory of the Massless-Scalar Case](the-effective-theory-of-the-massless-scalar-case.html). The direction rule and the spectrum.
-- [The Primordial Coupling: $b_{0}=\tfrac{34}{3}$, Asymptotic Freedom, and $\alpha_{4}$ Falling to $0.0135$](the-primordial-coupling.html). The gauge running.
+- [The Primordial Coupling: $b_{0}=\tfrac{34}{3}$, Asymptotic Freedom, and $\alpha_{4}$ Falling to $0.0132$](the-primordial-coupling.html). The gauge running.
 - [No Confinement Above $M_{\mathrm{VR}}$: Nine E-Folds of Perturbative Coupling](no-confinement-above-m-c.html). What the running buys.
 - [The Effective Potential and the Coleman–Weinberg Mechanism in Biquaternionic Form](the-effective-potential-and-the-coleman-weinberg-mechanism-in-biquaternionic-form.html). The mechanism in the corpus's language.
 - [Biquaternion Universe Primordial Model Massless-Scalar](../physics.html). The category.

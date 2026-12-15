@@ -76,7 +76,7 @@ article's "a row is a term, not a field".
 $\sqrt{\mathbf k^{2}+4\mu_{s}}$; here all sixteen are degenerate. The partition function is
 
 $$
-\ln Z_{\text{free}}^{\text{scalar}}=16\sum_{\mathbf k}\ln\bigl(1-e^{-\beta\lvert\mathbf k\rvert}\bigr)^{-1},
+\ln Z_{\text{free},\text{scalar}}=16\sum_{\mathbf k}\ln\bigl(1-e^{-\beta\lvert\mathbf k\rvert}\bigr)^{-1},
 $$
 
 against the parent's $15\sum_{\mathbf k}\ln(1-e^{-\beta\lvert\mathbf k\rvert})^{-1}+\sum_{\mathbf k}\ln(1-e^{-\beta\sqrt{\mathbf k^{2}+4\mu_{s}}})^{-1}$. The sixteen scalars enter with the

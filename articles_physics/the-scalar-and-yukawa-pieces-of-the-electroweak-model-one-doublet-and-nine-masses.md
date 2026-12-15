@@ -1,5 +1,8 @@
 # __The Scalar and Yukawa Pieces of the Electroweak Model: One Doublet and Nine Masses__
 
+**Coupling convention.** The corpus unrationalized charges satisfy $e^2=\alpha_u$ and $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$. The rationalized amplitude couplings used in the mass, decay, vertex and gauge-self-interaction displays are $\hat e=2\sqrt2\pi e$, $\hat g=2\sqrt2\pi g$, $\hat g_{\mathrm Y}=2\sqrt2\pi g_{\mathrm Y}$, with $\hat e=\hat g\sin\theta_W=\hat g_{\mathrm Y}\cos\theta_W$. At $M_Z$: $e=0.03527$, $g=0.07335$, $g_{\mathrm Y}=0.04022$ and $\hat e=0.31339$, $\hat g=0.65174$, $\hat g_{\mathrm Y}=0.35742$.
+
+
 ----> <a href="../articles_physics_simplified/the-scalar-and-yukawa-pieces-of-the-electroweak-model-one-doublet-and-nine-masses_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
@@ -13,7 +16,7 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 
 $$
 \boxed{\;
-H=\begin{pmatrix}H^+\\H^0\end{pmatrix},\ Y=\tfrac12;\quad
+H=\begin{pmatrix}H_{+}\H_{0}\end{pmatrix},\ Y=\tfrac12;\quad
 V(H)=-\mu^2H^\dagger H+\lambda(H^\dagger H)^2;
 \quad
 m_q=\frac{y_qv}{\sqrt2},\ m_\ell=\frac{y_\ell v}{\sqrt2};
@@ -26,7 +29,7 @@ $$
 The doublet has four real components. Expanded around its minimum in unitary gauge,
 
 $$
-H=\frac{1}{\sqrt2}\begin{pmatrix}0\\v+h\end{pmatrix},
+H=\frac{1}{\sqrt2}\begin{pmatrix}0\v+h\end{pmatrix},
 \qquad
 H^\dagger H=\frac{(v+h)^2}{2}.
 $$
@@ -37,15 +40,15 @@ $$
 V(v+h)=-\frac{\lambda v^4}{4}+\lambda v^2h^2+\lambda vh^3+\frac{\lambda}{4}h^4 .
 $$
 
-The linear term vanishes when $v^2=\mu^2/\lambda$, which is the tadpole condition fixing the scale. The quadratic term gives $m_h^2=2\lambda v^2$, and the cubic and quartic terms give the $h^3$ and $h^4$ self-couplings. The three other components of $H$ are the Goldstones $G^\pm,G^0$; in unitary gauge they are set to zero and become the longitudinal polarisations of $W^\pm$ and $Z$.
+The linear term vanishes when $v^2=\mu^2/\lambda$, which is the tadpole condition fixing the scale. The quadratic term gives $m_h^2=2\lambda v^2$, and the cubic and quartic terms give the $h^3$ and $h^4$ self-couplings. The three other components of $H$ are the Goldstones $G_{\pm},G_{0}$; in unitary gauge they are set to zero and become the longitudinal polarisations of $W_{\pm}$ and $Z$.
 
 The scalar kinetic term gives the vector masses and the $hVV$ couplings:
 
 $$
 (D_\mu H)^\dagger(D_{\mu} H)
-\supset \frac{g^2v^2}{4}W^+_\mu W_{-,\mu}
-+\frac{(g^2+g_{\mathrm Y}^2)v^2}{8}Z_\mu Z_{\mu}
-+\frac{2m_W^2}{v}hW^+_\mu W_{-,\mu}
+\supset \frac{\hat g^2v^2}{4}W_{+,\mu} W_{-,\mu}
++\frac{(\hat g^2+\hat g_{\mathrm Y}^2)v^2}{8}Z_\mu Z_{\mu}
++\frac{2m_W^2}{v}hW_{+,\mu} W_{-,\mu}
 +\frac{m_Z^2}{v}hZ_\mu Z_{\mu} .
 $$
 
@@ -58,9 +61,9 @@ The gauge-invariant Yukawa Lagrangian is
 $$
 \mathcal L_{\mathrm{Yuk}}
 =-\sum_{i,j=1}^3\left[
-Y^u_{ij}\,\bar Q_{Li}\tilde H u_{Rj}
-+Y^d_{ij}\,\bar Q_{Li}H d_{Rj}
-+Y^e_{ij}\,\bar L_{Li}H e_{Rj}
+Y_{u,ij}\,\bar Q_{Li}\tilde H u_{Rj}
++Y_{d,ij}\,\bar Q_{Li}H d_{Rj}
++Y_{e,ij}\,\bar L_{Li}H e_{Rj}
 +\mathrm{h.c.}
 \right],
 \qquad
@@ -70,9 +73,9 @@ $$
 with an overall colour multiplicity factor three on the quark terms: every quark Yukawa coupling appears three times in sums. The matrices are arbitrary $3\times3$ complex matrices in the gauge basis. Biunitary transformations of the left and right fields diagonalize them:
 
 $$
-Y^u=U_{uL}\,y^u_{\mathrm{diag}}\,U_{uR}^\dagger,\quad
-Y^d=U_{dL}\,y^d_{\mathrm{diag}}\,U_{dR}^\dagger,\quad
-Y^e=U_{eL}\,y^e_{\mathrm{diag}}\,U_{eR}^\dagger .
+Y_{u}=U_{uL}\,y_{\mathrm{diag},u}\,U_{uR}^\dagger,\quad
+Y_{d}=U_{dL}\,y^d_{\mathrm{diag}}\,U_{dR}^\dagger,\quad
+Y_{e}=U_{eL}\,y_{\mathrm{diag},e}\,U_{eR}^\dagger .
 $$
 
 The diagonal entries give the nine masses $m_f=y_fv/\sqrt2$. In the mass basis, the rotations leave the CKM matrix $V_{\mathrm{CKM}}=U_{uL}^\dagger U_{dL}$ in the charged current; the neutral current is flavour-diagonal because the same rotations cancel. The charged-lepton rotation is unobservable in the minimal model without neutrino mixing. The three quark matrices count as $9$ masses, $3$ angles and $1$ CP phase before rotations; after rotations the four CKM parameters are the physical flavour data.
@@ -93,7 +96,7 @@ The central relation of the article is
 
 $$
 \boxed{\;
-H=\begin{pmatrix}H^+\\H^0\end{pmatrix},\ Y=\tfrac12;\quad
+H=\begin{pmatrix}H_{+}\H_{0}\end{pmatrix},\ Y=\tfrac12;\quad
 V(H)=-\mu^2H^\dagger H+\lambda(H^\dagger H)^2;
 \quad
 m_q=\frac{y_qv}{\sqrt2},\ m_\ell=\frac{y_\ell v}{\sqrt2};
@@ -120,15 +123,15 @@ The ledger records what the article counts and how each item enters the action.
 |---|---|---|---|
 | gauge connections | $W_{1},W_{2},W_{3},B$ (four real vectors) | none | kept |
 | fermion species | six quark flavours and six lepton flavours | multiplicity $3$ on quarks only | kept |
-| scalar doublet | $H=(H^+,H^0)^T$, $Y=1/2$ | none | kept |
+| scalar doublet | $H=(H_{+},H_{0})^T$, $Y=1/2$ | none | kept |
 | parameters | $g,g_{\mathrm Y},v,m_h$, nine fermion masses, four CKM parameters | none | $17$ total |
 | colour connection, colour vertex, $\theta_{\mathrm{QCD}}$ | absent | colour not gauged | deleted from the parent |
 
 Applied to this article, the ledger gives: One Doublet and Nine Masses is counted with the same four gauge connections, twelve fermion species, one doublet and colour multiplicity three on quarks; no colour connection is present.
 
-The count of parameters is stable under the choice of basis. One may use $(g,g_{\mathrm Y},v,m_h)$ or the equivalent broken-phase set $(e,M_W,M_Z,m_h)$ together with the tree-level relations $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$, $M_W=gv/2$ and $M_Z=M_W/\cos\theta_W$. The nine fermion masses and the four CKM parameters are common to both bases. A reader who changes basis must not add a parameter: the bases are invertible at tree level.
+The count of parameters is stable under the choice of basis. One may use $(g,g_{\mathrm Y},v,m_h)$ or the equivalent broken-phase set $(e,M_W,M_Z,m_h)$ together with the tree-level relations $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$, $M_W=\hat g\,v/2$ and $M_Z=M_W/\cos\theta_W$. The nine fermion masses and the four CKM parameters are common to both bases. A reader who changes basis must not add a parameter: the bases are invertible at tree level.
 
-The signs in the ledger follow from the covariant derivative $D_\mu=\partial_\mu-ig\tau_{a}W_{a,\mu}/2-ig_{\mathrm Y}YB_\mu$. The $\mathrm{SU}(2)_L$ generator is $T_{a}=\tau_{a}/2$ and the charge is $Q=T_3+Y$. In the broken basis the photon couples to $eQ$, the $Z$ to $g(T_3-\sin^2\theta_WQ)/\cos\theta_W$, and the $W^\pm$ to $g/\sqrt2$ acting on left-handed doublets. The quark current carries the extra factor three in the sum over degenerate colour copies; it carries no colour matrix.
+The signs in the ledger follow from the covariant derivative $D_\mu=\partial_\mu-ig\tau_{a}W_{a,\mu}/2-ig_{\mathrm Y}YB_\mu$. The $\mathrm{SU}(2)_L$ generator is $T_{a}=\tau_{a}/2$ and the charge is $Q=T_3+Y$. In the broken basis the photon couples to $eQ$, the $Z$ to $g(T_3-\sin^2\theta_WQ)/\cos\theta_W$, and the $W_{\pm}$ to $g/\sqrt2$ acting on left-handed doublets. The quark current carries the extra factor three in the sum over degenerate colour copies; it carries no colour matrix.
 
 ## Limits and Special Cases
 The article's statement is stable under the standard limiting operations of the category, and each limit removes a definite piece.
@@ -166,7 +169,7 @@ The article does not derive the numerical values of the couplings or masses; it 
 | $\theta_W$ | weak mixing angle, $\tan\theta_W=g_{\mathrm Y}/g$ |
 | $H$, $v$ | scalar doublet and vacuum value, $v^2=\mu^2/\lambda$ |
 | $Q_L,u_R,d_R,L_L,e_R$ | chiral fermion fields; quark rows carry colour multiplicity $3$ |
-| $Y^u,Y^d,Y^e$ | three $3\times3$ Yukawa matrices |
+| $Y_{u},Y_{d},Y_{e}$ | three $3\times3$ Yukawa matrices |
 | $n_f$ | colour multiplicity, $3$ for quarks and $1$ for leptons |
 
 ## Summary

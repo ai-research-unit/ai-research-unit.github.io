@@ -1,5 +1,8 @@
 # __The Particular Cases of the Yukawa-Free Standard Model: Massless QCD+QED, Bosonic Electroweak and the Free Layer__ (simplified)
 
+**Coupling convention.** The corpus unrationalized charges satisfy $e^2=\alpha_u$ and $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$; the rationalized amplitude couplings used in the mass, decay, vertex and gauge-self-interaction displays are $\hat e=2\sqrt2\pi e$, $\hat g=2\sqrt2\pi g$, $\hat g_{\mathrm Y}=2\sqrt2\pi g_{\mathrm Y}$, so $\hat e=\hat g\sin\theta_W=\hat g_{\mathrm Y}\cos\theta_W$.
+
+
 ----> <a href="../articles_physics/the-particular-cases-of-the-yukawa-free-standard-model-massless-qcd-qed-bosonic-electroweak-and-the-free-layer.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
@@ -11,7 +14,7 @@
 2. **Bosonic Electroweak.** Four electroweak connections, one doublet, four parameters $g,g_{\mathrm Y},v,m_h$, no fermions, no anomalies and no Yukawa sector; a field deletion.
 3. **Free Layer.** All vertices zero; four free carrier types; massless fermions; only independent free bosonic masses; no ghosts or anomalies.
 4. **Companion Yukawa-Free Electroweak.** Four electroweak connections, $45$ massless Weyl components with colour multiplicity three, four parameters; no gluons.
-5. **Different operations.** Category is $Y^u=Y^d=Y^e=0$; the three named cases are a sectoral limit, a field deletion and a free limit.
+5. **Different operations.** Category is $Y_{u}=Y_{d}=Y_{e}=0$; the three named cases are a sectoral limit, a field deletion and a free limit.
 6. **No additions.** No case adds fields; all remain anomaly-consistent.
 
 ## Preserved Numbers and Qualifications
@@ -36,14 +39,14 @@ $$
 ## Additional Review Points
 
 - Massless QCD+QED: $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{\mathrm{em}}$ with six massless quarks, three massless charged leptons, eight gluons, one photon and two couplings $g_s,e$.
-- Bosonic Electroweak: the electroweak group with four gauge bosons, massive $W^\pm,Z$, massless photon, one doublet, no gluons and no fermions, with parameters $g,g_{\mathrm Y},v,m_h$.
-- The Free Layer: free massless photon and gluons, free massive $W^\pm,Z$, one free Higgs scalar and $45$ free massless Weyl components, with independent bosonic masses and no interactions.
+- Bosonic Electroweak: the electroweak group with four gauge bosons, massive $W_{\pm},Z$, massless photon, one doublet, no gluons and no fermions, with parameters $g,g_{\mathrm Y},v,m_h$.
+- The Free Layer: free massless photon and gluons, free massive $W_{\pm},Z$, one free Higgs scalar and $45$ free massless Weyl components, with independent bosonic masses and no interactions.
 - The full category has five parameters $g_s,g,g_{\mathrm Y},v,m_h$ and includes the gluons, electroweak bosons, Higgs and massless chiral fermions.
 - None of the three cases has a Yukawa interaction or a massive fermion.
 
 ## Key Checks and Limits
 
-**Derivation snapshot.** Delete the weak bosons, the Higgs doublet and all weak interactions from the Yukawa-free Standard Model: only massless QCD+QED remains with six massless quarks, three charged leptons, eight gluons, one photon, $g_s$ and $e$. Delete all fermions and the colour sector, keeping the electroweak gauge group $\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$ with its four connections and one complex scalar doublet; this gives Bosonic Electroweak with four parameters $g,g_{\mathrm Y},v,m_h$. Delete all gauge couplings, the scalar quartic and the scalar potential: the carrier types remain free, with massless photon and gluons, massive $W^\pm$ and $Z$ with independent Proca masses, one Higgs scalar and massless chiral fermions, giving the Free Layer. Compare the field lists and parameter counts of the three cases with the full category and with the parent Standard Model. Check the inclusion relations: the three cases are sectors, field-deletion or coupling-deletion limits of the category, not parameter specialisations at fixed field content. Verify that none of the three cases contains a Yukawa interaction or a massive fermion.
+**Derivation snapshot.** Delete the weak bosons, the Higgs doublet and all weak interactions from the Yukawa-free Standard Model: only massless QCD+QED remains with six massless quarks, three charged leptons, eight gluons, one photon, $g_s$ and $e$. Delete all fermions and the colour sector, keeping the electroweak gauge group $\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$ with its four connections and one complex scalar doublet; this gives Bosonic Electroweak with four parameters $g,g_{\mathrm Y},v,m_h$. Delete all gauge couplings, the scalar quartic and the scalar potential: the carrier types remain free, with massless photon and gluons, massive $W_{\pm}$ and $Z$ with independent Proca masses, one Higgs scalar and massless chiral fermions, giving the Free Layer. Compare the field lists and parameter counts of the three cases with the full category and with the parent Standard Model. Check the inclusion relations: the three cases are sectors, field-deletion or coupling-deletion limits of the category, not parameter specialisations at fixed field content. Verify that none of the three cases contains a Yukawa interaction or a massive fermion.
 
 **Counting check.** The three cases have different parameter sets: two gauge couplings for massless QCD+QED, four parameters for Bosonic Electroweak, and free bosonic masses for the Free Layer; the full category has five. The full category has twelve gauge bosons, $45$ massless Weyl components and one complex scalar doublet; the three cases delete fields or interactions as listed, and all Yukawa matrices vanish.
 

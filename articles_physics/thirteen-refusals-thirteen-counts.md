@@ -227,7 +227,7 @@ is what makes the refusal a statement about content rather than a mood.
 | loop | $\alpha_4/\pi$ | remainder | $1.85\%$ at $M_X$ |
 | strong coupling | $1/\alpha_4\to0$ | bound | $e^{-2\pi/\alpha_4}=9.0\times10^{-48}$ |
 | mean field | $1/N$ | warning | $25\%$ |
-| derivative cut | $(E/\Lambda)^{2}$ | unpaid remainder | $3.6\times10^{-28}$ at $\Lambda=M_P$ |
+| derivative cut | $(E/\Lambda)^{2}$ | unpaid remainder | $5.8\times10^{-29}$ at $\Lambda=m_P$ |
 | adiabatic | $\varepsilon_{\mathrm{ad}}=\bar\lambda_C/\lambda$ | duplicate of $v$ | $\varepsilon_{\mathrm{ad}}^{2}$ |
 | decoupling | $E/\mu_\Xi$ | symbol | none: $\mu_\Xi$ unvalued |
 | trace mode | $\mu_\Xi/(\mu_\Xi+4\mu_s)$ | symbol | none: a ratio |

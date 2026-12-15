@@ -20,11 +20,11 @@ with the scalar parts equal. The identity is not an accident of the four units. 
 
 ## What an Action Is
 
-**An element is not an operator, and it generates two.** The biquaternion algebra $\mathbb{B}$ is a four-dimensional complex vector space with basis $(e_t,\vec e_x,\vec e_y,\vec e_z)$ and $\vec e_k^2=-e_t$. Its operators form $\operatorname{End}_{\mathbb{C}}(\mathbb{B})\cong M_4(\mathbb{C})$. An element $a$ of $\mathbb{B}$ is not such an operator; it generates one on each side, the left multiplication $L_a\tilde{Ξ}^{\mathrm{sp}}=a\tilde{Ξ}^{\mathrm{sp}}$ and the right multiplication $R_b\tilde{Ξ}^{\mathrm{sp}}=\tilde{Ξ}^{\mathrm{sp}} b$, and the two-sided product $L_aR_b\tilde{Ξ}^{\mathrm{sp}}=a\tilde{Ξ}^{\mathrm{sp}} b$ (*Operator and Calculus Conventions*, §*The Operators*).
+**An element is not an operator, and it generates two.** The biquaternion algebra $\mathbb{B}$ is a four-dimensional complex vector space with basis $(e_t,\vec e_x,\vec e_y,\vec e_z)$ and $\vec e_k^2=-e_t$. Its operators form $\operatorname{End}_{\mathbb{C}}(\mathbb{B})\cong M_4(\mathbb{C})$. An element $a$ of $\mathbb{B}$ is not such an operator; it generates one on each side, the left multiplication $L_a\tilde{Ξ}_{\mathrm{sp}}=a\tilde{Ξ}_{\mathrm{sp}}$ and the right multiplication $R_b\tilde{Ξ}_{\mathrm{sp}}=\tilde{Ξ}_{\mathrm{sp}} b$, and the two-sided product $L_aR_b\tilde{Ξ}_{\mathrm{sp}}=a\tilde{Ξ}_{\mathrm{sp}} b$ (*Operator and Calculus Conventions*, §*The Operators*).
 
-**The side is position, and the glyph does not mark it.** A left action writes its element before the operand and a right action writes it after, $a\tilde{Ξ}^{\mathrm{sp}}$ against $\tilde{Ξ}^{\mathrm{sp}} a$. No mark on the glyph says which side is meant, because the position already says it, and the operand is itself a glyph so the position is unambiguous.
+**The side is position, and the glyph does not mark it.** A left action writes its element before the operand and a right action writes it after, $a\tilde{Ξ}_{\mathrm{sp}}$ against $\tilde{Ξ}_{\mathrm{sp}} a$. No mark on the glyph says which side is meant, because the position already says it, and the operand is itself a glyph so the position is unambiguous.
 
-**The two sides are exchanged by the conjugation.** For the quaternion conjugation $\natural$ the anti-automorphism gives $(a\tilde{Ξ}^{\mathrm{sp}})^{\natural}=\tilde{Ξ}^{\mathrm{sp}\natural}a^{\natural}$. A right action on a field is therefore a left action on the conjugate field, and the exchange costs one application of the involution on each object.
+**The two sides are exchanged by the conjugation.** For the quaternion conjugation $\natural$ the anti-automorphism gives $(a\tilde{Ξ}_{\mathrm{sp}})^{\natural}=\tilde{Ξ}_{\mathrm{sp}}^{\natural}a^{\natural}$. A right action on a field is therefore a left action on the conjugate field, and the exchange costs one application of the involution on each object.
 
 **A differential operator carries its derivatives and its units in one glyph.** The gradient is an element whose four coefficients are derivatives, so it generates $L_{\tilde\nabla}$ and $R_{\tilde\nabla}$ in the same way as any element. The difference from a constant element is that the derivative must be told which factor it differentiates. Position does that job: in $\tilde\nabla\tilde Q_{\mathrm f}$ the derivative differentiates $\tilde Q_{\mathrm f}$, and in $\tilde Q_{\mathrm f}\overleftarrow{\tilde\nabla}$ it differentiates $\tilde Q_{\mathrm f}$ as well, from the other side.
 
@@ -75,7 +75,7 @@ the same four coefficients in the same four directions, with the unit written af
 
 **The arrow.** The long arrow over a glyph marks that the operator acts on the factor written to its left, and it points at that factor. It is not the short arrow of the pure part, which sits on an element and marks its vector part alone. The two marks never meet: the short arrow sits on $\vec e_x$ and on $\vec p$, the long one on an operator.
 
-**The name in the integration articles.** The integration articles write this object $\nabla^{R}$ and place the name after the factor it differentiates, $F^{\mathrm{fn}}\nabla^{R}$. The name is a position, not a second operator, and it is used only where a derivative meets two distinct factors and the position alone would be ambiguous.
+**The name in the integration articles.** The integration articles write this object $\nabla^{R}$ and place the name after the factor it differentiates, $F_{\mathrm{fn}}\nabla^{R}$. The name is a position, not a second operator, and it is used only where a derivative meets two distinct factors and the position alone would be ambiguous.
 
 ## The Left Reading Expanded
 
@@ -102,7 +102,7 @@ with $\nabla\cdot\vec Q_{\mathrm{f}}$ the divergence in the three vector coordin
 **The array.** In the coefficient basis the reading has an array whose entries are derivatives, and its four rows are the four lines above,
 
 $$
-L^{\mathrm{axf}}(\tilde\nabla)=
+L_{\mathrm{axf}}(\tilde\nabla)=
 \begin{pmatrix}
 \frac{\partial}{\partial Q_t}&-\frac{\partial}{\partial Q_x}&-\frac{\partial}{\partial Q_y}&-\frac{\partial}{\partial Q_z}\\[2pt]
 \frac{\partial}{\partial Q_x}&\frac{\partial}{\partial Q_t}&-\frac{\partial}{\partial Q_z}&\frac{\partial}{\partial Q_y}\\[2pt]
@@ -130,7 +130,7 @@ $$
 **The array.** The right reading has its own array, and its rows are the four lines above,
 
 $$
-R^{\mathrm{axf}}(\tilde\nabla)=
+R_{\mathrm{axf}}(\tilde\nabla)=
 \begin{pmatrix}
 \frac{\partial}{\partial Q_t}&-\frac{\partial}{\partial Q_x}&-\frac{\partial}{\partial Q_y}&-\frac{\partial}{\partial Q_z}\\[2pt]
 \frac{\partial}{\partial Q_x}&\frac{\partial}{\partial Q_t}&\frac{\partial}{\partial Q_z}&-\frac{\partial}{\partial Q_y}\\[2pt]
@@ -142,7 +142,7 @@ $$
 **The two arrays compared.** The first rows agree. In the spatial block the two arrays differ only in the six off-diagonal entries, the three diagonal ones being equal, and the difference is
 
 $$
-L^{\mathrm{axf}}(\tilde\nabla)-R^{\mathrm{axf}}(\tilde\nabla)=
+L_{\mathrm{axf}}(\tilde\nabla)-R_{\mathrm{axf}}(\tilde\nabla)=
 \begin{pmatrix}
 0&0&0&0\\[2pt]
 0&0&-2\frac{\partial}{\partial Q_z}&2\frac{\partial}{\partial Q_y}\\[2pt]
@@ -247,17 +247,17 @@ with the derivative still bound to the whole bracket.
 
 ## The Arrow Cannot Be Replaced
 
-**The plain product is a different operator.** Written without the arrow, $\tilde Q\tilde\nabla$ is the product of the element $\tilde Q$ with the operator $\tilde\nabla$. Applied to a field it gives $\tilde Q(\tilde\nabla\tilde{Ξ}^{\mathrm{sp}})$: it differentiates the field on its right and not the element on its left. The right reading gives $(\tilde Q\overleftarrow{\tilde\nabla})\tilde{Ξ}^{\mathrm{sp}}$, which is the element computed from $\tilde Q$ alone multiplied into $\tilde{Ξ}^{\mathrm{sp}}$. The two are different elements for generic $\tilde Q$ and $\tilde{Ξ}^{\mathrm{sp}}$.
+**The plain product is a different operator.** Written without the arrow, $\tilde Q\tilde\nabla$ is the product of the element $\tilde Q$ with the operator $\tilde\nabla$. Applied to a field it gives $\tilde Q(\tilde\nabla\tilde{Ξ}_{\mathrm{sp}})$: it differentiates the field on its right and not the element on its left. The right reading gives $(\tilde Q\overleftarrow{\tilde\nabla})\tilde{Ξ}_{\mathrm{sp}}$, which is the element computed from $\tilde Q$ alone multiplied into $\tilde{Ξ}_{\mathrm{sp}}$. The two are different elements for generic $\tilde Q$ and $\tilde{Ξ}_{\mathrm{sp}}$.
 
-**The difference is not small.** One differentiates $\tilde{Ξ}^{\mathrm{sp}}$ and the other does not differentiate $\tilde{Ξ}^{\mathrm{sp}}$ at all, so the two cannot be reconciled by a sign. A page that drops the arrow has changed the operator, not its display.
+**The difference is not small.** One differentiates $\tilde{Ξ}_{\mathrm{sp}}$ and the other does not differentiate $\tilde{Ξ}_{\mathrm{sp}}$ at all, so the two cannot be reconciled by a sign. A page that drops the arrow has changed the operator, not its display.
 
 **The wedge shows the cost.** Replacing the right reading by the plain product inside the wedge gives
 
 $$
-\tfrac12\bigl(\tilde\nabla(\tilde Q_{\mathrm f}\tilde{Ξ}^{\mathrm{sp}})-\tilde Q_{\mathrm f}(\tilde\nabla\tilde{Ξ}^{\mathrm{sp}})\bigr),
+\tfrac12\bigl(\tilde\nabla(\tilde Q_{\mathrm f}\tilde{Ξ}_{\mathrm{sp}})-\tilde Q_{\mathrm f}(\tilde\nabla\tilde{Ξ}_{\mathrm{sp}})\bigr),
 $$
 
-and this is not $(\nabla\times\vec Q_{\mathrm f})\tilde{Ξ}^{\mathrm{sp}}$: the second part of the Leibniz defect of the left rule survives and the expression keeps a term in the derivatives of $\tilde{Ξ}^{\mathrm{sp}}$. The wedge is a statement about the field, and it needs the reading that differentiates the field and nothing else.
+and this is not $(\nabla\times\vec Q_{\mathrm f})\tilde{Ξ}_{\mathrm{sp}}$: the second part of the Leibniz defect of the left rule survives and the expression keeps a term in the derivatives of $\tilde{Ξ}_{\mathrm{sp}}$. The wedge is a statement about the field, and it needs the reading that differentiates the field and nothing else.
 
 **What can replace it.** The conjugation can, at the price of the conjugate gradient and two applications of the involution. §*The Transposition Through the Conjugation* states the identity, proves it in one term, and says what the price buys. The price is the reversal of the units: the transposition reverses them, and the conjugation is what supplies the reversal.
 
@@ -287,23 +287,23 @@ read on a differential operator rather than on a multiplication. The statement n
 
 **It does not survive a product.** The identity holds for a field, and a product of fields is a field. What it does not do is move the derivative off one factor of a product while the other stays. On $\tilde Q_1\tilde Q_2$ the unit must sit after the whole bracket, as §*Both Leibniz Rules Carry a Defect* derives. It does not pass to the left of $\tilde Q_2$: that is a commutation with the units, allowed only when $\tilde Q_2$ is central. Nor is the rule $\sum_{\imath}(\partial\tilde Q_1/\partial Q_{\imath})e_{\imath}\tilde Q_2$, which differs from the first term by the defect $\sum_{\imath}(\partial\tilde Q_1/\partial Q_{\imath})[\tilde Q_2,e_{\imath}]$. That defect is why the integration articles name $\nabla^{R}$ after the factor it differentiates instead of writing a bare arrow.
 
-**With a connection nothing changes.** The components of $\tilde\nabla^{\mathrm{gco}}$ are the four partial derivatives shifted by central scalars, one per direction, and the basis is untouched. A central coefficient passes the involution unchanged, so the same term-by-term computation gives
+**With a connection nothing changes.** The components of $\tilde\nabla_{\mathrm{gco}}$ are the four partial derivatives shifted by central scalars, one per direction, and the basis is untouched. A central coefficient passes the involution unchanged, so the same term-by-term computation gives
 
 $$
-\bigl(\tilde Q_1\overleftarrow{\tilde\nabla^{\mathrm{gco}}}\bigr)^{\natural}=\tilde\nabla^{\mathrm{gco},\natural}\tilde Q_1^{\natural},
+\bigl(\tilde Q_1\overleftarrow{\tilde\nabla_{\mathrm{gco}}}\bigr)^{\natural}=\tilde\nabla_{\mathrm{gco}}^{\natural}\tilde Q_1^{\natural},
 $$
 
 at the same residual, with $\natural$ again fixing the coefficients and reading the units alone. A connection cannot spoil an identity that never looked at it: the identity is about the order of the units, and the connection adds no unit.
 
-**The chiral pair is the instance, not the rule.** From $\tilde\nabla^{\natural}\tilde{Ξ}^{\mathrm{sp}}_L=m\tilde{Ξ}^{\mathrm{sp}}_R$, transposing with $\tilde Q_1={\tilde{Ξ}^{\mathrm{sp}}_L}^{\natural}$ and using $m^{\natural}=m$,
+**The chiral pair is the instance, not the rule.** From $\tilde\nabla^{\natural}\tilde{Ξ}_{\mathrm{sp},L}=m\tilde{Ξ}_{\mathrm{sp},R}$, transposing with $\tilde Q_1={\tilde{Ξ}_{\mathrm{sp},L}}^{\natural}$ and using $m^{\natural}=m$,
 
 $$
-\tilde\nabla^{\natural}\tilde{Ξ}^{\mathrm{sp}}_L=m\,\tilde{Ξ}^{\mathrm{sp}}_R
+\tilde\nabla^{\natural}\tilde{Ξ}_{\mathrm{sp},L}=m\,\tilde{Ξ}_{\mathrm{sp},R}
 \qquad\Longrightarrow\qquad
-{\tilde{Ξ}^{\mathrm{sp}}_L}^{\natural}\overleftarrow{\tilde\nabla}=m\,{\tilde{Ξ}^{\mathrm{sp}}_R}^{\natural},
+{\tilde{Ξ}_{\mathrm{sp},L}}^{\natural}\overleftarrow{\tilde\nabla}=m\,{\tilde{Ξ}_{\mathrm{sp},R}}^{\natural},
 $$
 
-one line, with the derivative now written to the right of ${\tilde{Ξ}^{\mathrm{sp}}_L}^{\natural}$ and the same mass in place. Read alone, the pair suggests that the right action is a property of the Dirac equation. It is not: the two lines hold of $\tilde\nabla\tilde{Ξ}^{\mathrm{sp}}_R=m\tilde{Ξ}^{\mathrm{sp}}_L$ as well, of a massless field, and of any equation in which one field stands to the right of a derivative. The equation supplies the right-hand side; the identity does not depend on it.
+one line, with the derivative now written to the right of ${\tilde{Ξ}_{\mathrm{sp},L}}^{\natural}$ and the same mass in place. Read alone, the pair suggests that the right action is a property of the Dirac equation. It is not: the two lines hold of $\tilde\nabla\tilde{Ξ}_{\mathrm{sp},R}=m\tilde{Ξ}_{\mathrm{sp},L}$ as well, of a massless field, and of any equation in which one field stands to the right of a derivative. The equation supplies the right-hand side; the identity does not depend on it.
 
 **The slots, and the same statement in arrays.** The transposition is the exchange of the two slots of a basis operator, read on a differential operator. In the language of *Operator Chirality on the Biquaternion Algebra*, §*Conjugation Exchanges the Sides*, the map that carries a left multiplier to a right multiplier is the conjugation written as a congruence,
 
@@ -316,14 +316,14 @@ $$
 which on a unit is $\mathsf C L(\vec e_k)\mathsf C=R(-\vec e_k)$, one sign for each of the three vector units. Applied to the gradient this is an identity between the two arrays of §*The Left Reading Expanded* and §*The Right Reading Expanded*,
 
 $$
-N\,L^{\mathrm{axf}}(\tilde\nabla)\,N=R^{\mathrm{axf}}(\tilde\nabla^{\natural}),
+N\,L_{\mathrm{axf}}(\tilde\nabla)\,N=R_{\mathrm{axf}}(\tilde\nabla^{\natural}),
 $$
 
 entry by entry. So the two arrays are the same array up to the sign $\varepsilon_{\mathrm{sgn}}$ on the three spatial derivatives and the two outer factors $N$, which is the precise form of the statement that the two sides differ by a sign and nowhere else. That sign is where every phase of the corpus comes from, and it is the same $\varepsilon_{\mathrm{sgn}}$ that appears in $\tilde\nabla^{\natural}$.
 
 **What it is not.** Not a transpose without conjugation. $N$ is not the identity, and $N^{\mathsf T}N=I$ with $\det N=-1$ make the congruence a congruence and not a similarity; the version with $\tilde\nabla$ in place of $\tilde\nabla^{\natural}$ fails on a generic element, because the three spatial units would then not be reversed. The failure is exact and visible on two units, $(\vec e_x\vec e_y)^{\natural}=\vec e_z^{\natural}=-\vec e_z$ against $\vec e_x^{\natural}\vec e_y^{\natural}=(-\vec e_x)(-\vec e_y)=+\vec e_z$, so it is a sign of the units and not a small correction. Not the adjoint either: the dagger carries the integration by parts and the boundary term, while $\natural$ carries the units alone at fixed coordinate; the two agree on the gradient, $\tilde\nabla^{*}=\tilde\nabla^{\natural}$, and part on a general element.
 
-**Verified.** On 30 random polynomial fields in the four coordinates the boxed line holds at residual $0.0$, the reconstruction from the conjugate at $0.0$, the chiral instance at $0.0$, the covariant instance at $0.0$, and the product rule above at $0.0$; on $\tilde Q_1=x\vec e_x$ and $\tilde Q_2=\vec e_y$ the naive rule returns $-\vec e_y$ where the product rule returns $+\vec e_y$. The anti-automorphism it uses holds at residual $0.0$ over 100 random pairs, while the automorphism that would be needed if the units were not reversed fails on all 100. The congruence holds on 50 elements, and $N L^{\mathrm{axf}}(\tilde\nabla)N=R^{\mathrm{axf}}(\tilde\nabla^{\natural})$ holds entry by entry.
+**Verified.** On 30 random polynomial fields in the four coordinates the boxed line holds at residual $0.0$, the reconstruction from the conjugate at $0.0$, the chiral instance at $0.0$, the covariant instance at $0.0$, and the product rule above at $0.0$; on $\tilde Q_1=x\vec e_x$ and $\tilde Q_2=\vec e_y$ the naive rule returns $-\vec e_y$ where the product rule returns $+\vec e_y$. The anti-automorphism it uses holds at residual $0.0$ over 100 random pairs, while the automorphism that would be needed if the units were not reversed fails on all 100. The congruence holds on 50 elements, and $N L_{\mathrm{axf}}(\tilde\nabla)N=R_{\mathrm{axf}}(\tilde\nabla^{\natural})$ holds entry by entry.
 
 ## Integration by Parts Joins the Two Readings
 
@@ -357,7 +357,7 @@ The right-hand side is the divergence of a vector field and integrates to a boun
 |---|---|---|---|
 | the wave operators | $\tilde\nabla\tilde Q_{\mathrm f}$ | left | the operator is an element and acts on the factor it precedes |
 | the d'Alembertian | $\tilde\nabla\tilde\nabla^{\natural}$ | left twice | the norm is a product of the gradient with its conjugate |
-| the integration identities | $\tilde F\overleftarrow{\tilde\nabla}$, $F^{\mathrm{fn}}\nabla^{R}$ | right | the derivative must be moved off the factor it differentiates |
+| the integration identities | $\tilde F\overleftarrow{\tilde\nabla}$, $F_{\mathrm{fn}}\nabla^{R}$ | right | the derivative must be moved off the factor it differentiates |
 | the wedge | $\tilde Q_{\mathrm f}\overleftarrow{\tilde\nabla}$ | right | the curl is the antisymmetric part of the two readings |
 
 **The d'Alembertian is a left double reading.** $\Box=\tilde\nabla\tilde\nabla^{\natural}$ applies the gradient to the field and then the conjugate gradient to the result, both from the left. It is scalar and the two orders agree, $\tilde\nabla\tilde\nabla^{\natural}=\tilde\nabla^{\natural}\tilde\nabla=\Box$ (*The Gradient, the D'Alembertian and the Frame Generators*, §*The D'Alembertian*).
@@ -406,16 +406,16 @@ The right-hand side is the divergence of a vector field and integrates to a boun
 | $\tilde Q_{\mathrm f}\overleftarrow{\tilde\nabla}$ | the right reading, $\sum_{\imath}(\partial\tilde Q_{\mathrm f}/\partial Q_{\imath})e_{\imath}$; the same gradient with its two factors exchanged |
 | $\overleftarrow{\ }$ | the long arrow over an operator: it acts on the factor written to its left, and the arrow points at that factor; not the short arrow of the pure part |
 | $\nabla^{R}$ | the name of the right reading inside a product of two distinct factors, written $F\nabla^{R}$ |
-| $L_a$, $R_b$ | left and right multiplication, $L_a\tilde{Ξ}^{\mathrm{sp}}=a\tilde{Ξ}^{\mathrm{sp}}$ and $R_b\tilde{Ξ}^{\mathrm{sp}}=\tilde{Ξ}^{\mathrm{sp}} b$ |
-| $L^{\mathrm{axf}}$, $R^{\mathrm{axf}}$ | the arrays of the two readings in the coefficient basis; their difference is twice the array of the curl |
+| $L_a$, $R_b$ | left and right multiplication, $L_a\tilde{Ξ}_{\mathrm{sp}}=a\tilde{Ξ}_{\mathrm{sp}}$ and $R_b\tilde{Ξ}_{\mathrm{sp}}=\tilde{Ξ}_{\mathrm{sp}} b$ |
+| $L_{\mathrm{axf}}$, $R_{\mathrm{axf}}$ | the arrays of the two readings in the coefficient basis; their difference is twice the array of the curl |
 | $\nabla\times\vec Q_{\mathrm{f}}$ | the curl of the vector part, half the difference of the two readings |
 | $\mathrm{Sc}$ | the scalar part, the coefficient of $e_t$ |
 | $q_{\imath}$ | the real part of the coordinate $Q_{\imath}$; the worked examples write $q_x,q_y,q_z$ where $Q_k=q_k$ |
-| $F^{\mathrm{fn}}$ | the name the integration articles put on a function before $\nabla^{R}$, $F^{\mathrm{fn}}\nabla^{R}$ |
+| $F_{\mathrm{fn}}$ | the name the integration articles put on a function before $\nabla^{R}$, $F_{\mathrm{fn}}\nabla^{R}$ |
 | $\tilde\nabla^{\natural}$ | the conjugate gradient, $\sum_{\imath}\varepsilon_{\imath} e_{\imath}\partial/\partial Q_{\imath}$ with $\varepsilon_{\mathrm{sgn}}=(1,-1,-1,-1)$ |
 | $\natural$ | the quaternion conjugation, $e_t^{\natural}=e_t$ and $\vec e_k^{\natural}=-\vec e_k$, fixing the coefficients; $\mathbb{C}$-linear, involution, anti-automorphism |
 | $\mathsf C$, $N$ | the same map as a matrix, $\operatorname{diag}(1,-1,-1,-1)$; $N^{\mathsf T}N=I$ and $\det N=-1$, so the relation $\mathsf C L(a^{\natural})\mathsf C=R(a)$ is a congruence |
-| $\tilde\nabla^{\mathrm{gco}}$ | the locally covariant gradient, the four partial derivatives shifted by central scalars |
+| $\tilde\nabla_{\mathrm{gco}}$ | the locally covariant gradient, the four partial derivatives shifted by central scalars |
 | $R_{\tilde\nabla}$, $L_{\tilde\nabla}$ | the right and left action of the gradient as operators, $R_{\tilde\nabla}=\natural\circ L_{\tilde\nabla^{\natural}}\circ\natural$ |
 | $[\ ,\ ]$ | the commutator, $[a,b]=ab-ba$; the defect of both Leibniz rules is a sum of these against the units |
 | $\tilde u_{\mathrm n}$ | the unit normal in the boundary term $\tilde F\tilde u_{\mathrm n}\tilde G$ |
@@ -427,6 +427,6 @@ The right-hand side is the divergence of a vector field and integrates to a boun
 - [Quaternion Integration](../articles_maths/quaternion-integration.html), for the two readings written as divergence forms, $Df=\sum_{\imath}\partial/\partial q_{\imath}(e_{\imath} f)$ and $fD=\sum_{\imath}\partial/\partial q_{\imath}(fe_{\imath})$, and for the divergence theorem stated for both.
 - [Biquaternion Integration](../articles_maths/biquaternion-integration.html), for $\nabla^{R}$ in the integration-by-parts identity and for the remark on the non-commutative correction.
 - The Gradient, the D'Alembertian and the Frame Generators, for the array of the left reading and the operators built from it.
-- [Matrix Representations Conventions](../articles_physics/matrix-representations-conventions.html), for the coefficient-basis arrays $L^{\mathrm{axf}}$ and $R^{\mathrm{axf}}$ and the sixteen two-sided products.
+- [Matrix Representations Conventions](../articles_physics/matrix-representations-conventions.html), for the coefficient-basis arrays $L_{\mathrm{axf}}$ and $R_{\mathrm{axf}}$ and the sixteen two-sided products.
 - [Operator Chirality on the Biquaternion Algebra](../articles_maths/operator-chirality-on-the-biquaternion-algebra.html), for the congruence $\mathsf C L(a^{\natural})\mathsf C=R(a)$ that carries a left multiplier to a right multiplier, and the table that separates it from the slot swap.
-- [The Covariant Derivative and the representative Connection in Biquaternionic Form](../articles_physics/the-covariant-derivative-and-connection-in-biquaternionic-form.html), for $\tilde\nabla^{\mathrm{gco}}$ and the remark that its central coefficients leave the transposition untouched.
+- [The Covariant Derivative and the representative Connection in Biquaternionic Form](../articles_physics/the-covariant-derivative-and-connection-in-biquaternionic-form.html), for $\tilde\nabla_{\mathrm{gco}}$ and the remark that its central coefficients leave the transposition untouched.

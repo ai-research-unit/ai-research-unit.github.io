@@ -57,7 +57,7 @@ The statement "the Lorentz transformation is a rotation" requires care, because 
 
 **3. The Euclidean form is only apparent.** The Euclidean appearance of the metric $ds^2 = (x_0)^2 + (x_1)^2 + (x_2)^2 + (x_3)^2$ is a consequence of using the imaginary coordinate $x_0= i r'_t$. On the real slice, the metric is still Lorentzian, because the coordinate $x_0$ is constrained to be imaginary. The "Euclidean" character is a formal device that trades the Lorentzian sign pattern for a complex structure.
 
-The biquaternion algebra $\mathbb{B} \cong \mathrm{Cl}_{1,3}^+$ is the natural home of these complex rotations: it contains the rotor biquaternions that generate them, and its complex structure encodes the imaginary rotation angles.
+The biquaternion algebra $\mathbb{B} \cong \mathrm{Cl}_{+,1,3}$ is the natural home of these complex rotations: it contains the rotor biquaternions that generate them, and its complex structure encodes the imaginary rotation angles.
 
 ## The Boost Biquaternion
 
@@ -278,7 +278,7 @@ The formula $\tilde U_{\Psi,\mathrm b} = \sqrt{-i\tilde{V}_{\Phi}^{\natural}}$ s
 - The **four-velocity** $\tilde{V}_{\Phi}$ describes the state of motion of a particle or frame.
 - The **boost biquaternion** $\tilde U_{\Psi,\mathrm b}$ is the "square root" of the (quaternion conjugate of the) unit four-velocity, up to a factor of $-i$.
 
-The square root is **multivalued by sign**: both $\tilde U_{\Psi,\mathrm b}$ and $-\tilde U_{\Psi,\mathrm b}$ square to the same biquaternion. The two branches implement the **same** Lorentz transformation, since $\tilde U_{\Psi,\mathrm b}$ and $-\tilde U_{\Psi,\mathrm b}$ differ by the kernel element $-1$ of the two-to-one map $SL(2,\mathbb{C}) \to SO^+(1,3)$; the boost by $-\theta_{\mathrm{rap}}$ is a different element, the quaternion conjugate $\tilde U_{\Psi,\mathrm b}^{\natural}$. The conventional branch is selected by requiring the real scalar part of $\tilde U_{\Psi,\mathrm b}$ to be positive, i.e., $\cosh(\theta_{\mathrm{rap}}/2) > 0$.
+The square root is **multivalued by sign**: both $\tilde U_{\Psi,\mathrm b}$ and $-\tilde U_{\Psi,\mathrm b}$ square to the same biquaternion. The two branches implement the **same** Lorentz transformation, since $\tilde U_{\Psi,\mathrm b}$ and $-\tilde U_{\Psi,\mathrm b}$ differ by the kernel element $-1$ of the two-to-one map $SL(2,\mathbb{C}) \to SO_{+}(1,3)$; the boost by $-\theta_{\mathrm{rap}}$ is a different element, the quaternion conjugate $\tilde U_{\Psi,\mathrm b}^{\natural}$. The conventional branch is selected by requiring the real scalar part of $\tilde U_{\Psi,\mathrm b}$ to be positive, i.e., $\cosh(\theta_{\mathrm{rap}}/2) > 0$.
 
 ### The Closed-Form Rotor and the Bisector Property
 
@@ -316,7 +316,7 @@ $$
 \tilde{Q} \in \{\tilde{Q} \in \mathbb{B} : \tilde{Q}\tilde{Q}^{\natural} = e_t\},
 $$
 
-which under the isomorphism $\mathbb{B} \cong M_2(\mathbb{C})$ is the group $SL(2, \mathbb{C})$, the group of $2 \times 2$ complex matrices with determinant $1$. The map from $SL(2, \mathbb{C})$ to the proper orthochronous Lorentz group $SO^+(1,3)$ is $2$-to-$1$, exactly as in the standard matrix formulation.
+which under the isomorphism $\mathbb{B} \cong M_2(\mathbb{C})$ is the group $SL(2, \mathbb{C})$, the group of $2 \times 2$ complex matrices with determinant $1$. The map from $SL(2, \mathbb{C})$ to the proper orthochronous Lorentz group $SO_{+}(1,3)$ is $2$-to-$1$, exactly as in the standard matrix formulation.
 
 **Pure boosts** are the **Hermitian** elements of $SL(2,\mathbb{C})$: those satisfying $\tilde U_{\Psi,\mathrm b}^{*} = \tilde U_{\Psi,\mathrm b}$. They do **not** form a subgroup of $SL(2,\mathbb{C})$, because the product of two non-collinear boosts is generally a boost plus a spatial rotation (the Thomas–Wigner rotation), which is not Hermitian. So the set of pure boosts is a symmetric submanifold of $SL(2,\mathbb{C})$, but not a group.
 
@@ -360,7 +360,7 @@ This is the sense in which the framework "raises and lowers no indices": the met
 
 Everything so far derives the transformation; nothing so far says what *selects* it. The algebra of $\mathbb{B}$ contains real and imaginary rotation angles alike, so it expresses a boost rotor with a real angle as readily as one with an imaginary angle, and the choice between them is not a choice the algebra makes. It was made by experiment. This section records the experiments and states their ownership, because a derivation that never says what fixes it invites the reader to mistake the derivation for the evidence.
 
-**Boundary.** Nothing in this section is biquaternionic and nothing in it is a result of this corpus. The optical experiments, the contraction hypothesis and the two postulates are standard special relativity, recorded here from a single source, the *Relativité restreinte* chapter of J. Surdej, and recomputed arithmetically where a number appears. The biquaternionic formulation is a **reformulation** of the same group, so these experiments can neither confirm nor refute it: they select the group $SO^+(1,3)$, and every faithful representation of that group reproduces them. The bounds by which the reformulation could be told apart from the group belong to *The Empirical Status of the Biquaternion Framework*, not here.
+**Boundary.** Nothing in this section is biquaternionic and nothing in it is a result of this corpus. The optical experiments, the contraction hypothesis and the two postulates are standard special relativity, recorded here from a single source, the *Relativité restreinte* chapter of J. Surdej, and recomputed arithmetically where a number appears. The biquaternionic formulation is a **reformulation** of the same group, so these experiments can neither confirm nor refute it: they select the group $SO_{+}(1,3)$, and every faithful representation of that group reproduces them. The bounds by which the reformulation could be told apart from the group belong to *The Empirical Status of the Biquaternion Framework*, not here.
 
 ### The Three Optical Experiments and Their Orders in $\beta$
 
@@ -467,9 +467,9 @@ the square root being multivalued by sign, with the physical branch selected by 
 
 The rotation is **complex** in the sense that the rotation angle (the rapidity) is imaginary in the $i r'_t$ convention. The Euclidean character of the metric is only apparent: the real slice on which the Lorentz transformations act is a complex subspace of $\mathbb{C}^4$, not a real Euclidean space. The Lorentz group $SO(1,3)$ is the subgroup of the complex rotation group $SO(4,\mathbb{C})$ that preserves this slice.
 
-The **same rotor conjugation applies to all four-vectors** in the anti-Hermitian subspace $\mathbb{B}_{\Phi}$: the four-position, four-velocity, four-momentum, four-force, four-potential, and four-current. The unit-norm biquaternions form the group $SL(2,\mathbb{C})$, which is the double cover of the proper orthochronous Lorentz group $SO^+(1,3)$.
+The **same rotor conjugation applies to all four-vectors** in the anti-Hermitian subspace $\mathbb{B}_{\Phi}$: the four-position, four-velocity, four-momentum, four-force, four-potential, and four-current. The unit-norm biquaternions form the group $SL(2,\mathbb{C})$, which is the double cover of the proper orthochronous Lorentz group $SO_{+}(1,3)$.
 
-The transformation itself is fixed by experiment, not by the algebra: aberration, the Fizeau drag and the Michelson–Morley null result select the group $SO^+(1,3)$, and the biquaternion form is a faithful reformulation of that group, so it reproduces those experiments by construction rather than by prediction.
+The transformation itself is fixed by experiment, not by the algebra: aberration, the Fizeau drag and the Michelson–Morley null result select the group $SO_{+}(1,3)$, and the biquaternion form is a faithful reformulation of that group, so it reproduces those experiments by construction rather than by prediction.
 
 ## Summary of Notation
 

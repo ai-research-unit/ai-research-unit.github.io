@@ -72,7 +72,7 @@ With $\psi=\sqrt{n}\,U$, $U=e^{2\pi i\varsigma}$ in the abelian case, the charge
 
 ### 7. The chart's bracket and a worked flow
 
-The phase and number are conjugate, $[\varsigma(\vec x),n(\vec y)]=\frac{i}{2\pi}\delta^3(\vec x-\vec y)$, and integrating against the charge gives $[Q,\varsigma(\vec y)]=-ie$, so the charge shifts the phase by $e$. The density's commutator with the current follows from the same bracket, $[n(\vec x),j_k(\vec y)]=n(\vec y)\partial^{y}_k[n(\vec x),\varsigma(\vec y)]/m$, a total derivative of a delta that integrates to zero — the abelian algebra reproduced by the chart. With $n=5.65\times10^{-75}$ and $v=3.34\times10^{-12}$, $j=e nv=2.60\times10^{-122}$; with the phase frozen $\vec j=-(e^2n/m)\vec A$, so $\nabla^2\vec B=(e^2n/m)\vec B$ and $\lambda=c/\omega_p=4.44\times10^{26}$.
+The phase and number are conjugate, $[\varsigma(\vec x),n(\vec y)]=\frac{i}{2\pi}\delta^3(\vec x-\vec y)$, and integrating against the charge gives $[Q,\varsigma(\vec y)]=-ie$, so the charge shifts the phase by $e$. The density's commutator with the current follows from the same bracket, $[n(\vec x),j_k(\vec y)]=n(\vec y)\partial_{y,k}[n(\vec x),\varsigma(\vec y)]/m$, a total derivative of a delta that integrates to zero — the abelian algebra reproduced by the chart. With $n=5.65\times10^{-75}$ and $v=3.34\times10^{-12}$, $j=e nv=2.60\times10^{-122}$; with the phase frozen $\vec j=-(e^2n/m)\vec A$, so $\nabla^2\vec B=(e^2n/m)\vec B$ and $\lambda=c/\omega_p=4.44\times10^{26}$.
 
 ### 8. Zitterbewegung, and what the sector split does not explain
 

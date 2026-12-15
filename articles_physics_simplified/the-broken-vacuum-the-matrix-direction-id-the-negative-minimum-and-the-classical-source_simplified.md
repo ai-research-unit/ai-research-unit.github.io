@@ -69,6 +69,8 @@ The Standard Model Higgs minimum has the same sign and a different formula:
 
 We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 
+**Model coupling normalization.** The primordial and left–right model couplings $g_4$, $g_L$ and $g_R$ are rationalized amplitude gauge couplings, with $\alpha_i=g_i^{2}/(4\pi)$ (the same convention as QCD's $\alpha_s=g_s^{2}/(4\pi)$). They are distinct from the corpus unrationalized electromagnetic charge symbols $e,g,g_{\mathrm Y}$ and therefore do not take the hat used in the Standard Model amplitude conversion; every mass display using $g_4$, $g_L$ or $g_R$ is already in this model amplitude normalization.
+
 $$
 V(H)=-\mu^2H^{\dagger}H+\lambda_H\bigl(H^{\dagger}H\bigr)^2,\qquad v^2=\frac{\mu^2}{\lambda_H},
 $$
@@ -79,7 +81,7 @@ $$
 The minimum is a three-sphere of radius $v/\sqrt2$, the vacuum is one point of it, and the depth has the same $-\mu^4/(4\lambda)$ shape as the matrix minimum. Two minima, two scales, one sign: both negative, both minima, both classical — the sign flip makes the first nonzero, the electroweak breaking makes the second, and the classical source is switched on at $M_{\mathrm{VR}}$ and added to at $v$. So the total classical stress below VR is a sum,
 
 $$
-\Theta_{\imath\jmath}^{\mathrm{classical}}=-\bigl(V_{\min}^{(\Xi)}+V_{\min}^{(H)}\bigr)\eta_{\imath\jmath}+\cdots,
+\Theta_{\mathrm{classical},\imath\jmath}=-\bigl(V_{\min}^{(\Xi)}+V_{\min}^{(H)}\bigr)\eta_{\imath\jmath}+\cdots,
 $$
 
 the ellipsis standing for any cross term a potential mixing $\Xi$ and $H$ would add, which no article of the corpus constructs. The depth is one number and the matrix is a matrix: the potential is a function of the matrix, the minimum is the matrix $vD$, the depth is the function's value there; direction, magnitude and depth are fixed by the declaration, by stationarity and by both respectively.
@@ -142,7 +144,7 @@ It does not solve the cosmological-constant problem: the classical term is negat
 | contribution below VR | sign | magnitude |
 | --- | --- | --- |
 | classical Higgs depth | negative | $1.3681\times10^{-70}$ |
-| zero-point sum | by species | cutoff-dependent, $\pi\Lambda_{\mathrm{cut}}^4/(2h^3)$ per boson, opposite per fermion |
+| zero-point sum | by species | cutoff-dependent, $\Lambda_{\mathrm{cut}}^4/(16\pi^{2}h^3)$ per boson, opposite per fermion |
 | QCD anomaly at nonzero $F$ | quantum | not computed at the vacuum |
 | measured vacuum energy | positive | $2.8958\times10^{-125}$ |
 
@@ -164,4 +166,4 @@ A broken vacuum with a negative minimum is a stress proportional to the metric, 
 
 - The checks table, the "distinctions easy to lose" list, the summary, the notation table and further reading; the detailed derivation of the quartic coefficient from the maximisation of $\operatorname{tr}\Xi^4$; the full stress derivation from the frame derivative and the $\Xi$ Lagrangian; the negative-$\mu_s$ third case; and the Landau-pole and vacuum-stability references.
 
-Kept: both boxes with the $\imath\jmath$ note; the two-objects paragraph; the not-established list; the two-condensation table with both depths; the matrix-versus-doublet separation and the weak-index contrast; the $v_C=\sqrt2\,v/g_4$ relation; the $\ell+3q=0$ derivation; the quadratic display with $\mu_{\Xi},\mu_s>0$; the Hessian blocks and $\mu_s>\mu_{\Xi}/4$; the quartic coefficient $c=\tfrac{7}{12}\lambda_1+\lambda_2$ with the $\tfrac{7}{12}X^2$ maximum; the $V_{\min}^{(\Xi)}$ box; the two-half minimum check with the cone conditions and the absent cross terms; the Higgs display with all four values of $-1.3681\times10^{-70}$, $-1.3681\times10^{-70}$, $-(3.4310\times10^{-18})^4$; the sum stress with the ellipsis; the $-V_{\min}g_{\imath\jmath}$ result; the component displays with $\rho$, $p$, $w=-1$; the $-4V_{\min}$ trace and its sign explanation; the $\Xi$ stress form; the two-matrices warning; the stress-sees-depth argument; the full nine-row ledger; the anomaly comparison $0.56$ and $0.080$; both corrections; the "sources gravity" and the five "does not" paragraphs with the four-row table, fifty-five orders, $2.8958\times10^{-125}$ and the $\pi\Lambda^4/(2h^3)$ form.
+Kept: both boxes with the $\imath\jmath$ note; the two-objects paragraph; the not-established list; the two-condensation table with both depths; the matrix-versus-doublet separation and the weak-index contrast; the $v_C=\sqrt2\,v/g_4$ relation; the $\ell+3q=0$ derivation; the quadratic display with $\mu_{\Xi},\mu_s>0$; the Hessian blocks and $\mu_s>\mu_{\Xi}/4$; the quartic coefficient $c=\tfrac{7}{12}\lambda_1+\lambda_2$ with the $\tfrac{7}{12}X^2$ maximum; the $V_{\min}^{(\Xi)}$ box; the two-half minimum check with the cone conditions and the absent cross terms; the Higgs display with all four values of $-1.3681\times10^{-70}$, $-1.3681\times10^{-70}$, $-(3.4310\times10^{-18})^4$; the sum stress with the ellipsis; the $-V_{\min}g_{\imath\jmath}$ result; the component displays with $\rho$, $p$, $w=-1$; the $-4V_{\min}$ trace and its sign explanation; the $\Xi$ stress form; the two-matrices warning; the stress-sees-depth argument; the full nine-row ledger; the anomaly comparison $0.56$ and $0.080$; both corrections; the "sources gravity" and the five "does not" paragraphs with the four-row table, fifty-five orders, $2.8958\times10^{-125}$ and the $\Lambda_{\mathrm{cut}}^4/(16\pi^{2}h^3)$ form.

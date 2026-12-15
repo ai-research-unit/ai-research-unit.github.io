@@ -1,5 +1,7 @@
 # __The Two Scales of the Electroweak Model: $M_W$ and the Fermi Constant__
 
+**Coupling convention.** The corpus unrationalized charges satisfy $e^2=\alpha_u$ and $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$; the rationalized amplitude couplings in the mass and decay displays are $\hat e=2\sqrt2\pi e$, $\hat g=2\sqrt2\pi g$, $\hat g_{\mathrm Y}=2\sqrt2\pi g_{\mathrm Y}$, so $M_W=\hat gv/2$ and $G_F/\sqrt2=\hat g^2/(8M_W^2)$. At $M_Z$, $e=\sqrt{\alpha_u(M_Z)}\simeq0.03527$, $\hat e\simeq0.31339$, $g\simeq0.07335$, $\hat g\simeq0.65174$, $g_{\mathrm Y}\simeq0.04022$, $\hat g_{\mathrm Y}\simeq0.35742$.
+
 ----> <a href="../articles_physics_simplified/the-two-scales-of-the-electroweak-model-m-w-and-the-fermi-constant_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
@@ -7,16 +9,16 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 
 ## Introduction
 
-**The claim.** The Electroweak Model has two characteristic scales: the gauge-boson mass $M_W$ and the Fermi scale $v=(\sqrt2 G_F)^{-1/2}\simeq8.0384\times10^{-18}$ set by the Fermi constant. They are not independent parameters: at tree level $G_F/\sqrt2=g^2/(8M_W^2)=1/(2v^2)$, so $M_W=gv/2$ and the ratio $M_W/v=g/2\simeq0.326$ measures the $\mathrm{SU}(2)_L$ coupling. The distinction between the two scales is renormalization/loop-level ($\Delta r$) and is a test of the electroweak content; there is no colour scale or $\Lambda_{\mathrm{QCD}}$.
+**The claim.** The Electroweak Model has two characteristic scales: the gauge-boson mass $M_W$ and the Fermi scale $v=(\sqrt2 G_F)^{-1/2}\simeq8.0384\times10^{-18}$ set by the Fermi constant. They are not independent parameters: at tree level $G_F/\sqrt2=\hat g^2/(8M_W^2)=1/(2v^2)$, so $M_W=\hat gv/2$ and the ratio $M_W/v=\hat g/2\simeq0.326$ measures the $\mathrm{SU}(2)_L$ coupling. The distinction between the two scales is renormalization/loop-level ($\Delta r$) and is a test of the electroweak content; there is no colour scale or $\Lambda_{\mathrm{QCD}}$.
 
 **The answer.**
 
 $$
 \boxed{\;
-\frac{G_F}{\sqrt2}=\frac{1}{2v^2}=\frac{g^2}{8M_W^2},\qquad
+\frac{G_F}{\sqrt2}=\frac{1}{2v^2}=\frac{\hat g^2}{8M_W^2},\qquad
 v=\frac{1}{\sqrt{\sqrt2 G_F}}\simeq8.0384\times10^{-18},\qquad
-M_W=\frac{gv}{2}\simeq2.6272\times10^{-18},\qquad
-\frac{M_W}{v}=\frac{g}{2}\simeq0.326 ;
+M_W=\frac{\hat g v}{2}\simeq2.6272\times10^{-18},\qquad
+\frac{M_W}{v}=\frac{\hat g}{2}\simeq0.326 ;
 \;}
 $$
 
@@ -30,24 +32,24 @@ $$
 \mathcal M_{\mu\to e\nu\bar\nu}=-\frac{G_F}{\sqrt2}
 [\bar\nu_\mu\mathbf{g}_\alpha(1-\mathsf{V}_{\mathrm{vol}})\mu][\bar e\mathbf{g}_\alpha(1-\mathsf{V}_{\mathrm{vol}})\nu_e],
 \qquad
-\frac{G_F}{\sqrt2}=\frac{g^2}{8M_W^2}=\frac{1}{2v^2}.
+\frac{G_F}{\sqrt2}=\frac{\hat g^2}{8M_W^2}=\frac{1}{2v^2}.
 $$
 
-Thus $M_W$ and $v$ are related by the gauge coupling $g$; the ratio $M_W/v=g/2\simeq0.326$ is fixed by the $\mathrm{SU}(2)_L$ coupling (using the on-shell value $\sin\theta_W\simeq0.474$, equivalently $\sin^2\theta_W\simeq0.223$, and $e=\sqrt{8\pi^{2}\alpha_u}\simeq0.303 (rationalized gauge coupling; the unrationalized corpus charge is $e_{\mathrm{std}}^{2}=\alpha_u$)$, so $g=e/\sin\theta_W\simeq0.64$ and $g/2\simeq0.32$).
+Thus $M_W$ and $v$ are related by the gauge coupling $g$; the ratio $M_W/v=\hat g/2\simeq0.326$ is fixed by the $\mathrm{SU}(2)_L$ coupling (using the on-shell value $\sin\theta_W\simeq0.474$, equivalently $\sin^2\theta_W\simeq0.223$, and the corpus charge $e=\sqrt{\alpha_u}\simeq0.03408$ and the rationalized amplitude coupling $\hat e=2\sqrt2\pi e\simeq0.3028$, so $g=e/\sin\theta_W\simeq0.0719$ (rationalized amplitude $\hat g=2\sqrt2\pi g\simeq0.639$) and $M_W/v=\hat g/2\simeq0.320$).
 
-In the broken phase the gauge boson masses are $M_W=gv/2$ and $M_Z=\sqrt{g^2+g_{\mathrm Y}^2}v/2$; the photon is massless. The Fermi constant fixes $v$ from muon decay; the $W$ mass fixes the product $gv$; together they determine $g$. In the parameter count, $g,g_{\mathrm Y},v$ (with $\lambda$) are the gauge and scalar parameters; $M_W$, $M_Z$ and $G_F$ are derived quantities (up to loops), not independent parameters. There is no independent colour scale: no $\Lambda_{\mathrm{QCD}}$ and no confinement scale; colour multiplicity three enters quark loops.
+In the broken phase the gauge boson masses are $M_W=\hat gv/2$ and $M_Z=\sqrt{\hat g^2+\hat g_{\mathrm Y}^2}v/2$; the photon is massless. The Fermi constant fixes $v$ from muon decay; the $W$ mass fixes the product $gv$; together they determine $g$. In the parameter count, $g,g_{\mathrm Y},v$ (with $\lambda$) are the gauge and scalar parameters; $M_W$, $M_Z$ and $G_F$ are derived quantities (up to loops), not independent parameters. There is no independent colour scale: no $\Lambda_{\mathrm{QCD}}$ and no confinement scale; colour multiplicity three enters quark loops.
 
 ## Loops and Distinction
 
-At one loop the relation $G_F/\sqrt2=g^2/(8M_W^2)$ is modified by the electroweak radiative correction $\Delta r$:
+At one loop the relation $G_F/\sqrt2=\hat g^2/(8M_W^2)$ is modified by the electroweak radiative correction $\Delta r$:
 
 $$
-\frac{G_F}{\sqrt2}=\frac{\pi\alpha}{2s_W^2M_W^2(1-\Delta r)}\quad\text{(on-shell form)},
+\frac{G_F}{\sqrt2}=\frac{\pi^2\alpha_u}{s_W^2M_W^2(1-\Delta r)}\quad\text{(on-shell form)},
 $$
 
 so the two scales are distinguished by the loop correction; the measured $M_W$ and $G_F$ test $\Delta r$, which contains top and Higgs contributions (with colour multiplicity three in the top loop) and no colour gauge contribution. The ratio $M_W/v$ is thus a tree-level coupling marker and a loop-level precision observable. The absence of a colour sector means there is no third scale $\Lambda_{\mathrm{QCD}}$ and no colour threshold; the two electroweak scales are the only dimensional scales of the gauge/Higgs sector, together with the fermion masses.
 
-Checks: $G_F/\sqrt2=1/(2v^2)=g^2/(8M_W^2)$; $v\simeq8.0384\times10^{-18}$; $M_W\simeq2.6272\times10^{-18}$; $M_W/v=g/2\simeq0.32$; $M_Z=\sqrt{g^2+g_{\mathrm Y}^2}v/2$; tree relation modified by $\Delta r$; $M_W,M_Z,G_F$ derived from $g,g_{\mathrm Y},v$; no colour scale.
+Checks: $G_F/\sqrt2=1/(2v^2)=\hat g^2/(8M_W^2)$; $v\simeq8.0384\times10^{-18}$; $M_W\simeq2.6272\times10^{-18}$; $M_W/v=\hat g/2\simeq0.32$; $M_Z=\sqrt{\hat g^2+\hat g_{\mathrm Y}^2}v/2$; tree relation modified by $\Delta r$; $M_W,M_Z,G_F$ derived from $g,g_{\mathrm Y},v$; no colour scale.
 
 ## Detail: $M_W$ and the Fermi Constant
 This article applies the Electroweak Model to an observable or a precision test, where the seventeen parameters enter through a small number of measured combinations.
@@ -56,10 +58,10 @@ The central relation of the article is
 
 $$
 \boxed{\;
-\frac{G_F}{\sqrt2}=\frac{1}{2v^2}=\frac{g^2}{8M_W^2},\qquad
+\frac{G_F}{\sqrt2}=\frac{1}{2v^2}=\frac{\hat g^2}{8M_W^2},\qquad
 v=\frac{1}{\sqrt{\sqrt2 G_F}}\simeq8.0384\times10^{-18},\qquad
-M_W=\frac{gv}{2}\simeq2.6272\times10^{-18},\qquad
-\frac{M_W}{v}=\frac{g}{2}\simeq0.326 ;
+M_W=\frac{\hat g v}{2}\simeq2.6272\times10^{-18},\qquad
+\frac{M_W}{v}=\frac{\hat g}{2}\simeq0.326 ;
 \;}
 $$
 
@@ -69,9 +71,9 @@ The conventions are those fixed at the head of the category: the gauge group is 
 
 **Step 2.** The Fermi constant is defined from the muon decay amplitude in the local limit; in the Electroweak Model it arises from $W$ exchange:
 
-**Step 3.** Thus $M_W$ and $v$ are related by the gauge coupling $g$; the ratio $M_W/v=g/2\simeq0.326$ is fixed by the $\mathrm{SU}(2)_L$ coupling (using the on-shell value $\sin\theta_W\simeq0.474$, equivalently $\sin^2\theta_W\simeq0.223$, and $e=\sqrt{8\pi^{2}\alpha_u}\simeq0.303 (rationalized gauge coupling; the unrationalized corpus charge is $e_{\mathrm{std}}^{2}=\alpha_u$)$, so $g=e/\sin\theta_W\simeq0.64$ and $g/2\simeq0.32$).
+**Step 3.** Thus $M_W$ and $v$ are related by the gauge coupling $g$; the ratio $M_W/v=\hat g/2\simeq0.326$ is fixed by the $\mathrm{SU}(2)_L$ coupling (using the on-shell value $\sin\theta_W\simeq0.474$, equivalently $\sin^2\theta_W\simeq0.223$, and the corpus charge $e=\sqrt{\alpha_u}\simeq0.03408$ and the rationalized amplitude coupling $\hat e=2\sqrt2\pi e\simeq0.3028$, so $g=e/\sin\theta_W\simeq0.0719$ (rationalized amplitude $\hat g=2\sqrt2\pi g\simeq0.639$) and $M_W/v=\hat g/2\simeq0.320$).
 
-**Step 4.** In the broken phase the gauge boson masses are $M_W=gv/2$ and $M_Z=\sqrt{g^2+g_{\mathrm Y}^2}v/2$; the photon is massless. The Fermi constant fixes $v$ from muon decay; the $W$ mass fixes the product $gv$; together they determine $g$.
+**Step 4.** In the broken phase the gauge boson masses are $M_W=\hat gv/2$ and $M_Z=\sqrt{\hat g^2+\hat g_{\mathrm Y}^2}v/2$; the photon is massless. The Fermi constant fixes $v$ from muon decay; the $W$ mass fixes the product $gv$; together they determine $g$.
 
 **What the derivation fixes.** It fixes the coefficient structure, the signs and the counting of rows. It does not fix the numerical values of the seventeen parameters; those are inputs of the model, and the separate parameter articles record their measured values and scheme dependence. The derivation also does not introduce any colour-charged object: the deleted gluon fields, QCD vertex and $\theta_{\mathrm{QCD}}$ term are absent throughout, and the word colour in this article always means the multiplicity factor three.
 
@@ -82,21 +84,21 @@ The ledger records what the article counts and how each item enters the action.
 |---|---|---|---|
 | gauge connections | $W_{1},W_{2},W_{3},B$ (four real vectors) | none | kept |
 | fermion species | six quark flavours and six lepton flavours | multiplicity $3$ on quarks only | kept |
-| scalar doublet | $H=(H^+,H^0)^T$, $Y=1/2$ | none | kept |
+| scalar doublet | $H=(H_{+},H_{0})^T$, $Y=1/2$ | none | kept |
 | parameters | $g,g_{\mathrm Y},v,m_h$, nine fermion masses, four CKM parameters | none | $17$ total |
 | colour connection, colour vertex, $\theta_{\mathrm{QCD}}$ | absent | colour not gauged | deleted from the parent |
 
 Applied to this article, the ledger gives: $M_W$ and the Fermi Constant is counted with the same four gauge connections, twelve fermion species, one doublet and colour multiplicity three on quarks; no colour connection is present.
 
-The count of parameters is stable under the choice of basis. One may use $(g,g_{\mathrm Y},v,m_h)$ or the equivalent broken-phase set $(e,M_W,M_Z,m_h)$ together with the tree-level relations $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$, $M_W=gv/2$ and $M_Z=M_W/\cos\theta_W$. The nine fermion masses and the four CKM parameters are common to both bases. A reader who changes basis must not add a parameter: the bases are invertible at tree level.
+The count of parameters is stable under the choice of basis. One may use $(g,g_{\mathrm Y},v,m_h)$ or the equivalent broken-phase set $(e,M_W,M_Z,m_h)$ together with the tree-level relations $\hat e=\hat g\sin\theta_W=\hat g_{\mathrm Y}\cos\theta_W$, $M_W=\hat gv/2$ and $M_Z=M_W/\cos\theta_W$. The nine fermion masses and the four CKM parameters are common to both bases. A reader who changes basis must not add a parameter: the bases are invertible at tree level.
 
-The signs in the ledger follow from the covariant derivative $D_\mu=\partial_\mu-ig\tau_{a}W_{a,\mu}/2-ig_{\mathrm Y}YB_\mu$. The $\mathrm{SU}(2)_L$ generator is $T_{a}=\tau_{a}/2$ and the charge is $Q=T_3+Y$. In the broken basis the photon couples to $eQ$, the $Z$ to $g(T_3-\sin^2\theta_WQ)/\cos\theta_W$, and the $W^\pm$ to $g/\sqrt2$ acting on left-handed doublets. The quark current carries the extra factor three in the sum over degenerate colour copies; it carries no colour matrix.
+The signs in the ledger follow from the covariant derivative $D_\mu=\partial_\mu-i\hat g\tau_{a}W_{a,\mu}/2-i\hat g_{\mathrm Y}YB_\mu$. The $\mathrm{SU}(2)_L$ generator is $T_{a}=\tau_{a}/2$ and the charge is $Q=T_3+Y$. In the broken basis the photon couples to $\hat eQ$, the $Z$ to $\hat g(T_3-\sin^2\theta_WQ)/\cos\theta_W$, and the $W_{\pm}$ to $\hat g/\sqrt2$ acting on left-handed doublets. The quark current carries the extra factor three in the sum over degenerate colour copies; it carries no colour matrix.
 
 ## Limits and Special Cases
 The article's statement is stable under the standard limiting operations of the category, and each limit removes a definite piece.
 - with the loop relation $M_W^2=\rho M_Z^2\cos^2\theta_W$ and $G_F$ receiving the $\Delta r$ correction; no colour scale.
-- The Fermi constant is defined from the muon decay amplitude in the local limit; in the Electroweak Model it arises from $W$ exchange: Thus $M_W$ and $v$ are related by the gauge coupling $g$; the ratio $M_W/v=g/2\simeq0.326$ is fixed by the $\mathrm{SU}(2)_L$.
-- At one loop the relation $G_F/\sqrt2=g^2/(8M_W^2)$ is modified by the electroweak radiative correction $\Delta r$: so the two scales are distinguished by the loop correction; the measured $M_W$ and $G_F$ test $\Delta r$, which contains top and Higgs contributi.
+- The Fermi constant is defined from the muon decay amplitude in the local limit; in the Electroweak Model it arises from $W$ exchange: Thus $M_W$ and $v$ are related by the gauge coupling $g$; the ratio $M_W/v=\hat g/2\simeq0.326$ is fixed by the $\mathrm{SU}(2)_L$.
+- At one loop the relation $G_F/\sqrt2=\hat g^2/(8M_W^2)$ is modified by the electroweak radiative correction $\Delta r$: so the two scales are distinguished by the loop correction; the measured $M_W$ and $G_F$ test $\Delta r$, which contains top and Higgs contributi.
 - **Free-layer limit.** Turning the gauge couplings to zero leaves the four vector fields, the twelve species and the scalar as a free layer; the vertices disappear while the colour multiplicity three remains in the quark sums.
 - **No-scalar or decoupling limit.** Removing the doublet or taking its mass scale to infinity deletes the scalar block; the electroweak gauge fields are then not given masses by a vacuum value, and the resulting theory is not the broken Electroweak Model. The category records this as a different particular case, not as a deformation inside the model.
 
@@ -130,7 +132,7 @@ The article does not derive the numerical values of the couplings or masses; it 
 | $\theta_W$ | weak mixing angle, $\tan\theta_W=g_{\mathrm Y}/g$ |
 | $H$, $v$ | scalar doublet and vacuum value, $v^2=\mu^2/\lambda$ |
 | $Q_L,u_R,d_R,L_L,e_R$ | chiral fermion fields; quark rows carry colour multiplicity $3$ |
-| $Y^u,Y^d,Y^e$ | three $3\times3$ Yukawa matrices |
+| $Y_{u},Y_{d},Y_{e}$ | three $3\times3$ Yukawa matrices |
 | $n_f$ | colour multiplicity, $3$ for quarks and $1$ for leptons |
 
 ## Summary

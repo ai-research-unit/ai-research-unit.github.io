@@ -115,7 +115,7 @@ This is a native characterization of circular polarization, and it is worth nami
 The circular basis is complete in the same plane. With $\varepsilon_{\mathrm{fop},+}\!\cdot\!\varepsilon_{\mathrm{fop},-}=1$ and $\varepsilon_{\mathrm{fop},\pm}\!\cdot\!\varepsilon_{\mathrm{fop},\pm}=0$ (the complex-bilinear dot product), one has
 
 $$
-\varepsilon_{\mathrm{fop},i}^{(+)} \varepsilon_{\mathrm{fop},j}^{(-)} + \varepsilon_{\mathrm{fop},i}^{(-)} \varepsilon_{\mathrm{fop},j}^{(+)} = \delta_{ij} - \vec u_{\Phi,i}\vec u_{\Phi,j} ,
+\varepsilon_{\mathrm{fop},(+),i} \varepsilon_{\mathrm{fop},(-),j} + \varepsilon_{\mathrm{fop},(-),i} \varepsilon_{\mathrm{fop},(+),j} = \delta_{ij} - \vec u_{\Phi,i}\vec u_{\Phi,j} ,
 $$
 
 the same transverse projector as before, now written in the circular basis.
@@ -250,7 +250,7 @@ A conflicting claim from the electro-gravimagnetic programme. One external progr
 5. **The projector.** $P_{ij}=\delta_{ij}-\vec u_{\Phi,i}\vec u_{\Phi,j}$ and $\sum_{r=1}^2\varepsilon_{\mathrm{fop},i}^{(r)}\varepsilon_{\mathrm{fop},j}^{(r)}=P_{ij}$; on $\vec u_\Phi=(0,0,1)$ the projector is $\mathrm{diag}(1,1,0)$.
 6. **The tilted checks.** On $\vec u_\Phi=(3,4,0)/5$ and $\vec u_\Phi=(1,2,2)/3$ the polarization sums reproduce $\delta_{ij}-\vec u_{\Phi,i}\vec u_{\Phi,j}$ exactly, with independently chosen rational orthonormal frames.
 7. **The circular eigenvalues.** $\vec u_\Phi\,\varepsilon_{\mathrm{fop},\pm}=\mp i\,\varepsilon_{\mathrm{fop},\pm}$, equivalently $i\vec u_\Phi\,\varepsilon_{\mathrm{fop},\pm}=\pm\varepsilon_{\mathrm{fop},\pm}$ and $i\vec u_\Phi\,\vec u_\Phi=-i\,e_t$.
-8. **The circular completeness.** $\varepsilon_{\mathrm{fop},i}^{(+)}\varepsilon_{\mathrm{fop},j}^{(-)}+\varepsilon_{\mathrm{fop},i}^{(-)}\varepsilon_{\mathrm{fop},j}^{(+)}=\delta_{ij}-\vec u_{\Phi,i}\vec u_{\Phi,j}$, with $\varepsilon_{\mathrm{fop},+}\cdot\varepsilon_{\mathrm{fop},-}=1$ and $\varepsilon_{\mathrm{fop},\pm}\cdot\varepsilon_{\mathrm{fop},\pm}=0$.
+8. **The circular completeness.** $\varepsilon_{\mathrm{fop},(+),i}\varepsilon_{\mathrm{fop},(-),j}+\varepsilon_{\mathrm{fop},(-),i}\varepsilon_{\mathrm{fop},(+),j}=\delta_{ij}-\vec u_{\Phi,i}\vec u_{\Phi,j}$, with $\varepsilon_{\mathrm{fop},+}\cdot\varepsilon_{\mathrm{fop},-}=1$ and $\varepsilon_{\mathrm{fop},\pm}\cdot\varepsilon_{\mathrm{fop},\pm}=0$.
 9. **The helicity spectrum.** $\digamma_{\mathrm{hlc}}=\tfrac{i}{2}\mathrm{ad}_{\vec u_\Phi}=i\,\mathrm{Vect}(\vec u_\Phi\,\cdot\,)=\vec u_\Phi\cdot\vec S$ has $\digamma_{\mathrm{hlc}}\varepsilon_{\mathrm{fop},\pm}=\pm\varepsilon_{\mathrm{fop},\pm}$ and $\digamma_{\mathrm{hlc}}\vec u_\Phi=0$: the spectrum is $\{+1,0,-1\}$.
 10. **The helicity count.** Two $\pm1$ eigenvectors plus the one $0$ eigenvector exhaust the three complex dimensions of the complexified vector part; for $m=0$ the $0$ state is the longitudinal direction the representative removes.
 11. **The self-dual split.** $\vec B=\vec u_\Phi\times\vec E$ with $\vec u_\Phi\times\varepsilon_{\mathrm{fop},\pm}=\mp i\varepsilon_{\mathrm{fop},\pm}$ gives $\vec B=-iE_+\varepsilon_{\mathrm{fop},+}+iE_-\varepsilon_{\mathrm{fop},-}$, hence $\vec E+i\vec B=2E_+\varepsilon_{\mathrm{fop},+}$ and $\vec E-i\vec B=2E_-\varepsilon_{\mathrm{fop},-}$: never both.

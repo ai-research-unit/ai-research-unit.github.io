@@ -7,7 +7,7 @@
 
 ## The Load-Bearing Ideas
 
-1. **Massless quarks.** $Y^u=Y^d=0$ gives six massless flavours and exact classical chiral symmetry.
+1. **Massless quarks.** $Y_{u}=Y_{d}=0$ gives six massless flavours and exact classical chiral symmetry.
 2. **Quantum group.** Anomaly leaves non-abelian chiral symmetry and quark number; $\mathrm{U}(1)_A$ is anomalous.
 3. **Breaking.** Condensate breaks $\mathrm{SU}(6)_A\to\mathrm{SU}(6)_V$; $35$ massless Goldstones.
 4. **$\eta'$.** Massive in the interacting theory through the axial anomaly; no axion.
@@ -23,7 +23,7 @@ If small quark masses were added, Goldstone masses would be proportional to thos
 $$
 \boxed{\;
 \mathcal L_q=\sum_{f=1}^6\bar q_f \mathbf D q_f,\qquad
-Y^u=Y^d=0,\qquad
+Y_{u}=Y_{d}=0,\qquad
 \mathrm{SU}(6)_L\times\mathrm{SU}(6)_R\to\mathrm{SU}(6)_V,\qquad N_{GB}=6^2-1=35.\;}
 $$
 
@@ -32,7 +32,7 @@ $$
 - In the massless-quark limit the QCD Lagrangian has exact chiral symmetry; the singlet axial current is anomalous, so the would-be $\eta_{\mathrm{s}}$ is not a Goldstone boson.
 - Spontaneous breaking gives $N_{GB}=N_f^2-1=36-1=35$ massless Goldstones for $N_f=6$.
 - The chiral effective Lagrangian is $\mathcal L_{\mathrm{eff}}=\frac{f_\pi^2}{4}\mathrm{Tr}(\partial_\mu U^\dagger\partial_{\mu} U)+\cdots$, with $U$ taking values in the coset $\mathrm{SU}(6)_L\times\mathrm{SU}(6)_R/\mathrm{SU}(6)_V$.
-- The WZW term reproduces the anomaly and the $\pi^0\to\gamma\gamma$ amplitude in the massless-quark limit.
+- The WZW term reproduces the anomaly and the $\pi_{0}\to\gamma\gamma$ amplitude in the massless-quark limit.
 - The theta angle is removed by a chiral rephasing of the massless quark fields, so no strong CP phase appears.
 
 ## Key Checks and Limits
@@ -43,7 +43,7 @@ $$
 
 **Limit check.** Restoring the quark Yukawa couplings gives quark masses, explicit chiral breaking and nonzero Goldstone masses through the Gell-Mann–Oakes–Renner relation. Taking $g_s\to0$ removes confinement and spontaneous chiral breaking; the Goldstones become free massless scalars. Decoupling the weak sector gives massless QCD+QED with the same exact chiral limit and massless Goldstones.
 
-**Consistency check.** Verify the breaking pattern: $\mathrm{SU}(6)_L\times\mathrm{SU}(6)_R\to\mathrm{SU}(6)_V$ gives $36-1=35$ broken generators and $35$ Goldstones. Verify the absence of explicit breaking: all quark masses vanish because $Y^u=Y^d=Y^e=0$. Verify the anomaly: the singlet axial current is anomalous and does not produce an extra Goldstone boson. Verify the theta removal: axial rephasing of the massless quark fields removes $\theta_{\mathrm{QCD}}$ without changing any physical mass.
+**Consistency check.** Verify the breaking pattern: $\mathrm{SU}(6)_L\times\mathrm{SU}(6)_R\to\mathrm{SU}(6)_V$ gives $36-1=35$ broken generators and $35$ Goldstones. Verify the absence of explicit breaking: all quark masses vanish because $Y_{u}=Y_{d}=Y_{e}=0$. Verify the anomaly: the singlet axial current is anomalous and does not produce an extra Goldstone boson. Verify the theta removal: axial rephasing of the massless quark fields removes $\theta_{\mathrm{QCD}}$ without changing any physical mass.
 
 **Place in the category.** This simplified account keeps the claim, the main equation, the load-bearing facts and the limits; the full article supplies the detailed derivation, the consistency audit, the internal links and the convention notes.
 

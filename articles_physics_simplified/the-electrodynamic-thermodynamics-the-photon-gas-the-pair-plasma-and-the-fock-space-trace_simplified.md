@@ -3,7 +3,7 @@
 ----> <a href="../articles_physics/the-electrodynamic-thermodynamics-the-photon-gas-the-pair-plasma-and-the-fock-space-trace.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** The thermal state is the Gibbs trace over the promoted Fock space, $Z=\mathrm{Tr}\,e^{-H/T}$, and with the photon's two polarisations and the pair's two spin states counted it gives $\varepsilon_\gamma=(8\pi^{5}/15)(T)^{4}$, $p_\gamma=\varepsilon_\gamma/3$, and $n_{e^{-}}=n_{e^{+}}\Longrightarrow\mu=0$. One temperature governs two statistics, and the trace is what defines both.
+**Claim.** The thermal state is the Gibbs trace over the promoted Fock space, $Z=\mathrm{Tr}\,e^{-H/T}$, and with the photon's two polarisations and the pair's two spin states counted it gives $\varepsilon_\gamma=(8\pi^{5}/15)(T)^{4}$, $p_\gamma=\varepsilon_\gamma/3$, and $n_{e_{-}}=n_{e_{+}}\Longrightarrow\mu=0$. One temperature governs two statistics, and the trace is what defines both.
 We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 
 ## The Load-Bearing Ideas
@@ -71,7 +71,7 @@ not conserved — the photon is its own antiparticle and $\mu_\gamma=0$ — so i
 
 ### 4. The pair plasma
 
-Electrons and positrons each have two spin states, with $\mu_{e^-}=-\mu_{e^+}=\mu$. Neutrality, $n_{e^-}-n_{e^+}=0$, reads $n(\mu)=n(-\mu)$; since $n(\mu)$ is strictly increasing — its integrand's derivative in $\mu$ is positive — this forces $\mu=0$. With a background of ions the condition is $n_{e^-}-n_{e^+}=n_{\mathrm{ion}}$ and fixes a non-zero $\mu$. In the massless limit at $\mu=0$ each species has $n=12\pi\zeta(3)(T)^{3}$, which is $\frac34$ of the photon's number, and $\varepsilon=\frac78\frac{\pi^2}{15}(T)^4$ per species, because the Fermi integrals carry $1-2^{-2}=\frac34$ and $1-2^{-3}=\frac78$. The pair total is $\frac74\varepsilon_\gamma=1.75\,aT^4$, with $p=\varepsilon/3$. Below the threshold the pairs annihilate: $2m_e=3.340\times10^{-23}$ is $3.351\times10^{-23}$ if all the energy is thermal, but suppression begins at $T=m_e=1.670\times10^{-23}$ because the tail supplies the second half. The mass correction is
+Electrons and positrons each have two spin states, with $\mu_{e_{-}}=-\mu_{e_{+}}=\mu$. Neutrality, $n_{e_{-}}-n_{e_{+}}=0$, reads $n(\mu)=n(-\mu)$; since $n(\mu)$ is strictly increasing — its integrand's derivative in $\mu$ is positive — this forces $\mu=0$. With a background of ions the condition is $n_{e_{-}}-n_{e_{+}}=n_{\mathrm{ion}}$ and fixes a non-zero $\mu$. In the massless limit at $\mu=0$ each species has $n=12\pi\zeta(3)(T)^{3}$, which is $\frac34$ of the photon's number, and $\varepsilon=\frac78\frac{\pi^2}{15}(T)^4$ per species, because the Fermi integrals carry $1-2^{-2}=\frac34$ and $1-2^{-3}=\frac78$. The pair total is $\frac74\varepsilon_\gamma=1.75\,aT^4$, with $p=\varepsilon/3$. Below the threshold the pairs annihilate: $2m_e=3.340\times10^{-23}$ is $3.351\times10^{-23}$ if all the energy is thermal, but suppression begins at $T=m_e=1.670\times10^{-23}$ because the tail supplies the second half. The mass correction is
 
 $$
 n=n_0\left[1-\frac{\ln 2}{3\zeta(3)}\left(\frac{m_e}{T}\right)^{2}\right],
@@ -94,8 +94,8 @@ $$
 | species | spin states | weight | contribution to $g_*$ |
 |---|---|---|---|
 | photon | $2$ | $1$ | $2$ |
-| $e^{-}$ | $2$ | $\frac78$ | $1.75$ |
-| $e^{+}$ | $2$ | $\frac78$ | $1.75$ |
+| $e_{-}$ | $2$ | $\frac78$ | $1.75$ |
+| $e_{+}$ | $2$ | $\frac78$ | $1.75$ |
 | total | $6$ | — | $5.5$ |
 
 Below $T\ll m_e$ the pairs are gone and $g_*=2$; the transition is not a jump but the Boltzmann suppression of the two fermion lines. That the temperature is one is a rate statement: at $T=3.268\times10^{-23}$ the photon density is $n_\gamma=2.1\times10^{-66}$, the annihilation cross section is $\pi r_e^2=8.35\times10^{125}$, and the rate $n\langle\sigma v\rangle$ is of order $1.35\times10^{-26}$ against an expansion rate of order $1.35\times10^{-43}$.
@@ -114,7 +114,7 @@ And the gap is sharper here than one rung down: the Fock space **knows the spin*
 
 ### 7. What second quantisation changes, and the anomaly's residue
 
-The classical gas has no exclusion and no stimulated emission; the trace has both, and the two occupations are the difference. A classical Maxwell gas would have $n_\gamma$ independent of $T$, while the trace ties it to $T$ through $\mu_\gamma=0$. Normal ordering removes the zero-point sum, so the vacuum energy is zero by convention and the thermal energy is the excitation's; a different convention shifts the zero and changes nothing observable. The numbers are the trace's chemical potentials: $\mu_\gamma=0$ exactly, and $\mu_{e^-}=-\mu_{e^+}$ fixed by neutrality. The trace anomaly survives at finite temperature as a deviation of the pressure from $\varepsilon/3$ of order $(2\pi\alpha_u)^{2}(T)^4/m^4$, the thermal Euler–Heisenberg term; at $T=m_e$ its relative size is $(2\pi\alpha_u)^2=5.3\times10^{-5}$, falling as $(T/m_e)^4$.
+The classical gas has no exclusion and no stimulated emission; the trace has both, and the two occupations are the difference. A classical Maxwell gas would have $n_\gamma$ independent of $T$, while the trace ties it to $T$ through $\mu_\gamma=0$. Normal ordering removes the zero-point sum, so the vacuum energy is zero by convention and the thermal energy is the excitation's; a different convention shifts the zero and changes nothing observable. The numbers are the trace's chemical potentials: $\mu_\gamma=0$ exactly, and $\mu_{e_{-}}=-\mu_{e_{+}}$ fixed by neutrality. The trace anomaly survives at finite temperature as a deviation of the pressure from $\varepsilon/3$ of order $(2\pi\alpha_u)^{2}(T)^4/m^4$, the thermal Euler–Heisenberg term; at $T=m_e$ its relative size is $(2\pi\alpha_u)^2=5.3\times10^{-5}$, falling as $(T/m_e)^4$.
 
 ## What the Article Does Not Claim
 

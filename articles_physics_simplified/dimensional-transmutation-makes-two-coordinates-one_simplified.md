@@ -1,5 +1,6 @@
 # __Dimensional Transmutation Makes Two Coordinates One__
 
+
 ----> <a href="../articles_physics/dimensional-transmutation-makes-two-coordinates-one.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
